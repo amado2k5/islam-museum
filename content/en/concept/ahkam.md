@@ -1,14 +1,14 @@
 ---
 id: concept/ahkam
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ahkam.md}
 ---
-
-## Summary
-Ahkam is the plural of hukm, judgment or decision. In religious law it is the set of rulings that qualify every human act, and in a wider sense the rules of any subject.
+## Ringkasan
+Putusan adalah bentuk jamak dari 'penghakiman,' yang berarti putusan dan keputusan. Dalam Syariah, mereka adalah kumpulan putusan yang menggambarkan setiap tindakan manusia, dan dalam arti yang lebih luas, mereka adalah aturan dari setiap subjek. {cite:encyclopaedia-of-islam-2 vol. 1 p. 279}
 
 ## Encyclopaedia of Islam account
-In the Qur'an hukm occurs only in the singular, and is used of God, the prophets and other men. Of God it denotes individual commands and His whole dispensation. Final judgment belongs to God alone, but He gave His prophets authority to decide, and the authority of Muhammad is set against the rule of paganism. So hukm came to mean both the authority of the Islamic government and a qadi's judgment in a case. {cite:encyclopaedia-of-islam-2 vol. 1 p. 279}
+Kata "memerintah" hanya muncul dalam Al-Qur'an secara tunggal dan digunakan untuk Tuhan, para nabi, dan bangsa lain. Kata itu berasal dari Tuhan dan merujuk pada perintah individu serta seluruh pengurusan-Nya; penghakiman terakhir hanya milik Allah, tetapi Dia memberikan otoritas penghakiman kepada para nabi-Nya, dan otoritas Muhammad sesuai dengan aturan era pra-Islam. Dengan demikian, "penghakiman" menjadi berarti otoritas pemerintah Islam dan penilaian hakim dalam suatu kasus. {cite:encyclopaedia-of-islam-2 vol. 1 p. 279}
 
-From the judicial sense come the logical judgment, the status predicated of a thing or a person, and a rule in religious law, grammar and other sciences, and in all these senses the plural is common. The "five qualifications" (al-ahkam al-khamsa: obligatory, recommended, indifferent, reprehensible, forbidden) classify every human act in religious law (see Shari'a). In a broader sense ahkam means the rules on a given subject, as in the titles al-Ahkam al-awqaf (on waqf), al-Ahkam al-sultaniyya (on government), Ahkam al-akhira (on the next world) and Ahkam al-nujum (astrology). In religious law, ahkam is a synonym of furu', the positive law as opposed to legal theory (see fiqh), and it is used more specifically for applying legal rules to concrete cases. {cite:encyclopaedia-of-islam-2 vol. 1 p. 279}
+Dari makna yudisial lahirlah putusan logis, atribut yang diberikan pada sesuatu atau orang, dan prinsip dalam Syariah, tata bahasa, dan ilmu lainnya, serta dalam semua makna ini, pluralisme umum digunakan. 'Lima putusan' (wajib, direkomendasikan, diperbolehkan, tidak disukai, dan dilarang) mengklasifikasikan setiap tindakan manusia dalam Syariah (lihat Syariah). Dalam arti yang lebih luas, 'putusan' berarti aturan tentang suatu subjek tertentu, seperti dalam judul seperti 'putusan wakaf,' 'putusan otoritas,' 'putusan akhirat,' dan 'putusan bintang.' Dalam Syariah, 'putusan' berkaitan dengan cabang-cabang, yaitu yurisprudensi positif daripada prinsip yurisprudensi, dan lebih sering digunakan untuk menerapkan aturan pada fakta tertentu. {cite:encyclopaedia-of-islam-2 vol. 1 p. 279}

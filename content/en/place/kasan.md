@@ -2,11 +2,12 @@
 id: place/kasan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/kasan.md}
 ---
 ## Overview
-Kasan is a land of Farghana; common people say Kashnan. Salih ibn Muslim al-Bahili conquered it, then its people broke their word. The last to conquer it was [[person/nuh-ibn-asad|Nuh ibn Asad]], in the caliphate of al-Mansur. {cite:futuh-buldan-maarif-1407}
+Kasan adalah tanah Farghana; orang biasa mengatakan itu adalah Qishnaan. Salih ibn Muslim al-Buhaili menyerbu, lalu rakyatnya mengingkari janji mereka. Dia adalah yang terakhir menyerbu [[person/nuh-ibn-asad|Nuh ibn Asad]], selama masa kekhalifahan Al-Mansur. {cite:futuh-buldan-maarif-1407}
 
 ## In Yaqut's Mu'jam al-buldan
 
-Yaqut describes Kasan as a once-prosperous city beyond the river, in the marches of the Turkish lands, rich in gardens, wide squares and good country, which was ruined when the Turks took control of it. Several jurists and scholars took their nisba from it. He adds that al-Hazimi knew a different Qasan district near Isfahan, and that a scholar he asked about his own nisba thought his family came from this village. {cite:mujam-al-buldan-sader-1995 4 p.295}
+Yaqub menggambarkan Kasan sebagai kota yang pernah makmur di belakang sungai, di wilayah Turki, kaya akan taman, alun-alun luas, dan tanah indah, yang hancur ketika Turki menguasainya. Banyak ahli hukum dan cendekiawan mengambil garis keturunan dari kota ini. Ia menambahkan bahwa Al-Hazmi mengenal daerah Qassan lain dekat Isfahan, dan seorang cendekiawan yang menanyakan tentang garis keturunannya percaya bahwa keluarganya berasal dari desa ini. {cite:mujam-al-buldan-sader-1995 4 p.295}

@@ -2,13 +2,17 @@
 id: concept/ashr-dhu-al-hijja
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ashr-dhu-al-hijja.md}
 ---
-## Summary
-The first ten days of Dhu al-Hijja run from the first of the month to its tenth day {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11625}.
+## Ringkasan
+Sepuluh hari pertama Dhu al-Hijjah berlangsung dari awal bulan hingga hari kesepuluh {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11625}.
 
-## Their merit and the multiplied reward
-The jurists hold that its days and nights are noble and that deeds done in them are multiplied; striving in worship and doing good are recommended. Most commentators take the oath in the Surat al-Fajr to refer to these days {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11625}.
+## Jasa dan hadiah ganda mereka
+Para ahli hukum percaya bahwa siang dan malamnya mulia dan perbuatan yang dilakukan selama suratnya bertambah banyak; disarankan untuk berjuang untuk beribadah dan berbuat baik. Sebagian besar komentator mengucapkan sumpah dalam Surah Al-Fajr untuk merujuk pada hari-hari tersebut {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11625}.
 
-## Fasting
-Fasting the first nine days is recommended; fasting on the tenth, the day of sacrifice, is not permitted by agreement {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11625}. Fasting on the day of Arafat is recommended for those who are not pilgrims, and the majority hold that it expiates minor sins but not major ones {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11625} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11626}.
+## Puasa
+Puasa dianjurkan selama sembilan hari pertama; namun, puasa pada hari kesepuluh, hari pengorbanan, tidak diperbolehkan secara konsensus {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11625}. Puasa pada Hari Arafat dianjurkan bagi mereka yang bukan peziarah, dan mayoritas percaya bahwa puasa ini menebus dosa kecil, bukan dosa-dosa besar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11625} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11626}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mendefinisikan sepuluh hari Dhu al-Hijjah sebagai hari yang dihitung dari hari pertama Dhu al-Hijjah hingga sepuluhnya. Kartu tersebut menyebutkan pendapat kedua bahwa sembilan malam adalah hingga Hari Arafah, dan mengatakan bahwa itu adalah hari mulia dan disukai di mana perbuatan digandakan dan disarankan untuk berusaha dalam berbagai tindakan ibadah. Pendapat kedua membenarkan bahwa aturan khusus seperti berpuasa, memasuki ihram saat Haji, dan tidak mencukur rambut berkaitan dengan sembilan hari, dan bahwa menamainya sepuluh adalah masalah preferensi {cite:islamenc 105/1679}.

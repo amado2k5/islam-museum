@@ -2,10 +2,10 @@
 id: person/ibn-al-khurasani-abu-al-izz-muhammad-ibn-muhammad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-khurasani-abu-al-izz-muhammad-ibn-muhammad.md}
 ---
+## Ringkasan
+Abu al-'Izz Muhammad ibn Muhammad ibn Mawahib, yang dikenal sebagai Ibn al-Khurasani, adalah seorang ahli tata bahasa, penyair prosodik, dan penulis. Ensiklopedia Tokoh Ulama dan Sastrawan menyebutkan bahwa ia lahir pada tahun 494 H (1100 M) dan meninggal pada 576 H (1180 M). {cite:mawsuat-a3lam-ulama-adaba}
 
-## Overview
-Abu al-Izz Muhammad ibn Muhammad ibn Mawahib, known as Ibn al-Khurasani, a grammarian, prosodist, poet and writer. The *Mawsu'at A'lam al-Ulama' wa al-Udaba'* says that he was born in 494 AH (1100 CE) and died in 576 AH (1180 CE). {cite:mawsuat-a3lam-ulama-adaba}
-
-The sources mention only some of his teachers. The rest needs an additional source.
+Sumber hanya menyebutkan beberapa gurunya. Selain itu, diperlukan sumber tambahan.

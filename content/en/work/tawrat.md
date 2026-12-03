@@ -2,17 +2,18 @@
 id: work/tawrat
 lang: en
 source_lang: ar
-translators: ["Devin, draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tawrat.md}
 ---
 
-## Summary
-The Tawrāt in Islamic conception is the book revealed to Mūsā; Aḥmad Amīn calls it "the most important source of Jewish culture," noted in the Qur'an and described as a book of guidance and light {cite:duha-islam p.298}.
+## Ringkasan
+Taurat dalam Konsepsi Islam adalah kitab yang diwahyukan kepada Musa; Ahmed Amin menggambarkannya sebagai "sumber terpenting budaya Yahudi," dan disebutkan dalam Al-Qur'an serta digambarkan sebagai kitab pedoman dan cahaya {cite:duha-islam p.298}.
 
-## The Torah in Qur'an and hadith
-Ahmad Amin notes that the Qur'an spells out certain rulings that occur in the Torah, such as retaliation, and that the hadiths referred to it and mentioned some of its rulings {cite:duha-islam p.299}. In his chapter on Jewish culture he reviews the Torah's divisions, order and dating among modern scholars, setting it beside the other revealed books in the Islamic imagination {cite:duha-islam p.303}.
+## Taurat dalam Al-Qur'an dan Hadis
+Ahmed Amin mencatat bahwa Al-Qur'an secara eksplisit menyatakan beberapa aturan yang disebutkan dalam Taurat, seperti pembalasan, dan bahwa hadis merujuk pada aturan tersebut dan beberapa putusan mereka {cite:duha-islam p.299}. Dalam babnya tentang budaya Yahudi, ia meninjau bagian-bagian Taurat, susunannya, dan sejarah komposisinya menurut para sarjana modern, merujuk pada kitab-kitab wahyu lain dalam kesadaran Islam {cite:duha-islam p.303}.
 
-## For young visitors
-The Torah is the scripture of the People of the Book revealed to the prophet Musa; the Qur'an affirms it was sent down and speaks of changes that entered it.
+## Untuk pengunjung muda
+Taurat, Kitab Umat dalam Kitab, diwahyukan kepada Nabi Musa; Al-Qur'an mengakui bahwa ia telah diwahyukan dan berbicara tentang perubahan yang telah terjadi padanya.
 
-## Research notes
-- Text from the harvested Ḍuḥā l-Islām of Aḥmad Amīn (Hindawi edition): the Jewish-culture chapter, pp. 298–306. The modern encyclopedist treats the Torah as a historian, not an exegete; his Qur'an and hadith references mark the Islamic conception rather than quoting it verbatim. The card also files a tafsīr source (Tanzil Qur'an) not yet read independently; this page rests on Ahmad Amin's cited passage alone.
+## Catatan untuk Peneliti
+- Teks dari panen korban Islam oleh Ahmed Amin (salinan Hindawi): Bab tentang Budaya Yahudi, hlm. 298–306. Penulis Ensiklopedia Budaya Modern memperlakukan Taurat sebagai sejarawan, bukan sebagai penjelas; tempat-tempat dalam Al-Qur'an dan Hadis adalah referensi pada konsep Islam, bukan teks yang ditransmisikan secara verbatim. Kartu tersebut juga mencantumkan sumber interpretasi (wahyu Al-Qur'an) yang belum ia baca secara mandiri; di sini cukup dengan posisi Ahmed Amin yang terdokumentasi di halaman tersebut.

@@ -2,23 +2,24 @@
 id: concept/tawfiq-wal-khidhlan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tawfiq-wal-khidhlan.md}
 ---
-## Summary
-Sheikh Omar Abdelkafy defines tawfiq (divine success) as God not leaving the servant to himself, and khidhlan (abandonment) as God leaving him to himself. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 01:31:30}
+## Ringkasan
+Sheikh al-Tawfiq mendefinisikannya sebagai tidak mempercayakan Tuhan kepada hamba dengan dirinya sendiri, dan ia mendefinisikan penelantaran sebagai ketika Tuhan meninggalkan hamba di antara dirinya dan dirinya sendiri. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 01:31:30}
 
-## Every good and every evil
-The Sheikh says that every good that reaches the servant is by God's tawfiq to him, and every evil by His khidhlan. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 01:31:30}
+## Baik dan jahat antara keberhasilan dan kekecewaan
+Sheikh berkata bahwa setiap kebaikan yang sampai kepada hamba adalah karena rahmat Allah, dan setiap kejahatan adalah akibat penelantaran hamba. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 01:31:30}
 
-## A supplication against being left to oneself
-The Sheikh mentions a supplication attributed to the Prophet in which the one who prays asks not to be left to himself even for the blink of an eye. He says the self is weak and inclined to desire. The text of the supplication is not reproduced here. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 01:31:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 01:32:00}
+## Doa untuk tidak bergantung pada diri sendiri
+Sheikh menyebutkan sebuah permohonan yang dikaitkan dengan Nabi di mana ia meminta pemohon agar tidak bergantung pada dirinya sendiri bahkan sekejap, dan ia mengatakan bahwa jiwa lemah dan cenderung pada hasrat, dan teks permohonan tidak disampaikan di sini. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 01:31:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 01:32:00}
 
-## God's tawfiq to whom He loves
-The Sheikh says that when God loves a person, He sows the seed of tawfiq in the soil of his heart, then waters it with hope and fear (needs_source: the watering phrase is garbled in the transcript). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:11:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:12:00}
+## Keberhasilan Tuhan bagi mereka yang mencintai-Nya
+Sheikh berkata: Ketika Tuhan mengasihi seorang hamba, Dia menanam benih kesuksesan di tanah hatinya, lalu menyiramnya dengan harapan dan kekaguman. ⁦(needs_source: عبارة السقي مضطربة في النسخة المفرغة)⁩. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:11:30} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep09 00:12:00}
 
 :::perspectives
-- **Sunni view: not yet sourced**: not yet attributed.
-- **speaker's view (Omar Abdelkafy)**: The Sheikh says that every good is by God's tawfiq and every evil by His khidhlan. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 01:31:30}
-- **academic view: not yet sourced**: not yet attributed.
-- **other view: not yet sourced**: not yet attributed.
+- **Ahl al-Sunnah: Belum disebutkan sumbernya**: Belum diatribusikan.
+- **pandangan pembicara (Omar Abdelkafy)**: Sheikh berkata bahwa segala kebaikan adalah melalui rahmat Tuhan dan setiap kejahatan adalah dengan meninggalkan-Nya. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 01:31:30}
+- **Pandangan akademik: belum ditentukan**: لم يُنسب بعد.
+- **Tampilan lain: belum ditentukan sumber**: لم يُنسب بعد.
 :::

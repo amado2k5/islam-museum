@@ -2,23 +2,24 @@
 id: event/uthman-iqta-grants
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/uthman-iqta-grants.md}
 ---
-## Overview
-Al-Baladhuri relates from Musa ibn Talha that [[person/uthman-ibn-affan|Uthman ibn Affan]] was the first to grant lands in Iraq as fiefs, from the properties of Khosrow and the land of the exiles. {cite:futuh-buldan-maarif-1407 p.381-382}
+## Ringkasan
+Al-Baladhuri menceritakan dari Musa ibn Talhah bahwa [[person/uthman-ibn-affan|Othman bin Affan]] Yang pertama menebang tanah di Irak, dari Sawwafi Kisra dan tanah komunitas. {cite:futuh-buldan-maarif-1407 p.381-382}
 
-## Those granted
-- [[person/talha-ibn-ubaydullah|Talha]]: al-Nashastaj.
-- [[person/khabbab-ibn-al-aratt|Khabbab ibn al-Aratt]]: Isbina, and Sa'bana was also mentioned to him.
-- [[person/jarir-ibn-abd-allah-al-bajali|Jarir ibn Abd Allah al-Bajali]]: land on the bank of the Euphrates.
-- [[person/abdullah-ibn-masud|Abd Allah ibn Mas'ud]]: land in al-Nahrayn.
-- [[person/ammar-ibn-yasir|Ammar ibn Yasir]]: Isbina.
-- [[person/khalid-ibn-urfuta|Khalid ibn Urfuta]]: land by the bath of A'yan.
-- [[person/usama-ibn-zayd|Usama ibn Zayd]]: land which he sold.
-- The report also names Wa'il ibn Hujr, Adi ibn Hatim, al-Ash'ath ibn Qays and Sa'd. {cite:futuh-buldan-maarif-1407 p.381-382}
+## Siapa yang memotong
+- [[person/talha-ibn-ubaydullah|Talha]]: Pati.
+- [[person/khabbab-ibn-al-aratt|Khabbab ibn Al-Art]]: Asbina, dan dia juga menyebut Sa'nab.
+- [[person/jarir-ibn-abd-allah-al-bajali|Jarir bin Abdullah Al-Bajali]]: mendarat di tepi Sungai Efrat.
+- [[person/abdullah-ibn-masud|Abdullah bin Masoud]]: mendarat di dua sungai.
+- [[person/ammar-ibn-yasir|Ammar bin Yasser]]: Espina.
+- [[person/khalid-ibn-urfuta|Khalid ibn Arfata]]: Tanah dekat Hammam A'ain.
+- [[person/usama-ibn-zayd|Osama bin Zaid]]: Tanah yang dia jual.
+- Wa'il ibn Hajar, Uday ibn Hatim, al-Ash'ath ibn Qays, dan Sa'd juga disebutkan. {cite:futuh-buldan-maarif-1407 p.381-382}
 
-The report names Isbina for both Ammar and Khabbab, and al-Nashastaj repeats for Talha. This is a difference in the report and it is not settled here.
+Novel ini menyebutkan nama 'Espina' untuk Ammar dan Khabbab, dan 'Nastastaj' diulang untuk Talha. Hal ini disebabkan oleh perbedaan dalam novel dan belum diputuskan di sini.
 
-Ibn Mas'ud and Sa'd used to give their lands to be worked for a third and a quarter. {cite:futuh-buldan-maarif-1407 p.381-382}
+Ibn Mas'ud dan Sa'd biasa memberikan tanah mereka untuk sepertiga dan seperempat. {cite:futuh-buldan-maarif-1407 p.381-382}
 
-The date falls in the caliphate of Uthman (24–35 AH), and the conversion is derived.
+Sejarah dalam Kekhalifahan Uthman (24-35 H), dan transformasi ini diturunkan.

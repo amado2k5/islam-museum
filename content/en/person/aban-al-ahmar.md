@@ -2,13 +2,14 @@
 id: person/aban-al-ahmar
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/aban-al-ahmar.md}
 ---
 ## Overview
-Aban ibn Uthman ibn Yahya ibn Zakariyya al-Lu'lu'i al-Bajali, by clientship, Abu Abdallah, known as al-Ahmar, was a scholar of reports and genealogies. Al-Zirikli describes him as Imami, that is a Twelver Shi'i; what follows should be read within that frame. The entry dates his death to about 200 AH, about 815 CE, and gives no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 27}.
+Ibn Uthman ibn Yahya ibn Zakariya al-Lu'uli al-Bijali, Abu Abdullah, known as al-Ahmar from the agent, was a scholar of authentic and genealogical traditions. Al-Zarqali describes him as an Imami, meaning a Twelver Shiite; the following should be read within this context. The anniversary of his death is dated to around the year 200 AH, around 815 AD, and the year of birth is not mentioned. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 27}.
 
-## Where he lived and who learned from him
-He was of Kufan origin and lived at times in Kufa and at times in Basra. Among those who took from him were Abu Ubayda Mamar ibn al-Muthanna and Abu Abdallah Muhammad ibn Sallam {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 27}.
+## Where did he live and who learned from him
+He was originally from Kufa and sometimes lived in Kufa and sometimes in Basra. Among those who studied from him were Abu Ubaidah Mu'ammar ibn al-Muthanna and Abu Abdullah Muhammad ibn Salam {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 27}.
 
-## His books
-Al-Zirikli names among his books al-Maghazi, on the reports of the beginning and the mission, the expeditions of the Messenger, the Saqifa and the apostasy wars {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 27}.
+## Books
+Al-Zarkali mentions, among his books the Maghazi, reports of the Beginning and the Message, the campaigns of the Prophet, the Saqifa, and the Wars of Apostasy {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 27}.

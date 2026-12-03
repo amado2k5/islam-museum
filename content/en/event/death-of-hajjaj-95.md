@@ -2,15 +2,16 @@
 id: event/death-of-hajjaj-95
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-hajjaj-95.md}
 ---
 ## Overview
-[[person/al-hajjaj-ibn-yusuf|al-Hajjaj ibn Yusuf]] died in 95 AH at Wasit, aged fifty-four. His governorship over the people lasted twenty years, according to Bakr's book. {cite:bakr-umayyad-state-1134715 p. 245}
+[[person/al-hajjaj-ibn-yusuf|Al-Hajjaj bin Yusuf]] Ia meninggal pada tahun 95 AH di Wasit pada usia lima puluh empat tahun. Pemerintahannya atas rakyat berlangsung dua puluh tahun, menurut Kitab Bakr. {cite:bakr-umayyad-state-1134715 p. 245}
 
-## What the book reports
-The book says that the number he had killed by execution was a hundred and twenty thousand, besides those who died in his armies and wars. It says that when he died fifty thousand men and thirty thousand women were in his prisons. {cite:bakr-umayyad-state-1134715 p. 245-246} These are figures the book transmits, and they are not checked elsewhere in it. It also says that he did not live after the killing of Sa'id ibn Jubayr more than fifteen nights. {cite:bakr-umayyad-state-1134715 p. 243}
+## Apa yang Disebutkan dalam Buku
+Buku itu menyatakan bahwa jumlah yang tewas akibat eksekusi adalah seratus dua puluh ribu, selain mereka yang gugur dalam tentara dan perangnya. Buku itu mengatakan bahwa saat ia meninggal, ada lima puluh ribu pria dan tiga puluh ribu wanita di penjaranya. {cite:bakr-umayyad-state-1134715 p. 245-246} Ini adalah angka yang dilaporkan oleh buku tersebut, yang belum diverifikasi di tempat lain. Ia juga mengatakan bahwa ia tidak hidup lebih dari lima belas malam setelah Sa'id bin Jubayr dibunuh. {cite:bakr-umayyad-state-1134715 p. 243}
 
-## The effect of the news
-al-Sallabi says that news of his death reached Qutayba in Shawwal 95 AH, after the conquest of al-Shash and Farghana, and he was grieved at his death because of the support he had received from him. {cite:salabi-umayyad-state-2020 p.94}
+## Dampak Berita
+Al-Salbi mengatakan bahwa kabar kematiannya sampai ke Qutaibah pada Shawwal 95 H, setelah penaklukan Al-Shaw dan Al-Farghana, dan ia merasa sedih atas dukungan yang diterimanya darinya. {cite:salabi-umayyad-state-2020 p.94}
 
-The place of death is [[place/wasit|Wasit]].
+Tempat kematian adalah [[place/wasit|Bukankah begitu?]].

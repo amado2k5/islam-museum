@@ -2,14 +2,15 @@
 id: event/abdallah-ibn-sawar-qiqan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abdallah-ibn-sawar-qiqan.md}
 ---
 ## Overview
-In the time of Mu'awiya, Abd Allah ibn Amir appointed [[person/abdallah-ibn-sawar|Abd Allah ibn Sawar al-Abdi]] over the frontier of India; it is said that Mu'awiya himself appointed him. He raided al-Qiqan and took booty, then went to Mu'awiya, presented him with Qiqani horses, and stayed with him. {cite:futuh-buldan-maarif-1407}
+Selama masa pemerintahan Muawiya, Abdullah bin Amir diangkat [[person/abdallah-ibn-sawar|Abdullah bin Suwar Al-Abdi]] melintasi perbatasan India; konon Muawiya sendiri adalah salah satu matanya sendiri. Ia menyerang Qayqan dan mengambil rampasan, lalu pergi ke Muawiya dan membawa kuda Qayqani untuknya, dan tinggal bersamanya. {cite:futuh-buldan-maarif-1407}
 
-He then returned to [[place/qiqan|al-Qiqan]], and they called the Turks to their aid against him, and they killed him. {cite:futuh-buldan-maarif-1407}
+Kemudian ia kembali ke [[place/qiqan|Puyuh]], dan memanggil orang Turki untuk membantunya dan membunuhnya. {cite:futuh-buldan-maarif-1407}
 
-## His generosity
-The account says he was generous: no one lit a fire in his camp except him. One night he saw a fire and asked about it. He was told it was for a woman in childbirth, for whom a sweet dish (khabis) was being made. He ordered that people be fed khabis for three days. {cite:futuh-buldan-maarif-1407}
+## Tanaman Sulur
+Cerita mengatakan dia murah hati: tidak ada yang menyalakan api di perkemahannya kecuali dirinya. Suatu malam, dia melihat api dan bertanya tentang api itu. Dia diberitahu bahwa api itu milik seorang wanita yang sedang melahirkan, dan dia sedang menyiapkan hidangan manis (khabi) untuknya. Dia memerintahkan agar orang-orang diberi makan roti selama tiga hari. {cite:futuh-buldan-maarif-1407}
 
-Needs an additional source: the data file gives no date for the event.
+Memerlukan sumber tambahan: File data tidak menentukan tanggal peristiwa.

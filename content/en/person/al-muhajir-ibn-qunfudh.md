@@ -2,7 +2,8 @@
 id: person/al-muhajir-ibn-qunfudh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-muhajir-ibn-qunfudh.md}
 ---
-## Summary
-al-Muhajir ibn Qunfudh ibn Umayr, a Qurashi of the Taym clan and a Companion. Some say his name was Amr; the title al-Muhajir is said to come from the Prophet's remark when he came to him. Some say he embraced Islam on the day of the conquest of Mecca, settled in Basra and died there. He narrated from the Prophet; Abu Sasan Hussayn ibn al-Mundhir narrated from him. Abu Dawud, al-Nasa'i and Ibn Majah record him. Dates not given. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13368}
+## Ringkasan
+Al-Muhajir ibn Qunfudh ibn Umair al-Qurashi al-Taymi, a companion of the Prophet, was said to be named Amr, and he was nicknamed al-Muhajir because he came to the Messenger of Allah and said this was a true emigrants. It is also said he embraced Islam on the day of the conquest of Mecca, settled in Basra, and died there. [eos]He narrated from the Prophet, and Abu Sasan Husayn ibn al-Mundhir narrated from him. Abu Dawood, al-Nasa'i, and Ibn Majah narrated from him. [eos](?-?) [eos]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13368}

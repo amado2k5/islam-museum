@@ -2,10 +2,12 @@
 id: source/jami-al-tirmidhi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/jami-al-tirmidhi.md}
 ---
-## Overview
-Al-Jami' al-Kabir (Sunan al-Tirmidhi) by Abu Isa Muhammad ibn Isa ibn Sawra al-Tirmidhi (202–275 AH), Maktaba al-Rashidiyya edition, Delhi, India. Primary source, book, in Arabic.
+
+## Ikhtisar
+"Al-Jami' al-Kabir (Sunan al-Tirmidhi)" — al-Tirmidhi, Perpustakaan al-Rashidiyya, Delhi, India. Sumber primer — Buku — dalam bahasa Arab. Jami' al-Tirmidhi oleh Abu Isa Muhammad ibn Isa ibn Surah al-Tirmidhi (202–275 H); Edisi Perpustakaan Al-Rashidiyya, Delhi, India.
 
 ## Reliance on it
-This source is cited in 13 museum records.
+Sumber ini dikutip dalam 13 catatan museum.

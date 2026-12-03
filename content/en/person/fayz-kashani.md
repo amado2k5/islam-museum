@@ -2,27 +2,28 @@
 id: person/fayz-kashani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fayz-kashani.md}
 ---
 
-# Fayz Kashani
+# Al-Fayd al-Kashani
 
-Muhammad ibn Murtada ibn Mahmud al-Kashani (1598–1680), known as Muhsin and by his pen-name Fayz, was a jurist, traditionist, exegete, philosopher and mystic of Safavid Persia, and one of the most prolific authors of the seventeenth-century Islamic world.
+Muhammad ibn Murtada ibn Mahmoud al-Kashani (1598–1680 M), dikenal sebagai Mohsen dan dijuluki al-Fayd, adalah seorang ahli hukum, ulama hadis, penafsir, filsuf, dan Sufi dari Persia Safawiyah, serta salah satu ulama paling produktif pada abad ketujuh belas M.
 
-## Life
+## Kehidupannya
 
-He was born at Kashan on 14 Safar 1007 / 15 September 1598, the son of the scholar Shah Murtada, and was raised between Kashan and Qom. At twenty he went to Isfahan, then travelled to Shiraz, where he studied under Sayyid Majid Bahrani, and returned to Isfahan to join the circles of Shaykh Baha'i and to study philosophy under Mir Damad. After the hajj he settled at Qom, where Mulla Sadra taught him for eight years and gave him his daughter in marriage — Fayz became, with Abd al-Razzaq Lahiji, one of the two great transmitters of Sadra's school. In later life he taught at the Molla Abd-Allah madrasa in Isfahan and led the Friday prayer there. He died at Kashan on 22 Rabi' II 1091 / 22 May 1680 and was buried in a cemetery he had himself bought and endowed. Among his students was Qadi Sa'id al-Qummi, the philosopher of the Qom school.
+Ia lahir di Kashan pada tanggal 14 Safar 1007 H, yang bertepatan dengan 15 September 1598 M. Ayahnya, seorang cendekiawan Shah Murtada, tumbuh di antara Kashan dan Qom. Pada usia dua puluh tahun, ia pergi ke Isfahan, kemudian ke Shiraz untuk belajar di bawah bimbingan Sayyid Majid al-Bahrani. Ia kembali ke Isfahan, bergabung dengan lingkaran Sheikh al-Baha'i, dan belajar filsafat di bawah Mir Damad. Setelah ibadah haji, ia menetap di Qom, di mana Mulla Sadra mengajarinya selama delapan tahun, menikahkan putrinya, dan bersama Abdul Razzaq al-Lahiji, ia menjadi salah satu penyalur paling menonjol dari aliran Sadra. Di tahun-tahun terakhirnya, ia belajar di Sekolah Mulla Abdullah di Isfahan dan memimpin salat Jumat di sana. Ia meninggal di Kashan pada tanggal dua puluh dua Rabi' al-Thani 1091 H, yang bertepatan dengan 22 Mei 1680 M, dan dimakamkan di sebuah pemakaman yang ia beli dan berikan sebagai wasiat. Di antara murid-muridnya adalah Qadi Saeed Qomi, seorang filsuf dari aliran Qom.
 
-## Works and thought
+## Karya dan Pemikirannya
 
-A documented bibliography counts 122 works in more than 550,000 lines, about forty of them published; the Arabic article puts the total close to 200, and both counts are kept here. His best-known book is al-Wafi, a vast compendium of the Imami hadith corpus. Beside it stand Tafsir al-Safi, a Qur'an commentary drawn from the Imams' reports; al-Mahajja al-bayza, a reworking of al-Ghazali's Ihya' in an Imami frame; 'Ayn al-yaqin on theology; Mafatih al-shara'i' on law; and the mystical Kalimat maknuna. He also left some 20,000 verses of poetry and an autobiography, Sharh al-Sadr.
+Sebuah studi bibliografi yang terdokumentasi mencatat karyanya sebanyak 122 buku dalam lebih dari 550.000 baris, di mana sekitar empat puluh telah diterbitkan; artikel Arab memperkirakan jumlahnya sekitar dua ratus, keduanya disimpan di sini. Buku terkenalnya adalah "Al-Wafi," sebuah ensiklopedia luas tentang hadis Imani. Di sampingnya terdapat "Tafsir Al-Safi," yang didasarkan pada narasi para Imam, "Al-Mahjah Al-Bayda," sebuah perumusan ulang dari "Ihya Ulam al-Din" karya Al-Ghazali dalam kerangka Imami, "Ain al-Yaqin" dalam teologi, "Mafatih al-Shara'i" dalam fiqh, dan "Kata-Kata Tersembunyi" dalam Sufisme. Ia memiliki sekitar dua puluh ribu bait puisi dan otobiografi berjudul "Sharh al-Sadr."
 
-His method was Akhbari: in law and doctrine he rested on the transmitted reports of the Imams rather than on ijma' or independent reasoning, and several of his positions drew criticism in his lifetime — his rulings on the impurity of non-Muslims, his permissive view of music, and his opinion that prayer need not be performed in Arabic. The Arabic article also records the debates around his sympathy for wahdat al-wujud and his view that hell is not eternal.
+Pendekatannya berorientasi pada berita: ia mendasarkan yurisprudensi dan kepercayaannya pada narasi yang disampaikan oleh para Imam, bukan pada konsensus atau alasan yang beralun. Beberapa posisinya mendapat kritik dari sezamannya, termasuk pandangannya tentang ketidakmurnian non-Muslim, izinnya bernyanyi, dan pernyataannya bahwa shalat tidak wajib dalam bahasa Arab. Artikel Arab juga menyebutkan perdebatan tentang kecenderungannya terhadap kesatuan keberadaan dan klaimnya bahwa api tidak akan padam.
 
-## Faith
+## sekte
 
-His affiliation is documented in the sources' own words as Twelver Shi'i (Imami): the English article introduces him as an "Akhbari Twelver Shi'i", the Arabic article calls him a Shi'i Imami scholar, and Encyclopaedia Iranica's companion articles place him among the leading moderate Akhbaris within Imamite Shi'ism. The card records shia-twelver on that basis, with his Akhbari orientation stated above.
+Afiliasinya didokumentasikan oleh sumber-sumber sebagai Syiah Dua Belas (Imami): artikel bahasa Inggris menggambarkannya sebagai 'Akhbari Syiah Dua Belas,' artikel Arab menyebutnya cendekiawan Syiah Dua Belas, dan artikel Ensiklopedia Iran yang menyertainya menganggapnya sebagai salah satu tokoh berita moderat terkemuka dalam Syiah Dua Belas. Berdasarkan hal ini, kartu tersebut dicatat sebagai 'Syiah Dua Belas' dengan pernyataan orientasi beritanya di atas.
 
-## Sources and method
+## Sumber dan Metodologi
 
-This page rests on the English and Arabic Wikipedia articles, read in full and registered as sources for the card, and on Hamid Algar's Encyclopaedia Iranica entry, whose bibliography was retrieved in session (the article's narrative text could not be retrieved, and nothing rests on it alone). Al-Zirikli's al-A'lam is kept as an unread pointer from the earlier draft card. The Arabic article's infobox contradicts its own text on the birth date and birthplace (24 Safar 1007; Qom) and was not followed.
+Halaman ini didasarkan pada artikel Wikipedia berbahasa Inggris dan Arab, yang telah dibaca sepenuhnya dan dicatat sebagai dua sumber untuk kartu tersebut, serta pada entri untuk Ensiklopedia Iran oleh Hamid Algar, yang bibliografinya saya ambil dalam sesi ini (teks entri narasi tidak diambil, sehingga tidak ada yang dibangun hanya dari situ). "Al-A'lam" karya Al-Zarkali mempertahankan indeks yang belum dibaca dari kartu utama sebelumnya. Adapun infobox artikel Arab, isinya bertentangan dengan tanggal dan tempat lahir (24 Safar 1007 AH; Qom), dan tidak diikuti.

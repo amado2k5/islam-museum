@@ -1,15 +1,23 @@
 ---
 id: event/battle-bir-uqba-943
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/battle-bir-uqba-943.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-03j", source: "source/dawlat-uthmaniyya-salabi, pp. 221-222" }
 ---
 ## موجز
-هزيمة الملك الواطسي [[person/ahmad-al-wattasi|أحمد]] أمام سعد قرب وادي العبيد في عام 943 ه / 1536 م {cite:dawlat-uthmaniyya-salabi p. 221}.
+يذكر الصلابي أن الملك [[person/ahmad-al-wattasi|أحمد الوطاسي]] لقي هزيمة سنة 943هـ/1536م من السعديين في موقعة بير عقبة قرب وادي العبيد. {cite:dawlat-uthmaniyya-salabi p. 221}
+ويعزو الهزيمة إلى تخلي قبائل الخلوط التي كادت تكون القوة الأمامية للجيش الوطاسي، ونشرها الفوضى في سائر الجيش. {cite:dawlat-uthmaniyya-salabi p. 221}
 
-## المعركة
-تخلت قبائل الخلوت، التي شكلت خط الجبهة له، عن جيش الواتسيد، مما نشر الفوضى في جميع أنحاء الجيش {cite:dawlat-uthmaniyya-salabi p. 221}.
+## الخبر
+يقول الكتاب إن هذه الهزيمة قربت أحمد الوطاسي من [[place/portugal|البرتغال]]، لشعوره بانشغال العثمانيين في حروبهم ضد الأسبان، وإنه وقع معهم معاهدة لمدة أحد عشر عاما. {cite:dawlat-uthmaniyya-salabi p. 221}
+ويذكر أن المعاهدة تقضي بوضع المغاربة المقيمين في ضواحي [[place/asilah|أصيلة]] وطنجة والقصر الصغير تحت السلطة القضائية لملك [[place/fez|فاس]]، وأنها تجيز لرعايا الملك الوطاسي المتاجرة بحرية داخل تلك المناطق باستثناء تجارة الأسلحة والبضائع المحظورة. {cite:dawlat-uthmaniyya-salabi p. 221}
+وفي الصفحة التالية يذكر أن البرتغاليين بعثوا وفدا إلى مراكش للتفاوض مع [[person/ahmad-al-araj-al-sadi|أحمد الأعرج السعدي]]، وأنه استجاب لأنه كان في حاجة إلى تنظيم أمور دولته الناشئة، سيما بعد الانتصارات التي حققها ضد خصومه الوطاسيين في موقعة بير عقبة. {cite:dawlat-uthmaniyya-salabi p. 222}
+ويضيف أن البرتغاليين اتفقوا مع السعديين على هدنة في 25 ذي القعدة 944هـ/25 أبريل 1537م لمدة ثلاث سنوات، وإن هدفهم من التقرب إلى الوطاسيين والسعديين كان الحيلولة دون تعاون حقيقي بين العثمانيين والوطاسيين والسعديين. {cite:dawlat-uthmaniyya-salabi p. 222}
 
-## التأثير
-قربت هذه الهزيمة أحمد الوطاسي من البرتغاليين، مما أدى إلى اتفاق لمدة أحد عشر عاما يضع المغاربة الذين يعيشون في ضواحي أسيلة وطنجة وقصر أصغر تحت سلطة ملك فاس ويحظر شراء الغنائم التي أخذتها السفن العثمانية والفرنسية من المغاربة {cite:dawlat-uthmaniyya-salabi p. 221-222}.
+## ما يقوله الصلابي وما لا يقوله
+لا يذكر النص أعدادا ولا قائدا ميدانيا ولا تفاصيل عن سير القتال في بير عقبة. {cite:dawlat-uthmaniyya-salabi p. 221}
+ولا يذكر أي دور عثماني في المعركة، بل يذكر العثمانيين منشغلين بحروبهم ضد الأسبان، وإنما ذكرهم لبيان سبب تقرب أحمد الوطاسي من البرتغال. {cite:dawlat-uthmaniyya-salabi p. 221}
+والبطاقة تقول إن قبائل الخلوط كانت القوة الأمامية، والنص يقول إنها كادت تكون القوة الأمامية. {cite:dawlat-uthmaniyya-salabi p. 221}
+وتنسب البطاقة المعركة إلى عهد سليمان القانوني، والنص لا يسمي السلطان العثماني في هذا الخبر. {cite:dawlat-uthmaniyya-salabi p. 221}
+ويكتب النص اسم الموقعة «بير عقبة» بالياء، والبطاقة تكتبها «بئر عقبة». {cite:dawlat-uthmaniyya-salabi p. 221}

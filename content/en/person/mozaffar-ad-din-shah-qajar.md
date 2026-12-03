@@ -2,25 +2,26 @@
 id: person/mozaffar-ad-din-shah-qajar
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mozaffar-ad-din-shah-qajar.md}
 ---
 
-# Mozaffar ad-Din Shah Qajar
+# Mozaffar al-Din Shah Qajar
 
 ## Summary
-Mozaffar ad-Din Shah Qajar (23 March 1853 – January 1907) was the fifth shah of the Qajar dynasty, reigning from 1 May 1896 until his death. After thirty-five years as crown prince, mostly spent governing Azerbaijan, he inherited a state strained by debt and concessions; his reign is remembered for the D'Arcy oil concession of 1901 and, above all, for the constitution he granted in December 1906 under the pressure of the Constitutional Revolution, days before he died. {cite:wikipedia-mozaffar-ad-din-shah-qajar-en}
+Muzaffar al-Din Shah Qajar (23 Maret 1853 – Januari 1907) adalah Shah kelima dari dinasti Qajar, memerintah dari 1 Mei 1896 hingga kematiannya. Setelah tiga puluh lima tahun sebagai putra mahkota, sebagian besar waktu ia habiskan sebagai gubernur Azerbaijan, ia mewarisi negara yang dibebani dengan utang dan hak istimewa; masa pemerintahannya dikenang karena hak istimewa sekolah minyak pada tahun 1901, dan terutama karena konstitusi yang diberikan pada Desember 1906 di bawah tekanan Revolusi Konstitusional, hanya beberapa hari sebelum kematiannya. {cite:wikipedia-mozaffar-ad-din-shah-qajar-en}
 
-The day of his death is split across the sources: the current English article gives 8 January 1907, Wikidata carries 3, 6 and 9 January from different references, and his son's reign is dated from 3 January. This record follows 3 January, with the whole split stated. {cite:wikidata-mozaffar-ad-din-shah-qajar} {cite:wikipedia-mozaffar-ad-din-shah-qajar-en}
+Tanggal kematiannya dibagi ke berbagai sumber: artikel bahasa Inggris saat ini mencantumkan 8 Januari 1907, dan Wikidata memuat 3, 6, dan 9 Januari dari berbagai referensi, serta menandatangani masa pemerintahan putranya mulai 3 Januari. Catatan ini mengikuti 3 Januari dengan seluruh pembagian disebutkan. {cite:wikidata-mozaffar-ad-din-shah-qajar} {cite:wikipedia-mozaffar-ad-din-shah-qajar-en}
 
-## Crown prince
-He was born at Tehran, the fourth son of Naser al-Din Shah and Shokouh al-Saltaneh. Named crown prince in 1861, he governed Azerbaijan from Tabriz for most of the thirty-five years he waited for the throne — a long apprenticeship in the province that was the heir's customary appanage, during which his father toured Europe three times and was assassinated in 1896. {cite:wikipedia-mozaffar-ad-din-shah-qajar-en}
+## Putri Mahkotanya
+Ia lahir di Teheran dan merupakan putra keempat dari Naser al-Din Shah dari Kesultanan. Ia diangkat menjadi putra mahkota pada tahun 1861 dan memerintah Azerbaijan dari Tabriz selama sebagian besar tiga puluh lima tahun masa jabatannya, dalam pelatihan panjang untuk memerintah wilayah tersebut, yang merupakan kekuasaan feodal biasa bagi pewaris takhta, sementara ayahnya melakukan perjalanan keliling Eropa tiga kali hingga ia dibunuh pada tahun 1896. {cite:wikipedia-mozaffar-ad-din-shah-qajar-en}
 
-## Reign
-His reign was marked by royal extravagance against inadequate revenue. To fund his own European journeys he took two large loans from Russia, and in 1901 he signed the D'Arcy concession, granting William Knox D'Arcy the oil rights over most of Persia for sixty years — the grant from which the country's oil industry descends. Public anger mounted as further concessions and monopolies were sold to European interests. {cite:wikipedia-mozaffar-ad-din-shah-qajar-en}
+## Perjanjian
+Masa pemerintahannya ditandai dengan kemewahan kerajaan sebagai imbalan atas pendapatan yang tidak memadai. Ia membiayai perjalanan Eropanya dengan dua pinjaman besar dari Rusia, dan pada tahun 1901 ia menandatangani konsesi Darcy, memberikan hak minyak kepada William Knox Darcy atas sebagian besar Persia selama enam puluh tahun, sebuah hibah yang menjadi dasar industri minyak negara itu. Kemarahan rakyat meningkat dengan penjualan lebih banyak hak istimewa dan monopoli kepada kepentingan Eropa. {cite:wikipedia-mozaffar-ad-din-shah-qajar-en}
 
-## The constitution and death
-In 1905–06 the protests of merchants, clergy and reformers swelled into the Constitutional Revolution. Taken ill and pressed by a general strike and sanctuary-taking crowds, the Shah conceded a National Consultative Assembly in the summer of 1906 and signed the Fundamental Law at the end of December 1906; he died days later, of a heart attack, in Tehran, and was buried in the Imam Hussein Shrine at Karbala. The slogan Adl-e Mozaffar, "the Justice of Mozaffar", inscribed on the Baharestan Palace, honoured him for the grant. His son Mohammad Ali Shah succeeded him — and set about undoing his work. {cite:wikipedia-mozaffar-ad-din-shah-qajar-en} {cite:wikidata-mozaffar-ad-din-shah-qajar}
+## Konstitusi dan Kematiannya
+Pada tahun 1905-06, protes oleh pedagang, ulama, dan reformis meningkat menjadi revolusi konstitusional. Shah, yang sakit parah dan didorong oleh pemogokan umum serta kerumunan pengungsi ke makam, turun tahta dari Dewan Konsultatif Nasional pada musim panas 1906 dan menandatangani Undang-Undang Dasar pada akhir Desember 1906; ia meninggal beberapa hari kemudian karena serangan jantung di Teheran dan dimakamkan di makam Imam Hussein di Karbala. Pemberiannya diabadikan dengan lambang "Adl Muzaffar" yang terukir di Istana Baharestan untuk menghormatinya. Ia digantikan oleh putranya Mohammad Ali Shah, yang mulai membatalkan tindakannya. {cite:wikipedia-mozaffar-ad-din-shah-qajar-en} {cite:wikidata-mozaffar-ad-din-shah-qajar}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

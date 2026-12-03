@@ -2,13 +2,14 @@
 id: concept/canon-boring-and-piercing-pain
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-boring-and-piercing-pain.md}
 ---
-## Summary
-The cause of boring pain is thick matter or wind confined between the layers of a hard, thick organ such as the colon, tearing it and passing through as if drilled; the cause of piercing pain is that same matter, held back at the time of its tearing {cite:canon-ibn-sina-print-v1 p.150}.
+## Ringkasan
+Penyebab rasa sakit adalah material tebal atau angin yang terperangkap di antara lapisan organ keras dan tebal seperti usus besar, merobek dan melewatinya seolah-olah tertusuk; penyebab rasa sakit adalah material yang sama yang terperangkap saat robek {cite:canon-ibn-sina-print-v1 p.150}.
 
-## Boring
-The cause of boring pain is thick matter or wind confined between the layers of a hard, thick organ, such as the body of the colon intestine; it keeps tearing it and passing through it, so that it feels as if drilled with a borer {cite:canon-ibn-sina-print-v1 p.150}.
+## membosankan
+Penyebab rasa sakit adalah bahan tebal atau angin yang terperangkap di antara lapisan organ yang sangat tebal, seperti tubuh usus besar; angin terus robek dan melewatinya, membuatnya terasa seperti dibor dengan alat bor {cite:canon-ibn-sina-print-v1 p.150}.
 
-## Piercing
-The cause of piercing pain is that very matter in such an organ, except that it is held back at the time it is tearing {cite:canon-ibn-sina-print-v1 p.150}.
+## Lubang
+Penyebab rasa sakit supranatural adalah bahan yang sama pada organ tersebut, tetapi tetap tertahan saat robekan {cite:canon-ibn-sina-print-v1 p.150}.

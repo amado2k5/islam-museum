@@ -2,10 +2,11 @@
 id: concept/mabadi-ilaj-al-ikhtilaj
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mabadi-ilaj-al-ikhtilaj.md}
 ---
-## Gradation of treatment
-Recurrent ikhtilaj is fomented with heated compresses; if it clears, well; if not, dissolving oils are used, beginning from the weaker toward the stronger; if it clears, well; if not, the laxative is given, and afterwards anointing the organ with warming drugs is kept up ⁦(the names of the oils and drugs and their reckoned properties are not carried)⁩ {cite:canon-ibn-sina-print-v2 p.160}
+## Gradien Pemrosesan
+Pencampuran berulang distimulasi dengan kompres panas; jika dibersihkan, halus; jika tidak dihilangkan, minyak terlarut digunakan, mulai dari yang paling lemah hingga yang paling kuat; jika disaring, halus; jika tidak dibersihkan, diberikan pencahar; kemudian organ ditelan dengan obat pemanas (jangan sebutkan nama minyak, obat, atau sifat yang telah dihitung). {cite:canon-ibn-sina-print-v2 p.160}
 
-## What is avoided, and the fann's close
-He does not take iced water, nor much wine, nor what is flatulent and cooling; its treatment approaches the treatment of its sisters, and with these words the book closes the speech on the postural disorders: as for the tumours, the solutions of continuity and the rest, they are deferred to the Fourth Book ⁦(the book's own closing of Fann 2)⁩ {cite:canon-ibn-sina-print-v2 p.160}
+## Hal yang harus dihindari, dan kipasnya dekat
+Ia tidak minum air es, tidak banyak anggur, juga tidak menggunakan gas atau pendingin; perlakuannya mirip dengan saudari-saudarinya. Dengan kata-kata ini, buku ini menutup wacana tentang gangguan postur: Adapun tumor, solusi kontinuitas, dan sisanya, ditunda ke buku keempat (kesimpulan dari buku khusus Van 2) {cite:canon-ibn-sina-print-v2 p.160}

@@ -2,19 +2,20 @@
 id: event/death-of-yazid-iii
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-yazid-iii.md}
 ---
 ## Overview
-[[person/yazid-ibn-al-walid|Yazid ibn al-Walid]], known as al-Naqis, died on the seventh of Dhu al-Hijja 126 AH, in the same year in which he had taken the caliphate. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
+[[person/yazid-ibn-al-walid|Yazid ibn al-Walid]], yang dikenal sebagai Al-Naqis, meninggal pada tanggal tujuh Dhu al-Hijjah 126 H, tahun yang sama ia mengambil alih kekhalifahan. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
 
-## The length of his caliphate and his age
-His caliphate was less than six months. al-Suyuti gives his age as thirty-five years, and it is also said forty-six. It is said that he died of plague. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
+## Durasi dan Usia Suksesinya
+Suksesinya berlangsung kurang dari enam bulan. Al-Suyuti disebutkan berusia tiga puluh lima tahun, dan juga dikatakan berusia empat puluh enam tahun. Ia dikatakan meninggal karena wabah. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
 
-## His title
-He was called al-Naqis (the Deficient) because he reduced the troops' stipends. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
+## Gelarnya
+Dinamakan Naqis karena menurunkan gaji tentara. {cite:tarikh-khulafa-minhaj-1434 p.408-409}
 
-## Dating
-The Gregorian date (around October 744 CE) is derived from the Hijri date. {cite:tarikh-khulafa-minhaj-1434 p.409}
+## Sejarah
+Tanggal Gregorian (sekitar Oktober 744 M) berasal dari kalender Hijriah. {cite:tarikh-khulafa-minhaj-1434 p.409}
 
 ## In Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] says Yazid ibn al-Walid died at Damascus ten nights before the end of Dhu al-Hijja, 126. {cite:tarikh-khalifa-umari-1985 p. 369}
+[[person/khalifa-ibn-khayyat|Khalifa bin Al-Khayyat]] Yazid ibn al-Walid mengatakan ia meninggal di Damaskus sepuluh malam sebelum berakhirnya Dhu al-Hijjah pada tahun 126. {cite:tarikh-khalifa-umari-1985 p. 369}

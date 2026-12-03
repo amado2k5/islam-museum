@@ -1,15 +1,16 @@
 ---
 id: person/awhadi
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/awhadi.md}
 ---
 
-## Life
-Rukn al-Din Awhadi was born about 680 AH (1281-2) at Maragha in Adharbayjan. He lived for many years in Isfahan, and the author of the Haft Iklim, for that reason, called him a native of that city. Little is known of his life, but there is scarcely any doubt that he died in 738 AH (1337-8), and he was buried at his birthplace, where his tombstone is still to be seen. {cite:encyclopaedia-of-islam-2 vol. 1 p. 813}
+## Kehidupannya
+Rukn al-Din al-Awhadi lahir sekitar tahun 680 H (1281-1282 M) di Maragha, Azerbaijan. Ia tinggal bertahun-tahun di Isfahan, sehingga penulis 'Haft Ghatqalim' percaya bahwa ia berasal dari sana. Tidak banyak yang diketahui tentang kehidupannya, tetapi hampir tidak diragukan lagi bahwa ia meninggal pada tahun 738 H (1337-1338 M) dan dimakamkan di tempat kelahirannya, tempat batu nisannya masih berdiri. {cite:encyclopaedia-of-islam-2 vol. 1 p. 813}
 
-## Patrons and the diwan
-He took his takhallus from the name of his master, Shaykh Awhad al-Din of Kirman. His diwan amounts to about ten thousand verses, some of them eulogies of his patrons, the Ilkhan Abu Sa'id and his vizier Ghiyath al-Din Muhammad, son of Rashid al-Din Fadl Allah. In one poem he attacks the pretensions of a contemporary poet called Salman (the entry is cut off at this point in the scan). As a poet he shows little originality, and most Persian critics rank him second-rate, because his diction is weak in places and much of his verse is laboured. {cite:encyclopaedia-of-islam-2 vol. 1 p. 813}
+## Ia dipuji dan koleksinya
+Ia mengambil nama gurunya Awhad al-Din al-Kurmani. Diwannya mencapai sekitar sepuluh ribu bait, beberapa di antaranya memuji para pelindungnya: Sultan al-Ikhkhani Abu Sa'id dan menterinya Ghiyath al-Din Muhammad ibn Rashid al-Din Fadlallah. Dalam salah satu puisinya, ia mengkritik klaim seorang penyair kontemporer bernama Salman (dan survei berakhir di titik ini). Puisinya kurang orisinal, dan sebagian besar kritikus Persia menganggapnya kelas dua karena kosakata yang lemah di beberapa tempat serta karena banyak puisinya bersifat affectatif. {cite:encyclopaedia-of-islam-2 vol. 1 p. 813}
 
-## The mathnawis
-His best work is in his mathnawis. The earlier, the Dah-nama, also called the Mantiq al-'ushshaq in some manuscripts, is ten letters from an imaginary lover to his mistress. It was dedicated in 706 AH (1306-7) to Wajih al-Din, grandson of Nasir al-Din of Tus. The longer and far better-known Jam-i Jam, the goblet of Jamshid, was written in 733 AH (1332-3) and dedicated to Ghiyath al-Din Muhammad. Like Sana'i's Hadiqat al-haqiqa, it covers the whole field of ethics, and its last part turns to the Sufi path. {cite:encyclopaedia-of-islam-2 vol. 1 p. 813}
+## Mathnaviyat
+Karya terbaik yang ia tulis dalam Masnavis-nya. Yang tertua adalah "Dahnama," yang dalam beberapa naskah disebut "Logika Para Kekasih," yang terdiri dari sepuluh surat dari kekasih imajiner kepada kekasihnya, didedikasikan pada tahun 706 H (1306-1307 M) kepada Wajih al-Din, cucu Nasir al-Din al-Tusi. Adapun "Jam Jam," lebih panjang dan jauh lebih terkenal, ditulis pada tahun 733 H (1332-1333 M) dan didedikasikan untuk Ghiyath al-Din Muhammad. Buku ini mirip dengan "Taman Kebenaran" karya Sana'i, mencakup seluruh bidang etika, dengan bagian akhirnya beralih ke tarekat Sufi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 813}

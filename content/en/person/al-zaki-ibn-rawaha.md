@@ -2,7 +2,8 @@
 id: person/al-zaki-ibn-rawaha
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-zaki-ibn-rawaha.md}
 ---
 ## Overview
-Al-Zaki b. Rawaha al-Mawsili (d. 622 — or 623 per Abu Shama); of the Ibn Rawaha house that endowed the Rawahiyya madrasas of Damascus and Aleppo, founded by al-Zaki Abu'l-Qasim Hibat Allah b. 'Abd al-Wahid b. Rawaha; buried at maqabir al-Sufiyya {cite:wafayat-ayan}.
+Al-Zaki ibn Rawaha al-Mawsili (wafat 622 H, dan beberapa mengatakan 623 menurut Abu Shama); berasal dari keluarga Ibn Rawaha, pendiri mazhab Rawahiyya di Damaskus dan Aleppo, yang didirikan oleh al-Zaki Abu al-Qasim Hibatullah ibn Abd al-Wahid ibn Rawaha; dimakamkan di pemakaman para Sufi. {cite:wafayat-ayan}.

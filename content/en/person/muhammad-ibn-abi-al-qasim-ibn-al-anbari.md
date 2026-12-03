@@ -2,11 +2,10 @@
 id: person/muhammad-ibn-abi-al-qasim-ibn-al-anbari
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-abi-al-qasim-ibn-al-anbari.md}
 ---
+## Ringkasan
+Abu Bakr Muhammad ibn Abi al-Qasim ibn Bashar al-Anbari. Seorang ahli bahasa, ahli tata bahasa, dan penyair narator, ia tumbuh dalam keluarga yang berpengetahuan di Anbar. Ia mempelajari hadis, berita, dan linguistik dari ayahnya. {cite:mawsuat-a3lam-ulama-adaba p.404-405}
 
-## Overview
-Abu Bakr Muhammad ibn Abi al-Qasim ibn Bashshar al-Anbari, a philologist, grammarian and transmitter of poetry, who grew up in a family of learning in al-Anbar. He took from his father the sciences of hadith, reports and language. {cite:mawsuat-a3lam-ulama-adaba p.404-405}
-
-## Dates
-He was born in 271 AH (884 CE) and died in 328 AH (940 CE), according to the encyclopaedia. {cite:mawsuat-a3lam-ulama-adaba p.404-405}
+Ia lahir pada tahun 271 H (884 M) dan meninggal pada tahun 328 H (940 M) menurut ensiklopedia tersebut. {cite:mawsuat-a3lam-ulama-adaba p.404-405}

@@ -2,13 +2,14 @@
 id: person/yusuf-al-sirafi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yusuf-al-sirafi.md}
 ---
 ## Overview
-Abu Muhammad Yusuf ibn Abi Sa'id al-Sirafi, a grammarian, philologist and transmitter of reports, the son of the famous [[person/al-sirafi|al-Sirafi]]. He took the lead in his father's assembly after his death, and succeeded him in what he had held. He completed his father's book "al-Iqna'", which had died before he finished it {cite:wafayat-ayan p.72-73}.
+Abu Muhammad Yusuf ibn Abi Sa'id al-Sirafi, ahli tata bahasa, ahli bahasa, dan reporter, Ibn al-Shahir [[person/al-sirafi|Serafik]]. Ia mengambil alih kepemimpinan dewan ayahnya setelah kematian ayahnya dan menggantikannya dalam apa yang dipegangnya. Ia menyelesaikan buku ayahnya "Al-Aqna," yang ia wafat sebelum menyelesaikannya {cite:wafayat-ayan p.72-73}.
 
-## His works
-He wrote books on explaining the verses in well-known books, among them "Sharh Abyat Kitab Sibawayh", "Sharh Abyat Islah al-Mantiq" and "Sharh Abyat Gharib al-Musannaf". al-Ma'arri relates that he had been a fat-seller, then left his shop and busied himself with learning until he excelled {cite:wafayat-ayan p.73}.
+## Karya-karyanya
+Ia menulis buku-buku yang menjelaskan ayat-ayat dalam buku-buku terkenal, termasuk "Penjelasan Ayat-ayat Kitab Safawiyya," "Penjelasan Ayat-ayat Islah al-Muntik," dan "Penjelasan Ayat-ayat Gharib al-Musannaf." Al-Ma'ari menceritakan bahwa ia adalah penjual ghee, lalu meninggalkan tokonya dan mendedikasikan diri pada ilmu hingga ia berhasil. {cite:wafayat-ayan p.73}.
 
-## Dates
-He was born in 330 AH and died in 385 AH, and the two reports differ on the day {cite:wafayat-ayan p.73-74}.
+## Tanggal
+Ia lahir pada tahun 330 H dan meninggal pada 385 H, dan kedua catatan tersebut berbeda pada hari tersebut {cite:wafayat-ayan p.73-74}.

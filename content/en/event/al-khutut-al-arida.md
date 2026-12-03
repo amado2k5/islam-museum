@@ -2,11 +2,12 @@
 id: event/al-khutut-al-arida
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-khutut-al-arida.md}
 ---
 ## The exchange — what each side said
-- **Al-Khatib (the author)**: the Khutut is a neutral-seeming exposition of Twelver principles as the school's own modern authorities state them — taqiyya, the imamate, the school's stance on the Companions and on the corruption question — citing each item to its Shia source then annotating it with the Sunni position.
-- **The Shia material (as the book documents it)**: texts of the school's modern authorities on its doctrinal unity — positions on the Qur'an, the Companions and taqiyya — as published amid the rapprochement debates.
-- **Al-Khatib's annotation**: the ordered Sunni reply — taqiyya is for Sunnis a dispensation of necessity, not a principle of faith; the Companions are upright transmitters, not material of disparagement; and textual corruption is a claim answered by the Qur'an's transmitted text.
-- **The Shia counter-answer**: the book was charged with selection and misrepresentation — Shia authorities replying that the Khutut assembles statements cut from their context.
-- **The value**: a small booklet that became the most translated Sunni polemical text on the question — the concise Sunni position on the reply to rapprochement. {cite:mahajjah-al-murajaat-critique}
+- **Al-Khatib (Penulis)**: Baris-baris tersebut merupakan penyajian netral dari prinsip-prinsip aliran Dua Belas sebagaimana ditentukan oleh ulama kontemporer—taqiyya, imamat, sikap aliran terhadap Para Sahabat, dan soal distorsi—setiap item dikutip dalam sumber Syiah dan kemudian dikaitkan dengan sikap Sunni.
+- **Materi Syiah (sebagaimana didokumentasikan dalam buku)**: Teks tokoh modern aliran dalam kesatuan doktrinnya — sikap terhadap Al-Qur'an, Para Sahabat, dan taqiyya — yang diterbitkan oleh kritikus dalam konteks pendekatan rekonsiliasi.
+- **Al-Khatib (Komentar)**: Jawaban Sunni terorganisir: Taqiyya menurut Sunnah adalah pengecualian karena kebutuhan, bukan agama fundamental. Para Sahabat hanyalah pemancar, bukan materi kecil, dan distorsi teks adalah klaim yang ditolak oleh lapisan transmisi Al-Qur'an.
+- **Tanggapan Balasan Syiah**: Buku ini dituduh melakukan seleksi dan salah representasi, dan tokoh Syiah menjawab bahwa naskah-naskah tersebut mengumpulkan pernyataan yang terpisah dari konteksnya.
+- **Nilai**: Sebuah buku kecil yang menjadi teks debat Sunni yang lebih luas — mewakili posisi Sunni singkat dalam berkas respons terhadap pendekatan. {cite:mahajjah-al-murajaat-critique}

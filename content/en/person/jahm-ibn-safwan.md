@@ -2,9 +2,10 @@
 id: person/jahm-ibn-safwan
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jahm-ibn-safwan.md}
 ---
-## Overview
-Jahm ibn Safwan al-Samarqandi, Abu Mahraz, a client of the Banu Rasib, is described by al-Zirikli as the head of the Jahmiyya; al-Dhahabi calls him astray and an innovator who perished in the age of the junior Followers having sown great evil. {cite:al-aalam v.2 p.141}
+## Ringkasan
+Jahm ibn Safwan al-Samarqandi, Abu Mahriz, salah satu mantan Banu Rasib: Al-Zurayqi menggambarkannya sebagai kepala Jahmiyyah. Al-Dhahabi mengatakan bahwa ia tersesat dan kreatif yang meninggal pada masa para pengikut muda, setelah menabur kejahatan besar. {cite:al-aalam v.2 p.141}
 
-He acted as judge in the army of al-Harith ibn Surayj, who rebelled against the amirs of Khurasan, and was seized by Nasr ibn Sayyar; when Jahm asked for his life, Nasr replied, “You shall not rise against us with the Yemenis more than you have already risen,” and ordered him killed in 128 AH (745 CE). {cite:al-aalam v.2 p.141}
+Ia memimpin pasukan Al-Harith ibn Surayj al-Khawarij melawan para gubernur Khorasan. Nasr ibn Sayyar menangkapnya, dan Jahm meminta untuk menahannya. Nasr berkata: Jangan melawan orang Yaman lebih dari yang telah Anda lakukan, dan memerintahkan eksekusinya, dan ia dibunuh pada tahun 128 H (745 M). {cite:al-aalam v.2 p.141}

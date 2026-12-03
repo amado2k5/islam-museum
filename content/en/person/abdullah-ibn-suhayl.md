@@ -2,22 +2,22 @@
 id: person/abdullah-ibn-suhayl
 lang: en
 source_lang: ar
-translators:
-- "Devin (SWE-2 Medium)"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-ibn-suhayl.md}
 ---
 
 ## Summary
-Abdallah ibn Suhayl ibn Amr — Abu Suhayl — his mother Fakhita bint Amir ibn Nawfal ibn Abd Manaf, a Companion among the emigrants to Abyssinia, who took the pledge of safety for his father on the day of the Conquest, and was martyred at al-Yamama aged eighty-eight {cite:ibn-hajar-isaba p.892}.
+Abdullah bin Suhail bin Amr, Abu Suhail, his mother and sister bint Amir bin Nawfal bin Abd Manaf, a companion from the Abyssinian migration, took safety from his father on the day of the conquest, and was martyred in Al-Yamama at the age of eighty-eight {cite:ibn-hajar-isaba p.892}.
 
-## The Abyssinian emigration and his escape at Badr
-Ibn Ishaq names him among the emigrants to Abyssinia, and Ibn Manda transmits with his chain to Ibn Abbas: "and among those who emigrated to Abyssinia was Abdallah ibn Suhayl ibn Amr"; al-Baladhuri says his companionship is agreed {cite:ibn-hajar-isaba p.892}. Al-Waqidi says his father seized him after he returned from Abyssinia and made him renounce his faith, so he outwardly recanted and marched out with them to Badr — then fled to the Muslims; he was afterwards one of the witnesses at the truce of al-Hudaybiyya, was older than his brother Abu Jandal, and it was he who obtained the safe-conduct for his father on the day of the Conquest; Suhayl used to say after that: God has granted much good to my son in Islam {cite:ibn-hajar-isaba p.892}. Al-Baghawi transmits from Ibn Shihab and from Ibn Ishaq the story of his flight from his father at Badr: he was with his father, left him and crossed over to the Muslims and stayed with them {cite:ibn-hajar-isaba p.892}.
+## His migration to Abyssinia and his flight on the day of Badr
+Ibn Ishaq mentioned it in the migration to Abyssinia, and Ibn Mandah narrated with his chain of transmission to Ibn Abbas who said: Among those who migrated to Abyssinia was Abdullah ibn Suhail ibn Amr. Al-Baladhuri said: This is agreed upon {cite:ibn-hajar-isaba p.892}. Al-Waqidi said: His father took him after he returned from Abyssinia, which led him to abandon his religion, so he openly turned away. He went with them to Badr and fled to the Muslims. He was one of the witnesses later in the Treaty of Hudaybiyyah, and he was older than his brother Abu Jandal, who was the one who secured safety for his father on the day of the conquest. Suhail would say afterward: Allah has made much good for my son in Islam {cite:ibn-hajar-isaba p.892}. Al-Baghawi narrated from Ibn Shihab and Ibn Ishaq the story of his escape from his father on the day of Badr: He was with his father, then he left him and moved to the Muslims, where he remained with them {cite:ibn-hajar-isaba p.892}.
 
-## His hadith and death
-He was asked about the three times of privacy (the 'awrat), as in the Maghazi of A'idh from al-Zuhri from Tha'laba ibn Abi Malik who asked Abdallah ibn Suhayl al-Harithi {cite:ibn-hajar-isaba p.892}. This Abdallah was martyred at al-Yamama — or, it is said, at Jawatha in Bahrayn — aged eighty-eight years {cite:ibn-hajar-isaba p.892}. Ibn Manda made him two separate entries, though he is the brother of Abu Jandal and son of Suhayl ibn Amr ibn Abd Shams {cite:ibn-hajar-isaba p.893}.
+## His Speech and Death
+He was asked about the three 'awrat, as in the Maghazi of A'idh from Al-Zuhri from Tha'laba ibn Abi Malik that he asked Abdullah ibn Suhail Al-Harthi {cite:ibn-hajar-isaba p.892}. Abdullah was martyred in Al-Yamama, and it is said that he was a warrior from Bahrain, and he was eighty-eight years old {cite:ibn-hajar-isaba p.892}. Ibn Manda mentioned him and made him two biographies. Abu Jandal's brother is Ibn Suhail ibn Amr ibn Abd Shams {cite:ibn-hajar-isaba p.893}.
 
-## For younger visitors
-Abdallah ibn Suhayl was a Companion who emigrated to Abyssinia; his father Suhayl ibn Amr then forced him to recant, he went out with his father's people to Badr and fled to the Muslim ranks, witnessed the truce of al-Hudaybiyya, obtained safety for his father on the day Mecca was conquered, and was martyred later at al-Yamama.
+## For young visitors
+Abdullah ibn Suhail was a companion who migrated to Abyssinia, but his father Suhail ibn Amr seduced him from his religion, so he openly turned back. He went out on the day of Badr, fled to the ranks of the Muslims, witnessed the Treaty of Hudaybiyyah, secured safety for his father on the day of the conquest of Mecca, and was later martyred at Al-Yamama.
 
-## Notes for researchers
-- His two al-Isaba entries are nos. 5222 and 5223 (al-Maktaba al-Asriyya scan, pp. 892–893); Ibn Manda split him into two while others preferred he is one man.
-- The place of martyrdom has two reports: al-Yamama, or Jawatha in Bahrayn; his age eighty-eight as per the text.
+## Notes for Researchers
+- His two translations in Al-Isabah numbered 5222 and 5223 (Survey of the Modern Library, pp. 892–893); Ibn Manda made it two and others preferred it to be one.
+- The place of his martyrdom is two narrations: Al-Yamama, also said to be a young man from Bahrain; he was eighty-eight years old according to the text.

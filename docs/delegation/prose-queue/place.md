@@ -887,7 +887,7 @@ _Computed 2026-11-03. 38 missing, 1066 thin (thin-only rows rank below missing, 
 | 4 | `place/nikmudhiyya`  | — | ar en ur | source/nuzhat-al-mushtaq-2002 |
 | 4 | `place/nitram`  | — | ar en ur | source/nuzhat-al-mushtaq-2002 |
 | 4 | `place/niyast`  | — | ar en ur | source/nuzhat-al-mushtaq-2002 |
-| 4 | `place/nul`  | — | ar en ur | source/nuzhat-al-mushtaq-2002 |
+| 4 | `place/nul-lamta`  | — | ar en ur | source/nuzhat-al-mushtaq-2002 |
 | 4 | `place/nunshka`  | — | ar en ur | source/nuzhat-al-mushtaq-2002 |
 | 4 | `place/nuqstru`  | — | ar en ur | source/nuzhat-al-mushtaq-2002 |
 | 4 | `place/orissa`  | — | ar en ur | source/nuzhat-al-mushtaq-2002 |

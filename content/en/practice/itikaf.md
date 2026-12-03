@@ -2,13 +2,17 @@
 id: practice/itikaf
 lang: en
 source_lang: ar
-translators: [Devin]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/itikaf.md}
 ---
-## Summary
-I'tikaf — linguistically, adhering and holding fast — is, in the law, remaining in the mosque in a specified manner with intention. It is sunna and becomes binding only by vow. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2996} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2997}
+## Ringkasan
+Secara linguistik, I'tikaf berarti kewajiban dan keteraturan, dan secara religius: tinggal di masjid dengan ciri khas tertentu dengan niat. Ini adalah Sunnah yang hanya wajib melalui nazar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2996} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2997}
 
-## Related terms
-It differs from khalwa in that it may be performed with others in the place set for it; from ribat in that it is not confined to frontier posts; and from jiwar, the broader term, since i'tikaf is itself called jiwar in A'isha's report "while he was in retreat (mujawir) in the mosque". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2997}
+## Kata-kata terkait
+Ini berbeda dari pengasingan karena mungkin dengan orang lain di tempat yang ditentukan, dan dari ikatan karena tidak terbatas pada perbatasan, dan dari kebersamaan tetangga, yang lebih luas dari itu, karena I'tikaf disebut lingkungan karena Aisha berkata tentangnya, "dan itu bersebelahan dengan masjid." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2997}
 
-## Its wisdom
-In i'tikaf the retreatant surrenders himself wholly to the worship of God seeking nearness, withdraws from worldly distraction, and immerses his hours in prayer in fact or in effect — its original purpose being to await the congregational prayer — likening himself to the angels who glorify night and day without flagging. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2997}
+## Kebijaksanaannya
+Dalam I'tikaf, orang yang berada dalam I'tikaf sepenuhnya menyerahkan diri kepada penyembahan Allah, mencari Al-Zulfa, menjauhkannya dari gangguan duniawi, dan mendedikasikan waktunya untuk berdoa, baik secara harfiah maupun bijaksana, karena tujuan aslinya adalah menunggu solat dalam jamaah dan menyamakan dirinya dengan malaikat yang memuliakan Allah siang dan malam tanpa hancur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2997}
+
+## In the Encyclopedia of Islamic Content
+Kartu I'tikaf mendefinisikan I'tikaf sebagai komitmen kepada masjid untuk suatu waktu oleh seorang Muslim yang waras, baik laki-laki maupun perempuan. Disebutkan bahwa beberapa ulama menganggapnya tidak kurang dari siang dan malam, dan menganggapnya sebagai jalan pendidikan spiritual karena pengasingan dan keterlepasan dari Tuhan. {cite:islamenc 114/22416}

@@ -2,20 +2,24 @@
 id: person/muhammad-nasiruddin-al-albani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-nasiruddin-al-albani.md}
 ---
-## Summary
+## Ringkasan
 
-Muhammad Nasiruddin al-Albani (1914–1999) was a hadith scholar of Albanian origin who lived between Damascus and Amman, among the most famous examiners of the isnads of the great hadith collections in the twentieth century and founder of the Salafi method of 'authentication and weakening'.{cite:wikipedia-muhammad-nasiruddin-al-albani}
+Muhammad Nasir al-Din al-Albani (1914–1999) adalah seorang ulama hadis keturunan Albania, yang tinggal di antara Damaskus dan Amman. Ia adalah salah satu ulama paling terkenal dari kumpulan hadis utama abad kedua puluh dan mendirikan metode Salafi 'Memperbaiki dan Melemahkan.'{cite:wikipedia-muhammad-nasiruddin-al-albani}
 
-## Life and formation
+## Kehidupan dan Pembentukan Dirinya
 
-Born in Shkodër, Albania, he migrated as a child to Damascus, learned under the scholars of Syria and specialised in hadith and its sciences, worked in Damascus and Amman libraries, and taught many students.{cite:wikipedia-muhammad-nasiruddin-al-albani}
+Ia lahir di Shkodra, Albania, dan ayahnya ikut bermigrasi bersamanya saat masih kecil ke Damaskus. Ia belajar di bawah bimbingan para ulama Levant, mengkhususkan diri dalam hadis dan ilmunya, bekerja di perpustakaan Damaskus dan Amman, serta mengajar banyak murid.{cite:wikipedia-muhammad-nasiruddin-al-albani}
 
-## Works and method
+## Karya dan Metodologinya
 
-His books include Silsilat al-Ahadith al-Sahihah, Silsilat al-Ahadith al-Da'ifah wal-Mawdu'ah, Sifat Salat al-Nabi and Al-Irwa' fi Takhrij Ahadith Manar al-Sabil. His method judges narrations by chain strength and hidden defects, grading reports of the Sunna by soundness.{cite:wikipedia-muhammad-nasiruddin-al-albani}
+Di antara bukunya adalah "Silsilat al-Ahadith al-Sahihah," "Silsilat al-Hadith al-Da'ifah wa al-Muwdu'ah," "Sifat Salat al-Nabi," "Al-Irwa' fi Takhrij Ahadith Manar al-Sabil," dan "Silsilah al-Da'ifah." Ia mendasarkan metodologinya pada rantai penyampaian hadits dan cacatnya, serta menilai narasi Sunnah berdasarkan keasliannya.{cite:wikipedia-muhammad-nasiruddin-al-albani}
 
-## Controversy and standing
+## Kontroversi dan statusnya
 
-Supporters call him the renewer of contemporary hadith science; traditional scholars objected to his grading verdicts and to a fiqh that binds itself to no school. His hadith school shaped Salafism worldwide. He died in Amman in 1999 — the museum records both descriptions.{cite:wikipedia-muhammad-nasiruddin-al-albani}
+Para pendukungnya menganggapnya sebagai pembaharu ilmu hadis kontemporer, dan para ulama tradisional menentang pandangan korektif dan yurisprudensinya, yang tidak mengikuti aliran pemikiran; aliran hadisnya memengaruhi Salafisme secara global. Ia meninggal di Amman pada tahun 1999; museum mencatat kedua deskripsi tersebut.{cite:wikipedia-muhammad-nasiruddin-al-albani}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa Muhammad Nasir al-Din al-Albani lahir pada tahun 1333 H dan merupakan seorang ulama hadis. Kartu tersebut menggambarkan bahwa ia telah mendedikasikan hidupnya untuk melayani Sunnah, dan ia adalah anggota Dewan Tertinggi Universitas Islam di Madinah. Ia dianugerahi Penghargaan Internasional King Faisal untuk Studi Islam pada tahun 1419 H atas usahanya dalam menilai, memverifikasi, dan mempelajari hadits. Ia menulis lebih dari seratus buku dan meninggal pada tahun 1420 H. {cite:islamenc 108/10427}.

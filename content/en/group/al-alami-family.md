@@ -1,17 +1,18 @@
 ---
 id: group/al-alami-family
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/al-alami-family.md}
 ---
 ## Overview
-The al-'Alami family of Jerusalem traces its descent to Ibn Mashish and was probably one of the Maghribi families that immigrated to Jerusalem in the 14th century, although Mujir al-Din hints that it was of Turcoman origin. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
+Keluarga Al-Alami di Yerusalem menelusuri garis keturunannya ke Abd al-Salam ibn Mishish, dan diyakini bahwa mereka termasuk di antara keluarga Maroko yang tiba di Yerusalem pada abad ke-14 M, meskipun Mujir al-Din menyiratkan bahwa mereka berasal dari Turkmen. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
 
-## Governors and keepers of the sacred places
-Two sons of 'Alam al-Din, Musa (d. 802/1399) and 'Umar (d. 806/1403), succeeded one another as governors of the city (na'ib al-saltana) and as keepers of the sacred places of Jerusalem and Hebron (nazir al-haramayn). At least three other members of the family became chiefs of police (amir hajib) before the post was merged into the governorship, about 857/1453. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
+## Penuntutan Umum dan Pengawasan Dua Masjid Suci
+Putra-putra Alam al-Din, Musa (wafat 802 H / 1399 M) dan Omar (meninggal 806 H / 1403 M), secara berturut-turut menjabat sebagai wakil Kesultanan di Yerusalem dan sebagai pengawas Dua Masjid Suci di Yerusalem dan Hebron. Setidaknya tiga anggota keluarga lainnya pernah menjabat sebagai kepala polisi (Amir Hajib) sebelum jabatan tersebut digabungkan ke dalam jabatan gubernur sekitar tahun 857 H / 1453 M. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
 
-## Sufi saints and teachers
-Muhammad al-'Alami (d. Jerusalem 1038/1628) was one of the more famous Sufi saints of his day in Syria. He planned a mosque near the Place of the Ascension on the Mount of Olives. The Christians of Jerusalem first thwarted the plan by appealing to Constantinople, but he enlisted the support of Shaykh As'ad b. Hasan, the mufti of Constantinople, and the completed building, in 1025/1616, was called al-As'adiyya, where he was later buried. His teaching was carried on by his nephew Salah (d. 1055/1645), who was also Shadhili khalifa in Jerusalem. Eighteenth-century travellers mention several Alamis as lecturers at the Aqsa Mosque and as Hanafi muftis. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
+## Sufi dan Guru
+Muhammad al-Alami (meninggal di Yerusalem pada tahun 1038 H / 1628 M) adalah salah satu Sufi paling terkenal pada zamannya di Levant. Ia berencana membangun sebuah masjid di dekat lokasi pendakian di Bukit Zaitun, tetapi orang Kristen di Yerusalem awalnya menentang gagasan tersebut dengan meminta bantuan dari Istanbul, namun Sheikh Muhammad meminta bantuan dari Sheikh Asaad bin Hassan, Mufti Konstantinopel. Setelah selesai dibangun pada tahun 1025 H / 1616 M, masjid tersebut dinamai 'Al-As'adiyya,' dan Muhammad kemudian dimakamkan di sana. Ia digantikan dalam pengajaran oleh keponakannya Salah (meninggal 1055 H / 1645 M), yang juga menjadi penerus Shadhiliyyah di Yerusalem. Para pelancong abad kedelapan belas menyebutkan sejumlah ulama yang mengajar di Masjid Al-Aqsa dan menjadi mufti Hanafi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
 
-## Return to public life
-Early in the present century the Alamis returned to administrative life with Fayd Allah, who was also the author of a Qur'an concordance, Fath al-Rahman (Cairo, 1927, 1955), and with his son. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}
+## Kembali ke kehidupan publik
+Pada awal abad kedua puluh, para ulama kembali ke kehidupan administratif bersama Fayd Allah, penulis 'Fath al-Rahman' dalam Indeks Istilah Al-Qur'an (Kairo 1927, 1955), dan bersama putranya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 374}

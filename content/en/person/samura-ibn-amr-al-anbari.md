@@ -2,9 +2,10 @@
 id: person/samura-ibn-amr-al-anbari
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/samura-ibn-amr-al-anbari.md}
 ---
-## Overview
-Samura ibn Amr al-Anbari was appointed by [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] over al-Yamama after its conquest in the year 12 AH. This happened when Khalid marched to Bahrain in response to a letter from [[person/abu-bakr|Abu Bakr]] asking him to come to the aid of al-Ala' ibn al-Hadrami {cite:futuh-buldan-maarif-1407}.
+## Ringkasan
+Samra bin Amr Al-Anbari menggantikannya [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] ke Al-Yamama setelah penaklukannya pada tahun 12 H. Saat itulah Khalid pergi ke Bahrain sebagai tanggapan atas sebuah buku [[person/abu-bakr|Abu Bakr]] untuk membantu Al-Alaa ibn al-Hadrami. {cite:futuh-buldan-maarif-1407}
 
-The source of the report is al-Baladhuri (p.123).
+Sumber: Al-Baladhuri News (hlm. 123).

@@ -3,6 +3,7 @@ id: person/abd-al-haqq-ibn-mahyu
 lang: en
 source_lang: ar
 translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-46, source: "al-Zirikli, al-A'lam, vol. 3 p. 282" }
 ---
 
 ## Overview
@@ -19,3 +20,15 @@ Abd al-Haqq died in a battle in 614 AH (about 1217 CE, the conversion is derived
 
 ## Notes for researchers
 - The date comes from Ibn Khaldun alone. A second source is needed.
+
+## In al-Zirikli's al-A'lam
+Al-Zirikli opens his entry on Abd al-Haqq ibn Mahyu by calling him the founder of the state in the Far Maghrib, and then describes his people. The Banu Marin were Berbers of the Maghrib, of the Zanata tribe; they lived in the southern country from the Zab of Ifriqiya to Sijilmasa, moving about those deserts, entering the rule of no sultan and paying no tax, occupied with hunting and with raids on the edges of the settled land, and the leadership among them lay with the ancestors of the subject of the entry. {cite:al-aalam vol. 3 p. 282}
+
+Among the chiefs before him was al-Mukhaddab ibn Askar ibn Muhammad, killed in one of the wars between Abd al-Mu'min al-Kumi and the Almoravids in 540 AH. The leadership passed to his cousin Abu Bakr ibn Hamama and then to his son Abu Khalid, that is Mahyu, who was killed in the desert of the Zab in 592 AH; his son Abd al-Haqq then took charge of the tribe. {cite:al-aalam vol. 3 p. 282}
+
+Abd al-Haqq was born in the Zab. In 610 AH he moved his people to the Far Maghrib, seeking abundant water and fertile land, and they held the fortress of Tazouta and the Rif country around it. {cite:al-aalam vol. 3 p. 282} The Almohads of Marrakesh and Fez fought them and the Marinids won in 613 AH; the emir Abd al-Haqq led them against the ribat of Taza, killed its governor and routed the Almohads and their supporters who were with him. {cite:al-aalam vol. 3 p. 282}
+
+Some of his men of the Banu Askar then rose against him and went to the Banu Riyah, whom al-Zirikli calls the strongest of the Arab tribes in those deserts, and came back with large forces to fight him. He stood firm, and his men pledged to die before him. The battle took place near Wadi Sibwa, some miles from Tifritast; the Banu Marin won but lost their emir, and buried him outside the village of Tifritast near Meknes. Al-Zirikli says this was the first time they appeared in strength and unity. {cite:al-aalam vol. 3 p. 282}
+
+## Where the accounts differ
+Al-Zirikli gives no year for Abd al-Haqq's death and places it in a battle with some of his own men who had turned against him and the Banu Riyah they called in, after 613 AH. Ibn Khaldun, in the passage above, gives 614 AH and a war with the Banu Muhammad in which his eldest son Idris died with him. The museum records both as they stand and does not choose between them. {cite:al-aalam vol. 3 p. 282}

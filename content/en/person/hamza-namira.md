@@ -2,37 +2,38 @@
 id: person/hamza-namira
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamza-namira.md}
 ---
 
 # Hamza Namira
 
 ## Summary
 
-Hamza Namira (born 1980) is an Egyptian singer-songwriter and multi-instrumentalist who released three albums with [[listing/awakening-records|Awakening]] — 'Dream With Me', 'Insan' and 'Esmaani' — and then 'Hateer Min Tany' and 'Mawlood Sanat 80' on his own label; he has also composed for others, including [[person/maher-zain|Maher Zain]]'s 'Ya Nabi Salam Alayka'. {cite:wikipedia-hamza-namira-en} {cite:wikidata-hamza-namira}
+Hamza Namira (lahir 1980) adalah penyanyi, komposer, dan musisi asal Mesir, yang merilis bersama [[listing/awakening-records|Kebangkitan]] Tiga album ("Ahlam Ma'aya," "Insan," dan "Hear Me"), lalu "Hatir Min Tani" dan "Born in the Year 80" diproduseri olehnya, dan ia menggubah karya untuk orang lain termasuk "Ya Nabi, Salam Alaik"[[person/maher-zain|Maher Zain]]. {cite:wikipedia-hamza-namira-en} {cite:wikidata-hamza-namira}
 
-## Early life
+## Asal Usul
 
-He was born at Diriyah in Saudi Arabia, as he himself corrected in a post of March 2022, and grew up and went to school in Riyadh. He took up the guitar, keyboard and oud at seventeen, played from 1999 to 2004 in the band of the Alexandrian artist Nabil Bakly, whom he calls his main influence, formed his own band 'Nomaira', and graduated in commerce from [[place/alexandria|Alexandria]] University in 2003. {cite:wikipedia-hamza-namira-en}
+Ia lahir di Diriyah, Arab Saudi, dan mengoreksi dirinya dalam sebuah tweet pada Maret 2022, dan tumbuh serta belajar di Riyadh. Ia mulai belajar gitar, organ, dan oud pada usia tujuh belas tahun, dan dari tahun 1999 hingga 2004 bermain di band seniman Alexandria Nabil Al-Baqli, yang ia anggap sebagai pengaruh terbesar baginya. Ia kemudian mendirikan bandnya 'Namira' dan lulus dari Fakultas Perdagangan di Universitas tersebut [[place/alexandria|Alexandria]] Pada tahun 2003. {cite:wikipedia-hamza-namira-en}
 
-## Work
+## Karya
 
-His songs mostly address broad human themes — hope, alienation, generational change and oppression — and he is drawn to reviving heritage; after his first album one critic called him 'the new Sayed Darwish'. His second album, 'Insan', came out in July 2011 in the Arab Spring, when he was dubbed 'the voice of the revolution', and 'Dari Ya Alby' topped the SoundCloud chart for almost a month. {cite:wikipedia-hamza-namira-en}
+Lagu-lagunya sebagian besar berputar pada tema umum manusia: harapan, keterasingan, suksesi generasi, dan ketidakadilan. Ia tertarik untuk menghidupkan kembali warisan; seorang kritikus menggambarkannya setelah album pertamanya sebagai 'Sayed Darwish baru.' Album keduanya, 'Insan,' dirilis pada Juli 2011 selama Musim Semi Arab, dan dijuluki 'Suara Revolusi.' Lagunya 'Dari Ya Albi' menduduki puncak tangga lagu SoundCloud selama sekitar sebulan. {cite:wikipedia-hamza-namira-en}
 
-His religious pieces include 'Ya Rabb', 'Ala Bab Allah' and the 2015 EP 'El Mesaharaty', with 'Nabina', 'Taraweeh', 'Khatma', 'Istighfar' and 'Leilet al-Qadr'. In 2016 he launched 'Remix' on Al Araby, a weekly series that traces a folk or popular work to its origin and then performs it as a fusion; one episode reworks the Tunisian Sufi Burda. {cite:wikipedia-hamza-namira-en}
+Di antara karya religiusnya adalah: 'Ya Rabb' dan 'Ala Bab Allah', serta album pendek 'Al-Musaharati' (2015), yang mencakup 'Nabina', 'Taraweeh', 'Khatma', 'Istighfar', dan 'Laylat al-Qadr'. Pada tahun 2016, ia meluncurkan program mingguan 'Remix' di saluran Al Arabi, yang menelusuri asal-usul sebuah karya dari warisan populer dan kemudian membawakannya kembali dalam campuran musik, termasuk episode tentang Sufi Burda Tunisia. {cite:wikipedia-hamza-namira-en}
 
-## Positions
+## Posisi
 
-In November 2014 Egyptian state radio banned his songs, according to the BBC for 'criticising the authorities'; he said he expresses his opinions under rights the constitution guarantees and does not see himself as an activist or a politician, and in an interview with Youm7 denied belonging to any organisation. He returned to Egypt and resumed concerts in September 2022. {cite:wikipedia-hamza-namira-en}
+Radio negara Mesir melarang lagu-lagunya pada November 2014, dan BBC mengatakan hal itu karena "kritik terhadap pihak berwenang," dan ia mengatakan ia menyatakan pendapatnya tentang hak konstitusional serta tidak menganggap dirinya sebagai aktivis atau politisi. Dalam wawancara dengan Youm7, ia membantah afiliasi dengan organisasi manapun. Ia kembali ke Mesir dan melanjutkan konsernya pada September 2022. {cite:wikipedia-hamza-namira-en}
 
-He has taken part in charity work, including a UK tour with Human Appeal to fund medical equipment for Egypt and the 2019 song 'Hekayet Tefl' with United Muslim Relief for the children of Syrian refugees in Jordan. {cite:wikipedia-hamza-namira-en}
+Ia berpartisipasi dalam kampanye amal, termasuk tur di Inggris bersama Human Ability untuk mengumpulkan peralatan medis bagi Mesir, dan lagu "A Child's Story" (2019) bersama United Muslim Relief untuk mendukung anak-anak pengungsi Suriah di Yordania. {cite:wikipedia-hamza-namira-en}
 
 ## Footprint
 
-Wikidata listed articles on him in nineteen Wikipedia editions on 6 November 2026, among them Arabic, English, Indonesian, Malay, Turkish, Persian, Bengali, Swahili and Italian. {cite:wikidata-hamza-namira}
+Ia memiliki artikel dalam sembilan belas edisi Wikipedia menurut Wikidata per 6 November 2026, termasuk Arab, Inggris, Indonesia, Melayu, Turki, Persia, Bengali, Swahili, dan Italia. {cite:wikidata-hamza-namira}
 
-## References
+## Referensi
 
-- English Wikipedia article, revision of 1 May 2026. {cite:wikipedia-hamza-namira-en}
+- Artikel Wikipedia bahasa Inggris, revisi 1 Mei 2026. {cite:wikipedia-hamza-namira-en}
 
-- Wikidata item Q1103528. {cite:wikidata-hamza-namira}
+- Elemen Wikidata Q1103528. {cite:wikidata-hamza-namira}

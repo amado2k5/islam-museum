@@ -2,12 +2,13 @@
 id: event/battle-of-maskin-mus-ab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-maskin-mus-ab.md}
 ---
 ## Overview
-al-Khudari reports that when Abd al-Malik ibn Marwan wanted Iraq, Mus'ab ibn al-Zubayr made ready and placed Ibrahim ibn al-Ashtar at the head of his vanguard. The two armies met at Maskin. {cite:khudari-umayyad-state p.301}
+Al-Khudari menceritakan bahwa ketika Abd al-Malik ibn Marwan menginginkan Irak, ia mempersiapkan Mus'ab ibn al-Zubayr dan menempatkan Ibrahim ibn al-Ashtar di garis depan barisan depannya. Kedua pasukan bertemu di Miskin. {cite:khudari-umayyad-state p.301}
 
-## The outcome
-Many people of Iraq had corresponded with Abd al-Malik. When the battle took place, the people of Iraq were routed, and Mus'ab remained with a few loyal men until he was killed. Abd al-Malik entered Kufa. {cite:khudari-umayyad-state p.301}
+## Hasil
+Banyak orang Irak telah bertukar korespondensi dengan Abd al-Malik. Ketika pertempuran terjadi, rakyat Irak kalah, dan Mus'ab tetap bersama beberapa orang setia hingga ia tewas. Abd al-Malik memasuki Kufa. {cite:khudari-umayyad-state p.301}
 
-The book does not give the date of the battle, so no date is recorded here. It needs an additional source.
+Buku ini tidak menyebutkan tanggal pertempuran, jadi tidak ada tanggal yang tercatat di sini. Perlu sumber tambahan.

@@ -2,17 +2,18 @@
 id: event/rashid-smith-debates
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/rashid-smith-debates.md}
 ---
-## Summary
-The Adnan Rashid–Jay Smith debates of 2014–2015 at Speakers' Corner and universities, on 'Is the Qur'an the Word of God?' and 'Who is the Real Jesus?'. {cite:answering-islam-debates-index}
+## Ringkasan
+Adnan Rashid dan Jay Smith berdebat tahun 2014–2015 di Reachers and Universities Corner tentang "Apakah Al-Quran adalah Firman Tuhan?" dan "Siapakah Yesus Sebenarnya?" {cite:answering-islam-debates-index}
 
-## The line of the debates
-Historical and textual argument in a public space: the sources of the Sira and the Gospels, the soundness of transmission, and rejoinder for rejoinder on the platform.
+## Garis Debat
+Perdebatan sejarah dan tekstual di ruang publik: sumber biografi dan kabar gembira, integritas transmisi, dan respons terhadap platform.
 
 ## The exchange — what each side said
-- **Rashid (Qur'an as word of God)**: the Qur'an is a text preserved by memorisation and mass transmission, its codex standardised under Uthman — he defended the consonantal unity and put the prophecy/fulfilment and Qur'anic-pointer arguments; he attacked New Testament transmission.
-- **Smith**: built on the historical-critical counter — multiple readings and early manuscripts (Sana'a among them), arguing the Qur'an too has a compositional history open to the same criticism as the Bible; and defended the Christian historical Jesus.
-- **Rashid ('the real Jesus')**: presented the Qur'anic Jesus — God's servant and messenger — as the historically superior portrait, with the alternative reading of the crucifixion's end.
-- **Smith (rebuttals)**: pressed the pivot: if criticism of the Qur'anic text stands, the challenger's position falls with it — so he defended the warrant of his early sources.
-- **The verdict**: staged at universities and Speakers' Corner; the recordings serve as the methodological text for the historical-critical school on both sides. {cite:answering-islam-debates-index}
+- **Rashid (Sumber Al-Qur'an)**: Al-Qur'an adalah teks yang terawat dengan hafalan dan transmisi massal, dan manuskripnya adalah versi standar dari Uthman—ia membela kesatuan aksara dan menyampaikan bukti kabar gembira serta referensi Al-Qur'an; dan menantang kebenaran transisi Perjanjian Baru.
+- **Smith**: Ia membangun dari kritik kontra-sejarah — banyaknya bacaan dan naskah awal (Sana'a dan lainnya), serta bahwa Al-Qur'an memiliki sejarah pembentukan yang berpartisipasi dalam kritik serta Alkitab; dan ia membela Yesus Kristen historis.
+- **Rashid ("Siapakah Yesus yang sebenarnya?") **: Ia menyajikan Yesus Al-Qur'an — Abdullah dan Rasul-Nya — sebagai gambar yang paling akurat secara historis dari kedua gambar tersebut, dan sebagai interpretasi alternatif atas akhir penyaliban.
+- **Smith (Tanggapan)**: Posisi murtad fundamental telah ditetapkan: Jika kritik terhadap teks Al-Qur'an benar, maka posisi para kritikus akan runtuh, membela otoritas awal sumbernya.
+- **Bab**: Dilakukan di universitas dan zawiya; rekaman adalah teks oleh para ahli dalam metodologi kritis historis kedua pihak. {cite:answering-islam-debates-index}

@@ -2,16 +2,17 @@
 id: person/said-ibn-abd-al-aziz
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/said-ibn-abd-al-aziz.md}
 ---
 ## Overview
-Sa'id ibn Abd al-Aziz ibn al-Harith ibn al-Hakam ibn Abi al-As ibn Umayya, nicknamed "Hudhayfa". He was the son-in-law of [[person/maslama-ibn-abd-al-malik|Maslama ibn Abd al-Malik]] through his daughter {cite:futuh-buldan-maarif-1407}.
+Saeed bin Abdul Aziz bin Al-Harith bin Al-Hakam bin Abi Al-As bin Umayyah, dijuluki "Hudhayfah". Dia adalah menantu laki-laki [[person/maslama-ibn-abd-al-malik|Maslama bin Abd al-Malik]] Melalui putrinya {cite:futuh-buldan-maarif-1407}.
 
-## The nickname
-Al-Baladhuri reports that a dihqan saw him wearing a saffron-dyed garment with his hair combed, and said: "This is Hudhayfa", meaning "dihqana" (a feminine form of dihqan). The nickname stuck {cite:futuh-buldan-maarif-1407}.
+## Judul
+Al-Baldhari menceritakan bahwa salah satu petani melihatnya mengenakan pakaian berwarna safron dengan rambut yang disisir, dan berkata: "Ini adalah Hayfa," yang berarti "Dahqana" (bentuk perempuan dari petani). Gelar Qa'im {cite:futuh-buldan-maarif-1407}.
 
-## His governorship of Khurasan
-Maslama appointed him over Khurasan, and he sent Surah ibn al-Hurr beyond the Oxus. He defeated the Turks at Ishtikhan, and they later defeated him a second time. He then appointed Nasr ibn Sayyar. The notables of Khurasan complained about him to Maslama, who dismissed him {cite:futuh-buldan-maarif-1407}.
+## Kekuasaannya atas Khorasan
+Ia mengangkat Al-Muslimah sebagai pemimpin Khorasan dan mengirim Surah ibn al-Hurr ke seberang Oxus. Orang Turki dikalahkan di Ishtikhan dan kemudian mengalahkannya untuk kedua kalinya. Kemudian Nasr ibn Sayyar diangkat. Para tetua Khorasan mengeluhkan dirinya kepada Al-Muslima, yang kemudian mengusirnya {cite:futuh-buldan-maarif-1407}.
 
-## Notes for researchers
-- No specific page is given in the data. The entry needs an additional source.
+## Catatan untuk Peneliti
+- Tidak ada halaman khusus dalam data. Entri tersebut memerlukan sumber tambahan.

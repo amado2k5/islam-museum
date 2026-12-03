@@ -2,10 +2,11 @@
 id: concept/zij-sabi-observed-lunar-eclipses-raqqa-tammuz-and-august
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-observed-lunar-eclipses-raqqa-tammuz-and-august.md}
 ---
-## Summary
-Al-Battani records two nearby lunar eclipses. The first, on 23 Tammuz at Raqqa, covered more than half and a third of the Moon's diameter; the second, on 2 August, covered less than its full diameter, and its middle is given in hours after noon. {cite:zij-sabi-nallino-byblion p.86}.
+## Ringkasan
+Al-Battani mencatat dua bulan di dekatnya. Bulan pertama, pada 23 Juli di Raqqa, menutupi lebih dari setengah sepertiga diameter bulan; bulan kedua, pada 2 Agustus, menutupi kurang dari diameter penuhnya, dan bagian tengah diberikan beberapa jam setelah tengah hari. {cite:zij-sabi-nallino-byblion p.86}.
 
-## Comparison with Ptolemy
-He says Ptolemy's reckoning would make the first eclipse more complete and would bring its middle earlier by about half an hour and a quarter; for the second, its middle would be earlier by about half an hour and a third. He takes the gap as proof that the reckoning needs correcting. {cite:zij-sabi-nallino-byblion p.87}.
+## Perbandingan dengan Ptolemy
+Ia mengatakan perhitungan Ptolemaios akan membuat gerhana pertama lebih lengkap dan rata-ratanya sekitar setengah jam lima belas menit lebih awal; yang kedua, perhitungan tengahnya sekitar setengah jam sepertiga. Ia mengambil celah itu sebagai bukti bahwa perhitungan perlu diperbaiki. {cite:zij-sabi-nallino-byblion p.87}.

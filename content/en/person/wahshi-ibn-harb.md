@@ -1,27 +1,31 @@
 ---
 id: person/wahshi-ibn-harb
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/wahshi-ibn-harb.md}
 ---
 
-## Brief
-Wahshi ibn Harb was an Abyssinian slave famed for his javelin. At Uhud he killed [[person/hamza|Hamza]] to win his freedom; after the conquest he became a Muslim — and the tradition says his javelin later killed the false prophet Musaylima.
+## Ikhtisar
+Wahshi ibn Harb adalah budak Abyssinia yang terkenal dengan tombaknya. Dalam salah satu pembunuhan, [[person/hamza|Hamza]] mencari kebebasannya; ia memeluk Islam setelah penaklukan — dan tradisi mengatakan tombaknya kemudian membunuh pengklaim kenabian, Musaylimah.
 
 ## Life
-His owner Jubayr ibn Mut'im promised him freedom if he killed the Prophet's uncle. At [[event/battle-of-uhud|Uhud]] Wahshi threw the javelin that killed Hamza {cite:ibn-ishaq-guillaume}.
+Budaknya yang telah dibebaskan, Jubayr ibn Mut'im, berjanji akan membebaskan jika ia membunuh paman Nabi. Dan dalam [[event/battle-of-uhud|Minggu]] Wild saya melempar tombak yang membunuh Hamza {cite:ibn-ishaq-guillaume}.
 
-After the conquest he kept out of the Prophet's sight — the tradition remembers him saying he feared he could not be forgiven. He converted, and the Prophet is reported to have accepted him while asking him to keep from his presence {cite:ibn-sad-tabaqat-bewley}.
+Setelah penaklukan, ia menghindari Nabi — warisan menyebutkan bahwa ia takut tidak akan diampuni. Jadi ia memeluk Islam, dan diceritakan bahwa Nabi menciumnya dan memintanya untuk tidak bertemu {cite:ibn-sad-tabaqat-bewley}.
 
-At [[event/battle-of-yamama|Yamama]] in 632 his javelin found [[person/musaylima|Musaylima]]. The tradition preserves his own summation: "I killed the best of people and the worst of people" {cite:ibn-sad-tabaqat-bewley}.
+Dan dalam [[event/battle-of-yamama|Al Yamamah]] Pada tahun 632, tombaknya mengenai [[person/musaylima|Musaylimah]]. Dan ia melestarikan warisan itu dengan kata-katanya sendiri: "Saya membunuh yang terbaik dari orang-orang dan membunuh yang terburuk." {cite:ibn-sad-tabaqat-bewley}.
 
-## Legacy
-Wahshi's two javelins frame the era: the man whose weapon killed the faith's first great martyr and then its first great pretender.
+## Dampak
+Dua tombak ganas membingkai era ini: seorang pria yang senjatanya mengenai martir besar agama pertama, lalu yang pertama dari para penuntut besarnya.
 
-## For young visitors
-Wahshi's spear killed a hero of Islam — and then, after he joined the Muslims, killed the man who falsely claimed to be a prophet. He said so himself.
+## Untuk pengunjung muda
+Tombak liar membunuh seorang pahlawan Islam—lalu, setelah dia menjadi Muslim, membunuh orang yang salah mengklaim sebagai nabi. Dialah yang mengatakan itu.
 
-## In Abu Ishaq al-Heweny's lessons "Madrasat al-Hayat"
-In the reflection on perspicacity, [[person/abu-ishaq-al-heweny|Abu Ishaq al-Heweny]] narrates a report that he says al-Bukhari gives in the Book of Campaigns, and that he would not have believed had it not been in the Sahih: Ja'far ibn Amr ibn Umayya al-Damri and Ubayd Allah ibn Adi ibn al-Khiyar went to Hims to ask Wahshi how he killed Hamza, and found him very dark, like a black waterskin, sitting in the shade of his house. {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:38:00} {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:39:00} Ubayd Allah was wrapped so that only his eyes and feet showed, and Wahshi told him that Adi ibn al-Khiyar had married Umm Qital bint Abi al-Is, that he had carried her baby boy to a wet-nurse in Mecca, and that his feet were like that child's feet. {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:39:30} {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:40:00} {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:41:00}
+## Dalam pelajaran Abu Ishaq al-Huwaini 'Sekolah Kehidupan'
+dia mengairi [[person/abu-ishaq-al-heweny|Abu Ishaq Al-Huwaini]] Dalam mengenang Al-Firasa, ada laporan bahwa Al-Bukhari menceritakan dalam kitab Al-Maghazi, dan ia tidak akan percaya jika tidak ada dalam Sahih: Ja'far ibn Amr ibn Umayyah al-Damri dan Ubayd Allah ibn Adi ibn al-Khiyar pergi ke Homs untuk menanyakan kepada seorang pria liar tentang pembunuhan Hamza. Mereka menemukan dia sangat gelap seolah-olah dipanaskan, duduk di bawah naungan istananya. {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:38:00} {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:39:00} Ubayd Allah adalah seorang sedgar, dari mana hanya mata dan kakinya yang bisa melihat. Wahshi memberitahunya bahwa 'Adi ibn al-Khir menikahi um Qatal bint Abi al-'Is, dan bahwa dia telah membawa bayi laki-lakinya ke pengasuh di Mekah, dan kakinya mirip dengan kaki anak itu. {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:39:30} {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:40:00} {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:41:00}
 
-He says Wahshi killed Hamza to win his freedom; that when he became Muslim and met the Prophet, the Prophet asked: are you Wahshi? did you kill Hamza? and asked him to keep his face out of his sight. Al-Heweny sees in this that Hamza's killing still pained the Prophet after the conquest, though Islam wipes out what came before. {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:41:30} {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:42:00} Wahshi then went out against Musaylima, hoping to make up for Hamza; in Abd Allah ibn Umar's report a slave girl cried that the black slave had killed him, and Wahshi used to say he had killed the best of people and the worst of people. {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:43:30} {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:44:00}
+Disebutkan bahwa Wahshi membunuh Hamza untuk dibebaskan, dan ketika ia memeluk Islam dan bertemu dengan Nabi, ia bertanya: Apakah kamu Wahshi? Apakah kamu membunuh Hamza? Dia meminta agar Hamza menyembunyikan wajahnya darinya. Al-Huwaini percaya bahwa membunuh Hamza terus menyakiti Nabi setelah penaklukan, meskipun Islam menuntut apa yang terjadi sebelumnya. {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:41:30} {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:42:00} Kemudian Wahshi pergi ke Musaylimah, berharap memberi hadiah kepada Hamza. Dalam narasi Abdullah ibn Umar, seorang budak perempuan berteriak bahwa budak hitam itu telah membunuhnya, dan Wahshi mengatakan bahwa dia telah membunuh baik yang terbaik maupun yang terburuk. {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:43:30} {cite:assabile-abu-ishaq-alheweny madrassat-al-hayat/ep09 00:44:00}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa Abu Dasmah al-Habashi adalah salah satu pahlawan Mawali pada era pra-Islam dan bahwa ia bertarung melawan Hamza, paman Nabi, pada hari Minggu. Kemudian ia datang kepada Nabi bersama delegasi dari Taif, menyaksikan Yarmouk, ikut serta dalam pembunuhan Musaylimah, dan mengklaim telah menembaknya dengan tombak yang sama. Ia menetap di Homs dan meninggal di sana sekitar tahun 25 {cite:islamenc 108/10409}.

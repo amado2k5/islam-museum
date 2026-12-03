@@ -2,19 +2,20 @@
 id: concept/adhm
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/adhm.md}
 ---
-## Summary
-In the lexicon, adhm is the bone that has flesh on it; its plurals are 'idham and 'izam {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11666}.
+## Ringkasan
+Dalam kamus, adhm adalah tulang yang mengandung daging; jamaknya adalah 'adham' dan 'azm' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11666}.
 
-## Purity of bones
-Most jurists hold a human bone pure, living or dead, and the bone of a lawfully slaughtered edible animal pure; a fish bone remains pure after death {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11666}. The bone of carrion or of a non-edible animal is impure according to the Malikis, Shafi'is and Hanbalis; the Hanafis hold it pure {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11666} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11667}.
+## Kemurnian tulang
+Sebagian besar ahli hukum menganggap tulang manusia murni, baik yang hidup maupun mati, dan tulang hewan yang dapat dimakan secara hukum disembelih sebagai murni; sedangkan tulang ikan, dianggap murni setelah kematian {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11666}. Tulang bangkai atau hewan yang tidak layak dimakan tidak dianggap najis menurut Maliki, Shafi'i, dan Hanbali; sedangkan Hanafi, mereka menganggapnya murni. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11666} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11667}.
 
-## Cleansing with a bone
-The Shafi'is and Hanbalis forbid it; the Hanafis dislike it as forbidden but accept that it suffices; the Malikis distinguish the pure bone from the impure one {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11667} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11668}.
+## pembersihan tulang
+Syafi'i dan Hanbal melarang hal ini; sedangkan Hanafi, mereka tidak menyukainya sebagai hal yang dilarang tetapi menerima bahwa itu sudah cukup; Maliki membedakan kebesaran murni dari yang tidak murni {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11667} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11668}.
 
-## Retaliation for a bone
-Most jurists allow retaliation for a bone only at a joint {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11668}.
+## Balas dendam atas kebesaran
+Sebagian besar hakim hanya mengizinkan balas dendam pada tulang di sendi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11668}.
 
-## Where to look further
-Slaughter with a bone is treated under «slaughter», and ivory under «ivory» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11668}.
+## Lokasi Pencarian
+Penyembelihan dengan tulang dianggap sebagai 'penyembelihan,' dan gading dalam kategori 'gading' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11668}.

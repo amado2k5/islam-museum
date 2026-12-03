@@ -1,12 +1,13 @@
 ---
-id: "event/al-hadi-sends-his-son-abu-al-qasim-to-dhamar-and-appoints-ahmad-ibn-yusuf-al-haddaqi-as-judge-after-293-ah"
+id: event/al-hadi-sends-his-son-abu-al-qasim-to-dhamar-and-appoints-ahmad-ibn-yusuf-al-haddaqi-as-judge-after-293-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-sends-his-son-abu-al-qasim-to-dhamar-and-appoints-ahmad-ibn-yusuf-al-haddaqi-as-judge-after-293-ah.md}
 ---
 
 ## Overview
-Al-Hadi sends his son Abu al-Qasim to Dhamar and appoints Ahmad ibn Yusuf al-Haddaqi as judge. Muhammad ibn Yahya fights the Qarmatians in that district and then, as they advance on Dhamar, joins his father in Sanaa.
+Al-Hadi mengirim putranya Abu al-Qasim ke Dhamar dan mengangkat Ahmad ibn Yusuf al-Hadqi sebagai hakim. Muhammad ibn Yahya bertempur melawan Qarmatian di daerah itu, kemudian, saat mereka maju menuju Dhamar, ia bergabung dengan ayahnya di Sana'a.
 
 ## Detail
-Al-Hadi sent his son Abu al-Qasim to Dhamar and appointed Ahmad ibn Yusuf al-Haddaqi as judge there. Muhammad ibn Yahya was fighting the Qarmatians in that district. The Qarmatians grew stronger, and Isa al-Yafi'i helped them, and they marched toward Dhamar. Muhammad ibn Yahya went out and joined his father al-Hadi at Sanaa.
+Al-Hadi mengirim putranya Abu al-Qasim ke Dhamar dan menunjuk Ahmad ibn Yusuf al-Haddaqi sebagai hakim di sana. Muhammad ibn Yahya sedang melawan Qarmatian di daerah itu. Qarmatian semakin kuat, dan Isa al-Yafi membantu mereka, sehingga mereka menuju Dhamar. Muhammad ibn Yahya pergi dan bergabung dengan ayahnya al-Hadi di Sana'a.

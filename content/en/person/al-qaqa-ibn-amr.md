@@ -2,15 +2,16 @@
 id: person/al-qaqa-ibn-amr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-qaqa-ibn-amr.md}
 ---
 ## Overview
-Al-Qa'qa' ibn Amr, a commander of the heroes of al-Qadisiyya according to al-Mas'udi. He came with Hashim ibn Utba as reinforcements from Syria, with five thousand horsemen from Rabi'a and Mudar and a thousand from Yemen, a month after the conquest of Damascus. {cite:muruj-al-dhahab p. 609-610}
+Al-Qa'qa' ibn Amr, pemimpin para pahlawan Qadisiyyah menurut al-Masadi. Ia datang bersama Hashim ibn Utbah sebagai bala bantuan dari Suriah, dengan lima ribu penunggang kuda dari Al-Rabi', seorang guru, dan seribu dari Yaman, sebulan setelah penaklukan Damaskus. {cite:muruj-al-dhahab p. 609-610}
 
-## The single combat
-He came out in front of the line and called: "Is there a challenger?" Bahman ibn Jadhawayh came out to him, who was Dhu al-Hajib. Al-Qa'qa' called: "For the vengeance of Abu Ubayd and Salit and their companions on the day of the Bridge!" and killed him. {cite:muruj-al-dhahab p. 609-610}
+## Pertarungan solo
+Dia keluar ke depan barisan dan berseru: "Apakah ada unit?" Bahman ibn Jadawiya keluar kepadanya, dan dia adalah Dhu al-Hajib. Al-Qa'a berseru: "Untuk membalas Abu Ubaid, Slit, dan rekan-rekannya pada Hari Jembatan!" dan membunuhnya. {cite:muruj-al-dhahab p. 609-610}
 
-It is said that he killed thirty men that day in thirty charges, and that the last he killed was Buzurjmihr. {cite:muruj-al-dhahab p. 609-610}
+Dikatakan bahwa ia membunuh tiga puluh orang dalam tiga puluh serangan hari itu, dan yang terakhir membunuhnya adalah Buzurajmir. {cite:muruj-al-dhahab p. 609-610}
 
-## Notes for researchers
-- The report is given by al-Mas'udi alone in the data, with no dates. It needs an additional source.
+## Catatan untuk Peneliti
+- Laporan ini hanya disediakan oleh Al-Masoudi dalam pernyataan, tanpa tanggal. Sumber tambahan diperlukan.

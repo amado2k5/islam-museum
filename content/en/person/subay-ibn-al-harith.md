@@ -2,14 +2,15 @@
 id: person/subay-ibn-al-harith
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/subay-ibn-al-harith.md}
 ---
 
-## Summary
-Chief of Banu Malik of [[group/thaqif|Thaqif]], nicknamed Dhu al-Khimar; he led Banu Malik's banner with his brother Ahmar in the [[event/battle-of-hunayn|Hunayn campaign]] — fighting grew fierce around their banner and about seventy of their men were killed {cite:ibn-hisham-saqqa 4/80, 90-91}.
+## Ringkasan
+Presiden Bani Malik [[group/thaqif|Al, Saqif]], dijuluki Dhu al-Khimar; ia memimpin panji Banu Malik bersama saudaranya Ahmar dalam [[event/battle-of-hunayn|Kampanye Haeen]] — Pertempuran semakin sengit di sekitar panji mereka, dan sekitar tujuh puluh orang mereka tewas {cite:ibn-hisham-saqqa 4/80, 90-91}.
 
-## Banu Malik's fight
-Banu Malik fought desperately at Hunayn under the banner of Subay' and his brother Ahmar ibn al-Harith; seventy dead fell beneath their banner as they fought the Muslims around it, until they broke and followed on to Ta'if {cite:ibn-hisham-saqqa 4/90-91}.
+## Pertempuran Banu Malik
+Ia bertempur dengan sengit di Banu Malik di Hunayn di bawah panji Sabai' dan saudaranya Ahmar ibn al-Harith; tujuh puluh tewas di bawah panji mereka saat bertempur melawan Muslim di sekitarnya, hingga mereka runtuh dan mengikuti Taif {cite:ibn-hisham-saqqa 4/90-91}.
 
 ## For young visitors
-A chief of Thaqif nicknamed Dhu al-Khimar, who led his clan Banu Malik in the battle; they fought hard defending their banner until they withdrew to their city Ta'if.
+Pemimpin Thaqif, yang dijuluki Dhu al-Khimar, memimpin sukunya Banu Malik dalam pertempuran; mereka bertempur dengan sengit, mempertahankan panji mereka hingga mundur ke kota mereka, Taif.

@@ -2,17 +2,12 @@
 id: person/mulla-daud
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/welch-india-art-and-culture-1985, printed p. 136"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mulla-daud.md}
 ---
 ## Overview
-Mulla Da'ud was a poet of the Delhi Sultanate period who composed the *Laur Chanda* or *Chandayana* (The Story of Chanda) in the Avadhi dialect of Hindi in 1377-78 and dedicated it to Jahan Shah, vizier of Sultan [[person/firuz-shah-tughluq|Firuz Shah Tughluq]]. {cite:welch-india-art-and-culture-1985 p. 136}
+Mulla Dawood adalah seorang penyair dari era Kesultanan Delhi, yang menulis cerita 'Lor Chanda' atau 'Chandain' (Kisah Chanda) dalam dialek Odia Hindi pada tahun 1377–1378, dan mendedikasikannya kepada Jahan Shah, menteri Sultan [[person/firuz-shah-tughluq|Feroz Shah menutup]]. {cite:welch-india-art-and-culture-1985 p. 136}
 
-## His legacy
-The romance was widely popular: parts of at least five illustrated pre-Mughal copies survive, among them [[object/chandayana-prince-of-wales-museum|the copy]] of which the Prince of Wales Museum in Bombay holds sixty-eight miniatures. {cite:welch-india-art-and-culture-1985 p. 136} Welch counts a sixteenth-century *Chandayana* among the loveliest of all Sultanate manuscripts, its Iranian and Indian elements in balanced synthesis. {cite:welch-india-art-and-culture-1985 p. 119}
+## Dampaknya
+Kisahnya sangat populer, dengan bagian dari setidaknya lima salinan bergambar yang tersisa sebelum era Mughal, termasuk [[object/chandayana-prince-of-wales-museum|Versi]] Di mana Prince of Wales Museum di Bombay memperoleh enam puluh delapan fotonya. {cite:welch-india-art-and-culture-1985 p. 136} Walsh dianggap sebagai salah satu manuskrip terindah dari Kesultanan, versi abad ke-16 dari 'Chandin' yang menyeimbangkan unsur Iran dan India. {cite:welch-india-art-and-culture-1985 p. 119}

@@ -1,28 +1,29 @@
 ---
 id: person/waheeduddin-salim
 lang: en
-source_lang: ur
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/waheeduddin-salim.md}
 ---
 ## Summary
-Maulvi Syed Waheeduddin Salim was an Urdu scholar, writer and linguist from Panipat, a close associate of Sir Syed Ahmad Khan and the first professor of Urdu at Osmania University in Hyderabad. He is remembered above all for *Vaz-i Istalahat*, the first Urdu book on the coining of scholarly terminology. He has no English Wikipedia article and no Wikidata item; this record rests on the Urdu Wikipedia article and on the biographical sketch written by his contemporary Maulvi Abdul Haq in *Chand Hum Asr*. {cite:wikipedia-waheeduddin-salim-ur} {cite:abdul-haq-waheeduddin-salim}
+Maulvi Syed Wahiduddin Salim adalah seorang cendekiawan, penulis, dan ahli bahasa Urdu dari Bani Bet, sahabat dekat Sir Syed Ahmad Khan, dan profesor pertama bahasa Urdu di Universitas Osmaniya di Hyderabad. Ia terutama disebutkan dalam bukunya 'Wadh Idhlat Iqlat', buku Urdu pertama tentang terminologi ilmiah. Ia tidak memiliki artikel di Wikipedia bahasa Inggris maupun entri di Wikidata; entri ini didasarkan pada artikel Wikipedia Urdu dan gambar pribadi yang ditulis oleh rekan seangkatannya, Mawlawi Abdul Haq, dalam bukunya 'Chand Hamasr'. {cite:wikipedia-waheeduddin-salim-ur} {cite:abdul-haq-waheeduddin-salim}
 
-## Life
-Salim was born at Panipat into a well-known family; his father, Haji Fariduddin, was the custodian (mutawalli) of the shrine of Shah Sharafuddin Bu Ali Qalandar. He received his early education at Panipat, then moved to Lahore, where he completed his study of Arabic and Persian and passed the matriculation examination. He entered the education department of Bahawalpur state, worked for a time as head maulvi at Rampur, and kept a medical practice (matab) at Panipat for a period. {cite:wikipedia-waheeduddin-salim-ur}
+## Kehidupannya
+Salim lahir di Bani Pat dari keluarga terkenal; ayahnya, Haji Fariduddin, adalah penjaga mausoleum Shah Sharafuddin Bu Ali Qalandar. Ia menerima pendidikan awal di Bani Pat, lalu pindah ke Lahore di mana ia menyelesaikan studi bahasa Arab dan Persia serta lulus ujian matrikulasi. Ia masuk ke administrasi pendidikan di Dawlat Bahawalpur, bekerja sebagai kepala sekolah (kepala sekolah) (Kepala Maulvi) di Rampur, dan mendirikan klinik medis di Bani Pat untuk sementara waktu. {cite:wikipedia-waheeduddin-salim-ur}
 
-Through the intercession of Altaf Hussain Hali he met Sir Syed Ahmad Khan, who, impressed by him, took him on as his secretary; the association lasted until Sir Syed's death in 1898. Salim afterwards brought out his own journal, *Ma'arif*, and edited the Scientific Society's journal (the Aligarh Gazette), the *Muslim Gazette* of Lucknow and the *Zamindar* of Lahore. {cite:wikipedia-waheeduddin-salim-ur}
+Melalui mediasi Altaf Hussain Hali, ia bertemu Sir Syed Ahmad Khan, yang terkesan dengan Syed dan mengangkatnya sebagai sekretarisnya. Persahabatan itu bertahan hingga kematian Sir Syed pada tahun 1898. Setelah itu, Salim menerbitkan majalahnya sendiri 'Ma'arif,' dan mengedit jurnal 'Al-Jami' (Gazette Alikra), 'Muslim Gazette' di Lucknow, dan 'Zamindar' di Lahore. {cite:wikipedia-waheeduddin-salim-ur}
 
-His essays and translations brought him to Hyderabad, where at the Dar-ul-Tarjuma (the state translation bureau) he wrote his famous book *Vaz-i Istalahat* on terminology. When Osmania University was founded, he was appointed its first assistant professor of Urdu, and was later raised to professor. {cite:wikipedia-waheeduddin-salim-ur} {cite:abdul-haq-waheeduddin-salim}
+Artikel dan terjemahannya membawanya ke Hyderabad, di mana ia menulis buku terkenalnya 'Wad' Etsalat on Terminology, di Dar al-Tarjamulah. Ketika Universitas Osmaniya didirikan, ia diangkat sebagai asisten profesor pertama dalam bahasa Urdu, kemudian dipromosikan menjadi profesor. {cite:wikipedia-waheeduddin-salim-ur} {cite:abdul-haq-waheeduddin-salim}
 
-## Works
-The Urdu article lists among his works *Urdu Deomala* (a study of Urdu idiom), *Arabon ki Shayari* (The Poetry of the Arabs) and *Tulsi Das ki Shayari* (The Poetry of Tulsidas). Abdul Haq's sketch confirms *Vaz-i Istalahat* as the first Urdu book on the art of terminology, and notes that his collected poetry was published after his death as *Afkar-i Salim* (1938). {cite:wikipedia-waheeduddin-salim-ur} {cite:abdul-haq-waheeduddin-salim}
+## Karya-karyanya
+Artikel dalam bahasa Urdu menyebutkan karya-karyanya "Urdu Diomala" (studi tentang dialog Urdu), "Arboon Ki Sha'ari" (puisi Arab), dan "Tulsi Das Ki Sha'ari" (puisi Tulsidas). Rasm Abdul Haq mengonfirmasi bahwa "Wadd Idhilat" adalah buku Urdu pertama tentang seni terminologi, dan disebutkan bahwa kumpulan puisinya diterbitkan secara anumerta dengan judul "Thoughts of Saleem" (1938). {cite:wikipedia-waheeduddin-salim-ur} {cite:abdul-haq-waheeduddin-salim}
 
-## Dates
-The two sources disagree, and the museum preserves both readings rather than choosing silently. The Urdu Wikipedia article gives his birth year as 1869 and his death year as 1927. Maulvi Abdul Haq, who knew him, gives his birth as 1867 at Panipat and his death on 29 July 1928 at Malihabad, Lucknow. The record's date fields follow the Urdu article for the birth year and Abdul Haq for the death date, with the conflict stated in both places. {cite:wikipedia-waheeduddin-salim-ur} {cite:abdul-haq-waheeduddin-salim}
+## Tanggal
+Kedua sumber berbeda, dan museum mempertahankan kedua bacaan bersama-sama, bukan pilihan diam. Artikel Wikipedia dalam bahasa Urdu mencantumkan tahun kelahirannya sebagai 1869 dan tahun kematiannya sebagai 1927. Adapun Mawlawi Abdul Haq, yang secara pribadi ia kenal, mencantumkan tahun kelahirannya sebagai 1867 di Bani Pit dan kematiannya pada 29 Juli 1928 di Malihabad, Lucknow. Kolom tanggal dalam catatan mencatat artikel Urdu pada tahun lahir dan Abdul Haq pada tanggal kematian, dengan perbedaan yang disebutkan di kedua tempat tersebut. {cite:wikipedia-waheeduddin-salim-ur} {cite:abdul-haq-waheeduddin-salim}
 
-## Faith
-No source read for this record names a school or denomination for Salim himself, and the museum records none. His father's custodianship of the Panipat shrine is family background, not an attestation of the son's school. {cite:wikipedia-waheeduddin-salim-ur} {cite:abdul-haq-waheeduddin-salim}
+## sekte
+Tidak ada sumber yang membaca catatan ini yang menyebutkan sekte atau sekte Selim sendiri, juga museum tidak mencatat apa pun tentang dirinya. Ayahnya mengambil alih makam Bani Pitt dengan latar belakang keluarga, bukan bukti doktrin putranya. {cite:wikipedia-waheeduddin-salim-ur} {cite:abdul-haq-waheeduddin-salim}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.

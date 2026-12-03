@@ -2,15 +2,16 @@
 id: practice/tahnik
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/tahnik.md}
 ---
-## The practice
-Sheikh Omar Abdelkafy describes tahnik as chewing a date and then rubbing it on the newborn's palate with a clean finger. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00} {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}
+## Atribut
+Sheikh Omar Abdelkafi menggambarkan tahnik sebagai mengambil kurma, menjilatnya, lalu mengelap langit-langit mulut bayi dengan jari bersih. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00} {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}
 
-## Its place
-The Sheikh mentions tahnik in the context of aqiqa and the shaving of the newborn's hair, and says it is done on the seventh day after birth (needs_source: the day is spoken once in the transcript). {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}
+## Posisi
+Sheikh menyebut tahneek dalam konteks 'aqiqah' dan mencukur rambut bayi yang baru lahir, dan mengatakan itu terjadi pada hari ketujuh setelah lahir. ⁦(needs_source: اليوم يرد مرة واحدة في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}
 
-## From the lectures: tahnik on the seventh day
-The speaker says a newborn is given tahnik on the seventh day after birth: a date is chewed and then rubbed on the child's palate with a finger {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}.
-He gives a reason that doctors say teeth have sockets around the gums and that this helps teeth grow quickly; he attributes this to doctors without a source, so it is not adopted here (needs_source) {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}.
-In the same passage he mentions a claim about Ibrahim's circumcision after eighty; the sentence is garbled and is not written here (needs_source).
+## Dari episode 'The Sheikh's Creed': Tahneek pada Hari Ketujuh
+Sheikh menyebutkan bahwa bayi yang baru lahir menjadi bijak setelah lahir pada hari ketujuh dengan mengambil buah, lalu mengelap mulut bayi dengan jari {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}.
+Sheikh menjelaskan hal ini dengan mengatakan bahwa dokter gigi memiliki kantong di sekitar gusi, yang membantu pertumbuhan gigi dengan cepat; frasa ini dikutip oleh Sheikh dari dokter tanpa sumber, sehingga tidak diadopsi di sini (needs_source) {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}.
+Sheikh menyebutkan dalam pernyataan yang sama apa yang dikaitkan dengan Abraham mengenai sunat setelah tahun delapan puluh, yang merupakan pernyataan membingungkan yang tidak tertulis di sini (needs_source).

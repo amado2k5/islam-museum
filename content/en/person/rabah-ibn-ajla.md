@@ -2,8 +2,8 @@
 id: person/rabah-ibn-ajla
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rabah-ibn-ajla.md}
 ---
-
-## Overview
-Rabah ibn Ajla, soothsayer of al-Yamama. al-Mas'udi reports that a poet composed a well-known verse about him, pairing him with the soothsayer of Najd. He counts him among the soothsayers together with al-Ablaq al-Azdi, al-Ahlaj al-Dahri, Urwa ibn Zayd al-Azdi and Kuhind. {cite:muruj-al-dhahab p.484-485} The source does not firmly attribute the verse to Urwa ibn al-Ward (it says "or someone else").
+## Ringkasan
+Rabah ibn Ajla, peramal Al-Yamama. Al-Mas'udi menyebutkan bahwa penyair ini menulis sebuah puisi terkenal yang mengaitkannya dengan peramal Najd, dan di antara para peramal ia bersama Al-Ablak Al-Azdi, Al-Ahlaj Al-Dahri, Urwah bin Zayd Al-Azdi, dan Hind. {cite:muruj-al-dhahab p.484-485} Atribusi ayat kepada Urwah ibn al-Ward dalam sumber ini bukanlah jussif (ia berkata: 'atau yang lain').

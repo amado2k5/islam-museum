@@ -2,19 +2,20 @@
 id: person/mirza-ghiyas-beg
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mirza-ghiyas-beg.md}
 ---
 
-Ghiyath al-Din Muhammad Tehrani, known as Mirza Ghiyas Beg, was born about 1544 at Tehran, the youngest son of Khwajeh Mohammad-Sharif, a poet who served as vizier in Safavid Khurasan and then at Isfahan, where he died in 1576. The family fell into disgrace and poverty after the father's death, and Ghiyas Beg resolved to emigrate to India, where Akbar's court was becoming a centre of trade and culture {cite:wikipedia-mirza-ghiyas-beg-en}{cite:iranica-ghiath-beg-2001}.
+Ghiyath al-Din Muhammad al-Tehrani, yang dikenal sebagai Mirza Ghiyath Beg, lahir sekitar tahun 1544 di Teheran. Ia adalah putra bungsu dari Khwaja Muhammad Sharif, penyair dan menteri para penguasa Safavid Khorasan, yang saat itu menjadi wazir Isfahan, yang meninggal pada tahun 1576. Setelah kematian ayahnya, situasi keluarga memburuk dan mengalami kesulitan, sehingga Ghiyath Beg memutuskan untuk bermigrasi ke India, di mana istana Akbar si Mongol menjadi pusat perdagangan dan budaya yang sedang berkembang {cite:wikipedia-mirza-ghiyas-beg-en}{cite:iranica-ghiath-beg-2001}.
 
-## The journey to India
+## Migrasi
 
-The family was robbed on the road and reduced to two mules. At Kandahar his wife Asmat Begam gave birth to a daughter, Mihr-un-Nissa - the future Nur Jahan, the most powerful woman of the Mughal court - and the merchant Malik Masud sheltered the destitute family and later helped Ghiyas Beg enter Akbar's service {cite:wikipedia-mirza-ghiyas-beg-en}.
+Dalam perjalanan, keluarga itu dirampok hingga hanya tersisa dua keledai, dan di Kandahar, istrinya Ismat Begum melahirkan putrinya Dowry of Women — yang kemudian menjadi Nur Jahan, wanita paling berkuasa di istana Mughal — sehingga keluarga tersebut menerima pedagang Malik Masood, yang kemudian membawa Ghayath Beg untuk lebih banyak mengabdi {cite:wikipedia-mirza-ghiyas-beg-en}.
 
-## Rise under Akbar and Jahangir
+## Bangkit dalam pelayanan pihak-pihak yang lebih besar dan berbeda
 
-Akbar appointed him diwan (treasurer) of the province of Kabul, and for his financial skill awarded him the title I'timad-ud-Daulah, "Pillar of the State". Under Jahangir his rise was swift: in 1611 the emperor married his daughter Nur Jahan and made Ghiyas Beg Vakil - grand vizier - of the whole empire, an office he held until 1621; by 1615 he had reached a rank of 6,000 men, with a standard and drums, honours normally reserved for great princes. His son Abu'l-Hasan Asaf Khan became a leading general and, under Shah Jahan, grand vizier; Ghiyas Beg was thus also the maternal grandfather of Mumtaz Mahal {cite:wikipedia-mirza-ghiyas-beg-en}{cite:iranica-ghiath-beg-2001}.
+Akbar membawanya ke dalam pelayanannya dan mengangkatnya sebagai Diwana (pejabat keuangan) provinsi Kabul, unggul dalam manajemen keuangan hingga dijuluki 'Etemad al-Dawla,' yang berarti pilar negara. Selama masa pemerintahan Jahangir, ia naik dengan cepat: Jahangir menikahi putrinya Nur Jahan pada tahun 1611, mengangkatnya sebagai wakil kerajaan—wazir agung seluruh kekaisaran—dari tahun 1611 hingga 1621, dan pada tahun 1615 telah mencapai pangkat enam ribu orang dengan panji dan genderang, sebuah kehormatan yang diperuntukkan bagi para pangeran agung. Putranya Abu al-Hasan Asif Khan menjadi komandan dan kemudian wazir agung selama masa pemerintahan Shah Jahan, sehingga Ghiyath Beg juga menjadi kakek kakek dari pihak ibu ibunya {cite:wikipedia-mirza-ghiyas-beg-en}{cite:iranica-ghiath-beg-2001}.
 
-## Death and tomb
+## Kematian dan Mausoleum
 
-The Encyclopaedia Iranica dates his death, near Kangra as the royal camp moved towards its Kashmir summer quarters, to 1031/1622; the current English article gives January 1621 instead, and this record follows the Iranica dating while noting the variant. His body was carried to Agra and buried on the left bank of the Yamuna, where Nur Jahan afterwards built the Tomb of I'timad-ud-Daulah (1622-1628), a jewel of Mughal marble inlay and a forerunner of the Taj Mahal {cite:iranica-ghiath-beg-2001}{cite:wikipedia-mirza-ghiyas-beg-en}.
+Ensiklopedia Iran mencatat kematiannya di dekat Kangra pada tahun 1031 H/1622 M saat kamp kerajaan bergerak menuju peristirahatan Kashmir, sementara artikel Inggris saat ini menempatkan kematiannya pada Januari 1621; catatan ini diikuti oleh tanggal Ensiklopedia Iran beserta bukti perselisihan tersebut. Jenazahnya dipindahkan ke Agra dan dimakamkan di tepi kiri Sungai Yamna, di mana putrinya Nur Jahan kemudian membangun 'Mausoleum Etimad al-Dawla' (1622–1628), salah satu bangunan terindah dari era Mughal dan arsitektur marmer terkemuka yang mencapai puncaknya di Taj Mahal {cite:iranica-ghiath-beg-2001}{cite:wikipedia-mirza-ghiyas-beg-en}.

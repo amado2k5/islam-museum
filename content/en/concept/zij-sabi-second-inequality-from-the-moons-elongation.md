@@ -1,12 +1,12 @@
 ---
 id: concept/zij-sabi-second-inequality-from-the-moons-elongation
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-second-inequality-from-the-moons-elongation.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-second-inequality-from-the-moons-elongation.md}
 ---
-## Summary
-The second inequality, which follows the elongation of the Moon relative to the Sun, reaches about two-thirds and two-thirds in the largest case observed by observers. Added to this unique inequality, the total reaches about seven parts and forty minutes. {cite:zij-sabi-nallino-byblion p.79}.
+## Ringkasan
+Ketidaksamaan kedua, yang mengikuti perpanjangan bulan terhadap matahari, mencapai sekitar dua pertiga dan dua pertiga batas dalam kasus yang paling diamati oleh pengamat. Selain variasi unik ini, totalnya mencapai sekitar tujuh bagian empat puluh menit. {cite:zij-sabi-nallino-byblion p.79}.
 
-## Observation and sum
-He claims to have observed numerous lunar eclipses, fixed their times and environments, and found the unique inequality as described. He then shows that the two inequalities together make about seven parts and forty minutes, the sum used by the tables. {cite:zij-sabi-nallino-byblion p.79}.
+## Pengamatan dan Penjumlahan
+Ia mengklaim telah mengamati banyak gerhana bulan, menentukan waktu dan lingkungannya, serta menemukan variasi unik seperti yang dijelaskan. Ia kemudian menjelaskan bahwa kedua variasi ini bersama-sama berjumlah sekitar tujuh bagian empat puluh menit, yang merupakan jumlah yang digunakan dalam tabel-tabel tersebut. {cite:zij-sabi-nallino-byblion p.79}.

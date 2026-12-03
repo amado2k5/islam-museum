@@ -2,13 +2,14 @@
 id: concept/ibn-al-ibn
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ibn-al-ibn.md}
 ---
-## Summary
-A son's son is the male first descendant of a son, by blood or by fostering. He is called a grandson, and the word son is used of him figuratively. He is an agnate: the higher son excludes him, and he excludes those below him, and he makes agnate his sisters and his paternal female cousins who stand level with him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1458} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}
+## Ringkasan
+Anak laki-laki adalah anak laki-laki pertama dari seorang putra, baik melalui darah maupun riba. Ia disebut cucu, dan kata 'anak' digunakan secara kiasan untuknya. Ia adalah putra seorang maml: putra sulung mengecualikannya, mengecualikan mereka yang di bawahnya, dan membuat saudara perempuan serta sepupunya di pihak ayah berdiri setara dengannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1458} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}
 
-## General ruling
-The jurists agree that a son's son is an agnate. They differ on whether he may contract his grandmother in marriage: the majority hold that he has this right, and the Shafi'is disagree. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}
+## Kesimpulan Keseluruhan
+Para ahli hukum sepakat bahwa anak laki-laki dari anak laki-laki dianggap sebagai pernikahan. Mereka berbeda pendapat apakah diperbolehkan menikah dengan neneknya: mayoritas percaya ia memiliki hak ini, sementara umat Shafiyat tidak setuju dengannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}
 
-## Where it is discussed
-His share in inheritance is treated under the fixed shares when agnates are reached; his right in marriage under those who have the guardianship of marriage; and the rules of exclusion in their places. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}
+## Lokasi Pencarian
+Bagian warisannya diperlakukan sebagai bagian tetap saat keluarga ditemui; haknya untuk menikah dengan mereka yang memiliki hak asuh; dan aturan pengecualian di lokasi mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1459}

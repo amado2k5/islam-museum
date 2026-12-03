@@ -2,23 +2,24 @@
 id: event/flood-of-al-aram
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/flood-of-al-aram.md}
 ---
 
-## Summary
-The bursting of the [[building/marib-dam|Marib Dam]] in 450 or 451 CE, according to The Sealed Nectar's estimate. It was the great flood that the Qur'an mentions as the flood of al-Arim, a major event that led to the ruin of settlement and the scattering of peoples. {cite:mubarakpuri-raheeq p.24} {cite:tafhim-al-quran 4/195-198}
+## Ringkasan
+Ledakan [[building/marib-dam|Bendungan Marib]] Pada tahun 450 M atau 451 M, nektar yang disegel adalah banjir besar yang disebut dalam Al-Qur'an sebagai banjir 'Arim, peristiwa besar yang menyebabkan kehancuran peradaban dan penyebaran bangsa {cite:mubarakpuri-raheeq p.24} {cite:tafhim-al-quran 4/195-198}.
 
-## Background
-After [[place/yemen|Yemen]] gained its independence from the [[event/first-abyssinian-occupation-of-yemen|first Abyssinian occupation]] in 378 CE, breaches began to appear in the Marib Dam, until the great flood came. {cite:mubarakpuri-raheeq p.24} The dam had begun to be built in the time of the mukarrib kings of [[polity/kingdom-of-saba|Saba]], and it has great importance in the history of Yemen. {cite:mubarakpuri-raheeq p.23} {cite:mubarakpuri-raheeq p.24}
+## Sebelumnya
+Setelah dia mencapai [[place/yemen|Yaman]] Kemerdekaannya dari [[event/first-abyssinian-occupation-of-yemen|Pendudukan Abyssinia Pertama]] Pada tahun 378 M, retakan mulai muncul di Bendungan Marib, hingga banjir besar terjadi {cite:mubarakpuri-raheeq p.24}. Bendungan ini mulai dibangun pada masa Makarba [[polity/kingdom-of-saba|Saba]] Kota ini memiliki makna signifikan dalam sejarah Yaman {cite:mubarakpuri-raheeq p.23} {cite:mubarakpuri-raheeq p.24}.
 
-## Its effect
-In the chapter on the peoples of the Arabs, the author states that the migration of most clans of [[group/kahlan|Kahlan]] from Yemen took place shortly before the flood of al-Arim, when their trade failed. {cite:mubarakpuri-raheeq p.16} He also states that the flood was a major event that led to the ruin of civilisation and the scattering of peoples. {cite:mubarakpuri-raheeq p.24}
+## Dampak
+Penulis menyebutkan dalam bab tentang bangsa Arab bahwa migrasi sebagian besar klan [[group/kahlan|Kahlan]] Dari Yaman, itu terjadi tepat sebelum banjir 'Arim, ketika perdagangan mereka gagal. {cite:mubarakpuri-raheeq p.16}, dan bahwa banjir tersebut merupakan peristiwa besar yang menyebabkan kehancuran pembangunan perkotaan dan penyebaran masyarakat {cite:mubarakpuri-raheeq p.24}.
 
 ## In the Qur'an
-The Qur'an mentions the flood of al-Arim in Surat Saba ([[passage/quran-34-16|Saba 16]]). {cite:mubarakpuri-raheeq p.24}
+Al-Qur'an disebutkan dalam Surah Saba ([[passage/quran-34-16|Saba 16]]) {cite:mubarakpuri-raheeq p.24}.
 
-## Notes for researchers
-The dating is the author's estimate, drawn from Tafhim al-Qur'an and the history of the land of the Qur'an. He notes the wide disagreement among the sources in fixing the years. {cite:mubarakpuri-raheeq p.25} The academic dating of the dam's collapses from inscriptions has not yet been added.
+## Catatan untuk Peneliti
+Sejarah adalah penilaian penulis terhadap pemahaman Al-Qur'an dan sejarah tanah Al-Qur'an, dan menunjukkan perbedaan signifikan dalam sumber mengenai penentuan tahun. {cite:mubarakpuri-raheeq p.25}; dan penanggalan akademis runtuhnya bendungan dengan prasasti belum ditambahkan.
 
-## For young visitors
-Yemen had a great dam that held back the water. When it broke, a huge flood poured out and ruined the land, and many tribes emigrated from Yemen to the rest of the Peninsula.
+## Untuk pengunjung muda
+Yaman memiliki bendungan besar yang menampung air, tetapi ketika bendungan itu pecah, banjir besar melanda negara itu, menyebabkan banyak suku bermigrasi dari Yaman ke bagian lain pulau.

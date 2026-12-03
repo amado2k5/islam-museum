@@ -2,19 +2,20 @@
 id: person/halil-mutlu
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/halil-mutlu.md}
 ---
-## Summary
-Halil Mutlu is a Turkish weightlifter born in Bulgaria on 14 July 1973 under the name Halil Aliev, nicknamed "Dinamo". He is one of only four weightlifters in history to win three consecutive Olympic gold medals — at Atlanta 1996, Sydney 2000 and Athens 2004 — a five-time world champion who set more than 20 world records, and he has lived in Ankara since the early 1990s. {cite:wikipedia-halil-mutlu-en} {cite:wikidata-halil-mutlu}
+## Ringkasan
+Halil Mutlu adalah atlet angkat besi Turki yang lahir di Bulgaria pada 14 Juli 1973, bernama Khalil Aliyev, dijuluki 'Dynamo.' Ia adalah salah satu dari hanya empat atlet angkat besi dalam sejarah yang memenangkan tiga medali emas Olimpiade berturut-turut, yaitu di Atlanta 1996, Sydney 2000, dan Athena 2004. Ia adalah juara dunia lima kali dan pemegang lebih dari dua puluh rekor dunia, serta telah tinggal di Ankara sejak awal 1990-an. {cite:wikipedia-halil-mutlu-en} {cite:wikidata-halil-mutlu}
 
-## Early life and emigration
-Mutlu was born to an ethnic Turkish family in the village of Postnik near Momchilgrad (Mestanlı), in Bulgaria's Kardzhali Province. He began weightlifting at the age of ten under his coach İbrahim Elmalı, and took the weightlifter Naim Süleymanoğlu as his role model. Under the pressure of Bulgaria's assimilation campaign against its Turks he stopped training for two years, then came to Turkey in December 1989. {cite:wikipedia-halil-mutlu-tr} {cite:wikipedia-halil-mutlu-en}
+## Asal dan Migrasi
+Motlu lahir dalam keluarga etnis Turki di desa Bustnik dekat Mustanli (Momchilgrad) di provinsi Kyrghe Ali, Bulgaria. Ia mulai angkat besi pada usia sepuluh tahun di bawah pengawasan pelatihnya Ibrahim Al-Mali, dengan atlet angkat besi Naim Suleymanoglu menjadikannya panutan. Di bawah tekanan kampanye penyerapan yang dipaksakan Bulgaria terhadap Turki, ia berhenti berolahraga selama dua tahun, lalu bermigrasi ke Turki pada Desember 1989. {cite:wikipedia-halil-mutlu-tr} {cite:wikipedia-halil-mutlu-en}
 
 ## Career
-Mutlu won the Olympic gold medal at three consecutive Games: Atlanta 1996 in the 54 kg class, Sydney 2000 in the 56 kg class, and Athens 2004 in the 56 kg class — a feat only a handful of weightlifters have achieved in the history of the Games. {cite:wikipedia-halil-mutlu-ar} He was world champion five times, in 1994, 1998, 1999, 2001 and 2003, won nine senior European titles between 1994 and 2005, and broke more than 20 world records across the 52, 54 and 56 kg classes. {cite:wikipedia-halil-mutlu-en}
+Motlow memenangkan medali emas Olimpiade dalam tiga edisi berturut-turut: Atlanta 1996 di kategori 54 kg, Sydney 2000 di kategori 56 kg, dan Athena 2004 di kategori 56 kg, menjadi salah satu dari sedikit atlet angkat besi yang mencapai prestasi ini dalam sejarah Olimpiade. {cite:wikipedia-halil-mutlu-ar} Ia memenangkan Kejuaraan Dunia sebanyak lima kali pada tahun 1994, 1998, 1999, 2001, dan 2003, serta sembilan gelar besar Eropa antara tahun 1994 dan 2005, memecahkan lebih dari dua puluh rekor dunia di kelas berat 52, 54, dan 56 kg. {cite:wikipedia-halil-mutlu-en}
 
-## The ban and retirement
-In 2005 the International Weightlifting Federation banned him for two years after a test found nandrolone; Mutlu insisted that he had never knowingly taken steroids. {cite:wikipedia-halil-mutlu-en} He withdrew from the trials for the Beijing 2008 Olympics because he felt unready, and announced his retirement on 31 October 2008. {cite:wikipedia-halil-mutlu-tr}
+## Skorsing dan pensiun
+Pada tahun 2005, Federasi Angkat Besi Internasional menjatuhkan skorsing dua tahun setelah nandrolone ditemukan dalam analisisnya; Motlow bersikeras bahwa ia tidak pernah dengan sadar mengonsumsi steroid. {cite:wikipedia-halil-mutlu-en} Ia mengundurkan diri dari kualifikasi Olimpiade Beijing 2008 karena persiapan yang belum selesai, lalu mengumumkan pensiun pada 31 Oktober 2008. {cite:wikipedia-halil-mutlu-tr}
 
-## Sources
-- The source entities cited above, registered under `data/source/`.
+## Referensi
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.

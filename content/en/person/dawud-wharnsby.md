@@ -2,7 +2,8 @@
 id: person/dawud-wharnsby
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dawud-wharnsby.md}
 ---
-## Overview
-David Wharnsby Ali (born 1972 in Ontario, Canada) is a Canadian singer who embraced Islam. He is known for children's songs such as "The Islamic Song for Children" and the album "The Prophet and the Sufi". He belongs to the early generation of English-language Islamic nasheed. {cite:wikidata}
+## Ikhtisar
+Dawood Warnsby Ali (lahir tahun 1972 di Ontario, Kanada) adalah seorang penyanyi Kanada yang memeluk Islam; ia terkenal dengan lagu-lagu anak-anak seperti "The Islamic Song for Children" dan album "The Prophet and the Sufi." Ia termasuk generasi awal lagu-lagu Inggris. {cite:wikidata}

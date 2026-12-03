@@ -2,11 +2,12 @@
 id: building/ottoman-buildings-of-hungary
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/ottoman-buildings-of-hungary.md}
 ---
 
-## Overview
-The Ottoman buildings of Hungary are the surviving mosques, tombs, baths and fortresses of the Ottoman period, catalogued by Mehmet Emin Yılmaz's bilingual guide *A Guide for Ottoman Architecture in Hungary* (2024) across thirty-six named places from Buda-Pest to Pécs, Szigetvár and Kanije {cite:yilmaz-ottoman-architecture-hungary-2024 pp.20-21}.
+## Ringkasan
+Bangunan Ottoman di Hungaria: Koleksi Masjid, Mausoleum, Pemandian, dan Kastil yang Tersisa dari Pemerintahan Ottoman di Hungaria, yang disebutkan oleh pemandu Mehmet Emin Yilmaz berjudul "Arsitektur Ottoman di Hungaria" (2024), dalam dua bahasa di tiga puluh enam lokasi dari Budín, Büzt, Peć, Siğtór, dan Kánje. {cite:yilmaz-ottoman-architecture-hungary-2024 pp.20-21}.
 
-## What the guide records
-After the TDV Encyclopaedia of Islam's "Budin" article, the guide lays out visiting routes with a card per monument: in Buda-Pest the Tomb and museum of Gül Baba, the Veli Bej, Király, Tabakhâne, Yeşil Direkli and Rác baths, the Toygun Pasha and Sokollu Mustafa Pasha mosques (both now churches), Buda Castle, Abdurrahman Abdi Pasha's tomb and the Grand Mosque of Pest; in Pécs the Gâzi Kasım Pasha Mosque, the castle, and the cathedral that served as Sultan Süleyman Mosque; and in Szigetvár, Kanije and beyond the surviving tombs, mosques and baths {cite:yilmaz-ottoman-architecture-hungary-2024 pp.20-21,26-27,105-107}.
+## Apa yang disebutkan oleh bukti
+Panduan dimulai dengan artikel "Budin" dari Ensiklopedia Islam Turki, lalu menjelaskan rute kunjungan dengan kartu untuk setiap landmark: di Budin dan Besht, Turba Gul Baba dan museumnya, pemandian Vali Bey, Kirali, Tabakhane, Yaşil, Dirkli, dan Raj, masjid Tuygun Pasha dan Sicili Mustafa Pasha (yang kini menjadi dua gereja), Kastil Budin, makam Abdul Rahman Abdi Pasha, dan Masjid Besar di Besht; di Peyş, Masjid Gazi Qasim Pasha, kastil, dan sebuah katedral yang diubah menjadi masjid yang dinamai menurut Suleiman; dan di Sigtwar, Kanıca, serta sekitarnya, makam, masjid, dan pemandian yang tersisa {cite:yilmaz-ottoman-architecture-hungary-2024 pp.20-21,26-27,105-107}.

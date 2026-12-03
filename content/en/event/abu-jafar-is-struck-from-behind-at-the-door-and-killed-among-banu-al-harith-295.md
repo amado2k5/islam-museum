@@ -1,12 +1,13 @@
 ---
-id: "event/abu-jafar-is-struck-from-behind-at-the-door-and-killed-among-banu-al-harith-295"
+id: event/abu-jafar-is-struck-from-behind-at-the-door-and-killed-among-banu-al-harith-295
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abu-jafar-is-struck-from-behind-at-the-door-and-killed-among-banu-al-harith-295.md}
 ---
 
 ## Overview
-Al-Harith ibn al-Harith hid behind the door and struck Abu Ja'far from behind; he fell among Banu al-Harith, who struck him with swords until he died, and then stripped his arms, mount and goods.
+Al-Harith ibn Al-Harith bersembunyi di balik pintu dan memukul Abu Ja'far dari belakang; ia jatuh di antara Banu Al-Harith, yang memukulnya dengan pedang hingga ia meninggal, lalu senjata, kuda, dan hartanya dirampas.
 
 ## Detail
-The narrator says al-Harith ibn al-Harith had hidden behind the door. When Abu Ja'far came out toward them, al-Harith followed him from behind and struck him on the nape of the neck, and he fell among them. They put their swords into him until he died. They then stripped his arms and clothing. Al-Harith ibn al-Harith took his sword. A man of a clan whose name is withheld in this record took his coat of mail and lance. Others took his turban, his seal ring, his shield, his horse and his spear. The book names each of these men, and the names are not recorded here.
+Narator mengatakan bahwa Al-Harith ibn Al-Harith bersembunyi di balik pintu. Ketika Abu Ja'far keluar ke arah mereka, Al-Harith mengikutinya dari belakang dan memukul belakang lehernya, menyebabkan dia jatuh di antara mereka. Mereka menancapkan pedang mereka ke tubuhnya sampai dia meninggal. Kemudian mereka menanggalkan senjata dan pakaiannya. Al-Harith ibn Al-Harith mengambil pedangnya. Seorang pria dari suku bernama dia menyembunyikan baju zirah dan tombaknya di dalam daftar ini. Yang lain mengambil sorban, cincin, baju zirah, kuda, dan tombaknya. Buku itu menyebutkan nama-nama masing-masing pria ini, tetapi nama-nama tersebut tidak tercatat di sini.

@@ -2,16 +2,17 @@
 id: question/what-is-taqwa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-taqwa.md}
 ---
 
-## Short answer
-Taqwa is when a servant places between himself and what he fears and dreads a shield that protects him from it. It is a meaning the Qur'an repeats when it commands worship.
+## Jawaban singkatnya
+Pertemuan adalah ketika seorang hamba meletakkan perisai antara dirinya dan apa yang ia takutkan untuk melindunginya. Ini adalah makna yang diulang oleh Al-Qur'an saat memerintahkan ibadah.
 
-## Detailed answer
-Taqwa, in language and in the Islamic law, is when a person places a shield between himself and what he dreads. In Islam it is the fear of God and obedience to Him, as the entry [[concept/taqwa|Taqwa]] sets out.
-The Qur'an links fasting to taqwa in [[passage/quran-2-183|Al-Baqara 183]], so fasting counts among the means to taqwa, as the entry [[practice/sawm-ramadan|Fasting in Ramadan]] sets out.
-It is a meaning from which many moral qualities and acts of worship branch out. The entry [[concept/iman|Iman]] explains its connection to belief.
+## Jawaban rinci
+Kesalehan, dalam bahasa dan hukum Islam, adalah ketika seseorang meletakkan perisai antara dirinya dan apa yang ditakuti. Dalam Islam, itu adalah takut akan Tuhan dan ketaatan kepada-Nya, sebagai gerbang [[concept/taqwa|kesalehan]] Itu berjalan.
+Al-Qur'an mengaitkan puasa dengan kesalehan dalam [[passage/quran-2-183|Al-Baqarah 183]] Oleh karena itu, puasa dianggap sebagai sarana kesalehan, seperti halnya dalam pengantar [[practice/sawm-ramadan|Puasa di Ramadan]] Itu berjalan.
+Ini adalah makna dari mana banyak kualitas moral dan tindakan ibadah berasal. Pendahuluan [[concept/iman|iman]] Itu menjelaskan kaitannya dengan kepercayaan.
 
-## Not covered here
-Details and disagreements are added in the related entries.
+## Apa yang tidak disebutkan di sini
+Detail dan ketidaksesuaian ditambahkan dalam entri terkait.

@@ -2,12 +2,13 @@
 id: work/bulugh-al-maram
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/bulugh-al-maram.md}
 ---
-## Summary
-Bulugh al-Maram min Adillat al-Ahkam is Ibn Hajar al-Asqalani's collection of the hadiths on which legal rulings rest, arranged by the chapters of jurisprudence as an entry point for the learner into the evidence behind the questions of law. {cite:bulugh-al-maram}
+## Ringkasan
+Bulugh al-Maram min Adilat al-Ahkam adalah buku Ibn Hajar al-Asqalani tentang Hadis al-Ahkam, yang disusun berdasarkan bab-bab yurisprudensi untuk menjadi pengantar bagi pelajar tentang bukti masalah hukum. {cite:bulugh-al-maram}
 
 ## Details
-Ibn Hajar al-Asqalani (d. 852 AH) gathered in this book the hadiths on which jurists rely in deriving rulings, ordered by the chapters of fiqh from purity to inheritance, with indications of each hadith's transmission, grading and which of the canonical collections recorded it. {cite:bulugh-al-maram}
+Ibn Hajar al-Asqalani (wafat 852 H) mengumpulkan dalam buku ini hadit-hadits yang menjadi dasar keputusan, mengaturnya menurut bab yurisprudensi dari hukum pemurnian hingga warisan, sambil merujuk pada rantai hadis, tingkatnya, dan yang diceritakan oleh penulis kitab terpercaya. {cite:bulugh-al-maram}
 
-It became one of the most widely taught manuals of legal hadith: read with teachers and covered by commentaries and glosses, it has served generations of students as the bridge to the larger hadith compilations, gathering each text, its chain and its ruling in one place. An early printed edition is that of the Matba' Qayyumi at Kanpur, India, in 1323 AH. {cite:bulugh-al-maram}
+Buku ini menjadi salah satu teks hadits paling terkenal tentang aturan dalam pendidikan Islam. Buku ini dibacakan kepada para sheikh dan mencakup komentar serta catatan pinggir. Banyak murid telah beralih dari kitab ini ke kitab panjang Sunnah karena buku ini mengumpulkan hadits, rantai transmisi, dan keputusannya dalam satu tempat. Di antara edisi awalnya adalah edisi Al-Matba Al-Qayyumi di Kanpur, India, pada tahun 1323 H. {cite:bulugh-al-maram}

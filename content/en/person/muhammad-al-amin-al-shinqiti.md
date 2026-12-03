@@ -2,10 +2,14 @@
 id: person/muhammad-al-amin-al-shinqiti
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-al-amin-al-shinqiti.md}
 ---
 
-## Overview
-Muhammad al-Amin ibn Ahmad ibn Muhammadi al-Shinqiti al-Alawi. A Mauritanian scholar from a family of learning, known for learning and teaching in the lands of Shinqit. {cite:mawsuat-a3lam-ulama-adaba p.264}
+## Ringkasan
+Muhammad Al-Amin bin Ahmad bin Muhammadi Al-Shanqeeti Al-Alawi. Seorang ulama Mauritania dari keluarga cendekiawan, dikenal karena pengetahuan dan ajarannya di tanah Al-Shanqit. {cite:mawsuat-a3lam-ulama-adaba p.264}
 
-He was born in 1875 CE (1292 AH) and died in 1963 CE (1383 AH). These dates are traditional, from one source, and need an additional source. {cite:mawsuat-a3lam-ulama-adaba p.264}
+Ia lahir pada tahun 1875 M (1292 H) dan meninggal pada tahun 1963 M (1383 H). Tanggal-tanggal ini bersifat tradisional dari satu sumber dan memerlukan sumber tambahan. {cite:mawsuat-a3lam-ulama-adaba p.264}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa ia adalah Muhammad Al-Amin bin Muhammad Al-Mukhtar Al-Jakni Al-Shanqeeti, lahir pada tahun 1325 H, dan pernah menjadi anggota Dewan Ulama Senior, guru di Masjid Nabi, serta anggota Dewan Universitas Islam di Madinah. Ia memiliki banyak publikasi {cite:islamenc 108/10284}.

@@ -2,10 +2,14 @@
 id: person/yala-ibn-umayya
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yala-ibn-umayya.md}
 ---
 ## Overview
-Ya'la ibn Umayya ibn Abi 'Ubayda al-Tamimi of Mecca, ally of Quraysh — his mother being Munya bint Ghazwan, sister of 'Utba ibn Ghazwan. He embraced Islam on the day of the Conquest and excelled in it, witnessing al-Ta'if and Tabuk; he has some twenty hadiths, with material in the two Sahihs. {cite:siyar-alam-nubala-ideas-house p.4254}
+Ya'la ibn Umayyah ibn Abi Ubaidah al-Tamimi dari Mekah, sekutu Quraisy — ibunya adalah Minya bint Ghazwan, saudara perempuan Utbah ibn Ghazwan. Ia memeluk Islam pada hari penaklukan dan unggul di dalamnya, menyaksikan Ta'if dan Tabuk; ia memiliki sekitar dua puluh hadit, beserta materi dalam dua Sahih. {cite:siyar-alam-nubala-ideas-house p.4254}
 
-## Standing
-Ibn Sa'd says Ya'la gave fatwa in Mecca; others report 'Umar appointed him over Jiran; he was among the generous and wealthy Companions, and the first to date written documents, while in Yemen. He died in 60 AH. {cite:siyar-alam-nubala-ideas-house p.4254}
+## Situasi
+Ibn Sa'd mengatakan bahwa Ya'la mengeluarkan fatwa di Mekah; yang lain menyebutkan bahwa Umar mengangkatnya sebagai tetangga; ia termasuk di antara sahabat yang murah hati dan kaya, dan yang pertama menulis hingga hari ini, selama masa jabatannya di Yaman. Ia meninggal pada tahun 60 H. {cite:siyar-alam-nubala-ideas-house p.4254}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasi Ya'la ibn Umayyah al-Tamimi al-Makki, sekutu Quraisy, sebagai sahabat yang memeluk Islam pada hari penaklukan dan menyaksikan Ta'if dan Tabuk. Ia memiliki sekitar dua puluh hadits, dan haditsnya tercantum dalam dua Sahih. Dikatakan ia dibunuh pada tahun 38 H di Siffin bersama Ali. {cite:islamenc 108/10413}.

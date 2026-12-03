@@ -2,15 +2,16 @@
 id: event/fars-joint-conquests
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fars-joint-conquests.md}
 ---
 ## Overview
-At the end of Umar's caliphate, [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]] and [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] came together and conquered Arrajan, Shiraz and Sinis in [[place/fars|the land of Fars]]. {cite:futuh-buldan-maarif-1407}
+Pada akhir kekhalifahan Umar, [[person/abu-musa-al-ashari|Abu Musa Al-Asharari]] و [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] Mereka berkumpul dan menyerbu Arajan, Shiraz, dan Sienis di [[place/fars|Persia]]. {cite:futuh-buldan-maarif-1407}
 
-## Arrajan and Shiraz
-They took Arrajan by treaty, on the poll tax and the land tax. They took Shiraz, which is of the land of Ardashir Khurra, on condition that its people be protected subjects who pay the tax, except those who wished to leave, and that they not be killed or enslaved. {cite:futuh-buldan-maarif-1407}
+## Aragan dan Shiraz
+Mereka merebut Aragan melalui perjanjian, pajak pemilihan, dan pajak tanah. Mereka merebut Shiraz, yang merupakan bagian dari tanah Ardashir Khurra, dengan syarat rakyatnya dilindungi sebagai warga negara pembayar pajak, kecuali bagi mereka yang ingin pergi, dan mereka tidak dibunuh atau diperbudak. {cite:futuh-buldan-maarif-1407}
 
-## Sinis and others
-They conquered Sinis and left its people to cultivate the land. Uthman took the fortress of Janaba by safe conduct, and also Jarra, Kazarun and al-Nubandajan. {cite:futuh-buldan-maarif-1407}
+## Sinis et al
+Mereka menyerbu Sinis dan meninggalkan penduduknya untuk mengolah tanah. Osman berhasil merebut benteng Janaba, serta Jarrah, Kazaron, dan Nubandjan. {cite:futuh-buldan-maarif-1407}
 
-[[person/harim-ibn-hayyan|Harim ibn Hayyan al-Abdi]] took the fortress of Shubayr by force, after a siege and fighting. {cite:futuh-buldan-maarif-1407}
+[[person/harim-ibn-hayyan|Harim bin Hayyan Al-Abdi]] Mereka merebut benteng Shawabir dengan paksa, setelah pengepungan dan pertempuran. {cite:futuh-buldan-maarif-1407}

@@ -1,16 +1,19 @@
 ---
 id: person/hajjaj-ibn-artah
 lang: ar
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/person/hajjaj-ibn-artah.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-47b, source: "al-Zirikli, al-A'lam, vol. 2 p. 168" }
 ---
 ## موجز
-كان الحجاج بن ارتاح بن ثاور النخاعي، وهو قاض من الكوفة، من رواة وحفظ الأحاديث؛ أصدر فتوى في سن السادسة عشرة وعين قاضيا في البصرة. {cite:al-aalam v.2}
+الحجاج بن أرطاة بن ثور النخعي ⁦(000 - 145هـ = 000 - 762م)⁩: قاض من أهل الكوفة. {cite:al-aalam vol. 2 p. 168}
 
-توفي في عام 145 ه ⁦(762 م)⁩ في خراسان. {cite:al-aalam v.2}
+## في «الأعلام» للزركلي
+يذكر الزركلي أنه كان من رواة الحديث وحفاظه، وأنه استُفتي وهو ابن ست عشرة سنة، وولي قضاء البصرة. وتوفي بخراسان أو بالري. ويضيف أنه كان تيّاهاً معجباً، يُعاب بتغيير الألفاظ في الحديث. {cite:al-aalam vol. 2 p. 168}
 
-## في 'فتوح البلدان — البلذوري ⁦(طبعة مؤسسة معارف)⁩'
-الحجاج بن أرتاح، المعروف أيضا بأبو ارتاعة. تذكر المصادر أنه ذهب إلى راعي مع المهدي وتوفي هناك. {cite:futuh-buldan-maarif-1407}
+## في «فتوح البلدان» للبلاذري
+تسجّل الصفحة السابقة، نقلاً عن طبعة مؤسسة المعارف من «فتوح البلدان»، أنه خرج إلى الري مع المهدي وتوفي بها. {cite:futuh-buldan-maarif-1407}
 
-ما لم يذكر هنا: نسبه، سنة وفاته، مهنته، ومصادر إضافية مطلوبة.
+## ملاحظات للباحثين
+- مكان وفاته مختلف فيه: خراسان أو الري عند الزركلي، والري عند البلاذري كما سُجّل سابقاً.
+- كانت الصفحة السابقة تذكر وفاته بخراسان وحدها، وتكتب اسم الجد «ثاور»؛ والنص: «الحجاج بن أرطاة بن ثور النخعي».

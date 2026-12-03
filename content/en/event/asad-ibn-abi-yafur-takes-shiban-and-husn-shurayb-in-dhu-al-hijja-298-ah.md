@@ -1,12 +1,13 @@
 ---
-id: "event/asad-ibn-abi-yafur-takes-shiban-and-husn-shurayb-in-dhu-al-hijja-298-ah"
+id: event/asad-ibn-abi-yafur-takes-shiban-and-husn-shurayb-in-dhu-al-hijja-298-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/asad-ibn-abi-yafur-takes-shiban-and-husn-shurayb-in-dhu-al-hijja-298-ah.md}
 ---
 
 ## Overview
-Asad ibn Abi Ya'fur leaves Sanaa for Shiban on Thursday, eight nights before the end of Dhu al-Hijja 298 AH. He goes up the mountain, drives the Qarmatians out and takes the fortress of Sharib by force.
+Asad ibn Abi Yafur meninggalkan Sana'a menuju Syaiban pada hari Kamis, delapan malam sebelum akhir Dhu al-Hijjah 298 H. Ia mendaki gunung, mengusir Qarmatian, dan dengan paksa merebut benteng Sharib.
 
 ## Detail
-The book says Asad entered Shiban, went up the mountain and drove the Qarmatians out, then took the fortress of Sharib by force and stayed some days. He then heard that Ibn al-Fadl had set out from al-Mudhaykhira for Sanaa, and Ibn Kayyala withdrew from Dhamar. The next event continues this round of the war.
+Kitab itu mengatakan Asad memasuki Shayban, mendaki gunung, mengusir Qarmatian, lalu merebut benteng Sharib secara paksa dan tinggal selama beberapa hari. Kemudian terdengar bahwa Ibn al-Fadl berangkat dari Al-Mudhikhira ke Sana'a, dan Ibn Kayali mundur dari Dhamar. Peristiwa berikutnya berlanjut dalam putaran perang ini.

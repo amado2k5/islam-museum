@@ -2,24 +2,18 @@
 id: person/plato-of-tivoli
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/nallino-albatenii-opus-astronomicum scan pp. 34, 39, 59, 65–66, 71"
-  translator_of: content/ar/person/plato-of-tivoli.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/plato-of-tivoli.md}
 ---
-## Summary
-Plato of Tivoli (Plato Tiburtinus) was a translator from Tivoli who flourished at [[place/barcelona|Barcelona]] in the first half of the twelfth century; his is the surviving Latin translation of [[work/al-zij-al-sabi|al-Battani's Zij]]. {cite:nallino-albatenii-opus-astronomicum p. 59} {cite:nallino-albatenii-opus-astronomicum p. 65}
+## Ringkasan
+Plato dari Tiboli (Latin: Plato Tiburtinus), diterjemahkan dari kota Tivoli dan berkembang pesat pada [[place/barcelona|Barcelona]] pada paruh pertama abad kedua belas M, dan ia adalah penulis terjemahan Latin yang masih ada dari [[work/al-zij-al-sabi|Zig al-Betani]]. {cite:nallino-albatenii-opus-astronomicum p. 59} {cite:nallino-albatenii-opus-astronomicum p. 65}
 
-## His translation of al-Battani
-The year he finished it is unknown; Nallino holds it was certainly in the first half of the twelfth century, when Plato was at Barcelona. {cite:nallino-albatenii-opus-astronomicum p. 65} In his preface Plato says he found [[person/al-battani|al-Battani]] among the Arabs to be a perfect follower of [[person/batlamus|Ptolemy]], compressing his prolixity and correcting his errors — which are very rare and which al-Battani imputes not to Ptolemy but to Hipparchus' root. {cite:nallino-albatenii-opus-astronomicum p. 34} [[work/de-motu-stellarum-plato-tiburtinus|His translation]] was first printed at Nuremberg in 1537. {cite:nallino-albatenii-opus-astronomicum p. 59}
+## Terjemahannya oleh Zeij al-Betani
+Tidak diketahui tahun berapa ia menyelesaikan terjemahannya, dan Nalino percaya itu pasti terjadi pada paruh pertama abad kedua belas, ketika Plato berada di Barcelona. {cite:nallino-albatenii-opus-astronomicum p. 65} Dan dia memberinya pengantar di mana dia mengatakan bahwa dia menemukan [[person/al-battani|al-Betani]] di antara orang Arab, sepenuhnya mengikuti [[person/batlamus|Ptolemy]], ia memperpendek durasi dan memperbaiki kesalahannya, yang ia anggap sedikit, mengaitkannya dengan asal-usul Abrakhs daripada Ptolemy. {cite:nallino-albatenii-opus-astronomicum p. 34} dan dicetak [[work/de-motu-stellarum-plato-tiburtinus|Terjemahannya]] Pertama kali terjadi di Nuremberg pada tahun 1537. {cite:nallino-albatenii-opus-astronomicum p. 59}
 
-## Later judgement on it
-Halley judged that Plato was neither skilled enough in the languages nor trained in astronomy, so that his version is obscure, in barbarous Latin, and senseless in many places; Nallino adds that this holds for nearly all medieval translations. {cite:nallino-albatenii-opus-astronomicum p. 65} Like other translators of his age, Plato kept the Arabic article in proper and geographical names — hence the very form "Albategnius". {cite:nallino-albatenii-opus-astronomicum p. 39} Even so, Nallino finds that Plato's exemplar and the Escorial manuscript derive from one archetype, and that Plato has a few words missing from the Escorial text. {cite:nallino-albatenii-opus-astronomicum p. 71}
+## Keputusan para sarjana kemudian atas terjemahannya
+Halley memutuskan bahwa Plato tidak fasih dalam bahasa maupun mahir dalam morfologi, sehingga terjemahannya samar dalam bahasa yang lemah, tidak berarti di banyak tempat; Nalino mengatakan hal ini berlaku untuk sebagian besar terjemahan abad pertengahan. {cite:nallino-albatenii-opus-astronomicum p. 65} Seperti penerjemah lain pada zamannya, Plato mempertahankan istilah definitif Arab dalam nama dan nama geografis, termasuk nama "Albategnius" itu sendiri. {cite:nallino-albatenii-opus-astronomicum p. 39} Namun demikian, Nalino percaya bahwa naskah asli yang ia terjemahkan dan naskah Escorial berasal dari naskah asli yang sama, dan ia memiliki beberapa kata yang dihilangkan dari teks Escorial. {cite:nallino-albatenii-opus-astronomicum p. 71}
 
-## His other translations
-Boncompagni credits him with the Spherics of Theodosius from Arabic; the Propositions of Almansor, which he says he completed at Barcelona on 18 Dhu al-Hijja 530, mid-September 1136; Abu al-Qasim ibn al-Saffar's book on the use of the astrolabe; and Savasorda's Liber embadorum from Hebrew. {cite:nallino-albatenii-opus-astronomicum p. 65} Steinschneider also gave him the version of Ahmad ibn Yusuf ibn al-Daya's commentary on the pseudo-Ptolemaic Centiloquium, which Nallino restores to Plato's friend John of Seville. {cite:nallino-albatenii-opus-astronomicum p. 66}
+## Terjemahan Lainnya
+Boncompani mengakui bahwa ia telah menerjemahkan "Bola Theodosius" dari bahasa Arab, "Ahkam al-Mansur," yang dikatakan telah ia selesaikan di Barcelona pada 18 Dhu al-Hijjah 530 H, yaitu pertengahan September 1136 M, buku "Abu al-Qasim ibn al-Saffar" tentang pekerjaan astrolab, dan buku Abraham Bar Haya "The Survey" (Savasorda) dari bahasa Ibrani. {cite:nallino-albatenii-opus-astronomicum p. 65} Steinschneider mengaitkan kepadanya terjemahan komentar Ahmad ibn Yusuf ibn al-Dayya tentang 'Buah' yang dikaitkan dengan Ptolemy, dan Nalino percaya benar untuk mengembalikannya kepada temannya John dari Ishbil. {cite:nallino-albatenii-opus-astronomicum p. 66}

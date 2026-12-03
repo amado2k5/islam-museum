@@ -2,10 +2,11 @@
 id: person/al-abiwardi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-abiwardi.md}
 ---
-## Overview
-Abu'l-Muzaffar Muhammad b. Abi'l-'Abbas al-Umawi al-Abiwardi, the famous poet; among the celebrated litterateurs — transmitter, genealogist, poet — his lineage joining Mu'awiya b. Abi Sufyan. Most famous of his verse is the alfiyya opening "draw near — if you will not grant a visit, at least a greeting," in which he has rare meanings. {cite:wafayat-ayan}
+## Summary
+Abu al-Muzaffar Muhammad ibn Abi al-Abbas al-Umawi al-Abiwardi was a famous poet; he was a renowned writer, narrator, genealogist, and poet. His lineage traces back to Muawiyah ibn Abi Sufyan. Among his most famous poems is his alfiyyah, which begins with 'Alam If Tar Taba Bakhla' (Pain if you do not allow a visit to Khala), which contains beautiful meanings. {cite:wafayat-ayan}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) entry, signed by C. Brockelmann and Ch. Pellat, presents Abu l-Muzaffar Muhammad b. Ahmad al-Abiwardi as an Arab poet and genealogist descended from 'Anbasa b. Abi Sufyan. He was born in the village of Kawfan near Abiward in Khurasan and died from poison in Isfahan in 507/1113; the article rejects the date 557/1161-2 found elsewhere. His historical and genealogical works, including a history of Abiward, are lost, but parts of his diwan survive, and al-Kaysarani used his book on identical tribal names. {cite:encyclopaedia-of-islam-2 vol. 1 p. 119}
+The encyclopedia material (signed by Brockelmann and S. Bella) presents Abu al-Muzaffar Muhammad ibn Ahmad al-Abiyurdi, an Arab poet and genealogist from Anbasa ibn Abi Sufyan, born in the village of Kufan near Abiyurd in Khorasan, and died of poisoning in Isfahan in 507 AH / 1113 AD. The encyclopedia rejects the date 557 AH. His historical and genealogical books, including the History of Abiward, have been lost, and only parts of his diwan remain. {cite:encyclopaedia-of-islam-2 vol. 1 p. 119}

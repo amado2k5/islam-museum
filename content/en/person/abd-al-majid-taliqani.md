@@ -2,18 +2,12 @@
 id: person/abd-al-majid-taliqani
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/ekhtiar-how-to-read-islamic-calligraphy-2018 scan pp. 49"
-  translator_of: content/ar/person/abd-al-majid-taliqani.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abd-al-majid-taliqani.md}
 ---
 ## Summary
-Abd al-Majid Taliqani was an Iranian calligrapher whom Maryam Ekhtiar names among the great masters of the [[concept/shikasta-script|shikasta]] ("broken") script, with dates from 1737 to about 1771. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 49}
+Abdul Majid Talqani was an Iranian calligrapher named Maryam, one of the great masters. [[concept/shikasta-script|Shicasta]] ("Broken"), dated from 1737 to around 1771. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 49}
 
-## His letter at The Met
-The Met holds a letter in shikasta signed by him and dated 1176 AH/1763 CE: eight lines, six written diagonally and two horizontally at the bottom. Its unusual composition and the upward sloping and stacking of words at the end of each line show the characteristic features of shikasta, and the sweep of the descending letters and the airy flow of the text enhance its composition. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 49}
+## His Mission at the Metropolitan
+The Metropolitan bears a letter in Chicasta script signed by him and dated 1176 AH/1763 AD: eight lines, six diagonally and two horizontal at the bottom. Its unusual structure, upward tilt, and stacking of words at the end of each line reveal Chicasta's distinctive features, while the slope of falling letters and the airflow of the text enhance its composition. {cite:ekhtiar-how-to-read-islamic-calligraphy-2018 p. 49}

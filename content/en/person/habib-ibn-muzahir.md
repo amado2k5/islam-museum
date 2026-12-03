@@ -2,13 +2,14 @@
 id: person/habib-ibn-muzahir
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/habib-ibn-muzahir.md}
 ---
 ## Overview
-Habib ibn Muzahir, also written Muzhir or Mutahhir, ibn Ri'ab ibn al-Ashtar ibn Hajwan al-Asadi al-Kindi and then al-Faq'asi, was a Tabi'i and one of the brave commanders. Al-Zirikli gives his death as 61 AH, 680 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.
+Habib ibn Muzhar, juga ditulis sebagai Mazhar atau Mutahhar, adalah putra Ri'ib ibn al-Ashtar ibn Hajwan al-Asadi al-Kindi, yang saat itu al-Faqasi, yang termasuk di antara Tabiyyin dan salah satu pemimpin pemberani. Al-Zarkali menyebutkan bahwa kematiannya terjadi pada tahun 61 H / 680 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.
 
 ## Life
-He settled in Kufa and accompanied [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] in all his wars {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}. On the day of Karbala he commanded the left wing of [[person/husayn-ibn-ali|al-Husayn]], at the age of seventy-five {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.
+Ia menetap di Kufa dan menemani [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] Dalam semua perangnya {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}. Pada hari Karbala, ia memimpin sayap kiri [[person/husayn-ibn-ali|Al-Hussein]], pada usia tujuh puluh lima tahun {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.
 
-## The day of Karbala
-Al-Zirikli counts him among seventy men who fought to the last that day; he reports that the imam made them an offer and they refused, saying they would have no excuse before the Messenger of God if al-Husayn were killed while an eye among them still blinked, and they were killed around him {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.
+## Hari Karbala
+Al-Zarqali menghitungnya di antara tujuh puluh orang yang bertempur hingga akhir pertempuran hari itu; disebutkan bahwa Imam menawarkan tawaran kepada mereka, dan mereka menolak, mengatakan bahwa mereka tidak akan punya alasan di hadapan Rasul Allah jika Husayn terbunuh saat salah satu dari mereka masih berkedip, dan mereka dibunuh di sekitarnya {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 166}.

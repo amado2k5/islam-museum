@@ -2,11 +2,12 @@
 id: event/al-hadi-has-the-slave-ibn-bilal-killed-and-crucified-at-al-darb-gate-294
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-has-the-slave-ibn-bilal-killed-and-crucified-at-al-darb-gate-294.md}
 ---
 
 ## Overview
-Al-Hadi had a slave taken out of prison, gave his sword to al-Huraini to kill him, and the body was crucified at the gate of al-Darb. According to the book the town grew calm and was in awe of the order.
+Al-Hadi membawa Abd keluar dari penjara dan menyerahkan pedangnya kepada Al-Hurini untuk dibunuh, lalu menyalibkan tubuh itu di gerbang al-Darb. Menurut buku itu, kota menjadi tenang dan terkejut dengan rezim.
 
 ## Detail
-The slave, called Ibn Bilal and a client of Abu Quhayna, was taken out of prison. Al-Hadi called al-Huraini, gave him his sword, and ordered him to strike the man's neck; this was done. The body was then crucified at the gate of al-Darb. The book says the town became calm and its people were in awe. The narrator gives the act and the book gives the reason as the imam's order; this record does not add a judgement.
+Budak itu, yang bernama Ibn Bilal dan agen Abu Qahina, dibebaskan dari penjara. Al-Hadi Al-Murad Al-Harini memberinya pedangnya dan memerintahkannya untuk memenggal pria itu; hal itu dilakukan. Kemudian jasadnya disalibkan di gerbang al-Darb. Kitab tersebut mengatakan bahwa kota itu tenang dan penduduknya dalam keadaan ketakutan. Narasi menceritakan tindakan tersebut dan menyebutkan alasannya sebagai perintah dari Imam; namun, catatan ini tidak menambahkan keputusan.

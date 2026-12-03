@@ -2,16 +2,20 @@
 id: concept/shawwal-month
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/shawwal-month.md}
 ---
-## Definition
-Shawwal is the lunar month after Ramadan, the month of the festival of breaking the fast, and the first of the months of the pilgrimage named in the verse of the Cow (197): the pilgrimage is in known months. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10259}
+## Definisi
+Shawwal adalah salah satu bulan dalam tahun lunar, setelah Ramadan. Ini adalah bulan Idul Fitri, dan bulan pertama Haji yang disebutkan dalam kata-kata Allah dalam Surah Al-Baqarah (197): Haji adalah bulan ilmu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10259}
 
-## Fasting six days of Shawwal
-Some jurists hold that fasting six days of Shawwal after Ramadan is recommended, citing the saying that whoever fasts Ramadan and follows it with six of Shawwal is as one who fasts the whole year. Others dislike it, lest the common people count it as part of Ramadan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10259}
+## Puasa enam hari Shawwal
+Beberapa ahli hukum berpendapat bahwa puasa enam hari Shawwal dalam Sunnah berdasarkan hadits: Siapa pun yang berpuasa Ramadan dan kemudian mengikutinya dengan enam hari Shawwal dianggap telah berpuasa seumur hidup. Yang lain tidak menyukainya agar masyarakat umum tidak terlibat dalam Ramadan dengan sesuatu yang bukan bagian darinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10259}
 
-## Proof of the new moon of Shawwal
-The new moon of Shawwal is established by completing the thirty days of Ramadan. Otherwise scholars differ: most hold it is not established by fewer than two just witnesses; others by one man and two women; others by one man; and where the sky is clear some require a widespread sighting. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10260}
+## Apa yang membuktikan bulan sabit Shawwal
+Bulan sabit Shawwal dikonfirmasi dengan menyelesaikan jumlah hari Ramadan selama tiga puluh hari. Di luar itu, para sarjana berbeda: sebagian besar berpendapat bahwa hal ini tidak dikonfirmasi oleh kurang dari dua saksi saja, yang lain oleh kesaksian satu pria dan dua wanita, dan beberapa oleh satu pria. Jika langit cerah, beberapa percaya bahwa pengamatan luas diperlukan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10260}
 
-## One who sees it alone
-A man who alone sees the new moon of Shawwal may not break the fast unless he has an excuse that allows breaking it, such as travel, illness or menses, following the sayings "the fast is the day you fast, the breaking the day you break, and the sacrifice the day you sacrifice" and "the breaking is the day the people break". The Hanafis say that if he breaks it he owes the day's fast without expiation, but he does not go out to the prayer ground or order the people to go. The Malikis and Hanbalis say that if he is in the desert with no town or group nearby, he acts on his certainty and breaks the fast. The Shafi'is say that one who sees it alone must break it, preferably quietly, since the Prophet said "break the fast on seeing it". {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10260}
+## Jika seseorang sendirian dengan visinya
+Jika seseorang hanya melihat bulan sabit Shawwal, berbuka puasa tidak diperbolehkan baginya kecuali dengan alasan yang mengizinkan, seperti perjalanan, sakit, atau menstruasi, menurut hadits Abu Huraira: Puasa adalah hari kamu berpuasa, dan berbuka puasa adalah hari kamu berbuka puasa, dan Idul Fitri adalah hari kamu mempersembahkan korban. Dan menurut hadis Aisha: berbuka puasa adalah hari ketika orang berbuka puasa. Hanafi berkata: Jika dia memutus puasa, dia harus menebus hari tanpa penebusan, dan dia tidak boleh keluar ke tempat shalat atau memerintahkan orang untuk pergi. Para Malik dan Hanbal berkata: Jika dia berada di tempat yang tidak ada kota atau komunitas di sekitarnya, dia harus berbuka puasa berdasarkan kepastian pelihatannya dan berbuka puasa. Syafi berkata: Jika seseorang melihat bulan sabit sendirian, dia harus memecahkan puasa dan menyarankan agar dirahasiakan, menurut hadits: 'Dan memutus puasa karena terlihatnya.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10260}
+
+## In the Encyclopedia of Islamic Content
+Kartu Shawwala mendefinisikannya sebagai bulan kesepuluh antara Ramadan dan Dhu al-Qi'dah, menyatakan bahwa masuknya bulan sabit dikonfirmasi dengan melihat bulan sabit atau dengan menyelesaikan tiga puluh hari Ramadan, hari pertamanya adalah Idul Fitri, di mana salat Idul Fitri dilakukan dalam jamaah, dan waktu untuk memberikan Zakat al-Fitr berakhir di sana. Ini adalah bulan pertama Haji {cite:islamenc 105/1671}.

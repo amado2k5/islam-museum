@@ -2,37 +2,37 @@
 id: concept/bay-al-istijrar
 lang: en
 source_lang: ar
-translators: []
-provenance: { generated_by: "Claude Code (OCR-harvest worker D)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "radd-al-muhtar-bulaq-v4 PDF pp. 19-20; translated from the Arabic page" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/bay-al-istijrar.md}
 ---
-## Summary
+## Ringkasan
 
-Bay' al-istijrar is taking what one needs from a trader bit by bit, as custom has it, and settling the account afterwards. [[person/ibn-abidin|Ibn Abidin]] treats the question in [[work/radd-al-muhtar|Radd al-Muhtar]] under the side heading "on sale by istijrar". {cite:radd-al-muhtar-bulaq-v4 p.19}
+Menjual insentif berarti seseorang secara bertahap mengambil dari penjual sesuai kebiasaan, lalu menuntut pertanggungjawaban setelahnya. Dia mempersembahkan [[person/ibn-abidin|Ibn Abidin]] Isu dalam [[work/radd-al-muhtar|Balasan yang Bingung]] Dengan judul "Permintaan dalam Penjualan Ekstraksi." {cite:radd-al-muhtar-bulaq-v4 p.19}
 
-## The difficulty: sale of what no longer exists
+## Masalah: Menjual yang tidak ada
 
-He reports from al-Bahr that one condition of the object of a contract is that it exist, so that no sale is concluded over what does not exist; he then notes that the jurists were lenient in one case they took out of this rule, from al-Qunya: things taken from a trader as current expenses, as is customary, without a sale, such as lentils, salt and oil, and then bought after they have been used up; this is valid. {cite:radd-al-muhtar-bulaq-v4 p.19}
+Dilaporkan dari Al-Bahr bahwa salah satu syarat bagi orang yang dikontrak harus ada, sehingga penjualan tidak dilakukan pada hal yang tidak ada. Kemudian disebutkan bahwa para ahli hukum bersikap lunak dalam hal yang mereka kecualikan dari aturan ini, yaitu yang ada dalam quniya: barang yang diambil dari penjual sebagai bentuk keluar, seperti biasa, tanpa penjualan, seperti kacang panjang, garam, minyak, dan sejenisnya, lalu dia membelinya setelah tersedia, sehingga itu berlaku. {cite:radd-al-muhtar-bulaq-v4 p.19}
 
-## How it was explained
+## Wisuda
 
 :::perspectives
-- **Sunni, Hanafi: an explanation by some scholars (reported by al-Hamawi)**: it is not a sale of what does not exist but a guarantee for things consumed with the owner's customary permission, to make matters easy and avoid hardship; against this it was objected that guarantee by permission is unknown in the jurists' usage, and that fungibles are guaranteed by their like and non-fungibles by their value, not by a price. {cite:radd-al-muhtar-bulaq-v4 p.19}
-- **Sunni, Hanafi: the explanation of the author of al-Nahr**: what is taken is a sale by ta'ati, which needs no statement of price because the price is known; al-Hamawi objected that the prices of such things vary, which leads to disputes. The author of al-Nahr holds that the ruling in al-Qunya is weak, since all agree that sale of what does not exist is invalid, and reports Ibn Wahban's statement that what al-Qunya says against the rules is disregarded unless supported by another authority. {cite:radd-al-muhtar-bulaq-v4 p.20}
-- **Ibn Abidin's view**: all this is analogy, while the question rests on istihsan; it can be explained as a loan of goods guaranteed by the price by istihsan, or as a gift on condition of a return, or as goods taken on approval for purchase. {cite:radd-al-muhtar-bulaq-v4 p.19} {cite:radd-al-muhtar-bulaq-v4 p.20}
+- **Ahl al-Sunnah, Hanafi: Pengesahan beberapa ulama berbudi luhur (sebagaimana dilaporkan oleh al-Hamawi)**: Ini bukan penjualan yang tidak ada, melainkan bentuk tanggung jawab atas barang yang rusak dengan izin pemilik sesuai adat, untuk meringankan masalah dan mencegah kesulitan; ia keberatan bahwa tanggung jawab berdasarkan izin tidak diketahui menurut para ahli hukum, dan bahwa barang homoseksual bertanggung jawab atas nilai yang setara dan berharga, bukan harga. {cite:radd-al-muhtar-bulaq-v4 p.19}
+- **Ahl al-Sunnah, Hanafiyya: Autentikasi dari penulis sungai**: Barang yang diambil dijual melalui transaksi, dan tidak perlu menentukan harga setara karena sudah diketahui; al-Hamawi keberatan bahwa harga barang-barang ini berbeda, sehingga menimbulkan perselisihan. Penulis sungai percaya bahwa isi quniyah lemah karena konsensus mereka bahwa menjual barang yang tidak ada tidak sah. Ia juga menceritakan dari Ibn Wahban bahwa isi quniyah, jika bertentangan dengan aturan, tidak dipertimbangkan kecuali didukung oleh sumber lain. {cite:radd-al-muhtar-bulaq-v4 p.20}
+- **Pendapat Ibn Abidin**: Semua ini adalah analogi, dan masalahnya adalah istihsan; diperbolehkan untuk mendapatkannya dari pinjaman barang nyata, dan jaminannya adalah berdasarkan harga sebagai istihsan, atau hadiah dengan syarat kompensasi, atau atas barang yang diterima dalam penawaran pembelian. {cite:radd-al-muhtar-bulaq-v4 p.19} {cite:radd-al-muhtar-bulaq-v4 p.20}
 :::
 
-## Known and unknown price
+## Perbedaan antara harga yang diketahui dan yang tidak diketahui
 
-Ibn Abidin holds that al-Nahr's explanation works where the price is known at the time of taking, as with bread and meat: each time something is taken, a sale is concluded at its known price, so it is not a sale of what does not exist. {cite:radd-al-muhtar-bulaq-v4 p.20} Where the price is unknown at the time of taking, no sale by ta'ati is concluded because the price is unknown; if the taker uses the goods, which the trader handed over willingly in return for compensation, no sale is concluded even if a sale was intended, since a sale is not concluded by intention; it resembles a loan guaranteed by its like or its value, and when the two agree on an amount in place of the like or value, the taker's debt is cleared. {cite:radd-al-muhtar-bulaq-v4 p.20}
+Ibn Abidin percaya bahwa narasi pemilik sungai hanya berlaku jika harganya diketahui pada saat pengambilan, seperti roti dan daging. Setiap kali sesuatu diambil, penjualan dilakukan pada harga yang diketahui, sehingga tidak dianggap sebagai penjualan yang tidak ada. {cite:radd-al-muhtar-bulaq-v4 p.20} Adapun apa yang diprediksi harga tidak diungkapkan pada saat pengambilan, penjualan tidak dilakukan melalui transaksi karena ketidaktahuan harga. Jika pembeli melepaskannya dan penjual telah membayarkannya dengan sukarela sebagai kompensasi, penjualan tidak dilakukan meskipun dengan niat untuk menjual, karena penjualan tidak dilakukan dengan niat, sehingga mirip dengan pinjaman yang dijamin dengan nilai atau setara. Jika mereka sepakat sesuatu sebagai imbalan atas nilai atau setara tersebut, pembeli dibebaskan dari tanggung jawab. {cite:radd-al-muhtar-bulaq-v4 p.20}
 
-## The baker case
+## Masalah Baker
 
-He reports from al-Ashbah and al-Qunya: if a man gives dirhams to a baker saying "I buy from you a hundred mann of bread" and then takes five mann a day, the sale is defective and what he eats is disapproved, because he bought bread not pointed to, so the object was unknown. If he gives the dirhams and takes five mann a day without saying at the outset "I buy from you", it is valid and lawful even if he intended purchase when paying, since a sale is not concluded by mere intention but is concluded at the moment of taking by ta'ati, when the object is known. {cite:radd-al-muhtar-bulaq-v4 p.20}
+Diceritakan dari Al-Ashbah wal-Qaniyah: Jika dia membayar dirham kepada seorang pembuat roti dan berkata: Saya membeli seratus roti dari Anda, dan dia mulai mengambil lima wali setiap hari, penjualan menjadi tidak sah, dan apa yang dia makan tidak disukai, karena dia membeli roti yang tidak ditentukan, sehingga barang yang dijual tidak diketahui. Jika dia memberinya dirham dan mulai mengambil lima wali setiap hari dan tidak mengatakan di awal: Saya membeli dari Anda, itu diperbolehkan dan diperbolehkan, meskipun niatnya saat pembayaran adalah membeli, karena penjualan tidak hanya dilakukan dengan niat, tetapi sekarang dilakukan melalui transaksi, dan penjualan diketahui. {cite:radd-al-muhtar-bulaq-v4 p.20}
 
-## When the value is reckoned
+## Waktu pertimbangan nilai
 
-He reports from al-Ashbah, from al-Tatimma: if someone took rice, lentils and the like, having paid a dinar to be drawn on, and they later disputed its value, the value on the day of taking counts, since it was a bargaining when the price was mentioned. {cite:radd-al-muhtar-bulaq-v4 p.20}
+Surat ini disampaikan dari Al-Ashbah dari Al-Tammah: Siapa pun yang mengambil beras, kacang panjang, dan sejenisnya setelah membayar satu dinar untuk dibelanjakan, lalu berdebat tentang nilainya, nilainya dianggap pada hari pengambilan karena dinegosiasikan saat harga disebutkan. {cite:radd-al-muhtar-bulaq-v4 p.20}
 
-## Related entries
+## Pintu masuk yang terhubung
 
-[[concept/bay-al-taati|Sale by conduct (ta'ati)]].
+[[concept/bay-al-taati|Penjualan Konsumsi]].

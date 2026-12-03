@@ -2,40 +2,44 @@
 id: concept/malaika-khalq
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/malaika-khalq.md}
 ---
 
-## Overview
-The angels of creation are the angels created by God before Adam; they glorify God, seek forgiveness for the believers, and perform the works they are commanded. In the Qur'an they are "the angels" generally, and in hadith "God created the angels of light before He created Adam of clay" {cite:sahih-muslim} {cite:tanzil-quran}.
+## Ringkasan
+Malaikat ciptaan adalah malaikat yang diciptakan oleh Allah sebelum Adam; mereka memuliakan Allah, memohon ampun bagi orang beriman, dan melaksanakan perbuatan yang diperintahkan untuk dilakukan. Dalam Al-Qur'an, mereka umumnya disebut 'malaikat,' dan dalam hadits, 'Allah menciptakan malaikat dari cahaya sebelum Dia menciptakan Adam dari tanah liat.' {cite:sahih-muslim} {cite:tanzil-quran}.
 
 ## In the Qur'an
-- Their creation and their prostration to Adam: [[passage/quran-2-30|Al-Baqara 30]], [[passage/quran-2-31|Al-Baqara 31]], [[passage/quran-2-32|Al-Baqara 32]], [[passage/quran-2-33|Al-Baqara 33]], [[passage/quran-2-34|Al-Baqara 34]] — in them God settled Adam in Paradise, created Hawwa', and commanded the angels to prostrate to him {cite:tanzil-quran}.
-- Iblis's refusal: [[passage/quran-7-11|Al-A'raf 11]], [[passage/quran-7-12|Al-A'raf 12]], [[passage/quran-15-29|Al-Hijr 29]], [[passage/quran-15-30|Al-Hijr 30]], [[passage/quran-15-31|Al-Hijr 31]], [[passage/quran-17-61|Al-Isra' 61]], [[passage/quran-18-50|Al-Kahf 50]], [[passage/quran-20-116|Ta Ha 116]], [[passage/quran-38-71|Sad 71]], [[passage/quran-38-72|Sad 72]], [[passage/quran-38-73|Sad 73]], [[passage/quran-38-74|Sad 74]], [[passage/quran-38-75|Sad 75]], [[passage/quran-38-76|Sad 76]] — in them Iblis's refusal and his blame {cite:tanzil-quran}.
-- Their mission of revelation: [[passage/quran-2-97|Al-Baqara 97]], [[passage/quran-16-2|Al-Nahl 2]], [[passage/quran-26-193|Al-Shu'ara' 193]], [[passage/quran-35-1|Fatir 1]], [[passage/quran-66-4|Al-Tahrim 4]], [[passage/quran-69-4|Al-Qari'a 4]], [[passage/quran-79-5|An-Nazi'at 5]], [[passage/quran-81-19|At-Takwir 19]], [[passage/quran-97-4|Al-Qadr 4]] — in them the descent of revelation through the angels and the Spirit {cite:tanzil-quran}.
-- Their worship: [[passage/quran-21-20|Al-Anbiya' 20]], [[passage/quran-66-6|Al-Tahrim 6]], [[passage/quran-40-7|Ghafir 7]], [[passage/quran-7-206|Al-A'raf 206]], [[passage/quran-39-75|Az-Zumar 75]] — in them they glorify night and day without flagging and seek forgiveness for the believers {cite:tanzil-quran}.
-- Their works: [[passage/quran-50-17|Qaf 17]], [[passage/quran-50-18|Qaf 18]], [[passage/quran-82-10|Al-Infitar 10]], [[passage/quran-82-11|Al-Infitar 11]], [[passage/quran-82-12|Al-Infitar 12]], [[passage/quran-86-4|At-Tariq 4]], [[passage/quran-32-11|As-Sajda 11]], [[passage/quran-41-30|Fussilat 30]], [[passage/quran-69-17|Al-Haqqa 17]] — in them recording deeds, taking souls, and bearing the Throne {cite:tanzil-quran}.
-- Their station: [[passage/quran-37-164|As-Saffat 164]], [[passage/quran-43-19|Az-Zukhruf 19]], [[passage/quran-53-26|An-Najm 26]], [[passage/quran-95-4|At-Tin 4]], [[passage/quran-95-5|At-Tin 5]] — in them each of them has a known station {cite:tanzil-quran}.
+- Penciptaan mereka dan sujud mereka kepada Adam: [[passage/quran-2-30|Al-Baqarah 30]]، [[passage/quran-2-31|Al-Baqarah 31]]، [[passage/quran-2-32|Al-Baqarah 32]]، [[passage/quran-2-33|Al-Baqarah 33]]، [[passage/quran-2-34|Al-Baqarah 34]] — Dalam surat itu, Tuhan membuat Adam tinggal di Surga, menciptakan Hawa, dan memerintahkan para malaikat untuk sujud kepada-Nya {cite:tanzil-quran}.
+- Penolakan Iblis: [[passage/quran-7-11|Bea Cukai 11]]، [[passage/quran-7-12|Bea Cukai 12]]، [[passage/quran-15-29|Al-Hijr 29]]، [[passage/quran-15-30|Al-Hajar 30]]، [[passage/quran-15-31|Al-Hijr 31]]، [[passage/quran-17-61|Al-Isra 61]]، [[passage/quran-18-50|Gua 50]]، [[passage/quran-20-116|Taha 116]]، [[passage/quran-38-71|ص 71]]، [[passage/quran-38-72|ص 72]]، [[passage/quran-38-73|ص 73]]، [[passage/quran-38-74|ص 74]]، [[passage/quran-38-75|ص 75]]، [[passage/quran-38-76|ص 76]] — Dan di dalamnya terdapat perlawanan Setan dan kesalahannya {cite:tanzil-quran}.
+- Pesan mereka melalui wahyu: [[passage/quran-2-97|Al-Baqarah 97]]، [[passage/quran-16-2|Lebah 2]]، [[passage/quran-26-193|Penyair 193]]، [[passage/quran-35-1|Fater 1]]، [[passage/quran-66-4|Larangan 4]]، [[passage/quran-69-4|Al-Qari'ah 4]]، [[passage/quran-79-5|Al-Naziat 5]]، [[passage/quran-81-19|Rotasi Bola 19]]، [[passage/quran-97-4|Volume 4]] — Di mana wahyu diturunkan oleh malaikat dan Roh {cite:tanzil-quran}.
+- Pemujaan mereka: [[passage/quran-21-20|Al-Anbiya 20]]، [[passage/quran-66-6|Larangan 6]]، [[passage/quran-40-7|Ghafir 7]]، [[passage/quran-7-206|Al-A'raf 206]]، [[passage/quran-39-75|Al-Zumor 75]] — Dan dalam itu mereka memuliakan-Nya siang dan malam, tanpa kebohongan, dan mereka memohon ampun bagi orang percaya. {cite:tanzil-quran}.
+- Karya mereka: [[passage/quran-50-17|ق 17]]، [[passage/quran-50-18|ق 18]]، [[passage/quran-82-10|Sarapan 10]]، [[passage/quran-82-11|Sarapan 11]]، [[passage/quran-82-12|Sarapan 12]]، [[passage/quran-86-4|Tariq 4]]، [[passage/quran-32-11|Sujud 11]]، [[passage/quran-41-30|Terpisah 30]]، [[passage/quran-69-17|Lampiran 17]] — Di mana perbuatan ditulis, jiwa-jiwa ditinggalkan, dan takhta diangkat {cite:tanzil-quran}.
+- Status mereka: [[passage/quran-37-164|Halaman 164]]، [[passage/quran-43-19|Dekorasi 19]]، [[passage/quran-53-26|Bintang 26]]، [[passage/quran-95-4|Gambar 4]]، [[passage/quran-95-5|Gambar 5]] — Dan di dalamnya, masing-masing memiliki status yang diketahui {cite:tanzil-quran}.
 
-## In hadith
-- "God created the angels of light before He created Adam of clay" — in a narration of al-Tirmidhi from Abu Hurayra {cite:jami-al-tirmidhi}.
-- "I was created of light two thousand years before Adam was created" — in a narration of Jibril in the Isra'iliyyat, which the hadith scholars question {cite:mustadrak-al-hakim}.
-- "The angels neither sleep nor flag" in glorification {cite:sahih-muslim}.
-- "There is no space of four fingers in the heavens without the forehead of a prostrating angel" {cite:sahih-muslim}.
-- "Seventy thousand of the people of the Frequented House circumambulate it and never return" {cite:sahih-al-bukhari}.
-- "The angels do not disobey God in what He commands and do what they are commanded" — in it their absolute obedience {cite:tanzil-quran}.
-- "The angels bless whoever blesses the Prophet" {cite:sahih-muslim}.
+## Dalam Hadis
+- "Allah menciptakan malaikat dari cahaya sebelum Dia menciptakan Adam dari tanah liat." — Dalam riwayat Al-Tirmidhi dari Abu Huraira {cite:jami-al-tirmidhi}.
+- "Memang, Allah menciptakanku dari cahaya dua ribu tahun sebelum Dia menciptakan Adam" — dalam riwayat Gabriel dalam Isra'iliyat, dan ini dianggap oleh para ulama hadis {cite:mustadrak-al-hakim}.
+- "Malaikat tidak tidur maupun berbohong" sebagai pujian {cite:sahih-muslim}.
+- "Memang, tidak ada tempat di surga di mana empat jari ditempatkan kecuali di dahi Malaikat yang bersujud." {cite:sahih-muslim}.
+- "Dari orang-orang rumah tangga yang berpenghuni, tujuh puluh ribu orang mengelilingi dan tidak pernah kembali." {cite:sahih-al-bukhari}.
+- "Malaikat tidak membangkang Allah dalam perintah-Nya dan melakukan apa yang diperintahkan" — dan di sinilah ketaatan mutlak mereka {cite:tanzil-quran}.
+- "Memang, malaikat mengirimkan berkat kepada siapa pun yang mengirimkan berkat kepada Nabi." {cite:sahih-muslim}.
 
-## Their attributes
-- They do not eat or drink, do not marry, do not sleep, do not give birth and are not born {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14975}.
-- They have the ability to take form — they assume human shapes by God's permission {cite:sahih-muslim} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14976}.
-- They have wings, measures and command as in the Qur'anic description, and they have works in which they differ {cite:tanzil-quran} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14976}.
-- That it never occurs to them to precede God in word or deed {cite:tanzil-quran}.
-- In a narration they "possess for themselves neither harm nor benefit" {cite:tafsir-ibn-kathir}.
+## Karakteristik mereka
+- Mereka tidak makan, minum, menikah, tidur, melahirkan, atau lahir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14975}.
+- Mereka memiliki kemampuan untuk meniru — mereka akan dibentuk dalam wujud manusia, jika Tuhan mengizinkan {cite:sahih-muslim} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14976}.
+- Mereka memiliki sayap, takdir, dan hal-hal seperti yang dijelaskan dalam Al-Qur'an, dan mereka memiliki perbuatan yang berbeda {cite:tanzil-quran} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14976}.
+- Mereka tidak terpikir untuk mendahului Tuhan dalam firman atau perbuatan. {cite:tanzil-quran}.
+- Dalam salah satu narasi, mereka "tidak memiliki kerugian atau manfaat bagi diri mereka sendiri." {cite:tafsir-ibn-kathir}.
 
 ## With the exegetes
-Ibn Kathir details their attributes, mentioning that they are angels charged with matters, that they possess for themselves neither harm nor benefit, and that God called them "messengers" in places because they carry His command {cite:tafsir-ibn-kathir}. Al-Qurtubi holds that belief in the angels entails affirming what the Prophet reported of their states and attributes {cite:mufhim-qurtubi-v7}.
+Ibn Kathir merinci atribut mereka, menyebutkan bahwa mereka adalah malaikat yang dipercayakan untuk urusan, dan bahwa mereka tidak memiliki kekuatan untuk menyakiti atau memberi manfaat bagi diri sendiri. Ia menyebutkan bahwa Tuhan memanggil mereka 'utusan' di tempat-tempat tertentu karena mereka menjalankan perintah-Nya {cite:tafsir-ibn-kathir}. Al-Qurtubi percaya bahwa kepercayaan kepada malaikat berarti mempercayai apa yang telah diberitahukan Nabi tentang kondisi dan deskripsi mereka {cite:mufhim-qurtubi-v7}.
 
-## Notes for researchers
-- "Angels of creation" is a technical name for those who believe in them generally, and the Qur'an calls them "the angels" {cite:tanzil-quran}.
-- Their creation from light is reported in hadith, and there are hadiths in the Isra'iliyyat about the duration of their creation; the principle is that they were created before Adam {cite:jami-al-tirmidhi} {cite:mustadrak-al-hakim}.
-- Their companion in this topic is [[concept/malaika|the angels]] on its page.
+## Catatan untuk Peneliti
+- "Malaikat penciptaan" adalah istilah teknis untuk orang yang beriman pada mereka secara umum, dan Al-Qur'an menyebut mereka sebagai "malaikat" {cite:tanzil-quran}.
+- Penciptaan mereka berasal dari cahaya yang diceritakan dalam hadits, dan ada hadis dalam Isra'iliyat tentang durasi penciptaan mereka, dan prinsip aslinya adalah bahwa mereka diciptakan sebelum Adam {cite:jami-al-tirmidhi} {cite:mustadrak-al-hakim}.
+- Rekan mereka sudah di lokasi. [[concept/malaika|Malaikat]] di halamannya.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa malaikat adalah dunia mistis yang diciptakan oleh Tuhan dari cahaya, dan mereka adalah penyembah Tuhan yang tidak memiliki atribut ilahi atau ilahi, dan mereka tidak membangkang Tuhan seperti yang diperintahkan-Nya, dan mereka banyak serta hanya bisa dihitung oleh Tuhan. Kepercayaan kepada mereka melibatkan empat hal: pertama, kepercayaan akan keberadaan mereka, dan kedua, kepercayaan pada mereka yang namanya telah kita pelajari di antara mereka, seperti Gabriel, Michael, dan Israfil. {cite:islamenc 114/20757}

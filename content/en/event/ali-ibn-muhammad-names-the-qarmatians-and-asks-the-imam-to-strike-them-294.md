@@ -2,10 +2,11 @@
 id: event/ali-ibn-muhammad-names-the-qarmatians-and-asks-the-imam-to-strike-them-294
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ali-ibn-muhammad-names-the-qarmatians-and-asks-the-imam-to-strike-them-294.md}
 ---
 ## Overview
-The poem names the Qarmatians as the source of corruption in the land and calls the imam to march against them, promising him victory.
+Puisi tersebut menyebut Qarmatian sebagai sumber korupsi di bumi dan menyerukan kepada Imam untuk melawan mereka, menjanjikan kemenangan.
 
 ## Detail
-The poet says that corruption has appeared in the land and that the Qarmatians rose to bring it about. He charges them with having turned from the faith and with allying themselves with another party, which the printed verse names in a word the editor does not read with certainty. He then calls the imam to rise and fight them and promises him victory. The harsh charge against them is the poet's, and the museum does not repeat its wording; the book's own sense is given here only in outline.
+Penyair mengatakan korupsi muncul di bumi dan para Qarmatian bangkit untuk mencapainya. Ia menuduh mereka menyimpang dari iman dan bersekutu dengan pihak lain, yang dalam ayat-ayat cetak disebutkan dengan kata yang tidak dapat dibaca dengan pasti. Kemudian ia memanggil Imam untuk bangkit, melawan mereka, dan menjanjikan kemenangan kepadanya. Tuduhan keras terhadap mereka datang dari penyair, dan museum tidak mengulang kata-katanya; makna khusus dari buku di sini hanya diberikan secara nyata.

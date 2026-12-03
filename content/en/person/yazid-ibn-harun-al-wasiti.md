@@ -2,20 +2,20 @@
 id: person/yazid-ibn-harun-al-wasiti
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazid-ibn-harun-al-wasiti.md}
 ---
-## Overview
-Yazid ibn Harun ibn Zadhan al-Wasiti, client of the Banu Sulaym, one of the most eminent and great of the people of hadith {cite:muruj-al-dhahab p. 426}.
+## Ringkasan
+Yazid ibn Harun ibn Zadhan al-Wasiti, seorang mantan Banu Sulaym, salah satu ulama hadis terkemuka dan besar. {cite:muruj-al-dhahab p. 426}
 
-## Dates
-He was born in 117 AH and died in Wasit in 206 AH, aged eighty-nine. His father had served in the kitchen of Ziyad ibn Abihi, his son, Mus'ab ibn al-Zubayr and al-Hajjaj {cite:muruj-al-dhahab p. 426}.
+Ia lahir pada tahun 117 H dan meninggal di Wasit pada tahun 206 H pada usia delapan puluh sembilan tahun. Ayahnya melayani di dapur Ziyad ibn Abihi, putranya Mus'ab ibn al-Zubayr, dan al-Hajjaj. {cite:muruj-al-dhahab p. 426}
 
-## In al-Dhahabi's Siyar
-Al-Dhahabi calls him the exemplary imam, shaykh al-Islam, Abu Khalid al-Sulami by clientage, the memoriser of Wasit, and places his birth in 118 AH. {cite:siyar-alam-nubala-ideas-house p.4233}
+## Di jalan emas
+Al-Dhahabi menggambarkannya sebagai Imam teladan, Sheikh al-Islam Abu Khalid al-Sulami, mantan mereka al-Wasiti, dan sang penghafal, dan ia mencatat tanggal lahirnya pada tahun 1818. {cite:siyar-alam-nubala-ideas-house p.4233}
 
-He heard 'Asim al-Ahwal, the judge Yahya ibn Sa'id al-Ansari, Sulayman al-Taymi, Sa'id al-Jurayri, Humayd al-Tawil, Dawud ibn Abi Hind, 'Abdallah ibn 'Awn, Shu'ba ibn al-Hajjaj, Sa'id ibn Abi 'Aruba, Muhammad ibn Ishaq, Isma'il ibn 'Ayyash, Qays ibn al-Rabi' and a multitude; he was a head in knowledge and practice, trustworthy and authoritative, of great standing. {cite:siyar-alam-nubala-ideas-house p.4233}
+Ia mendengar dari Asim al-Ahwal, Yahya ibn Sa'id al-Ansari al-Qadi, Sulayman al-Taymi, Sa'id al-Jariri, Hamid al-Tawil, Dawud ibn Abi Hind, Abdullah ibn 'Awn, Shu'bah ibn al-Hajjaj, Sa'id ibn Abi 'Uruba, Muhammad ibn Ishaq, Ismail ibn Ayyash, Qays ibn al-Rabi', dan banyak lainnya. Ia adalah pemimpin dalam pengetahuan dan praktik, dapat dipercaya, dan otoritas besar. {cite:siyar-alam-nubala-ideas-house p.4233}
 
-Baqiyya ibn al-Walid narrated from him despite being older, as did 'Ali ibn al-Madini, Ahmad ibn Hanbal, Abu Bakr ibn Abi Shayba, Zuhayr ibn Harb, Muhammad ibn 'Abdallah ibn Numayr, al-Hasan ibn 'Arafa, al-'Abbas al-Duri and others. {cite:siyar-alam-nubala-ideas-house p.4233}
+Baqiyyah ibn al-Walid menceritakan darinya dalam pendahulunya, demikian pula Ali ibn al-Madini, Ahmad ibn Hanbal, Abu Bakr ibn Abi Shaybah, Zuhayr ibn Harb, Muhammad ibn Abdullah ibn Numayr, al-Hasan ibn 'Arafa, al-Abbas al-Duri, dan kelompoknya. {cite:siyar-alam-nubala-ideas-house p.4233}
 
-## His commentary in al-Tabari's Jami' al-Bayan
-The thesis says [[person/al-tabari|al-Tabari]] cited many passages from the commentary of Abu Khalid Yazid ibn Harun al-Wasiti as transmitted by Mujahid ibn Musa (d. 244 AH); its footnote, from Tadhkirat al-Huffaz, calls him Shaykh al-Islam, born in 118 AH, who heard Asim and Yahya ibn Sa'id, from whom Ahmad, Ibn al-Madini and Ibn Abi Shayba transmitted, and who died in 206 AH. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.50} {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.90}
+## Tafsir beliau dalam Jami' al-Bayan oleh al-Tabari
+Penelitian tersebut menyebutkan bahwa [[person/al-tabari|al-Tabari]] Ia mengutip banyak teks dari tafsir Abu Khalid Yazid ibn Harun al-Wasiti dari riwayat Mujahid ibn Musa (wafat 244 H), dan mengidentifikasinya dalam catatan pinggirnya tentang 'Tadhkirat al-Huffaz' sebagai Sheikh Islam. Ia lahir pada tahun 118 H, mendengar Asim dan Yahya ibn Sa'id, dan Ahmad, Ibn al-Madini, serta Ibn Abi Shaybah menceritakan darinya. Ia meninggal pada tahun 206 H. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.50} {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.90}

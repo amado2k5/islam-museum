@@ -2,7 +2,8 @@
 id: concept/al-dabba
 lang: en
 source_lang: ar
-translators: [Devin (SWE-2 Flash), draft translation]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-dabba.md}
 ---
-## Summary
-The Beast is mentioned in Surat an-Naml among the trials that occur before the Hour. It is described as a creature of the earth that speaks to people when trials are severe, that seals the faces of the unbelieving hypocrites, and that announces to every soul what it has earned. Hadith accounts place its appearance in the last days, when corruption is widespread, and say it does not speak except to the sincere believer.
+## Ringkasan
+Binatang disebutkan dalam Al-Qur'an dalam Surah Saba' di antara apa yang terjadi sebelum Jam Ujian: binatang dari bumi yang keluar untuk berbicara kepada manusia di masa ujian yang intens. Disebutkan bahwa ia menyegel wajah para munafik, dan hanya berbicara kepada orang yang benar-benar beriman. Dalam hadits, binatang bumi muncul pada akhir zaman, dan ia menyegel wajah para munafik, dan disebutkan bahwa ia hanya berbicara kepada orang yang benar-benar beriman. {cite:tanzil-quran} {cite:sahih-muslim}

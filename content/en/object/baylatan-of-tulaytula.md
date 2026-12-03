@@ -2,18 +2,19 @@
 id: object/baylatan-of-tulaytula
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/baylatan-of-tulaytula.md}
 ---
-## Overview
-Two basins (baylatan) in [[place/tulaytula|Toledo]], which al-Maqqari counted among the marvels of al-Andalus. They were made by Abd al-Rahman, Abu al-Qasim Abd al-Rahman al-Zarqal in the Rabat copy. {cite:nafh-tib-maqqari p.242-244}
+## Ringkasan
+Biltan (Basin) di [[place/tulaytula|Toledo]] Al-Maqri menganggapnya sebagai salah satu barang langka di Andalusia. Karya-karya ini dibuat oleh Abd al-Rahman, yang merupakan Abu al-Qasim Abd al-Rahman al-Zarqal dalam manuskrip Rabat. {cite:nafh-tib-maqqari p.242-244}
 
-## Making
-News reached him of a talisman in the city of Aryn in the land of India, which turns with its finger from dawn to sunset. So he made them in a hollow house inside the great river, at the Tanners' Gate. {cite:nafh-tib-maqqari p.242-244}
+## Pembuatan
+Ia menerima kabar tentang sebuah jimat di kota Aryan di tanah India, di mana ia memintal dengan jarinya dari fajar hingga matahari terbenam. Ia membuatnya di sebuah rumah berongga di kedalaman Sungai Besar dekat Bab al-Dabbaghin. {cite:nafh-tib-maqqari p.242-244}
 
-## Their operation
-They fill and drain with the waxing and waning of the moon, by about half a seventh of the day and night. They fill on the fifteenth night, and nothing remains in them on the twenty-ninth. Whoever draws water from them, they swallow it; whoever empties them, they fill again at once. {cite:nafh-tib-maqqari p.242-244}
+## Karya Mereka
+Mereka terisi dan surut seiring bertambahnya atau turunnya bulan, setengah tujuh kali lipat pada siang dan malam. Mereka diisi pada malam tanggal lima belas, dan tidak ada yang tersisa pada malam tanggal dua puluh sembilan. Siapa pun yang memerahnya dengan air, mereka menelannya, dan siapa pun yang mengosongkannya, mereka terisi sejak saat itu. {cite:nafh-tib-maqqari p.242-244}
 
-## Their end
-They lasted until the Christian king took Toledo. Alfonso ordered one of them uprooted to learn where the water came from. It was uprooted in 528 AH, and their motion stopped. {cite:nafh-tib-maqqari p.242-244}
+## Akhir mereka
+Mereka terus berlanjut hingga orang Kristen menguasai Toledo, sehingga orang Finlandia memerintahkan salah satu dari mereka untuk dibawa pergi agar ia bisa mengetahui dari mana air itu berasal. Mereka dicabut cabut pada tahun 528 H, dan pergerakan mereka dihentikan. {cite:nafh-tib-maqqari p.242-244}
 
-Another account says that their decline was caused by the Jewish astrologer Hatin ibn Rabwa, who promised to make them fill by day and drain by night; when one was uprooted, he could not restore it. {cite:nafh-tib-maqqari p.242-244}
+Catatan lain menyebutkan bahwa penyebab korupsi mereka adalah tambang Yahudi Hitin ibn Rabwah, yang berjanji akan mengisinya di siang hari dan mundur pada malam hari. Ketika salah satu dari mereka dicabut, ia tidak dapat mengembalikannya. {cite:nafh-tib-maqqari p.242-244}

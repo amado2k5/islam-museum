@@ -1,12 +1,13 @@
 ---
-id: "event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295"
+id: event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295.md}
 ---
 
 ## Overview
-Muhammad ibn Sa'id reports that al-Hadi led the congregational prayers in Sa'da, taught the duties of religion and inheritance, and settled disputes gently.
+Mohammed bin Saeed menyebutkan bahwa Al-Hadi memimpin doa jamaah di Saada, mengajarkan kewajiban agama dan warisan, serta menyelesaikan perselisihan dengan lembut.
 
 ## Detail
-Muhammad ibn Sa'id reports that when al-Hadi came down to Sa'da and lived in the government house, he led the people in congregational prayer, never cutting the prayers short by night or day. Between the prayers he sat and taught the people the duties of religion and the duties of inheritance, and they brought their disputes to him, and he explained the matter to them gently.
+Muhammad ibn Sa'id menceritakan bahwa ketika al-Hadi turun ke Asud dan tinggal di rumah pemerintahan, ia memimpin umat dalam doa berjamaah tanpa mempersingkat waktu salat siang atau malam. Saat shalat, ia duduk dan mengajarkan kepada orang-orang tentang kewajiban agama dan warisan, sehingga mereka membawa perselisihan mereka kepadanya, dan ia akan menjelaskan masalah tersebut dengan lembut.

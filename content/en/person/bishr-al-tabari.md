@@ -2,12 +2,12 @@
 id: person/bishr-al-tabari
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b45, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/130" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bishr-al-tabari.md}
 ---
-## Summary
-Bishr al-Tabari lived in Syria, one of God's lovers who were tested and submitted to what was tried upon them. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 472 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on page 130. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130}
+## Ringkasan
+Bishr al-Tabari tinggal di Suriah, salah satu pencinta Tuhan yang diuji dan dialami oleh apa yang telah dialaminya. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Ia memberinya pemberitahuan 472 dalam volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], di halaman 130. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130}
 
-## The buffalo and the servants
-Abu Amr al-Kindi relates: the Byzantines raided some four hundred buffalo of Bishr al-Tabari. Abu Amr rode with him, with a son of Bishr. They met the servants who had been with the buffalo, carrying their staves, and they said: Master, the buffalo have gone! He said: and you too, go with them; you are free for the sake of God. His son said: Father, you have impoverished us! He said: be quiet, my son; my Lord has tested me, and I wished to increase it. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130}
+## Kerbau dan para pelayan
+Abu Amr al-Kindi menceritakan: Orang Bizantium menjarah sekitar empat ratus kerbau dari Bishr al-Tabari. Abu Amr menunggang bersama Ibn Bishr. Mereka bertemu para pelayan yang bersama kerbau membawa tongkat mereka, dan mereka berkata: Tuanku, kerbau itu telah pergi! Dia berkata: Kamu juga, ikut mereka; kamu bebas demi Tuhan. Putranya berkata: Ayah, engkau telah memisahkan kami! Dia berkata: Diamlah, anakku; Tuhanku telah mengujiku, dan aku ingin memperbesarkannya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/130}

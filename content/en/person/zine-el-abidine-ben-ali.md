@@ -2,25 +2,26 @@
 id: person/zine-el-abidine-ben-ali
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zine-el-abidine-ben-ali.md}
 ---
 # Zine El Abidine Ben Ali
 
-## Summary
-Zine El Abidine Ben Ali (3 September 1936 – 19 September 2019) was a Tunisian officer and politician who served as the second president of Tunisia from 7 November 1987 to 14 January 2011, when the Tunisian revolution forced him to flee the country. {cite:wikipedia-zine-el-abidine-ben-ali-en} {cite:wikipedia-zine-el-abidine-ben-ali-ar}
+## Ringkasan
+Zine El Abidine Ben Ali (3 September 1936 – 19 September 2019) adalah seorang perwira dan politisi Tunisia yang menjabat sebagai presiden kedua Tunisia dari 7 November 1987 hingga 14 Januari 2011, ketika ia digulingkan oleh revolusi Tunisia dan dipaksa meninggalkan negara tersebut. {cite:wikipedia-zine-el-abidine-ben-ali-en} {cite:wikipedia-zine-el-abidine-ben-ali-ar}
 
-## Early life and military career
-He was born in Hammam Sousse in 1936 to moderate-income parents, the fourth of eleven children. He trained at the Special Military School of Saint-Cyr and the School of Applied Artillery in France, and at intelligence and anti-aircraft schools in the United States. He directed military intelligence from 1964 to 1974, served twice as director general of national security (1977–1980 and 1984–1986), and was Tunisia's ambassador to Poland from 1980 to 1984. In April 1986 he became minister of the interior, and on 2 October 1987 President Bourguiba appointed him prime minister. {cite:wikipedia-zine-el-abidine-ben-ali-en}
+## Kehidupan awal dan karier militer
+Ia lahir di Hammam Sousse pada tahun 1936 dalam keluarga berpenghasilan menengah, anak keempat dari sebelas bersaudara. Ia menerima pelatihan militer di Sekolah Swasta Saint-Cyr dan Sekolah Artileri Terapan di Prancis, serta di sekolah intelijen dan artileri anti-pesawat di Amerika Serikat. Ia mengelola intelijen militer dari tahun 1964 hingga 1974, dua kali menjabat di Direktorat Jenderal Keamanan Nasional (1977–1980 dan 1984–1986), menjadi duta besar Tunisia untuk Polandia dari tahun 1980 hingga 1984, kemudian menjadi Menteri Dalam Negeri pada April 1986, dan diangkat sebagai Perdana Menteri oleh Presiden Bourguiba pada 2 Oktober 1987. {cite:wikipedia-zine-el-abidine-ben-ali-en}
 
-## Rise to the presidency
-On 7 November 1987 Bourguiba was removed from power, and Ben Ali, his prime minister, succeeded him as president the same day; both the English and Arabic articles name Bourguiba as his direct predecessor in the office, with no interim holder between them. {cite:wikipedia-zine-el-abidine-ben-ali-en} {cite:wikipedia-zine-el-abidine-ben-ali-ar}
+## Mengambil alih Kepresidenan
+Pada 7 November 1987, Bourguiba diberhentikan, dan Perdana Menterinya Zine El Abidine Ben Ali menggantikannya sebagai presiden pada hari yang sama; artikel Inggris dan Arab menyebut Bourguiba sebagai pendahulu langsungnya dalam posisi tersebut, tanpa adanya otoritas bertindak di antara mereka. {cite:wikipedia-zine-el-abidine-ben-ali-en} {cite:wikipedia-zine-el-abidine-ben-ali-ar}
 
-## Presidency
-His party, renamed the Constitutional Democratic Rally in 1988, dominated the state. He was re-elected in several elections in which he won more than 90 per cent of the vote, his final re-election coming on 25 October 2009. The articles record both the stability and economic growth his government claimed and the repression, corruption and rights abuses of which his regime was accused; the museum attributes such judgements to their sources and does not adopt them. No source names a school or personal religious affiliation for Ben Ali: the Arabic article's infobox and Wikidata give Islam in general, and the Urdu article's categories file him among Tunisian Sunni Muslims, which is a filing and not an attestation. {cite:wikipedia-zine-el-abidine-ben-ali-en} {cite:wikipedia-zine-el-abidine-ben-ali-ar} {cite:wikipedia-zine-el-abidine-ben-ali-ur}
+## Tahun-tahun Kekuasaan
+Partainya, yang menjadi Democratic Constitutional Rally pada tahun 1988, mendominasi negara bagian. Ia terpilih kembali dalam pemilihan berturut-turut di mana ia memperoleh lebih dari sembilan puluh persen suara, dengan pemilihan ulang terakhirnya pada 25 Oktober 2009. Artikel-artikel tersebut mencatat stabilitas dan pertumbuhan ekonomi yang disebutkan oleh pemerintahannya, serta tuduhan penindasan, korupsi, dan pelanggaran hak asasi manusia; museum menampilkan putusan tersebut yang dapat dikaitkan dengan sumbernya dan tidak mengadopsinya. Tidak ada sumber yang menyebut Ibn Ali sebagai sekte atau afiliasi agama pribadi: kategori agama dalam artikel Arab dan di Wikidata adalah "Islam" secara umum, dan klasifikasi artikel Urdu menempatkannya di bawah "Muslim Tunisia Sunni," sebuah klasifikasi arsip bukan kesaksian. {cite:wikipedia-zine-el-abidine-ben-ali-en} {cite:wikipedia-zine-el-abidine-ben-ali-ar} {cite:wikipedia-zine-el-abidine-ben-ali-ur}
 
-## Revolution, exile and death
-After a month of protests against his rule, he fled to Saudi Arabia on 14 January 2011 with his wife Leïla and their children. Tunisian courts sentenced him and his wife in absentia to 35 years in prison in June 2011 on charges of theft and unlawful possession of cash and jewellery, and to life imprisonment in 2012 for inciting violence and murder, with a further life sentence from a military court in 2013. He served none of those sentences. He died in Jeddah, Saudi Arabia, on 19 September 2019 at the age of 83, after nearly a decade in exile, and was buried in the al-Baqi cemetery in Medina. {cite:wikipedia-zine-el-abidine-ben-ali-en}
+## Revolusi, Pengasingan, dan Kematian
+Setelah sebulan protes terhadap hukumannya, ia meninggalkan Tunisia menuju Arab Saudi pada 14 Januari 2011 bersama istrinya Leila dan tiga anak mereka. Pengadilan Tunisia menjatuhkan hukuman tiga puluh lima tahun penjara kepada ia dan istrinya secara in absentia pada Juni 2011 atas tuduhan pencurian dan kepemilikan uang serta perhiasan secara ilegal, kemudian penjara seumur hidup pada 2012 atas hasutan kekerasan dan pembunuhan, serta hukuman seumur hidup lagi dari pengadilan militer pada 2013, yang tidak pernah dilaksanakan. Ia meninggal di Jeddah, Arab Saudi, pada 19 September 2019, pada usia delapan puluh tiga tahun, setelah sekitar satu dekade di pengasingan, dan dimakamkan di Jannat al-Baqi' di Madinah. {cite:wikipedia-zine-el-abidine-ben-ali-en} {cite:wikipedia-zine-el-abidine-ben-ali-ar}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

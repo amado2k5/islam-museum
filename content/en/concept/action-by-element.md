@@ -2,10 +2,11 @@
 id: concept/action-by-element
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/action-by-element.md}
 ---
-## Summary
-For Ibn Sina, what acts by its element is that whose element, changed from its substance by a power in the body, first takes the place of what has dissolved, second fans the innate heat by adding to the blood, and sometimes third also acts by the quality that remains in it {cite:canon-ibn-sina-print-v1 p.132}.
+## Ringkasan
+Bagi Ibn Sina, yang bekerja dengan elemennya adalah elemennya, yang telah berubah dari esensinya secara kuat di tubuh, pertama menggantikan apa yang telah larut, kedua menyalakan panas bawaan selain darah, dan terkadang juga bekerja ketiga pada atribut yang tersisa di dalamnya {cite:canon-ibn-sina-print-v1 p.132}.
 
-## What remains of the quality
-Something of its first qualities stays in the element that has become like the body. Blood made from lettuce keeps a coldness greater than the temperament of a human being, even though it has become blood and fit to be part of a limb, and blood made from garlic is the opposite {cite:canon-ibn-sina-print-v1 p.132}.
+## Kualitas yang tersisa
+Beberapa kualitas utamanya tetap ada pada elemen yang telah menjadi seperti tubuh. Darah yang dibuat dari selada menjaga suasana hati manusia yang lebih baik, meskipun telah menjadi darah dan cocok untuk menjadi bagian dari anggota tubuh, sedangkan darah yang terbuat dari bawang putih adalah sebaliknya {cite:canon-ibn-sina-print-v1 p.132}.

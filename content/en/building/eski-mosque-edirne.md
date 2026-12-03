@@ -2,17 +2,18 @@
 id: building/eski-mosque-edirne
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/eski-mosque-edirne.md}
 ---
 
 ## Summary
-Eski Cami, "the Old Mosque," is the earliest of the three imperial foundations in central Edirne; it was begun in 1403 by Çelebi Süleyman, son of Beyazit I, and completed by his brother Mehmet I after the war of succession, as its inscriptions record along with the builder Ömer ibn Ibrahim and the architect Hacı Alaettin of Konya {cite:freely-ottoman-architecture-2011 p.80}.
+Masjid Tua (Masjid Eski) di Edirne adalah yang tertua dari tiga masjid kerajaan di pusat kota; masjid ini didirikan oleh Çelebi Suleiman bin Bayezid I pada tahun 1403 M dan diselesaikan oleh saudaranya Mehmed I setelah berakhirnya Perang Ikhwanul Muslimin. Prasasti di dalamnya juga mencatat pembangun Omar bin Ibrahim dan arsitek Haji Alaa al-Din al-Quni. {cite:freely-ottoman-architecture-2011 p.80}.
 
-## Nine domes
-The mosque is a perfect square 49.5 metres on each side, divided into nine equal bays roofed by nine domes carried on four massive square piers; the three central-axis domes use different transitions — squinches, stalactites and Turkish triangles — placing it in the early Turkish "Great Mosque" type whose first Ottoman example was Beyazit I's Ulu Cami in Bursa {cite:freely-ottoman-architecture-2011 p.81}. Damaged by fire and by the earthquake of 1752, it was repaired by Mahmut I in 1753–4 and restored again in 1924–34 and 1995; beside it stands the bedesten that Mehmet I built immediately after the mosque as its endowed market {cite:freely-ottoman-architecture-2011 p.80-82}.
+## Sembilan kubah
+Masjid ini berbentuk persegi penuh dengan sisi sepanjang 49,5 meter, terbagi menjadi sembilan bagian dalam tiga baris yang ditutupi oleh sembilan kubah yang bertumpu pada empat penyangga batu besar; tiga kubah pada sumbu tengah berbeda dalam gerakannya — yang pertama dengan lengkungan sederhana, yang kedua dengan muqarna, dan yang ketiga dengan segitiga Turki — dan dalam gaya ini, masjid ini termasuk dalam kategori 'Masjid Agung' Turki awal, yang contoh Ottoman dimulai dengan Masjid Bayezid I di Bursa {cite:freely-ottoman-architecture-2011 p.81}. Bangunan ini rusak akibat kebakaran dan gempa bumi pada tahun 1752, yang dibangun oleh Mahmud I pada tahun 1753-1754, lalu dipugar pada tahun 1924-1934 dan 1995; di sebelahnya di sebelah barat terdapat Bidstan, yang dibangun Mehmed I segera setelah masjid dan menghasilkan keuntungan sebagai waqf baginya {cite:freely-ottoman-architecture-2011 p.80-82}.
 
 ## For young visitors
-The Old Mosque of Edirne — the city's oldest imperial mosque — has nine domes over four great piers, and was begun by one brother and finished by another after they had fought over the throne.
+'Masjid Tua' di Edirne adalah masjid kerajaan tertua di kota ini, dengan atap sembilan kubah di atas empat kolom besar, dibangun oleh dua saudara yang sering bertengkar, satu memulai dan satu lagi menyelesaikannya.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 80–82.
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص80-82.

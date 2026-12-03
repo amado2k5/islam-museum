@@ -2,10 +2,11 @@
 id: event/aqsa-north-porch-613
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/aqsa-north-porch-613.md}
 ---
 ## Overview
-[[building/al-aqsa-mosque|Al-Aqsa's]] northern porch was restored in 1217, and its eastern and western vaults were redone in 1345 and 1350. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+[[building/al-aqsa-mosque|Al-Aqsa]] Portiko utara dipugar pada tahun 1217, dan langit-langit timur serta baratnya didesain ulang pada tahun 1345 dan 1350. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
 
 ## What happened
-After the mosque's return to Islam it saw a succession of repairs: the northern porch was restored in 1217 under the Ayyubids, then the eastern and western vaults were rebuilt in the Mamluk era in 1345 and 1350. The building thus remained in essence a Fatimid mosque whose façades, vaults and columns carried Crusader, Ayyubid and Mamluk details — later overlaid by Ottoman repairs of uneven quality and then by a major supervised restoration programme between 1937 and 1942. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}
+Setelah masjid kembali ke Islam, masjid mengalami serangkaian reformasi: balkon utara dipulihkan pada tahun 1217 di bawah pemerintahan Ayyubid, kemudian kubah timur dan barat dibangun kembali selama era Mamluk pada tahun 1345 dan 1350. Dengan demikian, bangunan ini pada dasarnya tetap menjadi masjid Fatimiyah, dengan fasad, kubah, dan kolom yang memuat detail Tentara Salib, Ayyubid, dan Mamluk — kemudian perbaikan Ottoman yang kualitasnya tidak setara ditambahkan, diikuti oleh program restorasi besar yang diawasi antara tahun 1937 dan 1942. {cite:encyclopaedia-of-islam-2 vol. 6 p. 735}

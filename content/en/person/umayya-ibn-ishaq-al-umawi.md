@@ -2,15 +2,16 @@
 id: person/umayya-ibn-ishaq-al-umawi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umayya-ibn-ishaq-al-umawi.md}
 ---
 ## Overview
-Umayya ibn Ishaq al-Umawi, brother of the vizier Ahmad ibn Ishaq. He was in the city of Shantarin, one of the frontier fortresses of al-Andalus {cite:muruj-al-dhahab p.359-360}.
+Umayya ibn Ishaq al-Umawi, saudara dari wazir Ahmad ibn Ishaq. Ia berada di kota Chantarin, salah satu benteng perbatasan al-Andalus. {cite:muruj-al-dhahab p.359-360}.
 
-## After his brother's killing
-Abd al-Rahman al-Nasir arrested Ahmad ibn Ishaq and killed him. When that reached Umayya, he rebelled and came under the protection of Rudhmir, king of the Jalaliqa. He helped him against the Muslims and guided him to their weaknesses, as al-Mas'udi reports {cite:muruj-al-dhahab p.359-360}.
+## Setelah saudaranya dibunuh
+Abd al-Rahman al-Nasir Ahmad ibn Ishaq ditangkap dan dibunuh. Ketika hal ini sampai pada Umayya, ia memberontak dan berada di bawah perlindungan Rudhimir, raja Jalalaqa. Ia membantunya melawan kaum Muslim dan mengarahkannya ke titik lemah mereka, seperti yang disebutkan Al-Mas'udi {cite:muruj-al-dhahab p.359-360}.
 
-One day he went out hunting, and his attendants took control of the city and barred him from it, and wrote to Abd al-Rahman. Then Rudhmir made him his vizier and counted him among his nobles {cite:muruj-al-dhahab p.359-360}.
+Suatu hari, ia pergi berburu, tetapi para pelayannya mengambil alih kota, mencegahnya masuk, dan menulis surat kepada Abd al-Rahman. Kemudian Rudmir mengangkatnya sebagai menteri dan menganggapnya sebagai salah satu bangsawannya {cite:muruj-al-dhahab p.359-360}.
 
-## Return
-Umayya asked Abd al-Rahman for safe conduct, and he accepted it with good grace {cite:muruj-al-dhahab p.359-360}.
+## Kembali
+Al-Amiya meminta Abdulrahman untuk mendapatkan jalan aman, dan dia menerimanya dengan baik {cite:muruj-al-dhahab p.359-360}.

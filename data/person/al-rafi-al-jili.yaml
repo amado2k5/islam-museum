@@ -6,11 +6,11 @@ label:
   es: "al-Rafi' al-Jili"
   fr: "al-Rafi' al-Jili"
   ur: "الرفاعی الجلی"
-roles: [scholar, philosopher]
+roles: [scholar, philosopher, physician, qadi]
 gender: male
 summary:
-  ar: "بطاقة أولية للرفيع الجيلي، عالم وفيلسوف القرن الثالث عشر، توفي سنة ١٢٤٤م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for al-Rafi' al-Jili, the thirteenth-century scholar and philosopher, d. 1244; the biographical entry is not yet checked on the page."
+  ar: "عبد العزيز بن عبد الواحد بن إسماعيل، رفيع الدين الجيلي: طبيب وباحث من أهل جيلان، سكن دمشق وولي قضاء بعلبك ثم قضاء القضاة بدمشق سنة 638هـ، وقُتل بالقرب من بعلبك سنة 641هـ؛ ومن مؤلفاته «شرح الإشارات والتنبيهات» {cite:al-aalam vol. 4 p. 22}."
+  en: "Abd al-Aziz ibn Abd al-Wahid ibn Ismail, Rafi' al-Din al-Jili: a physician and researcher from Gilan who settled in Damascus, was judge of Baalbek and then chief judge of Damascus in 638 AH, and was killed near Baalbek in 641 AH; among his works is a commentary on al-Isharat wa-al-Tanbihat {cite:al-aalam vol. 4 p. 22}."
   es: "Ficha preliminar de al-Rafi' al-Jili, erudito y filósofo del siglo XIII, fallecido en 1244; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche de projet pour al-Rafi' al-Jili, érudit et philosophe du XIIIe siècle, mort en 1244; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "تیرھویں صدی کے عالم اور فلسفی الرافع الجلی کے لیے ڈرافٹ کارڈ، ڈی۔ 1244; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -30,7 +30,7 @@ provenance:
   run: wikidata-import-0065
 status:
   review: draft
-  completeness: 1
+  completeness: 2
 occupations:
   - job: job/alim
     kind: primary
@@ -44,3 +44,5 @@ occupations:
     sources: [source/al-aalam]
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
+  - { type: lived_in, target: place/damascus, note: "al-Zirikli, al-A'lam vol. 4 p. 22: he settled in Damascus and became chief judge there in 638 AH.", sources: [source/al-aalam], confidence: medium }
+died: { edtf: "1244", hijri: "0641", calendar: julian, precision: year, status: tradition, derived: true, note: "000 - 641 AH = 1244 CE as printed by al-Zirikli, al-A'lam vol. 4 p. 22; some of his references give the killing in 642 AH.", sources: [source/al-aalam] }

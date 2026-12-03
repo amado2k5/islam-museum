@@ -2,17 +2,18 @@
 id: person/muhammad-al-bakri-siddiqi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-al-bakri-siddiqi.md}
 ---
 
-## Summary
+## Ringkasan
 
-Shaykh Muhammad ibn Abd Allah al-Bakri al-Siddiqi al-Shafi'i, the great master and leading imam of his age beyond dispute. He followed the example of his father and after him kept to his lofty path and his excellent school, and in his days people benefited from the righteous predecessors. {cite:shadharat-dhahab p. 431-432}.
+Sheikh Muhammad bin Abdullah Al-Bakri Al-Siddiqi Al-Shafi'i, guru besar dan imam terkemuka pada zamannya, tanpa pertentangan. Ia mengikuti teladan ayahnya dan setelahnya, berpegang pada jalan mulia dan sekolah yang cemerlang, dan pada masanya, orang-orang mendapat manfaat dari leluhur yang benar. {cite:shadharat-dhahab p. 431-432}.
 
-## Shaykh of the path
+## Sheikh jalan raya
 
-Whoever sat in his company for a single day gained knowledge and blessings. His knowledge of spiritual states, unveilings, manifestations and realities was such that Ibn Hajar al-Haytami stated that he was a complete shaykh, a verifier of its attributes and properties, and Ibn Hajar heard from him benefits that surpass a whole house of benefits. {cite:shadharat-dhahab p. 432}.
+Siapa pun yang duduk bersamanya selama sehari memperoleh pengetahuan dan berkat. Pengetahuannya tentang keadaan spiritual, pengungkapan, manifestasi, dan kebenaran begitu besar sehingga Ibn Hajar al-Hitami mengatakan bahwa ia adalah seorang sheikh sejati, yang membuktikan kualitas dan karakteristiknya, dan Ibn Hajar mendengar dari beliau manfaat yang melampaui seluruh rumah keuntungan. {cite:shadharat-dhahab p. 432}.
 
 ## Death
 
-He died in Rabi' al-Akhir 993 AH. {cite:shadharat-dhahab p. 432}.
+Ia meninggal di Rabi' al-Khair tahun 993 AH. {cite:shadharat-dhahab p. 432}.

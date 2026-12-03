@@ -2,14 +2,15 @@
 id: event/walid-welfare-decrees
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/walid-welfare-decrees.md}
 ---
 ## Overview
-Al-Suyuti says that [[person/al-walid-ibn-abd-al-malik|al-Walid ibn Abd al-Malik]] upheld the holy war in his days, and great conquests were made in his caliphate. He describes him as a tyrannical oppressor; this is al-Suyuti's judgement, not the museum's. {cite:tarikh-khulafa-minhaj-1434 p.367}
+Al-Suyuti mengatakan bahwa [[person/al-walid-ibn-abd-al-malik|Al-Walid bin Abd al-Malik]] Ia mendukung Perang Suci selama masa kejayaannya dan meraih penaklukan besar selama masa khalifahnya. Ia menggambarkannya sebagai penindas tiran; ini adalah aturan Suyuti, bukan pemerintahan museum. {cite:tarikh-khulafa-minhaj-1434 p.367}
 
-## What he imposed for the weak
-- He had orphans circumcised and appointed teachers for them.
-- He appointed attendants for the disabled, and guides for the blind.
-- He gave stipends to the jurists, the poor and the weak, forbade them to beg from people, and imposed for them what would suffice. {cite:tarikh-khulafa-minhaj-1434 p.367}
+## Apa yang telah Dia Paksakan pada yang Lemah
+- Ia menyunat anak yatim piatu dan menunjuk guru untuk mereka.
+- Pendamping yang ditunjuk untuk penyandang disabilitas dan pemandu untuk tunanetra.
+- Ia memberikan alokasi kepada para ahli hukum, orang miskin, dan yang lemah, mencegah mereka mengemis kepada orang, dan memaksakan cukup banyak kepada mereka. {cite:tarikh-khulafa-minhaj-1434 p.367}
 
-The date is in his caliphate (86–96 AH), and the conversion is derived.
+Sejarah selama masa khalifahnya (86–96 H), dan konversi agama pun dikembangkan.

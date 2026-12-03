@@ -2,14 +2,15 @@
 id: person/mansur-umar-ibn-ali-rasuli
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mansur-umar-ibn-ali-rasuli.md}
 ---
 
 ## Overview
-Al-Malik al-Mansur Umar ibn Ali ibn Rasul, the second of the [[polity/rasulid-dynasty|Banu Rasul]] rulers of Yemen, and son of [[person/ali-ibn-rasul|Ali ibn Rasul]]. He succeeded his father in 629 AH. {cite:tarikh-ibn-khaldun-ibar}
+Raja Al-Mansur Umar bin Ali bin Rasul, yang kedua dari [[polity/rasulid-dynasty|Bani Rasul]] Para penguasa Yaman, dan putra [[person/ali-ibn-rasul|Ali bin Rasool]]. Ia menggantikan ayahnya pada tahun 629 H. {cite:tarikh-ibn-khaldun-ibar}
 
-## His rule
-Ibn Khaldun says that when al-Kamil died in Egypt in 635 AH, and the Ayyubids were occupied with their strife among themselves, his power grew strong in Yemen. He took the title al-Mansur, and stopped the tribute that he had been sending to Egypt. {cite:tarikh-ibn-khaldun-ibar}
+## Kebijaksanaan
+Ibn Khaldun mengatakan bahwa ketika al-Kumayl meninggal di Mesir pada tahun 635 H, saat kaum Ayyubiyah sibuk dengan konflik internal mereka, kekuasaannya di Yaman meningkat. Ia mengambil gelar al-Mansur dan menghentikan upeti yang telah ia kirimkan ke Mesir. {cite:tarikh-ibn-khaldun-ibar}
 
-## His end
-The Zaydi imam besieged Ahmad ibn Husayn al-Mutawakkil in the fortress of Mala when he intended to revolt. Then a group of his mamluks rose against him in collusion with his nephews, Hasan's sons, and killed him in 648 AH. {cite:tarikh-ibn-khaldun-ibar}
+## Akhir Hidupnya
+Imam Zaydi Ahmad ibn Husayn al-Mutawakkil mengepung kastil Mala ketika ia berniat memberontak. Kemudian sekelompok Mamluk memberontak melawannya bersama saudara-saudaranya, putra-putra Hasan, dan membunuhnya pada tahun 648 H. {cite:tarikh-ibn-khaldun-ibar}

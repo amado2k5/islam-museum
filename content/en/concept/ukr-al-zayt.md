@@ -2,23 +2,24 @@
 id: concept/ukr-al-zayt
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ukr-al-zayt.md}
 ---
 
 ## Nature
-The lees of oil, when cooked in a vessel of Cyprian copper until it thickens and becomes like honey, is fit for what hudud is fit for and excels hudud {cite:canon-ibn-sina-print-v1 p.623}
+Ketika kepala minyak dimasak dalam panci tembaga kebrian hingga kental dan seperti madu, mereka cocok untuk apa yang sesuai dengan batas dan batas yang melebihi batas {cite:canon-ibn-sina-print-v1 p.623}
 
-## Organs of the head
-Cooked with verjuice until it thickens and smeared on decaying teeth, it removes them {cite:canon-ibn-sina-print-v1 p.623}
+## Organ kepala
+Masak dengan fergus hingga mengental dan dibisukan di gigi yang membusuk, lalu angkat {cite:canon-ibn-sina-print-v1 p.623}
 
-## Ocular organs
-It sometimes enters the mixtures of drugs for the eye {cite:canon-ibn-sina-print-v1 p.624}
+## Organ mata
+Kadang-kadang masuk ke campuran obat mata {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Excretory organs
-When aged it is better, and an enema useful for the stomach is prepared from it {cite:canon-ibn-sina-print-v1 p.624}
+Saat penuaan, kondisinya menjadi lebih baik, dan enema yang bermanfaat disiapkan untuk lambung {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Joints
-The fresh that has not been cooked, if pounded and poured on those with gout and those with pain in the joints, benefits them {cite:canon-ibn-sina-print-v1 p.624}
+segar yang belum dimasak, jika dituangkan dan ditekan pada pasien asam urat yang menderita nyeri sendi, itu menguntungkan mereka {cite:canon-ibn-sina-print-v1 p.624}
 
 ## Womb, menses and desire (labelled book listing, held for the founder's ruling)
-The book lists the enema made from the aged lees as useful for ulcers of the womb {cite:canon-ibn-sina-print-v1 p.624}
+Buku tersebut menyebutkan enema yang dibuat dari gusi tua sebagai bermanfaat untuk tukak lambung {cite:canon-ibn-sina-print-v1 p.624}

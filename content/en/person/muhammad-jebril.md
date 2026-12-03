@@ -2,35 +2,36 @@
 id: person/muhammad-jebril
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-jebril.md}
 ---
 
-# Muhammad Jebril
+# Mohamed Jibril
 
 ## Summary
 
-Muhammad Muhammad al-Sayyid Hasanayn Jebril (born 1964) is an Egyptian Qur'an reciter, known for leading the tarawih prayers at the Mosque of Amr ibn al-As in Cairo for more than a quarter of a century (1988–2015). He has lived in London since July 2015. {cite:wikipedia-muhammad-jebril-ar} {cite:wikidata-muhammad-jebril}
+Mohamed Mohamed El-Sayed Hassanein Jibril (lahir 1964) adalah seorang pembaca Al-Qur'an Mesir, dikenal karena memimpin shalat Taraweeh di Masjid Amr ibn Al-As di Kairo selama lebih dari seperempat abad (1988–2015), dan telah tinggal di London sejak Juli 2015. {cite:wikipedia-muhammad-jebril-ar} {cite:wikidata-muhammad-jebril}
 
-## Early life
+## Asal Usul
 
-He was born at Tahouria in the Shibin al-Qanatir district of Qalyubia, had memorised the whole Qur'an by nine, won the national Qur'an competition several times, and graduated from al-Azhar University with a licence in Sharia and law. {cite:wikipedia-muhammad-jebril-ar}
+Ia lahir di desa Tahoria di distrik Shibin Al-Qanater, Gubernur Qalyubia, menghafal seluruh Al-Quran pada usia sembilan tahun, beberapa kali memenangkan kompetisi Al-Quran Republik, dan lulus dari Universitas Al-Azhar dengan gelar sarjana Syariah dan hukum. {cite:wikipedia-muhammad-jebril-ar}
 
-## The Mosque of Amr ibn al-As
+## Masjid Amr ibn al-As
 
-He led the tarawih at the Mosque of Amr ibn al-As from 1988. Known for his devout voice and moving supplications, he drew hundreds of thousands of worshippers, above all on the Night of Power. In 1996 he founded the International Islamic Centre for Qur'anic Sciences (Dar Ubayy ibn Ka'b) in Cairo, and he has presented television programmes including 'A Verse and a Supplication' on Egyptian television and 'Beloved of God' on Jordanian television with Ahmad Nawfal. {cite:wikipedia-muhammad-jebril-ar}
+Ia memimpin shalat Taraweeh di Masjid Amr ibn al-As sejak tahun 1988, dikenal karena suara rendah hati dan doanya, menarik ratusan ribu jemaah, terutama pada Malam Kedekrit. Pada tahun 1996, ia mendirikan 'Pusat Islam Internasional untuk Ilmu Al-Qur'an' (Dar Abi ibn Ka'b) di Kairo. Ia memiliki program televisi termasuk 'Ayat wa Du'a' di TV Mesir dan 'Ahbab Allah' di televisi Yordania bersama Ahmed Nofal. {cite:wikipedia-muhammad-jebril-ar}
 
-## The 2015 dispute
+## Krisis 2015
 
-On the night of 27 Ramadan 1436 (13 July 2015) his qunut supplication called down judgement on 'the oppressors' and 'the sorcerers' media'. The Ministry of Awqaf called this a political use of the prayer, and the minister, Muhammad Mukhtar Gomaa, barred him from preaching and leading prayer; on 15 July 2015 he was stopped at Cairo airport from travelling to London. {cite:wikipedia-muhammad-jebril-ar}
+Pada malam 27 Ramadan 1436 H (13 Juli 2015), ia menyerukan salurannya melawan para penindas dan "media para pesulap." Kementerian Awqaf menganggap ini sebagai eksploitasi politik terhadap doa, dan Menteri Mohamed Mokhtar Gomaa melarangnya berkhotbah dan memimpin doa, lalu pada 15 Juli 2015, ia dilarang bepergian ke London di Bandara Kairo. {cite:wikipedia-muhammad-jebril-ar}
 
-He sued before the Council of State, and on 27 October 2015 the administrative court, presided over by Counsellor Yahya al-Dakrouri, annulled the travel ban, holding that freedom of movement is guaranteed by the constitution and may be restricted only by a reasoned judicial order. {cite:wikipedia-muhammad-jebril-ar}
+Ia mengajukan gugatan ke Dewan Negara, dan Pengadilan Administrasi yang dipimpin oleh Konselor Yahya Dakrouri memutuskan pada 27 Oktober 2015 untuk membatalkan larangan perjalanan karena hak bergerak dijamin secara konstitusional dan hanya dibatasi oleh perintah pengadilan yang beralasan. {cite:wikipedia-muhammad-jebril-ar}
 
 ## Footprint
 
-Wikidata listed articles on him in five Wikipedia editions on 6 November 2026: Arabic, Egyptian Arabic, English, Russian and Ukrainian. {cite:wikidata-muhammad-jebril}
+Ia memiliki artikel dalam lima edisi Wikipedia menurut Wikidata per 6 November 2026: Arab, Mesir, Inggris, Rusia, dan Ukraina. {cite:wikidata-muhammad-jebril}
 
-## References
+## Referensi
 
-- Arabic Wikipedia article, revision of 27 January 2026. {cite:wikipedia-muhammad-jebril-ar}
+- Artikel Wikipedia berbahasa Arab, ditinjau 27 Januari 2026. {cite:wikipedia-muhammad-jebril-ar}
 
-- Wikidata item Q12240333. {cite:wikidata-muhammad-jebril}
+- Elemen Wikidata Q12240333. {cite:wikidata-muhammad-jebril}

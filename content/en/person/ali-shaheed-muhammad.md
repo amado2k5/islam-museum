@@ -2,22 +2,23 @@
 id: person/ali-shaheed-muhammad
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-shaheed-muhammad.md}
 ---
-## Summary
-Ali Shaheed Muhammad, born in Brooklyn, New York City, on 11 August 1970, is an American hip-hop DJ, record producer, rapper and bass guitarist, best known as a member of A Tribe Called Quest. {cite:wikipedia-ali-shaheed-muhammad-en} He was also a member of the R&B supergroup Lucy Pearl, and in recent years has become known for his jazz collaborations with producer Adrian Younge. {cite:wikipedia-ali-shaheed-muhammad-en} The article states that he is a Muslim. {cite:wikipedia-ali-shaheed-muhammad-en}
+## Ringkasan
+Ali Shahid Mohammed adalah seorang arranger musik hip-hop, produser, dan bass gitaris asal Amerika, lahir di Brooklyn, New York City pada 11 Agustus 1970, dan terkenal sebagai anggota band 'A Tribe Cold Quest.' {cite:wikipedia-ali-shaheed-muhammad-en} Ia juga merupakan anggota grup R&B Lucy Pearl dan dikenal dalam beberapa tahun terakhir berkat kolaborasi jazznya dengan produser Adrian Young. {cite:wikipedia-ali-shaheed-muhammad-en} Artikel bahasa Inggrisnya menyatakan bahwa dia Muslim; tidak ada artikel Arab atau Urdu untuknya. {cite:wikipedia-ali-shaheed-muhammad-en}
 
 ## Career
-Muhammad was born in Brooklyn and raised in the Bedford-Stuyvesant neighbourhood; he began to DJ at the age of eight and to program music at thirteen. {cite:wikipedia-ali-shaheed-muhammad-en} He befriended Q-Tip at Murry Bergtraum High School in Manhattan, and in 1985 they began making demos together and formed A Tribe Called Quest, which released five studio albums from 1990 to 1998 and a final album in 2016. {cite:wikipedia-ali-shaheed-muhammad-en} After the group disbanded he formed Lucy Pearl with Dawn Robinson and Raphael Saadiq, releasing one album in 2000, and released his debut solo album, Shaheedullah and Stereotypes, on 12 October 2004. {cite:wikipedia-ali-shaheed-muhammad-en} In 2013 he moved to Los Angeles to work with Adrian Younge; together they co-produced the soundtracks of both seasons of the television series Luke Cage, toured as the Midnight Hour, and in 2020 launched the Jazz Is Dead album series with partners including Roy Ayers, Marcos Valle and Gary Bartz, with Muhammad as the project's main bass guitarist. {cite:wikipedia-ali-shaheed-muhammad-en}
+Mohammed lahir di Brooklyn dan tumbuh besar di lingkungan Bedford-Stuyvesant; ia mulai menggubah musik pada usia delapan tahun dan memprogram musik pada usia tiga belas tahun. {cite:wikipedia-ali-shaheed-muhammad-en} Q-Tip mendaftar di Maury Bergtrom High School di Manhattan, dan pada tahun 1985 mereka mulai merekam pertunjukan eksperimental bersama dan mendirikan grup "A Tribe Cold Quest," yang merilis lima album studio dari tahun 1990 hingga 1998, dan akhirnya satu album pada tahun 2016. {cite:wikipedia-ali-shaheed-muhammad-en} Setelah band bubar, Lucy Pearl membentuk band bersama Dawn Robinson dan Rafael Siddique, merilis satu album bersama pada tahun 2000, lalu merilis album solo pertamanya, "Martyr of God and Stereotypes," pada 12 Oktober 2004. {cite:wikipedia-ali-shaheed-muhammad-en} Pada tahun 2013, ia pindah ke Los Angeles untuk bekerja dengan Adrian Young; bersama-sama mereka memproduksi musik untuk musim-musim serial "Luke Cage" dan tur berjudul "Midnight Hour." Pada tahun 2020, mereka merilis seri album "Jazz Is Dead" bersama mitra termasuk Roy Ayers, Marcus Valle, Gary Bartz, dan Mohammed, pemain bass utama dalam proyek tersebut. {cite:wikipedia-ali-shaheed-muhammad-en}
 
-## Works
-His works include the A Tribe Called Quest albums (1990–1998; final album 2016), Lucy Pearl (2000) with Lucy Pearl, his solo album Shaheedullah and Stereotypes (2004), the Luke Cage soundtracks with Adrian Younge, and the Jazz Is Dead series from 2020. {cite:wikipedia-ali-shaheed-muhammad-en}
+## Karya
+Karya-karyanya meliputi album 'A Tribe Cold Quest' (1990–1998; album terbaru 2016), album 'Lucy Pearl' (2000) bersama bandnya, album solo 'Martyr of God and Stereotypes' (2004), musik untuk seri 'Luke Cage' bersama Adrian Young, dan seri 'Jazz Dead' sejak 2020. {cite:wikipedia-ali-shaheed-muhammad-en}
 
-## Positions and criticism
-This section sets out different positions as reported in the sources. It is not a verdict by the museum.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
 
-**His faith as the sources state it.** The article states in a single sentence, at the end of its early-life section, that "Muhammad is a Muslim", citing a forum page that is now a dead link, and files him in the categories Converts to Islam and African-American Muslims. {cite:wikipedia-ali-shaheed-muhammad-en} Wikidata gives only Islam generically. {cite:wikidata-ali-shaheed-muhammad} No source names a legal school for him, and there is no Arabic or Urdu article; his record therefore carries his faith as unknown, with the attestation recorded verbatim. {cite:wikipedia-ali-shaheed-muhammad-en}
+**Imannya yang Dirujuk oleh Sumber.** Artikel berbahasa Inggris menyatakan dalam satu kalimat, di akhir bagian tentang pengasuhannya, bahwa "Muhammad Muslim," mengutip halaman forum yang tautannya sudah mati, mengklasifikasikannya sebagai "orang yang masuk Islam" dan "Muslim Afrika Amerika." {cite:wikipedia-ali-shaheed-muhammad-en} Wikidata sudah cukup dengan nilai umum dari 'Islam'. {cite:wikidata-ali-shaheed-muhammad} Tidak ada sumber yang menyebutkan sekolah hukumnya; oleh karena itu, kredonya tercatat dalam catatannya sebagai "tidak diketahui," dengan kesaksian yang dibuktikan seperti yang dinyatakan. {cite:wikipedia-ali-shaheed-muhammad-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

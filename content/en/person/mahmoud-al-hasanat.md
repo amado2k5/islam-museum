@@ -2,24 +2,25 @@
 id: person/mahmoud-al-hasanat
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmoud-al-hasanat.md}
 ---
-## Summary
-Mahmoud Salman Jibril al-Hasanat is a Palestinian preacher, orator and writer, born in the Gaza Strip on 3 September 1989. He is known for short, powerful sermons that spread widely on YouTube — above all the sermon "Wa-yamkurun wa-yamkur Allah" — received the "Orator of the Poor" award in 2018, and wrote the books Tagharid (2014) and Jawaz Safar (2019). He has lived in Turkey for several years. {cite:wikipedia-mahmoud-al-hasanat-ar}
+## Ringkasan
+Mahmoud Salman Jibril Al-Hasanat adalah seorang pengkhotbah, pengkhotbah, dan penulis Palestina, lahir di Jalur Gaza pada 3 September 1989. Ia menjadi terkenal karena pidato-pidato singkat dan berdampak yang banyak beredar di YouTube, terutama khotbah "And They Plan, and God Plans." Pada tahun 2018, ia dianugerahi gelar "Orator of the Poor," dan menulis buku "Taghareed" (2014) dan "Passport" (2019). Ia telah tinggal di Turki selama bertahun-tahun. {cite:wikipedia-mahmoud-al-hasanat-ar}
 
-## Early life and education
-Mahmoud al-Hasanat was born on 3 September 1989 in the Gaza Strip; the Arabic article disagrees with itself about the place — its lead says Jabalia refugee camp, its infobox Nuseirat refugee camp — and both readings are recorded here. He grew up in Gaza as a preacher and imam, took a master's degree in comparative fiqh, taught and preached in the Strip's mosques, and in his youth played goalkeeper for a Gaza sports club while already serving as a Friday preacher, according to the article. {cite:wikipedia-mahmoud-al-hasanat-ar}
+## Kehidupan Awal dan Pendidikan
+Mahmoud Al-Hasanat lahir pada 3 September 1989 di Jalur Gaza; artikel ini berbeda dalam tempat kelahirannya: pendahuluannya menyebutkan Kamp Jabalia, kotak infonya menyebutkan Kamp Al-Nuseirat, dan kami telah mengonfirmasi kedua pembacaan tersebut. Ia tumbuh besar di Gaza sebagai pengkhotbah dan imam, meraih gelar magister dalam hukum komparatif, belajar dan menyampaikan khotbah di masjid-masjid Jalur tersebut, dan di masa mudanya bermain sebagai penjaga gawang di salah satu klub Gaza dan sekaligus menjadi pengkhotbah Jumat, menurut artikel tersebut. {cite:wikipedia-mahmoud-al-hasanat-ar}
 
 ## Career
-Al-Hasanat built his audience on short Friday sermons and filmed lectures carried by his YouTube channel, which passed five million subscribers, with a Facebook page of more than 6.3 million followers, by the article's figures. On 27 April 2018 he won the "Khatib al-Fuqara" (Orator of the Poor) award in a Gaza oratory competition. {cite:wikipedia-mahmoud-al-hasanat-ar}
+Al-Hasanat membangun popularitasnya melalui khotbah pendek Jumat dan ceramah video yang disiarkan di saluran YouTube-nya, melampaui lima juta pelanggan dan halaman Facebook dengan lebih dari 6,3 juta pengikut, menurut angka artikel tersebut. Pada 27 April 2018, ia memenangkan penghargaan 'Speaker of the Poor' dalam kontes pidato di Gaza. {cite:wikipedia-mahmoud-al-hasanat-ar}
 
-He spent about three years in Sudan for study; the Sudanese authorities arrested him on 26 July 2020 and held him for several weeks before releasing him, after which he moved to Turkey, where he has since lived and continued his preaching and media work. {cite:wikipedia-mahmoud-al-hasanat-ar}
+Ia tinggal di Sudan selama sekitar tiga tahun untuk belajar, dan otoritas Sudan menangkapnya pada 26 Juli 2020 selama beberapa minggu, lalu ia dibebaskan. Ia kemudian pindah ke Turki dan menetap di sana, di mana ia melanjutkan aktivitas keagamaan dan medianya. {cite:wikipedia-mahmoud-al-hasanat-ar}
 
-## Books
-His books include Tagharid (Tweets, 2014), a collection of short reflections and essays, and Jawaz Safar (Passport, 2019). {cite:wikipedia-mahmoud-al-hasanat-ar}
+## Publikasi
+Di antara bukunya adalah: "Tagharid" (2014), yang merupakan kumpulan refleksi dan esai pendek, serta "Passport" (2019). {cite:wikipedia-mahmoud-al-hasanat-ar}
 
-## Reach
-His YouTube channel has more than five million subscribers and his Facebook page more than 6.3 million followers, by the Arabic article's figures (through 2023–2024) — dated platform figures, not facts verified by the museum. {cite:wikipedia-mahmoud-al-hasanat-ar}
+## Dampak dan Audiens
+Saluran YouTube-nya memiliki lebih dari lima juta pelanggan, dan halaman Facebook-nya memiliki lebih dari 6,3 juta pengikut menurut angka artikel Arab (hingga 2023–2024); ini adalah angka platform yang sudah usang dan museum tidak mengandalkan fakta tersendiri. {cite:wikipedia-mahmoud-al-hasanat-ar}
 
-## References
-- Arabic Wikipedia, "Mahmoud al-Hasanat", as read on 4 November 2026. {cite:wikipedia-mahmoud-al-hasanat-ar}
+## Referensi
+- Artikel Wikipedia berbahasa Arab "Mahmoud Al-Hasanat," seperti yang dibaca pada 4 November 2026. {cite:wikipedia-mahmoud-al-hasanat-ar}

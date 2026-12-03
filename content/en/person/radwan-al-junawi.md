@@ -2,10 +2,10 @@
 id: person/radwan-al-junawi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/radwan-al-junawi.md}
 ---
+## Ringkasan
+Abu al-Nu'aym Abu al-Ridha Ridwan ibn Abdullah al-Janawi al-Fasi. Ia dianggap sebagai salah satu pengapal hadis dan narator di Fez, penulis Ensiklopedia Tokoh Ulama dan Sastrawan, serta salah satu ulama Maghreb pada abad kesepuluh H. {cite:mawsuat-a3lam-ulama-adaba p.483}
 
-## Overview
-Abu al-Na'im Abu al-Rida Radwan ibn Abd Allah al-Junawi al-Fasi. The author of "Mawsu'at a'lam al-ulama wa al-udaba" counts him among the hadith memorisers and transmitters in Fez, and among the scholars of the Maghrib in the tenth century AH. {cite:mawsuat-a3lam-ulama-adaba p.483}
-
-The encyclopedia says he was born around 1505 CE (912 AH) and died around 1583 CE (991 AH). {cite:mawsuat-a3lam-ulama-adaba p.483} These two dates come from a single source and need an additional source.
+Ensiklopedia menyebutkan bahwa ia lahir sekitar tahun 1505 M (912 H) dan meninggal sekitar tahun 1583 M (991 H). {cite:mawsuat-a3lam-ulama-adaba p.483} Dua tahun ini berasal dari sumber yang sama, dan mereka membutuhkan sumber tambahan.

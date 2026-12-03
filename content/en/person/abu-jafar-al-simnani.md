@@ -2,16 +2,17 @@
 id: person/abu-jafar-al-simnani
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-jafar-al-simnani.md}
 ---
 ## Overview
-Muhammad ibn Ahmad ibn Muhammad, Abu Ja'far al-Simnani, the qadi. Ibn al-Jawzi lists him in al-Muntazam among those who died in 444 AH {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}. He was born in 361 AH and settled in Baghdad {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.
+Muhammad ibn Ahmad ibn Muhammad, Abu Ja'far al-Saymanani, the judge. Ibn al-Jawzi mentions him in al-Muntazim among those who died in 444 AH {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}. He was born in 361 AH and settled in Baghdad {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.
 
-## Teachers and learning
-He transmitted from Ali ibn Umar al-Sukkari, al-Daraqutni, Ibn Habbaba and others, and Ibn al-Jawzi calls him learned, virtuous and generous {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.
+## Teachers and Learning
+It was reported from Ali ibn Umar al-Sukkari, al-Darakutini, Ibn Habab, and others, and Ibn al-Jawzi describes him as educated, virtuous, and generous {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.
 
-## His school and his gathering
-Ibn al-Jawzi says that in the fundamentals he held the Ash'ari position, and that he kept a gathering for debate in his house {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.
+## His school and gathering
+Ibn al-Jawzi says that in the basics, he held the position of al-Ash'iri, and that he used to hold a discussion gathering in his house {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.
 
 ## Death
-He died in Rabi' I of 444 AH in Mosul, where he was qadi, after he lost his sight {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.
+He died in Rabi' al-Awwal 444 AH in Mosul, where he was a judge, after losing his sight {cite:muntazam-ibn-al-jawzi vol. 15 p. 337}.

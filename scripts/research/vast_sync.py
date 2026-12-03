@@ -42,7 +42,7 @@ def mirrored():
 
 
 SERVERS = ["vast", "vast2"]  # vast = first server (A6000, drafts), vast2 = H100 NVL (extraction job, then whatever is waiting)
-KEEP1, FILL2 = 60, 600      # balance(): the first server keeps at least KEEP1 waiting orders; the second is topped up to FILL2
+KEEP1, FILL2 = 0, 2000      # balance(): the first server keeps at least KEEP1 waiting orders; the second is topped up to FILL2
 
 
 def pending(srv):
@@ -58,12 +58,12 @@ def balance():
     w1, w2 = os.path.join(BR, "to-vast", "work"), os.path.join(BR, "to-vast2", "work")
     os.makedirs(w2, exist_ok=True)
     p1, p2 = pending("vast"), len(pending("vast2"))
-    HEAVY = ("ext__", "ident__", "000-pilot-ext__")  # extraction and identity orders go to the H100 (vast2)
-    ext = [f for f in p1 if f.startswith(HEAVY)]
-    rest = [f for f in p1 if not f.startswith(HEAVY) and not f.startswith("zzalt")]
+    heavy = lambda f: "ext__" in f or f.startswith("ident__")  # extraction and identity orders (any prefix) go to the H100 (vast2)
+    ext = [f for f in p1 if heavy(f)]
+    rest = [f for f in p1 if not heavy(f) and not f.startswith("zzalt")]
     moved = 0
     for f in ext + rest:
-        if not f.startswith(HEAVY) and (p2 + moved >= FILL2 or len(p1) - moved <= KEEP1):
+        if not heavy(f) and (p2 + moved >= FILL2 or len(p1) - moved <= KEEP1):
             break
         shutil.move(os.path.join(w1, f), os.path.join(w2, f))
         moved += 1

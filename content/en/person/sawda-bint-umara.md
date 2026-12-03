@@ -2,26 +2,26 @@
 id: person/sawda-bint-umara
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/alam-al-nisa-kahhala-risala-1984-v2 p.274–276" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sawda-bint-umara.md}
 ---
-## Summary
-Sawda bint Umara al-Hamdaniyya — [[person/umar-rida-kahhala|Kahhala]] heads her entry in [[work/alam-al-nisa-kahhala|A'lam al-Nisa']] "Sawda bint Umara ibn al-Ashtar al-Hamdaniyya" — was an Arab poet of eloquence and clear speech who came before [[person/muawiya-ibn-abi-sufyan|Mu'awiya ibn Abi Sufyan]]. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.274}
+## Ringkasan
+Soudah bint Amara Al-Hamdaniya, sebagaimana diterjemahkan sebagai [[person/umar-rida-kahhala|Kahala]] dalam [[work/alam-al-nisa-kahhala|Wanita Terkenal]] (dan ia disebut 'Sawda bint Imara ibn al-Ashtar al-Hamdaniyya'), seorang penyair wanita di kalangan Arab yang dikenal karena kefasihan dan kefasihan, yang datang ke [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]]. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.274}
 
-## Her verses at Siffin
-When she entered he reminded her of lines she had composed in the war, urging Ibn Umara to fight and to support [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]], al-Husayn and their kin, and calling Ali the Prophet's brother, the banner of guidance and the lighthouse of faith. She owned them: "Someone like me does not turn from the truth or excuse herself with a lie," and said what moved her was love of Ali and following the truth. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.274} She then asked him to leave the past alone, and quoted a line of [[person/al-khansa|al-Khansa']] on her brother Sakhr when he mentioned her brother's standing. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.274}
+## Bait-baitnya tentang Hari Siffin
+Ketika dia masuk kepadanya, dia menyebutkan bait-baitnya yang pernah diucapkan selama perang yang menghasut Ibn Amara menyerang dan mendukungnya [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] dan Husayn dan kerabatnya, dan menggambarkan Ali sebagai saudara Nabi, cendekiawan petunjuk, dan mercusuar iman; dia mengakuinya dan berkata: Tidak ada orang seperti saya yang menginginkan kebenaran atau membenarkan dirinya dengan berbohong. Dia mengatakan bahwa yang memotivasinya melakukan itu adalah cinta kepada Ali dan mengikuti kebenaran. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.274} Kemudian dia memintanya meninggalkan kenang-kenangan masa lalu, dan dia diwakili oleh sebuah bait [[person/al-khansa|Al-Khansa]] Di saudaranya Sakhr, ketika dia menyebutkan status saudaranya. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.274}
 
-## Her complaint against Busr ibn Abi Artat
-She told him he had become the people's master and the holder of their affairs, that God would ask him about their rights, and that men kept rising over them who struck with his power; [[person/busr-ibn-abi-artat|Busr ibn Abi Artat]], sent by him, had killed her men and taken her property. She told him either to dismiss Busr and be thanked, or not, and be known for it. Mu'awiya grew angry and thought of sending her back to Busr; she bowed her head weeping and recited two lines lamenting a man in whose grave justice lay buried. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.274} {cite:alam-al-nisa-kahhala-risala-1984-v2 p.275}
+## Keluhannya berasal dari Basr bin Artah
+Dia mengatakan bahwa Tuhan telah menjadi tuan bagi rakyat dan penguasa atas urusan mereka, dan Tuhan mempertanyakan hak-hak mereka, dan masih ada yang menindas otoritas-Nya, dan dia menyebutkan bahwa [[person/busr-ibn-abi-artat|Basr bin Artah]] Dia datang ke hadapannya, membunuh anak buahnya, mengambil kekayaannya, dan memberinya pilihan antara menggulingkannya dan berterima kasih atau tidak melakukannya agar mereka mengenalinya. Muawiya marah dan mengira dia akan mengembalikannya ke Basr, maka dia menangis dan kemudian melafalkan dua ayat untuk berkabung atas pria yang dikuburkan keadilan di makamnya. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.274} {cite:alam-al-nisa-kahhala-risala-1984-v2 p.275}
 
-## Her story of Ali
-Mu'awiya asked whom she meant; she said Ali ibn Abi Talib, and told how she had gone to him to complain of the man he had put over their alms-tax; she found him standing in prayer, and he turned from his prayer and gently asked her need. When she told him he wept, called God to witness that he had never ordered his agents to wrong His creatures or abandon His right, and wrote on a scrap of leather to the collector ordering just measure and weight — citing verses of [[passage/quran-7-85|al-A'raf 85]] and [[passage/quran-11-86|Hud 85–86]] — and telling him to hold what he had until someone came to take it over. "I took it from him," she said, "and by God he neither sealed it with clay nor tied it with a cord." {cite:alam-al-nisa-kahhala-risala-1984-v2 p.275}
+## Ceritakan padanya bersama Ali
+Muawiyah bertanya siapa yang dimaksudnya, dan dia berkata: Ali ibn Abi Talib dan memberitahunya bahwa dia datang kepadanya mengeluh tentang seorang pria yang mereka percayakan untuk bersedekah. Dia menemukan pria itu berdiri dan berdoa. Dia berhenti berdoa dan dengan lembut menanyakan kebutuhannya. Ketika dia memberitahunya, dia menangis, dan saya bersaksi kepada Tuhan bahwa dia tidak memerintahkan para agennya untuk menindas ciptaan-Nya atau mengabaikan hak-Nya. Kemudian dia menulis dalam sebuah tulisan yang mengikat kepada pekerja itu memerintahkannya untuk adil dalam ukuran dan timbangan—mengutip ayat-ayat dari [[passage/quran-7-85|Bea Cukai 85]] و [[passage/quran-11-86|Hood 85–86]] — Dan untuk menyimpan apa yang dipegangnya sampai seseorang datang mengambilnya darinya; dia berkata: Jadi aku mengambilnya darinya, dan demi Tuhan, dia tidak menyegelnya dengan tanah liat atau sabuk. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.275}
 
-## The outcome
-Mu'awiya ordered that she be given redress; she asked, "For me alone, or for my people as a whole?", saying that unless it was justice for all she would be like the rest of her people. Mu'awiya said Ibn Abi Talib had given them a taste for boldness, quoted Ali's line about Hamdan, and ordered her request written for her and her people. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.276}
+## Hasil
+Muawiyah memerintahkan agar surat yang adil ditulis kepadanya, maka dia bertanya: Apakah surat itu khusus untukku atau untuk rakyatku secara umum? Dia berkata jika itu bukan keadilan yang menyeluruh, maka itu seperti kaumnya yang lain; Muawiyah mengatakan bahwa Ibn Abi Talib adalah sumber keberanian dan mewakili dirinya di rumah Ali di Hamdan, lalu memerintahkan agar surat ditulis kepadanya dan rakyatnya mengenai kebutuhannya. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.276}
 
-## The sources of the story
-The stories of these 'women who came before Mu'awiya' are told in the adab literature; [[person/umar-rida-kahhala|Kahhala]] takes them from Ibn Tayfur's Balaghat al-Nisa', al-Iqd al-Farid, Subh al-A'sha, Ibn Asakir's history and Nihayat al-Arab. They voice the positions their speakers took in the civil war, and the museum gives them as attributed reports, without a verdict. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.276}
+## Sumber Berita
+Kisah-kisah 'pengunjung Muawiyah' ini diceritakan dalam buku sastra dan disampaikan [[person/umar-rida-kahhala|Kahala]] Dari 'Balaghat al-Nisa' karya Ibn Tayfur, 'Al-'Iqd al-Farid', 'Subh al-A'sha', Sejarah Ibn Asakir, dan Nihayat al-Arab; ini mengungkapkan sikap para penulisnya selama fitnah, dan museum mengaitkannya dengan narator tanpa penilaian. {cite:alam-al-nisa-kahhala-risala-1984-v2 p.276}
 
-## For young visitors
-Sawda was a brave woman of the tribe of Hamdan who went to the caliph Mu'awiya to complain of a governor who had wronged her people, and would not accept justice for herself alone until all her people received it.
+## Untuk pengunjung muda
+Sawda adalah wanita pemberani dari suku Hamdan yang pergi kepada Khalifah Muawiya mengeluhkan ketidakadilan bangsanya oleh seorang penguasa dan menolak diadili sendirian sampai dia menegakkan keadilan kepada seluruh rakyatnya.

@@ -2,10 +2,12 @@
 id: source/lumat-al-itiqad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/lumat-al-itiqad.md}
 ---
-## Overview
-Lum'at al-I'tiqad al-Hadi ila Sabil al-Rashad by Ibn Qudama al-Maqdisi, Al-Maktab al-Islami, Damascus and Beirut (1st edition 1380 AH; 4th edition, Beirut, 1395 AH). Primary source, book, in Arabic. The text of Lum'at al-I'tiqad by Muwaffaq al-Din Ibn Qudama al-Maqdisi al-Hanbali, in the Al-Maktab al-Islami edition, Beirut (4th edition 1395 AH), with the editor's notes.
+
+## Ikhtisar
+"Kilauan Kepercayaan Panduan Menuju Jalan Petunjuk" — Ibn Qudamah al-Maqdisi, Al-Maktab Al-Islami, Damaskus dan Beirut (Edisi Pertama 1380 H; Keempat, Beirut 1395 H). Sumber utama — Buku — dalam bahasa Arab. Teks 'Kilau Iman Al-Hadi ila Sabil Al-Rashad' oleh Muwaffaq al-Din Ibn Qudamah Al-Maqdisi Al-Hanbali di Kantor Islam di Beirut (Edisi Keempat 1395 H) dengan margin editor.
 
 ## Reliance on it
-This source is cited in 51 museum records.
+Sumber ini dikutip dalam 51 catatan museum.

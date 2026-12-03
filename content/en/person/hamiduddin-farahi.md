@@ -2,35 +2,36 @@
 id: person/hamiduddin-farahi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamiduddin-farahi.md}
 ---
 
-# Hamiduddin Farahi
+# Hamid al-Din al-Farahi
 
-## Summary
+## Ringkasan
 
-Hamiduddin Farahi (18 November 1863 – 11 November 1930) was an Indian scholar of the Qur'an, originator of the theory of nazm — the coherence of the Qur'an, each surah a unified structure with its own central theme — after whom the Farahi school of Qur'anic thought is named.{cite:wikipedia-hamiduddin-farahi-en} His given name was Abd al-Hamid; Hamiduddin was a laqab that became his common name, and on his Arabic books he wrote himself as al-Mu'allim Abd al-Hamid al-Farahi.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-ur}
+Abdul Hamid al-Farahi (1280–1349 H / 1863–1930 M) adalah seorang ulama India yang mengkhususkan diri dalam ilmu dan tafsiran Al-Qur'an, penulis teori 'puisi Al-Qur'an,' seorang sarjana bahasa Arab dan penyair sastra yang menulis dalam bahasa Arab, Urdu, Persia, dan Inggris, serta mempelajari bahasa Ibrani. Ia adalah sepupu dari Shibli al-Numani.{cite:wikipedia-hamiduddin-farahi-ar} Nama ayahnya adalah Abdul Hamid, dan Hamid al-Din adalah julukan yang dominan. Ia biasa menulis di buku-buku Arabnya 'Al-Muallim Abdul Hamid Al-Farahi.'{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-ur}
 
-## Early life and education
+## Masa kecil dan pendidikannya
 
-He was born at Phariha village in Azamgarh district on Wednesday 6 Jumada al-akhira 1280 AH; the Arabic article pairs that date with 17 November 1863, while the English and Urdu articles give 18 November, which the conversion supports and which is followed.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-en}{cite:wikipedia-hamiduddin-farahi-ur} He memorised the Qur'an at about ten and composed Persian verse at sixteen, then moved to Azamgarh and from the age of fourteen learned Arabic and read most of the Dars-e-Nizami books under his cousin Shibli Nomani.{cite:wikipedia-hamiduddin-farahi-ur}{cite:wikipedia-hamiduddin-farahi-ar} He attended the Lucknow circles of Abul Hasanat Abdul Hayy Lakhnawi and Fazlullah Ansari, then read Arabic literature at Lahore under Faizul Hasan Saharanpuri of the Oriental College.{cite:wikipedia-hamiduddin-farahi-ar} He then took up English and modern philosophy, studied philosophy under Thomas Arnold at the MAO College, Aligarh, and graduated from Allahabad University in 1895.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-en}
+Ia lahir di desa Fariha, salah satu desa terbesar dari suku terbesar, pada pagi hari Rabu, 6 Jumada al-Akhirah 1280 H; artikel Arab mengaitkan tanggal ini dengan 17 November 1863, sementara artikel Inggris dan Urdu mencantumkan 18 November, yang sesuai dengan konversi, jadi demikian.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-en} Ia menghafal Al-Qur'an pada usia sepuluh tahun dan unggul dalam bahasa Persia, menulis puisi di dalamnya pada usia enam belas tahun. Kemudian ia beralih ke sikap paling benci, fokus belajar bahasa Arab di bawah bimbingan sepupunya Shibli al-Numani, dan ia membacakan sebagian besar pelajaran Nizami kepadanya pada usia empat belas tahun.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-ur} Kemudian ia mengikuti pelajaran dari ahli hukum Abu al-Hasanat Abdul Hayy al-Lucnawi untuk waktu singkat di Lucknow, dan melakukan perjalanan ke Lahore untuk membaca sastra Arab bersama Fayd al-Hasan al-Saharanfuri di Eastern College.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-ur} Kemudian ia mempelajari bahasa Inggris dan filsafat modern serta mendaftar di Alikar College, di mana ia belajar filsafat di bawah bimbingan orientalis Thomas Arnold, meraih gelar sarjana dari Universitas Allahabad pada tahun 1895.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-en}
 
-## Career
+## Karyanya
 
-From 1897 to 1906 he taught Arabic at Sindh Madressatul Islam College, Karachi, then at the MAO College — where he learned Hebrew from Josef Horovitz — and at Darul Uloom, Hyderabad, whose dean he became in 1914; the university scheme he prepared there later materialised as Osmania University.{cite:wikipedia-hamiduddin-farahi-en}{cite:wikipedia-hamiduddin-farahi-ar} He resigned in 1919 and from 1925 devoted himself to Madrasatul Islah at Sara-e-Mir, an institution built on his and Shibli Nomani's educational ideas, teaching there until his death; Amin Ahsan Islahi was among the students he specially trained.{cite:wikipedia-hamiduddin-farahi-en}
+Pada tahun 1896, ia diangkat sebagai guru bahasa Arab dan Persia di Sekolah Islam di Karachi, di mana ia mengajar selama hampir sepuluh tahun. Kemudian ia menjadi guru bahasa Arab di Alikara College, di mana ia belajar bahasa Ibrani dari Yosef Horowitz, dan kemudian menjadi dekan Darul Uloom di Hyderabad, Deccan, pada tahun 1914 hingga ia mengundurkan diri pada tahun 1919 dan kembali ke tanah airnya untuk mendedikasikan diri pada kontemplasi Al-Qur'an.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-en} Ia mengelola sekolah reformasi di Saray Mir, yang mengembangkan konsep dan kurikulum pendidikannya, dan mendedikasikan tahun-tahun terakhir hidupnya untuk melayani dan mengajar di sana sejak 1925. Amin Ahsan Al-Islahi adalah salah satu muridnya yang ia khususkan dalam pelatihan.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-en}
 
-## The nazm theory and works
+## Teori Sistem dan Karyanya
 
-For almost fifty years the Qur'an was his chief interest; his discovery was its coherence — order, proportion and unity within each surah — set out in the introduction to his commentary Nizam al-Qur'an, left unfinished at his death.{cite:wikipedia-hamiduddin-farahi-en} His works, mostly in Arabic and more than fifty in number, include Mufradat al-Qur'an, Asalib al-Qur'an, Jamhara-tul-Balaghah, Im'an fi Aqsam al-Qur'an, Dala'il al-Nizam and al-Takmil fi Usul al-Ta'wil.{cite:wikipedia-hamiduddin-farahi-en}{cite:wikipedia-hamiduddin-farahi-ar}
+Al-Farahi menghabiskan hampir lima puluh tahun merenungkan Al-Qur'an, dan kontribusi terbesarnya adalah menemukan koherensi di dalamnya: bahwa setiap surah adalah struktur yang koheren dengan tema sentralnya, yang menjadi dasar teorinya dalam 'Sistem Al-Qur'an dan Penafsiran Al-Furqan oleh Al-Furqan,' yang ia tinggalkan belum lengkap.{cite:wikipedia-hamiduddin-farahi-en}{cite:wikipedia-hamiduddin-farahi-ur} Di antara karya-karyanya, yang melebihi lima puluh dan hampir dua puluh di antaranya dicetak: "Mufradat al-Qur'an," "Gaya Al-Qur'an," "Jamharat al-Balagha," "Mendalam dalam Bagian-bagian Al-Qur'an," "Dalail al-Nizam," "Al-Takmil fi Usul al-Ta'wil," "Al-Ra'i al-Sahih fi Manhu al-Dhabih," dan kumpulan puisi dalam bahasa Arab dan Persia.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-en}
 
-## His position on the schools
+## Mereka berbicara tentang dirinya dan sikapnya terhadap aliran pemikiran
 
-Sulaiman Nadvi called him the Ibn Taymiyya of the age, and Abul Kalam Azad counted him among the scholars whose learning was matched by practice.{cite:wikipedia-hamiduddin-farahi-en}{cite:wikipedia-hamiduddin-farahi-ar} On the madhhab question, the Urdu and Arabic articles both quote Taqi al-Din al-Hilali, who met him: he was a mujtahid in creed and practice who did not belong to a fiqh school and disliked attribution to one, though he prayed in the Hanafi manner because he had been raised in it.{cite:wikipedia-hamiduddin-farahi-ur}{cite:wikipedia-hamiduddin-farahi-ar} His record therefore leaves his school unclassified: the only naming is the English article's infobox denomination field and category filings, which are structured values, not text attestations.{cite:wikipedia-hamiduddin-farahi-en}{cite:wikidata-hamiduddin-farahi}
+Suleiman al-Nadwi berkata tentangnya bahwa ia adalah 'putra Taymiyyah pada zamannya' dan penafsir Al-Qur'an, dan Abu al-Kalam Azad mengatakan ia termasuk di antara ulama ilahi yang menggabungkan pengetahuan dan tindakan.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-en} Adapun sekolah hukumnya, artikel dalam bahasa Urdu dan Arab mengutip Sheikh Taqi al-Din al-Hilali, yang ditemuinya sebagai mujtahid dalam kepercayaan dan operasi, tidak berafiliasi dengan aliran tertentu maupun tidak menyukai atribusi pada sekolah hukum manapun, tetapi ia menganut aliran Hanafi karena dibesarkan di sana.{cite:wikipedia-hamiduddin-farahi-ur}{cite:wikipedia-hamiduddin-farahi-ar} Oleh karena itu, doktrinnya tetap tidak diklasifikasikan dalam catatannya: satu-satunya nama yang ditemukan dalam artikel bahasa Inggris dan kategorinya adalah data terorganisir, bukan sertifikat tekstual.{cite:wikipedia-hamiduddin-farahi-en}{cite:wikidata-hamiduddin-farahi}
 
-## Death
+## Kematiannya
 
-He died at Mathura on 19 Jumada al-akhira 1349 AH (11 November 1930), after surgery, and was buried there.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-en}
+Ia meninggal di kota Mathura setelah menjalani operasi pada 19 Jumada al-Thani 1349 H, yang bertepatan dengan 11 November 1930, dan dimakamkan di sana.{cite:wikipedia-hamiduddin-farahi-ar}{cite:wikipedia-hamiduddin-farahi-en}
 
-## References
+## Referensi
 
-{{cite:wikipedia-hamiduddin-farahi-en}} {{cite:wikipedia-hamiduddin-farahi-ur}} {{cite:wikipedia-hamiduddin-farahi-ar}} {{cite:wikidata-hamiduddin-farahi}}
+{{cite:wikipedia-hamiduddin-farahi-ar}} {{cite:wikipedia-hamiduddin-farahi-en}} {{cite:wikipedia-hamiduddin-farahi-ur}} {{cite:wikidata-hamiduddin-farahi}}

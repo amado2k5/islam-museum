@@ -2,9 +2,10 @@
 id: person/ibn-al-ghariq
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-ghariq.md}
 ---
-## Overview
-Muhammad ibn Ali ibn Muhammad ibn Ubayd Allah ibn Abd al-Samad ibn the caliph al-Muhtadi bi-llah Muhammad ibn al-Wathiq al-Abbasi, Abu al-Husayn al-Khatib, known as Ibn al-Ghariq and Ibn al-Muhtadi bi-llah, was the sayyid and shaykh of the Abbasids in his time. He was called the monk of the Banu Hashim for his piety and devotion, and he is one of the trustworthy transmitters of hadith. He died at Baghdad in 465 AH (1074 CE). {cite:al-aalam v.6 p.276}
+## Ringkasan
+Muhammad ibn Ali ibn Muhammad ibn Ubayd Allah ibn Abd al-Samad ibn Khalifah al-Muhtadi Billah Muhammad ibn al-Wathiq al-Abbasi, Abu al-Husayn al-Khatib, dikenal sebagai Ibn al-Ghareeq dan Ibn al-Muhtadi Billah: guru dan sheikh Abbasiyah pada zamannya. Ia disebut biksu Banu Hashim karena agama dan ibadahnya, dan ia adalah salah satu narator hadits yang dapat dipercaya. Ia wafat di Baghdad pada tahun 465 H (1074 M). {cite:al-aalam v.6 p.276}
 
-He wrote Kitab al-Fawa'id, also called al-Fawa'id al-Mukharraja min al-Usul, on hadith. {cite:al-aalam v.6 p.276}
+Ia menulis buku 'Al-Fawa'id' atau 'Al-Fawa'id al-Kharijah min al-Usul' tentang hadits. {cite:al-aalam v.6 p.276}

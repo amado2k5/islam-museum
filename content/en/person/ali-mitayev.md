@@ -2,26 +2,27 @@
 id: person/ali-mitayev
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-mitayev.md}
 ---
 
-# Ali Mitayev
+# Ali Mitaev
 
-Ali Bamat-Gireyevich Mitayev (1881 – September 1925), of Avtury in Chechnya, was a Chechen Sufi sheikh and political and military leader, one of the most influential Sufi sheikhs in Chechnya and Ingushetia in the years of the Russian Revolution and Civil War {cite:wikipedia-ali-mitayev-en}.
+Ali Bamat Gryevich Mitayev (1881 – September 1925), dari Avturi di Chechnya, adalah seorang sheikh Sufi Chechnya serta pemimpin politik dan militer, salah satu sheikh Sufi paling berpengaruh di Chechnya dan Ingushetia selama masa Revolusi Rusia dan perang saudaranya {cite:wikipedia-ali-mitayev-en}.
 
-## Sheikh and school-founder
+## Sheikh dan pendiri sebuah sekolah
 
-Born at Avtury to the family of Sheikh Bamat-Girey-Hajji Mitayev, he was educated at a madrasa in Grozny and in 1912 founded a madrasa and a Russian school in his native village, where Chechen, Russian and Arabic, theology, mathematics and other subjects were taught {cite:wikipedia-ali-mitayev-ru}. On his father's death in 1914 he was proclaimed sheikh and continuer of his father's cause {cite:wikipedia-ali-mitayev-ru}.
+Ia lahir di Avturi dari keluarga Sheikh Bamat Giri Haji Mitayev, dan menempuh pendidikan di sebuah sekolah di Grozny. Pada tahun 1912, ia mendirikan sekolah agama dan sekolah Rusia di desanya tempat pelajaran Chechnya, Rusia, Arab, teologi, matematika, dan lainnya. {cite:wikipedia-ali-mitayev-ru}. Setelah ayahnya meninggal pada tahun 1914, ia dinyatakan sebagai sheikh dan penerus dalam posisinya {cite:wikipedia-ali-mitayev-ru}.
 
-## Civil war and death
+## Perang Saudara dan Kematian
 
-In the Civil War Mitayev led the Sharia Regiment and defended Grozny against Cossack forces in September 1918 {cite:wikipedia-ali-mitayev-ru}. In 1919 he allied with the Bolsheviks against the White movement on condition of Chechen autonomy and freedom of Muslim religious practice, joined the Communist Party and became a member of the Chechen revolutionary committee {cite:wikipedia-ali-mitayev-en}. The cooperation ended in 1923; he was arrested in March 1924 accused of preparing a counter-revolutionary rising and was shot in the central prison of Rostov-on-Don in September 1925 {cite:wikipedia-ali-mitayev-en} {cite:wikipedia-ali-mitayev-ru}.
+Mitayev memimpin resimen sah dalam perang saudara dan mempertahankan Grozny dari pasukan Cossack pada September 1918 {cite:wikipedia-ali-mitayev-ru}. Pada tahun 1919, ia bersekutu dengan Bolshevik melawan Gerakan Putih dengan syarat otonomi Chechnya dan kebebasan praktik agama Islam, bergabung dengan Partai Komunis, dan menjadi anggota Komite Revolusioner Chechnya {cite:wikipedia-ali-mitayev-en}. Kerja sama berakhir pada tahun 1923; ia ditangkap pada Maret 1924 atas tuduhan mengorganisir pemberontakan kontra-revolusioner, dan dieksekusi dengan regu tembak di Penjara Rostov di Don Tengah pada September 1925 {cite:wikipedia-ali-mitayev-en} {cite:wikipedia-ali-mitayev-ru}.
 
-## Faith
+## Agama
 
-Two independent texts attest Mitayev's Sufi sheikhdom personally: the English article's lead names him the sheikh of a Sufi tariqa and one of the most influential Sufi sheikhs in Chechnya and Ingushetia {cite:wikipedia-ali-mitayev-en}, and the Russian article's text records his proclamation as sheikh on his father's death and his leadership of thousands of murids {cite:wikipedia-ali-mitayev-ru}. His faith segment is therefore recorded as sufi, documented. No text names the order he headed. The "Sunni Islam" of the English infobox stands alone — Wikidata carries no religion value {cite:wikidata-ali-mitayev} — so no Sunni segment is recorded.
+Dua teks independen secara pribadi membuktikan kepemimpinan Sufi Mitayev: pengantar artikel dalam bahasa Inggris menyebutnya sebagai 'sheikh Sufi' dan salah satu sheikh Sufi paling berpengaruh di Chechnya dan Ingushetia {cite:wikipedia-ali-mitayev-en}, dan artikel Rusia mencatat deklarasinya sebagai sheikh setelah kematian ayahnya serta kepemimpinannya yang terdiri dari ribuan pengikut {cite:wikipedia-ali-mitayev-ru}. Oleh karena itu, bidang agamanya tercatat sebagai 'Sufi' seperti yang terdokumentasi. Tidak ada teks yang menyebutkan metode yang ia tetapkan. Adapun 'Islam Sunni' dalam infobox artikel bahasa Inggris, itu berdiri sendiri — dan Wikidata tidak memiliki nilai bagi agama {cite:wikidata-ali-mitayev} — Tidak ada bidang gigi yang terdaftar.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

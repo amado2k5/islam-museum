@@ -2,13 +2,14 @@
 id: event/iyad-incursion-into-armenia
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/iyad-incursion-into-armenia.md}
 ---
 ## Overview
-Al-Baladhuri lists the lands that [[person/iyyad-ibn-ghanm|Iyad ibn Ghanm]] conquered in al-Jazira and the borders of Armenia, in 19 AH and days of Muharram 20 AH. It is part of the [[event/conquest-of-jazira|conquest of al-Jazira]]. {cite:futuh-buldan-maarif-1407 p.242}
+Al-Baldhuri mencantumkan tanah-tanah yang [[person/iyyad-ibn-ghanm|Iyad bin Ghanam]] Wilayah ini diserang di pulau dan perbatasan Armenia pada tahun 19 H dan selama Muharram 20 H. Wilayah ini merupakan bagian dari [[event/conquest-of-jazira|Fath Al Jazeera]]. {cite:futuh-buldan-maarif-1407 p.242}
 
-## The conquests
-He took Amid and Mayyafariqin without fighting, on the same terms as al-Ruha. He took Nasibin after fighting, then the Tur of Abdin, Mardin and Dara. The patrician of al-Zuzan came to him and made peace with him for a tribute. {cite:futuh-buldan-maarif-1407 p.241}
+## penaklukan
+Ia merebut Amid dan Miafriqin tanpa pertempuran, dalam kondisi spiritual yang sama. Ia menangkap Nisibiyyin setelah pertempuran, lalu melahirkan dua budak, Mardin dan Dara. Patriark datang kepadanya di Zazan dan berdamai dengannya sebagai imbalan upeti. {cite:futuh-buldan-maarif-1407 p.241}
 
-## Toward Khilat
-He marched to Arzan and took it, entered the pass and reached Bdlis, crossed to Khilat and made peace with its patrician. Then he returned. The lord of Bdlis guaranteed the land tax of Khilat. He went back to Raqqa and then Homs, and died there in 20 AH. {cite:futuh-buldan-maarif-1407 p.242}
+## Menuju asetat
+Ia berbaris ke Arzan, menjemputnya, masuk ke lorong, tiba di Badlis, lalu menyeberang ke Khalat dan berdamai dengan para bangsawan di sana. Kemudian ia kembali. Sayyid dari Badalus menjamin pajak atas tanah Khalat. Ia kembali ke Raqqa dan kemudian ke Homs, di mana ia meninggal pada tahun 20 H. {cite:futuh-buldan-maarif-1407 p.242}

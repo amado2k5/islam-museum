@@ -2,22 +2,23 @@
 id: person/abdullah-khan-ii
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-khan-ii.md}
 ---
 ## Summary
-Abdullah Khan II (1533/4–1598), known as Khan-i Buzurg, "The Great Khan", was an Uzbek ruler of the Khanate of Bukhara and the last uncontested Shaybanid khan of Bukhara, reigning from 1583 until his death. {cite:wikipedia-abdullah-khan-ii-en} He was the son of Iskandar Khan, whom he served as the real power before succeeding him. {cite:wikipedia-abdullah-khan-ii-en} {cite:iranica-abdullah-khan-ii}
+Abdullah Khan II (1533/4–1598), known as 'Khan Bozorg,' meaning 'the Great Khan,' was the Uzbek ruler of the Bukhara Khanate and the undisputed last Khan of Shayban, ruling from 1583 until his death. {cite:wikipedia-abdullah-khan-ii-en} He was the son of Iskandar Khan and held actual power during his father's reign before succeeding him. {cite:wikipedia-abdullah-khan-ii-en} {cite:iranica-abdullah-khan-ii}
 
-## Birth and ascent
-He was born at Afarinkent, on an island in the Zarafshan river; the English article gives his birth as 1533 or 1534, while Encyclopaedia Iranica, following the Sharafnama-ye shahi, places it in the Year of the Dragon, 1532–33. {cite:wikipedia-abdullah-khan-ii-en} {cite:iranica-abdullah-khan-ii} As governor of Kermine he led the resistance to the Tashkent khan, captured Bukhara in 1557 with the support of the Juybari shaikhs, and in 1561 proclaimed his father Iskandar supreme khan while keeping the conduct of affairs in his own hands. {cite:wikipedia-abdullah-khan-ii-en} {cite:iranica-abdullah-khan-ii}
+## His Birth and Rise
+He was born in Avarinakant, on an island in the Zarafshan River; the English article mentions his birth as 1533 or 1534, while the Iranian Encyclopedia, according to the 'Shahi Sharafnameh,' places him in the year 1532–33. {cite:wikipedia-abdullah-khan-ii-en} {cite:iranica-abdullah-khan-ii} As the governor of Karmineh, he led the resistance against the Khan of Tashkent, took Bukhara in 1557 with the support of the Guibari sheikhs, and in 1561 his father Iskandar Khan was declared the supreme and held power. {cite:wikipedia-abdullah-khan-ii-en} {cite:iranica-abdullah-khan-ii}
 
-## Unification and expansion
-It took him until 1582 to unite the four Shaybanid appanages — Bukhara, Samarkand, Tashkent and Balkh — into a single state, and on his father's death in 1583 he was declared khan. {cite:wikipedia-abdullah-khan-ii-en} He went on to take Badakhshan (1584) and Khorasan (from 1588), conquered Khwarazm in 1593–94, reformed the coinage in stages, and maintained relations with Mughal India, the Ottoman Empire and Russia, including a non-aggression pact with Akbar. {cite:wikipedia-abdullah-khan-ii-en} {cite:iranica-abdullah-khan-ii}
+## Unification and Expansion
+It took until 1582 to unite the four Shaybanid principalities—Bukhara, Samarkand, Tashkent, and Balkh—into a single state, and upon his father's death in 1583, he was declared a Khan. {cite:wikipedia-abdullah-khan-ii-en} He then took Badakhshan (1584) and Khorasan (since 1588), conquered Khwarezm in 1593–94, reformed the minting system in stages, and maintained relations with Mughal India, the Ottoman Empire, and Russia, including a non-aggression treaty with Akbar. {cite:wikipedia-abdullah-khan-ii-en} {cite:iranica-abdullah-khan-ii}
 
-## Patronage
-He built widely — madrassas and khanqahs, markets, caravanserais, reservoirs and bridges — including Bukhara's Kosh-Madrasah, and surrounded himself with scholars, poets and chroniclers; he wrote poems himself under the pen name 'Avaz Gazi. {cite:wikipedia-abdullah-khan-ii-en}
+## His care for urban development and science
+He built many schools, khanqahs, markets, khanats, prayer beads, and bridges—including two madrasas, 'Kush Madrasa' in Bukhara, surrounded himself with scholars, poets, and historians, and wrote poetry himself under the pen 'Awad Ghazi.' {cite:wikipedia-abdullah-khan-ii-en}
 
-## Death
-Preparing to fight the Kazakhs, who had taken advantage of his son Abd al-Mumin's revolt, he died in 1598 — at Samarkand, according to Encyclopaedia Iranica — and was buried at the mausoleum of Bahauddin Naqshbandi near Bukhara. {cite:wikipedia-abdullah-khan-ii-en} {cite:iranica-abdullah-khan-ii} {cite:wikidata-abdullah-khan-ii}
+## His Death
+He was preparing to fight the Kazakhs who had exploited the revolution of his son Abd al-Mu'min. He died in 1598 — in Samarkand according to the Encyclopedia of Iran — and was buried at the tomb of Baha al-Din al-Naqshbandi near Bukhara. {cite:wikipedia-abdullah-khan-ii-en} {cite:iranica-abdullah-khan-ii} {cite:wikidata-abdullah-khan-ii}
 
 ## Religion
-No source read names a school for him personally: the Arabic infobox gives his religion as Islam without qualification, and the others name none. His court was the centre of Sunni Shaybanid rule, closely supported by the Juybari Naqshbandi shaikhs, and his record keeps his faith at that documented level. {cite:wikipedia-abdullah-khan-ii-ar} {cite:iranica-abdullah-khan-ii} {cite:wikidata-abdullah-khan-ii}
+No source that was read names his own school of thought: the Arabic article box lists his religion as "Islam" without specification, while others do not call it a religion. His court was the center of Sunni Shaybani rule, supported by the Jaibari Naqshbandi sheikhs, and his faith remains in his record at this documented level. {cite:wikipedia-abdullah-khan-ii-ar} {cite:iranica-abdullah-khan-ii} {cite:wikidata-abdullah-khan-ii}

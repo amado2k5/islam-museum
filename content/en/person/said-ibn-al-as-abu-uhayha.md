@@ -1,18 +1,18 @@
 ---
 id: person/said-ibn-al-as-abu-uhayha
 lang: en
-source_lang: ur
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ur-en-2026-12-01, source: content/ur/person/said-ibn-al-as-abu-uhayha.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/said-ibn-al-as-abu-uhayha.md}
 ---
-## Synopsis
-The kunyas of Abu Khalid, Amr, and Aban. He died near his property at the place of Zariba in the Taif region. Ibn Ishaq has quoted some verses composed for his son Amr. {cite:ibn-hisham-saqqa 4/4}
+## Ringkasan
+Kosmologi Abu Khalid, Amr, dan Aban. Ia meninggal di dekat propertinya di sebuah kandang di wilayah Taif. Ibn Ishaq mengutip beberapa ayat yang ia ciptakan untuk putranya Amr. {cite:ibn-hisham-saqqa 4/4}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq considered him the father of Amr bin Saeed and attributed to him the verses he composed for his son Amr. {cite:ibn-hisham-saqqa 4/4} He said that he passed away near his property at Zariba in the Taif area. {cite:ibn-hisham-saqqa 4/4}
+Ibn Ishaq menganggapnya sebagai ayah dari Amr ibn Sa'id dan mengaitkan bait-bait yang ia ciptakan untuk putranya, Amr. {cite:ibn-hisham-saqqa 4/4} Ia mengatakan ia meninggal di dekat propertinya di Zariba, wilayah Taif. {cite:ibn-hisham-saqqa 4/4}
 
 ## Tribe
-According to Ibn Ishaq, their connection [[group/banu-abd-shams|Banu Abd Shams]] It is. {cite:ibn-hisham-saqqa 4/4}
+Menurut Ibn Ishaq, hubungan mereka [[group/banu-abd-shams|Bani Abd Shams]] Ya, benar. {cite:ibn-hisham-saqqa 4/4}
 
-## Notes on Origin and Tradition
-- The name of the place «Al-Zariba» is written according to the picture on page 4; this time, its location was not investigated.
+## Catatan tentang Asal-usul dan Tradisi
+- Nama tempat itu, 'The Pen,' ditulis sesuai gambar di halaman 4; namun kali ini, lokasinya tidak diselidiki.

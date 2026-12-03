@@ -2,18 +2,19 @@
 id: event/four-lieutenants-egypt
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/four-lieutenants-egypt.md}
 ---
 ## Overview
-Al-Baladhuri reports from a group who witnessed the conquest of Egypt that [[person/amr-ibn-al-as|Amr ibn al-As]], when he conquered Fustat, sent four men to the villages of Egypt, and each made a peace with the people of what he was sent to, on the terms of Fustat. {cite:futuh-buldan-maarif-1407 p.304-305}
+Al-Baldhouri melaporkan dari sebuah kelompok yang menyaksikan penaklukan Mesir bahwa [[person/amr-ibn-al-as|Amr ibn al-As]] Ketika ia menyerbu Fustat, ia mengirim empat orang ke desa-desa di Mesir, masing-masing berdamai dengan orang-orang yang dikirimnya, sesuai dengan ketentuan Fustat. {cite:futuh-buldan-maarif-1407 p.304-305}
 
-## Those sent
-He sent [[person/abdullah-ibn-hudhafa-al-sahmi|Abd Allah ibn Hudhafa al-Sahmi]] to [[place/ayn-shams|Ayn Shams]]. He sent [[person/kharija-ibn-hudhafa-al-adawi|Kharija ibn Hudhafa al-Adawi]] to [[place/al-fayyum|al-Fayyum]], al-Ashmunayn, Akhmim and the villages of Upper Egypt. {cite:futuh-buldan-maarif-1407 p.304-305}
+## Mereka yang mengirim
+Kirim [[person/abdullah-ibn-hudhafa-al-sahmi|Abdullah bin Hadafa Al-Sahmi]] Ke [[place/ayn-shams|Ain Shams]]. Kirim [[person/kharija-ibn-hudhafa-al-adawi|Khurija bin Hadfa Al-Adawi]] Ke [[place/al-fayyum|Al, Fayyum]], abad kesepuluh abad ke-10, Akhmim, dan desa-desa di Mesir Hulu. {cite:futuh-buldan-maarif-1407 p.304-305}
 
-He sent [[person/umayr-ibn-wahb-al-jumahi|Umayr ibn Wahb al-Jumahi]] to [[place/tinnis|Tinnis]], [[place/dimyat|Damietta]], Tuna, Dumayra, Shata and Daqhaliya. He sent [[person/utba-ibn-amir-al-juhani|Utba ibn Amir al-Juhani]] to all the villages of the lower land; it is also said it was his client Wardan. {cite:futuh-buldan-maarif-1407 p.304-305}
+Kirim [[person/umayr-ibn-wahb-al-jumahi|Umair bin Wahb Al-Juma'i]] Ke [[place/tinnis|Tenis]], [[place/dimyat|Damietta]], Tuna, Damaira, Chata, dan Daqalia. Kirim [[person/utba-ibn-amir-al-juhani|Utbah ibn Amir al-Juhani]] ke semua desa di Tanah Bawah; juga dikatakan bahwa Wardan adalah agennya. {cite:futuh-buldan-maarif-1407 p.304-305}
 
-## The outcome
-Amr brought together the conquest of Egypt, and its land became land of tribute. {cite:futuh-buldan-maarif-1407 p.304-305}
+## Hasil
+Amr mengumpulkan penaklukan Mesir, dan tanahnya menjadi tanah upeti. {cite:futuh-buldan-maarif-1407 p.304-305}
 
-## The date
-The date is about 20 AH, in the wake of the conquest of Fustat; it is derived. {cite:futuh-buldan-maarif-1407}
+## Sejarah
+Tanggalnya sekitar tahun 20 H, setelah penaklukan Fustat; ini diturunkan. {cite:futuh-buldan-maarif-1407}

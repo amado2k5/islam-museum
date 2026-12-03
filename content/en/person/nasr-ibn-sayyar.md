@@ -2,26 +2,27 @@
 id: person/nasr-ibn-sayyar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nasr-ibn-sayyar.md}
 ---
 
-## Overview
-[[person/nasr-ibn-sayyar|Nasr ibn Sayyar]] was a governor of Balkh and Samarqand. He fought wars with the Turks and had a dispute with al-Junayd {cite:tabari-khayyat-part2 scan p.257}.
+## Ringkasan
+[[person/nasr-ibn-sayyar|Nasr bin Sayyar]] Ia memerintah Balkh dan Samarkand, dan terjadi perang antara dirinya dan Turki, serta ia berselisih dengan Al-Junayd {cite:tabari-khayyat-part2 مسح 257}.
 
-## Governance of Balkh and Samarqand
-Nasr ibn Sayyar was in Balkh during the period al-Tabari describes, before the disagreement between him and al-Junayd arose. In Samarqand the people were under siege, and its tax was in the hands of Umayr ibn Sa'da al-Shaybani {cite:tabari-khayyat-part2 scan p.257} {cite:tabari-khayyat-part2 scan p.244}.
+## Gubernur Balkh dan Samarkand
+Nasr ibn Sayyar berada di atas Balkh selama periode yang disebutkan oleh al-Tabari, sebelum perselisihan muncul antara dia dan al-Junayd {cite:tabari-khayyat-part2 مسح 257}. Samarkand dan penduduknya dikurung, dan pajaknya adalah Umair ibn Sa'da al-Shaybani. {cite:tabari-khayyat-part2 مسح 244}.
 
-## War with the Turks
-According to al-Tabari, Nasr ibn Sayyar came forward with thirty horsemen and fought the Turks until he drove them from their positions, and then the Turks were defeated {cite:tabari-khayyat-part2 scan p.209}.
+## Perang dengan Turki
+Menurut al-Tabari, Nasr ibn Sayyar datang dengan tiga puluh penunggang kuda dan melawan Turki sampai mereka diusir dari posisi mereka, kemudian Turki dikalahkan {cite:tabari-khayyat-part2 مسح 209}.
 
-## The day of the Gate
-al-Tabari reports that Nasr ibn Sayyar fought valiantly on the day of the Gate, when his sword and the straps of his stirrups broke. He struck with his leg until he was badly wounded. Al-Junayd then praised his valour, and Nasr composed verses in response {cite:tabari-khayyat-part2 scan p.274}.
+## Hari Pintu
+Al-Tabari menyebutkan bahwa Nasr ibn Sayyar berprestasi baik pada Hari Gerbang, ketika pedangnya dan pelana para penunggangnya terputus, sehingga ia memukul kakinya hingga memebal, lalu Al-Junayd mengucapkan terima kasih atas perbuatannya, dan Nasr membacakan ayat-ayat tentang hal ini {cite:tabari-khayyat-part2 مسح 274}.
 
-## Notes for researchers
-- Citations use the scan page number, not the printed pagination. The years in the page headers could not be read, so they are not given here.
-- The quotations have been checked to exist on the cited pages, but each report still needs to be read against the page images before publication. Some reports (pp. 201, 204, 221) are garbled in the original.
-- What is said about Nasr on pages 416, 445, 446, 492, 493, 499 and 501 is not included here, because those pages have not yet been read.
-- The Tabari edition used in the repository (the edition of Abu al-Fadl Ibrahim) has not yet been collated against this scan.
+## Catatan untuk Peneliti
+- Referensi dilakukan berdasarkan nomor halaman scan, bukan dengan penomoran cetak; tahun tidak dapat dibaca di header, sehingga tidak disebutkan di sini.
+- Kutipan tersebut memverifikasi keberadaannya di halaman yang disebutkan, tetapi membaca setiap berita tetap memerlukan peninjauan gambar halaman sebelum dipublikasikan; beberapa berita (hlm. 201, 204, 221) awalnya membingungkan.
+- Apa yang disebutkan tentang Nasr di halaman 416, 445, 446, 492, 493, 499, dan 501 tidak termasuk di sini, karena belum dibaca.
+- Naskah Al-Tabari dalam repositori (edisi Abu al-Fadl Ibrahim) belum dicocokkan dengan edisi ini.
 
 ## In al-Dinawari
-[[person/abu-hanifa-al-dinawari|Al-Dinawari]] relates, in the words of Abd al-Karim ibn Salit al-Hanafi, how Hisham chose Nasr ibn Sayyar to govern Khurasan after rejecting other candidates for reasons he gives, among them Juday' al-Kirmani. {cite:akhbar-tiwal-amir p. 339} {cite:akhbar-tiwal-amir p. 340} {cite:akhbar-tiwal-amir p. 341} {cite:akhbar-tiwal-amir p. 342} He says that when Qahtaba took Merv, Nasr asked for safe-conduct, then slipped away by night with his family towards Jurjan, fell ill and died at Sawa. {cite:akhbar-tiwal-amir p. 363}
+dia mengairi [[person/abu-hanifa-al-dinawari|Al-Dinawari]] Menurut Abdul Karim ibn Sulayt al-Hanafi, berita tentang pemilihan Nasr ibn Sayyar oleh Hisham sebagai gubernur Khorasan, setelah Hisham menolak kandidat lain dengan alasan yang disebutkan, termasuk Jadi' al-Kirmani. {cite:akhbar-tiwal-amir p. 339} {cite:akhbar-tiwal-amir p. 340} {cite:akhbar-tiwal-amir p. 341} {cite:akhbar-tiwal-amir p. 342} Disebutkan bahwa Qahtaba membawa Marw dan mencari kemenangan aman, lalu pergi pada malam hari bersama keluarganya dan pergi ke Jurjan, di mana ia jatuh sakit dan meninggal di Sawan. {cite:akhbar-tiwal-amir p. 363}

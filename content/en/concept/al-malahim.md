@@ -2,7 +2,8 @@
 id: concept/al-malahim
 lang: en
 source_lang: ar
-translators: [Devin (SWE-2 Flash), draft translation]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-malahim.md}
 ---
-## Summary
-The epic signs are mentioned in Qur'an and Sunnah as the great events of the last days among trials and wars — a sign of the Hour, including events beyond imagination, which God decrees. They include events beyond imagination: the blowing of the Trumpet, the emergence of people from their graves, their gathering to the Gathering Place, and their presentation for reckoning.
+## Ringkasan
+Epos yang disebutkan dalam Al-Qur'an dan Sunnah adalah peristiwa besar yang terjadi di akhir zaman kesengsaraan dan perang. Disebutkan bahwa epos tersebut termasuk di antara tanda-tanda Jam, dan mengandung peristiwa yang tak terbayangkan dan Allah akan menetapkannya. Disebutkan bahwa epik tersebut termasuk di antara tanda-tanda besar Jam, dan memuat peristiwa yang tak terbayangkan: tiupan terompet, kemunculan manusia dari kubur, pengumpulan mereka menuju kebangkitan, dan penyampaian mereka untuk penghakiman. {cite:tanzil-quran} {cite:sahih-al-bukhari} {cite:sahih-muslim}

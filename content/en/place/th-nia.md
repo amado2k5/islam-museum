@@ -1,12 +1,12 @@
 ---
 id: place/th-nia
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/place/th-nia.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/th-nia.md}
 ---
 ## Overview
-Thénia is preserved at the museum as a Roman and late Antiquity domain site known in the Pleiades geographical directory, which places it at about 36.72° N, 3.56° E. {cite:pleiades 295355}
+Tinia dilestarikan di museum sebagai situs dari periode Romawi dan Zaman Kuno Akhir yang dikenal dalam direktori geografis Pleiades, menempatkannya sekitar 36,72° utara dan 3,56° timur. {cite:pleiades 295355}
 
 ## In the Pleiades gazetteer
-Pléiades, the open geographical directory of ancient sites, lists this place under the name "Thénia" (Pléiades no. 295355), classified as a villa, that is, a Roman rural estate, whose existence is attested from 30 BC to 640 AD. {cite:pleiades 295355} Pléiades describes it as an ancient place mentioned in the Barrington Atlas of the Greek and Roman world, map 30, grid G3. {cite:pleiades 295355}
+Direktori geografis terbuka situs kuno di Pleades mencantumkan tempat ini dengan nama "Thenia" (Pleiades No. 295355), sebuah klasifikasi yang dijamin, yaitu sebuah kawasan pedesaan Romawi yang terbukti ada dari tahun 30 SM hingga 640 M. {cite:pleiades 295355} Plyades menggambarkannya sebagai tempat kuno yang disebutkan dalam Atlas Dunia Yunani dan Romawi karya Barrington, Peta 30, grid G3. {cite:pleiades 295355}

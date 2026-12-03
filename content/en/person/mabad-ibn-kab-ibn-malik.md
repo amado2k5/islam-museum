@@ -2,25 +2,25 @@
 id: person/mabad-ibn-kab-ibn-malik
 lang: en
 source_lang: ar
-translators:
-- "Devin (SWE-2 Medium)"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mabad-ibn-kab-ibn-malik.md}
 ---
 
-## Summary
-Ma'bad ibn Ka'b ibn Malik al-Ansari al-Salami al-Madani, a trustworthy Successor of the third generation-layer, son of the Companion-poet Ka'b ibn Malik and brother of Abd Allah ibn Ka'b, his father's guide; he transmitted the account of the Aqaba night from his brother from their father {cite:tahdhib-tahdhib p.1050} {cite:ibn-hajar-isaba p.772}.
+## Ringkasan
+Ma'bad ibn Ka'b ibn Malik al-Ansari al-Sulami al-Madani, seorang Tabi'i kelas tiga yang dapat dipercaya, putra penyair pendamping Ka'b ibn Malik dan saudara Abdullah ibn Ka'b, pemandu ayahnya. Ia menceritakan pada malam Aqabah dari saudaranya dari ayah mereka. {cite:tahdhib-tahdhib p.1050} {cite:ibn-hajar-isaba p.772}.
 
-## His family
-His father Ka'b ibn Malik al-Ansari, the poet, was one of the nuqaba' of the Aqaba night and protagonist of the famous repentance story; his brother Abd Allah ibn Ka'b was among the most learned of the Ansar and led his father when the old man went blind {cite:ibn-hajar-isaba p.772}. Ma'bad was the youngest of the brothers {cite:tahdhib-tahdhib p.1050}.
+## Keluarganya
+Ayahnya adalah Ka'b ibn Malik al-Ansari, seorang penyair, salah satu kapten pada malam Aqaba dan penulis kisah terkenal tentang keterbelakangan. Saudaranya, Abdullah ibn Ka'b, adalah salah satu yang paling berpengetahuan tentang Ansar dan memimpin ayahnya ketika ia menjadi buta. {cite:ibn-hajar-isaba p.772}. Dan kuil itu adalah yang termuda dari saudara-saudara itu {cite:tahdhib-tahdhib p.1050}.
 
-## His narration
-Ibn Ishaq writes: "Ma'bad ibn Ka'b told me that his brother Abd Allah — one of the most learned of the Ansar — related to him that their father, who had witnessed the Aqaba, said: we went out among our people's pilgrims having prayed and studied, and al-Bara' ibn Ma'rur our elder and chief was with us," and he tells the story of the Aqaba night at length {cite:ibn-hajar-isaba p.139}. Al-Bukhari, Muslim, Abu Dawud, al-Nasa'i and Ibn Majah all narrate from him, as the Tahdhib's register shows {cite:tahdhib-tahdhib p.1050}.
+## Narasinya
+Ibn Ishaq berkata: Ma'bad ibn Ka'b memberitahuku bahwa saudaranya Abdullah—yang merupakan salah satu yang paling berpengetahuan di antara Ansar—memberitahunya bahwa ayahnya, yang termasuk di antara mereka yang menyaksikan Aqaba, berkata: Kami pergi ke antara para peziarah bangsa kami, setelah berdoa dan mempelajari ilmu hukum, bersama Al-Bara' ibn Ma'rur, orang tua dan pemimpin kami. Dia menceritakan kisah malam Aqaba dengan panjang lebar. {cite:ibn-hajar-isaba p.139}. Al-Bukhari, Muslim, Abu Dawood, Al-Nasa'i, dan Ibn Majah menceritakan kepadanya, seperti dalam laporan Al-Tahdhib {cite:tahdhib-tahdhib p.1050}.
 
-## Accreditation
-Ibn Hibban listed him in al-Thiqat; the Tahdhib register fixes him as trustworthy, third layer {cite:tahdhib-tahdhib p.1050}.
+## Dokumentasi
+Ibn Hibban menghitungnya dalam 'Al-Thiqat', dan dicatat oleh Taqriq al-Tahdhib: dapat dipercaya sejak yang ketiga {cite:tahdhib-tahdhib p.1050}.
 
-## For younger visitors
-Ma'bad ibn Ka'b was the son of the Companion-poet whose repentance God accepted; through his brother Abd Allah he passed down their father's account of the Aqaba pledge — one of the most reliable reports of early Medina.
+## Untuk pengunjung muda
+Ma'bad ibn Ka'b, putra sahabat, penyair yang telah ditebus Tuhan, menyampaikan dari saudaranya Abdullah dari ayah mereka kisah janji Aqabah, dan ia adalah salah satu narator paling dapat diandalkan dari berita pertama Madinah.
 
-## Notes for researchers
-- His place in the Tahdhib is 10/224; the Dhahabi–Ibn Hajar register in the composite scan is at p. 1050.
-- Ibn Ishaq's narration from him is explicit in al-Isaba (entries of al-Bara' ibn Ma'rur and Abu Ubada); he has no stand-alone entry in the scan because he is a Successor, not a Companion.
+## Catatan untuk Peneliti
+- Posisinya ada di Al-Tahdhib 10/224, dan laporan Al-Dhahabi serta Ibn Hajar dalam survei gabungan "Al-Tahdhib" hlm. 1050.
+- Ibn Ishaq menceritakan dari beliau Zahir dalam Al-Isabah (biografi Al-Bara' ibn Ma'rur dan biografi Abu Ubadah), dan tidak ada biografi independen tentangnya dalam survei ini karena ia adalah seorang Tabi'i, bukan Sahabat.

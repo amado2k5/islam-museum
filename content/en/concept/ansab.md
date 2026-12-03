@@ -2,20 +2,21 @@
 id: concept/ansab
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ansab.md}
 ---
-## Definition
-Ansab is the plural of nasb: stones set up around the Ka'ba, at which the pilgrims called out and on which offerings were slaughtered for other than God. Some say it is anything worshipped apart from God. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3502}
+## Definisi
+'Ansad' adalah bentuk jamak 'nasb', yaitu batu-batu yang dipasang mengelilingi Ka'bah, di mana batu-batu tersebut didirikan dan dikorbankan untuk selain Allah. Juga dikatakan: itu adalah segala sesuatu yang disembah selain Allah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3502}
 
 ## Related terms
-- Asnam (idols): carved or shaped images, or stones, wood, silver or bronze, and on another view images of animals. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3502}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3503}
-- The difference: idols are carved and painted, while ansab are standing stones. On another view ansab and awthan are alike in being unshaped. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3503}
-- Tamathil (images): shaped likenesses in stone or other material, whether worshipped or not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3503}
+- Berhala: jamak dari berhala, yaitu berhala yang terbuat dari batu, kayu, perak, atau tembaga; juga dikatakan berbentuk binatang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3502}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3503}
+- Perbedaannya: patung digambarkan dan diukir, sedangkan patung adalah batu yang dipasang. Menurut pandangan lain, patung dan patung sama dalam hal tidak digambarkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3503}
+- Patung: jamak dari 'ta'ta'sall', yaitu gambar yang terbuat dari batu atau benda lain, baik disembah maupun tidak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3503}
 
-## Sanctuary markers
-The markers of the sanctuary (haram) are standing stones set up on its sides to show its bounds; they carry no sanctity or worship, unlike the stones of the unbelievers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3503}
+## Monumen Masjid Suci
+Tanda-tanda tempat suci dibangun di sisi-sisinya untuk memperjelas batas-batasnya, tanpa pengudusan atau pemujaan, berbeda dengan sinim para kafir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3503}
 
-## Rulings on slaughter, making and sale
-- Slaughter on ansab was a practice of the pre-Islamic period, and the Qur'an declares what is slaughtered on the nasb forbidden (sura al-Ma'ida, 5:3). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3503}
-- The jurists agree that making a shaped image of a human or animal is forbidden, and that a fee for making it is not allowed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3504}
-- Selling and keeping idols is forbidden, as the sound hadith on forbidding their sale shows. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3504}
+## Aturan tentang penyembelihan, pembuatan, dan penjualan
+- Penyembelihan di atas tempat batu adalah kebiasaan era pra-Islam, dan Al-Qur'an telah menjelaskan larangan apa yang disembelih di atas batu yang disembelih (Surah Al-Ma'idah, ayat 3). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3503}
+- Membuat gambar yang menggambarkan manusia atau hewan dilarang oleh konsensus para ahli hukum, dan membayar biaya untuk gambar tersebut tidak diperbolehkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3504}
+- Menjual arca dilarang, dan mendapatkannya dilarang, karena hadits otentik melarang penjualannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3504}

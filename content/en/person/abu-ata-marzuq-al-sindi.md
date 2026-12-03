@@ -2,10 +2,11 @@
 id: person/abu-ata-marzuq-al-sindi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-ata-marzuq-al-sindi.md}
 ---
-## Overview
-Abu 'Ata' Marzuq al-Sindi the poet — also called Abu'l-'Anas, some say he was al-Hasan — a mawla of Asad b. Khuzayma; his tongue carried an accent, turning jim to zay and shin to sin, and Hammad al-Rawiya, Hammad 'Ajrad, Hammad b. al-Zibriqan and Bakr b. Mus'ab al-Muzani told how they invited him one night and contrived to make him say "jarada, zajj, shaytan" to expose his lisp; he inclined to Shi'ism and traded satires with al-Buhturi. {cite:wafayat-ayan}
+## Summary
+Abu Ata Marzuq al-Sindi the poet, also called Abu al-Anas and said to be al-Hasan, was a freedman of Asad ibn Khuzaymah; he had a foreign tongue that indicated a 'j' with a 'za' and 'sh' with a 's'. Hammad al-Rawiyah, Hammad 'Ajrad, Hammad ibn al-Zubarqan, and Bakr ibn Mus'ab al-Muzani narrated that they called him one night and conspired to say 'locusts, zaj, and shaytan' to reveal his limb; he was a Shiite and satirical of al-Buhturi. {cite:wafayat-ayan}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) entry, which is unsigned in the printed text, gives Abu 'Ata, Aflah or Marzuq b. Yasar, as an Arabic poet born in Kufa. His surname al-Sindi comes from his father's origin in Sind, and he lived in Kufa as a client of the Banu Asad. He defended the declining Umayyads in verse and sword, but when the 'Abbasids took power he sought their favour with panegyrics; al-Saffah was unmoved, and under al-Mansur the poet had to keep out of sight until 158/774. He is remembered for an elegy on Ibn Hubayra, although he spoke Arabic poorly and stammered, and so had others recite his poems. {cite:encyclopaedia-of-islam-2 vol. 1 p. 126}
+The encyclopedia material (not signed in the printed text) describes Abu Ata, named Aflah or Marzuq ibn Yasir, an Arab poet born in Kufa, attributed to the chain because his father came from there, and he was a freedman of Banu Asad. He defended the Umayyads with poetry and the sword, and when the caliphate came to the Abbasids, he drew close to them with praise. Al-Saffah was unaffected by this and disappeared during the reign of al-Mansur until 158 AH/774 AD. A elegy is mentioned for him in Ibn Hubayrah, although he composed in Arabic but stuttered, so he recited poetry elsewhere. {cite:encyclopaedia-of-islam-2 vol. 1 p. 126}

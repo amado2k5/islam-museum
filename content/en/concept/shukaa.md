@@ -2,26 +2,27 @@
 id: concept/shukaa
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/shukaa.md}
 ---
 
 ## Nature
-A plant whose root resembles su'd and is very bitter, and it is at times called the many-jointed {cite:canon-ibn-sina-print-v1 p.676}
+Akarnya menyerupai hitam dan sangat pahit, dan kadang-kadang disebut tanaman polyjoint. {cite:canon-ibn-sina-print-v1 p.676}
 
-## Actions and properties
-Its astringency is greater than that of badhawurd, especially in its bark and root, and so it is stronger than it in everything {cite:canon-ibn-sina-print-v1 p.676}
+## Kata kerja dan Properti
+Penjepitnya lebih besar dari kepala bantalan, terutama pada kulit kayu dan akarnya, membuatnya lebih kuat dari di segala hal {cite:canon-ibn-sina-print-v1 p.676}
 
-## Organs of the head
-Its decoction is beneficial when gargled for toothache, and it and its root benefit swelling of the uvula {cite:canon-ibn-sina-print-v1 p.677}
+## Organ kepala
+Merebus larutan saat berkumur bermanfaat untuk mengobati sakit gigi, dan larutan serta akarnya membantu membengkak sampel {cite:canon-ibn-sina-print-v1 p.677}
 
-## Digestion and the organs of nourishment
-It benefits the stomach and the liver {cite:canon-ibn-sina-print-v1 p.677}
+## Organ makanan
+Bermanfaat bagi lambung dan hati {cite:canon-ibn-sina-print-v1 p.677}
 
 ## Excretory organs
-The decoction of its root is used as a suppository and as a sitting bath for swellings of the anus {cite:canon-ibn-sina-print-v1 p.677}
+Akarnya digunakan sebagai suppositoria dan bak duduk untuk mengatasi pembengkakan anus {cite:canon-ibn-sina-print-v1 p.677}
 
 ## Fevers
-Beneficial for old fevers, especially for boys {cite:canon-ibn-sina-print-v1 p.677}
+Bermanfaat untuk demam tua, terutama untuk anak laki-laki {cite:canon-ibn-sina-print-v1 p.677}
 
 ## Womb, menses, foetus and desire (labelled book listing, held for the founder's ruling)
-The book lists that the decoction of its root holds back the bleeding of women {cite:canon-ibn-sina-print-v1 p.677}
+Buku tersebut menyebutkan bahwa akar yang mendidih menghambat pendarahan wanita {cite:canon-ibn-sina-print-v1 p.677}

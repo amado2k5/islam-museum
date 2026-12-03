@@ -1,22 +1,23 @@
 ---
 id: person/al-amin
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-amin.md}
 ---
 
-## Encyclopaedia of Islam account: succession and the Meccan documents
-Muhammad al-Amin was born in Shawwal 170/April 787 to Harun al-Rashid and Zubayda, daughter of Ja'far b. al-Mansur, so that he was of pure Hashimite stock on both sides. He was given priority over his brother 'Abd Allah, the future al-Ma'mun, who was born six months earlier to a slave mother. The first bay'a as heir was given to him in 175/792, and al-Ma'mun was named second successor in 183/799. In 186/802 al-Rashid settled the double succession in the "Meccan documents": al-Amin acknowledged al-Ma'mun's right of immediate succession and his near-absolute sovereignty over the eastern half of the empire, and al-Ma'mun in turn acknowledged his brother as caliph. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
+## Encyclopedia of Islam Account: The Crown Princeship and the Mecca Documents
+Muhammad al-Amin was born in Shawwal 170 AH / April 787 AD to Harun al-Rashid and Zubaydah bint Ja'far ibn al-Mansur, making him a Hashemite man by pure parents. He succeeded his brother Abdullah, i.e., al-Ma'mun, who had been born six months before him to a slave mother. He was pledged allegiance as the first crown prince in 175 AH / 792 AD, and al-Ma'mun was appointed second crown prince in 183 AH / 799 AD. In 186 AH / 802 AD, al-Rashid settled the dual succession issue with the 'Mecca Documents': al-Amin recognized al-Ma'mun's right to the caliphate after him and his almost absolute authority over the eastern half of the state, and al-Ma'mun acknowledged his brother's right to the caliphate and obedience to him. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
 
-## The civil war
-Al-Rashid died at Tus on 24 March 809, and al-Amin was recognized as caliph at Baghdad, while al-Ma'mun went back to Khurasan. In 194/810 al-Amin put his own son Musa's name in the Friday prayer after al-Ma'mun's, and in 195/810-11 he formally violated the Meccan documents, substituting his son for al-Ma'mun and the third brother al-Qasim as direct heir. 'Ali b. 'Isa b. Mahan was sent against al-Ma'mun, and open hostilities began. The Khurasani troops of Tahir b. al-Husayn defeated 'Ali b. 'Isa near al-Rayy and then the second army, and took al-Jibal; contingents of Syrian Arabs failed to stop them. An attempt to depose al-Amin in Baghdad failed in 196/812, and by the end of that year Harthama b. A'yan and Tahir had invested Baghdad. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
+## Civil War
+Al-Rashid Butus died in Tus on 3 Jumada al-Akhirah 193 AH / March 24, 809 AD, so he pledged allegiance to Al-Amin in Baghdad and throughout the state, and Al-Ma'mun returned to his fiefdom in Khorasan. In 194 AH/810 AD, Al-Amin included his son Musa's name in the Friday sermon after Al-Ma'mun's name, then in 195 AH/810–811 AD, he openly violated the Mecca documents, appointing his son as his direct crown prince instead of Al-Ma'mun and their brother Al-Qasim. Ali ibn Isa ibn Mahan was sent to fight Al-Ma'mun and began open fighting. The army of Tahir ibn al-Husayn al-Khurasani defeated Ali ibn Isa near Rayy, then the second army, and captured the mountains, but a group of Syrian Arabs failed to stop him. When al-Amin's followers tried to depose him in Baghdad in 196 AH / 812 AD, they failed, and by the end of that year, Harthama ibn A'in and Tahir had besieged Baghdad. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
 
-## The siege, death and assessment
-The defence of Baghdad lasted more than a year, supported by the most turbulent elements of the city. In Muharram 198/September 813 al-Amin asked Harthama for a safe-conduct; on the way to him he was intercepted by Tahir's men, who feared he would escape, and was captured and killed on the night of 24-25 Muharram 198/24-5 September 813. The article holds that al-Ma'mun was not directly responsible but was not sorry for the murder. The war was primarily a dynastic dispute, not a conscious struggle between Arabism and Iranism. Al-Amin is depicted as a hedonist, ignorant of the intricacies of politics, whose minister al-Fadl b. al-Rabi' was in large part responsible for the policy, and whose companions included Abu Nuwas, who lamented him. His four years of rule saw no outstanding administrative measure, apart from the war against his brother. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
+## Siege, death, and calendar
+Baghdad held out for more than a year, supported by the city's most troubled elements. In Muharram 198 AH / September 813 AD, al-Amin requested safety from Harthama, but Tahir's soldiers intercepted him fearing he would escape, so he was captured and killed on the night of 24–25 Muharram 198 AH / 24–25 September 813 AD. The passage states that al-Ma'mun did not immediately order the killing, but he did not hate it happening. The war was primarily a family dispute, not a conscious conflict between Arabism and Persianism. Al-Amin portrays a luxurious, lazy person unaware of political complexities, and his minister al-Fadl ibn al-Rabi' was responsible for much of his politics, including Abu Nuwas, who mourned him. During his four days, there were no prominent administrative measures except the war against his brother. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
 
-## His officials in Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] closes his account of this reign by naming its governors and office-holders. They are given here in his order; lines the editor restored from later authors are marked as such. {cite:tarikh-khalifa-umari-1985 p. 468}
+## His Labor for Khalifa bin Khayyat
+he stamps [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] News of this era regarding the naming of workers and holders of positions. He quoted them here in their order, along with the lines that the editor corrected from later sources to clarify them. {cite:tarikh-khalifa-umari-1985 p. 468}
 
-- **Police:** Abd Allah ibn Khazim; then Muhammad ibn Hamza ibn Malik (then dismissed and Abd Allah ibn Khazim restored) {cite:tarikh-khalifa-umari-1985 p. 468}
-- **Judgeship:** Isma'il ibn Hammad ibn Abi Hanifa (later judge of Kufa, where he died); then Abu al-Bakhtari Wahb ibn Wahb (195 AH) {cite:tarikh-khalifa-umari-1985 p. 468}
-- **Judgeship of Basra:** Abd Allah ibn Sawwar {cite:tarikh-khalifa-umari-1985 p. 468}
+- **Condition:** Abdullah bin Khazim, then Muhammad bin Hamza bin Malik (then dismissed and reinstated Abdullah bin Khazim) {cite:tarikh-khalifa-umari-1985 p. 468}
+- **Judiciary:** Ismail ibn Hammad ibn Abi Hanifa (then appointed judge of Kufa and died there), then Abu al-Bakhtari Wahb ibn Wahb (in the year ninety-five) {cite:tarikh-khalifa-umari-1985 p. 468}
+- **Basra District:** Abdullah bin Suwar {cite:tarikh-khalifa-umari-1985 p. 468}

@@ -2,17 +2,18 @@
 id: person/wan-muhamad-noor-matha
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/wan-muhamad-noor-matha.md}
 ---
 ## Summary
-Wan Muhamad Noor Matha (born 1944), also called Wan Noor, is a Thai politician who served as Speaker of the House of Representatives from 1996 to 2000 and again from 2023 to 2025 — the first Thai Muslim, ethnic Malay and member of an ethnic minority to hold the speakership. He also served as deputy prime minister and as minister of the interior, transport, and agriculture and cooperatives. {cite:wikipedia-wan-muhamad-noor-matha-en} {cite:wikidata-wan-muhamad-noor-matha}
+Wan Mohamad Noor Mata (lahir 1944), juga dikenal sebagai Buan Noor, adalah seorang politikus Thailand yang menjabat sebagai Ketua Dewan Perwakilan Rakyat dari tahun 1996 hingga 2000 dan kemudian dari 2023 hingga 2025 — merupakan Muslim etnis dan Melayu pertama yang memimpin Dewan. Ia juga pernah menjabat sebagai Wakil Perdana Menteri dan menteri Dalam Negeri, Transportasi, Pertanian, dan Koperasi. {cite:wikipedia-wan-muhamad-noor-matha-en} {cite:wikidata-wan-muhamad-noor-matha}
 
-## Early life and education
-Wan Muhamad Noor Matha was born on 11 May 1944 at Mueang Yala, Yala. He was schooled at Ban Sateng School and Kanaratbamrung School in Yala and at the Islamic College of Thailand in Bangkok, then took a bachelor's and a master's degree in education at Chulalongkorn University. He became a teacher, was head teacher at Attarkiah Academy in Narathiwat at twenty, and taught at Songkhla Teachers College and Srinakharinwirot University, Songkhla, becoming vice president of Songkhla Teacher College in 1978. {cite:wikipedia-wan-muhamad-noor-matha-en} {cite:wikipedia-wan-muhamad-noor-matha-th}
+## Kehidupan Awal dan Pendidikan
+Wan Muhammad Noor Mata lahir pada 11 Mei 1944 di Muang Yala Piala. Ia belajar di Sekolah Ban Sateng dan Sekolah Kanarat Bamrong di Yala serta di Thai Islamic College di Bangkok, kemudian meraih gelar Sarjana dan Magister Pendidikan dari Universitas Chulalongkorn. Ia menjadi guru dan diangkat sebagai kepala sekolah di Akademi Astrologi Narathiwat pada usia dua puluh tahun, belajar di Songkhla Teachers College dan Universitas Srinagarinwerot di Songkhla, dan menjadi Wakil Presiden Songkhla Teachers College pada tahun 1978. {cite:wikipedia-wan-muhamad-noor-matha-en} {cite:wikipedia-wan-muhamad-noor-matha-th}
 
 ## Political career
-Elected to the House of Representatives for Yala in 1979, Wan Noor led the Wahdah group of Malay-Muslim MPs from the southern provinces through a succession of parties — Social Action, Democrat, Solidarity, New Aspiration, Thai Rak Thai and its successors, Pheu Thai — and later founded the Prachachat Party, which he led from 2018 to 2023. He was deputy minister of the interior (1994–1995), Speaker (1996–2000), minister of transport (2001–2002), minister of the interior (2002–2004), deputy prime minister (2004), and minister of agriculture (2004–2005). Barred from politics for five years after the 2006 coup as one of the 111 Thai Rak Thai executives, he returned to win the speakership a second time in July 2023. No source read for this record names a religious school for Wan Muhamad Noor Matha, and this record records none. {cite:wikipedia-wan-muhamad-noor-matha-en} {cite:wikidata-wan-muhamad-noor-matha}
+Wan Nur terpilih menjadi anggota Dewan Perwakilan Rakyat untuk Yala pada tahun 1979 dan memimpin kelompok 'Persatuan' anggota parlemen Muslim Melayu di provinsi selatan melalui serangkaian partai—Aksi Sosial, Demokrasi, Solidaritas, New Ambition, Rak Thai dan penerusnya, serta Pheu—lalu mendirikan Partai Prachachat, yang ia pimpin dari 2018 hingga 2023. Ia pernah menjabat sebagai Wakil Menteri Dalam Negeri (1994–1995), Ketua DPR (1996–2000), Menteri Transportasi (2001–2002), Menteri Dalam Negeri (2002–2004), Wakil Perdana Menteri (2004), dan Menteri Pertanian (2004–2005). Ia dilarang berpolitik selama lima tahun setelah kudeta 2006 sebagai salah satu dari 111 pemimpin Rak, lalu kembali dan memenangkan kursi presiden untuk kedua kalinya pada Juli 2023. Tidak ada sumber yang menyebutkan Luan Muhammad Nur Mata sebagai aliran agama, dan tidak ada juga yang mencatat aliran miliknya. {cite:wikipedia-wan-muhamad-noor-matha-en} {cite:wikidata-wan-muhamad-noor-matha}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.

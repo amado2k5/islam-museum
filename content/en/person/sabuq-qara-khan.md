@@ -2,12 +2,13 @@
 id: person/sabuq-qara-khan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sabuq-qara-khan.md}
 ---
 ## Overview
-Sabuq Qara Khan was the ruler of the Turks at Kashgar, and the first of the Turkish kings in Turkestan to embrace Islam. He was named Abd al-Malik, according to Ibn Khaldun {cite:tarikh-ibn-khaldun-ibar}.
+Sabuq Qara Khan adalah penguasa bangsa Turki di Kashgar dan raja Turkestan pertama yang memeluk Islam. Ia disebut Abd al-Malik menurut Ibn Khaldun {cite:tarikh-ibn-khaldun-ibar}.
 
-## His realm
-Turkestan was under his rule, with Kashgar as its capital, together with Sagun, Khumu and the lands connected to them, as far as the desert that adjoins China. He and his descendants obeyed the Samanids and called upon them for their wars {cite:tarikh-ibn-khaldun-ibar}.
+## Kerajaannya
+Turkestan berada di bawah kekuasaannya, dengan Kashgar sebagai ibu kotanya, bersama dengan Sajun, Khumu, dan wilayah terkait mereka, bahkan gurun yang berdekatan dengan Tiongkok. Ia dan keturunannya mematuhi Samanid dan mengundang mereka ke dalam perang {cite:tarikh-ibn-khaldun-ibar}.
 
-The records link him to the [[polity/qarakhanid-dynasty|Qarakhanid state]] as one of its rulers, and describe him as the first Muslim king in Turkestan.
+Catatan tersebut menghubungkannya ke [[polity/qarakhanid-dynasty|Negara Karakhanid]] sebagai salah satu penguasanya, dan ia digambarkan sebagai raja Muslim pertama di Turkestan.

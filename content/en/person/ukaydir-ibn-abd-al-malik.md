@@ -2,16 +2,17 @@
 id: person/ukaydir-ibn-abd-al-malik
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ukaydir-ibn-abd-al-malik.md}
 ---
-## Summary
-King of Dumat al-Jandal, of Kinda and a Christian per Ibn Ishaq; Khalid ibn al-Walid captured him, and the Prophet spared his blood and made peace with him for the jizya. {cite:ibn-hisham-saqqa 4/169}
+## Ringkasan
+Raja Dumat al-Jandal, dari Kanada dan seorang Kristen dari Ibn Ishaq, menangkap Khalid ibn al-Walid, dan Nabi mengasihani darahnya serta berdamai dengannya untuk jizya. {cite:ibn-hisham-saqqa 4/169}
 
 ## In the Tabuk expedition
-Ibn Ishaq names him "Ukaydir ibn Abd al-Malik, a man of Kinda who was king over it and was a Christian". {cite:ibn-hisham-saqqa 4/169} He says Khalid took him and brought him to the Prophet, who spared his blood, made peace with him for the jizya, then let him go — and he returned to his town. {cite:ibn-hisham-saqqa 4/170}
+Ibn Ishaq menyebutnya "Akadir ibn Abd al-Malik, seorang pria dari Kanada yang menjadi raja atas kota itu dan seorang Kristen." {cite:ibn-hisham-saqqa 4/169} Ia mengatakan Khalid membawanya dan membawanya kepada Nabi, yang mengampuni darahnya, berdamai dengannya untuk jizya, lalu membiarkannya pergi — dan kembali ke kampung halamannya. {cite:ibn-hisham-saqqa 4/170}
 
 ## Tribe
-Ibn Ishaq's lineage for him: a man of Kinda. {cite:ibn-hisham-saqqa 4/169}
+Garis keturunan Ibn Ishaq darinya adalah: seorang pria dari Kinda. {cite:ibn-hisham-saqqa 4/169}
 
 ## Source notes and markers of doubt
-- "Ukaydir" is spelled with a damma on the hamza and fatha on the kaf as in the printed page p. 169; other sources vocalise it differently.
+- Kata "Akaider" ditulis dengan huruf 'Dama' pada Hamza dan Fatha pada Qaf, seperti pada halaman cetak, hlm. 169; sumber lain mengungkapkannya dengan cara berbeda.

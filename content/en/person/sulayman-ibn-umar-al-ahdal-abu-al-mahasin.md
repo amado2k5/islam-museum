@@ -2,10 +2,10 @@
 id: person/sulayman-ibn-umar-al-ahdal-abu-al-mahasin
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sulayman-ibn-umar-al-ahdal-abu-al-mahasin.md}
 ---
-## Overview
-Abu al-Mahasin Sulayman ibn Umar ibn Yahya ibn Umar ibn Maqbul al-Ahdal al-Zabidi, a Yemeni traditionist, known as the "traditionist of Yemen". He was born in Zabid in 1137 AH (1725 CE) and died in 1197 AH (1783 CE) {cite:mawsuat-a3lam-ulama-adaba}.
+## Ringkasan
+Abu al-Mahasin Sulayman ibn Umar ibn Yahya ibn Umar ibn Maqbool al-Ahdal al-Zubaidi adalah seorang ulama hadis Yaman, yang dikenal sebagai ulama hadis Yaman. Ia lahir di Zabid pada tahun 1137 H (1725 M) dan meninggal pada 1197 H (1783 M). {cite:mawsuat-a3lam-ulama-adaba}
 
-## Works
-Among his works is a commentary on a versified poem on the terminology of hadith {cite:mawsuat-a3lam-ulama-adaba}.
+Di antara karyanya terdapat komentar atas puisi tentang terminologi hadits. {cite:mawsuat-a3lam-ulama-adaba}

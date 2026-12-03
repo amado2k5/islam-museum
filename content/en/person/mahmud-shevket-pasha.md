@@ -2,23 +2,24 @@
 id: person/mahmud-shevket-pasha
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmud-shevket-pasha.md}
 ---
 
-# Mahmud Shevket Pasha
+# Mahmoud Shokat Pasha
 
 ## Summary
-Mahmud Shevket Pasha (1856 – 11 June 1913) was an Ottoman field marshal and statesman, the dominant soldier of the empire after the 1909 counter-coup and Grand Vizier from 23 January 1913 until his assassination five months later. Born in Baghdad and educated there and at the War Academy in Istanbul, he commanded the Action Army that marched on the capital in 1909, served twice as Minister of War, and was shot in his car at Beyazıt Square by opponents of the Committee of Union and Progress. {cite:wikipedia-mahmud-shevket-pasha-en}
+Mahmud Şukat Pasha (1856 – 11 Juni 1913) adalah seorang marsekal lapangan dan negarawan Ottoman, prajurit dominan negara setelah kudeta balasan tahun 1909, dan Grand Vizier dari 23 Januari 1913 hingga pembunuhannya lima bulan kemudian. Ia lahir di Baghdad, belajar di sana, dan bersekolah di akademi militer di Istanbul. Ia memimpin tentara gerakan yang berbaris ke ibu kota pada tahun 1909, menjabat sebagai Menteri Perang dua kali, dan kemudian ditembak di mobilnya di Lapangan Bayezid, sebagai penentang Asosiasi Persatuan dan Kemajuan. {cite:wikipedia-mahmud-shevket-pasha-en}
 
-## Early life and rise
-He was born in Baghdad in 1856, a son of Kethüdazade Süleyman Faik Bey, governor of Basra; his ancestry is variously reported as Georgian, Chechen, Circassian or Arab. After schooling in Baghdad and study at an Alliance Israélite Universelle school in Istanbul, he graduated from the Mekteb-i Harbiye in 1882, taught there, served on an arms-purchasing commission in Germany under Colmar von der Goltz, and rose to lieutenant general; his 1902 book on the organisation and uniforms of the Ottoman army remains a standard work. {cite:wikipedia-mahmud-shevket-pasha-en} {cite:wikipedia-mahmud-shevket-pasha-tr}
+## Asal-usul dan kebangkitannya
+Ia lahir di Baghdad pada tahun 1856, putra dari Suleiman Faiq Bey, administrator Basra; asal-usulnya disebutkan dalam berbagai bentuk: Georgia, Chechnya, Circassian, atau Arab. Setelah menempuh pendidikan di Baghdad dan belajar di sekolah untuk International Israeli Union di Istanbul, ia lulus dari sekolah militer pada tahun 1882, belajar di sana, bertugas di komite pengadaan senjata di Jerman di bawah Colmar von der Goultz, dan naik pangkat menjadi letnan jenderal pertama; bukunya tahun 1902 tentang organisasi dan pakaian tentara Ottoman tetap menjadi referensi yang dapat diandalkan. {cite:wikipedia-mahmud-shevket-pasha-en} {cite:wikipedia-mahmud-shevket-pasha-tr}
 
-## The Action Army and the war ministry
-In April 1909, after the 31 March Incident, Shevket Pasha led the Action Army from Salonica that suppressed the counter-coup and deposed Abdul Hamid II. As Minister of War from January 1910, and again from January 1913, he ran the army as something close to a military dictator, reorganised it and founded its air squadrons; his pre-war dispositions before the Italo-Turkish War drew later criticism. {cite:wikipedia-mahmud-shevket-pasha-en}
+## Tentara Gerakan dan Kementerian Perang
+Pada April 1909, setelah insiden 31 Maret, Şukat Pasha memimpin tentara gerakan yang datang dari Thessaloniki untuk menekan kudeta balasan dan menggulingkan Abdul Hamid II. Sebagai Menteri Perang sejak Januari 1910, dan kembali sejak Januari 1913, ia mengelola tentara dengan cara yang menyerupai kediktatoran militer, mengorganisasinya kembali dan membentuk skuadron udaranya; peraturannya sebelum Perang Italia-Turki kemudian mendapat kritik. {cite:wikipedia-mahmud-shevket-pasha-en}
 
-## Grand vizierate and assassination
-After the Unionist raid on the Sublime Porte of 23 January 1913, in which he succeeded Kâmil Pasha, he became Grand Vizier under Mehmed V and resumed the Balkan War. On 11 June 1913 he was shot dead in his car at Beyazıt Square, Istanbul, by Freedom and Accord partisans in a wider counter-coup attempt. He was buried at the Monument of Liberty in Istanbul. {cite:wikipedia-mahmud-shevket-pasha-en} {cite:wikipedia-mahmud-shevket-pasha-tr}
+## Kepemimpinan dan Pembunuhannya
+Setelah Ittihadis menyerbu Sublime Porte pada 23 Januari 1913, ia menggantikan Kamel Pasha, menjadi Presiden Agung selama masa pemerintahan Mehmed V dan melanjutkan Perang Balkan. Pada 11 Juni 1913, ia ditembak dan meninggal di mobilnya di Lapangan Beyezid di Istanbul, di tangan pendukung Partai Kebebasan dan Koalisi sebagai bagian dari upaya kudeta balasan yang lebih luas. Ia dimakamkan di Monumen Kebebasan di Istanbul. {cite:wikipedia-mahmud-shevket-pasha-en} {cite:wikipedia-mahmud-shevket-pasha-tr}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

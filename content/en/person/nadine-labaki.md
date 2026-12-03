@@ -2,29 +2,30 @@
 id: person/nadine-labaki
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nadine-labaki.md}
 ---
 ## Summary
-Nadine Labaki (born 18 February 1974) is a Lebanese actress, director and activist. {cite:wikipedia-nadine-labaki-en} Her third feature, Capernaum (2018), won the Jury Prize at Cannes and made her the first female Arab director nominated for the Academy Award for Best Foreign Language Film. {cite:wikipedia-nadine-labaki-en}
+Nadine Labaki (lahir 18 Februari 1974) adalah seorang aktris, sutradara, dan aktivis asal Lebanon. {cite:wikipedia-nadine-labaki-en} Film fitur ketiganya, "Capernaum" (2018), memenangkan Penghargaan Juri di Cannes, menjadikannya sutradara wanita Arab pertama yang dinominasikan untuk Oscar kategori Film Berbahasa Asing Terbaik. {cite:wikipedia-nadine-labaki-en}
 
-## Early life
-She was born in Baabdat, Mount Lebanon Governorate, to Maronite parents, Antoine and Antoinette Labaki; her father is an engineer and her mother a homemaker. {cite:wikipedia-nadine-labaki-en} Her parents' Maronite Christianity is their attested background, not an attestation of a religion for Labaki herself: the article names no religion for her personally, and this museum records her faith as unknown. {cite:wikipedia-nadine-labaki-en} She spent her first seventeen years in wartime Lebanon, learned storytelling from her uncle, the family hakawati, and began her career in 1990 with the talent show Studio El Fan, winning a prize for directing music videos. {cite:wikipedia-nadine-labaki-en} Fleeing the war in 1989, she spent three years in Montreal and obtained Canadian citizenship. {cite:wikipedia-nadine-labaki-en}
+## Asal Usul
+Ia lahir di Baabdat, Gunung Lebanon, dari orang tua Maronit, Antoine dan Antoinette Labaki; ayahnya seorang insinyur dan ibunya ibu rumah tangga. {cite:wikipedia-nadine-labaki-en} Latar belakang Kristen Maronit orang tuanya didokumentasikan, bukan bukti agama Lebaki sendiri: artikel tersebut tidak menyebutkan agama pribadinya, dan museum ini mencatat agamanya sebagai "tidak dikenal." {cite:wikipedia-nadine-labaki-en} Dia menghabiskan tujuh belas tahun pertamanya di Lebanon selama perang, mempelajari kisah tentang pamannya, pendongeng keluarga. Dia memulai kariernya pada tahun 1990 di acara bakat 'Studio Al-Fan,' di mana dia memenangkan penghargaan untuk penyutradaraan video musik. {cite:wikipedia-nadine-labaki-en} Melarikan diri dari perang pada tahun 1989, ia menghabiskan tiga tahun di Montreal dan memperoleh kewarganegaraan Kanada. {cite:wikipedia-nadine-labaki-en}
 
-## Training
-She obtained a degree in audiovisual studies at Saint Joseph University in Beirut; her 1997 graduation film, 11 Rue Pasteur, won Best Short Film at the Biennale of Arab Cinema in Paris. {cite:wikipedia-nadine-labaki-en} She is unusual among Lebanese and Arab filmmakers in not having been educated or trained abroad. {cite:wikipedia-nadine-labaki-en} She went on to direct advertisements and acclaimed music videos for Middle Eastern singers, including Nancy Ajram. {cite:wikipedia-nadine-labaki-en}
+## Komposisi
+Ia meraih gelar studi audiovisual dari Universitas Saint Joseph di Beirut; film kelulusannya, "11 Pasteur Street" (1997), memenangkan penghargaan Film Pendek Terbaik di Arab Cinema Biennale di Paris. {cite:wikipedia-nadine-labaki-en} Jarang di antara sutradara Lebanon dan Arab bahwa mereka belum menerima pendidikan atau pelatihan di luar negeri. {cite:wikipedia-nadine-labaki-en} Ia kemudian menyutradarai iklan dan video musik yang mendapat pengakuan dari penyanyi Timur Tengah, termasuk Nancy Ajram. {cite:wikipedia-nadine-labaki-en}
 
-## Caramel
-Written during a six-month Cannes Film Festival Residence in 2005, Caramel (2006–2007), in which she also played a leading role, follows five Lebanese women who gather at a Beirut beauty salon and deal with love, sexuality, tradition and disappointment. {cite:wikipedia-nadine-labaki-en} It premiered at the Directors' Fortnight at Cannes in 2007, was a commercial success, and put her on Variety's 10 Directors to Watch list. {cite:wikipedia-nadine-labaki-en}
+## Sugar girls
+Ia menulis "Girls' Sugar" (2006–2007) selama enam bulan di Festival Film Cannes, di mana ia memerankan peran utama; film ini mengikuti lima wanita Lebanon yang bertemu di salon kecantikan di Beirut dan menghadapi cinta, seks, tradisi, dan kekecewaan. {cite:wikipedia-nadine-labaki-en} Film ini tayang perdana di Directors' Weekly di Cannes pada tahun 2007, meraih kesuksesan komersial, dan masuk dalam daftar sepuluh sutradara terbaik yang patut diperhatikan oleh Variety. {cite:wikipedia-nadine-labaki-en}
 
-## Where Do We Go Now?
-Her second feature (2011) treats, with humour, a war-ravaged village in which Muslim and Christian women try to keep their men from starting a religious war — an idea that came to her while pregnant in 2008, as Lebanon stood at the brink of violent turmoil. {cite:wikipedia-nadine-labaki-en} The film's religious subject is its subject, not evidence about its director's own faith. {cite:wikipedia-nadine-labaki-en} It premiered in Un Certain Regard at Cannes and won the People's Choice Award at Toronto. {cite:wikipedia-nadine-labaki-en}
+## Dan sekarang, ke mana?
+Film keduanya (2011) secara humoris menggambarkan sebuah desa yang dilanda perang di mana perempuan Muslim dan Kristen berusaha mencegah pria mereka memulai perang agama—sebuah ide yang ia ciptakan saat hamil pada tahun 2008, saat Lebanon berada di ambang kekacauan kekerasan. {cite:wikipedia-nadine-labaki-en} Tema religius film ini penting, tanpa bukti agama sutradaranya sendiri. {cite:wikipedia-nadine-labaki-en} Film ini tayang perdana di "A Certain Look" di Cannes dan memenangkan Audience Choice Award di Toronto. {cite:wikipedia-nadine-labaki-en}
 
-## Capernaum
-Capernaum (2018) tells of a 12-year-old boy in the slums of Beirut who sues his parents for bringing him into a world of suffering; Labaki researched the city's children for years and cast mostly non-professional actors, including the Syrian refugee child Zain Al Rafeea. {cite:wikipedia-nadine-labaki-en} The film won the Jury Prize at Cannes and was nominated for the foreign-language Oscar, a first for a female director. {cite:wikipedia-nadine-labaki-en}
+## Kapernaum
+"Kapernaum" (2018) menceritakan kisah seorang anak laki-laki berusia dua belas tahun di lingkungan miskin Beirut yang menggugat orang tuanya karena melahirkannya di dunia yang penuh penderitaan; Labaki telah meneliti anak-anak kota itu selama bertahun-tahun, dan dalam filmnya, sebagian besar diperankan oleh non-profesional, termasuk anak pengungsi Suriah Zain Al-Rifai. {cite:wikipedia-nadine-labaki-en} Film ini memenangkan Penghargaan Juri di Cannes dan dinominasikan untuk Oscar berbahasa asing, sebuah preseden bagi sutradara wanita. {cite:wikipedia-nadine-labaki-en}
 
-## Personal life and public role
-She is fluent in Arabic, French, English and Italian, married the musician and composer Khaled Mouzanar in 2007, and has two children. {cite:wikipedia-nadine-labaki-en} In 2016 she received an honorary degree from the American University of Beirut and stood as a candidate for the Beirut Madinati movement in the capital's local elections, which won about 40 per cent of the vote but no seats. {cite:wikipedia-nadine-labaki-en}
+## Kehidupan dan Peran Publiknya
+Dia fasih berbahasa Arab, Prancis, Inggris, dan Italia. Dia menikah dengan musisi dan komposer Khaled Mezner pada tahun 2007, dan mereka memiliki dua anak. {cite:wikipedia-nadine-labaki-en} Pada tahun 2016, ia menerima sertifikat kehormatan dari American University of Beirut dan mencalonkan diri dalam daftar gerakan 'Beirut My City' dalam pemilihan ibu kota lokal, yang memperoleh sekitar 40 persen suara tanpa kursi. {cite:wikipedia-nadine-labaki-en}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

@@ -2,22 +2,17 @@
 id: building/bab-zuwayla
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yeomans-islamic-cairo-2006, pp. 44, 46, 49"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/bab-zuwayla.md}
 ---
-## Overview
-Bab Zuwayla is the southern gate of Fatimid Cairo, built in 1091-1092 in [[person/badr-al-jamali|Badr al-Jamali]]'s rebuilding of the walls; the city's north-south axis, al-Mu'izz street, ends at it and at [[building/bab-al-futuh|Bab al-Futuh]]. {cite:yeomans-islamic-cairo-2006 p.45} {cite:yeomans-islamic-cairo-2006 p.49} Its name was carried over from a gate of al-Mansuriyya in Tunisia, named after the African troops. {cite:yeomans-islamic-cairo-2006 p.44}
+## Ringkasan
+Bab Zuweila, gerbang Fatimiyah di selatan Kairo, dibangun pada tahun 1091-1092 M dalam renovasi [[person/badr-al-jamali|Badr Al-Jamali]] untuk dinding, dan diakhiri dengan [[building/bab-al-futuh|Bab al-Futuh]] Sumbu utara-selatan kota, yaitu Jalan Al-Muizz. {cite:yeomans-islamic-cairo-2006 p.45} {cite:yeomans-islamic-cairo-2006 p.49} Namanya diambil dari salah satu gerbang Mansouriya di Tunisia, dan dinamai menurut tentara Afrika. {cite:yeomans-islamic-cairo-2006 p.44}
 
-## The structure
-Like Bab al-Futuh it has large semicircular towers, solid masonry to two-thirds of their height; their smooth curved stone fronts are relieved only by arrow slits and a moulding that defines a shallow vertical panel crowned by a pointed arch. {cite:yeomans-islamic-cairo-2006 p.49} The inner flanks of the towers hold recessed panels with lobed arches in the Moorish style, which Yeomans counts the earliest of the type in Cairo. {cite:yeomans-islamic-cairo-2006 p.49} Between the towers a semicircular gate carries a gallery, and above it an open semicircular arch forms a thick barrel vault; the gallery is thought to have held musicians accompanying ceremonial processions through the gate. {cite:yeomans-islamic-cairo-2006 p.49}
+## Konstruksi
+Menara ini memiliki dua menara setengah lingkaran besar seperti menara Bab al-Futuh, bangunan kokoh hingga dua pertiga tingginya, dengan fasad batu halus yang hanya dipotong oleh talang dan rangka yang mendefinisikan lempengan vertikal dangkal yang mengarah ke lengkungan runcing. {cite:yeomans-islamic-cairo-2006 p.49} Di sisi dalam menara terdapat panel cekung dengan lengkungan berlobus bergaya Maroko, yang dianggap oleh Youmanz sebagai contoh tertua dari jenis ini di Kairo. {cite:yeomans-islamic-cairo-2006 p.49} Di antara kedua menara terdapat pintu setengah lingkaran dengan balkon, di atasnya terdapat lengkungan setengah lingkaran yang terbuka seperti kubah tong tebal. Dipercaya balkon ini digunakan untuk para musisi yang mengiringi prosesi resmi saat mereka lewat. {cite:yeomans-islamic-cairo-2006 p.49}
 
-The inner vestibule was once flanked by two semicircular niches, the eastern one altered by al-Mu'ayyad, and the whole is covered by a shallow dome on pendentives in the Byzantine manner. {cite:yeomans-islamic-cairo-2006 p.49}
+Ruang depan dalam dikelilingi oleh dua apsis setengah lingkaran, yang bagian timur tidak didukung, dan seluruh ruang ditutupi kubah dangkal berbentuk segitiga bulat bergaya Bizantium. {cite:yeomans-islamic-cairo-2006 p.49}
 
-## The minarets
-The towers carry two of the finest Mamluk minarets in Cairo (1420), serving the adjacent mosque of Sultan [[person/al-muayyad-shaykh|al-Mu'ayyad Shaykh]]. {cite:yeomans-islamic-cairo-2006 p.49}
+## Menara-menara
+Kedua menara tersebut memiliki dua menara Mamluk terindah di Kairo (1420 M), yang melayani Masjid Sultan [[person/al-muayyad-shaykh|Al-Muayyad Sheikh]] Tetangga. {cite:yeomans-islamic-cairo-2006 p.49}

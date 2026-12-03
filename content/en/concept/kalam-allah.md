@@ -2,29 +2,30 @@
 id: concept/kalam-allah
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kalam-allah.md}
 ---
 
-## Summary
-"The Qur'an is God's speech; it began from Him without modality as utterance, He sent it down upon His messenger as revelation, and the believers affirmed it truly as such" {cite:aqida-tahawiyya p. 12}; for him it is "uncreated, unlike the speech of mortals" {cite:aqida-tahawiyya p. 12}.
+## Ringkasan
+"Dan sesungguhnya, Al-Qur'an adalah firman Allah; darinya muncul tanpa bentuk kata-kata, dan Dia mewahyukannya kepada Rasul-Nya sebagai wahyu, dan orang-orang beriman telah menegaskannya dengan kebenaran." {cite:aqida-tahawiyya p.12}, dan baginya, "Dia bukan makhluk seperti kata-kata di padang gurun." {cite:aqida-tahawiyya p.12}.
 
-## The proofs he cites
-Al-Tahawi cites two verses of Surat al-Muddaththir in warning whoever says the Qur'an is the speech of mortals, then concludes it is "the speech of the Creator of mortals, unlike the speech of mortals" {cite:aqida-tahawiyya p. 13} (reference: [[passage/quran-74-25|al-Muddaththir 25]] and [[passage/quran-74-26|al-Muddaththir 26]]).
+## Bukti yang disediakan oleh
+Al-Tahawi mengutip dua ayat dari Surah Al-Muddathir dalam peringatan terhadap mereka yang mengatakan Al-Quran adalah ucapan manusia, lalu menyimpulkan bahwa itu adalah "firman Pencipta manusia, dan tidak menyerupai ucapan manusia." {cite:aqida-tahawiyya p.13} (Referensi: [[passage/quran-74-25|Al-Mudathir 25]] و [[passage/quran-74-26|Al-Mudathir 26]]).
 
-## The ruling on one who makes it mortal speech
-He says: "Whoever hears it and claims it is the speech of mortals has disbelieved" {cite:aqida-tahawiyya p. 12}; elsewhere he adds that he does not dispute over the Qur'an, testifying it is the speech of the Lord of the worlds, brought down by the Trustworthy Spirit who taught it to the master of the messengers — nothing of created speech equals it — "and we do not say it is created" {cite:aqida-tahawiyya p. 20}.
+## Menilai siapa yang membuatnya berbicara dengan manusia
+Dia berkata: "Jadi siapa pun yang mendengarnya dan mengklaim itu adalah ucapan manusia, telah tidak percaya." {cite:aqida-tahawiyya p.12} Ia menambahkan di tempat lain bahwa ia tidak membantah Al-Qur'an, dan bersaksi bahwa itu adalah ucapan Tuhan segala alam, yang diwahyukan oleh Roh yang dapat dipercaya, dan diajarkan oleh Guru para Rasul, dan tidak ada makhluk ciptaan yang setara dengan Dia, "dan Kami tidak mengatakan melalui ciptaan-Nya." {cite:aqida-tahawiyya p.20}.
 
-## Describing God with attributes
-Joined to that is his saying: "Whoever describes God with a meaning of the meanings of mortals has disbelieved" {cite:aqida-tahawiyya p. 13}.
+## Deskripsi dengan kata sifat
+Ini disertai dengan perkataan-Nya: "Siapa pun yang menggambarkan Allah dengan makna manusia telah tidak percaya." {cite:aqida-tahawiyya p.13}.
 
-## In Ibn Qudama al-Maqdisi's Lum'at al-I'tiqad
-Ibn Qudama says that among God's attributes is that He is "speaking with eternal speech, heard from Him by whom He wills of His creation — Moses heard it from Him without intermediary" {cite:lumat-al-itiqad p. 15}. The Qur'an for him is "sent down, uncreated; from Him it began and to Him it returns", "having a beginning and an end, parts and portions, recited by tongues, kept in breasts, heard by ears, written in the codices" {cite:lumat-al-itiqad p. 18}. He argues that Muslims do not differ that whoever denies a sura, verse, word or agreed letter of it is an unbeliever — for him "a conclusive proof that it is letters" {cite:lumat-al-itiqad p. 22}. His wording is more detailed than al-Tahawi's in describing God's speech.
+## Dalam Cahaya Iman oleh Ibn Qudamah Al-Maqdisi
+Ibn Qudamah mengatakan bahwa salah satu sifat Tuhan adalah bahwa Dia adalah 'penutur bahasa kuno, didengar oleh siapa pun yang Dia inginkan, dan Musa mendengarnya dari-Nya tanpa perantara.' {cite:lumat-al-itiqad p.15}. Dan Al-Qur'an bersamanya adalah "tempat tinggal yang belum diciptakan, dari mana ia bermula dan kembali ke sana," "Ia memiliki awal dan akhir, bagian-bagian, dibacakan oleh bahasa, disimpan dalam peti, didengar oleh telinga, tertulis dalam Al-Qur'an." {cite:lumat-al-itiqad p.18}. Terbukti bahwa umat Muslim tidak membantah bahwa siapa pun yang menolak surat, ayat, kata, atau surat yang disepakati adalah orang kafir, dan dalam kasus ini, ada 'argumen yang meyakinkan bahwa itu adalah surat.' {cite:lumat-al-itiqad p.22}. Karya ini lebih rinci daripada deskripsi Al-Tahawawi tentang firman Tuhan.
 
-## In Ibn Taymiyya's al-'Aqida al-Wasitiyya
-Ibn Taymiyya says: "Part of belief in God and His books is believing that the Qur'an is God's sent-down speech, uncreated — from Him it began and to Him it returns — and that God truly spoke it" {cite:aqida-wasitiyya p. 17} {cite:aqida-wasitiyya p. 18}. "It is not permissible to say unqualifiedly that it is a report of God's speech or an expression of it"; when people recite it or write it in codices it does not thereby cease to be God's speech in truth, since speech "is truly attributed only to the one who originated it, not to one who conveys and transmits it"; it is "God's speech in letters and meanings — not God's speech in letters without meanings nor meanings without letters" {cite:aqida-wasitiyya p. 18}.
+## Dalam Pengakuan Wasitiyyah Ibn Taymiyyah
+Ibn Taymiyyah berkata: "Di antara iman kepada Allah dan kitab-kitab-Nya adalah keyakinan bahwa Al-Qur'an adalah firman Allah yang diwahyukan, bukan ciptaan, dari mana ia bermula dan kembali, dan bahwa Allah Yang Maha Kuasa berbicara menyebutnya sebagai kebenaran." {cite:aqida-wasitiyya p.17} {cite:aqida-wasitiyya p.18}. "Tidak diperbolehkan mengatakan bahwa itu adalah narasi dari firman Tuhan atau frasa tentangnya." Jika orang membacanya atau menuliskannya dalam Al-Qur'an, itu tidak menutup kemungkinan bahwa firman Allah itu benar, karena ucapan "hanya dikaitkan dengan orang yang mengucapkannya awalnya, bukan kepada orang yang mengatakannya sebagai pesan penyampai," yang berarti "firman Allah adalah huruf dan makna; firman Allah bukanlah surat tanpa makna, juga bukan makna tanpa huruf." {cite:aqida-wasitiyya p.18}.
 
-## In al-Ash'ari's Maqalat al-Islamiyyin
-In "the account of the sum of the saying of the people of hadith and sunna" in Maqalat al-Islamiyyin, Abu al-Hasan al-Ash'ari presents what the people of hadith and sunna hold, ending: "And in all we have mentioned of their saying we speak, and to it we go" {cite:maqalat-islamiyyin p. 350}. He relates there that they "say: the Qur'an is God's speech, uncreated; and as for speech about pause and articulation — whoever speaks of articulation or pause is, for them, an innovator; it is not said the articulation of the Qur'an is created, nor that it is uncreated" {cite:maqalat-islamiyyin p. 346}.
+## Dalam 'Articles of the Islamists' oleh Al-Ash'ari
+Dalam "Ringkasan Kata-kata Umat Hadis dan Ahl al-Sunnah" dari "Maqalat al-Islamiyyin," Abu al-Hasan al-Ash'ari menyajikan posisi Ahl al-Hadis dan Sunnah, mengakhiri dengan mengatakan: "Dan dengan semua yang telah kami sebutkan tentang perkataan mereka, kami berkata, dan kami pergi kepada-Nya." {cite:maqalat-islamiyyin p.350}. Disebutkan bahwa mereka "berkata: Al-Qur'an adalah ucapan Allah, bukan ciptaan, dan ucapan itu sedang jeda dan kata-kata. Siapa pun yang mengatakannya dengan kata atau jeda dianggap sebagai inovator menurut mereka. Tidak dikatakan bahwa kata-kata dalam Al-Qur'an itu diciptakan, juga tidak dikatakan tanpa ciptaan." {cite:maqalat-islamiyyin p.346}.
 
-## What is not covered here
-This entry presents the positions of the 'Aqida al-Tahawiyya, Ibn Qudama's Lum'at al-I'tiqad, Ibn Taymiyya's al-Wasitiyya, and what al-Ash'ari related in Maqalat al-Islamiyyin of the people of hadith and sunna and declared his own — each attributed to its book. The sayings of the Maturidis and the remaining Sunni and non-Sunni schools from their own books have not yet been added; the entry needs specialist review before promotion.
+## Apa yang tidak disebutkan di sini
+Entri ini menyajikan posisi ajaran Tahalawi, kecerdasan kepercayaan Ibn Qudamah, kredo Wasitiyyah oleh Ibn Taymiyyah, dan apa yang diceritakan al-Ash'ari dalam 'Maqalat al-Islamiyyin' tentang umat hadis dan Sunnah, dengan mengatakan bahwa ia mengaitkan masing-masing dengan kitabnya sendiri. Mazhab Maturidis dan mazhab Sunni serta non-Sunni lainnya belum ditambahkan dari buku-buku mereka, dan entri ini memerlukan tinjauan khusus sebelum dipromosikan.

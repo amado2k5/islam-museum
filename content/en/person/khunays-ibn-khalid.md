@@ -2,14 +2,15 @@
 id: person/khunays-ibn-khalid
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khunays-ibn-khalid.md}
 ---
 
-## Summary
-A Companion of [[group/khuzaa|Khuza'a]] with the kunya Abu Sakhr, an ally of Banu Munqidh; he was in the cavalry of [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] on the day Mecca was conquered, and was martyred at [[place/al-khandama|al-Khandama]] with [[person/kurz-ibn-jabir-al-fihri|Kurz ibn Jabir al-Fihri]] {cite:ibn-hisham-saqqa 4/50}.
+## Ringkasan
+Pendamping [[group/khuzaa|biopsi]] Bersama alam semesta Abu Sakhr, sekutu Banu Munqid; ia berada di kavaleri [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] Pada hari Mekah diserang dan menjadi martir di [[place/al-khandama|Al Khandama]] Dengan [[person/kurz-ibn-jabir-al-fihri|Kurz bin Jaber Al-Fihri]] {cite:ibn-hisham-saqqa 4/50}.
 
-## His martyrdom
-Khunays and Kurz strayed off the road and took a path where they met the fighters at the bottom of Mecca by al-Khandama; Khunays was struck and killed, and Kurz defended him until he too was killed {cite:ibn-hisham-saqqa 4/50}.
+## Martirnya
+Khunis dan Karz menyimpang dari jalan dan mengambil jalan di mana mereka bertemu dengan para pejuang di dasar Mekah dekat Al-Khadamah; Khuneis menyerang dan tewas, dan Kuraz membelanya sampai dia juga tewas {cite:ibn-hisham-saqqa 4/50}.
 
 ## For young visitors
-A Companion of the tribe of Khuza'a who was martyred with his companion Kurz in the battle of al-Khandama on the morning Mecca was conquered.
+Seorang sahabat suku Khuza'a yang gugur bersama Rekan Kurz dalam Pertempuran Al-Khandama pada pagi hari penaklukan Mekah.

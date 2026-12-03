@@ -9,13 +9,14 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأحمد بن محمد الزكاري؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ahmad ibn Muhammad al-Zakari; the entry is not yet checked on the page."
+  ar: "أحمد بن محمد بن عمر الزكاري الفاسي، أبو العباس، فقيه مالكي ولد وتوفي بفاس ⁦(1252-1343هـ، 1836-1925م)⁩، له «حاشية على الطرفة» في مصطلح الحديث وثلاثة فهارس لمقروءاته ومشايخه {cite:al-aalam vol. 1 p. 250}."
+  en: "Ahmad ibn Muhammad ibn Umar al-Zakari al-Fasi, Abu al-Abbas, a Maliki jurist born and died in Fez (1252-1343 AH, 1836-1925 CE); he wrote a gloss on al-Tarfa on the terminology of hadith and three indexes of his readings and teachers {cite:al-aalam vol. 1 p. 250}."
   es: "Ficha preliminar para Ahmad ibn Muhammad al-Zakari; la entrada aún no ha sido revisada en la página."
   fr: "Fiche de candidature d'Ahmad ibn Muhammad al-Zakari; l'entrée n'est pas encore vérifiée sur la page."
   ur: "احمد بن محمد الزکری کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
   tr: "Ahmed bin Muhammed el-Zakari'ye ait ön taslak kart; çevirisi henüz sayfada incelenmemiştir."
   id: "Kartu pendahuluan untuk Ahmed bin Mohammed Al-Zakari; terjemahannya belum ditinjau di halaman ini."
+died: { edtf: "1925", hijri: "1343", calendar: gregorian, precision: year, status: historical, derived: false, note: "al-Zirikli, al-A'lam, vol. 1 p. 250: 1343 AH = 1925 CE as printed in the entry.", sources: [source/al-aalam] }
 wings: [people]
 regions: [maghreb]
 periods: [period/modern-era]
@@ -34,3 +35,4 @@ status:
   completeness: 1
 relations:
   - { type: lived_in, target: place/maghreb, note: "Only the record-level region (maghreb) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
+  - { type: died_in, target: place/fez, note: "al-Zirikli, al-A'lam, vol. 1 p. 250: born and died in Fez.", sources: [source/al-aalam], confidence: high }

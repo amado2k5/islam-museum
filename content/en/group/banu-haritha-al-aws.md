@@ -2,15 +2,16 @@
 id: group/banu-haritha-al-aws
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-haritha-al-aws.md}
 ---
 ## Overview
-A branch of [[group/al-aws|al-Aws]]: Banu Haritha ibn al-Harith ibn al-Khazraj al-Asghar. {cite:samhudi-wafa-al-wafa p.202-204}
+Cabang dari [[group/al-aws|The Aws]]: Banu Harithi ibn al-Harith ibn al-Khazraj al-Asghar. {cite:samhudi-wafa-al-wafa p.202-204}
 
-## The shared house and the war
-They first settled with [[group/banu-abd-al-ashhal|Banu Abd al-Ashhal]] at the edge of the eastern Harra, and built the fortified house called "al-Musayyar". Then war broke out between them, in which Simak ibn Rafi' was killed by Mas'ud Abu Mahisa al-Haritha. {cite:samhudi-wafa-al-wafa p.202-204}
+## Rumah Bersama dan Perang
+Tetapkan dulu [[group/banu-abd-al-ashhal|Banu Abd al-Ashhal]] di pinggiran Harra timur, dan membangun rumah benteng yang disebut "Al-Musawwar." Kemudian perang pecah di antara mereka, di mana Samak bin Rafi' dibunuh oleh Mas'ud Abu Muhaysa Al-Harithah. {cite:samhudi-wafa-al-wafa p.202-204}
 
-Their opponents drove them out to the land of Banu Sulaym. They settled in [[place/khaybar|Khaybar]] for about a year, then reconciled through the mediation of al-Shifra'. {cite:samhudi-wafa-al-wafa p.202-204}
+Lawan mereka mengusir mereka ke tanah Banu Sulaym. Mereka menetap di sana [[place/khaybar|Khyber]] Selama sekitar setahun, kemudian mereka berdamai melalui kode tersebut. {cite:samhudi-wafa-al-wafa p.202-204}
 
-## The second house
-They refused to return to the shared house, and settled in a part of Yathrib west of the shrine of Hamza. This was their dwelling when Islam came. They built the fortified house "al-Rayyan" near their mosque. On the night of Uhud the Prophet spent the night at the houses of the two sheikhs among them. {cite:samhudi-wafa-al-wafa p.202-204}
+## Rumah kedua
+Mereka menolak kembali ke rumah bersama dan menetap di bagian Yathrib di sebelah barat makam Hamzah. Tempat itu adalah kediaman mereka ketika Islam datang. Mereka membangun rumah benteng "Al-Rayan" dekat masjid mereka. Pada Malam Perjanjian, Nabi bermalam di rumah dua sheikh di antara mereka. {cite:samhudi-wafa-al-wafa p.202-204}

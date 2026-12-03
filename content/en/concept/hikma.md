@@ -2,39 +2,40 @@
 id: concept/hikma
 lang: en
 source_lang: ar
-translators: ["Claude (Haiku 5.5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hikma.md}
 ---
-## Summary
-Sha'rawi defines wisdom as placing a thing in its beneficial place, glossing the verse in al-Baqara 269 that whoever is given wisdom has been given much good {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1164}.
+## Ringkasan
+Al-Shaarawi percaya bahwa hikmat adalah menempatkan sesuatu di tempat yang bermanfaat, dan ia mengomentari firman Allah dalam Al-Baqarah 269: 'Barangsiapa yang diberi hikmat telah diberi banyak kebaikan.' {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1164}.
 
-## What God commands is wisdom
-He says that all God commands of spending on weak descendants and of the good of the Hereafter is wisdom, because it secures life in this world and happiness in the next {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1164}.
+## Apa yang Tuhan perintahkan adalah hikmat
+Dia berkata bahwa semua yang Allah perintahkan untuk menghabiskan pada keturunan yang lemah dan kebaikan akhirat adalah inti dari hikmah, karena itu menjamin kehidupan dunia ini dan kebahagiaan di akhirat. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1164}.
 
-## Faith before wisdom
-He holds that the believer takes the command from God before knowing its wisdom, and that the reasons of the commands appear after the command is carried out, as the believer finds the effect of fasting in himself {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1220}.
+## Iman di atas kebijaksanaan
+Ia percaya bahwa orang percaya menerima tanggung jawab dari Allah sebelum mengetahui kebijaksanaan-Nya, dan bahwa rahasia aturan datang setelah kewajiban dipenuhi, seperti puasa, yang mana orang percaya memengaruhi dirinya sendiri {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1220}.
 
 ## Not yet checked
-The definition here is Sha'rawi's and has not been checked against the works of tafsir and kalam. The academic view and any non-Sunni view have not been checked.
+Definisi kebijaksanaan di sini adalah pembacaan Al-Shaarawi, dan ia tidak mengulas buku-buku tafsir dan teologi, maupun pendapat akademis, maupun Ahl al-Sunnah lainnya.
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 3)
-The Sheikh tells an anecdote about the Commander of the Faithful in Baghdad, who grew angry with his governor of Egypt, named Musa ibn Isa (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:38:30}. He says the caliph ordered that the governor be killed when he reached Baghdad {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:39:00}. He relates that one of the caliph's close companions at court wanted to warn the governor without the advice becoming a scandal if the letter fell into someone else's hands, so he wrote a letter that opens with the basmala and breaks off at the word "inna" {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:39:00}. He says the letter was left unfinished on purpose, as a hint that those around the governor were plotting against him (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:39:30}..
+## Dari pelajaran Sheikh Omar Abdul Kafi: Tafsir Al-Qur'an (Episode 3)
+Sheikh menceritakan kisah tentang Komandan Orang Beriman di Baghdad yang marah kepada gubernurnya di Mesir, bernama Musa ibn Isa (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:38:30}. Ia mengatakan bahwa khalifah memerintahkan pembunuhan gubernur jika ia datang ke Baghdad {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:39:00}. Perlu disebutkan bahwa salah satu rekan dekat di dewan ingin memperingatkannya tanpa mengungkapkan saran jika pesan jatuh ke tangan orang lain, jadi dia menulis surat yang dimulai dengan Basmala dan diakhiri dengan kata 'In' {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:39:00}. Ia mengatakan surat itu sengaja dibiarkan tidak lengkap, menarik perhatian pada fakta bahwa orang-orang dekat gubernur sedang bersekongkol melawannya (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:39:30}.
 
-## From the series Al Naba Al Safi: wisdom is the believer's lost property
-The Sheikh gives a saying, based on a hadith, that wisdom is the believer's lost property, and says that early scholars sought it in the Qur'an, in the Sunna, and from teachers who opened hearts. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:00:30}
-He returns to the same saying that wisdom is the believer's lost property, and then offers a new piece of wisdom from the early righteous. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:00:30}
-He reports a saying attributed to a wise man: would that people were created for knowledge, that they worked by what they knew and were sincere in it (needs_source: the saying is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:20:00}
+## Dari seri Pure Spring: Kebijaksanaan adalah perjuangan yang hilang bagi orang percaya
+Sheikh menyebutkan pernyataan berdasarkan hadis bahwa hikmah adalah harta yang hilang bagi orang beriman, dan bahwa para ulama awal mencarinya dalam Al-Qur'an, Sunnah, serta di antara para guru yang membuka hati. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:00:30}
+Sheikh kembali pada pernyataan yang sama bahwa kebijaksanaan adalah harta yang hilang bagi orang beriman, lalu menyampaikan kebijaksanaan baru dari para pendahulu yang benar. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:00:30}
+Ia menyebutkan pepatah yang dikaitkan dengan seorang bijak: 'Andai saja manusia diciptakan untuk pengetahuan, maka mereka bertindak berdasarkan apa yang mereka ketahui dan tulus di dalamnya.' ⁦(needs_source: القول غير مسند في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:20:00}
 
-## The wise and the wise son
-The Sheikh gives an example: a father restricts the spending of a foolish son and entrusts a wise son with his affairs. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep11 00:35:00}
-He explains that the wise son trusts his father's promise and expects a return. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:19:30}
-He says that a person who fears God is wise, and that God makes time serve him so that it works for him. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:05:30}
+## Orang bijak dan anak bijak
+Sheikh memberikan contoh: Ayah membatasi pengeluaran anak yang bodoh dan mempercayakan anak yang bijaksana. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep11 00:35:00}
+Ia menjelaskan bahwa putra bijak itu mempercayai janji ayahnya dan berharap akan kembali. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:19:30}
+Sheikh berkata bahwa siapa yang takut kepada Allah adalah bijaksana, dan Allah menyerahkan waktu kepadanya sehingga ia bertindak sesuai. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep07 00:05:30}
 
-## Wisdom in gratitude and patience
-The Sheikh holds that blessings must be credited to God's favour and not to one's own strength. He cites a verse (sura not named) that few of God's servants are grateful. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:11:00} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:12:30}
-He gives the family of David as an example of thankfulness. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:12:30}
-He cites a hadith about patience, then a line of verse attributed to an Arab sage, which says to turn away from one's worries and entrust one's matter to God (needs_source: the attribution of the line was not checked in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep13 00:31:00}
-He quotes an Arab sage who says to turn away from one's worries and put one's affairs in God's hands, and that relief comes through prayer, sincerity, seeking forgiveness and charity. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:22:00}
+## Kebijaksanaan terletak pada rasa syukur dan kesabaran
+Sheikh menegaskan bahwa berkat dikaitkan dengan kasih karunia Tuhan, bukan kekuatan pribadi, dan mengutip ayat (tanpa menyebutkan surah) bahwa hamba Tuhan yang bersyukur adalah sedikit. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:11:00} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:12:30}
+Ia menggunakan keluarga Daud sebagai contoh rasa syukur. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:12:30}
+Sheikh menyebutkan hadits tentang kesabaran, lalu sebuah baris puisi yang dikaitkan dengan seorang resi Arab di mana seseorang harus berpaling dari kekhawatirannya dan mempercayakan urusannya kepada Tuhan ⁦(needs_source: نسبة البيت لم تُتحقق في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep13 00:31:00}
+Sheikh mengutip seorang resi Arab yang berkata: Seseorang harus berpaling dari kekhawatirannya dan menyerahkan urusannya kepada Tuhan, dan kelegaan itu datang melalui doa, ketulusan, pencarian pengampunan, dan kasih. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:22:00}
 
-## Sayings of the sages, and justice
-He quotes the sages that if you want a friend with no fault you must live alone, since everyone has faults, so people should be judged with balance. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:27:30}
-He says that the religion requires justice even toward others. He cites ease in worship, such as praying seated, dry ablution when water is unavailable, and relief for the sick, the pregnant, the nursing mother and the traveller. He names wisdom and uprightness among the traits. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:48:00}
+## Kata-kata orang bijak dan adil
+Sheikh mengutip para bijak bahwa jika kamu ingin teman tanpa cacat, kamu harus hidup sendiri, dan setiap orang punya kekurangan, jadi orang harus dinilai dengan moderasi. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:27:30}
+Ia mengatakan bahwa agama membutuhkan keadilan bahkan kepada orang lain, menyebutkan kemudahan dalam ibadah seperti berdoa sambil duduk, tayammum saat air langka, dan keberatan bagi orang sakit, hamil, menyusui, dan pelancong, serta menyebutkan kebijaksanaan dan kejujuran di antara sifat-sifatnya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep05 00:48:00}

@@ -2,10 +2,11 @@
 id: person/surayj-ibn-yunus
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/surayj-ibn-yunus.md}
 ---
 ## Overview
-Surayj ibn Yunus ibn Ibrahim, the imam, exemplar and hafiz Abu al-Harith al-Marwazi then of Baghdad; he narrated from Isma'il ibn Ja'far, Hushaym ibn Bashir, 'Abbad ibn 'Abbad, Yusuf ibn al-Majishun and their peers, while Muslim, al-Bukhari through intermediaries, al-Nasa'i, Baqi ibn Makhlad, Abu Zur'a, Abu'l-Qasim al-Baghawi and many others narrated from him. Ahmad ibn Hanbal called him "a man of good," and Salih Jazara "most trustworthy, a worshipper." {cite:siyar-alam-nubala-ideas-house p.1771}
+Surayj ibn Yunus ibn Ibrahim, imam, model, dan penghafal Abu al-Harith al-Marwazi pada masa itu di Baghdad; ia menceritakan dari Ismail ibn Ja'far, Hishaym ibn al-Bashir, Abd ibn 'Abbad, Yusuf ibn al-Mujashin, dan sejenisnya, sementara Muslim dan Bukhari menceritakan darinya melalui perantara al-Nasa'i, Baqi ibn Mukhlad, Abu al-Zawra, Abu al-Qasim al-Baqawi, dan banyak lainnya. Ahmad ibn Hanbal menggambarkannya sebagai "orang yang benar," dan pembantai yang benar itu "dapat dipercaya dan taat." {cite:siyar-alam-nubala-ideas-house p.1771}
 
-## Standing
-Al-Dhahabi says Surayj was one of the worshipful imams, a man of spiritual states and a head of the Sunna. Al-Bukhari dates his death to Rabi' I, 235 AH. {cite:siyar-alam-nubala-ideas-house p.1771}
+## Situasi
+Al-Dhahabi mengatakan bahwa Al-Sarij adalah salah satu Imam yang taat, seorang tokoh spiritual, dan kepala Sunnah. Al-Bukhari memperkirakan kematiannya adalah Rabi' al-Awwal pada tahun 235 H. {cite:siyar-alam-nubala-ideas-house p.1771}

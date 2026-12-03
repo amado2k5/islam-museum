@@ -2,17 +2,18 @@
 id: work/dalail-al-nubuwwa-bayhaqi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/dalail-al-nubuwwa-bayhaqi.md}
 ---
 
-## Summary
-Dalail al-Nubuwwa is one of the works of the Shafi'i hadith master Abu Bakr al-Bayhaqi of Nishapur (d. 458 AH). Al-Subki lists it in his Tabaqat among al-Bayhaqi's compositions, of which he wrote: "as for the Book of Creed, the Book of the Proofs of Prophethood, the Book of the Branches of Faith, the Book of the Merits of al-Shafi'i and the Great Book of Prayers — I swear that not one of them has its like" {cite:tabaqat-shafiiyya-subki p.13}.
+## Ringkasan
+Dala'il al-Nubuwwah dari karya Abu Bakr al-Bayhaqi al-Nisaburi (wafat 458 H), ulama hafiz Shafi'i; al-Subki menyebutkannya dalam Tabaqat-nya di antara Tananiq al-Bayhaqi al-Bayhaqi, di mana ia berkata: "Adapun Kitab Iman, Kitab Dala'il al-Nubuwwah, Kitab Shu'ab al-Iman, Kitab Kebajikan al-Shafi'i, dan Kitab Doa Agung, saya bersumpah tidak ada satupun yang memiliki padanan." {cite:tabaqat-shafiiyya-subki p.13}.
 
-## Its standing among the scholars
-Al-Bayhaqi's compositions, in al-Subki's report, reached a thousand booklets unmatched by anyone; and al-Dhahabi — as transmitted there — held that al-Bayhaqi's hadith range was not vast but blessed in its yield through his skill, and that Imam al-Haramayn said: "every Shafi'i owes a debt to al-Shafi'i, except al-Bayhaqi — it is al-Shafi'i who owes him, for his works defending his school and his pronouncements" {cite:tabaqat-shafiiyya-subki p.13}.
+## Statusnya di kalangan para cendekiawan
+Komposisi Al-Bayhaqi mencapai seribu jilid yang belum pernah ditandingi oleh siapa pun. Al-Dhahabi menganggap — seperti yang dilaporkan — bahwa lingkaran hadits Al-Bayhaqi tidak besar, melainkan diberkati dalam riwayatnya karena penanganannya yang sangat baik, dan bahwa Imam al-Haramayn berkata: "Tidak ada Shafi'i kecuali Al-Bayhaqi memiliki kebaikan di lehernya selain Al-Bayhaqi, karena ia memiliki keistimewaan atas Al-Shafi'i atas tulisannya yang mendukung aliran dan pernyataannya." {cite:tabaqat-shafiiyya-subki p.13}.
 
-## For young visitors
-Dalail al-Nubuwwa is a book in which al-Bayhaqi gathered the reports showing the prophethood of Muhammad and its signs.
+## Untuk pengunjung muda
+Dala'il al-Nubuwwwah adalah sebuah kitab di mana al-Bayhaqi mengumpulkan laporan yang menunjukkan kenabian Muhammad dan tanda-tandanya.
 
-## Research notes
-- Text from al-Subki's Tabaqat al-Shafi'iyya al-Kubra (harvest copy AAlexandrina-150846), pp. 12-14, the al-Bayhaqi tarjama; the card's claim of a seven-part internal division awaits confirmation from the book's own text (the extraction `seerah/dalail-nubuwwa-bayhaqi/311Pdf219` is on the drive, not yet reviewed).
+## Catatan untuk Peneliti
+- Teks dari Kelas Syafi'i utama oleh Al-Subki (salinan Al-Hasad AAlexandrina-150846) hlm. 12-14 — Biografi Al-Bayhaqi; pembagian internal buku menjadi tujuh bagian Kartu ini memerlukan autentikasi dari teks buku itu sendiri (diekstrak) `seerah/dalail-nubuwwa-bayhaqi/311Pdf219` Sudah ada di disc dan belum direview).

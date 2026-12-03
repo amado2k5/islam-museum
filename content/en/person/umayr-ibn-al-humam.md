@@ -2,16 +2,19 @@
 id: person/umayr-ibn-al-humam
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umayr-ibn-al-humam.md}
 ---
 
-## Summary
-Umayr ibn al-Humam al-Ansari al-Khazraji, one of the martyrs of [[event/battle-of-badr|Badr]]. {cite:sahih-muslim}.
+## Ringkasan
+Umair ibn al-Hammam al-Ansari al-Khazraji, salah satu martir [[event/battle-of-badr|Badr]] {cite:sahih-muslim}.
 
-## His part at Badr
-When the Prophet urged the Muslims to fight and said, “Rise up to a Garden as wide as the heavens and the earth,” Umayr said, “Bakh, bakh!” (an exclamation of delight). He was asked what had made him say this. He replied, “No, by God, O Messenger of God, only the hope that I may be one of its people.” The Prophet said, “You are indeed one of its people.” {cite:sahih-muslim} {cite:mubarakpuri-raheeq p.218}.
+## Adegannya di Badr
+Ketika Nabi menghasut umat Muslim untuk berjuang dan berkata, "Naiklah ke surga seluas langit dan bumi," Umair berkata: "Pujilah itu." Ketika ditanya apa yang membuatnya mengatakannya, ia berkata: "Demi Allah, wahai Rasulullah, aku hanya berharap berada di antara umatnya." Ia berkata: "Memang, engkau berada di antara umatnya." {cite:sahih-muslim} {cite:mubarakpuri-raheeq p.218}.
 
-He took some dates from his quiver and began to eat them. Then he said, “If I live until I finish these dates, that would be a long life.” He threw away the dates he had and fought until he was killed. {cite:mubarakpuri-raheeq p.218}.
+Dia mengambil kurma dari tanduknya dan mulai memakannya, lalu berkata: Jika aku hidup sampai aku makan kurma itu, itu untuk umur panjang; maka dia membuang kurma yang dia miliki dan bertarung sampai dia terbunuh. {cite:mubarakpuri-raheeq p.218}.
 
-## At Badr (The Sealed Nectar p.218)
-When the Prophet told the Muslims to rise up to a Paradise as wide as the heavens and the earth, he said, “Bakh, bakh!” The Prophet asked him, and he said that he hoped to be one of its people. The Prophet said that he was one of them. He ate some dates he had with him, and then he fought until he was killed. ([[event/badr-battle-day|the Day of Badr]]) {cite:mubarakpuri-raheeq p.218}.
+
+
+## Dalam Badr (Al-Raheeq Al-Maktoum, hlm. 218)
+Ketika Nabi berkata kepada umat Muslim, 'Naiklah ke surga seluas langit dan bumi,' ia berkata: 'Tiuplah, tiup.' Nabi bertanya kepadanya, dan ia berkata ia berharap berada di antara umat di sana. Nabi berkata bahwa ia adalah salah satu dari mereka. Ia makan kurma yang bersamanya, lalu bertarung sampai ia terbunuh ([[event/badr-battle-day|Hari Badr]]) {cite:mubarakpuri-raheeq p.218}.

@@ -2,10 +2,11 @@
 id: concept/al-ikhtilaj
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-ikhtilaj.md}
 ---
-## Its definition and proofs
-Ikhtilaj is a muscular motion, and the adjoining skin may move with it; it is from a thick blowing wind. The proof that it is from wind is the quickness of its dissolution, that it occurs only in cold bodies, cold teeth and on drinking cold things, and that warmers and penetration calm it; the proof that it is thick is that it does not dissolve except by moving the organ {cite:canon-ibn-sina-print-v2 p.160}
+## Definisi dan buktinya
+Pencampuran adalah gerakan otot, dan kulit di sekitarnya dapat bergerak bersamanya; ini terjadi akibat angin yang kuat. Bukti bahwa itu adalah angin adalah pelarutan cepatnya, dan hanya terjadi pada tubuh dingin, gigi dingin, dan saat meminum benda dingin, dan kehangatan serta penetrasi itu menenangkannya; bukti ketebalannya adalah bahwa angin hanya meleleh dengan menggerakkan organ {cite:canon-ibn-sina-print-v2 p.160}
 
-## Its muscular seat
-The proof that it is muscular, fleshy and nervous is that what is very soft, like the brain, does not develop it, nor does what is hard, like bone; it befalls mostly what is midway between hardness and softness {cite:canon-ibn-sina-print-v2 p.160}
+## Kursi kuatnya
+Bukti bahwa otak itu berotot, berdaging, dan gugup adalah bahwa apa yang sangat lunak, seperti otak, tidak berkembang, begitu juga sesuatu yang keras seperti tulang; sebaliknya, sering memengaruhi sesuatu antara kekerasan dan kelembutan {cite:canon-ibn-sina-print-v2 p.160}

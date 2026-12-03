@@ -2,19 +2,20 @@
 id: person/abu-ubayd-al-qasim-ibn-sallam
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-ubayd-al-qasim-ibn-sallam.md}
 ---
 ## Summary
-Abu Ubayd al-Qasim ibn Sallam is a transmitter whose name appears in al-Baladhuri's "Futuh al-Buldan." {cite:futuh-buldan-maarif-1407 p.332}
+Abu Ubaid al-Qasim ibn Salam Raw narrates his name in the book 'Futuh al-Buldan' by al-Baladhuri. {cite:futuh-buldan-maarif-1407 p.332}
 
-## In Futuh al-Buldan
-In the chapter on the truce with Nubia, al-Baladhuri reports: "Abu Ubayd al-Qasim ibn Sallam related to us from Abd Allah ibn Salih from Ibn Lahi'a from Yazid ibn Abi Habib." He also relates from him, from al-Layth ibn Sa'd, concerning the peace and the purchase of their slaves. {cite:futuh-buldan-maarif-1407 p.332}
+## In the conquests of countries
+Al-Baladhuri says in the chapter on the Nubian truce: Abu Ubayd al-Qasim ibn Salam narrated to us from Abdullah ibn Salih from Ibn Lahi'ah from Yazid ibn Abi Habib. It is also transmitted from him from al-Layth ibn Sa'd regarding the treaty and the purchase of their slaves. {cite:futuh-buldan-maarif-1407 p.332}
 
-## His death and his book
-Al-Shirazi says he died in Mecca in 224 AH at the age of sixty-seven. {cite:tabaqat-fuqaha-abbas-1981 p.49} His birth year (157 AH) is reckoned from that and is not stated in the source. The museum's data attribute to him [[work/al-amthal-al-saira|Al-Amthal al-Sa'ira]], on the authority of {cite:kashf-zunun-furqan}.
+## His Death and Book
+Al-Shirazi mentions that he died in 224 AH in Mecca at the age of sixty-seven. {cite:tabaqat-fuqaha-abbas-1981 p.49} His year of birth (157 AH) is counted from that and not explicitly stated. The museum's data are attributed to him [[work/al-amthal-al-saira|Walking Proverbs]] Based on {cite:kashf-zunun-furqan}.
 
-## In Tarikh Baghdad
+## In the History of Baghdad
 
-Al-Khatib says that he was born in Herat, and that his father Sallam was a Roman slave of a man from there who served the Azd. He sought knowledge, heard hadith, studied literature, and looked into jurisprudence. He heard from Isma'il ibn Ja'far, Shurayk, Isma'il ibn Ayyash, Hushaym ibn Bashir, Sufyan ibn Uyayna, Isma'il ibn Ulayya, Yazid ibn Harun, Yahya ibn Sa'id al-Qattan, Hajjaj ibn Muhammad, Abd al-Rahman ibn Mahdi, Abu Bakr ibn Ayyash, Ishaq al-Azraq and others. Al-Saghani, Abu Bakr ibn Abi al-Dunya, al-Harith ibn Abi Usama, al-Baghawi and others transmitted from him {cite:tarikh-baghdad-khatib j.10 p.403}.
+Al-Khatib mentions that he was born in Hara, and his father Salam was a Roman slave to a man from its people who governed the Azd. He sought knowledge, heard hadith, studied literature, and studied jurisprudence. He heard from Ismail ibn Ja'far, Sharik, Ismail ibn Ayyash, Hushaym ibn Bashir, Sufyan ibn 'Uyaynah, Ismail ibn 'Ulayyah, Yazid ibn Harun, Yahya ibn Sa'id al-Qattan, Hajjaj ibn Muhammad, Abd al-Rahman ibn Mahdi, Abu Bakr ibn Ayyash, Ishaq al-Azraq, and others. Al-Saghani, Abu Bakr ibn Abi Dunya, Al-Harith ibn Abi Usama, Al-Baghawi, and others narrated from him {cite:tarikh-baghdad-khatib j.10 p.403}.
 
-He stayed in Baghdad for a time, serving as tutor to the family of Harun, and later moved into the circle of Abd Allah ibn Tahir. He held the judgeship of Tartus, went out to Mecca in 224 AH, and lived there until he died. The grammarian Abd Allah ibn Ja'far ibn Darustawayh said that among those who had gathered many branches of knowledge and written books on every field of learning and literature, the most prolific and renowned was Abu Ubayd al-Qasim ibn Sallam. People transmitted some twenty-odd of his works, on the Qur'an, jurisprudence, strange hadith, the classified strange words, proverbs, the meanings of poetry and more. Whenever he wrote a book he dedicated it to Abd Allah ibn Tahir, who would send him a considerable sum of money in appreciation {cite:tarikh-baghdad-khatib j.10 p.403-404}.
+He stayed in Baghdad for a while, serving as a mentor to the family of Aaron, then settled in the district of Abdullah ibn Tahir, appointed judge of Tartus, and left for Mecca in the year 224 AH, where he lived until he died. Abdullah ibn Ja'far ibn Darstowayh, the grammarian, said: The one who collected various branches of knowledge and compiled books in every field of science and literature, and more, the most famous was Abu Ubaid al-Qasim ibn Salam. People narrated from his authored books about twenty-two books on the Qur'an, jurisprudence, rare hadith, rare works, proverbs, meanings of poetry, and others. When he wrote a book, he would gift it to Abdullah ibn Tahir, bringing him considerable wealth in appreciation of that {cite:tarikh-baghdad-khatib j.10 p.403-404}.

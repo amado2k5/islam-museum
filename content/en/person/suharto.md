@@ -2,32 +2,33 @@
 id: person/suharto
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/suharto.md}
 ---
-## Summary
-Suharto (8 June 1921 – 27 January 2008) was an Indonesian military officer and politician who served as the second and longest-serving president of Indonesia, from 1967 to 1998. Born at Kemusuk near Yogyakarta to Javanese Muslim parents, he rose through the army, took power after the events of 1965, and ruled under his "New Order" until the Asian financial crisis forced his resignation in May 1998. {cite:wikipedia-suharto-en}
+## Ringkasan
+Suharto (8 Juni 1921 – 27 Januari 2008) adalah seorang militer dan politisi Indonesia yang merupakan presiden Indonesia kedua sekaligus terlama, dari tahun 1967 hingga 1998. Ia lahir di Kimyusuk dekat Yogyakarta dari orang tua Muslim Jawa, naik pangkat di militer, mengambil alih kekuasaan setelah peristiwa tahun 1965, dan memerintah di bawah rezim 'Tatanan Baru' hingga krisis keuangan Asia memaksanya mengundurkan diri pada Mei 1998. {cite:wikipedia-suharto-en}
 
-## Early life
-He was born in a plaited-bamboo-walled house in the hamlet of Kemusuk, part of the village of Godean, fifteen kilometres west of Yogyakarta — the English article's infobox gives Bantul, the regency containing Kemusuk. His father, Kertosudiro, was a village irrigation official; his mother, Sukirah, was a local woman distantly related to Hamengkubuwono V. His parents divorced early, and he was raised in turns by his paternal great-aunt, by his mother and stepfather in Kemusuk, and by his father's sister's family at Wuryantoro. While living with a relative at Wonogiri he became acquainted with Darjatmo, a dukun — a practitioner of Javanese mystical arts and faith healing — an experience the article says deeply affected him. He studied at a Muhammadiyah middle school in Yogyakarta until 1938, worked briefly as a bank clerk, and joined the Royal Netherlands East Indies Army in June 1940. {cite:wikipedia-suharto-en}
+## Asal Usul
+Ia lahir di sebuah rumah bambu yang dikepang di desa kecil Kimyusuk, bagian dari desa Godian, lima belas kilometer sebelah barat Yogyakarta; kotak info artikel dalam bahasa Inggris diberikan Pantol, provinsi yang mencakup Kimyeosuk. Ayahnya, Kirtusudero, adalah seorang pejabat irigasi pedesaan, dan ibunya, Sukirah, adalah wanita lokal yang sangat terkait dengan Hamingkubuno V. Orang tuanya berpisah sejak dini, sehingga ia dibesarkan secara bergantian oleh bibi dari pihak ayah, lalu oleh ibu dan suaminya di Kimyusuk, dan akhirnya oleh keluarga saudara perempuan dari pihak ayahnya di Wuriyantoro. Saat tinggal bersama kerabat di Wunogiri, ia bertemu Dargatumo, Dokon, yang mempraktikkan seni spiritual dan terapi iman Jawa, sebuah pengalaman yang menurut artikel tersebut sangat memengaruhinya. Ia belajar di Sekolah Menengah Muhammadiyah di Yogyakarta hingga tahun 1938, bekerja sebentar sebagai pegawai bank, dan bergabung dengan Angkatan Darat Hindia Belanda pada Juni 1940. {cite:wikipedia-suharto-en}
 
-## Military career
-After the Dutch surrender in 1942 he joined the Japanese-organised police and then the PETA militia, training as a platoon and then company commander. In the Indonesian National Revolution he commanded republican units around Yogyakarta, Magelang and Semarang and rose steadily; by independence he was a respected field commander, and in 1961 he took command of the Army Strategic Reserve (Kostrad). When an attempted coup was launched on 30 September–1 October 1965, Suharto-led troops countered it, and the army then carried out a nationwide anti-communist purge. {cite:wikipedia-suharto-en}
+## Pawai militer
+Setelah Belanda menyerah pada tahun 1942, ia bergabung dengan polisi yang diorganisasi oleh Jepang dan kemudian bergabung dengan milisi Beta, berlatih sebagai peleton dan kemudian komandan kompi. Dalam Revolusi Nasional Indonesia, ia memimpin unit republik di sekitar Yogyakarta, Magyelang, dan Semarang, dan terus naik daun; pada kemerdekaan, ia menjadi komandan lapangan yang dihormati, dan pada tahun 1961 ia mengambil alih komando cadangan strategis tentara (Kustrad). Ketika upaya kudeta terjadi dari 30 September hingga 1 Oktober 1965, pasukan yang dipimpin Suharto berhasil menangkisnya, dan tentara kemudian melakukan pembersihan anti-komunis di seluruh negeri. {cite:wikipedia-suharto-en}
 
-## Presidency: the New Order
-In March 1967 the People's Consultative Assembly appointed Suharto acting president, and he was appointed president the following year. His "New Order" built a strong, centralised government dominated by the military. His economic advisers' free-market policies ended the hyperinflation he inherited, and Indonesia then saw rapid industrialisation and sustained growth of around seven per cent a year, improved education and rice self-sufficiency, for which the FAO awarded him the Ceres Medal in 1986; the Assembly named him "Father of Development" in 1982. In 1975 he ordered the invasion of East Timor, followed by a twenty-three-year occupation. Critics, including international observers cited in the article, describe his thirty-one-year rule as one of the most brutal and corrupt dictatorships of the twentieth century, citing the mass killings that brought him to power and the persecution that followed. {cite:wikipedia-suharto-en}
+## Kepresidenan: Tatanan Baru
+Pada Maret 1967, Dewan Rakyat Konsultatif mengangkatnya sebagai presiden sementara, dan ia diangkat sebagai presiden tahun berikutnya. "Rezim barunya" membangun pemerintahan yang kuat dan terpusat yang didominasi oleh militer. Kebijakan pasar bebas dari penasihat ekonominya mengakhiri inflasi yang merajalela yang ia warisi, dan Indonesia menyaksikan industrialisasi pesat, pertumbuhan berkelanjutan sekitar tujuh persen per tahun, peningkatan pendidikan, dan swasembada padi. FAO menganugerahkan Medali CERES kepadanya pada tahun 1986; dewan menobatkannya sebagai "Bapak Pembangunan" pada tahun 1982. Pada tahun 1975, ia memerintahkan invasi ke Timor Timur, yang diikuti oleh pendudukan selama dua puluh tiga tahun. Para kritikus, termasuk pengamat internasional yang dikutip dalam artikel tersebut, menggambarkan pemerintahannya selama tiga puluh satu tahun sebagai salah satu kediktatoran paling brutal dan korup di abad kedua puluh, dengan menyebut pembantaian massal yang membawanya ke tampuk kekuasaan dan penganiayaan yang menyusul. {cite:wikipedia-suharto-en}
 
-## Resignation and death
-By the 1990s his regime's authoritarianism and widespread corruption had fuelled public dissatisfaction, which broke open in the Asian financial crisis of 1997. Under immense pressure he resigned in May 1998, after more than three decades in power. He died at Jakarta on 27 January 2008 and received a state military funeral; the government declared a week of national mourning. His resting place is Astana Giribangun. {cite:wikipedia-suharto-en}
+## Pengunduran diri dan kematian
+Pada tahun 1990-an, tirani dan korupsi yang meluas di rezimnya memicu kebencian publik yang meletus selama krisis keuangan Asia tahun 1997. Di bawah tekanan besar, ia mengundurkan diri pada Mei 1998, setelah lebih dari tiga dekade berkuasa. Ia meninggal di Jakarta pada 27 Januari 2008, dan diberikan pemakaman militer resmi; pemerintah menetapkan minggu berkabung nasional. Tempat peristirahatannya adalah Astana Giribangon. {cite:wikipedia-suharto-en}
 
-## The Hajj and his name
-After completing the Hajj in 1991, Suharto was given the Islamic name "Mohammad" by King Fahd of Saudi Arabia, and throughout the 1990s until his death he used the name "Haji Mohammad Suharto". {cite:wikipedia-suharto-en}
+## Haji dan namanya
+Setelah menyelesaikan Haji pada tahun 1991, Raja Fahd dari Arab Saudi memberinya nama Islam 'Mohammed,' dan ia menggunakan nama 'Haji Mohammed Suharto' sepanjang tahun 1990-an hingga wafatnya. {cite:wikipedia-suharto-en}
 
-## Faith record
-No source read for this record names a school for Suharto in its text. Wikidata's structured religion claim is Sunni Islam, the Arabic article's infobox gives Islam generically, and the Arabic and Urdu categories file him under Sunni Muslims — one structured family of values and filings, not texts. The English article describes his parents as Javanese Muslims, his childhood acquaintance with a dukun, and his 1991 Hajj and the name he received there; background, childhood environment and a public act are none of them an attestation of a school. His faith is therefore recorded as unknown, with the structured value preserved in the data file. {cite:wikipedia-suharto-en} {cite:wikipedia-suharto-ar} {cite:wikipedia-suharto-ur} {cite:wikidata-suharto}
+## Register Iman
+Tidak ada sumber yang membaca catatan ini yang menyebutkan doktrin Suharto dalam teksnya. Nilai agama terorganisir di Wikidata adalah "Islam Sunni," dan infobox artikel Arab secara umum menyebutkan "Islam", dan kategori artikel Arab dan Urdu mengklasifikasikannya sebagai "Muslim Sunni," yang merupakan satu keluarga terorganisir dari nilai dan klasifikasi, bukan teks. Artikel berbahasa Inggris menggambarkan orang tuanya sebagai Muslim Jawa, memperkenalkannya pada Doukun saat masa kecilnya, ziarah tahun 1991, dan nama yang diterimanya di sana; latar belakang, lingkungan masa kecilnya, dan perilaku umumnya bukanlah salah satu dari kesaksian tersebut tentang sebuah sekte. Oleh karena itu, imannya dicatat secara anonim, dengan nilai terorganisir yang disimpan dalam file data. {cite:wikipedia-suharto-en} {cite:wikipedia-suharto-ar} {cite:wikipedia-suharto-ur} {cite:wikidata-suharto}
 
 ## Personal life
-He was married to Siti Hartinah from 1947 until her death in 1996, and had six children. {cite:wikipedia-suharto-en}
+Ia menikah dengan Seti Hartinah dari tahun 1947 hingga kematiannya pada tahun 1996, dan mereka memiliki enam anak. {cite:wikipedia-suharto-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Setiap ulasan artikel ini memberi tanggal dan menyebutkan sumber yang mengubah setiap peristiwa.

@@ -2,32 +2,33 @@
 id: person/kurmanjan-datka
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kurmanjan-datka.md}
 ---
 
-# Kurmanjan Datka
+# Qarmanjan Datqa
 
-Kurmanjan Datka (22 May 1811 – 1 February 1907), born Kurmanjan Mamatbay kyzy, was a Kyrgyz stateswoman who ruled the Alai Kyrgyz and is remembered as the "Queen of Alai", the "Queen of the South" and the "Mother of the Nation" {cite:wikipedia-kurmanjan-datka-en}.
+Qarmanjan Datka (22 Mei 1811 – 1 Februari 1907) lahir dengan nama Qarmanjan Mamatbay Qizi, seorang wanita negara Kyrgyz yang memerintah Kyrgyz Alai, dikenal sebagai "Ratu Alay," "Ratu Selatan," dan "Ibu Bangsa." {cite:wikipedia-kurmanjan-datka-en}.
 
-## Early life and marriage
+## Masa kecilnya dan pernikahannya
 
-She was born into a wealthy family of the Mungush clan in the Osh region of the Khanate of Kokand {cite:wikipedia-kurmanjan-datka-en}. At eighteen she was to be married to a man she had never seen; on meeting him at the wedding she broke with tradition, fled first toward China, and finally stayed with her father Mamatbay {cite:wikipedia-kurmanjan-datka-en}. In 1832 Alimbek, the feudal lord who had taken the title Datka and ruled all the Kyrgyz of the Alai, married her {cite:wikipedia-kurmanjan-datka-en}.
+Ia lahir dari keluarga kaya dari klan Mongosh di wilayah Osh, Khanat Khokent. {cite:wikipedia-kurmanjan-datka-en}. Pada usia delapan belas tahun, ia dijadwalkan menikah dengan pria yang belum pernah ia lihat sebelumnya; ketika bertemu pada hari pernikahan, ia melanggar tradisi dan pertama-tama melarikan diri ke Tiongkok, lalu memutuskan untuk tinggal bersama ayahnya, Mamatbay. {cite:wikipedia-kurmanjan-datka-en}. Pada tahun 1832, Alimbek menikahinya, penguasa feodal yang mengambil gelar 'Datka' dan memerintah seluruh Alai Kirgizz {cite:wikipedia-kurmanjan-datka-en}.
 
-## Rule of the Alai
+## Pemerintahannya untuk para dewa
 
-Alimbek, an instrumental politician in the decaying Kokand khanate, was murdered in a palace coup in 1862. His widow was recognised by the khans of Bukhara and Kokand as ruler of the Alai and given the title Datka herself {cite:wikipedia-kurmanjan-datka-en}. She held the Alai until 1876, when the region was annexed by the Russian Empire; recognising the futility of resistance, she persuaded her people to accept Russian overlordship {cite:wikipedia-kurmanjan-datka-en} {cite:wikipedia-kurmanjan-datka-ky}.
+Alimbek adalah seorang politisi berpengaruh di Khanat Khokand yang sedang runtuh dan tewas dalam kudeta istana pada tahun 1862. Khan Bukhara dan Khokand mengakui jandanya sebagai penguasa Alai dan memberinya gelar 'Datqa' sendiri {cite:wikipedia-kurmanjan-datka-en}. Wilayah ini tetap berada di panji hingga tahun 1876, ketika Kekaisaran Rusia menganeksasi wilayah tersebut; menyadari sia-sia perlawanan, mereka meyakinkan rakyatnya untuk menerima kedaulatan Rusia {cite:wikipedia-kurmanjan-datka-en} {cite:wikipedia-kurmanjan-datka-ky}.
 
-In 1893 two of her sons and two grandsons were charged with contraband trade and murdering customs officials. When her favourite son Kamchibek was sentenced to death, she refused her followers' urging to attempt a rescue, saying she would not let her private hopes cause suffering for her people, and she attended his public execution in 1895; the others were exiled to Siberia, and she retired from public life {cite:wikipedia-kurmanjan-datka-en}.
+Pada tahun 1893, dua putra dan dua cucunya dituduh menyelundupkan dan membunuh petugas bea cukai. Ketika putranya, mendiang Kamchepek, dijatuhi hukuman mati, ia menolak desakan para pengikutnya untuk menyelamatkannya, mengatakan bahwa ia tidak akan membiarkan harapannya sendiri menyebabkan penderitaan rakyatnya. Ia menghadiri eksekusi publik Kamchepek pada tahun 1895; yang lain mengasingkannya ke Siberia, dan ia pensiun dari kehidupan publik {cite:wikipedia-kurmanjan-datka-en}.
 
-## Last years and legacy
+## Tahun-tahun Akhir dan Warisan Hidupnya
 
-In retirement at Mady she received a gold watch from the emperor Nicholas II, and in 1906 the Finnish officer Carl Gustaf Emil Mannerheim, then a colonel in Russian service, visited and photographed her {cite:wikipedia-kurmanjan-datka-en}. She died at Mady on 1 February 1907, aged over ninety-five, and was buried at Osh beside her son Kamchibek {cite:wikipedia-kurmanjan-datka-en} {cite:wikipedia-kurmanjan-datka-ru}. Her portrait appears on the Kyrgyz 50 som banknote; monuments and streets in Bishkek and Osh bear her name, the year 2011 was declared hers in Kyrgyzstan, and the 2014 epic film Kurmanjan Datka: Queen of the Mountains tells her life {cite:wikipedia-kurmanjan-datka-en}.
+Dalam masa penyendiriannya di Maddy, ia menerima jam tangan emas dari Kaisar Nicholas II, dan pada tahun 1906, ia dikunjungi oleh perwira Finlandia Carl Gustav Emil Mannerheim, yang merupakan kolonel dalam dinas Rusia, dan memotretnya {cite:wikipedia-kurmanjan-datka-en}. Ia meninggal di Madi pada 1 Februari 1907, pada usia sembilan puluh lima tahun, dan dimakamkan di Osh di sebelah putranya Kamčibek {cite:wikipedia-kurmanjan-datka-en} {cite:wikipedia-kurmanjan-datka-ru}. Gambarnya muncul di lembar lima puluh Suma Kyrgyz; ia memuat monumen dan jalanan Bishkek dan Osh dengan namanya. Ia menyatakan tahunnya di Kyrgyzstan pada 2011, dan film epik tahun 2014 "Qarmangan Datka: Queen of the Mountains" menceritakan kisah hidupnya {cite:wikipedia-kurmanjan-datka-en}.
 
-## Faith
+## Imannya
 
-The only school statement for Kurmanjan in any edition read stands in the Russian article's infobox — Sunni Islam — an infobox field referenced to no text; the Russian text itself calls her only a Muslim woman, the Uzbek article's infobox gives Islam in general, the English article names no religion in its text, and the Kyrgyz article and Wikidata carry no religion value at all {cite:wikipedia-kurmanjan-datka-ru} {cite:wikipedia-kurmanjan-datka-uz} {cite:wikipedia-kurmanjan-datka-en} {cite:wikidata-kurmanjan-datka}. Her rule, her diplomacy and her family's story are acts and milieu, not attestations. Her faith segment is therefore recorded as unknown, flagged, with the Sunni infobox reading preserved in the record's note.
+Satu-satunya tempat yang menyebut sekte Kurmanjan dalam edisi yang mudah dibaca adalah infobox artikel Rusia — Sunni Islam — yang merupakan kolom kotak yang tidak didasarkan pada teks; artikel Rusia sendiri menggambarkannya sebagai umumnya Muslim, infobox artikel Uzbek menyebutkan Islam secara umum, teks artikel bahasa Inggris tidak menyebutkan agama apapun, dan tidak ada nilai agama dalam artikel Kirgizz atau di Wikidata sama sekali {cite:wikipedia-kurmanjan-datka-ru} {cite:wikipedia-kurmanjan-datka-uz} {cite:wikipedia-kurmanjan-datka-en} {cite:wikidata-kurmanjan-datka}. Adapun penilaian, diplomasi, dan kisah keluarganya, itu adalah tindakan dan lingkungan, bukan kesaksian. Oleh karena itu, dia mencatat kepercayaannya sebagai 'tidak diketahui' dengan peringatan, dan menghafal membaca Kotak Informasi Sunni dalam catatan catatannya.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

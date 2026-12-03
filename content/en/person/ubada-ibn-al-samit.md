@@ -2,19 +2,23 @@
 id: person/ubada-ibn-al-samit
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ubada-ibn-al-samit.md}
 ---
-Abu al-Walid Ubada ibn al-Samit ibn Qays al-Ansari al-Khazraji, one of the chiefs and great jurists of Banu Awf, among the first of Yathrib's people to pledge to the Prophet. {cite:mubarakpuri-raheeq}
+Abu al-Walid Ubadah ibn al-Samit ibn Qays al-Ansari al-Khazraji adalah salah satu pemimpin dan ahli hukum terkemuka Banu Awf serta salah satu yang paling awal mengikrarkan kesetiaan kepada Nabi oleh masyarakat Yathrib. {cite:mubarakpuri-raheeq}
 
-He witnessed the first pledge of Aqaba among twelve men, and is the narrator of its text in the two Sahihs; then he witnessed the second Aqaba as the naqib of his people Banu Awf ibn al-Khazraj. {cite:sahih-al-bukhari}
+Ia menyaksikan ikrar pertama Aqabah bersama dua belas orang, dan ia menceritakan teksnya dalam dua Sahih; kemudian ia menyaksikan Aqabah kedua dan menjadi pemimpin sukunya, Banu Awf ibn al-Khazraj. {cite:sahih-al-bukhari}
 
-He witnessed Badr, Uhud and all the campaigns with the Messenger of God, was one of those who collected the Qur'an in the Prophet's life, then Umar ibn al-Khattab sent him to Syria as teacher and judge; he died at al-Ramla or Bayt al-Maqdis in Mu'awiya's caliphate at about seventy-two. {cite:mubarakpuri-raheeq}
+Ia menyaksikan Badr, Uhud, dan semua pertempuran dengan Rasulullah. Ia adalah salah satu yang menyusun Al-Qur'an selama masa hidup Nabi. Kemudian, Umar ibn Al-Khattab mengirimnya ke Levant sebagai guru dan hakim, dan ia wafat di Ramla atau Bayt al-Maqdis selama kekhalifahan Muawiyah pada usia sekitar tujuh puluh dua tahun. {cite:mubarakpuri-raheeq}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyatakan bahwa kunya beliau adalah Abu al-Walid, bahwa ia adalah seorang Ansari Khazraj dan salah satu pemimpin di Aqaba, bahwa Nabi adalah saudara di antara ia dan Abu Murtad al-Ghanawi, dan bahwa ia menyaksikan semua kejadian setelah Badr, dan kematiannya diperkirakan pada tahun 34 {cite:islamenc 108/10205}.
 
 ## For Sprouts
-Ubada ibn al-Samit was one of the first people of Medina to believe in the Prophet, and one of the leaders and scholars of his clan Banu Awf. He witnessed both pledges of Aqaba and the battles of Badr and Uhud, and was among those who gathered the Qur'an in the Prophet's lifetime. Umar ibn al-Khattab sent him to Syria as a teacher and judge; he died there at about seventy-two.
+Ubadah ibn al-Samit berasal dari Madinah dan termasuk yang paling awal meyakini Nabi. Ia termasuk di antara pemimpin sukunya, Banu Awf, dan di antara para ulama mereka. Ia menyaksikan janji Aqabah, Badr, dan Uhud, serta termasuk di antara mereka yang menyusun Al-Qur'an selama masa hidup Nabi. Umar ibn al-Khattab mengirimnya ke Levant sebagai guru dan hakim, dan ia wafat di sana pada usia sekitar tujuh puluh dua tahun.
 
 ## For Explorers
-Ubada ibn al-Samit al-Ansari al-Khazraji was one of the chiefs and great jurists of Banu Awf and among the first of Yathrib to pledge to the Prophet. He witnessed the first pledge of Aqaba with twelve men and is the narrator of its wording in the two Sahihs; he then witnessed the second pledge as his people's headman. He was at Badr, Uhud and every scene with the Prophet, and was among those who gathered the Qur'an in his lifetime. Umar sent him to Syria as teacher and judge; he died at Ramla or Jerusalem under Mu'awiya, at about seventy-two.
+Ubadah ibn al-Samit al-Ansari al-Khazraji adalah salah satu pemimpin dan ahli hukum terkemuka Banu Awf, dan termasuk yang pertama mengucapkan sumpah setia kepada Nabi dari masyarakat Yathrib. Ia menyaksikan ikrar pertama al-'Aqabah bersama dua belas orang, dan ia menceritakan teksnya dalam dua Sahih, kemudian menyaksikan al-'Aqabah kedua sebagai pemimpin kaumnya. Ia menyaksikan Badr, Uhud, dan pertempuran lain dengan Nabi, dan termasuk di antara mereka yang menyusun Al-Qur'an selama hidupnya. Umar ibn al-Khattab mengirimnya ke Levant sebagai guru dan hakim, dan ia wafat di Ramla atau Bayt al-Maqdis selama kekhalifahan Muawiya sekitar tujuh puluh dua tahun.
 
 ## For Scholars
-Abu al-Walid Ubada ibn al-Samit ibn Qays al-Ansari al-Khazraji was one of the chiefs and great jurists of Banu Awf and among the first of Yathrib to pledge to the Prophet. He attended the first Aqaba pledge with twelve men — he narrates its wording in the two Sahihs — then the second as naqib of Banu Awf; he witnessed Badr, Uhud and every scene with the Prophet, and was among those who gathered the Qur'an in his lifetime. Under Umar he was sent to Syria as teacher and judge and settled there; he died at Ramla or Jerusalem under Mu'awiya, at about seventy-two. Historians present him as the field jurist: early pledge, Qur'an gathering, and judgeship in the provinces.
+Abu al-Walid Ubadah ibn al-Samit ibn Qays al-Ansari al-Khazraji adalah salah satu pemimpin dan ahli hukum besar Banu Awf, serta salah satu yang pertama mengucapkan kesetiaan kepada Nabi dari masyarakat Yathrib. Ia menyaksikan Aqaba pertama dalam dua belas orang, menceritakan teksnya dalam dua Sahih, kemudian Aqaba kedua sebagai pemimpin Banu Awf, menyaksikan Badr, Uhud, dan semua makam. Ia termasuk di antara mereka yang menyusun Al-Qur'an selama masa hidup Nabi. Selama kekhalifahan Umar, ia dikirim ke Levant sebagai guru dan hakim, menetap di sana, dan wafat di Ramla atau Bayt al-Maqdis selama kekhalifahan Muawiya, sekitar tujuh puluh dua tahun. Para sejarawan menggambarkannya sebagai teladan ahli hukum al-Maydani: kesetiaan awal, penyusunan Al-Qur'an, dan kehakiman di provinsi-provinsi.

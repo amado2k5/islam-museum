@@ -8,9 +8,10 @@ label:
   ur: "ابن داؤد حنبلی۔"
 roles: [sufi, scholar]
 gender: male
+traditions: [sunni-hanbali]
 summary:
-  ar: "بطاقة أولية لعبد الرحمن بن أبي بكر ابن داود الحنبلي، فقيه وصوفي القرن الخامس عشر، توفي سنة ١٤٥٢م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abd al-Rahman ibn Abi Bakr Ibn Dawud al-Hanbali, the fifteenth-century Hanbali jurist and Sufi, d. 1452; the source entry is not yet checked on the page."
+  ar: "عبد الرحمن بن أبي بكر بن داود، الحنبلي الدمشقي الصالحي ⁦(782 - 856هـ)⁩، فاضل باحث متصوف، مولده ووفاته في دمشق؛ من مصنفاته «الكنز الأكبر في الأمر بالمعروف والنهي عن المنكر» و«فتح الأغلاق» و«نزهة النفوس والأفكار في خواص الحيوان والنبات والأحجار» {cite:al-aalam vol. 3 p. 300}."
+  en: "Abd al-Rahman ibn Abi Bakr ibn Dawud, al-Hanbali al-Dimashqi al-Salihi (782-856 AH / 1380-1452 CE), a learned researcher and Sufi born and died in Damascus; his works include al-Kanz al-Akbar fi al-Amr bi-al-Maruf, Fath al-Aghlaq and Nuzhat al-Nufus wa-al-Afkar on the properties of animals, plants and stones {cite:al-aalam vol. 3 p. 300}."
   es: "Ficha de borrador para Abd al-Rahman ibn Abi Bakr Ibn Dawud al-Hanbali, jurista hanbalí y sufí del siglo XV, fallecido en 1452; la entrada de la fuente aún no se ha verificado en la página."
   fr: "Fiche d'identité d'Abd al-Rahman ibn Abi Bakr Ibn Dawud al-Hanbali, juriste hanbalite et soufi du XVe siècle, mort en 1452; la source n'est pas encore vérifiée sur la page."
   ur: "پندرہویں صدی کے حنبلی فقیہ اور صوفی عبدالرحمن ابن ابی بکر ابن داؤد الحنبلی کے لیے مسودہ کارڈ۔ 1452; صفحہ پر سورس کا اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
@@ -20,11 +21,14 @@ wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
 relations:
-  - { type: lived_in, target: place/iraq, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/shadharat-dhahab] }
-sources: [source/shadharat-dhahab, source/wikidata]
+  - { type: born_in, target: place/damascus, sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
+sources: [source/shadharat-dhahab, source/wikidata, source/al-aalam]
 external_ids:
   wikidata: Q126007030
   viaf: "70084536"
+born: { edtf: "1380", hijri: "0782", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
+died: { edtf: "1452", hijri: "0856", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: "Wikidata candidate; book source: Ibn al-Imad, Shadharat al-Dhahab — entry not yet read on the page"

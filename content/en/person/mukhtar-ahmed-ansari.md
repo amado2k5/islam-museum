@@ -2,30 +2,31 @@
 id: person/mukhtar-ahmed-ansari
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mukhtar-ahmed-ansari.md}
 ---
 
-# Mukhtar Ahmed Ansari
+# Mukhtar Ahmed Al Ansari
 
-Mukhtar Ahmed Ansari (25 December 1880 – 10 May 1936) was an Indian physician and nationalist leader, a former president of both the Indian National Congress and the Muslim League, and one of the founders of Jamia Millia Islamia, whose chancellor he remained from 1928 to 1936 {cite:wikipedia-mukhtar-ahmed-ansari-en}.
+Mukhtar Ahmed Al-Ansari (25 Desember 1880 – 10 Mei 1936) adalah seorang dokter dan pemimpin nasional India, yang memimpin Kongres Nasional India dan Liga Islam, serta menjadi salah satu pendiri dan penasihat Universitas Islam Millia dari tahun 1928 hingga 1936. {cite:wikipedia-mukhtar-ahmed-ansari-ar}.
 
-## Early life and medicine
+## Asal Usul dan Kedokteran
 
-He was born on 25 December 1880 at Yusufpur-Mohammadabad in Ghazipur district, into the Ansari family of qazis and zamindars, whom the articles describe as descended from the Sufi saint Abdullah Ansari of Herat, who had come to India with Babur {cite:wikipedia-mukhtar-ahmed-ansari-en}{cite:wikipedia-mukhtar-ahmed-ansari-ar}. Educated at the Victoria School and then at Hyderabad, he took his medical degree at Madras Medical College and went to England on scholarship, achieving the M.D. and M.S. in 1905 and a Master of Surgery at Edinburgh in 1910 {cite:wikipedia-mukhtar-ahmed-ansari-en}. He worked at the London Lock Hospital and Charing Cross Hospital, where an Ansari Ward still bears his name, and was an Indian pioneer in surgery {cite:wikipedia-mukhtar-ahmed-ansari-en}. In the last decade of his life he performed hundreds of gland-grafting operations in the manner of Steinach and Voronoff and published his findings as *Regeneration of Man* {cite:wikipedia-mukhtar-ahmed-ansari-en}.
+Ia lahir pada 25 Desember 1880 di Muhammadabad, distrik Ghazipur, dalam keluarga Ansari Yusufpur, yang merupakan hakim dan zamindar, yang garis keturunannya dijelaskan dalam artikel dan ditelusuri kembali ke Herati Sufi Abdullah Al-Ansari, yang datang ke India bersama Babur {cite:wikipedia-mukhtar-ahmed-ansari-en}{cite:wikipedia-mukhtar-ahmed-ansari-ar}. Ia belajar di Victoria School dan kemudian di Hyderabad, meraih gelar kedokteran dari Madras Medical College, dan melakukan perjalanan ke Inggris dengan beasiswa, meraih gelar PhD dan Master pada tahun 1905 serta Master of Surgery dari Edinburgh pada tahun 1910 {cite:wikipedia-mukhtar-ahmed-ansari-en}. Ia bekerja di London Lock and Charing Cross Hospital—di mana sebuah sayap masih menggunakan namanya—dan merupakan pelopor India dalam bidang bedah {cite:wikipedia-mukhtar-ahmed-ansari-en}. Dalam dekade terakhirnya, ia melakukan ratusan implan kelenjar menggunakan metode Steinach dan Voronov dan menerbitkan hasilnya dalam buku 'Human Renewal' {cite:wikipedia-mukhtar-ahmed-ansari-en}.
 
-## Nationalist career
+## Pawai Nasional
 
-He attended his first Congress session as a student in 1898 and presided over the Congress at Madras in 1927, serving several terms as general secretary of the All India Congress Committee {cite:wikipedia-mukhtar-ahmed-ansari-en}. He helped negotiate the Lucknow Pact of 1916, presided over the Muslim League in 1918 and 1920, led the Indian medical mission to the wounded Turkish soldiers of the Balkan Wars, and in March 1920 led a Khilafat delegation to England that met Lloyd George {cite:wikipedia-mukhtar-ahmed-ansari-en}. As League politics turned separatist he drew closer to Gandhi and the Congress; on becoming Congress president in 1927 he spent nearly all his wealth on the movement {cite:wikipedia-mukhtar-ahmed-ansari-en}. His Delhi house, Darus Salaam, was a regular base for Congress activity and Gandhi a frequent guest {cite:wikipedia-mukhtar-ahmed-ansari-en}.
+Ia menghadiri sesi pertama konferensi sebagai mahasiswa pada tahun 1898, memimpin konferensi di Madras pada tahun 1927, dan beberapa kali menjabat sebagai sekretarisnya {cite:wikipedia-mukhtar-ahmed-ansari-en}. Ia ikut serta dalam negosiasi Piagam Lakhnu 1916, memimpin Liga Muslim pada tahun 1918 dan 1920, memimpin misi medis India untuk orang Turki yang terluka dalam perang Balkan, dan pada Maret 1920 memimpin delegasi kekhalifahan ke Inggris, yang bertemu dengan Lloyd George {cite:wikipedia-mukhtar-ahmed-ansari-en}. Ketika kebijakan Liga bergeser ke arah separatisme, ia semakin dekat dengan Gandhi dan Kongres, dan setelah menjabat sebagai presiden Kongres pada tahun 1927, ia menghabiskan sebagian besar kekayaannya untuk gerakan tersebut {cite:wikipedia-mukhtar-ahmed-ansari-en}. Rumahnya di Delhi, Dar es Salaam, menjadi basis permanen untuk kegiatan konferensi, dan Gandhi sering menjadi tamu di sana {cite:wikipedia-mukhtar-ahmed-ansari-en}.
 
-## The Jamia and his death
+## Universitas dan Kematian
 
-Ansari was among the founders of Jamia Millia Islamia and, after the death of its first chancellor Hakim Ajmal Khan in 1927, served as chancellor from 1928 until his own death {cite:wikipedia-mukhtar-ahmed-ansari-en}{cite:wikipedia-mukhtar-ahmed-ansari-ur}. He died of a heart attack on 10 May 1936, on a train travelling from Mussoorie to Delhi, and is buried within the premises of the Jamia in Delhi {cite:wikipedia-mukhtar-ahmed-ansari-en}{cite:wikipedia-mukhtar-ahmed-ansari-ar}.
+Ansari adalah salah satu pendiri Universitas Islam Millia, dan setelah kematian penasihat pertamanya, Hakim Ajmal Khan pada tahun 1927, ia menjabat sebagai kanselir dari tahun 1928 hingga wafatnya {cite:wikipedia-mukhtar-ahmed-ansari-ar}{cite:wikipedia-mukhtar-ahmed-ansari-ur}. Ia meninggal karena serangan jantung pada 10 Mei 1936, di dalam kereta dari Mussoorie ke Delhi dan dimakamkan di kampus Millia Islamic University di Delhi {cite:wikipedia-mukhtar-ahmed-ansari-en}{cite:wikipedia-mukhtar-ahmed-ansari-ar}.
 
-## Faith, as the sources attest it
+## Agama sebagaimana dibuktikan oleh sumber
 
-The articles attest his family's claimed descent from the Sufi of Herat, which is family background, and they record his Khilafat advocacy and his presidencies of the League and the Congress, which are politics; no article names a school for Ansari himself, and Wikidata records his religion as Islam only {cite:wikidata-mukhtar-ahmed-ansari}. The museum's data record therefore leaves his school unknown and sets out the evidence exactly.
+Pasal-pasal tersebut membuktikan klaim keluarga tersebut terkait dengan Sufi Herat — latar belakang keluarga — dan mencatat pembelaannya terhadap kekhalifahan serta kepresidenannya atas Liga dan Konferensi — yang merupakan kebijakan; tidak ada artikel yang menyebut Ansari sebagai doktrin, dan Wikidata hanya menyebut agamanya sebagai "Islam" {cite:wikidata-mukhtar-ahmed-ansari}. Oleh karena itu, catatan museum menjaga doktrinnya tetap tidak diketahui, sambil menyajikan bukti apa adanya.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

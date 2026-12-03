@@ -2,18 +2,19 @@
 id: work/al-sullam-al-munawraq
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-sullam-al-munawraq.md}
 ---
 
-## Summary
-Al-Sullam al-Munawraq in the science of logic by Abd al-Rahman al-Akhdari (d. 983 AH) — a didactic poem of a hundred and forty-four rajaz lines gathering the divisions of speech, the simple and the compound, conceptions and assents, syllogisms and proofs; the first logic text of the schools {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+## Ringkasan
+Al-Sulam Al-Manaqaq fi 'Ilm al-Mantiq oleh Abd al-Rahman al-Akhdari (meninggal 983 H) — Puisi edukasi dengan seratus empat puluh baris sajak, menggabungkan pembagian ucapan, sederhana dan majemuk, konsep dan kesepakatan, suku kata dan bukti; teks logis pertama untuk sekolah {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## The author
-المؤلف: الأخضري المالكي الجزائري صاحب متن الآجرومية المشهور? لا — الآجرومية لابن آجروم، والأخضري صاحب السلم ومتن مذهب مالك.
+## Penulis
+Penulis: Al-Akhdari al-Maliki al-Jaza'iri, penulis teks terkenal al-Ajurrumiyyah? Tidak — al-Ajurrumiyyah oleh Ibn Ajurrum, dan al-Akhdari, penulis al-Sulam serta teks mazhab Malik.
 
-## Commentaries and teaching
-عليه شروح منها شرح المؤلف وشرح الدمنهوري وشرح الملاوان {cite:al-mutun-al-ilmiyya-azhar}.
+## Komentar dan Pengajaran
+Ia memiliki komentar termasuk komentar penulis, komentar Al-Damanhouri, dan komentar Malawan. {cite:al-mutun-al-ilmiyya-azhar}.
 
-## For younger visitors
-Al-Sullam al-Munawraq is the verse primer of classical logic.
+## Untuk pengunjung muda
+Rasional yang benar adalah bukti aninistik dalam logika klasik.
 

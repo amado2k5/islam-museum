@@ -2,35 +2,36 @@
 id: person/abdul-majid-daryabadi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdul-majid-daryabadi.md}
 ---
 
-# Abdul Majid Daryabadi
+# Abd El, Majid Al, Daryabadi
 
 ## Summary
 
-Abdul Majid Daryabadi (16 March 1892 – 6 January 1977) was an Indian Muslim scholar and writer, known mainly for his four-volume English commentary Tafsir-ul-Quran and his Urdu Al-Quran al-Hakim, both also called Tafsir-e-Majidi, and for the Urdu weekly Sach (later Sidq, then Sidq-e-Jadid), which he founded in 1925 and edited until his death.{cite:wikipedia-abdul-majid-daryabadi-en}{cite:wikipedia-abdul-majid-daryabadi-ar}
+Abdul Majid Daryapadi (March 16, 1892 – January 6, 1977) was an Indian-Muslim scholar and writer, known for his English commentary 'Tafsir al-Quran' in four volumes and his Urdu tafsir 'al-Qur'an al-Hakim', both known as Majidi Tafsir, and for his weekly 'Saj', which he founded in 1925 and continued to edit until his death.{cite:wikipedia-abdul-majid-daryabadi-en}{cite:wikipedia-abdul-majid-daryabadi-ar} His Arabic article describes him as a supporter of the Darul Uloom Deoband school and was influenced by Ashraf Ali Al-Tihanawi and Hussein Ahmed Al-Madani.{cite:wikipedia-abdul-majid-daryabadi-ar}
 
-## Early life and education
+## His Upbringing and Education
 
-He was born at Daryabad in Barabanki district on 16 March 1892 (16 Sha'ban 1309 AH), the youngest of the five children of Abdul Qadir, a deputy collector who died at Mina during his Hajj in 1912; his grandfather Mufti Mazhar Karim had been exiled to the Andaman Islands for fourteen years for a fatwa issued during the 1857 uprising.{cite:wikipedia-abdul-majid-daryabadi-en}{cite:wikipedia-abdul-majid-daryabadi-ur} He was at school in Sitapur from 1902 to 1908, took his BA (Hons) in philosophy from Canning College, Lucknow, in 1912 with second-class honours, enrolled for an MA at Aligarh and at St Stephen's College, Delhi, in 1913, and, influenced by the writings of Walter Raleigh and Dale Carnegie, studied briefly at the University of Oxford as a visiting scholar in 1913.{cite:wikipedia-abdul-majid-daryabadi-en}{cite:wikipedia-abdul-majid-daryabadi-ur}
+He was born in Daryaabad, a district of Barabanki, Uttar Pradesh, on March 16, 1892, corresponding to 16 Sha'ban 1309 AH. He was the youngest of Abdul Qadir's five sons; his father was a deputy chief and died in Mina during the pilgrimage in 1912. His grandfather, Mufti Mazhar Karim, was exiled to the Andaman Islands for fourteen years following a fatwa issued during the 1857 revolution.{cite:wikipedia-abdul-majid-daryabadi-ur}{cite:wikipedia-abdul-majid-daryabadi-en} He studied in Sitapur from 1902 to 1908, earned a bachelor's degree in philosophy with honors from Kanang College, Lucknow in 1912, then completed his master's degree in Aligarh and St. Stephen's College in Delhi in 1913 but was not pursued.{cite:wikipedia-abdul-majid-daryabadi-en}{cite:wikipedia-abdul-majid-daryabadi-ur}
 
-## The rationalist period and its end
+## Period of doubt and return
 
-During his youth, under the influence of Hume, Mill, Darwin and Huxley, he wrote "Rationalist" as his religion on his 1910 school examination form and even subscribed to the Rationalist Press Association; the reading of Akbar Allahabadi, Muhammad Ali Jauhar, Ashraf Ali Thanwi and Rumi's Mathnawi brought him back, and he said that his apostasy dated from 1909 to 1918 and that he had been turned by the reading of Muhammad Ali of Lahore's English Qur'an commentary.{cite:wikipedia-abdul-majid-daryabadi-en} Despite opposition within his family, he did not waver in the resolve to lead an Islamic life from 1918 onwards.{cite:wikipedia-abdul-majid-daryabadi-en}
+In his youth, he went through a rational and non-Knower-like period around 1909–1918; he wrote on his school exam form in 1910 under the category of 'Rational' religion and read Hume, Mill, Darwin, and Huxley. He then brought him back to Islam by reading Akbar Allahabadi, Muhammad Ali Jawhar, Ashraf Ali al-Tahnawi, and the 'Masnavi' by Jalal al-Din Rumi. He mentioned in his memoirs that his apostasy lasted from 1909 to 1918 and that he was guided by reading Muhammad Ali al-Lahori's English translation of the Quran.{cite:wikipedia-abdul-majid-daryabadi-en}{cite:wikipedia-abdul-majid-daryabadi-ur}
 
-## Career
+## His Work and Writings
 
-He worked as a translator in the translation department of Osmania University, Hyderabad, from September 1917 to July 1918, after which the university supported him with a lifetime stipend; in 1925 he founded the weekly Sach, which became Sidq and, in 1950, Sidq-e-Jadid, and edited it until his death.{cite:wikipedia-abdul-majid-daryabadi-en} He was president of the Oudh Khilafat Committee and a staunch supporter of the Deoband movement, and his more than sixty works in Urdu, Arabic and English include the Tafsir-e-Majidi commentaries, Aap Biiti (his autobiography), Hakim-ul-Ummat (1956), Murshid ki Talash, and Muhammad Ali — Zaati Diary (1943).{cite:wikipedia-abdul-majid-daryabadi-en}{cite:wikipedia-abdul-majid-daryabadi-ur} He received the Arabic Scholar Award of the Government of India in 1966 and an honorary doctorate from Aligarh Muslim University in 1976, presented in person by President Fakhruddin Ali Ahmed.{cite:wikipedia-abdul-majid-daryabadi-en}
+He worked as a translator in the translation department at Osmania University in Hyderabad from September 1917 to July 1918, after which the university granted him a lifetime pension. In 1925, he founded the weekly magazine "Sage," which became "Sidq," then "Sedq Jadid" in 1950, which he continued to edit until his death.{cite:wikipedia-abdul-majid-daryabadi-en} He was the head of the Caliphate Committee in Ouda, and his works in Urdu, Arabic, and English numbered sixty to seventy books, including a Majidi Tafsir in English and Urdu, "The Wise Nation" (1956) on Al-Tahanawi's biography, and his autobiography "Ab Beiti," "Murshid Ki Tashal," and "Muhammad Ali — Personal Memoirs."{cite:wikipedia-abdul-majid-daryabadi-en}{cite:wikipedia-abdul-majid-daryabadi-ur} He received the Indian Government Award for Arab Researcher in 1966 and an honorary doctorate from Aligarh Islamic University in 1976.{cite:wikipedia-abdul-majid-daryabadi-en}
 
-## The English article's naming
+## What the English article calls
 
-The English article calls him a Hanafi scholar in its prose, holds that he took Ashraf Ali Thanwi as his spiritual mentor and took bay'ah at Thanwi's hands in 1928, renewing the bay'ah under Hussain Ahmad Madani after Thanwi's death, and that he chose to follow the Hanafi school; but both namings belong to this one text family, since the Urdu article states no school and no bay'ah at all, and the Arabic stub says only that he was strongly influenced by the two men.{cite:wikipedia-abdul-majid-daryabadi-en}{cite:wikipedia-abdul-majid-daryabadi-ur}{cite:wikipedia-abdul-majid-daryabadi-ar} His record therefore leaves the school unclassified and preserves both readings in its faith note.{cite:wikidata-abdul-majid-daryabadi}
+The English article names its author as a Hanafi scholar and mentions that he pledged allegiance to Ashraf Ali al-Tihanawi in 1928 and renewed the pledge at the hands of Hussein Ahmad al-Madani after al-Thanawi's death; however, both names appear within the same textual family: the Urdu article does not mention any sect or pledge, and the short Arabic article only states that he was deeply influenced by the two men, which is not an influence of allegiance, so his doctrine remained unclassified in his record, and the two readings were preserved in his notes.{cite:wikipedia-abdul-majid-daryabadi-en}{cite:wikipedia-abdul-majid-daryabadi-ur}{cite:wikipedia-abdul-majid-daryabadi-ar}{cite:wikidata-abdul-majid-daryabadi}
 
-## Death
+## His Death
 
-He died at his home, Khatun Manzil in Lucknow, before dawn on 6 January 1977 (15 Muharram 1397 AH); the first funeral prayer was held at Nadwatul Ulama and led by Abul Hasan Ali Nadwi, and he was buried in his family's graveyard at Daryabad beside the grave of Makhdum Abkash.{cite:wikipedia-abdul-majid-daryabadi-en}{cite:wikipedia-abdul-majid-daryabadi-ur}
+He passed away before dawn on January 6, 1977 (15 Muharram 1397 AH) at his home in Lucknow; the funeral prayer was first held at the seminar of scholars by Abu al-Hasan Ali al-Nadwi, then his body was transferred to Daryabad and buried in his family cemetery next to the grave of Makhdoom Abkash.{cite:wikipedia-abdul-majid-daryabadi-ur}{cite:wikipedia-abdul-majid-daryabadi-en}
 
 ## References
 
-{{cite:wikipedia-abdul-majid-daryabadi-en}} {{cite:wikipedia-abdul-majid-daryabadi-ur}} {{cite:wikipedia-abdul-majid-daryabadi-ar}} {{cite:wikidata-abdul-majid-daryabadi}}
+{{cite:wikipedia-abdul-majid-daryabadi-ar}} {{cite:wikipedia-abdul-majid-daryabadi-en}} {{cite:wikipedia-abdul-majid-daryabadi-ur}} {{cite:wikidata-abdul-majid-daryabadi}}

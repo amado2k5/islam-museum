@@ -2,12 +2,13 @@
 id: event/egypt-census-837
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/egypt-census-837.md}
 ---
 ## Overview
-The "Fragments of Gold" records for 837 AH a count of the weavers in Alexandria and of the villages of Egypt, and compares it with what had been before. {cite:shadharat-dhahab p. 226}
+"Pecahan Emas" mencatat tahun 837 H ketika para penenun dihitung di Alexandria dan desa-desa Mesir, membandingkannya dengan apa yang ada sebelumnya. {cite:shadharat-dhahab p. 226}
 
-## The figures given
-The weavers in Alexandria were counted, and there were eight hundred looms in it, while at the end of the eighth century there had been fourteen thousand looms. The army registry counted the villages of Egypt, southern and northern, as two thousand one hundred and seventy. At the beginning of the Fatimid state there had been ten thousand villages. {cite:shadharat-dhahab p. 226}
+## Angka yang disediakan
+Para penenun di Alexandria menghitung, dan ada delapan ratus alat tenun, sementara pada akhir abad kedelapan ada empat belas ribu alat tenun. Catatan tentara adalah panen desa-desa di Mesir selatan dan utara sebesar dua ribu seratus tujuh puluh. Pada awal negara Fatimiyah, terdapat sepuluh ribu desa. {cite:shadharat-dhahab p. 226}
 
-The figures are given on the source's own authority. An additional source is needed.
+Angka diberikan berdasarkan otoritas sumber itu sendiri. Sumber tambahan diperlukan.

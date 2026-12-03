@@ -2,11 +2,12 @@
 id: concept/suhuf-al-amal
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/suhuf-al-amal.md}
 ---
 
 ## Overview
-The scrolls are the records of deeds kept by the noble scribes; on the Day they are spread and every soul is handed its record {cite:tafsir-ibn-kathir}.
+Gulungan adalah catatan perbuatan yang disimpan oleh juru tulis bangsawan pada hari diterbitkan dan setiap jiwa diberikan catatannya sendiri {cite:tafsir-ibn-kathir}.
 
 ## In the texts
-The Qur'an names the ways the record is taken: in the right hand, an easy reckoning and a joyful return [[passage/quran-84-7|the surat al-Inshiqaq verses]]; in the left or behind the back, a cry of ruin and a blaze [[passage/quran-84-10|what follows]]; and the verse on each person reading his record and being his own reckoner on the Day [[passage/quran-17-14|the record-reading verse]] {cite:tafsir-ibn-kathir}. In the hadith the believer first denies what is in his record, then admits it {cite:sahih-al-bukhari}.
+Al-Qur'an menyebutkan metode mencatat: di tangan kanan, perhitungan yang mudah, dan pengembalian yang penuh sukacita [[passage/quran-84-7|Ayat-ayat Surah Al-Inshiqaq]]; Di kiri atau di belakang belakang, teriakan kehancuran dan api [[passage/quran-84-10|Berikut]]; Dan ayat itu tentang setiap orang yang membaca catatannya dan menghitung untuk dirinya sendiri dalam sehari [[passage/quran-17-14|Klip yang membaca rekaman]] {cite:tafsir-ibn-kathir}. Dalam hadits, orang mukmin pertama-tama menyangkal apa yang ada dalam catatannya, lalu mengakuinya {cite:sahih-al-bukhari}.

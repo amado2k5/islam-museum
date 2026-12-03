@@ -1,15 +1,15 @@
 ---
 id: person/suhayl-ibn-bayda
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/suhayl-ibn-bayda.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/suhayl-ibn-bayda.md}
 ---
-## Summary
-Suhail ibn Bayda, a companion of Banu Abd al-Dar, brother of Sahl; and their mother Bayda. {cite:ibn-hajar-isaba p.629}
+## Ringkasan
+Suhail bin Bayda, sahabat Banu Abd al-Dar, saudara Salh; dan ibu mereka berada dalam kepemilikannya. {cite:ibn-hajar-isaba p.629}
 
 ## Badr
-Ibn Ishaq mentioned that he witnessed Badr. Al-Tabarani narrated in a chain of voices from Abu Ubaidah from Abdullah ibn Mas'ud from his father who said: The Messenger of Allah said on the day of Badr: None of you will escape except by ransom or blows. I said: Except Suhail ibn Bayda, who said: Except Suhail ibn Bayda—and he often heard him mention Islam. {cite:ibn-hajar-isaba p.629}
+Ibn Ishaq menyebutkan bahwa ia menyaksikan Badr. Al-Tabarani menceritakan dengan rangkaian suara dari Abu Ubaidah dari Abdullah ibn Mas'ud dari ayahnya, yang berkata: Rasulullah berkata pada hari Badr: Tidak ada dari kalian yang akan diselamatkan kecuali dengan tebusan atau pukulan. Saya berkata: Kecuali Suhail ibn Baydah yang berkata: Kecuali Suhail ibn Baydah - dan ia sering mendengar beliau menyebut Islam. {cite:ibn-hajar-isaba p.629}
 
-## His Death
-Ibn Ishaq mentioned that he died in the ninth year. {cite:ibn-hajar-isaba p.629}
+## Kematiannya
+Ibn Ishaq menyebutkan bahwa ia meninggal pada tahun kesembilan. {cite:ibn-hajar-isaba p.629}

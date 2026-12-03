@@ -2,15 +2,15 @@
 id: person/abu-ali-al-lului
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
-status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Sunan Abi Dawud, Dar Ibn Hazm 1997 vol. 1 p. 10" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-ali-al-lului.md}
 ---
 ## Summary
-Abu 'Ali Muhammad ibn Ahmad ibn 'Umar al-Lu'lu'i was a student of [[person/abu-dawud-al-sijistani|Abu Dawud al-Sijistani]] and one of the two transmitters through whom the [[work/sunan-abi-dawud|Sunan]] is handed down, the other being [[person/ibn-dasa|Ibn Dasa]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 10}
+Abu Ali Muhammad bin Ahmad bin Omar Al-Lawawli was a student of [[person/abu-dawud-al-sijistani|Abu Dawood al-Sijistani]] And one of the messengers through whom [[work/sunan-abi-dawud|sonan]] is passed, and the other [[person/ibn-dasa|Ibn Dasa]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 10}
 
-## Not to be confused
-He shares the nisba with [[person/al-lului|al-Hasan ibn Ziyad al-Lu'lu'i]], the companion of Abu Hanifa; they are two different men, the one an early Hanafi jurist, the other the transmitter of Abu Dawud's Sunan. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 10}
+## They should not be confused
+Participates with NESPA [[person/al-lului|Al-Hassan bin Ziyad Al-Lawawli]], the companion of Abu Hanifa; they are two different men, one an early Hanafi jurist, and the other a transmitter of Abu Dawood's Sunnah. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 10}
 
-## Not covered here
-The Dar Ibn Hazm edition gives neither his birth nor his death; these remain to be taken from the biographical dictionaries.
+## What is not mentioned here
+The Dar bin Hazim edition does not mention his birth or death; these accounts are still taken from biographical dictionaries.

@@ -2,16 +2,17 @@
 id: event/mongol-take-mazandaran-617
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mongol-take-mazandaran-617.md}
 ---
-## Overview
-When one group of the Mongols despaired of reaching the Khwarazm Shah in his fortress by the sea, they turned back and made for the lands of Mazandaran, and took them very quickly despite their strength and the difficulty of entry. Ibn al-Athir relates this in "al-Kamil". {cite:kamil-ibn-al-athir p. 408}
+## Ringkasan
+Ketika sekelompok Tatar putus asa atas penaklukan bentengnya di laut oleh Khwarezm Shah, mereka kembali dan menuju Mazandaran, merebutnya secepat mungkin meskipun bentengnya tidak kebal dan sulit masuk. Inilah yang diceritakan Ibn al-Athir dalam 'Al-Kamil'. {cite:kamil-ibn-al-athir p. 408}
 
-## The land's strength
-Ibn al-Athir says that Mazandaran had long stayed unconquered, both in the past and recently. When the Muslims took the lands of the Persian kings from Iraq to the far end of Khurasan, its districts still paid the land tax without the Muslims entering it, until it was conquered in the days of Sulayman ibn Abd al-Malik in 90 AH. {cite:kamil-ibn-al-athir p. 408}
+## Kekebalan negara
+Ibn al-Athir menyebutkan bahwa Mazandaran tetap menahan diri baik di masa lalu maupun sekarang. Ketika Muslim memerintah wilayah Aksari dari Irak hingga ke ujung terjauh Khorasan, pendapatan mereka terus dikenakan pajak tanpa masuk ke dalam Muslim, hingga pemerintahan itu memerintah pada masa pemerintahan Sulayman ibn Abd al-Malik pada tahun 90 H. {cite:kamil-ibn-al-athir p. 408}
 
-## Conquest and the mother of the Khwarazm Shah
-According to the source, the Mongols killed, enslaved, plundered and burned in Mazandaran. Then they made toward al-Rayy and came upon the mother of the Khwarazm Shah, his women, and their property and treasures; she had left Khwarazm for al-Rayy and then Isfahan to take refuge. They sent them all to [[person/genghis-khan|Genghis Khan]] in Samarqand. {cite:kamil-ibn-al-athir p. 408}
+## Perampasan dan harta karun um Khwarazm Shah
+Menurut sumber, Tatar dibunuh di Mazandaran, ditangkap, dijarah, dan dibakar. Kemudian mereka menuju Rayy dan bertemu dengan ibu Khwarezmshah, istrinya, kekayaan mereka, dan harta mereka. Dia meninggalkan Khwarezm, menuju Ray, lalu Isfahan untuk memperkuat dirinya. Jadi mereka semua berangkat [[person/genghis-khan|Genghis Khan]] Di Samarkand. {cite:kamil-ibn-al-athir p. 408}
 
-## Date
-617 AH, with a Gregorian equivalent (around 1220 CE) that is derived. {cite:kamil-ibn-al-athir p. 408}
+## Sejarah
+Pada tahun 617 H, dan Gregorian yang bersesuaian (sekitar 1220 M), terjadi transformasi turunan. {cite:kamil-ibn-al-athir p. 408}

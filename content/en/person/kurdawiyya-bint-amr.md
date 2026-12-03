@@ -2,14 +2,14 @@
 id: person/kurdawiyya-bint-amr
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sifat-al-safwa-tartusi-2012 p.716" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kurdawiyya-bint-amr.md}
 ---
-## Summary
-Kurdawiyya bint Amr al-Basriyya is among the women ascetics of [[place/basra|Basra]] in [[work/sifat-al-safwa|Sifat al-Safwa]] (no. 608); Abu Abd al-Rahman Muhammad ibn al-Husayn records that she served [[person/shawana|Sha'wana]]. {cite:sifat-al-safwa-tartusi-2012 p.716}
+## Ringkasan
+Wanita Kurdi Bint Amr al-Basriya termasuk di antara wanita asketik di [[place/basra|Basra]] dalam [[work/sifat-al-safwa|Karakteristik elit]] (No. 608); Abu Abd al-Rahman Muhammad ibn al-Husayn mencatat bahwa ia melayani [[person/shawana|Shawana]]. {cite:sifat-al-safwa-tartusi-2012 p.716}
 
-## The blessing of service
-She was asked what blessing she had gained from serving Sha'wana, and said: "I have not loved the world since I served her, nor worried about my provision, nor has any of the world's great grown large in my eyes out of hope of gain from him, and I have never looked down on any Muslim." {cite:sifat-al-safwa-tartusi-2012 p.716}
+## Kolam Layanan
+Ketika ditanya tentang berkat yang ia terima dari melayani Shawana, ia berkata: "Saya tidak pernah mencintai dunia sejak saya melayani dia, saya tidak pernah khawatir tentang mata pencaharian saya, dan tidak ada pria besar di dunia yang pernah tumbuh di mata saya berharap bisa menghasilkan uang dari mereka, dan saya tidak pernah memandang rendah Muslim manapun." {cite:sifat-al-safwa-tartusi-2012 p.716}
 
 ## For young visitors
-Kurdawiyya served a devout woman named Sha'wana and learned from her not to love the world too much and never to look down on anyone.
+Kardawiya dilayani oleh seorang wanita religius bernama Shawana, yang mengajarinya untuk tidak terlalu mencintai dunia dan tidak melihat siapa pun.

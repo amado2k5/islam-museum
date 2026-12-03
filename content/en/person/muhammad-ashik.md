@@ -1,12 +1,13 @@
 ---
 id: person/muhammad-ashik
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ashik.md}
 ---
 
-## Life and travels
-Muhammad 'Ashik, son of a teacher at the Koran elementary school of the Khatuniyya mosque, was born about 964 AH (1555) at Trabzon. At the age of twenty he left his town to see the world. His travels covered Anatolia and Rumelia. He took part in 'Uthman Pasha's campaign in the Caucasus and southern Russia in 989-992 AH (1581-1584); after 994 AH (1585) he spent several years at Salonica, whence he joined, in 1002-1003 AH (1593-1594), Kodja Sinan Pasha's Hungarian campaign. In 1005 AH (1596) he settled in Damascus, and he completed his cosmographic work in Ramadan 1006 AH (April-May 1598). The date of his death is not known. {cite:encyclopaedia-of-islam-2 vol. 1 p. 746-747}
+## Ensiklopedia Islam: Kehidupan dan Perjalanannya
+Muhammad Ashiq bin Uthman bin Bayazid, putra seorang guru di kantor Al-Qur'an di Masjid Khatuniyeh, lahir sekitar tahun 964 H (1555 M) di Trabzon. Pada usia dua puluh tahun, ia meninggalkan kampung halamannya untuk melihat dunia. Perjalanannya meliputi Anatolia dan Rumeli, serta berpartisipasi dalam kampanye Osman Pasha di Kaukasus dan Rusia selatan pada 989-992 H (1581-1584 M). Setelah 994 H (1585 M), ia tinggal beberapa tahun di Thessaloniki, di mana ia bergabung dalam kampanye Kodce Sinan Pasha di Hungaria pada 1002-1003 H (1593-1594 M). Ia menetap di Damaskus pada tahun 1005 H (1596 M), dan menyelesaikan pekerjaan geografisnya pada Ramadan 1006 H (April-Mei 1598 M). Kematiannya tidak diketahui. {cite:encyclopaedia-of-islam-2 vol. 1 p. 746-747}
 
-## The Manazir al-awalim
-The work is in two parts. Part I begins with the creation and describes the upper world, the stars, paradise and hell. Part II treats the lower world in eighteen chapters: chapters 1 to 12 are geographical, 13 to 18 more general, and a last chapter treats the duration and end of the world. It is a vast compilation, written in Turkish, from older Arabic and Persian cosmographers, geographers and natural scientists, with precise references to each source; in the geographical part he also gives the personal views of each author. There are considerable additions on Rumelia and Hungary. Chapter 12, on towns, is the most important. Later writers such as Katib Celebi (Hajji Khalifa) and Abu Bakr ibn Bahram often based their writings on it, sometimes copying parts verbatim without its references. {cite:encyclopaedia-of-islam-2 vol. 1 p. 746-747}
+## Pandangan Buku Dunia
+Buku ini dibagi menjadi dua bagian. Bagian pertama dimulai dengan penciptaan dan menggambarkan dunia atas, bintang-bintang, surga dan penduduknya, serta neraka dan penghuninya. Bagian kedua membahas dunia bawah dalam delapan belas bab: bab satu hingga dua belas adalah geografi murni, bab ketiga belas hingga delapan belas lebih umum, dan bab terakhir membahas durasi dan akhir dunia. Ini adalah kumpulan luas pernyataan dari ahli geografi, kosmolog, dan ilmuwan alam Arab dan Persia kuno, ditulis dalam bahasa Turki, dengan referensi tepat ke setiap sumber. Dalam bagian geografis, pendapat setiap penulis disebutkan; memuat tambahan penting tentang Romeli dan Hungaria. Bab kedua belas tentang kota-kota adalah yang paling penting. Bab ini sangat diandalkan oleh penulis Çalbi (Haji Khalifa), Abu Bakr ibn Bahram, dan lainnya, dan terkadang bagian-bagiannya dikutip secara harfiah tanpa referensinya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 746-747}

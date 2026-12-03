@@ -2,20 +2,21 @@
 id: person/asim-munir
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asim-munir.md}
 ---
 
 ## Summary
 
-Asim Munir (born 1968) is a Pakistani field marshal who has been Chief of the Army Staff since November 2022 and Pakistan's first Chief of Defence Forces since December 2025 {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ar}.
+Asim Munir (lahir 1968) adalah seorang marsekal lapangan Pakistan yang telah menjabat sebagai Kepala Staf Angkatan Darat sejak November 2022, dan sejak Desember 2025 menjadi Kepala Angkatan Pertahanan pertama di negaranya {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ar}.
 
-## Life
+## Kehidupannya
 
-Syed Asim Munir Ahmed Shah was born in Rawalpindi in 1968 into a Punjabi Syed family whose parents had migrated from Jalandhar at Partition; his father Syed Sarwar Munir was a school principal and the imam of Masjid Quresh in Dheri Hassan Abad {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ur}. He received his early religious education at the Markazi Madrasah Dar-ul-Tajweed, and studied at the Command and Staff College Quetta, the Malaysian Armed Forces College and the National Defence University, Islamabad {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ar}.
+Syed Asim Munir Ahmad Shah lahir di Rawalpindi pada tahun 1968 dari keluarga Syedi Punjabi yang orang tuanya bermigrasi dari Jalandhar pada masa pemisahan; ayahnya, Syed Sarwar Munir, adalah kepala sekolah dan imam Masjid Quraish di Dera Hasanabad. {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ur}. Ia menerima pendidikan agama awal di Sekolah Pusat Dar Al-Tajweed, dan belajar di Sekolah Komando dan Staf di Quetta, Sekolah Angkatan Bersenjata Malaysia, dan Universitas Pertahanan Nasional di Islamabad {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ar}.
 
-## Work
+## Karya-karyanya
 
-Commissioned into the Frontier Force Regiment from the Officers Training School, Mangla - where he won the Sword of Honour - Munir served in Saudi Arabia as a lieutenant-colonel, and it was during that posting that he memorised the Quran, the first Pakistani army chief to have done so {cite:wikipedia-asim-munir-en}. He directed Military Intelligence from 2016 and the Inter-Services Intelligence from October 2018 to June 2019 - the shortest ISI tenure on record - then commanded XXX Corps at Gujranwala and served as quartermaster general {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ar}. Appointed army chief on 24 November 2022, days before his scheduled retirement, he led the army through the May 2025 conflict with India and was promoted field marshal on 20 May 2025 {cite:wikipedia-asim-munir-en}. On 4 December 2025 he was appointed the first Chief of Defence Forces, holding the post concurrently with the army chiefship {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ar}. Munir's memorisation of the Quran and his madrasa schooling are documented practice attested for the man himself, but no text read names a school or order for him, so his faith is recorded as unknown with the practice stated {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ar} {cite:wikidata-asim-munir}.
+Munir bergabung dengan Resimen Penjaga Perbatasan dari Sekolah Pelatihan Perwira di Mangla—di mana ia menerima Pedang Kehormatan—dan bertugas di Arab Saudi dengan pangkat Letnan Kolonel. Selama masa dinas itu, ia menghafal Al-Quran, menjadi Kepala Staf Pakistan pertama yang menghafalnya. {cite:wikipedia-asim-munir-en}. Ia memimpin intelijen militer sejak 2016 dan dinas intelijen dari Oktober 2018 hingga Juni 2019 — masa jabatan terpendek dalam sejarah badan tersebut — lalu memimpin Korps ke-30 di Gujranwala dan mengambil alih pasokan umum {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ar}. Ia diangkat sebagai Kepala Staf pada 24 November 2022, hanya beberapa hari sebelum pensiun yang dijadwalkan, dan memimpin angkatan darat dalam konflik Mei 2025 dengan India, dari divisi hingga marsekal lapangan pada 20 Mei 2025. {cite:wikipedia-asim-munir-en}. Pada 4 Desember 2025, ia diangkat sebagai Kepala Angkatan Pertahanan pertama sambil tetap menjabat sebagai Kepala Staf {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ar}. Penghafalan Al-Qur'an dan pengajarannya di sekolah Munir adalah praktik yang terdokumentasi dan dikaitkan dengannya, tetapi ia tidak menyebut teks bacaan sebagai doktrin atau metodenya, sehingga catatan agamanya tidak diketahui, dengan penyebutan praktik tersebut {cite:wikipedia-asim-munir-en} {cite:wikipedia-asim-munir-ar} {cite:wikidata-asim-munir}.
 
 ## Sources
 

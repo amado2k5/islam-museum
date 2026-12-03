@@ -2,23 +2,28 @@
 id: person/umm-kulthum-bint-muhammad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-kulthum-bint-muhammad.md}
 ---
 
-## Summary
-[[person/umm-kulthum-bint-muhammad|Umm Kulthum]], daughter of the [[person/muhammad|Prophet]]. [[person/uthman-ibn-affan|Uthman]] married her after the death of her sister [[person/ruqayya-bint-muhammad|Ruqayya]], who had been his wife. {cite:ibn-hajar-isaba p.2031}.
+## Ringkasan
+[[person/umm-kulthum-bint-muhammad|um Kulthum]] Gadis [[person/muhammad|Sang Nabi]]; menikahinya [[person/uthman-ibn-affan|Osman]] Setelah kematian saudara perempuannya [[person/ruqayya-bint-muhammad|Ruqayyah]] Dia punya {cite:ibn-hajar-isaba p.2031}.
 
-## Her marriage
-Abu Umar mentions that Utba ibn Abi Lahab married her before the mission, but did not consummate the marriage. When the Prophet was sent as a messenger, his father ordered him to divorce her. Then Uthman married her after Ruqayya's death, in the year 3 AH. {cite:ibn-hajar-isaba p.2031}. Ibn Sad relates that this was in Rabi al-Awwal of the year 3 AH. {cite:ibn-hajar-isaba p.2032}. Ibn Mandah transmits, in a strange chain of transmission, a report that the Prophet married Uthman to Umm Kulthum only by revelation from heaven. The text is described as “strange, and known only through this chain.” {cite:ibn-hajar-isaba p.2032}.
+## Pernikahannya
+Abu Umar menyebutkan bahwa Utbah ibn Abi Lahab menikahinya sebelum Nabi dan tidak menyetujuinya. Ketika Nabi mengirimnya, ayahnya memerintahkan dia untuk berpisah darinya, lalu Utsman menikahinya setelah kematian Ruqayyah pada tahun 3 H. {cite:ibn-hajar-isaba p.2031}. Ibn Sa'd menceritakan bahwa ini terjadi di Rabi' al-Awwal pada tahun ke-3 H. {cite:ibn-hajar-isaba p.2032}. Ibn Mandah menceritakan dalam rangkaian cerita langka bahwa Nabi tidak menikahkan Uthman dengan um Kulthum kecuali melalui wahyu dari surga, dengan berkata: "Ini aneh dan hanya diketahui melalui rantai transmisi ini." {cite:ibn-hajar-isaba p.2032}.
 
-## Points of disagreement
-- Was she the youngest of the Prophet's daughters, or was Fatima? {cite:ibn-hajar-isaba p.2031}
-- The time of the divorce of the two sons of Abu Lahab: Ibn Hajar transmits an opinion that Utba and Utayba divorced Ruqayya and Umm Kulthum before consummation, when the Surat al-Masad was revealed. He prefers this over what Abu Umar mentions following Ibn Sad, that the marriage took place before the mission, because Zaynab was the eldest daughter and she was born ten years before the mission. {cite:ibn-hajar-isaba p.2032}.
+## Apa yang saya tidak setuju
+- Apakah dia putri bungsu nabi atau Fatima? {cite:ibn-hajar-isaba p.2031}.
+- Masa perceraian putra-putra Abu Lahab: Ibn Hajar melaporkan bahwa Utbah dan Utaybah menceraikan Ruqayyah dan um Kulthum sebelum penyempurnaan ketika Surah Al-Masad diwahyukan. Ia lebih memilih ini daripada apa yang Abu Umar sebutkan setelah Ibn Sa'd, bahwa pernikahan itu terjadi sebelum Nabi, karena Zaynab adalah putri tertua dan lahir sepuluh tahun sebelum Nabi {cite:ibn-hajar-isaba p.2032}.
 
-## Her death
-She died while still married to Uthman, in Shaban of the year 9 AH, and she had no children by him. {cite:ibn-hajar-isaba p.2032}. Ibn Hajar reports from Anas that he saw the Prophet at her grave, with his eyes filled with tears, and he asked, “Is there anyone among you who did not have intercourse last night?” Abu Talha said, “I did.” The Prophet said, “Go down into her grave.” {cite:ibn-hajar-isaba p.2032}. Al-Waqidi said that Ali, al-Fadl and Usama ibn Zayd went down into her grave. {cite:ibn-hajar-isaba p.2032}.
+## Kematiannya
+Dia meninggal bersama Uthman di Sha'ban pada tahun 9 H dan tidak melahirkannya {cite:ibn-hajar-isaba p.2032}. Ibn Hajar menceritakan dari Anas bahwa ia melihat Nabi di makamnya dengan air mata di matanya, dan bertanya: "Adakah di antara kalian yang tidak menginap malam itu?" Abu Talha berkata: "Saya." Ia berkata: "Pergilah ke kuburnya." {cite:ibn-hajar-isaba p.2032}. Al-Waqidi berkata: Ali, Al-Fadl, dan Usama ibn Zayd tetap tinggal di lubangnya. {cite:ibn-hajar-isaba p.2032}.
 
-Ibn Hajar also reports that Asma bint Umays said that she washed Umm Kulthum and Safiyya bint Abd al-Muttalib. In another report, Umm Atiyya was among those who washed her. {cite:ibn-hajar-isaba p.2032}.
+Ibn Hajar melaporkan bahwa Asma bint Umays mengatakan ia telah mencuci um Kulthum dan Safiyyah bint Abd al-Muttalib, dan dalam riwayat lain bahwa um Atiyyah termasuk di antara mereka yang membasuhnya {cite:ibn-hajar-isaba p.2032}.
 
-## In the chapter on the marriage to Khadija (The Sealed Nectar p.61)
-The Sealed Nectar lists the Prophet's children by [[person/khadija|Khadija]]: al-Qasim, then Zaynab, then Ruqayya and Umm Kulthum, Fatima, and Abdullah. It states that all the daughters lived to see Islam, became Muslim and emigrated, and that death overtook them during his lifetime, except for Fatima. {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}.
+
+## Bab Pernikahan dengan Khadijah (Al-Raheeq Al-Makhtum, hlm. 61)
+Nektar yang tersegel diatur oleh putra-putra Nabi dari [[person/khadija|Khadija]]: Al-Qasim, kemudian Zainab, kemudian Ruqayyah, um Kulthum, Fatima, dan Abdullah. Disebutkan bahwa semua putri memeluk Islam, memeluk Islam, dan bermigrasi ke Islam, dan kematian berlalu selama hidupnya kecuali Fatimah. {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyatakan bahwa um Kulthum bint Muhammad ibn Abdullah al-Qurashiyyah al-Qurashiyyah adalah ibunya, Khadijah bint Khuwaylid, dan bahwa ia menikah dengan Utaybah ibn Abi Lahab sebelum misi, tetapi Utaybah ibn Abi Lahab meninggalkannya dan tidak menikahinya ketika ayahnya memintanya. Ia memeluk Islam ketika ibunya memeluk Islam, bersumpah setia kepada saudara perempuannya, dan berhijrah ke Madinah. Nabi menikahkannya dengan Uthman ibn Affan setelah kematian saudara perempuannya Ruqayyah di Rabi' al-Awwal tahun ketiga Hijrah dan masuk bersamanya di Jumada al-Akhirah. Ia tidak melahirkan Nabi, dan kematiannya diperkirakan pada tahun ke-9 {cite:islamenc 108/10238}.

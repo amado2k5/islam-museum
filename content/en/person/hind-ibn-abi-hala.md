@@ -2,14 +2,15 @@
 id: person/hind-ibn-abi-hala
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hind-ibn-abi-hala.md}
 ---
 
-## Summary
-Son of [[person/khadija|Khadija bint Khuwaylid]] by her husband Abu Hala; the Prophet's stepson, from whom one of the most famous descriptions of his bearing and sittings was transmitted {cite:mubarakpuri-raheeq p. 486}.
+## Ringkasan
+Anak [[person/khadija|Khadijah bint Khuwaylid]] Dari suaminya Abu Hala; putra Nabi al-Taqi, dari siapa ia mewarisi salah satu deskripsi paling terkenal tentang ukuran dan tempat duduknya {cite:mubarakpuri-raheeq p. 486}.
 
-## His account
-Hind ibn Abi Hala was Khadija's son before the Prophet, and was raised in his house {cite:zad-al-maad}. He related a long description of the Prophet's character and sittings that the books of shama'il preserved: ever joined to cares, always in thought; he had no ease, nor spoke without need; long in silence, he opened speech and closed it with the fullest words, and spoke comprehensive speech, exact, with nothing idle nor lacking {cite:mubarakpuri-raheeq p. 486; jami-al-tirmidhi}.
+## Narasinya
+Hind ibn Abi Hala, putra Khadijah, berada di hadapan Nabi dan tumbuh di rumahnya {cite:zad-al-maad}. Ia menceritakan deskripsi panjang tentang kepribadian Nabi dan posisi yang dilestarikan oleh kitab-kitab para Nabi: Ia selalu terhubung dengan kekhawatiran, selalu dalam pikiran; ia tidak memiliki istirahat, dan tidak pernah berbicara tanpa kebutuhan; dan selama ia dalam keheningan panjang, ia akan membuka dan menutup ucapan dengan kata-kata yang paling lengkap, menyampaikan pidato yang komprehensif dan tepat, tanpa kekurangan atau kekurangan {cite:mubarakpuri-raheeq p. 486; jami-al-tirmidhi}.
 
 ## For young visitors
-The Prophet's stepson, who described for people how he sat and spoke — through him history kept the finest details of his bearing and character.
+Anak angkat Nabi yang menceritakan kepada orang-orang bagaimana ia duduk dan berbicara — melalui siapa sejarah melestarikan detail terindah dari kepribadian dan kepribadiannya.

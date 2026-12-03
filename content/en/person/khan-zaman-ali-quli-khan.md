@@ -2,19 +2,20 @@
 id: person/khan-zaman-ali-quli-khan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khan-zaman-ali-quli-khan.md}
 ---
 
 # Khan Zaman Ali Quli Khan
 
 ## Summary
 
-Ali Quli Khan Zaman (d. 1567), known by his title Khan Zaman, was an Uzbek noble who served the Mughal Empire under Humayun and Akbar and was killed leading the Uzbek nobles' rebellion against Akbar.{cite:wikipedia-khan-zaman-ali-quli-khan-en}
+Ali Quli Khan Zaman (wafat 1567), dikenal dengan gelarnya Khan Zaman, adalah seorang bangsawan Uzbekistan yang melayani negara Mongol selama masa pemerintahan Humayun dan Akbar, dan tewas saat memimpin pemberontakan bangsawan Uzbekistan melawan Akbar.{cite:wikipedia-khan-zaman-ali-quli-khan-en}
 
-## In Mughal service
+## Dalam pelayanan Mongol
 
-Ali Quli Khan came from the Shaibanid Uzbeks and rose in Mughal service until he received the title Khan-i Zaman, "Khan of the Age".{cite:wikipedia-khan-zaman-ali-quli-khan-en} Akbar placed him at Jaunpur in the east, which became his base for campaigns against the Afghans holding out in and around the Jaunpur region.{cite:wikipedia-khan-zaman-ali-quli-khan-en}{cite:chandra-medieval-india-2005} His victories over the Afghans made him one of the leading Uzbek commanders at the Mughal court.{cite:chandra-medieval-india-2005}
+Ali Quli Khan berasal dari Shayban Uzbek, masuk ke dalam pelayanan Mongol, dan bahkan mendapat gelar Khan Era itu, yang berarti Khan Era tersebut.{cite:wikipedia-khan-zaman-ali-quli-khan-en} Matanya lebih tertuju pada Gunpur di timur, sehingga ia menjadi basisnya dalam kampanye melawan pasukan Afghanistan yang mempertahankan wilayah Gunpur dan sekitarnya.{cite:wikipedia-khan-zaman-ali-quli-khan-en}{cite:chandra-medieval-india-2005} Ia meraih kemenangan atas pasukan Afghanistan yang memberinya status tinggi di antara para pemimpin Uzbekistan di istana Mongol.{cite:chandra-medieval-india-2005}
 
-## Rebellion and death
+## Pemberontakan dan Pembunuhan
 
-His relations with Akbar deteriorated, and in the mid-1560s he joined the rebellion of the Uzbek nobles against the emperor.{cite:wikipedia-khan-zaman-ali-quli-khan-en}{cite:chandra-medieval-india-2005} The rebellion ended with his defeat and death at the Battle of Kara in 1567.{cite:wikipedia-khan-zaman-ali-quli-khan-en}{cite:chandra-medieval-india-2005}
+Hubungannya dengan Akbar menjadi tegang seiring waktu, dan ia bergabung dengan pemberontakan bangsawan Uzbekistan melawan kaisar pada pertengahan 1660-an.{cite:wikipedia-khan-zaman-ali-quli-khan-en}{cite:chandra-medieval-india-2005} Pemberontakan berakhir dengan kekalahannya dan kematiannya di Pertempuran Kara pada tahun 1567.{cite:wikipedia-khan-zaman-ali-quli-khan-en}{cite:chandra-medieval-india-2005}

@@ -2,21 +2,22 @@
 id: person/bilal-philips
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bilal-philips.md}
 ---
-# Bilal Philips
+# Bilal Phillips
 
-## Summary
-Bilal Philips (born Dennis Bradley Philips, 17 July 1947, Kingston, Jamaica) is a Canadian Islamic scholar and preacher who converted to Islam in 1972, having been raised in a Christian household. {cite:wikipedia-bilal-philips-en} He took a bachelor's degree at the Islamic University of Madinah (1979), a master's in Islamic theology at King Saud University (1985) and a PhD at the University of Wales on exorcism in Islam, and lives in Qatar. {cite:duderija-rasool-bilal-philips-2019} Wikidata records his birth at year precision only (1947). {cite:wikidata-bilal-philips}
+## Ikhtisar
+Bilal Phillips (lahir dengan nama Dennis Bradley Phillips pada 17 Juli 1947 di Kingston, Jamaika) adalah seorang ulama dan pengkhotbah Kanada yang memeluk Islam pada tahun 1972 setelah tumbuh dalam keluarga Kristen. {cite:wikipedia-bilal-philips-en} Ia meraih gelar sarjana dari Universitas Islam Madinah (1979), gelar magister dalam kredo dari Universitas King Saud (1985), dan gelar doktor dari Universitas Wales tentang topik Ruqyah dalam Islam, dan tinggal di Qatar. {cite:duderija-rasool-bilal-philips-2019} Wikidata mencatat kelahirannya hanya sebagai tahun tepat (1947). {cite:wikidata-bilal-philips}
 
-## The International Open University
-He is the founder and chancellor of the International Open University (Islamic Online University), the free online university through which much of his teaching reaches its audience; he has written, translated and commented on over fifty books. {cite:wikipedia-bilal-philips-en} The two sources consulted disagree on the university's founding year (2007 in the academic study, 2001 in the Eaalim profile), so no year is stated here. {cite:duderija-rasool-bilal-philips-2019} {cite:eaalim-bilal-philips}
+## Universitas Terbuka Islam Online
+Ia adalah pendiri dan penasihat International Open University, universitas daring gratis yang menjangkau sebagian besar pendidikannya kepada audiensnya; ia telah menulis, menerjemahkan, dan mengomentari lebih dari lima puluh buku. {cite:wikipedia-bilal-philips-en} Kedua sumber penasihat berbeda dalam tahun pendirian universitas (2007 dalam studi akademik dan 2001 dalam berkas Al-Alim), jadi jangan sebutkan satu tahun di sini. {cite:duderija-rasool-bilal-philips-2019} {cite:eaalim-bilal-philips}
 
-## Positions and faith
-Read this section as the report of the sources, not as a museum ruling.
+## Posisi dan doktrin
+Baca bagian ini sebagai laporan tentang sumber, bukan sebagai penilaian dari museum.
 
-Two independent sources name his tradition for him personally: the English Wikipedia infobox gives his denomination as Sunni and his movement as Salafi, and the Eaalim Institute's profile independently calls him a Sunni scholar and states that he works within the Salafi-leaning Sunni tradition. {cite:wikipedia-bilal-philips-en} {cite:eaalim-bilal-philips} A peer-reviewed study analyses him as a proponent of neo-traditional Salafism within the Sunni Islamic tradition. {cite:duderija-rasool-bilal-philips-2019} No source names a legal school (madhhab) for him, and the museum's faith list has no Salafi value, so his faith is recorded as Sunni, with the Salafi movement stated in his data record rather than encoded.
+Dua sumber independen menyebutnya sebagai peniru pribadi: infobox Wikipedia bahasa Inggris menyebutkan sekte Sunni dan gerakannya sebagai Salafi, dan berkas Al-Alim Institute menyebutnya sebagai ulama Sunni independen dan menyatakan bahwa ia beroperasi dalam tradisi Sunni dengan kecenderungan Salafi. {cite:wikipedia-bilal-philips-en} {cite:eaalim-bilal-philips} Agama ini dianalisis secara menyeluruh sebagai pendukung Salafisme tradisional baru dalam tradisi Islam Sunni. {cite:duderija-rasool-bilal-philips-2019} Tidak ada sumber yang menyebutkan aliran yurisprudensinya, dan tidak ada nilai 'Salafi' dalam aliran pemikiran museum, sehingga ia mencatat sekolahnya sebagai Sunni dengan gerakan Salafi yang disebutkan dalam buku datanya, bukan dalam nilainya.
 
-## References
-- The sources named by identifier above, recorded under `data/source/`.
-- Later translations and amendments of this article to be reviewed periodically with explicit dates.
+## Referensi
+- Sumber yang dinamai dengan pengenal di atas, terdaftar di bawah `data/source/`.
+- Terjemahan dan suntingan selanjutnya pada artikel ini secara berkala ditinjau dengan tanggal yang jelas.

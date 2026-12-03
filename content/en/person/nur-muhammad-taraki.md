@@ -2,29 +2,30 @@
 id: person/nur-muhammad-taraki
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nur-muhammad-taraki.md}
 ---
-## Summary
-Nur Muhammad Taraki (14 July 1917 – 9 October 1979) was an Afghan communist politician, journalist and writer. He founded the People's Democratic Party of Afghanistan (PDPA) and was its general secretary from 1965 to 1979, and he headed the Democratic Republic of Afghanistan as chairman of the Revolutionary Council from April 1978 until Hafizullah Amin overthrew him in September 1979; he was murdered the following month. {cite:wikipedia-nur-muhammad-taraki-en}
+## Ringkasan
+Nur Mohammad Turki (14 Juli 1917 – 9 Oktober 1979) adalah seorang politikus, penulis, dan jurnalis komunis Afghanistan. Ia mendirikan Partai Demokratik Rakyat Afghanistan dan menjabat sebagai Sekretaris Jenderal dari tahun 1965 hingga 1979. Ia memimpin Republik Demokratik Afghanistan sebagai Ketua Dewan Revolusi dari April 1978 hingga ia digulingkan oleh Hafizullah Amin pada September 1979, dan ia tewas pada bulan berikutnya. {cite:wikipedia-nur-muhammad-taraki-en}
 
-A note on sources: the Arabic Wikipedia article named for him narrates a different life — born in 1913 at Paghman, with economics degrees from Columbia and Harvard — which contradicts the English article and Wikidata and appears to conflate him with Hafizullah Amin. The museum registers that article with the caveat recorded, and takes no fact from it. {cite:wikipedia-nur-muhammad-taraki-ar}
+Peringatan sumber: Artikel berbahasa Arab yang dinamai menurut namanya menceritakan kehidupan yang berbeda — lahir pada tahun 1913 di Bagman dan memiliki gelar ekonomi dari Columbia dan Harvard — bertentangan dengan artikel berbahasa Inggris dan Wikidata serta tampaknya menjadi kebingungan antara dia dan Hafizullah Amin. Museum mencatat artikel itu dengan pemberitahuan yang direkam dan tidak mengambil fakta apapun darinya. {cite:wikipedia-nur-muhammad-taraki-ar}
 
-## Early life and career
-He was born at Nawa in Ghazni Province, the oldest of three children of a Ghilji Pashtun peasant family of the Tarakai clan. Wikidata gives his birth as 15 July 1917, one day later than the English article, so the date is carried as debated. He attended a village school in Nawa, left at fifteen to work as a clerk in Bombay, where night courses brought him into contact with Indian communists, and later graduated from Kabul University. {cite:wikipedia-nur-muhammad-taraki-en} {cite:wikidata-nur-muhammad-taraki}
+## Kehidupan Awal dan Karier
+Turki lahir di Nawa, provinsi Ghazni, anak sulung dari tiga bersaudara dalam keluarga petani Pashtun dari klan Tarakai Gilji. Wikidata mencantumkan tanggal lahirnya pada 15 Juli 1917, sehari setelah artikel bahasa Inggris tersebut, sehingga tanggalnya masih diperdebatkan. Ia belajar di sekolah desa di Nawa dan pergi pada usia lima belas tahun untuk bekerja sebagai penulis di Bombay, di mana pelajaran malam membawanya kepada komunis India, lalu lulus dari Universitas Kabul. {cite:wikipedia-nur-muhammad-taraki-en} {cite:wikidata-nur-muhammad-taraki}
 
-He became deputy head of the Bakhtar News Agency and a known author and poet; his best-known book, De Bang Mosaferi, treats the hardships of Afghan workers and peasants, and his socialist-realist writings were translated and praised in the Soviet Union. After work at the Afghan embassy in Washington — where he publicly denounced the royal government and was recalled — and at the United States mission in Kabul, he founded a translation bureau and then, in 1965, the PDPA. {cite:wikipedia-nur-muhammad-taraki-en}
+Ia menjadi wakil kepala Bakhtar News Agency dan penulis serta penyair terkenal; buku terkenalnya adalah 'De Bang Musavari' tentang penderitaan pekerja dan petani Afghanistan, dan tulisannya diterjemahkan ke dalam sosialisme realistis serta dipuji di Uni Soviet. Setelah bekerja di kedutaan Afghanistan di Washington—di mana ia secara terbuka mengecam pemerintahan kerajaan dan diangkat kembali—serta bekerja di misi AS di Kabul, ia mendirikan kantor penerjemahan dan kemudian Partai Demokratik Rakyat pada tahun 1965. {cite:wikipedia-nur-muhammad-taraki-en}
 
-## Leadership
-The PDPA split in 1967 into his Khalq faction and Babrak Karmal's Parcham. After the assassination of the leftist Mir Akbar Khyber in April 1978 and the arrest of PDPA leaders, the Saur Revolution of 27 April 1978 overthrew and killed President Daoud Khan, and on 1 May Taraki became chairman of the Revolutionary Council, combining the roles of head of state and head of government. {cite:wikipedia-nur-muhammad-taraki-en}
+## Kepemimpinan
+Pada tahun 1967, partai terpecah menjadi faksi Khalq yang dipimpin olehnya dan faksi Barshim yang dipimpin oleh Baberk Karmel. Setelah pembunuhan Mir Akbar Khyber yang berhaluan kiri pada April 1978 dan penangkapan para pemimpin partai, kudeta thur terjadi pada 27 April 1978, menggulingkan Presiden Daoud Khan dan membunuhnya. Pada 1 Mei, Turki menjadi kepala Dewan Revolusi, menggabungkan kekuasaan kepala negara dan kepala pemerintahan. {cite:wikipedia-nur-muhammad-taraki-en}
 
-His short rule was marked by a purge of Parchamites, mass repression centred on Pul-e-Charkhi prison, and radical Marxist policies — land reform, the end of forced marriage, women brought into political life — that challenged Afghanistan's traditional structures and its deep Islamic religious culture and provoked a growing rebellion. Amin, his protégé, cultivated a cult of personality around him as "Great Leader" and "Great Teacher", then turned against him: Taraki was overthrown on 14 September 1979 and murdered on Amin's orders, on 9 October by the dating the museum follows (the English article's body and the Urdu article give 8 October), while Kabul press reported that he had died of illness. {cite:wikipedia-nur-muhammad-taraki-en} {cite:wikipedia-nur-muhammad-taraki-ur}
+Pemerintahannya yang singkat ditandai dengan pembersihan Barshmi, penindasan kolektif yang berpusat di penjara Politcherkhi, dan kebijakan Marxis radikal—reformasi agraria, mengakhiri pernikahan paksa, dan memperkenalkan perempuan ke dunia politik—yang menantang struktur tradisional negara dan budaya Islam yang mendalam serta memicu pemberontakan yang semakin besar. Amin, muridnya, mendirikan sekte pribadi di sekitarnya dengan nama 'Pemimpin Agung' dan 'Guru Agung,' lalu berbalik melawannya: ia digulingkan pada 14 September 1979, dan dibunuh atas perintah Amin, pada 9 Oktober, sesuai tanggal yang diikuti oleh museum (isi artikel Inggris dan artikel Urdu mencatat 8 Oktober), sementara pers Kabul mengumumkan bahwa ia meninggal karena sakit. {cite:wikipedia-nur-muhammad-taraki-en} {cite:wikipedia-nur-muhammad-taraki-ur}
 
-## Faith record
-No source read for this record gives any religion value for him: no article carries a religion field and Wikidata has no religion claim. His communism is party ideology and his regime's anti-religious policies are state activity; under the museum's rules neither attests a personal atheism, and no text attests one. His faith is therefore recorded as unknown. {cite:wikipedia-nur-muhammad-taraki-en} {cite:wikidata-nur-muhammad-taraki}
+## Register Iman
+Tidak ada sumber yang membaca catatan ini memberikan nilai religius: tidak ada artikel yang memuat kategori agama, dan Wikidata tidak mengklaim agama apapun. Komunismenya adalah doktrin partisan, dan kebijakan pemerintahan anti-agama adalah aktivitas negara; keduanya tidak membuktikan ateisme pribadi sesuai aturan museum, dan tidak ada teks yang membuktikan ateisme pribadi. Oleh karena itu, imannya dicatat secara anonim. {cite:wikipedia-nur-muhammad-taraki-en} {cite:wikidata-nur-muhammad-taraki}
 
 ## Personal life
-He was married to Nur Bibi. This museum does not publish family details beyond what understanding his work requires. {cite:wikipedia-nur-muhammad-taraki-en}
+Nur Bibi menikah. Museum hanya menerbitkan detail keluarga sesuai kebutuhan untuk memahami karyanya. {cite:wikipedia-nur-muhammad-taraki-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Setiap ulasan artikel ini memberi tanggal dan menyebutkan sumber yang mengubah setiap peristiwa.

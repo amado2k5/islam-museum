@@ -2,16 +2,17 @@
 id: concept/luzum-al-jamaa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/luzum-al-jamaa.md}
 ---
-## Summary
-The narration Sheikh Omar Abdelkafy presents concerns good, evil and the community, and he reads it as a description of the time of trials. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00}
+## Ringkasan
+Novel yang dipresentasikan oleh Sheikh Omar Abdul Kafi ini membahas kebaikan dan kejahatan serta masyarakat, dan ia membacanya sebagai gambaran tentang masa ujian. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00}
 
-## The narration as he gives it
-He says it is narrated in Sahih al-Bukhari. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00} In it a Companion asks the Prophet about evil after good, and about good after evil. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:30} (needs_source: the Companion's name is not clear in the automatic transcript.)
+## Narasi yang disajikan
+Ia mengatakan kisah ini diceritakan dalam Sahih al-Bukhari. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:00} Dalam buku itu, salah satu sahabat bertanya kepada Nabi tentang kejahatan setelah kebaikan, dan tentang kebaikan setelah kejahatan. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:10:30} (needs_source: the Companion's name is not clear in the automatic transcript.)
 
-## The instruction to hold together
-He recounts that the Prophet described people who are known and disliked, who call to the gates of hell. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:00} The Prophet instructed Muslims to hold to the community of believers and its leader. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
+## Instruksi untuk kohesi
+Diceritakan bahwa Nabi menggambarkan orang-orang yang dikenal dan dibenci yang dipanggil ke gerbang Neraka. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:00} Nabi memerintahkan umat Muslim untuk berpegang teguh pada komunitas umat dan pemimpin mereka. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
 
-## Application to his time
-He holds that this description fits what the nation is living through in his own time. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}
+## Aplikasi pada zamannya
+Ia percaya deskripsi ini sesuai dengan apa yang sedang dialami bangsa di zamannya. {cite:assabile-omar-abdelkafy aadau-al-islam/ep01 00:11:30}

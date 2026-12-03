@@ -2,23 +2,24 @@
 id: person/rasuna-said
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rasuna-said.md}
 ---
 
-# Rasuna Said
+# Rasona Saeed
 
-## Summary
-Rasuna Said (14 September 1910 – 2 November 1965) was a Minangkabau orator and nationalist from Maninjau, West Sumatra, remembered for speeches that joined the case against Dutch colonial rule to the case for women's education. She worked in Islamic schools, spoke for the Persatuan Muslimin Indonesia (Permi), was imprisoned by the colonial authorities, and after independence sat in national representative bodies; Indonesia named her a National Hero in 1974. {cite:wikipedia-rasuna-said-en} {cite:wikipedia-rasuna-said-id} {cite:wikidata-rasuna-said}
+## Sekilas
+Rasuna Said (14 September 1910 – 2 November 1965) adalah seorang tunangan dan aktivis nasionalis dari Minangkabo, lahir di Maninggao, Sumatera Barat, dan menjadi terkenal karena pidato-pidatonya yang mengaitkan isu perlawanan terhadap kolonialisme Belanda dengan isu pendidikan perempuan. Ia bekerja di sekolah-sekolah Islam dan berbicara atas nama Persatuan Muslim Indonesia (Permi), namun dipenjara oleh otoritas kolonial. Setelah kemerdekaan, ia berpartisipasi dalam badan perwakilan nasional; pada tahun 1974, Indonesia menobatkannya sebagai pahlawan nasional. {cite:wikipedia-rasuna-said-en} {cite:wikipedia-rasuna-said-id} {cite:wikidata-rasuna-said}
 
-## Maninjau and education
-She was born at Maninjau to a family the articles describe as devout Muslims: her father, Haji Muhammad Said, was a merchant and independence activist, and several uncles were educators. Family background is not personal affiliation, and the record says exactly that. She studied at local religious schools, at the Diniyah Putri girls' school in Padang Panjang, where she also worked as an assistant teacher, and in the orbit of Sumatera Thawalib. The Indonesian article adds that she deepened her religious study under Abdul Karim Amrullah, called Haji Rasul; that sentence stands in a paragraph the article itself marks as needing a citation, so it is reported here as the article's claim and no student edge is built on it. {cite:wikipedia-rasuna-said-en} {cite:wikipedia-rasuna-said-id} {cite:wikipedia-rasuna-said-ar}
+## Maningao dan Pendidikan
+Ia lahir di Maningao dari keluarga yang dalam artikel disebut sebagai Muslim taat: ayahnya, Muhammad Saeed, adalah seorang pedagang dan aktivis independen, dan beberapa pamannya adalah pendidik. Latar belakang keluarga bukanlah afiliasi pribadi, dan catatannya secara eksplisit menyatakan hal tersebut. Ia belajar di sekolah agama lokal dan di Sekolah Agama Putri untuk Anak Perempuan di Padang Panjang, di mana ia juga bekerja sebagai asisten guru, dan di wilayah Sumatera ada para siswa. Artikel berbahasa Indonesia menambahkan bahwa ia memperdalam studi agamanya dengan Abdul Karim Amrullah, yang dikenal sebagai Haji Rasul; namun, kalimat ini muncul dalam sebuah paragraf dan artikelnya sendiri melabelinya membutuhkan sumber, sehingga diceritakan di sini sebagai pernyataan artikel dan tidak bergantung pada kaitan dengan murid. {cite:wikipedia-rasuna-said-en} {cite:wikipedia-rasuna-said-id} {cite:wikipedia-rasuna-said-ar}
 
-## Oratory, Permi and prison
-In the 1930s she toured West Sumatra giving fiery speeches for Permi, attacking colonial policy and the exclusion of women from schooling, and appealing to the Qur'an in public argument against colonialism. The colonial government watched her closely; in 1932 she was imprisoned. Public oratory and party affiliation are not a school of Islam, and no article names one for her. {cite:wikipedia-rasuna-said-en} {cite:wikipedia-rasuna-said-id}
+## Berkhotbah, melempar, dan memenjarakan
+Pada tahun 1930-an, Sumatera Barat berkeliling Sumatra Barat dengan pidato-pidato penuh semangat mendukung Bermi, menyerang kebijakan kolonial dan mengecualikan perempuan dari pendidikan, mengutip Al-Qur'an dalam debat publik menentang kolonialisme. Pemerintah kolonial mengawasinya dengan ketat, dan pada tahun 1932 ia dipenjara. Berbicara di depan umum dan afiliasi partai bukanlah doktrin Islam, dan tidak ada artikel yang disebut doktrin mereka. {cite:wikipedia-rasuna-said-en} {cite:wikipedia-rasuna-said-id}
 
-## After independence and death
-After 1945 she remained in public life as a representative and advocate for women's education. She died of breast cancer in Jakarta on 2 November 1965 and was buried in the Kalibata Heroes' Cemetery. Jakarta later carried her name on one of its main avenues. {cite:wikipedia-rasuna-said-en} {cite:wikipedia-rasuna-said-id} {cite:wikidata-rasuna-said}
+## Setelah kemerdekaan dan kematian
+Setelah tahun 1945, ia tetap aktif di kehidupan publik sebagai aktris dan advokat pendidikan perempuan. Ia meninggal karena kanker payudara di Jakarta pada 2 November 1965, dan dimakamkan di Pemakaman Pahlawan Kalipata. Salah satu jalan utama Jakarta kemudian dinamai menurut namanya. {cite:wikipedia-rasuna-said-en} {cite:wikipedia-rasuna-said-id} {cite:wikidata-rasuna-said}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan sumber yang mengubah setiap insiden harus dikutip.

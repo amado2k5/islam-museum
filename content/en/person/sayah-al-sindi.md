@@ -2,12 +2,13 @@
 id: person/sayah-al-sindi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sayah-al-sindi.md}
 ---
 ## Overview
-Sayah al-Sindi, a leader from Sind. His report appears in the context of the conquest of al-Ahwaz in the caliphate of [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] {cite:umayyad-birth-to-fall-2006 p. 111}.
+Sayah al-Sindi, seorang pemimpin dari Sindh. Laporannya muncul dalam konteks penaklukan Ahwaz selama kekhalifahan [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]] {cite:umayyad-birth-to-fall-2006 p. 111}.
 
-## His conversion and his people
-He asked [[person/abu-musa-al-ashari|Abu Musa al-Ash'ari]] that he and his people enter Islam, on condition that they fight the non-Arabs alongside him, and he stipulated for them a stipend and a dwelling wherever they chose. Abu Musa wrote to Umar, who agreed {cite:umayyad-birth-to-fall-2006 p. 111}.
+## Transformasinya dan rakyatnya
+Tanya [[person/abu-musa-al-ashari|Abu Musa Al-Asharari]] Ia dan kaumnya memeluk Islam dengan syarat mereka berperang melawan non-Arab bersamanya, dan ia menetapkan gaji dan tempat tinggal untuk mereka di mana pun mereka mau. Abu Musa menulis surat kepada Umar, yang setuju {cite:umayyad-birth-to-fall-2006 p. 111}.
 
-After the conquest they settled in Basra and became allies of the [[group/banu-tamim|Banu Tamim]], and many of them worked in the treasury and in money-changing {cite:umayyad-birth-to-fall-2006 p. 111}.
+Setelah penaklukan, mereka menetap di Basra dan menjadi sekutu [[group/banu-tamim|Bani Tamim]], banyak dari mereka bekerja di kas negara dan menukar uang {cite:umayyad-birth-to-fall-2006 p. 111}.

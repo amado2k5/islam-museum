@@ -2,16 +2,17 @@
 id: event/al-sila-canal
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-sila-canal.md}
 ---
 ## Overview
-al-Baladhuri reports that [[person/al-mahdi|al-Mahdi]] ordered the digging of [[place/nahr-al-sila|the Nahr al-Sila]] and assigned its revenue to the stipends of the people of the two holy sanctuaries. {cite:futuh-buldan-maarif-1407 p. 409}
+Al-Baldhouri menyebutkan bahwa [[person/al-mahdi|Mahdi]] Diperintahkan untuk menggali [[place/nahr-al-sila|Sungai Salé]] Pendapatannya dialokasikan untuk gaji penduduk biara suci. {cite:futuh-buldan-maarif-1407 p. 409}
 
-## The digging
-The Commander of the Faithful al-Mahdi ordered the canal dug. They dug it and revived the lands along it. Its revenue was assigned to the stipends of the people of the two sanctuaries and to expenses there. {cite:futuh-buldan-maarif-1407 p. 409}
+## Pengeboran
+Komandan Orang Beriman, Mahdi, memerintahkan penggalian kanal. Mereka menggali dan menghidupkan kembali tanah di sekitarnya. Pendapatannya dialokasikan untuk gaji penduduk Dua Masjid Suci dan pengeluaran di sana. {cite:futuh-buldan-maarif-1407 p. 409}
 
-## The condition of the cultivators
-Those cultivators who gathered there were given a term of fifty years, after which they would share the produce in half. The source says that they kept to this condition in its time. The subject is connected to [[concept/kharaj|kharaj]]. {cite:futuh-buldan-maarif-1407 p. 409}
+## Situasi Petani
+Para petani yang berkumpul di sana diberikan masa lima puluh tahun, setelah itu mereka membagi hasil panen menjadi dua. Sumber mengatakan mereka mematuhi syarat ini pada masanya. Topik ini terkait dengan [[concept/kharaj|Abses]]. {cite:futuh-buldan-maarif-1407 p. 409}
 
 ## Notes
-The data gives no date for the event; it needs an additional source.
+Data tidak memberikan tanggal peristiwa; Anda memerlukan sumber tambahan.

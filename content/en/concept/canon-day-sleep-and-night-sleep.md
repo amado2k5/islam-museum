@@ -2,13 +2,14 @@
 id: concept/canon-day-sleep-and-night-sleep
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-day-sleep-and-night-sleep.md}
 ---
-## Summary
-Ibn Sina holds day sleep poor, since it brings moist diseases and catarrhs, spoils the colour, brings spleen trouble, slackens the nerve, makes sluggish, weakens appetite and brings tumours, and prefers night sleep as complete, continuous and deep, while one used to day sleep is not to give it up all at once {cite:canon-ibn-sina-print-v1 p.241}.
+## Ringkasan
+Ibn Sina menganggap tidur siang hari lemah karena membawa penyakit lembap dan keringat lentil, merusak warna, menyebabkan masalah pada limpa, merilekskan saraf, memperlambat, melemahkan nafsu makan, dan menimbulkan tumor. Ia lebih memilih tidur malam sebagai tidur yang lengkap, berkelanjutan, dan nyenyak, sementara mereka yang terbiasa tidur siang tidak boleh meninggalkannya sekaligus {cite:canon-ibn-sina-print-v1 p.241}.
 
-## Day sleep
-Day sleep is poor: it brings moist diseases and catarrhs, spoils the colour, brings trouble of the spleen, slackens the nerve, makes sluggish, weakens appetite and brings tumours. Among the causes of its ills is that it breaks off quickly and nature is dulled in what it was doing {cite:canon-ibn-sina-print-v1 p.241}.
+## tidur siang hari
+Tidur siang hari kurang baik: membawa penyakit lembap dan keringat lentil, perubahan warna, menyebabkan masalah pada limpa, merilekskan saraf, memperlambat sensasi, melemahkan nafsu makan, dan menimbulkan tumor. Salah satu penyebab penyakitnya adalah dia cepat mengalami kerusakan dan alam menjadi membosankan, seperti dulu. {cite:canon-ibn-sina-print-v1 p.241}.
 
-## Night sleep
-Among the merits of night sleep is that it is complete, continuous and deep; yet one used to sleeping by day should not give it up at once, without gradual steps {cite:canon-ibn-sina-print-v1 p.241}.
+## tidur nyenyak
+Salah satu keuntungan tidur malam hari adalah ia lengkap, terus-menerus, dan dalam; namun, mereka yang terbiasa tidur siang hari tidak boleh langsung meninggalkannya tanpa langkah bertahap {cite:canon-ibn-sina-print-v1 p.241}.

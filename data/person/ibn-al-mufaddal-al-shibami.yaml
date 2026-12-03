@@ -9,8 +9,8 @@ label:
 roles: [historian, biographer]
 gender: male
 summary:
-  ar: "بطاقة أولية لابن المفضل الشبامي، مؤرخ ومترجم يمني القرن السابع عشر، توفي سنة ١٦٧٤م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ibn al-Mufaddal al-Shibami, the seventeenth-century Yemeni historian and biographer, d. 1674; the biographical entry is not yet checked on the page."
+  ar: "محمد بن إبراهيم بن المفضل الشبامي ⁦(1022 - 1085هـ)⁩، حفيد الإمام شرف الدين الشبامي، من علماء اليمن ومؤرخيه؛ نشأ في صنعاء وسكن كوكبان وتوفي بشبام، وله «السلوك الذهبية» في سيرة جده و«نظم الورقات» {cite:al-aalam vol. 5 p. 304}."
+  en: "Muhammad ibn Ibrahim ibn al-Mufaddal al-Shibami (1022-1085 AH / 1613-1674 CE), grandson of the Imam Sharaf al-Din al-Shibami, a Yemeni scholar and historian; he grew up in Sanaa, lived at Kawkaban and died at Shibam; he wrote al-Suluk al-Dhahabiyya on his grandfather's life and Nazm al-Waraqat {cite:al-aalam vol. 5 p. 304}."
   es: "Ficha preliminar de Ibn al-Mufaddal al-Shibami, historiador y biógrafo yemení del siglo XVII, fallecido en 1674; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche provisoire d'Ibn al-Mufaddal al-Shibami, historien et biographe yéménite du XVIIe siècle, mort en 1674; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "سترہویں صدی کے یمنی مورخ اور سوانح نگار ابن المفضل الشیبامی کے لیے ڈرافٹ کارڈ۔ 1674; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -25,6 +25,8 @@ relations:
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q88165439
+born: { edtf: "1613", hijri: "1022", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
+died: { edtf: "1674", hijri: "1085", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research
   source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"

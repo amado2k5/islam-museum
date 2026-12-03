@@ -2,10 +2,11 @@
 id: event/nuwayri-karak-709
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/nuwayri-karak-709.md}
 ---
-## Summary
-Sultan al-Nasir Muhammad ibn Qalawun, wearying of the senior amirs' tutelage, abdicated in 708 and installed himself as governor of al-Karak while Baybars al-Jashankir took power in Cairo; five months later the loyalist al-Nuwayri joined him at al-Karak in Rabi' II 709 (September 1309) and returned to Cairo only with the sultan when he regained the throne at the end of Ramadan 709 {cite:encyclopaedia-of-islam-2 vol. 8 pp. 157-158}.
+## Ringkasan
+Sultan al-Nasir Muhammad ibn Qalawun, yang sudah lelah dengan pengawasan para pangeran besar, turun tahta pada tahun 708 dan menunjuk dirinya sebagai gubernur Karak, sementara Baybars al-Jashankar mengambil alih kekuasaan di Kairo; lima bulan kemudian, ia bergabung dengan Muwali Nuwayri di Karak pada Rabi' al-Thani 709 (September 1309) dan kembali ke Kairo bersama sultan hanya ketika ia merebut kembali takhta pada akhir Ramadan 709 {cite:encyclopaedia-of-islam-2 vol. 8 pp. 157-158}.
 
-## Loyalty repaid
-The Encyclopaedia of Islam counts this among the clearest strokes of his character: he sided with al-Nasir during Baybars II's interlude, holding him the only legitimate sultan — and was repaid after the restoration when the sultan's steward Ibn Abbada brought him into close service of the sovereign {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+## Kesetiaan telah dipulihkan
+Ensiklopedia Islam ini adalah salah satu poin paling jelas dalam karakternya: ia mendukung al-Nasir selama masa pemerintahan Piper II, menganggapnya sebagai satu-satunya sultan yang sah—dan kebaikan itu dibalas setelah pemulihan ketika wali Sultan Ibn Ubada membawanya untuk melayani raja dengan erat {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.

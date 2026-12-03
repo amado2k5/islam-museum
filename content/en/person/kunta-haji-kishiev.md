@@ -2,26 +2,27 @@
 id: person/kunta-haji-kishiev
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kunta-haji-kishiev.md}
 ---
 
-# Kunta-Haji Kishiev
+# Kunta Haji Kishiev
 
-Kunta-Haji Kishiev (birth year contested, between 1800 and 1830 in the reference literature – 19/31 May 1867) was a Chechen Sufi sheikh, founder of Haji-Muridiyya, the Chechen branch of the Qadiriyya order, and a preacher of non-violence during the Caucasian War {cite:wikipedia-kunta-haji-kishiev-en} {cite:wikipedia-kunta-haji-kishiev-ru}.
+Konta Haji Kishiev (tahun lahir diperdebatkan, antara 1800 dan 1830 dalam literatur referensi — meninggal 19/31 Mei 1867), adalah seorang sheikh Sufi Chechnya yang mendirikan 'Haji Muridiyah,' cabang Chechnya dari ordo Qadiri, dan menganjurkan non-kekerasan selama Perang Kaukasus {cite:wikipedia-kunta-haji-kishiev-en} {cite:wikipedia-kunta-haji-kishiev-ru}.
 
-## Formation and teaching
+## Pelatihan dan Pendidikan
 
-Born at Isti-Su (Melcha-Khi) to Kishi and Khedi, he received a religious education and studied under the Naqshbandi sheikh Gezi-Haji of Zandak {cite:wikipedia-kunta-haji-kishiev-en} {cite:wikipedia-kunta-haji-kishiev-ru}. On his hajj in the late 1850s he visited the tomb of Abd al-Qadir al-Jilani in Baghdad and became a devoted follower of the Qadiriyya, whose teaching he preached on his return {cite:wikipedia-kunta-haji-kishiev-en} {cite:wikipedia-kunta-haji-kishiev-ru}. He taught his murids — some five thousand by the early 1860s — the daily prayers and the loud circular zikr, and rejected further war against Russia {cite:wikipedia-kunta-haji-kishiev-en}.
+Ia lahir di Esti Su (Malcha Khi) dari orang tuanya Kishi dan Kheidi, menerima pendidikan agama, dan belajar di bawah bimbingan Naqshbandi Sheikh Ghazi Haji Al-Zindaqi {cite:wikipedia-kunta-haji-kishiev-en} {cite:wikipedia-kunta-haji-kishiev-ru}. Selama ziarahnya pada akhir 1850-an, ia mengunjungi makam Abdul Qadir al-Jilani di Baghdad, menjadi pengikut setia Qadiriyya, dan menyebarkan ajarannya setelah kembali {cite:wikipedia-kunta-haji-kishiev-en} {cite:wikipedia-kunta-haji-kishiev-ru}. Pengikutnya—sekitar lima ribu pada awal 1960-an—mengajarkan lima doa harian dan peringatan kolektif yang keras serta menolak melanjutkan perang terhadap Rusia {cite:wikipedia-kunta-haji-kishiev-en}.
 
-## Arrest and death
+## Penangkapan dan kematian
 
-Summoned before Imam Shamil at Vedeno, he was examined and, by the differing accounts, condemned or cleared {cite:wikipedia-kunta-haji-kishiev-ru}. After his arrest in January 1864, some three thousand of his followers, armed only with daggers, tried to free him at Shali and were dispersed with heavy loss {cite:wikipedia-kunta-haji-kishiev-en}. He died in exile at Ustyuzhna on 19 (31) May 1867 {cite:wikipedia-kunta-haji-kishiev-ru}; his followers hold that he did not die {cite:wikipedia-kunta-haji-kishiev-ru}.
+Ia dipanggil ke hadapan Imam Shamil di Vidino dan diuji, dan catatan berbeda antara mengutuk ajarannya dan membebaskannya {cite:wikipedia-kunta-haji-kishiev-ru}. Setelah penangkapannya pada Januari 1864, sekitar tiga ribu pengikutnya, hanya bersenjata belati, mencoba membebaskannya di Chali, tetapi mereka tercerai-berai dengan kerugian besar {cite:wikipedia-kunta-haji-kishiev-en}. Ia meninggal dalam pengasingan di Ostyugna pada 19 (31) Mei 1867 {cite:wikipedia-kunta-haji-kishiev-ru}; dan para pengikutnya percaya bahwa dia tidak mati {cite:wikipedia-kunta-haji-kishiev-ru}.
 
-## Faith
+## Agama
 
-Two independent texts attest Kunta-Haji's Qadiriyya affiliation personally: the English article calls him a follower of the Qadiriyya Sufi order and records his devotion to it after Baghdad {cite:wikipedia-kunta-haji-kishiev-en}, and the Russian article names him founder of Haji-Muridiyya, a variety of the Qadiriyya {cite:wikipedia-kunta-haji-kishiev-ru}. His faith segment is therefore recorded as sufi, documented, and his membership of the Qadiriyya is written as a relation. The "Sunni" of the English infobox stands alone — Wikidata's value is Islam in general {cite:wikidata-kunta-haji-kishiev} — so no Sunni segment is recorded.
+Dua teks independen membuktikan afiliasi pribadi Counta Haji al-Qadiri: artikel bahasa Inggris menyebutnya sebagai pengikut tarekat Sufi Qadiri dan mencatat kesetiaannya setelah Baghdad {cite:wikipedia-kunta-haji-kishiev-en}, dan artikel Rusia menyebutnya sebagai pendiri Al-Haji Muriyadiya, yang merupakan jenis tarekat Qadiriyya {cite:wikipedia-kunta-haji-kishiev-ru}. Oleh karena itu, bidang agamanya tercatat sebagai 'Sufi,' dan keanggotaannya dalam Qadiriya ditulis sebagai 'relasi'. Adapun 'Sunni' dalam infobox artikel bahasa Inggris, itu berdiri sendiri — dan nilai Wikidata adalah 'Islam' secara umum {cite:wikidata-kunta-haji-kishiev} — Tidak ada bidang gigi yang terdaftar.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

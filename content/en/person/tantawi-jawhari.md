@@ -2,9 +2,10 @@
 id: person/tantawi-jawhari
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tantawi-jawhari.md}
 ---
-## Overview
-Shaykh Tantawi Jawhari, an Egyptian Islamic philosopher (1870–1940 CE), who made contributions to Qur'anic exegesis and the natural sciences {cite:mawsuat-a3lam-ulama-adaba}.
+## Ringkasan
+Sheikh Tantawi Jawhari adalah seorang resi Islam Mesir (1870–1940), yang memberikan kontribusi pada eksposisi dan ilmu kosmologi. {cite:mawsuat-a3lam-ulama-adaba}
 
-His works and the details of his life need an additional source. Both dates come from a single source.
+Tulisan dan rincian kehidupannya memerlukan sumber tambahan. Kedua tanggal berasal dari sumber yang sama.

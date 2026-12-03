@@ -2,12 +2,12 @@
 id: concept/maskan
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium)"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: { generated_by: "Devin (SWE-2 Medium)", model: swe-2-medium, run: usra-browser-b1, source: "source/tanzil-quran; source/sahih-al-bukhari; source/al-adab-al-mufrad" }
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/maskan.md}
 ---
-## Definition
-The maskan is the Muslim's home and dwelling; God made houses a repose for people, and His Book mentions houses, chambers and dwellings. In marriage, «that you might find repose in them» names both the dwelling and the repose itself. The best-known Muslim dwellings are the chambers of the Prophet's wives adjoining the Prophet's mosque, and the Companions' homes around it in Madina. {cite:tanzil-quran} {cite:sahih-al-bukhari}
+## Definisi
+Tempat tinggal adalah rumah dan tempat tinggal seorang Muslim; Allah menjadikan rumah sebagai tempat perlindungan bagi manusia, dan dalam Kitab-Nya menyebutkan rumah, kamar, dan tempat tinggal. Dalam pernikahan, 'agar kamu dapat menemukan kenyamanan di dalamnya,' Ia menyebut baik tempat tinggal maupun kenyamanan itu sendiri. Tempat tinggal Islam yang paling terkenal adalah kamar istri-istri Nabi yang bersebelahan dengan Masjid Nabi dan rumah-rumah para sahabat di sekitarnya di Madinah. {cite:tanzil-quran} {cite:sahih-al-bukhari}
 
-## The etiquette of the home
-The home has an etiquette in Islam: none enters without permission and a greeting; the sharia guards its privacy and veil and the sanctity of its rooms; a neighbour holds written rights over a neighbour in the dwelling. Fiqh treats the rulings of lodging, rent and what counts as a lawful dwelling. {cite:al-adab-al-mufrad}
+## Etiket Rumah Tangga
+Rumah ini memiliki etiket Islam: Tidak ada yang masuk tanpa izin dan salam; Syariah melindungi privasi, kerudung, dan kesucian kamarnya; tetangga memiliki hak tertulis atas tetangga di tempat tinggal. Yurisprudensi mengatur putusan tentang tempat tinggal, sewa, dan apa yang dianggap sebagai tempat tinggal yang sah. {cite:al-adab-al-mufrad}

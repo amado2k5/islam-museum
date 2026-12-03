@@ -2,13 +2,14 @@
 id: person/al-saib-ibn-al-aqra
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-saib-ibn-al-aqra.md}
 ---
 ## Overview
-Al-Sa'ib ibn al-Aqra' al-Thaqafi. Al-Baladhuri relates that Umar sent him with a letter to al-Nu'man ibn Muqarrin and appointed him over the spoils, and said to him not to raise up falsehood nor to hold back a right. {cite:futuh-buldan-maarif-1407 p.427}
+Sa'ib ibn al-Iqra al-Haqfi. Al-Baldhuri menceritakan bahwa Umar mengirimkan surat kepadanya kepada al-Nu'man ibn al-Muqrin, mengangkatnya untuk rampasan, dan memberitahunya bahwa kebohongan tidak boleh menang dan kebenaran tidak boleh dilarang. {cite:futuh-buldan-maarif-1407 p.427}
 
-## The spoils
-Al-Sa'ib collected the spoils and divided them. Dhu al-Mu'aynatayn came to him and showed him the treasure of Nakhirkan that was in the fortress. He climbed up and took the two chests of jewels and sold them by Umar's order. {cite:futuh-buldan-maarif-1407 p.428}
+## Rampasan
+Al-Sa'ib mengumpulkan rampasan dan membaginya. Dhu al-Mu'ayytayn datang kepadanya dan menunjukkan harta Nakhrkan yang ada di benteng. Ia naik ke atas, mengambil dua peti permata itu, dan menjualnya atas perintah Umar. {cite:futuh-buldan-maarif-1407 p.428}
 
-## Notes for researchers
-- The report is from al-Baladhuri alone and needs an additional source.
+## Catatan untuk Peneliti
+- Laporan ini sepenuhnya berasal dari Beldouri dan memerlukan sumber tambahan.

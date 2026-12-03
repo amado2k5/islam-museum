@@ -2,30 +2,31 @@
 id: person/maryam-monsef
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/maryam-monsef.md}
 ---
 
 # Maryam Monsef
 
-## Summary
+## Ringkasan
 
-Maryam Monsef (born Maryam Monsefzadeh, 7 November 1984) is an Afghan-Canadian politician who represented Peterborough—Kawartha in the House of Commons from 2015 to 2021 as a member of the Liberal Party.{cite:wikipedia-maryam-monsef-en} She served as minister of democratic institutions and president of the Queen's Privy Council from 2015 to 2017, as minister for women and gender equality from 2017 to 2021, as minister of international development in 2019, and as minister of rural economic development from 2019 to 2021.{cite:wikipedia-maryam-monsef-en}
+Maryam Munsif (lahir dengan nama Maryam Munsifzadeh, pada 7 November 1984) adalah seorang politikus Kanada keturunan Afghanistan yang mewakili konstituensi Peterborough-Kawartha di Dewan Perwakilan Kanada dari tahun 2015 hingga 2021 untuk Partai Liberal.{cite:wikipedia-maryam-monsef-en} Ia menjabat sebagai Menteri Institusi Demokrasi dan Ketua Dewan Penasihat dari 2015 hingga 2017, Menteri Perempuan dan Kesetaraan Gender dari 2017 hingga 2021, Kementerian Pembangunan Internasional pada 2019, dan Kementerian Pengembangan Ekonomi Pedesaan dari 2019 hingga 2021.{cite:wikipedia-maryam-monsef-en}
 
 ## Career
 
-Monsef was born at the Imam Reza Hospital in Mashhad, Iran, to Afghan parents who had fled during the Soviet–Afghan War, and she lived with her family in Herat, Afghanistan, in 1987–1988 and 1993–1996.{cite:wikipedia-maryam-monsef-en} Her father was killed on the Iran–Afghanistan border while travelling in 1988.{cite:wikipedia-maryam-monsef-en} In 1996 the family moved to Canada and settled in Peterborough, Ontario, where they relied on the support of charities including the YMCA and the Salvation Army.{cite:wikipedia-maryam-monsef-en} She enrolled at Trent University in 2003 and graduated in 2010 with a bachelor's degree in biology and psychology.{cite:wikipedia-maryam-monsef-en} Monsef holds dual citizenship with Afghanistan.{cite:wikipedia-maryam-monsef-en}
+Monsif lahir di Rumah Sakit Imam Reza di Mashhad, Iran, dari orang tua Afghanistan yang melarikan diri selama perang Soviet-Afghanistan, dan tinggal bersama keluarganya di Herat, Afghanistan, dari tahun 1987 hingga 1988 dan 1993 hingga 1996.{cite:wikipedia-maryam-monsef-en} Ayahnya tewas di perbatasan Iran-Afghanistan saat bepergian pada tahun 1988.{cite:wikipedia-maryam-monsef-en} Pada tahun 1996, keluarga tersebut pindah ke Kanada dan menetap di Peterborough, Ontario, mengandalkan dukungan dari organisasi amal termasuk YMCA dan Salvation Army.{cite:wikipedia-maryam-monsef-en} Ia mendaftar di Trent University pada tahun 2003 dan lulus pada tahun 2010 dengan gelar sarjana di bidang biologi dan psikologi.{cite:wikipedia-maryam-monsef-en} Monsef memiliki kewarganegaraan ganda dengan Afghanistan.{cite:wikipedia-maryam-monsef-en}
 
-In 2014 Monsef ran for mayor of Peterborough and finished a close second; later that year she was nominated as the Liberal candidate for the 2015 federal election, which she won with 43.8 percent of the vote.{cite:wikipedia-maryam-monsef-en} Prime Minister Justin Trudeau appointed her to the cabinet on 4 November 2015 as minister of democratic institutions, and she moved to the women and gender equality portfolio on 10 January 2017.{cite:wikipedia-maryam-monsef-en} She was defeated in the 2021 federal election.{cite:wikipedia-maryam-monsef-en}
+Pada tahun 2014, Munsif mencalonkan diri sebagai walikota Peterborough dan menempati posisi kedua dengan selisih tipis, lalu pada tahun yang sama mengamankan nominasi Partai Liberal dalam pemilihan federal 2015, meraih 43,8 persen suara.{cite:wikipedia-maryam-monsef-en} Perdana Menteri Justin Trudeau mengangkatnya dalam pemerintahan pada 4 November 2015 sebagai Menteri Institusi Demokrasi, dan pada 10 Januari 2017, ia pindah ke portofolio Perempuan dan Kesetaraan Gender.{cite:wikipedia-maryam-monsef-en} Ia kehilangan kursinya dalam pemilihan federal 2021.{cite:wikipedia-maryam-monsef-en}
 
-## Works
+## Karya
 
-As minister of democratic institutions, Monsef led the government's electoral-reform process: she announced the composition of the Special Committee on Electoral Reform in May 2016, the government accepted an opposition motion changing that composition the following month, and in late 2016 her department commissioned the MyDemocracy.ca online survey.{cite:wikipedia-maryam-monsef-en} In early 2017 she was replaced in the portfolio and the government's promise to replace the first-past-the-post electoral system was not pursued further.{cite:wikipedia-maryam-monsef-en}
+Sebagai Menteri Institusi Demokratis, Moncef memimpin proses reformasi pemilu pemerintah: pada Mei 2016, ia mengumumkan pembentukan Komite Khusus untuk Reformasi Pemilu, dan bulan berikutnya pemerintah menerima usulan yang menentang selain pembentukan komite tersebut. Pada akhir 2016, ia menugaskan kementerian untuk melaksanakan MyDemocracy.ca pemilu elektronik.{cite:wikipedia-maryam-monsef-en} Pada awal 2017, ia dicopot dari portofolio tersebut dan tidak menindaklanjuti rencana pemerintah untuk mengganti sistem posisi pertama dengan sistem lain.{cite:wikipedia-maryam-monsef-en}
 
-## Positions and criticism
+## Posisi dan Kritik
 
-The judgements in this section belong to their sources, not to the museum. Monsef had stated that she was born in Afghanistan; when it emerged in September 2016 that she was born in Iran, some commentators raised the possibility that her Canadian citizenship could be revoked, and her office later revealed that she had travelled to Iran on pilgrimage visas in 2010, 2013 and 2014 to visit the Imam Reza shrine in Mashhad.{cite:wikipedia-maryam-monsef-en} Following the release of the Electoral Reform Committee's final report, Monsef criticised its members for not answering the questions put to them, remarks that committee members considered inaccurate and offensive.{cite:wikipedia-maryam-monsef-en} In November 2020 she accidentally left her microphone on during a virtual House of Commons vote, and her remark about her salary was broadcast.{cite:wikipedia-maryam-monsef-en}
+Pendapat dan penilaian dalam bagian ini dikaitkan dengan sumber masing-masing dan bukan penilaian yang diadopsi oleh museum. Munsif menyatakan bahwa ia lahir di Afghanistan; ketika pada September 2016 menjadi jelas bahwa ia lahir di Iran, beberapa komentator mengangkat kemungkinan pencabutan kewarganegaraan Kanadanya, dan kantornya kemudian mengungkapkan bahwa ia pernah bepergian ke Iran dengan visa kunjungan pada tahun 2010, 2013, dan 2014 untuk mengunjungi makam Imam Reza di Mashhad.{cite:wikipedia-maryam-monsef-en} Setelah penerbitan laporan akhir Komisi Reformasi Pemilu, Monsif mengkritik anggota komite karena tidak menjawab pertanyaan yang diajukan kepada mereka, pernyataan yang dianggap tidak akurat dan menyinggung oleh anggota komite.{cite:wikipedia-maryam-monsef-en} Pada November 2020, ia secara tidak sengaja meninggalkan mikrofon terbuka saat pemungutan suara virtual di House of Commons, di mana ia menyiarkan pernyataannya tentang gajinya.{cite:wikipedia-maryam-monsef-en}
 
-## Sources
+## Referensi
 
 - {cite:wikipedia-maryam-monsef-en}
 - {cite:wikipedia-maryam-monsef-fa}

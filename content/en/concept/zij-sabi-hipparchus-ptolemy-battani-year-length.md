@@ -2,10 +2,11 @@
 id: concept/zij-sabi-hipparchus-ptolemy-battani-year-length
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-hipparchus-ptolemy-battani-year-length.md}
 ---
-## The corrections to the year
-The text says Hipparchus worked on a year of whole days and a quarter, the day count being garbled in the scan, that Ptolemy made a correction of about one day in roughly three hundred years, and that al-Battani observed after Ptolemy and found the year to be a number of whole days and somewhat less than a quarter, the count being garbled, correcting Ptolemy over about seven hundred and fifty years. The exact figures are partly disturbed in the scan. {cite:zij-sabi-nallino-byblion p.195}
+## Koreksi terhadap Sunnah
+Teks menyatakan bahwa Hipparchus bekerja selama satu tahun penuh hari dan seperempat, di mana penghitungan hari membingungkan dalam pemindaian, bahwa Ptolemaios mengoreksi sekitar satu hari selama tiga ratus tahun, dan bahwa Al-Batani memperhatikan setelah Ptolemaios dan menemukan bahwa tahun itu adalah jumlah hari penuh dan sedikit kurang dari seperempat, dan penghitungannya terdistorsi, yang kemudian dikoreksi Ptolemaius selama sekitar tujuh ratus lima puluh tahun. Angka pastinya sebagian terdistorsi dalam pemindaian. {cite:zij-sabi-nallino-byblion p.195}
 
-## The later values
-Al-Battani's exact fraction of the day and his corrected solar motion in the Egyptian year are disturbed, so only the clear figures are carried over and the others go back to the Latin text. {cite:zij-sabi-nallino-byblion p.195}
+## Nilai-nilai berikutnya
+Bagian tepat hari terganggu oleh albatani dan pergerakan matahari yang telah dikoreksi pada tahun Mesir, sehingga hanya angka yang jelas yang dipindahkan dan angka lainnya kembali ke teks Latin. {cite:zij-sabi-nallino-byblion p.195}

@@ -2,19 +2,20 @@
 id: person/sinan-reis
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sinan-reis.md}
 ---
 
-# Sinan Reis
+# Sinan Rees
 
 ## Summary
 
-Sinan Reis (d. 1546), also known as Ciphut Sinan and Sinan the Chief, was a Barbary corsair and Ottoman naval commander who served as Hayreddin Barbarossa's second in command in the western Mediterranean.{cite:wikipedia-sinan-reis-en}{cite:wikipedia-sinan-reis-ar}
+Sinan Reis (wafat 1546), juga dikenal sebagai Sifut Sinan dan Sinan sang Presiden, adalah seorang bajak laut Berber dan komandan angkatan laut Ottoman yang merupakan orang kedua setelah Khair al-Din Barbarossa dalam armada Barat Islam.{cite:wikipedia-sinan-reis-en}{cite:wikipedia-sinan-reis-ar}
 
-## Under Barbarossa
+## Dalam pelayanan Barbarossa
 
-Sinan Reis served under Hayreddin Barbarossa and became his foremost deputy in Ottoman naval operations in the western Mediterranean.{cite:wikipedia-sinan-reis-en} He fought at the Battle of Preveza in 1538, the great Ottoman naval victory that secured Ottoman supremacy in the Mediterranean for decades.{cite:wikipedia-sinan-reis-ar} Sinan Reis died in 1546.{cite:wikipedia-sinan-reis-en}{cite:wikidata-sinan-reis}
+Sinan Reis bertugas di bawah komando Khair al-Din Barbarossa dan menjadi wakilnya yang paling menonjol dalam operasi angkatan laut Ottoman di Mediterania barat.{cite:wikipedia-sinan-reis-en} Ia berpartisipasi dalam Pertempuran Broza pada tahun 1538, sebuah kemenangan angkatan laut besar yang mengukuhkan supremasi Ottoman di Mediterania selama beberapa dekade.{cite:wikipedia-sinan-reis-ar} Sinan Reis meninggal pada tahun 1546.{cite:wikipedia-sinan-reis-en}{cite:wikidata-sinan-reis}
 
-## The dispute over his origins
+## Kontroversi tentang asal-usulnya
 
-European references of his own time repeatedly call Sinan "the Jew": English state papers of 1533 describe him as a famous Jewish pirate of Barbary, and a Portuguese report of 1528 calls him "the Great Jew".{cite:wikipedia-sinan-reis-en} On this basis Edward Kritzler, in Jewish Pirates of the Caribbean (2009), held that Sinan was born to a Sephardic Jewish family exiled from Spain or Portugal which later moved to Ottoman Smyrna.{cite:kritzler-jewish-pirates-2009} The contemporary Spanish chronicler Francisco López de Gómara, however, explained the epithet quite differently, arguing that "the Jew" did not denote Jewish origin but marked Sinan's escape from Christian ships on which he had been a captive.{cite:gomara-cronica-barbarrojas-1853} Ottoman sources are silent about Sinan's origins, so his origin and personal faith are left unsettled in this record.{cite:wikipedia-sinan-reis-en}
+Referensi Eropa kontemporer berulang kali menyebutnya sebagai 'orang Yahudi': dokumen negara Inggris pada tahun 1533 menggambarkannya sebagai bajak laut barbar Yahudi yang terkenal, dan dalam referensi Portugis tahun 1528, ia diberi gelar 'Yahudi Agung.'{cite:wikipedia-sinan-reis-en} Berdasarkan hal ini, Edward Kreitzler menyatakan dalam bukunya "Jewish Pirates in the Caribbean" (2009) bahwa Sinan lahir dari keluarga Yahudi Sephardic yang diasingkan dari Spanyol atau Portugal, dan bahwa keluarga tersebut kemudian pindah ke Izmir Ottoman.{cite:kritzler-jewish-pirates-2009} Sebaliknya, sejarawan Spanyol kontemporer Francisco López de Gomara menafsirkan judul tersebut dengan cara yang sangat berbeda, berargumen bahwa 'Yahudi' tidak menunjukkan asal-usul Yahudi melainkan pelarian Sinan dari kapal Kristen tempat ia menjadi tahanan.{cite:gomara-cronica-barbarrojas-1853} Sumber Ottoman tetap diam mengenai asal-usul Sinan, sehingga asal-usul dan agama pribadinya tetap tidak pasti dalam catatan ini.{cite:wikipedia-sinan-reis-en}

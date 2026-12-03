@@ -2,10 +2,11 @@
 id: work/gharnata-ashur
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/gharnata-ashur.md}
 ---
-## Overview
-The trilogy by Radwa Ashour (1994–1995) about al-Andalus after the fall of Granada: a Morisco family across three generations between staying, leaving and resistance, from the catastrophe of 1492 to the burning of books in the squares of Granada. {cite:wikidata}
+## Ringkasan
+Trilogi Radwa Ashour (1994–1995) tentang Andalusia setelah jatuhnya Granada: sebuah keluarga Morisco yang membentang selama tiga generasi antara tinggal, pergi, dan perlawanan, mulai dari Nakba tahun 1492 hingga pembakaran buku di alun-alun Granada. {cite:wikidata}
 
-## Legacy
-Among the best-known Arabic novels about al-Andalus; it rewrote the Andalusian tragedy in the voices of women and workers, not only of kings. {cite:wikidata}
+## Dampak
+Salah satu novel Arab paling terkenal tentang Andalusia; ia menulis ulang tragedi Andalusia dengan suara perempuan dan pekerja, bukan hanya raja. {cite:wikidata}

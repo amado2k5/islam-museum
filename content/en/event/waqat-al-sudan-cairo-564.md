@@ -2,18 +2,19 @@
 id: event/waqat-al-sudan-cairo-564
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/waqat-al-sudan-cairo-564.md}
 ---
-## Overview
-In early Dhu al-Qa'da 564 AH the Sudanese troops in [[place/cairo|Cairo]] fought the army of [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] between the two palaces, after the killing of [[person/mutamin-al-khilafa|Mu'tamin al-Khilafa]]. {cite:kamil-ibn-al-athir p.18-19}
+## Ringkasan
+Pada awal Dhu al-Qi'dah tahun 564 H, tentara Sudan bertempur di [[place/cairo|Kairo]] Angkatan Darat [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] antara Kasserine, setelah pembunuhan [[person/mutamin-al-khilafa|Mu'taman al-Khilafah]]. {cite:kamil-ibn-al-athir p.18-19}
 
-## The cause
-Mu'tamin al-Khilafa was the eunuch of the palace of the Fatimid caliph al-Adid and the one who controlled it. He was killed after his correspondence with the Franks inviting them to Egypt was exposed. Salah al-Din dismissed the palace servants and appointed Baha' al-Din Qaraqush over them. {cite:kamil-ibn-al-athir p.18-19}
+## Alasannya
+Mu'tamin al-Khalifa adalah kasim dan pengendali istana Fatimiyah al-Adid. Ia dibunuh setelah korespondensinya dengan bangsa Franka untuk memanggil mereka ke Mesir terbongkar. Salah al-Din memberhentikan para pelayan istana dan menunjuk Baha' al-Din Qaraqush sebagai pengganti. {cite:kamil-ibn-al-athir p.18-19}
 
-## The fighting
-The Sudanese were angered by his killing, because he had favoured them. The report says that their number exceeded fifty thousand; they sought war against the Salahi troops, and fought between the two palaces, and killing grew among both sides. {cite:kamil-ibn-al-athir p.18-19}
+## Pertempuran
+Sudan marah atas pembunuhannya karena dia fanatik terhadap mereka. Narasi menyebutkan bahwa jumlah mereka melebihi lima puluh ribu, sehingga mereka menuju Perang Prajurit Salhiya, bertempur antara dua istana, dan jumlah pembunuhan di kedua belah pihak meningkat. {cite:kamil-ibn-al-athir p.18-19}
 
-## The end
-Salah al-Din sent men who burned their quarter known as al-Mansura. They were routed, asked for safety and were expelled from Egypt, except those who took refuge in Giza. [[person/shams-al-dawla-turanshah|Shams al-Dawla]], the brother of Salah al-Din, crossed to them with a body of the army, and destroyed most of them with the sword. {cite:kamil-ibn-al-athir p.18-19}
+## Tamat
+Salah al-Din mengirim mereka yang membakar lingkungan terkenal mereka di Mansoura. Mereka dikalahkan, mencari perlindungan, dan diusir dari Mesir kecuali bagi mereka yang mencari perlindungan di Giza. Ia menyeberang ke arah mereka [[person/shams-al-dawla-turanshah|Shams al-Dawla]] Saudara Salah al-Din adalah bagian dari sekelompok tentara, dan ia memusnahkan sebagian besar dari mereka dengan pedang. {cite:kamil-ibn-al-athir p.18-19}
 
-The Gregorian date (around August 1169 CE) is derived from the Hijri date.
+Kalender Gregorian (sekitar Agustus 1169 M) berasal dari kalender Hijriah.

@@ -2,10 +2,11 @@
 id: concept/zij-sabi-computing-the-head-and-tail-from-the-moons-place
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-computing-the-head-and-tail-from-the-moons-place.md}
 ---
-## Summary
-Al-Battani finds the position of the northern node, called the head of the dragon, from the mean for the time sought, using the method for finding the means. Full circuits are removed and the rest is counted from the first point of Aries. The tail falls on the diameter of the sphere, the point opposite the head, degree for degree. {cite:zij-sabi-nallino-byblion p.113}.
+## Ringkasan
+Siku mencari lokasi node utara, yang disebut kepala naga, dari waktu rata-rata yang dibutuhkan, menggunakan metode means. Lingkaran lengkap dihilangkan, dan sisanya dihitung dari titik pertama beban. Ekor terletak pada diameter bola, titik yang berlawanan dengan kepala, derajat demi derajat. {cite:zij-sabi-nallino-byblion p.113}.
 
-## The term and the place
-He notes that the northern node, called the head of the dragon, and the tail are the two places where the inclined sphere meets the zodiac, already described in the chapter on the Moon's spheres. {cite:zij-sabi-nallino-byblion p.113}.
+## Istilah dan tempat
+Perlu dicatat bahwa Node Utara, yang disebut Kepala Naga, dan ekor adalah dua tempat di mana bola miring bertemu dengan bola zodiak, seperti yang sudah dijelaskan dalam bab tentang bola bulan. {cite:zij-sabi-nallino-byblion p.113}.

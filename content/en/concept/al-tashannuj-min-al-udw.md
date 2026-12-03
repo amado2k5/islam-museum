@@ -2,16 +2,17 @@
 id: concept/al-tashannuj-min-al-udw
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-tashannuj-min-al-udw.md}
 ---
-## From the stomach and the hurt
-Of this kind is the convulsion of one who vomits a verdigris humour biting the mouth of the stomach, the convulsion arising from the strength of the stomach mouth's sense when bile is driven into it, and the convulsion arising for a disorder in the stomach, the womb and the nervous organs {cite:canon-ibn-sina-print-v2 p.144}
+## Dari perut dan rasa sakit
+Jenis ini termasuk kejang akibat muntah bunga hijau yang menggigit mulut perut, kejang yang disebabkan oleh kekuatan indera lambung saat empedu didorong masuk, dan kejang akibat gangguan di lambung, rahim, dan organ saraf {cite:canon-ibn-sina-print-v2 p.144}
 
-## From sting, cut and gnawing
-The convulsion arising from the sting of the scorpion, the tarantula and the snake on a nerve, or a cut striking the nerve, or its gnawing {cite:canon-ibn-sina-print-v2 p.144}
+## Dari gigitan, luka, dan kunyah
+Kejang yang disebabkan oleh sengatan kalajengking, laba-laba tarantula, ular di saraf, luka saraf, atau luka gigitan saraf, atau gigitan {cite:canon-ibn-sina-print-v2 p.144}
 
-## Worms
-Near this is the convulsion occurring for worms {cite:canon-ibn-sina-print-v2 p.145}
+## cacing
+Di dekat sini, terjadi kejang cacing {cite:canon-ibn-sina-print-v2 p.145}
 
-## Sharing of womb and bladder (labelled listing, held for the founder's ruling)
-The book counts among the causes of convulsion the brain's sharing with the womb in its diseases, and the bladder and the like {cite:canon-ibn-sina-print-v2 p.144}
+## Berbagi rahim dan kandung kemih (diberi label dengan daftar khusus, yang dicadangkan untuk penilaian pendiri)
+Buku ini termasuk salah satu penyebab kejang yang dimiliki otak bersama rahim dalam penyakit, kandung kemih, dan penyakit serupa {cite:canon-ibn-sina-print-v2 p.144}

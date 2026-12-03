@@ -2,15 +2,16 @@
 id: person/mutarrif-ibn-saydan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mutarrif-ibn-saydan.md}
 ---
 
 ## Overview
-Mutarrif ibn Saydan al-Bahili of Banu Jana'a, whom Mus'ab ibn al-Zubayr appointed as police chief of Basra. He was killed in revenge for a highway robber whom he had killed. {cite:futuh-buldan-maarif-1407}
+Mutrif bin Saydan al-Buhaili dari Banu Jannah, yang diangkat Mus'ab bin al-Zubayr sebagai kepala polisi Basra. Ia dibunuh sebagai balas dendam atas pencuri yang membunuhnya. {cite:futuh-buldan-maarif-1407}
 
-## His killing
-Mutarrif killed al-Nabi ibn Ziyad ibn Zabyan, a highway robber. His brother Ubayd Allah sought revenge for him, stabbed Mutarrif and killed him. {cite:futuh-buldan-maarif-1407}
+## Pembunuhan
+Muttarif membunuh Nabi ibn Ziyad ibn Zubyan, si pencuri. Saudaranya Ubayd Allah membalas dendam untuknya, tetapi Muttarif menusuk dan membunuhnya. {cite:futuh-buldan-maarif-1407}
 
-Then Ubayd Allah joined Abd al-Malik ibn Marwan, and fought with him against Mus'ab, killed him and cut off his head. {cite:futuh-buldan-maarif-1407}
+Kemudian Ubayd Allah bergabung dengan Abd al-Malik ibn Marwan dan bertempur bersamanya melawan Misbah, membunuhnya dan memenggal kepalanya. {cite:futuh-buldan-maarif-1407}
 
-The pages are not given in the data; a second source is needed.
+Halaman tidak disebutkan dalam data; sumber kedua diperlukan.

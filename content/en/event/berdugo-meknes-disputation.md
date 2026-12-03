@@ -2,17 +2,18 @@
 id: event/berdugo-meknes-disputation
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/berdugo-meknes-disputation.md}
 ---
-## Summary
-A Hebrew manuscript from Meknes documenting a direct debate between Rabbi Berdugo and an unnamed Sunni scholar in the late eighteenth century. {cite:tandfonline-berdugo-meknes}
+## Ringkasan
+Sebuah manuskrip Ibrani dari Meknes mendokumentasikan perdebatan langsung antara Rabbi Berdugo dan seorang ulama Sunni anonim pada akhir abad kedelapan belas. {cite:tandfonline-berdugo-meknes}
 
-## The exchanges
-Abrogation of the earlier law, the immutability of the Torah, and history as a sign of divine favour — axes that remain those of Muslim–Jewish disputation today.
+## Detektif
+Penghapusan hukum pertama, keteguhan Taurat, dan penandaan sejarah sebagai tanda kepuasan ilahi — tema-tema yang hingga kini tetap menjadi sumbu perdebatan Islam–Yahudi.
 
 ## The exchange — what each side said
-- **The Muslim interlocutor (in the manuscript)**: the move into Islamic sovereignty argues the message's truth — continued Jewish exile after the departure invites the question of divine favour; and the Qur'an abrogates Mosaic rulings.
-- **Berdugo**: the Torah is eternal and cannot be abrogated — God's law for Israel does not change, and exile does not annul the covenant; prophecy is tested by the received tradition, not political circumstance.
-- **The Muslim interlocutor**: Jesus and Muhammad brought a new law as Moses did, and the nations' acceptance witnesses its origin.
-- **Berdugo**: gathering does not prove truth — mass acceptance witnesses its age, not the text's eternity; the Torah's steadfastness is the prior proof.
-- **The value**: the Meknes manuscript records the late Jewish–Islamic exchange verbatim — the arguments of abrogation, covenant and exile as they ran in a single sitting. {cite:tandfonline-berdugo-meknes}
+- **Muslim Axis (dalam manuskrip)**: Transisi ke negara Islam sebagai bukti kebenaran pesan — keberadaan orang Yahudi di diaspora setelah mereka pergi menuntut pertanyaan tentang rahmat ilahi; dan pembatalan Al-Qur'an sesuai dengan putusan Musa.
+- **Bardugo**: Taurat itu kekal dan tidak dapat dibatalkan — hukum Allah untuk Anak-anak Israel tidak berubah, pengasingan tidak membatalkan perjanjian; dan nubuat diuji oleh Sunnah asli, bukan oleh keadaan politik.
+- **Topik Muslim**: Yesus dan Muhammad datang dengan hukum baru tepat saat Musa datang, dan penerimaan agama baru oleh bangsa-bangsa adalah bukti asal-usulnya.
+- **Bardugo**: Jamak tidak membuktikan kebenaran — Kehadiran massal adalah saksi zamannya, bukan keabadian teks; penetapan Taurat lebih layak dibuktikan.
+- **Nilai**: Naskah Meknassi mencatat wacana Yahudi–Islam akhir secara harfiah—argumen untuk pembatalan, perjanjian, dan eksposisi yang beredar dalam satu sesi. {cite:tandfonline-berdugo-meknes}

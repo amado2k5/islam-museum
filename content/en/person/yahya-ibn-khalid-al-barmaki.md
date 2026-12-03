@@ -2,12 +2,13 @@
 id: person/yahya-ibn-khalid-al-barmaki
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yahya-ibn-khalid-al-barmaki.md}
 ---
 ## Overview
-Yahya ibn Khalid al-Barmaki, vizier of al-Rashid, son of [[person/khalid-ibn-barmak|Khalid ibn Barmak]] and one of the [[group/barmakids|Barmakids]] {cite:tarikh-dawla-abbasiyya-taqqush}.
+Yahya bin Khalid al-Barmaki, Menteri Rashid, putra [[person/khalid-ibn-barmak|Khalid bin Barmak]] dan satu [[group/barmakids|Paramakids]] {cite:tarikh-dawla-abbasiyya-taqqush}.
 
-## His learning
-al-Mas'udi reports that when al-Rashid wanted to join the Red Sea with the Mediterranean, Yahya drew his attention to the fact that the Byzantines might seize people from the two holy cities, and al-Rashid refrained {cite:muruj-al-dhahab p.558}. He was a man of learning and reflection, and he had a council where the people of theology, and the holders of opinions and sects, gathered {cite:muruj-al-dhahab p.357-358}.
+## Ajari dia
+Al-Mas'udi menceritakan bahwa ketika Al-Rashid ingin menghubungkan Laut Merah dengan Laut Mediterania, Yahya menarik perhatiannya pada kemungkinan bahwa Bizantium mungkin merebut orang-orang dari dua kota suci tersebut, tetapi Al-Rashid menahan diri untuk melakukannya {cite:muruj-al-dhahab p.558}. Ia adalah seorang yang terpelajar dan reflektif, dan ia memiliki dewan di mana para tokoh teologi, pemimpin opini, dan denominasi berkumpul {cite:muruj-al-dhahab p.357-358}.
 
-Ibn al-Nadim reports that Sibawayh came to Iraq seeking him, and he brought him together with al-Kisa'i and al-Akhfash. He sent a man to India to bring drugs and to write down their religions, and the Barmakids took care of the scholars and physicians of India {cite:fihrist-ibn-al-nadim p.143} {cite:fihrist-ibn-al-nadim p.484}.
+Ibn al-Nadim menyebutkan bahwa Safawiyyah datang ke Irak untuk mencarinya, dan ia mengumpulkannya bersama al-Kisa'i dan Al-Akhfash. Ia mengirim seorang pria ke India untuk membawa narkoba dan menulis agama mereka, dan Barmakid merawat para ulama dan dokter India {cite:fihrist-ibn-al-nadim p.143} {cite:fihrist-ibn-al-nadim p.484}.

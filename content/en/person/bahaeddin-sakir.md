@@ -2,28 +2,29 @@
 id: person/bahaeddin-sakir
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bahaeddin-sakir.md}
 ---
 
-# Bahaeddin Şakir
+# Bahaa Eddin Shaker
 
-Bahaeddin Şakir (1874–1922) was an Ottoman physician who became one of the most powerful organisers of the Committee of Union and Progress, head of the political section of the wartime Special Organization, and — by the account the articles carry — one of the architects of the 1915 deportations and massacres of Ottoman Armenians, for which an Istanbul court martial sentenced him to death in absentia. {cite:wikipedia-bahaeddin-sakir-en}
+Bahaa al-Din Shakir (1874–1922) adalah seorang dokter Ottoman yang menjadi salah satu pengorganisir paling berpengaruh dari Union and Progress Association, kepala seksi politik dalam formasi khusus selama masa perang, dan—menurut narasi dalam kedua artikel tersebut—salah satu arsitek perpindahan dan pembantaian orang Armenia Ottoman pada tahun 1915, yang menyebabkan Pengadilan Militer Istanbul menjatuhkan hukuman mati secara in absentia. {cite:wikipedia-bahaeddin-sakir-en}
 
-## Formation
+## Komposisi
 
-He was born in 1874 at Sliven (İslimiye) in Ottoman Bulgaria, into a Circassian family; his father was Mehmed Şakir Bey. After the Military Medical Academy in Istanbul, where he specialised in histology, he was exiled to Damascus for Unionist activity, escaped to Paris in 1899 and worked with Ahmed Rıza's Young Turk circle, then returned after the 1908 revolution. The Turkish article names him the founder of forensic medicine in Turkey and the author of its first copyrighted textbook in the field. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr}
+Ia lahir pada tahun 1874 di Slieven (Islamiya) di Bulgaria Ottoman, dalam keluarga Circassian; ayahnya adalah Muhammad Shakir Bey. Setelah sekolah kedokteran militer di Istanbul, di mana ia mengkhususkan diri dalam histologi, ia diasingkan ke Damaskus karena aktivitas federalnya, melarikan diri ke Paris pada tahun 1899, bekerja dengan lingkaran Ahmed Reza dari Turki Muda, lalu kembali setelah revolusi 1908. Artikel Turki menyebutnya sebagai pendiri kedokteran forensik di Turki dan penulis buku pertama yang ditulis tentang hal tersebut. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr}
 
-## Unionist career
+## Karier Federalnya
 
-Şakir sat on the CUP's central committee, wrote for and directed Şûrâ-yı Ümmet, organised the party's provincial branches, and during the First World War headed the political section of the Teşkilât-ı Mahsusa (Special Organization). The English article quotes his letter of 3 March 1915 to a provincial official and describes, citing Dadrian, Kieser and other scholars, his role in ordering and supervising the deportations in the eastern provinces and his work to keep the Unionist network alive after the 1918 armistice, through the Karakol organisation in Istanbul and exile in Berlin. {cite:wikipedia-bahaeddin-sakir-en}
+Shakir duduk di Komite Sentral Persatuan dan Kemajuan, menulis dan mengelola 'Shura Amt,' mengorganisir cabang partai di negara bagian, dan selama Perang Dunia I memimpin bagian politik dalam formasi khusus. Artikel berbahasa Inggris menyampaikan suratnya tertanggal 3 Maret 1915 kepada seorang pejabat provinsi, yang menggambarkan—mengutip Dadrian, Keizer, dan peneliti lainnya—perannya dalam mengeluarkan dan mengawasi perintah deportasi di negara bagian timur, serta pekerjaannya setelah gencatan senjata 1918 untuk menjaga jaringan Federalis tetap hidup dengan mengorganisir Karakol di Istanbul dan kemudian mengasingkannya di Berlin. {cite:wikipedia-bahaeddin-sakir-en}
 
 ## Death
 
-On 17 April 1922, on Uhlandstraße in Charlottenburg, Berlin, Armenian operatives Arshavir Shirakian and Aram Yerganian shot him dead, together with Cemal Azmi, under the Armenian Revolutionary Federation's Operation Nemesis. He was buried in the cemetery of Berlin's Şehitlik Mosque. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr}
+Pada 17 April 1922, di Jalan Åland di Charlottenburg, Berlin, aktivis Armenia Arshavir Shirakyan dan Aram Yerghanian menembaknya, dan ia ditembak bersama Jamal Azmi, sebagai bagian dari Operasi Nemesis yang diselenggarakan oleh Persatuan Revolusioner Armenia. Ia dimakamkan di pemakaman Masjid Para Martir di Berlin. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr}
 
-## Affiliation
+## Memiliki
 
-No source records any affiliation for him. The English article describes his pan-Turkist and Turanist politics and his wartime role without any statement of his own belief; one journal article it cites discusses the deportations in religious terms, which is a claim about the event, not about him. The Turkish article is likewise silent, and Wikidata carries no religion value for his item, so this record states none. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr} {cite:wikidata-bahaeddin-sakir}
+Tidak ada sumber yang membuktikan afiliasi dengannya. Artikel berbahasa Inggris menggambarkan kebijakan nasionalis Turki dan Turan serta perannya selama perang tanpa menyebutkan keyakinannya; dan sebuah artikel jurnalistik yang ia kutip membahas perpindahan dalam istilah agama, yang berarti pembicaraan tentang peristiwa tersebut, bukan tentang itu. Artikel Turki juga diam, dan Wikidata tidak memegang nilai religius untuk elemennya, jadi catatan ini tidak membuktikan apa pun. {cite:wikipedia-bahaeddin-sakir-en} {cite:wikipedia-bahaeddin-sakir-tr} {cite:wikidata-bahaeddin-sakir}
 
 ## Sources
 

@@ -2,41 +2,36 @@
 id: work/al-mughni-an-haml-al-asfar
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker G), translation from the Arabic"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker G)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/ihya-shamela-dar-al-marifa pp. 3-6 and footnotes cited; source/ihya-kitab-al-shab-pts13-16 pp. 712, 787-788; source/ihya-dar-al-marifa-1982-v3 p. 5; source/kashf-zunun-furqan p. 221-223"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-mughni-an-haml-al-asfar.md}
 ---
-## Summary
-Al-Mughni 'an Haml al-Asfar fi al-Asfar fi Takhrij ma fi al-Ihya' min al-Akhbar ("What spares one from carrying tomes on journeys: tracing the reports in the Ihya'") is the work of the hadith master [[person/abd-al-rahim-al-iraqi|Zayn al-Din Abu al-Fadl Abd al-Rahim ibn al-Husayn al-Iraqi]] tracing the hadith of al-Ghazali's [[work/ihya-ulum-al-din|Ihya' 'Ulum al-Din]]. It is an abridgement that gives the opening words of each hadith, its Companion, who transmitted it and its grade. {cite:ihya-dar-al-marifa-1982-v3 p. 5} {cite:ihya-shamela-dar-al-marifa p. 5} {cite:ihya-shamela-dar-al-marifa p. 6} Dar al-Ma'rifa in Beirut prints it "beneath" the Ihya', and in the Shamela file it appears as footnotes under the text. {cite:ihya-dar-al-marifa-1982-v3 p. 5} {cite:ihya-shamela-dar-al-marifa p. 3}
+## Ringkasan
+"Al-Mughni 'an Hamal al-Asfar fi al-Asfar fi Takhrij ma fi al-Ihya' min al-Akhbar" - Kitab Al-Hafiz [[person/abd-al-rahim-al-iraqi|Zain al-Din Abu al-Fadl Abd al-Rahim ibn al-Husayn al-Iraqi]] Dalam autentikasi hadis [[work/ihya-ulum-al-din|Menghidupkan Kembali Ilmu Agama]] oleh Al-Ghazali, dan ini adalah ringkasan di mana ia menyebutkan akhir hadits, para sahabatnya, naratornya, dan pangkatnya. {cite:ihya-dar-al-marifa-1982-v3 p. 5} {cite:ihya-shamela-dar-al-marifa p. 5} {cite:ihya-shamela-dar-al-marifa p. 6} Buku ini dicetak oleh Dar Al-Ma'arifa di Beirut dengan 'catatan kaki' tentang kebangkitan, dan berkas Al-Shamela menyertakan catatan kaki di bawah teks. {cite:ihya-dar-al-marifa-1982-v3 p. 5} {cite:ihya-shamela-dar-al-marifa p. 3}
 
-## How it was written, in al-Iraqi's words
-Al-Iraqi says in his introduction that God enabled him to complete his discussion of the hadith of the Ihya' "in the year fifty-one", but he could not locate some of them, so he put off the fair copy until the year sixty, by which time he had found much of what had escaped him; he then began a fair copy as a medium-sized work and was slow to finish it. {cite:ihya-shamela-dar-al-marifa p. 4} {cite:ihya-shamela-dar-al-marifa p. 5} When a group repeatedly asked him to complete it, he abridged it "to the utmost, so that it would be easy to obtain and to carry on journeys", hence its title. {cite:ihya-shamela-dar-al-marifa p. 5} {cite:ihya-shamela-dar-al-marifa p. 6} Hajji Khalifa reports that al-Iraqi composed two works tracing the Ihya's hadith in 751, one of them large. {cite:kashf-zunun-furqan p. 221-223}
+## Kisah komposisinya yang diceritakan oleh orang Irak
+Al-Iraqi mengatakan dalam pengantarnya bahwa Tuhan memberinya kesempatan untuk menyelesaikan pembahasan tentang hadis kebangkitan "pada tahun lima puluh satu," tetapi ia tidak dapat mengidentifikasi beberapa di antaranya, sehingga ia menunda pemutihan hingga tahun enam puluh, di mana ia memperoleh banyak yang kurang, lalu mulai memutihkannya dalam karya berukuran sedang dan lambat menyelesaikannya. {cite:ihya-shamela-dar-al-marifa p. 4} {cite:ihya-shamela-dar-al-marifa p. 5} Kemudian sekelompok orang berulang kali memintanya untuk menyelesaikannya, dan ia merangkum "dengan cara yang paling ringkas agar lebih mudah didapatkan dan dibawa dalam perjalanan," itulah asal namanya. {cite:ihya-shamela-dar-al-marifa p. 5} {cite:ihya-shamela-dar-al-marifa p. 6} Haji Khalifa melaporkan bahwa al-Iraqi menulis dua buku pada tahun 751 tentang pengesahan hadits Ihya, salah satunya besar. {cite:kashf-zunun-furqan p. 221-223}
 
-At the end of the Kitab al-Sha'b edition is a closing note in which al-Iraqi says he completed the draft of this work in 751 and completed the fair copy of this abridgement from it on Monday 12 Rabi' al-Awwal 790. {cite:ihya-kitab-al-shab-pts13-16 p. 712}
+Dalam edisi terakhir Kitab Rakyat, terdapat kesimpulan di mana Al-Iraqi mengatakan bahwa ia menyelesaikan rancangan karya ini pada tahun 751 AH dan menyelesaikan pemutihan ringkasan ini pada hari Senin, 12 Rabi' al-Awwal 790. {cite:ihya-kitab-al-shab-pts13-16 p. 712}
 
-## Method
-Al-Iraqi sets out his method in the introduction: {cite:ihya-shamela-dar-al-marifa p. 5} {cite:ihya-shamela-dar-al-marifa p. 6}
+## Kurikulum
+Al-Iraqi mendefinisikan metodologinya dalam pengantarnya: {cite:ihya-shamela-dar-al-marifa p. 5} {cite:ihya-shamela-dar-al-marifa p. 6}
 
-- He limits himself to the opening of the hadith, its Companion, its source, and whether it is sound, good or weakly sourced, which he considers "the greatest aim" for those devoted to the hereafter and for many hadith scholars. {cite:ihya-shamela-dar-al-marifa p. 5}
-- He points out what has no basis in the standard source books. {cite:ihya-shamela-dar-al-marifa p. 5}
-- If a hadith is in both Sahihs or one of them, he refers only to that; otherwise to whichever of the remaining Six Books has it; he refers beyond the Six only for a sound reason, such as a book whose author committed to soundness or one closer to the Ihya's wording. {cite:ihya-shamela-dar-al-marifa p. 5} {cite:ihya-shamela-dar-al-marifa p. 6}
-- If al-Ghazali repeats a hadith in one chapter he mentions it only the first time; if in another chapter he mentions it and notes that it came earlier, admitting that he may have overlooked this. {cite:ihya-shamela-dar-al-marifa p. 6}
-- By citing a source he does not mean the exact wording, which may be verbatim, by meaning or with variation "on the rule of the mustakhraj works"; where he did not find a hadith he usually gives something that serves in its place. {cite:ihya-shamela-dar-al-marifa p. 6}
+- Ia membatasi dirinya pada batas hadis itu, pendampingnya, naratifnya, serta memperjelas keaslian, kebaikan, atau kelemahan naratifnya, dan menganggap ini sebagai "niat terbesar" menurut anak-anak Akhirat dan banyak ulama hadis. {cite:ihya-shamela-dar-al-marifa p. 5}
+- Buku ini memperjelas apa yang tidak berdasar dalam buku-buku prinsip. {cite:ihya-shamela-dar-al-marifa p. 5}
+- Jika hadits ada dalam dua Sahih atau salah satunya, ia hanya mengaitkannya kepadanya; jika tidak, ia mengaitkannya dengan seseorang dari enam Sahih lainnya dan hanya mengaitkannya dengan orang lain untuk tujuan yang sah, misalnya jika ada dalam kitab yang penulisnya berpegang pada keaslian atau lebih dekat dengan kata-kata Ihya. {cite:ihya-shamela-dar-al-marifa p. 5} {cite:ihya-shamela-dar-al-marifa p. 6}
+- Jika al-Ghazali mengulangi hadits di satu bab, ia hanya menyebutkannya pada percobaan pertama, dan jika ia mengulanginya di bab lain, ia menyebutkannya dan menunjukkan presedennya, mengakui bahwa ia mungkin telah melewatkannya. {cite:ihya-shamela-dar-al-marifa p. 6}
+- Atribusi tidak berarti kata-kata yang tepat; bisa saja secara harfiah atau bermakna berdasarkan ekstraksi. Jika hadits tidak disebutkan, biasanya sudah cukup. {cite:ihya-shamela-dar-al-marifa p. 6}
 
-## Examples of his judgements
-Al-Iraqi's verdicts appear in the footnotes of the books the museum's entries cover. On one hadith on sincerity he says al-Tirmidhi declared it sound, and of another report that its two transmitters are "both abandoned"; {cite:ihya-shamela-dar-al-marifa p. 8119} {cite:ihya-shamela-dar-al-marifa p. 8120} of a hadith in the censure of status he says "I did not find it"; {cite:ihya-shamela-dar-al-marifa p. 5550} and of another, on contentment, that its chain is "very weak". {cite:ihya-shamela-dar-al-marifa p. 7993} Such footnotes are quoted in the entries on [[concept/ikhlas|sincerity]], [[concept/hubb-al-jah|the love of status]], [[concept/faqr|poverty]] and [[concept/rida-bil-qada|contentment with God's decree]].
+## Contoh putusan mereka
+Putusan Al-Iraqi tercantum di pinggir buku yang tertutup di pintu masuk museum: ia mengatakan dalam hadits tentang Ikhlas bahwa Al-Tirmidhi mengautentikasinya, dan dalam laporan lain bahwa naratornya "keduanya ditinggalkan." {cite:ihya-shamela-dar-al-marifa p. 8119} {cite:ihya-shamela-dar-al-marifa p. 8120} Ia mengatakan dalam sebuah hadits yang mengkritik status tersebut bahwa "Saya tidak menemukannya," {cite:ihya-shamela-dar-al-marifa p. 5550} Dalam hadits lain tentang al-Ridha, ia memiliki rantai transmisi yang "sangat lemah." {cite:ihya-shamela-dar-al-marifa p. 7993} Dan dari catatan kaki ini muncul di pintu masuk [[concept/ikhlas|Ketulusan]] و [[concept/hubb-al-jah|cinta pada prestise]] و [[concept/faqr|Kemiskinan]] و [[concept/rida-bil-qada|Kepuasan terhadap peradilan]].
 
-## Its place in the debate over the Ihya'
-[[person/abd-al-qadir-ibn-shaykh-aydarus|Al-Aydarus]], in Ta'rif al-Ahya', relies on al-Iraqi when answering attacks on the Ihya's hadith: among those who answered for al-Ghazali, he says, was the hadith master al-Iraqi, who showed in his tracing that most of what al-Ghazali cites is not fabricated, and that the small remainder al-Ghazali transmitted from others or distanced himself from with the formula "it is related". {cite:ihya-kitab-al-shab-pts13-16 p. 787} {cite:ihya-kitab-al-shab-pts13-16 p. 788}
+## Posisinya dalam kontroversi tentang kebangkitan
+dia mengandalkan [[person/abd-al-qadir-ibn-shaykh-aydarus|Al-Aidarous]] Dalam 'Ta'rif al-Ihya' kepada al-Iraqi, ketika menanggapi kritik hadits al-Ihya', ia mengatakan bahwa di antara mereka yang menanggapi al-Ghazali adalah ulama hadis al-Iraqi, dan bahwa sebagian besar yang disebutkan al-Ghazali bukanlah rekaan seperti yang terlihat dalam referensi al-Takhrij, dan bahwa sedikit yang tersisa diceritakan dari orang lain atau ditolak dalam bentuk 'naratif'. {cite:ihya-kitab-al-shab-pts13-16 p. 787} {cite:ihya-kitab-al-shab-pts13-16 p. 788}
 
-## For young visitors
-The Ihya' contains many hadith. The hadith scholar al-Iraqi searched for each one: where it was recorded, which Companion reported it, and whether it is sound or weak, and he wrote it all briefly so that it would be easy to carry when travelling.
+## Untuk pengunjung muda
+Ada banyak hadis dalam "Al-Ihya." Ulama hadis Irak mencari setiap hadits: di mana haditsnya diceritakan, siapa di antara para sahabat yang menceritakannya, dan apakah hadits itu otentik atau lemah, dan ia menulisnya secara singkat agar lebih mudah dibawa selama perjalanan.
 
-## Notes for researchers
-- Shamela page numbers are pages of the file; the page of the closing note in the Kitab al-Sha'b edition is the scan page (printed about 3024).
-- Al-Iraqi's verdicts are attributed to him; the museum does not grade hadith in its own voice.
+## Catatan untuk Peneliti
+- Halaman-halaman berkas Al-Shamela, halaman-halaman berkas; dan halaman kesimpulan dalam edisi Buku Rakyat adalah halaman survei (dicetak sekitar tahun 3024).
+- Putusan al-Iraqi dikaitkan dengannya, dan museum tidak menilai hadits dari suaranya sendiri.

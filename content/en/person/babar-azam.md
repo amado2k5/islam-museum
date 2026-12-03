@@ -2,26 +2,27 @@
 id: person/babar-azam
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/babar-azam.md}
 ---
-## Summary
-Mohammad Babar Azam is a Pakistani international cricketer and a former captain of the Pakistan national team in all three formats, born in [[place/lahore|Lahore]] on 15 October 1994. A right-handed top-order batter known for classical technique and timing, he was a member of the Pakistan team that won the 2017 ICC Champions Trophy and captains Peshawar Zalmi in the Pakistan Super League. {cite:wikipedia-babar-azam-en} {cite:wikipedia-babar-azam-ur} {cite:wikidata-babar-azam}
+## Ringkasan
+Mohammad Babar adalah pemain kriket internasional Pakistan terbesar dan mantan kapten tim nasional Pakistan di ketiga format tersebut, lahir pada tahun [[place/lahore|Lahore]] Pada 15 Oktober 1994. Penyerang tangan kanan di puncak, dikenal dengan teknik dan timing klasiknya, ia menjadi bagian dari tim Pakistan yang memenangkan Champions Trophy 2017 dan memimpin Peshawar Zalmi di Pakistan Super League. {cite:wikipedia-babar-azam-en} {cite:wikipedia-babar-azam-ur} {cite:wikidata-babar-azam}
 
-## Early life
-Babar Azam was born on 15 October 1994 into a family from the Walled City of Lahore. His father Mohammad Azam Siddiqui owned a small watch repair shop and his mother is a housewife; he is the eldest of three siblings. His older first cousins Kamran and Umar Akmal were the reason he was attracted to cricket, and their stories inspired him to take up cricket as his profession. He had been a ball boy at Gaddafi Stadium before joining a cricket academy and starting his domestic career there, sought guidance from Rana Sadiq, his first coach, and went on to captain the Pakistan under-19 side at the 2012 Under-19 World Cup. {cite:wikipedia-babar-azam-en}
+## Asal Usul dan Awal Mula
+Babar Azam lahir pada 15 Oktober 1994, dari keluarga yang berasal dari kota bertembok Lahore; ayahnya, Muhammad Azam, adalah teman bengkel perbaikan jam tangan kecil, dan ibunya adalah ibu rumah tangga, dan dia adalah anak tertua dari tiga bersaudara. Sepupu-sepupu yang lebih tua, Kamran Akmal dan Umar Akmal, adalah alasan keterikatannya pada kriket, dan kisah mereka menginspirasinya untuk mengejar karier. Dia bekerja sebagai anak bola di stadion Gaddafi sebelum bergabung dengan akademi kriket dan memulai karier lokalnya di sana. Dia menerima dasar-dasar memukul dari pelatih pertamanya Rana Sadiq, kemudian bergabung dengan skuad junior Pakistan dan memimpin tim Pakistan U-19 di Piala Dunia U-19 2012. {cite:wikipedia-babar-azam-en}
 
-## International rise
-He made his ODI debut on 31 May 2015 against Zimbabwe, scoring 54 off 60 balls, and his T20I debut on 7 September 2016 against England. In the 2016 home series against the West Indies he scored his maiden international century (120), a second century (123) and a third consecutive century (117), becoming the only batsman to score 350 or more runs in a three-match ODI series (360). He made his Test debut on 13 October 2016 against the West Indies in Dubai and scored 69 in his first innings, the first player to score a fifty on Test debut in a day/night Test. In January 2017 he became, at the time, the joint-fastest player and the fastest for Pakistan to 1,000 ODI runs, in his 21st innings. {cite:wikipedia-babar-azam-en}
+## Kenaikan Internasional
+Ia tampil dalam pertandingan satu hari pada 31 Mei 2015 melawan Zimbabwe, mencetak 54 run dari 60 bola di debutnya, dan tampil di pertandingan T20 pada 7 September 2016 melawan Inggris. Dalam seri West Indies tahun 2016, ia mencetak seratus internasional pertamanya (120), kemudian seratus kedua (123), dan ketiga berturut-turut (117), menjadi satu-satunya pemain yang mencetak lebih dari 350 run dalam seri satu hari tiga pertandingan (360). Ia tampil di Test pada 13 Oktober 2016 melawan West Indies di Dubai, mencetak 69 run di inning pertamanya, menjadi pemain pertama yang mencetak setengah ratus dalam pertandingan Test malam di pertandingan Test. Pada Januari 2017, ia menjadi pemain tercepat Pakistan saat itu yang mencapai 1.000 inning dalam pertandingan satu hari (21 inning). {cite:wikipedia-babar-azam-en}
 
-He was in the Pakistan team that won the 2017 Champions Trophy, scoring 46 in the final against India. At the 2019 World Cup he became the fastest Pakistani, in terms of innings, to 3,000 ODI runs (68), scored his 10th ODI century (101 not out) against New Zealand, and broke Javed Miandad's record for the most runs by a Pakistani in a single World Cup edition, with 474 runs in 8 innings. {cite:wikipedia-babar-azam-en}
+Ia menjadi bagian dari tim Pakistan yang memenangkan Champions Trophy 2017 dan mencetak 46 run di final melawan India. Di Piala Dunia 2019, ia menjadi pemain Pakistan tercepat yang mencapai 3.000 run satu hari (68), mencetak yang ke-100 (101 tidak keluar) melawan Selandia Baru, dan memecahkan rekor Javed Miandad untuk inning Pakistan terbanyak dalam satu edisi Piala Dunia, dengan total 474 inning dalam 8 inning. {cite:wikipedia-babar-azam-en}
 
-## Captaincy and records
-He was named vice-captain in ODIs and T20Is in 2019 and T20I captain in October 2019, went on to captain Pakistan in all three formats, and led them to the final of the 2022 T20 World Cup in Australia. He stepped down from the all-format captaincy after the 2023 ODI World Cup, as the sources record, and remained a senior batter. He won the ICC Men's ODI Cricketer of the Year award in 2021 and 2022 — the only Pakistani to win it — and reached number one in the ICC ODI and T20I batting rankings. As the article records in October 2026, his career stood at 66 Tests, 144 ODIs and 145 T20 Internationals; he is a still-active player and these totals change with every match. {cite:wikipedia-babar-azam-en} {cite:wikipedia-babar-azam-ur}
+## Kepemimpinan dan jumlah
+Ia diangkat sebagai wakil kapten pada pertandingan 21st Day pada 2019, kemudian menjadi kapten Pakistan dalam pertandingan T20 pada Oktober 2019, kemudian memimpin Pakistan dalam ketiga format, dan membawa mereka ke final Piala Dunia T20 2022 di Australia. Ia mengundurkan diri sebagai kapten semua format setelah Piala Dunia Satu Hari 2023, menurut sumber, dan tetap menjadi batsman utama tim. Ia memenangkan ICC Award untuk Pemain Satu Hari Terbaik pada 2021 dan 2022, menjadi satu-satunya pemain Pakistan yang memenangkannya, dan mencapai peringkat nomor satu dalam peringkat 21st Day Bats. Per Oktober 2026, seperti yang dicatat artikel, rekornya mencapai 66 pertandingan Test, 144 pertandingan satu hari, dan 145 Twenty-Day Internationals, jumlah yang tetap aktif dan berubah di setiap pertandingan. {cite:wikipedia-babar-azam-en} {cite:wikipedia-babar-azam-ur}
 
-In the Pakistan Super League he played for Islamabad United and Karachi Kings before captaining Peshawar Zalmi from 2023, and overseas he played for Somerset in England and in other league competitions. {cite:wikipedia-babar-azam-en}
+Di Pakistan Super League, ia bermain untuk Islamabad United dan kemudian Karachi Kings, dan sejak 2023 ia melatih Peshawar Zalmi, bermain di luar negeri untuk Somerset di Inggris dan klub-klub di turnamen lain. {cite:wikipedia-babar-azam-en}
 
-## Reach
-His public significance lies in his standing among the best batters of his generation worldwide, his fixture at the top of the ICC rankings through the early 2020s, and his captaincy of Pakistan in all three formats in his twenties. {cite:wikipedia-babar-azam-en}
+## Dampak dan Audiens
+Signifikansi keseluruhannya terletak pada posisinya di antara pemukul terbaik generasinya di dunia, konsistensinya di peringkat tertinggi International Cricket Council pada awal dua puluhan, dan kepemimpinannya di Pakistan di ketiga format tersebut pada usia dua puluhan. {cite:wikipedia-babar-azam-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.

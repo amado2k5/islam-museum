@@ -2,28 +2,29 @@
 id: person/mustafa-abdul-jalil
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mustafa-abdul-jalil.md}
 ---
-# Mustafa Abdul Jalil
+# Mustafa Abd El Jalil
 
-Mustafa Abdul Jalil (born 6 November 1952) is a Libyan judge and politician who chaired the National Transitional Council from 5 March 2011 to 8 August 2012, and was in that period Libya's de facto head of state after the fall of Muammar Gaddafi's government in the 2011 civil war. {cite:wikipedia-mustafa-abdul-jalil-en} {cite:wikipedia-mustafa-abdul-jalil-ar}
+Mustafa Abdel Jalil (lahir 6 November 1952) adalah seorang hakim dan politisi Libya yang memimpin Dewan Transisi Nasional dari 5 Maret 2011 hingga 8 Agustus 2012. Pada saat itu, ia menjabat sebagai Presiden de facto Libya setelah jatuhnya rezim Muammar Gaddafi dalam perang 2011. {cite:wikipedia-mustafa-abdul-jalil-ar} {cite:wikipedia-mustafa-abdul-jalil-en}
 
-## Early life and judicial career
-He was born on 6 November 1952 in the eastern city of Beida. He graduated in 1975 from the department of Shari'a and law in the Arabic Language and Islamic Studies faculty of the University of Libya, began as an assistant to the secretary of the public prosecutor in Beida, and was appointed a judge in 1978. He became known as a judge who ruled consistently against the regime. {cite:wikipedia-mustafa-abdul-jalil-en} {cite:wikipedia-mustafa-abdul-jalil-ar}
+## Lembaga Kehakiman dan Karier
+Ia lahir pada 6 November 1952, di kota Al-Bayda, Libya timur. Ia lulus pada tahun 1975 dari Departemen Syariah dan Hukum di Fakultas Bahasa Arab dan Studi Islam di Universitas Libya. Ia memulai sebagai asisten Sekretaris Kejaksaan di Al-Bayda, kemudian diangkat menjadi hakim pada tahun 1978. Ia dikenal sebagai hakim yang secara konsisten memutuskan melawan rezim. {cite:wikipedia-mustafa-abdul-jalil-ar} {cite:wikipedia-mustafa-abdul-jalil-en}
 
-## Justice minister and resignation
-In January 2007 he became Gaddafi's minister of justice (secretary of the General People's Committee of Justice). Human Rights Watch and Amnesty International recorded his public criticism of the security agencies for detaining prisoners who had served their sentences or been acquitted, and his inability to order investigations into abuses by officers who enjoyed immunity. In January 2010 he attempted to resign on national television over the failure to release political prisoners; the resignation was rejected. On 21 February 2011, sent to Benghazi during the uprising, he resigned in protest at the excessive use of violence against protesters — the first senior official to do so. A bounty of 500,000 Libyan dinars was announced for his capture. {cite:wikipedia-mustafa-abdul-jalil-en}
+## Kementerian Kehakiman dan Pengunduran Diri
+Pada Januari 2007, ia menjadi Menteri Kehakiman Gaddafi (Sekretaris Komite Umum Rakyat untuk Kehakiman). Human Rights Watch dan Amnesty International mendokumentasikan kritik publiknya terhadap badan keamanan karena menahan tahanan yang telah menyelesaikan hukuman atau dibebaskan, serta kegagalannya memerintahkan penyelidikan atas pelanggaran oleh petugas yang menikmati kekebalan. Pada Januari 2010, ia mencoba mengundurkan diri di televisi nasional sebagai protes atas tidak dibebaskan tahanan politik, namun pengunduran dirinya ditolak. Pada 21 Februari 2011, ia dikirim ke Benghazi selama pemberontakan, mengundurkan diri sebagai protes terhadap penggunaan kekerasan berlebihan terhadap para pengunjuk rasa, menjadi pejabat senior pertama yang melakukannya. Hadiah sebesar 500.000 dinar Libya diumumkan untuk mereka yang ditangkap. {cite:wikipedia-mustafa-abdul-jalil-en}
 
-His earlier record was also questioned: the French magazine L'Express noted that, as president of the Libyan Court of Appeal before 2007, he had presided over the court that confirmed the death sentences in the Bulgarian nurses HIV trial, a point his critics held against his human-rights reputation. {cite:wikipedia-mustafa-abdul-jalil-en}
+Pertanyaan juga muncul mengenai rekam jejaknya sebelumnya: majalah Prancis L'Épresse mencatat bahwa, sebagai presiden Pengadilan Banding Libya sebelum 2007, ia memimpin pengadilan yang menguatkan hukuman mati dalam kasus perawat Bulgaria (kasus AIDS), sebuah poin yang dikutip para kritiknya terkait reputasi hak asasi manusianya. {cite:wikipedia-mustafa-abdul-jalil-en}
 
-## National Transitional Council
-On 24 February 2011 Abdul Jalil chaired a meeting of opposition politicians, former officers, tribal leaders, academics and businessmen in Beida that began the formation of an interim administration based in Benghazi. The National Transitional Council's founding statement of 5 March 2011 named him its chairman. He called for a no-fly zone, promised democratic elections, and on 24 August 2011 said elections would be held within eight months; the council handed power to the elected General National Congress on 8 August 2012. {cite:wikipedia-mustafa-abdul-jalil-en} {cite:wikipedia-mustafa-abdul-jalil-ar}
+## Dewan Transisi Nasional
+Pada 24 Februari 2011, Abdel Jalil memimpin pertemuan di Al-Bayda yang melibatkan politisi oposisi, mantan perwira, pemimpin suku, akademisi, dan pengusaha, serta memprakarsai pembentukan pemerintahan sementara yang berbasis di Benghazi. Pernyataan pendirian Dewan Transisi Nasional pada 5 Maret 2011 menunjuk dia sebagai ketua dewan. Dia menyerukan penerapan zona larangan terbang, menjanjikan pemilihan demokratis, dan mengatakan pada 24 Agustus 2011 bahwa pemilihan akan diadakan dalam waktu delapan bulan; dewan menyerahkan kekuasaan kepada Kongres Nasional Umum yang terpilih pada 8 Agustus 2012. {cite:wikipedia-mustafa-abdul-jalil-ar} {cite:wikipedia-mustafa-abdul-jalil-en}
 
-He was later charged, with ten other council officials, in connection with the July 2011 assassination of General Abdul Fatah Younis, the former interior minister who had defected to the rebels; none was arrested. An email in the leaked Clinton archive alleged that he had ordered the killing — an allegation reported here as the sources give it. In an October 2020 television interview he denied any involvement in Younis's assassination. {cite:wikipedia-mustafa-abdul-jalil-en}
+Kemudian, bersama sepuluh pejabat dewan lainnya, mantan menteri dalam negeri yang membelot ke pemberontak dibunuh pada Juli 2011 dalam pembunuhan Mayor Jenderal Abdel Fattah Younes pada Juli 2011; tidak ada yang ditangkap. Sebuah surat di arsip Clinton yang bocor mengklaim bahwa dia memerintahkan pembunuhan itu — klaim yang disampaikan di sini sesuai laporan sumber. Dalam wawancara televisi pada Oktober 2020, dia membantah keterlibatan dalam pembunuhan Younes. {cite:wikipedia-mustafa-abdul-jalil-en}
 
-## Religion
-No article text names a school for Abdul Jalil. The Arabic article's infobox gives his religion as Muslim in general; Wikidata gives Sunni Islam, a single structured-data value no text corroborates; and his degree in Shari'a and law is his education, not an affiliation. The museum therefore records his faith as unknown, with the Sunni reading resting on the structured value alone. {cite:wikipedia-mustafa-abdul-jalil-ar} {cite:wikidata-mustafa-abdul-jalil} {cite:wikipedia-mustafa-abdul-jalil-en}
+## Agama
+Tidak ada teks dalam artikel yang menyebut Abdul Jalil sebagai aliran pemikiran. Kotak info artikel memberikan agama pada artikel Arab sebagai "Muslim" secara umum; menyediakan Wikidata untuk Islam Sunni, yang merupakan satu nilai data terstruktur yang tidak didukung oleh teks apa pun; dan kesaksiannya dalam Syariah dan hukum adalah pendidikan, bukan afiliasi. Oleh karena itu, museum mencatat agamanya tanpa sekte yang diketahui (tidak diketahui), sementara pembacaan Sunni tetap berdasarkan nilai terstruktur semata. {cite:wikipedia-mustafa-abdul-jalil-ar} {cite:wikidata-mustafa-abdul-jalil} {cite:wikipedia-mustafa-abdul-jalil-en}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

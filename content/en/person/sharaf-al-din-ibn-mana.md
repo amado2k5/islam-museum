@@ -2,10 +2,11 @@
 id: person/sharaf-al-din-ibn-mana
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sharaf-al-din-ibn-mana.md}
 ---
-## Summary
-Abu'l-Fadl Ahmad ibn the great shaykh Kamal al-Din Abu'l-Fath Musa ibn Shaykh Radi al-Din Abu'l-Fadl Yunus ibn Man'a — Irbili by origin — Shafi'i jurist. He wrote a fine commentary on the *Tanbih* in fiqh and abridged the *Ihya' 'ulum al-din* twice, in a large and a small epitome. He held the teaching post at al-Malik al-Mu'azzam's madrasa at Irbil from early Shawwal 610, then moved to Mosul in 617 and the Qahiriyya madrasa was entrusted to him. {cite:wafayat-ayan}
+## Ringkasan
+Abu al-Fadl Ahmad ibn al-Sheikh al-Azim Kamal al-Din Abu al-Fath Musa ibn al-Sheikh al-Radi al-Din Abu al-Fadl Yunus ibn Mina — berasal dari Irbil — adalah seorang ahli hukum Shafi. Ia menulis komentar yang luar biasa tentang *Al-Tanbih* dalam bidang hukum dan merangkum *Ihya 'Alam al-Din* dua kali, dengan contoh besar dan kecil di masing-masing. Ia memegang posisi mengajar di sekolah Raja al-Mu'azzam di Erbil sejak awal Shawwal pada tahun 610, kemudian pindah ke Mosul pada tahun 617 dan ditugaskan ke sekolah Kairo. {cite:wafayat-ayan}
 
-## On him
-Ibn Khallikan said: I used to attend his lesson as a boy, and I never saw anyone deliver lessons like him — he was among the ornaments of existence. {cite:wafayat-ayan}
+## Padanya
+Ibn Khallikan berkata: Saya dulu menghadiri pelajarannya saat saya masih kecil, dan saya tidak pernah melihat siapa pun memberi pelajaran seperti dia — itu adalah hiasan keberadaan. {cite:wafayat-ayan}

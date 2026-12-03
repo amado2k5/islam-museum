@@ -2,17 +2,17 @@
 id: person/miskina-al-tufawiyya
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sifat-al-safwa-tartusi-2012 p.716" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/miskina-al-tufawiyya.md}
 ---
-## Summary
-Miskina al-Tufawiyya is among the women ascetics of [[place/basra|Basra]] in [[work/sifat-al-safwa|Sifat al-Safwa]] (no. 611); she was one of the women who kept constantly to circles of remembrance. {cite:sifat-al-safwa-tartusi-2012 p.716}
+## Ringkasan
+Kasihan Al-Tafawiya dari Abdat [[place/basra|Basra]] dalam [[work/sifat-al-safwa|Karakteristik elit]] (Biografi 611), dan ia termasuk di antara mereka yang secara rutin mencukur leher pria (laki-laki). {cite:sifat-al-safwa-tartusi-2012 p.716}
 
-## The gathering of Isa ibn Zadhan
-From Ammar al-Rahib: she used to attend with them the gathering of Isa ibn Zadhan in [[place/al-ubulla|al-Ubulla]], travelling down from Basra expressly to reach it. {cite:sifat-al-safwa-tartusi-2012 p.716}
+## Dewan Isa bin Zadhan
+Diceritakan tentang Ammar Al-Raheb bahwa ia biasa menghadiri rapat Isa bin Zadhan bersama mereka pada [[place/al-ubulla|Abla]], turun dari Basra sampai mereka datang kepadanya dengan niat. {cite:sifat-al-safwa-tartusi-2012 p.716}
 
-## The dream
-Ammar relates that he saw her in a dream after her death and welcomed her; she said, "Poverty (maskana) has gone and the greatest wealth has come," and that the whole of Paradise had been opened to her to go where she wished; when he asked by what, she said, "By the gatherings of remembrance and patience in the truth." He asked her about Isa ibn Zadhan and she described the honour he had received — Isa having fasted until he was bent and his voice failed. {cite:sifat-al-safwa-tartusi-2012 p.716}
+## Visi
+Ammar menceritakan bahwa ia melihatnya dalam mimpi setelah kematiannya dan menyambutnya. Ia berkata: Penderitaan telah hilang, dan kekayaan terbesar telah datang. Ia menyebutkan bahwa Surga telah diberikan kepadanya untuk tetap tinggal di mana pun ia mau. Ketika ia bertanya: Apa itu? Ia berkata: Dengan pertemuan kenangan dan kesabaran yang benar. Ia bertanya tentang Isa ibn Zadhan, dan ia menceritakan apa yang telah ia hormati. Isa berpuasa hingga ia membungkuk dan suaranya terputus. {cite:sifat-al-safwa-tartusi-2012 p.716}
 
-## For young visitors
-Miskina was a woman of Basra who loved gatherings for remembering God, and travelled from her city to attend the lessons of a good teacher.
+## Untuk pengunjung muda
+Seorang wanita miskin dari Basra menyukai pertemuan peringatan Tuhan dan pergi dari kotanya untuk menghadiri pelajaran dengan seorang guru yang benar.

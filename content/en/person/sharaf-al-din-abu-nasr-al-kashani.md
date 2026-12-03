@@ -1,11 +1,12 @@
 ---
 id: person/sharaf-al-din-abu-nasr-al-kashani
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sharaf-al-din-abu-nasr-al-kashani.md}
 ---
-## Career
-Sharaf al-Din Abu Nasr al-Kashani was treasurer and 'arid al-jaysh (inspector of the army) to the Saljuq sultan Muhammad ibn Malikshah. He was succeeded in the army post by Shams al-Mulk, son of Nizam al-Mulk, and went to Baghdad. He was briefly imprisoned under Mahmud ibn Malikshah, but was then appointed vizier by Mahmud (521/1127-522/1128). From 526/1132 to 528/1134 he was vizier to the caliph al-Mustarshid, and in 529/1134 vizier to Mas'ud ibn Muhammad, a post he held until 530/1135-1136. {cite:encyclopaedia-of-islam-2 vol. 1 p. 546}
+## Overview
+Sharaf al-Din Abu Nasr al-Kashani adalah bendahara dan lawan tentara Sultan Seljuk Muhammad ibn Malikshah. Ia digantikan sebagai al-Ardo oleh Shams al-Mulk ibn Nizam al-Mulk, yang kemudian pergi ke Baghdad. Ia dipenjara untuk waktu singkat selama masa pemerintahan Mahmud ibn Malikshah, kemudian Mahmud mengangkatnya sebagai wazir (521–522 H / 1127–1128 M). Ia menjabat sebagai wazir Khalifah al-Mustarshid dari 526 hingga 528 H (1132–1134 M), kemudian menjabat sebagai wazir Mas'ud ibn Muhammad pada 529 H (1134 M), dan menjabat hingga 530 H (1135–1136 M). {cite:encyclopaedia-of-islam-2 vol. 1 p. 546}
 
-## Death and writings
-He died in Baghdad, in 533/1138-1139 according to Ibn al-Athir, or in 532/1137-1138 according to Hindu Shah. He wrote a work in Persian on the events of his time, titled Futur zaman al-sudur wa sudur zaman al-fulur, which 'Imad al-Din translated into Arabic; al-Bundari's abridgement of the translation was edited by Houtsma. A work called Nafthat al-masdur is probably the same book. Several poets of his time praised him, and he encouraged al-Hariri to write his Maqamat. {cite:encyclopaedia-of-islam-2 vol. 1 p. 546}
+## Kematian dan Tulisannya
+Ia meninggal di Baghdad pada tahun 533 H (1138–1139 M) menurut catatan Ibn al-Athir, atau pada tahun 532 H (1137–1138 M) menurut Shah Hindu. Ia menulis sebuah buku dalam bahasa Persia tentang peristiwa pada zamannya yang berjudul 'Dingin Zaman Sadurgence dan Pendinginan Masa Dingin,' yang diterjemahkan Imad al-Din al-Isfahani ke dalam bahasa Arab, diringkas oleh al-Bandari, dan diterbitkan oleh Hotsma. Kemungkinan besar buku 'Nafth al-Masdur' adalah buku yang sama. Ia dipuji oleh para penyair pada zamannya, dan Hariri mendorongnya untuk menulis maqamat. {cite:encyclopaedia-of-islam-2 vol. 1 p. 546}

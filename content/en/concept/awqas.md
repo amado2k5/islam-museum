@@ -2,21 +2,22 @@
 id: concept/awqas
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/awqas.md}
 ---
-## Definition
-Awqas are the plural of waqs, the gap between two prescribed amounts in zakat on camels, cattle and sheep; in lexicon waqs also means a short neck. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3686}
+## Definisi
+Al-Awqas adalah bentuk jamak dan 'qas', dan dalam hukum Islam adalah antara dua kewajiban wajib terkait pembagian zakat untuk unta, sapi, dan domba, atau khususnya untuk domba dan sapi. Dalam linguistik, leher dipendekkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3686}
 
 ## Related terms
-- Ashnaq: the gap between two prescribed amounts; some jurists restrict shanaq to camels and waqs to cattle and sheep. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}
-- Afw: the same gap, named for being pardoned from zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}
+- Al-Ashnaq: jamak dari 'shanq', yang berada di antara dua tugas wajib. Beberapa ahli hukum menetapkan 'shanq' untuk unta dan 'waq' untuk sapi dan domba. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}
+- Pengampunan: di antara dua tindakan wajib, dan disebut 'afu' karena diampuni. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}
 
-## Ranks of the gaps
-- Camels: five ranks, among them the four between five and ten, the ten between the bint makhad and the bint labun, and the nine between the bint labun and the hiqqa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}
-- Cattle: two counts, the nine between thirty and forty, and the nineteen between forty and sixty. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}
-- Sheep: three ranks, beginning with eighty, then seventy-nine, then ninety-nine. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3691}
+## Pangkat Aqsa
+- Unta: lima pangkat, termasuk empat yang memisahkan tahun kelima dan kesepuluh, sepuluh yang memisahkan putri pekerja dan putri susu, dan sembilan yang memisahkan putri susu dari kanan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3687}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}
+- Al-Baqar: dua angka, sembilan antara tiga puluh dan empat puluh, dan sembilan belas antara empat puluh hingga enam puluh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}
+- Domba: tiga tingkat mulai dari delapan puluh, lalu tujuh puluh sembilan, lalu sembilan puluh sembilan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3688}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3691}
 
-## Zakat on the gaps
-- Sheep: no zakat is due on the gaps, by agreement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3690}
-- Camels: the Hanafis (Abu Hanifa and Abu Yusuf), the older view of al-Shafi'i and one Maliki view deny zakat; Muhammad, Zufar, the preferred Maliki view and a report of al-Shafi'i affirm it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3689}
-- Cattle between forty and sixty: the majority hold no zakat is due; Abu Hanifa has three reports, one counting the excess in proportion, and one making nothing due until fifty. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3689}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3690}
+## Zakat al-Awqas
+- Domba: Tidak ada zakat atas mereka berdasarkan konsensus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3690}
+- Unta: Hanafi, Abu Yusuf, dan Al-Shafi'i dalam narasi lama dan Maliki mengatakan bahwa zakat tidak diberikan, dan Muhammad, Zafar, dan Malikis menurut pendapat mereka bahwa al-Rajih dan Al-Shafi'i mengatakan dalam riwayat Al-Buwayti tentang zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3689}
+- Al-Baqar (antara empat puluh dan enam puluh): Mayoritas mengatakan zakat tidak dibayar, dan dari Abu Hanifa ada narasi, beberapa mengatakan kenaikan dihitung dengan perhitungan, dan yang lain mengatakan tidak ada apa-apa di dalamnya hingga lima puluh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3689}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3690}

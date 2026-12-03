@@ -2,23 +2,24 @@
 id: person/abdullah-ahmad-badawi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-ahmad-badawi.md}
 ---
 ## Summary
-Abdullah Ahmad Badawi (1939–2025) was a Malaysian statesman who served as the country's fifth prime minister from 2003 to 2009. Born at Bayan Lepas, Penang, into a prominent religious family, he worked in the civil service before entering parliament in 1978, rising through ministerial office to the deputy premiership and then succeeding Mahathir Mohamad, promoting his concept of Islam Hadhari. He is popularly known as "Pak Lah"; "Tun", by which he is styled, is an honorific title, not part of his name. {cite:wikipedia-abdullah-ahmad-badawi-en} {cite:wikidata-abdullah-ahmad-badawi}
+Abdullah Ahmad Badawi (1939–2025) was a Malaysian politician who served as the country's fifth Prime Minister from 2003 to 2009. He was born in Baan Libas, Penang, into a prominent religious family, and worked in the civil service before entering parliament in 1978, rising through positions to deputy prime minister, then succeeding Mahathir Mohamad and introducing his concept of 'civilized Islam.' He is popularly known as 'Pak Lah,' and 'Ton,' which is an honorary title, is not derived from his name. {cite:wikipedia-abdullah-ahmad-badawi-ar} {cite:wikidata-abdullah-ahmad-badawi}
 
-## Early life and education
-Abdullah bin Ahmad Badawi was born on 26 November 1939 at Kampung Perlis, Bayan Lepas, Penang, into a prominent religious family. His paternal grandfather, Syeikh Abdullah Badawi Fahim, a scholar of Hadrami descent, was among the founders of Hizbul Muslimin — the movement that later became the Pan-Malaysian Islamic Party (PAS) — and the first Mufti of Penang after independence; his father, Ahmad Badawi, was a religious teacher and UMNO member. Educated at schools in Penang, Abdullah graduated from the University of Malaya in 1964 with a degree in Islamic Studies. {cite:wikipedia-abdullah-ahmad-badawi-en} {cite:wikipedia-abdullah-ahmad-badawi-id}
+## Early Life and Education
+Abdullah bin Ahmed Badawi was born on November 26, 1939, in Kampong Perlis, Bayan Lipas, Penang, into a prominent religious family: his paternal grandfather, Sheikh Abdullah Badawi Fahim, was a scholar of Hadrami origin and one of the founders of the Muslim Party, which later became the Malaysian Islamic Party (BAS), and the first mufti of Penang after independence. His father, Ahmed Badawi, was a religious teacher and a member of its security forces. He studied in Penang schools and then obtained a degree in Islamic Studies from the University of Malaya in 1964. {cite:wikipedia-abdullah-ahmad-badawi-en} {cite:wikipedia-abdullah-ahmad-badawi-id}
 
-## Civil service and early career
-Abdullah joined the Malaysian Administrative and Diplomatic Corps in 1964, serving at the Ministry of Youth and Sport and on the National Operations Council, before resigning in 1978 to enter parliament as MP for Kepala Batas — a seat his father had also represented — which he held until 2013. He served in several portfolios, including education, defence and foreign affairs, and in January 1999 Mahathir appointed him deputy prime minister following Anwar Ibrahim's removal. {cite:wikipedia-abdullah-ahmad-badawi-en}
+## Civil Service and Early Career
+Abdullah joined the Malaysian administrative and diplomatic corps in 1964, worked in the Ministry of Youth and Sports and in the National Operations Council during the emergency, then resigned in 1978 to enter parliament as a member for Kipala Patas, a seat previously held by his father and held until 2013. He held successive portfolios including Education, Defense, and Foreign Affairs, and Mahathir appointed him Deputy Prime Minister in 1999 after Anwar Ibrahim was dismissed. {cite:wikipedia-abdullah-ahmad-badawi-en}
 
-## Prime minister
-Succeeding Mahathir in October 2003, Abdullah entered office on a reform agenda: his Barisan Nasional coalition won a landslide in the 2004 general election, he established a royal commission into police corruption, required ministers to declare their assets, and introduced Islam Hadhari, a moderate interpretation of Islam emphasising tolerance and modernity. The reform momentum faded, and in the 2008 general election the coalition lost its two-thirds majority and four state governments; he stepped down, and his deputy Najib Razak succeeded him on 3 April 2009. {cite:wikipedia-abdullah-ahmad-badawi-en} {cite:wikipedia-abdullah-ahmad-badawi-ar}
+## Prime Minister
+He succeeded Abdullah Mahathir as Prime Minister in October 2003, entering office with a popular reform agenda, and his coalition achieved a sweeping victory in the 2004 elections, established a royal committee to investigate police corruption, and demanded that ministers acknowledge their financial responsibilities. He introduced the concept of "civilized Islam," a moderate interpretation of Islam calling for tolerance and modernity. However, the momentum for reform slowed, and the 2008 elections saw the National Front lose a two-thirds majority and four state governments, so he announced his resignation and was succeeded by his deputy Najib Razak on April 3, 2009. {cite:wikipedia-abdullah-ahmad-badawi-en} {cite:wikipedia-abdullah-ahmad-badawi-ar}
 
-## Death and family
-Abdullah died of multi-organ failure on 14 April 2025 at the National Heart Institute in Kuala Lumpur, aged eighty-five; he received a state funeral and was buried at the Heroes' Mausoleum near the National Mosque. No source read for this record names a religious school for Abdullah Ahmad Badawi — his religious family, his degree and his public policies stand in place of no school attribution — and this record records none. {cite:wikipedia-abdullah-ahmad-badawi-en} {cite:wikipedia-abdullah-ahmad-badawi-id} {cite:wikidata-abdullah-ahmad-badawi}
+## Death and Family
+Abdullah Ahmed Badawi passed away on April 14, 2025, at the National Heart Institute in Kuala Lumpur after multiple organ failure, at the age of eighty-five. A state funeral was held for him and he was buried in the Tomb of Heroes near the National Mosque. None of the sources read in this record name Abdullah Ahmed Badawi as having a religious doctrine—his religious family, education, and public policies do not constitute any attribution to him—nor does this record any school of thought for him. {cite:wikipedia-abdullah-ahmad-badawi-en} {cite:wikipedia-abdullah-ahmad-badawi-id} {cite:wikidata-abdullah-ahmad-badawi}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Defined source entities cited above, registered in `data/source/`.
+- The reviews of this article should be dated and named the source that changed each incident.

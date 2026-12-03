@@ -9,8 +9,8 @@ label:
 roles: [ruler]
 gender: male
 summary:
-  ar: "بطاقة أولية للصلت بن مالك الخروصي، إمام عمان من سنة ٨٥١م إلى ٨٨٥م؛ تذكره معاجم الدول الإسلامية ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for al-Salt ibn Malik al-Kharusi, the imam of Oman from 851 to 885; the dynastic handbook entry is not yet checked on the page."
+  ar: "الصلت بن مالك الخروصي، من أئمة الإباضية في عمان؛ بويع له بعد وفاة المهنا بن جيفر سنة 237هـ، ودامت إمامته خمسة وثلاثين عاماً ثم خُلع وعاش منزوياً في نزوى، وتوفي سنة 275هـ {cite:al-aalam vol. 3 p. 209}."
+  en: "Al-Salt ibn Malik al-Kharusi, one of the Ibadi imams of Oman: given the oath after the death of al-Muhanna ibn Jayfar in 237 AH, he remained imam for thirty-five years, was deposed, lived in seclusion at Nizwa and died in 275 AH {cite:al-aalam vol. 3 p. 209}."
   es: "Ficha de borrador para al-Salt ibn Malik al-Kharusi, imán de Omán desde 851 hasta 885; la entrada del manual dinástico aún no se ha comprobado en la página."
   fr: "Fiche de candidature d'al-Salt ibn Malik al-Kharusi, l'imam d'Oman de 851 à 885; l'entrée du manuel dynastique n'est pas encore vérifiée sur la page."
   ur: "851 سے 885 تک عمان کے امام السلط ابن مالک الخروسی کے لیے ڈرافٹ کارڈ؛ خاندانی ہینڈ بک کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -19,8 +19,8 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/abbasid-fragmentation]
-died: { edtf: "0889", calendar: gregorian, precision: year, note: "From Wikidata Q22930879 (P570, a statement with a reference: P248=Q36578), item revision 2568457481, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
-sources: [source/bosworth-new-islamic-dynasties-1996, source/wikidata]
+died: { edtf: "0889", hijri: "0275", calendar: gregorian, precision: year, note: "From Wikidata Q22930879 (P570, a statement with a reference: P248=Q36578), item revision 2568457481, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata, source/al-aalam] }
+sources: [source/bosworth-new-islamic-dynasties-1996, source/wikidata, source/al-aalam]
 external_ids:
   wikidata: Q22930879
 provenance:
@@ -31,6 +31,6 @@ provenance:
   run: wikidata-import-0045
 status:
   review: draft
-  completeness: 1
+  completeness: 2
 relations:
   - { type: lived_in, target: place/oman, note: "From text: imam of Oman", sources: [source/bosworth-new-islamic-dynasties-1996] }

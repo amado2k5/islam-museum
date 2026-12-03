@@ -2,14 +2,15 @@
 id: person/khalifa-ibn-ruqasa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khalifa-ibn-ruqasa.md}
 ---
 
 ## Overview
-Khalifa ibn Ruqasa, one of the Jews of Fez who were under protection. In his youth he was steward of the household of the amir Yusuf ibn Ya'qub, who put him in charge of the pressing of his wine and its affairs. {cite:tarikh-ibn-khaldun-ibar}
+Khalifa ibn Raqqasa, salah satu orang Yahudi Fez yang berada di bawah perlindungan. Di masa mudanya, ia menjadi wali rumah tangga Pangeran Yusuf ibn Yaqub, yang selalu memberitahunya tentang masa keahlian dan urusannya. {cite:tarikh-ibn-khaldun-ibar}
 
-## Power
-When Yusuf came to rule alone, Ibn Ruqasa had exclusive access to him, and his standing in the state grew great, and the elite received their orders from him. His brother Ibrahim and his cousin shared in this, and the Banu al-Sabti became his in-laws. {cite:tarikh-ibn-khaldun-ibar}
+## Energi
+Ketika Yusuf memerintah sendirian, putra seorang penari memiliki akses eksklusif kepadanya, statusnya di negara meningkat, dan kaum elit menerima perintah darinya. Saudaranya Ibrahim dan sepupunya ikut serta dalam hal ini, dan anak-anak Sabat menjadi mertuanya. {cite:tarikh-ibn-khaldun-ibar}
 
-## His fall
-The sultan took notice of this, and Abdallah ibn Abi Madyan reported against them to him. They were arrested in Sha'ban 701 AH in the camp of the siege of Tlemcen, and Khalifa, his brother Ibrahim and Musa ibn al-Sabti were killed. The Gregorian date is derived. {cite:tarikh-ibn-khaldun-ibar}
+## Jatuh
+Sultan menyadari hal ini dan memberitahu Abdullah ibn Abi Midyan tentang mereka. Mereka ditangkap pada Sha'ban 701 AH di kamp pengepungan Tlemcen, dan Khalifa, saudaranya Ibrahim, serta Musa ibn al-Sabti dibunuh. Sejarah Gregorian diturunkan. {cite:tarikh-ibn-khaldun-ibar}

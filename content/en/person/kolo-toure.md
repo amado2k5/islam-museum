@@ -2,27 +2,28 @@
 id: person/kolo-toure
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kolo-toure.md}
 ---
 
 # Kolo Touré
 
 ## Summary
 
-Kolo Touré is an Ivorian retired footballer and coach, born in Bouaké in 1981. {cite:wikipedia-kolo-toure-en} A defender, he was part of Arsenal's "Invincibles" side that won the Premier League in 2003–04, won the title again with Manchester City in 2012, and played for Liverpool and Celtic; he remains the African player with the most Premier League appearances (353). {cite:wikipedia-kolo-toure-en} He won 120 caps for Ivory Coast and lifted the 2015 Africa Cup of Nations. {cite:wikipedia-kolo-toure-en} The sources identify him generically as a Muslim and name no school for him, so his data record records his faith as unknown. {cite:wikipedia-kolo-toure-en}{cite:wikidata-kolo-toure}
+Kolo Touré adalah mantan pemain dan pelatih sepak bola asal Pantai Gading, lahir di Bouaké pada tahun 1981. {cite:wikipedia-kolo-toure-ar} Seorang bek yang merupakan bagian dari tim Arsenal yang 'tak terkalahkan' yang memenangkan English Premier League pada musim 2003–04, kemudian meraih gelar bersama Manchester City pada 2012, dan bermain untuk Liverpool dan Celtic. Ia adalah pemain Afrika dengan penampilan terbanyak di Premier League (353 pertandingan). {cite:wikipedia-kolo-toure-en} Ia bermain 120 pertandingan bersama tim nasional Pantai Gading dan memenangkan Piala Afrika 2015. {cite:wikipedia-kolo-toure-en} Sumber umumnya mendefinisikannya sebagai Muslim tanpa menyebutkan aliran pemikirannya, sehingga imannya tetap tidak diketahui dalam catatannya. {cite:wikipedia-kolo-toure-ar}{cite:wikidata-kolo-toure}
 
 ## Club career
 
-Touré began at ASEC Mimosas and joined Arsenal in 2002, making 326 appearances and forming part of the unbeaten 2003–04 title side. {cite:wikipedia-kolo-toure-en} He moved to Manchester City in 2009, where his younger brother Yaya joined him a year later, and helped the club to its first league title in 44 years in 2012; he signed for Liverpool in 2013 and later won the Scottish Premiership and League Cup with Celtic. {cite:wikipedia-kolo-toure-en}
+Touré memulai karier di ASEC Mimosas dan bergabung dengan Arsenal pada tahun 2002, di mana ia bermain dalam 326 pertandingan dan menjadi bagian dari tim juara tak terkalahkan musim 2003–04. {cite:wikipedia-kolo-toure-en} Ia pindah ke Manchester City pada tahun 2009, di mana adik laki-lakinya, Yaya, bergabung dengannya setahun kemudian. Ia membantu klub memenangkan gelar liga pertamanya dalam 44 tahun pada tahun 2012; kemudian ia menandatangani kontrak dengan Liverpool pada tahun 2013 dan kemudian memenangkan Piala Liga dan Liga Skotlandia bersama Celtic. {cite:wikipedia-kolo-toure-en}
 
-## Ivory Coast
+## Pantai Gading
 
-Touré won 120 caps for Ivory Coast between 2000 and 2015 — the second-highest total for his country — and played at the 2006, 2010 and 2014 World Cups. {cite:wikipedia-kolo-toure-en} He was in the side that won the 2015 Africa Cup of Nations. {cite:wikipedia-kolo-toure-en} He is the elder brother of Yaya Touré. {cite:wikipedia-kolo-toure-en}
+Touré bermain 120 pertandingan bersama tim nasional Pantai Gading antara tahun 2000 dan 2015 — jumlah tertinggi kedua di negaranya — dan bermain di Piala Dunia 2006, 2010, dan 2014. {cite:wikipedia-kolo-toure-en} Ia merupakan bagian dari tim yang memenangkan Piala Afrika 2015. {cite:wikipedia-kolo-toure-en} Ia adalah kakak laki-laki dari Liaya Touré. {cite:wikipedia-kolo-toure-en}
 
-## Faith in the sources
+## Iman pada Sumber
 
-The English article's personal life section states that "Touré is Muslim" and describes his fasting during Ramadan, quoting his own words on belief; its categories file him among Ivorian Muslims. {cite:wikipedia-kolo-toure-en} The Arabic article states that his religion is Islam and that he is observant in performing the prayers, and notes the Ramadan arrangements made for Muslim players at Arsenal. {cite:wikipedia-kolo-toure-ar} The French article makes no statement of his religion, and Wikidata gives his religion simply as Islam. {cite:wikipedia-kolo-toure-fr}{cite:wikidata-kolo-toure} Generic identifications joined to practice are not two sources naming a school, so his record states his faith as unknown. {cite:wikipedia-kolo-toure-en}
+Artikel berbahasa Inggris menyebutkan dalam kehidupan pribadinya bahwa ia beragama Muslim dan berpuasa Ramadan, menyampaikan kata-katanya tentang iman dan menempatkannya di antara umat Muslim Pantai Gading. {cite:wikipedia-kolo-toure-en} Artikel Arab menyebutkan bahwa agamanya adalah Islam dan bahwa ia menjalankan shalat, serta merujuk pada pengaturan Ramadan untuk pemain Muslim di Arsenal. {cite:wikipedia-kolo-toure-ar} Adapun artikel bahasa Prancis, tidak disebutkan agamanya, dan Wikipedia menyebutkan agamanya sebagai "Islam" dalam bentuk umum. {cite:wikipedia-kolo-toure-fr}{cite:wikidata-kolo-toure} Definisi umum yang terkait dengan praktik bukanlah sumber yang menyebut doktrin, sehingga catatannya menyebutkan imannya sebagai sesuatu yang tidak diketahui. {cite:wikipedia-kolo-toure-ar}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

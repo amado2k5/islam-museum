@@ -2,27 +2,28 @@
 id: person/frederic-kanoute
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/frederic-kanoute.md}
 ---
 
-# Frédéric Kanouté
+# Frédéric Canutet
 
 ## Summary
 
-Frédéric Kanouté is a Malian retired footballer, born in Sainte-Foy-lès-Lyon, France, in 1977. {cite:wikipedia-frederic-kanoute-en} A striker, he starred for Sevilla in Spain and was named the 2007 African Footballer of the Year, the first player born outside Africa to win the award. {cite:wikipedia-frederic-kanoute-en} The sources document his conversion to Islam and his devout practice but name no school for him, so his data record records his faith as unknown. {cite:wikipedia-frederic-kanoute-fr}{cite:wikidata-frederic-kanoute}
+Frédéric Kanotet adalah mantan pesepakbola Mali, lahir di Saint-Foy-les-Lyon, Prancis, pada tahun 1977. {cite:wikipedia-frederic-kanoute-en} Seorang striker yang bersinar bersama klub Spanyol Sevilla dan memenangkan penghargaan African Player of the Year pada 2007 — pemain pertama yang lahir di luar Afrika yang menerimanya. {cite:wikipedia-frederic-kanoute-en} Sumber mendokumentasikan konversinya ke Islam dan praktik keagamaan, tetapi tidak menyebutkan dia sebagai sekte, sehingga file datanya mencatat agamanya sebagai "tidak diketahui." {cite:wikipedia-frederic-kanoute-fr}{cite:wikidata-frederic-kanoute}
 
 ## Club career
 
-Kanouté came through Lyon, played in England for West Ham United and Tottenham Hotspur, and joined Sevilla in 2005, where he won two consecutive UEFA Cups in 2006 and 2007 and scored 137 goals in 290 matches over seven seasons. {cite:wikipedia-frederic-kanoute-en} He closed his career with one season at Beijing Guoan in China, retiring in 2013. {cite:wikipedia-frederic-kanoute-en}
+Kanouté memulai di Lyon, bermain untuk West Ham United dan Tottenham Hotspur di Inggris, lalu bergabung dengan Sevilla pada 2005, memenangkan Piala UEFA dua kali berturut-turut (2006 dan 2007) dan mencetak 137 gol dalam 290 pertandingan selama tujuh musim. {cite:wikipedia-frederic-kanoute-en} Ia mengakhiri kariernya bersama Beijing Guoan di Tiongkok dan pensiun pada tahun 2013. {cite:wikipedia-frederic-kanoute-en}
 
-## Mali
+## Itu milikku
 
-Kanouté represented Mali, the country of his father's origin, at international level, including at the Africa Cup of Nations, and later founded a charitable foundation working with orphans in Mali. {cite:wikipedia-frederic-kanoute-en}
+Kanoté mewakili tim nasional Mali, negara asal ayahnya, berpartisipasi bersama mereka dalam Piala Afrika, dan kemudian mendirikan sebuah badan amal yang bekerja dengan anak-anak yatim di Mali. {cite:wikipedia-frederic-kanoute-en}
 
-## Faith in the sources
+## Agama dalam Sumber-sumber
 
-The French article, citing an interview, states that Kanouté converted to Islam at the age of twenty, and that part of his family, including his father, is Muslim while another part is Christian. {cite:wikipedia-frederic-kanoute-fr} The English article's text makes no statement of his religion; it reports his practice — refusing a gambling sponsor's name on his shirt, paying more than US$700,000 of his own money in 2007 to buy the Seville mosque whose premises were due to be sold, helping raise over $1m for a mosque in Seville, and fasting in Ramadan — and its categories file him among French and Malian Muslims and converts to Islam. {cite:wikipedia-frederic-kanoute-en} The Arabic article is silent on his religion, and Wikidata gives his religion simply as Islam. {cite:wikipedia-frederic-kanoute-ar}{cite:wikidata-frederic-kanoute} A conversion report, documented practice and category filings are not two sources naming a school, so his record states his faith as unknown. {cite:wikipedia-frederic-kanoute-fr}
+Artikel Prancis tersebut, mengutip wawancara dengannya, menyatakan bahwa Canoutet memeluk Islam pada usia dua puluh tahun, dan beberapa anggota keluarganya — termasuk ayahnya — adalah Muslim dan lainnya Kristen. {cite:wikipedia-frederic-kanoute-fr} Artikel berbahasa Inggris tersebut tidak secara eksplisit menyatakan agamanya; melainkan menceritakan praktiknya — menolak mengenakan nama sponsor judi di bajunya, membayar lebih dari $700.000 dari uangnya sendiri pada tahun 2007 untuk membeli masjid Sevilla yang terancam dijual, membantu mengumpulkan lebih dari satu juta dolar untuk membangun masjid di Seville, dan berpuasa selama Ramadan — serta mengklasifikasikannya di antara Muslim di Prancis, Mali, dan para mualaf Islam. {cite:wikipedia-frederic-kanoute-en} Artikel berbahasa Arab tidak menyebutkan agamanya, dan para Wikipedian menyebut agamanya sebagai "Islam" dalam bentuk umum. {cite:wikipedia-frederic-kanoute-ar}{cite:wikidata-frederic-kanoute} Laporan tentang konversi, praktik yang terdokumentasi, dan klasifikasi bukanlah sumber yang menyebut sebuah sekte, sehingga berkasnya menyatakan bahwa agamanya tidak diketahui. {cite:wikipedia-frederic-kanoute-fr}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

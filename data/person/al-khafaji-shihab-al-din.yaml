@@ -1,7 +1,7 @@
 id: person/al-khafaji-shihab-al-din
 class: person
 label: { ar: "شهاب الدين الخفاجي", en: "Shihab al-Din al-Khafaji", es: "Shihab al-Din al-Khafaji", fr: "Shihab al-Din al-Khafaji", ur: "شہاب الدین خفاجی" }
-roles: [scholar, writer]
+roles: [scholar, writer, qadi]
 gender: male
 summary:
   ar: "شهاب الدين الخفاجي، وُلد سنة ٩٧٧هـ، ١٥٦٩–١٥٧٠م، في سرياقوس قرب القاهرة، ونسبته إلى قبيلة خفاجة، وأول من أخذ عنه خاله أبو بكر الشنواني. صاحب «شفاء الغليل فيما في كلام العرب من الدخيل» وشرح «درة الغواص»."
@@ -12,8 +12,8 @@ summary:
   tr: "Şihabeddin el-Hafaci, 977 H., 1569–1570 yıllarında Kahire yakınlarındaki Suriyeklerde doğmuş, Khafaja kabilesine atfedilmiştir ve ondan ilk öğrenen amcası Ebu Bekir el-Shanawani'dir. 'Şifa' el-Ghalili fima fi Kalam al-Arab min al-Dakhil' adlı eserin ve 'Durrat al-Ghawas' üzerine yorumların yazarıdır."
   id: "Shihab al-Din al-Khafaji, lahir pada tahun 977 H, 1569–1570 M, di Syriaqus dekat Kairo, dikaitkan dengan suku Khafaja, dan yang pertama belajar darinya adalah pamannya Abu Bakr al-Shanawani. Penulis 'Shifa' al-Ghaleel fima fi Kalam al-Arab min al-Dakhil' dan komentar atas 'Durrat al-Ghawas'."
 wings: [people]
-born: { edtf: "1569", calendar: gregorian, precision: year, sources: [source/dia-hafaci] }
-sources: [source/dia-hafaci]
+born: { edtf: "1569", hijri: "0977", calendar: gregorian, precision: year, sources: [source/dia-hafaci, source/al-aalam] }
+sources: [source/dia-hafaci, source/al-aalam]
 provenance:
   layer: own-research
   source: "source/dia-hafaci (TDV İslâm Ansiklopedisi, read 20 November 2026)"
@@ -21,3 +21,4 @@ provenance:
   model: claude-sonnet-5-5
   run: maajim-batch-5-2026-11-20
 status: { review: published, completeness: 1, generated_by: "Claude Code" }
+died: { edtf: "1659", hijri: "1069", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }

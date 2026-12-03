@@ -2,13 +2,14 @@
 id: concept/al-asbab-wal-qudra
 lang: en
 source_lang: ar
-translators: [draft, machine-assisted, not yet reviewed]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-asbab-wal-qudra.md}
 ---
-## Summary
-Sha'rawi holds that a person sees things respond to him and thinks he has mastery over them: the earth, electricity, the aircraft, television. He forgets that God created their laws and properties. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
+## Ringkasan
+Al-Sha'rawi percaya bahwa manusia melihat sesuatu merespons mereka dan mengira mereka mengendalikannya: bumi, listrik, pesawat, televisi. Dia lupa bahwa Tuhan menciptakan hukum dan karakteristiknya. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
 
-## Self-sufficiency belongs to God
-Sha'rawi holds that self-sufficiency belongs to God alone, since a person starts in need and ends in need, things around him change without his will, and strength passes with old age. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
+## Kemandirian milik Tuhan
+Al-Shaarawi percaya bahwa kemandirian sepenuhnya milik Tuhan; seseorang dimulai dengan kebutuhan dan berakhir dengan kebutuhan, dan segala sesuatu di sekitarnya berubah tanpa kehendaknya, dan kekuatan berlalu seiring bertambahnya usia. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
 
-## Author's view
-This is Sha'rawi's reading and is attributed to him. His position on causality is given here; kalam and philosophical views on causality were not checked and must be checked before citing.
+## Pendapat Penulis
+Ini adalah bacaan Al-Shaarawi dan dikaitkan dengannya. Posisinya tentang kausalitas disebutkan di sini; teologi dan pendapat filosofis tentang kausalitas belum diverifikasi dan harus diverifikasi sebelum dikutip.

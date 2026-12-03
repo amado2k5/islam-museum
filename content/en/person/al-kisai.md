@@ -2,20 +2,24 @@
 id: person/al-kisai
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-kisai.md}
 ---
-## Overview
-Ali ibn Hamza al-Kisa'i, the shaykh of the Qur'an readers and grammarians of Kufa, and the teacher of al-Hadi, al-Amin and al-Rashid. He was buried in al-Rayy. {cite:muruj-al-dhahab p. 331}
+## Summary
+Ali ibn Hamza al-Kisai, the master of the recitation of Kufa and similar places, and the teacher of the guide, the trustworthy, and the righteous. He was buried in Rayy. {cite:muruj-al-dhahab p. 331}
 
-Al-Mas'udi says he died in 189 AH after travelling with al-Rashid to al-Rayy. {cite:muruj-al-dhahab p. 331}
+Al-Mas'udi mentions that he died in 189 AH after traveling with Al-Rashid to Rayy. {cite:muruj-al-dhahab p. 331}
 
-Ibn al-Nadim says he was one of the seven readers of Kufa, of foreign origin, and that he moved between the lands. {cite:fihrist-ibn-al-nadim p. 76}
+Ibn al-Nadim says he was one of the seven reciters from Kufa, originally from a non-Arab country, and he traveled between different lands. {cite:fihrist-ibn-al-nadim p. 76}
 
-Ibn al-Nadim relates the story of his debate with Sibawayh, in which they referred to eloquent Bedouins and the correct answer was with al-Kisa'i. {cite:fihrist-ibn-al-nadim p. 143}
+Ibn al-Nadim reports that he debated Sibawayh, as he referred to eloquent Bedouins, and the correct view was with al-Kisai. {cite:fihrist-ibn-al-nadim p. 143}
 
-## His place in al-Tabari's Jami' al-Bayan
-The thesis counts Ali ibn Hamza al-Kisa'i (d. 182 AH in the thesis) among the scholars of language and grammar who influenced [[person/al-tabari|al-Tabari]], and cites Yaqut that al-Tabari set down in his commentary the sum of what al-Kisa'i said and of the books of al-Farra, al-Akhfash and Qutrub, sometimes without naming them. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.50} {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.51}
+## His Impact on Al-Tabari's Al-Bayan Comprehensive
+The research Ali ibn Hamza al-Kisai (d. 182 AH) is considered one of the linguists and grammarians who influenced him. [[person/al-tabari|al-Tabari]], and it is reported from Yaqut that al-Tabari mentioned in his tafsir the collection of speech and meanings from the words of al-Kisai and from the books of al-Farra', al-Akhfash, and Qutrub, and perhaps he did not name them. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.50} {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.51}
 
-## Chain and reading in Ibn al-Jazari's al-Nashr
+## Its chain of transmission and its reading by Ibn al-Jazari
 
-Ibn al-Jazari names him Abu al-Hasan 'Ali ibn Hamza ibn 'Abd Allah ibn Bahman ibn Firuz al-Kisa'i al-Kufi. He read on [[person/hamza-al-zayyat|Hamza]], on whom he relied, and also on Muhammad ibn 'Abd al-Rahman ibn Abi Layla and on [[person/isa-ibn-umar-al-hamdani|'Isa ibn 'Umar al-Hamdani]], and narrated letters of the reading from Abu Bakr ibn 'Ayyash, Isma'il ibn Ja'far and Za'ida ibn Qudama. {cite:nashr-dahman-damascus-1345-v1 p. 182} {cite:nashr-dahman-damascus-1345-v1 p. 183} He died in 189 AH on the best-known account, aged seventy, and was the leader of the people in the reading in his time and the most learned in it. Ibn al-Jazari quotes Ibn al-Anbari that he was the most learned of men in grammar, unmatched in rare vocabulary and unmatched in the Qur'an, so many came to him that he could not check each pupil's reading, and he would gather them in one session, sit on a chair and recite the Qur'an from beginning to end while they listened and noted down even its stops and beginnings; and Ibn Ma'in that he had seen no man more truthful in speech. {cite:nashr-dahman-damascus-1345-v1 p. 183} His two transmitters are [[person/abu-al-harith-al-layth|Abu al-Harith]] and [[person/abu-umar-al-duri|al-Duri]], and Ibn al-Jazari counts sixty-four lines of transmission. {cite:nashr-dahman-damascus-1345-v1 p. 182}
+Ibn al-Jazari called him Abu al-Hasan Ali ibn Hamza ibn Abdullah ibn Bahman ibn Fairuz al-Kisai al-Kufi. He studied on [[person/hamza-al-zayyat|Hamza]] and he also studied under Muhammad ibn Abd al-Rahman ibn Abi Layla and [[person/isa-ibn-umar-al-hamdani|Isa bin Omar Al-Hamdani]], and he narrated the letters from Abu Bakr ibn Ayyash, Ismail ibn Ja'far, and Zaidah ibn Qudamah. {cite:nashr-dahman-damascus-1345-v1 p. 182} {cite:nashr-dahman-damascus-1345-v1 p. 183} He died in 189 AH according to the most famous opinion, at the age of seventy. He was the leading and most knowledgeable person in recitation of his time. It is narrated from Ibn al-Anbari that he was the most knowledgeable in grammar, the most unified in rare words, and the most unified in the Qur'an. People would flock to him until he could not master the recitation. He would gather them in a gathering, sit on a chair, and recite the Qur'an from beginning to end, listening to and meticulously reciting even the passages and principles. Ibn Ma'in said he never found a more authentic dialect than him. {cite:nashr-dahman-damascus-1345-v1 p. 183} And his vision [[person/abu-al-harith-al-layth|Abu al-Harith]] و [[person/abu-umar-al-duri|League]], and Ibn al-Jazari counted sixty-four chains of transmission for his reading. {cite:nashr-dahman-damascus-1345-v1 p. 182}
+
+## In the Encyclopedia of Islamic Content
+The card states that he is Abu al-Hasan Ali ibn Hamza al-Asadi, their freed slave of al-Kufi, nicknamed al-Kisai, named after the cloak in which he entered ihram, the master of recitation and Arabic {cite:islamenc 108/10368}.

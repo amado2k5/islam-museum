@@ -2,10 +2,10 @@
 id: person/hayyan-ibn-shurayh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hayyan-ibn-shurayh.md}
 ---
+## Ringkasan
+Hayyan ibn Shurayh adalah gubernur Umar ibn Abd al-Aziz atas Mesir. Juru tulisnya, Al-Salt ibn Abi Asim, membacakan kitab Umar kepadanya, di mana ia menyatakan bahwa Mesir ditaklukkan secara paksa tanpa perjanjian atau kontrak ([[event/conquest-of-egypt|Penaklukan Mesir]]). {cite:futuh-buldan-maarif-1407}
 
-## Overview
-Hayyan ibn Shurayh, the agent of Umar ibn Abd al-Aziz over Egypt. His secretary al-Salt ibn Abi Asim read to him Umar's letter, in which it was stated that Egypt had been conquered by force without any treaty or covenant ([[event/conquest-of-egypt|the conquest of Egypt]]). {cite:futuh-buldan-maarif-1407}
-
-Al-Salabi reports that Umar wrote to him to remit the poll tax for those of the protected people who had embraced Islam, citing verses of the chapter of Repentance (al-Tawba). {cite:salabi-umayyad-state-2020 p.203}
+Salabi menyebutkan bahwa Umar menulis kepadanya untuk membayar jizya kepada mereka yang telah memeluk Islam dari dhimmi, dengan mengutip ayat-ayat dari Surah At-Tawbah. {cite:salabi-umayyad-state-2020 p.203}

@@ -2,21 +2,22 @@
 id: concept/amir-al-umara
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/amir-al-umara.md}
 ---
-## Overview
-Amir al-umara ("commander of the commanders") is a comprehensive political title, whose history Hasan Ibrahim Hasan presents in *Tarikh al-Islam*. {cite:tarikh-islam-hasan-ibrahim p.36-37}
+## Ringkasan
+Emirat Para Pangeran adalah judul politik komprehensif yang dipersembahkan oleh Hassan Ibrahim Hassan Hassan dalam 'Sejarah Islam.' {cite:tarikh-islam-hasan-ibrahim p.36-37}
 
-## Beginning
-According to Miskawayh, the first to hold it was Harun ibn Gharib, in the year 316 AH, in the caliphate of al-Muqtadir. {cite:tarikh-islam-hasan-ibrahim p.36-37}
+## Awal Mula
+Menurut Miskawayh, ia adalah orang pertama yang bertemu Harun ibn Gharib pada tahun 316 H selama masa kekhalifahan al-Muqtadir. {cite:tarikh-islam-hasan-ibrahim p.36-37}
 
-## The authority of the amir
-The title became the gateway to the new state when al-Radi handed the reins of affairs to [[person/muhammad-ibn-raiq|Muhammad ibn Ra'iq]]. The commander of the commanders became independent in appointing and dismissing governors, and in administering the land tax, the estates, and the whole realm. The sermon was delivered in his name from the pulpits, he was given a kunya, and robes of honour and banners were sent to him. His standing rose above that of the vizier, and the caliph came to possess no authority at all. {cite:tarikh-islam-hasan-ibrahim p.36-37}
+## Otoritas Pangeran
+Gelar tersebut menjadi bapak negara baru ketika Al-Radi menyerahkan kendali urusan kepada [[person/muhammad-ibn-raiq|Mohammed bin Raiq]]. Emir para Pangeran menjadi independen dalam mengangkat dan memberhentikan gubernur, mengelola pajak, tanah, dan seluruh kerajaan. Ia menyampaikan khotbah dari mimbar, disebut kuny, dan pencopotan serta panji dilakukan padanya. Posisinya lebih tinggi daripada wazir, dan khalifah menjadi tak berkuasa. {cite:tarikh-islam-hasan-ibrahim p.36-37}
 
-## After Ibn Ra'iq
-The office passed to Bajkam, and then to Ahmad ibn Buya, who took the title Mu'izz al-Dawla and ruled Baghdad on behalf of the caliphate for nearly a century. See [[polity/buyid-dynasty|the Buyids]]. {cite:tarikh-islam-hasan-ibrahim p.36-37}
+## Setelah Ibn Raiq
+Jabatan ini berpindah ke Bajkam, kemudian ke Ahmad ibn Buyah, yang bergelar Mu'izz al-Dawla dan memerintah Baghdad atas nama kekhalifahan selama sekitar satu abad. Lihat juga [[polity/buyid-dynasty|Buyid]]. {cite:tarikh-islam-hasan-ibrahim p.36-37}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.) describes the amir al-umara as the chief amir, the commander-in-chief of the army. The title was at first confined to military command, but the praetorians grew stronger, and the first bearer, the eunuch Mu'nis, became the real ruler: it was he who rescued the weak caliph al-Muqtadir during the conspiracy on behalf of Abd Allah ibn al-Mu'tazz in 296 (908). When al-Radi appointed Muhammad ibn Ra'iq, governor of Wasit, to the title in 324 (November 936), the caliph had to hand over the whole civil authority to him; his name was even mentioned in the public prayers beside the caliph's. The amirs became the real rulers, and the caliphs sank into shadows of their former power. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
+Ensiklopedia Islam (Edisi Kedua) menggambarkan Panglima Para Pangeran sebagai pangeran utama dan komandan tentara tertinggi. Awalnya, gelar ini terbatas pada kepemimpinan militer, tetapi pengawal pribadi memperoleh pengaruh, menjadi yang pertama memegangnya, kasim Mu'annis, penguasa de facto; dialah yang menyelamatkan Khalifah al-Muqtadir yang lemah selama konspirasi untuk Abdullah ibn al-Mu'tazz pada tahun 296 H (908 M). Ketika al-Radi Muhammad ibn Ra'iq menjadi gubernur Wasit pada tahun 324 H (November 936 M), khalifah menyerahkan seluruh otoritas sipil kepadanya dan menyebut namanya dalam doa di mimbar bersama nama khalifah. Dengan demikian, para pangeran menjadi penguasa yang sebenarnya, dan khalifah menjadi bayangan dari otoritas mereka sebelumnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
 
-The title is very rarely found in Mamluk sources. One source makes it synonymous with baklarbaki, a title given to the atabak al-asakir, and other amirs also bore it. In Ottoman usage amir al-umara and its equivalent mir-i miran were common synonyms for beylerbeyi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}
+Gelar ini jarang muncul dalam sumber Mamluk. Satu sumber membuatnya identik dengan 'Beklirbeki,' gelar yang diberikan kepada atabeg militer, dan gelar ini juga dipegang oleh pangeran lain. Dalam penggunaan Ottoman, 'Emir para Pangeran' dan 'Mir Miran' adalah sinonim umum untuk 'Beylerbeki.' {cite:encyclopaedia-of-islam-2 vol. 1 p. 468}

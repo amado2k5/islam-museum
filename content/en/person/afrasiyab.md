@@ -1,12 +1,13 @@
 ---
 id: person/afrasiyab
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/afrasiyab.md}
 ---
 
 ## Summary
-Afrasiyab is the legendary king of the Turanians in Iranian tradition, the enemy of Kay Khusraw, who was killed by him. Islamic authors made him a Turk, and Turkish dynasties claimed descent from him.
+Afrasiab, the legendary king of the Tawarids in Iranian tradition, was an enemy of Kay Khosrow who killed him. Muslim historians promised him to Turkey, and Turkic families claimed his lineage.
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.), signed H. A. R. Gibb, describes Afrasiyab as the legendary king of the Turanians according to Iranian tradition, in the Avesta (especially the Yashts) an adversary of Kavi Haosrava (Kay Khusraw), who treacherously murdered Kavi Haosrava's father Syavarshan (Siyawush). He may have been originally a historical chief of the Turanian tribes, who were probably themselves of Iranian race. In the Shahnama and the Islamic authors, who drew on the Khwadaynamak, he fought Manushchihr, and after Siyawush's murder Kay Khusraw fought him in a long war. Afrasiyab fled to Adharbayjan, was captured, and was killed by Kay Khusraw with his own hands. The Turanians were identified with the Turks, and Turkish dynasties such as the Qarakhanids and the Saljuqs claimed descent from him. {cite:encyclopaedia-of-islam-2 vol. 1 p. 258}
+The Islamic Encyclopedia (second edition, signed H. A. R. Gibb) describes Afrasiab as the legendary king of the Tawarinids in the Iranian tradition, and in the Avesta (especially Yashtat), the enemy of Kawi Hausrava, i.e., Kay Khosrow, was treacherously killed. He may have originally been a historical chief of the Turanian tribes, most likely of Iranian origin. In the Shahnameh and according to Muslim historians who quoted from Khodaynamek, Manushehir fought, and after Siavash's death, Kaikhosrow fought him for a long war. Afrasiab fled to Azerbaijan, captured and killed Keykhosrow with his own hands. He reconciled history between the Tawarinids and the Turks, with Turkish families such as the Karakhanids and Seljuks claiming his lineage. {cite:encyclopaedia-of-islam-2 vol. 1 p. 258}

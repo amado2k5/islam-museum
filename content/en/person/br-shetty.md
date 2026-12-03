@@ -2,20 +2,21 @@
 id: person/br-shetty
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/br-shetty.md}
 ---
 
 ## Summary
 
-Bavaguthu Raghuram Shetty (born 1 August 1942) is an Indian businessman from Udupi in Karnataka who emigrated to the United Arab Emirates in 1973 and founded NMC Health, UAE Exchange and Neopharma, building one of the largest Indian business empires in the Gulf before NMC collapsed into administration in 2020 amid investigations into undisclosed debts. He received the Pravasi Bharatiya Samman in 2007 and the Padma Shri in 2009, and signed the Giving Pledge in 2018. {cite:wikipedia-br-shetty-en} {cite:wikipedia-br-shetty-ar}
+Bavagothu Raghuram Shetty (lahir 1 Agustus 1942) adalah seorang pengusaha India dari Udbi, Karnataka. Ia bermigrasi ke Uni Emirat Arab pada tahun 1973 dan mendirikan NMC Health, Emirates Exchange, dan Neopharma, membangun salah satu kerajaan perdagangan India terbesar di Teluk sebelum NMC runtuh ke dalam tahanan yudisial pada tahun 2020 di tengah penyelidikan atas utang yang tidak diungkapkan. Pravasi menerima Bharatiya Saman pada tahun 2007 dan Padma Shri pada tahun 2009, serta menandatangani tender tersebut pada tahun 2018. {cite:wikipedia-br-shetty-en} {cite:wikipedia-br-shetty-ar}
 
 ## Life
 
-Shetty was born on 1 August 1942; the English article gives his birthplace as the family's ancestral estate, Bavaguthu House at Udupi, and the Arabic article as Kaup in Karnataka. {cite:wikipedia-br-shetty-en} {cite:wikipedia-br-shetty-ar} {cite:wikidata-br-shetty} He was born into a Tulu-speaking Bunt family, trained as a pharmacist, served as vice-chairman of the Udupi municipal council and was active in his youth in the Bharatiya Jan Sangh, background recorded here and not relied on for his faith settlement. {cite:wikipedia-br-shetty-en} He emigrated to the Emirates in 1973; he is married to Chandrakumari Shetty and has four children. {cite:wikipedia-br-shetty-en} His WikiBio profile states that he follows Hinduism, and in February 2018 BAPS, the organisation building Abu Dhabi's first traditional Hindu temple, reported him as a leading member of the temple committee and quoted his own words at the foundation-stone ceremony. {cite:wikibio-br-shetty} {cite:baps-br-shetty}
+Shetty lahir pada 1 Agustus 1942; artikel bahasa Inggris mencantumkan tempat kelahirannya sebagai rumah kuno keluarganya di Udupi, dan artikel Arab menyebutkan Kaob di Karnataka. {cite:wikipedia-br-shetty-en} {cite:wikipedia-br-shetty-ar} {cite:wikidata-br-shetty} Ia lahir dalam keluarga Punt penutur bahasa Tulu, dilatih sebagai apoteker, menjabat sebagai wakil walikota Udubey, dan aktif di masa mudanya di Bharatiya Jan Sangh, latar belakang yang tercatat di sini dan tidak diandalkan dalam deklarasi agamanya. {cite:wikipedia-br-shetty-en} Ia bermigrasi ke UEA pada tahun 1973; ia menikah dengan Chandrakumari Shetty dan memiliki empat anak. {cite:wikipedia-br-shetty-en} Berkasnya di Wikibayou menyebutkan bahwa ia mengikuti agama Hindu, dan pada Februari 2018, organisasi PABS yang sedang membangun kuil Hindu tradisional pertama di Abu Dhabi, menyebutnya sebagai anggota terkemuka komite kuil dan mengutip kata-katanya pada upacara peletakan batu pertama. {cite:wikibio-br-shetty} {cite:baps-br-shetty}
 
 ## Work
 
-Shetty founded NMC in 1975, beginning with a clinic and pharmacy in Abu Dhabi, and UAE Exchange in 1980; Neopharma followed in 2003 and the payments group Finablr in 2018. {cite:wikipedia-br-shetty-en} NMC Health became the largest private healthcare provider in the Emirates and listed in London. {cite:wikipedia-br-shetty-en} In February 2020 he resigned his posts amid governance investigations; NMC entered administration in the United Kingdom on 8 April 2020, Abu Dhabi Commercial Bank filed a criminal complaint over the group's debts, and on 27 April 2020 the UAE central bank froze his accounts and blacklisted his firms, as the articles present the collapse. {cite:wikipedia-br-shetty-en} {cite:wikipedia-br-shetty-ar}
+Shetty mendirikan NMC pada tahun 1975, dimulai dengan klinik dan apotek di Abu Dhabi, Emirates Exchange pada tahun 1980, kemudian Newpharma pada tahun 2003, dan grup pembayaran Finablr pada tahun 2018. {cite:wikipedia-br-shetty-en} NMC Health menjadi penyedia layanan kesehatan swasta terbesar di UEA dan tercatat di Bursa Efek London. {cite:wikipedia-br-shetty-en} Pada Februari 2020, ia mengundurkan diri di tengah penyelidikan tata kelola; NMC masuk ke tahanan yudisial di Inggris pada 8 April 2020, dan Abu Dhabi Commercial Bank mengajukan keluhan pidana terkait utang grup tersebut. Pada 27 April 2020, Bank Sentral UEA membekukan akun-akunnya dan memasukkan perusahaan-perusahaannya ke daftar hitam, serta artikel-artikel melaporkan keruntuhan tersebut. {cite:wikipedia-br-shetty-en} {cite:wikipedia-br-shetty-ar}
 
 ## Sources
 

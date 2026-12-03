@@ -1,18 +1,19 @@
 ---
 id: person/al-asha-maymun
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-asha-maymun.md}
 ---
 
-## Overview
-Maymun b. Qays, called al-A'sha ("the night-blind"), was a prominent ancient Arab poet of the tribe of Kays b. Tha'laba of the Bakr b. Wa'il. He was born before 570 at Dumna, a place in the Manfuha oasis south of Riyadh, and died there after 625. {cite:encyclopaedia-of-islam-2 vol. 1 p. 738-739}
+## Islamic Encyclopedia: An Overview
+Maymun ibn Qays, nicknamed Al-A'sha ("the one who cannot see at night"), was a great pre-Islamic Arab poet from Banu Qays ibn Tha'labah, descended from Bakr ibn Wa'il. He was born before 570 AD in Damna, a place in the Al-Manfouha oasis south of Riyadh, and died there after 625 AD. {cite:encyclopaedia-of-islam-2 vol. 1 p. 738-739}
 
-## Life and travels
-He suffered from an eye disease and went blind in the prime of life. In his youth he set out in search of wealth and for years travelled, probably as a merchant, through Upper and Lower Mesopotamia, Syria, southern Arabia and Abyssinia. After he was blind he lived by his art, writing panegyrics, and kept travelling to the governor of al-Hira, Iyas ibn Qabisa (d. 611), to Hadramawt, to Kays ibn Ma'dikariba, father of al-Ash'ath, and to Hawdha ibn 'Ali, prince of Jaww in Yamama. {cite:encyclopaedia-of-islam-2 vol. 1 p. 738-739}
+## His Life and Travels
+He suffered from an eye disease and became blind in the prime of his youth. From his youth, he traveled in search of money and spent years traveling, mostly as a merchant, between northern and southern Mesopotamia, the Levant, southern Jazira, and Abyssinia. After his uncle, he lived by his art, composing praises and traveling to the governor of Al-Hira, Iyas ibn Qubaysa (d. 611 AD), to Hadramaut to meet Qays ibn Ma'ad Yakrib, Abu al-Ash'ath, and to Hudha ibn Ali, the emir of Jaw in Al-Yamamah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 738-739}
 
-## Politics and the battle of Dhu Qar
-After the fall of the Lakhmid king al-Nu'man (501 or 502) the Bakr began raids into the cultivated land of Iraq along the Euphrates, and al-A'sha was probably with the powerful Shayban ibn Tha'laba. He threatened the valley of the Euphrates in an insolent reply to Khusraw II, who had demanded hostages, and confronted Kays ibn Mas'ud, head of the Shayban, when the latter went to court. The poet thus helped bring about the battle of Dhu Qar (605). He later left the Shayban for the Kays ibn Tha'laba, feeling his tribe's honour had been violated, and was accused in his homeland; at a fair near Mecca a mob stirred up by his rival Djihinnam attacked him. {cite:encyclopaedia-of-islam-2 vol. 1 p. 738-739}
+## Politics and the Day of Dhi Qar
+After the fall of the Lakhmi king al-Nu'man (501 or 502 AD), Bakr began raids on the cultivated land in Iraq on the Euphrates borders, most likely with the strong Shayban ibn Tha'labah. He threatened the Euphrates Valley in a brazen response to Khosrow II who demanded hostages, and Qays ibn Mas'ud confronted Shayban's head when he went to the court. The poet helped bring about the day of Dhi Qar (605 AD). Shayban then left Qays ibn Tha'laba after seeing that they had violated the honor of his tribe. He became angry and accused him of his homeland; in a market near Mecca, mobs attacked him, incited by his rival Jahannam. {cite:encyclopaedia-of-islam-2 vol. 1 p. 738-739}
 
-## Legacy
-The poet's immediate influence seems to have been confined to anonymous pupils and forgers, who counted on the patronage of al-Ash'ath; their work fills almost the whole second part of the Diwan (poems 52-82), though the first part too contains inauthentic verse. The Diwan was edited by R. Geyer (London 1928). {cite:encyclopaedia-of-islam-2 vol. 1 p. 738-739}
+## His Impact
+It seems that his direct influence was limited to unknown students and craftsmen who hoped to care for Ibn al-Ash'ath; their poems fill almost the second part of the diwan (poems 52-82), although the first part contains many verses with incorrect attribution. The diwan was edited by R. Ghiar (London, 1928). {cite:encyclopaedia-of-islam-2 vol. 1 p. 738-739}

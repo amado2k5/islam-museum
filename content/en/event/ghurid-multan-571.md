@@ -2,13 +2,14 @@
 id: event/ghurid-multan-571
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ghurid-multan-571.md}
 ---
 ## Overview
-In 571/1175, on his first Indian expedition, Mu'izz al-Din Muhammad ibn Sam of Ghur drove the Ismaili rulers out of Multan, set an orthodox governor over the province and captured Uch {cite:encyclopaedia-of-islam-2 vol. 7 p. 461}.
+Pada tahun 571/1175, selama kampanye pertamanya di India, Mu'izz al-Din Muhammad ibn Sam diusir dari lembah penguasa Ismaili di Multan, diangkat sebagai gubernur Ortodoks atas provinsi tersebut, dan merebut Osh {cite:encyclopaedia-of-islam-2 vol. 7 p. 461}.
 
-## "Extracted from the hands of the Karmatis"
-Juzjani describes the conquest as wresting Multan from the hands of the Karmatis; the Encyclopaedia notes that the Ismailis had recovered from Mahmud of Ghazna's defeat and held the city for nearly a hundred and seventy years before the Ghurid came {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
+## "Diambil dari tangan Karmatis"
+Jowzjani menggambarkan penaklukan ini sebagai perebutan Multan dari Karmatid; ensiklopedia menunjukkan bahwa Ismaili pulih dari kekalahan Mahmud Ghazni dan menguasai kota itu selama hampir seratus tujuh puluh tahun sebelum kedatangan Ghurid {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## What followed
-With this conquest Multan entered the Ghurid dominion, and after Mu'izz al-Din's assassination in 603/1206 it fell to his mamluk Nasir al-Din Qabacha, who ruled a short-lived state from it {cite:encyclopaedia-of-islam-2 vol. 7 p. 461}.
+## Apa yang terjadi selanjutnya
+Dengan penaklukan ini, Multan berada di bawah kekuasaan Ghurid, dan setelah pembunuhan Mu'izz al-Din pada 603/1206, wilayah ini jatuh ke tangan mamluknya Nasir al-Din Qabasha, yang memerintah negara yang singkat dari sana {cite:encyclopaedia-of-islam-2 vol. 7 p. 461}.

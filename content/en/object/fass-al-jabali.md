@@ -2,12 +2,13 @@
 id: object/fass-al-jabali
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/fass-al-jabali.md}
 ---
 ## Overview
-A red ruby gem from the caliphal treasury, known as al-Jabali. Al-Musta'in brought it out in 248 AH. {cite:muruj-al-dhahab p.548-549}
+Permata merah delima dari kas kekhalifahan, dikenal sebagai al-Jabali. Diekstrak oleh Al-Musta'in pada tahun 248 H. {cite:muruj-al-dhahab p.548-549}
 
-## Its story
-Al-Mas'udi says that al-Rashid bought it for forty thousand dinars and had his name, Ahmad, engraved on it. He mentions that it passed through the hands of the Kisra kings, and that no king engraved it without dying a violent death, so the next would scrape the engraving away. {cite:muruj-al-dhahab p.548-549}
+## Kisahnya
+Al-Mas'udi mengatakan bahwa Al-Rashid membeli prasasti itu seharga empat puluh ribu dinar dan menuliskannya dengan namanya Ahmad. Disebutkan bahwa ia melewati tangan raja-raja Kasra, dan tidak ada raja yang diukir di atasnya tanpa meninggal dengan cara yang tragis, sehingga orang berikutnya akan mengikis prasasti itu. {cite:muruj-al-dhahab p.548-549}
 
-He describes it as shining at night like the light of a lamp, with figures appearing in it. It came to light in the days of al-Muqtadir, and then its trace disappeared. {cite:muruj-al-dhahab p.548-549}
+Ia menggambarkannya sebagai cahaya lampu yang menerangi di malam hari, dengan bentuk-bentuk yang muncul di dalamnya. Ia muncul pada masa Al-Muqtadir, lalu jejaknya menghilang. {cite:muruj-al-dhahab p.548-549}

@@ -1,15 +1,15 @@
 ---
 id: event/killing-of-abu-firas-361
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/killing-of-abu-firas-361.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/killing-of-abu-firas-361.md}
 ---
 ## Overview
-In anger al-akhir 361 H, [[person/abu-firas-al-hamdani|Abu Firas al-Hamdani]] was killed at Badi, a village located at the edge of the desert near Homs, according to Ibn al-Athir. {cite:kamil-ibn-al-athir p.433}
+Dalam Amarah Kebaikan, 361 AH, [[person/abu-firas-al-hamdani|Abu Firas Al-Hamdani]] Ia dibunuh di Badi, sebuah desa yang terletak di tepi gurun dekat Homs, menurut Ibn al-Athir. {cite:kamil-ibn-al-athir p.433}
 
-## Causes
-A dispute broke out between him and his nephew, Abu al-Ma'ali ibn Sayf al-Dawla, and Abu al-Ma'ali gathered Bedouins from the Banu Kilab tribe. Qarghuwayh caught up with him, and Abu Firas's companions surrendered and joined the enemy. {cite:kamil-ibn-al-athir p.433}
+## Penyebab
+Perselisihan pecah antara dia dan keponakannya Abu al-Ma'ali ibn Saif al-Dawla, dan Abu al-Ma'ali mengumpulkan suku Badui dari suku Banu Kalb. Qaraghawa mengikutinya, tetapi Abu Firas menyerah dan bergabung dengan musuh. {cite:kamil-ibn-al-athir p.433}
 
-## The murder
-Qarghuwayh ordered one of his slaves to kill him. He took his head, and his body remained there until Bedouins buried him. {cite:kamil-ibn-al-athir p.433}
+## Kejahatan
+Qarghawayh memerintahkan salah satu budaknya untuk membunuhnya. Ia mengambil kepalanya, dan tubuhnya tetap di sana sampai orang Badui menguburkannya. {cite:kamil-ibn-al-athir p.433}

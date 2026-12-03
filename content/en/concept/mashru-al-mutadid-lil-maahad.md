@@ -2,11 +2,12 @@
 id: concept/mashru-al-mutadid-lil-maahad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mashru-al-mutadid-lil-maahad.md}
 ---
-## Overview
-Al-Maqrizi reports that the caliph [[person/al-mutadid|al-Mu'tadid billah]] (279–289 AH) wished to build his palace at al-Shammasiyya in Baghdad, and enlarged its area after he had estimated what he wanted. {cite:duha-islam}
+## Ringkasan
+Al-Maqrizi menyebutkan bahwa Khalifah [[person/al-mutadid|Al-Mu'tadid Billah]] (279-289 H) Ia berniat membangun istananya di Al-Shamasiyah, Baghdad, namun memperluas wilayahnya setelah memperkirakan keinginannya. {cite:duha-islam}
 
-When he was asked, he said that he wished to build in it houses and dwellings, and to place in each location the head of each craft and each theoretical and practical science, and to pay them stipends, so that every seeker might go to the head of what he chose and learn from him. {cite:duha-islam}
+Ketika ditanya, ia mengatakan ingin membangun rumah dan tempat tinggal di sana, mengatur di setiap tempat seorang pemimpin untuk setiap industri serta setiap pengetahuan teoretis dan praktis, serta menyediakan kebutuhan hidup bagi mereka, sehingga setiap calon pemimpin memilih apa yang ia pilih dan ambil darinya. {cite:duha-islam}
 
-It was an early conception of a comprehensive house for the sciences and crafts, and it was never carried out. {cite:duha-islam}
+Ini adalah visi awal untuk sebuah gedung universitas bagi ilmu pengetahuan dan kerajinan, tetapi tidak terlaksana. {cite:duha-islam}

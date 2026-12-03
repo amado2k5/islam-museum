@@ -2,15 +2,16 @@
 id: event/umar-ii-samarqand-ruling
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umar-ii-samarqand-ruling.md}
 ---
 ## Overview
-When [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]] became caliph, a group from [[place/samarqand|Samarqand]] came to him and complained that Qutayba had entered their city and settled the Muslims in it by treachery. {cite:futuh-buldan-maarif-1407}
+Ketika [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]] Ia menjadi penerus kelompok [[place/samarqand|Samarkand]] Ia datang kepadanya dan mengeluh bahwa Qutaybah telah memasuki kota mereka dan menetap di sana oleh Muslim melalui pengkhianatan. {cite:futuh-buldan-maarif-1407}
 
-## The ruling
-Umar wrote to his governor to appoint a judge for them to examine what they had mentioned; if he decided that the Muslims should leave, they would leave. He appointed [[person/jumay-ibn-hadir|Jumay ibn Hadir al-Bahili]], who ruled that the Muslims should leave, on the basis that they would repudiate them on equal terms. {cite:futuh-buldan-maarif-1407}
+## Putusan
+Umar menulis kepada gubernurnya menunjuk seorang hakim untuk memeriksa apa yang telah mereka sebutkan; jika ia memutuskan Muslim akan pergi, maka mereka akan pergi. Pengangkatan Muslim [[person/jumay-ibn-hadir|Jamai bin Hader Al-Bahili]], yang memutuskan bahwa Muslim harus dideportasi dengan alasan mereka akan menolak mereka secara setara. {cite:futuh-buldan-maarif-1407}
 
-## The outcome
-The people of Samarqand disliked war and acknowledged the Muslims, and they stayed among them. {cite:futuh-buldan-maarif-1407}
+## Hasil
+Orang-orang Samarkand membenci perang dan mengakui Muslim, sehingga mereka tetap berada di antara mereka. {cite:futuh-buldan-maarif-1407}
 
-The date is not given in the data and needs an additional source.
+Tanggal tersebut tidak disebutkan dalam data dan memerlukan sumber tambahan.

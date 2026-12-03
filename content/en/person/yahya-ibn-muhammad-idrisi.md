@@ -2,13 +2,14 @@
 id: person/yahya-ibn-muhammad-idrisi
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yahya-ibn-muhammad-idrisi.md}
 ---
 ## Overview
-Yahya ibn Muhammad ibn Idris ibn Idris al-Hasani was a king of the Idrisids, whom al-Zirikli calls the holders of Marrakesh (his word for Morocco); his capital was Fez, and he died in 250 AH, 864 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. He came to power after the death of his brother Ali in 234 AH, by Ali's designation, and his conduct was good {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}.
+Yahya ibn Muhammad ibn Idris ibn Idris al-Hasani adalah seorang raja Idrisid, yang disebut al-Zarkili sebagai bangsa Marrakesh (perkataannya kepada Maghreb); ibu kotanya adalah Fez, dan ia meninggal pada tahun 250 H (864 M). {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. Ia naik ke tampuk kekuasaan setelah kematian saudaranya Ali pada tahun 234 H, menurut penunjukan Ali, dan perilakunya baik {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}.
 
-## Building
-He was fond of building: in Fez he built baths and inns, and its people took to building in his time {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. People came to the city from al-Andalus, Ifriqiya and the rest of the Maghrib until it was too small for its inhabitants, so the suburbs (arbad) were built outside it; the Qarawiyyin mosque was built in his days {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}.
+## Bangunan
+Ia sangat bersemangat dalam membangun: di Fez, ia membangun pemandian dan penginapan, dan penduduknya mulai membangun pada zamannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. Orang-orang datang ke kota ini dari Andalusia, Afrika, dan seluruh Maroko, hingga kota ini menjadi terlalu kecil bagi penduduknya, sehingga pinggiran kota (arbad) dibangun di luar kota tersebut; Masjid Qarawiyyin dibangun pada masa kekuasaannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}.
 
 ## Death
-He died in Fez {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. The entry gives no year of birth; zeros are printed in its place.
+Ia meninggal di Fez {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 pp. 163-164}. Entri tersebut tidak menyebutkan tahun lahir; angka nol dicetak sebagai gantinya.

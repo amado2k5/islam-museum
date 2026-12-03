@@ -2,12 +2,13 @@
 id: concept/ikhala
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ikhala.md}
 ---
-## Definition
-Ikhala (suggestion of a cause). The verb akhala means to be confused; one says of a matter that it is not hidden from anyone, meaning it is not unclear. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1901}
-The usulis use the word in analogy and in the open interest (al-maslaha al-mursala). Ikhala is a description such that its being the cause of a ruling is fixed at once by a plain appeal to a link between the description and the ruling, without text or anything else, because it brings the cause to mind; hence it is called "suggestive" (mukhayyil). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1902}
-General ruling. A description is appropriate when it is accepted by reason on presentation, that is, one that leads to bringing a benefit to a person or averting a harm from him; for example, the killing of a Muslim used as a shield by unbelievers in their war with the Muslims, since killing him serves to defeat the enemy and prevent their killing of Muslims. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1902}
-A merely accidental description is not suggestive: the colour of wine or its consistency, for instance, does not bring the mind to its cause of prohibition, since it involves no harm calling for its prohibition. Intoxication in wine, though it involves the harm of clouding the mind, is not suggestive in the same way, because a text gives it as the cause, namely the saying «every intoxicant is forbidden», agreed; had this text not come, intoxication would have been suggestive. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1902}
-Thus the appropriate is wider than the suggestive. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1902}
-There is a dispute over whether the ruling of the basis may be explained by a suggestive description for analogy, and likewise over establishing a ruling by it as an open interest; see the usuli annex on analogy and open interest. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1902}
+## Definisi
+Ikhala (menyarankan alasannya). Kata kerja 'Akhala' berarti bingung; seseorang mengatakan sesuatu tidak disembunyikan dari siapa pun, artinya tidak tidak tidak jelas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1901}
+Pengguna menggunakan kata tersebut secara analogi dan demi kepentingan publik (jalur yang ditransmisikan). Pengusiran adalah deskripsi di mana alasan penilaian langsung ditentukan oleh dasar yang jelas dari hubungan antara deskripsi dan penilaian, tanpa teks atau apa pun, karena menyebutkan alasan; oleh karena itu disebut "sugesti" (imajinasi). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1902}
+Penilaian umum. Deskripsi tepat ketika diterima berdasarkan alasan saat disampaikan, yaitu deskripsi yang membawa manfaat bagi seseorang atau menghindari bahaya; misalnya, membunuh Muslim yang digunakan sebagai perisai oleh kafir dalam perang mereka melawan Muslim, karena membunuhnya berfungsi untuk mengalahkan musuh dan mencegah pembunuhan Muslim oleh mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1902}
+Deskripsi insiden saja tidak sugestif: warna atau tekstur anggur, misalnya, tidak membawa pikiran ke alasan larangan, karena tidak melibatkan bahaya yang layak dilarang. Alkohol dalam anggur, meskipun melibatkan bahaya yang membingungkan pikiran, tidak menyiratkan dengan cara yang sama, karena teks yang menyebutnya sebagai alasan, yaitu pepatah "Setiap zat memabukkan dilarang," setuju dengan hal ini; jika teks ini tidak ada, keracunan akan menjadi sugestif. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1902}
+Jadi yang tepat lebih luas daripada saran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1902}
+Ada perbedaan pendapat tentang apakah penilaian fundamental dapat ditafsirkan sebagai deskripsi yang menunjukkan kesamaan, serta membuktikan penilaian terhadapnya sebagai kepentingan terbuka; lihat lampiran subjektif tentang kesamaan dan kepentingan terbuka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1902}

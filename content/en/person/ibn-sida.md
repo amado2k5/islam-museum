@@ -2,14 +2,15 @@
 id: person/ibn-sida
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-sida.md}
 ---
 
 ## Overview
-Abu al-Hasan Ali ibn Ahmad, known as Ibn Sida al-Mursi, a jurist and imam in language and grammar. Among his best-known books is *al-Muhkam* (The Firm). {cite:nafh-tib-maqqari p.31}
+Abu al-Hasan Ali ibn Ahmad, yang dikenal sebagai Ibn Sayyid al-Mursi, adalah seorang ahli hukum dan imam dalam bahasa dan tata bahasa. Salah satu bukunya yang paling terkenal adalah *Al-Muhkam* (Al-Thabat). {cite:nafh-tib-maqqari p.31}
 
-## At the court of Denia
-Al-Maqqari relays from *al-Mutmah* that he devoted himself to al-Muwaffaq, lord of Denia. There he found the leisure for learning and wrote *al-Muhkam*, which al-Maqqari describes as the most original and the most sound of books. {cite:nafh-tib-maqqari p.31} See [[work/al-muhkam-ibn-sida|al-Muhkam]].
+## Di istana agama
+Al-Maqri menceritakan dari *Al-Mutlaq* bahwa ia mendedikasikan dirinya kepada Al-Muwaffaq, sang maestro agama. Di sana, ia menemukan kesempatan untuk belajar dan menulis *Al-Muhkam*, yang Al-Maqqari gambarkan sebagai yang paling otentik dan otentik dalam kitab ini. {cite:nafh-tib-maqqari p.31} lihat [[work/al-muhkam-ibn-sida|arbiter]].
 
-## After al-Muwaffaq's death
-When al-Muwaffaq died, Ibn Sida feared his son Iqbal al-Dawla and fled to one of the neighbouring districts. From there he wrote to him a poem asking for his favour, beginning: "Is there any way to kiss your right hand?" {cite:nafh-tib-maqqari p.31}
+## Setelah kematian Al-Mufid
+Ketika Al-Wifaq meninggal, Ibn Sida takut pada putranya Iqbal al-Dawla dan melarikan diri ke wilayah tetangga. Dari sana, ia menulis sebuah puisi untuk mencari persetujuannya, dimulai: "Apakah ada cara untuk mencium tangan kananmu?" {cite:nafh-tib-maqqari p.31}

@@ -1,13 +1,16 @@
 ---
 id: concept/al-hisab
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/al-hisab.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-hisab.md}
 ---
 
-## Summary
-The Judgment of Accounts on the Day of Judgment is established by the Book and the Sunnah: each people is called with its guide, each takes its record — whoever receives it in the right hand is judged with an easy account and returns joyful; whoever receives it behind their back calls for destruction.
+## Ringkasan
+Keputusan tentang perhitungan pada Hari Penghakiman ditetapkan oleh Al-Qur'an dan Sunnah: setiap bangsa dipanggil bersama penunjuk mereka, masing-masing mencatat catatannya—siapa pun yang menerimanya di tangan kanan diadili dengan mudah dan kembali dengan sukacita; dan siapa pun menerimanya dari belakang memanggil kehancuran.
 
 ## In the texts
-In the hadith, God brings the believer closer until they acknowledge their sins, then says: "I have veiled them for you in the world and I forgive you today"—and the one whose account is examined in detail is punished.
+Dalam hadits, Allah mendekati orang beriman untuk mengakui dosanya, lalu berkata: "Aku telah menutupinya untukmu di dunia, dan hari ini Aku mengampuni kamu"—dan Dia menghukum mereka yang menelaah kisah-Nya secara mendalam.
+
+## In the Encyclopedia of Islamic Content
+Kartu rekening mendefinisikan penghakiman sebagai waktu ketika seseorang berdiri di hadapan Tuhan untuk dipertanyakan tentang perbuatannya, dan keadilan ilahi diwujudkan dalam hadiah bagi dermawan dengan kebaikan mereka dan pelaku kesalahan atas apa yang telah diperoleh tangannya. Kartu ini juga mengingatkan kita untuk menetapkan timbangan dan melihat setiap orang sebagai beban atom dari pekerjaan mereka. {cite:islamenc 115/35863}

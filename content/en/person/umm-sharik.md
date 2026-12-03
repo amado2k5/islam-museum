@@ -2,17 +2,18 @@
 id: person/umm-sharik
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-sharik.md}
 ---
 
-## Summary
-[[person/umm-sharik|Umm Sharik]] al-Qurashiyya al-Amiriyya of Banu Amir ibn Lu'ayy {cite:ibn-hajar-isaba p. 2010}. Ibn al-Kalbi traced her as bint Dawdan ibn Awf; another said Amr ibn Amir ibn Rawaha; Ibn Sa'd said her name is Ghaziyya bint Jabir ibn Hakim; al-Waqidi used to say she is of Banu Ma'is ibn Amir ibn Lu'ayy, and others said she was Dawsiyya of al-Azd {cite:ibn-hajar-isaba p. 2010}.
+## Ringkasan
+[[person/umm-sharik|Ibu pasangan]] Qurayshiyya al-Amiriyyah dari Banu Amir ibn Lu'ayy {cite:ibn-hajar-isaba p.2010}. Ibn al-Kalbi mengatakan garis keturunannya adalah putri Dudan ibn Awf. Yang lain berkata: Amr ibn Amir ibn Rawaha. Ibn Sa'd berkata: Namanya Ghaziyyah bint Jabir ibn Hakim. Al-Waqidi biasa berkata: Dia berasal dari Banu Mu'ays ibn Amir ibn Lu'ayy, dan yang lain berkata: Dia adalah Dusayyah dari Al-Azd. {cite:ibn-hajar-isaba p.2010}.
 
-## Her husband and son
-Abu Umar said she was with Abu al-Akr ibn Sami al-Azdi al-Dawsi and bore him Sharik {cite:ibn-hajar-isaba p. 2011}. It is said her name is Ghuzayla (diminutive), or Ghaziyya with doubled y instead of l {cite:ibn-hajar-isaba p. 2011}.
+## Suami dan putranya
+Abu Umar berkata: Dia bersama Abu al-Akr ibn Sami al-Azdi al-Dawsi dan memberinya seorang pasangan. {cite:ibn-hajar-isaba p.2011}. Dikatakan namanya adalah Ghazilah (diminutif), dan disebut Ghaziyah dengan shadda pada ya, bukan lam {cite:ibn-hajar-isaba p.2011}.
 
-## Offering herself to the Prophet
-Al-Waqidi said: Umm Sharik of Banu Amir ibn Lu'ayy, of Ma'is, offered herself to the Prophet and he did not accept her, and she never married until she died {cite:ibn-hajar-isaba p. 2010}. Abu Umar said those who claim the Messenger of God married her place it at Mecca; Ibn Hajar comments that this is "strange", for the story of the woman who offered herself happened only at Medina {cite:ibn-hajar-isaba p. 2011}.
+## Heba sendiri kepada nabi
+Al-Waqidi berkata: Dia adalah ibu dari Sharik dari Banu Amir ibn Lu'ayy, dan dia menyerahkan dirinya kepada Nabi, tetapi Nabi tidak menerimanya, sehingga dia tidak menikah sampai wafat. {cite:ibn-hajar-isaba p.2010}. Abu Umar berkata: Siapa pun yang mengklaim bahwa Rasulullah menikahinya akan berkata: Itu terjadi di Mekah. Ibn Hajar berkomentar bahwa ini 'luar biasa' karena kisah donor itu sendiri ada di Madinah {cite:ibn-hajar-isaba p.2011}.
 
-## The account of her Islam at Mecca
-Ibn Hajar mentions that Abu Nu'aym narrated by way of Muhammad ibn Marwan al-Suddi — "one of the abandoned" — and Abu Musa by another chain, from Ibn Abbas, the story of her Islam at Mecca: Islam entered her heart while she was at Mecca and she became Muslim; then she began entering secretly on Quraysh's women, calling them and urging them to Islam, until her affair was exposed to Mecca's people and they seized her, saying: "were it not for your people we would do such-and-such to you; but we shall return you to them." They set her on a camel three days, feeding her nothing and giving her nothing to drink; they made a stop and bound her in the sun, and a bucket of water came to her and she drank till satisfied and poured the rest over her body and clothes. When they saw the water's trace they said to her: "you untied yourself and took our water-skin and drank" — and she told them what had happened {cite:ibn-hajar-isaba p. 2011}. This account's chain is weak per Ibn Hajar, so it is not relied upon alone for the facts of her Islam.
+## Novel tentang konversinya ke Islam di Mekah
+Ibn Hajar menyebutkan bahwa Abu Nu'aym diceritakan melalui Muhammad ibn Marwan al-Suddi, "salah satu yang ditinggalkan," dan Abu Musa menceritakan melalui saluran lain, dari Ibn Abbas, kisah pertobatannya ke Islam di Mekah: Islam menetap di hatinya saat dia di Mekah, maka dia memeluk Islam, lalu diam-diam memasuki wanita Quraisy, mengundang dan mendesak mereka untuk memeluk Islam sampai masalahnya jelas bagi rakyat Mekah, yang mengambilnya dan berkata: "Jika bukan karena kaummu, kami akan melakukannya padamu dan kami, tetapi kami akan mengembalikanmu kepada mereka." Mereka memuatnya ke unta tiga kali tanpa memberi makan atau memberinya air. Mereka tinggal di sebuah pondok dan mengikatnya di bawah sinar matahari. Sebuah ember air datang kepadanya, dan dia meminumnya sampai air habis dan sisanya tumpah ke tubuh dan pakaiannya. Ketika mereka melihat jejak air itu, mereka berkata kepadanya: "Aku tidak siap dan mengambil air kami dan meminumnya." Dia menceritakan apa yang terjadi {cite:ibn-hajar-isaba p.2011}. Rantai narasi dari narasi ini lemah menurut Ibn Hajar, sehingga tidak hanya dijadikan acuan untuk menjelaskan peristiwa konversi ke Islam.

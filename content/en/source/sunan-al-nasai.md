@@ -2,10 +2,12 @@
 id: source/sunan-al-nasai
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/sunan-al-nasai.md}
 ---
-## Overview
-Sunan al-Nasa'i by Ahmad ibn Shu'ayb al-Nasa'i (215–303 AH), al-Maktaba al-Salafiyya, Lahore, Pakistan. One of the sources of al-Raheeq al-Makhtum. Primary source, book, in Arabic.
+
+## Ikhtisar
+"Sunan al-Nasa'i" — Ahmad ibn Shuʼayb al-Nasaʼi, Perpustakaan Salafi, Lahore (Pakistan). Sumber primer — buku — dalam bahasa Arab. Sunan an-Nasa'i (215–303 H); dari sumber nektar tertutup.
 
 ## Reliance on it
-This source is cited in 9 museum records.
+Sumber ini dikutip dalam 9 catatan museum.

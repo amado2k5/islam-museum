@@ -2,25 +2,26 @@
 id: person/abdur-rahman-chughtai
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdur-rahman-chughtai.md}
 ---
-# Abdur Rahman Chughtai
+# Abd al-Rahman al-Jaghti
 
 ## Summary
-Abdur Rahman Chughtai (21 September 1897 – 17 January 1975) was a Pakistani painter, regarded as the national artist of Pakistan and founder of a distinctive style of painting known as the "Chughtai style", strongly influenced by Mughal and Persian art, miniature painting and Islamic art traditions. Born and deceased in Lahore, he produced some two thousand watercolours and hundreds of etchings, designed postage stamps and the Pakistan Television logo, and received British and Pakistani titles and awards. {cite:wikipedia-abdur-rahman-chughtai-en} {cite:wikipedia-abdur-rahman-chughtai-ar}
+Abdul Rahman Al-Jughti (September 21, 1897 – January 17, 1975) was a Pakistani painter, considered the national artist of Pakistan and the founder of a distinctive style known as the 'Jaghti style,' influenced by Mughal and Persian art, miniatures, and Islamic traditions. He was born and died in Lahore, produced about two thousand watercolor paintings and hundreds of engravings, and designed postage stamps and the logo of Pakistani television. {cite:wikipedia-abdur-rahman-chughtai-en} {cite:wikipedia-abdur-rahman-chughtai-ar}
 
-## Early life and education
-He was born in Lahore to Karim Bukhsh, a designer of buildings, into a prominent Punjabi Muslim family of artists and craftsmen that produced painters, engravers and architects; this describes his family, not a recorded school affiliation of his own. He entered the Mayo School of Arts in 1911, where he was taught by Samarendranath Gupta and took a diploma in photo-lithography in 1915. He later taught miniature painting at the school, headed its lithography department and became its head before retiring in 1940 to devote himself to painting. His birth year is contested within the sources themselves: the English article's lead and birth category give 1894, while its infobox and early-life section give 1897, citing the Encyclopaedia Britannica profile, and the Urdu article's body likewise gives 1897 against its lead's 1894; the museum therefore follows 1897 and records the date as debated. {cite:wikipedia-abdur-rahman-chughtai-en} {cite:wikipedia-abdur-rahman-chughtai-ur}
+## Early Life and Education
+Abdul Rahman was born in Lahore to his father Karim Bakhsh, a building designer, into a prominent Punjabi Muslim family of artists and craftsmen that produced painters, engravers, and architects; this is a description of his family with no recorded school affiliation. He entered the Mayo School of Art in 1911, where he studied under Samrindaranath Gupta and earned a diploma in figurative lithography in 1915. He then studied miniature art for years at the same school, becoming the director of the printing department and then its head before retiring in 1940, dedicating himself to painting. As for his birth year, there is disagreement within the same sources: the English article introduction and classification are given as 1894, while its infobox and the section on its origin are given in 1897, based on the profile of the Encyclopaedia Britannica. The Urdu article also gives 1897 and 1894 at the top, which is why 1897 was followed and the date is recorded as disputed. {cite:wikipedia-abdur-rahman-chughtai-en} {cite:wikipedia-abdur-rahman-chughtai-ur}
 
-## Style and works
-His style, formed in the watercolours of the 1920s and 1930s, blended Mughal and Persian heritage with miniature painting and modern influences; it has been said of him that "amongst Muslim painters, Chughtai was the first to expose the West to Islamic art". He painted subjects drawn from Punjabi folklore and Urdu and Persian poetry, worked as the head artist of a Lahore press that produced the deluxe edition of the Diwan-i-Ghalib (1921) and the Works of Omar Khayyam (1925), and made more than 2,000 watercolour paintings and 300 etchings. Between 1951 and 1958 he designed Pakistani postage stamps, and in 1964 the logo of the Pakistan Television Corporation. His writings include Naqoosh-i-Raqam (1926) and Chughtai's Paintings (1935), and his account of the death of Allama Iqbal records that Iqbal chose him to illustrate his poetical works. {cite:wikipedia-abdur-rahman-chughtai-en} {cite:wikipedia-abdur-rahman-chughtai-ar}
+## Style and Works
+His style, which crystallized in his watercolors in the 1920s and 1930s, blended the Mughal and Persian heritage with miniatures and modern influences; it is said that he was "the first among Muslim painters to introduce the West to Islamic art." He drew subjects from Punjabi folklore and Urdu and Persian poetry, and worked as the principal illustrator for a Lahuri press that produced the luxurious edition of the "Diwan of Ghalib" (1921) and "The Works of Omar Khayyam" (1925), and he painted more than two thousand watercolors and three hundred engravings. Between 1951 and 1958, he designed Pakistani stamps and the logo of the Pakistan Television Corporation (PTV) in 1964. He wrote "Nuqash al-Raqam" (1926) and "Al-Jaghati Paintings" (1935), and he left prose about the death of the scholar Iqbal, in which Iqbal himself chose him to illustrate his poetic works. {cite:wikipedia-abdur-rahman-chughtai-en} {cite:wikipedia-abdur-rahman-chughtai-ar}
 
-## Titles and awards
-The British government in India conferred the title Khan Bahadur on him in 1934; the Government of Pakistan awarded him the Hilal-i-Imtiaz in 1960, and in 1974 he was given the title "Musawwir-i-Mashriq" (Painter of the East). His works were exhibited in London, Paris and America, and were bought by many museums. {cite:wikipedia-abdur-rahman-chughtai-en} {cite:wikipedia-abdur-rahman-chughtai-ar}
+## Titles and Awards
+The British government in India granted him the title 'Khan Bahadur' in 1934, received the 'Hilal-e-Imtiaz' medal from the Government of Pakistan in 1960, and was titled 'Photographer of the East' in 1974. His works were exhibited in London, Paris, and America, and many museums purchased his paintings. {cite:wikipedia-abdur-rahman-chughtai-en} {cite:wikipedia-abdur-rahman-chughtai-ar}
 
 ## Death and legacy
-He died in Lahore on 17 January 1975. He is still celebrated as Pakistan's national artist; the Chughtai Museum was established in Lahore in 1975, and Pakistan Post issued a commemorative stamp in his honour in 2001. {cite:wikipedia-abdur-rahman-chughtai-en} {cite:wikipedia-abdur-rahman-chughtai-ur}
+Jaghti died in Lahore on January 17, 1975. He is still celebrated as a national artist of Pakistan, and the Jaghti Museum was established in Lahore in 1975, and the Pakistan Postal Authority issued a commemorative stamp in his name in 2001. {cite:wikipedia-abdur-rahman-chughtai-en} {cite:wikipedia-abdur-rahman-chughtai-ur}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## References
+- The entities of the above-mentioned defined sources, registered in `data/source/`.
+- The reviews of this article should be dated and named the source that changed each incident.

@@ -2,24 +2,26 @@
 id: journey/basra-to-persia-battuta
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/journey/basra-to-persia-battuta.md}
 ---
-## Overview
-Ibn Battuta's route from [[place/basra|Basra]] to Fars and Iraq al-Ajam, and then his return to [[place/baghdad|Baghdad]], as he recounts it in his journey {cite:rihla-ibn-battuta-1958 pp.117–147}. The road passes through al-Ubulla and Abadan in the Gulf, then by land through Tustar and Ayadhaj to [[place/isfahan|Isfahan]] and [[place/shiraz|Shiraz]], and then returns to Iraq by way of [[place/kufa|Kufa]].
 
-## The route
-From Basra he boarded a sunbuq to [[place/ubulla|al-Ubulla]] {cite:rihla-ibn-battuta-1958 p.117}, then a small boat to [[place/abbadan|Abadan]] {cite:rihla-ibn-battuta-1958 pp.117–118}.
+## Ringkasan
+Jalan Ibn Battuta dari [[place/basra|Basra]] ke Persia dan Irak Persia, lalu kepulangannya ke [[place/baghdad|Baghdad]], seperti yang diceritakan dalam perjalanannya {cite:rihla-ibn-battuta-1958 pp.117–147}. Jalan ini melewati Al-Abla dan Abadan di Teluk, lalu melalui darat melalui Tester dan Edj menuju [[place/isfahan|Isfahan]] و [[place/shiraz|Shiraz]], kemudian kembali ke Irak melalui [[place/kufa|Kufa]].
 
-From Abadan he sailed for four days to the town of Majul, then travelled by land through Ramiz as far as [[place/tustar|Tustar]] {cite:rihla-ibn-battuta-1958 pp.118–120}. From Tustar, three days through lofty mountains brought him to [[place/ayadhaj|Ayadhaj]] {cite:rihla-ibn-battuta-1958 pp.121–122}. He then went on to [[place/isfahan|Isfahan]], passing the towns of Ishtakhran and Firuzan {cite:rihla-ibn-battuta-1958 p.124}.
+## Jalur
+Dari Basra, ia naik tong ke [[place/ubulla|Abla]] {cite:rihla-ibn-battuta-1958 p.117}, lalu sebuah perahu kecil ke [[place/abbadan|Abadan]] {cite:rihla-ibn-battuta-1958 pp.117–118}.
 
-From Isfahan he headed for Shiraz, passing Kulayl, Isawma', Dasht al-Rum and Mayin {cite:rihla-ibn-battuta-1958 pp.126–127}, and he stayed there a long time {cite:rihla-ibn-battuta-1958 pp.127–136}. He then went out to [[place/kazarun|Kazarun]] {cite:rihla-ibn-battuta-1958 p.136}, then to al-Zaydin and al-Huwayza, and from there he set out for Kufa across the desert {cite:rihla-ibn-battuta-1958 p.137}.
+Dari Abadan, ia berlayar selama empat hari ke kota Majoul, lalu melakukan perjalanan darat melalui Ramez hingga [[place/tustar|Tutupi]] {cite:rihla-ibn-battuta-1958 pp.118–120}. Dan yang bersembunyi selama tiga hari di gunung-gunung menjulang untuk [[place/ayadhaj|Edge]] {cite:rihla-ibn-battuta-1958 pp.121–122}, lalu ke [[place/isfahan|Isfahan]] Dia melewati kota itu di kota saya, Ashtarkan dan Firouzan. {cite:rihla-ibn-battuta-1958 p.124}.
 
-From Kufa he passed the well of Mulaha, then al-Hilla and Karbala, and from there went on to [[place/baghdad|Baghdad]] {cite:rihla-ibn-battuta-1958 pp.138–139}. From Baghdad he travelled for ten days with the sultan Abu Sa'id's camp as far as [[place/tabriz|Tabriz]] {cite:rihla-ibn-battuta-1958 pp.146–147}, and then returned to Baghdad with a letter to its governor {cite:rihla-ibn-battuta-1958 p.147}.
+Dari Isfahan, ia menuju Shiraz, melewati Kalil, Isuma, dataran Romawi, dan Mayin {cite:rihla-ibn-battuta-1958 pp.126–127}, dan tinggal di sana untuk waktu yang lama {cite:rihla-ibn-battuta-1958 pp.127–136}. Lalu dia pergi untuk [[place/kazarun|Kazeroon]] {cite:rihla-ibn-battuta-1958 p.136}, lalu Zaydin dan Huwayza, dan dari sana ia menuju Kufa di alam liar {cite:rihla-ibn-battuta-1958 p.137}.
 
-## Notes on pagination
-The page numbers are the printed numbers of the 1958 edition. The scanned copy used in preparing this page adds one to the printed page number in the file.
+Dari Kufa, ia menetap di Bir Milahah, kemudian Hillah, kemudian Karbala, dan dari sana ke [[place/baghdad|Baghdad]] {cite:rihla-ibn-battuta-1958 pp.138–139}. Dan dari Baghdad ia pergi bersama kawasan Sultan Abu Saeed selama sepuluh hari hingga [[place/tabriz|Tabriz]] {cite:rihla-ibn-battuta-1958 pp.146–147}, lalu kembali ke Baghdad dengan surat kepada emirnya. {cite:rihla-ibn-battuta-1958 p.147}.
 
-The book does not give daily dates for each halt in this passage. The periods mentioned (days and stages) are given as they appear.
+## Catatan tentang tanda baca
+Nomor diberi nomor dalam cetakan pada edisi 1958. Versi pemindai yang digunakan dalam pengaturan meningkatkan nomor cetak satu di atas nomor halaman dalam file.
+
+Buku ini tidak menyebutkan tanggal harian untuk setiap rumah di bagian ini, dan periode yang disebutkan (hari dan fase) diambil sesuai kemunculannya.
 
 ## Sources
 - {cite:rihla-ibn-battuta-1958}

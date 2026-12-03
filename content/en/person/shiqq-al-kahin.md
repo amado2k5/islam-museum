@@ -2,12 +2,13 @@
 id: person/shiqq-al-kahin
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shiqq-al-kahin.md}
 ---
 ## Overview
-Shiqq, a well-known soothsayer among the Arab soothsayers. al-Mas'udi mentions him in the section on soothsaying, among the soothsayers known for their deformed bodies, together with Satih, Samalqa, Zawba'a and others {cite:muruj-al-dhahab p.484}.
+Shaqi, seorang peramal terkenal di kalangan peramal Arab. Al-Mas'udi menyebutnya dalam bagian tentang peramal, di antara peramal terkenal dengan tubuh cacat, bersama Al-Satih, Al-Samlaqa, Al-Zowba'a, dan lainnya {cite:muruj-al-dhahab p.484}.
 
-## Jinn and voices
-al-Mas'udi reports that among the jinn there are some in the form of half a human, who appear to the Arabs on their journeys and in their solitude, and whom they call "Shaqq". He reports that one appeared to Alqama ibn Safwan al-Kinani, and they struck each other until both fell dead {cite:muruj-al-dhahab p.473-474}.
+## Jin dan Suara-suara
+Al-Mas'udi menceritakan bahwa di antara para jin, ada beberapa jin dalam wujud setengah manusia, yang muncul kepada orang Arab selama perjalanan dan kesendirian mereka, dan mereka menyebut mereka "Shaq." Disebutkan bahwa salah satu dari mereka muncul kepada Al-Qumama ibn Safwan Al-Kinani, dan mereka saling memukul hingga keduanya meninggal. {cite:muruj-al-dhahab p.473-474}.
 
-The entry needs an additional source.
+Pintu masuk membutuhkan sumber tambahan.

@@ -1,20 +1,20 @@
 ---
 id: group/banu-abd-manaf
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/group/banu-abd-manaf.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-abd-manaf.md}
 ---
 
-## Summary
-Banu Abd Manaf ibn Qusayy — Quraysh of the Prophet's hollows and house: Hashim, al-Muttalib, Abd Shams and Nawfal, sons of Abd Manaf, to whose lineage fell the siqaya, rifada, liwa and ifada in the formation of the offices {cite:mubarakpuri-raheeq p.31} {cite:ibn-hisham-sira 1/125-132}.
+## Ringkasan
+Banu Abd Manaf ibn Al-Qusayy — Quraish dari bangsawan Nabi dan keluarga: Hashim, Al-Mutalib, Abd Shams, dan Noufal, putra Abd Manaf, kepada siapa garis keturunan pembawa air, ketinggian, panji, dan manfaat dalam membentuk posisi diwariskan. {cite:mubarakpuri-raheeq p.31} {cite:ibn-hisham-sira 1/125-132}.
 
-## Lineage and origin
-Lineage and houses: The descendants of Abd Manaf are four: Hashim, the ancestor of the Prophet and Abbas; Al-Muttalib, the ancestor of Ja'far and Aqil; Abd Shams, the ancestor of Omeyya and his descendants; Nawfal, the ancestor of Al-Muttalib bin Abi Wada'ah; Waraqah bin Nawfal; and Jubayr bin Mut'im {cite:ibn-hisham-sira 1/107} {cite:isaba}.
+## Garis Keturunan dan Asal Usul
+Garis keturunan dan keluarga: Keturunan Abd Manaf adalah empat: Hashim, pendahulu Nabi dan Abbas; Al-Muttalib, pendahulu Ja'far dan Aqil; Abd Shams, pendahulu Umayyah dan keturunan mereka; Nawfal, pendahulu Al-Muttalib ibn Abi Wada'; Waraqa ibn Nawfal; dan Jubayr ibn Matim {cite:ibn-hisham-sira 1/107} {cite:isaba}.
 
-## In Islam and history
-بنو عبد مناف بيت النبي في قريش؛ منهم هاشم والمطلب وعبد شمس ونوفل.
+## Dalam Islam dan Sejarah
+Banu Abd Manaf, rumah Nabi dalam Quraysh; di antaranya adalah Hashim, Al-Muttalib, Abd Shams, dan Nufal.
 
-## For younger visitors
-بنو عبد مناف قریش میں نبی کا گھر ہے۔
+## Untuk pengunjung muda
+Banu Abd Manaf adalah rumah Nabi dalam Quraisy.
 

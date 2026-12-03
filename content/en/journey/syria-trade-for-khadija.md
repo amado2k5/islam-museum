@@ -2,17 +2,19 @@
 id: journey/syria-trade-for-khadija
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/journey/syria-trade-for-khadija.md}
 ---
-## Overview
-A trading journey with the wealth of [[person/khadija|Khadija bint Khuwaylid]] to Syria, on which the [[person/muhammad|Prophet Muhammad]] went out, with her servant [[person/maysara|Maysara]] {cite:mubarakpuri-raheeq p.60}.
 
-## The route
-- **From Mecca to Syria:** Khadija offered that he should go out with her wealth as a merchant, and she would give him the best of what she gave other merchants. He accepted and went out, with Maysara, until they reached Syria {cite:mubarakpuri-raheeq p.60}.
-- **From Syria to Mecca:** When he returned to Mecca, Khadija saw in her wealth a trustworthiness and blessing that she had not seen before. Maysara told her what he had seen of his fine qualities and noble character {cite:mubarakpuri-raheeq pp.60-61}.
+## Ringkasan
+Perjalanan bisnis di Mal [[person/khadija|Khadijah bint Khuwaylid]] ke Levant, tempat ia pergi [[person/muhammad|Nabi Muhammad]] Dan bersama menantunya [[person/maysara|Praktis]] {cite:mubarakpuri-raheeq p.60}.
 
-## On the road
-The text does not mention stations between Mecca and Syria, and does not identify a particular city in Syria, so no stations are listed.
+## Jalur
+- **Dari Mekah ke Levant:** Khadijah menawarkan untuk mengirim seorang pedagang dengan kekayaannya dan memberinya yang terbaik yang bisa dia berikan kepada pedagang lain. Dia menerima, dan dia pergi bersama Maysara sampai mencapai Levant. {cite:mubarakpuri-raheeq p.60}.
+- **Dari Levant ke Mekah:** Ketika dia kembali ke Mekah, Khadijah melihat kekayaannya sebuah kepercayaan dan berkat yang belum pernah dia lihat sebelumnya. Maysara memberitahunya apa yang dia lihat dalam dirinya melalui sifat manis dan mulia {cite:mubarakpuri-raheeq pp.60-61}.
+
+## Dalam perjalanan
+Teks tersebut tidak menyebutkan stasiun antara Mekah dan Levant, juga tidak menyebutkan kota tertentu di Levant, sehingga tidak menyebutkan stasiun.
 
 ## Notes
-The text gives no date for this journey other than the Prophet's age at the time (twenty-five years), so no date has been set for it. The journey was the beginning of the story of his marriage to Khadija {cite:mubarakpuri-raheeq p.60}.
+Teks hanya menyebutkan tanggal perjalanan ini ketika Nabi berusia dua puluh lima tahun, dan tidak ada tanggal yang disebutkan. Perjalanan ini merupakan awal pernikahannya dengan Khadijah {cite:mubarakpuri-raheeq p.60}.

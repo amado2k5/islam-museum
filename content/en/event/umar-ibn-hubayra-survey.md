@@ -2,14 +2,15 @@
 id: event/umar-ibn-hubayra-survey
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umar-ibn-hubayra-survey.md}
 ---
 ## Overview
-Yazid ibn Abd al-Malik wrote to [[person/umar-ibn-hubayra|Umar ibn Hubayra]] that the commander of the faithful had no right of "kharasa" in the land of the Arabs, and ordered him to pass over the estates and take their surplus. {cite:futuh-buldan-maarif-1407}
+Yazid ibn Abd al-Malik menulis kepada [[person/umar-ibn-hubayra|Omar bin Hubayra]] Dan bahwa pemimpin umat tidak memiliki hak untuk "menjajah" tanah Arab, dan ia memerintahkan dia untuk merebut tanah dan mengambil surplusnya. {cite:futuh-buldan-maarif-1407}
 
-## The survey
-Umar went to the estates, asked about them, and then surveyed them. When the owner of a land asked him where he got the right, he answered that they had inherited it from true fathers, and their children would inherit it. {cite:futuh-buldan-maarif-1407}
+## Survei
+Umar pergi ke properti itu, menanyakan tentang itu, lalu membersihkannya. Ketika pemilik tanah bertanya dari mana dia mendapatkan hak itu, dia menjawab bahwa mereka mewarisinya dari ayah kandung dan anak-anak mereka akan mewarisinya. {cite:futuh-buldan-maarif-1407}
 
-Then the people complained of it, and he stopped. {cite:futuh-buldan-maarif-1407}
+Lalu orang-orang mengeluh tentang ini dan berhenti. {cite:futuh-buldan-maarif-1407}
 
-The place of the event in the data is [[place/basra|Basra]], and it needs an additional source.
+Lokasi peristiwa dalam data adalah [[place/basra|Basra]], dan membutuhkan sumber tambahan.

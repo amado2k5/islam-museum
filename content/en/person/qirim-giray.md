@@ -2,29 +2,30 @@
 id: person/qirim-giray
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qirim-giray.md}
 ---
 
 ## Summary
 
-Qirim Giray (1717 – March 1769) was Khan of the Crimean Khanate in two reigns, 1758–1764 and 1768–1769, and one of the most influential rulers of the khanate's last century {cite:wikipedia-qirim-giray-en}. He was a son of Devlet II Giray {cite:wikidata-qirim-giray}, born at Bakhchisarai {cite:wikipedia-qirim-giray-en} {cite:wikidata-qirim-giray}.
+Krai Krimea (1717 – Maret 1769) mengkhianati Krimea selama dua pemerintahan: 1758–1764 dan 1768–1769, dan merupakan salah satu penguasa paling berpengaruh di Khanat Krimea pada abad terakhirnya {cite:wikipedia-qirim-giray-en}. Ia adalah putra dari Dawlat II Krai. {cite:wikidata-qirim-giray}, ia lahir di Baghe Saray {cite:wikipedia-qirim-giray-en} {cite:wikidata-qirim-giray}.
 
-## The first reign
+## Putusan Pertama
 
-In his first reign (1758–1764) he gathered a large army at Căușeni and prepared to invade Poland after Tatar merchants were robbed; his forces raided and pillaged several important Polish strongholds, and Poland agreed to pay an indemnity, ending the conflict {cite:wikipedia-qirim-giray-en}. He then intended war against Stanisław August Poniatowski, the king Catherine II had placed on the Polish throne, but the Ottoman Empire halted him and he was deposed by his nephew Selim III Giray {cite:wikipedia-qirim-giray-en}.
+Selama masa pemerintahannya yang pertama (1758–1764), ia mengumpulkan pasukan besar di Kauszyny dan bersiap untuk menyerbu Polandia setelah menjarah para pedagang Tatar; pasukannya menyerang dan menjarah beberapa benteng penting Polandia, Polandia setuju membayar kompensasi, dan konflik berakhir {cite:wikipedia-qirim-giray-en}. Kemudian ia ingin berperang melawan Stanisław August Poniatowski, raja yang diangkat Catherine II ke takhta Polandia, tetapi Kekaisaran Ottoman menghentikannya, sehingga ia menggulingkan keponakannya Selim III Krai {cite:wikipedia-qirim-giray-en}.
 
-## The second reign
+## Aturan Kedua
 
-Restored after the reign of Maqsud Giray, he reigned again in 1768–1769 {cite:wikipedia-qirim-giray-en}. With the Russo-Turkish war opening, he once again gathered an army at Căușeni — Tatars, Ottomans and Polish allies — and invaded the Russian-held territories of modern Ukraine {cite:wikipedia-qirim-giray-en}; the Turkish article records his successful raids into southern Russia in February 1769 {cite:wikipedia-qirim-giray-tr}. He died in March 1769, after which Russian armies entered Crimea {cite:wikipedia-qirim-giray-en} {cite:wikipedia-qirim-giray-tr}. He was buried in the Khan Palace cemetery at Bakhchisarai {cite:wikipedia-qirim-giray-tr}.
+Setelah pemerintahan Maqsood Krai, ia dipulihkan ke kekuasaan pada tahun 1768–1769 {cite:wikipedia-qirim-giray-en}. Dengan pecahnya Perang Rusia-Ottoman, ia mengumpulkan kembali pasukan di Kauschny—Tatar, Ottoman, dan sekutu Polandia—dan menyerbu wilayah yang dikuasai Rusia di Ukraina modern {cite:wikipedia-qirim-giray-en}; artikel Turki mencatat serangan suksesnya ke Rusia selatan pada Februari 1769 {cite:wikipedia-qirim-giray-tr}. Ia meninggal pada Maret 1769, setelah itu tentara Rusia memasuki Krimea {cite:wikipedia-qirim-giray-en} {cite:wikipedia-qirim-giray-tr}. Ia dimakamkan di Pemakaman Istana Khan di Bagchasaray. {cite:wikipedia-qirim-giray-tr}.
 
-## The Fountain of Tears
+## Air Mancur Air Mata
 
-Qirim Giray is best remembered as a builder. He extended the Bakhchisaray Palace and patronised mosques throughout Crimea, and in 1764 he commissioned the fountain master Omer the Persian to construct the Bakhchisaray Fountain, the Fountain of Tears {cite:wikipedia-qirim-giray-en}. Tradition holds that the fountain embodies his grief for a young Polish wife of his harem, Maria Potoçka, whose early death made the battle-hardened khan weep; he commissioned the marble fountain so that the rock would weep, like him, forever {cite:wikipedia-qirim-giray-en} {cite:wikidata-qirim-giray}. Above the fountain a verse of Surah 76 of the Quran is inscribed in gold, naming the spring called Salsabil among the rewards of the righteous {cite:wikipedia-qirim-giray-en}.
+Karim Karai paling dikenal atas pembangunannya: ia memperluas Istana Khan di Bagchasaray dan menjadi patron masjid di seluruh Krimea. Pada tahun 1764, pembuat air mancur Omar al-Farsi memesan pembangunan air mancur Bagcha Saray, Air Mancur Air Mata {cite:wikipedia-qirim-giray-en}. Novel ini menyebutkan bahwa air mancur itu mewakili kesedihannya atas seorang istri muda Polandia dari istrinya, Maria Potocka, yang kematiannya yang dini membuat Khan yang dilanda perang menangis; ia ditugaskan untuk membangun air mancur marmer agar batu itu, seperti dirinya, menangis selamanya {cite:wikipedia-qirim-giray-en} {cite:wikidata-qirim-giray}. Di atas air mancur terdapat prasasti emas dari Surah Al-Insan (76) yang menyebutkan mata Al-Salsabil sebagai hadiah bagi orang saleh. {cite:wikipedia-qirim-giray-en}.
 
-## Faith
+## Iman
 
-No source read names a legal school or an order for Qirim Giray himself. He ruled a Muslim Tatar state under Ottoman suzerainty whose establishment was Hanafi; he patronised mosques across Crimea, and the fountain he commissioned carries a Quranic verse in gold {cite:wikipedia-qirim-giray-en}. The English and Turkish infoboxes file his religion as Islam {cite:wikipedia-qirim-giray-en} {cite:wikipedia-qirim-giray-tr}, and Wikidata carries a single structured value of Sunni Islam {cite:wikidata-qirim-giray}. Documented Muslim patronage and an Islamic establishment are practice and context, not a naming of the man's school, so the museum records his faith as unknown.
+Tidak ada sumber yang dibaca dalam catatan ini yang menyebutkan doktrin atau metode yurisprudensi dari Qarim Karai sendiri. Ia memerintah negara Tatar Islam di bawah pemerintahan Ottoman yang institusi keagamaannya adalah Hanafi; ia menjadi patron masjid di seluruh Krimea, dan air mancur tersebut ia ditugaskan untuk memuat ayat Al-Qur'an berwarna emas {cite:wikipedia-qirim-giray-en}. Artikel Agama Islam dalam bahasa Inggris dan Turki dikategorikan dalam dua kotak info {cite:wikipedia-qirim-giray-en} {cite:wikipedia-qirim-giray-tr}, dan Wikidata hanya membawa satu nilai struktural: Islam Sunni. {cite:wikidata-qirim-giray}. Mensponsori masjid dan institusi Islam yang terdokumentasi adalah praktik dan konteks, bukan nama untuk sekte pria itu, sehingga museum mencatat imannya sebagai tidak diketahui.
 
-## Notes for researchers
+## Catatan untuk Peneliti
 
-Only his birth year, 1717, is attested, and the English article's own category files even that as unknown {cite:wikipedia-qirim-giray-en}; Wikidata gives it at year precision {cite:wikidata-qirim-giray}. His death is given at month precision — March 1769 — by the English infobox and Wikidata, while the Turkish article gives the year alone {cite:wikipedia-qirim-giray-tr}. No article read names his place of death; Wikidata files the place only at the level of Crimea {cite:wikidata-qirim-giray}. The romanisation of his name varies between Qırım Giray, Qirim Girai and Kırım Giray; the record's slug follows the English article's title.
+Hanya tahun 1717 yang didokumentasikan sebagai kelahirannya, dan bahkan ini diklasifikasikan secara anonim berdasarkan klasifikasi artikel dalam bahasa Inggris itu sendiri {cite:wikipedia-qirim-giray-en}; dan berikan Wikidata dengan tahun yang tepat {cite:wikidata-qirim-giray}. Kematiannya tercatat secara akurat sebagai bulan — Maret 1769 — dalam artikel berbahasa Inggris dan kotak info Wikidata, sementara artikel Turki hanya mencantumkan tahun {cite:wikipedia-qirim-giray-tr}. Tidak ada artikel yang dibaca dalam catatan ini yang menyebutkan tempat kematiannya; hanya ditempatkan di tingkat Krimea {cite:wikidata-qirim-giray}. Namanya diromanisasi di antara Crimecray, Crime, dan Cream; kode catatan mengikuti judul artikel berbahasa Inggris.

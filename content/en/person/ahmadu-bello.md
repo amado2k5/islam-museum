@@ -2,26 +2,27 @@
 id: person/ahmadu-bello
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmadu-bello.md}
 ---
 
-# Ahmadu Bello
+# Ahmadu Blue
 
-Ahmadu Bello (12 June 1910 – 15 January 1966), known by his title Sardauna of Sokoto, was a Nigerian statesman from Rabah and a descendant of Uthman dan Fodio, founder of the Sokoto Caliphate — a great-grandson of Caliph Muhammad Bello {cite:wikipedia-ahmadu-bello-en}. Born Ahmadu Rabah, he was educated at home in the Qur'an, Islamic jurisprudence and the traditions of Muhammad, then at Sokoto Provincial School and the Katsina Training College, and became an English teacher in Sokoto {cite:wikipedia-ahmadu-bello-en}.
+Ahmadu Bello (June 12, 1910 – January 15, 1966), known by his nickname Sardwana Sektu, was a Nigerian politician from Rapa, a descendant of Usman Dan Fodiu, founder of the Sekto Caliphate and grandson of Caliph Mohammed Bello {cite:wikipedia-ahmadu-bello-en}. He was born under the name Ahmadu Rapa, and studied the Quran, jurisprudence, and Sunnah at home, then at Sekoto Regional School and Katsina Training College, and became an English teacher at Sokoto {cite:wikipedia-ahmadu-bello-en}.
 
-## District head, Sardauna, premier
+## From a regional head to a head of government
 
-In 1934 he succeeded his brother as District Head of Rabah; in 1938, after an unsuccessful attempt to become Sultan of Sokoto, the new Sultan made him Sardauna — a Sokoto chieftaincy title — and chief political adviser {cite:wikipedia-ahmadu-bello-en}. He went on to lead the Northern People's Congress and, from 1954 until his death, was the first and only Premier of the Northern Region, dominating Nigerian national affairs for over a decade {cite:wikipedia-ahmadu-bello-en} {cite:wikidata-ahmadu-bello}. He founded the Jama'atu Nasril Islam, helped found the Muslim World League and took part in its 1965 Mecca conference {cite:wikipedia-ahmadu-bello-ar}.
+He succeeded his brother as head of the Raba region in 1934, and in 1938 he tried to become Sultan of Sokoto but was unsuccessful, so the new sultan granted him the title Sardwana — a title of the emirate — and made him his first political advisor {cite:wikipedia-ahmadu-bello-en}. He then led the Northern People's Congress and from 1954 until his assassination was the first and only head of government in the Northern Region, dominating Nigeria's national affairs for more than a decade {cite:wikipedia-ahmadu-bello-en} {cite:wikidata-ahmadu-bello}. He founded the 'Ahl al-Shamal Muslim University,' contributed to founding the Muslim World League, and participated in its conference in Mecca in 1965 {cite:wikipedia-ahmadu-bello-ar}.
 
 ## Assassination
 
-Bello was assassinated in Kaduna on 15 January 1966 in Nigeria's first military coup, alongside Prime Minister Abubakar Tafawa Balewa {cite:wikipedia-ahmadu-bello-en} {cite:wikidata-ahmadu-bello}.
+Ahmadu Bello was assassinated in Kaduna on January 15, 1966, in Nigeria's first military coup, with Prime Minister Abubakar Tawafu at odds {cite:wikipedia-ahmadu-bello-en} {cite:wikidata-ahmadu-bello}.
 
-## Affiliation, as the sources attest it
+## Affiliation as stated by sources
 
-The Arabic article says Bello learned in the Qur'anic schools and "was raised in the zawiyas of the shaykhs of the Sufi orders, men of the Qadiriyya" before entering the British school {cite:wikipedia-ahmadu-bello-ar} — a statement of upbringing and formation, not of his own initiation, discipleship or membership in the order. The English article records only his Islamic education at home and his caliphal descent, and Wikidata gives only Islam {cite:wikipedia-ahmadu-bello-en} {cite:wikidata-ahmadu-bello}. With no text stating a personal affiliation, the record keeps his affiliation unknown, flagged for the founder's word, with the Qadiriyya upbringing preserved in the record's note.
+The Arabic article states that he studied in Quranic kuttabs and was 'raised in the zawiyas of the sheikhs of the Sufi orders from the Qadiriya (a Sufi group)' before entering the British school {cite:wikipedia-ahmadu-bello-ar} — This is a testimony of upbringing and formation, with no mention of allegiance, discipleship, or personal membership in the order. The English article suffices with his Islamic education at home and, regarding him to Osman Dan Fodiu, and Wikidata as the value of 'Islam' alone. {cite:wikipedia-ahmadu-bello-en} {cite:wikidata-ahmadu-bello}. There is no text in the sources proving personal affiliation, so the register keeps its doctrine unknown, a reference to the decision-maker, and the Qadiriya reading is preserved in the record notes.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Defined source entities cited above, registered in `data/source/`.
+- Each review of this article is dated and names the source that changed each incident.

@@ -2,13 +2,14 @@
 id: person/imran-ibn-al-fasil
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/imran-ibn-al-fasil.md}
 ---
 
 ## Overview
-Imran ibn al-Fasil al-Barjumi, an Arab man mentioned in the reports of the conquest of Sijistan. After the Battle of the Camel he went out with Hasaka ibn Attab al-Habati and a band of "the vagrant Arabs" to Sijistan, and they entered Zaranj. {cite:futuh-buldan-maarif-1407}
+Imran ibn al-Fasayl al-Barjoumi, seorang pria Arab yang disebutkan dalam laporan penaklukan Sijistan. Setelah Pertempuran Unta, ia pergi bersama Hasakah ibn 'Atab al-Habati dan sekelompok 'orang Arab yang tergusur' ke Sijistan dan memasuki Zarang. {cite:futuh-buldan-maarif-1407}
 
-## In the verse
-Al-Baladhuri relays a rajaz verse said about them, the sense of which is: "Give Sijistan the good news of hunger and war with Ibn al-Fasil and the vagrant Arabs, for neither silver nor gold will exhaust them." {cite:futuh-buldan-maarif-1407}
+## Dalam bait
+Al-Baldhuri menceritakan sebuah ayat dari Rajaz yang dikatakan tentang mereka, yang berarti: "Sigistan telah sampai pada kabar kelaparan dan perang dengan putra faksi dan orang Arab tunawisma, karena baik perak maupun emas tidak akan membenci mereka." {cite:futuh-buldan-maarif-1407}
 
-The page number is not given in the data. It needs an additional source.
+Nomor halaman tidak disebutkan dalam data. Memerlukan sumber tambahan.

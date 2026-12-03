@@ -2,24 +2,28 @@
 id: concept/zafaran
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zafaran.md}
 ---
 
 ## Nature and selection
-Nature: well known. {cite:canon-ibn-sina-print-v1 p.464}
-Choice: the best is the fresh kind, of good colour and pleasant smell, with few white threads, full, sound, quick to dye, not sticky and not crumbling. {cite:canon-ibn-sina-print-v1 p.464}
-Temperament: hot and dry; the heat is in the second degree and the dryness in the first. {cite:canon-ibn-sina-print-v1 p.464}
+Esensi: Dikenal dan dikenal. {cite:canon-ibn-sina-print-v1 p.464}
+Pilihan: Bagus, lembut, berwarna bagus, beraroma cerdas, dengan rambut sedikit putih dan sedikit putih, penuh, sehat, diwarnai cepat, tidak lengket dan tidak mudah remah. {cite:canon-ibn-sina-print-v1 p.464}
+Temperamen: panas dan kering; panasnya di bagian kedua, dan kekeringannya di yang pertama. {cite:canon-ibn-sina-print-v1 p.464}
 
-## Actions
-Actions: astringent, dissolving and ripening because of its binding, persuasive astringency; its heat is moderate and it opens. Galen says its heat is stronger than its astringency and its oil is warming. Al-Khuzi says it never changes a humour, but keeps it dry, corrects putrefaction and strengthens the viscera. {cite:canon-ibn-sina-print-v1 p.464}
+## Kata kerja dan Properti
+Kata kerja dan sifat: Ia adalah yang mengencang, mudah dilonggarkan, matang karena memiliki ketegangan yang menggoda, dan suhunya sedang serta terbuka. Galen berkata: Panasnya lebih kuat daripada genggamannya, dan lemaknya dipanaskan. Al-Khuzi berkata: Ia sama sekali tidak mengubah campuran, melainkan mempertahankannya dari kekeringan, memperbaiki pembusukan, dan memperkuat isi perut. {cite:canon-ibn-sina-print-v1 p.464}
 
 ## Uses by organ
-Adornment: drinking it improves the complexion. {cite:canon-ibn-sina-print-v1 p.464}
-Swellings and pustules: it dissolves swellings, and is applied to redness. {cite:canon-ibn-sina-print-v1 p.464}
-Head organs: it causes headache and harms the head; it is drunk with maybakhtaj for hangover; it dulls the senses when given in wine and intoxicates; it helps hot swelling in the ear. {cite:canon-ibn-sina-print-v1 p.464}
-Eye organs: it clears the sight, stops defluxions to the eye, helps a film over the eye, and is used as kohl for blueness acquired from diseases. {cite:canon-ibn-sina-print-v1 p.464}
-Chest organs: it strengthens and gladdens the heart; the delirious and the one with the pleurisy-like fever smell it to sleep, especially its oil; it eases breathing and strengthens the organs of breath. {cite:canon-ibn-sina-print-v1 p.464}
-Digestion organs: it nauseates and lessens appetite by opposing the acid in the stomach, but it strengthens the stomach and liver because of its heat, tanning and astringency. Some say saffron is good for the spleen. {cite:canon-ibn-sina-print-v1 p.464}
-Excretory organs: it stirs desire and drives urine; it helps hardness of the womb with oil; and someone claims he gave it in a long labour and she gave birth at once. {cite:canon-ibn-sina-print-v1 p.464}
-Poisons: it is said that a measured quantity kills by sudden exhilaration; the quantity is left out as a measure. {cite:canon-ibn-sina-print-v1 p.464}
-Substitutes: costus and the bark of cassia; the proportions are left out as measured quantities. {cite:canon-ibn-sina-print-v1 p.464}
+Hiasan: memperindah warna minuman. {cite:canon-ibn-sina-print-v1 p.464}
+Tumor dan jerawat: alat analisis tumor dan dilapisi dengan kemerahan. {cite:canon-ibn-sina-print-v1 p.464}
+Organ kepala: Sakit kepala yang merusak kepala, dan diminum dengan mubikhtaj untuk khimar. Ini adalah sedatif gelap untuk indera jika diberikan dalam minuman yang menyebabkan mabuk dan bermanfaat untuk pembengkakan telinga panas. {cite:canon-ibn-sina-print-v1 p.464}
+Organ mata: membersihkan penglihatan, mencegah penyakit, membantu mengurangi keruh, dan membantu mengurangi kilau yang disebabkan oleh penyakit. {cite:canon-ibn-sina-print-v1 p.464}
+Organ dada: Penguat jantung dan penguat kegembiraan, diaroma oleh sedatif dan pemilik shoosa untuk tidur, terutama minyaknya, memudahkan pernapasan dan memperkuat organ pernapasan. {cite:canon-ibn-sina-print-v1 p.464}
+Organ makanan: Ini adalah cairan yang mengurangi keinginan oleh antasidnya di lambung, tetapi memperkuat lambung dan hati karena panas, tanning, dan kontraksi. Beberapa orang mengatakan bahwa saffron baik untuk limpa. {cite:canon-ibn-sina-print-v1 p.464}
+Organ yang terguncang: Organ ini mengiritasi lambung dan mendorong buang air kecil, serta membantu kekerasan rahim meskipun minyaknya lemah. Beberapa orang mengklaim dia memberinya air saat persalinan berkepanjangan, dan dia langsung melahirkan. {cite:canon-ibn-sina-print-v1 p.464}
+Racun: Dikatakan bahwa sejumlah racun dibunuh oleh rekreasi, dan jumlahnya dihilangkan karena itu adalah kuantitas. {cite:canon-ibn-sina-print-v1 p.464}
+Al-Abdal: menggantikan lotere dan kulit sleikha, dan nisb dihilangkan karena keduanya adalah bagian. {cite:canon-ibn-sina-print-v1 p.464}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mendefinisikan saffron sebagai tanaman bawang kuning dengan aroma yang menyenangkan dan rasa khas, serta menyatakan bahwa tanaman ini digunakan untuk obat-obatan, parfum, makanan, dan pewarnaan, serta jenis liar dan musim panas {cite:islamenc 105/1667}.

@@ -2,16 +2,18 @@
 id: group/judham
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/judham.md}
 ---
-## Overview
-Judham is a Yemeni tribe that The Sealed Nectar counts among the best-known branches of [[group/kahlan|Kahlan]], with Hamdan, Anmar, Tayy, Madhhij, Kinda, Lakhm and al-Azd. {cite:mubarakpuri-raheeq p.16} The author makes Lakhm and Judham the second group of emigrants from the branches of Kahlan, and notes that among the Lakhmids was Nasr ibn Rabi'a, father of the kings of the Munadhira in al-Hira. {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}
 
-## Not covered here
-The Sealed Nectar does not detail Judham's dwellings or their history in the pre-Islamic period. Other sources mention them in the alliance of Heraclius at the battle of Mu'ta (see [[event/battle-of-mutah|Mu'ta]]), among them [[person/farwa-ibn-amr-al-judhami|Farwa ibn Amr al-Judhami]].
+## Ringkasan
+Kusta adalah suku Yaman yang dianggap sebagai nektar tertutup di perut paling terkenal [[group/kahlan|Kahlan]] Bersama Hamdan, Anmar, Tayy, Madhhij, Kinda, Lakhm, dan Al-Azd {cite:mubarakpuri-raheeq p.16}. Penulis menganggap Lakhm dan Dhamm sebagai kelompok kedua imigran dari klan Kahlan, dan menyebutkan bahwa di antara Lakhmi terdapat Nasr ibn Rabi'ah, ayah raja-raja Nazira di Al-Hirah. {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}.
 
-## For young visitors
-Judham is a tribe that left Yemen with many other tribes and settled near the lands of Syria.
+## Apa yang tidak disebutkan di sini
+Nektar tidak memisahkan tempat tinggal kusta atau laporannya pada era pra-Islam; sumber lain menyebutkannya dalam perjanjian Heraclius pada Hari Mu'tah (lihat [[event/battle-of-mutah|Mutah]]), termasuk [[person/farwa-ibn-amr-al-judhami|Farwah bin Amr Al-Judhami]].
 
-## In Ibn Hisham's biography
-Ibn Ishaq relates [[event/raid-of-zayd-on-judham|the expedition of Zayd ibn Haritha against Judham]], after [[person/rifaa-ibn-zayd-al-judhami|Rifa'a ibn Zayd]] embraced Islam and came to his people with the Prophet's letter. Al-Hunayd ibn Aws of Banu al-Dubayb raided Dihya al-Kalbi, and some of the Dubayb rescued what had been taken. Then Zayd came and raided the people at al-Fadafid, killing and taking captives. A delegation of them rode to the Prophet with Rifa'a's letter, and he sent Ali to return what had been taken. {cite:ibn-hisham-saqqa 4/261} {cite:ibn-hisham-saqqa 4/264} In the land of Judham is the water of [[place/al-salsal|al-Salsal]], after which [[event/expedition-of-dhat-al-salasil|the expedition of Dhat al-Salasil]] was named. {cite:ibn-hisham-saqqa 4/272}
+## Untuk pengunjung muda
+Jadham adalah suku yang meninggalkan Yaman bersama banyak suku dan menetap di dekat Levant.
+
+## Dalam biografi Ibn Hisham
+Ibn Ishaq menceritakan [[event/raid-of-zayd-on-judham|Pertempuran Zaid ibn Haritha Jadham]] Setelah Islam [[person/rifaa-ibn-zayd-al-judhami|Rifa'a bin Zaid]] Kedatangannya dengan surat Nabi kepada rakyatnya: Al-Hunaid ibn Aws dari Banu Al-Dhubayb menyerang Dihyat Al-Kalbi, tetapi sekelompok dari Al-Dhubayb menyelamatkannya. Kemudian Zayd datang dan menyerang rakyat bersama Al-Fadfaz, membunuh dan menangkap mereka. Sebuah delegasi dari antara mereka datang kepada Nabi dengan surat dari Rifa'a, dan Ali mengirim Ali untuk mengembalikan apa yang diambilnya. {cite:ibn-hisham-saqqa 4/261} {cite:ibn-hisham-saqqa 4/264} Dan di negeri air kusta [[place/al-salsal|Rantai]] yang dinamai berdasarkan [[event/expedition-of-dhat-al-salasil|Pertempuran Dhat al-Salasil]]. {cite:ibn-hisham-saqqa 4/272}

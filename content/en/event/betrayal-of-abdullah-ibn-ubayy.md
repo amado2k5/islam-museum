@@ -2,14 +2,15 @@
 id: event/betrayal-of-abdullah-ibn-ubayy
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/betrayal-of-abdullah-ibn-ubayy.md}
 ---
-## Summary
-At a most critical moment, shortly before dawn, while the Muslim army was in the area of "al-Shawt" close to the enemy, a sudden withdrawal took place led by [[person/abdullah-ibn-ubayy|Abdullah ibn Ubayy ibn Salul]] {cite:mubarakpuri-raheeq p. 253}. [[person/abdullah-ibn-ubayy|Ibn Salul]] withdrew with about a third of the army — roughly three hundred fighters — arguing that [[person/muhammad|the Prophet]] had abandoned his opinion and obeyed others in the decision to march out of [[place/medina|Medina]] {cite:mubarakpuri-raheeq p. 253}.
+## Ringkasan
+Pada saat yang sangat krusial, tak lama sebelum fajar, saat tentara Islam berada di daerah "Al-Shut" dekat musuh, terjadi penarikan mendadak yang dipimpin oleh para pemimpinnya [[person/abdullah-ibn-ubayy|Abdullah bin Abi bin Salul]] {cite:mubarakpuri-raheeq p.253}. Ia menarik diri [[person/abdullah-ibn-ubayy|Ibn Salul]] sekitar sepertiga dari tentara, yaitu sekitar tiga ratus pejuang, memprotes bahwa [[person/muhammad|Sang Nabi]] Ia meninggalkan pendapatnya dan mematuhi orang lain dalam keputusan untuk pergi [[place/medina|Kota]] {cite:mubarakpuri-raheeq p.253}.
 
 ## Details
-The author of al-Rahiq al-Makhtum holds that the withdrawal was not merely an objection to the military view; its instigators meant to sow confusion in the Muslim ranks before their enemy and break the morale of those who stayed with the Prophet — and they hoped leadership would return to Ibn Salul {cite:mubarakpuri-raheeq p. 254}.
+Pemilik nektar yang disegel percaya bahwa penarikan diri bukan hanya keberatan terhadap opini militer, tetapi juga para pendukungnya bermaksud menimbulkan kebingungan di antara umat Muslim di depan musuh mereka dan mematahkan semangat mereka yang tetap bersama Nabi, dan mereka berharap jabatan presiden kembali kepada Ibn Salul {cite:mubarakpuri-raheeq p.254}.
 
-The withdrawal nearly collapsed parts of the army: two factions, of the Aws (Banu Haritha) and the Khazraj (Banu Salama), nearly withdrew as well, but God made them stand firm after a spell of turmoil {cite:mubarakpuri-raheeq p. 254}. [[person/abdullah-ibn-amr-ibn-haram|Abdullah ibn Haram]] — father of Jabir ibn Abdullah — followed the deserters urging them to return, and they answered him, as the book relates: "had we known you would fight, we would not have gone back"; so he turned away saying: "may God keep you far, enemies of God — God will spare His Prophet of you" {cite:mubarakpuri-raheeq p. 254}.
+Penarikan ini hampir menyebabkan runtuhnya sebagian pasukan, karena dua faksi—Aws (Banu Haritha) dan Khazraj (Banu Salamah)—berusaha mundur, tetapi Tuhan menstabilkan mereka setelah periode gejolak {cite:mubarakpuri-raheeq p.254}. Jadi ikuti para penarikan [[person/abdullah-ibn-amr-ibn-haram|Abdullah bin Haram]] —ayah Jabir ibn Abdullah—mendesak mereka untuk kembali, maka mereka menjawab, seperti yang tertulis dalam buku: "Jika kami tahu kalian berperang, kami tidak akan kembali." Ia berbalik dan berkata: "Semoga Allah menjauhkan kalian, musuh Allah, dan Allah akan cukup untuk Nabi-Nya dari kalian." {cite:mubarakpuri-raheeq p.254}.
 
-After this withdrawal only seven hundred fighters remained with the Prophet, continuing their march toward [[place/uhud|Mount Uhud]] {cite:mubarakpuri-raheeq p. 254}.
+Setelah penarikan ini, hanya tujuh ratus pejuang yang tersisa bersama Nabi, yang melanjutkan perjalanan menuju [[place/uhud|Gunung Uhud]] {cite:mubarakpuri-raheeq p.254}.

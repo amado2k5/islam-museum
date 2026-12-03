@@ -2,10 +2,11 @@
 id: concept/zij-sabi-mercury-distance-and-apparent-size
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-mercury-distance-and-apparent-size.md}
 ---
-## Mercury
-The text gives Mercury's farthest distance as one hundred and sixty-six times the Earth's radius. The variation of its size between its farthest and nearest positions is given as about two and a third and a quarter to one. Its apparent diameter is about four and a half and a sixth of a minute of arc, and its bulk is about one part in seventeen of the Earth. {cite:zij-sabi-nallino-byblion pp.186-187}
+## Merkuri
+Teks tersebut menetapkan jarak terjauh ke Merkurius sebagai seratus enam puluh enam kali radius Bumi. Perbedaan ukurannya antara lokasi terjauh dan terdekat ditunjukkan sekitar dua, sepertiga, dan seperempat banding satu. Diameter tampaknya sekitar empat setengah enam belas menit dari busur, dan ukurannya sekitar sepertujuh belas dari ukuran Bumi. {cite:zij-sabi-nallino-byblion pp.186-187}
 
-## Caution with the figures
-Some of Mercury's figures, such as the part in seventeen, are hard to read in the scan and are to be checked against the original before they are quoted. {cite:zij-sabi-nallino-byblion pp.186-187}
+## Waspadalah terhadap angka
+Beberapa karakter Mercury, seperti bagian di episode "Seventeen," sulit dibaca dan harus dibandingkan dengan aslinya sebelum dikutip. {cite:zij-sabi-nallino-byblion pp.186-187}

@@ -2,10 +2,11 @@
 id: person/man-ibn-isa-al-qazzaz
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/man-ibn-isa-al-qazzaz.md}
 ---
-## Summary
-Ma'n ibn Isa al-Qazzaz was among the senior students of Malik ibn Anas; he took from him and transmitted his books and compilations, according to the Fihrist. {cite:fihrist-ibn-al-nadim p. 277}
+## Ringkasan
+Mu'in ibn Isa al-Qazzaz adalah salah satu murid senior Malik ibn Anas; ia belajar darinya dan meneruskan buku serta koleksinya, menurut Fihrist. {cite:fihrist-ibn-al-nadim p. 277}
 
 ## Details
-Ibn al-Nadim records in the Fihrist, among Malik's companions, that Ma'n ibn Isa al-Qazzaz was one of Malik's leading students who took from him and transmitted his books and compilations. {cite:fihrist-ibn-al-nadim p. 277} He lists him with Abd Allah ibn Wahb, who transmitted Malik's books, sunan and Muwatta and was upright and trustworthy, with Dawud ibn Abi Hind and his son Sa'id who transmitted from Malik — Dawud being among the reliable — and other senior students of Malik. {cite:fihrist-ibn-al-nadim p. 277} In his account Ma'n thus stands among the chief transmitters of Malik's works and teaching in the generation of his students. {cite:fihrist-ibn-al-nadim p. 277}
+Ibn al-Nadim mencatat dalam kitab Mahrajani, di antara para sahabat Malik, bahwa Ma'un ibn Isa al-Qazzaz adalah salah satu murid Malik yang paling menonjol, dari siapa mereka mengambil dan meneruskan buku serta tulisannya. {cite:fihrist-ibn-al-nadim p. 277} Ia menyebutnya bersama Abdullah ibn Wahb, yang meneruskan kitab-kitab Malik, Sunnah, dan Al-Muwatta, dan bersikap jujur serta dapat dipercaya, bersama Dawud ibn Abi Hind dan putranya Sa'id, yang meneruskan dari Malik—Dawud termasuk yang dapat dipercaya—dan beberapa murid senior Malik. {cite:fihrist-ibn-al-nadim p. 277} Menurut kisahnya, Ma'an merupakan salah satu penyampai karya dan ajaran Malik yang paling menonjol di antara generasi muridnya. {cite:fihrist-ibn-al-nadim p. 277}

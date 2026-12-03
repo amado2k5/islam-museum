@@ -2,38 +2,39 @@
 id: person/tahar-haddad
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tahar-haddad.md}
 ---
 
-# Tahar Haddad
+# Taher Haddad
 
-## Summary
+## Ringkasan
 
-Tahar Haddad (1899–1935) was a Tunisian author, trade unionist, scholar and reformer, a graduate of the Zitouna who became a leading figure of the Tunisian labour movement and, above all, a pioneer of Tunisian feminism.{cite:wikipedia-tahar-haddad-en}
+Tahar Al-Haddad (1899–1935) adalah seorang penulis, serikat pekerja, peneliti, dan reformis Tunisia. Ia lulus dari Masjid Al-Zaytuna pada tahun 1920. Ia adalah salah satu pemimpin gerakan serikat pekerja Tunisia yang sedang berkembang dan dikenal terutama sebagai pelopor dalam membela hak-hak perempuan Tunisia.{cite:wikipedia-tahar-haddad-en}
 
-## Education
+## Kehidupan Awal dan Pendidikan
 
-Born in Tunis on 4 December 1899 into a modest family originally from El Hamma in the south — some sources wrongly give El Hamma itself as his birthplace — Haddad was educated at a traditional school for six years before entering the Zitouna in 1911; he graduated in 1920, having studied Islamic law.{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-en} He became a notary but abandoned the career.{cite:wikipedia-tahar-haddad-en}
+Al-Haddad lahir di Tunis, ibu kota, pada 4 Desember 1899, dalam keluarga sederhana yang berasal dari Al-Hamma di selatan—dan beberapa sumber salah dengan menjadikan Al-Hamma sendiri tempat kelahirannya—ia belajar di sekolah tradisional selama enam tahun, kemudian bergabung dengan Masjid Al-Zaytuna pada tahun 1911 dan lulus pada tahun 1920 setelah mempelajari Syariah.{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-ar} Ia bekerja sebagai notaris (notaris saksi) namun kemudian meninggalkan profesi tersebut.{cite:wikipedia-tahar-haddad-en}
 
-## The labour movement
+## gerakan serikat pekerja
 
-Haddad joined the Destour party at its foundation and took charge of its propaganda, but soon left, dissatisfied with its leadership and its attitude to the labour movement.{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-en} With Mohamed Ali El Hammi he founded the Association of Economic Cooperation in June 1924 and helped set up the Confédération générale des travailleurs tunisiens (CGTT) that December.{cite:wikipedia-tahar-haddad-fr} In 1927 he published Tunisian Workers and the Emergence of the Labour Movement, a programme for improving workers' conditions.{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-ar}
+Haddad bergabung dengan Partai Konstitusional Bebas saat didirikan dan mulai menjalankan propaganda di sana, tetapi ia segera pergi dengan ketidakpuasan terhadap kepemimpinan dan sikapnya terhadap gerakan buruh.{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-en} Ia mendirikan Asosiasi Kerja Sama Ekonomi bersama Mohamed Ali Al-Hami pada Juni 1924 dan berpartisipasi dalam pendirian Uni Mata Uang Umum Tunisia pada Desember tahun yang sama.{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-ar} Pada tahun 1927, ia menerbitkan bukunya 'Pekerja Tunisia dan Munculnya Gerakan Serikat Pekerja,' sebuah program untuk memperbaiki kondisi pekerja.{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-ar}
 
-## Our Women in the Shari'a and Society
+## "Perempuan Kami dalam Syariah dan Masyarakat"
 
-His best-known book, published in 1930, argued from citations of the Qur'an for the emancipation of Tunisian women: protection against repudiation, the right to refuse polygamy and to choose a husband, education, and even equality in inheritance shares.{cite:wikipedia-tahar-haddad-fr} The French article describes his method as a modernist reading of the Qur'an and a call to return to ijtihad, drawing on what accords with the shari'a; the English article, citing Qantara, presents him as an Islamic scholar "loyal to the Koran".{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-en} The book caused an uproar: the Zitouna establishment and Destour conservatives ran a smear campaign against him, Mohamed Salah Ben Mrad wrote a scathing rebuttal, and fatwas were issued declaring him a heretic, some going as far as declaring him an apostate — verdicts recorded here as his opponents' judgements, not as the museum's.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr}
+Dalam bukunya yang paling terkenal, yang diterbitkan pada tahun 1930, Haddad, yang mengandalkan teks-teks Al-Qur'an, menyerukan pembebasan perempuan Tunisia: perlindungan mereka dari perceraian sewenang-wenang, hak mereka untuk menolak poligami, memilih suami, mendidik mereka, bahkan kesetaraan dalam warisan.{cite:wikipedia-tahar-haddad-fr} Artikel berbahasa Prancis menggambarkan pendekatannya sebagai pembacaan al-Qur'an yang modernis dan seruan untuk menghidupkan kembali ijtihad berdasarkan apa yang sejalan dengan Syariah, sementara artikel berbahasa Inggris menggambarkannya mengutip situs web Qantara sebagai "peneliti Islam yang setia terhadap Al-Quran."{cite:wikipedia-tahar-haddad-fr}{cite:wikipedia-tahar-haddad-en} Buku ini menimbulkan kehebohan besar: Zaytuna Foundation yang konservatif dan konstitusionalis konservatif melancarkan kampanye pencemaran nama baik terhadapnya, Muhammad Saleh ibn Murad menulis tanggapan tajam, dan fatwa dikeluarkan yang menyatakan dia murtad — ini adalah putusan lawan-lawannya yang tercatat di sini sebagai milik mereka, bukan milik museum.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr}
 
-## Final years and death
+## Tahun-tahun Akhir dan Kematiannya
 
-Haddad was shunned, insulted in the streets, barred from continuing his law studies and from marrying, and withdrew from public life.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr} He died on 7 December 1935; the English and French texts say he died in exile after leaving Tunisia, while the French article's own categories mark his place of death unknown and place his burial at the Djellaz cemetery in Tunis.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr}
+Ia menolak berkabung, dihina di jalanan, dan dilarang melanjutkan studi hukum serta menikah, sehingga ia menarik diri dari kehidupan publik.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr} Ia meninggal pada 7 Desember 1935; artikel berbahasa Inggris dan Prancis menyebutkan ia meninggal dalam pengasingan setelah meninggalkan Tunisia, sementara klasifikasi artikel Prancis sendiri menyatakan tempat kematiannya tidak diketahui dan menempatkan pemakamannya di Pemakaman Jelaz di Tunisia.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr}
 
-## Legacy
+## Dampaknya
 
-A few years after his death Haddad was rehabilitated. His ideas influenced the drafters of Tunisia's Code of Personal Status of 1956, the signature reform of Habib Bourguiba, which banned polygamy and repudiation and secularised family law.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr} He was posthumously made a Grand Officer of the Order of the Republic on the eightieth anniversary of his death.{cite:wikipedia-tahar-haddad-en}
+Berkabung dipulihkan bertahun-tahun setelah kematiannya, dan gagasannya memengaruhi para penulis Kode Status Pribadi Tunisia pada tahun 1956, reformasi paling menonjol oleh Habib Bourguiba, yang melarang poligami dan perceraian sewenang-wenang serta mengsekularisasi hukum keluarga.{cite:wikipedia-tahar-haddad-en}{cite:wikipedia-tahar-haddad-fr} Ia dipromosikan secara anumerta menjadi Grand Officer of the Order of the Republic pada peringatan delapan puluh tahun kematiannya.{cite:wikipedia-tahar-haddad-en}
 
-## References
+## Referensi
 
-- English Wikipedia, "Tahar Haddad".{cite:wikipedia-tahar-haddad-en}
-- Arabic Wikipedia, "الطاهر الحداد".{cite:wikipedia-tahar-haddad-ar}
-- French Wikipedia, "Tahar Haddad".{cite:wikipedia-tahar-haddad-fr}
+- Wikipedia Arab, "Al-Taher Al-Haddad".{cite:wikipedia-tahar-haddad-ar}
+- Wikipedia bahasa Inggris, "Tahar Haddad".{cite:wikipedia-tahar-haddad-en}
+- Wikipedia Prancis, "Tahar Haddad".{cite:wikipedia-tahar-haddad-fr}
 - Wikidata, Q969533.{cite:wikidata-tahar-haddad}

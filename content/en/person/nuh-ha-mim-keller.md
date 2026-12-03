@@ -2,27 +2,28 @@
 id: person/nuh-ha-mim-keller
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nuh-ha-mim-keller.md}
 ---
 
-# Nuh Ha Mim Keller
+# Noah Hamim Keller
 
-## Summary
+## Ringkasan
 
-Nuh Ha Mim Keller (born 1954) is an American Islamic scholar, teacher and author who lives in Amman, Jordan, and a translator of a number of Islamic books.{cite:wikipedia-nuh-ha-mim-keller-en} The Arabic article calls him a shaykh of the Shadhili order in the United States and a senior fellow of the Royal Aal al-Bayt Institute for Islamic Thought in Jordan.{cite:wikipedia-nuh-ha-mim-keller-ar}
+Noah Hamim Keller (lahir 1954) adalah seorang pengkhotbah Islam Amerika yang tinggal di Yordania, seorang sheikh dari ordo Shadhili di Amerika Serikat, dan seorang senior fellow di Al al-Bayt Foundation for Islamic Thought di Yordania.{cite:wikipedia-nuh-ha-mim-keller-ar}
 
-## Early life and conversion
+## Asal Usul dan Transformasi
 
-Keller was born in 1954 to a third-generation German American family in the state of Washington, and studied philosophy and Arabic at the University of Chicago and the University of California, Los Angeles.{cite:wikipedia-nuh-ha-mim-keller-en} He converted to Islam from Roman Catholicism in 1977, and has cited the writings of the Islamic philosopher Seyyed Hossein Nasr as one of the reasons for his conversion.{cite:wikipedia-nuh-ha-mim-keller-en} He worked as a commercial fisherman in the North Pacific before his prolonged study of the Islamic sciences.{cite:wikipedia-nuh-ha-mim-keller-en}
+Keller lahir pada tahun 1954 dari keluarga Amerika generasi ketiga keturunan Jerman di Negara Bagian Washington, dan ia belajar filsafat serta bahasa Arab di University of Chicago dan University of California, Los Angeles.{cite:wikipedia-nuh-ha-mim-keller-en} Ia memeluk Islam dari Katolik Roma pada tahun 1977, dan menyebutkan bahwa tulisan-tulisan filsuf Islam Sayyid Hussein Nasr adalah salah satu alasan konversinya.{cite:wikipedia-nuh-ha-mim-keller-en} Ia bekerja sebagai nelayan komersial di Pasifik Utara sebelum mendedikasikan dirinya pada studinya.{cite:wikipedia-nuh-ha-mim-keller-en}
 
-## Study and the Shadhili path
+## Studi dan Metodenya
 
-Keller studied the Islamic sciences with prominent scholars in Syria and Jordan and was authorized as a shaykh in 1996.{cite:wikipedia-nuh-ha-mim-keller-en} He joined the Shadhili Sufi order, becoming a disciple of the Sufi poet Abd al-Rahman al-Shaghouri of Damascus, from whom he received his authorization, from 1982 until al-Shaghouri's death in 2004; the Arabic article dates his taking of the order from al-Shaghouri to 1988.{cite:wikipedia-nuh-ha-mim-keller-en}{cite:wikipedia-nuh-ha-mim-keller-ar} He lives in Amman, where he established a zawiya in the early 2000s; at its height the resident community was believed to amount to around 60 families, with hundreds of visiting students and families.{cite:wikipedia-nuh-ha-mim-keller-en}
+Keller memulai studi mendalam tentang ilmu Islam bersama ulama terkemuka di Suriah dan Yordania, dan diangkat sebagai Sheikh pada tahun 1996.{cite:wikipedia-nuh-ha-mim-keller-en} Ia belajar di Suriah di bawah bimbingan Sheikh Abdul Rahman Al-Shaghouri dan mempelajari ordo Shadhili darinya; artikel bahasa Inggris menyebutkan bahwa ia adalah muridnya sejak 1982 dan memperoleh ijazah, dan artikel Arab menyebutkan bahwa ia belajar ordo dari Syekh pada tahun 1988.{cite:wikipedia-nuh-ha-mim-keller-en}{cite:wikipedia-nuh-ha-mim-keller-ar} Keller tinggal di Amman, di mana ia mendirikan sebuah zawah pada awal 2000-an, di sekitar enam puluh keluarga penghuni dan ratusan mahasiswa tamu berkumpul pada puncaknya.{cite:wikipedia-nuh-ha-mim-keller-en}
 
-## Translations and writings
+## Terjemahan dan Karyanya
 
-His English translation of Umdat al-Salik, Reliance of the Traveller, is a Shafi'i manual of sacred law and the first Islamic legal work in a European language to receive the certification of Al-Azhar University.{cite:wikipedia-nuh-ha-mim-keller-en} In 2022 he released a translation of the Quran titled The Quran Beheld.{cite:wikipedia-nuh-ha-mim-keller-en} His own works include The Shadhili Tariqa: Notes from the Hashimi-Darqawi Order (1999), Becoming Muslim (2001), Sufism and Islam (2002) and Sea Without Shore: A Manual of the Sufi Path (2011).{cite:wikipedia-nuh-ha-mim-keller-en}
+Keller menerjemahkan "Umdat al-Salik" oleh Ahmed bin Al-Naqeeb Al-Masri ke dalam bahasa Inggris dengan judul "Reliance of the Traveler," yang merupakan karya hukum Islam pertama dalam bahasa Eropa yang diratifikasi oleh Universitas Al-Azhar.{cite:wikipedia-nuh-ha-mim-keller-en} Pada tahun 2022, ia menerbitkan terjemahan Al-Qur'an berjudul "Al-Qur'an Besheld."{cite:wikipedia-nuh-ha-mim-keller-en} Di antara karyanya adalah "A Sea Without a Beach: A Guide to the Sufi Path" (2011), "Becoming a Muslim" (2001), dan "Sufisme and Islam" (2002). Ia juga menulis dalam urutan Shadhili yang sama buku "The Shadhili Order: Notes from the Hashemite Darqawiya Order" (1999).{cite:wikipedia-nuh-ha-mim-keller-en}
 
-## References
+## Referensi
 
-{{cite:wikipedia-nuh-ha-mim-keller-en}} {{cite:wikipedia-nuh-ha-mim-keller-ar}} {{cite:wikipedia-nuh-ha-mim-keller-ur}} {{cite:wikidata-nuh-ha-mim-keller}}
+{{cite:wikipedia-nuh-ha-mim-keller-ar}} {{cite:wikipedia-nuh-ha-mim-keller-en}} {{cite:wikipedia-nuh-ha-mim-keller-ur}} {{cite:wikidata-nuh-ha-mim-keller}}

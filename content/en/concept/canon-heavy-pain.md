@@ -2,13 +2,14 @@
 id: concept/canon-heavy-pain
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-heavy-pain.md}
 ---
-## Summary
-Heavy pain is caused by a swelling in an insensitive organ such as the lung, kidney or spleen, which sinks by its weight and drags the organ by its wrappings, or by a swelling in a sensitive organ whose own pain has abolished its sense, such as a cancer at the mouth of the stomach {cite:canon-ibn-sina-print-v1 p.150}.
+## Ringkasan
+Nyeri parah terjadi akibat pembengkakan pada organ yang tidak sensitif seperti paru-paru, ginjal, atau limpa, yang tenggelam berat dan menarik organ dari limpa, atau karena pembengkakan pada organ sensitif yang rasa sakitnya sendiri telah menghilangkan sensasi, seperti kanker di mulut lambung {cite:canon-ibn-sina-print-v1 p.150}.
 
-## An insensitive organ
-The cause of heavy pain is a swelling in an organ that does not feel, such as the lung, kidney and spleen: by its weight the swelling is drawn downward and pulls the organ by the wrapping and the sheath as it sinks {cite:canon-ibn-sina-print-v1 p.150}.
+## organ tidak sensitif
+Penyebab nyeri parah adalah pembengkakan pada organ yang tidak dirasakan, seperti paru-paru, ginjal, dan limpa: beratnya menarik pembengkakan ke bawah dan menarik organ keluar dari selubung saat tenggelam {cite:canon-ibn-sina-print-v1 p.150}.
 
-## Sense abolished by pain
-Or it is a swelling in a sensitive organ whose pain has itself done away with its sense, as with a cancer at the mouth of the stomach: its weight is felt, but it does not hurt because it has abolished feeling {cite:canon-ibn-sina-print-v1 p.150}.
+## Sensasi yang menghilangkan rasa sakit
+Atau pembengkakan pada organ sensitif yang rasa sakitnya telah menghilangkan sensasi tersebut, seperti kanker di mulut dan lambung: terasa berat, tetapi tidak sakit karena sensasi itu hilang {cite:canon-ibn-sina-print-v1 p.150}.

@@ -2,27 +2,28 @@
 id: concept/hudna-fiqh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hudna-fiqh.md}
 ---
-## Summary
-A hudna is an agreement to stop fighting the people of war for a period, made by the imam or his deputy when he sees benefit for the Muslims. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16460} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16461}
+## Ringkasan
+Gencatan senjata adalah kontrak untuk menghentikan pertempuran dengan panglima perang untuk sementara waktu, yang harus dilaksanakan oleh Imam atau wakilnya jika dianggap menguntungkan umat Islam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16460} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16461}
 
-## Definition and difference from other contracts
-The Hanafis call it a settlement to cease fighting for money or without it; the Hanbalis define it as a contract by the imam or his deputy to cease fighting non-Muslims for a known period matching need. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16460} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16461}
-It differs from aman, the temporary lifting of the licence to kill a belligerent and take his property, and from the dhimma contract, since hudna is a temporary safe-conduct and dhimma a permanent one. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16461}
+## Definisi dan Pembedaan
+Gencatan senjata dalam bahasa ini disebut 'sukun', dan Hanafi menyebutnya sebagai penyelesaian untuk menghentikan pertempuran dengan atau tanpa uang, sementara Hanbal menyebutnya kontrak bagi imam atau wakilnya untuk berhenti berperang selama periode tertentu sesuai kebutuhan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16460} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16461}
+Dan keamanan dipisahkan, yaitu menghapus pelanggaran darah perang dan kekayaannya untuk sementara waktu, dan kontrak hati nurani di mana gencatan senjata adalah keamanan sementara dan perjanjian adalah keamanan permanen. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16461}
 
-## Legitimacy
-The Qur'an, in Surat al-Tawba and Surat al-Anfal 61, supports it; the Prophet made a truce with Quraysh at Hudaybiyya for ten years; and the community agrees it is permitted in general, and may be obligatory in necessity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16462}
+## Legitimasi
+Buktinya dalam Kitab adalah sebuah ayat dalam Surah Al-Anfal (ayat 61) dan ayat-ayat dari Surah At-Tawbah. Dalam Sunnah, Nabi berdamai dengan Quraisy pada tahun Hudaybiyyah selama sepuluh tahun, dan umat sepakat bahwa hal itu diperbolehkan secara umum, dan dapat menjadi kewajiban jika diperlukan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16462}
 
-## Conditions
-Most jurists hold that the imam or his deputy must conclude it, that it must serve the Muslims, and that it must have a fixed term; the Hanafis allow an open term. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16462} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16463} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16465} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16466}
-A condition to return Muslim women to the unbelievers is void; the return of Muslim men when they have a protecting tribe is disputed, and most jurists allow it under conditions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16467} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16468} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16469} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16470}
-A condition to pay money to the enemy is forbidden except in necessity, as when the Muslims are surrounded and must ransom themselves. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16472} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16473}
+## Ketentuan Kontrak
+Menurut mayoritas ahli hukum, diwajibkan agar dikontrak oleh imam atau wakilnya, bermanfaat bagi umat Muslim, dan bersifat sementara untuk jangka waktu tertentu. Hanafi mengizinkan hal ini diizinkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16462} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16463} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16465} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16466}
+Di antara syarat yang tidak sah adalah syarat mengembalikan perempuan Muslim kepada non-Muslim, yang membatalkan syarat tersebut. Mengenai kembalinya laki-laki Muslim jika mereka memiliki suku yang mencegah mereka berselisih pendapat, dan mayoritas mengizinkannya dengan syarat tertentu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16468} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16469} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16470}
+Syarat untuk memberikan uang kepada non-Muslim dilarang kecuali dalam keadaan darurat, seperti dikelilingi oleh Muslim untuk menebus diri mereka dengan uang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16472} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16473}
 
-## Binding nature and effects
-Most jurists hold that the contract is binding, and neither the contracting imam nor his successors may annul it except by hostile acts; the Hanafis hold the imam may renounce it when he sees harm. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16474} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16476}
-Once valid, those under truce are safe in person, property and family, and the imam must protect them from Muslim and dhimmi harm, though not from other enemies. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16476} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16477}
+## Kebutuhan kontrak dan dampaknya
+Mayoritas ahli hukum berpendapat bahwa kontrak itu mengikat; baik imam kontrak maupun mereka yang mengikutinya tidak dapat membatalkannya kecuali dalam kasus yang memerlukan pembatalan, seperti pertarungan atau lainnya. Hanafi berpendapat bahwa imam dapat menolaknya jika ia melihat kerugian di dalamnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16474} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16476}
+Setelah kontrak disepakati, para kontraktor dijamin perlindungan atas diri mereka sendiri, properti mereka, dan anak-anak mereka, serta harus dilindungi dari bahaya bagi Muslim dan rakyat dhimmi, dan Muslim tidak berkewajiban melindungi mereka dari panglima perang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16476} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16477}
 
-## Nullification
-The truce is voided by open breach of the peace, by covert treachery, by failure of courtesy, and, according to most jurists, by insult to God, the Qur'an or the Prophet; the Hanafis count such insult only when openly declared. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16480} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16481} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16482} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16483}
-When the truce is broken, the other side must be notified and brought to safety; if only some break it, only those who broke it are released from the pact. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16483} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16484}
+## Pelanggaran gencatan senjata
+Gencatan senjata dibatalkan dengan menahan diri dari sikap luar, pengkhianatan batin, tidak sopan santun, dan dengan menghina Tuhan, Al-Qur'an, atau Nabi menurut mayoritas. Hanafi tidak menganggap kutukan dibatalkan kecuali dibatalkan secara terbuka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16480} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16481} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16482} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16483}
+Jika perjanjian dilanggar, pembawa damai harus diberitahu tentang tempat amannya, dan jika ada yang melanggar dan yang lain tidak, hanya pelanggar yang melanggar perjanjian tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16483} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16484}

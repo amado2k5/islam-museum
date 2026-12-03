@@ -2,20 +2,15 @@
 id: work/mosque-architecture-of-pre-mughal-bengal
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/hasan-mosque-architecture-pre-mughal-bengal-1979, printed pp. 98-162"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/mosque-architecture-of-pre-mughal-bengal.md}
 ---
 ## Overview
-*Mosque Architecture of Pre-Mughal Bengal* is by Syed Mahmudul Hasan, a postgraduate teacher of Islamic history and culture at Dacca, and grew from a University of London thesis supervised by K. de B. Codrington, "Development of Mosque Architecture with special reference to pre-Mughal Bengal"; University Press Limited published it at Dacca in 1979. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 title page} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 acknowledgements} His interest began in 1957, when as a student he visited the sites of Gaur and Hazrat Pandua. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 acknowledgements}
+"Arsitektur Masjid di Bengal Pra-Mughal" adalah sebuah buku karya Syed Mahmood Al-Hasan, seorang dosen sejarah dan budaya Islam di Dhaka, yang awalnya berasal dari tesis yang ia siapkan di Universitas London di bawah bimbingan K. D. B. Codrington berjudul "Pengembangan Arsitektur Masjid dengan Perhatian Khusus pada Bengal Pra-Mughal," yang diterbitkan oleh University Press Limited di Dhaka pada tahun 1979. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 title page} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 acknowledgements} Minatnya pada subjek ini dimulai pada tahun 1957 ketika, saat menjadi mahasiswa, ia mengunjungi situs Ghor dan Pandawa. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 acknowledgements}
 
-## Structure
-After two chapters on the origin and evolution of the mosque, the author divides the mosques of pre-Mughal Bengal into four types: vault-and-domed (the Adina and Gunmant mosques), square domed (Chamkatti, Rajbibi, Lattan), oblong multi-domed, subdivided by the number of aisles and the presence of a front corridor (from Dhunichak and Zafar Khan's mosque to the Great Golden Mosque), and the hut-shaped or curvilinear type (the Saith Gumbad at Bagerhat, Darasbari and the Small Golden Mosque). {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 contents} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 126} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 127}
+## Konstruksinya
+Setelah dua bab tentang asal-usul masjid dan perkembangan arsitekturnya, penulis membagi masjid Bengali pra-Mughal menjadi empat jenis: berkubah dan berkubah (masjid Adina dan Ganmant), persegi panjang berkubah (Jamkti dan Raj Bibi Waltan), dan persegi panjang berkubah dengan bagiannya sesuai dengan jumlah arcade dan keberadaan arcade depan (dari Masjid Dhonijak dan Zafar Khan hingga Masjid Emas Agung), serta atap melengkung berbentuk pondok Bengali (enam puluh kubah di Bagrahat, Drasbari, dan Masjid Emas Kecil). {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 contents} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 126} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 127}
 
-## Positions
-The author takes Zafar Khan's mosque at Tribeni (AH 698/1298) as the oldest surviving mosque in Bengal and the prototype of the oblong multi-domed type, and holds that the reuse of temple fragments was a matter of expediency, since no mosque plan was ever laid over a temple plan. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 127} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 128} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 131} He stresses the four-sided curved *chau-chala* roof taken from the Bengali hut as the Bengal school's contribution to architecture, one that passed into Mughal building. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 122} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 161} The raised women's gallery (*zenana*) he finds a constant feature of Bengal mosques from the fourteenth to the sixteenth century. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 133}
+## Pendapatnya
+Penulis menganggap Masjid Zafar Khan di Tripini (698 H/1298 H) sebagai masjid tertua yang masih ada di Bengal dan asal mula gaya persegi panjang yang berbentuk banyak kubah. Ia percaya bahwa penggunaan reruntuhan kuil Hindu sangat diperlukan, karena Muscat tidak pernah memaksakan masjid di Muscat. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 127} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 128} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 131} Ia mencatat bahwa atap melengkung empat sisi (Jo Jala), yang diambil dari pondok Bengali, merupakan kontribusi sekolah Bengal dalam sejarah arsitektur, dan telah berkembang ke arsitektur Mughal. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 122} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 161} Ia percaya bahwa masjid dengan 'sayap wanita' yang terangkat adalah ciri khas masjid Bengali dari abad ke-14 hingga ke-16. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 133}

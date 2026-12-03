@@ -2,10 +2,11 @@
 id: concept/water-in-the-body-and-its-role
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/water-in-the-body-and-its-role.md}
 ---
-## Summary
-In the sixteenth chapter, on the states of waters, Ibn Sina says water is one of the elements and is singled out among them because it alone enters into what is taken in, not because it nourishes but because it carries the food through and mends its consistency {cite:canon-ibn-sina-print-v1 p.134}.
+## Ringkasan
+Dalam pasal enam belas, tentang keadaan air, Ibn Sunnah mengatakan bahwa air adalah salah satu unsur dan membedakan keduanya karena hanya air yang masuk ke dalam apa yang dikonsumsi—bukan karena memberi nutrisi, tetapi karena membawa makanan dan memperbaiki teksturnya {cite:canon-ibn-sina-print-v1 p.134}.
 
-## Why it does not nourish
-What nourishes is what is potentially blood and, more remotely, a part of a human limb, and a simple body cannot be changed into the form of blood or of a human limb. Yet water helps to liquefy and thin the food and to escort it into the vessels and the outlets, and the completion of nourishment cannot do without this help {cite:canon-ibn-sina-print-v1 pp.134-135}.
+## Kenapa tidak makan
+Yang memberi nutrisi adalah apa yang mungkin darah, dan lebih jauh lagi, bagian dari anggota tubuh manusia, dan tubuh sederhana tidak dapat diubah menjadi darah atau anggota tubuh manusia. Namun, air membantu mencairkan dan mengencerkan makanan serta menemaninya ke pembuluh darah dan saluran pembuangan, dan pemberian makan tidak dapat dilakukan tanpa bantuan ini {cite:canon-ibn-sina-print-v1 pp.134-135}.

@@ -2,20 +2,21 @@
 id: person/abdellatif-hammouchi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdellatif-hammouchi.md}
 ---
 
 ## Summary
 
-Abdellatif Hammouchi (born 1966) is a Moroccan security official who serves concurrently as Director General of National Security (DGSN) and Director General of Territorial Surveillance (DGST), Morocco's domestic intelligence service {cite:wikipedia-abdellatif-hammouchi-en} {cite:wikipedia-abdellatif-hammouchi-ar}.
+Abdellatif Hammouchi (born 1966) is a Moroccan security official who simultaneously heads the General Directorate of National Security and the General Directorate for Territorial Surveillance, the internal intelligence agency in Morocco. {cite:wikipedia-abdellatif-hammouchi-en} {cite:wikipedia-abdellatif-hammouchi-ar}.
 
-## Life
+## His Life
 
-Hammouchi was born in Taza in 1966 and graduated in law from Sidi Mohamed Ben Abdellah University in Fez {cite:wikipedia-abdellatif-hammouchi-en}. In 1993, at twenty-seven, he joined the General Directorate for National Security and was assigned directly to the Directorate of Territorial Surveillance, then under Interior Minister Driss Basri {cite:wikipedia-abdellatif-hammouchi-en} {cite:wikipedia-abdellatif-hammouchi-ar}.
+Al-Hamouchi was born in Taza in 1966 and graduated in law from Sidi Mohamed Ben Abdellah University in Fez {cite:wikipedia-abdellatif-hammouchi-en}. In 1993, at the age of twenty-seven, he joined the General Directorate of National Security and was directly appointed to the Directorate of Territorial Surveillance, which at that time was under the authority of the Minister of Interior, Idriss Al-Basri. {cite:wikipedia-abdellatif-hammouchi-en} {cite:wikipedia-abdellatif-hammouchi-ar}.
 
-## Work
+## His Works
 
-Hammouchi specialised in analysing Islamist movements and jihadist networks, worked on the investigations after the 2003 Casablanca bombings, and in December 2005 became head of the DST, later renamed DGST, adding the national police directorship in 2015 {cite:wikipedia-abdellatif-hammouchi-en} {cite:wikipedia-abdellatif-hammouchi-ar}. His tenure has drawn controversy: French judicial attempts in 2014 to question him over torture complaints by ACAT-supported complainants caused a diplomatic rupture with France, and the 2021 Pegasus Project identified the DGST as Morocco's user of the NSO spyware, which Morocco denied purchasing or using {cite:wikipedia-abdellatif-hammouchi-en}. He led Morocco's delegation to the Interpol General Assemblies in Glasgow in 2024 and Marrakesh in 2025, and holds decorations from Morocco, France and Spain {cite:wikipedia-abdellatif-hammouchi-en} {cite:wikipedia-abdellatif-hammouchi-ar}. No text read for this record names a faith for Hammouchi himself, so his faith is recorded as unknown {cite:wikipedia-abdellatif-hammouchi-en} {cite:wikipedia-abdellatif-hammouchi-ar} {cite:wikidata-abdellatif-hammouchi}.
+Hammouchi specialized in analyzing Islamic movements and jihadist networks, participated in investigations after the Casablanca bombings in 2003, and in December 2005 became head of the Directorate for Territorial Surveillance, then added the National Security Directorate in 2015 {cite:wikipedia-abdellatif-hammouchi-en} {cite:wikipedia-abdellatif-hammouchi-ar}. His term sparked controversy: French judicial attempts in 2014 to interrogate him in torture complaints supported by the ACT organization caused a diplomatic break with France. The Pegasus Project investigation in 2021 identified his directorate as a Moroccan user of the spyware, which Rabat denied {cite:wikipedia-abdellatif-hammouchi-en}. He headed the Moroccan delegation to the two General Assemblies of Interpol in Glasgow in 2024 and Marrakech in 2025, and holds medals from Morocco, France, and Spain {cite:wikipedia-abdellatif-hammouchi-en} {cite:wikipedia-abdellatif-hammouchi-ar}. No text read from this record is considered a debt of Hammouchi himself, and therefore his religious record is unknown {cite:wikipedia-abdellatif-hammouchi-en} {cite:wikipedia-abdellatif-hammouchi-ar} {cite:wikidata-abdellatif-hammouchi}.
 
 ## Sources
 

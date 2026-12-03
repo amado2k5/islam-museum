@@ -2,25 +2,28 @@
 id: person/utba-ibn-rabia
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/utba-ibn-rabia.md}
 ---
 
-## Overview
-Utba ibn Rabia was an elder of the Banu Abd Shams who preferred a settlement with the Prophet to war. He was the negotiator of the opposition, and he was killed with its nobles at Badr.
+## Ikhtisar
+Utbah ibn Rabi'ah adalah seorang tetua dari Banu Abd Shams yang melihat membeli perdamaian dengan Nabi daripada melawannya — seorang negosiator oposisi dan dibunuh bersama para bangsawannya di Badr.
 
 ## Life
-The biography gives Utba some of its most striking scenes of negotiation. The elders sent him to offer Muhammad wealth, kingship and a physician if he would stop. He sat and listened. Then, the sources say, he returned to his council and warned that this man was not mad, and that they would regret fighting him. {cite:ibn-ishaq-guillaume}.
+Biografi ini menampilkan ambang dari adegan-adegan paling menawan di pemukiman tersebut: para sheikh mengirimnya untuk menawarkan uang kepada Muhammad, raja, dan dokter jika ia menolak, sehingga ia duduk mendengarkan dan kembali ke dewan—menurut sumber—memperingatkan bahwa pria ini tidak gila dan mereka akan menyesal melawannya {cite:ibn-ishaq-guillaume}.
 
-At Badr, tradition has him advising a return as the army advanced, and he was killed there together with the nobles of Quraysh. {cite:ibn-ishaq-guillaume}. His daughter [[person/hind-bint-utba|Hind]] later became the wife of [[person/abu-sufyan-ibn-harb|Abu Sufyan]], and the history of that house carries the whole bow of the war.
+Di Badr, warisan menyarankan agar ia kembali saat pasukan sedang maju; ia tewas di sana bersama para bangsawan Quraisy. {cite:ibn-ishaq-guillaume}. dan putrinya [[person/hind-bint-utba|India]] istri [[person/abu-sufyan-ibn-harb|Abu Sufyan]] Kemudian—dan sejarah rumah ini membawa seluruh lengkungan perang.
 
-## Legacy
-Utba represents the opposition that spoke: the road not taken at Badr. The sources preserve him as a real alternative that was argued over and failed.
+## Dampak
+Ini mewakili ambang oposisi yang berbicara: jalan yang tidak diambil di Badr, yang menurut sumber dipertahankan sebagai alternatif nyata yang diperdebatkan dan dikecewakan.
 
-## For young visitors
-Utba tried to make a deal instead of war. The deal failed, the war came, and he died in it. His daughter's household stood on both sides of the story.
+## Untuk pengunjung muda
+Atba mencoba membuat kesepakatan alih-alih perang. Kesepakatan itu gagal, perang pecah, dan dia meninggal di dalamnya — dan rumah putrinya berada di kedua sisi cerita.
 
-## In Quraysh's bargaining with the Prophet (The Sealed Nectar pp.84-85)
-When Quraysh saw the Prophet's Companions growing in number after Hamza became Muslim, Utba stood up in the council of Quraysh and said that he would speak with the Prophet and offer him some things. When he sat down with him, he offered him wealth, leadership, kingship, and medicine, if what came to him was a spirit he could not repel. When he finished, the Prophet said, “Have you finished, Abu al-Walid? Then listen to me.” He recited to him the opening of Surat Fussilat until he reached the prostration, and he prostrated. Then he said, “You have heard what you have heard, Abu al-Walid, so the matter is yours.” {cite:mubarakpuri-raheeq p.106-107} {cite:ibn-hisham-sira 1/293-294}. Utba returned to Quraysh and advised them to leave the man to what he was doing. {cite:mubarakpuri-raheeq p.107}.
 
-## At Badr (The Sealed Nectar pp.213-217)
-He advised Quraysh to turn back from Badr, and he said there was no good in killing a cousin or a maternal relative. Then Hamza challenged him to combat and killed him. ([[event/badr-battle-day|the Day of Badr]]) {cite:mubarakpuri-raheeq p.213} {cite:mubarakpuri-raheeq p.217}.
+## Tentang Perjanjian Quraisy dengan Nabi (Al-Raheeq Al-Makhutum, hlm. 84–85)
+Ketika Quraisy melihat bahwa para sahabat Nabi semakin banyak setelah Hamza bertobat, Utbah berdiri di klub Quraisy, mengatakan bahwa ia sedang berbicara kepada Nabi dan menyampaikan hal-hal kepadanya. Ketika ia duduk bersamanya, ia ditawari uang, kedaulatan, kerajaan, dan obat-obatan; jika ada yang datang kepadanya adalah seorang visioner, ia tidak bisa kembali. Setelah selesai, Nabi berkata: "Atau apakah kau sudah selesai, wahai Abu al-Walid? Maka dengarkan dariku." Ia membacakan awal sebuah bab yang merupakan bab Fussil sampai ia sujud, lalu ia bersujud, lalu berkata: "Engkau telah mendengar, wahai Abu al-Walid, apa yang telah kau dengar, jadi kau dan yang itu." {cite:mubarakpuri-raheeq p.106-107} {cite:ibn-hisham-sira 1/293-294}. Dan Utbah kembali kepada Quraisy dan menasihati mereka untuk meninggalkan pria itu dan apa yang dia alami {cite:mubarakpuri-raheeq p.107}.
+
+
+## Tentang Badr (The Sealed Nectar, hlm. 213–217)
+Dia menyarankan Quraysh untuk berbalik dari Badr, mengatakan tidak ada gunanya membunuh sepupu atau sepupu, lalu Hamza menghadapinya dan membunuhnya ([[event/badr-battle-day|Hari Badr]]) {cite:mubarakpuri-raheeq p.213} {cite:mubarakpuri-raheeq p.217}.

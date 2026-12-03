@@ -9,8 +9,8 @@ label:
 roles: [scholar]
 gender: male
 summary:
-  ar: "بطاقة أولية لأبي القاسم سلمان بن ناصر الأنصاري، فقيه ولاهوتي نيسابور القرن الثاني عشر، توفي سنة ١١١٨م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abu'l-Qasim Salman ibn Nasir al-Ansari, the twelfth-century jurist and theologian of Nishapur, d. 1118; the biographical entry is not yet checked on the page."
+  ar: "سليمان بن ناصر بن عمران الأنصاري، أبو القاسم، فقيه شافعي مفسر من أهل نيسابور، كان زاهداً متصوفاً يتكسب بالوراقة وأُقعد في خزانة الكتب بنظاميتها، له «شرح الإرشاد» و«الغنية»؛ توفي سنة 512هـ ⁦(1118م)⁩ {cite:al-aalam vol. 3 p. 137}."
+  en: "Sulayman ibn Nasir ibn Imran al-Ansari, Abu al-Qasim, a Shafi'i jurist and exegete of Nishapur, an ascetic Sufi who lived by copying books and was installed in the library of its Nizamiyya; author of Sharh al-Irshad and al-Ghunya; died 512 AH (1118 CE) {cite:al-aalam vol. 3 p. 137}."
   es: "Ficha de borrador para Abu'l-Qasim Salman ibn Nasir al-Ansari, jurista y teólogo del siglo XII de Nishapur, fallecido en 1118; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche de candidature pour Abu'l-Qasim Salman ibn Nasir al-Ansari, juriste et théologien du XIIe siècle de Nishapur, mort en 1118; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "ابوالقاسم سلمان بن ناصر الانصاری کے لیے ڈرافٹ کارڈ، بارہویں صدی کے فقیہ اور نیشاپور کے ماہر الہیات، ڈی۔ 1118; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -34,4 +34,4 @@ status:
 born: { edtf: "1040~", calendar: julian, precision: year, note: "From Wikidata Q28714637 (P569, a statement with a reference: P248=Q109453654, P854=https://referenceworks.brillonline.com/entries/christian-muslim-relations-i/abu-l-qasim-al-ansari-COM_25893), item revision 2563533360, read on 30 November 2026 through the Wikidata Query Service. The statement is qualified as circa.", sources: [source/wikidata] }
 died: { edtf: "1118", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Subki, Tabaqat al-Shafi'iyya al-Kubra; al-Dhahabi, Siyar Confirmed on 13 November 2026 against Wikidata Q28714637 (P570, a statement with a reference), item revision 2563533360.", sources: [source/wikidata] }
 relations:
-  - { type: lived_in, target: place/medina, note: "Place association from the person's nisba/name ⁦(الأنصاري)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - { type: lived_in, target: place/nishapur, note: "al-Zirikli, al-A'lam, vol. 3 p. 137: of the people of Nishapur; installed in the library of its Nizamiyya.", sources: [source/al-aalam], confidence: medium }

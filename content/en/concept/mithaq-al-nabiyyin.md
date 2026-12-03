@@ -2,20 +2,21 @@
 id: concept/mithaq-al-nabiyyin
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mithaq-al-nabiyyin.md}
 ---
 
-## Summary
-Sha'rawi comments on the verse that describes the covenant God took from the prophets ([[passage/quran-3-81|Al Imran 81]]): that they should believe in the messenger who confirms what they hold, and support him. He argues that this covenant protects the succession of messages from zealotry, so that no messenger opposes a messenger who confirms what lies before him {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1566}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1572}.
+## Ringkasan
+Al-Shaarawi menjelaskan ayat yang menyebutkan perjanjian yang diambil Allah dari para nabi ([[passage/quran-3-81|Al Imran 81]]): bahwa mereka percaya pada utusan yang mengonfirmasi apa yang ada dalam diri mereka dan mendukungnya. Dia percaya bahwa perjanjian ini melindungi prosesi pesan dari fanatisme, sehingga tidak ada utusan yang menghadapi utusan yang mengonfirmasi apa yang ada di hadapannya {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1566}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1572}.
 
-## What the messages share and what they differ in
-Sha'rawi says that religion comes with matters agreed in belief, reports and stories, and that what differs is the law, which suits one age and not another. This is why Islam came confirming what came before it in its foundations, with laws suited to every time and place {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1573}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1575}.
+## Pesan-pesan itu tidak sepakat dan tidak berbeda
+Al-Shaarawi mengatakan bahwa agama menghadirkan isu-isu yang disepakati dalam kepercayaan, laporan, dan cerita, dan yang berbeda adalah undang-undang yang sesuai dengan satu era dan tidak sesuai dengan era lain. Oleh karena itu, Islam datang untuk menegaskan apa yang ada sebelumnya dalam prinsip-prinsip, dengan hukum yang sesuai untuk setiap waktu dan tempat {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1573}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1575}.
 
-## Acknowledgement and testimony
-Sha'rawi holds that testimony needs a witness, a party witnessed against, and a matter witnessed. The prophets witness for one another, a messenger witnesses against his community, and God witnesses over all. He concludes that a religion which turns zealous against a later religion, after the later one has come with the sign showing its message is true, has betrayed this covenant {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1574}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1575}.
+## Pengakuan dan Sertifikasi
+Al-Shaarawi percaya bahwa kesaksian membutuhkan saksi, saksi yang melawannya, dan saksi yang melawan-Nya. Para nabi bersaksi melawan satu sama lain, utusan bersaksi melawan bangsanya, dan Allah menjadi saksi atas segalanya. Akibatnya, setiap agama yang menjadi fanatik terhadap agama berikutnya, setelah membawa mukjizat yang membuktikan kebenaran pesannya, telah mengkhianati perjanjian ini {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1574}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1575}.
 
-## Turning away and fisq
-Sha'rawi says turning away means refusing the new religion after the covenant and the testimony of prophets and peoples, so no one has an excuse. He explains fisq by its root sense, the date leaving its skin, and distinguishes a partial lapse from the greater fisq of leaving the whole community of faith {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1576}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1577}. See [[concept/fisq|Fisq]].
+## Kesetiaan dan ketidakmoralan
+Al-Shaarawi mengatakan bahwa menjauh dari agama baru setelah menerima perjanjian dan kesaksian para nabi serta bangsa-bangsa, maka tidak ada alasan bagi siapa pun. Ia menjelaskan ketidakmoralan dalam asal bahasanya sebagai munculnya yang basah dari cangkangnya, membedakan antara dosa besar kecil dan ketidaktaatan dari seluruh tubuh iman {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1576}{cite:tafsir-sharawi-khawatir-scan-vol-2 p.1577}. lihat [[concept/fisq|Ketidakmoralan]].
 
-## Note on this entry
-This is Sha'rawi's reading alone, taken from a scanned copy whose edition is not yet verified, and it is presented under his name. The history of relations between the religions from scholarly sources has not yet been added (needs_source). See also [[concept/mithaq-bani-israil|The covenant with the Children of Israel]] and [[concept/completion-of-earlier-messages|The completion of the final message]].
+## Catatan di pintu masuk
+Ini adalah bacaan Al-Shaarawi saja, dari salinan fotokopi yang edisinya belum diverifikasi, dan disajikan dengan atribusi kepadanya. Belum ada referensi ilmiah yang ditambahkan ke sejarah hubungan antar agama. (needs_source). Lihat juga [[concept/mithaq-bani-israil|Piagam Anak-anak Israel]]، و [[concept/completion-of-earlier-messages|Kamal pesan terakhir untuk apa yang terjadi sebelumnya]].

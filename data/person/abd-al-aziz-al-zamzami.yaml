@@ -9,13 +9,15 @@ label:
 roles: [jurist, scholar, poet]
 gender: male
 summary:
-  ar: "بطاقة أولية لعبد العزيز الزمزمي، الفقيه والعالم والشاعر الحجازي، توفي سنة ١٥٦٩م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Abd al-Aziz al-Zamzami, the Hejazi jurist, scholar and poet, d. 1569; the biographical entry is not yet checked on the page."
+  ar: "عبد العزيز بن علي بن عبد السلام، شيرازي الأصل مكي شافعي، فقيه من أعيان مكة ⁦(900-976هـ، 1494-1568م)⁩، من مؤلفاته «نظم علم التفسير» و«فيض الجود على حديث شيبتني هود» وديوان شعر {cite:al-aalam vol. 4 p. 23}."
+  en: "Abd al-Aziz ibn Ali ibn Abd al-Salam, a Shafi'i jurist of Mecca of Shirazi origin (900-976 AH, 1494-1568 CE); his works include Nazm Ilm al-Tafsir, Fayd al-Jud ala Hadith Shaybatni Hud and a diwan {cite:al-aalam vol. 4 p. 23}."
   es: "Ficha de borrador para Abd al-Aziz al-Zamzami, jurista, erudito y poeta hiyazí, fallecido en 1569; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche de candidature pour Abd al-Aziz al-Zamzami, juriste, érudit et poète du Hedjaz, mort en 1569; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "حجازی فقیہ، عالم اور شاعر عبد العزیز الزمزمی کے لیے ڈرافٹ کارڈ، ڈی۔ 1569; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
   tr: "Hicazlı hukukçu, âlim ve şair Abdül Aziz el-Zamzami'nin (1569 yılında vefat etti) ön profili; biyografik kitaplarda adı geçmektedir ve biyografisi bu sayfada henüz incelenmemiştir."
   id: "Profil awal Abdul Aziz Al-Zamzami, seorang ahli hukum, cendekiawan, dan penyair dari Hijaz, yang meninggal pada tahun 1569 M; ia disebutkan dalam buku-buku biografi dan biografinya belum diulas di halaman ini."
+born: { edtf: "1494", hijri: "0900", calendar: julian, precision: year, status: historical, derived: false, note: "al-Zirikli, al-A'lam, vol. 4 p. 23: 900 AH = 1494 CE as printed in the entry.", sources: [source/al-aalam] }
+died: { edtf: "1568", hijri: "0976", calendar: gregorian, precision: year, status: historical, derived: false, note: "al-Zirikli, al-A'lam, vol. 4 p. 23: 976 AH = 1568 CE as printed in the entry.", sources: [source/al-aalam] }
 wings: [people]
 regions: [arabia]
 periods: [period/gunpowder-empires]

@@ -2,13 +2,14 @@
 id: event/rafidi-burning-damascus-942
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/rafidi-burning-damascus-942.md}
 ---
 
-## Summary
+## Ringkasan
 
-In the year 942 it was established before the judge of Damascus that the judge Shams al-Din Muhammad ibn Yusuf al-Dimashqi al-Hanafi, who had acted as a deputy judge for Ibn al-Shihna and Ibn Yunus, and a man called Husayn al-Bqsmati were both "Rafidis" (the term used in the source for Shia). They were burned beneath the Damascus citadel {cite:shadharat-dhahab p. 665}.
+Pada tahun 942, terbukti di hadapan hakim Damaskus bahwa Hakim Shams al-Din Muhammad ibn Yusuf al-Dimashqi al-Hanafi, yang menjabat sebagai wakil hakim untuk Ibn al-Shahna dan Ibn Yunus, serta seorang pria bernama Husayn al-Baqsimi, adalah "Rafidiyyin" (istilah yang digunakan dalam sumber Syiah). Mereka terbakar di bawah benteng Damaskus {cite:shadharat-dhahab p. 665}.
 
-## The burning and the fatwa
+## Pembakaran dan Fatwa
 
-Their necks, hands and feet were tied to stakes, the saddle, the wooden frame and firewood were piled on them, and the fire was lit until they were reduced to ash. The ash was thrown into the Barada river. This took place on Tuesday, the ninth of Rajab. Ibn Tulun records that Shaykh Qutb al-Din ibn Sultan, the Hanafi mufti, was asked about their killing and said that it was not permitted under the sharia, and that they should have been given the chance to repent {cite:shadharat-dhahab p. 665-666}.
+Leher, tangan, dan kaki mereka diikat pada pasak, pelana, rangka kayu, dan kayu ditumpuk di atasnya, dan api dinyalakan hingga menjadi abu. Abu itu dibuang ke Sungai Barada. Ini terjadi pada hari Selasa, tanggal sembilan Rajab. Ibn Tulun mencatat bahwa Sheikh Qutb al-Din ibn Sultan, mufti Hanafi, ditanya tentang pembunuhan mereka dan mengatakan bahwa itu tidak diperbolehkan menurut hukum Syariah dan bahwa mereka seharusnya diberi kesempatan untuk bertobat {cite:shadharat-dhahab p. 665-666}.

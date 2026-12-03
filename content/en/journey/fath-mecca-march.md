@@ -2,18 +2,19 @@
 id: journey/fath-mecca-march
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/journey/fath-mecca-march.md}
 ---
 
-## Summary
-The march of the conquest army — ten thousand fighters — from [[place/medina|Medina]] to [[place/mecca|Mecca]] in Ramadan 8 AH (January 630 CE) under the Prophet's command; he left Abu Ruhm Kulthum ibn Husayn al-Ghifari in charge of Medina {cite:ibn-hisham-saqqa 4/42}.
+## Ringkasan
+Perjalanan pasukan penaklukan Mekah dengan sepuluh ribu pejuang dari [[place/medina|Kota]] Ke [[place/mecca|Mekah]] pada Ramadan 8 H (Januari 630 M) di bawah kepemimpinan Nabi, dan Abu Ruhm Kulthum ibn Husayn al-Ghifari diangkat sebagai wakil Madinah. {cite:ibn-hisham-saqqa 4/42}.
 
-## The route
-The army set out ten days into the month of Ramadan, fasting, until they reached the water of [[place/al-kudayd|al-Kudayd]] between [[place/asfan|Asfan]] and Amaj; there the Prophet broke his fast and the people broke theirs with him, to ease them {cite:ibn-hisham-saqqa 4/42}.
+## Jalur
+Pasukan berpuasa pada hari kesepuluh Ramadan, hingga mereka mencapai air [[place/al-kudayd|Al-Kadeed]] Antara [[place/asfan|Asfan]] dan 'Amj,' maka Nabi berbuka puasa dan umat bersarapan bersamanya untuk meringankan beban mereka {cite:ibn-hisham-saqqa 4/42}.
 
-The army marched on until it camped at [[place/marr-al-zahran|Marr al-Zahran]] — Wadi Fatima — where the Prophet ordered fires kindled: ten thousand fires lit the valley and awed Quraysh {cite:ibn-hisham-saqqa 4/42}. That night al-Abbas ibn Abd al-Muttalib brought [[person/abu-sufyan-ibn-harb|Abu Sufyan]], who became Muslim on the morrow's morning {cite:ibn-hisham-saqqa 4/44-46}.
+Kemudian tentara melanjutkan perjalanannya hingga mendarat di [[place/marr-al-zahran|Dhahran Pass]] — Wadi Fatimah — Nabi memerintahkan penyalaan api, dan mereka menyalakan sepuluh ribu api yang menerangi lembah dan melindungi Quraisy {cite:ibn-hisham-saqqa 4/42}. Malam itu, Abbas ibn Abdul Muttalib datang [[person/abu-sufyan-ibn-harb|Abu Sufyan]] Jadi dia akan diterima besok pagi {cite:ibn-hisham-saqqa 4/44-46}.
 
-Abu Sufyan was held at the valley's narrows by the mountain's ridge while the tribal battalions paraded in arms — among them the Ansar's and Muhajirun's battalion in iron — then the army moved on and camped at [[place/dhu-tuwa|Dhu Tuwa]], where the entry plan was laid and the axes divided {cite:ibn-hisham-saqqa 4/46-49}.
+Abu Sufyan dipenjara di lembah di puncak gunung sampai batalion suku diarak dengan senjata, termasuk batalion Ansar dan Muhajirun di Al-Hadid, kemudian tentara bergerak dan turun dari kuda. [[place/dhu-tuwa|Dengan lipatan ini]] Di mana rencana masuk ditetapkan dan sumbu dibagi {cite:ibn-hisham-saqqa 4/46-49}.
 
-## For young visitors
-The Muslim army travelled a long distance through the desert while fasting, then broke their fast at a water-well. As they neared Mecca they kindled ten thousand fires in the valley, so Mecca's people saw the army's size and surrendered peacefully without a great fight.
+## Untuk pengunjung muda
+Pasukan Muslim berjalan jauh di gurun sambil berpuasa, lalu bersarapan di sebuah sumur. Ketika mereka mendekati Mekah, mereka menyalakan sepuluh ribu api di lembah sampai penduduk Mekah melihat besarnya pasukan dan menyerah dengan damai tanpa banyak pertempuran.

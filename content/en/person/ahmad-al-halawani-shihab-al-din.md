@@ -2,11 +2,12 @@
 id: person/ahmad-al-halawani-shihab-al-din
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-al-halawani-shihab-al-din.md}
 ---
-## Overview
-Shihab al-Din Ahmad ibn Ahmad ibn Isma'il al-Halawani, a scholar from Egypt, Shafi'i in school and Khalwati in the Sufi order. He was born in 1833 CE (1249 AH) and died in 1891 CE (1308 AH). {cite:mawsuat-a3lam-ulama-adaba}
+## Summary
+Shihab al-Din Ahmad ibn Ahmad ibn Ismail al-Halwani was a scholar from Egypt, a Shafi'i sect of the secluded order. He was born in 1833 AD (1249 AH) and died in 1891 AD (1308 AH). {cite:mawsuat-a3lam-ulama-adaba}
 
-Both dates are from the encyclopaedia of notable scholars and men of letters, and they are recorded as reported dates. They need an additional source.
+Both dates are in the Encyclopedia of Notable Scholars and Literati, recorded as narrated and require additional sources.
 
-The museum's data hold nothing more; the details of his life and works need an additional source.
+There is nothing more in the museum's data, and details of his life and monuments require additional sources.

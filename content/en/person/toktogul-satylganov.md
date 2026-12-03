@@ -2,28 +2,29 @@
 id: person/toktogul-satylganov
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/toktogul-satylganov.md}
 ---
 
-# Toktogul Satylganov
+# Toktogul Satilganov
 
-Toktogul Satylganov (25 October 1864 – 17 February 1933) was a Kyrgyz akyn — an improvising poet-singer — and composer, the best-known folk musician of Kyrgyzstan; the town of Toktogul in the Jalal-Abad region is named after him, and his portrait appears on the Kyrgyz 100 som note {cite:wikipedia-toktogul-satylganov-en}.
+Toktoglu Satylanoglu (25 Oktober 1864 – 17 Februari 1933) adalah seorang penyair dan penyanyi improvisasi Kyrgyz — serta seorang komponis Kyrgyz, salah satu musisi populer paling terkenal di Kyrgyzstan; kota Toktoglu di wilayah Jalalabad dinamai atas namanya, dan gambarnya muncul pada nota som Kyrgyz {cite:wikipedia-toktogul-satylganov-ar} {cite:wikipedia-toktogul-satylganov-en}.
 
-## Life
+## Kehidupannya
 
-He was born in the village of Kushchusu in the Ketmen-Töbö valley, then in the Khanate of Kokand; the village now lies under the waters of the Toktogul Reservoir {cite:wikipedia-toktogul-satylganov-en}. The Kyrgyz article's infobox names Sasyk-Zhiide, where he died, as his birthplace, against the English and Russian articles and the Great Soviet Encyclopedia tradition {cite:wikipedia-toktogul-satylganov-ky} {cite:wikipedia-toktogul-satylganov-ru}. He was already a well-known poet and composer with democratic views in the Tsarist colonial era in southern Kyrgyzstan {cite:wikipedia-toktogul-satylganov-en}.
+Ia lahir di desa Kushchusu di Lembah Kataman Tupo, di Khanat Khokent pada masa itu; saat ini, desa tersebut berada di bawah air Waduk Toktogol {cite:wikipedia-toktogul-satylganov-en}. Adapun infobox artikel Kyrgyz, menyebut Sasiq sebagai orang baik — tempat dia meninggal — dengan kepala tertunduk, bertentangan dengan artikel bahasa Inggris dan Rusia serta tiruan Ensiklopedia Soviet Besar {cite:wikipedia-toktogul-satylganov-ky} {cite:wikipedia-toktogul-satylganov-ru}. Selama era kolonial kekaisaran di Kirgizstan selatan, ia dikenal sebagai penyair dan komposer dengan pandangan demokratis {cite:wikipedia-toktogul-satylganov-en}.
 
-On the eve of the 1898 Andijan revolt led by the Sufi ishan Madali, Toktogul was harshly criticising the local Kyrgyz lords of the Ketmen-Töbö valley. His political foes accused him of taking part in the revolt — a false accusation, the English article states — and he was jailed and exiled to Siberia, to the village of Kuitun near Irkutsk, returning in 1905 {cite:wikipedia-toktogul-satylganov-en}.
+Menjelang Revolusi Andijan tahun 1898, yang dipimpin oleh Sufi Ishan Madali, Toktogul mengkritik keras bangsawan Kyrgyz di Lembah Katatomopo. Lawan politiknya menuduhnya ikut serta dalam revolusi—tuduhan palsu seperti yang disebutkan dalam artikel Inggris—sehingga ia dipenjara dan diasingkan ke Siberia, ke desa Koytun dekat Irkutsk, dan kembali pada tahun 1905 {cite:wikipedia-toktogul-satylganov-en}.
 
-## Soviet fame
+## Ketenaran Soviet
 
-His fame reached its height in the Soviet era, when the state promoted his works as those of a musician of the people and he was known across Kyrgyzstan simply as "Toktogul" {cite:wikipedia-toktogul-satylganov-en}. The distinction rested largely on his pre-revolutionary works, which Soviet reading interpreted as reflecting class struggle; modern interpretations suggest they had more to do with clan rivalries {cite:wikipedia-toktogul-satylganov-en}. He welcomed the revolution in song. He died on 17 February 1933 at Sasyk-Dzhiide {cite:wikipedia-toktogul-satylganov-en} {cite:wikipedia-toktogul-satylganov-ru}. His songs remain popular among Kyrgyz performers, and streets, parks and schools across the country bear his name {cite:wikipedia-toktogul-satylganov-en}.
+Ketenarannya mencapai puncaknya selama era Soviet, ketika negara mempromosikan karyanya sebagai musisi rakyat, dan ia dikenal di seluruh Kyrgyzstan hanya sebagai 'Toktogul' {cite:wikipedia-toktogul-satylganov-en}. Status ini didasarkan pada karya-karyanya sebelum revolusi, yang interpretasi Soviet ditafsirkan sebagai cerminan perjuangan kelas; interpretasi modern melihatnya lebih terkait dengan persaingan suku {cite:wikipedia-toktogul-satylganov-en}. Ia menyambut revolusi melalui lagu-lagunya. Ia meninggal pada 17 Februari 1933 di Sásig Jaida {cite:wikipedia-toktogul-satylganov-en} {cite:wikipedia-toktogul-satylganov-ru}. Lagu-lagunya tetap dicintai oleh para penampil Kirgizstan, dan jalanan, taman, serta sekolah di seluruh negeri dinamai dengan namanya {cite:wikipedia-toktogul-satylganov-en}.
 
 ## Faith
 
-No source read names Toktogul's religion or any school for him: none of the five articles carries a religion field, no text states an affiliation or an unbelief, and Wikidata has no religion value for him at all {cite:wikipedia-toktogul-satylganov-en} {cite:wikipedia-toktogul-satylganov-ru} {cite:wikidata-toktogul-satylganov}. The ishan Madali of the English article's narrative is another man, and the Soviet framing of Toktogul's songs as class-struggle verse is one interested tradition's interpretation, which attests neither belief nor unbelief. His faith segment is therefore recorded as unknown, unflagged.
+Tidak ada sumber yang dapat dibaca yang menyebut Toktogol atau doktrinnya sebagai agama: tidak ada dari lima artikel yang memuat bidang agama, tidak ada teks yang menyebutkan afiliasi atau ateisme, dan Wikidata sama sekali tidak memiliki nilai bagi agama {cite:wikipedia-toktogul-satylganov-en} {cite:wikipedia-toktogul-satylganov-ru} {cite:wikidata-toktogul-satylganov}. Adapun Ishan Madali yang disebutkan dalam artikel bahasa Inggris, dia adalah orang lain, dan cara Soviet membingkai lagu-lagu Toktogul sebagai puisi perjuangan kelas adalah interpretasi dari satu tradisi dengan minat, bukan sebagai iman maupun ketidakpercayaan. Oleh karena itu, doktrinnya dicatat sebagai "tidak diketahui" tanpa peringatan.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

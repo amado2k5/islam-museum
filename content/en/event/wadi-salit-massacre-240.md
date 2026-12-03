@@ -2,12 +2,13 @@
 id: event/wadi-salit-massacre-240
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/wadi-salit-massacre-240.md}
 ---
 ## Overview
-The battle of Wadi Salit, around 240 AH, in which the amir [[person/muhammad-i-andalusi|Muhammad ibn Abd al-Rahman]] met the people of [[place/tulaytula|Toledo]] and the two kings of Galicia and the Vascones whom they had called in to help. {cite:nafh-tib-maqqari p.386}
+Pertempuran Wadi Salit, sekitar tahun 240 H, di mana sang pangeran ikut serta [[person/muhammad-i-andalusi|Mohammed bin Abdulrahman]] Dia bertemu dengan orang-orang [[place/tulaytula|Toledo]] Raja-raja Galicia dan Vascón dipanggil untuk membantu. {cite:nafh-tib-maqqari p.386}
 
 ## What happened
-The people of Toledo had rebelled when the amir took command in 238 AH, and they called for the help of the lord of Galicia in 240 AH. {cite:nafh-tib-maqqari p.386 n.3}
+Rakyat Toledo memberontak ketika pangeran mengambil alih komando pada tahun 238 H, dan mereka meminta bantuan dari penguasa Galicia pada tahun 240 H. {cite:nafh-tib-maqqari p.386 n.3}
 
-The amir met them at Wadi Salit, where he had laid an ambush for them, and inflicted a defeat on them. The number of the dead from the people of Toledo and their allies reached twenty thousand, according to al-Maqqari. {cite:nafh-tib-maqqari p.386}
+Pangeran bertemu mereka di Lembah Salit, di mana ia menyergap dan mengalahkan mereka. Jumlah korban dari rakyat Toledo dan sekutunya mencapai dua puluh ribu, menurut catatan. {cite:nafh-tib-maqqari p.386}

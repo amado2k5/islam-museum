@@ -2,13 +2,13 @@
 id: person/hamdan-khoja
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamdan-khoja.md}
 ---
+## Ringkasan
+Hamdan bin Othman Khoja, berasal dari keluarga bergengsi, pengetahuan, dan partisipasi politik di negara Dey di Maroko, dan ia menulis tentang politik dan sistem {cite:mawsuat-a3lam-ulama-adaba p.551}.
 
-## Overview
-Hamdan ibn Uthman Khoja, from a family of standing, learning and political participation in the regency of the Dey in Morocco, and a writer on politics and administration. {cite:mawsuat-a3lam-ulama-adaba p.551}.
+## Sejarahnya
+Ensiklopedia menyebutkan bahwa ia lahir sekitar tahun 1128 H (1715 M) dan meninggal pada 1258 H (1842 M). {cite:mawsuat-a3lam-ulama-adaba p.551}.
 
-## His life
-The encyclopaedia states that he was born around 1128 AH (1715 CE) and died in 1258 AH (1842 CE). {cite:mawsuat-a3lam-ulama-adaba p.551}.
-
-The details of his posts and his works need an additional source.
+Rincian posisi dan tulisannya memerlukan sumber tambahan.

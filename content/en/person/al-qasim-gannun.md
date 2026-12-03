@@ -2,9 +2,10 @@
 id: person/al-qasim-gannun
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-qasim-gannun.md}
 ---
-## Overview
-Al-Qasim ibn Muhammad ibn al-Qasim ibn Idris, nicknamed Gannun, was one of the last Idrisid amirs of their second state in the countryside of Morocco; he died in 337 AH (948 CE). {cite:al-aalam v.5 p.181}
+## Ringkasan
+Al-Qasim ibn Muhammad ibn al-Qasim ibn Idris, yang dijuluki Kannon: salah satu sisa-sisa pangeran Idris di negara kedua mereka di pedesaan Marrakesh, meninggal pada tahun 337 H (948 M). {cite:al-aalam v.5 p.181}
 
-His seat was the fortress of Hajar al-Nasr; he took over the lands of the far Maghrib save the city of Fez, which held out against him, and his da'wa was for the Ubaydids (Fatimids). {cite:al-aalam v.5 p.181}
+Kediamannya berada di benteng Hajar al-Nasr, dan ia menguasai Maghreb kecuali kota Fez, yang menolak menyerangnya, dan panggilannya adalah kepada Ubaydid. {cite:al-aalam v.5 p.181}

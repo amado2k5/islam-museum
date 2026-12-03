@@ -2,16 +2,17 @@
 id: person/isa-ibn-yazid-al-aswad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/isa-ibn-yazid-al-aswad.md}
 ---
 
 ## Overview
-Isa ibn Yazid al-Aswad, a client of the Arabs, whom Ibn Khaldun describes as one of the leaders of the Kharijites. {cite:tarikh-ibn-khaldun-ibar}
+Isa ibn Yazid al-Aswad, salah satu agen Arab, yang oleh Ibn Khaldun disebut sebagai salah satu pemimpin Kharijit. {cite:tarikh-ibn-khaldun-ibar}
 
-## Sijilmasa
-About forty men of Meknes gathered around him, appointed him over them, and broke their obedience to the caliphs. They built the city of Sijilmasa in 140 AH, and all of Meknes entered their Safri doctrine. {cite:tarikh-ibn-khaldun-ibar}
+## Sigielmasa
+Sekitar empat puluh orang dari Maknes berkumpul di sekelilingnya, dengan matanya tertuju pada mereka, dan mereka membangkang kepada khalifah. Mereka membangun kota Sijilmasa pada tahun 140 H, dan seluruh Maknes bergabung dengan ajaran Safari mereka. {cite:tarikh-ibn-khaldun-ibar}
 
-## His last days
-Then they became angry with their amir and held many of his conduct against him. They bound him and put him on the top of a mountain until he died in 155 AH. {cite:tarikh-ibn-khaldun-ibar}
+## Hari-hari Terakhirnya
+Kemudian mereka marah kepada pangeran mereka dan menyalahkan banyak tindakannya terhadapnya. Mereka mengikatnya dan menempatkannya di puncak gunung sampai dia meninggal pada tahun 155 H. {cite:tarikh-ibn-khaldun-ibar}
 
-The conversion to the Gregorian calendar is derived, and no page number is given in the data; it needs an additional source. Note: the data classify his creed as Ibadi, while Ibn Khaldun says Safri; this needs review.
+Konversi ke kalender Gregorian diturunkan, dan tidak ada nomor halaman yang disebutkan dalam data; diperlukan sumber tambahan. Catatan: Data mengklasifikasikan kredonya sebagai devosi, sementara Ibn Khaldun mengatakan Safari; ini perlu ditinjau kembali.

@@ -1,12 +1,13 @@
 ---
-id: "event/ibn-kayyala-is-struck-down-at-dhamar-in-rabi-i-299-ah"
+id: event/ibn-kayyala-is-struck-down-at-dhamar-in-rabi-i-299-ah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-kayyala-is-struck-down-at-dhamar-in-rabi-i-299-ah.md}
 ---
 
 ## Overview
-Ibn Kayyala is struck down at Dhamar on Tuesday, ten nights into Rabi' I 299 AH. Asad holds the city, sends his governors to the districts and stays at Dhamar.
+Ibn Kayali tewas di Dhamar pada hari Selasa, sepuluh malam setelah Rabi' al-Awwal tahun 299 H. Al-Assad menguasai kota itu, mengirim para penguasanya ke wilayah-wilayah tersebut, dan tinggal di Dhamar.
 
 ## Detail
-The book uses the passive 'was struck' for Ibn Kayyala at Dhamar on Tuesday, ten nights into Rabi' I 299 AH. The word can mean killed or wounded, and the same sentence carries an invocation against him that this museum does not reproduce. Asad stays in the city, sends his governors to the districts and remains at Dhamar. The same page says Sanaa was empty during this period and that the judge Abd al-Ala ibn Muhammad came to hold the preaching and the prayers.
+Buku ini menggunakan frasa negatif 'dipukul' oleh Ibn Kayyali di Dhamar pada hari Selasa, sepuluh malam setelah Rabi' al-Awwal 299 H. Kata tersebut bisa berarti tewas atau terluka, dan kalimat yang sama membawa surat panggilan terhadapnya yang tidak diulang oleh museum ini. Asad tetap tinggal di Madinah, mengirim penguasanya ke wilayah-wilayah, dan tinggal di Dhamar. Halaman yang sama menyatakan Sana'a kosong selama periode ini dan bahwa Hakim Abdul Alaa bin Muhammad datang untuk memimpin khotbah dan doa.

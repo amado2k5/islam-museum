@@ -2,11 +2,12 @@
 id: concept/asma-yawm-al-qiyama
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-yawm-al-qiyama.md}
 ---
 
 ## Overview
-The Day of Resurrection carries many names in the Qur'an and Sunnah, each naming a face of it {cite:tafsir-ibn-kathir}.
+Pada Hari Penghakiman, banyak nama disebutkan dalam Al-Qur'an dan Sunnah, masing-masing menyebut wajahnya sendiri. {cite:tafsir-ibn-kathir}.
 
-## The Qur'anic names
-Among them: yawm al-qiyama [[passage/quran-2-85|the first mention]], yawm al-din [[passage/quran-1-4|Master of the day of religion]], yawm al-fasl [[passage/quran-37-21|the day of sorting]], yawm al-talaq [[passage/quran-40-15|the day of meeting]], yawm al-taghabun [[passage/quran-64-9|the day of mutual loss]], yawm al-hasra [[passage/quran-19-39|the day of remorse]], yawm al-jam' [[passage/quran-64-9|the day of gathering]], yawm al-wa'id [[passage/quran-50-20|the day of the threat]]. And the names born of its terror: al-Haqqa, al-Qari'a, al-Sakhkha, al-Ghashiya, al-Azifa and al-Waqi'a {cite:tafsir-ibn-kathir} {cite:mufhim-qurtubi-v7} {cite:tafsir-jalalayn-dar-al-marifa-uthmani}.
+## Nama-nama Al-Qur'an
+Di antaranya: Hari Nilai [[passage/quran-2-85|Pria pertama]], Hari Penghakiman [[passage/quran-1-4|Sayyid Yawm al-Din]], hari semester [[passage/quran-37-21|Hari penyortiran]], hari perceraian [[passage/quran-40-15|Hari pertemuan]], hari Tagabon [[passage/quran-64-9|Hari Kehilangan Bersama]], hari penyesalan [[passage/quran-19-39|Hari Penyesalan]], Hari Kecantikan' [[passage/quran-64-9|Hari Pertemuan]], hari anak laki-laki [[passage/quran-50-20|Hari Ancaman]]. Nama-nama yang melahirkan yang paling menakutkan adalah: Al-Haqqa, Al-Qir'a, Al-Sakha, Al-Ghishayyah, Al-Aziza, dan Al-Waqiyah {cite:tafsir-ibn-kathir} {cite:mufhim-qurtubi-v7} {cite:tafsir-jalalayn-dar-al-marifa-uthmani}.

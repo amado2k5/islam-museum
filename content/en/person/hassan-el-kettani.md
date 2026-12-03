@@ -2,16 +2,17 @@
 id: person/hassan-el-kettani
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hassan-el-kettani.md}
 ---
-## Summary
+## Ringkasan
 
-# Hassan El Kettani
+# Hassan Al-Kettani
 
-**Mohamed Hassan Echerif El Kettani** is a Moroccan Muslim scholar and jurist. He was born at Salé on 16 August 1972 into the Kettani family, long rooted in Morocco's religious scholarship, and spent parts of his childhood in Boston, Dhahran and the Hijaz, where his father, the engineer and historian Ali Kettani, worked. He studied with Moroccan scholars including Muhammad Abu Khubza, Abdullah al-Ghumari and Abd al-Aziz al-Ghumari, and with scholars outside Morocco, among them Muhammad ibn al-Uthaymin and Abdul Qader Arnaoot; he took a master's degree in fiqh and its principles at Al al-Bayt University in Jordan and a doctorate in usul al-fiqh {cite:wikipedia-hassan-el-kettani-en} {cite:wikipedia-hassan-el-kettani-ar}.
+**Mohamed Hassan Ashraf Al-Kattani** adalah seorang ulama dan ahli hukum Muslim Maroko. Ia lahir di Salé pada 16 Agustus 1972, dalam keluarga Kettani, yang telah lama berakar dalam pengetahuan agama Maroko. Ia menghabiskan sebagian masa kecilnya di Boston, Dhahran, dan Hijaz, tempat ayahnya, insinyur dan sejarawan Ali Kattani, bekerja. Ia belajar dengan ulama Maroko termasuk Muhammad Abu Khubza, Abdullah Al-Ghoumari, dan Abdul Aziz Al-Ghumari, serta dengan cendekiawan di luar Maroko, termasuk Muhammad ibn Uthaymeen dan Abdelkader Arnot; ia meraih gelar master dalam bidang hukum dan prinsip-prinsipnya dari Universitas Al-Bayt di Yordania serta gelar PhD dalam bidang hukum {cite:wikipedia-hassan-el-kettani-en} {cite:wikipedia-hassan-el-kettani-ar}.
 
-He taught and preached in Salé and Rabat. On 18 February 2003 he was arrested, and in September 2003 he was sentenced to twenty years in prison in connection with the Casablanca bombings, accused of being an ideological leader of the Salafia Jihadia current. He denied the charges and maintained that his conviction was politically motivated; human rights groups criticised the trial. In prison he joined hunger strikes in 2005 and 2010, continuing the 2010 strike longer than the other detainees {cite:wikipedia-hassan-el-kettani-en}.
+Ia belajar berkhotbah di Salé dan Rabat. Pada 18 Februari 2003, ia ditangkap, dan pada September 2003 ia dijatuhi hukuman dua puluh tahun penjara terkait pengeboman Casablanca, dituduh sebagai pemimpin ideologis gerakan jihadis Salafi. Ia membantah tuduhan tersebut dan menegaskan bahwa vonisnya bermotif politik; organisasi hak asasi manusia mengkritik persidangan tersebut. Ia bergabung dalam mogok makan di penjara pada tahun 2005 dan 2010, dan melanjutkan mogok tahun 2010 lebih lama daripada tahanan lainnya {cite:wikipedia-hassan-el-kettani-en}.
 
-On 5 February 2012 King Mohammed VI pardoned Kettani together with other Islamist prisoners. Since his release he has denounced extremism and violence and distanced himself from the Moroccan branch of Ansar al-Sharia; in May 2012 he was deported from Tunisia on arrival, together with another Islamist, despite having been invited by Tunisian Islamists {cite:wikipedia-hassan-el-kettani-en} {cite:wikipedia-hassan-el-kettani-fr}.
+Pada 5 Februari 2012, Raja Mohammed VI mengampuni Kettani bersama tahanan Islamis lainnya. Sejak dibebaskan, ia mengutuk ekstremisme dan kekerasan serta menjauhkan diri dari cabang Maroko dari gerakan Ansar al-Sharia; pada Mei 2012, ia dideportasi dari Tunisia saat tiba bersama Islamis lain, meskipun diundang oleh Islamis Tunisia {cite:wikipedia-hassan-el-kettani-en} {cite:wikipedia-hassan-el-kettani-fr}.
 
-The Arabic article lists many works by him, among them a comparative study of the fiqh of the hadith master Ahmad ibn al-Siddiq al-Ghumari (the subject of his master's thesis), a description of Ibn Hazm's al-Muhalla, works on usury, on the excuse of ignorance, and on the Najdi da'wa, together with long recorded commentaries on works of fiqh and creed {cite:wikipedia-hassan-el-kettani-ar}.
+Artikel berbahasa Arab tersebut mencantumkan banyak karyanya, termasuk studi komparatif tentang yurisprudensi profesor hadis Ahmad ibn al-Siddiq al-Ghumri (subjek tesis masternya), deskripsi tentang buku Ibn Hazim Al-Mahalla, Acts of Usury, the Cause of Ignorance, dan Najdi Da'wah, bersama dengan komentar lama yang tercatat tentang fiqhtur dan kredo {cite:wikipedia-hassan-el-kettani-ar}.

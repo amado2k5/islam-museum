@@ -2,12 +2,12 @@
 id: person/shamardal-ibn-shurayk
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shamardal-ibn-shurayk.md}
 ---
-## Overview
-Shamardal ibn Shurayk ibn Abd al-Malik ibn Tha'laba, a poet of the Banu Yarbu'. The source describes him as one of the Kharijites and one of the poets of valour (hamasa) {cite:mawsuat-a3lam-ulama-adaba}.
+## Ringkasan
+Al-Shamardal ibn Sharik ibn Abd al-Malik ibn Tha'labah, seorang penyair dari Banu Yarbu'. Sumber menggambarkannya sebagai salah satu Kharijit dan penyair yang antusias. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Dates
-The encyclopedia gives his death as 100 AH (about 718 CE). The date in the data is recorded as a commonly transmitted report {cite:mawsuat-a3lam-ulama-adaba p.196}.
+Ensiklopedia menyebutkan kematiannya pada tahun 100 H (sekitar 718 M), dan tanggalnya tercatat dalam data sebagai narasi yang disiarkan secara luas. {cite:mawsuat-a3lam-ulama-adaba p.196}
 
-The entry needs an additional source for the date of death.
+Butuh sumber tambahan.

@@ -2,41 +2,42 @@
 id: person/michael-milo
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/michael-milo.md}
 ---
-## Summary
-Michael Milo is a Canadian children's-media producer based in Edmonton, Alberta. He is the founder and CEO of Muslim Kids TV, a streaming platform of Islamic cartoons and educational content for children, which he founded with his wife Flordeliza Dayrit, its co-founder and chief operating officer. {cite:salaamgateway-muslim-kids-tv-2021} {cite:hartley-muslim-kids-2026}
+## Ringkasan
+Michael Mello adalah produser media anak-anak asal Kanada yang berbasis di Edmonton, Alberta. Ia adalah pendiri dan CEO Muslim Kids TV, sebuah platform yang mengkhususkan diri pada kartun Islam dan konten edukasi untuk anak-anak. Ia mendirikannya bersama istrinya, Flordeliza Dairet, yang ikut mendirikannya dan menjabat sebagai Chief Operating Officer. {cite:salaamgateway-muslim-kids-tv-2021} {cite:hartley-muslim-kids-2026}
 
-The platform became known as one of the first streaming services built for Muslim children; Salaam Gateway reported in 2021 that its viewership extended to over 60 countries and that it had raised $1.2 million in pre-seed funding since it started in 2014. {cite:salaamgateway-muslim-kids-tv-2021}
+Platform ini dikenal sebagai salah satu platform siaran pertama yang didedikasikan untuk anak-anak Muslim. Pada tahun 2021, Salam Gateway melaporkan bahwa penontonnya berada di lebih dari enam puluh negara dan telah mengumpulkan dana awal sebesar $1,2 juta sejak peluncurannya pada 2014. {cite:salaamgateway-muslim-kids-tv-2021}
 
-## Conversion and the start of the work
-Richard Hartley's 2026 feature reports that Milo and Dayrit each converted to Islam independently in 1995 and married the following year, and that their experience of discovering their new faith shaped the direction of their later work. {cite:hartley-muslim-kids-2026}
+## Konversi ke Islam dan Awal Pekerjaan
+Artikel Richard Hartley (2026) menyebutkan bahwa Milo dan Dairet masing-masing secara independen memeluk Islam pada tahun 1995, lalu menikah tahun berikutnya, dan pengalaman mereka menemukan agama baru menjadi panduan bagi pekerjaan mereka selanjutnya. {cite:hartley-muslim-kids-2026}
 
-According to the same feature, Muslim Kids TV began as educational and entertaining content the couple made for their own children, then evolved into a wider mission to create stories in which Muslim children could see themselves reflected; Milo says: "We've been making content for kids for close to 20 years, and we knew that Muslim kids are really underrepresented." {cite:hartley-muslim-kids-2026}
+Menurut artikel yang sama, Muslim Kids TV dimulai dengan konten edukasi dan hiburan yang dibuat oleh pasangan untuk anak-anak mereka, kemudian berkembang menjadi proyek yang lebih luas yang bertujuan membuat anak-anak Muslim melihat diri mereka dalam cerita yang mereka tonton. Milo berkata: "Kami telah membuat konten untuk anak-anak selama hampir dua puluh tahun, dan kami tahu bahwa anak-anak Muslim sangat kurang terwakili." {cite:hartley-muslim-kids-2026}
 
-The sources date the beginning differently, and the difference is recorded rather than harmonised: Hartley dates the couple's founding of the platform to nearly two decades before 2026, and the platform channel's oldest uploads (the "Hurray for Baba Ali" series) are dated by YouTube to about 17 years before the check date, while Salaam Gateway dates the platform's start to 2014 in the context of its funding and growth as a streaming service. {cite:hartley-muslim-kids-2026} {cite:youtube-muslim-kids-tv} {cite:salaamgateway-muslim-kids-tv-2021}
+Pada tanggal mulai, perbedaan antara kedua sumber tetap sebagai berikut: Hartley mencatat pasangan ini mendirikan platform sekitar dua dekade sebelum 2026, klip tertua dari saluran YouTube platform (seri "Cheers to Baba Ali") sekitar tujuh belas tahun sebelum verifikasi, sementara laporan Salam Gateway mencatat peluncuran platform pada 2014 dalam konteks pendanaan dan pertumbuhan sebagai layanan streaming. {cite:hartley-muslim-kids-2026} {cite:youtube-muslim-kids-tv} {cite:salaamgateway-muslim-kids-tv-2021}
 
-## The Muslim Kids TV platform
-The platform launched as a start-up at the University of Alberta's TEC Edmonton technology accelerator, using crowdfunding as well as federal government support, and its library holds over 10,000 videos, games, e-books and DIY items, alongside three linear streaming channels for pre-school, school-age and tween audiences. {cite:salaamgateway-muslim-kids-tv-2021}
+## Platform TV Muslim Kids
+Platform ini diluncurkan sebagai startup di Tech Edmonton Accelerator di University of Alberta, didanai oleh crowdfunding dan dukungan pemerintah federal. Perpustakaannya mencakup lebih dari sepuluh ribu materi termasuk klip, permainan, e-book, dan konten sastra, selain tiga saluran siaran linear untuk prasekolah, sekolah, dan remaja. {cite:salaamgateway-muslim-kids-tv-2021}
 
-The platform produces 42 percent of its content itself and acquires the rest; it is available as an app on the major smart-TV platforms, including Apple TV, Android TV, Amazon Fire TV, Roku, Samsung and LG, and it entered the Indonesian market in March 2021 through partnerships with the country's largest mobile providers and mobile wallets. {cite:salaamgateway-muslim-kids-tv-2021}
+Platform ini memproduksi 42 persen kontennya sendiri dan memiliki sisanya. Platform ini tersedia di platform smart TV utama, termasuk Apple TV, Android TV, Amazon Fire TV, Roku, Samsung, dan LG. Platform ini memasuki pasar Indonesia pada Maret 2021 melalui kemitraan dengan perusahaan telekomunikasi besar dan dompet elektronik di sana. {cite:salaamgateway-muslim-kids-tv-2021}
 
-The platform's YouTube channel (@muslimkidstvofficial) describes itself as "the first Kids Islamic Cartoon and educational Channel on Internet" — the channel's own description of itself — and publishes Islamic cartoons, songs and stories for children, linking the platform's website. The founder's channel harvest recorded 140,000 subscribers for the channel, a platform figure dated to the check day (24 October 2026), not a fixed fact. {cite:youtube-muslim-kids-tv}
+Saluran YouTube platform tersebut (@muslimkidstvofficial) menggambarkan dirinya sebagai "saluran kartun Islam pertama untuk anak-anak di internet," yang merupakan deskripsi diri saluran tersebut. Saluran ini menerbitkan kartun, lagu, dan cerita Islam untuk anak-anak, serta menautkan ke situs web platform. Jumlah saluran pendiri mencatat 140.000 pelanggan, jumlah platform yang diverifikasi (24 Oktober 2026), yang bukan fakta tetap. {cite:youtube-muslim-kids-tv}
 
-## The film Time Hoppers
-Milo co-created with Dayrit the animated feature Time Hoppers: The Silk Road, in which four children travel back in time to the medieval Islamic world and meet scholars such as al-Khwarizmi, Ibn al-Haytham, Maryam al-Astrulabi and Mansa Musa. {cite:hartley-muslim-kids-2026}
+## The film 'Time Hoppers'
+Milo ikut menciptakan film animasi berdurasi panjang Time Hoppers: The Silk Road, di mana empat anak melakukan perjalanan waktu ke dunia Islam pada Abad Pertengahan, di mana mereka bertemu dengan ulama seperti Al-Khwarizmi, Ibn al-Haytham, Maryam al-Astralabi, dan Mansa Musa. {cite:hartley-muslim-kids-2026}
 
-The project began as an ebook, then expanded into a game and an unreleased television series before becoming a feature film. Hartley reports that the film was released in the United States in 660 theatres with more than 35,000 tickets sold, that its UK run expanded from 200 theatres to 299, and that the team is working on a sequel. {cite:hartley-muslim-kids-2026}
+Proyek ini dimulai sebagai e-book, kemudian berkembang menjadi sebuah game, dan kemudian menjadi serial televisi yang tidak pernah tayang sebelum menjadi film. Hartley menyebutkan bahwa film ini diputar di Amerika Serikat di 660 bioskop dan terjual lebih dari 35.000 tiket, memperluas penayangannya di Inggris dari 200 bioskop menjadi 299 bioskop, dan tim sedang mengerjakan bagian kedua. {cite:hartley-muslim-kids-2026}
 
-## Positions and reception
-This section reports positions as carried by the sources; it is not the museum's verdict on them.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
 
-Milo states the platform's ambition in his words to Salaam Gateway: "We want to be the Disney of the Muslim world." Dayrit holds that stories in which children are the heroes give Muslim children a sense of belonging and of wider possibility, and the couple stresses that the film was not made exclusively for Muslim audiences but for the rest of the world to enjoy as well. {cite:salaamgateway-muslim-kids-tv-2021} {cite:hartley-muslim-kids-2026}
+Milo menyatakan tujuan platform ini dengan mengatakan kepada Salam Gateway: "Kami ingin menjadi Disney di dunia Islam." Diarrit percaya bahwa cerita yang menampilkan anak-anak memberikan anak-anak Muslim rasa memiliki dan potensi yang lebih luas, dan pasangan ini menegaskan bahwa film ini tidak hanya dibuat untuk penonton Muslim tetapi juga untuk dinikmati oleh seluruh dunia. {cite:salaamgateway-muslim-kids-tv-2021} {cite:hartley-muslim-kids-2026}
 
-## Reach and audience
-The sources describe the platform as a category leader in Muslim children's media, and Canada's national public broadcaster (the CBC) approached it to place CBC content on the platform. Audience figures remain dated platform figures from their sources: viewership in over 60 countries and $1.2 million in pre-seed funding in the 2021 report, and 140,000 YouTube subscribers in the founder's harvest of 24 October 2026. {cite:salaamgateway-muslim-kids-tv-2021} {cite:youtube-muslim-kids-tv}
+## Dampak dan Audiens
+Sumber menggambarkan platform ini sebagai pemimpin dalam kategorinya di media anak-anak Muslim, dan Canadian Broadcasting Corporation (CBC) menghubunginya untuk menempatkan kontennya di platform tersebut. Angka audiens tetap seperti platform yang sudah ditentukan oleh sumbernya: penonton di lebih dari enam puluh negara, dana pendiri sebesar $1,2 juta menurut laporan tahun 2021, dan 140.000 pelanggan saluran YouTube menurut perhitungan pendiri per 24 Oktober 2026. {cite:salaamgateway-muslim-kids-tv-2021} {cite:youtube-muslim-kids-tv}
 
-## References
-- Muslim Kids TV's official YouTube channel (@muslimkidstvofficial), checked 24 October 2026.
-- Salaam Gateway, "'We want to be the Disney of the Muslim world'" (18 June 2021).
-- Richard Hartley, "'Muslim kids are really underrepresented'" (April 2026).
+## Referensi
+- Saluran YouTube resmi 'Muslim Kids TV' (@muslimkidstvofficial), diverifikasi pada 24 Oktober 2026.
+- Laporan Peace Gateway: "Kami Ingin Menjadi Disney di Dunia Islam" (18 Juni 2021).
+- Artikel Richard Hartley: "Anak-anak Muslim Sangat Kurang Terwakili" (April 2026).

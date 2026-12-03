@@ -2,10 +2,11 @@
 id: place/moscow
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/moscow.md}
 ---
 ## Overview
-Moscow is the capital city of Russia, recorded by the German Archaeological Institute as a populated place under its German name Moskau. {cite:idai-gazetteer 2091741}
+Moskow adalah ibu kota Rusia, dan Institut Arkeologi Jerman telah mendaftarkannya sebagai tempat berpenduduk dengan nama Jerman, Moskow. {cite:idai-gazetteer 2091741}
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2091741 with the preferred name «Moskau», classed as a populated place; its parent in the hierarchy is the administrative unit Russia. Among the names it records are «Moscow» (English), «Moskva», «Moscou» (French), «Moscú» (Spanish), «Mosca» (Italian), «Москва» (Ukrainian) and «موسكو» (Arabic). It links the place to GeoNames no. 524901, to a GND record and to Arachne and Zenon thesaurus identifiers. {cite:idai-gazetteer 2091741}
+iDAI.gazetteer dari Institut Arkeologi Jerman mencantumkan tempat ini dengan nomor 2091741 dengan nama pilihan 'Moskau,' yang diklasifikasikan sebagai tempat berpenghuni; induknya dalam hierarki adalah unit administratif Rusia. Di antara nama-nama yang dicatatnya adalah 'Moscow' (dalam bahasa Inggris), 'Moskva,' 'Moscow' (dalam bahasa Prancis), 'Moscow' (dalam bahasa Spanyol), 'Moska' (dalam bahasa Italia), 'Москва' (dalam bahasa Ukraina), dan 'Moscow' (dalam bahasa Arab). Tempat ini terkait dengan nama geografis 524901, register GND, dan pengenal kode Arakne dan Xenon. {cite:idai-gazetteer 2091741}

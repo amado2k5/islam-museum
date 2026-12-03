@@ -1,12 +1,12 @@
 ---
 id: concept/al-qumur
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/al-qumur.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-qumur.md}
 ---
-## How it occurs
-According to the Canon, the qumur can arise from a dominant light and whiteness, as when one stares at snow for a long time. One no longer sees objects, or sees them up close but not from afar, due to the weakness of the mind; the colors seem covered with white. {cite:canon-ibn-sina-print-v2 p.216}
-## Its treatment
-The author prescribes keeping the gaze fixed on green and azure colors and suspending black objects in front of the eyes. He also mentions fomentations and eye drops for the eye, the opening of the eye to vapor, or fomentations by known means (the names of remedies, vapors, fomentations, and eye drops are not reproduced). {cite:canon-ibn-sina-print-v2 p.216}
+## Bagaimana itu bisa terjadi?
+Menurut hukum, bulan dapat muncul dari cahaya putih dominan, sama seperti ketika seseorang menatap salju dalam waktu lama. Seseorang tidak lagi bisa melihat sesuatu, atau melihatnya dari dekat dan bukan dari kejauhan, karena kelemahan mental; warna-warna tampak tertutup putih. {cite:canon-ibn-sina-print-v2 p.216}
+## Memprosesnya
+Penulis menyarankan agar pandangan tetap tertuju pada warna hijau dan biru serta menggantung objek hitam di depan mata. Ia juga menyebutkan stimulasi dan tetes mata untuk mata, atau membuka mata dengan uap, atau stimulasi dengan cara yang diketahui (nama pengobatan, uap, provokasi, dan tetes mata tidak tersedia). {cite:canon-ibn-sina-print-v2 p.216}

@@ -2,13 +2,14 @@
 id: event/asad-khurasan-rule
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/asad-khurasan-rule.md}
 ---
 ## Overview
-The report covers the governorship of [[person/asad-ibn-abdallah-al-qasri|Asad ibn Abd Allah]] over Khurasan in the Umayyad period. {cite:futuh-buldan-maarif-1407}
+Laporan ini mencakup periode putusan [[person/asad-ibn-abdallah-al-qasri|Asad bin Abdullah]] di atas Khorasan selama periode Umayyah. {cite:futuh-buldan-maarif-1407}
 
-## Accounts of the governorship
-Asad came to Samarkand and appointed al-Hasan ibn Abi al-Mumarrita over it. The Turks used to raid Samarkand, and al-Hasan would flee and they would not catch up with him. The report says that he cursed them in his sermon, and the people of Samarkand answered him mockingly. Asad raided the mountains of Nimrud, and Ghurud made peace with him and became a Muslim; then he raided al-Khatt. He ordered the building of a city at [[place/balkh|Balkh]] and the moving of the registers there. He could achieve nothing in al-Khatt, and the people suffered harm and hunger.
+## Akun Gubernur
+Al-Assad datang ke Samarkand dan menunjuk Al-Hasan ibn Abi Al-Mumartah sebagai atasan mereka. Orang Turki menyerang Samarkand, dan Al-Hasan melarikan diri tetapi tidak bergabung dengannya. Narasi mengatakan ia mengutuk mereka dalam khotbahnya, yang dibalas oleh rakyat Samarkand dengan sarkasme. Al-Asad menyerang pegunungan Nimrud, berdamai dengannya, dan menjadi Muslim; kemudian ia menyerang Al-Khat. Ia memerintahkan pembangunan sebuah kota di [[place/balkh|Balkh]] Dia memindahkan catatan itu ke sana. Dia tidak bisa mencapai apa pun di jalur itu, dan orang-orang mengalami kerugian dan kelaparan.
 
-## Nasr ibn Sayyar
-Word of something said about [[person/nasr-ibn-sayyar|Nasr ibn Sayyar]] reached Asad, and he struck him and sent him to Khalid. Then Asad left Khurasan and left as his deputy [[person/al-hakam-ibn-awana|al-Hakam ibn Awana]] al-Kalbi. {cite:futuh-buldan-maarif-1407}
+## Nasr bin Sayyar
+Berita tentang sesuatu yang dikatakan tentang dirinya [[person/nasr-ibn-sayyar|Nasr bin Sayyar]] Ia sampai ke Asad, memukulnya, dan mengirimnya kepada Khalid. Kemudian Asad meninggalkan Khorasan dan wakilnya [[person/al-hakam-ibn-awana|Al-Hakam ibn Awana]] Al-Kalbi. {cite:futuh-buldan-maarif-1407}

@@ -2,10 +2,11 @@
 id: person/bujayr-ibn-zuhayr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bujayr-ibn-zuhayr.md}
 ---
 ## Overview
-[[person/bujayr-ibn-zuhayr|Bujayr ibn Zuhayr]] ibn Abi Sulma al-Muzani, the poet, brother of the famous poet [[person/kab-ibn-zuhayr|Ka'b ibn Zuhayr]]. Ibn Hajar says he "embraced Islam before his brother"; the details are in Ka'b's entry. {cite:ibn-hajar-isaba p.132}
+[[person/bujayr-ibn-zuhayr|Boujir bin Zuhair]] Ibn Abi Sulma al-Muzzani, penyair dan saudara dari penyair terkenal tersebut [[person/kab-ibn-zuhayr|Ka'b bin Zuhair]]. Ibn Hajar mengatakan ia "memeluk Islam sebelum saudaranya"; rincian ditemukan di pintu masuk Ka'b. {cite:ibn-hajar-isaba p.132}
 
-## The day of the conquest
-Ibn Ishaq recites for him verses on [[event/conquest-of-mecca|the conquest of Mecca]], in which he mentions the fighting of his people and that they gave the Prophet covenants of sincere goodwill, and that they came upon Mecca with a thousand of Sulaym and a thousand of the Banu Uthman. {cite:ibn-hajar-isaba p.132} (We do not reproduce the text of the verses here; see the printed text.)
+## Hari Kemenangan
+Ibn Ishaq menceritakan bait-bait kepadanya tentang [[event/conquest-of-mecca|Penaklukan Mekah]], di mana disebutkan bahwa kaumnya bertempur dan memberikan janji niat tulus kepada Nabi, dan mereka datang ke Mekah dengan seribu Salim dan seribu dari Banu Uthman. {cite:ibn-hajar-isaba p.132} (Kami tidak mereproduksi teks ayat-ayat di sini; lihat teks cetak.) 

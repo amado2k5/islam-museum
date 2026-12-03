@@ -2,10 +2,11 @@
 id: person/qutb-al-din-al-qastallani
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qutb-al-din-al-qastallani.md}
 ---
-## Summary
-Qutb al-Din al-Qastallani, the imam — Egyptian then Meccan — studied Shafi'i fiqh, gave fatwas, and travelled in 649, hearing hadith at Baghdad, Egypt, Syria and the Jazira. He was one who combined learning and practice, dignity and scrupulosity. {cite:shadharat-dhahab p. 695-696}
+## Ringkasan
+Qutb al-Din al-Qastalani, imam Mesir yang saat itu berada di Mekah, mempelajari fiqhisme Shafi'i, mengeluarkan fatwa, dan melakukan perjalanan pada tahun 649, di mana ia mendengarkan hadits di Baghdad, Mesir, Suriah, dan Al-Jazira. Ia menggabungkan pengetahuan dan praktik, martabat, dan ketelitian. {cite:shadharat-dhahab p. 695-696}
 
-## Against Ibn Sab'in
-There was enmity between him and Ibn Sab'in, and he denounced at Mecca much of the man's conduct; he composed a work on the sect that follows Ibn Sab'in's way, beginning with al-Hallaj and ending with al-'Afif al-Tilimsani. He was a refuge for the poor and the arriving, kind and helpful to them; he was called away from Mecca, and the shaykhate of the Kamiliyya dar al-hadith at Cairo was conferred on him. {cite:shadharat-dhahab p. 695-696}
+## Melawan tujuh puluh putra
+Ada permusuhan antara dia dan Ibn Sab'in, dan dia mengutuk banyak tindakan pria itu di Mekah; dia menulis karya tentang sekte yang mengikuti jejak Ibn Sab'in, dimulai dengan Al-Hallaj dan berakhir dengan Al-Afif al-Tlemsani. Dia menjadi tempat perlindungan bagi orang miskin dan pendatang baru, baik hati dan membantu mereka; dia diundang jauh dari Mekah dan memberinya gelar sheikh penuh di Dar al-Hadith di Kairo. {cite:shadharat-dhahab p. 695-696}

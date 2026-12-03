@@ -2,23 +2,18 @@
 id: building/tomb-of-salar-and-sangar
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/yeomans-islamic-cairo-2006, pp. 145-148"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/tomb-of-salar-and-sangar.md}
 ---
-## Overview
-The khanqah-madrasa of the amir [[person/sanjar-al-jawli|Sanjar al-Jawli]] (1303-1304) stands near the [[building/masjid-ibn-tulun|Mosque of Ibn Tulun]], beside Salar's palace on the site of the old barracks, a monument to the memory of two friends, Sanjar and Salar. {cite:yeomans-islamic-cairo-2006 p.145} The two were lifelong friends who held the highest offices; Sanjar avoided the intrigues that brought Salar down, and when Salar starved to death in al-Nasir Muhammad's prison he was buried here; Sanjar went on to govern Gaza and later Hama and died in 1344. {cite:yeomans-islamic-cairo-2006 p.145}
+## Ringkasan
+Khanqah dan Sekolah Pangeran [[person/sanjar-al-jawli|Penyanyi al-Jawali]] (1303-1304 M) dekat [[building/masjid-ibn-tulun|Masjid Ibn Tulun]] Di sebelah Istana Salar di lokasi barak tua, terdapat monumen yang memperingati dua sahabat: Sanjar dan Salar. {cite:yeomans-islamic-cairo-2006 p.145} Kedua pangeran itu adalah sahabat seumur hidup dan memegang posisi tertinggi. Sanjar menghindari intrik yang menjatuhkan Salar. Ketika Salar meninggal karena kelaparan di penjara Al-Nasir Muhammad, ia dimakamkan di sini. Sanjar menjadi gubernur Gaza, kemudian Hama, dan meninggal pada tahun 1344 M. {cite:yeomans-islamic-cairo-2006 p.145}
 
-## Exterior
-The plain front is relieved only by six iron-grilled windows on the upper storey; above the roof rise two ribbed brick domes of unequal size on one axis behind a tall mabkhara minaret, forms that, as Hillenbrand observes, give little hint of a madrasa and khanqah. {cite:yeomans-islamic-cairo-2006 p.145} The drums are polygons of twenty-four and twenty sides, each face pierced with a keel-arched window, with a stucco Naskhi band under each dome's rim. {cite:yeomans-islamic-cairo-2006 p.145} The three-tier minaret, rectangular, octagonal and cylindrical, has double lights and oculi in trilobed arches on muqarnas sills. {cite:yeomans-islamic-cairo-2006 p.145} {cite:yeomans-islamic-cairo-2006 p.146}
+## Tampaknya
+Fasadnya sederhana, hanya dipotong oleh enam jendela dengan jendela besi di lantai atas, dan di atas atap terdapat dua kubah bata berusuk yang tidak seimbang pada satu sumbu di belakang menara dupa tinggi. Hillebrand mencatat bahwa bentuk-bentuk ini tidak menunjukkan fungsi bangunan sebagai sekolah atau khanqah. {cite:yeomans-islamic-cairo-2006 p.145} Leher dua kubah berbentuk poligonal, satu dengan dua puluh empat sisi dan satu lagi dua puluh sisi, masing-masing sisi memiliki jendela dengan lengkungan patah, dan di bawah tepi setiap kubah terdapat pita Naskh plester. {cite:yeomans-islamic-cairo-2006 p.145} Menara berbentuk segitiga: persegi panjang, segi delapan, dan silinder; yang pertama memiliki jendela ganda dan disetrika dalam lengkungan bertiga di ambang muqarnas. {cite:yeomans-islamic-cairo-2006 p.145} {cite:yeomans-islamic-cairo-2006 p.146}
 
 ## Interior
-Built on a steep slope, its plan is asymmetrical and works on several levels: steps lead to one vestibule and then another giving onto the madrasa and the tombs. {cite:yeomans-islamic-cairo-2006 p.146} {cite:yeomans-islamic-cairo-2006 p.147} The madrasa is a roofed court with a small iwan and cells, and a large vaulted iwan to the east forms the prayer hall. {cite:yeomans-islamic-cairo-2006 p.147} A long corridor leads to a small domed tomb chamber with the earliest stone dome built in Cairo, and on its left an arcade looks onto a court through finely carved stone screens, evidence with the dome of growing skill in stone cutting. {cite:yeomans-islamic-cairo-2006 p.147} The two mausolea are domed cubes on three tiers of muqarnas squinches; Salar's is the larger and richer, and each has an ornate mihrab. {cite:yeomans-islamic-cairo-2006 p.147}
+Bangunan ini dibangun di medan curam, dengan denah asimetris di setiap tingkat, dengan tangga menuju koridor, lalu tangga lain menuju sekolah dan dua kubah. {cite:yeomans-islamic-cairo-2006 p.146} {cite:yeomans-islamic-cairo-2006 p.147} Sekolah ini adalah halaman tertutup dengan iwan kecil yang kosong, dan sebuah iwan besar berkubah di sebelah timur adalah aula doa. {cite:yeomans-islamic-cairo-2006 p.147} Sebuah koridor panjang mengarah ke sebuah ruang pemakaman kecil di dalam kubah, kubah batu tertua yang dibangun di Kairo, dan di sebelah kirinya terdapat paviliun yang menghadap ke halaman melalui penghalang batu berlubang, yang bersama dengan kubah batu menjadi saksi keterampilan pemotongan batu yang sedang berkembang. {cite:yeomans-islamic-cairo-2006 p.147} Kedua kubah tersebut adalah kubah kubus dengan zona transisi yang terdiri dari tiga lapisan muqarna, sebuah kubah Salar yang lebih besar dan dihias, masing-masing dengan mihrab yang dihias. {cite:yeomans-islamic-cairo-2006 p.147}
 
-## An ambiguous function
-The tombs face the qibla but the prayer hall does not, its mihrab a later, awkwardly angled addition, so the iwan may not first have been meant for prayer; the foundation inscriptions call the building only "a place", and al-Maqrizi says the madrasa taught Shafi'i law and the khanqah lodged Sufis without saying which space was which; Yeomans sees this ambiguity growing in Mamluk architecture. {cite:yeomans-islamic-cairo-2006 p.147}
+## Ambiguitas Pekerjaan
+Kedua kubah menghadap ke kibla berbeda dengan aula shalat, dan ceruk salat adalah tambahan kemudian dengan sudut pandang yang terperhatian. Mungkin iwan awalnya tidak merujuk pada aula shalat; prasasti dasar hanya merujuk pada bangunan ini sebagai 'tempat.' Al-Maqrizi menyebutkan bahwa sekolah ini untuk aliran Shafi'i dan khanqah untuk menampung para Sufi tanpa menyebutkan mana yang merupakan ruangnya; Yumanz percaya ambiguitas ini semakin meningkat dalam arsitektur Mamluk. {cite:yeomans-islamic-cairo-2006 p.147}

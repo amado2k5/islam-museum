@@ -2,9 +2,10 @@
 id: person/rifaah-ibn-rafi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), prose-fill-persons batch 15"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rifaah-ibn-rafi.md}
 ---
-## Overview
-Rifa'ah ibn Rafi' ibn Malik ibn Ajlan al-Ansari al-Zuraqi, Abu Mu'adh, was a Companion present at Badr; he later accompanied Ali and witnessed the Camel and Siffin with him, and died in 41 AH (661 CE). {cite:al-aalam v.3 p.29}
+## Ringkasan
+Rifa'ah ibn Rafi' ibn Malik ibn Ajlan al-Ansari al-Zurqi, Abu Mu'adh, adalah seorang sahabat yang menyaksikan Badr dan menemani Ali, yang ikut serta bersamanya dalam pertempuran Unta dan Siffin. Ia meninggal pada tahun 41 H (661 M). {cite:al-aalam v.3 p.29}
 
-Twenty-four hadiths of his are recorded in the hadith collections. {cite:al-aalam v.3 p.29}
+Ia memiliki dua puluh empat hadis dalam kitab-kitab hadis. {cite:al-aalam v.3 p.29}

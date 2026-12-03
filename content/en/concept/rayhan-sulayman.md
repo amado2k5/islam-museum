@@ -2,29 +2,30 @@
 id: concept/rayhan-sulayman
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/rayhan-sulayman.md}
 ---
 
 ## Nature
-A plant found on the mountains of Isfahan, resembling fresh dill; it is said that its leaf is like the marshmallow and its small flowers twist round the tree like ivy; it seems there is a disagreement, and the second saying seems to point to the plant called jamsafram, for the common people suppose that Jam is Sulayman {cite:canon-ibn-sina-print-v1 p.661}
+Tanaman yang ditemukan di pegunungan Isfahan, menyerupai dill segar; konon daunnya menyerupai marshmallow dan bunganya yang kecil melilit pohon seperti ivy; tampaknya ada perdebatan, dan pendapat kedua merujuk pada tanaman bernama Jamsfaram, karena kebanyakan orang mengira marmar adalah Salomo {cite:canon-ibn-sina-print-v1 p.661}
 
-## Actions and properties
-Subtle and drying {cite:canon-ibn-sina-print-v1 p.661}
+## Kata kerja dan Properti
+Halus dan kering {cite:canon-ibn-sina-print-v1 p.661}
 
 ## Swellings and pustules
-Smeared on with vinegar it benefits erysipelas, and it is smeared on phlegmatic swellings, its leaf and likewise its oil being smeared on phlegmatic swellings {cite:canon-ibn-sina-print-v1 p.661}
+Jika diaplikasikan dengan cuka, pembengkakan merah menyala dan diaplikasikan pada pembengkakan flegmatik, di mana daun dan minyaknya diaplikasikan pada pembengkakan flegmatik. {cite:canon-ibn-sina-print-v1 p.661}
 
 ## Wounds and ulcers
-Smeared on with vinegar on creeping ulcers {cite:canon-ibn-sina-print-v1 p.661}
+Semprot cuka pada tukak yang merayap {cite:canon-ibn-sina-print-v1 p.661}
 
 ## Joints
-Smeared on gout it benefits it, and this is its special property {cite:canon-ibn-sina-print-v1 p.662}
+Ketika asam urat ternoda, asam urat mendapat manfaat darinya, dan inilah ciri khasnya {cite:canon-ibn-sina-print-v1 p.662}
 
-## Organs of the head
-It benefits facial palsy {cite:canon-ibn-sina-print-v1 p.662}
+## Organ kepala
+Manfaat kelumpuhan wajah {cite:canon-ibn-sina-print-v1 p.662}
 
 ## Womb, menses, foetus and desire (labelled book listing, held for the founder's ruling)
-The book lists that it is taken up with rose oil for pain of the womb {cite:canon-ibn-sina-print-v1 p.662}
+Buku tersebut menyebutkan bahwa minyak mawar digunakan untuk mengobati nyeri rahim {cite:canon-ibn-sina-print-v1 p.662}
 
-## Poisons and bites
-It is smeared on the sting of the scorpion {cite:canon-ibn-sina-print-v1 p.662}
+## toksin
+Dia menodai sengatan kalajengking {cite:canon-ibn-sina-print-v1 p.662}

@@ -2,15 +2,16 @@
 id: event/bedouin-excuse-makers
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/bedouin-excuse-makers.md}
 ---
-## Summary
-The excuse-makers among the Bedouin came and made their excuses to the Prophet, but God did not accept them, in Ibn Ishaq's words; it was mentioned to him that they were a party of Banu Ghifar. {cite:ibn-hisham-saqqa 4/162}
+## Ringkasan
+Orang Badui datang dan menyampaikan alasan mereka kepada Nabi, tetapi Allah tidak menerima mereka, menurut kata-kata Ibn Ishaq; ia menyebutkan bahwa mereka berasal dari kelompok Banu Ghaffar. {cite:ibn-hisham-saqqa 4/162}
 
 ## The account
-The excuse-makers among the Bedouin came and made their excuses to him, and God did not accept them — in Ibn Ishaq's phrasing. {cite:ibn-hisham-saqqa 4/162}
+Para penuntut berasal dari bangsa Badui dan memberinya alasan, tetapi Tuhan tidak menerima mereka — menurut ungkapan Ibn Ishaq. {cite:ibn-hisham-saqqa 4/162}
 
-Ibn Ishaq said: it was mentioned to me that they were a party of Banu Ghifar. {cite:ibn-hisham-saqqa 4/162}
+Ibn Ishaq berkata: Dikatakan kepada saya bahwa mereka berasal dari kelompok Banu Ghaffar. {cite:ibn-hisham-saqqa 4/162}
 
 ## Markers of weakness and doubt
-- Ibn Ishaq said: "it was mentioned to me that they were a party of Banu Ghifar" — a marker of weak transmission (p. 162).
+- Ibn Ishaq berkata: "Ia menyebutkan kepada saya bahwa mereka berasal dari kelompok Banu Ghafr" — yang merupakan tanda penularan yang lemah (hal. 162).

@@ -2,14 +2,15 @@
 id: concept/armak
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/armak.md}
 ---
 
 ## Nature and selection
-Armak is a fragrant wood from Yemen, resembling cinnamon in colour {cite:canon-ibn-sina-print-v1 p.373}.
+Armac adalah kayu beraroma dari Yaman, warnanya mirip dengan kayu manis {cite:canon-ibn-sina-print-v1 p.373}.
 
 ## Temperament and actions
-The book gives no temperament for it in this entry; its actions are listed by organ below {cite:canon-ibn-sina-print-v1 p.373}.
+Buku ini tidak memberikan karakter apapun dalam publikasi ini; tindakannya tercantum sesuai dengan organ di bawah ini {cite:canon-ibn-sina-print-v1 p.373}.
 
 ## Uses by organ
-Beauty: it sweetens the breath {cite:canon-ibn-sina-print-v1 p.373}. Swellings and pustules: it helps hot swellings {cite:canon-ibn-sina-print-v1 p.373}. Wounds and ulcers: it helps spreading ulcers, dries them without burning and prevents the flesh from rotting {cite:canon-ibn-sina-print-v1 p.373}. Head: it strengthens the brain, firms the gums and helps diseases of the mouth {cite:canon-ibn-sina-print-v1 p.373}. Eyes: eaten, it helps ophthalmia {cite:canon-ibn-sina-print-v1 p.373}. Chest: it strengthens the heart {cite:canon-ibn-sina-print-v1 p.373}. Excretory organs: it binds the bowels {cite:canon-ibn-sina-print-v1 p.373}.
+Keindahan: Memberi Anda napas yang luar biasa {cite:canon-ibn-sina-print-v1 p.373}. Pembengkakan dan jerawat: membantu mengatasi pembengkakan panas {cite:canon-ibn-sina-print-v1 p.373}. Luka dan tukak lambung: Obat ini membantu menyebarkan tukak lambung, mengeringkannya tanpa terbakar, dan mencegah pembusukan daging. {cite:canon-ibn-sina-print-v1 p.373}. Kepala: memperkuat otak, mengencangkan gusi, dan membantu mengatasi penyakit mulut {cite:canon-ibn-sina-print-v1 p.373}. Mata: dapat dimakan, membantu mengobati mata {cite:canon-ibn-sina-print-v1 p.373}. Dada: memperkuat jantung {cite:canon-ibn-sina-print-v1 p.373}. Keluaran cairan: menghubungkan usus {cite:canon-ibn-sina-print-v1 p.373}.

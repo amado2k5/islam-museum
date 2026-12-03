@@ -2,13 +2,14 @@
 id: concept/iksal
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/iksal.md}
 ---
-## Definition
-Iksal is intercourse in which the man's member goes limp after penetration, so that he does not ejaculate. Its lexical sense also covers a man who withdraws without release so that no child follows. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3251}
-It differs from i'tiraDH, which is the failure of erection before intercourse, and from 'unna, which is a man's inability to approach women. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3251}
+## Definisi
+Secara linguistik, 'iksal' berarti 'aksal' (aksal), dan 'aksal' berarti hubungan seksual dengan wanita tanpa hubungan seksual, atau 'is'al' tanpa memiliki anak. Menurut ahli hukum, diperbolehkan bagi seorang pria untuk berhubungan seksual dan kemudian cara pria yang dipilih setelah hubungan seksual tidak diperbolehkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3251}
+Ini dibedakan dari keberatan, yaitu hubungan seksual laki-laki yang tidak meluas, dan dari 'al-'Innah,' yaitu ketidakmampuan laki-laki untuk berhubungan dengan perempuan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3251}
 
-## Ruling
-Iksal does not change the rulings on intercourse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3251} By penetration without ejaculation the following are established: ihsan for those who require the head of the member to pass the entrance; the return of a husband who swore off intercourse; and the cure of impotence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252}
-Penetration by the second husband makes a triply divorced woman lawful to her first husband, following the report of Aisha about the wife of Rifa'a al-Qurazi, in which the Prophet said she must taste the other's "'usayla" and he hers. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252} This is the majority view, which takes 'usayla to mean intercourse. Al-Hasan al-Basri held that only ejaculation makes her lawful; Sa'id ibn al-Musayyab held the contract sufficient. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252}
-Rulings on intercourse are treated under wat' (وطء). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252}
+## Kesimpulan Keseluruhan
+Iklasa tidak mengubah ketentuan terkait hubungan seksual. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3251} Terjadi melalui penetrasi tanpa ejas: kesucian diamati oleh mereka yang membutuhkan kepala penis tidak ada, kategori mawli jika kepala glans tidak ada dan tidak ejakulasi, dan kutukan diangkat melalui hubungan seksual tanpa ejakulasi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252}
+Wanita yang bercerai diberikan tiga perceraian hanya dengan berhubungan seks dengan suami lainnya, menurut kisah Aisha dalam kisah istri Rifa'ah al-Qurdhi, di mana Nabi berkata: "Sampai kamu mencicipi madunya dan dia mencicipi madumu." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252} Ini adalah pandangan mayoritas, dan 'asaylah' berarti hubungan seks. Al-Hasan al-Basri melakukan kesalahan, mengatakan: 'Hanya diperbolehkan dengan ejakulasi,' dan Sa'id ibn al-Musayyib membuat pengecualian, mengatakan: 'Cukup melepaskan kontrak.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252}
+Aturan tentang hubungan seksual mempertimbangkan istilah (tāʿ). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3252}

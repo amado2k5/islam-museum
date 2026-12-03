@@ -2,12 +2,13 @@
 id: person/ali-baba-king-of-buja
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-baba-king-of-buja.md}
 ---
 ## Overview
-Ali Baba, king of the Buja in the time of al-Mutawakkil, who took part in [[event/al-qummi-buja-war|the war of al-Qummi and the Buja]]. {cite:futuh-buldan-maarif-1407 p.333-335}
+Ali Baba, Raja Puja pada masa pemerintahan Al-Mutawakkil, yang berpartisipasi dalam [[event/al-qummi-buja-war|Perang Nasionalis dan Perang Poja]]. {cite:futuh-buldan-maarif-1407 p.333-335}
 
 ## The report
-Al-Baladhuri relates that he fought Muhammad al-Qummi with girthed camels, which bolted at the sound of the bells of the horses. He then asked for safe conduct and made peace in 241 AH, on a tribute and a payment, and on condition that he should not prevent the Muslims from working in the gold mine. {cite:futuh-buldan-maarif-1407 p.333-335}
+Al-Baldhuri menceritakan bahwa ia membunuh Muhammad al-Qummi dengan unta penuh isian, yang akan dimulai saat lonceng kuda berbunyi. Ia kemudian meminta jalan aman dan berdamai pada tahun 241 H dengan syarat ia tidak akan mencegah Muslim bekerja di tambang emas. {cite:futuh-buldan-maarif-1407 p.333-335}
 
-In al-Maqrizi's account he came to Samarra, where al-Mutawakkil clothed him in brocade. He returned with al-Qummi still in his religion, with an idol of stone shaped like a boy to which he prostrated. {cite:futuh-buldan-maarif-1407 p.333-335}
+Menurut catatan Al-Maqrizi, ia datang ke Samarra, di mana Al-Mutawakkil membalutnya dengan brokat. Ia kembali sambil masih memegang agamanya, al-Qummi masih berpegang pada agamanya, membawa patung batu berbentuk anak laki-laki yang sujud padanya. {cite:futuh-buldan-maarif-1407 p.333-335}

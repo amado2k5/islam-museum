@@ -2,18 +2,20 @@
 id: event/badr-council
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/badr-council.md}
 ---
 
-## Summary
-A consultative council the Prophet held in Wadi Dha Afran before [[event/battle-of-badr|Badr]], when news reached him on the road of the caravan's escape and of Mecca's force marching out {cite:mubarakpuri-raheeq p. 208}.
+## Ringkasan
+Dewan penasihat yang diselenggarakan oleh Nabi di Wadi Dhi Furan Qibel [[event/battle-of-badr|Badr]], ketika ia sampai di dalam perjalanan mendengar kabar tentang keselamatan karavan dan keberangkatan orang Mekah {cite:mubarakpuri-raheeq p.208}.
 
 ## What happened
-News of both the caravan and the levy reached the Prophet at Wadi Dhafran, confirming that no room remained to avoid a bloody confrontation; he held a supreme military consultative council, exchanging views with the whole army and its commanders {cite:mubarakpuri-raheeq p. 208}.
+Saat di Wadi Dhufran, Nabi mendengar kabar tentang sarang dan alarm, dan sudah pasti tidak ada ruang lagi untuk menghindari pertemuan berdarah; ia mengumpulkan dewan penasihat militer tingkat tinggi untuk bertukar pandangan dengan tentara jenderal dan para komandannya {cite:mubarakpuri-raheeq p.208}.
 
-The hearts of a faction wavered and they feared the meeting; the book takes them to be those in whom the verse was revealed: "and a party of the believers were averse" (al-Anfal 5–6) {cite:mubarakpuri-raheeq p. 208}.
+Hati satu kelompok terguncang, dan mereka takut akan pertemuan itu, dan kitab suci melihat mereka sebagai orang-orang yang diungkapkan ayat tersebut: "Dan memang, sekelompok orang beriman adalah yang tidak suka" (Al-Anfal 5–6). {cite:mubarakpuri-raheeq p.208}.
 
-## The commanders' words
-Abu Bakr stood and spoke well, then Umar stood and spoke well, then [[person/al-miqdad-ibn-amr|al-Miqdad ibn Amr]] stood and said: proceed to what God has shown you, for we are with you; we will not say to you what the Children of Israel said to Moses — "go, you and your Lord, and fight; we are sitting here" — rather, if you led us to Bark al-Ghimad we would fight alongside you until you reached it. The Prophet prayed for him {cite:mubarakpuri-raheeq p. 209}.
+## Pernyataan Para Pemimpin
+Abu Bakr berdiri dan berkata 'dan berbuat baik,' lalu 'Umar berkata 'dan berbuat baik,' lalu [[person/al-miqdad-ibn-amr|Al-Miqdad bin Amr]] Dia berkata: Pergilah selama Allah melihatmu, karena kami bersama kamu. Kami tidak akan berkata kepadamu seperti anak-anak Israel berkata kepada Musa, 'Pergilah, kamu dan Tuhanmu, dan berperanglah; mesungguh, kami duduk di sini.' Sebenarnya, jika kamu membawa kami ke tepi sarung, kami akan berperang denganmu sampai kamu sampai kepada-Nya. Nabi berdoa agar dia sembuh. {cite:mubarakpuri-raheeq p.209}.
 
-The three were Muhajirun, a minority of the army, and the Prophet wished to know the Ansar's view, since they were its majority and since the Aqaba texts did not oblige them to fight outside their own land; he said: "advise me, people." [[person/sad-ibn-muadh|Sa'd ibn Mu'adh]] understood and answered for the Ansar: they had believed in him and given him pledges of hearing and obedience, and if he marched them into the sea they would wade in with him — not one man of them would stay behind {cite:mubarakpuri-raheeq p. 209}.
+Ketiga Muhajirun itu adalah minoritas dalam tentara. Nabi ingin mengetahui pendapat Ansar karena mereka mayoritas dan karena teks Aqabah tidak mewajibkan mereka bertempur di luar rumah; ia berkata: "Nasihatlah saya, wahai rakyat." Ia menyadari [[person/sad-ibn-muadh|Saad bin Muadh]] Ia menjawab tentang Ansar bahwa mereka percaya padanya dan memberinya janji untuk mendengarkan dan mematuhi, dan bahwa jika ia menyeberangi laut bersama mereka, mereka akan bertarung bersamanya, tidak ada satu pun orang yang tertinggal {cite:mubarakpuri-raheeq p.209}.
+

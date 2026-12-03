@@ -2,13 +2,14 @@
 id: person/sadaqa-ibn-ali
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sadaqa-ibn-ali.md}
 ---
 ## Overview
-Sadaqa ibn Ali ibn Sadaqa ibn Dinar, a client (mawla) of the Azd. al-Baladhuri mentions him in Futuh al-Buldan in the account of Azerbaijan {cite:futuh-buldan-maarif-1407}.
+Sadaqah ibn Ali ibn Sadaqah ibn Dinar, salah satu agen (Mawla) al-Azd. Al-Baldhari menyebutnya dalam 'Futuh al-Buldan' dalam narasi Azerbaijan {cite:futuh-buldan-maarif-1407}.
 
 ## The report
-The book describes his conduct in Azerbaijan, together with al-Wajna' ibn al-Rawad, as mischief and corruption. He then fought the people of Armiya until he entered it and gained control of it. He and his brothers built palaces there {cite:futuh-buldan-maarif-1407}.
+Buku tersebut menggambarkan perilakunya di Azerbaijan, bersama al-Wajnah ibn al-Ruwad, menggambarkannya sebagai pembuat onar dan korup. Ia kemudian berperang melawan rakyat Armia hingga masuk dan mengambil alih wilayah tersebut. Ia dan saudara-saudaranya membangun istana di sana {cite:futuh-buldan-maarif-1407}.
 
-## Notes for researchers
-- The description is the source's own, not the museum's. The entry needs an additional source, and no specific page is given in the data.
+## Catatan untuk Peneliti
+- Deskripsi adalah sumber itu sendiri, bukan museum. Entri membutuhkan sumber tambahan, dan tidak ada halaman khusus dalam data.

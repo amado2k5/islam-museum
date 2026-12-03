@@ -2,10 +2,11 @@
 id: person/said-al-jannabi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/said-al-jannabi.md}
 ---
-## Summary
-Abu al-Qasim Said ibn Abi Saʿid al-Janabi (d. 361 AH), ruler of the Qarmatians in Hajar in al-Ahsa in the final years of their state. {cite:muntazam-ibn-al-jawzi j.7 p.61}
+## Ringkasan
+Abu al-Qasim Sa'id ibn Abi Sa'id al-Janabi (meninggal 361 H) adalah penguasa Qarmatian di Hajar di Al-Ahsa pada tahun-tahun terakhir pemerintahan mereka. {cite:muntazam-ibn-al-jawzi j.7 p.61}
 
-## The end of the house
-He died in Jumada al-Akhira of the year 361 AH in Hajar, and the command passed to his brother Abu Yaʿqub Yusuf. No sons of Abu Saʿid al-Janabi survived except him. After Abu Yaʿqub, the Qarmatians' command was entrusted to six of their sons, who shared it among themselves. In this same year, dispatches from the pilgrims arrived reporting that the Banu Hilal had intercepted them and killed a great many people, so the pilgrimage was cancelled for them. None of them was saved except those who went with the Sharif Abu Ahmad al-Musawi by the road to Medina, and so their pilgrimage was completed. {cite:muntazam-ibn-al-jawzi j.7 p.61}
+## Akhir rumah
+Ia meninggal di Jumada al-Akhir pada tahun 361 Hh di Hijr, dan kepemimpinan berpindah ke saudaranya Abu Ya'qub Yusuf. Hanya putra-putra Abu Sa'id al-Janabi yang selamat. Setelah Abu Ya'qub, komando Qarmatian dipercayakan kepada enam putra mereka, yang membaginya di antara mereka. Pada tahun yang sama, pesan dari para peziarah datang yang menyatakan bahwa Banu Hilal telah mencegat mereka dan membunuh banyak orang, sehingga ziarah mereka dibatalkan. Tidak ada yang selamat kecuali mereka yang telah melakukan perjalanan bersama Sharif Abu Ahmad al-Mousawi di jalan menuju Madinah, dan ziarah pun selesai. {cite:muntazam-ibn-al-jawzi j.7 p.61}

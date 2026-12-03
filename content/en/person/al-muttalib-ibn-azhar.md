@@ -2,16 +2,17 @@
 id: person/al-muttalib-ibn-azhar
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-muttalib-ibn-azhar.md}
 ---
-## Summary
-Of Banu Zuhra; he emigrated to Abyssinia with his wife Ramla bint Abi Awf and perished there, and Abdullah was born to him there. {cite:ibn-hisham-saqqa 4/7}
+## Ringkasan
+Dari Banu Zuhra; ia bermigrasi ke Abyssinia bersama istrinya Ramla bint Abi Awf dan meninggal di sana. Abdullah lahir di sana. {cite:ibn-hisham-saqqa 4/7}
 
 ## In the Abyssinian emigrants chapter
-Ibn Ishaq names him in "the rest of the Abyssinian emigrants" of Banu Zuhra, with his wife Ramla bint Abi Awf ibn Dubayra, saying he perished in the land of Abyssinia and she bore him Abdullah there. {cite:ibn-hisham-saqqa 4/7} He adds that it was said his son Abdullah was the first man to inherit his father in Islam. {cite:ibn-hisham-saqqa 4/7}
+Ibn Ishaq menyebutnya dalam "Baqiyam al-Muhajireen al-Habishiyyin" dari Banu Zuhra, bersama istrinya Ramla bint Abi Awf ibn Dubayrah, mengatakan bahwa ia meninggal di tanah Abyssinia dan Abdullah melahirkannya di sana. {cite:ibn-hisham-saqqa 4/7} Ia menambahkan bahwa dikatakan bahwa putranya Abdullah adalah orang pertama yang mewarisi ayahnya dalam Islam. {cite:ibn-hisham-saqqa 4/7}
 
 ## Tribe
-He belongs, per Ibn Ishaq, to [[group/banu-zuhra|Banu Zuhra]] {cite:ibn-hisham-saqqa 4/7}
+Menurut Ibn Ishaq, ia termasuk dalam [[group/banu-zuhra|Bani Zahra]] {cite:ibn-hisham-saqqa 4/7}
 
 ## Source notes and markers of doubt
-- Ibn Ishaq said: "and it used to be said: he was the first man to inherit his father in Islam" (p. 7) — a formula of doubt, not ascribed to certainty.
+- Ibn Ishaq berkata: "Dikatakan bahwa dia adalah orang pertama yang mewarisi ayahnya dalam Islam" (hal. 7) — sebuah bentuk keraguan yang tidak dianggap pasti.

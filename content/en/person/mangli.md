@@ -2,14 +2,15 @@
 id: person/mangli
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mangli.md}
 ---
 
 ## Overview
-Mangli, lord of Hamadhan, Isfahan and al-Rayy and the lands of the Jibal between them. He took power after killing his master Aytaghmish. {cite:kamil-ibn-al-athir p.364-365}
+Mangli, Seyyed Hamadan, Isfahan, Rayy, dan tanah pegunungan di antara mereka. Ia merebut kekuasaan setelah membunuh gurunya Aytagmish. {cite:kamil-ibn-al-athir p.364-365}
 
-## The confrontation
-Ibn al-Athir says that the caliphal diwan was hostile to him. The caliph al-Nasir prepared against him a coalition of Uzbek ibn al-Bahlawan and Jalal al-Din the Isma'ili, and an army led by Muzaffar al-Din Kukburi, lord of Irbil. {cite:kamil-ibn-al-athir p.364-365}
+## Konfrontasi
+Ibn al-Athir mengatakan bahwa istana kekhalifahan bermusuhan dengannya. Khalifah al-Nasir menyiapkan aliansi melawan dirinya antara Uzbek ibn al-Bahlwan dan Jalal al-Din al-Ismaili, serta pasukan yang dipimpin oleh Muzaffar al-Din Kokbari, penguasa Erbil. {cite:kamil-ibn-al-athir p.364-365}
 
-## His end
-Mangli was defeated and killed while fleeing in Jumada al-Ula 612 AH, roughly September 1215 CE, a date that is derived. His mamluks then took over his lands under Aghlamish. {cite:kamil-ibn-al-athir p.364-365}
+## Akhir Hidupnya
+Mangli dikalahkan dan dibunuh saat melarikan diri di Juma'at al-Ula pada tahun 612 H, sekitar September 1215 M, sebuah tanggal yang diambil dari tanggal tersebut. Mamluk kemudian merebut tanahnya di bawah pemerintahan Aghlamish. {cite:kamil-ibn-al-athir p.364-365}

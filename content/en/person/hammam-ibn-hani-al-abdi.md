@@ -1,15 +1,15 @@
 ---
 id: person/hammam-ibn-hani-al-abdi
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/hammam-ibn-hani-al-abdi.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hammam-ibn-hani-al-abdi.md}
 ---
 
 ## Overview
-Hammam ibn Hani al-Abdi, commander of al-Jarshi, mentioned by al-Baladhuri in "The Conquests of the Lands" in the account of the loss of al-Mafaza. {cite:futuh-buldan-maarif-1407}.
+Hammam ibn Hani al-Abdi, pemimpin al-Jurashi, disebutkan oleh al-Baldhuri dalam "Penaklukan Tanah" dalam menceritakan kehilangan Mafizah. {cite:futuh-buldan-maarif-1407}.
 
-## The loss of al-Mafaza
-Al-Baladhuri reports that most of the inhabitants of al-Mafaza gave him their lands for protection, which allowed him to control what they contained. He paid the public treasury owed until his death. His son weakened and they offered the land to al-Ma'mun, who thus became an integral part of the caliphal domains. {cite:futuh-buldan-maarif-1407}.
+## Kehilangan Mavase
+Al-Baldhouri menyebutkan bahwa sebagian besar penduduk Mufaza memberikan tanah mereka untuk perlindungan, yang memungkinkannya mengendalikan apa yang ada di dalamnya. Ia membayar kas negara yang terutang hingga kematiannya. Putranya menjadi lemah, dan mereka menawarkan tanah tersebut kepada al-Ma'mun, yang kemudian menjadi bagian integral dari tanah yang dipersengketakan. {cite:futuh-buldan-maarif-1407}.
 
-The page number is not recorded in the data.
+Nomor halaman tidak tercatat dalam data.

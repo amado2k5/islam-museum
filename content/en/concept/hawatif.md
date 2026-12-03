@@ -2,12 +2,13 @@
 id: concept/hawatif
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hawatif.md}
 ---
 ## Overview
-*Hawatif* (voices) are sounds heard without a visible body. Al-Masudi notes that they were numerous among the Arabs, and most frequent in the days of the Prophet's birth and the beginning of his mission. {cite:muruj-al-dhahab p.473}
+*Hawatif* (suara) adalah suara yang terdengar tanpa tubuh yang terlihat. Al-Mas'udi menunjukkan bahwa suara ini umum di kalangan Arab dan paling sering terjadi pada masa kelahiran Nabi dan awal pesan-Nya. {cite:muruj-al-dhahab p.473}
 
-## How people explained them
-Al-Masudi transmits that people disputed about them. One group held that they come from solitude in the wilderness and isolation in the valleys. When a person is alone he reflects, and when he is afraid false suspicions and melancholy enter him, so that he imagines voices and figures, as happens to those afflicted with obsessive thoughts. {cite:muruj-al-dhahab p.473}
+## Bagaimana orang menjelaskannya?
+Al-Mas'udi melaporkan bahwa orang-orang dulu berkeliaran di sekitarnya. Satu kelompok mengira mereka berasal dari kesendirian di padang belantara dan kesendirian di lembah. Ketika seseorang sendirian, ia bermeditasi, dan ketika ia takut keraguan palsu dan kesedihan masuk ke dalam dirinya, ia membayangkan suara dan bentuk, seperti yang terjadi pada mereka yang mengalami pikiran obsesif. {cite:muruj-al-dhahab p.473}
 
-This is what al-Masudi transmits from that group. What is not recorded here: the explanations of other schools. It needs a further source.
+Inilah yang disampaikan Al-Mas'udi dari kelompok itu. Kecuali tercatat di sini: penjelasan dari aliran lain. Perlu sumber tambahan.

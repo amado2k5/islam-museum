@@ -2,9 +2,10 @@
 id: person/al-bazzar-abu-tahir-abd-al-wahid-ibn-umar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-bazzar-abu-tahir-abd-al-wahid-ibn-umar.md}
 ---
-## Overview
-Abu al-Tahir Abd al-Wahid ibn Umar ibn Muhammad ibn Abi Hashim al-Baghdadi al-Bazzar, a Baghdadi reciter and grammarian, among the notables of the second half of the fourth century AH. He died in 349 AH (961 CE). {cite:mawsuat-a3lam-ulama-adaba}
+## Summary
+Abu al-Tahir Abd al-Wahid ibn Umar ibn Muhammad ibn Abi Hashim al-Baghdadi al-Bazzar was a Baghdadi reciter and grammarian, one of the prominent figures of the second half of the fourth century AH. He died in the year 349 AH (961 AD). {cite:mawsuat-a3lam-ulama-adaba}
 
-The sources differ on his date of birth, and the museum's data record 278 AH (891 CE). That year needs an additional source.
+Sources differ in the date of his birth, with the data recorded as 278 AH (891 AD). This year requires an additional source.

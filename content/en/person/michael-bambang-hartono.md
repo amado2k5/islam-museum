@@ -2,28 +2,29 @@
 id: person/michael-bambang-hartono
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/michael-bambang-hartono.md}
 ---
 
 ## Summary
 
-Michael Bambang Hartono (2 October 1939 – 19 March 2026) was an Indonesian billionaire heir and businessman who co-owned the kretek manufacturer Djarum with his younger brother Robert Budi Hartono, and an international contract bridge player who won bronze for Indonesia at the 2018 Asian Games {cite:wikipedia-michael-bambang-hartono-en} {cite:veritas-indonesia-michael-bambang-hartono-obituary}.
+Michael Bambang Hartono (2 Oktober 1939 – 19 Maret 2026) adalah seorang pewaris dan miliarder Indonesia yang adik laki-lakinya, Robert Bodi Hartono, berbagi kepemilikan di Garum Cricket Manufacturing Company dan merupakan pemain bridge internasional yang memenangkan medali perunggu untuk Indonesia di Asian Games 2018 {cite:wikipedia-michael-bambang-hartono-en} {cite:veritas-indonesia-michael-bambang-hartono-obituary}.
 
-## Life
+## Kehidupannya
 
-Hartono was born on 2 October 1939 in Kudus, Central Java, to Oei Wie Gwan, who in April 1951 bought a small kretek factory called Djarum Gramophon and renamed it Djarum {cite:wikipedia-michael-bambang-hartono-en} {cite:veritas-indonesia-michael-bambang-hartono-obituary}. After high school in Kudus he studied economics and business at Diponegoro University from 1959, but returned to Kudus when the factory burned down in 1963 and his father died shortly afterwards, leaving him and Robert Budi to inherit the company {cite:wikipedia-michael-bambang-hartono-en}. He was married to Ikawati Budiarto and had four children {cite:wikipedia-michael-bambang-hartono-en}.
+Hartono lahir pada 2 Oktober 1939 di Kudos, Jawa Tengah, putra dari Ui Wei Guan, yang membeli pabrik kecil Kratec bernama Garum Gramophone pada April 1951 dan menamainya Garum {cite:wikipedia-michael-bambang-hartono-en} {cite:veritas-indonesia-michael-bambang-hartono-obituary}. Setelah lulus SMA di Kudos, ia belajar ekonomi dan bisnis di Universitas Dibongoro sejak tahun 1959, namun kembali ke Kudos ketika pabrik tersebut terbakar pada tahun 1963 dan ayahnya meninggal tak lama kemudian. Ia dan Robert Bodie mewarisi perusahaan tersebut {cite:wikipedia-michael-bambang-hartono-en}. Ia menikah dengan Ikawati Budiartu dan memiliki empat anak {cite:wikipedia-michael-bambang-hartono-en}.
 
-## Work
+## Karya-karyanya
 
-Under the two brothers Djarum made its first export in 1972, founded the Polytron electronics brand in 1975, and diversified into palm oil, papermaking and communication towers {cite:wikipedia-michael-bambang-hartono-en}. Through a consortium they took over 51.15 percent of Bank Central Asia in 2002 and controlled a majority of its shares by 2010; the group also holds the Grand Indonesia mall and the BCA Tower in Jakarta {cite:wikipedia-michael-bambang-hartono-en}. His philanthropy ran through the Djarum Foundation, in education, sports, environment and culture {cite:veritas-indonesia-michael-bambang-hartono-obituary}. Two independent texts attest his faith for the man himself: the Indonesian article states that Bambang and his family adhere to the Catholic faith, and Veritas Indonesia's obituary calls him a Catholic who hardly flaunted his Catholic identity; his faith is recorded as Christian, documented {cite:wikipedia-michael-bambang-hartono-id} {cite:veritas-indonesia-michael-bambang-hartono-obituary}.
+Selama masa jabatan kedua saudara ini, Jarom pertama kali dirilis pada tahun 1972, dan merek elektronik Polytron didirikan pada tahun 1975. Koleksi ini berkembang ke menara minyak sawit, manufaktur kertas, dan telekomunikasi {cite:wikipedia-michael-bambang-hartono-en}. Melalui konsorsium, mereka mengakuisisi 51,15 persen Central Asia Bank pada tahun 2002 dan menguasai sebagian besar sahamnya pada tahun 2010; grup ini juga memiliki Grand Indonesia Mall dan menara Central Asia Bank di Jakarta {cite:wikipedia-michael-bambang-hartono-en}. Kegiatan amalnya dilakukan melalui Yayasan Jarom di bidang pendidikan, olahraga, lingkungan, dan budaya {cite:veritas-indonesia-michael-bambang-hartono-obituary}. Dua teks independen membuktikan agamanya sendiri: artikel Indonesia menyatakan bahwa Bambang dan keluarganya beragama Katolik, dan obituari Veritas Indonesia menggambarkannya sebagai seorang Katolik yang tidak membanggakan identitas Katoliknya; oleh karena itu, ia mendaftarkan agamanya sebagai Kristen terdokumentasi {cite:wikipedia-michael-bambang-hartono-id} {cite:veritas-indonesia-michael-bambang-hartono-obituary}.
 
-## Bridge
+## Jembatan
 
-Hartono was introduced to bridge by his uncle during the Japanese occupation, became president of the South East Asia Bridge Federation, and received a World Bridge Federation award in 2017 for his support in making bridge an Asian Games category {cite:wikipedia-michael-bambang-hartono-en}. He won team bronze medals at the 2008 World Bridge Games in Beijing, the 2009 World Team Championships in São Paulo and the 2010 World Series Championships in Philadelphia, and at the 2018 Asian Games his team took bronze in the supermixed team event, making him the oldest Indonesian Asian Games medal winner {cite:wikipedia-michael-bambang-hartono-en} {cite:veritas-indonesia-michael-bambang-hartono-obituary}.
+Paman Hartono dikenal karena bridge selama pendudukan Jepang, menjadi presiden Federasi Bridge Asia Tenggara, dan memenangkan penghargaan World Bridge Federation pada tahun 2017 atas dukungannya menjadikan bridge sebagai kategori di Asian Games {cite:wikipedia-michael-bambang-hartono-en}. Ia meraih medali perunggu tim di World Bridge Games di Beijing 2008, World Team Championships di São Paulo 2009, dan World Series Championships di Philadelphia 2010. Pada Asian Games 2018, timnya meraih perunggu di kejuaraan tim campuran utama, menjadi orang Indonesia tertua yang meraih medali di Asian Games {cite:wikipedia-michael-bambang-hartono-en} {cite:veritas-indonesia-michael-bambang-hartono-obituary}.
 
-## Death
+## Kematiannya
 
-Hartono died in Singapore on 19 March 2026, at the age of 86, having suffered from chronic obstructive pulmonary disease and a heart attack, and was buried on 25 March 2026 in the family cemetery in Rembang, Central Java {cite:wikipedia-michael-bambang-hartono-en} {cite:wikipedia-michael-bambang-hartono-id}.
+Hartono meninggal di Singapura pada 19 Maret 2026, pada usia 86 tahun. Ia menderita penyakit paru obstruktif kronis dan serangan jantung. Ia dimakamkan pada 25 Maret 2026 di pemakaman keluarga di Rampang, Jawa Tengah {cite:wikipedia-michael-bambang-hartono-en} {cite:wikipedia-michael-bambang-hartono-id}.
 
 ## Sources
 

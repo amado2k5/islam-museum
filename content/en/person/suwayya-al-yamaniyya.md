@@ -2,12 +2,13 @@
 id: person/suwayya-al-yamaniyya
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/suwayya-al-yamaniyya.md}
 ---
-## Summary
-Suwayya was a woman of [[place/yemen|Yemen]] whom [[person/ibn-al-jawzi|Ibn al-Jawzi]] includes among the devout women of Yemen in [[work/sifat-al-safwa|Sifat al-Safwa]]. {cite:sifat-al-safwa-tartusi-2012 p.415}
+## Ringkasan
+Dia bersama seorang wanita dari [[place/yemen|Yaman]] Siapa itu [[person/ibn-al-jawzi|Ibn al-Jawzi]] Di antara perempuan religius di Yaman [[work/sifat-al-safwa|Karakteristik elit]]. {cite:sifat-al-safwa-tartusi-2012 p.415}
 
-## In Sifat al-Safwa
-He reports from Abu Hisham, a man of Quraysh of Banu Amir, that she came and lodged in one of their houses; at night he heard her sobbing and gasping, so he sent his maid, who saw her standing towards the qibla with her head raised to the sky. {cite:sifat-al-safwa-tartusi-2012 p.415}
-The maid heard her addressing her Lord: He had created "Suwayya" from clay and showered her with His favours from one state to another, while she exposed herself to His displeasure by sinning; then she cried out and fell, and in the morning they found her dead. {cite:sifat-al-safwa-tartusi-2012 p.415}
-The editor notes that Kahhala took her from this book into *A'lam al-Nisa'*. {cite:sifat-al-safwa-tartusi-2012 p.415}
+## Dalam deskripsi tentang Safavid
+Disebutkan dari Abu Hisham, seorang pria Quraisy dari Banu Amir, bahwa dia datang dan tinggal di salah satu rumah mereka; pada malam hari, dia mendengar isterinya dan terengah-engah, sehingga dia mengirim pembantunya, yang dilihatnya berdiri menghadap qibla dengan kepala terangkat ke langit. {cite:sifat-al-safwa-tartusi-2012 p.415}
+Dia mendengar pelayan itu berbicara kepada tuannya: Dia menciptakan "sawa" dari tanah liat dan memberinya berkah dari satu keadaan ke negara lain, sementara dia membuka dirinya pada dendam bersalah itu; kemudian dia berteriak dan jatuh, dan keesokan paginya mereka menemukannya mati. {cite:sifat-al-safwa-tartusi-2012 p.415}
+Editor mencatat bahwa Kahla membawanya dari buku ini ke *dunia perempuan*. {cite:sifat-al-safwa-tartusi-2012 p.415}

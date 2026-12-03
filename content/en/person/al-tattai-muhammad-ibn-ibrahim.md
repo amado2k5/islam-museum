@@ -2,7 +2,8 @@
 id: person/al-tattai-muhammad-ibn-ibrahim
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-tattai-muhammad-ibn-ibrahim.md}
 ---
-## Overview
-Muhammad ibn Ibrahim ibn Khalil al-Tattai al-Maliki, a Maliki jurist, author of "Tanwir al-Maqala" on Maliki jurisprudence. He was born in 855 AH (1451 CE) and died in 942 AH (1535 CE). {cite:mawsuat-a3lam-ulama-adaba p.391}
+## Ringkasan
+Muhammad ibn Ibrahim ibn Khalil al-Tata'i al-Maliki, ahli hukum Maliki, penulis 'Tanwir al-Maqalah' dalam fiksi Maliki. Ia lahir pada tahun 855 H (1451 M) dan meninggal pada 942 H (1535 M). {cite:mawsuat-a3lam-ulama-adaba p.391}

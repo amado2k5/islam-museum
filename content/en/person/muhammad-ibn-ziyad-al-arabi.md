@@ -2,13 +2,14 @@
 id: person/muhammad-ibn-ziyad-al-arabi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-ziyad-al-arabi.md}
 ---
 
 ## Overview
-Muhammad ibn Ziyad al-A'rabi, a philologist. Al-Suyuti mentions him in a report involving the caliph [[person/abd-allah-al-mamun|al-Ma'mun]]. {cite:tarikh-khulafa-minhaj-1434 p. 501-502}
+Muhammad ibn Ziyad al-A'rabi, seorang ahli bahasa. Al-Suyuti menyebutnya dalam sebuah laporan tentang khalifah [[person/abd-allah-al-mamun|Al-Ma'mun]]. {cite:tarikh-khulafa-minhaj-1434 p. 501-502}
 
-## The daughters of Tariq
-Al-Ma'mun asked him about "the daughters of Tariq" in the verses of Hind bint Utba, and he did not know her lineage. Al-Ma'mun explained that she meant the star, and claimed kinship with it for her beauty. Muhammad said: "A useful point, Commander of the Faithful." Al-Ma'mun then gave him an amber piece that he had been turning in his hand, and he sold it for five thousand dirhams. {cite:tarikh-khulafa-minhaj-1434 p. 501-502}
+## Putri-putri Tariq
+Al-Ma'mun bertanya tentang "putri-putri Tariq" dalam ayat-ayat Al-Hind bint Utbah, dan ia tidak mengetahui garis keturunannya. Al-Ma'mun menjelaskan bahwa ia bermaksud bintang dan mengaku memiliki hubungan keluarga dengannya karena kecantikannya. Muhammad berkata: "Poin yang berguna, wahai Pemimpin Orang Beriman." Kemudian Al-Ma'mun memberinya sepotong kuning yang sedang dipintal di tangannya, dan ia menjualnya seharga lima ribu dirham. {cite:tarikh-khulafa-minhaj-1434 p. 501-502}
 
-The year of his death and the details of his lineage need an additional source.
+Tahun kematiannya dan rincian garis keturunannya memerlukan sumber tambahan.

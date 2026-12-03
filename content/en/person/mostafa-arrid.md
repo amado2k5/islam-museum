@@ -2,32 +2,33 @@
 id: person/mostafa-arrid
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mostafa-arrid.md}
 ---
 
-# Mostafa Arrid
+# Mustafa Areed
 
-## Summary
-Mostafa Arrid is the author of the YouTube channel "Ishraqat Nafsiyya" (Psychological Illuminations), a psychological-guidance channel mixing counselling with religious subjects, whose videos he presents himself. {cite:youtube-mostafa-arrid}
+## Ringkasan
+Mostafa Aareed adalah pemilik saluran "Psychological Radiance" di YouTube, sebuah saluran konseling psikologis yang memadukan konseling psikologis dengan topik agama, dan ia sendiri mempresentasikan klip-klipnya. {cite:youtube-mostafa-arrid}
 
-The channel (@Dr.Arrid_Mostafa) describes itself as "the channel of purposeful psychological guidance", and lists among its keywords "the objective school in social psychology". {cite:youtube-mostafa-arrid}
+Saluran (@Dr.Arrid_Mostafa) menggambarkan dirinya sebagai "saluran konseling psikologis yang bertujuan," dan di antara kata kuncinya tercantum sebagai "sekolah objektif dalam psikologi sosial." {cite:youtube-mostafa-arrid}
 
 ## Career
-Arrid publishes his videos on his channel himself, and its titles describe him as "the promising preacher" and "the promising jurist". {cite:youtube-mostafa-arrid}
+Arayed sendiri mempublikasikan klipnya di salurannya, dengan tajuk utama yang menggambarkannya sebagai "pengkhotbah yang menjanjikan" dan "hakim yang menjanjikan." {cite:youtube-mostafa-arrid}
 
-The videos shown on the channel span about a decade, the most recent about two years before the channel was checked on 26 October 2026. {cite:youtube-mostafa-arrid}
+Klip-klip yang ditayangkan di saluran ini berlangsung sekitar satu dekade, dengan yang terbaru sekitar dua tahun sebelum ulasan saluran pada 26 Oktober 2026. {cite:youtube-mostafa-arrid}
 
-No independent biographical source for him could be verified, so nothing is recorded here about his life beyond his announced work on his channel. {cite:youtube-mostafa-arrid}
+Tidak ada sumber rahasia independen tentang dirinya yang dapat diverifikasi, karena tidak ada yang tercatat di sini tentang kehidupannya kecuali karyanya yang diumumkan di salurannya. {cite:youtube-mostafa-arrid}
 
-## Works
-Among his channel's videos is "The relation of istighfar (seeking forgiveness) to the human body", its most viewed at about 147,000 views when checked. {cite:youtube-mostafa-arrid}
+## Karya
+Di antara klip channel-nya adalah "The Relationship Between Seeking Forgiveness and the Human Body," yang merupakan klip yang paling banyak ditonton dengan sekitar 147.000 kali setelah ditinjau. {cite:youtube-mostafa-arrid}
 
-Other videos treat religious and jurisprudential subjects, among them sacred hadiths (ahadith qudsiyya), the rulings of the festival sacrifice and the meanings of verses, alongside videos on calming the anxious soul. {cite:youtube-mostafa-arrid}
+Klip lain membahas topik agama dan yurisprudensi, termasuk hadits suci, putusan tentang pengorbanan, dan makna ayat, bersama klip tentang menenangkan jiwa yang cemas. {cite:youtube-mostafa-arrid}
 
-## Positions and criticism
-This section presents what the sources report about his work; it is not the museum's verdict on him or on his opinions.
+## Posisi dan Kritik
+Bagian ini menyajikan apa yang disebutkan sumber tentang karyanya; bukan penilaian museum maupun pendapatnya.
 
-His announced approach on his channel is to offer psychological guidance within an Islamic frame, pairing subjects of the soul and anxiety with religious material from the Qur'an, the Sunna and jurisprudence. {cite:youtube-mostafa-arrid}
+Pendekatan yang ditetapkan di salurannya adalah memberikan konseling psikologis dalam kerangka Islam, menggabungkan topik diri dan kecemasan dengan materi keagamaan dari Al-Qur'an, Sunnah, dan fiqh. {cite:youtube-mostafa-arrid}
 
-## References
-- "إشراقات نفسية /D.Mostafa Arrid — YouTube channel" (his official channel; consulted 26 October 2026). {cite:youtube-mostafa-arrid}
+## Referensi
+- "Psychological Radiance / D.Mostafa Arrid — saluran YouTube" (saluran resminya; diulas pada 26 Oktober 2026). {cite:youtube-mostafa-arrid}

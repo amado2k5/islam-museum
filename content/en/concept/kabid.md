@@ -2,17 +2,18 @@
 id: concept/kabid
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kabid.md}
 ---
 
-## Actions and properties
-The blood produced from livers is thick; the best is the liver of fattened duck and fattened hen {cite:canon-ibn-sina-print-v1 p.530}.
+## Kata kerja dan Properti
+Darah yang dihasilkan dari hati sangat padat; yang terbaik adalah hati berlemak dari bebek dan ayam yang digemukkan. {cite:canon-ibn-sina-print-v1 p.530}.
 
-## Head, ears and teeth
-The liver of the goat, especially the he-goat, is said to expose the epileptic, who falls in a fit when he eats it. The liver of the gecko on eaten-away teeth quiets their pain {cite:canon-ibn-sina-print-v1 p.530}.
+## Organ kepala
+Dikatakan bahwa hati tokek, terutama kambing jantan, membuat pasien terkena epilepsi, yang kejang saat dimakan. Hati tokek pada gigi yang dikunyah meredakan rasa sakit {cite:canon-ibn-sina-print-v1 p.530}.
 
-## Digestion and the organs of nourishment
-The liver of the wolf is said to help all pains of the liver. Galen said that he put it into the remedy of agrimony and found no added benefit over the remedy without it. The liver is slow to pass through the vessels, except the liver of fattened duck {cite:canon-ibn-sina-print-v1 p.531}.
+## Organ makanan
+Hati serigala dikatakan membantu semua nyeri hati. Galen mengatakan dia memberikannya pada pengobatan gremoni dan tidak menemukan manfaat tambahan dibandingkan pengobatan tanpa itu. Hati lambat melewati pembuluh darah, kecuali hati bebek yang beracun {cite:canon-ibn-sina-print-v1 p.531}.
 
-## Poisons and bites
-The liver of the rabid dog is given to drink and is said to help one it has bitten; they have said that it prevents the dread of water, and some of them lived, though they were also treated with other treatments {cite:canon-ibn-sina-print-v1 p.531}.
+## toksin
+Hati anjing yang terinfeksi diberikan untuk diminum dan dikatakan membantu mereka yang menggigitnya; dikatakan dapat mencegah rasa takut terhadap air, dan beberapa masih bertahan meskipun telah diobati dengan pengobatan lain {cite:canon-ibn-sina-print-v1 p.531}.

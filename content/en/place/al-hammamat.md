@@ -2,10 +2,11 @@
 id: place/al-hammamat
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/al-hammamat.md}
 ---
-## Summary
-Al-Hammamat was a cape on the coast of Ifriqiya east of Tunis, a long stage from the city, with a built fortress on a point jutting into the sea. {cite:nuzhat-al-mushtaq-2002 p.293}
+## Ringkasan
+Dove diarahkan di pesisir Ifriqiya di timur Tunisia, jauh dari kota, dengan sebuah benteng yang dibangun di titik laut yang menonjol. {cite:nuzhat-al-mushtaq-2002 p.293}
 
 ## Details
-Al-Idrisi says that between Tunis and al-Hammamat lies a long stage which is the width of the island called Jazirat Bashu, a blessed, pleasant land of olive trees, continuous settlements, ponds, goods and crops {cite:nuzhat-al-mushtaq-2002 p.293}. Tracing the coast, he notes that from Qasr al-Khayyat to Qasr al-Takhil is six miles, then seven miles to Taraf al-Hammamat, a built fortress on a point entering the sea about a mile {cite:nuzhat-al-mushtaq-2002 p.302}. From al-Hammamat to al-Manar, also a fortress, is five miles set back from the sea {cite:nuzhat-al-mushtaq-2002 p.302}.
+Al-Idrissi mengatakan bahwa di antara Tunis dan Hammamet terdapat area panjang di seluruh pulau yang disebut Bashou Butcher, sebuah tanah yang diberkati dan indah yang dipenuhi pohon zaitun, pemukiman yang berkesinambungan, kolam, barang, dan tanaman {cite:nuzhat-al-mushtaq-2002 p.293}. Dengan mengikuti pantai, dicatat bahwa Istana Khayyat berjarak enam mil ke Istana Takhil, lalu tujuh mil ke Kawasan Hammamet, sebuah benteng yang dibangun di titik masuk laut sekitar satu mil {cite:nuzhat-al-mushtaq-2002 p.302}. Dari Hamama ke Al Manar, yang juga merupakan benteng, lima mil dari laut {cite:nuzhat-al-mushtaq-2002 p.302}.

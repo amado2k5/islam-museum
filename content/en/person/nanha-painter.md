@@ -2,21 +2,15 @@
 id: person/nanha-painter
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/beach-grand-mogul-1978 scan pp. 147"
-  translator_of: content/ar/person/nanha-painter.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nanha-painter.md}
 ---
-## Summary
-Nanha was the uncle of the painter [[person/bishan-das|Bishan Das]], though the two were of about the same age. He was painting by at least the mid-1580s, and his work is found in almost all the major manuscripts of [[person/jalal-al-din-akbar|Akbar]]'s reign. {cite:beach-grand-mogul-1978 p. 147}
+## Ringkasan
+Itu paman fotografer. [[person/bishan-das|Bishan Das]], meskipun usianya hampir sama. Lukisan dimulai setidaknya pada pertengahan 1880-an, dan karyanya ditemukan dalam sebagian besar manuskrip utama pada masa itu [[person/jalal-al-din-akbar|Terbesar]]. {cite:beach-grand-mogul-1978 p. 147}
 
-## His specialty
-Milo Cleveland Beach notes that Mughal painters had specialties of subject: three of Nanha's greatest works for [[person/jahangir-mughal|Jahangir]] show lions in combat with men — a folio of the Anwar-i-Suhaili (1604–10), an attributed Jahangir-nama page of an event of 1615, and Lion Attacking a Man. The narrative dominates; his palette is earthy brown and green, his touch light and quiet, unlike [[person/ustad-mansur|Mansur]]'s brilliant colour and arranged composition. {cite:beach-grand-mogul-1978 p. 147} The final author page of the Diwan of Amir Hasan Dihlavi (Allahabad, 1602) may be his, a perfect transition, for Beach, between the taste of Akbar and that of Jahangir. {cite:beach-grand-mogul-1978 p. 147}
+## Spesialisasi
+Milo Cleveland Beach mengatakan bahwa fotografer Mongol mengkhususkan diri pada subjek, sebagai tiga karya terbesar yang kami dedikasikan di era [[person/jahangir-mughal|Jahangir]] Gambaran singa bergulat dengan manusia: halaman dalam "Anwar Suhaili" (1604–1610 M), halaman yang dikaitkan dengan "Jahangirnama" dari peristiwa tahun 1615 M, dan "Singa Menyerang Manusia." Narasi dominan, warnanya coklat tanah dan hijau, sentuhannya ringan dan tenang, kontras dengan warna-warna [[person/ustad-mansur|Mansour]] Al-Bahira dan komposisinya yang rapi. {cite:beach-grand-mogul-1978 p. 147} Halaman terakhir buku penulis mungkin ada dalam Diwan Amir Hasan al-Dehlawi (Allahabad, 1602 M), yang bagi penulis mewakili transisi antara selera Akbar dan selera Jahangir. {cite:beach-grand-mogul-1978 p. 147}
 
-## Under Shah Jahan
-Portraits on [[person/shah-jahan-mughal|Shah Jahan]]'s album pages suggest he worked for that emperor too; his last works are technically superb, intense characterisations set in the artificial floral settings of the period. Beach sees him as always following prevailing patterns and growing ever more skilful, but not an innovator like [[person/payag-painter|Payag]] or [[person/abu-al-hasan-nadir-al-zaman|Abu'l Hasan]]. {cite:beach-grand-mogul-1978 p. 147}
+## Pada masa pemerintahan Shah Jahan
+Foto-fotonya dalam album [[person/shah-jahan-mughal|Shah Jahan]] menunjukkan bahwa itu juga merupakan karyanya, dan karya-karya terakhirnya sangat dipenuhi secara teknis, dengan lanskap bunga yang dihaluskan dengan karakter periode tersebut. Penulis percaya bahwa ia selalu mengikuti metode yang berlaku dan menjadi lebih terampil, tanpa pernah mengulangi [[person/payag-painter|Piag]] Atau [[person/abu-al-hasan-nadir-al-zaman|Abu al-Hasan]]. {cite:beach-grand-mogul-1978 p. 147}

@@ -2,15 +2,19 @@
 id: event/killing-of-muhammad-ibn-abi-bakr
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/killing-of-muhammad-ibn-abi-bakr.md}
 ---
-## Overview
-Al-Baladhuri relates that [[person/muhammad-ibn-abi-bakr|Muhammad ibn Abi Bakr]] was appointed governor of Egypt twice in the caliphate of Ali, and was then killed and burned by [[person/muawiya-ibn-khudayj|Muawiya ibn Hudayj]]. {cite:futuh-buldan-maarif-1407}
+## Ringkasan
+Al-Baladhuri menceritakan bahwa [[person/muhammad-ibn-abi-bakr|Muhammad ibn Abi Bakr]] Ia memerintah Mesir dua kali selama kekhalifahan Ali, lalu membunuhnya [[person/muawiya-ibn-khudayj|Muawiyah bin Hadij]] Dan membakarnya. {cite:futuh-buldan-maarif-1407}
 
-## Egypt after Uthman's killing
-Al-Baladhuri says that [[person/muhammad-ibn-abi-hudhayfa|Muhammad ibn Abi Hudhayfa]] prevailed over Egypt after the killing of Uthman. Then Ali appointed Qays ibn Sa'd over it, and he removed him; he appointed Muhammad ibn Abi Bakr, and he removed him and appointed Malik al-Ashtar, who fell ill at al-Qulzum. Then he returned Muhammad to it a second time. {cite:futuh-buldan-maarif-1407}
+## Mesir setelah pembunuhan Othman
+Al-Baladhuri menyebutkan bahwa [[person/muhammad-ibn-abi-hudhayfa|Muhammad ibn Abi Hudhayfah]] Ia menguasai Mesir setelah pembunuhan Uthman. Kemudian Ali menunjuk Qays ibn Sa'd sebagai pemimpin, memecatnya, mengangkat Muhammad ibn Abi Bakr, memecatnya, dan mengangkat Malik al-Ashtar, yang telah memimpin al-Qilzam. Kemudian Muhammad kembali ke sana. {cite:futuh-buldan-maarif-1407}
 
-## The killing
-Muawiya ibn Hudayj killed him and burned him inside the body of a donkey, according to al-Baladhuri. {cite:futuh-buldan-maarif-1407}
+## Pembunuhan
+Muawiyah ibn Hudayj membunuhnya dan membakarnya di dalam keledai, menurut Al-Baladhuri. {cite:futuh-buldan-maarif-1407}
 
-The place of the event in the museum's data is [[place/al-fustat|Fustat]], and the Gregorian date is derived.
+Lokasi dalam data museum [[place/al-fustat|Fustat]], dan tanggal Gregorian diturunkan.
+
+## Novel Buku (dari buku Al-Sallabi)
+Al-Sallabi menyebutkan bahwa pembunuhan Muawiyah ibn Khadij oleh Muhammad ibn Abi Bakr secara otentik dibuktikan melalui rantai otentik dari Abu Awanah dari Abd al-Rahman ibn Shamasa, dan bahwa Aisha bertanya kepada narator tentang Ibn Khadij, yang mengatakan bahwa dia adalah pemimpin terbaik. Dia berkata: "Bukankah saudara saya tidak menghalangi saya untuk menceritakan apa yang saya dengar?" {cite:sallabi-ali-vol1 p. 336}{cite:sallabi-ali-vol1 p. 337}. Buku ini menyajikan novel 'Burning in the Inside of a Donkey' sebagai pemancar {cite:sallabi-ali-vol1 p. 339}, dan ia membantah tuduhan membunuh Uthman {cite:sallabi-ali-vol1 p. 338}.

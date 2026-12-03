@@ -1,14 +1,15 @@
 ---
 id: place/aral
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/aral.md}
 ---
 ## Overview
-The Aral is a large, slightly salty lake in western Turkestan, lying between about 43 and 46 degrees north and 76 and 79 degrees east. In 1942 its area was 66,458 sq km, of which 2,345 sq km were islands. The largest islands are Tokmak Ata at the mouth of the Amu Darya, Ostrov Vozrozhdeniya (formerly Nicholas Island, discovered in 1848), Barsa Kelmez and Kug Aral. The lake is about 428 km long from north-east to south-west, and its average depth is about 16 m, reaching 20 to 25 m in the middle and up to 68 m in the west. {cite:encyclopaedia-of-islam-2 vol. 1 p. 631}
+Laut Aral adalah danau besar yang agak asin di Turkestan Barat, terletak di antara lintang 43 dan 46 derajat utara serta bujur 76 hingga 79 derajat timur. Luas wilayahnya pada tahun 1942 sekitar 66.458 km², di mana 2.345 km² merupakan pulau. Pulau-pulau terbesarnya adalah Tokmak Ata di muara Amu Darya, Ustro Vuzurgdnya (Pulau Renaisans, sebelumnya dikenal sebagai Nicholas, ditemukan pada tahun 1848), Parsa Klems, dan Kok Aral. Panjangnya sekitar 428 km dari timur laut ke barat daya, dengan kedalaman rata-rata sekitar 16 meter, area pusat 20 hingga 25 meter dan lebar sekitar 68 meter ke barat. {cite:encyclopaedia-of-islam-2 vol. 1 p. 631}
 
-## Level and outflow
-In prehistoric times the lake stood some 4 m above its present waterline and was linked, through the Uzboy, with the Caspian Sea. It has had no outlet since then. Its level has risen and fallen since the nineteenth century: it fell between 1860 and 1880, rose until 1915, and fluctuated by 3.1 m between 1874 and 1931. The Amu Darya and the Sir Darya flow into it. {cite:encyclopaedia-of-islam-2 vol. 1 p. 631}
+## Bangkit dan Berdiri
+Pada zaman kuno, danau ini sekitar 4 meter lebih tinggi dari permukaan saat ini dan terhubung melalui Ozboy ke Laut Kaspia, sehingga sejak itu tidak memiliki muara. Tingkatnya berfluktuasi sejak abad kesembilan belas: turun antara tahun 1860 dan 1880, naik hingga 1915, dan berfluktuasi 3,1 meter antara tahun 1874 dan 1931. Sungai Amu Darya dan Syr Darya mengalir ke dalamnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 631}
 
-## Medieval descriptions
-Ibn Rusta is the first Islamic geographer to describe the lake, without naming it, and gives its circumference as 80 farsakhs. al-Istakhri and the later geographers describe it, under the name Khwarazm, as a closed salt lake that lay to the right of the road from Gurgandj to the Pechenegs, with no connection to the Sir Darya. al-Mas'udi, by contrast, says that a "Lake of Djurdjaniyya" was linked to the Caspian. Some later writers doubted that the lake existed at all, and others reported that the Sir Darya, in the west, ran out into sand. The entry concludes that these accounts cannot be trusted without checking. {cite:encyclopaedia-of-islam-2 vol. 1 p. 631}
+## Deskripsi dalam Sumber Menengah
+Ibn Rusta adalah ahli geografi Muslim pertama yang menggambarkan danau ini tanpa menamainya, sehingga lingkarannya menjadi 80 farsakh. Al-Istakhri dan ahli geografi lain kemudian menyebutnya sebagai danau garam tertutup yang terletak di sisi kanan jalan dari Jurjanj ke Bajnak, tanpa koneksi ke Sungai Sir Darya. Sementara itu, al-Mas'udi menyebutkan bahwa 'Danau Jurjani' terhubung ke Laut Kaspia. Beberapa penulis kemudian meragukan keberadaan danau ini sama sekali, sementara yang lain menyatakan bahwa Sir Darya di barat berakhir di pasir. Pendahuluan menyimpulkan bahwa catatan-catatan ini tidak dapat dipercaya tanpa verifikasi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 631}

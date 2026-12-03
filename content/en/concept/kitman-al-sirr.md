@@ -2,18 +2,19 @@
 id: concept/kitman-al-sirr
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kitman-al-sirr.md}
 ---
-## Summary
-Sheikh Omar Abdelkafy counts the keeping of secrets among the first of the [[concept/amanah|trusts]], and gives the example of money deposited with a friend that is returned on time. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:22:00}
-He condemns the spreading of what happens in homes and gatherings, and holds that what is said in a gathering is a trust that should not leave it. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:23:30}
+## Ringkasan
+Sheikh Omar Abdel Kafi menganggap menghafal rahasia sebagai yang pertama [[concept/amanah|Trust]], dan ia memberikan contoh uang yang disetorkan seseorang kepada teman dan mengembalikannya pada waktu yang ditentukan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:22:00}
+Sheikh mengutuk pengungkapan apa yang terjadi di rumah dan pertemuan, dan percaya bahwa apa yang terjadi di pertemuan adalah kepercayaan yang tidak bisa diputuskan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:23:30}
 
-## The speaker's view: spreading the secrets of homes
-He criticises those who spread the secrets of homes among female friends and relatives, and calls this a betrayal that ruins homes and makes light of the Hereafter. He says that some women, in their gatherings, reveal what passes between spouses (needs_source: this detail is spoken once in the recording and has not been verified). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:22:30}
-He holds that curiosity divides people and draws them into the secrets of others, and that what is said in a gathering is a trust that should not leave it. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:23:30}
+## Pendapat Sheikh: Mengungkap rahasia rumah tangga
+Sheikh mengkritik mereka yang mengungkapkan rahasia rumah tangga antara teman dan kerabat, menganggap ini sebagai pengkhianatan yang menghancurkan rumah dan meremehkan Akhirat. Ia mengatakan bahwa beberapa wanita mengungkapkan apa yang terjadi antara suami dan istri dalam pertemuan mereka. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:22:30} ⁦(needs_source: ورد هذا التفصيل مرة واحدة في التسجيل ولم يُتحقق منه)⁩
+Sheikh percaya bahwa kecintaan pada rasa ingin tahu memecah belah orang dan membawa mereka ke dalam rahasia orang lain, dan apa yang terjadi dalam pertemuan itu adalah kepercayaan yang tak pernah lepas. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:23:30}
 
-## The story of Abu Bakr and Umar
-He recounts that Abu Bakr asked Umar whether he had found anything from him, and that Umar admitted he had heard the Prophet mention Hafsa. He counts this as fulfilling the trust of keeping a secret (needs_source: the narration is garbled in some of its wording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:45:30}
+## Kisah Abu Bakr dan Umar
+Sheikh menceritakan bahwa Abu Bakr bertanya kepada Umar apakah ia menemukan sesuatu darinya, yang kemudian Umar mengakui bahwa ia mendengar Nabi menyebut Hafsa, dan Sheikh menganggap ini sebagai bentuk pemenuhan kepercayaan untuk menyimpan rahasia ⁦(needs_source: الرواية مشوشة في بعض ألفاظها)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:45:30}
 
-## The speaker's view: the chest as a grave for a secret
-He reports the saying of the scholars that a person's chest should be a store for a secret that it does not release, then speaks of young men studying in America and of an account about Arab students, which is garbled (needs_source: the saying is not attributed to a named author in the recording, and the account is garbled). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:46:00}
+## Pendapat Sheikh: Dada seseorang adalah kuburan rahasia
+Sheikh mengutip para sarjana yang mengatakan bahwa dada seseorang harus menjadi tempat menyimpan rahasia yang tidak bisa diungkapkan, lalu ia berbicara tentang anak-anak yang belajar di Amerika dan kisah tentang mahasiswa Arab, yang tampak membingungkan ⁦(needs_source: القول غير منسوب إلى قائله في التسجيل، والحكاية مشوشة)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep02 00:46:00}

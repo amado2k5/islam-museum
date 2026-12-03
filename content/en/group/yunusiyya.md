@@ -1,16 +1,16 @@
 ---
 id: group/yunusiyya
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/group/yunusiyya.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/yunusiyya.md}
 ---
 ## Overview
-The Yunusiyya are an order of dervishes, named after Shaykh Yunus ibn Yusuf al-Mukhariqi, and known by his name. {cite:wafayat-ayan p.256-257}
+Yunusis adalah sekte para dervish, dinamai menurut Sheikh Yunus bin Yusuf Al-Mukhariqi, dan dikenal dengan namanya. {cite:wafayat-ayan p.256-257}
 
-## Their sheikh
-Ibn Khallikan states that in the eyes of his followers, Yunus was a "majdhub" without a shaykh. They call anyone who did not have a shaykh a majdhub, meaning he was drawn to the path of goodness and righteousness. {cite:wafayat-ayan p.256-257}
+## Sheikh mereka
+Ibn Khallikan menyebutkan bahwa di mata para pengikutnya, Yunus adalah "Majdub" tanpa sheikh. Mereka menyebut mereka yang tidak memiliki Sheikh Majdub, artinya ia tertarik pada jalan kebaikan dan kebenaran. {cite:wafayat-ayan p.256-257}
 
-His tomb is located in his village of al-Qanniyya, in the Dara district, and it is well known and visited. {cite:wafayat-ayan p.256-257}
+Makamnya terletak di desanya Al-Qaniya di daerah Durra, dan tempat ini terkenal serta tempat yang bagus untuk dikunjungi. {cite:wafayat-ayan p.256-257}
 
-A second source is needed: the story of Yunus and the accounts of the order.
+Sumber kedua diperlukan: kisah Yunus dan narasi monastik.

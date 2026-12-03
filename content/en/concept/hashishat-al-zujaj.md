@@ -2,16 +2,17 @@
 id: concept/hashishat-al-zujaj
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hashishat-al-zujaj.md}
 ---
 
-## Nature and actions
-Nature: a plant used to polish glass. {cite:canon-ibn-sina-print-v1 p.487}
-Actions: binding with moisture, sticking, cleansing and softening. {cite:canon-ibn-sina-print-v1 p.488}
+## Alam dan Tindakan
+Alam: Tanaman yang digunakan untuk memoles kaca. {cite:canon-ibn-sina-print-v1 p.487}
+Tindakan: Menempel pada kelembapan, adhesi, membersihkan, dan melunakkan. {cite:canon-ibn-sina-print-v1 p.488}
 
 ## Uses by organ
-Swellings: soothes swellings; its leaf is drunk for carbuncle, for burns from fire and for phlegmy swellings; its juice with white lead (asfidaj al-rasas) on nettle-rash and redness; it is used as a gargle for swelling of the tonsils. {cite:canon-ibn-sina-print-v1 p.488}
-Joints: a cerate on gout. {cite:canon-ibn-sina-print-v1 p.488}
-Organs of the head: its juice with rose oil for ear pain, dropped in, and its juice for swelling of the tonsils. {cite:canon-ibn-sina-print-v1 p.488}
-Organs of breathing: its juice is sipped for chronic cough. {cite:canon-ibn-sina-print-v1 p.488}
-Excretory organs: removes piles. {cite:canon-ibn-sina-print-v1 p.488}
+Pembengkakan: meredakan pembengkakan; daunnya diserap untuk pendinginan karbon, luka bakar akibat api, dan pembengkakan flegmatik; ekstraknya dengan timbal putih (Asvage Races) pada ruam jelatang dan kemerahan; digunakan sebagai kumur untuk pembengkakan amandel. {cite:canon-ibn-sina-print-v1 p.488}
+Sendi: Satu pil untuk asam urat. {cite:canon-ibn-sina-print-v1 p.488}
+Organ kepala: jus dengan minyak mawar untuk mengatasi sakit telinga, dan jusnya untuk amandel yang bengkak. {cite:canon-ibn-sina-print-v1 p.488}
+Organ pernapasan: Jusnya diminum untuk batuk kronis. {cite:canon-ibn-sina-print-v1 p.488}
+Organ ekskretori: menghilangkan tumpukan. {cite:canon-ibn-sina-print-v1 p.488}

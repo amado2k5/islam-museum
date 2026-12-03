@@ -2,7 +2,8 @@
 id: person/karim-salama
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/karim-salama.md}
 ---
-## Overview
-Karim Salama, born in Arizona to an Egyptian father and an American mother, is an American Muslim country singer. He mixed alt-country with Islamic themes, and one of his songs is "It Is a Journey of Faith". {cite:wikidata}
+## Ikhtisar
+Karim Salama (lahir di Arizona dari ayah Mesir dan ibu Amerika) adalah penyanyi country Muslim Amerika; ia memadukan lagu-lagu alt-country dengan konsep Islam, dan di antara lagunya adalah "It Is the Journey of Faith." {cite:wikidata}

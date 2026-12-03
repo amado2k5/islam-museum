@@ -2,18 +2,19 @@
 id: building/selimiye-mosque-uskudar
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/selimiye-mosque-uskudar.md}
 ---
 
 ## Summary
-Selimiye Cami in Üsküdar stands directly behind the huge Selimiye Barracks on the Asian Marmara shore; Selim III built it in 1803–4 for the troops quartered in the barracks bearing his name — the last and one of the handsomest of the pure baroque mosques {cite:freely-ottoman-architecture-2011 p.408-409}.
+Masjid Selimiye di Üsküdar berdiri tepat di belakang barak besar Selimiye di pesisir Asia; masjid ini dibangun oleh Selim III pada tahun 1803-1804 untuk para tentara yang ditempatkan di barak yang dinamai namanya. Ini adalah masjid Barok murni terakhir dan terindah {cite:freely-ottoman-architecture-2011 p.408-409}.
 
-## Description
-The mosque sits in an exceptionally lovely garden with three of the city's finest plane trees; the western gallery, mihrab and mimber are of highly polished grey marble, and the sultan's loge takes kiosk form — a feature later imperial mosques adopted {cite:freely-ottoman-architecture-2011 p.409}. The külliye also included a mektep, çeşme, sebil and a muvakkithane for the mosque astronomer {cite:freely-ottoman-architecture-2011 p.409}.
+## Deskripsi
+Masjid ini terletak di taman yang indah di antara tiga pohon terbang terindah di kota; halaman barat, mihrab, dan mimbar terbuat dari marmer abu-abu yang dipoles, dan belati (pertemuan Sultan) berbentuk seperti kios — sebuah ciri khas yang menjadi ciri khas masjid-masjid Sultan berikutnya {cite:freely-ottoman-architecture-2011 p.409}. Perguruan tinggi ini memiliki kantor, air mancur, air mancur, dan rumah tambang untuk masjid {cite:freely-ottoman-architecture-2011 p.409}.
 
 ## For young visitors
-Behind Üsküdar's giant barracks stands a small elegant mosque Selim III built for its troops — the last of the baroque-style mosques.
+Di belakang barak Ottoman terbesar di Üsküdar terdapat sebuah masjid kecil yang elegan dibangun oleh Sultan Selim III untuk para prajuritnya — masjid bergaya Barok terakhir.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 408–409 (Selimiye Cami, Üsküdar).
-- Record created in this batch; distinct from building/selimiye-mosque (Edirne).
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص408-409 (Selimiye Cami, Üsküdar).
+- Kartu yang dibuat dalam batch ini; jangan disamakan dengan bangunan/masjid selimiye (Edirne).

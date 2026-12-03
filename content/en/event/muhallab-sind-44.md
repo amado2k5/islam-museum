@@ -2,12 +2,13 @@
 id: event/muhallab-sind-44
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/muhallab-sind-44.md}
 ---
 ## Overview
-In 44 AH, in the days of Mu'awiya, [[person/al-muhallab-ibn-abi-sufra|al-Muhallab ibn Abi Sufra]] raided the frontier of India, and reached Banna and the marshes between Multan and Kabul, and the enemy met him and he fought them. {cite:futuh-buldan-maarif-1407}
+Pada tahun 44 H, pada masa Muawiya, [[person/al-muhallab-ibn-abi-sufra|Al-Mahlaba ibn Abi Safra]] Ia menyerang perbatasan India, mencapai Banna dan rawa-rawa antara Multan dan Kabul, menghadapi musuh, dan melawan mereka. {cite:futuh-buldan-maarif-1407}
 
-## Hamstringing the horses
-In the land of [[place/qiqan|al-Qiqan]] al-Muhallab met eighteen Turkish horsemen on hamstrung horses. They fought him and all were killed. Al-Muhallab said something to the effect: these foreigners are not more entitled than we are to gird up. So he hamstrung his horses, and according to the account he was the first of the Muslims to do this. {cite:futuh-buldan-maarif-1407}
+## Pengekangan kuda
+Di tanah [[place/qiqan|Puyuh]] Al-Mahal bertemu delapan belas penunggang kuda Turki di atas kuda berpelana. Dia melawannya dan membunuh semuanya. Al-Mahlab berkata kurang lebih seperti ini: Orang asing ini tidak lebih dari kami yang berhak melengkapi. Jadi dia membekukan kudanya, dan menurut catatan, dia adalah Muslim pertama yang melakukannya. {cite:futuh-buldan-maarif-1407}
 
-A second source is needed: the data gives neither a date nor a second account.
+Sumber kedua diperlukan: data tidak memberikan tanggal atau narasi kedua.

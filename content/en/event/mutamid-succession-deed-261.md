@@ -2,13 +2,14 @@
 id: event/mutamid-succession-deed-261
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mutamid-succession-deed-261.md}
 ---
 ## Overview
-In 261 AH the caliph [[person/al-mutamid|al-Mu'tamid]] gave allegiance to make his son Ja'far, known as al-Mufawwad ila Allah, his heir, and after him his brother [[person/abu-ahmad-al-muwaffaq|al-Muwaffaq]] Talha. {cite:tarikh-khulafa-minhaj-1434 p.565}
+Pada tahun 261 H, Khalifah [[person/al-mutamid|terakreditasi]] Ia bersumpah setia untuk menjadikan putranya Ja'far, yang dikenal sebagai 'Delegasi kecuali Tuhan,' sebagai ahli warisnya, dan setelahnya sebagai saudaranya [[person/abu-ahmad-al-muwaffaq|sesuai dengan]] Talha. {cite:tarikh-khulafa-minhaj-1434 p.565}
 
-## Division of provinces
-He appointed his son over the Maghrib, Syria, the Jazira and Armenia. He appointed his brother over the East, Iraq, Baghdad, the Hijaz, Yemen, Fars, Isfahan, al-Rayy, Khurasan, Tabaristan, Sistan and Sind. He gave each of them two banners, white and black. {cite:tarikh-khulafa-minhaj-1434 p.565}
+## Pembagian provinsi
+Ia menunjuk putranya atas Maroko, Suriah, Semenanjung Arab, dan Armenia. Ia mengangkat saudaranya atas Timur, Irak, Baghdad, Hijab, Yaman, Persia, Isfahan, Rayy, Khorasan, Tabaristan, Sistan, dan Sindh. Ia memberikan masing-masing dari mereka dua panji, putih dan hitam. {cite:tarikh-khulafa-minhaj-1434 p.565}
 
-## The condition
-He stipulated that if anything befell him, the matter would go to his brother if his son had not come of age. He wrote the deed and sent it with the chief judge Ibn Abi al-Shawarib to be hung in the Ka'ba. {cite:tarikh-khulafa-minhaj-1434 p.565}
+## Status
+Ia memutuskan bahwa jika sesuatu terjadi padanya, masalah itu akan diserahkan kepada saudaranya jika putranya tidak mencapai usia dewasa. Ia menulis dokumen itu dan mengirimkannya bersama hakim utama bin Abi al-Sharib untuk digantung di Ka'bah. {cite:tarikh-khulafa-minhaj-1434 p.565}

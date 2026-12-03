@@ -2,39 +2,40 @@
 id: person/sabri-mudallal
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sabri-mudallal.md}
 ---
 
-# Sabri Mudallal
+# Sabri yang manja
 
 ## Summary
 
-Sabri Mudallal (1918 – August 2006) was a munshid, singer and composer from [[place/aleppo|Aleppo]], a master of traditional Syrian music and religious song, called 'the shaykh of singers'. {cite:wikipedia-sabri-mudallal-en} {cite:wikidata-sabri-mudallal}
+Sabri Mudallal (1918 – Agustus 2006) adalah seorang penyanyi, penyanyi, dan komposer dari [[place/aleppo|Aleppo]], salah satu tokoh terkemuka dalam musik tradisional Suriah dan nyanyian keagamaan, dan diberi gelar Sheikh of Singers. {cite:wikipedia-sabri-mudallal-en} {cite:wikidata-sabri-mudallal}
 
-## Early life and training
+## Kehidupan Awal dan Pembelajaran
 
-He was born in Aleppo's al-Jalloum quarter into a musical milieu; his father took him to Sufi dhikr ceremonies and sent him to Qur'an school to memorise and learn recitation. His teacher saw his gift and sent him to Omar al-Batsh, one of Aleppo's great masters of classical Arabic music, under whom he learned the maqams, the muwashshah, the dawr, the layali, the qasida, the mawwal and the Aleppine qudud; the first piece he learned was al-Batsh's own muwashshah 'Kahhal al-Sihr Uyunan' in maqam bayat. {cite:wikipedia-sabri-mudallal-en}
+Ia lahir di lingkungan Al-Jallum, Aleppo dan tumbuh dalam lingkungan musik. Ayahnya menemaninya ke lingkaran peringatan Sufi dan mengirimnya ke sekolah untuk menghafal Al-Qur'an serta belajar Tajweed. Gurunya mengenali bakatnya dan menyarankan agar ia belajar dari Omar Al-Batsh, salah satu master besar musik Arab klasik di Aleppo. Ia belajar dari gurunya maqamat, muwashshah, dur, al-layali, qasida, mawal, dan Aleppine qudud. Muwashsh pertama yang dipelajari Al-Batsh adalah 'Kahl al-Sahar 'Uyun' dari Maqam Al-Bayat. {cite:wikipedia-sabri-mudallal-en}
 
-## Muezzin and munshid
+## Muezzin dan chanter
 
-He served as a muezzin at the [[building/jami-halab-al-kabir|Great Mosque of Aleppo]], first sang on Syrian radio in 1949, and in 1954 founded a religious-song ensemble with the Aleppine munshid Hassan Haffar. His repertoire was mainly sacred, and he was known above all for the Andalusian muwashshah and the wasla suite, though he sang secular music too; he was the first to sing 'Ib'atli Jawab' (1949), later famous in Sabah Fakhri's voice. {cite:wikipedia-sabri-mudallal-en}
+Kerja muezzin di [[building/jami-halab-al-kabir|Masjid Umayyah Agung di Aleppo]], ia pertama kali bernyanyi di radio Suriah pada tahun 1949, dan pada tahun 1954 mendirikan kelompok nyanyian keagamaan bersama penyanyi asal Aleppine, Hassan Al-Haffar. Sebagian besar penampilannya adalah nyanyian Islam, dan ia menjadi terkenal karena menguasai muwashshah dan wasla Andalusia, serta menyanyi secara sekuler. Ia adalah orang pertama yang menyanyikan "Send Me an Answer" pada tahun 1949, yang kemudian menjadi terkenal dengan suara Sabah Fakhri. {cite:wikipedia-sabri-mudallal-en}
 
-The Aleppine musicologist Muhammad Qadri Dallal, who published a study of his singing in 2006, finds the influence of the great Egyptian composers — Sayed Darwish, Mohamed El Qasabgi, Mohammed Abdel Wahab, Zakariya Ahmed, Dawood Hosni — giving religious song a new colour. He was known for circular breathing, which let him sing at length without a pause. {cite:wikipedia-sabri-mudallal-en}
+Peneliti Aleppo, Mohamed Qadri Dalal, yang menerbitkan studi tentang nyanyiannya pada tahun 2006, percaya bahwa gayanya dipengaruhi oleh komponis besar Mesir seperti Sayed Darwish, Mohamed Al-Qasabgi, Mohamed Abdel Wahab, Zakaria Ahmed, dan Dawood Hosni, sehingga memberikan warna baru pada nyanyian religius. Ia dikenal dengan teknik pernapasan melingkar, yang memungkinkannya bernyanyi dalam waktu lama tanpa berhenti. {cite:wikipedia-sabri-mudallal-en}
 
-## To the world
+## Kepada dunia
 
-In 1975 he took his ensemble, with Abdel Raouf Hallak and Hassan Haffar, to Paris for a concert of Islamic sacred song, released in 1980 as his first record, 'Muezzins d'Alep – Chants religieux de l'Islam'. In 1997 Mohamed Malas directed a documentary on him for Syrian television, 'Aleppo... Maqamat of Pleasure and Delight', and in the 1990s he sang with Aleppo's Ensemble Al-Kindi, leading to 'The Aleppian Music Room' (1998) and 'Songs from Aleppo' (Institut du Monde Arabe, 1999). {cite:wikipedia-sabri-mudallal-en}
+Ia melakukan perjalanan bersama bandnya, termasuk Abdul Raouf Hallaq dan Hassan Al-Haffar, ke Paris pada tahun 1975 untuk konser nyanyian Islam. Pada tahun 1980, album pertamanya "Muezzins of Aleppo – Religious Hymns from Islam" dirilis. Pada tahun 1997, Mohammad Mallas menyutradarai film dokumenter tentangnya untuk televisi Suriah berjudul "Aleppo... Maqamat Al-Masara." Pada tahun 1990-an, ia bernyanyi bersama band Al-Kindi Aleppo, menghasilkan album "Aleppo Music Room" (1998), diikuti oleh "Songs from Aleppo" (Arab World Institute, 1999). {cite:wikipedia-sabri-mudallal-en}
 
 ## Death
 
-He died in Aleppo in August 2006; Wikidata gives 21 August. {cite:wikipedia-sabri-mudallal-en} {cite:wikidata-sabri-mudallal}
+Ia meninggal di Aleppo pada Agustus 2006, dan Wikidata tersedia pada 21 Agustus. {cite:wikipedia-sabri-mudallal-en} {cite:wikidata-sabri-mudallal}
 
 ## Footprint
 
-Wikidata listed articles on him in five Wikipedia editions on 6 November 2026: Arabic, Egyptian Arabic, English, French and Mazanderani. {cite:wikidata-sabri-mudallal}
+Ia memiliki artikel di lima edisi Wikipedia menurut Wikidata pada 6 November 2026: Arab, Mesir, Inggris, Prancis, dan Mazandarani. {cite:wikidata-sabri-mudallal}
 
-## References
+## Referensi
 
-- English Wikipedia article, revision of 27 August 2026. {cite:wikipedia-sabri-mudallal-en}
+- Artikel Wikipedia bahasa Inggris, direvisi 27 Agustus 2026. {cite:wikipedia-sabri-mudallal-en}
 
-- Wikidata item Q3460731. {cite:wikidata-sabri-mudallal}
+- Elemen Wikidata Q3460731. {cite:wikidata-sabri-mudallal}

@@ -2,15 +2,16 @@
 id: event/timur-rise-773
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/timur-rise-773.md}
 ---
 ## Overview
-Al-Suyuti says that the beginning of the rising of [[person/timur-lang|Tamerlane]] was in 773 AH, and that it continued until he died on the night of Wednesday, the seventeenth of Sha'ban 807 AH. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
+Al-Suyuti mengatakan bahwa awal dari pemberontakan [[person/timur-lang|Tautan Timur]] Peristiwa itu terjadi pada tahun 773 H, dan berlangsung hingga kematiannya pada malam Rabu, tanggal tujuh belas Sha'ban 807 H. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
 
-## His origin
-Al-Suyuti relates that his origin was among the sons of peasants, who grew up stealing and robbing on the road, then joined the service of the master of the sultan's horses, and after his death was placed in his position, and he continued to rise. This is al-Suyuti's description. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
+## Asal Usul
+Al-Suyuti menceritakan bahwa asal-usulnya berasal dari anak-anak petani yang tumbuh dengan mencuri dan merampok di jalan, lalu bergabung dengan pelayanan Penguasa Kuda Sultan. Setelah kematiannya, ia ditempatkan pada posisinya dan terus naik pangkat. Inilah deskripsi Al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
 
-## Al-Suyuti's judgement
-Al-Suyuti describes what he did as ruining the lands and destroying the people, and quotes a verse comparing his deeds with those of the Tatars. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
+## Kekuasaan Soyoti
+Al-Suyuti menggambarkan apa yang dilakukannya sebagai penghancuran tanah dan rakyat, mengutip sebuah ayat yang membandingkan tindakannya dengan Tatar. {cite:tarikh-khulafa-minhaj-1434 p.758-759}
 
-In the text someone was asked about the year of his rising, and that report needs an additional source.
+Dalam teks tersebut, seseorang ditanya tentang tahun keberadaannya, dan laporan ini membutuhkan sumber tambahan.

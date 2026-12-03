@@ -2,7 +2,8 @@
 id: source/azhar-quran-building-society-shaltut
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/azhar-quran-building-society-shaltut.md}
 ---
 ## Overview
-A book by Imam Mahmud Shaltut, former shaykh of al-Azhar, in three chapters: knowledge's standing in Islam, the Islamic acts of worship, and the Muhammadan teachings and their connection to the cosmos; printed by the Islamic Research Academy in its scholarly series (1439/2018), 216 pages, under the Academy secretary-general's supervision.
+Kitab Imam Mahmoud Shaltout, mantan Sheikh Al-Azhar, dalam tiga bab: status pengetahuan dalam pandangan Islam, ibadah Islam, dan ajaran Muhammad serta kaitannya dengan alam semesta; diterbitkan oleh Akademi Riset Islam sebagai bagian dari seri ilmiahnya (1439 AH / 2018 M) dalam 216 halaman, diawasi oleh Sekretaris Jenderal Akademi.

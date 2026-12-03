@@ -2,10 +2,14 @@
 id: concept/al-sunna-al-nabawiyya
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-sunna-al-nabawiyya.md}
 ---
 ## Overview
-Sunna in language means a way, praiseworthy or blameworthy; for the muhaddithun it is everything transmitted from the Prophet — word, deed, approval, physical or moral trait, or biography before and after prophethood — and for the usulis what is transmitted of word, deed or approval establishing a legal ruling {cite:manhaj-tawthiq-al-sunna-azhar p. 24}{cite:manhaj-tawthiq-al-sunna-azhar p. 25}. It is the second root of rulings after the Qur'an: the Qur'an is worshipped in its wording and mass-transmitted, while the Sunna's wording is not worshipped, and what is certain is its totality not its details — it is the Book's clarification {cite:manhaj-tawthiq-al-sunna-azhar p. 22}. Al-Shafi'i is quoted that the "wisdom" joined to the Book in the verses is the Sunna.
+Sunnah dalam bahasa adalah tatanan Sufi, baik dipuji maupun patut disalahkan. Menurut para ulama hadits, ini adalah segala sesuatu yang dikaitkan dengan Nabi dalam hal ucapan, tindakan, penegasan, sifat moral, sifat moral, atau perilaku sebelum dan sesudah Kenabian. Menurut ulama usul, apa yang disampaikan darinya dalam hal ucapan, tindakan, atau penetapan menetapkan aturan hukum {cite:manhaj-tawthiq-al-sunna-azhar p. 24}{cite:manhaj-tawthiq-al-sunna-azhar p. 25}. Ini adalah dasar kedua dari peraturan setelah Al-Qur'an: Al-Qur'an disembah dalam kata-katanya dan disampaikan melalui mutawatir, sedangkan kata-kata Sunnah tidak disembah dan firman itu tidak sepenuhnya dipahami, tidak dirinci. Ini adalah pernyataan dari Kitab {cite:manhaj-tawthiq-al-sunna-azhar p. 22}. Dilaporkan dari Al-Shafi'i bahwa hikmah yang terkait dengan Kitab dalam ayat-ayat tersebut adalah Sunnah.
 
-## Sha'rawi on wisdom
-Sha'rawi reads «the Book» in Abraham's prayer as the Qur'an and «the wisdom» as the sayings of the Messenger of God, which are taught after the Qur'an is recited, relying on the verse that tells the wives of the Prophet to remember what is recited in their homes of God's signs and wisdom. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.589} {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.590}
+## Ucapan Al-Shaarawi dengan bijaksana
+Al-Shaarawi percaya bahwa 'Kitab' dalam doa Ibrahim adalah Al-Qur'an, dan 'Hikmat' merujuk pada firman Rasulullah yang dipelajari setelah membaca Al-Qur'an. Ia mengutip ayat yang memerintahkan istri-istri Nabi untuk menyebutkan ayat-ayat dan hikmah yang dibacakan di rumah mereka. {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.589} {cite:tafsir-sharawi-khawatir-scan-pp-501-1000 p.590}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyatakan dalam definisi singkatnya: "Sunnah nabi adalah manifestasi praktis Islam; ia memperjelas bagaimana menyembah Tuhan, bagaimana berinteraksi dengan orang, dan bagaimana menetapkan moral serta perilaku berdasarkan kebenaran, belas kasihan, keadilan, kemurnian, dan karakter baik." {cite:islamenc 115/35786}

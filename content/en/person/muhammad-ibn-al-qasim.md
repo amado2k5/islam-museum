@@ -2,15 +2,16 @@
 id: person/muhammad-ibn-al-qasim
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-al-qasim.md}
 ---
 
 ## Overview
-Muhammad ibn al-Qasim al-Thaqafi, conqueror of Sind in the caliphate of al-Walid ibn Abd al-Malik. {cite:salabi-umayyad-state-2020 p.101-102}
+Muhammad ibn al-Qasim al-Dhakafi, penakluk rantai pada masa kekhalifahan al-Walid ibn Abd al-Malik. {cite:salabi-umayyad-state-2020 p.101-102}
 
-## The campaign
-The book says that al-Hajjaj appointed him over the frontier of Sind and added to him six thousand men of the Syrian army. The expedition took Daybul, Nirun, al-Ruwar and Multan, and Dahir was killed in his battle on the River Mihran. It is related that the expenses of the campaign reached sixty million dirhams. Then Salih ibn Abd al-Rahman removed him and imprisoned him at Wasit, and the reports of his death differ. {cite:salabi-umayyad-state-2020 p.102-107}
+## Kampanye
+Buku tersebut menyebutkan bahwa al-Hajjaj diangkat melintasi perbatasan Sindh dan menambah enam ribu tentara Suriah. Kampanye ini merebut Daybol, Nero, Ruwar, dan Multan, dan Dhahir tewas dalam pertempurannya di Sungai Mehran. Dikatakan bahwa biaya kampanye mencapai enam puluh juta dirham. Kemudian Saleh ibn Abd al-Rahman mengasingkannya dan memenjarakannya di Wasit, dan laporan tentang kematiannya bervariasi. {cite:salabi-umayyad-state-2020 p.102-107}
 
-Al-Baladhuri relates that al-Walid moved to Antioch a group of the Zutt of Sind, whom Muhammad ibn al-Qasim had sent to al-Hajjaj. {cite:futuh-buldan-maarif-1407 p.221-222}
+Al-Baldhuri menceritakan bahwa Al-Walid memindahkan sekelompok Sind Zut ke Antiokhia, yang kemudian dikirim Muhammad ibn al-Qasim ke al-Hajjaj. {cite:futuh-buldan-maarif-1407 p.221-222}
 
-See [[event/conquest-of-sind-89|the conquest of Sind]].
+lihat [[event/conquest-of-sind-89|Invasi Indus]].

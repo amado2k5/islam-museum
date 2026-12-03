@@ -2,15 +2,16 @@
 id: concept/fath-anwa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/fath-anwa.md}
 ---
-## Overview
-In al-Baladhuri, *fath anwatan* (conquest by force) is the taking of a city or a land by fighting and siege. It is contrasted with conquest by treaty ([[concept/fath-sulh|conquest by treaty]]). {cite:futuh-buldan-maarif-1407 p.39-41}
+## Ringkasan
+Penaklukan dengan kekuatan menurut al-Baladhuri adalah penaklukan kota atau tanah melalui pertempuran dan pengepungan. Penaklukan ini dilawan dengan penaklukan sebagai perdamaian ([[concept/fath-sulh|Penaklukan dalam damai]]). {cite:futuh-buldan-maarif-1407 p.39-41}
 
-## The example of Khaybar
-Al-Baladhuri relates from Abd al-Razzaq, from Ma'mar, from al-Zuhri, that the Prophet took Khaybar by force. Its property and land were then divided among the fighters. In the report of Ibn Abbas, Khaybar was divided into one thousand five hundred and eighty shares, according to the number of fighters. {cite:futuh-buldan-maarif-1407 p.39-41}
+## Misalnya, Khaybar
+Al-Baladhuri menceritakan dari Abdul Razzaq dari Muammar dari Al-Zuhri bahwa Nabi secara paksa menaklukkan Khaybar. Jadi kekayaan dan tanahnya dibagi di antara para pejuang. Dalam riwayat Ibn Abbas, Khaybar dibagi menjadi seribu lima ratus delapan puluh anak panah sesuai dengan jumlah pejuang. {cite:futuh-buldan-maarif-1407 p.39-41}
 
-The Prophet had from it the *safaya* (choice portions), from which he fed his wives, his uncle al-Abbas, Abu Bakr, Umar, al-Hasan, al-Husayn, and the clan of al-Muttalib. {cite:futuh-buldan-maarif-1407 p.39-41}
+Nabi mendapat safa dari mereka, dari mana ia memberi makan istrinya, pamannya Abbas, Abu Bakr, Umar, Hasan, Husayn, dan Banu Muttalib. {cite:futuh-buldan-maarif-1407 p.39-41}
 
-## The difference from treaty
-What was taken by treaty remained with its people on the terms of the agreement, as with Fadak. What was taken by force became booty to be divided among those who witnessed the conquest. This principle determines the fate of the land in the section on [[concept/fay|fay]]. {cite:futuh-buldan-maarif-1407 p.39-41}
+## Perbedaan dari rekonsiliasi
+Apa yang diambil dengan damai tetap bersama rakyatnya dengan syarat rekonsiliasi, seperti tebusan. Dan apa yang diambil dengan paksa menjadi rampasan yang dibagikan kepada mereka yang menyaksikan penaklukan. Prinsip ini menentukan nasib tanah dalam bab [[concept/fay|Al-Fay'a]]. {cite:futuh-buldan-maarif-1407 p.39-41}

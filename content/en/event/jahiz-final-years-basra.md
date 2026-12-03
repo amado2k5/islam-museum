@@ -2,10 +2,11 @@
 id: event/jahiz-final-years-basra
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jahiz-final-years-basra.md}
 ---
 ## Overview
-In his last years al-Jahiz was struck by hemiplegia: he would anoint his right side with sandalwood and camphor for its burning heat, while his left side felt nothing even if cut with scissors, so numbed and cold it was; in his illness he said he had reconciled opposites upon his body {cite:wafayat-ayan p. 405} {cite:muruj-al-dhahab p. 568-569}.
+Di tahun-tahun terakhirnya, pria yang sudah dijadikan itu menderita hemiplegia: sisi kanannya dicat dengan cendana dan kamper untuk panasnya, sementara sisi kirinya tidak diraba meskipun dipotong dengan gunting. Tubuhnya begitu mati rasa dan dingin sehingga mati rasa; dan selama sakitnya, dia mengatakan telah mendamaikan organ-organ dalam tubuhnya {cite:wafayat-ayan p. 405} {cite:muruj-al-dhahab p. 568-569}.
 
-## A visitor from Baghdad
-Ibn Khallikan relates from one of the Baramika that he sailed down to Basra, heard that al-Jahiz lay ill there with the palsy, and wished to see him before his death; al-Jahiz returned his greeting graciously and asked him to buy him myrobalan — leaving the visitor amazed that the old man had guessed his errand despite his discretion {cite:wafayat-ayan p. 405}.
+## Pengunjung dari Baghdad
+Ibn Khalkan menceritakan dari salah satu Baramikah bahwa ia berlayar ke Basra, mendengar bahwa pria yang siap itu lumpuh di sana, dan ingin bertemu dengannya sebelum ia meninggal; pria yang siap itu kembali dengan salam dan memintanya membelikan meropalan—yang mengejutkan tamu bahwa pria tua itu menebak misinya meski ragu {cite:wafayat-ayan p. 405}.

@@ -2,16 +2,20 @@
 id: person/sibawayh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sibawayh.md}
 ---
-## Overview
-Sibawayh, whose name was Amr ibn Uthman ibn Qanbar, client of the Banu al-Harith ibn Ka'b. He was known by the kunya Abu Bishr, and it is said Abu al-Hasan. His name means "apple scent" in Persian {cite:fihrist-ibn-al-nadim p.142-143}.
+## Ringkasan
+Nama Sibawayh adalah Amr ibn Uthman ibn Qanbara, seorang mantan Banu al-Harith ibn Ka'b. Ia dikenal sebagai Abu Bishr, dan juga disebut Abu al-Hasan. Namanya dalam bahasa Persia berarti aroma apel. {cite:fihrist-ibn-al-nadim p.142-143}
 
-## Learning
-He took grammar from [[person/al-khalil-ibn-ahmad-al-farahidi|al-Khalil]], who was his teacher, and from Isa ibn Umar and Yunus. He took the languages from Abu al-Khattab al-Akhfash. He composed his book, for which there was no precedent {cite:fihrist-ibn-al-nadim p.142-143}.
+## Ilmu Pengetahuan
+Mengambil tata bahasa dari [[person/al-khalil-ibn-ahmad-al-farahidi|Hebron]] Dia adalah gurunya, dan dari Isa ibn Umar dan Yunus. Dia belajar bahasa dari Abu al-Khattab al-Akhfash. Dia menulis bukunya, yang belum pernah dibuat sebelumnya. {cite:fihrist-ibn-al-nadim p.142-143}
 
-## His debate
-He came to Iraq in the days of al-Rashid, seeking Yahya ibn Khalid, when he was thirty-two years old. Yahya brought him together with [[person/al-kisai|al-Kisa'i]] and al-Akhfash, and they debated with him and found fault with him. They referred the matter to the eloquent Bedouins who came to the ruler, and in their judgement the correct view was with al-Kisa'i. Yahya then gave him ten thousand dirhams, and he returned to Basra and then to Fars {cite:fihrist-ibn-al-nadim p.142-143}.
+## Debatnya
+Ia tiba di Irak pada masa al-Rashid menuju Yahya ibn Khalid, dan usianya tiga puluh dua tahun. Yahya menggabungkannya dengan [[person/al-kisai|Al-Kisai]] dan Al-Akhfash, yang berdebat dengannya dan membuat kesalahan. Mereka berdebat di hadapan para Badui fasih yang datang kepada Sultan, dan pendapat yang benar ada pada Al-Kisai. Yahya memberinya sepuluh ribu dirham, sehingga ia kembali ke Basra dan kemudian ke Persia. {cite:fihrist-ibn-al-nadim p.142-143}
 
 ## Death
-He died in Fars in the year 179 AH, aged a little over forty, as in the Fihrist {cite:fihrist-ibn-al-nadim p.142-143}. (The data summary gives about 180 AH, so the date needs an additional source.)
+Ia meninggal di Persia pada tahun 179 H, di usia lebih dari empat puluh tahun, seperti yang disebutkan dalam indeks. {cite:fihrist-ibn-al-nadim p.142-143} (Ringkasan data menyebutkan sekitar tahun 180 H, jadi tanggalnya memerlukan sumber tambahan.) 
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengidentifikasinya sebagai Abu Bishr Amr ibn Uthman ibn Qanbar, dikenal sebagai Sibawayh, imam tata bahasa dan argumen orang Arab. Ia lahir pada tahun 148 H. Ia mendedikasikan dirinya pada ilmu Arab, unggul, dan menjadi pemimpin zamannya, menulis buku utamanya berjudul Al-Kitab {cite:islamenc 108/10340}.

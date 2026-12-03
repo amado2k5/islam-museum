@@ -2,10 +2,11 @@
 id: building/riqistan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/riqistan.md}
 ---
-## Overview
-The famous square of [[place/samarqand|Samarkand]], framed by three Timurid madrasas covered in mosaic: Ulugh Beg (1420), Sher-Dor and Tilya-Kari; it was the centre of education and trade in the city. {cite:wikidata}
+## Ringkasan
+Persegi [[place/samarqand|Samarkand]] Situs terkenal ini dikelilingi oleh tiga aliran Timurid yang dipenuhi mozaik: Ulugh Beg (1420 M), Sher Dur, dan Talia Kari; tempat ini merupakan pusat pendidikan dan perdagangan kota. {cite:wikidata}
 
-## Legacy
-The most famous architectural showpiece of Central Asia; its image stands for everything that represents Islamic heritage in Uzbekistan. {cite:wikidata}
+## Dampak
+Landmark arsitektur paling terkenal di Asia Tengah; potret beliau mewakili semua yang mewakili warisan Islam di Uzbekistan. {cite:wikidata}

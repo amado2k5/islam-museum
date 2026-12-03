@@ -2,15 +2,16 @@
 id: event/martyrdom-of-umar-ibn-hafs
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/martyrdom-of-umar-ibn-hafs.md}
 ---
 ## Overview
-[[person/umar-ibn-hafs-hazarmard|Umar ibn Hafs ibn Uthman ibn Qabisa ibn Abi Safra al-Ataki]], al-Mansur's governor over [[place/ifriqiya|Ifriqiya]], was killed by the Ibadi Abu Hatim, and the city of al-Abbasiyya that he had built was destroyed. {cite:futuh-buldan-maarif-1407}
+[[person/umar-ibn-hafs-hazarmard|Umar ibn Hafs ibn Uthman ibn Qubaysa ibn Abi Safra al-Ataki]], Hakim al-Mansur [[place/ifriqiya|Afrika]], ia dibunuh oleh pembasmi Abu Hatim, dan kota Abbasiyah yang ia bangun pun hancur. {cite:futuh-buldan-maarif-1407}
 
-## Appointment
-Al-Baladhuri says that al-Mansur appointed Umar ibn Hafs, who had taken Hazarmard captive, and al-Mansur admired him. He entered Ifriqiya and campaigned as far as the furthest land of the Berbers, and built a city that he called al-Abbasiyya. {cite:futuh-buldan-maarif-1407}
+## Pengangkatan
+Al-Baldhuri mengatakan bahwa al-Mansur menunjuk Umar ibn Hafs, yang menangkap Hazarmard, dan al-Mansur mengaguminya. Ia memasuki Ifriqiya dan melancarkan kampanye untuk mengusir wilayah Berber, membangun sebuah kota yang ia beri nama Abbasiya. {cite:futuh-buldan-maarif-1407}
 
-## The killing
-He was fought by [[person/abu-khatim-al-saddrati|Abu Hatim al-Saddrati]], an Ibadi, client of Kinda. Umar was killed with a group of his household, the frontier revolted, and the city was destroyed. {cite:futuh-buldan-maarif-1407}
+## Pembunuhan
+Dan dia melawannya [[person/abu-khatim-al-saddrati|Abu Hatem al-Sadrati]], Ibadi, agen Kinda. Omar tewas bersama sekelompok anggota keluarganya, pemberontakan perbatasan dan kota itu hancur. {cite:futuh-buldan-maarif-1407}
 
-The date is approximately between 759 and 767 CE, and is derived.
+Tanggalnya kira-kira antara tahun 759 dan 767 M, dan berasal dari situ.

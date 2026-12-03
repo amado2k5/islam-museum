@@ -2,16 +2,17 @@
 id: person/ali-al-baridi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-al-baridi.md}
 ---
 ## Overview
-Abu al-Husayn Ali ibn Muhammad al-Baridi, brother of Abu Abd Allah al-Baridi. {cite:kamil-ibn-al-athir p.137}
+Abu al-Husayn Ali ibn Muhammad al-Buraidi, saudara Abu Abdullah al-Buraidi. {cite:kamil-ibn-al-athir p.137}
 
-## In al-Suyuti
-He went out in 330 AH, and the caliph and Ibn Ra'iq went out against him; both were defeated and fled to Mosul. Baghdad and the caliphal palace were plundered. Then Sayf al-Dawla defeated him near al-Mada'in, and he returned to Wasit and then fled to Basra. {cite:tarikh-khulafa-minhaj-1434 p.609}
+## Di Soyuti
+Ia memberontak pada tahun 330 H, dan khalifah serta Ibn Ra'iq memberontak melawannya; keduanya dikalahkan dan melarikan diri ke Mosul. Baghdad dan istana kekhalifahan dijarah. Kemudian Sayf al-Dawla mengalahkannya di dekat Mada'in, sehingga ia kembali ke Wasit dan kemudian melarikan diri ke Basra. {cite:tarikh-khulafa-minhaj-1434 p.609}
 
-## In al-Mas'udi
-The affairs of the Baridis grew strong in Basra in the days of al-Muttaqi; they forbade the boats to sail upstream, and their army grew great on water and land. {cite:muruj-al-dhahab p.691}
+## Di Al-Masoudi
+Urusan Buraidi di Basra semakin kuat selama masa al-Mutaqi; mereka mencegah perahu berlayar ke hulu, dan pasukan mereka menjadi besar baik di air maupun darat. {cite:muruj-al-dhahab p.691}
 
-## In Ibn al-Athir
-His brother sent him to Baghdad to take the khutba for him over the districts of al-Ahwaz. When Ibn Muqla became vizier, he offered him twenty thousand dinars, and he appointed Abu Abd Allah over al-Ahwaz apart from al-Sus and Jundaysabur. {cite:kamil-ibn-al-athir p.137}
+## Dalam Ibn al-Athir
+Saudaranya mengirimnya ke Baghdad untuk menyampaikan khotbah atas namanya atas Ahwaz. Ketika Ibn Muqalla menjadi wazir, ia ditawari dua puluh ribu dinar, dan Abu Abdullah diangkat sebagai pemimpin Ahwaz bersama Sous dan Jundisapur. {cite:kamil-ibn-al-athir p.137}

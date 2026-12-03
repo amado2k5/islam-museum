@@ -2,16 +2,17 @@
 id: person/mustafa-iii-uthmani
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mustafa-iii-uthmani.md}
 ---
 
 ## Overview
-Sultan Mustafa III (1171–1187 AH / 1757–1773 CE), son of [[person/ahmed-iii-uthmani|Ahmed III]], one of the sultans of the Ottoman state. {cite:dawlat-uthmaniyya-salabi p.316}
+Sultan Mustafa III (1171–1187 H / 1757–1773 M), putra [[person/ahmed-iii-uthmani|Ahmed III]], salah satu sultan Kekaisaran Ottoman. {cite:dawlat-uthmaniyya-salabi p.316}
 
-## His rule
-Al-Salabi describes him as one of the warrior sultans, who confronted the Russian attacks and inflicted several defeats on them. {cite:dawlat-uthmaniyya-salabi p.316}
+## Kebijaksanaan
+Al-Passive menggambarkannya sebagai salah satu sultan pejuang yang menghadapi serangan Rusia dan menyebabkan beberapa kekalahan. {cite:dawlat-uthmaniyya-salabi p.316}
 
-He thought that the state had begun to enter the age of decline, and this view appears in his poetry. He was also interested in Islamic history in general and the history of the Ottoman state in particular. {cite:dawlat-uthmaniyya-salabi p.316}
+Ia percaya bahwa negara mulai memasuki era kemunduran, dan pandangan ini tercermin dalam puisinya. Ia juga tertarik pada sejarah Islam secara umum dan sejarah negara Ottoman secara khusus. {cite:dawlat-uthmaniyya-salabi p.316}
 
-## War and death
-The war with Russia lasted from 1768 CE to 1774 CE, and the state lost wide lands in it. Mustafa III fell ill with grief during it, and died at about fifty-seven years of age. He was succeeded by his brother [[person/abd-al-hamid-i-uthmani|Abd al-Hamid I]]. {cite:dawlat-uthmaniyya-salabi p.316}
+## Perang dan kematian
+Perang dengan Rusia berlangsung dari tahun 1768 M hingga 1774 M, di mana negara kehilangan wilayah yang luas. Mustafa III merasa sedih selama perang dan meninggal pada usia sekitar lima puluh tujuh tahun. Ia digantikan oleh saudaranya [[person/abd-al-hamid-i-uthmani|Abdul Hamid I]]. {cite:dawlat-uthmaniyya-salabi p.316}

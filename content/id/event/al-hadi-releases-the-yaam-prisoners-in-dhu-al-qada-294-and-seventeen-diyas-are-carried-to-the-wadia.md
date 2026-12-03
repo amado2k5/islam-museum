@@ -2,12 +2,12 @@
 id: event/al-hadi-releases-the-yaam-prisoners-in-dhu-al-qada-294-and-seventeen-diyas-are-carried-to-the-wadia
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/event/al-hadi-releases-the-yaam-prisoners-in-dhu-al-qada-294-and-seventeen-diyas-are-carried-to-the-wadia.md}
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/event/al-hadi-releases-the-yaam-prisoners-in-dhu-al-qada-294-and-seventeen-diyas-are-carried-to-the-wadia.md}
 ---
 
-## Ikhtisar
-Dalam Dhu al-Qaida, Muhammad ibn Abd al-Malik pergi ke al-Hadi dan berbicara atas nama para tahanan Ya'am yang ditahan di Al-Wada'ah. Al-Hadi membebaskan mereka, dan tujuh belas massa darah yang sama dengan jumlah korban Al-Wada'a dibawa pergi.
+## Ringkasan
+Dalam Dhu al-Qi'dah, Muhammad ibn Abd al-Malik pergi menemui al-Hadi dan berbicara kepadanya tentang tawanan Yamayid yang dipenjara karena Wada'i. Ia membebaskan mereka, dan tujuh belas uang darah dikenakan atas jumlah korban Wada'iyyin.
 
 ## Detail
-Kitab itu mengatakan bahwa al-Hadi memenjarakan Ya'am untuk memutuskan hubungan mereka dengan Al-Wadaa. Dalam Dhu al-Qi'dah, Muhammad ibn Abd al-Malik mendatangi dia, berbicara atas nama para tahanan kebiasaan yang ditahan karena al-Wada, dan meminta pembebasan mereka. Al-Hadi membebaskan mereka, dan tujuh belas kumpulan darah yang sesuai dengan jumlah korban dibawa kepadanya. Kitab ini tidak menyebutkan identitas Muhammad ibn Abd al-Malik, sehingga tidak ada yang tercatat di sini.
+Kitab tersebut menyebutkan bahwa al-Hadi telah memenjarakan Yamayyah untuk memutus perselisihan antara mereka dan Wadi'i. Ketika ia berada di Dhu al-Qi'dah, Muhammad ibn Abd al-Malik pergi kepadanya dan berbicara kepadanya tentang Yamayit yang telah ditahan oleh Wadi'i, meminta agar ia membebaskan mereka, sehingga ia membebaskan mereka dan mengenakan tujuh belas uang darah atas jumlah korban mereka. Identitas Muhammad ibn Abd al-Malik tidak disebutkan dalam kitab tersebut.

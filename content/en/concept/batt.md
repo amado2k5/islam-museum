@@ -2,22 +2,23 @@
 id: concept/batt
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/batt.md}
 ---
 
 ## Nature and selection
-A kind of bird {cite:canon-ibn-sina-print-v1 p.402}.
+Jenis burung {cite:canon-ibn-sina-print-v1 p.402}.
 
 ## Temperament and actions
-Hotter than all domestic birds. Some say it heats the cold-tempered and brings fever to the hot-tempered {cite:canon-ibn-sina-print-v1 p.402}.
+Lebih panas daripada semua burung domestik. Beberapa mengatakan ini menghangatkan burung yang temperamen dingin dan membawa demam pada burung yang panas. {cite:canon-ibn-sina-print-v1 p.402}.
 
 ## Uses by organ
-Actions: its fat is excellent for easing pain and for calming deep burning in the body, the best of bird fats; its meat brings wind and its gizzard is very nourishing {cite:canon-ibn-sina-print-v1 p.402}.
+Tindakan: Lemaknya sangat baik untuk meredakan rasa sakit dan menenangkan luka bakar dalam di tubuh. Ini adalah lemak burung terbaik; dagingnya membawa angin dan perlengkapan traksinya sangat bergizi. {cite:canon-ibn-sina-print-v1 p.402}.
 
-Adornment: its fat clears the complexion and its meat makes one fat {cite:canon-ibn-sina-print-v1 p.402}.
+Dekorasi: Minyaknya mengeluarkan kulit, dan dagingnya membuat seseorang menjadi gemuk. {cite:canon-ibn-sina-print-v1 p.402}.
 
-Breath and chest: clears the voice {cite:canon-ibn-sina-print-v1 p.402}.
+Pernapasan dan dada: membersihkan suara {cite:canon-ibn-sina-print-v1 p.402}.
 
-Digestion: its meat is slow and heavy in the stomach, especially goose; the wings are the lightest, and when digested it is more nourishing than the meat of other birds {cite:canon-ibn-sina-print-v1 p.402}.
+Pencernaan: Dagingnya lambat dan berat di lambung, terutama angsa; sayap lebih ringan dan bergizi saat dicerna dibandingkan daging burung lain {cite:canon-ibn-sina-print-v1 p.402}.
 
-Excretory organs: the book says it increases desire and semen {cite:canon-ibn-sina-print-v1 p.402}.
+Organ ekskretasi: Buku ini mengatakan bahwa mereka meningkatkan hasrat dan sperma {cite:canon-ibn-sina-print-v1 p.402}.

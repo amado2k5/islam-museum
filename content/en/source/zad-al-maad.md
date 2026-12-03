@@ -2,10 +2,12 @@
 id: source/zad-al-maad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/zad-al-maad.md}
 ---
-## Overview
-Zad al-Ma'ad fi Hadi Khayr al-Ibad by Shams al-Din Ibn Qayyim al-Jawziyya (691–751 AH), al-Matba'a al-Misriyya, 1st edition 1347 AH / 1928 CE. Primary source, book, in Arabic.
+
+## Ikhtisar
+"Zad al-Ma'ad fi Hadi Khayr al-'Ibad" — Ibn Qayyim, Ibn Qayyim, Egyptian Press. Sumber primer — buku — dalam bahasa Arab. Zad al-Ma'ad fi Hadi Khayr al-'Ibad oleh Shams al-Din Ibn Qayyim al-Jawziyyah (691–751 H); Egyptian Press, edisi pertama 1347 H / 1928 M.
 
 ## Reliance on it
-This source is cited in 147 museum records.
+Sumber ini dikutip dalam 147 catatan museum.

@@ -2,18 +2,19 @@
 id: work/matn-al-quduri
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/matn-al-quduri.md}
 ---
 
-## Summary
-Mukhtasar al-Quduri in Hanafi fiqh by Ahmad ibn Muhammad al-Quduri of Baghdad (d. 428 AH) — a prose manual of some twelve thousand mas'alas gathering the student's provision of the school's fiqh; one of the great Hanafi teaching mutun on which the shuruh and hawashi are built {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+## Ringkasan
+Mukhtasar al-Quduri fi Fiqh Hanafi oleh Ahmad ibn Muhammad al-Quduri dari Baghdad (meninggal 428 H) — Panduan prosa untuk sekitar dua belas ribu wanita lanjut usia yang mengumpulkan siswa untuk hukum sekolah; ini adalah salah satu guru Hanafi terbesar yang menjadi dasar komentar dan al-Hawshi. {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## The author
-المؤلف: القدوري فقيه الحنفية وعميد مدرسة بغداد في قرنه.
+## Penulis
+Penulis: Al-Quduri, ahli hukum Hanafi dan dekan sekolah Baghdad pada abadnya.
 
-## Commentaries and teaching
-عليه شروح منها شرح اللكشمي وشرح ابن مودود? لا — عليه شروح المدرسة الحنفية الكبرى وهو عمدة تدريس الحنفية {cite:al-mutun-al-ilmiyya-azhar}.
+## Komentar dan Pengajaran
+Ia memiliki komentar tentang hal itu, termasuk komentar Al-Lakshmi dan komentar Ibn Mawdud? Tidak — Ia memiliki komentar tentang Sekolah Hanafi Agung dan merupakan otoritas utama pengajaran Hanafi {cite:al-mutun-al-ilmiyya-azhar}.
 
-## For younger visitors
-Matn al-Quduri is the best-known Hanafi teaching text — all the fiqh chapters in brief.
+## Untuk pengunjung muda
+Mutan al-Quduri adalah teks pendidikan paling terkenal dari aliran Hanafi — semua bab hukum secara singkat.
 

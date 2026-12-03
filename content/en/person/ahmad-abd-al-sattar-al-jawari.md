@@ -2,9 +2,10 @@
 id: person/ahmad-abd-al-sattar-al-jawari
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-abd-al-sattar-al-jawari.md}
 ---
-## Overview
-Ahmad Abd al-Sattar al-Jawari, an Iraqi scholar born in al-Karkh in Baghdad, who obtained a doctorate. He was among the leading scholars of the Arab heritage. {cite:mawsuat-a3lam-ulama-adaba}
+## Summary
+Ahmed Abdul Sattar Al-Jawari was an Iraqi scholar born in Karkh, Baghdad, who earned his doctorate. He was one of the most prominent figures working in Arab heritage. {cite:mawsuat-a3lam-ulama-adaba}
 
-The museum's data give his birth as 1341 AH (1922 CE) and his death as 1408 AH (1988 CE), from this source alone, so they need an additional source. {cite:mawsuat-a3lam-ulama-adaba}
+The museum's data records his birth in 1341 AH (1922 AD) and his death in 1408 AH (1988 AD) from this source alone, as an additional source is needed. {cite:mawsuat-a3lam-ulama-adaba}

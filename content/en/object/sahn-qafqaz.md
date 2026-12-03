@@ -2,25 +2,25 @@
 id: object/sahn-qafqaz
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps object-31), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps object-31)", model: "Devin", run: devin-object-31, source: "Dish, c. 1600, Caucasus or northern Iran, Kubachi ware; Cleveland Museum of Art 1915.595; Cleveland Open Access API" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/sahn-qafqaz.md}
 ---
 ## Overview
-A ceramic dish titled "Dish", dated "c. 1600", attributed by the museum to "Caucasus or northern Iran", held in the Cleveland Museum of Art under accession 1915.595 {cite:cleveland-open-access}.
+Sebuah piring keramik berjudul "Dish," bertanggal sekitar tahun 1600 (sekitar 1600 M), yang dikaitkan dengan Kaukasus atau Iran utara, disimpan di Museum Seni Cleveland dengan nomor pelestarian 1915.595 {cite:cleveland-open-access}.
 
 ## Description
-The Cleveland record titles the piece "Dish" and gives its creation date as "c. 1600" {cite:cleveland-open-access}.
+Museum Cleveland mencatat karya ini sebagai 'Dish' (sebuah piring), dan tanggal pembangunannya sebagai 'c. 1600' (sekitar 1600 M) {cite:cleveland-open-access}.
 
-The museum attributes the work to "Caucasus or northern Iran"; its technique is "Fritware with underglaze design in black slip, Kubachi ware" {cite:cleveland-open-access}.
+Museum mengaitkan karya tersebut dengan 'Kaukasus atau Iran utara' (Kaukasus atau Iran utara); dan tekniknya 'Fritware dengan desain underglaze dalam slip hitam, Kubachi ware' (perangkap lumpur, dekorasi di bawah glasir dengan cat hitam, terbuat dari tembikar Kubachi) {cite:cleveland-open-access}.
 
-Measurements are recorded as "Diameter: 34.2 cm (13 7/16 in.)"; the credit line reads "Gift of the John Huntington Art and Polytechnic Trust" {cite:cleveland-open-access}.
+Dimensi dicatat sebagai 'Diameter: 34,2 cm (13 7/16 in.)' (diameter: 34,2 cm); dan baris kredit adalah 'Hadiah dari John Huntington Art and Polytechnic Trust' (hadiah dari John Huntington Art and Technology). {cite:cleveland-open-access}.
 
-The museum's own description begins: "This type of pottery is named after a town in the Caucasus, a region between the Black and Caspian Seas that encompasses modern-day Azerbaijan, Armenia, Georgia, and parts of southern Russia, where many of these objects were found. However, it is likely that Kubachi wares were produced in northwestern Iran using fritware, a ceramic that incorporates large amounts of crushed quartz into white clay. The use of black slip to paint designs under a turquoise glaze is striking and highlights the free-flowing floral motif." {cite:cleveland-open-access}
+Deskripsi museum tentang karya ini dimulai de: "Jenis tembikar ini dinamai menurut sebuah kota di Kaukasus, sebuah wilayah di antara Laut Hitam dan Laut Kaspia yang mencakup Azerbaijan, Armenia, Georgia, dan sebagian Rusia selatan saat ini, tempat banyak benda-benda ini ditemukan. Namun, kemungkinan besar keramik Kubachi diproduksi di barat laut Iran menggunakan keramik goreng, keramik yang menggabungkan sejumlah besar kuarsa hancur ke dalam tanah liat putih. Penggunaan slip hitam untuk melukis desain di bawah glasir turquoise sangat mencolok dan menonjolkan motif bunga yang mengalir bebas." (Jenis tembikar ini dinamai menurut sebuah kota di Kaukasus, sebuah wilayah di antara Laut Hitam dan Laut Kaspia yang mencakup Azerbaijan, Armenia, Georgia, dan sebagian Rusia selatan, di mana banyak karya ini telah ditemukan; namun, tembikar Kobashi kemungkinan besar dibuat di Iran barat laut dari perangkap, keramik di mana sejumlah besar kuarsa yang dihancurkan dicampur ke dalam tanah liat putih; cat hitam digunakan untuk mengecat dekorasi di bawah glasir turquoise yang mencolok yang menonjolkan dekorasi bunga yang mengalir.) {cite:cleveland-open-access}.
 
-## Background
-The museum's description notes that the type name "Kubachi" derives from a Caucasian town, while scholars generally hold that production was in northwestern Iran; this dish exemplifies the type with its black slip painting under a turquoise glaze {cite:cleveland-open-access}.
+## Latar Belakang
+Deskripsi museum menyebutkan bahwa nama spesies 'Kubachi' (Kubashi) berasal dari sebuah kota di Kaukasus, namun sebagian besar peneliti percaya produksinya dilakukan di barat laut Iran; hidangan ini adalah contoh gaya ini dengan lapisan hitam di bawah glasir turquoise {cite:cleveland-open-access}.
 
 ## Curatorial notes
-- Source read: the Cleveland open-access record for artwork 1915.595 via its API.
-- The museum date "c. 1600" agrees with the repository's "1600"; the attribution "Caucasus or northern Iran" is kept as the museum records it.
+- Sumber yang dapat dibaca: Cleveland Museum Open Record untuk karya 1915.595 melalui API.
+- Tanggal museum 'sekitar 1600' sesuai dengan catatan data '1600'; atribusi produksi kepada 'Kaukasus atau Iran Utara' tetap tercatat sebagaimana dicatat oleh museum.

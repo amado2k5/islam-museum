@@ -2,12 +2,12 @@
 id: person/bishr-ibn-bashshar-al-mujashi
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b46, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/132-133" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bishr-ibn-bashshar-al-mujashi.md}
 ---
-## Summary
-Bishr ibn Bashshar al-Mujashi'i was one of the worshippers. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 476 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on page 132 and its opening on page 133; some letters of the heading are unclear in the scan. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132-133}
+## Ringkasan
+Bishr ibn Bashar al-Majash'i, yang termasuk di antara para pemuja. Biografi [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (terjemahan 476) di halaman 132 dan di awal halaman 133, dan judul terjemahan dalam pemindaian tidak jelas di beberapa surat. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/132-133}
 
-## Three counsels from three worshippers
-Bishr said he met three worshippers in Jerusalem. To the first he said: admonish me. He said: cast yourself with the decree wherever it casts you; that is more fitting to empty your heart and lessen your cares, and beware of resenting it, lest anger seize you while you are heedless of it. To the second he said: admonish me. He said: seek His pleasure by leaving what He forbids; that brings you nothing but nearness to Him. To the third he said: admonish me; he wept, and said: son of my brother, do not seek in your affair a management other than His, lest you perish among those who perish and go astray among those who go astray. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/133}
+## Tiga perintah dari tiga hamba
+Bishr berkata: Dia bertemu tiga pelayan di Yerusalem. Dia berkata kepada yang pertama: Nasihati aku. Dia berkata: Lemparkanlah dirimu dengan takdir di mana pun ia bertemu denganmu, karena lebih penting mengosongkan hatimu dan mengurangi kekhawatiranmu. Berhati-hatilah agar tidak marah akan hal itu, agar tidak menimbulkan ketidakpuasan saat kamu tidak peduli. Dia berkata kepada yang kedua: Nasihati aku. Dia berkata: Carilah kehendak-Nya dengan meninggalkan larangan-Larangan-Nya, karena Dia adalah yang paling dekat denganmu kecuali Al-Zulfa. Dia berkata kepada yang ketiga: Nasihati aku. Dia menangis lalu berkata: Wahai anak keponakanku, janganlah mencari rencana lain dalam urusanmu selain pengelolaannya, agar engkau binasa di antara mereka yang binasa dan tersesat di antara mereka yang tersesat. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/133}

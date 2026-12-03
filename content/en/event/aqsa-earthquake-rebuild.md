@@ -2,15 +2,16 @@
 id: event/aqsa-earthquake-rebuild
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/aqsa-earthquake-rebuild.md}
 ---
 ## Overview
-al-Maqdisi, in "Ahsan al-Taqasim", relates that an earthquake in the Abbasid state brought down the roofed part of the al-Aqsa Mosque, except what lay around the mihrab. {cite:ahsan-al-taqasim p.143}
+Al-Maqdisi menceritakan dalam "The Best Division" bahwa gempa bumi di negara Abbasiyah menyebabkan bagian atap Masjid Al-Aqsa yang tertutup runtuh, kecuali di sekitar mihrab. {cite:ahsan-al-taqasim p.143}
 
-## The rebuilding
-The news reached the caliph, and he was told that the treasury of the Muslims could not cover the cost of rebuilding it. He wrote to the governors of the provinces and to the commanders that each of them should build one portico. They built it more solidly and more substantially than before. {cite:ahsan-al-taqasim p.143}
+## Rekonstruksi
+Berita sampai kepada khalifah, yang diberitahu bahwa kas Muslim tidak mampu menanggung biaya pembangunan kembali. Ia menulis kepada gubernur provinsi dan komandan untuk masing-masing membangun satu portiko. Ia membangunnya lebih kokoh dan substansial daripada sebelumnya. {cite:ahsan-al-taqasim p.143}
 
-al-Maqdisi adds that this section remained a visible mark there up to the marble columns, and that [[person/abd-allah-ibn-tahir|Abd Allah ibn Tahir]] added porticos on marble columns to it. {cite:ahsan-al-taqasim p.143}
+Al-Maqdisi menambahkan bahwa klip ini tetap menjadi tanda yang terlihat bahkan di kolom marmer, dan bahwa [[person/abd-allah-ibn-tahir|Abdullah bin Tahir]] Kolom marmer ditambahkan ke dalamnya. {cite:ahsan-al-taqasim p.143}
 
-## Note
-al-Maqdisi gives neither the year of the earthquake nor the name of the caliph. It needs an additional source.
+## Catatan
+Jangan sebutkan tahun suci gempa bumi maupun nama khalifah. Anda butuh sumber tambahan.

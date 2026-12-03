@@ -2,18 +2,19 @@
 id: building/muradiye-mosque-bursa
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/muradiye-mosque-bursa.md}
 ---
 
 ## Summary
-The Muradiye külliye of Bursa was built by Murat II in 1424–6, the last imperial mosque complex erected in the city; besides the mosque it included a medrese, an imaret, the founder's türbe and many later-added tombs {cite:freely-ottoman-architecture-2011 p.64}.
+Al-Muradiya College di Bursa dibangun oleh Murad II pada tahun 1424-1426 M, kompleks terakhir masjid Sultan yang didirikan di kota ini; selain masjid ini mencakup—selain masjid—sebuah sekolah, dapur amal, makam pendiri, dan banyak makam yang kemudian ditambahkan. {cite:freely-ottoman-architecture-2011 p.64}.
 
-## Mosque and medrese
-The mosque is of the cross-axial eyvan type: central hall and main eyvan under nearly equal domes of 10.5 metres — the hall's slightly higher — the main eyvan raised six steps, flanked by a pair of dervish zaviyes {cite:freely-ottoman-architecture-2011 p.64-65}. The Muradiye medrese is per Freely the most beautiful Islamic theological school in Bursa, its square courtyard lined with cells and its little dershane famed for brilliant tile decoration; it now serves as a dispensary {cite:freely-ottoman-architecture-2011 p.65}. In the garden between mosque and medrese stands Murat II's türbe among a dozen other tombs including that of his son Alaettin, dead at thirteen; Murat willed to be buried directly in the earth open to the rain — 'may the rain, sign of the benediction of god, fall on me' — so his earth-filled catafalque lies under the dome's open oculus, the last Ottoman sultan buried in Bursa {cite:freely-ottoman-architecture-2011 p.65}.
+## Masjid dan Sekolah
+Masjid ini bergaya salib iwan: aula tengah dan iwan utama dengan dua kubah rapat, masing-masing berdiameter 10,5 meter — kubah aula sedikit lebih tinggi — dan iwan utama enam anak tangga lebih tinggi, dengan dua sudut halaman untuk para dervish di kedua sisi para iwan {cite:freely-ottoman-architecture-2011 p.64-65}. Sekolah Al-Muradiya adalah sekolah Islam terindah di Bursa, menurut Freli. Halaman rumahnya berbentuk persegi dengan lima ruangan di setiap sisi, dan darshana kecil di seberang pintu masuk terkenal dengan dekorasi ubinnya yang memukau; saat ini menjadi klinik {cite:freely-ottoman-architecture-2011 p.65}. Di taman antara masjid dan sekolah terdapat makam Murad II, dikelilingi oleh sekitar dua belas makam, termasuk makam putranya Aladdin, yang meninggal pada usia tiga belas tahun; Murad menyarankan agar ia dimakamkan di tanah yang terkena hujan, sehingga snutubahnya yang penuh debu tetap berada di bawah kubah terbuka — sultan Ottoman terakhir yang dimakamkan di Bursa {cite:freely-ottoman-architecture-2011 p.65}.
 
 ## For young visitors
-A sultan asked that no roof cover his grave: 'bury me directly in the ground, let the rain fall on me' — and his tomb in Bursa is still open to the sky.
+Sultan merekomendasikan agar tidak ada atap yang dibangun di atas makamnya: "Kuburkan aku langsung di tanah, agar hujan turun atas aku sebagai belas kasihan" — dan makamnya di Bursa tetap terbuka ke langit.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 64–65 (The Muradiye, Bursa).
-- Record created in this batch; distinct from the Edirne Muradiye.
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص64-65 ⁦(The Muradiye، بورصة)⁩.
+- Kartu yang dibuat dalam batch ini; jangan bingung dengan Al-Muradiya di Edirne.

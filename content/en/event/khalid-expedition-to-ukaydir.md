@@ -2,24 +2,25 @@
 id: event/khalid-expedition-to-ukaydir
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/khalid-expedition-to-ukaydir.md}
 ---
-## Summary
-The Prophet called Khalid ibn al-Walid and sent him to Ukaydir ibn Abd al-Malik al-Kindi, the Christian king of Duma, telling him he would find him hunting wild cattle. Khalid went out; on a moonlit night Ukaydir came out when the cattle's horns scraped against his palace door, the Prophet's cavalry met him and took him, killed his brother Hassan, and Khalid stripped him of a brocade gown interwoven with gold and sent it ahead to the Prophet. {cite:ibn-hisham-saqqa 4/169-170}
+## Ringkasan
+Nabi memanggil Khalid ibn al-Walid dan mengirimnya kepada Akidir ibn Abd al-Malik al-Kindi, raja Kristen Duma, dan memberitahunya bahwa ia akan menemukannya berburu ternak. Khalid keluar, dan pada malam yang diterangi bulan, Akidir keluar ketika sapi-sapi berdesir tanduk di pintu istananya. Kuda-kuda Nabi menangkapnya, menangkapnya, dan membunuh saudaranya Hasan. Khalid melepas brokatnya yang berlapis emas dan mengirimkannya kepada Nabi. {cite:ibn-hisham-saqqa 4/169-170}
 
-## The account
-The Prophet called Khalid ibn al-Walid and sent him to Ukaydir of Duma — Ukaydir ibn Abd al-Malik, a man of Kinda who was its king and a Christian. {cite:ibn-hisham-saqqa 4/169}
+## The Novel
+Nabi memanggil Khalid ibn al-Walid dan mengirimnya ke Akidir Duma, yaitu Akidir ibn Abd al-Malik, seorang pria dari Kinda yang memerintah dan beragama Kristen. {cite:ibn-hisham-saqqa 4/169}
 
-The Prophet said to Khalid: you will find him hunting wild cattle. {cite:ibn-hisham-saqqa 4/169-170}
+Nabi berkata kepada Khalid: Kamu akan menemukannya berburu ternak. {cite:ibn-hisham-saqqa 4/169-170}
 
-Khalid went out until he was within sight of his fortress on a bright summer's moonlit night; Ukaydir was on his rooftop with his wife when the cattle began scraping the palace door with their horns. {cite:ibn-hisham-saqqa 4/170}
+Khalid keluar meskipun dia sudah berada di bentengnya di depan mata, dan pada malam musim panas yang diterangi cahaya bulan, saat dia berada di atap bersama istrinya, sapi-sapi mulai menggaruk gerbang istana dengan tanduk mereka. {cite:ibn-hisham-saqqa 4/170}
 
-His wife said to him: have you ever seen the like of this? He said: no, by God. She said: who would leave this? He said: no one. He went down, ordered his horse saddled, and rode with a party of his household — a brother of his called Hassan among them — taking their hunting gear with them. {cite:ibn-hisham-saqqa 4/170}
+Istrinya berkata kepadanya, "Pernahkah kau melihat sesuatu seperti ini?" Dia berkata: "Tidak, demi Tuhan." Dia berkata, "Lalu siapa yang akan meninggalkan ini?" Dia berkata: "Tidak ada." Jadi dia turun dari kuda, memerintahkan kudanya disiapkan, dan sekelompok keluarganya ikut menunggang bersamanya, termasuk seorang saudara bernama Hassan sendiri, dan mereka pergi mengejarnya. {cite:ibn-hisham-saqqa 4/170}
 
-When they came out, the Prophet's cavalry met them, took him and killed his brother; on him was a gown of brocade interwoven with gold, which Khalid stripped and sent ahead to the Prophet before bringing Ukaydir to him. {cite:ibn-hisham-saqqa 4/170}
+Ketika mereka pergi, kuda-kuda Nabi menangkap mereka, menangkapnya, dan membunuh saudaranya; ia mengenakan jubah brokat yang dihiasi emas, yang disita Khalid dan dikirim kepada Nabi sebelum ia datang bersamanya. {cite:ibn-hisham-saqqa 4/170}
 
-Ibn Ishaq relates from Asim ibn Umar ibn Qatada, from Anas ibn Malik, that he saw Ukaydir's gown when it was brought to the Prophet, the Muslims touching it and marvelling at it, and the Prophet said: do you marvel at this? By Him in whose hand my soul is — the kerchiefs of Sa'd ibn Mu'adh in Paradise are finer than this. {cite:ibn-hisham-saqqa 4/170}
+Ibn Ishaq menceritakan dari Asim ibn Umar ibn Qatada dari Anas ibn Malik bahwa ia melihat Quba Akidir ketika membawanya kepada Nabi, dan umat Muslim mulai menyentuhnya dan kagum padanya. Nabi berkata: Apakah engkau heran oleh ini? Demi Dia yang di tangannya jiwa-Ku, sapu tangan Sa'd ibn Mu'adh di Surga lebih baik daripada ini. {cite:ibn-hisham-saqqa 4/170}
 
 ## Markers of weakness and doubt
-- The killing of Hassan, Ukaydir's brother, occurred when the Prophet's cavalry met Ukaydir and his household; the text says only "they took him and killed his brother" without detail (p. 170).
-- The Prophet's words to Khalid "you will find him hunting cattle" and the cattle story are accounts in the context of proofs of prophethood in Ibn Ishaq; he follows them with verses by a man of Tayy (p. 170).
+- Pembunuhan Hassan, saudara saya Akidir, terjadi ketika kuda-kuda Nabi Akidir dan keluarganya menerimanya; teksnya diungkapkan dengan ayat: "Jadi mereka menangkapnya dan membunuh saudaranya" tanpa penjelasan lebih lanjut (hal. 170).
+- Pernyataan Nabi kepada Khalid, "Kamu akan menemukannya berburu ternak," dan kisah ternak adalah dua kisah dalam konteks tanda-tanda kenabian menurut Ibn Ishaq; ia mengutip ayat-ayat dari seorang pria dari Tayyy (hlm. 170).

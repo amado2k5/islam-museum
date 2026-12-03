@@ -2,10 +2,11 @@
 id: person/al-numan-ibn-abi-jial
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-numan-ibn-abi-jial.md}
 ---
 ## Overview
-From the [[group/banu-dubayb|Dubayb]] of Judham, one of those who embraced Islam under the writing of [[person/rifaa-ibn-zayd-al-judhami|Rifa'a ibn Zayd]]. He went with his people to al-Hunayd ibn Awz to recover the goods of [[person/dihya-al-kalbi|Dihya al-Kalbi]], and Qurra ibn Ashqar al-Dulay'i shot him with an arrow, which struck his knee. Al-Nu'man said: "Take it, I am the son of Lubna", and he was named that way. His father Abu Jiyal is the author of [[work/abu-jial-poem-on-the-judham-raid|the poem]] recited after the Prophet returned what had been taken from Judham. {cite:ibn-hisham-saqqa 4/260} {cite:ibn-hisham-saqqa 4/261} {cite:ibn-hisham-saqqa 4/264}
+Siapa itu [[group/banu-dubayb|Beruang]] Dari Yehuda, salah satu dari mereka yang memeluk Islam dengan tulisan [[person/rifaa-ibn-zayd-al-judhami|Rifaa bin Zaid]]. Ia pergi bersama kaumnya ke Al-Hunayd ibn Oz untuk mengambil kembali harta bendanya [[person/dihya-al-kalbi|Korban Al-Kalbi]], dan desa-desa Bin Ashr al-Dawlai memberinya panah yang mengenai lututnya. Al-Nu'man berkata: "Ambillah, aku adalah putra Lubna," dan namanya seperti itu. Ayahnya, Abu Jiyal, adalah seorang penulis [[work/abu-jial-poem-on-the-judham-raid|Puisi]] Bacaan ini dibacakan setelah nabi mengembalikan apa yang telah diambilnya dari Yehuda. {cite:ibn-hisham-saqqa 4/260} {cite:ibn-hisham-saqqa 4/261} {cite:ibn-hisham-saqqa 4/264}
 
-## Notes for researchers
-- The name and lineage of the archer differ in the copies, and the editors note the variants in the margin. {cite:ibn-hisham-saqqa 4/261}
+## Catatan untuk Peneliti
+- Nama dan garis keturunan pemanah bervariasi dalam transkrip, dan editor mencatat perbedaan pada margin. {cite:ibn-hisham-saqqa 4/261}

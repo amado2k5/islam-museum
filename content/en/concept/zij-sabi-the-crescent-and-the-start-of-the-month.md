@@ -2,10 +2,11 @@
 id: concept/zij-sabi-the-crescent-and-the-start-of-the-month
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-the-crescent-and-the-start-of-the-month.md}
 ---
-## Summary
-Al-Battani says that knowing when the crescent can be seen at the start and end of months completes what came before, since the Arab calendar and the starts of its months follow the sighting of the new moon. Yet it is hard from many sides: the Moon's nearness to and distance from the Sun, its latitude, the parallax, and the short or long rising times of the signs. {cite:zij-sabi-nallino-byblion p.129}.
+## Ringkasan
+Al-Batani mengatakan bahwa mengetahui kapan bulan sabit dapat terlihat di awal dan akhir bulan melengkapi hal di atas, karena kalender Arab dan awal bulannya mengikuti penampakan bulan baru. Namun, masalah ini sulit dari beberapa perspektif: kedekatan dan jarak bulan dari matahari, lintangnya, perbedaan pandangan, serta waktu pendek atau panjang tanda zodiak. {cite:zij-sabi-nallino-byblion p.129}.
 
-## The inherited opinion
-He says that some of the men of his time, falling short in the finer points, supposed that a body's distance from the equator and its latitude come from one arc, and that the parallax does not come from the altitude; he holds that this view is not required by reasoning. {cite:zij-sabi-nallino-byblion p.129}.
+## Pendapat yang diwariskan
+Ia mengatakan bahwa beberapa orang pada zamannya, yang kurang dalam poin yang tepat, mengira jarak benda dari khatulistiwa dan lintang berasal dari satu busur, dan perbedaan pandangan tidak berasal dari ketinggian; ia percaya pandangan ini tidak diperlukan melalui pemikiran. {cite:zij-sabi-nallino-byblion p.129}.

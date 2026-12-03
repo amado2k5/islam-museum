@@ -1,15 +1,16 @@
 ---
 id: person/asir-isfahani
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asir-isfahani.md}
 ---
 
-## Life and patrons
-Muhammad ibn Mirza Mu'min, who wrote under the takhallus Asir, was a Persian poet born at Isfahan. He was a pupil of the poet Fasihi Harawi. Unlike many of his contemporaries, who went to the Mughal court in India, he stayed in Persia and became a boon companion and close relative of Shah Abbas I; one account makes him the shah's son-in-law. {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}
+## Hidupnya dan pujinya
+Muhammad ibn Mirza Mu'min, yang menulis dengan nama pena 'Asir,' adalah seorang penyair Persia yang lahir di Isfahan dan murid penyair Fasihi al-Harawi. Ia tidak bermigrasi, seperti rekan-rekannya, ke istana Mughal di India; sebaliknya, ia tetap tinggal di Persia dan menjadi teman Shah Abbas I serta kerabat dekatnya, dan salah satu narasi menyebutnya sebagai menantunya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}
 
-## Wine and death
-Most of his poetry was composed under the influence of alcohol, and he died from an excess of drink. The probable date of his death is 1049 AH (1639-40), although some sources give later dates. {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}
+## Alkohol dan Kematiannya
+Sebagian besar puisinya ditulis di bawah pengaruh alkohol, dan ia meninggal karena konsumsi berlebihan. Tanggal kematiannya yang kemungkinan adalah 1049 AH (1639-1640 M), meskipun beberapa sumber menyebutkan tanggal yang lebih baru. {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}
 
-## His divan
-His divan contains qasidas, mathnawis, tarji'-bands and ghazals. It was lithographed at Lucknow in 1880. Manuscripts of the work are catalogued in the British Museum and Berlin collections, and the entry also refers to the biographical dictionary of Kisas al-Khaqani. {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}
+## gila
+Diwan-nya mencakup puisi, mathnavis, retrospektif, dan puisi cinta, dan dicetak dalam bentuk litografi di Lucknow pada tahun 1880 M. Salinan manuskripnya ada di katalog British Museum dan Berlin, dan materi tersebut merujuk pada tiket 'Khaqani Stories'. {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}

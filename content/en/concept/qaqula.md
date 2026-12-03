@@ -2,17 +2,18 @@
 id: concept/qaqula
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/qaqula.md}
 ---
 
 ## Nature
-There are large ones and small ones. The large are like a small nut, black, crumbling from a white grain that stings the tongue like cubeb and has fragrance; the small are like the clove in shape and also fragrant. The editor notes in a footnote that it is cardamom {cite:canon-ibn-sina-print-v1 pp.642-643}
+Ada yang besar dan yang kecil. Yang besar menyerupai kacang kecil, hitam, hancur dari biji putih yang menyengat lidah seperti kubus dan memiliki aroma; yang kecil juga menyerupai cengkeh dalam bentuk dan aroma. Editor mencatat di margin bahwa itu adalah kapulaga {cite:canon-ibn-sina-print-v1 pp.642-643}
 
 ## Temperament
-Hot and dry in the third degree {cite:canon-ibn-sina-print-v1 p.643}
+Panas dan kering kelas tiga {cite:canon-ibn-sina-print-v1 p.643}
 
-## Actions and properties
-With its heating it has astringency, especially the kind that has a calyx, and especially the calyx itself {cite:canon-ibn-sina-print-v1 p.643}
+## Kata kerja dan Properti
+Saat dipanaskan, cangkir mengalami cengkeraman, terutama jenis cangkir, terutama cangkirnya. {cite:canon-ibn-sina-print-v1 p.643}
 
-## Digestion and the organs of nourishment
-With the water of mastic and of two pomegranates it benefits vomiting and nausea, and it strengthens the stomach {cite:canon-ibn-sina-print-v1 p.643}
+## Organ makanan
+Dengan air mastic dan dua delima, obat ini bermanfaat untuk muntah dan mual, serta memperkuat perut. {cite:canon-ibn-sina-print-v1 p.643}

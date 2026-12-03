@@ -2,12 +2,13 @@
 id: place/izmir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/izmir.md}
 ---
 ## Overview
-Izmir is a coastal city in western Anatolia on the Aegean Sea. It was among the most important ports of the Ottoman state, and the Greeks occupied it in 1919 CE. {cite:geonames-gazetteer}
+Izmir adalah sebuah kota pesisir di Anatolia barat yang terletak di Laut Aegea. Kota ini merupakan salah satu pelabuhan terpenting di Kekaisaran Ottoman, dan diduduki oleh bangsa Yunani pada tahun 1919 M. {cite:geonames-gazetteer}
 
-An additional source is needed: the location and the date are not yet tied to a specific page.
+Sumber tambahan diperlukan: lokasi dan tanggal belum ditautkan ke halaman tertentu.
 
 ## In the iDAI.gazetteer
-The German Archaeological Institute's gazetteer, iDAI.gazetteer, records this place as no. 1008167, typed as archaeological site and populated place, with the preferred name «İzmir» under «İzmir (Provinz)» in its hierarchy, and recorded names including Smyrne, Izmir, Ismir. {cite:idai-gazetteer 1008167}
+Institut Arkeologi Jerman, iDAI.gazetteer, mendaftarkan situs ini sebagai nomor 1008167, diklasifikasikan sebagai situs arkeologi dan tempat berpenghuni, dengan nama 'Izmir' di bawah 'Izmir (Provinsi)' dalam urutan hierarkisnya, dan mencakup nama-nama seperti Smir, Izmir, Izmir. {cite:idai-gazetteer 1008167}

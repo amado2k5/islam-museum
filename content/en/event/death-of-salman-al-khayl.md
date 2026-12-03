@@ -2,15 +2,16 @@
 id: event/death-of-salman-al-khayl
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/death-of-salman-al-khayl.md}
 ---
 ## Overview
-[[person/salman-ibn-rabi-a|Salman ibn Rabi'a]] was killed, with four thousand Muslims, after the Khaqan met him with his horsemen beyond the river of Balanjar, according to al-Baladhuri. The takbir could be heard in their predicament. {cite:futuh-buldan-maarif-1407 p.287}
+[[person/salman-ibn-rabi-a|Salman bin Rabiah]] Ia tewas bersama empat ribu Muslim setelah Khagan menemuinya bersama para penunggang kuda di belakang Sungai Balgar, menurut al-Balduri. Kesombongan terdengar dalam penderitaan mereka. {cite:futuh-buldan-maarif-1407 p.287}
 
-## Who he was
-al-Baladhuri says that Salman was the first to be appointed judge in Kufa, and that he spent forty days without a litigant coming to him. He related from Umar ibn al-Khattab. {cite:futuh-buldan-maarif-1407 p.287}
+## Siapa yang
+Al-Baldhari mengatakan bahwa Salman adalah yang pertama diangkat sebagai hakim di Kufa, dan ia menghabiskan empat puluh hari tanpa ada pengacaranya yang datang kepadanya. Ini diceritakan dari Umar ibn al-Khattab. {cite:futuh-buldan-maarif-1407 p.287}
 
-## At Balanjar
-With Salman was Qurza ibn Ka'b al-Ansari, the man who brought news of his death to Uthman. Concerning him and Qutayba ibn Muslim, Ibn Jumana al-Bahili said two verses mentioning two graves: a grave at Balanjar and a grave in China. {cite:futuh-buldan-maarif-1407 p.287}
+## Di Balangar
+Ia bersama Salman Qarza ibn Ka'b al-Ansari, orang yang membawa kabar kematiannya kepada Uthman. Dan dari Sultan serta Qutaybah ibn Muslim, Ibn Jumunah al-Buhaili mengatakan dua ayat menyebutkan dua makam: sebuah makam di Balnagar dan sebuah makam di Tiongkok. {cite:futuh-buldan-maarif-1407 p.287}
 
-The Khaqan's army here is the [[group/khazars|Khazars]] according to the data of the entity. The approximate date is after the conquest of Arran in Uthman's caliphate, and it is derived.
+Pasukan Khagan di sini adalah [[group/khazars|Khazar]] Menurut data entitas tersebut. Perkiraan tanggalnya adalah setelah penaklukan Aran pada masa kekhalifahan Uthman, dan ini diturunkan.

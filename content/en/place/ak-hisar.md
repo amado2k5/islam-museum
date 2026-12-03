@@ -1,12 +1,12 @@
 ---
 id: place/ak-hisar
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ak-hisar.md}
 ---
-
-## Summary
-Ak Hisar, "White Castle", is the name of several places and gives the nisba of a number of authors. The best known is the castle in Bosnia, where scholars and judges of the Ottoman period worked.
+## Ringkasan
+Aq Hisar, yang berarti 'Kastil Putih,' adalah nama beberapa tempat, dan dikaitkan dengan beberapa penulis. Yang paling terkenal adalah kastil di Bosnia, tempat para sarjana dan hakim dari era Ottoman bekerja. {cite:encyclopaedia-of-islam-2 vol. 1 p. 331}
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.), article signed K. Süssheim and J. Schacht, describes Ak Hisar as the nisba of several authors who came from one of the places of that name. In Bosnia, the fortress was called the "White Castle". There Muhammad b. Badr al-Din, known as al-Munshi al-Rumi, began his popular Qur'an commentary, Nazil al-tanzil, in 981/1574 and completed it in 999/1590, dedicating it to Sultan Murad III. Hasan Kafi was qadi in his native town for more than twenty years and took part in the Eger campaign of 1595; he wrote a treatise on good government and the Rawdat al-jinan on creed. {cite:encyclopaedia-of-islam-2 vol. 1 p. 331}
+Ensiklopedia Islam (edisi kedua) menggambarkan dalam sebuah artikel yang ditandatangani oleh K. Zuschheim dan J. Shacht, Aq Hisar, sebagai yang dikaitkan dengan sejumlah penulis dari tempat-tempat dengan nama ini. Di Bosnia, kastil ini disebut 'Kastil Putih,' dan Muhammad ibn Badr al-Din, yang dikenal sebagai Al-Munshi al-Rumi, memulai tafsir bersama 'Nuzul al-Tanzil' pada tahun 981 H/1574 M, menyelesaikannya pada tahun 999 H/1590 M, dan memberikannya kepada Sultan Murad III. Hassan Kafi menjabat sebagai hakim di kotanya selama lebih dari dua puluh tahun, ikut serta dalam kampanye Eger pada tahun 1004 H/1595 M, dan menulis risalah tentang pemerintahan rasional dan risalah 'Rawdat al-Jinan' tentang kredo. {cite:encyclopaedia-of-islam-2 vol. 1 p. 331}

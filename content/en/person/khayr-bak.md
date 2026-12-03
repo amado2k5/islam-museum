@@ -1,15 +1,15 @@
 ---
 id: person/khayr-bak
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/khayr-bak.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khayr-bak.md}
 ---
 
 ## Overview
-Amir Khayr Bak, great Circassian emir of Qansuh al-Ghawri. Ibn al-Imad states in *Shadharat al-Dhahab* that his plot was the cause of al-Ghawri's army being defeated at Marj Dabiq in 922 H, since during the battle he sided with Sultan Salim. {cite:shadharat-dhahab p. 531}
+Amir Khair Bek, seorang pangeran besar Circassia dalam konsultasi Ghuri. Ibn al-Imad menyebutkan dalam *Shadharrat al-Dhahab* bahwa konspirasi menjadi alasan kekalahan pasukan Ghuri di Marj Dabbaq pada tahun 922 H, karena selama pertempuran ia berpihak pada Sultan Selim. {cite:shadharat-dhahab p. 531}
 
-The report is based on a single source and requires an additional source.
+Laporan ini didasarkan pada satu sumber dan memerlukan sumber tambahan.
 
-## Domination over Egypt
-Al-Salabi counts Khayr Bak among the Mamluk commanders determined to join Selim's army and secure power within the Ottoman framework; after the conquest, Selim entrusted him with Egypt {cite:dawlat-uthmaniyya-salabi p. 188}.
+## Kontrol atas Mesir
+Al-Selbi Khair Bek dianggap sebagai salah satu pemimpin Mamluk yang bertekad bergabung dengan pasukan Selim dan mengamankan kekuasaan dalam kerangka Ottoman; setelah penaklukan, Selim mempercayakan tugas Mesir kepadanya {cite:dawlat-uthmaniyya-salabi p. 188}.

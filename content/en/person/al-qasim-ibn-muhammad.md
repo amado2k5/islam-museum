@@ -2,17 +2,19 @@
 id: person/al-qasim-ibn-muhammad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-qasim-ibn-muhammad.md}
 ---
 
-## Summary
-Al-Qasim was the eldest of the Prophet's sons by [[person/khadija|Khadija bint Khuwaylid]], and the one by whom the Prophet was given the kunya Abu al-Qasim. He died young in Mecca, and none of the Prophet's sons by her lived {cite:mubarakpuri-raheeq p.473}.
+## Ringkasan
+Putra sulung nabi dari [[person/khadija|Khadijah bint Khuwaylid]]; oleh beliau ia dikenal sebagai Abu al-Qasim, dan ia meninggal muda di Mekah, dan tidak ada putra laki-lakinya yang selamat {cite:mubarakpuri-raheeq ص473}.
 
-## His account
-The Prophet had sons and daughters by Khadija. None of the sons lived, and the eldest was al-Qasim, by whom the Prophet was given his kunya {cite:mubarakpuri-raheeq p.473; zad-al-maad}. He was born in Mecca before prophethood, according to the prevailing account, and died young {cite:zad-al-maad}.
+## Pengalaman
+Nabi memiliki putra dan putri dari Khadijah, tetapi tidak ada yang selamat, yang tertua adalah al-Qasim, yang mewarisi Nabi {cite:mubarakpuri-raheeq ص473؛ zad-al-maad}. Kelahirannya di Mekah sebelum menjadi nabi sudah dikenal luas dan ia meninggal muda {cite:zad-al-maad}.
 
-## For young visitors
-The Prophet's first son was named al-Qasim, and the Prophet came to be called "Abu al-Qasim" because of him. But the boy died young in Mecca.
+## Untuk pengunjung muda
+Putra pertama Nabi bernama Al-Qasim, dengan gelar "Abu Al-Qasim," tetapi ia meninggal muda di Mekah.
 
-## In the marriage to Khadija chapter (The Sealed Nectar, p.61)
-The Sealed Nectar notes, in its chapter on the marriage, that all the Prophet's children by Khadija were born to him except Ibrahim. She first bore him al-Qasim, by whom he was given his kunya, and all his sons died in childhood {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}.
+
+## Bab Pernikahan dengan Khadijah (Al-Raheeq Al-Makhtum, hlm. 61)
+Nektar yang disegel dalam bab pernikahan menyebutkan bahwa semua anak Nabi dari [[person/khadija|Khadija]] kecuali Ibrahim, dan bahwa dia pertama kali melahirkan Al-Qasim, yang menjadi julukan kepadanya, dan bahwa semua putranya meninggal saat kecil {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}.

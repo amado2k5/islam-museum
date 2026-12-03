@@ -2,10 +2,11 @@
 id: concept/canon-burial-and-rolling-in-sand
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-burial-and-rolling-in-sand.md}
 ---
-## Summary
-Ibn Sina states that the strongest sands for drawing moisture from the skin are the sands of the seas, which may be sat on while hot, buried in, or scattered over the body a little at a time, dissolving the pains and diseases named under the sun, and that on the whole sand dries the body severely {cite:canon-ibn-sina-print-v1 pp.142-143}.
+## Ringkasan
+Ibn Sunnah menyebutkan bahwa pasir terkuat yang dapat menyerap kelembapan dari kulit adalah pasir laut, yang dapat diletakkan saat panas, terkubur di dalamnya, atau sedikit tersebar di tubuh, melarutkan apa yang disebut rasa sakit dan penyakit di bawah matahari, dan semua pasir dapat mengeringkan tubuh secara parah {cite:canon-ibn-sina-print-v1 pp.142-143}.
 
-## Use
-The strongest sands in drawing moisture out of the areas of the skin are sea sands. A person may sit on them while hot, or be buried in them, or have them sprinkled over the body little by little, and they dissolve the pains and diseases listed in the section on the sun. In sum, sand dries the body severely {cite:canon-ibn-sina-print-v1 pp.142-143}.
+## Penggunaan
+Pasir terkuat untuk menarik kelembapan dari area kulit adalah pasir laut. Seseorang dapat duduk di atasnya saat panas, terkubur di dalamnya, atau secara bertahap memercik ke tubuh, menghilangkan rasa sakit dan penyakit yang disebutkan dalam bagian matahari. Singkatnya, pasir membuat tubuh sangat kering {cite:canon-ibn-sina-print-v1 pp.142-143}.

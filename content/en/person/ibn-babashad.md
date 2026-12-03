@@ -2,11 +2,11 @@
 id: person/ibn-babashad
 lang: en
 source_lang: ar
-translators:
-  - ai:swe-2
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-babashad.md}
 ---
-## Summary
-Abu'l-Hasan Tahir ibn Ahmad ibn Babashadh, the Egyptian jeweller-grammarian and author; he entered Baghdad trading in gems and learned from its scholars, then served 'Amr in the chancery — no katib's work would be forwarded until reviewed by him, with a stipend for it. {cite:wafayat-ayan}
+## Ringkasan
+Abu al-Hasan Tahir ibn Ahmad ibn Bashad, seorang tukang emas dan tata bahasa al-Masri serta penulis; ia masuk ke Baghdad untuk berdagang batu mulia dan belajar dari para cendekiawan, lalu melayani Amr di diwan—dan karya seorang juru tulis hanya dikirim setelah ditinjau oleh orang yang ditunjuk. {cite:wafayat-ayan}
 
-## His renunciation and works
-Then he renounced the world, left service, was content with God, and his house was roofed over him — kindness followed him until he died; among his works are the Muqaddima and its commentary, a commentary on the Jumal, a commentary on Ibn al-Sarraj's Usul, and drafts unfinished at his death near fifteen volumes; it is said he died falling from a roof; his origin was Daylam, and Babashadh is a Persian word meaning 'son of the good man'. {cite:wafayat-ayan}
+## Karya dan Karyanya
+Kemudian ia meninggalkan pengetahuan, meninggalkan pelayanan, puas dengan Tuhan, dan menutupi keluarganya—dan kebaikan mengikutinya hingga kematiannya. Di antara karya-karyanya terdapat pengantar dan penjelasannya, komentar tentang unta, komentar tentang asal-usul Ibn al-Sarraj, dan hampir lima belas manuskrip yang belum lengkap pada saat kematiannya; dikatakan bahwa ia meninggal saat jatuh dari atap; asal-usulnya dari Dilam, dan Babashad adalah kata Persia yang berarti 'anak dari orang benar.' {cite:wafayat-ayan}

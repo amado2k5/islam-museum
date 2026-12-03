@@ -2,28 +2,29 @@
 id: person/samuel-fyzee-rahamin
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/samuel-fyzee-rahamin.md}
 ---
-# Samuel Fyzee-Rahamin
+# Samuel Faizhi Rahimin
 
-## Summary
-Samuel Fyzee-Rahamin (19 December 1880 – 1 January 1964) was an Indian, later Pakistani, painter and writer, one of the founders of modern Indian painting. Born in Poona as S. Rahamin Samuel Talkar into a Bene Israel Jewish family, he converted to Islam in 1912 on his marriage to the writer and intellectual Atiya Fyzee and took the name Fyzee-Rahamin; he was court painter of Baroda, painted the frescoes of the Imperial Secretariat in New Delhi, emigrated to Karachi in 1948 and died there in poverty. No Arabic Wikipedia article exists for him, so the Arabic page is written from the English and Urdu sources and says so. {cite:wikipedia-samuel-fyzee-rahamin-en} {cite:wikipedia-samuel-fyzee-rahamin-ur}
+## Ringkasan
+Samuel Faizhi Rahimin (19 Desember 1880 – 1 Januari 1964) adalah seorang pelukis dan penulis India, yang saat itu berkebangsaan Pakistan, yang dianggap sebagai salah satu pendiri lukisan modern India. Ia lahir di Pune dengan nama S. Rahimin Samuel Tilker dalam keluarga Yahudi dari bangsa Israel. Ia memeluk Islam pada tahun 1912 setelah menikah dengan penulis dan pemikir Atiya Faizhi, yang mengambil nama Faizhi Rahimin. Ia adalah pelukis istana parodi, kemudian melukis mural untuk Sekretariat Kekaisaran di New Delhi. Ia bermigrasi ke Karachi pada tahun 1948 dan meninggal di sana dalam keadaan miskin. Tidak ada artikel berbahasa Arab tentang dirinya di Wikipedia, sehingga halaman ini ditulis berdasarkan artikel bahasa Inggris dan Urdu serta unsur Wikidata. {cite:wikipedia-samuel-fyzee-rahamin-en} {cite:wikipedia-samuel-fyzee-rahamin-ur}
 
-## Early life and education
-Rahamin was born in Poona in the Bombay Presidency into a Jewish family of the Bene Israel community, and studied art at the Sir J. J. School of Art in Bombay and then at the Royal Academy in London. {cite:wikipedia-samuel-fyzee-rahamin-en} {cite:wikidata-samuel-fyzee-rahamin}
+## Kehidupan Awal dan Pendidikan
+Rahimin lahir di Pune, Bombay, dalam keluarga Yahudi dari komunitas Bnei Israel, dan belajar seni di Sir J. J. School of Art di Bombay serta kemudian di Royal Academy of Art di London. {cite:wikipedia-samuel-fyzee-rahamin-en} {cite:wikidata-samuel-fyzee-rahamin}
 
-## Conversion and marriage
-In 1912 he converted to Islam to marry Atiya Begum, known as Atiya Fyzee, an Indian Muslim writer and intellectual, and took the name Fyzee-Rahamin. The English article's account of the conversion cites a 2014 Business Standard book review and a 2014 Frontline article, and quotes an Art UK account calling him "the first Muslim artist in the Tate collection". No source names a school within Islam for him, so his affiliation is recorded as unclassified with the conversion itself documented here; the Urdu stub's text says only that he was Atiya Fyzee's husband, and its filing of him among converts to Islam from Judaism is a category, not a text attestation. {cite:wikipedia-samuel-fyzee-rahamin-en} {cite:wikipedia-samuel-fyzee-rahamin-ur}
+## Adopsi dan Pernikahan
+Pada tahun 1912, ia memeluk Islam untuk menikah dengan Atiya Begum, yang dikenal sebagai Atiya Faydi, seorang penulis dan pemikir Muslim India, dan mengambil nama Faizhi Rahimin. Artikel berbahasa Inggris tentang konversi ini didasarkan pada ulasan sebuah buku di Business Standard dan artikel di Frontline (keduanya 2014), serta mengutip sebuah catatan di Art UK yang menggambarkannya sebagai 'seniman Muslim pertama dalam koleksi Tate.' Namun, tidak ada sumber yang menyebutnya sebagai aliran dalam Islam, sehingga afiliasinya tetap tidak diklasifikasikan dengan dokumentasi konversi itu sendiri; artikel dalam bahasa Urdu hanya menyatakan bahwa ia adalah suami Atiya Faydi, dan klasifikasinya di antara 'mereka yang berpindah agama ke Islam dari Yudaisme' adalah catatan rahasia, bukan teks pendukung. {cite:wikipedia-samuel-fyzee-rahamin-en} {cite:wikipedia-samuel-fyzee-rahamin-ur}
 
-## Career
-He was the court painter of the princely state of Baroda from 1908 to 1918, and in 1918 visited London to represent India at an exhibition of the Imperial Forces. After his return he ran an antique store in Bombay, and was then commissioned to paint the frescoes of the Imperial Secretariat in New Delhi, which he executed between 1926 and 1929 and which are considered a landmark in Indian art history; his paintings are exhibited at the Tate Museum and Art Gallery. He supported the modernists of Europe and was critical of revivalists who replicated the styles of the old masters, and his paintings are described as combining European, Persian, Chinese, Japanese and Indian styles. {cite:wikipedia-samuel-fyzee-rahamin-en}
+## Karier Artistik
+Ia menjadi pelukis istana negara kerajaan Baroda dari tahun 1908 hingga 1918, dan pada tahun 1918 ia mengunjungi London serta mewakili India dalam pameran Pasukan Kekaisaran. Setelah kembali, ia menjalankan toko barang antik di Bombay, kemudian ditunjuk untuk membuat mural untuk Sekretariat Kekaisaran di New Delhi, yang ia lukis antara tahun 1926 dan 1929 dan dianggap sebagai tonggak sejarah seni India. Lukisannya dipamerkan di Museum dan Galeri Tate. Ia mendukung modernis Eropa dan mengkritik para tradisionalis yang meniru gaya para maestro tua. Lukisannya digambarkan sebagai perpaduan gaya Eropa, Persia, Cina, Jepang, dan India. {cite:wikipedia-samuel-fyzee-rahamin-en}
 
-## Writings
-With his wife Atiya Fyzee he co-authored a 1940 book on Indian art, Indian Art. {cite:wikipedia-samuel-fyzee-rahamin-en}
+## Publikasi
+Faizi Rahimin dan istrinya Atiya Faizi menulis sebuah buku tentang seni India berjudul 'Seni India' pada tahun 1940. {cite:wikipedia-samuel-fyzee-rahamin-en}
 
-## Later years and death
-After Pakistan's independence in 1947, Fyzee-Rahamin and his wife emigrated to Karachi in 1948, where they lived in abject poverty. He died in Karachi on 1 January 1964, as the English article gives it; Wikidata gives 22 October 1964 and the unreferenced Urdu stub gives 22 October 1967, so the English article's date is followed and the death recorded as debated, with the other readings preserved. His painting Itinerant Musicians was entered for the Sarpendra Prize and won first prize, and scholars have recently acknowledged his position among the modern artists of South Asia. {cite:wikipedia-samuel-fyzee-rahamin-en} {cite:wikipedia-samuel-fyzee-rahamin-ur} {cite:wikidata-samuel-fyzee-rahamin}
+## Tahun-tahun Akhir dan Kematian
+Setelah kemerdekaan Pakistan pada tahun 1947, Faizi Rahimin dan istrinya bermigrasi ke Karachi pada tahun 1948, di mana mereka hidup dalam kemiskinan ekstrem. Ia meninggal di Karachi pada 1 Januari 1964, seperti yang disebutkan dalam artikel berbahasa Inggris; namun, Wikidata mencatat kematiannya pada 22 Oktober 1964, dan artikel Urdu tanpa sumber pada 22 Oktober 1967. Ia mengikuti tanggal artikel dalam bahasa Inggris dan mencatat kematian sebagai diperdebatkan sambil mempertahankan dua pembacaan lainnya. Lukisannya masuk kompetisi "Sarbandara"; lukisannya "Mobile Musicians" memenangkan hadiah pertama, dan akademisi terbaru mengakui statusnya di antara seniman modern Asia Selatan. {cite:wikipedia-samuel-fyzee-rahamin-en} {cite:wikipedia-samuel-fyzee-rahamin-ur} {cite:wikidata-samuel-fyzee-rahamin}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
+- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.

@@ -2,19 +2,21 @@
 id: person/antara-ibn-shaddad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/antara-ibn-shaddad.md}
 ---
-## Overview
-Antara ibn Shaddad al-Absi, the knight and poet of the Banu Abs, author of one of the Mu'allaqat. "Al-Rahiq al-Makhtum" quotes verses from his ode in praise of the pre-Islamic people's drinking of wine as one of the paths of generosity. {cite:mubarakpuri-raheeq p.46}
 
-## In the book
-The author says that among the results of the generosity of the people of the Jahiliyya was that they praised drinking wine, not as a glory in itself but as a path of generosity and something that makes extravagance easy for the soul. This is a theme of praise and boasting in the Jahili diwans. He gives Antara's verses in his ode, in which he says that when he drinks he squanders his wealth and his honour is abundant, and when he is sober he does not hold back from generosity. {cite:mubarakpuri-raheeq p.46} See [[concept/jahili-virtues|the virtues of the people of the Jahiliyya]].
+## Ringkasan
+Antarah ibn Shaddad al-Absi, seorang penunggang kuda Abs dan penyairnya, penulis Mu'allaqa; nektar yang disegel mengutip ayat-ayat dari Mu'allaqa yang memuji orang-orang era pra-Islam karena minum anggur sebagai bentuk kemurahan hati. {cite:mubarakpuri-raheeq p.46}.
 
-## What is not set out here
-The life of Antara, his lineage, his mother, and the wars of Dahis and al-Ghabra' in al-Mas'udi and other sources are in the data of this entry, and will be added from those sources.
+## Di tampilan nektar tertutup
+Penulis menyebutkan bahwa salah satu hasil dari kemurahan hati masyarakat pra-Islam adalah mereka memuji minum anggur bukan karena itu menjadi sumber kebanggaan, tetapi karena itu adalah sarana kemurahan hati dan cara yang memudahkan kemewahan bagi diri sendiri. Ini adalah bentuk pujian dan kebanggaan dalam kumpulan puisi pra-Islam. Ia mengutip ayat-ayat dari Antarah dalam Mu'allaqa-nya, di mana ia mengatakan bahwa jika ia minum, ia menghabiskan kekayaan dan kehormatannya secara melimpah, dan jika ia bangun, ia tidak kalah dari Nada {cite:mubarakpuri-raheeq p.46}. lihat [[concept/jahili-virtues|Moral orang-orang yang tidak tahu]].
 
-## For young visitors
-Antara was a famous knight and poet from the Banu Abs. He composed much verse on courage and generosity.
+## Apa yang tidak disebutkan di sini
+Biografi Antarah, garis keturunannya, ibunya, perang Dahis, dan Al-Ghubra menurut Al-Mas'udi dan lainnya termasuk dalam informasi entri ini dan ditambahkan dari sumber-sumber mereka.
+
+## Untuk pengunjung muda
+Antarah adalah seorang penyair Persia dan terkenal dari suku Abs, yang menulis banyak puisi tentang keberanian dan kemurahan hati.
 
 ## From Omar Abdelkafy's programme Bustan al-Amal
-The Sheikh relates that Antara, asked the secret of his courage, said it was patience for an hour, and challenged a huge man to put each his finger in the other's mouth and bite; the man cried out first, and Antara said: had you held out a moment longer, I would have cried out (needs_source: the story as the Sheikh tells it). {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:04:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:04:30}
+Sang syekh menceritakan bahwa Antarah ditanya tentang rahasia keberaniannya, dan ia mengatakan itu adalah kesabaran selama satu jam. Ia menantang seorang pria besar untuk memasukkan jarinya ke mulut dan menggigit, sehingga pria itu berteriak duluan, dan Antarah berkata: Jika aku bersabar sebentar, aku pasti akan berteriak. ⁦(needs_source: القصة كما رواها الشيخ)⁩. {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:04:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep09 00:04:30}

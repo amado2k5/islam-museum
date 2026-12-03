@@ -9,8 +9,8 @@ label:
 roles: [poet]
 gender: male
 summary:
-  ar: "بطاقة أولية لعلي بن المقرب العيوني، شاعر الأحساء في القرن الثالث عشر، توفي سنة ١٢٣٢م؛ تذكره معاجم الأعلام ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Ali ibn al-Mugrab al-Uyuni, the thirteenth-century poet of al-Ahsa, d. 1232; the biographical entry is not yet checked on the page."
+  ar: "علي بن المقرب بن منصور العيوني الربعي، جمال الدين أبو عبد الله، شاعر مجيد من بيت إمارة، من أهل الأحساء، اضطهده أميرها فرحل إلى العراق والموصل ثم عاد إلى البحرين، وتوفي سنة 629هـ؛ وله «ديوان شعر» {cite:al-aalam vol. 5 p. 24}."
+  en: "Ali ibn al-Muqarrab al-Uyuni al-Rabi'i, Jamal al-Din Abu Abd Allah, a fine poet from a princely house of al-Ahsa, persecuted by its amir, who travelled to Iraq and Mosul and returned to Bahrain, where he died in 629 AH; he left a diwan {cite:al-aalam vol. 5 p. 24}."
   es: "Ficha preliminar de Ali ibn al-Mugrab al-Uyuni, poeta de al-Ahsa del siglo XIII, fallecido en 1232; la entrada biográfica aún no ha sido revisada en la página."
   fr: "Fiche de projet pour Ali ibn al-Mugrab al-Uyuni, le poète du XIIIe siècle d'al-Ahsa, mort en 1232; la notice biographique n'est pas encore vérifiée sur la page."
   ur: "الاحساء کے تیرہویں صدی کے شاعر علی ابن المغرب الیوونی کے لیے ڈرافٹ کارڈ۔ 1232; سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
@@ -19,7 +19,7 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/crusades-ayyubid-mamluk]
-born: { edtf: "1176", calendar: gregorian, precision: year, note: "From Wikidata Q4725311 (P569, a statement with a reference: P248=Q101207543, P248=Q60909659), item revision 2575800180, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
+born: { edtf: "1176", hijri: "0572", calendar: gregorian, precision: year, note: "From Wikidata Q4725311 (P569, a statement with a reference: P248=Q101207543, P248=Q60909659), item revision 2575800180, read on 30 November 2026 through the Wikidata Query Service.", sources: [source/wikidata] }
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q4725311
@@ -34,3 +34,4 @@ status:
   completeness: 1
 relations:
   - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
+died: { edtf: "1232", hijri: "0629", calendar: julian, precision: year, status: tradition, derived: true, note: "572 - 629 AH = 1176 - 1232 CE as printed by al-Zirikli, al-A'lam vol. 5 p. 24; he died in Bahrain or in the town of Tuyuwi in Oman.", sources: [source/al-aalam] }

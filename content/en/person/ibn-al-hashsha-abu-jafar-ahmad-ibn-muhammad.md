@@ -2,8 +2,9 @@
 id: person/ibn-al-hashsha-abu-jafar-ahmad-ibn-muhammad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-hashsha-abu-jafar-ahmad-ibn-muhammad.md}
 ---
 
-## Overview
-Abu Ja'far Ahmad ibn Muhammad ibn al-Hashsha, a physician who lived in Tunis in the first half of the seventh century AH. He died in 647 AH (1249 CE). {cite:mawsuat-a3lam-ulama-adaba}
+## Ringkasan
+Abu Ja'far Ahmad ibn Muhammad ibn al-Hashsha adalah seorang dokter yang hidup pada paruh pertama abad ketujuh H di Tunis. Ia meninggal pada tahun 647 H (1249 M). {cite:mawsuat-a3lam-ulama-adaba}

@@ -2,15 +2,16 @@
 id: event/hakim-sepulchre-destruction-398
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/hakim-sepulchre-destruction-398.md}
 ---
 ## Overview
-In 398 AH [[person/al-hakim-bi-amr-allah|al-Hakim]] demolished the Church of the Holy Sepulchre in Jerusalem and all the churches in Egypt, according to al-Suyuti. {cite:tarikh-khulafa-minhaj-1434 p.637-638}
+Pada tahun 398 H [[person/al-hakim-bi-amr-allah|Al-Hakim]] Ia juga menghancurkan Gereja Makam Kudus di Yerusalem dan semua gereja di Mesir, menurut Al-Suwaiti. {cite:tarikh-khulafa-minhaj-1434 p.637-638}
 
-## Measures against the People of the Book
-He ordered the Christians to hang crosses around their necks, each a cubit long and weighing five Egyptian pounds. He ordered the Jews to carry wooden pieces of the same weight, and to wear black turbans. A group of them became Muslims. {cite:tarikh-khulafa-minhaj-1434 p.637-638}
+## Tindakan terhadap Orang-Orang Kitab
+Orang Kristen diperintahkan untuk menggantung salib di leher mereka, masing-masing salib sepanjang satu lengan dan beratnya lima pon Mesir. Orang Yahudi diperintahkan membawa potongan kayu dengan berat yang sama dan mengenakan sorban hitam. Sekelompok dari mereka menjadi Muslim. {cite:tarikh-khulafa-minhaj-1434 p.637-638}
 
-## Afterwards
-Al-Hakam then permitted the rebuilding of the churches, and allowed those who had become Muslim under compulsion to return to their religion. {cite:tarikh-khulafa-minhaj-1434 p.637-638}
+## Setelah itu
+Kemudian putusan tersebut mengizinkan pembangunan kembali gereja dan mereka yang telah menjadi Muslim karena paksaan untuk kembali ke agama mereka. {cite:tarikh-khulafa-minhaj-1434 p.637-638}
 
-What is not covered here: the account rests on a single source. An additional source is needed.
+Yang tidak dibahas di sini: narasi bergantung pada satu sumber tunggal. Sumber tambahan diperlukan.

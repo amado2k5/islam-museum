@@ -2,11 +2,11 @@
 id: person/ibn-khurradadhbih-ubayd-allah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-khurradadhbih-ubayd-allah.md}
 ---
+## Ringkasan
+Abu al-Qasim Ubayd Allah ibn Abdullah ibn Khordadbeh adalah seorang sejarawan dan ahli geografi yang memiliki pengetahuan ensiklopedis, penulis buku 'Al-Masalik wa al-Mamalik'. Ia lahir pada tahun 205 H (820 M) dan meninggal pada tahun 280 H (893 M). {cite:mawsuat-a3lam-ulama-adaba}
 
-## Overview
-Abu al-Qasim Ubayd Allah ibn Abdallah ibn Khurradadhbih, a historian and geographer of encyclopaedic learning, author of *al-Masalik wa al-Mamalik* (Routes and Realms). He was born in 205 AH (820 CE) and died in 280 AH (893 CE). {cite:mawsuat-a3lam-ulama-adaba}
-
-## What is reported of him
-The content of his book and his life need an additional source.
+## Apa yang belum terjawab tentang dirinya
+Isi buku dan biografinya: Butuh sumber tambahan.

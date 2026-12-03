@@ -2,11 +2,19 @@
 id: concept/asma-al-ahad
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-ahad.md}
 ---
 
-## Overview
-al-Ahad — The Unique. It is name number 67 in the enumeration of God's most beautiful names in the hadith of Abu Hurayra at al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya devoted a chapter of Jala' al-Afham to explaining these names {cite:jala-afham-ibn-qayyim}.
+## Ringkasan
+Al-Ahad: individu yang tidak setara atau setara. Ini adalah nama ke-67 dalam daftar Nama Terindah Allah yang disebutkan dalam hadis Abu Huraira oleh Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan sebuah bab untuk menjelaskan nama-nama ini dalam klarifikasi pemahaman {cite:jala-afham-ibn-qayyim}.
 
-## In the Sunna
-Abu Hurayra reports: 'God has ninety-nine names — a hundred less one; whoever enumerates them enters Paradise' {cite:sahih-muslim}.
+## Per tahun
+Disebutkan dalam hadits Abu Huraira: "Sesungguhnya, Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; siapa pun yang menyebutkannya akan masuk Surga." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+Kartu ini mendefinisikan nama "Al-Wahid - Al-Ahad" sebagai Dia yang memiliki semua kesempurnaan dalam kekuasaan, ketuhanan, nama, dan sifat-Nya, sehingga Dia tidak berbagi dalam hal tersebut. Kartu ini mengutip Ibn Taymiyyah, Ibn al-Qayyim, dan Sa'di mengenai maknanya, menyatakan bahwa nama ini termasuk di antara nama tetap Allah Yang Maha Kuasa, meskipun sebagian besar penulis tentang Nama-nama Indah menyebutkannya {cite:islamenc 104/1554}.
+
+Nama ini disebutkan di antara tempat-tempat nama dalam Al-Qur'an: [[passage/quran-40-16|40:16]]، [[passage/quran-14-48|14:48]] {cite:islamenc 104/1554}.
+
+Kartu ini mendefinisikan nama "Al-Ahad" sebagai orang yang bersatu dengan segala kesempurnaan dalam keagungan, ketuhanan, nama-nama, dan sifat-sifat-Nya, dan secara eksklusif, sehingga Dia tidak membagikannya kepada-Nya. Kartu ini juga mengutip Ibn Taymiyyah, Ibn al-Qayyim, dan al-Sa'di mengenai maknanya. {cite:islamenc 104/36278}.

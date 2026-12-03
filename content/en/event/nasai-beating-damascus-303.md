@@ -2,10 +2,11 @@
 id: event/nasai-beating-damascus-303
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/nasai-beating-damascus-303.md}
 ---
-## Summary
-Al-Nasa'i entered Damascus having composed his Khasa'is on the virtues of Ali ibn Abi Talib, hoping God would guide by it those estranged from him, for dissenters from Ali were many there {cite:tazkirat-al-huffaz j.2 p. 618}.
+## Ringkasan
+Al-Nasa'i memasuki Damaskus setelah menulis puisinya tentang kebajikan Ali ibn Abi Talib, berharap Tuhan akan membimbing mereka yang terpisah darinya, karena ada banyak penentang Ali {cite:tazkirat-al-huffaz j.2 p. 618}.
 
 ## What happened
-Asked about Mu'awiya and the reports of his virtues, he answered: 'Is he not content to come out head-to-head, without being preferred?' — and in another report: 'I know of no virtue of his save «may God never fill his belly»'; whereupon they kept kicking him in the groin until he was carried out of the mosque, then borne to al-Ramla {cite:tarikh-islam-dhahabi p. 109} {cite:wafayat-ayan i p. 26}.
+Ketika ditanya tentang Muawiyah dan narasi kebajikan-kebajikannya, ia menjawab: "Bukankah ia puas keluar berhadapan tanpa diistimewakan?" — Dalam laporan lain: "Saya tidak tahu kebajikan darinya kecuali 'Tuhan tidak mengisi perutnya'; jadi mereka terus menendangnya di area paha sampai ia dibawa keluar dari masjid, lalu dibawa ke pasir {cite:tarikh-islam-dhahabi p. 109} {cite:wafayat-ayan i p. 26}.

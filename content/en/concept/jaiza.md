@@ -2,15 +2,16 @@
 id: concept/jaiza
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/jaiza.md}
 ---
 ## Overview
-In al-Baladhuri, the *jaiza* (reward) is a gift that a commander gives to whoever ventures into a hard task. {cite:futuh-buldan-maarif-1407}
+Di Baldury, *Giza* (hadiah) adalah hadiah yang diberikan oleh pemimpin kepada mereka yang menjalankan misi sulit. {cite:futuh-buldan-maarif-1407}
 
-## When the name first arose
-He reports that the first day the name *jaiza* was used was the day [[person/al-hajjaj-ibn-yusuf|al-Hajjaj]] appointed Qutn ibn Qabisa ibn Mukhariq al-Hilali governor of Fars and Kirman. He reached a river that his companions could not cross, and he said: "Whoever crosses shall have a thousand dirhams." They crossed, and he kept his word to them. {cite:futuh-buldan-maarif-1407}
+## Kapan nama pertama kali muncul
+Perlu disebutkan bahwa hari pertama nama *Hadiah* digunakan adalah hari itu [[person/al-hajjaj-ibn-yusuf|Peziarah]] Qatn bin Qiblah bin Mukhayriq Al-Hilali diangkat menjadi gubernur Persia dan Kerman. Ia sampai di sungai yang tidak bisa diseberangi oleh teman-temannya, sambil berkata: "Siapa pun menyeberang menerima seribu dirham." Mereka menyeberang dan menepati janjinya. {cite:futuh-buldan-maarif-1407}
 
-Al-Ju'af ibn Hakim recited a verse whose meaning is that it was they who established rewards among Mudar. {cite:futuh-buldan-maarif-1407}
+Al-Ju'f ibn Hakim membacakan sebuah ayat yang berarti bahwa merekalah yang menetapkan ganjaran di antara para guru. {cite:futuh-buldan-maarif-1407}
 
-## What is not recorded here
-The report comes from a single source and does not contain a date. It needs a further source.
+## Apa yang tidak disebutkan di sini
+Laporan berasal dari satu sumber dan tidak memuat tanggal. Sumber tambahan diperlukan.

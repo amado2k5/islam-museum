@@ -2,13 +2,14 @@
 id: person/shihab-al-din-ghuri
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shihab-al-din-ghuri.md}
 ---
 ## Overview
-Shihab al-Din Abu al-Muzaffar Muhammad ibn Sam al-Ghuri, king of Ghazna and part of Khurasan {cite:kamil-ibn-al-athir p.303-305}.
+Shihab al-Din Abu al-Muzaffar Muhammad ibn Sam al-Ghuri, Raja Ghazni dan bagian dari Khurasan {cite:kamil-ibn-al-athir p.303-305}.
 
-## Ibn al-Athir's description
-Ibn al-Athir describes him as brave and bold, one who often raided the lands of India, just to his subjects, and a ruler among them according to what the law requires. The judge at Ghazna would attend his house four days in the week, and would give judgement, and the agents of the sultan carried out his rulings on young and old, on noble and base alike {cite:kamil-ibn-al-athir p.303-305}.
+## Deskripsi tentang Ibn al-Athir
+Ibn al-Athir menggambarkannya sebagai pemberani dan berani, sering menyerang tanah Indian hanya untuk rakyatnya dan sebagai penguasa di antara mereka sesuai dengan hukum. Hakim di Ghazni akan datang ke rumahnya empat hari seminggu dan mengeluarkan keputusan, sementara agen sultan menegakkan keputusannya kepada muda dan tua, baik bangsawan maupun rendah {cite:kamil-ibn-al-athir p.303-305}.
 
-## His death
-He was killed by the Kukiyya, and it is said by the Isma'ilis, at Damik on the first night of Sha'ban in the year 602 AH, while he was returning from Lahawr. He was buried in the madrasa that he had built at Ghazna {cite:kamil-ibn-al-athir p.303-305}.
+## Kematiannya
+Ia dibunuh oleh Kukiyya, dan dikatakan bahwa Ismaili tinggal di Damak pada malam pertama Sha'ban tahun 602 H, saat kembali dari Lahur. Ia dimakamkan di sekolah yang dibangunnya di Ghazni {cite:kamil-ibn-al-athir p.303-305}.

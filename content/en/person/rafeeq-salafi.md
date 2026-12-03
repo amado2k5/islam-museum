@@ -2,29 +2,30 @@
 id: person/rafeeq-salafi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rafeeq-salafi.md}
 ---
-## Overview
-Rafeeq Salafi is a dawah speaker who delivers his speeches in the Malayalam language through his official YouTube channel; the channel's description states that it is his official channel and that its purpose is to promote Islamic dawah and "the true message of Islam". {cite:youtube-rafeeq-salafi}
+## Ringkasan
+Rafiq Salafi, seorang pengkhotbah, menyampaikan khotbah dan kuliahnya dalam bahasa Malayalam di saluran YouTube resminya, menggambarkan saluran tersebut sebagai saluran resminya dan bertujuan menyebarkan seruan Islam serta "pesan sejati Islam." {cite:youtube-rafeeq-salafi}
 
-His channel had about 218,000 subscribers as of October 2026, a platform figure that changes constantly. {cite:youtube-rafeeq-salafi}
+Jumlah pelanggan salurannya mencapai sekitar 218.000 menurut data platform pada Oktober 2026, angka yang terus berubah. {cite:youtube-rafeeq-salafi}
 
-His video descriptions link his Facebook page and his Telegram channel, named "Samakalikam" (contemporary issues), the official outlets through which he publishes his new material. {cite:youtube-rafeeq-salafi}
+Di antara deskripsi klipnya adalah halaman Facebook dan saluran Telegram bernama 'Smakalikum' (Isu Kontemporer), yang merupakan tautan resmi tempat ia menerbitkan pembaruan terbarunya. {cite:youtube-rafeeq-salafi}
 
-## Career and work
-His output is headed by replies to atheism and the rationalist current in Kerala: his channel publishes recorded debates and rebuttals aimed at freethinkers such as E. A. Jabbar and M. N. Karassery, with titles addressing the existence of God, prophethood, the waiting period of women and the relation of science and religion. {cite:youtube-rafeeq-salafi}
+## Karier dan Karya
+Isinya terutama membahas respons terhadap ateisme dan arus rasional di Kerala, karena salurannya menerbitkan debat dan tanggapan rekaman kepada pemikir bebas seperti E. A. Jabbar dan M. N. Karaseri, dengan judul yang membahas keberadaan Tuhan, kenabian, masa tunggu wanita, dan hubungan antara ilmu pengetahuan dan agama. {cite:youtube-rafeeq-salafi}
 
-Alongside this he lectures on worship and jurisprudence — the rulings of prayer, zakat, the funeral prayer and water used for ablution — and gives lessons on monotheism and the stories of the prophets addressed to a general Malayalam-speaking audience. {cite:youtube-rafeeq-salafi}
+Selain itu, ia memberikan kuliah tentang isu-isu ibadah dan hukum, seperti aturan tentang doa, zakat, doa pemakaman, air yang digunakan untuk wudhu, serta pelajaran tentang monoteisme dan kisah para nabi yang ditujukan kepada penutur umum bahasa Malayalam. {cite:youtube-rafeeq-salafi}
 
-The channel also documents a series of clips recorded while travelling in Saudi Arabia, covering Qassim, Khaybar and Jubba. No trusted source establishes his permanent place of residence, so the museum records none. {cite:youtube-rafeeq-salafi}
+Saluran ini juga mendokumentasikan serangkaian klip video selama perjalanannya di Arab Saudi, meliput Al-Qassim dan Khaybar Wajbah, tanpa sumber terpercaya yang membuktikan tempat tinggal permanennya, karena museum tidak mencatat tempat tinggalnya. {cite:youtube-rafeeq-salafi}
 
-## Positions and criticism
-This section should be read as a presentation of different positions reported by the sources, not as a verdict of the museum on them.
+## Posisi dan Kritik
+Bagian ini harus dibaca sebagai presentasi situasi yang dikutip dalam sumber, bukan sebagai penilaian dari museum.
 
-His work presents itself as Salafi-oriented dawah, a description that appears in the name he preaches under and in his channel's self-definition; "Salafi" here is a self-declared orientation and method, not an independent attestation of a legal school, and the museum found no independent source naming a school for him, so no school is recorded. {cite:youtube-rafeeq-salafi}
+Ia menyajikan karyanya sebagai panggilan yang berorientasi Salafi, deskripsi yang muncul dalam nama yang ia tuju dan dalam definisi diri salurannya; namun, 'Salafi' di sini adalah deskripsi arah dan metodologi yang dinyatakan oleh penulisnya, bukan kesaksian independen dari sekolah hukum, dan museum belum menemukan sumber independen untuk menyebut aliran pemikiran, sehingga tidak ada aliran yang tercatat untuk itu. {cite:youtube-rafeeq-salafi}
 
-His public argument with rationalists and atheists in Kerala is documented in his channel's titles and published content, including his calls for live debates with opponents; this is the declared material of his preaching, on which the museum passes no judgement. {cite:youtube-rafeeq-salafi}
+Debat publiknya dengan para rasionalis dan ateis di Kerala didokumentasikan dalam judul dan konten yang diterbitkan di salurannya, termasuk undangannya kepada beberapa lawannya untuk debat langsung, yang merupakan bahan pidato yang dideklarasikan dan tidak dinilai oleh museum. {cite:youtube-rafeeq-salafi}
 
-## References
-- The defined sources cited above, registered in `data/source/`.
-- Later translations and edits of this article need periodic review with clear update dates.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

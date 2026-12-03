@@ -2,10 +2,11 @@
 id: concept/zij-sabi-parallax-of-the-moon-and-why-it-is-largest
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-parallax-of-the-moon-and-why-it-is-largest.md}
 ---
-## Summary
-The parallax is the amount by which the visible place of a body differs from its calculated true place. It is greatest in the Moon because the Earth's size, as seen from the Moon's sphere, is far larger than from the spheres of the other bodies, so the half-radius of the Earth shows clearly. {cite:zij-sabi-nallino-byblion p.114}.
+## Ringkasan
+Perbedaan pandangan adalah besarnya perbedaan antara posisi tampak objek dan posisi yang sebenarnya dihitung. Ukuran Bumi lebih besar di Bulan karena ukuran Bumi, jika dilihat dari bola bulan, jauh lebih besar daripada bola benda lain, sehingga jari-jari Bumi terlihat jelas. {cite:zij-sabi-nallino-byblion p.114}.
 
-## Earth's centre and surface
-The true view is the place seen from the centre of the Earth; the view of the eyes is the place seen from the Earth's surface. The difference between them is the Earth's half-radius set against the Moon's distance, and this is what makes the parallax. {cite:zij-sabi-nallino-byblion p.114}.
+## Pusat dan permukaan Bumi
+Penglihatan sejati adalah tempat yang terlihat dari pusat Bumi; penglihatan mata adalah tempat yang terlihat dari permukaan Bumi. Perbedaan antara keduanya adalah jari-jari Bumi versus jarak Bulan, yang menciptakan perbedaan yang tampak. {cite:zij-sabi-nallino-byblion p.114}.

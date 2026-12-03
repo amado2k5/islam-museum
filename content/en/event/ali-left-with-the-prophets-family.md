@@ -2,32 +2,33 @@
 id: event/ali-left-with-the-prophets-family
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ali-left-with-the-prophets-family.md}
 ---
-## Summary
-The Prophet left Ali in charge of his family and ordered him to stay with them. The hypocrites spread the rumour that he had found Ali a burden, so Ali took up his weapons and caught up with the Prophet at al-Jurf. The Prophet told him he had left him behind for what he had left behind him, and asked: are you not content to be to me as Aaron was to Moses, except that there is no prophet after me? Ali returned to Medina. {cite:ibn-hisham-saqqa 4/163}
+## Ringkasan
+Nabi meninggalkan Ali bersama keluarganya dan memerintahkannya untuk tinggal di antara mereka. Para munafik gemetar karena dia menjadi berat, maka Ali mengambil senjatanya dan bergabung dengan Nabi di tebing; Nabi berkata dia berada di belakangnya karena telah meninggalkannya, dan bertanya: Apakah engkau tidak akan senang menjadi seperti Harun bagi Musa, kecuali tidak ada nabi setelah aku? Ali kembali ke Madinah. {cite:ibn-hisham-saqqa 4/163}
 
-## The account
-The Prophet left Ali ibn Abi Talib in charge of his family and ordered him to stay with them; the hypocrites spread their rumour about him, saying he had left him behind only because he found him a burden and wanted relief from him. {cite:ibn-hisham-saqqa 4/163}
+## The Novel
+Nabi meninggalkan Ali ibn Abi Talib di belakang keluarganya dan memerintahkannya untuk tinggal di antara mereka, tetapi para munafik itu gemetar dan mengatakan bahwa dia hanya meninggalkan beban dan kelegaan darinya. {cite:ibn-hisham-saqqa 4/163}
 
-So Ali took up his weapons and went out until he reached the Prophet, who was halting at al-Jurf, and told him that the hypocrites claimed he had found him a burden and wanted relief from him. {cite:ibn-hisham-saqqa 4/163}
+Ali mengambil senjatanya dan keluar sampai ia menemui Nabi saat ia menuruni tebing, dan ia mengatakan bahwa para munafik mengklaim ia telah memberatkan dan meringankannya. {cite:ibn-hisham-saqqa 4/163}
 
-The Prophet said: they lied. I left you behind only for what I left behind me — go back and be my deputy over my family and yours. "Are you not content, Ali, to be to me in the position of Aaron to Moses, except that there is no prophet after me?" Ali returned to Medina and the Prophet went on his journey. {cite:ibn-hisham-saqqa 4/163}
+Nabi berfirman: Mereka berbohong, tapi aku menggantikanmu ketika aku meninggalkanmu. Jadi kembalilah dan gantikan aku di antara keluargaku dan keluargamu. "Tidakkah engkau senang, wahai Ali, menjadi seperti Harun bagi Musa, kecuali tidak ada nabi setelahku?" Ali kembali ke Madinah, dan Nabi melanjutkan perjalanannya. {cite:ibn-hisham-saqqa 4/163}
 
-Ibn Ishaq relates, from Muhammad ibn Talha ibn Yazid ibn Rukana, from Ibrahim ibn Sa'd ibn Abi Waqqas, from his father Sa'd, that he heard the Prophet say these words to Ali. {cite:ibn-hisham-saqqa 4/163}
+Ibn Ishaq menceritakan dari Muhammad ibn Talhah ibn Yazid ibn Rukanah dari Ibrahim ibn Sa'd ibn Abi Waqqas dari ayahnya Sa'd bahwa ia mendengar Nabi berkata kepada Ali tentang hal ini. {cite:ibn-hisham-saqqa 4/163}
 
 :::perspectives
 - tradition: sunni
-  summary: Ibn Ishaq relates it as an answer to the hypocrites' rumour that the Prophet had found Ali a burden; Sunni commentators therefore usually read the saying as deputising Ali over the household for the duration of the campaign, likened to Aaron deputising for Moses in his absence — not a declaration of succession after the Prophet; this summary needs a second witness from hadith commentaries (needs_source).
+Ringkasan: Ibn Ishaq menceritakannya sebagai tanggapan atas rumor munafik bahwa Nabi membebani Ali. Oleh karena itu, para komentator Sunni biasanya membaca pernyataan itu sebagai Ali sebagai penerusnya atas keluarga selama pertempuran, membandingkannya dengan penerus Musa oleh Aaron saat ia tidak ada, bukan menyatakan kekhalifahan setelah Nabi; ringkasan ini memerlukan saksi kedua dari komentar hadits (needs_source).
   sources: [source/ibn-hisham-saqqa]
 - tradition: academic
-  summary: Researchers note that the report is transmitted in Sunni and Shi'i sources alike and that the disagreement is over its significance, not its occurrence; the summary needs a specific academic reference (needs_source).
+Ringkasan: Para peneliti mencatat bahwa berita ini diceritakan dalam sumber Sunni dan Syiah, dan ketidaksepakatannya terletak pada maknanya, bukan pada keberadaannya; ringkasan yang memerlukan referensi akademis spesifik (needs_source).
   sources: [source/ibn-hisham-saqqa]
 - tradition: shia-twelver
-  summary: The Imami (Twelver) view sees in the phrase 'in the position of Aaron to Moses' proof that Ali holds Aaron's position to Moses in the succession after the Prophet; the summary needs a specific Shi'i source (needs_source).
+Ringkasan: Aliran Imami melihat frasa "seperti Harun bagi Musa" sebagai bukti bahwa Ali memegang status Harun sejak Musa di kekhalifahan setelah Nabi; ringkasan yang memerlukan sumber Syiah spesifik (needs_source).
   sources: [source/ibn-hisham-saqqa]
 :::
 
 ## Markers of weakness and doubt
-- The "position of Aaron" hadith admits multiple interpretations; the museum records Ibn Ishaq's account with its chain, then the three views in order — Sunni, academic, Twelver Shia — and does not adjudicate.
-- Ibn Ishaq's chain: Muhammad ibn Talha ibn Yazid ibn Rukana from Ibrahim ibn Sa'd ibn Abi Waqqas from his father Sa'd (p. 163).
+- Hadits Manzala memiliki banyak interpretasi; museum menyebutkan narasi Ibn Ishaq dengan rantai transmisinya, maka tiga pendapat tersebut berurutan: Sunni, akademis, dan Syiah, dan tidak disukai.
+- Rangkaian narasi Ibn Ishaq: Muhammad ibn Talhah ibn Yazid ibn Rukana dari Ibrahim ibn Sa'd ibn Abi Waqqas dari ayahnya Sa'd (hlm. 163).

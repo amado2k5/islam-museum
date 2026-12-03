@@ -3,7 +3,7 @@ id: person/al-abbas-ibn-muhammad-ibn-ali
 lang: ar
 source_lang: en
 translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/al-abbas-ibn-muhammad-ibn-ali.md}
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-46, source: "al-Zirikli, al-A'lam, vol. 3 p. 264" }
 ---
 ## نظرة عامة
 العباس بن محمد بن علي بن عبد الله بن العباس، عم الخليفين الصفاح والمنصور. {cite:futuh-buldan-maarif-1407 p.260}
@@ -14,3 +14,13 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 تم نصب القاذف، وقتل البيزنطيون مئتي مسلم بالحجارة. صنع المسلمون ملاجئ حتى استولوا على الحصن. كان مطر-الوراق معه في هذه الغارة. {cite:futuh-buldan-maarif-1407 p.260}
 
 للتفاصيل، راجع [[event/conquest-of-kamkh|غزو كامخ]].
+
+## في «الأعلام» للزركلي
+يترجم الزركلي للعباس بن محمد بن علي بن عبد الله بن عباس، ويصفه بأنه أمير، وهو أخو المنصور والسفاح. وتجعل ترجمته مولده سنة 121هـ ⁦(739م)⁩ ووفاته سنة 186هـ ⁦(802م)⁩. {cite:al-aalam vol. 3 p. 264}
+
+ولاه المنصور دمشق وبلاد الشام كلها، وولي إمارة الجزيرة في أيام الرشيد. وأرسله المنصور لغزو الروم في ستين ألفاً، وحج بالناس مرات، ومات ببغداد. {cite:al-aalam vol. 3 p. 264}
+
+ويصفه بأنه كان من أجود الناس رأياً. وإليه تُنسب «العباسية»، وهي محلة بالجانب الغربي من بغداد، ودُفن فيها. وكان الرشيد يحبه ويجله، ويزعم أهله أن الرشيد سمّه. {cite:al-aalam vol. 3 p. 264}
+
+## اختلاف الروايات
+يجعل الزركلي العباس أخا السفاح والمنصور، وتجعله الفقرة الأولى أعلاه، المنسوبة إلى «فتوح البلدان»، عمّهما. وينسجم قول الزركلي مع قول الموسوعة الإسلامية، ولم يُتحقق بعد من اللفظ في صفحة «فتوح البلدان» المطبوعة؛ ويذكر المتحف القولين. وللزركلي تاريخ مولد، هو 121هـ ⁦(739م)⁩، وفي سجل المتحف مولده سنة 738م، وهو تحويل تقريبي مأخوذ من «تاريخ بغداد». {cite:al-aalam vol. 3 p. 264}

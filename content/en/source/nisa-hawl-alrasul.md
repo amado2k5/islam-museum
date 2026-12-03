@@ -2,10 +2,12 @@
 id: source/nisa-hawl-alrasul
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/nisa-hawl-alrasul.md}
 ---
-## Overview
-Nisa' Hawl al-Rasul: Tarajim wa Qisas by al-Qutb, al-Da'uq and al-Dumi, al-Maktaba al-Asriyya, Sidon–Beirut (Sharikat Abna' Sharif al-Ansari for Printing, Publishing and Distribution), 1436 AH / 2015 CE. A collection of biographies and stories of the Prophet's mothers, wives and daughters, granddaughters and a number of Companions, compiled by Muhammad Ali al-Qutb, Muhammad Umar al-Da'uq and Ahmad Abd al-Jawad al-Dumi; 464 pages. Secondary source, book, in Arabic.
+
+## Ikhtisar
+"Perempuan di Sekitar Nabi: Biografi dan Kisah" — Al-Qutb, Al-Da'ouq, Al-Doumi, Perpustakaan Al-Asriya, Sidon–Beirut (Putra Perusahaan Sharif Al-Ansari untuk Percetakan, Penerbitan, dan Distribusi), 1436 H / 2015 M. Sumber sekunder — buku — dalam bahasa Arab. Buku komprehensif berisi biografi dan kisah ibu, istri, putri, cucu perempuan, dan beberapa sahabat perempuan Nabi, disusun oleh Muhammad Ali Al-Qutb, Muhammad Omar Al-Daouq, dan Ahmad Abdul Jawad Al-Doumi; edisi Al-Maktaba Al-Asriya, Sidon–Beirut, 1436 H / 2015 M, dalam 464 halaman.
 
 ## Reliance on it
-This source is cited in 146 museum records.
+Sumber ini dikutip dalam 146 catatan museum.

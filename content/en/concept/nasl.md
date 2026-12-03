@@ -2,13 +2,14 @@
 id: concept/nasl
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nasl.md}
 ---
-## Summary
-Nasl means offspring or progeny. The jurists use it of the young of a human or an animal, and of the foetus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15682} Offspring is one of the aims of the Law and one of the necessities to be preserved, since the human kind depends on it for its continuation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15682} The jurists drew rulings from this on marriage, coitus interruption, castration, abortion, harm, usurpation, mortgage, waqf and forward sale. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15683} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15684} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15685} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15686}
+## Ringkasan
+Kata NASL berarti keturunan atau keturunan. Para ahli hukum menggunakannya untuk manusia muda atau hewan, serta untuk janin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15682} Keturunan adalah salah satu tujuan Syariah dan salah satu kebutuhan yang harus dijaga, karena manusia bergantung padanya untuk kesinambungannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15682} Para hakim mendasarkan putusan ini pada putusan mengenai pernikahan, gangguan hubungan seksual, kastrasi, aborsi, kecederaan, pemerkosaan, hipotek, dana abadi, dan penjualan pasca-hipotek. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15683} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15684} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15685} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15686}
 
-## General ruling
-Multiplying offspring is encouraged. Castration is forbidden because it cuts off offspring, and the jurists differ on coitus interruption. Abortion is forbidden after ensoulment. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15683} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15684} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15685}
+## Kesimpulan Keseluruhan
+Kebijakan ini mendorong proliferasi keturunan. Kastrasi dilarang karena memotong keturunan, dan para ahli hukum berbeda pendapat mengenai penghentian hubungan seksual. Aborsi dilarang setelah jiwa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15683} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15684} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15685}
 
-## Where it is discussed
-The effect of offspring on waqf, mortgage and forward sale is treated under those headings; coitus interruption and abortion are treated in their own entries. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15683} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15685}
+## Lokasi Pencarian
+Dampak keturunan terhadap dana abadi, hipotek, dan penjualan tertunda dibahas di bawah judul ini; penghentian hubungan seksual dan aborsi dibahas dalam entri masing-masing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15683} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15685}

@@ -2,65 +2,66 @@
 id: person/fatema-mernissi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fatema-mernissi.md}
 ---
-## Summary
-Fatema Mernissi (27 September 1940 – 30 November 2015) was a Moroccan sociologist and writer, born at Fez and raised in the harem of her wealthy paternal grandmother. {cite:wikipedia-fatema-mernissi-en} {cite:wikipedia-fatema-mernissi-ar}
+## Ringkasan
+Fatima Mernisi (27 September 1940 – 30 November 2015) adalah seorang sosiolog dan penulis Maroko, lahir di Fez dan dibesarkan di harem milik nenek dari pihak ibu yang kaya. {cite:wikipedia-fatema-mernissi-en} {cite:wikipedia-fatema-mernissi-ar}
 
-She became one of the founding figures of Islamic feminism: a scholar who argued, from within the Islamic tradition, that the subordination of women rests on manipulated history and contested traditions rather than on the Qur'an itself, and whose books — Beyond the Veil, The Veil and the Male Elite, The Forgotten Queens of Islam — reshaped the study of women in Muslim societies. {cite:wikipedia-fatema-mernissi-en}
+Ia menjadi salah satu institusi feminisme Islam: seorang peneliti yang berargumen, dalam warisan Islam, bahwa subordinasi perempuan didasarkan pada sejarah yang dimanipulasi dan narasi yang diperdebatkan, bukan pada Al-Qur'an itu sendiri. Buku-bukunya—"Beyond the Veil," "The Veil and the Male Elite," dan "Forgotten Sultanates"—telah mengubah studi tentang perempuan dalam masyarakat Muslim. {cite:wikipedia-fatema-mernissi-en}
 
-She shared the Prince of Asturias Award for Literature in 2003 and the Erasmus Prize in 2004. {cite:wikipedia-fatema-mernissi-en}
+Penghargaan Pangeran Asturias untuk Sastra dibagi pada tahun 2003 dan Penghargaan Erasmus pada tahun 2004. {cite:wikipedia-fatema-mernissi-en}
 
-## Early life and education
-Mernissi was born on 27 September 1940 in Fez, and grew up in the harem of her affluent paternal grandmother, among various female relatives and servants — the world she later recreated in her memoir Dreams of Trespass. {cite:wikipedia-fatema-mernissi-en}
+## Kehidupan Awal dan Pendidikan
+Mernisi lahir pada 27 September 1940 di Fez, dan tumbuh besar di harem nenek dari pihak ayahnya, dikelilingi oleh banyak kerabat dan pembantu — dunia yang kemudian ia bangun kembali dalam memoarnya, "Women's Harem Dreams." {cite:wikipedia-fatema-mernissi-en}
 
-She received her primary education in a school established by the Moroccan nationalist movement, and her secondary education in an all-girls school funded by the French protectorate. {cite:wikipedia-fatema-mernissi-en}
+Ia menerima pendidikan dasar di sebuah sekolah yang didirikan oleh gerakan nasional Maroko, dan pendidikan menengahnya di sekolah perempuan yang didanai oleh protektorat Prancis. {cite:wikipedia-fatema-mernissi-en}
 
-She began political science at Mohammed V University in 1959, then won scholarships that took her to the Sorbonne in 1966 for sociology and to Brandeis University in 1970, where she gained her doctorate in 1973. {cite:wikipedia-fatema-mernissi-en}
+Ia mulai belajar ilmu politik di Universitas Mohammed V pada tahun 1959, kemudian menerima beasiswa yang membawanya ke Sorbonne pada tahun 1966 untuk belajar sosiologi, dan ke Universitas Brandeis pada tahun 1970, di mana ia meraih gelar doktor pada tahun 1973. {cite:wikipedia-fatema-mernissi-en}
 
-## Academic career
-Returning to Morocco, she taught at the Faculté des Lettres of Mohammed V University in Rabat between 1974 and 1981 — methodology, family sociology and psychosociology — and was a research scholar at the university's Institute for Scientific Research. {cite:wikipedia-fatema-mernissi-en} {cite:wikipedia-fatema-mernissi-ar}
+## Kehidupan Akademik
+Ia kembali ke Maroko dan belajar di Fakultas Seni Universitas Mohammed V di Rabat antara tahun 1974 dan 1981—metodologi, sosiologi keluarga, dan sosiologi psikologi—serta menjadi peneliti di Institut Riset Ilmiah universitas yang sama. {cite:wikipedia-fatema-mernissi-en} {cite:wikipedia-fatema-mernissi-ar}
 
-As a sociologist she worked mainly in the field in Morocco: in the late 1970s and early 1980s she conducted interviews mapping attitudes to women and their work, and she carried out research for UNESCO, the International Labour Organization and the Moroccan government. {cite:wikipedia-fatema-mernissi-en}
+Ia terutama bekerja sebagai sosiolog di bidang tersebut di Maroko: pada akhir 1970-an dan awal 1980-an, ia melakukan wawancara untuk memetakan sikap terhadap perempuan dan pekerjaan mereka, serta melakukan penelitian sosial untuk UNESCO, Organisasi Perburuhan Internasional, dan pemerintah Maroko. {cite:wikipedia-fatema-mernissi-en}
 
-## Works and ideas
-Her first monograph, Beyond the Veil: Male-Female Dynamics in a Muslim Society (1975), written from her doctoral thesis, examined the power of Muslim women in relation to the Islamic faith; revised editions appeared in Britain in 1985 and the United States in 1987, and the book became a classic of anthropology and sociology on women in the Arab world and Muslim societies. {cite:wikipedia-fatema-mernissi-en}
+## Karya dan Ide
+Studi pertamanya adalah "Beyond the Hijab: Dynamics of Males and Females in a Muslim Society" (1975), berdasarkan disertasi doktoralnya, yang mengeksplorasi kekuatan perempuan Muslim terkait dengan ajaran Islam; edisi revisi diterbitkan di Inggris pada tahun 1985 dan Amerika Serikat pada tahun 1987, dan buku ini menjadi salah satu karya klasik antropologi dan sosiologi tentang perempuan di dunia Arab dan masyarakat Muslim. {cite:wikipedia-fatema-mernissi-en}
 
-As an Islamic feminist, Mernissi analysed the historical development of Islamic thought and its modern manifestations; through a detailed investigation of the succession to Muhammad, she cast doubt on the validity of some of the hadith — the sayings and traditions attributed to him — and therefore on the subordination of women that she saw in Islam, but not necessarily in the Qur'an. {cite:wikipedia-fatema-mernissi-en}
+Sebagai seorang feminis Islam, Al-Marnisi menganalisis perkembangan pemikiran Islam historis dan manifestasi modernnya; melalui penyelidikan mendalam tentang hakikat kekhalifahan setelah Nabi Muhammad, ia mempertanyakan keaslian beberapa hadis yang dikaitkan dengannya, dan dengan demikian subordinasi perempuan yang ia lihat dalam Islam, tidak selalu dalam Al-Qur'an. {cite:wikipedia-fatema-mernissi-en}
 
-Her best-known book in this vein, The Veil and the Male Elite: A Feminist Interpretation of Women's Rights in Islam — a quasi-historical study of the role of the wives of Muhammad — was published in French in 1987 and in English in 1991, and was subsequently banned in Morocco, Iran and the Arab states of the Persian Gulf. {cite:wikipedia-fatema-mernissi-en}
+Buku paling terkenal dalam hal ini adalah "The Hijab and the Male Elite: A Feminist Interpretation of Women's Rights in Islam" — sebuah studi kuasi-historis tentang peran Ibu Orang Beriman — diterbitkan dalam bahasa Prancis pada tahun 1987 dan Inggris pada tahun 1991, lalu dilarang di Maroko, Iran, dan negara-negara Arab Teluk. {cite:wikipedia-fatema-mernissi-en}
 
-In The Forgotten Queens of Islam (French 1990; English 1993) she recovered the political careers of fifteen women rulers and actors in pre-modern Islam, distinguishing what she called "Political Islam", in which women's roles were disregarded or forgotten, from the Islam of the original message, in which women's lives were transformed. {cite:wikipedia-fatema-mernissi-en}
+Dalam "Forgotten Sultans" (dalam bahasa Prancis 1990; dalam bahasa Inggris 1993), ia menghidupkan kembali aksi politik lima belas penguasa dan aktivis perempuan Islam pra-modern, membedakan antara apa yang ia sebut "Islam politik," di mana peran perempuan diabaikan atau dilupakan, dan pesan asli Islam di mana kehidupan perempuan berubah. {cite:wikipedia-fatema-mernissi-en}
 
-Islam and Democracy: Fear of the Modern World (French 1992) asked whether the fundamentalism of the post-Gulf-War Middle East could ever be compatible with democracy, and urged progressive Muslims, feminists among them, to argue from the same sacred texts as those who sought to oppress them. {cite:wikipedia-fatema-mernissi-en}
+Bukunya "Islam and Democracy: Fear of the Modern World" (dalam bahasa Prancis, 1992) mempertanyakan apakah fundamentalisme Timur Tengah setelah Perang Teluk bisa pernah kompatibel dengan demokrasi, dan ia menyerukan kepada Muslim progresif, termasuk feminis, untuk menggunakan teks-teks suci yang sama yang digunakan oleh mereka yang ingin menekannya. {cite:wikipedia-fatema-mernissi-en}
 
-Her other writings include the interview book Doing Daily Battle (1991), built from conversations with peasant women, women labourers, clairvoyants and maidservants; the fictional memoir Dreams of Trespass: Tales of a Harem Girlhood (1994); Scheherazade Goes West (2001), whose essay "Size 6: The Western Women's Harem" argues that Western beauty standards confine women as surely as any harem; and essays on women and the digital media, in which Scheherazade becomes the emblem of the woman communicator. {cite:wikipedia-fatema-mernissi-en}
+Di antara buku-bukunya yang lain adalah buku "Interviews Daily" (1991), yang didasarkan pada percakapan dengan petani, pekerja, pembantu, dan peramal; memoar "Dreams of Transgression: Tales from Childhood in the Harem" (1994); dan "Scheherazade Goes West" (2001), di mana artikelnya "Size 6: The Harem of Western Women" berargumen bahwa standar kecantikan Barat memenjarakan perempuan seperti halnya harem mana pun; dan esai tentang perempuan dan media digital menjadikan Scheherazade sebagai simbol perempuan yang terhubung. {cite:wikipedia-fatema-mernissi-en}
 
-Under the pen name Fatna Aït Sabbah she published La femme dans l'inconscient musulman (1982). {cite:wikipedia-fatema-mernissi-en} {cite:wikipedia-fatema-mernissi-ar}
+Dengan nama samaran Fatima Ait Sabah, ia menerbitkan 'Woman in the Muslim Unconscious' (1982). {cite:wikipedia-fatema-mernissi-en} {cite:wikipedia-fatema-mernissi-ar}
 
-## Civic work and honours
-Alongside her writing, the Arabic article records, she led a civil-society struggle for equality and women's rights, founding the Civil Caravans and the group "Women, Families, Children". {cite:wikipedia-fatema-mernissi-ar}
+## Pekerjaan Sipil dan Penghormatan
+Selain tulisannya, seperti yang disebutkan dalam artikel Arab, ia memimpin perjuangan dalam masyarakat sipil untuk kesetaraan dan hak-hak perempuan, mendirikan "konvoi sipil" yang mempertemukan "perempuan, keluarga, anak-anak." {cite:wikipedia-fatema-mernissi-ar}
 
-In 2003 she was awarded the Prince of Asturias Award for Literature jointly with Susan Sontag; her acceptance speech, "The Cowboy or Sinbad?", addressed globalisation and the dialogue of cultures. {cite:wikipedia-fatema-mernissi-en}
+Pada tahun 2003, ia berbagi Penghargaan Sastra Pangeran Asturias bersama Susan Sontag; pidato penerimaannya, "The Cowboy or Sinbad?" membahas globalisasi dan dialog budaya. {cite:wikipedia-fatema-mernissi-en}
 
-In 2004 she received the Erasmus Prize, shared with Sadik al-Azm and Abdolkarim Soroush, on the theme "Religion and Modernity", in recognition of her sociocultural impact. {cite:wikipedia-fatema-mernissi-en} {cite:wikipedia-fatema-mernissi-ar}
+Pada tahun 2004, ia dianugerahi Penghargaan Erasmus bersama Sadiq Jalal Al-Azm dan Abdelkarim Soroush, dengan judul "Agama dan Modernitas," sebagai pengakuan atas dampak sosial dan budayanya. {cite:wikipedia-fatema-mernissi-en} {cite:wikipedia-fatema-mernissi-ar}
 
-Her work has been cited as an inspiration by other Muslim feminists, among them the founders of the Musawah movement. {cite:wikipedia-fatema-mernissi-en}
+Karyanya menginspirasi feminis Muslim lainnya, termasuk para pendiri gerakan 'Kesetaraan'. {cite:wikipedia-fatema-mernissi-en}
 
-## Belief and affiliation
-This section reports what the sources record of Mernissi's belief, without a verdict from the museum.
+## Agama dan Rasa Memiliki
+Bagian ini menyajikan sumber yang tercatat tentang agama Mernisi, tanpa penilaian dari museum.
 
-Wikidata and the Arabic article's infobox record her religion as Islam in general; neither names a branch or a school. {cite:wikidata-fatema-mernissi} {cite:wikipedia-fatema-mernissi-ar}
+Wikidata dan Infobox Artikel Arab mencatat agama mereka sebagai Islam secara umum; tidak ada yang menyebut sekte atau sekte. {cite:wikidata-fatema-mernissi} {cite:wikipedia-fatema-mernissi-ar}
 
-The English article describes her stance from inside the tradition: an Islamic feminist "embracing the Islamic faith" while contesting its patriarchal readings, who held that the texts had been manipulated by a male elite — "Not only have the sacred texts always been manipulated, but manipulation of them is a structural characteristic of the practice of power in Muslim societies", as her New York Times obituary quoted her. {cite:wikipedia-fatema-mernissi-en}
+Artikel berbahasa Inggris tersebut menggambarkan posisinya dari dalam warisan: seorang feminis Islam yang "merangkul ajaran Islam" dan berargumen untuk pembacaan patriarki, serta percaya bahwa teks-teks telah dimanipulasi oleh elit laki-laki — "bukan hanya teks suci selalu dimanipulasi, tetapi manipulasi adalah fitur struktural dalam menjalankan kekuasaan dalam masyarakat Muslim," seperti yang dikutip oleh The New York Times dalam obituarinya. {cite:wikipedia-fatema-mernissi-en}
 
-No source consulted names a legal school or order for her, and the majority school of Morocco is not evidence about an individual; the museum therefore records her faith as unknown, with her Islamic-feminist position carried here as the sources state it. {cite:wikidata-fatema-mernissi} {cite:wikipedia-fatema-mernissi-en}
+Tidak ada sumber yang diperiksa yang menyebutkan aliran atau metode yurisprudensi miliknya, dan aliran dominan di negaranya tidak memberikan bukti untuk individu tertentu; oleh karena itu, museum mencatat agamanya sebagai "tidak diketahui," sambil menyajikan sikap feminis Islamnya seperti yang dinyatakan dalam sumber. {cite:wikidata-fatema-mernissi} {cite:wikipedia-fatema-mernissi-en}
 
 ## Death and legacy
-Mernissi died at Rabat on 30 November 2015. {cite:wikipedia-fatema-mernissi-en} {cite:wikidata-fatema-mernissi}
+Mernisi meninggal di Rabat pada 30 November 2015. {cite:wikipedia-fatema-mernissi-en} {cite:wikidata-fatema-mernissi}
 
-In 2017 the Middle East Studies Association created the Fatema Mernissi Book Award, to recognise outstanding scholarship in the study of gender, sexuality and women's lived experience. {cite:wikipedia-fatema-mernissi-en}
+Pada tahun 2017, Asosiasi Studi Timur Tengah mendirikan Fatima Mernisi Book Award untuk menghormati penelitian luar biasa dalam studi gender dan gender serta pengalaman hidup perempuan. {cite:wikipedia-fatema-mernissi-en}
 
-## References
-- English Wikipedia article "Fatema Mernissi" (revision 1379690558); Arabic Wikipedia article «فاطمة المرنيسي» (revision 77056601); Urdu Wikipedia article «فاطمہ مرنیسی» (revision 10953622); Wikidata item Q242376.
-- Conflicts recorded, not resolved: her education sequence is given by the English article as Mohammed V University (from 1959), the Sorbonne (1966) and a Brandeis doctorate in 1973, but by the Arabic and Urdu articles as the Sorbonne in 1957 and a doctorate in 1974 — the English sequence, which the Brandeis alumni page cited by the articles supports, is followed. Her birth day is 27 September in both articles; Wikidata also carries a 28 September claim. Encyclopaedia Britannica's Mernissi entry, cited by the Urdu article, returned 404 on the day of checking and is not used.
+## Referensi
+- Artikel Wikipedia bahasa Inggris «Fatema Mernissi» (ulasan 1379690558); artikel Wikipedia Arab «فطيممنا مرنسي» (ulasan 77056601); artikel Wikipedia Urdu «Fatema Mernisi» (ulasan 10953622); elemen Wikidata Q242376.
+- Perbedaan yang belum terselesaikan yang tercatat: urutan pendidikannya dalam artikel bahasa Inggris adalah Mohammed V University (dari 1959), Sorbonne (1966), lalu PhD Brandeis pada 1973, dan dalam artikel Arab dan Urdu adalah Sorbonne pada 1957 dan PhD pada 1974 — diikuti urutan bahasa Inggris yang didukung oleh halaman alumni Brandeis yang dirujuk dalam artikel. Ulang tahunnya adalah 27 September dalam kedua artikel, dan Wikidata juga mengklaim 28 September. Entri Britannica tentang Mernecie, yang dirujuk dalam artikel Urdu, mengembalikan kesalahan 404 hari tinjauan dan tidak digunakan.

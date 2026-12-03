@@ -2,12 +2,13 @@
 id: event/treaty-of-darabjird
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/treaty-of-darabjird.md}
 ---
 ## Overview
-A truce made by [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] with the Hurbudh at [[place/darabjird|Darabjird]], which was the seat of their learning and religion. The Hurbudh made peace with him for money he paid, and on condition that its people be treated like others among the Persians whose lands had been conquered. {cite:futuh-buldan-maarif-1407}
+Gencatan senjata yang disepakati oleh [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] Dengan Horbod di dalam [[place/darabjird|Darabgird]], yang menjadi pusat pengetahuan dan agama mereka. Horbudh berdamai dengannya sebagai imbalan atas uang yang dibayarkannya, dengan syarat rakyatnya diperlakukan seperti orang Persia lain yang tanahnya telah ditaklukkan. {cite:futuh-buldan-maarif-1407}
 
-## After the peace
-A large gathering formed in the area of Jahrum; Uthman dispersed them and took its land. Then he came to Fasa, and its chief made peace with him on the same terms as Darabjird. It is reported that the Hurbudh made peace over it as well. {cite:futuh-buldan-maarif-1407}
+## Setelah perdamaian
+Sekelompok besar berkumpul di wilayah Jahrum; Uthman membubarkan mereka dan mengambil tanahnya. Kemudian ia datang ke Fasa, dan pemimpinnya berdamai dengannya dengan syarat yang sama seperti Darabgird. Dikatakan bahwa Harbud juga berdamai dengannya. {cite:futuh-buldan-maarif-1407}
 
-The date and the sum are not given in the data for this entity, and need an additional source.
+Tanggal dan total tidak disebutkan dalam data entitas ini dan memerlukan sumber tambahan.

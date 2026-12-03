@@ -2,13 +2,14 @@
 id: person/musawir-al-shari
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/musawir-al-shari.md}
 ---
 
 ## Overview
-Musawir al-Shari'i, a leader of the [[group/khawarij|Kharijites]] who rose against Mosul in the days of the caliph al-Mansur, according to Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
+Sawir Al-Shari'i, salah satu pemimpin [[group/khawarij|Kaum Kharijit]] yang memberontak melawan Mosul selama masa pemerintahan Khalifah al-Mansur, menurut Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
 
-## The rising against Mosul
-He defeated the people of Mosul in the governorship of Uqba ibn Muhammad ibn al-Ash'ath, and prevailed over the city, and his followers grew in number. According to Ibn Khaldun he died in his war with the armies in the year 263 AH. {cite:tarikh-ibn-khaldun-ibar}
+## Pemberontakan terhadap Mosul
+Rakyat Mosul dikalahkan di bawah pemerintahan Uqba ibn Muhammad ibn al-Ash'ath, menaklukkan Madinah, dan para pengikut mereka bertambah. Menurut Ibn Khaldun, ia meninggal saat melawan tentara pada tahun 263 H. {cite:tarikh-ibn-khaldun-ibar}
 
-A second source is needed: Ibn Khaldun mentions al-Mansur and the year 263 AH together, and the gap between these two dates is clear in the data.
+Sumber kedua diperlukan: Ibn Khaldun menyebutkan Al-Mansur dan tahun 263 H, dan perbedaan antara kedua tanggal ini jelas dalam data.

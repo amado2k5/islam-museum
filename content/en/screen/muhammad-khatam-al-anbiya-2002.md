@@ -2,10 +2,12 @@
 id: screen/muhammad-khatam-al-anbiya-2002
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/muhammad-khatam-al-anbiya-2002.md}
 ---
-## Overview
-"Muhammad: Messenger of God" is an animated work for children released in 2002, produced in the United States, directed by [[person/richard-rich|Richard Rich]]. An American animated film produced by Bader International, a company with roots in American Islam, about the Prophet's mission and the rise of Islam in Mecca; the Prophet is neither seen nor heard. {cite:wikidata} {cite:imdb}
+
+## Ringkasan
+"Muhammad, Segel Para Nabi" adalah film animasi yang ditujukan untuk anak-anak, diterbitkan pada tahun 2002, diproduksi di Amerika Serikat, dan disutradarai oleh [[person/richard-rich|Richard Rich]]. Film animasi Amerika yang diproduksi oleh Badr International (sebuah perusahaan yang berakar pada Islam Amerika) tentang misi Nabi dan kemunculan Islam di Mekah; Nabi tidak melihat maupun mendengar. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-This work deals with [[person/muhammad|Muhammad]], [[period/prophetic-era|the Prophetic era]], [[place/mecca|Mecca]], and [[place/medina|Medina]]. It does not show the Prophet in person.
+Alamat bekerja [[person/muhammad|Muhammad]]، و [[period/prophetic-era|Era Kenabian]]، و [[place/mecca|Mekah]]، و [[place/medina|Madinah]]. Nabi tidak muncul secara pribadi.

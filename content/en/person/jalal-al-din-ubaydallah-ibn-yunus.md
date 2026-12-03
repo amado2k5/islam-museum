@@ -2,13 +2,14 @@
 id: person/jalal-al-din-ubaydallah-ibn-yunus
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jalal-al-din-ubaydallah-ibn-yunus.md}
 ---
 
 ## Overview
-Jalal al-Din Ubaydallah ibn Yunus, vizier of the caliph al-Nasir li-Din Allah. The caliph placed him over a large army, and sent him on 3 Safar 584 AH to help Qizil against the sultan Tughril. {cite:kamil-ibn-al-athir p. 178-179}
+Jalal al-Din Ubayd Allah ibn Yunus, menteri Khalifah al-Nasir lil-Allah Allah. Khalifah menempatkannya dengan pasukan besar dan mengirimnya pada 3 Safar 584 H untuk memberikan bantuan besar melawan Sultan Taghril. {cite:kamil-ibn-al-athir p. 178-179}
 
-## The defeat at Diya Marj
-The two armies met on 8 Rabi' al-Awwal at the Diya of Marj near Hamadhan. The army of Baghdad was defeated and dispersed. He stood firm, with a copy of the Qur'an and a sword, until a man from Tughril's army captured him, and what he had of treasure, arms and mounts was seized. {cite:kamil-ibn-al-athir p. 178-179}
+## Kekalahan di Diya Marj
+Kedua pasukan bertemu pada tanggal 8 Rabi' al-Awwal di Diya al-Maraj dekat Hamadan. Pasukan Baghdad dikalahkan dan tercerai-berai. Thabit berdiri memegang salinan Al-Qur'an dan pedang sampai seorang pria dari pasukan Tughril menangkapnya, dan harta, senjata, serta kudanya disita. {cite:kamil-ibn-al-athir p. 178-179}
 
-Ibn al-Athir relates that Salah al-Din had expected his defeat, because of his recent appointment and his lack of experience in war. {cite:kamil-ibn-al-athir p. 178-179} He took part in [[event/daya-marj-defeat-584|the defeat at Diya Marj]].
+Ibn al-Athir menceritakan bahwa Salah al-Din mengantisipasi kekalahannya karena pengangkatannya baru-baru ini dan kurangnya pengalaman dalam perang. {cite:kamil-ibn-al-athir p. 178-179} Berpartisipasi dalam [[event/daya-marj-defeat-584|Kekalahan di Dia Marge]].

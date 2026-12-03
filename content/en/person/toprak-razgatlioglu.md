@@ -2,19 +2,20 @@
 id: person/toprak-razgatlioglu
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/toprak-razgatlioglu.md}
 ---
-## Summary
-Toprak Razgatlıoğlu is a Turkish motorcycle racer, born in Alanya on 16 October 1996. {cite:wikipedia-toprak-razgatlioglu-en} He won the Superbike World Championship in 2021 with Yamaha and in 2024 and 2025 with BMW — the first Turkish champion in the class — and moved to MotoGP with Prima Pramac Yamaha for 2026 as the first Turkish rider in that championship. {cite:wikipedia-toprak-razgatlioglu-en}
+## Ringkasan
+Toprak Razkatoğlu adalah pembalap motor asal Turki, lahir di Alanya pada 16 Oktober 1996. {cite:wikipedia-toprak-razgatlioglu-en} Ia memenangkan Kejuaraan Dunia Superbike pada 2021 bersama Yamaha dan pada 2024 serta 2025 bersama BMW — juara Turki pertama di kategori ini — dan pindah ke MotoGP bersama tim Prima Pramac Yamaha pada musim 2026 sebagai pembalap Turki pertama di kejuaraan tersebut. {cite:wikipedia-toprak-razgatlioglu-en}
 
-## Early life
-Razgatlıoğlu was born in Alanya, the second son of the Turkish stunt motorcyclist Arif Razgatlıoğlu, known as "Tek Teker Arif" ("Wheelie Arif"). {cite:wikipedia-toprak-razgatlioglu-en} His father, together with his girlfriend riding pillion, died in a motorcycle accident in Antalya on 17 November 2017. {cite:wikipedia-toprak-razgatlioglu-en} He was trained and is managed by the former Supersport champion Kenan Sofuoğlu. {cite:wikipedia-toprak-razgatlioglu-tr}
+## Asal Usul dan Awal Mula
+Razkatoglu lahir di Alanya dan merupakan putra kedua dari pesepeda pertunjukan Turki Arif Razkatoglu, yang dikenal sebagai 'Tek Tekr Aref' (Arif Beroda Satu). {cite:wikipedia-toprak-razgatlioglu-en} Ayahnya meninggal bersama pacarnya yang sedang menunggangi di belakangnya dalam kecelakaan motor di Antalya pada 17 November 2017. {cite:wikipedia-toprak-razgatlioglu-en} Razkatoglu dilatih dan dikelola oleh mantan juara Supersport, Kenan Sofoglo. {cite:wikipedia-toprak-razgatlioglu-tr}
 
 ## Career
-Razgatlıoğlu competed in the Red Bull MotoGP Rookies Cup in 2013 and 2014, and won the European Superstock 600 Championship in 2015. {cite:wikipedia-toprak-razgatlioglu-en} He entered the Superbike World Championship with Kawasaki in 2018, became a factory Yamaha rider in 2020, and won the 2021 title, ending Jonathan Rea's six-year reign. {cite:wikipedia-toprak-razgatlioglu-en} With BMW he won the 2024 and 2025 championships, the manufacturer's first two titles in the class, and in 2024 set a record of thirteen consecutive race wins. {cite:wikipedia-toprak-razgatlioglu-en} Announced in June 2025, his move to the Prima Pramac Yamaha MotoGP team for 2026 made him the first MotoGP rider from Turkey. {cite:wikipedia-toprak-razgatlioglu-en}
+Razkatoglu berkompetisi di Red Bull Talent Cup di MotoGP pada tahun 2013 dan 2014, serta memenangkan kejuaraan Superstock 600 Eropa pada tahun 2015. {cite:wikipedia-toprak-razgatlioglu-en} Ia mengikuti Kejuaraan Dunia Superbike bersama Kawasaki pada 2018, menjadi pembalap pabrikan untuk Yamaha pada 2020, dan memenangkan gelar 2021, mengakhiri dominasi enam tahun Jonathan Rea. {cite:wikipedia-toprak-razgatlioglu-en} Bersama BMW, ia memenangkan kejuaraan tahun 2024 dan 2025, dua gelar pertama produsen Jerman di kategori ini, dan mencetak rekor pada tahun 2024 dengan tiga belas kemenangan beruntun. {cite:wikipedia-toprak-razgatlioglu-en} Dengan kepindahannya yang diumumkan pada Juni 2025 ke tim Prima Pramac Yamaha di MotoGP untuk musim 2026, ia menjadi pembalap Turki pertama di kejuaraan ini. {cite:wikipedia-toprak-razgatlioglu-en}
 
-## Significance
-Razgatlıoğlu is the most successful Turkish motorcycle racer in world championship racing, holding the most Superbike wins for both Yamaha and BMW, and is known for his 'stoppie' celebration. {cite:wikipedia-toprak-razgatlioglu-en} The Turkish article describes him as a Muslim who performs his acts of worship and notes that he keeps away from the podium Prosecco spraying because drinking alcohol is forbidden in Islam; no source names a school for him, and his record names none. {cite:wikipedia-toprak-razgatlioglu-tr} {cite:wikidata-toprak-razgatlioglu}
+## Dampak
+Razkatoğlu adalah pembalap motor Turki paling sukses di kejuaraan dunia, memegang rekor kemenangan terbanyak untuk Yamaha dan BMW di Kejuaraan Superbike, dan dikenal karena merayakan berdiri di roda depan. {cite:wikipedia-toprak-razgatlioglu-en} Artikel Turki menggambarkannya sebagai seorang Muslim yang melakukan ibadah, menyebutkan bahwa dia menghindari menaburkan Prosecco di panggung karena minum alkohol dilarang dalam Islam; tidak ada sumber doktrin yang disebutkan, juga tidak dikaitkan dengan dia dalam catatan ini. {cite:wikipedia-toprak-razgatlioglu-tr} {cite:wikidata-toprak-razgatlioglu}
 
-## Sources
-- The source entities cited above, registered under `data/source/`.
+## Referensi
+- Entitas sumber yang disebutkan di atas, terdaftar di bawah `data/source/`.

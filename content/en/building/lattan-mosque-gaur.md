@@ -2,20 +2,15 @@
 id: building/lattan-mosque-gaur
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker H), translation"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker H)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/hasan-mosque-architecture-pre-mughal-bengal-1979, printed pp. 119-123"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/lattan-mosque-gaur.md}
 ---
 ## Overview
-The Lattan mosque stands four miles north of Gaur police station across the Bhagirathi, on the right of the Nawabganj road between the [[building/tantipara-mosque-gaur|Tantipara mosque]] and the Five-Arched Bridge. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 119} Europeans called it the "China" or "Painted" mosque because its bricks were coloured. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 119} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 120}
+Masjid Lattan terletak empat mil di utara pos Ghor setelah menyeberangi Sungai Bhagirathi, di sisi kanan jalan Nawab Ganj [[building/tantipara-mosque-gaur|Masjid Tantipara]] Dan jembatan dengan lima lengkungan. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 119} Orang Eropa menyebutnya 'Masjid Cina' atau 'Masjid Berwarna' karena bata-batanya dilapisi dengan berbagai warna. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 119} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 120}
 
-## Its name
-A local story, repeated by Francklin and Cunningham, holds that a dancing girl of the sultan's harem built it to atone for her former life, "Lattan" being a corruption of *natin*, dancing girl. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 119} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 120} The author prefers Bloch's view: that the name came from the mosque's gaudy tiled appearance, which reminded peasants of a dancing girl in bright clothes and jewels — "the mosque that resembles a dancing girl", not "the dancing girl's mosque". {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 120} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 121}
+## Namanya
+Kisah lokal yang diceritakan oleh Franklin dan Cunningham menceritakan bahwa seorang penari dari kurtesan sultan membangunnya sebagai penebusan masa lalunya, dan bahwa "Latin" adalah distorsi dari "Natten," yang berarti penari. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 119} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 120} Penulis mendukung pandangan Bloch: nama ini berasal dari penampilan masjid yang dihiasi quishani cerah, yang mengingatkan para petani pada seorang penari dengan pakaian dan perhiasannya, yang berarti 'masjid yang menyerupai penari,' bukan 'masjid penari.' {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 120} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 121}
 
-## The building
-It follows the square plan begun by the Eklakhi tomb: 72½ by 51 feet overall, its central chamber 34 feet square under a hemispherical dome on squinches whose interior rises in three stages with eight ribs, bell-and-chain motifs between them and a lotus pendant at the crown. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 121} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 122} It is about 50 feet high inside and 70 outside; the qibla wall has three tiled mihrabs, and an eastern vestibule 34 by 11 feet has a four-sided Bengali *chau-chala* roof over its central bay; there are four fluted corner towers and two more at the corners of the vestibule. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 122} Against Cunningham's dismissal, the author judges its tilework, some of it now in the Victoria and Albert Museum, a gem of Muslim ornamental art in Bengal. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 123}
+## Bangunannya
+Plot mengikuti alun-alun yang dimulai dengan kuil Iklakhi, dengan panjang total 72,5 kaki dan lebar 51 kaki. Aula persegi ini berukuran 34 kaki yang ditutupi kubah hemisferis dengan ceruk, bagian dalamnya menjulang tiga anak tangga dan memiliki delapan sisi, termasuk ornamen lonceng dan rantai, dengan bunga teratai tergantung di puncaknya. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 121} {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 122} Tingginya sekitar 50 kaki di dalam dan 70 kaki di luar. Di dinding qibla terdapat tiga ceruk yang ditutupi genteng, dan di sebelah timurnya terdapat koridor berukuran 34 kaki panjang dan lebar 11 kaki. Di ruang tengahnya, terdapat atap Bengali dengan empat sisi (jojala), empat menara bersudut bersudut, dan dua lainnya di kedua sudut koridor. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 122} Berbeda dengan Cunningham, penulis percaya bahwa dekorasi faiss-nya, beberapa di antaranya disimpan di Victoria and Albert Museum, menjadikannya permata seni dekoratif Islam di Bengal. {cite:hasan-mosque-architecture-pre-mughal-bengal-1979 p. 123}

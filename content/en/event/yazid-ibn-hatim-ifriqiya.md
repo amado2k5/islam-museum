@@ -2,15 +2,16 @@
 id: event/yazid-ibn-hatim-ifriqiya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/yazid-ibn-hatim-ifriqiya.md}
 ---
 ## Overview
-Al-Baladhuri relates that [[person/yazid-ibn-hatim|Yazid ibn Hatim ibn Qabisa ibn al-Muhallab]] was appointed over Ifriqiya after Hazarmard, and set out with fifty thousand men. Abu Ja'far [[person/al-mansur|al-Mansur]] escorted him as far as Jerusalem and spent a great sum on him. {cite:futuh-buldan-maarif-1407}
+Al-Balduri menceritakan bahwa [[person/yazid-ibn-hatim|Yazid bin Hatim bin Qubaysa bin Al-Muhallab]] Ia berangkat ke Afrika mengejar Hazarmard dan berangkat dengan lima puluh ribu orang. Abu Ja'far [[person/al-mansur|Al, Mansur]] Ia menemaninya ke Yerusalem dan menghabiskan sejumlah besar uang untuk itu. {cite:futuh-buldan-maarif-1407}
 
-## The march
-Yazid marched until he met [[person/abu-khatim-al-saddrati|Abu Hatim]] at Batr Iblis and killed him, and entered [[place/ifriqiya|Ifriqiya]], and matters were set right for him. {cite:futuh-buldan-maarif-1407}
+## Career
+Yazid berjalan sampai bertemu [[person/abu-khatim-al-saddrati|Abu Hatim]] dalam mutilasi dan pembunuhan Setan, dan mereka masuk [[place/ifriqiya|Afrika]], dan semuanya diperbaiki untuknya. {cite:futuh-buldan-maarif-1407}
 
-## After him
-After him [[person/rawh-ibn-hatim|Rawh ibn Hatim]] was appointed, then [[person/al-fadl-ibn-rawh|al-Fadl ibn Rawh]]; the troops rose against him and slaughtered him. {cite:futuh-buldan-maarif-1407}
+## Setelah dia
+Setelah dia [[person/rawh-ibn-hatim|Rouh bin Hatim]] Ia diangkat pada waktu itu [[person/al-fadl-ibn-rawh|Al-Fadl bin Rouh]]; Pasukan itu bangkit melawannya dan membunuhnya. {cite:futuh-buldan-maarif-1407}
 
-The date is derived from the succession of governorships and needs an additional source.
+Sejarah berasal dari urutan penilaian dan membutuhkan sumber tambahan.

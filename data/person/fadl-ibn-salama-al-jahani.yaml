@@ -19,7 +19,7 @@ roles: [jurist]
 traditions: [sunni-maliki]
 wings: [people]
 periods: [period/abbasid-fragmentation]
-regions: [maghreb]
+regions: [andalus-europe]
 born: { edtf: "880~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli)" }
 relations:
   - { type: lived_in, target: place/ifriqiya, confidence: low, note: "Associated with إفريقية per the record's own summary text; relation type pending review.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
@@ -29,7 +29,7 @@ provenance:
   generated_by: "Claude Haiku 5.5"
   model: claude-haiku-5-5
   run: mawsua-w09-60
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 status:
   review: draft
   completeness: 1
@@ -40,3 +40,4 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+died: { edtf: "931", hijri: "0319", calendar: julian, precision: year, status: tradition, derived: true, note: "000 - 319 AH = 931 CE as printed by al-Zirikli, al-A'lam vol. 5 p. 149; he died at Bajjana (Pechina).", sources: [source/al-aalam, source/fiqh-mawsua-kuwaitiyya-noor-v3] }

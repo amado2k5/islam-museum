@@ -2,10 +2,11 @@
 id: practice/zakat-al-fitr
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/zakat-al-fitr.md}
 ---
 ## Overview
-The zakat is ascribed to the fitr because the fitr is the cause of its obligation; it is also called fitra with a kasra — a coined juristic term, not Arabic in origin — and al-Nawawi says what is given out is called fitra. In usage: the alms owed upon the breaking of Ramadan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9181}
+Zakat dikaitkan dengan al-Fitr karena itulah alasan kewajibannya; juga disebut periode dengan periode yang dipersingkat — istilah yurisprudensi yang halus dan bukan berasal dari Arab — dan Al-Nawawi mengatakan bahwa apa yang diberikan disebut fitrah. Dalam penggunaan: sedekah yang dibayarkan setelah berpisah Ramadan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9181}
 
 ## For Scholars
-The zakat is joined to 'fitr' because it is the ground of its obligation; it is also called fitra with a broken fa — a coined technical term of the jurists, legal in its reality, and al-Nawawi says fitra is said of the payer. In the technical sense: an alms due at the fast-breaking from Ramadan.
+Zakat dikaitkan dengan 'fitr' karena merupakan dasar dari kewajibannya; juga disebut 'fitra' dengan 'fa' yang terputus—istilah teknis yang diciptakan oleh para ahli hukum dan diakui secara hukum dalam praktik. Al-Nawawi mengatakan istilah ini merujuk pada motivasi. Dalam arti teknis: amal yang diberikan saat berpuasa sejak Ramadan.

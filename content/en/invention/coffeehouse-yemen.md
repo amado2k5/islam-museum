@@ -2,59 +2,60 @@
 id: invention/coffeehouse-yemen
 lang: en
 source_lang: ar
-title: "The coffeehouse as a new social institution"
-status: { review: published }
-provenance: { generated_by: devin-drafter-w2-27, model: SWE-2, run: inventions-w2-27, source: "Ukers pp. 16-20; EI2 KAHWA; Hattox bibliographic" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+title: بيت القهوة ⁦(المقهى)⁩ مؤسسةً اجتماعية جديدة
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/invention/coffeehouse-yemen.md}
 ---
 ## Summary
-When coffee spread out of Yemen's Sufi circles in the fifteenth century, it created something no city had possessed before: the coffeehouse — a public room that sold nothing but a drink and a place to sit, where strangers met, played chess, heard music and traded news. Documented first in Mecca, it reached its Ottoman summit at Istanbul in 1554 and became the ancestor of the world's café {cite:ukers-all-about-coffee-1922; encyclopaedia-of-islam-2}.
+Ketika kopi menyebar di luar Sufisme Yaman pada abad kelima belas, kopi menghasilkan sesuatu yang belum pernah dimiliki kota sebelumnya: kafe — ruang umum yang hanya menjual anggur dan pertemuan, tempat orang asing bertemu, bermain catur, mendengarkan nyanyian, dan bertukar berita. Kopi pertama kali terdokumentasi di Mekah, mencapai puncak Ottoman di Istanbul pada tahun 1554, menjadi ibu dari kafe-kafe dunia {cite:ukers-all-about-coffee-1922; encyclopaedia-of-islam-2}.
 
 ## What it is
-A social institution in a single rented room: benches or couches, coffee served by the dish, admission priced in the cup. Meccans called theirs kaveh kanes; Turks called it the kahveh kane — 'that great institution of early eastern democracy', as Ukers puts it {cite:ukers-all-about-coffee-1922}.
+Sebuah institusi sosial dalam satu ruangan sewaan: kursi atau sofa, kopi disajikan dengan cangkir, dan tiket masuk dengan harga cangkir. Orang Mekah menyebutnya kaveh kanes dan orang Turki menyebutnya kahveh kane — "institusi besar demokrasi Timur awal," seperti kata Yokers {cite:ukers-all-about-coffee-1922}.
 
 ## The world before it
-The Islamic city had mosques for worship, markets for trade, bathhouses for the body and private majlis rooms for guests — but no dedicated public place whose only product was sociability. Wine-houses existed at the margins, disreputable; the coffeehouse was the first such space built on a lawful drink {cite:ukers-all-about-coffee-1922; hattox-coffee-coffeehouses-1985}.
+Kota Islam itu memiliki masjid untuk ibadah, pasar perdagangan, pemandian untuk tubuh, dan pertemuan pribadi untuk tamu—tetapi tidak ada tempat umum yang didedikasikan untuk satu-satunya komoditasnya adalah keintiman. Peternakan anggur di pinggiran tampak mencurigakan; kafe itu adalah tempat pertama yang dibangun di atas minuman yang diperbolehkan {cite:ukers-all-about-coffee-1922; hattox-coffee-coffeehouses-1985}.
 
 ## The story
-Coffee drinking came down from Yemen through the dervishes, who valued the wakefulness it gave for night devotions. Reaching Mecca toward the close of the fifteenth century, it broke out of the zawiya into public houses — the kaveh kanes — where the idle gathered for coffee, chess, singing and news {cite:ukers-all-about-coffee-1922}. Religious scandal followed: in 1511 the governor of Mecca closed the coffeehouses in the first of many 'coffee persecutions' — Cairo 1532, Istanbul's imam-led outcry of about 1570 — each reversed as the houses proved unstoppable {cite:ukers-all-about-coffee-1922; encyclopaedia-of-islam-2}. In 1554 two Syrians, Schemsi of Damascus and Hekem of Aleppo, opened the first two coffeehouses of Istanbul in the Tahtakale quarter, and the institution came of age {cite:ukers-all-about-coffee-1922}.
+Minuman kopi berasal dari Yaman bersama para dervish, yang membawa kewaspadaan ibadah setiap malam. Ketika Mekah mencapai akhir abad kelima belas, ia meninggalkan zawiya ke pub — kaveh kanes — tempat orang-orang berkumpul untuk minum kopi, bermain catur, bernyanyi, dan berita. {cite:ukers-all-about-coffee-1922}. Kemudian muncul skandal agama: pada tahun 1511, gubernur Mekah menutup kafe-kafe selama 'penganiayaan kopi' pertama—Kairo pada tahun 1532, dan imam imam Istanbul sekitar tahun 1570—semuanya runtuh karena terbukti kafe-kafe tidak merespons {cite:ukers-all-about-coffee-1922; encyclopaedia-of-islam-2}. Pada tahun 1554, Shamiyan — Shamsi Damaskus dan orang Aleppine yang bijak — membuka kafe pertama di Istanbul di distrik Tahtakla, dan institusi tersebut mencapai kematangan {cite:ukers-all-about-coffee-1922}.
 
 ## The maker(s)
-Anonymous drinkers and keepers — no founder is recorded. The named witnesses are the writers: al-Jaziri, whose treatise is the earliest surviving book on coffee and on whom EI2's entry leans, and the Ottoman chroniclers who record Schemsi and Hekem {cite:encyclopaedia-of-islam-2; ukers-all-about-coffee-1922}.
+Peminum dan pemilik kafe yang tidak diketahui — tidak diketahui pendirinya. Para saksi menamai buku ini: Al-Jaziri, penulis risalah tertua yang masih ada dalam kopi yang menjadi dasar Bab EI2, dan sejarawan Ottoman yang mencatat Al-Shamsi dan Al-Hakim {cite:encyclopaedia-of-islam-2; ukers-all-about-coffee-1922}.
 
 ## How it works
-Pay for a dish of coffee — about a cent in Ukers' translation — and the room is yours: conversation, games of chess and backgammon, singers and storytellers, the news of caravans and courts. In Istanbul the houses grew luxurious: carpeted lounges, 'schools of the wise' where young men seeking office, judges, professors, pashas and travellers from everywhere sat together {cite:ukers-all-about-coffee-1922}.
+Bayar untuk satu cangkir — sekitar satu sen menurut Yuckers — dan ruangan menjadi milikmu: pembicaraan, permainan catur, backgammon, penyanyi, pembalasan, dan berita tentang karavan serta pengadilan. Di Istanbul, kafe-kafe dinikmati: sofa yang dilengkapi perabotan dan 'sekolah untuk orang bijak' tempat pejabat muda, hakim provinsi, guru, pashasi, dan pelancong dari segala arah duduk bersama {cite:ukers-all-about-coffee-1922}.
 
-## The spread
-Mecca and Medina, then Cairo — where Yemeni dervishes had introduced the cup about 1510 — then Aleppo and Damascus, then the imperial capital in 1554; within a generation the kahveh kane was an Ottoman fixture, and by the seventeenth century the model had passed through Venice and Vienna into the coffee-houses of London {cite:ukers-all-about-coffee-1922; encyclopaedia-of-islam-2}.
+## Distribusi
+Mekah, kemudian Madinah, Kairo — tempat para dervish Yaman memperkenalkan piala sekitar tahun 1510 — lalu Aleppo dan Damaskus, kemudian ibu kota kerajaan pada tahun 1554; dalam satu generasi, kahveh kane menjadi institusi Ottoman yang stabil, dan pada abad ketujuh belas, melintasi model dari Venesia dan Wina ke kafe-kafe di London {cite:ukers-all-about-coffee-1922; encyclopaedia-of-islam-2}.
 
 ## What it was built on
-The Sufi night-gathering that first drank coffee communally; the older majlis habit of the honoured guest; and the street-market habit of sitting in public over a drink. What was new was fusing these into a commercial, all-day, all-comers institution {cite:ukers-all-about-coffee-1922; hattox-coffee-coffeehouses-1985}.
+Pertemuan malam Sufi di mana kelompok pertama minum kopi; pertemuan lama biasanya untuk tamu terhormat; dan pasar biasanya diadakan secara terbuka sambil minum. Peleburan baru di tempat komersial dibuka sepanjang hari untuk setiap pengunjung. {cite:ukers-all-about-coffee-1922; hattox-coffee-coffeehouses-1985}.
 
 ## What was built on it
-The Ottoman coffeehouse and the Iranian qahveh khaneh; the Arabic maqha; the European coffee-house — Venice, Vienna, then the London houses of 1652 onward that became newspapers' offices, insurance exchanges and clubs. The modern café in every country descends from this line {cite:ukers-all-about-coffee-1922}.
+Kafe Ottoman, kedai kopi Iran, kafe Arab; kafe Eropa — Venesia di Wina, lalu kafe London sejak 1652, yang kemudian menjadi kantor surat kabar, bursa saham asuransi, dan klub. Kafe modern di setiap negara adalah keturunan dari garis ini {cite:ukers-all-about-coffee-1922}.
 
 ## Impact on daily life
-It changed where ordinary people could meet. It made conversation a commodity anyone could buy for the price of a cup, gave news a public circulation outside palace and mosque, and created the first mass leisure venue of the Islamic city — which is exactly why authorities kept trying to close it {cite:ukers-all-about-coffee-1922}.
+Selain di tempat orang biasa berkumpul. Ia menjadikan pidato sebagai komoditas yang bisa dibeli siapa saja dengan harga satu cangkir, menyebarkan berita tersebut secara umum di luar istana dan masjid, serta mendirikan outlet hiburan umum pertama untuk kota Islam — dan karena alasan inilah pihak berwenang terus berusaha menutupnya {cite:ukers-all-about-coffee-1922}.
 
 ## How it changed history
-The coffeehouse is the first global civic institution built around a beverage. From its rooms grew the reading public, the talking public and eventually the political public that historians credit with a real role in Ottoman, Safavid and European civic life {cite:hattox-coffee-coffeehouses-1985; ukers-all-about-coffee-1922}.
+Kafe ini adalah institusi sipil global pertama yang dibangun di atas minuman. Dari ruangan-ruangannya, audiens pembaca dan pembicara bertambah, diikuti oleh audiens politik yang menurut sejarawan memiliki peran nyata dalam kehidupan sipil Ottoman, Safavid, dan Eropa {cite:hattox-coffee-coffeehouses-1985; ukers-all-about-coffee-1922}.
 
 ## Who invented it?
-The city of Mecca, collectively — the drinkers who made a room of their own at the end of the fifteenth century. No single founder exists in the sources; even Istanbul's famous pair, Schemsi and Hekem, were importers of a Meccan idea, not inventors {cite:ukers-all-about-coffee-1922}.
+Seluruh kota Mekah — para peminum yang membangun kamar pribadi mereka sendiri pada akhir abad kelima belas. Tidak ada satu pun pendiri dalam sumber-sumber tersebut; bahkan duo terkenal Istanbul — Al-Shamsi dan Al-Hakim — adalah penyalur ide-ide Mekah, bukan penemu {cite:ukers-all-about-coffee-1922}.
 
 ## Today
-The descendant is universal: the café, the coffee shop, the qahveh khaneh, the tea-house that inherited the social slot where coffee is not served. 'Meeting for coffee' remains the world's default form of public sociability {cite:ukers-all-about-coffee-1922}.
+Pewarisnya adalah global: kafe Arab, kafe, kedai kopi, kedai kopi, dan rumah teh yang mewarisi tempat penyimpanan kopi tidak disajikan. "Meeting over a Cup" tetap menjadi bentuk pertemuan publik yang paling umum di dunia {cite:ukers-all-about-coffee-1922}.
 
 ## Surviving examples
-No fifteenth-century house survives; the institution itself is the survival — the Ottoman-era coffee culture of Istanbul's old quarters, the qahveh khaneh tradition of Iran, and the unbroken café line of Cairo's own houses. Objects of the ritual — Ottoman dallah pots and Kütahya finjans, like the ones pictured in this record — are the material witnesses {cite:ukers-all-about-coffee-1922}.
+Tidak ada kafe abad ke-15 yang tersisa; tetapi institusinya sendiri tetap ada — budaya kopi Ottoman di lingkungan tua Istanbul, tradisi kedai kopi di Iran, dan garis kafe Kairo yang berkelanjutan. Dan alat cuaca — pot Ottoman dan cangkir Kutahya seperti yang ada dalam catatan — adalah bukti fisik {cite:ukers-all-about-coffee-1922}.
 
 ## In culture
-The coffeehouse has always been suspect and beloved: attacked by preachers as a rival to the mosque, celebrated by poets as the 'school of the wise', painted by Gérôme and others as the emblem of the eastern city {cite:ukers-all-about-coffee-1922}.
+Kafe itu selalu curiga dan dicintai pada saat yang sama: para pendeta menyerangnya sebagai pesaing masjid, penyair merayakannya sebagai 'sekolah untuk orang bijak,' dan Jerome serta lainnya melukisnya sebagai ikon kota timur {cite:ukers-all-about-coffee-1922}.
 
 ## For young readers
-Imagine a room where anyone can sit all day for the price of one cup, play chess, listen to stories and hear the news from travellers — no phones, no newspapers. People invented that room five hundred years ago in Mecca, and every café in the world is its great-great-grandchild.
+Bayangkan sebuah ruangan di mana siapa pun duduk sepanjang hari dengan harga satu cangkir, bermain catur, mendengarkan cerita, dan belajar berita dari para pelancong — tanpa telepon atau koran. Orang-orang menciptakan ruangan itu lima ratus tahun lalu di Mekah, dan setiap kafe di dunia saat ini adalah cucu dari keturunannya.
 
-## References
-- William H. Ukers, All About Coffee (1922), historical chapters on Mecca's kaveh kanes, the persecutions, and the 1554 Tahtakale houses, pp. 16-20 {cite:ukers-all-about-coffee-1922}.
-- Encyclopaedia of Islam, 2nd ed., vol. IV, KAHWA, printed pp. 449-455 {cite:encyclopaedia-of-islam-2}.
-- Ralph S. Hattox, Coffee and Coffeehouses: The Origins of a Social Beverage in the Medieval Near East (1985) — bibliographic record {cite:hattox-coffee-coffeehouses-1985}.
+## Referensi
+- William H. Ukers, All About Coffee (1922), Bab Sejarah tentang Kafe Mekah, Penganiayaan, dan Kafe Tahtakla 1554, hlm. 16-20 {cite:ukers-all-about-coffee-1922}.
+- Encyclopaedia of Islam, 2nd ed., vol. IV, KAHWA، ص 449-455 {cite:encyclopaedia-of-islam-2}.
+- Ralph S. Hattox, Coffee and Coffeehouses (1985) — سجل ببليوغرافي {cite:hattox-coffee-coffeehouses-1985}.

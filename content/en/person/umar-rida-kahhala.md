@@ -2,17 +2,17 @@
 id: person/umar-rida-kahhala
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
-provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/alam-al-nisa-kahhala-risala-1984-v1 PDF pp. 5, 7–8" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umar-rida-kahhala.md}
 ---
-## Summary
-Umar Rida Kahhala is the compiler of [[work/alam-al-nisa-kahhala|A'lam al-Nisa' fi Alamay al-Arab wa-al-Islam]]; he signed its preface in [[place/damascus|Damascus]] in 1379 AH (1959 CE). {cite:alam-al-nisa-kahhala-risala-1984-v1 p.5} {cite:alam-al-nisa-kahhala-risala-1984-v1 p.8}
+## Ringkasan
+Omar Reda Kahala adalah sebuah masjid [[work/alam-al-nisa-kahhala|Dunia Perempuan dalam Ilmu Arab dan Islam]]; Ia menandatangani pendaftarannya pada [[place/damascus|Damaskus]] Pada tahun 1379 H (1959 M). {cite:alam-al-nisa-kahhala-risala-1984-v1 p.5} {cite:alam-al-nisa-kahhala-risala-1984-v1 p.8}
 
-## His work on women's biographies
-In his preface he says he searched as hard as he could for the largest possible number of famous women in Arab and Muslim society, arranged them alphabetically, followed each entry with its sources, and in the enlarged edition added women found after the first. {cite:alam-al-nisa-kahhala-risala-1984-v1 p.7} {cite:alam-al-nisa-kahhala-risala-1984-v1 p.8}
+## Karyanya dalam biografi perempuan
+Dalam pengantarnya, ia mengatakan ia mencari dengan sekuat tenaga sebanyak mungkin wanita terkenal di komunitas Arab dan Muslim, mengurutkannya secara alfabetis, mengikuti setiap entri dengan sumbernya, dan dalam edisi yang diperluas, ia menambahkan perempuan yang ditemukan setelah edisi pertama. {cite:alam-al-nisa-kahhala-risala-1984-v1 p.7} {cite:alam-al-nisa-kahhala-risala-1984-v1 p.8}
 
 ## For young visitors
-Umar Rida Kahhala was a writer from Damascus who gathered the life stories of thousands of famous women in Arab and Muslim history into one big book.
+Omar Reda Kahla adalah seorang penulis dari Damaskus yang mengumpulkan kisah hidup ribuan wanita terkenal dalam sejarah Arab dan Islam ke dalam satu buku besar.
 
-## Research notes
-- The book gives no biography of its author; his birth and death dates need another source before they are added.
+## Catatan Penelitian
+- Buku ini tidak menyediakan biografi penulisnya; tanggal lahir dan kematian memerlukan sumber lain sebelum ditambahkan.

@@ -2,40 +2,35 @@
 id: person/asaf-ali
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asaf-ali.md}
 ---
 
-# Asaf Ali
+# Asif Ali
 
-Mohammad Asaf Ali (11 May 1888 – 2 April 1953) was an Indian lawyer, independence activist and politician, the first Indian ambassador to the United States and twice Governor of Odisha {cite:wikipedia-asaf-ali-en}. He died in office as ambassador to Switzerland {cite:wikipedia-asaf-ali-en}.
+Muhammad Asif Ali (11 Mei 1888 – 2 April 1953) adalah seorang pengacara, pejuang kemerdekaan, dan politisi India, duta besar India pertama untuk Amerika Serikat, gubernur Odisha selama dua periode, dan kemudian duta besar untuk Swiss, di mana ia meninggal saat menjabat {cite:wikipedia-asaf-ali-ar}{cite:wikipedia-asaf-ali-en}.
 
-## Early life and education
+## Kehidupan Awal dan Pendidikan
 
-He was born on 11 May 1888 at Seohara, a town in Bijnor district in British India {cite:wikipedia-asaf-ali-en}{cite:wikidata-asaf-ali}. He was educated at St. Stephen's College, Delhi, and was called to the Bar from Lincoln's Inn in England {cite:wikipedia-asaf-ali-en}.
+Ia lahir pada 11 Mei 1888, di Seohara, Distrik Bijnorr, India Britania. {cite:wikipedia-asaf-ali-en}{cite:wikidata-asaf-ali}. Ia belajar di St. Stephen's College di Delhi dan diterima sebagai pengacara dari Lincoln's Inn di Inggris {cite:wikipedia-asaf-ali-en}.
 
-## The national movement
+## Dalam gerakan nasional
 
-In 1914, Britain's declaration of war against the Ottoman Empire had a large effect on the Indian Muslim community; Asaf Ali supported the Ottomans, resigned from the Privy Council as an act of non-cooperation, and returned to India in December 1914 to throw himself into the nationalist movement {cite:wikipedia-asaf-ali-en}. He was elected to the Central Legislative Assembly in 1935 as a member of the Muslim Nationalist Party, then became significant as a Congress member and deputy leader {cite:wikipedia-asaf-ali-en}. The last of his several imprisonments came after the Quit India resolution of August 1942, when he was detained at Ahmednagar Fort with Jawaharlal Nehru and the Congress Working Committee {cite:wikipedia-asaf-ali-en}.
+Perang Inggris terhadap Kekaisaran Ottoman pada tahun 1914 sangat memengaruhi umat Muslim India; Asif Ali mendukung Ottoman, mengundurkan diri dari Dewan Khusus provinsi, kembali ke India pada Desember 1914, dan bergabung dengan gerakan nasionalis {cite:wikipedia-asaf-ali-en}. Ia terpilih menjadi anggota Dewan Legislatif Pusat pada tahun 1935 atas nama Partai Nasionalis Muslim, kemudian muncul sebagai anggota Partai Kongres dan wakil pemimpinnya. Ia dipenjara berulang kali, yang terbaru setelah keputusan 'Quit India' pada Agustus 1942, ketika ia ditangkap di Qala-e-Ahmad Nagar bersama Nehru dan Komite Kerja Kongres {cite:wikipedia-asaf-ali-en}.
 
-## Legal career
+## Praktik hukum dan posisi
 
-He rose to become one of the most respected lawyers in the country {cite:wikipedia-asaf-ali-en}. He defended Bhagat Singh and Batukeshwar Dutt over the 1929 Central Legislative Assembly bomb case, and in 1945 he was convener of the INA defence team established by Congress for the officers of the Indian National Army charged with treason {cite:wikipedia-asaf-ali-en}.
+Ia dianggap sebagai salah satu pengacara paling terkemuka di negara itu: ia membela Bhagat Singh dan Patukeshwar Dutt dalam kasus bom Dewan Legislatif tahun 1929, dan pada tahun 1945 ia mengoordinasikan tim pembela untuk perwira Tentara Nasional India yang dituduh melakukan pengkhianatan {cite:wikipedia-asaf-ali-en}. Ia mengambil alih pemerintahan Kereta Api dan Transportasi pada tahun 1946, menjadi duta besar pertama India untuk Amerika Serikat dari Februari hingga April 1947, kemudian gubernur Odisha selama dua periode antara 1948 dan 1952, dan akhirnya duta besar untuk Swiss {cite:wikipedia-asaf-ali-en}.
 
-## Ambassador and governor
+## Kehidupan pribadi dan kematian
 
-He was in charge of Railways and Transport in the Interim Government headed by Nehru from September 1946, and served as the first Indian ambassador to the United States from February to mid-April 1947 {cite:wikipedia-asaf-ali-en}. He was then Governor of Odisha for two terms, from 1948 to 1952, and afterwards ambassador to Switzerland {cite:wikipedia-asaf-ali-en}.
+Ia menikah dengan Aruna Ganguly pada tahun 1928, pernikahan yang menimbulkan pertanyaan karena perbedaan agama — artikel bahasa Inggris menggambarkannya sebagai Muslim dan Hindu — serta perbedaan usia dua puluh tahun {cite:wikipedia-asaf-ali-en}. Ia meninggal saat menjabat di Bern pada 2 April 1953 {cite:wikipedia-asaf-ali-en}; dan artikel Arab serta Wikidata menyebutkan 1 April sebagai gantinya {cite:wikipedia-asaf-ali-ar}{cite:wikidata-asaf-ali}. India menerbitkan perangko peringatan untuknya pada tahun 1989 {cite:wikipedia-asaf-ali-en}.
 
-## Personal life and death
+## Agama sebagaimana dibuktikan oleh sumber
 
-In 1928 he married Aruna Ganguly, a marriage that raised eyebrows on grounds of religion — the article states that Asaf Ali was a Muslim while Aruna was a Hindu — and of the twenty-year age difference {cite:wikipedia-asaf-ali-en}. His wife is widely remembered for hoisting the Congress flag at Gowalia Tank Maidan in Bombay during the Quit India movement of 1942 {cite:wikipedia-asaf-ali-en}.
-
-He died in office in Bern on 2 April 1953, while serving as ambassador to Switzerland {cite:wikipedia-asaf-ali-en}; the Arabic article and Wikidata give 1 April instead {cite:wikipedia-asaf-ali-ar}{cite:wikidata-asaf-ali}. India Post issued a stamp in his honour in 1989 {cite:wikipedia-asaf-ali-en}.
-
-## Faith, as the sources attest it
-
-The English article's text attests him personally as a Muslim, in the marriage passage quoted above {cite:wikipedia-asaf-ali-en}, and the Urdu article says the same in its rendering of that account {cite:wikipedia-asaf-ali-ur}. The Arabic article leaves its infobox religion field empty and files him by category under Indian Muslims {cite:wikipedia-asaf-ali-ar}, and Wikidata records his religion as Islam only {cite:wikidata-asaf-ali}. No source names a school for him, so the museum's data record leaves his school unknown and sets out the evidence exactly.
+Teks artikel dalam bahasa Inggris menggambarkan pria itu sendiri sebagai Muslim di bagian pernikahan lanjutan {cite:wikipedia-asaf-ali-en}, dan artikel dalam bahasa Urdu mengatakan hal yang sama dalam ceritanya tentang teks tersebut {cite:wikipedia-asaf-ali-ur}. Adapun artikel Arab, kolom agama dalam kotaknya kosong, dan kategorinya menempatkannya di bawah "Muslim India." {cite:wikipedia-asaf-ali-ar}, dan Wikidata hanya menyebutkan agamanya sebagai "Islam" {cite:wikidata-asaf-ali}. Tidak ada sumber yang menyebutkan doktrinnya; dengan demikian, catatan museum tentang doktrinnya tetap tidak diketahui, meskipun bukti disajikan sebagaimana adanya.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

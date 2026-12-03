@@ -2,12 +2,12 @@
 id: person/umayya-ibn-al-samit
 lang: en
 source_lang: ar
-translators: ["Claude Code, claude-fable-5-2, translation"]
-status: { review: draft }
-provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b67, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/154" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umayya-ibn-al-samit.md}
 ---
-## Summary
-Umayya ibn al-Samit was a devout worshipper, steadfast in the stations, who held his own self in contempt. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 530 in the scan, which is read as 520, with sequence 521, on page 154. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/154}
+## Ringkasan
+Umayyah ibn al-Samit, penyembah yang taat, teguh di tanah air, membenci dirinya sendiri, dan iblisnya suka membanggakan diri. Biografi [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Terjemahan cetak 520, yang muncul dalam pemindaian sebagai '530') pada halaman 154, urutan 521. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/154}
 
-## A look at a youth
-Abu Abd Allah Muhammad ibn Muhammad relates from his brother Abu al-Hasan Muhammad ibn Muhammad ibn Ubayd Allah al-Sufi that he heard Khayr al-Nassaj al-Sufi say: I was with Umayya ibn al-Samit when he looked at a youth. He then recited a verse on God being with them wherever they are and seeing what they do, and spoke of the angels by whom God guards His prison. He said: blessed is God; how great is the trial He set me with this look at the youth! I could compare my look at him only to a fire that falls on reeds on a windy day, leaving nothing standing. He asked God's forgiveness for the trial his eyes had brought to his heart and his inner parts, saying: I feared I would not be saved from its harm nor cleared of its sin, even if I came to the Resurrection with the deeds of seventy truthful ones. Then he wept until he nearly died. A phrase in his weeping is unclear in the scan and is not given here. The Qur'an verses are referred to by sense only. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/154}
+## Pandang Seorang Anak Laki-laki
+Abu Abdullah Muhammad ibn Muhammad menceritakan dari saudaranya Abu al-Hasan Muhammad ibn Muhammad ibn Ubayd Allah al-Sufi bahwa ia mendengar penenun Sufi terbaik berkata: Aku bersama Umayyah ibn al-Samit, lalu menatap seorang anak laki-laki, lalu membaca ayat yang berarti Allah bersama mereka di mana pun mereka berada, dan Dia Maha Melihat apa yang mereka lakukan, menyebutkan malaikat yang melindungi Allah di penjara-Nya. Lalu ia berkata: Terpujilah Allah! Betapa besarnya ujian yang telah Kau berikan padaku dalam tatapanku terhadap anak ini! Tatapanku Baginya hanya seperti api yang jatuh di atas alang-alang pada hari yang berangin, dan api itu tidak tersisa maupun ditinggalkan. Kemudian dia memohon ampun kepada Allah atas penderitaan Surga-Nya, matanya menatap hati dan ususnya, dan berkata: Aku takut aku tidak akan lepas dari ketelanjangan-Nya atau tulus dari dosa-Nya, meskipun Hari Penghakiman terpenuhi oleh perbuatan tujuh puluh sahabat. Kemudian dia menangis sampai hampir hancur. Ada sebuah ungkapan tentang tangisnya yang tidak jelas dalam pemindaian dan tidak dikonfirmasi di sini. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/154}

@@ -2,12 +2,12 @@
 id: concept/istidhan
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium)"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: { generated_by: "Devin (SWE-2 Medium)", model: swe-2-medium, run: usra-browser-b1, source: "source/tanzil-quran; source/sahih-al-bukhari; source/al-adab-al-mufrad" }
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/istidhan.md}
 ---
-## Definition
-Isti'dhan is the Islamic etiquette of entering homes: no one enters a house without permission and a greeting. God sent down «believers, do not enter houses other than your own until you ask leave and greet their people», and commanded boys and servants to ask permission at the three times of undress: before dawn, at midday and after the evening prayer. {cite:tanzil-quran}
+## Definisi
+Istihan adalah etiket masuk ke rumah Islam: tidak ada yang boleh masuk rumah tanpa izin dan salam. Allah mewahyukan, "Wahai orang beriman, janganlah masuk ke rumah kecuali ketika mereka meminta izin dan menyapa keluarga mereka," dan memerintahkan anak-anak dan hamba untuk meminta izin pada tiga waktu telanjang: sebelum fajar, siang, dan setelah salat malam. {cite:tanzil-quran}
 
-## The wisdom of asking leave
-The Prophet taught that the eye is the permission: a caller asks leave three times, then is either admitted or turns back. Its manners include standing aside from the door rather than facing it, and greeting before asking. With these manners Islam guarded the privacy of homes and the dignity of their people, making it one of the finest Muslim social customs. {cite:sahih-al-bukhari} {cite:al-adab-al-mufrad}
+## Kebijaksanaan di balik permintaan cuti
+Nabi mengajarkan bahwa mata adalah izin: penelepon meminta izin tiga kali, lalu masuk atau kembali. Etikanya termasuk berdiri di samping pintu daripada menghadapnya, dan menyapa sebelum bertanya. Dengan etiket ini, Islam melindungi privasi rumah dan martabat umatnya, menjadikannya salah satu adat sosial Islam yang terbaik. {cite:sahih-al-bukhari} {cite:al-adab-al-mufrad}

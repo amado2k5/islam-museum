@@ -2,10 +2,11 @@
 id: person/bakjur
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), prose-fill-persons batch 14"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bakjur.md}
 ---
 ## Overview
-Bakjur was a Turkish mamluk of Qarghuya who governed Aleppo and its region in the latter half of the fourth century AH. Qarghuya had left him as his deputy in Aleppo; Bakjur grew powerful, seized his master and imprisoned him in the citadel, and held the city about six years. {cite:kamil-ibn-al-athir v.7 p.371-372}
+Bekjur adalah seorang Turki-Mamluk dari Qarghawayh yang memerintah Aleppo dan wilayahnya pada paruh kedua abad keempat H. Ia meninggalkan Qarghüya sebagai wakilnya di Aleppo; ia menjadi lebih kuat di Jêr, menangkap tuannya, memenjarakannya di benteng, dan menguasai kota itu selama sekitar enam tahun. {cite:kamil-ibn-al-athir v.7 p.371-372}
 
-## Homs and then Damascus
-Qarghuya's partisans wrote to Abu al-Ma'ali Sharif ibn Sayf al-Dawla the Hamdanid inviting him to take Aleppo; he besieged it four months and took it while Bakjur kept the citadel. After an exchange of envoys Bakjur surrendered it in return for safe-conduct for himself, his family and property, and the governorship of Homs, which he then held for Abu al-Ma'ali, devoting himself to rebuilding it and securing the roads until it prospered; from there he moved on to the governorship of Damascus. {cite:kamil-ibn-al-athir v.7 p.372}
+## Homs lalu Damaskus
+Para pendukung Qarghawaya menulis surat kepada Abu al-Ma'ali Sharif ibn Saif al-Dawla al-Hamdani, mengundangnya untuk menguasai Aleppo; ia mengepungnya selama empat bulan dan merebutnya sementara Bajour menguasai benteng. Setelah bertukar utusan, Bajour menyerahkan benteng itu sebagai imbalan atas jalur aman bagi dirinya, keluarganya, dan hartanya, serta memerintah Homs, yang ia kuasai untuk Abu al-Mu'alla, mendedikasikan dirinya untuk membangun kembali dan mengamankan jalan hingga kota itu makmur; dari sana, ia pindah ke gubernur Damaskus. {cite:kamil-ibn-al-athir v.7 p.372}

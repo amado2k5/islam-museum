@@ -2,18 +2,12 @@
 id: work/tanbih-al-naqqad
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/heinen-islamic-cosmology scan pp. 31–32"
-  translator_of: content/ar/work/tanbih-al-naqqad.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tanbih-al-naqqad.md}
 ---
-## Summary
-"Tanbih al-naqqad ala ma fi al-hay'a al-mashhura min al-fasad" ("A Note of the Reviewer on the Corruption in the Well-known Astronomy") is a treatise by [[person/gars-al-din-al-halabi|Gars al-Din ibn Ahmad ibn Khalil al-Halabi]], written in 958 AH (1551) according to its colophon; the title shows its author's dissatisfaction with the "well-known" astronomy. {cite:heinen-islamic-cosmology p. 31}
+## Ringkasan
+"Memberi Peringatan kepada Kritikus tentang Korupsi di Otoritas Terkenal" adalah surat kepada [[person/gars-al-din-al-halabi|Ghars al-Din bin Ahmad bin Khalil al-Halabi]], ditulis pada tahun 958 H (1551 M) sesuai dengan akhirnya, dan judulnya menunjukkan bahwa penulisnya tidak puas dengan bentuk 'terkenal' tersebut. {cite:heinen-islamic-cosmology p. 31}
 
-## Contents
-In a chapter on the accidental motion of the celestial bodies and spheres the author defends the older view against a newer one that may have tried to explain the various motions of the spheres by an all-embracing rotation about the axis of the universe, with [[concept/earth-rotation-ship-analogy|the ship analogy]] as the guiding idea. {cite:heinen-islamic-cosmology p. 31} Elsewhere he rejects the equant and the eccentric deferent, cites Ibn al-Shatir and Mu'ayyad al-Din al-Urdi, finds the observed diameters of Venus and Mars at odds with the accepted theory, and reports from navigators that the inhabited north reaches 72 degrees. {cite:heinen-islamic-cosmology p. 32}
+## Isinya
+Dalam sebuah bab tentang gerak lateral benda dan bola, penulis membela pandangan lama melawan pandangan baru yang mungkin mencoba menjelaskan pergerakan bola-bola yang berbeda dengan rotasi komprehensif di sekitar sumbu dunia dan gagasan panduannya [[concept/earth-rotation-ship-analogy|Perwakilan kapal]]. {cite:heinen-islamic-cosmology p. 31} Dalam sisa buku, ia menolak astronomi modifikasi orbit dan astronomi pembawa eksentrik. Ia mengutip Ibn al-Shatir dan Mu'ayyad al-Din al-'Ardi, yang percaya bahwa diagonal Venus dan Mars yang diamati tidak sesuai dengan teori umum, dan menyebutkan bahwa peradaban utara mencapai 72 derajat menurut pengalaman para navigator. {cite:heinen-islamic-cosmology p. 32}

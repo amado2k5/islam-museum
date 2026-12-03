@@ -2,13 +2,14 @@
 id: event/salah-al-din-mosul-581
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/salah-al-din-mosul-581.md}
 ---
-## Summary
-In 581 AH Salah al-Din laid siege to Mosul. The daughter of the king Nur al-Din, who was married to the ruler of the city, came to serve him and submitted to him, but he sent her back empty-handed. He besieged Mosul, and its people gave their lives and fought fiercely, so he withdrew from them because of the city's strength {cite:shadharat-dhahab p. 748}.
+## Ringkasan
+Pada tahun 581 H, Salah al-Din mengepung Mosul. Putri Raja Nur al-Din, yang menikah dengan gubernur kota, datang melayani dan tunduk kepadanya, tetapi dia mengirimnya dengan tangan kosong. Dia mengepung Mosul, dan rakyatnya mengorbankan nyawa mereka dan bertempur dengan sengit, tetapi dia mundur karena kekuatan kota itu {cite:shadharat-dhahab p. 748}.
 
-## Mayyafariqin and the peace of Shahrazur
-He then came down on Mayyafariqin and took it by safe conduct. He returned to Mosul and besieged it again, until a peace was agreed: its people would have the khutba read for him, its ruler would be under his command, and Salah al-Din would receive Shahrazur and its fortresses {cite:shadharat-dhahab p. 748}.
+## Dua orang Afrika dan perdamaian Shahrazour
+Ia kemudian mendarat di Miafarikin dan merebutnya dengan aman. Ia kembali ke Mosul dan mengepungnya lagi sampai perdamaian tercapai: rakyatnya akan membacakan khotbah kepadanya, gubernurnya berada di bawah komandonya, dan Salah al-Din akan menerima Scheherazur beserta benteng-bentengnya {cite:shadharat-dhahab p. 748}.
 
-## Illness at Harran
-He then moved on and fell ill, and his sickness grew severe at Harran. Rumours of his death spread, and his beard and hair fell out {cite:shadharat-dhahab p. 748}.
+## Penyakit di Haran
+Kemudian ia meninggal dan jatuh sakit, dan penyakitnya semakin parah di Harran. Rumor tentang kematiannya dan kehilangan janggut serta rambutnya menyebar {cite:shadharat-dhahab p. 748}.

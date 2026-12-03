@@ -2,13 +2,18 @@
 id: person/shurayh-al-qadi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shurayh-al-qadi.md}
 ---
-## Overview
-Shurayh the judge, the well-known judge of Kufa, and a pupil of [[person/abdullah-ibn-masud|Abd Allah ibn Mas'ud]] {cite:tabaqat-fuqaha-abbas-1981}.
+## Ringkasan
+Shurayh al-Qadi, hakim terkenal Kufa, dan seorang murid [[person/abdullah-ibn-masud|Abdullah bin Masoud]]. {cite:tabaqat-fuqaha-abbas-1981}
 
-## Judgement on Ali's armour
-The sources report that [[person/ali-ibn-abi-talib|Ali]] had a dispute with a Jew over a coat of mail. Shurayh ruled for the Jew, because a son's testimony is not admissible for his father. The Jew then testified to the truth, and became a Muslim, admiring this judgement against the Commander of the Faithful {cite:tarikh-khulafa-minhaj-1434 p.306-307}.
+## Eliminasi di Dera Ali
+Sumber-sumber menyebutkan bahwa [[person/ali-ibn-abi-talib|Bayar aku]] Ia bertengkar dengan seorang Yahudi di Dera', dan Shurayh memutuskan melawan orang Yahudi itu karena kesaksian putranya tidak diperbolehkan bagi ayahnya. Orang Yahudi itu bersaksi atas kebenaran dan memeluk Islam sebagai tanda kekaguman atas kekalahan Panglima Orang Beriman ini. {cite:tarikh-khulafa-minhaj-1434 p.306-307}
 
 ## Death
-al-Shirazi transmits from al-Mada'ini that he died in the year 82 AH, and from al-Ash'ath that he lived to be a hundred and twenty. The date is disputed {cite:tabaqat-fuqaha-abbas-1981}.
+Al-Shirazi melaporkan dari Al-Mada'ini bahwa ia meninggal pada tahun 82 H, dan dari Al-Ash'ath, ia melaporkan bahwa ia hidup seratus dua puluh tahun. Tanggalnya masih diperdebatkan. {cite:tabaqat-fuqaha-abbas-1981}
+
+
+## Dari buku Al-Sallabi: Bagian Satu (hlm. 251–300 dari file PDF)
+Buku tersebut menyebutkan bahwa Ali menunjuk sebagian dari mereka yang telah membuktikan kompetensi dan pernah menjabat sebagai hakim sebelum dia, dan ia memberinya lima ratus dirham setiap bulan {cite:sallabi-ali-vol1 p. 281}. Dilaporkan oleh Al-Shaabi bahwa Shurayh adalah orang yang paling berpengetahuan tentang peradilan {cite:sallabi-ali-vol1 p. 282}. Buku ini juga menyebutkan kata-kata Ali kepada para juri: "Nilailah seperti kalian menilai sampai kalian menjadi sebuah kelompok, karena aku takut akan perbedaan pendapat." {cite:sallabi-ali-vol1 p. 283} Di antara kualitas hakim menurut pandangannya: "Suci, sabar, berpengetahuan tentang apa yang terjadi di hadapannya, berkonsultasi dengan mereka yang berwawasan." {cite:sallabi-ali-vol1 p. 283}.

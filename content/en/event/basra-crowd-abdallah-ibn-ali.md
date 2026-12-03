@@ -2,13 +2,14 @@
 id: event/basra-crowd-abdallah-ibn-ali
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/basra-crowd-abdallah-ibn-ali.md}
 ---
 ## Overview
-al-Baladhuri relates that Sulayman ibn Ali built al-Mughitha, and that al-Mansur wanted to extract an estate from the marshes (al-Bitiha) and ordered the making of al-Subaytiyya. [[person/sulayman-ibn-ali|Sulayman]] and the people of [[place/basra|Basra]] disliked this. {cite:futuh-buldan-maarif-1407}
+Al-Baldhari menceritakan bahwa Suleiman ibn Ali membangun Al-Mughitha, dan bahwa Al-Mansur ingin mengambil properti dari rawa-rawa (Al-Bayda) serta memerintahkan pembangunan Al-Sbeitiyah. [[person/sulayman-ibn-ali|Solomon]] dan orang-orang [[place/basra|Basra]] Aku tidak suka itu. {cite:futuh-buldan-maarif-1407}
 
-## The shouting
-The people of Basra gathered at the gate of [[person/abdallah-ibn-ali-ibn-abdallah|Abd Allah ibn Ali]], who was with his brother Sulayman, fleeing from al-Mansur. They shouted: "Come down to us, and we will pledge allegiance to you." Sulayman held them back and dispersed them. {cite:futuh-buldan-maarif-1407}
+## Teriakan
+Orang-orang Basra berkumpul di gerbang [[person/abdallah-ibn-ali-ibn-abdallah|Abdullah bin Ali]], yang bersama saudaranya Suleiman, melarikan diri dari Al-Mansur. Mereka berteriak: "Turunlah kepada kami, dan kami akan bersumpah setia kepadamu." Suleiman menghentikan mereka dan membubarkan mereka. {cite:futuh-buldan-maarif-1407}
 
-## The delegation from Basra
-Sulayman sent to al-Mansur a delegation that included Suwayd ibn Abd Allah, Dawud ibn Abi Hind, Ali ibn Bashir and Sa'id ibn Abi Urwuba, carrying a drawing of the marsh. They told him of their fear that their water would turn salty, and he ordered the work to be halted. Then he came to Basra and ordered al-Subaytiyya to be extracted. {cite:futuh-buldan-maarif-1407}
+## Delegasi Basra
+Suleiman mengirim delegasi ke Al-Mansur yang terdiri dari Suwaidi bin Abdullah, Dawood bin Abi Hind, Ali bin Bashir, dan Sa'd bin Abi Al-'Uruba, membawa peta rawa. Mereka menyembunyikannya karena takut airnya menjadi asin, sehingga ia memerintahkan pekerjaan dihentikan. Kemudian ia datang ke Basra dan memerintahkan pengambilan Sbeitiya. {cite:futuh-buldan-maarif-1407}

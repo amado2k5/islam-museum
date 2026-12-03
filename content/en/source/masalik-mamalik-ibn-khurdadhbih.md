@@ -2,10 +2,12 @@
 id: source/masalik-mamalik-ibn-khurdadhbih
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/masalik-mamalik-ibn-khurdadhbih.md}
 ---
-## Overview
-Kitab al-Masalik wa al-Mamalik by Ibn Khurdadhbih, Ubayd Allah ibn Khurdadhbih, postmaster of Jibal (d. around 300 AH), de Goeje edition in the Bibliotheca Geographorum Arabicorum (vol. 6, Leiden, 1889 CE). It covers postal routes, tax records and the routes of merchants. Digitised scan from the local al-Hasad library, read by automated OCR (Apple Vision). Primary source, book, in Arabic.
+
+## Ikhtisar
+"Kitab al-Masalik wa al-Mamalik" — Ibn Khurdadhbih. Sumber primer — Buku — dalam bahasa Arab. Al-Masalik wa al-Mamalik oleh Ubayd Allah ibn Khurdadbeh, pemilik layanan pos di Jabal (wafat sekitar 300 H), edisi de Guey dalam Perpustakaan Ahli Geografi Arab (Bibliotheca Geographorum Arabicorum vol. 6, Leiden 1889) — Rute pos, catatan pajak, dan jalan pedagang; salinan digital hasil scan di perpustakaan Al-Hassad setempat, dibaca mesin dalam Apple Vision.
 
 ## Reliance on it
-This source is cited in 18 museum records.
+Sumber ini dikutip dalam 18 catatan museum.

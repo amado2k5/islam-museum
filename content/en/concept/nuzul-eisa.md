@@ -2,7 +2,8 @@
 id: concept/nuzul-eisa
 lang: en
 source_lang: ar
-translators: [Devin (SWE-2 Flash), draft translation]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nuzul-eisa.md}
 ---
-## Summary
-The descent of Jesus son of Mary in the last days is a major sign the Prophet foretold: he descends near the white minaret on the east side of Damascus, breaks the cross, kills the pig, kills the Dajjal at the gate of Ludd, judges the people justly, and leads or follows the Mahdi in prayer. Reports say he brings the people out of the trials of the Dajjal and of Gog and Magog.
+## Ringkasan
+Turunnya Yesus putra Maria di akhir zaman Di antara tanda-tanda besar yang diberitahukan Nabi: Dia akan turun ke Safa, mematahkan salib, membunuh babi, membunuh Dajjal, menghakimi di antara orang dengan adil, dan membuat beberapa orang mengikutinya dan yang tidak, berdoa di belakang atau mengikuti-Nya, dan mengalahkan Gog dan Magog. Nabi berkata bahwa Yesus akan menjadi nabi bagi bangsa Allah, Mahdi yang memanggil-Nya. Disebutkan bahwa turunnya Yesus akan terjadi pada masa-masa ujian, menjadikannya salah satu yang terbesar dalam menangkis kejahatan Antikristus dan ujian yang dia selesaikan. {cite:sahih-muslim} {cite:sunan-abi-dawud} {cite:jami-al-tirmidhi}

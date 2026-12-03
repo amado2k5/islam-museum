@@ -2,12 +2,13 @@
 id: concept/dhakar-fiqh
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dhakar-fiqh.md}
 ---
-## Summary
-Dhakar is the known male organ, and the opposite of female. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8424}
-The Malikis, Shafi'is and one Hanbali view hold that touching it with the palm breaks ablution; the Hanafis and another Hanbali view hold that it does not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8425}
-Retaliation is due for cutting a sound male organ according to the majority, and a full diya is due when retaliation does not apply; the schools differ on the organs of the impotent and the eunuch. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8425} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8426} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8427}
+## Ringkasan
+Dakar adalah organ jantan yang diketahui, yang merupakan kebalikan dari organ betina. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8424}
+Aliran pemikiran Maliki dan Shafi'i, dan satu pandangan Hanbali menyatakan bahwa menyentuhnya dengan telapak tangan mematahkan wudu; sementara pandangan Hanafi dan sudut pandang Hanbali lainnya berpendapat bahwa hal ini tidak diperbolehkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8425}
+Balas dendam layak diterima untuk amputasi organ pria yang sehat menurut mayoritas, dan uang darah penuh pantas jika balas dendam tidak berlaku; sekolah berbeda antara organ yang tidak mampu dan yang dikastrasi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8425} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8426} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8427}
 
-## Other rulings that depend on it
-Rulings depending on the male organ include the obligation of ghusl when the glans disappears in the female organ, the settling of the dower by consummation, the status of chastity in a valid marriage, and the hadd for unlawful penetration. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8427}
+## Ketentuan lain yang mengandalkannya
+Aturan menurut organ pria meliputi kewajiban memintal ketika kepala kepala jenazah hilang dari organ wanita, menyelesaikan mas kawin setelah selesai, menempatkan kesucian dalam pernikahan yang sah, dan menerima penetrasi ilegal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8427}

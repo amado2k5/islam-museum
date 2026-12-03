@@ -2,25 +2,26 @@
 id: person/nabil-elaraby
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nabil-elaraby.md}
 ---
-# Nabil Elaraby
+# Nabil El-Arabi
 
-## Summary
-Nabil Elaraby (15 March 1935 – 26 August 2024) was an Egyptian diplomat and jurist, the seventh Secretary-General of the Arab League from 1 July 2011 to 3 July 2016. Before that he represented Egypt at the United Nations in Geneva and New York, and sat as a judge of the International Court of Justice from 2001 to February 2006. There is no Urdu Wikipedia article about him; this museum's Urdu page is written from the English and Arabic articles. {cite:wikipedia-nabil-elaraby-en} {cite:wikipedia-nabil-elaraby-ar}
+## Ringkasan
+Nabil El-Arabi (15 Maret 1935 – 26 Agustus 2024) adalah seorang diplomat dan hakim Mesir, serta Sekretaris Jenderal ketujuh Liga Arab dari 1 Juli 2011 hingga 3 Juli 2016. Sebelumnya, ia mewakili Mesir di Perserikatan Bangsa-Bangsa di Jenewa dan New York, serta menjadi hakim di Mahkamah Internasional dari tahun 2001 hingga Februari 2006. Tidak ada artikel tentang dirinya di Wikipedia bahasa Urdu; halaman museum Urdu ditulis dari artikel bahasa Inggris dan Arab. {cite:wikipedia-nabil-elaraby-en} {cite:wikipedia-nabil-elaraby-ar}
 
-## Education and early career
-He held a law degree from Cairo University (1955), and an LL.M. (1969) and a doctorate in juridical science (1971) from New York University School of Law. He joined Egypt's diplomatic service and specialised in international law and disarmament, serving at the United Nations in Geneva and as Egypt's permanent representative in New York from 1991 to 1995. He was a member of the United Nations Compensation Commission from 1999 to 2001, then a judge of the International Court of Justice from 2001 to February 2006. {cite:wikipedia-nabil-elaraby-en}
+## Pendidikan dan Awal Perjalanan
+Ia meraih gelar Sarjana Hukum dari Universitas Kairo pada tahun 1955, gelar Magister Hukum pada tahun 1969, dan gelar PhD dalam Ilmu Hukum pada tahun 1971 dari Fakultas Hukum Universitas New York. Ia bergabung dengan korps diplomatik Mesir dan mengkhususkan diri dalam hukum internasional dan perlucutan senjata, bekerja di Perserikatan Bangsa-Bangsa di Jenewa dan sebagai perwakilan tetap Mesir di New York dari tahun 1991 hingga 1995. Ia menjadi anggota Komisi Kompensasi Perserikatan Bangsa-Bangsa dari tahun 1999 hingga 2001, kemudian menjadi hakim di Mahkamah Internasional dari tahun 2001 hingga Februari 2006. {cite:wikipedia-nabil-elaraby-en}
 
-## Foreign minister and Secretary-General
-During the 2011 Egyptian protests he acted as one of the liaisons between the protesters and the government and pressed for President Hosni Mubarak's removal. In March 2011 he became foreign minister in Essam Sharaf's government, serving until June. On 1 July 2011 he succeeded Amr Moussa as Secretary-General of the Arab League, holding the office through the region's post-2011 upheavals until 3 July 2016. {cite:wikipedia-nabil-elaraby-en} {cite:wikipedia-nabil-elaraby-ar}
+## Menteri Luar Negeri dan kemudian Sekretaris Jenderal
+Selama protes 2011 di Mesir, ia bertindak sebagai mediator antara para demonstran dan pemerintah serta mendorong pengunduran diri Presiden Hosni Mubarak. Pada Maret 2011, ia menjadi Menteri Luar Negeri dalam pemerintahan Essam Sharaf hingga Juni. Pada 1 Juli 2011, ia menggantikan Amr Moussa sebagai Sekretaris Jenderal Liga Arab dan tetap menjabat hingga kerusuhan pasca-2011 di kawasan tersebut hingga 3 Juli 2016. {cite:wikipedia-nabil-elaraby-en} {cite:wikipedia-nabil-elaraby-ar}
 
-## Death
-He died on 26 August 2024, aged 89; the Arabic article dates his death to Monday 22 Safar 1446 AH. Neither article states where he died. {cite:wikipedia-nabil-elaraby-en} {cite:wikipedia-nabil-elaraby-ar}
+## Kematiannya
+Ia meninggal pada 26 Agustus 2024, pada usia 89 tahun; artikel Arab mencatat kematiannya pada hari Senin, 22 Safar 1446 H. Tidak ada artikel yang menyebutkan tempat kematiannya. {cite:wikipedia-nabil-elaraby-en} {cite:wikipedia-nabil-elaraby-ar}
 
-## Religion, as the sources give it
-Neither article, in text or infobox, makes any statement about his religion. The only attestation anywhere is a single structured value on his Wikidata item, Islam in general. Under this museum's rule — one structured value never attests a faith — his faith is recorded as unknown, and the reading is preserved in his data record for the founder's ruling. {cite:wikidata-nabil-elaraby}
+## Agamanya menurut sumber-sumber
+Kedua artikel, teks maupun infobox, tidak menyebutkan apa pun tentang agamanya. Satu-satunya kesaksian di mana pun adalah satu nilai terorganisir dalam elemen Wikidata: Islam secara umum. Menurut museum ini—satu nilai terorganisir tidak pernah menjadi bukti agama—agamanya 'tidak diketahui,' dan pembacaan disimpan dalam file data menunggu keputusan pendiri. {cite:wikidata-nabil-elaraby}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

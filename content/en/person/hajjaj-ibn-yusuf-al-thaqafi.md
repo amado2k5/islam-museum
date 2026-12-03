@@ -2,10 +2,11 @@
 id: person/hajjaj-ibn-yusuf-al-thaqafi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hajjaj-ibn-yusuf-al-thaqafi.md}
 ---
 ## Overview
-Hajjaj ibn Yusuf ibn Hajjaj, Abu Muhammad, known as Ibn al-Sha'ir (son of the poet); he grew up in Baghdad and sought knowledge, writing from Abu al-Nadr, Ya'qub ibn Ibrahim, Abu Dawud, Hajjaj ibn Muhammad, al-'Aqadi, Abu Ahmad al-Zubayri, 'Abd al-Samad al-Tannuri and others. {cite:siyar-alam-nubala-ideas-house p.1371}
+Al-Hajjaj ibn Yusuf ibn al-Hajjaj, Abu Muhammad, yang dikenal sebagai Ibn al-Sha'ir (Ibn al-Sha'er); ia tumbuh besar di Baghdad dan mencari ilmu. Ia menulis bersama Abu al-Nadir, Ya'qub ibn Ibrahim, Abu Dawood, al-Hajjaj ibn Muhammad, al-Akkadi, Abu Ahmad al-Zubayri, Abd al-Samad al-Tanuri, dan lainnya. {cite:siyar-alam-nubala-ideas-house p.1371}
 
-## Trustworthiness
-Muslim, Abu Dawud, Baqiyya ibn Makhlad, Abu Ya'la al-Mawsili, Musa ibn Harun, 'Abd al-Rahman ibn Abi Hatim and al-Mahamili narrated from him. Ibn Abi Hatim called him a trustworthy hafiz, and Abu Dawud said he was worth a hundred like al-Rammadi. Salih Jazara heard him tell how his mother had gathered a hundred loaves for him before he set out for Shababa at al-Mada'in. He died in 259 AH. {cite:siyar-alam-nubala-ideas-house p.1371} {cite:muntazam-ibn-al-jawzi p.106}
+## kepercayaan
+Muslim Abu Dawood, Baqiyya ibn Mukhlad, Abu Ya'la al-Musayli, Musa ibn Harun, Abd al-Rahman ibn Abi Hatim, dan Al-Muhallili menceritakan darinya. Ibn Abi Hatim menggambarkannya sebagai penghafal yang dapat diandalkan, dan Abu Dawood mengatakan dia setara dengan seratus dari al-Ramadi. Salih al-Jazara menceritakan bagaimana ibunya mengumpulkan seratus roti untuknya sebelum dia pergi ke Shababa di Al-Mada'in. Dia meninggal pada tahun 259 H. {cite:siyar-alam-nubala-ideas-house p.1371} {cite:muntazam-ibn-al-jawzi p.106}

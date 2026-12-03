@@ -2,29 +2,30 @@
 id: person/said-al-kamali
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/said-al-kamali.md}
 ---
 
-# Said al-Kamali
+# Saeed Al-Kamli
 
-## Summary
+## Ringkasan
 
-Said bin Muhammad al-Kamali (born 1972) is a Moroccan jurist, hadith scholar, preacher and university professor from Rabat. He teaches at Mohammed V University, supervises the Imam Malik chair at the al-Sunna Mosque in Rabat, where he explains Imam Malik's Muwatta every week, and his recorded lessons in jurisprudence and hadith circulate widely in Morocco and abroad. {cite:wikipedia-said-al-kamali-ar} {cite:wikidata-said-al-kamali}
+Said bin Muhammad Al-Kamli (lahir 1972) adalah seorang ahli hukum Maroko, ulama hadis, penceramah, dan profesor universitas yang lahir di Rabat. Ia mengajar di Universitas Mohammed V di Rabat dan mengawasi Kursi Imam Malik di Masjid Sunnah di Rabat, di mana ia menjelaskan Muwatta Imam Malik setiap minggu. Pelajaran yang tercatat dalam bidang hukum dan hadits telah menyebar ke seluruh Maroko dan luar negeri. {cite:wikipedia-said-al-kamali-ar} {cite:wikidata-said-al-kamali}
 
-## Early life and education
+## Kehidupan Awal dan Pendidikan
 
-Said al-Kamali was born in Rabat on 8 Rabi' al-Akhir 1392 AH, corresponding to 21 May 1972. He took his preparatory and secondary education at the Dar es Salaam and Moulay Youssef schools in Rabat, then studied management of tourism contracting in Tangier before enrolling at Mohammed V University in Rabat, where he earned the 'alamiyya degree, then a master's with a thesis titled "Sharia Rules in Air Travel", and then a doctorate on "Contemporary Ijtihad and Human Problems", defended before a committee that included Farouk Hamada and awarded with the highest honours and a recommendation to print. {cite:wikipedia-said-al-kamali-ar} {cite:wikidata-said-al-kamali}
+Said Al-Kamli lahir di Rabat pada 8 Rabi' al-Thani 1392 H, yang bertepatan dengan 21 Mei 1972. Ia menerima pendidikan persiapan dan menengah di sekolah menengah Dar Salam dan Moulay Youssef di Rabat, kemudian belajar manajemen dan manajemen bisnis pariwisata di Tangier, sebelum bergabung dengan Universitas Mohammed V di Rabat di mana ia memperoleh sertifikat Al-Alamiya. Kemudian ia meraih gelar master dengan tesis berjudul 'Keputusan Hukum dalam Perjalanan Udara,' dan kemudian meraih gelar doktor dengan tesis tentang 'Ijtihad Kontemporer dan Masalah Kemanusiaan.' Komite diskusi tersebut terdiri dari cendekiawan Farouk Hamadeh, yang meraih gelar doktor dengan prestasi terhormat dan rekomendasi, tentu saja. {cite:wikipedia-said-al-kamali-ar} {cite:wikidata-said-al-kamali}
 
-## Teachers and ijazas
+## Guru-gurunya dan Liburan
 
-Al-Kamali memorised the Qur'an as a boy and, over six years, travelled every week to Marrakesh to the reciter Abd al-Rahim al-Nabulsi, who licensed him in the ten readings; he also memorised foundational texts in grammar, morphology, rhetoric, jurisprudence, hadith, readings, logic and literature. {cite:wikipedia-said-al-kamali-ar}
+Al-Kamali menghafal Al-Quran sejak kecil, dan selama enam tahun ia sangat bersemangat pergi ke Marrakech setiap minggu di bawah bimbingan pembaca Abd al-Rahim al-Nabulsi hingga ia dianugerahi ijazah dalam sepuluh bacaan. Ia juga menghafal teks dalam tata bahasa, morfologi, retorika, firisprudensi, hadis, bacaan, logika, dan sastra. {cite:wikipedia-said-al-kamali-ar}
 
-He studied with scholars in Morocco and the Mashriq, among them Farouk Hamada, Muhammad al-Rooki and Mustafa al-Najjar, and the hadith scholar Muhammad al-Amin Bukhabza licensed him in the Six Books and in all the transmissions of his own teacher Ahmad ibn al-Siddiq al-Ghumari. He travelled to the scholars of Shinqit in Mauritania, meeting Muhammad Salim wuld Abd al-Wadud and Ahmad wuld al-Murabit, and studied under Muhammad al-Hasan al-Dedew, who licensed him in the Muwatta in the narrations of Yahya al-Laythi and Abu Mus'ab al-Zuhri, in the Six Books, in the Alfiyya of al-Iraqi and other works, and gave him a general ijaza. He also travelled to Egypt, attending lessons of al-Azhar scholars, and to Saudi Arabia, where he met Atiya Muhammad Salim, Abd al-Muhsin al-Abbad, Muhammad al-Mukhtar al-Shanqiti and Muhammad ibn Salih al-Uthaymeen. {cite:wikipedia-said-al-kamali-ar} {cite:wikipedia-said-al-kamali-ur}
+Ia belajar di bawah bimbingan ulama di Maghreb dan Timur, termasuk Farouk Hamada, Muhammad al-Ruki, dan Mustafa al-Najjar. Ia mendapat izin dari ulama hadis Muhammad ibn al-Amin Boukhabza dalam enam kitab dan dalam semua riwayat gurunya Ahmad ibn al-Siddiq al-Ghumari. Ia juga melakukan perjalanan ke para ulama Shinqit di Mauritania, di mana ia bertemu Muhammad Salem Ould Abd al-Wadud dan Ahmad Ould al-Murabit, dan belajar di bawah Muhammad al-Hasan al-Daddu, yang memberikan ia ijaza dalam Muwatta Imam Malik berdasarkan riwayat Yahya ibn Yahya al-Laythi dan Abu Mus'ab al-Zuhri. Ia juga memberinya ijazah dalam enam kitab, al-'Alfiyyah al-Iraqi, dan lainnya. Ia juga menerima ijaza umum. Ia melakukan perjalanan ke Mesir, menghadiri beberapa pelajaran dari ulama Al-Azhar, dan ke Arab Saudi, di mana ia bertemu dengan Atiyah Muhammad Salim, Abdul Mohsen al-Abbad, Muhammad al-Mukhtar al-Shanqiti, dan Muhammad ibn Salih al-Uthaymeen. {cite:wikipedia-said-al-kamali-ar} {cite:wikipedia-said-al-kamali-ur}
 
-## Teaching
+## Aktivitas ilmiahnya
 
-Al-Kamali has taught at Mohammed V University in Rabat, in the Islamic Studies division of the Faculty of Letters and Humanities, giving lessons in jurisprudence, hadith, inheritance law, grammar, legal theory and literature. He supervises the Imam Malik chair at the al-Sunna Mosque in Rabat, explaining the Muwatta there every Friday between the evening prayers, and he delivers the Friday sermon at the al-Masira al-Khadra Mosque in Rabat's Ya'qub al-Mansur district. He also explains the Maliki textbook As-hal al-Masalik in weekly lessons in Rabat and has supervised study courses on the jurisprudence of fasting and on rhetoric, among other subjects. He preaches and gives courses in mosques in Europe, and has visited and lectured in countries including the Emirates, Kuwait, Algeria, Malaysia and Bahrain. {cite:wikipedia-said-al-kamali-ar}
+Al-Kamli mengajar di Universitas Mohammed V di Rabat, di Fakultas Seni dan Humaniora, Departemen Studi Islam, di mana pelajarannya adalah tentang firih, hadis, warisan, tata bahasa, prinsip, dan sastra. Ia mengawasi Kursi Imam Malik di Masjid Sunnah di Rabat, di mana ia menjelaskan Muwatta Imam Malik setiap Jumat di antara dua shalat Isha, dan ia menyampaikan khotbah Jumat di Masjid Green March di lingkungan Yaqub Al-Mansur, Rabat. Ia juga menjelaskan teks "Ashl Al-Masalik" dalam yurisprudensi Maliki dalam pelajaran mingguan di Rabat, dan telah mengawasi kursus ilmiah tentang hukum puasa, retorika, dan lainnya. Ia berkhotbah dan memberikan kursus ilmiah di masjid-masjid di seluruh Eropa, serta telah mengunjungi dan memberi kuliah di negara-negara termasuk UEA, Kuwait, Aljazair, Malaysia, dan Bahrain. {cite:wikipedia-said-al-kamali-ar}
 
-## Books
+## Karya-karyanya
 
-His printed books include "Sharia Rules in Air Travel", his master's thesis; "Jana al-Thamarat", a commentary on the versified Waraqat; and "Al-Naqd wa-l-Ta'lil", on building rulings upon what is established in al-Bayan wa-l-Tahsil. {cite:wikipedia-said-al-kamali-ar} {cite:wikipedia-said-al-kamali-ur}
+Saeed Al-Kamli menulis buku cetak termasuk: "Putusan Hukum dalam Perjalanan Udara," tesis masternya, "Memetik Buah dari Sistem Kertas," dan "Kritik dan Penalaran untuk Membangun Putusan tentang Asal Usul Penjelasan dan Tahsil." {cite:wikipedia-said-al-kamali-ar} {cite:wikipedia-said-al-kamali-ur}

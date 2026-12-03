@@ -2,11 +2,12 @@
 id: concept/al-luwa
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-luwa.md}
 ---
 
 ## Nature
-There comes to the body, from the recurrence of fullness and the like in the muscles and vessels, a state like fatigue: the vessels stretch, yawning and stretching are frequent from the abundance of wind and vapour, the face and eye redden with it, and it calls for writhing and extension; when this is frequent in a person it points to fullness {cite:canon-ibn-sina-print-v2 p.117}
+Kondisi yang mirip dengan kelelahan terjadi pada tubuh akibat kembalinya rasa penuh dan efek serupa pada otot dan pembuluh darah: pembuluh darah mengembang, menguap, dan berulang kali mengembang akibat angin dan uap yang berlebihan, menyebabkan wajah dan mata menjadi merah, yang memerlukan pelintiran dan peregangan; dan jika hal ini sering terjadi pada seseorang, ini menandakan rasa penuh {cite:canon-ibn-sina-print-v2 p.117}
 
-## Starting point of treatment
-The sanguine and bilious humour must then be evacuated; the book then names other means, among them a procedure whose danger the author himself warns of, and they are not reproduced here {cite:canon-ibn-sina-print-v2 p.117}
+## Titik awal pengobatan
+Humor merah dan empedu harus dihilangkan; buku kemudian menyebutkan cara lain, termasuk prosedur yang memperingatkan penulis tentang bahayanya, yang tidak direproduksi di sini {cite:canon-ibn-sina-print-v2 p.117}

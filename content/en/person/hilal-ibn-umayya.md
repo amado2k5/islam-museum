@@ -2,14 +2,15 @@
 id: person/hilal-ibn-umayya
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hilal-ibn-umayya.md}
 ---
-## Summary
-One of the three left behind, of Banu Waqif; an old man by his wife's account, to whom leave was given to serve him during the shunning of the wives. {cite:ibn-hisham-saqqa 4/175, 178-179}
+## Ringkasan
+Salah satu dari tiga yang tertinggal berasal dari Banu Waqif; seorang pria tua menurut kisah istrinya, yang diberi izin untuk melayaninya selama pengasingan para istri. {cite:ibn-hisham-saqqa 4/175, 178-179}
 
-## In the story
-Ibn Ishaq names him among the three, and Ka'b names him "Hilal ibn [Abi] Umayya al-Waqifi". {cite:ibn-hisham-saqqa 4/178} His wife told the Prophet he was an old man at a loss with no servant, weeping since his affair began; he gave her leave to serve him on condition he not come near her. {cite:ibn-hisham-saqqa 4/179}
+## Dalam cerita
+Ibn Ishaq menyebutnya di antara ketiganya, dan Ka'b memberinya "Hilal ibn [Abi] Umayyah al-Waqif." {cite:ibn-hisham-saqqa 4/178} Istrinya memberitahu Nabi bahwa dia adalah pria tua yang hilang tanpa pelayan, menangis sejak awal hubungannya; dia memberinya izin untuk melayani dengan syarat dia tidak mendekatinya. {cite:ibn-hisham-saqqa 4/179}
 
 ## Source notes and markers of doubt
-- "Abi" is an addition in brackets from manuscript (a) (p. 178 n. 1); elsewhere in the report the likelier reading is "Hilal ibn Umayya".
-- He is named in the text only by his descent from Waqif.
+- "Abi" adalah tambahan dalam tanda kurung dari naskah (A) (hlm. 178 M 1); Di bagian lain dalam laporan, bacaan yang paling mungkin adalah "Hilal ibn Umayya."
+- Namanya disebutkan dalam teks hanya berdasarkan garis keturunannya dari Waqif.

@@ -2,22 +2,23 @@
 id: person/ibn-al-athir-izz-al-din
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-athir-izz-al-din.md}
 ---
 
-## Overview
-[[person/ibn-al-athir-izz-al-din|Ibn al-Athir Izz al-Din]], Abu al-Hasan Ali ibn Muhammad al-Shaybani (555–630 AH), a historian, scholar of hadith and genealogist, author of *al-Kamil fi al-Tarikh* (The Complete History). {cite:mawsuat-a3lam-ulama-adaba p.278}
+## Ringkasan
+[[person/ibn-al-athir-izz-al-din|Ibn al-Athir Izz al-Din]], Abu al-Hasan Ali ibn Muhammad al-Shaybani (555–630 H), sejarawan, ulama hadits, dan ahli silsilah, penulis 'Al-Kamil fi al-Tarikh' {cite:mawsuat-a3lam-ulama-adaba ص278}.
 
-## Early life
-He was born in Jazirat ibn Umar. He lived in Mosul with his father and two brothers, then travelled to Syria and Jerusalem, where he heard hadith from a number of scholars. He returned to Mosul and kept to his house for learning and writing. {cite:mawsuat-a3lam-ulama-adaba p.278}
+## Masa kecilnya
+Ia lahir di Pulau Ibn Umar dan menetap di Mosul bersama ayah dan dua saudaranya, lalu melakukan perjalanan ke Levant dan Yerusalem, di mana ia mendengar kabar dari sekelompok orang. Ia kembali ke Mosul dan tinggal di rumah untuk belajar dan menulis {cite:mawsuat-a3lam-ulama-adaba ص278}.
 
-## His works
-He abridged and supplemented Ibn al-Sam'ani's *al-Ansab* (Genealogies), and brought the result out as *al-Lubab fi Tahdhib al-Ansab* (The Essence in Refining the Genealogies). He also wrote a book on the Companions that gathered their biographies. {cite:mawsuat-a3lam-ulama-adaba p.278}
+## Karya-karyanya
+Ia meringkas dan melengkapi buku "Al-Ansab" karya Ibn al-Sam'ani, yang dimasukkan dalam buku "Al-Lubab fi Tahdhib al-Ansab," dan menulis buku tentang Para Sahabat yang mengumpulkan biografi mereka {cite:mawsuat-a3lam-ulama-adaba ص278}.
 
-## The Kamil
-He relied fundamentally on the history of al-Tabari for his history, and said so in more than one place. He also gave reports that al-Tabari did not mention. {cite:mawsuat-a3lam-ulama-adaba p.279} He witnessed some events in Syria in the time of Salah al-Din, and so was close to them in time and place. {cite:mawsuat-a3lam-ulama-adaba p.279}
+## Buku Lengkap
+Ia sangat mengandalkan sejarah Al-Tabari dalam sejarahnya, menyatakan hal ini di lebih dari satu tempat, dan membawa laporan yang tidak disebutkan oleh al-Tabari {cite:mawsuat-a3lam-ulama-adaba ص279}. Ia menyaksikan beberapa peristiwa di Levant selama masa pemerintahan Salah al-Din, karena ia lebih dekat dengan wilayah itu dalam waktu dan tempat {cite:mawsuat-a3lam-ulama-adaba ص279}.
 
-## Notes for researchers
-- The entry is based on the first volume of the *Mawsu'at A'lam al-Ulama' wa al-Udaba'*, a modern reference used here for facts only.
-- His death date (630 AH) is given in the heading of the entry. His birth date (555 AH) is given in the body as the text gives it.
-- The text of the *Kamil* should be compared with the edition relied on before any report from it is quoted.
+## Catatan untuk Peneliti
+- Materi ini didasarkan pada entri "Ensiklopedia Tokoh" (Volume Satu), yang merupakan referensi modern yang digunakan di sini hanya untuk fakta.
+- Tanggal kematiannya (630 H) disebutkan dalam judul entri, sementara kelahirannya (555 H) disebutkan dalam teks dalam bentuk yang disediakan.
+- Teks lengkap edisi yang disetujui harus dicocokkan sebelum berita apa pun disiarkan darinya.

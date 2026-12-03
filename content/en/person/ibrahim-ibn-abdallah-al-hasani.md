@@ -2,14 +2,15 @@
 id: person/ibrahim-ibn-abdallah-al-hasani
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-abdallah-al-hasani.md}
 ---
 
 ## Overview
-Ibrahim ibn Abdallah ibn al-Hasan ibn al-Hasan ibn Ali ibn Abi Talib, brother of [[person/muhammad-al-nafs-al-zakiyya|Muhammad al-Nafs al-Zakiyya]]. {cite:muruj-al-dhahab p.285-288}
+Ibrahim bin Abdullah bin Al-Hasan bin Al-Hasan bin Ali bin Abi Talib, saudara [[person/muhammad-al-nafs-al-zakiyya|Mohamed Al-Nafs Al-Zakiya]]. {cite:muruj-al-dhahab p.285-288}
 
 ## In al-Baladhuri
-Al-Baladhuri says that Isa ibn Musa fought him, and that Abu al-Asad, a freedman of [[person/al-mansur|al-Mansur]], encamped between him and his army at al-Bataih. He also says that he and Muhammad were the cause of their father Abdallah being imprisoned in the Hashimite city of Medina. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri mengatakan bahwa Isa ibn Musa melawannya, dan bahwa Abu al-Asad, seorang pembebas dari [[person/al-mansur|Al, Mansur]], berkemah di antara dia dan pasukannya di Al-Batai. Dia juga mengatakan bahwa dia dan Muhammad adalah alasan penahanan ayah mereka Abdullah di kota Hashemite. {cite:futuh-buldan-maarif-1407}
 
-## In al-Mas'udi
-Al-Mas'udi says that he was killed at Bakhmara, sixteen farsakhs from Kufa, with four hundred Zaydis with him, and it is said five hundred. His head was brought, and al-Mansur sent it to his father Abdallah in prison. Abdallah placed it before them while he was praying; he took it and placed it in his lap and said: "Welcome, O Abu al-Qasim." {cite:muruj-al-dhahab p.285-288}
+## Di Al-Masoudi
+Al-Mas'udi mengatakan ia dibunuh di Khumra, enam belas farsakh dari Kufa, dan ia memiliki empat ratus Zaydi, dan dikatakan lima ratus. Ia membawa kepalanya, dan al-Mansur mengirimkannya kepada ayahnya Abdullah di penjara. Abdullah meletakkannya di hadapan mereka saat shalat; ia mengambilnya, meletakkannya di pangkuannya, dan berkata: "Selamat datang, Abu al-Qasim." {cite:muruj-al-dhahab p.285-288}

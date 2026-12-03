@@ -2,21 +2,15 @@
 id: work/al-tibb-al-nabawi-ibn-al-sunni
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code (OCR-harvest worker I)"
-  model: claude-opus-5-5
-  run: ocr-harvest-2026-11-04
-  source: "source/heinen-islamic-cosmology scan pp. 45, 47"
-  translator_of: content/ar/work/al-tibb-al-nabawi-ibn-al-sunni.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-tibb-al-nabawi-ibn-al-sunni.md}
 ---
-## Summary
-"Al-Tibb al-nabawi" ("Prophetic Medicine") by [[person/ibn-al-sunni|Ibn al-Sunni]] (d. 364 AH) belongs, Heinen suggests, to perhaps the earliest representative of Prophetic Medicine, a branch of Arabic medical writing relying wholly on reports from the Prophet. {cite:heinen-islamic-cosmology p. 45} [[person/al-suyuti|Al-Suyuti]] drew on it in [[work/al-haya-al-saniyya-suyuti|al-Hay'a al-saniyya]], having himself written a long treatise on Prophetic Medicine. {cite:heinen-islamic-cosmology p. 45}
+## Ringkasan
+"Pengobatan Profetik" untuk [[person/ibn-al-sunni|Ibn al-Sunni]] (wafat 364 H), dan Heinen percaya bahwa penulisnya mungkin adalah perwakilan tertua dari pengobatan nubuat, cabang penulisan medis Arab yang didasarkan pada laporan yang disebarkan tentang Nabi. {cite:heinen-islamic-cosmology p. 45} Dia kembali kepadanya [[person/al-suyuti|Al-Suyuti]] dalam [[work/al-haya-al-saniyya-suyuti|Otoritas Kedokteran Gigi]], dan Al-Suyuti sendiri menulis sebuah buku panjang tentang pengobatan profetik. {cite:heinen-islamic-cosmology p. 45}
 
-## Manuscript
-Heinen consulted a copy in the Süleymaniye (Fatih collection no. 3585), 72 folios copied in 775 AH, which he believed the only one extant; Ömer Recep studied it in his Marburg thesis of 1969 together with Abu Nu'aym's Prophetic Medicine. {cite:heinen-islamic-cosmology p. 45}
+## Versinya
+Heinen menemukan salinannya di Sulaymaniyah (Koleksi Al-Fateh No. 3585), dalam 72 folio yang disalin pada tahun 775 H, dan ia menganggapnya satu-satunya salinan yang masih ada; Omar Rajab mempelajarinya dalam risalahnya di Marburg pada tahun 1969 dengan Prophetic Medicine karya Abu Nu'aym. {cite:heinen-islamic-cosmology p. 45}
 
-## Scholars' views
-Heinen notes that some modern scholars, such as Bürgel, saw Prophetic Medicine as a threat to scientific medicine among Muslims; he himself argues that its existence beside scientific medicine was no danger to it, citing Ibn al-Nafis and Qutb al-Din al-Shirazi, who also wrote on the religious sciences, and holding that variety of ideas is worth more than the uniformity of one school. {cite:heinen-islamic-cosmology p. 45} {cite:heinen-islamic-cosmology p. 47}
+## Posisi Sarjana
+Heinen menyebutkan bahwa beberapa ulama modern, seperti Burgel, melihat pengobatan nubuat sebagai ancaman bagi pengobatan ilmiah di kalangan Muslim; namun, ia percaya bahwa keberadaan literatur ini bersamaan dengan pengobatan ilmiah bukanlah ancaman bagi ilmu tersebut, seperti yang dibuktikan oleh fakta bahwa Ibn al-Nafis dan Qutb al-Din Shirazi juga menulis tentang ilmu Islam, dan bahwa banyak gagasan lebih bermanfaat daripada mengikuti satu aliran saja. {cite:heinen-islamic-cosmology p. 45} {cite:heinen-islamic-cosmology p. 47}

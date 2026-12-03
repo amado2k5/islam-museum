@@ -1,14 +1,15 @@
 ---
 id: place/irniy
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/irniy.md}
 ---
 ## Overview
-Arnedo, called Irniy in Arabic, is a small town in the province of Logroño, on the left bank of the Cidacos, a tributary of the Ebro, about 35 km from the provincial capital. It has about 10,000 inhabitants. The name is of Iberian origin and is found in several Spanish provinces. {cite:encyclopaedia-of-islam-2 vol. 1 p. 707}
+Arnedo, juga disebut Ernie dalam bahasa Arab, adalah sebuah kota kecil di wilayah Logroño, di tepi kiri Sungai Sidacos, anak sungai Ebro, sekitar 35 km dari ibu kota regional. Populasinya sekitar 10.000 jiwa. Namanya berasal dari Iberia dan ditemukan di beberapa wilayah Spanyol. {cite:encyclopaedia-of-islam-2 vol. 1 p. 707}
 
-## Under Muslim rule
-In the middle of the sixth/twelfth century al-Idrisi counted Muslim Spain as twenty-six climes or regions, and Arnedo was one of them, with Calahorra, Daroca, Saragossa, Huesca and Tudela. The only Arabic work to describe it, al-Rawd al-Mitar, calls it an ancient town of al-Andalus, thirty miles from Tudela, surrounded by rich plains, and "a place of great strength". Arnedo, Tudela and Oñate were the principal towns of the lordship of the Banu Kasi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 707}
+## Di bawah pemerintahan Islam
+Pada pertengahan abad ke-6 H (abad ke-12 M), al-Idrisi menghitung Andalusia Islam sebagai dua puluh enam provinsi, termasuk Arnedo bersama Calahura, Darouqa, Zaragoza, Wichqa, dan Toledo. Satu-satunya buku Arab yang menggambarkannya adalah Al-Rawd al-Mu'tar, yang ia sebut sebagai kota kuno di al-Andalus, sekitar tiga puluh mil dari Totila, dikelilingi oleh dataran pertanian yang subur dan "benteng benteng kuat." Arnedo, Totila, dan Waniyat adalah beberapa kota terpenting di Emirat Beni Qasi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 707}
 
-## The campaign of 920
-In 308/920 'Abd al-Rahman III, on his campaign against Navarre, occupied Calahorra, which Sancho Garces had conquered two years earlier, and forced Sancho to take refuge in Arnedo. Sancho left Arnedo when 'Abd al-Rahman moved off towards Pamplona to inflict a bloody defeat on the united forces of Navarre and Aragon. {cite:encyclopaedia-of-islam-2 vol. 1 p. 707}
+## Kampanye tahun 920 M
+Pada tahun 308 H (920 M), Abd al-Rahman III menduduki Kalahura selama kampanyenya melawan Navarre, yang telah direbut Changa ibn Garcia dua tahun sebelumnya, memaksa Changa mencari perlindungan di Arnedo. Changja meninggalkannya ketika Abd al-Rahman bergerak menuju Banbluna, memberikan kekalahan telak pada pasukan sekutu Navarre dan Aragon. {cite:encyclopaedia-of-islam-2 vol. 1 p. 707}

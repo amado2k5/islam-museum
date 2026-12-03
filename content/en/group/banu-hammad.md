@@ -2,13 +2,14 @@
 id: group/banu-hammad
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-hammad.md}
 ---
 ## Overview
-The sources cited here give two meanings of the name, and the data does not show that they refer to one group. A second source is needed.
+Sumber-sumber yang disebutkan di sini memberikan dua makna pada nama tersebut, dan data tidak menunjukkan bahwa mereka merujuk pada satu kelompok saja. Sumber kedua diperlukan.
 
-## Banu Hammad al-Mawasila
-Ibn al-Nadim says they were the proponents of the mission in al-Jazira and its surroundings, on behalf of Abu Ya'qub al-Sijistani, the deputy of the resident Imam, who was in al-Ray. They wrote books and attributed them to Abdan, among them "The Clear Truth" and "The Manifest Truth". {cite:fihrist-ibn-al-nadim p. 268-269}
+## Bani Hammad Lanjutan
+Ibn al-Nadim mengatakan mereka mendukung misi di Jazira dan sekitarnya, atas nama Abu Ya'qub al-Sijistani, wakil imam residen yang berada di Rayy. Mereka menulis buku dan mengaitkannya dengan Abdan, termasuk "Al-Haqiqa Al-Safiyyah" dan "Al-Haqiqa Al-Zahira." {cite:fihrist-ibn-al-nadim p. 268-269}
 
-## In Ibn Khaldun's history
-Ibn Khaldun says that the kingdom of Sanhaja split in the days of Badis ibn al-Mansur ibn Buluggin into two states: one for al-Mansur ibn Buluggin, the people of Kairouan, and one for Hammad ibn Buluggin in al-Qal'a. {cite:tarikh-ibn-khaldun-ibar p. 1630}
+## Dalam Sejarah Ibn Khaldun
+Ibn Khaldun mengatakan bahwa Kerajaan Sanhaja terbagi pada masa Badis ibn al-Mansur ibn Baluqin menjadi dua negara: satu untuk al-Mansur ibn Balujin, orang-orang Kairouan, dan satu lagi untuk Hammad ibn Balqin di benteng. {cite:tarikh-ibn-khaldun-ibar p. 1630}

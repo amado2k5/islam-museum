@@ -2,7 +2,8 @@
 id: person/bir-kilija-mustafa
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bir-kilija-mustafa.md}
 ---
-## Summary
-Börklüce Mustafa — in al-Sallabi's account the best-known preacher and field commander of Sheikh Badr al-Din's movement. He killed Mehmed's commander Shishman and routed his army, then fell to a second host under the vizier Bayezid Pasha at Qara Burnu and was executed under the hiraba ruling {cite:dawlat-uthmaniyya-salabi p. 75}.
+## Ringkasan
+Bir Kalja Mustafa adalah pendukung paling terkenal Sheikh Badr al-Din al-Samawuni dan para komandan tentaranya dalam narasi al-Sallabi. Buku tersebut menyebutkan bahwa ia membunuh komandan Sisman, yang dikirim Sultan Muhammad Çelebi untuk melawan Badr al-Din dan mengalahkan pasukannya. Sultan kemudian menyiapkan pasukan lain yang dipimpin oleh wazir pertamanya Bayezid Pasha, melawannya, dan mengalahkannya di Pertempuran Karaburnu. Setelah itu, hukuman atas perang dijatuhkan kepadanya, dan ia dieksekusi. {cite:dawlat-uthmaniyya-salabi p. 75}.

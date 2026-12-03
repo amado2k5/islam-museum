@@ -2,17 +2,18 @@
 id: concept/tanbul
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tanbul.md}
 ---
 
 ## Nature
-The leaves of a tree that grows in India and in a place called al-Nagr, its leaf like the lemon leaf and its branches likewise; the people of India take it with nura and fawfal, chewing stains the teeth red and it has a pleasant scent, and they love to take it, keep to it most of their time and take pride in it {cite:canon-ibn-sina-print-v1 p.690}
+Daun pohon tumbuh di India di tempat yang disebut nagar, dan daunnya seperti daun lemon dan cabang; orang India mengambilnya bersama nora dan kacang fava, di mana giginya dikunyah membuat giginya menjadi merah, dan mereka memiliki aroma yang menyenangkan. Mereka suka makan dan memeliharanya sebagian besar waktu serta bangga akan tanaman itu {cite:canon-ibn-sina-print-v1 p.690}
 
-## Cosmetics
-It sweetens the breath, removes mouth odour and reddens the teeth; the juice of its leaf with a drink is said to clear bahaq {cite:canon-ibn-sina-print-v1 p.690}
+## Ornamen
+Ia menikmati keindahan napas, menghilangkan bau mulut, dan menggelapkan gigi; konon air daunnya yang dicampur dengan minuman ini menyebabkan vitiligo. {cite:canon-ibn-sina-print-v1 p.690}
 
-## Organs of the head
-It strengthens the gums and firms them, and the people of India chew it for this always {cite:canon-ibn-sina-print-v1 p.690}
+## Organ kepala
+Ia memperkuat dan menstabilkan permen karet, dan rakyat India selalu mengunyahnya untuk mayoritas ini {cite:canon-ibn-sina-print-v1 p.690}
 
-## Digestion and the organs of nourishment
-It strengthens the mouth of the stomach and digestion, breaks winds and sweetens belching, which is why the people of India chew it always {cite:canon-ibn-sina-print-v1 p.690}
+## Organ makanan
+Obat ini memperkuat lambung dan pencernaan, mengurangi angin, dan memaniskan sendawa, itulah sebabnya masyarakat India selalu mengunyahnya {cite:canon-ibn-sina-print-v1 p.690}

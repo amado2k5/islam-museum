@@ -2,11 +2,12 @@
 id: event/raghib-naval-raid-285
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/raghib-naval-raid-285.md}
 ---
 
-## Summary
-News reached on the third of Shaʿban in the year 285 AH that Raghib the servant, mawla of al-Muwaffaq, had raided by sea. God granted him victory, with many ships and everyone aboard them from the Byzantines (al-Rum). Three thousand of them were beheaded, the ships were burned, and many Byzantine forts were taken. {cite:muntazam-ibn-al-jawzi p. 295}
+## Ringkasan
+Kabar datang pada tanggal tiga Sha'ban tahun 285 H bahwa Raghib al-Khadim Mawlaf telah melancarkan serangan laut. Tuhan memberinya kemenangan, bersama dengan banyak kapal dan semua orang di dalamnya dari Bizantium (Romawi). Tiga ribu dari mereka dipenggal, kapal dibakar, dan banyak benteng Bizantium direbut. {cite:muntazam-ibn-al-jawzi p. 295}
 
 ## The scene
-A brief report that shows sea raids on the Byzantine frontier continuing for years after al-Muwaffaq's death, and that the mawla of the man who led the war against the Zanj now commanded the Muslims' ships at sea. {cite:muntazam-ibn-al-jawzi p. 295}
+Laporan singkat menunjukkan bahwa serangan laut di perbatasan Bizantium berlanjut selama bertahun-tahun setelah kematian Entente, dan bahwa Moya, pria yang memimpin perang melawan Zanj, kini mengendalikan kapal-kapal Muslim di laut. {cite:muntazam-ibn-al-jawzi p. 295}

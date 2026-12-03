@@ -1,16 +1,21 @@
 ---
 id: concept/asma-al-kabir
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/asma-al-kabir.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-kabir.md}
 ---
 
-## Summary
-Al-Kabir: There is no greater than the greatest. This is the 37th name in the list of the Most Beautiful Names of Allah, as mentioned in the hadith of Abu Huraira in Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in Jala al-Afham {cite:jala-afham-ibn-qayyim}.
+## Ringkasan
+Al-Kabir: Tidak ada yang lebih besar dari yang terbesar. Ini adalah nama ketiga puluh tujuh dalam daftar nama Allah yang paling indah, seperti yang disebutkan dalam hadis Abu Huraira di Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah mendedikasikan satu bab untuk menjelaskan nama-nama ini dalam Jalal al-Afham {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
-This name appears in verses such as: [[passage/quran-13-9|13:9]], [[passage/quran-22-62|22:62]], [[passage/quran-31-30|31:30]], [[passage/quran-34-23|34:23]], [[passage/quran-35-32|35:32]], [[passage/quran-40-12|40:12]], [[passage/quran-42-22|42]]:22, [[passage/quran-85-11|85:11]].
+Nama ini muncul dalam ayat-ayat seperti: [[passage/quran-13-9|13:9]], [[passage/quran-22-62|22:62]], [[passage/quran-31-30|31:30]], [[passage/quran-34-23|34:23]], [[passage/quran-35-32|35:32]], [[passage/quran-40-12|40:12]], [[passage/quran-42-22|42]]:22, [[passage/quran-85-11|85:11]].
 
-## Per year
-He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.
+## Per tahun
+Mereka menceritakan dalam hadits Abu Harira: "Allah memiliki sembilan puluh sembilan nama, seratus kecuali satu; dan siapa pun yang mengingatnya akan masuk Surga." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mendefinisikan nama "Al-Kabir" sebagai yang agung tanpa siapa segala sesuatu lebih besar dari-Nya, dan menyampaikan kata-kata tentang maknanya dari Al-Khattabi, Ibn Taymiyyah, Ibn Al-Qayyim, dan Al-Sa'di, serta menyatakan bahwa nama ini termasuk nama yang mapan dari Allah Yang Maha Kuasa, meskipun sebagian besar yang menulis tentang Nama-nama Terindah menyebutnya {cite:islamenc 104/1568}.
+
+Nama ini disebutkan di antara tempat-tempat nama dalam Al-Qur'an: [[passage/quran-13-9|13:9]]، [[passage/quran-22-62|22:62]]، [[passage/quran-40-12|40:12]] {cite:islamenc 104/1568}.

@@ -2,19 +2,18 @@
 id: person/tannus-al-shidyaq
 lang: en
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
-status:
-  review: published
-provenance: { generated_by: "Claude Code (OCR-harvest worker L)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "alam-zirikli-1927-v2 PDF p. 52; translated from the Arabic page" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tannus-al-shidyaq.md}
 ---
-## Summary
-Tannus ibn Yusuf al-Shidyaq of al-Hadath was a Maronite historian, according to his entry in the first edition of al-A'lam. {cite:alam-zirikli-1927-v2 p. 52}
+## Ringkasan
+Tanus ibn Yusuf al-Shadiq adalah seorang sejarawan hadis Maronit, menurut partisipasinya dalam edisi pertama Al-Allam. {cite:alam-zirikli-1927-v2 p. 52}
 
 ## Life
-Al-Zirikli says he was born in al-Hadath in Lebanon, served the Shihabi emirs, and then became judge of the Christians of Lebanon. {cite:alam-zirikli-1927-v2 p. 52}
+Al-Zarkali mengatakan ia lahir dalam hadits di Lebanon, melayani para pangeran Shihabiya, dan kemudian menjadi hakim bagi umat Kristen di Lebanon. {cite:alam-zirikli-1927-v2 p. 52}
 
-## Works
-His books include Akhbar al-A'yan fi Jabal Lubnan, which is printed, and an abridgement of the history of Patriarch Istifan al-Duwayhi of Ehden, in manuscript; al-Zirikli cites Zaydan's Adab al-Lugha. {cite:alam-zirikli-1927-v2 p. 52}
+## Karya
+Buku-bukunya meliputi 'Eyewitness News in Mount Lebanon,' yang dicetak, dan ringkasan sejarah Patriark Stephane Al-Duwaihi dari Ehden, dalam sebuah manuskrip; Al-Zarikli mengutip buku 'Zaydan Adab al-Lugha'. {cite:alam-zirikli-1927-v2 p. 52}
 
-## Not covered here
-The year of his death in the entry head is not clearly legible in the OCR.
+## Apa yang tidak disebutkan di sini
+Tahun kematiannya di kepala pintu masuk tidak jelas dalam OCR.

@@ -2,21 +2,22 @@
 id: work/fatwa-aliftaa-jo-a-friday-prayer-held-on-a-weekly-outing
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fatwa-aliftaa-jo-a-friday-prayer-held-on-a-weekly-outing.md}
 ---
 
-## Summary
+## Ringkasan
 
-A question about a Friday prayer held on a weekly outing, in which [[group/general-iftaa-department-jordan|Jordan's General Iftaa Department]] answered that the Friday prayer is invalid in the form described because its conditions—two sermons, forty people obliged to attend, and a built-up settlement—are missing, so the group must repeat it as zuhr and repeat the asr combined with it. {cite:aliftaa-jo fatwa 4439}
+Sebuah pertanyaan tentang doa Jumat selama perjalanan mingguan, di mana dia menjawab [[group/general-iftaa-department-jordan|Departemen Fatwa Jenderal Yordania]] bahwa doa Jumat tidak berlaku dalam bentuk yang disebutkan karena tidak memenuhi syarat dua khotbah dan empat puluh khotbah yang wajib serta denah bangunan. Oleh karena itu, pengunjung harus mengulanginya pada tengah hari dan mengulangi doa gabungan Asr bersamanya. {cite:aliftaa-jo fatwa 4439}
 
 ## The question
 
-The questioner described a group that leaves before dawn every Friday on an outing of more than 81 km; at Friday prayer time one of them gives a single admonitory talk and leads two rak'as intended as Friday prayer, and they combine and shorten asr with it. He asked whether this is valid and whether the Friday prayer lapses during travel. {cite:aliftaa-jo fatwa 4439}
+Penanya bertanya tentang sebuah kelompok yang pergi setiap Jumat sebelum fajar dalam perjalanan lebih dari 81 kilometer, di mana salah satu dari mereka menyampaikan satu khotbah dan kemudian berdoa dua rak'ah bersama mereka yang bermaksud salat Jumat dan menggabungkan Asr dengan salat yang dipersingkat: Apakah ini berlaku, dan apakah salat Jumat dapat dibebaskan selama perjalanan? {cite:aliftaa-jo fatwa 4439}
 
 ## The answer
 
-The Department answered that the Friday prayer has conditions of validity, including being prayed in congregation in the time of zuhr, being preceded by two sermons each fulfilling its pillars, being held within a built-up settlement, and being attended by forty of those on whom it is obligatory, citing [[work/umdat-al-salik|Umdat al-Salik]] by Ibn al-Naqib (p. 82). {cite:aliftaa-jo fatwa 4439} It said the prayer described is not a valid Friday prayer because several conditions are missing: it was preceded by a single admonitory talk; a person who sets out on a long journey before dawn is not among those obliged to attend, so his presence does not count; and it was not held in a built-up settlement. {cite:aliftaa-jo fatwa 4439} It concluded that they must pray zuhr instead, choosing between shortening it to two rak'as or praying four; their two rak'as with the intention of Friday prayer are invalid, as is the asr combined with it, since a valid combination depends on the first prayer being valid, so they must repeat both zuhr and asr. {cite:aliftaa-jo fatwa 4439}
+Departemen menanggapi bahwa doa Jumat memiliki syarat untuk keabsahannya, termasuk doa tersebut harus dilakukan dalam jemaat pada tengah hari, didahului oleh dua khotbah yang lengkap, diadakan dalam denah bangunan gabungan, dan harus disertai dengan empat puluh khotbah wajib, dan mengutip ini dari [[work/umdat-al-salik|Wali Kota Al-Salik]] Oleh Ibn al-Naqib (hlm. 82). {cite:aliftaa-jo fatwa 4439} Dinyatakan bahwa kasus tersebut tidak berlaku untuk shalat Jumat karena kurang lebih dari satu syarat: didahului oleh satu khotbah dan khotbah, dan seseorang yang melakukan perjalanan jauh sebelum fajar tidak termasuk yang wajib melakukannya, sehingga kehadirannya tidak dianggap sah, dan tidak direncanakan untuk dibangun. {cite:aliftaa-jo fatwa 4439} Kesimpulan tersebut bahwa mereka harus berdoa pada tengah hari, dan mereka memiliki opsi untuk mempersingkatnya dua rak'ah dan menyelesaikannya empat kali. Doa mereka tidak berlaku untuk dua rak'ah yang dimaksudkan pada shalat Jumat atau menggabungkan Asr dengannya, karena keabsahan penggabungannya bergantung pada keabsahan shalat pertama. Oleh karena itu, mereka harus mengulang Dhuhr dan Asr. {cite:aliftaa-jo fatwa 4439}
 
 ## About this record
 
-Jordan's General Iftaa Department published this fatwa on aliftaa.jo as no. 4439, dated 13 April 2026. {cite:aliftaa-jo fatwa 4439} The museum records this text as a historical document attributed to the body or scholar that issued it; it issues no ruling of its own.
+Departemen Fatwa Jenderal Yordania mempublikasikan fatwa ini di situs webnya aliftaa.jo nomor 4439 tertanggal 13 April 2026. {cite:aliftaa-jo fatwa 4439} Museum mencatat teks ini sebagai dokumen sejarah yang dikaitkan dengan penulisnya dan tidak mengeluarkan fatwa.

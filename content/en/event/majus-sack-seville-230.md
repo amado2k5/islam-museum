@@ -2,13 +2,14 @@
 id: event/majus-sack-seville-230
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/majus-sack-seville-230.md}
 ---
 ## Overview
-Al-Maqqari says that in the days of [[person/abd-al-rahman-ii-andalusi|Abd al-Rahman ibn al-Hakam]] the Majus appeared and entered [[place/seville|Seville]] in 230 AH. {cite:nafh-tib-maqqari pp.381-382}
+Al-Maqri mengatakan bahwa dalam beberapa hari [[person/abd-al-rahman-ii-andalusi|Abd al-Rahman ibn al-Hakam]] Para Majus muncul dan masuk [[place/seville|Sevilla]] Pada tahun 230 H. {cite:nafh-tib-maqqari pp.381-382}
 
-## The fighting
-The amir sent forces with commanders from Cordoba. The Majus came down from their ships and fought the Muslims, and were defeated after a difficult stand; then reinforcements came. The Muslims took some of their ships and burned them. {cite:nafh-tib-maqqari pp.381-382}
+## Pertempuran
+Pangeran mengirim pasukan bersama komandan dari Cordoba. Para Majus turun dari kapal mereka dan melawan Muslim, tetapi dikalahkan setelah konfrontasi sulit; kemudian bala bantuan tiba. Muslim mengambil beberapa kapal mereka dan membakarnya. {cite:nafh-tib-maqqari pp.381-382}
 
-## Their departure
-The Majus moved on to Shadhuna and stayed there two days, then to Latila, where they raided and took captives, then to Beja and Ashbuna. Their news was cut off when they sailed from Ashbuna. Abd al-Rahman ordered what they had damaged repaired and left a garrison there. {cite:nafh-tib-maqqari pp.381-382}
+## Kepergian mereka
+Para Majus menuju Shadona dan tinggal di sana selama dua hari, lalu ke Latilla di mana mereka melancarkan serangan dan menangkap tawanan, kemudian ke Bija dan Ashbona. Berita mereka terputus ketika mereka berlayar dari Ashbuna. Abd al-Rahman memerintahkan perbaikan dan meninggalkan garnisun di sana. {cite:nafh-tib-maqqari pp.381-382}

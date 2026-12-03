@@ -2,16 +2,21 @@
 id: person/awf-ibn-malik-al-ashjai
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/awf-ibn-malik-al-ashjai.md}
 ---
-## Overview
-A Companion of the Ashja' whom Ibn Ishaq knows only through one report, which he relates from himself, from the [[event/expedition-of-dhat-al-salasil|expedition of Dhat al-Salasil]], with the chain of Yazid ibn Abi Habib from one who related it to him. {cite:ibn-hisham-saqqa 4/274}
 
-## The report of the slaughtered camel
-Awf says that he accompanied [[person/abu-bakr|Abu Bakr]] and [[person/umar-ibn-al-khattab|Umar]] on that expedition. They passed by people who had slaughtered a camel and could not divide it; he was a skilled butcher, so he made a condition on them of a tenth of it, on condition that he divide it. He took the two blades and cut it up on the spot, and carried his share to his companions, who cooked it and ate it. {cite:ibn-hisham-saqqa 4/274} When Abu Bakr and Umar asked him where the meat came from and he told them, they said: "By God, you did not do well when you fed us this", and then stood and vomited what was in their bellies. {cite:ibn-hisham-saqqa 4/274} When the people returned, Awf was the first to arrive before the Prophet, and found him praying in his house, and greeted him. The Prophet said: "Awf ibn Malik? The owner of the camel?" and did not add anything to that; one copy has an addition: "and he did not give me anything but the greeting." {cite:ibn-hisham-saqqa 4/274}
+## Ringkasan
+Teman-temanku adalah yang paling berani yang hanya diketahui Ibn Ishaq dari satu berita yang ia ceritakan tentang dirinya sendiri [[event/expedition-of-dhat-al-salasil|Pertempuran Dhat al-Salasil]], dengan rantai transmisi Yazid ibn Abi Habib dari mereka yang menceritakan darinya. {cite:ibn-hisham-saqqa 4/274}
 
-## In the entity
-The report is short, but it is read in the section on the ethics of earning in holy war: the two shaykhs did not see the wage of the butchery from the spoils as a lawful good for its owner, so they brought it out of their bellies; the Prophet was content with a sign that Awf understood. The editors of the edition explain "al-'Ashir" as meaning that a camel was divided into ten parts. {cite:ibn-hisham-saqqa 4/274}
+## Berita tentang akar
+Auf bilang dia adalah teman dalam serangan itu [[person/abu-bakr|Aba Bakr]] و [[person/umar-ibn-al-khattab|usia]], ia melewati sekelompok yang menyembelih wortel tetapi tidak bisa membaginya. Ia adalah wortel yang terampil dan menetapkan bahwa mereka akan membagi sepuluh wortel. Ia mengambil dua bilah itu, memotongnya di tempatnya, dan membawakan bagiannya kepada teman-temannya, yang memasak dan memakannya. {cite:ibn-hisham-saqqa 4/274} Ketika Abu Bakr dan Umar bertanya tentang sumber daging dan memberitahu mereka, mereka berkata: Demi Tuhan, kalian tidak berbuat baik saat memberi kami ini. Kemudian mereka berdiri sambil muntah isi perut mereka. {cite:ibn-hisham-saqqa 4/274} Ketika orang-orang dikurung, Awf adalah yang pertama datang kepada Nabi, dan ia mendapati Nabi sedang berdoa di rumahnya dan menyapanya. Nabi berkata: 'Awf ibn Malik? Apakah ia sahabat Kepulauan? Ia tidak menambahkan apa-apa pada itu; dalam versi tambahan: 'Dan ia tidak menambah salamku.' {cite:ibn-hisham-saqqa 4/274}
 
-## Notes for researchers
-- Chain: Ibn Ishaq from Yazid ibn Abi Habib, who "was told about Awf ibn Malik"; the intermediary between Yazid and Awf is not named.
+## In the museum
+Laporan ini kecil tetapi dibaca di bawah bab tentang etiket penghasilan dalam jihad: Kedua sheikh tidak menganggap bayaran tukang daging sebagai hak atas rampasan untuk pemiliknya, sehingga mereka mengambilnya dari perut mereka. Nabi puas dengan petunjuk yang dikenal sebagai 'Awf; editor edisi 'Al-Ashir' menjelaskan bahwa janggut itu dibagi menjadi sepuluh bagian. {cite:ibn-hisham-saqqa 4/274}
+
+## Tanda Baru
+- Rantai transmisi: Ibn Ishaq dari Yazid ibn Abi Habib "bahwa ia menceritakan dari Awf ibn Malik," jadi perantara antara Yazid dan Awf tidak disebutkan. {cite:ibn-hisham-saqqa 4/274}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut mengaitkannya dengan Ashja' than Ghatafan, menyatakan bahwa ia memeluk Islam sebelum Hunayn, dan bahwa Al-Waqidi mengatakan ia memeluk Islam pada tahun Khaybar dan menyaksikannya, serta bahwa ia termasuk di antara mereka yang menyaksikan penaklukan Mekah dan Pertempuran Mu'tah {cite:islamenc 108/10230}.

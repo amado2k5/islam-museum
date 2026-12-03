@@ -2,25 +2,26 @@
 id: person/abdullah-al-nadim
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abdullah-al-nadim.md}
 ---
-# Abdullah al-Nadim
+# Abdullah Al-Nadim
 
 ## Summary
-Abdullah al-Nadim (1845 – October 1896) was an Egyptian writer, poet and orator, known above all as the voice of the Urabi revolt. Self-taught after a childhood of poverty in Alexandria, he turned journalism and public speech into instruments of nationalist mobilisation, founded the newspapers al-Tankit wa-l-Tabkit and al-Ta'if and the magazine al-Ustadh, and spent his last years in exile, dying at Istanbul. {cite:wikipedia-abdullah-al-nadim-en} {cite:wikipedia-abdullah-al-nadim-ar}
+Abdullah Al-Nadim (1845 – October 1896) was an Egyptian writer, orator, and poet, nicknamed the orator of the Urabi revolution and its most famous writer and orator. Self-made Raised in Alexandria, he made journalism and oratory tools for national mobilization. He published the newspapers "Al-Tankit wa Al-Tabkit" and "Taif" and the magazine "Al-Ustadh," and his life ended in exile in Istanbul. {cite:wikipedia-abdullah-al-nadim-ar} {cite:wikipedia-abdullah-al-nadim-en}
 
-## Early life
-He was born in Alexandria, the son of Mesbah bin Ibrahim; the year of his birth is given variously in the sources — the English article gives 1843, while the Arabic article's text gives 1845, the year followed here. {cite:wikipedia-abdullah-al-nadim-en} {cite:wikipedia-abdullah-al-nadim-ar} {cite:wikidata-abdullah-al-nadim} Poverty shaped his schooling: he memorised the Qur'an by the age of nine at a neighbourhood kuttab, then studied fiqh, logic and grammar at the al-Nur mosque school after his family could not send him to al-Azhar. {cite:wikipedia-abdullah-al-nadim-en} Dissatisfied with mosque schooling, he dropped out and educated himself in Alexandria's cafés and literary gatherings, where his command of language made him a local celebrity. {cite:wikipedia-abdullah-al-nadim-en} At seventeen he learned Morse code and worked as a telegraph operator at Banha and then at the Qasr al-Ali palace in Cairo. {cite:wikipedia-abdullah-al-nadim-en}
+## His Early Life
+He was born in Alexandria; his year of birth varies among sources: the text of this article gives him 1845, its introduction links it to 1261 AH, while the English article gives 1843. {cite:wikipedia-abdullah-al-nadim-ar} {cite:wikipedia-abdullah-al-nadim-en} {cite:wikidata-abdullah-al-nadim} He memorized the Quran at the age of nine in the Al-Hayy school and studied jurisprudence, logic, and grammar at Al-Noor Mosque after his family's poverty prevented him from joining Al-Azhar. He then left his mosque studies and taught himself in Alexandria's literary gatherings until he became famous for his eloquence. {cite:wikipedia-abdullah-al-nadim-en} He learned telegraphy at seventeen and worked as a telegraph worker in Benha and then at the High Palace in Cairo. {cite:wikipedia-abdullah-al-nadim-en}
 
-## Formation in Cairo
-In Cairo he fell under the influence of Jamal al-Din al-Afghani, whose lectures on the reform of Islam and resistance to foreign intervention he attended; al-Afghani recognised his talent and tutored him privately, and his palace post was terminated because of these visits. {cite:wikipedia-abdullah-al-nadim-en} The Arabic article adds that he founded the Islamic Charitable Society in these years. {cite:wikipedia-abdullah-al-nadim-ar}
+## Training in Cairo
+In Cairo, he was influenced by Jamal al-Din al-Afghani, attending his lessons on religious reform and countering foreign intervention. Al-Afghani gave him private lessons, and due to this connection, he lost his position in the palace. {cite:wikipedia-abdullah-al-nadim-en} The Arabic article mentions that during this period he established the Islamic Charitable Association. {cite:wikipedia-abdullah-al-nadim-ar}
 
-## The Urabi revolt
-Returning to Alexandria, he wrote for the newspapers Misr and al-Tijara, joined the secret movement Misr al-Fatah in 1879, and founded his first newspaper, the satirical al-Tankit wa-l-Tabkit, replacing it with the more serious al-Ta'if. {cite:wikipedia-abdullah-al-nadim-en} When the officers' movement under Ahmed Urabi took shape, al-Nadim joined it as writer, speaker and adviser to Urabi himself; his speeches summoned crowds to the movement, and he took part in the demonstration at Abdeen Palace that forced the fall of Riyad Pasha's government. {cite:wikipedia-abdullah-al-nadim-en}
+## The Urabi Revolution
+He returned to Alexandria and wrote for the newspapers 'Misr' and 'Al-Tijara', and in 1879 he joined the secret 'Young Egypt' movement, publishing his first satirical newspaper 'Al-Tanakit wa Al-Tabakit', then replacing it with the more serious newspaper 'Taif'. {cite:wikipedia-abdullah-al-nadim-en} When the Officers' Movement was established under the leadership of Ahmed Orabi, he joined as a writer, orator, and advisor to Orabi. His speeches gathered the masses around the movement, and he participated in the Abdeen Palace demonstration that overthrew Riyad Pasha's government. {cite:wikipedia-abdullah-al-nadim-en}
 
 ## Exile and death
-After the British victory in 1882 al-Nadim went into hiding for some ten years before his arrest; he was exiled to Jaffa in September 1891, allowed back under Abbas II, and in May 1893 founded the magazine al-Ustadh, whose attacks on the occupation led Lord Cromer to demand his exile again. {cite:wikipedia-abdullah-al-nadim-en} His final exile took him to Istanbul, where he worked at the Sultan's information bureau — the Arabic article says as an inspector of publications at the Sublime Porte. {cite:wikipedia-abdullah-al-nadim-en} {cite:wikipedia-abdullah-al-nadim-ar} He died at Istanbul in October 1896; he was given an official funeral and buried in the Yahya Efendi cemetery in Besiktas. {cite:wikipedia-abdullah-al-nadim-en}
+After the defeat in 1882, he disappeared for about ten years until he was captured, exiled to Jaffa in September 1891, then allowed to return during the reign of Abbas II. In May 1893, he founded the magazine "Al-Ustadh," whose attacks on the occupation angered Lord Cromer, prompting him to request his exile again. {cite:wikipedia-abdullah-al-nadim-en} His exile ended in Istanbul, where he worked as a publications inspector at the Sublime Porte, where he died in October 1896. He was buried in an official funeral and buried in the Yahya Efendi Cemetery in Beşiktaş. {cite:wikipedia-abdullah-al-nadim-ar} {cite:wikipedia-abdullah-al-nadim-en}
 
-## Writings
-Of his books, the articles name Kan wa-yakun, al-Sa'iq 'ala al-Sa'iq fi Mukabadat al-Mashaq, al-Nahla fi al-Rihla and a work on synonyms; much of his output was lost through his years of flight and suppression, and late in life he asked friends to return his manuscripts and burned many of them. {cite:wikipedia-abdullah-al-nadim-en} {cite:wikipedia-abdullah-al-nadim-ar}
+## His Works
+Among his books are: 'Once and Again,' 'The Leg on the Leg in Enduring Hardships,' 'The Bee in the Journey,' and a book on synonyms. Much of his work was lost during the years of escape and confiscation, and in the later years of his life, he asked his friends for his books, but many of them were burned. {cite:wikipedia-abdullah-al-nadim-ar} {cite:wikipedia-abdullah-al-nadim-en}
 

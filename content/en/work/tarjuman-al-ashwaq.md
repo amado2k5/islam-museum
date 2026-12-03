@@ -2,10 +2,11 @@
 id: work/tarjuman-al-ashwaq
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tarjuman-al-ashwaq.md}
 ---
-## Summary
-"Tarjuman al-Ashwaq" (The Interpreter of Desires), a collection of poetry composed by Muhyi al-Din Ibn ʿArabi. It is published by Dar al-Maʿrifa in Beirut (2005) under the title "Diwan Tarjuman al-Ashwaq" {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.1}. The edition opens the collection with verses in which the poet says that he is of Arab lineage and loves the Arabs {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.6}.
+## Ringkasan
+"Tarjam al-Rahibat," kumpulan puisi yang ditulis oleh Muhyiddin Ibn Arabi. Diterbitkan oleh Dar Al-Ma'arifa di Beirut (2005) dengan judul "Diwan Tarjuman Al-Ashwaq" {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.1}. Edisi ini membuka kumpulan dengan bait-bait di mana penyair mengatakan bahwa ia berasal dari Arab dan mencintai orang Arab {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 p.6}.
 
-## Note on the edition
-The title of the collection and the name of the person who prepared the edition are read by optical character recognition (OCR) in a garbled form, so they have not yet been relied on from a second source. The verses are described here only as the opening of the edition, and nothing from them has been carried into this entry.
+## Catatan tentang edisi
+Judul kelompok dan nama orang yang mencetak ulang edisi dibaca dengan pengenalan karakter optik (OCR) secara buram, sehingga belum dijadikan sumber sekunder. Ayat-ayat di sini hanya dijelaskan sebagai awal edisi, dan tidak ada yang dipindahkan ke entri ini bersama dengan ayat-ayat tersebut.

@@ -2,15 +2,16 @@
 id: event/yashbak-ruha-defeat-885
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/yashbak-ruha-defeat-885.md}
 ---
 ## Overview
-Al-Suyuti relates that in 885 AH an army left Egypt under the chief chamberlain Yashbak toward Iraq, and met the army of Ya'qub Shah ibn Hasan near Edessa, and the Egyptians were defeated. {cite:tarikh-khulafa-minhaj-1434 p. 779}
+Al-Suyuti menceritakan bahwa pada tahun 885 H, tentara Mesir yang dipimpin oleh kepala pelayan Yashbak berangkat ke Irak, bertemu dengan pasukan Yaqub Shah ibn Hasan di dekat Al-Rahab, dan mengalahkan orang Mesir. {cite:tarikh-khulafa-minhaj-1434 p. 779}
 
-## The outcome
-Some of the Egyptians were killed, the rest were taken captive, and the chief chamberlain was taken captive and his neck was struck in the second half of Ramadan. {cite:tarikh-khulafa-minhaj-1434 p. 779}
+## Hasil
+Beberapa orang Mesir terbunuh, yang lain ditangkap, dan kepala pelayan ditangkap serta lehernya dipukul pada paruh kedua Ramadan. {cite:tarikh-khulafa-minhaj-1434 p. 779}
 
-## Al-Suyuti's remark
-Al-Suyuti notes that there was great enmity between the chief chamberlain and the Hanafi judge Shams al-Din al-Amshati, and that the killing of the chief chamberlain on the bank of the Euphrates and the death of al-Amshati in Egypt occurred on one day. He considers that a wonder. {cite:tarikh-khulafa-minhaj-1434 p. 779}
+## Komentar Suyuti
+Al-Suyuti menunjukkan bahwa ada permusuhan besar antara kepala pelayan dan hakim Hanafi Shams al-Din al-Amshti, serta pembunuhan kepala hamba di tepi Efrat dan kematian al-Amshti di Mesir terjadi pada hari yang sama. Hal ini dianggap sebagai mukjizat. {cite:tarikh-khulafa-minhaj-1434 p. 779}
 
-What is not covered here: the causes of the expedition and the numbers of the two armies. This needs an additional source.
+Yang tidak dibahas di sini: alasan kampanye dan jumlah tentara. Ini membutuhkan sumber tambahan.

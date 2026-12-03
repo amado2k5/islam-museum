@@ -2,12 +2,13 @@
 id: event/zanj-revolt-begins
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/zanj-revolt-begins.md}
 ---
 ## Overview
-The sources differ on the year in which the [[person/sahib-al-zanj|Sahib al-Zanj]] appeared near Basra. Al-Tabari says that he appeared on the Euphrates of Basra in Shawwal 255 AH, and gathered to him the Zanj who had been clearing the salt-flats. {cite:tabari-tarikh-abu-al-fadl j.9 p.410}
+Sumber bervariasi tergantung tahun di mana [[person/sahib-al-zanj|Pemilik Zanj]] Ia muncul di dekat Basra. Al-Tabari mengatakan ia muncul di Sungai Efrat di Basra pada Shawwal tahun 255 H, dan mengumpulkan orang Zanj yang biasa membersihkan tanah asin. {cite:tabari-tarikh-abu-al-fadl j.9 p.410}
 
-## The differing reports
-Al-Tabari says elsewhere that his arrival in Basra was in 254 AH. {cite:tabari-tarikh-abu-al-fadl j.9 p.411} According to al-Mas'udi his appearance was at Bi'r Nakhl in the city of Fath and the Karkh of Basra, on the night of Thursday, three nights before the end of Ramadan 255 AH, in the caliphate of al-Muhtadi. {cite:muruj-al-dhahab p.568}
+## Berbagai Laporan
+Al-Tabari mengatakan di tempat lain bahwa kedatangannya di Basra terjadi pada tahun 254 H. {cite:tabari-tarikh-abu-al-fadl j.9 p.411} Menurut Al-Mas'udi, kemunculannya terjadi di sebuah sumur palem di kota Fath dan Karkh di Basra, pada Kamis malam, tiga malam sebelum berakhirnya Ramadan 255 H, selama kekhalifahan al-Muhtadi. {cite:muruj-al-dhahab p.568}
 
-Al-Suyuti says that the fighting with the Zanj continued from the caliphate of al-Mu'tamid in 256 AH until 270 AH, when their leader was killed. {cite:tarikh-khulafa-minhaj-1434 p.564}
+Al-Suyuti mengatakan bahwa pertempuran dengan Zanj berlanjut dari kekhalifahan al-Mu'tamid pada tahun 256 H hingga 270 H, ketika pemimpin mereka tewas. {cite:tarikh-khulafa-minhaj-1434 p.564}

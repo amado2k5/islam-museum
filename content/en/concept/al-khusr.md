@@ -2,42 +2,43 @@
 id: concept/al-khusr
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-khusr.md}
 ---
-## Summary
-Sheikh Omar Abdelkafy presents Sura al-Asr as a sura that gathers all good for the Muslim. He explains that al-asr is not only the time between noon and sunset but the span of time a person lives. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:01:30}
-He says that God swears by time and by His creatures, and that a person's real lifespan is the period between birth and death. Whoever gains no good in his time is in loss. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:02:00}
+## Ringkasan
+Sheikh Omar Abdul Kafi mempersembahkan Surah Al-Asr sebagai surah yang mengumpulkan kebaikan bagi umat Islam, menjelaskan bahwa Asr bukan hanya waktu antara Dhuhr dan Maghrib, tetapi juga durasi hidup seseorang. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:01:30}
+Ia mengatakan bahwa Allah bersumpah demi waktu dan makhluk-Nya, dan bahwa umur hidup sejati seseorang adalah antara kelahiran dan kematian; siapa pun yang tidak memperoleh kebaikan pada waktunya akan mengalami kerugian. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:02:00}
 
-## Time among the Arabs
-The Sheikh says that the Arabs used to close their markets near the afternoon prayer, so that the afternoon recalled the end of buying and selling (needs_source: a historical statement not sourced in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:03:30}
+## Waktu dalam kebiasaan Arab
+Sheikh menyebutkan bahwa orang Arab biasa menutup pasar mereka menjelang sore, dan sore hari menandai akhir dari proses jual beli. ⁦(needs_source: تقرير تاريخي لم يُسند في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:03:30}
 
-## The speaker's view: gain and loss in time
-The Sheikh says that trade is either profit or loss, that most people are in loss because time slips away from them, that whoever fears God is blessed in his time, and that he describes time as one of God's soldiers. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:04:00}
-He likens the afternoon to the end of the day, and holds that whoever has not feared God throughout his life will realise his loss at its end. He explains the indefinite form of the word for loss in the sura as meant to magnify it, and gives the example of someone who prayed facing the wrong direction. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:06:00}
-He holds that whoever neglects his qibla in life loses, as the one who prayed facing the wrong direction loses, and that the true qibla is turning toward God through righteous deeds. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:08:00}
-He says that the greatest loss is for a person to waste his life far from sincerity, and that the heart must be cleared of showing off, vanity, pride, malice and envy. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:08:30}
+## Pendapat Sheikh: Laba rugi seiring waktu
+Sheikh berkata bahwa perdagangan adalah untung atau rugi, dan kebanyakan orang mengalami kerugian karena waktu berlalu dari mereka. Siapa pun yang takut kepada Allah, berkah diberikan pada waktunya, dan ia menggambarkan waktu sebagai prajurit dari para prajurit Allah. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:04:00}
+Sheikh menyamakan zaman itu dengan akhir hari dan percaya bahwa siapa pun yang tidak takut kepada Allah sepanjang hidupnya akan menyadari kehilangannya di akhir. Ia menafsirkan ungkapan kata 'kehilangan' yang tidak pasti dalam surah sebagai bentuk pembesaran, dan digunakan untuk menggambarkan seseorang yang melakukan solat menghadap Qibla, bukan Qibla. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:06:00}
+Ia percaya bahwa siapa pun yang melewatkan Kibla dalam hidupnya akan kalah sama seperti kehilangan orang yang melakukan shalatnya di hadapan selain Kibla, dan bahwa Kibla yang benar adalah berbalik kepada Allah melalui perbuatan yang benar. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:08:00}
+Ia mengatakan kehilangan terbesar adalah menyia-nyiakan hidup seseorang dari ketulusan, dan bahwa hati harus bebas dari kemunafikan, kesombongan, kebencian, dan iri hati. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:08:30}
 
-## The weeping man
-The Sheikh tells of a man who used to weep in prayer and be moved by the Qur'an and by gatherings of knowledge, then grew cold. One of the scholars told him that a thief had entered his heart and stolen his faith (needs_source: the anecdote is not sourced in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:09:30}
+## Pelajaran tentang pria yang menangis
+Sheikh menceritakan tentang seorang pria yang biasa menangis saat salat dan terpengaruh oleh Al-Qur'an serta pengumpulan ilmu, kemudian menjadi sesekali. Salah satu ulama berkata, 'Seorang pencuri masuk ke dalam hatinya dan mencuri imannya.' ⁦(needs_source: الحكاية لم تُسند في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:09:30}
 
-## The speaker's view: the believer influences and is not influenced
-The Sheikh holds that the believer affects others without changing from his principles, and that a person is in loss except one in whom the four categories the sura names are found. [[passage/quran-103-3|Verse 3 of Sura al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:15:30}
+## Pendapat Sheikh: Mukmin mempengaruhi tetapi tidak terpengaruh
+Sheikh percaya bahwa seorang mukmin memengaruhi orang lain dan tidak berubah dari ketetapannya, dan bahwa seseorang merasa bingung kecuali bagi mereka yang memenuhi empat kategori yang disebutkan dalam Surah. [[passage/quran-103-3|Ayat 3 Surah Al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:15:30}
 
-## The speaker's view: the exception in the sura
-The Sheikh sums up the exception in the sura as those who believe and do righteous deeds, and those who add to these the call to truth and patience in it. He then opens the floor to questions from viewers. [[passage/quran-103-3|Verse 3 of Sura al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:31:30}
+## Pendapat Syekh: Pengecualian dalam surah
+Sheikh merangkum pengecualian dalam surah sebagai orang-orang yang beriman dan beramal benar, serta mereka yang berkumpul untuk memanggil kebenaran dan kesabaran di dalamnya, lalu membuka pintu pertanyaan bagi para penonton. [[passage/quran-103-3|Ayat 3 Surah Al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:31:30}
 
-## A question on the exception
-A viewer asks about the exception in the verse, and whether the four described are the only way. The Sheikh answers that these descriptions are sufficient and complete. [[passage/quran-103-3|Verse 3 of Sura al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:42:00}
+## Pertanyaan tentang pengecualian dalam ayat
+Seorang penonton bertanya tentang pengecualian dalam bait tersebut, dan apakah keempat yang disebutkan itu satu-satunya cara, yang dijawab oleh Sheikh bahwa deskripsi-deskripsi tersebut sudah cukup dan komprehensif. [[passage/quran-103-3|Ayat 3 Surah Al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:42:00}
 
-## The speaker's view: comparison with Sura al-Duha
-The Sheikh compares Sura al-Duha, in which gain is mentioned, with Sura al-Asr, in which loss is mentioned, and sees in this a facet of the inimitability of the Qur'an. [[passage/quran-93-1|Verse 1 of Sura al-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:00}
-He lists the commands in Sura al-Duha, such as kindness to the orphan and the beggar and speaking of God's blessings, and holds that a person should set a programme for his life from the age of responsibility. [[passage/quran-93-9|Verse 9 of Sura al-Duha]] [[passage/quran-93-10|Verse 10 of Sura al-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:30}
+## Pendapat Sheikh: Perbandingan dengan Surah Ad-Duha
+Sheikh membandingkan Surah Ad-Duha, yang menyebutkan keuntungan, dengan Surah Al-Asr, yang menyebutkan kerugian, dan melihat hal ini sebagai salah satu aspek dari sifat ajaib Al-Quran. [[passage/quran-93-1|Ayat 1 Surah Ad-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:00}
+Sheikh menyebutkan perintah yang disebutkan dalam Surah Ad-Duha, seperti kebaikan kepada anak yatim dan pengemis, serta berbicara tentang berkah, dan percaya bahwa seseorang harus menetapkan rencana hidup sejak mencapai kewajiban tersebut. [[passage/quran-93-9|Ayat 9 Surah Ad-Duha]] [[passage/quran-93-10|Ayat 10 Surah Ad-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:30}
 
-## The speaker's view: forenoon light and the end of life
-The Sheikh holds that the forenoon is the dawning of the light of faith in the heart, and that the afternoon recalls the end of life. He explains that God swears by His creatures to remind us of His blessings and of the need to make use of them. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:41:00}
+## Pendapat Sheikh: Dua adalah cahaya iman, dan sore adalah akhir dari kehidupan
+Sheikh percaya bahwa fajar adalah cahaya dari cahaya iman di hati, dan bahwa era itu mengingatkan kita akan akhir kehidupan. Ia menjelaskan bahwa Allah bersumpah demi makhluk-Nya untuk mengingatkan kita akan berkat-Nya dan perlunya memanfaatkannya. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:41:00}
 
-## The speaker's view: the lasting life and hope
-The Sheikh holds that real life is the eternal life of the hereafter, and that whoever is among the four categories has the door of mercy and hope opened to him. He cites a saying about the bliss God prepared for the people of Paradise, without naming its narrator in the recording (needs_source: the saying is unnamed, and its text is not reproduced here). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:43:30}
+## Pendapat Sheikh: Kehidupan abadi dan harapan
+Sheikh percaya bahwa kehidupan sejati adalah kehidupan abadi akhirat, dan bahwa siapa pun yang termasuk dalam empat kategori tersebut akan diberikan rahmat dan harapan. Ia mengutip sebuah hadits yang menggambarkan kebahagiaan yang telah Allah siapkan untuk umat Surga, tanpa menyebutkan naratornya dalam catatan ⁦(needs_source: الحديث غير مسمّى، ولم يُنقل نصه هنا)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:43:30}
 
-## The speaker's view: glimpses of the sura
-The Sheikh says that the sura passes judgement of loss without naming its cause, because its forms vary from one person to another, while it names the causes of gain: faith, righteous deeds, the call to truth and patience. He holds that naming these causes opens the door of mercy. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:44:30}
+## Pendapat Sheikh: Sekilas dari Surah
+Sheikh mengatakan bahwa surah menilai kerugian tanpa menyebutkan penyebabnya, karena bentuknya berbeda dari orang ke orang, sementara surah menyebutkan penyebab keuntungan: iman, perbuatan benar, panggilan kepada kebenaran, dan kesabaran. Ia percaya bahwa menyebutkan alasan-alasan ini membuka pintu bagi belas kasihan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:44:30}

@@ -2,35 +2,39 @@
 id: concept/kazm-al-ghayz
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kazm-al-ghayz.md}
 ---
-## Summary
-Sheikh Omar Abdelkafy holds that restraining anger is a deed of great standing with God, and that anger that is not restrained can ruin homes and sever a son's bond with his father. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:00:00}
-He holds that pardon is the fruit of restraint, and that patience with someone who offends is the real test. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:16:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:19:30}
+## Ringkasan
+Sheikh Omar Abdul Kafi menjelaskan bahwa menahan amarah adalah tindakan yang sangat penting di hadapan Tuhan, dan kemarahan yang tidak ditekan dapat menghancurkan rumah tangga serta memutuskan ikatan antara anak dan ayahnya. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:00:00}
+Ia percaya bahwa pengampunan adalah buah dari pengendalian diri, dan bahwa kesabaran terhadap mereka yang berbuat salah adalah tempat ujian yang sebenarnya. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:16:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:19:30}
 
-## The speaker's view: restraining anger is a great deed
-He holds that restraining anger is a deed of great standing with God, that Islam takes account of the human self before someone who provokes it with heavy jesting, and that anger not restrained can ruin homes and sever a son's bond with his father. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:00:00}
-He begins with mercy toward the one who errs. He says that every person makes mistakes, that the Prophet alone is protected from error, and that restraining anger calls for covering the faults of the one who errs. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:01:30}
+## Pendapat Sheikh: Menekan amarah adalah tindakan yang hebat
+Sheikh menjelaskan bahwa menahan amarah adalah tindakan yang sangat penting di hadapan Tuhan, dan bahwa Islam menganggap jiwa manusia di hadapan mereka yang memprovokasi dengan foreplay yang berat, lalu dimulai dengan belas kasih kepada pelaku kesalahan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:00:00}
+Disebutkan bahwa setiap orang membuat kesalahan, bahwa hanya Nabi yang tak pernah salah, dan bahwa menahan amarah membutuhkan penyembunyian kesalahan pelaku kesalahan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:01:30}
 
-## Restraint toward someone beneath you
-He advises the person whom someone lower than him at work or at home has angered not to rush into punishment or dismissal, but to remember God's power over him, so that he keeps his dignity and rises above revenge. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:06:00}
+## Mengendalikan kemarahan terhadap mereka yang di bawahmu
+Sheikh menasihati mereka yang mengganggu mereka yang lebih rendah darinya di tempat kerja atau di rumah untuk tidak terburu-buru menghina atau menolak, dan mengingat kuasa Tuhan atas dirinya, agar ia menjaga kehormatannya dan bangkit di atas balas dendam. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:06:00}
 
-## The speaker's view: pardon as the fruit of restraint
-He says that restraining anger leads to pardon and then to kindness, that modesty and loftiness of soul are among the causes of restraint, and that whoever does good to someone guards himself against that person's harm through his kindness. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:16:30}
+## Pendapat Sheikh: Pengampunan adalah buah dari penindasan
+Sheikh mengatakan bahwa menahan amarah akan membawa pada pengampunan yang diikuti oleh kebaikan, dan bahwa di antara penyebab pengendalian diri adalah kerendahan hati dan pengangkatan diri. Ia percaya bahwa siapa pun yang berbuat baik kepada seseorang menghindari kejahatannya dengan bersikap baik kepadanya. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:16:30}
 
-## The speaker's view: anger and health
-He warns that nervous tension, high blood pressure and heart disease result from anger, says that many patients in intensive care units suffered in this way, and holds that anger that is not restrained harms health (needs_source: the medical claim is unsourced). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:14:30}
+## Pendapat Sheikh: Kemarahan dan dampaknya terhadap kesehatan
+Sheikh memperingatkan bahwa ketegangan saraf, tekanan darah tinggi, dan penyakit jantung disebabkan oleh kemarahan, dengan menyebutkan bahwa banyak pasien di unit perawatan intensif telah mengalami hal ini, dan percaya bahwa kemarahan yang tidak terkendali merugikan kesehatan ⁦(needs_source: الادعاء الطبي دون مصدر)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:14:30}
 
-## In the moment of anger
-At the moment of anger he recommends changing one's position, performing ablution and praying. He likens this to a student who sets a goal, and holds that a person is honoured by determination and purpose on the way to God. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:36:30}
+## Amarah di saatnya
+Sheikh menyarankan untuk mengubah posisi, melakukan wudhu, dan berdoa saat marah, dengan menyamakan ini dengan seorang murid yang menetapkan tujuan, percaya bahwa seseorang dihormati dengan tekad dan tujuan dalam perjalanan menuju Allah. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:36:30}
 
-## Restraint as patience
-He holds that restraining anger is patience, and points to an occasion when a man is asked about his origin and answers that the matter is one of patience (needs_source: the story is garbled in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:18:00}
-He recounts the story of a young man who insulted another man, and the other man received the insults with patience, saying that he heard them the first time without answering. He adds that forbearance and generosity are signs of good manners, and that moments of crisis are the real place of patience (needs_source: the story is garbled in some of its details). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:19:30}
-He reports that the caliph complained of his wife, describing her as one who washes clothes, cooks and raises the children, and comments that patience with bad character is a way by which Paradise is hoped for (needs_source: the account is garbled). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:23:00}
+## Kesabaran menekan
+Sheikh menjelaskan bahwa menahan amarah adalah kesabaran, dan ia merujuk pada situasi di mana seorang pria ditanya tentang asal-usulnya, yang kemudian ia jawab bahwa masalahnya adalah soal kesabaran ⁦(needs_source: القصة مشوشة في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:18:00}
+Sang Sheikh menceritakan kisah seorang pemuda yang dulu menghina seseorang, dan ia dihina dengan sabar. Pria itu mengatakan ia mendengarnya sejak pertama kali dan tidak menjawab, dan ia berkomentar bahwa kesabaran dan toleransi adalah tanda sastra, dan bahwa saat-saat krisis adalah tempat kesabaran sejati ⁦(needs_source: القصة مشوشة في بعض تفاصيلها)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:19:30}
+Sheikh menyebutkan bahwa Khalifah mengeluh kepada istrinya, menggambarkannya sebagai pencuci pakaian, memasak, dan membesarkan anak-anak, serta berkomentar bahwa kesabaran dalam karakter buruk adalah jalan yang diharapkan untuk Surga ⁦(needs_source: الحكاية مشوشة)⁩. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:23:00}
 
-## Iblis and anger
-He gives a saying attributed to Jesus about Iblis's question of when he can overcome the son of Adam. It says that when the son of Adam is angry he is in Iblis's hand like a ball in the hand of a boy, and that he goes beyond his limits in anger. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:21:30}
+## Setan dan Murka
+Sheikh mengaitkan sebuah pepatah yang dikaitkan dengan Yesus ketika Setan bertanya kapan dia bisa mengendalikan putra Adam, mengatakan bahwa ketika putra Adam marah, dia menjadi seperti bola di tangan seorang anak, dan dia melampaui batasnya saat marah. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:21:30}
 
-## The speaker's view: anger that turns into speech
-He criticises those who vent their anger in backbiting, insults, and calling people foolish and backward. He holds that anger which is not restrained turns into words that wound people and spoil gatherings. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:24:00}
+## Pendapat Sheikh: Kemarahan yang berubah menjadi kata-kata
+Sheikh mengkritik mereka yang melampiaskan kemarahan dengan cacian kasar, hinaan, dan menggambarkan orang sebagai bodoh dan terbelakang, serta percaya bahwa jika amarah tidak ditekan, kemarahan berubah menjadi kata-kata yang menyakiti orang dan merusak kerumunan. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:24:00}
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menyebutkan bahwa Syariah mendorong menahan amarah dan memaafkan orang yang tidak tahu, menjadikan ini sebagai sifat moral para dermawan. Jelas bahwa kemarahan adalah akar kemarahan, tetapi kemarahan tidak muncul di anggota tubuh kecuali dalam kemarahan. {cite:islamenc 114/22461}

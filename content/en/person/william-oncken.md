@@ -2,8 +2,9 @@
 id: person/william-oncken
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High)"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/william-oncken.md}
 ---
-## Summary
-William Oncken — pronounced 'On' in the lesson — the management thinker who set out the 'monkey laws' theory of delegation in the Harvard Business Review; al-Suwaidan recounts that publishers rejected his book until he turned to Ken Blanchard, who wrote the foreword, and the book came out jointly as [[work/one-minute-manager-meets-the-monkey|The One Minute Manager Meets the Monkey]] and spread and made him famous {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:21:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:28:30}.
-See: [[concept/qawanin-al-qurud]].
+## Ringkasan
+William Onken (diucapkan "On" dalam pelajaran) adalah seorang ilmuwan manajemen yang mengusulkan teori "hukum monyet" secara delegasi di Harvard Business Review; Al-Suwaidan menceritakan bahwa penerbit menolak bukunya sampai ia beralih kepada Ken Blanchard, yang menulis pengantar, dan buku tersebut diterbitkan bersama dengan judul tersebut [[work/one-minute-manager-meets-the-monkey|The One Minute Manager Meets the Monkey]] Fandom menyebar dan menjadi terkenal {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:21:30} {cite:assabile-tareq-al-suwaidan administrative-processus-abilities/ep03 00:28:30}.
+Lihat: [[concept/qawanin-al-qurud]].

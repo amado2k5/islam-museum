@@ -2,10 +2,11 @@
 id: person/hassan-al-damistani
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hassan-al-damistani.md}
 ---
 ## Overview
-Hasan ibn Muhammad ibn Ali ibn Khalaf al-Damistani was an Imami scholar, that is, one of the scholars of the Imamiyya. He came from Damistan, one of the villages of Bahrain, moved from there to al-Qatif and died there. The printed text gives his death as 1181 AH, 1767 CE, and gives no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}.
+Hasan ibn Muhammad ibn Ali ibn Khalaf al-Damstani adalah seorang ulama Imami, yang berarti salah satu ulama Imamiyyah. Ia berasal dari Damastan, salah satu desa di Bahrain, dan dari sana pindah ke Qatif, di mana ia meninggal. Teks cetak menyebutkan kematiannya pada tahun 1181 H / 1767 M, tetapi tidak menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}.
 
-## His books
-Al-Zirikli names "Intikhab al-Jayyid min Tanbihat al-Sayyid", in manuscript, on clarifying the narrators of "al-Tahdhib", and a "Diwan shi'r", in manuscript, at Baghdad {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}. The entry in al-A'lam is short and says nothing more.
+## Buku
+Al-Zarkali menyebutnya "Pemilihan Yang Baik dari Pujian Sayyid" dalam sebuah naskah, setelah menjelaskan narator "Al-Tahdib" dan "Diwan Shir" dalam naskah di Baghdad {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 220}. Entri di tag itu singkat dan tidak mengatakan apa-apa lagi.

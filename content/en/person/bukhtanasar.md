@@ -2,19 +2,21 @@
 id: person/bukhtanasar
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bukhtanasar.md}
 ---
-## Overview
-Bukhtanasar, king of Babylon, in the introduction of "Al-Rahiq al-Makhtum". He raided the Arabs at Dhat 'Irq, and at his second raid in 587 BCE the [[person/adnan|Banu Adnan]] scattered into Yemen. He is the one who ruined the lands of the Jews and destroyed their temple in 587 BCE, and took their notables captive to Babylon. {cite:mubarakpuri-raheeq p.28} {cite:qalb-jazirat-al-arab p.230} {cite:rahma-lil-alamin 2/48} {cite:mubarakpuri-raheeq p.40} {cite:qalb-jazirat-al-arab p.151}
 
-## The raid on the Arabs
-The power of [[group/jurhum|Jurhum]] weakened shortly before Bukhtanasar appeared, and the political star of Adnan began to shine on the horizon of Mecca. This is shown by the account of his raid on the Arabs at Dhat 'Irq, for the Arab commander in the battle was not a Jurhumite. {cite:mubarakpuri-raheeq p.28} {cite:qalb-jazirat-al-arab p.230} In his second raid, in 587 BCE, the Banu Adnan scattered into Yemen; the prophet Jeremiah took [[person/maadd-ibn-adnan|Ma'add]] to Syria, and when Bukhtanasar's pressure receded Ma'add returned to Mecca. {cite:mubarakpuri-raheeq p.28} {cite:rahma-lil-alamin 2/48}
+## Ringkasan
+Raja Babilonia Bakhtanesar dalam kata pengantar nektar tersegel: Ia menyerang Arab di Hath Arq, dan selama kampanye keduanya pada tahun 587 SM, Banu tercerai-berai [[person/adnan|Adnan]] Ke Yaman {cite:mubarakpuri-raheeq p.28} {cite:qalb-jazirat-al-arab p.230} {cite:rahma-lil-alamin 2/48}; dialah yang menghancurkan tanah orang Yahudi, menghancurkan bait suci mereka pada tahun 587 SM, dan mengasingkan para tetua mereka ke Babilonia {cite:mubarakpuri-raheeq p.40} {cite:qalb-jazirat-al-arab p.151}.
 
-## The Jews and the Hijaz
-The first wave of the Jews in the Arabian Peninsula was their migration in the time of the Babylonian and Assyrian conquests of Palestine. The pressure on the Jews, the ruin of their lands and the destruction of their temple by Bukhtanasar in 587 BCE, and the capture of their notables to Babylon, led a part of them to leave Palestine for the Hijaz and settle in its northern regions. {cite:mubarakpuri-raheeq p.40} {cite:qalb-jazirat-al-arab p.151} See [[concept/judaism-in-arabia|Judaism in Arabia]].
+## Invasi Arab
+Urutan lemah [[group/jurhum|Kejahatan]] Tepat sebelum kemunculan Bakhtanes, dan bintang politik Adnan mulai bersinar di cakrawala Mekah, seperti yang dibuktikan oleh penaklukan Bakhtanesar atas bangsa Arab yang sama, pemimpin Arab dalam pertempuran itu bukanlah seorang Gerhamian {cite:mubarakpuri-raheeq p.28} {cite:qalb-jazirat-al-arab p.230}. Keluarga Adnan tercerai-berai ke Yaman selama ekspedisi kedua Bukhtaneser pada tahun 587 SM, dan Nabi pergi ke Roma [[person/maadd-ibn-adnan|Siap]] ke Levant. Ketika tekanan Bukhtaneser diangkat, Ma'ad kembali ke Mekah {cite:mubarakpuri-raheeq p.28} {cite:rahma-lil-alamin 2/48}.
 
-## Notes for researchers
-- The report about Jeremiah and Ma'add comes from the author's citation of "Rahma lil-Alamin" alone; the comparison of the Babylonian captivity (587 BCE) with the Arab accounts of the raids has not yet been added.
+## Orang Yahudi dan Hijaz
+Peran pertama orang Yahudi di Semenanjung Arab adalah migrasi mereka selama penaklukan Babilonia dan Asyur di Palestina: Migrasi ini muncul dari tekanan terhadap orang Yahudi, penghancuran tanah mereka, dan penghancuran bait suci mereka oleh Bakht-e-Nesar pada tahun 587 SM, serta pengasingan para tetua mereka ke Babilonia, dengan beberapa dari mereka bermigrasi ke Palestina ke Hejaz dan menetap di wilayah utaranya {cite:mubarakpuri-raheeq p.40} {cite:qalb-jazirat-al-arab p.151}. lihat [[concept/judaism-in-arabia|Yudaisme di Semenanjung Arab]].
 
-## For young visitors
-Bukhtanasar was the old king of Babylon. He destroyed Jerusalem and enslaved the Jews. The reports say that he also raided the Arabs, and many of them fled to Yemen.
+## Catatan untuk Peneliti
+Laporan Barmia dan Ma'ad yang diceritakan oleh penulis tentang 'Rahmat kepada Dunia' saja; perbandingan antara sejarah penawanan Babilonia (587 SM) dan penaklukan Arab menurut Akhbaris belum ditambahkan.
+
+## Untuk pengunjung muda
+Bakhtaneser, raja Babilonia kuno, menghancurkan Yerusalem dan menangkap orang Yahudi. Catatan menyebutkan bahwa ia juga menyerang orang Arab, banyak di antaranya melarikan diri ke Yaman.

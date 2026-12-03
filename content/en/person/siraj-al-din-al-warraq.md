@@ -2,13 +2,14 @@
 id: person/siraj-al-din-al-warraq
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/siraj-al-din-al-warraq.md}
 ---
 ## Overview
-Umar ibn Muhammad ibn Hasan, Abu Hafs, Siraj al-Din al-Warraq, is called by al-Zirikli the poet of Egypt in his age. He gives his birth as 615 AH, 1219 CE, and his death as 695 AH, 1296 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 63}.
+Umar ibn Muhammad ibn Hasan, Abu Hafs, Siraj al-Din al-Warraq, dijuluki oleh al-Zarkali sebagai penyair Mesir pada zamannya. Kelahirannya diumumkan pada tahun 615 H, 1219 M, dan kematiannya pada 695 H, 1296 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 63}.
 
 ## Life
-He served as secretary to the governor of Egypt, the emir Yusuf ibn Sabasalar, and died in Cairo {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 63}.
+Ia menjabat sebagai sekretaris penguasa Mesir, Pangeran Yusuf bin Sabsaler, dan meninggal di Kairo {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 63}.
 
-## His works
-Al-Zirikli says he left a large diwan of poetry in seven volumes, from which al-Safadi made the selection Lum' al-Siraj, in manuscript. He also composed Nazm Durrat al-Ghawwas, in manuscript, and a commentary on it, in manuscript, held among the endowment libraries of Baghdad {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 63}.
+## Karya-karyanya
+Al-Zarqali mengatakan ia meninggalkan koleksi puisi besar dalam tujuh jilid, yang dipilih Al-Safadi dari buku "Lam al-Sarraj" dalam sebuah manuskrip. Ia juga menulis "Nizam Durat al-Ghawas" dalam sebuah naskah dan mengomentarinya dalam sebuah manuskrip, yang disimpan di antara perpustakaan abadi di Baghdad {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 63}.

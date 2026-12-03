@@ -2,9 +2,10 @@
 id: person/sabit-poet
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sabit-poet.md}
 ---
-## Overview
-Khalil Thabit, Abu Karim, was a Lebanese journalist, one of the ablest writers on foreign politics. Born at Dayr al-Qamar, he graduated from the American school, ran the Sudan press and library at Khartoum, then settled in Cairo as editor-in-chief of al-Muqattam, one of the largest and strongest Arabic newspapers, and headed the committee for publishing the Taymur works, prefacing them with introductory chapters. He died at Beirut under treatment in 1383 AH (1964 CE). {cite:al-aalam v.2 p.316}
+## Ringkasan
+Khalil Thabet, Abu Karim: Jurnalis Lebanon, salah satu penulis kebijakan luar negeri paling brilian. Ia lahir di Deir al-Qamar, lulus dari American School, mengelola Sudan Press dan perpustakaannya di Khartoum, menetap di Kairo sebagai pemimpin redaksi surat kabar Al-Muqattam, salah satu surat kabar Arab terbesar dan paling berpengaruh, serta memimpin komite penerbitan karya Timurid, menerbitkan bab-bab yang memperkenalkan karya-karya tersebut. Ia meninggal di Beirut di sebuah rumah sakit pada tahun 1383 H (1964 M). {cite:al-aalam v.2 p.316}
 
-He translated Masarrat al-Haya from English and had no bent for original writing. {cite:al-aalam v.2 p.316}
+Ia menerjemahkan dari bahasa Inggris 'The Pleasures of Life,' dan tidak tertarik pada menulis. {cite:al-aalam v.2 p.316}

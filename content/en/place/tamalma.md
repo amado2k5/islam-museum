@@ -2,13 +2,14 @@
 id: place/tamalma
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/tamalma.md}
 ---
 ## Overview
-Tamalma is a small town in the land of Kawar, fourteen stages east of the city of Kuku. It is populous and has no wall; it stands on a small but strong hill, ringed with cliffs on all sides. It has palms and livestock, and its people drink from wells whose water lies deep below the surface. {cite:nuzhat-al-mushtaq-2002 p. 29}
+Tamalma adalah sebuah kota kecil di tanah Kawar, terletak empat belas anak tangga di sebelah timur kota Koko. Kota ini padat penduduk dan tidak memiliki tembok lengkap; kota ini terletak di atas bukit kecil namun kuat, dikelilingi oleh lereng-lereng di semua sisinya. Kota ini berisi pohon palem dan ternak, dan penduduknya minum dari sumur yang airnya berada jauh di bawah permukaan. {cite:nuzhat-al-mushtaq-2002 p. 29}
 
-## Alum
-It has an alum mine of no great quality; they sell it in Kawar, and merchants mix it with good alum and carry it in all directions. {cite:nuzhat-al-mushtaq-2002 p. 29}
+## Saya menyalahkan
+Ada tambang alum yang kualitasnya tidak tinggi; mereka menjualnya di Kawar, dan para pedagang mencampurnya dengan alum yang baik lalu membawanya ke segala arah. {cite:nuzhat-al-mushtaq-2002 p. 29}
 
-## Neighbours
-From the city of Kuku to the city of Ghana is a month and a half. {cite:nuzhat-al-mushtaq-2002 p. 29} The land of Kawar lies in the bed of a valley that comes from the south and runs north, and its towns include Qasr Umm Isa, Inklas and Tilmila. {cite:nuzhat-al-mushtaq-2002 p. 117} {cite:nuzhat-al-mushtaq-2002 p. 118}
+## Tetangga
+Dari Coco City ke Ghana City memakan waktu satu setengah bulan. {cite:nuzhat-al-mushtaq-2002 p. 29} Tanah Kuwar terletak di sepanjang Lembah Yanbu di selatan dan membentang ke utara, dengan kotanya meliputi Qasr um Issa, Inglas, dan Telmila. {cite:nuzhat-al-mushtaq-2002 p. 117} {cite:nuzhat-al-mushtaq-2002 p. 118}

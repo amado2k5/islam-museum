@@ -2,9 +2,10 @@
 id: person/al-tasuli-ibrahim-ibn-abd-al-rahman
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-tasuli-ibrahim-ibn-abd-al-rahman.md}
 ---
-## Overview
-Ibrahim ibn Abd al-Rahman ibn Abi Bakr al-Tasuli al-Maghribi al-Maliki, a Maliki jurist from the Maghrib, known as Ibn Abi Yahya. He died around 749 AH (1348 CE). {cite:mawsuat-a3lam-ulama-adaba p.466}
+## Ringkasan
+Ibrahim ibn Abd al-Rahman ibn Abi Bakr al-Tasawli al-Maghribi al-Maliki adalah seorang ahli hukum Maliki dari Maroko, yang dikenal sebagai Ibn Abi Yahya. Ia meninggal sekitar tahun 749 H (1348 M). {cite:mawsuat-a3lam-ulama-adaba p.466}
 
-The year of death is approximate; his detailed biography needs an additional source.
+Tahun kematiannya diperkirakan, dan biografi rincinya memerlukan sumber tambahan.

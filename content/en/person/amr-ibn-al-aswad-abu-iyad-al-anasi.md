@@ -1,14 +1,14 @@
 ---
 id: person/amr-ibn-al-aswad-abu-iyad-al-anasi
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/person/amr-ibn-al-aswad-abu-iyad-al-anasi.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amr-ibn-al-aswad-abu-iyad-al-anasi.md}
 ---
-## Summary
-Amr ibn al-Aswad Abu Iyad al-Anasi, also called al-Hamdani, from Damascus, a successor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
-He recounted excerpts from Amr ibn Mas'ud, Mu'adh ibn Jabal, Ubada ibn al-Samit, Abd Allah ibn Amr ibn al-As, Abu Hurayra, and Aïcha. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
-Mujahid, Khalid ibn Ma'dan, and Shurayh ibn Ubayd recounted from him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
+## Ringkasan
+Amr ibn al-Aswad Abu Iyad al-Ansi, yang juga dikenal sebagai al-Hamdani, berasal dari Damaskus dan menggantikannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
+Ia meninjau kutipan dari Amr ibn Mas'ud, Mu'adh ibn Jabal, Ubadah ibn al-Sumayt, Abdullah ibn Amr ibn al-As, Abu Huraira, dan Aisha. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
+Mujahid, Khalid ibn Ma'adin, dan Sharif ibn Ubaid menceritakan darinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519}
 
-## What scholars said about him
-Ibn Hibban described him as a cultivator and ascetic of Syria, Ibn Sa'd described him as trustworthy and of little connection, and Ibn Abd al-Barr declared that scholars agree he was among the trustworthy scholars. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8520}
+## Apa yang dikatakan para sarjana tentang dirinya
+Ibn Hibban menggambarkannya sebagai petani dan pertapa di Suriah, sementara Ibn Sa'd menggambarkannya sebagai orang yang dapat dipercaya dan jarang berhubungan keluarga. Ibn Abd al-Barr menyatakan bahwa para ulama sepakat bahwa ia termasuk salah satu ulama yang paling dapat dipercaya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8519} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8520}

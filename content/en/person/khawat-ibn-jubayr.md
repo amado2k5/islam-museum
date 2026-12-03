@@ -2,10 +2,11 @@
 id: person/khawat-ibn-jubayr
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/khawat-ibn-jubayr.md}
 ---
 ## Overview
-Khawwat ibn Jubayr ibn al-Nu'man ibn Umayya al-Ansari al-Awsi, brother of 'Abdallah ibn Jubayr, the Badr veteran and commander of the archers; his kunya was Abu Salih — some say Abu 'Abdallah. In the Jahiliyya he was the keeper of Dhat al-Nahyayn, then he embraced Islam and excelled. {cite:siyar-alam-nubala-ideas-house p.1639}
+Khuwah ibn Jubayr ibn al-Nu'man ibn Umayyah al-Ansari al-'Ussi, saudara Abdullah ibn Jubayr, pejuang tua di Badr dan komandan pemanah; namanya Abu Salih—dan beberapa orang mengatakan dia Abu Abdullah. Pada era pra-Islam, dia adalah penjaga Dhath al-Nahyan, kemudian memeluk Islam dan unggul. {cite:siyar-alam-nubala-ideas-house p.1639}
 
-## Badr and death
-He set out for Badr but at al-Rawha a stone's edge struck and broke his leg; the Messenger of God sent him back to Medina yet allotted him his share and reward, so he counted as one who had attended. He died in Medina in 40 AH aged seventy-four; he dyed his hair and was a stocky man. {cite:siyar-alam-nubala-ideas-house p.1639}
+## Badr dan Kematian
+Ia berangkat ke Badr, tetapi di Al-Rawha, ia terkena batu dan kakinya patah; Rasul Allah membawanya kembali ke Kota Perawan, tetapi memberinya bagian dan ganjaran, sehingga ia dianggap sebagai pembicara. Ia meninggal di Madinah pada tahun 40 H pada usia tujuh puluh empat tahun; ia mewarnai rambutnya dan merupakan pria bertubuh besar. {cite:siyar-alam-nubala-ideas-house p.1639}

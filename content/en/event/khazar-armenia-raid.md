@@ -2,11 +2,12 @@
 id: event/khazar-armenia-raid
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/khazar-armenia-raid.md}
 ---
-## Overview
-In 183 AH the Khazars rose against Armenia, attacked the Muslims, shed blood and took more than a hundred thousand captive. {cite:tarikh-khulafa-minhaj-1434 p.461}
+## Ringkasan
+Pada tahun 183 H, Khazar memberontak melawan Armenia, mengalahkan Muslim, menumpahkan darah, dan memikat lebih dari seratus ribu orang. {cite:tarikh-khulafa-minhaj-1434 p.461}
 
-Al-Suyuti describes what happened as a great matter of which no like had been heard before. {cite:tarikh-khulafa-minhaj-1434 p.461}
+Al-Suyuti menggambarkan apa yang terjadi sebagai peristiwa besar yang belum pernah terjadi sebelumnya. {cite:tarikh-khulafa-minhaj-1434 p.461}
 
-The Gregorian date (around 798 CE) is derived.
+Tanggal dalam bahasa Gregorian berasal dari (sekitar tahun 798 M).

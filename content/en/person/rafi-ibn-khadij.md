@@ -2,20 +2,24 @@
 id: person/rafi-ibn-khadij
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rafi-ibn-khadij.md}
 ---
 
-## Summary
-[[person/rafi-ibn-khadij|Rafi' ibn Khadij]] ibn Rafi' al-Ansari al-Awsi, Abu Abdullah or Abu Khadij; his mother Halima bint Mas'ud of Banu Bayada {cite:ibn-hajar-isaba p. 446}.
+## Ringkasan
+[[person/rafi-ibn-khadij|Rafi' bin Khadij]] ibn Rafi' al-Ansari al-Awsi, Abu Abdullah atau Abu Khadij, dan ibunya adalah Halima bint Mas'ud dari Banu Bayadah {cite:ibn-hajar-isaba p.446}.
 
-## Badr and Uhud
-He was presented to the Prophet on the day of [[event/battle-of-badr|Badr]] and judged too young; he passed him on the day of [[event/battle-of-uhud|Uhud]], went out, and witnessed what followed {cite:ibn-hajar-isaba p. 446}. He was his people's arif (leader) in Medina {cite:ibn-hajar-isaba p. 446}.
+## Badr dan Uhud
+Sebuah tawaran kepada nabi suatu hari nanti [[event/battle-of-badr|Badr]] Jadi dia merendahkannya dan mengizinkannya pada hari itu [[event/battle-of-uhud|Minggu]] Jadi dia pergi bersama dan menyaksikan apa yang terjadi setelahnya {cite:ibn-hajar-isaba p.446}. Dia adalah kopral bagi rakyatnya di kota. {cite:ibn-hajar-isaba p.446}.
 
-## Narration
-He related from the Prophet and from his uncle Zuhayr ibn Rafi'; from him related his son Abd al-Rahman, his grandson Abaya ibn Rifa'a, al-Sa'ib ibn Yazid, Mahmud ibn Labid, Sa'id ibn al-Musayyab, Nafi' ibn Jubayr, Abu Salama ibn Abd al-Rahman and Sulayman ibn Yasar {cite:ibn-hajar-isaba p. 446}.
+## The Novel
+Ia menceritakan dari Nabi dan pamannya Zuhair ibn Rafi', dan dari beliau adalah putranya Abd al-Rahman, cucunya Ubayyah ibn Rifa'ah, Al-Sa'ib ibn Yazid, Mahmoud ibn Labid, Sa'id ibn Al-Musayyib, Nafi' ibn Jubayr, Abu Salamah ibn Abd al-Rahman, dan Sulayman ibn Yasar. {cite:ibn-hajar-isaba p.446}.
 
-## His wound
-Ibn Shahin's account relates that an arrow struck him on the day of Uhud; the Prophet told him: "if you wish I will draw the arrow, leave the fevered mark, and bear witness on resurrection day that you are a martyr" — and afterwards the wound relapsed and he died of it. Ibn Hajar credits the narrator's saying this was in Uthman's caliphate, says the correct dating is Mu'awiya's caliphate, and allows there may have been a span between the wound's relapse and death {cite:ibn-hajar-isaba p. 446}.
+## Sakiti dia
+Narasi Ibn Shaheen diceritakan bahwa ia terkena panah pada hari Uhud, dan Nabi berkata kepadanya: "Jika engkau ingin, saya boleh mengambil panah dan meninggalkan beludrunya, dan saya akan memberi kesaksian untukmu pada Hari Kebangkitan bahwa engkau adalah seorang syahid." Kemudian luka itu sembuh dan ia meninggal karenanya. Ibn Hajar mengoreksi pernyataan narator bahwa ini terjadi pada masa khalifah Uthman, dan mengatakan pandangan yang benar adalah bahwa itu adalah kekhalifahan Muawiyah, dan mungkin ada periode antara luka dan kematian {cite:ibn-hajar-isaba p.446}.
 
-## His death
-He dwelt in [[place/medina|Medina]] until his wound relapsed at the start of year 74 AH and he died at eighty-six — so said al-Waqidi {cite:ibn-hajar-isaba p. 446}. Ibn Hajar answers: it is established that Ibn Umar prayed over him, and at the start of 74 AH Ibn Umar was in Mecca after Ibn al-Zubayr's killing — so perhaps Rafi' lived on until Ibn Umar reached Medina, or he died within year 73 AH before Ibn Umar's hajj {cite:ibn-hajar-isaba p. 446}. Yahya ibn Bukayr said he died at the start of year 73 AH; Bukhari said he died in Mu'awiya's time — the view Ibn Hajar relies on — and Ibn Qani' dated it year 59 AH {cite:ibn-hajar-isaba p. 446}.
+## Kematiannya
+menyelesaikan [[place/medina|Kota]] Hingga operasinya dibatalkan pada tahun pertama 74 H, dan ia meninggal pada usia delapan puluh enam tahun, seperti yang dikatakan Al-Waqidi {cite:ibn-hajar-isaba p.446}. Ibn Hajar menjawab bahwa telah ditetapkan bahwa Ibn Umar memimpin shalat untuknya, dan bahwa Ibn Umar berada di Mekah pada awal tahun 74 H setelah pembunuhan Ibn al-Zubayr. Mungkin Rafi' tertunda sampai Ibn Umar tiba di Madinah, atau meninggal pada tahun 73 H sebelum Ibn Umar melaksanakan Haji. {cite:ibn-hajar-isaba p.446}. Yahya ibn Bukayr berkata: Ia meninggal pada awal tahun 73 H. Al-Bukhari berkata: Ia meninggal pada masa Muawiyah, dan ia adalah sumber yang dapat dipercaya menurut Ibn Hajar. Ibn Qani' mencatatnya pada tahun 59 H {cite:ibn-hajar-isaba p.446}.
+
+## In the Encyclopedia of Islamic Content
+Kartu itu menyatakan bahwa ia adalah seorang Ansari dari Awsi, yang dipersembahkan kepada Nabi pada hari Badr dan ia merendahkannya, dan ia diberi izin untuk Uhud sehingga ia menyaksikannya dan apa yang terjadi setelahnya. Ia memiliki narasi, dan kematiannya bertanggal 74 {cite:islamenc 108/10170}.

@@ -2,19 +2,20 @@
 id: event/abu-dharr-lags-behind-on-the-march
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abu-dharr-lags-behind-on-the-march.md}
 ---
-## Summary
-Man after man fell behind the Prophet on the march, and he would say: leave him; if there is good in him, God will bring him up to you. Then Abu Dharr was reported to have fallen behind, his camel slowing him, so he took his baggage on his back and set out on foot following the Prophet's tracks. When a watcher saw him the Prophet said: let it be Abu Dharr; and it was he. The Prophet prayed for him and said that he walks alone, dies alone and is raised alone. {cite:ibn-hisham-saqqa 4/167}
+## Ringkasan
+Dia terus mengikuti Nabi, orang demi manusia, berkata, 'Tinggalkan dia; jika ada kebaikan dalam dirinya, Allah akan bergabung dengannya.' Dikatakan bahwa Abu Dharr tertinggal dan untanya terlambat. Dia membawa barang-barangnya di punggung dan keluar mengikuti jejak Nabi. Ketika seorang pengawas melihatnya, Nabi berkata: Jadilah Abu Dharr. Ketika kamu merenungnya, itu adalah dia. Nabi memanggilnya dan berkata dia akan berjalan sendirian, mati sendirian, dan bangkit sendirian. {cite:ibn-hisham-saqqa 4/167}
 
-## The account
-The Prophet went on marching and man after man fell behind; they would say: Messenger of God, so-and-so has fallen behind, and he would answer: leave him — if there is good in him God will bring him up to you, and if not, God has relieved you of him. {cite:ibn-hisham-saqqa 4/167}
+## The Novel
+Nabi terus berjalan, dan pria itu mengikutinya, berkata: Wahai Rasulullah, si anu telah tertinggal. Dia berkata: Tinggalkan dia, karena jika ada kebaikan dalam dirinya, Allah akan bergabung dengannya denganmu, dan jika tidak ada, maka Allah telah membebaskanmu darinya. {cite:ibn-hisham-saqqa 4/167}
 
-Until it was said: Abu Dharr has fallen behind, his camel slowing him; he said: leave him. Abu Dharr blamed his camel, and when it kept slowing he took his baggage, carried it on his back and set out on foot following the Prophet's tracks. {cite:ibn-hisham-saqqa 4/167}
+Bahkan dikatakan demikian: Abu Dharr tertinggal dan memperlambat untanya; dia berkata: Tinggalkan dia dan salahkan Abu Dharr atas untanya. Ketika dia menunda, dia mengambil barang-barangnya, menggendongnya di punggung, dan keluar mengikuti jejak Nabi dengan berjalan kaki. {cite:ibn-hisham-saqqa 4/167}
 
-A watcher of the Muslims looked and said: this man is walking the road alone; the Prophet said: let it be Abu Dharr. When the people looked closely they said: by God, it is Abu Dharr. {cite:ibn-hisham-saqqa 4/167}
+Seorang pengamat Muslim melihat dan berkata: Orang ini berjalan sendirian di jalan; Nabi berkata: Jadilah Abu Dharr. Ketika orang-orang memandangnya, mereka berkata: Demi Allah, dia adalah Abu Dharr. {cite:ibn-hisham-saqqa 4/167}
 
-The Prophet prayed mercy for him and said that he walks alone, dies alone and is raised alone. {cite:ibn-hisham-saqqa 4/167}
+Nabi berdoa memohon belas kasihan untuknya dan berkata bahwa dia berjalan sendirian, mati sendirian, dan bangkit sendirian. {cite:ibn-hisham-saqqa 4/167}
 
 ## Markers of weakness and doubt
-- The phrase "let it be Abu Dharr" is an imperative in form but a prayer in meaning, according to the editors' footnote (note on p. 167).
+- Frasa "Be Abu Dharr" diucapkan sebagai perintah dan berarti permohonan menurut catatan kaki para editor (catatan kaki hlm. 167).

@@ -2,10 +2,12 @@
 id: source/khudari-umayyad-state
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/khudari-umayyad-state.md}
 ---
-## Overview
-Muhadarat fi Tarikh al-Umam al-Islamiyya (The Umayyad State) by al-Khudari, Dar al-Arqam bin Abi al-Arqam, Beirut. A collection of lectures given by Muhammad Bey al-Khudari to students of the Egyptian University on the history of Islamic peoples, gathered in a single book and edited by Shaykh Muhammad al-Uthmani. The part on the Umayyad state covers the period from Mu'awiya ibn Abi Sufyan to Marwan ibn Muhammad. Secondary source, book, in Arabic.
+
+## Ikhtisar
+"Kuliah tentang Sejarah Bangsa-Bangsa Islam (Negara Umayyah)" — Al-Khudari, Perusahaan Percetakan, Penerbitan, dan Distribusi Dar Al-Arqam Dar Al-Arqam Beirut. Sumber sekunder — buku — dalam bahasa Arab. Kuliah yang disampaikan oleh Muhammad Bey Al-Khudari kepada mahasiswa Universitas Mesir tentang sejarah bangsa-bangsa Islam, dikumpulkan dalam satu buku, disunting oleh Sheikh Muhammad Al-Othmani. Mencakup bagian tentang negara Umayyah dari Muawiya ibn Abi Sufyan hingga Marwan ibn Muhammad.
 
 ## Reliance on it
-This source is cited in 39 museum records.
+Sumber ini dikutip dalam 39 catatan museum.

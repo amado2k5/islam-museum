@@ -2,17 +2,18 @@
 id: event/badawi-craig-debate-1997
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/badawi-craig-debate-1997.md}
 ---
-## Summary
-The 1997 debate between Jamal Badawi and William Lane Craig on 'The Concept of God in Islam and Christianity'. {cite:reasonablefaith-concept-of-god-debate}
+## Ringkasan
+Perdebatan tahun 1997 antara Jamal Badawi dan William Lynn Craig dalam "The Concept of God in Islam and Christianity." {cite:reasonablefaith-concept-of-god-debate}
 
-## The line of the debate
-Tawhid against Trinity: Badawi reduces the concept of persons to a violation of rational and scriptural unicity, Craig argues the Trinity's philosophical coherence. Recording and transcript are published and circulating.
+## Garis Debat
+The Monotheism Corresponding to the Trinity: Seorang Badui mengaitkan konsep pribadi dengan kontradiksi dengan monoteisme rasional dan transmisi, sementara Craig berargumen untuk konsistensi filosofis Tritunggal. Registrasi dan Transkripsi dipublikasikan dan disebarkan.
 
 ## The exchange — what each side said
-- **Badawi**: Sunni Tawhid is simple, not composite — God is one in essence and attributes, and God's unity admits no division into persons; he pressed the rational difficulty (how is one three?) and the doctrine's later accretion onto Hebrew monotheism.
-- **Craig**: defended the Trinity's philosophical coherence — a person is not a partial god but a full subsistence of the divine essence — and ran his standard cosmological case for a personal creator.
-- **Badawi (rebuttal)**: sharpened the dilemma: if the persons are fully divine they are three gods; if partial, not God; and argued Mosaic and Qur'anic revelation alike stand on pure unicity.
-- **Craig (rebuttal)**: held that the Trinity is revealed, not a product of reason alone, and that the philosophical case for a personal creator accommodates tri-unity.
-- **The verdict**: the model academic debate — Craig's mathematically elegant theism against Badawi's Qur'anic simplicity. {cite:reasonablefaith-concept-of-god-debate}
+- **Badawi**: Monoteisme Sunni itu sederhana, bukan kompleks: Allah adalah satu dalam esensi dan sifat, dan kesatuan Allah tidak menerima pembagian entitas; Tritunggal dikaitkan dengan masalah rasional (bagaimana bisa menjadi tiga) dan hubungan doktrinal berikutnya dengan monoteisme Ibrani.
+- **Craig**: Secara filosofis membela konsistensi Tritunggal—konsep Hipotesis bukan Tuhan parsial tetapi penetapan diri yang lengkap, dan menyajikan bukti eksistensial yang sudah dikenal tentang keberadaan pribadi.
+- **Badawi (Tanggapan)**: Memperburuk masalah: jika entitas itu lengkap dalam keilahian, maka mereka adalah tiga dewa, dan jika mereka sebagian, mereka bukan Tuhan; dan dia berargumen bahwa wahyu Musa dan Al-Qur'an didasarkan pada monoteisme murni.
+- **Craig (Tanggapan)**: Ia menegaskan bahwa Tritunggal diwahyukan melalui wahyu, bukan hanya oleh akal, dan bahwa bukti filosofis dari pencetus pribadi menerima Tritunggal.
+- **Bab**: Model Debat Akademik — Argumen Matematis tentang Keanggunan dari Craig versus Kesederhanaan Monoteisme Al-Qur'an dalam Badawi. {cite:reasonablefaith-concept-of-god-debate}

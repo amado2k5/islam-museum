@@ -1,14 +1,15 @@
 ---
 id: concept/adwiya
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/adwiya.md}
 ---
 
 ## Summary
-Adwiya, the plural of dawa, means every substance that affects the constitution of the human body, whether used as a remedy or as a poison. Muslim pharmacology rested on Greek learning and took in Persian, Syriac and Indian names.
+Obat-obatan Jamak dari 'dawa' (obat), yaitu apa pun yang memengaruhi struktur tubuh, baik digunakan sebagai pengobatan maupun racun. Farmasi Islam didasarkan pada pengetahuan Yunani dan mengambil nama dari bahasa Persia, Suryani, dan India.
 
 ## Encyclopaedia of Islam account
-The Encyclopaedia of Islam (2nd ed.), signed H. A. R. Gibb, says that following Greek ideas, Muslim pharmacologists distinguished simple drugs (adwiya mufrada) from compound drugs (adwiya murakkaba), and divided the drugs by origin into vegetable, animal and mineral. Muslim pharmacology depends on Greek learning, from the time the caliph al-Mansur summoned the chief physician of the Jundishapur hospital in 148/765. Galen, Dioscorides, Oribasius and Paul of Aegina reached the Arabs through Syriac translations, which Hunayn b. Ishaq and his circle then rendered into Arabic. Because Dioscorides held that every plant had some medicinal virtue, pharmacological writers also included botanical descriptions. {cite:encyclopaedia-of-islam-2 vol. 1 p. 233}
+Ensiklopedia Islam (edisi kedua, ditandatangani H. A. R. Gibb) mencatat bahwa apoteker Muslim, mengikuti pemikiran Yunani, membedakan antara obat tunggal dan majemuk, membagi obat berdasarkan asalnya menjadi tumbuhan, hewan, dan mineral. Farmasi Islam telah mengandalkan ilmu pengetahuan Yunani sejak Al-Mansur memanggilnya pada tahun 148 H (765 M) sebagai dokter utama rumah sakit Gundisapore. Galen, Dioscorides, Eurybasius, dan Paul si Aegea sampai ke Arab melalui terjemahan Suryani, kemudian Hunayn ibn Ishaq dan murid-muridnya menerjemahkannya ke dalam bahasa Arab. Karena Dioscorides percaya bahwa setiap tanaman memiliki khasiat obat, para penulis Farmasi memasukkan deskripsi botani murni dalam buku mereka. {cite:encyclopaedia-of-islam-2 vol. 1 p. 233}
 
-The Arabic lists of names were swelled by Arabic, Iranian, Greek and Indian terms, which caused serious confusion, and many works were written to fix their meanings. About a hundred Arab authors on materia medica are known from the bibliographies, and about thirty survive. Al-Biruni's al-Saydana fi 'l-tibb, left unfinished with some 720 articles, is the most important synonym work of the East. In Spain the study was stimulated by the revised Dioscorides of the 10th century, and the great compilation of Ibn al-Baytar (d. 646/1248) gathered material from about 150 earlier authors. The article also lists the illustrated herbals and the Spanish and Maghribi writers on simples. {cite:encyclopaedia-of-islam-2 vol. 1 p. 234}
+Nama-nama daftar Arab, Persia, Yunani, dan India menjadi semakin membingungkan, sehingga banyak buku yang didefinisikan untuk mendefinisikan maknanya. Bibliografi mengidentifikasi sekitar seratus karya Arab tentang obat tunggal, di mana sekitar tiga puluh masih ada. Buku sinonim paling terkenal di Timur adalah "Al-Siddina fi al-Tibb" karya Al-Biruni, yang masih merupakan draf belum lengkap dengan sekitar 720 artikel. Di al-Andalus, studi didorong oleh teks revisi Dioscorides pada abad kesepuluh, dan Ibn al-Baytar (wafat 646 H / 1248 M) mengumpulkan materi dari sekitar 150 karya sebelumnya di masjid. Materi tersebut juga menyebutkan buku botani bergambar dan buku obat individual di al-Andalus dan Maghreb. {cite:encyclopaedia-of-islam-2 vol. 1 p. 234}

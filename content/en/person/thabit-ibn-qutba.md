@@ -2,10 +2,11 @@
 id: person/thabit-ibn-qutba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/thabit-ibn-qutba.md}
 ---
 ## Overview
-Thabit ibn Qutba al-Khuza'i. He and his brother Hurayth were with [[person/musa-ibn-abdallah-ibn-khazim|Musa ibn Abd Allah ibn Khazim]] at Termez, and they solicited help from [[person/tarkhun|Tarkhun]]. Their confidence in Musa grew great, and it was said to him: "The name is yours alone, and they are the masters of the army" {cite:futuh-buldan-maarif-1407}.
+Thabit bin Qutbah Al-Khuza'i. Dia dan saudaranya Horatio bersama [[person/musa-ibn-abdallah-ibn-khazim|Musa bin Abdullah bin Khazim]] di Termes, dan mereka meminta bantuan dari [[person/tarkhun|Tarikhon]]. Kepercayaan mereka pada Musa meningkat, dan ia diberitahu: "Nama itu hanya milikmu, dan mereka adalah penguasa pasukan." {cite:futuh-buldan-maarif-1407}.
 
-## Hurayth
-When Hurayth was killed by an arrow, the companions of Musa sought to be rid of Thabit. He joined the people of Hashurra and sought Tarkhun's help. Then Musa besieged Termez with eighty thousand men, and Musa made a night attack on them, and the non-Arabs returned to their lands {cite:futuh-buldan-maarif-1407}.
+## Horaith
+Ketika Horaith terbunuh oleh panah, para sahabat Musa berusaha menyingkirkan itu. Ia bergabung dengan rakyat Hashura dan meminta bantuan Tarkhon. Musa kemudian mengepung Tarmez dengan delapan puluh ribu orang dan melancarkan serangan malam ke mereka, menyebabkan orang non-Arab kembali ke tanah mereka {cite:futuh-buldan-maarif-1407}.

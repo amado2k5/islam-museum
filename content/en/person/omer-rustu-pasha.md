@@ -2,25 +2,26 @@
 id: person/omer-rustu-pasha
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/omer-rustu-pasha.md}
 ---
 
-# Ömer Rüştü Pasha
+# Omar Rushdi Pasha
 
 ## Summary
-Ömer Rüşdü Pasha (1843 – 23 July 1922) was an Ottoman field marshal from Kütahya who served in the army for over half a century. He commanded the Fifth Army at Damascus and the reserve forces in the Greco-Turkish War of 1897, became chief of the general staff, and in 1908 was made the first Minister of War after the new ministry replaced the Seraskerlik; he later sat in the Senate. {cite:wikipedia-omer-rustu-pasha-tr}
+Omar Rushdi Pasha (1843 – 23 Juli 1922) adalah seorang marsekal Ottoman dari Kutahya yang bertugas di tentara selama lebih dari setengah abad. Ia memimpin Tentara Kelima di Levant dan pasukan cadangan dalam perang tahun 1897, menjadi Kepala Staf Umum, dan pada tahun 1908 menjadi Menteri Perang pertama setelah kabinet baru menggantikan korps militer; ia kemudian duduk di Senat. {cite:wikipedia-omer-rustu-pasha-tr}
 
-No English Wikipedia article exists for him; this record rests on the Turkish article and on Wikidata, which agree on his birth in 1843 at Kütahya and his death in 1922 at Istanbul. {cite:wikipedia-omer-rustu-pasha-tr} {cite:wikidata-omer-rustu-pasha}
+Ia tidak memiliki artikel di Wikipedia bahasa Inggris; catatan ini didasarkan pada artikel Turki dan Wikidata yang sepakat bahwa ia lahir pada tahun 1843 di Kütahya dan meninggal pada tahun 1922 di Istanbul. {cite:wikipedia-omer-rustu-pasha-tr} {cite:wikidata-omer-rustu-pasha}
 
 ## Career
-Ömer Rüşdü, whose family was nicknamed Mekkelizâde after an ancestor's long stay in Mecca, entered the War Academy in 1860 and graduated as a staff captain in 1866. He campaigned in Montenegro, Bulgaria, Bosnia and Serbia, became chief of staff of the War College at Edirne in 1884, and after commanding the Tripoli division was promoted field marshal and given the Fifth Army at Damascus for four years. In 1897 he commanded first a division and then the reserve forces of the Alasonya army, earning a gold sword inscribed with the title Gazi. {cite:wikipedia-omer-rustu-pasha-tr}
+Omar Rushdi, yang keluarganya menjulukinya 'Mekah Li Zada' karena lama tinggal salah satu leluhurnya di Mekah, masuk Akademi Militer pada tahun 1860 dan lulus sebagai Kepala Staf pada tahun 1866. Ia bertempur di Montenegro, Bulgaria, Bosnia, dan Serbia, serta menjadi Kepala Staf Sekolah Militer di Edirne pada tahun 1884. Setelah memimpin Divisi Tripoli Al-Gharb, ia dipromosikan menjadi Marsekal dan diberi komando Angkatan Darat Kelima di Levant selama empat tahun. Pada tahun 1897, ia memimpin satu divisi dan kemudian pasukan cadangan Tentara Alasunia, menerima pedang emas yang diukir dengan gelar 'Ghazi'. {cite:wikipedia-omer-rustu-pasha-tr}
 
-## Minister and senator
-He was chief of the general staff in 1903 and again in 1905. When the constitutional revolution of 1908 abolished the Seraskerlik and created the Ministry of War, he became its first minister in Said Halim Pasha's government, though he left at the first cabinet change; he then sat in the Senate and in 1920 in the second Council of the Sultanate, where he voted to accept the Treaty of Sèvres. He died at Istanbul on 23 July 1922 and was buried in Maçka Cemetery. {cite:wikipedia-omer-rustu-pasha-tr}
+## Menteri dan Anggota Terkemuka
+Ia menjadi Kepala Staf Umum pada tahun 1903 dan kemudian kembali pada tahun 1905. Ketika Revolusi Konstitusional 1908 menghapus rezim militer dan mendirikan Kementerian Perang, ia menjadi menteri pertamanya dalam pemerintahan Said Halim Pasha, meskipun ia keluar pada perombakan kabinet pertama; kemudian ia duduk di Senat dan Dewan Kesultanan Kedua pada tahun 1920, di mana ia memilih untuk menerima Perjanjian Sèvres. Ia meninggal di Istanbul pada 23 Juli 1922, dan dimakamkan di Pemakaman Machka. {cite:wikipedia-omer-rustu-pasha-tr}
 
-## Faith
-No consulted source names a religion or school for Ömer Rüşdü Pasha personally: the only article, in Turkish, carries no religion field, and Wikidata records no religion value for him. His family's Mecca nickname is family history, not attestation, so his faith is recorded as unknown in the museum's data. {cite:wikipedia-omer-rustu-pasha-tr} {cite:wikidata-omer-rustu-pasha}
+## Keyakinan
+Tidak ada sumber yang meninjau agama atau sekolah Omar Rushdi Pasha yang menyebutnya secara pribadi: satu-satunya artikel Turki tidak memuat kolom agama, dan Wikidata tidak mencatat nilai agama untuknya. Gelar keluarga keluarganya Mekah adalah sejarah keluarga, bukan sertifikat, sehingga ia mencatat keyakinannya secara anonim dalam data museum. {cite:wikipedia-omer-rustu-pasha-tr} {cite:wikidata-omer-rustu-pasha}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
+- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.

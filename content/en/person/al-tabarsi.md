@@ -2,10 +2,11 @@
 id: person/al-tabarsi
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-tabarsi.md}
 ---
 ## Overview
-Al-Fadl ibn al-Hasan ibn al-Fadl al-Tabarsi, Amin al-Din, Abu Ali, was an Imami (Twelver Shi'i) scholar. Al-Zirikli calls him a meticulous exegete and linguist and one of the eminent Imamis, and says his nisba is to Tabaristan {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 148}. He died in Sabzevar in 548 AH (1153 CE) and was carried to the shrine city of Mashhad of al-Ridha {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 148}. The entry gives no year of birth.
+Al-Fadl ibn al-Hasan ibn al-Fadl al-Tabarsi, Amin al-Din, Abu Ali, adalah seorang ulama Imami (Syiah Dua Belas). Al-Zarkali menggambarkannya sebagai penafsir dan ahli bahasa yang tepat, serta salah satu Imami terkemuka, dan mengatakan bahwa pengangkatannya adalah untuk Tabaristan {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 148}. Ia meninggal di Sabzewar pada tahun 548 H (1153 M) dan dipindahkan ke kota Mashhad, tempat suci Al-Ridhah. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 148}. Entri tersebut tidak menyebutkan tahun lahir.
 
-## His works
-His books include "Majma' al-Bayan fi Tafsir al-Qur'an wa-al-Furqan", printed in two volumes; "Jawami' al-Jami'", also on exegesis and printed; "Taj al-Mawalid"; "Ghunyat al-'Abid"; "Mukhtasar al-Kashshaf"; and "I'lam al-Wara bi-A'lam al-Huda", printed {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 148}.
+## Karya-karyanya
+Buku-bukunya meliputi "Majmat al-Bayan fi Tafsir al-Qur'an wa al-Furqan," dicetak dalam dua volume; "Jawami al-Jami'ah," juga dalam bentuk tafsir dan edisi; "Taj al-Mawalid"; "Ghaniyat al-'Abid"; "Mukhtasar al-Kashshaf"; dan "Islam Kesucian di Dunia Huda", yang diterbitkan {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 148}.

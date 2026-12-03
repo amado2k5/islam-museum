@@ -1,51 +1,55 @@
 ---
 id: practice/adhan
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/adhan.md}
 ---
-## Overview
-The adhan is, in language, an announcement; in the law, the announcement of the time of an obligatory prayer with fixed, transmitted words in a prescribed form. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2006}
+## Ringkasan
+Seruan salat adalah bahasa pengumuman, dan dalam hukum Islam, itu adalah pengumuman waktu shalat wajib dengan istilah yang diketahui dan disampaikan dengan karakteristik tertentu; dikatakan bahwa pengumuman hanya untuk waktu fajar menurut beberapa ahli hukum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2006}
 
-## Iqama and tathwib
-The iqama is the announcement of standing to prayer in fixed words; tathwib is the return to announcing after announcing — the added "prayer is better than sleep" twice in the dawn call by agreement, or the added hay'ala phrases between adhan and iqama per the Hanafis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2006}
+## Tempat tinggal dan penempatan
+Iqamah adalah pengumuman tentang berdiri untuk salat dengan kata-kata yang dikenal dan terkenal; 'al-tiḥwīb' merujuk pada kembali ke pemberitahuan setelah pengumuman, yaitu penambahan 'salat lebih baik daripada tidur' dua kali pada panggilan salat fajar menurut semua ahli hukum, atau penambahan 'Hayya 'ala al-salat, hayyu 'ala al-falah' di antara adhan dan iqamah menurut Hanafi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2006}
 
-## Ruling
-The jurists agree the adhan is one of Islam's distinguishing public rites — if a town's people agreed to abandon it they would be fought — but differ on its ruling: a communal obligation (fard kifaya) for the Hanbalis in residence and the Malikis for town residents, and a Shafi'i view; an emphatic sunna per the Hanafis and the sounder Shafi'i view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2006} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2007}
+## Kebijaksanaan
+Para ahli hukum sepakat bahwa panggilan salat adalah salah satu ciri dan ritual yang tampak dalam Islam, dan jika penduduk sebuah kota setuju untuk meninggalkannya, mereka akan dibunuh. Mereka berbeda pendapat mengenai putusannya: dikatakan bahwa itu adalah kewajiban kolektif, yang merupakan pandangan benar di antara Hanbal di sekolah urban dan Maliki untuk rakyat Mesir, dan juga pendapat para Shafi'i; dan juga dikatakan Sunnah yang dikonfirmasi, yang merupakan pandangan yang disukai menurut Hanafi dan paling benar menurut Shafi'i. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2006} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2007}
 
-## In the Encyclopaedia of Islam
-The Encyclopaedia of Islam, second edition, defines the adhan as a technical term for the call to the divine service of Friday and of the five daily prayers. {cite:encyclopaedia-of-islam-2 vol. 1 p. 206} The entry is short and gives the account of origins, the wording, the points on which the schools and communities differ, and a few related customs, as set out in the following sections.
+## Dalam Ensiklopedia Islam
+Ensiklopedia Islam, Edisi Kedua, mendefinisikan panggilan salat sebagai istilah teknis untuk memanggil salat pada hari Jumat dan selama lima doa harian. {cite:encyclopaedia-of-islam-2 vol. 1 p. 206} Pendahuluan ini singkat dan memberikan asal-usul, bentuk, titik-titik perbedaan antara sekolah dan kelompok, serta beberapa kebiasaan terkait, sebagaimana dijelaskan dalam bagian-bagian berikut.
 
-## Origins in Madina
-According to Muslim tradition, the Prophet, a year or two after the migration to [[place/medina|Madina]], consulted his companions on how to announce the hour of prayer to the faithful. {cite:encyclopaedia-of-islam-2 vol. 1 p. 206} {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Some proposed lighting a fire each time, or blowing a horn, or using a wooden clapper of the kind the Christians of the East then used for the same purpose. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} [[person/abd-allah-ibn-zayd-al-ansari|Abd Allah ibn Zayd]] related that he had seen in a dream a man calling the Muslims to prayer from a mosque roof; [[person/umar-ibn-al-khattab|Umar]] recommended that manner of announcing the prayer, all agreed, and the adhan was introduced by order of the Prophet. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} From then on [[person/bilal-ibn-rabah|Bilal]] called the believers, and the call is still made at prayer times. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
+## Asal Usul di Kota
+Narasi Islam menceritakan bahwa Nabi, setelah migrasinya ke [[place/medina|Kota]] Selama satu atau dua tahun, ia berkonsultasi dengan teman-temannya tentang cara terbaik untuk memberi tahu para mukmin tentang waktu untuk berdoa. {cite:encyclopaedia-of-islam-2 vol. 1 p. 206} {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Beberapa menyarankan menyalakan api setiap kali, meniup terompet, atau menggunakan tongkat untuk dipukul seperti yang digunakan orang Kristen di Timur untuk tujuan ini pada masa itu. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Ia menjadi narator [[person/abd-allah-ibn-zayd-al-ansari|Abdullah bin Zaid]] bahwa ia melihat dalam mimpi seorang pria memanggil Muslim untuk salat dari atap masjid, dan ia memberi nasihat [[person/umar-ibn-al-khattab|usia]] Dengan cara ini, ia diberitahu tentang doa tersebut, dan semua orang setuju, sehingga panggilan doa dikonfirmasi oleh perintah Nabi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Sejak saat itu, ia telah [[person/bilal-ibn-rabah|Bilal]] Ia memanggil para percaya, dan panggilan untuk berdoa masih diangkat saat waktu doa. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
 
-The article adds that the modern scholar Becker finds the historical model of the adhan in Christian worship, and that another scholar, whom the article judges less convincing, finds it in Jewish liturgy. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
+Artikel tersebut menambahkan bahwa peneliti Baker percaya model historis panggilan doa adalah ibadah Kristen, sementara peneliti lain melihat asal-usulnya dari liturgi Yahudi, sebuah pernyataan yang dianggap kurang meyakinkan dalam artikel tersebut. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
 
-## The formulas
-The article gives the adhan of the orthodox Muslim as seven formulas: God is most great; I testify that there is no god but God; I testify that Muhammad is the messenger of God; come to prayer; come to salvation; God is most great; there is no god but God. The sixth repeats the first. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} The first is said four times in succession, or twice according to the Malikis; the others are said twice, except the final phrase, which is said once. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
+## Formula
+Artikel ini menyajikan ajakan shalat tradisional Muslim Sunni dalam tujuh bentuk: Allahu Akbar; Ashhadu anna la ilaha illa Allah; Ashhadu bahwa Muhammad adalah Rasulullah; Hayya 'ala salat; Hayya 'ala al-Falah; Allahu Akbar; La ilaha illallah. Yang keenam adalah pengulangan dari yang pertama. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Yang pertama diucapkan empat kali berturut-turut, atau dua kali menurut Malikis, dan sisanya diucapkan dua kali, kecuali frasa terakhir yang diucapkan sekali. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
 
-The second and third formulas, after being said twice, are said a third time in a louder voice. This repetition, called tardji, is generally held to be recommended by the law; only the Hanafis forbid it. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
+Versi kedua dan ketiga diucapkan lebih keras setelah dua kali keduanya, dan ketiga kalinya. Pengulangan ini, yang disebut pengulangan, umumnya dianggap direkomendasikan dalam hukum Islam, dan hanya Hanafi yang melarangnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
 
-## Dawn and the tathwib
-At the dawn prayer the words "prayer is better than sleep" are added, also said twice. This addition is called tathwib. It is placed between the fifth and sixth formulas, except among the Hanafis, who say it at the end. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
+## Fajar dan Yawtib
+Dalam doa Fajr, frasa "doa lebih baik daripada tidur" ditambahkan dan diucapkan dua kali juga, dan tambahan ini disebut 'al-tathweeb' (penambahan 'al-taṭwīb'). Posisinya berada di antara bentuk kelima dan keenam, kecuali menurut Hanafi, di mana mereka mengucapkannya dalam bentuk yang terakhir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
 
-## Differences among communities
-The adhan of the Shia differs from that of the Sunnis in having an eighth formula, "come to the best work", placed between the fifth and the sixth. The Shia also say the final formula twice. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} The article calls these words a shibboleth of the Shia, and says that when they were heard from the minarets of a country of the other tradition, people knew that its government had become Shii. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
+## Perbedaan antar kelompok
+Seruan shalat Syiah berbeda dengan seruan shalat Sunni dalam bentuk kedelapan, yaitu 'Hayya 'ala khayr al-'amal' (hidup dengan perbuatan terbaik), yang ditempatkan antara kalimat kelima dan keenam, dan Syiah juga mengucapkan versi terakhir dua kali. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Artikel tersebut menggambarkan kata-kata ini sebagai slogan yang membedakan Syiah, dan mengatakan bahwa jika Anda mendengar dari menara sebuah negara dengan cara yang berbeda, orang tahu bahwa pemerintahnya telah menjadi Syiah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
 
-On melody, the article says there is no fixed tune: the adhan may be modulated with any known air, provided the pronunciation of the words is not harmed. It quotes Snouck Hurgronje on Makka, where several airs may be heard at once and the singing of the adhan is a highly developed art. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Among the Hanbalis some doctors allow no melody at all, a position the Wahhabis follow, and the Ibadis likewise do not sing the adhan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
+Mengenai melodi, artikel tersebut menyatakan bahwa tidak ada melodi tetap untuk adhan, dan diperbolehkan mengkomposisinya dengan melodi yang diketahui selama pengucapan kata-kata itu benar. Snook Horkhronje dikutip menggambarkan Mekah, di mana nada-nada berbeda terdengar secara bersamaan, dan menyanyikan adhan di sana dianggap sebagai seni yang sangat bergengsi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Di antara Hanbalis terdapat ulama yang tidak mengizinkan penghinaan, dan Wahhabi mengikuti pendekatan ini, sama seperti Ibadi tidak menyanyikan ajakan shalat. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
 
-## Responding to the call
-Those who hear the adhan repeat its formulas, but in place of the fourth and fifth they say that there is no strength or power but in God. In place of the dawn tathwib they say "thou hast spoken truthfully and rightly". {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} The adhan is followed by formulas of glorification that the law recommends and fixes exactly; they are left out only after the call to the sunset prayer, because the time allowed for that prayer is very short. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
+## Jawaban Muezzin
+Mereka yang mendengar panggilan salat mengulang rumusnya, tetapi alih-alih kalinya keempat dan kelima, mereka berkata, 'Tidak ada kuasa atau kekuatan kecuali dengan Allah,' dan alih-alih bacaan fajar, mereka berkata, 'Engkau telah berkata benar dan membenarkan.' {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Setelah panggilan shalat, ada doa yang memuliakan yang dianjurkan oleh hukum Islam, yang kata-katanya sangat jelas, dan hanya dibacakan setelah panggilan shalat Maghrib, karena waktu yang tersedia untuk shalat itu sangat singkat. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
 
-## Who calls, and other calls
-Every Muslim who prays alone or with others, at home or in the field, should pronounce the adhan aloud, as the law recommends. At mosques a [[concept/muezzin|muadhdhin]] is often appointed to call it. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} The other public prayers, such as those of the two feasts and of the eclipses of sun and moon, have a single formula, "come to the public prayer", which is said to have been in use already in the Prophet's time. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} The prayer in the mosque is immediately preceded by a second call, the [[concept/iqama|iqama]], which contains the same formulas as the adhan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
+## Siapa yang memanggil untuk berdoa, dan panggilan lainnya
+Setiap Muslim yang berdoa sendiri atau bersama orang lain, di rumah atau di padang pasir, harus memanggil adhan dengan lantang sesuai dengan hukum Islam. Di masjid, azan sering digunakan [[concept/muezzin|muezin]] Untuk melakukan ini. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Adapun doa umum lainnya, seperti shalat Idul Fitri, shalat gerhana matahari, dan gerhana bulan, mereka memiliki satu rumus: 'shalat itu komprehensif,' dan dikatakan bahwa doa tersebut digunakan pada masa Nabi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Segera sebelum salat di masjid terdapat undangan kedua yang [[concept/iqama|Akomodasi]], dan bentuknya sama dengan adhan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
 
-## Other uses
-Because the adhan contains the profession of faith, Muslims pronounce it in the right ear of a newborn child shortly after birth, and also in the ear of people believed to be possessed by jinn. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} The article points readers to [[person/al-maqrizi|al-Maqrizi]]'s Khitat for the changes made to the formulas at various times and places since the beginning of Islam. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
+## Penggunaan lain
+Karena panggilan salat mencakup kesaksian, umat Muslim mengucapkannya di telinga kanan bayi baru lahir tak lama setelah lahir, dan di telinga mereka yang mengira jin telah memakainya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207} Artikel tersebut merujuk pada rencana [[person/al-maqrizi|Al-Maqrizi]] Untuk memahami perubahan yang diperkenalkan pada bentuk adhan di berbagai waktu dan tempat sejak awal Islam. {cite:encyclopaedia-of-islam-2 vol. 1 p. 207}
 
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 2)
+## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 2)
 
-The Sheikh says that at the call to come to prayer we say there is no power and no strength save with God, because there are many obstacles on the way to prayer {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:10:00}. He lists among them devils, distractions, the road and transport, work, an important phone call and the stock-market prices {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:10:00}.
+Sheikh berkata bahwa kita berkata pada 'Hayya 'ala al-Salat' (Hayya 'ala al-salat): Tidak ada kekuatan atau kekuatan kecuali dengan Allah, karena ada banyak rintangan di jalan solat {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:10:00}. Di antaranya, ia mencantumkan iblis, pembuat onar, jalan, transportasi, bisnis, panggilan penting, dan harga bursa. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:10:00}.
 
-He holds that at the call to prayer the servant admits his weakness and draws power and strength from God {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:10:30}. He says that the call to success is a call to be among the successful, and that if God were to punish all the people of the earth none would be saved except the people of the mosques (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:10:30}.
+Ia percaya bahwa hamba mengakui kelemahannya dalam panggilan doa dan memperoleh kekuatan serta kekuatan dari Tuhan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:10:30}. Ia mengatakan bahwa panggilan menuju keberhasilan adalah panggilan agar hamba berada di antara yang berhasil, dan jika Allah menghukum seluruh umat bumi, hanya umat masjid yang akan diselamatkan (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:10:30}.
+
+## In the Encyclopedia of Islamic Content
+Kartu tersebut menggambarkan panggilan salat sebagai salah satu ciri dan ritual Islam yang tampak nyata, dan bahwa Ummah telah sepakat tentang legitimasinya dan bahwa itu adalah kewajiban kolektif. Kartu ini mendefinisikannya sebagai pengumuman dimulainya waktu salat dalam istilah yang sudah dikenal. Kartu ini menyebutkan rekomendasi agar pendengar mengatakan apa yang dikatakan muezin kecuali saat ruang perawatan, di mana ia berkata: 'Tidak ada kekuatan atau kekuatan kecuali dengan Allah.' {cite:islamenc 114/22404} {cite:islamenc 114/20772}

@@ -2,15 +2,16 @@
 id: person/kinana-ibn-khuzayma
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kinana-ibn-khuzayma.md}
 ---
 
-## Summary
-Father of al-Nadr, the ancestor of Quraysh; the genealogies of Quraysh, Banu Kinana, Banu Asad ibn Khuzayma and Banu Amr meet at him {cite:mubarakpuri-raheeq p.48} {cite:tarikh-al-tabari}; through his grandson Kinana ibn al-Nadr come the Banu Kinana clans.
+## Ringkasan
+Ayah Al-Nadr, pendahulu Quraisy; ia adalah leluhur Quraisy, Banu Kinan, Banu Asad ibn Khuzaymah, dan Banu Amr {cite:mubarakpuri-raheeq p.48} {cite:tarikh-al-tabari}; Melalui cucunya Kinana ibn al-Nadr, klan-klan Banu Kinana lahir.
 
-## His place in the lineage
-Four great clans of the Hijaz and Najd descend from Kinana ibn Khuzayma: al-Nadr the ancestor of Quraysh, the Banu Kinana, Banu Asad and Banu Amr ibn Kinana — so 'Banu Kinana' names all these tribes in some genealogists' usage {cite:tarikh-al-tabari} {cite:ansab-al-ashraf}.
+## Statusnya dalam garis keturunan
+Empat suku besar dari Hijaz dan Najd berasal dari Kinana ibn Khuzaymah: Al-Nadr, pendahulu Quraisy, Banu Kinana, Banu Asad, dan Banu Amr ibn Kinana — oleh karena itu 'Banu Kinana' menyebutkan semua suku ini dalam penggunaan beberapa ahli silsilah {cite:tarikh-al-tabari} {cite:ansab-al-ashraf}.
 
-## For younger visitors
-Kinana ibn Khuzayma is one of the Prophet's ancestors in the part of the lineage the genealogists agree on, from Adnan down to Abdullah ibn Abd al-Muttalib.
+## Untuk pengunjung muda
+Kinana ibn Khuzaymah adalah salah satu leluhur Nabi dalam bagian yang disepakati oleh para ahli silsilah, dari Adnan hingga Abdullah ibn Abd al-Muttalib.
 

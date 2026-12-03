@@ -2,7 +2,8 @@
 id: place/naples
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/naples.md}
 ---
-## Overview
-Naples (Napoli) is a fine, ancient, populous city with goods and merchandise. Al-Idrisi describes it as famous and as having many markets. He mentions that from it to the harbour of Astaba there is much water, and that between it and the Mountain of Fire there is a distance. {cite:nuzhat-al-mushtaq-2002 p.757}
+## Ringkasan
+Napoli (Napoli) adalah kota yang indah, abadi, dan makmur, kaya akan barang dan barang. Al-Idrisi menggambarkannya terkenal dan memiliki banyak pasar, menyebutkan bahwa tingkat air yang tinggi ke pelabuhan air, serta ada jarak antara kota ini dan gunung Api Neraka. {cite:nuzhat-al-mushtaq-2002 p.757}

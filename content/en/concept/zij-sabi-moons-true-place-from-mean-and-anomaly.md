@@ -2,10 +2,11 @@
 id: concept/zij-sabi-moons-true-place-from-mean-and-anomaly
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-moons-true-place-from-mean-and-anomaly.md}
 ---
-## Summary
-To find the Moon's true place on the zodiac at any time, one takes the mean Sun, the mean Moon and the Moon's anomaly for the day and hour sought. The mean Sun is subtracted from the mean Moon, the remainder is the Moon's mean elongation, and the tables then give the equation. {cite:zij-sabi-nallino-byblion p.111}.
+## Ringkasan
+Untuk menemukan posisi sebenarnya bulan dalam zodiak kapan saja, kita mengambil rata-rata matahari, rata-rata bulan, dan anomali bulan untuk hari dan jam yang diinginkan. Rata-rata matahari dikurangi dari rata-rata bulan, sisanya adalah rata-rata perpanjangan bulan, lalu tabel persamaan diberikan. {cite:zij-sabi-nallino-byblion p.111}.
 
-## Entering the anomaly and the elongation
-The anomaly is entered in the two rows of numbers of the lunar equation tables; its counterpart is taken in the third table and the matching minutes in the fourth, each carried separately. What the third table gives is the equation of the anomaly. {cite:zij-sabi-nallino-byblion p.112}.
+## Memasuki penyimpangan dan perluasan
+Anomali diperkenalkan dalam dua baris angka dalam tabel persamaan bulan; padanan yang dicatat dalam Tabel Tiga dan menit yang sesuai pada Tabel Keempat, masing-masing dibawa secara terpisah. Apa yang diberikan Tabel Tiga adalah persamaan anomali. {cite:zij-sabi-nallino-byblion p.112}.

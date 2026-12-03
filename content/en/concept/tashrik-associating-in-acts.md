@@ -2,25 +2,26 @@
 id: concept/tashrik-associating-in-acts
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tashrik-associating-in-acts.md}
 ---
-## Overview
-Tashrik is bringing another into an affair so that he becomes a partner in it, as with a purchase. It is lawful in a purchase and the like by consensus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5186}
+## Ringkasan
+Kemitraan melibatkan orang lain dalam suatu hal untuk menjadi mitra di dalamnya, seperti pembelian. Diperbolehkan dalam pembelian dan hal-hal serupa melalui kesepakatan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5186}
 
-## Definition and related terms
-In the lexicon, tashrik is the verb «associated him» (adkhalahu fi al-amr wa-ja'alahu sharikan), and it is used for a buyer who lets another pay part of the price and become a partner in the sale. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5186} Ishrak has the same sense; the sense of «associating a god with God» is treated under its own entry. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5186}
+## Definisi dan istilah terkait
+Dalam bahasa, 'shirk' adalah kata benda verbal 'shirk,' yang berarti melibatkan orang lain dalam hal tersebut dan menjadikan mereka mitra di dalamnya. Juga dikatakan bahwa 'hiu' dalam barang yang dijual adalah ketika orang lain membayar sebagian harga untuk menjadi mitra di dalamnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5186} Dan 'shirk' berarti shirk. Ketika dikatakan, 'orang kafir mengaitkan mitra dengan Allah,' artinya adalah dia membuat orang lain menjadi mitra dengannya, dan ini merujuk pada titik masuk shirk. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5186}
 
-## Mixing a purpose that needs no intention into worship
-There is no dispute that mixing a purpose that needs no intention into the intention of worship is lawful, such as trade during the pilgrimage, fasting with the aim of health, ablution with the aim of cooling down, and prayer with the aim of escaping a creditor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5186} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5187} Fighting for the sake of God with the aim of booty is also lawful. Mixing differs from showing off, which is doing an act so that someone other than God sees it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5187}
+## Berasosiasi dengan apa yang tidak memerlukan niat dalam ibadah
+Tidak ada perselisihan mengenai diperbolehkannya mengaitkan pasangan dengan sesuatu yang tidak memerlukan niat dalam ibadah, seperti berdagang dengan Haji, seperti yang dikatakan Allah dalam ayat tentang Haji tentang perdagangan (Surah Al-Baqarah), berpuasa dengan niat kesehatan, mandi dengan niat mendinginkan, dan shalat dengan niat mengusir musuh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5186} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5187} Jihad dengan niat mendapatkan rampasan diperbolehkan, tetapi perbedaan antara politeisme dan pamer adalah bahwa pamer adalah bertindak untuk melihat orang lain selain Allah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5187}
 
-## Dispute over validity and reward
-The author of Mughni al-Muhtaj reports that one who intends the ablution with the aim of cooling down, along with a valid intention to purify, is valid on the sound view; the other view says it harms, because it mixes an act of devotion with something else. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5187} Reward is apparently not gained in that case; al-Ghazali took the dominant motive as the test, and Ibn Abd al-Salam held that there is no reward at all. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5187}
+## Perbedaan pendapat tentang kesehatan dan penghargaan
+Penulis Mughni al-Muhtaj menyampaikan bahwa siapa pun yang berniat mendinginkan diri dengan wudhu sambil berniat melakukan wudhu sudah cukup menurut pandangan yang benar. Pendapat kedua merugikan karena melibatkan mengaitkan hal-hal seperti pengabdian dengan orang lain. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5187} Tampaknya hadiah tidak terjadi dalam kasus ini. Al-Ghazali memilih menganggap penggerak utama sebagai mayoritas, sementara Ibn Abd al-Salam memilih bahwa tidak ada imbalan sama sekali untuk itu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5187}
 
-## Two acts of worship under one intention
-If the two acts fall within one another, such as the Friday and major-impurity washings, the major-impurity and menstrual washings, or the Friday and festival washings, or one of them is not intended in itself, such as the greeting of the mosque with an obligatory prayer, it does not harm the worship. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188} Two acts intended in themselves, such as the noon prayer and its sunna, cannot be combined under one intention. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188}
+## Berbagi dua tindakan ibadah dalam sebuah niat
+Jika kedua tindakan ibadah ini tumpang tindih, seperti Jumat dan janabah ghusl (mandi ritual) dan janabah, atau janabah dan menstruasi, atau Jumat dan Idul Fitri, atau jika salah satunya tidak disengaja, seperti menyapa masjid dengan salat wajib, maka hal ini tidak membatalkan tindakan ibadah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188} Adapun dua tindakan ibadah yang memang dimaksudkan sendiri, seperti bagian belakang dan pangkatnya, tidak sah untuk membagikannya dengan niat yang sama. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188}
 
-## Partnership in a sale
-A buyer may take in a partner by contract, saying to a person who knows the price «I have made you a partner in this sale», and the other accepts; this is agreed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188} If the share is stated as a half or a quarter, that is the share; if unstated, it is a half, since unqualified partnership implies equality. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188}
+## Berbagi penjualan
+Diperbolehkan untuk mengasosiasikan mitra dalam kontrak, misalnya jika pembeli mengatakan kepada orang yang berpengetahuan tentang harga: Saya telah memasukkan Anda dalam barang yang terjual ini, dan yang lain menerima, dan ini tergantung pada persetujuan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188} Jika dia bermitra dengannya dalam jumlah yang diketahui seperti setengah atau seperempat, dia memiliki hak itu; jika dia melepaskannya, dia memiliki setengah, karena kemitraan mutlak membutuhkan kesetaraan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188}
 
-## Shares in a divorce addressed to several wives
-If a man says to his four wives «I have pronounced one divorce upon you», each one falls under one divorce, since one divorce cannot be divided. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188} If he says two, three or four, each falls under one only, unless he meant to share each divorce among them, in which case two gives each two and three and four give each three. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188}
+## Melibatkan perempuan dalam sebuah adegan
+Jika dia berkata kepada keempat istrinya: Perceraian telah dijatuhkan kepada kalian, perceraian telah jatuh pada masing-masing, karena perceraian itu tidak terpisahkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188} Jika dia mengatakan dua, tiga, atau empat tembakan, hanya satu tembakan yang akan jatuh pada masing-masing, kecuali dia ingin membagi setiap tembakan di antara mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5188}

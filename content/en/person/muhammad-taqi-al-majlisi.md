@@ -2,13 +2,14 @@
 id: person/muhammad-taqi-al-majlisi
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-taqi-al-majlisi.md}
 ---
 ## Overview
-Muhammad Taqi ibn Maqsud Ali al-Isfahani al-Majlisi was an Imami jurist, that is, a Twelver Shi'i and not a Sunni, who busied himself with reviving the legacy of the Ahl al-Bayt. Al-Zirikli gives his death as 1070 AH, 1660 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}.
+Muhammad Taqi ibn Maqsud Ali al-Isfahani al-Majlisi adalah seorang ahli hukum Imami, yang berarti Syiah Dua Belas, bukan Sunni, yang berdedikasi untuk menghidupkan kembali warisan Ahl al-Bayt. Al-Zarkali menyebutkan kematiannya pada tahun 1070 H, 1660 M, tanpa mengetahui tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}.
 
-## His life
-He was a pupil of Baha' al-Din al-Amili, author of al-Kashkul. He was born and died at Isfahan. He was the father of the scholar Muhammad Baqir al-Majlisi, whose entry comes earlier in al-A'lam {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}.
+## Kehidupannya
+Ia adalah murid Baha al-Din al-Amili, penulis al-Kashqul. Ia lahir dan meninggal di Isfahan. Ia adalah ayah dari ulama Muhammad Baqir al-Majlisi, yang sebelumnya pernah muncul di dunia {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}.
 
-## His works
-Al-Zirikli names: a manuscript anthology of verse and prose, in Arabic and Persian, in the library of al-Sayyid Nasiri in Tehran, with notes in his own hand on some pages; Rawdat al-muttaqin; and Ihya' al-ahadith {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}.
+## Karya-karyanya
+Asma' al-Zarkali: Manuskrip puisi dan prosa dalam bahasa Arab dan Persia di perpustakaan Sayyid Nasiri di Teheran, dengan catatan tulisan tangannya sendiri di beberapa halaman; 'Rawdat al-Mutaqan'; dan 'Menghidupkan Kembali Hadis' {cite:alam-zirikli-dar-al-ilm-2002 vol. 6 p. 62}.

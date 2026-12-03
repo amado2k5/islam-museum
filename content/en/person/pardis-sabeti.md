@@ -2,28 +2,29 @@
 id: person/pardis-sabeti
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/pardis-sabeti.md}
 ---
-# Pardis Sabeti
+# Bardis Thabeti
 
-Pardis Christine Sabeti (born 25 December 1975) is an Iranian-American computational biologist, medical geneticist and evolutionary geneticist, a professor at Harvard University and the Broad Institute, known for statistical tests that detect natural selection in the genome and for genomic work on Ebola and Lassa fever. The English, Arabic and Urdu articles and Wikidata give her birth on 25 December 1975 in Tehran; the Persian article gives the same day in the Persian calendar, 4 Dey 1354. {cite:wikipedia-sabeti-en} {cite:wikipedia-sabeti-fa} {cite:wikipedia-sabeti-ar} {cite:wikipedia-sabeti-ur} {cite:wikidata-sabeti}
+Bardis Christine Sabati (lahir 25 Desember 1975) adalah seorang ahli biologi komputer, ahli genetika medis, dan ilmuwan evolusi Iran-Amerika, profesor di Universitas Harvard dan Broad Institute. Dia dikenal karena tes statistik yang mengungkap seleksi genom alami dan karya genomiknya tentang Ebola dan demam Lassa. Artikel dalam bahasa Inggris, Arab, Urdu, dan Wiki menyediakan data kelahirannya pada 25 Desember 1975 di Teheran; artikel Persia mencantumkan hari yang sama dalam kalender Persia, 4 Desember 1354. {cite:wikipedia-sabeti-en} {cite:wikipedia-sabeti-fa} {cite:wikipedia-sabeti-ar} {cite:wikipedia-sabeti-ur} {cite:wikidata-sabeti}
 
-## Early life and education
+## Masa Kecil dan Pendidikannya
 
-Sabeti was born in Tehran to Nasrin and Parviz Sabeti; her family fled Iran in October 1978, shortly before the Iranian Revolution, when she was two, and settled in Florida. She attended Trinity Preparatory School, where she was a National Merit Scholar and valedictorian, then MIT, graduating in 1997 with a perfect grade average. As a Rhodes Scholar at Oxford she took a master's in human biology and a doctorate in evolutionary genetics (2002), and in 2006 she received her M.D. from Harvard Medical School summa cum laude. {cite:wikipedia-sabeti-en} {cite:wikipedia-sabeti-fa}
+Sabeti lahir di Teheran dari orang tua Nasrin dan Parviz Sabeti; keluarganya melarikan diri dari Iran pada Oktober 1978, tepat sebelum Revolusi Iran, saat ia berusia dua tahun, dan menetap di Florida. Ia belajar di Trinity Preparatory School, termasuk penerima teratas Beasiswa Merit Nasional, dan lulus dari kelas pertamanya, kemudian dari Massachusetts Institute of Technology, lulus pada tahun 1997 dengan nilai penuh. Dengan Beasiswa Rhodes di Oxford, ia meraih gelar magister di bidang biologi manusia dan PhD di genetika evolusi pada tahun 2002, dan pada tahun 2006 meraih gelar kedokteran dari Harvard Medical School dengan predikat kehormatan. {cite:wikipedia-sabeti-en} {cite:wikipedia-sabeti-fa}
 
-## Career and research
+## Karier dan Risetnya
 
-As a graduate student at Oxford and a postdoctoral fellow at the Broad Institute, Sabeti developed a family of statistical tests — extended haplotype homozygosity and its successors — that identify regions of the genome under positive natural selection. With Christian Happi and their teams she worked for a decade on Lassa fever in West Africa and in 2014 launched the African Center of Excellence for Genomics of Infectious Disease (ACEGID); during the West African Ebola outbreak her team's sequencing helped identify the first cases in Sierra Leone and Nigeria and traced the epidemic's spread. Her group later worked on Zika, the 2018 Lassa outbreak in Nigeria and COVID-19, and co-leads the Sentinel pandemic-preemption system. {cite:wikipedia-sabeti-en}
+Thabeti, mahasiswa Oxford dan kemudian peneliti postdoktoral di Broad Institute, mengembangkan serangkaian tes statistik—termasuk Haplomorphic Extension Test dan penerusnya—yang mengidentifikasi wilayah genom yang tunduk pada seleksi alam positif. Ia bekerja dengan Christian Happy dan timnya selama satu dekade terkait demam Lassa di Afrika Barat, dan pada tahun 2014 meluncurkan African Center of Excellence in Infectious Disease Genomics; selama wabah Ebola di Afrika Barat, timnya membantu mengidentifikasi kasus pertama di Sierra Leone dan Nigeria serta melacak penyebaran epidemi tersebut. Kelompoknya kemudian bekerja pada Zika dan wabah Lassa 2018 di Nigeria serta COVID-19, memimpin bersama sistem pencegahan pandemi Sentinel. {cite:wikipedia-sabeti-en}
 
-## Recognition
+## Apresiasi
 
-Sabeti received Smithsonian magazine's American Ingenuity Award in 2012 and the Vilcek Prize for Creative Promise in Biomedical Science in 2014. She was one of Time's Persons of the Year in 2014 (the Ebola Fighters), appeared in the Time 100 in 2015, received a Time 100 Impact Award in 2022, was inducted into the National Academy of Medicine in 2020, and was elected to the National Academy of Sciences in 2026. She hosts the statistics series Against All Odds and Crash Course's Outbreak Science, and is the lead singer of the rock band Thousand Days. {cite:wikipedia-sabeti-en} {cite:wikipedia-sabeti-ar}
+Thabeti menerima American Innovation Award dari majalah Smithsonian pada tahun 2012 dan Velchek Creative Promise Award di bidang Biomedical Sciences pada tahun 2014. Ia dinobatkan sebagai Person of the Year oleh majalah Time pada tahun 2014 (Ebola Fighters), di Time 100 pada tahun 2015, menerima Time 100 Impact Award pada tahun 2022, dan terpilih sebagai anggota National Academy of Medicine pada tahun 2020 serta National Academy of Sciences pada tahun 2026. Ia membawakan seri statistik "Against All Odds" dan seri epidemiologi tentang Crash Chorus, serta menjadi vokalis utama band rock Thousand Dies. {cite:wikipedia-sabeti-en} {cite:wikipedia-sabeti-ar}
 
-## Religion
+## Agamanya
 
-Her faith is recorded as unknown. No source names an affiliation for Sabeti herself. The English article states that her father "came from a Baháʼí Faith family but never officially joined as a member"; the Persian and Arabic articles repeat the same statement of her father's background, and an article and its translations are one source family. The Urdu text, the editions' categories and Wikidata — which carries no religion value at all — say nothing about her own belief. A parent's family background is not an attestation of the subject's affiliation, so no value is recorded. {cite:wikipedia-sabeti-en} {cite:wikipedia-sabeti-fa} {cite:wikipedia-sabeti-ar} {cite:wikidata-sabeti}
+Agamanya tercatat sebagai tidak diketahui. Tidak ada sumber yang menyebutkan afiliasi dengan Thabeti sendiri. Artikel berbahasa Inggris mengatakan ayahnya "berasal dari keluarga Baha'i tetapi tidak secara resmi bergabung sebagai anggota"; artikel Persia dan Arab mengulangi pernyataan yang sama tentang latar belakang ayahnya, dan artikel serta terjemahannya adalah keluarga sumber yang sama. Teks Urdu, klasifikasi edisi, dan Wikidata — yang tidak memiliki nilai agama — tidak menyebutkan apa pun tentang keyakinannya. Latar belakang keluarga ayah bukanlah bukti afiliasi putrinya, sehingga tidak ada nilai yang tercatat. {cite:wikipedia-sabeti-en} {cite:wikipedia-sabeti-fa} {cite:wikipedia-sabeti-ar} {cite:wikidata-sabeti}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.

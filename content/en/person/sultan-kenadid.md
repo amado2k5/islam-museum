@@ -2,25 +2,26 @@
 id: person/sultan-kenadid
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sultan-kenadid.md}
 ---
-## Summary
-Yusuf Ali Kenadid (1837 – 14 August 1911) was a Somali sultan, founder and first Sultan of the Sultanate of Hobyo (reigned April 1878 – 28 September 1911), succeeded by his son [[person/ali-yusuf-kenadid|Ali Yusuf Kenadid]]. {cite:wikipedia-yusuf-ali-kenadid-en} Note for the reader: the dates given for him in the harvest list from which his name came (1845–1929) are supported by no source read; the article on which this page rests gives 1837–1911 with its citations, and those dates are followed here.
+## Ringkasan
+Yusuf Ali Kinnadid (1837 – 14 Agustus 1911) adalah seorang sultan Somalia, pendiri Kesultanan Hobyo, dan sultan pertamanya (memerintah dari April 1878 hingga 28 September 1911), digantikan oleh putranya [[person/ali-yusuf-kenadid|Ali Yusuf Kinnadid]]. {cite:wikipedia-yusuf-ali-kenadid-en} Catatan pembaca: Tanggal kelahiran dan kematiannya dalam daftar panen tempat namanya muncul (1845–1929) tidak didukung oleh sumber yang dapat dibaca, dan artikel yang menjadi dasar halaman ini memberikan 1837–1911 beserta sumbernya, yang menjadi dasar di sini.
 
-## Background
-Yusuf Ali was born at Alula in the Majeerteen Sultanate, into the Bah Yaaqub branch of the Osman Mahamuud, Majeerteen Darod family. He was not a lineal descendant of the dynasties that had governed north-eastern Somalia before him: he independently amassed his own fortune and evolved into a skilled military leader. {cite:wikipedia-yusuf-ali-kenadid-en} "Kenadid" was not his surname but a title given to him by his rivals, meaning "he who refuses to be haltered". {cite:wikipedia-yusuf-ali-kenadid-en} He was the father of Osman Yusuf Kenadid, who would later create the Osmanya writing script for the Somali language. {cite:wikipedia-yusuf-ali-kenadid-en}
+## Asal Usul
+Yusuf Ali lahir di Alula dalam Kesultanan Magertin, dalam cabang Yaqub dari keluarga Darudian Osman Mahmud. Ia bukan keturunan keluarga yang memerintah timur laut Somalia sebelum dirinya, melainkan mengumpulkan kekayaannya sendiri dan menjadi komandan militer yang terampil. {cite:wikipedia-yusuf-ali-kenadid-en} 'Kinnade' bukanlah nama keluarga, melainkan gelar yang diberikan oleh lawannya, yang berarti 'seseorang yang menolak untuk ditahan.' {cite:wikipedia-yusuf-ali-kenadid-en} Ia adalah ayah dari Usman Yusuf Kinnade, yang kemudian menciptakan aksara Ottoman untuk menulis bahasa Somalia. {cite:wikipedia-yusuf-ali-kenadid-en}
 
-## Founding of the Sultanate of Hobyo
-The sultanate grew out of a rift within the Majeerteen Sultanate: Yusuf Ali first aimed to seize the neighbouring Majeerteen Sultanate from his cousin Boqor Osman Mahamud, failed, and was forced into exile in Yemen. {cite:wikipedia-yusuf-ali-kenadid-en} A decade later, in the 1870s, he returned from the Arabian Peninsula with a band of Hadramis, overpowered the local Habar Gidir clans in Mudug, and established the Sultanate of Hobyo in 1878. {cite:wikipedia-yusuf-ali-kenadid-en} {cite:wikipedia-sultanate-of-hobyo-en} The sultanate exercised strong centralised authority, with a functioning bureaucracy, a hereditary nobility, a state flag and a professional army, and kept written records of its activities, which still exist. {cite:wikipedia-sultanate-of-hobyo-en}
+## Pendirian Kesultanan Hobyu
+Kesultanan ini muncul dari perpecahan di dalam Kesultanan Majertin: Yusuf Ali awalnya berusaha menguasai Kesultanan Majertin yang bertetangga, yang diperintah oleh sepupunya Buqur Uthman Mahmud, namun gagal dan terpaksa mengasingkan diri ke Yaman. {cite:wikipedia-yusuf-ali-kenadid-en} Setelah satu dekade, ia kembali pada tahun 1870-an dari Semenanjung Arab bersama sekelompok Hadhrami, mengalahkan suku Habr setempat di Mudug dan mendirikan Kesultanan Hobyo pada tahun 1878. {cite:wikipedia-yusuf-ali-kenadid-en} {cite:wikipedia-sultanate-of-hobyo-en} Kesultanan adalah negara pusat dengan aparat administrasi, bangsawan turun-temurun, bendera negara, dan tentara terorganisir, serta menyimpan catatan tertulis tentang aktivitasnya. {cite:wikipedia-sultanate-of-hobyo-en}
 
-## The protectorate treaty and exile
-To protect himself from further Zanzibari hostility, Yusuf Ali entered in late 1888 into a treaty with the Italians, making his realm an Italian protectorate in 1889; its terms specified that Italy was to steer clear of any interference in the sultanate's administration, in return for Italian arms, an annual subsidy and minimal oversight and economic concessions. {cite:wikipedia-yusuf-ali-kenadid-en} The relationship later soured when he refused the Italians' proposal to allow a British contingent to disembark in his sultanate to pursue the Dervish forces of the Somali religious and nationalist leader Mohammed Abdullah Hassan; viewed as too much of a threat, he was exiled by the Italians to Aden in Yemen and then to Italian Eritrea, as was his son Ali Yusuf, his heir apparent. {cite:wikipedia-yusuf-ali-kenadid-en}
+## Perjanjian Perlindungan dan Pengasingan
+Untuk melindungi dirinya dari permusuhan Zanzibar, Yusuf Ali menandatangani perjanjian dengan Italia pada akhir 1888, menjadikan negaranya sebagai protektorat Italia pada tahun 1889. Syarat-syaratnya menetapkan bahwa Italia akan menahan diri dari campur tangan dalam administrasi kesultanan, sebagai imbalan atas senjata, subsidi tahunan, serta tingkat pengawasan minimum dan hak istimewa ekonomi. {cite:wikipedia-yusuf-ali-kenadid-en} Hubungan memburuk ketika Italia menolak usulan mengirim pasukan Inggris ke kerajaannya untuk mengejar pasukan pemimpin agama dan nasional Muhammad Abdullah Hassan al-Darawishiyya. Italia melihatnya sebagai bahaya besar dan mengasingkannya ke Aden di Yaman, kemudian ke Eritrea Italia, dan mengasingkan putranya Ali Yusuf sebagai putra mahkotanya. {cite:wikipedia-yusuf-ali-kenadid-en}
 
-## Death and succession
-Yusuf Ali died at Hobyo in 1911, the article's lead giving the day as 14 August 1911, and was succeeded on the throne by his son Ali Yusuf, the second and last Sultan of Hobyo. {cite:wikipedia-yusuf-ali-kenadid-en}
+## Kematian dan Suksesinya
+Yusuf Ali meninggal di Hobyeo pada tahun 1911, dan tanggal kematiannya tercatat 14 Agustus 1911. Ia digantikan di tahta oleh putranya Ali Yusuf, sultan kedua dan terakhir dari para sultan Hobyeo. {cite:wikipedia-yusuf-ali-kenadid-en}
 
-## His faith
-The only attestation of a religion for Yusuf Ali in the sources read is the infobox line of his own article, "Religion: Islam" — a single infobox attestation, which the two-source rule does not accept, and no source read names any school or order for him personally. His faith is therefore recorded as unknown in the data, with that single attestation stated in full in the faith note, since clan and family background is not attestation.
+## Religion
+Satu-satunya kesaksian tentang agama Yusuf Ali dalam sumber tertulis adalah baris infobox artikelnya "Religion: Islam," yang merupakan satu-satunya kesaksian dalam infobox yang tidak cukup dengan dasar sumber, dan tidak ada sumber yang menyebutkan sekte atau metodenya sendiri; oleh karena itu, bidang iman "tidak diketahui" dicatat dalam pernyataan, dengan kesaksian lengkap dicatat dalam catatannya, karena latar belakang keluarga dan klan bukanlah kesaksian.
 
-## References
-- The defined sources cited above, registered in `data/source/`.
+## Referensi
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.

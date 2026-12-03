@@ -2,10 +2,11 @@
 id: event/khwarizm-king-appeal
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/khwarizm-king-appeal.md}
 ---
 ## Overview
-Al-Baladhuri relates that the king of Khwarazm was weak, and that his brother [[person/khurrazad|Khurrazad]] opposed him and grew strong against him. He sent to [[person/qutayba-ibn-muslim|Qutayba]] that he would give him money and hand over the keys, on condition that he make him king of his lands rather than his brother. {cite:futuh-buldan-maarif-1407} The event took place in [[place/khwarizm|Khwarizm]].
+Al-Baldhuri menceritakan bahwa raja Khwarazm lemah, dan bahwa saudaranya [[person/khurrazad|Kharzad]] Ia menentangnya dan menjadi sangat tegas menentangnya. Dikirim ke [[person/qutayba-ibn-muslim|Qutaiba]] Ia akan memberikan uang dan menyerahkan kunci, dengan syarat ia akan menjadikan Izuku pemilik tanahnya, bukan saudaranya. {cite:futuh-buldan-maarif-1407} Acara ini diadakan di [[place/khwarizm|Khwarezm]].
 
-## The cities
-He says that Khwarizm has three cities surrounded by walls, the strongest of which is the City of the Elephant. Ali ibn Mujahid said that the City of the Elephant is Samarqand. The king went to the strongest of the cities and sent the money to Qutayba. {cite:futuh-buldan-maarif-1407}
+## Kota-kota
+Ia mengatakan bahwa Khwarezm memiliki tiga kota bertembok, yang paling menonjol adalah kota gajah. Ali ibn Mujahid mengatakan bahwa kota gajah adalah Samarkand. Raja pergi ke kota-kota terkuat dan mengirim uang ke Qutaiba. {cite:futuh-buldan-maarif-1407}
