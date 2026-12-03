@@ -2,19 +2,13 @@
 id: person/al-zaghal
 lang: fr
 source_lang: en
-translation_of: ar@97cc2916e0d4518a3399946db16ee73506d3c53b
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-21
-  source: content/en/person/al-zaghal.md and localized fields from data/person/al-zaghal.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-zaghal.md}
 ---
-## Présentation
-Abu Abd Allah Muhammad ibn Sa'd, connu sous le nom d'al-Zaghal, le frère du sultan Abu al-Hasan à Grenade. {cite:nafh-tib-maqqari p.518}
+## Vue d'ensemble
+Abu Abdullah Muhammad ibn Sa'd, connu sous le nom d'Al-Zaghal, était le frère du sultan Abu al-Hasan à Grenade. {cite:nafh-tib-maqqari p.518}
 
-## À Malaga
-Il était à Malaga le jour de la bataille des chrétiens. Al-Maqqari dit qu'environ trois mille d'entre eux ont été tués et environ deux mille capturés, parmi eux une trentaine de notables. {cite:nafh-tib-maqqari p.518}
+## Depuis Malaga
+L'événement eut lieu à Malaga le jour de la bataille chrétienne là-bas. Al-Maqri a indiqué qu'environ trois mille d'entre eux furent tués et environ deux mille capturés, dont une trentaine de personnalités éminentes. {cite:nafh-tib-maqqari p.518}
 
-Quand l'affaire de son frère devint difficile, à cause de la perte de sa vue et de son affliction, son frère le mit en avant et lui rendit le royaume. Il a ensuite tenu le royaume seul, tandis que son neveu Abu Abd Allah est resté dans la captivité de l'ennemi. {cite:nafh-tib-maqqari p.519}
+Lorsque la relation de son frère devint difficile à cause de la perte de vue et de la souffrance, celui-ci lui remit le royaume. Il prit alors le contrôle du royaume seul, tandis que son neveu Abu Abdallah resta en garde à vue ennemie. {cite:nafh-tib-maqqari p.519}

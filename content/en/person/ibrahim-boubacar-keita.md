@@ -2,30 +2,29 @@
 id: person/ibrahim-boubacar-keita
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-boubacar-keita.md}
+translators: []
 ---
 
-# Ibrahim Aboubakar Keita
+# Ibrahim Boubacar Keïta
 
-Ibrahim Boubacar Keita (29 Januari 1945 – 16 Januari 2022), yang biasa dikenal dengan nama singkatnya (IBK), adalah seorang politikus Mali yang menjabat sebagai Presiden Mali dari September 2013 hingga Agustus 2020. {cite:wikipedia-ibrahim-boubacar-keita-en} {cite:wikidata-ibrahim-boubacar-keita}
+Ibrahim Boubacar Keïta (29 January 1945 – 16 January 2022), often known by his initials IBK, was a Malian politician who served as president of Mali from September 2013 to August 2020. {cite:wikipedia-ibrahim-boubacar-keita-en} {cite:wikidata-ibrahim-boubacar-keita}
 
-## Kehidupan Awal dan Pendidikan
+## Early life and education
 
-Keita lahir di Kotiala, yang saat itu merupakan Sudan Prancis, seperti yang tercantum dalam artikel berbahasa Inggris dan Arab. {cite:wikipedia-ibrahim-boubacar-keita-en} {cite:wikipedia-ibrahim-boubacar-keita-ar} Ia belajar di Sekolah Menengah Johnson-de-Saï di Paris dan Sekolah Menengah Askia-Mohamed di Bamako, dan artikel berbahasa Inggris menyebutkan klaim keluarganya atas garis keturunan para pangeran Queta di Kekaisaran Mali. {cite:wikipedia-ibrahim-boubacar-keita-en}
+Keïta was born in Koutiala, then in French Sudan. {cite:wikipedia-ibrahim-boubacar-keita-en} {cite:wikipedia-ibrahim-boubacar-keita-ar} He studied at the Lycée Janson-de-Sailly in Paris and the Lycée Askia-Mohamed in Bamako, and the English article notes his descent — claimed for his family — from the Keita princes of the Empire of Mali. {cite:wikipedia-ibrahim-boubacar-keita-en}
 
-## Awal Karier Politik
+## Early political career
 
-Keita menjabat sebagai Perdana Menteri Mali dari Februari 1994 hingga Februari 2000, dan Presiden Majelis Nasional dari September 2002 hingga September 2007. {cite:wikipedia-ibrahim-boubacar-keita-en} Pada tahun 2001, ia mendirikan partai Rally for Mali, yang berorientasi tengah-kiri. {cite:wikipedia-ibrahim-boubacar-keita-en} Dalam pemilihan presiden 2002, ia mendapat dukungan kuat dari banyak pemimpin dan asosiasi Islam, meskipun beberapa meragukan kebijakannya yang sejalan dengan Islam, menentang perizinan kasino dan lotere selama masa jabatannya — sebuah perdebatan politik mengenai kebijakan yang dibedakan berdasarkan catatan dari kesaksian sektarian. {cite:wikipedia-ibrahim-boubacar-keita-en}
+Keïta served as Mali's prime minister from February 1994 to February 2000 and as president of the National Assembly from September 2002 to September 2007. {cite:wikipedia-ibrahim-boubacar-keita-en} He founded the centre-left Rally for Mali (RPM) in 2001. {cite:wikipedia-ibrahim-boubacar-keita-en} In the 2002 presidential election he received the strong backing of many Muslim leaders and associations, although some doubted that his policies were particularly compatible with Islam, having opposed his authorisation of casinos and lotteries as prime minister — a political debate about policies, which the record distinguishes from any attestation of a school. {cite:wikipedia-ibrahim-boubacar-keita-en}
 
-## Kepala Keuangan
+## President of Mali
 
-Setelah beberapa kampanye yang tidak berhasil, Keïta terpilih sebagai presiden pada tahun 2013 dan terpilih kembali pada tahun 2018. {cite:wikipedia-ibrahim-boubacar-keita-en} Pada 18 Agustus 2020, ia digulingkan oleh elemen pemberontak dari Angkatan Bersenjata Mali dan secara resmi mengundurkan diri keesokan harinya. {cite:wikipedia-ibrahim-boubacar-keita-en}
+After a number of unsuccessful campaigns, Keïta was elected president in 2013 and re-elected in 2018. {cite:wikipedia-ibrahim-boubacar-keita-en} On 18 August 2020 mutinous elements of the Malian Armed Forces deposed him, and he officially resigned the following day. {cite:wikipedia-ibrahim-boubacar-keita-en}
 
 ## Death
 
-Keita menikah dengan Keita Aminata Maiga, Ibu Negara selama masa pemerintahannya, dan mereka memiliki empat anak. {cite:wikipedia-ibrahim-boubacar-keita-en} Ia meninggal di rumahnya di Bamako pada 16 Januari 2022, tiga belas hari sebelum ulang tahunnya yang ketujuh puluh tujuh, dan artikel Arab tersebut mencatat tanggal kematian yang sama. {cite:wikipedia-ibrahim-boubacar-keita-en} {cite:wikipedia-ibrahim-boubacar-keita-ar}
+Keïta was married to Keïta Aminata Maiga, first lady during his presidency, and had four children. {cite:wikipedia-ibrahim-boubacar-keita-en} He died in his home in Bamako on 16 January 2022, thirteen days before his seventy-seventh birthday. {cite:wikipedia-ibrahim-boubacar-keita-en} {cite:wikipedia-ibrahim-boubacar-keita-ar}
 
-## Referensi
+## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+- The defined source entities cited above, recorded in `data/source/`.

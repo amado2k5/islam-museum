@@ -2,18 +2,17 @@
 id: person/jabir-ibn-hayyan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jabir-ibn-hayyan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Abu Abdullah Jabir ibn Hayyan ibn Abdullah al-Kufi, dikenal sebagai Sufi. Orang-orang berbeda pendapat tentang dia, begitu juga [[person/ibn-al-nadim|Ibn al-Nadim]] Itu berjalan. {cite:fihrist-ibn-al-nadim p.498-500}
+Abu Abdallah Jabir ibn Hayyan ibn Abdallah al-Kufi, known as al-Sufi. People have differed about him, as [[person/ibn-al-nadim|Ibn al-Nadim]] sets out. {cite:fihrist-ibn-al-nadim p.498-500}
 
-## Perspektif Sumber
-Syiah mengatakan dia adalah salah satu tokoh terbesar mereka dan penjaga gerbang, dan mereka mengatakan dia adalah teman Ja'far al-Sadiq dan berasal dari Kufa. Beberapa filsuf mengklaim dia salah satu dari mereka dan memiliki karya dalam logika dan filsafat. Pengrajin emas dan perak mengklaim bahwa kepemimpinan dalam kerajinan datang kepadanya, bahwa urusannya rahasia, dan bahwa dia melakukan perjalanan melalui kota-kota karena takut pada sultan. Dikatakan bahwa dia termasuk di antara Barmakid, yang terkait dengan Ja'far ibn Yahya. {cite:fihrist-ibn-al-nadim p.498-500}
+## Views of the sources
+The Shi'a say he was among their great men and one of the Gates, and they claim he was a companion of Ja'far al-Sadiq and was from Kufa. Some philosophers claim he was one of them, and he has works on logic and philosophy. People of the craft of gold and silver claim that leadership in the craft came to him, that his affair was kept secret, and that he moved about the cities out of fear of the sultan. It is said that he was among the Barmakids, attached to Ja'far ibn Yahya. {cite:fihrist-ibn-al-nadim p.498-500}
 
-## Tempat dan Lokakarya
-Ibn al-Nadim menceritakan dari beberapa orang terpercaya bahwa ia tinggal di Jalan Bab al-Sham, di gang emas, dan sebagian besar masa tinggalnya di Kufa, di mana ia mengelola bisnis eliksir. Disebutkan bahwa ia menemukan sebuah lokasi dengan mortir emas senilai hampir seratus pound Inggris, yang merupakan rumah Jabir pada masa kejayaan negara. {cite:fihrist-ibn-al-nadim p.498-500}
+## Place and workshop
+Ibn al-Nadim relates from some trustworthy persons that he lodged in the Bab al-Sham street, in the Lane of Gold, and that most of his stay was in Kufa, where he directed the work of the elixir. It is mentioned that a site was found in which there was a gold mortar of about a hundred pounds, which had been Jabir's house in the days of Izz al-Dawla. {cite:fihrist-ibn-al-nadim p.498-500}
 
-## Keraguan Bisnis
-Yang lain mengatakan bahwa tidak ada keberadaan nyata, dan bahwa orang-orang menulis perbuatan dan mengaitkannya dengannya. Ibn al-Nadim membantah bahwa seorang ulama menulis buku dua ribu halaman lalu mengaitkannya dengan orang lain adalah bentuk kebodohan, dan bahwa orang itu nyata. Al-Razi berkata dalam bukunya: "Guru kami Abu Musa Jabir ibn Hayyan berkata." {cite:fihrist-ibn-al-nadim p.498-500}
+## Doubts about the works
+Others said that he has no real existence, and that people wrote the works and ascribed them to him. Ibn al-Nadim replies that for a learned man to write a book of two thousand folios and then ascribe it to another is a form of ignorance, and that the man was real. Al-Razi, in his books, says: "Our teacher Abu Musa Jabir ibn Hayyan said". {cite:fihrist-ibn-al-nadim p.498-500}

@@ -2,42 +2,38 @@
 id: person/usama-ibn-zayd
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/usama-ibn-zayd.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-[[person/usama-ibn-zayd|Osama bin Zaid]] Ibn Haritha al-Kalbi, 'Cinta adalah anak cinta,' dikenal sebagai Abu Muhammad, dan juga disebut Abu Zayd. Ibunya [[person/umm-ayman|Um Ayman]] Inkubator Nabi {cite:ibn-hajar-isaba p.43}.
+## Summary
+[[person/usama-ibn-zayd|Usama ibn Zayd]] ibn Haritha al-Kalbi, known as “the beloved son of the beloved.” He was known as Abu Muhammad, and it is also said Abu Zayd. His mother was [[person/umm-ayman|Umm Ayman]], the Prophet's nurse. {cite:ibn-hajar-isaba p.43}.
 
-## Kelahirannya
-Ibn Sa'd berkata: Usama lahir dalam Islam, dan Nabi wafat pada usia dua puluh tahun. Ibn Abi Khaythama berkata: delapan belas {cite:ibn-hajar-isaba p.43}.
+## Birth
+Ibn Sad said that Usama was born in Islam, and that the Prophet died when he was twenty years old. Ibn Abi Khaythama said eighteen. {cite:ibn-hajar-isaba p.43}.
 
-## Pasukan yang diperintahkan nabi untuknya
-Nabi telah memerintahkannya memimpin pasukan besar, tetapi Nabi meninggal sebelum ia sempat berangkat, dan Abu Bakr melaksanakannya {cite:ibn-hajar-isaba p.43}.
+## The army the Prophet appointed him to lead
+The Prophet had appointed him to command a great army, but the Prophet died before it set out, and Abu Bakr sent it on its way. {cite:ibn-hajar-isaba p.43}.
 
-## Statusnya bersama Omar
-Umar menghormati dan memuliakan dia dengan memberikan kepada putranya Abdullah bin Umar {cite:ibn-hajar-isaba p.43}.
+## Umar's regard for him
+Umar honoured and respected him, and he gave him a higher stipend than his own son Abdullah ibn Umar. {cite:ibn-hajar-isaba p.43}.
 
-## Pertikaian dan Kematiannya
-Usama menarik diri dari hasutan setelah pembunuhan Uthman hingga ia meninggal pada akhir kekhalifahan Muawiyah. Ia menetap di Mezzeh dari Damaskus, lalu kembali dan menetap di Wadi al-Qura, kemudian menetap di Madinah dan meninggal di sana di al-Jurf. Ibn Abd al-Barr mengesahkan bahwa ia meninggal pada tahun 54 H {cite:ibn-hajar-isaba p.43}.
+## Civil strife and death
+Usama stayed out of the strife after the killing of Uthman until he died at the end of Muawiya's caliphate. He had settled in al-Mazza, in the district of Damascus, then returned and settled in Wadi al-Qura, and then went down to Medina, where he died at al-Jurf. Ibn Abd al-Barr confirmed that he died in the year 54 AH. {cite:ibn-hajar-isaba p.43}.
 
-## Para narator darinya
-Di antara para sahabat, Abu Huraira dan Ibn Abbas menceritakan darinya, dan di antara para Tabi'in terkemuka adalah Abu Uthman al-Nahdi, Abu Wa'il, dan lainnya; kebajikan beliau banyak dan haditsnya terkenal {cite:ibn-hajar-isaba p.43}.
+## Those who transmitted from him
+Among the Companions, Abu Hurayra and Ibn Abbas transmitted from him. Among the senior Successors were Abu Uthman al-Nahdi and Abu Wail, and others. His virtues are many, and his reports are well known. {cite:ibn-hajar-isaba p.43}.
 
-## "Siapa yang tidak punya tuhan selain Allah?"
-Ibn Ishaq menceritakan dari Usama bahwa ia menyadari [[person/mirdas-ibn-nahik|Mirdas bin Nahik]] dalam [[event/raid-of-ghalib-on-banu-murra|Pertempuran Ghalib bin Abdullah di tanah Banu Murrah]] Dia dan seorang pria dari Ansar. Orang itu berkata: Aku bersaksi bahwa tidak ada tuhan selain Allah. Mereka membunuhnya. Ketika Nabi memberitahu mereka, dia berkata: Wahai Usama, siapa yang tidak punya Tuhan selain Allah? Dia terus mengulanginya sampai Usama berharap bahwa pertobatannya ke Islam dimulai hari itu dan dia tidak membunuhnya, dan dia bersumpah kepada Allah untuk tidak pernah membunuh siapa pun yang berkata demikian. {cite:ibn-hisham-saqqa 4/271}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengatributkan dia kepada Kalb dan menggambarkannya sebagai tuan, pangeran, putra kasih Rasulullah, dan menyebutkan bahwa Nabi menugaskannya dengan pasukan untuk menyerbu Levant, yang termasuk Umar dan para sahabat senior. Dia tidak melakukan perjalanan sampai Nabi wafat, sehingga Abu Bakr segera mengirim pasukan {cite:islamenc 108/10219}.
+## “Who will be your guarantor of la ilaha illa Allah?”
+Ibn Ishaq reports from Usama that he met [[person/mirdas-ibn-nahik|Mirdas ibn Nahik]] during [[event/raid-of-ghalib-on-banu-murra|the raid of Ghalib ibn Abdullah on the land of Banu Murra]], together with a man from the Ansar. The man said, “I bear witness that there is no god but God,” and they killed him. When they told the Prophet, he said, “O Usama, who will be your guarantor of la ilaha illa Allah?” He kept repeating it until Usama wished that his own Islam had begun on that day and that he had not killed the man. He swore to God that he would never kill a man who said it again. {cite:ibn-hisham-saqqa 4/271}.
 
 ## For Sprouts
-Usama ibn Zayd ibn Harithah, 'Kasih adalah anak cinta.' Ibunya adalah um Ayman, wali Nabi. Ia lahir dalam Islam dan meninggal saat Nabi berusia sekitar dua puluh tahun; Nabi memerintahkannya untuk memimpin tentara besar, tetapi ia meninggal sebelum sempat melanjutkan, yang dilakukan Abu Bakr. Ia menarik diri dari pemberontakan dan meninggal pada tahun 54 H.
+Usama ibn Zayd ibn Haritha, 'the dear son of the dear', son of Umm Ayman the Prophet's nursemaid. Born into Islam, he was about twenty when the Prophet died; the Prophet gave him command of a great army but died before it set out, and Abu Bakr dispatched it. He held himself apart from the strife and died in 54 AH.
 
 ## For Explorers
-Usama ibn Zayd ibn Haritha al-Kalbi, 'Al-Hubb ibn al-Hubb,' dijuluki Abu Muhammad dan juga disebut Abu Zayd, dan ibunya adalah um Ayman, penjaga Nabi. Ia lahir dalam Islam bersama Ibn Sa'd, dan Nabi meninggal pada usia dua puluh tahun—dan menurut Ibn Abi Khaythamah, ia berusia delapan belas tahun. Nabi memerintahkannya membentuk pasukan besar, tetapi ia meninggal sebelum sempat melanjutkan, yang kemudian dilakukan Abu Bakar. Umar menghormati, menghormati, dan memberikan keistimewaan kepada putranya Abdullah ibn Umar. Ia menarik diri dari pemberontakan setelah kematian Uthman, menetap di Mezzeh, kemudian Wadi al-Qura, kemudian menetap di Madinah, di mana ia wafat di Al-Jurf pada tahun 54 H pada masa Ibn Abd al-Barr.
+Usama ibn Zayd ibn Haritha al-Kalbi, 'the dear son of the dear', kunyah Abu Muhammad or Abu Zayd, son of Umm Ayman the Prophet's nursemaid. Ibn Sa'd says he was born into Islam and was twenty when the Prophet died — Ibn Abi Khaythama says eighteen. The Prophet gave him command of a great army but died before it set out, and Abu Bakr dispatched it. Umar revered and honored him, preferring him in stipend over his own son Abdullah ibn Umar. He held himself apart from the strife after Uthman's death, living at al-Mizza near Damascus, then Wadi al-Qura, then settling in Medina where he died at al-Jurf in 54 AH on Ibn Abd al-Barr's dating.
 
 ## For Scholars
-Usama ibn Zayd ibn Haritha al-Kalbi, 'putra cinta al-Hubb,' dijuluki Abu Muhammad dan juga Abu Zayd, dan ibunya adalah um Ayman, penjaga Nabi. Ibn Sa'd berkata: Usama lahir dalam Islam dan Nabi wafat pada usia dua puluh tahun. Ibn Abi Khaythama berkata: Delapan belas. Nabi memerintahkannya untuk membentuk pasukan besar, dan dia meninggal sebelum sempat melanjutkan, yang kemudian dilakukan Abu Bakr. Umar menghormati, menghormati, dan memberikan kasih kepada putranya Abdullah ibn Umar. Usama menarik diri dari pemberontakan setelah pembunuhan Utsman hingga dia wafat pada akhir kekhalifahan Muawiyah: dia menetap di Mezzeh dari Damaskus, kemudian kembali ke Wadi al-Qura, kemudian menetap di Madinah dan meninggal di sana di Al-Jurf. Ibn Abd al-Barr mengesahkan bahwa dia meninggal pada tahun 54 H.
+Usama ibn Zayd ibn Haritha al-Kalbi, 'the dear son of the dear', kunyah Abu Muhammad or Abu Zayd, son of Umm Ayman the Prophet's nursemaid. Ibn Sa'd says Usama was born into Islam and was twenty when the Prophet died; Ibn Abi Khaythama says eighteen. The Prophet gave him command of a great army and died before it set out; Abu Bakr dispatched it. Umar revered and honored him and preferred him in stipend over his own son Abdullah ibn Umar. Usama held himself apart from the strife after Uthman's death until he died late in Mu'awiya's caliphate: he lived at al-Mizza in the Damascus countryside, then returned to Wadi al-Qura, then came down to Medina and died there at al-Jurf — Ibn Abd al-Barr establishing 54 AH.
 
-## Tentang 'Kebajikan Para Sahabat' oleh Ahmad ibn Hanbal
-dia membuka [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] Bab Osama di [[work/fadail-al-sahaba-ahmad|Kebajikan Para Pendamping]] Menurut hadits Ibn Umar, Nabi memerintahkan Usama untuk mengatasi suatu bangsa dan orang-orang menyerang kepemimpinannya, mengatakan bahwa jika mereka menyerang kepemimpinannya, mereka juga menyerang kepemimpinan ayahnya. Ayahnya berperilaku baik dalam kepemimpinan dan paling dicintai olehnya, dan putra ini termasuk di antara orang-orang yang paling dicintai olehnya setelahnya. Autentikat mengesahkan rantai transmisinya {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1052}. Diceritakan dari Usama sendiri bahwa ketika Nabi jatuh sakit parah, ia turun ke Madinah dan masuk ke sana saat ia diam dan tidak berbicara. Ia mengangkat tangannya ke langit dan meletakkannya di bahunya, dan menyadari bahwa ia sedang mendoakan Nabi. Authenticator memiliki rantai transmisi yang bersuara {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1052-1053}. Diceritakan dari Urwah ibn al-Zubayr bahwa Nabi menyampaikan pidato yang mengatakan bahwa orang-orang menyalahkan beliau atas kepemimpinan Usama seperti mereka menyalahkannya atas kepemimpinan ayahnya sebelumnya {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1054}. Dari sudut pandang ini, Abu Salamah ibn Abd al-Rahman melihat Ibn Usama dan berkata: Inilah putra dari kekasih Rasulullah {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1055}.
+## In Ahmad ibn Hanbal's Fada'il al-Sahaba
+[[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] opens the chapter on Usama in [[work/fadail-al-sahaba-ahmad|Fada'il al-Sahaba]] with Ibn Umar's report that the Prophet put Usama in command of a force and people criticised his appointment; the Prophet said that if they criticised his command they had criticised his father's before him, that his father had been fit for command and among the people dearest to him, and that this son of his was among the dearest to him after him — a sound chain according to the editor {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1052}. From Usama himself he narrates that when the Prophet's illness grew heavy Usama came down to Medina and went in to him; the Prophet had lost his speech, and he kept raising his hand to the sky and then laying it on Usama, who understood that he was praying for him — graded good by the editor {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1052-1053}. From Urwa ibn al-Zubayr he narrates that the Prophet said in a sermon that people blamed him for appointing Usama as they had blamed him for appointing his father {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1054}. The chapter also records that Abu Salama ibn Abd al-Rahman, seeing Usama's son pass, said: "This is the son of the beloved of the Messenger of God" {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1055}.

@@ -2,14 +2,8 @@
 id: person/al-yildani
 lang: fr
 source_lang: en
-translation_of: ar@49ca950a5c6bd0a7df2a19cb75eb01054cebd618
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-21
-  source: content/en/person/al-yildani.md and localized fields from data/person/al-yildani.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-yildani.md}
 ---
-## Présentation
-Le hafiz de Yalda, un village de Damas (568-655 de l’hégire) ; il a pris le hadith tard, a voyagé, entendu Ibn Kulayb, Ibn Bush et leur rang et a beaucoup écrit ; Il a raconté que le Prophète lui a dit dans un rêve "vous êtes un homme bon." Il est mort dans son village, dont il était le khatib, le huitième jour de Rabi 'I {cite:shadharat-dhahab p. 277}.
+## Vue d'ensemble
+Al-Hafiz Al-Yaldani (568–655 H) ; il naquit à Bilda, issu des villages de Damas, et chercha le hadith. Il grandit et voyagea, entendit Ibn Kulaib et Ibn Bush, étudia avec eux et écrivit abondamment. Il mentionna que le Prophète lui avait dit en rêve : « Tu es un homme bon » ; il mourut dans son village et devint prédicateur le huitième jour de Rabi' al-Awwal {cite:shadharat-dhahab p. 277}.

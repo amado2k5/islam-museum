@@ -2,12 +2,11 @@
 id: building/khawarnaq-palace
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/khawarnaq-palace.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
 ## Overview
-Istana Al-Khawanaq adalah salah satu istana terkenal di Al-Hirah, yang dianggap oleh orang Arab sebagai kata-kata pendamping; para pemancar berbeda pendapat tentang pembangunannya — Al-Haytham ibn Adi mengatakan istana ini dipesan oleh al-Nu'man ibn Imri al-Qais, yang memerintah selama delapan puluh tahun dan membangunnya dalam enam puluh tahun, dan arsiteknya adalah seorang Bizantium bernama Sinmar {cite:mujam-al-buldan v4}.
+The palace of al-Khawarnaq was among the famed palaces of al-Hira that the Arabs took as bywords; the transmitters differ over its builder — al-Haytham ibn Adi says it was ordered by al-Nu'man ibn Imri' al-Qays, who reigned eighty years and built it in sixty, its architect a Byzantine named Sinmar {cite:mujam-al-buldan v4}.
 
 ## In the sources
-Yaqut juga mencatat makna lain untuk nama tersebut: sebuah kota di barat, sebuah desa setengah farsakh dari Balkh yang disebut Khabangak, dan sebuah tempat di Kufa yang dinamai sungai oleh Abu Mansur; namun Khawarnaq dalam puisi dan peribahasa Arab, menurut pandangan para tradisionalis, adalah istana di pinggiran al-Hirah {cite:mujam-al-buldan v4}.
+Yaqut also records other senses of the name: a country in the Maghrib, a village half a farsakh from Balkh called Khabnak, and a place at Kufa which Abu Mansur called a river; but the Khawarnaq of Arabic verse and proverb is, in the view of the traditionists, the palace on the outskirts of al-Hira {cite:mujam-al-buldan v4}.

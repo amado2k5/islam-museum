@@ -9,13 +9,8 @@ label:
 roles: [amir]
 gender: male
 summary:
-  ar: "بطاقة أولية لمحمد بن خزرون، أمير طائفة أركش في الأندلس، توفي حوالي سنة ١١٠٠م؛ تذكره كتب التراجم ولم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Muhammad ibn Khazrun, the emir of the Taifa of Arcos, d. c. 1100; the biographical entry is not yet checked on the page."
-  es: "Ficha de borrador para Muhammad ibn Khazrun, emir de la Taifa de Arcos, dc 1100; la entrada biográfica aún no ha sido verificada en la página."
-  fr: "Fiche de candidature de Muhammad ibn Khazrun, émir de la Taïfa d'Arcos, vers 1100; la notice biographique n'est pas encore vérifiée sur la page."
-  ur: "طائفہ آرکوس کے امیر محمد ابن خزرون کے لیے ڈرافٹ کارڈ، ڈی سی 1100؛ سوانح عمری کے اندراج کو ابھی تک صفحہ پر چیک نہیں کیا گیا ہے۔"
-  tr: "Endülüs'teki Arkaş kabilesinin Emiri Muhammed bin Hazrun'un ön kartı, yaklaşık 1100 yılında ölmüştür; biyografik kitaplarda kendisi ve biyografisi henüz sayfada incelenmemiştir."
-  id: "Kartu pendahuluan Muhammad ibn Khazrun, Emir suku Arkash di Al-Andalus, yang meninggal sekitar tahun 1100 M; buku biografi menyebutkannya dan biografinya belum diulas di halaman."
+  ar: "محمد بن خزرون بن عبدون الزناتي، أبو عبد الله، عماد الدولة، بربري الأصل وصاحب شذونة وأركش من ملوك الطوائف في الأندلس، قام بأعباء الإمارة بعد مقتل أخيه عبدون على يد المعتضد بن عباد، وقتل في معركة قرب شلب سنة 458هـ ⁦(1066م)⁩."
+  en: "Muhammad ibn Khazrun ibn Abdun al-Zanati, Abu Abd Allah, titled Imad al-Dawla, a Berber and lord of Sidonia and Arcos among the party-kings of al-Andalus, who took over the emirate after his brother Abdun was killed by al-Mu'tadid ibn Abbad and was himself killed in a battle near Silves in 458 AH (1066 CE)."
 wings: [people]
 regions: [andalus-europe]
 periods: [period/abbasid-fragmentation]
@@ -25,17 +20,18 @@ occupations:
     status: historical
     note: "merge-map link from role 'amir', Job Browser linking wave 38"
     sources: [source/al-aalam]
-relations:
-  - { type: ruled_over, target: place/arcos, sources: [source/al-aalam] }
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q106193012
+status:
+  review: published
+  completeness: 3
+died: { edtf: "1066", hijri: "0458", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+relations:
+  - { type: ruled_over, target: place/arcos, sources: [source/al-aalam] }
 provenance:
   layer: own-research
-  source: "Wikidata candidate; book source: al-Zirikli, al-A'lam — entry not yet read on the page"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-0088
-status:
-  review: draft
-  completeness: 1
+  source: "al-Zirikli, al-A'lam, vol. 6 p. 113 (entry read in the OpenITI/Shamela text)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49

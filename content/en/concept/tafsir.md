@@ -2,115 +2,114 @@
 id: concept/tafsir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tafsir.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Tafsir menurut Sheikh Omar Abdul Kafi adalah pembacaan bagian umum yang dimulai dengan Surah An-Naba, dengan mengandalkan penghubung ayat-ayat, pemahaman makna kata-kata, dan pengumpulan adegan kebangkitan dari berbagai surah. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:05:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:00}
+## Summary
+In Sheikh Omar Abdelkafy's account, tafsir is a reading of Juz' 'Amma beginning with Surat An-Naba'. It rests on joining verses, understanding the sense of words, and gathering the scenes of Judgement from several surahs. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:05:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:00}
 
-## Topik Al-Quran
-Sheikh merinci topik-topik Al-Qur'an: iman, kemudian ibadah, lalu perbuatan, lalu perjanjian, lalu cerita. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:06:00}
+## The themes of the Qur'an
+He lists the themes of the Qur'an: creed, then worship, then dealings, then stories. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:06:00}
 
-## Surah An-Naba
-Sheikh menjelaskan bahwa ia mempelajari surah pertama dalam Juz' 'Amma, yaitu Surah An-Naba'. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:05:00}
-Kabar besar dianggap sebagai subjek surat, dan orang-orang kafir ditanya tentang hal itu setelah diejek, dan bahwa alamat kepada orang beriman adalah konfirmasi, dan bagi orang kafir adalah penjelasan. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:08:30}
+## Surat An-Naba'
+He says the lesson is on the first surah of Juz' 'Amma, Surat An-Naba'. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:05:00}
+He says the surah's subject is the Great News, about which the disbelievers ask after mockery, and that the Qur'an addresses the believer with affirmation and the disbeliever with clarification. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:08:30}
 
-## Membaca adegan bersama
-Sheikh mengatakan bahwa adegan-adegan kebangkitan tidak diambil dari satu surah pun, melainkan disajikan kepada seluruh pembaca dan kemudian urutannya diperhatikan. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:00}
-Ia menyajikan pembacaan Surah Taha, mengatakan bahwa Allah telah menjelaskan bahwa Al-Qur'an tidak diwahyukan untuk menyebabkan Rasul menderita, dan bahwa huruf-huruf yang terpisah bukanlah nama (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:18:30}
+## Reading the scenes together
+The Sheikh says the scenes of Judgement are not taken from one surah; they are laid out together and their order is then examined. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:00}
+He reads Surat Taha, saying that God makes clear the Qur'an was not sent to make the Prophet miserable, and that the disjointed letters are not names (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:37:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:18:30}
 
-## Kosakata dan Bahasa
-Sheikh menjelaskan makna 'waktu' dalam bahasa sebagai akhir istilah, membedakan antara apa yang diwajibkan untuk orang beriman seperti puasa dan bertarung serta doa, yang wajib pada waktu tertentu (pendapatnya tentang ungkapan tersebut). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:15:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:15:30}
-Ia menjelaskan bahwa 'Surga' adalah taman karena menatap mereka yang ada di dalamnya, dan 'jin' adalah bentuk penyembunyian (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:12:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:12:30}
+## Words and their senses
+He explains that the Arabic word for a set time means the end of a term, and distinguishes what was written on believers (fasting and fighting) from prayer, which is set at fixed times (his reading of the wording). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:15:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:15:30}
+He explains that a garden (jannah) is so named because it surrounds those within it, and that the jinn are named from concealment (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:12:00} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:12:30}
 
-## Susunan dinding
-Sheikh mengatakan bahwa Mekah mendahului Madinah, karena Surah Maryam adalah Mekah sebelum keluarga Imran Medinan, dan ia menjelaskan hal ini dalam arti siang dan malam (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:11:00}
+## The order of the surahs
+He says the Meccan precedes the Madani, so Surat Maryam, which is Meccan, precedes Al 'Imran, which is Madani, and draws the consequence for the sense of night and day (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:11:00}
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 1)
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 1)
 
-Sheikh menyebutkan bahwa Surah Juz' Amma adalah Mekah dalam kalimat, lalu dimulai dengan Surah An-Naba dan pertanyaan pembukaannya [[passage/quran-78-1|Berita 1]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:06:30}.
+The Sheikh notes that the surahs of Juz' 'Amma are, for the most part, Meccan, and then begins with Surat An-Naba' and its opening question [[passage/quran-78-1|An-Naba 1]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:06:30}.
 
-Ia memperjelas bahwa para penanya dalam pertanyaan pembuka ini adalah dua kelompok, yang pertama adalah kelompok kafir {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:07:00}.
+He explains that those who ask in this opening question are two groups, the first of them the disbelievers {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:07:00}.
 
-Sheikh menjelaskan bahwa kata 'pencegahan' yang membuka ayat keempat membatalkan apa yang mendahuluinya, diikuti dengan peringatan bahwa mereka akan tahu [[passage/quran-78-4|Berita 4]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:26:30}.
+The Sheikh explains that the word of rebuke which opens the fourth verse cancels what precedes it, and what follows is the warning that they will come to know [[passage/quran-78-4|An-Naba 4]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:26:30}.
 
-Dilaporkan oleh para ahli bahwa pengulangan kedua tentang pencegahan dan peringatan dalam kedua ayat tersebut bukan sekadar penekanan, melainkan peringatan yang lebih kuat [[passage/quran-78-4|Berita 4]] [[passage/quran-78-5|Berita 5]] (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:37:30}.
+He reports from scholars that the second repetition of the rebuke and warning in the two verses is not mere emphasis but a stronger warning [[passage/quran-78-4|An-Naba 4]] [[passage/quran-78-5|An-Naba 5]] (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:37:30}.
 
-Ia menjelaskan makna buaian dengan menggambarkan bumi seperti yang diberikan Tuhan kepada kita, seolah-olah bumi memeluk kita seperti seorang ibu memeluk anak-anaknya, karena bumi adalah ibu bagi kita dan kita adalah anak-anaknya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:38:00}.
+He explains the sense of the cradle (mihad) in the description of the earth: God made it level for us as if it embraced us as a mother embraces her children, so the earth is a mother to us and we are its children {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:38:00}.
 
-Sheikh menyebutkan bahwa pertanyaan para sahabat Nabi yang tercatat dalam Al-Qur'an adalah tiga belas pertanyaan (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:55:00}.
+The Sheikh says that the questions the Companions put to the Prophet which are recorded in the Qur'an number thirteen (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 00:55:00}.
 
-Sheikh menjelaskan bahwa tidur bisa aman, dengan memberikan contoh seorang anak yang sakit demam tinggi namun tenang setelah mengalami kantuk {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:07:30}.
+The Sheikh explains that sleep can be a security, giving the example of a sick child with a high fever who calms down when drowsiness comes over him {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep01 01:07:30}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 2)
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 2)
 
-Sheikh melanjutkan Surah An-Naba, mengatakan bahwa bagian yang mengguncang Muslim dengan gemetar dan memperingatkannya akan apa yang akan datang {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:01:00}. Dia berharap Akhirat hadir dalam pikiran setiap orang, dalam doa pagi, doa siang, dan semua doa lainnya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:01:00}.
+The Sheikh resumes Surat An-Naba' and says that Juz' 'Amma shakes the Muslim and alerts him to what is coming toward him {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:01:00}. He hopes that the hereafter will be on everyone's mind every day, in the dawn prayer, the noon prayer and the rest {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:01:00}.
 
-Sang Sheikh menjelaskan bahwa Tuhan telah menggendong bumi dan menjadikannya tempat buaian bagi kita seperti buaian anak—hal-hal sederhana dan sederhana yang bisa kita hidupi. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:19:30}. Ia mengatakan bahwa siapa pun yang naik pesawat melihat bumi dan melihat bagian-bagiannya kecil serta lautan sebagai sungai kecil, menyadari bahwa nilainya di alam semesta yang luas ini sangat minimal {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:19:30}.
+The Sheikh explains that God made the earth level and a cradle for us like a child's cradle, easy and simple, so that we can live on it {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:19:30}. He says that whoever travels by aeroplane looks at the earth and sees its parts as small and the seas as small watercourses, and realises how little his own worth is in this great universe {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:19:30}.
 
-Sheikh berkata bahwa jika Allah memilih suatu perkara, orang-orang beriman tidak punya pilihan setelah pilihan-Nya, dan ia mengingat ayat yang mengaitkan iman dengan penghakiman Nabi dan penyerahan diri pada penghakiman-Nya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:24:00}. Kemudian disebutkan bahwa Tuhan menciptakan gunung-gunung sebagai pasak agar bumi tidak terbang di udara {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:24:00}.
+The Sheikh says that when God chooses a matter the believers have no choice left after His choice, and he calls to mind the verse that ties faith to accepting the Messenger as judge and submitting to his decision {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:24:00}. He then says that God made the mountains stakes so that the earth does not fly off into the air {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:24:00}.
 
-Sheikh menjelaskan bahwa langit digambarkan sebagai bangunan dengan kekuatannya, seolah-olah itu adalah dinding, bukan langit-langit, dan ia mengaitkannya dengan apa yang telah disebutkan tentang Tujuh Yang Kuat dan Lampu Bercahaya. [[passage/quran-78-12|Al-Naba 12]] [[passage/quran-78-13|Al-Naba 13]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:56:00}.
+The Sheikh explains that the sky is described as a building because of its strength, as if it were the walls rather than the roof, and links this to what is said of the seven strong ones and the blazing lamp [[passage/quran-78-12|An-Naba 12]] [[passage/quran-78-13|An-Naba 13]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:56:00}.
 
-Sheikh menjelaskan gandum yang kita makan dan tanaman yang dimakan ternak, lalu menjelaskan kebun-taman di kebun-kebun sekitar sebagai tanaman yang menyembunyikan isi di dalamnya, artinya mereka menutupinya dengan pohon-pohon [[passage/quran-78-15|Al-Naba 15]] [[passage/quran-78-16|Al-Naba 16]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:09:00}. Ia mengaitkan ini dengan fakta bahwa jin disebut jin karena kita tidak melihatnya, dan manusia disebut manusia karena kita melihatnya (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:09:00}.
+The Sheikh explains the grain we eat and the plants that livestock eat, then interprets the gardens as concealing what is inside them, that is, covering it with their trees [[passage/quran-78-15|An-Naba 15]] [[passage/quran-78-16|An-Naba 16]] {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:09:00}. He ties to this that the jinn are called jinn because we do not see them, and the human being is called insan because we see him (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 01:09:00}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Tafsir Al-Qur'an (Episode 3)
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 3)
 
-Sang Sheikh berkata bahwa Surah Maryam adalah Mekah, Surah Al-Imran adalah Madinah, dan Mekah melebihi Madinah, sehingga Maryam mendahului keluarga Imran seperti malam mendahului siang. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:11:30}.
+The Sheikh says that Surat Maryam is Meccan and Surat Al Imran is Medinan, and that the Meccan precedes the Medinan, so Maryam precedes Al Imran just as night precedes day {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:11:30}.
 
-## Dari pelajaran Sheikh Omar Abdel Kafi: Penafsiran Al-Qur'an (Episode 6)
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 6)
 
-Sheikh mengatakan bahwa obatnya ada dalam Kitab Allah, dan ia menceritakan dari Ibn Mas'ud bahwa pembaca harus membaca Al-Qur'an seolah-olah telah diwahyukan kepadanya (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:03:30}.
+The Sheikh says that the cure lies in the Book of God, and he reports from Ibn Mas'ud that the reader should read the Qur'an as though it had been sent down to him personally (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:03:30}.
 
-Sheikh percaya bahwa salah satu ciri kefasihan adalah orang-orang turun ke rumah mereka, berbicara kepada dunia dalam bahasa pengetahuan, insinyur dalam bahasa teknik, akuntan dalam bahasa perhitungan, dan dokter dalam terminologi medis {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:04:30}. Adapun masyarakat umum, mereka berbicara dalam istilah Al-Qur'an, yang menurutnya adalah istilah paling ekspresif, mudah, dan paling singkat untuk menyentuh hati para hamba {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:04:30}.
+The Sheikh holds that part of eloquence is to treat people according to their station, addressing the scholar in the language of learning, the engineer in the language of engineering, the accountant in the language of accounts and the doctor in the terms of medicine {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:04:30}. Ordinary people, by contrast, are addressed in the terms of the Qur'an, which in his view are the most eloquent, the easiest and the shortest route to the hearts of God's servants {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:04:30}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 8)
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 8)
 
-Sheikh memulai dengan Surah Al-Nazi'at, mengatakan bahwa Surah ini berbicara kepada kita tentang tahap paling berbahaya dalam kehidupan manusia, yaitu akhir satu tahap dan awal fase baru {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:01:00}.
+The Sheikh begins Surat An-Nazi'at and says that it speaks to us of the gravest stage in a person's life, which is the end of one stage and the beginning of a new one {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:01:00}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 9)
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 9)
 
-Sheikh melihat kehidupan sebagai lautan lautan di mana kita berenang, kadang berenang mengikuti arus dan kadang melawan arus {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:00}.
+The Sheikh holds that life is an ocean in which we swim, sometimes with the current and sometimes against it {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:00}.
 
-Dia mengatakan bahwa berenang mengikuti arus lebih mudah, tetapi siapa pun yang mengikuti arus disebut 'ima'ah' dalam Islam {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:30}. Ia menceritakan hadits dari Nabi yang melarang seseorang berkata, "Orang terbaik berbuat baik, dan jika mereka berbuat salah, mereka berbuat jahat," tetapi sebaliknya ia melatih dirinya untuk berbuat baik jika berbuat baik dan menghindari bahaya jika berbuat jahat (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:30}.
+He says swimming with the current is easier, but the one who goes along with the current is called an imma'a in Islam {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:30}. He cites a hadith in which the Prophet forbids a person from saying that if people do good he will do good and if they do wrong he will do wrong, and instead teaches him to resolve to do good if they do good and to avoid wrongdoing if they do wrong (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:26:30}.
 
-Sheikh Al-Nakhra yang agung menjelaskan bahwa inilah yang masuk atau keluar udara dari sisinya lalu keluar dari sisi lain, menghasilkan suara seperti dengkuran {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:54:30}. Lalu dia bertanya-tanya apakah bola itu kalah bagi mereka, dan berkata bahwa yang kalah di dunia ini adalah yang tidak menanam {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:54:30}.
+The Sheikh explains the hollowed bones as those through which air enters, from the side or the inside, and leaves from the other side making a sound like snoring {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:54:30}. He then asks whether the return would be a losing one for them, and says that in this world the loser is the one who does not sow {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:54:30}.
 
-Sheikh menjelaskan bahwa orang Arab biasa menyebut gurun itu 'Al-Sahira' karena ketika mereka menyeberanginya, mereka tidak mau tidur karena takut musuh atau ular muncul di atas mereka. Ketika pagi tiba, mereka memuji Tuhan {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:55:00}.
+The Sheikh explains that the Arabs called the desert the sahira because when they crossed it they did not sleep, for fear that an enemy or a snake might come upon them, and when morning came they thanked God {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:55:00}.
 
-Ia menambahkan bahwa nenek moyang kita lebih optimis dan menyebut gurun sebagai bencana, dan ia mengatakan bahwa tanah pada masa itu berbeda dari bumi {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:55:30}.
+He adds that our forebears were more optimistic and named the deadly desert mafaza, a place of salvation, and says that on that day the earth is not the earth we know {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep09 00:55:30}.
 
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 10)
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 10)
 
-Sheikh mengomentari nama Elephant Companions, percaya bahwa gajah itu lebih baik dari mereka, hewan asing yang tidak mahal, karena mereka ingin menghancurkan Ka'bah {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:06:00}.
+The Sheikh comments on the name of the companions of the elephant and holds that the elephant was better than they were, being a dumb animal who was not charged with duties, because they intended to demolish the Kaaba {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:06:00}.
 
-Ia mengatakan bahwa gajah menolak untuk menghancurkan Ka'bah, lalu mengutip ayat tentang kejahatan hewan di hadapan Tuhan untuk dibandingkan dengan mereka yang tidak mengerti {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:06:30}.
+He says the elephant refused to demolish the Kaaba, and then cites a verse about the worst of beasts in God's sight in order to set this against those who do not reason {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:06:30}.
 
-Sheikh bertanya apakah maksud telinga di sini adalah telinga yang tampak atau telinga hati, dan ia mengatakan bahwa mendengar tidak membawa pada hukum jika hati tidak bekerja, dan ia berdoa kepada Tuhan agar membuka hati kita {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:07:00}.
+The Sheikh asks whether the ear meant here is the outer ear or the ear of the heart, says that hearing does not lead to understanding unless the hearts are at work, and prays that God open our breasts {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:07:00}.
 
-Sheikh merangkum apa yang telah ditinggalkan dari Surah An-Nazi'at sebagai kepergian jiwa orang kafir dan jiwa orang beriman. Nazi'at adalah malaikat yang mengambil jiwa orang kafir, dan malaikat aktif adalah mereka yang dengan mudah mengaktifkan jiwa orang beriman. Ia mengatakan mereka sepakat tentang hal ini {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:12:00}.
+The Sheikh sums up what has passed of Surat An-Nazi'at as concerning the departure of the soul of the disbeliever and the soul of the believer: the nazi'at are the angels who pull out the souls of disbelievers and the nashitat those who draw out the souls of believers gently, and he says that they have agreed on this {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:12:00}.
 
-Kemudian dia mengatakan bahwa surah itu kemudian berbicara tentang apa yang terjadi setelah jiwa pergi, membandingkannya dengan pesawat yang lepas landas dari landasan pacu, dan surah itu mengejutkan kita dengan surah yang waspada {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:12:30}.
+He then says that the surah goes on to speak of what follows the departure of the soul, likens this to an aeroplane taking off from the runway, and says the surah then surprises us with the sahira {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:12:30}.
 
-Sheikh mengatakan ia menghabiskan tujuh belas tahun mencari penjelasan tentang transisi surah dari Sahira ke pertanyaan tentang Hadis Musa, karena tidak ada hubungan yang jelas di antara keduanya (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:22:00}.
+The Sheikh says he spent seventeen years looking for an explanation of how the surah moves from the sahira to a question about the story of Musa, since there is no apparent link between them (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:22:00}.
 
-Disebutkan bahwa ia membaca sekitar lima puluh tafsir, bertanya kepada para cendekiawan besar, dan duduk di kaki mereka untuk memahami hubungan ini (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:22:30}.
+He mentions that he read some fifty commentaries, asked senior scholars and sat at their feet in order to understand this link (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:22:30}.
 
-Sheikh menceritakan tentang seorang sheikh buta yang menjadi sinar wawasan; tidak ada yang berbicara kepadanya kecuali ia menjawabnya dengan ayat, hadis, perumpamaan, atau ayat puisi. Jika ia tidak dapat menemukan seribu ayat, {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:25:00}.
+The Sheikh tells of a blind sheikh with a bright inner sight, to whom nobody could say anything without his answering with a verse, a hadith, a proverb or a line of poetry, and who composed a line himself if he found none {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:25:00}.
 
-Diceritakan bahwa seorang rekan bernama Othman sering bertengkar di antara teman-teman sekelasnya, sehingga sheikh buta menyambutnya dan ia menjawab {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:25:30}.
+He relates that a classmate of theirs named Othman was the mischief-maker among his fellows, and that the blind sheikh greeted him and he returned the greeting {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:25:30}.
 
-Al-Tarfa melanjutkan: Pembawa acara meminta maaf karena tidak menemukan roti atau teh, menyebutkan kartu jatah di Mesir pada tahun 1950-an dan 1960-an, dan bercanda mengomentari sosialisme (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:26:00}.
+He continues the joke: the host apologises that he has no bread and no tea, and the Sheikh mentions the ration card in Egypt in the 1950s and 1960s and adds a humorous aside about socialism (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:26:00}.
 
-Situasi berakhir dengan sheikh buta bercanda mengatakan bahwa air di rumah Uthman memiliki harga {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:26:30}.
+The episode ends with the blind sheikh saying jokingly that water in Othman's house has a price {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:26:30}.
 
-Sheikh mengajukan pertanyaan: Mengapa penyebutan Musa muncul setelah edisi Akhirat? Ia memulai jawabannya dengan mengatakan bahwa Nabi bukanlah pembaca maupun pembaca sejarah manusia, dan bahwa Tuhan mengajarinya {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:28:30}.
+The Sheikh poses a question: why does the mention of Musa come after the matter of the hereafter? He begins his answer by saying that the Prophet was not a reader, had not read the history of mankind, and that God taught him {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:28:30}.
 
-Sheikh berkata bahwa setiap nabi datang dengan apa yang tidak bisa dikuasai oleh bangsanya. Orang Arab unggul dalam puisi dan sastra, Al-Qur'an datang di bidang ini, dan Yesus datang kepada bangsa yang unggul dalam bidang kedokteran {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:32:00}.
+The Sheikh says that every prophet came with what his people could not match in the field in which they excelled: the Arabs excelled in poetry and letters, so the Qur'an came in that field, and Isa came to a people who excelled in medicine {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:32:00}.
 
-Disebutkan bahwa Yesus menyembuhkan orang buta dan menghidupkan kembali orang mati, jika Allah mengizinkan, dan para murid memintanya untuk menurunkan sebuah meja dari surga kepada mereka, dan meja itu diturunkan, menambahkan bahwa meja itu memiliki segala jenis makanan di dunia (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:32:30}.
+He says that Isa healed the one born blind and brought the dead to life by God's leave, that the disciples asked whether his Lord could send down a table from heaven and it came down, and adds that it bore every kind of food in the world (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:32:30}.
 
-Ia mengatakan bahwa orang Arab mencapai tingkat kefasihan tertinggi, sehingga Al-Qur'an diwahyukan dan itu sulit bagi mereka, sehingga mereka tidak dapat menghasilkan sepuluh surah, sepuluh ayat, atau bahkan satu ayat pun, dan mereka berhenti (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:33:00}.
+He says the Arabs reached the peak of eloquence, so the Qur'an came down and silenced them: they could not produce ten surahs, nor ten verses, nor a single verse, and they stopped (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:33:00}.
 
-## Dalam pelajaran Yusuf al-Qaradawi: 'Refleksi Al-Qur'an'
-Count [[person/yusuf-al-qaradawi|Yusuf al-Qaradawi]] Aturan penafsiran secara berurutan: menafsirkan Al-Qur'an dengan Al-Qur'an, kemudian dengan Sunnah yang otentik, kemudian menurut kata-kata para pendahulu di antara Para Sahabat, Pengikut, dan Imam, dalam batas bahasa Arab, konteks, dan alasan wahyu. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:09:30} Ia mengatakan bahwa mereka yang tidak bisa menambah atau mengurangi dari Al-Qur'an menyesatkan orang dengan bacaan baru yang menghasilkan Islam baru, dan ia menyebutkan konferensi yang diadakan di Paris lebih dari sebulan lalu untuk feminisme Islam di mana para peserta mengatakan interpretasi yang ada bersifat maskulin. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:06:30} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:08:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:08:30} Ia mengatakan bahwa setiap ilmu yang menghormati spesialisasi kecuali ilmu agama. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep13 00:05:30} Dilaporkan dari Ibn Taymiyyah dan lainnya bahwa pernyataan mereka 'Telah diwahyukan tentang si anu' berarti bahwa keputusannya termasuk dirinya, bukan selalu alasan pengungkapannya. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:15:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:16:00}
+## In Yusuf al-Qaradawi's lessons Ta'ammulat Qur'aniyya
+[[person/yusuf-al-qaradawi|Yusuf al-Qaradawi]] lists the rules of interpretation in order: the Qur'an by the Qur'an, then the sound Sunna, then the sayings of the early generations (Companions, Successors and imams), within Arabic usage, context and the occasions of revelation. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:09:30} He says that those who cannot add to or take from the Qur'an mislead people instead with "new readings" that produce a new Islam, and mentions a conference on Islamic feminism held in Paris more than a month earlier, whose participants said existing commentaries are male. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:06:30} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:08:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep23 00:08:30} He says every field respects specialisation except religion. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep13 00:05:30} He reports Ibn Taymiyya and others that "it was revealed about so-and-so" means the verse's ruling applies to that person, not necessarily that he was its cause. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:15:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep12 00:16:00}

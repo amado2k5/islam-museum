@@ -2,13 +2,12 @@
 id: person/qays-ibn-al-musakhkhar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qays-ibn-al-musakhkhar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Seorang sahabat dan penyair Banu Ya'mur. Ibn Ishaq menyebutnya dalam dua tempat di volume empat. Dalam [[event/battle-of-mutah|Pengangkatan]] Seribu ayat di mana ia meminta maaf atas apa yang terjadi hari itu dan memuliakan Khalid ibn al-Walid {cite:ibn-hisham-saqqa 4/25}. dalam [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|Serangan kedua oleh Zaid ibn Haritha ke Bani Fazara]], [[person/masada-ibn-hakama|Mas'ada bin Hikma]] Ia dibunuh, dan penyair menulis puisi tentangnya. Perintah Zayd [[person/umm-qirfa|Um Cinnamon]] Dia dibunuh, dan dia dibunuh. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266}.
+A Companion and poet of Banu Ya'mur. Ibn Ishaq mentions him in two places in the fourth volume. At [[event/battle-of-mutah|Mu'ta]] he composed verses apologising for what happened that day and praising Khalid ibn al-Walid {cite:ibn-hisham-saqqa 4/25}. In the [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|second raid of Zayd ibn Haritha on Banu Fazara]], [[person/masada-ibn-hakama|Mas'ada ibn Hakama]] was killed, and the poet composed verses about it. Zayd ordered [[person/umm-qirfa|Umm Qirfa]] killed, and she was killed {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266}.
 
-## Tanda Baru
-- Nama ayahnya disebutkan sebagai "Al-Musawhar" dalam edisi dan beberapa manuskrip lain, seperti yang dicatat editor. {cite:ibn-hisham-saqqa 4/266}
-- Bait-baitnya tentang pembunuhan al-Mas'ada mengungkapkan makna, bukan teksnya.
+## Notes on the report
+- The name of his father is given as "al-Musahhar" in the edition, and in some manuscripts otherwise, as the editors point out. {cite:ibn-hisham-saqqa 4/266}
+- His verses on the killing of Mas'ada are rendered by meaning, not by text.

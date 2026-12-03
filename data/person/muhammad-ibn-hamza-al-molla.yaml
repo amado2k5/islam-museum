@@ -6,30 +6,27 @@ label:
   es: "Muhammad ibn Hamza al-Molla"
   fr: "Muhammad ibn Hamza al-Molla"
   ur: "محمد بن حمزہ المولا"
-roles: [scholar]
+roles: [poet, teacher]
 gender: male
 summary:
-  ar: "بطاقة أولية لمحمد بن حمزة الملا؛ لم تُراجع ترجمته على الصفحة بعد."
-  en: "Draft card for Muhammad ibn Hamza al-Molla; the entry is not yet checked on the page."
-  es: "Ficha preliminar para Muhammad ibn Hamza al-Molla; la entrada aún no ha sido revisada en la página."
-  fr: "Fiche de candidature de Muhammad ibn Hamza al-Molla; l'entrée n'est pas encore cochée sur la page."
-  ur: "محمد بن حمزہ المولا کے لیے ڈرافٹ کارڈ؛ صفحہ پر اندراج ابھی تک چیک نہیں کیا گیا ہے۔"
-  tr: "Muhammed bin Hamza Al-Mulla için ön kart; çevirisi henüz sayfada incelenmemiştir."
-  id: "Kartu awal untuk Mohammed bin Hamza Al-Mulla; terjemahannya belum ditinjau di halaman tersebut."
+  ar: "محمد بن حمزة بن حسين بن نور علي التستري الأهوازي الحلي، المعروف بالملا ⁦(1243–1322هـ / 1827–1904م)⁩: شاعر من أهل الحلة، أصله من تستر، ذهب بصره قبل اكتهاله فاشتغل بالتعليم، وله ديوان شعر في خمسة مجلدات."
+  en: "Muhammad ibn Hamza ibn Husayn ibn Nur Ali al-Tustari al-Ahwazi al-Hilli, known as al-Molla (1243-1322 AH / 1827-1904 CE): a poet of Hilla of Tustari family, who lost his sight before middle age and turned to teaching; his diwan fills five volumes."
 wings: [people]
 regions: [levant-iraq]
 periods: [period/modern-era]
 relations:
-  - { type: born_in, target: place/hilla, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q243846)" }
+  - { type: born_in, target: place/hilla, sources: [source/wikidata, source/al-aalam], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q243846); al-Zirikli calls him a man of Hilla." }
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q71533876
+status:
+  review: published
+  completeness: 3
+born: { edtf: "1827", hijri: "1243", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+died: { edtf: "1904", hijri: "1322", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research
-  source: "Wikidata candidate; entry not yet read on the page in a book source"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: wikidata-import-wave2
-status:
-  review: draft
-  completeness: 1
+  source: "al-Zirikli, al-A'lam, vol. 6 p. 110 (entry read in the OpenITI/Shamela text)"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49

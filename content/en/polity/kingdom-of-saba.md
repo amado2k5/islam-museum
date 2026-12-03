@@ -2,25 +2,24 @@
 id: polity/kingdom-of-saba
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/kingdom-of-saba.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Saba adalah salah satu masyarakat tertua yang dikenal sebagai [[place/yemen|Yaman]] di antara Arab Arab; penyebutan mereka ditemukan dalam penggalian [[place/ur|Anda]] Dua puluh lima abad SM, dan peradaban mereka mulai berkembang dan menguasai mereka pada sebelas abad SM {cite:mubarakpuri-raheeq p.23} {cite:tafhim-al-quran 4/195-198}.
+## Summary
+Saba was one of the oldest peoples known for [[place/yemen|Yemen]] among the original Arabs. Their name has been found in the excavations at [[place/ur|Ur]] twenty-five centuries BCE, and the flowering of their civilisation and the extension of their rule begin eleven centuries BCE {cite:mubarakpuri-raheeq p.23} {cite:tafhim-al-quran 4/195-198}.
 
-## Peran Kerajaan dalam Penilaian Penulis
-Nektar tersegel membagi peran Saba menurut perkiraan berikut {cite:mubarakpuri-raheeq p.23} {cite:mubarakpuri-raheeq p.24} {cite:tarikh-ard-al-quran 1/133}:
-- Berabad-abad sebelum 650 SM: Raja-raja mereka disebut 'Makrib Saba' dan ibu kota mereka [[place/sirwah|Clear]] reruntuhannya terletak satu hari ke sisi barat [[place/marib|Marib]] Tempat ini dikenal sebagai Khuraybah, dan pada masa itu, pembangunan dimulai [[building/marib-dam|Bendungan Marib]], dan dikatakan bahwa Sheba memperluas otoritasnya sedemikian rupa sehingga mereka mendirikan koloni di dalam dan luar tanah Arab {cite:mubarakpuri-raheeq p.23} {cite:mubarakpuri-raheeq p.24}.
-- Dari 650 SM hingga 115 SM: Mereka meninggalkan gelar 'Makrib' dan dikenal sebagai raja Saba, serta menjadikan Marib sebagai ibu kota menggantikan Sarwah, dengan reruntuhannya terletak enam puluh mil dari Sana'a ke sisi timurnya. {cite:mubarakpuri-raheeq p.24}.
-- Dari 115 SM hingga 300 M: Sebuah suku [[group/himyar|Keledai]] atas Kerajaan Saba, dan Raydan dijadikan ibu kotanya, yang saat itu disebut Dhofar; lihat [[polity/himyarite-kingdom|Kerajaan Himyar]] {cite:mubarakpuri-raheeq p.24}.
-- Dari 300 M hingga Pengenalan Islam ke Yaman: Masa Kekacauan dan Pendudukan {cite:mubarakpuri-raheeq p.24}.
+## The kingdom's phases in the author's estimate
+Al-Raheeq al-Makhtum divides Saba's phases by the following estimate {cite:mubarakpuri-raheeq p.23} {cite:mubarakpuri-raheeq p.24} {cite:tarikh-ard-al-quran 1/133}:
+- The centuries before 650 BCE: their kings bore the title "Mukarrib of Saba". Their capital was [[place/sirwah|Sirwah]], whose ruins lie a day's journey west of [[place/marib|Ma'rib]] and are known as Khuraybah. In their time the building of [[building/marib-dam|the Ma'rib Dam]] began. It is said that Saba extended their rule so far that they founded colonies inside and outside Arabia {cite:mubarakpuri-raheeq p.23} {cite:mubarakpuri-raheeq p.24}.
+- From 650 BCE to 115 BCE: they gave up the title "Mukarrib" and became known as the kings of Saba. They took Ma'rib as their capital in place of Sirwah, whose ruins lie sixty miles from Sana'a on its eastern side {cite:mubarakpuri-raheeq p.24}.
+- From 115 BCE to 300 CE: the tribe of [[group/himyar|Himyar]] overcame the kingdom of Saba and took Raydan as its capital, which was then called Zafar. See [[polity/himyarite-kingdom|the Himyarite kingdom]] {cite:mubarakpuri-raheeq p.24}.
+- From 300 CE until Islam reached Yemen: a period of unrest and occupations {cite:mubarakpuri-raheeq p.24}.
 
 ## In the Qur'an
-Penulis menyebutkan bahwa banjir besar yang menghancurkan Bendungan Marib adalah yang disebut dalam Al-Qur'an sebagai banjir 'Arim ([[passage/quran-34-16|Saba 16]]) {cite:mubarakpuri-raheeq p.24}. lihat [[event/flood-of-al-aram|Banjir Pepohonan]].
+The author says that the great flood which destroyed the Ma'rib Dam is the one the Qur'an mentions as the flood of al-Arim ([[passage/quran-34-16|Saba 16]]) {cite:mubarakpuri-raheeq p.24}. See [[event/flood-of-al-aram|the flood of al-Arim]].
 
-## Catatan untuk Peneliti
-Penulis menunjukkan bahwa terdapat perbedaan signifikan dalam menentukan tahun antara sumber sejarah, dan melaporkan bahwa beberapa penulis mengatakan detail ini berasal dari legenda para kuno {cite:mubarakpuri-raheeq p.25}; tanggal-tanggal di atas mewakili penilaian penulis terhadap pemahaman Al-Qur'an dan sejarah tanah Al-Qur'an, dan belum dibandingkan dengan historiografi akademik prasasti Sabaean.
+## Notes for researchers
+The author warns that the sources differ widely on the dating, and reports that some writers called these details "the fables of the ancients" {cite:mubarakpuri-raheeq p.25}. The dates above are therefore the author's estimate, drawn from Tafhim al-Qur'an and Tarikh Ard al-Qur'an (History of the Land of the Qur'an). They have not yet been checked against the academic dating of the Sabaean inscriptions.
 
-## Untuk pengunjung muda
-Saba adalah kerajaan yang sangat kuno di Yaman, terkenal dengan Bendungan Marib yang besar yang dulu menjebak air hujan untuk mengairi ladang.
+## For young visitors
+Saba was a very ancient kingdom in Yemen, famous for the great Ma'rib Dam, which held back the rainwater to water the fields.

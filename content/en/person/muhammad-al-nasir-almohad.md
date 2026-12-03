@@ -2,15 +2,14 @@
 id: person/muhammad-al-nasir-almohad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-al-nasir-almohad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muhammad al-Nasir, khalifah Almohad, putra Abu Yusuf Ya'qub al-Mansur. {cite:tarikh-ibn-khaldun-ibar p.1681-1682}
+Muhammad al-Nasir, caliph of the Almohads, son of Abu Yusuf Ya'qub al-Mansur. {cite:tarikh-ibn-khaldun-ibar p.1681-1682}
 
-## Kebijaksanaan
-Ibn Khaldun mengatakan bahwa para pemberontak Maghreb dan orang Adwa saling bertukar korespondensi dengannya, dan ia memperkuat kekuasaan mereka. Kemudian Ibn Ghunya bertempur di Ifriqiya, merebut Mahdisya pada tahun 603 H, dan menunjuk Abu Muhammad ibn Sheikh Abi Hafs sebagai pemimpin di sana. {cite:tarikh-ibn-khaldun-ibar p.1681-1682}
+## His rule
+Ibn Khaldun says that the revolutionaries of the Maghrib and the people of the Adwa corresponded with him, and he consolidated their governorships. He then fought Ibn Ghaniya in Ifriqiya, took Mahdiyya in 603 AH, and appointed over it Abu Muhammad ibn al-Shaykh Abi Hafs. {cite:tarikh-ibn-khaldun-ibar p.1681-1682}
 
-## Tahun-tahun Akhir Hidupnya
-Ia meninggalkan Marrakesh menuju Sevilla pada tahun 609 H, mempersiapkan serangan itu, dan mengalahkan Muslim di Pertempuran Al-Aqb pada akhir Safar tahun itu. Ia meninggal dalam perjalanan kembali ke Marrakesh di Sha'ban 610 H. {cite:tarikh-ibn-khaldun-ibar p.1681-1682}
+## His last years
+He left Marrakesh for Seville in 609 AH, prepared for the raid, and the Muslims were routed at the Battle of al-'Uqab in late Safar of that year. He died on his way back to Marrakesh in Sha'ban 610 AH. {cite:tarikh-ibn-khaldun-ibar p.1681-1682}

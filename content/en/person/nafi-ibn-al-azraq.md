@@ -2,16 +2,15 @@
 id: person/nafi-ibn-al-azraq
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/nafi-ibn-al-azraq.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Nafi ibn al-Azraq, salah satu pemimpin Kharijit. Setelah pembagian itu, Kharijit berkumpul di sekelilingnya di Basra dan memimpin mereka ke Ahwaz. {cite:khudari-umayyad-state p.309}
+Nafi ibn al-Azraq, a leader of the Kharijites. After the split, the Kharijites gathered around him in Basra, and he led them to al-Ahwaz. {cite:khudari-umayyad-state p.309}
 
-## Apa yang Al-Khudari atribusikan kepadanya
-Al-Khudari mengaitkan kepadanya pandangan bahwa mereka yang ikut berperang adalah orang yang tidak beriman, dan pandangan bahwa anak-anak mungkin akan terbunuh. {cite:khudari-umayyad-state p.309}
+## What al-Khudari attributes to him
+al-Khudari attributes to him the view that those who sit out fighting are unbelievers, and the view that children may be killed. {cite:khudari-umayyad-state p.309}
 
-Buku ini menggambarkan perilaku lembutnya dan kebaikan teman-temannya, menyebutkan bahwa hal ini muncul setelah Kharijite setuju dengan pendapatnya. {cite:khudari-umayyad-state p.309}
+The book describes the gentleness of his outward conduct and the goodness of his company, and notes that this appeared in him after the Kharijites had been of one opinion. {cite:khudari-umayyad-state p.309}
 
-Buku tersebut melaporkan keyakinan tersebut darinya; museum tidak mendukungnya. Data tersebut tidak memuat sumber lain; sumber tambahan diperlukan.
+The book reports these doctrines from him; the museum does not endorse them. The data contain no other source; an additional source is needed.

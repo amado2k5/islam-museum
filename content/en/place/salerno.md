@@ -2,11 +2,10 @@
 id: place/salerno
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/salerno.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Salerno adalah kota yang megah dengan pasar yang ramai di tepi pantai. Al-Idrisi menyebutkan bahwa kota ini terletak sekitar dua belas mil dari pelabuhan Salerno di Lembah Silesa. {cite:nuzhat-al-mushtaq-2002 p.758}
+Salerno is a noble city with populous markets, on the sea shore. Al-Idrisi mentions that it lies about twelve miles from the harbour of Salerno, in the valley of Silsa. {cite:nuzhat-al-mushtaq-2002 p.758}
 
 ## In the Pleiades gazetteer
-Pleiades, catatan terbuka situs kuno, mencantumkan tempat ini dengan judul 'Salernum' (Pleiades No. 433075), diklasifikasikan sebagai pemukiman, mendokumentasikan aktivitas dari 330 SM hingga 640 M. Di antara nama-nama yang tercatat adalah 'Castrum Salerni,' 'Salernon,' dan 'Salerno.' Pleiades menggambarkan kota Campania, yang berasal dari Osco-Etruscan, yang menjadi koloni Romawi pada tahun 197 SM. {cite:pleiades 433075}
+Pleiades, the open gazetteer of ancient places, lists this place under the title «Salernum» (Pleiades no. 433075), classed as settlement, with activity attested from 330 BCE to 640 CE. Among its recorded names are «Castrum Salerni», «Salernon» and «Salerno». Pleiades describes a city of Campania with Osco-Etruscan origins that became a Roman colony in 197 BCE. {cite:pleiades 433075}

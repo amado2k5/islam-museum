@@ -2,28 +2,27 @@
 id: person/mansur-ahmed
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mansur-ahmed.md}
+translators: []
 ---
-## Ringkasan
-Mansour Ahmed adalah seorang pengkhotbah dan debater asal Inggris, salah satu pendiri saluran YouTube DawahWise dan direkturnya bersama Hashem; situs resmi proyek menyatakan bahwa saluran ini "dijalankan oleh Mansour dan Hashim" dan menyediakan edukasi serta membahas isu-isu yang menarik bagi komunitas Muslim melalui debat, siaran langsung, dan video yang berpengetahuan. {cite:dawahwise-website} {cite:youtube-dawahwise}
+## Overview
+Mansur Ahmed is a British street preacher and debater, and a co-founder and co-host of the DawahWise YouTube channel with Hashim; the project's official website states that "DawahWise is a YouTube channel run by Mansur and Hashim, dedicated to providing education and addressing issues relevant to the Muslim community" through debates, live streams and informative videos. {cite:dawahwise-website} {cite:youtube-dawahwise}
 
-Mansour dikenal karena debat publiknya di Preachers' Corner di Hyde Park, London, membahas topik seperti Tritunggal, Inkarnasi, kredibilitas Alkitab, keselamatan, penghargaan ilahi, dan hak-hak perempuan dalam Islam. Ia telah tampil dalam video di saluran Preachers' Corner selama bertahun-tahun, termasuk saluran 'Da'wah in the Preachers' Corner' (SC Dawah) dan Smile2Jannah. {cite:youtube-dawahwise}
+Mansur is known for his public debates at Speakers' Corner in London's Hyde Park, taking up subjects such as the Trinity, the Incarnation, the reliability of the Bible, salvation and divine election, and women's rights in Islam, and he has appeared in Speakers' Corner channels' videos for years, including the SC Dawah channel and Smile2Jannah. {cite:youtube-dawahwise}
 
-Mansour Ahmed tidak memiliki artikel Wikipedia atau entri Wikidata pada tanggal verifikasi (24 Oktober 2026); oleh karena itu, kartu ini didasarkan pada saluran dan situs web proyek, sehingga singkat dan tidak mengaitkan fakta kepadanya yang tidak dapat dibuktikan oleh sumber-sumber tersebut. Saluran hanya menampilkan nama depannya sebagai 'Mansour'; nama lengkap 'Mansour Ahmed' didasarkan pada media sosialnya (@mansurxahmed), yang dihubungkan oleh saluran rekan di bagian pengkhotbah dengan frasa 'Follow Mansour here,' dan tidak dikonfirmasi oleh biografi independen.
+No Wikipedia article and no Wikidata item exist for him as of the check date (24 October 2026); this record therefore rests on the channel and the project's website, is deliberately short, and attributes to him nothing those sources do not support. The channel bills him by his first name alone, "Mansur"; the fuller name Mansur Ahmed rests on his social-media handle @mansurxahmed, linked as "Follow Mansur here" by a fellow Speakers' Corner channel (Smile2Jannah), and is not confirmed by an independent biography.
 
-## Karier dan Karya
-Saluran Dawah Wise didirikan sebagai platform untuk debat dan dialog; pendiri museum mencatat sekitar 469.000 pelanggan pada Oktober 2026, angka platform yang terus berubah. Situs web proyek ini menghubungkan saluran saudara dalam beberapa bahasa dan saluran 'Dawah Wise Gold'. {cite:youtube-dawahwise} {cite:dawahwise-website}
+## Career and work
+The founder's harvest recorded about 469,000 subscribers for the DawahWise channel in October 2026, a platform figure that changes constantly, and the project's website links sister channels in several languages and a DawahWise Gold channel. {cite:youtube-dawahwise} {cite:dawahwise-website}
 
-Mansour menjadi pembawa acara bersama seri saluran bincang-bincang "Demystifying Hinduism" bersama Hashim dan Muhammad, yang menghadirkan akademisi dan pemimpin agama Hindu, termasuk Dr. Howard Reznick, bersama tamu Muslim seperti sejarawan Adnan Rashid; deskripsi seri menyatakan bahwa tujuan undangan Wise adalah untuk mengajar, belajar, dan menginspirasi audiens agar seimbang dan jelas dalam dialog antaragama mereka, serta membangun jembatan dan meningkatkan pemahaman antaragama adalah kepentingan bersama. {cite:youtube-dawahwise}
+Mansur co-hosts the channel's "Demystifying Hinduism" dialogue series with Hashim and Mohammad, which has hosted Hindu academics and religious leaders, among them Dr Howard Resnick, alongside Muslim guests such as the historian Adnan Rashid; the series description states DawahWise's goal "to educate, inform and inspire you, so that you may be balanced and articulate in your interactions during interfaith discussions", and that building bridges and improving interfaith understanding is a common interest. {cite:youtube-dawahwise}
 
-Situs web proyek menyatakan bahwa misinya adalah "memungkinkan orang memperoleh pemahaman yang lebih dalam tentang Islam," mendorong dialog yang bermakna, serta mengeksplorasi dan menerapkan ajaran Islam dalam kehidupan sehari-hari. {cite:dawahwise-website}
+The project's website states its mission as empowering people with a deeper understanding of Islam, fostering meaningful conversations and exploring Islamic teachings and their application in daily life. {cite:dawahwise-website}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
+## Positions and criticism
+This section should be read as a presentation of positions reported by the sources, not as a verdict of the museum on them.
 
-Debat Speakers' Corner secara inheren diadakan dalam suasana kompetitif yang panas, dengan klip dari debat Mansour beredar dengan judul perayaan di saluran penggemar, sementara deskripsi video undangan Wise menegaskan aturan proyek: bahwa dia tidak pernah menyerukan kekerasan atau aktivitas ilegal, menolak mereka yang melakukannya, dan mengharapkan penontonnya mematuhi hukum negara mereka. Saluran ini menekankan dalam siarannya bahwa pendapat tamu dan penelepon adalah pendapat mereka sendiri dan tidak selalu mencerminkan pendapat undangan Wise. {cite:youtube-dawahwise} {cite:dawahwise-website}
+Speakers' Corner debates are by nature adversarial and heated, and clips of Mansur's debates circulate under celebratory titles on fan channels, while DawahWise's own video descriptions publish the project's ground rules: it has never advocated or encouraged violence or illegal activity, completely disavows anyone who commits them, and expects its audience to obey the laws of their localities. In its live streams the channel stresses that the views of guests and callers are their own and do not necessarily reflect those of DawahWise. {cite:youtube-dawahwise} {cite:dawahwise-website}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article need periodic review with clear update dates.

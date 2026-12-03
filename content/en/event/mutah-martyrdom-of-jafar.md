@@ -2,13 +2,12 @@
 id: event/mutah-martyrdom-of-jafar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mutah-martyrdom-of-jafar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Setelah kematian Zaid, [[person/jafar-ibn-abi-talib|Ja'far ibn Abi Talib]] Mengambil tanda masuk [[event/battle-of-mutah|Cocok]]. Dia turun dari kuda merahnya dan memotong kudanya. Konon dia adalah yang pertama melumpuhkan kudanya dalam Islam; kemudian dia bertarung sampai tewas. {cite:ibn-hisham-saqqa}
+After the killing of Zayd, [[person/jafar-ibn-abi-talib|Ja'far ibn Abi Talib]] took the banner at [[event/battle-of-mutah|Mu'tah]]. He dismounted from his sorrel horse and hamstrung it, and it is reported that he was the first to hamstring a mount in Islam; then he fought until he was killed. {cite:ibn-hisham-saqqa}
 
-## Penambahan Ibn Hisham
-Ibn Hisham menambahkan, berdasarkan teks seseorang yang ia percayai, bahwa ia dulu memegang panji dengan tangan kanan sampai terpotong, lalu di tangan kiri sampai terpotong, lalu ia memeluknya dengan lengan atas hingga ia terbunuh, saat berusia tiga puluh tiga tahun. {cite:ibn-hisham-saqqa}
+## Ibn Hisham's additions
+Ibn Hisham adds, on the authority of one he trusts, that he held the banner in his right hand until it was cut off, then in his left until that was cut off, then he embraced it with his upper arms until he was killed, aged thirty-three. {cite:ibn-hisham-saqqa}
 
-Dengan laporan yang disampaikan oleh "Dikatakan bahwa orang Romawi" memukulnya dan membelahnya menjadi dua. {cite:ibn-hisham-saqqa}
+With the report introduced by "it is said", a Roman struck him and cut him in two. {cite:ibn-hisham-saqqa}

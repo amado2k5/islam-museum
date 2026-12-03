@@ -2,11 +2,10 @@
 id: concept/zij-sabi-solar-eclipse-conjunction-limit
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-solar-eclipse-conjunction-limit.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Batas Konjungsi dan Gerhana
-Bab gerhana matahari dimulai dengan memeriksa gerakan lintang tengah pada halaman konjungsi. Jika gerhana berada di antara batas gerhana matahari yang tercetak di halaman konjungsi dan halaman bulan purnama, gerhana mungkin terjadi; jika melebihi atau mundur, tidak akan terjadi gerhana di iklim manapun. Kemudian akuntan menanyakan apakah konjungsi terjadi pada siang hari atau dekat matahari terbit atau terbenam untuk melihat apakah seluruh atau sebagian terlihat. {cite:zij-sabi-nallino-byblion p.161}
+## Conjunction and the eclipse limits
+The chapter on the solar eclipse begins by examining the mean latitude motion at conjunction. If it lies between the solar eclipse limits printed at the top of the conjunction and full-moon pages, an eclipse is possible; if it exceeds or falls short of them, no eclipse occurs in any clime. The reckoner then asks whether the conjunction is in daytime or near sunrise or sunset, to know whether all or part is seen. {cite:zij-sabi-nallino-byblion p.161}
 
-## Kepatuhan batas
-Teks menyatakan bahwa ketika gerhana tidak pasti, batas-batas digunakan untuk pengambilan keputusan, dan ketidakpastian ini terletak di antara dua nilai. {cite:zij-sabi-nallino-byblion p.161}
+## Keeping to the limits
+The text says that where the eclipse is uncertain the limits are used to decide, and that doubt lies between two values. {cite:zij-sabi-nallino-byblion p.161}

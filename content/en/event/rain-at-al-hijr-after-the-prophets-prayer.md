@@ -2,18 +2,17 @@
 id: event/rain-at-al-hijr-after-the-prophets-prayer
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/rain-at-al-hijr-after-the-prophets-prayer.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Orang-orang itu kehilangan air bersama mereka, sehingga mereka mengeluh kepada Nabi, maka ia berdoa dan Allah mengirimkan awan yang turun hingga orang-orang itu dipuaskan dan kebutuhan air mereka terpenuhi. Dalam riwayat Mahmoud ibn Labid, seorang pria yang dikenal munafik berkata ketika melihatnya: awan yang berlalu. {cite:ibn-hisham-saqqa 4/165-166}
+## Summary
+The people awoke with no water and complained of it to the Prophet; he prayed, God sent a cloud and it rained until the people drank their fill and drew what water they needed. In Mahmud ibn Labid's version, a man known for hypocrisy said on seeing it: a passing cloud. {cite:ibn-hisham-saqqa 4/165-166}
 
-## The Novel
-Ketika pagi tiba, dan orang-orang tidak membawa air, mereka mengeluh kepada Nabi, maka ia berdoa, dan Allah mengirimkan awan yang turun hingga orang-orang dikeringkan dan kebutuhan air mereka terpenuhi. {cite:ibn-hisham-saqqa 4/165}
+## The account
+When the people awoke with no water they complained of it to the Prophet; he prayed, and God sent a cloud that rained until the people drank their fill and carried off the water they needed. {cite:ibn-hisham-saqqa 4/165}
 
-Ibn Ishaq menceritakan dari Asim ibn Umar ibn Qatadah dari Mahmoud ibn Labid dari orang-orang dari Banu Abd al-Ashhal bahwa orang-orang mengenali kemunafikan di antara mereka; seorang pria mengenalinya dari saudara, ayah, pamannya, dan keluarganya, lalu beberapa saling menuduh. {cite:ibn-hisham-saqqa 4/166}
+Ibn Ishaq relates from Asim ibn Umar ibn Qatada, from Mahmud ibn Labid, from men of Banu Abd al-Ashhal, that the people used to know the hypocrisy among them — a man knowing it in his brother, father, uncle and clan — yet some shielded others from it. {cite:ibn-hisham-saqqa 4/166}
 
-Mahmoud menceritakan dari seorang pria yang dikenal munafiknya bahwa ia berkata: Ketika awan turun, sebagai jawaban atas seseorang yang bertanya, 'Apakah ada sesuatu setelah ini?' awan berlalu. {cite:ibn-hisham-saqqa 4/166}
+Mahmud reports a man of the hypocrites, well known as such, saying when the cloud rained — in reply to one who asked him "is anything beyond this?" — : a passing cloud. {cite:ibn-hisham-saqqa 4/166}
 
 ## Markers of weakness and doubt
-- Menilai seseorang sebagai munafik didasarkan pada kata-kata narator (Mahmoud ibn Labid dari orang-orang Banu Abd al-Ashhal); teks tersebut tidak menyebutkan nama pria tersebut (hal. 166).
+- The judgement of hypocrisy on the man is the narrator's words (Mahmud ibn Labid from men of Banu Abd al-Ashhal); the text does not name the man (p. 166).

@@ -2,18 +2,17 @@
 id: person/mohammad-hidayatullah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohammad-hidayatullah.md}
+translators: []
 ---
 ## Summary
-Muhammad Hidayatullah (17 Desember 1905 – 18 September 1992) adalah seorang hakim dan negarawan India, Ketua Mahkamah Agung India dari tahun 1968 hingga 1970, Presiden sementara pada tahun 1969, dan Wakil Presiden dari tahun 1979 hingga 1984. Ia belajar di Cambridge dan Lincoln's Inn, serta merupakan tokoh sastra dan penyair. {cite:wikipedia-mohammad-hidayatullah-ar} {cite:wikidata-mohammad-hidayatullah}
+Mohammad Hidayatullah (17 December 1905 – 18 September 1992) was an Indian jurist and statesman who served as chief justice of India from 1968 to 1970, as acting president of India in 1969, and as vice president from 1979 to 1984. Educated at Cambridge and Lincoln's Inn, he was also a scholar of Urdu literature and wrote poetry himself. {cite:wikipedia-mohammad-hidayatullah-en} {cite:wikidata-mohammad-hidayatullah}
 
-## Dari Advokasi hingga Kepresidenan Peradilan
-Hidayatullah lahir pada tahun 1905 dalam keluarga Khan Bahadur Hafiz Muhammad Wilayatullah, seorang pegawai negeri India dan penyair Urdu yang sangat terkenal; Infobox Artikel Inggris menyatakan bahwa ia lahir di Betul, Central Provinces dan Pirar. Ia belajar di Raipur, Morris College, Bangpur, dan Trinity College, Cumbridge—di mana ia meraih juara kedua dan medali emas—dan lulus sebagai pengacara di Lincoln Inn pada usia dua puluh lima tahun. Ia menempuh pendidikan di peradilan Middle Provinces dan Mahkamah Agung hingga menjadi Ketua Mahkamah India pada 25 Februari 1968. {cite:wikipedia-mohammad-hidayatullah-en} {cite:wikipedia-mohammad-hidayatullah-ar}
+## From the bar to the chief justiceship
+Hidayatullah was born in 1905 into the family of Khan Bahadur Hafiz Mohammed Wilayatullah, an Indian Civil Service officer and an Urdu poet of all-India repute; the English article's infobox gives his birthplace as Betul, in the Central Provinces and Berar. Educated at Raipur, at Morris College, Nagpur, and at Trinity College, Cambridge — where he took the second order of merit and a gold medal — he was called to the bar from Lincoln's Inn at twenty-five. He rose through the judiciary of the Central Provinces and the Supreme Court to become chief justice of India on 25 February 1968. {cite:wikipedia-mohammad-hidayatullah-en} {cite:wikipedia-mohammad-hidayatullah-ar}
 
-## Presidensi Sementara dan Wakil Presiden
-Ketika Presiden Zakir Hussain meninggal saat menjabat pada Mei 1969, dan Wakil Presiden F. F. Geary mengundurkan diri dari jabatan presiden sementara untuk mencalonkan diri, Hidayatullah — sebagai Ketua Mahkamah Agung — menjabat sebagai Presiden India sementara dari 20 Juli hingga 24 Agustus 1969. Ia pensiun dari dunia peradilan pada Desember 1970 dan kemudian kembali ke posisi senior sebagai Wakil Presiden India dari 1979 hingga 1984. Ia meninggal di Bombay pada 18 September 1992. Tidak ada sumber yang menyebutkan sekte agamanya dalam catatan ini, karena tidak ada sekte yang tercatat untuknya. {cite:wikipedia-mohammad-hidayatullah-en} {cite:wikipedia-mohammad-hidayatullah-ur} {cite:wikidata-mohammad-hidayatullah}
+## Acting president and vice president
+When President Zakir Husain died in office in May 1969, and Vice President V. V. Giri resigned his acting presidency to contest the election, Hidayatullah, as chief justice, served as acting president of India from 20 July to 24 August 1969. He retired as chief justice in December 1970 and returned to high office as vice president of India from 1979 to 1984. He died at Bombay on 18 September 1992. No source read for this record names a religious school for him, and none is recorded. {cite:wikipedia-mohammad-hidayatullah-en} {cite:wikipedia-mohammad-hidayatullah-ur} {cite:wikidata-mohammad-hidayatullah}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

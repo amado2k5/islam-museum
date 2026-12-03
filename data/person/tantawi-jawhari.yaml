@@ -23,15 +23,16 @@ regions: [egypt-nile]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 relations:
+  - { type: died_in, target: place/cairo, sources: [source/al-aalam] }
   - { type: lived_in, target: place/misr, sources: [source/wikidata], confidence: low, note: "Nisba مصري attested in the record." }
 external_ids: { openiti: "1358TantawiJawhari" }
-sources: [source/mawsuat-a3lam-ulama-adaba, source/openiti-corpus]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/openiti-corpus, source/al-aalam]
 status:
   review: published
   completeness: 3
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج5 ص574"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch62
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 3 p. 230 (entry read in the OpenITI/Shamela text); Mawsuat A'lam al-Ulama wa-al-Udaba"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-50

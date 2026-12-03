@@ -2,11 +2,10 @@
 id: work/covenant-of-ayla
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/covenant-of-ayla.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Perintah perjalanan aman yang ditulis oleh Nabi kepada Yohanes putra Raba' dan umat Ayla — kapal dan karavan mereka di darat dan laut, serta mereka yang bersama dari Suriah, Yaman, dan pesisir — memberikan mereka perjanjian Allah dan perjanjian Muhammad, serta menetapkan bahwa siapa pun yang melakukan kejahatan tidak akan menyelamatkan hartanya, juga tidak boleh menghalangi mereka dari air yang mereka temui atau jalan yang mereka cari melalui darat atau laut. {cite:ibn-hisham-saqqa 4/169}
+## Summary
+A writ of safe-conduct the Prophet wrote for Yuhanna ibn Ru'ba and the people of Ayla — their ships and their caravans on land and sea, and whoever was with them of the people of Syria, Yemen and the coast — granting them God's covenant and Muhammad's covenant, and stating that whoever of them commits an offence, his wealth does not save himself, and that they may not be barred from water they come to nor a road they seek on land or sea. {cite:ibn-hisham-saqqa 4/169}
 
-## Catatan
-Ibn Ishaq mengutip teks tertulis; hanya ringkasannya yang disimpan di sini, karena teks lengkapnya melebihi batas kutipan (empat puluh kata). {cite:ibn-hisham-saqqa 4/169}
+## Note
+Ibn Ishaq transmits the writ's text; only its summary is kept here, since the full text exceeds the quotation limit (forty words). {cite:ibn-hisham-saqqa 4/169}

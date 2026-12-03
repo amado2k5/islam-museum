@@ -2,15 +2,21 @@
 id: practice/pouncing-in-persian-painting
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/pouncing-in-persian-painting.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/titley-persian-miniature-painting-1983 scan pp. 215–217, 222–223"
+  translator_of: content/ar/practice/pouncing-in-persian-painting.md
 ---
-## Ringkasan
-Menyembur adalah metode untuk memindahkan gambar atau bagian dari sebuah komposisi: kulit gazelle transparan diletakkan di atas aslinya dan garisnya digambar di atasnya, lalu garis tersebut ditusuk dengan jarum halus, kemudian kulit berlubang diletakkan di atas kertas dan arang dituangkan di atasnya dalam kantong jaring untuk melewati lubang-lubang, lalu garis digambar untuk membimbing juru tulis. {cite:titley-persian-miniature-painting-1983 p. 215} Contohnya adalah gambar seorang ksatria dan singa di atas kulit dalam sebuah album di perpustakaan Museum Tob Kapi (Treasury 2153). {cite:titley-persian-miniature-painting-1983 p. 215}
+## Summary
+Pouncing was a way of copying a miniature or part of a composition: transparent deerskin was laid over the original and its outline traced, the line closely pricked with a fine needle, then the pricked skin laid on the paper and charcoal dabbed on it from a mesh bag, penetrating the holes to leave a guiding outline. {cite:titley-persian-miniature-painting-1983 p. 215} An example is a horseman and lion traced on skin in an album in the Topkapı Palace Museum Library (Hazine 2153). {cite:titley-persian-miniature-painting-1983 p. 215}
 
-## Pengaruhnya terhadap Metode
-Nora Titley mengatakan bahwa komposisi dapat terdiri dari detail yang disampaikan melalui perforasi, dan orang diambil dari gambar manuskrip berbeda sesuai keinginan juru tulis. Oleh karena itu, gaya dari berbagai aliran dan era dapat digabungkan dalam satu manuskrip dari akhir abad keenam belas. {cite:titley-persian-miniature-painting-1983 p. 215} Ksatria itu muncul di atas kuda setengah tunggang, mengacungkan tombak, busur, atau pedangnya dalam gambaran dari semua gambaran Persia, termasuk adegan pertempuran Behzad sekitar tahun 1493 M, yang disalin dengan setia pada abad keenam belas. {cite:titley-persian-miniature-painting-1983 p. 215}
+## Effect on style
+Norah Titley notes that compositions could be assembled from pounced details and figures taken from various manuscripts at the copier's whim, so that styles of different schools and periods may occur in one late sixteenth-century manuscript. {cite:titley-persian-miniature-painting-1983 p. 215} The half-rearing horse with its rider poised with spear, bow or sword occurs in all periods of Persian painting, as in a battle scene by Bihzad of about 1493 faithfully copied in the sixteenth century. {cite:titley-persian-miniature-painting-1983 p. 215}
 
-## Gambar lain tentang transportasi
-Kadang-kadang, pemindahan dilakukan dengan menindih kelompok orang pada gambar manuskrip itu sendiri untuk meninggalkan tanda pada daun di bawahnya, seperti yang terjadi pada gambar pembunuhan Siavash dari Tabriz Shahnameh pada tahun 1536 (Add. 15531), di mana penonton menembus para pahlawan. {cite:titley-persian-miniature-painting-1983 p. 217} Pelukis India Mughal juga menggunakan perforasi, dan stensil sering digunakan untuk dekorasi perbatasan di Iran, India, dan Turki. {cite:titley-persian-miniature-painting-1983 p. 217} Titley percaya bahwa pengulangan formasi melalui perforasi dan gambar persiapan memungkinkan pelacakan rantai kontinu dari Baghdad pada tahun 1396 M hingga Herat pada tahun 1790-an. {cite:titley-persian-miniature-painting-1983 p. 222} {cite:titley-persian-miniature-painting-1983 p. 223}
+## Other forms of copying
+Copies were also made by pricking round groups of figures in a manuscript painting itself, as was done to the murder of Siyavush in the Tabriz Shahnama of 1536 (Add. 15531), where the bystanders, not the main characters, were pricked. {cite:titley-persian-miniature-painting-1983 p. 217} Mughal artists used pouncing too, and stencils were widely used for border designs in Iran, India and Turkey. {cite:titley-persian-miniature-painting-1983 p. 217} For Titley, repetition by pounces and sketches lets one trace a continuous chain from Baghdad in 1396 to Herat in the 1490s. {cite:titley-persian-miniature-painting-1983 p. 222} {cite:titley-persian-miniature-painting-1983 p. 223}

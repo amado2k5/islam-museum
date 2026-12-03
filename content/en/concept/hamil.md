@@ -2,44 +2,37 @@
 id: concept/hamil
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hamil.md}
+translators: ["Claude Haiku 5.5, draft translation"]
 ---
 
-## Ringkasan
+## Overview
 
-Wanita hamil adalah wanita hamil, dan keputusannya meliputi darah, puasa, pernikahan, perceraian, masa tunggu, pemeliharaan, hudud, dan penyerangan terhadap janin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6729}
+A pregnant woman (hamil) is a woman carrying a child. The rules cover her blood, fasting, marriage, divorce, waiting period, maintenance, penalties and injury to the foetus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6729}
 
-## Darah dan puasa
+## Blood and fasting
 
-Biasanya, tidak ada darah yang keluar dari wanita hamil, dan darah yang Anda lihat selama kehamilan dianggap sebagai istihada menurut Hanafi dan Hanbali, dan mengenai darah antar kelahiran, ada dua pendapat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6730}
+Blood is normally not discharged during pregnancy. Blood seen during pregnancy counts as irregular bleeding in the Hanafi and Hanbali views; the blood between two births is disputed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6730}
 
-Seorang wanita hamil dapat berpisah puasa jika dia takut untuk dirinya sendiri atau anaknya, dan dia harus menebus puasa itu. Ada perbedaan pendapat mengenai kewajiban fidya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6730}
+A pregnant woman may break her fast if she fears harm to herself or the child, and must make up the days; whether a ransom (fidya) is due is disputed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6730}
 
-## Pernikahan dan perceraian
+## Marriage and divorce
 
-Pernikahan wanita hamil yang dianggap berzina menurut Shafi'i dan Hanafi memerlukan pertobatan, dan Maliki melarang pernikahannya sebelum persalinan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6731} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732}
+The Shafiis and Hanafis allow a pregnant woman of unlawful union to marry; the Hanbalis require repentance, and the Malikis forbid marriage before birth. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6731} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732}
 
-Perceraian wanita hamil berlaku dan tidak dapat dibatalkan, dan jika dia hamil, perceraian berlaku segera sesuai dengan mayoritas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732}
+A divorce of a pregnant woman is valid, revocable or final. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732}
 
-## Masa tunggu dan pemeliharaan
+## Waiting period and maintenance
 
-Menurut mayoritas ahli hukum, masa tunggu bagi wanita hamil adalah wajib, dan pemeliharaan wanita hamil yang bercerai wajib sampai dia melahirkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6733}
+The waiting period of a pregnant woman ends with the birth, in the view of most jurists. A pregnant divorcee is maintained until she gives birth. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6732} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6733}
 
-Pendapat berbeda mengenai pemeliharaan bagi wanita hamil yang tidak patuh dan pemeliharaan bagi wanita hamil yang suaminya telah meninggal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6733} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6734}
+## Penalties and injury
 
-## Perbatasan dan Agresi
+Penalties are not carried out on a pregnant woman until she gives birth. A blow that causes a stillborn foetus requires a ghurra, the value of a slave or a female slave. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6736} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6737}
 
-Hukuman bagi wanita hamil tidak dilaksanakan sampai ia melahirkan, dan dilempari batu ditunda sampai anak disapih menurut mayoritas ahli hukum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6736}
+## Death and burial
 
-Menyerang wanita hamil adalah kejahatan, dan janin yang mati dianggap sebagai penyebab kematian menurut pendapat para ahli hukum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6737}
+If a pregnant woman dies with a living foetus, the body may be opened to save the child, according to the Hanafi and Shafii views. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6738}
 
-## Orang mati dan janin
+## Animals
 
-Jika wanita hamil meninggal dan memiliki janin hidup di dalam rahimnya, perutnya akan terbelah menurut Hanafi dan Shafi'i, jika hidupnya penuh harapan, dan pemakamannya ditunda. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6738} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6739}
-
-## kehamilan hewan
-
-Janin pada hewan dianggap sah menurut zakat ibunya menurut mayoritas ahli hukum, dan wanita hamil tidak dianggap sebagai zakat pada hewan tersebut, juga tidak diperbolehkan membuat pengecualian untuk janin dalam penjualan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6740}
-
-Catatan: Putusan rinci dalam istilahnya (masa tunggu, pernikahan, perceraian, hudud, kejahatan berat, aborsi). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6729}
+A foetus is slaughtered by its mother's slaughter according to most jurists. A pregnant animal is not taken as zakat, and a foetus cannot be included in a sale as a separate item. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6740}

@@ -2,11 +2,10 @@
 id: person/unayf-ibn-milla
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/unayf-ibn-milla.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Siapa itu [[group/banu-dubayb|Beruang]] Astaga, saudara. [[person/hassan-ibn-milla|Hassan bin Millah]]. Dia dulu berkuda bersamanya dan bersama [[person/abu-zayd-ibn-amr-al-dubaybi|Abu Zaid ibn Amr]] ke pasukan Zaid ibn Haritha, yang menunggang kuda milik Mila Raghal. Para rekannya takut pada lidahnya, dan mereka sepakat bahwa hanya Hassan yang akan berbicara. {cite:ibn-hisham-saqqa 4/262}. Ketika seorang ksatria dari pasukan mendorong mereka pergi, ia mengucapkan sepatah kata di hadapan Islam agar mereka bertempur, sehingga Hasan mengikatnya dan berkuda malam itu menuju Rifa' ibn Zayd {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/263}.
+Of the [[group/banu-dubayb|Dubayb]] of Judham, brother of [[person/hassan-ibn-milla|Hassan ibn Milla]]. He rode with him and with [[person/abu-zayd-ibn-amr-al-dubaybi|Abu Zayd ibn Amr]] to the army of Zayd ibn Haritha, on the horse of Milla Raghal. His two companions feared his tongue, and they agreed that only Hassan should speak {cite:ibn-hisham-saqqa 4/262}. When a horseman of the army drove them, he uttered a word of pre-Islamic speech to urge them on to fight, and Hassan restrained him, and rode that night to Rifa'a ibn Zayd {cite:ibn-hisham-saqqa 4/262} {cite:ibn-hisham-saqqa 4/263}.
 
-## Tanda Baru
-- Laporan ini muncul dalam konteks [[event/raid-of-zayd-on-judham|Serangan ke Goodham]] Dalam Ibn Ishaq, tanpa rantai bernama. {cite:ibn-hisham-saqqa 4/262}
+## Notes on the report
+- The report comes from the context of [[event/raid-of-zayd-on-judham|the raid on Judham]] in Ibn Ishaq, without a named chain. {cite:ibn-hisham-saqqa 4/262}

@@ -2,11 +2,10 @@
 id: place/najafabad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/najafabad.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Najafabad adalah sebuah kota di Provinsi Isfahan, Iran. Namanya tidak muncul dalam dua jilid buku Yaqub "Jami' al-Buldan" yang ia baca untuk museum ini, sehingga halaman ini hanya mengandalkan apa yang tercatat dalam catatan Jerman.
+Najafabad is a city in Isfahan Province, Iran. Its name does not appear in the two volumes of Yaqut's Mu'jam al-buldan read for this museum, so this page rests only on what the German gazetteer records.
 
 ## In the iDAI.gazetteer
-iDAI.gazetteer dari Institut Arkeologi Jerman mencantumkan tempat ini di bawah nomor 2753512 sebagai tempat berpenduduk, dengan nama Inggris yang lebih disukai 'Najafabad.' Unit induk dalam hierarki adalah unit administratif 'Isfahan (Astana).' Dua nama Persia terdaftar, satu dalam terjemahan fonetik Latin ('Najafabad') dan satu lagi dalam aksara Persia ('Najafabad'), yang menghubungkan tempat ini dengan nama geografis 418606. {cite:idai-gazetteer 2753512}
+The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2753512 as a populated place, with the preferred name «Najafābād» in English. Its parent in the hierarchy is the administrative unit «Isfahan (Ostan)». It records two Persian names, one in Latin transliteration («Najafābād») and one in Persian script ⁦(«نجف آباد»)⁩, and it links the place to GeoNames no. 418606. {cite:idai-gazetteer 2753512}

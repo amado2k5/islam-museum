@@ -2,14 +2,13 @@
 id: work/al-jawab-al-sahih-li-man-baddala-din-al-masih
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-jawab-al-sahih-li-man-baddala-din-al-masih.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-"Jawaban yang Benar untuk Mereka yang Menggantikan Agama Kristus" oleh Ibn Taymiyyah (661–728 H) {cite:jawab-sahih-ibn-taymiyya-edition p.1}. Ia menulisnya sebagai tanggapan atas surat yang diterimanya dari Siprus dan dikaitkan dengan seorang biarawan. Pendahuluan edisi menyatakan bahwa balasan mengikuti urutan surat itu sendiri {cite:jawab-sahih-ibn-taymiyya-edition p.3}.
+## Summary
+"al-Jawab al-Sahih li-man Baddala Din al-Masih" (The Correct Answer to Whoever Altered the Religion of Christ) by Ibn Taymiyya (661–728 AH) {cite:jawab-sahih-ibn-taymiyya-edition p.1}. He wrote it as a reply to a letter that reached him from Cyprus and was attributed to a monk. The preface to the edition says that the reply follows the order of the letter itself {cite:jawab-sahih-ibn-taymiyya-edition p.3}.
 
-## Metode respons
-Pendahuluan menjelaskan bahwa pada bab-bab awal, penulis menanggapi mereka yang mengklaim bahwa misi hanya untuk orang Arab. Ia kemudian berargumen bahwa terjadi perubahan dalam kepercayaan orang Kristen dan Yahudi, menggunakan teks dari kitab-kitab sebelumnya serta dari Al-Qur'an dan Sunnah {cite:jawab-sahih-ibn-taymiyya-edition p.4}.
+## Method of the reply
+The preface explains that in the first chapters the author replied to those who claimed that the mission was for the Arabs alone. He then argued that alteration had occurred in the beliefs of Christians and Jews, using texts from earlier books and from the Qur'an and the Sunna {cite:jawab-sahih-ibn-taymiyya-edition p.4}.
 
-## Catatan tentang sumber
-Entri ini hanya mengandalkan halaman pertama volume pertama. Edisi dan editornya belum diverifikasi, dan tidak ada penilaian atau pendapat yang bertentangan dengan putusan ini yang ditambahkan di sini.
+## Note on the source
+This entry is based only on the first pages of the first volume. The edition and its editor have not yet been verified, and no ruling or view contrary to this one has been added here.

@@ -2,11 +2,10 @@
 id: person/siraj-al-din-al-fayyumi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/siraj-al-din-al-fayyumi.md}
+translators: []
 ---
 ## Overview
-Siraj al-Din Abdul Latif ibn Ahmad al-Fayoumi al-Shafi'i, yang tinggal di Aleppo, memegang jabatan gubernur di tentara di sana, lalu dipindahkan, kemudian belajar di al-Zahriya sampai terjadi perselisihan; ia mempelajari Al-Qur'an di mihrab Masjid Agung dan memberikan pelajaran tentang kebangkitan setelah shalat subuh di mihrab Hanbali—mahir dalam hukum warisan dan berpartisipasi dalam bidang lain, serta puisi dan prosa atas namanya. {cite:shadharat-dhahab p. 25, 17}
+Siraj al-Din 'Abd al-Latif b. Ahmad al-Fayyumi the Shafi'i, resident of Aleppo; he held the judgeship of the army there, was removed, then held teaching at the Zahiriyya until it was contested over him; he taught Qur'an in the mihrab of the Great Mosque and gave the mi'ad lesson after dawn prayer in the Hanbali mihrab — proficient in the law of inheritance, a sharer in other fields, with verse and prose to his name. {cite:shadharat-dhahab p. 25, 17}
 
-## pembunuhan
-Ketika Al-memberinya puisi dan prosa, ia memberinya izin; kemudian ia meninggalkan Aleppo menuju Kairo, di mana ia ditemukan tewas di Khan Ghabaghib, tidak membalas darah—setelah membunuh putranya Omar, seorang hakim militer, di tempat yang sama setahun sebelumnya. {cite:shadharat-dhahab p. 25, 17}
+## His murder
+When al-Ta'i presented him with verse and prose he gave him licence; then he left Aleppo bound for Cairo, and at Khan Ghabaghib he was found murdered, his blood unavenged — as his son 'Umar, the army's qadi, had been killed in the very same spot a year before. {cite:shadharat-dhahab p. 25, 17}

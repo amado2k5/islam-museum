@@ -1,15 +1,14 @@
 ---
 id: person/ibn-al-salar
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-salar.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
 ## Summary
-Abu al-Hasan Ali ibn al-Salar adalah seorang wazir Fatimiyah, putra seorang komandan yang masuk dinas Fatimiyah setelah penaklukan Yerusalem pada tahun 491 H (1098 M). Ia mengambil alih jabatan wazir pada tahun 544 (1149 M) dan tewas pada tahun 548 H (1153 M).
+Abu 'l-Hasan 'Ali ibn al-Salar was a Fatimid vizier, the son of an Artukid officer who entered Fatimid service after the Egyptians took Jerusalem in 491/1098. He seized the vizierate in 544/1149 and was killed in 548/1153.
 
 ## Encyclopaedia of Islam account
-Ensiklopedia Islam (edisi kedua, tanpa tanda tangan) menyebutkan bahwa ayahnya, seorang perwira senior, masuk dinas Fatimiyah setelah penaklukan Yerusalem pada tahun 491 (1098 M), dan bahwa putranya menikah dengan janda seorang pangeran Ziri yang meninggal dalam pengasingan di Alexandria. Ia pertama kali muncul sebagai gubernur Alexandria pada awal masa pemerintahan Al-Zafir. Pada 7 Sha'ban 544 (10 Desember 1149 M), ia berbaris ke Kairo bersama pasukan dan tinggal di wazir yang ditinggalkan oleh pendahulunya, Ibn Massal. Al-Zafir terpaksa menerimanya sebagai wazir dengan gelar Raja yang Adil. {cite:encyclopaedia-of-islam-2 vol. 1 p. 217}
+The Encyclopaedia of Islam (2nd ed.), unsigned, says that the father, an Artukid officer, entered Fatimid service after the taking of Jerusalem in 491 (1098), and that the son married the widow of a Zirid prince who had died in exile at Alexandria. Ibn al-Salar first appears as governor of Alexandria at the beginning of the reign of al-Zafir. On 7 Sha'ban 544 (10 December 1149) he marched on Cairo with troops and installed himself in the vizier's house, which his predecessor Ibn Masal had left. Al-Zafir was forced to accept him as vizier with the title al-Malik al-'Adil. {cite:encyclopaedia-of-islam-2 vol. 1 p. 217}
 
-Ia mencoba bersekongkol melawan khalifah, tetapi khalifah mengetahui masalah tersebut dan membalas dengan membunuh kelompok anak laki-laki itu. Kemudian ayah tirinya, Abbas ibn Abi al-Futuh, membunuhnya, yang memerintahkan putranya Nasr untuk membunuhnya pada 6 Muharram 548 (3 April 1153 M) sekitar waktu itu. Nasr memberitahu ayahnya tentang merpati pos itu, sehingga Abbas kembali dari Ascalon untuk mengambil alih pemerintahan di Kairo. Artikel tersebut mencatat bahwa Ibn al-Salar adalah yang pertama mempertimbangkan aliansi dengan Nur al-Din melawan bangsa Franka, dan bahwa ia mengirim armada Mesir pada tahun 546 (1151 M) ke Jaffa, Sidon, Beirut, dan Tripoli sebagai balas dendam atas serangan Frank ke Farma tahun sebelumnya. {cite:encyclopaedia-of-islam-2 vol. 1 p. 218}
+He tried to plot against the caliph, but the caliph learned of it and took a bloody revenge by wiping out the corps of pages. Ibn al-Salar was himself killed by his stepson 'Abbas b. Abi 'l-Futuh, who had his son Nasr assassinate him on 6 Muharram 548 (about 3 April 1153). Nasr informed 'Abbas by carrier pigeon, and 'Abbas, who had been commanding the garrison of Ascalon, hastened back to Cairo to take power. The article's important point is that Ibn al-Salar was the first to consider an entente with Nur al-Din to make common cause against the Franks. As proof of good will he sent Egyptian fleets against Jaffa, Sidon, Beirut and Tripoli in 546 (1151), as reprisal for the Frankish sack of Farama the year before. {cite:encyclopaedia-of-islam-2 vol. 1 p. 218}

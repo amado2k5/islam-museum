@@ -2,14 +2,13 @@
 id: person/qays-ibn-abi-hazim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qays-ibn-abi-hazim.md}
+translators: []
 ---
-## Ringkasan
-Qays ibn Abi Hazim, Imam Abu Abdullah al-Ahmsi al-Bajali dari Kufa, seorang pembicara hadis dari Kufa; ia berangkat untuk menemui Nabi yang wafat saat Qays masih dalam perjalanan. Abu Bakr, Umar, Uthman, Ali, Abu Ubaidah, Ibn Mas'ud, dan banyak sheikh mendengar hal ini, dan bertempur di Yamama. {cite:tazkirat-al-huffaz j.1 p.61}
+## In brief
+Qays b. Abi Hazim, the imam Abu Abdallah al-Ahmasi al-Bajali of Kufa, hadith-master of Kufa; he set out to reach the Prophet, who died while Qays was still on the road, so he heard Abu Bakr, Umar, Uthman, Ali, Abu Ubayda, Ibn Mas'ud, and many of the elders, and he fought at Yamama. {cite:tazkirat-al-huffaz j.1 p.61}
 
-## Transportasi
-Bayan ibn Bishr, Al-'Amish, Isma'il ibn Abi Khalid, dan lainnya menceritakan darinya; Yahya ibn Ma'in dan lainnya menyatakan bahwa ia dapat dipercaya. Meskipun Ibn al-Madini mengatakan kepada Yahya ibn Sa'id bahwa riwayat 'Kalb al-Huwayf' ditolak, al-Dhahabi memutuskan bahwa hadits beliau digunakan sebagai bukti di semua kelompok Islam. {cite:tazkirat-al-huffaz j.1 p.61-62}
+## Transmission
+Bayan b. Bishr, al-A'mash, Isma'il b. Abi Khalid, and others narrated from him; Yahya b. Ma'in and others declared him reliable, and though Ibn al-Madini told Yahya b. Sa'id that the report of Kalab al-Hawa'ib was objectionable, al-Dhahabi ruled that his hadith is used as proof in all the collections of Islam. {cite:tazkirat-al-huffaz j.1 p.61-62}
 
-## Kematiannya
-Ia meninggal pada tahun 97 AH, bersama dengan laporan lain juga. {cite:tazkirat-al-huffaz j.1 p.62}
+## His death
+He died in 97 AH, with other reports as well. {cite:tazkirat-al-huffaz j.1 p.62}

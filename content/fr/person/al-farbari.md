@@ -2,14 +2,10 @@
 id: person/al-farbari
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-farbari.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-farbari.md}
 ---
-## Présentation
-Abu Abd Allah Muhammad ibn Yusuf ibn Matr ibn Salih ibn Bishr al-Farbari est le transmetteur du Sahih d’al-Bukhari d’après son auteur ; on voyageait pour lui en entendre la lecture, et il fut le dernier à transmettre le Sahih directement d’al-Bukhari. {cite:wafayat-ayan v.4 p.289}
+## Résumé
+Abu Abdullah Muhammad ibn Yusuf ibn Matar ibn Salih ibn Bishr al-Farbari : La narration de « Sahih al-Bukhari » de sa part fit que les gens se rendaient vers lui et entendaient ce livre de sa part. Il fut le dernier à narrer la collection authentique d'al-Boukhari. {cite:wafayat-ayan v.4 p.289}
 
-Il naquit en 231 H et mourut le 3 shawwal 320 H (vers 932 ap. J.-C.) ; sa nisba renvoie à Farbar, ville au bord du Jayhun au-delà de Boukhara. {cite:wafayat-ayan v.4 p.289}
+Il est né en l'an 231 H et est mort le troisième jour de Shawwal en 320 H (831 AD). Sa lignée vient de Farbar, une ville à la lisière de Jihun près de Boukhara. {cite:wafayat-ayan v.4 p.289}

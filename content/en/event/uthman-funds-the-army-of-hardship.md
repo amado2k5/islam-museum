@@ -2,18 +2,17 @@
 id: event/uthman-funds-the-army-of-hardship
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/uthman-funds-the-army-of-hardship.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Nabi mendorong orang kaya untuk menghabiskan dan membawa anak domba di jalan Allah, sehingga ia membawa manusia di antara mereka. Uthman ibn Affan menghabiskan uang yang besar yang tiada tandingannya oleh Ibn Ishaq; Ibn Hisham menambahkan tentang 'Siapa yang dipercaya' bahwa itu adalah seribu dinar dan Nabi berkata: Ya Allah, sukalah Uthman, karena aku senang padanya. {cite:ibn-hisham-saqqa 4/161}
+## Summary
+The Prophet urged the wealthy to spend and provide mounts for God's cause; men of them provided mounts, and Uthman ibn Affan spent a great sum none matched per Ibn Ishaq — to which Ibn Hisham adds, from "one he trusted", that it was a thousand dinars, and that the Prophet said: O God, be pleased with Uthman, for I am pleased with him. {cite:ibn-hisham-saqqa 4/161}
 
-## The Novel
-Nabi serius dalam perjalanannya, memerintahkan orang-orang untuk bersiap dan mundur, serta mendesak orang kaya untuk menyediakan biaya dan membawa beban di jalan Allah. {cite:ibn-hisham-saqqa 4/161}
+## The account
+The Prophet pressed on in his journey's preparation, ordered the people to equip themselves and gather close, and urged the wealthy to spend and provide mounts for God's cause. {cite:ibn-hisham-saqqa 4/161}
 
-Maka orang-orang kaya mengambil inisiatif dan memperhitungkan, dan Uthman ibn Affan menghabiskan sejumlah besar uang yang tak tertandingi oleh siapa pun. {cite:ibn-hisham-saqqa 4/161}
+Men of the wealthy provided mounts seeking reward, and Uthman ibn Affan spent a great sum none spent the like of. {cite:ibn-hisham-saqqa 4/161}
 
-Ibn Hisham berkata: Seseorang yang saya percaya mengatakan bahwa Uthman menghabiskan seribu dinar dalam pasukan kesusahan selama Pertempuran Tabuk. Nabi berdoa untuknya: Ya Allah, berkesukasukaan Uthman, karena aku senang padanya. {cite:ibn-hisham-saqqa 4/161}
+Ibn Hisham said: one I trust told me that Uthman spent on the Army of Hardship on the Tabuk expedition a thousand dinars — and the Prophet spoke his prayer for him: O God, be pleased with Uthman, for I am pleased with him. {cite:ibn-hisham-saqqa 4/161}
 
 ## Markers of weakness and doubt
-- Ibn Hisham berkata: "Seseorang yang saya percaya memberitahu saya" mengenai jumlah seribu dinar dan permohonan; tambahan ini berasal dari Ibn Hisham dari narator yang tidak disebutkan namanya dan bukan dari narasi Ibn Ishaq (hal. 161).
+- Ibn Hisham says "one I trust told me" for the thousand dinars and the prayer; this addition is Ibn Hisham's from an unnamed narrator, not Ibn Ishaq's account (p. 161).

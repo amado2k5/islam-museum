@@ -2,8 +2,7 @@
 id: person/al-tizini-muhammad-ibn-muhammad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-tizini-muhammad-ibn-muhammad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Muhammad ibn Muhammad ibn Abi Bakr al-Tizini al-Halabi al-Hanafi, astronom dan matematikawan dari Aleppo. Ia dikaitkan dengan kota Tizan dekat Aleppo. Ia lahir pada tahun 828 H (1424 M) dan meninggal pada tahun 911 H (1505 M). {cite:mawsuat-a3lam-ulama-adaba p.745}
+## Overview
+Muhammad ibn Muhammad ibn Abi Bakr al-Tizini al-Halabi al-Hanafi, an astronomer and mathematician from Aleppo, attributed to the town of Tizin near Aleppo. He was born in 828 AH (1424 CE) and died in 911 AH (1505 CE). {cite:mawsuat-a3lam-ulama-adaba p.745}

@@ -2,12 +2,11 @@
 id: group/naqshbandiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/naqshbandiyya.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
 ## Overview
-Tarekat Naqshbandi dianggap sebagai salah satu tarekat Sufi yang paling tersebar luas dalam sejarah Islam; tarekat ini dinamai menurut Baha' al-Din Naqshband di Bukhara (wafat 791 H / 1389 M) dan sejak awal di Asia Tengah telah ditandai dengan ingatan diam (ingatan tersembunyi) alih-alih kenangan yang terdengar, dan dengan kejelasan yang tampak {cite:trimingham-sufi-orders-1998 p. 31}.
+The Naqshbandi order is among the most widespread Sufi orders in Islamic history; it is named after Baha al-Din Naqshband of Bukhara (d. 791 AH/1389 CE) and was marked from its Central Asian beginnings by silent remembrance (dhikr khafi) rather than audible dhikr, and by outward sobriety {cite:trimingham-sufi-orders-1998 p. 31}.
 
-## Distribusi dan cabang
-Sistem ini meluas dari Khorasan ke wilayah Ottoman dan kemudian ke India, di mana cabang paling terkenal — dikenal — berasal pada masa pemerintahan Ahmad Sirhindi; studi modern mendokumentasikan jaringan Mujaddidi yang meluas di Yarkand, Kabul, dan Sindh pada abad kedelapan belas dan kesembilan belas {cite:ziad-naqshbandi-mujaddidi-2018}. Survei Zoon membuktikan afiliasi Naqshbandi para sarjana era Ottoman {cite:kashf-zunun-furqan}.
+## Spread and branches
+The order extended from Khorasan into the Ottoman lands and then into India, where its best-known branch — the Mujaddidi — arose under Ahmad Sirhindi; recent scholarship documents its Mujaddidi networks running through Yarkand, Kabul and Sindh in the eighteenth and nineteenth centuries {cite:ziad-naqshbandi-mujaddidi-2018}. Kashf al-Zunun attests Naqshbandi affiliations of Ottoman-era scholars {cite:kashf-zunun-furqan}.

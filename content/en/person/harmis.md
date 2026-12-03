@@ -2,14 +2,13 @@
 id: person/harmis
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/harmis.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Hermes, seorang cendekiawan yang berada di Babilon. Ibn al-Nadim dalam "Al-Mihr," dalam laporannya dari Abu Sahl, menggambarkannya sebagai salah satu yang paling lengkap dalam pikiran, paling akurat dalam pengetahuan, dan paling tepat dalam pemikiran. {cite:fihrist-ibn-al-nadim p.332-333}
+Hermes, a scholar who was in Babylon. Ibn al-Nadim in the "Fihrist", reporting from Abu Sahl, describes him as among the most complete of its people in reason, the most correct in knowledge and the most subtle in thought. {cite:fihrist-ibn-al-nadim p.332-333}
 
 ## The account
-Narasi mengatakan bahwa para sarjana tercerai-berai setelah kemunculan Nabi. Hermes jatuh ke tanah Mesir, memerintah rakyatnya, membangun tanahnya, mengatur penduduknya dengan baik, dan menunjukkan pengetahuannya di sana, sementara sebagian besar pengetahuan tetap di Babilon. {cite:fihrist-ibn-al-nadim p.332-333}
+The account says that the scholars scattered after the appearance of the Prophet. Hermes fell to the land of Egypt, ruled its people, built up its land, set its inhabitants in good order, and displayed his knowledge there, while most of the knowledge remained in Babylon. {cite:fihrist-ibn-al-nadim p.332-333}
 
-Novel ini dikaitkan dengan Abu Sahl dalam "The Festival," dan data museum tidak memiliki sumber sekunder untuknya, sehingga diperlukan sumber tambahan.
+The account is ascribed to Abu Sahl in the "Fihrist", and the museum's data holds no second source for it, so it needs an additional source.

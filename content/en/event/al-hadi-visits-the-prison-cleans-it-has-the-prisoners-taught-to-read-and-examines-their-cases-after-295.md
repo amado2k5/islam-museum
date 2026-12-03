@@ -1,13 +1,12 @@
 ---
-id: event/al-hadi-visits-the-prison-cleans-it-has-the-prisoners-taught-to-read-and-examines-their-cases-after-295
+id: "event/al-hadi-visits-the-prison-cleans-it-has-the-prisoners-taught-to-read-and-examines-their-cases-after-295"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-visits-the-prison-cleans-it-has-the-prisoners-taught-to-read-and-examines-their-cases-after-295.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Al-Hadi mengunjungi penjara, memerintahkan pembersihannya, dan meminta para pembaca di antara para tahanan untuk mengajari mereka yang tidak bisa membaca, lalu memeriksa utang para pengutang dan kejahatan para pelaku.
+Al-Hadi visits the prison, orders it cleaned, has the readers among the prisoners teach those who cannot read, and then examines the debts of debtors and the offences of the guilty.
 
 ## Detail
-Ia berdiri di penjara, lalu masuk dan memerintahkan agar dibersihkan, dan memerintahkan para pembaca di antara para tahanan untuk mengajarkan mereka yang tidak bisa membaca. Ia bertanya tentang kejahatan dan hutang mereka. Untuk pria yang terbebani utang, ia melihat sumber daya dan kemiskinannya, dan untuk seorang pria yang telah melakukan kejahatan, ia melihat kasus demi kasusnya. Kemudian ia kembali, setelah mengeluarkan perintah dan larangan di seluruh kota. Bagian tersebut berlanjut di bagian atas halaman cetak 387.
+He stood at the prison, then went in and ordered it cleaned, and ordered the readers among the prisoners to teach those who could not read. He asked about their offences and their debts. For a man in debt he looked into his means and his poverty, and for a man in an offence he looked into his state and his case. Then he went back, having given orders and prohibitions throughout the town. The passage continues at the top of printed page 387.

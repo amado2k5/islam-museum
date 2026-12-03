@@ -2,21 +2,20 @@
 id: concept/lawqafrulus
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/lawqafrulus.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Batu Mesir yang digunakan oleh mesin cuci untuk memutihkan pakaian; lembut dan cepat larut dalam air. Catatan editor, merujuk pada penulis, merujuk pada batu Afrika {cite:canon-ibn-sina-print-v1 p.543}.
+An Egyptian stone used by launderers to whiten clothes; soft and quickly dissolved in water. The editor's note, citing al-Mu'tamad, calls it an African stone {cite:canon-ibn-sina-print-v1 p.543}.
 
-## Kata kerja dan Properti
-Aroma ini menyerupai urin, mengering tanpa keluar, astringen, dan mencegah aliran zat ke organ {cite:canon-ibn-sina-print-v1 p.543}.
+## Actions and properties
+Bole-like, it dries without stinging and is astringent, stopping matter from flowing to an organ {cite:canon-ibn-sina-print-v1 p.543}.
 
 ## Wounds and ulcers
-Bermanfaat untuk tukak lambung dan abses, terutama pada organ lunak {cite:canon-ibn-sina-print-v1 p.543}.
+Useful for ulcers and abscesses, especially in the soft organs {cite:canon-ibn-sina-print-v1 p.543}.
 
-## Organ mata
-Obat ini membantu mengobati penyakit mata yang disebut 'Al-Gharb' dan termasuk dalam pengobatan borok mata. {cite:canon-ibn-sina-print-v1 p.543}.
+## Eyes
+It helps the eye ailment called al-gharb and goes into remedies for eye ulcers {cite:canon-ibn-sina-print-v1 p.543}.
 
 ## Excretory organs
-Berguna untuk meludah darah, berguna untuk diare kronis dan nyeri kandung kemih, serta digunakan sebagai supositoria atau supositoria untuk menghentikan pendarahan {cite:canon-ibn-sina-print-v1 p.543}.
+Good for spitting of blood, useful for chronic diarrhoea and bladder pain, and taken up as a pessary or suppository to stop bleeding {cite:canon-ibn-sina-print-v1 p.543}.

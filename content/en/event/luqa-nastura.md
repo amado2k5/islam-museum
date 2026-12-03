@@ -1,14 +1,14 @@
 ---
 id: event/luqa-nastura
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/luqa-nastura.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/luqa-nastura.md}
 ---
 ## Overview
-Menurut Al-Mas'udi, Nabi pergi ke Suriah untuk urusan dagang Khadijah, ditemani oleh pelayannya Maysara. Biksu Nestor mengawasinya dari pengasingan sementara awan melindunginya dari matahari, mengklaim bahwa dia adalah nabi dan nabi terakhir. {cite:muruj-al-dhahab p. 569-570}
+According to Al-Mas'udi, the Prophet went to Syria for Khadija's business affairs, accompanied by his servant Maysara. The monk Nestor watched him from his hermitage, as a cloud protected him from the sun, and claimed that he was a prophet and the last of the prophets. {cite:muruj-al-dhahab p. 569-570}
 
-## Linimasa
-Al-Mas'udi menempatkan peristiwa ini empat tahun, sembilan bulan, dan enam hari setelah Pertempuran Fajr, dan sebelum pembangunan Ka'bah. {cite:muruj-al-dhahab p. 569-570}
+## Timeline
+Al-Mas'udi places this event four years, nine months, and six days after the al-Fujjar war, and before the construction of the Ka'ba. {cite:muruj-al-dhahab p. 569-570}
 
-Ini adalah kisah yang disampaikan oleh Al-Masoudi. Museum menyajikan kisah sebagaimana diceritakan, namun memerlukan sumber tambahan.
+This is a story reported by Al-Mas'udi. The museum presents it as it transmitted it, but it requires an additional source.

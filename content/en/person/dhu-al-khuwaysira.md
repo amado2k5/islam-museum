@@ -2,17 +2,16 @@
 id: person/dhu-al-khuwaysira
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dhu-al-khuwaysira.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-Seorang pria dari Banu Tamim (bernama Harqus ibn Zuhayr al-Sa'di) dengan berani menghadapi Nabi pada [[event/distribution-of-hunayn-spoils|Pembagian Syal]] berkata: "Bersikaplah adil, wahai Muhammad, karena demi Tuhan, engkau tidak adil!" Nabi membalas dan membantah pernyataannya, memperingatkan bahwa keturunannya akan mengusir Khawarij {cite:ibn-hisham-saqqa 4/139-140}.
+## Summary
+A man of Banu Tamim (named Hurqus ibn Zuhayr al-Sa'di) who faced the Prophet boldly at the [[event/distribution-of-hunayn-spoils|al-Ji'rana division]] saying: "be just, Muhammad — by God you have not been just!"; the Prophet refuted him, denounced his saying, and foretold that the Kharijites would come from his offspring {cite:ibn-hisham-saqqa 4/139-140}.
 
-## Pengalaman di Ja'aranah
-Ibn Ishaq menceritakan dari Abu Ja'far Muhammad ibn Ali ibn al-Husayn al-Baqir dan Muhammad ibn Ibrahim al-Taymi bahwa Dhu al-Khuwaisirah mendekati Nabi saat ia membagi rampasan Hunayn, dan berkata: "Wahai Muhammad, aku telah melihat apa yang telah kulakukan pada perayaan ini! Ia berkata: Apa yang kau lihat? Ia berkata: Aku tidak melihatmu dengan adil!" Nabi menjadi marah dan berkata: "Celakalah kamu! Jika keadilan tidak bersama aku, maka kepada siapa keadilan akan datang?" {cite:ibn-hisham-saqqa 4/139-140}.
+## His affair at al-Ji'rana
+Ibn Ishaq relates from Abu Ja'far Muhammad ibn Ali ibn al-Husayn al-Baqir and Muhammad ibn Ibrahim al-Taymi that Dhu al-Khuwaysira came up to the Prophet as he divided the Hunayn spoils and said: "Muhammad, I have seen what you did in this booty — he said: and what did you see? — he said: I have not seen you deal justly!" The Prophet grew angry and said: "woe to you — if justice is not with me, with whom can it be?" {cite:ibn-hisham-saqqa 4/139-140}
 
-Umar ibn al-Khattab meminta izin untuk membunuhnya, tetapi Nabi melarangnya dan berkata: "Biarkan dia, karena dia akan memiliki Syiah yang akan mendalami agama itu sampai mereka meninggalkannya seperti panah yang keluar dari lemparan." {cite:ibn-hisham-saqqa 4/140}. Setelah itu ia menjadi salah satu pemimpin Kharijit dan dibunuh di Nahrawan {cite:ibn-hisham-saqqa 4/140}.
+Umar ibn al-Khattab begged leave to kill him; the Prophet forbade it saying: "let him be — he will have a faction who will go deep into the religion until they pass out of it as the arrow passes through the game" {cite:ibn-hisham-saqqa 4/140}. He afterwards became one of the Kharijite leaders and was killed at al-Nahrawan {cite:ibn-hisham-saqqa 4/140}.
 
-## Untuk pengunjung muda
-Seorang pria dengan kasar dan kasar menentang Nabi saat pembagian kekayaan, sehingga Nabi memperlakukannya dengan sabar dan melarang para sahabatnya membunuhnya, memperingatkan agar tidak ekstremisme dan kesombongan.
+## For young visitors
+A man confronted the Prophet rudely and ill-manneredly while money was being distributed; the Prophet treated him with forbearance and kept his companions from killing him, warning against extremism and conceit.

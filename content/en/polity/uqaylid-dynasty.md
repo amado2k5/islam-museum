@@ -2,19 +2,18 @@
 id: polity/uqaylid-dynasty
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/uqaylid-dynasty.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Negara rasional Banu Aqil ibn Ka'b ibn Rabi'ah ibn Amir ibn Sa'da', di Mosul dan Semenanjung Arab. Ibn Khaldun menempatkan pendiriannya di [[person/muhammad-ibn-al-musayyib|Mohammed bin Al-Musayyib]]. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
+The Uqaylid state of the Banu Uqayl ibn Ka'b ibn Rabi'a ibn Amir ibn Sa'sa'a, in Mosul and al-Jazira. Ibn Khaldun places its founding in [[person/muhammad-ibn-al-musayyib|Muhammad ibn al-Musayyib]]. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
-## Promosi
-Hubungan mereka semakin kuat ketika negara Hamdanid gagal. Abu al-Darda Muhammad ibn al-Musayyib menguasainya, lalu saudaranya al-Muqallid, yang dikenal sebagai Hussam al-Dawla, berada di bawah pengawasan Baha' al-Dawla al-Buwaydi. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
+## The rise
+Their affair grew strong when the Hamdanid state failed. Abu al-Dardaa Muhammad ibn al-Musayyib held it, then his brother al-Muqallad, known as Husam al-Dawla, under the guarantee of Baha al-Dawla the Buyid. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
-Pengikutnya memiliki Mosul, Kufa, istana, dan dua masjid. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
+Al-Muqallad had Mosul, Kufa, the palace and the two mosques. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
-## Para penguasa
-Putra-putranya, Qirawush, Badran, dan saudara-saudara mereka, saling menggantikan hingga wilayah itu berpindah ke tangan Muslim ibn Quraisy. Muslim memperluas kekuasaannya ke Suriah dan Aleppo. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
+## The rulers
+His sons Qiyrawash, Badran and their brother succeeded one another, until it passed to Muslim ibn Quraysh. Muslim extended its rule to Syria and Aleppo. {cite:tarikh-ibn-khaldun-ibar p.1064-1065}
 
-## Apa yang tidak disebutkan di sini
-Sumber kedua diperlukan: tanggal mulai dan berakhir.
+## Not covered here
+A second source is needed: the dates of the beginning and the end.

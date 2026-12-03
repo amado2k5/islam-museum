@@ -2,20 +2,19 @@
 id: concept/amd
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/amd.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam kamus, amd adalah tujuan dan maksud dari sesuatu; sebaliknya adalah error (khata), yaitu kata kerja yang dilakukan tanpa tujuan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814}.
+## Summary
+In the lexicon, amd is the purpose and intention of a thing; its opposite is error (khata'), an act done without purpose {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814}.
 
-## Dalam doa dan puasa
-Pengabaian sengaja terhadap pilar doa, atau berbicara atau makan di atasnya, membatalkan doa tersebut; namun, makan, minum, atau berhubungan seks dengan sengaja memutuskan puasa secara konsensus {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}.
+## In prayer and fasting
+A deliberate omission of a pillar of prayer, or speech or eating in it, voids the prayer; a deliberate eating, drinking or intercourse breaks the fast by agreement {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11814} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}.
 
-## Pembunuhan, murtad, dan perceraian
-Pembunuhan sengaja dilarang berdasarkan kesepakatan; penerimaan atas pertobatan pembunuh diperdebatkan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}. Ekspresi ketidakpercayaan yang disengaja adalah murtad, dan perceraian yang disengaja terjadi {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816}.
+## Homicide, apostasy and divorce
+Deliberate homicide is forbidden by agreement; the acceptance of the killer's repentance is disputed {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815}. A deliberate utterance of unbelief is apostasy, and a deliberate divorce takes effect {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11815} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816}.
 
-## Berbohong tentang nabi dan perjanjian
-Berbohong dengan sengaja tentang Nabi adalah salah satu dosa terbesar; sumpah palsu adalah dosa besar; sengaja melanggar sumpah termasuk dalam lima keputusan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
+## Lying about the Prophet and oaths
+Deliberate lying about the Prophet is among the gravest sins; the false oath is a major sin; breaking an oath deliberately falls under the five rulings {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11816} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
 
-## Lokasi Pencarian
-Perpecahan dibahas dalam 'Al-Ayyam,' murtad dalam 'Kepuasan,' dan balas dendam dalam 'cerita' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.
+## Where to look further
+Oaths are treated under «aymān», apostasy under «ridda», and retaliation under «qisas» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11817}.

@@ -2,11 +2,10 @@
 id: place/kazan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/kazan.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Institut Arkeologi Jerman mencatat Kazan sebagai tempat yang padat penduduk di dalam Tatarstan. Komentar dengan niat dalam bahasa Jerman menggambarkan kota ini sebagai ibu kota Republik Tatarstan di Rusia dan menunjukkan bahwa kata Kazan berarti kuali dalam bahasa Tatar dan Turki. {cite:idai-gazetteer 2068865}
+Kazan is recorded by the German Archaeological Institute as a populated place, within Tatarstan. The gazetteer's comment, in German, describes it as the capital of the Republic of Tatarstan in Russia and notes that the word kazan means a cauldron in Tatar and Turkish. {cite:idai-gazetteer 2068865}
 
 ## In the iDAI.gazetteer
-iDAI.gazetteer dari Institut Arkeologi Jerman mencantumkan tempat ini dengan nomor 2068865 dengan nama pilihan 'Kasan' dan mengklasifikasikannya sebagai tempat berpenghuni; nama induk dalam hierarki adalah Tatarstan. Di antara nama-nama yang tercatat adalah 'Казань', 'Kazan', dan 'Казан', serta mengaitkan tempat ini dengan nama-nama geony 551487. {cite:idai-gazetteer 2068865}
+The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2068865 with the preferred name «Kasan», classed as a populated place; its parent in the hierarchy is Tatarstan. Among the names it records are «Казань», «Kazan'» and «Казан», and it links the place to GeoNames no. 551487. {cite:idai-gazetteer 2068865}

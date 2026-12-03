@@ -2,12 +2,11 @@
 id: event/amr-transoxiana-investiture-285
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/amr-transoxiana-investiture-285.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Dengan tujuh hari tersisa di Muharram pada tahun 285 H, sebuah dokumen yang menunjuk Amr ibn al-Layth al-Saffar dibacakan di atas tanah di belakang Sungai Balkh, sebagian tanah di timur sungai, di istana sang agresor kepada sekelompok peziarah dari Khorasan. Ahmad ibn Ismail digulingkan. {cite:muntazam-ibn-al-jawzi p. 294}
+## Summary
+With seven days of Muharram remaining in 285 AH, a document appointing Amr ibn al-Layth al-Saffar over the territory beyond the river of Balkh, part of the lands of Transoxiana, was read out in the palace of al-Mu'tadid to a group of pilgrims from Khurasan. Ahmad ibn Isma'il was dismissed. {cite:muntazam-ibn-al-jawzi p. 294}
 
 ## The scene
-Membaca dokumen pelantikan para peziarah dari Khorasan di Istana Khalifah membuat mereka menjadi saksi pemindahan Transoxiana dari Samanid ke Saffarid. Dua tahun kemudian, Pertempuran Balkh membatalkan perintah ini ketika Ismail sendiri merebut Amr. {cite:muntazam-ibn-al-jawzi p. 294}
+Reading the investiture document to the pilgrims from Khurasan in the caliphal palace made them witnesses to the transfer of Transoxiana from the Samanids to the Saffarids. Two years later the battle at Balkh reversed that arrangement, when Isma'il himself captured Amr. {cite:muntazam-ibn-al-jawzi p. 294}

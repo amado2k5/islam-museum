@@ -2,33 +2,32 @@
 id: person/mirjaqip-dulatuli
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mirjaqip-dulatuli.md}
+translators: []
 ---
 
-# Mirjakib Dolatuli
+# Mirjaqip Dulatuli
 
-Mirjakib Dolatuli (1885–1935) adalah seorang penyair dan penulis Kazakhstan, salah satu pemimpin pemerintahan Alash-Orda, serta penulis novel pertama dalam sastra Kazakh modern {cite:wikipedia-dulatuli-en}.
+Mirjaqip Dulatuli (1885–1935) was a Kazakh poet and writer, a leader of the Alash Orda government and the author of the first novel in modern Kazakh literature {cite:wikipedia-dulatuli-en}.
 
-## Kehidupan dan pendidikannya
+## Life and education
 
-Ia lahir pada 25 November 1885 di Sarikoba, Oblast Torgay, putra seorang pengrajin; Wikidata memberikan tanggal alternatif 25 Oktober, yang tidak didukung oleh artikel yang dibaca. {cite:wikipedia-dulatuli-en} {cite:wikidata-dulatuli}. Setelah sekolah desa, ia masuk sekolah Kazakh Rusia di Torgay pada tahun 1897, dan di Karakali pada tahun 1904, ia bertemu dengan Alikhan Bukikhanov dan Ahmad Baitursinov dan dipengaruhi oleh mereka, menjadi salah satu reformis Kazakh paling terkemuka {cite:wikipedia-dulatuli-en}.
+He was born on 25 November 1885 at Sarikopa in Turgay Oblast, the son of a craftsman; Wikidata's alternative day of 25 October is supported by no article read {cite:wikipedia-dulatuli-en} {cite:wikidata-dulatuli}. After village schooling he entered the Russian-Kazakh school in Turgay in 1897, and at Karkaraly in 1904 he met Alikhan Bukeikhanov and Ahmet Baitursynuly, under whose influence he became a leading Kazakh reformist {cite:wikipedia-dulatuli-en}.
 
-## "Oyan! Kazakh" dan "Baqitsiz Jamal"
+## Oyan! Qazaq and Baqytsyz Jamal
 
-Otoritas kekaisaran menyita buku puisinya "Oyan! Kazakh" (Bangkitlah, Kazakh!) diterbitkan pada tahun 1909 dengan nama samaran "Azamat," dan ia menjadi terkenal di stepa; novelnya "Bakytsiz Jamal" (1910) dianggap sebagai novel pertama dalam sastra Kazakh modern, dan ia juga menulis dengan nama Madyar dan Ergin {cite:wikipedia-dulatuli-en} {cite:wikipedia-dulatuli-kk}.
+His poetry book Oyan! Qazaq (Wake Up, Kazakh!, 1909), signed with the pen name Azamat, was confiscated by the tsarist authorities and made his name across the steppe; Baqytsyz Jamal (Unhappy Jamal, 1910) is counted the first novel in modern Kazakh literature, and he wrote under the further pen names Madiyar and Argyn {cite:wikipedia-dulatuli-en} {cite:wikipedia-dulatuli-kk}.
 
 ## Alash Orda
 
-Bukikhanov dan Baitursinov ikut mendirikan surat kabar 'Kazakh' pada tahun 1913, menghadiri Kongres Umum Kazakh di Orenburg pada tahun 1917, dan menjadi salah satu pemimpin pemerintahan Alashorda hingga kemenangan Soviet dalam perang saudara {cite:wikipedia-dulatuli-en}. Pada tahun 1920-an, ia bekerja di bidang pendidikan dan penerbitan di Kyzylorda dan Simi.
+With Bukeikhanov and Baitursynuly he co-founded the newspaper Qazaq in 1913 and took part in the All-Kazakh Congress at Orenburg in 1917, after which he served as a leader of the Alash Orda government until the Soviet victory in the civil war {cite:wikipedia-dulatuli-en}. In the 1920s he worked in education and publishing in Kyzylorda and Semey.
 
-## Penangkapan dan kematiannya
+## Arrest and death
 
-Ia ditangkap atas tuduhan nasionalisme pada Desember 1928, dijatuhi hukuman mati pada tahun 1930, kemudian hukumannya diubah menjadi sepuluh tahun, dikirim ke kamp, dan meninggal pada 5 Oktober 1935 — artikel Inggris dan Kazakh menempatkan kematiannya di kamp Solovtsi, sementara artikel Rusia menempatkannya di klinik kamp Sosnowvets di Karelia {cite:wikipedia-dulatuli-en} {cite:wikipedia-dulatuli-ru}. Proyek ini dipertimbangkan kembali pada tahun 1988 {cite:wikipedia-dulatuli-kk}. Tidak ada edisi Arab dari artikelnya, jadi ia menulis teks Arab ini dari sumber yang tersedia.
+Arrested on nationalism charges in December 1928, he was sentenced to death in 1930, the sentence commuted to ten years, and sent to the camps; he died on 5 October 1935 — the English and Kazakh articles place his death at the Solovki camp, the Russian article at the Sosnovets camp infirmary in Karelia {cite:wikipedia-dulatuli-en} {cite:wikipedia-dulatuli-ru}. He was rehabilitated in 1988 {cite:wikipedia-dulatuli-kk}.
 
 ## Faith
 
-Infobox dalam artikel Kazakh mencantumkan agamanya sebagai Islam Sunni, tetapi pembacaan ini didasarkan pada satu keluarga infobox dan tidak didukung oleh teks; artikel bahasa Inggris hanya menyebutkan kelahirannya dalam keluarga Muslim, artikel Rusia tidak menyebutkan agama, juga tidak memuat Wikidata yang berharga untuk agama {cite:wikipedia-dulatuli-kk} {cite:wikipedia-dulatuli-en} {cite:wikidata-dulatuli}. Oleh karena itu, doktrinnya dicatat tidak diketahui, ditandai dengan bendera, dengan pembacaan kotak disimpan dalam catatan catatan.
+The Kazakh article's infobox gives his religion as Sunni Islam, but that reading rests on one infobox family and is referenced to no text; the English text attests only his birth into a Muslim family, the Russian article names no religion, and Wikidata carries no religion value {cite:wikipedia-dulatuli-kk} {cite:wikipedia-dulatuli-en} {cite:wikidata-dulatuli}. His faith segment is therefore recorded as unknown, flagged, with the Sunni infobox reading preserved in the record's note.
 
 ## Sources
 

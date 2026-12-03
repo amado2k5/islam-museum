@@ -2,20 +2,19 @@
 id: person/muhammad-shaybani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-shaybani.md}
+translators: []
 ---
 ## Summary
-Muhammad Shaybani Khan (sekitar 1451 – 2 Desember 1510) adalah seorang pemimpin Uzbekistan yang menyatukan suku-suku Uzbek dan meletakkan dasar bagi kebangkitan mereka di Transoxiana, mendirikan dinasti Shaybanid di Khanat Bukhara. {cite:wikipedia-muhammad-shaybani-en} Ia adalah keturunan Shayban ibn Joji, yaitu dari garis keturunan Genghis Khan. {cite:wikipedia-muhammad-shaybani-en} {cite:wikipedia-muhammad-shaybani-ar}
+Muhammad Shaybani Khan (c. 1451 – 2 December 1510) was an Uzbek leader who consolidated the Uzbek tribes and laid the foundations of their rise in Transoxiana, founding the Shaybanid dynasty of the Khanate of Bukhara. {cite:wikipedia-muhammad-shaybani-en} He was a descendant of Shiban, a son of Jochi, and thus of Genghis Khan. {cite:wikipedia-muhammad-shaybani-en} {cite:wikipedia-muhammad-shaybani-ar}
 
-## Keluarganya dan kebangkitannya
-Ia adalah putra Shah Badaq (Sultan Badaq) dan cucu dari penakluk Uzbekistan Abu al-Khair Khan; nama lengkapnya adalah Abu al-Fath Muhammad Khan Shaybani, dan ia juga dikenal sebagai Shakibek Khan. {cite:wikipedia-muhammad-shaybani-en} {cite:wikidata-muhammad-shaybani} Ia menjadi yatim piatu saat masih kecil dan mengejar musuh-musuh kakeknya bersama saudaranya di stepa Kabchak sebelum akhirnya menjadi komandan militer. {cite:wikipedia-muhammad-shaybani-ar} Ia kemudian menjabat sebagai penguasa Timurid di Samarkand, memperoleh Turkestan dari Khan Mongol pada tahun 1488, dan melanjutkan penaklukan Samarkand dan Bukhara. {cite:wikipedia-muhammad-shaybani-en} {cite:wikipedia-muhammad-shaybani-ur}
+## Family and rise
+He was the son of Shah Budag (Budaq Sultan) and a grandson of the Uzbek conqueror Abu'l-Khayr Khan; his full name is given as Abu'l-Fath Muhammad Khan Shaybani, and he was also known as Shakhibek Khan. {cite:wikipedia-muhammad-shaybani-en} {cite:wikidata-muhammad-shaybani} Orphaned young, he and his brother were hunted by his grandfather's enemies across the Qipchaq steppe before he rose as a war-leader. {cite:wikipedia-muhammad-shaybani-ar} He first served the Timurid ruler of Samarkand, then won Turkistan from the Moghul khan in 1488, and turned to conquering Samarkand and Bukhara. {cite:wikipedia-muhammad-shaybani-en} {cite:wikipedia-muhammad-shaybani-ur}
 
-## Penaklukannya
-Mengikuti kebijakan kakeknya, ia mengusir Timurid dari Samarkand pada tahun 1500, merebut Bukhara pada tahun 1501, mendirikan dinasti Shaybanid, memperebutkan Samarkand dengan Babur, dan merebut Herat sebagai ibu kota dinasti Timurid selatan pada tahun 1507. {cite:wikipedia-muhammad-shaybani-en} Ia menyerbu stepa Kazakh pada tahun 1508–1509, namun pasukannya mengalami kekalahan telak dari Qasim Khan pada tahun 1510. {cite:wikipedia-muhammad-shaybani-en} Ia menjalin hubungan dengan Kekaisaran Ottoman dan Tiongkok Ming, serta bersekutu dengan Sultan Bayezid II melawan Shah Safavid Ismail I. {cite:wikipedia-muhammad-shaybani-en}
+## Conquests
+Continuing his grandfather's policies, he ousted the Timurids from Samarkand in 1500, took Bukhara in 1501 and established the Shaybanid dynasty, fought Babur over Samarkand, and in 1507 took Herat, the Timurids' southern capital. {cite:wikipedia-muhammad-shaybani-en} His armies raided the Kazakh steppe in 1508–09 but were heavily defeated by Kasym Khan's Kazakhs in 1510. {cite:wikipedia-muhammad-shaybani-en} He maintained ties with the Ottoman Empire and Ming China and aligned with Sultan Bayezid II against the Safavid Shah Ismail I. {cite:wikipedia-muhammad-shaybani-en}
 
-## Agama dan Tulisannya
-Shaybani adalah pendukung Islam Sunni yang menyatakan melawan Iran Safawi; artikel berbahasa Inggris menggambarkan kemarahan Ismail atas "dukungan teguh terhadap Islam Sunni." {cite:wikipedia-muhammad-shaybani-en} Ia menjadi pelindung para cendekiawan seperti Arab Mir Yaman, dan menulis risalah prosa berjudul 'Risalah Pengetahuan Shaybani' (1507) serta karya filsafat keagamaan 'Bahr-ul-Huda' (1508), keduanya dalam bahasa Turki Chagatai. {cite:wikipedia-muhammad-shaybani-en} Kotak artikel Arab menyebutkan aliran pemikirannya sebagai 'Hanafi,' sebuah kesaksian yang disimpan dalam catatannya tanpa mengandalkannya untuk konfirmasi. {cite:wikipedia-muhammad-shaybani-ar}
+## Religion and writings
+Shaybani was a declared champion of Sunni Islam against Safavid Iran; the English article describes Ismail as angered by his "staunch support of Sunni Islam". {cite:wikipedia-muhammad-shaybani-en} He patronised scholars such as the Yemeni Mir-i Arab, wrote a prose essay, the Risale-yi maarif-i Shaybani (1507), and a religious-philosophical work, Bahr ul-Huda (1508), both in Chagatai Turkic. {cite:wikipedia-muhammad-shaybani-en} The Arabic article's infobox names his madhhab as Hanafi, an attestation his record preserves without settling on it. {cite:wikipedia-muhammad-shaybani-ar}
 
-## Kematiannya
-Pada tahun 1510, Ismail I menyerbu Khorasan; Shaybani berlindung di Marv karena kekuatan pasukannya yang kecil dan tertipu untuk mundur secara palsu, sehingga ia pergi berperang. {cite:wikipedia-muhammad-shaybani-en} Dalam Pertempuran Merv, ia menghancurkan pasukannya dan tewas pada 2 Desember 1510. {cite:wikipedia-muhammad-shaybani-en} {cite:wikidata-muhammad-shaybani}
+## Death
+In 1510 Ismail I invaded Khorasan; Shaybani, short of troops, shut himself in Merv and was lured out by a feigned retreat. {cite:wikipedia-muhammad-shaybani-en} In the Battle of Marv his army was destroyed and he was killed, on 2 December 1510. {cite:wikipedia-muhammad-shaybani-en} {cite:wikidata-muhammad-shaybani}

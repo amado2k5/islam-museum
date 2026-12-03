@@ -2,12 +2,11 @@
 id: person/ibn-al-abrash-khalaf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-abrash-khalaf.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Khalaf ibn Yusuf ibn Furtun al-Shantarini adalah seorang ahli tata bahasa dan penyair Andalusia dari Chantrin, yang meninggal di Cordoba pada tahun 532 H (1138 M). {cite:mawsuat-a3lam-ulama-adaba p.168-174}
+## Overview
+Khalaf ibn Yusuf ibn Furtun al-Shantarini, an Andalusian grammarian and poet from Shantarin, who died in Córdoba in 532 AH (1138 CE). {cite:mawsuat-a3lam-ulama-adaba p.168-174}
 
-## Apa yang tidak disebutkan di sini
-Data tersebut tidak menyebutkan tanggal lahirnya, para tetua, atau rambutnya. Sumber tambahan diperlukan.
+## What is not stated here
+The data do not record his birth date, his teachers or his poetry. It needs an additional source.

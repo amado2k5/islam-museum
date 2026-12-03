@@ -2,22 +2,16 @@
 id: person/al-suhayli
 lang: fr
 source_lang: en
-translation_of: ar@06b364f0afd32939a4aae4be16866cc6ce1754a1
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-17
-  source: content/en/person/al-suhayli.md and localized fields from data/person/al-suhayli.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-suhayli.md}
 ---
-## Présentation
-Abu al-Qasim Abd al-Rahman ibn Abd Allah al-Suhayli, un grammairien malikite et imam mémorisateur d'al-Andalus, auteur de "al-Rawd al-Unuf", un commentaire sur la vie d'Ibn Hisham. {cite:shadharat-dhahab p.751-752}
+## Vue d'ensemble
+Abu al-Qasim Abd al-Rahman ibn Abdullah al-Suhaili, grammairien malki et imam de la conservation originaire d'al-Andalus, auteur de « Al-Rawd al-Anuf », qui est un commentaire sur la vie d'Ibn Hisham. {cite:shadharat-dhahab p.751-752}
 
 ## Ses œuvres
-Parmi ses livres sont "al-I'lam bima Ubham al-Qur'an min al-Asma' wa al-A'lam" et "Natai' al-Nazar". Il a les versets bien connus de "al-Faraj", et Ibn Dihya en a rapporté le rapport. {cite:shadharat-dhahab p.751-752}
+Parmi ses livres figurent « L'islam est la crainte du pouce du Coran dans les noms et signes » et « Nata'i al-Nazar ». Il possède des vers célèbres tirés d'« Al-Farraj », et Ibn Duhayah a un jour narré un récit à son sujet. {cite:shadharat-dhahab p.751-752}
 
-## Son apprentissage et sa vie
-Il était aveugle, a pris les lectures d'un groupe, et raconté d'Ibn al-Arabi et d'autres. Il excellait dans l’arabe, les langues et les rapports, et était connu pour la droiture, la piété et le contentement. {cite:shadharat-dhahab p.751-752}
+## Éducation et vie
+Il était aveugle, recevait des lectures tirées d'un recueil d'œuvres et narrait Ibn al-Arabi et d'autres. Il excellait en arabe, en langue et en narration, et était connu pour la vérité, la piété et le contentement. {cite:shadharat-dhahab p.751-752}
 
-Il est mort en 581 de l’hégire, et la conversion grégorienne est dérivée. {cite:shadharat-dhahab p.752}
+Il mourut en 581 H, et la transformation grégorienne eut lieu. {cite:shadharat-dhahab p.752}

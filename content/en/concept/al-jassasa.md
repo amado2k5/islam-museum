@@ -2,16 +2,15 @@
 id: concept/al-jassasa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-jassasa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Jassasa adalah makhluk besar yang muncul dalam laporan Tamim Al-Dari, seperti yang dilaporkan oleh [[person/al-masudi|Al-Masoudi]]. {cite:muruj-al-dhahab p.530-531}
+The Jassasa is a great creature that appears in the report of Tamim al-Dari, as transmitted by [[person/al-masudi|al-Masudi]]. {cite:muruj-al-dhahab p.530-531}
 
 ## The report
-Tamim menceritakan bahwa ia pergi ke laut bersama sekelompok sepupunya, dan kapal itu tersesat bersama mereka dan melempar mereka ke sebuah pulau. Mereka melihat makhluk besar menyebarkan puisinya, jadi ia mengatakan itu adalah Jassasa dan ia akan keluar di akhir zaman. {cite:muruj-al-dhahab p.530-531}
+Tamim relates that he boarded the sea with a group of his cousins, and that the ship went astray with them and cast them onto an island. They saw a great creature that had spread out its hair, and it said that it was the Jassasa, and that it would come out at the end of time. {cite:muruj-al-dhahab p.530-531}
 
-Ia membawa mereka ke sebuah istana di mana seorang pria dirantai dengan besi pada tiang. Ia berbicara kepada mereka, mengatakan bahwa ia adalah Antikristus, memberitahu mereka beberapa nubuat, dan bahwa ia tidak akan masuk ke kota Nabi. {cite:muruj-al-dhahab p.530-531}
+It guided them to a palace, in which was a man chained with iron to a pillar. He addressed them and said that he was the Dajjal, and he told them a number of prophecies, and that he would not enter the city of the Prophet. {cite:muruj-al-dhahab p.530-531}
 
-## Catatan
-Satu-satunya sumber yang disediakan di sini adalah laporan Al-Masoudi. Butuh sumber tambahan.
+## Note
+The only source given here is al-Masudi's report. It needs a further source.

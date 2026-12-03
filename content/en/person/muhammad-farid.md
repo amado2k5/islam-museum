@@ -2,16 +2,15 @@
 id: person/muhammad-farid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-farid.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muhammad Farid Bey (1867–1919), pemimpin Partai Nasional di Mesir. Ia lahir di Kairo dan belajar di fakultas bahasa dan hukum. {cite:al-aalam}
+Muhammad Farid Bey (1867–1919 CE), president of the National Party in Egypt. He was born in Cairo and studied at the schools of languages and of law. {cite:al-aalam}
 
-## Karier
-Ia menjabat sebagai deputi di Pengadilan Banding, kemudian berpraktik hukum, mendedikasikan dirinya pada pelayanan publik. Ia mendampingi Mustafa Kamel dalam banyak perjalanannya ke Eropa dan terpilih sebagai presiden Partai Nasional pada tahun 1908 M setelah kematiannya. {cite:al-aalam}
+## Career
+He held the post of deputy in the appeal court, then practised law, and devoted himself to public service. He accompanied Mustafa Kamil on many of his journeys to Europe, and was elected president of the National Party in 1908 CE after his death. {cite:al-aalam}
 
-Ia banyak melakukan perjalanan demi kemerdekaan Mesir dan meninggal di Jenewa; jenazahnya dipindahkan ke Kairo. Al-Zarqali mengatakan ia menghabiskan seluruh kekayaannya untuk mengabdi pada negaranya. {cite:al-aalam}
+He travelled much in the cause of Egypt's independence, and died in Geneva; his body was taken to Cairo. Al-Zirikli says that he spent all his wealth in the service of his nation. {cite:al-aalam}
 
-Di antara bukunya adalah *Sejarah Kekaisaran Ottoman*, *Al-Bahja al-Tawfiqiya fi Tarikh al-Asr al-Khediviya*, dan *Sejarah Romawi*, dari mana volume pertama dicetak. {cite:al-aalam}
+Among his books are *History of the Exalted Ottoman State*, *al-Bahja al-Tawfiqiyya fi Tarikh al-Usra al-Khidiwiyya* (The Delight of Success in the History of the Khedival Family) and *History of the Romans*, of which the first volume was printed. {cite:al-aalam}

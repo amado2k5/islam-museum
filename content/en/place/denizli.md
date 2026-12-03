@@ -2,11 +2,10 @@
 id: place/denizli
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/denizli.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Denizli adalah sebuah kota; lampu gantung mencatat tempat ini sebagai pemukiman kuno sekaligus modern. {cite:pleiades 755967974}
+Denizli is a city; Pleiades records the place as both an ancient and a modern settlement. {cite:pleiades 755967974}
 
 ## In the Pleiades gazetteer
-Buku Pleiades, catatan terbuka situs kuno, mencantumkan tempat ini dengan judul 'Denizli' (Pleiades No. 755967974), diklasifikasikan sebagai pemukiman dan pemukiman modern, mendokumentasikan aktivitas dari tahun 1750 SM hingga 2099 M. Deskripsinya hanya menyatakan bahwa tempat ini berasal dari Katalog Tafu, Atlas Tübingen dari Timur Dekat. Nama-nama yang tercatat di sana termasuk 'Denizli' dalam bahasa Turki, 'Ladiq' dalam bahasa Turki Ottoman dari tahun 1300 hingga 1453 M, dan 'Dar-Ma' dari tahun 1453 hingga 1683 M. {cite:pleiades 755967974}
+Pleiades, the open gazetteer of ancient places, lists this place under the title «Denizli» (Pleiades no. 755967974), classed as a settlement and a modern settlement, with activity attested from 1750 BCE to 2099 CE. Its description says only that it is a place from the TAVO Index, the index of the Tübingen Atlas of the Near East. Names recorded there include «Denizli» in Turkish, «Ladiḳ» in Ottoman Turkish from 1300 to 1453 CE, and «Dar-i Ma» from 1453 to 1683 CE. {cite:pleiades 755967974}

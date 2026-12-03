@@ -2,11 +2,10 @@
 id: place/surabaya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/surabaya.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Surabaya adalah kota terbesar kedua dan pelabuhan utama di Indonesia, di Jawa Timur. Ini adalah tempat modern yang tidak muncul dalam dua volume buku Jacob "The Collector of Countries" yang dibacakan oleh museum ini, sehingga halaman ini sepenuhnya mengandalkan apa yang tercatat dalam grafik Jerman.
+Surabaya is Indonesia's second-largest city and main port, in East Java. It is a modern place that does not appear in the two volumes of Yaqut's Mu'jam al-buldan read for this museum, so this page rests only on what the German gazetteer records.
 
 ## In the iDAI.gazetteer
-iDAI.gazetteer, yang berafiliasi dengan Institut Arkeologi Jerman, mencantumkan tempat ini di bawah nomor 2769271 sebagai tempat berpenduduk, dengan nama yang lebih disukai 'Surabaya' dalam bahasa Inggris. Nama induk dalam hierarki adalah pulau 'Java.' Nama ini tercatat dalam bahasa Jerman, Inggris, Yunani, Persia ('Surabaya'), dan Arab ('Surabaya'), dan tempat ini terkait dengan nomor GeoNames 1625822. {cite:idai-gazetteer 2769271}
+The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2769271 as a populated place, with the preferred name «Surabaya» in English. Its parent in the hierarchy is the island «Java». It records names in German, English and Greek, in Persian ⁦(«سورابایا»)⁩ and in Arabic ⁦(«سورابايا»)⁩, and it links the place to GeoNames no. 1625822. {cite:idai-gazetteer 2769271}

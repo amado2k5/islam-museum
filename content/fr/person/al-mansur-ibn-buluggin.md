@@ -2,23 +2,17 @@
 id: person/al-mansur-ibn-buluggin
 lang: fr
 source_lang: en
-translation_of: ar@32b8622fdb1b08a9f94f20d18f0406cb9d141a02
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-01
-  source: content/en/person/al-mansur-ibn-buluggin.md and localized fields from data/person/al-mansur-ibn-buluggin.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-mansur-ibn-buluggin.md}
 ---
-## Présentation
-Al-Mansur ibn Buluggin ibn Ziri al-Sanhaji, le deuxième des dirigeants ziridides en Ifriqiya. Il succède à son père comme gouverneur des Fatimides. {cite:tarikh-ibn-khaldun-ibar}
+## Vue d'ensemble
+Al-Mansur ibn Balujin ibn Ziri al-Sanhaji, le deuxième souverain zourouidin en Afrique. Il succéda à son père comme gouverneur fatimide. {cite:tarikh-ibn-khaldun-ibar}
 
-## La guerre contre l'homme de l'âne
-Il mena une guerre contre Abu Yazid Makhlad ibn Kaydad, intitulé l’homme de l’âne, quand il se leva contre l’État Fatimide et l’assiégea dans son siège. Le rapport se termine par la victoire d'al-Mansour, qui l'a tué. {cite:tarikh-ibn-khaldun-ibar}
+## Guerre contre l'Homme-Âne
+Il mena la guerre contre Abu Yazid Mikhlad ibn Qaid, surnommé l'Homme Âne, lorsqu'il se révolta contre l'État fatimide et le siégea dans sa capitale. Le roman se termine par une victoire accordée à Al-Mansur, qu'il tua plus tard. {cite:tarikh-ibn-khaldun-ibar}
 
-## L'état Hammadide
-Il a nommé son frère Hammad sur Ashir et al-Masila, et c'était l'origine de l'état du Banu Hammad dans le Maghrib central. {cite:tarikh-ibn-khaldun-ibar}
+## Condition d'acidose
+Il nomma son frère Hammad chef d'Ashir et de M'sila, qui devint à l'origine de l'État de Hammad dans le Midwest. {cite:tarikh-ibn-khaldun-ibar}
 
-## Notes pour les chercheurs
-- La source est "al-Ibar" d'Ibn Khaldoun. Les données n'enregistrent pas la page exacte dans le résumé, et aucune date n'est donnée. Il a besoin d'une source supplémentaire.
+## Note aux chercheurs
+- La source est « Les Murs » d'Ibn Khaldun. Les données ne mentionnent pas la page exacte du résumé, ni de date. Des sources supplémentaires sont nécessaires.

@@ -2,19 +2,18 @@
 id: building/yavuz-selim-mosque
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/yavuz-selim-mosque.md}
+translators: []
 ---
 
 ## Summary
-Masjid Yavuz Sultan Selim di Istanbul berdiri di balkon tinggi di gundukan kelima, menghadap ke Tanduk Emas, di sebelah Tangki Sumur Romawi kuno Asbar; masjid ini selesai dibangun pada tahun 1522 M pada masa pemerintahan putranya Suleiman yang Agung, dan mungkin dimulai oleh Selim sendiri dua atau tiga tahun sebelumnya, seperti yang disiratkan oleh prasasti Arab di atas pintu masuk {cite:freely-ottoman-architecture-2011 p.205}.
+The mosque of Sultan Selim the Grim stands on a high terrace on Istanbul's Fifth Hill overlooking the Golden Horn, beside the fifth-century Cistern of Aspar; it was completed in 1522 under his son Süleyman the Magnificent, though an Arabic inscription over the portal suggests Selim himself began it two or three years earlier {cite:freely-ottoman-architecture-2011 p.205}.
 
-## Masjid dan Pemakaman-pemakaman
-Tata letak masjid ini sederhana: aula persegi dengan sisi 24,5 meter yang ditutupi kubah dangkal setinggi 32,5 meter, yang—seperti kubah Hagia Sophia dan berbeda dengan kebanyakan masjid Turki—kurang dari setengah bola, memberikan kesan luas yang mengingatkan pada kubah Panteon Romawi {cite:freely-ottoman-architecture-2011 p.206}. Di kedua sisi aula, masing-masing sisi memiliki koridor yang tertutup kubah salib yang mengarah ke empat ruangan kecil yang dulunya adalah penginapan bagi para dervish yang lewat, dan di atas jendela halaman terdapat ubin dari era paling awal {cite:freely-ottoman-architecture-2011 p.206}. Masjid ini ditinggalkan di balik delapan makam Selim I dengan kubah beralur di bagian luar. Evliya Çelebi mengatakan ia menghabiskan tiga tahun membacakan himne di makamnya {cite:freely-ottoman-architecture-2011 p.207}. Masjid ini tidak dikaitkan dengan Sinan meskipun ada cerita yang diceritakan; masjid ini lebih awal dari karya-karyanya dan tidak disebutkan dalam memoarnya, serta arsitektur aslinya tidak diketahui {cite:freely-ottoman-architecture-2011 p.205}.
+## Mosque and tombs
+The plan is simple: a square room 24.5 metres on a side covered by a shallow dome 32.5 metres high which, like Haghia Sophia's and unlike most Turkish mosques', is distinctly less than a hemisphere, producing a spacious effect recalling the Pantheon {cite:freely-ottoman-architecture-2011 p.206}. Domed cruciform annexes to east and west gave access to four small rooms used as hospices for travelling dervishes, and the courtyard lunettes carry some of the earliest Iznik tiles in the city {cite:freely-ottoman-architecture-2011 p.206}. Behind the mosque stands Selim I's octagonal türbe, its dome ribbed on the outside; Evliya Çelebi records that he spent three years as reader of hymns at the sultan's tomb {cite:freely-ottoman-architecture-2011 p.207}. The mosque is often ascribed to Sinan, but it is too early for him and absent from his Tezkere; its actual architect is unknown {cite:freely-ottoman-architecture-2011 p.205}.
 
 ## For young visitors
-Masjid Sultan Selim I, yang dikenal sebagai 'Qasi,' berdiri di puncak bukit kelima Istanbul dengan kubah lebar dan datar, dan di sebelahnya terdapat mausoleumnya, tempat pelancong Evliya Çelebi biasa membacakan himne selama tiga tahun.
+High on Istanbul's Fifth Hill, Sultan Selim's mosque hides a dome so wide and flat it echoes the Roman Pantheon — and in the garden lies the sultan's tomb, where a famous traveller once read hymns for three years.
 
 ## Curatorial notes
-- Sumber: Freely, Sejarah Arsitektur Ottoman (2011), hlm. 205-207 (Al-Jami', Al-Turbatan, Al-Madrasa Al-Baqiya).
-- Freilly secara eksplisit membantah mengaitkan masjid dengan Sinan; atribusi arsitektur tidak diketahui, seperti yang dinyatakan dalam sumber.
+- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 205–207 (mosque, tombs, surviving primary school).
+- Freely explicitly rejects the attribution to Sinan; the architect is left unknown as in the source.

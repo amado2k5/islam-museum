@@ -2,33 +2,30 @@
 id: person/ali-mahdi-muhammad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-mahdi-muhammad.md}
+translators: []
 ---
 
-# Ali Mahdi Mohammed
+# Ali Mahdi Muhammad
 
-Ali Mahdi Mohamed (1939 – 10 Maret 2021) adalah seorang pengusaha dan politisi Somalia yang menjabat sebagai presiden keempat Somalia dari tahun 1991 hingga 2000, dalam masa kepresidenan yang telah diperdebatkan sejak masa awalnya.{cite:source/wikipedia-ali-mahdi-muhammad-en}{cite:source/wikidata-ali-mahdi-muhammad}
+Ali Mahdi Muhammad (1939 – 10 March 2021) was a Somali businessman and politician who served as the fourth president of Somalia from 1991 to 2000, in a presidency contested from its first days.{cite:source/wikipedia-ali-mahdi-muhammad-en}{cite:source/wikidata-ali-mahdi-muhammad}
 
-## Dari Perdagangan ke Memimpin Faksi
+## Businessman turned faction leader
 
-Mohamed lahir di Johar, wilayah Middle Shabelle dan membangun karier sebagai pengusaha independen yang tinggal di Mogadishu. Ia pertama kali terjun ke dunia politik pada tahun 1968 sebagai calon anggota parlemen.{cite:source/wikipedia-ali-mahdi-muhammad-en} Ia menjadi pemimpin di United Somali Congress, salah satu gerakan bersenjata yang melawan rezim Barre.{cite:source/wikipedia-ali-mahdi-muhammad-en}
+Muhammad was born at Jowhar in the Middle Shabelle region and built a career as an independent Mogadishu-based entrepreneur, first entering politics in 1968 as a parliamentary candidate.{cite:source/wikipedia-ali-mahdi-muhammad-en} He became a leading figure of the United Somali Congress, one of the armed movements that fought the Barre regime.{cite:source/wikipedia-ali-mahdi-muhammad-en}
 
-## Kepresidenan yang diperdebatkan
+## A contested presidency
 
-Setelah koalisi kelompok oposisi bersenjata menggulingkan Mohamed Siad Barre, Mohamed dinyatakan sebagai presiden pada 26 Januari 1991, dan dikonfirmasi oleh konferensi di Djibouti pada akhir tahun itu sebagai presiden interim.{cite:source/wikipedia-ali-mahdi-muhammad-en}{cite:source/wikipedia-ali-mahdi-muhammad-ar} Ia tidak mampu memperluas kekuasaannya ke luar beberapa bagian ibu kota: saingannya, Presiden Jenderal Mohamed Farah Aidid, juga mengklaim kepemimpinan, dan konflik antara kedua kubu ditandai oleh perang saudara Somalia pada 1990-an.{cite:source/wikipedia-ali-mahdi-muhammad-en} Perjanjian Kairo mengangkatnya kembali sebagai presiden pada Desember 1997 dan mempertahankan gelar tersebut hingga tahun 2000, ketika Konferensi Arta memilih Abdel Qasim Salad Hassan.{cite:source/wikipedia-ali-mahdi-muhammad-en} Ia meninggal di Nairobi pada 10 Maret 2021, setelah tertular COVID-19.{cite:source/wikipedia-ali-mahdi-muhammad-en}
+After the coalition of armed opposition groups deposed Mohamed Siad Barre, Muhammad was proclaimed president on 26 January 1991, and a conference at Djibouti later that year confirmed him as interim president.{cite:source/wikipedia-ali-mahdi-muhammad-en}{cite:source/wikipedia-ali-mahdi-muhammad-ar} He was never able to exert authority beyond parts of the capital: General Mohamed Farrah Aidid, his primary rival, claimed the leadership as well, and the two camps' struggle defined the Somali civil war of the 1990s.{cite:source/wikipedia-ali-mahdi-muhammad-en} The Cairo Agreement of December 1997 designated him president once again, and he held the title until 2000, when the Arta conference chose Abdiqasim Salad Hassan.{cite:source/wikipedia-ali-mahdi-muhammad-en} He died in Nairobi on 10 March 2021, after contracting COVID-19.{cite:source/wikipedia-ali-mahdi-muhammad-en}
 
-## Catatan tentang rekaman
+## A note on the record
 
-Sumber berbeda mengenai kelahirannya: artikel berbahasa Inggris didasarkan pada studi negara tentang Somalia pada tahun 1993, Wikidata menyebutkan tahun 1939 di Jowhar, sementara artikel Arab menyebutkan tahun 1938 dan salah satu desa di pusat Shabelle; ia mencatat tahun tersebut dengan akurat dan menghafal kedua bacaan tersebut dalam catatannya.{cite:source/wikipedia-ali-mahdi-muhammad-en}{cite:source/wikipedia-ali-mahdi-muhammad-ar}
+The sources disagree on his birth: the English article, citing the 1993 country study of Somalia, and Wikidata give 1939 at Jowhar, while the Arabic article gives 1938 and a village of Middle Shabelle; the record keeps the year at year precision and both readings in its notes.{cite:source/wikipedia-ali-mahdi-muhammad-en}{cite:source/wikipedia-ali-mahdi-muhammad-ar}
 
-Adapun agama, satu-satunya isi keagamaan dalam artikel Arab adalah latar belakang keluarganya — sebuah keluarga Sufi di mana ayahnya adalah pengikut tarekat Idrisi — dan wikidata "Islam" membawa satu nilai struktural yang tidak menyebutnya cabang.{cite:source/wikipedia-ali-mahdi-muhammad-ar}{cite:source/wikidata-ali-mahdi-muhammad} Latar belakang keluarga bukanlah bukti tentang pria itu, sehingga ia memperkenalkan agamanya sebagai "tidak diketahui."
-
-Tidak ada artikel dalam bahasa Urdu tentang dirinya; buletin Urdu ditulis dalam bahasa Inggris, Arab, dan Somalia dan mencatatnya dalam isinya.
+On faith, the Arabic article's only religious content is his family's background — a Sufi family, his father a follower of the Idrisiyya order — and Wikidata carries Islam as a single structured value naming no branch.{cite:source/wikipedia-ali-mahdi-muhammad-ar}{cite:source/wikidata-ali-mahdi-muhammad} Family background is not the man's attestation, so his faith is entered as unknown.
 
 ## Sources
 
-- {cite:source/wikipedia-ali-mahdi-muhammad-ar}
 - {cite:source/wikipedia-ali-mahdi-muhammad-en}
+- {cite:source/wikipedia-ali-mahdi-muhammad-ar}
 - {cite:source/wikipedia-ali-mahdi-muhammad-so}
 - {cite:source/wikidata-ali-mahdi-muhammad}

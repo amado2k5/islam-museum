@@ -2,15 +2,14 @@
 id: event/farewell-visit-to-uhud-martyrs
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/farewell-visit-to-uhud-martyrs.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-Pada awal Safar 11 H, Nabi mengunjungi para syuhada Uhud dan berdoa untuk mereka seperti seseorang yang mengucapkan selamat tinggal kepada yang hidup dan yang mati, sambil berkata dari mimbar bahwa Ia akan pergi di hadapan mereka untuk melihat kolamnya {cite:mubarakpuri-raheeq p. 464}.
+## Summary
+In early Safar 11 AH the Prophet visited the martyrs of Uhud and prayed over them like one taking leave of the living and the dead, and said from the pulpit that he would go before them and could see his basin {cite:mubarakpuri-raheeq p. 464}.
 
 ## The account
-Pada awal Safar 11 H, Nabi pergi ke [[place/uhud|Minggu]] Doalah para martir seolah-olah mengucapkan selamat tinggal kepada yang hidup dan berhala {cite:mubarakpuri-raheeq p. 464; sahih-al-bukhari}. Kemudian ia kembali ke mimbar dan berkata: "Aku akan pergi ke hadapanmu dan menjadi saksi atas dirimu; demi Tuhan, aku memandang baskomku sampai sekarang; aku telah diberikan kunci harta bumi; oleh Tuhan, aku tidak takut orang lain akan percaya kepada Tuhan setelahku, tetapi aku takut kamu akan bersaing untuk memperebutkannya." {cite:mubarakpuri-raheeq p. 464; sahih-al-bukhari}.
+In early Safar 11 AH the Prophet went out to [[place/uhud|Uhud]] and prayed over the martyrs like one taking leave of the living and the dead {cite:mubarakpuri-raheeq p. 464; sahih-al-bukhari}. Then he returned to the pulpit and said: "I go before you and am a witness over you; and by God, I am looking at my basin even now; I have been given the keys of the treasuries of the earth; and by God, I do not fear that you will associate others with God after me, but I fear for you that you will vie with one another for it" {cite:mubarakpuri-raheeq p. 464; sahih-al-bukhari}.
 
 ## For young visitors
-Sebelum wafat, Nabi mengunjungi makam para syuhada Ahud dan berdoa seolah-olah mengucapkan selamat tinggal, lalu meyakinkan para sahabatnya bahwa ia akan pergi ke kolam sebelum mereka.
+Before his death the Prophet visited the graves of the martyrs of Uhud and prayed over them as though bidding them farewell, then reassured his Companions that he would go before them to the Basin.

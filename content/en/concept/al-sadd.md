@@ -2,8 +2,7 @@
 id: concept/al-sadd
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-sadd.md}
+translators: [Devin (SWE-2 Flash), draft translation]
 ---
-## Ringkasan
-Bendungan ini disebutkan dalam Surah Al-Kahf dalam kisah Dhu al-Qarnayn: sebuah penghalang besi dan tembaga yang dibangun di antara dua gunung untuk memisahkan Gog dan Magog serta apa yang ada di sebaliknya, dan disebutkan bahwa ia meninggalkan gundukan besi setelahnya. Para ulama menyebutkan bahwa Gog dan Magog adalah orang-orang dari bangsa-bangsa di bumi yang dipenjarakan oleh Allah di balik bendungan, dan mereka akan keluar pada akhir zaman, sehingga kepergian mereka adalah salah satu tanda Jam. Dalam hadits disebutkan bahwa mereka akan keluar setelah Yesus, putra Maria, turun, sehingga orang-orang takut kepada mereka dan berlindung di benteng dan masjid. {cite:tanzil-quran} {cite:sahih-muslim}
+## Summary
+The barrier is mentioned in Surat al-Kahf: Dhu'l-Qarnayn builds a wall of iron and نحاس between two mountains to hold back Gog and Magog, and it is opened in the last days when they pour out. The scholars say they are a people of the earth whom God restrained behind the barrier, and their emergence in the last days is among the signs before the Hour; reports place their coming after the descent of Jesus, when people flee to fortresses and places of worship.

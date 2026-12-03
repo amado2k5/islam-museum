@@ -2,20 +2,19 @@
 id: person/ilig-khan-sulayman
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ilig-khan-sulayman.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Ilak Khan Suleiman al-Khaqani adalah saudara Baqarakhan, dan gelarnya adalah Shahir al-Dawla. Ia menggantikan saudaranya sebagai raja Turki di Kashgar, lalu memasuki Bukhara pada tahun 389 H, sehingga mengakhiri dinasti Samani. {cite:tarikh-ibn-khaldun-ibar p.1154}
+## Overview
+Ilig Khan Sulayman al-Khaqani, brother of Bughra Khan, whose title was Shahir al-Dawla. He took the Turkish kingship at Kashgar after his brother, then entered Bukhara in 389 AH, which ended the rule of the Samanids. {cite:tarikh-ibn-khaldun-ibar p.1154}
 
-## Raja
-Ibn Khaldun menyebutkan bahwa ia diberikan tahta raja di Turkestan dan urusannya setelah saudaranya. Ia menghormati Faiqa al-Khadim atas perang yang dialaminya di Khorasan, dan ia menjadi perantara untuknya kepada Pangeran Nuh serta menunjuknya ke Samarkand. {cite:tarikh-ibn-khaldun-ibar p.1154}
+## Kingship
+Ibn Khaldun says that after his brother his rule over Turkestan and its districts was secured. He honoured the servant Faʾiq for the wars he had suffered in Khurasan, and interceded for him with the Amir Nuh, who then appointed him over Samarqand. {cite:tarikh-ibn-khaldun-ibar p.1154}
 
-## Masuk ke Bukhara
-Ia menginginkan pemerintahan Bukhara, sehingga ia berjalan di antara orang Turki Murya sebagai pengacara atas nama Abd al-Malik. Ia menangkap Bakatharzun, para pangeran, dan para komandan. Ia memasuki Bukhara pada tanggal sepuluh Dhu al-Qi'dah tahun 389 H "membaca teks," yaitu seperti yang tertulis dalam teks cetak. Ia tinggal di kediaman gubernur, memenjarakan Abd al-Malik hingga ia meninggal, dan bersamanya memenjarakan Mansur, Abu al-Harith yang digulingkan. {cite:tarikh-ibn-khaldun-ibar p.1154}
+## Entering Bukhara
+He coveted the kingship of Bukhara, and marched with the Turkish hosts, pretending to defend Abd al-Malik. He seized Bakjkarzun, the amirs and the commanders. He entered Bukhara on the tenth of Dhu al-Qa'da 389 AH, "according to the reading of the text", that is, as the printed text has it. He took up residence in the palace of the amirate, imprisoned Abd al-Malik until he died, and imprisoned with him Mansur, Abu al-Harith, who had been deposed. {cite:tarikh-ibn-khaldun-ibar p.1154}
 
-Ia kemudian bertempur dengan Ismail al-Mustansir al-Samani dan mengalahkannya di dekat Asrusuna. {cite:tarikh-ibn-khaldun-ibar p.1154}
+He then clashed with Isma'il al-Mustansir al-Samani and defeated him in the districts of Usrushana. {cite:tarikh-ibn-khaldun-ibar p.1154}
 
-## Catatan
-Dalam pernyataan hubungan, ada deskripsi yang tidak sesuai dengan laporan ('Qadi al-Dawla Samanid'), jadi tidak diadopsi di sini. Perlu sumber tambahan, dan menghubungkannya ke [[polity/qarakhanid-dynasty|Negara Bagian Karakhanid]].
+## Note
+The relationship data describe him as "judge of the Samanid state", which does not agree with the report, and so it has not been used here. It needs an additional source, and needs to be linked to [[polity/qarakhanid-dynasty|the Qarakhanid state]].

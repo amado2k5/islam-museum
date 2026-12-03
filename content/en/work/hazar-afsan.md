@@ -2,14 +2,13 @@
 id: work/hazar-afsan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/hazar-afsan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sebuah buku berbahasa Persia berjudul "Seribu Kisah." Menurut Ibn al-Nadim, ini adalah buku pertama yang ditulis dengan gaya cerita (Asmar). {cite:fihrist-ibn-al-nadim p. 422-423}
+A Persian book whose title means "A Thousand Fables". According to Ibn al-Nadim, it is the first book composed in the manner of tales (asmar). {cite:fihrist-ibn-al-nadim p. 422-423}
 
-## Cerita Bingkai
-Ibn al-Nadim menyebutkan bahwa seorang raja Persia membunuh istrinya keesokan harinya bersamanya. Kemudian ia menikah dengan Scheherazade. Dia mulai berbicara dengannya dan mengakhiri cerita itu di akhir malam, sehingga ia menjaga Scheherazade tetap hidup sampai ia melahirkan seorang putra; kemudian ia menceritakan rencananya, dan ia condong ke arah itu. Ibn al-Nadim juga menceritakan kisah lain bahwa buku itu ditulis untuk Humanay, putri Bahman. {cite:fihrist-ibn-al-nadim p. 422-423}
+## The frame story
+Ibn al-Nadim reports that a king of the Persian kings would kill his wife the day after her night with him. He then married Shahrazad. She began to talk to him and would break off the story at the end of the night, so he kept her alive until she bore him a son; she then told him of her stratagem, and he inclined to her. Ibn al-Nadim also gives another account, that the book was composed for Humanay, daughter of Bahman. {cite:fihrist-ibn-al-nadim p. 422-423}
 
-## Pemerintahan Ibn al-Nadim
-Ibn al-Nadim mengatakan ia telah melihat semua ini beberapa kali, dan penilaiannya adalah bahwa itu adalah sebuah kitab "hadits dingin dan samar." Ini adalah penilaian Ibn al-Nadim, bukan pendapat museum. {cite:fihrist-ibn-al-nadim p. 422-423}
+## The judgement of Ibn al-Nadim
+Ibn al-Nadim says that he saw the whole of it on several occasions, and his judgement on it was that it is a book of "insipid, cold talk". This is the judgement of Ibn al-Nadim, not the museum's view. {cite:fihrist-ibn-al-nadim p. 422-423}

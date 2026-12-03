@@ -2,14 +2,13 @@
 id: building/babri-masjid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/babri-masjid.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
 ## Overview
-Masjid Babri di Ayodhya, dibangun pada era Mughal (secara tradisional berasal dari tahun 1528) dan dihancurkan pada Desember 1992; menjadi subjek sengketa sejarah dan hukum yang terdokumentasi {cite:noorani-babri-2003}.
+The Babri Masjid of Ayodhya, built in the Mughal era (traditionally dated 1528) and demolished in December 1992; subject of a documented historical and legal dispute {cite:noorani-babri-2003}.
 
 ## Perspectives
-- **Narasi Muslim:** Masjid Waqf Fa'al dibangun di bawah pemerintahan Babur dan tetap berdiri hingga dihancurkan pada tahun 1992 {cite:noorani-babri-2003}.
-- **Akademik:** Tuntutan situs ini ditimbang melalui dokumen, laporan penggalian, dan litigasi, bukan narasi yang dianggap serius {cite:noorani-babri-2003}.
-- **Klaim Hindu:** Tempat ini dihormati sebagai tempat kelahiran Rama (Ramjanmabhumi), masjid tempat kuil ini pernah berdiri. {cite:noorani-babri-2003}.
+- **Muslim account:** a functioning waqf mosque built under Babur that stood until its 1992 demolition {cite:noorani-babri-2003}.
+- **Academic:** the site's claims are weighed through documents, excavation reports and litigation rather than any narrative taken at face value {cite:noorani-babri-2003}.
+- **Hindu claim:** the site is revered as Rama's birthplace (Ramjanmabhoomi), the mosque standing where a temple had been {cite:noorani-babri-2003}.

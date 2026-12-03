@@ -2,10 +2,9 @@
 id: person/ibn-bint-al-iraqi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-bint-al-iraqi.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Abd al-Karim ibn Ali ibn Umar al-Ansari, seorang ulama agama, dikenal sebagai Ibn bint al-Iraqi: seorang ahli hukum yang kehilangan penglihatannya di tahun-tahun terakhirnya. Asal-usulnya berasal dari Lembah Abu di al-Andalus, dan ia lahir serta meninggal di Mesir pada tahun 704 H (1304 M). {cite:al-aalam v.4 p.53}
+## Overview
+Abd al-Karim ibn Ali ibn Umar al-Ansari, 'Ilm al-Din, known as Ibn Bint al-'Iraqi, was a mufassir and jurist who lost his sight late in life. His origin was Wadi Ash in al-Andalus, and he was born and died in Egypt in 704 AH (1304 CE). {cite:al-aalam v.4 p.53}
 
-Ia menulis ringkasan prinsip-prinsip fiqh, dan ringkasan tafsir Al-Quran, di mana Al-Safadi menyatakan bahwa buku tersebut mengandung manfaat. Ia juga menulis "Al-Insaf min al-Intisif bayn al-Zamakhshari wa Ibn al-Munir," yang menurut al-Zurayqi layak untuk diterbitkan. {cite:al-aalam v.4 p.53}
+He wrote an epitome of usul al-fiqh and an epitome of Qur'an commentary which al-Safadi said contained benefits, and al-Insaf min al-Intisaf bayna al-Zamakhshari wa-Ibn al-Munir, which al-Zirikli calls worth publishing. {cite:al-aalam v.4 p.53}

@@ -1,12 +1,12 @@
 ---
 id: event/ibn-al-salah-shahrazur-mosul-590
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-al-salah-shahrazur-mosul-590.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ibn-al-salah-shahrazur-mosul-590.md}
 ---
-## Ringkasan
-Ibn Salah belajar hukum dengan ayahnya Salah di Shahrazur, yang ayahnya adalah sheikh di wilayah tersebut, kemudian ia dibawa ke Mosul di mana ia belajar untuk sementara waktu dan berprestasi di sekolah Zahahabi. {cite:tarikh-islam-dhahabi p. 185}
+## Summary
+Ibn al-Salah studied fiqh with his father, Salah, in Shahrazur, whose father was the shaykh of the region, then he was taken to Mosul where he studied for a time and excelled in madhhab. {cite:tarikh-islam-dhahabi p. 185}
 
-## Ia mengucapkan siliari beberapa kali sebelum mencapai usia dewasa
-Ibn Khalikan menceritakan bahwa ia membacakan seluruh al-Muhadhib sebelum janggutnya mulai tumbuh, lalu bekerja sebagai guru (asisten) bagi ulama Imad ibn Yunus; di Mosul, ia mengikuti ajaran Ubayd Allah ibn al-Samin, Nasrallah ibn Salama al-Hayti, Abd al-Muhsin, pendakwah Mosul, dan Abdullah ibn Abi al-Sinan. {cite:tarikh-islam-dhahabi p. 185} {cite:encyclopaedia-of-islam-2 vol. 3 p. 959}
+## He recited the 'Muhadhdhab' several times before reaching adulthood
+Ibn Khallikan reports that he recited the 'Muhadhdhab' in full before his beard began to grow, then served as a tutor (mu'id) to the scholar al-Imad Ibn Yunus; in Mosul, he followed the teachings of 'Ubayd Allah b. al-Samin, Nasr Allah b. Salama al-Hayti, 'Abd al-Muhsin, the khatib of Mosul, and 'Abd Allah b. Abi al-Sinan. {cite:tarikh-islam-dhahabi p. 185} {cite:encyclopaedia-of-islam-2 vol. 3 p. 959}

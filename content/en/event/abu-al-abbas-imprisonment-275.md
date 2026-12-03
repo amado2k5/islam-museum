@@ -2,12 +2,11 @@
 id: event/abu-al-abbas-imprisonment-275
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abu-al-abbas-imprisonment-275.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Pada tahun 275 H, Abu Ahmad al-Muwafaq memenjarakan putranya Abu al-Abbas, yang kemudian dikenal sebagai Al-Mu'tadi Billah. Para pengikutnya melakukan kerusuhan dan mengangkat senjata, menjerumuskan Baghdad ke dalam kekacauan. {cite:muntazam-ibn-al-jawzi p. 98}
+## Summary
+In 275 AH Abu Ahmad al-Muwaffaq imprisoned his son Abu al-Abbas, later known as al-Mu'tadid billah. His followers rioted and took up arms, and Baghdad was thrown into turmoil. {cite:muntazam-ibn-al-jawzi p. 98}
 
 ## The scene
-Para pelayan pangeran muda itu bersenjata sampai Abu Ahmad sendiri keluar dan sampai di panggung. Dia berkata kepada mereka: "Ada apa dengan kalian? Apakah kalian pikir kalian lebih peduli pada putraku daripada aku? Dia adalah anakku, dan aku harus mengoreksinya." Mereka bubar. Itu terjadi pada hari Selasa, tanggal enam Shawwal. Empat tahun kemudian, Ja'far al-Mufawad dicopot dari jabatan pewaris, dan pada tahun 279 H, Abu al-Abbas mengucapkan sumpah setia atas namanya untuk posisi itu. {cite:muntazam-ibn-al-jawzi p. 98,122-123}
+The young prince's attendants armed themselves, until Abu Ahmad himself rode out and reached al-Rusafa. He said to them, "What is the matter with you? Do you think you care more for my son than I do? He is my son, and I needed to correct him." And they dispersed. This was on Tuesday, the sixth of Shawwal. Four years later Ja'far al-Mufawwad was removed from the heir apparency, and in 279 AH Abu al-Abbas had the oath of allegiance taken in his own name in that position. {cite:muntazam-ibn-al-jawzi p. 98,122-123}

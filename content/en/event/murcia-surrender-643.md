@@ -2,14 +2,13 @@
 id: event/murcia-surrender-643
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/murcia-surrender-643.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Catatan Al-Maqari menyatakan bahwa musuh merebut Murcia dengan kesepakatan pada hari Kamis, tanggal sepuluh Shawwal. {cite:nafh-tib-maqqari p.476}
+Al-Maqqari's account says that the enemy took Murcia by agreement on Thursday, the tenth of Shawwal. {cite:nafh-tib-maqqari p.476}
 
 ## The report
-Ahmad ibn Muhammad ibn Hud, putra penguasa Murcia, datang bersama sekelompok tokoh Kristen penting dan memberikan kota tersebut kepada mereka berdasarkan kesepakatan. Sang ayah, [[person/ibn-hud-al-judhami|Ibn Hud al-Jadhami]], terkait dengan peristiwa tersebut dalam data museum. {cite:nafh-tib-maqqari p.476}
+Ahmad ibn Muhammad ibn Hud, son of the governor of Murcia, came with a group of Christian notables, and they gave the city to them by agreement. The father, [[person/ibn-hud-al-judhami|Ibn Hud al-Judhami]], is connected with the event in the museum's data. {cite:nafh-tib-maqqari p.476}
 
-## Sejarah
-Teks yang dikirimkan tidak menyebutkan tahunnya. Laporan ini muncul setelah menyebutkan Murcia dari Ibn Hud pada tahun 626 H, dan sebelum penaklukan Sevilla pada tahun 646 H. Oleh karena itu, tanggalnya sekitar tahun 1243 M (641 H), yang diturunkan dan ditandai sebagai diperdebatkan, dan memerlukan sumber tambahan.
+## Date
+The transmitted text does not state the year. The report comes after the mention of Murcia from Ibn Hud in 626 AH, and before the conquest of Seville in 646 AH. So the date is about 1243 CE (641 AH), which is derived and marked as disputed, and needs an additional source.

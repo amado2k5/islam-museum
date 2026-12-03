@@ -2,14 +2,13 @@
 id: event/jalaluddin-death-amid-628
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/jalaluddin-death-amid-628.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ibn al-Imad mencatat pada tahun 628 H kelemahan Jalal al-Din Khwarazmshah dan kemajuan Tatar menuju Azerbaijan dan Jazira. {cite:shadharat-dhahab p.126}
+Ibn al-Imad records in 628 AH the weakness of Jalal al-Din Khwarazmshah and the advance of the Tatars into Azerbaijan and al-Jazira. {cite:shadharat-dhahab p.126}
 
 ## The account
-Ketika Tatar mengetahui kelemahan Jalal al-Din, mereka bergegas ke Azerbaijan tetapi tidak bertemu dengannya. Mereka menangkap Maragha dan pasukannya tercerai-berai. Mereka menyerang kampnya pada malam hari, dan dia melarikan diri dengan nyawanya, sementara orang Kurdi dan petani menculik sebagian pasukannya. {cite:shadharat-dhahab p.126}
+When the Tatars learned of Jalal al-Din's weakness they hastened to Azerbaijan, and did not meet him. They took Maragha and his army scattered. They attacked his camp at night and he escaped with his life, and Kurds and peasants snatched some of his troops. {cite:shadharat-dhahab p.126}
 
-## Setelah itu
-Ibn al-Imad mengatakan bahwa Tatar maju ke Mardin dan memasuki Amid, di mana mereka membunuh lebih dari dua puluh ribu orang. Kekuasaan mereka didirikan di belakang sungai, dan kota-kota Khorasan tetap dalam reruntuhan. {cite:shadharat-dhahab p.127}
+## After that
+Ibn al-Imad says that the Tatars drove on to Mardin and entered Amid, where they killed more than twenty thousand. Their rule was established beyond the river, and the cities of Khurasan remained in ruins. {cite:shadharat-dhahab p.127}

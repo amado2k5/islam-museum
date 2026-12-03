@@ -2,15 +2,14 @@
 id: event/the-hypocrites-prayer
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/the-hypocrites-prayer.md}
+translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## The story
-Malik menceritakan dari Al-Alaa ibn Abd al-Rahman yang berkata: Kami memasuki Anas ibn Malik pada sore hari Dhuhr, dan dia berdiri untuk shalat Asar; dan ketika kami selesai menyebut tergesa-gesa atau menyebut doa itu, dia berkata: Saya mendengar Nabi berkata tiga kali: Ini adalah doa para munafik — salah satu dari mereka duduk sampai matahari menguning, dan dia berada di antara tanduk Setan atau di tanduknya, lalu bangun dan melakukan empat kali tanpa mengingat Allah {cite:muwatta-maruf-1997} [[passage/muwatta-1-586|Moata 586]].
+Malik relates from al-Ala ibn Abd al-Rahman who said: we entered on Anas ibn Malik after noon and he rose to pray the afternoon prayer; when he finished we mentioned hastening the prayer or he mentioned it, then he said: I heard the Prophet say three times: that is the prayer of the hypocrites — one of them sits until the sun pales and is between the shaytan's horns or upon his horn, then rises and performs four barely remembering God {cite:muwatta-maruf-1997} [[passage/muwatta-1-586|Muwatta 586]].
 
-## Makna
-Dalam shalat hadis ini, pada masa terompet Setan, ada doa para munafik; itu adalah doa untuk kehormatan tanpa ketulusan {cite:muwatta-maruf-1997}.
+## The meaning
+In this hadith prayer at the shaytan's horn-times is the prayer of the hypocrites; it is a prayer of show without sincerity {cite:muwatta-maruf-1997}.
 
 ## Notes
-Di antara teks tentang kemunafikan di Moata, browser ini menampilkannya di bagian Iblis {cite:muwatta-maruf-1997}.
+Among the texts of hypocrisy in the Muwatta; this browser shows it in the devils section {cite:muwatta-maruf-1997}.

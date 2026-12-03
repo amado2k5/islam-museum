@@ -2,19 +2,13 @@
 id: person/al-qazwini
 lang: fr
 source_lang: en
-translation_of: ar@c7eb8df0bcfc365eee34acd72a131b87974af819
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-11
-  source: content/en/person/al-qazwini.md and localized fields from data/person/al-qazwini.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-qazwini.md}
 ---
-## Présentation
-Zakariya ibn Muhammad al-Qazwini, auteur de "Les merveilles de la création" et "Les monuments des terres et les rapports des serviteurs", que Haji Khalifa dit avoir composé en 674 de l’hégire. {cite:kashf-zunun-furqan p. 179-180}
+## Vue d'ensemble
+Zakariya ibn Muhammad al-Qazwini, auteur de « Le Miracle de la Création » et de « Les Traces de la Terre et la Relation des Serviteurs », qui fut revendiqué par al-Hajj Khalifa comme l'auteur en 674 H. {cite:kashf-zunun-furqan p. 179-180}
 
 ## Sa mort
-Son élève Ibn al-Fuwati raconte qu'il est mort à Muharram 682 de l’hégire. {cite:kashf-zunun-furqan p. 179-180} La date grégorienne enregistrée dans les données (environ 1283 de notre ère) est dérivée de la date Hijri. Les données le décrivent comme un homme d'apprentissage et d'écriture en Perse et en Asie centrale.
+Son élève, Ibn al-Fuwati, raconta qu'il mourut à Muharram en 682 H. {cite:kashf-zunun-furqan p. 179-180} La date grégorienne mentionnée dans les données (vers 1283 apr. J.-C.) provient de la date hijri. Les données le décrivent comme un érudit et écrivain en Perse et en Asie centrale.
 
-Sa date de naissance et les détails de sa vie ont besoin d'une source supplémentaire.
+Sa date de naissance et ses détails de vie nécessitent des sources supplémentaires.

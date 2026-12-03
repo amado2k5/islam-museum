@@ -2,11 +2,10 @@
 id: place/sabalan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/sabalan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sabalan adalah gunung besar di Azerbaijan, dihuni oleh suku Kurdi Sabalan. Al-Baladhuri menyebutkan bahwa perjanjian damai yang ditandatangani oleh Hudhayfa menetapkan bahwa orang Kurdi Belasjan, Sabalan, dan Strodan tidak akan diserang. {cite:futuh-buldan-maarif-1407}
+Sabalan is a great mountain in Azerbaijan, inhabited by the Kurds of Sabalan. Al-Baladhuri mentions that the peace treaty of Hudhayfa stipulated that the Kurds of al-Balasajan, Sabalan and Satrudhan should not be molested. {cite:futuh-buldan-maarif-1407}
 
 ## In Yaqut's Mu'jam al-Buldan
-Yaqut memberikan nama tersebut dengan bukaan pada dua huruf pertama dan biarawati terakhir, menggambarkannya sebagai gunung besar yang menghadap kota Ardabil di Azerbaijan. Ia mengatakan bahwa gunung ini memiliki beberapa desa dan banyak tempat suci orang benar, dengan salju di puncaknya pada musim panas dan musim dingin, dan penduduk setempat menganggapnya sebagai salah satu landmark orang benar dan tempat yang diberkati untuk dikunjungi. {cite:mujam-al-buldan-sader-1995 3 p.186}
+Yaqut gives the name with fathas on the first two letters and a final nun, and calls it a great mountain overlooking the city of Ardabil in Azerbaijan. He says it has several villages and many shrines of the righteous, snow on its summit in summer and winter, and that the people of the region hold it to be one of the landmarks of the righteous and a blessed place of visitation. {cite:mujam-al-buldan-sader-1995 3 p.186}

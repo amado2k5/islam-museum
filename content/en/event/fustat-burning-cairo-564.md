@@ -2,13 +2,12 @@
 id: event/fustat-burning-cairo-564
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fustat-burning-cairo-564.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Suyuti mengatakan dalam "Sejarah Khalifah" bahwa bangsa Franka datang ke Mesir pada tahun 564 H dengan pasukan besar, merebut Balbay, dan mengepung Kairo. Gubernurnya dibakar [[place/al-fustat|berfosa]] Takut pada mereka. {cite:tarikh-khulafa-minhaj-1434 p.680}
+Al-Suyuti, in "History of the Caliphs", says that the Franks came toward the land of Egypt in 564 AH with a great army, took Bilbays and besieged Cairo. Its governor burned [[place/al-fustat|Fustat]] out of fear of them. {cite:tarikh-khulafa-minhaj-1434 p.680}
 
-## Menteri
-Sekretaris Sayyid Misr Sultan Nur al-Din, dan [[person/asad-al-din-shirkuh|Asad al-Din Shirkoh]] Ia datang bersama pasukannya dan meninggalkan Kairo ketika bangsa Franka mendengar kedatangannya. [[person/al-adid-fatimid|Banyak]] Ia mengangkatnya sebagai pendeta dan meninggal enam puluh lima hari kemudian. {cite:tarikh-khulafa-minhaj-1434 p.680}
+## The vizierate
+The secretary of the lord of Egypt appealed for help to the sultan Nur al-Din, and [[person/asad-al-din-shirkuh|Asad al-Din Shirkuh]] came with his armies, and the Franks left Cairo when they heard of his arrival. [[person/al-adid-fatimid|Al-Adid]] appointed him vizier, and he died sixty-five days later. {cite:tarikh-khulafa-minhaj-1434 p.680}
 
-Kemudian Al-Aqid menunjuk keponakannya menggantikannya [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din Yusuf ibn Ayyub]], dan memberinya gelar "Raja Al-Nasir." Al-Suyuti menggambarkan pelaksanaan kesultanan sebagai lengkap dalam segala hal. {cite:tarikh-khulafa-minhaj-1434 p.680}
+Then al-Adid appointed in his place his nephew [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din Yusuf ibn Ayyub]], and gave him the title "al-Malik al-Nasir". Al-Suyuti describes his exercise of the sultanate as complete in every way. {cite:tarikh-khulafa-minhaj-1434 p.680}

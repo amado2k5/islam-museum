@@ -2,11 +2,10 @@
 id: person/amr-ibn-maymun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amr-ibn-maymun.md}
+translators: []
 ---
-## Ringkasan
-Amr ibn Maymun, Imam Abu Abdullah al-'Awdi al-Madhhaji al-Yamani yang tinggal di Kufa; ia tiba pada masa Abu Bakr bersama Mu'adh dan menceritakan darinya, dari Umar, Ali, dan Ibn Mas'ud, sementara Abu Ishaq, Husayn, Abd ibn Abi Lababa, Muhammad ibn Sufa, dan lainnya menceritakan darinya. Yahya ibn Ma'in menyatakan bahwa ia dapat dipercaya. {cite:tazkirat-al-huffaz j.1 p.65}
+## In brief
+Amr b. Maymun, the imam Abu Abdallah al-Awdi al-Mudhhaji of Yemen resident in Kufa; he arrived in Abu Bakr's time with Mu'adh and narrated from him and from Umar, Ali, and Ibn Mas'ud, while Abu Ishaq, Husayn, Abda b. Abi Lubaba, Muhammad b. Sawqa, and others narrated from him, and Yahya b. Ma'in declared him reliable. {cite:tazkirat-al-huffaz j.1 p.65}
 
-## Haji dan Kematian
-Abu Ishaq mengatakan bahwa ia melakukan Haji dan Umrah seratus kali dan melihatnya mengingatkan pada Tuhan. Ibrahim mengatakan bahwa di usia tuanya ia biasa bersandar pada dinding, dan ketika mendengar seseorang berdiri berdoa kepada Tuhan, ia menoleh kepadanya. Konon ia meninggal pada tahun 75 atau 74 H. Hadisnya ditemukan dalam koleksi tetapi tidak sering. {cite:tazkirat-al-huffaz j.1 p.65}
+## Pilgrimages and death
+Abu Ishaq says he performed hajj and umra a hundred times and that the sight of him recalled God, and Ibrahim says that in old age he leaned against the wall, and when he heard someone standing in prayer for God he sought refuge in Him. He is said to have died in 75 or 74 AH; his hadith is in the collections but not copious. {cite:tazkirat-al-huffaz j.1 p.65}

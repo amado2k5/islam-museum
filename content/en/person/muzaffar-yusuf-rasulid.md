@@ -2,19 +2,18 @@
 id: person/muzaffar-yusuf-rasulid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muzaffar-yusuf-rasulid.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Al-Muzaffar Shams al-Din Yusuf ibn Umar ibn Ali ibn Rasul, raja rasulid ketiga di Yaman. Ia adalah putra dari [[person/mansur-umar-ibn-ali-rasuli|Al-Mansour Omar]] dan hakim [[polity/rasulid-dynasty|Negara Apostolik]]. {cite:tarikh-ibn-khaldun-ibar}
+Al-Malik al-Muzaffar Shams al-Din Yusuf ibn Umar ibn Ali ibn Rasul, the third of the Rasulid kings in Yemen. He was the son of [[person/mansur-umar-ibn-ali-rasuli|al-Mansur Umar]] and ruler of the [[polity/rasulid-dynasty|Rasulid state]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## Kebijaksanaan
-Ia mengambil alih kepemimpinan setelah pembunuhan ayahnya pada tahun 648 H. Ibn Khaldun menggambarkannya sebagai sosok yang adil dan berbudi luhur. {cite:tarikh-ibn-khaldun-ibar}
+## His rule
+He took up the command after his father was killed in 648 AH. Ibn Khaldun describes him as just and benevolent. {cite:tarikh-ibn-khaldun-ibar}
 
-Ketika raja-raja Turki di Mesir merdeka, ia mengenakan upeti kepada mereka dan terus menenangkan mereka dengan itu. {cite:tarikh-ibn-khaldun-ibar}
+When the Turkish kings of Egypt became independent with power, he imposed a tribute on himself to them, and continued to placate them with it. {cite:tarikh-ibn-khaldun-ibar}
 
-Ia melanjutkan bagian pertama pemerintahannya di Kastil Al-Damlawa, dan dengan pemberontakan [[person/mutawakkil-ahmad-ibn-husayn|Ahmed Al-Mutai]] Zaydi, yang menguasai dua puluh benteng Safed. {cite:tarikh-ibn-khaldun-ibar}
+The early part of his reign was taken up with the fortress of al-Damluwa, and with the revolt of [[person/mutawakkil-ahmad-ibn-husayn|Ahmad al-Muwatti']] the Zaydi, who held twenty fortresses and Safad. {cite:tarikh-ibn-khaldun-ibar}
 
-## Kematiannya
-Ia tetap menjadi penguasa Yaman hingga ia meninggal secara mendadak pada tahun 694 H, setelah empat puluh enam tahun memerintah. Ia berasal dari Transformasi Gregorian (1295 M). {cite:tarikh-ibn-khaldun-ibar}
+## His death
+He remained governor of Yemen until he died suddenly in 694 AH, after forty-six years of rule. The Gregorian conversion (1295 CE) is derived. {cite:tarikh-ibn-khaldun-ibar}

@@ -2,19 +2,22 @@
 id: person/labiba-ahmad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/labiba-ahmad.md}
+translators: []
 ---
-# Labiba Ahmed
+# Labiba Ahmad
 
-## Ringkasan
-Labiba Ahmed Abdel Nabi adalah seorang aktivis Islam, dermawan, pelancong, dan penulis Mesir, serta kepala pertama Departemen Suster di Ikhwanul Muslimin; Hassan al-Banna menunjuknya untuk memimpin pekerjaan keagamaan perempuan dalam kelompok tersebut sejak pendirian departemen pada tahun 1933 hingga 1937. {cite:wikipedia-labiba-ahmad-ar} {cite:wikipedia-labiba-ahmad-en}
+## Summary
+Labiba Ahmad (1870s – 1951) was an Egyptian Islamic activist, philanthropist, traveller and writer. {cite:wikipedia-labiba-ahmad-en}
 
 ## Life
-Ia lahir di Kairo dari seorang ayah bernama Ahmed Abdel Nabi, seorang dokter, dalam keluarga yang merawat masa kecil dan pendidikannya. Ia menerima pelajaran bahasa Arab, biografi Nabi, dan Syariah, serta belajar bermain piano di rumah. Ia menikah dengan Hakim Osman Pasha Murtada dan memiliki seorang putra serta lima putri. {cite:wikipedia-labiba-ahmad-ar} {cite:wikipedia-labiba-ahmad-en} Sumber-sumber berbeda dalam sejarahnya: artikel berbahasa Arab menyebutkan kelahirannya pada tahun 1870, di infobox 1875, dan kematiannya pada 1 Januari 1955, sementara artikel berbahasa Inggris—berdasarkan studi Beth Barron—hanya menyebutkan tahun 1870-an sebagai kelahiran dan kematian pada tahun 1951; museum mencatat tahun 1870–1951 dengan akurat, mencatat perbedaan dalam catatan datanya. {cite:wikipedia-labiba-ahmad-ar} {cite:wikipedia-labiba-ahmad-en} {cite:wikidata-labiba-ahmad}
+She was born in Cairo, the daughter of Ahmad 'Abd al-Nabi Bey, a medical doctor; her full name was Labiba Ahmad Abd al-Nabi. She married 'Uthman Pasha Murtada, a judge, and had a son and five daughters. {cite:wikipedia-labiba-ahmad-en} {cite:wikipedia-labiba-ahmad-ar} The sources do not agree on her dates: the English article, following Beth Baron's scholarship, gives her birth only to the 1870s and her death to 1951, while the Arabic article's text gives her birth in 1870 and its infobox gives 1875 and a death on 1 January 1955. The museum records 1870–1951 at year precision, with the conflict flagged in her data record. {cite:wikipedia-labiba-ahmad-en} {cite:wikipedia-labiba-ahmad-ar} {cite:wikidata-labiba-ahmad}
 
-## Aktivitasnya
-Ia berperan dalam revolusi 1919, berpartisipasi dalam demonstrasi Wanita Agung pada 16 Maret 1919 bersama Huda Shaarawi dan Nabawiya Musa, serta menjadi anggota Partai Nasional Mustafa Kamel dan tidak bergabung dengan Komite Perempuan Wafd Tengah. {cite:wikipedia-labiba-ahmad-ar} {cite:wikipedia-labiba-ahmad-en} Majalah "Al-Nahda Al-Nasiya" diterbitkan pada tahun 1921 dan terus terbit selama enam belas tahun. Ketika Persatuan Perempuan yang dipimpin oleh Huda Shaarawy mengambil karakter yang dipengaruhi oleh gagasan liberal Eropa, ia melihat bahwa karakter ini tidak mewakili mayoritas besar perempuan Mesir. Ia mendirikan "Asosiasi Renaisans Perempuan Mesir," sebuah asosiasi sosial dan moral yang mengambil standar moral dan agama dari hukum Islam, dengan fokus pada pendidikan anak perempuan, kelas pekerja, dan mendorong industri nasional. {cite:wikipedia-labiba-ahmad-ar} {cite:wikipedia-labiba-ahmad-en} Dengan demikian, hak-hak perempuan dirumuskan dengan konsep Islam, menggabungkan feminisme dan nasionalisme Islam, serta menjauhkan diri dari organisasi feminis liberal pada masanya. {cite:wikipedia-labiba-ahmad-en}
+## Activism
+A nationalist, she joined Mustafa Kamil's Watani Party and marched in the Ladies' Demonstrations of 1919. After the revolution she did not join the Women's Wafd Central Committee; instead she founded the Society of Egyptian Ladies' Awakening, to promote Islamic nationalism and provide welfare services to the poor, and started its monthly magazine, al-Nahda al-Nisa'iyya (Women's Awakening). {cite:wikipedia-labiba-ahmad-en} {cite:wikipedia-labiba-ahmad-ar}
 
-## Catatan tentang catatan agamanya
-Karya terdokumentasinya sepenuhnya berupa advokasi dan aktivitas Islam, dan afiliasinya tercatat di atas; namun, tidak ada artikel yang menyebutnya sebagai aliran pemikiran Islam tertentu, dan Wikidata hanya membawa nilai umum "Islam," sehingga museum mencatat agamanya sebagai "tidak diketahui." {cite:wikipedia-labiba-ahmad-en} {cite:wikipedia-labiba-ahmad-ar} {cite:wikidata-labiba-ahmad}
+Unlike many of the new wave of Egyptian feminists, she thought of women's rights in Islamic terms and wished to "create a new Islamic woman", combining feminism with Islamic nationalism and distancing herself from liberal feminist organisations. {cite:wikipedia-labiba-ahmad-en}
+
+In 1933 Hassan al-Banna appointed her the first head of the Muslim Sisters, the women's section of the Muslim Brotherhood, a role she held until 1937. {cite:wikipedia-labiba-ahmad-ar}
+
+## A note on her faith record
+Her documented life's work is Islamic activism, and her associations are recorded above; neither article names a school of Islam for her, and Wikidata gives only generic Islam, so this museum records her faith as unknown. {cite:wikipedia-labiba-ahmad-en} {cite:wikipedia-labiba-ahmad-ar} {cite:wikidata-labiba-ahmad}

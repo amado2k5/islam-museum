@@ -2,11 +2,10 @@
 id: person/ibn-al-baqqal-al-hanbali
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-baqqal-al-hanbali.md}
+translators: []
 ---
-## Ringkasan
-Abu Talib Ahmad ibn Abdullah ibn Sahl, dikenal sebagai Ibn al-Baqil al-Hanbali — ahli fatwa, tebak-tebakan, pengetahuan, retorika, dan bahasa; ia belajar hukum di bawah bimbingan Abu Abdullah ibn Hamid, mengadakan pertemuan di Masjid Al-Mansur, dan memegang jabatan terkenal di istana kekhalifahan. {cite:shadharat-dhahab p. 264-265}
+## Summary
+Abu Talib Ahmad b. 'Abdallah b. Sahl, known as Ibn al-Baqqal the Hanbali — master of fatwa, speculation, knowledge, eloquence and tongue; he studied fiqh under Abu 'Abdallah b. Hamid, kept a circle at the Mansur mosque, and has famous stances at the caliphal palace. {cite:shadharat-dhahab p. 264-265}
 
-## Ucapan
-Di antara mereka, dalam Diwan, di hadapan menteri dan pelayan al-Numan, ia mendengarkan: 'Khalifah adalah telur, dan Hanbali adalah ayam yang sedang bertelur — biarkan telur menetas seperti telur busuk; kekhalifahan adalah tenda dan Hanbali adalah talinya — biarkan tali jatuh dan tenda turun.' Ia meninggal di Rabi' al-Awwal dan dimakamkan di pemakaman para Imam kita. {cite:shadharat-dhahab p. 264-265}
+## His saying
+Among them, at the diwan with the vizier present and al-Nu'man's chamberlain listening: 'The caliphate is an egg and the Hanbalis its brood-hen — let the egg hatch a spoiler; the caliphate is a tent and the Hanbalis its rope — let the rope fall and the tent comes down.' He died in Rabi' I and was buried in the cemetery of our imams. {cite:shadharat-dhahab p. 264-265}

@@ -2,24 +2,13 @@
 id: concept/hima
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hima.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Demam adalah tanah yang dilindungi oleh pemilik barang, jadi hanya mereka yang dilindungi untuknya yang merawatnya. {cite:ibn-hisham-saqqa 4/234}
+## Overview
+A *hima* is land that the ruler reserves, so that none may graze it except those for whom it has been reserved. {cite:ibn-hisham-saqqa 4/234}
 
-## Dalam biografi Ibn Hisham
-Ketika umat Islam [[place/jurash|Hancurkan]] Nabi melindungi mereka di sekitar desa mereka dengan bendera yang dikenal, karena kuda, tunggangan, dan sanggurdi, yaitu sapi bajak. Siapa pun yang merumputnya di antara rakyat, hartanya sia-sia; lihat [[event/surad-campaign-against-jurash|Pertempuran Sard ke Jerash]]. {cite:ibn-hisham-saqqa 4/234} Dan dalam kitab Nabi kepada delegasi [[event/delegation-of-hamdan|Hamedan]] Bahwa mereka memiliki cabang tanah dan dataran rendahnya, yaitu bagian tinggi dan rendahnya, yang memakan pakannya dan merawat kesejahteraannya selama mereka berdoa dan memberikan zakat. {cite:ibn-hisham-saqqa 4/245}
+## In the Sira of Ibn Hisham
+When the people of [[place/jurash|Jurash]] embraced Islam, the Prophet reserved for them a *hima* around their village, marked by known signs, for the horse, the riding camel, and the plough-ox (*muthira*). Whoever grazed his livestock there would have gained unlawfully. See [[event/surad-campaign-against-jurash|the campaign of Surad against Jurash]]. {cite:ibn-hisham-saqqa 4/234} In the Prophet's letter to the delegation of [[event/delegation-of-hamdan|Hamdan]] it is stated that they have the open pasture of their land and its lowlands and highlands, that is, its heights and its depressions; they may eat its fodder and graze its pastures as long as they maintain prayer and pay the alms. {cite:ibn-hisham-saqqa 4/245}
 
-## Apa yang tidak disebutkan di sini
-Putusan tentang demam dalam fijerin, perlindungan gandum, dan firman Nabi 'Tidak ada perlindungan kecuali Allah dan Rasul-Nya,' ditambahkan dari kitab hadits dan firih.
-
-## Dari buku Fundamentals of Islamic Economics
-Penulis membedakan antara fasilitas publik yang bermanfaat bagi semua orang, dan fasilitas umum yang ditujukan untuk jihad dan hewan amal, serta melihat demam sebagai pengecualian terhadap fasilitas publik yang tidak ia alihkan ke kepemilikan pribadi atau negara {cite:usul-iqtisad-islami-0660 p. 59} {cite:usul-iqtisad-islami-0660 p. 60}.
-
-
-
-## Demam umum dan demam khusus
-Demam pribadi dilarang dalam Islam, dan pada era pra-Islam, seorang bangsawan akan menggonggong anjing di tempat tinggi untuk melindunginya sekeras mungkin, dan mencegah orang merumput di sana. Nabi berfirman: "Tidak ada perlindungan kecuali Allah dan Rasul-Nya." {cite:usul-iqtisad-islami-0660 p. 223}.
-
-Demam dengan tipu daya atau kekerasan dilarang, seperti mencegah kelebihan air memonopoli padang rumput, atau mengendalikan tanah yang diperbolehkan untuk dilindungi {cite:usul-iqtisad-islami-0660 p. 223}. Adapun demam umum, hukum Islam mengizinkan untuk kepentingan umat Muslim, kuda jihad, ternak amal, dan jizya {cite:usul-iqtisad-islami-0660 p. 223} {cite:usul-iqtisad-islami-0660 p. 224}.
+## What is not recorded here
+The rulings on the *hima* in jurisprudence, the *hima* of al-Naqi', and the saying of the Prophet "there is no *hima* except for God and His Messenger," would be added from the books of hadith and jurisprudence.

@@ -1,21 +1,21 @@
 ---
 id: concept/banat-wardan
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/banat-wardan.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/banat-wardan.md}
 ---
 ## Nature and selection
-Kumbang dan kecoa {cite:canon-ibn-sina-print-v1 p.414}. Catatan editor memberikan makna ini.
+Beetles and cockroaches {cite:canon-ibn-sina-print-v1 p.414}. The editor's note gives this meaning.
 
 ## Temperament and actions
-Panduan ini tidak memberikan sifat yang khas {cite:canon-ibn-sina-print-v1 p.414}.
+This manual does not provide a distinct temperament {cite:canon-ibn-sina-print-v1 p.414}.
 
 ## Uses by organ
-Excrete: Buku ini mengaitkan efek terhadap nyeri rahim dan ginjal setelah mengurangi efeknya yang diobati dengan minyak, lilin, dan kuning telur; dikatakan dapat meningkatkan buang air kecil, menstruasi, dan mengeluarkan [janin]. {cite:canon-ibn-sina-print-v1 p.414}. Dengan Gardomana, ini akan membantu melawan wasir {cite:canon-ibn-sina-print-v1 p.414}.
+Excretory organs: the book attributes to them an effect against uterine and kidney pain after their resolving action is reduced by oil, wax, and egg yolk; they are said to promote urine and menstruation and expel [the fetus] {cite:canon-ibn-sina-print-v1 p.414}. With qardumana, they would help against hemorrhoids {cite:canon-ibn-sina-print-v1 p.414}.
 
-Demam: Dapat membantu menahan menggigil {cite:canon-ibn-sina-print-v1 p.414}.
+Fevers: they may help against chills {cite:canon-ibn-sina-print-v1 p.414}.
 
-Racun: Dapat membantu melawan racun dari hewan kecil {cite:canon-ibn-sina-print-v1 p.414}.
+Poisons: they may help against the poisons of small animals {cite:canon-ibn-sina-print-v1 p.414}.
 
-Pengganti: Alternatifnya adalah Caesor {cite:canon-ibn-sina-print-v1 p.414}.
+Substitutes: the substitute is the qaysur {cite:canon-ibn-sina-print-v1 p.414}.

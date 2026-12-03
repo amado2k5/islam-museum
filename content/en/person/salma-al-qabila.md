@@ -2,12 +2,12 @@
 id: person/salma-al-qabila
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salma-al-qabila.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Salma sang bidan adalah sahabat dan istri Abu Rafi', mantan Nabi. Dia adalah bidan dari rumah Nabi. Fatimah, putri Nabi, melahirkan anak-anaknya: Hasan, Husayn, Zaynab, dan um Kulthum. {cite:nisa-hawl-alrasul}
+## Overview
+Salma al-Qabila, a Companion. She was the wife of Abu Rafi', client of the Prophet, and a midwife of the Prophet's household. She acted as midwife for the Prophet's daughter Fatima's children: al-Hasan, al-Husayn, Zaynab and Umm Kulthum {cite:nisa-hawl-alrasul}.
 
-Sebelum itu, dia adalah salah satu pelayan Khadijah dan hidup sampai setelah kematian Nabi. Dia tinggal di [[place/medina|Madinah]]. {cite:nisa-hawl-alrasul}
+## Life
+Before that she had been one of Khadija's servants, and she lived on after the Prophet's death. She resided in [[place/medina|Medina]] {cite:nisa-hawl-alrasul}.
 
-Sumber berita ini adalah buku "Women Around the Prophet" (hlm. 379–384).
+The source of the report is the book "Women around the Messenger" (pp.379-384).

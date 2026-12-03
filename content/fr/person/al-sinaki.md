@@ -2,17 +2,11 @@
 id: person/al-sinaki
 lang: fr
 source_lang: en
-translation_of: ar@059dfd2e8e24a9a6492b318b9d6b1d9964d4f33e
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-17
-  source: content/en/person/al-sinaki.md and localized fields from data/person/al-sinaki.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-sinaki.md}
 ---
 ## Résumé
-Al-Sinaki, greffier des œuvres de la mosquée Omeyyade de Damas, un écrivain accompli et extrêmement humble avec de la poésie ; nommé superviseur à la Monnaie, on lui a demandé de tenir un coffre scellé en fiducie jusqu’à ce que le déposant revienne du Hijaz – ne sachant rien de son contenu. Puis on écrivit à l'émir Taybars, député du vizir, que le coffre était mort pour avoir frappé une fausse pièce  ; sa maison fut fouillée, le coffre retrouvé, et sa défense ne fut pas acceptée. Il a été déshonoré par Damas et expulsé. {cite:shadharat-dhahab p. 546-547}
+Al-Sinaki, l'auteur de la Mosquée omeyyade à Damas, était un poète très humble ; il fut nommé superviseur de l'impression de monnaie et on lui demanda de garder la boîte scellée en fiducie jusqu'au retour du gardien du Hijaz sans en connaître le contenu. Un message fut alors envoyé au prince Taybar, vice-ministre, que la boîte mourait à cause de pièces contrefaites ; sa maison fut perquisitionnée, la boîte retrouvée, et sa défense ne fut pas acceptée. Il fut humilié à travers tout Damas et expulsé. {cite:shadharat-dhahab p. 546-547}
 
 ## Exil
-De la route, il a envoyé un compagnon : « Mon pays, bien qu'il m'ait fait du tort, est cher ; je ne suis que musc - loin de votre terre, je m'efface." {cite:shadharat-dhahab p. 546-547}
+Il envoya un ami depuis la rue : « Ma terre, bien qu'elle m'ait blessé, ma chère ; Je ne suis qu'une puanteur — loin de ta terre, je dépéris. » {cite:shadharat-dhahab p. 546-547}

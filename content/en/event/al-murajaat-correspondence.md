@@ -2,17 +2,16 @@
 id: event/al-murajaat-correspondence
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-murajaat-correspondence.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Ulasan: 112 surat yang dikaitkan dengan Abdul Hussein Sharaf al-Din al-Mousawi dan Salim al-Bishri, Sheikh Al-Azhar, diterbitkan pada tahun 1936 tentang Khalifah, Imamat, dan Otoritas Hadis. {cite:al-islam-murajaat}
+## Summary
+Al-Muraja'at: 112 letters attributed to Abd al-Husayn Sharaf al-Din al-Musawi and Salim al-Bishri, Shaykh of al-Azhar, published 1936 on the succession, the Imamate and hadith authority. {cite:al-islam-murajaat}
 
-## Posisi pada persentase
-Buku ini diterbitkan setelah kematian Al-Bishri tanpa manuskrip eksternal yang membuktikannya, tetapi banyak Sunni membantah keasliannya dan menganggapnya sebagai rekayasa sepihak; museum menggambarkan perselisihan ini tanpa menyelesaikannya dan menyajikan buku ini sebagai teks paling terkenal dari perdebatan Syiah-Sunni di era modern.
+## The attribution question
+The book appeared decades after al-Bishri's death with no external manuscript to secure it; many Sunnis deny its authenticity and hold it a one-sided composition. The museum describes this dispute without deciding it, presenting the work as the most famous modern Shia–Sunni debate text.
 
 ## The exchange — what each side said
-- **Sayyid Abdul Hussein Sharaf al-Din (penulis Syiah)**: Ia memulai dengan berargumen menentang kekhalifahan melalui teks, bukan pilihan—ia menyajikan narasi Ghadir, Manzilah, dan Thaqalayn dari sumber Sunni, serta sumber tentang rantai setiap narasi, pangkatnya, dan sikapnya terhadap Imamat; kemudian ia membangun serangkaian episode berdasarkan tanggapan tersebut: Jika narasi itu otentik, apa kewajibannya?
-- **Sheikh Salim Al-Bishri (Sheikh Al-Azhar, sebagaimana dilaporkan oleh buku)**: Ia menjawab setiap masalah dengan meneliti rantai transmisi dan teks — sebelum apa yang ia anggap sebagai narasi kebajikan yang otentik dan penolakan alasan Imamat untuk penafsiran: Teks kebajikan tidak membuktikan teks jelas kekhalifahan; ia membela ijtihad para Sahabat dan keabsahan konsultasi.
-- **Dialog Tekstual (dari apa yang disajikan buku ini)**: Siklus argumentasi dan respons terhadap tiga hal: teks (Al-Ghadir dan Manazila), akal (kebutuhan akan yang tak pernah salah), dan biografi (sikap Para Sahabat dan Saqifah); buku ini berfokus pada pesan yang disampaikan, seperti penerimaan manusia terhadap status tersebut.
-- **Pemberitahuan Sunni (Posisi Museum)**: Posisi Sunni adalah bahwa risalah tersebut diterbitkan setelah kematian Al-Bishri dalam kontrak tanpa asal manuskrip eksternal asli, dan bahwa tanggapan yang dikaitkan kepadanya tidak mempertahankan metode penolakan Azhari; teks ini adalah perdebatan yang ditulis oleh para verifikat Sunni, meskipun faktanya disahkan oleh Syiah. {cite:al-islam-murajaat} {cite:mahajjah-al-murajaat-critique}
+- **Sayyid Abd al-Husayn Sharaf al-Din (the Shia correspondent)**: opened with the case for succession by designation, not election — he put the Ghadir, Manzila and Thaqalayn reports from Sunni sources, asked after each report's chain and standing, then built on the answers link by link: if the report is sound, what follows?
+- **Shaykh Salim al-Bishri (the Grand Imam of al-Azhar, as the book reports him)**: answered each question by weighing chain and text — accepting the virtue reports he found sound while turning the imamate argument to interpretation: texts of merit do not amount to an explicit designation of rule; and he defended the Companions' ijtihad and the soundness of consultation.
+- **The letters' exchange (as the book presents it)**: the argument cycles through three grounds — designation texts (Ghadir, Manzila), reason (the need for an infallible guide), and the conduct of the Companions at the Saqifa — ending with a letter the book presents as al-Bishri's acceptance of the case.
+- **The Sunni caveat (the museum's note)**: Sunni scholarship holds the letters were published decades after al-Bishri's death without external manuscript witnesses, and that the answers attributed to him do not follow an Azhari method of reply; the text is therefore classed as composed disputation by Sunni critics, however documented its events are held by Shia readers. {cite:al-islam-murajaat} {cite:mahajjah-al-murajaat-critique}

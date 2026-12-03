@@ -2,16 +2,15 @@
 id: person/muzna
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muzna.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muzna, istri Marwan ibn Muhammad, khalifah Umayyah terakhir. Ia memasuki Al-Khayzuran mengenakan pakaian robek dan tinggal di istana al-Mahdi dan setelahnya. {cite:muruj-al-dhahab p.303-305}
+Muzna, the wife of Marwan ibn Muhammad, the last of the Umayyad caliphs. She entered upon al-Khayzuran in ragged clothes, and remained in the palace of al-Mahdi and after him. {cite:muruj-al-dhahab p.303-305}
 
-## Dengan Khizuran
-Dia mengatakan bahwa dia "meminjam." Zainab bint Sulayman bin Ali mengingatkannya bahwa dia masuk ke Harran, di karpet yang sama, ketika dia berbicara tentang jenazah Ibrahim sang Imam, dan dia menegurnya. {cite:muruj-al-dhahab p.303-305}
+## With al-Khayzuran
+She said that she was "a borrower". Zaynab bint Sulayman ibn Ali reminded her that she had entered upon her in Harran, on this same carpet, when she spoke to her about the body of Ibrahim the Imam, and she rebuked her. {cite:muruj-al-dhahab p.303-305}
 
-Ketika dia memberitahu Al-Khizuran tentang Mahdi, dia menangis. Dia berkata, menurut Al-Mas'udi, dia adalah wanita terbesar mereka. Dia memberinya harta dan memberikan pelayan-pelayannya. {cite:muruj-al-dhahab p.303-305}
+When al-Khayzuran told al-Mahdi, he wept. He said, according to al-Mas'udi, that she was the greatest of their women. He granted her an estate and gave her servants. {cite:muruj-al-dhahab p.303-305}
 
-Dia tinggal di istana Rashid selama masa Al-Mahdi dan Al-Hadi serta sebagian masa Al-Rashid, hingga kematiannya. {cite:muruj-al-dhahab p.303-305}
+She stayed in his palace in the days of al-Mahdi and al-Hadi and part of the days of al-Rashid, until she died. {cite:muruj-al-dhahab p.303-305}

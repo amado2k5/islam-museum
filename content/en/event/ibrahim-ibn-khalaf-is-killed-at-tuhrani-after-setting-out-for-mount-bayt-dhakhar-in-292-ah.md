@@ -1,13 +1,12 @@
 ---
-id: event/ibrahim-ibn-khalaf-is-killed-at-tuhrani-after-setting-out-for-mount-bayt-dhakhar-in-292-ah
+id: "event/ibrahim-ibn-khalaf-is-killed-at-tuhrani-after-setting-out-for-mount-bayt-dhakhar-in-292-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibrahim-ibn-khalaf-is-killed-at-tuhrani-after-setting-out-for-mount-bayt-dhakhar-in-292-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ibrahim ibn Khalaf berangkat dari Al-Qadir pada Muharram 292 H menuju Jabal Bayt Dhakhar. Ia dibunuh oleh para pelayan Adnan, tuan tanah di Teheran, dan kepalanya dikirim ke mawali.
+Ibrahim ibn Khalaf sets out from al-Kudra' in Muharram 292 AH for Mount Bayt Dhakhar. The servants of Adnan, the lord of the place, kill him at Tuhrani and his head is sent to his mawali.
 
 ## Detail
-Ibrahim ibn Khalaf berangkat pada awal Muharram 292 H dari Al-Qadra menuju Gunung Beit Dhakhr. Ketika ia mencapai tepi gunung di tempat bernama Tehrani, ia disambut oleh para pelayan Adnan, tuan tempat itu, yang membunuhnya. Para pengikutnya melarikan diri dan mengirimkan kepala itu kepada tuannya. Transformasi turunan: 1 Muharram 292 H jatuh sekitar November 904 M (kalender tabel). Identitas Ibrahim ibn Khalaf tidak diidentifikasi dalam sumber mana pun selama perjalanan, sehingga tidak ada yang tercatat.
+Ibrahim ibn Khalaf set out at the start of Muharram 292 AH from al-Kudra' toward Mount Bayt Dhakhar. When he reached the edge of the mountain at a place called Tuhrani, the servants ('ubayd) of Adnan, the lord of that place, met him and killed him. His companions fled, and the head was sent to his mawali. Derived conversion: 1 Muharram 292 AH falls in about November 904 CE (tabular calendar). The identity of Ibrahim ibn Khalaf is not settled in any source on the drive, so no person record is made.

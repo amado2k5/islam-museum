@@ -2,12 +2,10 @@
 id: source/imdb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/imdb.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"IMDb," IMDb.com, Inc. (Amazon). Data referensi — halaman web — dalam bahasa Inggris. Basis data film internet; digunakan untuk pengenal bisnis visual, tahun acara, dan data kreator, serta memeriksa setiap peristiwa yang bertanggal terhadap sumber sekunder.
+## Overview
+IMDb, IMDb.com, Inc. (Amazon). An online film database. It is used for the identifiers of visual works, their years of release and their makers' details, and each dated fact is checked against a second source. Reference data, webpage, in English.
 
 ## Reliance on it
-Sumber ini dikutip dalam 123 catatan museum. Tautan: https://www.imdb.com (Akses terbuka).
+This source is cited in 123 museum records. Link: https://www.imdb.com (open access).

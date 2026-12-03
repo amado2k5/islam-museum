@@ -2,15 +2,14 @@
 id: person/ibn-al-imad-al-hanbali
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-imad-al-hanbali.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Abdul Hayy ibn Ahmad ibn Muhammad ibn al-Imad al-Ukri al-Hanbali, Abu al-Falah, adalah seorang sejarawan, ahli hukum, dan seorang sastra. Al-Zarqali mengatakan bahwa ia lahir di distrik Al-Salihiyah, Damaskus {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.
+Abd al-Hayy ibn Ahmad ibn Muhammad Ibn al-Imad al-Akri al-Hanbali, Abu al-Falah, was a historian, jurist and man of letters. Al-Zirikli says he was born in the Salihiyya quarter of Damascus {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.
 
-## Kehidupan dan kematian
-Ia tinggal lama di Kairo dan meninggal di Mekah saat Haji {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}. Tanggal kematiannya berasal dari tahun 1089 H, yaitu 1679 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.
+## Life and death
+He lived in Cairo for a long time and died in Mecca while on the pilgrimage {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}. The heading of his entry dates his death to 1089 AH, which is 1679 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.
 
-## Karya
-Buku terkenalnya adalah "The Gold Rush in the News of the Gold Man," yang terdiri dari delapan bagian {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}. Ia juga menulis komentar atas bukti hukum Hanbali yaitu al-Mutatahah, komentar atas inovasi Ibn al-Hujjah (naskah di Qatar), dan surat-surat termasuk 'Ma'atiyyah al-Aman min Hanth al-Ayman, yang dimiliki al-Zarkali. {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.
+## Works
+His best-known book is Shadharat al-Dhahab fi Akhbar man Dhahab, in eight parts {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}. He also wrote a commentary on the Hanbali legal manual al-Muntaha, a commentary on the badi'iyya of Ibn Hijja (a manuscript in Qatar), and epistles, among them Ma'tiyat al-Aman min Hanth al-Aiman, which is in his own hand and was in al-Zirikli's possession {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 290}.

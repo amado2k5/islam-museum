@@ -2,36 +2,35 @@
 id: person/haitham-talaat
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/haitham-talaat.md}
+translators: []
 ---
-## Ringkasan
-Haitham bin Talaat bin Ali Surur adalah seorang dokter, peneliti, dan pengkhotbah asal Mesir yang dikenal karena mengkritik ateisme dan menanggapi keraguan. Ia lahir pada tahun 1981 di Mesir Hulu. Ia meraih gelar Sarjana Kedokteran dan Bedah pada tahun 2004, kemudian mendedikasikan dirinya pada ateisme melalui penelitian, kepenulisan karya, dan dialog. Ia menulis puluhan buku serta mendirikan kursus dan akademi untuk pewawancara yang akan lulus, dan saluran Arabnya di YouTube menjadi salah satu arsip bahasa Arab khusus terbesar untuk menjawab keraguan. {cite:alsiyars-haitham-talaat} {cite:samarra-journal-haitham-talaat} {cite:youtube-haitham-talaat}
+## Summary
+Haitham ibn Talaat ibn Ali Srour is an Egyptian physician, researcher and preacher known for his critique of atheism and his answers to religious doubts, born in 1981 in Upper Egypt. He took his bachelor's degree in medicine and surgery in 2004, then devoted himself to the atheism file in research, books and debates, writing dozens of books, founding courses and an academy to train debaters, and building an Arabic YouTube channel that has become one of the largest Arabic archives specialising in answering doubts. {cite:alsiyars-haitham-talaat} {cite:samarra-journal-haitham-talaat} {cite:youtube-haitham-talaat}
 
-## Kehidupan Awal dan Pendidikan
-Sumber berbeda mengenai tempat kelahirannya: biografinya di Ensiklopedia Tokoh Kontemporer menempatkannya di Minya, Mesir Hulu, sementara studi akademis yang diterbitkan di jurnal "Sir Man Ra'a for Human Studies" di Gubernur Assiut menempatkannya; kedua sumber sepakat tentang tahun kelahirannya sebagai 1981 dan gelar sarjana kedokteran dan bedah pada 2004. Museum mencatat perselisihan tersebut tanpa prasangka. {cite:alsiyars-haitham-talaat} {cite:samarra-journal-haitham-talaat}
+## Upbringing and education
+The sources conflict on his birthplace: the information table of his biography in the Alsiyars encyclopedia of contemporary figures places it in Minya in Upper Egypt, while the academic study published in the Samarra Journal for Human Studies places it in Asyut Governorate. Both agree on the year 1981 and on the bachelor's degree in medicine and surgery in 2004. The museum records the conflict as it stands, without preferring either. {cite:alsiyars-haitham-talaat} {cite:samarra-journal-haitham-talaat}
 
-Ensiklopedia menyatakan bahwa ia belajar kedokteran di Universitas Minia dan lulus sebagai dokter praktik. Latar belakang penelitiannya menggabungkan fondasi agama—terutama buku-buku Ibn Taymiyyah, Ibn al-Qayyim, dan buku-buku interpretasi tradisional—dan membaca sastra 'Ateisme Baru' Barat dalam bahasa mereka sendiri, mulai dari Dawkins, Harris, Hitchens, dan Dennett, hingga tulisan-tulisan kritikus Darwinian dan materialis. {cite:alsiyars-haitham-talaat}
+The encyclopedia says he studied medicine at Minya University and graduated as a practising physician, and that his research formation combined grounding in the Islamic tradition — above all the works of Ibn Taymiyya and Ibn al-Qayyim and the transmitted commentaries — with reading the Western "new atheism" literature in its own language, from Dawkins, Harris, Hitchens and Dennett to the critics of Darwinism and materialism. {cite:alsiyars-haitham-talaat}
 
-## Penelitian dan Pekerjaan Institusionalnya
-Sebelumnya ia menjabat sebagai direktur Departemen Humaniora di Braheen Center, dan peneliti di Departemen Kredo dan Sekte di Minhaj Center. Ia juga menyebutkan studi akademisnya dan memiliki undangan digital melalui saluran YouTube dalam bahasa Arab, Inggris, dan Spanyol. {cite:samarra-journal-haitham-talaat}
+## Research and institutional work
+He was formerly director of the Humanities Department at the Braheen Center, and a researcher in the creeds and sects department of the al-Minhaj Center, as the academic study records, and he conducts digital outreach through YouTube channels in Arabic, English and Spanish. {cite:samarra-journal-haitham-talaat}
 
-Menurut ensiklopedia, ia mendirikan kursus "Memperkuat Pikiran Muslim" dan Akademi "Ababeel" untuk meluluskan narasumber dalam debat ateis, serta menyelenggarakan program "Heiran" dengan partisipasi Amr Abdel Jalil. {cite:alsiyars-haitham-talaat}
+According to the encyclopedia, he founded the course "Fortifying the Muslim Mind" and the Ababeel Academy for training debaters against atheists, and presented the programme "Hayran" (Perplexed) with Amr Abdel Galil. {cite:alsiyars-haitham-talaat}
 
-## Metodologinya dalam Kritik Ateisme
-Studi akademis tersebut menggambarkan metodologinya sebagai menggunakan teks agama dan alat penelitian ilmiah modern untuk membangun respons, mengelompokkannya berdasarkan pilar-pilar termasuk: memperkuat kepastian daripada hanya membela diri, mendokumentasikan respons ilmiah dengan menyederhanakan informasi dan membebaskan salinan dari sumber aslinya, terutama yang Barat, fondasi doktrin dengan menghubungkan isu universal dengan bukti keberadaan Sang Pencipta, metode "klinik ateis" yang didasarkan pada pertanyaan dan jawaban untuk mendekonstruksi keraguan, serta mengkritik simbol "ateisme baru" dalam bukunya "The Priests of Atheism." {cite:samarra-journal-haitham-talaat}
+## His method against atheism
+The academic study describes his method as employing the scriptural texts and the tools of modern scientific research in building his answers, and gathers it into pillars including: strengthening certainty rather than merely defending; documented scientific response, simplifying the material and verifying quotations from their original, especially Western, sources; creedal grounding, tying cosmic questions to the proofs of the Creator's existence; the "Atheists' Clinic" style of question and answer for dismantling doubts; and criticism of the figures of the "new atheism" in his book "Priests of Atheism". {cite:samarra-journal-haitham-talaat}
 
-Ensiklopedia ini merangkum proyeknya dalam membongkar sistem material, membekali kaum muda dengan kepastian, dan membela konstanta Syariah. Dalam melakukannya, ia menyajikan perbedaan yang menjadi ciri khas penyajiannya antara "evolusi halus" dalam satu spesies dan "evolusi besar" serta klaim para pendahulu umum, serta respons terhadap program penyederhanaan sains yang menyampaikan klaim ateistik, kepada penyangkal Sunnah, dan terhadap agama "energi" serta terapi energi yang ia sebut "ateisme spiritual." Ini adalah penyajian posisinya sebagaimana dijelaskan oleh sumbernya, bukan penilaian dari museum. {cite:alsiyars-haitham-talaat}
+The encyclopedia summarises his project as dismantling materialist systems, arming young people with certainty, and defending the constants of the Sharia; it became a mark of his work to distinguish "microevolution" within a single species from "macroevolution" and the claim of a common ancestor, and he answered science-popularising programmes that pass atheistic claims, deniers of the Sunna, and the "energy" religions and energy healing, which he named "spiritual atheism". This is a presentation of his positions as his sources describe them, not a verdict by the museum. {cite:alsiyars-haitham-talaat}
 
-## Buku
-Ensiklopedia tersebut menyebutkan bukunya: "Ensiklopedia Wawasan," "40 Kesalahan dalam Teori Evolusi," "Perdebatan Ateis," "Para Imam Ateisme Baru," "Keheningan Ateis," "Baik Iman atau Kekacauan," "Ensiklopedia Penolakan Ateis Arab," "Kembali ke Iman," "Ateisme Meracuni Segalanya," "Ateisme Spiritual dan Bahayanya terhadap Iman dan Akal," "Wanita Antara Islam dan Ateisme," "Hindari Ateisme Anda," dan "Cara Memanggil Islam." Studi akademis tersebut menyebutkan salah satu bukunya yang diterjemahkan ke dalam bahasa Inggris dari "Renounce Your Atheism." {cite:alsiyars-haitham-talaat} {cite:samarra-journal-haitham-talaat}
+## Books
+The encyclopedia lists among his books: "Basa'ir Encyclopedia", "40 Errors in the Theory of Evolution", "Debating the Atheists", "Priests of the New Atheism", "Capsules to Silence the Atheists", "Either Faith or Chaos", "Encyclopedia of Answers to Arab Atheists", "Return to Faith", "Atheism Poisons Everything", "Spiritual Atheism and Its Danger to Creed and Reason", "Woman between Islam and Atheism", "Renounce Your Atheism" and "How to Call to Islam". The academic study records "Renounce Your Atheism" among his books translated into English. {cite:alsiyars-haitham-talaat} {cite:samarra-journal-haitham-talaat}
 
-## Saluran dan dampaknya
-Ia menggambarkan saluran Arabnya di YouTube sebagai saluran Dr. Haitham Talaat untuk menanggapi ateisme, ateis, agnostisisme, divinisme, dan skeptis, dengan spesialisasi dalam menanggapi "imam ateisme" dan mengkritik keraguan mereka. Saluran ini menampilkan debat dan kuliahnya; klip dengan lebih dari dua juta penayangan telah melebihi dua juta penayangan, seperti yang muncul saat saluran tersebut diperiksa pada 25 Oktober 2026. {cite:youtube-haitham-talaat}
+## Channel and impact
+The description of his Arabic YouTube channel presents it as Dr Haitham Talaat's channel for answering atheism, atheists, agnosticism, deism and the authors of doubts, specialising in answering the "priests of atheism" and criticising their scepticism, and carrying his debates and lectures; individual videos on it have passed two million views, as the channel stood when checked on 25 October 2026. {cite:youtube-haitham-talaat}
 
-Ensiklopedia—sumber yang ia sukai, dan kata-katanya dikaitkan dengannya—menulis bahwa audiens luas kaum muda berkumpul di sekitarnya, bahwa lingkaran agama menerima usulannya, dan bahwa lawan-lawannya di kalangan ateis, sekuler, dan feminis menyerangnya serta membawanya ke panggung untuk berkhotbah; museum mencatat deskripsi ini sebagai sumber yang dapat dikaitkan dengan sumbernya tanpa ragu. {cite:alsiyars-haitham-talaat}
+The encyclopedia — a source sympathetic to him, whose words are attributed to it — writes that a wide audience of young people gathered around him, that preaching circles received his work favourably, and that his opponents among atheists, secularists and feminists attacked him and reported his platforms. The museum records these descriptions attributed to their source, without adopting them. {cite:alsiyars-haitham-talaat}
 
-## Referensi
-- Ensiklopedia Tokoh Kontemporer, "Haitham Talaat - Autobiografi" (alsiyars.com), ditinjau pada 25 Oktober 2026.
-- "Dr. Haitham Talaat dan Perannya dalam Mengatasi Ateisme," Sirr Man Ra'a Journal for Humanistic Studies, Vol. 22, No. 88 (Juni 2026).
-- Saluran YouTube Arabnya (UCLj8UFOcdFrvlh24Lw7jrgA), diulas dan diunggah pada 25 Oktober 2026.
+## References
+- Alsiyars encyclopedia of contemporary figures, "Haitham Talaat — biography" (alsiyars.com), checked 25 October 2026.
+- "Dr Haitham Talaat and his role in addressing atheism", Samarra Journal for Human Studies, vol. 22, no. 88 (June 2026).
+- His Arabic YouTube channel (UCLj8UFOcdFrvlh24Lw7jrgA), description and uploads checked 25 October 2026.

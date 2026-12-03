@@ -2,14 +2,13 @@
 id: concept/canon-signs-of-excess-of-blood
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-signs-of-excess-of-blood.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Pada bab ketujuh, anak setahun mulai menunjukkan tanda-tanda humor yang mendominasi dengan darah, mendekati tanda-tanda pembuluh darah yang penuh {cite:canon-ibn-sina-print-v1 pp.164-165}.
+## Summary
+In the seventh chapter Ibn Sina begins the signs of a dominant humour with blood, whose signs are close to those of fullness of the vessels {cite:canon-ibn-sina-print-v1 pp.164-165}.
 
-## Tag
-Ada rasa berat pada tubuh, terutama di akar mata, kepala, dan pelipis; peregangan, menguap, mengantuk; indra tumpul dan kelelahan tanpa usaha sebelumnya; kemanisan yang tidak biasa di mulut dan lidah merah; bisul bisa muncul di tubuh dan lepuhan di mulut, dan darah mengalir dari area yang mudah terhirup seperti lubang hidung, anus, dan gusi {cite:canon-ibn-sina-print-v1 pp.164-165}.
+## The signs
+There is heaviness in the body, especially at the roots of the eyes, in the head and the temples; stretching, yawning and clinging drowsiness; dulled senses and weariness without prior effort; an unaccustomed sweetness in the mouth and a red tongue; boils may appear on the body and blisters in the mouth, and blood flows from places that split easily, such as the nostril, the anus and the gums {cite:canon-ibn-sina-print-v1 pp.164-165}.
 
-## Indikator Pendukung
-Temperamen, rutinitas awal, negara, usia, kebiasaan, dan perjalanan panjang sejak pengangkatan pembuluh darah terakhir juga menunjukkan hal ini, begitu juga mimpi tentang benda merah dan aliran darah yang besar {cite:canon-ibn-sina-print-v1 p.165}.
+## Supporting indications
+Temperament, earlier regimen, country, age, habit and a long time since the last venesection also point to it, as do dreams of red things and of much blood flowing {cite:canon-ibn-sina-print-v1 p.165}.

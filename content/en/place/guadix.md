@@ -2,14 +2,13 @@
 id: place/guadix
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/guadix.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Wadi El Esh adalah kota besar di lingkungan Granada, dikelilingi oleh taman dan sungai. Al-Maqari mengatakan penduduknya dikenal dalam bidang sastra dan kecintaan pada puisi. {cite:nafh-tib-maqqari p.185}
+Wadi Ash is a great city in the districts of Granada, surrounded by gardens and rivers. Al-Maqqari says its people were distinguished in letters and in love of poetry. {cite:nafh-tib-maqqari p.185}
 
-## Benteng dan Apel
-Di antara wilayahnya adalah Kastil Galliana, yang besar dan menyaingi kota-kota. Apel Galianna terkenal di sana. Dua belas mil dari kastil terdapat Lembah Sarang. {cite:nafh-tib-maqqari p.185}
+## The fortress and the apples
+Among its districts is the fortress of Jaliana, which is large and rivals cities. Its Jaliana apples are famous. Twelve miles lie between the fortress and Wadi Ash. {cite:nafh-tib-maqqari p.185}
 
-## Daya Tarik Putra-putra Sultan
-Al-Maqri menyebutkan bahwa panggilan putra-putra Sultan, Abu Abdullah Muhammad dan Abu al-Hajjaj Yusuf, menetap di sana ketika mereka melarikan diri dari ayah mereka. Almeria, Bazza, dan Granada memberikan kesetiaan kepada mereka. {cite:nafh-tib-maqqari p.518}
+## The call of the sultan's sons
+Al-Maqqari reports that the call of the sultan's two sons, Abu al-Hasan's sons Abu Abd Allah Muhammad and Abu al-Hajjaj Yusuf, was established there when they fled from their father. Almeria, Baza and Granada gave them their allegiance. {cite:nafh-tib-maqqari p.518}

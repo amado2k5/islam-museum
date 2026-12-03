@@ -2,20 +2,16 @@
 id: practice/salat-al-istisqa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/salat-al-istisqa.md}
+translators: []
 ---
-## Ringkasan
-Secara linguistik, hujan adalah permintaan untuk air, yang berarti permintaan untuk mengirimkan hujan ke tanah dan penduduknya, dan secara teknis adalah permintaan hujan dari Tuhan dengan cara tertentu saat dibutuhkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2385}
+## Overview
+Istisqa' is asking for watering — asking God to send down rain by a prescribed means when it is needed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2385}
 
-## Kebijaksanaan
-Syafi', Hanbali, dan Muhammad ibn al-Hasan dari Hanafi berkata: Ini adalah Sunnah yang dikonfirmasi, baik melalui doa dan doa maupun hanya dengan doa, yang dilakukan oleh Nabi, para sahabatnya, dan umat Muslim setelahnya; Abu Hanifa berkata Sunnah hanya untuk doa dan diperbolehkan bagi orang lain. Menurut Maliki, ini adalah Sunnah yang dikonfirmasi baik untuk tempat maupun kekeringan, direkomendasikan oleh umat untuk kesuburan bagi mereka yang sedang kekeringan, dan diperbolehkan bagi mereka yang menerima hujan, dan terbatas padanya, bukan kapasitasnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2385}
+## Ruling
+The Shafi'is, Hanbalis and Muhammad b. al-Hasan of the Hanafis hold it an emphatic sunna whether by supplication with prayer or supplication alone, as the Prophet, his Companions and the Muslims after them did; Abu Hanifa held only the supplication is sunna. For the Malikis it is emphatic sunna in drought, recommended for the well-watered on behalf of the drought-stricken, and permissible otherwise. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2385}
 
-## Bukti
-Legitimasi ini ditetapkan melalui teks dan konsensus, dari ayat Allah tentang Nuh: "Maka aku berkata, 'Mohon ampun kepada Tuhanmu; sesungguhnya, Dia selalu Maha Ampun; Dia mengirimkan langit kepada kalian dengan melimpah,' dan melalui tindakan Nabi, penerusnya, dan umat Muslim setelahnya." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2386}
+## Basis
+It is established by text and consensus: "ask your Lord's forgiveness — He will send the sky upon you in torrents," and the practice of the Prophet, his caliphs and the Muslims. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2386}
 
-## Dalam seri "Peradaban Nabi" karya Zaghloul Al-Najjar
-Sebutan [[person/zaghloul-el-naggar|Zaghloul Al-Najjar]] Salat al-Istisqa dalam tiga episode [[work/el-hadara-el-nabaouia|Peradaban Nabi]]: Beliau berkata bahwa air berasal dari makanan, dan penyediaan tidak dicari melalui ketidaktaatan tetapi melalui ketaatan. Oleh karena itu, Nabi menetapkan doa untuk hujan ketika hujan berkurang. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep03 00:08:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep18 00:08:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep20 00:04:00} Ia mengatakan bahwa kitab sejarah dan biografi menceritakan bahwa pada masa Nabi, para sahabatnya, dan beberapa pengikutnya, tidak ada doa yang dilakukan kecuali hujan turun, dan inilah pernyataannya. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep18 00:08:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep18 00:09:00} Ia mengaitkannya dengan hadits Zayd ibn Khalid al-Juhani dalam Hudaybiyyah, tentang mereka yang berkata, 'Kami menerima hujan dengan rahmat dan rahmat Allah,' dan mereka yang mengaitkan hujan dengan angin, serta hadits 'Mafatih al-Ghayb' yang hanya Allah mengetahui turunnya hujan. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep18 00:01:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep18 00:02:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep20 00:02:00}
-
-## In the Encyclopedia of Islamic Content
-Kartu Istisqa mendefinisikan hujan sebagai meminta hujan kepada Tuhan dengan mengirimkan hujan saat kekeringan. Disebutkan bahwa hujan ditetapkan ketika tanah menjadi tandus, hujan ditahan, dan terjadi kerusakan. Bentuknya meliputi doa dalam kelompok atau individu, dan doa dalam khotbah Jumat. {cite:islamenc 114/20789}
+## In Zaghloul El-Naggar's series 'al-Hadara al-Nabawiyya'
+[[person/zaghloul-el-naggar|Zaghloul El-Naggar]] mentions the rain prayer in three episodes of [[work/el-hadara-el-nabaouia|al-Hadara al-Nabawiyya]]: water, he says, is provision, and provision is sought not by disobedience but by obedience, which is why the Prophet instituted the rain prayer when rain is scarce. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep03 00:08:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep18 00:08:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep20 00:04:00} He says the books of history and sira tell that whenever it was prayed in the time of the Prophet, his Companions and some of the Followers, rain fell; this is his statement. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep18 00:08:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep18 00:09:00} He links it to the hadith of Zayd ibn Khalid al-Juhani at al-Hudaybiya on those who say they were given rain by God's grace and mercy and those who credit it to the stars, and to the hadith of the keys of the unseen, which counts the coming of rain among what only God knows. {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep18 00:01:30} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep18 00:02:00} {cite:assabile-zaghloul-el-naggar el-hadara-el-nabaouia/ep20 00:02:00}

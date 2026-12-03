@@ -2,20 +2,19 @@
 id: person/muhammad-tahir-nasrabadi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-tahir-nasrabadi.md}
+translators: []
 ---
 
 ## Summary
 
-Mirza Muhammad Taher Nasrabadi (lahir pada tahun 1027 H / 1618 M, hidup pada tahun 1088 H / 1677–1678 M) adalah seorang tokoh sastra dan penyair dari Nasrabad, Isfahan, penulis 'Tazkirat al-Shu'ara' yang dikenal sebagai Tazkirat Nasrabadi, sebuah kamus biografi sekitar seribu penyair dari era Safavid yang ditulis sebagai hadiah untuk Shah Suleiman I. Ia sering diajak berkorespondensi oleh para penyair dari Iran, Transoxiana, dan India, dan Saeb al-Tabrizi adalah kenalannya yang paling terkenal. Tanggal kematiannya tidak diketahui.{cite:wikipedia-muhammad-tahir-nasrabadi-fa}{cite:wikipedia-tazkera-ye-taher-e-nasrabadi-en}
+Mirza Muhammad Tahir Nasrabadi (b. 1027 AH / 1618 CE, alive in 1088 AH / 1677–78 CE) was a litterateur and poet of Nasrabad, Isfahan, author of the Tazkirat al-Shu'ara known as the Tazkira-ye Nasrabadi, a biographical dictionary of some one thousand poets of the Safavid age, dedicated to Shah Suleiman I. Poets of Iran, Transoxiana and India corresponded with him and sent him their verse, and Saib Tabrizi was the most famous of his associates. The date of his death is unrecorded.{cite:wikipedia-muhammad-tahir-nasrabadi-fa}{cite:wikipedia-tazkera-ye-taher-e-nasrabadi-en}
 
-## Kehidupan di Antara Penyair
+## A life among poets
 
-Nasrabadi berasal dari keluarga terkenal dan dihormati di Nasrabad, sebuah distrik di Isfahan, di mana ia menerima pendidikan. Ia melakukan perjalanan — ke Mekah, ke kota-kota Mashhad, dan ke Mashhad — dan membangun jaringan korespondensi yang luas: penyair dari Iran, Transoxiana, tanah Ottoman, dan India mengirimkan puisi mereka kepadanya, dan ia adalah kenalan Saeb al-Tabrizi, penyair paling terkemuka pada masa itu. Tulisannya tidak terbatas pada memoar terkenal: ia menulis risalah 'Cermin Kesempurnaan,' yang dipilih dari Diwan Saib, dipilih dari Shahnameh, dan menggubah masnavi ghazal berjudul 'Kul Rana.'{cite:wikipedia-muhammad-tahir-nasrabadi-fa}
+Nasrabadi came from a noted and respected family of Nasrabad, a district of Isfahan, and received some education there. He travelled — to Mecca, to the shrine cities and to Mashhad — and built a wide correspondence: poets across Iran, Transoxiana, the Ottoman lands and India sent him their poems, and he was an associate of the leading poet of the age, Saib Tabrizi. His own pen produced more than the famous Tazkira: a treatise called Mir'at al-Kamal, a selection of Saib's verse, a selection from the Shahnameh, and a love mesnevi, Gul-i Rana.{cite:wikipedia-muhammad-tahir-nasrabadi-fa}
 
-## Tiketnya
+## The Tazkira
 
-Catatan Penyair, yang dikenal sebagai Buku Catatan Nasrabadi, adalah salah satu catatan terpenting tentang kehidupan sastra Persia pada akhir era Safawi: biografi singkat sekitar seribu penyair, termasuk raja dan pangeran dari Iran dan India, serta ayah dan kakek penulisnya. Buku ini memetakan dunia sastra berbahasa Persia dalam tiga bagian—Iran, Turan, dan India—dan didedikasikan untuk penguasa Shah Suleiman I. Studi modern telah mempertahankan buku ini dalam cetakan: edisi kritis diterbitkan di Teheran, terjemahan bahasa Inggris Arash Karimpur pada 2024, dan terjemahan Urdu.{cite:wikipedia-tazkera-ye-taher-e-nasrabadi-en}
+The Tazkirat al-Shu'ara, the Tazkira-ye Nasrabadi, is one of the major records of Persian literary life under the later Safavids: brief biographies of around one thousand poets, among them rulers and princes of Iran and India, and even the author's own father and grandfather. The book maps the Persianate literary world in three parts — Iran, Turan and India — and was dedicated to the reigning shah, Suleiman I. Modern scholarship has kept it in print: critical editions appeared in Tehran, an English translation by Arash Karimpour was published in 2024, and an Urdu translation exists.{cite:wikipedia-tazkera-ye-taher-e-nasrabadi-en}
 
-Adapun kematiannya, sumber tidak menyebutkannya kecuali bahwa ia masih hidup pada tahun 1088 H (1677–1678 M); tidak ada tanggal kematiannya yang tercatat, dan tahun 1630–1700, yang kadang-kadang dikaitkan dengannya, tidak didokumentasikan dalam artikel tertulis manapun.{cite:wikipedia-muhammad-tahir-nasrabadi-fa}{cite:wikidata-muhammad-tahir-nasrabadi}
+Of his end, the sources say only that he was alive in 1088 AH (1677–78 CE); no death date is recorded, and the dates 1630–1700 sometimes attached to him are attested for no article read.{cite:wikipedia-muhammad-tahir-nasrabadi-fa}{cite:wikidata-muhammad-tahir-nasrabadi}

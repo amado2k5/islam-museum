@@ -2,39 +2,35 @@
 id: person/anas-ibn-malik
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/anas-ibn-malik.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/anas-ibn-malik|Anas bin Malik]] Ibn al-Nadr al-Ansari al-Khazraji, Abu Hamza, 'hamba Rasulullah dan salah satu yang sering menceritakan darinya' {cite:ibn-hajar-isaba p.100}.
+## Summary
+[[person/anas-ibn-malik|Anas ibn Malik]] ibn al-Nadr al-Ansari al-Khazraji, Abu Hamza, "the Messenger of God's servant and one of the most copious transmitters from him" {cite:ibn-hajar-isaba p. 100}.
 
-## Pelayanan Nabi
-Ia dilaporkan secara otentik bahwa ia berkata: "Nabi tiba di Madinah saat aku berusia sepuluh tahun," dan bahwa ibunya [[person/umm-sulaym|um Salim]] Ketika Nabi tiba, ia berkata: 'Ini Anas, seorang anak yang melayani Anda,' maka ia menciumnya, dan Nabi menjulukinya 'Abu Hamza' dengan rambut purslane yang ia hindari dan bercanda, lalu ia berkata kepadanya: 'Wahai yang bertelinga.' {cite:ibn-hajar-isaba p.100}. Al-Tirmidhi menceritakan dari Abu Al-'Aliyah ketika Abu Khaldah bertanya kepadanya: Apakah Anas mendengar kabar dari Nabi? Ia berkata: "Ia melayani Nabi selama sepuluh tahun, dan Nabi mendoakannya." {cite:ibn-hajar-isaba p.100}.
+## Serving the Prophet
+It is sound from him that he said: "the Prophet came to Medina when I was ten", that his mother [[person/umm-sulaym|Umm Sulaym]] brought him to the Prophet on his arrival saying "this is Anas, a boy to serve you", and he accepted him; the Prophet gave him the kunya "Abu Hamza" after a herb he used to shun, and jested with him saying "O you of the two ears" {cite:ibn-hajar-isaba p. 100}. Al-Tirmidhi relates from Abu al-Aliya, when Abu Khalda asked him did Anas hear from the Prophet: "he served him ten years, and the Prophet prayed for him" {cite:ibn-hajar-isaba p. 100}.
 
 ## Badr
-Muhammad ibn Abdullah al-Ansari menceritakan bahwa Anasa pergi bersama Nabi untuk [[event/battle-of-badr|Badr]] Ia adalah hambanya, dan ia berkata kepada mereka yang bertanya: "Dan di mana aku tidak berada di Badr tanpa ibu?" Ibn Hajar berkomentar bahwa mereka tidak menyebutnya di antara Badr karena ia belum cukup umur untuk berperang {cite:ibn-hajar-isaba p.100}.
+Muhammad ibn Abdullah al-Ansari relates that Anas went out with the Prophet to [[event/battle-of-badr|Badr]] as a boy serving him, and said to one who asked: "and where would I miss Badr, may you have no mother?" Ibn Hajar remarks that they did not list him among the men of Badr because he was not of fighting age {cite:ibn-hajar-isaba p. 100}.
 
-## berdoa untuknya
-Cerita menceritakan bahwa um Sulaym berkata: "Wahai Rasulullah, berdoalah kepada Allah untuk Anas," dan ia berkata: "Ya Allah, tambahlah kekayaan dan anak-anaknya dan berkatilah dia di dalamnya." Anas berkata: "Aku telah mengubur dari kemaluanku kecuali anak-anakku seratus dua puluh lima, dan tanahku berbuah dua kali setahun." {cite:ibn-hajar-isaba p.101}. Dalam riwayat Ja'far ibn Sulayman dari Thabit: "Dan terimalah dia ke Surga," Anas berkata: "Aku telah melihat dua dan aku berharap untuk yang ketiga." {cite:ibn-hajar-isaba p.101}.
+## The prayer for him
+The accounts tell that Umm Sulaym said: "Messenger of God, pray God for Anas" — he said: "O God, multiply his wealth and children and bless him in them." Anas said: "I buried of my own loins, besides my grandchildren, one hundred twenty-five; and my land bears fruit twice a year" {cite:ibn-hajar-isaba p. 101}. In Ja'far ibn Sulayman's account from Thabit: "and admit him to Paradise" — Anas said: "two I have seen, and the third I hope for" {cite:ibn-hajar-isaba p. 101}.
 
-## Menurut nabi
-Ia menetap di Madinah setelah Nabi, lalu menyaksikan penaklukan, dan kemudian menetap [[place/basra|Basra]] Dan dia meninggal di dalamnya. {cite:ibn-hajar-isaba p.101}. Ali ibn al-Madini berkata: Sahabat terakhir akan meninggal di Basra {cite:ibn-hajar-isaba p.101}. Al-Bukhari berkata dari Musa ibn Anas bahwa ia berperang bersama Nabi dalam delapan pertempuran {cite:ibn-hajar-isaba p.101}.
+## After the Prophet
+He stayed in Medina after the Prophet, witnessed the conquests, then settled in [[place/basra|Basra]] and died there {cite:ibn-hajar-isaba p. 101}. Ali ibn al-Madini said he was the last Companion to die in Basra {cite:ibn-hajar-isaba p. 101}. Bukhari said from Musa ibn Anas that he campaigned with the Prophet on eight expeditions {cite:ibn-hajar-isaba p. 101}.
 
-## Apa yang telah diceritakan tentang pengaruh Nabi
-Ibn al-Sakan menceritakan dari Thabit bahwa Anas berkata: "Ini adalah sehelai rambut dari rambut Rasulullah, letakkan di bawah lidahku," maka ia menguburnya di bawah lidahnya {cite:ibn-hajar-isaba p.101}.
+## Relics of the Prophet
+Ibn al-Sakan relates from Thabit that Anas said: "this is a hair of the Messenger of God's — lay it beneath my tongue", and was buried with it under his tongue {cite:ibn-hajar-isaba p. 101}.
 
-## Kematiannya
-Ada perbedaan pendapat tentang tahun kematiannya: Shu'ayb ibn al-Habhab berkata: tahun 90; Sa'id ibn 'Ifir, al-Haytham ibn 'Adi, dan Mu'tamir berkata: tahun 91; dan Abdullah ibn Zayd al-Hudhali dalam riwayat Ibn Sa'd dari al-Waqidi tahun 92 hadir. Abu Nu'aym al-Kufi, al-Mada'ini, dan Khalifa berkata: 93 tahun. Al-Mada'ini dan Khalifa menambahkan bahwa dia berusia seratus tiga tahun, dan dikatakan lain {cite:ibn-hajar-isaba p.101}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan kunya sebagai Abu Hamza atau Abu Thumama, mengaitkannya dengan Al-Najjar dari Khazraj, menjadikannya Basra, menghitungnya sebagai salah satu narator hadis yang paling sering, dan menghitungnya sebagai salah satu sahabat terakhir yang meninggal di Basra. Ia melayani Rasul Allah dan pergi bersamanya ke Badr saat masih kecil. Abu Bakr mengirimnya ke Bahrain atas urusan amal setelah berkonsultasi dengan Umar, yang menggambarkannya sebagai orang bijaksana dan bertulis. Kematiannya diperkirakan pada tahun 93 {cite:islamenc 108/10139}.
+## His death
+His year of death is disputed: Shu'ayb ibn al-Habhab said year 90; Sa'id ibn Ufayr, al-Haytham ibn Adi and Mu'tamar said year 91; Abdullah ibn Zayd al-Hudhali attended him in year 92 in Ibn Sa'd's account from al-Waqidi; Abu Nu'aym al-Kufi, al-Mada'ini and Khalifa said year 93, al-Mada'ini and Khalifa adding that he was one hundred three — and other views exist {cite:ibn-hajar-isaba p. 101}.
 
 ## For Sprouts
-Seorang sahabat mulia melayani Nabi di Madinah saat ia masih muda selama sepuluh tahun, dan kita belajar dari persahabatan, kebaikan, dan hadits yang baik.
+A kind companion who served the Prophet in Medina as a youth for ten years, sharing stories of gentleness and care.
 
 ## For Explorers
-Anas ibn Malik al-Ansari adalah sahabat mulia yang dibawa ibunya, um Sulaym, kepada Nabi ketika ia tiba di Madinah untuk melayani pada usia sepuluh tahun. Ia tinggal bersama Nabi selama sepuluh tahun penuh, di mana ia tidak pernah menyalahkan atau mengucapkan sepatah kata pun kepadanya. Nabi berdoa agar keluarga, kekayaan, dan hidupnya diberkati. Ia termasuk di antara para sahabat yang menghafal dan menceritakan hadis nubuat yang mulia.
+Anas ibn Malik was an Ansari companion brought by his mother Umm Sulaym to serve the Prophet when he arrived in Medina as a ten-year-old boy. He lived with the Prophet for ten years, recalling that the Prophet never rebuked him or spoke harshly, praying for blessings in his family, wealth, and lifespan, becoming one of the major narrators of Hadith.
 
 ## For Scholars
-Abu Hamza Anas ibn Malik ibn al-Nadr al-Khazraji al-Ansari (sekitar 10 SM – 93 H / 612–712 M) adalah seorang hamba Rasulullah, salah satu penyampai utama hadis mulia, dan sahabat ketiga yang paling banyak diceritakan setelah Abu Huraira dan Ibn Umar. Ia mendampingi Nabi selama sepuluh tahun penuh di Madinah sejak kedatangan Hijrah hingga wafatnya, mencatat dengan sangat tepat tindakan, tradisi, etika rumah tangga, dan perlakuan lembutnya. Nabi mendoakan berkah untuknya dalam kekayaan, anak-anak, dan umur panjang, memberkati dia dan hidupnya hingga sahabat terakhir wafat di Basra. Generasi pengikut terkemuka di Irak lulus di bawah bimbingannya, seperti al-Hasan al-Basri, Muhammad ibn Sirin, dan Qatadah.
+Abu Hamza Anas ibn Malik (c. 10 BH – 93 AH / 612–712 CE), the dedicated companion who served the Prophet throughout the Medinan period and stands as the third most prolific narrator of Hadith after Abu Hurayra and Ibn Umar. Entrusted to the Prophet by his mother Umm Sulaym at age ten, he resided in close proximity to the household for ten years, faithfully preserving detailed observations of prophetic worship and domestic ethics. Blessed by the Prophet's prayer for abundance and long life, he settled in Basra, surviving as one of the last living companions and teaching seminal scholars including al-Hasan al-Basri and Ibn Sirin.

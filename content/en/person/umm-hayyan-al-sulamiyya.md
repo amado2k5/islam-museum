@@ -2,17 +2,17 @@
 id: person/umm-hayyan-al-sulamiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umm-hayyan-al-sulamiyya.md}
+translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
+provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sifat-al-safwa-tartusi-2012 p.714" }
 ---
-## Ringkasan
-um Hayyan, wanita damai, adalah wanita religius dari [[place/basra|Basra]]; Ibn al-Jawzi menyebutkan masuknya ke [[work/sifat-al-safwa|Karakteristik elit]] (No. 599). {cite:sifat-al-safwa-tartusi-2012 p.714}
+## Summary
+Umm Hayyan al-Sulamiyya was a devout woman of [[place/basra|Basra]]; Ibn al-Jawzi gives her entry in [[work/sifat-al-safwa|Sifat al-Safwa]] (no. 599). {cite:sifat-al-safwa-tartusi-2012 p.714}
 
-## jangka panjang
-Ia mengutip Abu Khaldeh yang berkata: "Saya belum pernah melihat pria atau wanita yang lebih sabar atau sabar dalam salat panjang daripada um Hayyan Al-Salmiyah; dia biasa berdiri di masjid lingkungan seperti pohon palem yang bergoyang tertiup angin ke kiri dan kanan." {cite:sifat-al-safwa-tartusi-2012 p.714}
+## Long standing
+He quotes Abu Khalda: "I never saw a man or a woman stronger or more patient in long standing prayer than Umm Hayyan al-Sulamiyya; she would stand in the mosque of the quarter like a palm tree buffeted by the winds to right and left." {cite:sifat-al-safwa-tartusi-2012 p.714}
 
-## Diamnya
-Dari Al-Sawada Al-Salmiyya: Dia membaca Al-Quran setiap hari dan malam, dan hanya berbicara setelah shalat Asar, memberikan instruksi tentang kebutuhannya dan segala yang diinginkannya. {cite:sifat-al-safwa-tartusi-2012 p.714}
+## Her silence
+From Sawada al-Sulamiyya: she read the Qur'an every day and night, and spoke only after the afternoon prayer, when she would give instructions about her needs and anything she wanted. {cite:sifat-al-safwa-tartusi-2012 p.714}
 
 ## For young visitors
-um Hayyan adalah seorang wanita dari Basra yang berdiri lama dalam doa sampai dia muncul seperti pohon palem yang bergoyang tertiup angin, dan dia tidak banyak berbicara.
+Umm Hayyan was a woman of Basra who stood so long in prayer that she looked like a palm tree swaying in the wind, and she spoke very little.

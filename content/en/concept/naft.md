@@ -2,36 +2,35 @@
 id: concept/naft
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/naft.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Putih adalah tipe yang terkenal, dan hitam adalah kemurnian nada Babilonia dan lainnya. {cite:canon-ibn-sina-print-v1 p.581}.
+The white is the well known kind, and the black is the pure of Babylonian pitch and others {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## Temperament
-Panas dan kering hingga derajat keempat {cite:canon-ibn-sina-print-v1 p.581}.
+Hot and dry to the fourth degree {cite:canon-ibn-sina-print-v1 p.581}.
 
-## Kata kerja dan Properti
-Penghalang lembut, terutama putih, yang meleleh, meleleh, dan terbuka {cite:canon-ibn-sina-print-v1 p.581}.
+## Actions and properties
+Fine, especially the white, dissolving, melting and opening obstructions {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## Joints
-Membantu meredakan nyeri pinggul dan sendi, terutama yang berwarna putih {cite:canon-ibn-sina-print-v1 p.581}.
+It helps pains of the hips and joints, especially the white {cite:canon-ibn-sina-print-v1 p.581}.
 
-## Organ kepala
-Nafta biru membantu meredakan nyeri telinga dingin {cite:canon-ibn-sina-print-v1 p.581}.
+## Head, ears and teeth
+The blue naphtha helps cold pains of the ear {cite:canon-ibn-sina-print-v1 p.581}.
 
-## Organ mata
-Membantu mengurangi putih mata dan air {cite:canon-ibn-sina-print-v1 p.581}.
+## Eyes
+It helps whiteness of the eye and descending water {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## Chest and breathing
-Buku tersebut menyebutkannya untuk asma dan batuk kronis; metode penggunaannya tidak ditransfer di sini {cite:canon-ibn-sina-print-v1 p.581}.
+The book lists it for asthma and old cough; the method of use it gives is not carried over here {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## Excretory organs
-Ia menenangkan kolik dan angin, dan ketika membuat sumbu, ia membunuh cacing, terutama cacing hitam; semua ini merangsang urine {cite:canon-ibn-sina-print-v1 p.581}.
+It calms colic and winds, and made into a wick it kills worms, the black especially; all of it provokes urine {cite:canon-ibn-sina-print-v1 p.581}.
 
 ## Womb, menses and desire (labelled book listing, held for the founder's ruling)
-Merangsang siklus menstruasi dan memecah dingin kandung kemih dan rahim {cite:canon-ibn-sina-print-v1 p.581}.
+It provokes menses and breaks the winds of the bladder and the cold of the womb {cite:canon-ibn-sina-print-v1 p.581}.
 
-## toksin
-Membantu mengurangi rasa sakit {cite:canon-ibn-sina-print-v1 p.581}.
+## Poisons and bites
+It helps stings {cite:canon-ibn-sina-print-v1 p.581}.

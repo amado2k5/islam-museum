@@ -58,12 +58,22 @@ def balance():
     w1, w2 = os.path.join(BR, "to-vast", "work"), os.path.join(BR, "to-vast2", "work")
     os.makedirs(w2, exist_ok=True)
     p1, p2 = pending("vast"), len(pending("vast2"))
+    # Founder, 3 Dec 2026: the A6000 (vast) is dedicated to harvesting and mining (browser harvest, Assabile download and transcription,
+    # web research). Those orders stay on it; everything else (drafts, extraction, identity) goes to the H100 (vast2).
+    A6000_ONLY = ("assabile__", "transcribe__", "harvest__", "research__", "ocr__", "ocrclean__")
     heavy = lambda f: "ext__" in f or f.startswith("ident__")  # extraction and identity orders (any prefix) go to the H100 (vast2)
-    ext = [f for f in p1 if heavy(f)]
-    rest = [f for f in p1 if not heavy(f) and not f.startswith("zzalt")]
+    # While the A6000 is down (the monitor writes prose-gaps/vast-route.json from the console) those orders go to the H100 too (founder, 3 Dec 2026).
+    try:
+        a6000_up = json.load(open(os.path.join(os.path.dirname(os.path.dirname(RES)), "vast-route.json"))).get("a6000") == "up"
+    except Exception:
+        a6000_up = True
+    keep = (lambda f: f.startswith(A6000_ONLY)) if a6000_up else (lambda f: False)
+    dedicated = lambda f: f.startswith(A6000_ONLY)
+    ext = [f for f in p1 if (heavy(f) or dedicated(f)) and not keep(f)]
+    rest = [f for f in p1 if not heavy(f) and not keep(f) and not f.startswith("zzalt")]
     moved = 0
     for f in ext + rest:
-        if not heavy(f) and (p2 + moved >= FILL2 or len(p1) - moved <= KEEP1):
+        if not heavy(f) and not dedicated(f) and (p2 + moved >= FILL2 or len(p1) - moved <= KEEP1):
             break
         shutil.move(os.path.join(w1, f), os.path.join(w2, f))
         moved += 1

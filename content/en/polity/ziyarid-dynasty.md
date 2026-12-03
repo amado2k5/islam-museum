@@ -2,19 +2,18 @@
 id: polity/ziyarid-dynasty
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/ziyarid-dynasty.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Negara Ziyari: Negara Mardawij ibn Ziyar, saudaranya Shamkir dan putra-putranya, dari generasi saudara-saudara Daylamit. {cite:tarikh-ibn-khaldun-ibar p.1222-1223} Dasarkan pada tampilan sumber [[person/mardavij-ibn-ziyar|Mardawij bin Ziyar]].
+## Overview
+The Ziyarid state of Mardavij ibn Ziyar and his brother Vashmgir and their sons, of the Jil, brothers of the Daylam. {cite:tarikh-ibn-khaldun-ibar p.1222-1223} It was founded, in the source's account, by [[person/mardavij-ibn-ziyar|Mardavij ibn Ziyar]].
 
-## Asal Usul
-Mereka termasuk di antara para komandan Daylamites dari Atrush, yang kemudian menjadi komandan Alawi, yang kemudian mereka bawa masuk. Ketika negara Atrush berakhir dan negara Abbasiyah gagal, mereka berbaris di wilayah untuk mencari raja, tercerai-berai. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
+## Origin
+They were commanders of the Daylam for al-Atrush, and then commanders for the Alawids, whom they relied on for support. When the state of al-Atrush died out at a time when the Abbasid state was failing, they went through the regions seeking power, scattered. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
 
-## Raja
-Ia memerintah Mardavij di Isfahan dan Rayy. Ia mengirim pesan dari saudaranya Ishmakir dari tanah Kilan pada tahun 320 H, sehingga ia diandalkan. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
+## Rule
+Mardavij ruled Isfahan and al-Ray. He sent for his brother Vashmgir from the land of Gilan in 320 AH, and relied on him for support. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
 
-Setelah pembunuhan Mardavij, raja Shamkir dari Tabaristan dan Jurjan. Rayy dan Isfahan juga berselisih dengan Rukn al-Dawla ibn Buyah. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
+After Mardavij was killed, Vashmgir ruled Tabaristan and Jurjan, and disputed al-Ray and Isfahan with Rukn al-Dawla ibn Buya. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
 
-## Sejarah
-Data memperkirakan awal hingga sekitar tahun 928 M (sekitar 316 H), dan ini perkiraan. Data tidak mencakup tanggal akhir, yang memerlukan sumber tambahan. {cite:tarikh-ibn-khaldun-ibar}
+## Dating
+The data put the beginning at about 928 CE (about 316 AH), an approximate date. The data include no end date, and a second source is needed. {cite:tarikh-ibn-khaldun-ibar}

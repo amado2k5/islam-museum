@@ -2,23 +2,23 @@
 id: object/qarura-safawiyya-1523
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/qarura-safawiyya-1523.md}
+translators: ["Devin subagent (prose-gaps object-23), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-23)", model: "Devin", run: devin-object-23, source: "V&A object O85984, Flask, accession C.1973-1910; V&A Collections API" }
 ---
 ## Overview
-Labu Freitauer, yang diukir pada tahun 930 AH (1523–1524 M), dibuat di Iran dan kemungkinan terletak di Nishapur, disimpan di Museum Victoria dan Albert di London dengan nomor pelestarian sekitar 1973-1910. {cite:vam-collection}.
+A fritware flask dated by its inscriptions to 930 AH (1523–1524 CE), made in Iran with Nishapur as the probable place, held in the Victoria and Albert Museum, London, under accession C.1973-1910 {cite:vam-collection}.
 
 ## Description
-Catatan Victoria dan Albert mencatat karya ini sebagai 'Flask' (botol) dan gelar umum sebagai 'Flask' dan 'Bottle', dengan periode produksi '1523–1524' (1523–1524) dan catatan 'Prasasti bertanggal 930 dalam kalender Hijriah' (prasasti bertanggal 930 H) dengan catatan 'made'; tempat pembuatannya adalah 'Iran' dan 'Nishapur' dengan catatan berdasarkan pelat Tokyo bertanggal 929 AH (1522–1523 M) yang menyebutkan Nishapur {cite:vam-collection}.
+The V&A record types the piece "Flask", with the generic titles "Flask" and "Bottle", gives productionDates "1523-1524" with the note "The inscriptions are dated 930 in the Hijri calendar", and placesOfOrigin "Iran" (made) and "Nishapur" (made, note citing a Tokyo dish dated 929 AH / 1522-3 AD naming Neyshabur) {cite:vam-collection}.
 
-Material dan teknologi terdaftar (Fritware, cat lapisan bawah glasir); Dimensi: tinggi 24,6 cm, lebar (23,8 x 16,5) cm {cite:vam-collection}.
+The materials and technique are "Fritware, underglaze painted"; the dimensions are Height 24.6 cm, Width "23.8 x 16.5" cm {cite:vam-collection}.
 
-Deskripsi singkatnya berbunyi: "Botol kecil, fritware dicat di bawah glasir dengan warna biru di atas putih dengan burung di antara bunga-bunga yang dibingkai oleh prasasti dalam bahasa Persia, bertanggal 930 dalam kalender Hijriah, setara dengan 1523-24 M, kemungkinan Nishapur, Iran" (botol Fritware dicat biru di atas putih di bawah cat, menampilkan burung di antara bunga dan bingkai dari prasasti Persia, bertanggal 930 H (1523–1524 M), kemungkinan Nishapur, Iran) {cite:vam-collection}.
+The briefDescription reads "Flask, fritware painted under the glaze in blue on white with a bird among flowers framed by inscriptions in Persian, dated 930 in the Hijri calendar, equivalent to AD 1523-24, probably Nishapur, Iran" {cite:vam-collection}.
 
-## Latar Belakang
-Bagian tanggal karya ini menyebutkan bahwa itu bagian dari "Salting Bequest," dan hingga hadiahnya pada tahun 1910, dikatalogkan sebagai "porselen Cina"; dikatalogkan pada tahun 1885 sebagai "Botol Peziarah Persia" (dari koleksi Konsul Churchill) — Harry Lionel Churchill, Konsul Inggris di Teheran mulai tahun 1891 — dan segel lilin merahnya dalam aksara Persia masih ada di dasarnya {cite:vam-collection}.
+## Background
+The objectHistory records that "The flask was part of the Salting Bequest, and until its gift in 1910, was catalogued as Chinese porcelain." It was catalogued in 1885 as "Persian Pilgrim Bottle" "from Consul Churchill's collection" — Harry Lionel Churchill, British Consul in Tehran from 1891 — whose red wax seal remains on the base in Persian script {cite:vam-collection}.
 
 ## Curatorial notes
-- Log data museum mencatat jenis karya sebagai 'kaca,' sementara log Victoria dan Albert menyebutkan item 'Fritware'; catatan museum mengandalkan teks ini. {cite:vam-collection}.
-- Barang tersebut tercatat secara keliru hingga tahun 1910 sebagai porselen Tiongkok, dan koreksi ini tercatat dalam catatan sejarah itu sendiri {cite:vam-collection}.
+- The data record lists the piece's kind as "glass", while the V&A record gives the material as "Fritware"; this text follows the museum record {cite:vam-collection}.
+- The piece was catalogued until 1910 in error as Chinese porcelain; the correction is documented in the object history itself {cite:vam-collection}.

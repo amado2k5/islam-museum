@@ -2,14 +2,13 @@
 id: person/luqman-al-akbar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/luqman-al-akbar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Luqman ibn 'Ad, yang oleh al-Mas'udi disebut Luqman yang Agung. Laporan menyatakan pembangunan Bendungan Saba, sebuah jembatan yang dikatakan dibangun oleh seorang farsakh. {cite:muruj-al-dhahab p.489}
+Luqman ibn Ad, whom al-Mas'udi calls Luqman the Great. Reports attribute to him the building of the dam of Sheba, a causeway which he is said to have made a farsakh by a farsakh. {cite:muruj-al-dhahab p.489}
 
-## Umur Panjang
-Al-Mas'udi mengatakan dalam *Akhbar al-Zaman* ketika berbicara tentang umur panjang, bahwa ia hidup di antara kaumnya pada zaman elang. Ia menambahkan bahwa orang Arab bersikap lunak dalam menggambarkan panjang umur elang dan menggunakannya sebagai metafora, serta kesehatan tubuh burung gagak. {cite:muruj-al-dhahab p.492}
+## Longevity
+Al-Mas'udi says, in *Akhbar al-Zaman*, when he speaks of long life, that he lived among his people the lifespan of vultures. He adds that the Arabs were lavish in describing the long life of the eagle and used it as a proverb, and likewise the health of the body of the crow. {cite:muruj-al-dhahab p.492}
 
-Laporan ini hanya dikeluarkan oleh Al-Masoudi dan memerlukan sumber tambahan.
+The report is from al-Mas'udi alone, and it needs an additional source.

@@ -2,48 +2,47 @@
 id: person/ismail-ibn-musa-menk
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ismail-ibn-musa-menk.md}
+translators: []
 ---
-## Ringkasan
-Ismail bin Musa Menk, seorang pengkhotbah dan ulama Muslim dari Zimbabwe yang dikenal sebagai Mufti Menk, lahir pada 27 Juni 1975 di Salisbury, yang saat itu merupakan ibu kota Rhodesia, yang kini menjadi Harare. Ia adalah Grand Mufti Zimbabwe dan kepala Departemen Fatwa di Dewan Ulama Zimbabwe. Ia terkenal secara internasional karena ceramah motivasi singkat dan gaya orasi sederhana yang tersebar di berbagai platform digital, dan ia masuk dalam daftar tahunan 500 Muslim paling berpengaruh di dunia setiap tahun sejak 2010, termasuk edisi 2026 menurut artikel berbahasa Inggris. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikidata-ismail-ibn-musa-menk}
+## Summary
+Ismail ibn Musa Menk is a Zimbabwean Muslim preacher and scholar, known as Mufti Menk, born on 27 June 1975 in Salisbury, Rhodesia — now Harare, Zimbabwe. He is the Grand Mufti of Zimbabwe and head of the fatwa department of the Council of Islamic Scholars of Zimbabwe. He is known worldwide for short motivational lectures in a plain speaking style that spread through digital platforms, and the Royal Islamic Strategic Studies Centre in Jordan has listed him in its annual publication The 500 Most Influential Muslims every year since 2010, including the 2026 edition, according to the article. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikidata-ismail-ibn-musa-menk}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir dari orang tua Muslim keturunan Gujarati India yang menetap di Zimbabwe. Ia memulai pendidikannya di bawah bimbingan ayahnya, menghafal Al-Qur'an pada usia sembilan tahun sesuai teks Arab, belajar bahasa Arab dan Urdu di kelas dua belas, serta bersekolah menengah di St. John's College di Harare. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
+## Early life and education
+He was born to Indo-Zimbabwean Muslim parents of Gujarati origin. He began his studies with his father, memorising the Qur'an — the Arabic article says by the age of nine — and learning Arabic and Urdu by the age of twelve; he went to St. John's College in Harare for senior school. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
 
-Kemudian ia belajar Syariah dan hukum di Universitas Islam di Madinah, dan kemudian mengkhususkan diri dalam bidang hukum Hanafi di Darul Uloom Kantharia di Gujarat, India. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
+He then studied jurisprudence and Sharia at the Islamic University of Madinah, and specialised afterwards in the Hanafi school at Darul Uloom Kantharia in Gujarat, India. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
 
-## Pekerjaan dan Advokasi
-Menk menjabat sebagai Mufti Agung di Zimbabwe dan memimpin Departemen Fatwa di Dewan Ulama Zimbabwe (Dewan Ulama). Ia juga merupakan direktur Dar Al-Ummah, sebuah pusat pendidikan Islam yang memenuhi kebutuhan pendidikan umat Muslim Zimbabwe, dan imam sebuah masjid di Harare. Artikel berbahasa Arab menggambarkan beliau dikenal di Afrika Timur khususnya dan bahwa beliau mengajar secara global. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
+## Work and preaching
+Menk is the Grand Mufti of Zimbabwe and heads the fatwa department of the Council of Islamic Scholars of Zimbabwe (Majlisul Ulama). The Arabic article adds that he directs Dar al-Ummah, an Islamic educational centre serving Zimbabwe's Muslim population, and is an imam of a Harare mosque; it describes him as known in East Africa in particular, and teaching on a global scale. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
 
-Ketenarannya terutama didasarkan pada kuliah dan pelajaran singkat dalam bahasa Inggris yang disiarkan di YouTube dan platform media sosial, membahas iman, kehidupan sehari-hari, dan motivasi, menjangkau audiens luas di dalam dan luar Afrika. {cite:wikipedia-ismail-ibn-musa-menk-en}
+His fame rests chiefly on short lectures and lessons in English, broadcast through YouTube and social platforms, addressing faith, daily life and motivation, and reaching a wide audience inside Africa and beyond. {cite:wikipedia-ismail-ibn-musa-menk-en}
 
-## Posisi yang diumumkan
-Ia menyatakan penentangannya terhadap terorisme dan berjanji membantu membenamkan ekstremisme agama di Maladewa. Pada 31 Maret 2018, ia menyerukan kepada Muslim untuk menghindari kekerasan antara Muslim dan Kristen, dengan mengatakan bahwa Muslim dan Kristen adalah saudara kadipaten dari satu ayah, Adam. Artikel tersebut menyebutkan bahwa ia menyalahkan media Barat karena menyesatkan dunia dengan mengklaim bahwa Muslim adalah teroris, dan bahwa setiap orang di bumi adalah bagian dari satu keluarga dengan satu Pencipta, sehingga tidak ada yang berhak memaksakan kepercayaan kepada orang lain, menurut Gulf News. {cite:wikipedia-ismail-ibn-musa-menk-en}
+## His stated positions
+Menk opposes terrorism and has pledged his aid in curbing religious extremism in the Maldives. On 31 March 2018 he urged Muslims to avoid Muslim–Christian violence, arguing that Muslims and Christians are brothers and sisters from one father, the prophet Adam. The article reports that he blames Western media for misleading the world that Muslims are terrorists, and quotes him, via Gulf News, that everyone on earth is part of one family with one maker, so no one has the right to force a belief on another. {cite:wikipedia-ismail-ibn-musa-menk-en}
 
-## Publikasi
-Ia menerbitkan kumpulan ucapannya dalam buku "Motivational Moments" pada tahun 2018, lalu merilis edisi kedua "Motivational Moments 2" pada tahun 2019. {cite:wikipedia-ismail-ibn-musa-menk-en}
+## Books
+He published a collection of his sayings as Motivational Moments in 2018, and a second edition, Motivational Moments 2, in 2019. {cite:wikipedia-ismail-ibn-musa-menk-en}
 
-## Pengakuan dan Pengakuan
-- Ia telah masuk dalam daftar '500 Muslim Paling Berpengaruh' yang diterbitkan setiap tahun oleh Royal Center for Islamic Strategic Studies di Yoordania sejak 2010, di bawah kategori pengkhotbah dan pembimbing spiritual, termasuk edisi 2026, menurut artikel tersebut. {cite:wikipedia-ismail-ibn-musa-menk-en}
-- Ia dianugerahi gelar doktor kehormatan dalam konseling sosial dari Aldersgate College di Filipina dan mitranya di Dublin, Irlandia pada 16 April 2016. {cite:wikipedia-ismail-ibn-musa-menk-en}
-- Ia menerima Global Leadership Award dalam Konseling Sosial pada KSBEA Awards tahun 2015, yang diselenggarakan oleh surat kabar India Cochin Herald. {cite:wikipedia-ismail-ibn-musa-menk-en}
+## Awards and recognition
+- He has been listed in The 500 Most Influential Muslims, published by the Royal Islamic Strategic Studies Centre (Jordan), every year since 2010, under "Preachers & Spiritual Guides", including the 2026 edition. {cite:wikipedia-ismail-ibn-musa-menk-en}
+- He received an honorary doctorate of social guidance from Aldersgate College, Philippines, and its partner Aldersgate College – Dublin, Ireland, on 16 April 2016. {cite:wikipedia-ismail-ibn-musa-menk-en}
+- He received the Global Leadership Award in Social Guidance at the KSBEA 2015 Awards, awarded by the Cochin Herald. {cite:wikipedia-ismail-ibn-musa-menk-en}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum. Ensiklopedia bahasa Inggris dan Arab telah mengutip posisi ini dan belum meninjau semua teks asli.
+## Positions and criticism
+This section should be read as a presentation of differing positions reported in the sources, not as the museum's judgement on any of them. The English and Arabic articles report these positions; the original statements have not all yet been reviewed.
 
-**Larangan Singapura:** Pada 31 Oktober 2017, Singapura melarang masuknya ke wilayahnya, menganggapnya sebagai pendapat yang tidak sesuai dengan hukum dan kebijakan multikulturalnya. Kementerian Dalam Negeri mengatakan dalam sebuah pernyataan bahwa penolakan permohonan izin kerja singkatnya berasal dari "ajaran yang memecah belah dan memecah belah," dan The Straits Times mengutipnya mengatakan bahwa mengucapkan selamat kepada Muslim atas hari libur agama lain seperti Natal dan Diwali adalah penistaan agama. Dewan Cendekiawan Zimbabwe, sebuah organisasi milik Mank sendiri, menanggapi dengan pernyataan yang menyatakan penyesalan dan ketidakpuasan atas larangan tersebut, mengatakan bahwa Menk adalah "warisan Zimbabwe yang multikultural dan multi-agama," dan menyerukan penonton untuk mendengarkan pidatonya secara lengkap, bukan klip menit demi mewujudkan pendekatan moderatnya. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
+**The Singapore ban:** On 31 October 2017 Singapore banned Menk from its borders, believing he expresses views incompatible with its multicultural laws and policies. The Ministry of Home Affairs said the rejection of his short-term work pass stemmed from his "segregationist and divisive teachings", and the Straits Times reported his assertion that it is blasphemous for Muslims to greet believers of other faiths during festivals such as Christmas or Diwali. The Majlisul Ulama Zimbabwe, Menk's own institution, expressed "regret and dismay" at the ban, called him an "asset to multi-cultural, multi-religious Zimbabwe", and said viewers should listen to his sermons in full, not edited clips of a few minutes, to see the moderate path he has chosen. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
 
-**Larangan Denmark:** Pada November 2018, pemerintah Denmark melarangnya masuk ke wilayahnya selama dua tahun. {cite:wikipedia-ismail-ibn-musa-menk-en}
+**The Denmark ban:** In November 2018 the Danish government banned Menk from entering its borders for two years. {cite:wikipedia-ismail-ibn-musa-menk-en}
 
-**Pandangannya tentang homoseksualitas dan Tur Universitas Inggris:** The Huffington Post melaporkan bahwa Menck menggambarkan kaum homoseksual dengan kata-kata ofensif dalam klip YouTube yang mengutuk homoseksualitas. Pada 2013, ia dijadwalkan mengunjungi enam universitas Inggris: Oxford, Leeds, Leicester, Liverpool, Cardiff, dan Glasgow, tetapi tur tersebut dibatalkan setelah serikat mahasiswa dan pejabat universitas menyatakan kekhawatiran atas pandangannya. Universitas Liverpool berkomentar bahwa peran universitas bukan untuk memantau pendapat orang lain, melainkan menyediakan lingkungan netral di mana pendapat dibahas dan diuji, serta kebijakan keberagaman dan kesetaraan menentukan keputusan mereka di acara semacam itu. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
+**His remarks on homosexuality and the cancelled British tour:** The Huffington Post reported that Menk denounced gay people in a YouTube video in offensive terms and said they are "worse than animals". In 2013 he was due to visit six British universities — Oxford, Leeds, Leicester, Liverpool, Cardiff and Glasgow — but the speaking tour was cancelled after student unions and university officials expressed concern about his views. Liverpool University stated that it is not the role of a university to censor people's views, but to provide a neutral, open environment where they can be debated and challenged, and that its diversity and equality policies inform its decisions on such events. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
 
 ## Personal life
-Kedua artikel tersebut hanya menyebutkan asal keluarganya: orang tuanya adalah Muslim India dari Gujarat yang menetap di Zimbabwe, dan ayahnya adalah guru pertamanya. Museum hanya menerbitkan detail keluarga yang diperlukan untuk memahami karyanya. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
+The articles record only his family origin: his parents were Indian Muslims from Gujarat who settled in Zimbabwe, and his father was his first teacher. The museum publishes no family detail beyond what understanding his work requires. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikipedia-ismail-ibn-musa-menk-ar}
 
-## Dampak dan Audiens
-Pengaruh Anda terutama didasarkan pada media digital, bukan buku: pelajaran dan klip pendek dalam bahasa Inggris beredar di platform media sosial di Afrika, Asia, Eropa, dan Amerika. Adapun jumlah pengikut, jumlah platform yang terus berubah yang tidak dibuktikan oleh museum; saluran YouTube-nya mencatat sekitar 6,3 juta pelanggan, seperti yang diamati pada Oktober 2026. {cite:wikipedia-ismail-ibn-musa-menk-en}
+## Reach and audience
+Menk's impact rests on digital media rather than books: short English lectures and clips circulated by social platforms in Africa, Asia, Europe and North America. Follower numbers are platform figures that change constantly, and the museum does not state them as facts; his YouTube channel stood at about 6.3 million subscribers as observed in October 2026. {cite:wikipedia-ismail-ibn-musa-menk-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article require periodic review with clear update dates.

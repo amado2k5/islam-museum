@@ -2,29 +2,28 @@
 id: person/syed-ali-imam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/syed-ali-imam.md}
+translators: []
 ---
 
-# Sayed Ali Imam
+# Syed Ali Imam
 
-Sir Syed Ali Imam (11 Februari 1869 – 31 Oktober 1932) adalah seorang pengacara dan pejuang kemerdekaan India, serta orang India pertama yang mewakili India di Konferensi Meja Bundar tahun 1929. {cite:wikipedia-syed-ali-imam-en}. Ia menjabat sebagai Menteri Utama Negara Bagian Hyderabad dari tahun 1919 hingga 1922 dan merupakan salah satu pendiri Bihar modern {cite:wikipedia-syed-ali-imam-en}.
+Sir Syed Ali Imam, KCSI (11 February 1869 – 31 October 1932), was an Indian barrister and freedom fighter, the first Indian to represent India at the Round Table Conference of 1929 {cite:wikipedia-syed-ali-imam-en}. He served as Prime Minister of Hyderabad State from 1919 to 1922 and was one of the founders of modern Bihar {cite:wikipedia-syed-ali-imam-en}.
 
-## Biografinya
+## Biography
 
-Ia lahir pada 11 Februari 1869, di desa Karai Barsari dekat Fattuha di Bihar, putra dari Nawab Syed Imdad Imam, dan kakak dari Syed Hassan Imam. {cite:wikipedia-syed-ali-imam-en}. Pada tahun 1887, ia pergi ke London untuk belajar hukum, diterima di English Bar Association dari Middle Temple, dan kembali ke India pada tahun 1890 {cite:wikipedia-syed-ali-imam-en}. Ia duduk di Dewan Distrik Bihar, dan pada tahun 1909 diangkat ke Dewan Legislatif Bengal {cite:wikipedia-syed-ali-imam-en}.
+He was born on 11 February 1869 in Karai Parsari village, near Fatuha, Bihar, the son of Nawab Syed Imdad Imam, and the elder brother of Syed Hasan Imam {cite:wikipedia-syed-ali-imam-en}. In 1887 he went to London to study law and was called to the English bar by the Middle Temple, returning to India in 1890 {cite:wikipedia-syed-ali-imam-en}. He sat on the Bihar District Board and, in 1909, was appointed to the Bengal Legislative Council {cite:wikipedia-syed-ali-imam-en}.
 
-Ia dianugerahi gelar kebangsawanan pada tahun 1908, menjadi orang India kedua yang memegang posisi anggota sah Pemerintah India, menggantikan Satindra B. Sinha pada November 1910, dan dikenal sebagai orang yang membujuk pemerintah untuk memindahkan ibu kota dari Calcutta ke Delhi {cite:wikipedia-syed-ali-imam-en}. Pada tahun 1917, ia diangkat sebagai hakim di Pengadilan Tinggi Patna; kemudian ia menjadi Perdana Menteri Negara Bagian Hyderabad, melanjutkan praktik pribadinya pada tahun 1920, dan bergabung dengan gerakan kemerdekaan India {cite:wikipedia-syed-ali-imam-en}. Ia juga pernah menjabat sebagai presiden Liga Islam {cite:wikipedia-syed-ali-imam-en}.
+Knighted in 1908, he became the second Indian to hold the post of law member of the Government of India, succeeding Satyendra P. Sinha in November 1910, and he was responsible for persuading the government to move the capital from Kolkata to Delhi {cite:wikipedia-syed-ali-imam-en}. In 1917 he was appointed a justice of the Patna High Court; he later served as Chief Minister (Prime Minister) of Hyderabad State, resumed private practice in 1920, and joined the Indian independence movement {cite:wikipedia-syed-ali-imam-en}. He also served as a President of the Muslim League {cite:wikipedia-syed-ali-imam-en}.
 
-Artikel dalam bahasa Urdu menambahkan bahwa Iqbal memberinya edisi pertama "Khudi's Secrets," lalu menghapus dedikasi dari edisi-edisi berikutnya, dan bahwa mereka bepergian bersama dengan kapal saat Iqbal kembali dari konferensi Meja Bundar {cite:wikipedia-syed-ali-imam-ur}.
+The Urdu article adds that Iqbal dedicated the first edition of his Asrar-i-Khudi to Ali Imam, later removing the dedication from subsequent printings, and that the two travelled together by ship on Iqbal's return from the Round Table Conference {cite:wikipedia-syed-ali-imam-ur}.
 
-Ia meninggal di Ranchi pada 31 Oktober 1932, dan dimakamkan di Kokar Chowk di jalan Hazaribagh. {cite:wikipedia-syed-ali-imam-en}. Artikel berbahasa Urdu mencatat kematiannya pada 27 Oktober 1932 {cite:wikipedia-syed-ali-imam-ur}; museum mengikuti artikel dalam bahasa Inggris dan infobox-nya serta mencatat alternatifnya dalam datanya.
+He died at Ranchi on 31 October 1932 and was buried at Kokar Chowk on the Hazaribagh road {cite:wikipedia-syed-ali-imam-en}. The Urdu article dates the death 27 October 1932 {cite:wikipedia-syed-ali-imam-ur}; the museum follows the English article's lead and infobox and records the variant in its data.
 
-## Agamanya sebagaimana dibuktikan oleh sumber-sumber
+## Faith, as the sources attest it
 
-Tidak ada teks yang diperiksa yang menyebut Sayyid Ali Imam sebagai doktrin dirinya sendiri, juga Wikidata tidak memuat pernyataan agama untuknya {cite:wikidata-syed-ali-imam}. Adapun saudaranya Hassan Imam, artikelnya membuktikan bahwa ia adalah Muslim Syiah, tetapi agamanya berasal dari latar belakang keluarga, bukan kesaksiannya sendiri, sehingga doktrinnya tetap tidak diketahui dalam catatan museum.
+No fetched text names a school for Syed Ali Imam himself, and Wikidata carries no religion statement for him {cite:wikidata-syed-ali-imam}. His brother Hasan Imam is attested in his own article as a Shia Muslim, but a brother's faith is family background, not this man's attestation, so the museum's data record leaves his school unknown.
 
 ## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -1,15 +1,15 @@
 ---
 id: person/qays-ibn-al-husayn-dhu-al-ghussa
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qays-ibn-al-husayn-dhu-al-ghussa.md}
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/qays-ibn-al-husayn-dhu-al-ghussa.md}
 ---
-## Ringkasan
-Qays ibn al-Husayn Dhu al-Ghasa datang bersama Khalid ibn al-Walid pada tahun kesepuluh Hijrah [[group/banu-al-harith-ibn-kab|Dari delegasi Banu al-Haras ibn Ka'b]] Di antara yang datang adalah perintah Nabi untuk memerintah umatnya. {cite:ibn-hisham-saqqa}
+## Abstract
+Qays ibn al-Husayn Dhu al-Ghasa came with Khalid bin al-Walid in the year 10 Hijri [[group/banu-al-harith-ibn-kab|From the delegation of Banu al-Haris bin Ka'b]] and came from a delegation whom the Prophet commanded to govern his own people. {cite:ibn-hisham-saqqa}
 
-## Alamat
-Para peneliti Ibn Hisham menyebutkan bahwa ia disebut 'Dhu al-Ghasa' karena ia merasakan sesuatu yang mirip 'al-gha' saat berbicara. {cite:ibn-hisham-saqqa}
+## Title
+Ibn Hisham's researchers state that he was called 'Dhu al-Ghassa' because he experienced something resembling 'ghiss' when he spoke. {cite:ibn-hisham-saqqa}
 
 ## Al-Wafd
-Pada tahun kesepuluh kalender Hijriah, Khalid memeluk Islam bersama Banu al-Harras ibn Ka'b dan datang bersama delegasi mereka; lihat juga [[event/mission-of-khalid-to-banu-al-harith|Kewajiban abadi terhadap Bani Alhurreet]]. {cite:ibn-hisham-saqqa}
+In the 10th year of the Hijri calendar, he converted to Islam from Khalid along with Banu al-Haris ibn Ka'b and came with their delegation; see also [[event/mission-of-khalid-to-banu-al-harith|Khalid's duty to Banu al-Harit]]. {cite:ibn-hisham-saqqa}

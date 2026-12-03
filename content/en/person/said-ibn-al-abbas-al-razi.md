@@ -2,21 +2,21 @@
 id: person/said-ibn-al-abbas-al-razi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/said-ibn-al-abbas-al-razi.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b34, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/70-72" }
 ---
-## Ringkasan
-Abu Uthman Sa'id ibn al-Abbas al-Razi. Ia adalah biografi dari [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]" (Biografi 464) segera setelah biografi Yahya ibn Mu'adh, menggambarkannya sebagai sosok yang percaya diri dalam jangkauan, pembicara prinsip, yang meninggalkan rasa ingin tahu, dan penulis penjelasan penyembuhan. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/70}
+## Summary
+Abu Uthman Sa'id ibn al-Abbas al-Razi. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 464 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], directly after Yahya ibn Mu'adh, describing him as one firmly sure of arrival, eloquent in principles, and averse to idle matters, with a sufficient eloquence. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/70}
 
-## Sarannya untuk berhati-hati
-Ia memberitahu saudaranya bahwa ia memperingatkan Nabi terhadap iblis manusia dan jin, seperti yang diperingatkan Nabi kepada Abu Dharr, dan bahwa pemimpin mereka adalah Setan, dan bahwa seseorang harus tahu di dalam hatinya siapa yang memanggilnya ke kehancuran dan siapa yang memanggilnya untuk keselamatan, dan untuk mencari pertolongan dari Tuhan. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/70}
+## His warning
+He tells his brother that he warns him against the devils of humankind and of jinn, as the Prophet warned Abu Dharr; their leader is Iblis; a person should know in his heart who calls him to ruin and who calls him to salvation, and seek help from God. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/70}
 
-## Kehidupan dan cinta hidup
-Ia memperingatkan terhadap dunia, rakyatnya, dan mereka yang memanggilnya, dan mengatakan bahwa cinta dunia diklaim melalui lidahnya untuk menyembah Tuhan-Nya, sementara di hati, niatnya, hari esok, aroma, kesenangan, dan kemarahan, ia hanya menyembah keinginan dan urusan duniawinya sendiri. Disebutkan bahwa para ulama pada zaman Nabi lebih berhati-hati dan lebih berbelas kasih terhadap hal-hal yang sah di dunia ini daripada keindahan hal-hal terlarangnya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/70-71}
+## The world and love of the world
+He warns against the world, its people and those who call to it. He says that love of the world claims with its tongue to worship its Lord, while in its heart, intention, going and coming, and pleasure and anger it serves its own desire and its world. He recalls that in the Prophet's time scholars were wary of the world's lawful things and feared them more than the wary man fears its unlawful things. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/70-71}
 
-## Para sarjana adalah pewaris para nabi
-Ia mengatakan bahwa para ulama adalah wali Rasul dan ahli waris para nabi, dan bahwa orang yang berpengetahuan tentang Allah yang takut kepada-Nya menghancurkan kebohongan dengan hak Allah umat yang bernafsu duniawi, dan bahwa ulama yang licik memadamkan cahaya kebenaran dengan kegelapan kebohongan. Ia menyebutkan bahwa Imamate terdiri dari dua imam: seorang imam yang membimbing atas perintah Tuhan, dan seorang imam yang memanggil api, dan bahwa yang memanggil kepada api adalah yang memanggil untuk tidak taat kepada Allah. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/71}
+## The scholars as heirs of the prophets
+He says the scholars are the trustees of the Messenger and heirs of the prophets, that the scholar who fears God demolishes by God's right the falsehood of those who desire the world, and that a deceived scholar puts out the light of truth with the darkness of falsehood. He describes two kinds of imam: a guiding imam who guides by God's command, and an imam who calls to the Fire, that is, who calls to disobedience of God. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/71}
 
-## pintu terbuka
-Ia mengatakan bahwa pintu menuju akhirat terbuka, dan tidak ada jalan antara Allah dan hamba-hamba-Nya kecuali ketaatan kepada-Nya. Pada halaman 72, peringatan tentang asketisme dan peringatan diberikan bahwa seseorang harus mengetahui kebenaran dan tidak bertindak atasnya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/72}
+## The open door
+He says the door of the next world is open, and that between God and His servants there is no means except obedience to Him. On page 72 the admonition on asceticism continues, and warns that a person may know the truth without acting on it. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/72}

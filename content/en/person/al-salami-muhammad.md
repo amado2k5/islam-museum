@@ -2,11 +2,10 @@
 id: person/al-salami-muhammad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-salami-muhammad.md}
+translators: []
 ---
 ## Overview
-Abu al-Hasan Muhammad ibn Abdullah ibn al-Harith ibn Abdullah ibn al-Walid ibn al-Mughira al-Makhzumi al-Sulami — dari Dar al-Salam, Baghdad — penyair terkenal dari keluarga al-Walid ibn al-Mughira, saudara Khalid ibn al-Walid; al-Thaalibi berkata tentangnya: Dia tanpa diragukan lagi termasuk di antara bangsa paling puitis di Irak. {cite:wafayat-ayan}
+Abu'l-Hasan Muhammad b. 'Abdallah b. al-Harith b. 'Abdallah b. al-Walid b. al-Walid b. al-Mughira al-Makhzumi al-Salami — of Dar al-Salam, Baghdad — the famous poet, of the house of al-Walid b. al-Mughira brother of Khalid b. al-Walid; al-Tha'alibi says of him: among the most poetic of Iraq's people absolutely. {cite:wafayat-ayan}
 
-## Kehidupannya
-Ia menulis puisi pada usia sepuluh tahun, tumbuh besar di Baghdad, pergi ke Mosul saat masih kecil, dan bertemu dengan penyair yang lebih tua — Abu Affan al-Khalidi, Abu al-Faraj al-Saqi, Abu al-Hasan al-Talafari; ia meminta kehadiran Sahib ibn Abbad di Isfahan dan memuji Udud al-Dawla — dan ketika ia meninggal, sifatnya menjadi lebih baik dan kondisinya menjadi lebih baik hingga kematiannya. {cite:wafayat-ayan}
+## His life
+He made verse at ten, was raised at Baghdad, went out to Mosul a boy and met the elder poets — Abu 'Affan al-Khalidi, Abu'l-Faraj al-Sagha', Abu'l-Hasan al-Tal'afari; he sought al-Sahib Ibn 'Abbad's presence at Isfahan and praised 'Adud al-Dawla — when he died his nature slackened and his state softened until he died. {cite:wafayat-ayan}

@@ -2,29 +2,28 @@
 id: person/dara-khosrowshahi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dara-khosrowshahi.md}
+translators: []
 ---
 # Dara Khosrowshahi
 
-Dara Khosrowshahi (lahir 28 Mei 1969) adalah seorang eksekutif Amerika keturunan Iran, CEO Uber sejak Agustus 2017, dan CEO Expedia sebelumnya. Artikel dalam bahasa Inggris, Arab, Persia, dan Wiki mencantumkan tanggal kelahirannya pada 28 Mei 1969 di Teheran. Tidak ada artikel dalam bahasa Urdu tentang dirinya; teks Urdu ditulis dari sumber yang sama. {cite:wikipedia-khosrowshahi-en} {cite:wikipedia-khosrowshahi-ar} {cite:wikipedia-khosrowshahi-fa} {cite:wikidata-khosrowshahi}
+Dara Khosrowshahi (born 28 May 1969) is an Iranian-American business executive, chief executive of Uber since August 2017 and previously chief executive of Expedia. The English, Arabic and Persian articles and Wikidata give his birth on 28 May 1969 at Tehran. No Urdu edition of his article exists; this file's companion Urdu text is written from the same sources. {cite:wikipedia-khosrowshahi-en} {cite:wikipedia-khosrowshahi-ar} {cite:wikipedia-khosrowshahi-fa} {cite:wikidata-khosrowshahi}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Khosrowshahi lahir di Teheran dalam keluarga Khosrowshahi terkemuka yang terkait dengan Alborz Investment Company. Setelah Revolusi Iran dimulai, keluarga tersebut melarikan diri dari Iran pada tahun 1978, melewati Prancis selatan, dan menetap bersama kerabat di Tarrytown, New York. Ia belajar di Hackley School dan meraih gelar sarjana teknik elektro dari Brown University pada tahun 1991. {cite:wikipedia-khosrowshahi-en}
+Khosrowshahi was born in Tehran into the prominent Khosrowshahi family, associated with the Alborz Investment Company. After the Iranian revolution began, the family fled Iran in 1978 by way of southern France and settled with relatives in Tarrytown, New York. He was educated at the Hackley School and took a bachelor's degree in electrical engineering at Brown University in 1991. {cite:wikipedia-khosrowshahi-en}
 
 ## Career
 
-Khosrowshahi memulai kariernya di Allen & Partners Investment Bank, kemudian pindah ke IAC hingga menjadi CFO. Ia menjadi CEO Expedia pada Agustus 2005 dan memimpin selama dua belas tahun. Pada Agustus 2017, ia terpilih menggantikan Travis Kalanick sebagai kepala Uber, perusahaan transportasi dan pengantaran, memimpin pencatatan publik pada 2019 dan memperluas bisnis pengantaran makanan. {cite:wikipedia-khosrowshahi-en}
+Khosrowshahi began his career at the investment bank Allen & Company, then moved to IAC, where he rose to chief financial officer. He became chief executive of Expedia in August 2005 and led it for twelve years. In August 2017 he was chosen to succeed Travis Kalanick as chief executive of Uber, the ride-hailing and delivery company, steering it to its 2019 stock-market listing and through its expansion into food delivery. {cite:wikipedia-khosrowshahi-en}
 
-## Kehidupan pribadi
+## Personal life
 
-Ia menikah dengan Sydney Shapiro pada tahun 2012, dan mereka memiliki anak kembar. {cite:wikipedia-khosrowshahi-en}
+He married Sydney Shapiro in 2012; they have twin sons. {cite:wikipedia-khosrowshahi-en}
 
 ## Religion
 
-Ia mencatat agamanya secara anonim. Tidak ada sumber yang dibaca yang membuktikan afiliasi agama apapun: artikel Inggris, Arab, dan Persia diam tentang agama, dan Wikidata tidak menghargai agama. Kelahirannya di Iran dan pelarian keluarganya dari Iran pada tahun 1978, dengan nama Persianya, adalah biografi, bukan bukti afiliasi. {cite:wikipedia-khosrowshahi-en} {cite:wikipedia-khosrowshahi-ar} {cite:wikipedia-khosrowshahi-fa} {cite:wikidata-khosrowshahi}
+His faith is recorded as unknown. No source read names any religious affiliation for him: the English, Arabic and Persian articles are silent on religion, and Wikidata carries no religion value. His Iranian birth, his family's flight from Iran in 1978 and his Persian name are biography, not attestation. {cite:wikipedia-khosrowshahi-en} {cite:wikipedia-khosrowshahi-ar} {cite:wikipedia-khosrowshahi-fa} {cite:wikidata-khosrowshahi}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

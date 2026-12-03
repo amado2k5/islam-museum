@@ -2,21 +2,20 @@
 id: person/kenia-os
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kenia-os.md}
+translators: []
 ---
 ## Summary
-Kenya Os adalah penyanyi dan tokoh media sosial asal Meksiko yang membangun banyak pengikut online, menciptakan konten di YouTube sebelum memulai karier menyanyi yang sukses di reggaeton dan Latin pop. {cite:wikipedia-kenia-os-en} Tidak ada sumber yang membaca register ini yang membuktikan agamanya, dan catatan datanya menyatakan hal ini serta menjaga anonim agamanya. {cite:wikipedia-kenia-os-en}
+Kenia Os is a Mexican singer and social-media personality who built a mass online following as a YouTube content creator before launching a successful recording career in reggaeton and Latin pop. {cite:wikipedia-kenia-os-en} No source read for this record attests any religion for her, and her data record states that plainly and leaves her faith as unknown. {cite:wikipedia-kenia-os-en}
 
-## Origin dan YouTube
-Ia lahir dengan nama Kenya Guadalupe Flores Osuna pada 15 Juli 1999 di Mazatlán, Sinaloa, Meksiko. {cite:wikipedia-kenia-os-en} Pada tahun 2015, ia membuat saluran YouTube pertamanya, lalu bergabung dengan tim kreatif JokLoop dan mendapatkan jutaan pelanggan; pada tahun 2018, ia meninggalkan tim karena perselisihan kontrak, menghapus akun sebelumnya di bawah kontrak sebelumnya, dan kontroversi serta persaingan di antara para YouTuber meningkatkan ketenarannya. {cite:wikipedia-kenia-os-en}
+## Early life and YouTube
+She was born Kenia Guadalupe Flores Osuna on 15 July 1999 in Mazatlán, Sinaloa, Mexico. {cite:wikipedia-kenia-os-en} In 2015 she created her first YouTube channel and later joined the Jukilop creator team, amassing millions of subscribers; in 2018 she left the group after contract disagreements, her earlier social networks were deleted under a previous contract, and the ensuing controversy and rivalry among the YouTubers raised her profile further. {cite:wikipedia-kenia-os-en}
 
-## Karier Musik
-Ia menandatangani kontrak dengan Lizos Music pada tahun 2018 dan merilis lagu pertamanya, 'Pour Siembri'; setelah beberapa waktu, ia menjadi artis independen dan menandatangani kontrak dengan Sony Music Mexico. {cite:wikipedia-kenia-os-en} Album-albumnya meliputi 'Campios de Luna' (2022), 'K23' (2022), 'Pink Aura' (2024), dan 'KD Karma' (2026). Dikatakan bahwa konser live-nya 'Milancos' (2021) adalah yang paling banyak ditonton secara online dalam sejarah Iberia-Amerika pada masa itu. {cite:wikipedia-kenia-os-en} Lagunya "Malas Decionis" menjadi hit global di platform streaming. {cite:wikipedia-kenia-os-en}
+## Music career
+She signed with Lizos Music in 2018 and released her debut single "Por Siempre"; after a period as an independent artist she signed with Sony Music Mexico. {cite:wikipedia-kenia-os-en} Her studio albums are Cambios de Luna (2022), K23 (2022), Pink Aura (2024) and K de karma (2026), and her streaming concert MelanKOs (2021) was reported as the most-watched online concert in Ibero-America's history at the time. {cite:wikipedia-kenia-os-en} Her track "Malas Decisiones" became a global streaming hit. {cite:wikipedia-kenia-os-en}
 
-## Televisi dan penghargaan
-Dia menjadi co-host MTV Miao Awards 2021, menjadi juri di 'Conecta e Canta' di Disney Plus, tampil di 'Bake of Celebrity: Mexico' di HBO Max, dan di 'The Voice Mexico'. {cite:wikipedia-kenia-os-en} Di antara penghargaan yang diraihnya adalah tujuh MTV Miao Awards, MTV Europe Award untuk Artis Terbaik di Amerika Latin Utara (2022 dan 2023), Latin Music Hit Award, Premio Lo Nuestro Awards termasuk Best New Female Artist (2024), dan nominasi Latin Grammy untuk 'Universo K23' (2023). {cite:wikipedia-kenia-os-en}
+## Television and awards
+She has co-hosted the 2021 MTV MIAW Awards, judged Disney+'s ¡Conecta y Canta!, and appeared on HBO Max's Bake Off Celebrity: Mexico and The Voice Mexico. {cite:wikipedia-kenia-os-en} Her honours include seven MTV MIAW Awards, the MTV Europe Music Award for Best Latin America North Act (2022 and 2023), a Heat Latin Music Award, Premio Lo Nuestro wins including New Artist of the Year (Female) in 2024, and a Latin Grammy nomination for Best Long Form Music Video for Universo K23 (2023). {cite:wikipedia-kenia-os-en}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

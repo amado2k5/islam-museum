@@ -2,13 +2,12 @@
 id: event/bayat-yazid-ibn-al-walid-al-naqis
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/bayat-yazid-ibn-al-walid-al-naqis.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Entri ini mencakup sumpah setia kepada Yazid ibn al-Walid, yang dikenal sebagai Al-Naqs, pada tahun 126 H. {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
+This entry covers the oath of allegiance to Yazid ibn al-Walid, known as al-Naqis (the Deficient), in 126 AH. {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
 
-## Apa kata sumber
-Al-Tabari menyebutkan dalam peristiwa tahun itu tentang kerusuhan dalam urusan Marwanid setelah pembunuhan al-Walid ibn Yazid dan perselisihan di antara rakyat Homs. Disebutkan bahwa Marwan ibn Muhammad memberikan gelar 'Naqs' kepada Yazid ibn al-Walid. {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
+## What the sources say
+al-Tabari, in the events of the year, mentions the unrest of the affairs of the Marwanids after the killing of al-Walid ibn Yazid, and the disagreement of the people of Homs. He reports that Marwan ibn Muhammad gave Yazid ibn al-Walid the title al-Naqis. {cite:tabari-tarikh-abu-al-fadl j.7 p.262}
 
-Judul bagian tersebut disebutkan dalam katalog al-Tabari, namun rincian rutenya belum dimasukkan dalam data museum, dan laporan tersebut memerlukan sumber tambahan. {cite:tabari-tarikh-abu-al-fadl j.7 p.663}
+The heading of the oath is mentioned in al-Tabari's index, but the details of its course are not yet in the museum's data, and the report needs an additional source. {cite:tabari-tarikh-abu-al-fadl j.7 p.663}

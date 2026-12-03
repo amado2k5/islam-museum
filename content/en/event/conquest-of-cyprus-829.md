@@ -2,14 +2,13 @@
 id: event/conquest-of-cyprus-829
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/conquest-of-cyprus-829.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ibn al-Imad mengatakan dalam "Shadharrat al-Dhahab" bahwa penaklukan Siprus terjadi pada Ramadan 829 H, selama masa pemerintahan Sultan al-Ashraf. [[person/barsbay|Barsbay]]. {cite:shadharat-dhahab p. 195, 247}
+Ibn al-Imad, in "Shadharat al-Dhahab", says that the conquest of Cyprus was in Ramadan 829 AH, in the days of Sultan al-Ashraf [[person/barsbay|Barsbay]]. {cite:shadharat-dhahab p. 195, 247}
 
 ## The conquest
-Dalam biografi Barsbay, dikatakan bahwa penaklukan terjadi pada masanya, termasuk Magusa dan kemudian seluruh pulau tersebut. Rajanya, Janus, ditangkap, dan beberapa Muslim dibunuh. {cite:shadharat-dhahab p. 195, 247}
+In the biography of Barsbay it is said that conquests were made in his days, among them Magusa and then the rest of the island. Its king, Janus, was taken captive, and few of the Muslims were killed. {cite:shadharat-dhahab p. 195, 247}
 
-## Raja Tawanan
-Janus dan rekan-rekannya datang kepada Sultan saat mereka dalam rantai. Mata Barsbay dipenuhi air mata dan ia menyatakan pujian dan terima kasih. Ia kemudian dibebaskan setelah dipaksa membayar upeti kepadanya. Ia mengirimkan harga tawanan dan rampasan ke kas Sultan dan membagikan sebagian kepada para pejuang. {cite:shadharat-dhahab p. 195, 247}
+## The captive king
+Janus and those with him were presented to the sultan while in their chains. Barsbay's eyes filled with tears and he declared praise and thanks. Then he released him after imposing the jizya on him. He sent the price of the captives and the booty to the sultan's treasury, and distributed part of it among the fighters. {cite:shadharat-dhahab p. 195, 247}

@@ -2,17 +2,16 @@
 id: question/why-face-mecca-in-prayer
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/why-face-mecca-in-prayer.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Jawaban singkatnya
-Muslim menghadap Ka'bah di Mekah saat shalat. Arah pertama salat adalah menuju Yerusalem, sebelum beralih ke Ka'bah.
+## Short answer
+Muslims face the Ka'ba in Mecca when they pray. The first direction of prayer was toward Jerusalem, before it was changed to the Ka'ba.
 
-## Jawaban rinci
-Muslim menghadapi Ka'bah di Masjid Agung di Mekah saat shalat. Orientasi ini disebut Qibla, dan dikenal dalam [[place/mecca|Mekah]].
-Tradisi menyatakan bahwa qibla pertama menghadap Yerusalem, kemudian diubah menjadi Ka'bah sebagai pintu masuk [[place/jerusalem|Yerusalem]] Itu berjalan.
-Aturan terkait Qibla dalam doa dan cara menentukannya dijelaskan dalam pengantar [[practice/salah|Doa]].
+## Detailed answer
+Muslims face the Ka'ba in the Sacred Mosque in Mecca when they pray. This direction is called the qibla, and it is known in [[place/mecca|Mecca]].
+Tradition reports that the first qibla was toward Jerusalem, and that it was then changed to the Ka'ba, as the entry [[place/jerusalem|Jerusalem]] sets out.
+The rules on the qibla in prayer and how to determine it are set out in the entry [[practice/salah|Prayer]].
 
-## Apa yang tidak disebutkan di sini
-Detail dan ketidaksesuaian ditambahkan dalam entri terkait.
+## Not covered here
+Details and disagreements are added in the related entries.

@@ -2,14 +2,13 @@
 id: concept/kutub-al-sitta
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/kutub-al-sitta.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Enam buku tersebut, menurut terminologi para sarjana berikutnya, adalah: [[work/sahih-al-bukhari|Sahih al-Bukhari]], [[work/sahih-muslim|Muslim yang otentik]], [[work/sunan-abi-dawud|Sunan Abi Dawood]], [[work/jami-al-tirmidhi|Jami al-Tirmidhi]], [[work/sunan-al-nasai|Sunan al-Nasa'i]]، و [[work/sunan-ibn-majah|Sinan bin Majah]]. {cite:sahih-al-bukhari} {cite:sahih-muslim} {cite:sunan-abi-dawud} {cite:jami-al-tirmidhi} {cite:sunan-al-nasai} {cite:sunan-ibn-majah}
+The Six Books, in the terminology of the later scholars, are: [[work/sahih-al-bukhari|Sahih al-Bukhari]], [[work/sahih-muslim|Sahih Muslim]], [[work/sunan-abi-dawud|Sunan Abi Dawud]], [[work/jami-al-tirmidhi|Jami al-Tirmidhi]], [[work/sunan-al-nasai|Sunan al-Nasa'i]], and [[work/sunan-ibn-majah|Sunan Ibn Majah]]. {cite:sahih-al-bukhari} {cite:sahih-muslim} {cite:sunan-abi-dawud} {cite:jami-al-tirmidhi} {cite:sunan-al-nasai} {cite:sunan-ibn-majah}
 
-## Status mereka
-Ini adalah kumpulan hadis paling menonjol yang berisi rantai transmisi yang diatur berdasarkan bab. Ini adalah referensi terluas dalam masyarakat untuk hadis Nabi sejak abad kelima H. Sumber tambahan diperlukan untuk mengonfirmasi sejarah ini.
+## Their standing
+They are the most prominent collections of hadith with chains of transmission arranged by chapters. They have been the widest reference of the community for the Prophetic hadith since the fifth century AH. A further source is needed to establish this date.
 
-## Perbedaan dalam penghitungan
-Beberapa di antaranya antara lain [[work/muwatta-malik|Mota Malik]] Atau Musnad Ahmad menggantikan Sinan ibn Majah. {cite:muwatta-malik}
+## Differences in counting
+Some include the [[work/muwatta-malik|Muwatta' of Malik]] or the Musnad of Ahmad in place of Sunan Ibn Majah. {cite:muwatta-malik}

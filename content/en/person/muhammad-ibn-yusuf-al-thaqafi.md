@@ -2,12 +2,11 @@
 id: person/muhammad-ibn-yusuf-al-thaqafi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-yusuf-al-thaqafi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muhammad bin Yusuf al-Thaqafi, saudara [[person/al-hajjaj-ibn-yusuf|Al-Hajjaj bin Yusuf]]. Al-Hajjaj menunjuknya ke Yaman. Al-Baldhuri mengatakan ia bertindak buruk, menyakiti rakyat, mengambil tanah rakyat tanpa hak, termasuk bagiannya, dan memberlakukan pajak tanah kepada rakyat Yaman, yang ia tetapkan sebagai bea tetap. {cite:futuh-buldan-maarif-1407 p.99-100}
+Muhammad ibn Yusuf al-Thaqafi, brother of [[person/al-hajjaj-ibn-yusuf|al-Hajjaj ibn Yusuf]]. Al-Hajjaj appointed him over Yemen. Al-Baladhuri says that he behaved badly, wronged the subjects, took people's lands without right, among them al-Hurjah, and imposed on the people of Yemen a land tax that he made into an office over them. {cite:futuh-buldan-maarif-1407 p.99-100}
 
-## Kudeta
-Ketika [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]] Ketika ia berkuasa, gubernurnya memerintahkan penghapusan jabatan tersebut dan kewajiban membayar persepuluhan. Laporan tersebut mengatakan bahwa beberapa Katham yang tidak sampai kepadanya dari Yaman lebih berharga baginya daripada mendirikan posisi tersebut. Ketika Yazid ibn Abd al-Malik mengambil alih kekuasaan, ia memerintahkan agar jabatan itu dipulihkan. {cite:futuh-buldan-maarif-1407 p.99-100}
+## The reversal
+When [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]] came to power he ordered his governor to cancel the office and keep to the tithe. The report says that he said that a handful of the Kutham not arriving from Yemen to him was dearer to him than the establishment of this office. When Yazid ibn Abd al-Malik came to power, he ordered it restored. {cite:futuh-buldan-maarif-1407 p.99-100}

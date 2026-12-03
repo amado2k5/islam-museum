@@ -2,11 +2,10 @@
 id: event/ashras-jizya-episode
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ashras-jizya-episode.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Laporan tersebut menyebutkan [[person/al-ashras-ibn-abdallah|Ashras bin Abdullah Al-Salami]], penguasa Khorasan, dan rakyat Transoxiana. {cite:futuh-buldan-maarif-1407}
+The report tells of [[person/al-ashras-ibn-abdallah|Ashras ibn Abd Allah al-Sulami]], governor of Khurasan, and the people of Transoxiana. {cite:futuh-buldan-maarif-1407}
 
 ## The account
-Hisham mengangkat Ashara sebagai Khorasan sebagai pemimpin, ditemani oleh seorang sekretaris Nabatean bernama Amira. Ashra menambah jumlah surat kabar di Khorasan dan mengejek para pemilik tanah (Dahqiqin). Orang-orang Transoxiana dipanggil ke Islam dan memerintahkan penghapusan jizya dari mereka yang telah berpindah agama. Mereka dengan cepat berpindah agama ke Islam, dan pendapatan pajak menurun. Ketika melihat hal ini, ia mengambil jizya dari mereka yang berdamai dan menentang. [[person/thabit-qutna|Thabit Qatna Al-Azdi]] Ia menjadi marah karena mereka, sehingga orang jahat memenjarakannya, lalu membebaskannya sebagai jaminan dan mengirimnya menghadapi musuh. Orang Turki bangkit melawannya dan membunuhnya. {cite:futuh-buldan-maarif-1407}
+Hisham appointed Ashras over Khurasan, and with him was a Nabataean secretary named Umayra. Ashras increased the levies of Khurasan and made light of the landed notables (dahaqin). He called the people of Transoxiana to Islam, and ordered that the jizya be removed from those who converted. They hastened to Islam, and the revenue from the kharaj fell. When he saw this, he took the jizya from those who had made peace, and they objected. [[person/thabit-qutna|Thabit Qutna al-Azdi]] was angry on their behalf, so Ashras imprisoned him, then released him on surety and sent him to face the enemy. The Turks came out against him and killed him. {cite:futuh-buldan-maarif-1407}

@@ -2,26 +2,31 @@
 id: person/qays-ibn-al-rabi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qays-ibn-al-rabi.md}
+translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker F)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "mizan-itidal-bijawi-v3 printed pp. 393–396 (entry 6911)"
 ---
 
-## Ringkasan
-Qays ibn al-Rabi' al-Asadi al-Kufi, dijelaskan oleh [[person/al-dhahabi|Emas]] dalam [[work/mizan-al-itidal|neraca]] Dia adalah salah satu wadah pengetahuan, jujur dalam dirinya sendiri, dan kurang hafal. {cite:mizan-itidal-bijawi-v3 p. 393} Ini adalah salah satu contoh di mana pujian dari gurunya atas permintaannya berbeda dan para kritikus berhati-hati dalam menghafalnya.
+## Summary
+Qays ibn al-Rabi' al-Asadi of Kufa is described by [[person/al-dhahabi|al-Dhahabi]] in [[work/mizan-al-itidal|Mizan al-I'tidal]] as one of the vessels of learning, truthful in himself but of poor memory. {cite:mizan-itidal-bijawi-v3 p. 393} He is a case where his teachers' praise of his zeal for hadith sits beside the critics' reservations about his memory.
 
-## Mahasiswa yang bergerak
-Qarad berkata: Aku dengar [[person/shuba-ibn-al-hajjaj|Divisi]] Dia berkata: Kami tidak pernah menemui orang tua di Kufa kecuali kami menemukan Qays yang telah mendahului kami kepadanya; kami biasa memanggilnya Qays si Pengembara. {cite:mizan-itidal-bijawi-v3 p. 393} Katanya [[person/sharik-ibn-abdallah|Mitra]]: Apa yang tumbuh di Kufa dicari untuk diceritakan dari Qays, dan diceritakan dari dirinya pada hari pemakamannya: tidak ada yang seperti dia yang tertinggal. {cite:mizan-itidal-bijawi-v3 p. 394} Shu'bah biasa berkata: 'Kalian harus melakukannya, Baqis,' dan Yahya al-Qattan mengkritik kata-katanya tentang dirinya. {cite:mizan-itidal-bijawi-v3 p. 394} Dan ketika dia berkata, "Berdirilah dalam sebuah pertemuan" [[person/abu-dawud-al-tayalisi|Abu Dawood al-Tayalisi]] Di Basra: Kami tidak membutuhkannya. Dia berkata: Tulislah, karena dia memiliki tujuh ribu di dada saya yang akan berputar. {cite:mizan-itidal-bijawi-v3 p. 394}
+## Qays the wanderer
+Qurad said he heard [[person/shuba-ibn-al-hajjaj|Shu'ba]] say: we never came to a shaykh in Kufa without finding that Qays had got there before us; we called him "Qays the wanderer". {cite:mizan-itidal-bijawi-v3 p. 393} [[person/sharik-ibn-abdallah|Sharik]] said no one grew up in Kufa more eager for hadith than Qays, and on the day of his burial is reported to have said: he has left no one like him. {cite:mizan-itidal-bijawi-v3 p. 394} Shu'ba used to say "keep to Qays" and objected to Yahya al-Qattan's criticism of him. {cite:mizan-itidal-bijawi-v3 p. 394} When people in [[person/abu-dawud-al-tayalisi|Abu Dawud al-Tayalisi]]'s session in Basra said they had no need of him, Abu Dawud said: write, for I hold seven thousand of his hadiths rattling in my breast. {cite:mizan-itidal-bijawi-v3 p. 394}
 
-## Ketidaksepakatan para kritikus
+## The critics divided
 :::perspectives
-- **Ahl al-Sunnah: Pujian dan Penerimaan**: Shu'bah dulu memujinya, dan Abu Hatim berkata: Posisinya adalah kebenaran, bukan kuat; Ibn Adi menyimpulkan bahwa sebagian besar riwayatnya benar, dan pendapatnya adalah apa yang dikatakan Shu'bah dan tidak ada salahnya di dalamnya. {cite:mizan-itidal-bijawi-v3 p. 393} {cite:mizan-itidal-bijawi-v3 p. 396}
-- **Ahl al-Sunnah: Melemah**: Ibn Ma'in berkata: Lemah, dan sekali haditnya tidak tercatat; dan ia adalah [[person/waki-ibn-al-jarrah|Rendah]] و [[person/ali-ibn-al-madini|Ibn al-Madini]] melemahkannya; katanya [[person/al-nasai|Wanita]]: Ditinggalkan; dan dia berkata [[person/al-daraqutni|Al-Daraqutni]]: Lemah; dan dikatakan bahwa [[person/ahmad-ibn-hanbal|Ahmed]]: Mengapa mereka meninggalkan hadisnya? Dia berkata: Dia seorang Syiah, membuat banyak kesalahan, dan menolak hadis. {cite:mizan-itidal-bijawi-v3 p. 393}
-- **Ahl al-Sunnah: Rinci dalam Waktu (Ibn Hibban)**: Saya telah memverifikasi ceritanya dari riwayat para kuno dan para sarjana kemudian, dan saya menemukan dia jujur dan dapat dipercaya saat masih muda. Ketika dia tumbuh dewasa, ingatannya menjadi buruk, dan dia diuji oleh seorang anak yang nakal yang sering mengunjunginya. {cite:mizan-itidal-bijawi-v3 p. 394}
+- **Sunni: praise and acceptance**: Shu'ba praised him; Abu Hatim said his place is truthfulness though he is not strong; Ibn Adi concluded that most of his narrations are sound and that the right view is Shu'ba's — no harm in him. {cite:mizan-itidal-bijawi-v3 p. 393} {cite:mizan-itidal-bijawi-v3 p. 396}
+- **Sunni: weakening**: Ibn Ma'in said weak, once "his hadith is not to be written"; [[person/waki-ibn-al-jarrah|Waki']] and [[person/ali-ibn-al-madini|Ibn al-Madini]] weakened him; [[person/al-nasai|al-Nasa'i]] said abandoned; [[person/al-daraqutni|al-Daraqutni]] said weak; asked why his hadith was left, [[person/ahmad-ibn-hanbal|Ahmad]] said: he inclined to Shi'ism, made many mistakes and has objectionable hadiths. {cite:mizan-itidal-bijawi-v3 p. 393}
+- **Sunni: a distinction by age (Ibn Hibban)**: having sifted his reports as given by early and late students, he found him truthful and trustworthy when young; when he grew old his memory worsened and he was tried with a bad son who slipped material into his hadith. {cite:mizan-itidal-bijawi-v3 p. 394}
 :::
 
-## Penyakit Putranya
-Affan berkata: Ketika Kufa tiba, kami datang kepadanya dan duduk bersamanya, dan dia mulai mengajar putranya. {cite:mizan-itidal-bijawi-v3 p. 394} Ibn Numayr berkata: Ia memiliki seorang putra yang menjadi penderitaannya. Para ulama hadis memeriksa kitab-kitabnya dan menyangkal haditsnya, mengira putranya adalah orang lain. {cite:mizan-itidal-bijawi-v3 p. 394} Muhammad ibn al-Muthanna menceritakan bahwa Shu'bah dan Sufyan biasa menceritakan darinya, dan bahwa Yahya al-Qattan dan [[person/abd-al-rahman-ibn-mahdi|Ibn Mahdi]] Mereka tidak menceritakan darinya, dan Ibn Mahdi yang menceritakan darinya lalu menahan cerita itu. {cite:mizan-itidal-bijawi-v3 p. 395}
+## The son who was his bane
+Affan said: when I came to Kufa we went and sat with him, and his son kept prompting him. {cite:mizan-itidal-bijawi-v3 p. 394} Ibn Numayr said: he had a son who was his bane; hadith scholars examined his books, found his hadith objectionable and thought his son had altered them. {cite:mizan-itidal-bijawi-v3 p. 394} Muhammad ibn al-Muthanna reported that Shu'ba and Sufyan narrated from him, that Yahya al-Qattan and [[person/abd-al-rahman-ibn-mahdi|Ibn Mahdi]] did not, and that Ibn Mahdi narrated from him and then stopped. {cite:mizan-itidal-bijawi-v3 p. 395}
 
-## Kepemimpinannya atas Kota-kota
-Muhammad ibn Ubayd al-Tanafisi mengatakan bahwa Abu Ja'far mengangkatnya sebagai pemimpin kota-kota dan melaporkan dari dia kekerasan dalam hukumannya, dan bahwa dia melaksanakan hukuman itu pada seorang pria yang mati dan urusannya pun berakhir. Dia berkata: Qays tidak bersama kita tanpa Sufyan. {cite:mizan-itidal-bijawi-v3 p. 395} Al-Dhahabi menceritakan dari praktik memalukannya sebuah laporan dalam kisah Al-Hasan dan Al-Husayn, yang ia gambarkan sangat tercela. {cite:mizan-itidal-bijawi-v3 p. 395}
+## Governor of al-Mada'in
+Muhammad ibn Ubayd al-Tanafisi said Abu Ja'far appointed him over al-Mada'in, reported harshness in his punishments and that a man died under a prescribed penalty he applied, after which his standing faded; he added that Qays was in their eyes no lower than Sufyan. {cite:mizan-itidal-bijawi-v3 p. 395} Among his objectionable reports al-Dhahabi cites one about two amulets of al-Hasan and al-Husayn, which he calls very objectionable. {cite:mizan-itidal-bijawi-v3 p. 395}

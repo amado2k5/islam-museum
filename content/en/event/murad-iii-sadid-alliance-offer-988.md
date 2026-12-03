@@ -2,13 +2,12 @@
 id: event/murad-iii-sadid-alliance-offer-988
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/murad-iii-sadid-alliance-offer-988.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Selbi mengatakan bahwa ketika Spanyol menganeksasi wilayah Portugis pada tahun 988 H (1580 M), [[person/murad-iii-uthmani|Murad III]] Ia mengusulkan aliansi militer dengan negara Saadia melawan Spanyol dengan menyediakan armada dan tentara. {cite:dawlat-uthmaniyya-salabi p.270}
+Al-Salabi says that when Spain annexed the Portuguese lands in 988 AH (1580 CE), Sultan [[person/murad-iii-uthmani|Murad III]] proposed a military alliance with the Sa'di state against the Spanish, by supplying it with a fleet and troops. {cite:dawlat-uthmaniyya-salabi p.270}
 
-## Dua surat
-Murad mengirim dua surat pada Rajab 988 AH (September 1580 M). Al-Selbi mengatakan bahwa kabar tentang Raja Kastilia dan penaklukannya atas Kesultanan Portugis sampai kepada Sultan dan membangkitkan semangat Islamnya. Ia menyerukan perjanjian antara kedua kerajaan mengenai Ka'bah. Jika hal ini dilakukan, ia menawarkan untuk mengirim tiga ratus kapal kekaisaran dan tentara Ottoman untuk menyerbu wilayah al-Andalus. {cite:dawlat-uthmaniyya-salabi p.270}
+## The two letters
+Murad sent two letters in Rajab 988 AH (September 1580 CE). Al-Salabi says that news of the king of Castile and his seizure of the sultanate of Portugal had reached the sultan and stirred his Islamic zeal. He called for a treaty between the two kingdoms to be hung on the Ka'ba. He offered, if this were done, to send three hundred imperial galleys and an Ottoman army to conquer the lands of al-Andalus. {cite:dawlat-uthmaniyya-salabi p.270}
 
-Data tersebut tidak memberikan respons dari Saadis, yang membutuhkan sumber tambahan.
+The data does not give the Sa'dis' reply, which needs an additional source.

@@ -2,14 +2,13 @@
 id: event/digging-of-nahr-adi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/digging-of-nahr-adi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri menyebutkan bahwa Uday ibn Artat, sang penguasa [[place/basra|Basra]] Adapun Umar ibn Abd al-Aziz, ia memerintahkan rakyatnya menulis sambil menggali kanal untuk mereka. Waki' ibn Abi Saud menulis kepadanya bahwa jika kanal tidak digali untuk mereka, Basra tidak akan menjadi rumah mereka. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri reports that Adi ibn Artat, the governor of [[place/basra|Basra]] for Umar ibn Abd al-Aziz, ordered its people to write in the digging of a canal for them. Wakî' ibn Abi Sawd wrote to him that if he did not dig them a canal, Basra would not be a home for them. {cite:futuh-buldan-maarif-1407}
 
-## Pengeboran
-Al-Baldhari mengatakan bahwa Adi berniat menyakiti Bahz ibn Yazid ibn al-Mahlab tetapi mendapat keuntungan darinya. Umar menulis untuk mengizinkannya, sehingga ia menggali kanal untuk Adi melalui pembukaan Shireen. Orang-orang keluar untuk melihatnya, jadi Adi membawanya [[person/al-hasan-al-basri|Al-Hassan Al-Basri]] Di bendungan yang ada di sana, dan terus memberi sinyal. {cite:futuh-buldan-maarif-1407}
+## The digging
+Al-Baladhuri says it was said that Adi intended by this to harm Bahz ibn Yazid ibn al-Muhallab, and it benefited him instead. Umar wrote to permit him, and he dug the canal of Adi from the breach of Shirin. People came out to look at it, and Adi carried [[person/al-hasan-al-basri|al-Hasan al-Basri]] onto a dam that was there, and kept pointing. {cite:futuh-buldan-maarif-1407}
 
-## Catatan
-File tidak menentukan tanggal pengeboran: sumber tambahan diperlukan.
+## A note
+The file gives no date for the digging: an additional source is needed.

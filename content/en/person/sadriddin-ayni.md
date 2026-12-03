@@ -2,25 +2,24 @@
 id: person/sadriddin-ayni
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sadriddin-ayni.md}
+translators: []
 ---
 
-# Sadr al-Din Aini
+# Sadriddin Ayni
 
-Sadruddin Ayni (27 April 1878 – 15 Juli 1954) adalah seorang penulis, penyair, dan sejarawan Tajikistan, yang dianggap sebagai penyair nasional Tajikistan dan salah satu penulis terpenting dalam sejarahnya. {cite:wikipedia-ayni-en}.
+Sadriddin Ayni (27 April 1878 – 15 July 1954) was a Tajik writer, poet and historian, regarded as Tajikistan's national poet and one of the most important writers in the country's history {cite:wikipedia-ayni-en}.
 
-## Komposisinya di Bukhara
+## Bukhara formation
 
-Aini lahir dalam keluarga petani di desa Saktare di Emirat Bukhara pada 27 April 1878 (menurut kalender baru; artikel bahasa Inggris dan infobox Uzbekistan diberikan pada 15 April, yang merupakan versi Julian untuk hari yang sama dan juga dipromosikan oleh Wikidata). {cite:wikipedia-ayni-en} {cite:wikipedia-ayni-tg} {cite:wikidata-ayni}. Ia menjadi yatim piatu pada usia dua belas tahun, sehingga ia pindah ke Bukhara dan bergabung dengan sekolah Arab Mir. Ia belajar menulis dalam bahasa Arab sambil bekerja sebagai penjaga pintu dan juru masak, menjadi dekat dengan para intelektual Bukhara, dan berpartisipasi dalam gerakan Pencerahan Baru {cite:wikipedia-ayni-en}.
+Ayni was born into a peasant family in the village of Saktare in the Emirate of Bukhara on 27 April 1878 (New Style; the English lead and the Uzbek infobox give 15 April, the Julian form of the same day, which Wikidata also carries) {cite:wikipedia-ayni-en} {cite:wikipedia-ayni-tg} {cite:wikidata-ayni}. Orphaned at twelve, he moved to Bukhara and attended the Mir-i-Arab madrasa, learning to write in Arabic while working as a janitor and cook, and became closely acquainted with Bukhara's intellectuals and a participant in the jadid enlightenment movement {cite:wikipedia-ayni-en}.
 
-## Penulis dan Akademisi
+## Writer and academician
 
-Pada April 1917, Aini menolak ikut serta dalam demonstrasi loyalitas kepada Emir Bukhara, ditangkap, dipukuli 75 kali dengan tongkat, dan dilemparkan ke penjara Obkhuna hingga pasukan Bolshevik membebaskannya {cite:wikipedia-ayni-en}. Novelnya 'Dokhunda' (1927) adalah novel pertama di Tajikistan; ia duduk di Dewan Tertinggi Tajikistan Soviet selama dua puluh tahun, menerima Ordo Lenin tiga kali, dan menjadi presiden pertama Akademi Ilmu Pengetahuan Soviet Tajikistan {cite:wikipedia-ayni-en}. Ia meninggal di Stalinabad, Dushanbe, hari ini, 15 Juli 1954; Wikidata juga mencatat nilai 29 Desember 1954, yang tidak tercantum {cite:wikipedia-ayni-en} {cite:wikidata-ayni}.
+In April 1917 Ayni refused to join a demonstration of loyalty to the Emir of Bukhara, was seized and given 75 blows with sticks and thrown into the Obhona prison, from which Bolshevik forces freed him {cite:wikipedia-ayni-en}. His novel Dokhunda (1927) was the first Tajik novel; he sat in the Supreme Soviet of the Tajik SSR for twenty years, received the Order of Lenin three times, and became the first president of the Academy of Sciences of the Tajik SSR {cite:wikipedia-ayni-en}. He died at Stalinabad, now Dushanbe, on 15 July 1954; Wikidata also carries an unsupported 29 December 1954 value {cite:wikipedia-ayni-en} {cite:wikidata-ayni}.
 
 ## Faith
 
-Tidak ada edisi yang dapat dibaca dari My Eyes yang menyediakan konten keagamaan sama sekali: teks bahasa Inggris, Rusia, Tajik, Uzbek, Arab, dan Urdu tidak menyebutkan afiliasi, kotak infonya juga tidak memuat bagian agama, dan Wikidata juga tidak memiliki nilai keagamaan {cite:wikipedia-ayni-en} {cite:wikipedia-ayni-ru} {cite:wikipedia-ayni-tg} {cite:wikidata-ayni}. Gabungnya dengan aliran Mir Arab Taqween dan partisipasinya dalam perkembangan baru menggambarkan sebuah gerakan, dan setiap karakter Sufi dalam lingkungan keluarganya adalah latar belakang keluarga. Oleh karena itu, kepercayaannya tercatat sebagai tidak diketahui menurut aturan sumber, dalam barisan ketidakhadiran.
+No edition read gives Ayni any religion content at all: the English, Russian, Tajik, Uzbek, Arabic and Urdu texts name no affiliation, no infobox carries a religion field, and Wikidata records no religion value {cite:wikipedia-ayni-en} {cite:wikipedia-ayni-ru} {cite:wikipedia-ayni-tg} {cite:wikidata-ayni}. His Mir-i-Arab madrasa attendance is formation and his jadid participation a movement descriptor, and any Sufi colouring of his family milieu would be family background. His faith segment is therefore recorded as unknown under the two-source rule, in the absence configuration.
 
 ## Sources
 

@@ -1,13 +1,12 @@
 ---
 id: place/babaeski
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/babaeski.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Lokasi dan Nama
-Baba Eski (Baba Atiq) adalah sebuah kota kecil di timur Thrace, terletak 50 kilometer tenggara Edirne, di jalur kereta api yang menghubungkan Karak Larli ke jalur utama Edirne-Istanbul. Pada era Bizantium, kota ini disebut Bulgaro Vigon. Nama saat ini berasal dari para dervish Turki (Baba) yang menetap di sana, seperti di tempat lain, selama ekspansi Ottoman di Balkan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 900}
+## Setting and name
+Babaeski (Baba-yi 'atik) is a small town in eastern Thrace, 50 km south-east of Edirne, on the railway linking Kirklareli to the Edirne-Istanbul main line. In the Byzantine period it was called Bulgarophygon. Its present name derives from the Turkish dervishes (baba) who settled there, as at other places, during the Ottoman expansion in the Balkans. {cite:encyclopaedia-of-islam-2 vol. 1 p. 900}
 
-## Sejarah dan Monumen Selanjutnya
-Pada abad ketujuh belas, Baba Eski merupakan distrik dari Sanjak Vize, kemudian bergabung dengan Sanjak Karak Kilise (Kark Llarli). Saat ini, Baba Eski merupakan distrik di provinsi Kark Larrli, dengan populasi 5.936 jiwa pada tahun 1945, dengan seluruh wilayah sebanyak 37.607 jiwa, sebagian besar bekerja di bidang pertanian. Kota ini memiliki dua masjid, satu dari era Mehmed Sang Penakluk, dan satu lagi dari bangunan arsitektur Sinan yang dinamai menurut Wazir Agung Ali Pasha Simiz. Di antara sisa-sisa masjid ini terdapat jembatan batu yang dibangun pada masa pemerintahan Murad IV di atas Sungai Argana di sebelah barat kota. {cite:encyclopaedia-of-islam-2 vol. 1 p. 900-901}
+## Later history and monuments
+In the seventeenth century Babaeski was a kadi of the sanjak of Vize, later attached to the sanjak of Kirkkilise (Kirklareli). It is now a kaza of the vilayet of Kirklareli; its population in 1945 was 5,936, and the whole region had 37,607 inhabitants, mainly occupied in agriculture. The town has two mosques, one from the time of Mehmed II and one built by the architect Sinan in the name of the grand vizier 'Ali Pasha Semiz. A stone bridge built under Murad IV over the Ergene river, west of the town, is a historic monument. {cite:encyclopaedia-of-islam-2 vol. 1 p. 900-901}

@@ -2,17 +2,16 @@
 id: person/muti-ibn-iyas
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muti-ibn-iyas.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muti' ibn Iyas, seorang penyair dari cabang-cabang awal periode Abbasiyah. Ahmed Amin mengatakan bahwa ia termasuk di antara mereka yang dituduh melakukan ajaran sesat. {cite:duha-islam p.139}
+Muti' ibn Iyas, a poet of Persian clientage in the early Abbasid period. Ahmad Amin says that he was among those accused of heresy. {cite:duha-islam p.139}
 
-## Tuduhan bid'ah
-Ahmad Amin menceritakan bahwa ia mendukung ajaran Manikhean dan Disani, dan bahwa ia menjadi terkenal karena ajaran sesat bersama tiga Hammad: Bashar ibn Bard, Ibn al-Mukafi', Ibn Abi al-Awja, dan Salih ibn Abd al-Quddus. {cite:duha-islam p.139} {cite:duha-islam p.149}
+## The accusation of heresy
+Ahmad Amin relates that he supported the Manichaean and Daysanite doctrines, and that he became known for heresy along with the three Hammads, Bashshar ibn Burd, Ibn al-Muqaffa', Ibn Abi al-Awja' and Salih ibn Abd al-Quddus. {cite:duha-islam p.139} {cite:duha-islam p.149}
 
-Ini adalah keputusan tentang sumber, bukan keputusan tentang museum.
+This is the judgement of the source, not the judgement of the museum.
 
-## Kisah pribadi
-Ahmed Amin menceritakan bahwa para penyair memuji Mahdi, dan ketika Mati selesai, ia memulai pidato berkelanjutan tentang penyampaian Mahdi oleh Nabi. {cite:duha-islam p.304}
+## An anecdote
+Ahmad Amin relates that the poets praised al-Mahdi, and when Muti' had finished, he began a discourse with an unbroken chain of transmission from the Prophet about the Mahdi. {cite:duha-islam p.304}

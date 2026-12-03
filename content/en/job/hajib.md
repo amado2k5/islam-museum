@@ -2,64 +2,63 @@
 id: job/hajib
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/job/hajib.md}
+translators: []
 ---
 ## Summary
-Chamberlain adalah pejabat di istana yang mengendalikan akses ke penguasa, menghadirkan pejabat, delegasi, dan pemohon, serta mengatur upacara. Di banyak negara, posisi ini menjadi salah satu posisi pemerintahan terkuat. Statusnya bervariasi di setiap negara: berada di bawah wazir di negara Abbasiyah, lebih kuat daripada wazir di Umayyah al-Andalusia, komandan senior di antara Samanid dan Ghaznavid, dan di negara Mamluk, kepala protokol yang mendengar beberapa klaim. {cite:tdv-hacib p.508-511}
+The hajib was the court official who controlled access to the ruler. He brought officials, delegations and petitioners before him and arranged the ceremonies. In many states the post made its holder one of the most powerful men in government. Its rank changed from state to state: below the vizier under the Abbasids, stronger than the vizier in Umayyad Spain, a senior commander under the Samanids and Ghaznavids, and in the Mamluk state the chief of ceremony who also heard some cases. {cite:tdv-hacib p.508-511}
 
-## Nama Depan dan Makna
-Kata ini berasal dari kata kerja 'hijab,' yang berarti mencegah atau menutupi sesuatu. Dalam kamus, kata ini adalah orang yang mencegah seseorang masuk ke suatu tempat, yaitu penjaga pintu. {cite:tdv-hacib p.508-511}
+## Name and first meaning
+The word comes from the verb *hajaba*, to screen or to block. In the dictionary it means one who stops a person from entering a place, a doorkeeper. {cite:tdv-hacib p.508-511}
 
-## Asal Usul
-Sejarawan menelusuri asal-usul posisi ini ke Sassanid, menyebutkan Nizam al-Mulk mencatatnya selama masa pemerintahan mereka dalam 'Siyasatnama,' dan mengaitkan pentingnya posisi ini dengan Ardashir Babakan. Catatan-catatan ini, seperti yang ditunjukkan ensiklopedia, menunjukkan keinginan penulis Muslim agar posisi ini dimulai pada era Sasanian. {cite:tdv-hacib p.508-511}
+## Origins
+Historians trace the office back to the Sasanians. Nizam al-Mulk records it in the Sasanian period in his *Siyasatnama*, and Ibn al-Balkhi and Ravandi attribute its importance there to Ardashir-i Babakan. The entry notes that these accounts show Muslim authors wanted the office to begin in the Sasanian period. {cite:tdv-hacib p.508-511}
 
-Pendahuluan menyatakan bahwa apa yang disebutkan Ibn Khaldun tentang perkembangan posisi dalam Islam tidak sesuai dengan fakta sejarah, dan lebih dekat dengan melihat sejarah daripada sejarah. {cite:tdv-hacib p.508-511}
+Ibn Khaldun's account of how the office developed in Islam does not match the historical record, the entry says. It reads more like theory than history. {cite:tdv-hacib p.508-511}
 
-Diceritakan bahwa Nabi akan menjaga seorang penjaga pintu ketika sibuk dengan urusan pribadi, dan akan membuka tabir antara dirinya dan orang-orang dalam urusan lain. Ibn Abd Rabbih menyebutkan seorang penjaga gerbang untuk Nabi bernama Abu Ansa. Penulis-penulis kemudian menyebutkan kerudung untuk Abu Bakr dan setelahnya: Shadid untuk Abu Bakr, Yarfa untuk Umar, Hamran untuk Uthman, dan Qanbar untuk Ali. Entri tersebut mencatat bahwa ini disampaikan oleh para penulis. {cite:tdv-hacib p.508-511}
+The Prophet is said to have kept a doorkeeper when he was busy with private affairs, and to have lifted the screen between himself and the people at other times. Ibn Abd Rabbih names a doorkeeper of the Prophet, Abu Anasa. Later authors name hajibs for Abu Bakr and the caliphs after him: Shadid for Abu Bakr, Yarfa for Umar, Humran for Uthman and Kanbar for Ali. The entry records these as what the authors report. {cite:tdv-hacib p.508-511}
 
-## Umayyah
-Posisi ini muncul pada era Umayyah ketika istana mengambil bentuk Bizantium dan Sasanian. Tidak pasti apakah didirikan oleh Muawiya (661–680) atau Abd al-Malik (685–705), dan signifikansinya pada periode itu jarang diketahui. Chamberlain mengatur upacara dan memperkenalkan orang-orang kepada gubernur, dan diyakini bahwa ia dekat dengan panitera pengadilan pertama. {cite:tdv-hacib p.508-511}
+## The Umayyads
+The office appeared under the Umayyads, when court life took on Byzantine and Sasanian forms. The entry does not settle whether Muawiya (661–680) or Abd al-Malik (685–705) founded it, and little is known of its weight in that period. The hajib arranged the ceremonies as well as bringing people to the ruler, and probably ranked close to the chief secretary. {cite:tdv-hacib p.508-511}
 
-## Abbasiyah
-Chamberlain dan wazir adalah dua tokoh paling menonjol di istana Abbasiyah, meskipun chamberlain berada di bawah pangkat wazir. Rabi' ibn Yunus, yang merupakan gubernur al-Mansur dan al-Mahdi, menerima suap seratus ribu dinar agar Yaqub ibn Dawud mengambil jabatan wazir. {cite:tdv-hacib p.508-511}
+## The Abbasids
+Under the Abbasids the hajib and the vizier were the two leading figures at court, though the hajib ranked below the vizier. Rabi ibn Yunus, who was hajib under al-Mansur and al-Mahdi, took 100,000 dinars in bribes to have Yaqub ibn Dawud made vizier. {cite:tdv-hacib p.508-511}
 
-Sejak abad ketiga H, chamberlain dan wazir bersaing memperebutkan kekuasaan. İnak al-Turki, chamberlain al-Mutawakkil, naik ke pemerintahan tertinggi setelah pemecatan menteri, tetapi otoritas gubernur melemah pada akhir abad itu, dan wazir beserta juru tulisnya mulai mengendalikan administrasi. Pada tahun 296 H (908 M), chamberlain Sawsan mencoba memberontak melawan al-Muqtadir. {cite:tdv-hacib p.508-511}
+From the third century AH the hajib and the vizier competed for power. Inak al-Turki, hajib to al-Mutawakkil, rose to the top of the administration after the vizier was removed. By the end of that century the hajib's authority had weakened, and the vizier with his secretaries controlled the administration. In 296 AH (908) the hajib Sawsan tried to revolt against al-Muqtadir. {cite:tdv-hacib p.508-511}
 
-Al-Mu'tadid memiliki dua puluh lima pengacara, sebagian besar adalah loyalis ayahnya, masing-masing dengan lima ratus wakil. Selama masa pemerintahan al-Muqtadir, terdapat tujuh ratus pengacara di istana. Posisi Hijab didirikan pada tahun 940 M. Ketika Ibn Ra'iq menerima gelar Amir al-Mir al-Mir pada tahun 936 M, gelar Hajib diubah menjadi Hajib al-Hijab. {cite:tdv-hacib p.508-511}
+Al-Mu'tadid had twenty-five hajibs, most of them freed slaves of his father, and each had deputies, up to five hundred in all. Under al-Muqtadir there were 700 hajibs in the palace. The chief-of-hajibs post (hajib al-hujjab) was created in 940. When Ibn Ra'iq took the title amir al-umara in 936, the hajib's title was changed to hajib al-hujjab. {cite:tdv-hacib p.508-511}
 
-## Al-Andalus dan negara-negara berikutnya
-Chamberlain di negara Umayyah di al-Andalus lebih kuat dibandingkan di Timur. Ia adalah kepala administrasi sipil, bertindak atas nama penguasa atas perintahnya, dan kadang-kadang disebut 'menteri terdekat.' Beberapa orang menggabungkan kementerian dan chamberlain selama masa pemerintahan pangeran dan khalifah berturut-turut. Al-Hakam mengangkat al-Mustansir Ja'far ibn Abd al-Rahman al-Saqlabi sebagai gubernur pada tahun 962 M. Ibn Abi Amir mengangkat putra mahkotanya sebagai gubernur, dan ia memegang semua otoritas negara. Pada tahun 381 H (981 M), ia mengambil gelar al-Mansur dan memerintahkan namanya dibacakan dalam khotbah Jumat. {cite:tdv-hacib p.508-511}
+## Andalusia and the successor states
+In the Andalusian Umayyad state the hajib was more powerful than in the east. He was the chief of civil government, acted for the ruler on his command, and was sometimes called the nearest vizier. Several men held both the vizierate and the hajibate under successive emirs and caliphs. Al-Hakam II appointed Ja'far ibn Abd al-Rahman al-Siqlabi in 962. Ibn Abi Amir had his heir made hajib, gathered all the powers of the state into his own hands, and in 981 took the title al-Mansur and had his name read in the Friday sermons. {cite:tdv-hacib p.508-511}
 
-Setelah bubarnya negara Umayyah, para raja Taifa menggunakan gelar 'Al-Hajib.' Catatan tersebut menyebutkan bahwa khalifah Abbasiyah Al-Mu'tadid dan Al-Mu'tamid beserta putra-putra mereka juga menjadikannya salah satu gelar mereka. Di antara umat Fatimiyah, kepala hijab disebut 'Sahib al-Bab' atau 'Hajib al-Hijab,' dan tanpa dia adalah hijab. {cite:tdv-hacib p.508-511}
+After the Umayyad state broke up, the petty kings used the hajib title, and the entry also records it among the Abbasid caliphs al-Mu'tadid and al-Mu'tamid and their sons. Among the Fatimids the chief hajib was called sahib al-bab or hajib al-hujjab, and those under him were hajibs. {cite:tdv-hacib p.508-511}
 
-## Samanid dan Ghaznavid
-Samanid memindahkan hampir seluruh sistem istana dan administrasi dari Abbasiyah. Cab adalah pangeran berpangkat tinggi di antara mereka, dan kepala hijab adalah komandan jenderal tentara yang sebagian besar terdiri dari budak Turki. Selama masa pemerintahan Abd al-Malik ibn Nuh, kepala hijab, Alp Tekin, adalah orang paling berkuasa setelah penguasa dan berusaha mempengaruhi suksesi tahta. Hijab mengangkat diri mereka sendiri sebagai gubernur. {cite:tdv-hacib p.508-511}
+## The Samanids and the Ghaznavids
+The Samanids copied the Abbasid court and administration almost entirely. Their hajib was a high-ranking emir, and the chief hajib was both the head of the household and commander-in-chief of an army made largely of Turkish ghulams. Under Abd al-Malik ibn Nuh, the chief hajib Alp Tegin was the most powerful man after the ruler and tried to influence the succession. Hajibs appointed themselves governors. {cite:tdv-hacib p.508-511}
 
-Di antara Ghaznavid, chamberlain adalah komandan, dan chamberlab utama memimpin tentara. Altüntash, yang telah membangun keluarga, naik dari komandan tentara menjadi kepala tabir. Setelah kematian Sultan Mahmud, Ali Karib mengambil alih kepemimpinan chamberlain. Di makam Sepuktakin, gubernur Ghazna, diucapkan frasa 'veiler yang ditunjuk'. {cite:tdv-hacib p.508-511}
+Under the Ghaznavids the hajib was a commander, and the chief hajib (hajib-i buzurg) led the army. Altuntash, who founded his own dynasty, rose from army commander to chief hajib. After Sultan Mahmud died, Ali Karib (Ali Hishavend) served as chief hajib. The tomb of Sebuk Tegin, governor of Ghazna, bore the phrase al-hajib al-ajall, the greatest hajib. {cite:tdv-hacib p.508-511}
 
-## Seljuk dan Karakhanid
-Di antara Seljuk besar, status Emir Hijab lebih rendah daripada Ghaznavid. Chamberlain menjadi lebih sebagai pegawai istana daripada komandan, dan meskipun chamberlain tetap aktif, mereka akan menemani sultan dalam kampanye. Ia menyampaikan perintah lisan sultan kepada wazir. Chamber dargah akan mengatur posisi dan pergerakan para hadir di upacara. {cite:tdv-hacib p.508-511}
+## The Seljuks and the Karakhanids
+Under the Great Seljuks the amir-hajib lost importance compared with the Ghaznavids. The hajib became a palace official more than a commander, though hajibs still went on campaign with the sultan. He passed the sultan's spoken orders to the vizier. The palace hajib (hajib-i dergah) regulated how the court stood and moved at ceremonies. {cite:tdv-hacib p.508-511}
 
-Nizam al-Mulk menggambarkan jalan hidup anak itu: setelah delapan tahun bertugas, ia menjadi 'Otaqbaşı,' lalu 'Hilbaşı,' dan kemudian mengambil alih jabatan gubernur atau kepemimpinan. Ia mengatakan bahwa anak laki-laki yang paling kompeten tidak menjadi pemimpin sebelum usia tiga puluh lima tahun, dan ia mengeluhkan bahwa sistem telah menjadi korup. {cite:tdv-hacib p.508-511}
+Nizam al-Mulk describes the path of a ghulam: after eight years of service he could become otaqbashi, then haylbashi and hajib, and only then governor or commander. He says even the most capable could not command before thirty-five, and he complains that the system had decayed. {cite:tdv-hacib p.508-511}
 
-Di negara bagian Karakhanid, chamberlain adalah penghubung antara penguasa dan rakyatnya, dan petisi diteruskan melalui dirinya. Yusuf Khass Hajib mengatakan dalam 'Qutadudu Belig' bahwa kepala kamar harus adalah pria yang dipercaya oleh penguasa dan negara, berdarah baik dan berkarakter baik. Chamberlain menerima para pemohon, terutama yang miskin, janda, dan yatim piatu, menyampaikan keluhan mereka kepada gubernur dan membimbing mereka yang berwenang ke Dewan Keluhan. Ia menerima utusan dan mengatur hadiah mereka. {cite:tdv-hacib p.508-511}
+In the Karakhanid state the hajib was the link between the ruler and his subjects, and petitions passed through him. Yusuf Has Hajib, in the *Kutadgu Bilig*, says the chief hajib must be a man the ruler and the country can trust, with a clean lineage and good conduct. The hajib received petitioners, especially the poor, widows and orphans, brought their complaints to the ruler, and guided claimants to the Diwan al-Mazalim. He also received envoys and arranged their gifts. {cite:tdv-hacib p.508-511}
 
-Di antara Seljuk Anatolia, pendeta Zakariya memainkan peran besar dalam kembalinya Kaykhosrow I ke takhta untuk kedua kalinya. Chageb Ilkhanate berasal dari kelas militer dan bertugas di istana. {cite:tdv-hacib p.508-511}
+Under the Anatolian Seljuks the hajib Zakariyya played a large part in Kaykhusraw I's second accession to the throne. The Ilkhanids' hajibs came from the military class and served as chamberlains. {cite:tdv-hacib p.508-511}
 
-## Khwarazmshah
-Di antara Khwarazmian, hijab membawa tongkat sebagai tanda posisi mereka. Selama masa pemerintahan Jalaluddin, ruang pribadi mengatur penerimaan tamu, memastikan semua orang berdiri sesuai protokol, menerima hadiah yang dikirim oleh utusan kepada penguasa, dan kadang-kadang mengirim duta besar. Jalal al-Din adalah yang pertama menunjuk seorang menteri dari kamar tersebut. {cite:tdv-hacib p.508-511}
+## The Khwarazmshahs
+In the Khwarazmian state the hajibs carried a staff as a sign of office. Under Jalal al-Din, the hajib-i has arranged the reception of guests and made sure each man stood in his place according to protocol, received gifts from envoys for the ruler, and was sometimes sent as an envoy himself. Jalal al-Din was the first to appoint a vizier from among the hajibs. {cite:tdv-hacib p.508-511}
 
-## Mamluk
-Di negara Mamluk, terdapat lima hijab, dua di antaranya memegang gelar hijab, yang berarti kepala hijab, dan sisanya adalah wakilnya. Tugas utamanya adalah membawa orang dan delegasi kepada sultan. Sejak masa Baybars, ia mengawasi semua urusan militer atas perintah sultan atau wakilnya. Ia menyelesaikan perselisihan antara Mongol dan Turki yang tinggal di Mesir menurut Yassa. Sejak masa pemerintahan al-Kamil Sha'ban, ia menangani beberapa perkara perdata, beberapa di antaranya berada di bawah yurisdiksi hakim. Hijab tidak memiliki wilayah; melainkan, mereka hidup dari biaya pengadilan, dan pemerintahan mereka disebut 'pemerintahan politik.' Jabatan ini dihapuskan pada tahun 860 H (1456 M) selama masa pemerintahan Al-Ashraf Inal. {cite:tdv-hacib p.508-511}
+## The Mamluks
+The Mamluk state had five hajibs. Two of them held the title hajib al-hujjab, the chief hajib, and the others were his deputies. The chief hajib's main duty was to bring people and delegations before the sultan. From the time of Baybars he supervised all military affairs on the sultan's or the regent's order. He settled disputes among Mongol and Turkish settlers in Egypt by the Yasa. From the time of al-Kamil Sha'ban he heard civil cases, some of which were otherwise for the judges. Hajibs had no iqta; they lived from the court fees, and their rulings were called judgements of policy (hukm al-siyasa). The office was abolished in 860 AH (1456) under al-Ashraf Inal. {cite:tdv-hacib p.508-511}
 
-## Maroko dan India
-Almohad menetapkan posisi ini ketika negara mereka tumbuh, dan Abu Ya'qub Yusuf mengangkat saudaranya, dan selama masa pemerintahan al-Nasir, hanya ada satu orang yang menggabungkan tirai dan wazir. Kamarawan Hafsid Ibn Tafrajin menjadikan jabatan itu sebagai jabatan negara terkuat. Pada akhir abad ketujuh H, gelar itu tetap ada dan sultan melemah, sehingga pemegangnya menjadi kepala upacara. Kamarawan Marinid adalah kepala istana dan menteri keuangan, serta orang terdekat dengan sultan. Ibn Khaldun adalah gubernur salah satu sultan Marinid. Jabatan ini tetap di kalangan Saadi, tetapi kemudian digunakan sebagai istilah 'mars' dan 'komandan perjalanan.' {cite:tdv-hacib p.508-511}
+## The Maghrib and India
+The Almohads created the office once their state had grown. Abu Yaqub Yusuf appointed his brother to it, and under al-Nasir the same man was both hajib and vizier. The Hafsid hajib Ibn Tafragin made the post the most powerful in the state. By the end of the thirteenth century the title remained but its power had gone, and the holder became chief of protocol. The Marinids' hajib was chief of the palace and finance minister, and the sultan's closest man. Ibn Khaldun served as hajib to a Marinid sultan. Under the Sa'dids the post continued, and later the terms mizwar and qa'id al-mishwar came into use. {cite:tdv-hacib p.508-511}
 
-Di beberapa negara Turki di India, chamberlain mempertahankan status penting. Hijab Khaliji awalnya adalah pangeran dan kemudian menjadi raja. Tughlagid menyebut kepala hijab sebagai 'Master of the Veil.' Timurid, Qaraqoyunlu, Aqqoyunlu, dan Safavid tidak mengenali posisi jab. {cite:tdv-hacib p.508-511}
+In some Turkic states of India the hajib kept his importance. The Khaljis' hajibs were first called emirs and later maliks. The Tughluqs called their chief hajib sayyid al-hujjab. The Timurids, Qara Qoyunlu, Aq Qoyunlu and Safavids had no such office. {cite:tdv-hacib p.508-511}
 
-## Belum dibahas
-Entri tersebut tidak membahas kebiadaban negara Ottoman, maupun khalifah posisi di era modern, maupun tanggal pendiriannya selama era Umayyah. Pejabat yang disebutkan dalam entri yang tidak memiliki catatan pribadi di museum hanya ditulis tentang dua orang. Daftar referensi dalam entri tersebut tidak dibaca untuk persiapan halaman ini.
+## Not yet covered
+The entry does not cover the Ottoman hajib, the modern successors of the office, or the founder's date under the Umayyads. Holders the entry names beyond the two linked here do not yet have person records in the museum, so they are not written. The entry's bibliography was not read for this record.
 
-## Referensi
-- Ensiklopedia Islam Turki (TDV), entri "Hajib," Volume 14, Aydin Tanri, hlm. 508–511, Istanbul 1996. {cite:tdv-hacib p.508-511}
+## References
+- TDV İslâm Ansiklopedisi, "HÂCİB", vol. 14, Aydın Taneri, pp. 508–511, Istanbul 1996. {cite:tdv-hacib p.508-511}

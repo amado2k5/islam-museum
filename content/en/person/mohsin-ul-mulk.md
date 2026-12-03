@@ -1,28 +1,27 @@
 ---
 id: person/mohsin-ul-mulk
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mohsin-ul-mulk.md}
+source_lang: en
+translators: []
 ---
 ## Summary
-Nawab Mohsin al-Mulk, lahir dengan nama Syed Mir Mehdi Ali (9 Desember 1837 – 16 Oktober 1907), adalah seorang politikus Muslim India, salah satu sahabat terdekat dan penerus Sayyid Ahmad Khan dalam gerakan Alikra, serta salah satu pendiri All India Muslim League pada tahun 1906. Ia melayani negara bagian Hyderabad selama dua puluh tahun, dan sistemnya memberinya gelar Munir Nawaz Jung (1884), kemudian gelar Nawab Mohsin al-Mulk (1887). Ia lahir dalam keluarga Syiah, kemudian menerima ajaran Ahl al-Sunnah dan membelanya dalam bukunya 'Ayat-e-Baynat'. {cite:wikipedia-mohsin-ul-mulk-en} {cite:nadwi-mohsin-ul-mulk}
+Nawab Mohsin-ul-Mulk, born Syed Mir Mehdi Ali (9 December 1837 – 16 October 1907), was an Indian Muslim politician, the closest associate and successor of Syed Ahmad Khan in the Aligarh Movement, and a founder of the All India Muslim League in 1906. He served the state of Hyderabad for two decades, where the Nizam gave him the titles Munir Nawaz Jang (1884) and Nawab Mohsin-ul-Mulk (1887). Born into a Shia family, he accepted the Sunni creed and defended it in his book *Ayat-i Bayanat*. {cite:wikipedia-mohsin-ul-mulk-en} {cite:nadwi-mohsin-ul-mulk}
 
-## Kehidupan Awal dan Pengabdiannya
-Syed Mir Mahdi Ali lahir pada 9 Desember 1837 di Ettawa, di Provinsi Barat Laut, putra Syed Mir Zamin Ali, dari cabang Sadat yang taat. Ia menerima pendidikan dasar yang kuat dalam bahasa Persia dan Arab di sekitar Ettawa. Pada tahun 1867, ia mengikuti ujian pegawai negeri regional, menduduki peringkat teratas kandidat yang berhasil, dan diangkat sebagai wakil komisaris (Wakil Kolektor). Penugasan pertamanya adalah di distrik Mirzapur. Pada tahun 1874, ia masuk ke dinas sistem Hyderabad, di mana ia bertugas selama sekitar dua puluh tahun dan menerima kedua gelar tersebut. {cite:wikipedia-mohsin-ul-mulk-en} {cite:wikipedia-mohsin-ul-mulk-ar}
+## Early life and service
+Syed Mir Mehdi Ali was born on 9 December 1837 at Etawah in the North-Western Provinces, the son of Syed Mir Zaamin Ali, of a branch of the Sadaat-e-Bara. He received a thorough basic education in Persian and Arabic in and around Etawah. In 1867 he sat for the Provincial Civil Service examination and topped the list of successful candidates; he was appointed Deputy Collector, with his first posting in Mirzapur district. In 1874 he entered the service of the Nizam of Hyderabad, where he served for nearly twenty years and received his titles. {cite:wikipedia-mohsin-ul-mulk-en} {cite:wikipedia-mohsin-ul-mulk-ar}
 
-## Alikra
-Ia bertemu Sayyid Ahmad Khan saat bekerja sebagai Tahsildar di Ettawa, yang menjadi pendamping seumur hidupnya dan salah satu pendukung terkuat misinya. Ia menjadi anggota Scientific Society sejak didirikan pada tahun 1864, menulis dalam 'Tahdhib al-Akhlaq' mendukung gagasan Sayyid, dan mengumpulkan donasi untuk Komite Kemajuan Pendidikan Muslim. Setelah pensiun dari dinas di Hyderabad pada tahun 1893, ia menetap di Alikra; setelah kematian Sayyid Ahmad Khan pada tahun 1898, ia menjadi sekretaris administrasi Muhammadan Anglo-Oriental College, dan pada tahun 1899 menjadi sekretaris Konferensi Pendidikan Muhammadan, menjabat hingga wafatnya. Ia bekerja untuk mengumpulkan para ulama agama dan orientalis di atas platform perguruan tinggi bersama pendidikan ilmiah modern, dan membentuk komite yang dipimpin oleh Maulana Habibur Rahman Khan Shirwani untuk meningkatkan kurikulum studi agama di sana. {cite:wikipedia-mohsin-ul-mulk-en}
+## Aligarh
+He met Syed Ahmad Khan while serving as a tehsildar at Etawah, and became his lifelong companion and one of the strongest supporters of his mission. He was a member of the Scientific Society from its inception in 1864, wrote in *Tahzeebul Akhlaq* in support of Syed's ideas, and collected donations for the Committee of the Supporters of the Advancement of Muslim Education. Retiring from Hyderabad service in 1893, he settled at Aligarh; after Syed Ahmad Khan's death in 1898 he became secretary of the MAO College management and, in 1899, Secretary of the Muhammadan Educational Conference, holding both until his death. He worked to bring religious and oriental scholars onto the college's platform alongside modern scientific education, appointing a committee under Maulana Habibur Rahman Khan Sherwani to improve its religious studies courses. {cite:wikipedia-mohsin-ul-mulk-en}
 
-## Asosiasi Muslim Seluruh India
-Pada tahun 1906, ia menjadi salah satu pendiri All India Muslim League, yang diluncurkan pada pertemuan Konferensi Pendidikan Muhammadi di Dhaka; korespondensi sebelum delegasi Shimla pada 1 Oktober 1906 ditujukan kepadanya. {cite:wikipedia-mohsin-ul-mulk-en} {cite:wikipedia-mohsin-ul-mulk-ur}
+## The Muslim League
+In 1906 he was among the founders of the All India Muslim League, launched at the Dacca meeting of the Muhammadan Educational Conference; the correspondence preceding the Simla Deputation of 1 October 1906 was addressed to him. {cite:wikipedia-mohsin-ul-mulk-en} {cite:wikipedia-mohsin-ul-mulk-ur}
 
-## Doktrinnya dan buku 'Clear Verses'
-Mohsen al-Malik lahir sebagai seorang Syiah. Artikel berbahasa Inggris menyatakan bahwa ia "memeluk sekte Sunni meskipun lahir sebagai Syiah, dan menulis sebuah buku ayat-ayat jelas yang menjelaskan mengapa ajaran Sunni lebih baik." Secara independen, pendapat Mawlana Abu al-Hasan Ali al-Nadwi, yang diterbitkan dalam buku dan penulisnya, menyatakan bahwa "setelah studi mendalam, sifat yang sehat, dan pemikiran mendalam di hadapan ajaran Ahl al-Sunnah," buku ini digambarkan sebagai karya perintis di bidangnya, berdasarkan pengamatan penulis sendiri. Berdasarkan kedua teks ini, museum mencatat afiliasinya sebagai "Sunni"; tidak ada sumber yang dibaca yang menyebutkan aliran yurisprudensi miliknya, sehingga tidak ada aliran yang tercatat sebagai miliknya. {cite:wikipedia-mohsin-ul-mulk-en} {cite:nadwi-mohsin-ul-mulk}
+## Faith and the Ayat-i Bayanat
+Mohsin-ul-Mulk was born a Shia. The English article states that he "converted to Sunnism despite being born a Shia and authored the book Ayat-i Bayanat in which he showed why the Sunni faith was preferable". Independently, Maulana Abu al-Hasan Ali Nadwi's published opinion on the book and its author states that "owing to his extensive study, sound nature and deep contemplation he accepted the creed of the Ahlus Sunnah", and calls the book a tour de force in its field, written from the author's own eyewitness observations. On the basis of these two texts the museum records his affiliation as Sunni; no source read names a legal school for him, so no school is recorded. {cite:wikipedia-mohsin-ul-mulk-en} {cite:nadwi-mohsin-ul-mulk}
 
-## Kematiannya
-Ia meninggal pada 16 Oktober 1907, dan tetap menjabat sebagai sekretaris perguruan tinggi dan konferensi. Pada tahun yang sama, para deputi raja diangkat sebagai sekretaris kehormatan Mohammedan Anglo-Oriental College. {cite:wikipedia-mohsin-ul-mulk-en} {cite:wikidata-mohsin-ul-mulk} {cite:wikipedia-viqar-ul-mulk-en}
+## Death
+He died on 16 October 1907, still secretary of the college and the Conference. In that same year Nawab Viqar-ul-Mulk was appointed honorary secretary of the MAO College. {cite:wikipedia-mohsin-ul-mulk-en} {cite:wikidata-mohsin-ul-mulk} {cite:wikipedia-viqar-ul-mulk-en}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

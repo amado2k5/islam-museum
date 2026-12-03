@@ -2,37 +2,35 @@
 id: group/banu-makhzum
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-makhzum.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Ishaq mencantumkan suku ini dalam daftar emigran Abyssinia berdasarkan garis keturunan: 'Makhzum bin Yaqza bin Murrah bin Ka'b'. {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/10}
 
-## Dari perut ini dalam bab imigran Abyssinia
-**Dari semua emigran Abyssinia:**
-- [[person/habbar-ibn-sufyan|Habar bin Sufyan]] {cite:ibn-hisham-saqqa 4/7}
-- [[person/abdullah-ibn-sufyan-makhzumi|Abdullah bin Sufyan Al-Makhzoumi]] {cite:ibn-hisham-saqqa 4/7}
-- [[person/hisham-ibn-abi-hudhayfa|Hisham ibn Abi Hudhayfah]] {cite:ibn-hisham-saqqa 4/7}
+## Summary
+Ibn Ishaq gives this clan in the lists of the Abyssinian emigrants by its lineage: "Makhzum ibn Yaqaza ibn Murra ibn Ka'b". {cite:ibn-hisham-saqqa 4/7} {cite:ibn-hisham-saqqa 4/10}
 
-**Migran Abyssinia:**
-- [[person/umm-salama|um Salama bint Abi Umayyah]] {cite:ibn-hisham-saqqa 4/10}
+## Of this clan in the Abyssinian emigrants chapter
+**From the rest of the Abyssinian emigrants:**
+- [[person/habbar-ibn-sufyan|Habbar ibn Sufyan]] {cite:ibn-hisham-saqqa 4/7}
+- [[person/abdullah-ibn-sufyan-makhzumi|Abdullah ibn Sufyan al-Makhzumi]] {cite:ibn-hisham-saqqa 4/7}
+- [[person/hisham-ibn-abi-hudhayfa|Hisham ibn Abi Hudhayfa]] {cite:ibn-hisham-saqqa 4/7}
 
-**Lahir di Abyssinia:**
-- [[person/zaynab-bint-abi-salama|Zainab bint Abi Salama]] {cite:ibn-hisham-saqqa 4/10}
+**Abyssinian emigrant women:**
+- [[person/umm-salama|Umm Salama bint Abi Umayya]] {cite:ibn-hisham-saqqa 4/10}
 
+**Those born in the land of Abyssinia:**
+- [[person/zaynab-bint-abi-salama|Zaynab bint Abi Salama]] {cite:ibn-hisham-saqqa 4/10}
 
-## Tentang bab keluarga kenabian dari nektar tersegel (hlm. 52)
-Dari perut ini [[person/fatima-bint-amr|Fatima bint Amr]] ibn A'idh ibn Imran ibn Makhzum ibn Yaqzah ibn Murrah, um [[person/abdullah-ibn-abd-al-muttalib|Abdullah]] Ayah Nabi, putra-putra Makhzum, paman dari pihak ibu Abdullah {cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9}. Dan ketika saya menerima [[person/abd-al-muttalib|Abdul Muttalib]] untuk dibantai Ka'bah sebagai pemenuhan sumpahnya, tetapi Quraisy mencegahnya, terutama pamannya dari pihak ibu dari Banu Makhzum, dan saudaranya [[person/abu-talib|Abu Talib]] ([[event/vow-and-lot-of-abd-al-muttalib|Sumpah Abdul Muttalib dan semuanya]]) {cite:mubarakpuri-raheeq p.52} {cite:ibn-hisham-sira 1/151-155}.
+## In the chapter on the Prophet's family in al-Raheeq al-Makhtum (p. 52)
+From this clan came [[person/fatima-bint-amr|Fatima bint Amr]] ibn A'idh ibn Imran ibn Makhzum ibn Yaqaza ibn Murra, mother of [[person/abdullah-ibn-abd-al-muttalib|Abdullah]], the Prophet's father. So Banu Makhzum were Abdullah's maternal uncles {cite:mubarakpuri-raheeq p.52} {cite:talqih-fuhum-ahl-al-athr p.8-9}. When [[person/abd-al-muttalib|Abd al-Muttalib]] brought his son to the Ka'ba to sacrifice him in fulfilment of a vow, Quraysh stopped him, especially his maternal uncles from Banu Makhzum, and his brother [[person/abu-talib|Abu Talib]] ([[event/vow-and-lot-of-abd-al-muttalib|the vow of Abd al-Muttalib and the lot]]) {cite:mubarakpuri-raheeq p.52} {cite:ibn-hisham-sira 1/151-155}.
 
-
-## Tentang Perjanjian Hari-hari Terpilih (Al-Raheeq Al-Mukhtum, hlm. 60)
-Nektar yang tersegel ini dianggap sebagai salah satu 'aliansi' yang menjadi musuhan oleh Zubaidi yang tertindas ketika ia dipenjara [[person/al-as-ibn-wail|Al-As bin Wael]] dan mereka adalah Abd al-Dar, Makhzum, Juhm, Sahm Uday, dan mereka tidak peduli padanya, jadi itulah alasannya [[event/hilf-al-fudul|Hilf al-Fudul]] Yang dipegang oleh Banu Hashim, Banu Al-Muttalib, Asad, Zahra, dan Taym {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.
+## Among the allies at Hilf al-Fudul (al-Raheeq al-Makhtum, p. 60)
+Al-Raheeq al-Makhtum counts this clan among the "allies" against whom a man of Zubayd (al-Zubaydi) sought redress when [[person/al-as-ibn-wail|al-As ibn Wa'il]] withheld his right. They were Abd al-Dar, Makhzum, Jumah, Sahm and Adi, and they paid him no heed. That was the cause of [[event/hilf-al-fudul|the Pact of al-Fudul]], which Banu Hashim, Banu al-Muttalib, Asad, Zuhra and Taym formed {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.
 
 ## For Sprouts
-Banu Makhzum, cabang Quraisy, memiliki garis keturunan 'Makhzum bin Yaqza bin Murrah bin Ka'b'; Ibn Ishaq menempatkan mereka di urutan pertama dalam daftar para emigran Abyssinia.
+Banu Makhzum, a clan of Quraysh by their line 'Makhzum ibn Yaqza ibn Murra ibn Ka'b'; Ibn Ishaq brings them in the lists of the Abyssinia emigrants.
 
 ## For Explorers
-Banu Makhzum ibn Yaqza ibn Murrah ibn Ka'b adalah cabang dari Quraisy; Ibn Ishaq menempatkan mereka di urutan pertama dalam daftar emigran Abyssinia, dan di antaranya terdapat Hibar ibn Sufyan, Abdullah ibn Sufyan al-Makhzumi, dan Hisham ibn Abi Hudhayfah dari semua emigran Abyssinia lainnya.
+Banu Makhzum ibn Yaqza ibn Murra ibn Ka'b, a clan of Quraysh; Ibn Ishaq brings them by their line in the lists of the Abyssinia emigrants, counting among them in that chapter Habbar ibn Sufyan, Abdullah ibn Sufyan al-Makhzumi and Hisham ibn Abi Hudhayfa of the rest of the emigrants.
 
 ## For Scholars
-Banu Makhzum bin Yaqza bin Murrah bin Ka'b adalah cabang dari Quraisy; Ibn Ishaq mencantumkan cabang ini dalam daftar migran Abyssinia berdasarkan garis keturunan sebagai "Makhzum bin Yaqza bin Murrah bin Ka'b." Di antara mereka di bagian ini adalah Hibar bin Sufyan, Abdullah bin Sufyan Al-Makhzumi, dan Hisham bin Abi Hudhayfah dari para emigran Abyssinia lainnya.
+Banu Makhzum ibn Yaqza ibn Murra ibn Ka'b, a clan of Quraysh; Ibn Ishaq brings this clan in the lists of the Abyssinia emigrants by its line 'Makhzum ibn Yaqza ibn Murra ibn Ka'b', counting of it in that chapter Habbar ibn Sufyan, Abdullah ibn Sufyan al-Makhzumi and Hisham ibn Abi Hudhayfa among the rest of the emigrants.

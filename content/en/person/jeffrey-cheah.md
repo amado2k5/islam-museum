@@ -2,21 +2,20 @@
 id: person/jeffrey-cheah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jeffrey-cheah.md}
+translators: []
 ---
 
 ## Summary
 
-Geoffrey Chiah (lahir 1945) adalah seorang pengusaha Malaysia keturunan Tionghoa, Haka, pendiri dan ketua Sunway Group. Dari sebuah perusahaan kecil pertambangan timah, ia membangun salah satu konglomerat terbesar di Malaysia dan kota terintegrasi modelnya, Sunway City, menjadikan pendidikan sebagai bidang sekundernya melalui Sunway University, kampus Monash Malaysia, dan Geoffrey Chiah Foundation {cite:wikipedia-jeffrey-cheah-en} {cite:wikidata-jeffrey-cheah}.
+Jeffrey Cheah (born 1945) is a Malaysian entrepreneur of Hakka Chinese descent, founder and chairman of the Sunway Group, who built from a small tin-mining company one of Malaysia's largest conglomerates and its model integrated township, Sunway City, and made education his second estate through Sunway University, the Monash University Malaysia campus and the Jeffrey Cheah Foundation {cite:wikipedia-jeffrey-cheah-en} {cite:wikidata-jeffrey-cheah}.
 
-## Kehidupannya
+## Life
 
-Chiah lahir pada tahun 1945 di Busing, sebuah kota kecil dekat Ipoh di Negara Bagian Perak, sebagai putra sulung keluarga Haka, yang ayahnya adalah pedagang karet dan herbal Cina; ia belajar akuntansi di Footscray Institute of Technology di Melbourne dan kembali ke Malaysia pada tahun 1969 untuk bekerja sebagai akuntan di perusahaan perakitan mobil. Pada tahun 1974, ia mendirikan Sungai Way—yang kemudian menjadi Sunway—dengan modal 100.000 ringgit dalam pertambangan timah, dan dari fondasi itu, ia membangun kerajaan grup tersebut di bidang properti, kesehatan, perhotelan, dan pendidikan {cite:wikipedia-jeffrey-cheah-en} {cite:wikipedia-jeffrey-cheah-ms}.
+Cheah was born in 1945 at Pusing, a small town near Ipoh in Perak, the eldest child of a Hakka family whose father traded rubber and Chinese herbs; he studied accounting at the Footscray Institute of Technology in Melbourne and returned to Malaysia in 1969 to work as an accountant with a motor assembly company. In 1974 he founded the Sungai Way Group — the future Sunway — with RM100,000 of capital in tin mining, and from that base built the group's property, healthcare, hospitality and education empire {cite:wikipedia-jeffrey-cheah-en} {cite:wikipedia-jeffrey-cheah-ms}.
 
-## Karya-karyanya
+## Work
 
-Karya paling terkenal Chiah meliputi Sunway City di Selangor, sebuah kota terintegrasi penuh dengan tempat tinggal, universitas, pusat medis, pusat perbelanjaan, dan taman hiburan yang dibangun di lahan pertambangan. Ia mendirikan Sunway College pada tahun 1987, dan Monash University berpartisipasi dalam pembukaan kampus Malaysianya pada tahun 1998. Sunway University naik peringkat; sejak 2018, Geoffrey Chiah Foundation telah memberikan sekitar $39 juta dalam bentuk hibah dan kegiatan pendidikan. Chiah memegang gelar Malaysia Tan Sri dan Datu Sri dan diangkat pada tahun 2023 sebagai Honorary Commander Knight of the Order of the British Empire {cite:wikipedia-jeffrey-cheah-en} {cite:wikipedia-jeffrey-cheah-ms}. Tidak ada teks yang dibaca yang menyebutkan agama Cheyah sendiri — keanggotaan kehormatannya di Kamar Dagang Melayu Kuala Lumpur adalah sesuatu yang dicintai, bukan sertifikat — sehingga catatan agamanya tidak diketahui {cite:wikipedia-jeffrey-cheah-en} {cite:wikidata-jeffrey-cheah}.
+Cheah's signature work is Sunway City in Selangor, an integrated township of housing, universities, a medical centre, malls and theme parks built from the mining land. He founded Sunway College in 1987, partnered with Monash University to open its Malaysian campus in 1998, and saw Sunway University rise in the rankings; his Jeffrey Cheah Foundation has given almost US$39 million to scholarships and educational causes since 2018. He holds the Malaysian titles Tan Sri and Dato' Seri and was appointed an honorary Knight Commander of the Order of the British Empire (KBE) in 2023 {cite:wikipedia-jeffrey-cheah-en} {cite:wikipedia-jeffrey-cheah-ms}. No text read names a faith for Cheah himself — his honorary membership of the Kuala Lumpur Malay Chamber of Commerce is an affiliation, not an attestation — so his faith is recorded as unknown {cite:wikipedia-jeffrey-cheah-en} {cite:wikidata-jeffrey-cheah}.
 
 ## Sources
 

@@ -1,19 +1,19 @@
 ---
 id: concept/haqin
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/haqin.md}
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/haqin.md}
 ---
 
-## Ringkasan
+## Summary
 
-Suntikan melindungi urin, tupai melindungi kotoran, dan angin melindunginya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6724}
+The injector is the one who protects the urine, the squirrel is the one who protects the dirt, and the one who protects the wind. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6724}
 
-## Aturan wajib terkait doa
+## Obligatory Rules about Prayer
 
-Menurut mazhab Maliki, Shafi'i, dan Hanbali, doa menyemprot dan menyemprot tidak disukai untuk penyucian, sedangkan menurut doa Hanafi, doa dianggap tidak disukai karena dilarang dan harus dihentikan menurut mereka kecuali waktunya telah lewat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6725}
+The prayer of the one who sprays and the one who sprays is disliked according to the Maliki, Shafi'i, and Hanbalis as a dislike of purification, while according to the Hanafi prayer, the prayer is considered disliked because it is forbidden, and must be cut according to them unless the time has passed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6725}
 
-## Pengadilan Hakim dan Mufti Fatwa
+## Judges' Courts and Mufti Fatwas
 
-Hakim enggan mengeluarkan keputusan, dan mufti mengeluarkan fatwa ketika dia menjadi pembebas atau penembak jitu; jika mereka memutuskan dengan benar, keputusan mereka ditegakkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6726}
+It is disliked by judges to issue decisions, and the mufti issues fatwas when they become the editor or sharpshooter; if they decide correctly, their decision is carried out. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6726}

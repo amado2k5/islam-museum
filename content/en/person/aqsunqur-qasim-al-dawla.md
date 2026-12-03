@@ -2,13 +2,12 @@
 id: person/aqsunqur-qasim-al-dawla
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/aqsunqur-qasim-al-dawla.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Aksanqur, Qasim al-Dawla, pangeran Sultan Malik Shah atas Aleppo, adalah kakek dari Nur al-Din al-Adil. Ia ditaati setelah kematian Malik Shah karena anak-anaknya masih kecil. Kemudian [[person/tutush|Totosh]] Ia merebut kendali Aleppo, pasukannya menjadi kuat, dan Tutush menemuinya hanya beberapa liga dari Aleppo. {cite:tarikh-ibn-khaldun-ibar}
+Aqsunqur, Qasim al-Dawla, the amir of Sultan Malik Shah over Aleppo, and the grandfather of Nur al-Din al-Adil. He gave obedience after the death of Malik Shah, because his sons were young. Then [[person/tutush|Tutush]] took the rule of Aleppo, and his men grew strong, and Tutush met him a few leagues from Aleppo. {cite:tarikh-ibn-khaldun-ibar}
 
-Aksankur dikalahkan dan dijadikan tawanan, dan Tutuş membunuhnya dengan dingin. Rekan-rekannya membalasnya dengan membunuhnya di Rai pada tahun 488 H. {cite:tarikh-ibn-khaldun-ibar}
+Aqsunqur was defeated and brought as a captive, and Tutush killed him in cold blood. His companions avenged him by killing Tutush at al-Rayy in 488 AH. {cite:tarikh-ibn-khaldun-ibar}
 
-## Catatan untuk Peneliti
-- Tahun kematiannya diperkirakan sekitar 480 H, yang masih diperdebatkan dan memerlukan sumber tambahan.
+## Notes for researchers
+- The estimated year of his death is about 480 AH, and it is disputed; it needs an additional source.

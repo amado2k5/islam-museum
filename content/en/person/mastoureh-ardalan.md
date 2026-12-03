@@ -2,26 +2,25 @@
 id: person/mastoureh-ardalan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mastoureh-ardalan.md}
+translators: []
 ---
 
-# Mastura Ardalan
+# Mastoureh Ardalan
 
-Mah Sharaf Khanum Mastureh Ardalan (1805–1847/1848), dikenal dengan judul sastra Mastureh, adalah seorang penyair dan sejarawan Kurdi dari Sanandaj, yang dianggap sebagai sejarawan perempuan pertama di Iran. {cite:wikipedia-mastoureh-ardalan-fa}
+Mah Sharaf Khanom Mastoureh Ardalan (1805–1847/48), known by her pen name Mastoureh, was a Kurdish poet and historian of Sanandaj, counted the first woman historian of Iran. {cite:wikipedia-mastoureh-ardalan-en}
 
 ## Life
 
-Ia lahir di Sanandaj pada tahun 1805 dalam keluarga Qadri yang terdiri dari para bangsawan, belajar bahasa Kurdi, Arab, dan Persia di bawah bimbingan ayahnya serta mempelajari sejarah dan puisi. Ia menikah dengan Khosrow Khan Ardalan, gubernur Emirat Ardlan; setelah kematiannya dan pemerintahan Qajar atas emirat tersebut, ia diasingkan bersama keluarganya ke Sulaymaniyah di Emirat Baban, di mana baik artikel Inggris maupun Persia menyebutkan kematiannya — pada 21 Desember 1847 (30 Azar 1226 SH) sesuai tanggal artikel Persia, dan pada tahun 1848 menurut artikel Inggris. {cite:wikipedia-mastoureh-ardalan-fa}{cite:wikipedia-mastoureh-ardalan-en}
+She was born in Sanandaj in 1805 into the Qadiri family of court officials and was taught Kurdish, Arabic and Persian under her father's supervision, studying history and poetry. She married Khasraw Khan Ardalan, the wali of the Ardalan principality; after his death and the Qajar takeover of the principality she was exiled with her family to Sulaymaniyah in the Baban principality, where the English and Persian articles place her death — on 30 Azar 1226 SH (21 December 1847) by the Persian article's dating, in the year 1848 by the English article's. {cite:wikipedia-mastoureh-ardalan-en}{cite:wikipedia-mastoureh-ardalan-fa}
 
-## Karya-karyanya
+## Works
 
-Bukunya 'Sejarah Ardalan' adalah sejarah dinasti penguasa Ardalan, dan diwannya menyimpan sekitar dua ribu bait dari dua puluh ribu yang dikatakan telah ditulis. Risalahnya 'Kepercayaan Tersembunyi' (Syariah) adalah risalah tentang ajaran dan Syariah. Di Sanandaj, sebuah patung berdiri untuknya, sepanjang empat setengah meter. {cite:wikipedia-mastoureh-ardalan-fa}
+Her Chronicle of the House of Ardalan is a dynastic history of the Ardalan rulers. Her Divan preserves some 2,000 verses of the 20,000 she is said to have written, and her Aqa'id (the Shar'iyyat) is a treatise on belief and religious law. A 4.5-metre statue of her stands in Sanandaj. {cite:wikipedia-mastoureh-ardalan-en}
 
-## Memiliki
+## Affiliation
 
-Artikel Persia menggambarkan tesisnya ditulis dalam mazhab Syafi dalam Islam Sunni, sementara studi sastra Iran yang ketat menggambarkannya sebagai penyair Syiah yang puisinya memuji Imam Hussein dan para imam; satu-satunya nilai agama menurut Wikidata adalah 'Islam' secara umum. Karena kedua tradisi independen ini bertentangan dan tidak ada yang menguntungkan, catatan afiliasinya tidak diketahui, meskipun kedua bacaan tersebut tercatat dalam catatannya. {cite:wikipedia-mastoureh-ardalan-fa}{cite:wikidata-mastoureh-ardalan}
+The Persian article describes her own creed treatise as written in the Sunni Shafi'i school, while a peer-reviewed Iranian literary study calls her a Shiite poet whose verse mourns Imam Husayn and praises the Imams; Wikidata's only religion value for her is the generic Islam. Because the independent traditions conflict and neither reading is corroborated, her affiliation is recorded as unknown, with both readings preserved in her record. {cite:wikipedia-mastoureh-ardalan-fa}{cite:wikidata-mastoureh-ardalan}
 
 ## Sources
 
-Artikel ini didasarkan pada catatan sumber yang dikutip dalam catatan sumber museum (data/sumber/). Fakta hanya disebutkan sebagai sumber yang dikutip; jika sumber tidak disebutkan, artikel tetap diam.
+This entry is built from the cited source records in the museum's source registry (data/source/). Facts are stated only as the cited sources give them; where a source is silent, the entry is silent.

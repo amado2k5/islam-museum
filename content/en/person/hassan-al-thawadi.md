@@ -2,21 +2,20 @@
 id: person/hassan-al-thawadi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hassan-al-thawadi.md}
+translators: []
 ---
 
 ## Summary
 
-Hassan Al-Thawadi (lahir 1978) adalah seorang pengacara Qatar yang pernah menjabat sebagai Sekretaris Jenderal Komite Tertinggi untuk Delivery & Legacy, badan yang memberikan penghargaan Piala Dunia 2022 di Qatar. Ia lulus dari bidang hukum dari University of Sheffield dan memimpin upaya Qatar untuk menjadi tuan rumah dan menyelenggarakan Piala Dunia. Ia adalah tokoh paling menonjol di Qatar dalam menanggapi kritik terkait hak-hak pekerja dan tuduhan korupsi terkait tawaran menjadi tuan rumah, yang ia bantah. {cite:wikipedia-hassan-al-thawadi-en} {cite:wikidata-hassan-al-thawadi}
+Hassan Al Thawadi (born 1978) is a Qatari lawyer who was Secretary General of the Supreme Committee for Delivery and Legacy, the body that delivered the 2022 FIFA World Cup in Qatar. A law graduate of the University of Sheffield, he led Qatar's bid and tournament delivery and was the country's most prominent public voice in answering criticism over workers' rights and the bid-corruption allegations, which he denied. {cite:wikipedia-hassan-al-thawadi-en} {cite:wikidata-hassan-al-thawadi}
 
 ## Life
 
-Nama lengkap Al-Thawadi diberikan dalam bentuk Hassan Abdullah H. R. Al-Thawadi. {cite:wikipedia-hassan-al-thawadi-en} Ia adalah putra seorang diplomat Qatar, dan adik laki-lakinya Ali Al-Thawadi juga merupakan diplomat yang pernah menjadi anggota Dewan Komite Piala Dunia Qatar. {cite:wikipedia-hassan-al-thawadi-en} Pada tahun 1998, ia meraih gelar lanjutan dalam Studi Umum dan Filsafat dari John Leggott College, kemudian lulus hukum dari University of Sheffield. {cite:wikipedia-hassan-al-thawadi-en} Ia fasih berbahasa Spanyol, Prancis, Inggris, dan Arab, serta merupakan penggemar klub Prancis Olympique Lyonnais. {cite:wikipedia-hassan-al-thawadi-en}
+Al-Thawadi's full name is given as Hassan Abdulla H.R. Al-Thawadi. {cite:wikipedia-hassan-al-thawadi-en} He is the son of a Qatari diplomat, and his younger brother Ali al-Thawadi is also a diplomat who sat on the board of Qatar's World Cup committee. {cite:wikipedia-hassan-al-thawadi-en} He took A-Levels in General Studies and Philosophy at John Leggott College in 1998 and then graduated in law from the University of Sheffield. {cite:wikipedia-hassan-al-thawadi-en} He speaks Spanish, French, English and Arabic, and is a supporter of the French club Olympique Lyonnais. {cite:wikipedia-hassan-al-thawadi-en}
 
 ## Work
 
-Al-Thawadi diangkat sebagai Sekretaris Jenderal Komite Tertinggi untuk Pengiriman & Warisan, penyelenggara lokal Piala Dunia 2022, dan atas nama Qatar, ia menghadapi pengawasan selama satu dekade dalam turnamen tersebut. {cite:wikipedia-hassan-al-thawadi-en} Ia terpilih oleh majalah World Soccer sebagai salah satu tokoh tahun 2022, dan ia duduk di dewan badan nasional semi-publik, termasuk Katara Hospitality. {cite:wikipedia-hassan-al-thawadi-en} Kasusnya disertai tuduhan korupsi: Fedra Al-Majid, mantan pejabat media yang terlibat dalam kasus pembawa acara, mengklaim bahwa tiga pejabat sepak bola Afrika masing-masing ditawari 2,3 juta euro untuk suara mereka dalam sebuah pertemuan pada Januari 2010 — dia mengatakan uang itu ditujukan untuk asosiasi mereka; dia kemudian menarik klaimnya, dan Al-Thawadi membantah tuduhan tersebut, menggambarkannya sebagai palsu. Tuduhan tersebut muncul kembali dalam serial dokumenter Netflix "FIFA Encove" dan disiarkan di sini sesuai laporan sumber. {cite:wikipedia-hassan-al-thawadi-en}
+Al-Thawadi was appointed Secretary General of the Supreme Committee for Delivery and Legacy, the local organising body for the 2022 FIFA World Cup, and fronted Qatar's case through a decade of scrutiny of the tournament. {cite:wikipedia-hassan-al-thawadi-en} He was recognised as one of World Soccer magazine's 2022 People of the Year, and he holds board positions in Qatari semi-public bodies, including Katara Hospitality. {cite:wikipedia-hassan-al-thawadi-en} The bid he led was dogged by allegations: Phaedra Almajid, a former media officer for the bid, alleged that three African football officials had been offered €2.3 million each for their votes at a meeting in January 2010 — money she said was intended for their federations; she later retracted her claims, and Al-Thawadi denied the allegations, calling them false. The claims resurfaced in the Netflix documentary series 'FIFA Uncovered', and the controversy is presented here as the sources present it. {cite:wikipedia-hassan-al-thawadi-en}
 
 ## Sources
 

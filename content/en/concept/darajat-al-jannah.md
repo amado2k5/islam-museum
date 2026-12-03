@@ -2,12 +2,11 @@
 id: concept/darajat-al-jannah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/darajat-al-jannah.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
 ## Overview
-Derajat Surga adalah tingkatan di mana umatnya berbeda dalam iman dan perbuatan yang mereka utus; yang tertinggi adalah Surga, dan di bawahnya adalah taman Eden, Al-Ma'wah, kekekalan, dan kebahagiaan. Allah berkata: "Lihatlah bagaimana Kami telah memilih beberapa dari mereka daripada yang lain — dan bahwa akhirat semakin besar dalam keteraturan." {cite:tanzil-quran}.
+The degrees of Paradise are ranks in which its people differ by the faith and works they sent ahead; the highest is al-Firdaws, below it the gardens of 'Adn, al-Ma'wa, al-Khuld and al-Na'im. God says «see how We have favoured some of them over others — and the Hereafter is greater in degrees and greater in preferment» {cite:tanzil-quran}.
 
-## Per tahun
-Dalam Sahih al-Muslim, dari Abu Sa'id al-Khudri, Nabi berkata: "Umat Surga akan memandang orang-orang di kamar-kamar di atas mereka seperti mereka melihat bintang bersinar yang mundur di cakrawala, timur atau barat, untuk unggul di antara mereka." Mereka bertanya: Apakah ini tempat tinggal para nabi yang tidak dapat dijangkau oleh orang lain? Dia berkata: "Tidak—oleh Tuhan, yang ada di tanganku: orang-orang yang percaya kepada Allah dan memberi dengan setia kepada para rasul." {cite:sahih-muslim}.
+## In the Sunnah
+In Sahih Muslim, from Abu Sa'id al-Khudri, the Prophet said: «The people of Paradise will look up at the people of the chambers above them as they look at a brilliant star receding on the horizon, east or west, for the preferment between them.» They asked: are those the dwellings of the prophets that none else reaches? He said: «No — by Him in whose hand is my soul: men who believed in God and gave credence to the messengers» {cite:sahih-muslim}.

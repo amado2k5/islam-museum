@@ -2,37 +2,34 @@
 id: person/al-nasai
 lang: fr
 source_lang: en
-translation_of: ar@25131b42d5a0d80c7fefb9860650c3311326f3d1
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-08
-  source: content/en/person/al-nasai.md and localized fields from data/person/al-nasai.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-nasai.md}
 ---
-## Présentation
-Ahmad ibn Shu'ayb ibn Ali ibn Sinan ibn Bahr al-Nasa'i, le muhaddith de la Nasa dans le Khurasan et auteur du Sunan compté parmi les six livres {cite:sunan-al-nasai} {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. Voir [[work/sunan-al-nasai|Sunan al-Nasa'i]].
+## Vue d'ensemble
+Ahmad ibn Shu'ayb ibn Ali ibn Sinan ibn Bahr al-Nasa'i, érudit des hadiths en sciences féminines au Khorasan et auteur du « Sonan » mentionné dans ces six livres {cite:sunan-al-nasai} {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. voir [[work/sunan-al-nasai|Sunan al-Nasa'i]].
 
-## Sa vie
-Né à la Nasa en 215/830, avec 214 également rapporté {cite:tazkirat-al-huffaz j.2 p. 617} {cite:wafayat-ayan i p. 26-27}. Il se rendit à Qutayba ibn Sa'id à quinze ans et y resta un an et deux mois, puis entendit une foule de cheikhs après 240/854 à Khurasan, en Irak, al-Sham, en Égypte, le Hijaz et la Jazira, se rendant à Marw et Nichapour {cite:tarikh-islam-dhahabi p. 106}.
+## Sa biographie
+Il est né à Bansa en 215, et certains disent qu'il avait entre 14 et 200 ans {cite:tazkirat-al-huffaz j.2 p. 617} {cite:wafayat-ayan i p. 26-27}. Il se rendit à Qutaybah ibn Sa'id à l'âge de quinze ans, séjourna avec lui pendant un an et deux mois, puis apprit des nouvelles de plusieurs cheikhs après le 240e siècle au Khorasan, en Irak, au Levant, en Égypte, au Hijaz et à Jazira, puis se rendit à Marw et Nishapur {cite:tarikh-islam-dhahabi p. 106}.
 
-Il s'est installé en Égypte à Zuqaq al-Qanadil, où les gens ont transmis de lui et ses œuvres se sont répandus ; il a fait campagne avec l'émir d'Égypte, et al-Daraqutni l'appelle le plus savant des shaykhs égyptiens de son âge en droit, les hadiths et les narrateurs {cite:tarikh-islam-dhahabi p. 106, p. 108-109} {cite:wafayat-ayan i p. 26}.
+Il vivait en Égypte, dans l'allée Al-Qanadayel, où les gens apprenaient de lui et où ses écrits s'y répandirent. Il mena campagne aux côtés de l'émir d'Égypte, et il était le plus érudit parmi les cheikhs d'Égypte de son époque, ainsi que le plus compétent en hadith et narrateur selon al-Daraqutni {cite:tarikh-islam-dhahabi p. 106, p. 108-109} {cite:wafayat-ayan i p. 26}.
 
-## Sa dernière année
-Il a quitté l'Égypte à dhou al-qi‘da 302 pour Damas, après avoir composé les Khasa'is sur les vertus d'Ali ibn Abi Talib ; demandé les vertus de Mu'awiya il a refusé, a été frappé à l'aine jusqu'à ce qu'il soit transporté de la mosquée, et porté à al-Ramla {cite:tarikh-islam-dhahabi p. 109} {cite:tazkirat-al-huffaz j.2 p. 618}. Il est mort lundi 13 Safar 303/915, ou – sur un autre rapport – à La Mecque, enterré entre al-Safa et al-Marwa à chaabane de cette année {cite:tarikh-islam-dhahabi p. 109} {cite:tazkirat-al-huffaz j.2 p. 620}.
+## Vie ultérieure
+Il quitta l'Égypte avec Dhu al-Qi'dah en 302 H en direction de Damas, et écrivit le « Livre Caractéristiques des vertus d'Ali ibn Abi Talib ». Dans ce livre, on lui demanda des vertus de Muawiyah, mais il refusa, si bien qu'il fut poignardé aux testicules, expulsé de la mosquée et emmené à Ramla {cite:tarikh-islam-dhahabi p. 109} {cite:tazkirat-al-huffaz j.2 p. 618}. Il mourut le lundi treizième de Safar, en l'an 303 H, et on dit qu'il fut enterré à La Mecque, entre Safa et Marwah dans Sha'ban, entre les deux. {cite:tarikh-islam-dhahabi p. 109} {cite:tazkirat-al-huffaz j.2 p. 620}.
 
-## Noms et dates dans l'Encyclopédie de l'Islam
-La deuxième édition de l'Encyclopédie de l'Islam donne son nom comme Abu Abd al-Rahman Ahmad ibn Ali ibn Shu'ayb ibn Bahr ibn Sinan, qui place Ali avant Shu'ayb dans la chaîne des ancêtres, contrairement à la forme donnée dans l'aperçu ci-dessus ; Il date de 215/830 à 303/915 {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. L'article remarque que très peu de choses sont connues à son sujet. Il dit avoir beaucoup voyagé pour entendre les traditions, s’être installé en Égypte et ensuite à Damas {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}.
+## Noms et histoire dans l'Encyclopédie islamique
+La deuxième édition de l'Encyclopédie de l'Islam mentionne son nom comme Abu Abdul Rahman Ahmad ibn Ali ibn Shu'ayb ibn Bahr ibn Sinan. Dans cette édition, Ali précède Shu'ayb dans la lignée ancestrale, contredisant la version mentionnée dans le résumé ci-dessus, et marque son existence de 215 H/830 AD à 303 H/915 AD. {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. L'article note que très peu de choses sont connues sur lui. L'article mentionne qu'il voyagea beaucoup pour écouter des hadiths, et qu'il s'installa en Égypte puis à Damas {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}.
 
-## Le récit de l'article sur sa mort
-L'article indique qu'il est mort à la suite des mauvais traitements qu'il a subis à Damas ou, selon d'autres, à Ramla, et il donne comme raison ses sentiments en faveur de [[person/ali-ibn-abi-talib|Ali]] et contre les [[polity/umayyad-caliphate|Omeyyades]] {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. Il ajoute qu'en raison de cette mort contre nature, il est appelé martyr et que son tombeau est à [[place/mecca|La Mecque]] {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. Les sources citées dans les sections précédentes de cette page encadrent l'occasion différemment, comme un refus de parler des vertus de Mu'awiya, et placent son enterrement différemment aussi ; le musée enregistre les comptes côte à côte et ne donne aucun verdict entre eux.
+## Article roman sur sa mort
+L'article indique qu'il est mort à la suite de mauvais traitements subis à Damas, ou Ramla, selon d'autres, la raison invoquée étant sa tendance à [[person/ali-ibn-abi-talib|Ali]] Et sa position est contre [[polity/umayyad-caliphate|Omeyyade]] {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. Il a ajouté qu'on l'appelait un martyr à cause de ce cadavre inhabituel, et que sa tombe se trouve dans [[place/mecca|La Mecque]] {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. Quant aux sources mentionnées dans la section précédente de cette page, l'opportunité est présentée d'une autre manière, à savoir son refus de mentionner les vertus de Muawiya et de mentionner son lieu d'inhumation d'une autre manière ; le musée relate ces histoires côte à côte sans juger entre les deux.
 
-## Son Sunan
-Selon l'article, sa collection de traditions est divisée en 51 chapitres, chacun divisé en sections appelées babs {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. Un espace considérable va aux traditions sur les devoirs cérémoniels du culte {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. Les chapitres sur ihbas, nuhl, rukba et umra, qui traitent des formes de legs et de donation, ne figurent dans aucune des autres collections canoniques, bien qu'une partie de leur matériel y figure sous d'autres rubriques {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. En revanche, l'article note que son livre n'a pas de chapitres sur l'eschatologie, tels que fitan et qiyama, sur le récit des vertus, telles que manaqib, ou sur le Coran {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023} {cite:encyclopaedia-of-islam-2 vol. 7 p. 1024}. Voir aussi [[concept/kutub-al-sitta|les six livres]].
+## Sunnah
+Selon l'article, son livre sur les hadiths est divisé en 51 livres, chacun ramifié en sections {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. Les discussions sur les actes de culte et les obligations rituelles occupent un espace important {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. Quant aux livres Al-Ihbas, Al-Nahl, Al-Ruqabi et Al-Umri, qui sont des formes de testaments et de dons, ils ne sont pas inclus dans d'autres collections approuvées, bien que certains de leurs documents apparaissent sous différents titres {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023}. Au contraire, l'article note que son livre ne contient pas de livre sur les épreuves et la résurrection liés à l'au-delà, ni ne mentionne des vertus telles que la vertu ou le Coran {cite:encyclopaedia-of-islam-2 vol. 7 p. 1023} {cite:encyclopaedia-of-islam-2 vol. 7 p. 1024}. Voir aussi [[concept/kutub-al-sitta|Six livres]].
 
-## Autres oeuvres
-L'article, suivant Sezgin et Brockelmann, mentionne neuf autres œuvres de lui, certaines existantes et d'autres connues seulement par des citations {cite:encyclopaedia-of-islam-2 vol. 7 p. 1024}. Ils comprennent un travail sur les vertus d'Ali, le Khasa'is, imprimé au Caire en 1308/1890-1, maintenant enregistré comme [[work/khasais-amir-al-muminin|Khasais d'Amir al-Mu'minin]] {cite:encyclopaedia-of-islam-2 vol. 7 p. 1024}. Ils comprennent également un travail sur les narrateurs faibles et peu fiables, le Du'afa' wa-l-matrukin, imprimé en 1323/1905-6, enregistré comme [[work/kitab-al-duafa-wa-al-matrukin|Kitab al-Du'afa' wa- l-Matrukin]] {cite:encyclopaedia-of-islam-2 vol. 7 p. 1024}. Deux autres titres sont nommés Tasmiyat fukaha' al-amsar et un Tafsir {cite:encyclopaedia-of-islam-2 vol. 7 p. 1024}.
+## Autres œuvres
+L'article mentionne, selon Sezkin et Brockelmann, neuf autres œuvres, dont certaines existent et d'autres ne sont connues qu'en les citant {cite:encyclopaedia-of-islam-2 vol. 7 p. 1024}. Parmi eux figure un livre sur les vertus d'Ali, Al-Khasais, imprimé au Caire en 1308 h / 1890-1891 ap. J.-C., et désormais enregistré sous ce nom [[work/khasais-amir-al-muminin|Caractéristiques du Commandeur des Fidèles]] {cite:encyclopaedia-of-islam-2 vol. 7 p. 1024}. Parmi eux figure un livre sur un narrateur faible et négligé, intitulé Les Faibles et les Gens de Gauche, imprimé en 1323 H / 1905-1906 AD, et enregistré sous ce nom [[work/kitab-al-duafa-wa-al-matrukin|Le Livre des Faibles et des Abandonnés]] {cite:encyclopaedia-of-islam-2 vol. 7 p. 1024}. Parmi les autres titres mentionnés figurent la désignation d'experts juridiques dans le domaine et leurs interprétations {cite:encyclopaedia-of-islam-2 vol. 7 p. 1024}.
 
 ## Œuvres dans le corpus OpenITI
-Le corpus OpenITI recense 23 œuvres sous l’identifiant d’auteur 0303Nasai, dont les suivantes : Aḥsan asānīd al-latī tarwī ʿan rasūl Allāh ; Asʾilaŧ li-al-Nasāʾī fī al-rijāl ; Camal Yawm Wa Layla ; Cishrat Nisa. {cite:openiti-corpus 0303Nasai}
+Le blog OpenITI de cet auteur sous l'ID 0303Nasai abrite 23 œuvres, dont : La chaîne de transmission la mieux narrée du Messager de Dieu, Questions pour les femmes sur les hommes, Œuvres du jour et de la nuit, Dix femmes {cite:openiti-corpus 0303Nasai}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il s'agit d'Abu Abdul Rahman Ahmad ibn Shu'ayb al-Khurasani al-Nasa'i, l'auteur du Sunan, un imam fiable et digne de confiance, né en 215 H, et le décrit comme l'un des océans de connaissance avec compréhension, précision, critique du narrateur et excellente composition. {cite:islamenc 108/10323}.

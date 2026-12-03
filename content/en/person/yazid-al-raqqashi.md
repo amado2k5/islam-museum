@@ -2,11 +2,10 @@
 id: person/yazid-al-raqqashi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazid-al-raqqashi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Yazid al-Raqashi, seorang utusan dan sahabat berkah, namanya dalam al-Mas'udi. Suatu malam, ia berbicara dengan Abu al-Abbas, yang memintanya menceritakan hal-hal terindah yang pernah ia dengar, dan ia memilih laporan tentang Banu Hashim. {cite:muruj-al-dhahab p. 257-261}.
+Yazid al-Raqqashi, a transmitter and boon-companion whose name appears in al-Mas'udi. One night he conversed with Abu al-Abbas, who told him to relate the most charming thing he had heard, and he chose a report about the Banu Hashim {cite:muruj-al-dhahab p. 257-261}.
 
 ## The story
-Ia menceritakan kisah seorang pria dari Tanukh yang tinggal di antara Banu Amir ibn Sa'. Abda dari suku itu mengejeknya dengan mengejek setiap suku yang ia klaim telah habis, hingga ia mengakui bahwa ia berasal dari Tanukh. Al-Bahlul ibn Al-Abbas meneruskan kisah itu dari Al-Haytham ibn Adi {cite:muruj-al-dhahab p. 257-261}.
+He told the story of a man of the Tanukh who came down among the Banu Amir ibn Sa'sa'a. A slave-girl of the tribe satirised him with a satire of every tribe he claimed kinship with, until he admitted that he was of the Tanukh. al-Buhlul ibn al-Abbas transmitted it from al-Haytham ibn Adi {cite:muruj-al-dhahab p. 257-261}.

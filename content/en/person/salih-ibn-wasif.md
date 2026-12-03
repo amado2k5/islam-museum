@@ -2,20 +2,18 @@
 id: person/salih-ibn-wasif
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salih-ibn-wasif.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
+## Overview
+[[person/salih-ibn-wasif|Salih ibn Wasif]], one of the military commanders in Samarra in the time of al-Mu'tazz. He had a part in the events that led to al-Mu'tazz's deposition, according to al-Tabari {cite:tabari-khayyat-part3 scan 438}.
 
-## Ringkasan
-[[person/salih-ibn-wasif|Saleh bin Waseef]] Ia adalah salah satu komandan militer di Samarra selama masa pemerintahan al-Mu'tazz, dan berperan dalam peristiwa yang menyebabkan pencopotan al-Mu'tazz, menurut al-Tabari {cite:tabari-khayyat-part3 مسح 438}.
+## In Samarra
+Salih and his companions said to al-Mu'tazz billah: "Write him a deposition", meaning a deposition of al-Mu'tazz himself {cite:tabari-khayyat-part3 scan 438}. Salih ibn Wasif was seated in the house, and he commissioned the beating of [[person/ahmad-ibn-israil|Ahmad ibn Israil]] and Abu Nuh Isa ibn Ibrahim {cite:tabari-khayyat-part3 scan 451}.
 
-## Di Samarra
-Salih dan para pengikutnya berkata kepada Al-Mu'tazz Billah: Tulislah surat khula, yang berarti surat dari khula al-Mu'tazz sendiri {cite:tabari-khayyat-part3 مسح 438}. Saleh bin Waseef duduk di rumah dan ditugaskan untuk memukul [[person/ahmad-ibn-israil|Ahmed bin Israel]] Dan Abu Nuh Isa bin Ibrahim {cite:tabari-khayyat-part3 مسح 451}.
+## Money and disorder
+The clients in the army of Musa learned of what Salih had extracted from the secretaries and from the property of al-Mu'tazz and al-Mutawakkil, and they rioted against those who stayed in Samarra {cite:tabari-khayyat-part3 scan 466}.
 
-## Uang dan Kerusuhan
-Para mantan prajurit Musa mencapai batas yang telah Saleh perjuangkan dari buku-buku dan perjuangan Al-Mu'tazz serta Al-Mutawakkil, sehingga mereka memberontak melawan penduduk Samarra {cite:tabari-khayyat-part3 مسح 466}.
-
-## Catatan untuk Peneliti
-- Artikel ini singkat karena sebagian besar laporan Saleh berada di halaman yang membingungkan dan tidak digunakan; misalnya, halaman 425, 446, dan 540 (yang berisi pernyataan yang tidak jelas dikaitkan dengannya).
-- Referensi dilakukan berdasarkan nomor halaman scan, bukan dengan penomoran cetak.
-- Tahun tidak disebutkan, karena tahun yang dicetak pada halaman yang dapat dibaca tidak jelas.
+## Notes for researchers
+- This entry is short because most of Salih's reports are on the blurred pages and have not been used. These include pages 425, 446 and 540, which contain sayings not clearly attributed to him.
+- The citations use the scan page number, not the printed numbering.
+- No years are given, because the printed year on the legible pages is not clear.

@@ -2,32 +2,31 @@
 id: person/hosni-mubarak
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hosni-mubarak.md}
+translators: []
 ---
 # Hosni Mubarak
 
-## Ringkasan
-Mohamed Hosni El-Sayed Mubarak (4 Mei 1928 – 25 Februari 2020) adalah seorang perwira dan politisi Mesir yang memerintah Mesir sebagai Presiden dari 14 Oktober 1981 hingga 11 Februari 2011, menjadikannya penguasa Mesir dengan masa jabatan terlama di zaman modern. Ia menjabat sebagai presiden setelah pembunuhan Presiden Anwar Sadat dan menjabat selama sekitar tiga puluh tahun hingga akhirnya digulingkan oleh revolusi 25 Januari 2011. {cite:wikipedia-hosni-mubarak-en} {cite:wikipedia-hosni-mubarak-ar}
+## Summary
+Muhammad Hosni El Sayed Mubarak (4 May 1928 – 25 February 2020) was an Egyptian officer and politician who ruled Egypt as president from 14 October 1981 to 11 February 2011, the longest-serving ruler of Egypt in the modern era. He took office after the assassination of President Anwar Sadat and remained for almost thirty years, until the revolution of 25 January 2011 forced him out. {cite:wikipedia-hosni-mubarak-en} {cite:wikipedia-hosni-mubarak-ar}
 
-## Kehidupan Awal dan Pendidikan Militer
-Mubarak lahir di Kafr Moselha di Gubernur Menoufia di Delta Nil pada 4 Mei 1928, dan menyelesaikan pendidikan menengahnya di Shebin El-Kom. Ia bergabung dengan Akademi Militer Mesir dan lulus pada tahun 1949, kemudian ke Angkatan Udara dan lulus pada tahun 1950. Ia bertugas sebagai pilot di Angkatan Udara dan naik pangkat hingga menjadi Komandan Angkatan Udara (1972–1975), dan dipromosikan menjadi Letnan Jenderal pada tahun 1973. {cite:wikipedia-hosni-mubarak-en}
+## Early life and military education
+Mubarak was born in Kafr el-Meselha in Monufia Governorate in the Nile Delta on 4 May 1928, and completed his secondary education in Shibin El Kom. He entered the Egyptian Military Academy and graduated in 1949, then the Air Force Academy, graduating in 1950, and served as an air force pilot, rising to become commander of the air force (1972–75) and being promoted to air chief marshal in 1973. {cite:wikipedia-hosni-mubarak-en}
 
-## Wakil Presiden lalu Presiden
-Presiden Anwar Sadat mengangkat Mubarak sebagai Wakil Presiden pada 16 April 1975. Ketika Sadat dibunuh pada 6 Oktober 1981, Ketua Majelis Rakyat, Sophie Abu Talib, sementara menjabat sebagai presiden, kemudian Mubarak menjabat presiden pada 14 Oktober 1981 setelah referendum, dan menjabat perdana menteri hingga 1982. Selama masa jabatannya, Mesir mempertahankan perjanjian damai dengan Israel, kembali ke Liga Arab, dan memindahkan markasnya kembali ke Kairo. Mesir berpartisipasi dalam Koalisi Internasional untuk Pembebasan Kuwait pada tahun 1991. Mubarak juga menjabat sebagai Sekretaris Jenderal Gerakan Non-Blok (2009–2011). {cite:wikipedia-hosni-mubarak-en}
+## Vice president, then president
+President Anwar Sadat appointed Mubarak vice president on 16 April 1975. When Sadat was assassinated on 6 October 1981, the speaker of parliament, Sufi Abu Taleb, served as acting president, and Mubarak became president on 14 October 1981 after a referendum, combining the office with the premiership until 1982. Under him Egypt kept its peace treaty with Israel, returned to the Arab League, whose headquarters moved back to Cairo, and joined the international coalition that liberated Kuwait in 1991. Mubarak also served as secretary-general of the Non-Aligned Movement (2009–11). {cite:wikipedia-hosni-mubarak-en}
 
-## Ia memerintah selama sekitar tiga puluh tahun
-Mubarak memerintah di bawah undang-undang darurat hampir sepanjang masa jabatannya, terpilih secara berturut-turut melalui referendum, kemudian dalam pemilihan presiden pluralistik pertama pada 2005. Masanya menyaksikan reformasi ekonomi menuju privatisasi pada awal 1990-an dan awal 2000-an, dengan kesenjangan sosial yang semakin melebar. Pria bersenjata mencoba membunuhnya di Addis Ababa pada 1995, dan organisasi hak asasi manusia menuduh pemerintahnya melakukan penyiksaan sistematis di penjara dan kantor polisi, serta korupsi yang meluas; bagian kritik dalam artikel berbahasa Inggris mencantumkan tuduhan ini dalam citra rezimnya. {cite:wikipedia-hosni-mubarak-en}
+## Almost thirty years in power
+Mubarak ruled under emergency law for nearly his whole tenure, renewed through referendums and then, in 2005, Egypt's first multi-candidate presidential election. His era saw market reforms and privatization in the early 1990s and 2000s alongside a widening social gap. Militants tried to assassinate him in Addis Ababa in 1995 and failed. Rights organizations accused his government of systematic torture in prisons and police stations and of pervasive corruption; the English article's criticism section sets out these charges as part of the picture of his regime. {cite:wikipedia-hosni-mubarak-en}
 
-## Revolusi Januari 2011 dan Pengunduran Diri
-Pada 25 Januari 2011, protes besar-besaran meletus terhadap pemerintahan Mubarak yang berlangsung selama 18 hari. Pada 10 Februari, ia mengumumkan bahwa ia tidak akan mundur meskipun mendapat tekanan dari para pengunjuk rasa. Kemudian, pada 11 Februari, wakilnya Omar Suleiman mengumumkan pengunduran diri Mubarak dari jabatan presiden dan penyerahan kekuasaan kepada Dewan Tertinggi Angkatan Bersenjata. {cite:wikipedia-hosni-mubarak-en}
+## The January 2011 revolution and resignation
+On 25 January 2011 mass protests broke out against Mubarak's rule and lasted eighteen days. On 10 February he announced he would not step down despite the protesters' pressure; on 11 February his vice president Omar Suleiman announced that Mubarak had resigned the presidency and handed power to the Supreme Council of the Armed Forces. {cite:wikipedia-hosni-mubarak-en}
 
-## Persidangan, penahanan, dan pembebasan
-Persidangan Mubarak dimulai pada 3 Agustus 2011 atas tuduhan termasuk membunuh pengunjuk rasa dan korupsi. Ia dijatuhi hukuman penjara seumur hidup pada 2012, kemudian hukuman dibatalkan dan persidangan dilanjutkan. Putusan akhir dikeluarkan dalam kasus korupsi pada 2015. Ia dibebaskan dari tuduhan membunuh pengunjuk rasa dan dibebaskan pada Maret 2017, setelah itu ia kembali ke rumahnya di Heliopolis, Kairo. {cite:wikipedia-hosni-mubarak-en}
+## Trials, imprisonment and release
+Mubarak's trial opened on 3 August 2011 on charges including the killing of protesters and corruption. He was sentenced to life imprisonment in 2012; the verdict was overturned and a retrial ordered; a final corruption conviction came in 2015; and he was acquitted of the protester-killing charges and released in March 2017, returning to his home in Heliopolis, Cairo. {cite:wikipedia-hosni-mubarak-en}
 
-## Kematian dan Dampak
-Mubarak meninggal di rumah sakit militer di Kairo pada 25 Februari 2020, pada usia 91 tahun. Ia dimakamkan dengan penghargaan militer penuh di Masjid Marsekal Lapangan Tantawi di Kairo Timur, dan dimakamkan di sebuah pemakaman di Heliopolis. Artikel berbahasa Inggris tersebut mengisahkan pemerintahannya sebagai rezim otoriter berdasarkan keadaan darurat, kecurangan pemilu yang dikaitkan dengannya, dan penindasan oposisi, sekaligus mendokumentasikan stabilitas regional Mesir dan kesinambungan perjanjian damai selama masanya; museum mengaitkan keputusan sejarah ini dengan sumbernya dan tidak mengadopsinya. {cite:wikipedia-hosni-mubarak-en}
+## Death and legacy
+Mubarak died in a Cairo military hospital on 25 February 2020, aged 91. He was given a full-honour military funeral at the Tantawi Mosque in eastern Cairo and buried in a cemetery in Heliopolis. The English article characterizes his rule as an authoritarian system built on emergency law, alleged electoral fraud and the suppression of opposition, while also recording Egypt's regional stability and the continuity of the peace treaty under him; this museum attributes such historical judgements to their sources and does not adopt them. {cite:wikipedia-hosni-mubarak-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

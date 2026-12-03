@@ -2,12 +2,11 @@
 id: person/ibn-al-amshati-mahmud-ibn-ahmad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-amshati-mahmud-ibn-ahmad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Muzaffar al-Din Abu al-Thana' Mahmoud ibn Ahmad ibn al-Hasan ibn Ismail ibn Ya'qub, yang dikenal sebagai Ibn al-Amshati, adalah seorang ulama Hanafi dari Kairo. Ia tumbuh besar di Kairo dan menelusuri asal-usulnya ke Ayntab. {cite:mawsuat-a3lam-ulama-adaba p.343}
+## Overview
+Muzaffar al-Din Abu al-Thana' Mahmud ibn Ahmad ibn al-Hasan ibn Isma'il ibn Ya'qub, known as Ibn al-Amshati, a Hanafi scholar of Cairo. He grew up in Cairo, and his family origin is traced to Ayntab. {cite:mawsuat-a3lam-ulama-adaba p.343}
 
-## Sejarahnya
-Ensiklopedia menyebutkan bahwa ia lahir pada tahun 815 H (1412 M) dan meninggal pada 902 H (1496 M). {cite:mawsuat-a3lam-ulama-adaba p.343} Tanggal-tanggal ini berasal dari satu sumber, jadi mereka membutuhkan sumber tambahan.
+## Dates
+The encyclopaedia says he was born in 815 AH (1412 CE) and died in 902 AH (1496 CE). {cite:mawsuat-a3lam-ulama-adaba p.343} These dates come from a single source, so they need an additional source.

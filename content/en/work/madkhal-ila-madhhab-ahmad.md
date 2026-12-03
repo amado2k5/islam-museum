@@ -2,12 +2,11 @@
 id: work/madkhal-ila-madhhab-ahmad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/madkhal-ila-madhhab-ahmad.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/ibn-badran|Ibn Badran]] Ia menulisnya sebagai draf di Damaskus pada tahun 1338 AH dan diterbitkan secara anumerta {cite:madkhal-ibn-badran-turki p. 13}. Buku ini mencakup pengantar dan delapan belas risalah yang membahas kredo yang diwariskan dari Imam Ahmad, alasan memilih mazhab, prinsip-prinsip dalam menentukan cabang, metode para pendampingnya, prinsip yurisprudensi, terminologi, buku-buku terkenalnya, serta pembagian yurisprudensi di antara para sahabatnya {cite:madkhal-ibn-badran-turki p. 14} {cite:madkhal-ibn-badran-turki p. 47}.
+## Summary
+[[person/ibn-badran|Ibn Badran]] wrote it as a draft in Damascus in 1338 AH, and it was published after his death {cite:madkhal-ibn-badran-turki p. 13}. It comprises an introduction and eighteen treatises covering the doctrines transmitted from Imam Ahmad, the reason for choosing the madhhab, its principles in deriving branches, his companions' method, its juristic principles, its terminology, its famous books, and the divisions of fiqh among his companions {cite:madkhal-ibn-badran-turki p. 14} {cite:madkhal-ibn-badran-turki p. 47}.
 
-## Edisi ini bergantung pada
-Edisi yang digunakan adalah edisi kedua, yang telah diperbaiki, diperkenalkan, dan diberi anotasi oleh Dr. Abdullah bin Abdul Mohsen Al-Turki, diterbitkan oleh Ma'asat Al-Risala di Beirut pada tahun 1401 H / 1981 M {cite:madkhal-ibn-badran-turki p. 2} {cite:madkhal-ibn-badran-turki p. 4}.
+## The edition relied on
+The edition relied on is the second, corrected, introduced and annotated by Dr Abdullah ibn Abd al-Muhsin al-Turki, published by Mu'assasat al-Risala in Beirut in 1401 AH / 1981 CE {cite:madkhal-ibn-badran-turki p. 2} {cite:madkhal-ibn-badran-turki p. 4}.

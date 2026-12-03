@@ -2,27 +2,26 @@
 id: person/syed-amjad-ali
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/syed-amjad-ali.md}
+translators: []
 ---
-## Ringkasan
-Syed Amjad Ali (5 Juli 1907 – 5 Maret 1997) adalah seorang pegawai negeri dan politisi Pakistan dari pemerintahan Inggris Raj. Ia menjabat sebagai duta besar Pakistan untuk Amerika Serikat dari tahun 1953 hingga 1955, sebagai Menteri Keuangan ketiga dari tahun 1956 hingga 1958, dan sebagai perwakilan tetap di Perserikatan Bangsa-Bangsa dari tahun 1964 hingga 1967. Ia tidak memiliki artikel di Wikipedia bahasa Arab; ia menulis presentasi ini dari artikel berbahasa Inggris, artikel Urdu, dan elemen Wikidata. {cite:wikipedia-syed-amjad-ali-en} {cite:wikipedia-syed-amjad-ali-ur} {cite:wikidata-syed-amjad-ali}
+## Summary
+Syed Amjad Ali (5 July 1907 – 5 March 1997) was a Pakistani civil servant and politician of the British Raj era. He served as Pakistan's ambassador to the United States from 1953 to 1955, as its third minister of finance from 1956 to 1958, and as its permanent representative to the United Nations from 1964 to 1967. No Arabic Wikipedia article exists for him; this account is written from the English and Urdu articles and the Wikidata item. {cite:wikipedia-syed-amjad-ali-en} {cite:wikipedia-syed-amjad-ali-ur} {cite:wikidata-syed-amjad-ali}
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir di Lahore, putra sulung Sir Syed Maratib Ali, seorang pedagang Muslim terkemuka di Punjab; Syed Babur Ali dan Syed Wajid Ali adalah adik-adiknya. Artikel berbahasa Inggris memuat versi lain tanggal lahirnya dalam catatan editorial internal: 7 Mei, sebagaimana tertulis dalam dokumen perjalanannya ke Washington; tanggal yang digunakan di sini adalah 5 Juli 1907, yang disetujui oleh artikel berbahasa Inggris, Urdu, dan Wikidata. Ia dididik di Biara Santa Agnes Loretto di Lucknow, kemudian di Islamic Secondary School dan Government College di Lahore. Setelah meraih gelar sarjana pada tahun 1927, ia pergi ke London untuk belajar hukum di Middle Temple, di mana ia menjabat sebagai sekretaris kehormatan delegasi Muslim pada Konferensi Meja Bundar pertama tahun 1930–31, dan untuk delegasi India pada konferensi kedua akhir tahun 1931. {cite:wikipedia-syed-amjad-ali-en} {cite:wikipedia-syed-amjad-ali-ur}
+## Early life and education
+He was born at Lahore, the eldest son of Sir Syed Maratib Ali, a prominent Muslim businessman in the Punjab; Syed Babar Ali and Syed Wajid Ali were his younger brothers. The English article's own editorial note preserves a variant of his birth date, 7 May, as it was written on his travel document to Washington; the date followed here is 5 July 1907, which the article, the Urdu article and Wikidata all give. He was educated at the St. Agnes Loreto Convent in Lucknow, then at the Muslim High School and Government College in Lahore. After taking his B.A. in 1927 he went to London for legal studies at the Middle Temple, where he served as honorary secretary of the Muslim delegations at the first Round Table Conference in 1930–31 and for the Indian delegation at the second Round Table Conference at the end of 1931. {cite:wikipedia-syed-amjad-ali-en} {cite:wikipedia-syed-amjad-ali-ur}
 
-## Perjalanan sebelum kemerdekaan
-Ia kembali ke tanah kelahirannya dan bekerja di perusahaan ayahnya, A. M. Wazir Ali, yang mencakup pabrik perakitan mobil Ford di Karachi. Ia diangkat menjadi perwira dengan pangkat Kekaisaran Inggris pada tahun 1936 dan sebagai companion of the Order of the Indian Empire pada tahun 1944. Pada tahun-tahun akhir pemerintahan Inggris, ia bekerja erat dengan Fazl Hussain dan Sikandar Hayat Khan, yang dalam artikel tersebut digambarkan sebagai raksasa politik Punjab sebelum pemisahan. Ia duduk di Majelis Legislatif Punjab dari tahun 1937 hingga 1945 dan di Majelis Konstituante India pada tahun 1946. {cite:wikipedia-syed-amjad-ali-en}
+## Career before independence
+He returned home and worked for his father's company, A. & M. Wazir Ali, which included a Ford Motor Company assembly plant in Karachi. He was appointed an OBE in the 1936 Birthday Honours and a CIE in the 1944 Birthday Honours. In the last years of British rule he worked closely with Fazl-i-Hussain and Sikandar Hayat Khan, described in the article as two giants of pre-partition Punjab politics, while sitting in the Punjab Legislative Assembly from 1937 to 1945 and in the Constituent Assembly of India in 1946. {cite:wikipedia-syed-amjad-ali-en}
 
-## Pawai Setelah Kemerdekaan
-Setelah kemerdekaan, ia menjabat sebagai duta besar Pakistan untuk Amerika Serikat (1953–1955), sebagai Menteri Keuangan (1956–1958, dalam pemerintahan Hussain Shahid Suhrawardy, Ibrahim Ismail Chaundrighar, dan Feroz Khan Noon), serta sebagai perwakilan tetap Pakistan untuk Perserikatan Bangsa-Bangsa (1964–1967). Obituari The New York Times yang dikutip dalam artikel tersebut menyatakan bahwa ia termasuk di antara mereka yang bekerja untuk memastikan Pakistan mendapatkan pengakuan dalam urusan global. {cite:wikipedia-syed-amjad-ali-en}
+## Career after independence
+After independence he served as Pakistan's ambassador to the United States (1953–1955), as minister of finance (1956–1958, under prime ministers Huseyn Shaheed Suhrawardy, I. I. Chundrigar and Feroz Khan Noon), and as Pakistan's permanent representative to the United Nations (1964–1967). The New York Times obituary that the article cites said of him that he was among those who worked to gain Pakistan a place of recognition in world affairs. {cite:wikipedia-syed-amjad-ali-en}
 
-## Publikasi
-Di antara bukunya, seperti yang disebutkan dalam artikel: 'Perserikatan Bangsa-Bangsa dan Saya: 1950–1993,' 'Glimpses' (1992), otobiografinya, 'Prints and Fingerprints,' dan 'Professor Bashiruddin: The Last Professor from the Lahore School of Painters.' {cite:wikipedia-syed-amjad-ali-en} {cite:wikipedia-syed-amjad-ali-ur}
+## Books
+His books, as the articles list them, are: The United Nations and I: 1950–1993; Glimpses (1992), his autobiography; Prints & Imprints; and Ustad Bashir ud Din: the last master from Lahore School of Painters. {cite:wikipedia-syed-amjad-ali-en} {cite:wikipedia-syed-amjad-ali-ur}
 
 ## Death
-Ia meninggal di Lahore pada 5 Maret 1997, pada usia 89 tahun. {cite:wikipedia-syed-amjad-ali-en} {cite:wikidata-syed-amjad-ali}
+He died at Lahore on 5 March 1997, aged 89. {cite:wikipedia-syed-amjad-ali-en} {cite:wikidata-syed-amjad-ali}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

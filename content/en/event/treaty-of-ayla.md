@@ -2,18 +2,17 @@
 id: event/treaty-of-ayla
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/treaty-of-ayla.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Ketika Nabi tiba di Tabuk, Yohanes ibn Raba', penguasa Ayla, datang kepadanya, berdamai, dan membayar jizya; orang-orang Al-Jarbah dan Adhrawa datang dan membayar jizya, dan sebuah surat ditulis kepada mereka yang masih mereka miliki — dan kepada Yohanes serta umat Ayla, ia menulis surat keselamatan yang menjaga teks Ibn Ishaq. {cite:ibn-hisham-saqqa 4/169}
+## Summary
+When the Prophet reached Tabuk, Yuhanna ibn Ru'ba, lord of Ayla, came to him, made peace and paid the jizya; the people of Jarba' and Adhruh came and paid the jizya, and he wrote them a letter still in their hands — and to Yuhanna and the people of Ayla he wrote a letter of security whose text Ibn Ishaq preserves. {cite:ibn-hisham-saqqa 4/169}
 
 ## The account
-Ketika Nabi tiba di Tabuk, Yohanes ibn Rabba, tuan keluarga, datang kepadanya, berdamai dengan Nabi, dan membayar jizya kepadanya. {cite:ibn-hisham-saqqa 4/169}
+When the Prophet reached Tabuk, Yuhanna ibn Ru'ba, lord of Ayla, came to him, made peace with the Prophet and paid him the jizya. {cite:ibn-hisham-saqqa 4/169}
 
-Orang-orang Al-Jarbah dan Adhrawa datang dan membayar jizya kepadanya; menurut Ibn Ishaq, ia menulis surat kepada mereka. {cite:ibn-hisham-saqqa 4/169}
+The people of Jarba' and Adhruh came and paid him the jizya; he wrote them a letter, which is with them per Ibn Ishaq. {cite:ibn-hisham-saqqa 4/169}
 
-Kepada John putra Raba' dan rakyat Ela, ia menulis surat perlindungan — lihat [[work/covenant-of-ayla|Surat Rasul kepada Yohanes]]. {cite:ibn-hisham-saqqa 4/169}
+To Yuhanna ibn Ru'ba and the people of Ayla he wrote a letter of security — see [[work/covenant-of-ayla|the Messenger's letter to Yuhanna]]. {cite:ibn-hisham-saqqa 4/169}
 
 ## Markers of weakness and doubt
-- Teks tersebut tidak menyebutkan luasnya Giziyya (ukuran Giziyya) atau dasar perhitungannya; museum tidak menambahkan figur apa pun.
+- The text gives neither the amount of the jizya nor its basis of reckoning; the museum has added no figure.

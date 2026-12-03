@@ -2,8 +2,7 @@
 id: person/al-yildani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-yildani.md}
+translators: [ai]
 ---
 ## Overview
-Al-Hafiz Al-Yaldani (568–655 H); ia lahir di Bilda dari desa-desa Damaskus dan mencari hadits. Ia tumbuh besar dan bepergian, serta mendengar dari Ibn Kulaib dan Ibn Bush, belajar bersama mereka, dan menulis secara luas. Ia menyebutkan bahwa Nabi berkata kepadanya dalam mimpi, "Engkau adalah orang baik"; ia meninggal di desanya dan menjadi pengkhotbah pada tanggal delapan Rabi' al-Awwal {cite:shadharat-dhahab p. 277}.
+The hafiz of Yalda, a village of Damascus (568–655 AH); he took up hadith late, traveled, heard Ibn Kulayb, Ibn Bush and their tier and wrote much; he related that the Prophet told him in a dream "you are a good man." He died in his village, whose khatib he was, on the eighth of Rabi' I {cite:shadharat-dhahab p. 277}.

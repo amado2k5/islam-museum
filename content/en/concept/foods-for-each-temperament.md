@@ -2,14 +2,13 @@
 id: concept/foods-for-each-temperament
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/foods-for-each-temperament.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina secara singkat menjelaskan apa yang dibutuhkan setiap jenis campuran makanan: makanan suram, kelembapan dan kehangatan yang kuat, empedu yang melembapkan dan mendinginkan, makanan dingin panas dengan nutrisi yang minim dalam darahnya, dan makanan yang berlagak dengan nutrisi yang minim serta menghangatkan dan melemahkan {cite:canon-ibn-sina-print-v1 p.229}.
+## Summary
+Ibn Sina sets out in brief what each humoral type needs of food: the melancholic much moistening and a little warming, the bilious what moistens and cools, one whose blood is hot cold foods of little nourishment, and one whose blood is phlegmatic foods of little nourishment with warmth and attenuation {cite:canon-ibn-sina-print-v1 p.229}.
 
-## muram dan gugup
-Orang yang murung membutuhkan makanan yang sangat lembap dan tidak hangat; kuning membutuhkan sesuatu yang melembapkan dan mendinginkan {cite:canon-ibn-sina-print-v1 p.229}.
+## Melancholic and bilious
+The melancholic needs food that is much moistening and little warming; the bilious needs what moistens and cools {cite:canon-ibn-sina-print-v1 p.229}.
 
-## Darah panas, dengan darah yang dahim
-Mereka yang darahnya panas membutuhkan makanan dingin dan kurang nutrisi; mereka yang darahnya dahak membutuhkan makanan rendah nutrisi yang membawa kehangatan dan pingsan. {cite:canon-ibn-sina-print-v1 p.229}.
+## Hot-blooded and phlegmatic-blooded
+One in whom the blood generated is hot needs cold foods of little nourishment; one in whom the blood generated is phlegmatic needs foods of little nourishment that carry warmth and attenuation {cite:canon-ibn-sina-print-v1 p.229}.

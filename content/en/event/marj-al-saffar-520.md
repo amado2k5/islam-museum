@@ -2,16 +2,15 @@
 id: event/marj-al-saffar-520
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/marj-al-saffar-520.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pertempuran Marj al-Safar terjadi pada akhir tahun 520 AH antara bangsa Franka dan Atabeg Taghtakin dari Damaskus. {cite:tarikh-ibn-khaldun-ibar}
+The battle of Marj al-Saffar took place at the end of 520 AH, between the Franks and Atabeg Tughtakin of Damascus. {cite:tarikh-ibn-khaldun-ibar}
 
 ## The battle
-Para raja dan pemimpin Franka berkumpul, berjalan ke Damaskus, dan mendirikan tenda di Padang Rumput Saffar. Teghtakin meminta bantuan Turkmen Diyarbakir dan meninggalkan putranya Buri untuk memimpin Damaskus. Ia kemudian jatuh dari kudanya, mengalahkan Muslim, dan dikejar oleh kavaleri Franka. {cite:tarikh-ibn-khaldun-ibar}
+The kings and commanders of the Franks gathered, marched to Damascus and camped at Marj al-Saffar. Tughtakin asked the Turkmen of Diyar Bakr for help, and left his son Buri in charge of Damascus. Then he was unhorsed, the Muslims were routed, and the Frankish cavalry pursued them. {cite:tarikh-ibn-khaldun-ibar}
 
-## Tamat
-Prajurit Turkmen bertahan kuat dalam pertempuran dan bertarung sampai mati; mereka membunuh tentara Franka dan menjarah kamp mereka. Kavaleri kembali dan mendapati kamp mereka tenggelam dalam penjarahan dan infanteri yang tewas. {cite:tarikh-ibn-khaldun-ibar}
+## The end
+The Turkmen foot soldiers held firm in the battle and fought to the death; they killed the Frankish foot soldiers and plundered their camp. The horsemen returned and found their camp plundered and their infantry dead. {cite:tarikh-ibn-khaldun-ibar}
 
-Sejarah Gregorian berasal dari kalender Hijriah.
+The Gregorian date is derived from the Hijri date.

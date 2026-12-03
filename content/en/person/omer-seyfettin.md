@@ -2,23 +2,22 @@
 id: person/omer-seyfettin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/omer-seyfettin.md}
+translators: []
 ---
 
-## Ringkasan
-Omar Saifuddin (11 Maret 1884 – 6 Maret 1920) adalah seorang penulis, perwira, dan guru Turki, lahir di Günen dan meninggal di Istanbul karena diabetes pada usia tiga puluh enam tahun. {cite:wikipedia-omer-seyfettin-en} {cite:wikipedia-omer-seyfettin-tr} Zia Kok Alp dan Ali Canip Yunit berpartisipasi dalam penerbitan majalah 'Keng Kılımler' (Pena Muda) pada tahun 1911 di Thessaloniki, yang menjadi titik awal gerakan sastra nasional dan program penyederhanaan bahasa Turki. {cite:wikipedia-omer-seyfettin-en} Ia dianggap sebagai salah satu pendiri cerita pendek Turki modern, dan karya-karyanya yang paling terkenal adalah 'Our Cave Companions,' 'Afroz Bey,' dan 'Yalınız Effe.' {cite:wikipedia-omer-seyfettin-en}
+## Summary
+Ömer Seyfettin (11 March 1884 – 6 March 1920) was a Turkish writer, officer and teacher, born at Gönen and died of diabetes at Istanbul, aged thirty-six. {cite:wikipedia-omer-seyfettin-en} {cite:wikipedia-omer-seyfettin-tr} With Ziya Gökalp and Ali Canip Yöntem he founded the magazine Genç Kalemler (Young Pens) at Salonica in 1911, the starting point of the national-literature movement and its programme of simplifying Turkish. {cite:wikipedia-omer-seyfettin-en} He is counted a founder of the modern Turkish short story; his best-known works are Ashâb-ı Kehfimiz, Efruz Bey and Yalnız Efe. {cite:wikipedia-omer-seyfettin-en}
 
-## Career
-Omar Saif al-Din lahir di Gunen dari seorang perwira, masuk akademi militer, dan lulus pada tahun 1903 sebagai letnan. Ia bertugas di perbatasan barat negara bagian, termasuk Kush Adasi. {cite:wikipedia-omer-seyfettin-en} Ia bergabung dengan tentara gerakan pada tahun 1909 dan mengajar di Izmir, kemudian dipanggil kembali dalam Perang Balkan Pertama, dikalahkan di Yanina pada Januari 1913, dan menghabiskan sekitar dua belas bulan sebagai tahanan di Yunani. {cite:wikipedia-omer-seyfettin-en} Ia keluar dari militer pada tahun 1914 dan belajar sastra di Istanbul, menjadi penulis utama dalam 'Turk Yurdu'. Ia menerbitkan sebagian besar ceritanya mulai tahun 1917 dan menulis di 'Büyük Gümül' pada tahun 1919–1920. {cite:wikipedia-omer-seyfettin-en} {cite:wikipedia-omer-seyfettin-tr} Ia dirawat di Rumah Sakit Heydar Pasha pada 23 Februari 1920, dan otopsi menunjukkan kondisi diabetes yang tidak terdiagnosis, yang menjadi penyebab kematiannya pada 6 Maret 1920. Jenazahnya dipindahkan pada tahun 1939 ke Pemakaman Zincirli Koyu. {cite:wikipedia-omer-seyfettin-tr}
+## Life and career
+Ömer Seyfettin was born at Gönen, the son of a military official, entered the Military Academy and graduated in 1903 as a lieutenant, serving on the empire's western borders including Kuşadası. {cite:wikipedia-omer-seyfettin-en} He served with the Action Army in 1909 and taught at İzmir, was recalled in the First Balkan War, was defeated at Yanina in January 1913 and spent about twelve months as a prisoner of war in Greece. {cite:wikipedia-omer-seyfettin-en} He left the army in 1914, taught literature at Istanbul and became chief author of Türk Yurdu, published most of his stories from 1917, and wrote for Büyük Mecmua in 1919–1920. {cite:wikipedia-omer-seyfettin-en} {cite:wikipedia-omer-seyfettin-tr} He was hospitalised at Haydarpaşa on 23 February 1920; an autopsy found undiagnosed diabetes, the cause of his death on 6 March 1920, and his remains were moved to Zincirlikuyu Cemetery in 1939. {cite:wikipedia-omer-seyfettin-tr}
 
-## Karya
-Di antara novel pendeknya adalah 'Our Cave Companions' (1918), 'Afroz Bey' (1919), dan 'Yaliniz Afeh' (1919). Di antara kumpulan ceritanya adalah 'Harem' (1918), 'Yuksk Öçler' (1922), 'Kızli Ma'bad' (1923), dan 'Beyaz Lalla' (1938). {cite:wikipedia-omer-seyfettin-en} Ia menulis puisi-puisi Turanian antara tahun 1914 dan 1917, dan strategi narasinya—sebuah peristiwa yang membangkitkan tokoh utamanya dan mengubah sikapnya—tetap menjadi pengaruh abadi dalam penceritaan Turki. {cite:wikipedia-omer-seyfettin-en}
+## Works
+His short novels include Ashâb-ı Kehfimiz (1918), Efruz Bey (1919) and Yalnız Efe (1919), and his story collections include Harem (1918), Yüksek Ökçeler (1922), Gizli Mabed (1923) and Beyaz Lale (1938). {cite:wikipedia-omer-seyfettin-en} He wrote Turanist poems between 1914 and 1917, and his narrative strategy — an event that wakes his hero and changes his stance — left a lasting mark on the Turkish story. {cite:wikipedia-omer-seyfettin-en}
 
-## Posisi dan Kritik
-Bagian ini dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
+## Positions and criticism
+This section is read as a presentation of positions reported from the sources, not as a verdict of the museum.
 
-Namanya terkait dengan gerakan sastra nasionalis dan program "Bahasa Baru," yang menyerukan penyederhanaan bahasa Turki dan mendekatkannya dengan bahasa lisan, yaitu sikap sastra dan nasionalis yang tidak mencerminkan doktrin agama penulisnya. {cite:wikipedia-omer-seyfettin-en} Tidak ada sumber yang menyebutkan doktrinnya sendiri: kolom agama dalam infobox artikel Arab kosong, artikel bahasa Inggris dan Turki tidak memiliki kolom agama, dan Wikipedia terbatas pada entri umum "Islam," sehingga doktrinnya tetap tidak disebutkan dalam catatan ini. {cite:wikipedia-omer-seyfettin-ar} {cite:wikidata-omer-seyfettin}
+His name is bound to the national-literature movement and the "New Language" programme of simplifying Turkish towards the spoken tongue — literary and national positions that name no religious school for their holder. {cite:wikipedia-omer-seyfettin-en} No source names a school for the man himself: the Arabic article's infobox religion field is empty, the English and Turkish articles carry no religion field, and Wikidata gives only the generic value Islam, so his school is left unnamed in this entry. {cite:wikipedia-omer-seyfettin-ar} {cite:wikidata-omer-seyfettin}
 
-## Referensi
-- Artikel Wikipedia dalam bahasa Inggris, Turki, dan Arab tentang Omar Saif al-Din, serta elemen Wikidata Q297504. {cite:wikipedia-omer-seyfettin-en} {cite:wikipedia-omer-seyfettin-tr} {cite:wikipedia-omer-seyfettin-ar} {cite:wikidata-omer-seyfettin}
+## References
+- The English, Turkish and Arabic Wikipedia articles on Ömer Seyfettin, and Wikidata item Q297504. {cite:wikipedia-omer-seyfettin-en} {cite:wikipedia-omer-seyfettin-tr} {cite:wikipedia-omer-seyfettin-ar} {cite:wikidata-omer-seyfettin}

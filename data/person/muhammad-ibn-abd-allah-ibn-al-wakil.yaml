@@ -4,6 +4,9 @@ label: { ar: "ابن الوكيل ⁦(محمد بن عبد الله، ت 738 ه�
 names:
   - { kind: full, lang: ar, value: "محمد بن عبد الله بن عمر بن مكي بن عبد الصمد الأموي الدمشقي" }
   - { kind: nisba, lang: ar, value: "ابن الوكيل" }
+  - { kind: laqab, lang: ar, value: "زين الدين" }
+  - { kind: alternate, lang: ar, value: "ابن المرحل" }
+  - { kind: nisba, lang: ar, value: "العثماني" }
 gender: male
 roles: [jurist]
 traditions: [sunni]
@@ -16,8 +19,7 @@ summary:
   tr: "Muhammed ibn Abdullah ibn Ömer ibn Makki ibn Abdül-Samad, Ebu Abdullah el-Umawi el-Dimashqi, İbn el-Vekil olarak bilinir, fıkıh ve onun prensipleri konusunda bilgili bir Şafii hukukçu ve usuliydi. Kahire'de İbn Dakık el-Eid'den, Şam'da ise Şerafeddin el-Fazari, İshaq el-Nahhas ve amcası Sadr el-Din'den eğitim aldı. Meşhed el-Hüseyin'de eğitim gördü, Şam'da vali yardımcısı olarak görev yaptı ve el-Nasir tarafından Levant el-Baraniyya'sını öğretmek üzere atandı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8832} biyografi başlığına göre 738 Hicri'de öldü. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8832}"
   id: "Muhammad ibn Abdullah ibn Umar ibn Makki ibn Abd al-Samad, Abu Abdullah al-Umawi al-Dimashqi, dikenal sebagai Ibn al-Wakil, adalah seorang ahli hukum dan usuli Shafi'i yang berpengetahuan tentang hukum dan prinsip-prinsipnya. Ia belajar di Kairo dari Ibn Daqiq al-'Eid, dan di Damaskus dari Sharaf al-Din al-Fazari, Ishaq al-Nahhas, dan pamannya Sadr al-Din. Ia belajar di Mashhad al-Husayn, menjabat sebagai wakil gubernur di Damaskus, dan ditunjuk oleh al-Nasir untuk mengajar al-Baraniyya Levantine. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 hlm.8832} meninggal pada tahun 738 H menurut judul biografi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 hlm.8832}"
 wings: [people]
-sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
-provenance: { layer: own-research, source: "الموسوعة الفقهية الكويتية، نسخة نور بوك، ملحق تراجم الفقهاء للجزء الثاني والعشرين، ص 8832 من المسح", generated_by: "Claude (Haiku 5.5)", model: "claude-haiku-5-5", run: "mawsua-w05-batch45" }
+sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Claude Haiku 5.5; appendix of volume 22 p.8832 (birth date not given in the heading; the death date is from the heading only)" }
 occupations:
   - job: job/faqih
@@ -25,5 +27,14 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
+died: { edtf: "1338", hijri: "0738", calendar: gregorian, precision: year, status: tradition, note: "The heading of the Kuwaiti Encyclopaedia gives 738 AH; al-Zirikli prints 738 AH = 1338 CE.", sources: [source/al-aalam] }
 relations:
-  - { type: lived_in, target: place/damascus, confidence: low, note: "Association inferred from the nisba 'الدمشقي'; specific birthplace or residence is not individually documented.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - { type: born_in, target: place/damascus, sources: [source/al-aalam] }
+  - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
+  - { type: traveled_to, target: place/cairo, sources: [source/al-aalam, source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+provenance:
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 6 p. 234 (entry read in the OpenITI/Shamela text); Mawsuat al-Fiqh al-Kuwaitiyya p. 8832"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49

@@ -2,15 +2,14 @@
 id: person/waki-ibn-hassan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/waki-ibn-hassan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Waki' ibn Hasan al-Tamimi, dari Banu al-Ghana' ibn al-Yarbu' ibn al-Nadthala, disebutkan oleh al-Baldhuri dalam Futuh al-Buldan {cite:futuh-buldan-maarif-1407}.
+Waki' ibn Hassan al-Tamimi, of the Banu Ghudana ibn Yarbu' ibn Handhala, mentioned by al-Baladhuri in Futuh al-Buldan {cite:futuh-buldan-maarif-1407}.
 
-## Melawan Qutaiba
-Al-Baldhari menceritakan bahwa Al-Hudayn ibn al-Mundhir merekomendasikannya kepada rakyat Khurasan untuk melawan Qutaibah. Ia mengira hanya dirinya yang mampu menangani masalah itu karena ia adalah seorang Badui yang keras dan taat pada sukunya, dan bahwa Qutaibah membunuh putra-putra Atham yang sedang mencari darah mereka {cite:futuh-buldan-maarif-1407}.
+## Against Qutayba
+al-Baladhuri reports that al-Hudayn ibn al-Mundhir recommended him to the people of Khurasan to fight Qutayba. He thought that he alone could manage the matter, because he was a rough Bedouin whom his tribe obeyed, and Qutayba had killed the Banu al-Ahtham, whose blood they were seeking {cite:futuh-buldan-maarif-1407}.
 
-Dia menyerahkan tangannya dan mereka bersumpah setia kepadanya. Utusan antara dia dan mereka adalah Hayyan, seorang agen Mistal {cite:futuh-buldan-maarif-1407}.
+He gave them his hand and they pledged allegiance to him. The envoy between him and them was Hayyan, client of Mustasal {cite:futuh-buldan-maarif-1407}.
 
-Timnya membutuhkan sumber tambahan.
+His end needs an additional source.

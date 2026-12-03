@@ -2,18 +2,17 @@
 id: concept/dimagh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dimagh.md}
+translators: [ai]
 ---
 
-## Seleksi dan Temperamen
-Yang terbaik adalah otak burung, terutama burung gunung; di antara hewan berkaki empat, otak unta adalah otak anak sapi {cite:canon-ibn-sina-print-v1 p.436}. Temperamen: Sejuk dan lembap {cite:canon-ibn-sina-print-v1 p.437}.
+## Selection and temperament
+The best are bird brains, especially those of mountain birds; among four-footed animals, the camel's brain and then the calf's {cite:canon-ibn-sina-print-v1 p.436}. Temperament: cold and moist {cite:canon-ibn-sina-print-v1 p.437}.
 
-## Kata kerja dan Properti
-Menghasilkan dahak tebal dan kebingungan {cite:canon-ibn-sina-print-v1 p.437}.
+## Actions
+It generates phlegm and thick humours {cite:canon-ibn-sina-print-v1 p.437}.
 
 ## Uses by organ
-Kepala: otak ayam membantu mimisan pada membran; Otak unta, dikeringkan dan diberi cuka anggur, membantu mengobati epilepsi {cite:canon-ibn-sina-print-v1 p.437}.
-Makanan: mengandung pencernaan berat, menyebabkan mual, mengurangi nafsu makan, harus dikonsumsi dengan rempah-rempah, dan menempel pada lambung {cite:canon-ibn-sina-print-v1 p.437}.
-Organ keluaran: Pelembutan perut; otak bebek adalah salah satu pengobatan pembengkakan anus {cite:canon-ibn-sina-print-v1 p.437}.
-Racun: Otak bermanfaat untuk racun saat mabuk dan untuk gigitan hewan saat dikonsumsi {cite:canon-ibn-sina-print-v1 p.437}.
+Head: the chicken brain helps a membrane nosebleed; a camel brain, dried and given with wine vinegar, helps epilepsy {cite:canon-ibn-sina-print-v1 p.437}.
+Food: it is heavy in digestion, causes nausea, dulls appetite, must be eaten with spices, and clings to the stomach {cite:canon-ibn-sina-print-v1 p.437}.
+Excretory organs: it softens the belly; duck brain is among the remedies for swellings of the anus {cite:canon-ibn-sina-print-v1 p.437}.
+Poisons: brains are good for poisons drunk and for animal bites when eaten {cite:canon-ibn-sina-print-v1 p.437}.

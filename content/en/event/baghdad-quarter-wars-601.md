@@ -2,16 +2,15 @@
 id: event/baghdad-quarter-wars-601
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/baghdad-quarter-wars-601.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ibn al-Athir menceritakan dalam "Al-Kumail" bahwa perselisihan itu meletus di lingkungan [[place/baghdad|Baghdad]] Pada tahun 601 H, selama Sha'ban dan Ramadan. {cite:kamil-ibn-al-athir p. 297-298}
+Ibn al-Athir, in "al-Kamil", relates that strife broke out in the quarters of [[place/baghdad|Baghdad]] in 601 AH, in Sha'ban and Ramadan. {cite:kamil-ibn-al-athir p. 297-298}
 
-## Konflik
-Pada tanggal tujuh belas Sha'ban, pertempuran pecah antara penduduk Bab al-Azaj dan masyarakat Mamuniya. Penduduk Bab al-Azaj membunuh seorang pria dan mencoba membawa jenazahnya, tetapi penduduk Mamuniyah menghalanginya. Banyak yang terluka dan beberapa tewas. {cite:kamil-ibn-al-athir p. 297-298}
+## The strife
+On the 17th of Sha'ban fighting broke out between the people of Bab al-Azaj and the people of al-Ma'mūniyya. The people of Bab al-Azaj had killed a man and wanted to carry his body around, and the people of al-Ma'mūniyya prevented them. Many were wounded and a number killed. {cite:kamil-ibn-al-athir p. 297-298}
 
-Pada tanggal 20 Sha'ban, terjadi perselisihan antara masyarakat Qatfta dan Al-Qariyah karena alasan yang sama. Pada tanggal 9 Ramadan, penduduk Pasar Sultan dan warga Al-Ja'fariya bertengkar di pemakaman Al-Ja'fariyah. {cite:kamil-ibn-al-athir p. 297-298}
+On the 20th of Sha'ban strife broke out between the people of Qatufta and of al-Qarya for a similar reason. On the 9th of Ramadan the people of the Sultan's market and the people of al-Ja'fariyya quarrelled and fought in the cemetery of al-Ja'fariyya. {cite:kamil-ibn-al-athir p. 297-298}
 
-## Menjaga ketertiban
-Saat konflik semakin memanas, Diwan menunjuk seorang Amir senior dari kalangan Mamluk di khalifah dengan satu detasemen. Ia berkeliaran di kota, membunuh tersangka, dan menenangkan rakyat. {cite:kamil-ibn-al-athir p. 297-298}
+## Keeping order
+As the strife multiplied, the diwan appointed a senior amir from among the caliph's mamluks with a company. He went round the city and killed those who were suspected, and the people calmed down. {cite:kamil-ibn-al-athir p. 297-298}

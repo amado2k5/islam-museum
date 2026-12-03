@@ -2,18 +2,24 @@
 id: work/hobson-guide-islamic-pottery-near-east
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/hobson-guide-islamic-pottery-near-east.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/hobson-guide-islamic-pottery-near-east-1932 scan pp. 6, 8–10, 131, 133, 135"
+  translator_of: content/ar/work/hobson-guide-islamic-pottery-near-east.md
 ---
-## Ringkasan
-"Panduan Keramik Islam di Timur Dekat" adalah sebuah buku kecil yang diterbitkan oleh British Museum pada tahun 1932 atas perintah para pengurus, ditulis oleh R. L. Hobson, penjaga Departemen Keramik dan Etnografi, dengan 40 panel dan 73 foto. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 6} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 9}
+## Summary
+*A Guide to the Islamic Pottery of the Near East* was issued by the British Museum in 1932 by order of the Trustees, written by R. L. Hobson, Keeper of the Department of Ceramics and Ethnography, with 40 plates and 73 illustrations. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 6} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 9}
 
-## Grup
-Hobson menyebutkan bahwa koleksi Timur Dekat dimulai oleh Sir Wollaston Franks, dan bahwa koleksi Henderson tahun 1878 akan menambahkan banyak keramik Persia dan Turki akhir. Koleksi ini mencapai tingkat yang sangat tinggi dalam keramik Turki, dan dokumen terpentingnya adalah lampu Masjid Omar (Kubah Batu) di Yerusalem, bertanggal 956 H. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 8} Ia mengatakan belum memungkinkan untuk mengklasifikasikan material berdasarkan pabrik, sehingga mereka disusun kira-kira dalam tiga periode. Meskipun sebagian besar tembikar dari periode awal ditemukan di reruntuhan kota, retakan yang terdokumentasi sangat penting. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 8}
+## The collection
+Hobson says the Near Eastern collection was begun by Sir Wollaston Franks, that the Henderson Bequest of 1878 added much later Persian and Turkish material, that in Turkish wares the collection reaches an exceptionally high standard, and that its chief document is the lamp from the Mosque of Omar (the Dome of the Rock) in Jerusalem dated 956 AH. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 8} He says the material cannot yet be grouped by factories, so he arranges it tentatively in three periods, and that most early pottery has been recovered in fragments from ruined cities, so that fragments from authenticated finds matter especially. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 8}
 
-## Putrinya
-Periode pertama (622–1200 M): Samarra, Brahmanabad, Mesir, Ray, Raqqa, Samarkand, keramik beralur, porselen tanpa lapisan; Periode kedua (1200–1400 M): Rayy, Ramin, Sultanabad, Mesir; Periode ketiga (mulai 1400 M): Keramik Persia Akhir, keramik 'Gambirun', Kobachi, keramik Turki, Kutahya, ubin, dan tanda-tanda. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 10}
+## Structure
+Period I (622–1200): Samarra, Brahminabad, Egypt, Rhages (Rayy), Raqqa, Samarkand, sgraffiato ware, unglazed pottery; Period II (1200–1400): Rhages, Veramin, Sultanabad, Egypt; Period III (from 1400): late Persian pottery, "Gombroon" ware, Kubachi, Turkish pottery, Kutahya, tiles, and marks. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 10}
 
-## Keramik Ottoman
-Hobson berpendapat bahwa nama "Rhodes" berasal dari karya yang ditemukan di Landus Broadus, dan nama "keramik Damascu" tetap ada hingga V. Martin meragukannya pada tahun 1909, menyimpulkan bahwa tiga jenis tembikar Turki kemungkinan besar dibuat di İznik, dan nama yang paling benar adalah semuanya "Turki." {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 133} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 135}
+## Ottoman pottery
+Hobson argues that the name "Rhodian" arose from pieces found at Lindos on Rhodes and that "Damascus ware" went unchallenged until F. Martin questioned it in 1909; he concludes that all three groups of Turkish ware were probably made at Iznik and that it is safest to call them all "Turkish". {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 133} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 135}

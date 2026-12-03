@@ -1,13 +1,12 @@
 ---
-id: event/al-qasim-ibn-ahmad-moves-to-banu-rabia-after-warwar-in-rabi-ii-325-ah
+id: "event/al-qasim-ibn-ahmad-moves-to-banu-rabia-after-warwar-in-rabi-ii-325-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-qasim-ibn-ahmad-moves-to-banu-rabia-after-warwar-in-rabi-ii-325-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Al-Qasim bin Ahmad meninggalkan perang pada Rabu malam, tiga hari sebelum berakhirnya Rabi' al-Thani 325 H, dan tiba di tanah Banu Rabi'ah. Ia kemudian kembali ke medan perang.
+Al-Qasim ibn Ahmad leaves Warwar on the night of Wednesday, three days before the end of Rabi II 325 AH, and reaches the land of Banu Rabi'a. He later returns to Warwar.
 
 ## Detail
-Buku tersebut menyatakan bahwa al-Qasim meninggalkan Warwar pada malam hari, pada hari Rabu, tiga hari sebelum akhir Rabi' al-Thani pada tahun yang sama, dan tiba di tanah Banu Rabi'ah. Ia kemudian kembali ke Warwar pada hari Kamis, dua hari sebelum akhir bulan, dan terus berpindah antara Warwar dan tanah Banu Rabi'ah. Deskripsi spesifik dalam buku tentang bagaimana ia pergi tidak diulang di sini. Hari-hari dalam minggu dan tanggal-tanggal dicetak.
+The book says al-Qasim left Warwar at night, on Wednesday three days before the end of Rabi II of the same year, and reached the land of Banu Rabi'a. He then came back to Warwar on Thursday, two days before the end of the month, and kept going between Warwar and the land of Banu Rabi'a. The book's own description of the manner of his leaving is not repeated here. Weekdays and dates are as printed.

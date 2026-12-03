@@ -2,13 +2,12 @@
 id: work/fasl-al-maqal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fasl-al-maqal.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-"Bab Komunikasi Antara Kebijaksanaan dan Syariah" adalah risalah cetak karya Ibn Rushd, yang dimasukkan al-Zarkali sebagai salah satu karyanya yang memperjelas hubungan antara kebijaksanaan dan Syariah. {cite:al-aalam p. 849}
+## Summary
+Fasl al-Maqal fima Bayna al-Hikma wa-l-Shari'a min al-Ittisal — Ibn Rushd's printed treatise on the connection between philosophy and revealed law, counted by al-Zirikli among his works. {cite:al-aalam p. 849}
 
 ## Details
-Dalam biografi Ibn Rushd al-Andalusi (wafat 595 H) di Al-A'lam, ia menulis sekitar lima puluh buku, di antaranya adalah "Fasl al-Maqal fima bayn al-Hikmah wa al-Shari'ah min Ittisl—dicetak," yang merupakan salah satu buku cetaknya yang beredar di kalangan pembaca pada masa al-Zarkali. {cite:al-aalam p. 849}
+In his al-A'lam entry on Ibn Rushd al-Andalusi (d. 595 AH), al-Zirikli says he composed about fifty books, among them the printed Fasl al-Maqal on the accord of wisdom and the revealed law — one of the works circulating in print in al-Zirikli's own day. {cite:al-aalam p. 849}
 
-Judulnya cukup untuk menunjukkan niatnya: menggabungkan kebijaksanaan dan Syariah serta memperjelas kaitannya daripada kontradiksi, dalam lingkungan di mana perselisihan antara teoritikus, filsuf, dan penyalur berada di puncaknya. Kedekatan dalam indeks ini adalah "The Incoherence of Incoherence," "The Beginning of the Mujtahid," "Minhaj al-Adilla," dan karya-karya lain dari penulisnya, beberapa di antaranya diterjemahkan ke dalam bahasa Latin dan Ibrani. {cite:al-aalam p. 849}
+Its very title announces its aim: to join philosophy and the religious law and show their connectedness rather than their conflict, in a milieu where the quarrel between rational inquiry and transmitted scripture was at its sharpest. In the same list it keeps company with Tahafut al-Tahafut, Bidayat al-Mujtahid, Minhaj al-Adilla and other works of his, some of which were rendered into Latin and Hebrew. {cite:al-aalam p. 849}

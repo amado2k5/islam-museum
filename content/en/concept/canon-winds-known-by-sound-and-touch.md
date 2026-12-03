@@ -2,14 +2,13 @@
 id: concept/canon-winds-known-by-sound-and-touch
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-winds-known-by-sound-and-touch.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina melengkapi metode pemahaman angin melalui suara dan sentuhan, mengatakan bahwa perbedaan antara tiupan dan angin terletak pada cara bergerak, bukan pada esensi {cite:canon-ibn-sina-print-v1 p.166}.
+## Summary
+Ibn Sina completes the ways of knowing winds with sound and touch, and says the difference between a puffing and a wind lies in the manner of motion and not in substance {cite:canon-ibn-sina-print-v1 p.166}.
 
-## Suara
-Suara dapat berasal dari angin itu sendiri, seperti auman, atau seperti yang dirasakan di limpa ketika rasa sakitnya berasal dari angin dan menekannya; atau bisa terdengar saat ketukan, di mana perbedaan antara jenis tetesan perut seperti drum dan jenis tetesan air dibuat dengan memukul {cite:canon-ibn-sina-print-v1 p.166}.
+## Sounds
+The sounds may come from the winds themselves, such as rumbling, or as is felt in the spleen when its pain comes from wind and is pressed; or the sound may arise on percussion, as the drum-like and the water-skin kinds of abdominal dropsy are told apart by striking {cite:canon-ibn-sina-print-v1 p.166}.
 
-## Sentuh
-Sentuhan menunjukkan kemunculan tumor melalui ekspansi dengan kelengkungan, bukan karena aliran kelembapan atau kelembapan kental. Perbedaan antara meniup dan angin bukan pada esensinya, melainkan pada bentuk gerakan, stabilitas, dan gerakan {cite:canon-ibn-sina-print-v1 p.166}.
+## Touch
+Touch tells a puffing from a tumour by the stretching with a yielding that is not due to a flowing, fluctuating moisture or a sticky humour. The difference between a puffing and a wind is not in substance but in the form of motion, stillness and agitation {cite:canon-ibn-sina-print-v1 p.166}.

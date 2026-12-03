@@ -2,19 +2,18 @@
 id: event/abu-ubayd-iraq-campaign
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abu-ubayd-iraq-campaign.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Baladhuri menceritakan bahwa ketika ia menjadi penerus [[person/umar-ibn-al-khattab|usia]] wajah [[person/abu-ubayd-ibn-masud|Abu Ubaid bin Mas'ud al-Thaqafi]], Abu al-Mukhtar ibn Abi Ubaid, ke Irak pada tahun 1000. Dan dia menulis kepada [[person/al-muthanna-ibn-haritha|Al-Muthanna]] Dia memerintahkan Dia untuk menerima-Nya, mendengarkan, dan menaati-Nya. {cite:futuh-buldan-maarif-1407}
+## Overview
+al-Baladhuri reports that when [[person/umar-ibn-al-khattab|Umar]] became caliph, he sent [[person/abu-ubayd-ibn-masud|Abu Ubayd ibn Mas'ud al-Thaqafi]], Abu al-Mukhtar ibn Abi Ubayd, to Iraq with a thousand men. He wrote to [[person/al-muthanna-ibn-haritha|al-Muthanna]] ordering him to meet Abu Ubayd and to hear and obey him. {cite:futuh-buldan-maarif-1407}
 
-Dan dikirim bersamanya [[person/salit-ibn-qays|Sulayt bin Qais Al-Ansari]] Dia berkata kepadanya: Jika bukan karena tergesa-gesa dalam hidupmu, wali-mu adalah pengkhianat, tetapi perang hanyalah pelanggan jika orang yang layak untuk itu. {cite:futuh-buldan-maarif-1407}
+He sent with him [[person/salit-ibn-qays|Sulayt ibn Qays al-Ansari]], and said: "Were it not for the haste in you, I would have appointed you. But war is a rough business, and only a deliberate man is fit for it." {cite:futuh-buldan-maarif-1407}
 
-## Rute
-Abu Ubayd mendekati sekelompok orang Arab yang hanya mendorong mereka untuk bertempur dan meraih rampasan, sehingga ia ditemani oleh kerumunan besar. Ketika al-Mudhib sampai kepadanya, ia mengetahui bahwa Jaban al-Ajami bersembunyi di antara kelompok besar, sehingga ia menemuinya, mengalahkan kelompoknya, dan menangkap beberapa dari mereka. {cite:futuh-buldan-maarif-1407}
+## The march
+Abu Ubayd did not pass any group of Arabs without urging them toward jihad and booty, and a multitude joined him. When he reached al-Muthayyib, he was told that Jaban the Persian was at Tustar with a large force. He met him, defeated his force and took prisoners. {cite:futuh-buldan-maarif-1407}
 
-Kemudian ia tiba di Durna, di mana ia mengumpulkan orang Persia, dan mengalahkan mereka di Kaskar. Ia berbaris ke Galenus saat berada di Barosma, dan Ibn Al-Andarzghaz berdamai dengannya dengan bayaran empat dirham untuk setiap kepala, dengan syarat ia pergi. {cite:futuh-buldan-maarif-1407}
+He then came to Darna, where a Persian force was gathered, and routed them as far as Kaskar. He marched to al-Jalinus at Barusma, and Ibn al-Andarzghar made peace with him at four dirhams per head, on condition that he withdraw. {cite:futuh-buldan-maarif-1407}
 
-Al-Muthanna yang dikirim ke Zandord, di mana ia mengetahui bahwa mereka telah memberontak, sehingga ia berperang, menang, dan ditangkap. Urwah ibn Zaid mengirim kuda-kuda kepada Al-Zawabi, dan ia mendamaikannya dengan perjanjian serupa dengan Perjanjian Barusma. {cite:futuh-buldan-maarif-1407}
+al-Muthanna was sent to Zandurd and found that its people had broken their agreement. He fought them, won, and took captives. He sent Urwa ibn Zayd al-Khayl al-Ta'i to al-Zawabi, and its lord made peace on terms similar to those of Barusma. {cite:futuh-buldan-maarif-1407}
 
-Perlu sumber tambahan: Al-Tarikh al-Taqribi (kekhalifahan pertama Umar, tahun ke-13 H) diambil dari Al-Baladhuri saja, dan transformasinya diturunkan. Laporan ini terkait dengan [[place/al-hira|Kebingungan]].
+Needs an additional source: the approximate date (the early caliphate of Umar, 13 AH) rests on al-Baladhuri alone, and its conversion is derived. The report is linked to [[place/al-hira|al-Hira]].

@@ -2,34 +2,33 @@
 id: person/yusuf-dadoo
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yusuf-dadoo.md}
+translators: []
 ---
 
-# Youssef Dado
+# Yusuf Dadoo
 
-## Ringkasan
-Yusuf Mohamed Dadu (5 September 1909 – 19 September 1983) adalah seorang dokter dan politisi asal Afrika Selatan, salah satu pemimpin gerakan anti-apartheid. {cite:wikipedia-yusuf-dadoo-en} {cite:wikidata-yusuf-dadoo} Ia memimpin Kongres India Afrika Selatan (1950–1952), menjadi salah satu pemimpin Kampanye Tantangan pada tahun 1952, dan kemudian menjabat sebagai presiden Partai Komunis Afrika Selatan dari tahun 1972 hingga wafat di pengasingan di London. {cite:wikipedia-yusuf-dadoo-en}
+## Summary
+Yusuf Mohamed Dadoo (5 September 1909 – 19 September 1983) was a South African physician and politician, and a leader of the anti-apartheid movement. {cite:wikipedia-yusuf-dadoo-en} {cite:wikidata-yusuf-dadoo} He was president of the South African Indian Congress (1950–1952), a leader of the 1952 Defiance Campaign, and chairman of the South African Communist Party from 1972 until his death in exile in London. {cite:wikipedia-yusuf-dadoo-en}
 
 ## Career
-Yusuf Dadu lahir di Krugersdorp, West Rand pada 5 September 1909; orang tuanya, Muhammad dan Fatima Dadu, adalah imigran Muslim Gujarati dari Surat, India barat. {cite:wikipedia-yusuf-dadoo-en} Pada usia lima belas tahun, ia dikirim ke Alikara College di India untuk menyelesaikan pendidikan menengahnya, kemudian belajar kedokteran di London sebelum pindah ke University of Edinburgh, di mana ia meraih gelar kedokteran pada tahun 1936. Di sana, ia mempelajari literatur Marxis dan berpartisipasi dalam aktivisme mahasiswa anti-kolonial. {cite:wikipedia-yusuf-dadoo-en}
+Yusuf Dadoo was born in Krugersdorp, in the West Rand, on 5 September 1909; his parents, Mohammed and Fatima Dadoo, were Gujarati Muslim immigrants from Surat in western India. {cite:wikipedia-yusuf-dadoo-en} At fifteen he was sent to Aligarh College in India to complete his schooling; he then studied medicine in London before transferring to the University of Edinburgh, where he took his medical degree (LRCPS) in 1936 and read Marxist literature among fellow students from across the British Empire. {cite:wikipedia-yusuf-dadoo-en}
 
-Ia kembali ke Afrika Selatan pada tahun 1936 dan membuka klinik medis di Dornfontein, Johannesburg, serta bergabung dengan Konferensi Transvaal India. Pada tahun 1939, ia mendirikan blok nasionalis yang menyerukan perlawanan pasif, lalu bergabung dengan Partai Komunis Afrika Selatan (CPSA). {cite:wikipedia-yusuf-dadoo-en} Ia memimpin kampanye perlawanan pasif terhadap Indian National Congress (1946–1948) bersama Monty Naiker, dan menandatangani 'Piagam Tiga Dokter' bersama Monty dan Alfred Zuma pada tahun 1947 untuk kerja sama antara African National Congress dan Indian Conferences. {cite:wikipedia-yusuf-dadoo-en}
+He returned to South Africa in 1936, set up a medical practice in Doornfontein, Johannesburg, and joined the Transvaal Indian Congress, founding a nationalist bloc within it in 1939 that pressed for passive resistance; he then joined the Communist Party of South Africa. {cite:wikipedia-yusuf-dadoo-en} With Monty Naicker he led the Natal Indian Congress passive resistance campaign of 1946–1948, and in 1947 the two of them, with Alfred Bitini Xuma, signed the "three doctors' pact" of cooperation between the ANC and the Indian congresses. {cite:wikipedia-yusuf-dadoo-en}
 
-Ia terpilih sebagai presiden Kongres India Afrika Selatan pada tahun 1950 dan menjabat sebagai wakil ketua Dewan Perencanaan untuk Kampanye Melawan Apartheid, yang kemudian dilarang oleh pemerintah pada tahun 1952 dan memerintahkan pengunduran dirinya. {cite:wikipedia-yusuf-dadoo-en} Pada tahun 1953, ia diam-diam berpartisipasi dalam mendirikan kembali partai dengan nama Partai Komunis Afrika Selatan (SACP) dan memimpin Komite Pusatnya. {cite:wikipedia-yusuf-dadoo-en} Setelah pembantaian Sharpeville pada tahun 1960, ia bekerja secara rahasia selama berbulan-bulan sebelum melarikan diri ke pengasingan di London untuk menjadi juru bicara internasional perjuangan tersebut. {cite:wikipedia-yusuf-dadoo-en} Pada tahun 1972, ia terpilih secara bulat sebagai pemimpin partai, menggantikan J.P. Marx, dan tetap menjabat hingga wafat. {cite:wikipedia-yusuf-dadoo-en}
+Elected president of the South African Indian Congress in 1950, he was deputy chair of the Defiance Campaign's planning council; in 1952 the government banned him and ordered him to resign. {cite:wikipedia-yusuf-dadoo-en} In 1953 he helped secretly reconstitute the party as the South African Communist Party and chaired its central committee. {cite:wikipedia-yusuf-dadoo-en} After the Sharpeville massacre of 1960 he worked underground for several months before the movement smuggled him into exile in London as its international spokesperson. {cite:wikipedia-yusuf-dadoo-en} In 1972 he was unanimously elected chairman of the SACP on the death of J. B. Marks, and held the post until his own death. {cite:wikipedia-yusuf-dadoo-en}
 
-Ia meninggal karena kanker prostat di London pada 19 September 1983, dan atas permintaannya dimakamkan di pemakaman Islam di Pemakaman Highgate, dekat makam Karl Marx. {cite:wikipedia-yusuf-dadoo-en}
+He died of prostate cancer in London on 19 September 1983 and was given a Muslim burial, at his own behest, at Highgate Cemetery, a few metres from the grave of Karl Marx. {cite:wikipedia-yusuf-dadoo-en}
 
-## Karya
-Di antara karya-karyanya yang terdokumentasi adalah "Deklarasi Kerja Sama Bersama" pada tahun 1947, yang ia tandatangani bersama Zuma dan Naicker, serta peran pendiriannya dalam aliansi antara Partai Komunis, Kongres Nasional Afrika, dan Kongres India. {cite:wikipedia-yusuf-dadoo-en} Ia menerima Ordo Esitwalandoi/Siyabarankoi pada tahun 1955, Ordo Persahabatan Rakyat Soviet pada tahun 1979, Ordo Georgi Dimitrov pada tahun 1980, dan Ordo Penghargaan Emas Afrika Selatan secara anumerta pada tahun 2003. {cite:wikipedia-yusuf-dadoo-en} Setelah tahun 1994, sebuah sekolah dasar dan rumah sakit di Krugersdorp dinamai menurut namanya, dan perayaan seratus tahunnya diadakan pada tahun 2009 di Universitas Johannesburg. {cite:wikipedia-yusuf-dadoo-en}
+## Works
+His documented joint work includes the 1947 Joint Declaration of Cooperation with Xuma and Naicker, and his central role in building the alliance of the SACP, the ANC and the Indian congresses. {cite:wikipedia-yusuf-dadoo-en} He received the Isitwalandwe/Seaparankoe award in 1955, the Soviet Order of Friendship of Peoples in 1979, the Order of Georgi Dimitrov in 1980, and South Africa's Order for Meritorious Service in gold in 2003, after his death. {cite:wikipedia-yusuf-dadoo-en} A primary school and a hospital in Krugersdorp were named after him, and centenary celebrations were held at the University of Johannesburg in 2009. {cite:wikipedia-yusuf-dadoo-en}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
+## Positions and criticism
+This section sets out positions as reported in the sources. It is not a verdict by the museum.
 
-Biografi Dado dalam sumber-sumber didasarkan pada sikap Marxis-Leninis dan komitmennya untuk membangun aliansi antara organisasi India, African National Congress, dan Partai Komunis untuk melawan apartheid dengan cara non-kekerasan, seperti dalam kampanye Perlawanan Pasif dan Tantangan. {cite:wikipedia-yusuf-dadoo-en} Nelson Mandela menggambarkannya dalam pesannya pada perayaan seratus tahun sebagai "salah satu raksasa perjuangan negara kita untuk kebebasan" dan "salah satu pendiri Afrika Selatan yang demokratis." {cite:wikipedia-yusuf-dadoo-en} Sebaliknya, menurut artikel tersebut, pemerintah apartheid melarang pertemuan dan buku peringatan yang diterbitkan segera setelah kematiannya. {cite:wikipedia-yusuf-dadoo-en}
+The sources present Dadoo's public position as Marxist-Leninist commitment joined to non-violent mass resistance: the passive resistance campaign of 1946–1948 and the Defiance Campaign of 1952. {cite:wikipedia-yusuf-dadoo-en} Nelson Mandela's message to the 2009 centenary called him "one of the giants of our country's struggle for freedom" and one "of the founders of a democratic South Africa". {cite:wikipedia-yusuf-dadoo-en} The article also records that the apartheid government immediately banned the memorial meeting and tribute pamphlets issued after his death. {cite:wikipedia-yusuf-dadoo-en}
 
-Adapun keyakinan pribadi Dado, tidak secara eksplisit dinyatakan oleh sumber yang dikutip: artikel berbahasa Inggris menyebutkan bahwa orang tuanya adalah Muslim Gujarati, mengklasifikasikannya sebagai "Muslim Afrika Selatan," menyebutkan pemakamannya yang berIslam atas permintaannya, dan tidak menyebutkan aliran hukum atau sikap ateistik; oleh karena itu, bidang ini tetap "tidak diketahui" dalam catatannya. {cite:wikipedia-yusuf-dadoo-en} {cite:wikidata-yusuf-dadoo}
+His personal belief is not stated in the cited sources: the English article records his Gujarati Muslim parentage, files him under "South African Muslims", and records his Muslim burial at his own behest, but names no school and makes no statement of atheism; his faith field therefore stays unknown in his record. {cite:wikipedia-yusuf-dadoo-en} {cite:wikidata-yusuf-dadoo}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Editan selanjutnya pada artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap kejadian.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

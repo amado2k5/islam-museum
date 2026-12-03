@@ -2,20 +2,16 @@
 id: concept/ittihad-al-jins-wal-naw
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ittihad-al-jins-wal-naw.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam bahasa, genus adalah tipe dari segala sesuatu yang lebih luas daripada jenis, dan genus adalah tipe yang lebih spesifik daripada genus, dan kesatuan adalah perpaduan dua hal hingga menjadi satu hal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1470} Para ahli hukum berbeda pendapat mengenai makna persatuan gender. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1470} Ini adalah syarat untuk keabsahan pembayaran zakat atas unta jika kewajiban tersebut di bawah nisab, dan juga merupakan pembatasan pada transaksi tertentu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471}
+## Summary
+Jins is a kind of any thing and is broader than naw', a narrower sort; ittihad is the merging of two things until they become one. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1470} The schools differ on what unity of genus means. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1470} It is a condition for a valid zakat payment on livestock other than camels when the payment comes from the same genus as the nisab, and it restricts some transactions. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471}
 
-## Makna persatuan gender menurut sekte
-Menurut Hanafi, ini adalah gabungan antara kata benda khas dan makna yang dimaksud; menurut Maliki, ini adalah kesetaraan atau konvergensi dari manfaat; dan menurut Shafi'i, kedua pengganti digabungkan sebagai kata benda proper. Misalnya, gandum dan jelai adalah dua jenis, dan kata benda kebetulan tidak dianggap seperti tepung. Menurut Hanbali, tipe-tipe tersebut memiliki asal yang sama meskipun tujuannya berbeda. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1470} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471}
-Makna pandangan Maliki dapat berbeda tergantung pada bab tersebut. Emas dan perak adalah dua jenis dalam penjualan, dan satu jenis dalam zakat, karena homogenitas dalam hal zakat tidak dipertimbangkan untuk keduanya dalam zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471}
-Penyatuan gender adalah bagian dari alasan menurut Hanafi untuk larangan menjual ekuivalen riba, karena alasan mereka adalah dua bagian: genus dan ukuran, yaitu berat atau ukuran. Adapun yang lain, itu adalah sebuah kondisi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471}
+## Positions of the schools
+For the Hanafis it is unity of the specific name and of the purpose; for the Malikis, equal or close benefit; for the Shafi'is, the two items share one specific name, so wheat and barley are two genera; for the Hanbalis, kinds that share one root even when their purposes differ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1470} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471} For the Malikis, gold and silver are two genera in sales but one genus in zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471} For the Hanafis unity of genus is part of the cause of ribawi sales, the cause having two parts, genus and measure; for others it is a condition. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471}
 
-## Kesimpulan Keseluruhan
-Persatuan gender adalah syarat untuk zakat. Jika kewajiban dalam zakat bukan jenis nisab, menurut Maliki, Shafi'i, dan Hanbali, apa yang diambil dari nisab atau lebih sudah cukup. Jika jenis pembebasan berbeda dari jenis nisab, itu tidak cukup. Adapun Hanafi, mereka mengizinkan pembayaran nilai yang sama atau berbeda. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471}
-Dalam penjualan riba, dilarang membedakan melalui kesepakatan dan tidak sah jika jenis yang sama digabungkan. Berlaku jika jenis yang sama ada. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471}
+## General ruling
+In zakat on livestock other than camels, the majority of schools allow paying from the same genus as the nisab, of the nisab's amount or more; a payment from a different genus is not valid. The Hanafis allow paying the value whether or not the genus is the same. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471} In the sale of a ribawi good for one of its own kind, unequal exchange is forbidden by agreement and the sale is void; equal exchange hand to hand is valid. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471}
 
-## Lokasi Pencarian
-Para ahli hukum berbicara tentang persatuan antara jenis kelamin dalam zakat (zakat atas ternak, tanaman, dan harga), dalam Haji (persatuan fidya), dalam riba, dalam damai, dalam pembersihan, dan dalam gugatan hukum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471}
+## Where it is discussed
+Jurists treat unity of genus in zakat (livestock, crops and money), in hajj (unity of the expiatory payment), in riba, in salam, in set-off, and in claims. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1471}

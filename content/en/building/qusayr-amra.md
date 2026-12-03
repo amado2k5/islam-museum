@@ -2,16 +2,15 @@
 id: building/qusayr-amra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/qusayr-amra.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sebuah istana gurun sekitar lima puluh mil sebelah timur Amman. Buku itu menyebutkan bahwa Masail menemukannya pada tahun 1898 M, dan para peneliti mengaitkannya dengan Khalifah [[person/al-walid-ibn-abd-al-malik|Al-Walid bin Abd al-Malik]]. {cite:umayyad-birth-to-fall-2006 p.157}
+A desert palace about fifty miles east of Amman. The book says that Musil discovered it in 1898 CE, and researchers attribute it to the caliph [[person/al-walid-ibn-abd-al-malik|al-Walid ibn Abd al-Malik]]. {cite:umayyad-birth-to-fall-2006 p.157}
 
-## Konstruksi
-Ruang ini terdiri dari dua bagian: aula resepsi yang ditutupi dengan tiga kubah semi-silinder, yang berisi ruang tahta, dan sebuah kamar mandi berpemanas yang terdiri dari tiga ruangan. {cite:umayyad-birth-to-fall-2006 p.158}
+## Its construction
+It has two parts: a reception hall covered by three half-cylindrical vaults, containing the niche of the throne, and a hot bath of three rooms. {cite:umayyad-birth-to-fall-2006 p.158}
 
-## Enam angka
-Buku tersebut mengatakan bahwa patung enam orang di dindingnya terkenal karena mewakili "musuh Islam." Namun, para peneliti percaya patung-patung itu mewakili raja-raja dari kekuatan tetangga: Caesar dari Roma, Raja Roderick dari Visigoth, Khosrow, Ngus, Raja Tiongkok, dan Raja Turki. {cite:umayyad-birth-to-fall-2006 p.159}
+## The six figures
+The book says that the figures of six people on its walls were famous as representing the "enemies of Islam". Researchers, however, see them as representing the kings of the neighbouring powers: the Caesar of Rome, Roderic king of the Visigoths, Khosrow, the Negus, the king of China and the king of the Turks. {cite:umayyad-birth-to-fall-2006 p.159}
 
-Definisi ini adalah perspektif para peneliti sebagaimana disajikan oleh buku tersebut.
+This identification is the view of the researchers, as the book presents it.

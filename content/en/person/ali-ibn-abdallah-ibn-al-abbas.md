@@ -2,15 +2,14 @@
 id: person/ali-ibn-abdallah-ibn-al-abbas
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-abdallah-ibn-al-abbas.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ali ibn Abdullah ibn Abbas ibn Abd al-Muttalib, yang dianggap sebagai leluhur khalifah Abbasiyah. Al-Mas'udi menceritakan dalam "Muruj al-Dhahab" bahwa paman-paman dari pihak ibunya dari Kinda mencegahnya pada hari al-Harra untuk setia kepada tentara Yazid di bawah komando al-Masraf, dan bahwa orang-orang al-Rabi' juga mencegahnya, menyebutkan hal ini dalam ayat-ayat yang ia tulis. {cite:muruj-al-dhahab p.68}
+Ali ibn Abd Allah ibn Abbas ibn Abd al-Muttalib, counted as the grandfather of the Abbasid caliphs. Al-Mas'udi relates in "Muruj al-Dhahab" that his maternal uncles from Kinda prevented him on the day of al-Harra from giving the allegiance to the army of Yazid under Musrif, and that people of Rabi'a prevented him likewise, and he mentioned that in verses he composed. {cite:muruj-al-dhahab p.68}
 
-Tanggal lahir dan wafatnya memerlukan sumber tambahan.
+His dates of birth and death need an additional source.
 
-## Tentang Penaklukan Negara — Al-Baldhuri (Edisi Buku Misunderstanding)
-Ali ibn Abdullah ibn al-Abbas. Al-Baldhuri menceritakan dalam "Futuh al-Buldan" bahwa Mahalhil, Mujaled al-Sarawi, dan Maymun Abu Bishr adalah di antara kliennya, dan bahwa putranya Muhammad menyebut agen Yahya "Muhallel" dan membebaskannya. {cite:futuh-buldan-maarif-1407 p.414-417}
+## In Futuh al-Buldan — al-Baladhuri (Mu'assasat al-Ma'arif edition)
+Ali ibn Abd Allah ibn al-Abbas. Al-Baladhuri relates in "Futuh al-Buldan" that Muhalhil, Mujalid al-Sarawi and Maymun Abu Bishr were among his clients, and that his son Muhammad named the client Yahya "Muhallil" and set him free. {cite:futuh-buldan-maarif-1407 p.414-417}
 
-Biografinya membutuhkan sumber tambahan.
+His biography needs an additional source.

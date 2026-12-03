@@ -2,18 +2,17 @@
 id: concept/araq-tibb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/araq-tibb.md}
+translators: [ai]
 ---
 
 ## Nature
-Keringat adalah kelembapan darah yang bercampur dengan serum empedu; yang harus digunakan adalah yang belum kering tetapi masih mengandung kelembapan, dan lebih matang daripada urin karena berasal dari kelembutan dan kelembapan berlebih setelah pencernaan terakhir, sementara urine berasal dari pencernaan berlebih pada pencernaan kedua {cite:canon-ibn-sina-print-v1 p.622}
+Sweat is the wateriness of the blood mixed with a bilious serum; what should be used of it is what has not yet dried but still has moisture, and it is riper than urine, for it comes from a surplus of softness and moisture after the last digestion, while urine comes from the surplus of the second digestion {cite:canon-ibn-sina-print-v1 p.622}
 
-## Kata kerja dan Properti
-Tanaman ini lebih matang daripada urin dan bervariasi menurut hewan, dengan kelarutan yang tinggi {cite:canon-ibn-sina-print-v1 p.622}
+## Actions and properties
+It is riper than urine and differs according to the animal, and it has no little dissolving power {cite:canon-ibn-sina-print-v1 p.622}
 
 ## Swellings and pustules
-Keringat pegulat menggunakan minyak henna membantu pembengkakan paha, bahkan melarutkannya. {cite:canon-ibn-sina-print-v1 p.622}
+The sweat of wrestlers with henna oil benefits a swelling of the groin, indeed dissolves it {cite:canon-ibn-sina-print-v1 p.622}
 
 ## Organs of the chest
-Oleskan keringat keringat pegulat kering dengan minyak henna pada bengkak payudara dan larutkan, serta minyak mawar pada gumpalan susu di dada {cite:canon-ibn-sina-print-v1 p.622}
+The dried sweat of wrestlers with henna oil is laid on swellings of the breast and dissolves them, and with rose oil on the clotting of milk in the breast {cite:canon-ibn-sina-print-v1 p.622}

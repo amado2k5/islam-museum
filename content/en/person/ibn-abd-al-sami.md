@@ -2,14 +2,13 @@
 id: person/ibn-abd-al-sami
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abd-al-sami.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Abu Talib ibn Abd al-Sami, yang namanya Abd al-Rahman ibn Muhammad ibn Abd al-Sami ibn Abi Tammam al-Wasiti, adalah seorang pembaca Al-Qur'an dan saksi yang dapat diandalkan (setara). Ibn al-Imad menyebutnya di antara mereka yang meninggal pada tahun 621 H {cite:shadharat-dhahab vol. 7 p. 167}.
+Abu Talib ibn Abd al-Sami', whose name was Abd al-Rahman ibn Muhammad ibn Abd al-Sami' ibn Abi Tamam al-Wasiti, was a Qur'an reciter and an accredited notary witness (mu'addal). Ibn al-Imad records him among those who died in 621 AH {cite:shadharat-dhahab vol. 7 p. 167}.
 
-## Studi dan Tulisan
-Ia membacakan bacaan Al-Qur'an di bawah pengawasan Abdul Aziz Al-Samati dan lainnya, dan di Baghdad mendengarkan Hibat Allah ibn Shibli dan sekelompok guru, serta menulis beberapa karya indah, memusatkan perhatiannya pada hadits dan pembelajaran {cite:shadharat-dhahab vol. 7 p. 167}.
+## Studies and writings
+He read the Qur'anic readings under Abd al-Aziz al-Samati and others, heard in Baghdad from Hibat Allah ibn al-Shibli and a group of teachers, wrote several fine works, and gave his attention to hadith and learning {cite:shadharat-dhahab vol. 7 p. 167}.
 
 ## Death
-Ia meninggal di Muharram tahun itu pada usia delapan puluh tiga tahun {cite:shadharat-dhahab vol. 7 p. 167}. Muharram 621 H jatuh pada awal tahun 1224 M, dan kelahiran sekitar 538 H dihitung berdasarkan usia yang disebutkan.
+He died in Muharram of that year, aged eighty-three {cite:shadharat-dhahab vol. 7 p. 167}. Muharram 621 AH falls at the start of 1224 CE, and a birth around 538 AH is a derived calculation from the age given.

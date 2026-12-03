@@ -2,40 +2,39 @@
 id: person/muhammad-zafrullah-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-zafrullah-khan.md}
+translators: []
 ---
 
-# Muhammad Zafarullah Khan
+# Muhammad Zafrullah Khan
 
-## Ringkasan
+## Summary
 
-Chaudhry Sir Muhammad Zafarullah Khan (6 Februari 1893 – 1 September 1985) adalah seorang ahli hukum dan diplomat Pakistan, Menteri Luar Negeri pertama Pakistan (1947–1954), dan satu-satunya orang Pakistan yang pernah memimpin baik Majelis Umum Perserikatan Bangsa-Bangsa (1962–1963) maupun Mahkamah Internasional (1970–1973).{cite:wikipedia-muhammad-zafrullah-khan-ar} Ia adalah salah satu anggota paling terkemuka dari Komunitas Islam Ahmadiyya, memimpin cabang di Lahore dan menulis banyak buku tentang Islam dan Ahmadiyya.{cite:wikipedia-muhammad-zafrullah-khan-en}
+Chaudhry Sir Muhammad Zafrullah Khan (6 February 1893 – 1 September 1985) was a Pakistani jurist and diplomat, the first foreign minister of Pakistan (1947–1954), and the only Pakistani to have presided over both the United Nations General Assembly (1962–1963) and the International Court of Justice (1970–1973).{cite:wikipedia-muhammad-zafrullah-khan-en} He was a leading member of the Ahmadiyya Muslim Community, whose Lahore chapter he presided over, and the author of many books on Islam and Ahmadiyyat.{cite:wikipedia-muhammad-zafrullah-khan-en}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Ia lahir pada 6 Februari 1893 di Sialkot, Punjab, dalam keluarga Sahi Jat yang memiliki tanah di sekitar Diskka; ayahnya, Chaudhry Nasrullah Khan, adalah salah satu pengacara terkemuka di distrik Sialkot.{cite:wikipedia-muhammad-zafrullah-khan-en} Kedua orang tuanya adalah anggota gerakan Ahmadiyya yang sangat religius, dan ibunya, Hussein Bibi, menyebutnya sebagai pengaruh paling berpengaruh dalam hidupnya.{cite:wikipedia-muhammad-zafrullah-khan-en} Ia belajar di Government College di Lahore, meraih gelar hukum dari King's College London pada tahun 1914, dan diterima sebagai pengacara di Lincoln Inn.{cite:wikipedia-muhammad-zafrullah-khan-en}
+He was born on 6 February 1893 at Sialkot in the Punjab, into a Sahi Jat landowning family based around Daska; his father, Chaudhry Nasrullah Khan, was among the most prominent lawyers of Sialkot district.{cite:wikipedia-muhammad-zafrullah-khan-en} Both his parents were deeply religious members of the Ahmadiyya movement, and he called his mother, Hussain Bibi, the most powerful influence in his life.{cite:wikipedia-muhammad-zafrullah-khan-en} He studied at Government College, Lahore, took his LL.B from King's College London in 1914, and was called to the bar at Lincoln's Inn.{cite:wikipedia-muhammad-zafrullah-khan-en}
 
-## Kariernya di India Britania
+## Career in British India
 
-Ia berpraktik hukum di Sialkot dan Lahore serta masuk Majelis Legislatif Punjab pada tahun 1926; pada tahun 1931, ia memimpin pertemuan Liga Muslim Seluruh India di Delhi.{cite:wikipedia-muhammad-zafrullah-khan-en} Ia berpartisipasi dalam konferensi Meja Bundar dari tahun 1930 hingga 1932, menjadi Menteri Perkeretaapian pada tahun 1935, dan menjadi anggota Dewan Eksekutif Viceroy dari tahun 1935 hingga 1941. Pada tahun 1940, ia menyiapkan Memorandum Pendirian Dominion, yang diadopsi oleh Liga sebagai solusi dua negara sebelum sesi Lahore.{cite:wikipedia-muhammad-zafrullah-khan-en} Dari tahun 1941 hingga 1947, ia menjadi hakim di Pengadilan Federal India, dan pada Juli 1947, atas permintaan Jinnah, ia mempresentasikan kasus Muslim League di hadapan Komisi Perbatasan Radcliffe.{cite:wikipedia-muhammad-zafrullah-khan-en}
+He practised law in Sialkot and Lahore and entered the Punjab Legislative Council in 1926; in 1931 he presided over the Delhi meeting of the All-India Muslim League.{cite:wikipedia-muhammad-zafrullah-khan-en} He took part in the Round Table Conferences of 1930–1932, became minister of railways in 1935, sat on the Viceroy's Executive Council from 1935 to 1941, and in 1940 prepared the dominion-status note whose two-state analysis the Muslim League adopted before its Lahore session.{cite:wikipedia-muhammad-zafrullah-khan-en} From 1941 to 1947 he was a judge of the Federal Court of India, and in July 1947, at Jinnah's request, he presented the Muslim League's case before the Radcliffe Boundary Commission.{cite:wikipedia-muhammad-zafrullah-khan-en}
 
-## Menteri Luar Negeri Pakistan
+## Foreign minister of Pakistan
 
-Pada Oktober 1947, ia memimpin delegasi Pakistan ke Perserikatan Bangsa-Bangsa dan membela posisi dunia Islam terkait isu Palestina; pada 27 Desember 1947, ia menjadi Menteri Luar Negeri pertama Pakistan, menggantikan Laiqat Ali Khan, yang mempertahankan portofolio tersebut dalam pemerintahan pertamanya dan menjabat hingga 1954.{cite:wikipedia-muhammad-zafrullah-khan-ar} Ia membela di Dewan Keamanan pembebasan Kashmir, Libya, Eritrea, Somalia, Sudan, Tunisia, Maroko, dan Indonesia, sehingga mendapat apresiasi abadi dari negara-negara Arab.{cite:wikipedia-muhammad-zafrullah-khan-en}
+In October 1947 he led Pakistan's delegation at the United Nations and argued the Muslim world's position on Palestine; on 27 December 1947 he became Pakistan's first foreign minister, succeeding Liaquat Ali Khan, who had held the portfolio in his own cabinet, and he served until 1954.{cite:wikipedia-muhammad-zafrullah-khan-en} At the Security Council he advocated the liberation of Kashmir, Libya, Eritrea, Somalia, Sudan, Tunisia, Morocco and Indonesia, work that won him the lasting admiration of the Arab states.{cite:wikipedia-muhammad-zafrullah-khan-en}
 
-## Den Haag dan Perserikatan Bangsa-Bangsa
+## The Hague and the United Nations
 
-Ia menjadi hakim Mahkamah Internasional pada tahun 1954 dan Wakil Presidennya dari 1958 hingga 1961, kemudian menjadi perwakilan tetap Pakistan untuk Perserikatan Bangsa-Bangsa (1961–1964) dan Presiden Majelis Umum pada sidang ketujuh belasnya.{cite:wikipedia-muhammad-zafrullah-khan-en} Ia kembali ke istana pada tahun 1964 dan menjabat sebagai presidennya dari tahun 1970 hingga 1973, menjadi orang Pakistan pertama dan satu-satunya yang memegang posisi tersebut.{cite:wikipedia-muhammad-zafrullah-khan-en}
+He became a judge of the International Court of Justice in 1954, its vice-president from 1958 to 1961, then Pakistan's permanent representative to the United Nations (1961–1964) and president of the General Assembly for its seventeenth session.{cite:wikipedia-muhammad-zafrullah-khan-en} He returned to the Court in 1964 and served as its president from 1970 to 1973, the first and only Pakistani to hold that office.{cite:wikipedia-muhammad-zafrullah-khan-en}
 
 ## Religion
 
-Sumber-sumber membuktikan afiliasi langsungnya sendiri. Artikel bahasa Inggris menyatakan bahwa, sebagai Muslim Ahmadi, ia menjabat sebagai Amir (Presiden) cabang komunitas Ahmadiyya di Lahore dari tahun 1919 hingga 1935, menjabat sebagai sekretaris penerus kedua kelompok tersebut di Dewan Shura, dan mewakili komunitas di Kongres Semua Partai tahun 1924; bagian warisannya menambahkan bahwa ia secara terbuka mengakui afiliasinya dengan Komunitas Muslim Ahmadiyya.{cite:wikipedia-muhammad-zafrullah-khan-en} Bagian Urdu secara independen menyatakan bahwa ia berasal dari komunitas Ahmadiyya, bersumpah setia kepada Mirza Ghulam Ahmad, dan merupakan penerus terpercaya dari gerakan Ahmadiyya.{cite:wikipedia-muhammad-zafrullah-khan-ur} Selama masa pemerintahannya di Kementerian Luar Negeri, kerusuhan anti-Ahmadiyya di Lahore pada tahun 1953 menuntut pengunduran dirinya sebagai Ahmadi, dan kota tersebut memberlakukan darurat militer pertama dalam sejarah Pakistan.{cite:wikipedia-muhammad-zafrullah-khan-ur} Ia melaksanakan Umrah pada tahun 1958 sebagai tamu kerajaan di Arab Saudi dan melaksanakan Haji pada tahun 1967.{cite:wikipedia-muhammad-zafrullah-khan-en} Museum mencatat konteks tersebut tanpa mengambil sikap: pada tahun 1974, Majelis Nasional Pakistan mengubah konstitusi untuk menyatakan Ahmadi sebagai non-Muslim untuk tujuan hukum, sementara Zafarullah Khan dan kelompoknya terus mengungkapkan Islam mereka.{cite:wikipedia-muhammad-zafrullah-khan-en}
+The sources attest his own affiliation directly. The English article's Religion section states that, as an Ahmadi Muslim, he held the office of Ameer (president) of the Lahore chapter of the Ahmadiyya Community from 1919 to 1935, served as secretary to the community's second caliph at its Majlis-e-Shura, and represented the community at the All Parties Conference of 1924; its Legacy section adds that he openly acknowledged that he belonged to the Ahmadiyya Muslim Community.{cite:wikipedia-muhammad-zafrullah-khan-en} The Urdu article's religion section states independently that he belonged to the Ahmadiyya community, himself took bay'ah at the hand of Mirza Ghulam Ahmad, and was a confidant of the Ahmadi caliphs.{cite:wikipedia-muhammad-zafrullah-khan-ur} During his foreign ministership, the anti-Ahmadiyya riots of 1953 in Lahore demanded his resignation on the ground that he was an Ahmadi, and Pakistan's first martial law was imposed in that city.{cite:wikipedia-muhammad-zafrullah-khan-ur} He performed Umrah in 1958 as a royal guest of Saudi Arabia and Hajj in 1967.{cite:wikipedia-muhammad-zafrullah-khan-en} The museum records the context without taking a position: in 1974 Pakistan's National Assembly amended the constitution to declare Ahmadis non-Muslims for the purposes of law, while Zafrullah Khan and his community continued to profess Islam.{cite:wikipedia-muhammad-zafrullah-khan-en}
 
-## Buku-bukunya dan Kematian
+## Books and death
 
-Di antara banyak bukunya adalah "The Complete Ideal Muhammad" (1962), "Islam: Its Meaning for the Modern Man" (1962), "Islam and Human Rights" (1967), "Muhammad: The Seal of the Prophets" (1980), dan memoarnya tentang ibunya "Ami."{cite:wikipedia-muhammad-zafrullah-khan-en} Ia pensiun ke Lahore dan meninggal di sana pada 1 September 1985, pada usia sembilan puluh dua tahun; artikel Urdu menyebutkan pemakamannya di Pemakaman Bahshti di Rabwa, pusat komunitas Ahmadiyya.{cite:wikipedia-muhammad-zafrullah-khan-ur}
+His many books include The Excellent Exemplar Muhammad (1962), Islam — Its Meaning for Modern Man (1962), Islam and Human Rights (1967), Muhammad: Seal of the Prophets (1980) and his memoir of his mother, My Mother.{cite:wikipedia-muhammad-zafrullah-khan-en} He retired to Lahore and died there on 1 September 1985, aged 92; the Urdu article records his burial at the Bahishti Maqbara in Rabwah, the Ahmadiyya community's centre.{cite:wikipedia-muhammad-zafrullah-khan-ur}
 
-## Referensi
+## References
 
-{{cite:wikipedia-muhammad-zafrullah-khan-ar}} {{cite:wikipedia-muhammad-zafrullah-khan-en}} {{cite:wikipedia-muhammad-zafrullah-khan-ur}} {{cite:wikidata-muhammad-zafrullah-khan}}
+{{cite:wikipedia-muhammad-zafrullah-khan-en}} {{cite:wikipedia-muhammad-zafrullah-khan-ur}} {{cite:wikipedia-muhammad-zafrullah-khan-ar}} {{cite:wikidata-muhammad-zafrullah-khan}}

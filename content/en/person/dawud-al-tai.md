@@ -2,17 +2,16 @@
 id: person/dawud-al-tai
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dawud-al-tai.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Dawud ibn Nusayr al-, Abu Sulayman, adalah salah satu ulama Sufi terkemuka yang hidup pada masa Mahdi Abbasiyah. Keluarganya berasal dari Khurasan. Ia lahir di Kufa. Hari kematiannya bertanggal pada tahun 165 H, setara dengan 781 M, dan tahun kelahirannya tidak disebutkan. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
+Dawud ibn Nusayr al-Ta'i, Abu Sulayman, was one of the imams of the Sufis, living in the days of the Abbasid al-Mahdi. His family came from Khurasan and he was born in Kufa. The entry dates his death to 165 AH, equal to 781 CE, and gives no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
 
-## Karier
-Ia pergi ke Baghdad dan belajar dengan Abu Hanifa serta lainnya, lalu kembali ke Kufa, menarik diri dari masyarakat, dan terus beribadah hingga wafat di sana {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}. Ada laporan tentang dirinya dengan para pangeran dan cendekiawan pada zamannya. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
+## Career
+He travelled to Baghdad and took from Abu Hanifa and others, then returned to Kufa, withdrew from people and kept to worship until he died there {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}. There are reports of him with the princes and scholars of his time {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
 
-## Apa yang dikatakan tentang dia
-Salah satu sezamannya, yang namanya tidak disebutkan dalam pengantar, mengatakan bahwa jika Daud hidup di antara bangsa-bangsa sebelumnya, Tuhan pasti akan menceritakan sesuatu tentang kisahnya {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
+## What was said of him
+One of his contemporaries, not named in the entry, said that had Dawud lived among the past nations, God would have told something of his story {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
 
 ## Death
-Ia meninggal di Kufa pada tahun 165 H, setara dengan tahun 781 M {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.
+He died in Kufa in 165 AH, equal to 781 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 335}.

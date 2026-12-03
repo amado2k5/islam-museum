@@ -2,19 +2,19 @@
 id: person/al-kulayni
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/al-kulayni.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-kulayni.md}
 ---
-## Vue d'ensemble
-Muhammad ibn Ya'qub al-Kulayni, Abu Ja'far, traditionniste imami originaire du village de [[place/kulayn|Kulayn]], à 38 km au sud-ouest de [[place/rayy|Rayy]] dans le district de Pashapuya ; son nom persan Kolen fut arabicisé en Kulayn et Kulin {cite:encyclopaedia-of-islam-2 vol. 5 p. 400-401}.
+## Résumé
+Muhammad ibn Ya'qub al-Kulayni Abu Ja'far, érudit imami des hadiths originaire du village [[place/kulayn|Clean]] qui se trouve à 38 km au sud-ouest [[place/rayy|Arrosage]] Dans le sous-district de Bashabouyeh ; le nom persan du village est « Kulan » arabe, avec l'orthographe « Kleen » et « Kulin » {cite:encyclopaedia-of-islam-2 vol. 5 p. 400-401}.
 
-## Ses études
-Puisque ses principaux maîtres étaient des érudits de [[place/qumm|Qumm]], l'EI2 conclut qu'il y étudia longtemps, très probablement dans la dernière décennie du IIIe siècle AH (903-913) ; il transmit de la part des érudits de Rayy, dont son oncle [[person/muhammad-ibn-ali-alan|maternel Muhammad ibn Ali « Alan]] », al-Najashi l'appelle le shaykh de l'Imamiyya de Rayy à son époque, et il entendit [[person/muhammad-ibn-ismail-al-naysaburi|Muhammad ibn Isma'il al-Naysaburi]], transmetteur des traditions et des vues d'[[person/al-fadl-ibn-shadhan|al-Fadl ibn Shadhan]] {cite:encyclopaedia-of-islam-2 vol. 5 p. 400-401}.
+## Son apprentissage
+Quand ses professeurs les plus éminents étaient des érudits [[place/qumm|Levez-vous]] Mu'jam al-Islam conclut qu'il y étudia longtemps dans la dernière décennie du IIIe siècle de l'A.-K. (903–913 ap. J.-C.), principalement [[person/muhammad-ibn-ali-alan|Mohammed ben Ali « Alan »]], et Al-Najashi le décrit comme le cheikh de l'Imamiyyah à Rayy à son époque, et il a entendu parler de [[person/muhammad-ibn-ismail-al-naysaburi|Muhammad bin Ismail al-Nisaburi]] Narrateur des nouvelles [[person/al-fadl-ibn-shadhan|Al-Fadl bin Shadhan]] {cite:encyclopaedia-of-islam-2 vol. 5 p. 400-401}.
 
-## Bagdad et al-Kafi
-Il déménagea probablement à [[place/baghdad|Bagdad]] dans la première décennie du IVe siècle (913-923), vivant et enseignant à Darb al-Silsila près du Bab al-Kufa sur la rive ouest du Tigre ; là, il acheva [[work/al-kafi|al-Kafi]] après vingt ans de travail — un livre classé par sujet en Usul, Furu' et Kitab al-Rawda, destiné à servir de guide sur la doctrine imami faisant autorité en théologie et fiqh {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}. Selon les mots d'Ahmad Amin, parmi les chiites, il est comme al-Boukhari, parmi les sunnites ; ils l'appellent Thiqat al-Islam, et le livre contient seize mille hadiths {cite:duha-islam p. 850, 891}.
+## Bagdad et le café
+Aller à [[place/baghdad|Bagdad]] Dans la première décennie du IVe siècle, très probablement (913–923 apr. J.-C.), il vécut et étudia à Darb al-Silsila près de Bab al-Kufa sur la rive ouest du Tigre, où il acheva [[work/al-kafi|« Al-Kafi »]] Après vingt ans de travail, il est organisé en thèmes : fondamentaux, puis branches, puis le livre d'al-Rawdah, destiné à servir de guide sur le credo imami en théologie et en jurisprudence {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}. Selon Ahmad Amin, il fait partie des chiites comme Al-Boukhari, parmi les sunnites, qui l'appellent « Thiqin al-Islam », et le pays contient seize mille hadiths {cite:duha-islam p. 850, 891}.
 
 ## Sa mort
-Il mourut à Bagdad en 328/939-40 ou 329/940-41, très probablement Sha'ban 329/mai 941 comme [[person/shaykh-al-tusi|al-Tusi]] le précise dans le Rijal. La prière funéraire fut conduite par le [[person/abu-qirat-muhammad-ibn-jafar|hasanide Abu Qirat Muhammad ibn Ja']] far et il fut enterré près du Bab al-Kufa {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}. Tarikh al-Islam le mentionne sous 329 : « il était à Bagdad et y est mort, et son tombeau est visible avec une tablette au-dessus » ; Ahmad ibn Ibrahim al-Saymari a transmis de lui {cite:tarikh-islam-dhahabi p. 250}.
+Il mourut à Bagdad en 328/939-940 ou 329/940-941 ; très probablement, Sha'ban 329/mai 941 tel que spécifié [[person/shaykh-al-tusi|al-Tusi]] Parmi les hommes. Et il pria lors de ses funérailles [[person/abu-qirat-muhammad-ibn-jafar|Abu Qirat Muhammad ibn Ja'far]] Al-Hasani, et fut enterré près de la porte de Koufa {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}. L'Histoire de l'islam, dans les biographies de l'an 329, dit : « Il était à Bagdad et y est mort, et sa tombe est clairement recouverte d'une tablette », et Ahmad ibn Ibrahim al-Saymari en raconta {cite:tarikh-islam-dhahabi p. 250}.
 
-Le musée le classe parmi les Chiites des Douze ; al-Dhahabiti relate son entrée dans Tarikh al-Islam de son propre point de vue sunnite, le décrivant comme l'un des chefs des chiites et de leurs juristes auteurs {cite:tarikh-islam-dhahabi p. 250}.
+Cette figure est classée dans les données du musée comme chiite doudécennique ; al-Dhahabiti documente sa biographie dans « Histoire de l'islam » de son point de vue sunnite, le décrivant comme l'un des chiites les plus influents et leurs juristes éduits {cite:tarikh-islam-dhahabi p. 250}.

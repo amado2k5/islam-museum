@@ -2,15 +2,20 @@
 id: building/amir-khayrbak-complex
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/amir-khayrbak-complex.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yeomans-islamic-cairo-2006, pp. 151, 233-234"
 ---
-## Ringkasan
-Penaklukan Ottoman tidak langsung mengakhiri arsitektur Mamluk. Salah satu bangunan terindah pada periode itu adalah Masjid Pangeran Khayr Bey (1520-1521 M) di Jalan Bab al-Wazir dekat benteng; peta Yomanz mencatatnya pada tahun 1502 M. {cite:yeomans-islamic-cairo-2006 p.151} {cite:yeomans-islamic-cairo-2006 p.233} Khayr Bey, wakil Aleppo, adalah diplomat di istana Ottoman, dan Al-Ghuri menirunya dalam pertempuran [[event/marj-dabiq-922|Marj Dabiq]] Al-Maysara al-Maysara, yang pada saat kritis berpihak pada Selim dan mengangkatnya ke Mesir, yang disebut Yumanz sebagai pengkhianatan; Khair Bey mengadopsi pakaian, bahasa, dan budaya Ottoman. {cite:yeomans-islamic-cairo-2006 p.233}
+## Overview
+The Ottoman conquest did not end Mamluk architecture at once, and one of the finest buildings of the period is the mosque of the amir Khayrbak (1520-1521) on Sharia Bab al-Wazir near the Citadel; Yeomans's map gives 1502. {cite:yeomans-islamic-cairo-2006 p.151} {cite:yeomans-islamic-cairo-2006 p.233} Khayrbak, governor of Aleppo, knew the Ottoman court as a diplomat; al-Ghuri gave him the left wing at [[event/marj-dabiq-922|Marj Dabiq]], and at a decisive moment he went over to Selim, who made him governor of Egypt, an act Yeomans calls treachery; Khayrbak adopted Ottoman dress, language and culture. {cite:yeomans-islamic-cairo-2006 p.233}
 
-## Konstruksi
-Masjid ini tidak dibangun dengan gaya Ottoman; melainkan, ini adalah salah satu bangunan Mamluk akhir yang paling menonjol: sebuah kubah dengan Arabesque yang saling terhubung sebanding dengan karya Qaitbay, sebuah menara di atas dasar persegi dengan batang segi delapan dengan ceruk melengkung, dan satu lagi bata silinder dengan tulisan plester geometris, dengan langit-langitnya dihilangkan. {cite:yeomans-islamic-cairo-2006 p.233} Denah kubah yang tidak beraturan dengan sudut tajamnya menarik perhatian dari Jalan Bab El-Wazir, dan kubah ini terhubung dengan sebuah lengkungan ke sebuah istana [[building/amir-alin-aq-palace-cairo|Pangeran Allen Aq]] yang direnovasi oleh Khayr Bek dan dihuni olehnya, sebuah susunan langka yang menghubungkan makam dengan istana. {cite:yeomans-islamic-cairo-2006 p.233}
+## The building
+He did not build in the Ottoman style: the mosque is one of the most distinctive late Mamluk buildings, its dome of interlaced arabesque equal to Qaytbay's work, its minaret on a square base with a keel-niched octagonal shaft and a brick cylinder covered in geometric stucco, its pavilion top removed. {cite:yeomans-islamic-cairo-2006 p.233} The mausoleum's irregular, sharp-angled plan strikes the eye from Bab al-Wazir, and an arch joins it to the palace of the [[building/amir-alin-aq-palace-cairo|amir Alin Aq]], which Khayrbak refurbished and lived in, an unusual link of tomb and palace. {cite:yeomans-islamic-cairo-2006 p.233}
 
-## Rumah Doa
-Rumah doa ini unik dan berbeda dari gaya aula: tiga ubin dengan kubah bersilang dari batu putih dan lentera oktagonal di tengah. Diduga atap kayu memang dimaksudkan, sehingga kelangkaan kayu memaksa kubah batu dibuat. Hal ini ditunjukkan oleh lengkungan yang menghalangi jendela di atas mihrab; kubah tersebut mungkin merupakan peninggalan Levant karena kuil tinggi Khayr Bey di Aleppo. {cite:yeomans-islamic-cairo-2006 p.234}
+## The prayer hall
+The prayer hall is unique, departing from the qa'a plan: three cross-vaulted bays in ablaq stone with an octagonal lantern over the centre; a wooden roof may have been intended but timber shortage forced stone vaults, as the arches blocking the windows over the mihrab suggest, and the vaults may also reflect Syrian influence from Khayrbak's years at Aleppo. {cite:yeomans-islamic-cairo-2006 p.234}

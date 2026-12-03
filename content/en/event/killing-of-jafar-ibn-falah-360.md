@@ -2,14 +2,13 @@
 id: event/killing-of-jafar-ibn-falah-360
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/killing-of-jafar-ibn-falah-360.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada tahun 360 H, Ja'far ibn Falah al-Qatami, gubernur Ubaydi Suriah, dibunuh oleh al-Hasan ibn Ahmad al-Qarmati, yang dikenal sebagai al-Asam {cite:shadharat-dhahab p. 29}.
+## Summary
+In 360 AH Ja'far ibn Falah al-Kutami, the Ubaydid governor of Syria, was killed by al-Hasan ibn Ahmad al-Qarmati, known as al-A'sam {cite:shadharat-dhahab p. 29}.
 
-## Pertempuran di Sungai Yazid
-Ja'far berkemah di bukit di atas Sungai Yazid di luar Damaskus. 'Asim datang melawannya. Ja'far keluar menemuinya saat ia sakit, ditangkap oleh Qarmati, membunuhnya, dan banyak rekannya tewas. Ini terjadi pada hari Kamis, 6 Dhu al-Qi'dah. {cite:shadharat-dhahab p. 29}.
+## The battle at the river Yazid
+Ja'far camped on the mound above the river Yazid, outside Damascus. Al-A'sam came against him. Ja'far went out to meet him while he was ill, and the Qarmati captured and killed him, and killed many of his companions. This was on Thursday, 6 Dhu al-Qa'da {cite:shadharat-dhahab p. 29}.
 
-## Penguasa Fatimiyah pertama
-Ja'far adalah gubernur pertama yang diangkat oleh Ubaydi atas Damaskus. Ia merebut Al-Raml pada Dhu al-Hijjah tahun 358 H, kemudian Damaskus pada Muharram tahun 359 H, setelah berperang melawan rakyatnya {cite:shadharat-dhahab p. 29}.
+## The first Fatimid governor
+Ja'far was the first governor the Ubaydids appointed over Damascus. He took Ramla in Dhu al-Hijja 358 AH and then Damascus in Muharram 359 AH, after fighting its people {cite:shadharat-dhahab p. 29}.

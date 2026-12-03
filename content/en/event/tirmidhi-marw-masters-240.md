@@ -2,11 +2,10 @@
 id: event/tirmidhi-marw-masters-240
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/tirmidhi-marw-masters-240.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Tiga ulama tradisional di Marw Di antara delapan sheikh yang paling diandalkan al-Tirmidhi dalam Sunan-nya: Mahmoud ibn Ghailan al-Adawi, Abu Ahmad al-Marwazi (meninggal 239), Ali ibn Hajar ibn Iyas al-Sa'di, Abu al-Hasan al-Marwazi (wafat 244), dari siapa dua Shaykh dan al-Nasa'i juga menjadi narator, dan Abd ibn Humayd ibn Nasr al-Kaysi, Abu Muhammad al-Marwazi, dari siapa ia banyak narasikan dalam kitab Tafsir 'an Sinana. {cite:mawsuat-a3lam-ulama-adaba p. 451}.
+Three of Marw's traditionists rank among the eight shaykhs al-Tirmidhi drew on most heavily in his Sunan: Mahmud ibn Ghaylan al-Adawi, Abu Ahmad al-Marwazi (d. 239), Ali ibn Hujr ibn Iyas al-Sa'di, Abu al-Hasan al-Marwazi (d. 244), from whom the two Shaykhs and al-Nasa'i also narrated, and Abd ibn Humayd ibn Nasr al-Kissi, Abu Muhammad al-Marwazi, from whom he narrated most profusely in the Tafsir book of his Sunan {cite:mawsuat-a3lam-ulama-adaba p. 451}.
 
-## Status mereka di Sunan
-Al-Tirmidhi menceritakan sebagian besar narasi Sunan dari delapan sheikh terpercaya, yang sumber-sumbernya merupakan tiga perempat dari buku ini: ketiga Marwadhi ini, bersama Qutaybah ibn Sa'id, Hanad ibn al-Sari, Ahmad ibn Mani, Abu Kurayb, dan Muhammad ibn Bashar Bandar {cite:mawsuat-a3lam-ulama-adaba p. 451}.
+## Their place in the Sunan
+Al-Tirmidhi narrated most in his Sunan from eight trustworthy shaykhs, whose material together makes three quarters of the book: these three Marwazis alongside Qutayba ibn Sa'id, Hannad ibn al-Sari, Ahmad ibn Mani', Abu Kurayb and Muhammad ibn Bashshar Bundar {cite:mawsuat-a3lam-ulama-adaba p. 451}.

@@ -2,40 +2,39 @@
 id: person/hamza-shakkur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamza-shakkur.md}
+translators: []
 ---
 
-# Hamza Shakur
+# Hamza Shakkur
 
 ## Summary
 
-Hamza Shakour (1944 – 4 Februari 2009) adalah salah satu penyanyi Suriah paling penting pada paruh kedua abad kedua puluh, dijuluki Sheikh Nyanyian, dan merupakan seorang penyanyi. [[building/umayyad-mosque|Masjid Umayyah]] di Damaskus dan presiden Asosiasi Penyanyi di Suriah. {cite:wikipedia-hamza-shakkur-ar} {cite:wikidata-hamza-shakkur}
+Hamza Shakkur (1944 – 4 February 2009) was one of Syria's foremost munshids of the later twentieth century, called 'the shaykh of munshids', singer of the [[building/umayyad-mosque|Umayyad Mosque]] of Damascus and president of Syria's league of munshids. {cite:wikipedia-hamza-shakkur-ar} {cite:wikidata-hamza-shakkur}
 
-## Asal Usul
+## Early life
 
-Ia lahir di lingkungan Qaboun pada tahun [[place/damascus|Damaskus]] Pada tahun 1944, ayahnya menjadi muezzin di Masjid Al-Hay Al-Kabir, menemaninya ke masjid, dan ia menghadiri zawiya Sufi bersamanya saat kecil: Rashidiyya, Hashimiyya, Rifa'iyya, Sa'diyya, dan Naqshbandi. Ia belajar adhan pada usia sepuluh tahun, dan Sheikh Muhammad Hamza Al-Qabouni menemukan bakatnya, mengajarinya Tajweed, bahasa Arab, puisi, dan improvisasi. Ia kemudian bergabung dengan kelompok Sheikh Saeed Farhat, yang mengajarinya seni melantunkan dan mengkomposisi. {cite:wikipedia-hamza-shakkur-ar}
+He was born in 1944 in the al-Qaboun quarter of [[place/damascus|Damascus]]. His father, a muezzin at the quarter's great mosque, took him to the mosque and to the Sufi lodges — the Rashidiyya, Hashimiyya, Rifa'iyya, Sa'diyya and Naqshbandiyya. He learned the adhan at ten; Shaykh Muhammad Hamza al-Qabuni discovered his voice and taught him tajwid, Arabic, poetry and improvisation, and he then joined the ensemble of Shaykh Sa'id Farhat, who taught him the arts of inshad and composition. {cite:wikipedia-hamza-shakkur-ar}
 
-## Sang Penyanyi dan Atlet
+## Munshid and athlete
 
-Pada tahun 1958, ia merekam doa dan permohonan televisi pertamanya, serta lagu kebangsaan selama masa persatuan. Pada tahun 1960, ia mulai berolahraga binaraga dan angkat besi, memenangkan kejuaraan Damaskus pada tahun 1963 dan kejuaraan Suriah pada tahun 1966, kemudian diangkat menjadi penyanyi kelompok Umayya yang berafiliasi dengan Kementerian Kebudayaan dan melakukan perjalanan bersama mereka ke Eropa. Ia memimpin Asosiasi Penyanyi di Suriah sejak 1974, yang mencakup Tawfiq Al-Munajjid, Suleiman Dawood, dan Said Farhat. {cite:wikipedia-hamza-shakkur-ar}
+In 1958 he first recorded supplications for television, and a national anthem during the union with Egypt. From 1960 he took up bodybuilding and weightlifting, winning the Damascus title in 1963 and the Syrian title in 1966, and was then appointed singer of the Ministry of Culture's Umayya ensemble, touring Europe with it. From 1974 he presided over Syria's league of munshids, which included Tawfiq al-Munajjid, Sulayman Dawud and Sa'id Farhat. {cite:wikipedia-hamza-shakkur-ar}
 
-## Al-Kindi Band
+## Ensemble Al-Kindi
 
-Pada tahun 1983, ia mendirikan kelompok nyanyian keagamaan atas inisiatif seniman Prancis Julien Weiss, yang datang ke Damaskus dan memeluk Islam serta dinamai Jalaluddin Weiss, dinamai 'Al-Kindi' sesuai nama filsuf tersebut [[person/al-kindi|Yaqub bin Ishaq al-Kindi]]. Ia mendirikan program Sufi dari warisan Damaskus yang berubah setiap tiga tahun, berkeliling dunia dari India hingga Amerika Serikat dengan nyanyian dan lukisan kerajaan. {cite:wikipedia-hamza-shakkur-ar}
+In 1983 he founded a religious-song ensemble at the initiative of the French musician Julien Weiss, who had come to Damascus, embraced Islam and taken the name Jalal al-Din Weiss; it was named Al-Kindi after the philosopher [[person/al-kindi|Ya'qub ibn Ishaq al-Kindi]]. Shakkur built it a Damascene Sufi programme renewed every three years, and the ensemble toured from India to the United States with song and the Mevlevi ceremony. {cite:wikipedia-hamza-shakkur-ar}
 
-Sejak 2001, ia telah mengadakan beberapa konser bersama Pastor Elias Zahlawi untuk memperkuat persaudaraan Islam-Kristen dan berpartisipasi dalam festival internasional. {cite:wikipedia-hamza-shakkur-ar}
+From 2001 he gave several concerts with Father Elias Zahlaoui to promote Muslim–Christian fellowship, and took part in international festivals. {cite:wikipedia-hamza-shakkur-ar}
 
 ## Death
 
-Ia meninggal dunia pada 4 Februari 2009, pada usia enam puluh lima tahun. {cite:wikipedia-hamza-shakkur-ar} {cite:wikidata-hamza-shakkur}
+He died on 4 February 2009, aged 65. {cite:wikipedia-hamza-shakkur-ar} {cite:wikidata-hamza-shakkur}
 
 ## Footprint
 
-Ia memiliki artikel di Wikipedia bahasa Arab saja menurut Wikidata pada 6 November 2026. {cite:wikidata-hamza-shakkur}
+Wikidata listed an article on him in Arabic Wikipedia only on 6 November 2026. {cite:wikidata-hamza-shakkur}
 
-## Referensi
+## References
 
-- Artikel Wikipedia Arab, ditinjau 15 Maret 2023. {cite:wikipedia-hamza-shakkur-ar}
+- Arabic Wikipedia article, revision of 15 March 2023. {cite:wikipedia-hamza-shakkur-ar}
 
-- Elemen Wikidata Q12208840. {cite:wikidata-hamza-shakkur}
+- Wikidata item Q12208840. {cite:wikidata-hamza-shakkur}

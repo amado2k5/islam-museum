@@ -2,35 +2,34 @@
 id: event/saladin-jerusalem-583
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/saladin-jerusalem-583.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Suyuti menyebutkan bahwa pada tahun 583 H ia mengambil alih [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] banyak wilayah Levantine yang berada di bawah kendali bangsa Frank, yang terbesar di antaranya [[place/jerusalem|Yerusalem]]. Masa tinggalnya di tangan Franka selama sembilan puluh satu tahun. {cite:tarikh-khulafa-minhaj-1434 p.692-693}
+## Overview
+Al-Suyuti says that in 583 AH [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] took many of the Syrian lands held by the Franks, the greatest of them [[place/jerusalem|Jerusalem]]. Its stay in Frankish hands had lasted ninety-one years. {cite:tarikh-khulafa-minhaj-1434 p.692-693}
 
-## Setelah Pemulihan
-Sultan menghilangkan barang antik yang dibuat oleh bangsa Franka dan menghancurkan gereja-gereja yang mereka bangun, lalu membangun gereja di lokasi sekolah untuk Shafi'iyyah. Ia tidak menghancurkan sampah tersebut, mengikuti contoh Umar ketika ia tidak menghancurkannya saat Yerusalem ditaklukkan. {cite:tarikh-khulafa-minhaj-1434 p.692-693}
+## After the recovery
+The sultan removed the monuments the Franks had made and tore down the churches they had built, and in place of one church built a madrasa for the Shafi'is. He did not demolish the Holy Sepulchre, following the example of Umar, who did not demolish it when he took Jerusalem. {cite:tarikh-khulafa-minhaj-1434 p.692-693}
 
-Al-Suyuti melaporkan bahwa Ibn Burjan menyebutkan dalam komentarnya tentang Surah Ar-Rum bahwa Yerusalem tetap berada di bawah kendali Romawi hingga tahun 583 H, kemudian menjadi Rumah Islam. Abu Shama menggambarkan hal ini sebagai aneh, dan bahwa Ibn Burjan meninggal jauh sebelum itu. {cite:tarikh-khulafa-minhaj-1434 p.692-693}
+Al-Suyuti relates that Ibn Barjan said in his commentary on the surah of al-Rum that Jerusalem would remain in the hands of the Romans until 583 AH, and then would become a Muslim house. Abu Shama describes this as a strange claim, and says that Ibn Barjan had died long before. {cite:tarikh-khulafa-minhaj-1434 p.692-693}
 
 ## From Sheikh Omar Abdelkafy's lecture series Al Dinu Al Qayem
 
-Sheikh (pendapat pribadi) percaya bahwa perjuangan Palestina adalah perjuangan Islam, bahwa tanah Palestina adalah wakaf Islam, dan bahwa Umar ibn Al-Khattab secara khusus memberikan dana kepada Yerusalem (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:12:00}.
+The speaker's view (opinion): the Palestine question is an Islamic question, the land of Palestine is an Islamic endowment, and Umar ibn al-Khattab endowed Jerusalem in particular (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:12:00}.
 
-Sheikh (pendapat pribadi) menggambarkan situasi Palestina sebagai sesuatu yang memalukan dan menyebutkan dua sikap dalam sejarah Yerusalem: penaklukan Islam, dan kemudian masa para Tentara Salib {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:03:30}.
+The speaker's view (opinion): the state of Palestine is shameful, and he names two moments in Jerusalem's history: the Islamic conquest, and the time of the Crusaders {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:03:30}.
 
-Sheikh menyebutkan bahwa Masjid Al-Aqsa tetap diduduki oleh para Tentara Salib selama sembilan puluh dua tahun (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:09:30}, dan ia mengatakan di tempat lain bahwa Yerusalem tetap berada di tangan para penindas selama hampir seratus tahun, lalu dikembalikan (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:22:00}.
+He says al-Aqsa remained under Crusader occupation for ninety-two years (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:09:30}, and says elsewhere that Jerusalem was held by wrongdoers for nearly a century before it was returned (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:22:00}.
 
-Sheikh menggambarkan khotbah hakim pada hari Yerusalem dipulihkan setelah sembilan puluh dua tahun pendudukan (needs_source) Ia memulainya dengan Surah Al-Fatiha dan membacanya hingga akhir {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:14:00}, lalu ia berdoa untuk raja yang adil, Salah al-Din, {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:13:00}.
+He describes the judge's sermon on the day Jerusalem returned after ninety-two years of occupation (needs_source). The judge began with the Opening chapter and recited it to the end {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:14:00}, then prayed for the just king Salah al-Din {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:13:00}.
 
-Sheikh menyebutkan bahwa hakim berdoa untuk sahabat Abu Bakr, Umar, Uthman, dan Ali, dan mengatakan tentang Umar bahwa dia adalah yang pertama menghapus simbol salib dari Rumah (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:20:30}.
+He recounts that the judge prayed for Abu Bakr, Umar, Uthman and Ali, and said of Umar that he was the first to remove the Crusader rites from the House (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:20:30}.
 
-Sheikh Al-Qadi mengingatkan Salah al-Din tentang doa agar Allah membersihkan Masjid Al-Aqsa dari para politeis dan melaksanakan perintah serta larangan-Nya di Timur dan Barat {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:43:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:44:00}.
+He recounts the judge's prayer for Salah al-Din: that God cleanse al-Aqsa of the polytheists, and that his command and prohibition take effect in the East and the West {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:43:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:44:00}.
 
-Sheikh menyebutkan bahwa hakim mengatakan tentara dihormati dengan membebaskan Masjid Al-Aqsa, dan siapa pun yang didukung oleh Tuhan tidak akan disakiti oleh siapa pun {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:29:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:32:00}. Sheikh (pendapat pribadi) percaya bahwa kemenangan adalah kehendak Tuhan, bukan hanya tindakan Muslim {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:21:30}.
+He recounts that the judge said the army had been honoured to free al-Aqsa, and that no one can harm the one whom God has helped to victory {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:29:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:32:00}. The speaker's view (opinion): the victory was God's pleasure, not the Muslims' doing alone {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:21:30}.
 
-Sheikh mengatakan bahwa para Sahabat mengajarkan kita bahwa Yerusalem akan diduduki dua kali, dan kata kerja waktu sekarang dalam ayat tersebut menunjukkan kesinambungan (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:25:30}, dan janji pertama dari dua janji tersebut dibaca sebagai memasuki kehidupan Yerusalem tanpa perang {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:23:00}.
+He says the Companions taught that Jerusalem would be occupied twice, and that the present tense in the verse signifies continuity (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:25:30}. He reads the first of the two warnings as Umar's entry into Jerusalem without battle {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 00:23:00}.
 
-Sheikh (pendapat pribadi) percaya bahwa Masjid Al-Aqsa hanya akan kembali melalui monoteisme murni {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 01:08:00}.
+The speaker's view (opinion): al-Aqsa returns only through pure monotheism {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep07 01:08:00}.
 
-Sang Sheikh menceritakan bahwa para sahabat meminta Bilal untuk memanggil adhan di Masjid Al-Aqsa, dan ia memanggil adhan tersebut, yang membuat semua yang hadir menangis {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep08 00:19:30}.
+He recounts that the Companions asked Bilal to call the adhan at al-Aqsa, and that when he did, he moved everyone present to tears {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep08 00:19:30}.

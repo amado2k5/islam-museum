@@ -2,17 +2,16 @@
 id: person/bilal-ibn-abi-al-darda
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bilal-ibn-abi-al-darda.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Bilal ibn Abi al-Darda al-Ansari menceritakan dari ayahnya dan dari um al-Darda, dan Abu Mushir mengatakan bahwa ia lebih tua dari um al-Darda yang Muda. {cite:siyar-alam-nubala-ideas-house ص1242}. Al-Bukhari menyebutnya Pangeran Levant {cite:siyar-alam-nubala-ideas-house ص1242}.
+Bilal ibn Abi al-Darda al-Ansari narrated from his father and from Umm al-Darda, and Abu Mushir said he was older than Umm al-Darda the Younger {cite:siyar-alam-nubala-ideas-house ص1242}. Al-Bukhari calls him the emir of al-Sham {cite:siyar-alam-nubala-ideas-house ص1242}.
 
 ## Teachers and students
-Ia menceritakan dari ayahnya dan ibu dari Darda {cite:siyar-alam-nubala-ideas-house ص1242}. Khalid ibn Muhammad al-Thaqafi, Hamwa ibn Muslim, Ibrahim ibn Abi Abla, Harith ibn Uthman, dan Abu Bakr ibn Abi Maryam menceritakan dari beliau. {cite:siyar-alam-nubala-ideas-house ص1242}.
+He narrated from his father and Umm al-Darda {cite:siyar-alam-nubala-ideas-house ص1242}. Khalid ibn Muhammad al-Thaqafi, Humayd ibn Muslim, Ibrahim ibn Abi Abla, Hariz ibn Uthman and Abu Bakr ibn Abi Maryam narrated from him {cite:siyar-alam-nubala-ideas-house ص1242}.
 
-## Hakim dan penguasa
-Saeed bin Abdulaziz mengatakan ia mengambil alih kekuasaan setelah Al-Nu'man bin Al-Bashir, dan ketika Abd al-Malik menjadi Khalifah, ia menggantikannya dengan Abu Idris Al-Khawlani {cite:siyar-alam-nubala-ideas-house ص1242}. Al-Dhahabi menyebutkan di antara sumbernya laporan Al-Qudat, sejarah Ibn Asakir, dan penyempurnaan Tahdib {cite:siyar-alam-nubala-ideas-house ص1242}.
+## Judge and governor
+Sa'id ibn Abd al-Aziz says he held the judgeship after al-Nu'man ibn Bashir, and when Abd al-Malik became caliph he replaced him with Abu Idris al-Khawlani {cite:siyar-alam-nubala-ideas-house ص1242}. Al-Dhahabi lists among his sources Akhbar al-Qudat, Ibn Asakir's history and Tahdhib al-Tahdhib {cite:siyar-alam-nubala-ideas-house ص1242}.
 
-## Kematiannya
-Abu Ubaid mengatakan bahwa ia meninggal pada tahun 93 H {cite:siyar-alam-nubala-ideas-house ص1242}.
+## His death
+Abu Ubayd said he died in 93 AH {cite:siyar-alam-nubala-ideas-house ص1242}.

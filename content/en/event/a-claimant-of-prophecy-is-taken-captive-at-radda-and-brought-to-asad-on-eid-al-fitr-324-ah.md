@@ -1,13 +1,12 @@
 ---
-id: event/a-claimant-of-prophecy-is-taken-captive-at-radda-and-brought-to-asad-on-eid-al-fitr-324-ah
+id: "event/a-claimant-of-prophecy-is-taken-captive-at-radda-and-brought-to-asad-on-eid-al-fitr-324-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/a-claimant-of-prophecy-is-taken-captive-at-radda-and-brought-to-asad-on-eid-al-fitr-324-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Asad mengirim para pemimpinnya untuk menanggapi perjanjian. Mereka menangkap pengklaim kenabian tanpa janji keselamatan, membawanya kepada Asad pada Idul Fitri 324 H, dan memenjarakannya.
+Asad sends his commanders to Radda. They take the claimant of prophecy captive, without a pledge of safety, and bring him to Asad on Eid al-Fitr 324 AH, and Asad has him imprisoned.
 
 ## Detail
-Kitab itu mengatakan bahwa Asad mengirim pemimpin dan pembimbingnya ke Rida dan menulis kepada rakyatnya, banyak di antaranya memberikan janji kepadanya. Kemudian para pria itu mengejar pengklaim kenabian hingga menangkapnya sebagai tawanan, tanpa jaminan keselamatan, dan membawanya kepada Al-Asad saat ia masih rendah diri pada Idul Fitri 324 H. Asad menahannya di penjara. Penulis menambahkan bahwa Tuhan telah menghancurkan harapan pengklaim dan membatalkan rencananya; ini adalah penilaian penulis dan bukan bagian dari narasi.
+The book says Asad sent his commanders and captains to Radda and wrote to its people, and many of them gave him their pledge. The men then went after the claimant of prophecy until they took him captive, not under any pledge of safety, and brought him to Asad humbled on Eid al-Fitr 324 AH. Asad had him kept in prison. The author adds that God defeated the claimant's hope and undid his schemes; that is the author's judgement, not part of the narrative.

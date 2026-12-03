@@ -2,34 +2,30 @@
 id: concept/sabb-al-sahaba
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/sabb-al-sahaba.md}
+translators: []
 ---
-## Ringkasan
-Sheikh Sabb dianggap sebagai salah satu sahabat Nabi, penyakit lidah yang sangat serius, dan ia berharap mereka yang terkena penyakit itu akan bertobat sebelum meninggalkan dunia ini. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:00:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:00:30}
+## Summary
+The Sheikh counts reviling any of the Prophet's Companions as a very grave fault of the tongue, and hopes that whoever is afflicted with it repents before leaving this world. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:00:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:00:30}
 
-## Para Sahabat adalah sahabat Tuhan
-Ia mengutip hadis Qudsi dalam dua Sahih tentang mereka yang bermusuhan dengan sahabat Allah, dan tertulis di dalamnya: Jika para sahabat bukan sahabat Allah, maka tidak ada sahabat Allah di bumi. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:00:30} Ia mengutip dari [[person/al-shafii|Al-Shafi'i]] bahwa sahabat Allah adalah para cendekiawan, dan jika para sarjana bukan orang kudus, maka tidak ada penjaga Tuhan. Lalu dia berkata: Lalu bagaimana dengan sahabat-sahabat Nabi? {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:01:00}
+## The Companions as friends of God
+He cites a hadith qudsi in the two Sahihs about whoever shows enmity to a friend of God, and says: if the Companions are not God's friends, then God has no friend on earth. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:00:30} He quotes [[person/al-shafii|al-Shafi'i]] as saying that God's friends are the scholars, and that if the scholars are not, God has no friend; then he asks: how much more the Companions of the Prophet? {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:01:00}
 
-## Hadis melarang menghina mereka
-Ia menyebutkan hadits yang melarang menghina para Sahabat, menyatakan bahwa menghabiskan waktu di gunung seperti Uhud untuk emas tidak mencapai panjang satu atau setengahnya, dan hadis memperingatkan agar tidak menggunakannya untuk tujuan apapun, menyamakan pepatah "Allah, Allah mengenai sahabatku" dengan pepatah "Api, api" sebagai peringatan. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:01:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:01:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:02:00} Ia menyebutkan hadits dari Anas tentang mereka yang menghina para Sahabat, dan sebuah riwayat yang melarang makan bersama mereka yang mengkritik mereka, duduk bersama mereka, menikahkan mereka, dan berdoa untuk mereka dan bersama mereka, dan ia menceritakannya sesuai kehadirannya. ⁦(needs_source: الروايتان لم تُخرَّجا في التسجيل)⁩. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:04:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:05:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:05:30} Hadits Ibn Mas'ud tentang pengekangan disebutkan ketika para Sahabat disebutkan. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:05:30}
+## Hadiths forbidding reviling them
+He mentions the hadith forbidding the reviling of the Companions, in which spending gold the size of Mount Uhud does not reach a handful of theirs or half of it, and the hadith warning against making them a target; he likens the words 'God, God, regarding my Companions' to someone crying 'fire, fire!' in warning. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:01:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:01:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:02:00} He mentions a hadith from Anas about those who revile the Companions, and a report forbidding eating, sitting, intermarrying and praying with those who disparage them, as these reached him (needs_source: neither report is referenced in the recording). {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:04:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:05:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:05:30} He mentions Ibn Mas'ud's hadith on holding back when the Companions are mentioned. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:05:30}
 
-## Mengapa dia menganggapnya berbahaya?
-Ia percaya bahwa para Sahabat adalah mereka yang mendahului dalam iman, berjuang, menyebarkan agama, dan mengajarkan kepada manusia hukum wajib serta Sunnah, dan tanpa mereka, tidak akan ada asal-usul, cabang, atau hadits agama yang sampai kepada kita. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:03:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:03:30} Diputuskan bahwa siapa pun yang mengkritik Para Sahabat akan dikeluarkan dari agama seperti panah dicabut dari batu, dan penghinaan itu menunjukkan kebencian di hati terhadap orang-orang terbaik setelah Nabi. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:03:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:04:00} Ini adalah penilaiannya sendiri, museum mengaitkannya dengan dia.
+## Why he holds it grave
+He holds that the Companions were the first to believe, strove, spread the religion and taught people the obligations and the sunna, and that without them neither a root nor a branch of the religion, nor a single hadith of the Prophet, would have reached us. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:03:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:03:30} He judges that whoever attacks the Companions leaves the religion as an arrow passes through its target, and that reviling them shows the rancour in the heart against the best people after the Prophet. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:03:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:04:00} This judgement is his; the museum reports it as his.
 
-## Contoh kebajikan mereka yang diceritakan
-- [[person/abu-bakr|Abu Bakr]]: Ia menahan diri untuk tidak memberikan tunjangan pada [[person/mistah-ibn-uthatha|Perabot Kopi Datar]] Ketika ia menyelami kisah fitnah, kemudian kembali ketika ayat pengampunan diwahyukan dalam Surah An-Nur, dan deskripsi Al-Qur'an tentang dirinya sebagai teman di gua disebutkan. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:06:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:07:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:07:30}
-- [[person/uthman-ibn-affan|Osman]]: Ia mempersiapkan pasukan penderitaan dan menikahkan dua putri kepada Nabi. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:07:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:08:00}
-- [[person/ali-ibn-abi-talib|Ali]]: Hadis Manzalah disebutkan. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:08:00}
-- [[person/saad-ibn-abi-waqqas|Saad]]: Tertulis pepatah Nabi tentang dia, 'Ini pamanku.' {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:08:00}
-- Al-Muhajirun dan Al-Ansar: Pujian Al-Qur'an karena lebih memilih Ansar. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:08:30}
+## Examples of their merits, as he tells them
+- [[person/abu-bakr|Abu Bakr]]: he stopped supporting [[person/mistah-ibn-uthatha|Mistah ibn Uthatha]] when Mistah took part in the slander against Aisha, then resumed when the verse on pardon in Surat al-Nur came down; he also mentions the Qur'an's description of him as the companion in the cave. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:06:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:07:00} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:07:30}
+- [[person/uthman-ibn-affan|Uthman]]: equipped the army of hardship and married two daughters of the Prophet. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:07:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:08:00}
+- [[person/ali-ibn-abi-talib|Ali]]: he mentions the hadith of the station (like Harun to Musa). {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:08:00}
+- [[person/saad-ibn-abi-waqqas|Sa'd]]: he mentions the Prophet's words 'this is my maternal uncle'. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:08:00}
+- The Emigrants and the Helpers: he mentions the Qur'an's praise of the Helpers' self-preference. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:08:30}
 
-Lihat juga: [[concept/hubb-al-sahaba|Cinta pada Para Pendamping]].
+See also: [[concept/hubb-al-sahaba|love of the Companions]].
 
 :::perspectives
-- **Pendapat teolog (Ahl al-Sunnah):** Menghina para Sahabat adalah penyakit serius, dan siapa pun yang mengkritik mereka meninggalkan agama kecuali mereka bertobat. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:03:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:09:30}
-- **Opini Akademis:** Belum didokumentasikan dengan sumber.
+- **Speaker's view (Sunni):** reviling the Companions is a grave fault, and whoever attacks them leaves the religion unless he repents. {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:03:30} {cite:assabile-omar-abdelkafy nafahat-ramadaneya-1436-h/ep04 00:09:30}
+- **Academic view:** not yet sourced.
 :::
-
-## In the Encyclopedia of Islamic Content
-Kartu ini dianggap sebagai kejahatan besar dan besar terhadap Para Sahabat yang merusak agama pemiliknya, dan disebutkan bahwa mereka mendukung agama tersebut dan menyampaikannya kepada masyarakat, serta bahwa Tuhan telah menyucikan mereka. {cite:islamenc 114/22521}

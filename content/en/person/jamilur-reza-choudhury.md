@@ -2,23 +2,22 @@
 id: person/jamilur-reza-choudhury
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jamilur-reza-choudhury.md}
+translators: []
 ---
-# Jamilur Raza Chowdhury
+# Jamilur Reza Choudhury
 
 ## Summary
-Jamilur Raza Chowdhury (15 November 1943 – 28 April 2020) adalah seorang insinyur sipil, profesor universitas, dan pemimpin pendidikan dari Bangladesh. Ia belajar teknik struktur di Bangladesh University of Engineering and Technology (BUET) selama hampir empat dekade, menjadi Wakil Presiden pertama Brak University, kemudian Wakil Presiden University of Asia and the Pacific, dan menjabat sebagai penasihat pemerintahan sementara pada tahun 1996. Ia dianugerahi gelar Profesor Nasional pada tahun 2018. {cite:wikipedia-jamilur-reza-choudhury-en}
+Jamilur Reza Choudhury (15 November 1943 – 28 April 2020) was a Bangladeshi civil engineer, professor and education leader. He taught structural engineering at the Bangladesh University of Engineering and Technology (BUET) for almost four decades, became the first vice-chancellor of BRAC University and then vice-chancellor of the University of Asia Pacific, advised the caretaker government of 1996, and was named a National Professor of Bangladesh in 2018. {cite:wikipedia-jamilur-reza-choudhury-en}
 
-## Kehidupan Awal dan Pendidikan
-Chowdhury lahir pada 15 November 1943 di Sylhet, di Provinsi Assam, yang saat itu merupakan India Britania. (Artikel yang menjadi dasar catatan ini menyebutkan tahun 1942 dalam teks pengantar dan 1943 dalam infobox serta teks pendiriannya; artikel ini diadopsi di sini pada tahun 1943.) Ayahnya, Obaid Reda Chowdhury, adalah seorang insinyur sipil yang memindahkan keluarganya ke Dhaka pada tahun 1952. Ia belajar di Mymensingh Zilla School, St. Gregory School, dan Dhaka College, meraih gelar Sarjana Teknik Sipil dengan predikat kehormatan kelas satu dari Boyet pada tahun 1963, kemudian gelar magister Teknik Struktur Lanjutan (1965), dan PhD dalam Dinding Partisi dan Analisis Bangunan Tinggi (1968) dari University of Southampton. {cite:wikipedia-jamilur-reza-choudhury-en}
+## Early life and education
+Choudhury was born on 15 November 1943 in Sylhet, then in Assam Province, British India. (The article on which this record rests prints 1942 in its lead but 1943 in its infobox and early-life text; 1943 is the date carried here.) His father, Abid Reza Choudhury, was a civil engineer who moved the family to Dhaka in 1952. He studied at Mymensingh Zilla School, St Gregory's High School and Dhaka College, and took a first-class honours degree in civil engineering from BUET in 1963, followed by a master's in advanced structural engineering (1965) and a PhD on shear walls and high-rise structures (1968), both at the University of Southampton. {cite:wikipedia-jamilur-reza-choudhury-en}
 
 ## Career
-Ia bergabung dengan Boet sebagai dosen pada tahun 1963, menjadi profesor penuh pada tahun 1976, dan mengelola pusat komputer selama sekitar sepuluh tahun. Setelah pensiun dari Boet pada tahun 2001, ia menjadi Wakil Presiden pertama Universitas Brac hingga 2010, kemudian Wakil Presiden Universitas Asia dan Pasifik dari Mei 2012 hingga wafatnya. Pada tahun 1996, ia menjabat selama tiga bulan sebagai penasihat tingkat menteri dalam pemerintahan sementara. Ia memimpin dan berpartisipasi dalam panel ahli untuk proyek infrastruktur terbesar di negaranya, termasuk Jembatan Padma, Jembatan Jamuna (Bangabandhu), dan Terowongan Karnafuli, serta memimpin Komite Olimpiade Matematika Bangladesh sejak 2003. {cite:wikipedia-jamilur-reza-choudhury-en}
+He joined BUET as a lecturer in 1963, became a full professor in 1976, and directed its computer centre for about ten years. After retiring from BUET in 2001 he served as the first vice-chancellor of BRAC University until 2010, and in May 2012 became vice-chancellor of the University of Asia Pacific, a post he held until his death. In 1996 he served for three months as an adviser, with ministerial rank, to the caretaker government of Bangladesh. He chaired or advised the expert panels of the country's largest infrastructure projects, including the Padma Bridge, the Jamuna (Bangabandhu) Bridge and the Karnaphuli Tunnel, and presided over the Bangladesh Mathematical Olympiad Committee from 2003. {cite:wikipedia-jamilur-reza-choudhury-en}
 
-## Penghargaan dan Kematian
-Chowdhury dianugerahi Medali Ekushi Padak, salah satu penghargaan sipil tertinggi Bangladesh, pada tahun 2017 dalam kategori ilmu pengetahuan dan teknologi, dinobatkan sebagai Profesor Nasional pada tahun 2018, dianugerahi gelar doktor kehormatan di bidang teknik oleh Universitas Manchester pada tahun 2010, dan dianugerahi Ordo Matahari oleh Jepang pada tahun 2018. Ia meninggal karena serangan jantung di rumahnya di Danmundi, Dhaka pada 28 April 2020. {cite:wikipedia-jamilur-reza-choudhury-en}
+## Recognition and death
+Choudhury received the Ekushey Padak, one of Bangladesh's highest civilian honours, in 2017, in the category of science and technology, and was inducted as a National Professor in 2018; Manchester University gave him an honorary doctorate of engineering in 2010, and Japan awarded him the Order of the Rising Sun in 2018. He died of a heart attack at his home in Dhanmondi, Dhaka, on 28 April 2020. {cite:wikipedia-jamilur-reza-choudhury-en}
 
 ## Sources
-- Entitas sumber yang diidentifikasi di atas, disimpan dalam `data/source/`.
-- Revisi artikel ini harus bertanggal dan mencantumkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

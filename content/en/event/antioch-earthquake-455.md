@@ -2,12 +2,11 @@
 id: event/antioch-earthquake-455
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/antioch-earthquake-455.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Pada tahun 455 H, gempa bumi terjadi di Antiokhia, Latakia, dan sebagian tanah Roma (tanah Bizantium); pada Dhu al-Hijra tahun itu, gempa bumi terjadi di tanah Wasit yang berlangsung lama. {cite:muntazam-ibn-al-jawzi j.8 p.566}
+## Summary
+In 455 AH there was an earthquake at Antioch, Latakia and part of the lands of Rum (Byzantine territory); and in Dhu al-Hijja of that year there was an earthquake in the land of Wasit that lasted a long time. {cite:muntazam-ibn-al-jawzi j.8 p.566}
 
 ## The scene
-Pada tahun yang sama, wabah melanda Madar, di mana sekitar seribu pemakaman diadakan dalam satu hari. Ini juga tahun Sultan Taghribek meninggal di Rai, setelah itu keponakannya Alp Arslan mengambil alih kerajaan. Pada Muharram 456, Raja Umid dari Qanduri ditangkap, dan Nizam al-Mulk dianugerahi jubah kehormatan. {cite:muntazam-ibn-al-jawzi j.8 p.566,574-576}
+In that same year a plague broke out in Mudar, from which about a thousand funerals went out in a single day. It was also the year in which Sultan Tughrilbek died at al-Rayy, and after him his nephew Alp Arslan took over the kingdom. In Muharram 456 Amid al-Mulk al-Kunduri was arrested, and Nizam al-Mulk was given a robe of honour. {cite:muntazam-ibn-al-jawzi j.8 p.566,574-576}

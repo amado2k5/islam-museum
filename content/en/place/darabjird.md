@@ -2,11 +2,10 @@
 id: place/darabjird
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/darabjird.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Darbajerd: sebuah kota di Persia. Al-Baldhuri menyebutkan bahwa itu adalah kuil besar berapi milik rakyat Persia dan agama mereka, dan Harbad menguasainya. Uthman ibn Abi al-As berdamai dengan kota itu demi uang, dengan syarat rakyatnya setara dengan mereka yang tanahnya telah ditaklukkan. {cite:futuh-buldan-maarif-1407}
+Darabjird: a city in Fars. al-Baladhuri reports that it was the great fire-temple of the people of Fars, and of their religion, and that the Herbad was over it. Uthman ibn Abi al-As made peace with it for money, and on the condition that its people should be equal to those whose lands had been conquered. {cite:futuh-buldan-maarif-1407}
 
 ## In Yaqut's Mu'jam al-Buldan
-Yaqut menulis nama Darabjird dan menamainya sebuah provinsi di Persia, dan banyak ulama menamainya berdasarkan nama tersebut; misalnya, pendakwah Abu Ali al-Hasan ibn Muhammad ibn Yusuf al-Darabjirdi disebutkan. {cite:mujam-al-buldan-sader-1995 2 p.419} Di pintu masuk yang sama, dua tempat lain dengan nama yang sama disebutkan: sebuah desa di daerah Istiqlal dengan tambang merkuri dan sebuah kawasan di Nishapur, yang membedakannya dari Provinsi Fars. {cite:mujam-al-buldan-sader-1995 2 p.419}
+Yaqut spells the name Darabjird and calls it a province in Fars, with many scholars named after it; he gives as an example the preacher Abu Ali al-Hasan ibn Muhammad ibn Yusuf al-Darabjirdi. {cite:mujam-al-buldan-sader-1995 2 p.419} In the same entry he lists two other places of the same name, a village in the district of Istakhr with a mercury mine and a quarter in Nishapur, which he keeps distinct from the province of Fars. {cite:mujam-al-buldan-sader-1995 2 p.419}

@@ -2,22 +2,22 @@
 id: person/asaf-jah-ii
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/asaf-jah-ii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/asaf-jah-ii.md}
 ---
 
 ## Résumé
 
-Mir Nizam Ali Khan, Asaf Jah II (7 mars 1734 – 6 août 1803) fut Nizam d'Hyderabad du 8 juillet 1762 à 1803, quatrième fils du fondateur de l'État, Asaf Jah I, et d'Umda Begum {cite:wikipedia-asaf-jah-ii-en}.
+Mir Nizam Ali Khan, Asaf Jah II (7 mars 1734 – 6 août 1803) fut le Nizam d'Hyderabad du 8 juillet 1762 à 1803, et le quatrième fils du fondateur de l'État, Asaf Jah I, et gouverneur de Begum. {cite:wikipedia-asaf-jah-ii-ar}.
 
-## Les guerres du Deccan et l'alliance britannique
+## Guerre du Deccan et Alliance britannique
 
-Il s'était fait un nom comme le principal commandant du Deccan contre les Marathes avant de s'emparer de Bidar, d'arrêter son frère Salabat Jung et d'être confirmé comme Subedar du Deccan par l'empereur moghol Shah Alam II {cite:wikipedia-asaf-jah-ii-en}. Son long règne fut marqué par la guerre contre les Peshwas marathes — la défaite à Kharda en 1795 lui coûta Daulatabad, Aurangabad et Sholapur ainsi qu'une lourde indemnité — et il conserva un corps commandé par des officiers français sous Monsieur Raymond comme pilier militaire {cite:wikipedia-asaf-jah-ii-en}. Voyant la chute de Tipu Sultan arriver, il entra en 1798 dans une alliance subsidiaire avec la Compagnie britannique des Indes orientales, et Hyderabad, un État comparable au Royaume-Uni en superficie et en population, devint un État princier au sein du Raj britannique {cite:wikipedia-asaf-jah-ii-en}. Il mourut au palais Chowmahalla, à Hyderabad, à l'âge de 69 ans, le 6 août 1803 {cite:wikipedia-asaf-jah-ii-en} {cite:wikipedia-asaf-jah-ii-ur}.
+Il était célèbre comme commandant suprême du Deccan contre les Marathes avant de capturer Bidar, de capturer son frère Salaba Jing, et d'établir le statut de Deccan par l'empereur moghol Shah Alam II Subdara. {cite:wikipedia-asaf-jah-ii-en}. Son long règne fut marqué par la guerre contre le Peshwa marathe, et la défaite à Kharda en 1795 lui coûta Daulatabad, Aurangabad et Sholapur, ainsi que de lourdes amendes, tandis qu'il maintint la légion dirigée par les Français sous le commandement de Monsieur Raymond à son service {cite:wikipedia-asaf-jah-ii-en}. Voyant la destruction imminente du sultan Tibu, il forma une alliance vassale avec la Compagnie britannique des Indes orientales en 1798, faisant d'Hyderabad — un État comparable en taille et population à la Grande-Bretagne — en un royaume sous le Raj britannique {cite:wikipedia-asaf-jah-ii-en}. Il mourut au palais Chumahalla à Hyderabad le 6 août 1803, à l'âge de soixante-neuf ans {cite:wikipedia-asaf-jah-ii-en} {cite:wikipedia-asaf-jah-ii-ur}.
 
 ## Foi
 
-Sa foi est enregistrée comme inconnue. Aucune source ne cite une école ou un ordre pour l'homme lui-même — la boîte d'information de l'article en anglais ne comporte pas de champ religieux, les articles en arabe et en ourdou ne mentionnent pas son madhhab, et Wikidata ne donne que l'islam {cite:wikipedia-asaf-jah-ii-en} {cite:wikidata-asaf-jah-ii}. Le caractère sunnite de la maison Asaf Jahi est un contexte dynastique, qui ne compte jamais comme attestation personnelle.
+Sa secte est listée comme inconnue. Aucune source de ce qui est lu ne mentionne la secte ou la méthode de l'homme lui-même : la boîte d'information de l'article en anglais ne traite pas du domaine religieux, les articles en arabe et en ourdou ne traitent pas de la doctrine, et Wikidata ne fournit que l'islam {cite:wikipedia-asaf-jah-ii-en} {cite:wikidata-asaf-jah-ii}. Le fait que la maison d'Aseef soit sunnite dans un contexte familial ne compte pas comme un témoignage personnel.
 
-## Notes pour les chercheurs
+## Note aux chercheurs
 
-L'article en anglais, l'article arabe et Wikidata s'accordent à la précision du jour à la fois sur sa naissance (7 mars 1734, associée dans l'article en ourdou au 1 Shawwal 1146 H) et sa mort (6 août 1803) {cite:wikipedia-asaf-jah-ii-en} {cite:wikipedia-asaf-jah-ii-ar} {cite:wikidata-asaf-jah-ii}. Aucune source lue ne soutient l'année de naissance 1727 parfois indiquée dans des listes plus anciennes. Ses avances par rapport à son père Asaf Jah I et à Hyderabad figurent dans ce document.
+Les articles en anglais, arabe et Wikidata s'accordent sur la précision de la naissance quotidienne (7 mars 1734, correspondant au 1er Shawwal 1146 H) et de sa mort dans l'article en ourdou (6 août 1803). {cite:wikipedia-asaf-jah-ii-en} {cite:wikipedia-asaf-jah-ii-ar} {cite:wikidata-asaf-jah-ii}. Il n'existe aucune source soutenant son année de naissance 1727, qui figure dans certaines anciennes listes. Sa relation avec son père Asif Jah I et la ville d'Hyderabad est mentionnée dans ce document.

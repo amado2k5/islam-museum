@@ -2,8 +2,7 @@
 id: person/al-sadid-ibn-makki
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-sadid-ibn-makki.md}
+translators: [ai]
 ---
 ## Overview
-Al-Mu'adal, sahabat terakhir dari penghafal Abu al-Qasim ibn Asakir, meninggal (Safar 652 H pada usia delapan puluh sembilan tahun); ia juga menceritakan dari Abu al-Fahm Abd al-Rahman ibn Abi al-'Ajayz dan Abu al-Ma'ali ibn Khaldun {cite:shadharat-dhahab p. 268}.
+Al-Mu'addil, the last of the hafiz Ibn 'Asakir's companions to die — Safar 652, aged eighty-nine; he also transmitted solely from Abu'l-Fahm 'Abd al-Rahman b. Abi'l-'Ajayiz and Abu'l-Ma'ali Ibn Khaldun {cite:shadharat-dhahab p. 268}.

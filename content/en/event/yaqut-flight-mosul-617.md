@@ -2,11 +2,10 @@
 id: event/yaqut-flight-mosul-617
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/yaqut-flight-mosul-617.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Masa tinggal Yaqut di Khwarezm singkat: ia menyerang bangsa Mongol dan melarikan diri, meninggalkan segalanya yang ia miliki, melarikan diri 'seperti seseorang yang bangkit dari kuburnya pada Hari Penghakiman,' mengalami kesulitan yang sulit dijelaskan {cite:shadharat-dhahab p. 121} {cite:mawsuat-a3lam-ulama-adaba p. 278}.
+## Summary
+Yaqut's stay in Khwarazm was short: the Mongols attacked and he fled leaving all he had, escaping 'like one raised from his grave on the Day of Resurrection', suffering hardships on the road that tire the tongue to describe {cite:shadharat-dhahab p. 121} {cite:mawsuat-a3lam-ulama-adaba p. 278}.
 
-## Pesan Mosul
-Ia tiba di Erbil pada tahun 617 namun tidak bisa menetap; ia menuju Mosul dalam keadaan kelelahan dan dari sana menulis surat kepada al-Qifti menceritakan kisahnya dan meminta izin untuk datang kepadanya—menggambarkan kesusahannya akibat serangan Mongol—lalu pergi ke Sinjar dan kemudian ke Aleppo {cite:encyclopaedia-of-islam-2 vol. 11 p. 265} {cite:mawsuat-a3lam-ulama-adaba p. 278}.
+## The Mosul letter
+He reached Irbil in 617 but could not settle; he went on to Mosul with his means exhausted and from there wrote al-Qifti a letter telling his story and asking leave to come to him — in it he describes his distress at the Mongol advance — then travelled to Sinjar and on to Aleppo {cite:encyclopaedia-of-islam-2 vol. 11 p. 265} {cite:mawsuat-a3lam-ulama-adaba p. 278}.

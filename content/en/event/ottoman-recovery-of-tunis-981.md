@@ -2,18 +2,17 @@
 id: event/ottoman-recovery-of-tunis-981
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ottoman-recovery-of-tunis-981.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sultan Selim II memerintahkan menterinya Sinan Pasha dan pelayannya Qilj Ali untuk menuju ke [[place/tunis|Tunisia]] untuk menaklukkannya sekali dan untuk selamanya serta mengembalikan pengaruh Kekaisaran Ottoman ke dalamnya. {cite:dawlat-uthmaniyya-salabi p.285}
+## Summary
+Sultan Selim II ordered his vizier Sinan Pasha and his admiral Kilij Ali to head for [[place/tunis|Tunis]] to take it permanently and restore Ottoman authority there. {cite:dawlat-uthmaniyya-salabi p.285}
 
-## Persiapan
-Dua ratus tiga puluh delapan kapal disiapkan dan para pendayung dibawa. Haidar Pasha, gubernur Ottoman di Tunis, mundur ke Kairouan dan mengumpulkan mujahidin setempat. {cite:dawlat-uthmaniyya-salabi p.285}
+## Preparation
+Two hundred and thirty-eight ships were fitted out, and oarsmen were brought. Hayder Pasha, the Ottoman governor in Tunis, who had withdrawn to Kairouan, was gathering fighters from among the people. {cite:dawlat-uthmaniyya-salabi p.285}
 
-## Kampanye
-Armada berlayar pada 23 Muharram 982 H, yang bertepatan dengan 14 Mei 1574 M, menyerang pantai Calabria dan Messina, menangkap sebuah kapal Kristen, lalu menyeberangi laut dalam lima hari. Haidar Pasha dan pasukan Aljazair yang dipimpin oleh Ramadan Pasha, pasukan dari Tripoli yang dipimpin Mustafa Pasha, serta sukarelawan dari Mesir tiba. {cite:dawlat-uthmaniyya-salabi p.285}
+## The campaign
+The fleet set sail on 23 Muharram 982 AH, corresponding to 14 May 1574 CE. It struck the Calabrian coast and Messina and seized a Christian ship, then crossed the open sea in five days. Hayder Pasha arrived, together with a force of Algerians under Ramadan Pasha, a force from Tripoli under Mustafa Pasha, and volunteers from Egypt. {cite:dawlat-uthmaniyya-salabi p.285}
 
-Pertempuran dimulai pada musim semi tahun 981 H menurut sumber, dan Ottoman merebut Halq al-Wadi setelah pengepungan ketat. Kota Tunis dikepung, sehingga orang Spanyol bersama raja Hafsid Muhammad ibn al-Hasan melarikan diri ke Bastions, sebuah benteng yang sering diperkuat oleh Spanyol. Ottoman kemudian mengepung dan memperketat pengepungan. {cite:dawlat-uthmaniyya-salabi p.285}
+According to the source, the fighting began in spring 981 AH. The Ottomans seized Halq al-Wadi after a tight siege. Tunis itself was besieged; the Spanish fled, together with the Hafsid king Muhammad ibn al-Hasan, to al-Bastyun, a fort the Spanish had fortified heavily. The Ottomans turned to besiege it and tightened the encirclement. {cite:dawlat-uthmaniyya-salabi p.285}
 
-Tanggal pelayaran (982 AH) mendahului dimulainya pertempuran (981 AH) dalam teks sumber, yang memerlukan sumber tambahan.
+The sailing date (982 AH) precedes the start of fighting (981 AH) in the source's text; this needs an additional source.

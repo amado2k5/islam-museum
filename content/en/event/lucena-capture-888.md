@@ -2,11 +2,10 @@
 id: event/lucena-capture-888
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/lucena-capture-888.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada Rabi' al-Awwal 888 H, Abu Abdullah, putra Sultan Abu al-Hasan, penguasa Granada, mendengar bahwa pamannya di Malaga telah mengambil rampasan dari orang Kristen. Ia melakukan serangan bersama rakyat Granada dan timur, mencapai sekitar Lucina, di mana ia dibunuh, ditangkap, dan mengambil rampasan tersebut. {cite:nafh-tib-maqqari p. 519}
+In Rabi al-Awwal 888 AH Abu Abd Allah, son of the sultan Abu al-Hasan, lord of Granada, heard that his uncle at Malaga had taken booty from the Christians. He went out to raid with the people of Granada and the East, until he reached the districts of Lucena, and killed, captured and took booty. {cite:nafh-tib-maqqari p. 519}
 
-## Pertempuran dan penangkapan pertempuran
-Orang Kristen dari daerah tetangga berkumpul melawannya, termasuk seorang tuan yang benar, dan memutuskan Muslim dari tanah mereka di antara pegunungan dan medan terjal. Pasukan dikalahkan; banyak yang ditangkap dan lainnya tewas. Di antara tawanan adalah Sultan [[person/boabdil-muhammad-xii|Abu Abdullah]], dan ia tidak mengakuinya pada awalnya. Kemudian tuan Lucena mengetahui tentang dirinya, dan tuan makam ingin mengambilnya darinya, sehingga ia melarikan diri bersamanya pada malam hari ke tuan Kastilia, mendapatkan posisi bersamanya melalui proses ini. {cite:nafh-tib-maqqari p. 519}
+## The battle and the capture
+The Christians from the surrounding districts gathered against him, with the lord of Qabra among them, and they cut the Muslims off from their lands among mountains and rough ground. The army was broken; many were captured and others were killed. Among the captives was the sultan [[person/boabdil-muhammad-xii|Abu Abd Allah]], and he was not recognised at first. Then the lord of Lucena learned of him, and the lord of Qabra wanted to take him from him, so he fled with him by night to the lord of Castile, and gained rank with him by doing so. {cite:nafh-tib-maqqari p. 519}

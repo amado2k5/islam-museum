@@ -2,33 +2,32 @@
 id: person/hakim-ajmal-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hakim-ajmal-khan.md}
+translators: []
 ---
 
 # Hakim Ajmal Khan
 
-Muhammad Ajmal Khan (1868 – 29 Desember 1927), dikenal sebagai Hakim Ajmal Khan, adalah seorang dokter Yunani di Delhi dan salah satu pendiri Universitas Muslim Millia. Ia menjadi penasihat pertamanya pada tahun 1920 dan menjabat hingga wafat {cite:wikipedia-hakim-ajmal-khan-ar}. Ia juga mendirikan Fakultas Kedokteran Ayurveda dan Fakultas Kedokteran Arab Yunani, yang dikenal sebagai Fakultas Kedokteran, dan merupakan satu-satunya Muslim yang memimpin sesi Mahasabha Hindu di sana {cite:wikipedia-hakim-ajmal-khan-ar}.
+Mohammad Ajmal Khan (1868 – 29 December 1927), known as Hakim Ajmal Khan, was a Delhi physician in the Unani tradition and one of the founders of Jamia Millia Islamia, of which he became the first chancellor in 1920 and remained so until his death {cite:wikipedia-hakim-ajmal-khan-en}. He also founded the Ayurvedic and Unani Tibbia College in Delhi, and was the only Muslim to chair a session of the Hindu Mahasabha {cite:wikipedia-hakim-ajmal-khan-en}.
 
-## Keluarga dokter
+## A family of physicians
 
-Ia lahir di Delhi dari keluarga dokter yang datang ke India pada masa pemerintahan Sultan Mughal Babur; kakeknya, Hakim Sharif Khan, adalah dokter Shah Alam II dan membangun 'Manzil al-Sharif,' sebuah rumah sakit dan perguruan tinggi di mana perawatan bagi orang miskin gratis {cite:wikipedia-hakim-ajmal-khan-ar}. Artikel Arab tersebut mengaitkan tanggal lahirnya secara pasti: 11 Februari 1868 dengan 17 Shawwal 1284 AH {cite:wikipedia-hakim-ajmal-khan-ar}. Namun, tahun tersebut masih diperdebatkan: artikel bahasa Inggris dan Wikidata menyatakan 11 Februari 1864 {cite:wikipedia-hakim-ajmal-khan-en}{cite:wikidata-hakim-ajmal-khan}, dan Urdus memberikan 12 Februari 1868 {cite:wikipedia-hakim-ajmal-khan-ur}, dan klasifikasi kelahiran dalam artikel Arab dan Urdu mencatatnya lahir pada tahun 1863. Ia menghafal Al-Quran dan mempelajari bahasa Arab serta Persia di masa kecil sebelum beralih ke dunia kedokteran di bawah bimbingan kerabat yang lebih tua, menyelesaikan studinya di bawah bimbingan Hakim Abdul Jamil {cite:wikipedia-hakim-ajmal-khan-ar}.
+He was born in Delhi into a line of Unani physicians who had come to India in the reign of the Mughal emperor Babur; his grandfather Hakim Sharif Khan, physician to Shah Alam II, had built the Sharif Manzil, a hospital-cum-college where poor patients were treated free {cite:wikipedia-hakim-ajmal-khan-en}. The Arabic biography pairs his birth date itself: 11 February 1868 with 17 Shawwal 1284 AH {cite:wikipedia-hakim-ajmal-khan-ar}. The year is nonetheless contested: the English article's text and Wikidata give 11 February 1864 {cite:wikipedia-hakim-ajmal-khan-en}{cite:wikidata-hakim-ajmal-khan}, the Urdu article gives 12 February 1868 {cite:wikipedia-hakim-ajmal-khan-ur}, and the Arabic and Urdu articles' birth categories file him under 1863. As a child he memorised the Qur'an and studied Arabic and Persian before turning to medicine under his senior relatives, completing his studies under Hakim Abdul Jameel {cite:wikipedia-hakim-ajmal-khan-en}.
 
-## Kedokteran
+## Medicine
 
-Setelah lulus pada tahun 1892, ia menjadi dokter utama untuk para deputi Rampur {cite:wikipedia-hakim-ajmal-khan-ar}. Ia dikenal karena kemampuannya mendiagnosis penyakit dari wajah pasien, menghasilkan seribu rupee per hari untuk kunjungan ke luar kota dan merawat pengunjung ke Delhi secara gratis tanpa memandang status mereka {cite:wikipedia-hakim-ajmal-khan-ar}. Untuk menyelamatkan pengobatan Yunani dari kepunahan di bawah pemerintahan Inggris, ia mendirikan tiga institusi: Central College di Delhi, Hindustani Dawakhana, dan Medical College. Ia mengusulkan integrasi konsep Barat ke dalam pengobatan Yunani, berbeda dengan sekolah Lakhnu yang berusaha menjaga kemurniannya {cite:wikipedia-hakim-ajmal-khan-ar}. Ia dijuluki 'tuan raja' oleh pemerintah dan 'mesias raja' oleh para pengikutnya {cite:wikipedia-hakim-ajmal-khan-ur}{cite:wikipedia-hakim-ajmal-khan-ar}.
+On qualifying in 1892 he became chief physician to the Nawab of Rampur {cite:wikipedia-hakim-ajmal-khan-en}. He was reputed to diagnose illness from a patient's face, charged a thousand rupees a day for out-of-town visits, and treated patients who came to Delhi free, whatever their station {cite:wikipedia-hakim-ajmal-khan-en}. To save the Unani system from extinction under British rule he built three institutions: the Central College in Delhi, the Hindustani Dawakhana and the Tibbia College, and he proposed absorbing Western concepts into Unani practice, against the Lucknow school which wanted to preserve its purity {cite:wikipedia-hakim-ajmal-khan-en}. He was honoured with the titles Haziq-ul-Mulk and, by his followers, Masih-ul-Mulk, "Healer of the Nation" {cite:wikipedia-hakim-ajmal-khan-ur}{cite:wikipedia-hakim-ajmal-khan-en}.
 
-## Politik dan Universitas
+## Politics and the Jamia
 
-Ia terjun ke dunia politik melalui mingguan keluarganya yang berbahasa Urdu 'Akmal Akhbar', memimpin tim Muslim yang bertemu dengan Wakil Raja di Shimla pada tahun 1906, dan ikut serta dalam pendirian All-India Muslim League di Dhaka pada tahun yang sama {cite:wikipedia-hakim-ajmal-khan-ar}. Sejak 1917, ia bekerja bersama Gandhi, Azad, Muhammad Ali Johar, dan Shaukat Ali dalam Gerakan Khilafa, dan ia adalah satu-satunya orang yang pernah memimpin Kongres Nasional India, Liga Muslim, dan Komite Khilafa Seluruh India bersama-sama {cite:wikipedia-hakim-ajmal-khan-ar}. Sebagai penasihat Universitas Islam Millia sejak 22 November 1920, ia mengawasi pemindahan universitas tersebut dari Aligarh ke Delhi dan berulang kali menyelamatkannya dari krisis keuangan dengan uangnya sendiri {cite:wikipedia-hakim-ajmal-khan-ar}.
+He entered politics through his family's Urdu weekly Akmal-ul-Akhbar, headed the Muslim delegation to the Viceroy at Simla in 1906, and took part in the founding of the All-India Muslim League at Dhaka at the end of that year {cite:wikipedia-hakim-ajmal-khan-en}. From 1917 he worked with Gandhi and with Azad, Mohammad Ali Jauhar and Shaukat Ali in the Khilafat movement, and he remains the only person to have presided over the Indian National Congress, the Muslim League and the All India Khilafat Committee alike {cite:wikipedia-hakim-ajmal-khan-en}. As chancellor of Jamia Millia Islamia from 22 November 1920 he oversaw its move from Aligarh to Delhi and repeatedly rescued it from financial crisis with his own money {cite:wikipedia-hakim-ajmal-khan-en}.
 
-## Agama sebagaimana dibuktikan oleh sumber
+## Faith, as the sources attest it
 
-Tidak ada artikel yang menyebutkan doktrin atau metode Ajmal Khan sendiri: kotak info artikel bahasa Inggris mencantumkan 'Sufi Mystic' sebagai profesinya, satu deskripsi struktural tunggal yang tidak didukung oleh artikel tentang afiliasi atau pengambilan, dan Wikidata hanya menyebut agamanya sebagai 'Islam' {cite:wikipedia-hakim-ajmal-khan-en}{cite:wikidata-hakim-ajmal-khan}. Oleh karena itu, catatan museum menjaga doktrinnya tetap tidak diketahui, sambil menyajikan bukti apa adanya.
+No article names a school or an order for Ajmal Khan himself: the English article's infobox lists "Sufi Mystic" among his occupations, a lone structured descriptor that no article text supports with any account of initiation or discipleship {cite:wikipedia-hakim-ajmal-khan-en}, and Wikidata records his religion as Islam only {cite:wikidata-hakim-ajmal-khan}. The museum's data record therefore leaves his school unknown and sets out the evidence exactly.
 
-Ia meninggal karena masalah jantung pada 29 Desember 1927 — kotak artikel bahasa Inggris dicetak secara internal pada 20 Desember, bertentangan dengan teksnya, yang merupakan kelalaian yang tidak tercantum dalam catatan {cite:wikipedia-hakim-ajmal-khan-en} — Ia dimakamkan di dekat fakultas kedokteran di Karol Bagh tempat anggota keluarganya lainnya dimakamkan {cite:wikipedia-hakim-ajmal-khan-ar}. Ia digantikan oleh Mukhtar Ahmed Ansari sebagai penasihat universitas {cite:wikipedia-hakim-ajmal-khan-ar}.
+He died of heart trouble on 29 December 1927 — the English article's infobox internally prints 20 December against its own text, a slip the record does not follow {cite:wikipedia-hakim-ajmal-khan-en} — and was buried near the Tibbia College at Karol Bagh, where other members of his family also lie {cite:wikipedia-hakim-ajmal-khan-ar}. Mukhtar Ahmed Ansari succeeded him as chancellor of the Jamia {cite:wikipedia-hakim-ajmal-khan-en}. The drugs ajmaline and ajmalan are named after him {cite:wikipedia-hakim-ajmal-khan-en}.
 
 ## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

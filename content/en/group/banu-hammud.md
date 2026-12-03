@@ -2,13 +2,12 @@
 id: group/banu-hammud
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-hammud.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Keturunan Idris al-Alawi, yang memerintah kekhalifahan di al-Andalus selama periode Umayyah setelah konflik sipil. {cite:nafh-tib-maqqari p. 250}
+Descendants of Idris al-Alawi, who held the caliphate in al-Andalus during the Umayyad period after the civil strife. {cite:nafh-tib-maqqari p. 250}
 
-## Kisah penyair
-Al-Maqri menceritakan bahwa mereka bertindak seperti khalifah Abbasiyah: ketika seorang penyair atau murid menghadiri mereka, khalifah akan berbicara dari balik tirai, dan pelayan akan menjawab di layar. {cite:nafh-tib-maqqari p. 250}
+## The story of the poet
+Al-Maqqari reports that they conducted themselves as the Abbasid caliphs did: when a poet or a petitioner attended them, the caliph spoke from behind a curtain, and the chamberlain answered at the screen. {cite:nafh-tib-maqqari p. 250}
 
-Ibn Maqana al-Ashboni muncul di hadapan pelayan Idris ibn Yahya al-Hammoudi di Malaga dan bertemu dengan puisinya, yang menari dengan kata 'biarawati.' Ketika ia sampai pada deskripsi wajah khalifah, khalifah sendiri mengangkat kerudung dan berkata: "Lihatlah sesuai keinginanmu." Kemudian ia memberinya hadiah. {cite:nafh-tib-maqqari p. 250}
+Ibn Maqana al-Ashbuni attended before the chamberlain of Idris ibn Yahya al-Hammudi in Malaga and recited his ode rhyming in nun. When he reached the description of the caliph's face, the caliph lifted the curtain himself and said: "Look as you wish." He then rewarded him. {cite:nafh-tib-maqqari p. 250}

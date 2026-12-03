@@ -2,17 +2,16 @@
 id: person/asma-afsaruddin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asma-afsaruddin.md}
+translators: []
 ---
-## Ringkasan
-Asma Afsaruddin (lahir 1958) adalah seorang peneliti Amerika dalam studi Islam dan profesor bahasa serta budaya Timur Tengah di Indiana University Bloomington. {cite:wikipedia-asma-afsaruddin-en} {cite:wikidata-asma-afsaruddin}
+## Summary
+Asma Afsaruddin (born 1958) is an American scholar of Islamic studies and professor in the Department of Near Eastern Languages and Cultures — now Middle Eastern Languages and Cultures — at Indiana University Bloomington. {cite:wikipedia-asma-afsaruddin-en} {cite:wikidata-asma-afsaruddin}
 
-## Pendidikan dan Karier
-Ia meraih gelar PhD dari Johns Hopkins University pada tahun 1993, mengajar di Harvard dan Johns Hopkins, serta menjadi associate professor studi Arab dan Islam di University of Notre Dame sebelum pindah ke Indiana. Spesialisasinya: Pemikiran agama dan politik dalam Islam, teks Islam awal (Al-Quran dan Hadis), dan studi gender. Ia memimpin dewan Center for the Study of Islam and Democracy dan dinobatkan sebagai Carnegie Scholar pada tahun 2005. {cite:wikipedia-asma-afsaruddin-en}
+## Education and career
+She received her PhD from Johns Hopkins University in 1993. She previously taught at Harvard University and at Johns Hopkins, and was associate professor of Arabic and Islamic studies at the University of Notre Dame before moving to Indiana. Her specialisations are the religious and political thought of Islam, the primary Islamic texts (Qur'an and hadith), and gender studies. She has served on the editorial board of the Bulletin of the Middle East Studies Association, edited for the Routledge Encyclopedia of Medieval Islamic Civilization, consulted for The Oxford Dictionary of Islam (2002), chaired the board of the Center for the Study of Islam and Democracy, and was named a Carnegie Scholar in 2005. {cite:wikipedia-asma-afsaruddin-en}
 
-## Karya dan Penghargaan
-Di antara bukunya adalah: "The Early Muslims: History and Memory" (2008), "Striving in the Way of God: Jihad and Martyrdom in Islamic Thought" (2013), "Contemporary Issues in Islam" (2015), dan "Jihad: What Everyone Needs to Know" (2022). Pada tahun 2015, Presiden Iran Hassan Rouhani menganugerahinya International Book Award untuk buku "Striving in the Way of God." {cite:wikipedia-asma-afsaruddin-en}
+## Works and honours
+Her books include Excellence and Precedence, The First Muslims: History and Memory (2008), Striving in the Path of God: Jihad and Martyrdom in Islamic Thought (2013), Contemporary Issues in Islam (2015) and Jihad: What Everyone Needs to Know (2022). In 2015 President Hassan Rouhani of Iran presented her with the Jayezeh Jahani (World Book Prize) for Striving in the Path of God; the book was also runner-up for the British-Kuwait Friendship Society Book Prize in 2014. {cite:wikipedia-asma-afsaruddin-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.

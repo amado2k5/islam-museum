@@ -2,11 +2,10 @@
 id: building/dayr-al-abyad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/dayr-al-abyad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Biara Putih adalah sebuah biara yang dibangun dari batu putih, dan dinamai menurut biara tersebut. Biara ini terletak di sebelah barat Sungai Nil, di tepi tebing yang menghadap ke lahan pertanian, berseberangan dengan Akhmim ([[place/akhmim|Akhmim]]), yang merupakan Biara Bou Shenouda. {cite:umari-masalik-1924 p. 374-375}
+The White Monastery is a monastery built of white stone, which gave it its name. It lies west of the Nile, at the edge of the cliff overlooking the cultivated land, opposite Akhmim ([[place/akhmim|Akhmim]]), and it is the monastery of Bu Shenouda. {cite:umari-masalik-1924 p. 374-375}
 
-## Deskripsi Al-Omari
-Ibn Fadlallah al-Umari melewatinya ditemani sultan dan menggambarkannya. Sebuah saluran panjang mengalir dari Sungai Nil dan berakhir di cekungan luas di sebelah timur biara, yang diawasi oleh gundukan lumpur dari saluran-saluran tersebut. Ia mengatakan belum pernah melihat sesuatu yang begitu lembut di musim dingin dan musim semi. {cite:umari-masalik-1924 p. 374-375}
+## Al-Umari's description
+Ibn Fadl Allah al-Umari passed by it in the company of the sultan and described it. A long canal flows from the Nile and ends in a wide basin east of the monastery, overlooked by a hill of silt from the canals. He says he had never seen anything as pleasant in winter and spring. {cite:umari-masalik-1924 p. 374-375}

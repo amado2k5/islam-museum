@@ -2,9 +2,8 @@
 id: person/ibn-al-baghil-abu-jafar-ahmad-ibn-qasim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-baghil-abu-jafar-ahmad-ibn-qasim.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Abu Ja'far Ahmad ibn Qasim ibn Abdullah ibn Ibrahim al-Makhulani al-Judhami, dikenal sebagai Ibn al-Baghil. Seorang ahli hukum, ahli bahasa, dan sejarawan dari Almeria di al-Andalus, berasal dari Murcia. Ia meninggal pada tahun 750 H (1349 M). {cite:mawsuat-a3lam-ulama-adaba}
+## Overview
+Abu Ja'far Ahmad ibn Qasim ibn Abdallah ibn Ibrahim al-Makhuwlani al-Judhami, known as Ibn al-Baghil. A jurist, philologist and historian from Almería in al-Andalus, whose origin was in Murcia. He died in 750 AH (1349 CE). {cite:mawsuat-a3lam-ulama-adaba}

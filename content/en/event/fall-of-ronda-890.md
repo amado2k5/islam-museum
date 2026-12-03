@@ -2,14 +2,13 @@
 id: event/fall-of-ronda-890
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fall-of-ronda-890.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada Jumada I tahun 890 H, Raja Kastilia mengepung Ronda. Ia menghancurkan temboknya, penduduknya pergi dengan selamat, dan tanah di barat Malaga mematuhinya. {cite:nafh-tib-maqqari p.520}
+In Jumada I 890 AH the king of Castile besieged Ronda. He demolished its walls, and its people came out under safe conduct, and the lands west of Malaga obeyed him. {cite:nafh-tib-maqqari p.520}
 
-## Rhonda
-Rakyat Ronda keluar untuk mendukung Dekwan dan lainnya. Setelah kejatuhannya, raja mengirim pasukan ke beberapa benteng untuk mengepung Malaga. {cite:nafh-tib-maqqari p.520}
+## Ronda
+The people of Ronda had gone out to support Dhakwan and others. After its fall the king sent forces to some of the fortresses to besiege Malaga. {cite:nafh-tib-maqqari p.520}
 
-## Kampanye Ramadan
-Pada Ramadan tahun itu, ia berangkat menuju Kastil Qanbil, merobohkan temboknya, dan mengevakuasi penduduknya dengan aman. Ia merebut benteng-benteng Al-Mashqar, dan Benteng Al-Lawz dari sana. Al-Maqri mengatakan ia tidak pergi ke suatu daerah tanpa mencabutnya. {cite:nafh-tib-maqqari p.520}
+## The Ramadan campaign
+In Ramadan of that year he set out for the fortress of Qanbil, demolished its walls, and its people came out under safe conduct. He took fortresses from it, Mashaqir and the fortress of al-Lawz. Al-Maqqari says that he never turned toward a region without uprooting it. {cite:nafh-tib-maqqari p.520}

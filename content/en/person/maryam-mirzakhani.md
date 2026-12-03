@@ -2,29 +2,28 @@
 id: person/maryam-mirzakhani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/maryam-mirzakhani.md}
+translators: []
 ---
 # Maryam Mirzakhani
 
-Maryam Mirzakhani (12 Mei 1977 – 14 Juli 2017) adalah seorang matematikawan Iran, wanita pertama dan orang Iran pertama yang menerima Medali Fields, dan ia menerimanya pada tahun 2014 atas karyanya tentang dinamika dan geometri permukaan Riemann serta ruang koefisiennya. Artikel berbahasa Inggris mencantumkan tanggal lahirnya sebagai 12 Mei 1977, berdasarkan MacTutter, dan artikel Persia mencantumkan 22 Mei 1356, yang merupakan hari yang sama; artikel ini dan artikel dalam bahasa Urdu mencantumkan 3 Mei 1977, dan tanggal kematian juga dibagi antara 14 dan 15 Juli — kedua hari tersebut tercatat sebagai "diperdebatkan" dalam catatannya. {cite:wikipedia-mirzakhani-en} {cite:wikipedia-mirzakhani-fa} {cite:wikipedia-mirzakhani-ar} {cite:wikidata-mirzakhani}
+Maryam Mirzakhani (12 May 1977 – 14 July 2017) was an Iranian mathematician, the first woman and the first Iranian to receive the Fields Medal, awarded in 2014 for her work on the dynamics and geometry of Riemann surfaces and their moduli spaces. The English article gives her birth as 12 May 1977, citing MacTutor, and the Persian article gives 22 Ordibehesht 1356, the same day; the Arabic and Urdu articles give 3 May 1977, and the death day is likewise split, 14 July against 15 July — both days are carried as debated on her data record. {cite:wikipedia-mirzakhani-en} {cite:wikipedia-mirzakhani-fa} {cite:wikipedia-mirzakhani-ar} {cite:wikidata-mirzakhani}
 
-## Masa Kecil dan Pendidikannya
+## Early life and education
 
-Ia lahir di Teheran dan belajar di Farzangan School for the Gifted, memenangkan medali emas di International Mathematical Olympiad tahun 1994 dan 1995, dengan nilai sempurna pada tahun 1995. Ia meraih gelar sarjana dari Sharif University of Technology pada tahun 1999 dan gelar PhD dari Harvard University pada tahun 2004 di bawah bimbingan Curtis McMullin. Setelah masa di Princeton, ia menjadi profesor di Stanford University. {cite:wikipedia-mirzakhani-en} {cite:wikipedia-mirzakhani-fa}
+Born in Tehran, she was educated at Tehran's Farzanegan school for gifted students and won gold medals at the International Mathematical Olympiad in 1994 and 1995, with a perfect score in 1995. She took her bachelor's at Sharif University of Technology in 1999 and her doctorate at Harvard University in 2004, under Curtis McMullen. After a period at Princeton, she became a professor at Stanford University. {cite:wikipedia-mirzakhani-en} {cite:wikipedia-mirzakhani-fa}
 
-## Karyanya dan Penghormatan
+## Work and recognition
 
-Penelitiannya mencakup teori Teichmüller, geometri hiperbolik, teori ergodik, dan geometri kohesif, dan hasilnya dalam pertumbuhan geodesi tertutup sederhana pada permukaan hiperbolik merupakan ciri khas bidangnya. Selain Fields Medal, ia menerima Blumenthal Prize, Sater Prize, dan Clay Research Prize, serta terpilih menjadi anggota National Academy of Sciences pada tahun 2016. Ulang tahunnya, 12 Mei, dirayakan sebagai Hari Perempuan Internasional dalam Matematika. {cite:wikipedia-mirzakhani-en}
+Her research concerned Teichmüller theory, hyperbolic geometry, ergodic theory and symplectic geometry; her results on the growth of the number of simple closed geodesics on hyperbolic surfaces are among its landmarks. Beyond the Fields Medal she received the Blumenthal Award, the Satter Prize and the Clay Research Award, and she was elected to the National Academy of Sciences in 2016. Her birthday, 12 May, is now marked as the International Day of Women in Mathematics. {cite:wikipedia-mirzakhani-en}
 
-## Kematian dan warisannya
+## Death and legacy
 
-Ia didiagnosis menderita kanker payudara pada tahun 2013, dan meninggal di Rumah Sakit Stanford, California pada 14 Juli 2017, di usia empat puluh tahun. Pejabat Iran, dipimpin oleh Presiden Rouhani, mengirimkan belasungkawa, dan beberapa surat kabar Iran melanggar norma biasa dengan mempublikasikan fotonya dengan rambut terbuka—sebuah gestur yang direkam oleh artikel berbahasa Inggris tanpa menarik kesimpulan tentang keyakinan pribadinya, dan tidak ada yang diungkapkan di sini. {cite:wikipedia-mirzakhani-en} {cite:wikipedia-mirzakhani-fa}
+Diagnosed with breast cancer in 2013, she died at Stanford Hospital in California on 14 July 2017, aged forty. Iranian officials led by President Rouhani sent condolences, and several Iranian newspapers broke the customary rule by printing her photograph with her hair uncovered — a gesture the English article records without drawing any conclusion about her personal belief, and none is drawn here. {cite:wikipedia-mirzakhani-en} {cite:wikipedia-mirzakhani-fa}
 
-## Agamanya
+## Religion
 
-Agamanya tercatat sebagai tidak diketahui. Artikel dalam bahasa Urdu menggambarkannya sebagai orang Iran pertama dan tokoh Muslim pertama yang menerima Medali Fields—deskripsi umum dalam satu edisi; teks Inggris, Persia, dan Arab tidak menyebutkan agamanya, klasifikasi artikel Inggris tidak menyertakan file agama, dan Wikidata tidak mengandung nilai agama apapun. Tidak ada sumber yang menyebutkan sekte atau afiliasinya, sehingga dia tidak mencatat nilai apapun; bukti disimpan dalam buku log datanya. {cite:wikipedia-mirzakhani-ur} {cite:wikipedia-mirzakhani-en} {cite:wikipedia-mirzakhani-fa} {cite:wikidata-mirzakhani}
+Her faith is recorded as unknown. The Urdu article's text calls her the first Iranian and first Muslim personality to win the Fields Medal — a generic description in a single edition; the English, Persian and Arabic texts make no statement of her religion, the English categories include no religious filing, and Wikidata carries no religion value. No source names a school or affiliation for her, so no value is recorded; the evidence is preserved on her data record. {cite:wikipedia-mirzakhani-ur} {cite:wikipedia-mirzakhani-en} {cite:wikipedia-mirzakhani-fa} {cite:wikidata-mirzakhani}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

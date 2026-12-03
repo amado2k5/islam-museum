@@ -2,11 +2,10 @@
 id: screen/bilal-jil-jadid-2015
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/bilal-jil-jadid-2015.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-"Bilal: Jenis Pahlawan Baru" adalah karya animasi anak-anak yang dirilis pada tahun 2015, diproduksi di Uni Emirat Arab, dan disutradarai oleh [[person/khurram-alavi|Tidak ada apa-apa]] و [[person/ayman-jamal|Tidak ada apa-apa]]. Salah satu penampil paling menonjol di dalamnya [[person/adewale-akinnuoye-agbaje|Adewale Akinoye-Agbaji]], [[person/jacob-latimore|Jacob Lattimore]], [[person/ian-mcshane|Ian McShane]], [[person/dave-b-mitchell|Dave B. Mitchell]] و [[person/fred-tatasciore|Fred Tatasquiuri]]. Film animasi Emirat tentang Bilal bin Rabah, dari masa perbudakan hingga menjadi muezzin pertama dalam Islam; film animasi berdurasi panjang pertama tentang seorang pendamping sebesar ini. {cite:wikidata} {cite:imdb}
+"Bilal: A New Breed of Hero" is an animated work for children released in 2015, produced in the UAE, directed by [[person/khurram-alavi|None]] and [[person/ayman-jamal|None]]. Its leading performers include [[person/adewale-akinnuoye-agbaje|Adewale Akinnuoye-Agbaje]], [[person/jacob-latimore|Jacob Latimore]], [[person/ian-mcshane|Ian McShane]], [[person/dave-b-mitchell|Dave B. Mitchell]] and [[person/fred-tatasciore|Fred Tatasciore]]. An Emirati animated film about Bilal ibn Rabah, from slavery to becoming the first muezzin in Islam; the first long animated film about a Companion of this scale. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Karya ini membahas [[person/bilal-ibn-rabah|Bilal bin Rabah]], [[place/mecca|Mekah]]، و [[period/prophetic-era|Era Kenabian]]. Sang Nabi muncul di dalamnya tanpa fitur wajah.
+This work deals with [[person/bilal-ibn-rabah|Bilal ibn Rabah]], [[place/mecca|Mecca]], and [[period/prophetic-era|the Prophetic era]]. The Prophet appears in it without facial features.

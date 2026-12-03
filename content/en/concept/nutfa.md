@@ -2,14 +2,13 @@
 id: concept/nutfa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nutfa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam kamus, sperma adalah cairan dari pria atau wanita, dan sejumlah kecil air. Ini adalah tahap pertama embrio, diikuti oleh bekuan (hubungan), benjolan (embrio), dan janin (janin). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15757} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
+## Summary
+Nutfa, in the lexicon, is the fluid of a man or a woman, and a small quantity of water. It is the first stage of the foetus, followed by the clot (alaqa), the lump (mudgha) and the foetus (janin). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15757} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
 
-## Ketentuan mengenai catatan
-Masa tunggu: Sebagian besar ahli hukum percaya bahwa orang yang mengalami gangguan jiwa yang terus-menerus bercerai tidak mengakhiri masa tunggu karena tidak terbukti bahwa ia adalah anak atau hamil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
-Pengusiran janin sebelum jiwa diperdebatkan; pengusiran setelah jiwa dilarang berdasarkan kesepakatan. Rincian dalam aborsi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
-Cedera pada rekrut: Pelaku tidak berutang apa pun kepadanya, karena aborsi tidak terbukti sebagai anak-anak, dan sunset adalah ketidakbersalahan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
+## Rulings on the nutfa
+Waiting period: most jurists hold that a nutfa expelled after divorce does not end the waiting period, since it is not proven to be a child or a pregnancy. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
+Expelling a nutfa before ensoulment is disputed; expelling a foetus after ensoulment is forbidden by agreement. Details are under abortion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
+Injury to a nutfa: the aggressor owes nothing, since the miscarriage is not proven to be a child and the default is innocence. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}
 

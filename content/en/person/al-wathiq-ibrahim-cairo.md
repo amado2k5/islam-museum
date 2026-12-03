@@ -2,15 +2,14 @@
 id: person/al-wathiq-ibrahim-cairo
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-wathiq-ibrahim-cairo.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Wathiq Billah Ibrahim ibn Al-Mustamsik, yang mengklaim kekhalifahan di Kairo sekitar tahun 740 dan 741 H. Ia adalah putra dari pewaris legitimasi Al-Mustamsak Muhammad ibn al-Hakim. {cite:tarikh-khulafa-minhaj-1434 p.739-741}
+Al-Wathiq billah Ibrahim ibn al-Mustamsik, who claimed the caliphate in Cairo around 740 and 741 AH. He was the son of the heir apparent al-Mustamsik Muhammad ibn al-Hakim. {cite:tarikh-khulafa-minhaj-1434 p.739-741}
 
-## Kepribadian
-Kakeknya mengangkatnya ke kekhalifahan, karena percaya bahwa ia cocok untuk posisi tersebut. Kemudian ia melihat bahwa ia tidak memenuhi syarat karena terlalu sibuk bermain dan keterkaitannya dengan basis pangkalan, sehingga ia meneruskannya kepada putranya, Al-Mustaskafi. {cite:tarikh-khulafa-minhaj-1434 p.739-741}
+## His character
+His grandfather appointed him to the caliphate, thinking he was fit for it. Then he saw that he was not fit, because of his absorption in play and his association with the base, so he turned from him to his son al-Mustakfi. {cite:tarikh-khulafa-minhaj-1434 p.739-741}
 
-Narator mengatakan bahwa ia menjadi penyebab permusuhan antara Al-Mustakafi dan Sultan melalui kisah-kisah yang ia sampaikan kepada Sultan. Ketika Al-Mustafi meninggal di Al-Qis, Sultan memberinya kesetiaan dan rakyat biasa memanggilnya "Pencari Amal Billah." {cite:tarikh-khulafa-minhaj-1434 p.739-741}
+The report says that he was a cause of enmity between al-Mustakfi and the sultan through the tale-bearing he carried to the sultan. When al-Mustakfi died at Qus, the sultan gave him the allegiance, and the common people called him "the Seeker of Alms by God". {cite:tarikh-khulafa-minhaj-1434 p.739-741}
 
-Al-Suyuti mengutip Ibn Fadlallah yang menggambarkan perilakunya: Ia biasa bermain dengan merpati, membeli domba jantan untuk dipukuli, dan ayam jantan untuk bertarung. Ketika kematian Sultan semakin dekat, ia menyesalinya, mengusirnya, dan bersumpah setia kepada ahli waris al-Mustakfi. {cite:tarikh-khulafa-minhaj-1434 p.739-741}
+Al-Suyuti quotes from Ibn Fadl Allah a description of his conduct: he played with pigeons, and bought rams for butting and cocks for fighting. When the sultan's death approached he repented, dismissed him, and gave the allegiance to the heir apparent of al-Mustakfi. {cite:tarikh-khulafa-minhaj-1434 p.739-741}

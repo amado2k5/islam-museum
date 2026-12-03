@@ -2,16 +2,15 @@
 id: person/salim-al-naqqash
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/salim-al-naqqash.md}
+translators: []
 ---
-# Salim Al-Naqqash
+# Salim al-Naqqash
 
 ## Summary
-Salim ibn Khalil al-Naqqash (meninggal 1301 H / 1884 M) adalah seorang penulis dan jurnalis Lebanon. Ia lahir di Beirut dan pindah ke Alexandria pada tahun 1876, di mana ia dan temannya Adib Ishaq menerbitkan surat kabar 'Misr' pada tahun 1877, 'Al-Tijara' pada tahun 1878, dan 'Al-Mahrousa' pada tahun 1880, selama masa pembentukan pers Mesir. Ia menulis buku 'Mesir untuk orang Mesir atau Peristiwa Konflik Uribi' dalam sembilan jilid dan meninggal di Alexandria. Tidak ada artikel tentang dirinya di Wikipedia bahasa Inggris atau Urdu; halaman ini didasarkan pada artikel Arab, yang sendiri didasarkan pada 'Al-A'lam' karya Al-Zarkali dan Wikidata. {cite:wikipedia-salim-al-naqqash-ar} {cite:wikidata-salim-al-naqqash}
+Salim al-Naqqash — Salim ibn Khalil al-Naqqash — (died 1884) was a Lebanese writer and journalist. Born in Beirut, he emigrated to Alexandria in 1876 and there, with his friend Adib Ishaq, founded a succession of Arabic newspapers in the years when Egypt's press was being born: Misr in 1877, al-Tijara in 1878 and al-Mahrousa in 1880. He wrote Misr lil-Misriyyin, "Egypt for the Egyptians", an account of the Urabi revolt in nine parts, and died in Alexandria. No Urdu or English Wikipedia article on him exists; this page rests on the Arabic article, which itself rests on al-Zirikli's al-A'lam, and on Wikidata. {cite:wikipedia-salim-al-naqqash-ar} {cite:wikidata-salim-al-naqqash}
 
-## Apa yang diberikan sumber kepadanya
-Catatan ini singkat karena sumbernya singkat. Artikel Arab, yang mengutip al-Zarkali dan kamus Baalbaki, mencantumkan garis keturunannya (Ibn Khalil), kelahirannya di Beirut, kepindahannya ke Alexandria pada 1876—migrasi yang sama dan tahun yang sama rekannya Adeeb Ishaq pindah—dan tiga surat kabar, buku sembilan jilid tentang peristiwa hasutan Urabi, dan kematiannya di Alexandria pada 1301 AH / 1884 M. Artikel tersebut tidak menyebutkan tahun kelahirannya, juga tidak mencantumkan Wikidata; tahun yang tercantum dalam daftar penugasan, 1850, tidak muncul di kedua sumber dan tidak tercatat. Dia tidak boleh disamakan dengan Maroun al-Naqqash, pelopor teater di Beirut dari generasi sebelumnya, yang memiliki entri sendiri dalam daftar tersebut. {cite:wikipedia-salim-al-naqqash-ar} {cite:wikidata-salim-al-naqqash}
+## What the sources give
+The record is short because the sources are short. The Arabic article, citing al-Zirikli and Baalbaki's biographical dictionary, gives his parentage (son of Khalil), his Beirut birth, the move to Alexandria in 1876 — the same migration, in the same year, as his collaborator Adib Ishaq — the three newspapers, the nine-part book on the Urabi events, and his death in Alexandria in 1301 AH / 1884 CE. It gives no birth year, and neither does Wikidata; the year 1850 carried in the commissioning queue is found in neither source and is not recorded. He should not be confused with Marun al-Naqqash, the Beirut theatre pioneer of the previous generation, who has his own entry in the queue. {cite:wikipedia-salim-al-naqqash-ar} {cite:wikidata-salim-al-naqqash}
 
-## Catatan tentang agamanya
-Sumber-sumber sama sekali tidak menyebutkan apapun. Artikel Arab tidak menyebutkan agamanya maupun mengklasifikasikannya dalam kategori agama apapun, dan Wikidata tidak memiliki nilai agama baginya. Oleh karena itu, ia mencatat agamanya sebagai "tidak diketahui" dalam catatannya — karena tidak ada bukti sama sekali, dan tanpa inferensi dari nama, keluarga, atau lingkungannya. {cite:wikipedia-salim-al-naqqash-ar} {cite:wikidata-salim-al-naqqash}
+## A note on his religion
+The sources say nothing at all. The Arabic article makes no religion statement and files him under no religion category, and Wikidata carries no religion value for him. His faith is therefore recorded as unknown in his data record — by complete absence of evidence, with nothing inferred from his name, his family or his milieu. {cite:wikipedia-salim-al-naqqash-ar} {cite:wikidata-salim-al-naqqash}

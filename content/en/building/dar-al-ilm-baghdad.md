@@ -2,15 +2,14 @@
 id: building/dar-al-ilm-baghdad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/dar-al-ilm-baghdad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Dar Alam al-Saburiyya di Baghdad: Perpustakaan Mawqqaf yang Didirikan pada tahun 381 AH oleh Menteri [[person/sabur-ibn-ardashir|Abu Nasr Sabour bin Ardashir]]. Buku-bukunya melebihi sepuluh ribu jilid. Buku-buku itu bertahan sekitar tujuh puluh tahun dan kemudian terbakar ketika Tughribik memasuki Baghdad pada tahun 450 H. {cite:muntazam-ibn-al-jawzi j.8 p.364-365}
+## Summary
+Dar al-Ilm al-Saburiyya in Baghdad: an endowed library founded in 381 AH by the minister [[person/sabur-ibn-ardashir|Abu Nasr Sabur ibn Ardashir]]. Its books exceeded ten thousand volumes. It stood for about seventy years and then burned when Tughrilbek entered Baghdad in 450 AH. {cite:muntazam-ibn-al-jawzi j.8 p.364-365}
 
-## Pendirian dan pemberian dana abadi
-Sabour membeli sebuah rumah di antara dua dinding tersebut, membawakan buku-buku tentang semua bidang pengetahuan, dan memberikannya kepada mahasiswa pengetahuan. Ia adalah model awal perpustakaan yang terbuka untuk umum, sebelum era perguruan tinggi formal. {cite:muntazam-ibn-al-jawzi j.8 p.364-365}
+## Founding and endowment
+Sabur bought a house between the two walls, brought to it books on every field of learning, and endowed it for students of knowledge. It was an early model of a library open to the general public, before the age of the Nizamiyya colleges. {cite:muntazam-ibn-al-jawzi j.8 p.364-365}
 
-## Bertahan dan Membakar
-Perpustakaan ini melayani para cendekiawan selama sekitar tujuh puluh tahun, hingga Tughribik memasuki Baghdad pada tahun 450 H dan membakar barang-barang berharga yang terkandung di dalamnya. Kehilangan ini didokumentasikan oleh Ibn al-Jawzi dalam biografi pendirinya. {cite:muntazam-ibn-al-jawzi j.8 p.365}
+## Survival and burning
+The library served scholars for about seventy years, until Tughrilbek entered Baghdad in 450 AH and it burned with the precious things it held. This is the loss that Ibn al-Jawzi records in the biography of its founder. {cite:muntazam-ibn-al-jawzi j.8 p.365}

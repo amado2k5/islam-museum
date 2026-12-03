@@ -2,13 +2,12 @@
 id: person/sulayman-ibn-marthad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sulayman-ibn-marthad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sulayman ibn Mirsad, dari Banu Sa'd ibn Malik ibn Subiyah ibn Qays ibn Tha'labah ibn Ukaba, dari komunitas Rabi'ah {cite:futuh-buldan-maarif-1407}.
+Sulayman ibn Marthad, of the Banu Sa'd ibn Malik ibn Subay'a ibn Qays ibn Tha'laba ibn Ukaba, of the Marai'd of Rabi'a {cite:futuh-buldan-maarif-1407}.
 
-## Khorasan
-Ia menentang Perjanjian Salim dengan Ibn Khazim mengenai Khorasan, dan mereka sepakat untuk merujuk masalah tersebut kepada penilaian Ibn al-Zubayr. Ketika Ibn al-Zubayr mengangkatnya sebagai gubernur Khurasan, ia menolak menerimanya, mengatakan bahwa Ibn al-Zubayr bukanlah khalifah melainkan orang yang mencari perlindungan di Rumah Suci {cite:futuh-buldan-maarif-1407}.
+## Khurasan
+He opposed the treaty of Salm with Ibn Khazim over Khurasan, and they agreed to refer the matter to the judgement of Ibn al-Zubayr. When Ibn al-Zubayr appointed him over Khurasan, he refused to accept it, and said that Ibn al-Zubayr was not a caliph but a man seeking refuge in the Sacred House {cite:futuh-buldan-maarif-1407}.
 
-Ibn Khazim melawannya dengan enam ribu orang, sementara Sulayman memiliki lima belas ribu, dan slogannya adalah "O Nasr, dekatlah padanya." Qays ibn Asim al-Salami membunuhnya dan memenggal kepalanya {cite:futuh-buldan-maarif-1407}.
+Ibn Khazim fought him with six thousand men, while Sulayman had fifteen thousand, and his emblem was "O Nasr, draw near". Qays ibn Asim al-Sulami killed him and cut off his head {cite:futuh-buldan-maarif-1407}.

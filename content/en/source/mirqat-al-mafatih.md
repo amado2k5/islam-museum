@@ -2,12 +2,10 @@
 id: source/mirqat-al-mafatih
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/mirqat-al-mafatih.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Mirqat al-Mafatih" — Ali al-Qari, Dar al-Fikr, Beirut 1422 H. Sumber sekunder — Buku — dalam bahasa Arab. Komentar Ali al-Qari tentang Mishkat al-Masabih; al-Mubarakfuri mengandalkannya dalam bab ramalan. Sumber-sumber menyebutkan bahwa referensi tersebut dikonfirmasi dalam versi jilid 2 dengan nama yang sama dengan al-Mubarakfuri sendiri (tetapi 1378 H).
+## Overview
+Mirqat al-Mafatih by Ali al-Qari, Dar al-Fikr, Beirut, 1422 AH. A commentary by Ali al-Qari on Mishkat al-Masabih. Al-Mubarakpuri relied on it in the chapter on soothsaying. The list of references gives a volume 2 under al-Mubarakpuri's own name (Lucknow, 1378 AH). Secondary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 2 catatan museum.
+This source is cited in 2 museum records.

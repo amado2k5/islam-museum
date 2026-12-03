@@ -2,15 +2,14 @@
 id: person/muhammad-ibn-al-hasan-al-shaybani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-al-hasan-al-shaybani.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Hakim Abu Abdullah, sahabat Abu Hanifa. Ia meninggal di Al-Rai pada tahun 189 H saat bersama Al-Rashid, dan dimakamkan di sana. {cite:muruj-al-dhahab p.331}
+The judge Abu Abdallah, companion of Abu Hanifa. He died at al-Rayy in 189 AH while he was with al-Rashid, and was buried there. {cite:muruj-al-dhahab p.331}
 
-## Dalam Ibn al-Nadeem
-Ibn al-Nadim mengatakan bahwa ia adalah agen Banu Shayban, lahir di Wasat, dan dibesarkan di Kufa. Ia mendengar hadits dari kelompok yang termasuk al-Awzai dan al-Thawri, duduk bersama Abu Hanifa, dan belajar darinya, yang kemudian memunculkan pendapat yang berlaku (rā'). Ia menetap di Baghdad, lalu al-Rashid mengangkatnya sebagai hakim di Raqqa, lalu mengasingkannya. Ia menemani al-Rashid ke Khurasan dan meninggal di al-Ra'i pada usia lima puluh delapan tahun. {cite:fihrist-ibn-al-nadim p.287-288}
+## In Ibn al-Nadim
+Ibn al-Nadim says that he was a client of the Banu Shayban, born in Wasit and raised in Kufa. He heard hadith from a group that included al-Awza'i and al-Thawri, and sat with Abu Hanifa and learned from him, so that opinion (ra'y) came to predominate in him. He settled in Baghdad, then al-Rashid appointed him judge in al-Raqqa and then removed him. He accompanied al-Rashid to Khurasan and died at al-Rayy aged fifty-eight. {cite:fihrist-ibn-al-nadim p.287-288}
 
-## Di Al-Masoudi
-Al-Mas'udi mengatakan bahwa al-Shafi'i meminjam beberapa bukunya, menulis beberapa ayat untuknya, dan mengirimkan lebih banyak daripada yang diminta. {cite:muruj-al-dhahab p.580}
+## In al-Mas'udi
+Al-Mas'udi says that al-Shafi'i borrowed some of his books, and wrote to him some verses, and Muhammad sent him more than he had asked for. {cite:muruj-al-dhahab p.580}

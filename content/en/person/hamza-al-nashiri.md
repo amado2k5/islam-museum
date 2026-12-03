@@ -2,14 +2,11 @@
 id: person/hamza-al-nashiri
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-48, source: "al-Zirikli, al-A'lam, vol. 2 p. 278" }
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Hamza ibn Abd Allah ibn Muhammad al-Nashiri, Abu al-Abbas al-Yamani al-Shafi'i, Taqi al-Din, was learned in botany, history and letters. He was born in 833 AH (1430 CE) at Nakhl in the Zabid valley, grew up at Zabid and died there in 926 AH (1520 CE). {cite:al-aalam vol. 2 p. 278}
+Hamza ibn Abd Allah ibn Muhammad al-Nashiri, Abu al-Abbas al-Yamani al-Shafi'i, Taqi al-Din, knew botany, history and letters. He was born at Nakhl in the Zabid valley, grew up and died at Zabid in 926 AH (1520 CE), and went often to Mecca. {cite:al-aalam v.2 p.277}
 
-## Travels and contacts
-He went often to Mecca, where al-Sakhawi met him in 886 AH. Al-Zirikli quotes al-Sakhawi as saying that Hamza wrote out some of his verse for him, passed on a short note on the biographies of the people of his home town, and that his letters never stopped reaching him. Al-Sakhawi called him gentle, cheerful and fond of marriage. {cite:al-aalam vol. 2 p. 278}
+Al-Sakhawi met him at Mecca in 886 AH and said he wrote down pieces of his verse for him and passed on notes of the biographies of his countrymen, his letters never ceasing; he described him as kind, cheerful and fond of joking. {cite:al-aalam v.2 p.277}
 
-## Works
-His books include Intihaz al-Furas fi al-Sayd wa-al-Qanas, on hunting, which survives in manuscript and is mentioned by Ahmad Ubayd; al-Bustan al-Zahir fi Tabaqat Ulama Al Nashir; Salifat al-Udhar fi al-Shi'r al-Madhmum wa-al-Mukhtar; an alfiyya on gharib al-Qur'an; and Majmu Hamza, a collection of fatwas of the scholars of Yemen. He also wrote a book on plants, which he called Hada'iq al-Riyad. {cite:al-aalam vol. 2 p. 278}
+His books include Intihaz al-Fursa on hunting, al-Bustan al-Zahir on the scholars of the Al Nashir, Salifat al-'Udhar on blamed and chosen verse, an alfiyya on gharib al-Qur'an, Majmu' Hamza of the fatwas of Yemen's scholars, and Hada'iq al-Riyad on plants. {cite:al-aalam v.2 p.277}

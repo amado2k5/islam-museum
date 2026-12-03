@@ -2,26 +2,23 @@
 id: person/al-miswar-ibn-makhrama
 lang: fr
 source_lang: en
-translation_of: ar@ad5e6c984ebfb83a42c64f63e599543aad362144
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-02
-  source: content/en/person/al-miswar-ibn-makhrama.md and localized fields from data/person/al-miswar-ibn-makhrama.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-miswar-ibn-makhrama.md}
 ---
 
 ## Résumé
-[[person/al-miswar-ibn-makhrama|Al-Miswar ibn Makhrama]] ibn Nawfal al-Zuhri, kunya Abu Abd al-Rahman ; sa mère Atika bint Awf, sœur de [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]], devenue musulmane et émigrée {cite:ibn-hajar-isaba p. 1415}.
+[[person/al-miswar-ibn-makhrama|Al-Maswar bin Makhrama]] ben Nawfal al-Zuhri, connu sous le nom d'Abu Abd al-Rahman, et sa mère Atikah bint Awf étaient les sœurs de [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]] J'ai embrassé l'islam et j'ai migré {cite:ibn-hajar-isaba p.1415}.
 
-## Sa naissance et sa compagnie
-Yahya ibn Bukayr a dit qu'il est né deux ans après la hijra et est venu à Médine à Dhu al-Hijja après la conquête, année 8 de l’hégire, un garçon de six ans {cite:ibn-hajar-isaba p. 1415}. Al-Baghawi a dit qu'il a préservé les hadiths du Prophète - son hadith du Prophète sur les fiançailles d'Aliya bint Abi Jahl est dans les deux Sahihs et ailleurs {cite:ibn-hajar-isaba p. 1415}.
+## Naissance et leur relation
+Yahya ibn Bukhari déclara : Il naquit deux ans après la Hijrah, et arriva à Médine dans le Dhu al-Hijjah après la conquête de l'8e année AH, alors qu'il n'était encore qu'un garçon de six ans {cite:ibn-hajar-isaba p.1415}. Al-Baghawi déclara : Il mémorisa des hadiths du Prophète, et des hadiths du Prophète dans les sermons d'Ali bint Abi Jahl dans deux cheikhs et d'autres {cite:ibn-hajar-isaba p.1415}.
 
-Dans l'une des chaînes de Muslim, on lit : "J'ai entendu le Prophète alors que j'étais un homme de rêves humides" - indiquant la naissance avant la hijra ; mais les érudits sont unanimes, il est né après cela, certains expliquant "muhtalim" comme de hlm avec kasra, pas hukm avec damma - ce qui signifie qu'il était discernant et rétentif {cite:ibn-hajar-isaba p. 1415}.
+Dans certaines chaînes de transmission avec Muslim : « J'ai entendu le Prophète quand je rêvais », ce qui indique qu'il est né avant la Hijrah, mais les chercheurs s'accordent à dire qu'il est né après lui ; certains interprètent que « muhtalim » vient de la forme « halm » avec kasra, et non al-hilm avec damma, ce qui signifie qu'il est rationnel et précis {cite:ibn-hajar-isaba p.1415}.
 
-## Ses affaires
-Mus'ab a dit qu'il était proche d'Umar ibn al-Khattab ; al-Zubayr a dit qu'il faisait partie des gens de mérite et de religion. Il était avec son oncle Abd al-Rahman ibn Awf les nuits de la shura et a préservé des choses de lui, puis était avec Ibn al-Zubayr {cite:ibn-hajar-isaba p. 1415}.
+## The News
+Mus'ab a dit : Il fut autrefois loyal à Umar ibn al-Khattab, et Al-Zubayr a dit : Il faisait partie des vertueux et des religieux {cite:ibn-hajar-isaba p.1415}. Il passait des nuits avec son oncle Abdul Rahman bin Awf à le consulter et mémoriser des choses, puis avec Ibn al-Zubayr {cite:ibn-hajar-isaba p.1415}.
 
 ## Sa mort
-Au premier siège, une pierre de mangonel le frappa pendant qu'il priait ; il resta cinq jours et mourut le jour où la nouvelle de la mort de Yazid ibn Mu'awiya vint, année 64 de l’hégire, par Yahya ibn Bukayr et Abu Mushar {cite:ibn-hajar-isaba p. 1415}. Al-Tabari cite Ibn Ma'in qu'il est mort en 73 de l’hégire, ce que Ibn Hajar réfute comme une erreur : les savants ont convenu qu'il est mort dans le premier siège d'Ibn al-Zubayr, alors que al-Hajjaj siège de 73 de l’hégire - al-Miswar n'a pas vécu à son époque {cite:ibn-hajar-isaba p. 1415}.
+Lors du premier siège, il fut touché par un lance-pierres alors qu'il priait, y resta cinq jours et mourut le jour où Yazid ibn Muawiyah est commémoré en 64 H, comme l'affirment Yahya ibn Bukayr et Abu Mushir {cite:ibn-hajar-isaba p.1415}. Al-Tabari cita Ibn Ma'in qui déclara être mort en 73 H. Ibn Hajar nia cela comme une erreur, car les chercheurs s'accordent à dire qu'il mourut pendant le siège d'Ibn al-Zubayr I. Quant au siège d'al-Hajjaj en 73 H, celui-ci ne dura pas à son époque {cite:ibn-hajar-isaba p.1415}.
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il était un Qurayshi Zuhri, qui avait des amis, une narration, et faisait partie des jeunes compagnons tels qu'al-Nu'man ibn Bashir et Ibn al-Zubayr. Il suivait généralement Umar et mémorisait à partir de lui. Il naquit à La Mecque deux ans après l'Héjri et y mourut {cite:islamenc 108/10265}.

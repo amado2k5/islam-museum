@@ -1,13 +1,12 @@
 ---
 id: person/radi-al-din-al-astarabadhi
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/radi-al-din-al-astarabadhi.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Jelaskan di kafe
-Radi al-Din Muhammad ibn al-Hasan al-Astarabadi, penulis komentar terkenal tentang 'al-Kafiya' oleh Ibn al-Hajib, yang merupakan buku tata bahasa terkenal. Al-Suyuti menggambarkannya sebagai unik, selesai pada tahun 683 H (1284-1285 M), dan komentarnya dicetak di Kairo pada 1358 H (1939 M). {cite:encyclopaedia-of-islam-2 vol. 1 p. 770}
+## Commentary on the Kafiya
+Radi al-Din Muhammad ibn al-Hasan al-Astarabadhi is the author of a celebrated commentary on the Kafiya, the well-known grammatical work of Ibn al-Hajib. Al-Suyuti praises the commentary as unique. It was completed in 683 AH (1284-5). The same commentary was published in Cairo in 1939. {cite:encyclopaedia-of-islam-2 vol. 1 p. 770}
 
-## Kematiannya dan Doktrinnya
-Al-Suyuti hanya mengetahui tanggal komentar dan tanggal kematiannya, dan kematiannya dilaporkan sebagai 684 H atau 686 H (1285-1288 M). Ia juga menulis komentar yang kurang dikenal tentang 'Al-Shafiya' oleh Ibn al-Hajib. Hakim Nur Allah al-Shushtari menafsirkan referensi dalam doa pembuka sebagai merujuk pada Najaf, tetapi kata 'Haram' dalam edisi Arab mungkin berarti Mekah, tempat al-Suyuti memperoleh kabar kematiannya. Artikel tersebut menyimpulkan bahwa tidak diragukan lagi bahwa Radi al-Din adalah seorang Syiah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 770}
+## Death and sect
+Al-Suyuti admits to knowing nothing of Radi al-Din's life beyond the date of the commentary and of his death, which is reported as 684 AH or 686 AH (1285-1288). The entry adds that he also wrote a lesser-known commentary on Ibn al-Hajib's Shafiya. The qadi Nur Allah Shushtari reads a reference in the introductory prayer as meaning Najaf, but the term haram in the Arabic edition could refer to Mecca, where Suyuti obtained his information on the date of death. The entry concludes that there is no doubt that Radi al-Din was a Shi'i. {cite:encyclopaedia-of-islam-2 vol. 1 p. 770}

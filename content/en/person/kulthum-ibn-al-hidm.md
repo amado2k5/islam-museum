@@ -2,17 +2,16 @@
 id: person/kulthum-ibn-al-hidm
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/kulthum-ibn-al-hidm.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Kulthum ibn al-Haydam al-Ansari, pasukan Nabi dalam [[place/quba|Quba]] {cite:mubarakpuri-raheeq p.171}.
+## Summary
+Kulthum ibn al-Hidm al-Ansari, the Prophet's host at [[place/quba|Quba]] {cite:mubarakpuri-raheeq p.171}.
 
-## Keramahan
-Ketika Nabi menetap di Quba, ia tinggal bersama Kulthum ibn al-Haddam. Menurut penulis, ini adalah catatan yang paling mapan, meskipun juga dikatakan bahwa ia tinggal bersama Sa'd ibn Khaythama {cite:mubarakpuri-raheeq p.171} {cite:zad-al-maad}.
+## Hospitality
+When the Prophet alighted at Quba, he stayed with Kulthum ibn al-Hidm. In the author's view this is the better-established account, though it is also said that he stayed with Sa'd ibn Khaythama {cite:mubarakpuri-raheeq p.171} {cite:zad-al-maad}.
 
-[[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] Ia juga tinggal bersama Kulthum ketika bertemu Nabi, setelah Nabi bermigrasi dengan berjalan kaki setelah mengembalikan kotak kepercayaan yang dipegangnya {cite:mubarakpuri-raheeq pp.171-172}.
+[[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] also stayed with Kulthum when he caught up with the Prophet, having emigrated on foot after returning the trusts he held {cite:mubarakpuri-raheeq pp.171-172}.
 
-## Kediaman Nabi di Quba (*Nektar Tersegel*, hlm. 171–172)
-Nabi tinggal bersamanya dalam sebuah qibla. Dikatakan juga bahwa dia tinggal bersama Sa'd ibn Khaythamah, tetapi catatan pertama adalah yang paling dapat dipercaya dalam kitab ini. Dia tinggal di sana selama empat hari ([[event/hijra-journey-to-medina|Perjalanan Imigrasi dan Masuk ke Kota]]) {cite:mubarakpuri-raheeq p.171} {cite:mubarakpuri-raheeq p.172}.
+## The Prophet's stay at Quba (*The Sealed Nectar*, pp. 171–172)
+The Prophet stayed with him at Quba. It is also said that he stayed with Sa'd ibn Khaythama, but the first account is the more firmly established in the book. He remained there four days ([[event/hijra-journey-to-medina|the Hijra journey and entry into Medina]]) {cite:mubarakpuri-raheeq p.171} {cite:mubarakpuri-raheeq p.172}.

@@ -2,12 +2,11 @@
 id: event/umari-release-740
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umari-release-740.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Dari penjara, Ibn Fadlallah mengajukan petisi terhadap seorang pria yang tangannya terputus karena dugaan memorandum palsu; ketika Al-Nasir menanyakan tentang pria itu dan tidak ada yang bisa menjelaskan kondisinya, mereka berkata: 'Tanyakan pada Ahmad ibn Fadlallah,' yang menjelaskan cerita itu secara rinci — sehingga Sultan memerintahkan pembebasan mereka pada Rabi' al-Thani 740 (Oktober-November 1339), lalu memanggilnya dan mengikatnya dengan seorang pengacara setia {cite:durar-kamina-jil-1993 1/332-333}.
+## Summary
+From prison Ibn Fadl Allah raised a petition for a man whose hand had been cut off over an allegedly forged rescript; when al-Nasir asked about the man and none could explain his case, they said 'ask Ahmad ibn Fadl Allah', who laid out the story in detail — whereupon the sultan ordered both freed, in Rabi' II 740 (October-November 1339), then summoned him and bound him to loyal counsel {cite:durar-kamina-jil-1993 1/332-333}.
 
 ## Details
-Ahmad ibn Fadlallah menceritakan kisah lengkap pria itu kepada Sultan; al-Nasir memerintahkan pembebasannya dan memanggilnya kembali ke al-Ridha, mengharuskannya memberikan nasihat yang tulus — sebuah kembalinya rahmat setelah dua tahun dipecat dan dipenjara {cite:durar-kamina-jil-1993 1/332-333}.
+Ahmad ibn Fadl Allah told the sultan the man's whole story; al-Nasir ordered both released and summoned him back into favour, binding him to sincere counsel — a return to grace after two years of dismissal and prison {cite:durar-kamina-jil-1993 1/332-333}.

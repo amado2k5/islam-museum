@@ -1,12 +1,12 @@
 ---
 id: building/islamic-center-of-america-dearborn
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/islamic-center-of-america-dearborn.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/building/islamic-center-of-america-dearborn.md}
 ---
 ## Overview
-American Islamic Center di Dearborn, Michigan, dibangun pada tahun 2005 oleh Alan Abbas dan Luna Constructions berdasarkan rencana oleh Paul Bertin dan David Donilon, salah satu penulis pameran; katalog tersebut menampilkan masjid ini sebagai masjid terbesar di Amerika Serikat. {cite:khalidi-donnellon-mosques-usa-canada-catalogue credits} {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 8-9}
+The Islamic Center of America in Dearborn, Michigan, was built in 2005 by Alan Abbas and Luna Construction based on plans by Paul Bertin and David Donnellon, one of the two authors of the exhibition; the catalog presents it as the largest mosque in the United States. {cite:khalidi-donnellon-mosques-usa-canada-catalogue credits} {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 8-9}
 
-## Arsitektur
-Katalog mengklasifikasikannya di antara "model impor": kubah emas, lengkungan Maroko, dan dua menara setinggi 110 kaki yang di atasnya dihiasi bulan sabit tembaga solid yang mewakili arsitektur Islam tradisional, dengan kubah tengah menjulang sekitar 20 meter. {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 8-9}
+## Architecture
+The catalog classifies it among the "imported models": golden domes, Moorish arches, and two 110-foot minarets topped with solid brass crescents represent traditional Islamic architecture, and the central dome rises nearly 20 meters. {cite:khalidi-donnellon-mosques-usa-canada-catalogue pp. 8-9}

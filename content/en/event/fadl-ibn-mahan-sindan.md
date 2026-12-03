@@ -2,16 +2,15 @@
 id: event/fadl-ibn-mahan-sindan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/fadl-ibn-mahan-sindan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Laporan Beladori menyebutkan bahwa [[person/al-fadl-ibn-mahan|Al-Fadl bin Mahan]], salah satu agen Putra Surga, diserang [[place/sindan|landasan besi]] Ia mengalahkan mereka dan memanggil Al-Ma'mun ke sebuah masjid komunal yang dibangunnya di sana. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri reports that [[person/al-fadl-ibn-mahan|al-Fadl ibn Mahan]], a client of the Banu Sama, conquered [[place/sindan|Sindan]] and prevailed over it, and he invoked al-Ma'mun in a congregational mosque that he built there. {cite:futuh-buldan-maarif-1407}
 
-## Al-Fadl dan putra-putranya
-Al-Fadl mengirimkan sebuah vila beserta suratnya kepada al-Ma'mun. Ketika ia meninggal, putranya Muhammad menggantikannya dan berangkat bersama tujuh puluh kapal perang ke pesisir India, di mana ia membunuh banyak dari mereka. Ia kembali ke landasan besi, tempat saudaranya Mahan telah menang, sehingga ia menulis surat kepada al-Mu'tasim dan mengirimkan sejumlah besar kayu jati kepadanya. {cite:futuh-buldan-maarif-1407}
+## Al-Fadl and his sons
+Al-Fadl sent an elephant and his scribe to al-Ma'mun. When he died his son Muhammad took his place, and set out with seventy warships to the Indian coast, where he killed a great number. He returned to Sindan, where a brother of his called Mahan had prevailed, so he wrote to al-Mu'tasim and sent him a great quantity of teak. {cite:futuh-buldan-maarif-1407}
 
-## Tamat
-Al-Baldhari mengatakan orang India berbalik melawan Mahan, membunuhnya, menyalibkannya, lalu mengalahkan landasan besi, meninggalkan masjidnya kepada umat Muslim untuk berkumpul di sana dan berdoa kepada khalifah. {cite:futuh-buldan-maarif-1407}
+## The end
+Al-Baladhuri says that the Indians turned against Mahan, killed him and crucified him, then prevailed over Sindan, and left its mosque for the Muslims to gather in and pray for the caliph. {cite:futuh-buldan-maarif-1407}
 
-Tidak ada tanggal yang disebutkan dalam teks ini. Sumber tambahan diperlukan.
+No dates are given in this text. An additional source is needed.

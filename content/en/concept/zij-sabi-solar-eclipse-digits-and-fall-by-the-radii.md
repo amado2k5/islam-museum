@@ -2,11 +2,10 @@
 id: concept/zij-sabi-solar-eclipse-digits-and-fall-by-the-radii
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-solar-eclipse-digits-and-fall-by-the-radii.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Angka dan Kejatuhan
-Kalikan setengah absolut dari setengah jari-jari itu sendiri dan kurangi kuadrat lintang yang terlihat; akar sisanya memberikan menit absolut gerhana. Dibagi dengan pergerakan bulan per jam, jam-jam jatuh, dikurangi dari jam gerhana tengah, menentukan awal mutlak dan mengonfirmasi akhir mutlak. Angka-angka tersebut adalah selisih antara setengah jumlah dan lintang, dikalikan dua belas dan dibagi dengan diameter matahari. {cite:zij-sabi-nallino-byblion pp.165-166}
+## Digits and fall
+The absolute half-sum of the radii is multiplied by itself and the square of the visible latitude is subtracted from it; the root of the remainder gives the absolute minutes of fall. Divided by the Moon's hourly motion they give the hours of fall, which subtracted from the hours of mid-eclipse fix the absolute beginning, and added fix the absolute end. The digits are the difference between the half-sum and the latitude, multiplied by twelve and divided by the Sun's diameter. {cite:zij-sabi-nallino-byblion pp.165-166}
 
-## Tetap berada di masa gerhana matahari
-Teks menyatakan bahwa di mana ada jeda, ia ditemukan dengan cara yang sama seperti pada gerhana bulan, dan angka yang terganggu tidak diulang. {cite:zij-sabi-nallino-byblion pp.166-167}
+## The stay in a solar eclipse
+The text states that where there is a stay it is found by the same method as for the lunar eclipse, and that the disturbed numbers are not reproduced. {cite:zij-sabi-nallino-byblion pp.166-167}

@@ -2,17 +2,16 @@
 id: concept/qurun-generations
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/qurun-generations.md}
+translators: []
 ---
-## Definisi
-Dalam bahasa Arab, satu abad adalah sebuah bangsa yang terkait dengan satu era, dan kata ini digunakan untuk periode waktu tertentu; para ahli hukum dan sejarawan percaya bahwa itu mendekati seratus tahun. {cite:athar-baqiya-thaqafa-2008}
+## Definition
+In the speech of the Arabs the qarn is the people joined in one age, and the word came to be used for the span of time itself; jurists and historians reckoned it at about a hundred years. {cite:athar-baqiya-thaqafa-2008}
 
-## Generasi terbaik
-Dalam dua Sahih: Generasi terbaik adalah untukku, lalu mereka yang mengikutinya, kemudian mereka yang mengikuti mereka — artinya perbedaan antara Para Sahabat, kemudian para pengikut, lalu para pengikut mereka di semua era berikutnya. {cite:mubarakpuri-raheeq}
+## The best of generations
+In the two Sahihs: the best of generations is mine, then those who follow them, then those who follow them — meaning the excellence of the Companions, then the Followers, then their followers over all later ages. {cite:mubarakpuri-raheeq}
 
-## Generasi dalam Al-Qur'an
-Al-Qur'an menceritakan kehancuran generasi orang korup seperti 'Aad dan Thamud, dan bahwa Allah tidak menghancurkan satu generasi sebelum mengirim utusan kepadanya. {cite:muruj-al-dhahab}
+## Generations in the Qur'an
+The Qur'an tells of the destruction of the wrongdoing generations such as 'Ad and Thamud, and that God never destroyed a generation before sending messengers to it. {cite:muruj-al-dhahab}
 
-## Generasi Sejarawan
-Para sejarawan membagi waktu ke dalam era dan generasi, dan dalam karya yang masih ada, Al-Bruni mendefinisikan ukuran waktu dan nama-nama era di antara bangsa-bangsa. {cite:athar-baqiya-thaqafa-2008}
+## Generations for the historians
+Historians divided time into ages and generations, and al-Biruni in al-Athar al-Baqiya set out the measures of time and the names of the eras among the nations. {cite:athar-baqiya-thaqafa-2008}

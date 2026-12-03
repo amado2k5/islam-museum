@@ -2,14 +2,13 @@
 id: person/muawwidh-ibn-afra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muawwidh-ibn-afra.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-Mu'awidh ibn al-Harith ibn Rifa' al-Khazraji, dikenal sebagai ibunya "Ibn Afra"; salah satu dari dua pemuda yang dipukuli [[person/abu-jahl|Abu Jahl]] dalam satu hari [[event/battle-of-badr|Badr]] {cite:sahih-al-bukhari}.
+## Summary
+Mu'awwidh ibn al-Harith ibn Rifa'a al-Khazraji, known by his mother's name "Ibn Afra'"; one of the two youths who struck [[person/abu-jahl|Abu Jahl]] on the day of [[event/battle-of-badr|Badr]] {cite:sahih-al-bukhari}.
 
-## Di Badr
-Dia pergi bersama saudaranya [[person/awf-ibn-al-harith|Auff]] Abdullah ibn al-Rawaha — ibu mereka adalah Afra — di antara tiga Ansarite yang pertama kali pergi berduel, yang kemudian didatangi oleh Quraisy untuk mencari saudara kerabat mereka {cite:mubarakpuri-raheeq p. 216}. Dan kapan [[person/muadh-ibn-amr-ibn-al-jamuh|Muadh bin Amr bin Al-Jama'ah]] Ia memukul kaki Abu Jahl, sehingga Mu'awwidh melewatinya dengan terikat dan memukulnya sampai ia selesai bicara—meninggalkannya dengan napas terakhir {cite:mubarakpuri-raheeq p. 221}.
+## At Badr
+He went out with his brother [[person/awf-ibn-al-harith|Awf]] and Abdullah ibn Rawaha — their mother being Afra' — among the three Ansaris who stepped out first for the duels, whom the Qurashis turned back asking for equals of their own cousins {cite:mubarakpuri-raheeq p. 216}. And when [[person/muadh-ibn-amr-ibn-al-jamuh|Mu'adh ibn Amr ibn al-Jamuh]] struck Abu Jahl's leg, Mu'awwidh passed by him hamstrung and struck him until he finished him — he left him with a last breath {cite:mubarakpuri-raheeq p. 221}.
 
-Al-Mu'awwad terus bertempur hingga tewas dalam pertempuran yang sama; dan ketika Nabi memutuskan bahwa kedua pemuda itu telah membunuh Abu Jahl, Mu'adh hanya menerima rampasan karena Mu'awwadh telah menjadi syahid. {cite:sahih-al-bukhari} {cite:mishkat-al-masabih}.
+Mu'awwidh fought on until he was killed in that same battle; when the Prophet ruled that both youths had killed Abu Jahl, Mu'adh alone was given his spoil because Mu'awwidh had been martyred {cite:sahih-al-bukhari} {cite:mishkat-al-masabih}.

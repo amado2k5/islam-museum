@@ -2,11 +2,10 @@
 id: person/ubaydallah-ibn-abbas
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ubaydallah-ibn-abbas.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ubayd Allah ibn al-Abbas ibn Abd al-Mutlaq, sepupu Ali ibn Abi Talib. Ia disebut oleh al-Sulabi di antara para penguasa Ali sebagai penguasa Yaman dan Bahrain {cite:sallabi-ali-vol1 p.358}.
+Ubaydallah ibn al-Abbas ibn Abd al-Muttalib, a cousin of Ali ibn Abi Talib. Al-Sallabi lists him among Ali's governors, as governor of Yemen and Bahrain {cite:sallabi-ali-vol1 p.358}.
 
-## Di bawah pemerintahan Ali
-Dalam pembelaannya atas pengangkatan kerabat Ali di provinsi, Al-Selbi menyebutkan nama-nama putra Abbas ibn Abdul Muttalib yang diangkat Ali: Abdullah, Ubaydullah, Al-Qutham, dan Al-Tamam {cite:sallabi-ali-vol1 p.357}. Dalam daftar penguasa Ali dalam buku ini, Ubaydullah menempati peringkat kesembilan, dengan Yaman dan Bahrain sebagai dua provinsinya {cite:sallabi-ali-vol1 p.358}. Penulis tidak menyebutkan tanggal jabatannya atau laporan tambahan di halaman-halaman tersebut.
+## Under Ali
+In defending Ali's appointment of kinsmen to provinces, al-Sallabi names the sons of al-Abbas ibn Abd al-Muttalib whom Ali appointed: Abdallah, Ubaydallah, Qutham and Tammam {cite:sallabi-ali-vol1 p.357}. In the book's list of Ali's governors, Ubaydallah is ninth, with Yemen and Bahrain as his provinces {cite:sallabi-ali-vol1 p.358}. The book gives neither the dates of his office nor further reports on these pages.

@@ -2,13 +2,12 @@
 id: person/al-zabba-bint-amr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-zabba-bint-amr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Zabbah adalah putri dari Amr ibn Zarb ibn Hasan ibn 'Adina, ratu yang memerintah setelah ayahnya. Kerajaan ayahnya membentang dari Suriah timur hingga Sungai Efrat atas nama Bizantium, dan rumahnya berada di Selat Khanqa dan Qarqisiya. {cite:muruj-al-dhahab p.409-412}
+Al-Zabba' daughter of Amr ibn Zarb ibn Hassan ibn Udhayna, a queen who ruled after her father. Her father's kingdom ran from the eastern parts of Syria to the Euphrates on behalf of the Byzantines, and her house was at the strait between al-Khanuqa and Qarqisiya. {cite:muruj-al-dhahab p.409-412}
 
-## Kisahnya bersama kakek mereka
-Dia membuat kakek mereka merindukannya sampai dia membunuhnya. Kemudian istana datang kepadanya dalam sebuah kotak yang dibawanya di atas unta, dari terowongan yang digali di bawah tempat tidurnya, dan dia keluar ke arahnya dengan pedang terhunus. {cite:muruj-al-dhahab p.409-412}
+## Her story with Jadhima
+She made Jadhima desire her until he killed him. Then Qasir came in to her in a chest carried on a camel, from a tunnel he had dug under her bed, and came out at her with his sword drawn. {cite:muruj-al-dhahab p.409-412}
 
-Al-Masoudi mengatakan beberapa orang mengatakan dia mengisap cincinnya, yang mengandung racun yang bekerja dalam waktu satu jam, dan berkata: "Dengan tanganku, bukan tangan Amr." Kota itu hancur dan anak-anak ditangkap. {cite:muruj-al-dhahab p.409-412}
+Al-Mas'udi says that some said she sucked her ring, which had a poison that acts within an hour, and said: "By my hand, not by Amr's hand." The city was ruined and the children taken captive. {cite:muruj-al-dhahab p.409-412}

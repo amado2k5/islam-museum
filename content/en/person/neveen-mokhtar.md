@@ -2,46 +2,45 @@
 id: person/neveen-mokhtar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/neveen-mokhtar.md}
+translators: []
 ---
 
-# Nevin Mukhtar
+# Neveen Mokhtar
 
-## Ringkasan
-Nevin Mokhtar adalah seorang pengkhotbah dan pengkhotbah Islam Mesir di Kementerian Wakaf, dikenal karena diskursus advokasinya yang membahas masalah rumah tangga dan sosial, dengan namanya terkait dengan keluarga, perempuan, pengasuhan anak, dan hubungan pernikahan. {cite:capital-misr-neveen-mokhtar}
+## Summary
+Neveen Mokhtar is an Egyptian Islamic preacher and a female preacher (wa'iza) at the Ministry of Awqaf, known for a dawah discourse that pursues household problems and society's issues, her name being associated with the family, women, child-rearing and marital relations. {cite:capital-misr-neveen-mokhtar}
 
-Mokhtar tampil di beberapa program televisi dan wawancara, menjadi pembawa acara program 'Spiritual Breezes' di saluran Al-Jumhuriya, dan memposting klip keagamaan singkat di akun TikTok-nya. {cite:youtube-neveen-mokhtar-nafahat} {cite:tiktok-neveen-mokhtar}
+Mokhtar appears on a number of television programmes and interviews, presents the programme "Nafahat Imaniyya" (Faith Fragrances) on Al-Jumhuriya TV, and publishes short dawah clips on her TikTok account. {cite:youtube-neveen-mokhtar-nafahat} {cite:tiktok-neveen-mokhtar}
 
 ## Career
-Mokhtar bekerja sebagai pengkhotbah di Kementerian Awqaf Mesir, dan sebuah profil menggambarkan kehadirannya sebagai penting di bidang dakwah, khotbah, dan berbagai kegiatan Kementerian Awqaf, serta bahwa ia adalah salah satu yang terbaik dalam menjelaskan ritual Haji dengan mudah dan lancar. {cite:capital-misr-neveen-mokhtar}
+Mokhtar works as a female preacher at Egypt's Ministry of Awqaf, and a profile of her describes her presence in dawah and preaching, and in the ministry's various activities, as considerable, and counts her among the best at explaining the Hajj rites with ease and simplicity. {cite:capital-misr-neveen-mokhtar}
 
-Dalam ceramah televisinya, ia membahas pertanyaan terkait ibadah — seperti puasa, shalat, pembacaan Al-Qur'an, dan Haji — bersama dengan masalah keluarga sehari-hari, dalam program seperti "Me, He, and She" di saluran Sada El-Balad dan "With the People" di saluran Al-Nas. {cite:capital-misr-neveen-mokhtar} {cite:algomhor-neveen-mokhtar}
+In her television talks she treats questions of worship — fasting, prayer, reading the Qur'an and Hajj — alongside everyday family issues, on programmes including "Ana wa Huwa wa Hiya" (Me, Him and Her) on Sada El Balad and "Ma'a al-Nas" (With the People) on Al-Nas channel. {cite:capital-misr-neveen-mokhtar} {cite:algomhor-neveen-mokhtar}
 
-Pada 6 Oktober 2026, ia tampil di program 'Ana, He, and She' di saluran Sada El-Balad bersama Sherif Nour El-Din dan Aya Shoaib, di mana ia berbicara tentang tanah air sebagai fondasi kehidupan dan stabilitas, serta tentang berkah keamanan, kesehatan, dan kelangsungan hidup saat ini. {cite:algomhor-neveen-mokhtar}
+On 6 October 2026 she appeared on "Ana wa Huwa wa Hiya" on Sada El Balad with Sherif Nour El-Din and Aya Shoaib, speaking of the homeland as a foundation of life and stability and of the blessings of security, health and daily sustenance. {cite:algomhor-neveen-mokhtar}
 
-Akun TikTok-nya (@nevein_mokhtar) mengelola aktivitas singkatnya, dan data profilnya saat ditinjau pada 26 Oktober 2026 menunjukkan 9.243 pengikut dan 42,8 ribu likes. {cite:tiktok-neveen-mokhtar}
+Her TikTok account (@nevein_mokhtar) carries her short-form activity; its profile metadata, when checked on 26 October 2026, showed 9,243 followers and 42.8 thousand likes. {cite:tiktok-neveen-mokhtar}
 
-Dia tidak dapat menemukan saluran YouTube miliknya sendiri; kehadirannya yang direkam terjadi melalui saluran TV tempat dia muncul dan akun TikTok-nya, sehingga tidak mungkin memverifikasi sumber rahasia independen yang memberikan tanggal lahirnya. {cite:capital-misr-neveen-mokhtar} {cite:tiktok-neveen-mokhtar}
+No YouTube channel of her own was found; her video presence runs through the television channels she appears on and her TikTok account, and no independent biographical source giving a birth date could be verified. {cite:capital-misr-neveen-mokhtar} {cite:tiktok-neveen-mokhtar}
 
-## Karya
-Salah satu programnya adalah "Spiritual Breezes" di saluran Al-Joumhouria, dan salah satu episodenya adalah "Bagaimana Memanfaatkan Ramadan dengan Terbaik." {cite:youtube-neveen-mokhtar-nafahat}
+## Works
+Among her programmes is "Nafahat Imaniyya" on Al-Jumhuriya TV, one of whose episodes is "How to make the best use of the month of Ramadan". {cite:youtube-neveen-mokhtar-nafahat}
 
-Topik percakapannya berputar pada keadilan di antara anak-anak dan penolakan terhadap kekerasan dalam masa kecil, hak-hak perempuan serta konsep perwalian, kekerasan dalam rumah tangga, serta dampak mengekspresikan cinta dan pelukan terhadap kepribadian anak. {cite:capital-misr-neveen-mokhtar}
+The subjects of her talks include fairness among children and rejection of violence in upbringing, women's rights and the concept of qawama (guardianship), domestic violence, and the effect of expressing love and containment on a child's personality. {cite:capital-misr-neveen-mokhtar}
 
-Platform media sosial termasuk dalam file-nya, karena mereka memperingatkan agar tidak mengeksploitasi mereka untuk mencemarkan nama baik orang lain, membagikan foto dan rahasia pribadi, serta konten palsu yang dibuat menggunakan teknologi kecerdasan buatan. {cite:capital-misr-neveen-mokhtar}
+Social media falls within her files too: she has warned against using it to defame others and publish private photos and secrets, and against fabricated content made with artificial-intelligence techniques. {cite:capital-misr-neveen-mokhtar}
 
-## Posisi dan Kritik
-Bagian ini menyajikan apa yang disebutkan sumber tentang karyanya; ini bukan penilaian museum maupun pendapatnya.
+## Positions and criticism
+This section presents what the sources report about her work; it is not the museum's verdict on her or on her opinions.
 
-Posisi yang dinyatakan pada pertemuan Oktober 2026 adalah bahwa membahas hal-hal negatif dan kekurangan tidak bertentangan dengan pelestarian tanah air, asalkan nilai keamanan dan stabilitas diakui, dan bahwa membagikan informasi yang tidak dapat diandalkan dapat membuat pemiliknya bersalah jika menyebabkan kerugian atau kebingungan. {cite:algomhor-neveen-mokhtar}
+Her stated position in the October 2026 interview is that speaking about negatives and shortcomings does not conflict with preserving the homeland, provided the value of security and stability is recognised, and that sharing an unverified piece of information may place its sharer in sin if harm or confusion results. {cite:algomhor-neveen-mokhtar}
 
-Mengenai keluarga, laporan ini menegaskan pentingnya keadilan dalam perlakuan terhadap anak dan menolak penyiksaan atau pemukulan terhadap anak, serta percaya bahwa seberat apapun perselisihan tersebut tidak membenarkan kekerasan atau akhir nyawa manusia. {cite:capital-misr-neveen-mokhtar}
+On the family, she stresses fairness in treating children, rejects torturing or beating them, and holds that no disagreement, however large, justifies violence or taking a human life. {cite:capital-misr-neveen-mokhtar}
 
-Sumber yang tersedia tidak mencatat kritik yang ditujukan kepadanya atau suratnya. {cite:capital-misr-neveen-mokhtar}
+The available sources record no criticism directed at her or at her discourse. {cite:capital-misr-neveen-mokhtar}
 
-## Referensi
-- "Nevin Mokhtar.. Sebuah Wacana Da'wah Membahas Masalah Rumah Tangga dan Isu Komunitas" (Capital Egypt, 11 September 2026). {cite:capital-misr-neveen-mokhtar}
-- "Pengkhotbah Islam: Keamanan dan stabilitas adalah di antara berkah terbesar yang dapat dinikmati seseorang" (Al-Jumhour, 6 Oktober 2026). {cite:algomhor-neveen-mokhtar}
-- "Program Angin Rohani yang dipresentasikan oleh Dr. Nevin Mokhtar" (saluran YouTube Al-Gomhuria; ditinjau pada 26 Oktober 2026). {cite:youtube-neveen-mokhtar-nafahat}
-- "Dr. Nevein Mokhtar — TikTok" (akun resminya; diulas 26 Oktober 2026). {cite:tiktok-neveen-mokhtar}
+## References
+- "نيفين مختار.. خطاب دعوي يلاحق مشكلات البيوت وقضايا المجتمع" (Capital Misr, 11 September 2026). {cite:capital-misr-neveen-mokhtar}
+- "داعية إسلامية: الأمن والاستقرار من أعظم النعم التي ينعم بها الإنسان" (Al Gomhor, 6 October 2026). {cite:algomhor-neveen-mokhtar}
+- "برنامج نفحات إيمانية تقديم دكتورة نيفين مختار" (Al-Jumhuriya TV on YouTube; consulted 26 October 2026). {cite:youtube-neveen-mokhtar-nafahat}
+- "Dr. Nevein Mokhtar — TikTok" (her official account; consulted 26 October 2026). {cite:tiktok-neveen-mokhtar}

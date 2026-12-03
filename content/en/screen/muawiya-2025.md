@@ -2,11 +2,10 @@
 id: screen/muawiya-2025
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/muawiya-2025.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-"Muawiya" adalah serial drama sejarah yang dirilis pada tahun 2025, diproduksi oleh Kerajaan Arab Saudi, dan disutradarai [[person/tarek-alarian|Tarek El-Erian]]. Salah satu penampil paling menonjol di dalamnya [[person/lojain-ismail|Lujain Ismail]], [[person/eyad-nassar|Iyad Nassar]], [[person/souhir-ben-amara|Sahar Ben Amara]], [[person/wael-sharaf|Wael Sharaf]] و [[person/yazan-khalil|Yazan Khalil]]. Sebuah serial Arab yang diproduksi oleh MBC tentang Muawiyah ibn Abi Sufyan, konflik-konflik, dan negara Umayyah awal; siarannya memicu kontroversi luas terkait penggambaran Para Sahabat dan peristiwa konflik tersebut. {cite:wikidata} {cite:imdb}
+"Muawiya" is a historical drama series released in 2025, produced in Saudi Arabia, directed by [[person/tarek-alarian|Tarek Al-Arian]]. Its leading performers include [[person/lojain-ismail|Lojain Ismail]], [[person/eyad-nassar|Eyad Nassar]], [[person/souhir-ben-amara|Souhir Ben Amara]], [[person/wael-sharaf|Wael Sharaf]] and [[person/yazan-khalil|Yazan Khalil]]. An MBC-produced Arab series about Mu'awiya ibn Abi Sufyan, the strife and the early Umayyad state; its screening provoked wide controversy over the depiction of the Companions and the events of the strife. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Karya ini membahas [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]], [[period/umayyad|Era Umayyah]]، و [[place/damascus|Damaskus]]. The Prophet tidak muncul secara langsung. Peristiwa ini memicu perdebatan publik dan akademis pada tahun 2025 tentang penggambaran para Sahabat. {cite:wikidata}
+This work deals with [[person/muawiya-ibn-abi-sufyan|Mu'awiya ibn Abi Sufyan]], [[period/umayyad|the Umayyad era]], and [[place/damascus|Damascus]]. It does not show the Prophet in person. It provoked public and scholarly debate in 2025 over the depiction of the Companions. {cite:wikidata}

@@ -2,34 +2,33 @@
 id: concept/al-ilam-wal-mas-uliyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-ilam-wal-mas-uliyya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sheikh Omar Abdelkafi mengkritik program dan saluran yang menyiarkan takhayul, astrologi, dan farce, serta percaya bahwa mereka yang mempersiapkan, menyajikan, dan merawat program-program ini bertanggung jawab di hadapan Tuhan dan manusia, dan ia menyerukan kepada penonton untuk meninggalkannya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:11:00}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:36:30}
+## Summary
+Sheikh Omar Abdelkafy criticises programmes and channels that present superstition, fortune-telling and frivolity. He holds that those who make, present and sponsor such programmes are answerable before God and people, and he calls on viewers to leave them. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:11:00}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:36:30}
 
-## Iklan peramal di layar
-Sheikh menyebutkan bahwa pemilik ramalan dan astrologi mulai membeli iklan dengan jutaan uang untuk menyesatkan orang ⁦(needs_source: الرقم لم يُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30}
-Ia mengatakan bahwa firman adalah kepercayaan kepada Allah dan di hadapan manusia, serta mengkritik mereka yang menghabiskan uang di Muharram tanpa bertanggung jawab. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30}
-Ia mengatakan saluran-saluran ini harus ditutup karena keberadaannya berbahaya, dan umat Muslim tidak seharusnya berurusan dengan mereka, sementara dunia maju dalam penelitian dan bangsa tertinggal. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}
+## Fortune-tellers' advertising on screen
+The speaker says that fortune-tellers and practitioners of astrology now buy advertising with sums said to run into the millions, in order to mislead people (needs_source: the figure is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30}
+He says that the word is a trust before God and before people, and he criticises those who spend their money on the forbidden without bearing its responsibility. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30}
+He says these channels should be shut because their presence is harmful, that Muslims should not engage with them, and that the world advances in research while the nation falls behind. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}
 
-## Tanggung Jawab Manajer Program
-Sheikh berkata kepada mereka yang menyiapkan, memproduksi, dan mempresentasikan program, mereka harus takut kepada Tuhan, karena segala sesuatu yang mengarah pada tindakan terlarang adalah terlarang, dan bangsa-bangsa maju sementara bangsa tertinggal. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:11:00}
-Ia mengatakan bahwa lelucon dan badut yang ditampilkan di layar tidak ada hubungannya dengan agama, dan ia percaya bahwa dunia mungkin sejujur luka, tetapi tidak diperbolehkan mengejek orang. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:14:00}
-Ia mengajak sponsor dan presenter untuk takut kepada Tuhan, karena mereka akan ditanya tentang uang dan integritas media, dan ia mengatakan bahwa media tidak boleh mengejek orang. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:21:30}
-Ia percaya bahwa kejujuran media adalah salah satu kepercayaan terbesar, dan para lawan bicara harus memanggil mereka yang melindungi tanah air dan tidak memicu perselisihan antar sekte, serta mereka harus bersatu, bukan memecah belah. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:00}
+## The responsibility of those who make the programmes
+He tells those who make, direct and present such programmes to fear God, since whatever leads to the forbidden is itself forbidden, and since nations advance while the Muslim nation falls behind. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:11:00}
+He says the buffoonery shown on screen has no connection with religion. He holds that a scholar may be frank like a surgeon, but may not mock people. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:14:00}
+He calls on sponsors and presenters to fear God, since they will be asked about the money and about the trust of the media, and he says the media must not mock people. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:21:30}
+He holds that honesty in the media is one of the gravest trusts, and that those who host programmes should invite people who protect nations and who do not stir up sects; he says they should unite rather than divide. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:00}
 
-## Jalur antara manfaat dan kerugian
-Sheikh memuji saluran yang menyebarkan kata-kata baik dan kepercayaan yang nyata, mengatakan bahwa saluran yang menyebarkan apa yang merusak masyarakat merugikan masyarakat, nilai-nilai, dan kepercayaan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:21:00}
-Ia mengatakan bahwa korupsi melalui media dapat menyamar sebagai agama dan merusak identitas serta anak-anak, serta memberikan contoh trik telepon yang mengklaim bahwa seorang pria tidak memiliki anak. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:24:00}
-Ia mengatakan bahwa siapa pun yang mengoperasikan saluran yang menyiarkan takhayul harus takut kepada Tuhan terkait agamanya, tanah airnya, anak-anak, dan pikiran para pemuda bangsa. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:27:00}
+## Channels: benefit and harm
+He praises channels that spread good speech and sound creed, and says that channels which spread what corrupts harm society and its values and faith. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:21:00}
+He says that corruption through the media can take on the garb of religion and harm identity and children, and he gives the example of a telephone call-in trick that claims a man has no children. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:24:00}
+He calls on those who run channels that broadcast superstition to fear God in their religion, their homeland, their children and the minds of the nation's young. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:27:00}
 
-## Pendapat Sheikh: Meninggalkan saluran dan melindungi rumah
-Sheikh percaya bahwa waktu seorang Muslim itu berharga dan harus digunakan untuk kebaikan, dan bahwa orang harus meninggalkan saluran ini dan tidak terhubung dengannya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:36:30}
-Ia percaya bahwa saluran ini tidak boleh berada di rumah tangga Muslim, bahwa memboikot saluran tersebut adalah nasihat terkuat, dan bahwa orang sebaiknya menghubungi mereka daripada menghindarinya, sehingga ia menyerukan agar para ulama dihubungi sebagai gantinya. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:46:00}
-Ia percaya bahwa perselisihan keluarga tidak boleh disampaikan kepada tetangga, pers, atau negara, dan kekurangan rumah tetap tersembunyi. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:11:00}
-Anak-anak yang duduk lama di depan TV mengkritiknya, dan dicatat bahwa dokter mata percaya bahwa satu jam di depan layar sama dengan delapan jam membaca ⁦(needs_source: الرقم لم يُسنَد في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:17:00}
+## The speaker's view: leaving the channels and keeping homes private
+The speaker's view is that a Muslim's time is precious and must be spent on good, and that people should leave these channels unwatched and not call them. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:36:30}
+He holds that such channels should not be in a Muslim home, that boycotting them is the strongest sermon, and that people call them rather than avoid them; he urges calling scholars instead. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:46:00}
+He holds that private family disputes should not be exposed to neighbours, the press or the state, and that a home's faults should remain covered. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:11:00}
+He criticises children who sit before the television for hours. He says that eye doctors hold that an hour before a screen equals eight hours of reading (needs_source: the figure is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep14 00:17:00}
 
-## Batasan Program Keagamaan
-Sheikh tidak suka membawa para cendekiawan ke saluran satelit untuk berdebat secara terbuka, dan mengatakan bahwa perbedaan pendapat ilmiah seharusnya ada dalam pertemuan para ilmuwan. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:30}
-Dia mengatakan bahwa Tuhan telah melarang mengutuk apa yang disembah orang lain, jadi tidak seharusnya diadakan program yang memicu kutukan itu. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:41:00}
+## Limits on religious programmes
+He dislikes bringing scholars onto satellite channels to argue in public, and says that scholarly disagreement belongs in scholarly gatherings. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:30}
+He says God forbids insulting what others worship, so programmes that provoke such insult should not be held. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:41:00}

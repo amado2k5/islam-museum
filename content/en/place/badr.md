@@ -2,49 +2,44 @@
 id: place/badr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/badr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
+## Overview
+A town in the Hijaz, south-west of Medina, near the wells around which the battle of Badr took place in the year 624 CE.
 
-## Ikhtisar
-Sebuah kota di Hejaz di barat daya Madinah, dekat sumur tempat Pertempuran Badr terjadi pada tahun 624 M.
-
-## Lokasi
-Koordinat perkiraannya adalah 23,77 N dan 38,79 E {cite:geonames-gazetteer}.
+## Location
+Its approximate coordinates are 23.77 N and 38.79 E {cite:geonames-gazetteer}.
 
 ## In the museum
-Materi museum tentang tempat ini meliputi: peristiwa yang terjadi di sana: 4, Mereka yang meninggal di sana: 5.
+The museum's material on this place includes: events that took place here: 4, people who died here: 5.
 
-### Peristiwa yang terjadi di sana
-- [[event/battle-of-badr|Pertempuran Besar Badr]] ⁦(624م)⁩
-- [[event/badr-duel|Badr Duel]] ⁦(624م)⁩
-- [[event/expedition-of-badr-al-mawida|Pertempuran Badr al-Maw'id]] ⁦(626م)⁩
-- [[event/badr-qulayb|Al-Qulaib — Pemakaman para musyrik yang telah meninggal di Badr]]
+### Events that took place here
+- [[event/battle-of-badr|The Great Battle of Badr]] (624 CE)
+- [[event/badr-duel|The duel of Badr]] (624 CE)
+- [[event/expedition-of-badr-al-mawida|The expedition of Badr al-Mawid]] (626 CE)
+- [[event/badr-qulayb|The well — the burial of the polytheists' dead at Badr]]
 
-### Mereka yang meninggal di dalamnya
+### People who died here
 - [[person/abu-jahl|Abu Jahl]]
 - [[person/umayya-ibn-khalaf|Umayya ibn Khalaf]]
-- [[person/utba-ibn-rabia|Utbah ibn Rabiah]]
-- [[person/al-nadr-ibn-al-harith|Al-Nadr ibn al-Harith]]
-- [[person/uqba-ibn-abi-muayt|Uqbah ibn Abi Mu'ayt]]
+- [[person/utba-ibn-rabia|Utba ibn Rabi'a]]
+- [[person/al-nadr-ibn-al-harith|al-Nadr ibn al-Harith]]
+- [[person/uqba-ibn-abi-muayt|Uqba ibn Abi Mu'ayt]]
 
 ## What this page covers
-Halaman ini lengkap untuk peristiwa, orang, dan bangunan yang terhubung museum dengan tempat tersebut; ini bukan deskripsi sejarah lengkap; deskripsi tentang tempat dan sejarahnya dari sumber asli akan ditambahkan pada bagian mendatang.
+This page gathers what the museum links to the place: events, people and buildings. It is not a full historical account of the place; a description of the place and its history from original sources will be added in later batches.
 
 ## For Sprouts
-Badr adalah sebuah kota di Hejaz di barat daya Madinah, dekat sumur tempat Pertempuran Badr terjadi pada tahun 624 M.
+Badr is a town in the Hijaz southwest of Medina, near the wells around which the Battle of Badr turned in 624 CE.
 
 ## For Explorers
-Badr adalah sebuah kota di Hejaz di barat daya Madinah, dekat sumur tempat Pertempuran Badr terjadi pada tahun 624 M; koordinatnya kira-kira adalah 23,77°N dan 38,79°E. Di antara peristiwa yang terjadi di sana dalam materi museum adalah: Pertempuran Besar Badr dan Pertempuran Badr pada tahun 624 M, Pertempuran Badr al-Maw'id pada tahun 626°C, dan pemakaman para musyrik yang meninggal di Badr.
+Badr, a town in the Hijaz southwest of Medina, near the wells around which the Battle of Badr turned in 624 CE; its rough coordinates are 23.77 north, 38.79 east. Among the museum's recorded events that took place there: the great battle of Badr and the Badr duel (624 CE), the expedition of Badr al-Maw'id (626 CE), and al-Qulayb, the burial of the fallen polytheists of Badr.
 
 ## For Scholars
-Badr adalah sebuah kota di Hijaz di barat daya Madinah, dekat sumur tempat Pertempuran Badr terjadi pada tahun 624 M; koordinatnya kira-kira 23,77°N dan 38,79°E. Materi museum tentang tempat ini mencakup peristiwa yang terjadi di sana — empat — dan mereka yang meninggal di sana — lima: Pertempuran Besar Badr (624M), Pertempuran Badr (624M), Pertempuran Badr yang Dijanjikan (626M), dan Al-Qaleeb — pemakaman para politeis yang tewas di Badr.
+Badr, a town in the Hijaz southwest of Medina, near the wells around which the Battle of Badr turned in 624 CE; its rough coordinates are 23.77 north, 38.79 east. The museum's materials on the place include four recorded events and five people who died there: the great battle of Badr (624 CE), the Badr duel (624 CE), the expedition of Badr al-Maw'id (626 CE), and al-Qulayb — the burial of the fallen polytheists of Badr.
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut membuka Badr dengan ungkapan linguistiknya tentang kaca: asal-usulnya adalah kepenuhan. Menurutnya, kaca adalah "air yang terkenal di antara [[place/mecca|Mekah]] و [[place/medina|Kota]] Di bawah Wadi al-Safra, di antara itu dan tetangganya—yaitu pantai—pada malam hari.' Konon bahwa ia dikaitkan dengan Badr ibn Yakhlid ibn al-Nadr ibn Kinana. Dikatakan bahwa ia adalah seorang pria dari Banu Damrah yang menetap di tempat itu dan dinamai menurut namanya. Al-Zubayr ibn Bakkar mengatakan bahwa Badr, putra Quraisy, dinamai menurut Badr, tempat pertempuran yang diberkati berlangsung, karena ia telah menggalinya {cite:mujam-al-buldan-sader-1995 1 p.357}. Ini juga merupakan peristiwa terkenal di mana Allah mewahyukan Islam pada bulan Ramadan, tahun kedua Hijrah. Ia menyebutkan kisah Al-Aswad ibn al-Muttalib yang buta dan ratapan Al-Quraisy atas kematian mereka — kisah ini disampaikan dari naratornya — kemudian disebutkan bahwa antara Badr dan Madinah terjadi tujuh pertempuran: perbatasan Pemandian Tentara, perbatasan Abbud, perbatasan Marghah, beban orang yang dipecat, beban Dhat Ajzal, perbatasan Al-Mu'la, dan beban Al-Athil. Juga disebutkan bahwa Badr yang Dijanjikan, Badr pertempuran, Badr pertama dan kedua semuanya berada di satu tempat, dan semua sahabat yang menyaksikannya dikaitkan dengan Badr {cite:mujam-al-buldan-sader-1995 1 p.358}.
+Yaqut opens Badr with its philology from al-Zajjaj: its root is fullness. For him it is "a famous water between [[place/mecca|Mecca]] and [[place/medina|Medina]] below Wadi al-Safra, a night between it and al-Jar" — al-Jar being the coast; it is said to be ascribed to Badr ibn Yakhld ibn al-Nadr ibn Kinana, and it is said rather to be a man of Banu Damra who dwelt there and gave it his name; al-Zubayr ibn Bakkar says Badr son of Quraysh dug it and the Badr of the blessed battle was named for him {cite:mujam-al-buldan-sader-1995 1 p.357}. There the famous battle took place by which God made Islam prevail in the month of Ramadan of the year two of the Hijra; he records the report of the blind al-Aswad ibn al-Muttalib and Quraysh's lamentation over their dead — the report carried on its teller's name — then that between Badr and Medina lie seven barids: Dhat al-Jaysh, Ubbud, al-Margha, al-Munsarif, Dhat Ajdhal, al-Ma'lat and al-Athil, and that Badr al-Maw'id, Badr al-Qital, Badr al-Ula and al-Thaniya are all one place; and to Badr are ascribed all the Companions who witnessed it {cite:mujam-al-buldan-sader-1995 1 p.358}.
 
 ## The museum's identification
-Bulan purnama pada kartu adalah air tempat insiden terjadi — lokasi Yaqut sendiri, tanpa nama, adegan terakhir di pintu masuk. Museum mengukur — bukan pernyataan Yaqut — jarak antara dua titik kartu, Badr (23,77, 38,79) dan Madinah (24,4686, 39,6142), mencapai 114,2 kilometer dengan kantong-kantong yang dipotong pada bola dengan radius 6371,0088 kilometer, dibandingkan dengan "tujuh bard" yang tercetak di antara mereka.
-
-## In the Encyclopedia of Islamic Content
-Kartu Badr mengidentifikasinya sebagai lokasi sebuah sumur terkenal di sebelah barat Madinah, tempat Pertempuran Badr terjadi pada tanggal tujuh belas Ramadan tahun kedua setelah Hijrah. Kartu ini menggambarkannya sebagai pertempuran pertama dalam Islam antara musyrik dan Muslim, dan menyebutnya sebagai Hari Kriteria. Dikatakan bahwa namanya tercantum dalam Al-Qur'an, dan saat ini terletak di Gubernur Badr, barat daya Madinah, sekitar 150 km jauhnya {cite:islamenc 103/5330}.
+The record's Badr is the water at which the battle was fought — Yaqut's own place, with no rival of the name in the entry. The museum's own measurement — not Yaqut's words — between the records' points Badr (23.77, 38.79) and Medina (24.4686, 39.6142) gives 114.2 km by the haversine formula on a sphere of R = 6371.0088 km, against the printed "seven barids" between them.

@@ -2,50 +2,49 @@
 id: person/ali-daei
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-daei.md}
+translators: []
 ---
 
 # Ali Daei
 
 ## Summary
 
-Ali Daei adalah mantan pemain dan pelatih sepak bola Iran, lahir di Ardabil pada 21 Maret 1969.{cite:wikipedia-ali-daei-ar}{cite:wikipedia-ali-daei-en}
-Seorang penyerang yang memimpin tim nasional Iran dan mencetak 108 gol internasional, rekor dunia yang dipegangnya hingga 2021, dan menjadi orang pertama yang mencapai 100 gol internasional.{cite:wikipedia-ali-daei-en}
-Bersama Bayern Munich dan Hertha Berlin, ia menjadi pemain Asia pertama yang bermain dan mencetak gol di Liga Champions.{cite:wikipedia-ali-daei-en}
+Ali Daei is an Iranian former footballer and manager who was born in Ardabil on 21 March 1969.{cite:wikipedia-ali-daei-en}{cite:wikipedia-ali-daei-ar}
+A striker who captained Iran, he scored 108 international goals, a world record that stood until 2021, and was the first man to reach a hundred international goals.{cite:wikipedia-ali-daei-en}
+With Bayern Munich and Hertha Berlin he became the first Asian player to play, and to score, in the UEFA Champions League.{cite:wikipedia-ali-daei-en}
 
-## Masa kecilnya
+## Early life
 
-Daei lahir di Ardabil dari keluarga Iran-Azerbaijan.{cite:wikipedia-ali-daei-en}
-Ia belajar teknik material di Universitas Teknologi Sharif di Teheran dan lulus saat karier sepak bolanya baru saja dimulai.{cite:wikipedia-ali-daei-en}
+Daei was born in Ardabil to an Iranian Azerbaijani family.{cite:wikipedia-ali-daei-en}
+He studied materials engineering at Sharif University of Technology in Tehran, graduating while his football career was already under way.{cite:wikipedia-ali-daei-en}
 
 ## Club career
 
-Daei memulai karier bersama Esteghlal Ardabil di kampung halamannya, lalu bermain untuk Taxi and Tejarat Bank di Teheran sebelum bergabung dengan Persepolis pada tahun 1994.{cite:wikipedia-ali-daei-en}
-Setelah satu musim bersama Al Sadd dari Qatar, ia pindah ke Jerman bersama Arminia Bielefeld pada tahun 1997 bersama rekan senegaranya Karim Bagheri, lalu ke Bayern Munich, di mana ia memenangkan Bundesliga 1998–99, meskipun partisipasinya tetap terbatas.{cite:wikipedia-ali-daei-en}
-Bersama Hertha Berlin, ia mencetak dua gol melawan Chelsea di Liga Champions pada September 1999 dan satu gol melawan Milan di San Siro.{cite:wikipedia-ali-daei-en}
-Ia kembali ke Iran melalui Al-Shabab di UEA, bermain lagi untuk Persepolis dan kemudian untuk Saba Patri, mengakhiri kariernya sebagai pemain dan pelatih di Saipa, pensiun pada Mei 2007 setelah memenangkan gelar liga.{cite:wikipedia-ali-daei-en}
+Daei began with Esteghlal Ardabil in his home city, then played for Taxirani and Bank Tejarat in Tehran before joining Persepolis in 1994.{cite:wikipedia-ali-daei-en}
+After a season at Al Sadd in Qatar he moved to Germany with Arminia Bielefeld in 1997, alongside his compatriot Karim Bagheri, and then to Bayern Munich, with whom he won the Bundesliga in 1998–99 although his playing time was limited.{cite:wikipedia-ali-daei-en}
+At Hertha Berlin he scored twice against Chelsea in the Champions League in September 1999 and once against AC Milan at the San Siro.{cite:wikipedia-ali-daei-en}
+He returned to Iran via Al Shabab in the Emirates, playing again for Persepolis and for Saba Battery, and finished his career as player-manager of Saipa, retiring in May 2007 after winning the league title.{cite:wikipedia-ali-daei-en}
 
-## Karier internasionalnya
+## International career
 
-Daei menjadi kapten tim nasional Iran dari tahun 2000 hingga 2006 dan berpartisipasi di Piala Dunia 1998 dan 2006.{cite:wikipedia-ali-daei-en}
-108 golnya dalam 148 pertandingan internasional menjadikannya pemain dengan pencetak gol terbanyak dalam sejarah sepak bola internasional hingga ia melampaui Cristiano Ronaldo pada 2021; ia menjadi orang pertama yang mencetak 100 gol internasional pada November 2004.{cite:wikipedia-ali-daei-en}
-Artikel berbahasa Arab menyebutkan dua angka tertua: 149 pertandingan dan 109 gol; angka yang digunakan di sini adalah angka yang telah dikoreksi dalam artikel bahasa Inggris.{cite:wikipedia-ali-daei-ar}{cite:wikipedia-ali-daei-en}
-Ia menjadi Duta Goodwill untuk UNICEF sejak 2001, anggota Komite Sepak Bola FIFA dari 2007 hingga 2013, dan dilantik ke Asian Football Hall of Fame pada 2014.{cite:wikipedia-ali-daei-en}
+Daei captained Iran from 2000 to 2006 and played at the 1998 and 2006 World Cups.{cite:wikipedia-ali-daei-en}
+His 108 goals in 148 internationals made him the most prolific scorer in international football history until Cristiano Ronaldo passed the mark in 2021; he had become the first man to score a hundred international goals in November 2004.{cite:wikipedia-ali-daei-en}
+The Arabic article gives the older figures of 149 caps and 109 goals; the English article's corrected totals are followed here.{cite:wikipedia-ali-daei-ar}{cite:wikipedia-ali-daei-en}
+He was a UNICEF Goodwill Ambassador from 2001, served on FIFA's Football Committee from 2007 to 2013, and was inducted into the Asian Football Hall of Fame in 2014.{cite:wikipedia-ali-daei-en}
 
-## Karier kepelatihannya
+## Managerial career
 
-Daei melatih Saipa, lalu tim nasional Iran pada 2008–09, kemudian Persepolis setelah Rah Ahan, Saba Qom, dan Naft Tehran. Ia memenangkan Piala Hazfi bersama Persepolis dan lagi bersama Naft Tehran pada 2017, sebelum masa jabatan baru-baru ini di Saipa yang berakhir pada 2019.{cite:wikipedia-ali-daei-en}
+Daei managed Saipa, then the Iran national team in 2008–09, and later Persepolis, Rah Ahan, Saba Qom and Naft Tehran, winning the Hazfi Cup with Persepolis and again with Naft Tehran in 2017, before a final spell at Saipa ended in 2019.{cite:wikipedia-ali-daei-en}
 
-## Posisi dan Kritik
+## Positions and criticism
 
-Bagian ini menyajikan berbagai situasi seperti yang dilaporkan dalam sumber dan bukan penilaian museum.
-Dalam artikel berbahasa Inggris, bagian independen tentang agama, disebutkan bahwa Daei adalah penganut Islam Syiah, berdasarkan surat kabar Irish Times yang diterbitkan pada 7 November 2001, dalam kisah penolakannya, saat bermain untuk Bayern Munich, memegang gelas bir dalam iklan Perusahaan Erdinger karena alkohol dilarang dalam agamanya.{cite:wikipedia-ali-daei-en}
-Infobox artikel Arab secara independen menyebutkan agamanya sebagai "Syiah"; nilai ini ditransfer bersama Wikidata ke kotak artikel lain dan dianggap sebagai satu keluarga sumber bersama teks artikel bahasa Inggris.{cite:wikipedia-ali-daei-ar}
-Menurut prinsip perencanaan Syiah yang diadopsi di museum, kedua keluarga menyaksikannya sebagai "Syiah" secara langsung, dengan konteks sub-Dua Belas dalam semua referensi, dalam bentuk "Syiah Dua Belas," dengan tata letak ini tercantum dalam log data.{cite:wikipedia-ali-daei-en}{cite:wikipedia-ali-daei-ar}
-Artikel berbahasa Inggris tersebut juga menceritakan bahwa pada Desember 2022, sebuah pesawat yang membawa istri dan putrinya dipaksa mendarat di Iran setelah dukungan publiknya terhadap gerakan protes tersebut, sebuah cerita yang dilaporkan oleh Kantor Berita Republik Islam (IRNA).{cite:wikipedia-ali-daei-en}
+This section presents the positions found in the sources; it is not a verdict by the museum.
+The English article has a dedicated Religion section, which states that Daei is a follower of Shia Islam and cites The Irish Times of 7 November 2001 for the account of his refusing, while at Bayern Munich, to hold a glass of beer for an Erdinger advertisement because alcohol is forbidden in his religion.{cite:wikipedia-ali-daei-en}
+The Arabic article's infobox independently gives his religion as al-Shi'a; that value travels with Wikidata into other editions' infoboxes and is counted as one source family beside the English article's text tradition.{cite:wikipedia-ali-daei-ar}
+Under the museum's Shia-mapping rule, the two families attesting "Shia" for him personally, with Twelver branch context throughout, are recorded as shia-twelver with the mapping stated in the data record.{cite:wikipedia-ali-daei-en}{cite:wikipedia-ali-daei-ar}
+The English article also recounts that in December 2022 a flight carrying his wife and daughter was forced to land in Iran after his public support for the protest movement, a report carried by the state news agency IRNA.{cite:wikipedia-ali-daei-en}
 
-## Referensi
+## References
 
-- Ali Daei — Wikipedia bahasa Arab{cite:wikipedia-ali-daei-ar}
-- Ali Daei — Wikipedia bahasa Inggris{cite:wikipedia-ali-daei-en}
+- Ali Daei — English Wikipedia{cite:wikipedia-ali-daei-en}
+- Ali Daei — Arabic Wikipedia{cite:wikipedia-ali-daei-ar}

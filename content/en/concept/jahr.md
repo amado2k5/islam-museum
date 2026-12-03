@@ -1,19 +1,19 @@
 ---
 id: concept/jahr
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/jahr.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/jahr.md}
 ---
 
 ## Overview
 
-Kata Jahr (terdengar) dan sirr (bisu) dalam ibadah merujuk pada bunyi pengucapan yang kuat, dan aliran berbeda dalam batas-batas masing-masing. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6639}
+Jahr (audible) and sirr (mute) in worship concern the strongly pronounced voice, and the schools differ in the boundaries of each. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6639}
 
-## Suara doa
+## Prayerful Voices
 
-Maliki, Shafi'i, dan Hanbal mengatakan bahwa imam membaca solat dengan suara keras; Hanafi membiarkannya memilih antara kebisingan dan keheningan. Sebagian besar sekolah mempraktikkan Sunnah, mencari perlindungan dalam keheningan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6640} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6642} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6643}
+The Malikis, Shafi'is, and Hanbalis say that the imam recites aloud in audible prayers; the Hanafis let him choose between noise and silence. Most schools practice the sunna, silently seeking refuge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6640} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6642} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6643}
 
-## Tempat lain
+## Other places
 
-Imam dengan lantang mengucapkan tasbih (tasbih), dan para ahli hukum berbeda pendapat bahwa satu-satunya yang berdoa harus mengucapkan salam dengan lantang. Disarankan untuk menaikkan volume selama khotbah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6644} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6653}
+The imam says aloud the response to the praise, and jurists disagree that a solitary worshipper pronounces the greeting aloud. It is recommended to raise the voice during the sermon. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6644} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6646} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6653}

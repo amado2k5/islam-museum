@@ -2,32 +2,31 @@
 id: person/ustad-ghulam-hossein
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ustad-ghulam-hossein.md}
+translators: []
 ---
-## Ringkasan
-Ustad Ghulam Hussain, seorang musisi, komposer, dan guru Afghanistan dari distrik Kharabat, Kabul, lahir pada tahun 1876 dan meninggal di Kabul pada tahun 1967. Ia mendirikan sekolah musik di Kharabat yang, bersama dengan sekolah Ustad Qasim Jow, menjadi sekolah musik klasik dan modern terpenting di Kabul, serta menetapkan kurikulum musik di sekolah pemerintah, dan bandnya bergabung dengan Orkestra Radio Afghanistan. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
+## Summary
+Ustad Ghulam Hossein was an Afghan musician, composer and music teacher of Kharabat, Kabul, born in 1876 and deceased at Kabul in 1967. He founded a music school in Kharabat which, with Ustad Qasem Jo's, became one of the two leading schools of classical and modern music in Kabul; he devised the concept for music teaching in the state schools, and his ensemble was absorbed into the orchestra of Radio Afghanistan. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
 
-## Kehidupan Awal dan Pendidikan
-Keluarga Ghulam Hussain berasal dari Punjab di India saat ini ke Kabul pada masa Pangeran Sher Ali Khan, pada masa dinasti Sadusai, dan menetap di lingkungan Kharabat yang berdekatan dengan distrik Hindu Gozar di Pantai Bazaar, tempat sebagian besar Hindu dan Sikh tinggal. Ayahnya, Ustad Atta Hussain, adalah salah satu musisi dari sekolah Patiala yang datang ke Kabul atas inisiatif raja untuk menghidupkan kembali musik klasik di sana. {cite:wikipedia-ghulam-hossein-de}
+## Family and training
+Ghulam Hossein's family came from the Punjab, in present-day India, to Kabul in the time of Emir Sher Ali Khan, during the Sadozai dynasty, and settled in the Kharabat quarter, next to the Hinduguzar quarter of the Shor Bazar where mainly Hindus and Sikhs lived. His father, Ustad Atta Hossein, was one of the musicians of the Patiala school who came to Kabul at the monarch's initiative to revive classical music there. {cite:wikipedia-ghulam-hossein-de}
 
-Ghulam Hussain al-Sarangi belajar di bawah pamannya, Ustad Ghulam Gilani, kemudian mengambil pelajaran musik di Peshawar, termasuk raga di bawah Ustad Imam al-Din al-Bishawari. Setelah pendidikan ini, ia kembali ke tanah airnya. {cite:wikipedia-ghulam-hossein-de}
+Ghulam Hossein learned the sarangi from his uncle Ustad Ghulam Gailani. Later he received music instruction in Peshawar — in raga, among other things — from Ustad Emamuddin Peshawri, and after this study returned home. {cite:wikipedia-ghulam-hossein-de}
 
-## Sekolah dan Pendidikan Musiknya
-Ghulam Hussain mendirikan sekolah musiknya sendiri di Ruins, dan sekolah ia bersama Ustad Qasim Jo menjadi dua sekolah musik klasik dan modern terpenting di Kabul. Pada tahun 1920-an, ketika reformasi oleh Habibullah Khan dan Amanullah Khan memberikan pendidikan status tinggi, Ghulam Hussain membayangkan pendidikan musik di sekolah, dan ia serta murid-muridnya—sebagai Natto dan Pir Bakhsh—mengajar di sekolah-sekolah baru di Kabul seperti Istiqlal High School, Habiba High School, dan Teacher Teachers' House. {cite:wikipedia-ghulam-hossein-de}
+## His school and music education
+In Kharabat he founded a music school of his own; it and Ustad Qasem Jo's school became the most important schools of classical and modern music in Kabul. In the 1920s, when the cautious reforms of Habibullah Khan and Amanullah Khan gave education a high priority, Ghulam Hossein worked out a concept for music teaching in the schools, and he and his students — Ustad Natu and Ustad Pir Baksh among them — themselves taught in Kabul's newly founded schools, such as the Istaqlal Lycée, the Habiba Lycée and the Dar-al-Alemin teacher-training college. {cite:wikipedia-ghulam-hossein-de}
 
-Kekuatan konservatif menolak reformasi ini, terutama pendidikan musik, dengan dalih agama, di antaranya Mullah Abdullah, yang dikenal sebagai "Al-Mulla Al-Araj." {cite:wikipedia-ghulam-hossein-de}
+Conservative forces fought these reforms, and music teaching in particular, with religious pretexts; the most prominent opponent was Mullah Abdullah, known as "Mullah e Lang" (the Lame Mullah). {cite:wikipedia-ghulam-hossein-de}
 
-## Radio Afghanistan dan para siswanya
-Dengan peluncuran radio nasional 'Radio Afghanistan' pada tahun 1939, band musik Ghulam Hussain bergabung dengan orkestra radio dan belajar di sekolah asrama empat tahun bersama Ustad Qasim Jo dan murid-muridnya. Di antara anggota grupnya adalah Ustad Muhammad Omar, seorang pemain rubab. Artikel Persia menggambarkannya sebagai harmonika dan pianis terbesar pada zamannya dan bahwa ia melatih banyak murid. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
+## Radio Afghanistan and his students
+With the founding of the national broadcaster Radio Afghanistan in 1939, Ghulam Hossein's music group was integrated into the radio's orchestra, and its internal music school, with a four-year course, trained a series of musicians and singers; its teachers included the two great figures of Afghan music, Ustad Qasem Jo and Ustad Ghulam Hossein, and their students. Among the members of his ensemble was Ustad Mohammad Omar, the rubab player. The Persian article describes him as the greatest harmonium and piano player of his time and records that he trained many students. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
 
-Ghulam Hossein sama terkenalnya dengan Qasim Jo; ia menciptakan melodi untuk puisi dan lagu populer yang diwariskan turun-temurun, menggunakan alat musik Iran dan India serta piano, dan juga menyerukan keterlibatan dalam musik Barat. {cite:wikipedia-ghulam-hossein-de}
+As a composer he was as famous as Qasem Jo; he set poems and folk songs to music, many of them generations old. He played Iranian and Indian instruments as well as the piano, and encouraged engagement with Western music too. {cite:wikipedia-ghulam-hossein-de}
 
 ## Death and legacy
-Ghulam Hussein meninggal di Kabul pada tahun 1967; artikel Jerman menyebutkan kematiannya pada 18 September 1967, sementara artikel Persia mencantumkan tanggalnya dalam Hijri Matahari sebagai 27 Tir 1346, yaitu 18 Juli 1967. Kedua artikel tersebut juga berbeda dalam tahun kelahirannya: 1876 untuk orang Jerman, dan 1265 Hijri Matahari (sekitar 1886/87) untuk orang Persia. Ia hidup untuk menyaksikan di usia tua kesuksesan karya hidupnya di masyarakat terbuka yang pecinta musik pada tahun 1950-an dan 1960-an. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
+Ghulam Hossein died at Kabul in 1967. The German article gives his death as 18 September 1967, while the Persian article gives 27 Tir 1346 Solar Hijri, that is 18 July 1967; the two articles also differ on his birth year, the German giving 1876 and the Persian 1265 Solar Hijri (about 1886/87). Though frail with age, he lived to see the success of his life's work in the open, music-loving society of Afghanistan's 1950s and 1960s. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
 
-Putranya, Ustad Mohammad Hussein Sarahang, melanjutkan karyanya setelah itu, begitu juga murid-muridnya, termasuk Abdul Wahab Madadi, komposer "Sejarah Musik Afghan," yang menjadi dasar biografinya di sini. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
+His son Ustad Mohammad Hossein Sarahang continued his work after him, as did his students, among them Abdul Wahab Madadi, the composer and author of the history of Afghan music on which this account rests. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

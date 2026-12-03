@@ -2,24 +2,23 @@
 id: concept/qinnab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/qinnab.md}
+translators: [ai]
 ---
 
 ## Nature
-Catatan editor menyatakan bahwa Al-Qaynab adalah Shahdanj, dan merujuk pada buku Al-Mu'ta'id fi Al-Adawiyah al-Mufradah karya Raja Al-Muzaffar Yusuf ibn Umar ibn Ali ibn Rasul {cite:canon-ibn-sina-print-v1 p.653}
+The editor's note says that qinnab is shahdanaj, and refers for this to the book al-Mu'tamad fi al-adwiya al-mufrada of al-Malik al-Muzaffar Yusuf ibn Umar ibn Ali ibn Rasul {cite:canon-ibn-sina-print-v1 p.653}
 
-## Kata kerja dan Properti
-Bijinya menolak angin dan mengeringkannya; sulit dicerna, dan memiliki rasa yang tidak sedap serta sangat panas; biji panggang kurang berbahaya, dan Sakanjabin yang manis menolak bahayanya. {cite:canon-ibn-sina-print-v1 p.653}
+## Actions and properties
+Its seed drives out winds and dries; it is hard to digest, of bad humour and strongly heating; the roasted seed is less harmful, and sugared sakanjabin repels its harm {cite:canon-ibn-sina-print-v1 p.653}
 
 ## Swellings and pustules
-Merebus akar varietas liar digunakan sebagai kompos untuk pembengkakan panas dan gandum {cite:canon-ibn-sina-print-v1 p.654}
+A decoction of the roots of the wild kind is a poultice for hot swellings and erysipelas {cite:canon-ibn-sina-print-v1 p.654}
 
-## Organ kepala
-Jus dan minyaknya membantu meredakan nyeri telinga; ia mencuci kepala dengan jus daunnya; dan bijinya menyebabkan sakit kepala karena panas dan uapnya yang intens. {cite:canon-ibn-sina-print-v1 p.654}
+## Organs of the head
+Its juice and oil benefit earache; the head is washed with the juice of its leaf; and its seed causes headache by its strong heating and its vapour {cite:canon-ibn-sina-print-v1 p.654}
 
-## Organ makanan
-Bijinya sulit dicerna dan berbahaya bagi lambung {cite:canon-ibn-sina-print-v1 p.654}
+## Digestion and the organs of nourishment
+Its seed is hard to digest and bad for the stomach {cite:canon-ibn-sina-print-v1 p.654}
 
 ## Womb, menses, foetus and desire (labelled book listing, held for the founder's ruling)
-Buku tersebut menyebutkan bahwa bijinya, jika dikonsumsi berlebihan, akan memotong air mani {cite:canon-ibn-sina-print-v1 p.654}
+The book lists that its seed, if taken in much, cuts the semen {cite:canon-ibn-sina-print-v1 p.654}

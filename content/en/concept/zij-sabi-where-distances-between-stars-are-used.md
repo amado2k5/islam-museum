@@ -2,11 +2,10 @@
 id: concept/zij-sabi-where-distances-between-stars-are-used
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-where-distances-between-stars-are-used.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Judul bab ini menyatakan bahwa jarak ini memberikan jarak sebenarnya bulan dari matahari sesuai dengan lintang bulan, dan Al-Battani menyimpulkan dengan mengatakan bahwa bab ini sangat dibutuhkan dalam mengerjakan kelahiran, yaitu masalah kelahiran; sebuah kata sebelumnya awalnya rusak dalam pemindaian. Bab ini bersifat teoretis dalam metodologinya dan praktis untuk dua tujuan: jarak yang terlihat bulan dari matahari, dan menarik keaslian. {cite:zij-sabi-nallino-byblion pp.61-65}.
+## Summary
+The chapter's heading announces that these distances give the true distance of the Moon from the Sun according to the Moon's latitude, and al-Battani says at its end that this chapter is most needed in the work on nativities, that is on matters of birth; a word before that in the original is damaged in the scan. The chapter is theoretical in method and practical for two ends: the visible distance of the Moon from the Sun, and the casting of nativities. {cite:zij-sabi-nallino-byblion pp.61-65}.
 
-## Akhir Semester
-Bab ini diakhiri dengan nada tentang tujuan tersebut, lalu bab 27 dimulai dengan panjang tahun dan pergerakan matahari di dalamnya. {cite:zij-sabi-nallino-byblion p.65}.
+## The end of the chapter
+The chapter closes with this note of purpose, and chapter 27 then begins on the length of the year and the Sun's motion in it. {cite:zij-sabi-nallino-byblion p.65}.

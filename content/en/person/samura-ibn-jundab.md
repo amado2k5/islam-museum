@@ -2,21 +2,17 @@
 id: person/samura-ibn-jundab
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/samura-ibn-jundab.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/samura-ibn-jundab|Samra bin Jundub]] ibn Hilal al-Fazari, dikenal sebagai Abu Sulayman. Ibn Ishaq berkata: Ia termasuk sekutu [[group/ansar|Al-Ansar]], ibunya memberikannya kepadanya setelah ayahnya meninggal, dan seorang pria dari Ansar menikahinya {cite:ibn-hajar-isaba p.614}.
+## Summary
+[[person/samura-ibn-jundab|Samura ibn Jundab]] ibn Hilal al-Fazari, kunya Abu Sulayman. Ibn Ishaq said: he was among the allies of [[group/ansar|the Ansar]] — his mother brought him after his father's death and an Ansari man married her {cite:ibn-hajar-isaba p. 614}.
 
-## Penawaran Anak Laki-laki
-Nabi sedang mempersembahkan dua putra Ansar, dan seorang anak laki-laki melewatinya dan mengizinkannya dikirim kepada Nabi. Samra memperkenalkannya dan mengembalikannya. Samra berkata: "Engkau telah mengizinkan ini dan menolak saya, dan jika engkau melawannya, dia akan menewaskannya." Nabi berkata: "Jadi mereka menaklukkannya." Maka dia melawannya, dan Samra memukulnya dan memberinya izin {cite:ibn-hajar-isaba p.614}. Dan dari Abdullah ibn Buraydah dari Samrah: "Aku adalah hamba pada zaman Rasulullah, jadi aku berhati-hati terhadap-Nya." {cite:ibn-hajar-isaba p.614}.
+## The review of the lads
+The Prophet used to review the Ansar's lads; a lad passed by him and he passed him for the expedition, and Samura was presented and turned back — Samura said: "you passed this one and rejected me; had I wrestled him I'd have thrown him" — the Prophet said: "then at him" — and he wrestled him and threw him, and was passed {cite:ibn-hajar-isaba p. 614}. From Abdullah ibn Burayda, from Samura: "I was a lad in the Messenger of God's time, and I used to memorise from him" {cite:ibn-hajar-isaba p. 614}.
 
-## Di Basra
-Tanah [[place/basra|Basra]] Ziyad biasa menunjuknya sebagai wakilnya ketika ia pergi ke Kufa, dan ia keras kepada Kharijit, sehingga mereka mengkritiknya. Al-Hasan dan Ibn Sirin sering memujinya. Ibn Sirin berkata: Dalam surat Samura kepada putra-putranya, ia banyak belajar {cite:ibn-hajar-isaba p.614}. Abu Raja' al-Atardi, al-Sha'bi, Ibn Abi Layla, Mutarrif ibn al-Shakhir, dan lainnya menceritakan darinya {cite:ibn-hajar-isaba p.614}.
+## In Basra
+He settled in [[place/basra|Basra]]; Ziyad used to leave him in charge of it when he went to Kufa. He was hard on the Khawarij so they reviled him, while al-Hasan and Ibn Sirin praised him — Ibn Sirin said: in Samura's letter to his sons there is much knowledge {cite:ibn-hajar-isaba p. 614}. Abu Raja' al-Utaridi, al-Sha'bi, Ibn Abi Layla, Mutarrif ibn al-Shikhir and others related from him {cite:ibn-hajar-isaba p. 614}.
 
-## Kematiannya
-Samra meninggal sebelum tahun 60 AH {cite:ibn-hajar-isaba p.614}. Ibn Abd al-Barr mengatakan ia jatuh ke dalam panci berisi air panas, yang menguatkan kata-kata Rasul Allah kepadanya, Abu Huraira, dan Abu Mahdhura: "Yang terakhir dari kalian akan mati dalam api." Mengenai tahun kematiannya, ada pendapat: 58 H, beberapa mengatakan 59 H, dan beberapa mengatakan awal 60 H. {cite:ibn-hajar-isaba p.614}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa Fazzari, yang kunya adalah Abu Sulayman, dan dikutip bahwa ia adalah pelayan pada masa Nabi yang melindunginya, dan menetap di Basra, dan Ziyad akan mengangkatnya sebagai wakilnya di sana ketika ia pergi ke Kufa {cite:islamenc 108/10300}.
+## His death
+Samura died before year 60 AH {cite:ibn-hajar-isaba p. 614}. Ibn Abd al-Barr says he fell into a vat of boiling water — fulfilling the Messenger of God's word to him, Abu Hurayra and Abu Mahdhura: "the last of you to die will die in fire". There are several sayings on his year of death: year 58, or 59, or the start of year 60 AH {cite:ibn-hajar-isaba p. 614}.

@@ -1,12 +1,12 @@
 ---
 id: concept/zij-sabi-moon-faster-or-slower-by-quadrant-of-anomaly
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-moon-faster-or-slower-by-quadrant-of-anomaly.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-moon-faster-or-slower-by-quadrant-of-anomaly.md}
 ---
-## Ringkasan
-Jika anomali yang dikoreksi kurang dari angka tertentu, bulan bergerak lebih cepat dari rata-ratanya; jika lebih besar, bulan lebih lambat. Demikian pula, ketika anomali terjadi di satu perempat, pergerakan bulan kurang dari rata-rata, dan di kuadran lain yang lebih besar, matahari mengikuti pola yang sama. {cite:zij-sabi-nallino-byblion p.112}.
+## Summary
+If the corrected anomaly is less than a certain number, the Moon is faster than its average motion; if it is larger, the Moon is slower. Similarly, when the anomaly falls in one quadrant, the Moon's motion is below its average, and in another larger quadrant; the Sun follows the same pattern. {cite:zij-sabi-nallino-byblion p.112}.
 
-## Catatan tentang batas
-Angka-angka yang mendefinisikan batas kuartal dalam bagian ini sepenuhnya rusak dalam pemindaian, sehingga hanya struktur yang disebutkan di sini; perhitungan pada tabel harus dimulai ulang setelah teks menjadi jelas. {cite:zij-sabi-nallino-byblion p.112}.
+## A note on limits
+The figures marking the quadrant boundaries in this passage are completely damaged in the scan, so only the structure is given here; the calculation must be replayed against the tables once the text is clear. {cite:zij-sabi-nallino-byblion p.112}.

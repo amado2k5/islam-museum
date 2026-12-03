@@ -2,11 +2,10 @@
 id: concept/zij-sabi-the-distance-of-the-moon-from-its-parallax
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-the-distance-of-the-moon-from-its-parallax.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam bab empat puluh, Al-Battani memberikan cara untuk menentukan jarak bulan dari Bumi hingga perbedaan lingkaran ketinggian, setelah paradoks ini dipahami, baik melalui pengamatan maupun tabel: perbedaan panjang bulan dalam bujur dan lintang ditambahkan ke selisih matahari ketika diambil dari tabel-tabel tersebut. {cite:zij-sabi-nallino-byblion p.127}.
+## Summary
+In chapter forty al-Battani gives the way to find the Moon's distance from the Earth from its parallax in the altitude circle, once that parallax is known, either by observation or by the tables: the parallax of the Moon in longitude and latitude is added to the Sun's parallax when taken from the tables. {cite:zij-sabi-nallino-byblion p.127}.
 
-## Radius Bumi sebagai Satu Unit
-Jari-jari Bumi diambil sebagai satu bagian, jadi jarak dihitung di bagian-bagian tersebut; jari-jari itu dihitung dari pusat Bumi, lalu jari-jari dihilangkan untuk mencapai jarak dari permukaan Bumi. {cite:zij-sabi-nallino-byblion p.128}.
+## Earth's half-radius as the unit
+The half-radius of the Earth is taken as one part, so the distance comes out in those parts; it is first counted from the Earth's centre and then the half-radius is taken away to reach the distance from the Earth's surface. {cite:zij-sabi-nallino-byblion p.128}.

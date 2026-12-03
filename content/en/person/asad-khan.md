@@ -2,18 +2,17 @@
 id: person/asad-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/asad-khan.md}
+translators: []
 ---
 
 ## Summary
 
-Asad Khan (1626/1631 – 15 Juni 1716), lahir dengan nama Muhammad Ibrahim, adalah seorang bangsawan Mongol dan menteri bagi Kaisar Aurangzeb dari tahun 1676 hingga 1707 {cite:wikipedia-asad-khan-en} {cite:wikipedia-asad-khan-ar}. Sumber-sumber berbeda dalam tahun kelahirannya — sekitar 1626 menurut Satish Chandra dan sekitar 1631 menurut William Irvine — dan catatan tersebut mengonfirmasi kedua catatan tersebut {cite:wikipedia-asad-khan-en}. Ia berasal dari keluarga Safavid Persia yang terkemuka: kakeknya adalah Zulfiqar Khan Baklar Beki Shirwan pada masa pemerintahan Shah Abbas I, dan ayahnya, Zulfiqar Khan Qaramanlu, bermigrasi ke India pada akhir pemerintahan Jahangir {cite:wikipedia-asad-khan-en}.
+Asad Khan (1626/1631 – 15 June 1716), born Muhammad Ibrahim, was a Mughal noble and the wazir of Emperor Aurangzeb from 1676 to 1707 {cite:wikipedia-asad-khan-en} {cite:wikipedia-asad-khan-ar}. The sources divide on his birth year — about 1626 in Satish Chandra's account, about 1631 in William Irvine's — and the record carries both {cite:wikipedia-asad-khan-en}. He came of a prestigious family of Safavid Iran: his grandfather Zulfiqar Khan had been beglar begi of Shirvan under Shah Abbas I, and his father, Zulfiqar Khan Qaramanlu, migrated to India late in Jahangir's reign {cite:wikipedia-asad-khan-en}.
 
-## Pelayanan Panjang
+## The long wazirate
 
-Asad Khan masuk dinas kekaisaran pada tahun 1654, menjabat sebagai bakhshiya kedua hingga 1670, dan wakil menteri hingga 1676, ketika ia sendiri menjadi wazir {cite:wikipedia-asad-khan-en}. Sejak tahun 1980-an, ia memimpin salah satu dari dua faksi yang dipecahkan oleh bangsawan Aurangzeb bersama putranya Zulfiqar Khan {cite:wikipedia-asad-khan-en}. Di Deccan, ia mengamankan jalur pasokan untuk mengepung putranya Genji, dan pada tahun 1691 ia ditangkap bersama putranya Pangeran Kambakhsh karena membuka negosiasi tanpa izin dengan musuh—tindakan yang diancam Aurangzeb akan dihukum dengan memecat mereka, namun ia tidak pernah melakukannya {cite:wikipedia-asad-khan-en}.
+Asad Khan entered imperial service in 1654, served as second bakhshi until 1670 and as deputy wazir until 1676, when he became wazir himself {cite:wikipedia-asad-khan-en}. From the 1680s he and his son Zulfiqar Khan led one of the two factions into which Aurangzeb's nobility divided {cite:wikipedia-asad-khan-en}. In the Deccan he secured the supply lines for his son's siege of Jinji, and in 1691 he and Zulfiqar Khan arrested the prince Kam Bakhsh for opening unauthorised negotiations with the enemy — an act Aurangzeb threatened, but never carried out, to punish by removing him {cite:wikipedia-asad-khan-en}.
 
-## Setelah Aurnakzeb
+## After Aurangzeb
 
-Asad Khan mendukung Azam Shah dalam Perang Khilafat tetapi kalah; Bahadur Shah mengakhiri kementeriannya pada tahun 1707 tetapi mempromosikannya menjadi 'Waqeel Mutlaq,' sebuah posisi yang belum pernah digunakan sejak era Shah Jahan, dan ia diberi gelar Asaf Dawla {cite:wikipedia-asad-khan-en} {cite:wikipedia-asad-khan-ar}. Selama masa pemerintahan Jahan Dar Shah, ia juga memegang negara bagian Gujarat secara tidak hadir; ketika kaisar itu jatuh pada tahun 1713 dan berlindung di rumahnya, Asad Khan menyerahkannya kepada Farkh Sayyar, yang tetap membunuh Zulfiqar Khan {cite:wikipedia-asad-khan-en}. Asad Khan menghabiskan sisa tahun-tahun hidupnya dalam pengasingan dan meninggal pada 15 Juni 1716 {cite:wikipedia-asad-khan-en} {cite:wikidata-asad-khan}. Tidak ada teks dari apa yang dibaca yang menelepon sekolahnya — dan artikel rahasia di infobox bukanlah teks — sehingga catatan sekolahnya tidak diketahui. {cite:wikipedia-asad-khan-ar}.
+Asad Khan backed Azam Shah in the succession struggle and lost; Bahadur Shah ended his wazirate in 1707 but raised him to Vakil-i-Mutlaq, a dignity unused since Shah Jahan's reign, with the title Asaf-ud-Daula {cite:wikipedia-asad-khan-en} {cite:wikipedia-asad-khan-ar}. Under Jahandar Shah he also held the governorship of Gujarat in absentia; when that emperor fell in 1713 and took refuge in his house, Asad Khan and his son handed him over to Farrukhsiyar, who nevertheless had Zulfiqar Khan killed {cite:wikipedia-asad-khan-en}. Asad Khan spent his remaining years in obscurity and died on 15 June 1716 {cite:wikipedia-asad-khan-en} {cite:wikidata-asad-khan}. No text read names a school for him — an infobox filing in one article is not a text — and his faith is recorded as unknown {cite:wikipedia-asad-khan-ar}.

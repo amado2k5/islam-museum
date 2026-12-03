@@ -2,17 +2,16 @@
 id: object/al-uzza
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/al-uzza.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Aqsa adalah patung yang biasa digunakan oleh orang Arab [[place/wadi-nakhla|Wadi Nakhla]] Setelah Manat, demi Tuhan. Dengan [[object/manat|Manat]] و [[object/al-lat|Latt]], adalah salah satu idola terbesar mereka dalam novel 'The Sealed Nectar' {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
+## Summary
+Al-Uzza is the idol that the Arabs took at [[place/wadi-nakhla|Wadi Nakhla]] after Manat and al-Lat. Together with [[object/manat|Manat]] and [[object/al-lat|al-Lat]], it was among their greatest idols in the account of al-Raheeq al-Makhtum {cite:mubarakpuri-raheeq p.35} {cite:mukhtasar-sirat-al-rasul p.12}.
 
-## Sesuai urutan patung
-Di antara arca tertua mereka adalah Manat. Kemudian mereka merebut Al-Lat di Taif, kemudian mereka merebut Al-Azza di Wadi Nakhla. Ketiga arca ini adalah arca terbesar mereka. Kemudian politeisme berkembang, dan berhala-berhala itu berkembang di seluruh Hijaz {cite:mubarakpuri-raheeq p.35}. Ritual pemujaannya dicakup oleh [[concept/ibadat-al-asnam-jahiliyya|Pemujaan berhala pada era pra-Islam]].
+## On the order of the idols
+Among their oldest idols was Manat. Then they took al-Lat in Ta'if, and then they took al-Uzza at Wadi Nakhla. These three were their greatest idols. Then shirk multiplied, and idols multiplied in every part of the Hijaz {cite:mubarakpuri-raheeq p.35}. The rites of its worship are covered in [[concept/ibadat-al-asnam-jahiliyya|Idol worship in the Jahiliyya]].
 
-## Apa yang tidak disebutkan di sini
-Penghormatan Quraisy terhadap Al-Izza dan mengirim Khalid ibn al-Walid setelah penaklukan untuk menghancurkannya di pintu masuknya.
+## Not covered here
+Quraysh's veneration of al-Uzza, and the dispatch of Khalid ibn al-Walid after the conquest to demolish it at its entrances.
 
 ## For young visitors
-Al-'Aza adalah sebuah patung di sebuah lembah antara Mekah dan Taif. Suku Quraisy memujanya hingga patung itu dihancurkan setelah penaklukan Mekah.
+Al-Uzza is an idol in a valley between Mecca and Ta'if. Quraysh revered it until it was demolished after the conquest of Mecca.

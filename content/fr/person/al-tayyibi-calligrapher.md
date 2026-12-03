@@ -2,20 +2,15 @@
 id: person/al-tayyibi-calligrapher
 lang: fr
 source_lang: en
-translation_of: ar@e775e696019595018722a423002fb96d1d33b6cf
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-18
-  source: content/en/person/al-tayyibi-calligrapher.md and localized fields from data/person/al-tayyibi-calligrapher.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-tayyibi-calligrapher.md}
 ---
 ## Résumé
-Muhammad ibn Hasan ibn Muhammad ibn Ahmad ibn Umar al-Tayyibi al-Shafi'i a compilé le mercredi 12 Rajab 908/11 Janvier 1503 un volume très grand (47 30 cm) mais mince qui est, selon son colophon, le premier album de spécimens calligraphiques à survivre du monde arabe. L'ex-libris sur sa page d'ouverture montre qu'il a fait pour la bibliothèque du dernier sultan mamelouk, [[person/qansuh-al-ghawri|Qansawh al-Ghawri]] (r. 1501-16). {cite:blair-islamic-calligraphy-2006 p. 357}
+Muhammad ibn Hasan ibn Muhammad ibn Ahmad ibn Umar al-Taybi al-Shafi'i rassembla le mercredi 12 Rajab 908 H / 11 janvier 1503 apr. J.-C. un volume grand et mince (47×30 cm), qui est le premier patch de broderie survivant issu du modèle calligraphique du monde arabe, comme en témoigne l'audace de son texte. L'emblème royal à sa première page montre que l'inscription était faite pour la richesse des derniers sultans mamelouks [[person/qansuh-al-ghawri|Qansuwa al-Ghuri]] (Régna de 1501 à 1516 après J.-C.). {cite:blair-islamic-calligraphy-2006 p. 357}
 
-## Sommaire
-Son texte de 94 pages raconte la méthode d'écriture descendue de [[person/ibn-al-bawwab|Ibn al-Bawwab]] à l'auteur, qui se crédite d'inventer deux scripts. Il s'ouvre sur douze pages montrant comment faire les lettres individuelles par la méthode d'Ibn al-Bawwab, composées de points et mesurées proportionnellement ; pages 16–32 couvrent l'histoire de l'écriture et les façons de grignoter la plume ; soixante-deux pages d'échantillons d'écriture suivent. L'illustration l'emporte sur le commentaire : les échantillons finement écrits remplissent les deux tiers du volume et montrent dix-neuf scripts, bien que la préface ne répertorie que dix-sept. Pour [[person/sheila-blair|Blair]], il ne s'agit pas d'un manuel mais d'un encomium visuel destiné à afficher les prouesses du calligraphe et à gagner la faveur d'un sultan qui était lui-même intéressé par adab et un généreux mécène. {cite:blair-islamic-calligraphy-2006 p. 357}
+## Patch Isi
+Dans un texte composé de quatre-vingt-quatorze pages, un roman avec ce style d'écriture provient de [[person/ibn-al-bawwab|L'enfant du portier]] à l'auteur, qui se reconnaît comme l'inventeur de deux stylos. Commençant par douze pages montrant la création de lettres uniques dans le style d'Ibn al-Bawwab, mesurées par des points basés sur le ratio ; puis les pages 16 à 32 sur l'histoire de l'écriture et des méthodes de découpe de stylo ; puis soixante-deux pages de motifs de stylos. Les images dominent l'explication : le modèle exact occupe les deux tiers du volume, contenant dix-neuf plumes, tandis que l'introduction n'en mentionne que dix-sept. À mon avis, ce livre [[person/sheila-blair|Blair]] Pas un manuel, mais une louange visuelle qui démontre la capacité du calligraphe à obtenir l'approbation du sultan, qui s'intéressait à la littérature et se montrait généreux dans le soutien des arts. {cite:blair-islamic-calligraphy-2006 p. 357}
 
-## Importance
-Blair l'appelle la première source survivante à donner à la fois des noms et des exemples de scripts individuels, de sorte que pendant plus de neuf cents ans avant elle, aucun échantillon d'un script nommé ne survit. Adam Gacek a dérivé cinq tailles d'écriture, mesurées par la hauteur de l'alif, à partir de ses illustrations. Al-Tayyibi utilise des scripts tels que musalsal pour faire ressortir un mot, car nous utilisons un type gras, illustre muqtarin, une variété de riqa 'en lignes appariées, et montre manthur comme une variété de naskh. {cite:blair-islamic-calligraphy-2006 p. 34} {cite:blair-islamic-calligraphy-2006 p. 358} {cite:blair-islamic-calligraphy-2006 p. 372} {cite:blair-islamic-calligraphy-2006 p. 385}
+## L'importance de
+Blair considérait que c'était la première source survivante à combiner le nom et la typographie, car aucun exemplaire au stylo n'était connu depuis plus de neuf cents ans avant lui. Adam Gatschek prit cinq tailles de police de son modèle, mesurées en mille. Al-Taybi utilisait des lettres de type série pour surligner un mot, tout comme nous utilisons aujourd'hui des lettres grasset, décrivant « al-muqtarin » sur des feuilles à double ligne, et « al-manthur » comme type de copie. {cite:blair-islamic-calligraphy-2006 p. 34} {cite:blair-islamic-calligraphy-2006 p. 358} {cite:blair-islamic-calligraphy-2006 p. 372} {cite:blair-islamic-calligraphy-2006 p. 385}

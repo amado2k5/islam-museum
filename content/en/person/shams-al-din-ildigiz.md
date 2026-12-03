@@ -2,14 +2,13 @@
 id: person/shams-al-din-ildigiz
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shams-al-din-ildigiz.md}
+translators: ["Devin (SWE-2 Medium), prose-fill-persons batch 11"]
 ---
-## Ringkasan
-Shams al-Din Ildgez adalah seorang Mamluk Turki dari wilayah Capchak. Sultan Masud ibn Muhammad si Seljuk membelinya, dan awalnya bekerja di dapur Sultan, kemudian naik pangkat di istana Irak hingga diangkat ke wilayah Aran di Azerbaijan utara. Ia menikah dengan saudara perempuan istri Sultan, yang merupakan janda. {cite:tarikh-islam-hasan-ibrahim v.4 p.90}
+## Overview
+Shams al-Din Eldiguz was a Turkish mamluk from the Qipchaq lands, bought by the Seljuk sultan Mas'ud ibn Muhammad. He began in the sultan's kitchen, then rose through the ranks of the court in Iraq until he was granted the province of Arran in northern Azerbaijan, and he married the sultan's widowed sister-in-law. {cite:tarikh-islam-hasan-ibrahim v.4 p.90}
 
-## Perluasan dan pendirian negara bagian
-Ildgez memperluas pengaruhnya dengan merebut sebagian besar Azerbaijan, wilayah pegunungan, Hamadan, Isfahan, dan Rayy, dan pengaruhnya meluas dari Tbilisi hingga Makran, sehingga mendirikan [[polity/ildigizid-atabegs|Atabegia of Azerbaijan]] yang didirikan pada tahun 531 H (1136 M). Putranya Muhammad adalah penguasa de facto Irak bersama provinsi Azerbaijan, dan ia menggantikan ayahnya setelah kematiannya pada 568 H (1172 M). {cite:tarikh-islam-hasan-ibrahim v.4 p.90}
+## Expansion and the founding of the state
+Eldiguz steadily widened his power, seizing most of Azerbaijan together with the Jibal, Hamadan, Isfahan and Ray, until his authority stretched from Tiflis to Makran; in this way he founded the [[polity/ildigizid-atabegs|Atabegate of Azerbaijan]] in 531 AH (1136 CE). His son Muhammad was the effective ruler of Iraq in addition to the governorship of Azerbaijan, and succeeded his father on his death in 568 AH (1172 CE). {cite:tarikh-islam-hasan-ibrahim v.4 p.90}
 
-## Akhir Keluarga
-Tanah luas ini menyusut ke Azerbaijan selama masa pemerintahan Atabeg Abu Bakr Muhammad, yang menjadikan Tabriz sebagai ibu kotanya. Wilayah ini tetap berada di bawah pemerintahan keluarga hingga Jalal al-Din Mankbarti, Shahat terakhir Khwarezm, diambil dari Pahlwan Uzbek, pangeran terakhirnya, pada tahun 622 H (1225 M). {cite:tarikh-islam-hasan-ibrahim v.4 p.90}
+## End of the dynasty
+These far-flung territories shrank back to Azerbaijan under the atabeg Abu Bakr Muhammad, who made Tabriz his capital, and they remained under the family until Jalal al-Din Mingburnu, the last Khwarazmshah, took them from Uzbek Pahlavan, its last amir, in 622 AH (1225 CE). {cite:tarikh-islam-hasan-ibrahim v.4 p.90}

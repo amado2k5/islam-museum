@@ -2,13 +2,12 @@
 id: event/baldwin-captured-harran-497
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/baldwin-captured-harran-497.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada tahun 497 H, Sukman ibn Artuq dan Jakarmish, penguasa Mosul, sepakat untuk melawan bangsa Frank yang mengepung Harran. Mereka mengakhiri persaingan di antara mereka dan bergerak menuju bangsa Frank dengan tujuh ribu Turkmen. {cite:tarikh-ibn-khaldun-ibar}
+In 497 AH Sukman ibn Artuq and Jikarmish, lord of Mosul, agreed to fight the Franks, who were besieging Harran. They set aside the rivalry between them and marched on the Franks with seven thousand Turkmen. {cite:tarikh-ibn-khaldun-ibar}
 
-## Hasil
-Ia mengalahkan bangsa Franka dan menangkap Count Baldwin, sang ahli fobia. Kemudian pasukan Jécarmiș merebutnya dari pasukan Suckman. Kedua aliansi itu terpisah dan kembali berkonflik di antara mereka. {cite:tarikh-ibn-khaldun-ibar}
+## The outcome
+The Franks were defeated, and the count Baldwin, lord of Edessa, was taken captive. Then the men of Jikarmish gained the upper hand over taking him from the men of Sukman. The two allies parted and returned to the strife that lay between them. {cite:tarikh-ibn-khaldun-ibar}
 
-Sumber dalam data adalah Ibn Khaldun saja, tanpa nomor halaman. Sumber tambahan diperlukan.
+The source in the data is Ibn Khaldun alone, without a page number. It needs an additional source.

@@ -2,10 +2,9 @@
 id: person/tarrad-al-zaynabi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tarrad-al-zaynabi.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Turad ibn Muhammad ibn Ali al-Hashimi al-Abbasi al-Zainabi, Abu al-Fawaris: pemimpin Naqaba, Musnad Irak pada masanya, dan pangkat tertinggi di antara para khalifah. Ia wafat pada tahun 491 H (1098 M). {cite:al-aalam v.3 p.224}
+## Overview
+Tarrad ibn Muhammad ibn Ali al-Hashimi al-Abbasi al-Zaynabi, Abu al-Fawaris, was the chief of the nuqaba' and the musnid of Iraq in his time, the highest-ranked man at the caliph's court. He died in 491 AH (1098 CE). {cite:al-aalam v.3 p.224}
 
-Ia memimpin banyak dewan dan memegang posisi sindikat Abbasiyah di Basra. {cite:al-aalam v.3 p.224}
+He dictated many majalis and held the niqaba of the Abbasids at Basra. {cite:al-aalam v.3 p.224}

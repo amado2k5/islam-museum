@@ -2,11 +2,10 @@
 id: event/bayat-al-hasan-ibn-ali
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/bayat-al-hasan-ibn-ali.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Hasan ibn Ali mengucapkan sumpah setia kepada kekhalifahan pada tahun 40 H. {cite:tabari-tarikh-abu-al-fadl j.5 p.158}
+al-Hasan ibn Ali was given the oath of allegiance to the caliphate in 40 AH. {cite:tabari-tarikh-abu-al-fadl j.5 p.158}
 
-## Narasi Al-Tabari
-Al-Tabari menceritakan bahwa yang pertama menjualnya adalah Qays ibn Sa'd, yang berkata kepadanya: "Ulurkan tanganmu dan aku akan berjanji kepadamu atas Kitab Allah dan Sunnah Nabi-Nya." Al-Hasan menetapkan bahwa perjanjian harus ada pada Kitab Allah dan Sunnah Nabi-Nya, maka Qays berjanji kepadanya, dan kemudian umat pun melakukannya. Dalam rumusan Al-Tabari, riwayat didahului oleh "Qil," sehingga detailnya dikaitkan dengan narasi yang tidak disebutkan. {cite:tabari-tarikh-abu-al-fadl j.5 p.158}
+## al-Tabari's account
+al-Tabari relates that the first to give him allegiance was Qays ibn Sa'd, who said to him: "Stretch out your hand and I will pledge to you on the Book of God and the Sunna of His Prophet." al-Hasan stipulated that the pledge be on the Book of God and the Sunna of His Prophet, so Qays pledged to him, and then the people did. In al-Tabari's wording the account is introduced with "it was said", so the details are attributed to a report, not stated as certain. {cite:tabari-tarikh-abu-al-fadl j.5 p.158}

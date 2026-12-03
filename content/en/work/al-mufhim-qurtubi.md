@@ -2,28 +2,27 @@
 id: work/al-mufhim-qurtubi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-mufhim-qurtubi.md}
+translators: []
 ---
 
-## Ringkasan
-"Al-Mufhim lima Ashkala min Bicara Kitab Muslim" Komentar oleh Abu Al-Abbas [[person/ahmad-ibn-umar-al-qurtubi-mufhim|Ahmad ibn Omar al-Qurtubi]] (578–656 H) tentang bukunya 'Al-Talkhis' karya Sahih Muslim, di mana ia menjelaskan hadits paling sulit dari Muslim dalam hal kata-kata, makna, dan yurisprudensi. {cite:mufhim-qurtubi-v7 p.1}
+## Summary
+al-Mufhim li-ma Ashkala min Talkhis Kitab Muslim is a commentary by Abu al-Abbas Ahmad ibn Umar al-Qurtubi (578–656 AH) on his own abridgement of Muslim's Sahih. It explains the hadiths of Muslim that present difficulties in wording, meaning and jurisprudence. {cite:mufhim-qurtubi-v7 p.1}
 
-## Struktur dan Metodologi
-Kitab ini disusun berdasarkan kitab yang sama dalam Sahih dan Muslim: Kitab Iman, Pemurnian, Solat, Zakat, Haji, Pernikahan, dan lainnya. Dalam jilid ketujuh, yang disunting oleh Yusuf Ali Badiwi, Muhyiddin Deeb Masto, Ahmed Muhammad Al-Sayyid, dan Mahmoud Ibrahim Zayed, buku-buku tersebut berlanjut: Al-Adhkar wal-Da'awat (37), Al-Riqaq (38), Asketisme (39), dan Tafsir (42). {cite:mufhim-qurtubi-v7 p.5}
+## Structure and method
+The commentary follows the order of Muslim's book: the Book of Faith, Purification, Prayer, Zakat, Pilgrimage, Marriage and so on. Volume 7, edited by Yusuf Ali Badiwi, Muhyi al-Din Dib Mustu, Ahmad Muhammad al-Sayyid and Mahmud Ibrahim Zayid, covers the Book of Remembrance and Supplications (37), the Book of Softening of Hearts (38), the Book of Asceticism (39) and the Book of Tafsir (42). {cite:mufhim-qurtubi-v7 p.5}
 
-Di bawah setiap kitab terdapat bab-bab bernomor, seperti "(38) Kitab Pelembutan - (1) Bab: Kewajiban dan Kebajikan Pertobatan," dan "(38) Kitab Potongan Pelunakan - (2) Bab: Apa yang Cukup untuk Menghukum Allah atas Dosa." Dalam Bagian Kitab Pelembutan, bagian dimulai dengan bab tentang pertobatan, kewajibannya, dan kebajikan. {cite:mufhim-qurtubi-v7 p.69}
+Under each book come numbered chapters, such as "(38) the Book of Softening of Hearts, chapter 1: the obligation of repentance and its merit" and "chapter 2: what is incurred of God's punishment for sins". The Book of Softening of Hearts opens with the chapter on the obligation of repentance. {cite:mufhim-qurtubi-v7 p.69}
 
-## Bagian Tujuh
-Bagian dalam edisi yang sama adalah volume ketujuh, yang mencakup indeks ilmiah di akhir, termasuk indeks alfabetis dan indeks buku-buku yang disebutkan dalam Talkhies Muslim dan Al-Mufham beserta nomor volume dan halamannya. {cite:mufhim-qurtubi-v7 p.4}
+## The volume
+Volume 7 ends with scholarly indexes. They include an alphabetical index, and a list of the books that appear in the abridgement and in al-Mufhim, with their volume and page numbers. {cite:mufhim-qurtubi-v7 p.4}
 
-## Edisi Disetujui
-Edisi Damaskus dan Beirut, serta edisi pertama yang terbaca di halaman kedua, dan tanggalnya dibaca dalam survei dengan angka yang perlu diverifikasi dari sampul. {cite:mufhim-qurtubi-v7 p.2}
+## The edition used
+Damascus and Beirut, first edition as printed on the second page. The date is partly illegible in the scan and should be checked against the cover. {cite:mufhim-qurtubi-v7 p.2}
 
-## Untuk pengunjung muda
-"Al-Mufhim" adalah komentar atas buku-buku Al-Qurtubi yang didasarkan pada buku "Ringkasan Sahih Muslim," yang berfokus pada hadits yang sulit dipahami dan dijelaskan. Bagian ini berisi bab-bab tentang peringatan dan permohonan, pertobatan dan asketisme, serta tafsir.
+## For young visitors
+al-Mufhim is a commentary by al-Qurtubi on his abridgement of Muslim's Sahih. It stops at the hadiths that are hard to understand and explains them. This volume has chapters on remembrance and supplication, repentance and asceticism, and on tafsir.
 
-## Catatan untuk Peneliti
-- Teks ini adalah komentar atas ringkasan, dan ringkasan itu sendiri adalah versi ringkas dari Sahih Muslim; komentar harus dibaca bersama Muslim dan bersama ringkasan.
-- Nomor halaman dipertahankan sesuai dengan Bagian Tujuh dan tidak menggantikan ulasan edisi.
-- Tiga salinan file identik dalam byte, jadi saya membatasi satu salinan untuk itu.
+## Research notes
+- The commentary is on the abridgement, which is itself an abridgement of Muslim. Read the commentary alongside Muslim and the abridgement.
+- Page references follow volume 7 of the edition and should be checked there.
+- Three scans of this volume are byte-identical, so only one was read.

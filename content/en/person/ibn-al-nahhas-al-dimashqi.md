@@ -2,15 +2,11 @@
 id: person/ibn-al-nahhas-al-dimashqi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-nahhas-al-dimashqi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muhyiddin Ahmad ibn Ibrahim ibn al-Nahhas al-Dimashqi al-Shafi'i. Ibn al-Imad mengatakan dalam *Shadharrat al-Dhahab* bahwa ia menulis sebuah buku singkat tentang perang suci berjudul *Urusan Para Kekasih*, yang ia ringkas sendiri. Ia juga menulis *Tanbeeh al-Ghaflin min Amal al-Jahlilin* tentang peristiwa dan inovasi. {cite:shadharat-dhahab p. 113-114}
+Muhyi al-Din Ahmad ibn Ibrahim ibn al-Nahhas al-Dimashqi al-Shafi'i. Ibn al-Imad in *Shadharat al-Dhahab* says that he wrote a substantial book on holy war titled *Masari' al-Ushshaq* (The Downfall of Lovers), and abridged it himself. He also wrote *Tanbih al-Ghafilin 'an A'mal al-Jahilin* (Warning the Heedless against the Deeds of the Ignorant), on events and innovations. {cite:shadharat-dhahab p. 113-114}
 
-## Kematiannya
-Dibunuh pada [[place/dimyat|Damietta]] Ketika bangsa Frank menyerangnya. Ia pergi bersama sekelompok penduduknya, bertempur dalam pertempuran besar, dan tewas pada tahun 814 H. Ia kembali ke kalender Gregorian. {cite:shadharat-dhahab p. 113-114}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasinya sebagai Abu Zakariya Ahmad ibn Ibrahim ibn Muhammad al-Dimashqi, kemudian al-Dimyati, dikenal sebagai Ibn al-Nahhas, seorang ahli hukum Syafi'i yang lahir di Damaskus dan melakukan perjalanan ke Mesir pada masa Raja Timur, di mana ia menetap di Manzala dan tetap teguh di medan perang serta jihad di perbatasan Damietta. Disebutkan bahwa ia tewas dalam pertempuran melawan bangsa Franka pada tahun 814, dan di antara karyanya adalah "Rampasan di Mawar Besar," "Jalan Kerinduan menuju Pergulatan Para Kekasih," dan "Pengaduk Gairah kepada Dar al-Salam." {cite:islamenc 108/10318}
+## His death
+He was killed at [[place/dimyat|Damietta]] when the Franks attacked it. He went out with a group of its people, a great battle took place, and he was killed in it in 814 AH. The conversion to the Gregorian calendar is derived. {cite:shadharat-dhahab p. 113-114}

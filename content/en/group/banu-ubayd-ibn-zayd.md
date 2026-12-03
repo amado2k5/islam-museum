@@ -2,11 +2,10 @@
 id: group/banu-ubayd-ibn-zayd
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-ubayd-ibn-zayd.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Cabang dari Banu Amr ibn Awf yang disebutkan oleh Ibn Ishaq dalam garis keturunan Khadham ibn Khalid. {cite:ibn-hisham-saqqa 4/174}
+## Summary
+A branch of Banu Amr ibn Awf that Ibn Ishaq mentions in Khidham ibn Khalid's lineage. {cite:ibn-hisham-saqqa 4/174}
 
 ## Source notes and markers of doubt
-- Nama ini disebutkan "dari Banu Ubayd ibn Zayd, salah satu Banu Amr ibn Awf"; nama 'Anid' muncul dalam pembacaan alat musik, dan 'Ubaid' yang benar dicatat setelah meninjau gambar halaman (hlm. 174).
+- It appears as "of Banu Ubayd ibn Zayd, one of Banu Amr ibn Awf"; the name surfaced as "Unayd" in the machine reading and was corrected to "Ubayd" after checking the page image (p. 174).

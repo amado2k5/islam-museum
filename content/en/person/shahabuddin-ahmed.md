@@ -2,26 +2,25 @@
 id: person/shahabuddin-ahmed
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shahabuddin-ahmed.md}
+translators: []
 ---
 ## Summary
-Shihabuddin Ahmed (1 Februari 1930 – 19 Maret 2022) adalah seorang hakim dan negarawan Bangladesh, Ketua Mahkamah Agung Bangladesh dari tahun 1990 hingga 1995. Ia menjabat sebagai presiden dua kali: menjabat sebagai presiden sementara pada tahun 1990–1991 sebagai pemimpin pemerintahan sementara yang mengadakan pemilihan umum Februari 1991, lalu menjabat penuh dari tahun 1996 hingga 2001. {cite:wikipedia-shahabuddin-ahmed-ar} {cite:wikipedia-shahabuddin-ahmed-en}
+Shahabuddin Ahmed (1 February 1930 – 19 March 2022) was a Bangladeshi jurist and statesman who served as chief justice of Bangladesh from 1990 to 1995 and as president twice: as acting president in 1990–91, heading the interim government that held the February 1991 general election, and for a full term from 1996 to 2001. {cite:wikipedia-shahabuddin-ahmed-en} {cite:wikipedia-shahabuddin-ahmed-ar}
 
-## Kehidupan Awal dan Pendidikan
-Ahmed lahir di desa Bimai, di Kandwa, yang sekarang berada di distrik Nitrokona, putra dari Lokdar Risat Ahmed Buyan, seorang tokoh amal dan pekerja sosial. Ia bergabung dengan Universitas Dhaka pada tahun 1948, meraih gelar sarjana ekonomi pada tahun 1951 dan gelar magister hubungan internasional pada tahun 1952, serta mengikuti kursus khusus administrasi publik di Universitas Oxford. {cite:wikipedia-shahabuddin-ahmed-en}
+## Early life and education
+Ahmed was born at Pemai village, in what is now Kendua, Netrokona District, the son of Talukdar Resat Ahmed Bhuiyan, a philanthropist. He entered the University of Dhaka in 1948, taking a bachelor's degree in economics in 1951 and a master's in international relations in 1952, and attended a special course in public administration at the University of Oxford. {cite:wikipedia-shahabuddin-ahmed-en}
 
 ## Career
-Ahmed bergabung dengan dinas sipil Pakistan pada tahun 1954 dan menjalani pelatihan di Lahore Civil Service Academy serta di Oxford, bekerja sebagai hakim dan pejabat regional sebelum pindah ke peradilan pada tahun 1960. Ia menjabat sebagai hakim distrik dan sidang, menjadi registrar di Pengadilan Tinggi Dhaka sejak 1967, dipromosikan menjadi hakim Mahkamah Agung pada 20 Januari 1972, dan bergabung dengan divisi banding Mahkamah Agung pada tahun 1980. Ia memimpin Bangladesh Red Crescent Society dari tahun 1978 hingga 1982 dan mendirikan rumah sakit pedesaan serta pusat bersalin dalam kerangka tersebut. {cite:wikipedia-shahabuddin-ahmed-en}
+He joined the Civil Service of Pakistan in 1954, trained at the Lahore Civil Services Academy and at Oxford, and served as a magistrate and sub-divisional officer before transferring to the judicial branch in 1960. He sat as a district and sessions judge, served as registrar of the High Court at Dhaka from 1967, was elevated to the High Court bench on 20 January 1972, and joined the Appellate Division of the Supreme Court in 1980. He chaired the Bangladesh Red Crescent Society from 1978 to 1982 and set up rural hospitals and maternity centres under its auspices. {cite:wikipedia-shahabuddin-ahmed-en}
 
-## Pemerintahan Sementara dan Kepresidenan
-Ahmed diangkat sebagai Ketua Hakim pada 14 Januari 1990, dan menjadi Wakil Presiden pada 6 Desember 1990, hari pemberontakan rakyat melawan Presiden Irshad mencapai puncaknya; Irshad mengundurkan diri pada hari yang sama, dan Ahmed menjadi presiden sementara dengan memilih semua partai politik untuk memimpin pemerintahan sementara yang netral. Setelah pemilihan 27 Februari 1991, ia menyerahkan kekuasaan kepada Perdana Menteri Khaleda Dia, mengundurkan diri dari jabatan presiden pada 9 Oktober 1991, dan kembali ke peradilan hingga pensiun pada 1 Februari 1995. {cite:wikipedia-shahabuddin-ahmed-en}
+## Interim government and presidency
+Appointed chief justice on 14 January 1990, Ahmed was made vice-president on 6 December 1990, the day the mass uprising against President Ershad culminated; Ershad resigned the same day and Ahmed became acting president, chosen by all political parties to head a neutral interim government. After the election of 27 February 1991 he handed power to Prime Minister Khaleda Zia, resigned the presidency on 9 October 1991 and returned to the chief justiceship, retiring on 1 February 1995. {cite:wikipedia-shahabuddin-ahmed-en}
 
-Ia terpilih sebagai presiden tanpa lawan pada 23 Juli 1996, sebagai calon pemerintahan Awami League, mengucapkan sumpah pada 9 Oktober 1996, dan menjabat hingga 14 November 2001. Ketika Awami League kalah dalam pemilihan 2001, Sheikha Hasina menyebutnya sebagai 'pengkhianat,' dan ia menjawab, seperti yang tertulis dalam artikel: 'Aku adalah malaikat jika ia melakukan apa yang mereka suka, dan iblis jika tidak.' {cite:wikipedia-shahabuddin-ahmed-en}
+Elected president unopposed on 23 July 1996 as the Awami League government's nominee, he was sworn in on 9 October 1996 and retired on 14 November 2001. When the Awami League lost the 2001 elections, Sheikh Hasina dubbed him a "betrayer"; he replied, as the article quotes him, "I am an angel if anything is done according to their desire, otherwise I am a devil." {cite:wikipedia-shahabuddin-ahmed-en}
 
-## Kehidupan pribadi dan kematian
-Ahmed Anwara Begum menikah dan mereka memiliki dua putra dan tiga putri. Sebuah taman danau di Gulshan Dhaka dinamai menurut namanya pada tahun 2008. Ia dirawat di ruang perawatan intensif di Rumah Sakit Militer Gabungan di Dhaka pada Februari 2022 karena penyakit terkait penuaan, dan meninggal dunia di sana pada 19 Maret 2022, pada usia 92 tahun. {cite:wikipedia-shahabuddin-ahmed-en} {cite:wikipedia-shahabuddin-ahmed-ar}
+## Personal life and death
+Ahmed was married to Anowara Begum; they had two sons and three daughters. A lake park in Gulshan, Dhaka, was named the Rastrapati Bicharpati Shahabuddin Ahmed Park in his honour in 2008. Admitted to intensive care at the Combined Military Hospital, Dhaka, in February 2022 with an age-related illness, he died there on 19 March 2022, aged 92. {cite:wikipedia-shahabuddin-ahmed-en} {cite:wikipedia-shahabuddin-ahmed-ar}
 
 ## Sources
-- Entitas dari sumber yang disebutkan di atas, dan tercantum dalam `data/source/`.
-- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

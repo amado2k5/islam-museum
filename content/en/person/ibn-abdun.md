@@ -2,20 +2,19 @@
 id: person/ibn-abdun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abdun.md}
+translators: []
 ---
 
-Muhammad ibn Ahmad ibn Abdun al-Tujibi adalah seorang penulis dan ahli hukum Andalusia dari Sevilla, yang hidup pada paruh kedua abad kelima H (abad kesebelas M), menyaksikan berakhirnya masa pemerintahan al-Mu'tamid ibn Abbad dan masuknya orang Almoravid ke Andalusia. Informasi yang tersisa tentang kehidupannya sangat terbatas; tanggal kelahiran dan kematiannya tidak dikonfirmasi oleh sumber yang dapat diandalkan, dan tradisi indeks mencatat kematiannya pada tahun 529 H (1134 M). {cite:wikipedia-ibn-abdun-ar}{cite:garcia-sanjuan-ibn-abdun-2008}.
+Muhammad ibn Ahmad ibn Abdun al-Tujibi was a writer and jurist of Seville who lived in the second half of the 5th/11th century, long enough to witness the end of al-Mu'tamid's reign and the Almoravid period. Very little is known of his life: none of the sources read gives a firm birth or death date, and the catalogue tradition dates his death to 529 AH (1134/35 CE) {cite:wikipedia-ibn-abdun-ar}{cite:garcia-sanjuan-ibn-abdun-2008}.
 
-## Sebuah risalah tentang keadilan dan hisbah
+## The treatise on the judiciary and hisba
 
-Satu-satunya karya yang secara pasti dikaitkan dengannya adalah 'Risalah tentang Kehakiman dan Hisbah,' salah satu karya paling awal yang kita miliki dalam literatur hisbah, organisasi pasar, dan etiket yudisial di Andalusia. Risalah ini diedit oleh orientalis Lévi-Provençal dan diterbitkan pada tahun 1955 sebagai bagian dari 'Tiga Risalah Andalusia tentang Etika Hisbah dan Hisbah,' yang kemudian dicetak ulang oleh Dar Ibn Hazm pada tahun 2009. Risalah ini membahas kondisi Sevilla selama era Almoravid, termasuk putusan dhimmi yang dipelajari García-Sanjuan dalam artikel yang ditinjau sejawat pada tahun 2008 {cite:wikipedia-ibn-abdun-ar}{cite:garcia-sanjuan-ibn-abdun-2008}.
+His one securely attributed work is the Risala fi'l-qada' wa'l-hisba (Treatise on the Judiciary and Market Inspection), among the earliest surviving manuals of hisba - the regulation of markets and public morals - in al-Andalus. Levi-Provencal edited it in 1955 in his collection of three Andalusi hisba treatises, and a Dar Ibn Hazm edition appeared in 2009. The treatise portrays Almoravid Seville, including its rules for the protected Jewish and Christian communities, which Alejandro Garcia-Sanjuan analysed in a 2008 study {cite:wikipedia-ibn-abdun-ar}{cite:garcia-sanjuan-ibn-abdun-2008}.
 
-## Apakah dia seorang hakim?
+## Was he a qadi?
 
-Ibn Abdoun kadang-kadang disebut sebagai hakim, tetapi studi akademis mengutip Pedro Chalemita yang mengatakan bahwa pria itu mungkin sebenarnya tidak memegang jabatan hakim tetapi merupakan kandidat untuk posisinya; lebih tepatnya, ia digambarkan sebagai ahli hukum dengan misi peradilan dan hisbah, tanpa yakin apakah ia memegang posisi tersebut {cite:garcia-sanjuan-ibn-abdun-2008}.
+Ibn Abdun is often styled a qadi, but Garcia-Sanjuan reports Pedro Chalmeta's argument that he may never have held the office - that he was merely a candidate for the qadiship. This record therefore describes him as the jurist who wrote on the judiciary and hisba, without asserting that he served as a judge {cite:garcia-sanjuan-ibn-abdun-2008}.
 
-## Perbedaan dari penyair yang menulis 'Al-Abduniya'
+## Not the poet of the Abduniyya
 
-Penulis catatan ini tidak boleh disamakan dengan Abdul Majid bin Abdoun, penyair istana Badaj dan penulis "Puisi Abduniyya" yang terkenal dalam elegi negara Banu al-Aftas; ia adalah orang lain yang memiliki nama yang sama tetapi berbeda darinya dalam nama lengkap, kota, dan profesi. Ia juga berbeda dari Muhammad bin Abdoun al-Jabali, seorang dokter dan atlet. Penulis catatan ini adalah ahli hukum Ishbili yang hanya menulis risalah tentang hisbah {cite:wikidata-ibn-abdun}{cite:garcia-sanjuan-ibn-abdun-2008}.
+He must not be confused with Abd al-Majid ibn Abdun, the Badajoz court poet whose Abduniyya qasida laments the fall of the Banu al-Aftas: a different man, with a different full name, city and profession, who shares only the Ibn Abdun name. A third namesake, Muhammad ibn Abdun al-Jabali, was a physician and mathematician. This record covers the Sevillian jurist and hisba author alone {cite:wikidata-ibn-abdun}{cite:garcia-sanjuan-ibn-abdun-2008}.

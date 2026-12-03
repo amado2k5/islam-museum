@@ -1,13 +1,13 @@
 ---
 id: event/ibn-dhi-al-tawq-kills-isa-al-yafii-treacherously-in-mid-safar-294-ah
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-dhi-al-tawq-kills-isa-al-yafii-treacherously-in-mid-safar-294-ah.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ibn-dhi-al-tawq-kills-isa-al-yafii-treacherously-in-mid-safar-294-ah.md}
 ---
 
 ## Overview
-Di pertengahan Safar 294 H, Ibn Dhi al-Tawq membunuh Isa al-Yafi dan beberapa rekannya dalam pengkhianatan. Kemudian para murid al-Yafi yang tersisa melarikan diri ke Sana'a.
+In the middle of the month of Safar 294 H, Ibn Dhi al-Tawq treacherously assassinated Isa al-Yafi'i and some of his companions. The remaining disciples of al-Yafi'i then took refuge in Sanaa.
 
 ## Details
-Buku ini menempatkan peristiwa ini di tengah bulan Safar pada tahun yang sama 294 HH, dan menggambarkannya sebagai pembunuhan yang dilakukan dengan pengkhianatan. Ibn Dhi al-Tawwq, seorang Qarmatian, mengidentifikasinya sebagai penulis tindakan ini. Menurut kitab tersebut, Isa al-Yafi sebelumnya telah membantu Qarmatian. Kemudian anak buahnya yang tersisa berlindung di Sana'a.
+The book places this event in the middle of the month of Safar of the same year, 294 H, and describes it as an assassination committed by treachery. Ibn Dhi al-Tawq, a Qarmatian, is identified as the author of this act. According to the book, Isa al-Yafi'i had previously helped the Qarmatians. His remaining men then sought refuge in Sanaa.

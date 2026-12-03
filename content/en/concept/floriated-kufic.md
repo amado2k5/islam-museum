@@ -2,15 +2,21 @@
 id: concept/floriated-kufic
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/floriated-kufic.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/okane-monumental-calligraphy-fatimid-egypt scan pp. 1, 2, 5, 10"
+  translator_of: content/ar/concept/floriated-kufic.md
 ---
-## Ringkasan
-Gaya kopi daun dari [[concept/kufic-script|Aksara Kufik]] Bangunan ini dihiasi dengan tepi dan batang huruf yang berupa daun, batang, dan bunga. Tulisan Fatimiyah terkenal karenanya di Mesir, namun [[person/bernard-okane|Bernard O'Kane]] Ia menegaskan bahwa ini bukan ciptaan Fatimiyah: satu abad penuh sebelum kedatangan Fatimiyah di Kairo, prasasti Mubarak al-Makki adalah batu nisan yang bertanggal Dhu al-Hijjah 243 H / Maret 858 M, yang kini berada di Museum Seni Islam Kairo, salah satu contoh tertua yang matang. Sebelum penaklukan Fatimiyah, Khadijah al-Taraifiyya dimakamkan di Qarafa kecil (20 Shawwal 347 H / 4 Januari 959 M), dan makamnya terukir sebagai mahakarya dalam cangkir yang dihias ringan, dengan contoh juga menerangi lukisan menteri al-Ikhshidi ibn al-Furat (355 H / 966 M). {cite:okane-monumental-calligraphy-fatimid-egypt p. 1}
+## Summary
+Floriated Kufic is a style of [[concept/kufic-script|Kufic]] in which the ends and uprights of letters are decorated with leaves, stems and blossoms. It is celebrated in the inscriptions of Fatimid Egypt, but [[person/bernard-okane|Bernard O'Kane]] stresses that it was not a Fatimid invention: a full century before the Fatimids reached Cairo, Mubarak al-Makki carved a tombstone dated Dhu'l-Hijja 243/March 858, now in the Museum of Islamic Art in Cairo, one of the earliest mature examples. Shortly before the Fatimid conquest Khadija al-Tara'ifi was buried in the Lesser Qarafa (20 Shawwal 347/4 January 959), and her tomb inscription is a masterpiece of lightly floriated Kufic; another instance is the panel of the Ikhshidid vizier Ibn al-Furat (355/966). {cite:okane-monumental-calligraphy-fatimid-egypt p. 1}
 
-## Di Bangunan Fatimid
-Contoh Fatimiyah tertua yang masih ada adalah tulisan plester dalam [[building/al-azhar|Masjid Al-Azhar]] (selesai 972 M): Tulisan utama di sekitar mihrab diukir secara konsisten dengan kalung sesekali, yang lebih kecil di lengkungan dalam diukir ringan, dan sebagian besar sisanya bersifat hemat. Dan dalam [[building/mosque-of-al-hakim|Masjid Al-Hakim]] (selesai tahun 1013 M) Daun juga dikeluarkan, dengan inovasi besar pada ukiran menara batu: batang beralur ganda dari mana daun tumbuh dan melewati atau di bawah daftar huruf yang berdekatan, menciptakan gerakan dan aliran. Adapun struktur [[person/badr-al-jamali|Badr Al-Jamali]] Misalnya, adegan militer di Mokattam (487 AH / 1085 M) sering menonjol dari bingkai daripada huruf, dan huruf tersebut muncul untuk pertama kalinya di atas dasar geometris yang terbuat dari belah ketupat heksagonal. {cite:okane-monumental-calligraphy-fatimid-egypt p. 2} {cite:okane-monumental-calligraphy-fatimid-egypt p. 5}
+## On Fatimid monuments
+The earliest surviving Fatimid examples are the stucco inscriptions of [[building/al-azhar|al-Azhar]] (completed 972): the large outer inscription of the mihrab is consistently floriated with occasional knotting, the smaller one around the inner arch only lightly so, and most of the rest use floriation sparingly. At the [[building/mosque-of-al-hakim|Mosque of al-Hakim]] (completed 1013) floriation is more consistent, with a major innovation in the large stone inscriptions of the minarets: a grooved double stem from which the leaves spring, carried under or across neighbouring uprights to add motion and fluidity. In the works of [[person/badr-al-jamali|Badr al-Jamali]], such as the Mashhad al-Juyushi on the Muqattam (487/1085), the vegetal scrolls often emerge from the frame rather than the letters, and for the first time letters are set against a geometric ground of rosettes formed of six lozenges. {cite:okane-monumental-calligraphy-fatimid-egypt p. 2} {cite:okane-monumental-calligraphy-fatimid-egypt p. 5}
 
-## Sekuritisasi bukan satu-satunya hal
-O'Kane mencatat bahwa perkamen adalah cara untuk memperindah keindahan aksara Fatimiyah, tetapi bukan satu-satunya: seringkali huruf-huruf dibiarkan kosong sepenuhnya dan lantai dipenuhi dengan lilitan tumbuhan, seperti pada ukiran bawah di bagian depan [[building/al-aqmar-mosque|Masjid Al-Qamar]] Berbeda dengan makalah Alawi. Pertanyaan terbuka masih belum terjawab: Apakah tulisan itu berarti ibu jari, dan apakah keberlanjutan Kufic oleh Fatimiyah memiliki makna doktrinal? {cite:okane-monumental-calligraphy-fatimid-egypt p. 1} {cite:okane-monumental-calligraphy-fatimid-egypt p. 2} {cite:okane-monumental-calligraphy-fatimid-egypt p. 10}
+## Not floriation alone
+O'Kane notes that floriation was one way of enhancing Fatimid inscriptions but not the only one: often the letters were left plain and the background filled with scrollwork, as in the lower inscription on the facade of the [[building/al-aqmar-mosque|Aqmar Mosque]] against the floriated upper one. Open questions remain, which he sets out without settling: was floriation meant to obscure, and did the Fatimid retention of Kufic carry ideological meaning? {cite:okane-monumental-calligraphy-fatimid-egypt p. 1} {cite:okane-monumental-calligraphy-fatimid-egypt p. 2} {cite:okane-monumental-calligraphy-fatimid-egypt p. 10}

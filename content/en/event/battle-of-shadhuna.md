@@ -2,13 +2,12 @@
 id: event/battle-of-shadhuna
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/battle-of-shadhuna.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada akhir Ramadan 92 AH [[person/tariq-ibn-ziyad|Tariq bin Ziyad]] Ia bertemu dengan pasukan Raja Roderic di dekat Chadona. Umat Muslim meraih kemenangan telak, mengalahkan pasukan Gotik, dan membuka jalan menuju penaklukan. {cite:umayyad-birth-to-fall-2006 p.45}
+At the end of Ramadan 92 AH [[person/tariq-ibn-ziyad|Tariq ibn Ziyad]] met the army of King Roderic near Shadhuna. The Muslims won a decisive victory, the Gothic army was routed, and the road to the conquest opened. {cite:umayyad-birth-to-fall-2006 p.45}
 
-## Pentingnya
-Menurut buku tersebut, para sejarawan percaya bahwa pertempuran ini menentukan nasib Al-Andalus yang menguntungkan umat Muslim. {cite:umayyad-birth-to-fall-2006 p.45}
+## Its significance
+According to the book, historians hold that this battle decided the fate of al-Andalus in favour of the Muslims. {cite:umayyad-birth-to-fall-2006 p.45}
 
-Tanggal Hijriyah disebutkan seperti yang dijelaskan dalam buku; tanggal tersebut tidak diubah menjadi kalender Gregorian. Buku ini kemungkinan merujuk pada bentrokan yang sama yang disebut oleh sumber lain sebagai Pertempuran Wadi Laka; menghubungkan keduanya memerlukan sumber tambahan.
+The Hijri date is given as the book gives it; it has not been converted to the Gregorian calendar. The book probably refers to the same engagement that another source calls the battle of Wadi Lakka; linking the two needs an additional source.

@@ -2,11 +2,10 @@
 id: event/mawardi-jawali-envoy-434
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mawardi-jawali-envoy-434.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Pada tahun 434 H, Al-Jawali dilantik pada awal Muharram, dan raja [[person/jalal-al-dawla|Jalal al-Dawla]] Ia mengirim orang untuk mencegah pelayan khalifah masuk dan merebut apa yang telah mereka kumpulkan. Ini menjadi beban bagi khalifah [[person/al-qaim-bi-amr-illah|Al-Qa'im]], dan memorandumnya dikirimkan kepada Jalal al-Dawla bersama dengan [[person/al-mawardi|Al-Mufaradi]] Crosssoul {cite:muntazam-ibn-al-jawzi j.8 p.455-456}.
+## Summary
+In 434 AH the Jawali was opened in early Muharram, and the king [[person/jalal-al-dawla|Jalal al-Dawla]] sent men to bar the caliph's servants from it and seize what they had collected. This weighed on the caliph [[person/al-qaim-bi-amr-illah|al-Qa'im]], and his rescript went out to Jalal al-Dawla with [[person/al-mawardi|al-Mawardi]] as the messenger {cite:muntazam-ibn-al-jawzi j.8 p.455-456}.
 
-## Dekrit
-Al-Muradi berkata: "Konstitusi berasal dari khalifah, dan saya adalah utusan." Ia mengutuk surat itu atas kesaksiannya dan penghormatannya terhadap sumpahnya, dan percaya bahwa menolak pengumpulan al-Jouli setelah menyerahkannya kepada para agen berarti membatalkan janji yang ia janjikan {cite:muntazam-ibn-al-jawzi j.8 p.455-456}. EI2 menganggap misi-misi ini sebagai misi ketiga dari empat misinya {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.
+## The rescript
+Al-Mawardi says: 'the rescript went out from the caliph and I was the messenger.' It censures his turning from his witnesses and the honouring of his oaths, and holds that objecting to the Jawali's collection after it was handed to the agents repudiates what he covenanted {cite:muntazam-ibn-al-jawzi j.8 p.455-456}. The EI2 counts it the third of his four missions {cite:encyclopaedia-of-islam-2 vol. 6 p. 896}.

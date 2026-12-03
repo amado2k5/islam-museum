@@ -2,11 +2,10 @@
 id: event/al-harithis-gather-madhhij-and-ibn-bustam-brings-shakir-of-hamdan-286
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-harithis-gather-madhhij-and-ibn-bustam-brings-shakir-of-hamdan-286.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-[[person/abdullah-ibn-bustam|Ibn Bastam]] Ia maju hingga mencapai sebuah bangsa yang disebut [[group/shakir-hamdan-tribe|Shaker dari Hamdan]], yang memiliki aliansi dengan mereka; ia turun di antara mereka dan memanggil mereka, dan mereka merespons dan berjanji akan pergi bersamanya. {cite:sira-hadi-ila-al-haqq p.167} Kemudian ia melanjutkan hingga mencapai teman-temannya yang ada di antara mereka [[group/madhhij|Madhej]] Ia berdoa dan berusaha; ia keluar, dan orang-orang keluar dalam pasukan besar, hingga ia meninggalkan mereka di jalan dan pergi ke Shakir untuk membangunkan mereka. Kerumunan besar berkumpul bersamanya, dan ia setuju dengan teman-temannya pada suatu hari. {cite:sira-hadi-ila-al-haqq p.167}
+[[person/abdullah-ibn-bustam|Ibn Bustam]] went forward until he came to a people called [[group/shakir-hamdan-tribe|Shakir of Hamdan]], with whom he had an alliance; he alighted among them and called to them, they answered and undertook to go out with him. {cite:sira-hadi-ila-al-haqq p.167} Then he went on until he reached his companions, who were among [[group/madhhij|Madhhij]], and called and exerted himself; he went out, and the people went out in dense hosts, until he left them on the road and turned aside to Shakir to rouse them, and a great multitude rose with him, and he agreed with his companions on a known day. {cite:sira-hadi-ila-al-haqq p.167}
 
-## Kabar itu sampai ke Pasifik
-Berita telah tiba [[person/al-hadi-yahya-al-rassi|Al-Hadi]]. {cite:sira-hadi-ila-al-haqq p.167} {cite:sira-hadi-ila-al-haqq p.168} mengarah pada [[event/al-hadi-warns-the-harithis-of-najran-and-foretells-the-hanging-286]]. Buku ini tidak menyebutkan nama Shaker dan tidak menyebutkan tanggal hari ini.
+## The word reaches al-Hadi
+The news reached [[person/al-hadi-yahya-al-rassi|al-Hadi]]. {cite:sira-hadi-ila-al-haqq p.167} {cite:sira-hadi-ila-al-haqq p.168} It leads into [[event/al-hadi-warns-the-harithis-of-najran-and-foretells-the-hanging-286]]. The book names none of Shakir and gives the day no date.

@@ -2,17 +2,16 @@
 id: event/peshawar-nights-debate-1927
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/peshawar-nights-debate-1927.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Malam Peshawar: Transkrip yang dikaitkan dengan debat Sepuluh Malam di Peshawar 1927 antara Sultan al-Wa'izin Shirazi dan ulama Sunni. {cite:al-islam-murajaat}
+## Summary
+Peshawar Nights: the attributed transcript of a ten-night debate in Peshawar, 1927, between Sultan al-Wa'izin Shirazi and Sunni scholars. {cite:al-islam-murajaat}
 
-## Konten dan Sengketa
-Studi Syiah, Ahl al-Bayt, dan Khalifah dalam sepuluh sesi berturut-turut, teks ini mengklaim telah didedikasikan untuk surat kabar; dan Sunni memperlakukannya sebagai teks pertahanan sepihak, bukan sebagai dokumen netral.
+## Content and contest
+Sessions on Shi'ism, the Ahl al-Bayt and the caliphs that the text claims were transcribed for the press; Sunnis treat it as a one-sided apologetic text rather than a neutral record.
 
-## Argumen — Apa yang dikatakan kedua pihak (seperti yang dinyatakan dalam teks)
-- **Sultan Para Pengkhotbah Shirazi (Poros Syiah)**: Ia memimpin sepuluh malam dengan tabel isu — kekhalifahan dan Ghadir, kebajikan Ahl al-Bayt, mencatat sikap Para Sahabat — dan menjadikan dirinya syarat untuk mengandalkan buku-buku Sunni cetak (Sahih, Musnad, dan tanggal), menuntut lawan-lawannya memverifikasi setiap sumber sumber mereka.
-- **Hafiz Muhammad Rashid dan Sheikh Abdul Salam (dua lawan bicara Sunni, sebagaimana dilaporkan dalam teks)**: Keberatan terhadap narasi dengan membahas rantai narasi dan penafsiran — menerima beberapa kebajikan Ahl al-Bayt sambil menolak implikasinya terhadap Imamat yang diangkat, dan menolak posisi Saqifa dengan ijtihad dan minat; dan pada malam-malam berikutnya, Sheikh Abd al-Salam menarik diri dari dewan menurut teks.
-- **Jalannya Perdebatan (sebagaimana dijelaskan dalam teks)**: Malam-malam berpindah dari asal-usul kekhalifahan ke hadits (Hadis Dua Hal Berat dan Otoritas Ahl al-Bayt), lalu ke sikap historis, dan teks diakhiri dengan pengakuan dan kesaksian dari mereka yang hadir kepada para debater Syiah.
-- **Al-Tanbih al-Sunni (Mawqat al-Mutahaf)**: Teks ini awalnya ditulis dalam bahasa Persia oleh al-Shirazi sendiri, dan para ulama Sunni mengaitkan prosedurnya dengan penulisannya daripada mencatat catatan independen — meskipun penulis mendokumentasikan kehadiran editor untuk menerbitkannya setiap hari; karena peristiwa menurut Sunnah itu dibenarkan, bukan dianggap pasti. {cite:al-islam-murajaat {cite:al-islam-murajaat
+## The exchange — what each side said (as the text reports)
+- **Sultanu'l-Wa'izin Shirazi (the Shia debater)**: drove the ten nights with a schedule of questions — succession and Ghadir, the merits of the Ahl al-Bayt, recorded Companion conduct — binding himself to argue from printed Sunni books (the Sahihs, Musnads and chronicles), and demanding his opponents verify every citation at source.
+- **Hafiz Muhammad Rashid and Shaykh Abdus Salam (the Sunni debaters, as the text reports them)**: objected to the reports through chain and interpretation — accepting some merits of the Ahl al-Bayt while denying their bearing on a designated imamate, and answering the Saqifa accounts with ijtihad and public interest; in the later nights Shaykh Abdus Salam withdraws from the sessions, per the text.
+- **The argument's course (as the text describes)**: the nights move from the root of succession to hadith (the Thaqalayn and the authority of the Ahl al-Bayt) then to historical conduct, closing with the audience's avowal recorded for the Shia debater.
+- **The Sunni caveat (the museum's note)**: the Persian text was compiled by Shirazi himself, and Sunni examiners hold its proceedings to the compiler's authorship rather than to independently kept minutes — though the author records reporters publishing nightly; the events are thus claimed, not established, for Sunni readers. {cite:al-islam-murajaat {cite:al-islam-murajaat

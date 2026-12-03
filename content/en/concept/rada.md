@@ -2,13 +2,12 @@
 id: concept/rada
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/rada.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Kekerabatan melalui adopsi (*larangan persetujuan*) adalah subjek hadis keempat puluh empat dari tambahan Ibn Rajab: "Adopsi melarang apa yang membuat kelahiran menjadi ilegal." Dengan kata lain: "Apa yang tidak sah berdasarkan garis keturunan tidak sah melalui adopsi." {cite:ibn-rajab-jami-ulum-hikam p.864}
+Foster-kinship (*mahramiyya al-rida'*) is the subject of the forty-fourth hadith of Ibn Rajab's additions: "Fostering makes unlawful what birth makes unlawful." In another wording: "What is unlawful by lineage is unlawful by fostering." {cite:ibn-rajab-jami-ulum-hikam p.864}
 
-## Pengaruhnya
-[[person/ibn-rajab|Ibn Rajab]] Buku ini menceritakan kesepakatan para sarjana tentang tindakan yang sesuai secara umum. Kekerabatan adopsi menetapkan tingkat larangan yang sama dalam pernikahan seperti yang ditentukan oleh kelahiran, sehingga apa yang seharusnya dilarang bagi anak yang menyusui menjadi dilarang baginya jika ia masih anak-anak, baik melalui perawat dan kerabatnya maupun melalui tukang susu. {cite:ibn-rajab-jami-ulum-hikam p.864}
+## Its effect
+[[person/ibn-rajab|Ibn Rajab]] relates the consensus of the scholars on acting upon it in general. Foster-kinship establishes the same kind of forbidden degree in marriage that birth establishes, so that what would have been forbidden to the suckling child had he been a son becomes forbidden to him, both through the nurse and her relatives and through the owner of the milk. {cite:ibn-rajab-jami-ulum-hikam p.864}
 
-Pembagian derajat yang dilarang dalam komentar menjadi yang dilarang secara permanen dan yang lain berlaku untuk perawatan serta garis keturunan. {cite:ibn-rajab-jami-ulum-hikam p.864}
+The division in the commentary of the prohibited degrees into those permanently forbidden on their own and others applies to fostering as it applies to lineage. {cite:ibn-rajab-jami-ulum-hikam p.864}

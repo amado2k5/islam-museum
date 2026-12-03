@@ -1,16 +1,15 @@
 ---
 id: place/arsuf
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/arsuf.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Ensiklopedia Islam: Lokasi dan Nama
-Arsuf adalah sebuah pelabuhan nelayan kecil di pesisir Palestina, sekitar sepuluh mil utara Jaffa, dan diyakini bahwa nama Arabnya mempertahankan dedikasi aslinya kepada Dewa Tinggi Rishaf. Pada awal Kekhalifahan, Arsuf merupakan salah satu kota benteng terpenting di Palestina. {cite:encyclopaedia-of-islam-2 vol. 1 p. 711}
+## Overview
+Arsuf was a small fishing port on the coast of Palestine, about ten miles north of Jaffa. Its Arabic name probably keeps its original dedication to the Semitic god Reseph. In the early centuries of the Caliphate it was one of the principal fortified cities of the province of Filastin. {cite:encyclopaedia-of-islam-2 vol. 1 p. 711}
 
-## Perang Salib
-Para tentara salib di bawah Baldwin I merebutnya pada tahun 494 H (1101 M) dan menamainya Azutus. Salah al-Din merebutnya kembali pada tahun 583 H (1187 M). Pada 14 Sha'ban 587 H (7 September 1191 M), pertemuan terjadi di sana antara Saladin dan Richard I, dan pada 588 H (1192 M), wilayah ini dikembalikan kepada Tentara Salib melalui gencatan senjata dengan Richard. Kota ini kembali diperkuat oleh John Arsoff pada 640 H (1242 M). {cite:encyclopaedia-of-islam-2 vol. 1 p. 711}
+## The Crusades
+The Crusaders under Baldwin I occupied it in 494 AH (1101) and called it Azotus. Saladin recaptured it in 583 AH (1187). In 587 AH (7 September 1191) Saladin and Richard I fought an engagement there, and in 588 AH (1192) it was restored to the Crusaders under the truce with Richard. John of Arsuf refortified it in 640 AH (1242). {cite:encyclopaedia-of-islam-2 vol. 1 p. 711}
 
-## Tamat
-Sultan al-Zahir Baybars al-Bundqdari merebutnya setelah pengepungan selama empat puluh hari, pada 11 Rajab 663 AH (29 April 1265 M), meninggalkannya dalam reruntuhan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 711}
+## End
+The sultan Baybars Bundukdari captured it after a siege of forty days, on 11 Rajab 663 AH (29 April 1265), and left it in ruins. {cite:encyclopaedia-of-islam-2 vol. 1 p. 711}

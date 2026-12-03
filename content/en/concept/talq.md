@@ -2,27 +2,26 @@
 id: concept/talq
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/talq.md}
+translators: [ai]
 ---
 
 ## Nature
-Beberapa memperingatkan bahwa meminumnya berbahaya karena menempel pada lipatan perut, tenggorokan, dan air tenggorokan. Margin editor, mengutip Ibn al-Baytar, menyebutnya sebagai batu mengkilap yang meleleh menjadi piring kecil saat dipukul, dan digunakan sebagai lampu mandi menggantikan kaca. {cite:canon-ibn-sina-print-v1 p.500}
+Some warn that drinking it is dangerous, because it clings to the folds of the stomach, to the throat and to the gullet. The editor's footnote, quoting Ibn al-Baytar, calls it a shining stone that dissolves into small sheets when pounded and was used for bathhouse lamps in place of glass. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Temperament
-Dingin dari tingkat pertama dan kering hingga tingkat dua. {cite:canon-ibn-sina-print-v1 p.500}
+Cold in the first degree and dry in the second. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Properties
-Bentuk sinter lebih kuat dan halus. {cite:canon-ibn-sina-print-v1 p.500}
+The calcined form is stronger and finer. {cite:canon-ibn-sina-print-v1 p.500}
 
-## Kata kerja dan Properti
-Obat ini bersifat astringen dan mencegah darah. Obat ini digunakan dalam pasta penghilang bulu, seperti yang diklaim Paul dan lainnya, sehingga dapat mengeringkan lebih lanjut; api hanya membakarnya melalui inovasi. {cite:canon-ibn-sina-print-v1 p.500}
+## Actions
+It is astringent and holds back blood. It is used in depilatory paste, as Paul and others claimed, so that it dries more; fire does not burn it except by contrivance. {cite:canon-ibn-sina-print-v1 p.500}
 
 ## Organs of the chest
-Obat ini membantu pembengkakan payudara, testis, belakang telinga, dan sisa daging lunak saat pembengkakan mulai muncul. {cite:canon-ibn-sina-print-v1 p.501}
+It helps swellings of the breasts, the testicles, behind the ears and other soft flesh, at the start of the swelling. {cite:canon-ibn-sina-print-v1 p.501}
 
-## organ pernapasan
-Meludah darah dengan air dari lidah perencana dilarang. {cite:canon-ibn-sina-print-v1 p.501}
+## Organs of the breath
+It holds back spitting of blood with the water of lamb's tongue. {cite:canon-ibn-sina-print-v1 p.501}
 
 ## Excretory organs
-Batu ini menjebak darah dari rahim dan anus serta membantu mengatasi disentri. Ketika batu yang dicuci digunakan sebagai minuman dan kompres. Daftar rahim adalah untuk buku berjudul. {cite:canon-ibn-sina-print-v1 p.501}
+It holds back blood from the womb and the anus, and it helps dysentery, when the washed stone is used as a drink and as a poultice. The womb listing is the book's, labelled. {cite:canon-ibn-sina-print-v1 p.501}

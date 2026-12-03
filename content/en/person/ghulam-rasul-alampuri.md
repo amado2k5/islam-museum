@@ -2,28 +2,27 @@
 id: person/ghulam-rasul-alampuri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ghulam-rasul-alampuri.md}
+translators: []
 ---
 
-# Ghulam Rasool Alam Buri
+# Ghulam Rasul Alampuri
 
-## Ringkasan
+## Summary
 
-Ghulam Rasool Alam Puri (29 Januari 1849 – 7 Maret 1892) adalah seorang penyair Punjabi abad ke-19 dari desa Alampur di distrik Hoshiarpur. Ia menjadi terkenal karena puisinya "The Best Stories" (1873) dalam kisah Yusuf dan Zuleikha. Tidak ada artikel berbahasa Arab tentang dirinya; teks ini ditulis dalam bahasa Inggris dan Urdu. Artikel berbahasa Inggris menyebutnya sebagai penyair Sufi Punjabi dan, mengutip entri Christopher Shackell dalam Ensiklopedia Islam (EI3), menyatakan bahwa ia tidak berafiliasi dengan ordo Sufi manapun, berbeda dengan banyak penyair Punjabi.{cite:wikipedia-ghulam-rasul-alampuri-en} Artikel Urdu menyebutkan bahwa ia menjadi murid pemilik Sajjada di makam Khwaja Nizamuddin Awliya dan menerima pendidikan tinggi. Kematiannya dijatuhkan pada 5 Maret 1892.{cite:wikipedia-ghulam-rasul-alampuri-ur}
+Ghulam Rasool Alampuri (29 January 1849 – 7 March 1892) was a 19th-century Punjabi Muslim Sufi poet and author; he authored a rendition of the Yusuf-Zulaikha folktale in 1873.{cite:wikipedia-ghulam-rasul-alampuri-en} The Urdu article gives his death on 5 March 1892 instead, and records that he became a student of the gaddi nashin of Khwaja Nizamuddin Auliya's shrine.{cite:wikipedia-ghulam-rasul-alampuri-ur}
 
-## Kehidupannya
+## Life
 
-Ia lahir pada 29 Januari 1849, dalam keluarga Gujjar dari desa Alam Pur di distrik Hoshiarpur; ibunya meninggal saat ia berusia enam bulan dan ayahnya saat ia berusia dua belas tahun. Ia menerima pendidikan dasar di bawah Maulvi Hamid Sahib di desanya.{cite:wikipedia-ghulam-rasul-alampuri-en} Ia bekerja sebagai guru di Mirpur dari tahun 1864 hingga 1878, dan karier mengajarnya berakhir pada tahun 1882 ketika ia mengundurkan diri dari sekolah terakhirnya di Mahesar.{cite:wikipedia-ghulam-rasul-alampuri-en}
+Ghulam Rasul was born on 29 January 1849 into a Gujjar family from the village of Alampur in Hoshiarpur district; he was six months old when his mother died and twelve when his father died, and he received his primary education from Maulvi Hamid Sahib of his village.{cite:wikipedia-ghulam-rasul-alampuri-en} He worked as a school teacher in Meerpur from 1864 to 1878, and his formal teaching profession ended in 1882 with his resignation from his last school in Mahesar.{cite:wikipedia-ghulam-rasul-alampuri-en} Unlike many other Punjabi poets, Ghulam Rasool was not affiliated with any Sufi order.{cite:wikipedia-ghulam-rasul-alampuri-en}
 
-## Karya-karyanya
+## Works
 
-Karya-karya kecilnya dikumpulkan dalam 'Set Flowers' (Tujuh Bunga); ketenarannya didasarkan pada dua karya utama: 'Dastan Amir Hamza,' sebuah epik panjang tentang kehidupan Hamza, selesai pada tahun 1869 pada usia dua puluh tahun, dan 'Ahsan al-Qasas' dalam kisah Yusuf dan Zuleikha, yang selesai pada tahun 1873.{cite:wikipedia-ghulam-rasul-alampuri-en}
+Several minor works of his were collected as Satt phull ("Seven flowers"); his fame rests chiefly on two major works: Dastan-i Amir Hamza, a lengthy epic on the life of Hamza completed in 1869 when he was twenty, and Ahsan al-Qasas, based on the romance of Yusuf and Zulaikha, completed in 1873.{cite:wikipedia-ghulam-rasul-alampuri-en}
 
-## Kematian dan dampaknya
+## Death and legacy
 
-Ia meninggal muda pada usia empat puluh tiga tahun pada 7 Maret 1892.{cite:wikipedia-ghulam-rasul-alampuri-en} Tesis doktoral diberikan selama hidup dan karyanya di Patiala, India, dan dua kali di Punjab, Pakistan. Seminar diadakan pada peringatan 119 tahun kematiannya di kedua bagian Punjab; pada tahun 2014, makamnya menarik perhatian media ketika seorang penyewa tanah tetangga menolak mengizinkan cucunya dari Pakistan mengunjungi makamnya.{cite:wikipedia-ghulam-rasul-alampuri-en}
+He died young, at the age of 43, on 7 March 1892.{cite:wikipedia-ghulam-rasul-alampuri-en} Doctoral theses on his life and works have been awarded at Patiala in India and twice in Punjab, Pakistan, and seminars marked his 119th death anniversary in both Punjabs; in 2014 his shrine drew media attention when the leaseholder of the adjoining land refused passage to his grandson visiting from Pakistan.{cite:wikipedia-ghulam-rasul-alampuri-en}
 
-## Referensi
+## References
 
 {{cite:wikipedia-ghulam-rasul-alampuri-en}} {{cite:wikipedia-ghulam-rasul-alampuri-ur}} {{cite:wikidata-ghulam-rasul-alampuri}}

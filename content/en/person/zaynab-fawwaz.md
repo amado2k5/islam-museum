@@ -2,11 +2,10 @@
 id: person/zaynab-fawwaz
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zaynab-fawwaz.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Zainab bint Ali Fawaz Al-Amili, sejarawan dan penulis, meninggal pada tahun 1914. Ia lahir di Jabal Amil dari keluarga terkenal di desa Ibna, tumbuh besar di Kairo, tinggal sebentar di Damaskus, di mana ia menikah, kemudian berpisah dari suaminya dan kembali ke Mesir, dan meninggal di Kairo. {cite:al-aalam}.
+Zaynab bint Ali Fawwaz al-Amili, a historian and writer, who died in 1914 CE. She was born in Jabal Amil, from a family known in the village of Tibnin, grew up in Cairo, stayed briefly in Damascus where she married, then parted from her husband and returned to Egypt, and died in Cairo {cite:al-aalam}.
 
-## Karya-karyanya
-Ia menulis "Al-Durr Al-Mantaar fi Tabaqat Rabbat Al-Khudur" (Mutiara yang Tersebar di Antara Wanita Berjilbab) dalam satu volume besar, yang dianggap Al-Zarkili sebagai karya terbaik di bidangnya. Ia memiliki "koleksi surat" dan studi yang diterbitkan di surat kabar dan majalah {cite:al-aalam}.
+## Her works
+She wrote "al-Durr al-Manthur fi Tabaqat Rabbat al-Khudur" (The Scattered Pearls on the Ranks of the Women of the Veiled Chambers) in one large volume, which al-Zirikli considers the best work in its field. She has a "Collection of Letters" and studies she published in newspapers and magazines {cite:al-aalam}.

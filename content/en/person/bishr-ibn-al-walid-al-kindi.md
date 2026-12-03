@@ -2,11 +2,10 @@
 id: person/bishr-ibn-al-walid-al-kindi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bishr-ibn-al-walid-al-kindi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu al-Walid Bishr ibn al-Walid al-Kindi adalah salah satu tokoh perintis paling menonjol. Ibn al-Nadim menggambarkannya sebagai pria tua dengan garis keturunan yang baik dan suci, dan mengatakan bahwa ia diangkat sebagai hakim oleh al-Ma'mun. Ia menceritakan perintah Abu Yusuf, yang berisi tiga puluh enam buku. {cite:fihrist-ibn-al-nadim p.287}
+Abu al-Walid Bishr ibn al-Walid al-Kindi, one of the leading figures of opinion. Ibn al-Nadim describes him as an elderly man of sound lineage and chastity, and says he was appointed judge by al-Ma'mun. He related the dictations of Abu Yusuf, which contain thirty-six books. {cite:fihrist-ibn-al-nadim p.287}
 
-## Di Al-Mihana
-Di antara yang diuji adalah Ishak, putra Abraham [[event/mihna-of-the-quran|Cobaan itu di atas Al-Qur'an]]. Ia menolak mengatakan apa pun tentang Al-Qur'an, tetapi itu berasal dari firman Tuhan. Al-Suyuti menceritakan jawabannya [[person/abd-allah-al-mamun|Al-Ma'mun]] Mengenai kasusnya: agar ia dipanggil, dan jika ia bertobat, kasusnya akan dipublikasikan. Namun jika ia bersikeras pada apa yang disebut al-Ma'mun sebagai politeisme, ketidakpercayaan, dan inovasi dengan menyangkal penciptaan Al-Qur'an, ia harus dipenggal. Ini adalah putusan al-Ma'mun sebagaimana diceritakan oleh sumber, bukan keputusan museum. {cite:tarikh-khulafa-minhaj-1434 p.491}
+## In the Mihna
+He was among those whom Ishaq ibn Ibrahim tested in [[event/mihna-of-the-quran|the Mihna over the Qur'an]]. He refused to say anything about the Qur'an except that it is the speech of God. Al-Suyuti relates the answer of [[person/abd-allah-al-mamun|al-Ma'mun]] about his case: that he should be summoned, and if he repented his case would be publicised, but if he persisted in what al-Ma'mun called polytheism, unbelief and heresy by his denial of the createdness of the Qur'an, his neck should be struck. This is the judgement of al-Ma'mun as the source relates it, not the judgement of the museum. {cite:tarikh-khulafa-minhaj-1434 p.491}

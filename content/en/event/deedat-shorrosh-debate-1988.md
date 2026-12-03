@@ -2,18 +2,17 @@
 id: event/deedat-shorrosh-debate-1988
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/deedat-shorrosh-debate-1988.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-"Al-Qur'an atau Injil: Mana Firman Tuhan?" — Birmingham 1988; pertemuan kedua antara Deedat dan Shoroush. {cite:answering-islam-debates-index}
+## Summary
+'The Qur'an or the Bible: Which is God's Word?' — Birmingham 1988; the second Deedat–Shorrosh encounter. {cite:answering-islam-debates-index}
 
-## Garis Debat
-Kali ini, perdebatan berlangsung pada kedua kitab tersebut bersama-sama: otoritas Al-Qur'an yang dilestarikan versus otoritas dua perjanjian, sehingga menjadi model acuan untuk debat 'kitab demi kitab' dalam panggilan modern.
+## The line of the debate
+This time the debate ran on both books at once: the case for the preserved Qur'an against the case for the two Testaments — the reference model for 'book against book' disputation in modern da'wah.
 
 ## The exchange — what each side said
-- **Didat**: Al-Qur'an saja terbukti memiliki rantai ilahi yang terjaga — menghafal teks dengan frekuensi terus-menerus dan pembacaan jutaan orang secara terus-menerus, serta mengkritik beberapa salinan Alkitab Suci.
-- **Shorosh**: Ia membela dua perjanjian dan menantang Al-Qur'an — sumber, susunan, dan sejarahnya seperti yang diyakini oleh para pembela Kristen.
-- **Deedat (Tanggapan)**: Membalikkan kriteria atas kriteria: Jika argumen adalah untuk menghafal dan benar, maka Al-Qur'an memenuhi syarat; dan Al-Qur'an menjawab kritik Al-Qur'an menggunakan metodologi tekstual yang sama.
-- **Shoroush (Tanggapan)**: Ia berpegang pada keandalan Perjanjian Baru dan menyampaikan kritik biasa terhadap Al-Qur'an dari sumber dan sejarah.
-- **Bab**: "Buku demi Buku" menjadi judul generasi — catatan silang dan rekaman adalah referensi terluas dalam literatur komparatif. {cite:answering-islam-debates-index}
+- **Deedat**: the Qur'an alone has a secured divine chain — textually preserved by mass transmission and a continuous recited practice — and he attacked the Bible's multiple versions.
+- **Shorrosh**: defended the two Testaments and attacked the Qur'an — its sources, arrangement and history, as Christian apologists frame it.
+- **Deedat (rebuttal)**: turned the criterion on the criterion: if the test is preservation and integrity, the Qur'an meets it better; and he answered the Qur'an objections on the same textual method.
+- **Shorrosh (rebuttal)**: held to New Testament reliability and put his usual objections to the Qur'an's sources and history.
+- **The verdict**: 'book against book' became the generation's title — the two booklets and recordings the widest reference in comparative polemics. {cite:answering-islam-debates-index}

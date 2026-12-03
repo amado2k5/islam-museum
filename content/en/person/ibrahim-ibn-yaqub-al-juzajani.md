@@ -2,11 +2,10 @@
 id: person/ibrahim-ibn-yaqub-al-juzajani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-yaqub-al-juzajani.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Ibrahim ibn Ya'qub ibn Ishaq al-Sa'di al-Jazjani, Abu Ishaq, adalah seorang ulama hadis Suriah dan salah satu narator, penulis, serta penyampai yang dapat diandalkan. Ia diangkat ke Jawzjan, di wilayah Balkh, Khorasan, tempat ia lahir {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. Ia melakukan perjalanan ke Mekah, lalu Basra, lalu Ramla, tinggal di masing-masing tempat tersebut, dan menetap di Damaskus, tempat ia tinggal hingga wafat {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. Sarjana tersebut mengumumkan kematiannya pada tahun 259 H, yaitu 873 M, bukan pada tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}.
+Ibrahim ibn Ya'qub ibn Ishaq al-Sa'di al-Juzajani, Abu Ishaq, was the hadith scholar of Syria and one of the memorisers, authors and transmitters counted reliable. His nisba is to Juzjan, in the districts of Balkh in Khurasan, where he was born {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. He travelled to Mecca, then Basra, then Ramla, staying a while in each, and settled in Damascus, where he lived until his death {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. Al-A'lam gives his death as 259 AH, that is 873 CE, and no birth year {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}.
 
-## Karya-karyanya
-Ia memiliki buku tentang kritik dan ketergantungan (Luka dan Kesetaraan) serta buku tentang narator lemah (Al-Du'afa). {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. Al-Zarqali menceritakan bahwa Ibn Kathir mengatakan bahwa ia memiliki karya-karya termasuk "Terjemahan, filsafat yang melimpah, dan banyak al-Fawid" (kata-kata tercetak dalam entri). {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}.
+## His works
+He has a book on criticism and accreditation (al-jarh wa'l-ta'dil) and a book on the weak narrators (al-du'afa') {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}. Al-Zirikli reports that Ibn Kathir said he has works, among them «al-Mutarjam fihi ulum ghazira wa-fawa'id kathira» (words as printed in the entry) {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 81}.

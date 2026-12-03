@@ -2,32 +2,31 @@
 id: person/mahmoud-al-shahat-anwar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmoud-al-shahat-anwar.md}
+translators: []
 ---
 
-# Mahmoud El-Shahat Anwar
+# Mahmoud al-Shahat Anwar
 
 ## Summary
 
-Mahmoud El-Shahat Mohamed Anwar, yang dikenal sebagai Sheikh Mahmoud El-Shahat (lahir 10 September 1984), adalah seorang pembaca Al-Qur'an generasi baru Mesir dan putra dari pembaca El-Shahat Mohamed Anwar. {cite:wikipedia-mahmoud-al-shahat-anwar-ar} {cite:wikidata-mahmoud-al-shahat-anwar}
+Mahmoud al-Shahat Muhammad Anwar, known as Shaykh Mahmoud al-Shahat (born 10 September 1984), is an Egyptian Qur'an reciter of the younger generation and the son of the reciter al-Shahat Muhammad Anwar. {cite:wikipedia-mahmoud-al-shahat-anwar-ar} {cite:wikidata-mahmoud-al-shahat-anwar}
 
-## Asal Usul
+## Early life
 
-Ia lahir di desa Kafr Al-Wazir di distrik Mit Ghamr, Gubernur Dadahlia. Ia menghafal Al-Quran di bawah bimbingan ayahnya, Sheikh Al-Shahat Anwar, dan menyelesaikannya pada usia dua belas tahun. Saudaranya, Anwar Al-Shahat Anwar, juga seorang pembaca Al-Qur'an. {cite:wikipedia-mahmoud-al-shahat-anwar-ar} {cite:wikidata-mahmoud-al-shahat-anwar}
+He was born at Kafr al-Wazir in the Mit Ghamr district of Dakahlia and memorised the Qur'an under his father, finishing at twelve; his brother Anwar al-Shahat Anwar is also a reciter. {cite:wikipedia-mahmoud-al-shahat-anwar-ar} {cite:wikidata-mahmoud-al-shahat-anwar}
 
 ## Career
 
-Ia meraih juara pertama dalam kompetisi Al-Qur'an internasional yang diadakan di Mesir dan membacakan di stasiun radio Al-Qur'an di London. Dalam wawancara yang dikutip oleh Sada El-Balad (Maret 2018) ia mengatakan bahwa ia merekam Al-Quran dengan suaranya sendiri dan menerbitkannya di mana-mana secara gratis. {cite:wikipedia-mahmoud-al-shahat-anwar-ar}
+He took first place at an international Qur'an competition held in Egypt and has recited on a Qur'an radio station in London. In an interview the article cites from Sada El Balad (March 2018) he says he records the Qur'an in his own voice and publishes it everywhere free of charge. {cite:wikipedia-mahmoud-al-shahat-anwar-ar}
 
-Koran-koran yang menjadi dasar artikel tersebut menyebutkan bahwa ia menjadi tamu di program "90 Minutes" pada Januari 2018, dan surat kabar Al-Watan menggambarkannya pada tahun 2017 sebagai mengembalikan kemegahan "Lima Yang Agung" di antara pembaca negara pembacaan Mesir; ini adalah deskripsi surat kabar tersebut, bukan penilaian museum. {cite:wikipedia-mahmoud-al-shahat-anwar-ar}
+The papers the article relies on report his appearance on the talk show '90 Minutes' in January 2018, and El Watan wrote in 2017 that he was reviving the glory of the 'great five' of Egyptian recitation — the papers' description, not the museum's. {cite:wikipedia-mahmoud-al-shahat-anwar-ar}
 
 ## Footprint
 
-Ia memiliki artikel dalam tujuh edisi Wikipedia menurut Wikidata per 6 November 2026: Arab, Mesir, Persia, Hussain, Melayu, Punjabi Barat, dan Urdu. {cite:wikidata-mahmoud-al-shahat-anwar}
+Wikidata listed articles on him in seven Wikipedia editions on 6 November 2026: Arabic, Egyptian Arabic, Persian, Hausa, Malay, Western Punjabi and Urdu. {cite:wikidata-mahmoud-al-shahat-anwar}
 
-## Referensi
+## References
 
-- Artikel Wikipedia Arab, ditinjau 10 September 2026. {cite:wikipedia-mahmoud-al-shahat-anwar-ar}
+- Arabic Wikipedia article, revision of 10 September 2026. {cite:wikipedia-mahmoud-al-shahat-anwar-ar}
 
-- Elemen Wikidata Q56697729. {cite:wikidata-mahmoud-al-shahat-anwar}
+- Wikidata item Q56697729. {cite:wikidata-mahmoud-al-shahat-anwar}

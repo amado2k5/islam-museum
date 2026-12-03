@@ -2,15 +2,14 @@
 id: event/bukhara-settlers-basra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/bukhara-settlers-basra.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Balduri menceritakan bahwa sekelompok penduduk Bukhara menetap di [[place/basra|Basra]] Pada masa Ubayd Allah ibn Ziyad. {cite:futuh-buldan-maarif-1407}
+al-Baladhuri relates that a group of the people of Bukhara were settled in [[place/basra|Basra]] in the time of Ubayd Allah ibn Ziyad. {cite:futuh-buldan-maarif-1407}
 
 ## The account
-Ubayd Allah ibn Ziyad telah menangkap banyak orang Bukhara. Dikatakan juga bahwa mereka menetap di bawah pemerintahannya, dan dikatakan bahwa ia mengundang mereka untuk bepergian dengan aman dan membayar pajak kuda, sehingga mereka menetap dan terkesan dengan hal ini. Ia menempatkan mereka di Basra. {cite:futuh-buldan-maarif-1407}
+Ubayd Allah ibn Ziyad had taken captive a multitude of the people of Bukhara. It is also said that they came down under his judgement, and it is said that he called them to safe-conduct and to the poll-tax (fariḍa), and they came down and liked it. He settled them in Basra. {cite:futuh-buldan-maarif-1407}
 
-Ketika al-Hajjaj membangun kota Wasit, banyak dari mereka dipindahkan ke sana. Al-Baldhuri menyebutkan bahwa di antara keturunan mereka terdapat sebuah kelompok, di antaranya Khalid al-Shatir, yang dikenal sebagai Ibn Marqali. {cite:futuh-buldan-maarif-1407}
+When al-Hajjaj built the city of Wasit, he moved many of them there. al-Baladhuri mentions that among their descendants there is a group, including Khalid al-Shatir, known as Ibn Mariqli. {cite:futuh-buldan-maarif-1407}
 
-Ketiga laporan tersebut menyajikan alasan pemukiman mereka seperti yang muncul, tanpa pilih kasih.
+The three reports on the cause of their settlement are given as they appear, without preference.

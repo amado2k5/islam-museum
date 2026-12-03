@@ -2,12 +2,11 @@
 id: concept/alamat-al-subat-min-al-bard-al-sadhij
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/alamat-al-subat-min-al-bard-al-sadhij.md}
+translators: [ai]
 ---
 
-## Tag
-Ketika koma disebabkan oleh flu ringan dari luar, tandanya adalah terjadi setelah flu parah mengenai kepala dari luar, atau flu di dalam tubuh dan otak; tidak ada kemerahan di wajah atau kelopak mata, warnanya cenderung hijau, dan denyut nadi meluas secara tidak teratur hingga keras {cite:canon-ibn-sina-print-v2 p.91}
+## Signs
+When the coma is from simple cold from outside, its sign is that it follows a severe cold that strikes the head from outside, or a cold inside the body and the brain; no flush is found in the face or the eyelids, the colour leans to green, and the pulse is stretched to hardness with great irregularity {cite:canon-ibn-sina-print-v2 p.91}
 
-## Ekspektasi
-Semua jenis koma yang berasal dari dingin di otak, atau dari minuman yang diminum, diikuti oleh korupsi ingatan dan pemikiran {cite:canon-ibn-sina-print-v2 p.92} Beberapa orang mengatakan bahwa koma dingin sederhana lebih ringan daripada koma basah; ini tidak benar, karena bisa sangat kuat {cite:canon-ibn-sina-print-v2 p.92}
+## Outlook
+All kinds of coma that come from cold in the substance of the brain, or from a drink taken, are followed by corruption in memory and thought {cite:canon-ibn-sina-print-v2 p.92} Some have said that the coma of simple cold is lighter than the coma of moist matter; that is not a sound saying, for it may be very strong {cite:canon-ibn-sina-print-v2 p.92}

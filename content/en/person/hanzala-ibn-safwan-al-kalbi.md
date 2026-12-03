@@ -2,14 +2,13 @@
 id: person/hanzala-ibn-safwan-al-kalbi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hanzala-ibn-safwan-al-kalbi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Hanzala bin Safwan Al-Kalbi, saudara [[person/bishr-ibn-safwan-al-kalbi|Bishr bin Safwan]], yang memerintah Afrika, seperti yang disebutkan Beldouri. {cite:futuh-buldan-maarif-1407}.
+Hanzala ibn Safwan al-Kalbi, brother of [[person/bishr-ibn-safwan-al-kalbi|Bishr ibn Safwan]], who governed Ifriqiya, as al-Baladhuri mentions. {cite:futuh-buldan-maarif-1407}.
 
-## Pemerintahan Ifriqiya
-Al-Baldhuri percaya ia diangkat menjadi gubernur Ifriqiya setelah Kulthum ibn I'd, melawan Kharijites, dan meninggal di sana saat masih menjadi penguasa. Dalam salah satu manuskrip, ia disebut "Abu Bishr" dan bukan "Saudara Bishr." Abd al-Rahman ibn Habib al-Fihri meninggalkannya ketika ia memberontak melawan al-Walid ibn Yazid, dan hal ini terkait dengan narasi [[event/abd-al-rahman-ibn-habib-rule|Pemerintahan Abd al-Rahman ibn Habib]]. {cite:futuh-buldan-maarif-1407}.
+## Governorship of Ifriqiya
+Al-Baladhuri holds that he was appointed over Ifriqiya after Kulthum ibn Iyad, fought the Kharijites, and died there while still governor. In one copy he is "Abu Bishr" and not "brother of Bishr". Abd al-Rahman ibn Habib al-Fihri left him when he rebelled against al-Walid ibn Yazid, and this is connected to the account of [[event/abd-al-rahman-ibn-habib-rule|the rule of Abd al-Rahman ibn Habib]]. {cite:futuh-buldan-maarif-1407}.
 
-Al-Sulbi menambahkan dalam "Negara Umayyah" bahwa Hisham mengembalikannya untuk memimpin Mesir untuk kedua kalinya pada tahun 119 H, lalu mengirimnya ke Ifriqiya pada tahun 124 H setelah pembunuhan Kulthum ibn Iyad al-Qushayri. {cite:salabi-umayyad-state-2020 p.485}.
+Al-Salabi's "The Umayyad State" adds that Hisham restored him to the command of Egypt for a second time in 119 AH, then sent him to Ifriqiya in 124 AH after the killing of Kulthum ibn Iyad al-Qushayri. {cite:salabi-umayyad-state-2020 p.485}.

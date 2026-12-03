@@ -1,12 +1,12 @@
 ---
 id: place/velez-malaga
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/velez-malaga.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/place/velez-malaga.md}
 ---
 ## Overview
-Velez-Malaga, atau Balash Malaga, adalah salah satu kota yang terletak di sebelah timur [[place/malaga|Malaga]]. Ia menanggapi panggilan tahanan Sultan Abu Abdullah, yang menyatakan perdamaian di sana. {cite:nafh-tib-maqqari p.520}
+Vélez-Malaga, or Balash Malaqa, is one of the cities located to the east of [[place/malaga|Malaga]]. She responded to the call of the captive sultan Abu Abd Allah, and peace was proclaimed there. {cite:nafh-tib-maqqari p.520}
 
-## Kursi terakhir
-Al-Maqri menyebutkan bahwa Sayyid dari Kastilia mengepung Malaga melalui darat dan laut pada tanggal kedua Rabi' pada tahun 892 H. Pasukan bantuan telah dikalahkan bahkan sebelum pertempuran dimulai, ketika ia mengetahui tentang Pemberontakan Granada. Penduduk mundur dengan selamat pada hari Jumat, 10 Jumada al-Awwal, dan menaklukkan wilayah di timur Málaga serta benteng Qamarish. {cite:nafh-tib-maqqari p.523}
+## The last seat
+Al-Maqqari reports that the lord of Castile besieged Malaga by land and sea on the second Rabi' of the year 892 AH. The relief army was defeated even before the battle began, upon learning of the Granada revolt. The population withdrew under safe-conduct on Friday, 10 Jumada I, and the lands east of Malaga as well as the fortress of Qamarish obeyed. {cite:nafh-tib-maqqari p.523}

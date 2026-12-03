@@ -1,12 +1,12 @@
 ---
 id: screen/ismi-khan-2010
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/ismi-khan-2010.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/screen/ismi-khan-2010.md}
 ---
 ## Overview
-"Namaku adalah Khan" adalah film tentang kehidupan Islam kontemporer, dirilis pada tahun 2010, diproduksi di India dan Amerika Serikat, serta disutradarai oleh [[person/karan-johar|Karan Johar]]. Di antara para pemain paling menonjol di dalamnya [[person/shah-rukh-khan|Shah Rukh Khan]], [[person/kajol|Kajol]], [[person/jennifer-echols|Tidak ada apa-apa]], [[person/jimmy-shergill|Tidak ada apa-apa]] و [[person/tanay-chheda|Tidak ada apa-apa]]. Film yang disutradarai oleh Karan Johar dan dibintangi Shah Rukh Khan menceritakan kisah seorang Muslim India dengan sindrom Asperger yang menyeberangi Amerika untuk mengatakan kepada presiden setelah 11 September: "Nama saya Khan, dan saya bukan teroris." {cite:wikidata} {cite:imdb}
+"My Name Is Khan" is a film about contemporary Muslim life, released in 2010, produced in India and the United States, directed by [[person/karan-johar|Karan Johar]]. Among its main players are [[person/shah-rukh-khan|Shah Rukh Khan]], [[person/kajol|Kajol]], [[person/jennifer-echols|None]], [[person/jimmy-shergill|None]] and [[person/tanay-chheda|None]]. A film by Karan Johar starring Shah Rukh Khan, which tells the story of an Indian Muslim with Asperger's who crosses America to tell the president, after September 11, "My name is Khan and I am not a terrorist." {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Karya ini tercantum dalam indeks ruang proyeksi beserta data dan tautan eksternalnya.
+The work is listed in the projection room index with its data and external links.

@@ -2,43 +2,39 @@
 id: concept/tatayyub-perfuming
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tatayyub-perfuming.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Parfum adalah parfum, sedangkan parfum adalah aroma yang menyenangkan, seperti musk, kamper, atau mawar. Makna aslinya adalah 'saniyyah'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5337}
+## Overview
+Tatayyub is perfuming oneself; perfume is what has a pleasant smell, such as musk, camphor and rose. The rule is a sunna. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5337}
 
-## Kebaikan dan jenisnya
-Tayyib terdiri dari dua jenis: maskulin, yang menyembunyikan jejaknya dan mengungkapkan aromanya, seperti dangkal, mawar, dan melati; dan feminin, yang menunjukkan warna dan jejaknya, seperti musk, kamper, dan saffron. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5337}
+## Kinds of perfume
+Perfume is of two kinds: the masculine, whose scent lasts and whose colour does not show, such as flowers, roses and jasmine, and the feminine, whose colour and trace show, such as musk, camphor and saffron. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5337}
 
-## Parfum di non-Ihram
-Disarankan bagi pria dan wanita untuk mengharumkan diri mereka sendiri, berdasarkan hadits: "Wanita dan parfum adalah yang saya sukai dari kehidupan duniawi kalian." Dianjurkan untuk pria di dalam dan di luar rumahnya selama aromanya terlihat dan menyembunyikan warnanya. Dianjurkan untuk wanita di luar rumah dengan apa yang menyembunyikan aromanya, karena dilarang mengharum di luar rumah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5338}
+## Perfuming outside the pilgrimage garb
+It is a sunna for men and women, on the hadith «perfume and women have been made dear to me». A man is recommended to perfume himself inside and outside the house with what shows its scent but not its colour; a woman outside her house with what hides its scent, since she is forbidden to be scented outside it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5338}
 
-## Jumat dan Idul Fitri
-Disarankan untuk mengorek aroma untuk salat Jumat tanpa perselisihan, berdasarkan hadits: "Siapa pun di antara kalian yang datang ke shalat Jumat harus melakukan ghusl; jika baik, biarkan dia menyentuhnya." Disarankan bagi seorang pria sebelum keluar untuk shalat Idul Fitri untuk mengoleskan parfum dengan aroma yang bukan warna, tetapi wanita pergi tanpa parfum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5339}
+## Friday and the festivals
+Perfuming for the Friday prayer is recommended by agreement, on the hadith «whoever comes to the Friday prayer should wash, and if he has perfume let him use it». A man is recommended, before going out to the festival prayer, to perfume himself with scent but no colour; a woman goes out unperfumed. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5339}
 
-## Orang yang berpuasa dan yang menyendiri
-Menurut Hanafi, orang yang berpuasa diperbolehkan menggunakan parfum, tetapi menurut Malikis tidak disukai bagi orang yang tidak berada di i'tikaf. Menurut Shafi'i, disarankan untuk berhenti mencium bau basil di siang hari, dan menurut Hanbali, tidak suka mencium bau yang ditakuti menarik jiwa ke tenggorokan. Menurut mayoritas ahli hukum, diperbolehkan bagi seseorang yang menjalankan i'tikaf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5339} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5340}
+## The fasting and the one in seclusion
+The Hanafis allow the fasting person to perfume himself; the Malikis dislike it for a fasting person who is not in seclusion; the Shafiis recommend leaving off smelling sweet flowers by day; the Hanbalis dislike smelling what may draw the breath into the throat. Most jurists permit the one in seclusion to perfume himself. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5339} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5340}
 
-## Parfum di Ihram
-Secara bulat dilarang mengoleskan parfum selama Ihram pada tubuh atau pakaian, dan disarankan untuk mengoleskan parfum sebelum masuk menurut mayoritas, dan Malik tidak menyukainya. Dan hadits Aisha tentang Nabi parfum sebelum masuk Ihram dan tentang parfum saat keluar saat Ihram berada di Ihram. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5340}
+## Perfume in the pilgrimage garb
+Perfuming during the state of consecration is forbidden in body or garment by agreement; before entering it, most jurists recommend it, and Malik disliked it. Aisha reports that she perfumed the Prophet before his consecration and saw the shine of the perfume on his head while he was in it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5340}
 
-## Gaun beraroma dan tebusan
-Menurut pandangan paling benar, Hanafi tidak mengizinkan mengenakan pakaian Ihram beraroma, sementara Malik mewajibkan melepas parfum sebelum masuk ke Ihram, dan fidya wajib dengan mengoleskan parfum setelah Ihram, serupa dengan mencukur dalam ayat 'Jadi siapa di antara kalian sakit atau mengalami cedera di kepala,' dan hadis Ka'b ibn 'Ujrah. Hanafi membedakan antara mengharumkan seluruh anggota tubuh dengan seekor domba di atasnya, dan kurang dari satu anggota tubuh, jadi amal adalah setengah sa' gandum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5341} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5342} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5343}
+## The perfumed garment and the redemption
+The Hanafis in the sounder view do not allow the garb of consecration to be perfumed, and the Malikis require the removal of perfume before consecration. Perfuming after consecration requires a redemption, by analogy with shaving, whose ruling is in the Qur'an and in the hadith of Kab ibn Ujra. The Hanafis distinguish: perfuming a whole limb requires a sheep, less than a limb requires a half sa of wheat in charity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5341} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5342} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5343}
 
-## Aroma parfum dan tanaman untuk Muharram
-Menurut Hanafi dan Shafi'i, orang yang dilarang tidak suka mencium aroma parfum, sedangkan menurut Maliki, tidak suka mencium bau baik bentuk pria maupun wanita tanpa menyentuhnya. Menurut Hanbali, dilarang dengan sengaja mencium aroma parfum seperti musk, kamper, dan mawar, dan dalam kasus ini, ada fidya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5344}
-Tanaman ada tiga jenis: yang tidak tumbuh untuk parfum dan tidak diambil darinya, seperti wormwood, qaisum, buah, henna, dan saffar, sehingga diperbolehkan mencium tanpa kompensasi; dan yang tumbuh untuk parfum dan tidak diambil darinya, seperti basil Persia dan narcissus, yang memiliki dua sisi; apa yang tumbuh untuk parfum dan dibuat darinya, seperti mawar, violet, dan tanaman dermawan, dalam hal ini ada fidya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5344} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5345}
-Menyentuh dan menempelkan: Apa pun yang menempel pada tubuh, seperti ghaliyya, air mawar, dan musk bubuk, yang mengandung fidya; dan yang tidak menempel, seperti musk bubuk, kamper, dan amber, tidak ada kompensasi jika disentuh; dan mencium oud bukanlah fidya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5345}
 
-## Orang baik hati lupa atau tidak tahu apa-apa
-Menurut Shafi'i dan Hanbali, menurut pandangan yang terkenal, tidak ada kompensasi untuk pelupa, karena prinsip umum "Sesungguhnya, Allah telah meletakkan kesalahan dan kelupaan ke atas bangsaku," dan mandi ritual ditunda setelah waktu tertentu, sehingga fidya wajib menurut Hanbali. Menurut Hanafi dan Maliki, yang merupakan riwayat kedua dari Ahmad, darah wajib bagi seorang peziarah dewasa, meskipun dia lupa, jika dia membersihkan seluruh anggota tubuh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5345}
 
-## The Cut
-Wanita yang bercerai dilarang tiga kali menurut Hanafi karena ihdad adalah kewajiban baginya, yang merupakan pendapat para Shafi'i dan Hanbali. Menurut Maliki, parfum hanya dilarang bagi suami yang telah meninggal atau yang setara dengannya. Pendapat lain dari para Shafi'i dan Hanbal adalah bahwa itu tidak dilarang, karena ihdad tidak wajib bagi wanita yang bercerai tanpa dapat dibatalkan. Hanafi menambahkan bahwa wanita yang bercerai adalah wanita yang bercerai dan harus meninggalkan parfum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5345} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5346}
+## Smelling perfume and plants by the pilgrim
+The Hanafis and Shafiis dislike the pilgrim's smelling of perfume; the Malikis dislike smelling its male and female kinds but not touching it; the Hanbalis forbid deliberate smelling of musk, camphor and rose, with a redemption. Plants are of three kinds: those neither grown for scent nor made into perfume, which may be smelt without redemption; those grown for scent but not made into perfume, with two views; and those grown and made into perfume, such as rose and violet, with redemption. Touching or stains: what clings to the body, such as ground musk, rose water and perfume oils, carries a redemption; what does not, such as whole musk, camphor and ambergris, does not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5344} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5345}
 
-## Rujukan
-Kemudian dimulai entri "Terbang" (hlm.5346). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5346}
+## Perfuming in forgetfulness or ignorance
+The Shafiis and the more known Hanbali view hold no redemption for the forgetful, on the hadith that God lifts from this community error and forgetting. The Hanafis and Malikis, and a second Hanbali view, require a sheep if a whole limb is perfumed, even by a forgetful adult. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5345}
 
-## In the Encyclopedia of Islamic Content
-'Tabqa' mendefinisikan 'tayib' sebagai parfum dan apa pun yang memiliki aroma yang menyenangkan dan menyenangkan. Ia membaginya menjadi maskulin adalah yang menyembunyikan efeknya dan aromanya terlihat, seperti angin, mawar, dan melati, dan feminin adalah yang menunjukkan warna dan efeknya serta sangat terkait dengan apa yang sangat melekat padanya, seperti musk, kamper, dan saffron. Dan ingat bahwa asal-usul kata ini menunjukkan kebalikan dari 'jahat' {cite:islamenc 105/1677}.
+## The divorced woman
+The Hanafis forbid a woman divorced irrevocably three times to perfume, since she must mourn. The Malikis forbid perfume only to a widow and her like. The Shafiis and Hanbalis in the other view do not forbid it, since the mourning is due only to a widow. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5345} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5346}
+
+## Reference
+The entry continues into «tatayyur» on p.5346.

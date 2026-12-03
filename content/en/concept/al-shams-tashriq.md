@@ -2,8 +2,7 @@
 id: concept/al-shams-tashriq
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-shams-tashriq.md}
+translators: [Devin (SWE-2 Flash), draft translation]
 ---
-## Ringkasan
-Terbitnya matahari dari barat adalah salah satu tanda utama Jam yang disebutkan oleh Nabi dalam dua Sahih: Ketika matahari muncul, tidak ada yang tersisa dari dunia kecuali apa yang terjadi sesaat sebelum terbitnya, yang merupakan tanda dekatnya Jam, bukan dengan mengorbankan dunia. Al-Qur'an menyebutkan langit, bumi, dan tanda-tanda Jam lainnya di berbagai tempat, dan para ulama sepakat dalam teks bahwa terbitnya matahari dari barat adalah salah satu tanda Jam yang mendahuluinya. Beberapa ulama mengatakan bahwa terbitnya matahari dari barat tidak terjadi di dunia ini seperti kita berada di dalamnya, melainkan di akhirat. Dari teks-teks tampak bahwa matahari ada di dunia ini sebelum Jam. {cite:tanzil-quran} {cite:sahih-muslim} {cite:sunan-abi-dawud}
+## Summary
+The sun rising from the west is a major sign of the Hour that no Muslim can miss: God mentions in Surat al-Anbiya the coming of the smoke and other portents, and the sound hadith state that the sun will rise from the west among the greatest signs, after which little of the world remains. Some scholars hold it occurs in the Hereafter rather than this world, but the apparent meaning of the texts places it in this world before the Hour.

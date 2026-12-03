@@ -2,14 +2,14 @@
 id: work/naqd-al-nass-ali-harb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/naqd-al-nass-ali-harb.md}
+translators: ["Devin, translation from the Arabic, run ulama-books210-art5c"]
+status: { review: published }
+provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art5c", source: "content/ar/work/naqd-al-nass-ali-harb.md" }
 ---
-## Ringkasan
+## Summary
 
-*Kritik Teks* adalah buku karya pemikir Lebanon Ali Harb, dan merupakan bagian pertama dari seri *Teks dan Kebenaran*. Edisi pertamanya diterbitkan pada tahun 1993 melalui Arab Turkifi Center di Beirut dan Casablanca. {cite:archive-org-naqd-al-nass-ali-harb-1993}
+*Naqd al-Nass* (Critique of the Text) is a book by the Lebanese thinker Ali Harb, the first part of his series *al-Nass wa-l-Haqiqa* (The Text and the Truth). Its first edition was published in 1993 by al-Markaz al-Thaqafi al-Arabi in Beirut and Casablanca. {cite:archive-org-naqd-al-nass-ali-harb-1993}
 
 ## Publication and editions
 
-Pendahuluannya berjudul "Dari Kritik Akal ke Kritik Teks." Buku ini terdiri dari esai-esai di mana Harb membaca teks-teks pemikir Arab kontemporer: Hassan Hanafi, Muhammad Arkoun, Muhammad Abd al-Jabri, Sadiq Jalal al-Azm, al-Sadiq al-Nihoum, Muhammad Imara, dan Nasr Hamed Abu Zaid. Satu bab membandingkan bagaimana Arkoun dan al-Jabri menangani teks filsafat, sementara bab-bab berikutnya membahas kritik Kantian dan pertanyaan tentang apa itu filsafat. {cite:archive-org-naqd-al-nass-ali-harb-1993}
+Its introduction is titled 'From the critique of reason to the critique of the text'. The book is made up of essays in which Harb reads the texts of contemporary Arab thinkers: Hassan Hanafi, Mohammed Arkoun, Mohammed Abed al-Jabri, Sadiq Jalal al-Azm, al-Sadiq al-Nayhum, Muhammad Imara and Nasr Hamid Abu Zayd. One chapter compares how Arkoun and al-Jabri handle the philosophical text, and later chapters treat Kantian critique and the question of what philosophy is. {cite:archive-org-naqd-al-nass-ali-harb-1993}

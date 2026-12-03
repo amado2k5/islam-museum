@@ -2,11 +2,10 @@
 id: event/al-hadi-reaches-najran-at-al-hisn-and-muhammad-ibn-ubaydallah-meets-him-at-al-kathib-294
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-reaches-najran-at-al-hisn-and-muhammad-ibn-ubaydallah-meets-him-at-al-kathib-294.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Hadi tiba di Najran dan menetap di Al-Hasan; Muhammad ibn Ubaydullah menemuinya di Al-Katib, dan tidak ada Banu Al-Harith yang tinggal bersamanya.
+Al-Hadi reached Najran and alighted at al-Hisn; Muhammad ibn Ubaydallah met him at al-Kathib, and none of Banu al-Harith remained with him.
 
 ## Detail
-Al-Hadi tiba di Najran tujuh hari sebelum akhir Rajab dan berkemah di tempat bernama Al-Hisn. Pada hari kedua kedatangannya, para pendukungnya—Shakir, Thaqif, Da'wah, dan Al-Ahlaf—berkumpul kepadanya, dan ia berbaris bersama mereka dan pasukannya ke tempat bernama Al-Kateeb. Di sana, Muhammad bin Ubaydullah menemuinya, bersama putra-putranya, sahabat-sahabatnya, dan orang-orang Banu Abd al-Madan. Tidak ada satu pun Banu Al-Harith yang tinggal bersamanya: mereka takut saat tiba, bersembunyi, dan tidak suka bertemu Al-Hadi. Tanggal kedatangan berasal dari tanggal 23 Rajab; pertemuan berlangsung keesokan harinya, sekitar 25 Rajab, yang diambil dari teks tersebut.
+Al-Hadi reached Najran seven days before the end of Rajab and alighted at a place called al-Hisn. On the second day after his arrival his supporters from Shakir, Thaqif, Wada'a and the Ahlaf gathered to him, and he marched with them and his troops to a place called al-Kathib. There Muhammad ibn Ubaydallah met him, with his sons, companions and men of Banu Abd al-Madan. None of Banu al-Harith remained with him: they had been afraid on arrival, had hidden themselves, and disliked meeting al-Hadi. The arrival is dated to 23 Rajab; the meeting on the second day after it, about 25 Rajab, is derived from the text.

@@ -2,25 +2,25 @@
 id: person/ali-khamenei
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ali-khamenei.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-khamenei.md}
 ---
 # Ali Khamenei
 
-Ali Khamenei (19 avril 1939 – 28 février 2026) était un religieux chiite iranien et homme politique qui a été président de l'Iran de 1981 à 1989 et son deuxième dirigeant suprême de 1989 jusqu'à son assassinat en 2026, le mandat le plus long d'un leader suprême. {cite:wikipedia-khamenei-en} {cite:wikipedia-khamenei-ur}
+Ali Khamenei (19 avril 1939 – 28 février 2026) était un religieux et homme politique chiite iranien, président de l'Iran de 1981 à 1989, puis deuxième Guide suprême de 1989 jusqu'à son assassinat en 2026. Il est le Guide suprême ayant servi le plus longtemps. {cite:wikipedia-khamenei-en} {cite:wikipedia-khamenei-ar}
 
-## Jeunesse et études
-Né à Mashhad dans la famille Khamenei, d'ascendance azerbaïdjanaise et persane, il y étudia dans une hawza avant de s'installer à Qom en 1958, où il suivit les cours de Ruhollah Khomeini. Sa date de naissance est contestée : l'article anglais et Wikidata indiquent le 19 avril 1939, tandis que l'article persan indique que son certificat d'identité indique le 16 juillet 1939 et qu'il avait lui-même la date correcte en avril de cette année-là. Il s'est impliqué dans l'opposition à Mohammad Reza Pahlavi, a été arrêté six fois et exilé pendant trois ans par le gouvernement Pahlavi ; une tentative d'assassinat après la révolution a paralysé son bras droit. {cite:wikipedia-khamenei-en} {cite:wikipedia-khamenei-fa}
+## Enfance et éducation
+Il est né à Mashhad dans des familles de Khamenei originaires d'Azerbaïdjan et de Perse, a étudié sous leur direction, puis s'est installé à Qom en 1958 et a suivi les études de Ruhollah Khomeini. Sa date de naissance fait l'objet de débats : les articles en anglais et Wikidata indiquent le 19 avril 1939, tandis que les articles persans mentionnent son acte de naissance au 24 Tir 1318 H, correspondant au 16 juillet 1939, et il estime que la date correcte est avril de la même année. Il a participé à l'opposition contre Mohammad Reza Pahlavi, a été arrêté six fois et exilé pendant trois ans, et a subi une paralysie du bras droit lors d'une tentative d'assassinat après la révolution. {cite:wikipedia-khamenei-en} {cite:wikipedia-khamenei-fa}
 
-## Présidence et leadership suprême
-Khamenei fut président de l'Iran de 1981 à 1989. À la mort de Khomeini en 1989, il fut choisi comme dirigeant suprême, bien que, comme le note l'article anglais, il n'était pas alors un marja' — une autorité cléricale supérieure du chiisme duodécien — comme l'exigeait la constitution iranienne ; cette exigence fut ajustée et sa position confirmée. Sa politique étrangère était centrée sur l'islamisme chiite et l'exportation de la Révolution islamique. {cite:wikipedia-khamenei-en}
+## Présidence et leadership
+Il a été président de l'Iran de 1981 à 1989. Après la mort de Khomeini en 1989, il a été élu Guide suprême, bien qu'à cette époque il ne fût pas une autorité religieuse — et l'autorité religieuse est la plus haute autorité religieuse parmi les Douze Chiites — comme indiqué dans le texte anglais, il modifia donc les clauses constitutionnelles et établit sa position. Sa politique étrangère reposait sur l'islamisme chiite et l'exportation de la Révolution islamique. {cite:wikipedia-khamenei-en}
 
-## Décès
-Il a été assassiné le 28 février 2026, tué par des frappes aériennes israéliennes pendant la guerre d'Iran en 2026 ; le début de l'article arabe mentionne également son assassinat à cette date dans cette guerre, et l'infobox de l'article persan met fin à son leadership le même jour. Ses funérailles d'État ont eu lieu du 3 au 9 juillet 2026, et son fils Mojtaba Khamenei avait été élu son successeur le 8 mars. {cite:wikipedia-khamenei-en} {cite:wikipedia-khamenei-ar}
+## Son meurtre
+Il a été tué le 28 février 2026 lors d'une frappe aérienne israélienne pendant la guerre Iran-Iran de 2026 ; l'article arabe commence par son assassinat la même date pendant la guerre, et la boîte d'article en persan met fin à son leadership le même jour. Ses funérailles officielles ont eu lieu du 3 au 9 juillet 2026, et son fils Mojtaba Khamenei a été élu comme son successeur le 8 mars. {cite:wikipedia-khamenei-en} {cite:wikipedia-khamenei-ar}
 
 ## Religion
-Sa foi est enregistrée comme chiite-douzième, documentée, selon la règle de cartographie chiite du musée : les dirigeants anglais et ourdou le qualifient tous deux de clerc chiite — deux textes indépendants attestant de « chiite » — et la branche est fournie par le contexte indiqué, incluant la dénomination Twelver de l'infobox anglaise, sa formation à Qom dans les cours de Khomeini, la discussion dans le texte anglais sur sa place au sein du chiisme duodécien, et sa direction de la République islamique, dont la constitution établit le chiisme ja'fari des Douz. Wikidata ne rapporte que l'islam et l'islam chiite en général. {cite:wikipedia-khamenei-en} {cite:wikipedia-khamenei-ur} {cite:wikidata-khamenei}
+Il consigne sa religion comme étant Douze Chiites, documentée selon les règles de conversion chiite dans des musées avec autorisation de conversion : il est mentionné au début des articles en anglais et en ourdou comme érudit chiite — deux textes indépendants prouvant le terme « chiite » — et cette branche provient du contexte annoncé, incluant le champ des Douze sectes dans la boîte d'article en anglais, sa formation à Qom pendant les leçons de Khomeini, la discussion des textes anglais sur sa position parmi les Douze Chiites, et sa présidence dans la République islamique dont la constitution établit les Douze Ja'fari chiites. Quant à Wikidata, il ne contient que l'islam et les chiites en général. {cite:wikipedia-khamenei-en} {cite:wikipedia-khamenei-ur} {cite:wikidata-khamenei}
 
-## Sources
-- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.
+## Références
+- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.

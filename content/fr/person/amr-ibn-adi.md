@@ -2,15 +2,15 @@
 id: person/amr-ibn-adi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/amr-ibn-adi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/amr-ibn-adi.md}
 ---
 
 ## Résumé
-Amr ibn Adi ibn Nasr al-Lakhmi fut le premier des rois lakhmides à dominer [[place/al-hira|al-Hira]]. Il la gouverna après la mort de [[person/jadhima-al-abrash|Jadhima]], sous le règne de Kisra Sabur ibn Ardashir {cite:mubarakpuri-raheeq p. 26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
+Amr ibn Adi ibn Nasr al-Khami fut le premier roi de Lakhmi. [[place/al-hira|Confusion]]. Son règne après la mort [[person/jadhima-al-abrash|Jadima]], durant le règne de Khosrow Sabour ibn Ardashir {cite:mubarakpuri-raheeq p. 26} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/29-32}.
 
 ## Sa maison
-Nasr ibn Rabi'a, son grand-père, était le père des rois Mundhir d'al-Hira parmi les Lakhm, issus des clans de [[group/kahlan|Kahlan]] qui avaient migré du Yémen {cite:mubarakpuri-raheeq p. 17}. Les rois lakhmides se succédèrent alors sur al-Hira jusqu'à l'époque de Qubadh ibn Firuz {cite:mubarakpuri-raheeq p. 26}. Voir [[polity/lakhmid-kingdom|le royaume lakhmide d'al-Hira]].
+Nasr ibn Rabi'ah, son grand-père, était le père des rois d'Al-Mandir à Al-Hirah, parmi les Kakhm, issus de ces clans [[group/kahlan|Kahlan]] Ceux qui ont migré du Yémen {cite:mubarakpuri-raheeq p. 17}. Puis les rois lakhmides se succédèrent mutuellement à Al-Hirah jusqu'à l'époque de Qubad ibn Fairuz {cite:mubarakpuri-raheeq p. 26}. voir [[polity/lakhmid-kingdom|Royaume d'Al-Hirah Al-Lukma]].
 
 ## Pour les jeunes visiteurs
-Amr ibn Adi fut le premier roi de la maison de Lakhm à al-Hira. De sa lignée, les rois arabes qui régnèrent pour la Perse se succédèrent pendant des siècles.
+Amr ibn Adi fut le premier roi de Bethléem à Al-Hirah. Issu de sa lignée, il succéda aux rois arabes qui régnèrent sur la Perse pendant des siècles.

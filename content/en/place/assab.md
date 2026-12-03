@@ -1,16 +1,15 @@
 ---
 id: place/assab
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/assab.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Lokasi dan Nama
-Assab adalah sebuah kota dan pelabuhan di ujung barat laut Teluk Assab, di pesisir Eritrea. Tanah di sekitarnya kering dan dihuni oleh suku Afar (Dankali). Kota ini biasanya dikenal sebagai Saba kuno yang digambarkan oleh Strabo. Pentingnya terletak pada lokasinya yang berseberangan dengan Mokha dan sebagai ujung rute karavan yang naik ke dataran tinggi Ethiopia, karena baik Laut Merah maupun pantai Sahara pada titik ini relatif sempit. {cite:encyclopaedia-of-islam-2 vol. 1 p. 768}
+## Setting and name
+Assab is a town and port at the north-western end of the Bay of Assab, on the coast of Eritrea. The surrounding country is arid and inhabited by the Afar (Danakil). It is generally identified with the ancient Sabae, described by Strabo. Its importance lies in its position opposite Mukha, and at the end of a caravan route to the Ethiopian plateau; the Red Sea and the coastal desert are both comparatively narrow at this point. {cite:encyclopaedia-of-islam-2 vol. 1 p. 768}
 
-## Rekaman awal
-Misionaris Jesuit mengidentifikasi Assab pada awal abad ketujuh belas dan menggambarkannya sebagai tanah Ethiopia. Pelancong Eropa berkunjung dari waktu ke waktu untuk memperbaiki kapal mereka. Pada tahun 1611, sebuah laporan Inggris menggambarkannya sebagai pelabuhan yang baik dengan akses mudah ke kayu bakar dan air. Catatan menyebutkan bahwa kota ini diperintah oleh seorang 'raja' Muslim. {cite:encyclopaedia-of-islam-2 vol. 1 p. 768}
+## Early records
+Jesuit missionaries of the early seventeenth century knew Assab and described it as Ethiopian territory. European voyagers visited it from time to time to careen their ships. In 1611 an English account called it a very good road, where wood and water could be had freely. The records say that it was ruled by a Muslim "king". {cite:encyclopaedia-of-islam-2 vol. 1 p. 768}
 
-## Pemerintahan Italia
-Pada tahun 1869, pelabuhan ini dibeli dari pelancong Italia Sultan Rehita dan promotor ekspansi kolonial, Giuseppe Sabito, untuk Perusahaan Navigasi Robatino, yang menggunakannya sebagai stasiun untuk memasok kapal dengan batu bara. Pelabuhan ini menjadi koloni Italia pada tahun 1882 dan dijadikan ibu kota sebuah komisi. Pada tahun 1928, Ethiopia memberikan kebebasan perdagangan di Asab, meningkatkan pentingnya secara komersial. {cite:encyclopaedia-of-islam-2 vol. 1 p. 768}
+## Italian rule
+In 1869 the port was acquired from the Sultan of Raheita by the Italian traveller and propagandist Giuseppe Sapeto, acting for the Rubattino shipping company, which used it as a coaling station. It became an Italian colony in 1882 and was made the capital of a commissariat. In 1928 Ethiopia was granted freedom of trade at Assab, which became increasingly important commercially. {cite:encyclopaedia-of-islam-2 vol. 1 p. 768}

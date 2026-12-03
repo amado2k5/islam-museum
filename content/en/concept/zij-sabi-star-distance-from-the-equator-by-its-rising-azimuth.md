@@ -2,11 +2,10 @@
 id: concept/zij-sabi-star-distance-from-the-equator-by-its-rising-azimuth
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-star-distance-from-the-equator-by-its-rising-azimuth.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Bab 24 dimulai dengan menemukan jarak bintang dari khatulistiwa dan bagian azimut naik atau terbenamnya, yang dikenal dengan analogi. Tinggi Aries pertama di tempat itu dikalikan dengan tali azimut ketika bintang naik atau terbenam dan membaginya dengan jari-jari, dan busur yang dihasilkan adalah jarak bintang dari khatulistiwa ke arah sihir. {cite:zij-sabi-nallino-byblion p.58}.
+## Summary
+Chapter 24 begins with finding the star's distance from the equator and the part that culminates with it from the azimuth of its rising or setting, when that is known by measurement. The chord of the altitude of the first of Aries in that place is multiplied by the chord of the azimuth of the star's rising or setting and divided by the radius, and the arc of the result is the star's distance from the equator in the direction of the azimuth. {cite:zij-sabi-nallino-byblion p.58}.
 
-## Kata-kata seperti adanya
-Formula ini dilaporkan seperti ada dalam teks tanpa penilaian; sebagian, redaksi pemeriksaan tampaknya mengubah bentuk string, sehingga hanya apa yang dibaca yang diucapkan di sini. {cite:zij-sabi-nallino-byblion p.58}.
+## The wording as it stands
+This formula is reported as it stands in the text without judging it; in part of it the scan's wording seems to alter the forms of the chords, so nothing beyond what was read is claimed here. {cite:zij-sabi-nallino-byblion p.58}.

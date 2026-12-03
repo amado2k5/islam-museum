@@ -2,45 +2,35 @@
 id: practice/tawaf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/practice/tawaf.md}
+translators: []
 ---
-## Ringkasan
-Tawaf adalah bahasa mengelilingi sesuatu, dan secara teknis adalah mengelilingi Rumah Suci; dan mengelilingi adalah tempat Tawaf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11248}
+## Overview
+Tawaf is circling a thing; in usage, circling the Sacred House; the mataf is its place. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11248}
 
-## Jenis-jenis
-Hanafi, Maliki, dan Hanbal memiliki tujuh jenis: Tawaf kedatangan, Tawaf kunjungan, Tawaf Perpisahan, Tawaf Umrah, Tawaf Sumpah, Tawaf menyambut Masjid Suci, dan Tawaf Perilaku Sukarela. Syafi menganggapnya enam, termasuk Tawaf Sudut, yang mencakup tiang Haji, Pilar Umrah, dan Tawaf yang diperbolehkan saat terlewat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11249}
+## Its kinds
+The Hanafis, Malikis and Hanbalis count seven: arrival tawaf, visitation tawaf, farewell tawaf, 'umra tawaf, votive tawaf, greeting tawaf of the Sacred Mosque, and voluntary tawaf; the Shafi'is count six, including rukn tawaf covering the integrals of hajj and 'umra and the tawaf of release after missing hajj. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11249}
 
-## Keliling Kedatangan
-Ia disebut Tawaf Kedatangan, Bunga, Salam, Pertemuan, dan Perjanjian Pertama Rumah. Perjanjian ini ditetapkan bagi mereka yang datang dari luar Mekah untuk menyambut Rumah, dan ini adalah Sunnah bagi para pendatang baru. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11249}
+## Arrival tawaf
+Called the comer's, arrival's, greeting's and meeting tawaf, prescribed for one arriving from outside Mecca to greet the House; a sunna for the outsider. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11249}
 
 ## For Sprouts
-Tawaf adalah tujuh putaran berjalan mengelilingi Ka'bah Suci di Mekah dengan doa, kenangan, dan ketenangan.
+Tawaf is walking seven times around the sacred Kaaba in Mecca with prayers, remembrance, and peace in the heart.
 
 ## For Explorers
-Tawaf adalah tindakan ibadah mulia yang dilakukan oleh Muslim dengan mengelilingi Ka'bah Suci tujuh kali, dengan Ka'bah di sebelah kiri Taif. Setiap putaran dimulai dari Batu Hitam dengan takbir dan doa, dan Muslim dari seluruh dunia melaksanakan Tawaf bersama dalam penghormatan yang mengungkapkan kesatuan para mukmin dan kesatuan hati mereka dalam ketaatan kepada Allah.
+Tawaf is a sacred act of worship where Muslims circumambulate the Kaaba seven times counter-clockwise, keeping the Sacred House on their left. Beginning each circuit at the Black Stone with prayers and praise, believers from all lands walk together in devotion, reflecting unity and shared faith in God.
 
 ## For Scholars
-Ritual pemujaan tiang selama Haji dan Umrah, yang direkomendasikan dalam tindakan sukarela, terdiri dari mengelilingi Ka'bah Suci tujuh putaran berturut-turut dengan kemurnian penuh, menjadikan Ka'bah di sebelah kirinya. Tawaf dimulai dan diakhiri di samping Batu Hitam dengan menyentuh atau menunjuknya menggunakan takbir. Sunnah dikaitkan dengannya, seperti mencetak jubah dan pasir dalam tiga putaran pertama untuk pria selama Tawaf al-Qadum, berdoa dua rak'ah di belakang Stasiun Ibrahim, dan minum air Zamzam. Jenisnya bervariasi antara Tawaf al-Qadum, Tawaf al-Ifadah (pilar utama Haji), Tawaf Perpisahan, dan Tawaf al-Tawaw. Dalam pemikiran Islam, ini mewujudkan simbolisme sentral tentang sentralitas monoteisme dan pergerakan terus-menerus makhluk dalam pemuliaan dan penyerahan kepada Sang Pencipta.
+The liturgical circumambulation of the Kaaba, constituting an essential pillar in both the Hajj and Umrah pilgrimages and an esteemed independent voluntary devotion. The rite requires seven continuous counter-clockwise circuits performed in a state of ritual purity, keeping the Kaaba on the worshiper's left. Commencing and concluding aligned with the Black Stone with praises, it includes Sunna practices such as brisk walking (ramal) during early circuits for men and praying two units behind the Station of Abraham (Maqam Ibrahim). Encompassing the arrival, effusion (ifadah), and farewell circumambulations, Tawaf symbolizes the cosmic unity of believers focused upon monotheism.
 
-## Kemurnian Tawaf menurut Al-Nawawi secara total
+## Purity for tawaf in al-Nawawi's al-Majmu'
 
-Memutuskan [[person/al-nawawi|Nuklir]] Dalam "[[work/al-majmu-sharh-al-muhadhdhab|Total]]» Bahwa Tawaf tidak sah menurut Syafi'i kecuali dengan kemurnian, dalam segala jenisnya. Laporan lemah disebutkan dari Abu Ya'qub Al-Abiyurdi bahwa Tawaf Perpisahan tanpa penyucian adalah sah dan dipaksakan oleh darah, dan bahwa Imam Dua Masjid Suci telah melakukan kesalahan. {cite:majmu-irshad-v8 p.27} Kemudian ia menyajikan doktrin para sarjana:
+[[person/al-nawawi|Al-Nawawi]] states in [[work/al-majmu-sharh-al-muhadhdhab|al-Majmu']] that for the Shafi'is tawaf is valid only in a state of purity, for every kind of tawaf, and reports a weak view from Abu Ya'qub al-Abiwardi that the farewell tawaf is valid without purity and made good by a sacrifice, which the Imam al-Haramayn called an error. {cite:majmu-irshad-v8 p.27} He then sets out the scholars' views:
 
 :::perspectives
-- **Ahl al-Sunnah, Shafi'i, dan Maliki: Kesucian dari kemurnian dan ketidakmurnian adalah syarat**: Aliran Syafi'i, dan Malik setuju. Al-Mawardi menceritakannya dari mayoritas ulama, dan Ibn al-Mundhir dalam Taharat al-Hadath dari mayoritas ulama; mereka mengandalkan hadits Aisha bahwa Nabi melakukan wudhu terlebih dahulu saat tiba di Mekah dan kemudian melaksanakan tawaf, serta hadits "Kamu akan mengambil upacara-mu dariku," melarang Aisyah untuk bertawa saat menstruasi sampai mandi, dan pernyataan Ibn Abbas, "Tawaf Rumah adalah doa," yang merupakan mawff (mawf). {cite:majmu-irshad-v8 p.27} {cite:majmu-irshad-v8 p.28}
-- **Ahl al-Sunnah, Hanafi: Abu Hanifa seperti yang diceritakan oleh An-Nawawi**: Penyucian dari kotoran dan ketidakmurnian bukanlah syarat untuk Tawaf. Siapa pun yang melakukan bentuk baru tawaf atau junub besar, tawafnya sah; para ulamanya berbeda pendapat tentang kewajibannya. Mereka yang membuatnya wajib berkata: Jika dia melakukan tawaf yang baru najis, dia harus memiliki seekor domba; jika dia melakukan junub besar, dia harus memiliki unta, dan dia harus mengulanginya selama dia berada di Mekah. Mereka mendukung makna umum Allah Yang Maha Kuasa dalam [[passage/quran-22-29|Haji 29]] Dan dengan analogi berdiri dan pilar lainnya. {cite:majmu-irshad-v8 p.27}
-- **Ahl al-Sunnah, Hanbalis: Dua riwayat dari Ahmad**: satu menurut mazhab Shafi'i, dan yang lain adalah jika dia tinggal di Mekah, dia akan mengembalikannya, dan jika dia kembali ke kotanya, dia akan diberi ganti rugi dengan darah. {cite:majmu-irshad-v8 p.27}
-- **Ahl al-Sunnah, Al-Zahiriyya**: Dawud berkata bahwa penyucian wajib untuk Tawaf; jika orang baru melakukan Tawaf, itu sudah cukup kecuali bagi wanita yang sedang menstruasi. Al-Mansuri dari para ulamanya mengatakan bahwa itu adalah sebuah syarat. {cite:majmu-irshad-v8 p.27}
+- **Sunni, Shafi'i and Maliki: purity from ritual impurity and filth is a condition**: the Shafi'i view, also Malik's, ascribed by al-Mawardi to most scholars and by Ibn al-Mundhir, for ritual impurity, to scholars generally; they cite A'isha's report that on arriving in Mecca the Prophet first performed ablution and then circumambulated, the hadith "take your rites from me", his telling A'isha when she menstruated not to circumambulate until she had bathed, and Ibn Abbas's saying "circumambulation of the House is prayer", as his own words. {cite:majmu-irshad-v8 p.27} {cite:majmu-irshad-v8 p.28}
+- **Sunni, Hanafi: Abu Hanifa as al-Nawawi reports him**: purity is not a condition of tawaf, so one who circumambulates in minor or major impurity has a valid tawaf; his followers differ on whether purity is obligatory, and those who say so hold that a sheep is owed for tawaf in minor impurity and a camel in major impurity, and that it should be repeated while still in Mecca; they cite the general wording of [[passage/quran-22-29|al-Hajj 29]] and analogy with standing at Arafa and the other pillars. {cite:majmu-irshad-v8 p.27}
+- **Sunni, Hanbali: two reports from Ahmad**: one as the Shafi'is; the other, that he repeats it if he stays in Mecca and makes it good with a sacrifice if he has returned home. {cite:majmu-irshad-v8 p.27}
+- **Sunni, Zahiri**: Dawud held purity obligatory for tawaf, but a tawaf in minor impurity still counts except for a menstruating woman; al-Mansuri of his school held it a condition. {cite:majmu-irshad-v8 p.27}
 :::
 
-Para Syafi'i menjawab bahwa ayat tersebut umum dan spesifik untuk hadits, dan bahwa mengelilingi tanpa kemurnian tidak disukai menurut Abu Hanifa, sehingga ayat itu tidak berlaku untuknya. Dan mengenai analogi bahwa penyucian tidak wajib kecuali untuk Tawaf di antara pilar-pilarnya. {cite:majmu-irshad-v8 p.28}
-
-## In the Encyclopedia of Islamic Content
-Kartu Tawaf mendefinisikan Tawaf sebagai mengelilingi Ka'bah dalam tujuh sirkuit, dimulai dari Batu Hitam dan berakhir dengan niat untuk beribadah. Kartu ini menyatakan bahwa Tawaf adalah salah satu tiang Haji dan Umrah, dan Ka'bah berada di sebelah kiri Taif. Kartu ini membagi Haji menjadi tiga jenis: Tawaf al-Qadah, Tawaf al-Ifadah, yang dilakukan oleh jamaah setelah melempar batu Jamrah Aqaba, yang merupakan tiang, dan Tawaf Perpisahan sebelum meninggalkan Mekah, yang wajib bagi wanita yang tidak menstruasi atau pasca melahirkan. Surat ini menyatakan bahwa Tawaf selama Umrah adalah salah satu dan direkomendasikan untuk mereka selain pelaksana Haji dan Umrah kapan saja, siang atau malam {cite:islamenc 105/1676}.
-
-Kartu ini mendefinisikan goresan sebagai satu putaran mengelilingi Ka'bah dari Batu Hitam ke Batu Hitam, atau satu jalan dari Safa ke Marwah atau sebaliknya. Kartu ini menyatakan bahwa Tawaf terdiri dari tujuh sirkuit, serta Sa'i, dan setiap putaran adalah bagian dari pilar wajib Haji dan Umrah. Disebutkan dalam bahasa bahwa ini adalah satu putaran sampai batas tertentu {cite:islamenc 105/1672}.
-
-Kartu tersebut mendefinisikan shalat Tawaf sebagai dua rak'ah yang dilakukan di belakang Stasiun Ibrahim setelah Tawaf, dan menambahkan bahwa jika Tawaf ramai, pemuja tidak boleh mengerumuni orang untuk berdoa di sebelah Maqam, karena Sunnah harus berdoa di belakang Maqam meskipun jauh dari itu {cite:islamenc 105/1673}.
-
-Kartu Ifadha didefinisikan sebagai kembali dari Mina ke Mekah pada Hari Pengorbanan, dan menjelaskan bahwa ada dua jenis: kembalinya para jamaah dari Arafah ke Muzdalifah untuk malam pengorbanan, yang merupakan salah satu kewajiban Haji, dan kepulangan mereka dari Mina ke Mekah pada Hari Pengorbanan untuk melaksanakan Tawaf Haji, yang merupakan tiang tanpa Haji tidak berlaku dan disebut Tawaf Ifadah. Dalam bahasa ini, ia disebut sebagai tumpah dan mengalir, dan juga berarti menolak dan menyebarkan {cite:islamenc 105/1646}.
+The Shafi'is answer that the verse is general and specified by the hadiths, that tawaf without purity is disapproved even for Abu Hanifa so the verse cannot be read as commanding it, and, against the analogy, that purity is not required for the other pillars. {cite:majmu-irshad-v8 p.28}

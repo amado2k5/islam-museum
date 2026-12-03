@@ -2,15 +2,14 @@
 id: listing/al-baraka-bank-pakistan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/listing/al-baraka-bank-pakistan.md}
+translators: []
 ---
 
-## Ringkasan
-Al Baraka Bank (Pakistan) Limited adalah bank Islam Pakistan yang berbasis di Karachi, sebuah cabang dari Bahrain [[listing/al-baraka-group|Kolam Renang]] Banking Group. {cite:wikipedia-al-baraka-bank-pakistan-en}
+## Summary
+Al Baraka Bank (Pakistan) Limited is a Pakistani Islamic bank in Karachi, a subsidiary of Bahrain's [[listing/al-baraka-group|Al Baraka]] banking group. {cite:wikipedia-al-baraka-bank-pakistan-en}
 
-## Jalur
-Bank ini didirikan di Pakistan pada tahun 1991 sebagai cabang dari Al Baraka Islamic Bank Bahrain, yang didirikan pada Desember 2004 dan memperoleh izin pada tahun 2007. {cite:wikipedia-al-baraka-bank-pakistan-en} Pada Oktober 2010, perusahaan ini bergabung dengan Emirates Global Islamic Bank, penggabungan pertama di sektor perbankan Islam Pakistan, dan pada tahun 2016 dengan Burj Bank; dan pada September 2016, perusahaan ini memiliki 191 cabang di lebih dari 97 kota. {cite:wikipedia-al-baraka-bank-pakistan-en}
+## Course
+It was established in Pakistan in 1991 as a branch of Al Baraka Islamic Bank Bahrain, incorporated in December 2004 and licensed in 2007. {cite:wikipedia-al-baraka-bank-pakistan-en} In October 2010 it merged with Emirates Global Islamic Bank, the first merger in Pakistan's Islamic banking, and in 2016 with Burj Bank; in September 2016 it had 191 branches in more than 97 cities. {cite:wikipedia-al-baraka-bank-pakistan-en}
 
-## Referensi
-- Wikipedia Bahasa Inggris, "Al Baraka Bank Pakistan," 1359461204 ulasan. {cite:wikipedia-al-baraka-bank-pakistan-en}
+## References
+- English Wikipedia, "Al Baraka Bank Pakistan", revision 1359461204. {cite:wikipedia-al-baraka-bank-pakistan-en}

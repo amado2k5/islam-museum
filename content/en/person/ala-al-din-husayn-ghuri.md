@@ -2,16 +2,15 @@
 id: person/ala-al-din-husayn-ghuri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ala-al-din-husayn-ghuri.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ala al-Din al-Husayn ibn al-Husayn, raja Ghor, dijuluki "Jahansuz," salah satu penguasa [[polity/ghurid-dynasty|Negara Bagian Al-Ghuri]]. Ia merebut kerajaan Gor atas nama saudaranya [[person/suri-ibn-husayn-ghuri|Shura]] Pembunuhan. {cite:tarikh-ibn-khaldun-ibar}
+Ala al-Din al-Husayn ibn Husayn, king of Ghur, titled "Jihan-suz", one of the rulers of the [[polity/ghurid-dynasty|Ghurid state]]. He took the kingdom of Ghur after his brother [[person/suri-ibn-husayn-ghuri|Shuri]] was killed. {cite:tarikh-ibn-khaldun-ibar}
 
-## Penaklukannya
-Ia merebut pegunungan Ghor dan kota Birozkuh, dan menyampaikan khotbah di sana kepada Sultan Sinjar. Ia kemudian berbaris menuju Ghazni pada tahun 547 H, merebutnya, dan membakarnya sebagai balas dendam atas dua saudaranya yang telah dibunuh oleh Bahram Shah. {cite:tarikh-ibn-khaldun-ibar}
+## His conquests
+He seized the mountains of Ghur and the city of Biruzkuh, and gave the khutba there for Sultan Sanjar. He then marched on Ghazna in 547 AH, took it and burned it, to avenge his two brothers whom Bahram Shah had killed. {cite:tarikh-ibn-khaldun-ibar}
 
-Ia menangkap Balkh dan bertarung langsung melawan Sultan Sanjar; Sanjar menangkapnya, lalu memakaikan krim dan mengembalikannya ke Birozkuh. {cite:tarikh-ibn-khaldun-ibar}
+He took Balkh and fought Sultan Sanjar; Sanjar captured him, then clothed him in honour and returned him to Biruzkuh. {cite:tarikh-ibn-khaldun-ibar}
 
-## Akhir Hidupnya
-Keponakannya, Ghiyath al-Din dan Shihab al-Din, memberontak dan melawannya hingga ia dikalahkan. Mereka menempatkannya di tahta lalu merebut kekuasaan atas dirinya. Ia meninggal pada tahun 556 H, dan Ghiyath al-Din mengambil alih kekuasaan. {cite:tarikh-ibn-khaldun-ibar}
+## His end
+His two nephews, Ghiyath al-Din and Shihab al-Din, rose against him and fought him until he was defeated. They set him on the throne and then took the power over him. He died in 556 AH, and Ghiyath al-Din took charge of the affair. {cite:tarikh-ibn-khaldun-ibar}

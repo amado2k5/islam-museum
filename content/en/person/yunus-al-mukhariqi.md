@@ -2,13 +2,12 @@
 id: person/yunus-al-mukhariqi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yunus-al-mukhariqi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Yunus ibn Yusuf ibn Musa al-Shaybani al-Mukhariqi, sheikh para derwish al-Younesi yang dikaitkan dengannya. Ibn Khallikan menyebutkan bahwa ia adalah orang yang benar. Ketika para sahabatnya ditanya tentang sheikh mereka, mereka mengatakan bahwa ia tidak memiliki sheikh khusus dan bahwa ia adalah "seseorang yang bercondong" (Majdub), yang berarti seseorang yang tertarik pada jalan kebaikan. Mereka menceritakan keajaiban kepadanya {cite:wafayat-ayan p.256-257}.
+Yunus ibn Yusuf ibn Musa al-Shaybani al-Mukhariqi, shaykh of the Yunusi dervishes who are ascribed to him. Ibn Khallikan mentions that he was a righteous man. When his companions were asked about their shaykh, they said that he had no shaykh of his own, and that he was "one drawn" (majdhub), that is, drawn to the path of good. They relate wonders to him {cite:wafayat-ayan p.256-257}.
 
 ## Death
-Ia meninggal di desanya Quniya, salah satu lingkungan Durra, pada tahun 619 H, hampir berusia sembilan puluh tahun, dan makamnya di sana sangat terkenal. Al-Maqrizi menyebutkan tahun 719 H, dan teks tersebut menganggap ini sebagai kesalahan pena {cite:wafayat-ayan p.256-257}.
+He died in his village of al-Qunniya, one of the districts of Dara, in the year 619 AH, having nearly reached ninety, and his grave there is well known. al-Maqrizi mentions the year 719 AH, and the text considers this a slip of the pen {cite:wafayat-ayan p.256-257}.
 
-Menurut data, dia adalah pendiri [[group/yunusiyya|Younesia]] {cite:wafayat-ayan}.
+According to the data, he is the founder of [[group/yunusiyya|the Yunusiyya]] {cite:wafayat-ayan}.

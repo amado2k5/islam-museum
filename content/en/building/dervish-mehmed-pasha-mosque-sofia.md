@@ -2,15 +2,20 @@
 id: building/dervish-mehmed-pasha-mosque-sofia
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/dervish-mehmed-pasha-mosque-sofia.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023, printed pp. 134-135"
 ---
 ## Overview
-Masjid ini dibangun di distrik Amara lama di Sofia oleh wazir Bosnia Darwish Muhammad Pasha, yang dikenal sebagai Sufi, yang menjadi wazir kedua pada tahun 1547, kemudian gubernur Rumeli pada tahun 1547, dan kemudian gubernur Baghdad, Bosnia, dan Budin. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 134} Dalam karya arsitektur Sinan, nama 'Masjid Bosnia Muhammad Pasha' disebutkan, yang menurut penulisnya merupakan satu-satunya masjid di Bulgaria. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 134} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 135} Menurut dana abadinya pada pertengahan Dhu al-Hijjah 954 H (akhir Januari 1548), bangunan ini mencakup sebuah kompleks yang mencakup sekolah, perpustakaan, bangunan (dapur), rumah sakit, pemandian mandi, dan sebuah khan. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 134} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 135}
+This mosque in the old Imaret quarter of Sofia was built by the Bosnian vizier Derviş Mehmed Pasha, called Sufi or Sofu, who after serving as beylerbey of Rumelia became second vizier in 1547 and then beylerbey of Baghdad, Bosnia and Buda. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 134} The lists of the architect Sinan's works name it the mosque of Bosnevi Mehmed Pasha; according to the author it is Sinan's only mosque in Bulgaria. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 134} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 135} Its endowment deed, confirmed in mid-Dhu al-Hijja 954 (late January 1548), made it the centre of a complex with a madrasa, library, *imaret* (public kitchen), hospital, bath and caravanserai. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 134} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 135}
 
-## Di Olia Chelbi
-Uliya Çelebi mengunjungi Sofia pada tahun 1652 dan menyebutnya sebagai 'Masjid Kojeh Darwish Muhammad Pasha' dan 'Masjid Arsitektur,' menggambarkannya sebagai kuil yang bercahaya dengan kubah tinggi seperti kubah Masjid Sultan, luas di halaman, dengan kubah di atas kolom yang dilapisi timah, menara tinggi, dan arsitekturnya yang dikaitkan dengan Sinan. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 134}
+## In Evliya Çelebi
+Visiting Sofia in 1652, Evliya Çelebi calls it the mosque of Koca Derviş Mehmed Pasha or the Imaret mosque, a luminous sanctuary with a lofty dome like an imperial mosque, a broad courtyard whose lead-covered domes stand on columns, and a tall minaret, and names Sinan as its architect. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 134}
 
-## Konversi
-Setelah Sofia meninggalkan kekuasaan Ottoman pada tahun 1878, masjid ini digunakan untuk sementara waktu sebagai gudang dan fasilitas penyimpanan. Penulis percaya bahwa nama 'Masjid Hitam' berasal dari nama lingkungan Ottoman 'Qara Daneshmand,' bukan karena penggunaannya sebagai ruang penyimpanan. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 135} Pada tahun 1901, arsitektur eksteriornya mengalami transformasi total, seolah-olah dikemas ulang dan menjadi Gereja Tujuh Orang Kudus, yang dibuka pada 27 Juli 1903; tulisan Bulgaria di pintunya menunjukkan bahwa desainnya berasal dari arsitektur Pomerantsev Rusia. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 135}
+## Conversion
+After Sofia left Ottoman rule in 1878 the mosque served for a time as a storehouse and arsenal; the author holds that its name Kara Cami ("Black Mosque") came from the Ottoman quarter of Kara Danişment rather than from that use. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 135} In 1901 its exterior was entirely remade, as if wrapped in a new casing, and it opened on 27 July 1903 as the Church of the Seven Saints; the Bulgarian inscription at its door credits its design to the Russian architect Pomerantsev. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 135}

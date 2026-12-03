@@ -2,8 +2,7 @@
 id: person/lubay-fyasku
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/lubay-fyasku.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ikhtisar
-Lupe Fiasco (lahir dan lahir dengan nama Mohamed Jaco pada tahun 1982 di Chicago) adalah seorang rapper Muslim Amerika, yang paling dikenal lewat albumnya "Food and Drink" (2006) dan lagu "Kick-Bush." Ia menyebutkan Islam, Chicago, dan politiknya dalam liriknya. {cite:wikidata}
+## Overview
+Lupe Fiasco (born Wasalu Muhammad Jaco in 1982 in Chicago) is an American Muslim rapper. He is known for his 2006 album "Food & Liquor" and the song "Kick, Push", and his lyrics refer to his conversion to Islam, Chicago and politics. {cite:wikidata}

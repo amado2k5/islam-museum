@@ -2,30 +2,29 @@
 id: concept/misk
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/misk.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Pusat hewan ini mirip dengan gazel, atau hewan itu sendiri, yang memiliki dua taring putih yang menyerupai tanduk. Yang terbaik, berdasarkan asal, berasal dari Tibet, atau seperti yang dikatakan beberapa orang, Cina, lalu Arugueri, lalu Mediterania India; yang terbaik dalam warna dan aroma adalah Juqahi kuning {cite:canon-ibn-sina-print-v1 p.553}.
+The navel of an animal like a deer, or the animal itself, which has two white hooked tusks like horns. The best, by its origin, is the Tibetan, or as some say the Chinese, then the Jirjiri, then the Indian maritime; by colour and smell the best is the yellow fuqqahi {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## Temperament
-panas dan kering pada tingkat kedua, dan kekeringannya dianggap bahkan lebih besar oleh beberapa wilayah {cite:canon-ibn-sina-print-v1 p.553}.
+Hot and dry in the second degree, its dryness being greater in the view of some {cite:canon-ibn-sina-print-v1 p.553}.
 
-## Kata kerja dan Properti
-Presisi dan penguatan {cite:canon-ibn-sina-print-v1 p.553}.
+## Actions and properties
+Fine and strengthening {cite:canon-ibn-sina-print-v1 p.553}.
 
-## Ornamen
-Aroma ini beraroma saat jatuh ke dalam hidangan yang sudah dimasak {cite:canon-ibn-sina-print-v1 p.553}.
+## Cosmetic uses
+It perfumes when it falls into a cooked dish {cite:canon-ibn-sina-print-v1 p.553}.
 
-## Organ kepala
-Ketika dikeringkan dengan saffron dan sedikit kamper, obat ini membantu mengatasi sakit kepala dingin, dan dengan sendirinya, karena kelarutan dan kelarutannya, memperkuat keseimbangan otak {cite:canon-ibn-sina-print-v1 p.553}.
+## Head, ears and teeth
+Snuffed with saffron and a little camphor it helps cold headache, and alone as well, for its dissolving power and strength; it strengthens a balanced brain {cite:canon-ibn-sina-print-v1 p.553}.
 
-## Organ mata
-Memperkuat mata, mengeringkan kelembapannya, dan menghasilkan tampilan putih tipis {cite:canon-ibn-sina-print-v1 p.553}.
+## Eyes
+It strengthens the eye, dries its moistures and clears a thin white {cite:canon-ibn-sina-print-v1 p.553}.
 
 ## Chest and breathing
-Ia memperkuat dan menyenangkan hati, membantu detak jantung, dan menenangkan jiwa. {cite:canon-ibn-sina-print-v1 p.553}.
+It strengthens the heart and gladdens it, and helps palpitation and desolation of spirit {cite:canon-ibn-sina-print-v1 p.553}.
 
-## toksin
-Ini adalah penawar racun, terutama akonit {cite:canon-ibn-sina-print-v1 p.553}.
+## Poisons and bites
+It is an antidote to poisons, especially aconite {cite:canon-ibn-sina-print-v1 p.553}.

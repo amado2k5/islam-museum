@@ -2,32 +2,32 @@
 id: concept/al-ghazw-al-fikri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-ghazw-al-fikri.md}
+translators: []
 ---
-## Ringkasan
-Sheikh Omar Abdelkafi percaya bahwa sebagian dari pemahaman yang membingungkan di dalam bangsa berasal dari invasi intelektual dan budaya terorganisir yang telah dihadapi selama berabad-abad, dan menurutnya, kolonialisme dan Barat sedang mengeksploitasi kekayaan dan pikiran. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:04:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:21:00}
+## Summary
+Sheikh Omar Abdelkafy holds that part of the confused understanding in the nation comes from an organised intellectual and cultural invasion it has suffered for centuries, and that, in his view, colonialism and the West drain wealth and minds. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:04:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:21:00}
 
-## Invasi Intelektual menurut Pendapat Sheikh
-Sheikh percaya bahwa pemahaman yang membingungkan antara kebiasaan dan tradisi yang tercampur dengan agama Tuhan dan identitas yang terdistorsi adalah hasil dari invasi intelektual dan budaya serta serangan terorganisir selama berabad-abad. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:04:30}
-Sheikh bertanya apakah kelemahan ada di tangan atau di pikiran, dan membandingkan tindakan Muslim dengan pencapaian Barat. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:11:00}
+## The intellectual invasion in the Sheikh's view
+The Sheikh holds that a confused understanding, which mixed customs and traditions with the religion of God and distorted the identity, is the result of an intellectual and cultural invasion and an organised assault over many centuries. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:04:30}
+He asks whether the fault lies in the hands or in the minds, and contrasts the deeds of Muslims with Western achievement. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep05 00:11:00}
 
-## Barat dan sumber daya serta pikirannya
-Sheikh percaya bahwa ekstraksi Barat memeras kekayaan, bahwa ketika kolonialisme militer muncul, itu meninggalkan pemerasan pikiran, dan bahwa penjajah mempelajari secara mendalam adat, sastra, dan tradisi masyarakat. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:21:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:23:00}
+## The West, wealth and minds
+The Sheikh holds that Western extraction drains wealth, and that colonialism, when it left as a military occupation, left behind the draining of minds. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:21:00}
+He holds that the coloniser studied the society's customs, manners and traditions in full. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:23:00}
 
-## Barat dalam Pendidikan
-Sheikh percaya bahwa anak menghafal puisi bahasa Inggris dan Prancis tetapi tidak menghafal Al-Quran, dan bahwa Al-Qur'an adalah jalan bangsa. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:48:00}
+## The West in education
+The Sheikh holds that a child memorises English and French poetry while not memorising the Qur'an, and that the Qur'an should be the nation's curriculum. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:48:00}
 
-## Bahasa dan Identitas
-Sheikh menyebutkan bahwa di Prancis dan Inggris, iklan tidak ditulis dalam bahasa lain ⁦(needs_source: لم يُسنَد ذلك في التسجيل)⁩ Ia percaya bahwa bahasa Arab memiliki makna khusus karena merupakan bahasa agama, dan identitas bangsa terletak pada bahasanya. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:14:30}
+## Language and identity
+The Sheikh says that in France and England advertisements are not written in any other language (needs_source: this is not sourced in the recording). He holds that Arabic has a special standing because it is the language of the religion, and that the identity of a nation lies in its language. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep03 00:14:30}
 
-## Dialog dengan Barat
-Program ini menimbulkan pertanyaan apakah bangsa tersebut terlibat dalam dialog dengan Barat, dan Sheikh menyebutkan bahwa sebuah gerakan bernama postmodernisme muncul di Barat sekitar tahun 1950. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep10 00:54:30}
-Sheikh percaya bahwa Barat saat ini berbicara tentang kembali ke keluarga, dan bahwa Muslim memiliki sesuatu untuk ditawarkan, dan mereka harus bekerja dan tidak hanya menonton. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep10 01:00:00}
+## Dialogue with the West
+The programme asks whether the nation should dialogue with the West. The Sheikh says that a current called postmodernism has existed in Western thought since about 1950. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep10 00:54:30}
+He holds that the West now speaks of a return to the family, that Muslims have something to offer, and that they should act and not only look on. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep10 01:00:00}
 
 :::perspectives
-- **Ahl al-Sunnah: Belum disebutkan sumbernya**: Belum diatribusikan.
-- **Pandangan Ketua DPR (opini) (Omar Abdelkafy)**: Sheikh percaya bahwa Barat mengekstrak kekayaan dan memeras pikiran, bahwa penjajah telah mempelajari adat dan tata krama bangsa, dan bahwa Muslim dipanggil untuk bertindak, bukan hanya untuk melihat {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:21:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:23:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep10 01:00:00}.
-- **Pandangan akademik: belum ditentukan**: لم يُنسب بعد.
-- **Tampilan lain: belum ditentukan sumber**: لم يُنسب بعد.
+- **Sunni view: not yet sourced**: Not yet attributed.
+- **speaker's view (opinion) (Omar Abdelkafy)**: The Sheikh holds that the West drains wealth and minds, that the coloniser studied the nation's customs and manners, and that Muslims are called to act rather than only look on {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:21:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep11 00:23:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep10 01:00:00}.
+- **academic view: not yet sourced**: Not yet attributed.
+- **other view: not yet sourced**: Not yet attributed.
 :::

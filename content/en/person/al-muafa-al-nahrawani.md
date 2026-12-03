@@ -2,17 +2,16 @@
 id: person/al-muafa-al-nahrawani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-muafa-al-nahrawani.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu al-Faraj al-Mu'fi ibn Zakariya al-Nahrawani, seorang hakim dari Nahrawan. {cite:fihrist-ibn-al-nadim p. 328-329}
+Abu al-Faraj al-Mu'afa ibn Zakariyya al-Nahrawani, a judge from Nahrawan. {cite:fihrist-ibn-al-nadim p. 328-329}
 
-## Dalam Ibn al-Nadeem
-Ibn al-Nadim mengatakan bahwa ia adalah sosok unik pada zamannya di sekolah Abu Ja'far al-Tabari dan seorang penghafal bukunya, berpengetahuan dalam banyak ilmu pengetahuan, sangat cerdas, dan cepat merespons. Ia memiliki sekitar lima puluh risalah tentang yurisprudensi, teologi, tata bahasa, dan subjek lainnya. {cite:fihrist-ibn-al-nadim p. 328-329}
+## In Ibn al-Nadim
+Ibn al-Nadim says that he was the unique figure of his age in the school of Abu Ja'far al-Tabari and the keeper of his books, versed in many sciences, very intelligent and quick in reply. He had some fifty-odd treatises on jurisprudence, theology, grammar and other things. {cite:fihrist-ibn-al-nadim p. 328-329}
 
-## Buku
-Di antara bukunya adalah "Al-Mahrir" dan "Al-Manqar" tentang prinsip fiji, "Al-Hudud wa al-'Aqd," "Al-Murshid" tentang firisprudensi, "Al-Mahdir wa Al-Sigilah," komentar atas Al-Khafif Al-Tabari, dan "Al-Jisas wa Al-Anis." {cite:fihrist-ibn-al-nadim p. 328-329}
+## His books
+Among his books are "al-Nahrir" and "al-Minqar" on the principles of jurisprudence, "al-Hudud wa al-Uqud", "al-Murshid" on jurisprudence, "al-Mahadir wa al-Sijillat", a commentary on al-Tabari's "al-Khafif", a refutation of Dawud ibn Ali, and "al-Jalis wa al-Anis". {cite:fihrist-ibn-al-nadim p. 328-329}
 
-## Catatan untuk Peneliti
-- Sumber kedua (padang emas) tercantum dalam data tanpa halaman; membutuhkan sumber tambahan. Tidak ada tanggal.
+## Notes for researchers
+- The second source (al-Muruj al-Dhahab) is listed in the data without a page; it needs an additional source. No dates are recorded.

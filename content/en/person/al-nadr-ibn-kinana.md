@@ -2,16 +2,15 @@
 id: person/al-nadr-ibn-kinana
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-nadr-ibn-kinana.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Ia adalah 'Quraisy' dalam definisi garis keturunan: Quraisy adalah putra Al-Nadr bin Kinana, dan mereka yang dekat dengan garis keturunannya adalah Qurashi; ayah dari Malik bin Al-Nadir, Kinana, Abd Manat, Malkan, dan Qand {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48}.
+## Summary
+He is 'Quraysh' in the genealogists' definition: Quraysh are the sons of al-Nadr ibn Kinana, and whoever draws close to his line is Qurashi; father of Malik ibn al-Nadr, and of Kinana, Abd Manat, Milkan and Qind {cite:ibn-hisham-sira 1/1-4} {cite:mubarakpuri-raheeq p.48}.
 
-## Statusnya dalam garis keturunan
-Kisah Quraisy diceritakan melalui putra-putra al-Nadr: garis keturunan Malik adalah Quraisy sejati, sementara putra-putra lainnya membawa klan Kinani, yaitu Qurashi, yang berarti Quraisy yang lebih luas dan lebih kecil menurut silsilah {cite:ibn-hisham-sira 1/1-4} {cite:ansab-al-ashraf}.
+## His place in the lineage
+The Qurashi reckoning runs through al-Nadr's sons: Malik's line is Quraysh proper, while the other sons carry the Kinani clans that are Qurashi in the wider, 'lesser Quraysh' sense of the genealogists {cite:ibn-hisham-sira 1/1-4} {cite:ansab-al-ashraf}.
 
-## Untuk pengunjung muda
-Al-Nadr ibn Kinana dianggap sebagai salah satu leluhur Nabi dalam bagian yang disepakati oleh para ahli silsilah, dari Adnan hingga Abdullah ibn Abd al-Muttalib.
+## For younger visitors
+al-Nadr ibn Kinana is one of the Prophet's ancestors in the part of the lineage the genealogists agree on, from Adnan down to Abdullah ibn Abd al-Muttalib.
 

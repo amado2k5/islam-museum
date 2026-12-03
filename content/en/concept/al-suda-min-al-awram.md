@@ -2,12 +2,11 @@
 id: concept/al-suda-min-al-awram
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-suda-min-al-awram.md}
+translators: [ai]
 ---
 
-## Pembengkakan membran otak
-Pembengkakan yang menyebabkan sakit kepala mungkin berada di membran otak. Bisa berupa panas dan disebut sarsam panas; Bisa dingin dan disebut lethargus, yang berarti lupa {cite:canon-ibn-sina-print-v2 p.48} Bisa berupa koma majemuk, dan kondisinya disebut koma tanpa tidur; bisa juga padat {cite:canon-ibn-sina-print-v2 p.48}
+## Swellings of the membranes of the brain
+The swelling from which headache arises may be in the membranes of the brain. It may be hot and is called hot sarsam; it may be cold and is called lithargus, that is forgetfulness {cite:canon-ibn-sina-print-v2 p.48} It may be compound, and the state of its owner is called the sleepless coma; and it may be hard {cite:canon-ibn-sina-print-v2 p.48}
 
-## Pembengkakan otak
-Pembengkakan bisa terjadi di otak itu sendiri dan zat yang ada, lalu bisa berupa panas, dahak, merah, atau dingin {cite:canon-ibn-sina-print-v2 p.48} Detail semua ini muncul dengan cepat, dan tonjolan ini sering larut melalui nanah, stek, atau zat berair yang keluar dari kepala, telinga, atau tempat lain {cite:canon-ibn-sina-print-v2 p.48}
+## Swellings of the substance of the brain
+The swelling may be in the brain itself and its substance, and then it is either hot, a phlegmon or an erysipelas, or cold {cite:canon-ibn-sina-print-v2 p.48} The detail of all this comes shortly, and these swellings often dissolve through pus, sanies or a watery matter coming out of the head, by the ear and elsewhere {cite:canon-ibn-sina-print-v2 p.48}

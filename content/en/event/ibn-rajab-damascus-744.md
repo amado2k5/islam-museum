@@ -1,13 +1,13 @@
 ---
 id: event/ibn-rajab-damascus-744
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-rajab-damascus-744.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/ibn-rajab-damascus-744.md}
 ---
 
 ## Overview
-Ayah Ibn Rajab, Sheikh Shihab al-Din Ahmad bin Rajab al-Baghdadi, meninggal dunia bersama anak-anaknya dari [[place/baghdad|Baghdad]] à [[place/damascus|Damaskus]] Pada tahun 744 H, ketika Ibn Rajab berusia sekitar delapan tahun, ayahnya sudah mengikuti ajaran guru-guru Baghdad sebelum pemindahan ini. {cite:ibn-rajab-jami-ulum-hikam p. 8} {cite:encyclopaedia-of-islam-2 vol. 3 p. 933}
+Ibn Rajab's father, Shaykh Shihab al-Din Ahmad ibn Rajab al-Baghdadi, moved with his children from [[place/baghdad|Baghdad]] à [[place/damascus|Damascus]] in 744 H, when Ibn Rajab was about eight years old; his father had already followed the teachings of the masters of Baghdad before this move. {cite:ibn-rajab-jami-ulum-hikam p. 8} {cite:encyclopaedia-of-islam-2 vol. 3 p. 933}
 
-## Langkah pertama dalam pembelajaran
-Ayahnya mengawasi pendidikannya, terutama di bidang hadis, dan Ibn Rajab menjadi mahir dalam seni menyampaikan rantai transmisi serta ilmu cacat tersembunyi, sebelum mencapai pangkat tertinggi dalam aliran Hanbali dengan menggabungkan studi hadis dan firisprudensi. {cite:ibn-rajab-jami-ulum-hikam pp. 8-9} {cite:encyclopaedia-of-islam-2 vol. 3 p. 933}
+## First steps in learning
+His father oversaw his education, especially in the field of hadith, and Ibn Rajab became a master in the art of transmitting isnads and in the science of hidden defects, before reaching the top ranks of the Hanbali school by combining the study of hadith and fiqh. {cite:ibn-rajab-jami-ulum-hikam pp. 8-9} {cite:encyclopaedia-of-islam-2 vol. 3 p. 933}

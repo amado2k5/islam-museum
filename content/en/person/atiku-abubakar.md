@@ -2,31 +2,30 @@
 id: person/atiku-abubakar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/atiku-abubakar.md}
+translators: []
 ---
 
-# Atiku Abu Bakr
+# Atiku Abubakar
 
-Atiku Abubakar adalah seorang politikus dan pengusaha Nigeria, lahir pada 25 November 1946 di Jada, sebuah desa yang saat itu merupakan bagian dari Kamerun Britania. Ayahnya tenggelam pada tahun 1957, sehingga ia dibesarkan oleh ibunya, Aisha Kandi. Setelah lulus SMA, ia meraih diploma dari School of Sanitation di Kano pada tahun 1967, diploma hukum dari Institute of Administration di Ahmadu Bello University pada tahun 1969, dan kemudian meraih gelar master di bidang Hubungan Internasional dari Anglia Ruskin University pada tahun 2021 {cite:wikipedia-atiku-abubakar-en} {cite:wikipedia-atiku-abubakar-ar} {cite:wikidata-atiku-abubakar}.
+Atiku Abubakar is a Nigerian politician and businessman, born on 25 November 1946 in Jada, a village then part of the British Cameroons. His father drowned in 1957 and he was raised by his mother, Aisha Kande. After secondary school he took a diploma at the School of Hygiene in Kano in 1967 and a law diploma at the Ahmadu Bello University Institute of Administration in 1969, and much later a master's degree in international relations at Anglia Ruskin University in 2021 {cite:wikipedia-atiku-abubakar-en} {cite:wikipedia-atiku-abubakar-ar} {cite:wikidata-atiku-abubakar}.
 
-## Bea Cukai dan Wakil Presiden
+## Customs officer and vice president
 
-Ia bekerja di Otoritas Bea Cukai Nigeria selama dua puluh tahun, naik menjadi Wakil Direktur, dan pensiun pada April 1989 untuk mendedikasikan diri pada bisnis dan politik. Dalam pemilihan 1999, Olusegun Obasanjo memilihnya sebagai wakilnya setelah Atiku sendiri memenangkan nominasi gubernur Adamawa. Ia menjabat sebagai Wakil Presiden dari 29 Mei 1999 hingga 29 Mei 2007, dan terpilih kembali pada 2003 {cite:wikipedia-atiku-abubakar-en}.
+He worked in the Nigeria Customs Service for twenty years, rising to deputy director, and retired in April 1989 to take up business and politics full-time. Having won his party's Adamawa governorship nomination, he was instead selected as Olusegun Obasanjo's running mate for the 1999 election, and served as vice president from 29 May 1999 to 29 May 2007, the pair winning re-election in 2003 {cite:wikipedia-atiku-abubakar-en}.
 
-## Enam Perlombaan Presiden
+## Six runs for the presidency
 
-Ia mencalonkan diri enam kali sebagai presiden tanpa menang: kalah dalam pemilihan pendahuluan Partai Sosial Demokrat pada tahun 1993, menempati posisi ketiga sebagai kandidat dari Kongres Buruh pada tahun 2007, kalah dalam pemilihan pendahuluan Partai Demokrat Rakyat pada tahun 2011 dari Presiden Jonathan, dan pemilihan pendahuluan Kongres Progresif Umum pada tahun 2014 dari Muhammadu Buhari. Ia menjadi calon Partai Demokrat Rakyat pada pemilihan tahun 2019 dan 2023, kalah dari Buhari dan kemudian dari Bola Tinubu, dan Mahkamah Agung menolak bandingnya terhadap hasil tahun 2023. Pada tahun 2025, ia meninggalkan Partai Demokrat Rakyat dan bergabung dengan Kongres Demokrat Afrika {cite:wikipedia-atiku-abubakar-en} {cite:wikipedia-atiku-abubakar-ar}.
+He ran for the presidency six times without winning: he lost the Social Democratic Party primaries in 1993, came third as the Action Congress candidate in 2007, lost the PDP primaries in 2011 to President Goodluck Jonathan and in 2014 to Muhammadu Buhari (by then in the APC), and was the PDP's candidate in the 2019 and 2023 general elections, losing to Buhari and then to Bola Tinubu; the Supreme Court dismissed his challenge to the 2023 result. In 2025 he left the PDP and joined the African Democratic Congress {cite:wikipedia-atiku-abubakar-en} {cite:wikipedia-atiku-abubakar-ar}.
 
-## Gelar Adamawa
+## Adamawa titles
 
-Penguasa tradisional Adamawa memberinya gelar 'Toraki' pada tahun 1982, dan pada Juni 2017 ia menerima gelar 'Menteri' (Menteri Adamawa), serta menyerahkan gelar Toraki kepada putranya Aliu {cite:wikipedia-atiku-abubakar-en}.
+The Lamido of Adamawa gave him the chieftaincy title of Turaki in 1982, and in June 2017 he received the title of Waziri of Adamawa, his former title passing to his son Aliyu {cite:wikipedia-atiku-abubakar-en}.
 
-## Rasa memiliki, sebagaimana dikonfirmasi oleh sumber
+## Affiliation, as the sources attest it
 
-Teks artikel berbahasa Inggris pernah bersaksi bahwa ia adalah Muslim, dalam konteks pernikahannya—istri keempatnya adalah "batas maksimum yang diizinkan untuknya sebagai Muslim"—dan teks Arab tidak mengatakan apa-apa, hanya mengklasifikasikannya di antara "Muslim Nigeria," dan memberikan Wikidata satu nilai terstruktur: "Islam." Ini adalah satu keluarga tekstual dengan gema terstruktur: Islam sudah mapan, tetapi tidak ada sumber dalam bahasa apa pun yang menyebutnya sekte, sehingga catatan museum menjaga nilainya tetap "tidak diketahui" {cite:wikipedia-atiku-abubakar-en} {cite:wikipedia-atiku-abubakar-ar} {cite:wikidata-atiku-abubakar}.
+The English article's text attests once that he is a Muslim, in its account of his marriages — a fourth wife was "the maximum permitted him as a Muslim" — the Arabic article's text says nothing and files him only under "Nigerian Muslims", and Wikidata gives a single structured value, Islam. That is one text family and its structured echo: being a Muslim is attested, but no source in any language names a school for him, so the museum's record keeps the value unknown {cite:wikipedia-atiku-abubakar-en} {cite:wikipedia-atiku-abubakar-ar} {cite:wikidata-atiku-abubakar}.
 
 ## Sources
 
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

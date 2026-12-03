@@ -1,12 +1,12 @@
 ---
 id: person/molla-muhyiddin
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/molla-muhyiddin.md}
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/person/molla-muhyiddin.md}
 ---
-## Ringkasan
-Mawla Muhyiddin Muhammad, salah satu ulama pada masa itu [[person/mehmed-ii|Mohamed Al-Fateh]] {cite:dawlat-uthmaniyya-salabi p. 147}.
+## Summary
+Mawla Muhyiddin Muhammad, one of the scholars of the time [[person/mehmed-ii|Muhammad the Conqueror]] {cite:dawlat-uthmaniyya-salabi p. 147}.
 
-## Media yang menyelamatkan anak
-Al-Selbi menyebutkan bahwa ketika para menteri tidak dapat menjadi penengah bagi seorang anak yang memukuli Hakim Aderneh, mereka memintanya untuk menyelesaikan masalah itu di hadapan Sultan. Ia berkata kepada sang penakluk: "Wakil yang ditunjuk oleh dewan yudisial karena kemarahan telah turun dari pangkat hakim. Ia bukan hakim saat pemukulan, dan tidak perlu melanggar hukum untuk membiarkan kematiannya," kata Sultan Muhammad Khan {cite:dawlat-uthmaniyya-salabi p. 147} Diamlah.
+## The argument that saved the child
+Al-Sallabi reported that when the ministers could not act as an intermediary for a boy who struck Judge Edirne, they asked him to settle the matter before the Sultan. He said to the conqueror: "The deputy appointed by the judicial council out of anger has fallen from the judicial rank. He was not a judge at the time of the beating, and there was no need to break the law until his death was permitted," so Sultan Muhammad Khan {cite:dawlat-uthmaniyya-salabi p. 147} Stay silent.

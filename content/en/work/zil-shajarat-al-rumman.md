@@ -2,11 +2,10 @@
 id: work/zil-shajarat-al-rumman
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/zil-shajarat-al-rumman.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Novel Khaled Hosseini (2013); kisah sebuah keluarga Afghanistan yang membentang dari Kabul hingga Paris dan California, bertanya bagaimana suatu bangsa tersebar di berbagai benua dan tetap terhubung dengan Nakba Pertama. {cite:wikidata}
+## Overview
+The novel by Khaled Hosseini (2013): the story of an Afghan family branching from Kabul to Paris and California, asking how a people scatters across continents and yet stays connected to the first catastrophe. {cite:wikidata}
 
-## Dampak
-Novel-novelnya yang paling saling terkait adalah kronologis; sastra diaspora Afghanistan telah mengeksplorasi pertanyaan tentang memori dan identitas lintas generasi. {cite:wikidata}
+## Legacy
+The most temporally intricate of his novels; it extended Afghan diaspora literature to questions of memory and identity across generations. {cite:wikidata}

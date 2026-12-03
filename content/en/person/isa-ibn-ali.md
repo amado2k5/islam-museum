@@ -2,14 +2,13 @@
 id: person/isa-ibn-ali
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/isa-ibn-ali.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Isa ibn Ali ibn Abdullah ibn al-Abbas. Al-Baldhuri menceritakan dari al-Wuqaydi bahwa ia berada di Rawa, dan bahwa ia terlibat dalam serangan pada tahun itu ketika Michael meninggalkan Darb al-Hadith pada tahun 161 H. {cite:futuh-buldan-maarif-1407}
+Isa ibn Ali ibn Abdallah ibn al-Abbas. Al-Baladhuri relates from al-Waqidi that he was at Marash, and that he raided in that year, when Michael left the Darb al-Hadath in 161 AH. {cite:futuh-buldan-maarif-1407}
 
-## Hari Michael
-Michael berangkat dengan delapan puluh ribu orang dan mencapai gerbang kota. Agen Isa dan penduduk kota keluar untuk melawannya dan menembakkan panah ke arahnya. Dia pura-pura melarikan diri, lalu berbalik melawan mereka dan membunuh delapan pelanggan. Sisanya berlindung di kota, mengepung mereka, lalu mundur menuju Ceyhan. Data menggambarkan Isa sebagai "Emir Marash pada hari serangan," dan dia ikut serta dalam [[event/michael-incursion-161|Serangan Mikhail pada tahun 161 AH]]. {cite:futuh-buldan-maarif-1407}
+## The day of Michael
+Michael went out with eighty thousand men and reached the city gate. The clients of Isa and the people of the city came out against him to fight, and shot arrows at him. He feigned flight, then turned on them and killed eight of the clients. The rest took refuge in the city, and he besieged them, then withdrew toward Jayhan. The data describe Isa as "the amir of Marash on the day of the raid", taking part in [[event/michael-incursion-161|the raid of Michael in 161 AH]]. {cite:futuh-buldan-maarif-1407}
 
-Nomor halaman tidak tercatat dalam data. Memerlukan sumber tambahan.
+The page number is not recorded in the data. It needs an additional source.

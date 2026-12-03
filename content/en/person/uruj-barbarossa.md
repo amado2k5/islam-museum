@@ -2,19 +2,18 @@
 id: person/uruj-barbarossa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/uruj-barbarossa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Aruj ibn Ya'qub ibn Yusuf al-Turki, yang dikenal sebagai Aruj Barbarossa, adalah keturunan penakluk Turki yang menetap di pulau Medalli. Ibunya adalah seorang wanita Muslim Andalusia. {cite:dawlat-uthmaniyya-salabi p.207-209}
+## Overview
+Uruj ibn Ya'qub ibn Yusuf al-Turki, known as Uruj Barbarossa, one of the sons of the Turkish conquerors settled on the island of Mudelli. His mother was an Andalusian Muslim {cite:dawlat-uthmaniyya-salabi p.207-209}.
 
-## Nama
-Al-Sallabi menyebutkan bahwa namanya diambil dari peristiwa Isra dan Mi'raj, dan kemungkinan besar ia lahir pada malam itu. Orang Turki mengucapkannya sebagai 'Ürüj', lalu diarabadikan menjadi 'Uruj'. {cite:dawlat-uthmaniyya-salabi p.207-209}
+## The name
+al-Salabi reports that his name is taken from the event of the Night Journey and Ascension, and he inclines to the view that he was born on that night. The Turks pronounced it "Ouruj", then it was Arabised as "Uruj" {cite:dawlat-uthmaniyya-salabi p.207-209}.
 
-## Jihad Angkatan Laut
-Dia pergi bersama saudaranya. [[person/khayr-al-din-barbarossa|Khair al-Din]] jihad angkatan laut sejak usia muda di Laut Kepulauan, sekitar tahun 1510 M. {cite:dawlat-uthmaniyya-salabi p.207-209}
+## Naval jihad
+He went with his brother [[person/khayr-al-din-barbarossa|Khayr al-Din]] to naval jihad from a young age, in the Archipelago sea, around the year 1510 CE {cite:dawlat-uthmaniyya-salabi p.207-209}.
 
-Mereka kemudian memindahkan aktivitas mereka ke Afrika Utara dan mendirikan markas di pelabuhan Jijel pada tahun 1514 M untuk membebaskan Bejaia dan membantu Muslim Andalusia. Mereka menguasai Aljazair dan beberapa wilayah tetangga. {cite:dawlat-uthmaniyya-salabi p.207-209}
+Then they moved their activity to North Africa, and established a base at the port of Jijel in the year 1514 CE to liberate Bejaia and help the Muslims of al-Andalus. They ruled Algeria and some neighbouring regions {cite:dawlat-uthmaniyya-salabi p.207-209}.
 
-## Efek dan Kematian
-Sebuah penanda marmer masih tersisa di pintu benteng Cherchell yang memuat namanya dan tanggal 924 H (1518 M), serta marmer lain di pintu Masjid Chawas di Aljir. Ia tewas dalam salah satu pertempuran pada tahun 1518 M, digantikan oleh saudaranya Khair al-Din. {cite:dawlat-uthmaniyya-salabi p.207-209}
+## Monuments and death
+A marble slab remained on the gate of the fortress of Cherchell, bearing his name and the date 924 AH (1518 CE), and another marble slab on the gate of the Mosque of al-Shawwas in the capital, Algiers. He was killed in one of the battles in the year 1518 CE, and his brother Khayr al-Din succeeded him {cite:dawlat-uthmaniyya-salabi p.207-209}.

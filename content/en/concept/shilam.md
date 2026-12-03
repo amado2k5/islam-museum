@@ -2,33 +2,32 @@
 id: concept/shilam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/shilam.md}
+translators: [ai]
 ---
 
 ## Nature
-Tanaman herbal yang tumbuh di antara gandum {cite:canon-ibn-sina-print-v1 p.672}
+A herb that grows among the wheat {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Temperament
-Dapat ditempatkan di awal siklus panas pertama dan di akhir siklus pengeringan kedua. {cite:canon-ibn-sina-print-v1 p.672}
+It may be placed at the beginning of the first degree of heating and at the end of the second of drying {cite:canon-ibn-sina-print-v1 p.672}
 
-## Kata kerja dan Properti
-Sekte dan Peleburan {cite:canon-ibn-sina-print-v1 p.672}
+## Actions and properties
+Subtle, cleansing and dissolving {cite:canon-ibn-sina-print-v1 p.672}
 
-## Ornamen
-Oleskan vitiligo dengan belerang dan manfaatnya {cite:canon-ibn-sina-print-v1 p.672}
+## Cosmetics
+It is smeared on bahaq with sulphur and benefits {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Swellings and pustules
-Dengan biji rami, bengkak, dan skrofolla larut, serta dengan kotoran merpati dan biji rami, mereka pecah {cite:canon-ibn-sina-print-v1 p.672}
+With flaxseed it dissolves swellings and scrofula, and with pigeon dung and flaxseed it bursts them {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Wounds and ulcers
-Jika tumbuh bersama gandum, diaplikasikan pada borok dan ditaburkan di atasnya, dan diaplikasikan pada daun palem dan kadang-kadang diaplikasikan sebagai kompres pada luka dengan kulit lobak. Manfaat {cite:canon-ibn-sina-print-v1 p.672}
+What grows of it with the wheat is smeared on ulcers and sprinkled on them and benefits, it is smeared on ringworm, and it is at times laid as a poultice on wounds with radish peel and benefits {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Joints
-Masak dengan air keratin dan aplikasikan sebagai kompres pada sciatica {cite:canon-ibn-sina-print-v1 p.672}
+It is cooked in the water of qaratin and laid as a poultice on sciatica {cite:canon-ibn-sina-print-v1 p.672}
 
-## Organ kepala
-Itu mengejutkan dan membuatmu merasa pusing. {cite:canon-ibn-sina-print-v1 p.672}
+## Organs of the head
+It intoxicates and dazes {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Womb, menses, foetus and desire (labelled book listing, held for the founder's ruling)
-Buku tersebut menyebutkan bahwa ketika digunakan sebagai sterilisator, ia membantu selama kehamilan, terutama untuk tepung jelai. {cite:canon-ibn-sina-print-v1 p.672}
+The book lists that when used as a fumigation it helps conception, especially with barley meal {cite:canon-ibn-sina-print-v1 p.672}

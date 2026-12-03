@@ -2,32 +2,31 @@
 id: person/hasyim-asyari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hasyim-asyari.md}
+translators: []
 ---
-## Ringkasan
-Hashim Ash'ari, seorang ulama Indonesia dan pahlawan nasional, serta pendiri Asosiasi Ulama Nahdlatul, asosiasi Islam terbesar di Indonesia, pada tahun 1926. Ia lahir dengan nama Muhammad Hashim di desa Gidang, wilayah Jumbang, Jawa Timur, dan meninggal pada 25 Juli 1947. Artikel dalam bahasa Inggris sendiri berbeda dalam tanggal lahirnya: menyebutkan 14 Februari 1871 dan 10 April 1875. Wikidata menyebutkan tanggal pertama dan artikel Arab tanggal kedua; museum mencatat perselisihan dan tidak menyelesaikannya dengan satu sumber saja, menyatakan 1871 karena itu adalah konsensus Wikidata dan tanggal pertama dari dua tanggal dalam artikel tersebut. {cite:wikipedia-hasyim-asyari-en} {cite:wikipedia-hasyim-asyari-ar} {cite:wikidata-hasyim-asyari}
+## Summary
+Hasyim Asy'ari was an Indonesian ulama and National Hero, and the founder in 1926 of Nahdlatul Ulama, Indonesia's largest Islamic organisation. He was born Muhammad Hasyim in Gedang, Jombang Regency, East Java, and died on 25 July 1947. The English article itself gives two birth dates — 14 February 1871 and 10 April 1875; Wikidata gives the first and the Arabic article the second. The museum records the discrepancy rather than resolving it on one source, and records the year 1871 as the one Wikidata and the article's first date share. {cite:wikipedia-hasyim-asyari-en} {cite:wikipedia-hasyim-asyari-ar} {cite:wikidata-hasyim-asyari}
 
-## Kehidupan Awal dan Pendidikan
-Muhammad Hashim, putra ketiga dari Al-Kiayi Ash'ari dan Halima, lahir dalam keluarga yang mengelola sekolah agama internal (Bicentrin): kakeknya adalah Al-Kiayi Osman, pendiri Bicentrin Gidang, dan kakeknya adalah pendiri Bicentrin Tambakibiras. Artikel ini menelusuri garis keturunan keluarga ini ke Sultan Hadiwijaya, Raja Bajang, dan dari dia ke Prawijaya VI, raja terakhir Kerajaan Majapahit. {cite:wikipedia-hasyim-asyari-en}
+## Early life and education
+He was born Muhammad Hasyim, the third child of Kyai Asy'ari and Halimah, into a family deeply involved in running pesantrens (Islamic boarding schools): his grandfather Kyai Usman founded the Gedang Pesantren and his great-grandfather founded the Tambakberas Pesantren. The article traces his ancestry to Sultan Hadiwijaya of Pajang, and further to Brawijaya VI, the last king of Majapahit. {cite:wikipedia-hasyim-asyari-en}
 
-Ia menerima pendidikan di bawah Ahmad Khatib Al-Manankabawi, imam dan ulama Masjid Agung, yang juga merupakan guru Ahmed Dahlan, pendiri Asosiasi Mohammadiyah. Mekah mempertemukan para pendiri dua perkumpulan Islam terbesar di Indonesia di bawah satu sheikh. {cite:wikipedia-hasyim-asyari-en}
+He was educated by Ahmad Khatib al-Minangkabawi, an imam at the Masjid al-Haram in Mecca, who was also the teacher of Ahmad Dahlan, founder of Muhammadiyah — so the founders of Indonesia's two largest Islamic organisations shared one teacher in Mecca. {cite:wikipedia-hasyim-asyari-en}
 
-## Mekah dan Pernikahan Awal
-Pada usia dua puluh tahun, ia menikah dengan Khadijah, putri direktur Bescentrin Siwalan Banji, dan setahun kemudian melakukan perjalanan bersamanya ke Mekah. Istrinya meninggal tujuh bulan kemudian, diikuti oleh putranya Abdullah dua bulan kemudian. {cite:wikipedia-hasyim-asyari-en}
+## Mecca and early marriage
+At the age of twenty he married Khadijah, daughter of the leader of Pesantren Siwalan Panji. A year later they went to Mecca; after seven months his wife died, and his son Abdullah died two months after her. {cite:wikipedia-hasyim-asyari-en}
 
-## Becentrin Tiburing
-Pada tahun 1899, ia mendirikan Bicentrin Tiburing, yang pada awal abad kedua puluh menjadi Picentrin terbesar di Jawa, dengan empat ribu siswa pada tahun 1947 dan pusat reformasi pendidikan Islam tradisional. {cite:wikipedia-hasyim-asyari-en} {cite:wikipedia-hasyim-asyari-ar}
+## Pesantren Tebuireng
+In 1899 he founded Pesantren Tebuireng, which became the largest pesantren in Java in the early twentieth century, with four thousand students in 1947, and a centre for the reform of traditional Islamic teaching. {cite:wikipedia-hasyim-asyari-en} {cite:wikipedia-hasyim-asyari-ar}
 
-## Pendirian Nahdlat al-Ulama
-Pada 31 Januari 1926, Hashim Ash'ari, bersama beberapa pemimpin Islam tradisional, mendirikan Asosiasi Nahdlat al-Ulama, yang berarti 'Nahdat al-Ulama' atau 'Kebangkitan Mereka,' untuk menjadi kerangka bagi para ulama dari aliran agama tradisional di Indonesia. Selama pendudukan Jepang, Ash'ari dipenjara selama berbulan-bulan, kemudian dibebaskan, dan kemudian mengambil alih jabatan presiden urusan agama. {cite:wikipedia-hasyim-asyari-en} {cite:wikipedia-hasyim-asyari-ar}
+## Founding Nahdlatul Ulama
+On 31 January 1926 he and several traditional Islamic leaders founded Nahdlatul Ulama ("Awakening of the Ulama") as the organisation of Indonesia's traditionalist scholars and pesantren networks. During the Japanese occupation he was arrested, and several months later released and became Head of Religious Affairs. {cite:wikipedia-hasyim-asyari-en} {cite:wikipedia-hasyim-asyari-ar}
 
 ## Death
-Ia meninggal secara mendadak pada 25 Juli 1947 akibat tekanan darah tinggi, setelah mendengar kabar kemenangan pasukan Belanda dalam Pertempuran Malang. {cite:wikipedia-hasyim-asyari-en}
+He died suddenly on 25 July 1947 of hypertension, after hearing news that Dutch troops were winning a battle in Malang. {cite:wikipedia-hasyim-asyari-en}
 
-## Keluarga dan Warisan
-Ia menikah tujuh kali, dan semua istrinya adalah putri para cendekiawan. Di antara mereka yang disebutkan dalam artikel tersebut adalah Khadija, Nafisa, Nafiqa, dan Mashurura. Putranya, Wahid Hashim, adalah salah satu penyusun Pakta Jakarta dan menjadi Menteri Urusan Agama, serta cucunya Abdul Rahman Wahid menjadi Presiden Indonesia. Universitas Hashim Ashari dinamai menurut namanya, dan Museum Islam Indonesia Kiayi Haji Hashim Ash'ari dinamai menurut namanya, keduanya di Bisenthrine Tiburing di Jumbang. {cite:wikipedia-hasyim-asyari-en}
+## Family and legacy
+He married seven times, all of his wives daughters of ulama; the article names Khadijah, Nafisah, Nafiqah and Masrurah. His son Wahid Hasyim was one of the formulators of the Jakarta Charter and later Minister of Religious Affairs, and his grandson Abdurrahman Wahid became President of Indonesia. He is the namesake of Hasyim Asy'ari University and of the Indonesian Islamic Museum K.H. Hasyim Asy'ari, both at the Tebuireng pesantren in Jombang. {cite:wikipedia-hasyim-asyari-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, registered in `data/source/`.
+- Later translations and edits of this article require periodic review with clear update dates.

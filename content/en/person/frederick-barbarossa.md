@@ -2,12 +2,11 @@
 id: person/frederick-barbarossa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/frederick-barbarossa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Frederick, Raja Jerman. Ibn Ather menggambarkan orang Jerman sebagai tipe bangsa Franka, yang paling banyak dan terkuat. {cite:kamil-ibn-al-athir p.193-194}
+Frederick, king of the Germans. Ibn al-Athir describes the Germans as a kind of the Franks, most numerous of them and fiercest in might. {cite:kamil-ibn-al-athir p.193-194}
 
-## Kampanye
-Pada tahun 586 H, ia berangkat dengan pasukan besar, menargetkan Yerusalem. Ia melakukan perjalanan melalui Konstantinopel dan kemudian ke wilayah Romawi Seljuk, di mana dingin, kelaparan, dan Turkmen menghancurkan sebagian besar pasukannya. Ia kemudian tenggelam di sungai di Armenia, di tempat yang airnya tidak bisa mencapai pinggang pria itu. Kemudian putranya pergi bersama sisa pasukan ke Acre, yang telah menyusut menjadi sekitar seribu orang. {cite:kamil-ibn-al-athir p.193-194}
+## The campaign
+He set out in 586 AH with a great host, aiming for Jerusalem. He took the road through Constantinople and then the lands of the Rum Seljuks, where cold, hunger and the Turkmen destroyed most of his army. He then drowned in a river in the lands of Armenia, at a place where the water does not reach a man's waist. His son then went on with the rest of the army to Acre, which had shrunk to about a thousand men. {cite:kamil-ibn-al-athir p.193-194}

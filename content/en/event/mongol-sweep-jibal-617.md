@@ -2,22 +2,21 @@
 id: event/mongol-sweep-jibal-617
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mongol-sweep-jibal-617.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Pada tahun 617 H, Tatar mencapai [[place/rayy|Penyiraman]] atas permintaan Khwarazm Shah secara tak terduga dari rakyatnya, sehingga mereka mengambil alih dan menjarahnya. Kemudian mereka melanjutkan [[place/hamadan|juga]] Zangjan dan Qazvin, lalu Azerbaijan dan wilayah Karaj. Ini diceritakan oleh Ibn al-Athir dalam 'Al-Kamil'. {cite:kamil-ibn-al-athir p. 409-410}
+## Overview
+In 617 AH the Mongols reached [[place/rayy|al-Rayy]] in pursuit of the Khwarazm Shah, and took it and plundered it while its people were off their guard. Then they went on to [[place/hamadan|Hamadhan]], Zanjan and Qazvin, then Azerbaijan and the lands of the Georgians. Ibn al-Athir relates this in "al-Kamil". {cite:kamil-ibn-al-athir p. 409-410}
 
-## Irigasi ke Qazvin
-Mereka menjarah setiap kota dan desa sepanjang perjalanan. Kepala Hamadhan keluar dengan uang, pakaian, dan ternak mencari perlindungan, tetapi mereka diberi perlindungan dan kemudian meninggalkannya. Mereka berbaris ke Zanjan, lalu Qazvin, di mana penduduknya berlindung dan melawan mereka, memaksa mereka masuk ke kota. Ibn al-Athir dari Qazvin menghitung lebih dari empat puluh ribu tewas. {cite:kamil-ibn-al-athir p. 409-410}
+## From al-Rayy to Qazvin
+They plundered every town and village on their way. The head of Hamadhan went out with money, clothes and animals asking for safe conduct; they granted it and then left them. They went to Zanjan, then to Qazvin, whose people held out and fought them, and they took it by force. Ibn al-Athir counts more than forty thousand killed from the people of Qazvin. {cite:kamil-ibn-al-athir p. 409-410}
 
-## Azerbaijan dan Karaj
-Ketika musim dingin tiba, mereka berbaris ke Azerbaijan, mencapai Tabriz, dan pemiliknya Uzbek ibn al-Bahlwan berdamai dengan mereka atas kekayaan, pakaian, dan ternak. Ibn al-Athir menyebutkan bahwa ia kecanduan minum. Kemudian mereka melarikan diri ke tanah Karaj, di mana sekitar sepuluh ribu orang melawan mereka dan dikalahkan. {cite:kamil-ibn-al-athir p. 409-410}
+## Azerbaijan and the Georgians
+When winter came they moved to Azerbaijan and reached Tabriz, and its lord Uzbek ibn al-Bahlawan made peace with them with money, clothes and animals. Ibn al-Athir says that he was busy with heavy drinking. Then they turned to the lands of the Georgians, where about ten thousand of them fought them and were routed. {cite:kamil-ibn-al-athir p. 409-410}
 
-Seorang Mamluk Turki dari Mamluk Uzbek bernama Aqush bergabung dengan Tatar, mengumpulkan Turkmen dan Kurdi. Ia berbaris di barisan depan mereka menuju Karaj. Karaj berkumpul di dekat [[place/tiflis|Tbilisi]] Dan mereka dikalahkan dalam Dhu al-Qi'dah. {cite:kamil-ibn-al-athir p. 409-410}
+A Turkish slave of Uzbek's slaves, named Aqush, joined the Mongols, gathering Turkmen and Kurds. He marched at their head to Georgia. The Georgians gathered near [[place/tiflis|Tiflis]], and were routed in Dhu al-Qa'da. {cite:kamil-ibn-al-athir p. 409-410}
 
-## Ucapan Ibn al-Athir
-Ibn al-Athir mengatakan tidak diragukan lagi bahwa mereka yang datang setelah perjanjian, akan mengecualikan dan menyangkal peristiwa ini. {cite:kamil-ibn-al-athir p. 409-410}
+## Ibn al-Athir's remark
+Ibn al-Athir says that he has no doubt that whoever comes after them, when time has passed, will find this event hard to believe and will deny it. {cite:kamil-ibn-al-athir p. 409-410}
 
-## Sejarah
-Pada tahun 617 H, dan Gregorian yang bersesuaian (sekitar 1220 M), terjadi transformasi turunan. {cite:kamil-ibn-al-athir p. 409}
+## Date
+617 AH, with a Gregorian equivalent (around 1220 CE) that is derived. {cite:kamil-ibn-al-athir p. 409}

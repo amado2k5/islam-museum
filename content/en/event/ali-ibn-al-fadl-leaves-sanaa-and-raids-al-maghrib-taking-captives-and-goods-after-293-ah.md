@@ -1,13 +1,12 @@
 ---
-id: event/ali-ibn-al-fadl-leaves-sanaa-and-raids-al-maghrib-taking-captives-and-goods-after-293-ah
+id: "event/ali-ibn-al-fadl-leaves-sanaa-and-raids-al-maghrib-taking-captives-and-goods-after-293-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ali-ibn-al-fadl-leaves-sanaa-and-raids-al-maghrib-taking-captives-and-goods-after-293-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ibn al-Fadl meninggalkan Sana'a menuju tempat bernama Qadam, lalu menuju Shayban, dan kemudian ke Maroko, di mana pasukannya menjarah, mengambil wanita, dan menyita properti.
+Ibn al-Fadl left Sanaa for the place called Qadam, then went to Shiban, then to al-Maghrib, where his men plundered, took women captive and seized property.
 
 ## Detail
-Ibn al-Fadl menghentikan pasukannya menjarah pada hari Minggu, lima hari sebelum akhir Muharram, dan meninggalkan Sana'a hari itu menuju tempat bernama Qadam. Ia bertempur di sana selama sekitar lima puluh hari tanpa kemenangan, dan tidak ada orang di sana yang mendekatinya. Ibn al-Yafi tewas di Qadam bersama sekelompok anak buahnya. Kemudian Ibn al-Fadl pergi ke Shayban, bertemu rekannya di sana, dan tinggal bersamanya selama sekitar sebulan. Ia kemudian pergi ke Maroko dan berkemah di Beit Khawlan, di mana anak buahnya menjarah Maroko, mengambil wanita, dan menyita harta. Frasa tercetak untuk hari itu diberikan lima malam sebelum akhir Muharram; catatan tersebut disimpan seperti yang dicetak.
+Ibn al-Fadl held back his men from plunder on Sunday, five days before the end of Muharram, and left Sanaa that day for the place called Qadam. He fought there for about fifty days without winning, and the people there did not come close to him. Ibn al-Yafi'i was killed at Qadam with a group of his men. Ibn al-Fadl then went to Shiban, met his companion there, and stayed with him about a month. Then he went to al-Maghrib and camped at Bayt Khawlan, and his men plundered al-Maghrib, took women captive and seized property. The printed phrase for the day gives five nights before the end of Muharram; the record keeps it as printed.

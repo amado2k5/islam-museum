@@ -2,20 +2,16 @@
 id: person/al-rabi-ibn-khuthaym
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-rabi-ibn-khuthaym.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
+## Overview
+Al-Rabi' ibn Khuthaym al-Thawri, one of the ascetic Successors. Ali sent him against the Daylam and appointed him over four thousand Muslims. {cite:futuh-buldan-maarif-1407}
 
-## Ringkasan
-Al-Rabi' ibn Khuthaym al-Thawri adalah salah satu pertapa Tabi'in. Ia diserang oleh Ali al-Daylam dan memberinya kontrak dengan empat ribu Muslim. {cite:futuh-buldan-maarif-1407}
+## His mosque in Qazwin
+Al-Baladhuri says there is a well-known mosque in Qazwin attributed to al-Rabi'. There was a tree in it that the common people touched for blessing; it is said that he planted his toothstick in the ground and it sprouted until it became that tree. The agent of Tahir ibn Abd Allah ibn Tahir cut it down in the caliphate of al-Mutawakkil, fearing that people would be tempted by it. The report of the toothstick is attributed to "it is said". {cite:futuh-buldan-maarif-1407}
 
-## Masjidnya di Caspian
-Al-Baladhuri menyebutkan bahwa ada sebuah masjid terkenal di Qazvin yang dikaitkan dengan Rabi'. Dulu ada sebuah pohon yang digunakan oleh rakyat biasa untuk mengelap, dan konon ia menanam miswak-nya di tanah, sehingga pohon itu menjadi berdaun hingga pohon itu tetap ada. Gubernur Tahir ibn Abdullah ibn Tahir menebangnya selama kekhalifahan al-Mutawakkil karena takut orang-orang akan tergoda olehnya. Berita tentang miswake itu dikaitkan dengan 'dikatakan begitu.' {cite:futuh-buldan-maarif-1407}
+The data link him with [[event/conquest-of-qazwin|the conquest of Qazwin]]. His death and the rest of his life need an additional source.
 
-Dan musim semi terhubung dengan sebuah peristiwa [[event/conquest-of-qazwin|Penaklukan Kaspia]] Dalam data.
+## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 7)
 
-Butuh sumber tambahan: kematiannya dan sisa biografinya.
-
-## Dari pelajaran Sheikh Omar Abdul Kafi: Penafsiran Al-Qur'an (Episode 7)
-
-Sang Sheikh menceritakan bahwa Al-Rabi' ibn Khuthaym adalah seorang ulama besar, dan bahwa ia memiliki sebuah ruangan di rumahnya yang berisi makam, dan ketika dunia menyerangnya, ia akan pergi ke kubur itu (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:41:30}. Dia mengatakan bahwa kehidupan duniawi, orang-orang, dan dosa menyerangnya, sehingga dia pergi ke kubur untuk melanjutkan pekerjaannya kembali, dan dia menyebutkan bahwa dia meminta untuk kembali berbuat baik setiap hari (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:42:00}.
+The Sheikh relates that al-Rabi' ibn Khuthaym was a great scholar, and that he made a room in his house with a grave in it, and when the world pressed upon him he would go to that grave (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:41:30}. He says that the world, people and sins would press upon him and he would go to the grave to resume his work afresh, and he gives it in his name that every day he asks to be returned in order to do good (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:42:00}.

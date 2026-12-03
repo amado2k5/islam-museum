@@ -2,11 +2,10 @@
 id: concept/zij-sabi-order-of-the-bodies-by-size
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-order-of-the-bodies-by-size.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Urutan ukuran
-Teks tersebut memberikan urutan benda-benda di dunia berdasarkan ukuran: Matahari pertama, lalu lima belas bintang yang dinamai magnitudo pertama, kemudian Jupiter, kemudian Saturnus, kemudian bintang-bintang tetap lainnya dengan magnitudo kedua, kemudian Mars, kemudian Bumi, kemudian Bulan, kemudian Venus, dan akhirnya Merkurius, objek terkecil di dunia. {cite:zij-sabi-nallino-byblion p.189}
+## The order of size
+The text gives the order of the bodies of the world by size: the Sun first, then the fifteen stars named in the first magnitude, then Jupiter, then Saturn, then the other fixed stars of the second magnitude, then Mars, then the Earth, then the Moon, then Venus, and last Mercury, the smallest of the bodies of the world. {cite:zij-sabi-nallino-byblion p.189}
 
-## Enam derajat
-Teks membagi bintang tetap dalam gambar menjadi enam magnitudo; setiap kategori di bawah lima belas bintang berkurang ukurannya menjadi enam besar, di mana ukuran bintang enam belas kali ukuran Bumi. {cite:zij-sabi-nallino-byblion pp.189-190}
+## The six magnitudes
+The text divides the fixed stars in the figures into six magnitudes; each class below the fifteen stars decreases in size down to the sixth magnitude, where a star is sixteen times the Earth's size. {cite:zij-sabi-nallino-byblion pp.189-190}

@@ -2,17 +2,17 @@
 id: person/amra-wife-of-habib-al-ajami
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/amra-wife-of-habib-al-ajami.md}
+translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
+provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sifat-al-safwa-tartusi-2012 p.712" }
 ---
-## Ringkasan
-Umrah istri pertapa Basri Habib Abu Muhammad al-Ajmi, yang ditulis oleh Ibn al-Jawzi dalam [[work/sifat-al-safwa|Karakteristik elit]] di antara para pemuja [[place/basra|Basra]] (Terjemahan 595). {cite:sifat-al-safwa-tartusi-2012 p.712}
+## Summary
+Amra was the wife of the Basran ascetic Habib Abu Muhammad al-Ajami; Ibn al-Jawzi gives her entry among the women ascetics of [[place/basra|Basra]] in [[work/sifat-al-safwa|Sifat al-Safwa]] (no. 595). {cite:sifat-al-safwa-tartusi-2012 p.712}
 
-## Dalam sihir
-Diceritakan dari Al-Husayn ibn Abd al-Rahman dari beberapa sahabatnya bahwa suatu malam dia terbangun saat suaminya tertidur, sehingga dia membangunkannya saat fajar dan berkata kepadanya: Bangunlah, kawan, malam telah berlalu dan hari telah tiba, dan di hadapanmu ada jalan panjang dan persediaan yang sedikit, dan kafilah orang benar telah maju di depan kami sementara kami masih tinggal. {cite:sifat-al-safwa-tartusi-2012 p.712}
+## Before dawn
+From al-Husayn ibn Abd al-Rahman, from one of his companions: one night she woke while her husband slept, and roused him before dawn, saying: "Get up, man — the night has gone and the day has come; before you is a long road and little provision, the caravans of the righteous have set out ahead of us, and we have stayed behind." {cite:sifat-al-safwa-tartusi-2012 p.712}
 
-## patah hati
-Diceritakan dari Muslim ibn Ibrahim dari Suhail, saudara Hazm, bahwa matanya mengeluh, sehingga dikatakan kepadanya: Bagaimana kamu menemukan dirimu? Dia berkata: Hatiku lebih sakit daripada sakitnya mataku. {cite:sifat-al-safwa-tartusi-2012 p.712}
+## The pain of the heart
+From Muslim ibn Ibrahim, from Suhayl the brother of Hazm: when her eye was ailing she was asked how she felt, and said, "The pain of my heart is worse than the pain of my eye." {cite:sifat-al-safwa-tartusi-2012 p.712}
 
-## Untuk pengunjung muda
-Umrah biasa membangunkan suaminya sebelum fajar untuk berdoa, memberitahunya bahwa jalan menuju akhirat panjang dan orang-orang benar telah mendahului kita.
+## For young visitors
+Amra woke her husband before dawn to pray, telling him that the road to the next life is long and that good people had already gone ahead.

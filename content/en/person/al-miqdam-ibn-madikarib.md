@@ -2,21 +2,17 @@
 id: person/al-miqdam-ibn-madikarib
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-miqdam-ibn-madikarib.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/al-miqdam-ibn-madikarib|Al-Miqdam bin Maadi Karb]] ibn Amr ibn Yazid, dikenal sebagai Abu Karima, dan dikatakan Abu Yahya {cite:ibn-hajar-isaba p.1458}. "Ia menemani Nabi" dan menceritakan hadits darinya, yang diceritakan oleh Khalid ibn al-Walid, Mu'adh, dan Abu Ayyub, lalu menetap di Homs {cite:ibn-hajar-isaba p.1458}.
+## Summary
+[[person/al-miqdam-ibn-madikarib|Al-Miqdam ibn Ma'dikarib]] ibn Amr ibn Yazid, kunya Abu Karima — or Abu Yahya, it is said {cite:ibn-hajar-isaba p. 1458}. He "kept the Prophet's company" and related hadiths from him, and related from Khalid ibn al-Walid, Mu'adh and Abu Ayyub; he settled in Homs {cite:ibn-hajar-isaba p. 1458}.
 
-## Para narator darinya
-Putranya Yahya, cucu-cucunya Saleh ibn Yahya, Khalid ibn Ma'dan, Habib ibn Ubaid, Yahya ibn Jabir al-, al-Shaabi, Shurayh ibn Ubaid, Abd al-Rahman ibn Abi Awf, dan lainnya menceritakan dari beliau. {cite:ibn-hajar-isaba p.1458}.
+## His transmitters
+From him relate his son Yahya, his grandson Salih ibn Yahya, Khalid ibn Ma'dan, Habib ibn Ubayd, Yahya ibn Jabir al-Ta'i, al-Sha'bi, Shurayh ibn Ubayd, Abd al-Rahman ibn Abi Awf and others {cite:ibn-hajar-isaba p. 1458}.
 
-## Apakah dia melihat Nabi?
-Al-Baghawi menceritakan dari Abu Yahya Salim al-Kala'i dan berkata: Kami berkata kepada pria pemberani, wahai Abu Karima, bahwa orang-orang mengklaim kamu tidak melihat Nabi. Dia berkata: "Ya, demi Allah, aku telah melihatnya, dan dia telah mengambil dalungku, dan aku berjalan bersama pamanku." {cite:ibn-hajar-isaba p.1459}.
+## Did he see the Prophet?
+Al-Baghawi records through Abu Yahya Sulaym al-Kila'i: we said to al-Miqdam, Abu Karima, the people claim you never saw the Prophet — he said: "yes by God, I saw him, and he took hold of my earlobe while I was walking with an uncle of mine" {cite:ibn-hajar-isaba p. 1459}.
 
-## Kematiannya
-Ibn Sa'd menyebutnya pada generasi keempat rakyat Levant, dan berkata: Ia meninggal pada tahun delapan puluh tujuh pada usia sembilan puluh satu tahun, dan ia menyebutkan pendapat lain pada tahun kematiannya {cite:ibn-hajar-isaba p.1458}.
-
-## In the Encyclopedia of Islamic Content
-Kartu al-Muqdam ibn Ma'ad Yakrab al-Kindi diidentifikasi sebagai teman dari delegasi yang datang kepada Nabi dari Kinda, yang termasuk di antara umat Levant, dan menyatakan bahwa ia meninggal di al-Sham pada tahun 87 pada usia sembilan puluh satu {cite:islamenc 108/10405}.
+## His death
+Ibn Sa'd lists him in the fourth class of the people of Syria, saying he died in year eighty-seven at ninety-one years of age, and mentions other views on the year of his death {cite:ibn-hajar-isaba p. 1458}.

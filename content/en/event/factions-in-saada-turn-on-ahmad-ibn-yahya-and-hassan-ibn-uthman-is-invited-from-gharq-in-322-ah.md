@@ -1,13 +1,12 @@
 ---
-id: event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah
+id: "event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Perselisihan di Sa'da membuat orang-orang menjauh dari Ahmad ibn Yahya, dan Hasan ibn Uthman dinamai setelah tenggelam pada tahun 322 H.
+A feud in Sa'da turns people away from Ahmad ibn Yahya, and Hassan ibn Uthman is invited from Gharq in 322 AH.
 
 ## Detail
-Pada awal tahun 322 H, terjadi konflik di Sa'ad antara beberapa faksi; orang Sana'a berpihak pada salah satu dari mereka. Ahmad ibn Yahya tetap tinggal di rumahnya, sementara yang lain berbalik melawannya. Mereka menulis surat kepada Hasan ibn Uthman ibn Ahmad ibn Yafur, yang hidup dalam keadaan tenggelam, dan mengundangnya. Ia pergi ke Jabal Barat, membagikan uang yang dimilikinya, dan mencapai Banu al-Harith di Najran pada Rabi' al-Thani tahun itu. Teks asli mengandung celah pada titik ini, seperti yang ditunjukkan oleh editor. Faksi-faksi tersebut disebutkan dalam bahasa Arab seperti yang dicetak; mereka tidak diulang dalam bahasa Inggris atau Urdu.
+Early in 322 AH a feud breaks out in Sa'da between several factions; the people of Sanaa side with one of them. Ahmad ibn Yahya keeps to his house, and others turn against him. They write to Hassan ibn Uthman ibn Ahmad ibn Ya'fur, who was living at Gharq, and invite him. He goes to Mount Barat, gives away the money he had with him, and reaches the Bani al-Harith at Najran in Rabi II of that year. The original has a gap in the text at this point, noted by the editor. The factions are named in the Arabic as printed; they are not repeated in the English and Urdu.

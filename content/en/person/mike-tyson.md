@@ -2,40 +2,39 @@
 id: person/mike-tyson
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mike-tyson.md}
+translators: []
 ---
 
 # Mike Tyson
 
-## Ringkasan
+## Summary
 
-Michael Gerard Tyson lahir di Brooklyn, New York City, pada 30 Juni 1966.{cite:wikipedia-mike-tyson-en}{cite:wikidata-mike-tyson}
-Ia dijuluki 'Iron Man' dan 'The Dynamite Kid,' dan memenangkan sembilan belas pertarungan profesional pertamanya dengan knockout, 12 di antaranya di ronde pertama.{cite:wikipedia-mike-tyson-en}
-Pada 22 November 1986, ia mengalahkan Trevor Berbecke, menjadi juara kelas berat termuda dalam sejarah pada usia dua puluh tahun empat bulan, kemudian mengumpulkan gelar World Boxing Association, World Boxing Council, dan International Boxing Federation secara bersamaan.{cite:wikipedia-mike-tyson-en}
-Michael Spinks turun dalam 91 detik pada tahun 1988, menjadi juara linear, dan kehilangan gelarnya kepada Buster Douglas pada Februari 1990.{cite:wikipedia-mike-tyson-en}
-Ia dinyatakan bersalah atas pemerkosaan pada tahun 1992 dan menjalani hukuman tiga tahun dari hukuman penjara enam tahun, merebut kembali gelar Liga dan Dewan pada tahun 1996, kalah dari Evander Holyfield pada November tahun yang sama, dan tereliminasi dalam pertandingan ulang pada Juni 1997 karena menggigit telinga Holyfield.{cite:wikipedia-mike-tyson-en}
-Ia pensiun pada tahun 2005 dan kembali dalam pertandingan melawan Jake Paul pada 15 November 2024; rekor kariernya adalah 59 pertarungan, 50 kemenangan (44 lewat KO), dan 7 kekalahan.{cite:wikipedia-mike-tyson-en}
+Michael Gerard Tyson was born in Brooklyn, New York City on 30 June 1966.{cite:wikipedia-mike-tyson-en}{cite:wikidata-mike-tyson}
+Known as Iron Mike and Kid Dynamite, he won his first 19 professional fights by knockout, 12 of them in the first round.{cite:wikipedia-mike-tyson-en}
+On 22 November 1986 he beat Trevor Berbick to become, at 20 years and 4 months, the youngest heavyweight champion in history, and he went on to hold the WBA, WBC and IBF titles simultaneously.{cite:wikipedia-mike-tyson-en}
+He knocked out Michael Spinks in 91 seconds in 1988 to become lineal champion, and lost his titles to Buster Douglas in February 1990.{cite:wikipedia-mike-tyson-en}
+Convicted of rape in 1992, he served three years of a six-year sentence, regained the WBA and WBC titles in 1996, lost to Evander Holyfield that November, and was disqualified in the June 1997 rematch for biting Holyfield's ears.{cite:wikipedia-mike-tyson-en}
+He retired in 2005 and returned for a comeback bout against Jake Paul on 15 November 2024; his career record is 59 fights, 50 wins (44 by knockout) and 7 losses.{cite:wikipedia-mike-tyson-en}
 
 ## Career
 
-Tyson berlatih di bawah bimbingan Kos D'Amato dan beralih menjadi tinju profesional pada tahun 1985.{cite:wikipedia-mike-tyson-en}
-Setelah dibebaskan dari penjara pada tahun 1995, ia merebut kembali gelar dunia melawan Frank Bruno dan Bruce Seldon pada tahun 1996 sebelum pertandingan melawan Holyfield.{cite:wikipedia-mike-tyson-en}
-Ia kalah dari Lennox Lewis pada Juni 2002 dan pensiun setelah kalah dari Kevin McBride pada Juni 2005.{cite:wikipedia-mike-tyson-en}
-Artikel berbahasa Arab menyebutkan dua medali emasnya di Olimpiade Remaja tahun 1981 dan 1982, serta medali emas di Kejuaraan Sarung Tangan Emas Nasional tahun 1984 saat ia masih amatir.{cite:wikipedia-mike-tyson-ar}
+Tyson was trained by Cus D'Amato and turned professional in 1985.{cite:wikipedia-mike-tyson-en}
+After his release from prison in 1995 he regained world titles against Frank Bruno and Bruce Seldon in 1996 before the two Holyfield bouts.{cite:wikipedia-mike-tyson-en}
+He lost to Lennox Lewis in June 2002 and retired after a loss to Kevin McBride in June 2005.{cite:wikipedia-mike-tyson-en}
+The Arabic article notes his two Junior Olympic gold medals of 1981 and 1982 and his 1984 national Golden Gloves gold medal as an amateur.{cite:wikipedia-mike-tyson-ar}
 
-## Posisi dan Kritik
+## Positions and criticism
 
-Bagian ini menyajikan berbagai situasi menurut sumber dan bukan penilaian museum.
-Artikel berbahasa Inggris menyebutkan bahwa Tyson dibesarkan sebagai Katolik, dibaptis pada tahun 1988, kemudian masuk Islam, dan mencatat bahwa ia memeluk Islam sebelum masuk penjara serta tidak berusaha memperbaiki apa yang beredar di media.{cite:wikipedia-mike-tyson-en}
-Artikel dalam bahasa Inggris dan Arab menyebutkan bahwa media secara keliru mengklaim bahwa ia memeluk Islam selama penahanannya dan mengambil nama Malik Abdulaziz, serta beberapa sumber menyebutkan nama Malik Shabazz, dan ia tidak pernah mengubah nama aslinya menjadi nama Islam.{cite:wikipedia-mike-tyson-en}{cite:wikipedia-mike-tyson-ar}
-Artikel dalam bahasa Urdu mengklaim bahwa ia mengambil nama Malik Umar bin Abdul Aziz setelah menerima Islam; Wikipedia juga mencantumkan 'Malik Abdulaziz' di antara nama-nama lainnya. Mengenai nama, museum mengikuti artikel dalam bahasa Inggris dan Arab dan tidak mencantumkan nama tersebut dalam datanya.{cite:wikipedia-mike-tyson-ur}{cite:wikidata-mike-tyson}
-Artikel berbahasa Inggris menyebutkan dua tahun hidupnya pada Juli 2010 dan Desember 2022, serta pernyataannya pada Desember 2013 bahwa ia sangat bersyukur menjadi Muslim dan membutuhkan Tuhan dalam hidupnya.{cite:wikipedia-mike-tyson-en}
-Tidak ada sumber yang menyebutkan doktrinnya, sehingga catatan museum tentang doktrinnya "tidak diketahui."{cite:wikipedia-mike-tyson-en}{cite:wikipedia-mike-tyson-ar}{cite:wikipedia-mike-tyson-ur}
+This section sets out different positions as reported in the sources. It is not a verdict by the museum.
+The English article records that Tyson was raised Catholic, was baptized as a Baptist in 1988, and later converted to Islam, stating that he converted before entering prison and made no effort to correct media reporting.{cite:wikipedia-mike-tyson-en}
+The English and Arabic articles both state that it was falsely claimed that he converted in prison and adopted the Muslim name Malik Abdul Aziz, that some sources report the name as Malik Shabazz, and that he never changed his given name to an Islamic one.{cite:wikipedia-mike-tyson-en}{cite:wikipedia-mike-tyson-ar}
+The Urdu article instead asserts that he took the name Malik Umar bin Abdul Aziz after accepting Islam; Wikidata also lists Malik Abdul Aziz among his aliases. On the name, the museum follows the English and Arabic articles and does not carry the name in its data.{cite:wikipedia-mike-tyson-ur}{cite:wikidata-mike-tyson}
+The English article records his Umrah journeys of July 2010 and December 2022 and his December 2013 statement that he was very grateful to be a Muslim and needs Allah in his life.{cite:wikipedia-mike-tyson-en}
+No source names a school for him, so his school is recorded in the museum's data as unknown.{cite:wikipedia-mike-tyson-en}{cite:wikipedia-mike-tyson-ar}{cite:wikipedia-mike-tyson-ur}
 
-## Referensi
+## References
 
-- Mike Tyson — Wikipedia bahasa Inggris{cite:wikipedia-mike-tyson-en}
-- Mike Tyson — Wikipedia bahasa Arab{cite:wikipedia-mike-tyson-ar}
+- Mike Tyson — English Wikipedia{cite:wikipedia-mike-tyson-en}
+- Mike Tyson — Arabic Wikipedia{cite:wikipedia-mike-tyson-ar}
 - Mike Tyson — Urdu Wikipedia{cite:wikipedia-mike-tyson-ur}
 - Mike Tyson — Wikidata Q79031{cite:wikidata-mike-tyson}

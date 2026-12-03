@@ -2,29 +2,28 @@
 id: person/yahya-ibn-yahya-al-laythi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yahya-ibn-yahya-al-laythi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Yahya ibn Yahya ibn Kathir al-Laythi al-Andalusi, dari al-Andalus. Ia datang ke [[person/malik-ibn-anas|Malik ibn Anas]] di Madinah, dan ia mempelajari Muwatta darinya, menjadikan narasinya sebagai Muwatta yang paling terkenal dan tersebar luas di Maroko dan al-Andalus. {cite:muwatta-maruf-1997}
+## Overview
+Yahya ibn Yahya ibn Kathir al-Laythi al-Andalusi, from al-Andalus. He came to [[person/malik-ibn-anas|Malik ibn Anas]] in Medina and took the Muwatta' from him, so that his transmission became the best known and the most widely spread of the transmissions of the Muwatta' in the Maghrib and al-Andalus {cite:muwatta-maruf-1997}.
 
-## Statusnya di Al-Andalus
-Al-Maqri menceritakan dari Ibn Hazm bahwa Yahya diterima oleh sultan terkait hakim, karena hakim di al-Andalus hanya diangkat atas nasihatnya, namun ia tidak pernah memegang jabatan hakim. {cite:nafh-tib-maqqari p. 13}
+## His standing in al-Andalus
+al-Maqqari transmits from Ibn Hazm that Yahya's word was accepted by the sultan in the matter of judges, so no judge was appointed in al-Andalus except on his advice, though he himself never took up the judgeship {cite:nafh-tib-maqqari p. 13}.
 
-Al-Maqri menyebutkan dari Ibn al-Faradi bahwa tidak ada seorang pun dari Andalusia yang diberikan kasih atau status yang lebih besar dari yang diberikan kepada Yahya. {cite:nafh-tib-maqqari p. 13}
+al-Maqqari transmits from Ibn al-Faradi that none of the people of al-Andalus was given the favour and the high rank that were given to Yahya {cite:nafh-tib-maqqari p. 13}.
 
-## Perjalanan ke Malik
-Sebuah cerita diceritakan tentang dirinya dalam pertemuan Malik: Dikatakan, 'Gajah itu hadir,' sehingga semua orang pergi kecuali Yahya, yang mengatakan dia datang dari al-Andalus untuk belajar dari Malik, bukan untuk melihat gajah itu. Malik menyebutnya 'orang bijak al-Andalus.' {cite:nafh-tib-maqqari p. 11}
+## The journey to Malik
+A story is told of him in Malik's assembly: it was said "the elephant has come", and everyone went out except Yahya. He said that he had come from al-Andalus to learn from Malik, not to see the elephant, and Malik named him "the intelligent one of al-Andalus" {cite:nafh-tib-maqqari p. 11}.
 
 ## Death
-Sumber menyebutkan kematiannya pada tahun 234 AH di Rajab, dan makamnya berada di Cordoba. {cite:nafh-tib-maqqari p. 11}
+The sources give his death as the year 234 AH, in Rajab, and his grave is in Cordoba {cite:nafh-tib-maqqari p. 11}.
 
 ## Notes
-- Tanggal lahirnya (152 H) dan kematiannya memerlukan sumber kedua; pembacaan tahun kematian dalam edisi ini tidak pasti (244 atau 234). Sumber tambahan diperlukan.
+- His date of birth (152 AH) and of death need a second source. The reading of the year of death in the edition is not certain (244 or 234). The entry needs an additional source.
 
-## Di jalan emas
-Al-Dhahabi menyebutkan bahwa ia adalah Yahya ibn Yahya ibn Kathir ibn Waslas ibn Shaymlal ibn Manghaya, Imam dan ahli hukum besar Andalusia, Abu Muhammad al-Laythi al-Barbari al-Masmudi al-Andalusi al-Qurtubi, lahir pada tahun seratus lima puluh dua. {cite:siyar-alam-nubala-ideas-house p.4215}
+## In al-Dhahabi's Siyar
+Al-Dhahabi gives him as Yahya ibn Yahya ibn Kathir ibn Wisalas, the great imam and jurist of al-Andalus, Abu Muhammad al-Laythi of Berber Masmuda stock, from Cordoba, born in 152 AH. {cite:siyar-alam-nubala-ideas-house p.4215}
 
-Ia melakukan perjalanan ke Timur pada masa akhir Malik, di mana ia mendengar Muwatta kecuali untuk bab-bab pengasingan, yang ia ragukan pernah mendengar darinya. Ia menceritakan dari Ziyad Shabtoon dari Malik, dan mendengar dari al-Layth ibn Sa'd, Sufyan ibn Uyaynah, Abdullah ibn Wahb, dan Abd al-Rahman ibn al-Qasim al-'Atqi. Ia mengumpulkan sepuluh buku pertanyaan dan edisi dari Ibn al-Qasim, tinggal hingga Malik meninggal, dan menghadiri pemakamannya. Kemudian ia kembali ke Cordoba dengan pengetahuan besar, di mana ia mulai bekerja dan menjadi terkenal luas karena ketenarannya. {cite:siyar-alam-nubala-ideas-house p.4215}
+He travelled east late in Malik's life and heard the Muwatta from him except for some chapters of i'tikaf, which he doubted hearing and narrated instead from Ziyad Shabtun from Malik; he also heard al-Layth ibn Sa'd, Sufyan ibn 'Uyayna, 'Abdallah ibn Wahb and 'Abd al-Rahman ibn al-Qasim, from whom he carried ten volumes of questions and legal issues. He stayed until Malik died and witnessed his funeral, then returned to Cordoba with abundant knowledge, took the lead in teaching, and students thronged to him. {cite:siyar-alam-nubala-ideas-house p.4215}
 
-Disebutkan bahwa ia mengambil tunggangan Al-Layth dan hambanya mencoba menghentikannya, tetapi Al-Layth berkata: Tinggalkan dia, lalu berkata kepadanya: Pengetahuan membantumu, dan hari-hari berlalu hingga ia melihat itu. {cite:siyar-alam-nubala-ideas-house p.4215}
+It is reported that he took hold of al-Layth's stirrup, and when al-Layth's servant moved to stop him, al-Layth said "leave him", then told him: "knowledge has served you" — and the days proved it so. {cite:siyar-alam-nubala-ideas-house p.4215}

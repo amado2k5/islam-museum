@@ -2,11 +2,7 @@
 id: concept/nataf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nataf.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Mencabut dalam bahasa berarti mencabut rambut dan bulu, dan dibedakan dengan mencukur dengan mencukur menggunakan musa, dari mencukur bulu kemaluan, dan dari 'ihf', yaitu memegang rambut dengan benang. Dilarang bagi orang dalam ihram untuk mencabut rambut dari bagian tubuh mana pun sebelum mematahkannya, dan fidya diperlukan untuk itu. Buktinya adalah ayat 'Yang Maha Kuasa mengenai mencukur.' Siapa pun yang mencabut bulu berburu di tempat suci atau dalam keadaan ihram di dalamnya, putusan tentang tanggung jawab perburuan yang robek dan nyawanya sendiri jika ia meninggal sangat rinci. Para ahli hukum berbeda pendapat mengenai mencabut rambut wajah wanita; dikatakan itu jatuh di bawah rambut depan yang dilarang, sementara yang lain tidak setuju. Mencabut bulu ketiak adalah sifat alami, berdasarkan hadits Abu Huraira mengenai sifat alami. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15488} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15489} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15490} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15491} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15492}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mendefinisikan pencabutan sebagai pengangkatan rambut dan bagian tubuh serupa, dan menyebutkan bahwa itu berarti menghilangkan benda halus dan lunak yang tertanam dengan menariknya secara ringan dan intens, termasuk mencabut bulu {cite:islamenc 105/1691}.
+## Summary
+Natf, in the lexicon, is to pluck hair, wool or feathers. It differs from shaving with a blade (halq), from shaving the pubic area (istihdad), and from removing hair with thread (hafh), though each removes hair. A pilgrim in the state of ihram may not pluck hair from any part of the body before he leaves it, and must pay a ransom (fidya) if he does; the ban is drawn by analogy from the verse on shaving the head. Plucking the feathers of game in the sacred enclosure makes one liable for their value, and the rules cover the owing of the game, its death and the liability for the plucker's own act. Scholars differ on plucking a woman's facial hair, with some counting it as the forbidden removal of hair (namas), and others disagreeing. Plucking the hair of the armpit is among the practices of natural disposition (fitra), from the hadith of Abu Hurayra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15488} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15489} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15490} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15491} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15492}

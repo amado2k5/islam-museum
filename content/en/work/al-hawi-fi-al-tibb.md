@@ -2,14 +2,13 @@
 id: work/al-hawi-fi-al-tibb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-hawi-fi-al-tibb.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-"Al-Hawi fi al-Tib" (Buku Komprehensif tentang Kedokteran) oleh Abu Bakr [[person/al-razi-abu-bakr|Al-Razi]], sebuah karya medis utama. Salinan yang dibacakan di sini adalah volume pertama, yang terdiri dari tiga bagian: penyakit kepala, penyakit mata, dan penyakit telinga, hidung, dan gigi {cite:hawi-razi-dar-kutub-ilmiyya p.1}.
+## Summary
+"Al-Hawi fi al-Tibb" (The Comprehensive Book on Medicine) by Abu Bakr [[person/al-razi-abu-bakr|al-Razi]], a large medical work. The copy read here is its first volume, which contains three parts: diseases of the head, diseases of the eye, and diseases of the ear, nose and teeth {cite:hawi-razi-dar-kutub-ilmiyya p.1}.
 
-## Bagian Satu
-Bagian pertama dimulai dengan penyakit kepala {cite:hawi-razi-dar-kutub-ilmiyya p.5}.
+## The first part
+The first part begins with diseases of the head {cite:hawi-razi-dar-kutub-ilmiyya p.5}.
 
-## Catatan tentang edisi
-Teks yang dapat dibaca adalah edisi Beirut yang diterbitkan oleh Dar Al-Kutub Al-Ilmiyya. Tahun penerbitan dan rincian tinjauannya belum diverifikasi. Halaman judul menampilkan tanggal kematian penulis dengan cara yang sulit dibaca secara otomatis, sehingga tanggal ini tidak tercatat di sini.
+## A note on the edition
+The text read is the Beirut edition published by Dar al-Kutub al-ʿIlmiyya. Its year of publication and the details of its review have not yet been verified. The title page gives the author's date of death in a form that is hard to read in automatic extraction, so that date is not recorded here.

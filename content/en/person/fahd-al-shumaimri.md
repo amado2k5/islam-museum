@@ -2,33 +2,32 @@
 id: person/fahd-al-shumaimri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fahd-al-shumaimri.md}
+translators: []
 ---
-## Ringkasan
-Fahd Abdulrahman Nasser Al-Shammari adalah seorang pengusaha dan penulis Saudi, lahir di Mekah pada tahun 1390 H, yang bertepatan dengan tahun 1970 M. Ia adalah pendiri dan presiden jaringan satelit Al-Majd dengan orientasi Islam dan menjabat sebagai presidennya selama sepuluh tahun. {cite:wikipedia-fahd-al-shumaimri-ar}
+## Summary
+Fahd Abdulrahman Nasser Al-Shumaimri is a Saudi businessman and writer, born in Makkah in 1390 AH, corresponding to 1970. He is the founder of the Islamic-oriented Al-Majd satellite network and was its president for ten years. {cite:wikipedia-fahd-al-shumaimri-ar}
 
 ## Career
-Al-Shammamari lulus dari Universitas King Saud di Riyadh dengan gelar sarjana ilmu komputer pada tahun 1992, dan bekerja sebagai guru ilmu komputer selama satu tahun sebagai guru ilmu komputer untuk siswa sekolah menengah di Riyadh. {cite:wikipedia-fahd-al-shumaimri-ar}
+Al-Shumaimri graduated from King Saud University in Riyadh with a bachelor's degree in computer science in 1992, and worked for one year teaching computer science to secondary-school students in Riyadh. {cite:wikipedia-fahd-al-shumaimri-ar}
 
-Ia ikut mendirikan Al-Majd Trading Group dan memiliki berbagai investasi seperti Al-Majd Markets di Riyadh pada tahun 1997. Ia juga pernah menjadi anggota dewan dan mitra di banyak perusahaan di sektor telekomunikasi, media, dan investasi properti. {cite:wikipedia-fahd-al-shumaimri-ar}
+He co-founded the Al-Majd Trading Group, whose investments include the Al-Majd Markets in Riyadh (1997), and served as a board member and partner in several companies in the telecommunications, media and real-estate sectors. {cite:wikipedia-fahd-al-shumaimri-ar}
 
-Ia menjabat sebagai Sekretaris Jenderal Organisasi Media Islam Dunia yang berafiliasi dengan Liga Dunia Muslim dari tahun 2003 hingga 2005. {cite:wikipedia-fahd-al-shumaimri-ar}
+He was secretary-general of the International Islamic Media Commission of the Muslim World League from 2003 to 2005. {cite:wikipedia-fahd-al-shumaimri-ar}
 
-## Karya
-Al-Shammari memproduksi banyak program televisi sebagai produser dan sutradara sebelum memasuki industri media, kemudian mendirikan jaringan saluran satelit Al-Majd dan menjabat sebagai ketua serta CEO selama sepuluh tahun. {cite:wikipedia-fahd-al-shumaimri-ar} Jaringan ini mulai menyiarkan pada 1 Ramadan 1423 AH, yang bertepatan dengan 6 November 2002, dengan kantor pusat resmi di Riyadh. {cite:wikipedia-almajd-network-ar}
+## Works
+Before entering the media industry Al-Shumaimri produced many television programmes as producer and director; he then founded the Al-Majd satellite channels bouquet and was its chairman of the board and chief executive for ten years. {cite:wikipedia-fahd-al-shumaimri-ar} The network began broadcasting on 1 Ramadan 1423 AH, corresponding to 6 November 2002, and its official headquarters is Riyadh. {cite:wikipedia-almajd-network-ar}
 
-Selama masa kepresidenannya, ia mendirikan Al-Majd Satellite Channel, Radio Dal for Children, Al-Majd Channel for Children, Al-Majd Quran Channel, Al-Majd Scientific Channel, Al-Majd Documentary Channel, Al-Khadhida News Channel, Al-Majd Channel for Prophetic Hadith, Al-Majd Natural Channel, Basma Channel, Fikr wa A'laab Channel, dan Rawda Channel. {cite:wikipedia-fahd-al-shumaimri-ar}
+During his tenure he founded the Al-Majd general channel, Radio Dal for children, the Al-Majd children's channel, the Al-Majd Qur'an channel, the Al-Majd Scientific Channel, the Al-Majd documentary channel, the news-service channel, the Al-Majd Hadith channel, the Al-Majd nature channel, Basma, Fikr wa-Al'ab and Rawda. {cite:wikipedia-fahd-al-shumaimri-ar}
 
-Saluran Ilmiah Al-Majd, yang didirikan pada 1 Safar 1426 AH sesuai dengan 11 Maret 2005, adalah saluran khusus untuk pengajaran ilmu Syariah secara elektronik dan langsung melalui program Open Islamic Academy, yang mengandalkan kurikulum kelas dan tingkat serta menyiarkan dua kuliah setiap hari; jumlah pelanggan Akademi pada bulan pertamanya melebihi tujuh belas ribu. {cite:wikipedia-almajd-scientific-ar}
+The Al-Majd Scientific Channel, founded on 1 Safar 1426 AH, corresponding to 11 March 2005, teaches the Islamic sciences electronically and live on air through the Open Islamic Academy programme, which follows a classroom-and-levels method and broadcasts two lectures a day; subscriptions to the Academy passed 17,000 in its first month. {cite:wikipedia-almajd-scientific-ar}
 
-Al-Shammamari menjual seluruh sahamnya dalam proyek saluran satelit Al-Majd pada tahun 2009, dan pada tahun yang sama, jumlah pelanggan saluran mencapai seperempat juta. {cite:wikipedia-fahd-al-shumaimri-ar} Saat ini, jaringan ini mempublikasikan konten dari salurannya melalui saluran YouTube. Di antara saluran-saluran yang disebutkan dalam deskripsi saluran adalah: Hadis Ilmiah, Al-Quran, Hadis Nabi, Dokumenter, dan Fitur Alami. {cite:youtube-almajdchannels}
+Al-Shumaimri sold his entire stake in the Al-Majd channels project in 2009, the year the channels' subscribers reached a quarter of a million. {cite:wikipedia-fahd-al-shumaimri-ar} The network today publishes its channels' material on its YouTube channel, whose description lists among its channels the Scientific, Qur'an, Hadith, documentary and nature channels. {cite:youtube-almajdchannels}
 
-## Posisi dan Kritik
-Bagian ini sebaiknya dibaca sebagai presentasi tentang apa yang disampaikan sumber-sumber, bukan sebagai penilaian dari museum.
+## Positions and criticism
+This section sets out what the sources report; it is not a verdict by the museum.
 
-Jaringan ini menampilkan dirinya sebagai "saluran aman untuk keluarga" dengan pedoman hukum Islam, yang merupakan deskripsi proyek media yang didirikan oleh Al-Shammiri, bukan sebagai bukti doktrin pribadinya; tidak ada sumber nasihat yang menyebutkan aliran pemikiran yurisprudensi atau doktrinal, sehingga tidak ada aliran pemikiran khusus yang tercatat untuknya dalam data museum. {cite:wikipedia-almajd-network-ar} {cite:youtube-almajdchannels}
+The network presents itself as 'the family-safe channels' operating under Islamic controls — a description of the media project Al-Shumaimri founded, not an attestation of his personal school; no source consulted names a school of law or creed for him, and so no school is recorded for him in the museum's data. {cite:wikipedia-almajd-network-ar} {cite:youtube-almajdchannels}
 
-## Referensi
-- Artikel Wikipedia bahasa Arab tentangnya (ulasan 76871675); dua artikelnya tentang Jaringan Satelit Al-Majd (ulasan 77043331) dan tentang Saluran Ilmiah Al-Majd (ulasan 75737197); serta saluran Jaringan di YouTube (@almajdchannels).
-- Sumber didefinisikan dalam `data/source/`.
+## References
+- Arabic Wikipedia's article on him (revision 76871675); its articles on the Al-Majd satellite network (revision 77043331) and on the Al-Majd Scientific Channel (revision 75737197); and the network's YouTube channel (@almajdchannels).
+- Sources are defined in `data/source/`.

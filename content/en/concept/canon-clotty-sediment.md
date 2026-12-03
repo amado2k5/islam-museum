@@ -2,14 +2,13 @@
 id: concept/canon-clotty-sediment
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-clotty-sediment.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina mengatakan bahwa endapan bekuan yang bercampur rapat menunjukkan kelemahan hati, endapan yang lebih sedikit menunjukkan luka di saluran kemih, dan bahwa bekuan terpisah sebagian besar berasal dari kandung kemih dan penis; ia menyerahkan detailnya pada bagian urin gugur. {cite:canon-ibn-sina-print-v1 p.195}.
+## Summary
+Ibn Sina says closely mixed clotted sediment shows weakness of the liver, less mixed shows a wound in the urinary passages, and separate clots come mostly from the bladder and penis; he defers detail to the section on bloody urine. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Apa yang ditampilkan
-Jika pencampurannya rapat, kelemahan hati muncul; jika kurang terpengaruh, terjadi luka dan pecah pada kontinuitas saluran kemih; jika terpisah, biasanya kandung kemih dan penis, harus diobati sepenuhnya di bagian urin berdarah. {cite:canon-ibn-sina-print-v1 p.195}.
+## What it shows
+If closely mixed it shows weakness of the liver; if less so, a wound and break of continuity in the urinary passages; if separate, mostly the bladder and penis, to be treated fully in the section on bloody urine. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Gumpalan Merah dan Penyakit Kandung Kemih
-Ketika urin mempertahankan bekuan merah yang menyerupai lintah dan pasien memiliki limpa, limpa mereka menjadi keriput. Tidak banyak darah yang dihasilkan pada penyakit kandung kemih karena pembuluh darah sempit, sedikit, dan terkubur dalam zatnya. {cite:canon-ibn-sina-print-v1 p.195}.
+## Red clots and bladder ailments
+When the urine holds red clots like leeches and the patient is splenic, his spleen has shrivelled. Not much blood comes out in bladder ailments, because its vessels are narrow, few and buried in its substance. {cite:canon-ibn-sina-print-v1 p.195}.

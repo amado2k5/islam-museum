@@ -2,14 +2,13 @@
 id: person/al-rushati
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-rushati.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu Muhammad Abdullah ibn Ali al-Rashati al-Marri, ulama al-Andalus. Ia tertarik pada hadits, penyampai, narator, dan sejarah, serta menulis "Iqtibas al-Anwar" tentang garis keturunan para Sahabat dan penyalur narasi, mengikuti gaya "Ansub" al-Sammani. {cite:nafh-tib-maqqari p.466}
+Abu Muhammad Abd Allah ibn Ali al-Rushati al-Mari, a scholar of al-Andalus. He was concerned with hadith, the transmitters, narrators and histories, and wrote "Iqtibas al-Anwar" on the genealogies of the Companions and the transmitters of reports, in the manner of al-Samani's "Ansab". {cite:nafh-tib-maqqari p.466}
 
-## Kehidupannya
-Ia lahir pada tahun 466 AH di desa Orihuela di wilayah Murcia, dan meninggal di Almeria pada pagi hari Jumat, tanggal dua puluh Jumada Al-Ula, 542 H, ketika musuh mengalahkannya. Al-Maqri menggambarkannya sebagai seorang martir, yang merupakan deskripsi sumbernya. Sejarah Gregorian dalam data museum ini berasal dari kalender Hijriah. {cite:nafh-tib-maqqari p.466}
+## His life
+He was born in 466 AH in the village of Orihuela, in the district of Murcia, and died in Almeria on the morning of Friday, twentieth of Jumada al-Ula 542 AH, when the enemy overcame it. Al-Maqqari describes him as having died a martyr, which is the source's description. The Gregorian date in the museum's data is derived from the Hijri date. {cite:nafh-tib-maqqari p.466}
 
-## Catatan untuk Peneliti
-- Rincian ini belum diverifikasi terhadap sumber sekunder.
+## Notes for researchers
+- These details have not been checked against a second source.

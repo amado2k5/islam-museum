@@ -2,12 +2,11 @@
 id: person/masada-ibn-hakama
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/masada-ibn-hakama.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Mas'ada ibn Hakam ibn Malik ibn Hudhayfah ibn Badr, dari Banu Badr, para master [[group/banu-fazara|Fazara]]. [[person/qays-ibn-al-musakhkhar|Qais bin Al-Musakkhar Al-Yamouri]] Membunuhnya di [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|Serangan kedua oleh Zaid bin Haritha ke Bani Fazara]] di Wadi al-Qura, dan Qays menulis ayat-ayat tentang pembunuhannya, mengingat kendalinya atas Ibn Badr dan pelariannya. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266} Putranya, Abdullah ibn Mas'ada, ditangkap dan dibawa kepada Nabi bersama putri um Qarfa. {cite:ibn-hisham-saqqa 4/266}
+Mas'ada ibn Hakama ibn Malik ibn Hudhayfa ibn Badr, of the Banu Badr, lords of [[group/banu-fazara|Fazara]]. [[person/qays-ibn-al-musakhkhar|Qays ibn al-Musakhkhar al-Ya'muri]] killed him in [[event/raid-of-zayd-on-banu-fazara-and-umm-qirfa|the second raid of Zayd ibn Haritha on the Banu Fazara]] in the Wadi al-Qura, and Qays composed verses on his killing, in which he recalls his overpowering of the son of Badr and his flight. {cite:ibn-hisham-saqqa 4/265} {cite:ibn-hisham-saqqa 4/266} His son Abdallah ibn Mas'ada was taken captive and brought to the Prophet with the daughter of Umm Qirfa. {cite:ibn-hisham-saqqa 4/266}
 
-## Tanda Baru
-- Ibn Ishaq menyebutkan garis keturunannya secara lengkap tetapi tidak menyebutkan apa yang terjadi pada putranya setelah kedatangannya. {cite:ibn-hisham-saqqa 4/266}
+## Notes on the report
+- Ibn Ishaq gives his lineage in full, and does not say what became of his son after his arrival. {cite:ibn-hisham-saqqa 4/266}

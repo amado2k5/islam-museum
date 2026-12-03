@@ -2,11 +2,10 @@
 id: event/muhammad-ibn-ubaydallah-writes-to-al-hadi-about-the-disorder-294
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/muhammad-ibn-ubaydallah-writes-to-al-hadi-about-the-disorder-294.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Muhammad ibn Ubaydullah menulis kepada Al-Hadi tentang kekacauan di Najran dan mendesaknya untuk memberontak dan memperbaikinya; kitab tersebut menjelaskan tujuan surat tersebut, bukan teksnya.
+Muhammad ibn Ubaydallah wrote to al-Hadi about the disorder at Najran and urged him to go out and set it right; the book gives the purpose of the letter, not its text.
 
 ## Detail
-Muhammad ibn Ubaydullah menulis surat kepada al-Hadi untuk memberitahukan kekacauan yang telah meletus dan mendesaknya untuk pergi ke negara itu untuk memperbaiki kekacauan dan penduduknya. Buku tersebut menyebutkan tujuan surat tersebut, bukan teksnya. Narator kemudian menyebutkan bahwa Ali ibn Muhammad menulis sebuah ayat yang mendesak al-Hadi untuk pergi ke Najran. Judul di atas novel berbunyi "Kekacauan dan Korupsi," dan termasuk dalam tahun 294 yang disebutkan pada hlm. 330. Narasi ditulis oleh narator; museum tidak mengadopsi keputusannya sama sekali.
+Muhammad ibn Ubaydallah wrote to al-Hadi to inform him of the disorder that had broken out and to urge him to go out to the country to set it right and to put its people right. The book gives the purpose of the letter, not its wording. The narrator then reports that Ali ibn Muhammad composed verses urging al-Hadi to go out to Najran. The heading above the report reads "the disorder and the corruption", and it falls under the year 294 given on p. 330. The account is the narrator's; the museum adopts none of its judgements.

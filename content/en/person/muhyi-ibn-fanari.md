@@ -2,14 +2,13 @@
 id: person/muhyi-ibn-fanari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhyi-ibn-fanari.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
+## Summary
 
-Musa Muhyiddin Ahmad ibn Mawla Ala al-Din Ali al-Fanari al-Hanafi. Ia belajar dengan para ulama pada zamannya, lalu pergi ke Persia dan belajar dengan para ulama Samarkand dan Bukhara. Ia kembali ke Anatolia, di mana Sultan Selim memberinya sekolah wazir Qasim Pasha {cite:shadharat-dhahab p. 590}.
+Mawla Muhyi al-Din Ahmad ibn Mawla Ala al-Din Ali al-Fanari al-Hanafi. He studied with the scholars of his age, then travelled to Persia and read with the scholars of Samarqand and Bukhara. He returned to Anatolia, where Sultan Selim gave him the madrasa of Vizier Qasim Pasha {cite:shadharat-dhahab p. 590}.
 
-## Karya-karyanya
+## His works
 
-Ia mencintai para Sufi, terutama tarekat Wafa'i, dan sangat berdedikasi pada ilmu. Ia membaca banyak buku dan menghafal sebagian besar lengkungan langka dan menonjol mereka. Ia hafal sejarah dan kisah orang benar. Ia menulis "Tahdhur al-Kafiya" tentang aturan dan komentar terhadapnya, komentar atas Tafsir Mulla Zadeh tentang Hidayat al-Hikmah, dan komentar Surah Ad-Duhiyah berjudul "Tanwir al-Duha." Ia meninggal pada tahun 940 {cite:shadharat-dhahab p. 590}.
+He loved the Sufis, especially the Wafa'i order, and was devoted to learning. He had read many books and remembered most of their rare and notable passages. He knew histories and the stories of the righteous by heart. He wrote "Tahdhib al-Kafiyya" on grammar and a commentary on it, glosses on Mawla-zada's commentary on Hidayat al-Hikma, glosses on the commentary on al-Tajrid by al-Sayyid, and a commentary on Surat al-Duha called "Tanwir al-Duha". He died in the year 940 {cite:shadharat-dhahab p. 590}.

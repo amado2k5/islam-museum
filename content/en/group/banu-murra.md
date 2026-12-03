@@ -2,12 +2,11 @@
 id: group/banu-murra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-murra.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-suku [[group/ghatafan|Ghetvan]] dalam Fadak. Dalam daftar kampanyenya, Ibn Ishaq menyebutkan serangan Bashir ibn Sa'd ke Banu Marara dalam Fadak. {cite:ibn-hisham-saqqa 4/260} Lalu dia berkata [[event/raid-of-ghalib-on-banu-murra|Serangan Ghalib ibn Abdullah ke tanah Banu Marsa]], di mana [[person/mirdas-ibn-nahik|Mirdas bin Nahak]], dan sekutu mereka dipukul dari kebakaran di Juhayna. Usama ibn Zayd dan seorang pria dari Ansar dibunuh setelah ia berkata: "Tidak ada tuhan selain Allah." {cite:ibn-hisham-saqqa 4/271}
+A tribe of [[group/ghatafan|Ghatafan]] at Fadak. In his list of expeditions, Ibn Ishaq mentions the raid of Bashir ibn Sa'd on Banu Murra at Fadak. {cite:ibn-hisham-saqqa 4/260} He then relates [[event/raid-of-ghalib-on-banu-murra|the raid of Ghalib ibn Abd Allah on the land of Banu Murra]], in which [[person/mirdas-ibn-nahik|Mirdas ibn Nahik]], their ally from al-Huraqa of Juhayna, was struck. Usama ibn Zayd and a man of the Ansar killed him after he said "There is no god but God". {cite:ibn-hisham-saqqa 4/271}
 
-## Tokoh Sumber
-- Garis keturunan mereka di Ghatafan dan tempat tinggal mereka di Fadak sudah dikenal baik dari buku-buku silsilah dan daftar Ibn Ishaq, namun tidak dirinci di sini (needs_source).
+## Source flags
+- Their lineage in Ghatafan and their dwellings at Fadak are well known from the genealogy books and Ibn Ishaq's list, but are not detailed here (needs_source).

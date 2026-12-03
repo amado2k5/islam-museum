@@ -2,16 +2,17 @@
 id: person/muhammad-ibn-abd-al-malik-ibn-said
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-abd-al-malik-ibn-said.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Muhammad bin Abdul Malik bin Saeed, seorang menteri yang disebut Al-Maqri sebagai orang yang bermartabat, jauh, sangat termotivasi, dan kaya. {cite:nafh-tib-maqqari p.337-338}
 
-Ia lahir pada tahun 514 AH dan memegang banyak posisi untuk Almohad di Marrakesh, Salé, Seville, dan Granada, serta pemerintahannya meluas ke urusan Granada. {cite:nafh-tib-maqqari p.337-338}
+## Overview
+Muhammad ibn Abd al-Malik ibn Said, a vizier whom al-Maqqari describes as distinguished, far-famed, high-minded and rich in wealth. {cite:nafh-tib-maqqari p.337-338}
 
-Al-Suhaili menyebutnya dalam komentarnya atas biografi tersebut, menyebutkan bahwa ia melihat surat Rasul Allah kepada Heraclius dihormati pada Adhfunsh. Al-Rusafi memujinya. {cite:nafh-tib-maqqari p.337-338}
+## Career
+He was born in 514 AH and held many offices for the Almohads in Marrakesh, Salé, Seville and Granada, and his governorship reached over the affairs of Granada. {cite:nafh-tib-maqqari p.337-338}
 
-Al-Mansur memerintahkan penangkapannya pada tahun 593 H, lalu disetujui. Ia meninggal di Sha'ban 589 H, Granada. {cite:nafh-tib-maqqari p.337-338}
+Al-Suhayli mentions him in his commentary on the *Sira*, and says that he saw the letter of the Messenger of God to Heraclius kept in honour with Alfonso. Al-Rusafi praised him. {cite:nafh-tib-maqqari p.337-338}
 
-Perlu dicatat bahwa tahun kematian (589 AH) mendahului tahun penerimaan (593 AH) dalam data, yang memerlukan referensi ke sumbernya.
+The Mansur ordered him arrested in 593 AH, and then was pleased with him again. He died in Sha'ban 589 AH in Granada. {cite:nafh-tib-maqqari p.337-338}
+
+It should be noted that in the data the year of death (589 AH) comes before the year of arrest (593 AH), which needs review against the source.

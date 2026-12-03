@@ -2,11 +2,10 @@
 id: person/al-rafii-jili
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-rafii-jili.md}
+translators: []
 ---
 ## Overview
-Al-Rifa'i Al-Jili, hakim utama di Damaskus; seorang ahli hukum dan debater yang mahir dalam teologi, filsafat, dan ilmu pengetahuan kuno—ia mengomentari dengan baik referensi Ibn Sina. {cite:shadharat-dhahab p. 222-223}
+Al-Rafi'i al-Jili, chief qadi of Damascus; a brilliant jurist-debater versed in kalam, philosophy and the ancients' sciences — he commented Ibn Sina's Isharat well. {cite:shadharat-dhahab p. 222-223}
 
-## Jatuh
-Ia menjabat sebagai hakim Baalbek dan kemudian dipindahkan ke Damaskus—di mana ia mengikuti jalan korup: catatan palsu, klaim tanpa dasar, menyajikan saksi palsu, memakan suap, kekayaan yatim piatu dan dana pencegahan, mabuk, menghadiri salat Jumat saat mabuk; agen-agennya ditangkap dan disiksa—pemimpin mereka, Ibn al-Rawas, meninggal di bawah hukuman—dan dibawa ke sebuah gua di Gunung Lebanon: dikatakan ia dicekik, dan beberapa mengatakan ia dilempar dari ketinggian. {cite:shadharat-dhahab p. 222-223}
+## His fall
+He held Baalbek's judgeship then was moved to Damascus's — where he pursued a corrupt course: false registers, baseless claims, standing false witnesses, devouring bribes, orphans' and endowments' wealth, intoxicants, attending Friday prayer drunk; his agents were seized and tortured — their chief Ibn al-Rawas died under punishment — and he was taken out to a cave on Mount Lebanon: it was said he was strangled, said he was thrown from a height. {cite:shadharat-dhahab p. 222-223}

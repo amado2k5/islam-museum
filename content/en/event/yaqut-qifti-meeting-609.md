@@ -2,11 +2,10 @@
 id: event/yaqut-qifti-meeting-609
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/yaqut-qifti-meeting-609.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Pada tahun 609/1212, juru tulis Abu Ali al-Qaylawi membawa Yaqut ke hadapan Qadi al-Akram ibn al-Qifti, menteri Aleppo, sambil membawa buku-buku yang telah ia kumpulkan {cite:mawsuat-a3lam-ulama-adaba p. 277}. Pertemuan pertama penuh dengan minat, namun Al-Qifti kemudian menjadi sponsor terbesar Liaaq.
+## Summary
+In 609/1212 the book agent Abu Ali al-Qilawi brought Yaqut before the Qadi al-Akram Ibn al-Kifti (al-Qifti), vizier of Aleppo, carrying the books he had collected {cite:mawsuat-a3lam-ulama-adaba p. 277}. It was a cool first meeting, yet al-Qifti later became Yaqut's greatest patron.
 
-## Sertifikat Qifti
-Dalam Ibbah al-Rawah, al-Qifti menulis tentang pertemuan ini, mengatakan: 'Hanya ada dua buku di dalamnya, yang saya beli darinya; saya mempelajari penampilan dan cara bicaranya, dan meramalkan hal-hal dalam dirinya yang tidak disangkal oleh intuisi saya, dan saya tahu dia tidak layak untuk ditemani.' {cite:mawsuat-a3lam-ulama-adaba p. 277}. Pada waktu itu, Yaqub berada dalam siklus besarnya Baghdad–Suriah–Tabriz–Baghdad, 607-10/1210-13 {cite:encyclopaedia-of-islam-2 vol. 11 p. 265}.
+## Al-Qifti's testimony
+In the Inbah al-Ruwat al-Qifti writes of this meeting: 'There were but two books in them that I bought from him; I studied his looks and his talk, divined things in him that my intuition did not belie, and knew he was not fit for company' {cite:mawsuat-a3lam-ulama-adaba p. 277}. Yaqut was then on his great circuit Baghdad–Syria–Tabriz–Baghdad, 607-10/1210-13 {cite:encyclopaedia-of-islam-2 vol. 11 p. 265}.

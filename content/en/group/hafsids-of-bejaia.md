@@ -2,18 +2,17 @@
 id: group/hafsids-of-bejaia
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/hafsids-of-bejaia.md}
+translators: ["Devin, draft translation"]
 ---
 
-## Ringkasan
-Hafsid adalah keluarga sheikh Almohad yang mewarisi kekuasaan Almohad yang semakin menurun di Ifriqiya; dalam bab Ibn Khaldun, Abu Zakariya, 'penguasa Bejaia,' muncul sebagai salah satu pilar rumah dan penduduknya di Tunis, Bejaia, dan Konstantinus {cite:tarikh-ibn-khaldun-ibar p.1676}.
+## Summary
+The Ḥafṣids were a house of Almohad shaykhs who inherited the shrinking Almohad dominion in Ifrīqiya; in Ibn Khaldun's chapter on them, Abū Zakariyyā "master of Bijāya" stands out as a pillar of the house among its people in Tunis, Bijāya and Constantine {cite:tarikh-ibn-khaldun-ibar p.1676}.
 
-## Dari negara bagian Almohad hingga raja Ifriqiya
-Ibn Khaldun menggambarkan pendirian pusat rumah tersebut: Sheikh Abu Hafs adalah salah satu tetua dan penghafal Almohad, dan Abd al-Mu'min mempercayakan perlindungannya kepadanya selama bencana Abd al-Salam al-Kumi {cite:tarikh-ibn-khaldun-ibar p.1675}. Juga disebutkan bahwa Abu Zakariya, penguasa Bejaia, pindah dari Ifriqiya pada tahun 562 H, dan Al-Mansur al-Muwahhidi turun dari kuda melawan Ali ibn Ghaniyya dan meninggalkan Marrakesh untuk merebut Gafsa {cite:tarikh-ibn-khaldun-ibar p.1679}. Pada saat jatuhnya kekuasaan, dicatat bahwa Sayyid Abu Zakariya Bejaia dan Muhammad ibn Abi Hafs mengambil alih kendali Tunisia secara bertahap di mana pusat-pusat Almohad mundur ke timur {cite:tarikh-ibn-khaldun-ibar p.1680}.
+## From Almohad state to the kingdom of Ifriqiya
+Ibn Khaldun describes the house's base: the shaykh Abū Ḥafṣ was among the Almohads' elders and memorisers, and ʿAbd al-Muʾmin made him vizier after the disaster of ʿAbd al-Salām al-Kūmī {cite:tarikh-ibn-khaldun-ibar p.1675}. He then records that Abū Zakariyyā, master of Bijāya, moved out of Ifrīqiya in 562, and that the Almohad al-Manṣūr besieged Ibn Ghāniya and marched out of Marrakesh when his seizure of Qafṣa was reported {cite:tarikh-ibn-khaldun-ibar p.1679}. As authority contracted he records al-Sayyid Abū Zakariyyā at Bijāya and Muḥammad b. Abī Ḥafṣ at Tunis, in stages by which the Almohad centres slipped eastward {cite:tarikh-ibn-khaldun-ibar p.1680}.
 
-## Untuk pengunjung muda
-Hafsid adalah keluarga yang memerintah Tunis dan Bejaia di Aljazair setelah berakhirnya negara Almohad; ibu kota mereka adalah Tunis, dan kota mereka adalah Bejaia di tepi laut.
+## For young visitors
+The Hafsids were a family that ruled Tunis and Bejaia in Algeria after the Almohad state ended; their capital was Tunis and Bejaia was one of their cities on the sea.
 
-## Catatan untuk Peneliti
-- Teks ini diambil dari Harvest of Lessons karya Ibn Khaldun (Halyupolis 1957): bab tentang negara Hafsid hlm. 1675–1680 dan setelahnya. Kartu tersebut tercantum sebagai "Hafsid di Bejaia," sebuah kaitan parsial dengan negara Hafsid yang lebih luas yang berbasis di Tunis; di sini dibatasi pada lokasi Bejaia dan Konstantinus dalam bab Ibn Khaldun, serta raja-raja lain dari keluarga (al-Mustansir dan al-Mu'tamid) dalam halaman-halaman berikutnya dari bab yang sama, yang tidak dirinci untuk memperbaiki teks dalam survei tersebut.
+## Research notes
+- Text from the harvested Ibar of Ibn Khaldun (Heliopolis 1957): the Banū Ḥafṣ section, pp. 1675–1680 and following. The card is filed as "the Hafsids of Bijāya," a partial frame for the wider Tunis-centred Ḥafṣid state; only the passages touching Bijāya and Constantine were used here, and the rest of the house's kings (al-Mustanṣir, al-Muʿtamad) in the later pages of the same chapter await a more controlled reading of the scan.

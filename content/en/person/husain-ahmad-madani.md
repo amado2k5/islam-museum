@@ -2,47 +2,46 @@
 id: person/husain-ahmad-madani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/husain-ahmad-madani.md}
+translators: []
 ---
 
-# Hussein Ahmed Al-Madani
+# Husain Ahmad Madani
 
-Sayyid Hussain Ahmed Al-Madani (6 Oktober 1879 – 5 Desember 1957) adalah seorang ulama Islam India dan pejuang kemerdekaan India. Ia mengelola Darul Uloom Deoband dan menjabat sebagai Sheikh Hadis di sana, serta memimpin Asosiasi Ulama India {cite:wikipedia-husain-ahmad-madani-en}. Ia termasuk di antara penerima pertama medali Padma Bhushan pada tahun 1954 {cite:wikipedia-husain-ahmad-madani-en}.
+Husain Ahmad Madani (6 October 1879 – 5 December 1957) was an Indian Islamic scholar and independence activist who served as principal and Shaykh al-Hadith of Darul Uloom Deoband and as president of Jamiat Ulama-e-Hind {cite:wikipedia-husain-ahmad-madani-en}. He was among the first recipients of the Padma Bhushan, in 1954 {cite:wikipedia-husain-ahmad-madani-en}.
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Ia lahir di kota Bangar Mio di distrik Anao, di mana ayahnya, Sayyid Habibullah, adalah seorang guru, dan keluarganya berasal dari Tanda, distrik Ambedkar Nagar {cite:wikipedia-husain-ahmad-madani-en}. Artikel Urdu menyebutkan tanggal lahirnya sesuai dengan kalender Hijriah: 19 Shawwal 1296 H, yang sesuai dengan 6 Oktober 1879 {cite:wikipedia-husain-ahmad-madani-ur}.
+He was born at Bangarmau, a small town in Unnao district, where his father Sayyid Habibullah worked as a teacher; the family was originally from Tanda in Ambedkar Nagar district {cite:wikipedia-husain-ahmad-madani-en}. The English article, following Barbara Metcalf's biography, traces his descent from the Prophet Muhammad through Husayn ibn Ali over thirty-five generations {cite:wikipedia-husain-ahmad-madani-en}. The Urdu biography pairs his birth date itself: 19 Shawwal 1296 AH, corresponding to 6 October 1879 {cite:wikipedia-husain-ahmad-madani-ur}.
 
-Setelah lulus dari Dar Uloom Deoband—dan artikel Arab dinamai menurut gurunya Zulfiqar Ali, Khalil Ahmad Al-Saharpuri, dan Mufti Aziz-ur-Rahman, serta pengetahuannya tentang fiksi dan hadits dari Mahmoud Hassan Deobandi. {cite:wikipedia-husain-ahmad-madani-ar} — Ia bermigrasi bersama keluarganya ke Madinah, di mana ia mempelajari tata bahasa, prinsip hukum, prinsip hadis, dan tafsiran selama delapan belas tahun {cite:wikipedia-husain-ahmad-madani-en}.
+After graduating from Darul Uloom Deoband — where the Arabic article names Mahmud Hasan Deobandi among his teachers in fiqh and hadith {cite:wikipedia-husain-ahmad-madani-ar} — he migrated with his family to Medina and taught Arabic grammar, legal theory and Qur'anic exegesis there for eighteen years {cite:wikipedia-husain-ahmad-madani-en}.
 
-## Metode Sufinya
+## The Sufi path
 
-Biografi Urdu dalam bab tentang Sufisme-nya menceritakan bahwa ketika ia merenungkan ilmu esoterik, gurunya Mahmoud Hassan membimbingnya kepada Rashid Ahmad Al-Kankouhi, yang bersumpah setia kepadanya dan memperoleh kesempurnaan spiritual darinya hingga ia menjadi penerusnya yang sah. Ia kemudian menyampaikan khotbah dan janji kepada banyak orang serta memberi wewenang kepada 167 orang dari rekan-rekannya untuk bersumpah setia dan menjadi khalifah {cite:wikipedia-husain-ahmad-madani-ur}. Infobox artikel berbahasa Inggris menyebutkan rutenya: Jashtiyya (dalam aksara Sabri Imdadi), Naqshbandiyah, Qadiriyah, dan Suhrawardiyyah. {cite:wikipedia-husain-ahmad-madani-en}.
+The Urdu biography's account of his inner formation records that, when he turned to the inward sciences, his teacher Mahmud Hasan directed him to Rashid Ahmad Gangohi; he took bay'ah, the discipleship oath, from Gangohi, attained spiritual distinction under him and in time became his authorised khalifa, and through his own teaching and discipleship large numbers took the path, with 167 men authorised by him in turn {cite:wikipedia-husain-ahmad-madani-ur}. The English article's infobox lists his tariqas as Chishti (in its Sabiri-Imdadi line), Naqshbandi, Qadri and Suhrawardi {cite:wikipedia-husain-ahmad-madani-en}.
 
-## Malta dan Perjuangan untuk Kemerdekaan
+## Malta and the freedom struggle
 
-Ketika sheikh-nya Mahmoud Hassan dijatuhi hukuman pengasingan ke Malta karena perannya dalam konspirasi Surat Hariri, Al-Madani secara sukarela menemani dan melayaninya, meskipun ia tidak dinyatakan bersalah {cite:wikipedia-husain-ahmad-madani-en}. Biografi Urdu menceritakan bahwa ia menghafal Al-Qur'an saat ditawan di Malta agar Ramadan tidak melewati sheikh-nya tanpa mendengarnya secara lengkap saat shalat malam {cite:wikipedia-husain-ahmad-madani-ur}. Ia kemudian ditangkap lagi pada tahun 1942 dan dipenjara lebih dari dua tahun {cite:wikipedia-husain-ahmad-madani-ar}.
+When his teacher Mahmud Hasan was sentenced by the British for his part in the Silk Letter Conspiracy and imprisoned on Malta, Madani volunteered to accompany him to look after him, though he had not himself been convicted {cite:wikipedia-husain-ahmad-madani-en}. The Urdu biography recounts that during the Malta imprisonment he memorised the Qur'an so that his teacher would not pass a Ramadan without hearing it complete in the night prayers {cite:wikipedia-husain-ahmad-madani-ur}.
 
-Setelah dibebaskan, ia kembali ke India dan menjadi tokoh utama dalam perjuangan kemerdekaan, dengan pengaruh khusus di kalangan Muslim di Uttar Pradesh timur dan Bihar {cite:wikipedia-husain-ahmad-madani-en}. Setelah dibebaskan pada tahun 1923, ia menghabiskan dua tahun di Sylhet, dimulai pada Desember 1924 sebagai guru hadis di Sekolah Bangunan Khilafa, dan secara rutin mengunjungi Sylhet setiap Ramadan hingga Pemisahan tahun 1947 {cite:wikipedia-husain-ahmad-madani-en}. Ia adalah anggota pendiri Millia Islamic University di New Delhi {cite:wikipedia-husain-ahmad-madani-en}.
+After his release he returned to India and became a leading figure of the freedom struggle, with particular influence among the Muslims of eastern Uttar Pradesh and Bihar {cite:wikipedia-husain-ahmad-madani-en}. Released from British custody in 1923, he spent two years in Sylhet from December 1924 teaching hadith at the Khelafat Building Madrasa, and kept an annual Ramadan visit to Sylhet until partition in 1947 {cite:wikipedia-husain-ahmad-madani-en}. He was a founder member of Jamia Millia Islamia in New Delhi {cite:wikipedia-husain-ahmad-madani-en}.
 
-Sejak tahun 1927, ia menjabat sebagai kepala pengajaran dan posisi Sheikh Hadis di Darul Uloom Deoband selama sekitar dua puluh delapan tahun hingga wafatnya. Ia menjadi presiden Asosiasi Ulama India pada tahun 1940, dan tetap menjabat sebagai presidennya hingga wafatnya {cite:wikipedia-husain-ahmad-madani-en}.
+From 1927 he served as head teacher and Shaykh al-Hadith of Darul Uloom Deoband, a post he held for some twenty-eight years until his death, and he became president of Jamiat Ulama-e-Hind in 1940, holding that presidency likewise until his death {cite:wikipedia-husain-ahmad-madani-en}.
 
-## Nasionalisme komposit
+## Composite nationalism
 
-Dalam bukunya 'United Nationalism and Islam' (1938), ia membela kesatuan India melawan pemisahannya, dengan berargumen bahwa bangsa-bangsa di era saat ini dibentuk berdasarkan tanah air, bukan ras atau agama {cite:wikipedia-husain-ahmad-madani-en}. Melalui kuliah dan publikasinya pada tahun 1920-an dan 1930-an, ia membuka jalan bagi kerja sama antara para cendekiawan India dan Indian National Congress, memainkan peran kunci dalam memperkuat piagam dan suksesi Kongres {cite:wikipedia-husain-ahmad-madani-en}. Sikapnya memicu perdebatan terkenal antara dirinya dan Muhammad Iqbal, hingga seorang teman bersama ikut campur dalam korespondensi dan mereka berdamai. Iqbal menulis bahwa ia menghormati pelayanan Islam dan ketulusan seperti ia menghormati Muslim mana pun meskipun mereka berbeda secara politik. {cite:wikipedia-husain-ahmad-madani-en}. Karena posisinya, banyak Muslim dari Uttar Pradesh timur dan Bihar sebagian besar menahan diri untuk tidak bermigrasi ke Pakistan pada tahun 1947 {cite:wikipedia-husain-ahmad-madani-en}.
+His 1938 book Muttahida Qaumiyat Aur Islam (Composite Nationalism and Islam) argued for a united India and against its partition: in his view nations in the present age are formed on the basis of homeland, not of ethnicity or religion {cite:wikipedia-husain-ahmad-madani-en}. Through lectures and pamphlets in the 1920s and 1930s he prepared the ground for the cooperation of the Indian ulama with the Indian National Congress, and played a key role in cementing the Congress–Khilafat pact {cite:wikipedia-husain-ahmad-madani-en}. His position brought the celebrated Madani–Iqbal debate with Muhammad Iqbal; a mutual friend, Taloot, intervened by letter, and the two were reconciled, Iqbal writing that he respected Madani's service and devotion to Islam as much as any Muslim's despite their political difference {cite:wikipedia-husain-ahmad-madani-en}. Largely because of his stance, many Muslims of eastern Uttar Pradesh and Bihar declined to migrate to Pakistan in 1947 {cite:wikipedia-husain-ahmad-madani-en}.
 
-## Agamanya sebagaimana dibuktikan oleh sumber-sumber
+## Faith, as the sources attest it
 
-Teks artikel-artikel tersebut tidak menyebutkan aliran yurisprudensi Al-Madani sendiri. Kotak informasi artikel bahasa Inggris mencantumkan sektenya sebagai Sunni, yurisprudensinya Hanafi sebagai kepercayaannya, dan kepercayaannya sebagai Maturidi, sementara artikel Urdu dan Arab mengklasifikasikannya antara Hanafi dan Maturidi; adapun pengikutannya sebagai Sufi di bawah Kankuhi, hal itu terdokumentasi dalam teks artikel Urdu seperti yang disebutkan {cite:wikipedia-husain-ahmad-madani-en}{cite:wikipedia-husain-ahmad-madani-ur}{cite:wikipedia-husain-ahmad-madani-ar}. Museum membuktikan utangnya tidak diselesaikan pada tingkat dua sumber tersebut dan menyimpan kedua pembacaan tersebut dalam log data {cite:wikidata-husain-ahmad-madani}.
+The articles' texts do not name a legal school for Madani himself. The English article's infobox gives his denomination as Sunni, his jurisprudence as Hanafi and his creed as Maturidi, and the Urdu and Arabic articles file him in their categories under Hanafis and Maturidis; his Sufi discipleship under Gangohi is attested in the Urdu article's text, as set out above {cite:wikipedia-husain-ahmad-madani-en}{cite:wikipedia-husain-ahmad-madani-ur}{cite:wikipedia-husain-ahmad-madani-ar}. The museum records his faith as unattested at the two-source bar and preserves both readings in the data record {cite:wikidata-husain-ahmad-madani}.
 
-## Karya dan Apresiasinya
+## Works and recognition
 
-Di antara buku-buku autobiografinya adalah "Naqsh-e Hayat," "The Piercing Meteor" sebagai tanggapan kepada Ahmad Raza Khan Al-Barilawi, "Maktubat Sheikh al-Islam" yang mencakup lebih dari dua ribu halaman, catatan perjalanannya tentang Sheikh al-Hind, dan "Taswwāwī Sheikh" tentang Sufisme {cite:wikipedia-husain-ahmad-madani-en}. Pemerintah India menganugerahkan Medali Padma Bhushan kepadanya pada tahun 1954, dan Indian Post menerbitkan perangko peringatan untuk menghormatinya pada tahun 2012 {cite:wikipedia-husain-ahmad-madani-en}. Pada tahun 2019, monumen 'Civil Square' dibangun di Silhet untuk memperingati karyanya di sana. {cite:wikipedia-husain-ahmad-madani-en}.
+His books include the autobiography Naqsh-e-Hayat, Ash-Shihab al-Saqib (a refutation of Ahmed Raza Khan Barelvi), the Maktubat (letters) of over two thousand pages, a travel account of Mahmud Hasan's exile, and Tasawwur-e-Shaikh, on Sufism {cite:wikipedia-husain-ahmad-madani-en}. The Government of India awarded him the Padma Bhushan in 1954, and India Post issued a commemorative stamp in his honour in 2012 {cite:wikipedia-husain-ahmad-madani-en}. A monument, Madani Square, was built at Sylhet in 2019 to commemorate his work there {cite:wikipedia-husain-ahmad-madani-en}.
 
-Ia meninggal pada 5 Desember 1957 di Deoband, dan Zakaria Kandhlawi memimpin doa pemakaman untuknya. {cite:wikipedia-husain-ahmad-madani-en}. Biografi Urdu terkait dengan kalender Hijriah: Kamis, 13 Jumada al-Awwal 1377 AH {cite:wikipedia-husain-ahmad-madani-ur}. Adapun teks artikel Arab, disebutkan kematiannya pada tahun 1363 H, bertentangan dengan versi aslinya yang menyebutkan 1377 H, yang merupakan kesalahan ketik dalam artikel tersebut yang tidak diikuti {cite:wikipedia-husain-ahmad-madani-ar}.
+He died on 5 December 1957 at Deoband; his funeral prayer was led by Zakariyya Kandhlawi {cite:wikipedia-husain-ahmad-madani-en}. The Urdu biography pairs the date itself: Thursday 13 Jumada al-awwal 1377 AH {cite:wikipedia-husain-ahmad-madani-ur}.
 
 ## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

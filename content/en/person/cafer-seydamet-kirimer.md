@@ -2,19 +2,18 @@
 id: person/cafer-seydamet-kirimer
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/cafer-seydamet-kirimer.md}
+translators: []
 ---
-## Ringkasan
+## Summary
 
-# Jaafar Sidamit Kermer
+# Cafer Seydamet Kırımer
 
-Jafar Sidamat (1 September 1889 – 3 April 1960), yang mengambil nama keluarga Krimir pada tahun 1934, adalah seorang politikus dan penulis Tatar Krimea serta salah satu ideolog terkemuka dalam gerakan nasional Tatar Krimea. Ia lahir di desa Kıziltaş di wilayah Yalta, Krimea, dalam keluarga petani yang makmur. Ia menerima pendidikan pertamanya di Krimea dan belajar hukum di Istanbul, di mana pada tahun 1908 ia ikut serta dalam pendirian Asosiasi Mahasiswa Tatar Krimea bersama Numan Çelibejan dan mahasiswa lainnya.{cite:wikipedia-cafer-seydamet-kirimer-en}{cite:wikipedia-cafer-seydamet-kirimer-uk}
+Cafer Seydamet (1 September 1889 – 3 April 1960), who took the surname Kırımer in 1934, was a Crimean Tatar politician and writer and a leading ideologist of the Crimean Tatar national movement. He was born at Kızıltaş village in the Yalta district of Crimea into a well-off peasant family, took his first schooling in Crimea and read law in Istanbul, where in 1908 he co-founded the Crimean Tatar Students' Association with Noman Çelebicihan and other students.{cite:wikipedia-cafer-seydamet-kirimer-en}{cite:wikipedia-cafer-seydamet-kirimer-uk}
 
-Artikelnya tahun 1911 tentang bangsa Tatar Krimea yang dianiaya, yang diterbitkan dengan nama samaran, memicu tuntutan Rusia untuk ekstradisi para kriminal, dan ia melanjutkan studi hukumnya di Paris di Sorbonne. Ia kembali ke Rusia pada tahun 1914, belajar di Universitas Saint Petersburg, kemudian bersekolah di sekolah mahasiswa dan bertugas di resimen cadangan di Izmail selama Perang Dunia I.{cite:wikipedia-cafer-seydamet-kirimer-en}{cite:wikipedia-cafer-seydamet-kirimer-ru}
+His 1911 essay on the oppressed Crimean Tatar nation, published under a pen name, brought a Russian extradition demand, and he continued his law studies in Paris at the Sorbonne. Returning to Russia in 1914, he studied at St Petersburg University, then entered a cadet school and served in a reserve regiment at Izmail during the First World War.{cite:wikipedia-cafer-seydamet-kirimer-en}{cite:wikipedia-cafer-seydamet-kirimer-ru}
 
-Pada Desember 1917, Karultai mengangkatnya sebagai Menteri Perang dan Luar Negeri Republik Rakyat Krimea yang diproklamasikan. Setelah Bolshevik merebut Krimea pada Januari 1918, ia melarikan diri ke Kyiv, kembali pada Mei, menjabat sebagai Menteri Luar Negeri di Pemerintah Regional Krimea di Solkievich, dan melakukan perjalanan ke Berlin untuk memprotes hilangnya kemerdekaan Krimea sebelum mengundurkan diri dan pergi ke pengasingan permanen.{cite:wikipedia-cafer-seydamet-kirimer-uk}{cite:wikipedia-cafer-seydamet-kirimer-ru}
+In December 1917 the Qurultay appointed him minister of war and foreign affairs of the proclaimed Crimean People's Republic. After the Bolshevik seizure of Crimea in January 1918 he fled to Kyiv, returned in May, and served as foreign minister in the Crimean Regional Government of Sulkiewicz, travelling to Berlin to argue against the loss of Crimean independence before resigning and going into lasting exile.{cite:wikipedia-cafer-seydamet-kirimer-uk}{cite:wikipedia-cafer-seydamet-kirimer-ru}
 
-Dalam pengasingan, ia tinggal di Istanbul dan Lausanne, mendukung gerakan Prometheus, dan menulis tentang Revolusi Krimea serta revolusi Rusia dan Bolshevik, termasuk sebuah buku tahun 1934 tentang Ismail Gasperinsky; sebuah koleksi besar memoar dan cerita muncul setelah kematiannya. Ia meninggal di Istanbul pada 3 April 1960, dan dimakamkan di Pemakaman Veriköy di kota tersebut.{cite:wikipedia-cafer-seydamet-kirimer-tr}{cite:wikidata-cafer-seydamet-kirimer}
+In exile he lived in Istanbul and Lausanne, supported the Promethean movement, and wrote on Crimea, the Russian Revolution and Bolshevism, including a 1934 book on Ismail Gasprinsky; a large body of memoirs and stories appeared after his death. He died in Istanbul on 3 April 1960 and was buried in the city's Feriköy Cemetery.{cite:wikipedia-cafer-seydamet-kirimer-tr}{cite:wikidata-cafer-seydamet-kirimer}
 
-Akun Inggris, Rusia, Turki, Ukraina, dan Wikidata sepakat mengenai tanggal dan kariernya. Tidak ada yang memuat pernyataan tentang agama atau sekolahnya — tulisannya tentang Turki dan perjuangan nasional adalah ideologi politik — sehingga imannya tercatat sebagai anonim.
+The English, Russian, Turkish and Ukrainian accounts and Wikidata agree on his dates and career. None of them contains any statement of his religion or school — his writings on Turkism and the national cause are political ideology — so his faith is recorded as unknown.

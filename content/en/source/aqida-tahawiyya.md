@@ -2,12 +2,10 @@
 id: source/aqida-tahawiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/aqida-tahawiyya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Iman Al-Tahawiyyah: Pernyataan Iman Ahl al-Sunnah wa al-Jama'ah" — Al-Tahawi, Dar ibn Hazm untuk Percetakan, Penerbitan dan Distribusi, Beirut (Edisi Pertama 1416 H - 1995 M). Sumber utama — buku — dalam bahasa Arab. Teks Kredo Al-Tahawawi oleh Abu Ja'far Al-Tahawi (wafat 321 H) dalam edisi Dar Ibn Hazm di Beirut, disertai biografi singkat penulis, item bernomor 1 hingga 134, dan catatan kaki linguistik singkat.
+## Overview
+Al-Aqida al-Tahawiyya: Bayan Aqidat Ahl al-Sunna wa al-Jama'a by al-Tahawi, Dar Ibn Hazm, Beirut, 1st edition 1416 AH / 1995 CE. It contains the text of the creed of Abu Ja'far al-Tahawi (d. 321 AH), with a short biography of the author, numbered clauses from 1 to 134 and short linguistic notes. Primary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 62 catatan museum.
+This source is cited in 62 museum records.

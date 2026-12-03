@@ -2,33 +2,32 @@
 id: concept/miri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/miri.md}
+translators: [ai]
 ---
 
 ## Temperament
-panas dan kering hingga derajat ketiga. Ibn Maswih berkata: Jenis ikan ini kurang panas dan lebih kering daripada jenis jelai; penulis menambahkan bahwa ia tidak percaya {cite:canon-ibn-sina-print-v1 p.573}.
+Hot and dry to the third degree. Ibn Masawayh said: the fish kind is less hot and dry than the barley kind; the author adds that he does not believe him {cite:canon-ibn-sina-print-v1 p.573}.
 
-## Kata kerja dan Properti
-Minyak ini membersihkan campuran kental, melunak dan mengeringkan, memiliki astringen dan pembersih lendir {cite:canon-ibn-sina-print-v1 p.573}.
+## Actions and properties
+It cleanses thick humours, softens and dries, and has astringency and a clearing of phlegm {cite:canon-ibn-sina-print-v1 p.573}.
 
-## Ornamen
-membuat jiwa lebih manis {cite:canon-ibn-sina-print-v1 p.574}.
+## Cosmetic uses
+It sweetens the breath {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## Wounds and ulcers
-Bermanfaat untuk tukak busuk; jenis yang terbuat dari ikan dan daging asin, dikatakan dapat menghentikan penyebaran tukak ganas {cite:canon-ibn-sina-print-v1 p.574}.
+Good for putrid ulcers; the kind made from fish and salted meats, it is said, stops the spreading of the malignant ulcer {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## Joints
-Berguna untuk nyeri pinggul dan sciatica {cite:canon-ibn-sina-print-v1 p.574}.
+Helpful for pain of the hip and for sciatica {cite:canon-ibn-sina-print-v1 p.574}.
 
-## Organ mata
-Oleskan sebagai eyeliner di awal cacar dan cegah jerawat mencapai mata. {cite:canon-ibn-sina-print-v1 p.574}.
+## Eyes
+It is applied as kohl at the start of smallpox and keeps the pustules from the eye {cite:canon-ibn-sina-print-v1 p.574}.
 
-## Organ makanan
-Membantu melembapkan lambung dan menghilangkan kelembapan dari usus {cite:canon-ibn-sina-print-v1 p.574}.
+## Digestion and the organs of nourishment
+It helps moistness of the stomach and clears moistures from the viscera {cite:canon-ibn-sina-print-v1 p.574}.
 
 ## Excretory organs
-Obat ini membantu mengatasi kolik dan termasuk dalam pengobatannya, serta limpa anus secara khusus membersihkan tukak dari tergores {cite:canon-ibn-sina-print-v1 p.574}.
+It helps colic and enters its remedies and the enemas that cleanse ulcers of abrasion in particular {cite:canon-ibn-sina-print-v1 p.574}.
 
-## toksin
-Dikatakan membantu mengatasi gigitan anjing yang gila. {cite:canon-ibn-sina-print-v1 p.574}.
+## Poisons and bites
+It is said to help the bite of a rabid dog {cite:canon-ibn-sina-print-v1 p.574}.

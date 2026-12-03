@@ -2,13 +2,12 @@
 id: concept/qillat-al-taam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/qillat-al-taam.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Mengurangi makanan adalah subjek hadis keempat puluh tujuh dari tambahan Ibn Rajab: "Tidak ada orang yang mengisi mangkuk lebih buruk dari perutnya. Cukup bagi anak Adam untuk mendapatkan sepotong yang menjaga punggungnya tetap tegak; dan jika dia harus melakukan lebih, maka sepertiga untuk makanan, sepertiga untuk minuman, dan sepertiga untuk dirinya sendiri." {cite:ibn-rajab-jami-ulum-hikam p.891}
+Reducing food is the subject of the forty-seventh hadith of Ibn Rajab's additions: "No human being has filled a vessel worse than his belly. It suffices the son of Adam to have morsels that keep his back upright; if he must do more, then a third for his food, a third for his drink, and a third for his breath." {cite:ibn-rajab-jami-ulum-hikam p.891}
 
-## Maknanya di komentar
-Cukup bagi potongan untuk menjaga punggung tetap lurus, bukan kenyang. Jika perlu, perut dibagi menjadi tiga bagian dan tidak sepenuhnya diisi dengan makanan. Alasan laporan ini adalah karena penduduk Khaybar mengalami demam akibat kelebihan buah, sehingga jumlah yang diizinkan yang berlebihan menyebabkan penyakit. {cite:ibn-rajab-jami-ulum-hikam p.891}
+## Its meaning in the commentary
+Sufficiency is that the morsels keep the back upright, not that one be full. If the need arises, the belly is divided into thirds, and it is not filled entirely with food. The reason for the report was that the people of Khaybar were struck with fever through their excess of fruit, so excess in what is permitted was made a cause of illness. {cite:ibn-rajab-jami-ulum-hikam p.891}
 
-Dalam komentar ini, ia adalah bagian dari [[concept/zuhd|Asketisme]]. {cite:ibn-rajab-jami-ulum-hikam p.891}
+In this commentary it is part of [[concept/zuhd|asceticism]]. {cite:ibn-rajab-jami-ulum-hikam p.891}

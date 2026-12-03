@@ -2,15 +2,20 @@
 id: building/funerary-complex-of-sultan-inal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/funerary-complex-of-sultan-inal.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/yeomans-islamic-cairo-2006, pp. 213-217"
 ---
-## Ringkasan
-Kompleks Sultan Ashraf Inal (1451-1456 M) di ujung utara [[place/eastern-cemetery-cairo|Pemakaman Timur]], terhubung ke sebuah kompleks [[building/emir-qurqumas-complex|Pangeran Qarqmas]] Mereka membentuk kelompok panjang yang berdiri sendiri yang terlihat dari kejauhan, terdiri dari blok kubik dari dua sekolah yang dihubungkan oleh hunian bawah, dengan bingkai horizontalnya yang terpecah oleh menara dan kubah yang anggun dengan ukiran belah kelah dan dekorasi yang pecah. {cite:yeomans-islamic-cairo-2006 p.213} {cite:yeomans-islamic-cairo-2006 p.214} Menara ini dimulai oleh Inal sebagai pangeran dan selesai sebagai sultan, dan fasad sekolah menengah dikelilingi oleh menara dan kubah yang didukung oleh fondasi yang lebih rendah, menunjukkan penyelesaiannya dilakukan lebih awal. {cite:yeomans-islamic-cairo-2006 p.214}
+## Overview
+The complex of Sultan al-Ashraf Inal (1451-1456) at the northern end of the [[place/eastern-cemetery-cairo|Eastern Cemetery]] joins that of the [[building/emir-qurqumas-complex|amir Qurqumas]], forming a long free-standing ensemble seen from afar: the cubic bulk of two madrasas linked by lower residential units, broken by slender minarets and domes patterned with lozenges and chevrons. {cite:yeomans-islamic-cairo-2006 p.213} {cite:yeomans-islamic-cairo-2006 p.214} Inal began it as an amir and finished it as sultan; the minaret and mausoleum flanking the tall madrasa rise from lower bases, suggesting they were completed earlier. {cite:yeomans-islamic-cairo-2006 p.214}
 
-## Menara dan kubah
-Kubah ini merupakan struktur independen di sudut timur, dan di fasad timur laut masih tersisa [[concept/sabil-kuttab|Sebuah Jalan dan Sebuah Buku]] Reruntuhan sebuah khanqah besar yang dibangun pada tahun 1454 M. {cite:yeomans-islamic-cairo-2006 p.215} Menara hampir berdiri sendiri, di atas dasar persegi dengan tiga batang ukiran dengan dua balkon dan puncak yang menonjol, dan pada batang kedua terdapat dekorasi merayap yang pecah, diulang secara horizontal pada kubah. {cite:yeomans-islamic-cairo-2006 p.215}
+## Minaret and dome
+The mausoleum is a separate structure at the eastern corner, and the north-east front keeps the remains of a [[concept/sabil-kuttab|sabil-kuttab]] and the ruins of a large khanqah built in 1454. {cite:yeomans-islamic-cairo-2006 p.215} The minaret stands almost free, on a square base with three carved shafts, two balconies and a bulbous finial, its second shaft carved with vertical chevrons, echoed horizontally on the dome. {cite:yeomans-islamic-cairo-2006 p.215}
 
-## Sekolah dengan halaman tertutup
-Gerbang bertutup muqarna mengarah ke aula berbentuk salib yang didominasi oleh sumbu qibla dan iwan samping dikurangi, praktik umum dalam arsitektur Circassian akhir. {cite:yeomans-islamic-cairo-2006 p.215} Halaman yang kini sudah rusak ditutupi dengan kayu, yang menjadi ciri khas sekolah Circassian akhir. Yomanz percaya asal-usulnya adalah [[concept/qaa|Aula]] dan bahwa ini merupakan bagian dari integrasi institusi keagamaan ke dalam perumahan. {cite:yeomans-islamic-cairo-2006 p.215} {cite:yeomans-islamic-cairo-2006 p.216} Kompleksnya terhubung dengan kompleks Qarqmas yang memiliki rumah dua lantai dalam bentuk kuartal untuk menampung para Sufi dan pelayan parit. {cite:yeomans-islamic-cairo-2006 p.217}
+## A madrasa with a roofed court
+The muqarnas portal leads to a cruciform hall dominated by the qibla axis, the side iwans subordinate, a growing trait of late Burji architecture. {cite:yeomans-islamic-cairo-2006 p.215} The central court, now ruined, was roofed in timber, a feature of late Burji madrasas whose source Yeomans finds in the domestic [[concept/qaa|qa'a]], part of a closer integration of religious foundation and residence. {cite:yeomans-islamic-cairo-2006 p.215} {cite:yeomans-islamic-cairo-2006 p.216} Two-storey rab'-type lodgings for Sufis and khanqah staff link Inal's complex with Qurqumas's. {cite:yeomans-islamic-cairo-2006 p.217}

@@ -2,15 +2,14 @@
 id: event/angel-blows-spirit-into-fetus
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/angel-blows-spirit-into-fetus.md}
+translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## The story
-Dari hadits Abdullah ibn Mas'ud dalam Arba'een An-Nawawi dengan penafsiran Ibn Rajab: Setiap dari kalian mengumpulkan empat puluh hari di rahim ibunya seperti setetes mata, kemudian berubah menjadi gumpalan seperti ini, kemudian menjadi massa yang tertekan seperti ini; kemudian Allah mengutus malaikat yang menghembuskan jiwa ke dalam dirinya dan memerintahkan empat hal: agar makanannya dicatat, istirahatnya, perbuatannya, dan apakah dia sengsara atau diberkati {cite:ibn-rajab-jami-ulum-hikam} [[passage/arbaun-04|44]].
+From the hadith of Abdullah ibn Masud in the Forty of al-Nawawi with Ibn Rajab's commentary: each of you is gathered in his mother's womb forty days as a drop, then becomes a clot like that, then a chewed lump like that; then Allah sends the angel who blows the spirit into him and commands four things: that his provision, his term, his deed, and whether he is wretched or blessed be written {cite:ibn-rajab-jami-ulum-hikam} [[passage/arbaun-04|Forty 4]].
 
-## Makna
-Dalam hadits ini, malaikat adalah orang yang menghembuskan jiwa ke janin atas perintah Allah, dan menetapkan penghakiman—makanan, tindakan, periode, berkat, atau penderitaan—pada saat bernapas {cite:ibn-rajab-jami-ulum-hikam}.
+## The meaning
+In this hadith the angel is the one who blows the spirit into the fetus by Allah's command, and the decree — provision, deed, term, and blessedness or wretchedness — is written at the moment of the blowing {cite:ibn-rajab-jami-ulum-hikam}.
 
 ## Notes
-Dari Hadits Takdir dalam Tafsir 'ala Arba'in karya Ibn Rajab; sebuah penjelajah jin dan iblis menunjukkan hal ini pada bagian malaikat. {cite:ibn-rajab-jami-ulum-hikam}.
+From the qadar hadiths in Ibn Rajab's commentary on the Forty; the Jinn & Devils Browser shows it in the angels section {cite:ibn-rajab-jami-ulum-hikam}.

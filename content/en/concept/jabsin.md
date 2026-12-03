@@ -2,17 +2,16 @@
 id: concept/jabsin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/jabsin.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Warnanya gipsum, putih, mengelupas, dan transparan; dan ketika dibakar, menjadi lebih lunak {cite:canon-ibn-sina-print-v1 p.424}. Rombongan Jeffsin menyebutnya {cite:canon-ibn-sina-print-v1 p.424}.
+It is the gypsum stone, white, flaky and translucent; burnt, it becomes finer {cite:canon-ibn-sina-print-v1 p.424}. The footnote calls it jifsin {cite:canon-ibn-sina-print-v1 p.424}.
 
 ## Temperament and actions
-Temperamen: Dingin dan kering {cite:canon-ibn-sina-print-v1 p.424}. Kata kerja: Astringen, diaplikasikan pada area yang berdarah; memiliki rasa lengket, dan saat terbakar, menjadi lebih lunak dan lebih kering {cite:canon-ibn-sina-print-v1 p.424}.
+Temperament: cold and dry {cite:canon-ibn-sina-print-v1 p.424}. Actions: astringent, placed on the areas of bleeding; it has stickiness, and burnt it becomes finer and dries more {cite:canon-ibn-sina-print-v1 p.424}.
 
 ## Uses by organ
-Kepala: Oleskan di dahi atau lilit di sekitar kepala, mencegah mimisan, terutama menggunakan tanah liat Armenia, lentil, air myrtle, dan sedikit cuka {cite:canon-ibn-sina-print-v1 p.424}.
-Mata: dicampur dengan putih telur untuk mencegah pengerasan, dan diaplikasikan pada mata berdarah {cite:canon-ibn-sina-print-v1 p.424}.
-Racun: Di antara racun yang mencekik, dan sangat parah di dalamnya {cite:canon-ibn-sina-print-v1 p.424}.
+Head: spread on the forehead, or the head wrapped in it, stops nosebleed, especially with Armenian clay, lentil, myrtle water and a little vinegar {cite:canon-ibn-sina-print-v1 p.424}.
+Eyes: mixed with egg white so it does not harden, and placed on bloody ophthalmia {cite:canon-ibn-sina-print-v1 p.424}.
+Poisons: among the choking poisons, and extreme in that {cite:canon-ibn-sina-print-v1 p.424}.

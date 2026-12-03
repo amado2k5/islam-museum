@@ -1,14 +1,22 @@
 ---
 id: person/shadhi-ibn-marwan
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/person/shadhi-ibn-marwan.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-50, source: "Ibn Khallikan, Wafayat al-A'yan, vol. 1 p. 255 (entry of his son Ayyub) and p. 140" }
 ---
-## نظرة عامة
-شادي بن مروان، جد [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدين]]. جاء من داوين، في نهاية منطقة أذربيجان، وكان من الأكراد الروادية من فرع الهيكلية {cite:wafayat-ayan p. 140}.
+## موجز
+شاذي بن مروان، جد [[person/salah-al-din-yusuf-ibn-ayyub|صلاح الدين]]. جاء من [[place/dvin|دوين]] في آخر عمل أذربيجان، وكان من الأكراد الروادية من بطن الهذبانية. {cite:wafayat-ayan p. 140}
 
 ## عائلته
-أخذ ابنيه، شركوه وأيوب، إلى بغداد. ثم استقروا في تكريت، وتوفي هناك، وهناك قبة فوق قبره داخل المدينة {cite:wafayat-ayan p. 140}.
+أخذ ابنيه، شيركوه وأيوب، إلى بغداد. ثم استقروا في [[place/tikrit|تكريت]]، وتوفي هناك، وفوق قبره قبة داخل المدينة. {cite:wafayat-ayan p. 140}
 
-يقول ابن خلكان إنه تتبع نسبهم مطولا ولم يجد أحدا أعطى الرضاهي أبا آخر. واستشهد بنسب أرسبه الهاراشي يربطهم بعدنان، واعتبرها ملفقة {cite:wafayat-ayan p. 140}.
+يقول ابن خلكان إنه تتبع نسبهم مطولاً ولم يجد أحداً ذكر بعد شاذي أباً آخر. واستشهد بمدرج رتبه الحرشي يوصلهم بعدنان، واعتبره مختلقاً. {cite:wafayat-ayan p. 140}
+
+## في ترجمة ابنه أيوب
+في ترجمة ابنه نجم الدين أيوب ينقل ابن خلكان عن بعض المؤرخين أن شاذي بن مروان كان من أهل دوين ومن أبناء أعيانها والمعتبرين بها، وأن له صاحباً يقال له مجاهد الدين بهروز، وكان بينهما من الاتحاد كما بين الأخوين. وخرج بهروز من دوين لأمر جرى له فيها، واتصل بالسلطان السلجوقي غياث الدين محمد بن ملكشاه، وصار مربياً لأولاده ثم من أصحاب الحظوة عنده. وأرسل إلى شاذي يستدعيه ليشاركه فيما أنعم الله به عليه. {cite:wafayat-ayan vol. 1 p. 255}
+
+ثم رأى السلطان أن يوجه بهروز إلى بغداد والياً ونائباً عنه، فاصطحب معه شاذي وأولاده. وأعطاه السلطان قلعة تكريت، فلم يجد بهروز من يثق به في أمرها سوى شاذي، فأرسله إليها، فأقام بها مدة وتوفي بها، وولى بهروز مكانه ولده نجم الدين أيوب. ويقول ابن خلكان إن في هذا الخبر بعض الخلاف مع ما ذكره في ترجمة صلاح الدين، وإن المقصود يحصل من الكلامين معاً. {cite:wafayat-ayan vol. 1 p. 255}
+
+## الاسم
+يقول ابن خلكان إن «شاذي» اسم أعجمي معناه بالعربية «فرحان»، وإن دوين بلدة في أواخر إقليم أذربيجان من جهة الشمال تجاور بلاد الكرج. {cite:wafayat-ayan vol. 1 p. 255}

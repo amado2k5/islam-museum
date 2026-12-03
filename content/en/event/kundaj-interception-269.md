@@ -2,14 +2,13 @@
 id: event/kundaj-interception-269
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/kundaj-interception-269.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada tahun 269 H, Khalifah [[person/al-mutamid|terakreditasi]] Dia menjadi sangat takut pada saudaranya. [[person/abu-ahmad-al-muwaffaq|sesuai dengan]], dan menulis kepada wakilnya di Mesir, [[person/ahmad-ibn-tulun|Ahmed bin Toulon]]. Ibn Tulun berangkat dan datang ke Damaskus. {cite:tarikh-khulafa-minhaj-1434 p. 566-567}
+In 269 AH the caliph [[person/al-mutamid|al-Mu'tamid]] became greatly afraid of his brother [[person/abu-ahmad-al-muwaffaq|al-Muwaffaq]], and wrote to his deputy in Egypt, [[person/ahmad-ibn-tulun|Ahmad ibn Tulun]]. Ibn Tulun set out and came to Damascus. {cite:tarikh-khulafa-minhaj-1434 p. 566-567}
 
-## Keberatan
-Al-Mu'tamid meninggalkan Al-Samra untuk beristirahat menuju Damaskus. Al-Mu'tamid menulis kepada [[person/ishaq-ibn-kundaj|Ishaq bin Qandaj]] untuk mengirimnya kembali. Ishaq menemuinya di antara Mosul dan Al-Haditha dan membawanya kembali ke Samarra. Dia tinggal di rumah Ahmad ibn al-Khasib dan dicegah masuk ke istana kekhalifahan, dan lima ratus orang ditunjuk untuk menjaganya. {cite:tarikh-khulafa-minhaj-1434 p. 566-567}
+## The interception
+Al-Mu'tamid left Samarra for leisure and headed for Damascus. Al-Muwaffaq wrote to [[person/ishaq-ibn-kundaj|Ishaq ibn Kundaj]] to turn him back. Ishaq met him between Mosul and al-Hadītha and brought him back to Samarra. He was lodged in the house of Ahmad ibn al-Khasib and was barred from the palace of the caliphate, and five hundred men were assigned to guard him. {cite:tarikh-khulafa-minhaj-1434 p. 566-567}
 
-## Setelah itu
-Utusan itu mengirimkan Ishaq sebuah lambang kehormatan dan uang, memberinya gelar "Penguasa Dua Pedang," dan memberikan Saeed ibn Mikhlad gelar "Penguasa Dua Menteri." Al-Mu'tamid tidak memiliki wewenang untuk mencabut aturan atau pembatasan tersebut. Al-Suyuti mengatakan bahwa ia adalah khalifah pertama yang ditaklukkan, diikat, dan ditempatkan di bawah pengawalan. {cite:tarikh-khulafa-minhaj-1434 p. 566-567}
+## Afterwards
+Al-Muwaffaq sent Ishaq a robe of honour and money, and gave him the title "Lord of the Two Swords", and gave Sa'id ibn Makhlad the title "Lord of the Two Vizierates". Al-Mu'tamid was left without authority to loose or bind. Al-Suyuti says that he was the first caliph to be subdued, restrained and put under guard. {cite:tarikh-khulafa-minhaj-1434 p. 566-567}

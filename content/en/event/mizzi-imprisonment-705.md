@@ -2,11 +2,10 @@
 id: event/mizzi-imprisonment-705
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mizzi-imprisonment-705.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Pada tahun 705/1305, Al-Mizzi terluka akibat Ibn Taymiyyah: ia mulai membaca 'Khalq 'Ifal 'Abbad' karya Bukhari, yang memuat bab yang membantah Jahmiyyah; beberapa orang percaya mereka salah paham, sehingga Al-Shafi'i memerintahkan hakim saat itu untuk memenjarakannya {cite:durar-kamina-jil-1993 4/458}.
+## Summary
+In 705/1305 al-Mizzi was harmed on account of Ibn Taymiyya: he began reading al-Bukhari's Khalq Af'al al-Ibad, which contains a chapter refuting the Jahmiyya; some held themselves meant by it and the Shafi'i qadi of the day ordered him jailed {cite:durar-kamina-jil-1993 4/458}.
 
 ## What happened
-Ibn Taymiyyah pergi dan membebaskannya; wakil Al-Afram memenjarakannya kembali, lalu membebaskannya, dan memerintahkan deklarasi bahwa siapa pun yang memperdebatkan ajaran harus dibunuh {cite:durar-kamina-jil-1993 4/458}. Al-Dhahabi mencatat bahwa ia dipenjara karena membaca sebagian dari buku Al-Affal Al-Abbad, yang telah disita dan ditanggung dengan sabar oleh para ulama pesaing. {cite:tarikh-islam-dhahabi p. 490-491}. Al-Mizzi adalah seorang Syafi'i dengan preferensi hukum dan dengan antusias mengadopsi gagasan dan ajaran baru Ibn Taymiyyah, yang menyebabkan penahanannya untuk waktu singkat {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
+Ibn Taymiyya went and had him released; the deputy al-Afram had him re-jailed then freed, and ordered proclamation that whoever discusses creed is killed {cite:durar-kamina-jil-1993 4/458}. Al-Dhahabi records that he was imprisoned for reading part of the Af'al al-Ibad book seized on by rival scholars, and bore it patiently {cite:tarikh-islam-dhahabi p. 490-491}. A Shafi'i by legal preference, al-Mizzi had wholeheartedly espoused Ibn Taymiyya's new ideas and creed, which landed him for a short time in jail {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.

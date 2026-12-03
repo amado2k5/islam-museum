@@ -2,44 +2,43 @@
 id: concept/infisakh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/infisakh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Definisi
-Pembatalan secara linguistik menaati pembatalan berarti pembatalan dan pembubaran. Menurut ahli hukum, pembubaran kontrak dilakukan dengan sendirinya, atas kehendak para pihak yang berkontrak, atau oleh salah satu dari mereka. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3520}
+## Definition
+Infisakh is lexically the reflexive of fasakh, meaning undoing and passing away. For the jurists it is the dissolution of a contract either of itself or by the will of the parties or one of them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3520}
 
 ## Related terms
-- Pembatalan: Kontrak dibubarkan oleh kehendak salah satu atau kedua pihak, atau oleh putusan hakim. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}
-- Pemecatan: Kontrak diakhiri dengan persetujuan kedua pihak, yang merupakan salah satu alasan penghentian sukarela dalam kontrak yang mengikat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3523}
-- Pengakhiran: Kontrak yang mencapai akhir, seperti berakhirnya masa sewa atau kematian salah satu pasangan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3521}
-- Ketidakabsahan dan korupsi: Kontrak yang batal menurut Hanafi kecuali sah berdasarkan sifat atau deskripsi aslinya, dan kontrak korup adalah apa yang sah berdasarkan asalnya tanpa deskripsinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3521}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}
+- Fasakh: undoing the tie of a contract by the will of one party or both, or by a judge. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}
+- Iqala: rescinding a contract by the consent of both parties, a voluntary cause of dissolution for binding contracts. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3523}
+- Intiha': reaching the end of a contract, such as the end of a hire term or the death of a spouse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3521}
+- Butlan and fasad: for the Hanafis a void contract is one not lawful in origin or in attribute, and an invalid one is lawful in origin but not in attribute. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3521}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}
 
-## Penyebab Pembubaran
-- Opsional: pembatalan pernikahan, pemecatan, putusan hakim, dan alasan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3523}
-- Non-opsional: kerugian pada pihak yang berkontrak, kematian salah satu pihak yang berkontrak, perubahan kapasitas, hak, pengambilalihan kuasa, dan ketidakmampuan untuk melanjutkan persyaratan kontrak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3524}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}
+## Causes
+- Voluntary: fasakh, iqala, a judge's decision, and excuses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3522}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3523}
+- Involuntary: the perishing of the object, the death of a party, a change of capacity, a third party's claim (istihqaq), usurpation, and impossibility of performing the contract. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3524}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}
 
-## Kerusakan pada barang yang dikontrak
-- Kontrak langsung seperti penjualan mutlak, penyelesaian, dan pemberian tidak dibatalkan dengan penghancuran barang yang dikontrak setelah dimiliki. Adapun sebelum kepemilikan, ada penjelasan rinci: Malikis menganggap penjualan dibatalkan dalam kasus barang sesama jenis, sementara Hanafi dan Shafi'i menganggap penjualan dibatalkan sebelum penguasaan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3524}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3525}
-- Kontrak yang sedang berjalan seperti sewa, pinjaman, dan agen akan berakhir karena kerusakan pada properti yang dikontrakkan, baik sebelum maupun sesudah penerimaan, dan diakhiri dalam periode yang akan datang, bukan masa lalu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3525}
+## Perishing of the object
+- Immediate contracts such as an outright sale, settlement or gift are not dissolved by the perishing of the object after receipt. Before receipt the views differ: the Malikis hold a sale of measured goods dissolved, while the Hanafis and Shafi'is hold a sale dissolved when the object perishes before receipt. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3524}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3525}
+- Continuing contracts such as hire, loan and agency are dissolved when the object perishes, whether before or after receipt, and only for the future period. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3525}
 
-## Kematian salah satu kontraktor
-- Kematian tidak memengaruhi kontrak yang dimaksudkan secara langsung, seperti penjualan setelah transfer kepemilikan, tetapi kontrak pernikahan berakhir dengan kematian berdasarkan kesepakatan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3526}
-- Ijara: Menurut mayoritas, kontrak tersebut tidak dibatalkan setelah kematian salah satu pihak yang berkontrak, dan menurut mazhab Hanafi, kontrak dibatalkan jika kontrak untuk diri sendiri, karena manfaat tersebut secara bertahap muncul. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3526}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3527}
-- Kontrak yang tidak perlu seperti pinjaman, surat kuasa, perusahaan, dan deposit dibatalkan setelah salah satu pihak yang berkontrak meninggal dalam kasus tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3527}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3528}
-- Jaminan tidak dihentikan setelah penjamin atau pihak yang disponsori meninggal, dan hipotek setelah diterima tidak dihentikan setelah salah satu pihak kontrak meninggal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3528}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3529}
+## Death of a party
+- Death does not affect immediate contracts once the transfer is complete; a marriage ends with death by agreement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3526}
+- Hire: the majority hold that it is not dissolved by the death of a party; the Hanafis hold it dissolved if the party contracted for himself, since the benefit comes into being little by little. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3526}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3527}
+- Non-binding contracts such as loan, agency, partnership and deposit are generally dissolved by the death of a party. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3527}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3528}
+- A surety contract is not dissolved by the death of the surety or the principal; a pledge is not dissolved by the death of either party after delivery. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3528}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3529}
 
-## Perubahan kelayakan
-- Kegilaan, pingsan, dan murtad membatalkan kontrak yang tidak perlu seperti spekulasi, kemitraan, agensi, deposit, dan pinjaman menurut mayoritas ahli hukum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3529}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3530}
-- Murtad mensyaratkan pembatalan pernikahan menurut mayoritas ahli hukum, sebagaimana dibuktikan oleh firman Allah dalam Surah Al-Mumtahina (ayat 10). Dan rinciannya sebelum dan sesudah penyempurnaan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3530}
+## Change of capacity
+- Madness, unconsciousness and apostasy dissolve non-binding contracts such as partnership, agency, deposit and loan, by the majority. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3529}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3530}
+- Apostasy of a spouse dissolves the marriage by the agreement of the jurists, on the Qur'anic text in sura al-Mumtahana (60:10); the detail differs before and after consummation. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3530}
 
-## Hak dan Pengambilalihan
-- Hak adalah manifestasi bahwa benda tersebut adalah hak kepada pihak lain selain penjual. Menurut Hanafi, pembatalan tidak memerlukan pembatalan melainkan kontrak ditangguhkan atas persetujuan penerima yang sah, sedangkan menurut Maliki, Shafi'i, dan Hanbali, penjualan dibatalkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}
-- Pengambilalihan hak sewa: Hanafi menganggapnya sebagai pembatalan dalam kasus yang sudah terkenal, Maliki mengaitkannya dengan penghancuran tempat, dan Shafi'i serta Hanbal menganggapnya sebagai opsi bagi penyewa untuk membatalkannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}
+## Istihqaq and usurpation
+- Istihqaq is the showing that a thing is the right of another than the seller. For the Hanafis it does not of itself dissolve the sale but suspends it on the consent of the claimant; the Malikis, Shafi'is and Hanbalis hold the sale dissolved. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}
+- Usurpation of a leased thing: the Hanafis hold the hire dissolved, in the preferred view; the Malikis treat it as the destruction of the object; the Shafi'is and Hanbalis give the hirer an option to dissolve. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3531}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}
 
-## Gangguan pada bagian dan dampaknya terhadap keseluruhan
-Jika kontrak diakhiri sebagian dari bagian yang dikontrakkan, kontrak dapat diakhiri sepenuhnya. Default adalah yang disebut pembubaran transaksi, dan terdapat perbedaan serta detail. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3533}
+## Partial dissolution
+When the dissolution reaches part of the object, it may reach the whole; this is the question of dividing a deal (tafriq al-safqa), on which the views differ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3532}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3533}
 
-## Dampak Peluruhan
-- Kontrak spot naik dari titik asalnya, dan kontrak kontinu naik dari titik tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3534}
-- Jika barang yang dikontrak tidak berubah, barang tersebut dikembalikan khususnya kepada pemiliknya, dan jika berubah, dirinci dalam bentuk penambahan atau pengurangan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3534}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3535}
-- Pembatalan dengan penghancuran tanpa kelalaian atau kelalaian terhadap pemilik, dan dengan penghancuran oleh pihak yang menyebabkan kerusakan, dan yang setelah pembubaran dipercayakan dengan trust di tangan orang lain selain pemilik. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3535}
+## Effects
+- An immediate contract is undone from its origin, and a continuing one from the moment of dissolution. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3534}
+- If the object is unchanged it returns to its owner; if it has changed by increase or decrease, the rules differ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3534}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3535}
+- A loss without fault or neglect falls on the owner, and a loss caused by a party falls on that party; after dissolution the object is held as a trust by the party who is not its owner. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3535}

@@ -2,11 +2,10 @@
 id: concept/tafsir-bil-raay
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tafsir-bil-raay.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Penafsiran Al-Qur'an oleh Pikiran (Tafsir Bilri Al-Majrad). [[person/rashid-rida|Mohammad Rashid Reda]] Laporan dari [[person/ibn-taymiyya|Ibn Taymiyyah]] Kesalahan ini terjadi dalam dua cara: pertama, ketika Al-Qur'an dibacakan sesuai dengan kredo yang diikuti oleh penafsir, sehingga kredo menjadi akar dan Al-Qur'an menjadi cabang; dan kedua, ketika Al-Qur'an ditafsirkan hanya dalam arti harfiah, tanpa mempertimbangkan pembicara yang diwahyukan dan kepada siapa orang ditujukan {cite:tafsir-manar-v01 p.14}.
+## Summary
+Interpreting the Qur'an by bare opinion (tafsir bil-ray al-mujarrad). [[person/rashid-rida|Muhammad Rashid Rida]] reports from [[person/ibn-taymiyya|Ibn Taymiyya]] that error in it occurs in two ways: first, when the Qur'an is read to fit a doctrine the interpreter holds, so that the doctrine becomes the root and the Qur'an becomes a branch; and second, when it is explained only by the meaning of the language, without considering the speaker, the one to whom it was revealed and the people addressed {cite:tafsir-manar-v01 p.14}.
 
-## Kedua kesalahan tersebut telah dijelaskan
-Ridha ibn Taymiyyah mengutip dua kesalahan ini. Ia kemudian menambahkan komentar bahwa memaksa Al-Qur'an untuk menyesuaikan diri dengan doktrin para pengikut pesimis adalah jenis inovasi terburuk, dan bahwa Al-Qur'an membawa sifat interpretasi yang layak disalahkan atas pendapat yang disebutkan dalam hadits {cite:tafsir-manar-v01 p.14}.
+## The two errors explained
+Rida quotes Ibn Taymiyya on these two errors. He then adds his own comment that forcing the Qur'an to fit the doctrine of partisan followers of sects is the worst kind of innovation, and that it has the character of the blameworthy interpretation by opinion mentioned in a hadith {cite:tafsir-manar-v01 p.14}.

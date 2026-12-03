@@ -2,11 +2,10 @@
 id: person/yazid-ibn-mazyad
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yazid-ibn-mazyad.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Yazid ibn Mizid memimpin barisan depan Mu'in ibn Zayda menuju Rukh. Ketika Kharijit membunuh Ma'an di sebuah pos, ia membunuh mereka dan tak satu pun dari mereka lolos {cite:futuh-buldan-maarif-1407}.
+Yazid ibn Mazyad commanded the vanguard of Ma'n ibn Za'ida to al-Rakhkh. When the Kharijites killed Ma'n at Bust, he killed them, and not one of them escaped {cite:futuh-buldan-maarif-1407}.
 
-## Sigistan
-Ia kemudian mengambil alih kepemimpinan Sigstan, dan cengkeramannya menjadi keras terhadap orang Arab maupun non-Arab di antara rakyatnya. Beberapa orang Arab dengan cerdik mendapatkan surat atas namanya untuk [[person/al-mansur|Al, Mansur]] Ia dipecat dan dipenjara, dan semua hartanya dijual. Ia kemudian dipanggil dan dibawa ke kota damai, di mana Kharijite menemuinya di jembatan dan melawannya. Ia kemudian pergi ke Yusuf al-Barm di Khorasan dan tetap dalam kondisi baik {cite:futuh-buldan-maarif-1407}.
+## Sijistan
+He then took charge of Sijistan, and his grip grew harsh on both the Arabs and the non-Arabs of its people. Some Arabs cunningly obtained, in his name, a letter to [[person/al-mansur|al-Mansur]], and he was dismissed, imprisoned, and all his property was sold. He was then spoken for, and was brought to the City of Peace, where the Kharijites met him on the bridge and fought him. He then went to Yusuf al-Barm in Khurasan, and remained in good standing {cite:futuh-buldan-maarif-1407}.

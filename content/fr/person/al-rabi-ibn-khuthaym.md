@@ -2,23 +2,20 @@
 id: person/al-rabi-ibn-khuthaym
 lang: fr
 source_lang: en
-translation_of: ar@fe6a3221b4cecdb0c5f72f07d0988c8e04f33b70
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-12
-  source: content/en/person/al-rabi-ibn-khuthaym.md and localized fields from data/person/al-rabi-ibn-khuthaym.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-rabi-ibn-khuthaym.md}
 ---
-## Présentation
-Al-Rabi' ibn Khuthaym al-Thawri, l'un des successeurs ascétiques. Ali l'envoya contre le Daylam et le nomma plus de quatre mille musulmans. {cite:futuh-buldan-maarif-1407}
 
-## Sa mosquée à Qazwin
-Al-Baladhuri dit qu’il y a une mosquée bien connue à Qazwin attribuée à al-Rabi. Il y avait là un arbre que les gens du peuple touchaient pour la bénédiction  ; on dit qu’il planta son manche dans le sol et il poussa jusqu’à ce qu’il devienne cet arbre. L’agent de Tahir ibn Abd Allah ibn Tahir l’a abattu dans le califat d’al-Mutawakkil, craignant que les gens ne soient tentés par lui. Le rapport du manche est attribué à "il est dit". {cite:futuh-buldan-maarif-1407}
+## Résumé
+Al-Rabi' ibn Khuthaym al-Thawri était l'un des ascètes Tabi'in. Il fut attaqué par Ali al-Daylam et reçut un contrat avec quatre mille musulmans. {cite:futuh-buldan-maarif-1407}
 
-Les données le relient à [[event/conquest-of-qazwin|la conquête de Qazwin]]. Sa mort et le reste de sa vie ont besoin d'une source supplémentaire.
+## Sa mosquée à Caspian
+Al-Baladhuri mentionne qu'il existe une célèbre mosquée à Qazvin associée à Rabi'. Il y avait autrefois un arbre utilisé par le peuple pour nettoyer le sol, et on raconte qu'il planta son miswak dans la terre, de sorte que l'arbre devint feuillu jusqu'à ce qu'il subsiste. Le gouverneur Tahir ibn Abdullah ibn Tahir l'abat pendant le califat d'al-Mutawakkil, craignant que les gens ne soient tentés par celui-ci. Les nouvelles concernant le miswak sont associées à « on dit que c'est le cas ». {cite:futuh-buldan-maarif-1407}
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 7)
+Et le printemps est lié à un événement [[event/conquest-of-qazwin|Conquête de la Caspienne]] Dans les données.
 
-Le Cheikh raconte qu'al-Rabi' ibn Khuthaym était un grand savant, et qu'il fit une chambre dans sa maison avec une tombe dedans, et quand le monde se pressait sur lui, il irait à cette tombe (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:41:30}. Il dit que le monde, les gens et les péchés se presseraient sur lui et qu’il irait au tombeau pour reprendre son travail, et il le donne en son nom que chaque jour il demande à être retourné afin de faire le bien (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:42:00}.
+Des sources supplémentaires sont nécessaires : sa mort et le reste de sa biographie.
+
+## Extrait de la leçon du cheikh Omar Abdul Kafi : Interprétation coranique (Épisode 7)
+
+Le cheikh raconta qu'Al-Rabi' ibn Khuthaym était un grand érudit, qu'il possédait une chambre dans sa maison contenant un tombeau, et que lorsque le monde l'attaquait, il allait à cette tombe (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:41:30}. Il a dit que la vie mondaine, les gens et le péché l'avaient attaqué, alors il est allé à la tombe pour reprendre son travail, et il a mentionné qu'il avait demandé à revenir faire le bien chaque jour (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:42:00}.

@@ -2,27 +2,26 @@
 id: person/al-walid-ibn-uqba
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-walid-ibn-uqba.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-[[person/al-walid-ibn-uqba|Al-Walid ibn Uqbah]] ibn Abi Mu'ayt al-Umayyad, dijuluki Abu Wahb, dan ia adalah 'saudara dari [[person/uthman-ibn-affan|Othman bin Affan]] kepada ibunya," ibu mereka Arwa bint Kariz {cite:ibn-hajar-isaba p.1570}. dan saudara perempuannya [[person/umm-kulthum-bint-uqba|um Kulthum bint Uqba]] {cite:ibn-hajar-isaba p.1571}.
+## Summary
+[[person/al-walid-ibn-uqba|Al-Walid ibn Uqba]] ibn Abi Mu'ayt al-Umawi, kunya Abu Wahb; "brother of [[person/uthman-ibn-affan|Uthman ibn Affan]] by his mother", their mother Arwa bint Kurayz {cite:ibn-hajar-isaba p. 1570}. His sister was [[person/umm-kulthum-bint-uqba|Umm Kulthum bint Uqba]] {cite:ibn-hajar-isaba p. 1571}.
 
-## Ayahnya dan Islam
-Ibn Hajar menyebutkan bahwa ayahnya Uqbah tewas setelah Pertempuran Badr dalam kesabaran setelah ia ditangkap di sana, dan bahwa Nabi memerintahkan pembunuhannya, dan ia berkata: Wahai Muhammad, siapa yang mendukung para gadis? Ia berkata: "Api." {cite:ibn-hajar-isaba p.1570}. Alwaleed dan saudaranya Amara memeluk Islam pada hari penaklukan. {cite:ibn-hajar-isaba p.1570}.
+## His father and his Islam
+Ibn Hajar mentions his father Uqba was killed in captivity after the battle of Badr, having been captured there, the Prophet ordering his killing; he had said "Muhammad, who will be for the little ones?" and was answered: "the Fire" {cite:ibn-hajar-isaba p. 1570}. Al-Walid and his brother Umara became Muslim on the conquest day {cite:ibn-hajar-isaba p. 1570}.
 
-## Ayat yang dikaitkan dengannya
-Dikatakan bahwa aku turun ke dalamnya [[passage/quran-49-6|Kamar 6]] {cite:ibn-hajar-isaba p.1570}.
+## The verse ascribed to him
+It is said [[passage/quran-49-6|al-Hujurat 6]] descended about him {cite:ibn-hajar-isaba p. 1570}.
 
-## Provinsi Kufa
-Al-Walid tumbuh di bawah asuhan Uthman hingga ia menunjuk gubernurnya [[place/kufa|Kufa]] Setelah Sa'd ibn Abi Waqqas dipecat, "orang-orang sangat menghargai hal itu." Ia berani, puitis, dan mulia. Mus'ab al-Zubayri berkata: Ia termasuk di antara orang-orang Quraisy dan rahasia mereka {cite:ibn-hajar-isaba p.1571}. Khalifa berkata: Masa jabatannya di Kufa pada tahun dua puluh lima, dia menginvasi Azerbaijan pada tahun dua puluh delapan, dan dia adalah pemimpin rakyat, dan dia diberhentikan pada tahun dua puluh sembilan {cite:ibn-hajar-isaba p.1571}.
+## The governorship of Kufa
+Al-Walid grew up in Uthman's care until, made caliph, Uthman appointed him over [[place/kufa|Kufa]] after dismissing Sa'd ibn Abi Waqqas — "and the people found that grave". He was brave, a poet, generous; Mus'ab al-Zubayri said he was among Quraysh's men and chiefs {cite:ibn-hajar-isaba p. 1571}. Khalifa said his governorship of Kufa came in year twenty-five; he raided Azerbaijan in year twenty-eight as the people's commander and was dismissed in year twenty-nine {cite:ibn-hajar-isaba p. 1571}.
 
-## Kisah isolasinya
-Ibn Hajar mengatakan bahwa kisah dia berdoa bersama orang-orang pada fajar selama empat hari dalam keadaan mabuk adalah "terkenal dan diceritakan," dan bahwa kisah pemecatannya setelah terbukti bahwa dia minum alkohol juga dikenal luas dan diceritakan dalam dua Sahih, dan bahwa Uthman memecatnya setelah dia dicambuk dan diangkat sebagai gubernur Kufa oleh Sa'id ibn al-As {cite:ibn-hajar-isaba p.1571}. Dikatakan bahwa beberapa orang Kufa menjadi fanatik terhadapnya dan bersaksi secara tidak adil melawannya. Hal ini diceritakan oleh al-Tabari dan dikritik oleh Ibn Abd al-Barr {cite:ibn-hajar-isaba p.1571}.
+## His dismissal
+Ibn Hajar says the story of his leading the dawn prayer four rak'as while drunk is "well-known and recorded", and the story of his dismissal once wine-drinking was established on him is likewise well-known and recorded in the two Sahihs; Uthman dismissed him after his flogging and appointed Sa'id ibn al-As over Kufa {cite:ibn-hajar-isaba p. 1571}. It is said some of Kufa's people bore false witness against him out of partisanship — related by al-Tabari and rejected by Ibn Abd al-Barr {cite:ibn-hajar-isaba p. 1571}.
 
-## Hasutan dan urusan terakhirnya
-Ketika Uthman dibunuh, Al-Walid menarik diri dari hasutan dan tidak bersaksi bersama Ali atau yang lain, tetapi ia menghasut Muawiya untuk melawan Ali dengan buku dan puisinya, dan ia tinggal di Raqqa hingga kematiannya {cite:ibn-hajar-isaba p.1571}. Abu 'Uruba al-Harrani berkata: Ia meninggal saat kekhalifahan Muawiyah {cite:ibn-hajar-isaba p.1571}. Ia menceritakan dari Nabi, dari Uthman, dan lainnya, serta dari Nabi dari Haritha ibn Mudhrib, al-Sha'bi, Abu Musa al-Hamdani, dan lainnya {cite:ibn-hajar-isaba p.1571}.
+## The strife and his end
+When Uthman was killed al-Walid kept clear of the strife, witnessing neither Ali's side nor another's — though he stirred Mu'awiya to fight Ali by his letters and poetry — and dwelt at al-Raqqa until he died {cite:ibn-hajar-isaba p. 1571}. Abu Uruba al-Harrani said he died in Mu'awiya's caliphate {cite:ibn-hajar-isaba p. 1571}. He related from the Prophet, Uthman and others; from him relate Haritha ibn Mudarrib, al-Sha'bi, Abu Musa al-Hamdani and others {cite:ibn-hajar-isaba p. 1571}.
 
-## Untuk verifikasi
-Ini adalah entri yang kontroversial (pengungkapan ayat kamar, kisah minum alkohol dan isolasinya), dan memerlukan tinjauan kedua dari referensi dalam tafsir dan referensi dalam sejarah Uthman sebelum promosi; museum tidak menyatakan penilaian tentang pria tersebut.
+## For verification
+This entry is contested (the descent of al-Hujurat's verse, and the wine story and dismissal) and needs a second review against a tafsir reference and a reference on Uthman's history before any promotion; the museum passes no verdict on the man in its own voice.

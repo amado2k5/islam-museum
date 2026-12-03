@@ -2,14 +2,13 @@
 id: concept/sacrum-and-coccyx
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/sacrum-and-coccyx.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sina membuat tulang sakral menjadi tiga, yang paling padat dan kaku di antara tulang belakang, dan membangun tulang ekor dari tiga tulang rawan tanpa operasi. {cite:canon-ibn-sina-print-v1 p.52}.
+## Summary
+Ibn Sina makes the bones of the sacrum three, the most tightly fitted and firmly jointed of the vertebrae, and builds the coccyx from three cartilaginous vertebrae without processes {cite:canon-ibn-sina-print-v1 p.52}.
 
-## defisit
-Tulang sakral (sakrum) terdiri dari tiga tulang. Mereka adalah yang paling dekat di antara tulang belakang, yang paling kaku di sendi, yang paling lebar di sayap, dan menyerupai tulang lumbal. Saraf ini memanjang melalui bukaan yang tidak persis di sisi, sehingga sendi pinggul tidak berdesakan dengan mereka; saraf ini jauh lebih kokoh, maju dan mundur {cite:canon-ibn-sina-print-v1 p.52}.
+## The sacrum
+The bones of the sacrum (ajuz) are three. They are the most closely fitted of the vertebrae, the firmest in joint and the broadest in wings, and are like the lumbar bones. The nerve leaves through holes that are not exactly at the sides, so that the hip joint does not crowd them; they are set much further in, toward the front and the back {cite:canon-ibn-sina-print-v1 p.52}.
 
-## tulang ekor
-Tulang ekor (usus) terdiri dari tiga tulang belakang tulang rawan tanpa operasi. Sarafnya tumbuh melalui lubang umum, seperti di leher karena ukurannya yang kecil; mulai akhir trimester satu saraf keluar {cite:canon-ibn-sina-print-v1 p.52}.
+## The coccyx
+The coccyx (usus) is made of three cartilaginous vertebrae without processes. Its nerves grow through shared holes, as in the neck because of its smallness; from the end of the third a single nerve leaves {cite:canon-ibn-sina-print-v1 p.52}.

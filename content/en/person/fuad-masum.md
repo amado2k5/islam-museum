@@ -2,19 +2,17 @@
 id: person/fuad-masum
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fuad-masum.md}
+translators: []
 ---
-# Fouad Masum
+# Fuad Masum
 
-Muhammad Fuad Masum Hawrami (lahir 1 Juli 1938) adalah seorang politikus Kurdi Irak, presiden non-Arab kedua Republik Irak, yang menjabat sebagai presiden dari 24 Juli 2014 hingga 2 Oktober 2018. Ia lahir di Koy Sanjak dan merupakan putra dari Mullah Masum Khidr, mantan kepala Asosiasi Ulama Muslim di Kurdistan. {cite:wikipedia-fuad-masum-ar} {cite:wikipedia-fuad-masum-en}
+Muhammad Fuad Masum (born 1 July 1938) is an Iraqi Kurdish politician who served as president of Iraq from 24 July 2014 to 2 October 2018, the second non-Arab to hold the office. He was born at Koya (Koy Sanjaq), the son of Mullah Masum Khider, a former head of the Association of Muslim Scholars in Kurdistan. {cite:wikipedia-fuad-masum-en} {cite:wikipedia-fuad-masum-ar}
 
-## Pendidikan dan kariernya
-Masum belajar di sekolah agama di Kurdistan hingga usia delapan belas tahun, kemudian belajar hukum dan Syariah di Universitas Baghdad dan menyelesaikan pendidikan tingginya di Al-Azhar Kairo, meraih gelar doktor filsafat Islam pada tahun 1975. Ia belajar di Universitas Basra dan berpindah-pindah antara Partai Komunis Irak dan Partai Demokratik Kurdistan sebelum bergabung dengan Persatuan Patriotik Kurdistan. Ia menjabat sebagai Perdana Menteri di bawah Persatuan Patriotik Kurdistan dari tahun 1992 hingga 1994. Setelah tahun 2003, ia menjadi anggota parlemen Irak dan menjabat sebagai presiden sementara pada tahun 2010. {cite:wikipedia-fuad-masum-en} {cite:wikipedia-fuad-masum-ar}
+## Education and career
+Masum studied at religious schools in Kurdistan until the age of eighteen, then read law and Sharia at Baghdad University and completed his higher education at Al-Azhar in Cairo, taking a doctorate in Islamic philosophy there in 1975. He taught at Basrah University, moved through the Iraqi Communist Party and the Kurdistan Democratic Party before joining the Patriotic Union of Kurdistan, and served as the first prime minister of the PUK-administered part of the Kurdistan Region in 1992–1994. After 2003 he sat in the Iraqi parliament and acted as its speaker in 2010. {cite:wikipedia-fuad-masum-en} {cite:wikipedia-fuad-masum-ar}
 
-## Kepresidenan
-Ia terpilih sebagai presiden setelah pemilihan parlemen 2014, menggantikan rekan lamanya Jalal Talabani — keduanya membuktikan kekhalifahan ini dari kedua belah pihak — dan menugaskan Haider al-Abadi untuk membentuk pemerintahan pada Agustus 2014. Ia digantikan oleh Barham Salih pada Oktober 2018. {cite:wikipedia-fuad-masum-en} {cite:wikipedia-jalal-talabani-en}
+## Presidency
+Elected president after the 2014 parliamentary election, Masum succeeded his old comrade Jalal Talabani — both men's articles attest the succession at both ends — and in August 2014 charged Haider al-Abadi with forming a government. Barham Salih succeeded him in October 2018. {cite:wikipedia-fuad-masum-en} {cite:wikipedia-jalal-talabani-en}
 
 ## Religion
-Dia mencatat agamanya sebagai tidak diketahui. Infobox artikel bahasa Inggris menyebut agamanya sebagai Islam Sunni dan memiliki nilai yang sama di Wikidata, tetapi mereka memiliki keluarga sumber yang sama; kotak artikel Arab mencantumkan Islam secara umum, dan mengkategorikannya dalam Sunnah sebagai file yang tidak dihitung. Studi agama dan gelar doktor Al-Azhar-nya adalah pendidikan, bukan sertifikat sekte pribadi.
-{cite:wikipedia-fuad-masum-en} {cite:wikipedia-fuad-masum-ar} {cite:wikidata-fuad-masum}
+His faith is recorded as unknown. The English article's infobox names his religion as Sunni Islam and Wikidata carries the same value, but these are one source family; the Arabic article's infobox gives Islam in general and its Sunni category filings do not count. His religious schooling and his Al-Azhar doctorate are formation, not an attestation of a personal school. {cite:wikipedia-fuad-masum-en} {cite:wikipedia-fuad-masum-ar} {cite:wikidata-fuad-masum}

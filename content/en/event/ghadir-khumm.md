@@ -2,29 +2,17 @@
 id: event/ghadir-khumm
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ghadir-khumm.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Ghadir Kham adalah jeda dalam perjalanan pulang dari [[event/farewell-pilgrimage|Alasan Perpisahan]], dia berbicara di dalamnya [[person/muhammad|Sang Nabi]] Tentang [[person/ali-ibn-abi-talib|Ali]]. Saya jatuh ke [[place/ghadir-khumm|Ghadir Khumm]] Antara Mekah dan Madinah. {cite:sahih-muslim 2408}
+## Overview
+Ghadir Khumm was a halt on the road back from the [[event/farewell-pilgrimage|Farewell Pilgrimage]], at which the [[person/muhammad|Prophet]] spoke about [[person/ali-ibn-abi-talib|Ali]]. It took place at [[place/ghadir-khumm|Ghadir Khumm]] between Mecca and Medina. {cite:sahih-muslim 2408}
 
-## Muslim Novel
-Muslim menceritakan dari Zayd ibn Arqam bahwa Nabi menyampaikan khotbah di sebuah air bernama Khamma, antara Mekah dan Madinah. Di antara yang disebutkan di dalamnya adalah bahwa ia meninggalkan dua "hal berat" di antara umat, salah satunya adalah Kitab Allah, lalu keluarganya, dan ia menyebutkannya di antara keluarganya. Zayd menunjuk Ahl al-Bayt sebagai orang yang melarang amal setelahnya. {cite:sahih-muslim 2408}
+## Muslim's report
+Muslim relates from Zayd ibn Arqam that the Prophet preached at a water called Khumm between Mecca and Medina. Among what he said was that he was leaving among the people "two weighty things", the first being the Book of God, then his household, and that he reminds them of God concerning his household. Zayd identified the household as those forbidden the alms after him. {cite:sahih-muslim 2408}
 
-## Apa maksudnya dengan mengatakan "Siapapun aku, tuannya"?
-- Ahl al-Sunnah: Mereka mengucapkan perkataan-Nya, 'Siapapun aku tuannya, Ali adalah tuannya,' sebagai pernyataan status dan kebajikan Ali, bukan sebagai teks untuk kekhalifahan.
-- Opini akademis: Sejarawan mencatat bahwa peristiwa ini diceritakan dalam sumber Sunni dan Syiah, dan perbedaan pendapat adalah tentang maknanya, bukan keberadaannya. {cite:watt-1956-medina}
-- Syiah Dua Belas: Mereka membacakan peristiwa ini sebagai pengangkatan Ali Khalifa dan Imam pertama.
+## What did he mean by "whoever I am his patron"?
+- The people of the Sunna read his words "whoever I am his patron, Ali is his patron" as a declaration of Ali's rank and virtue, not as a text on the caliphate.
+- The academic view: historians note that the event is related in both Sunni and Shi'i sources, and that the dispute concerns its meaning, not whether it happened. {cite:watt-1956-medina}
+- The Twelver Shi'a read the event as the designation of Ali as caliph and first imam.
 
-Museum tidak menilai antara bacaan tersebut. Kecuali disebutkan di sini: sumber untuk posisi Sunni dan Syiah, serta detail lain dari novel yang memerlukan sumber tambahan.
-
-## Dari buku Al-Sallabi: Konteks dan Pembacaan Hadis (Asma al-Matalib, Bagian Dua)
-Penulis menyebutkan bahwa Nabi menunjuk Ali untuk memimpin khums di Yaman, dan dia menjadi pelayan khum, yang merupakan tawanan terbaik. Ali menyukainya, sementara beberapa tentara menyangkal hal itu. Buraidah ibn al-Husayb menulis kepada Nabi tentang apa yang telah dilakukan Ali, dan Nabi berkata: "Jangan membencinya, karena dia memiliki lebih dari itu dalam khum." Disebutkan bahwa Ali kembali dari Yaman untuk melaksanakan Haji, dan wakilnya mengenakan pakaian dari pakaian yang diambil Ali dari mereka. Orang-orang mengeluh tentangnya, sehingga Nabi memberikan khotbah setelah kembali dari Haji di Ghadir Khumm, dan dia pulih dari perselingkuhannya. {cite:sallabi-ali-vol2 p. 277} {cite:sallabi-ali-vol2 p. 278}
-
-Penulis menyebutkan bahwa Ghadir Khumm berjarak sekitar dua ratus lima puluh kilometer dari Mekah, dan bahwa yang berkumpul di sana adalah orang-orang Madinah dan mereka yang sedang dalam perjalanan, bukan semua peziarah, dan hadis hanya ditunda ke Madinah agar para munafik tidak memanfaatkannya. {cite:sallabi-ali-vol2 p. 278} {cite:sallabi-ali-vol2 p. 279}
-
-Penulis menyampaikan perbedaan pendapat mengenai makna "Mawla": Syiah membacanya sebagai perwalian dan kepemimpinan, sementara Sunni membacanya sebagai kesetiaan karena cinta dan dukungan. Ia mengutip tambahan "Ya Allah, bersahabatlah dengan siapa pun yang berteman dengannya dan lawanlah siapa pun yang menentangnya," dan bahwa kesetiaan adalah sifat tetap Ali selama masa hidup Nabi dan sesudahnya, dan jika Nabi menginginkan kekhalifahan, ia akan memanggil khalifah saya atau Imam. Disebutkan bahwa Husayn ibn Ali mengatakan bahwa Nabi tidak bermaksud Imamid dengan itu. {cite:sallabi-ali-vol2 p. 279} {cite:sallabi-ali-vol2 p. 282}
-
-Penulis menyebutkan bahwa hadis Dua Hal Berat menurut Muslim dan Al-Tirmidhi memiliki narasi yang lemah, dan pandangan yang mapan dalam Muslim adalah bahwa perintahnya adalah mematuhi Kitab Allah dan kemudian menasihati Ahl al-Bayt, dan bahwa Ibn Taymiyyah percaya bahwa hadis tidak menunjukkan kewajiban untuk memimpin dua belas orang. {cite:sallabi-ali-vol2 p. 280} {cite:sallabi-ali-vol2 p. 281}
-
-Yang ia sajikan di sini adalah penyajian novel penulis dan bacaannya, serta pembacaan Syiah tentang peristiwa tersebut dalam teks di atas.
+The museum does not adjudicate between these readings. What is not covered here: the sources of the Sunni and Shi'i positions and other details of the report, which need an additional source.

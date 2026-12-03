@@ -2,11 +2,10 @@
 id: person/ibn-hamadush-abd-al-razzaq
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-hamadush-abd-al-razzaq.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Abd al-Razzaq ibn Muhammad al-Dabbagh, dikenal sebagai Ibn Hammadoush al-Jaza'iri (1107-1197 H). Seorang ulama Aljazair yang terkenal karena dedikasinya pada ilmu pengetahuan dan meninggalkan biografi terkenal. {cite:mawsuat-a3lam-ulama-adaba p.206}
+## Overview
+Abd al-Razzaq ibn Muhammad al-Dabbagh, known as Ibn Hamadush al-Jaza'iri (1107–1197 AH). An Algerian scholar known for his devotion to the sciences, who left a well-known autobiography. {cite:mawsuat-a3lam-ulama-adaba p.206}
 
-Ia membutuhkan sumber tambahan untuk detail kehidupan dan tulisannya.
+The data need an additional source for the details of his life and his works.

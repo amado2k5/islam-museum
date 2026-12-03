@@ -2,18 +2,24 @@
 id: concept/minai-ware
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/minai-ware.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/lane-early-islamic-pottery-1947 scan pp. 60, 61, 64"
+  translator_of: content/ar/concept/minai-ware.md
 ---
-## Ringkasan
-Arthur Lane menjelaskan bahwa jika seorang pembuat tembikar menginginkan beberapa warna, dia memiliki dua pilihan: membatasi dirinya pada beberapa warna yang mampu menahan panas dari wadah yang dimasak dan dicat dalam satu pembakaran, atau membakar wadah yang dicat terlebih dahulu lalu mengecat dengan warna yang kurang stabil yang akan bertahan pada pembakaran kedua pada suhu yang lebih rendah. {cite:lane-early-islamic-pottery-1947 p. 60} Ia mengatakan bahwa warna-warna "suhu rendah" ini hanya digunakan oleh pembuat tembikar Persia dan tidak diadopsi di Levant atau Mesir. {cite:lane-early-islamic-pottery-1947 p. 60}
+## Summary
+Arthur Lane explains that a potter wanting polychrome painting had two courses: to restrict the palette to the few colours that stand the heat of firing pot and glaze together, or to fire the glazed pot first and then paint in less stable colours fixed by a second firing at a much lower temperature. {cite:lane-early-islamic-pottery-1947 p. 60} He says these "low-temperature" colours were used only by Persian potters and were never adopted in Syria or Egypt. {cite:lane-early-islamic-pottery-1947 p. 60}
 
-## Metode 'Haft Rang'
-Dalam metode 'Tujuh Warna' yang dijelaskan oleh Abu al-Qasim al-Kashani, bagian desain dicat dengan warna biru muda, ungu, dan hijau di atas atau di bawah cat mentah sebelum pembakaran pertama, kemudian garis hitam dan warna lain yang dicampur dengan zat cair ditambahkan dan dipasang dalam satu atau lebih pembakaran pada suhu lebih rendah; warna tambahan termasuk hitam mengkilap, kastanye, merah pompey, putih, dan serpihan emas. {cite:lane-early-islamic-pottery-1947 p. 60} Lin mengatakan nama 'Minaei' (yaitu, dilapisi enamel) digunakan oleh pedagang dan amatir. {cite:lane-early-islamic-pottery-1947 p. 60} Lantai sering dicat dengan lapisan biru toska muda, dan bagian yang dipersiapkan untuk dilapisi emas kadang-kadang diangkat dengan tanah liat sebelum pembakaran pertama. {cite:lane-early-islamic-pottery-1947 p. 60} {cite:lane-early-islamic-pottery-1947 p. 61}
+## The haft rang process
+In the "seven-colour" process described by Abu al-Qasim of Kashan, parts of the design were painted in clear pale blue, purple and green on or under the raw glaze before the first firing; black outlines and other colours mixed with a vitreous flux were then added and fixed in one or more further firings at a lower temperature, among them a shiny black, chestnut, Pompeian red, white and leaf gilding. {cite:lane-early-islamic-pottery-1947 p. 60} Lane notes that the name *minai* ("enamelled") is the one used by dealers and collectors. {cite:lane-early-islamic-pottery-1947 p. 60} The ground was often an opaque pale turquoise glaze, and parts meant for gilding were sometimes built up in clay relief before the first firing. {cite:lane-early-islamic-pottery-1947 p. 60} {cite:lane-early-islamic-pottery-1947 p. 61}
 
-## Topiknya
-Lin menganggap karya yang paling kompleks adalah yang tertua, menampilkan tokoh-tokoh menonjol, yang saat itu didominasi oleh selera 'miniatur.' Beberapa di antaranya kemungkinan besar dihiasi dengan ilustrasi manuskrip Seljuk, yang hanya beberapa yang tersisa; misalnya, pelat pertempuran tempat nama-nama para pejuang tertulis, dan cangkir kecil yang menampilkan adegan dari kisah Bijan dalam Shahnameh karya Ferdowsi. {cite:lane-early-islamic-pottery-1947 p. 61} Adegan lain termasuk perburuan Bahram Gur dan kemenangan Fereydoun. {cite:lane-early-islamic-pottery-1947 p. 61}
+## Subjects
+Lane holds that the most elaborate pieces are the earliest, with large figures, after which a "miniature" taste prevailed, and that some were probably painted by the illuminators of Saljuq manuscripts, few of which survive: among them a dish with a battle scene whose combatants are labelled by name, and a small beaker with episodes from the story of Bizhan in Firdawsi's *Shahnama*. {cite:lane-early-islamic-pottery-1947 p. 61} Other scenes include the hunting of Bahram Gur and the triumph of Faridun. {cite:lane-early-islamic-pottery-1947 p. 61}
 
-## Perjalanan dan Sejarahnya
-Metode ini dipraktikkan melalui irigasi dan Kashan, bahkan mungkin sebanding, dan sekolahnya belum dapat dibedakan dengan pasti. Dalam karya eksperimental langka, warnanya berpadu dengan kilau logam gaya Kashan. {cite:lane-early-islamic-pottery-1947 p. 61} Lin memperingatkan bahwa tanggal yang terukir di atasnya sering kali merupakan tambahan palsu, tetapi ia percaya bahwa itu berasal dari seperempat terakhir abad kedua belas, dan telah melampaui puncaknya sebelum invasi Mongol pada tahun 1320-an, serta Abu al-Qasim mengatakan bahwa 'Tujuh Bendera' tidak lagi dibuat pada zamannya (1301 M). {cite:lane-early-islamic-pottery-1947 p. 61} {cite:lane-early-islamic-pottery-1947 p. 64}
+## Centres and dating
+Rayy, Kashan and perhaps Sava practised the technique, though their schools cannot yet be told apart with certainty; rare experimental pieces combine *minai* colours with Kashan-style lustre. {cite:lane-early-islamic-pottery-1947 p. 61} Lane warns that painted dates on *minai* are often fraudulent additions, but holds that the ware arose in the last quarter of the twelfth century and had passed its best by the Mongol invasions of the 1220s; Abu al-Qasim says that in his time (1301) the "seven-colour" wares were no longer made. {cite:lane-early-islamic-pottery-1947 p. 61} {cite:lane-early-islamic-pottery-1947 p. 64}

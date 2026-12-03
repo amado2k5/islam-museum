@@ -2,38 +2,37 @@
 id: person/mian-iftikharuddin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mian-iftikharuddin.md}
+translators: []
 ---
 
 # Mian Iftikharuddin
 
-## Ringkasan
+## Summary
 
-Mian Iftikharuddin (8 April 1907 – 6 Juni 1962) adalah seorang politikus dan jurnalis Pakistan dari Lahore, dikenal karena kebijakan kirinya: ia adalah kepala cabang Punjab dari Partai Kongres, yang bergabung dengan Liga Muslim pada tahun 1945, dan kemudian pendiri Pakistan Times, harian Urdu Imrooz, serta majalah 'Layl wa Nahar'.{cite:wikipedia-mian-iftikharuddin-ar} Artikel berbahasa Inggris mencantumkan tanggal lahirnya pada 8 April 1907; teks artikel dalam bahasa Urdu diberikan pada tahun 1908, yang merupakan bacaan yang tersimpan dalam catatannya.{cite:wikipedia-mian-iftikharuddin-ur}
+Mian Iftikharuddin (8 April 1907 – 6 June 1962) was a Pakistani politician and newspaper founder from Lahore, known for his left-wing politics: president of the Punjab Congress who joined the Muslim League in 1945, then founder of The Pakistan Times, the Urdu daily Imroze and the magazine Lail-o-Nahar.{cite:wikipedia-mian-iftikharuddin-en} The English article gives his birth as 8 April 1907; the Urdu article's text gives the year 1908, a variant preserved in his record.{cite:wikipedia-mian-iftikharuddin-ur}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Ia lahir di Bagbanpura, Lahore, dalam keluarga Mian Ara'i yang kaya, penjaga kebun Shalimar; di antara kerabatnya adalah Sir Mian Muhammad Shafi dan Sir Mian Abdul Rashid.{cite:wikipedia-mian-iftikharuddin-en} Ia menempuh pendidikan di Aitchison College dan University of Oxford.{cite:wikipedia-mian-iftikharuddin-ar}
+He was born at Baghbanpura, Lahore, to the wealthy Arain Mian family, custodians of the Shalimar Gardens; his relations included Sir Mian Muhammad Shafi and Sir Mian Abdul Rashid.{cite:wikipedia-mian-iftikharuddin-en} He was educated at Aitchison College and the University of Oxford.{cite:wikipedia-mian-iftikharuddin-en}
 
-## Dari Konferensi ke Liga Islam
+## From Congress to the Muslim League
 
-Ia bergabung dengan Kongres Nasional India pada tahun 1936, terpilih menjadi anggota Majelis Regional Punjab pada tahun 1937, dan memimpin cabang Kongres di Punjab dari tahun 1940 hingga 1945, dekat Jawaharlal Nehru; pada tahun 1937, pemimpin Kashmir Sheikh Abdullah datang ke Nehru.{cite:wikipedia-mian-iftikharuddin-ar} Ia menentang Keputusan Lahore, tetapi pada September 1945 ia mengundurkan diri dari konferensi, bergabung dengan Liga Muslim, terpilih kembali pada tahun 1946, dan memimpin gerakan pembangkangan sipil melawan pemerintahan federal Khudr Hayat Tiwana.{cite:wikipedia-mian-iftikharuddin-ar}
+He joined the Indian National Congress in 1936, was elected to the Punjab Provincial Assembly in 1937, and presided over the Punjab Provincial Congress from 1940 to 1945, close to Jawaharlal Nehru; in 1937 he introduced the Kashmir leader Sheikh Abdullah to Nehru.{cite:wikipedia-mian-iftikharuddin-en} He had opposed the Lahore Resolution, but in September 1945 he resigned from Congress and joined the Muslim League, was elected again in 1946, and led the civil disobedience movement against the Unionist government of Khizar Hayat Tiwana.{cite:wikipedia-mian-iftikharuddin-en}
 
 ## Kashmir, 1947
 
-Dalam Konflik Kashmir Pertama, upaya Pakistan diperluas ke Srinagar: Sardar Muhammad Ibrahim bertemu di Lahore pada Agustus 1947, pergi ke Srinagar untuk menilai niat Maharaja tersebut, meminta Jenderal Akbar Khan menyiapkan rencana bantuan umat Muslim Kashmir, dan berpartisipasi dalam pertemuan 12 September 1947 yang dipimpin oleh Liaquat Ali Khan, di mana rencana Kashmir disetujui.{cite:wikipedia-mian-iftikharuddin-en} Setelah Sheikh Abdullah menolak dibawa ke Jinnah, ia menyimpulkan bahwa Kashmir telah hilang dan ia tidak lagi memiliki peran setelah itu.{cite:wikipedia-mian-iftikharuddin-en}
+In the first Kashmir conflict he carried Pakistan's soundings to Srinagar: he met Sardar Ibrahim in Lahore in August 1947, travelled to Srinagar to assess the Maharaja's intentions, asked General Akbar Khan to prepare a plan for aiding Kashmir's Muslims, and took part in the 12 September 1947 meeting under Liaquat Ali Khan at which the Kashmir plans were approved.{cite:wikipedia-mian-iftikharuddin-en} After Sheikh Abdullah refused to be brought to Jinnah, he concluded that Kashmir was lost, and took no further part.{cite:wikipedia-mian-iftikharuddin-en}
 
-## Menteri, Dissiden, dan Penerbit
+## Minister, dissenter, publisher
 
-Ia adalah presiden pertama cabang Punjab dari Liga Muslim setelah kemerdekaan dan sempat menjabat sebagai Menteri Penempatan Pengungsi di Punjab; usulannya pada tahun 1949 memicu reformasi radikal di lapangan dalam kepemimpinan partai feodalnya, sehingga ia mengundurkan diri dari kementerian pada tahun 1949 dan dikeluarkan dari Liga pada tahun 1951.{cite:wikipedia-mian-iftikharuddin-en} Ia adalah satu-satunya anggota Muslim Majelis Konstituante yang menentang penyusunan resolusi Goals karena dianggap ambigu—meskipun ia memilihnya setelah dijamin bahwa minoritas akan menikmati hak penuh di negara Islam—dan kemudian mendirikan Partai Azad Pakistan, yang berkomitmen pada sekularisme liberal.{cite:wikipedia-mian-iftikharuddin-en} Tidak ada sumber yang menyebutkan agama atau sektenya, dan catatannya tidak menyebutkan apa pun.{cite:wikidata-mian-iftikharuddin}
+He was the first president of the Punjab Provincial Muslim League after independence and served briefly as Punjab's minister for the rehabilitation of refugees; his 1949 proposal of radical land reforms provoked the feudal leadership of his own party, he resigned the ministry in 1949 and was expelled from the League in 1951.{cite:wikipedia-mian-iftikharuddin-en} He was the only Muslim member of the Constituent Assembly to oppose the Objectives Resolution as vague — though he voted for it after assurances that minorities would enjoy full rights in an Islamic state — and he later founded the Azad Pakistan Party, committed to liberal secularism.{cite:wikipedia-mian-iftikharuddin-en} No source names a religion or school for him personally, and his record states none.{cite:wikidata-mian-iftikharuddin}
 
-Melalui 'Progressive Papers,' ia memiliki Pakistan Times, yang awalnya diedit oleh Faiz Ahmed Faiz dan mempromosikan keadilan sosial serta reformasi agraria; pada tahun 1959, pemerintah militer Ayub Khan menyita surat kabar tersebut, dan ia tidak mendapatkan kembali surat kabar maupun kompensasi melalui gugatannya.{cite:wikipedia-mian-iftikharuddin-en}
+Through Progressive Papers he owned The Pakistan Times, edited first by Faiz Ahmad Faiz, which promoted social justice and agrarian reform; in 1959 the military government of Ayub Khan took the newspaper over, and his legal challenge recovered neither the paper nor compensation.{cite:wikipedia-mian-iftikharuddin-en}
 
-## Kematiannya
+## Death
 
-Ia meninggal karena serangan jantung di Lahore pada 6 Juni 1962, pada usia lima puluh empat tahun; teman dan sekutunya Faiz Ahmed Faiz memuji dirinya dalam puisi.{cite:wikipedia-mian-iftikharuddin-en}
+He died of a heart attack at Lahore on 6 June 1962, aged 54; Faiz Ahmad Faiz, his friend and ally, paid tribute to him in verse.{cite:wikipedia-mian-iftikharuddin-en}
 
-## Referensi
+## References
 
-{{cite:wikipedia-mian-iftikharuddin-ar}} {{cite:wikipedia-mian-iftikharuddin-en}} {{cite:wikipedia-mian-iftikharuddin-ur}} {{cite:wikidata-mian-iftikharuddin}}
+{{cite:wikipedia-mian-iftikharuddin-en}} {{cite:wikipedia-mian-iftikharuddin-ar}} {{cite:wikipedia-mian-iftikharuddin-ur}} {{cite:wikidata-mian-iftikharuddin}}

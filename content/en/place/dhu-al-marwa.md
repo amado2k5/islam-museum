@@ -2,15 +2,15 @@
 id: place/dhu-al-marwa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/dhu-al-marwa.md}
+translators: ['Google Gemini (gemini.google.com, Task mode, model shown as Hydrogen, 2026-11-19), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Gemini in the browser, managed by Claude Code)', model: gemini (Hydrogen), run: gemini-en-2026-11-19, source: content/ar/place/dhu-al-marwa.md}
 ---
 
-## Ringkasan
-Sebuah tempat dekat kota tempat para pemberontak dari Mesir dan Irak mendirikan kemah sekitar satu setengah bulan sebelum pembunuhan Osman, dan di mana Osman mencapai kesepakatan dengan mereka dalam lima hal setelah Ali dikirim kepada mereka {cite:sallabi-ali-vol1 p. 163}.
+## Summary
+A place near Medina where the rebels from Egypt and Iraq encamped about a month and a half before the assassination of 'Uthman, and where 'Uthman reached a settlement with them on five matters after sending 'Ali to them {cite:sallabi-ali-vol1 p. 163}.
 
-## Acara di lokasi
-Para pemberontak mendirikan kemah di Dhu al-Marwah, sehingga Utman mengirim Ali dan seorang pria lain kepada mereka; Ali menyerahkan Kitab Tuhan kepada mereka, dan mereka menerima. Kemudian Utsman mencapai kesepakatan dengan mereka mengenai lima hal {cite:sallabi-ali-vol1 p. 163-164}. Lihat entri "Perdamaian Utsman dengan Delegasi Regional di Dhu al-Marwah" (Penyelesaian Utsman dengan Delegasi Regional di Dhu al-Marwah).
+## The Event at the Site
+The rebels encamped at Dhu al-Marwah, so 'Uthman sent 'Ali and another man to them; 'Ali presented the Book of God to them and they accepted, and 'Uthman then concluded a settlement with them on five matters {cite:sallabi-ali-vol1 p. 163-164}. See the entry "Sulh 'Uthman ma'a Wufud al-Amsar fi Dhi al-Marwah" ('Uthman's Settlement with the Provincial Delegations at Dhu al-Marwah).
 
-## Catatan untuk Peneliti
-- Di halaman-halaman ini, penulis tidak menyebutkan koordinat atau lokasi pastinya di peta (needs_source).
+## Notes for Researchers
+- In these pages, the book does not mention the coordinates of the site or its exact location on a map (needs_source).

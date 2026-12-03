@@ -2,13 +2,12 @@
 id: person/suqrat
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/suqrat.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Socrates, putra Sphronskos, dari kota Athena, yang digambarkan Ibn al-Nadim sebagai kota para sarjana dan orang bijak {cite:fihrist-ibn-al-nadim p.343}.
+Socrates, son of Sophroniscus, of the city of Athens, which Ibn al-Nadim describes as the city of scholars and sages {cite:fihrist-ibn-al-nadim p.343}.
 
-## Seperti yang diceritakan Ibn al-Nadim
-Ibn al-Nadim mengatakan bahwa ia seorang pertapa yang fasih, fasih, dan bijaksana, dan bahwa orang Yunani membunuhnya karena ia menentang mereka. Ia menyebutkan bahwa raja yang memerintahkan eksekusinya adalah Artaxerxes, dan Plato adalah salah satu rekannya {cite:fihrist-ibn-al-nadim p.343}.
+## As Ibn al-Nadim relates it
+Ibn al-Nadim says that he was an ascetic, an eloquent speaker and a wise man, and that the Greeks killed him because he opposed them. He mentions that the king who ordered his killing was Artakhshast, and that Plato was among his companions {cite:fihrist-ibn-al-nadim p.343}.
 
-Dari tulisan tangan Ishaq ibn Hunayn disampaikan bahwa Socrates hidup hampir dengan zaman Plato. Dikatakan bahwa ia memberikan arti "Socrates" sebagai "pembawa rahang" (musk yang cerdik) {cite:fihrist-ibn-al-nadim p.343}.
+He transmits from the handwriting of Ishaq ibn Hunayn that Socrates lived close to the span of Plato's life. He gives the meaning of "Suqratis" as "holder of the jaw" (mamsik al-dahha), it is said {cite:fihrist-ibn-al-nadim p.343}.

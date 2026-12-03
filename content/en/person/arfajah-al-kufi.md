@@ -2,14 +2,14 @@
 id: person/arfajah-al-kufi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/arfajah-al-kufi.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b48, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/135" }
 ---
-## Ringkasan
-Arafat al-Kufi, yang dikenal di kalangan religius dan jemaat, yang biasa berdoa sepanjang malam. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Dia memberinya pemberitahuan di volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], di halaman 135. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
+## Summary
+Arfajah al-Kufi, known among the devout and among the worshippers, who kept vigil in prayer through the night. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 482 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on page 135. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
 
-## Kunjungannya ke saudara-saudaranya dan mimpi ibunya
-Seorang pemuda dari Kufa yang tulus dalam ibadah, bernama Arfaja, biasa berdoa di malam hari. Suatu malam, beberapa saudaranya mengundangnya untuk berkunjung, jadi dia meminta izin dari ibunya, dan ibunya memberinya izin. Wanita tua itu berkata: Ketika malam tiba dan aku sedang tidur, pria-pria berdiri di atasku dan berkata: Wahai ibu Arafa, mengapa kamu memberi imam malam ini? {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
+## His visit to his brothers and his mother's dream
+A young man of Kufa who was devoted in worship, called Arfajah, kept the night in prayer. One night some of his brothers invited him to visit them, and he asked his mother's leave, and she gave it. The old woman said: when it was night and I was asleep, men stood over me and said: mother of Arfajah, why did you give permission to our imam tonight? {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/135}
 
-Catatan: Narasi mimpi terputus dalam pemindaian pada tahap ini, dan jawaban berikut tidak tersedia di halaman.
+Note: the account of the dream is cut off in the scan at this point, and the answer which follows is not on the page.

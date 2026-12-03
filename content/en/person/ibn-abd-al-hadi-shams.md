@@ -2,20 +2,16 @@
 id: person/ibn-abd-al-hadi-shams
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abd-al-hadi-shams.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Muhammad ibn Ahmad ibn Abd al-Hadi ibn Abd al-Hamid ibn Abd al-Hadi, Shams al-Din Abu Abdullah, dikenal sebagai Ibn Qudamah al-Maqdisi, berasal dari Jama'ili dan kemudian dari Damaskus sebagai orang yang benar; seorang penghafal hadis, mahir dalam sastra, dan salah satu Hanbali besar. Ia disebut Ibn Abd al-Hadi sesuai dengan buyutnya. Al-Zarkali menyebutkan kelahirannya pada tahun 705 H, yang bertepatan dengan tahun 1305 M, dan kematiannya pada tahun 744 H, yang bertepatan dengan tahun 1343 M. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 326}.
+Muhammad ibn Ahmad ibn Abd al-Hadi ibn Abd al-Hamid ibn Abd al-Hadi, Shams al-Din Abu Abd Allah, listed by al-Zirikli under Ibn Qudama al-Maqdisi, was of Jamma'ili origin and later a Damascene of al-Salihiyya: a hafiz of hadith, learned in literature and one of the leading Hanbalis. He is called Ibn Abd al-Hadi after a remote ancestor. Al-Zirikli gives his birth as 705 AH, 1305 CE, and his death as 744 AH, 1343 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 326}.
 
-## Guru-gurunya dan Biografinya
-Ia belajar di bawah bimbingan Ibn Taymiyyah, Al-Dhahabi, dan lainnya, menulis lebih dari tujuh puluh buku, yang diselesaikan lebih dari seratus jilid, dan meninggal sebelum mencapai usia empat puluh {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 326}.
+## Teachers and life
+He studied under Ibn Taymiyya, al-Dhahabi and others, and wrote more than seventy books, of which the completed ones run to over a hundred volumes; he died before reaching the age of forty {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 326}.
 
-## Karya-karyanya
-Al-Zarkali menyebutkan dari bukunya 'Al-'Uqud al-Durriyyah fi Manaqib Shaykh al-Islam Ahmad Ibn Taymiyyah, diterbitkan; Al-Muharrar fi al-Hadith, Musnad, diterbitkan; 'Fada'il al-Sham', manuskrip; 'Qawa'id Usul al-Fiqh', manuskrip; 'Al-Sarim al-Munki fi al-Radd 'ala Ibn al-Subki, diterbitkan; Sharh al-Tashil; 'Al-'Ilal fi al-Hadith 'ala Artiq Kutub al-Fiqh; Al-Ahkam fi Fiqh Hanbali Jurisprudence; dan biografi para penghafal; kemudian ia said dan lainnya {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 326}.
+## Works
+Al-Zirikli lists among his books: al-Uqud al-durriyya fi manaqib Shaykh al-Islam Ahmad ibn Taymiyya, printed; al-Muharrar in hadith, a musnad, printed; Fada'il al-Sham, in manuscript; Qawa'id usul al-fiqh, in manuscript; al-Sarim al-munki fi l-radd ala Ibn al-Subki, printed; a commentary on al-Tashil; al-Ilal in hadith, arranged on the order of the fiqh books; al-Ihkam in Hanbali law; and Tarajim al-huffaz; he adds that there are others {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 326}.
 
-## Kematiannya
-Ia meninggal di pinggiran Damaskus {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 326}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasi Ibn Abd al-Hadi sebagai Abu Abdullah Muhammad ibn Ahmad ibn Abd al-Hadi al-Maqdisi, berasal dari Damaskus al-Salhi, sebagai ulama hadis, pembaca, dan ahli hukum Hanbali. Ia lahir pada tahun 705 H, seorang penghafal hadis, berpengetahuan dalam sastra, dan salah satu Hanbali besar. Ia belajar di bawah bimbingan Ibn Taymiyyah, al-Dhahabi, dan al-Mizzi, serta menulis lebih dari tujuh puluh buku, termasuk 'Tanqih al-Tahqiq' dalam komentar tentang pengesahan hadis dari kitab 'al-Tahqiq' karya Ibn al-Jawzi. Kematiannya diperkirakan pada tahun 744 {cite:islamenc 108/10351}.
+## Death
+He died on the outskirts of Damascus {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 326}.

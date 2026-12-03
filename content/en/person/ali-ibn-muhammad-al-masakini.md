@@ -2,14 +2,13 @@
 id: person/ali-ibn-muhammad-al-masakini
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-muhammad-al-masakini.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Ali bin Muhammad bin Khalifa Sharif Al-Masakni adalah seorang ahli hukum dan pendidik dari Tunisia, pemilik sebuah sekolah pada akhir dinasti Husainid. {cite:mawsuat-a3lam-ulama-adaba}
+## Overview
+Ali ibn Muhammad ibn Khalifa al-Sharif al-Masakini, a jurist and educator from Tunis, who founded a school at the end of the Husaynid state. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Sejarahnya
-Ensiklopedia Tokoh Sarjana dan Sastrawan menyebutkan bahwa ia lahir pada tahun 1080 H (sekitar 1669 M) dan meninggal pada 1172 H (sekitar 1758 M). {cite:mawsuat-a3lam-ulama-adaba}
+## His dates
+The "Encyclopaedia of Notable Scholars and Men of Letters" gives his birth as 1080 AH (around 1669 CE) and his death as 1172 AH (around 1758 CE). {cite:mawsuat-a3lam-ulama-adaba}
 
-## Catatan untuk Peneliti
-- Informasi dari satu referensi sekunder sangat terbatas; diperlukan sumber tambahan.
+## Notes for researchers
+- The information is scarce and comes from one secondary reference; it needs an additional source.

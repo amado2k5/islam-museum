@@ -2,12 +2,11 @@
 id: person/izz-al-din-masud
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/izz-al-din-masud.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Al-Atabek Izz al-Din Mas'ud ibn Qutb al-Din Mawdud ibn Zangi, penguasa Mosul. Ibn al-Athir mengatakan bahwa ketika keponakannya, Raja al-Salih, meninggal di Aleppo pada tahun 577 H dan diwariskan kepadanya, ia masuk ke gereja pada tanggal dua puluh Sha'ban, dan rakyat Hama mengibarkan panjinya. {cite:kamil-ibn-al-athir p.107-108}
+The atabeg Izz al-Din Mas'ud ibn Qutb al-Din Mawdud ibn Zangi, lord of Mosul. Ibn al-Athir says that when his nephew al-Malik al-Salih died in Aleppo in 577 AH and bequeathed it to him, he entered it on the twentieth of Sha'ban, and the people of Hama rose up in his emblem. {cite:kamil-ibn-al-athir p.107-108}
 
-## Pertukaran
-Garnisun Aleppo mendesaknya untuk maju menuju Damaskus, tetapi dia menolak, mengatakan ada perpecahan di antara mereka dan dia tidak akan mengkhianatinya. Dia kemudian menyerahkan Aleppo kepada saudaranya Imad al-Din sebagai imbalan Sinjar dan kembali ke Mosul. {cite:kamil-ibn-al-athir p.107-108}
+## The swap
+The garrison of Aleppo urged him to march on Damascus, but he refused, saying that there was an oath between them and he would not betray it. Then he handed Aleppo over to his brother Imad al-Din in exchange for Sinjar, and returned to Mosul. {cite:kamil-ibn-al-athir p.107-108}

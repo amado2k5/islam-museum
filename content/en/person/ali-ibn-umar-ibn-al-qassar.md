@@ -2,8 +2,7 @@
 id: person/ali-ibn-umar-ibn-al-qassar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-umar-ibn-al-qassar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Ali ibn Umar ibn Ahmad, Abu al-Hasan al-Baghdadi ibn al-Qassar, adalah seorang ahli hukum Maliki, penghafal usul, dan penghafal. Ia mempelajari hukum di bawah bimbingan Abu Bakr al-Abhari dan Ali ibn al-Fadl al-Suri. Ia juga dipelajari oleh Abu Dharr al-Harawi, Abd al-Ghani al-Hafiz, Abd al-Wahhab, dan Muhammad ibn Amrus. Ia disahkan oleh al-Khatib al-Baghdadi. Ia juga menulis sebuah buku tentang isu-isu perselisihan yang tidak diketahui oleh Malikis lebih besar darinya. (? - Buku tersebut tidak menyebutkan tanggal kematian). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13357}
+## Summary
+Ali ibn Umar ibn Ahmad, Abu al-Hasan al-Baghdadi, known as Ibn al-Qassar, a Maliki jurist, usuli and hafiz. He studied with Abu Bakr al-Abhari and Ali ibn al-Fadl al-Suri; Abu Dharr al-Harawi, Abd al-Ghani al-Hafiz and Abd al-Wahhab taught under him. Al-Khatib al-Baghdadi called him reliable. His book on disputed questions is the largest in the school. The printed text gives no date of death here. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13357}

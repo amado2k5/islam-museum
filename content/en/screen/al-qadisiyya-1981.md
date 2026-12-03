@@ -2,11 +2,10 @@
 id: screen/al-qadisiyya-1981
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/al-qadisiyya-1981.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-"Al-Qadisiyah" adalah film drama sejarah yang dirilis pada tahun 1981, diproduksi di Mesir, dan disutradarai oleh [[person/salah-abu-seif|Salah Abu Saif]]. Salah satu penampil paling menonjol di dalamnya [[person/soad-hosny|Soud Hosni]], [[person/ezzat-el-alaili|Azza Al-Alili]], [[person/mohammed-hassan-el-joundi|Mohamed Hassan Al-Jundi]], [[person/laila-taher|Laila Taher]] و [[person/kanaan-wasfy|Kanaan Wasfi]]. Film Mesir yang disutradarai oleh Salah Abu Saif tentang Pertempuran Al-Qadisiyyah dan jatuhnya Kekaisaran Sasanian di hadapan pasukan penaklukan; ini adalah salah satu klasik drama sejarah Mesir tentang penaklukan. {cite:wikidata} {cite:imdb}
+"Al-Qadisiyya" is a historical drama film released in 1981, produced in Egypt, directed by [[person/salah-abu-seif|Salah Abu Seif]]. Its leading performers include [[person/soad-hosny|Soad Hosny]], [[person/ezzat-el-alaili|Ezzat El Alaili]], [[person/mohammed-hassan-el-joundi|Mohammed Hassan El Joundi]], [[person/laila-taher|Laila Taher]] and [[person/kanaan-wasfy|Kanaan Wasfy]]. An Egyptian film by Salah Abu Seif about the battle of al-Qadisiyya and the fall of the Sasanian Empire before the armies of the conquest; one of the classics of Egyptian historical drama about the conquests. {cite:wikidata} {cite:imdb}
 
 ## Context and reception
-Karya ini membahas [[event/battle-of-al-qadisiyya|Pertempuran Al-Qadisiyyah]] و [[period/rashidun|Era khalifah yang dibimbing dengan benar]]. Nabi tidak muncul secara pribadi.
+This work deals with [[event/battle-of-al-qadisiyya|the battle of al-Qadisiyya]] and [[period/rashidun|the era of the rightly guided caliphs]]. It does not show the Prophet in person.

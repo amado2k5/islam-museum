@@ -2,18 +2,15 @@
 id: person/ibrahim-al-harbi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-al-harbi.md}
+translators: ["Devin (SWE-2), draft translation"]
+provenance: { generated_by: "Claude Code subagent (prose-gaps person)", model: claude-sonnet-5-5, run: prose-gaps-person-4, source: "al-Zirikli, al-A'lam; Ibn al-Imad, Shadharat al-Dhahab (OpenITI text)" }
 ---
 
-## Ringkasan
-Ibrahim ibn Ishaq ibn Ibrahim al-Harbi, penulis 'Gharib al-Hadith' dan 'Dala'il al-Nubuwwah,' serta salah satu penyalur aliran pemikiran Ahmad darinya {cite:madkhal-ibn-badran-turki p.411}. Ia meninggal pada tahun 285 AH {cite:madkhal-ibn-badran-turki p.411}.
+## Summary
+Ibrahim ibn Ishaq ibn Ibrahim al-Harbi, author of Gharib al-hadith and Dala'il al-nubuwwa, and one of the transmitters of Ahmad's school from him {cite:madkhal-ibn-badran-turki p. 411}. He died in 285 AH {cite:madkhal-ibn-badran-turki p. 411}.
 
-## Terjemahannya di media
-Al-Zarkali menyebutkan bahwa ia adalah Ibrahim ibn Ishaq ibn Bashir ibn Abdullah al-Baghdadi al-Harbi, Abu Ishaq, salah satu ulama hadis terkemuka, dan ia menempati usia antara tahun 198 dan 285 H, yaitu 815 hingga 898 M. {cite:al-aalam vol. 1 p. 32} Asal-usulnya berasal dari Marw, ia menjadi terkenal dan meninggal di Baghdad, dan garis keturunannya dikaitkan dengan sebuah distrik di sana. {cite:al-aalam vol. 1 p. 32} Ia menggambarkan Al-Mu'tadid sebagai seorang penghafal hadis, berpengetahuan dalam hukum, tajam dalam keputusan, sopan santun, dan pertapa yang dikirimkan oleh Al-Mu'tadid seribu dinar untuk mengembalikannya. {cite:al-aalam vol. 1 p. 32} Ia mempelajari hukum di bawah bimbingan Imam Ahmad dan menulis banyak buku, termasuk manuskrip "Gharib al-Hadith," "Menghormati Tamu," dan cetak "Ritual Haji." {cite:al-aalam vol. 1 p. 32} Ia mengatakan bahwa ia memiliki dua belas ribu jilid bahasa dan hadis langka yang ditulis dengan tulisan tangannya sendiri. {cite:al-aalam vol. 1 p. 32}
+## Al-Zirikli's entry
+Al-Zirikli names him Ibrahim ibn Ishaq ibn Bashir ibn Abd Allah al-Baghdadi al-Harbi, Abu Ishaq, one of the leading hadith scholars, and dates his life to 198-285 AH (815-898 CE). {cite:al-aalam vol. 1 p. 32} His family came from Marw; he became known and died in Baghdad, and his nisba is from a quarter there. {cite:al-aalam vol. 1 p. 32} He describes him as a memoriser of hadith, knowledgeable in jurisprudence and in legal rulings, accomplished in letters and ascetic, and says that al-Mu'tadid sent him a thousand dinars, which he returned. {cite:al-aalam vol. 1 p. 32} He studied jurisprudence under Imam Ahmad and wrote many books, among them *Gharib al-Hadith* in manuscript and *Ikram al-Dayf* and *Manasik al-Hajj*, printed. {cite:al-aalam vol. 1 p. 32} He says he owned twelve thousand parts on language and unusual words in hadith, written in his own hand. {cite:al-aalam vol. 1 p. 32}
 
-## Dalam pecahan emas
-Ibn al-Imad menyebutnya dalam kematiannya pada tahun 285 H sebagai imam dari ulama Ibrahim ibn Ishaq ibn Bashir, Abu Ishaq al-Harbi al-Hafiz, salah satu pilar agama dan imam terkemuka. Ia menyebutkan bahwa ia meninggal di Baghdad dalam Dhu al-Hijjah pada usia delapan puluh tujuh tahun. {cite:shadharat-dhahab vol. 3 p. 355} Ia mengatakan pernah mendengar dari Abu Nu'aym dan Affan serta mengajarkan mereka, mempelajari ilmu pengetahuan di bawah Imam Ahmad, unggul dalam pengetahuan dan praktik, menulis banyak karya, dan disamakan dengan Ahmad ibn Hanbal pada masanya. {cite:shadharat-dhahab vol. 3 p. 355}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa ia adalah Abu Ishaq Ibrahim ibn Ishaq al-Harbi al-Baghdadi, seorang pengapal, cendekiawan, dan penulis tulisan, lahir pada tahun 198 {cite:islamenc 108/10312}.
+## In the Shadharat al-Dhahab
+Ibn al-Imad enters him among the deaths of 285 AH as the imam and doctor Ibrahim ibn Ishaq ibn Bashir, Abu Ishaq al-Harbi the hadith memoriser, "one of the pillars of the faith" and of the leading imams, who died in Baghdad in Dhu al-Hijja aged eighty-seven. {cite:shadharat-dhahab vol. 3 p. 355} He says he heard from Abu Nu'aym and Affan and their generation, studied jurisprudence under Imam Ahmad, excelled in knowledge and practice, wrote many works, and was likened to Ahmad ibn Hanbal in his time. {cite:shadharat-dhahab vol. 3 p. 355}

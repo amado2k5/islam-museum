@@ -2,12 +2,11 @@
 id: event/banu-al-harith-choose-twenty-men-from-each-branch-for-an-ambush-by-the-village-295
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/banu-al-harith-choose-twenty-men-from-each-branch-for-an-ambush-by-the-village-295.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Pada Jumat malam, Banu al-Harith berkumpul di kamp mereka dan berkonsultasi. Mereka sepakat mengirim dua puluh orang dari setiap cabang untuk memasang penyergapan di satu sisi desa, dan mereka melakukannya.
+On the night of Friday Banu al-Harith gathered in their camp and took counsel. They agreed to send twenty men from each of their branches to form an ambush at one side of the village, and they did so.
 
 ## Detail
-Pada Jumat malam, Banu al-Harith berkumpul di perkemahan mereka dan berkonsultasi, dan keputusan mereka adalah mengirim dua puluh orang dari setiap cabang untuk memasang penyergapan di satu sisi desa; mereka melakukannya. Catatan berakhir di bagian bawah halaman 369, di mana narasi berlanjut pada halaman 370 dengan peringatan dari Aqil ibn Abdullah kepada Abu Ja'far, yang termasuk dalam bundel berikutnya.
+On the night of Friday Banu al-Harith gathered in their camp and took counsel, and their judgement settled on sending twenty men from each of their branches to form an ambush at one side of the village; they did so. The record ends here at the foot of page 369, where the narration continues on page 370 with Aqil ibn Abdallah's warning to Abu Ja'far, which belongs to the next packet.

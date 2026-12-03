@@ -2,16 +2,15 @@
 id: person/busbuhra-ibn-saluba
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/busbuhra-ibn-saluba.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Bousbahra bin Saluba, seorang pria dari Banguia, yang disebutkan oleh Baldhouri dalam laporan perdamaiannya. {cite:futuh-buldan-maarif-1407 p.342}
+Busbuhra ibn Saluba, a man of Banqiya, whom al-Baladhuri mentions in the report of its peace. {cite:futuh-buldan-maarif-1407 p.342}
 
-## Perdamaian Panqia
-Al-Baldhouri menceritakan bahwa ia pergi ke [[person/jarir-ibn-abd-allah-al-bajali|Jarir bin Abdullah Al-Bajali]] Atas nama rakyat Panicia, ia meminta maaf atas pertempuran dan menawarkan perdamaian. Jarier berdamai dengannya sebagai imbalan seribu dirham dan Tyalisan. {cite:futuh-buldan-maarif-1407 p.342} lihat [[event/baniqya-sulh|Perdamaian Panqia]].
+## The peace of Baniqya
+Al-Baladhuri relates that he went out to [[person/jarir-ibn-abd-allah-al-bajali|Jarir ibn Abd Allah al-Bajali]] on behalf of the people of Baniqya, excused himself from fighting and offered peace. Jarir made peace with him for a thousand dirhams and a tayalisan. {cite:futuh-buldan-maarif-1407 p.342} See [[event/baniqya-sulh|the peace of Baniqya]].
 
-Khalid menulis surat kepadanya, dan Tayalisan mengirim ke [[person/abu-bakr|Abu Bakr]], yang memberikannya kepada Husayn ibn Ali. {cite:futuh-buldan-maarif-1407 p.342}
+Khalid wrote him a letter, and sent the tayalisan to [[person/abu-bakr|Abu Bakr]], who gave it to al-Husayn ibn Ali. {cite:futuh-buldan-maarif-1407 p.342}
 
 ## Notes
-- Data tersebut tidak mencatat tahun kelahiran atau kematian mereka, yang memerlukan sumber tambahan.
+- The data do not record his birth or death years, which need an additional source.

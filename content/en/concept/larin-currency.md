@@ -2,17 +2,23 @@
 id: concept/larin-currency
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/larin-currency.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/nccah-islamic-coins-brochure scan pp. 24, 26"
+  translator_of: content/ar/concept/larin-currency.md
 ---
-## Ringkasan
-Malawiyat, juga disebut larin, adalah mata uang yang digunakan dalam perdagangan sepanjang jalur maritim yang menghubungkan pelabuhan Teluk ke pantai barat India, Sri Lanka, dan Maladewa. {cite:nccah-islamic-coins-brochure p. 26} Buku kecil 'Islamic Coins' menggambarkan bahwa koin ini beredar antara wilayah Teluk, India, dan Ceylon pada abad ketujuh belas, dan bentuknya seperti joran pancing serta terbuat dari perak atau tembaga. {cite:nccah-islamic-coins-brochure p. 24}
+## Summary
+The *malawiyat*, also called larins, were a currency used in trade along the sea route linking the Gulf ports with the west coast of India, Sri Lanka and the Maldives. {cite:nccah-islamic-coins-brochure p. 26} The *Islamic Coins* booklet describes them as current between the Gulf, India and Ceylon in the seventeenth century, shaped like a fish-hook and made of silver or copper. {cite:nccah-islamic-coins-brochure p. 24}
 
-## Bentuknya
-- Lengkungan Sri Lanka dan Maladewa melengkung membentuk enam, sementara lipatan Teluk dan West Indies lurus; apa yang sampai ke Sri Lanka dan Maladewa melalui perdagangan dibengkokkan setelah diluruskan, seperti kebiasaan di sana. {cite:nccah-islamic-coins-brochure p. 26}
-- Masing-masing memiliki berat sekitar 4,9 gram dan terbuat dari perak murni, sedangkan Melawi di Bijapur di India barat terbuat dari perak berkualitas rendah dan nilainya lebih rendah oleh para pedagang. {cite:nccah-islamic-coins-brochure p. 26}
-- Cakramnya kecil dan hampir tidak menampung prasasti, karena banyak bagian yang tidak dapat diidentifikasi secara akurat. {cite:nccah-islamic-coins-brochure p. 26}
+## Forms
+- Larins of Sri Lanka and the Maldives were bent into a fish-hook shape, while those of the Gulf and western India were straight; straight pieces that reached Sri Lanka and the Maldives through trade were bent there according to local custom. {cite:nccah-islamic-coins-brochure p. 26}
+- A piece weighed about 4.9 g and was of good silver, but the western Indian larins from Bijapur were of poorer silver and valued lower by merchants. {cite:nccah-islamic-coins-brochure p. 26}
+- Their flans were so small they barely held the legends, so many pieces cannot be identified precisely. {cite:nccah-islamic-coins-brochure p. 26}
 
-## Sejarah
-Istilah ini umum terjadi antara tahun 1500 dan 1700 M, dan dibahas lebih rinci oleh para pelancong Mandelsloo (1659) dan kemudian Corrington (1924). {cite:nccah-islamic-coins-brochure p. 26} Pada abad kedelapan belas, sebuah koleksi malwais ringan bernilai rendah dibuat di Al-Hofuf, yang saat itu berada di provinsi Ottoman Al-Ahsa. {cite:nccah-islamic-coins-brochure p. 26}
+## History
+They were common between about 1500 and 1700; the traveller Mandelslo discussed them (1659), and Codrington in more detail (1924). {cite:nccah-islamic-coins-brochure p. 26} In the eighteenth century a group of light, low-value larins was made at al-Hufuf, then in the Ottoman province of al-Ahsa. {cite:nccah-islamic-coins-brochure p. 26}

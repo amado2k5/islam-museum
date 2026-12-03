@@ -2,14 +2,13 @@
 id: concept/hifz-allah-lil-quran
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hifz-allah-lil-quran.md}
+translators: ["Claude (Haiku 5.5), draft translation"]
 ---
-## Ringkasan
-Al-Shaarawi percaya bahwa Allah mempertahankan firman-Nya sebagai bukti bagi manusia, dan tidak ada kebenaran alam semesta yang dapat bertentangan dengan Al-Qur'an, karena Pencipta alam semesta adalah yang mengucapkannya {cite:tafsir-sharawi-khawatir-scan p.233}.
+## Summary
+Sha'rawi holds that God preserved His speech so that it would be a proof for people, and that no fact of the universe can collide with the Qur'an, because the one who created the universe is the one who spoke it {cite:tafsir-sharawi-khawatir-scan p.233}.
 
-## Argumen
-Ia menunjukkan bahwa beberapa orang mengatakan mereka menerima Al-Qur'an dan menghafalnya. Dijawab bahwa orang yang menghafalnya adalah Allah, dan karena Allah telah menjaga firman-Nya, Ia tahu bahwa seluruh keberadaan tidak akan bertentangan dengan-Nya {cite:tafsir-sharawi-khawatir-scan p.233}. Ia mengutip ayat yang membahas tentang menjaga pengingat {cite:tafsir-sharawi-khawatir-scan p.233}.
+## The argument
+He notes that some people say they received the Qur'an and memorised it. He replies that the one who preserved it is God, and that since God preserved His speech, He knows that the whole of existence will not conflict with it {cite:tafsir-sharawi-khawatir-scan p.233}. He cites the verse that speaks of the guarding of the reminder {cite:tafsir-sharawi-khawatir-scan p.233}.
 
 ## Not yet checked
-Ini adalah pembacaan Al-Sha'arawi. Tidak ada studi tentang sejarah teks tertulis atau penyampaiannya, juga tidak ada pandangan dari tradisi lain, dan tidak terverifikasi. Edisi ini tidak didokumentasikan.
+This is Sha'rawi's reading. No study of the history of the written text or of its transmission, and no view from other traditions, is set out here and none is checked. The edition is unverified.

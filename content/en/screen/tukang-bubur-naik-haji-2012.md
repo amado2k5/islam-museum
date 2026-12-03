@@ -1,13 +1,13 @@
 ---
 id: screen/tukang-bubur-naik-haji-2012
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/screen/tukang-bubur-naik-haji-2012.md}
+source_lang: id
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/screen/tukang-bubur-naik-haji-2012.md}
 ---
 
-## Ringkasan
-"Penjual Bubur Pergi Haji" adalah serial televisi Indonesia yang dirilis pada tahun 2012 tentang kehidupan Islam kontemporer, disutradarai oleh [[person/ucik-supra|Tidak ada apa-apa]]. Kru utama meliputi [[person/mat-solar|Tidak ada apa-apa]], [[person/uci-bing-slamet|Tidak ada apa-apa]], [[person/nani-widjaja|Tidak ada apa-apa]], [[person/citra-kirana|Tidak ada apa-apa]]، و [[person/andi-arsyil-rahman|Tidak ada apa-apa]]. Serial Indonesia yang telah lama berjalan ini menceritakan kisah seorang penjual bubur miskin yang menabung uang untuk melakukan Haji; ini adalah salah satu drama keagamaan Indonesia tertua dan paling terkenal, terutama selama bulan Ramadan. {cite:wikidata}
+## Summary
+"Seller of Porridge Goes on Hajj" is a 2012 Indonesian television series about contemporary Muslim life, directed by [[person/ucik-supra|None]]. The main cast includes [[person/mat-solar|None]], [[person/uci-bing-slamet|None]], [[person/nani-widjaja|None]], [[person/citra-kirana|None]], and [[person/andi-arsyil-rahman|None]]. This long-running Indonesian drama tells the story of a poor porridge seller who saves up to perform the Hajj pilgrimage; it is one of the longest-running and most popular Indonesian religious dramas, especially during Ramadan. {cite:wikidata}
 
 ## Context and reception
-Karya-karya ini termasuk dalam katalog ruang pameran beserta data dan tautan eksternalnya.
+These works are listed in the exhibition space catalog along with their data and external links.

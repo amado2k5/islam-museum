@@ -2,12 +2,10 @@
 id: source/mujam-al-buldan-yaqut
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/mujam-al-buldan-yaqut.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Mu'jam al-Buldan" — Yaqut al-Hamawi, Kairo. Sumber primer — Buku — dalam bahasa Arab. Mu'jam al-Buldan oleh Yaqut al-Hamawi (wafat 626 H), edisi Kairo 1907 M, dua volume. Nomor yang disebutkan adalah nomor halaman pemindai manuskrip.
+## Overview
+Mu'jam al-Buldan by Yaqut al-Hamawi (d. 626 AH), Cairo edition, 1907 CE, two volumes. The numbers given are the scanner's page numbers for this copy. Primary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 2 catatan museum. (Akses terbuka).
+This source is cited in 2 museum records. (Open access.)

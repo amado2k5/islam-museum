@@ -1,13 +1,12 @@
 ---
-id: event/qarmatian-preachers-from-the-al-sirw-region-are-killed-at-shikma-in-ramadan-319-ah
+id: "event/qarmatian-preachers-from-the-al-sirw-region-are-killed-at-shikma-in-ramadan-319-ah"
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/qarmatian-preachers-from-the-al-sirw-region-are-killed-at-shikma-in-ramadan-319-ah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Khatban Qarmatian dari daerah Siru dibunuh di Benteng Kebijaksanaan pada Ramadan 319 H.
+Two Qarmatian preachers from the al-Sirw region are killed at the fortress of Shikma' in Ramadan 319 AH.
 
 ## Detail
-Pada masa Asad, setelah kematian Ibn al-Fadl, dua pria dari wilayah Siru muncul sebagai pengkhotbah Qarmatian, diikuti oleh kerumunan. Mereka pergi ke sebuah benteng bernama Shekma. Al-Assad mengirim komandan dan pasukan melawan mereka, dan kitab itu mengatakan bahwa Tuhanlah yang memberikan kemenangan, membunuh pengkhotbah kafir, dan membawa kepala mereka ke Kahlan. Kitab itu mengatakan bahwa umat Muslim berduka atas apa yang terjadi pada mereka. Tanggalnya adalah Jumat, dua hari sebelum akhir Ramadan 319 H.
+In Asad's time, after Ibn al-Fadl's death, two men from the al-Sirw region appeared as Qarmatian preachers and a crowd followed them. They went to a fortress called Shikma'. Asad sent commanders and forces against them, the book says God gave the victory, the preacher of unbelief was killed, and their heads were taken to Kahlan. The Muslims, the book says, were grieved by what had befallen them. The date is Friday, two days before the end of Ramadan 319 AH.

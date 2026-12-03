@@ -2,21 +2,20 @@
 id: person/sariya-ibn-zunaym
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sariya-ibn-zunaym.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sariyah ibn Zunaym adalah seorang pemimpin Muslim pada masa kekhalifahan Umar ibn al-Khattab. Pada tahun 23, ia menuju Fasa dan Darabjerd, di mana kelompok besar orang Persia dan Kurdi berkumpul untuknya. {cite:al-bidaya-wal-nihaya p. 131}
+## Overview
+Sariya ibn Zunaym was a commander of the Muslims in the caliphate of Umar ibn al-Khattab. In the year 23 AH he set out for Fasa and Darabjird, where a large force of Persians and Kurds gathered against him. {cite:al-bidaya-wal-nihaya p. 131}
 
-Ibn Kathir menceritakan, mengutip Saif dari gurunya, bahwa Umar melihat dalam mimpinya pertempuran dan tempat berkumpul, sehingga ia memanggil orang untuk berdoa bersama, naik ke mimbar, dan meminta tiang pemimpinnya untuk berlindung di gunung. {cite:al-bidaya-wal-nihaya p. 131}
+Ibn Kathir, citing Sayf on the authority of his teachers, reports that Umar saw the battle and its numbers in a dream, called the people to prayer, climbed the pulpit, and told Sariya from it to hold the mountain. {cite:al-bidaya-wal-nihaya p. 131}
 
-Cerita menyebutkan bahwa umat Muslim berlindung di sebuah gunung di sana, tetapi musuh hanya menjangkau mereka dari satu sisi, sehingga Tuhan menaklukkan tanah itu untuk mereka dan mereka merebut banyak rampasan. {cite:al-bidaya-wal-nihaya p. 131}
+The reports say the Muslims took refuge on a mountain, where the enemy could reach them from one side only; God gave them the victory, they took the town and gained much booty. {cite:al-bidaya-wal-nihaya p. 131}
 
-Salah satu cerita menyebutkan bahwa Sariyah meminjam pelana permata dari umat Muslim dan mengirimkannya bersama pelana kelima kepada Umar, tetapi Umar tidak menerimanya dan memerintahkan agar pelana itu dikembalikan kepada para prajurit. {cite:al-bidaya-wal-nihaya p. 131}
+One report says Sariya asked the Muslims for a casket of jewels and sent it with the fifth to Umar. Umar refused to accept it and ordered it returned to the army. {cite:al-bidaya-wal-nihaya p. 131}
 
-Ibn Kathir menceritakan bahwa seorang utusan bendera datang ke Madinah dengan penaklukan, dan Umar ditanya tentang teriakannya dari mimbar, dan ia mengatakan ia hanya menyambutnya dengan sesuatu yang dilemparkan ke lidahnya. {cite:al-bidaya-wal-nihaya p. 132}
+Ibn Kathir also reports that Sariya's messenger reached Medina with the news, and that when Umar was asked about his shout from the pulpit, he said he had only spoken what was placed on his tongue. {cite:al-bidaya-wal-nihaya p. 132}
 
-Ibn Kathir mempersembahkan rantai-rantai ini dan mengatakan bahwa beberapa di antaranya memperkuat rantai lain, dan ia menganggap rantai transmisi Ibn Umar itu baik. {cite:al-bidaya-wal-nihaya p. 131}
+Ibn Kathir sets these reports side by side, saying that some strengthen others, and judges the chain of Ibn Umar to be good. {cite:al-bidaya-wal-nihaya p. 131}
 
 ## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
-Omar Abdelkafi menyebutkan bahwa ketika jiwa melihat ketaatan dan keadilan, ia melihat apa yang tidak terlihat, dan ia membuat seruan Umar kepada tiang: "Wahai tiang gunung, gunung." {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:33:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:34:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:36:30}
+Omar Abdelkafy says that when the soul is refined by obedience and uprightness it sees what is not ordinarily seen, and counts among this Umar's call to Sariya: 'O Sariya, the mountain, the mountain!' {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:33:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:34:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep05 00:36:30}

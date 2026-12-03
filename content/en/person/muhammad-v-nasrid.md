@@ -2,15 +2,14 @@
 id: person/muhammad-v-nasrid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-v-nasrid.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Abu Abdullah Muhammad ibn Yusuf ibn Nasr, dikenal sebagai Muhammad V, Sultan [[polity/emirate-of-granada|Granada]] Dari Banu al-Ahmar. Di belakang ayahnya [[person/yusuf-i-nasrid|Abu al-Hajjaj Yusuf]], kemudian ia digulingkan dan pergi ke Fez, di mana ia kembali berkuasa pada tahun 763 H. {cite:tarikh-ibn-khaldun-ibar}
+Abu Abdallah Muhammad ibn Yusuf ibn Nasr, known as Muhammad V, sultan of [[polity/emirate-of-granada|Granada]] of the Banu al-Ahmar. He succeeded his father [[person/yusuf-i-nasrid|Abu al-Hajjaj Yusuf]], was then deposed and went to Fez, and regained his rule in 763 AH. {cite:tarikh-ibn-khaldun-ibar}
 
-## Setoran dan Pengembalian
-Ibn Khaldun menceritakan bahwa ia menyatakan dirinya setelah kematian ayahnya, tetapi tuannya Ridwan membatasinya dan memerintah dengan tercerai-berai hingga ia digulingkan. Ia melarikan diri ke Fez di wilayah Banu Marin dan menjalani ujian di antara mereka. Ia kemudian merebut kembali kerajaannya pada tahun 763 H. {cite:tarikh-ibn-khaldun-ibar}
+## Deposition and return
+Ibn Khaldun relates that he was proclaimed after his father's death, but his master Ridwan kept him under restraint and ruled despotically until he was deposed. He fled to Fez in the lands of the Banu Marin, and was tested among them. Then he regained his kingdom in 763 AH. {cite:tarikh-ibn-khaldun-ibar}
 
-## Setelah kepulangannya
-Sumber mengatakan bahwa al-Andalus tunduk kepadanya sampai ia dikenal sebagai penguasa Alhamra, dan ia adalah putra Ahmar terbesar dalam pembangunan dan kerajaan. Inilah pemerintahan Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
+## After his return
+The source says that al-Andalus submitted to him, until he came to be known as the lord of the Alhambra, and that he was the greatest of the Banu al-Ahmar in building and kingdom. This is Ibn Khaldun's judgement. {cite:tarikh-ibn-khaldun-ibar}

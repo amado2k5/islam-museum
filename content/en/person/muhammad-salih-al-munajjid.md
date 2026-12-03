@@ -2,32 +2,31 @@
 id: person/muhammad-salih-al-munajjid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-salih-al-munajjid.md}
+translators: []
 ---
 
-## Ringkasan
+## Summary
 
-Mohammed Saleh Al-Munjid (lahir 13 Juni 1961 / 30 Dhu al-Hijjah 1380 H) adalah seorang cendekiawan dan pengkhotbah Suriah keturunan Palestina yang tinggal di Arab Saudi. Ia lahir di Aleppo dari keluarga pengungsi Palestina dan dibesarkan di Riyadh. Ia lulus di bidang Teknik Manajemen Industri dari King Fahd University of Petroleum and Minerals di Dhahran. {cite:wikipedia-muhammad-salih-al-munajjid-ar} {cite:wikipedia-muhammad-salih-al-munajjid-en} Ia adalah imam dan pengkhotbah Masjid Omar bin Abdulaziz di Khobar, pendiri dan pengawas umum situs web "Islam Question and Answer" (1996), pendiri dan supervisor Zad Group Company, yang proyeknya meliputi Zad Academy dan Zad Satellite Channel. {cite:wikipedia-muhammad-salih-al-munajjid-ar} {cite:wikipedia-zad-group-ar}
+Muhammad Salih Al-Munajjid (born 13 June 1961 / 30 Dhu al-Hijja 1380 AH) is a Syrian-born Islamic scholar and preacher of Palestinian family, resident in Saudi Arabia: born in Aleppo to Palestinian refugee parents, raised in Riyadh, and a graduate in industrial management of the King Fahd University of Petroleum and Minerals in Dhahran. {cite:wikipedia-muhammad-salih-al-munajjid-ar} {cite:wikipedia-muhammad-salih-al-munajjid-en} He is imam and khatib of the Umar ibn Abd al-Aziz Mosque in al-Khobar, founder of the IslamQA website (1996) and its general supervisor, and founder of the ZAD Group, whose projects include the ZAD Academy and the ZAD satellite channel. {cite:wikipedia-muhammad-salih-al-munajjid-ar} {cite:wikipedia-zad-group-ar}
 
-Catatan tanggal: Artikel bahasa Inggris mencantumkan tanggal lahirnya sebagai 14 Juni 1961, untuk tanggal Hijriyah yang sama, dan Wikidata cukup untuk tahun 1960, sehingga catatan ini diadopsi sebagai tanggal artikel Arab dan perbedaannya dinyatakan secara eksplisit. {cite:wikipedia-muhammad-salih-al-munajjid-ar} {cite:wikipedia-muhammad-salih-al-munajjid-en} {cite:wikidata-muhammad-salih-al-munajjid}
+A note on the date: the English article dates his birth 14 June 1961 for the same Hijri date, and Wikidata gives only the year 1960, so this record follows the Arabic article and states the disagreement. {cite:wikipedia-muhammad-salih-al-munajjid-ar} {cite:wikipedia-muhammad-salih-al-munajjid-en} {cite:wikidata-muhammad-salih-al-munajjid}
 
 ## Career
 
-Al-Munjid tumbuh besar di Riyadh dan menyelesaikan pendidikan universitasnya di bidang administrasi industri, kemudian mendedikasikan dirinya pada pengetahuan Islam, belajar di bawah bimbingan Abdul Aziz bin Baz selama sekitar lima belas tahun, dan di bawah Muhammad Nasir al-Din al-Albani, Muhammad bin Salih al-Uthaymeen, Abdullah bin Jibreen, Saleh al-Fawzan, Abdul Rahman al-Barrak, dan Abdullah al-Ghunayman. {cite:wikipedia-muhammad-salih-al-munajjid-ar} Ia memimpin shalat dan menyampaikan khotbah di Masjid Omar bin Abdulaziz di Khobar, serta memiliki program mingguan di saluran Al-Majd berjudul "Al-Rasid," serta program mingguan di Radio Al-Quran. Ia telah menerbitkan lebih dari tiga ribu artikel, sebagian besar online, dan lebih dari empat ribu lima ratus jam audio, menurut artikel berbahasa Arab tersebut. {cite:wikipedia-muhammad-salih-al-munajjid-ar}
+After his university degree in industrial management, Al-Munajjid turned to Islamic learning and studied under Abd al-Aziz ibn Baz for about fifteen years, and under Muhammad Nasir al-Din al-Albani, Muhammad ibn Salih Al-Uthaymeen, Abd Allah ibn Jibrin, Salih al-Fawzan, Abd al-Rahman al-Barrak and Abd Allah al-Ghunayman. {cite:wikipedia-muhammad-salih-al-munajjid-ar} He took the imamate and khutbah of the Umar ibn Abd al-Aziz Mosque in al-Khobar, had a weekly programme on Al-Majd channel titled Al-Rasid, and a weekly programme on Quran Radio; the Arabic article credits him with more than three thousand published items, mostly online, and more than four thousand five hundred audio hours. {cite:wikipedia-muhammad-salih-al-munajjid-ar}
 
-## Karya
+## Works
 
-Di antara karya-karyanya yang paling terkenal adalah: 'Sarana Keteguhan pada Agama Allah,' 'Fenomena Iman yang Lemah,' 'Makna Kenangan,' 'Perbuatan Hati,' 'Pengrusak Hati,' dan '33 Alasan Kerendahan Hati dalam Doa.' {cite:wikipedia-muhammad-salih-al-munajjid-ar} Adapun proyek keagamaan dan medianya, meliputi: situs web "Islam Question and Answer," yang diluncurkan pada tahun 1996 sebelum diperkenalkannya layanan internet secara resmi bagi individu di Arab Saudi. Ini adalah salah satu situs web Islam pertama di web, menerbitkan kontennya dalam sepuluh bahasa dan memiliki sembilan situs Islam lainnya. {cite:wikipedia-muhammad-salih-al-munajjid-ar} Di antara proyek-proyek Grup Zad yang ia dirikan pada tahun 1422 H adalah: situs web Imam Ibn Baz, Ensiklopedia Fatwa Baziyyah, situs Sheikh Abdulaziz Al-Rajhi, Akademi Ilmiah Zad, saluran satelit Zad, dan platform Zadi. {cite:wikipedia-zad-group-ar} Zad Academy memiliki saluran YouTube (@academyzad) yang menawarkan pelajaran dalam tujuh ilmu pengetahuan: Iman, Tafsir, Hadis, Fisur, Biografi, Bahasa Arab, dan Pendidikan Islam. Pelanggannya mencapai sekitar 487.000 menurut statistik yang dikonsultasikan pada Oktober 2026, angka yang tercatat dan bukan fakta permanen. {cite:youtube-academyzad}
+His best-known books include Means of Steadfastness in Religion, The Phenomenon of Weak Faith, Meanings of the Adhkar, Acts of the Hearts, Corruptors of the Hearts, and 33 Reasons for Humility in Prayer. {cite:wikipedia-muhammad-salih-al-munajjid-ar} His projects include IslamQA, opened in 1996 before internet access reached individuals in Saudi Arabia officially, one of the first Islamic websites, publishing in ten languages with nine sister Islamic sites under its umbrella. {cite:wikipedia-muhammad-salih-al-munajjid-ar} Among the projects of the ZAD Group, which he founded in 1422 AH, are the Imam Ibn Baz website and the Ibn Baz Fatwa Encyclopaedia app, the ZAD Academy, the ZAD satellite channel and the Zadi platform. {cite:wikipedia-zad-group-ar} The ZAD Academy's YouTube channel (@academyzad) carries its lessons across seven subjects — creed, exegesis, hadith, fiqh, biography, Arabic and Islamic upbringing — and analytics consulted in October 2026 recorded about 487,000 subscribers, a dated platform figure. {cite:youtube-academyzad}
 
-## Posisi dan Kritik
+## Views and criticism
 
-Bagian ini menyajikan apa yang sumber-sumber atribusikan kepada penerjemah dan kritik yang diarahkan kepadanya, tanpa museum mengambil penilaian apa pun terhadapnya. Artikel berbahasa Inggris menyebutkan bahwa situs "Islam Q&A" dilarang di Arab Saudi karena menerbitkan fatwa independen, dan bahwa pers Jerman (Deutsche Welle, 2016) mengkritik pandangannya tentang urusan perempuan, berita yang disampaikan artikel tersebut dari sumbernya. {cite:wikipedia-muhammad-salih-al-munajjid-en} Di sisi lain, artikel berbahasa Arab menyebutkan bahwa ia adalah salah satu pengkhotbah paling aktif dan berpengaruh di kalangan muda, dan programnya kadang-kadang disiarkan di lebih dari sepuluh saluran satelit secara bersamaan, terutama selama Ramadan. {cite:wikipedia-muhammad-salih-al-munajjid-ar}
+This section reports what the sources attribute to him and the criticism directed at him; the museum adopts no verdict. The English article reports that IslamQA was banned in Saudi Arabia for issuing independent fatwas, and that German press (Deutsche Welle, 2016) covered his views on women's affairs critically — both claims the article carries from its own sources. {cite:wikipedia-muhammad-salih-al-munajjid-en} On the other side, the Arabic article describes him as among the most active and influential preachers among young audiences, with programmes sometimes simulcast on more than ten satellite channels, especially in Ramadan. {cite:wikipedia-muhammad-salih-al-munajjid-ar}
 
-## Referensi
+## References
 
-- Artikel Wikipedia Arab "Muhammad Saleh Al-Munajjid," 76345674 ulasan.
-- Artikel Wikipedia bahasa Inggris "Muhammad al-Munajjid," 1371264846 ulasan.
-- Elemen Wikidata Q117803.
-- Artikel Wikipedia bahasa Arab "Zad Group Company," 68630870 ulasan.
-- Saluran program Zad Academy di YouTube (@academyzad).
+- Arabic Wikipedia article «محمد صالح المنجد», revision 76345674.
+- English Wikipedia article "Muhammad al-Munajjid", revision 1371264846.
+- Wikidata item Q117803.
+- Arabic Wikipedia article «شركة مجموعة زاد», revision 68630870.
+- ZAD Academy programme YouTube channel (@academyzad).

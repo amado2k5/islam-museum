@@ -2,19 +2,18 @@
 id: person/al-uqlidisi-ahmad-ibn-ibrahim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-uqlidisi-ahmad-ibn-ibrahim.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation", "Copilot SDK in VS Code (enrichment)"]
 ---
-## Ringkasan
-Abu al-Hasan Ahmad ibn Ibrahim, yang dijuluki Euclid, adalah seorang matematikawan. Dipercaya bahwa ia tinggal di Damaskus. Gelarnya terkait dengan buku yang dikaitkan dengan Euclid. Ia meninggal sekitar tahun 370 H (980 M). {cite:mawsuat-a3lam-ulama-adaba p.255}
+## Overview
+Abu al-Hasan Ahmad ibn Ibrahim, called al-Uqlidisi, a mathematician. He probably lived in Damascus, and his nickname is linked with the book attributed to Euclid. He died around 370 AH (980 CE). {cite:mawsuat-a3lam-ulama-adaba p.255}
 
-## Buku dan Saksi
-Biografi 'Al-Fusul fi al-Hisab al-Hindi' mengaitkan Damaskus dengan tahun 341/952–953, dan tanggal kepenulisannya dibedakan dari manuskrip yang masih ada bertanggal 1157 {cite:tdv-oklidisi pp. 25–26} {cite:uqlidisi-mactutor Biography}. Penjelasan atribusi dengan menyalin buku-buku Euclid adalah sebuah kemungkinan, bukan profesi yang terbukti; juga, perkiraan kematian di atas bukanlah tanggal pasti, dan MacCutter mengonfirmasi kelangkaan informasi pribadi {cite:uqlidisi-saidan-dsb opening biography} {cite:uqlidisi-mactutor Biography}. Halaman ensiklopedia lama tidak dibaca secara independen dalam pengayaan ini; paragraf asli tetap dikaitkan dengan sumber dan penulisnya.
+## Book and witness
+The sources connect Kitab al-fusul with Damascus341/952–953, distinguishing composition from the surviving1157 copy {cite:tdv-oklidisi pp. 25–26} {cite:uqlidisi-mactutor Biography}. Copying Euclid is a possible explanation of the nisba, not an established occupation; the death estimate above is not a certain date, and MacTutor stresses limited personal evidence {cite:uqlidisi-saidan-dsb opening biography} {cite:uqlidisi-mactutor Biography}. The earlier encyclopaedia page was not independently read for this enrichment; its original paragraph remains attributed to its source and author.
 
-## Identitas dan Kontribusi
-MacCutter menggambarkannya, dalam kutipan yang disebutkan dari Saidan, sebagai seorang ulama Muslim, yang identitasnya di sini adalah dasar identitasnya, bukan nama atau negaranya {cite:uqlidisi-mactutor Biography}. Sunni adalah kerangka dari museum virtual yang dinyatakan tentang lingkungan Islam Damaskus, bukan kesaksian pribadi berdasarkan sekte; dan biografi yang dicetak tidak menyebutkan afiliasi pribadi yang melanggar {cite:tdv-oklidisi pp. 25–26} {cite:uqlidisi-mactutor Biography}.
+## Identity and contribution
+MacTutor explicitly quotes Saidan identifying the named scholar as Muslim, the basis here rather than his name or country {cite:uqlidisi-mactutor Biography}. Sunni is separately the labelled museum default for the Islamic Damascus milieu, not personal school testimony; the biographies read name no contrary personal affiliation {cite:tdv-oklidisi pp. 25–26} {cite:uqlidisi-mactutor Biography}.
 
-Tampilan Halaman [[invention/decimal-fractions-al-uqlidisi|Operasi pecahan desimal]] Tanda tunggal, pemisahan berulang, dan ketidaksepakatan antara Saeedan dan Rashid mengenai kelengkapan konsep {cite:uqlidisi-saidan-dsb decimal-fraction discussion} {cite:uqlidisi-mactutor Biography}. Tidak ada prioritas umum pada angka atau titik desimal saat ini, juga tidak ada klaim bahwa Samuel, Kashi, dan Stephen membacanya langsung {cite:uqlidisi-mactutor Biography}. Buku ini juga mencakup adaptasi operasi tinta dan kertas serta pertanyaan pembelajar, dari mana presentasi menyimpulkan pengalaman pendidikan yang tidak diberikan kepada sekolah bernama {cite:uqlidisi-saidan-dsb four parts}.
+The [[invention/decimal-fractions-al-uqlidisi|decimal-fraction page]] explains the units sign, repeated halving and Saidan's/Rashed's disagreement over completeness {cite:uqlidisi-saidan-dsb decimal-fraction discussion} {cite:uqlidisi-mactutor Biography}. It claims neither universal numeral/decimal-point priority nor direct readership by al-Samawal, al-Kashi or Stevin {cite:uqlidisi-mactutor Biography}. Paper adaptations and learners' questions also occur in the book; these support an inference of teaching experience, not appointment at a named school {cite:uqlidisi-saidan-dsb four parts}.
 
-## Batas Membaca
-Saya membaca biografi MacTwor, TDV, dan penerbitan ulang studi Saeidan; naskahnya tidak dibaca atau dicetak ulang secara independen pada tahun 1973 dan 1978, dan penerbitan ulang memang kurang beberapa matriks dan rumus {cite:tdv-oklidisi pp. 25–26} {cite:uqlidisi-saidan-dsb decimal-fraction discussion}. Atribusi asli kepada Devin dan referensi halaman lama tetap ada, dan referensi sebelumnya tidak berubah menjadi klaim bacaan baru.
+## Reading limits
+MacTutor, TDV and Saidan's reproduced study were read; the manuscript and1973/1978 editions were not independently read, and some arrays and formulae are actually missing from the reproduction {cite:tdv-oklidisi pp. 25–26} {cite:uqlidisi-saidan-dsb decimal-fraction discussion}. Original Devin attribution and the earlier page citation are retained, not converted into claims of new independent reading.

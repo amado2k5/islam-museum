@@ -2,14 +2,8 @@
 id: person/al-sibt-al-tarabulsi
 lang: fr
 source_lang: en
-translation_of: ar@4860647ce969ca486101220df9364f4dde620ffc
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-16
-  source: content/en/person/al-sibt-al-tarabulsi.md and localized fields from data/person/al-sibt-al-tarabulsi.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-sibt-al-tarabulsi.md}
 ---
-## Présentation
-Al-Sibt al-Tarabulsi, petit-fils de l'ancien hafiz al-Silafi (mort en 4 Shawwal 651) ; il est venu en Égypte, a entendu et a donné des ijazas là - et avec lui isnad élevé de l'Égypte finalement rompu, le dernier à travers lequel il a couru {cite:shadharat-dhahab p. 260}.
+## Vue d'ensemble
+Al-Sabt al-Tarabulsi, petit-fils du plus grand hafiz salafiste (mort le 4 Shawwal 651 H) ; il vint en Égypte, en apprit parler et donna son autorisation, et la chaîne de transmission fut rompue — cette dernière ayant la chaîne de transmission la plus haute d'Égypte {cite:shadharat-dhahab p. 260}.

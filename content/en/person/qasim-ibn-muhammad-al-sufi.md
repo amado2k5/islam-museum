@@ -2,15 +2,15 @@
 id: person/qasim-ibn-muhammad-al-sufi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qasim-ibn-muhammad-al-sufi.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b65, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/151-152" }
 ---
-## Ringkasan
-Al-Qasim ibn Muhammad ibn Salamah al-Sufi adalah seorang penghafal dirinya, dan menurut aturan tarekat monastik, ia fasih berbicara. Biografi dirinya [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Biografi cetak 515) pada halaman 151 dan 152, urutan 516. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/151} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152}
+## Summary
+al-Qasim ibn Muhammad ibn Salama al-Sufi was a guardian of himself and spoke by the rules of monastic discipline. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 515, sequence 516, on pages 151 and 152. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/151} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152}
 
-## Tekad para kekasih dan para takut
-Al-Qasim ibn Muhammad al-Sufi menceritakan bahwa seorang biksu dalam sumpah setia di Levant berkata kepadanya: Ambisi para kekasih adalah mencapai tujuan mereka, dan semangat orang yang takut adalah berpindah dari ketakutan ke tempat aman mereka. Semua orang baik-baik saja, dan mereka adalah yang paling setia dan tertinggi dalam kebaikan. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152}
+## The aim of lovers and the fearful
+al-Qasim relates that a monk in a church in Syria told him: the aim of lovers is to reach their wills, and the aim of the fearful is to reach safety from fear. Each is on good, though these are more worn in body and higher in rank of good. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152}
 
-## Abu Safwan al-Abed
-Al-Qasim menceritakan dari Abu Safwan, pemuja Levantine, yang berada di Mekah, bahwa sebuah bangsa melewati seorang biksu yang telah menjadi rendah hati dalam usahanya sendiri, demikian ia memanggilnya, dan ia mengawasi mereka seolah-olah jiwanya telah diambil darinya. Mereka berkata: Apa yang sedang Anda kerjakan dan fokuskan diri? Ia berkata: Pada harapan dan harapan. Mereka bertanya: Apakah ada masa bagi Anda? Ia berkata: Itu terjadi di masa keputusasaan, keputusasaan, dan ketakutan. Di tengah pekerjaan. Mereka berkata: Jadi seberapa gigih seorang hamba dalam ibadah dan seberapa aktif jika memang demikian? Ia berkata: Ketika cinta mengambil alih hati, ia tidak memiliki kenyamanan atau kesenangan kecuali keterhubungan. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152}
+## Abu Safwan the worshipper
+al-Qasim relates from Abu Safwan the Syrian worshipper, who was at Mecca, that people passed a monk bent by striving, and called to him; he came to the edge of the path as if his spirit had been drawn out. They asked: on what do you work and wear yourself out? He said: on greed and hope. They asked: do lapses overtake you? He said: they have, at times of despair and dejection; fear is the trusted guard of the deed. They asked: when is a servant most constant in worship, and most active? He said: when love takes hold of the heart, it leaves no rest or pleasure except union. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/152}

@@ -2,27 +2,26 @@
 id: person/eboo-patel
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/eboo-patel.md}
+translators: []
 ---
 ## Summary
-Ibu Patel adalah seorang aktivis Ismaili Amerika keturunan Indian Gujarati dan pendiri serta presiden Interfaith America (sebelumnya Core Youth Interfaith), sebuah organisasi nirlaba yang berbasis di Chicago yang bertujuan mempromosikan kerja sama antaragama. {cite:wikipedia-eboo-patel-en} {cite:carnegie-eboo-patel} Ia adalah anggota dewan penasihat perdana Presiden Barack Obama tentang kemitraan antaragama dan lingkungan. {cite:wikipedia-eboo-patel-en} Afiliasi Ismaili-nya adalah: dengan kata-katanya sendiri, dia berkata, "Saya seorang Muslim Amerika. Saya bagian dari kelompok Islam Ismaili, sebuah kelompok Syiah kecil." {cite:bush-center-eboo-patel}
+Eboo Patel is an American Ismaili of Gujarati Indian heritage and the founder and president of Interfaith America (previously known as Interfaith Youth Core), a Chicago-based international non-profit that aims to promote interfaith cooperation. {cite:wikipedia-eboo-patel-en} {cite:carnegie-eboo-patel} He was a member of President Barack Obama's inaugural Advisory Council on Faith-Based and Neighborhood Partnerships. {cite:wikipedia-eboo-patel-en} His Ismaili affiliation is his own: in his own words, "I'm an American Muslim. I'm part of the Ismaili Community of Islam, which is a small Shia Community of Islam." {cite:bush-center-eboo-patel}
 
-## Kehidupan Awal dan Pendidikan
-Patel lahir di Mumbai, India, pada tahun 1975 dan dibesarkan di Glen Ellen, Illinois, di mana ia bersekolah di Glenbard South High School. {cite:carnegie-eboo-patel} {cite:wikipedia-eboo-patel-en} Ia belajar di University of Illinois di Urbana-Champaign, meraih gelar sosiologi dan PhD dalam sosiologi agama dari Oxford University dengan beasiswa Rhodes. {cite:wikipedia-eboo-patel-en}
+## Early life and education
+Patel was born in Mumbai, India, in 1975 and grew up in Glen Ellyn, Illinois, where he attended Glenbard South High School. {cite:carnegie-eboo-patel} {cite:wikipedia-eboo-patel-en} He attended the University of Illinois at Urbana-Champaign for his undergraduate studies and earned a degree in sociology, and he has a doctorate in the sociology of religion from Oxford University, where he studied on a Rhodes Scholarship. {cite:wikipedia-eboo-patel-en}
 
-## "Tindakan Iman" dan Jalan menuju Organisasi
-Patel menceritakan kehidupan dan perjalanannya secara rinci dalam otobiografinya 'Acts of Faith' (2007), di mana ia menyebutkan bahwa minatnya pada keberagaman agama dimulai di universitas di mana dialog multikultural tidak mencakup identitas agama. {cite:wikipedia-eboo-patel-en} Setelah lulus, ia belajar di program pendidikan alternatif untuk siswa putus sekolah di Chicago dan, sebagian dipengaruhi oleh gerakan Catholic Worker Dorothy Day, mendirikan komunitas hunian koperasi untuk aktivis dan seniman. Ia kemudian mengembangkan gagasan Accor Youth Interfaith untuk menyatukan pemuda dari berbagai agama di sekitar pelayanan dan dialog. {cite:wikipedia-eboo-patel-en}
+## Acts of Faith and the road to IFYC
+Patel details his life and career extensively in his 2007 autobiography Acts of Faith, in which he notes that he became interested in religious diversity in college, where conversations on multiculturalism and multiple identities did not involve religious identity. {cite:wikipedia-eboo-patel-en} After graduating he taught at an alternative education programme for high-school dropouts in Chicago and, inspired partly by Dorothy Day's Catholic Worker movement, founded a cooperative living community for activists and artists in Chicago's Uptown neighbourhood. {cite:wikipedia-eboo-patel-en} Finding no community organisation that touched on diversity, service and faith together, specifically one that worked with young people, he developed the idea for the Interfaith Youth Core, formulated through his relationship with Brother Wayne Teasdale and blessed by the Dalai Lama, to bring young people of different faiths together around service and dialogue. {cite:wikipedia-eboo-patel-en}
 
-## Accor Interfaith Youth / Interfaith America
-Saat belajar di Oxford, Patel mengelola proyek pemuda lintas agama di India, Sri Lanka, dan Afrika Selatan, serta secara resmi mendirikan organisasi ini pada tahun 2002 bersama seorang teman Yahudi serta hibah sebesar $35.000 dari Ford Foundation. {cite:wikipedia-eboo-patel-en} Organisasi ini, yang telah menjadi 'Interfaith America,' bekerja sama dengan pemerintah, universitas, perusahaan, dan organisasi sipil untuk mempromosikan kerja sama lintas perbedaan agama, dan pada tahun 2024, Patel menerima National Peacemaker Award dari National Center for Conflict Resolution. {cite:carnegie-eboo-patel}
+## Interfaith Youth Core / Interfaith America
+While a student at Oxford, Patel ran numerous interfaith youth projects in India, Sri Lanka and South Africa; he officially founded IFYC in 2002 with a Jewish friend and a $35,000 grant from the Ford Foundation. {cite:wikipedia-eboo-patel-en} Patel and IFYC partnered with White House officials in developing President Obama's Interfaith and Community Service Campus Challenge, launched in 2011. {cite:wikipedia-eboo-patel-en} The organisation, now Interfaith America, works with governments, universities, private companies and civic organisations to promote cooperation across religious differences, and Patel received the National Conflict Resolution Center's 2024 National Peacemaker Award. {cite:carnegie-eboo-patel}
 
-## Buku
-Buku-bukunya meliputi "Acts of Faith: The Story of an American Muslim" (2007), pemenang Grauemeyer Prize in Religion, "Holy Land" (2012), "Interfaith Leadership: An Introduction" (2016), "From Many Religions" (2018), dan "We Need to Build" (2022). {cite:wikipedia-eboo-patel-en} {cite:carnegie-eboo-patel}
+## Books
+His books are Acts of Faith: The Story of an American Muslim, the Struggle for the Soul of a Generation (2007), which won the Louisville Grawemeyer Award in Religion; Sacred Ground: Pluralism, Prejudice, and the Promise of America (2012); Interfaith Leadership: A Primer (2016); Out of Many Faiths: Religious Diversity and the American Promise (2018); and We Need to Build: Field Notes for a Diverse Democracy (2022). {cite:wikipedia-eboo-patel-en} {cite:carnegie-eboo-patel}
 
-## Religion
-Catatan Patel mendokumentasikan agamanya Ismailia dengan tiga kesaksian independen: pengantar artikel berbahasa Inggris, berkas Carnegie Endowment, dan pendahuluannya dengan kata-katanya sendiri dalam wawancara Bush Center yang dikutip dalam ringkasan di atas. {cite:wikipedia-eboo-patel-en} {cite:carnegie-eboo-patel} {cite:bush-center-eboo-patel}
+## Faith
+Patel's record documents his faith as Ismaili on three independent attestations: the English article's lead, the Carnegie Corporation profile, and his own self-introduction in the Bush Center interview, quoted in the summary above. {cite:wikipedia-eboo-patel-en} {cite:carnegie-eboo-patel} {cite:bush-center-eboo-patel}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

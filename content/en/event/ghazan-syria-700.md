@@ -2,13 +2,12 @@
 id: event/ghazan-syria-700
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ghazan-syria-700.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ibn al-Imad, dalam "Pecahan Emas," menyebutkan bahwa pada tahun 700 AH rumor tentang Tatar menyebar. Pada musim semi terakhir, Ghazan menyeberangi Sungai Efrat bersama pasukannya dan menuju Aleppo. {cite:shadharat-dhahab p.429}
+Ibn al-Imad, in "Fragments of Gold", reports that in 700 AH rumours of the Tatars grew strong. In Rabi al-Akhir Ghazan crossed the Euphrates with his army and headed for Aleppo. {cite:shadharat-dhahab p.429}
 
-## Di Damaskus dan Kairo
-Sheikh Taqi al-Din ibn Taymiyyah melakukan perjalanan melalui pos ke Kairo untuk mendesak rakyat agar berperang dan bertemu dengan para pangeran besar. Ia mengumumkan di Damaskus bahwa siapa pun yang bisa melarikan diri harus menyelamatkan dirinya sendiri, sehingga kota itu terbalik dan orang-orang berdesakan di benteng. Harga transportasi naik, dan barang-barang dijual dengan harga terendah. {cite:shadharat-dhahab p.429}
+## In Damascus and Cairo
+Shaykh Taqi al-Din ibn Taymiyya rode by post to Cairo to urge the people to jihad, and he met the great emirs. It was proclaimed in Damascus that whoever could flee should save himself, so the city was turned upside down and people crowded into the citadel. The price of transport rose, and goods were sold for the lowest prices. {cite:shadharat-dhahab p.429}
 
-Ketakutan itu mereda ketika Ghazan mundur karena kesulitan dan salju yang dihadapinya. {cite:shadharat-dhahab p.429}
+The fear eased when Ghazan withdrew because of the hardships and the snow he met. {cite:shadharat-dhahab p.429}

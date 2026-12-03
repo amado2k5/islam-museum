@@ -1,12 +1,11 @@
 ---
 id: place/wadi-al-allaki
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/wadi-al-allaki.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 ## Overview
-Al-Alaki adalah nama sebuah lembah di Nubia Bawah, terletak di antara Sungai Nil dan pantai Laut Merah, sekitar 62 mil di selatan Aswan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 440}
+Al-Allaki is the name of a wadi in Lower Nubia, lying between the Nile and the shore of the Red Sea, about 62 miles south of Aswan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 440}
 
-## Pertambangan emas
-Pada Abad Pertengahan, lembah kecil itu tampak seperti kota besar, padat penduduk dan berkembang karena merupakan daerah pertambangan emas tempat pekerja budak kulit hitam bekerja. Ya'qubi mengomentari rencananya, dan Al-Idrisi menggambarkan bagaimana para penambang mengatur posisi mereka di malam hari, mengamati debu emas berkilauan dalam gelap dan menandai lokasi untuk hari berikutnya; kemudian ia membawa pasir dan mencucinya di baskom. {cite:encyclopaedia-of-islam-2 vol. 1 p. 440}
+## Gold mining
+In the Middle Ages the small valley looked like a large, populous and flourishing town, because it was a gold-mining area worked by black slave labour. Al-Ya'qubi remarked on its nuggets, and al-Idrisi describes how the prospectors fixed their positions at night, so as to see the gold dust glistening in the dark and mark the sites for the next day; the sand was then carried and washed in tubs of water. {cite:encyclopaedia-of-islam-2 vol. 1 p. 440}

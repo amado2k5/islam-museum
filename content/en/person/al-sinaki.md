@@ -2,11 +2,10 @@
 id: person/al-sinaki
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-sinaki.md}
+translators: []
 ---
-## Ringkasan
-Al-Sinaki, penulis Masjid Umayyah di Damaskus, adalah penyair yang sangat rendah hati; ia diangkat sebagai pengawas percetakan uang dan memintanya untuk menyimpan kotak yang disegel dalam kepercayaan sampai penyimpan kembali dari Hijaz tanpa mengetahui isinya. Kemudian kabar dikirim kepada Pangeran Taybar, wakil menteri, bahwa kotak itu sekarat akibat koin palsu; rumahnya digerebek, kotak itu ditemukan, dan pembelaannya tidak diterima. Ia dipermalukan di seluruh Damaskus dan diusir. {cite:shadharat-dhahab p. 546-547}
+## Summary
+Al-Sinaki, clerk of works of the Damascus Umayyad Mosque, an accomplished, extremely humble littérateur with poetry; appointed supervisor at the mint, he was asked to hold a sealed chest in trust until the depositor returned from the Hijaz — knowing nothing of its contents. Then word was written to the amir Taybars the vizier's deputy that the chest held dies for striking false coin; his house was raided, the chest found, and his defence was not accepted. He was disgraced through Damascus and expelled. {cite:shadharat-dhahab p. 546-547}
 
-## Pengasingan
-Ia mengirim seorang teman dari jalan: 'Tanahku, meski telah menyakitiku, sayang; aku hanyalah bau — jauh dari tanahmu, aku layu.' {cite:shadharat-dhahab p. 546-547}
+## Exile
+From the road he sent a companion: 'My land, though it wronged me, is dear; I am but musk — away from your soil, I fade.' {cite:shadharat-dhahab p. 546-547}

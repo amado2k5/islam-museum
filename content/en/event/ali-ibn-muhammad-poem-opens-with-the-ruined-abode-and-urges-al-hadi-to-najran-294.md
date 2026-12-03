@@ -2,11 +2,10 @@
 id: event/ali-ibn-muhammad-poem-opens-with-the-ruined-abode-and-urges-al-hadi-to-najran-294
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ali-ibn-muhammad-poem-opens-with-the-ruined-abode-and-urges-al-hadi-to-najran-294.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Puisi 'Ali ibn Muhammad' dimulai di sebuah kamp yang hancur dan kemudian memanggil Imam untuk pergi ke Najran.
+Ali ibn Muhammad's poem opens at a ruined encampment and then calls the imam to go out to Najran.
 
 ## Detail
-Sebuah puisi bergaya al-Kamil dimulai dengan penyair berdiri di depan sebuah kamp yang runtuh dan kehilangan rakyatnya, mengenang kesenangan masa mudanya di sana. Buku ini mencetak deskripsi panjang tentang perempuan pada masa itu; museum hanya mencatat bentuk pembukaan, bukan deskripsi itu. Pada halaman 332, puisi ini bergeser dari tempat kenangan menjadi seruan untuk menyingkirkan, lalu menjadi seruan untuk bertindak, lalu memuji Imam. Puisi itu ada dalam buku Zaydi, dengan suara para pengikut Imam; pujian dan kebanggaannya milik penyair.
+A poem in the kamil metre opens with the poet standing before an encampment that has fallen into ruin and lost its people, and recalls the pleasures of his youth there. The book prints a long description of the women of those days; the museum records only the form of the opening, not that description. By p. 332 the poem turns from the remembered place to a call to set it aside and to a call to action, and then to praise of the imam. The poem is in a Zaydi book, in the voice of the imam's followers; its praise and pride belong to the poet.

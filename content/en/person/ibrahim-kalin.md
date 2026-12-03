@@ -2,21 +2,20 @@
 id: person/ibrahim-kalin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-kalin.md}
+translators: []
 ---
 
 ## Summary
 
-İbrahim Kalın (lahir 1971) adalah seorang akademisi Turki yang mengkhususkan diri dalam filsafat Islam dan memimpin Dinas Intelijen Nasional sejak Juni 2023. {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-tr}.
+İbrahim Kalın (born 1971) is a Turkish academic of Islamic philosophy who has directed the National Intelligence Organization since June 2023 {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-tr}.
 
-## Kehidupannya
+## Life
 
-Kalin lahir di Istanbul pada 15 September 1971, dari keluarga asal Erzurum {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-ar}. Ia belajar sejarah di Universitas Istanbul, meraih gelar magister dari International Islamic University di Malaysia, dan gelar PhD dalam Studi Islam dari George Washington University pada tahun 2002 di bawah bimbingan Sayyid Hussein Nasr, dengan fokus pada filosofi keberadaan, akal, dan intuisi Mulla Sadra {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-ar}.
+Kalın was born in Istanbul on 15 September 1971 into a family from Erzurum {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-ar}. He read history at Istanbul University, took a master's at the International Islamic University Malaysia, and in 2002 received his PhD in Islamic studies from George Washington University under Seyyed Hossein Nasr, on Mulla Sadra's philosophy of existence, intellect and intuition {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-ar}.
 
-## Karya-karyanya
+## Work
 
-Kalen belajar studi agama di Fakultas Salib Suci (2002–2005), mendirikan dan memimpin Yayasan SITA (2005–2009), kemudian mengajar di Universitas Ibn Khaldun dan menjadi profesor pada tahun 2020. {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-ar}. Di antara bukunya adalah 'Knowledge in Late Islamic Philosophy' (2010) dan 'Islam and the West' (2007), serta penyuntingannya atas Oxford Encyclopedia of Philosophy, Science, and Technology in Islam (2014); ia telah menerjemahkan ke dalam bahasa Turki karya-karya Toshihiko Izutsu dan Sheikh Shadhili Al-Darqawi Al-Arabi Al-Darqawi {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-tr}. Sejak 2009, ia menjabat sebagai Perdana Menteri dan kemudian sebagai Penasihat Kebijakan Luar Negeri, dan sejak 2014 sebagai Ketua Presiden dan Penasihat Senior Presiden Erdoğan {cite:wikipedia-ibrahim-kalin-en}. Pada 5 Juni 2023, Erdoğan mengangkatnya sebagai kepala Dinas Intelijen Nasional, menggantikan Hakan Fidan {cite:wikipedia-ibrahim-kalin-en}. Ia bermain baglama secara profesional, bernyanyi, dan mengomposisi. {cite:wikipedia-ibrahim-kalin-en}. Tidak ada teks yang dibaca dari catatan ini yang menyebutnya sebagai doktrin atau metode Kalan sendiri—ia mengajarkan subjek kerjanya, dan elemen Wikidata yang hanya menyebutkan Islam secara umum—sehingga catatan agamanya tidak diketahui. {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-tr} {cite:wikipedia-ibrahim-kalin-ar} {cite:wikidata-ibrahim-kalin}.
+Kalın taught religious studies at the College of the Holy Cross (2002-2005), founded and chaired the SETA think tank (2005-2009), and later lectured at Ibn Haldun University, becoming a professor in 2020 {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-ar}. His books include Knowledge in Later Islamic Philosophy (2010), İslam ve Batı (Islam and the West, 2007) and the edited Oxford Encyclopedia of Philosophy, Science, and Technology in Islam (2014); he also translated works of Toshihiko Izutsu and of the Shadhili-Darqawi master al-Arabi al-Darqawi into Turkish {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-tr}. From 2009 he served the prime ministry and then the presidency as foreign-policy adviser and, from 2014, as presidential spokesperson and senior adviser to President Erdoğan {cite:wikipedia-ibrahim-kalin-en}. On 5 June 2023 Erdoğan appointed him director of the National Intelligence Organization, succeeding Hakan Fidan {cite:wikipedia-ibrahim-kalin-en}. He plays the bağlama professionally, sings and composes {cite:wikipedia-ibrahim-kalin-en}. No text read for this record names a school or order for Kalın himself - his scholarship is his subject matter, and his Wikidata item gives only Islam generically - so his faith is recorded as unknown {cite:wikipedia-ibrahim-kalin-en} {cite:wikipedia-ibrahim-kalin-tr} {cite:wikipedia-ibrahim-kalin-ar} {cite:wikidata-ibrahim-kalin}.
 
 ## Sources
 

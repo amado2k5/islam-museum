@@ -2,19 +2,18 @@
 id: work/tuhfat-al-atfal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tuhfat-al-atfal.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Sebuah puisi edukasi tentang Tajweed karya Suleiman Al-Jamzouri (meninggal sekitar tahun 1316 H) — sekitar enam puluh satu baris Rajaz yang menggabungkan aturan biarawati diam, tanween, meem tetap, dan jenis materi, teks Tajweed pertama untuk pemula dan teks Tajweed yang paling banyak dihafal {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+## Summary
+A tajwid didactic poem by Sulayman al-Jamzuri (d. ca. 1316 AH) — some sixty-one rajaz lines gathering the rules of the still nun and tanwin, the still mim and the kinds of madd, the beginner's first tajwid text and the most widely memorised of the tajwid mutun {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
-## Penulis
-Penulis: Suleiman bin Hussein Al-Jamzouri, seorang ulama dan pembaca Azhar dari abad ke-13 H.
+## The author
+المؤلف: سليمان بن حسين الجمزوري، عالم أزهري قرائي من القرن الثالث عشر الهجري.
 
-## Komentar dan Pengajaran
-Teks Al-Tuhfa adalah komentar oleh Al-Jamzuri atas puisinya, dan terdapat banyak komentar sekolah tentangnya; disimpan sebelum Jazariyya dan Al-Shatibiyyah dalam urutan sekolah {cite:al-mutun-al-ilmiyya-azhar}.
+## Commentaries and teaching
+متن التحفة شرح للجمزوري على نظمه، وعليها شروح مدرسية كثيرة؛ تحفظ قبل الجزرية والشاطبية في الترتيب المدرسي {cite:al-mutun-al-ilmiyya-azhar}.
 
-## Untuk pengunjung muda
-Taghf al-Atfal adalah puisi Tajweed pertama yang dihafal oleh sebagian besar murid sekolah Al-Qur'an.
+## For younger visitors
+Tuhfat al-Atfal is the first tajwid poem most Qur'an-school children memorise.
 

@@ -2,11 +2,10 @@
 id: person/sinnimar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sinnimar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Sinimar, struktur yang disebutkan oleh Al-Omari dalam "Masaliq Al-Absar". Dialah yang membangun [[place/al-khawarnaq|Al-Khurnaq]] dan al-Sadr oleh al-Nu'man ibn Umari al-Qais, yang menyelesaikannya dalam dua puluh tahun {cite:umari-masalik-1924 p.230}.
+Sinnimar, a builder whom al-Umari mentions in "Masalik al-Absar". He built [[place/al-khawarnaq|al-Khawarnaq]] and al-Sadir for al-Nu'man ibn Imri' al-Qays, and completed them in twenty years {cite:umari-masalik-1924 p.230}.
 
-## Katakan Cinemar
-Al-Omari menceritakan bahwa Al-Nu'man berdiri di atas bangunan dan mengaguminya. Sinmar berkata kepadanya: "Jika aku mau, aku bisa membuatnya berputar bersama matahari, dan aku akan melakukannya." Al-Nu'man memerintahkan agar bangunan itu dilempar dari atas dinding, sehingga jadi: "Dia sudah diberi hadiah oleh Sinmar." Hubungannya dengan [[person/al-numan-ibn-imri-al-qays|Al-Nu'man ibn Omari al-Qais]] Disebutkan di sumber yang sama {cite:umari-masalik-1924 p.230}.
+## The saying of Sinnimar
+al-Umari reports that al-Nu'man stood over the building and admired it. Sinnimar said to him: "If I wished, I could make it turn with the sun, I would do it." Al-Nu'man ordered him thrown from the top of its battlements, and so he became a proverb: "He was repaid the reward of Sinnimar". His relation with [[person/al-numan-ibn-imri-al-qays|al-Nu'man ibn Imri' al-Qays]] is mentioned in the same source {cite:umari-masalik-1924 p.230}.

@@ -2,12 +2,14 @@
 id: person/muhammad-ibn-nasr-al-marwazi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-nasr-al-marwazi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Abu Abdullah Muhammad ibn Nasr al-Marwazi adalah seorang ahli hukum. Ia lahir di Baghdad, dibesarkan di Nishapur, dan menetap di Samarkand. {cite:tabaqat-fuqaha-abbas-1981 p.56}
 
-Al-Shirazi mengatakan ia lahir pada tahun 202 H dan meninggal pada tahun 294 H. Ia mengubah kedua tanggal tersebut kira-kira sesuai kalender Gregorian (sekitar 818 M dan 907 M). {cite:tabaqat-fuqaha-abbas-1981 p.56}
+## Overview
+Abu Abdallah Muhammad ibn Nasr al-Marwazi, a jurist. He was born in Baghdad, raised in Nishapur, and settled in Samarqand. {cite:tabaqat-fuqaha-abbas-1981 p.56}
 
-Ia termasuk orang yang paling berpengetahuan mengenai perbedaan antara para Sahabat dan mereka yang setelahnya dalam pemerintahan. Ia menulis sebuah buku yang tidak sepakat antara Abu Hanifa Ali dan Abdullah. Abu Bakr al-Sirafi berkata: Seandainya saja ia menyusun kitab "Al-Qasamah," ia pasti termasuk yang paling berpengetahuan di antara masyarakat. {cite:tabaqat-fuqaha-abbas-1981 p.56}
+## Dates
+Al-Shirazi says that he was born in 202 AH and died in 294 AH. These have been converted approximately to the Gregorian calendar (around 818 CE and 907 CE). {cite:tabaqat-fuqaha-abbas-1981 p.56}
+
+## Learning
+He was among the most knowledgeable people about the disagreements of the Companions and those after them in the rulings. He wrote a book on the points where Abu Hanifa disagreed with Ali and with Abdallah. Abu Bakr al-Sayrafi said: "Had he written nothing but the book *al-Qasama* (On the Oath of Fifty), he would have been among the most learned of people in jurisprudence." {cite:tabaqat-fuqaha-abbas-1981 p.56}

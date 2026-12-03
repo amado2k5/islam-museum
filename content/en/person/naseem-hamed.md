@@ -2,39 +2,38 @@
 id: person/naseem-hamed
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/naseem-hamed.md}
+translators: []
 ---
 
-# Naseem Hameed
+# Naseem Hamed
 
-## Ringkasan
+## Summary
 
-Naseem Hamid, yang dikenal sebagai 'Pangeran Naseem' dan 'Naz', adalah mantan petinju profesional Inggris yang lahir di Sheffield pada 12 Februari 1974, dari ayah Yaman dan ibu Yaman, serta bertanding antara tahun 1992 dan 2002.{cite:wikipedia-naseem-hamed-en}{cite:wikipedia-naseem-hamed-ar}
-Ia memegang gelar World Boxing Organization, International Boxing Federation, dan World Boxing Council di kategori kelas bulu antara tahun 1995 dan 2000, menjadi juara linear dari tahun 1998 hingga 2001, dan mengakhiri kariernya dengan rekor 36 kemenangan (31 dengan knockout) dan satu kekalahan.{cite:wikipedia-naseem-hamed-en}
-Pada tahun 2015, ia dilantik ke International Boxing Hall of Fame, dan pada tahun 2019, majalah The Ring memberinya gelar kehormatan kelas bulu sebagai pengakuan atas dominasinya di divisi tersebut.{cite:wikipedia-naseem-hamed-ar}
+Naseem "Naz" Hamed, nicknamed Prince Naseem, was born in Sheffield on 12 February 1974 to a Yemeni father and a Yemeni mother, and competed as a professional boxer from 1992 to 2002.{cite:wikipedia-naseem-hamed-en}{cite:wikipedia-naseem-hamed-ar}
+He held the WBO, IBF and WBC featherweight titles between 1995 and 2000, reigned as lineal champion from 1998 to 2001, and finished his career with a record of 36 wins (31 by knockout) and one loss.{cite:wikipedia-naseem-hamed-en}
+In 2015 he was inducted into the International Boxing Hall of Fame, and in 2019 The Ring retroactively awarded him its featherweight title in honour of his dominance of the division.{cite:wikipedia-naseem-hamed-ar}
 
-## Kehidupan Awal dan Karier
+## Career
 
-Hamid lahir di Sheffield, Yorkshire, dan dilatih di bawah pelatih Irlandia Brendan Engle, dengan bakatnya mulai muncul sejak usia dini.{cite:wikipedia-naseem-hamed-ar}
-Ia memulai karier profesionalnya di kelas terbang pada usia delapan belas tahun pada tahun 1992, dan pada tahun 1994 memenangkan Kejuaraan Eropa di kategori Cockweight serta Kejuaraan Super Bantam International Boxing Council.{cite:wikipedia-naseem-hamed-ar}
-Pada tahun 1995, ia memenangkan gelar kelas bulu World Boxing Organization dengan menghentikan Steve Robinson di ronde kedelapan, lalu menambah gelar International Boxing pada tahun 1997 melawan Tom Johnson, dan gelar World Council pada tahun 1999 melawan Cesar Soto.{cite:wikipedia-naseem-hamed-ar}
-Pada tahun 2001, ia kehilangan rekor tak terkalahkannya dari pembalap Meksiko Marco Antonio Barrera, dan kembali setahun kemudian dalam pertarungan terakhirnya, mengalahkan juara Eropa Manuel Calvo dan memenangkan gelar kelas bulu International Boxing Organization.{cite:wikipedia-naseem-hamed-ar}
-Hamid dikenal dengan gaya tidak konvensional di dalam ring dan aksi stunt-entry-nya, kadang menginjak matras terbang atau tamparan, serta salto depan melewati tali, dengan tingkat kemenangan knockout mencapai 84 persen dari kemenangannya.{cite:wikipedia-naseem-hamed-ar}
-Jurnalis Sean Engle menulis di The Guardian bahwa Hamid, di puncak kecerdasannya, adalah bintang global dalam segala arti, dan ia diakui telah menginspirasi banyak orang Asia Inggris untuk terjun ke dunia tinju.{cite:wikipedia-naseem-hamed-ar}
-Pada tahun 2016, ESPN menempatkannya di peringkat kedua puluh dua di antara 25 petinju terbaik selama 25 tahun terakhir.{cite:wikipedia-naseem-hamed-ar}
+Hamed was born in Sheffield, Yorkshire, trained under the Irish trainer Brendan Ingle, and showed his talent from an early age.{cite:wikipedia-naseem-hamed-ar}
+He made his professional debut at flyweight at eighteen in 1992, and in 1994 won the European bantamweight title and the WBC International super-bantamweight title.{cite:wikipedia-naseem-hamed-ar}
+In 1995 he won the WBO featherweight title by stopping Steve Robinson in the eighth round, added the IBF title against Tom Johnson in 1997 and the WBC title against César Soto in 1999.{cite:wikipedia-naseem-hamed-ar}
+In 2001 he lost his undefeated record to Mexico's Marco Antonio Barrera, and returned a year later for his final bout, beating the European champion Manuel Calvo to take the IBO featherweight title.{cite:wikipedia-naseem-hamed-ar}
+He was famous for an unorthodox style, theatrical ring entrances — sometimes on a flying carpet or a raised platform — a signature front somersault over the ropes, and a knockout rate of 84 percent of his wins.{cite:wikipedia-naseem-hamed-ar}
+The Guardian's Sean Ingle wrote that at his peak Hamed was a global star in every sense, and he is credited with inspiring many British Asians to take up boxing.{cite:wikipedia-naseem-hamed-ar}
+In 2016 ESPN ranked him twenty-second among the best 25 boxers of the previous 25 years.{cite:wikipedia-naseem-hamed-ar}
 
-## Posisi dan Kritik
+## Positions and criticism
 
-Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
-Artikel berbahasa Inggris itu mengatakan bahwa Hamida adalah Muslim dan biasa mengucapkan takbir dengan lantang sebelum pertarungan, mengutip Sean Ingle yang mengatakan bahwa ia adalah "Muslim yang bangga" yang menarik banyak lapisan pekerja di Inggris, dan bahwa pertarungan terakhirnya ditonton oleh 11 juta orang di ITV.{cite:wikipedia-naseem-hamed-en}
-Artikel berbahasa Arab tidak menyebutkan agamanya di seluruh teksnya.{cite:wikipedia-naseem-hamed-ar}
-Para Wikipedian memberikan agama ini "Islam" dalam bentuk umum tanpa menyebutkan sekte.{cite:wikidata-naseem-hamed}
-Karena praktik publik dan identitas bukanlah bukti doktrin, doktrinnya tercatat dalam data museum sebagai 'tidak diketahui.'{cite:wikipedia-naseem-hamed-en}{cite:wikidata-naseem-hamed}
-Dalam hidupnya setelah sirkuit, Hamid dinyatakan bersalah pada tahun 2006 atas tuduhan mengemudi berbahaya setelah tabrakan tahun 2005 yang menyebabkan seorang pengemudi mengalami luka serius. Ia menjalani hukuman penjara selama 16 minggu dari hukuman 15 bulan dan dicabut dari Order of the British Empire (MBE).{cite:wikipedia-naseem-hamed-en}
+This section sets out different positions as reported in the sources. It is not a verdict by the museum.
+The English article states that Hamed is a Muslim and frequently recited the takbir out loud before his fights, and quotes Sean Ingle calling him "a proud Muslim" who appealed to large parts of working-class Britain; his last fight was watched by 11 million people on ITV.{cite:wikipedia-naseem-hamed-en}
+The Arabic article makes no statement of his religion anywhere in its text.{cite:wikipedia-naseem-hamed-ar}
+Wikidata gives his religion as Islam, generically, naming no school.{cite:wikidata-naseem-hamed}
+Because public practice and identity are not an attestation of a school, his school is recorded in the museum's data as unknown.{cite:wikipedia-naseem-hamed-en}{cite:wikidata-naseem-hamed}
+Away from the ring, Hamed was convicted in 2006 of dangerous driving after a 2005 collision in which another driver was seriously injured; he served 16 weeks of a 15-month sentence and was stripped of his MBE.{cite:wikipedia-naseem-hamed-en}
 
-## Referensi
+## References
 
-- Naseem Hamid — Wikipedia bahasa Inggris{cite:wikipedia-naseem-hamed-en}
-- Naseem Hamid — Wikipedia bahasa Arab{cite:wikipedia-naseem-hamed-ar}
-- Naseem Hamid — Wikidata Q1355898{cite:wikidata-naseem-hamed}
+- Naseem Hamed — English Wikipedia{cite:wikipedia-naseem-hamed-en}
+- Naseem Hamed — Arabic Wikipedia{cite:wikipedia-naseem-hamed-ar}
+- Naseem Hamed — Wikidata Q1355898{cite:wikidata-naseem-hamed}

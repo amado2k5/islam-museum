@@ -2,12 +2,11 @@
 id: person/fatima-bint-muhammad-ibn-al-munkadir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fatima-bint-muhammad-ibn-al-munkadir.md}
+translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5"]
 ---
-## Ringkasan
-Fatima bint Muhammad ibn al-Munqadir adalah seorang wanita religius dari [[place/medina|Kota]], putri Khalifah [[person/muhammad-ibn-al-munkadir|Muhammad bin al-Munqadir]] Siapa itu [[person/ibn-al-jawzi|Ibn al-Jawzi]] menempati peringkat kedua di antara perempuan religius terkenal di kota ini pada [[work/sifat-al-safwa|Karakteristik elit]]. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
+## Summary
+Fatima bint Muhammad ibn al-Munkadir was a devout woman of [[place/medina|Medina]], daughter of the Successor [[person/muhammad-ibn-al-munkadir|Muhammad ibn al-Munkadir]], whom [[person/ibn-al-jawzi|Ibn al-Jawzi]] lists second among the known devout women of Medina in [[work/sifat-al-safwa|Sifat al-Safwa]]. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
 
-## Dalam deskripsi tentang Safavid
-Disebutkan dari Ibrahim bin Muslim Al-Qurashi bahwa ia menghabiskan hari-harinya berpuasa, dan ketika malam tiba, ia berseru dengan suara sedih: Malam telah tenang, kegelapan telah menyatu, dan setiap kekasih telah pergi kepada kekasihnya—memohon kepada Tuhan dalam kesendiriannya agar membebaskannya dari api. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
-Editor mencatat bahwa Al-Bayhaqi menyebutkannya dalam *Sha'ab al-Iman*. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
+## In Sifat al-Safwa
+He reports from Ibrahim ibn Muslim al-Qurashi that she spent her days fasting, and when night fell she called out in a mournful voice: the night has stilled, darkness has mingled, every lover has gone to his beloved — asking God in her solitude to free her from the Fire. {cite:sifat-al-safwa-tartusi-2012 p.370-371}
+The editor notes that al-Bayhaqi mentions her in *Shu'ab al-Iman*. {cite:sifat-al-safwa-tartusi-2012 p.370-371}

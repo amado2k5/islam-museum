@@ -2,24 +2,19 @@
 id: person/al-qasim-ibn-muhammad
 lang: fr
 source_lang: en
-translation_of: ar@cb15edb88b53f0e72f90675e11b81a398303a6f6
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-11
-  source: content/en/person/al-qasim-ibn-muhammad.md and localized fields from data/person/al-qasim-ibn-muhammad.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-qasim-ibn-muhammad.md}
 ---
 
 ## Résumé
-Al-Qasim était l'aîné des fils du Prophète par [[person/khadija|Khadija bint Khuwaylid]], et celui par qui le Prophète a été donné la kunya Abu al-Qasim. Il est mort jeune à La Mecque, et aucun des fils du Prophète par son vivant {cite:mubarakpuri-raheeq p.473}.
+Le fils aîné du Prophète de [[person/khadija|Khadijah bint Khuwaylid]]; de son côté, il était connu sous le nom d'Abu al-Qasim, et il mourut jeune à La Mecque, aucun de ses fils ne survécut. {cite:mubarakpuri-raheeq ص473}.
 
-## Son récit
-Le Prophète avait des fils et des filles de Khadija. Aucun des fils n'a vécu, et l'aîné était al-Qasim, par qui le Prophète a été donné sa kunya {cite:mubarakpuri-raheeq p.473; zad-al-maad}. Il est né à La Mecque avant la prophétie, selon le récit en vigueur, et mourut jeune {cite:zad-al-maad}.
+## Expérience
+Le Prophète eut des fils et des filles de Khadijah, mais aucun ne survécut ; l'aîné fut al-Qasim, qui hérita du Prophète {cite:mubarakpuri-raheeq ص473؛ zad-al-maad}. Sa naissance à La Mecque avant de devenir prophète était largement connue, et il mourut jeune {cite:zad-al-maad}.
 
 ## Pour les jeunes visiteurs
-Le premier fils du Prophète a été nommé al-Qasim, et le Prophète est venu à être appelé "Abu al-Qasim" à cause de lui. Mais le garçon est mort jeune à La Mecque.
+Le premier fils du Prophète s'appelait Al-Qasim, avec le titre « Abu Al-Qasim », mais il mourut jeune à La Mecque.
 
-## Dans le chapitre sur le mariage avec Khadija (Le Nectar scellé, p.61)
-Le Nectar scellé note, dans son chapitre sur le mariage, que tous les enfants du Prophète par Khadija lui sont nés sauf Ibrahim. Elle l'a d'abord porté al-Qasim, par qui il a été donné sa kunya, et tous ses fils sont morts dans l'enfance {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}.
+
+## Chapitre sur le mariage avec Khadijah (Al-Raheeq Al-Makhtum, p. 61)
+Le nectar scellé dans le chapitre sur le mariage mentionne que tous les enfants du Prophète de [[person/khadija|Khadija]] sauf Ibrahim, et le fait qu'il donna naissance d'abord à Al-Qasim, qui devint son surnom, et que tous ses fils moururent dans leur enfance {cite:mubarakpuri-raheeq p.61} {cite:ibn-hisham-sira 1/190-191} {cite:fath-al-bari 7/507}.

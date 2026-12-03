@@ -2,18 +2,23 @@
 id: concept/sabil
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/sabil.md}
+translators: ["Claude Code (OCR-harvest worker H), translation"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker H)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/haddad-asbila-makka-madina-2004, pp. 7-10, 49-52"
 ---
-## Ringkasan
-Count [[person/muhammad-hamza-ismail-al-haddad|Berkabung]] Abil adalah cabang penting dari arsitektur sipil dalam arsitektur Islam, diklasifikasikan dalam apa yang mereka sebut 'bangunan atau fasilitas amal.' {cite:haddad-asbila-makka-madina-2004 p.7}
+## Overview
+[[person/muhammad-hamza-ismail-al-haddad|Al-Haddad]] counts sabils an important branch of civil building in Islamic architecture, falling under what he calls "charitable buildings or foundations". {cite:haddad-asbila-makka-madina-2004 p.7}
 
-## Pengucapan dan asal-usulnya
-Ada perbedaan pendapat tentang asal-usul kata-kata tersebut: beberapa peneliti melihatnya sebagai 'aliran air' yang berarti air mengalir deras, dan 'mata air hujan' berarti hujan, sementara yang lain melihatnya sebagai 'anak jalan', yang berarti pengembara di jalan. {cite:haddad-asbila-makka-madina-2004 p.7} Penulis percaya bahwa istilah 'sabil' tidak khusus untuk bangunan minum pada Abad Pertengahan, melainkan merupakan istilah teknis untuk banyak bangunan yang berdiri sebagai sabil bagi Tuhan: air mancur, kolam air ternak, air mancur untuk anak yatim pengajaran, air mancur untuk orang asing, pabrik, bahkan Al-Quran, peti mati, dan kincir air. {cite:haddad-asbila-makka-madina-2004 p.7} {cite:haddad-asbila-makka-madina-2004 p.8} Kemudian istilah ini hanya melekat pada struktur air sampai mendominasi segalanya, terutama selama era Mamluk. Dilaporkan dari Al-Fasi bahwa Mekah memiliki banyak sumber air yang disebut 'Sabil,' dan popularitasnya di kalangan masyarakat bahkan lebih besar sebagai 'Sabil.' {cite:haddad-asbila-makka-madina-2004 p.8}
+## The word and its derivation
+The derivation is disputed: some take it from asbala al-ma', to pour water, and asbala al-matar, of rain falling; others from ibn al-sabil, the traveller on the road. {cite:haddad-asbila-makka-madina-2004 p.7} The author holds that in the Middle Ages sabil did not mean only a drinking building but was a term for many buildings endowed "in the way of God": water sabils, troughs for animals, sabil schools for orphans, sabil khans for strangers, sabil mills, and even endowed Qur'an copies, biers and waterwheels. {cite:haddad-asbila-makka-madina-2004 p.7} {cite:haddad-asbila-makka-madina-2004 p.8} The word then clung to water buildings alone until it prevailed over other terms, especially in the Mamluk period; he quotes al-Fasi that Mecca had many siqayas called subul, better known among people as sabil. {cite:haddad-asbila-makka-madina-2004 p.8}
 
-## Nama dan Sinonim
-Bangunan-bangunan ini dikenal sebagai 'saqayat' pada lima abad pertama, kemudian menjadi terkenal sebagai 'asbila' sejak akhir abad kelima AH di Levant, Mesir, dan Semenanjung Arab. Nama 'saqaya' tetap ada di Barat Islam, dan sinonim seperti 'al-Muhsin' muncul di Yaman serta dikenal di Levant, Hejaz, dan Mesir. {cite:haddad-asbila-makka-madina-2004 p.9} Dalam terminologi Persia, sabil dikenal sebagai saqqakhana dan penulisnya sebagai perpustakaan. {cite:haddad-asbila-makka-madina-2004 p.7} {cite:haddad-asbila-makka-madina-2004 p.8}
+## Names and synonyms
+They were called siqayas in the first five centuries, then widely sabils from the late fifth century AH in Syria, Egypt and Arabia, while the Islamic West kept siqaya; synonyms appeared such as muhsina in Yemen and ma'ruf in Syria, the Hijaz and Egypt. {cite:haddad-asbila-makka-madina-2004 p.9} In Persian usage the sabil is the saqqakhana and the school the kitabkhana. {cite:haddad-asbila-makka-madina-2004 p.7} {cite:haddad-asbila-makka-madina-2004 p.8}
 
-## Merawatnya
-Air mancur ini mendapat perhatian cermat dalam memilih lokasi, arsitektur, dan dekorasinya, serta dalam banyak dana abadi yang didedikasikan untuk manfaat berkelanjutan mereka. {cite:haddad-asbila-makka-madina-2004 p.9} Mereka mengambil air dari sumur, kolam, dan mata air, atau dari hujan dan banjir melalui saluran tertutup atau terumbu yang cekung di dinding. Beberapa dilengkapi dengan satu atau dua penampungan air, dan kamarnya berbentuk persegi panjang atau persegi, dengan satu atau lebih baskom batu atau marmer di lantainya. {cite:haddad-asbila-makka-madina-2004 p.49} {cite:haddad-asbila-makka-madina-2004 p.50} Penulis percaya bahwa aliran air Hijaz tidak banyak berbeda dari yang di Mesir dan Levant pada era Mamluk dan Ottoman, dengan ciri khas lokal, dan bahwa Ottoman menambahkan 'Jashmah' (Hanafiya) untuk minum dan berwudhu. {cite:haddad-asbila-makka-madina-2004 p.49} {cite:haddad-asbila-makka-madina-2004 p.51} Lihat juga [[concept/sabil-kuttab|Jalan dan Buku]] Di Kairo.
+## Care and construction
+Sabils received great care in their siting, building and decoration, and in the many endowments that kept them working. {cite:haddad-asbila-makka-madina-2004 p.9} They drew water from wells, pools and springs or from rain and floods through well-built channels or pipes hidden in walls; some had one or two cisterns; their rooms were rectangular or square with one or more windows over basins of stone or marble. {cite:haddad-asbila-makka-madina-2004 p.49} {cite:haddad-asbila-makka-madina-2004 p.50} The author finds the Hijazi sabils close to those of Mamluk and Ottoman Egypt and Syria, with local traits, and notes the Ottoman addition of the çeşme (tap fountain) for drinking and ablution. {cite:haddad-asbila-makka-madina-2004 p.49} {cite:haddad-asbila-makka-madina-2004 p.51} See also the Cairene [[concept/sabil-kuttab|sabil-kuttab]].

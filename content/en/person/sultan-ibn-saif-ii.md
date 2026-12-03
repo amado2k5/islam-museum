@@ -2,14 +2,13 @@
 id: person/sultan-ibn-saif-ii
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sultan-ibn-saif-ii.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Sultan II bin Saif bin Sultan bin Saif bin Malik Al-Ya'rubi adalah Imam Kelima di antara Imam Yakobit di Oman. Al-Zarkali menyebutkan bahwa ia meninggal pada tahun 1131 H, 1719 M, dan tidak ada tahun kelahiran {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.
+Sultan II ibn Saif ibn Sultan ibn Saif ibn Malik al-Ya'rubi was the fifth of the Ya'rubid Ibadi imams of Oman. Al-Zirikli gives his death as 1131 AH, 1719 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.
 
-## Negaranya
-Ia diberikan sumpah setia di Rustaq setelah kematian ayahnya pada tahun 1123 H, dan otoritasnya semakin besar; ia bertempur di darat dan laut {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}. Perang pecah antara dia dan Persia, di mana dia menang, dan dia merebut Bahrain serta Lak (seperti yang umum dikenal) dan Hormuz {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.
+## His imamate
+He was given the pledge of allegiance at al-Rustaq after the death of his father, in 1123 AH, and his authority grew; he fought on land and at sea {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}. Wars broke out between him and the Persians, in which he prevailed, and he took Bahrain, Lak (as printed) and Hormuz {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.
 
-## Benteng Keteguhan dan Kematiannya
-Ia membangun Benteng Al-Hazm dan pindah ke sana; hari-harinya damai dan ia tinggal di sana hingga wafat di Benteng Al-Hazm {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.
+## The fort of al-Hazm and his death
+He built the fort of al-Hazm and moved to it; his days were peaceful and he remained there until he died in the fort of al-Hazm {cite:alam-zirikli-dar-al-ilm-2002 vol. 3 p. 110}.

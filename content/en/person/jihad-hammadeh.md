@@ -2,35 +2,30 @@
 id: person/jihad-hammadeh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jihad-hammadeh.md}
+translators: []
 ---
-## Ringkasan
-Jihad Hassan Hamada adalah seorang sheikh Brasil keturunan Arab, lahir di Suriah, yang berimigrasi saat kecil ke Brasil. Ia belajar selama sebelas tahun di Universitas Islam di Madinah; ia telah bekerja dalam bidang dakwah di Brasil selama beberapa dekade dan menjabat sebagai penasihat agama untuk Asosiasi Ahli Hukum Islam serta wakil presiden Persatuan Nasional Institusi Islam. {cite:muslim500-jihad-hammadeh} {cite:museudapessoa-jihad-hammadeh}
+## Summary
+Jihad Hassan Hammadeh is a Brazil-based sheikh of Arab origin, born in Syria and brought to Brazil as a child, who studied eleven years at the Islamic University of Madinah; active in Brazilian da'wah for decades, he is religious adviser to the National Association of Islamic Jurists and vice-president of the national union of Islamic entities. {cite:muslim500-jihad-hammadeh} {cite:museudapessoa-jihad-hammadeh}
 
-## Asal dan Migrasi
-Ia lahir di Suriah dan berimigrasi bersama keluarganya saat kecil ke Brasil, sehingga keluarganya menetap di São Bernardo do Campo, di mana ayahnya bekerja sebagai pedagang keliling. Sejak remaja, ia mengikuti aturan Islam dan mencari dasar-dasarnya, hingga seseorang yang terhubung dengan Universitas Islam di Madinah mengundangnya dengan beasiswa untuk mempelajari ilmu Islam. Ia menghabiskan sebelas tahun di sana mempelajari Al-Qur'an, Syariah, dan warisan. {cite:museudapessoa-jihad-hammadeh}
+## Upbringing and migration
+Born in Syria, he migrated with his family to Brazil as a child, settling in São Bernardo do Campo where his father worked as an itinerant peddler. Observant of Islamic law since adolescence and seeking its foundations, he was invited by a figure connected to the Islamic University of Madinah to study theology on scholarship, spending eleven years there on Qur'an, sharia and the tradition. {cite:museudapessoa-jihad-hammadeh}
 
-## Pengembalian dan Undangan
-Ia kembali ke Brasil sebagai sheikh dan mendedikasikan hidupnya untuk melayani komunitas Muslim: ia memimpin dua institusi Islam, menjabat sebagai wakil presiden Persatuan Nasional Lembaga Islam (União Nacional das Entidades Islâmicas), penasihat agama untuk Asosiasi Ahli Hukum Islam (ANAJI), dan menjabat sebagai wakil presiden Liga Pemuda Dunia Muslim (WAMY) di Amerika Latin selama tujuh belas tahun. {cite:muslim500-jihad-hammadeh} {cite:museudapessoa-jihad-hammadeh}
+## Return and da'wah
+He returned to Brazil a sheikh and gave his life to the Muslim community: he presides over two Islamic institutions, is vice-president of the União Nacional das Entidades Islâmicas, religious adviser to ANAJI ⁦(the National Association of Islamic Jurists)⁩, and served seventeen years as WAMY's vice-president for Latin America. {cite:muslim500-jihad-hammadeh} {cite:museudapessoa-jihad-hammadeh}
 
-## Studi lain
-Selain ilmu agama kota, ia meraih gelar sarjana sejarah dan gelar magister komunikasi sosial dari Universitas Metodista di São Paulo, dengan spesialisasi pencegahan dan pengobatan kecanduan, menggabungkan pendidikan agama dengan alat ilmu sosial modern. {cite:muslim500-jihad-hammadeh} {cite:museudapessoa-jihad-hammadeh}
+## Further studies
+Beyond his Madinah theology, he holds a bachelor's in history and a master's in social communication from the Universidade Metodista in São Paulo, plus specialisation in addiction prevention and treatment — joining religious formation to the tools of modern social science. {cite:muslim500-jihad-hammadeh} {cite:museudapessoa-jihad-hammadeh}
 
-## Media dan Masyarakat
-Ia secara rutin tampil di televisi nasional Brasil dan media membicarakan Islam, menjadi konsultan dalam dua serial TV Brasil tentang Muslim dan negara mereka, bekerja sebagai penerjemah di komunitas olahraga, dan pernah memberikan kuliah tentang memerangi stereotip tentang Arab dan Muslim. {cite:muslim500-jihad-hammadeh} {cite:museudapessoa-jihad-hammadeh}
+## Media and society
+He appears regularly on Brazilian national television and media speaking about Islam, worked as consultant for two Brazilian soap operas on Muslim themes, once served as a football interpreter, and lectures against stereotypes of Arabs and Muslims. {cite:muslim500-jihad-hammadeh} {cite:museudapessoa-jihad-hammadeh}
 
-## Institusi
-Ia memimpin 'Instituto Cinco Pilares' dan 'Arab-Latin Center for Culture and Strategic Studies' (CALCEE), bersamaan dengan kepemimpinannya di Union of Islamic Institutions, mengubah seruannya menjadi jaringan institusi yang melayani Muslim Amerika Latin dalam pendidikan, media, dan representasi. {cite:museudapessoa-jihad-hammadeh}
+## The institutions
+He presides over the Instituto Cinco Pilares and the CALCEE ⁦(Latin Arab Centre for Culture and Strategic Studies)⁩, alongside his leadership in the union of Islamic entities, so that his da'wah becomes a network of institutions serving Latin America's Muslims in education, media and representation. {cite:museudapessoa-jihad-hammadeh}
 
 ## Legacy
-Jalannya dibaca sebagai penghubung antara dua dunia: seorang migran Arab yang kembali dari kota dengan pendidikan yang sah, melayani komunitas Brasil dari berbagai asal Portugis, dan menghubungkan institusi Amerika Latin dengan pusat-pusat dakwah di dunia Islam; Muslim mengklasifikasikannya di antara lima ratus 'pengkhotbah dan pembimbing spiritual.' {cite:muslim500-jihad-hammadeh}
-## Muslim Brasil
-Brasil adalah rumah bagi komunitas Muslim kecil yang berasal dari Arab, Afrika, dan Brasil. Hamada telah bekerja di sana sejak tahun 1980-an sebagai pengkhotbah, guru, dan perwakilan institusi Islam nasional, menyaksikan jalannya dalam mengkonsolidasikan Islam institusional di Amerika Selatan dalam satu generasi. {cite:muslim500-jihad-hammadeh} {cite:museudapessoa-jihad-hammadeh}
+His path reads as a bridge between worlds: an Arab migrant who returned from Madinah with religious formation to serve a Brazilian congregation of many origins in Portuguese, tying Latin America's Islamic institutions to the centres of da'wah in the Muslim world; The Muslim 500 files him among Preachers & Spiritual Guides. {cite:muslim500-jihad-hammadeh}
+## The Muslims of Brazil
+Brazil hosts a small Muslim community of Arab, African and convert Brazilian origins, which Hammadeh has served since the 1980s as preacher, teacher and representative of national Islamic institutions; his path witnesses the establishment of institutional Islam in South America within a single generation. {cite:muslim500-jihad-hammadeh} {cite:museudapessoa-jihad-hammadeh}
 
-## Gambar Muslim Brasil
-Ia mendedikasikan sebagian pekerjaannya untuk memperbaiki stereotip tentang Arab dan Muslim di media Brasil, berkonsultasi dengan produser televisi dalam drama, dan tampil di program nasional yang menjelaskan Islam dalam bahasa Portugis, mewakili wajah publik komunitas di hadapan masyarakat yang lebih luas. {cite:muslim500-jihad-hammadeh}
-## Kota Bendera menuju São Paulo
-Bukunya merangkum kisah Islam Amerika Latin: seorang anak Suriah yang bermigrasi ke pinggiran São Paulo, kembali dari Madinah sebagai ulama agama, membangun satu generasi institusi di Brasil—masjid, asosiasi, dan institut—serta menjadikan bahasa Portugis sebagai bahasa misinya. {cite:museudapessoa-jihad-hammadeh}
-## Empat dekade advokasi
-Berkasnya mengukur dampaknya sebagai "salah satu misionaris terlama di Brasil," karena ia menyaksikan dan berpartisipasi dalam pertumbuhan komunitas Muslim Brasil dari kelompok kecil hingga institusi nasional, dan dari tokoh tak dikenal menjadi sheikh yang dikonsultasikan oleh televisi nasional mengenai urusan dunia Islam dan Arab. {cite:muslim500-jihad-hammadeh}
+## The image of the Brazilian Muslim
+He devotes part of his work to correcting stereotypes of Arabs and Muslims in Brazilian media — television producers consult him for drama productions and he appears on national programmes explaining Islam in Portuguese — making him a public face of the community before the wider society. {cite:muslim500-jihad-hammadeh}

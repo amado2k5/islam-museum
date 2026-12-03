@@ -2,14 +2,13 @@
 id: concept/asal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asal.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam kamus, madu adalah air liur, yang diciptakan oleh Tuhan sebagai obat bagi manusia; orang Arab menggunakan kata itu untuk apa pun yang mereka anggap manis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
+## Summary
+In the lexicon, asal is the saliva of the bee, which God made a healing for people; the Arabs use the word for anything found sweet {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
 
-## Madu sebagai obat
-Penggunaan madu sebagai obat metaforis, dan kebanyakan ulama membaca ayat Al-Quran sebagai mengatakan bahwa madu mengandung penyembuhan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603}.
+## Honey as medicine
+Using honey as medicine is permitted, and most scholars read the Qur'anic verse as saying that honey contains healing {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603}.
 
-## Zakat pada Madu
-Hanafi dan Hanbal percaya bahwa madu berhak atas sepersepuluh dari persepuluhan; sedangkan untuk Hanafi, lebah diwajibkan berada di tanah persepuluhan {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11604}. Umat Malik dan Shafi'i menganggap madu tidak tunduk pada zakat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}. Hanbal dan Zahrayun menetapkan ambang batas sepuluh perbedaan; Abu Hanifa meminta sepuluh dari jumlah berapa pun {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}.
+## Zakat on honey
+The Hanafis and Hanbalis hold that a tenth is due on honey; the Hanafis require that the bees be on tithe land {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11603} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11604}. The Malikis and Shafi'is hold that honey carries no zakat {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}. The Hanbalis and al-Zuhri set its threshold at ten faraq; Abu Hanifa requires a tenth on any amount {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11605}.

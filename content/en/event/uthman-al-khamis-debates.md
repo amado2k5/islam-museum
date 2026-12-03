@@ -2,18 +2,17 @@
 id: event/uthman-al-khamis-debates
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/uthman-al-khamis-debates.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Debat Uthman Al-Khamis yang menyiarkan televisi dan mencetak tentang Imamat, Para Sahabat, dan Hadis. {cite:youtube-sunni-jewish-debate}
+## Summary
+Uthman al-Khamis's televised and printed debates on the Imamate, the Companions and hadith. {cite:youtube-sunni-jewish-debate}
 
-## Dampak
-Format debat modern di dalam negeri: sebuah platform, merekam, dan membongkar sebuah buku kecil, diikuti dengan tanggapan tertulis bersama.
+## Impact
+The modern intra-ummah debate form: platform, recording, booklet transcript, then exchanged written replies.
 
 ## The exchange — what each side said
-- **Al-Khamis**: Ia mendasarkan metodologinya pada verifikasi sumber — teks demi teks dari Sahih dan Musnad terlebih dahulu — prinsip yang dinyatakan: Narasi Imamate hanya diterima sebagai apa yang dibuktikan oleh orang-orang rantai transmisi, dan ia membela keadilan Para Sahabat sebagai landasan transmisi nubuat.
-- **Para lawan bicara Syiahnya (di televisi dan platform)**: Mereka memprotes Ghadir, Al-Thaqalayn, dan sikap sejarah, dan bahwa transmisi Sunni itu sendiri membawa esensi Imamat.
-- **Al-Khamis (Al-Rad)**: Perbedaan antara kebajikan tetap dan putusan tertentu: Teks yang disepakati menetapkan kebajikan tetapi tidak menetapkan ketidaksalahan atau eksplisit politik; sumber lawan-lawannya mengenai rantai klaim mereka menurut para imam hadits.
-- **Para lawan bicara (tanggapan)**: Mereka bersikeras bahwa menggabungkan teks-teks memerlukan Imamat, dan menyampaikan interpretasi Saqifa dan Mawaqif.
-- **Bab**: Pertemuannya dipublikasikan dalam buku "debat" yang tersebar luas di seluruh dunia Arab, menjadi referensi bagi pembicara Sunni mengenai isu ini. {cite:youtube-sunni-jewish-debate}
+- **Al-Khamis**: built his method on source verification — text by text from the Sahihs and Musnads first — his stated rule: no imamate report is accepted except by what the hadith critics authenticate; and he defended Companion uprightness as the foundation stone of prophetic transmission.
+- **His Shia interlocutors (on television and platforms)**: argued from Ghadir, Thaqalayn and recorded history, holding the Sunni corpus itself carries the material of imamate.
+- **Al-Khamis (rebuttal)**: distinguished an established merit from an assigned office: the agreed texts prove excellence, not infallibility or political designation; and he asked his opponents for the standing of their claims' chains before the hadith imams.
+- **The interlocutors (rebuttal)**: held that the texts joined together entail the imamate, presenting the readings of the Saqifa and the recorded stances.
+- **The verdict**: his encounters were printed as widely circulated 'debate' booklets across the Arab world — the Sunni speakers' reference on the question. {cite:youtube-sunni-jewish-debate}

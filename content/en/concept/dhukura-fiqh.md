@@ -2,17 +2,16 @@
 id: concept/dhukura-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dhukura-fiqh.md}
+translators: []
 ---
-## Ringkasan
-Maskulinitas adalah kebalikan dari feminitas, dan para ahli hukum memperlakukannya sebagai kasus dalam beberapa putusan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474}
-Malik mengharuskan ini untuk doa, dan mayoritas melarang perempuan memimpin pria; Hanbal dan lainnya mengizinkan perempuan memimpin perempuan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475}
-Maskulinitas adalah persyaratan wajib untuk doa Jumat dan Perang Suci, sehingga baik perempuan maupun orang biseksual dengan gender yang tidak pasti tidak berada. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}
+## Summary
+Maleness is the opposite of femaleness, and the jurists treat it as a condition in several rulings. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474}
+The Malikis require it for leading prayer, and the majority bar a woman from leading men; the Hanbalis and others allow a woman to lead women. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8474} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475}
+Maleness is a required condition for the obligation of Friday prayer and of holy war, so neither a woman nor an intersex person of uncertain sex is bound. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}
 
-## Pemerintahan
-Para ahli hukum sepakat bahwa maskulinitas adalah syarat bagi Imamat tertinggi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
-Mayoritas mengharuskan hakim laki-laki, sementara Hanafi mengizinkan perempuan memutuskan kasus tanpa hukuman berat. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
+## Governance
+The jurists agree that maleness is a condition for the supreme imamate. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
+The majority require a male judge, while the Hanafis allow a woman to judge in cases without hadd penalties. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8477}
 
-## Pernikahan
-Mayoritas mengharuskan wali laki-laki, sehingga perempuan tidak diizinkan menikah sendiri, sedangkan hukum Hanafi mengizinkan perempuan dewasa menikah sendiri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}
+## Marriage
+The majority require a male guardian, so a woman may not contract her own marriage, while the Hanafis allow a mature woman to contract her own marriage. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8475} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8476}

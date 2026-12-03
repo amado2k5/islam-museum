@@ -2,11 +2,10 @@
 id: concept/zij-sabi-rising-time-of-a-degree-from-the-cusps
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-rising-time-of-a-degree-from-the-cusps.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Jam Kerja dan Jam Musiman yang Sama
-Jam derajat dari tepi ditentukan dengan mengambil jarak dua derajat dari tengah langit atau dasar pada jam musiman, lalu menghitung selisih antara kenaikannya pada bola lurus dan ketinggiannya di iklim. Perbedaan ini dibagi enam dan dikalikan dengan jam jarak dari tepi, sehingga memberikan interval antara dua derajat tersebut. {cite:zij-sabi-nallino-byblion pp.203-204}
+## Equal hours and seasonal hours
+The hours of a degree from a cusp are found by taking its distance from the midheaven or the nadir in seasonal hours, then finding the difference between its rising on the straight sphere and its rising in the clime. The difference is divided by six and multiplied by the hours of the distance from the cusp, which gives the interval between the two degrees. {cite:zij-sabi-nallino-byblion pp.203-204}
 
-## Aturan Enam
-Teks menyatakan bahwa kuota satu jam adalah keenam, yang dikalikan dengan jarak jam dari tepi. Aturan enam berlaku untuk jam musiman di antara tepi. {cite:zij-sabi-nallino-byblion p.204}
+## The rule of six
+The text states that the share of one hour is its sixth, which is multiplied by the hours of the distance from the cusp. It applies the rule of six to the seasonal hours between the cusps. {cite:zij-sabi-nallino-byblion p.204}

@@ -2,15 +2,14 @@
 id: event/mushayil-revolt
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mushayil-revolt.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhuri menceritakan bahwa rakyat Armenia memberontak melawan pemerintahan tersebut [[person/hasan-ibn-qahtaba|Al-Hasan bin Qahtaba Al-]], dan pemimpinnya adalah [[person/mushayil-al-armani|Michel Armenia]]. {cite:futuh-buldan-maarif-1407 p.295}
+Al-Baladhuri relates that the people of Armenia rebelled in the governorship of [[person/hasan-ibn-qahtaba|al-Hasan ibn Qahtaba al-Ta'i]], and their leader was [[person/mushayil-al-armani|Mushayil the Armenian]]. {cite:futuh-buldan-maarif-1407 p.295}
 
-## Acara
-Hal ini terjadi setelah pemecatan Ibn al-Sayyid dan Bakr ibn Muslim al-Aqili. [[person/al-mansur|Al, Mansur]] Ia mengirim bala bantuan di bawah komando Amir ibn Ismail. Al-Hasan bertemu Michel dalam pertempuran, tewas, dan legiunnya bubar, serta urusan diatur untuk Al-Hasan. {cite:futuh-buldan-maarif-1407 p.295}
+## The event
+This came after the removal of Ibn Usayd and Bakkar ibn Muslim al-Uqayli. [[person/al-mansur|Al-Mansur]] sent reinforcements under Amir ibn Isma'il. Al-Hasan met Mushayil in battle, and he was killed and his gatherings scattered, and affairs were set in order for al-Hasan. {cite:futuh-buldan-maarif-1407 p.295}
 
-Al-Baldhouri mengatakan bahwa Sungai Al-Hassan di Al-Bilaqan, taman Al-Hassan di Barda'a, dan properti yang dikenal sebagai Al-Hassaniya dinamai menurut Al-Hasan. {cite:futuh-buldan-maarif-1407 p.295}
+Al-Baladhuri says that the Nahr al-Hasan at al-Baylaqan, the Bagh al-Hasan at Barda'a, and the estates known as al-Hasaniyya were named after al-Hasan. {cite:futuh-buldan-maarif-1407 p.295}
 
-Sejarah terjadi pada masa kekhalifahan Al-Mansur; ini adalah perkiraan turunan yang memerlukan sumber tambahan.
+The date falls in the caliphate of al-Mansur; it is a derived estimate and needs an additional source.

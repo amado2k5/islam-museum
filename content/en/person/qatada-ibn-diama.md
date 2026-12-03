@@ -2,17 +2,16 @@
 id: person/qatada-ibn-diama
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qatada-ibn-diama.md}
+translators: []
 ---
-## Ringkasan
-Qatadah ibn Da'ama al-Sudusi al-Basri, sang imam, ulama hadis Abu al-Khattab, menceritakan dari Anas ibn Malik, Sa'id ibn al-Musayyib, Mu'adha, Abu al-Tufayl, dan Khalq, serta dari beliau Ma'mar, Ibn Abi 'Uruba, Shayban, Shu'bah, Aban ibn Yazid, Abu 'Awanah, Hammad ibn Salamah, dan bangsa-bangsa lain. Mu'ammar berkata bahwa Qatadah tinggal bersama Sa'id ibn al-Musayyib selama delapan hari, dan ia berkata kepadanya, 'Saya belum pernah melihat orang Irak yang lebih hafal daripada Qatadah.' Ibn al-Mahdi berkata, 'Qatadah memiliki hafalan lebih banyak daripada lima puluh seperti Hamid.' {cite:tazkirat-al-huffaz j.1 p.119-120}
+## In brief
+Qatada b. Di'ama al-Sadusi of Basra, the imam and memoriser Abu al-Khattab; he narrated from Anas b. Malik, Sa'id b. al-Musayyab, Mu'adha, Abu al-Tufayl, and others, while Ma'mar, Ibn Abi Uruba, Shayban, Shu'ba, Aban b. Yazid, Abu Awana, Hammad b. Salama, and hosts besides narrated from him. Ma'mar says Qatada stayed with Sa'id b. al-Musayyab eight days and Sa'id told him "I have never seen an Iraqi with a better memory than Qatada", and Ibn al-Mahdi said "Qatada memorises better than fifty men like Humayd". {cite:tazkirat-al-huffaz j.1 p.119-120}
 
-## Hafalan dan interpretasinya
-Qatadah berkata, "Aku tidak pernah menyuruh seorang ulama hadis untuk mengulanginya melawanku, dan telingaku tidak pernah mendengar apa pun kecuali bahwa hatiku telah membangunkannya." Ibn Sirin berkata, "Qatadah adalah orang yang paling dihafal," dan Ahmad ibn Hanbal berkata, "Qatadah lebih berpengetahuan dalam penafsiran dan perbedaan ilmu," menggambarkannya sebagai ahli menghafal dan memahami, lalu menjelaskan lebih lanjut tentang dia, "Sedikit yang menemukannya sebelum dia." Sufyan al-Thawri berkata, "Andai saja ada seseorang seperti Qatadah di dunia ini." Abu Amr ibn Al-Alaa berkata, "Qatadah adalah salah satu orang yang paling cocok." Dia sangat bersemangat dalam hal rekayasa dan hafalannya, dan merupakan ahli dalam bahasa Arab, bahasa, sejarah Arab, dan garis keturunan. {cite:tazkirat-al-huffaz j.1 p.120}
+## His memory and exegesis
+Qatada said "I never asked a narrator to repeat, and my ears never heard a thing without my heart grasping it", Ibn Sirin called him "the best memoriser of people", Ahmad b. Hanbal called him "most knowing in exegesis and in the scholars' disagreements", praised his memory and understanding at length and said "you will hardly find his like", Sufyan al-Thawri wished "would that there were in the world the like of Qatada", and Abu Amr b. al-Ala' called him among the most learned in genealogy. Despite his memory he was known for tadlis, and he was a chief in Arabic, philology, the battle-days of the Arabs, and genealogy. {cite:tazkirat-al-huffaz j.1 p.120}
 
-## Kematiannya
-Ia meninggal di Wasit akibat wabah pada tahun seratus delapan belas, dan dikatakan pada tahun seratus tujuh belas, dan usianya lima puluh tujuh tahun. {cite:tazkirat-al-huffaz j.1 p.120}
+## His death
+He died at Wasit in the plague of 118 AH — also said 117 — at fifty-seven years of age. {cite:tazkirat-al-huffaz j.1 p.120}
 
-## Tafsir beliau dalam Jami' al-Bayan oleh al-Tabari
-Ahmed Khaled Babiker mengutip Fouad Sezgin bahwa [[person/al-tabari|al-Tabari]] Ia menggunakan tafsir Qatadah ibn Da'ma al-Sudusi di lebih dari tiga ribu tempat, dengan narasi: "Bishr ibn Mu'adh menceritakan kepada kami, beliau berkata: Yazid ibn Zuray' menceritakan kepada kami, dari Sa'id, dari Qatadah." {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49} Dalam catatan pinggirnya tentang 'Ghayat al-Nihaya,' ia menyebutkan bahwa Abu al-Khattab al-Basri, penafsir buta, salah satu ulama terkemuka dalam surat-surat Al-Qur'an, menceritakan pembacaan dari [[person/abu-al-aliya-al-riyahi|Abi Al-Aliya]]; dan tahun kematian dalam catatan pinggir seperti yang dibaca oleh OCR (110 AH) bertentangan dengan apa yang tercantum dalam 'Tadhkirat al-Huffaz' (117 atau 118 AH) sehingga tidak diterima. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49}
+## His commentary in al-Tabari's Jami' al-Bayan
+Ahmad Khalid Babakr cites Fuat Sezgin that [[person/al-tabari|al-Tabari]] used Qatada ibn Di'ama al-Sadusi's commentary in more than three thousand places, by the chain "Bishr ibn Mu'adh told us: Yazid ibn Zuray' told us, from Sa'id, from Qatada". {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49} His footnote, from Ghayat al-Nihaya, calls him Abu al-Khattab of Basra, the blind exegete, one of the imams in the readings of the Qur'an, who transmitted the reading from [[person/abu-al-aliya-al-riyahi|Abu al-Aliya]]; the death year in that footnote as the OCR reads it (110 AH) differs from Tadhkirat al-Huffaz (117 or 118 AH) and is not used. {cite:qiraat-inda-al-tabari-thesis-umm-al-qura p.49}

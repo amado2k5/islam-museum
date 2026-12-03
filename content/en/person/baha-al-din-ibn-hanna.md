@@ -2,11 +2,10 @@
 id: person/baha-al-din-ibn-hanna
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/baha-al-din-ibn-hanna.md}
+translators: []
 ---
-## Ringkasan
-Baha' al-Din ibn Hanna, wazir yang unik; di antara tokoh-tokoh besar era itu dalam tekad, pemerintahan, martabat, dan memikul beban negara dengan agama dan integritas, wazir Raja Zahir dan putranya Al-Saeed. {cite:shadharat-dhahab p. 624-625}
+## Summary
+Baha' al-Din Ibn Hanna, the singular vizier; among the great men of the age in resolve, judgement, dignity and bearing the burdens of state with religion and integrity, vizier to al-Malik al-Zahir and his son al-Sa'id. {cite:shadharat-dhahab p. 624-625}
 
-## Kepribadian dan Ujian
-Ia tidak pernah menerima hadiah dari siapa pun kecuali dari orang miskin dan orang benar, sebagai berkah—di antara yang terbaik pada masa itu; ia membangun sekolah di Al-Qandel Alley di Mesir dan menghadapi kesulitan kehilangan dua putra bangsawannya, Fakhr al-Din dan Muhyiddin, yang ia tahan dengan sabar. {cite:shadharat-dhahab p. 624-625}
+## Character and trial
+He would accept no gift for anyone unless it came from the poor and righteous, for blessing — among the good things of the age; he built a madrasa in Zuqaq al-Qanadil in Egypt, and was tried by the loss of his two noble sons Fakhr al-Din and Muhyi al-Din, which he bore with patient fortitude. {cite:shadharat-dhahab p. 624-625}

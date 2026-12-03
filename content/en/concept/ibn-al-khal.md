@@ -2,14 +2,13 @@
 id: concept/ibn-al-khal
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ibn-al-khal.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sepupu dari pihak ibu adalah keponakan dari pihak ibu. Entah dia adalah sepupu darah, yang merupakan arti saat digunakan dalam bentuk tunggal, atau sepupu melalui adopsi. Kata 'anak' mencakup laki-laki dan perempuan; kata 'anak laki-laki' hanya mencakup laki-laki. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1462}
+## Summary
+A maternal uncle's son is the son of the mother's brother. He is either a blood cousin, which is the meaning when used alone, or a foster cousin. The word child covers male and female; the word son covers only the male. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1462}
 
-## Kesimpulan Keseluruhan
-Para ahli hukum setuju bahwa dia bukan kerabat yang dilarang: menikah dengannya diperbolehkan, dan seorang wanita tidak diperbolehkan sendirian dengannya, juga tidak berhak mendapatkan nafkah darinya kecuali dia adalah ahli waris. Sepupu dari pihak ibu melalui adopsi memiliki sebagian besar aturan ini. Mereka juga sepakat bahwa di antara mereka yang memiliki ikatan darah melalui perempuan, ada aturan mengenai warisan, doa pemakaman, kekerabatan, dan perwalian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1462}
+## General ruling
+The jurists agree that he is within the non-prohibited kin: marriage to him is permitted, a woman may not be alone with him, and maintenance is not due from him unless he is an heir. A foster maternal cousin shares most of these rules. They also agree that he is among those with blood-ties through a female, with rules in inheritance, the funeral prayer, kinship and guardianship. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1462}
 
-## Lokasi Pencarian
-Aturan-aturan ini dijelaskan dalam bab pernikahan dan tempat lain, serta di pintu masuk kerabat terlarang (mahram) dan kekerabatan (Arham). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1462}
+## Where it is discussed
+The rules are set out in the chapters on marriage and elsewhere, and in the entries on prohibited kin (mahram) and kinship (arham). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1462}

@@ -2,129 +2,125 @@
 id: concept/shuab-al-iman
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/shuab-al-iman.md}
+translators: ["Claude Code (claude-fable-5-2), machine translation"]
 ---
-## Ringkasan
-Cabang-cabang iman adalah kualitas yang dianggap dalam hadis nabi sebagai bagian dari iman: iman pada hati, berbicara dengan lidah, dan tindakan dengan tubuh. Bab aslinya adalah hadis Abu Huraira: "Iman memiliki lebih dari tujuh puluh atau enam puluh cabang; yang terbaik adalah pepatah 'Tidak ada tuhan selain Allah,' dan yang paling kecil adalah menghilangkan bahaya dari jalan, dan kerendahan hati adalah cabang iman." {cite:sahih-muslim 0035}. Berdasarkan hadits ini, Al-Halimi, Al-Bayhaqi, dan Ibn Hibban membangun kitab mereka dengan menetapkan orang-orang, dan kitab Al-Bayhaqi dinamai menurut mereka [[work/shuab-al-iman|Orang-Orang Beriman]].
+## Summary
+The branches of faith are the traits the Prophet's hadith counts as parts of faith: belief in the heart, speech of the tongue and action of the body. The root of the subject is Abu Hurayra's hadith: "Faith is seventy-odd or sixty-odd branches; the best of them is saying there is no god but God, the least of them is removing harm from the road, and modesty is a branch of faith" {cite:sahih-muslim 0035}. On this hadith al-Halimi, al-Bayhaqi and Ibn Hibban built their books identifying the branches, and from it al-Bayhaqi's book takes its name, [[work/shuab-al-iman|Shu'ab al-Iman]].
 
-## Teks Hadits dan riwayatnya
-Dalam Sahih al-Bukhari melalui Abu Amir al-'Aqdi, dari Sulayman ibn Bilal, dari Abdullah ibn Dinar, dari Abu Salih, dari Abu Huraira: "Iman memiliki enam puluh cabang, dan kerendahan hati adalah cabang iman." {cite:sahih-al-bukhari 9}. Dalam Sahih Muslim, "sekitar tujuh puluh atau enam puluh atau enam puluh" diragukan, menyebutkan yang terbaik dan terendah {cite:sahih-muslim 0035}. Al-Nawawi menyusun riwayat-riwayat tersebut dan mengatakan bahwa Al-Bukhari menceritakannya "sekitar enam puluh kali" tanpa ragu, dan bahwa Abu Dawood, Al-Tirmidhi, dan lainnya menceritakannya melalui Suhail "sekitar tujuh puluh" tanpa ragu, dan Al-Tirmidhi menceritakannya melalui rantai lain dan mengatakan tentangnya "enam puluh empat bab" {cite:sharh-sahih-muslim-al-nawawi p.117}. Dinawayatkan dari Abu Amr ibn al-Salah bahwa keraguan berasal dari Suhail, seperti yang dikatakan Al-Bayhaqi, dan pendekatan paling mungkin untuk ketelitian dan kehati-hatian adalah lebih memilih narasi yang lebih rendah, dan beberapa ulama lebih memilih narasi yang paling banyak, yang dipilih Al-Hilimi karena aturan itu untuk mereka yang menjaga kelebihan dan terikat kuat olehnya {cite:sharh-sahih-muslim-al-nawawi p.117}.
+## The text of the hadith and its versions
+In Sahih al-Bukhari, through Abu 'Amir al-'Aqadi from Sulayman ibn Bilal from 'Abd Allah ibn Dinar from Abu Salih from Abu Hurayra: "Faith is sixty-odd branches, and modesty is a branch of faith" {cite:sahih-al-bukhari 9}. In Sahih Muslim it is "seventy-odd or sixty-odd", with the doubt, and with the best and the least named {cite:sahih-muslim 0035}. Al-Nawawi gathers the versions: al-Bukhari reports "sixty-odd" without doubt; Abu Dawud, al-Tirmidhi and others report it through Suhayl as "seventy-odd" without doubt; and al-Tirmidhi reports it by another route with the words "sixty-four gates" {cite:sharh-sahih-muslim-al-nawawi p.117}. He reports from Abu 'Amr ibn al-Salah that the doubt is Suhayl's, as al-Bayhaqi said; that preferring the smaller number is closer to precision and caution; and that some scholars preferred the larger, which al-Halimi chose, because the ruling goes to the one who retained the addition with certainty {cite:sharh-sahih-muslim-al-nawawi p.117}.
 
-## Makna ovarium dan pembagian
-Al-Nawawi menceritakan dari Qadi Iyad bahwa beberapa jumlahnya antara tiga hingga sepuluh, dan dikatakan tiga sampai sembilan, dan cabang itu adalah sepotong dari sesuatu. Makna hadis adalah: lebih dari tujuh puluh kualitas {cite:sharh-sahih-muslim-al-nawawi p.116}. Beliau diceritakan bahwa asal mula iman dalam bahasa adalah kepercayaan, dan dalam Syariah, kepercayaan hati dan lidah, serta makna Syariah yang tampak menerapkannya pada perbuatan seperti yang terjadi dalam hadis ini, dan bahwa kesempurnaan iman dalam perbuatan dan penyelesaiannya adalah melalui tindakan ketaatan {cite:sharh-sahih-muslim-al-nawawi p.116}. Oleh karena itu, isu ini terkait dengan sengketa di [[concept/iman|Kebenaran Iman]] Dan mulai bekerja di dalamnya.
+## What "odd" and "branch" mean
+Al-Nawawi reports from al-Qadi 'Iyad that bid' in counting is between three and ten, or, it is said, from three to nine, and that a shu'ba is a piece of a thing, so the hadith means: seventy-odd traits {cite:sharh-sahih-muslim-al-nawawi p.116}. He reports from him that faith in the language is assent, and in the law assent of the heart and the tongue; that the outward sense of the texts applies it to deeds, as in this hadith; and that faith is perfected by deeds and completed by acts of obedience {cite:sharh-sahih-muslim-al-nawawi p.116}. This is why the subject touches the dispute over [[concept/iman|what faith is]] and whether deeds are part of it.
 
-## Tertinggi dan terendah
-Al-Nawawi mengatakan bahwa Nabi memperingatkan bahwa orang terbaik adalah orang monoteis yang dibutuhkan untuk semua orang, dan yang paling kecil adalah menghilangkan segala kerugian yang diharapkan dari Muslim melalui mereka, dan masih ada jumlah antara kedua pihak ini {cite:sharh-sahih-muslim-al-nawawi p.116} {cite:sharh-sahih-muslim-al-nawawi p.117}. Pengangkatan berarti pengangkatan dan penghilangan, dan kerusakan adalah apa pun yang merusak batu, sikat gigi, duri, atau hal lain {cite:sharh-sahih-muslim-al-nawawi p.117}. Al-Aini mengutip Al-Nawawi bahwa monoteisme tidak berlaku untuk bagian mana pun dari masyarakat kecuali setelah ia sah, dan bahwa seseorang harus percaya pada kelengkapan jumlah tersebut meskipun tokoh penting dari semua anggotanya tidak diketahui {cite:umdat-qari-ilmiyya-2001-v1 p.212}.
+## The highest and the lowest
+Al-Nawawi says the Prophet pointed out that the best branch is the declaration of God's oneness, required of everyone, and that the least is removing from the Muslims' road whatever harm is feared for them, and that numbers remain between these two ends {cite:sharh-sahih-muslim-al-nawawi p.116} {cite:sharh-sahih-muslim-al-nawawi p.117}. Removing means setting aside and taking away, and harm is anything that hurts: a stone, a clod, a thorn or the like {cite:sharh-sahih-muslim-al-nawawi p.117}. Al-'Ayni reports from al-Nawawi that no branch is valid until the declaration of oneness is sound, and that one must believe in the full number even when not every branch can be named {cite:umdat-qari-ilmiyya-2001-v1 p.212}.
 
-## Mengapa kerendahan hati dianggap sebagai bagian dari iman?
-Hadis Tunggal [[concept/haya|kesopanan]] dengan menyebutkannya di antara rakyat. Al-Nawawi mengutip dari Hakim Iyad dan komentator lain bahwa kerendahan hati adalah bagian dari iman, meskipun itu naluriah, karena dapat diciptakan dan diperoleh seperti perbuatan kebenaran lainnya, dan karena penerapannya sesuai hukum Syariah membutuhkan perolehan, niat, dan pengetahuan, serta karena memotivasi perbuatan benar dan mencegah dosa. {cite:sharh-sahih-muslim-al-nawawi p.117}. Dan ia menjawab, mengutip Ibn al-Salah, kepada mereka yang menolak hadis yang mengatakan bahwa kesopanan itu semua baik, bahwa yang mencegah pemiliknya menghadapi orang lain dengan kebenaran bukanlah kesopanan dalam kenyataan, melainkan kelemahan dan ketidakmampuan, dan menyebutnya kesopanan secara metaforis {cite:sharh-sahih-muslim-al-nawawi p.117}.
+## Why modesty is counted as faith
+The hadith singles out [[concept/haya|modesty]] among the branches. Al-Nawawi reports from al-Qadi 'Iyad and other commentators that modesty is counted as faith, though it is an instinct, because it can also be a character acquired like other good deeds, because using it by the measure of the law needs acquisition, intention and knowledge, and because it prompts good deeds and bars sins {cite:sharh-sahih-muslim-al-nawawi p.117}. To those puzzled by the hadith's words that modesty is wholly good, he answers, from Ibn al-Salah, that what stops a person from facing another with the truth is not modesty in reality but weakness and faintness, and calling it modesty is a figure of speech {cite:sharh-sahih-muslim-al-nawawi p.117}.
 
-## Siapa yang menghitung orang-orang
-Al-Nawawi menceritakan dari Abu Hatim ibn Hibban bahwa ia menelusuri makna hadis untuk beberapa waktu: menghitung perbuatan taat, yang jumlahnya meningkat pesat. Kemudian ia menghitung apa yang disebut Nabi sebagai iman kepada Sunan, yang menurun dari tujuh puluh dua. Kemudian ia menghitung apa yang Allah sebut iman dalam Kitab-Nya, yang juga menurun. Ia menambahkan Kitab ke dalam Sunnah dan menghilangkan kebangkitan, sehingga totalnya tujuh puluh sembilan cabang, seperti yang terbaca dalam salinan ilustrasi. Ia menyebutkan hal ini dalam bukunya 'Deskripsi Iman dan Cabang-Cabangnya.' {cite:sharh-sahih-muslim-al-nawawi p.117}. Dilaporkan dari Ibn al-Salah bahwa ada banyak karya tentang mengidentifikasi orang-orang tersebut, dan di antara yang terkaya adalah buku 'Al-Minhaj' karya Abu Abdullah al-Halimi, dan bahwa al-Bayhaqi mengikuti jejaknya dalam 'Shu'ab al-Iman' {cite:sharh-sahih-muslim-al-nawawi p.117}. Al-Ayni menambahkan pada hal-hal ini Ishaq ibn al-Qurtubi dan bukunya "Al-Nasa'ih," lalu mengatakan bahwa ia tidak melihat satu pun dari mereka menyembuhkan orang sakit, dan ia sendiri mengutip countnya sendiri {cite:umdat-qari-ilmiyya-2001-v1 p.212}.
+## Who counted the branches
+Al-Nawawi reports that Abu Hatim ibn Hibban studied the hadith's meaning for some time: he counted the acts of obedience and they far exceeded the number; he counted what the Prophet called faith in the Sunan and it fell short of seventy-odd; he counted what God called faith in His Book and it fell short too; he then joined the Book to the Sunan, dropped the repetitions, and the total was seventy-nine branches, as the scan reads; he set this out in his book Wasf al-Iman wa-Shu'abih {cite:sharh-sahih-muslim-al-nawawi p.117}. He reports from Ibn al-Salah that many books identify the branches, that among the richest is the Minhaj of Abu 'Abd Allah al-Halimi, and that al-Bayhaqi followed his path in Shu'ab al-Iman {cite:sharh-sahih-muslim-al-nawawi p.117}. Al-'Ayni adds Ishaq ibn al-Qurtubi and his book al-Nasa'ih, then says he saw none of them settle the matter, and gives his own count {cite:umdat-qari-ilmiyya-2001-v1 p.212}.
 
-## Jumlah Al-Aini: tujuh puluh tujuh cabang dalam tiga kategori
-Al-Ayni mengatakan bahwa asal mula iman adalah kepercayaan pada hati dan pengakuan dengan lidah, dan iman yang lengkap adalah keyakinan, pengakuan, dan tindakan. Ini adalah tiga jenis {cite:umdat-qari-ilmiyya-2001-v1 p.212}.
+## Al-'Ayni's count: seventy-seven branches in three groups
+Al-'Ayni says the root of faith is assent of the heart and affirmation by the tongue, and that complete faith is assent, affirmation and action: three groups {cite:umdat-qari-ilmiyya-2001-v1 p.212}.
 
-**Bagian pertama: Kepercayaan, yang terdiri dari tiga puluh cabang** {cite:umdat-qari-ilmiyya-2001-v1 p.212}:
-1. Iman kepada Tuhan, yang mencakup iman pada esensi, sifat-sifat, dan kesatuan-Nya.
-2. Keyakinan bahwa tidak ada yang terjadi selain Tuhan.
-3. Iman kepada malaikat-Malaikat-Nya.
-4. Iman pada buku-bukunya.
-5. Iman kepada utusan-Nya.
-6. Kepercayaan pada takdir: itu baik dan terburuk.
-7. Kepercayaan pada Hari Terakhir, yang mencakup pertanyaan di kubur, kebangkitan, perhitungan, keseimbangan, dan jalan.
-8. Percaya pada janji Surga dan keabadian di dalamnya.
-9. Kepastian dalam peringatan tentang api dan hukumannya.
-10. Kasih Tuhan.
-11. Kasih demi Allah dan kebencian demi Allah, dan ini termasuk kasih kepada para sahabat dan keluarga Rasulullah.
-12. Kasih kepada Nabi, dan itu termasuk mengirimkan berkat kepadanya dan mengikuti Sunnah-nya.
-13. Ketulusan, yang mencakup menghindari kemunafikan dan kemunafikan.
-14. Pertobatan dan penyesalan.
-15. Ketakutan.
-16. Tolong.
-17. Tinggalkan keputusasaan dan keputusasaan.
-18. Terima kasih.
-19. Loyalitas.
-20. Sabar.
-21. Kerendahan hati, termasuk penghormatan kepada para pejabat penting.
-22. Belas kasih dan kasih sayang, serta belas kasih untuk yang muda termasuk di dalamnya.
-23. Kepuasan terhadap peradilan.
-24. Bergantung pada Tuhan.
-25. Meninggalkan rasa takjub dan kesombongan, termasuk meninggalkan pujian diri.
-26. Tinggalkan rasa iri.
-27. Tinggalkan kebencian dan dendam.
-28. Lepaskan amarah.
-29. Hindari kecurangan, dan hal itu akan menjadi sasaran kecurigaan dan tipu daya.
-30. Meninggalkan cinta pada dunia, dan memasuki dalamnya meninggalkan cinta pada kekayaan dan status.
+**Group one: belief, thirty branches** {cite:umdat-qari-ilmiyya-2001-v1 p.212}:
+1. Belief in God, including belief in His essence, His attributes and His oneness.
+2. Believing that everything other than God came into being.
+3. Belief in His angels.
+4. Belief in His books.
+5. Belief in His messengers.
+6. Belief in the decree, its good and its ill.
+7. Belief in the Last Day, including the questioning in the grave, the resurrection, the reckoning, the scale and the bridge.
+8. Trust in the promise of Paradise and of abiding in it.
+9. Certainty of the threat of the Fire and its punishment.
+10. Love of God.
+11. Loving for God's sake and hating for God's sake, including love of the Companions and of the Prophet's family.
+12. Love of the Prophet, including invoking blessings on him and following his sunna.
+13. Sincerity, including leaving ostentation and hypocrisy.
+14. Repentance and remorse.
+15. Fear.
+16. Hope.
+17. Leaving despair.
+18. Gratitude.
+19. Keeping faith.
+20. Patience.
+21. Humility, including respect for elders.
+22. Mercy and compassion, including compassion for the young.
+23. Contentment with what is decreed.
+24. Reliance on God.
+25. Leaving conceit and vanity, including leaving self-praise.
+26. Leaving envy.
+27. Leaving rancour.
+28. Leaving anger.
+29. Leaving deceit, including ill suspicion and scheming.
+30. Leaving love of this world, including love of wealth and rank.
 
-**Bagian kedua: Karya lidah, yang terdiri dari tujuh cabang** {cite:umdat-qari-ilmiyya-2001-v1 p.212} {cite:umdat-qari-ilmiyya-2001-v1 p.213}:
-1. Menyatakan monoteisme.
-2. Pembacaan Al-Qur'an.
-3. Pelajari ilmu pengetahuan.
-4. Mengajar sains.
-5. Permohonan.
-6. Dhikr, dan memohon pengampunan termasuk di dalamnya.
-7. Hindari bahasa.
+**Group two: acts of the tongue, seven branches** {cite:umdat-qari-ilmiyya-2001-v1 p.212} {cite:umdat-qari-ilmiyya-2001-v1 p.213}:
+1. Uttering the declaration of oneness.
+2. Reciting the Qur'an.
+3. Learning knowledge.
+4. Teaching knowledge.
+5. Supplication.
+6. Remembrance, including asking forgiveness.
+7. Avoiding idle talk.
 
-**Bagian ketiga: tindakan tubuh, yang terdiri dari empat puluh cabang dalam tiga jenis** {cite:umdat-qari-ilmiyya-2001-v1 p.213}.
+**Group three: acts of the body, forty branches of three kinds** {cite:umdat-qari-ilmiyya-2001-v1 p.213}.
 
-Mengenai para tokoh penting, enam belas cabang:
-1. Pemurnian, yang mencakup kemurnian tubuh, pakaian, tempat, wudhu, dan mandi ritual.
-2. Melakukan doa sebagai doa wajib, sukarela, dan doa yang terlewat.
-3. Membayar zakat, yang mencakup amal, amal, amal, memberi makan, dan menghormati tamu.
-4. Puasa bersifat wajib sekaligus sukarela.
-5. Haji dan Umrah termasuk di dalamnya.
-6. I'tikaf, yang termasuk mencari Malam Dekrit.
-7. Melarikan diri dengan agama, yang termasuk migrasi.
-8. Menepati janji.
-9. Investigasi di tangan kanan (dan kata dalam gambar dibaca dengan dua cara).
-10. Melakukan penebusan.
-11. Menutupi bagian pribadi saat doa dan di luar doa.
-12. Membantai korban.
-13. Melaksanakan perintah pemakaman.
-14. Kinerja utang.
-15. Kejujuran dalam transaksi.
-16. Menjadi saksi dengan kebenaran dan meninggalkannya sebagai rahasia.
+What concerns the individual, sixteen branches:
+1. Purification, including purity of body, clothing and place, ablution and the bath.
+2. Establishing the prayer, obligatory, voluntary and made up.
+3. Paying the zakat, including charity, the alms of the fast-breaking, generosity, feeding others and honouring the guest.
+4. Fasting, obligatory and voluntary.
+5. The pilgrimage, including the 'umra.
+6. Retreat in the mosque, including seeking the Night of Decree.
+7. Fleeing with one's religion, including emigration.
+8. Fulfilling vows.
+9. Care in oaths (the word on the scan can be read two ways).
+10. Paying expiation.
+11. Covering the body in prayer and outside it.
+12. Offering the sacrifices.
+13. Attending to funerals.
+14. Paying debts.
+15. Truthfulness in dealings.
+16. Giving true testimony and not concealing it.
 
-Mengenai para pengikut, enam orang:
-1. Menahan diri dari pernikahan.
-2. Memenuhi hak-hak anak-anak, termasuk kebaikan kepada pelayan.
-3. Menghormati orang tua dan menghindari ketidakpatuhan.
-4. Membesarkan anak.
-5. Menjaga ikatan keluarga.
-6. Ketaatan kepada loyalis.
+What concerns dependants, six branches:
+1. Chastity through marriage.
+2. Meeting the rights of the household, including kindness to servants.
+3. Honouring parents and avoiding undutifulness.
+4. Raising children.
+5. Keeping ties of kinship.
+6. Obedience to masters.
 
-Mengenai masyarakat umum, delapan belas divisi:
-1. Melaksanakan emirat dengan adil.
-2. Tindak lanjut oleh komunitas.
-3. Ketaatan kepada mereka yang berwenang.
-4. Rekonsiliasi antar manusia.
-5. Bantuan di darat.
-6. Memerintahkan kebaikan dan melarang kejahatan.
-7. Menetapkan batas.
-8. Jihad, yang mencakup keteguhan.
-9. Melakukan trust, yang mencakup lima pembayaran.
-10. Pinjaman dengan pelunasannya.
-11. Menghormati tetangga.
-12. Perilaku baik dan pengumpulan uang dari pihak hukum sudah termasuk.
-13. Menghabiskan uang untuk kepentingan sendiri termasuk menghindari pemborosan dan kemewahan.
-14. Balas salam.
-15. Aku mencium bau bersinnya.
-16. Berhenti menyakiti orang.
-17. Hindari gangguan.
-18. Menghilangkan kerusakan dari jalan.
+What concerns the public, eighteen branches:
+1. Holding command with justice.
+2. Keeping with the community.
+3. Obeying those in authority.
+4. Making peace between people.
+5. Helping one another in good.
+6. Enjoining right and forbidding wrong.
+7. Upholding the fixed penalties.
+8. Jihad, including guarding the frontier.
+9. Rendering trusts, including paying the fifth.
+10. Lending, and repaying the loan.
+11. Honouring the neighbour.
+12. Fair dealing, including earning wealth lawfully.
+13. Spending wealth rightly, including leaving waste and excess.
+14. Returning the greeting.
+15. Responding to the one who sneezes.
+16. Keeping harm from people.
+17. Avoiding frivolity.
+18. Removing harm from the road.
 
-Kemudian Al-Ayni berkata: "Ini adalah tujuh puluh tujuh cabang." {cite:umdat-qari-ilmiyya-2001-v1 p.213}. Ini adalah count al-Ayni dan ijtihadnya, bukan teks dari hadis; Ibn Hibban menghitungnya sebagai tujuh puluh sembilan, dan al-Halimi serta al-Bayhaqi mengaturnya dalam urutan yang berbeda.
+Al-'Ayni then says: "these are seventy-seven branches" {cite:umdat-qari-ilmiyya-2001-v1 p.213}. This is al-'Ayni's count and his own reasoning, not a text of the hadith; Ibn Hibban counted seventy-nine, and al-Halimi and al-Bayhaqi arranged them otherwise.
 
-## Pilar-pilar dalam masyarakat
-Dari jumlah mata tampak bahwa [[concept/arkan-al-iman|Enam Pilar Iman]] Itu adalah orang pertama di bagian kepercayaan, dan bahwa [[concept/five-pillars|Lima Pilar Islam]] Dibagi menjadi dua kategori lainnya: mengucapkan monoteisme sebagai tindakan pertama lidah, dan doa, zakat, puasa, dan ziarah adalah di antara tindakan pertama tubuh. {cite:umdat-qari-ilmiyya-2001-v1 p.212} {cite:umdat-qari-ilmiyya-2001-v1 p.213}. Empat pintu dalam browser ini saling terkait baginya: pilar-pilar adalah fondasi bagi orang-orang, dan [[concept/khisal-al-mumin|Kualitas orang percaya]] Cabang-cabangnya.
+## The pillars within the branches
+Al-'Ayni's count shows that the [[concept/arkan-al-iman|six pillars of faith]] are the first branches of the group of belief, and that the [[concept/five-pillars|five pillars of Islam]] are spread over the other two groups: uttering the declaration of oneness heads the acts of the tongue, and the prayer, the zakat, the fast and the pilgrimage are among the first acts of the body {cite:umdat-qari-ilmiyya-2001-v1 p.212} {cite:umdat-qari-ilmiyya-2001-v1 p.213}. The four themes of this browser overlap in his scheme: the pillars are the roots of the branches, and the [[concept/khisal-al-mumin|traits of the believer]] are their offshoots.
 
-## Buku Al-Bayhaqi
-Al-Bayhaqi masuk [[work/shuab-al-iman|Orang-Orang Beriman]] Cabang-cabang satu per satu, menceritakan hadits dan tradisi mereka dengan rantai transmisi mereka, dan di awal bab, kata-kata Al-Himi dikutip. Dalam bagian kedua edisi Dar Al-Kutub Al-Ilmiyya: "Cabang Kedua Belas Iman: Sebuah Bab tentang Harapan dari Allah Yang Maha Kuasa," dan awalnya adalah pernyataan Al-Himi bahwa harapan memiliki banyak wajah {cite:shuab-iman-dki-zaghlul-v2 p.3}. Bagian kesepuluh dari edisi Perpustakaan Al-Rushd mencakup bagian dari lima puluh hingga lima puluh tujuh {cite:shuab-iman-dar-al-rushd-v10}. Browser menampilkan kutipan dari kedua bagian tersebut.
+## Al-Bayhaqi's book
+In [[work/shuab-al-iman|Shu'ab al-Iman]] al-Bayhaqi takes the branches one by one, reports under each its hadiths and reports with his chains, and opens the chapter with al-Halimi's words. In volume 2 of the Dar al-Kutub al-'Ilmiyya edition: "the twelfth of the branches of faith: a chapter on hope in God", opening with al-Halimi's statement that hope is of several kinds {cite:shuab-iman-dki-zaghlul-v2 p.3}. Volume 10 of the Maktabat al-Rushd edition holds branches fifty to fifty-seven {cite:shuab-iman-dar-al-rushd-v10}. The browser shows excerpts from both volumes.
 
-## Di browser
-Di bawah bagian "Orang Beriman," browser menampilkan teks apa pun yang menyebutkan orang-orang tersebut, atau menganggapnya sebagai tindakan, kata, atau keadaan iman, atau menyangkal kesempurnaan iman sampai suatu sifat ada, atau mengomentari iman kepada Tuhan dan Hari Terakhir, bersama dengan ayat-ayat yang meningkatkan iman pada tabel Al-Quran. Mengutip judul buku Al-Bayhaqi dalam catatan referensi tidak berarti menyebutkan bab tersebut. Bagian-bagian yang diambil dari buku bergambar dapat dibaca mesin dan tidak dikoreksi.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa iman memiliki bagian dan cabang dengan tingkat yang lebih tinggi dan lebih rendah, dan mengutip Ibn Abi al-Izz bahwa iman pada dasarnya bersifat banyak, dengan banyak cabang, masing-masing disebut iman. Doa, zakat, puasa, ziarah, dan perbuatan batin seperti kerendahan hati, ketergantungan pada Tuhan, dan takut akan Tuhan adalah bagian dari iman sampai cabang-cabang tersebut menghilangkan bahaya dari jalan tersebut. {cite:islamenc 114/22376} {cite:islamenc 114/22464}
+## In the browser
+Under "the branches of faith" the browser shows every text that names the branches, counts an act, a word or a state as part of faith, denies the completeness of faith until a trait is present, or ties an act to belief in God and the Last Day, together with the verses of faith increasing in the Qur'an table. A footnote that cites the title of al-Bayhaqi's book is not counted as a mention. Passages taken from scanned books are machine-read and not corrected.

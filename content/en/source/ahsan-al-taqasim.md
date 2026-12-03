@@ -2,12 +2,10 @@
 id: source/ahsan-al-taqasim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/ahsan-al-taqasim.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Klasifikasi Terbaik dalam Mengetahui Wilayah" — al-Muqaddasi. Sumber primer — Buku — dalam bahasa Arab. Klasifikasi Terbaik dalam Mengetahui Wilayah oleh Shams al-Din Muhammad ibn Ahmad al-Maqdisi al-Bishri (wafat sekitar 380 H), buku geografi regional terbesar yang menggambarkan rute, kota, adat, dan kerajinan, salinan digital hasil scan di Perpustakaan Al-Hassad setempat, dengan pembacaan mesin dilakukan dalam Apple Vision.
+## Overview
+Ahsan al-Taqasim fi Ma'rifat al-Aqalim by Shams al-Din Muhammad ibn Ahmad al-Muqaddasi al-Bashshari (d. around 380 AH). It is among the greatest regional geographies, describing routes, cities, customs and crafts. The copy used is a digitised scan from the local al-Hasad library, read by automated OCR (Apple Vision). Primary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 33 catatan museum.
+This source is cited in 33 museum records.

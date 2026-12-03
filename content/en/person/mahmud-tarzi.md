@@ -2,40 +2,39 @@
 id: person/mahmud-tarzi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mahmud-tarzi.md}
+translators: []
 ---
-## Ringkasan
-Mahmoud Tarzi (23 Agustus 1865 – 22 November 1933) adalah seorang politikus dan pemikir Afghanistan yang dikenal sebagai bapak jurnalisme Afghanistan. Ia menjadi sosok penting dalam sejarah Afghanistan, seorang modernis dan penentang kuat ekstremisme agama serta kekakuan intelektual. Ia adalah ayah dari Ratu Suraya, menantu Raja Amanullah Khan, dan menteri luar negerinya. {cite:wikipedia-mahmud-tarzi-en}
+## Summary
+Mahmud Tarzi (23 August 1865 – 22 November 1933) was an Afghan politician and intellectual, known as the father of Afghan journalism. He became a key figure in Afghanistan's history, working for modernisation and strongly opposing religious extremism and obscurantism, and he was the father of Queen Soraya and the father-in-law and foreign minister of King Amanullah Khan. {cite:wikipedia-mahmud-tarzi-en}
 
-## Kehidupan Awal dan Perlindungan Awal Hidupnya
-Tarzi lahir pada 23 Agustus 1865 di Ghazni dan berasal dari keturunan Pashtun; ayahnya, Ghulam Muhammad Tarzi, adalah kepala keluarga kerajaan Muhammad Zai di Kandahar dan seorang penyair, dan ibunya, Sultan Begum, berasal dari suku Bobalzai. {cite:wikipedia-mahmud-tarzi-en}
+## Early years and first exile
+Tarzi was born on 23 August 1865 at Ghazni, an ethnic Pashtun; his father was Ghulam Muhammad Tarzi, leader of the Mohammadzai royal house of Kandahar and a poet, and his mother Sultanat Begum belonged to the Popalzai tribe. {cite:wikipedia-mahmud-tarzi-en}
 
-Pada tahun 1881, tak lama setelah Pangeran Abdur Rahman Khan berkuasa, keluarga Tarzi diusir dari Afghanistan; mereka tinggal di Karachi dari Januari 1882 hingga Maret 1885, lalu pindah ke Kekaisaran Ottoman. {cite:wikipedia-mahmud-tarzi-en}
+In 1881, shortly after Emir Abdur Rahman Khan came to power, the Tarzi family was expelled from Afghanistan; they lived at Karachi from January 1882 to March 1885 and then moved to the Ottoman Empire. {cite:wikipedia-mahmud-tarzi-en}
 
-Tarzi melakukan ziarah ke Mekah, mengunjungi Paris, dan melakukan perjalanan di Mediterania timur. Di Konstantinopel, ia bertemu Jamal al-Din al-Afghani, yang meyakinkannya bahwa interpretasi progresif atas fondasi Islam mendorong modernisasi yang dibutuhkan oleh negara-negara Muslim. Di Damaskus pada tahun 1891, ia menikahi putri Salih al-Masadiyya, muezzin Masjid Umayyah, yang merupakan istri keduanya; ia tinggal di Turki hingga usia tiga puluh lima tahun, menguasai bahasa Pashto, Dari, Turki, Prancis, Arab, dan Urdu. {cite:wikipedia-mahmud-tarzi-en}
+Tarzi made a pilgrimage to Mecca, visited Paris and toured the eastern Mediterranean, and in Constantinople he encountered Jamal al-Din al-Afghani, whose conviction that a progressive interpretation of the tenets of Islam would encourage the modernisation Muslim countries required persuaded him. In Damascus in 1891 he married the daughter of Saleh al-Mossadiah, a muezzin of the Umayyad Mosque, his second wife; he stayed in Turkey until the age of thirty-five and became fluent in Pashto, Dari, Turkish, French, Arabic and Urdu. {cite:wikipedia-mahmud-tarzi-en}
 
-## Kembalinya dan Karier Politiknya
-Setelah kematian Abdur Rahman Khan pada tahun 1901, Habibullah Khan mengundang keluarga Tarzi untuk kembali ke Afghanistan, menunjuk Mahmud Tarzi sebagai kepala istana kerajaan, yang bertugas menjaga pangeran tetap mendapat informasi tentang peristiwa di dunia Islam dan Eropa. {cite:wikipedia-mahmud-tarzi-en}
+## Return and political career
+A year after Abdur Rahman Khan's death in 1901, Habibullah Khan invited the Tarzi family back to Afghanistan, and Mahmud Tarzi was appointed chief of the Bureau of the Royal Court, tasked with keeping the Emir informed of events in the Muslim world and Europe. {cite:wikipedia-mahmud-tarzi-en}
 
-Ia mendorong Muslim Afghanistan untuk belajar sains, teknologi, matematika, kedokteran, filsafat, dan geografi, menegaskan bahwa Islam sangat menekankan pendidikan agama dan sekuler, menyerang gagasan inferioritas perempuan, mendorong pendidikan mereka, dan memimpin gerakan Pemuda Konstitusionalis. {cite:wikipedia-mahmud-tarzi-en}
+He urged the Muslims of Afghanistan to learn science and technology, mathematics, medicine, philosophy and geography, stressing that Islam emphasised both religious and secular education, attacked the notion of the inferiority of women and promoted women's education, and guided the Young Afghans constitutionalist movement. {cite:wikipedia-mahmud-tarzi-en}
 
-Setelah Amanullah naik tahta, ia menjadi Menteri Luar Negeri dari Februari 1919 hingga Juni 1922, kemudian kembali dari September 1924 hingga Januari 1927, menjabat sebagai duta besar di Paris; ia mendirikan kedutaan Afghanistan di London, Paris, dan ibu kota lainnya, serta memimpin delegasi Afghanistan pada konferensi perdamaian di Mussoorie pada tahun 1920 dan Kabul pada tahun 1921, yang menjalin hubungan dengan Inggris berdasarkan kemerdekaan Afghanistan. {cite:wikipedia-mahmud-tarzi-en}
+After Amanullah's accession he became foreign minister, serving from February 1919 to June 1922 and again from September 1924 to January 1927, with an ambassadorship in Paris between the two terms; he established Afghan embassies in London, Paris and other capitals, and headed the Afghan delegation at the peace conferences of Mussoorie in 1920 and Kabul in 1921 that normalised relations with Britain on the basis of Afghanistan's independence. {cite:wikipedia-mahmud-tarzi-en}
 
-## Jurnalisme dan Tulisannya
-Karya terpenting saya dan fondasi jurnalisme di Afghanistan adalah surat kabarnya 'Siraj al-Akhbar,' yang diterbitkan setiap dua minggu dari Oktober 1911 hingga Januari 1919. Surat kabar ini menjadi platform bagi gerakan modernisasi Afghanistan dan asal-usul nasionalisme Afghanistan; ia juga menerbitkan 'Siraj al-Ikhbar,' publikasi Afghanistan pertama yang ditujukan untuk anak-anak. {cite:wikipedia-mahmud-tarzi-en}
+## Journalism and writing
+Tarzi's most influential work, and the foundation of journalism in Afghanistan, was his newspaper Seraj al-Akhbar, published bi-weekly from October 1911 to January 1919, which served as the forum of the Afghan modernist movement and of the basic tenets of Afghan nationalism; he also published Seraj al-Atfal, the first Afghan publication for children. {cite:wikipedia-mahmud-tarzi-en}
 
-Ia adalah orang pertama yang memperkenalkan novel ini ke Afghanistan dan menerjemahkan banyak karya dari bahasa Inggris dan Prancis ke dalam bahasa Persia, termasuk 'Around the World in Eighty Days,' 'Twenty Thousand Parsecs Under the Sea,' dan 'The Mysterious Island' karya Jules Verne, serta menulis karya-karya seperti 'The Account of a Voyage' dan 'A Journey through Three Continents in Twenty-Nine Days' (1914). {cite:wikipedia-mahmud-tarzi-en}
+He was the first to introduce the novel in Afghanistan and translated many English and French works into Persian, among them Jules Verne's Around the World in Eighty Days, Twenty Thousand Leagues Under the Seas and The Mysterious Island, and wrote works including the Account of a Journey and Travel Across Three Continents in Twenty-Nine Days (1914). {cite:wikipedia-mahmud-tarzi-en}
 
-## Pengasingan dan Kematian Kedua
-Ketika reformasi Amanullah, terutama perubahan status perempuan, memicu revolusi dan perang saudara, dan Amanullah melarikan diri ke India pada tahun 1929, Tarzi mengikutinya ke pengasingan, meninggalkan Afghanistan terlebih dahulu menuju India, kemudian Eropa dan Turki. Ia meninggal pada 22 November 1933, pada usia enam puluh delapan tahun di Istanbul karena kanker hati, dan Istanbul adalah tempat peristirahatan terakhirnya. {cite:wikipedia-mahmud-tarzi-en} {cite:wikidata-mahmud-tarzi}
+## Second exile and death
+When the reforms of Amanullah, especially the changes to women's status, provoked revolt and civil war and Amanullah escaped to India in 1929, Tarzi followed him into exile, leaving Afghanistan first for India and then Europe and Turkey. He died on 22 November 1933, at the age of sixty-eight, at Istanbul, of liver cancer, and Istanbul is given as his resting place. {cite:wikipedia-mahmud-tarzi-en} {cite:wikidata-mahmud-tarzi}
 
-## Kehidupan Keluarganya
-Putri Tarzi, Thuraya, menikah dengan Raja Amanullah Khan dan menjadi Ratu Afghanistan, memainkan peran besar dalam kebijakannya terhadap perempuan. Museum ini hanya mencatat hal-hal yang diperlukan untuk memahami karyanya. {cite:wikipedia-mahmud-tarzi-en} {cite:wikipedia-soraya-tarzi-en}
+## Personal life
+Tarzi's daughter Soraya married King Amanullah Khan and became Queen of Afghanistan, playing a significant role in his policy towards women. This museum records the family only so far as understanding his work requires. {cite:wikipedia-mahmud-tarzi-en} {cite:wikipedia-soraya-tarzi-en}
 
-## Register Keyakinan
-Tidak ada sumber yang menyebutkan agama atau sekte: artikel ini tidak memiliki nilai agama, tidak ada artikel Arab tentangnya, dan Wikidata tidak memiliki nilai religius. Adapun ziarahnya ke Mekah dan ide-ide universitas Islam yang dipengaruhi oleh al-Afghani, itu adalah praktik dan ide, bukan kesaksian sekte. Oleh karena itu, catatan tersebut tetap "tidak diketahui" menurut basis data sumber museum, seperti yang dijelaskan dalam catatan kaki. {cite:wikipedia-mahmud-tarzi-en} {cite:wikidata-mahmud-tarzi}
+## Faith record
+No source names a religion or school for him: the article carries no religion value, there is no Arabic article on him, and Wikidata carries no religion value. His pilgrimage to Mecca and the pan-Islamist ideas he absorbed from al-Afghani are practice and ideas, not an attestation of a school, so under the museum's two-source rule the record is unknown, as the data note explains. {cite:wikipedia-mahmud-tarzi-en} {cite:wikidata-mahmud-tarzi}
 
-## Referensi
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

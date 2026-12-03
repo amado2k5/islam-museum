@@ -1,14 +1,14 @@
 ---
 id: person/muhammad-ibn-al-hanafiyya
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-al-hanafiyya.md}
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/muhammad-ibn-al-hanafiyya.md}
 ---
-## Ringkasan
-Ibn Ali ibn Abi Talib adalah seorang wanita dari Banu Hanifa. Setelah kematiannya, ayahnya menyarankan agar ia menghormati dua saudaranya, Hasan dan Husayn, dan memerintahkan mereka memperlakukannya seperti pedang dan anak ayahnya. {cite:muruj-al-dhahab p.703}
+## Abstract
+Ibn Ali bin Abi Talib was a woman from Banu Hanifa. At his death, his father advised him to honor his two brothers, Hasan and Husayn, and told them to treat him as his sword and his father's son. {cite:muruj-al-dhahab p.703}
 
-Al-Mas'udi menceritakan bahwa Ibn al-Zubayr mengkritik Ali dalam khotbahnya, sehingga Ibn al-Hanafi datang, menempatkan kursi di depan mimbar, dan membela ayahnya di hadapan Quraisy. {cite:muruj-al-dhahab p.76-77}
+Al-Mas'udi recounted that Ibn al-Zubayr criticized Ali in his sermon, upon which Ibn al-Hanafi came and placed a chair in front of the pulpit and defended his father before Quraysh. {cite:muruj-al-dhahab p.76-77}
 
-## Narasi dari ayahnya Ali (pasif)
-Al-Sulbi menganggapnya sebagai bagian dari keluarga Ali dan menceritakan darinya. Ibn al-Hanafiyyin lahir pada masa kekhalifahan Umar. Kematiannya diperingati menurut pendapat berikut: 73 H, sekitar 80 H, sekitar 81 H, sekitar 82 H, dan sekitar 93 HH. {cite:sallabi-ali-vol1 p. 71} Katanya.
+## Narration from his father Ali (Al-Sallabi)
+Al-Sallabi considers him one of Ali's family and narrates from him. He was the son of the Hanafis and was born during the caliphate of Umar. His death is commemorated according to the following views: 73 Hiri, some 80 Hijri, some 81 Hijri, some 82 Hijri, some 93 Hijri {cite:sallabi-ali-vol1 p. 71} He said.

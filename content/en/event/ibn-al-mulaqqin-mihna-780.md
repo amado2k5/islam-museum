@@ -2,17 +2,16 @@
 id: event/ibn-al-mulaqqin-mihna-780
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ibn-al-mulaqqin-mihna-780.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Ibn al-Mulqin diperiksa pada tahun 780 H: ia ditemani oleh Barquq dan menulis tulisan tangannya kepada Pangeran Baraka dengan bayaran demi keadilan. Barquq menyangkalnya dan mengeluarkan tulisan tangannya, yang membuatnya marah. Ia diangkat ke kandang kuda dan mewajibkannya membayar uang, hingga ia dibebaskan berkat upaya Akmal al-Din al-Babarti dan Siraj al-Din al-Balqini, dan ia tidak lagi menjabat sebagai wakil {cite:durar-kamina-jil-1993 dhayl p. 123}.
+## Summary
+In 780 Ibn al-Mulaqqin — a companion of Barquq — wrote in his own hand a promised sum to Amir Baraka while seeking the judgeship; Barquq denied the arrangement, produced the letter and, furious, confined him in the stable bound for the money, until Akmal al-Din al-Babarti and Siraj al-Din al-Bulqini won his release. He never entered the judicial deputyship again {cite:durar-kamina-jil-1993 dhayl p. 123}.
 
 
 
 ## The exchange — what each side said
-- **Laporan Tercatat**: Ibn al-Mulqin diuji pada tahun 780 H — ia menemani sultan [[person/barquq|plum]], maka ia menulis tulisan tangan kepada Pangeran Baraka demi keadilan, tetapi Barquq menolak, sehingga ia mengeluarkan tulisan tangan itu untuknya, yang membuatnya marah. Ia marah, sehingga ia diberi bayaran di kandang kuda dan dipaksa membayar uang, hingga ia dibebaskan berkat upaya Akmal al-Din al-Babarti dan Saraj al-Din al-Balqini. {cite:durar-kamina-jil-1993 dhayl p. 123}
-- **Barquq (penyangkalan lalu kemarahan)**: Dia menyangkal masalah itu terlebih dahulu, tetapi ketika dia meletakkan pendapatnya di hadapannya ke kolam kemarahan—penyangkalan publik tidak tahan terhadap kalimat tertulis, sehingga berubah menjadi penilaian pengawasan dan denda.
-- **Ibn al-Mulqin (sikapnya seperti yang tercantum dalam laporan)**: Ia tidak dikutip mengatakan apa pun tentang konfrontasi; sikapnya yang tercatat adalah kesabaran di kandang kuda dan menolak kewajiban — diam di depan saluran pemancar.
-- **Al-Shafi'an (Mediasi)**: Akmal al-Din al-Babarti dan Siraj al-Din al-Balqini berusaha membebaskannya — nilai perantaraan dalam dewan sultan.
-- **Apa yang tidak dihafal**: Laporan menyebutkan peristiwa, bukan teks argumen — Apa yang dikatakan Ibn al-Mulqin dalam pembelaannya tidak disampaikan dalam Al-Durar al-Kamina, dan itu adalah satu-satunya narasi di sini yang perlu dikonfirmasi. {cite:durar-kamina-jil-1993 dhayl p. 123}
+- **The recorded report**: Ibn al-Mulaqqin was tried in 780 AH — he was companion to Sultan Barquq, and wrote in his own hand to the amir Baraka a sum toward a judicial office; Barquq denied it, the letter in his own hand was produced before him, and he grew angry, sentencing him to the stable and obliging him the money, until he was released through the efforts of Akmal al-Din al-Babarti and Siraj al-Din al-Bulqini. {cite:durar-kamina-jil-1993 dhayl p. 123}
+- **Barquq (denial then anger)**: denied the charge at first; when his own letter to Baraka was set before him he grew angry — the public denial fails before the written hand, and turned into a sentence of confinement and a fine.
+- **Ibn al-Mulaqqin (his stance as it appears)**: no word of his is transmitted in the confrontation; his recorded stance is endurance of the stable and payment of the obligation — silence before the incriminating hand.
+- **The interceders (mediation)**: Akmal al-Din al-Babarti and Siraj al-Din al-Bulqini worked for his release — the worth of intercession in the sultan's council.
+- **What is not preserved**: the report gives the event, not the argument's wording — what Ibn al-Mulaqqin said in his defence is not transmitted in the Durar, a single narration here needing a second witness. {cite:durar-kamina-jil-1993 dhayl p. 123}

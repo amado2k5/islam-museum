@@ -2,15 +2,14 @@
 id: concept/arnab-bahri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/arnab-bahri.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Hewan dengan cangkang kemerahan, berisi bagian dalam yang menyerupai daun gigi {cite:canon-ibn-sina-print-v1 p.377}. Buku tersebut menyebutnya sebagai kelinci laut (Kelinci Bahri), terpisah dari kelinci liar (Kelinci Barry) yang sebelumnya muncul dengan huruf Alif {cite:canon-ibn-sina-print-v1 p.377}.
+A reddish shell-bearing animal, with parts inside that resemble tooth leaves {cite:canon-ibn-sina-print-v1 p.377}. The book lists it as the marine rabbit (arnab bahri), separate from the wild rabbit (arnab barri) that appears earlier under the letter alif {cite:canon-ibn-sina-print-v1 p.377}.
 
 ## Temperament and actions
-Buku ini tidak memberikan karakter apapun pada hal ini di kelas ini; dikatakan bahwa darahnya panas {cite:canon-ibn-sina-print-v1 p.378}.
+The book gives no temperament for it in this entry; its blood is said to be hot {cite:canon-ibn-sina-print-v1 p.378}.
 
 ## Uses by organ
-Unta: Darahnya panas dan menghilangkan bintik-bintik serta vitiligo; kepalanya yang terbakar menyebabkan bulu tumbuh di alopecia, terutama dengan minyak beruang dan minyak ular; dan ketika tertutup sepenuhnya, bulunya menghilangkan bulu {cite:canon-ibn-sina-print-v1 p.378}. Mata: Membersihkan penglihatan seperti kompres dan seperti saffron {cite:canon-ibn-sina-print-v1 p.378}. Racun: Dianggap sebagai obat beracun dan dibunuh melalui tukak paru-paru {cite:canon-ibn-sina-print-v1 p.378}.
+Beauty: its blood is hot and clears freckles and vitiligo; its head, burnt, makes hair grow in alopecia, especially with bear and snake fat; and when it is poulticed whole, it removes hair {cite:canon-ibn-sina-print-v1 p.378}. Eyes: it clears the sight as a poultice and as a kohl {cite:canon-ibn-sina-print-v1 p.378}. Poisons: it is counted among the poisonous drugs and kills by ulcerating the lung {cite:canon-ibn-sina-print-v1 p.378}.

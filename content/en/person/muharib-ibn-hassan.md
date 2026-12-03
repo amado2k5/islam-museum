@@ -2,12 +2,12 @@
 id: person/muharib-ibn-hassan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muharib-ibn-hassan.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b68, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/155" }
 ---
-## Ringkasan
-Muharib ibn Hassan, pemuda yang dilindungi dari kekurangan dan kehilangan, diperkuat dengan benteng kepastian dan iman. Biografi [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Biografi cetak 522) pada halaman 155, urutan 523. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/155}
+## Summary
+Muharib ibn Hassan was the best of young men, kept from loss and ruin, and fortified by certainty and faith. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 522, sequence 523, on page 155. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/155}
 
-## Masjid Al-Khaif dan Al-Ghulam Al-Maghribi
-Abu Abdullah Muhammad ibn Muhammad menceritakan dari saudaranya bahwa ia mendengar Muhammad ibn Abdullah al-Razi berkata ia mendengar penenun terbaik berkata: Saya bersama Muharib ibn Hassan al-Sufi di Masjid Al-Khayf saat kami berada di Ihram. Seorang pemuda tampan dari Maghreb duduk bersama kami, dan saya melihat seorang pejuang menatapnya dengan tatapan yang tidak saya sukai. Jadi saya berkata kepadanya setelah saya menegurnya: Kamu dilarang di bulan suci, di hari suci, di kota suci, di kota suci di masjid suci, dan aku melihat kamu menatap anak itu dengan tatapan yang hanya akan dilihat oleh orang yang terpesona. Dia berkata: Apakah kamu mengatakan ini? Apakah kamu tidak tahu bahwa tiga orang mencegah aku jatuh ke dalam perangkap Setan? Aku berkata: Dan apa mereka? Dia berkata: Menyembunyikan iman dan kesucian Islam, dan yang terbesar dan terhormat di hatiku, adalah aib di hadapan Tuhan bahwa Dia memandangku saat aku duduk di atas kesalahan yang telah aku larang. Lalu dia terkejut sampai orang-orang berkumpul di sekitar kami. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/155}
+## Masjid al-Khayf and the youth from the Maghrib
+Abu Abd Allah Muhammad ibn Muhammad relates from his brother that he heard Muhammad ibn Abd Allah al-Razi say he heard Khayr al-Nassaj say: I was with Muharib ibn Hassan al-Sufi at Masjid al-Khayf, and we were in the state of ihram. A handsome youth from the Maghrib sat with us, and I saw Muharib look at him with a look I disapproved of. After rebuking him I said: you are in a sacred month, on a sacred day, in a sacred land, at a sacred place of remembrance, in a sacred mosque, and I have seen you look at this youth in a way only the bewildered look. He said: do you say this? Do you not know that three things have kept me from falling into the snare of Iblis? I asked what they were. He said: the covering of faith, the chastity of Islam, and, greatest to me and most honoured in my breast, shame before God that He should see me crouching over a wrong He forbade me. Then he fainted until the people gathered around us. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/155}

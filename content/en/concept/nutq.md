@@ -2,14 +2,13 @@
 id: concept/nutq
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nutq.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Kata 'notek' dalam kamus berarti ucapan. Mantik adalah kata terkait, dan 'ibara' (ekspresi) lebih sempit daripada 'nottak'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15759}
+## Summary
+Nutq, in the lexicon, is speech. Mantiq is a related word, and ibara (expression) is narrower than nutq. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15759}
 
-## Ketentuan Bicara
-Iman: Itu diwajibkan dari mereka yang mampu menyampaikan dua kesaksian; dan siapa pun yang percaya dan mati sebelum dapat berbicara adalah orang yang percaya pada konsensus. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15759} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15760}
-Transaksi: Berbicara adalah syarat untuk kontrak seperti pernikahan, penjualan, dan hipotek, serta untuk pembebasan, seperti perceraian dan pembatalan pernikahan; gestur mewakili ucapan ketika seseorang tidak mampu berbicara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15760}
-Kehilangan bicara: Ketika cedera pada lidah atau kepala menyebabkan kerusakan total pada ucapan, kompensasi penuh harus diberikan; kehilangan sebagian diatasi dengan uang darah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15760}
+## Rulings on speech
+Faith: speaking the two testimonies is required of one able to do so; one who believes and dies before being able to speak is a believer by agreement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15759} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15760}
+Transactions: speech is a condition for contracts such as marriage, sale and pledge, and for releases such as divorce and annulment; a sign stands in for speech when a person is unable to speak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15760}
+Loss of speech: where an injury to the tongue or head destroys speech entirely, the full blood-money is due; partial loss is treated under blood-money. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15760}
 

@@ -2,51 +2,50 @@
 id: person/wahba-zuhayli
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/wahba-zuhayli.md}
+translators: []
 ---
 
-# Wahba Al-Zuhaili
+# Wahbah al-Zuhayli
 
-## Ringkasan
+## Summary
 
-Wahba bin Mustafa Al-Zuhayli (1932 – 8 Agustus 2015) adalah seorang ahli hukum Suriah yang lahir di kota Deir Atiyah dekat Damaskus. Ia memimpin Departemen Firiyah Islam dan Sekolah-sekolah Pemikirannya di Fakultas Syariah Universitas Damaskus. Ia adalah anggota akademi hukum internasional dan menulis lebih dari seratus enam puluh buku, yang paling terkenal adalah "Jurisprudence Islam dan Buktinya" serta "Al-Tafsir Al-Munir" dalam tujuh belas volume. Ia termasuk di antara penandatangan Surat Amman dan dokumen Kalima Sawa.{cite:wikipedia-wahba-zuhayli-ar}{cite:wikipedia-wahba-zuhayli-en}
+Wahbah Mustafa al-Zuhayli (1932 – 8 August 2015) was a Syrian professor of Islamic law, born in the town of Deir Atiyah north of Damascus. He chaired the department of Islamic jurisprudence in the College of Sharia at Damascus University, sat on the world's leading fiqh academies, and wrote more than 160 works, among them the comparative compendium *al-Fiqh al-Islami wa Adillatuhu* and the seventeen-volume *Tafsir al-Munir*. He was a signatory of the Amman Message and of A Common Word.{cite:wikipedia-wahba-zuhayli-en}{cite:wikipedia-wahba-zuhayli-ar}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Ia lahir di Deir Atiyah pada tahun 1932, dan ayahnya adalah seorang penghafal Al-Qur'an, buruh, petani, dan pedagang. Ia bersekolah dasar di tempat kelahirannya, kemudian menyelesaikan pendidikan menengah di Perguruan Tinggi Syariah di Damaskus selama enam tahun. Ia menempati peringkat pertama di antara semua pemegang sertifikat menengah Syariah pada tahun 1952, dan juga meraih ijazah SMA di bidang sastra.{cite:wikipedia-wahba-zuhayli-ar}
+He was born in Deir Atiyah in 1932; his father was a farmer who, the Arabic article adds, had memorised the Qur'an and worked in trade. He took his primary schooling in his home town and his sharia secondary schooling in Damascus, graduating in 1952 at the top of his class, and also obtained the literary general secondary certificate.{cite:wikipedia-wahba-zuhayli-en}{cite:wikipedia-wahba-zuhayli-ar}
 
-Ia melanjutkan studinya di Al-Azhar, memperoleh sertifikat tinggi dengan peringkat pertama pada tahun 1956, kemudian lisensi mengajar dari Fakultas Bahasa Arab di Al-Azhar. Selama waktu itu, ia belajar hukum dan meraih gelar Sarjana Hukum dari Universitas Ain Shams dengan nilai baik pada tahun 1957, kemudian diploma dari Institut Syariah (Magister) dari Fakultas Hukum Universitas Kairo pada tahun 1959, dan kemudian meraih gelar PhD dalam Hukum (Syariah Islam) pada 15 Ramadan 1382 H, sesuai dengan 9 Februari 1963, dengan predikat kehormatan kelas satu, dengan rekomendasi untuk bertukar tesis dengan universitas. Topiknya adalah 'Dampak Perang dalam Hukum Islam: Studi Perbandingan Antara Delapan Aliran Pemikiran dan Hukum Internasional Publik,' dibimbing oleh Muhammad Salam Madkour.{cite:wikipedia-wahba-zuhayli-ar}{cite:wikipedia-wahba-zuhayli-en}
+At al-Azhar he graduated at the top of his class in 1956 and received an ijaza in teaching Arabic. Alongside his Azhar studies he read law at Ain Shams University in Cairo, taking his bachelor's degree magna cum laude in 1957, then a master's in law at Cairo University in 1959, and in 1963 a doctorate with honours in law, majoring in Islamic sharia, with a thesis on the influences of war on Islamic jurisprudence — a comparative study of the eight schools of law and secular international law, supervised by Muhammad Salam Madkur.{cite:wikipedia-wahba-zuhayli-en}{cite:wikipedia-wahba-zuhayli-ar}
 
-Di antara guru-gurunya di Damaskus: Mahmoud Yassin dalam hadis, Mahmoud al-Rankousi dalam kredo, Hasan al-Shatti dalam hukum warisan, dan Hashim al-Khatib dalam fiksi Shafi'i. Di antara guru-gurunya di Mesir adalah: Sheikh Al-Azhar Mahmoud Shaltut, Abdul Rahman Taj, Issa Manun dalam yurisprudensi komparatif, Jad al-Rabb Ramadan dan Mahmoud Abdul Dayem dalam fiksi Shafi'i, serta Muhammad Abu Zahra dalam studi pascasarjana dalam hukum komparatif dan prinsip-prinsip firih.{cite:wikipedia-wahba-zuhayli-ar}
+His teachers in Damascus included Mahmud Yasin in hadith, Mahmud al-Rankusi in creed, Hasan al-Shatti in inheritance law and Hashim al-Khatib in Shafi'i fiqh; in Egypt they included Shaykh al-Azhar Mahmud Shaltut, Abd al-Rahman Taj, Isa Mannun in comparative fiqh, Jad al-Rabb Ramadan and Mahmud Abd al-Dayim in Shafi'i fiqh, and Muhammad Abu Zahra in advanced studies of comparative fiqh and usul al-fiqh.{cite:wikipedia-wahba-zuhayli-ar}
 
 ## Career
 
-Ia mengajar di Universitas Damaskus sejak 1963 dan menjadi profesor di sana pada tahun 1975. Ia mengajar di Fakultas Syariah dan Hukum, dengan spesialisasi dalam hukum Islam, filsafatnya, dan sistem hukum komparatif. Ia dipilih untuk mengembangkan kurikulum Fakultas Syariah pada akhir 1960-an. Ia mengajar sebagai profesor tamu di Fakultas Hukum Universitas Benghazi di Libya (1972–1974), Fakultas Syariah di Universitas Emirat (1984–1989), Universitas Khartoum, dan Universitas Islam di Riyadh, serta mengajarkan prinsip penulisan hukum dan bukti untuk mahasiswa pascasarjana di Sudan, Pakistan, dan tempat lain.{cite:wikipedia-wahba-zuhayli-en}
+From 1963 he taught at Damascus University, where he became professor in 1975, lecturing in the colleges of sharia and law and specialising in Islamic law, legal philosophy and comparative legal systems; he chaired the department of Islamic jurisprudence and its schools in the College of Sharia and designed the college's curriculum in the late 1960s. He taught as a visiting professor at the University of Benghazi in Libya (1972–1974), the United Arab Emirates University (1984–1989), the University of Khartoum and the Islamic University of Riyadh, and taught legal writing and evidence to graduate students in Sudan, Pakistan and elsewhere.{cite:wikipedia-wahba-zuhayli-en}
 
-Ia adalah anggota Royal Complex for Islamic Civilization Research (Al al-Bayt Foundation) di Amman, Dewan Fatwa Suriah, dewan yurisprudensi di Jeddah, Amerika, India, dan Sudan, serta menjabat sebagai kepala Institute for Islamic Financial Institutions Research, serta menjadi penasihat Syariah untuk perusahaan dan lembaga keuangan Islam. Ia menerima penghargaan Kepribadian Islam Terbaik pada upacara resepsi Tahun Baru Hijriyah pemerintah Malaysia tahun 2008 di Putrajaya, dan masuk dalam daftar 'Muslim 500'.{cite:wikipedia-wahba-zuhayli-ar}{cite:wikipedia-wahba-zuhayli-en}
+He was a member of the Royal Society for Research on Islamic Civilization (the Aal al-Bayt Foundation in Amman), of the Syrian Majlis al-Ifta, and of the Islamic fiqh academies of Jeddah, the United States, India and Sudan, and chaired a research institute for Islamic financial institutions; he also advised Islamic financial companies. In Malaysia's official reception of the Hijri year 2008, held at Putrajaya, he received the award for best Islamic personality, and he was listed in The Muslim 500.{cite:wikipedia-wahba-zuhayli-en}{cite:wikipedia-wahba-zuhayli-ar}
 
-Ia adalah seorang pengkhotbah dan imam di Masjid Uthman di Damaskus, kemudian menjadi pengkhotbah musim panas di Masjid Badr di Deir Atiyah, dan sering tampil di televisi, radio, dan program pers Arab.{cite:wikipedia-wahba-zuhayli-en}
+He was also a preacher: an imam and preacher at the Othman Mosque in Damascus and a summer preacher at the Badr Mosque in Deir Atiyah, appearing often on television and radio and in the Arab press.{cite:wikipedia-wahba-zuhayli-en}
 
-## Pendapatnya
+## Views
 
-Dalam fatwa-fatwanya, ia membela Ash'ari dan Maturidi sebagai ajaran Ahl al-Sunnah, membela pilihan rakyat biasa untuk mengikuti salah satu alur tersebut, menyatakan bahwa mengikuti salah satu dari empat mazhab tersebut tidak wajib secara inheren, dan mengikuti mufti yang berkualifikasi adalah metaforis. Ia mengizinkan perayaan ulang tahun Nabi dengan syarat tertentu, membela permohonan perantaraan melalui Nabi dan orang-orang saleh, menganggapnya diperbolehkan di kalangan Sunni, dan membagi Sufisme menjadi kelompok-kelompok terpuji yang sejalan dengan Al-Qur'an dan Sunnah serta mengutuk ekstremisme dan inovasi. Ia mengkritik Wahhabisme dan Salafisme di beberapa tempat, menggambarkan persamaan itu sebagai kesalahan yang jelas dan mengutuk mereka yang Salafi melakukan kekerasan, sambil menegaskan bahwa Wahhabi bukan kafir dan ketidaksukaannya untuk berdebat dengan mereka.{cite:wikipedia-wahba-zuhayli-en}
+In his responsa he defended the Ash'ari and Maturidi schools of belief as orthodox and defended the lay Muslim's option of following a madhhab, while holding that following one of the four schools is not itself obligatory: what is obligatory is to follow a competent mufti with a proper ijaza. He permitted celebrating the Prophet's birthday under conditions, defended beseeching God through the intercession of prophets and saints (tawassul) as permitted by the people of the Sunna, and divided Sufism into a praiseworthy kind agreed with the Qur'an and Sunna and a blameworthy kind of excess and innovation. He was partially critical of Wahhabism and Salafism — calling anthropomorphism a manifest error and condemning Salafis who advocated violence — while insisting that the Wahhabis are not disbelievers and recording his dislike of argumentation with them.{cite:wikipedia-wahba-zuhayli-en}
 
-Dalam hukum internasional, ia percaya bahwa prinsip fundamental dalam hubungan antara Muslim dan sesama adalah perdamaian, bukan perang, dan bahwa jihad tempur hanya diperbolehkan untuk menangkis agresi, mendukung yang tertindas, atau membela diri, serta tidak diperbolehkan membunuh non-kombatan atau berperang untuk memaksa siapa pun masuk Islam.{cite:wikipedia-wahba-zuhayli-en}
+On international law he argued that the basis of relations between Muslims and non-Muslim countries is peace, that combative jihad is permissible only against aggression, in aid of victims of injustice, or in self-defence, and that non-combatants must not be killed nor war waged to force conversion.{cite:wikipedia-wahba-zuhayli-en}
 
-## Karya-karyanya
+## Works
 
-Karyanya telah melebihi seratus enam puluh buku, yang paling terkenal adalah: "Yurihtur Islam dan Buktinya" dalam delapan jilid, yang ia terjemahkan ke dalam bahasa Turki, Urdu, Melayu, dan Persia; "Usul al-Fiqh al-Islami" dan ringkasannya "Al-Wajiz fi Usul al-Fiqh"; "Dampak Perang dalam Fiqur Islam"; "Transaksi Keuangan Kontemporer"; "Hubungan Internasional dalam Islam"; dan "Al-Tafsir al-Munir". Ia juga memiliki ringkasan yang mudah diakses tentang yurisprudensi dari masing-masing dari empat aliran: Shafi'i, Maliki, Hanafi, dan Hanbali.{cite:wikipedia-wahba-zuhayli-ar}{cite:wikipedia-wahba-zuhayli-en}
+His works number more than 160. The best known are *al-Fiqh al-Islami wa Adillatuhu* ("Islamic Jurisprudence and its Proofs"), an eight-volume comparative survey translated into Turkish, Urdu, Malay and Persian; *Usul al-Fiqh al-Islami* and its abridgement *al-Wajiz*; his doctoral study *Athar al-Harb fi al-Fiqh al-Islami*; *Financial Transactions in Islamic Jurisprudence*; *al-'Alaqat al-Dawliyya fi al-Islam* on international relations; and the Qur'an commentary *Tafsir al-Munir*. He also wrote short primers presenting each of the four schools — Shafi'i, Maliki, Hanafi and Hanbali — in turn.{cite:wikipedia-wahba-zuhayli-en}{cite:wikipedia-wahba-zuhayli-ar}
 
-## Register Keyakinan
+## Faith record
 
-Museum mencatat doktrin 'Sunni Shafi'i' miliknya secara terdokumentasi, dalam koleksi teks dan infobox, serta mencatat formasi ini dalam register data: teks artikel Urdu menyatakan bahwa ia berafiliasi dengan yurisprudensi Shafi'i, dan infobox dalam artikel Inggris, Arab, dan Urdu semuanya memuat yurisprudensi atau doktrin Shafi'i. Adapun teks Arab dan Inggris, sekolahnya tidak disebutkan dalam konteksnya. Kredo Ash'ari yang disebutkan dalam kotak artikel bahasa Inggris dan klasifikasi artikel hanya disebutkan dalam catatan data.{cite:wikipedia-wahba-zuhayli-ur}{cite:wikipedia-wahba-zuhayli-en}{cite:wikipedia-wahba-zuhayli-ar}
+The museum records him as sunni-shafii, documented, on a text-plus-infobox configuration, and flags the configuration in his data record: the Urdu article's text states that he was a follower of Shafi'i fiqh, and the English, Arabic and Urdu infoboxes all give his jurisprudence or madhhab as Shafi'i. The Arabic and English texts do not name his madhhab in prose. His Ash'ari creed, given in the English infobox and the articles' filings, is recorded in the data note only.{cite:wikipedia-wahba-zuhayli-ur}{cite:wikipedia-wahba-zuhayli-en}{cite:wikipedia-wahba-zuhayli-ar}
 
-## Kematiannya
+## Death
 
-Ia meninggal dunia di Damaskus pada hari Sabtu, 23 Shawwal 1436 H, yang bertepatan dengan 8 Agustus 2015, pada usia delapan puluh tiga tahun. Sebuah kalimat dari artikel berbahasa Inggris tanggal 9 Agustus bertentangan dengan pengantar dan kotak infonya; tercatat di sini pada 8 Agustus sesuai dengan artikel Arab dan Wikidata.{cite:wikipedia-wahba-zuhayli-ar}{cite:wikidata-wahba-zuhayli}
+He died at Damascus on Saturday 23 Shawwal 1436 AH, 8 August 2015, aged about eighty-three. One sentence in the English article's biography section gives 9 August against its own lead and infobox; the record follows 8 August, with the Arabic article and Wikidata.{cite:wikipedia-wahba-zuhayli-ar}{cite:wikidata-wahba-zuhayli}
 
-## Referensi
+## Sources
 
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

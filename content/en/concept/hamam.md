@@ -2,21 +2,20 @@
 id: concept/hamam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hamam.md}
+translators: [ai]
 ---
 
 ## Nature
-Burung yang terkenal. {cite:canon-ibn-sina-print-v1 p.492}
+A well-known bird. {cite:canon-ibn-sina-print-v1 p.492}
 
 ## Temperament
-Anak burung memiliki panas dan kelembapan berlebih; burung yang tumbuh di dalamnya lebih ringan; dan telurnya sangat panas. {cite:canon-ibn-sina-print-v1 p.492}
+The nestlings have heat and a surplus of moisture; the fledged birds are lighter; their eggs are very hot. {cite:canon-ibn-sina-print-v1 p.492}
 
-## Kata kerja dan Properti
-Pada anak kecil, kelembapan berlebih padat. {cite:canon-ibn-sina-print-v1 p.492}
+## Actions
+In the nestlings the surplus moisture is thick. {cite:canon-ibn-sina-print-v1 p.492}
 
 ## Uses by organ
-Organ kepala: Darah merpati menghentikan mimisan yang disebabkan oleh membran otak. {cite:canon-ibn-sina-print-v1 p.492}
-Organ pencernaan: Burung kosong mencerna lebih ringan dan menghasilkan campuran yang lebih baik daripada yang muda; burung dengan semangat panas memakannya bersama anggur yang belum matang, ketumbar, dan daging mentimun, seperti yang tertulis dalam buku; telurnya berat. {cite:canon-ibn-sina-print-v1 p.492}
-Organ mata: Kotoran mandi membantu mengatasi bintik putih yang terjadi setelah penyembuhan tukak kornea. {cite:canon-ibn-sina-print-v1 p.492}
+Organs of the head: dove's blood stops the nosebleed that comes from the membrane of the brain. {cite:canon-ibn-sina-print-v1 p.492}
+Organs of digestion: the fledged birds digest more lightly and make better humour than the nestlings; the hot-humoured are to eat them with unripe grape, coriander and cucumber pulp, the book says; its eggs are heavy. {cite:canon-ibn-sina-print-v1 p.492}
+Organs of the eye: pigeon dung helps the white spot that follows the healing of an ulcer in the cornea. {cite:canon-ibn-sina-print-v1 p.492}
 

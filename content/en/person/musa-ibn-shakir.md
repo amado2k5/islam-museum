@@ -2,14 +2,13 @@
 id: person/musa-ibn-shakir
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/musa-ibn-shakir.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Musa ibn Shakir adalah ayah dari tiga insinyur yang dikenal sebagai Banu Musa. Al-Zarkali mencatat kematiannya sekitar tahun 200 H, sekitar 815 M, dan tidak menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 323}.
+Musa ibn Shakir was the father of the three engineers known as the Banu Musa. Al-Zirikli dates his death to about 200 AH, about 815 CE, and gives no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 323}.
 
-## Kehidupannya
-Di masa mudanya, ia adalah pencuri di jalan; ia menyesalinya dan masuk ke pelayanan al-Ma'mun. Ia mempelajari astronomi dan bentuk bola langit. Kemudian ia meninggal saat anak-anaknya masih kecil, sehingga mereka ditempatkan di Rumah Kebijaksanaan dan menjadi terkemuka; Al-Zarkili, sang pembaca, merujuk pada mereka di pintu masuk Muhammad ibn Musa yang tertua, yang meninggal pada tahun 259 H {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 323}. Anak-anaknya adalah [[person/muhammad-ibn-musa-ibn-shakir|Muhammad]], [[person/ahmad-ibn-musa-ibn-shakir|Ahmed]] و [[person/al-hasan-ibn-musa-ibn-shakir|Al-Hassan]], dan institusi tersebut adalah [[group/bayt-al-hikma|Rumah Kebijaksanaan]].
+## His life
+In his youth he was a highway robber; he repented and entered the service of al-Ma'mun. He learned astrology and the form of the celestial spheres. He then died while his sons were small, and they were placed in the House of Wisdom and became distinguished; al-Zirikli refers the reader for them to the entry on the eldest, Muhammad ibn Musa, who died in 259 AH {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 323}. His sons were [[person/muhammad-ibn-musa-ibn-shakir|Muhammad]], [[person/ahmad-ibn-musa-ibn-shakir|Ahmad]] and [[person/al-hasan-ibn-musa-ibn-shakir|al-Hasan]], and the institution is the [[group/bayt-al-hikma|House of Wisdom]].
 
-## Karya-karyanya
-Al-Zarkali mengaitkan kepadanya sebuah buku berjudul "The Degree" dalam sebuah manuskrip tentang sifat tujuh planet tersebut {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 323}.
+## His works
+Al-Zirikli attributes to him a book titled al-Darajat, in manuscript, on the natures of the seven planets {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 323}.

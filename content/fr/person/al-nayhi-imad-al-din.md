@@ -2,17 +2,11 @@
 id: person/al-nayhi-imad-al-din
 lang: fr
 source_lang: en
-translation_of: ar@dba1654261b721795a78da3f4735d313e229a03d
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-08
-  source: content/en/person/al-nayhi-imad-al-din.md and localized fields from data/person/al-nayhi-imad-al-din.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-nayhi-imad-al-din.md}
 ---
-## Présentation
-‘Imad al-Din Abu Muhammad ‘Abd al-Rahman b. ‘Abdallah al-Nayhi le Shafi’i – de Nayh, une petite ville entre Sijistan et Isfarayin ; Ibn al-Sam'ani dit dans al-Ansab qu'il était "un imam vertueux, instruit et travaillant, un mémoriseur d'or, avide de hadith et de sa propagation, pieux, béni, beaucoup priant et adorant, de bon caractère." {cite:shadharat-dhahab p. 628-629}
+## Vue d'ensemble
+Imad al-Din Abu Muhammad Abd al-Rahman ibn Abdullah al-Nihy al-Shafi'i — originaire de Nayeh, une petite ville entre le Sijistan et l'Isfarayen ; Ibn al-Sam'ani, dans sa généalogie, a déclaré qu'il était « noble de caractère, instruit et travailleur, connaissait l'or par cœur, passionné par la transmission des hadiths, religieux, béni, priait et vénérait souvent, et avait une personnalité noble ». {cite:shadharat-dhahab p. 628-629}
 
-## Son madhhab
-Il a lu le fiqh sous al-Baghawi et une grande compagnie d'érudits a été formée sur lui ; Ibn al-Sam'ani a assisté à ses séances de dictée à Marw. Cheikh des Shafi'is de ce pays, il a un livre dans le madhhab que Ibn al-Salah a inspecté et extrait pour les raretés. Il mourut en 548. {cite:shadharat-dhahab p. 628-629}
+## Secte
+Il étudia le droit sous la direction d'al-Baghawi, et un large groupe d'érudits fut formé sous sa direction ; Ibn al-Sam'ani assista aux séances de dictée à Marw. Érudit shafi'i dans ce pays, il fit examiner par Ibn Salah un livre sur l'école, accompagné de citations rares. Il mourut en Sha'ban 548 H. {cite:shadharat-dhahab p. 628-629}

@@ -2,14 +2,13 @@
 id: place/sarvestan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/sarvestan.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Di Masjid Buldan, Sarwistan terletak di wilayah Fars antara Shiraz dan Vasa, dan mencakup desa, kebun buah, dan lahan pertanian. {cite:mujam-al-buldan-sader-1995 3 p.217}
+In the Mu'jam al-buldan Sarwistan is a district of Fars between Shiraz and Fasa, with villages, orchards and farmland. {cite:mujam-al-buldan-sader-1995 3 p.217}
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut menempelkan gambar Qusra pada Alu, menamai tempat itu sebagai negara Persia yang terdiri dari desa, kebun buah, dan lahan pertanian, menempatkannya di antara Shiraz dan Fassa. Ini adalah seluruh entri: tidak membawa sejarah, tidak ada orang, tidak ada bangunan, tetapi menunjukkan bahwa nama ini dikenal di jalan antara kedua kota ini pada masa Yaqut. {cite:mujam-al-buldan-sader-1995 3 p.217}
+Yaqut fixes the vowelling with a kasra on the waw, calls the place a country of Fars containing villages, orchards and farmland, and puts it between Shiraz and Fasa. That is the whole entry: it holds no history, no people and no buildings, but it shows that the name was known on the road between those two cities in Yaqut's time. {cite:mujam-al-buldan-sader-1995 3 p.217}
 
 ## The museum's identification
-Catatan museum menyebutkan Sarvestan sebagai kota di Provinsi Fars, Iran, yang umumnya sesuai dengan lokasi Yaqut antara Shiraz dan Fasa. Yaqoot tidak menambahkan apa pun selain itu.
+The museum's record lists Sarvestan as a city in Fars Province, Iran, which agrees in general with Yaqut's placing of it between Shiraz and Fasa. Yaqut adds nothing beyond that.

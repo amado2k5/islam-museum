@@ -2,19 +2,18 @@
 id: person/atiya-fyzee
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/atiya-fyzee.md}
+translators: []
 ---
-# Atiyah Faydi
+# Atiya Fyzee
 
 ## Summary
-Atiya Faizhi (1 Agustus 1877 – 4 Januari 1967) adalah seorang penulis, aktivis sosial, dan pelindung seni dari Bombay. Artikel Wikipedia bahasa Inggris menggambarkannya sebagai wanita Asia Selatan pertama yang belajar di Universitas Cambridge. Tidak ada artikel tentang dirinya di Wikipedia bahasa Arab, sehingga teks ini ditulis dari artikel bahasa Inggris dan Urdu. Dia menjadi terkenal di seluruh India karena buku harian Urdu-nya tentang masa tinggalnya di London untuk pelatihan pendidikan, menulis buku-buku perintis tentang musik India, menikah dengan pelukis Samuel Faizhi Rahimeen pada tahun 1912, dan pindah bersamanya ke Karachi pada tahun 1948, di mana dia meninggal pada tahun 1967. {cite:wikipedia-atiya-fyzee-en} {cite:wikidata-atiya-fyzee}
+Atiya Fyzee (1 August 1877 – 4 January 1967) was an Indian writer, social reformer and patron of the arts from Bombay, described by the English article as the first woman from South Asia to attend the University of Cambridge. She became known across India for Zamana-i-Tahsil, the Urdu diary of her London teacher-training stay, and wrote pioneering books on Indian music. In 1912 she married the painter Samuel Fyzee-Rahamin, and in 1948 she moved with him to Karachi, where she died in 1967. {cite:wikipedia-atiya-fyzee-en} {cite:wikidata-atiya-fyzee}
 
-## Kehidupan Awalnya dan London
-Ia lahir di Konstantinopel dalam keluarga Bohra Suleimani dari keluarga Taib Ji, yang terhubung dengan elit Muslim reformis di Bombay, dan Badruddin Taib Ji adalah paman buyutnya. Ia datang ke London pada tahun 1906 untuk berlatih di Maria Grey College, di mana ia biasa menulis buku harian dalam bahasa Urdu, yang ia kirimkan kepada saudara perempuannya Zahra dan Nazli. Zahra mengedit buku harian tersebut dan menerbitkannya secara bertahap di majalah perempuan 'Tahdheeb Niswan,' dan menerbitkannya dalam sebuah buku pada tahun 1921 berjudul 'Zamana Tahsil.' Di London, ia beralih ke lingkaran intelektual India dan Inggris, bertemu Muhammad Iqbal dan lainnya, dan kemudian menerbitkan surat-suratnya kepada mereka. {cite:wikipedia-atiya-fyzee-en} {cite:wikipedia-atiya-fyzee-ur}
+## Early life and London
+She was born in Constantinople into a Sulaimani Bohra family of the Tyabji kin, connected to Bombay's reforming Muslim elite; her great-uncle was Badruddin Tyabji. She came to London in 1906 for teacher training at Maria Grey College, keeping a diary in Urdu that she sent home to her sisters Zehra and Nazli. Edited by Zehra and published in instalments in the women's journal Tehzeeb-e-Niswan, the diary made her reputation; it appeared in book form in 1921 as Zamana-i-Tahsil. In London she moved in Indian and British intellectual circles and met, among many others, Muhammad Iqbal, whose letters to her she later published. {cite:wikipedia-atiya-fyzee-en} {cite:wikipedia-atiya-fyzee-ur}
 
-## Menulis dan Mengeditnya
-Buku-bukunya dalam bahasa Inggris tentang musik India, 'Indian Music' (1914) dan 'Indian Music' (1925), adalah beberapa studi paling awal yang ditulis oleh penulis India tentang topik ini. Dia berkorespondensi dengan Shibli Nomani dan Iqbal, dan surat serta persahabatannya menjadi luas hingga memicu kontroversi dalam hidupnya. Dalam sebuah konferensi pendidikan di Aligarh tahun 1926, dia menyuarakan penolakan pemenjaraan wanita yang mengenakan hijab dan membela kebebasan bergerak mereka. Bersama suaminya, dia mendirikan rumah mereka di Bombay yang disebut 'Iwan Rifaat' sebagai pusat untuk seni, musik, dan pertemuan sastra. {cite:wikipedia-atiya-fyzee-en} {cite:wikipedia-atiya-fyzee-ur}
+## Writing and reform
+Her books on Indian music, Indian Music (1914) and The Music of India (1925), were among the earliest English-language studies of the subject by an Indian author. She corresponded with Shibli Nomani and Iqbal, and her letters and friendships were famous enough to attract controversy in her lifetime. At an educational conference at Aligarh in 1926 she spoke against the seclusion of women in purdah and for women's freedom of movement. With her husband she made their Bombay home, Aiwan-i-Rifat, a centre of art, music and literary gatherings. {cite:wikipedia-atiya-fyzee-en} {cite:wikipedia-atiya-fyzee-ur}
 
-## Karachi dan tahun-tahun akhirnya
-Pada tahun 1948, pasangan ini pindah ke Karachi atas undangan Muhammad Ali Jinnah, dan mereka mendirikan kembali pameran dan perpustakaan 'Iwan Rifaat'. Setelah kematian Janah, mereka diusir dari rumah yang ditetapkan, jatuh miskin, dan terpaksa menjual karya dari koleksi mereka untuk mencari nafkah. Atiya Faizhi meninggal di Karachi pada 4 Januari 1967. Artikel berbahasa Urdu menempatkan makamnya di samping makam suaminya di bagian Sulaimani Bohra, pemakaman Miwa Shah. {cite:wikipedia-atiya-fyzee-ur} {cite:wikidata-atiya-fyzee}
+## Karachi and last years
+In 1948, at Muhammad Ali Jinnah's invitation, the couple moved to Karachi, where they re-created Aiwan-i-Rifat as a gallery and library. After Jinnah's death they were evicted from the house allotted to them, fell into poverty and sold works from their collection to live. Atiya Fyzee died in Karachi on 4 January 1967; the Urdu article places her grave beside her husband's in the Sulaimani Bohra enclosure of the Mewa Shah cemetery. {cite:wikipedia-atiya-fyzee-ur} {cite:wikidata-atiya-fyzee}

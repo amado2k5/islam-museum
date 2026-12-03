@@ -2,17 +2,17 @@
 id: person/miskin-al-sufi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/miskin-al-sufi.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b50, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/136-137" }
 ---
-## Ringkasan
-Miskin ibn Ubayd al-Sufi menemani sahabat Ibrahim ibn Adham, dan mengikuti jalannya dalam monoteisme dan asketisme. Biografi dirinya [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Terjemahan 487) pada halaman 136 dan 137. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/136}
+## Summary
+Miskin ibn Ubayd al-Sufi kept company with the followers of Ibrahim ibn Adham and took his path in tawhid and asceticism. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him notice 487 in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], on pages 136 and 137. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/136}
 
-## Kategori Asketisme
-Miskin menceritakan dari Al-Mutawakkil ibn al-Husayn al-'Abid bahwa Ibrahim ibn Adham berkata: Asketisme terdiri dari tiga jenis: asketisme wajib, asketisme yang berbudi luhur, dan asketisme keselamatan. Dengan demikian, asketisme wajib berarti asketisme dalam hal yang dilarang, asketisme dalam kebajikan adalah asketisme dalam apa yang sah, dan asketisme adalah keselamatan dan asketisme dalam keraguan. Laporan ini disampaikan dari Miskine Muhammad ibn al-Husayn al-Barjalani, dan dari beliau Abu Bakr ibn Abi al-Dunya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}
+## Three kinds of asceticism
+Miskin relates from al-Mutawakkil ibn al-Husayn al-Abid that Ibrahim ibn Adham said: asceticism has three kinds, obligatory asceticism, supererogatory asceticism and asceticism of safety. Obligatory asceticism is abstention from the forbidden; supererogatory asceticism is abstention from the permissible; asceticism of safety is abstention from doubtful matters. The report reaches Abu Nu'aym through Muhammad ibn al-Husayn al-Barjalani, and it is transmitted onward by Abu Bakr ibn Abi al-Dunya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/137}
 
-## Pepatah lain: kesedihan adalah kesedihan
-menerjemahkan untuknya [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Kembali di bagian kesepuluh dari "[[work/hilyat-al-awliya|Ornamen para santo]]" (Biografi cetak 527) pada halaman 159, urutan 528, menggambarkannya sebagai 'sekutu kesedihan, penyalur kata-kata para Imam dan Ikhwanul Muslimin.' {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159}
+## A second notice: two kinds of sorrow
+[[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a second notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 527 and sequence 528, on page 159, where he is described as an ally of sorrows who transmits the words of the imams and the brothers. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159}
 
-Muhammad ibn al-Husayn menceritakan dari Miskin ibn Ubayd al-Sufi, yang berkata: Al-Mutawakkil ibn al-Husayn al-'Abid menceritakan kepadaku, ia berkata: Ibrahim ibn Adham berkata: 'Kesedihan adalah kesedihan bagimu dan duka bagimu.' Jadi kesedihan yang mendukungmu adalah kesedihanmu untuk akhirat dan kebaikannya, dan kesedihan yang menimpamu adalah kesedihanmu untuk dunia dan perhiasannya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159}
+Muhammad ibn al-Husayn relates from Miskin ibn Ubayd al-Sufi, who said: al-Mutawakkil ibn al-Husayn al-Abid told me that Ibrahim ibn Adham said: sorrow has two kinds: a sorrow that is for you and a sorrow that is against you. The sorrow that is for you is your grief over the hereafter and its good; the sorrow that is against you is your grief over the world and its adornment. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159}

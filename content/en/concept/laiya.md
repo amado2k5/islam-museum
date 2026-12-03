@@ -2,21 +2,20 @@
 id: concept/laiya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/laiya.md}
+translators: [ai]
 ---
 
 ## Nature and selection
-Pohon di lereng bukit dengan bunga dengan aroma manis ringan merumput lebah; mungkin pohon yang disebut dalam teks (bacaan tidak pasti), meskipun penulis mengatakan ia tidak mengonfirmasi hal ini. Kekuatannya mirip dengan marobium, tetapi lebih lemah; itu adalah Yato' (Sberg). Catatan editor menempatkannya di antara pohon tanaman {cite:canon-ibn-sina-print-v1 p.539}.
+A foothill tree with a flower faintly sweet-smelling that bees graze; it may be the tree called by names in the text (the reading is uncertain), though the author says he does not verify it. Its power is akin to that of marrubium, but weaker; it is a yatu' (spurge). The editor's note places it among the spurges {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Temperament
-Panas dan kering di derajat kedua; juga dikatakan panas dan kering hingga derajat keempat {cite:canon-ibn-sina-print-v1 p.539}.
+Hot and dry in the second degree; it is also said to be hot and dry to the fourth {cite:canon-ibn-sina-print-v1 p.539}.
 
-## Kata kerja dan Properti
-Buku itu mengatakan bahwa jika sebagian susunya dibuang ke kolam ikan, ia akan 'memadamkan' (yang merupakan ungkapan dalam buku) {cite:canon-ibn-sina-print-v1 p.539}.
+## Actions and properties
+The book says that if some of its milk is thrown into a fish pool it 'puts it out' (the book's word) {cite:canon-ibn-sina-print-v1 p.539}.
 
-## Organ makanan
-membuat seseorang muntah parah {cite:canon-ibn-sina-print-v1 p.539}.
+## Digestion and the organs of nourishment
+It makes one vomit strongly {cite:canon-ibn-sina-print-v1 p.539}.
 
 ## Excretory organs
-Itu mengencerkan air. {cite:canon-ibn-sina-print-v1 p.539}.
+It loosens water {cite:canon-ibn-sina-print-v1 p.539}.

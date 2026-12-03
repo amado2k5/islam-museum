@@ -2,21 +2,20 @@
 id: concept/tariqulyun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/tariqulyun.md}
+translators: [ai]
 ---
 
 ## Nature
-Dioscorides menggambarkan tanaman pesisir. Ketika laut naik, tanaman itu menutupi tanaman, tetapi tidak berada di bawah air maupun terpisah darinya. Daunnya mirip dengan yang ditemukan pada tanaman yang disebut Atatis, tetapi lebih tebal, dengan batang hampir panjang dan bercabang di bagian atas. {cite:canon-ibn-sina-print-v1 p.506}
+Dioscorides describes a plant of the coasts. When the sea rises it covers the plant, but it is neither under the water nor apart from it. Its leaves resemble those of the plant called atatis, but are thicker, and its stalk is about a span long and split at the top. {cite:canon-ibn-sina-print-v1 p.506}
 
-## Warna dan Akar
-Buku tersebut menyatakan bahwa tanaman ini berubah warna tiga kali sehari: putih di pagi hari, setengah ungu di tengah hari, dan merah muda di malam hari. Akarnya berwarna putih dan harum, dan saat dicicipi, lidah menjadi hangat. {cite:canon-ibn-sina-print-v1 p.507}
+## Colour and root
+The book says the plant changes colour three times a day: white in the morning, near purple at midday and bright red in the evening. Its root is white and sweet-smelling, and when tasted it warms the tongue. {cite:canon-ibn-sina-print-v1 p.507}
 
 ## Temperament
-Biasanya hangat. {cite:canon-ibn-sina-print-v1 p.507}
+It inclines to heat. {cite:canon-ibn-sina-print-v1 p.507}
 
 ## Excretory organs
-Jumlah kecil saat dikonsumsi dalam anggur memurnikan perut lebih dari air dan meningkatkan buang air kecil. Pengukuran yang sama ini dikecualikan dalam tulisan ini. {cite:canon-ibn-sina-print-v1 p.507}
+A small measure of it taken in wine purges the belly more than water does and increases the urine. The measure itself is left out of this entry. {cite:canon-ibn-sina-print-v1 p.507}
 
-## toksin
-Buku tersebut mengatakan obat ini dikonsumsi untuk menghindari bahaya racun sebelum penawar lain. {cite:canon-ibn-sina-print-v1 p.507}
+## Poisons
+The book says it is taken to ward off the harm of poisons before other antidotes. {cite:canon-ibn-sina-print-v1 p.507}

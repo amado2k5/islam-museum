@@ -2,25 +2,24 @@
 id: person/hina-jilani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hina-jilani.md}
+translators: []
 ---
 # Hina Jilani
 
-Hina Jilani (lahir 19 Desember 1953) adalah seorang pengacara di Mahkamah Agung Pakistan dan aktivis hak asasi manusia di Lahore. Ia ikut mendirikan firma hukum perempuan pertama dan pusat bantuan hukum pertama di Pakistan bersama kakaknya, Asma Jahangir. Ia adalah salah satu pendiri Komisi Hak Asasi Manusia Pakistan dan Women's Action Forum. Ia pernah memegang posisi senior PBB termasuk Perwakilan Khusus Sekretaris Jenderal untuk Pembela Hak Asasi Manusia, dan merupakan anggota The Elders. {cite:wikipedia-hina-jilani-ar} {cite:wikipedia-hina-jilani-en} {cite:wikipedia-hina-jilani-ur} {cite:wikidata-hina-jilani}
+Hina Jilani (born 19 December 1953) is a Pakistani lawyer at the Supreme Court of Pakistan and a human-rights advocate from Lahore. With her elder sister Asma Jahangir she co-founded Pakistan's first all-women law firm and its first legal aid centre; she is a founder of the Human Rights Commission of Pakistan and the Women's Action Forum, served the United Nations in senior human-rights roles, and is a member of The Elders. {cite:wikipedia-hina-jilani-en} {cite:wikipedia-hina-jilani-ar} {cite:wikipedia-hina-jilani-ur} {cite:wikidata-hina-jilani}
 
-## Kehidupan Awal dan Kariernya
+## Early life and career
 
-Gilani lahir dan besar di Lahore; artikel bahasa Inggris dan Wiki mencatat data kelahirannya pada 19 Desember 1953, sementara artikel Arab dan Urdu cukup untuk 1953. Dia mulai berpraktik hukum pada tahun 1979 di kantor pengacara Ijaz Hussain Batalvi, di Pakistan di bawah pemerintahan militer. Pada Februari 1980, bersama Asma Jahangir, dia mendirikan AGHS Legal Aid Cell di Lahore, praktik hukum wanita pertama di Pakistan, memperluas pekerjaannya dari bantuan hukum menjadi pendidikan hukum, penelitian, nasihat, dan perlindungan dari eksploitasi; pada tahun 1986, dia mendirikan pusat bantuan hukum pertama di Pakistan, dan pada tahun 1991, Dastak Women's Shelter. (Artikel dalam bahasa Urdu mencatat pendirian AGHS dan Women's Action Forum pada tahun 1987; tanggal artikel dalam bahasa Inggris di sini.)  {cite:wikipedia-hina-jilani-en} {cite:wikipedia-hina-jilani-ur}
+Jilani was born and raised in Lahore; the English article and Wikidata give her birth on 19 December 1953, while the Arabic and Urdu articles give the year only. She began practising law in 1979, joining the chamber of barrister Ijaz Hussain Batalvi while Pakistan was under martial law. In February 1980 she and Asma Jahangir co-founded AGHS Legal Aid Cell in Lahore, Pakistan's first all-female legal aid practice, whose work grew from legal aid for women into legal education, research, counselling and protection from exploitation; in 1986 she founded Pakistan's first legal aid centre, and in 1991 the Dastak women's shelter. (The Urdu article dates the founding of AGHS and the Women's Action Forum to 1987; the English article's dates are followed here.) {cite:wikipedia-hina-jilani-en} {cite:wikipedia-hina-jilani-ur}
 
-## Karya internasionalnya
+## International work
 
-Dari tahun 2000 hingga 2008, Jilani menjabat sebagai Perwakilan Khusus Sekretaris Jenderal PBB untuk situasi pembela hak asasi manusia, berpartisipasi dalam Komisi Penyelidikan Internasional tentang Darfur pada tahun 2004, dan dalam Misi Pencari Fakta PBB tentang konflik Gaza. Ia adalah anggota Organisasi Senator, kelompok pemimpin global yang didirikan oleh Nelson Mandela, dan dikenal secara global atas keahliannya dalam investigasi hak asasi manusia yang kritis, bekerja sebagai saudara perempuannya di bawah ancaman karena membela perempuan dan minoritas. {cite:wikipedia-hina-jilani-en} {cite:wikipedia-hina-jilani-ar}
+Jilani served from 2000 to 2008 as the UN Secretary-General's Special Representative on the situation of human rights defenders, and sat on the international commission of inquiry on Darfur in 2004 and on the UN fact-finding mission on the Gaza conflict. She is a member of The Elders, the group of global leaders founded by Nelson Mandela, and has been recognised among the world's leading human-rights defenders; like her sister, she has worked under threats arising from her defence of women and minorities. {cite:wikipedia-hina-jilani-en} {cite:wikipedia-hina-jilani-ar}
 
-## Agamanya
+## Religion
 
-Agamanya tercatat sebagai tidak diketahui, karena tidak ada sumber yang menyebutkan afiliasinya. Artikel berbahasa Inggris tidak menyebutkan agamanya dan tidak menyertakan kolom untuk agama; infobox artikel Arab memiliki kolom untuk agama yang kosong; artikel Urdu tidak berisi; dan tidak memuat Wikidata berharga tentang agama sama sekali. Ketiadaan konten keagamaan di sini benar-benar total. {cite:wikipedia-hina-jilani-en} {cite:wikipedia-hina-jilani-ar} {cite:wikipedia-hina-jilani-ur} {cite:wikidata-hina-jilani}
+Her faith is recorded as unknown, because no source names an affiliation for her. The English article makes no statement of her religion and carries no religion infobox field; the Arabic article's person infobox has a religion field which stands empty; the Urdu article is silent; and Wikidata carries no religion value at all. There is no religion content to record — the absence is complete. {cite:wikipedia-hina-jilani-en} {cite:wikipedia-hina-jilani-ar} {cite:wikipedia-hina-jilani-ur} {cite:wikidata-hina-jilani}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

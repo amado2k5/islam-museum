@@ -2,11 +2,10 @@
 id: event/khatt-humayun-1272
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/khatt-humayun-1272.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Dekrit kekaisaran (Garis Humayun) dikeluarkan pada tahun 1856 M (1272 H) atas nama Sultan [[person/abd-al-majid-i-uthmani|Abd al-Majid I]], menegaskan prinsip-prinsip Dekrit Gulhan dan penambahan hak istimewa serta kekebalan bagi warga negara non-Muslim di negara tersebut. {cite:dawlat-uthmaniyya-salabi p.376} Baca di dalam [[place/istanbul|Istanbul]].
+The Imperial Edict (Khatt-i Humayun) was issued in 1856 CE (1272 AH) in the name of the sultan [[person/abd-al-majid-i-uthmani|Abdulmejid I]], confirming the principles of the Gülhane edict and adding privileges and immunities for the non-Muslim subjects of the state. {cite:dawlat-uthmaniyya-salabi p.376} It was read out in [[place/istanbul|Istanbul]].
 
-## Apa saja isi dalamnya
-Negatif menggambarkannya sebagai lebih berani daripada yang pertama dan lebih bersemangat meminjam dari Barat. Di antara isinya adalah: penghapusan sistem pajak, mengakhiri suap dan korupsi, perekrutan yang setara antara Muslim dan lainnya, serta perlakuan yang setara bagi semua subjek tanpa memandang agama atau sekolah mereka. {cite:dawlat-uthmaniyya-salabi p.376}
+## What it contained
+Al-Salabi describes it as bolder than the first and more eager to borrow from the West. Among its contents: the abolition of the tax-farming system, the end of bribery and corruption, equality in conscription between Muslims and others, and equal treatment of all subjects whatever their religions and schools. {cite:dawlat-uthmaniyya-salabi p.376}

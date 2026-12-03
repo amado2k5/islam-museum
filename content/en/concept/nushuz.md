@@ -2,17 +2,13 @@
 id: concept/nushuz
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nushuz.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam bahasa tersebut, 'nashuz' berarti pengangkatan, dan dikatakan bahwa seorang wanita disebut 'nashz' ketika ia membangkang dan menolak suaminya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15706} Menurut Hanafi, istri meninggalkan rumah suaminya tanpa hak, sementara yang lain menganggap dia meninggalkan ketaatan wajib suami, dan juga dapat dikaitkan dengan suami. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15706} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15707}
+## Summary
+Nushuz in the lexicon means rising up; a wife is said to be nashiz when she disobeys her husband and withholds herself from him. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15706} For the Hanafis it is a wife leaving her husband's house without right; for others it is leaving the obedience owed to the husband, and it may also be attributed to the husband. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15706} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15707}
 
-## Kesimpulan Keseluruhan
-Ketidakpatuhan seorang wanita dilarang menurut para ahli hukum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15708} Tunjangan orang yang tidak patuh dan tempat tinggalnya dibebaskan menurut mayoritas ahli hukum sampai dia kembali ke ketaatan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15712} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15714} Seorang suami dapat mendisiplinkan istrinya yang memberontak dengan menegur, meninggalkan tempat tidur, dan tidak memukul dengan keras. Para ahli hukum berbeda pendapat mengenai pengaturan cara-cara ini. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15716} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15719} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15725} Jika perselisihan antara pasangan semakin memanas, penguasa akan mengirim dua arbiter dari keluarga mereka, dan mereka tidak sepakat apakah mereka akan menjadi agen atau penguasa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15729} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15733}
+## General ruling
+A wife's nushuz is forbidden in the jurists' view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15708} Most jurists hold that a nashiz wife loses maintenance and lodging until she returns to obedience. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15712} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15714} The husband may discipline her by admonition, by leaving her in bed and by beating that is not severe, and the jurists differ on the order of these measures. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15716} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15719} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15725} When the dispute between the spouses grows, the judge appoints two arbiters from their families, and the jurists differ on whether they are agents or judges. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15729} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15733}
 
-## Lokasi Pencarian
-Putusan mengenai tunjangan nafkah, sumpah, dan disiplin diperiksa dalam konteks masing-masing, dan putusan arbitrase dalam sengketa dirinci saat membahas perceraian dan khula. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15716} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15730}
-
-## In the Encyclopedia of Islamic Content
-Kartu ini mendefinisikan ketidakpatuhan seorang wanita kepada suaminya sebagai meninggalkan ketaatannya dalam apa yang diperintahkan atau menjadi lebih unggul dalam berurusan dengannya. Kartu ini menjadikan ketaatan istri kepada suaminya sebagai salah satu pilar terpenting dalam keluarga, dan menggambarkan mereka yang melanggar ketaatan ini sebagai pemberontakan. {cite:islamenc 114/22545}
+## Where it is discussed
+Maintenance, the rotation of nights and discipline are treated under their own headings, and arbitration in dispute is treated in the entries on divorce and khul'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15716} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15730}

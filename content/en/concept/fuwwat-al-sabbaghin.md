@@ -2,30 +2,29 @@
 id: concept/fuwwat-al-sabbaghin
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/fuwwat-al-sabbaghin.md}
+translators: [ai]
 ---
 
 ## Nature
-Rasanya astringen, seperti kepahitan kayu ek {cite:canon-ibn-sina-print-v1 p.625}
+It is astringent in taste, of the taste of oak gall {cite:canon-ibn-sina-print-v1 p.625}
 
-## Kata kerja dan Properti
-membersihkan secara sedang {cite:canon-ibn-sina-print-v1 p.625}
+## Actions and properties
+It cleanses moderately {cite:canon-ibn-sina-print-v1 p.625}
 
-## Ornamen
-Jika diaplikasikan dengan cuka pada daun palem, bentuknya mirip, dan jika diaplikasikan dengan cuka pada vitiligo putih, ia juga menyembuhkan dan membersihkan kulit dari bekas apa pun. {cite:canon-ibn-sina-print-v1 p.625}
+## Cosmetics
+Applied with vinegar to ringworm it cures it, smeared with vinegar on white vitiligo it cures it too, and it cleanses the skin of every mark {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Joints
-Obat ini diberikan bersama air dari kedua benua, karena bermanfaat bagi sciatica dan kelumpuhan akibat kelemahan sensorik, dan diberikan bersama rhubarb Cina untuk stroke atau jatuh. {cite:canon-ibn-sina-print-v1 p.625}
+Given with the water of qaratin it benefits sciatica and the palsy that comes with an impairment of sensation, and it is given with Chinese rhubarb for a blow or a fall {cite:canon-ibn-sina-print-v1 p.625}
 
-## Organ makanan
-Buahnya diberikan bersama Oxymil untuk mengatasi pembengkakan limpa, dan membersihkan hati serta membuka penyumbatan pada kedua jenis, yang merupakan sifat khusus. {cite:canon-ibn-sina-print-v1 p.625}
+## Digestion and the organs of nourishment
+Its fruit is given with oxymel for swellings of the spleen, and it cleanses the liver and opens the obstructions of both, which is its special property {cite:canon-ibn-sina-print-v1 p.625}
 
 ## Excretory organs
-Obat ini sangat meningkatkan buang air kecil, sampai-sampai dapat menyebabkan seseorang berdarah, dan mereka yang meminumnya sebaiknya mandi setiap hari, menurut buku tersebut {cite:canon-ibn-sina-print-v1 p.626}
+It promotes urine strongly, so that it may even make one pass blood, and the one who drinks it must bathe every day, the book says {cite:canon-ibn-sina-print-v1 p.626}
 
-## toksin
-Cabangnya bersama dengan daunnya bermanfaat untuk gigitan hama {cite:canon-ibn-sina-print-v1 p.626}
+## Poisons and bites
+Its branches with its leaves benefit the bites of vermin {cite:canon-ibn-sina-print-v1 p.626}
 
 ## Womb, menses and desire (labelled book listing, held for the founder's ruling)
-Buku ini menyebutkan hal ini, sebagai suppositoria, sebagai alasan untuk mendorong menstruasi dan keguguran {cite:canon-ibn-sina-print-v1 p.626}
+The book lists it, taken as a suppository, as promoting the menses and bringing down the foetus {cite:canon-ibn-sina-print-v1 p.626}

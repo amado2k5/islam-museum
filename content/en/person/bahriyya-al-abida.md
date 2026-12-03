@@ -2,17 +2,17 @@
 id: person/bahriyya-al-abida
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bahriyya-al-abida.md}
+translators: ["Claude Code (OCR-harvest worker E), claude-opus-5-5, translation"]
+provenance: { generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "source/sifat-al-safwa-tartusi-2012 p.714" }
 ---
-## Ringkasan
-Kebebasan para pemuja dari para pemuja [[place/basra|Basra]] dalam [[work/sifat-al-safwa|Karakteristik elit]] (Terjemahan 601), dan ia rajin, mengadakan pertemuan di mana ia dikenang, dan setiap kali ia berbicara, ia menjadi gelisah dan menggigil. {cite:sifat-al-safwa-tartusi-2012 p.714}
+## Summary
+Bahriyya al-Abida is among the women ascetics of [[place/basra|Basra]] in [[work/sifat-al-safwa|Sifat al-Safwa]] (no. 601); she was strenuous in devotion and held a gathering in which she admonished, and when she spoke she trembled and shivered. {cite:sifat-al-safwa-tartusi-2012 p.714}
 
-## Permohonannya dan rasa laparnya
-Diceritakan dari Rabah ibn Abi al-Jarrah bahwa ia melihat Anna menangis dan memberitahu Tuhan bahwa ia telah meninggalkannya basah dan datang kepadanya saat masih dalam kepala, meminta agar ia mencium kepala zakar seperti seadanya. Ia mencium bau unta, dan kelaparan telah mengganggunya. Ia tinggal selama empat puluh hari, hanya makan beberapa kacang arab. {cite:sifat-al-safwa-tartusi-2012 p.714}
+## Her prayer and her hunger
+From Rabah ibn Abi al-Jarrah: he saw her weeping and telling her Lord that she had left Him when she was a fresh date and come to Him a dry one, asking Him to accept the dry date as it was. She had some beauty, hunger had worn her down, and she once went forty days eating nothing but a little chickpea. {cite:sifat-al-safwa-tartusi-2012 p.714}
 
-## Dari kata-katanya
-mereka menceritakan [[person/ahmad-ibn-abi-al-hawari|Ahmad ibn Abi al-Hawari]] Dari seorang wanita tua dari Basra, dia dengan bebas mendengar kata-katanya: Jika hati meninggalkan keinginan, ia memperoleh pengetahuan dan mengikutinya, serta menanggung segala sesuatu yang ditolak. {cite:sifat-al-safwa-tartusi-2012 p.714}
+## From her words
+[[person/ahmad-ibn-abi-al-hawari|Ahmad ibn Abi al-Hawari]] reports from an old woman of Basra that she heard Bahriyya say: "When the heart leaves its desires it becomes familiar with knowledge and follows it, and bears all that comes upon it." {cite:sifat-al-safwa-tartusi-2012 p.714}
 
-## Untuk pengunjung muda
-Bahriya, seorang wanita dari Basra, biasa berkhotbah kepada orang-orang di pertemuannya, mengatakan bahwa hati yang meninggalkan keinginan mencintai pengetahuan.
+## For young visitors
+Bahriyya was a woman of Basra who taught people in her own gathering, and said that a heart which leaves its cravings comes to love knowledge.

@@ -2,11 +2,10 @@
 id: place/bolnisi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/bolnisi.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Polynesi adalah sebuah tempat di Georgia. Tidak ada entri di dua volume Reading Complex of Countries untuk museum ini, maupun di iDAI.gazetteer, sehingga halaman ini hanya mengandalkan apa yang tercatat dalam peta Pleiades.
+Bolnisi is a place in Georgia. It has no entry in the two volumes of Yaqut's Mu'jam al-buldan read for this museum and none in the iDAI.gazetteer, so this page rests only on what the Pleiades gazetteer records.
 
 ## In the Pleiades gazetteer
-Buku Pleiades, referensi terbuka untuk situs kuno, mencantumkan tempat ini dengan judul 'Polnesi' (nomor Pleiades 863760), diklasifikasikan sebagai monumen, dengan aktivitas terdokumentasi dari tahun 300 M hingga 1999 M. Satu nama, 'Polnessy' dalam bahasa Inggris, tercatat, didokumentasikan dari sekitar tahun 1900 M hingga 1999 M. Deskripsinya hanya menyatakan bahwa ini adalah situs kuno yang disebutkan dalam Atlas Barrington, peta 88, kotak grid C3, dan menandai tempat ini dengan prasasti dan kuil. {cite:pleiades 863760}
+Pleiades, the open gazetteer of ancient places, lists this place under the title «Bolnisi» (Pleiades no. 863760), classed as a monument, with activity attested from 300 CE to 1999 CE. It records one name, «Bolnisi» in English, attested from about 1900 CE to 1999 CE. Its description says only that this is an ancient place cited in the Barrington Atlas, map 88, grid square C3, and it tags the place with an inscription and a temple. {cite:pleiades 863760}

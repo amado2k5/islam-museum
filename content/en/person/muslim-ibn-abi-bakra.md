@@ -2,12 +2,11 @@
 id: person/muslim-ibn-abi-bakra
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muslim-ibn-abi-bakra.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Muslim ibn Abi Bakrah, Ibn [[person/abu-bakra-al-thaqafi|Abu Bakra al-Thakafi]], pemilik pemandian ketiga di Basra, di Bilaabad, dan disebutkan dalam sebuah narasi [[event/basra-bathhouse-permissions|Izin untuk mendirikan pemandian di Basra]]. {cite:futuh-buldan-maarif-1407}
+Muslim ibn Abi Bakra, son of [[person/abu-bakra-al-thaqafi|Abu Bakra al-Thaqafi]], owner of the third bathhouse in Basra in Balalabadh, and mentioned in the account of [[event/basra-bathhouse-permissions|the permission for bathhouses in Basra]]. {cite:futuh-buldan-maarif-1407}
 
-## Kamar mandi
-Ia biasa mengambil sekitar seribu dirham setiap hari dari pemandian mandi, bersama dengan makanan dalam jumlah besar. Ayahnya mengatakan bahwa ia tidak menganggap Abdulrahman layak untuk pekerjaan dan tidak melihat bahwa ia kekurangan bantuan dari saudara-saudaranya, sehingga ia menyerahkan pemandian itu kepada saudaranya Abdulrahman. Abdulrahman mengungkapkan penghasilannya dan memberikan izin kepada orang-orang untuk membangun rumah pemandian. {cite:futuh-buldan-maarif-1407}
+## The bathhouse
+He took about a thousand dirhams a day from the bathhouse, and a great deal of food. His father told him that he did not see him fit for a post of office, and did not see him falling short of his brothers in benefit, so he left the bathhouse to his brother Abd al-Rahman. Abd al-Rahman disclosed his income and gave people permission to build bathhouses. {cite:futuh-buldan-maarif-1407}

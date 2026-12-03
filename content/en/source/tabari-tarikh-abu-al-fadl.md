@@ -2,12 +2,10 @@
 id: source/tabari-tarikh-abu-al-fadl
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/tabari-tarikh-abu-al-fadl.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Sejarah Para Rasul dan Raja" — Al-Tabari, Abu al-Fadl Ibrahim, Dar Al-Ma'arif di Mesir. Sumber utama — Buku — dalam bahasa Arab. Edisi Dar Al-Ma'arif di Mesir (Seri: Harta Karun Orang Arab), Edisi Kedua, disunting oleh Muhammad Abu Al-Fadl Ibrahim, dalam sebelas jilid. Ini adalah edisi yang dibacakan sebagai referensi dalam materi ini.
+## Overview
+Tarikh al-Rusul wa al-Muluk by al-Tabari, Dar al-Ma'arif, Egypt (Dhakha'ir al-Arab series), 2nd edition, edited by Muhammad Abu al-Fadl Ibrahim, in eleven volumes. It is the edition cited in this entry. Primary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 718 catatan museum.
+This source is cited in 718 museum records.

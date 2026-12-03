@@ -2,17 +2,16 @@
 id: person/riza-kayaalp
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/riza-kayaalp.md}
+translators: []
 ---
-## Ringkasan
-Rida Kayalip adalah pegulat Rumania-Turki di kelas berat 130 kg, lahir di Yozgat pada 10 Oktober 1989, dan bertanding dengan nama Ankara Eski Club. Ia telah memenangkan Kejuaraan Dunia sebanyak lima kali, Kejuaraan Eropa tiga belas kali, medali perak di Olimpiade Rio 2016, dan medali perunggu di London 2012 dan Tokyo 2020. {cite:wikipedia-riza-kayaalp-en} {cite:wikidata-riza-kayaalp}
+## Summary
+Rıza Kayaalp is a Turkish Greco-Roman wrestler at 130 kg, born in Yozgat on 10 October 1989, competing for Ankara ASKİ. He has won the world championship five times and the European championship thirteen times, with an Olympic silver medal at Rio 2016 and bronze medals at London 2012 and Tokyo 2020. {cite:wikipedia-riza-kayaalp-en} {cite:wikidata-riza-kayaalp}
 
 ## Career
-Cayaleb memenangkan Kejuaraan Dunia pada tahun 2011, 2015, 2017, 2019, dan 2022; di final tahun 2011 di Istanbul, ia mengalahkan Michaín López dari Kuba, yang kemudian menjadi pegulat Rumania terbesar dalam sejarah Olimpiade, menambah dua medali perak dunia pada tahun 2014 dan 2023. {cite:wikipedia-riza-kayaalp-en} Ia berpartisipasi dalam tiga belas Kejuaraan Eropa antara 2010 dan 2026, menyamai rekor Alexander Karalin untuk gelar Eropa terbanyak, memenangkan emas di Mediterranean Games dua kali (2009 dan 2013), dan membawa bendera Turki pada edisi 2013. Olympia kalah di final Rio 2016 dari Lopez di final perak, dan meraih perunggu di London 2012 dan Tokyo 2020. {cite:wikipedia-riza-kayaalp-tr} {cite:wikipedia-riza-kayaalp-en}
+Kayaalp took his world titles in 2011, 2015, 2017, 2019 and 2022; in the 2011 final in Istanbul he beat Cuba's Mijaín López, who went on to become the most successful Greco-Roman wrestler in Olympic history, and he added world silver medals in 2014 and 2023. {cite:wikipedia-riza-kayaalp-en} He collected thirteen European titles between 2010 and 2026, on the way equalling Aleksandr Karelin's record for European championships, won the Mediterranean Games gold twice (2009 and 2013) and carried Turkey's flag at the 2013 Games. At the Olympics he lost the Rio 2016 final to López to take silver, and won bronze at London 2012 and Tokyo 2020. {cite:wikipedia-riza-kayaalp-tr} {cite:wikipedia-riza-kayaalp-en}
 
-## Masalah Steroid
-Pada 7 Maret 2025, International Testing Agency mengumumkan bahwa Divisi Anti-Doping dari Pengadilan Arbitrase Olahraga menjatuhkan skorsing empat tahun kepada Kayalb setelah trimetazidine muncul dalam sampel yang diambil darinya pada 28 Mei 2024, dengan skorsing berlaku dari 1 Juli 2024 hingga 30 Juni 2028. Kayalb mengatakan dia akan mengajukan banding atas keputusan tersebut, menyatakan bahwa zat tersebut berasal dari obat yang dia konsumsi untuk mengobati tinnitus, bukan untuk meningkatkan performa. Meski begitu, artikel tersebut mencatat kemenangannya medali emas di Kejuaraan Eropa 2026 di Tirana. {cite:wikipedia-riza-kayaalp-en}
+## The doping ban
+On 7 March 2025 the International Testing Agency announced that the Anti-Doping Division of the Court of Arbitration for Sport had imposed a four-year ban on Kayaalp after a sample taken from him on 28 May 2024 tested positive for trimetazidine, the ban running from 1 July 2024 to 30 June 2028. Kayaalp said that he would appeal and that the substance came from a medicine he had taken for ringing in his ears, not to enhance performance. The articles nevertheless record his gold medal at the 2026 European Championships in Tirana. {cite:wikipedia-riza-kayaalp-en}
 
-## Referensi
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
+## Sources
+- The source entities cited above, registered under `data/source/`.

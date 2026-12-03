@@ -1,16 +1,14 @@
 ---
 id: group/al-alusi-family
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/al-alusi-family.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
+## Name and origin
+The family takes its name from Alus, a place on the west bank of the Euphrates between Abu Kamal and Ramadi. Its ancestors, who traced their descent to al-Hasan and al-Husayn, are said by family tradition to have fled there from the Mongol conqueror Hulagu; their descendants returned to Baghdad only in the 11th/17th century. {cite:encyclopaedia-of-islam-2 vol. 1 p. 447}
 
-## Nama dan Asal Usul
-Keluarga ini dinamai Al-Alus, sebuah kota di tepi barat Sungai Efrat antara Abu Kamal dan Ramadi. Menurut tradisi keluarga, leluhurnya, yang menelusuri garis keturunan mereka ke Hasan dan Husayn, melarikan diri dari Hulagu dan baru kembali ke Baghdad pada abad ke-11 H / abad ke-17 M. {cite:encyclopaedia-of-islam-2 vol. 1 p. 447}
+## Members
+The leading figure of the early 19th century was Abu l-Thana' Mahmud Shihab al-Din (1217-70/1802-54), mufti of Baghdad and an outstanding professor and polemicist, whose main work is the commentary Ruh al-ma'ani on the Qur'an (Bulaq, 1301-10/1883-92, nine volumes). After his dismissal from the mufti's post he went on a voyage to Istanbul in 1851-2 and described it in three works. His brothers and sons included a khatib of Baghdad, called "the Ibn al-Jawzi of his age", a professor and preacher, and several qadis, including Ahmad Shakir, qadi of Basra. {cite:encyclopaedia-of-islam-2 vol. 1 p. 447}
 
-## Tokoh terkenal
-Tokoh paling menonjol abad kesembilan belas adalah Abu al-Thana' Mahmoud Shihab al-Din (1217–1270 H / 1802–1854 M), Mufti Baghdad, seorang guru dan debater terkemuka, yang karya utamanya adalah tafsir 'Ruh al-Ma'ani' (Bulaq, 1301–1310 H / 1883–1892 M, sembilan jilid). Setelah diberhentikan dari penerbitan fatwa, pada tahun 1267 H / 1851 M, ia berlayar ke Istanbul dan menggambarkan perjalanannya dalam tiga buku. Di antara saudara-saudaranya dan putranya adalah penceramah Baghdad, yang dianggap 'Ibn al-Jawzi pada zamannya,' seorang guru dan pengkhotbah, serta beberapa hakim, termasuk Ahmad Shakir, hakim Basra. {cite:encyclopaedia-of-islam-2 vol. 1 p. 447}
-
-## Mahmoud Shukri Alousi
-Anggota keluarga paling terkenal, Mahmoud Shukri Al-Alusi Zadeh (1857–1924), menulis sekitar lima puluh buku tentang sejarah, fiqh, biografi, kamus, retorika, dan debat doktrinal. Ia juga menulis "Bulugh al-Arab fi Ma'rifat Ahwal al-Arab" (1896), sejarah orang Arab di era pra-Islam, dan "Musk al-Adhfar" (1930) tentang para cendekiawan Baghdad pada abad keenam dan ketujuh H. Ia menulis serangkaian tanggapan keras terhadap Syiah dan tatanan Rifa'i, mendukung reformasi hukum sesuai aliran Hanbali yang diperbarui, dan dianggap sebagai salah satu pemimpin gerakan Salafi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 447}
+## Mahmud Shukri al-Alusi
+The best known member is Mahmud Shukri al-Alusi-zadeh (1857-1924), who wrote about fifty works on history, fiqh, biography, lexicography, rhetoric and doctrinal controversy. His Bulugh al-arab fi ma'rifat ahwal al-'Arab (1896) is a history of the Arabs of the pre-Islamic period, and al-Misk al-adhar (1930) is on the scholars of Baghdad of the 12th and 13th centuries. He wrote violent polemics against Shi'ism and the Rifa'iyya order, and supported a neo-Hanbalite reform of the law. He is counted among the leaders of the Salafiyya movement. {cite:encyclopaedia-of-islam-2 vol. 1 p. 447}

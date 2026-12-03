@@ -2,33 +2,33 @@
 id: question/al-maqam-al-mahmud
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/al-maqam-al-mahmud.md}
+translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
+status: { review: published }
+provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Kitab al-Sunna, ed. Al Hamdan 2018, PDF pp. 145–147, 160, 171, 188–189, 212" }
 ---
-## Ringkasan
-"Kedudukan yang Terpuji" adalah apa yang dijanjikan Nabi dalam [[passage/quran-17-79|Al-Isra 79]]. Dia memegang kontrak untuknya [[person/abu-bakr-al-khallal|Al-Khallal]] dalam [[work/kitab-al-sunnah-khallal|Kitab Sunnah]] Bab panjang berjudul 'Mentioning the Praiseworthy Station,' di mana narasi dikumpulkan [[person/mujahid-ibn-jabr|Mujahid bin Jabr]] Dalam penafsiran ayat: "Ia akan dudukkan bersamanya di atas Takhta," dan perkataan para sahabat [[person/ahmad-ibn-hanbal|Ahmed]] dalam menerimanya. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 145} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 160} Isu ini menjadi titik perselisihan, dan buku serta editornya berdiri sebagai pembela di dalamnya.
+## Summary
+"The Praiseworthy Station" is what the Prophet is promised in [[passage/quran-17-79|al-Isra' 79]]. In [[work/kitab-al-sunnah-khallal|Kitab al-Sunna]], [[person/abu-bakr-al-khallal|al-Khallal]] gives it a long chapter, "on the Praiseworthy Station", gathering the versions of [[person/mujahid-ibn-jabr|Mujahid ibn Jabr]]'s explanation of the verse, "He will seat him with Him on the Throne", and the sayings of [[person/ahmad-ibn-hanbal|Ahmad]]'s followers accepting it. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 145} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 160} The question is disputed, and the book and its editor argue for one side.
 
-## Bab dalam Kitab Sunnah
-- Al-Khallal menceritakan tradisi ini dengan rantai transmisi termasuk: Ahmad ibn Asram dari Al-Ala' ibn Amr dari Ibn Fudayl dari Layth dari Mujahid, yang berkata: Dia duduk bersamanya di atas takhta. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 160}
-- Perlu disebutkan bahwa [[person/abu-bakr-al-marrudhi|Abu Bakr al-Marwazi]] Ia pernah membacakan bukunya "Al-Maqam al-Mahmoud" kepada mereka di Masjid Agung; para verifiator mengatakan buku ini hilang, dan Al-Marwazi menulisnya karena seorang pria bernama "Al-Tirmidhi Al-Jahmi" menunjukkan penolakan terhadap laporan Mujahid. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 160}
-- Al-Khallal menceritakan bahwa ia membaca kitab Sunnah B [[place/tarsus|Tarsus]] Selama bertahun-tahun, ketika ia membaca bab ini pada tahun sembilan puluh dua, beberapa sahabat 'Tirmidhi' menolaknya, sehingga ia meninggalkan mereka dan menulis kepada guru-gurunya di Baghdad, yang menulis surat membuktikannya, yang kemudian ia bacakan kepada teman-temannya dan salin dari rakyat. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 171}
-- Dalam buku itu, dinyatakan bahwa duduk sekaligus dan perantaraan pada satu waktu, dan mereka tidak menolak klaim Muslim bahwa tempat yang patut dipuji adalah perantaraan. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 188-189}
+## The chapter in Kitab al-Sunna
+- Al-Khallal gives the report through chains such as Ahmad ibn Asram, from al-'Ala' ibn 'Amr, from Ibn Fudayl, from Layth, from Mujahid: "He will seat him with Him on the Throne." {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 160}
+- He records that [[person/abu-bakr-al-marrudhi|Abu Bakr al-Marrudhi]] read them his book "The Praiseworthy Station" once in the congregational mosque; the editor says the book is lost and that al-Marrudhi wrote it when a man he calls "al-Tirmidhi the Jahmi" publicly rejected Mujahid's report. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 160}
+- Al-Khallal relates that he read Kitab al-Sunna in [[place/tarsus|Tarsus]] for years, and when he read this chapter in the year ninety-two some followers of "al-Tirmidhi" rejected it; he shunned them and wrote to his teachers in Baghdad, who sent him a letter affirming it, which he read to his companions and which people copied. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 171}
+- That letter says the seating is at one time and the intercession at another, and that they do not deny the Muslims' view that the Station is intercession. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 188-189}
 
-## Siapa yang dipanggil oleh penyidik
-Peneliti Adel Al-Hamdan menyajikan bab bahwa Al-Khallal memegang hal ini untuk menyampaikan persetujuan Salaf mengenai kebajikan ini, dan ia mengutip pernyataan termasuk: {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 145-147}
-- Ahmad ibn Hanbal ditanya tentang hadis Mujahid, dan ia berkata: Para ulama telah menerimanya. Kami menerima laporan apa adanya; ia mengatakan itu bukan hanya dari Mujahid tetapi diceritakan oleh Ibn Abbas. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 145} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 171}
-- [[person/abu-dawud-al-sijistani|Abu Dawood]] Penulis Sunan: Siapa pun yang menyangkal ini dianggap sebagai tersangka oleh kami; orang-orang masih menceritakannya. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 146}
-- Abdullah bin Ahmad, Al-Saghani, dan [[person/ahmad-ibn-salman-al-najjad|Al-Nejad]]، و [[person/al-ajurri|Ajri]]، و [[person/al-daraqutni|Al-Daraqutni]] Dalam puisinya, dan [[person/ibn-taymiyya|Ibn Taymiyyah]]. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 146-147}
-- Editor menyebutkan pernyataan keras tentang mereka yang menolak laporan tersebut, seperti menyebut mereka sebagai tegas dan sesat, yang dikaitkan dengan Ishaq ibn Rahwayh, Harun ibn Ma'ruf, dan lainnya. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 147} Ia mengutip dari [[person/al-dhahabi|Emas]] Dalam "Al-Ulu," kecil kemungkinan Mujahid akan mengatakan hal ini kecuali dengan jeda. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 171}
+## The authorities the editor cites
+The editor, 'Adil Al Hamdan, introduces the chapter as al-Khallal's record of the early authorities' agreement on this merit, and quotes among others: {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 145-147}
+- Ahmad ibn Hanbal, asked about Mujahid's report: scholars accepted it; we accept the report as it came; and it is not from Mujahid alone but was also related from Ibn 'Abbas. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 145} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 171}
+- [[person/abu-dawud-al-sijistani|Abu Dawud]], author of the Sunan: whoever denies this is suspect in our eyes; people have always related it. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 146}
+- 'Abd Allah ibn Ahmad, al-Saghani, [[person/ahmad-ibn-salman-al-najjad|al-Najjad]], [[person/al-ajurri|al-Ajurri]], [[person/al-daraqutni|al-Daraqutni]] in his ode, and [[person/ibn-taymiyya|Ibn Taymiyya]]. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 146-147}
+- He quotes harsh judgements on those who rejected the report, calling them Jahmis and innovators, ascribed to Ishaq ibn Rahwayh, Harun ibn Ma'ruf and others. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 147} He quotes [[person/al-dhahabi|al-Dhahabi]] in al-'Uluw that Mujahid would hardly have said this without having been taught it. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 171}
 
 :::perspectives
-**Ahl al-Sunnah (Hanbali): Al-Khallal, Al-Marwudhi, dan mereka yang menceritakan dari mereka.** Kedudukan terpuji mencakup tempat duduk Nabi di takhta seperti yang dijelaskan oleh Mujahid, dan para ulama telah menerimanya; namun, tidak disangkal bahwa itu adalah perantaraan, seperti duduk di satu waktu dan syafaat di waktu lain. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 145-147} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 188-189}
+**Sunni (Hanbali): al-Khallal, al-Marrudhi and those they quote.** The Praiseworthy Station includes the Prophet's seating on the Throne, as Mujahid explained it, a report scholars accepted; this does not deny that it is intercession — the seating is at one time and the intercession at another. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 145-147} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 188-189}
 
-**Ahl al-Sunnah (Shafi'i): Ibn Hajar seperti yang dilaporkan oleh editor.** Semua pendapat dapat dikaitkan dengan perantaraan umum: memberikan panji pujian, memuji Tuhan-Nya, berbicara di hadapan-Nya, dan duduk di atas takhta-Nya adalah atribut dari jabatan di mana Dia berperantara untuk menilai antara penciptaan; peneliti mengutip Al-Qassab bahwa penafsiran yang tinggi melalui perantaraan tidak menolak penafsiran Mujahid, dan dari Muhammad ibn Ibrahim Al-Sheikh kemungkinan menggabungkan kedua pendapat tersebut. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 188-189}
+**Sunni (Shafi'i): Ibn Hajar as the editor quotes him.** All the views can be reduced to the general intercession: the banner of praise, his praise of his Lord, his speech before Him and his sitting on His Kursi are features of the Station in which he intercedes for the judgement of creation; the editor also quotes al-Qassab that the Prophet's own explanation as intercession does not rule out Mujahid's, and Muhammad ibn Ibrahim Al al-Shaykh that the two can be reconciled. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 188-189}
 
-**Pernyataan lain, menurut para lawannya: para penyangkal warisan Mujahid.** Al-Khallal menyebutkan bahwa para pengikut apa yang ia sebut "inovator Tirmidhi" menolak gerbang Petrus, dan buku serta editornya menggambarkan mereka dengan keras; argumen mereka belum tersampaikan dari buku-buku mereka. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 171} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 147}
+**Another view, in its opponents' words: those who rejected Mujahid's report.** Al-Khallal says followers of a man he calls "al-Tirmidhi the innovator" rejected the chapter in Tarsus, and the book and its editor describe them in harsh terms; their own arguments have not yet been taken from their books. {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 171} {cite:kitab-al-sunna-khallal-al-hamdan-2018 p. 147}
 :::
 
-## Apa yang tidak disebutkan di sini
-Pendapat para komentator yang membatasi status terpuji hanya pada perantaraan, kritik terhadap rantai transmisi narasi Mujahid dari mereka yang melemahkannya, dan identitas 'Tirmidhi' yang disebutkan ditambahkan dari sumber-sumber mereka.
+## Not covered here
+The views of exegetes who limited the Praiseworthy Station to intercession, criticism of the chain of Mujahid's report by those who weakened it, and the identity of the "al-Tirmidhi" mentioned are to be added from their sources.

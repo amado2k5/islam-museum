@@ -2,19 +2,23 @@
 id: work/tarikh-dimashq
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/tarikh-dimashq.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+provenance:
+  generated_by: "earlier lanes (see data record); section from Mizan al-I'tidal added by Claude Code (OCR-harvest worker F)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "tarikh-dimashq-amrawi-v5 pp. 1–3, 252–335"
 ---
-## Ringkasan
-"Sejarah Kota Damaskus" adalah sejarah besar karya Ibn Asakir al-Dimashqi. Ibn al-Imad melaporkan bahwa buku ini terdiri dari delapan ratus jilid dalam delapan puluh jilid. {cite:shadharat-dhahab p. 719}
+## Overview
+"Tarikh Madinat Dimashq" (The History of the City of Damascus) is the great history by Ibn Asakir al-Dimashqi. Ibn al-Imad reports that it runs to eight hundred volumes in eighty books. {cite:shadharat-dhahab p. 719}
 
-Penulis: [[person/ibn-asakir|Ibn Asakir]]. Detail tentang metodologi dan biografinya: Butuh sumber tambahan.
+Author: [[person/ibn-asakir|Ibn Asakir]]. The details of his method and his biographies need a further source.
 
-## Judul dan edisi yang ditemukan di museum
-Judul buku ini, seperti pada halaman judul edisi Dar al-Fikr: "Sejarah kota Damaskus, penyebutan kebajikannya, dan nama mereka yang menetapkannya di antara yang serupa atau mereka yang melewati sekitarnya di antara kedatangan dan penduduknya," ditulis oleh Abu al-Qasim Ali ibn al-Hasan ibn Hibat Allah al-Shafi'i, yang dikenal sebagai Ibn Asakir (499–571 H). {cite:tarikh-dimashq-amrawi-v5 p. 1} Edisi ini dipelajari dan diverifikasi oleh Muhib al-Din Abu Sa'id Umar ibn Gharamah al-Amrawi, Dar al-Fikr, Beirut, 1415 H / 1995 M, dan volume kelima berada di museum. {cite:tarikh-dimashq-amrawi-v5 p. 1} {cite:tarikh-dimashq-amrawi-v5 p. 2}
+## Title and the edition in the museum
+The title as given on the Dar al-Fikr title page is "The History of the City of Damascus, and mention of its merit and the naming of the distinguished who settled in it or passed through its districts, of its visitors and its people", by Abu al-Qasim Ali ibn al-Hasan ibn Hibat Allah al-Shafi'i, known as Ibn Asakir (499–571 AH). {cite:tarikh-dimashq-amrawi-v5 p. 1} The edition is the study and edition of Muhibb al-Din Abu Sa'id Umar ibn Gharama al-Amrawi, Dar al-Fikr, Beirut, 1415 AH / 1995 CE; the museum holds its fifth volume. {cite:tarikh-dimashq-amrawi-v5 p. 1} {cite:tarikh-dimashq-amrawi-v5 p. 2}
 
-## Bagian Lima
-Jilid kelima berisi biografi namanya Ahmad, yang diatur sesuai nama leluhur, dimulai dengan Ahmad ibn Utbah ibn Makin Abu al-Abbas al-Salami al-Jubri, dilanjutkan dengan Ahmad ibn Uthman dan Ahmad ibn Ali, hingga namanya Ahmad ibn Muhammad. {cite:tarikh-dimashq-amrawi-v5 p. 3} Setiap biografi mencakup garis keturunan penulisnya, mereka yang mendengar darinya di Damaskus, dan mereka yang menceritakan darinya, lalu satu atau lebih hadits darinya dengan rantai transmisi Ibn Asakir, kemudian pernyataan para ulama tentangnya dan tanggal kematiannya. {cite:tarikh-dimashq-amrawi-v5 p. 3} {cite:tarikh-dimashq-amrawi-v5 p. 252} Dan terjemahan terpanjang dari bagian ini adalah terjemahan [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] (No. 136), yang mencakup garis keturunannya, perselisihan, perjalanannya ke Levant, berita tentang cobaan tersebut, dan catatan kematian serta pemakamannya. {cite:tarikh-dimashq-amrawi-v5 p. 252} {cite:tarikh-dimashq-amrawi-v5 p. 335} lihat [[event/death-of-ahmad-ibn-hanbal|Kematian dan pemakaman Ahmad ibn Hanbal]].
+## Volume five
+Volume five holds entries for men named Ahmad, ordered by their fathers' names, beginning with Ahmad ibn Utba ibn Makin, Abu al-Abbas al-Sulami al-Jawbari, and continuing through Ahmad ibn Uthman and Ahmad ibn Ali to the Ahmad ibn Muhammads. {cite:tarikh-dimashq-amrawi-v5 p. 3} Each entry gives the subject's lineage, whom he heard from in Damascus and who narrated from him, then one or more hadiths of his with Ibn Asakir's chain, then scholars' sayings about him and the date of his death. {cite:tarikh-dimashq-amrawi-v5 p. 3} {cite:tarikh-dimashq-amrawi-v5 p. 252} The longest entry in the volume is that of [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] (no. 136), with his lineage and the dispute over it, his journey to Syria, the reports of the Mihna, and the reports of his death and funeral. {cite:tarikh-dimashq-amrawi-v5 p. 252} {cite:tarikh-dimashq-amrawi-v5 p. 335} See [[event/death-of-ahmad-ibn-hanbal|the death and funeral of Ahmad ibn Hanbal]].
 
-## Metode Ibn Asadik dalam Terjemahan
-Ibn Asakir melaporkan laporan dengan rantai transmisinya kepada pemiliknya, mengumpulkan berbagai narasi tentang kejadian yang sama, lalu kadang-kadang berkomentar, seperti dalam narasi Abu Umayyah al-Tarsusi pada tahun kematian Ahmad: "Abu Umayyah tidak ditindaklanjuti sesuai pernyataannya dalam tahun dua tahun itu." {cite:tarikh-dimashq-amrawi-v5 p. 329} Editor edisi menambahkan dalam catatan kaki korespondensi dengan ringkasan Ibn Manzur, 'Hilyat al-Awliya,' 'Tarikh Baghdad,' dan buku-buku al-Dhahabi. {cite:tarikh-dimashq-amrawi-v5 p. 327} {cite:tarikh-dimashq-amrawi-v5 p. 333}
+## Ibn Asakir's method in an entry
+Ibn Asakir relates reports through his own chains, gathers the different reports of a single event, and sometimes comments — as when he says of Abu Umayya al-Tarsusi's date for Ahmad's death: "Abu Umayya was not followed in saying the year 242." {cite:tarikh-dimashq-amrawi-v5 p. 329} The editor adds in the notes comparisons with Ibn Manzur's abridgement, *Hilyat al-Awliya'*, *Tarikh Baghdad* and al-Dhahabi's books. {cite:tarikh-dimashq-amrawi-v5 p. 327} {cite:tarikh-dimashq-amrawi-v5 p. 333}

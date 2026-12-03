@@ -2,12 +2,11 @@
 id: concept/labba-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/labba-fiqh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam kamus, 'laba' adalah pusat dada dan tempat kalung diletakkan; jamaknya adalah 'labat' atau 'lebab'. Dalam hukum, itu adalah tempat penyembelihan di dada, yaitu rongga antara pangkal leher dan dada {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}.
+## Summary
+Labba, in lexicon, is the middle of the chest and the place where a necklace sits; the plural is labbat or libab. In law it is the place of slaughter on the chest, the hollow between the base of the neck and the chest {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}.
 
-## Putusan umum: Penyembelihan kolostrum
-Sebagian besar ahli hukum percaya bahwa dalam ritual penyembelihan unta, Sunnah adalah menusuk bibir unta jika memungkinkan; mereka mengutip laporan Abu Huraira tentang panggilan di Mina bahwa ritual itu dilakukan pada tenggorokan dan daging, sebuah laporan yang digambarkan oleh Ibn Abd al-Hadi sebagai sangat lemah {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}. Bagi Hanafi, api yang sebenarnya adalah memotong pembuluh darah di kolostrum; bagi pemiliknya, mendorong kolostrum berujung pada kematian, bahkan tanpa memotong tenggorokan dan pembuluh darah {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}. Detail tentang penyembelihan ada di pintu masuk. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}.
+## The general ruling: slaughter at the labba
+Most jurists hold that in ritual slaughter of camels the sunna, when one is able, is to stab at the labba; they cite Abu Hurayra's report of a call in Mina that ritual is at the throat and the labba, a report Ibn Abd al-Hadi called very weak {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}. For the Hanafis, the real nahr is cutting the veins at the labba; for the Malikis it is a thrust at the labba that leads to death, even without cutting the throat and the two veins {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}. The detail is in the entry on slaughter {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13566}.
 

@@ -2,15 +2,14 @@
 id: polity/hamdanid-dynasty
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/hamdanid-dynasty.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Negara Hamdanid, negara bagian Bani Hamdan bin Hamdun bin Al-Harith Al-Taghlibi, dari Banu Taghlib bin Wa'il, yaitu masyarakat semenanjung. Didirikan oleh [[person/abu-l-hayja-ibn-hamdan|Abu al-Hayjah ibn Hamdan]]. {cite:tarikh-ibn-khaldun-ibar}
+The Hamdanid state, the state of the Banu Hamdan ibn Hamdun ibn al-Harith al-Taghlibi, of the Banu Taghlib ibn Wa'il, people of al-Jazira. It was founded by [[person/abu-l-hayja-ibn-hamdan|Abu al-Hayja ibn Hamdan]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## Awal dan Ekspansi
-Partai ini dimulai di bawah kepemimpinan Mosul ketika al-Muktafi Abu al-Hayajah menunjuk Abdullah ibn Hamdan sebagai pemimpin. Kemudian wilayah ini meluas ke Jazira dan Suriah. {cite:tarikh-ibn-khaldun-ibar}
+## Beginning and expansion
+It began with leadership over Mosul, when al-Muktafi appointed Abu al-Hayja Abd Allah ibn Hamdan over it. It then extended to al-Jazira and Syria. {cite:tarikh-ibn-khaldun-ibar}
 
-Kota ini menetap bersama para pangeran besarnya: Nasir al-Dawla atas Mosul, dan Sayf al-Dawla atas Aleppo. Ibn Khaldun menggambarkannya sebagai despotik dalam panggilan Abbasiyah. {cite:tarikh-ibn-khaldun-ibar}
+It settled with its great emirs: Nasir al-Dawla over Mosul, and Sayf al-Dawla over Aleppo. Ibn Khaldun describes it as having been autocratic in the Abbasid call. {cite:tarikh-ibn-khaldun-ibar}
 
-Sumber kedua diperlukan: tanggal penetapan dan akhir tidak dicatat dalam data.
+A second source is needed: the dates of founding and end are not recorded in the data.

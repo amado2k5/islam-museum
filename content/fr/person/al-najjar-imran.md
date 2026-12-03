@@ -2,14 +2,8 @@
 id: person/al-najjar-imran
 lang: fr
 source_lang: en
-translation_of: ar@3223aa9a562acb665ed22dd8118fb7db520983b2
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-08
-  source: content/en/person/al-najjar-imran.md and localized fields from data/person/al-najjar-imran.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-najjar-imran.md}
 ---
-## Présentation
-Al-Najjar "Sahib al-Musalla" (mort en 358, avant la conquête de l'Égypte par Jawhar) : 'Imran b. Musa al-Najjar, client de Ghafiq - bien qu'il soit également dit que le Najjar en question est Abu'l-Tayyib Muhammad b. Ja'far al-Baghdadi al-Najjar, connu sous le nom de Ghundur ; Ibn Khallikan enregistre les deux identifications {cite:wafayat-ayan}.
+## Vue d'ensemble
+Carpentier, propriétaire de la salle de prière (décédé en 358 H, avant d'entrer à Jawhar, en Égypte) : Imran ibn Musa al-Najjar, ancien Ghafiq ; on dit que le charpentier mentionné est Abu al-Tayyib Muhammad ibn Ja'far al-Baghdadi, un charpentier connu sous le nom de Ghandar — Ibn Khallikan évoque ces deux noms {cite:wafayat-ayan}.

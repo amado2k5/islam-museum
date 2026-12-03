@@ -2,15 +2,14 @@
 id: group/banu-zubayd
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-zubayd.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Suku Yaman yang sedang dipersiapkan Ibn Ishaq bersama Murad di [[group/madhhij|Madhhij]]. {cite:ibn-hisham-saqqa 4/229}
 
-## Dalam biografi Ibn Hisham
-Foot [[person/amr-ibn-madikarib|Amr bin Maadi Karb]] Di antara masyarakat Banu Zubayd, ia menerima Nabi; lihat [[event/delegation-of-zubayd|Kedatangan Amr bin Maadi Karb]]. {cite:ibn-hisham-saqqa 4/230} Dan nabi digunakan [[person/farwa-ibn-musayk|Farwa bin Msik]] Semua Murad, Zabid, dan Madhhij. {cite:ibn-hisham-saqqa 4/229} Ketika nabi itu wafat, Amr murtad di antara kaumnya dari Banu Zubid. {cite:ibn-hisham-saqqa 4/231} Dalam daftar migran Abyssinia, kawasan lindung Ben Al-Juzha merupakan sekutu Banu Sahm. {cite:ibn-hisham-saqqa 4/8}
+## Summary
+A Yemeni tribe, which Ibn Ishaq counts with Murad among [[group/madhhij|Madhhij]] {cite:ibn-hisham-saqqa 4/229}.
 
+## In Ibn Hisham's Sira
+[[person/amr-ibn-madikarib|Amr ibn Ma'd Karib]] came to the Prophet with people of Banu Zubayd and embraced Islam; see [[event/delegation-of-zubayd|the arrival of Amr ibn Ma'd Karib]] {cite:ibn-hisham-saqqa 4/230}. The Prophet appointed [[person/farwa-ibn-musayk|Farwa ibn Musayk]] over Murad, Zubayd and all of Madhhij {cite:ibn-hisham-saqqa 4/229}. When the Prophet died, Amr apostatised among his people of Banu Zubayd {cite:ibn-hisham-saqqa 4/231}. In the lists of the Abyssinian emigrants, Mahmiyya ibn al-Jaz' is said to be one of them, an ally of Banu Sahm {cite:ibn-hisham-saqqa 4/8}.
 
-## Tentang Alasan Hilf al-Fudul (Al-Raheeq al-Makhutum, hlm. 60)
-Buku tersebut menyebutkan bahwa seorang pria dari Zabid datang ke Mekah membawa barang-barang dan membelinya darinya [[person/al-as-ibn-wail|Al-As bin Wael]] Al-Sahmi menahan haknya, sehingga aliansi menjadi bermusuhan dan bahkan tidak peduli padanya, bahkan [[place/jabal-abi-qubays|Gunung Abu Qubais]] Ia membacakan puisi yang menggambarkan kegelapannya, itulah alasannya [[event/hilf-al-fudul|Hilf al-Fudul]] Yang mengambil haknya darinya {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.
+## On the cause of Hilf al-Fudul (al-Raheeq al-Makhtum, p. 60)
+The book says that a man of Zubayd came to Mecca with merchandise. [[person/al-as-ibn-wail|al-As ibn Wa'il]] of Sahm bought it from him and withheld his payment. He appealed to the allies (al-Ahlaf), who paid him no heed, so he climbed [[place/jabal-abi-qubays|Mount Abi Qubays]] and called out verses describing his wrong. That was the cause of [[event/hilf-al-fudul|the Pact of al-Fudul]], which won him his right {cite:mubarakpuri-raheeq p.60} {cite:mukhtasar-sirat-al-rasul-al-najdi p.30-31}.

@@ -2,14 +2,19 @@
 id: person/hamdun-al-qassar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamdun-al-qassar.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
+status:
+  review: published
+provenance:
+  generated_by: "earlier author; enriched by Claude Code (OCR-harvest worker G)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/risala-qushayriyya-minhaj-2017 pp. 152-153"
 ---
-## Ringkasan
-Hamdun ibn Ahmad ibn Amara al-Qassar al-Nisaburi, Abu Salih: Sufi, adalah sheikh dari orang-orang yang disalahkan di Nishapur, dari mana doktrin kesalahan menyebar. Ia adalah seorang ulama dan ahli hukum yang mengikuti aliran revolusioner dan memiliki metode khusus. Ia meninggal pada tahun 271 H (884 M). {cite:al-aalam v.2 p.274}
+## Overview
+Hamdun ibn Ahmad ibn 'Imara al-Qassar al-Naysaburi, Abu Salih, was a Sufi, the shaykh of the People of Blame (ahl al-malama) at Nishapur from whom the Malamati way spread; he was also a scholar-jurist of the Thawri school and had a spiritual path of his own. He died in 271 AH (884 CE). {cite:al-aalam v.2 p.274}
 
-Dari kata-katanya: "Siapa pun di antara kalian yang tidak mampu buta terhadap kekurangannya sendiri, biarlah ia melakukannya." {cite:al-aalam v.2 p.274}
+Of his sayings: “Whichever of you can avoid being blind to his own shortcomings, let him do so.” {cite:al-aalam v.2 p.274}
 
-## Dalam Risalah Qushayriyya
-Al-Qushayri diterjemahkan dalam [[work/al-risala-al-qushayriyya|Surat Qushayri]] oleh Abu Salih Hamdun ibn Ahmad ibn 'Amara al-Qassar, yang mengatakan bahwa ia adalah Nishapuri, 'dari siapa ajaran Malamatis menyebar di Nishapur.' Ia mendampingi Salma al-Barusi dan Abu Turab al-Nakhshabi, dan meninggal pada tahun 271 H. {cite:risala-qushayriyya-minhaj-2017 p. 152} Di antara pernyataannya yang ia sampaikan adalah bahwa ia ditanya kapan seseorang diperbolehkan berbicara kepada orang lain, dan ia berkata: Jika ia diwajibkan memenuhi kewajiban Allah dalam pengetahuannya, atau takut akan kehancuran seseorang dalam sebuah inovasi yang ia harapkan Allah akan menyelamatkannya; dan perkataannya: Siapa pun yang berpikir jiwanya lebih baik daripada jiwa Firaun telah menunjukkan kesombongan. {cite:risala-qushayriyya-minhaj-2017 p. 152} Diceritakan bahwa seorang temannya meninggal saat dia berada di kepalanya, sehingga dia memadamkan lampu dan berkata: Sampai saat itu, minyak itu miliknya, dan sejak saat itu menjadi milik para ahli waris. {cite:risala-qushayriyya-minhaj-2017 p. 153}
+## In al-Risala al-Qushayriyya
+In [[work/al-risala-al-qushayriyya|al-Risala al-Qushayriyya]] al-Qushayri gives a notice of Abu Salih Hamdun ibn Ahmad ibn 'Umara al-Qassar: a man of Nishapur "from whom the way of the Malamatiyya spread in Nishapur", a companion of Salm al-Barusi and Abu Turab al-Nakhshabi, who died in 271 AH. {cite:risala-qushayriyya-minhaj-2017 p. 152} Among the sayings he quotes: asked when a man may speak to people, he said, when it falls on him to discharge one of God's obligations in his knowledge, or he fears a person's ruin in an innovation from which he hopes God will save him; and: whoever thinks his own self better than Pharaoh's has displayed arrogance. {cite:risala-qushayriyya-minhaj-2017 p. 152} He relates that a friend of Hamdun's died while he sat at his head, and Hamdun put out the lamp, saying: until now the oil was his; from now on it belongs to the heirs. {cite:risala-qushayriyya-minhaj-2017 p. 153}

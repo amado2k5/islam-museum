@@ -2,24 +2,23 @@
 id: group/kahlan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/kahlan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Kahlan adalah salah satu dari dua suku utama [[group/qahtan|Qahtan]] Dengan [[group/himyar|Keledai]]; perut paling terkenal [[group/banu-hamdan|Hamedan]] dan Anmar serta [[group/tayy|Buruk]] و [[group/madhhij|Madhhij]] و [[group/kinda|Agak seperti itu]] و [[group/banu-lakhm|Lakham]] و [[group/judham|kusta]] و [[group/al-azd|Azd]] Dan Aws, Khazraj, dan anak-anak Jafna, raja-raja Levant. {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}.
+## Summary
+Kahlan is one of the two great tribes of [[group/qahtan|Qahtan]], alongside [[group/himyar|Himyar]]. Its best-known clans are [[group/banu-hamdan|Hamdan]], Anmar, [[group/tayy|Tayy']], [[group/madhhij|Madhhij]], [[group/kinda|Kinda]], [[group/banu-lakhm|Lakhm]], [[group/judham|Judham]], [[group/al-azd|Azd]], the Aws and the Khazraj, and the sons of Jafna, kings of Syria {cite:mubarakpuri-raheeq p.16} {cite:muhadarat-tarikh-al-umam-al-islamiyya 1/11-13}.
 
-## Evakuasi dari Yaman
-Suku Kahlan bermigrasi dari Yaman dan menyebar ke seluruh pulau, dengan sebagian besar migrasi mereka terjadi sebelum [[event/flood-of-al-aram|Banjir Pepohonan]] Ketika perdagangan mereka gagal {cite:mubarakpuri-raheeq p.16}. Penulis percaya bahwa persaingan antara klan Kahlan dan klan Himyar menyebabkan evakuasi Kahlan, sebagaimana dibuktikan oleh keberadaan Himyar yang terus berlanjut bersama evakuasi Khahlan {cite:mubarakpuri-raheeq p.17}.
+## Their departure from Yemen
+Kahlan's clans left Yemen and spread through the peninsula. Most of them emigrated shortly before [[event/flood-of-al-aram|the Flood of al-Arim]], when their trade failed {cite:mubarakpuri-raheeq p.16}. The author holds that the rivalry between the clans of Kahlan and the clans of Himyar led to Kahlan's departure, as shown by Himyar's remaining in Yemen while Kahlan left {cite:mubarakpuri-raheeq p.17}.
 
-## Empat Kategori Migran
-Penulis membagi para migran dari klan Kahlan menjadi empat kategori. {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}:
-- [[group/al-azd|Azd]]: Mereka bermigrasi sesuai pendapat tuan mereka [[person/imran-ibn-amr|Imran bin Amr Maziqiya]], jadi setelah pindah ke Hijaz dan Madinah (Thalabah dan putra-putranya Aws dan Khazraj), Mekah (Haritha ibn Amr, juga dikenal sebagai Khuza'a), Oman (Imran), Tihamah (Azd Shanu'ah), dan Levant (Jafna Abu al-Ghassanah) {cite:mubarakpuri-raheeq p.17}.
-- Lakhm dan kusta: Di antara Lakhmiyyin adalah Nasr ibn Rabi'ah, ayah para raja Nadhira di Al-Hirah. {cite:mubarakpuri-raheeq p.17}.
-- Banu Tayy: Mereka bergerak ke utara setelah Al-Azd dan menetas di dua gunung itu. [[place/aja-and-salma|Datang dan sapa aku]] {cite:mubarakpuri-raheeq p.17}.
-- Agak Kecil: Mereka menetap di Bahrain, lalu Hadramout, lalu Najda, dan membentuk pemerintahan besar di sana, yang segera menghilang {cite:mubarakpuri-raheeq p.17}.
+## The four groups of emigrants
+The author divides the emigrating clans of Kahlan into four groups {cite:mubarakpuri-raheeq p.17} {cite:qalb-jazirat-al-arab p.231-235}:
+- [[group/al-azd|Azd]]: they emigrated on the opinion of their chief [[person/imran-ibn-amr|Imran ibn Amr Muzayqiya']], and scattered after travelling. Some went to the Hijaz and Medina (Tha'laba and his sons, the Aws and the Khazraj), some to Mecca (Harith ibn Amr, who is Khuza'a), some to Oman (Imran), some to Tihama (Azd Shanu'a), and some to Syria (Jafna, father of the Ghassanids) {cite:mubarakpuri-raheeq p.17}.
+- Lakhm and Judham: among the Lakhmis was Nasr ibn Rabi'a, father of the Manadhira kings of al-Hira {cite:mubarakpuri-raheeq p.17}.
+- Banu Tayy': after the Azd they went north and settled the two mountains [[place/aja-and-salma|Aja and Salma]] {cite:mubarakpuri-raheeq p.17}.
+- Kinda: they settled Bahrain, then Hadramawt, then Najd, and there they formed a government of great standing that soon perished {cite:mubarakpuri-raheeq p.17}.
 
-Ia menambahkan bahwa sebuah suku dari Himyar, yang memiliki perselisihan dalam garis keturunan mereka dengannya, adalah [[group/qudaa|Quda'a]], ia meninggalkan Yaman dan menetap di gurun Samawah di pinggiran Irak {cite:mubarakpuri-raheeq p.17}. Ia menunjukkan perbedaan signifikan sumber selama masa migrasi ini dan penyebabnya {cite:mubarakpuri-raheeq p.17}.
+He adds that a tribe of Himyar, though its descent from him is disputed, namely [[group/qudaa|Qudaa]], left Yemen and settled the desert of al-Samawa at the edge of Iraq {cite:mubarakpuri-raheeq p.17}. He notes the wide disagreement among the sources on the dates and causes of these migrations {cite:mubarakpuri-raheeq p.17}.
 
-## Untuk pengunjung muda
-Kahlan adalah suku besar dari Yaman; anggotanya bermigrasi dan banyak suku berpindah ke Madinah, Mekah, dan Levant.
+## For young visitors
+Kahlan is a great tribe of Yemen. Its sons went out as emigrants, and from them came many tribes in Medina, Mecca and Syria.

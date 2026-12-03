@@ -2,11 +2,10 @@
 id: person/al-mundhir-ibn-sawa
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mundhir-ibn-sawa.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-pria hebat [[place/bahrayn|Bahrain]] Siapa itu [[group/abd-al-qays|Abd al-Qais]]. Nabi mengirim [[person/al-ala-ibn-al-hadrami|Al-Alaa bin Al-Hadrami]] Sebelum penaklukan Mekah, ia telah memeluk Islam dan beriman yang benar. {cite:ibn-hisham-saqqa 4/222}
+A great man of [[place/bahrayn|Bahrain]] from [[group/abd-al-qays|Abd al-Qays]]. The Prophet sent [[person/al-ala-ibn-al-hadrami|al-Ala ibn al-Hadrami]] to him before the conquest of Mecca, and he embraced Islam and his Islam was good. {cite:ibn-hisham-saqqa 4/222}
 
-## Dalam biografi Ibn Hisham
-Ibn Ishaq mengakhiri riwayat delegasi Abd al-Qays dengan mengatakan bahwa Nabi mengirim Al-Alaa ibn al-Hadrami sebelum penaklukan Mekah kepada al-Mundhir ibn Sawa al-Abdi, dan bahwa ia memeluk Islam serta beriman yang kuat. Kemudian ia wafat setelah Rasul Allah, sebelum murtad rakyat Bahrain, dan Al-Alaa bersamanya sebagai Rasul Allah sebagai gubernur atas Bahrain. Lihat [[event/islam-of-al-mundhir-ibn-sawa|Islam Al-Mundhir bin Sawa]]. {cite:ibn-hisham-saqqa 4/222} Nektar yang tersegel dianggap sebagai salah satu raja Arab yang ditulis oleh Nabi setelah Hudaybiyyah. Lihat [[event/letters-to-rulers-and-kings|Surat-surat kepada Penguasa dan Raja]]. {cite:mubarakpuri-raheeq p.358}
+## In Ibn Hisham's biography
+Ibn Ishaq ends the account of the delegation of Abd al-Qays by saying that the Prophet had sent al-Ala ibn al-Hadrami before the conquest of Mecca to al-Mundhir ibn Sawa al-Abdi, and that he embraced Islam and his Islam was good. Then he died after the Messenger of God, before the apostasy of the people of Bahrain, and al-Ala was with him as the Messenger of God's governor over Bahrain. See [[event/islam-of-al-mundhir-ibn-sawa|the Islam of al-Mundhir ibn Sawa]]. {cite:ibn-hisham-saqqa 4/222} The Sealed Nectar counts him among the kings of the Arabs to whom the Prophet wrote after al-Hudaybiyya. See [[event/letters-to-rulers-and-kings|the letters to the rulers and kings]]. {cite:mubarakpuri-raheeq p.358}

@@ -1,20 +1,20 @@
 ---
 id: work/al-bayquniyya
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-bayquniyya.md}
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/work/al-bayquniyya.md}
 ---
 
-## Ringkasan
-Puisi 'Umar ibn Muhammad al-Bayquni (wafat 1080 H), "Al-Bayquniyya fi Mushtaqil al-Hadith," memuat tiga puluh empat baris dalam meter 'rajaz'; puisi ini mempertahankan kategori hadits, kondisi narasi berurutan, dan teks; ini ada dalam pelajaran {cite:al-mutun-al-ilmiyya-azhar} و {cite:al-aalam} Ini adalah teks terminologi pertama.
+## Abstract
+Umar ibn Muhammad al-Bayquni's (d. 1080 Hijri) poem 'Al-Bayquniyyah fi Mushtaqil al-Hadith' is contained in thirty-four lines in rajaz meter; it preserves the categories of hadith, the conditions of chain narrations, and the texts; these are in lessons {cite:al-mutun-al-ilmiyya-azhar} and {cite:al-aalam} are the first texts of terminology.
 
-## Penulis
-Penulis: Al-Bayquni Shami Hanafi? — Penduduk Damaskus yang hidup pada abad kesebelas.
+## Author
+Author: Al-Bayquni Shami Hanafi? — A resident of Damascus who lived in the eleventh century.
 
-## Penjelasan dan Pelajaran
-Buku ini memuat komentar penulis tentang "Penyucian," komentar atas Al-Barmawi, dan komentar oleh Muhammad Abdul Karim Abdullah. {cite:al-mutun-al-ilmiyya-azhar} Buku ini juga mencakup komentar.
+## Explanations and Lesson
+The book includes the author's commentary on "El-Tanqih," a commentary on El-Barmavi, and Muhammad Abdulkarim Abdullah's {cite:al-mutun-al-ilmiyya-azhar} also includes comments.
 
 ## For young visitors
-Al-Bayqoniyyah adalah puisi pendek yang mempertahankan nama-nama jenis dan kategori hadits.
+Al-Bayquniyah is a short poem that preserves the names of hadith genres and categories.
 

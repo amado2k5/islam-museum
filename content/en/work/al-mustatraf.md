@@ -2,37 +2,42 @@
 id: work/al-mustatraf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-mustatraf.md}
+translators: ["Claude Code (OCR-harvest worker G), translation from the Arabic"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker G)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/mustatraf-bulac-lithograph pp. 7-14, 698"
 ---
-## Ringkasan
-"Al-Mustaraf fi Kol Fan-e Mustaref" adalah ensiklopedia sastra dan berita oleh [[person/al-abshihi-muhammad-ibn-ahmad|Abshihi]], penulisnya membaginya menjadi delapan puluh empat bab, yang pertama tentang dasar-dasar Islam dan yang terakhir tentang kebajikan mengirimkan berkat kepada Nabi. {cite:mustatraf-bulac-lithograph p. 11} {cite:mustatraf-bulac-lithograph p. 14} Halaman judul dalam salinan litografi Polak mengatributkan buku ini kepada 'Shihab al-Din Ahmad al-Abshihi.' {cite:mustatraf-bulac-lithograph p. 9}
+## Summary
+Al-Mustatraf fi kull fann mustazraf ("The choice of every elegant art") is an encyclopaedia of literature and lore by [[person/al-abshihi-muhammad-ibn-ahmad|al-Abshihi]], arranged by its author in eighty-four chapters, the first on the pillars of Islam and the last on the merit of invoking blessings on the Prophet. {cite:mustatraf-bulac-lithograph p. 11} {cite:mustatraf-bulac-lithograph p. 14} The title page of the BULAC lithograph attributes it to "Shihab al-Din Ahmad al-Abshihi". {cite:mustatraf-bulac-lithograph p. 9}
 
-## Pidato Penulis
-Al-Abshihi mengatakan ia melihat sekelompok orang yang bertekad mengumpulkan banyak hal dari sastra, nasihat, dan kebijaksanaan, serta menguraikan tanggal, anekdot, berita, kisah, dan anekdot, serta penyebutan [[person/al-zamakhshari|Al-Zamakhshari]] Dalam 'Rabi' al-Abrar' dan Ibn Abd Rabbih dalam 'Al-'Aqd'. {cite:mustatraf-bulac-lithograph p. 10} Ia kemudian menyebutkan bahwa ia mencari petunjuk dari Tuhan dan menyusun sebuah buku berisi hadis nabi, peribahasaan, puisi, cerita, anekdot, keanehan, dan kehalusan, yang "akan mencerahkan hati melalui pembacaannya." {cite:mustatraf-bulac-lithograph p. 10} Ia membaginya menjadi delapan puluh empat bab, dan memberikan pengantar serta bab bagi siswa untuk mengunjungi setiap bab secara terpisah. {cite:mustatraf-bulac-lithograph p. 11}
+## The author's preface
+Al-Abshihi says he had seen people of ambition collect much in the way of manners, admonitions and wise sayings, and expand on histories, rare tales, reports, stories and witticisms, mentioning among them [[person/al-zamakhshari|al-Zamakhshari]] in Rabi' al-Abrar and Ibn Abd Rabbih in al-'Iqd. {cite:mustatraf-bulac-lithograph p. 10} He then says he sought God's guidance and compiled a book containing hadith, proverbs, poems, stories, rare tales, curiosities and heart-softening reports, "by reading which hearts are gladdened". {cite:mustatraf-bulac-lithograph p. 10} He arranged it in eighty-four chapters, giving them an introduction and sections so that a reader could go to each chapter separately. {cite:mustatraf-bulac-lithograph p. 11}
 
-## Pintu
-Indeks buku ini mencantumkan bab-bab di awal naskah, termasuk: {cite:mustatraf-bulac-lithograph p. 11} {cite:mustatraf-bulac-lithograph p. 12} {cite:mustatraf-bulac-lithograph p. 13} {cite:mustatraf-bulac-lithograph p. 14}
+## The chapters
+The book's list of chapters at the start of the copy includes: {cite:mustatraf-bulac-lithograph p. 11} {cite:mustatraf-bulac-lithograph p. 12} {cite:mustatraf-bulac-lithograph p. 13} {cite:mustatraf-bulac-lithograph p. 14}
 
-- **Agama dan Pengetahuan:** Dasar-dasar Islam dalam lima bab: intelek dan kecerdasan, Al-Qur'an dan kebajikannya, pengetahuan dan sastra, kebajikan ulama dan pembelajar, peribahasaan, kefasihan, dan kefasihan. {cite:mustatraf-bulac-lithograph p. 11}
-- **Pemerintahan dan Politik:** Raja, sultan, ketaatan kepada para penguasa, apa yang diwajibkan dari mereka yang mendampingi sultan, para menteri, tabir dan perwalian, pengadilan dan hakim, menerima suap, keadilan dan kebaikan, ketidakadilan dan kemalangan yang terjadi, kondisi pekerja dan keputusan para dhimmi. {cite:mustatraf-bulac-lithograph p. 7} {cite:mustatraf-bulac-lithograph p. 11} {cite:mustatraf-bulac-lithograph p. 12}
-- **Moral dan Persahabatan:** Menciptakan kebaikan dan membantu yang tertekan, kebajikan dan kekurangan moral, persahabatan yang baik, kasih sayang, persaudaraan, kunjungan, belas kasih, belas kasih, perantaraan, rekonsiliasi, kerendahan hati dan kerendahan hati, kebanggaan dan kebanggaan, kehormatan dan martabat, kemurahan hati dan kemurahan hati, etika makanan dan keramahan, menepati janji, menyimpan rahasia, pengkhianatan, dan pencurian. {cite:mustatraf-bulac-lithograph p. 7} {cite:mustatraf-bulac-lithograph p. 8} {cite:mustatraf-bulac-lithograph p. 12}
-- **Orang benar dan jahat:** Kebaikan dan kebenaran, menyebutkan sahabat dan orang kudus, kebajikan orang benar dan mukjizat orang kudus, menyebutkan orang jahat dan perbuatan tidak bermoral mereka. {cite:mustatraf-bulac-lithograph p. 12}
-- **Perang dan Pujian:** Keberanian, peperangan, kebajikan jihad, nama-nama yang berani dan heroik, pujian, pujian, rasa syukur atas berkat, kejujuran, dan kebohongan. {cite:mustatraf-bulac-lithograph p. 8} {cite:mustatraf-bulac-lithograph p. 12}
-- **Orang Arab dan Keajaiban:** Berita dan adat orang Arab, ramalan, ramalan, teguran, wawasan, hewan, burung, dan binatang, keajaiban makhluk, bumi dan tanah, logam dan batu. {cite:mustatraf-bulac-lithograph p. 13}
-- **Menyenangkan dan Seru:** Suara, melodi, dan nyanyian, dengan perbedaan orang antara apa yang dianggap tidak pantas dan terpuji, berita tentang penyanyi, lelucon, dan apa yang telah disebutkan tentang larangan alkohol dan izin, anekdot dan cerita. {cite:mustatraf-bulac-lithograph p. 13} {cite:mustatraf-bulac-lithograph p. 14}
-- **Kesimpulan:** Doa dan etikanya, pertobatan dan syaratnya, penyakit, obat-obatan, mengunjungi orang sakit, kematian dan kondisi kubur, kesabaran dan belasungkawa, dunia dan asketisme di dalamnya, lalu mengirimkan berkat kepada Nabi. {cite:mustatraf-bulac-lithograph p. 14}
+- **Religion and learning:** the pillars of Islam in five sections; intellect and intelligence; the Qur'an and its merit; knowledge and manners and the merit of scholar and student; proverbs; clarity, eloquence and fluent speech. {cite:mustatraf-bulac-lithograph p. 11}
+- **Rule and politics:** kingship, the sultan and obedience to those in authority; the duties of the sultan's companions; viziers; chamberlains and governorship; judgeship, judges and taking bribes; justice and kindness; oppression and its ill omen; the conditions set for officials and the rules for protected non-Muslims. {cite:mustatraf-bulac-lithograph p. 7} {cite:mustatraf-bulac-lithograph p. 11} {cite:mustatraf-bulac-lithograph p. 12}
+- **Character and social life:** doing favours and relieving the distressed; good and bad traits; good company, affection, brotherhood and visiting; compassion, mercy, intercession and reconciliation; modesty and humility; self-admiration and pride; boasting and rank; honour and leadership; generosity; food and the etiquette of hospitality; keeping promises; keeping secrets; treachery, betrayal and theft. {cite:mustatraf-bulac-lithograph p. 7} {cite:mustatraf-bulac-lithograph p. 8} {cite:mustatraf-bulac-lithograph p. 12}
+- **The righteous and the wicked:** goodness and righteousness, with the Companions and saints; the virtues of the righteous and the wonders of the saints; the wicked and the shameful deeds they commit. {cite:mustatraf-bulac-lithograph p. 12}
+- **War and praise:** courage, wars and the merit of jihad; the names of brave men and heroes; praise, eulogy and thanks for favours; truthfulness and lying. {cite:mustatraf-bulac-lithograph p. 8} {cite:mustatraf-bulac-lithograph p. 12}
+- **The Arabs and wonders:** reports and customs of the Arabs; soothsaying, physiognomy, augury and divination by signs; animals, birds and creeping things; the wonders of creatures, lands and cities; minerals and stones. {cite:mustatraf-bulac-lithograph p. 13}
+- **Music and mirth:** voices, melodies and singing, and people's disagreement over it between those who reject it and those who approve; reports of singers; joking, what is said against it and in permission of it; rare tales and stories. {cite:mustatraf-bulac-lithograph p. 13} {cite:mustatraf-bulac-lithograph p. 14}
+- **The close:** supplication and its etiquette; repentance and its conditions; illness, medicine and visiting the sick; death and the states of the grave; patience and condolence; this world and renouncing it; and finally blessings on the Prophet. {cite:mustatraf-bulac-lithograph p. 14}
 
-Bab pertama, dalam Dasar-dasar Islam, dimulai dengan bab tentang ketulusan kepada Allah dan puji-Muji-Nya, yang menyajikan kredo dalam transendensi Tuhan dari tubuh yang menyerupai. {cite:mustatraf-bulac-lithograph p. 14}
+The first chapter, on the pillars of Islam, opens with a section on sincerity towards God and His praise, setting out the creed that God is beyond resemblance to bodies. {cite:mustatraf-bulac-lithograph p. 14}
 
-## cetakan litografi
-Dalam naskah Polak terbaru, sebuah kesimpulan menyebutkan bahwa pencetakan dilakukan di Kairo di bawah pengawasan 'Ali Agha Al-Tarjuman,' dan tahun percetakan kemungkinan dapat dibaca sebagai 'dua ratus tujuh puluh lima setelah seribu,' dan kata 'tunggal' tersembunyi dalam pembacaan mesin. {cite:mustatraf-bulac-lithograph p. 698} (needs_source)
+## The lithograph
+At the end of the BULAC copy a colophon says the printing was done in Cairo at the expense of "Ali Agha al-Turjuman", and its year reads probably as "seventy-five and two hundred after the thousand", the units word being damaged in the machine reading. {cite:mustatraf-bulac-lithograph p. 698} (needs_source)
 
-## Untuk pengunjung muda
-"Al-Mustatraf" adalah buku besar yang merangkum semuanya secara rinci: cerita, puisi, perisal, lelucon, dan cerita tentang hewan serta negara, serta memuat bab-bab tentang etika dan agama.
+## For young visitors
+Al-Mustatraf is a big book that takes a little from everything: stories, poems, proverbs, jokes and reports about animals and lands, with chapters on character and religion too.
 
-## Catatan untuk Peneliti
-- Pembacaan otomatis versi ini dibalik dalam huruf di setiap baris, dan dibaca secara terbalik; beberapa nama bab dipindahkan dalam makna.
-- Di museum, permintaan sebelumnya untuk membaca bagian pertama salinan lain (Al-Mustatraf, Bab al-Mikhlaa) tersedia dalam dokumen file/delegation/library/mustatraf.md.
-- Susunan bab tengah dalam indeks membingungkan dalam pembacaan mesin, sehingga mereka dikelompokkan di sini berdasarkan topiknya, bukan berdasarkan angkanya.
+## Notes for researchers
+- The machine reading of this copy reverses the letters of each line; it was read by reversing the lines, so some chapter titles are given by their sense.
+- The museum already has earlier progress on volume 1 of another copy (the chapter on misers), in docs/delegation/library/mustatraf.md.
+- The order of the middle chapters is disturbed in the machine reading, so they are grouped here by subject, not by number.

@@ -2,21 +2,21 @@
 id: object/qita-qaftan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/object/qita-qaftan.md}
+translators: ["Devin subagent (prose-gaps object-32), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps object-32)", model: "Devin", run: devin-object-32, source: "Fragment of a Kaftan Back, probably Istanbul, Turkey, mid-16th century; Metropolitan Museum of Art 52.20.15; Met Open Access API" }
 ---
 ## Overview
-Sebuah karya belakang kaftan berjudul "Fragmen Punggungan Kaftan," dari "kemungkinan Istanbul" di Turki, bertanggal pertengahan abad ke-16 M; disimpan di Metropolitan Museum of Art dengan nomor pelestarian 52.20.15 {cite:met-open-access}.
+A kaftan fragment titled "Fragment of a Kaftan Back", from "probably Istanbul" in Turkey, mid-16th century; held in the Metropolitan Museum of Art under accession 52.20.15 {cite:met-open-access}.
 
 ## Description
-Metropolitan Register mencatat karya ini dengan judul "Fragmen Sebuah Punggungan Kaftan," yang dinamai "Fragmen Kaftan," bagiannya "Seni Islam," klasifikasinya "Tekstil-Tenun," tanggalnya "pertengahan abad ke-16," dan nomor pelestarian "52.20.15" (tahun pelestarian 1952) {cite:met-open-access}.
+The Met record titles the piece "Fragment of a Kaftan Back", names it "Kaftan fragment", files it under "Islamic Art", classifies it "Textiles-Woven", dates it "mid-16th century", and gives accession number "52.20.15" (accession year 1952) {cite:met-open-access}.
 
-Bidang geografi kota ini kemungkinan adalah Istanbul (kemungkinan besar Istanbul) dan negara "Turki"; dan bahannya adalah "Sutra, benang yang dibungkus logam; taqueté (seraser)" (sutra; benang yang dibungkus logam; taqueté (seraser)), dan ukuran dimulai dengan "Tekstil: L. 52 in. (132,1 cm)" (Kain: panjang 52 inci (132,1 cm)) {cite:met-open-access}.
+The geography fields record the city "probably Istanbul" and the country "Turkey"; the medium is "Silk, metal wrapped thread; taqueté (seraser)"; dimensions begin "Textile: L. 52 in. (132.1 cm)" {cite:met-open-access}.
 
-## Latar Belakang
-Baris kredit menyebutkan "Purchase, Joseph Pulitzer Bequest, 1952" (pembelian, wasiat Joseph Pulitzer, 1952); karya ini menjadi sorotan museum (isHighlight), dan dimiliki publik (isPublicDomain) {cite:met-open-access}.
+## Background
+The credit line reads "Purchase, Joseph Pulitzer Bequest, 1952". The piece is flagged as a highlight (isHighlight) and is in the public domain (isPublicDomain) {cite:met-open-access}.
 
 ## Curatorial notes
-- Sumber yang dapat dibaca: Metropolitan Open Record of the 451095 Piece melalui API.
-- Tidak ada kontradiksi mendasar: catatan data '~1550' (sekitar 1550) sesuai dengan 'pertengahan abad ke-16'; adapun deskripsi catatan lama yang menyebutkan 'Purosa atau Iran,' museum hanya memberikan 'kemungkinan Istanbul' — ikuti museumnya.
+- Source read: the museum's open-access record for object 451095 via its API.
+- No substantive conflict: the repo record's made.edtf "1550~" is consistent with "mid-16th century"; the older repo summary's mention of Bursa or Iran is superseded by the museum's "probably Istanbul" — museum followed.

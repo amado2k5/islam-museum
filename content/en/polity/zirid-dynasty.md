@@ -2,19 +2,18 @@
 id: polity/zirid-dynasty
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/zirid-dynasty.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Negara keluarga Ziri bin Manad al-Sanhaji, para gubernur Ubaydi di Ifriqiya. Negara ini dimulai pada tahun 358 H (969 M) ketika Al-Mu'izz li-Din Allah memilih Bilkin bin Ziri, dan berakhir pada 555 H (1160 M) di bawah Abd al-Mu'min al-Muwahhid. {cite:tarikh-ibn-khaldun-ibar p.1631-1639}
+## Overview
+The Zirid state of the Banu Ziri ibn Manad al-Sanhaji, governors of the Fatimids in Ifriqiya. It began in 358 AH (969 CE), when al-Mu'izz li-Din Allah chose Buluggin ibn Ziri, and it ended in 555 AH (1160 CE) at the hands of Abd al-Mu'min the Almohad. {cite:tarikh-ibn-khaldun-ibar p.1631-1639}
 
-## Awal Mula
-Ketika al-Mu'izz li-Din Allah melakukan perjalanan ke Timur pada tahun 358 H, ia memilih Bilkin ibn Ziri untuk urusan Ifriqiya dan Maghreb, kecuali untuk Sisilia. Ia dijuluki Abu al-Futuh, dan ia diberi gelar Sayf al-Dawla. {cite:tarikh-ibn-khaldun-ibar p.1631-1639}
+## The beginning
+When al-Mu'izz li-Din Allah moved east in 358 AH, he chose Buluggin ibn Ziri for the affairs of Ifriqiya and the Maghrib, except Sicily. He gave him the kunya Abu al-Futuh and the title Sayf al-Dawla. {cite:tarikh-ibn-khaldun-ibar p.1631-1639}
 
-## Perpisahan Raja dan Hammad
-Putranya Al-Mansur mewarisi kerajaan, lalu Badis. Kemudian saudaranya Hammad berpisah dari mereka di Maghreb tengah. {cite:tarikh-ibn-khaldun-ibar p.1631-1639}
+## Rule and the split of Hammad
+Rule passed to his son al-Mansur, and then to Badis. Then his brother Hammad split away from them in the central Maghrib. {cite:tarikh-ibn-khaldun-ibar p.1631-1639}
 
-## Pindah ke Mahdia
-Ibn Khaldun menyebutkan bahwa Badui Hilali menindas negara mereka setelah migrasi Banu Sulaym ke Ifriqiyah. Mereka kemudian pindah ke Mahdia dan tinggal di sana hingga Abd al-Mu'min al-Muwahhid memerintah mereka pada tahun 555 H. {cite:tarikh-ibn-khaldun-ibar p.1631-1639}
+## The move to al-Mahdiyya
+Ibn Khaldun says that the Hilali Arabs overran their state after the Banu Sulaym migrated to Ifriqiya. They moved to al-Mahdiyya and remained there until Abd al-Mu'min the Almohad destroyed them in 555 AH. {cite:tarikh-ibn-khaldun-ibar p.1631-1639}
 
-Data menunjukkan bahwa kedatangan Abd al-Mu'min terjadi pada tahun 554-555 H, dan bahwa konversi ke bahasa Gregorian diturunkan. {cite:tarikh-ibn-khaldun-ibar}
+The data say that Abd al-Mu'min's arrival was in 554-555 AH, and that the conversion to the Gregorian calendar is derived. {cite:tarikh-ibn-khaldun-ibar}

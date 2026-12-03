@@ -2,22 +2,21 @@
 id: person/shah-muhammad-sulaiman
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shah-muhammad-sulaiman.md}
+translators: []
 ---
-# Shah Mohammad Suleiman
+# Shah Muhammad Sulaiman
 
-## Ringkasan
-Shah Muhammad Suleiman (3 Februari 1886 – 12 Maret 1941) adalah seorang hakim dan fisikawan India, orang India pertama yang memimpin Pengadilan Tinggi Allahabad (1932–1937), kemudian menjadi hakim Pengadilan Federal India dan Wakil Presiden Universitas Islam Aligarh (1938–1941). {cite:wikipedia-shah-muhammad-sulaiman-en} {cite:wikidata-shah-muhammad-sulaiman} Artikel dalam bahasa Urdu adalah artikel singkat yang berasal dari bahasa Inggris. {cite:wikipedia-shah-muhammad-sulaiman-ur} Ia tidak memiliki artikel di Wikipedia Arab; entri ini ditulis dari sumber bahasa Inggris dan Urdu.
+## Summary
+Shah Muhammad Sulaiman (3 February 1886 – 12 March 1941) was an Indian judge and physicist, the first Indian to serve as Chief Justice of the Allahabad High Court (1932–1937), later a judge of the Federal Court of India and Vice-Chancellor of Aligarh Muslim University (1938–1941). {cite:wikipedia-shah-muhammad-sulaiman-en} {cite:wikidata-shah-muhammad-sulaiman} The Urdu article is a short stub derived from the English one. {cite:wikipedia-shah-muhammad-sulaiman-ur} No Arabic Wikipedia article exists for him, so the Arabic entry is written from the English and Urdu sources.
 
-## Kehidupan Awal dan Pendidikan
-Ia lahir di desa Walidpur di distrik Gunpur dalam keluarga pengacara dan cendekiawan — salah satu leluhurnya, Mulla Mahmood Gonpuri, adalah seorang filsuf pada masa Shah Jahan, dan ayahnya, Muhammad Usman, adalah seorang pengacara di Gunpur. {cite:wikipedia-shah-muhammad-sulaiman-en} Ia lulus dari Universitas Allahabad pada tahun 1906, menempati peringkat teratas di sana, kemudian melanjutkan studi di Christ College, Cambridge, di mana ia meraih peringkat dalam ujian matematika pada tahun 1909 dan hukum pada tahun 1910, serta meraih gelar Juris Doctorate dari Universitas Dublin pada tahun yang sama. {cite:wikipedia-shah-muhammad-sulaiman-en} Ia mulai berpraktik hukum di Jaunpur pada tahun 1911 dan pindah ke Allahabad pada tahun 1912. {cite:wikipedia-shah-muhammad-sulaiman-en}
+## Early life and education
+He was born at Waleedpur village in Jaunpur district, into a family of lawyers and scholars — an ancestor, Mulla Mahmud Jaunpuri, had been a philosopher of Shah Jahan's time, and his father Muhammad Usman practised at the Jaunpur bar. {cite:wikipedia-shah-muhammad-sulaiman-en} He graduated from Allahabad University in 1906 at the head of his list, then read at Christ's College, Cambridge, placing in the Mathematical Tripos in 1909 and the Law Tripos in 1910, and took a doctorate of laws at the University of Dublin the same year. {cite:wikipedia-shah-muhammad-sulaiman-en} He began practice at Jaunpur in 1911 and moved to Allahabad in 1912. {cite:wikipedia-shah-muhammad-sulaiman-en}
 
-## Peradilan
-Ia diangkat sebagai hakim di Pengadilan Tinggi Allahabad pada April 1923 dan dianugerahi gelar kebangsawanan dalam perayaan Hari Raja pada tahun 1929. {cite:wikipedia-shah-muhammad-sulaiman-en} Dari 16 Maret 1932 hingga 30 September 1937, pengadilan dipimpin — orang India pertama dan salah satu yang termuda memegang posisi tersebut. {cite:wikipedia-shah-muhammad-sulaiman-en} Pada 3 Agustus 1933, ia mengeluarkan putusan banding dalam kasus Konspirasi Merot. {cite:wikipedia-shah-muhammad-sulaiman-en} Pada 1 Oktober 1937, ia bergabung dengan Pengadilan Federal India yang baru dan tetap di sana hingga wafat. {cite:wikipedia-shah-muhammad-sulaiman-en}
+## The bench
+He was made a judge of the Allahabad High Court in April 1923 and was knighted in the 1929 Birthday Honours. {cite:wikipedia-shah-muhammad-sulaiman-en} From 16 March 1932 to 30 September 1937 he was the court's chief justice — the first Indian and one of the youngest to hold the post. {cite:wikipedia-shah-muhammad-sulaiman-en} On 3 August 1933 he delivered the appellate judgment in the Meerut Conspiracy Case. {cite:wikipedia-shah-muhammad-sulaiman-en} On 1 October 1937 he joined the new Federal Court of India and sat on it until his death. {cite:wikipedia-shah-muhammad-sulaiman-en}
 
-## Alikara dan Pendidikan
-Ia menggantikan Diaauddin Ahmed sebagai Wakil Presiden Universitas Islam Aligarh pada tahun 1938 dan menjabat hingga tahun 1941. {cite:wikipedia-ziauddin-ahmad-en} {cite:wikipedia-shah-muhammad-sulaiman-en} Ia memimpin Konferensi Pendidikan Muhammad untuk Seluruh India di Ajmer pada tahun 1928 dan menyampaikan pidato wisuda di Dhaka, Aligarh, Hyderabad, dan Agra. Ia mengedit dan mempresentasikan Masnavi Shawq Qudwai berjudul "World of Imagination." {cite:wikipedia-shah-muhammad-sulaiman-en}
+## Aligarh and education
+He succeeded Ziauddin Ahmad as Vice-Chancellor of Aligarh Muslim University in 1938 and held the office until 1941. {cite:wikipedia-ziauddin-ahmad-en} {cite:wikipedia-shah-muhammad-sulaiman-en} He had presided over the All-India Muhammadan Educational Conference at Ajmer in 1928 and delivered convocation addresses at Dacca, Aligarh, Hyderabad and Agra, and he edited and introduced an edition of Shauq Qidwai's masnavi *Alam-e-Khiyal*. {cite:wikipedia-shah-muhammad-sulaiman-en}
 
-## Kematian dan Kenangan
-Ia meninggal pada 12 Maret 1941, dan dimakamkan di makam Nizamuddin di Delhi di sebelah Amir Khusraw. {cite:wikipedia-shah-muhammad-sulaiman-en} C. V. Raman menulis obituarinya di jurnal 'Nature', dan baik Sir Shah Suleiman Hall di Alikara maupun Sir Shah Suleiman Road di Karachi menggunakan namanya. {cite:wikipedia-shah-muhammad-sulaiman-en} Wikidata memberikan agamanya "Islam" dalam bentuk umum dan tidak menyebutkan artikel apapun sebagai doktrinnya, sehingga museum mencatat afiliasinya secara anonim. {cite:wikidata-shah-muhammad-sulaiman}
+## Death and memorials
+He died on 12 March 1941 and was buried at the Nizamuddin Dargah in Delhi, beside Amir Khusrow. {cite:wikipedia-shah-muhammad-sulaiman-en} C. V. Raman wrote his obituary in *Nature*, and both Sir Shah Sulaiman Hall at Aligarh and Sir Shah Sulaiman Road in Karachi carry his name. {cite:wikipedia-shah-muhammad-sulaiman-en} Wikidata gives his religion only as Islam generically and no article names a school, so the museum records his affiliation as unknown. {cite:wikidata-shah-muhammad-sulaiman}

@@ -2,14 +2,13 @@
 id: person/ibrahim-ibn-musa-ibn-jafar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-ibn-musa-ibn-jafar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Ibrahim ibn Musa ibn Ja'far, salah satu bangsawan yang memimpin ibadah haji bersama rakyat pada tahun 202 H dengan merebut, bukan dengan mengangkat khalifah. Al-Mas'udi mengatakan bahwa dia adalah Ali pertama yang melaksanakan Haji untuk umat Islam. {cite:muruj-al-dhahab p.746}
+Ibrahim ibn Musa ibn Ja'far, an Alid who led the pilgrimage with the people in 202 AH by seizure, not by appointment from a caliph. Al-Mas'udi says that he was the first Alid to hold the pilgrimage for the people in Islam. {cite:muruj-al-dhahab p.746}
 
-## Apa yang diceritakan al-Masoudi
-Al-Mas'udi mengatakan bahwa ia termasuk di antara mereka yang menyebarkan korupsi di bumi, dan bahwa ia membunuh sahabatnya Ibrahim ibn Ubayd Allah al-Hujabi, Yazid ibn Muhammad ibn Hanzalah al-Makhzumi, dan para jemaah lain di masjid bangsawan tersebut. Ini adalah deskripsi al-Mas'udi, bukan keputusan tentang museum tersebut. {cite:muruj-al-dhahab p.746}
+## What al-Mas'udi relates
+Al-Mas'udi says that he was among those who spread corruption in the land, and that he killed the companions of Ibrahim ibn Ubaydallah al-Hajbi, Yazid ibn Muhammad ibn Hanzala al-Makhzumi, and others among the people of worship in the Sacred Mosque. This is al-Mas'udi's description, not the judgement of the museum. {cite:muruj-al-dhahab p.746}
 
-Belum ada presentasi acara lain yang tercatat. Sumber tambahan diperlukan.
+Another view of the event has not yet been recorded. It needs an additional source.

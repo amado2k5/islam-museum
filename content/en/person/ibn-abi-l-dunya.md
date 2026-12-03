@@ -2,15 +2,14 @@
 id: person/ibn-abi-l-dunya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abi-l-dunya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Abu Bakr Abdullah ibn Muhammad ibn Abi Dunya al-Qurashi, guru al-Multafi Billah dan penulis buku tentang asketisme dan topik lainnya. Al-Mas'udi mengatakan ia meninggal pada Muharram 281 H. {cite:muruj-al-dhahab p.631-632}
+Abu Bakr Abdallah ibn Muhammad ibn Abi al-Dunya al-Qurashi, tutor of al-Muktafi billah and author of books on asceticism and other subjects. Al-Mas'udi says he died in Muharram 281 AH. {cite:muruj-al-dhahab p.631-632}
 
-## Kematiannya menurut Ibn al-Nadim
-Ibn al-Nadim mengatakan ia meninggal pada hari Selasa, malam keempat belas Jumada al-Akhirah tahun 281 H. Kedua sumber sepakat tentang Sunnah tetapi berbeda pendapat tentang bulannya. {cite:fihrist-ibn-al-nadim p.262}
+## His death according to Ibn al-Nadim
+Ibn al-Nadim says he died on a Tuesday, fourteen nights into Jumada al-Akhira 281 AH. The two sources agree on the year and differ on the month. {cite:fihrist-ibn-al-nadim p.262}
 
-## Karya-karyanya
-Di antara bukunya, Ibn al-Nadim menyebutkan yang berikut: Alat Setan, Toleransi (Halim), Fiqh al-Nabi, Kecaman terhadap Hiburan, Pengampunan, Kesungguhan dan Niat, Wabah (Kesadaran), Kesabaran (Kesabaran), Narasi Quraisy, Penghukuman terhadap Ulamawan, Kepribadian Mulia, Kenangan Kematian dan Kubur, Asketisme Malik ibn Dinar, dan lainnya. {cite:fihrist-ibn-al-nadim p.262}
+## His works
+Ibn al-Nadim lists among his books: The Devices of Satan, Forbearance (al-Hilm), The Jurisprudence of the Prophet, Condemnation of Entertainments, Pardon (al-Afw), Sincerity and Intention, Plagues (al-Tawa'in), Patience (al-Sabr), Reports of Quraysh, Condemnation of the World, Noble Character, Remembrance of Death and the Graves, The Asceticism of Malik ibn Dinar, and others. {cite:fihrist-ibn-al-nadim p.262}

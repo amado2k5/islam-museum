@@ -1,16 +1,15 @@
 ---
 id: person/azurda
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/azurda.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Pendidikan dan Posisinya
-Sadruddin Khan bin Lutfullah, yang dikenal sebagai Azarda, adalah seorang penulis India keturunan Kashmir, lahir di Delhi pada tahun 1204 H (1789 M). Ia mempelajari ilmu transmisi di bawah bimbingan Shah Abdul Aziz dan Shah Abdul Qadir, serta ilmu rasional di bawah Fazl Imam Khairabadi. Ia digantikan pada tahun 1243 H (1827 M) oleh Grand Mufti terakhir dan otoritas utama di Delhi kekaisaran. Ia adalah seorang jenius dalam bahasa Urdu, dan penyair besar seperti Ghalib dan Mu'min berkonsultasi dengannya dalam menulis puisi mereka. Sebelum revolusi, rumahnya di lingkungan Matiya adalah tempat pertemuan para cendekiawan dan penyair, dan ia adalah yang pertama menjadikan 'Diwan of Al-Mutanabbi' sebagai kurikulum studi di India. {cite:encyclopaedia-of-islam-2 vol. 1 p. 876-877}
+## Education and office
+Sadr al-Din Khan b. Lutf Allah, known as Azurda, an Indian writer of Kashmiri extraction, was born at Delhi in 1204 AH (1789). He learnt the traditional sciences from Shah 'Abd al-'Aziz and Shah 'Abd al-Qadir, and the rational sciences from Fadl-i Imam of Khayrabad, whom he succeeded in 1243 AH (1827) as the last grand mufti and sadr al-sudur of imperial Delhi. He was a great authority on the Urdu language; poets such as Ghalib and Mu'min often asked his opinion on their compositions. Before the Mutiny his house in Matiya Mahal, Delhi, was the favourite meeting-place of scholars and poets, and he was the first in India to prescribe the diwan of al-Mutanabbi as a course of study. {cite:encyclopaedia-of-islam-2 vol. 1 p. 876-877}
 
-## Revolusi dan kehidupan selanjutnya
-Ia dituduh terlibat dalam revolusi 1857, dipenjara, dan uangnya, termasuk perpustakaan pribadinya yang besar, disita dan dijual melalui lelang. Setelah dibebaskan, uangnya dikembalikan kepadanya tanpa perpustakaannya. Sebelum diangkat sebagai Publikasi, ia adalah murid Yusuf Ali Khan, penguasa Rampur (1855-1865). Di antara murid-muridnya adalah Sadiq Hassan Khan, Faqir Muhammad al-Lahori, penulis 'Hada'iq al-Hanafiyya,' dan Abu al-Khair, ayah dari Abu al-Kalam Azad. Ia mengalami kelumpuhan pada tahun 1862 dan meninggal pada 24 Rabi' al-Awwal 1285 H (15 Juli 1868 M). {cite:encyclopaedia-of-islam-2 vol. 1 p. 877}
+## The Mutiny and later life
+Suspected of complicity in the Mutiny of 1857, he was gaoled; his property, including his large private library, was confiscated and auctioned, and after his release his property, though not his library, was restored to him. Before his appointment as sadr al-sudur he had been tutor to Yusuf 'Ali Khan, ruler of Rampur (1855-65). His pupils included Siddiq Hasan Khan, Fakir Muhammad Lahori, author of the Hadaiq al-hanafiyya, and Abu l-Khayr, father of Abu l-Kalam Azad. He was struck by paralysis in 1862 and died on 24 Rabi' I 1285 AH (15 July 1868). {cite:encyclopaedia-of-islam-2 vol. 1 p. 877}
 
-## Karya-karyanya
-Beberapa karyanya hilang selama revolusi, termasuk dua risalah dalam bahasa Arab: "Muntaha al-Maqal fi Sharh Hadith La Shadd al-Rihal" sebagai tanggapan terhadap Ibn Taymiyyah dan lainnya mengenai larangan mengunjungi makam para wali dan ulama; dan "Al-Durr al-Mundud fi Hakam 'Imam al-Majudh." Ia juga menulis ringkasan biografi penyair Urdu berjudul "Ringkasan Situasi Pembacaan Paribasa India," yang berbahasa Urdu dan memuat nama-nama yang ditulis dalam bahasa Persia. {cite:encyclopaedia-of-islam-2 vol. 1 p. 877}
+## Works
+Some of his works perished in the Mutiny. They include two tracts in Arabic: the Muntaha al-maqal fi sharh hadith la tushaddu al-rihal, a refutation of the arguments of Ibn Taymiyya and others that visits to the shrines of saints and scholars are unlawful; and al-Durr al-mandud fi hukm imra'at al-majkud. He also wrote a short biographical work on Urdu poets, the Mukhtasar dar hal-i rekhta-guyan-i Hind. {cite:encyclopaedia-of-islam-2 vol. 1 p. 877}

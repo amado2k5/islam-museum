@@ -2,25 +2,24 @@
 id: person/arash-ferdowsi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/arash-ferdowsi.md}
+translators: []
 ---
 # Arash Ferdowsi
 
-Arash Ferdowsi (lahir 7 Oktober 1985) adalah seorang pengusaha Amerika keturunan Iran yang ikut mendirikan Dropbox. Artikel dalam bahasa Inggris, Persia, Arab, dan Wiki memberikan data kelahirannya pada 7 Oktober 1985, di Overland Park, Kansas. (Daftar panen yang menghasilkan catatan ini mencantumkannya sebagai 'Ferguson'; tidak ada artikel dengan nama ini, dan pembawa tahun kelahiran serta fitur terdokumentasi dalam daftar tersebut adalah Ferdowsi.)  {cite:wikipedia-ferdowsi-en} {cite:wikipedia-ferdowsi-fa} {cite:wikipedia-ferdowsi-ar} {cite:wikidata-ferdowsi}
+Arash Ferdowsi (born 7 October 1985) is an American entrepreneur of Iranian descent, a co-founder of Dropbox. The English, Persian and Arabic articles and Wikidata give his birth on 7 October 1985 in Overland Park, Kansas. (The harvest queue that led to this record spells his name "Fergowsi"; no article of that name exists, and the documented bearer of the queue's birth year and profile is Ferdowsi.) No Urdu edition of his article exists; this file's companion Urdu text is written from the same sources. {cite:wikipedia-ferdowsi-en} {cite:wikipedia-ferdowsi-fa} {cite:wikipedia-ferdowsi-ar} {cite:wikidata-ferdowsi}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Ferdowsi lahir di Overland Park, Kansas, pada 7 Oktober 1985, dari pasangan imigran Iran: Gholam Ferdowsi, seorang broker hipotek dari Tabriz, dan istrinya 'Tammy' Faridazar, yang menetap di Amerika Serikat setelah Revolusi Iran 1979 dan menikah pada tahun 1984; artikel Persia menambahkan bahwa keluarga tersebut berasal dari desa Pawil di Azerbaijan Timur. Ia belajar di Blue Valley Northwest High School dan lulus sebagai yang terbaik di kelasnya pada tahun 2004, kemudian belajar teknik elektro dan ilmu komputer di Massachusetts Institute of Technology, meninggalkan semester terakhirnya untuk membangun Dropbox. {cite:wikipedia-ferdowsi-en} {cite:wikipedia-ferdowsi-fa}
+Ferdowsi was born in Overland Park, Kansas, on 7 October 1985, the son of Iranian immigrants Gholam Ferdowsi, a mortgage broker from Tabriz, and Tahmineh "Tammy" Faridazar, who had settled in the United States after the 1979 Iranian Revolution and married in 1984; the Persian article adds that the family originates from the village of Bavil in East Azerbaijan. He attended Blue Valley Northwest High School, graduating first in his class in 2004, and went on to study electrical engineering and computer science at the Massachusetts Institute of Technology, leaving in his last semester to build Dropbox. {cite:wikipedia-ferdowsi-en} {cite:wikipedia-ferdowsi-fa}
 
 ## Career
 
-Ferdowsi meluncurkan Dropbox pada Juni 2007 bersama rekannya Drew Houston di MIT; pada September tahun yang sama, perusahaan pindah ke San Francisco dan mengumpulkan modal ventura dari Sequoia Capital, Axel, dan Way Combinator. Ia menjabat sebagai direktur teknis perusahaan sejak didirikan hingga Oktober 2016, dan pada Maret 2018, penawaran umum perdana Dropbox memperkirakan perusahaan sekitar $9,2 miliar. Ia meninggalkan Dropbox pada tahun 2020. {cite:wikipedia-ferdowsi-en} {cite:wikipedia-ferdowsi-ar}
+Ferdowsi launched Dropbox in June 2007 with his business partner Drew Houston at MIT; that September the company moved to San Francisco and raised venture capital from Sequoia Capital, Accel and Y Combinator. He served as the company's chief technology officer from its founding until October 2016, and in March 2018 Dropbox's initial public offering valued the company at around US$9.2 billion. He left Dropbox in 2020. {cite:wikipedia-ferdowsi-en} {cite:wikipedia-ferdowsi-ar}
 
 ## Religion
 
-Ia mencatat agamanya sebagai tidak diketahui. Tidak ada teks artikel yang menyebutkan afiliasinya: Inggris, Persia, teks Arab, klasifikasi Inggris, dan setiap kotak info dibaca diam-diam tentang agama. Wikidata saja membawa nilai untuk agamanya—Islam Syiah secara umum—yang tidak dikualifikasi dan tidak didukung oleh teks apa pun. Nilai terorganisir tunggal adalah keluarga sumber tunggal yang tidak memenuhi kriteria sumber independen; karena tidak ada teks yang menyatakan bahwa ia 'Syiah', aturan pengaitan Syiah juga tidak dapat memberikan nilai untuk cabang tersebut. Asal Iran orang tuanya berasal dari latar belakang keluarga, bukan sertifikat, jadi tidak ada nilai yang tercatat. {cite:wikidata-ferdowsi} {cite:wikipedia-ferdowsi-en} {cite:wikipedia-ferdowsi-fa} {cite:wikipedia-ferdowsi-ar}
+His faith is recorded as unknown. No article text names any affiliation for him: the English, Persian and Arabic texts, his English categories and every infobox read are silent on religion. Wikidata alone carries a religion value for him — Shia Islam in general — unqualified and unsupported by any text. A single structured-data value is one source family and does not meet the two-independent-sources standard; and since no text attests "Shia" of him, the Shia-mapping rule cannot supply a branch value either. His parents' Iranian origin is family background, not an attestation, so no value is recorded. {cite:wikidata-ferdowsi} {cite:wikipedia-ferdowsi-en} {cite:wikipedia-ferdowsi-fa} {cite:wikipedia-ferdowsi-ar}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

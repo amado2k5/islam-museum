@@ -1,15 +1,15 @@
 ---
 id: person/janada-ibn-abi-umayya
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/janada-ibn-abi-umayya.md}
+source_lang: es
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-es-en-2026-12-01, source: content/es/person/janada-ibn-abi-umayya.md}
 ---
 
 ## Overview
-Junda ibn Abi Umayyah al-Azdi, yang disebut al-Baldhuri di antara mereka yang haditsnya disampaikan. Ia bertemu Abu Bakr, Umar, dan Mu'adh ibn Jabal, dan meninggal pada tahun 80 H. {cite:futuh-buldan-maarif-1407 p. 330}
+Janada ibn Abi Umayya al-Azdi, whom al-Baladhuri mentions among those whose hadiths are transmitted. He met with Abu Bakr, Umar, and Mu'adh ibn Jabal, and died in the year 80 of the Hijra. {cite:futuh-buldan-maarif-1407 p. 330}
 
-## penaklukan
-Muawiya mengirimnya ke Rhodes, yang kemudian ia serbu pada tahun 53 H, dan ia menetap bersama sekelompok Muslim. Ia kemudian merebut Arwad pada tahun 54 H dan menjarah Kreta. Ketika Muawiya meninggal, Yazid menulis surat kepadanya memerintahkan untuk menghancurkan benteng Rhodes dan kembali. {cite:futuh-buldan-maarif-1407}
+## The conquests
+Mu'awiya sent him to Rhodes, which he took by storm in the year 53 of the Hijra and settled with a group of Muslims. He then took Arwad in the year 54 of the Hijra and plundered Crete. When Mu'awiya died, Yazid wrote to him ordering him to demolish the fortress of Rhodes and return. {cite:futuh-buldan-maarif-1407}
 
-lihat [[event/conquest-of-rhodes|Invasi Rhodes]], [[event/conquest-of-arwad|Invasi Arwad]] y [[event/conquest-of-iqritish|Invasi ke Kreta]].
+See [[event/conquest-of-rhodes|the conquest of Rhodes]], [[event/conquest-of-arwad|the conquest of Arwad]] y [[event/conquest-of-iqritish|the incursion into Crete]].

@@ -2,20 +2,16 @@
 id: person/arwa-bint-al-harith
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/arwa-bint-al-harith.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
 
-## Ringkasan
-Arwa Bint [[person/al-harith-ibn-abd-al-muttalib|Al-Harith ibn Abdul Muttalib]], bibi Nabi, yang digambarkan sebagai 'yang paling keras di antara pendatang baru Muawiya ibn Abi Sufyan' {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 32}.
+## Summary
+Arwa bint [[person/al-harith-ibn-abd-al-muttalib|al-Harith ibn Abd al-Muttalib]], the Prophet's aunt, described as "the boldest of those who came to [[person/muawiya-ibn-abi-sufyan|Mu'awiya ibn Abi Sufyan]] in address" {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 32}.
 
-## Di Dewan Muawiya
-Dia memasuki Muawiya setelah pembunuhan Ali, yang merupakan seorang wanita tua, dan dia membalas apa yang dikatakan Ali tentang Ali dan keluarganya, dengan mengatakan bahwa keluarga Muhammad adalah 'pangkat umat Musa dari keluarga Firaun.' {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 32}. Aku beruntung [[person/amr-ibn-al-as|Amr ibn al-As]] Berkata, "Wahai putra Lakhna" {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 33}, dan atribut [[person/marwan-ibn-al-hakam|Marwan bin Al-Hakam]] hingga kemiripan dengan 'Sufyan ibn al-Harith ibn Kalda' {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 33}.
+## In Mu'awiya's assembly
+She entered upon Mu'awiya after Ali's death, an old woman, and answered his words about Ali and his house, saying the family of Muhammad held "the station of the people of Moses among the house of Pharaoh" {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 32}. She rebuked [[person/amr-ibn-al-as|Amr ibn al-As]], calling him "son of the adulteress," {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 33} and suggested [[person/marwan-ibn-al-hakam|Marwan ibn al-Hakam]] resembled "Sufyan ibn al-Harith ibn Kalda" in the blue of his eyes and redness of his hair {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 33}.
 
-Kemudian ia meminta enam ribu dinar kepada Muawiya, menjelaskan bahwa Ali telah 'memenuhi kepercayaan dan bertindak sesuai perintah Tuhan,' dan bahwa ia telah 'kehilangan kepercayaan Anda dan mengkhianati Tuhan dalam kekayaannya.' {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 34}. Dalam riwayat lain, Muawiya berkata kepadanya, 'Semoga Allah mengampuni apa yang telah berlalu, bibi, berikanlah kebutuhanmu.' Dia berkata, 'Aku tidak membutuhkan darimu,' lalu dia pergi. {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 34}.
+She then asked Mu'awiya for six thousand dinars, justifying it by saying Ali "fulfilled the trust and acted on God's command" while he "squandered your trust and betrayed God in His wealth" {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 34}. In another account Mu'awiya told her "God forgive what has passed, auntie; state your need," and she answered "I have no need of you" and left {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 34}.
 
-## Puisi dan pujian untuk Ali
-Ia membacakan bait-bait pujian untuk Ali, dimulai dengan 'Celakalah matamu, semoga kau membuat kami bahagia,' lalu meratapi ayahnya Abdul Muttalib dengan puisi terkenalnya, 'Memang, aku lupa Abu Arwa dan mengingatnya.' {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 34-35}. Muawiyah berkata kepada teman-temannya: "Demi Tuhan, jika semua anggota dewaku menjawab dia, dia akan menjawab masing-masing berbeda dari yang lain." {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 35}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyatakan bahwa ia adalah Qurashiyyah, sepupu Nabi dan saudara perempuan Abu Sufyan ibn al-Harith, terkenal karena kefasihannya, dan Ibn Sa'd menyebutnya di antara para sahabat perempuan, dan kematiannya diperkirakan sekitar tahun 50 {cite:islamenc 108/10218}.
+## Poetry and praise of Ali
+She recited verses in Ali's praise opening "O eye, woe to you, gladden us," then elegized her father Abd al-Muttalib with her famous ode "I forgot Abu Arwa and remembered him" {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 34-35}. Mu'awiya told his companions: "By God, had everyone in this assembly spoken to her, each would have answered differently from the other — the women of Banu Hashim are more eloquent than the men of others" {cite:alam-al-nisa-kahhala-risala-1984-v1 p. 35}.

@@ -2,28 +2,27 @@
 id: person/idris-shah-i-of-perak
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/idris-shah-i-of-perak.md}
+translators: []
 ---
 
-# Idris Murshid Azm Shah
+# Idris Shah I of Perak
 
-## Ringkasan
-Sultan Idris Murshid Azm Shah (19 Juni 1849 – 14 Januari 1916) adalah Sultan Firq yang kedua puluh delapan. Ia menggantikan menantunya, Sultan Yusuf Sharafuddin Muzaffar Shah, pada tahun 1887 dan memperkenalkan Firq di Negara Bagian Melayu Federal dari tahun 1895 hingga 1896. Ia juga disebut karena Masjid Al-Ubudiya di Bukit Chandan, yang ia bangun sebagai tanda setia pada janji yang ia buat saat sakit dan diselesaikan setahun setelah kematiannya. {cite:wikipedia-idris-shah-i-of-perak-en} {cite:wikipedia-idris-shah-i-of-perak-ms}
+## Summary
+Sultan Idris Murshidul Azzam Shah (19 June 1849 – 14 January 1916) was the 28th Sultan of Perak. He succeeded his father-in-law Sultan Yusuf Sharifuddin Muzaffar Shah in 1887, brought Perak into the Federated Malay States in 1895–1896, and is remembered for the Ubudiah Mosque at Bukit Chandan, raised under a vow he made during illness and completed the year after his death. {cite:wikipedia-idris-shah-i-of-perak-en} {cite:wikipedia-idris-shah-i-of-perak-ms}
 
-## Asal Usul dan Pemukiman
-Ia lahir di Kuala Kipwe, Kambar, Feraq, putra Raja Bandahara Alang Iskandar. Pada tahun 1875, ia memimpin delegasi ke Singapura terkait pemerintahan Residen Inggris yang baru. Sultan Yusuf meninggal pada 26 Juli 1887, dan digantikan oleh menantunya Idris — artikel Melayu mengonfirmasi pengangkatannya sebagai Sultan kedua puluh delapan dan jadwal suksesinya, meskipun artikel Inggris menyebutnya sebagai tanggal kedua puluh tujuh dalam asal-usulnya. Adapun klaim artikel Indonesia bahwa ia menggantikan mertuanya Abdullah Muhammad Shah dan menjanjikan abad kesembilan belas, artikel tersebut bertentangan dengan kedua pasal tersebut dan tidak boleh dipatuhi. Ia diangkat di Bukit Chandan di Kuala Kangsar pada 5 April 1889. {cite:wikipedia-idris-shah-i-of-perak-en} {cite:wikipedia-idris-shah-i-of-perak-ms} {cite:wikipedia-idris-shah-i-of-perak-id}
+## Early life and accession
+He was born at Kuala Keboi, Kampar, Perak, the son of Raja Bendahara Alang Iskandar. In 1875 he led a deputation to Singapore over the governance of the new British Resident, J. W. W. Birch. Sultan Yusuf died on 26 July 1887 and Idris, his son-in-law, succeeded him — the Malay article gives his installation as the 28th sultan, in agreement with the English article's lead and succession box, though the English article's early-life text once calls him the 27th. The Indonesian article's statement that he succeeded a stepfather, Abdullah Muhammad Shah, and its numbering of him as the 19th sultan, conflict with both and are not followed. He was installed at Bukit Chandan, Kuala Kangsar, on 5 April 1889. {cite:wikipedia-idris-shah-i-of-perak-en} {cite:wikipedia-idris-shah-i-of-perak-ms} {cite:wikipedia-idris-shah-i-of-perak-id}
 
-## Putusan
-Selama masa pemerintahannya, Ferq bergabung dengan Selangor, Nkri Sembilen, dan Phag di Negara Federasi Melayu, yang secara resmi didirikan pada 1 Juli 1896, dan dewan (pengadilan) pertama dari empat penguasa diadakan di istananya di Phuket Chandan pada Juli 1897. Ia meresmikan Jembatan Victoria di atas Sungai Ferq pada Maret 1900, menerima penghargaan kehormatan Inggris, dan melakukan perjalanan ke London pada tahun 1902 untuk menghadiri penobatan Edward VII. Di antara mereka yang didukung adalah astronom Tahir Jalaluddin, yang diangkat oleh pemerintahannya ke posisi Ferq dan membawanya ke London pada tahun 1911, sebagaimana tercatat dalam artikel Tahir sendiri. {cite:wikipedia-idris-shah-i-of-perak-en} {cite:wikipedia-idris-shah-i-of-perak-ms} {cite:wikipedia-tahir-jalaluddin-id}
+## Reign
+Under him Perak joined Selangor, Negeri Sembilan and Pahang in the Federated Malay States, formally established on 1 July 1896; the first Durbar of the four rulers met at his palace at Bukit Chandan in July 1897. He opened the Victoria Bridge over the Perak River in March 1900, received the honorary GCMG in 1901 and the GCVO, and travelled to London in 1902 for the coronation of Edward VII. Among those he patronised was the astronomer Tahir Jalaluddin, whom his government appointed to office in Perak and who accompanied him to London in 1911, as Tahir's own articles record. {cite:wikipedia-idris-shah-i-of-perak-en} {cite:wikipedia-idris-shah-i-of-perak-ms} {cite:wikipedia-tahir-jalaluddin-id}
 
 ## Faith
-Tidak ada teks artikel yang menyebutkan doktrinnya. Kotak info artikel bahasa Inggris memberikan "Islam Sunni" dan mengulangi nilai yang sama seperti kotak artikel Indonesia—satu keluarga kotak; baik artikel Melayu maupun Arab tidak memuat pernyataan agama, dan Wikidata juga tidak memiliki nilai. Sumpahnya untuk membangun masjid adalah praktik publik, dan kepresidenannya adalah Islam dengan memisahkan jabatan, dan tidak memiliki sekte pribadi apa pun. Menurut aturan kepresidenan, dia memegang catatan yang tidak diketahui, seorang guru pendiri. {cite:wikipedia-idris-shah-i-of-perak-en} {cite:wikipedia-idris-shah-i-of-perak-id} {cite:wikidata-idris-shah-i-of-perak}
+No article text names his school of law. The English infobox gives Sunni Islam, and the Indonesian infobox repeats that value — one infobox family; the Malay and Arabic articles carry no religion datum and Wikidata none at all. His mosque vow is public practice and his headship of Perak's Islam is office; neither attests a personal school. Under the museum's headship line his record carries unknown, flagged for the founder. {cite:wikipedia-idris-shah-i-of-perak-en} {cite:wikipedia-idris-shah-i-of-perak-id} {cite:wikidata-idris-shah-i-of-perak}
 
 ## Death
-Ia kembali ke detasemen pada tahun 1911 dalam keadaan sakit, beristirahat di Port Dickson, dan berjanji akan membangun masjid di Bukit Chandan jika pulih; ia memerintahkan pembangunan Masjid Perbudakan tetapi meninggal sebelum selesai. Ia meninggal pada 14 Januari 1916, pada usia 66 tahun dan dimakamkan pada 17 Januari di Pemakaman Pengampunan Kerajaan di Phuket Chandan, Kuala Kangsar, dengan gelar 'Almarhum Suami Tuhan', dan digantikan oleh putranya Abdul Jalil. {cite:wikipedia-idris-shah-i-of-perak-en} {cite:wikipedia-idris-shah-i-of-perak-ms}
+Returning to Perak in 1911 in poor health, he rested at Port Dickson and vowed to build a mosque at Bukit Chandan if he recovered; he ordered the Ubudiah Mosque built but died before its completion. He died on 14 January 1916, aged 66, and was buried on 17 January at the Al-Ghufran Royal Mausoleum at Bukit Chandan, Kuala Kangsar, with the posthumous title Marhum Rahmatullah. His son Abdul Jalil succeeded him. {cite:wikipedia-idris-shah-i-of-perak-en} {cite:wikipedia-idris-shah-i-of-perak-ms}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, tercantum dalam `data/source/`.
-- Ia tidak memiliki artikel di Wikipedia Urdu; halaman Urdu ditulis dari bahasa Inggris, Melayu, Arab, Indonesia, dan elemen Wikidata yang disebutkan di atas.
-- Revisi artikel ini harus diberi tanggal dan nama sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- No Urdu Wikipedia article exists for him; the Urdu version of this page is written from the English, Malay, Arabic and Indonesian articles and the Wikidata item cited above.
+- Revisions of this article must be dated, and must name the source that changed each fact.

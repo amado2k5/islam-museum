@@ -2,18 +2,17 @@
 id: person/yamin-ibn-umayr-al-nadri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yamin-ibn-umayr-al-nadri.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Ibn Ishaq menyebutkan hal ini dalam laporan yang diterimanya bahwa ia bertemu Abu Layla dan Abdullah ibn Mughfal sambil menangis, sehingga ia memberi mereka minuman matang dan memberikan kurma. {cite:ibn-hisham-saqqa 4/161}
+## Summary
+Ibn Ishaq names him in a report that reached him: he met Abu Layla and Abdullah ibn Mughaffal weeping, gave them a riding-camel and provisioned them with dates. {cite:ibn-hisham-saqqa 4/161}
 
 ## In the Tabuk expedition
-Ibn Ishaq berkata: Saya mendengar bahwa Ibn Yamin ibn Umair ibn Ka'b al-Nadri bertemu Abu Layla dan Abdullah ibn Mughaffal saat mereka menangis, maka ia bertanya kepada mereka, dan ia memberikan kurma segar serta memberikannya. {cite:ibn-hisham-saqqa 4/161-162}
+Ibn Ishaq said: it reached me that Ibn Yamin ibn Umayr ibn Ka'b al-Nadri met Abu Layla and Abdullah ibn Mughaffal weeping, asked them, and gave them a riding-camel of his and provisioned them with some dates. {cite:ibn-hisham-saqqa 4/161-162}
 
 ## Tribe
-Garis keturunannya adalah Ibn Ishaq: dari Banu al-Nadir menurut garis keturunan 'al-Nadari'. {cite:ibn-hisham-saqqa 4/161}
+Ibn Ishaq's lineage for him: of Banu al-Nadir, per the nisba "al-Nadri". {cite:ibn-hisham-saqqa 4/161}
 
 ## Source notes and markers of doubt
-- Nama dalam buku ini adalah 'Ibn Yamin ibn Umair,' dan dalam narasi al-Zarqani (sebagaimana dilaporkan oleh para penyelidik), namanya adalah 'Yamin ibn Amr' (catatan kaki hlm. 161); namanya mungkin 'Ibn Yamin' atau 'Yamin,' karena belum diputuskan.
-- Narasi "So I Reached Me" tidak memiliki rantai transmisi (hlm. 161).
+- The name in the book is "Ibn Yamin ibn Umayr"; in al-Zurqani's account (transmitted by the editors) it is "Yamin ibn Amr" (note p. 161) — the name may be "Ibn Yamin" or "Yamin", and is not settled.
+- The account "it reached me" carries no chain (p. 161).

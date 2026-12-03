@@ -2,33 +2,32 @@
 id: person/obaidullah-sindhi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/obaidullah-sindhi.md}
+translators: []
 ---
 
-# Obaidullah Al-Sindi
+# Obaidullah Sindhi
 
-Ubaidullah Al-Sindi (10 Maret 1872 – 21 Agustus 1944) adalah seorang ulama Islam dan aktivis politik India, salah satu pemimpin paling terkemuka dalam perjuangan kemerdekaan India {cite:wikipedia-sindhi-en}. Ia lahir dalam keluarga Sikh dan memeluk Islam pada usia lima belas tahun; artikel Arab menyebutkan bahwa ia menerima pendidikan dari Rashid Ahmad al-Kankohi dan Mahmoud Hassan Deobandi {cite:wikipedia-sindhi-ar}. Artikel dalam bahasa Urdu menyebutkan bahwa nama lahirnya adalah Buta Singh Opal {cite:wikipedia-sindhi-ur}, dan Wikidata mengonfirmasi asal-usul sejarahnya dan tempat kelahirannya adalah Sialkot {cite:wikidata-sindhi}.
+Maulana Ubaidullah Sindhi (10 March 1872 – 21 August 1944) was an Indian Islamic scholar and political activist, one of the most prominent leaders of India's independence struggle {cite:wikipedia-sindhi-en}. Born in a Sikh family, he converted to Islam at fifteen; the Arabic article records that he took knowledge from Rashid Ahmad Gangohi and Mahmud Hasan Deobandi {cite:wikipedia-sindhi-ar}. The Urdu article gives his birth name as Buta Singh Uppal {cite:wikipedia-sindhi-ur}, and Wikidata confirms his dates and his Sialkot birthplace {cite:wikidata-sindhi}.
 
-## Kelahiran dan Konversinya ke Islam
+## Birth and conversion
 
-Nama lahirnya adalah Buta Singh Opal; ia lahir pada 10 Maret 1872 dalam keluarga Sikh Khatri Opal di Sialkot, dan ayahnya meninggal empat bulan sebelum kelahirannya {cite:wikipedia-sindhi-en}. Artikel Arab sejalan dengan 10 Maret 1872, tahun yang sesuai dengan 1289 H, dan menyebutkan konversinya ke Islam pada usia lima belas tahun {cite:wikipedia-sindhi-ar}. Bagian kelahiran dalam artikel Urdu menghubungkan 12 Muharram 1289 dengan hari yang sama, 10 Maret 1872, meskipun pendahuluannya menyebutkan 22 Maret 1872 — sehingga catatan data museum saat ini dianggap diperdebatkan dan mengikuti kesepakatan sumber Inggris, Arab, dan struktural {cite:wikipedia-sindhi-ur}.
+His birth name was Buta Singh Uppal; he was born on 10 March 1872 in a Khatri Uppal Sikh family at Sialkot, and his father died four months before his birth {cite:wikipedia-sindhi-en}. The Arabic article agrees on 10 March 1872 and pairs the year with 1289 AH, and records his conversion to Islam at the age of fifteen {cite:wikipedia-sindhi-ar}. The Urdu article's own birth section pairs 12 Muharram 1289 with the same day, 10 March 1872, although its lead gives 22 March 1872 — the museum's data record marks the day debated and follows the agreement of the English, Arabic and structured sources {cite:wikipedia-sindhi-ur}.
 
-## Deoband dan Gerakan Jalur Sutra
+## Deoband and the Silk Letter movement
 
-Setelah memeluk Islam, ia bermigrasi ke Sindh dan kemudian belajar di Dar al-Uloom Deoband; artikel berbahasa Arab merangkum ajarannya: "Ia dididik di bawah dua sheikh Rashid Ahmad al-Kankuhi dan Mahmood Hassan al-Deobandi." {cite:wikipedia-sindhi-ar}. Di Delhi, ia belajar di sebuah sekolah dan menjadi anggota seumur hidup Millia Islamic University dengan gaji yang sangat kecil {cite:wikipedia-sindhi-en}. Ketika gerakan Silk Mail dimulai, ia bergabung, dan pada tahun 1915 ia berangkat ke Kabul, di mana pada 1 Desember 1915, ia menjadi Menteri Dalam Negeri dalam Pemerintahan Sementara India {cite:wikipedia-sindhi-en}. Ia menghabiskan sekitar tujuh tahun di Afghanistan {cite:wikipedia-sindhi-en}, kemudian ia pergi ke Rusia, belajar sosialisme selama tujuh bulan, dan membawa jaringan gerakan ke luar negeri {cite:wikipedia-sindhi-ar}.
+After his conversion he migrated to Sindh and then studied at Darul Uloom Deoband; the Arabic article summarises his learning: he received knowledge at the hands of Rashid Ahmad Gangohi and Mahmud Hasan Deobandi {cite:wikipedia-sindhi-ar}. In Delhi he taught at a school and became a lifetime member of Jamia Millia Islamia on a meagre salary {cite:wikipedia-sindhi-en}. When the Silk Letter movement was launched, he joined it, and in 1915 he left for Kabul, where on 1 December 1915 he became home minister of the Provisional Government of India {cite:wikipedia-sindhi-en}. He spent about seven years in Afghanistan {cite:wikipedia-sindhi-en}, then went to Russia, studying socialism for seven months, and carried the movement's network abroad {cite:wikipedia-sindhi-ar}.
 
-## Istanbul, Hejaz, dan Return
+## Istanbul, the Hijaz and return
 
-Di Istanbul, antara tahun 1923 dan 1925, ia menyusun 'Piagam Kemerdekaan India,' dan sekitar tahun 1927 hingga 1941, ia tinggal di Hijaz mempelajari karya-karya Shah Waliullah {cite:wikipedia-sindhi-en}. Ia menentang rencana pembagian India, berargumen bahwa Muslim dan non-Muslim adalah satu bangsa {cite:wikipedia-sindhi-en}. Ia kembali ke India dan disambut dengan perayaan besar di masjid Delhi. {cite:wikipedia-sindhi-en}.
+In Istanbul between 1923 and 1925 he drafted the 'Charter of the Independence of India', and from about 1927 to 1941 he lived in the Hijaz, studying the works of Shah Waliullah {cite:wikipedia-sindhi-en}. He opposed the scheme to partition India, arguing that Muslims and non-Muslims formed one nation {cite:wikipedia-sindhi-en}. He returned to India and was presented at a grand ceremony at Delhi's Jamia mosque {cite:wikipedia-sindhi-en}.
 
-## Afiliasinya sebagaimana disebutkan oleh sumber
+## His affiliation, as the sources state it
 
-Teks-teks tersebut secara langsung membuktikan afiliasinya dengan Deobandi: artikel berbahasa Inggris menempatkannya di antara pemimpin sekolah Deoband {cite:wikipedia-sindhi-en}, dan artikel berbahasa Arab menggambarkannya sebagai "salah satu pemimpin aliran Deobandi." {cite:wikipedia-sindhi-ar}. Adapun sekolah yurisprudensi, hanya disebut dalam bidang strukturalis — Infobox Artikel bahasa Inggris mencantumkan sekte: Sunni, yurisprudensi Hanafi, dan kredo: Maturidi. {cite:wikipedia-sindhi-en}, dan infobox artikel Arab memberikan doktrinnya: Hanafi {cite:wikipedia-sindhi-ar} — Sementara artikel tersebut tidak menyebutkan Urdu sebagai aliran pemikiran dan hanya memuat template Maturidi dan Deobandi serta klasifikasinya {cite:wikipedia-sindhi-ur}, dan Wikidata hanya memberikan Islam {cite:wikidata-sindhi}. Infoboxan dalam dua edisi adalah satu keluarga Infobox menurut aturan lingkungan, sehingga log data museum mencakup seluruh koleksi dalam catatannya dan menjaga doktrinnya tetap tidak tercatat sampai ada putusan atau kesaksian teks, hanya satu sertifikat saja.
+The texts attest his Deoband affiliation directly: the English article places him among the leaders of the Deoband School {cite:wikipedia-sindhi-en}, and the Arabic article calls him one of the leaders of the Deobandi school {cite:wikipedia-sindhi-ar}. The legal school is named only in structured fields — the English article's infobox gives denomination Sunni, jurisprudence Hanafi and creed Maturidi {cite:wikipedia-sindhi-en}, and the Arabic article's infobox gives his madhhab as Hanafi {cite:wikipedia-sindhi-ar} — while the Urdu article names no school in text and carries only the Maturidi and Deobandi templates and categories {cite:wikipedia-sindhi-ur}, and Wikidata gives Islam only {cite:wikidata-sindhi}. Two edition infoboxes are one infobox family under the lane's rule, so the museum's data record sets out the whole configuration in its note and leaves his school unrecorded pending a ruling or a text attestation, one attestation short.
 
-Ia meninggal pada 21 Agustus 1944 di Dinpur dekat Khanpur di distrik Rahim Yar Khan — dan infobox artikel Urdu menautkan 2 Ramadan 1363 hingga 22 Agustus, sehingga kini ia dikenal sebagai sosok yang diperdebatkan {cite:wikipedia-sindhi-en}{cite:wikipedia-sindhi-ur}. Pada tahun 1990, seri perangko Pakistan 'Pioneers of Freedom' menghormatinya di antara penerbit risalah Mahmood Hassan Deobandi {cite:wikipedia-sindhi-en}, dan autobiografinya 'Circular Self' telah dilestarikan. {cite:wikipedia-sindhi-en}.
+He died on 21 August 1944 at Deen Pur near Khanpur, Rahim Yar Khan district — the Urdu infobox pairs 2 Ramadan 1363 with 22 August, which is why the record marks the day debated {cite:wikipedia-sindhi-en}{cite:wikipedia-sindhi-ur}. In 1990 Pakistan's 'Pioneers of Freedom' stamp series honoured him among those who spread the mission of Mahmud Hasan Deobandi {cite:wikipedia-sindhi-en}, and his autobiography, the Zaati Diary, is preserved {cite:wikipedia-sindhi-en}.
 
 ## Sources
 
-- Entitas sumber daya yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap fakta.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

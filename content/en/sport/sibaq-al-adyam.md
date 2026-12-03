@@ -2,17 +2,16 @@
 id: sport/sibaq-al-adyam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/sport/sibaq-al-adyam.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
 
-Balapan di etape pertama — salah satu olahraga paling sederhana dan terkenal dalam biografi: balapan Aisha, di mana dikatakan, "Jadi dia mendahuluimu, jadi dia melampaui saya." {cite:sunan-abi-dawud}.
+Foot-racing — the race on foot — is the simplest and the most famous sport of the seerah: the two races of Aisha in which the Prophet said «this one for that one» {cite:sunan-abi-dawud}.
 
-## Aisha Race
+## The two races of Aisha
 
-Dalam hadits Aisha: Aku pergi bersama Nabi dalam salah satu perjalanannya saat aku masih budak perempuan yang tidak membawa daging. Dia berkata kepada umat: Silakan, maka pergilah, lalu dia berkata kepadaku: Ayo aku berlari dengan kamu. Aku berlari dengannya dan aku menyusulnya dengan berjalan kaki. Dia berkata: Aku melupakannya sampai aku membawa daging dan kembali. Dia berkata kepadaku: Datanglah supaya aku bisa berlomba denganmu. Aku berlari dengannya, dan dia mengalahkanku. Dia tertawa dan berkata: Ini dengan itu {cite:sunan-abi-dawud} {cite:musnad-ahmad}. Hadis penuh cinta, sukacita, dan olahraga, menjadikannya salah satu hadits yang paling dicintai: dua percakapan antara pasangan dalam perjalanan, yang pertama untuk wanita kurus dan yang kedua untuk yang berat, dan Nabi menyebutkan dan tertawa.
+In the report of Aisha: I went out with the Prophet on one of his journeys while I was a young girl who had not yet put on flesh, and he said to the people: go ahead; they went ahead, then he said to me: come, let me race you — so I raced him and beat him on foot. She said: I forgot it until I had put on flesh, and on a later journey he said: come, let me race you — so I raced him and he beat me, and he laughed and said: this one is for that one {cite:sunan-abi-dawud} {cite:musnad-ahmad}. A report carrying love, play and sport together, among the dearest to her: two races between husband and wife on the road, the first to the lean girl and the second to the grown woman, and the Prophet remembered it laughing.
 
-## Dalam Yurisprudensi dan Sejarah
+## In fiqh and history
 
-Orang sebelumnya tidak memiliki aturan untuk membuatnya seperti panahan dan kuda, tetapi ini adalah salah satu permainan yang digunakan dan dilatih oleh seseorang. Ras anak laki-laki dan anak laki-laki terkenal di Mekah, Madinah, dan setiap kota; tokoh sastra menyebutkan ras anak laki-laki di kaki di beberapa bagian tanah Islam. Saat ini, musuh adalah olahraga yang paling banyak dipraktikkan di dunia, dan memiliki asal-usul yang terkenal dalam Islam melalui kedua ras ini.
+A foot-race is not a wagered contest like archery and horseracing, but it is among the games that refresh the person and train the body. Racing boys and youths was known in Mecca and Medina and every land; the people of literature mention the foot-races of boys in Muslim cities. Today running is the most practised sport in the world, and it has its famous origin in these two races.

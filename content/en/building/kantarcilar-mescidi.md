@@ -2,12 +2,11 @@
 id: building/kantarcilar-mescidi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/kantarcilar-mescidi.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
 ## Overview
-Masjid Kantarcilar, "masjid kecil para pembuat timbangan," adalah masjid pertama dari tiga masjid dari era Fatih di sepanjang jalan pasar di sebelah Golden Horn; masjid ini dan jalannya dinamai menurut para pembuat maqshu yang telah memiliki toko mereka di sini setidaknya sejak tahun 1636, ketika Uliya Çelebi menggambarkan mereka berbaris dalam prosesi besar serikat pekerja {cite:freely-ottoman-architecture-2011 p.133}.
+Kantarcılar Mescidi, the "Small Mosque of the Scale-Makers", is the first of three Fatih-era mosques along the market street by the Golden Horn; it and its street are named for the scale-makers who have had their shops here since at least 1636, when Evliya Çelebi described them marching in the great procession of the guilds {cite:freely-ottoman-architecture-2011 p.133}.
 
-## Sejarah
-Masjid ini didirikan pada masa pemerintahan Mehmed Sang Penakluk oleh Sari Demirci, guru kami Muhammad Muhtin — "Pekerja Besi Kuning," nama dari serikat pekerja besi yang awalnya mengatakan mereka mendirikan bengkel di sini pada masanya; masjid ini telah dipugar beberapa kali, dan Freli dianggap kurang penting kecuali karena luasnya {cite:freely-ottoman-architecture-2011 pp.133-134}.
+## History
+The mosque was founded during Mehmet the Conqueror's reign by one Sarı Demirci Mevlana Mehmet Muhittin — "the Yellow Ironworker", the name of a guild of ironworkers that Evliya says had their workshops here in his day; it has been restored several times and is, in Freely's judgement, of little interest except for its great age {cite:freely-ottoman-architecture-2011 pp.133-134}.

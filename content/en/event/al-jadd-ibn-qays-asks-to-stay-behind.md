@@ -2,23 +2,22 @@
 id: event/al-jadd-ibn-qays-asks-to-stay-behind
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-jadd-ibn-qays-asks-to-stay-behind.md}
+translators: ["Devin (SWE-2), draft translation"]
 ---
-## Ringkasan
-Nabi bertanya kepada kakek ibn Qays dari Banu Salamah apakah ia memiliki kesempatan untuk melawan Banu al-Asfar, yaitu Romawi. Ia meminta maaf karena sangat menyukai wanita dan takut pada godaan; Nabi berpaling darinya dan memberinya izin. Ibn Ishaq berkata bahwa ayat Surah At-Tawbah telah diwahyukan tentang dirinya, dan ia menjelaskan bahwa jatuhnya ke dalam ujian karena suksesinya lebih besar dari yang ia takutkan. {cite:ibn-hisham-saqqa 4/159-160}
+## Summary
+The Prophet asked al-Jadd ibn Qays of Banu Salima whether he had any part in fighting the Banu al-Asfar — the Byzantines — and he excused himself as a man too fond of women who feared temptation; the Prophet turned away from him and gave him leave. Ibn Ishaq says a verse of Sura al-Tawba was revealed about him, explaining that his falling into temptation by staying behind was greater than what he feared. {cite:ibn-hisham-saqqa 4/159-160}
 
-## The Novel
-Nabi, saat berada di pasukannya, bertanya kepada kakek ibn Qays, salah satu Banu Salamah: Apakah Anda memiliki satu tahun dalam pertempuran melawan Banu al-Asfar? Banu al-Asfar berarti orang Romawi menurut catatan kaki para ulama. {cite:ibn-hisham-saqqa 4/159}
+## The account
+The Prophet, amid his preparations, asked al-Jadd ibn Qays of Banu Salima: do you have it in you this year to fight the Banu al-Asfar? — "Banu al-Asfar" meaning the Byzantines, in the editors' footnote. {cite:ibn-hisham-saqqa 4/159}
 
-Kakek menjawab: Apakah Anda akan mengizinkan saya melakukannya dan tidak memberi fatwa? Ia menjelaskan bahwa rakyatnya tahu kekagumannya terhadap wanita dan ia takut tidak akan sabar jika melihat wanita Banu al-Asfar. {cite:ibn-hisham-saqqa 4/159}
+Al-Jadd answered: will you give me leave and not expose me to temptation? He explained that his people knew his fondness for women and that he feared he could not hold back if he saw the women of the Banu al-Asfar. {cite:ibn-hisham-saqqa 4/159}
 
-Nabi berpaling darinya dan berkata: Aku telah memberimu izin. {cite:ibn-hisham-saqqa 4/159-160}
+The Prophet turned away from him and said: you have leave. {cite:ibn-hisham-saqqa 4/159-160}
 
-Ibn Ishaq mengatakan bahwa ayat Surah At-Tawbah 49 diwahyukan mengenai Al-Jad ibn Qays, lalu menjelaskan maknanya bahwa siapa pun yang takut akan hasutan di antara wanita Banu Al-Asfar telah jatuh ke dalam hasutan yang lebih besar karena berada di belakang Nabi. {cite:ibn-hisham-saqqa 4/160}
+Ibn Ishaq says that verse 49 of Sura al-Tawba was revealed about al-Jadd ibn Qays, and he explains its meaning: the one who feared temptation from the women of the Banu al-Asfar fell into a greater temptation by staying behind the Prophet. {cite:ibn-hisham-saqqa 4/160}
 
-## Apa yang diposting dalam acara tersebut
-- [[passage/quran-9-49|Al-Qur'an 9:49]]: Menurut Ibn Ishaq (hlm. 160), diungkapkan tentang Al-Jad ibn Qays.
+## What was revealed on the event
+- [[passage/quran-9-49|Qur'an 9:49]]: revealed about al-Jadd ibn Qays, according to Ibn Ishaq (p. 160).
 
 ## Markers of weakness and doubt
-- Putusan mengenai kakeknya ibn Qays dan alasan keterlambatan itu berasal dari tafsir Ibn Ishaq, bukan dari teks Nabi; dan itu dikaitkan dengan dia.
+- The ruling on al-Jadd ibn Qays and the reason for his staying behind come from Ibn Ishaq's interpretation, not from the Prophet's own words; they are attributed to him.

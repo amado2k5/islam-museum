@@ -2,11 +2,10 @@
 id: person/ali-ibn-mahdi-al-himyari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-mahdi-al-himyari.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ali ibn Mahdi al-Humayri, seorang tokoh berpengaruh di pesisir Zabad. Ibn Khaldun mengatakan dalam "Al-Ibr" bahwa ia tumbuh besar untuk menghormati ayahnya, menarik diri dan menjadi pertapa suci, melakukan ziarah, bertemu para cendekiawan Irak, dan menerima khotbah dari para pengkhotbah mereka. Ia sangat hafal dan fasih, yang menarik perhatian orang-orang kepadanya. {cite:tarikh-ibn-khaldun-ibar}
+Ali ibn Mahdi al-Himyari, of the people of al-Athr on the coast of Zabid. Ibn Khaldun says in "al-Ibar" that he grew up in the righteousness of his father, withdrew and became ascetic, went on the pilgrimage, met the scholars of Iraq and took preaching from their preachers. He was a memoriser and eloquent, so people inclined to him. {cite:tarikh-ibn-khaldun-ibar}
 
-## Pendirian negaranya
-Setelah kematian um Fateh, gubernur Zabid, pada tahun 545 H, penduduk pegunungan datang kepadanya dan bersekutu dengannya. Ia merebut Tihama dan gunung-gunungnya, dan pada tahun 554 H mengalahkan Banu Najah di Zibad. Ia adalah pendiri [[polity/dawlat-bani-mahdi-yemen|Kasus Bani Mahdi di Yaman]]. {cite:tarikh-ibn-khaldun-ibar}
+## The founding of his state
+After the death of Umm Fatik, the ruler of Zabid, in 545 AH, the people of the mountains came to him and allied with him. He took Tihama and its mountains, and in 554 AH he overcame the Banu Najah in Zabid. He was the founder of [[polity/dawlat-bani-mahdi-yemen|the state of the Banu Mahdi in Yemen]]. {cite:tarikh-ibn-khaldun-ibar}

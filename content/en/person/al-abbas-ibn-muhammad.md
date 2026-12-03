@@ -23,3 +23,9 @@ Al-Zirikli says that he was among the soundest of people in judgement. Al-Abbasi
 
 ## Where the accounts differ
 Al-Zirikli puts his emirate of al-Jazira in the days of al-Rashid, while the account above, based on the Encyclopaedia of Islam, has al-Mansur appointing him to it about 142 AH. The museum records both as they stand. The Encyclopaedia of Islam also gives him a part in the retaking of Malatya in 139 AH, which al-Zirikli does not mention. {cite:al-aalam vol. 3 p. 264}
+
+## The siege of Kamkh
+Al-Baladhuri relates that al-Mansur put him in charge of the raiders in 149 AH from Hadithat al-Mawsil and ordered him to march them on Kamkh. He went with al-Hasan ibn Qahtaba to Malatya, they took provisions from there, and then camped before Kamkh. Mangonels were set up and the Byzantines killed two hundred Muslims with stones, so the Muslims used armoured shelters until they took the fortress; Matar al-Warraq was with him on this raid. {cite:futuh-buldan-maarif-1407 p.260} For details, see [[event/conquest-of-kamkh|the conquest of Kamkh]].
+
+## A merged record and his kinship
+The museum held a second record for this prince under the name al-Abbas ibn Muhammad ibn Ali. It was merged into this page on 3 December 2026 because both are one man, who died in 186 AH, and its old id still leads here. That record called him, following a summary of the Futuh al-Buldan page, the uncle of al-Saffah and al-Mansur; the Encyclopaedia of Islam and al-Zirikli make him their brother, this page follows them, and the wording of the printed Futuh al-Buldan page has not yet been checked. The merged record also had a birth about 738 CE, an approximate conversion taken from Tarikh Baghdad, while al-Zirikli gives 121 AH (739 CE). {cite:al-aalam vol. 3 p. 264}

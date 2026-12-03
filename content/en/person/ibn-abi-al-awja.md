@@ -2,14 +2,13 @@
 id: person/ibn-abi-al-awja
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abi-al-awja.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Abd al-Karim ibn Abi al-Awja, salah satu agen (al-Mawlawi), dan salah satu pria paling terkenal yang dituduh melakukan penyimpangan seksual (penyimpangan seksual) pada awal periode Abbasiyah. {cite:duha-islam p.139}
+Abd al-Karim ibn Abi al-Awja, a client (mawla), one of the best-known men accused of zandaqa (heterodoxy) in the early Abbasid period. {cite:duha-islam p.139}
 
-## Apa yang disebutkan oleh kedua sumber tersebut
-Al-Mas'udi mengatakan ia menulis tentang doktrin Manikhean, Desaani, dan Marcian, di mana terdapat banyak kaum sesat. Ahmad Amin menganggapnya sebagai salah satu tokoh Zanqa terkenal pada masa itu, bersama tiga Hammad: Bashar ibn Burd, Ibn al-Mukafi', Muti' ibn Iyas, dan Salih ibn Abd al-Quddus. {cite:duha-islam p.149}
+## What the two sources report
+Al-Mas'udi says that he wrote on the Manichaean, Daysanite and Marcionite doctrines, in which heretics were numerous. Ahmad Amin counts him among those known for zandaqa in that age, alongside the three Hammads, Bashshar ibn Burd, Ibn al-Muqaffa', Mutii' ibn Iyas and Salih ibn Abd al-Quddus. {cite:duha-islam p.149}
 
-Tuduhan ini dikaitkan dengan sumber; halaman ini tidak menilainya.
+The accusation is attributed to the sources; this page does not rule on it.

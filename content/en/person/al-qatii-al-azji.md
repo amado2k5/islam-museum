@@ -2,11 +2,10 @@
 id: person/al-qatii-al-azji
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-qatii-al-azji.md}
+translators: []
 ---
 ## Overview
-Al-Quti'i al-'Azji, sejarawan Hanbali; ia mendengar dari ayahnya dan Abu al-Waqf Sahih al-Bukhari — dan menjadi yang terakhir meneruskannya darinya — serta tinggal bersama Ibn al-Jawzi untuk sementara waktu, belajar darinya dan membaca banyak karya serta narasi darinya. {cite:shadharat-dhahab p. 162-163}
+Al-Qati'i al-Azji, the Hanbali historian; he heard from his father and from Abu'l-Waqt the Sahih al-Bukhari — being the last to transmit it from him — and kept to Ibn al-Jawzi a while, took from him and read many of his works and transmissions on him. {cite:shadharat-dhahab p. 162-163}
 
-## Sejarahnya
-Ia menyusun sejarah dalam sekitar lima jilid sebagai kelanjutan dari sejarah Ibn al-Samani, dan menamainya "Durat al-Aql fi Tammat al-Tadhdhil" — kaya akan manfaat meskipun penuh kesalahan; Ibn al-Najjar mengkritiknya dengan keras meskipun telah mengambil dan meneruskan darinya; 'Udat Hafiz menggambarkannya sebagai orang yang menghafal dhikr. {cite:shadharat-dhahab p. 162-163}
+## His history
+He compiled a history in about five volumes continuing Ibn al-Sam'ani's, calling it Durrat al-iklil fi tatimmat al-tadhyil — rich in benefits though with errors; Ibn al-Najjar disparaged it excessively though he had taken and transmitted from it; several hafizes described him as a memoriser. {cite:shadharat-dhahab p. 162-163}

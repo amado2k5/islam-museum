@@ -2,15 +2,14 @@
 id: event/aishas-dream-of-three-moons
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/aishas-dream-of-three-moons.md}
+translators: ["Devin (SWE-2 High), draft translation"]
 ---
 
 ## The story
-Al-Muwatta menceritakan dari Yahya ibn Sa'id bahwa Aisha berkata: Aku melihat tiga bulan jatuh di kamarku, dan aku memberikan mimpiku kepada Abu Bakr al-Sadiq. Ketika Nabi wafat dan dimakamkan di rumahnya, Abu Bakr berkata kepadanya: Ini adalah salah satu bulanmu dan yang terbaik di antara mereka. Penyelidik menyebutkan bahwa ada versi lain yang dibaca di kamarku {cite:muwatta-maruf-1997} [[passage/muwatta-2-623|Moata 623]].
+Al-Muwatta relates from Yahya ibn Sa'id that Aisha said: I saw three moons fall into my chamber, and I related my dream to Abu Bakr al-Siddiq. When the Prophet died and was buried in her house, Abu Bakr said to her: this is one of your moons, and the best of them. The muhaqqiq notes a variant reads in my chamber {cite:muwatta-maruf-1997} [[passage/muwatta-2-623|Muwatta 623]].
 
-## Makna
-Dalam laporan ini, seseorang dapat menandingi mimpi yang menjadi kenyataan bertahun-tahun kemudian; mimpi Aisha tentang kematian Nabi dan pemakaman di kamarnya menjadi kenyataan, dan interpretasi Abu Bakr bahwa dia adalah bulan terbaiknya {cite:muwatta-maruf-1997}.
+## The meaning
+In this report the dream can match reality years later; Aisha's dream came true with the Prophet's death and burial in her chamber, and Abu Bakr's interpretation that he was the best of her moons {cite:muwatta-maruf-1997}.
 
 ## Notes
-Di antara teks mimpi di Moata, browser ini menampilkannya di bagian mimpi {cite:muwatta-maruf-1997}.
+Among the texts of dreams in the Muwatta; this browser shows it in the dreams section {cite:muwatta-maruf-1997}.

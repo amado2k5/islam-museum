@@ -2,15 +2,11 @@
 id: concept/ibada
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ibada.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Ibadah adalah nama kolektif untuk tindakan hati dan anggota tubuh yang disetujui oleh Syariah; Ensiklopedia Yurisprudensi Kuwait membahas aturan ibadah sejak buku-buku awalnya {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
+## Overview
+Ibada is the comprehensive name for the acts of the heart and limbs sanctioned by the sharia; the Kuwaiti Fiqh Encyclopedia treats the rulings of worship from its opening books {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
 
 ## In the sources
-Ensiklopedia ini mengkaji isu-isu termasuk niat untuk merusak ibadah, mencari bantuan dari orang lain dalam ibadah, dan tempat ibadah di Semenanjung Arab sebelum Islam {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyatakan dalam definisi singkatnya: "Makna ibadah adalah menyerahkan diri kepada Tuhan dan menyerahkan diri kepada-Nya dengan ketaatan, penyerahan, dan kasih, yang merupakan tujuan Allah menciptakan manusia." {cite:islamenc 115/35806}
+The encyclopedia's discussions include the intention that vitiates worship, seeking others' help in worship, and the role of worship in pre-Islamic Arabia {cite:fiqh-mawsua-kuwaitiyya-noor-v3}.

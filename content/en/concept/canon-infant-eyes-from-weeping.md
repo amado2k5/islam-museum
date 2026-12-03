@@ -2,14 +2,13 @@
 id: concept/canon-infant-eyes-from-weeping
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-infant-eyes-from-weeping.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Ibn Sunnah mengatakan bahwa air di kepala anak diobati selama musim penyakit kepala, dengan menyebutkan pembengkakan mata, pupil putih akibat sering menangis, luka kelopak mata, dan diobati dengan hudud dan susu, kamomil rebus, dan jus terong. {cite:canon-ibn-sina-print-v1 p.216}.
+## Summary
+Ibn Sina says water in a child's head was treated in the chapters on diseases of the head, and mentions swelling of the eyes, whiteness in the pupil from much weeping and sores of the eyelid, treated with hudud and milk, chamomile decoction and nightshade juice {cite:canon-ibn-sina-print-v1 p.216}.
 
-## Air di kepala
-Anak mungkin memiliki air di kepala dan telah diobati untuk penyakit kepala {cite:canon-ibn-sina-print-v1 p.216}.
+## Water in the head
+A child may have water in its head, and its treatment was given in the diseases of the head {cite:canon-ibn-sina-print-v1 p.216}.
 
-## Mata dan kelopak mata
-Mata mereka mungkin membengkak; mereka mengoleskan susu pada pinggiran mata, lalu mencucinya dengan kamomil mendidih dan air basil. Tangisan berlebihan dapat menyebabkan pupil menjadi putih dan diobati dengan jus terong. Ulkus mungkin muncul di kelopak mata anak akibat menangis, dan pengobatannya juga berupa jus terong. {cite:canon-ibn-sina-print-v1 p.216}.
+## Eyes and eyelid
+Their eyes may swell; hudud in milk is smeared on them, then they are washed with chamomile decoction and basil water. Much weeping may cause a whiteness in the pupil, and they are treated with the juice of nightshade. A sore may come on the child's eyelid from weeping, and its treatment is likewise the juice of nightshade {cite:canon-ibn-sina-print-v1 p.216}.

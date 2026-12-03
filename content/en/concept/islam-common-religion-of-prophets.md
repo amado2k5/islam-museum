@@ -2,13 +2,7 @@
 id: concept/islam-common-religion-of-prophets
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/islam-common-religion-of-prophets.md}
+translators: [ai]
 ---
 ## Overview
-Muhammad Abdullah Daraz menjelaskan bahwa kata Islam dalam Al-Quran bukanlah nama untuk agama tertentu, melainkan untuk agama umum yang disarankan oleh para nabi; misalnya, Nuh, Yakub, Musa, dan para murid menganggap diri mereka Muslim {cite:hatha-huwa-al-islam-azhar p. 49}. Ia percaya bahwa Al-Qur'an menyatukan para nabi dan pengikutnya menjadi satu bangsa dengan satu Allah dan satu hukum asal-usulnya {cite:hatha-huwa-al-islam-azhar p. 50}. Agama ini digambarkan sebagai berbalik kepada Tuhan dengan penyerahan murni dan tanpa keraguan, serta percaya pada segala sesuatu yang berasal dari-Nya tanpa membedakan antara satu kitab dan yang lain, atau satu utusan dan yang lain. {cite:hatha-huwa-al-islam-azhar p. 50}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyatakan dalam ringkasannya bahwa pesan tersebut merangkum Islam pada intinya sebagai agama monoteistik murni yang percaya pada Tuhan Yang Maha Esa dan Satu-satunya serta Muhammad, Segel Para Nabi. {cite:islamenc 113/36030}
-
-Kartu tersebut menyatakan dalam definisi singkatnya: "Semua nabi menyerukan satu prinsip: penyerahan kepada Tuhan melalui monoteisme dan hanya menyembah-Nya, meskipun ada perbedaan dalam beberapa hukum." {cite:islamenc 115/35843}
+Muhammad 'Abd Allah Daraz shows that "islam" in the Qur'an names not one particular religion but the shared religion all prophets preached: Noah, Jacob, Moses and the Apostles count themselves among the muslimin {cite:hatha-huwa-al-islam-azhar p. 49}. The Qur'an gathers prophets and followers into one nation with one God and one law in its roots {cite:hatha-huwa-al-islam-azhar p. 50}. This religion is turning to God in pure submission unmixed with shirk, believing all that came from Him without distinguishing between book and book or messenger and messenger {cite:hatha-huwa-al-islam-azhar p. 50}.

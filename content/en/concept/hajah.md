@@ -1,23 +1,23 @@
 ---
 id: concept/hajah
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hajah.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/hajah.md}
 ---
 
 ## Overview
 
-Kata Hajah berarti "kebutuhan" dalam bahasa Ibrani; sebagai istilah teknis, merujuk pada apa yang dibutuhkan orang untuk mengatasi kesulitan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
+Hajah means "need" in Hebrew; as a technical term, it refers to what people need to overcome a difficulty. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
 
-## Di mana kebutuhan penting
+## Where need matters
 
-Kebutuhan diperhitungkan dalam ibadah, sebagaimana dibuktikan oleh aturan fleksibel bagi pasien dan pelancong, serta dalam bea cukai, transaksi, dan pelanggaran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
+Needs are taken into account in worship, as evidenced by relaxed rules for the sick and travelers, as well as in customs, transactions, and offenses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
 
-## Contoh
+## Examples
 
-Kebutuhan memungkinkan sesuatu yang dilarang tanpa kurma itu, seperti menjual kurma segar sebagai imbalan kurma kering di pohon, atau meletakkan perak di mangkuk untuk yang membutuhkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
+The need allows what would be forbidden without it, such as selling fresh dates in exchange for dates dried on the tree, or placing silver on a container for those in need. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
 
-## Kebutuhan sebagai fondasi
+## Need as a foundation
 
-Sekolah berbeda pendapat apakah kebutuhan itu sendiri merupakan standar, terlepas dari teksnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6708}
+Schools differ on whether need is a criterion in itself, regardless of the text. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6708}

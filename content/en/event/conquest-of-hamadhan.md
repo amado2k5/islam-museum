@@ -2,14 +2,13 @@
 id: event/conquest-of-hamadhan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/conquest-of-hamadhan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhouri menceritakan bahwa [[person/al-mughira-ibn-shuba|Al-Mughira ibn al-Shu'bah]] Kirim [[person/jarir-ibn-abd-allah-al-bajali|Jerrer Al Bagali]] Ke [[place/hamadhan|Hamazan]] Pada tahun 23 H. Kaumnya melawannya, dan ia terkena panah. Kemudian ia merebutnya dalam kondisi yang mirip dengan Nihawand. {cite:futuh-buldan-maarif-1407 p.433}
+al-Baladhuri relates that [[person/al-mughira-ibn-shuba|al-Mughira ibn Shu'ba]] sent [[person/jarir-ibn-abd-allah-al-bajali|Jarir al-Bajali]] to [[place/hamadhan|Hamadhan]] in 23 AH. Its people fought him, and his eye was struck by an arrow. Then he took it on terms like those of Nihawand. {cite:futuh-buldan-maarif-1407 p.433}
 
-## Sejarah
-Al-Baldhuri mengatakan ini terjadi pada akhir tahun 23 H. Al-Waqidi mengatakan bahwa Jarir menyerbu Hamadhan pada tahun 24 H, enam bulan setelah kematian Umar. {cite:futuh-buldan-maarif-1407 p.433} Beberapa mengatakan markas itu sendiri bergerak ke arahnya, dengan Jarir di garis depan.
+## The date
+al-Baladhuri says that this was at the end of 23 AH. al-Waqidi says that Jarir conquered Hamadhan in 24 AH, six months after the death of Umar. {cite:futuh-buldan-maarif-1407 p.433} Some relate that al-Mughira himself marched to it, with Jarir at his vanguard.
 
-## Pelanggaran dan Perjanjian
-Ketika Sa'd menjadi gubernur Kufa untuk Uthman, ia mengangkat [[person/al-ala-ibn-wahb|Al-Alaa bin Wahb]] di Mah dan Hamadan. Orang-orang Hamadhan melanggar perjanjian itu, lalu menetap di bawah pemerintahannya. Ia berdamai dengan mereka sebagai upeti atas tanah mereka, [[concept/jizya|Jizya]] untuk setiap kepala, dan seratus ribu dirham, dan tidak ada yang diperbolehkan diganggu dalam harta, kesucian, atau anak-anaknya. {cite:futuh-buldan-maarif-1407 p.433}
+## The breach and the treaty
+When Sa'd became governor of Kufa for Uthman, he appointed [[person/al-ala-ibn-wahb|al-Ala' ibn Wahb]] over Mah and Hamadhan. The people of Hamadhan broke the covenant, and then they came down under his judgement. He made peace with them for the kharaj of their land, the [[concept/jizya|jizya]] per head, and a hundred thousand dirhams, and then no one was to be molested in their property, their sanctity or their children. {cite:futuh-buldan-maarif-1407 p.433}

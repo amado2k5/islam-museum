@@ -2,33 +2,32 @@
 id: person/munawwar-qari-abdurashidkhanov
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/munawwar-qari-abdurashidkhanov.md}
+translators: []
 ---
 
-# Munawar Qari Abdul Rashid Khanov
+# Munawwar Qari Abdurashidkhanov
 
-Manwar Qari Abdul Rashid Khanov (1878–1931) adalah seorang pendidik dan penulis asal Uzbekistan serta salah satu pemimpin gerakan Jadidisme di Turkestan, dikenang sebagai pendiri sekolah baru di Tashkent {cite:wikipedia-munawwar-qari-en}.
+Munawwar Qari Abdurashidkhanov (1878–1931) was an Uzbek teacher, writer and Jadid leader in Turkestan, remembered as the founder of the new-method schools in Tashkent {cite:wikipedia-munawwar-qari-en}.
 
-## Kehidupan dan pendidikannya
+## Life and education
 
-Ia lahir di Tashkent pada tahun 1878, anggota termuda dari keluarga ulama Islam; kotak informasi artikel Uzbek saja memberikan tanggal spesifik, 4 November 1878, yang tidak tersedia dalam edisi lain {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-uz}. Ia belajar di Sekolah Yunus Khan di Tashkent dan di Sekolah Arab Mir di Bukhara (1885–1890 M), menghafal Al-Qur'an dalam bahasa Tajweed di bawah bimbingan Osman Dumla, dan bekerja sebagai imam serta guru {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-ru}.
+He was born at Tashkent in 1878, the youngest child in a family of Islamic scholars; the Uzbek article's infobox alone gives a day, 4 November 1878, carried by no other edition {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-uz}. He studied at the Yunuskhan madrasa in Tashkent and at the Mir-i-Arab madrasa in Bukhara (1885–1890), memorised the Qur'an with tajwid under Osman Domla, and worked as an imam and teacher {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-ru}.
 
-## Sekolah dengan cara baru
+## The new-method schools
 
-Pada tahun 1901, mengikuti contoh Ismail Gsperinsky, ia mengubah rumahnya menjadi sekolah pertama dengan gaya baru (Asal Usul Baru) di Tashkent, dan dua tahun kemudian, sekolah kedua dibuka di bawah pengawasannya {cite:wikipedia-munawwar-qari-en}. Ia menulis buku pelajaran untuk sekolah-sekolah baru, termasuk 'Adibi Awal,' 'Adibi Thani,' 'Qur'an Tajweed,' dan 'Yır Uzi,' serta menerjemahkan karya-karya dari bahasa Rusia dan Turki Ottoman {cite:wikipedia-munawwar-qari-uz}. Tidak ada edisi Arab dari artikelnya, jadi ia menulis teks Arab ini dari sumber yang tersedia.
+In 1901, after the example of Ismail Gasprinsky, he converted his home into Tashkent's first new-method (usul-i jadid) school, and within two years a second school opened under his supervision {cite:wikipedia-munawwar-qari-en}. He wrote textbooks for the new schools, among them Adibi avval, Adibi soniy, Tazvid al-Qur'an, Yer yuzi and Khavoratnoma, and he translated works from Russian and Ottoman Turkish {cite:wikipedia-munawwar-qari-uz}.
 
-## Pers dan Politik
+## Press and politics
 
-Ia mengedit surat kabar 'Khurshid' (1906) dan 'Shohret' (1907–1908), bekerja di 'Tajjar', 'Sada-e-Turkestan', dan 'Najat'; pada Februari 1917, ia memimpin Konferensi Islam Turkestan, yang mendirikan dan memimpin Organisasi Syhura Islam di Tashkent {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-ru}. Selama era Soviet, ia bekerja di Pusat Akademik Komisi Pendidikan, dan sejak 1924 di Museum Samarkand {cite:wikipedia-munawwar-qari-en}.
+He edited the newspapers Khurshid (1906) and Shuhrat (1907–1908) and worked on Tujjor, Sadoyi Turkiston and Najot; in February 1917 he chaired the Turkestan Muslim congress that founded Shuroi Islomiya, which he led in Tashkent {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-ru}. Under Soviet rule he worked in the education commissariat's academic centre and, from 1924, at the Samarkand museum {cite:wikipedia-munawwar-qari-en}.
 
-## Represi dan Kematiannya
+## Repression and death
 
-Ia ditangkap pada tahun 1925 sebagai dugaan pemimpin organisasi Turanian, diasingkan selama tiga tahun, diampuni pada tahun 1927, ditangkap kembali pada November 1929, dan dieksekusi di Moskow—artikel Rusia dan Wikidata memberikan 23 Mei 1931, dan artikel Uzbekistan mencatat 23 April 1931, yang merupakan kontradiksi langsung yang tercatat dalam catatan {cite:wikipedia-munawwar-qari-ru} {cite:wikipedia-munawwar-qari-uz} {cite:wikidata-munawwar-qari}. Ia dimakamkan di Pemakaman Vagankovo dan diakui kembali pada tahun 1965 {cite:wikipedia-munawwar-qari-ru}.
+Arrested in 1925 as an alleged leader of a pan-Turkist organisation, he was deported for three years, amnestied in 1927, rearrested in November 1929, and shot in Moscow — the Russian article and Wikidata give 23 May 1931, the Uzbek article 23 April 1931, a direct conflict carried in the record {cite:wikipedia-munawwar-qari-ru} {cite:wikipedia-munawwar-qari-uz} {cite:wikidata-munawwar-qari}. He was buried in the Vagankovo cemetery and rehabilitated in 1965 {cite:wikipedia-munawwar-qari-ru}.
 
 ## Faith
 
-Jangan menyebut sumber yang mudah dibaca sebagai sekolah atau afiliasi dengan ma'war, seorang pembaca; teks-teks tersebut menyebutkan keluarga ilmiahnya, studinya di sekolah, hafalan Al-Qur'an, posisinya sebagai imam dan guru, serta kepemimpinannya di Organisasi Pencerahan Islam sebagai peran organisasi, bukan pernyataan afiliasi; dan nilai agama di Wikidata adalah Islam secara umum {cite:wikipedia-munawwar-qari-en} {cite:wikidata-munawwar-qari}. Oleh karena itu, doktrinnya tercatat sebagai tidak diketahui.
+No source read names a school or affiliation for Munawwar Qari: the texts attest his scholarly family, his madrasa education, his Qur'an memorisation and his offices as imam and teacher, and his leadership of an Enlightenment of Islam organisation is an organisational role, not an affiliation statement; Wikidata's religion value is Islam in general {cite:wikipedia-munawwar-qari-en} {cite:wikidata-munawwar-qari}. His faith segment is therefore recorded as unknown.
 
 ## Sources
 

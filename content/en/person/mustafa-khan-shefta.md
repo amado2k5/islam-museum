@@ -2,35 +2,34 @@
 id: person/mustafa-khan-shefta
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mustafa-khan-shefta.md}
+translators: []
 ---
 
 # Mustafa Khan Shefta
 
-Nawab Mustafa Khan Shifta (1809–1869) adalah seorang penyair dan kritikus Urdu dari Delhi, sezaman dengan Mirza Ghalib, dan inspirasi puisinya adalah 'Shifta' dan 'Hassati' {cite:wikipedia-mustafa-khan-shefta-ar}. Ia berasal dari keluarga pemilik tanah terkemuka dari suku Indian Bangash, dan tanahnya meliputi Jagir Palwal di Gurgaon dan Jahangirabad di Meerut {cite:wikipedia-mustafa-khan-shefta-ar}.
+Nawab Mustafa Khan Shefta (1809–1869) was an Urdu poet and critic of Delhi, a contemporary of Mirza Ghalib, whose pen names were Shefta and Hasrati {cite:wikipedia-mustafa-khan-shefta-en}. He belonged to a prominent landowning family of Bangash Hindustani Pathans, with estates at Palwal in Gurgaon and Jehangirabad in Meerut, and kinship ties to the Nawabs of Farrukhabad {cite:wikipedia-mustafa-khan-shefta-en}.
 
-## Pendidikannya dan Lingkaran Sastra Delhi
+## Education and the Delhi circle
 
-Ia menerima pendidikan awalnya dari guru-guru terkenal, termasuk Mian Ji Mal Mal dan Hajj Muhammad Noor Naqshbandi, dan mulai menulis puisi sejak remaja {cite:wikipedia-mustafa-khan-shefta-ar}. Ia menjadi anggota terkemuka lingkaran sastra di Delhi, yang mencakup Ghalib, Zaqqa, dan Moamen Khan Momin. Rumahnya dikenal sebagai pusat pertemuan puisi dan pusat aktivitas serta patronase puisi {cite:wikipedia-mustafa-khan-shefta-ar}. Ia mencari reformasi untuk puisi Urdu-nya dari Mo'min, dan untuk puisi Persianya dari Ghalib {cite:wikipedia-mustafa-khan-shefta-ar}. Artikel dalam bahasa Urdu menyebutkan bahwa dialah yang memperkenalkan pemuda Altaf Hussein Hali kepada Ghalib {cite:wikipedia-mustafa-khan-shefta-ur}.
+His early teachers included Mian ji Maal Maal and Haji Muhammad Nur Naqshbandi, and he began composing poetry as a teenager {cite:wikipedia-mustafa-khan-shefta-en}. He became a leading member of the Delhi literary circle that included Ghalib, Zauq and Momin Khan Momin, and his home was known as a venue of mushairas and a centre of poetic activity and patronage {cite:wikipedia-mustafa-khan-shefta-en}. He sought poetic correction (islah) for his own Urdu verse from Momin, and for his Persian verse from Ghalib {cite:wikipedia-mustafa-khan-shefta-en}. The Urdu article adds that it was Shefta who introduced the young Altaf Hussain Hali to Ghalib {cite:wikipedia-mustafa-khan-shefta-ur}.
 
-Ia sangat dekat dengan Ghalib, seorang teman dan pengasuh, membantunya saat membutuhkan dan mengunjunginya di penjara ketika Ghalib mendapat masalah dengan pihak berwenang {cite:wikipedia-mustafa-khan-shefta-ar}.
+He was particularly close to Ghalib, standing by him as a friend and patron, helping him in times of need and visiting him in prison when he was in trouble with the authorities {cite:wikipedia-mustafa-khan-shefta-en}.
 
-## Revolusi 1857 dan Setelahnya
+## The rebellion of 1857 and its aftermath
 
-Setelah revolusi 1857, Inggris menangkapnya atas dugaan terkait dengan pemberontak akibat kedekatannya dengan Bahadur Shah Zafar dan doanya kepada Pulidad Khan serta menantunya, komandan Ismail Beg Hamdani. Ia dijatuhi hukuman tujuh tahun penjara, hartanya disita, dan hanya setengahnya yang berhasil dipulihkan setelah banding {cite:wikipedia-mustafa-khan-shefta-ar}. Artikel dalam bahasa Urdu menyebutkan bahwa perpustakaan besarnya di Delhi dijarah dan dibakar selama revolusi, bahwa hukumannya dibatalkan, dan bahwa ia diberikan pensiun melalui perantaraan Nawab Siddiq Hasan Khan {cite:wikipedia-mustafa-khan-shefta-ur}. Putranya, Nawab Ishaq Khan, kemudian membeli penjara tempat ia ditahan, membangun rumah keluarga bersejarah yang dikenal sebagai Qalaat Mustafa sebagai penggantinya, dan menggabungkan ruang penjara asli ke dalamnya {cite:wikipedia-mustafa-khan-shefta-ar}.
+After the rebellion of 1857 the British arrested him on suspicion of involvement with the rebels, because of his close ties to Bahadur Shah Zafar and his relationships with Walidad Khan and his father-in-law, the general Ismail Beg Hamadani {cite:wikipedia-mustafa-khan-shefta-en}. He was sentenced to seven years' imprisonment and his estates were seized, only half being restored on appeal {cite:wikipedia-mustafa-khan-shefta-en}. The Urdu article records that his great Delhi library was looted and burned in the rising, and that his sentence was remitted and a pension fixed on the intercession of Nawab Siddiq Hasan Khan {cite:wikipedia-mustafa-khan-shefta-ur}. The prison in which he was held was later bought by his son Nawab Ishaq Khan, and the family home known as Mustafa Castle was built on the site, keeping the original prison room within its design {cite:wikipedia-mustafa-khan-shefta-en}.
 
-## Tulisan-tulisannya dan perjalanan ziarah
+## Writings and the Hajj journey
 
-Puisinya bernuansa romantis, dan tulisannya mendapat pujian luas karena kesederhanaan, kejelasan, dan kejernihan bahasanya. Ia dikagumi oleh Ghalib dan Hali, yang mengakui keunggulannya dalam puisinya {cite:wikipedia-mustafa-khan-shefta-ar}. Ia menulis sejarah awal puisi Urdu dalam bentuk prosa berjudul 'Gulshan Bi Khar' (Taman Tanpa Duri) {cite:wikipedia-mustafa-khan-shefta-ar}.
+His poetry was romantic in disposition, and his writing was widely praised for its simplicity, clarity and purity of diction {cite:wikipedia-mustafa-khan-shefta-en}. Among his admirers were Ghalib and Hali, who acknowledged in verse his debt to Shefta's teaching {cite:wikipedia-mustafa-khan-shefta-en}. In prose he authored an early history of Urdu poetry, Gulshan-e-be-khaar ("The Thornless Garden") {cite:wikipedia-mustafa-khan-shefta-en}.
 
-Di usia paruh baya, ia melakukan ziarah tersebut, tetapi kapalnya jatuh di sebuah pulau tak berpenghuni, dan ia serta teman-temannya diselamatkan beberapa minggu kemudian, mencatat perjalanan tersebut dalam sebuah cerita pendek {cite:wikipedia-mustafa-khan-shefta-ar}. Setelah ziarah, ia menjadi lebih religius dan tulisannya menjadi spiritual serta sederhana, sementara sumber-sumber menyebutkannya {cite:wikipedia-mustafa-khan-shefta-ar}. Tidak ada sumber yang membaca catatan ini menyebutkan doktrin atau metode apapun: salah satu gurunya bernama Naqshbandi, dan afiliasi guru tersebut tidak membuktikan afiliasi siswa tersebut {cite:wikipedia-mustafa-khan-shefta-ar}{cite:wikidata-mustafa-khan-shefta}.
+In middle life he performed the Hajj pilgrimage, during which his ship was wrecked on an uninhabited island and he and his fellow travellers were rescued after several weeks; he recorded the journey in a short account {cite:wikipedia-mustafa-khan-shefta-en}. After the Hajj, the sources say, he became more religious and his writing turned spiritual and abstemious in tone {cite:wikipedia-mustafa-khan-shefta-en}. No source read for this record names a legal school or order for him: one of his teachers bore a Naqshbandi name, which is a teacher's affiliation and not his own attested one {cite:wikipedia-mustafa-khan-shefta-en}{cite:wikidata-mustafa-khan-shefta}.
 
-## Kematian dan Keluarganya
+## Death and family
 
-Ia meninggal pada tahun 1869 di kediamannya di Kocha Chelan, Delhi, dan dimakamkan di pemakaman keluarga dekat tempat suci Nizamuddin {cite:wikipedia-mustafa-khan-shefta-ar}. Putranya, Nawab Ishaq Khan, menjadi tokoh penting dalam gerakan Ali Kara, dan cucunya Nawab Muhammad Ismail Khan menjadi politisi terkemuka di All India Muslim League serta penandatangan konstitusi India pertama {cite:wikipedia-mustafa-khan-shefta-ar}.
+He died in 1869 at his residence in Kucha Chelaan, Delhi, and was buried in the family graveyard near the Nizamuddin shrine {cite:wikipedia-mustafa-khan-shefta-en}. His son Nawab Ishaq Khan became a leading figure of the Aligarh movement, and his grandson Nawab Mohammad Ismail Khan a leading Muslim League politician and a signatory of the first Indian constitution {cite:wikipedia-mustafa-khan-shefta-en}.
 
 ## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

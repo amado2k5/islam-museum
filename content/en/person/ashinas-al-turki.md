@@ -2,20 +2,19 @@
 id: person/ashinas-al-turki
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ashinas-al-turki.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Ashinas Al-Turki, rekan Al-Mu'tasim. {cite:futuh-buldan-maarif-1407}
+Ashinas al-Turki, a client of al-Mu'tasim. {cite:futuh-buldan-maarif-1407}
 
 ## In al-Baladhuri
-Al-Mu'tasim memberinya Istana Rashid di Al-Qatul. Ia kemudian menetap di sana bersama para komandannya di Karkh Fayruz di Samarra. {cite:futuh-buldan-maarif-1407}
+Al-Mu'tasim gave him the palace of al-Rashid at al-Qatul. Then he settled him, with the commanders that were attached to him, in Karkh Firuz at Samarra. {cite:futuh-buldan-maarif-1407}
 
-## Di Soyuti
-Al-Suwaiti mengatakan bahwa al-Wathiq mengangkatnya sebagai sultan atas negara pada tahun 228 H, dan mengenakan dua syal berhiasi permata serta mahkota yang dihiasi permata. Ia berkata: "Saya percaya ia adalah khalifah pertama yang mengangkat seorang sultan." {cite:tarikh-khulafa-minhaj-1434 p.529}
+## In al-Suyuti
+Al-Suyuti says that al-Wathiq appointed him as sultan over the state in 228 AH, and clothed him in two jewelled sashes and a jewelled crown. He says: "I think he was the first caliph to appoint a sultan." {cite:tarikh-khulafa-minhaj-1434 p.529}
 
-## Di Al-Masoudi
-Al-Masoudi mengatakan bahwa Al-Mu'tasim dan para rekan-rekannya yang berasal dari Turki memberinya tempat yang dikenal sebagai Karkh Samarra. {cite:muruj-al-dhahab p.445}
+## In al-Mas'udi
+Al-Mas'udi says that al-Mu'tasim and his Turkish companions granted him the place known as Karkh Samarra. {cite:muruj-al-dhahab p.445}
 
 ## Notes
-- Tiga sumber, masing-masing menyajikan satu aspeknya. Laporan Ciuti mungkin perlu ditinjau; data entitas tersebut digabungkan dengan data Al-Baldouri. Sumber tambahan diperlukan.
+- Three sources each give one side of him. Al-Suyuti's report may need review; in the entity's data it is combined with that of al-Baladhuri. It needs an additional source.

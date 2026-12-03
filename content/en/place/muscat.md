@@ -1,12 +1,12 @@
 ---
 id: place/muscat
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/muscat.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/place/muscat.md}
 ---
 ## Overview
-Muscat adalah ibu kota sebuah Kesultanan [[place/oman|Oman]], terletak di Teluk Oman, dan sebelumnya merupakan pelabuhan komersial. Amman adalah pusat sekolah Ibadi. {cite:geonames-gazetteer}
+Muscat is the capital of the Sultanate of [[place/oman|Oman]], located on the Gulf of Oman, and a former trading port. Oman is a center of the Ibadi school. {cite:geonames-gazetteer}
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut menunjukkan bahwa Muscat merujuk pada beberapa tempat. Tempat-tempat yang kita kenal adalah sebuah kota di wilayah Amman, di ujung perbatasannya yang menghadap Yaman, di pantai. Muscat juga menyebutkan pasir di jalan menuju Basra, sebuah lingkungan dengan nama yang sama di tepi Laut Kaspia, di belakang gerbang gerbang, yang dikaitkan dengan Khosrow Anushirwan, yang membangun gerbang ini. {cite:mujam-al-buldan-sader-1995 5 p.127}
+Yaqut notes that Muscat refers to several places. The one we know is a city in the region of Oman, at the end of its borders facing Yemen, on the coast. He also mentions Maskat al-Raml on the road to Basra, and a neighborhood of the same name on the Caspian shore, beyond the Gate of Gates, which he attributes to Khusraw Anushirwan, who had this gate built. {cite:mujam-al-buldan-sader-1995 5 p.127}

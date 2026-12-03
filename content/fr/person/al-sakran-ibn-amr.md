@@ -2,23 +2,17 @@
 id: person/al-sakran-ibn-amr
 lang: fr
 source_lang: en
-translation_of: ar@3b009a84269347183fedf3685d5a848aff211d79
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-14
-  source: content/en/person/al-sakran-ibn-amr.md and localized fields from data/person/al-sakran-ibn-amr.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-sakran-ibn-amr.md}
 ---
-## Présentation
-[[person/al-sakran-ibn-amr|Al-Sakran ibn Amr]] ibn Abd Shams ibn Abd Wadd al-Qurashi al-Amiri, frère de [[person/suhayl-ibn-amr|Suhayl ibn Amr]]. Musa ibn Uqba le mentionne parmi les émigrés en Abyssinie, et Ibn Ishaq dit la même chose. {cite:ibn-hajar-isaba p.591} Voir [[event/first-migration-to-abyssinia|la première migration vers Abyssinie]].
+## Vue d'ensemble
+[[person/al-sakran-ibn-amr|Al-Sukran bin Amr]] Ibn Abd Shams bin Abd Wadi Al-Qurashi Al-Amiri, saudara [[person/suhayl-ibn-amr|Suhail bin Amr]]. Musa ibn Uqbah en a parlé parmi les émigrants en Abyssinie, et Ibn Ishaq a dit de même. {cite:ibn-hajar-isaba p.591} voir [[event/first-migration-to-abyssinia|La première migration vers l'Abyssinie]].
 
 ## Mariage
-Le Prophète a épousé après lui sa femme [[person/sawda-bint-zama|Sawda bint Zam'a]], que son frère Hatib a épousé à lui, dans le compte Ibn Ishaq. {cite:ibn-hajar-isaba p.591}
+Le Prophète a épousé sa femme après qu'elle [[person/sawda-bint-zama|Souda bint Zamaa]], qui était marié à son frère Hatib, selon le récit d'Ibn Ishaq. {cite:ibn-hajar-isaba p.591}
 
-## Sa mort
-Les vues sur cette question diffèrent dans l'Isaba ; ils sont énoncés dans la liste des vues en haut de la page.
+## La fin de sa vie
+Les opinions à ce sujet diffèrent à ISABA ; ISABA est listée dans la liste des opinions en haut de la page.
 
-## En Abyssinie ("Al-Rahiq al-Makhtum" p. 117)
-Il était le mari de [[person/sawda-bint-zama|Sawda bint Zam'a]] et a émigré avec elle en Abyssinie, et il est mort là-bas ou après son retour à La Mecque. {cite:mubarakpuri-raheeq p.117}
+## Di Abyssinia (« L'Homme scellé » hlm. 117)
+Il était mari. [[person/sawda-bint-zama|Souda bint Zamaa]] Il émigra avec lui en Abyssinie et mourut là-bas ou après son retour à La Mecque. {cite:mubarakpuri-raheeq p.117}

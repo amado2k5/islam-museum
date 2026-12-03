@@ -2,34 +2,33 @@
 id: person/mir-fendereski
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mir-fendereski.md}
+translators: []
 ---
 
-# Mir Fenderski
+# Mir Fendereski
 
-Sayyid Amir Abu al-Qasim ibn Mirza Beyk, yang dikenal sebagai Mir Fenderski (sekitar 1562/63–1640 M), adalah seorang filsuf, mistikus, dan penyair dari era Isfahan Safavid. Keluarganya termasuk di antara bangsawan Astarabad di distrik Jurjan; kakeknya Mir Sadr al-Din memiliki properti di Fendersk, desa yang dilestarikan oleh garis keturunannya, dan ayahnya, Mirza Bey, adalah pejabat istana di bawah Shah Abbas I.
+Sayyid Amir Abu'l-Qasim ibn Mirza Beg, known as Mir Fendereski (c. 1562/63–1640), was a philosopher, mystic and poet of Safavid Isfahan. His family were sayyids of Astarabad in the Gorgan region; his grandfather Mir Sadr al-Din held estates at Findirisk, the village his name preserves, and his father Mirza Beg was a courtier of Shah Abbas I.
 
-## Kehidupannya
+## Life
 
-Kemungkinan besar ia lahir pada tahun 970 AH / 1562-63 M; buku biografi menempatkan kelahirannya di Fendersk, sementara Ensiklopedia Iran menyebutkan ia mungkin lahir di Persia timur, mungkin di Mashhad. Setelah pelajaran awalnya di kampung halamannya, ia belajar filsafat di Qazvin dan Isfahan, dan para biografer menyebut gurunya sebagai cendekiawan Jalabi Bey al-Tabrizi, meskipun Ensiklopedia Iran memperingatkan bahwa tidak ada yang pasti tentang para gurunya. Ia menetap di Isfahan, mempelajari 'Al-Shifa' dan 'Kanon' karya Ibn Sina, dan tinggal bersama Mir Damad dan Sheikh Baha'i di lingkungan yang disebut Henry Corbin sebagai 'Sekolah Isfahan.'
+He was probably born in 970/1562-63 — the biographical tradition places his birth at Findirisk, while Encyclopaedia Iranica argues he may have been born in the east of Persia, perhaps Mashad. After preliminary studies at home he read philosophy at Qazvin and Isfahan; the tradition names his teacher as Allama Chalabi Beg Tabrizi, though Iranica cautions that nothing certain is known of his teachers. He settled in Isfahan, where he taught Avicenna's *Shifāʾ* and *Qānūn*, and moved in the circle of Mir Damad and Shaykh Baha'i — the milieu Henry Corbin called the School of Isfahan.
 
-Ia adalah pemikir independen dan menghindari peniruan, sering bepergian ke India Mughal: pada tahun 1606 M bersama penyair Ohadi al-Balyani, kemudian pada tahun 1627 M, dan kemudian pada tahun 1636 M, di mana ia datang kepada Shah Jahan. Ia meninggal di Isfahan pada tahun 1050 H / 1640 M, meninggalkan perpustakaannya kepada Shah Safi, dan dimakamkan di pemakaman Takht Fulad di mausoleum yang dikenal sebagai Tekyeh Mir; sebuah narasi juga menyatakan bahwa kematiannya terjadi pada tahun 1639 M.
+Independent of mind and impatient with imitation, he travelled repeatedly to Mughal India — in 1606 with the poet Awhadi Balyani, again in 1627, and in 1636, when he was presented to Shah Jahan. He died in Isfahan in 1050/1640, leaving his library to Shah Safi, and was buried in the Takht-e Fulad cemetery in the tomb known as Tikyih-yi Mir; a manuscript reading of 1639 for his death is also preserved.
 
-## Mengajar di India
+## Teaching and India
 
-Di antara murid-muridnya terdapat Agha Hussein al-Khansari, Mirza Rafia al-Naini, Rajab Ali al-Tabrizi, dan Muhammad Baqir al-Sabzwari, yang meneruskan ajaran Ibn Sina kepada generasi berikutnya. Daftar selanjutnya juga menyebut Mulla Sadra di antara murid-muridnya, tetapi Sadra tidak menyebutnya dalam bukunya. Artikel Ensiklopedia Iran tentang Sadra menganggap cerita itu dibuat-buat; hubungan ini belum terbukti di sini.
+His attested students — Agha Husayn Khwansari, Mirza Rafi'a Na'ini, Rajab Ali Tabrizi and Muhammad Baqir Sabzavari — carried Avicennan teaching into the next generation. Some later lists also name Mulla Sadra among his pupils, but Sadra never mentions him, and Iranica's article on Sadra treats the story as apocryphal; no such relation is recorded here.
 
-India meninggalkan jejak dalam pemikirannya: ia mengomentari terjemahan Persia dari 'Lighu Yoga Vaishitha,' menyusun kamus istilah-istilah Sanskerta, dan membuat pilihan yang menggabungkan puisi Sufi Hindu dan Islam. 'Dabstan-e al-Madhahib' menghubungkannya dengan lingkaran Azar Kiwan dan menceritakan bahwa ia tidak pernah menyakiti hewan, itulah sebabnya ia tidak pernah melaksanakan Haji karena harus disembelih. Cerita rakyat mengenangnya karena pakaian labadnya dan pertemuannya dengan rakyat biasa, serta singa yang pernah masuk ke pertemuannya dan tidak bergerak.
+India marked his thought. He annotated Panipati's Persian translation of the *Laghu-Yoga-Vāsiṣṭhā*, compiled a glossary of its Sanskrit terms, and made selections from it that set Hindu and Islamic mystical verse side by side. The *Dabistān al-Madhāhib* associates him with the circle of Azar Kaywan and reports that he would harm no animal — the reason given for his never performing the Hajj, since it would have required a sacrifice. Anecdotes remember his felt clothes, his company of ordinary people, and the lion that once wandered into his assembly while he sat unmoved.
 
-## Karya dan Pemikirannya
+## Works and thought
 
-Ia adalah seorang Peripatetik dengan kecenderungan Sufi; ia meneliti dalam sebuah risalah tentang 'al-Bida'—prinsip Imami bahwa Tuhan mungkin membatalkan dekret sebelumnya—mengutip narasi para imam terhadap penolakan Nasir al-Din al-Tusi. Karya terkenalnya adalah 'Risalah Industri,' yang mengatur profesi dan profesi masyarakat ideal di atas tangga yang naik dari pandai besi menjadi filsuf, membaca sistem pemerintahan sebagai membandingkan tubuh. Seorang penulis lima bab dalam gerakan ini membela motif pertama terhadap cita-cita Platonik, sementara risalah lain menyangkal keraguan esensi sebagai respons terhadap Illuminati. Adapun puisi filsafatnya, yang ditulis meniru Nasir Khusraw, telah dijelaskan secara ilmiah selama berabad-abad.
+A Peripatetic with mystical leanings, he argued in a treatise on *badāʾ* — the Imami doctrine that God may abrogate an earlier decree — from narrations of the Imams against Nasir al-Din Tusi's rejection of it. His best-known work, the *Ṣenāʿiya*, ranges the arts and professions of an ideal society in a hierarchy that rises from the blacksmith to the philosopher, reading the polity through the analogy of the body. A five-chapter treatise on motion defends the Unmoved Mover against Platonic forms, and an epistle against the Illuminationists denies gradation in essences. His philosophical *qaṣīda*, written in imitation of Nasir Khusraw, drew learned commentaries for centuries.
 
-## sekte
+## Faith
 
-Afiliasinya terdokumentasi sebagai Syiah Imami (Syiah Dua Belas): entri dari Gulha menyebutnya sebagai 'Sufi, filsuf, dan penyair Imamani.' Ensiklopedia Iran mencatat suratnya di awal dan menyebutnya dalam 'A'yan al-Shi'a,' sebuah kamus biografi tokoh Syiah. Kartu data secara eksplisit menyebutkan tautan ini, dan tidak menggunakan data terstruktur.
+His affiliation is documented as Imami (Twelver) Shi'a: the Golha entry calls him an "Imami mystic, philosopher, and poet", and Iranica records both his *badāʾ* treatise and his place in *Aʿyān al-shiʿa*, the biographical dictionary of Shi'a notables. The data record states the mapping explicitly; structured data was not used.
 
-## Sumber dan Metodologi
+## Sources and method
 
-Halaman ini didasarkan pada Ensiklopedia Iran (Sajjad Razavi), entrinya, dan artikel tentang Wikipedia bahasa Inggris, Persia, dan Arab. Semua telah dibaca secara lengkap dan sumber dicatat untuk kartu tersebut; "Al-A'lam" karya Al-Zarkali menyimpan indeks yang tidak dapat dibaca. Adapun bacaan yang diperdebatkan—tempat lahir, catatan kematiannya pada tahun 1639, dan bimbingan Mulla Sadra—mereka disebutkan apa adanya tanpa ejaan.
+This page rests on Encyclopaedia Iranica (Sajjad H. Rizvi), the Golha biographical entry, and the English, Persian and Arabic Wikipedia articles, all read in full and registered as the entity's sources; al-Zirikli's *al-Aʿlām* is retained as an unread pointer. Disputed readings — the birthplace, the 1639 death reading, the Mulla Sadra pupilage — are stated rather than smoothed over.

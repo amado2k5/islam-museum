@@ -2,15 +2,14 @@
 id: concept/nafkhat-as-sur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/nafkhat-as-sur.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
 ## Overview
-Tiupan terompet membuka Hari Penghakiman dalam sumber Sunni: pukulan kagum pertama dan pukulan kedua renaisans {cite:sahih-muslim}.
+The Trumpet blasts open the Day of Resurrection in the Sunni sources: a first blast of swooning and a second blast of rising {cite:sahih-muslim}.
 
 ## In the texts
-Al-Qur'an menggambarkan Hari Ledakan: Barangsiapa yang ada di langit dan bumi akan kehilangan kesadarannya kecuali yang Allah kehendaki, maka akan ditiup lagi dan mereka akan berdiri menyaksikan [[passage/quran-39-68|Rumah dua pemogokan]] {cite:tafsir-ibn-kathir}. Hadits menempatkan empat puluh di antara dua pukulan tersebut, dan Allah mengirimkan hujan yang tumbuh seperti bibit {cite:sahih-muslim}. Israfil adalah pemilik terompet, dan dia sudah siap siaga {cite:tafsir-ibn-kathir}.
+The Qur'an describes the day of the blast: whoever is in the heavens and earth swoons, save whom God wills, then it is blown again and they stand, watching [[passage/quran-39-68|the verse of the two blasts]] {cite:tafsir-ibn-kathir}. The hadith places forty between the two blasts, and has God send down rain from which people sprout like seedlings {cite:sahih-muslim}. Israfil is the angel of the Trumpet, already poised {cite:tafsir-ibn-kathir}.
 
-## Dalam doktrin
-Dua pukulan tersebut adalah peristiwa nyata hari ini dalam doktrin Sunnah: siapa yang tetap menjadi yang mati dari yang pertama; dan dalam yang kedua, penciptaan berdiri di hadapan Tuhan segala alam {cite:aqida-tahawiyya}.
+## In creed
+The two blasts are real events of the Day in Sunni creed: by the first, whoever remains dies; by the second, creation stands before the Lord of the worlds {cite:aqida-tahawiyya}.

@@ -2,26 +2,25 @@
 id: person/maqsudul-alam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/maqsudul-alam.md}
+translators: []
 ---
-# Dunia Maxodol
+# Maqsudul Alam
 
 ## Summary
-Maxodol Alam (14 Desember 1954 – 20 Desember 2014) adalah seorang ahli biologi Bangladesh yang dikenal karena memimpin proyek-proyek sekuensing genom pepaya, karet, jute, dan jute penyerang jamur. Ia pernah menjadi profesor di University of Hawaii di Manoa dan memindahkan pekerjaan genomiknya ke Bangladesh, di mana ia menjadi tokoh nasional dalam mendekode genom goni pada tahun 2010. {cite:wikipedia-maqsudul-alam-en}
+Maqsudul Alam (14 December 1954 – 20 December 2014) was a Bangladeshi life scientist known for leading genome-sequencing projects on papaya, rubber, jute and a jute-attacking fungus. A professor at the University of Hawaiʻi at Mānoa, he brought his genomics work back to Bangladesh, where the decoding of the jute genome in 2010 made him a national figure. {cite:wikipedia-maqsudul-alam-en}
 
-## Kehidupan Awal dan Pendidikan
-Alam lahir pada 14 Desember 1954 di Madaripur, Faridpur, yang saat itu dikenal sebagai Pakistan Timur. Ayahnya, Daliluddin Ahmed, seorang perwira East Pakistan Rifles, tewas dalam Perang Kemerdekaan 1971; ibunya adalah seorang guru dan aktivis sosial. Setelah belajar di Government Laboratory School dan Dhaka College, ia meraih gelar magister mikrobiologi dari Universitas Negeri Moskow pada tahun 1979, gelar doktor pertama pada tahun 1982, dan kemudian gelar doktor kedua dalam biokimia dari Max Planck Institute for Biochemistry di Jerman pada tahun 1987. {cite:wikipedia-maqsudul-alam-en}
+## Early life and education
+Alam was born on 14 December 1954 in Madaripur, Faridpur, in what was then East Pakistan. His father, Dalil Uddin Ahmed, an officer of the East Pakistan Rifles, was killed in the Liberation War of 1971; his mother was a teacher and social worker. After schooling at Government Laboratory High School and Dhaka College, he took a master's degree in microbiology from Moscow State University in 1979 and a first PhD there in 1982, then a second PhD in biochemistry from the Max Planck Institute of Biochemistry in Germany in 1987. {cite:wikipedia-maqsudul-alam-en}
 
 ## Career
-Setelah posisi penelitian di Moscow dan Washington State University, Alaam bergabung dengan University of Hawaii di Manoa pada tahun 1992, menjadi profesor penuh pada tahun 2001, dan mendirikan Program Studi Lanjutan di bidang Genom, Protein, dan Bioinformatika pada tahun 2003. Pada tahun itu, timnya menyelesaikan pengurutan genom bakteri laut dalam Idiomarina leuhenensis, dan pada tahun 2007–2008 bekerja pada genom pepaya hasil rekayasa genetika di Hawaii. Sejak tahun 2009, ia mengelola Chemical Biology Center di Universiti Sciences Malaysia, di mana timnya melakukan sekuensing genom pohon karet. {cite:wikipedia-maqsudul-alam-en}
+After research posts in Moscow and at Washington State University, Alam joined the University of Hawaiʻi at Mānoa in 1992, became a full professor in 2001, and founded its Advanced Studies in Genomics, Proteomics and Bioinformatics programme in 2003. That year his team sequenced the genome of the deep-sea bacterium *Idiomarina loihiensis*; in 2007–08 he worked on the genome of the transgenic papaya grown in Hawaii, and from 2009 he directed the Centre for Chemical Biology at Universiti Sains Malaysia, where his team sequenced the rubber tree. {cite:wikipedia-maqsudul-alam-en}
 
-## genom goni
-Pada tahun 2009, Alam bergabung dengan Proyek Penelitian Jute Dasar dan Terapan di Bangladesh sebagai peneliti utama. Timnya menerbitkan genom Jute Tosa pada tahun 2010 — yang diumumkan secara publik oleh Perdana Menteri Sheikh Hasina — lalu genom jamur invasif jute Macroformina fasciolina pada tahun 2012 dan genom jute putih pada tahun 2013, dengan tujuan mengembangkan varietas tahan penyakit dari tanaman komersial bersejarah negaranya. {cite:wikipedia-maqsudul-alam-en}
+## The jute genome
+In 2009 Alam joined Bangladesh's Basic and Applied Research on Jute project as principal investigator. His team published the genome of tossa jute in 2010 — announced publicly by Prime Minister Sheikh Hasina — then that of the jute-attacking fungus *Macrophomina phaseolina* in 2012 and of white jute in 2013, work intended to breed disease-resistant varieties of Bangladesh's historic cash crop. {cite:wikipedia-maqsudul-alam-en}
 
-## Kematian dan Penghargaan
-Seorang ilmuwan sirosis meninggal di Queen Medical Center di Honolulu, Hawaii, pada 20 Desember 2014, dan dimakamkan di Hawaii Memorial Cemetery. Pada tahun 2016, pemerintah Bangladesh menganugerahkan Independence Day Prize kepadanya secara anumerta, dan University of Hawaii Foundation mendirikan penghargaan penelitian untuk mahasiswa pascasarjana atas namanya. {cite:wikipedia-maqsudul-alam-en}
+## Death and recognition
+Alam died of cirrhosis of the liver at the Queen's Medical Center in Honolulu, Hawaii, on 20 December 2014, and was buried at Hawaii Memorial Park Cemetery. In 2016 the Government of Bangladesh awarded him the Independence Day Award posthumously, and the University of Hawaii Foundation created a graduate research award in his name. {cite:wikipedia-maqsudul-alam-en}
 
 ## Sources
-- Entitas sumber yang diidentifikasi di atas, disimpan dalam `data/source/`.
-- Revisi artikel ini harus bertanggal dan mencantumkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

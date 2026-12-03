@@ -2,43 +2,39 @@
 id: person/muhammad-al-tahir-ibn-ashur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-al-tahir-ibn-ashur.md}
+translators: []
 ---
 
-# Mohamed Al-Taher bin Ashour
+# Muhammad al-Tahir ibn Ashur
 
-## Ringkasan
+## Summary
 
-Muhammad Taher bin Ashour (1879–1973) adalah seorang cendekiawan, tafsir, ahli hukum, dan ahli bahasa Tunisia, salah satu guru dan sheikh senior di Universitas Al-Zaytuna, serta penulis tafsir "Al-Tahrir wa al-Tanwir" dan buku "Maqasid al-Sharia al-Islamiyya."{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en}
+Muhammad al-Tahir ibn Ashur (1879–1973) was a Tunisian scholar, Qur'an exegete, jurist and linguist, one of the senior teachers of the Zaytuna and its rector, author of the commentary al-Tahrir wa'l-Tanwir and of Maqasid al-Shari'ah al-Islamiyyah.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en}
 
-## Kehidupan Awal dan Pendidikan
+## Early life and education
 
-Ia lahir di Tunisia pada tahun 1296 H / 1879 M dalam keluarga ulama yang berasal dari al-Andalus, yang asal-usulnya berasal dari bangsawan Idris dan menetap di Tunisia setelah penganiayaan terhadap Muslim al-Andalus.{cite:wikipedia-ibn-ashur-ar} Ia belajar di Masjid Al-Zaytuna dan menjadi salah satu guru terkemuka di sana, di mana ia mengajar sepanjang hidupnya.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en} Ia bertemu Imam Muhammad Abduh ketika yang terakhir mengunjungi Tunisia pada tahun 1903, dan terpengaruh oleh seruan reformasi yang dibawa oleh Abdu, Jamal al-Din al-Afghani, dan Muhammad Rashid Rida.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en}
+He was born in Tunis in 1296 AH / 1879 into a scholarly family of Andalusi origin, descended from the Idrisid sharifs and settled in Tunisia after the persecution of Andalusi Muslims.{cite:wikipedia-ibn-ashur-ar} He studied at the Zaytuna, became one of its senior teachers, and taught there all his life.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en} He met Muhammad Abduh when the latter visited Tunisia in 1903, and was influenced by the reform calls of Abduh, Jamal al-Din al-Afghani and Muhammad Rashid Rida.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-en}
 
-## Posisi
+## Offices
 
-Ia diangkat sebagai hakim di dewan campuran pada tahun 1909, kemudian menjadi hakim Maliki pada tahun 1911, naik pangkat menjadi fatwa, dan pada tahun 1932 terpilih sebagai Sheikh al-Islam al-Maliki.{cite:wikipedia-ibn-ashur-ar} Artikel Prancis tersebut menggambarkan kariernya secara lebih rinci: hakim dari tahun 1913 hingga 1923, kemudian mufti Maliki pada tahun 1923, kemudian mufti bash Maliki pada tahun 1927, dan kemudian sheik Islam Maliki pertama pada tahun 1932. Posisi mufti bash digambarkan sebagai posisi agama tertinggi dalam mazhab Maliki.{cite:wikipedia-ibn-ashur-fr} Ketika fakultas akademik dihapuskan, ia menjadi sheikh pertama Universitas Al-Zaytuna, namun dikeluarkan karena alasan politik sebelum kembali ke sana.{cite:wikipedia-ibn-ashur-ar}
+He was appointed a judge on the mixed council in 1909, then a Maliki qadi in 1911, rose to the rank of mufti, and in 1932 was chosen for the post of Maliki Shaykh al-Islam.{cite:wikipedia-ibn-ashur-ar} The French article gives the sequence in more detail: qadi from 1913 to 1923, Maliki mufti in 1923, Maliki bach mufti in 1927, and first Maliki Shaykh al-Islam in 1932, describing the bach mufti post as the highest religious dignity of the Maliki rite.{cite:wikipedia-ibn-ashur-fr} When the scientific inspectorate was abolished he became the first Shaykh of Zaytuna University, was removed from it for political reasons, and later returned.{cite:wikipedia-ibn-ashur-ar}
 
-## Posisi
+## Positions
 
-Ia menjadi terkenal karena menolak permintaan Presiden Habib Bourguiba untuk fatwa yang membenarkan meninggalkan puasa Ramadan dengan alasan merugikan produktivitas, dan ia menjawab bahwa puasa adalah kewajiban menurut teks Al-Qur'an, sehingga ia kemudian diberhentikan dari jabatannya.{cite:wikipedia-ibn-ashur-en} Ia menyerukan ijtihad sebagai kewajiban kolektif bagi bangsa, mengkritik pembatasan yurisprudensi pada teknik ussul, dan melihat bahwa tujuan Syariah adalah cara untuk memperbarui yurisprudensi dan menghubungkannya dengan kebutuhan era tersebut.{cite:wikipedia-ibn-ashur-en}
+He is famous for rejecting President Habib Bourguiba's request for a fatwa justifying the abandonment of the Ramadan fast on the claim that it harmed productivity, replying that fasting is prescribed by the Qur'an's text; he was dismissed from his post as a result.{cite:wikipedia-ibn-ashur-en} He called for ijtihad as a collective duty of the community, criticised the confinement of jurisprudence to methodological technicalities, and held that the higher purposes (maqasid) of the shari'a are the way to renew the law and connect it to the needs of the age.{cite:wikipedia-ibn-ashur-en}
 
-## Publikasi
+## Works
 
-Karya-karya terkenalnya meliputi tafsiran Al-Qur'an 'Al-Tahrir wa al-Tanwir,' bukunya 'Maqasid al-Shari'ah al-Islamiyya' yang diterbitkan pada tahun 1946, dan bukunya 'Apakah Fajar Tidak Mendekat?' tentang reformasi pendidikan.{cite:wikipedia-ibn-ashur-en}
+His best-known works are his Qur'an commentary al-Tahrir wa'l-Tanwir, his Maqasid al-Shari'ah al-Islamiyyah, published in 1946, and A laysa al-subh bi-qarib, on the reform of education.{cite:wikipedia-ibn-ashur-en}
 
 ## Death
 
-Ia meninggal dunia di Al-Marsa pada 13 Rajab 1393 AH / 12 Agustus 1973 pada usia sembilan puluh empat tahun.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-fr}{cite:wikidata-ibn-ashur}
+He died at La Marsa on 13 Rajab 1393 AH / 12 August 1973, aged about ninety-four.{cite:wikipedia-ibn-ashur-ar}{cite:wikipedia-ibn-ashur-fr}{cite:wikidata-ibn-ashur}
 
-## Referensi
+## References
 
-- Wikipedia Arab, "Muhammad al-Tahir ibn Ashur".{cite:wikipedia-ibn-ashur-ar}
-- Wikipedia bahasa Inggris, "Ibn Ashur".{cite:wikipedia-ibn-ashur-en}
-- Wikipedia bahasa Prancis, "Mohamed Tahar Ben Achour".{cite:wikipedia-ibn-ashur-fr}
-- Wikipedia Urdu, «Muhammad Tahir bin Ashur».{cite:wikipedia-ibn-ashur-ur}
+- Arabic Wikipedia, "Muhammad al-Tahir ibn Ashur".{cite:wikipedia-ibn-ashur-ar}
+- English Wikipedia, "Ibn Ashur".{cite:wikipedia-ibn-ashur-en}
+- French Wikipedia, "Mohamed Tahar Ben Achour".{cite:wikipedia-ibn-ashur-fr}
+- Urdu Wikipedia, "Muhammad al-Tahir ibn Ashur".{cite:wikipedia-ibn-ashur-ur}
 - Wikidata, Q3318841.{cite:wikidata-ibn-ashur}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyatakan bahwa Muhammad al-Tahir ibn Ashur unggul dalam ilmu Syariah, bahasa, dan sastra, menguasai bahasa Prancis, menjadi anggota koresponden Akademi Bahasa Arab di Damaskus dan Kairo, memegang jabatan dalam pengajaran, peradilan, dan penerbitan fatwa, diangkat sebagai sheikh Masjid Al-Zaytuna, dan menulis puluhan buku termasuk tafsir 'Al-Tahrir wa al-Tanwiwir' dan 'Maqasid al-Sharia'. Surat itu memuji temannya Muhammad al-Khidr Hussein atas kepecahan, pengetahuan, dan moralnya, serta mencatat kematiannya pada tahun 1393. {cite:islamenc 108/10282}.

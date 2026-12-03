@@ -2,13 +2,12 @@
 id: place/akka
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/akka.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Acre (Acre): Sebuah kota di pesisir Levant, di wilayah Yordania. Ibn al-Athir menggambarkannya sebagai ibu dari perbatasan pesisir dan benteng tak terkalahkan Islam selama era Perang Salib. {cite:kamil-ibn-al-athir p. 149}
+Akka (Acre): a town on the coast of al-Sham, in the district of Jordan. Ibn al-Athir describes it as the mother of the coastal frontier and the impregnable fortress of Islam in the age of the Crusades. {cite:kamil-ibn-al-athir p. 149}
 
-## Penaklukan dan Pengepungan
-[[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din Yusuf ibn Ayyub]] Ia menaklukkannya pada hari Rabu setelah Pertempuran Hattin, tahun 583 H. {cite:kamil-ibn-al-athir p. 149}
+## The conquest and the siege
+[[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din Yusuf ibn Ayyub]] conquered it on a Wednesday after the battle of Hattin, in the year 583 AH. {cite:kamil-ibn-al-athir p. 149}
 
-Kemudian bangsa Franka mengepungnya selama dua tahun dan merebutnya pada hari Jumat, tanggal tujuh belas Jumada al-Akhira, tahun 587 H. Ibn al-Athir menyebutkan bahwa mereka membunuh tawanan Muslim di sana pada hari Selasa, tanggal dua puluh tujuh Rajab. {cite:kamil-ibn-al-athir p. 205-207}
+The Franks then besieged it for two years and seized it on Friday, the seventeenth of Jumada al-Akhira in the year 587 AH. Ibn al-Athir reports that they killed the Muslim prisoners there on Tuesday, the twenty-seventh of Rajab. {cite:kamil-ibn-al-athir p. 205-207}

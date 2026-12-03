@@ -2,11 +2,10 @@
 id: person/ibn-al-tabari-al-marwazi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-tabari-al-marwazi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Ahmad ibn al-Husayn ibn Ali Abu Hamid al-Marwazi, yang dikenal sebagai Ibn al-Tabari (wafat 377 H), adalah seorang ahli hukum Hanafi, hakim utama Khorasan, dan sejarawan. {cite:muntazam-ibn-al-jawzi j.7 p.137}
+## Summary
+Ahmad ibn al-Husayn ibn Ali, Abu Hamid al-Marwazi, known as Ibn al-Tabari (d. 377 AH), a Hanafi jurist, chief judge of Khurasan and historian. {cite:muntazam-ibn-al-jawzi j.7 p.137}
 
-## Baghdad, Khorasan, Baghdad
-Ayahnya berasal dari Hamadhan, dan ia mendengar dari sekelompok ulama hadis dan merupakan salah satu ulama yang rajin dan teliti, menghafal hadis dan berwawasan dalam laporan yang otentik. Ia kembali ke Baghdad saat muda, belajar hukum di sana, belajar di bawah Abu al-Hasan al-Karkhi, dan mempelajari aliran Abu Hanifa. Kemudian ia kembali ke Khorasan, di mana ia menjabat sebagai hakim dan menulis buku serta sejarah. Ia kemudian masuk ke Baghdad pada usia lanjut, menceritakan darinya, dan orang-orang menulis tentangnya dengan memilih al-Daraqutni, yang menceritakan dan mengesahkan darinya. Ia meninggal di Marw, Safar pada tahun 377 H, dan beberapa mengatakan itu terjadi pada tahun 73. {cite:muntazam-ibn-al-jawzi j.7 p.137}
+## Baghdad, then Khurasan, then Baghdad
+His father was from Hamadhan and heard from a group of hadith transmitters. He was one of the devoted worshippers and precise scholars, a memoriser of hadith and an expert in transmitted reports. He came to Baghdad in his youth, studied jurisprudence there, and studied the school of Abu Hanifa under Abu al-Hasan al-Karkhi. He then returned to Khurasan, where he was appointed chief judge, and he wrote books and history. He later entered Baghdad when his age had advanced, transmitted hadith there, and people wrote from him through al-Daraqutni's selection; al-Barqani related from him and declared him trustworthy. He died in Marw in Safar of the year 377 AH, though some say 373 AH. {cite:muntazam-ibn-al-jawzi j.7 p.137}

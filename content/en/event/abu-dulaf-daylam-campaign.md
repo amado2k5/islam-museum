@@ -2,13 +2,12 @@
 id: event/abu-dulaf-daylam-campaign
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abu-dulaf-daylam-campaign.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-[[person/abu-dulaf-al-qasim|Abu Dilaf Al-Qasim bin Isa]] gua [[place/daylam|Daylam]] selama kekhalifahan al-Ma'mun. Ia kemudian menjadi penguasa pada masa kekhalifahan al-Mu'tasim, pada masa ketika [[person/afshin|Efshin]] Dia adalah penguasa pegunungan. {cite:futuh-buldan-maarif-1407}
+[[person/abu-dulaf-al-qasim|Abu Dulaf al-Qasim ibn Isa]] raided [[place/daylam|Daylam]] in the caliphate of al-Ma'mun. He was later governor in the caliphate of al-Mu'tasim, in the days when [[person/afshin|al-Afshin]] was governor of the mountains. {cite:futuh-buldan-maarif-1407}
 
-## Benteng
-Ia menduduki benteng-benteng, termasuk Iqalasm, dan berdamai dengan rakyatnya sebagai imbalan upeti. Di antaranya adalah Bomaj, yang ia rebut dengan paksa dan kemudian berdamai dengan rakyatnya sebagai imbalan upeti. Ada benteng lain yang disebut Al-Iblam dan Ndaq, di antara benteng-benteng lainnya. Afshin mengirim benteng lain bersama Abu Dulf, dan ia juga menyerbu benteng-benteng di Dilam. {cite:futuh-buldan-maarif-1407}
+## The forts
+He conquered forts, among them Iqlasim, and made peace with its people in return for tribute. Among them was Bumaj, which he took by force and then made peace with its people in return for tribute. Others were al-Iblam and Andaq, among further forts. al-Afshin sent others besides Abu Dulaf, and he too conquered forts in Daylam. {cite:futuh-buldan-maarif-1407}
 
-Butuh sumber tambahan: tidak ada tahun khusus untuk penaklukan.
+Needs an additional source: no specific years are given for the conquests.

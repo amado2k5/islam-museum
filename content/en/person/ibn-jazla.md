@@ -2,11 +2,11 @@
 id: person/ibn-jazla
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-jazla.md}
+translators:
+  - ai:swe-2
 ---
-## Ringkasan
-Abu Ali Yahya ibn Isa ibn Jazla, seorang tabib dari Assiut di Mesir Hulu; seorang Kristen yang memeluk agama Kristen dan menulis risalah yang membantah orang Kristen serta membuktikan bahwa Islam adalah agama yang benar — alasan pertobatannya adalah bersama Abu Ali ibn al-Walid sampai Tuhan menularkannya melalui tangan-Nya; ia belajar di bawah bimbingan Abu al-Hasan Ali ibn Ridwan dan mempraktikkan kedokteran bersamanya. {cite:wafayat-ayan}
+## Summary
+Abu 'Ali Yahya ibn 'Isa ibn Jazla the physician, of Asyut in Upper Egypt; a Christian who converted and wrote an epistle refuting the Christians and proving Islam the true religion — the cause of his conversion was keeping company with Abu 'Ali ibn al-Walid until God guided him by his hand; he trained under Abu'l-Hasan 'Ali ibn Ridwan and practised medicine with him. {cite:wafayat-ayan}
 
-## Karya-karyanya
-Imam al-Muqtadi bi-Amr Allah menulis buku Taqwim al-Abdan, Minhaj al-Bayan tentang apa yang digunakan manusia, Al-Ishara tentang ekspresi singkat, dan sebuah risalah yang memuji pengobatan serta kesesuaiannya dengan Syariah. {cite:wafayat-ayan}
+## His works
+He composed for the imam al-Muqtadi bi-amr Allah the Taqwim al-Abdan, the Minhaj al-Bayan on what man uses, the Ishara on abridged expression, and an epistle praising medicine and its accord with the shari'a. {cite:wafayat-ayan}

@@ -2,22 +2,25 @@
 id: person/hafiz-ibrahim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hafiz-ibrahim.md}
+translators: []
 ---
-# Hafez Ibrahim
+# Hafiz Ibrahim
 
-## Ringkasan
-Mohamed Hafez Ibrahim (1872–1932) adalah seorang penyair Mesir terkenal. Ahmed Shawqi menjulukinya "Penyair Sungai Nil," dan juga "Penyair Rakyat" karena komitmen politiknya terhadap perjuangan kaum miskin. Puisinya berfokus pada kepedulian masyarakat Mesir: hak-hak perempuan, kemiskinan, pendidikan, dan kritik terhadap Kekaisaran Inggris serta pendudukan asing. {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikipedia-hafiz-ibrahim-en} Ia termasuk di antara penyair yang menghidupkan kembali puisi klasik Arab pada paruh kedua abad kesembilan belas, mempertahankan prosodi dan rima sambil mengekspresikan ide dan perasaan baru. {cite:wikipedia-hafiz-ibrahim-en}
+## Summary
+Mohamed Hafez Ibrahim (1872–1932) was an Egyptian poet dubbed the "Poet of the Nile", and sometimes the "Poet of the People", for his political commitment to the poor. His poetry took up the concerns of ordinary Egyptians — women's rights, poverty, education — and criticised the British Empire and foreign occupation. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar}
 
-## Masa kecilnya
-Ia lahir pada 24 Februari 1872 (14 Dhu al-Hijjah 1288 H) di atas kapal yang berlabuh di Sungai Nil dekat Deirut di Gubernur Assiut, dari ayah seorang insinyur Mesir dan ibu Turki. Tahun kelahirannya tidak sepenuhnya pasti: artikel bahasa Inggris membingkai kehidupannya antara 1871 dan 1932, dan Wikidata mencantumkan kelahirannya sebagai 1871 bersama dengan tanggal pastinya, yang catatan museum diperdebatkan. {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikipedia-hafiz-ibrahim-en} {cite:wikidata-hafiz-ibrahim} Ayahnya meninggal saat ia berusia empat tahun, sehingga ia tumbuh sebagai yatim piatu di bawah asuhan pamannya antara Tanta dan Kairo. Ia menerima pendidikan dasar di Tanta dan kemudian menyelesaikan pendidikan menengah di Kairo. {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikipedia-hafiz-ibrahim-en}
+He was one of the Egyptian poets who revived classical Arabic poetry in the latter half of the nineteenth century, keeping the classical system of metre and rhyme while writing on new ideas and feelings. {cite:wikipedia-hafiz-ibrahim-en}
+
+## Early life
+He was born on 24 February 1872 at Dayrut in Asyut, on a boat moored on the Nile according to the Arabic article; his father was an Egyptian engineer and his mother Turkish. The year is not fully settled: the English article's lead spans 1871–1932 and Wikidata carries a year-precision birth value of 1871 alongside the exact date, so the museum records the year as debated. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikidata-hafiz-ibrahim} After his father's death, when he was four, he was raised in Tanta and then Cairo under the care of his maternal uncle, and completed his schooling between the two cities. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar}
 
 ## Career
-Ia masuk akademi militer pada tahun 1888 dan lulus sebagai letnan setelah tiga tahun. Ia diangkat ke Kementerian Dalam Negeri dan dikirim ke Sudan pada tahun 1896 sebagai bagian dari kampanye Mesir melawan Sudan. Di sana, ia berpartisipasi bersama rekan-rekannya dalam protes terhadap perlakuan buruk terhadap rakyat Sudan, diadili secara militer, dan kembali ke Mesir. {cite:wikipedia-hafiz-ibrahim-en} Pada tahun 1911, ia menjadi kepala departemen sastra di Perpustakaan Nasional Mesir, dan Menteri Pendidikan memberinya gelar 'Bek,' yang menstabilkan situasi keuangannya. Ia bergabung dengan lingkaran pengikut penyair seperti Ahmed Shawqi dan Mahmoud Sami Al-Baroudi. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar}
+In 1888 he entered the Military Academy and graduated three years later as a lieutenant. Appointed by the Ministry of Interior, he was deployed to Sudan in 1896 as part of Egypt's Sudan campaign; there he and several colleagues were involved in a protest against the mistreatment of the Sudanese, and he was court-martialled and sent back to Egypt. {cite:wikipedia-hafiz-ibrahim-en}
 
-## Karya-karyanya
-Di antara puisinya adalah "Mesir Berbicara Tentang Dirinya Sendiri," "Mereka Menduluhimu dengan Darah di atas Darah," dan "O Tuan dan Imamku." Di antara prosa-puisinya terdapat "Malam Kepura-puraan" dalam kritik sosial. Ia menjadi terkenal karena menerjemahkan novel Victor Hugo "The Les Misérables" ke dalam bahasa Arab pada tahun 1903. {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikipedia-hafiz-ibrahim-en}
+By 1911 he had been appointed head of the literary section of Dar al-Kutub, the Egyptian National Library, and the Minister of Education bestowed on him the title "Bey", which gave him financial stability. He joined the circle of neoclassical poets around Ahmad Shawqi and Mahmoud Sami el-Baroudi. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar}
 
-## Kematiannya
-Ia meninggal di Kairo pada 21 Juni 1932, dan dimakamkan di pemakaman Sayyida Nafisa. Wikidata memberikan tanggal kematian alternatif sebagai 31 Juli 1932, yang bertentangan dengan ketiga pasal tersebut, sehingga tidak diikuti. {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikipedia-hafiz-ibrahim-en} {cite:wikidata-hafiz-ibrahim} Ia juga memiliki patung karya Farouk Ibrahim di Pulau Zamalek di Kairo. {cite:wikipedia-hafiz-ibrahim-en}
+## Works
+His poems include "Masr tatakallam 'an nafsiha" (Egypt Talks About Herself) and "Albasuka al-dima' fawq al-dima'" (They've Dressed You in Blood Upon Blood). In prose he wrote Layali Satih, a work of social criticism. He is also known for his Arabic translation of Victor Hugo's Les Misérables, published in 1903. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar}
+
+## Death
+He died in Cairo on 21 June 1932 and was buried in the Sayyida Nafisa cemeteries. Wikidata carries an alternative death date of 31 July 1932, which conflicts with all three articles and is not followed. {cite:wikipedia-hafiz-ibrahim-en} {cite:wikipedia-hafiz-ibrahim-ar} {cite:wikidata-hafiz-ibrahim} A statue of him by Faruq Ibrahim stands on Gezira Island in Cairo. {cite:wikipedia-hafiz-ibrahim-en}

@@ -1,15 +1,19 @@
 ---
+
 id: concept/al-sha-r-al-munqalib-wa-al-za-id
+
 lang: en
+
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-sha-r-al-munqalib-wa-al-za-id.md}
+
+translators: [ai]
+
 ---
 
-## Lima metode untuk kedipan terbalik
+## The five means for the inverted lash
 
-Singkatnya, pengobatan untuk kedipan terbalik adalah salah satu dari lima metode: adhesi, menyetrika, memasang benang jarum, memotong penutup, memendekkan, dan mencegah pencabutan (keahlian setiap metode tidak diulang dan apa yang digunakan). {cite:canon-ibn-sina-print-v2 p.200}
+In sum, the treatment of the inverted lash is one of five means: adhesion, cautery, threading with the needle, shortening the lid by cutting, and preventing plucking ⁦(the craft of each means and what is used in it are not reproduced)⁩ {cite:canon-ibn-sina-print-v2 p.200}
 
-## Kulit berlebih
+## The superfluous lash
 
-Bulu mata yang berlebihan disebabkan oleh penumpukan banyak kelembapan buruk di kelopak mata. Pengobatannya adalah membersihkan tubuh, kepala, dan mata seperti yang diketahui, lalu menggunakan kolera akut untuk membersihkan kelopak mata, terutama pada kasus robekan atau gejala humoral; jika ini tidak berhasil, pengobatan dilakukan dengan mencabut bulu mata dengan mengaplikasikannya pada akar untuk mencegah pertumbuhan kembali (nama kolon, senyawa, dan senwanya tidak diulang, salah satunya menurut buku itu sendiri tidak dikonfirmasi oleh eksperimen tersebut). {cite:canon-ibn-sina-print-v2 p.201}
+The superfluous lash is generated from much putrid moisture gathering in the lids. Its treatment is cleansing the body, head and eye as known, then using the sharp collyria that cleanse the lid, especially when there is tearing or a humoural symptom; if that does not avail, it is treated by plucking with an application on the root that prevents regrowth ⁦(the names of the collyria, galls, bloods and compounds are not reproduced, among them one the book itself says experience did not confirm)⁩ {cite:canon-ibn-sina-print-v2 p.201}

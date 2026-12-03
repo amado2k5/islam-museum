@@ -2,41 +2,40 @@
 id: person/mona-elghdban
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mona-elghdban.md}
+translators: []
 ---
-## Ringkasan
-Mona Al-Ghadban adalah penulis dan peneliti Mesir dalam bidang kesadaran dan pengembangan spiritual, serta dosen dalam "Ilmu Energi," pengembangan diri, dan pemikiran positif. {cite:abjjad-mona-elghdban} {cite:website-mona-elghdban}
+## Summary
+Mona Elghdban is an Egyptian writer and researcher in consciousness and spiritual development, and a lecturer in "energy science", self-development and positive thinking. {cite:abjjad-mona-elghdban} {cite:website-mona-elghdban}
 
-Ia dikenal lewat karyanya secara online: saluran YouTube, situs web pribadi, kuliah, dan kursus yang terutama ditujukan untuk perempuan yang mencari pengembangan diri serta keseimbangan psikologis dan spiritual. {cite:youtube-mona-elghdban} {cite:website-mona-elghdban}
+She is known for her online work: her YouTube channel, her personal website, and her lectures and courses addressed mainly to women seeking self-development and psychological and spiritual balance. {cite:youtube-mona-elghdban} {cite:website-mona-elghdban}
 
 ## Career
-Dia membuat kanal YouTube pada 23 Juni 2017, di mana dia menerbitkan kuliah dan sesi tentang ilmu energi, kesadaran, dan pengembangan diri. {cite:youtube-mona-elghdban}
+She created her YouTube channel on 23 June 2017, and publishes on it her lectures and sessions on energy science, consciousness and self-development. {cite:youtube-mona-elghdban}
 
-Jumlah pelanggan salurannya mencapai sekitar 95.400 pada Oktober 2026, dengan 228 klip dan total sekitar 5,2 juta penayangan, angka yang terus berubah. {cite:youtube-mona-elghdban}
+As of October 2026 her channel had about 95,400 subscribers, 228 videos and about 5.2 million views in total — platform figures that change constantly. {cite:youtube-mona-elghdban}
 
-Di antara kuliahnya di saluran tersebut adalah "Entitlement Energy: The Secret of Controlling Your Destiny," yang situs pribadinya tautkan ke kuliah-kuliah tersebut. Dashboard saluran tersebut juga menyebutkan lokasi pribadinya, karena masing-masing merujuk satu sama lain. {cite:youtube-mona-elghdban} {cite:website-mona-elghdban}
+Among her lectures on the channel is "Taqat al-Istihqaq Sirr al-Tahakkum bi-Aqdarak" (The Energy of Deserving: The Secret of Controlling Your Destinies); her personal website links to these lectures, and the channel's About panel in turn gives her personal website, so each points to the other. {cite:youtube-mona-elghdban} {cite:website-mona-elghdban}
 
-Situs pribadinya mencakup artikel dan kursusnya, dan indeks topiknya adalah bukti terbesar bidangnya dalam frasa-frasanya: kategori "Pengembangan Diri" adalah yang terbesar (lebih dari 130 artikel), diikuti oleh topik seperti Hukum Ketertarikan, Numerologi, Chakra, Transfanging, dan Karma. {cite:website-mona-elghdban}
+Her personal website carries her articles and courses, and its topic index is the fullest witness to her field in her own terms: "self-development" is the largest category (over 130 posts), followed by the law of attraction, numerology, the chakras, Transurfing and karma. {cite:website-mona-elghdban}
 
-## Karya
-Di antara penulisnya adalah buku "Secrets of Awareness: Reaching the Best Self and Improving Your Quality of Life" (diterbitkan pada 2023), di mana ia berfokus pada pengembangan kesadaran, mengubah pola berpikir, dan hubungannya dengan diri sendiri. Situs pribadinya menerbitkan katalog buku lengkap. {cite:abjjad-mona-elghdban} {cite:website-mona-elghdban}
+## Works
+Her books include "Asrar al-Wa'y: li-l-Wusul ila Afdal Nuskha min Dhatik wa-Tahsin Jawdat Hayatik" (Secrets of Consciousness: To Reach the Best Version of Yourself and Improve Your Quality of Life), published in 2023, in which she focused on developing consciousness and changing patterns of thought and one's relation to the self; her personal website publishes the book's full table of contents. {cite:abjjad-mona-elghdban} {cite:website-mona-elghdban}
 
-Di antara buku-bukunya yang lain adalah "Reincarnation," di mana ia membahas konsep kehidupan ganda dan dimensi spiritual dari keberadaan manusia. {cite:abjjad-mona-elghdban}
+Her books also include "Tanasukh al-Arwah" (Reincarnation), in which she discussed the ideas of multiple lives and the spiritual dimension of human existence. {cite:abjjad-mona-elghdban}
 
-Melalui saluran dan situs webnya, ia menawarkan kuliah dan sesi tentang topik seperti energi prestasi, hukum ketertarikan, pembebasan dari kepercayaan negatif, energi ibadah, dan energi bulan. Ia menjalankan 'Self-Love Club' sebagai bagian dari kegiatan pelatihannya. {cite:website-mona-elghdban} {cite:youtube-mona-elghdban}
+Through her channel and website she gives lectures and sessions on subjects such as the energy of deserving, the law of attraction, release from negative beliefs, the energy of acts of worship and the energy of the months, and she runs a "Self-Love Club" as part of her training activity. {cite:website-mona-elghdban} {cite:youtube-mona-elghdban}
 
-## Posisi dan Kritik
-Bagian ini dibaca sebagai penyajian atas apa yang disebutkan sumber, bukan penilaian dari museum atas karya atau opininya.
+## Positions and criticism
+This section should be read as a presentation of what the sources report, not as a verdict of the museum on her work or her views.
 
-Karya Mona Al-Ghadban termasuk dalam arus kontemporer "energi" dan pemikiran positif: ia mempelajari apa yang ia sebut ilmu energi, hukum tarik-menarik, chakra, karma, transfanging, meditasi, dan "sesi energi," seperti yang tercantum dalam indeks topik dan judul kuliah situs webnya. {cite:website-mona-elghdban} {cite:youtube-mona-elghdban}
+Mona Elghdban's work belongs to the contemporary "energy" and positive-thinking currents: she teaches what she calls energy science, the law of attraction, the chakras, karma and Transurfing, together with meditations and "energy sessions", as the topic index of her website and the titles of her lectures show. {cite:website-mona-elghdban} {cite:youtube-mona-elghdban}
 
-Di antara bukunya terdapat sebuah buku yang didedikasikan untuk topik reinkarnasi jiwa, yaitu gagasan tentang kehidupan jiwa yang beragam dan kembalinya ke tubuh lain, topik yang ia bahas sebagai studi tentang kehidupan ganda dan dimensi spiritual keberadaan. {cite:abjjad-mona-elghdban} Situs pribadinya mendedikasikan klasifikasi independen untuk materi "Reinkarnasi" dan "Reinkarnasi." {cite:website-mona-elghdban}
+One of her books is devoted to reincarnation — the idea that the soul lives multiple lives and returns in other bodies — which she treats as an inquiry into multiple lives and the spiritual dimension of existence. {cite:abjjad-mona-elghdban} Her personal website keeps a separate category for her material on "reincarnation" and "transmigration". {cite:website-mona-elghdban}
 
-Topik-topik ini bukanlah subjek warisan Islam yang asli; banyak yang diambil dari gerakan New Age global. Museum menyajikannya di sini sebagai deskripsi karya mereka sebagaimana disajikan oleh museum dan sumbernya, tanpa museum mengambil sikap terhadapnya. {cite:website-mona-elghdban}
+These subjects are not native topics of the Islamic tradition, and many of them are drawn from the global New Age movements; the museum records them here as a description of her work as she and her sources present it, without adopting a position of its own. {cite:website-mona-elghdban}
 
-Museum tidak menemukan sumber apa pun dalam sumber yang tersedia yang menyebutnya sebagai sekolah yurisprudensi atau afiliasi doktrinal; kerangka yang dinyatakan adalah energi dan pemikiran positif, sehingga tidak mencatat doktrin apapun dalam data museum. {cite:youtube-mona-elghdban} {cite:website-mona-elghdban} {cite:abjjad-mona-elghdban}
+In the sources available, the museum found no source naming a legal school or a theological affiliation for her; her declared frame is energy and positive thinking, and so no school is recorded for her in the museum's data. {cite:youtube-mona-elghdban} {cite:website-mona-elghdban} {cite:abjjad-mona-elghdban}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, tercatat dalam `data/source/`.
-- Terjemahan dan penyuntingan selanjutnya dari artikel ini memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined source entities cited above, recorded in `data/source/`.
+- Later translations and edits of this article need periodic review with clear update dates.

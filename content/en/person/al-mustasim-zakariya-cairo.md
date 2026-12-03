@@ -2,14 +2,13 @@
 id: person/al-mustasim-zakariya-cairo
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mustasim-zakariya-cairo.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Zakariya ibn Ibrahim ibn al-Mustamsk ibn al-Hakim, yang dijuluki al-Mustasim Billah, adalah seorang khalifah Abbasiyah di Kairo yang menjabat dua kali dan akhirnya berakhir di Maaloula. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+Zakariya ibn Ibrahim ibn al-Mustamsik ibn al-Hakim, titled al-Mustasim billah, an Abbasid caliph in Cairo who held the office twice and ended deposed. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
 
-## Dua Suksesinya
-Al-Suyuti mengatakan bahwa Al-Atabek Aynbak Al-Badri mengangkatnya menjadi Khalifah pada tahun 779 H tanpa kesetiaan atau kesepakatan, sehingga kekhalifahan pertamanya berlangsung lima belas hari hingga [[person/al-mutawakkil-ala-llah|Al-Mutawakkil]] Kebiasaan. {cite:tarikh-khulafa-minhaj-1434 p. 759-761} Kemudian Barquq memberinya kesetiaan setelah kematian saudaranya al-Wathiq Umar, sebuah praktik yang berlangsung hingga 791 H. Pada tahun itu, Barquq menyesalinya, mengembalikan al-Mutawakkil, dan menggulingkan Zakariya. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+## His two caliphates
+Al-Suyuti says that the atabeg Aynbak al-Badri set him up as caliph in 779 AH, without an allegiance or consensus, so his first caliphate lasted fifteen days until [[person/al-mutawakkil-ala-llah|al-Mutawakkil]] returned. {cite:tarikh-khulafa-minhaj-1434 p. 759-761} Then Barquq gave him the allegiance after the death of his brother al-Wathiq Umar, and it continued until 791 AH. In that year Barquq regretted it, restored al-Mutawakkil and deposed Zakariya. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
 
-## Tahun-tahun Akhir Hidupnya
-Dia tinggal di rumah sampai meninggal saat pengungkapan itu. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}
+## His last years
+He remained in his house until he died in deposition. {cite:tarikh-khulafa-minhaj-1434 p. 759-761}

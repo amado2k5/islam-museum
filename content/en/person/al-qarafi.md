@@ -2,20 +2,16 @@
 id: person/al-qarafi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-qarafi.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Ahmad ibn Idris ibn Abd al-Rahman, Abu al-Abbas, Shihab al-Din al-Sanhaji al-Qarafi, adalah seorang ulama Maliki. Al-Zarkali menyebutkan kematiannya pada tahun 684 H, yang setara dengan tahun 1285 M, tetapi tidak menyebutkan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 94-95}.
+Ahmad ibn Idris ibn Abd al-Rahman, Abu al-Abbas, Shihab al-Din al-Sanhaji al-Qarafi, was one of the Maliki scholars. Al-Zirikli gives his death as 684 AH, 1285 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 94-95}.
 
-## Proporsi dan Negaranya
-Ia dikaitkan dengan suku Sanhaja dari suku Berber di Maroko, dan dari Qarafa, lingkungan yang berdekatan dengan makam Imam Al-Shafi'i di Kairo. Ia berasal dari Mesir berdasarkan kelahiran, asal, dan kematian {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 94-95}.
+## His nisba and homeland
+His nisba points to the Sanhaja tribe, of the Berbers of the Maghrib, and to al-Qarafa, the quarter beside the grave of Imam al-Shafi'i in Cairo. He was Egyptian by birth, upbringing and death {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 94-95}.
 
-## Karya-karyanya
-Al-Zarkali menyebutkan bahwa ia menulis karya-karya dalam bidang hukum dan prinsip, termasuk Anwar al-Burooq fi Anwa' al-Furuq, dicetak dalam empat jilid; Al-Ihkam fi Tamyiz al-Fatawa 'an al-Ahkam wa Tasrukh al-Qadi wa al-Imam, dicetak; Al-Dhakhira fi Fiqh al-Malikiyya, naskah dalam enam jilid; Al-Yawaqit fi Ahkam al-Mawaqit, naskah di Rabat; Sharh Tanqih al-Fusul fi al-Usul, dicetak; Mukhtasar Tanqih al-Fusul, dicetak; Al-Khasais fi Qawa'id al-Arabiya, manuskrip; dan Al-Ajwubah al-Fakhirah fi Radd ala al-Fajira, dicetak {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 94-95}.
+## Works
+Al-Zirikli lists writings in law and legal theory, among them Anwar al-Buruq fi Anwa' al-Furuq, printed in four parts; al-Ihkam fi Tamyiz al-Fatawa an al-Ahkam wa-Tasarruf al-Qadi wa-l-Imam, printed; al-Dhakhira in Maliki law, in manuscript in six volumes; al-Yawaqit fi Ahkam al-Mawaqit, in manuscript in Rabat; Sharh Tanqih al-Fusul on legal theory, printed; Mukhtasar Tanqih al-Fusul, printed; al-Khasa'is on the rules of Arabic, in manuscript; and al-Ajwiba al-Fakhira fi al-Radd ala al-As'ila al-Fajira, printed {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 94-95}.
 
-## Mesin Mobile
-Al-Zarkali menambahkan dalam komentar dalam biografi bahwa, meskipun menguasai banyak seni, ia mahir membuat patung bergerak dengan alat astronomi dan lainnya. Ia mengutip dari bukunya Sharh al-Mahsul bahwa ia mendengar bahwa Raja al-Kamil membuatkan kandelabra untuknya yang akan membuka pintu setiap jam di malam dan seseorang keluar untuk melayani raja. Ia membuat tempat lilin serupa, menambahkan bahwa warna lilin berubah setiap jam, dan ada seekor singa yang matanya berubah dari hitam ke putih lalu merah. Saat fajar, seorang pria akan naik ke puncak tempat lilin dengan jarinya di telinga menunjuk pada panggilan doa, dan ia tidak mampu membuatnya berbicara {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 95}.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasinya sebagai Ahmad ibn Idris Abu al-Abbas al-Sanhaji al-Qarafi, seorang ahli hukum Maliki yang lahir, asal-usul, dan wafat di Mesir, yang ditulis oleh karya-karya terkemuka dalam bidang hukum dan prinsip {cite:islamenc 108/10316}.
+## Mechanical figures
+In a remark added within the entry, al-Zirikli says that besides his mastery of many fields al-Qarafi was among the skilled makers of moving figures in astronomical instruments and similar devices. He quotes from al-Qarafi's Sharh al-Mahsul: he had heard that al-Malik al-Kamil had a candelabrum from which a door opened each hour of the night and a figure came out to stand in the king's service; he made one himself, adding that the colour of the candle changed every hour and that a lion on it had eyes shifting from deep black to white to deep red; at dawn a figure rose to the top of the candelabrum with a finger in its ear, pointing to the call to prayer; he adds that he could not make it speak {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 p. 95}.

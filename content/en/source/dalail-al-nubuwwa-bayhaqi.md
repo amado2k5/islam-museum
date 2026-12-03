@@ -2,12 +2,10 @@
 id: source/dalail-al-nubuwwa-bayhaqi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/source/dalail-al-nubuwwa-bayhaqi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-
-## Ikhtisar
-"Dala'il al-Nubuwwah wa Ma'rifat Ahwal Ahwal Sahib al-Shari'ah" — Al-Bayhaqi, Bayhaqi, Dar al-Kutub al-Ilmiyyah, Beirut. Sumber primer — buku — dalam bahasa Arab. Dala'il al-Nubuwwah oleh hafiz Abu Bakr Ahmad ibn al-Husayn al-Bayhaqi (384–458 H), disunting oleh Abd al-Mu'ti Qalaji, Dar al-Kutub al-Ilmiyya, edisi ketiga 1429 H / 2008 M.
+## Overview
+Dala'il al-Nubuwwa wa Ma'rifat Ahwal Sahib al-Shari'a by al-Bayhaqi (384–458 AH), edited by Abd al-Mu'ti Qal'aji, Dar al-Kutub al-Ilmiyya, Beirut, 3rd edition 1429 AH / 2008 CE. Primary source, book, in Arabic.
 
 ## Reliance on it
-Sumber ini dikutip dalam 6 catatan museum.
+This source is cited in 6 museum records.

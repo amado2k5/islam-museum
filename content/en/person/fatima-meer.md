@@ -2,36 +2,35 @@
 id: person/fatima-meer
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fatima-meer.md}
+translators: []
 ---
 
-# Fatima Mir
+# Fatima Meer
 
-## Ringkasan
-Fatima Mir (12 Agustus 1928 – 12 Maret 2010) adalah seorang penulis, sosiolog, dan aktivis anti-apartheid terkemuka asal Afrika Selatan, lahir dan meninggal di Durban. {cite:wikipedia-fatima-meer-en} {cite:wikipedia-fatima-meer-ar} Ia menjadi terkenal lewat bukunya 'Higher than Hope' (1990), yang merupakan biografi berlisensi pertama Nelson Mandela, yang telah diterjemahkan ke dalam banyak bahasa. {cite:wikipedia-fatima-meer-en} {cite:wikipedia-fatima-meer-ar}
+## Summary
+Fatima Meer (12 August 1928 – 12 March 2010) was a South African writer, academic, screenwriter and prominent anti-apartheid activist, born and died in Durban. {cite:wikipedia-fatima-meer-en} {cite:wikipedia-fatima-meer-ar} She is best known for Higher than Hope (1990), the first authorised biography of Nelson Mandela, translated into many languages. {cite:wikipedia-fatima-meer-en} {cite:wikipedia-fatima-meer-ar}
 
 ## Career
-Fatima Mir lahir di daerah Grey Street, Durban, dari keluarga sembilan orang; ayahnya, M. E. Mir, adalah editor The Indian View, dan ibunya, Rachel Farrell, memeluk Islam dan menyebut dirinya Amina. {cite:wikipedia-fatima-meer-en} Pada usia enam belas tahun, pada tahun 1944, ia membantu mengumpulkan seribu pound untuk mengatasi kelaparan Bengal. {cite:wikipedia-fatima-meer-en}
+Meer was born in the Grey Street area of Durban into a family of nine. Her father, M. I. Meer, edited the newspaper The Indian View; her mother, Rachel Farrell, converted to Islam and took the name Amina. {cite:wikipedia-fatima-meer-en} At sixteen, in 1944, she helped raise £1,000 for famine relief in Bengal. {cite:wikipedia-fatima-meer-en}
 
-Ia belajar di Durban Indian Secondary School for Girls, dan saat masih menjadi mahasiswa, ia menggerakkan Komite Perlawanan Pasif Mahasiswa untuk mendukung Kampanye Perlawanan Pasif komunitas Indian (1946–1948). {cite:wikipedia-fatima-meer-en} Kemudian ia mendaftar di University of Natal, di mana ia meraih gelar sarjana dan magister di bidang sosiologi, dan setelah satu tahun di University of the Witwatersrand. {cite:wikipedia-fatima-meer-en} {cite:wikipedia-fatima-meer-ar}
+She was educated at the Durban Indian Girls' High School, where she mobilised students to found the Student Passive Resistance Committee in support of the Indian community's passive resistance campaign of 1946–1948. {cite:wikipedia-fatima-meer-en} After a year at the University of the Witwatersrand she went to the University of Natal, where she completed a bachelor's and a master's degree in sociology. {cite:wikipedia-fatima-meer-en} {cite:wikipedia-fatima-meer-ar}
 
-Pada tahun 1950, ia dan Kisafilo Gunam menjadi dua perempuan pertama yang terpilih menjadi anggota Komite Eksekutif Konferensi India Natal. {cite:wikipedia-fatima-meer-en} Ia membantu mendirikan Asosiasi Perempuan Durban dan Regional pada 4 Oktober 1952, untuk membangun aliansi antara orang Afrika dan India setelah kerusuhan etnis tahun 1949. {cite:wikipedia-fatima-meer-en} Ia adalah salah satu pendiri South African Women's Union pada 17 April 1954, dan salah satu pemimpin Women's March to the Union Building di Pretoria pada 9 Agustus 1956. {cite:wikipedia-fatima-meer-en}
+In 1950 she and Kesaveloo Goonam became the first women elected to the executive of the Natal Indian Congress. {cite:wikipedia-fatima-meer-en} She helped establish the Durban and District Women's League on 4 October 1952, to build alliances between Africans and Indians after the 1949 race riots. {cite:wikipedia-fatima-meer-en} She was a founding member of the Federation of South African Women, established on 17 April 1954, and one of the leaders of the women's march on the Union Buildings in Pretoria on 9 August 1956. {cite:wikipedia-fatima-meer-en}
 
-Ia pertama kali dilarang oleh pemerintah apartheid pada tahun 1952 selama tiga tahun, lalu lagi pada tahun 1976 selama lima tahun; ia ditangkap pada tahun 1976 setelah pemberontakan Soweto dan selamat dari upaya pembunuhan di rumah keluarganya di Durban tak lama setelah dibebaskan. {cite:wikipedia-fatima-meer-en} {cite:wikipedia-fatima-meer-ar}
+The apartheid government first banned her in 1952, for three years, and again in 1976, for five years. She was detained in 1976 after the Soweto uprising, and shortly after her release survived an assassination attempt at her family home in Durban. {cite:wikipedia-fatima-meer-en} {cite:wikipedia-fatima-meer-ar}
 
-Ia mengajar sosiologi di University of Natal dari tahun 1956 hingga 1988, menjadi orang non-kulit putih pertama yang memegang posisi ini, dan mendirikan Black Research Institute (IBR) pada tahun 1972 sebagai institusi penelitian, penerbitan, dan pengajaran. {cite:wikipedia-fatima-meer-en} Ia menolak tawaran kursi di parlemen pada tahun 1994, lebih memilih pekerjaan non-pemerintah. {cite:wikipedia-fatima-meer-en} Ia meninggal di Rumah Sakit St. Augustine di Durban pada 12 Maret 2010, setelah mengalami stroke dua minggu sebelumnya. {cite:wikipedia-fatima-meer-en} {cite:wikipedia-fatima-meer-ar}
+She was a lecturer in sociology at the University of Natal from 1956 to 1988 — the first non-white person to hold that position — and in 1972 founded the Institute for Black Research, a research, publishing and educational institution. {cite:wikipedia-fatima-meer-en} She declined the offer of a seat in parliament in 1994, preferring non-governmental work. {cite:wikipedia-fatima-meer-en} She died at St Augustine's Hospital in Durban on 12 March 2010, of a stroke she had suffered two weeks earlier. {cite:wikipedia-fatima-meer-en} {cite:wikipedia-fatima-meer-ar}
 
-## Karya
-Di antara bukunya adalah: "Potret Orang Afrika Selatan India" (1969), "Discipleship of Mahatma" (1970), "Race and Suicide in South Africa" (1976), "Towards Understanding Iran Today" (1985), dan "Higher Than Hope" (1990). {cite:wikipedia-fatima-meer-en} Ia menulis skenario untuk film Shyam Pinigal 'The Making of the Mahatma,' yang didasarkan pada bukunya 'Discipleship of the Mahatma.' {cite:wikipedia-fatima-meer-en}
+## Works
+Her books include Portrait of Indian South Africans (1969), The Apprenticeship of a Mahatma (1970), Race and Suicide in South Africa (1976), Towards Understanding Iran Today (1985) and Higher than Hope (1990). {cite:wikipedia-fatima-meer-en} She wrote the screenplay for Shyam Benegal's film The Making of the Mahatma, based on her book The Apprenticeship of a Mahatma. {cite:wikipedia-fatima-meer-en}
 
-Ia menerima tiga gelar doktor kehormatan: dari Swarthmore College (1984), Bennett College (1994), dan University of Natal (1998), serta dianugerahi Silver Lotholy Medal secara anumerta pada tahun 2017. {cite:wikipedia-fatima-meer-en}
+She received three honorary doctorates — from Swarthmore College (1984), Bennett College (1994) and the University of Natal (1998) — and was awarded the Order of Luthuli in Silver in 2017, after her death. {cite:wikipedia-fatima-meer-en}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai penyajian posisi yang dikutip dari sumber, bukan sebagai penilaian dari museum.
+## Positions and criticism
+This section sets out positions as reported in the sources. It is not a verdict by the museum.
 
-Fatima Mir mengadopsi gagasan gerakan Kesadaran Hitam pada tahun 1970-an bekerja sama dengan Organisasi Mahasiswa Afrika Selatan yang dipimpin oleh Steve Biko. {cite:wikipedia-fatima-meer-en} Artikel berbahasa Inggris menyebutkan bahwa ia adalah salah satu pendukung paling gigih revolusi Iran, bahwa ia memboikot kunjungan Salman Rushdie ke Afrika Selatan pada tahun 1998, menggambarkannya sebagai "penistaan agama," dan bahwa ia ikut serta dalam protes menentang penganiayaan terhadap warga Palestina dan invasi Afghanistan yang dipimpin AS, serta mendirikan kampanye "Jubilee 2000" yang menuntut pembatalan utang Dunia Ketiga. {cite:wikipedia-fatima-meer-en}
+In the 1970s Meer embraced Black Consciousness ideology, working with the South African Students' Organisation led by Steve Biko. {cite:wikipedia-fatima-meer-en} The English article reports that she was a strong supporter of the Iranian Revolution, that she boycotted Salman Rushdie's 1998 trip to South Africa calling him a blasphemer, that she took part in protests against the oppression of the Palestinian people and against the US-led invasion of Afghanistan, and that she founded Jubilee 2000 to campaign for cancellation of Third World debt. {cite:wikipedia-fatima-meer-en}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Editan selanjutnya pada artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap kejadian.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

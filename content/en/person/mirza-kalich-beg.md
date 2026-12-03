@@ -2,49 +2,50 @@
 id: person/mirza-kalich-beg
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mirza-kalich-beg.md}
+translators: []
 ---
-## Ringkasan
-Mirza Qaleech Beg (4 Oktober 1853 – 3 Juli 1929) adalah seorang cendekiawan Sindhi dan tokoh sastra dari Hyderabad, Sindh. Ia dianggap sebagai salah satu penulis Sindhi paling produktif, dengan menulis dan menerjemahkan sekitar 457 buku dalam delapan bahasa dan 43 bidang ilmiah. Ia adalah penulis novel Sindhi pertama. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
+## Overview
+Mirza Kalich Beg (4 October 1853 – 3 July 1929), also written Mirza Qaleech Baig, was a Sindhi scholar and man of letters of Hyderabad, Sindh, credited with some 457 books in eight languages across 43 disciplines — among the largest bodies of work in Sindhi literature — and with the first Sindhi novel. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
 
-Ia bertugas di aparat peradilan pemerintah India Inggris selama tiga puluh tahun hingga pensiun pada tahun 1910 dengan pangkat Deputy Inspector (Deputy Collector), dan pemerintah memberinya gelar 'Sun of Scholars' sebagai pengakuan atas jasa ilmiah dan sastranya. {cite:wikipedia-mirza-kalich-beg-ur}
+He served thirty years in the judicial service of British India, retiring in 1910 as a deputy collector, and the British government of India conferred on him the title Shams-ul-Ulama, "Sun of the Scholars", for his scholarly and literary services. {cite:wikipedia-mirza-kalich-beg-ur}
 
-## Keluarga dan Masa Kecil
-Ia lahir di Tandu Thoru di tepi Kanal Filili di Hyderabad, di wilayah yang dikenal sebagai India Britania, yang sekarang menjadi Sindh, Pakistan. {cite:wikipedia-mirza-kalich-beg-en}
+## Family and early life
+He was born at Tando Thoro on the bank of the Phuleli Canal in Hyderabad, in what was then British India and is now Sindh, Pakistan. {cite:wikipedia-mirza-kalich-beg-en}
 
-Dalam otobiografinya, seperti yang dilaporkan artikel Inggris, ia menceritakan bahwa ayahnya, Faridan Beg, adalah seorang Georgia dari Tbilisi, menangkap seorang anak laki-laki dalam konflik dengan negara Qajar, dan dijual atau diberikan kepada para pangeran Talpur, raja-raja Sindh, pada usia sepuluh tahun; artikel Urdu melaporkan bahwa ia dijual kepada Mirza Khusro Beg, yang membawanya ke Sindh, membebaskannya, mendidiknya, dan menikahi putrinya. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
+According to his autobiography, as the English article reports, his father Fredunbeg was a Georgian born in Tbilisi who was enslaved as a boy during the conflicts with the Qajar dynasty and gifted by the Qajar rulers to the Talpur emirs of Sindh at the age of ten; the Urdu article adds that he was sold to Mirza Khusro Beg, who brought him to Sindh, freed and educated him, and married him to his daughter. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
 
-Setelah jatuhnya pemerintahan Talpur dan berdirinya pemerintahan Inggris di Sindh, keluarga ini menetap di pinggiran Hyderabad, tempat Mirza Qaleech lahir pada tahun 1853. {cite:wikipedia-mirza-kalich-beg-ur}
+After the Talpur rule fell and the British took Sindh, the family settled in the outskirts of Hyderabad, where Mirza Kalich was born in 1853. {cite:wikipedia-mirza-kalich-beg-ur}
 
-Mengenai tanggal lahirnya, ada perselisihan bahwa artikel Sindhi mengutip dari otobiografinya: ia sendiri mencatat tanggal kelahirannya pada 4 Muharram 1270 H, yang sesuai dengan 7 Oktober 1853 M, dan juga mengutip narasi yang menempatkannya sebagai 7 Oktober 1850; artikel bahasa Inggris dan Urdu serta Wikidata bertanggal 4 Oktober 1853, yang merupakan tindak lanjut dari museum. {cite:wikipedia-mirza-kalich-beg-sd} {cite:wikipedia-mirza-kalich-beg-en} {cite:wikidata-mirza-kalich-beg}
+His birth date carries a documented puzzle: the Sindhi article quotes his autobiography dating his own birth to 4 Muharram 1270 AH, which converts to 7 October 1853, and also records a variant of 7 October 1850; the English and Urdu articles and Wikidata give 4 October 1853, which this record follows. {cite:wikipedia-mirza-kalich-beg-sd} {cite:wikipedia-mirza-kalich-beg-en} {cite:wikidata-mirza-kalich-beg}
 
-## Pendidikan dan Pelayanan
-Ia menerima pendidikan awalnya di Maktab (Sekolah Al-Qur'an), kemudian mendaftar di Government High School di Hyderabad, dan kemudian di Elphinstone College di Bombay. {cite:wikipedia-mirza-kalich-beg-ur}
+The family's Georgian background is the subject of the 2005 book A Georgian Saga: From the Caucasus to the Indus by his descendant Meherafroze Mirza Habib, vice-president of the All Pakistan Women's Association. {cite:wikipedia-mirza-kalich-beg-en}
 
-Ia kembali ke Sindh, lulus ujian yudisial, dan diangkat sebagai Mukhtarkara (pejabat yudisial) di Shakarpur, di mana ia naik pangkat hingga pensiun pada tahun 1910 dengan pangkat Wakil Kolektor setelah tiga puluh tahun bertugas di Kerajaan Inggris. {cite:wikipedia-mirza-kalich-beg-ur}
+## Education and service
+He received his early education at a maktab, then attended Government High School, Hyderabad, and Elphinstone College, Bombay. {cite:wikipedia-mirza-kalich-beg-ur}
 
-## Karya
-Artikel berbahasa Inggris menyebutkan bahwa ia menulis 457 buku dalam 43 ilmu pengetahuan, "termasuk kimia, fisika, biologi, zoologi, botani, sastra Sindhi, dan antropologi," dalam delapan bahasa termasuk Sindhi, Persia, Arab, dan Inggris, serta fasih dalam 25 bahasa. {cite:wikipedia-mirza-kalich-beg-en}
+Returning to Sindh, he passed the judicial examination and was posted as a mukhtarkar at Shikarpur; he rose through the service and retired in 1910 as a deputy collector after thirty years under the British Raj. {cite:wikipedia-mirza-kalich-beg-ur}
 
-Artikel berbahasa Urdu menambahkan bahwa delapan bahasa dalam bukunya adalah Arab, Balochi, Inggris, Persia, Sindhi, Saraiki, Turki, dan Urdu, serta mencakup sejarah, Latifiyat (studi tentang Shah Abdul Latif), puisi, sastra anak-anak, kritik, ilmu pengetahuan, dan lainnya. {cite:wikipedia-mirza-kalich-beg-ur}
+## Works
+The English article counts 457 books in 43 disciplines "including chemistry, physics, biology, zoology, plant sciences, Sindhi literature and anthropology", in eight languages including Sindhi, Persian, Arabic and English, and says he knew 25 languages. {cite:wikipedia-mirza-kalich-beg-en}
 
-Di antara karya-karya terkenalnya:
+The Urdu article names the eight languages as Arabic, Balochi, English, Persian, Sindhi, Saraiki, Turkish and Urdu, and the fields as history, Latif studies, poetry, children's literature, criticism and science, among many others. {cite:wikipedia-mirza-kalich-beg-ur}
 
-- **Zeenat**, novel Sindhi pertama, dan **Khurshid** adalah salah satu drama Sindhi paling awal. {cite:wikipedia-mirza-kalich-beg-ur}
-- Terjemahan **Chaj Nama**, Sejarah Persia Kuno tentang Penaklukan Sindh, dari bahasa Persia ke bahasa Inggris, dan ia adalah yang pertama menerjemahkannya. {cite:wikipedia-mirza-kalich-beg-ur}
-- Studinya tentang **Shah Abdul Latif Al-Bahtai**: biografinya, komentar atas puisinya, dan 'Lughat Latifi'. Artikel berbahasa Urdu menganggap karya-karyanya tentang Shah Abdul Latif sebagai salah satu kontribusi terbesarnya bagi sastra Sindhi dan awal kritik sastra di dalamnya. Ia juga menerjemahkan banyak drama Shakespeare ke dalam bahasa Sindhi. {cite:wikipedia-mirza-kalich-beg-ur}
-- **Sao Pen Caro Penu** ("Daun Hijau atau Daun Hitam"), biografinya. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-sd}
-- **Alamat al-Quran**, **Maqalat al-Hikmah**, **Dalaram**, **Diwan Qleij**, **Tuhfat al-Nisa** (biografi 36 wanita terkenal dari Arab, non-Arab, India, dan Sindh), serta banyak buku anak-anak. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
+Among his best-known works:
 
-## Kepercayaan dan Rasa Memiliki
-Tidak ada sumber yang digunakan yang menyebutkan aliran pemikiran yurisprudensialnya, dan Wikidata sama sekali tidak mencatat agamanya; karena menjadi penulis tentang topik Islam—seperti 'Tanda-tanda Al-Quran' dan biografi Shah Abdul Latif—bukanlah kesaksian sektarian, juga agamanya tidak berasal dari asal keluarganya, sehingga keyakinannya tetap tidak diklasifikasikan dalam catatan museum. {cite:wikidata-mirza-kalich-beg} {cite:wikipedia-mirza-kalich-beg-en}
+- **Zeenat**, the first Sindhi novel, and **Khurshid**, among the earliest Sindhi plays. {cite:wikipedia-mirza-kalich-beg-ur}
+- The **Chach Nama**, the old Persian history of the conquest of Sindh, which he was the first to translate from Persian into English. {cite:wikipedia-mirza-kalich-beg-ur}
+- His studies of **Shah Abdul Latif Bhittai** — the saint-poet's life, his poetry and the Lughat-i Latifi — which the Urdu article counts a major contribution to Sindhi literature and the beginning of literary criticism in Sindhi; he also rendered many of Shakespeare's plays into Sindhi. {cite:wikipedia-mirza-kalich-beg-ur}
+- **Sao Pan Karo Pano** ("Green Leaf or Black Leaf"), his autobiography. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-sd}
+- **Alamat-ul-Quran** ("Signs of the Quran"), **Maqalat-ul-Hikmat**, **Dilaram**, the **Diwan-i Qaleech**, **Tuhfat-un-Niswan** (accounts of 36 famous women of Arabia, Persia, India and Sindh), and many children's books. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}
 
-## Kematian dan Dampak
-Ia meninggal pada 3 Juli 1929 di Tandu Thoro, Hyderabad, tempat kelahirannya. {cite:wikipedia-mirza-kalich-beg-ur} {cite:wikidata-mirza-kalich-beg}
+## Belief and affiliation
+This section reports what the sources record, without a verdict from the museum.
 
-Studi tentang keluarga asal Georgia ini dikhususkan dalam buku "A Georgian Epic: From the Caucasus to the Indus" (2005) karya cucunya Mehrafroz Mirza Habib, Wakil Presiden Asosiasi Perempuan Pakistan, dan artikel berbahasa Inggris juga menyampaikannya. {cite:wikipedia-mirza-kalich-beg-en}
+None of the sources used names a school for him, and Wikidata records no religion for him at all. That he wrote on Islamic subjects — Alamat-ul-Quran, and on Shah Abdul Latif — is authorship, not a school attestation, and nothing is inferred from his family's origin either; his record therefore keeps his school unclassified. {cite:wikidata-mirza-kalich-beg} {cite:wikipedia-mirza-kalich-beg-en}
 
-## Referensi
-- Artikel Wikipedia bahasa Inggris "Mirza Qaleech Baig" (ulasan 1379403577); artikel Wikipedia Urdu (ulasan 10058517); artikel Wikipedia Sindhi (ulasan 373133); elemen Wikidata Q6874881 (ditemukan melalui pencarian nama di antarmuka Wikidata dan diverifikasi dengan mencocokkan manusia serta tanggal lahir dan kematian, karena tidak terkait dengan artikel bahasa Inggris sebagai fitur halaman).
-- Pada tanggal kelahirannya: 4 Oktober 1853 (tanggal biasa), dibandingkan dengan 7 Oktober 1853, menurut tanggal Hijriyah yang dicatat sendiri (4 Muharram 1270 H) dan narasi 7 Oktober 1850, keduanya dalam rantai transmisi (artikel dokumenter).
+## Death
+He died on 3 July 1929 at Tando Thoro, Hyderabad — the place of his birth. {cite:wikipedia-mirza-kalich-beg-ur} {cite:wikidata-mirza-kalich-beg}
+
+## References
+- English Wikipedia article "Mirza Qaleech Baig" (revision 1379403577); Urdu Wikipedia article (revision 10058517); Sindhi Wikipedia article (revision 373133); Wikidata item Q6874881 (found by name search in the Wikidata API and verified by instance-of-human and matching birth and death dates, since it is not linked from the English article's page properties).
+- On his birth: 4 October 1853 (followed) against 7 October 1853 by conversion of his own Hijri dating (4 Muharram 1270 AH) and a 7 October 1850 variant, both in the Sindhi article.

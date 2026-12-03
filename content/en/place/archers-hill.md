@@ -2,16 +2,12 @@
 id: place/archers-hill
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/archers-hill.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Gunung Al-Rimah adalah sebuah bukit yang terletak di tenggara perkemahan Muslim di Uhud. Nabi menugaskan lima puluh pemanah untuk melindunginya di bawah pimpinan Abdullah ibn Jubayr al-Ansari guna mencegah para penunggang kuda politeis mengepung. {cite:mubarakpuri-raheeq p. 255}
+## Summary
+Jabal al-Rumat (Archers' Hill) is a hill southeast of the Muslim camp at Uhud, where the Prophet stationed fifty archers under Abd Allah ibn Jubayr al-Ansari to prevent the Meccan cavalry from outflanking the army. {cite:mubarakpuri-raheeq p. 255}
 
 ## Details
-Sebelum Pertempuran Uhud, Nabi menempatkan satu peleton pemanah terampil yang terdiri dari lima puluh pejuang di sebuah gunung yang terletak di tepi utara Wadi Qana, yang kemudian dikenal sebagai Jabal al-Rimah, sekitar seratus lima puluh meter tenggara dari kamp Muslim, dan menyerahkan komando kepada Abdullah ibn Jubayr ibn al-Nu'man al-Ansari. {cite:mubarakpuri-raheeq p. 255}
+Before the battle of Uhud, the Prophet posted a company of skilled archers, fifty men strong, on a hill on the northern bank of Wadi Qanat — later known as Jabal al-Rumat — southeast of the Muslim camp, some hundred and fifty metres from the army's position, under the command of Abd Allah ibn Jubayr ibn al-Nu'man al-Ansari. {cite:mubarakpuri-raheeq p. 255}
 
-Misi mereka adalah menjaga sayap dari pengepungan kuda Quraisy, dan Nabi memerintahkan mereka untuk mempersembahkan kuda dengan bangsawan agar para musyrik tidak datang dari belakang Muslim, baik mereka berada dalam lingkaran maupun melawan mereka. Peleton ini memainkan perannya di awal pertempuran, membanjiri kavaleri hingga serangan mereka gagal. Sebagian besar dari mereka kemudian meninggalkan gunung pada hari kemenangan dibalikkan, mengira pertempuran telah berakhir, sehingga para penunggang kuda Khalid ibn al-Walid mulai menyerbu dari belakang. {cite:mubarakpuri-raheeq}
-
-## In the Encyclopedia of Islamic Content
-Kartu 'Aynayn' mengidentifikasinya sebagai sebuah gunung kecil dekat Gunung Uhud di utara Masjid Nabi, sekitar dua puluh meter tingginya. Kartu ini juga disebut Gunung Pemanah sesuai dengan sahabat yang disarankan Nabi untuk tetap di puncak. Pertempuran Uhud terjadi pada tahun ketiga setelah Hijrah, dan dinyatakan bahwa hukum pada waktu itu adalah mengunjungi makam para syuhada Uhud tanpa melakukan ibadah haji. {cite:islamenc 103/5372}
+Their task was to guard the flank against the Quraysh cavalry's turning movement: the Prophet ordered them to keep the horses off with arrows so that the idolaters could not come upon the Muslims from behind, whether the day went for them or against them. They did their work at first, repelling the cavalry with arrows, but when the battle seemed won most of them left the hill, and Khalid ibn al-Walid's horsemen swept over it and fell on the Muslims from behind. {cite:mubarakpuri-raheeq}

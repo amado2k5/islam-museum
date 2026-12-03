@@ -2,20 +2,20 @@
 id: person/zirr-ibn-hubaysh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/zirr-ibn-hubaysh.md}
+translators:
+- "Devin (SWE-2 Medium)"
 ---
 
-## Ringkasan
-Zur ibn Habish al-Asadi, Abu Maryam, seorang Kufan Tabi'i dari Banu Ghadira, menceritakan dari Umar dan Ali, dan orang-orang Kufa menceritakan darinya. Ia meninggal di sana pada tahun delapan puluh dua pada usia seratus dua puluh dua. Ia termasuk di antara orang-orang yang paling menonjol {cite:thiqat-ibn-hibban p.275}.
+## Summary
+Zirr ibn Hubaysh al-Asadi, Abu Maryam, a Kufan Successor of Banu Ghadira; he transmitted from Umar and Ali and the people of Kufa transmitted from him; he died there in 82 AH aged one hundred and twenty-two, and was among the most eloquent Arabs {cite:thiqat-ibn-hibban p.275}.
 
-## Biografinya dalam Thiqat Ibn Hibban
-Ibn Hibban berkata dalam Al-Thiqat: Zar ibn Hubaysh al-Asadi berasal dari Kufa, dari Banu Ghadira, kunya-nya adalah Abu Maryam, dan juga disebut Abu Muttarif. Cerita ini diceritakan dari Umar dan Ali, yang diceritakan oleh orang-orang Kufa. Ia meninggal di sana pada tahun delapan puluh dua sebelum tengkorak, pada usia seratus dua puluh dua. Ia termasuk orang paling fasih, dan Abdullah ibn Mas'ud sering menanyakannya tentang bahasa Arab {cite:thiqat-ibn-hibban p.275}.
+## His entry in Ibn Hibban's al-Thiqat
+Ibn Hibban writes in al-Thiqat: Zirr ibn Hubaysh al-Asadi of the people of Kufa, of Banu Ghadira, his kunya Abu Maryam — it is also said Abu Mutarrif — transmits from Umar and Ali; the Kufans transmitted from him; he died there in year eighty-two before the Jamajim, aged one hundred and twenty-two; he was among the most eloquent of the Arabs, and Abdallah ibn Mas'ud used to ask him about Arabic {cite:thiqat-ibn-hibban p.275}.
 
-## Untuk pengunjung muda
-Zarr ibn Hubaysh adalah seorang ulama Kufan dari Tabi'un yang hidup lebih dari seratus dua puluh tahun. Ibn Mas'ud sendiri sering menanyakan tentang bahasa Arab kepadanya karena ia termasuk orang yang paling menonjol.
+## For younger visitors
+Zirr ibn Hubaysh was a Kufan scholar of the Successors who lived past a hundred and twenty; Ibn Mas'ud himself used to consult him on the Arabic language because he was among its most eloquent speakers.
 
-## Catatan untuk Peneliti
-- Biografinya dalam Thiqat Ibn Hibban, Volume Empat edisi Hyderabad (Survei Bibliotheca Alexandrina BBib-07682, hlm. 275 = dicetak 269).
-- Kematiannya dalam teks: 82 AH (sebelum tengkorak); pada waktu itu, ia berusia seratus dua puluh dua menurut narasi yang dapat dipercaya.
-- "Man A'bar al-Nas" membaca survei ini; di pinggir edisi, terdapat referensi pada Tahdhib karya Ibn Hajar dan Tabaqat karya Ibn Sa'd.
+## Notes for researchers
+- Al-Thiqat of Ibn Hibban, part 4 of the Hyderabad print (Bibliotheca Alexandrina scan BBib-07682, scan p. 275 = printed p. 269).
+- Death in the text: 82 AH "before the Jamajim"; his age then one hundred and twenty-two on al-Thiqat's report.
+- "Among the most eloquent" is the scan's reading; the edition's apparatus refers to Ibn Hajar's Tahdhib and Ibn Sa'd's Tabaqat.

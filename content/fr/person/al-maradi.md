@@ -2,16 +2,10 @@
 id: person/al-maradi
 lang: fr
 source_lang: en
-translation_of: ar@d08b7ebbda70a26a4d6d7bfd9fbaa71cc0e2eecd
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-01
-  source: content/en/person/al-maradi.md and localized fields from data/person/al-maradi.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-maradi.md}
 ---
-## Présentation
-Muhammad Khalil ibn Ali ibn Muhammad ibn Muhammad Murad al-Husseini, Abu al-Fadl, connu sous le nom d'al-Muradi, était l'historien, mufti de Damas et maréchal de son ashraf, d'origine boukharan. Né et élevé à Damas, il a occupé le bureau de fatwa Hanafi de 1192 de l’hégire et la niqaba de l'ashraf de 1200 de l’hégire ; événements en 1205 de l’hégire forcé son déménagement à Alep, où il est mort en 1206 de l’hégire (1791 de notre ère). {cite:al-aalam v.6 p.117}
+## Résumé
+Muhammad Khalil ibn Ali ibn Muhammad ibn Muhammad Murad al-Husayni, Abu al-Fadl, connu sous le nom d'al-Muradi : historien, Mufti al-Sham et noble en chef, descendait de Boukhari. Il est né et a grandi à Damas, occupa la fonction de fatwa hanafite en 1192 H et d'un conseil noble en 1200 H. En 1205 H, il occupa un poste qui nécessitait son voyage à Alep, où il mourut en 1206 H (1791 AD). {cite:al-aalam v.6 p.117}
 
-Son livre le plus connu est Silk al-Durar fi A'yan al-Qarn al-Thani 'Ashar en quatre parties ; il a également écrit 'Arf al-Bisham sur ceux qui tenaient la fatwa de Damas depuis l'époque du sultan Selim, Matma al-Wajid sur son père, Ithaf al-Akhlaf bi-Awsaf al-Aslaf et Tuhfat al-Dahr. {cite:al-aalam v.6 p.117}
+Son célèbre livre est « Silk al-Durar fi A'yan al-Qarn al-Twelf » en quatre volumes. Il a également écrit « Arif al-Basham fi Man Wali al-Fatwa Dimashq al-Sham », depuis l'époque du sultan Selim ; « Mutmah al-Wajid fi Tarjamat al-Walid », écrit par son père ; « Ithaf al-Akhlaf bi Awsaf al-Sullaf » et « Tuhfat al-Dahr ». {cite:al-aalam v.6 p.117}

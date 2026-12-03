@@ -2,71 +2,70 @@
 id: person/hamza-yusuf
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamza-yusuf.md}
+translators: []
 ---
-## Ringkasan
-Hamza Youssef (lahir dengan nama Mark Hanson pada tahun 1958) adalah seorang ulama Muslim Amerika yang digambarkan dalam artikel bahasa Inggris sebagai pelopor "New Islamic Traditionalism" yang menyebarkan ilmu Islam dan kurikulum pendidikan klasik ke seluruh dunia. {cite:wikipedia-hamza-yusuf-en}
+## Summary
+Hamza Yusuf (born Mark Hanson, 1958) is an American Islamic scholar, described by the English article as a pioneer of Islamic neo-traditionalism who has promoted the Islamic sciences and classical teaching methods throughout the world. {cite:wikipedia-hamza-yusuf-en}
 
-Ia berpartisipasi dalam pendirian Zaytuna Institute di Berkeley, California pada tahun 1996, yang pada tahun 2010 membuka perguruan tinggi bernama Zaytuna College, perguruan tinggi seni liberal Muslim terakreditasi pertama di Amerika Serikat, dan namanya masuk dalam lima puluh besar dalam daftar '500 Muslim Paling Berpengaruh.' {cite:wikipedia-hamza-yusuf-en}
+He co-founded the Zaytuna Institute in Berkeley, California in 1996, which opened in 2010 as Zaytuna College, the first accredited Muslim liberal arts college in the United States, and he is listed in the top fifty of The 500 Most Influential Muslims. {cite:wikipedia-hamza-yusuf-en}
 
-Surat kabar The Guardian menyebutnya "mungkin ulama Islam paling berpengaruh di Barat," dan majalah The New Yorker "mungkin ulama Islam paling berpengaruh di dunia Barat," seperti yang disebutkan dalam artikel tersebut. {cite:wikipedia-hamza-yusuf-en}
+The Guardian has called him "arguably the West's most influential Islamic scholar", and The New Yorker "perhaps the most influential Islamic scholar in the Western world", as the article's references record. {cite:wikipedia-hamza-yusuf-en}
 
-## Kehidupan Awal dan Islam
-Ia lahir dengan nama Mark Hanson pada tahun 1958 di Walla Walla, Washington, dari seorang akademisi yang bekerja di Whitman College, dan ia tumbuh besar di California Utara; ayahnya adalah seorang Katolik keturunan Irlandia, dan ibunya—setengah Yunani dan setengah Irlandia—beragama Ortodoks Yunani. Ia dibesarkan dari pihak ibu dan belajar di sekolah persiapan di pantai Timur dan Barat. {cite:wikipedia-hamza-yusuf-en}
+## Early life and conversion
+He was born as Mark Hanson in 1958 in Walla Walla, Washington, to two academics working at Whitman College, and was raised in northern California; his father was a Catholic of Irish descent, his mother — half Greek, half Irish — was Greek Orthodox, and he was raised in his mother's faith and educated at preparatory schools on both coasts. {cite:wikipedia-hamza-yusuf-en}
 
-Sumber berbeda dalam tahun kelahirannya: artikel berbahasa Inggris dan Wikidata menyebutkan 1958, artikel Arab menyebutkan 1 Januari 1960; catatan ini diadopsi sebagai 1958 dan catatan ketidaksepakatan. {cite:wikipedia-hamza-yusuf-en} {cite:wikidata-hamza-yusuf} {cite:wikipedia-hamza-yusuf-ar}
+The sources conflict on his birth year: the English article and Wikidata give 1958, while the Arabic article gives 1 January 1960; this record follows 1958 and records the variant. {cite:wikipedia-hamza-yusuf-en} {cite:wikidata-hamza-yusuf} {cite:wikipedia-hamza-yusuf-ar}
 
-Pada tahun 1977, setelah mengalami pengalaman nyaris meninggal dalam kecelakaan mobil dan setelah membaca Al-Quran, ia memeluk Islam — artikel berbahasa Arab menempatkan Islamnya di Santa Barbara, California, pada usia delapan belas tahun, setelah bertemu Muslim kulit hitam Amerika mendorongnya untuk mengeksplorasi agama tersebut — menggambarkan konsep bersama antara Kristen dan Islam serta menyebut Islamnya "lengkap." {cite:wikipedia-hamza-yusuf-en} {cite:wikipedia-hamza-yusuf-ar}
+In 1977, after a near-death experience in a car accident and reading the Qur'an, he converted to Islam — the Arabic article places the conversion at Santa Barbara, California, at the age of eighteen, after encounters with Black American Muslims had set him searching — and he has described concepts present in both Christianity and Islam and called the conversion a "fulfilment". {cite:wikipedia-hamza-yusuf-en} {cite:wikipedia-hamza-yusuf-ar}
 
-## Satu Dekade Studi di Dunia Islam
-Ia mengagumi sepasang muda Saudi yang mengikuti Abdul Qadir al-Sufi, seorang mualaf Skotlandia yang memeluk Islam dan pemimpin tatanan Darqawiya serta gerakan Almoravid, sehingga ia pindah ke Norwich, Inggris, untuk belajar langsung di bawah bimbingannya. {cite:wikipedia-hamza-yusuf-en}
+## A decade of study in the Muslim world
+Impressed by a young Saudi couple who were followers of Abdalqadir as-Sufi, the Scottish convert who led the Darqawa Sufi order and the Murabitun movement, he moved to Norwich, England, to study directly under as-Sufi. {cite:wikipedia-hamza-yusuf-en}
 
-Pada tahun 1979, ia pindah ke Al Ain di Uni Emirat Arab, di mana ia menghabiskan empat tahun mempelajari ilmu Islam di Institute of Islamic Studies di Universitas UEA, sebagian besar secara privat bersama para cendekiawan; ia menguasai bahasa Arab dan mempelajari Tajweed, retorika, puisi, yurisprudensi Maliki, dan kredo, di antara ilmu klasik lainnya. {cite:wikipedia-hamza-yusuf-en}
+In 1979 he moved to Al Ain in the United Arab Emirates, where he spent four years studying the sharia sciences at the Islamic Studies Institute of the United Arab Emirates University, mostly one-to-one with scholars; he became fluent in Arabic and learned Qur'anic recitation, rhetoric, poetry, Maliki jurisprudence and theology, among other classical disciplines. {cite:wikipedia-hamza-yusuf-en}
 
-Pada tahun 1984, ia secara resmi memisahkan diri dari ajaran Sufi dan menempuh jalur intelektual berbeda yang dipengaruhi oleh ulama Mauritania yang tinggal di UEA; kemudian ia belajar di Aljazair, Maroko, Spanyol, dan Mauritania, di mana ia menjalin hubungan ilmiah terkuat dengan Sidi Mohamed Ould Fahfou Al-Masoumi, yang dikenal sebagai Al-Murabit Al-Hajj. {cite:wikipedia-hamza-yusuf-en}
+In 1984 he formally disassociated himself from as-Sufi's teachings and moved in a different intellectual direction under the influence of Mauritanian scholars resident in the Emirates; he then studied in Algeria and Morocco, as well as Spain and Mauritania, where he formed his most lasting scholarly relationship, with Sidi Muhammad Ould Fahfu al-Massumi, known as Murabit al-Hajj. {cite:wikipedia-hamza-yusuf-en}
 
-Artikel berbahasa Arab tersebut menyebutkan guru-gurunya dari Mauritania di Emirat—termasuk Sheikh Bayh bin Al-Salik, kepala pengadilan Syariah, yang ia sebut sebagai Sheikh sejatinya sebelum Mauritania—dan menyebutkan hubungannya kemudian dengan Abdullah bin Bayyah, serta bahwa ia memperoleh lisensi di beberapa cabang ilmu Islam dari para ulama di berbagai negara. {cite:wikipedia-hamza-yusuf-ar}
+The Arabic article names his Mauritanian teachers in the Emirates — among them Shaykh Baya bin Salik, head of the sharia courts, whom it calls his true teacher before Mauritania — and records his later companionship of Abdallah bin Bayyah, and that he received ijazahs in several branches of the Islamic sciences from scholars of several countries. {cite:wikipedia-hamza-yusuf-ar}
 
-## zaitun
-Ia mendirikan Zaytuna Institute di Berkeley bersama Zaid Shaker dan Hatim Bazian pada tahun 1996, yang didedikasikan untuk menghidupkan kembali metode studi tradisional dan ilmu Islam. {cite:wikipedia-hamza-yusuf-en}
+## Zaytuna
+With Zaid Shakir and Hatem Bazian he founded the Zaytuna Institute in Berkeley in 1996, dedicated to the revival of traditional study methods and the sciences of Islam. {cite:wikipedia-hamza-yusuf-en}
 
-Pada musim gugur 2010, kampus ini dibuka sebagai Al-Zaytuna College, sebuah perguruan tinggi seni liberal Muslim empat tahun—yang pertama di Amerika Serikat—menggabungkan seni liberal klasik, trilogi, dan kuatrain dengan pelatihan ketat dalam ilmu Islam tradisional, dengan tujuan "meluluskan pemimpin profesional, intelektual, dan spiritual yang berkomitmen secara etis." Kampus ini menjadi kampus Muslim pertama di Amerika Serikat yang diakreditasi oleh Association of Western Schools and Colleges. {cite:wikipedia-hamza-yusuf-en}
+In the fall of 2010 it opened its doors as Zaytuna College, a four-year Muslim liberal arts college — the first of its kind in the United States — combining the classical liberal arts of the trivium and quadrivium with rigorous training in the traditional Islamic disciplines, aiming to "educate and prepare morally committed professional, intellectual, and spiritual leaders"; it became the first accredited Muslim campus in the United States on approval by the Western Association of Schools and Colleges. {cite:wikipedia-hamza-yusuf-en}
 
-Ia adalah penasihat Center for Islamic Studies di Higher Theological Studies Union di Berkeley dan Program Studi Islam di Universitas Stanford. Artikel berbahasa Arab menambahkan bahwa ia pernah memberikan kuliah sejarah di Universitas Al-Qarawiyyin di Fez. {cite:wikipedia-hamza-yusuf-en} {cite:wikipedia-hamza-yusuf-ar}
+He is an adviser to the Center for Islamic Studies at the Graduate Theological Union in Berkeley and to the Islamic Studies programme at Stanford University, and the Arabic article adds that he has lectured in history at the University of al-Qarawiyyin in Fez. {cite:wikipedia-hamza-yusuf-en} {cite:wikipedia-hamza-yusuf-ar}
 
-## Pendidikan selanjutnya
-Selain pelatihan tradisionalnya, ia meraih gelar asisten perawat dari Imperial Valley College dan gelar sarjana studi agama dari San Jose State University. {cite:wikipedia-hamza-yusuf-en}
+## Further education
+Alongside his traditional training he earned an associate degree in nursing from Imperial Valley College and a bachelor's degree in religious studies from San José State University. {cite:wikipedia-hamza-yusuf-en}
 
-Pada tahun 2020, ia menyelesaikan gelar doktor di Union of Advanced Theological Studies; tesisnya, "Tradisi Islam Normatif di Afrika Utara dan Barat," merupakan studi kasus tentang transfer otoritas ilmiah dalam "Al-Murshid al-Mu'in" karya Ibn Ashir, teks Maliki terkenal tentang ibadah. {cite:wikipedia-hamza-yusuf-en}
+In 2020 he completed his PhD at the Graduate Theological Union; his dissertation, "The Normative Islamic Tradition in North and West Africa", is a case study of the transmission of authority in Ibn Ashir's Al-Murshid al-Mu'in, the classic Maliki manual of worship. {cite:wikipedia-hamza-yusuf-en}
 
-## Posisi dan Peran Umum
-Bagian ini menyajikan posisi yang dikaitkan dengannya dalam sumber, bukan sebagai penilaian dari museum.
+## Positions and public roles
+This section reports positions as the sources attribute them; it is not a verdict by the museum.
 
-Ia adalah Wakil Presiden Global Center for Guidance and Renewal dan Forum for Promoting Peace in Muslim Communities, yang bermukim di UEA, dipimpin oleh Abdullah bin Bayyah. Forum tersebut memicu kontroversi luas, seperti yang dicatat artikel tersebut, karena hubungan eratnya dengan pemerintah UEA, dukungan terhadap pemimpin otoriter sejak Arab Spring, dan mendukung Abraham Accords. Dalam pidatonya tahun 2023 di konferensi RIS di Toronto, Youssef membantah bahwa pernyataan forum mencerminkan pandangan pribadinya, mengatakan ia "tidak pernah mendukung normalisasi." {cite:wikipedia-hamza-yusuf-en}
+He serves as vice-president of the Global Center for Guidance and Renewal and of the United Arab Emirates-based Forum for Promoting Peace in Muslim Societies, both presided over by Abdallah bin Bayyah; the Forum has attracted wide controversy, the article records, for its close ties to the UAE government, its support for authoritarian leaders since the Arab Spring and its support for the Abraham Accords, and Yusuf denied in his 2023 address at Toronto's RIS conference that the Forum's statements reflect his personal opinions and that he has "never been in favour of normalization". {cite:wikipedia-hamza-yusuf-en}
 
-Ia mengutuk serangan 11 September sebagai "tindakan pembunuhan massal, secara sederhana," dan mengatakan bahwa "Islam dibajak"; "di pesawat itu, korban tak bersalah"; ia adalah salah satu penandatangan pesan "Common Word" dan surat terbuka kepada pemimpin ISIS Abu Bakr al-Baghdadi, yang membantah prinsip-prinsip organisasi tersebut. {cite:wikipedia-hamza-yusuf-en}
+He condemned the 9/11 attacks as "an act of mass murder, pure and simple", and said that "Islam was hijacked ... on that plane as an innocent victim"; he is a signatory of A Common Word Between Us and You and of the open letter to the ISIS leader Abu Bakr al-Baghdadi refuting that organisation's principles. {cite:wikipedia-hamza-yusuf-en}
 
-Dalam wawancara tahun 2011, ia berargumen bahwa monarki konstitusional lebih kuat daripada demokrasi, berargumen bahwa raja, yang kini penuh, tidak korup seperti orang kaya. {cite:wikipedia-hamza-yusuf-en}
+In a 2011 interview he argued that constitutional monarchy is a stronger form of governance than democracy, on the ground that a king, already satiated, is incorruptible in a way the wealthy are not. {cite:wikipedia-hamza-yusuf-en}
 
-Pernyataannya pada tahun 2019 tentang revolusi Suriah — "Jika Anda menghina seorang penguasa, Tuhan akan menghina Anda" — dibaca oleh sebagian orang sebagai dukungan terhadap rezim Suriah, menafsirkan penolakannya; komentarnya pada Desember 2016 tentang gerakan "Black Lives Matter", di mana ia menggambarkan Amerika Serikat sebagai "salah satu masyarakat paling tidak rasis di dunia dalam hal hukumnya" dan mengutip statistik pembunuhan, memicu kritik luas yang ditanggapi Zaid Shaker dengan mengatakan, "Tidak ada satu pun tulang rasis dalam tubuh Sheikh Hamza." {cite:wikipedia-hamza-yusuf-en}
+His 2019 remarks on the Syrian revolution — "if you humiliate a ruler, God will humiliate you" — were read by some as support for the Syrian regime, an interpretation he rejected; and his December 2016 comments on Black Lives Matter, in which he called the United States "one of the least racist societies in the world" in its laws and cited homicide statistics, drew wide criticism, which Zaid Shakir answered by writing that there is "not a racist bone in Shaykh Hamza's body". {cite:wikipedia-hamza-yusuf-en}
 
-Royal Center for Islamic Strategic Studies di Yordania menempatkannya di peringkat ketiga puluh enam dalam daftar lima ratus Muslim paling berpengaruh di dunia. Edisi 2016 dari daftar tersebut, yang diawasi oleh John Esposito dan Ibrahim Kallen, menggambarkannya sebagai "salah satu ulama Islam paling terkemuka di luar dunia Islam," dan jurnalis Graeme Wood menobatkannya sebagai salah satu dari dua ulama Muslim paling terkemuka di Amerika Serikat. {cite:wikipedia-hamza-yusuf-en}
+Jordan's Royal Islamic Strategic Studies Centre places him 36th in its list of the 500 most influential Muslims in the world, and its 2016 edition, edited by John Esposito and Ibrahim Kalin, described him as "one of the foremost authorities on Islam outside of the Muslim world"; the journalist Graeme Wood has called him one of the two most prominent Muslim scholars in the United States. {cite:wikipedia-hamza-yusuf-en}
 
-## Iman dan rasa memiliki
-Bagian ini menyajikan apa yang disebutkan sumber tentang Iman Hamza Youssef, tanpa penilaian dari museum.
+## Belief and affiliation
+This section reports what the sources record of Yusuf's belief, without a verdict from the museum.
 
-Dua sumber independen menyebut aliran pemikirannya. Kotak informasi artikel berbahasa Inggris menyebutkan sektenya sebagai 'Sunni,' yurisprudensinya 'Maliki,' dan kepercayaannya 'Ash'ari.' {cite:wikipedia-hamza-yusuf-en}
+Two independent sources name his school. The English article's infobox gives his denomination as Sunni, his jurisprudence as Maliki and his creed as Ash'ari. {cite:wikipedia-hamza-yusuf-en}
 
-Artikel berbahasa Arab menyatakan bahwa "ajaran Sunni adalah moderat dalam pendekatan yurisprudensi Maliki." {cite:wikipedia-hamza-yusuf-ar}
+The Arabic article states in terms that he is "Sunni in creed, moderate in approach, Maliki in jurisprudence". {cite:wikipedia-hamza-yusuf-ar}
 
-Oleh karena itu, klausa "Sunni-Maliki" terbukti sah, dan penyebutan kredo Ash'ari—yang dinamai salah satu sumber—di sini tidak digabungkan nilainya; kontrak studi hukum Maliki-nya, dari 'Ain hingga Mauritania, dan gelar doktoralnya dalam teks Maliki, adalah komposisi yang menjadi dasar kedua sertifikat tersebut, sementara Wikidata hanya menyebut Islam secara umum. {cite:wikipedia-hamza-yusuf-en} {cite:wikidata-hamza-yusuf}
+The record accordingly enters sunni-maliki as documented, with the Ash'ari creed — named by one of the two sources — stated here rather than compounded into the value; his decade of Maliki study, from Al Ain to Mauritania and a doctorate on a Maliki manual, is the formation behind the attestations, while Wikidata records only Islam in general. {cite:wikipedia-hamza-yusuf-en} {cite:wikidata-hamza-yusuf}
 
 ## Personal life
-Artikel berbahasa Arab menyebutkan bahwa ia sudah menikah, memiliki lima anak, dan tinggal di California Utara; museum tidak menerbitkan detail keluarga lebih lanjut. {cite:wikipedia-hamza-yusuf-ar}
+The Arabic article records that he is married with five children and lives in northern California; the museum publishes no further family detail. {cite:wikipedia-hamza-yusuf-ar}
 
-Kuliah dan terjemahannya banyak disiarkan di media Arab dan Inggris; artikel berbahasa Arab menyebutkan bahwa ia membawakan program 'Rihla' di MBC Arab Saudi selama tiga musim dan merupakan pencipta program 'Yalla Shabab'. {cite:wikipedia-hamza-yusuf-ar}
+His lectures and translations circulate widely in Arabic and English media alike; the Arabic article notes his three seasons presenting the programme Rihla on Saudi MBC and his originating the programme idea of Yalla Shabab. {cite:wikipedia-hamza-yusuf-ar}
 
-## Referensi
-- Artikel Wikipedia bahasa Inggris «Hamza Yusuf» (revisi 1381160783); artikel Wikipedia Arab «Hamza Yousuf» (revisi 75821250); artikel Wikipedia Urdu «Hamza Yusuf» (revisi 6646651); elemen Wikidata Q723308.
-- Sengketa tercatat yang belum terselesaikan: Tahun kelahirannya adalah 1958 menurut artikel bahasa Inggris dan Wikidata, tetapi artikel berbahasa Arab mencatat tanggal kelahirannya pada 1 Januari 1960.
+## References
+- English Wikipedia article "Hamza Yusuf" (revision 1381160783); Arabic Wikipedia article «حمزة يوسف» (revision 75821250); Urdu Wikipedia article «حمزہ یوسف» (revision 6646651); Wikidata item Q723308.
+- Conflicts recorded, not resolved: his birth year is 1958 in the English article and Wikidata, but the Arabic article dates his birth 1 January 1960.

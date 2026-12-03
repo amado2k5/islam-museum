@@ -1,17 +1,16 @@
 ---
 id: concept/agha
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/agha.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
-## Ringkasan
-Agha adalah istilah Turki yang merujuk pada kakak laki-laki, tuan, atau kepala suku. Istilah ini menjadi gelar bagi banyak pejabat Ottoman, terutama kasim utama di istana, dan istilah Persianya kadang berarti 'kasim.'
+## Summary
+Agha is a Turkic word for an elder, a master or a chief. It became a title for many officers of the Ottoman state and for the chiefs of its palace eunuchs, and the Persian form sometimes meant "eunuch".
 
 ## Encyclopaedia of Islam account
-Dalam bahasa Turki Timur, 'Agha' berarti 'kakak laki-laki,' dan sering disebut sebagai 'Eni,' yang berarti adik laki-laki. Di kalangan Yakut, itu berarti 'ayah', di kalangan orang Kyrgyz berarti 'kakek' dan 'paman,' dan di antara Shuvaş, 'kakak perempuan.' Orang Mongol menggunakannya sebagai kehormatan, menyapa para putri keluarga kekaisaran. Dalam bahasa Turki Ottoman, istilah ini berarti 'kepala suku,' 'tuan,' 'pemilik tanah kaya,' dan 'pelayan utama di rumah,' sehingga 'Agha al-Aswaq,' yang berarti 'kepala pemasar.' {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}
+In eastern Turkic, agha meant "elder brother", often set against ini, "younger brother". In Yakut it meant "father", and in Koybal-Karaghasi "grandfather" and "uncle". Among the Mongols it was already an honorific, used for the princesses of the imperial family. In Ottoman Turkish agha meant "chief", "master", "senior" (as in the market official called the çarşı aghası) and "landowner", and it was the title of the head servant of a household. {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}
 
-Gelar ini diberikan hingga era Reformasi, dan dalam beberapa kasus setelahnya, kepada banyak pegawai pemerintah, sebagian besar memegang posisi militer atau non-klerikal, berbeda dengan 'Effendi.' Yang paling terkenal di antara mereka adalah 'Yeni Çeri Agası,' komandan Janissari, sebagian besar perwira tentara reguler, 'Azenki' atau 'Penunggang Ağalıri,' serta sebagian besar perwira layanan internal dan eksternal di istana Sultan. 'Katkhuda,' Wazir Agung, juga disebut 'Agha,' meskipun perannya administratif. Di kepala pelayan istana adalah 'Kapi Agası' (kasim putih), 'Dar al-Sa'ada Agası' atau 'Qizlar Agası' (kasim hitam). Kasim yang menjadi pelayan ibu dan putri kesultanan juga disebut 'Agha.' Oleh karena itu, kasim yang bekerja untuk karyawan dan pemilik sayap kiri disebut 'agalari' harim atau pelayan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}
+As a title, until the reform period and in some cases later, agha was given to many men in state service, mostly in military or non-secretarial posts, in contrast to efendi. The most notable were the Yeniçeri Aghasi (the Janissary commander) and most officers of the standing army, the Üzengi or Rikab aghalari, and most officers of the "Inside" and "Outside" services of the sultan's household. The kethüda of the Grand Vizier was also called agha, though his duties were administrative. The palace eunuchs were headed by the Kapı Aghası, the white eunuchs' chief, and by the Dar al-Saada Aghası or Kızlar Aghası, the black eunuchs' chief, and eunuchs attending the Valide Sultan and the princesses were also agha. Eunuchs in the service of officials and the well-to-do were thus called harem or khadim aghalari. {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}
 
-Setelah penghapusan Janissari pada tahun 1826, dan pembentukan 'Tentara Mansura' yang didirikan oleh Mahmud II, perwira buta huruf hingga pangkat 'Qaim Maqam' disebut 'Agha,' dan beberapa ulama memanggil mereka 'effendi.' Kebiasaan ini tetap ada di kalangan rakyat hingga akhir Kekaisaran Ottoman. Sebelum konstitusi, ada pangkat antara 'Yuzbashi' dan 'Bekbashi' yang disebut 'Kul Aghasi,' yang berarti komandan sayap. Dalam bahasa Persia, kata 'Agha' (atau 'Aka') kadang berarti 'kasim', seperti pada Agha Muhammad Shah, Qajar pertama. {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}
+After the Janissaries were abolished in 1826, and under Mahmud II's new Asakir-i Mansure, illiterate officers up to the rank of kaim-makam were called agha, while literate officers of the same rank were addressed as efendi. The usage remained among the people until the end of the Ottoman Empire. Before the constitution, a rank between yüzbaşı and binbaşı was called kol aghasi, "commander of a wing". In Persian, agha (also written akā) sometimes meant "eunuch", as in the case of the first Qajar, Agha Muhammad Shah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 267}

@@ -2,23 +2,23 @@
 id: person/talha-ibn-nafi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/talha-ibn-nafi.md}
+translators:
+- "Devin (SWE-2 Medium)"
 ---
 
-## Ringkasan
-Talha ibn Nafi' al-Wasiti, Abu Sufyan, yang dikenal sebagai Al-Iskaff, menetap di Mekah dan tinggal di dekatnya, di antara orang-orang kelas keempat menurut Ibn Hajar, dan ia memerintahnya sebagai 'Saduq' {cite:taqrib-al-tahdhib p.291}.
+## Summary
+Talha ibn Nafi' of Wasit, Abu Sufyan, known as al-Iskaf, who settled in Mecca; Ibn Hajar places him in the fourth layer of transmitters and grades him "trustworthy" {cite:taqrib-al-tahdhib p.291}.
 
-## Biografinya di Taqrib al-Tahdhib
-Ibn Hajar berkata dalam Al-Taqrib: Talhah ibn Nafi' al-Wasiti, Abu Sufyan al-Iskaf, menetap di Mekah: benar, sejak tahun keempat, mayoritas menceritakan darinya {cite:taqrib-al-tahdhib p.291}. Ia menceritakan dari Abu Ayyub, Jabir, dan Ibn Abbas, dan Al-A'mash, Abu Bishr, dan Ibn Ishaq menceritakan darinya. Beberapa berkata: Tidak ada bahaya baginya. Shu'bah berkata: Hadisnya dari Jabir adalah sebuah dokumen, dan Al-Bukhari menceritakannya bersama dengan yang lain {cite:taqrib-al-tahdhib p.291}.
+## His entry in Taqrib al-Tahdhib
+Ibn Hajar writes in al-Taqrib: Talha ibn Nafi' al-Wasiti, Abu Sufyan al-Iskaf, settled in Mecca — trustworthy, of the fourth layer; the major collections narrate from him {cite:taqrib-al-tahdhib p.291}. He transmitted from Abu Ayyub, Jabir and Ibn Abbas, and al-A'mash, Abu Bishr and Ibn Ishaq transmitted from him; a group said there is no harm in him, while Shu'ba said his hadith from Jabir is a written codex; al-Bukhari produced his hadith only paired with another narrator {cite:taqrib-al-tahdhib p.291}.
 
-## Diskusi para ulama hadis saat mendengarnya dari Jaber
-Ibn Hajar menceritakan dari Shu'bah dan Ibn Uyaynah bahwa riwayat Abu Sufyan dari Jabir hanyalah sebuah dokumen; yaitu, sebuah kitab yang ia ambil dan ceritakan darinya, dan Abu Khalid al-Dalani biasa berkata: Abu Sufyan hanya mendengar empat hadis dari Jabir {cite:taqrib-al-tahdhib p.291}. Dinarasikan dari Abu Sufyan bahwa ia berkata: Saya tinggal di dekat Jabir di Mekah selama enam bulan, dan ia berkata: Saya biasa menghafal, dan Sulayman al-Yashkuri biasa menulis tentang Jabir {cite:taqrib-al-tahdhib p.291}. Al-Daraqutni dan lainnya menggambarkannya sebagai penipu, menempatkannya di peringkat ketiga di antara para penipu {cite:taqrib-al-tahdhib p.291}.
+## The hadith scholars' debate over his hearing from Jabir
+Ibn Hajar reports from Shu'ba and Ibn Uyayna that Abu Sufyan's transmission from Jabir was only a codex — a written text he took and then transmitted — and that Abu Khalid al-Dalani used to say Abu Sufyan heard only four hadiths from Jabir {cite:taqrib-al-tahdhib p.291}. It is narrated that Abu Sufyan said he lived beside Jabir in Mecca for six months, and that he used to memorize while Sulayman al-Yashkuri wrote the dictations from Jabir {cite:taqrib-al-tahdhib p.291}. Al-Daraqutni and others described him with tadlis, placing him in the third rank of the mudallisin {cite:taqrib-al-tahdhib p.291}.
 
-## Untuk pengunjung muda
-Talha ibn Nafi' adalah seorang pria dari Wasit yang dikenal oleh masyarakat sebagai Abu Sufyan al-Iskaf. Ia tinggal di Mekah dan tinggal dekat sahabat Jabir ibn Abdullah selama enam bulan, sambil menceritakan darinya. Para ulama Hadis berdebat panjang lebar apakah ia mendengar langsung darinya atau mengambil buku yang berisi haditsnya.
+## For younger visitors
+Talha ibn Nafi' was a man of Wasit nicknamed Abu Sufyan the shoemaker; he lived in Mecca and sat beside the Companion Jabir ibn Abdallah for six months to take his reports, and the hadith scholars long debated whether he heard directly or used a written copy.
 
-## Catatan untuk Peneliti
-- Taqrib al-Tahdhib, biografi 3035 (Survei Koleksi Buku, hlm. 291), dan kunya disebutkan sebagai 'Abu Sufyan Talha ibn Nafi' dalam bagian kunya (hlm. 32).
-- Edisi ini memuat kutipan rinci dari surat-surat Abu Zur'ah, pengantar Al-Fath, pangkat Mudallisin, dan Kashif Al-Dhahabi.
-- Dalam survei, kota ini dikenal sebagai 'al-Iskaf,' dan buku biografi menyebutnya sebagai Abu Sufyan al-Iskaf al-Wasiti.
+## Notes for researchers
+- Taqrib al-Tahdhib, entry 3035 (Majmu'at al-kutub scan, p. 291); his kunya "Abu Sufyan Talha ibn Nafi'" also appears in the kunya section, p. 32.
+- The edition appends detailed excerpts from Abu Zur'a's Marasil, Muqaddimat al-Fath, Maratib al-mudallisin and Kashif al-Dhahabi under the entry.
+- The scan reads "al-Iskaf"; the rijal books know him as Abu Sufyan al-Iskaf al-Wasiti.

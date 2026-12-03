@@ -2,10 +2,11 @@
 id: person/muhammad-ibn-ahmad-aknasus
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-ahmad-aknasus.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Penceramah Sufi Muhammad bin Ahmad Aknasous adalah salah satu tokoh terkemuka dari tarekat Tijaniyya di wilayah Souss, Maroko. Ordo ini menyebar ke seluruh wilayah melalui usahanya. {cite:mawsuat-a3lam-ulama-adaba p.294-295}
 
-Ia lahir pada tahun 1776 M dan meninggal pada tahun 1294 H (1877 M) menurut ensiklopedia. {cite:mawsuat-a3lam-ulama-adaba p.294-295}
+## Overview
+Muhammad ibn Ahmad Aknasus, a Sufi preacher and one of the leading figures of the Tijaniyya order in the province of Sous in Morocco. The order spread through the province by his efforts. {cite:mawsuat-a3lam-ulama-adaba p.294-295}
+
+## Dates
+He was born in 1776 CE and died in 1294 AH (1877 CE), according to the encyclopaedia. {cite:mawsuat-a3lam-ulama-adaba p.294-295}

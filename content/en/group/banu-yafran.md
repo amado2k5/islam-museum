@@ -2,14 +2,13 @@
 id: group/banu-yafran
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-yafran.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Suku Ifrane berasal dari Znata, dan Ibn Khaldun menggambarkan mereka sebagai salah satu suku Amazigh terbesar di Maroko. Mereka memiliki banyak cabang yang tersebar di tanah air mereka. {cite:tarikh-ibn-khaldun-ibar}
+Banu Yafran are of the Zanata, and Ibn Khaldun describes them as among the greatest Berber tribes of the Maghrib. They have many branches scattered across their homelands. {cite:tarikh-ibn-khaldun-ibar}
 
-## Cabang
-Di antara mereka di Ifriqiya, Bani Warkaw, dan Marnajisa. Di antara mereka di wilayah Tlemcen dan Tahirt adalah Abu Yazid, manusia keledai, dan Abu Qurra, yang mengepung Umar ibn Hafs di Tabna. {cite:tarikh-ibn-khaldun-ibar}
+## Branches
+Among them in Ifriqiya are Banu Warkaw and Marnajisa. Among them in the regions of Tlemcen and Tahart came Abu Yazid, the man of the donkey, and Abu Qurra, who besieged Umar ibn Hafs at Tabna. {cite:tarikh-ibn-khaldun-ibar}
 
-## Kedua negara
-Mereka mendirikan dua negara. Yang pertama berada di Maghreb tengah di bawah kepemimpinan Ya'ali ibn Muhammad, yang merupakan perencana Ifkan dan berkhotbah atas nama al-Nasir dari Taharat ke Tangier, hingga ia dibunuh oleh Jawhar al-Sikratir pada tahun 347 H. Yang kedua terjadi di Salah di Maghreb yang jauh setelahnya. {cite:tarikh-ibn-khaldun-ibar}
+## The two states
+They founded two states. The first was in the central Maghrib under Ya'la ibn Muhammad, who was the planner of Ifkan, and who preached in the name of al-Nasir from Tahart to Tangier, until Jawhar the secretary killed him in the year 347 AH. The second was at Sala in the far Maghrib after him. {cite:tarikh-ibn-khaldun-ibar}

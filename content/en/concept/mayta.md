@@ -2,47 +2,43 @@
 id: concept/mayta
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/mayta.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Definisi
-Dalam linguistik, hewan mati adalah hewan yang hidungnya mati akibat hewan tersebut, dan dalam istilah itu, hewan mati yang bukan hewan yang disembelih. Mungkin disebabkan oleh tindakan manusia jika tidak diizinkan. Dalam hukum Islam, ini merujuk pada organ yang dibuat dari hewan hidup. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15349}
+## Definition
+In the lexicon, carrion (mayta) is what dies of its own accord. In law it is an animal that dies without a valid slaughter (tadhkiya), and it may also result from a human act that was not a valid slaughter. In law it also covers a limb cut from a living animal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15349}
 
 ## Related terms
-'Madhka' adalah yang tajam secara agama, dan yang mati adalah kebalikan dalam hal izin memakannya. Wanita yang dicekik tidak mati dengan dicekik, yang terkena tidak akan dipukul sampai dia mati, yang jatuh dari ketinggian atau ke dalam sumur, dan si jagal tidak mati dengan menusuk, dan semua ini lebih spesifik daripada bangkai. Hewan yang disembelih dan makan singa termasuk dalam bangkai menurut hukum Islam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15349} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15350} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15351}
+A slaughtered animal (mudhakka) is one properly slaughtered, and is the opposite of carrion in being lawful to eat. The strangled, the beaten to death, the fallen from height or into a well, and the gored are all narrower than carrion. What is slaughtered on a stone altar and what a beast of prey has eaten are counted as carrion in law. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15349} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15350} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15351}
 
-## Larangan dan Kebijaksanaan Makanan
-Para ahli hukum sepakat sepenuhnya tentang larangan makan bangkai dalam kasus kelimpahan dan pilihan. Al-Razi menyebutkan bahwa larangan itu masuk akal karena darah terperangkap dalam pembuluh darah orang mati dan menjadi busuk. Ibn al-Qayyim menjelaskan bahwa zakat menghilangkan darah dan limbah berbahaya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15351} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15352}
+## Prohibition and its reason
+The jurists agree that eating carrion is forbidden in ease and choice. Al-Razi held the prohibition agreeable to reason, since the blood stays in the veins of a dead animal, rots and does harm. Ibn al-Qayyim explained that proper slaughter removes the blood and the foul residues. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15351} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15352}
 
-## Harus makan
-Para ahli hukum mengizinkan makan bangkai dalam kasus urgensi dan kebutuhan, membatasi kebutuhan pada tiga pendapat: ketakutan akan kematian, baik kepastian atau masa percobaan menurut pandangan Maliki dalam pandangan yang sudah dikenal; ketakutan akan kematian, penyakit yang menakutkan, atau kelemahan karena berjalan sesuai dengan Shafi'i dan Hanbali; dan ketakutan akan bahaya pada jiwa atau beberapa anggota tubuh menurut Hanafi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15352} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15353}
+## Necessity
+The jurists allow carrion under compulsion or necessity, and define necessity in three ways: a certain or probable fear of death (the Malikis, in the well-known view); fear of death, a grave illness, a prolonged illness or weakness that stops walking (the Shafi'is and Hanbalis); and fear of the loss of life or of a limb (the Hanafis). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15352} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15353}
 
-## Aturan tentang makan jika diperlukan
-Para ahli hukum memiliki tiga pendapat: kewajiban, yang merupakan pandangan mayoritas Hanafi, dan pendapat Maliki dan Shafi'i menurut pandangan yang paling benar, dan Hanbal menurut pandangan yang benar. Siapa pun yang menahan diri sampai meninggal adalah dosa. Dan kebolehan, yang merupakan pendapat Abu Yusuf, Sahnun, Shirazi, dan pandangan menurut Hanbali, sehingga tidak ada dosa bagi yang menahan diri. Dan rekomendasi, yang merupakan pendapat beberapa Hanbali. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15353} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15354}
+## Whether eating it is required
+Three views exist. Eating is obligatory, the view of most Hanafis, of a Maliki and a Shafi'i (the sounder view) and of the Hanbalis (the sound view); one who refuses and dies is sinful. It is permitted, the view of Abu Yusuf, Sahnun, al-Shirazi and a Hanbali opinion; it is recommended, the view of some Hanbalis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15353} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15354}
 
-## Jumlah yang diizinkan
-Mayoritas ahli hukum, termasuk Hanafi, Hanbali, dan Shafi'i dalam pandangan yang paling jelas, mengatakan bahwa makan bangkai tidak diperbolehkan kecuali sejauh dapat memuaskan rasa lapar. Umat Malik setuju dengan Al-Mu'tamid dan syafi'i dalam satu pendapat, dan Ahmad dalam riwayat lain mengatakan bahwa makan diperbolehkan sampai kenyang, dan mereka mengutip hadits Jabir ibn Samurah mengenai unta betina yang mati. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15354} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15355}
+## How much may be eaten
+Most jurists allow only enough to keep the soul in the body. The Malikis, a Shafi'i view and a Hanbali report allow eating until satiated, citing the report of Jabir ibn Samura about a camel that died. 'Ubayd Allah al-'Anbari allowed more than the bare minimum. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15354} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15355}
 
-## Memperoleh dan Mengobatinya
-Jika seseorang dalam kebutuhan takut akan kelanjutan kebutuhan tersebut, pandangan yang berlaku menurut mayoritas Maliki, Shafi'i, dan Hanbal adalah diperbolehkannya mengandalkannya, dan diabaikan jika tidak diperlukan. Ahmad melarang hal ini dalam sebuah narator. Mengenai perlakuan terhadap bangkai, ada dua pendapat: diperbolehkan menurut Hanafi, pandangan yang benar menurut Syafi'i, dan larangan menurut Malikis dan Hanbali, berdasarkan hadis um Salama: 'Memang, Allah tidak menjadikan pengobatan bagi bangsaku seperti yang dilarang-Nya bagi mereka.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15355} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15356}
+## Carrying it and treating with it
+If the necessity may continue, most Malikis, Shafi'is and Hanbalis allow carrying carrion and discarding it once one is free of need. A Hanbali report forbids it. Treatment with carrion is allowed by the Hanafis and the sounder Shafi'i view, citing the report of the 'Uraynis who drank camel urine, and forbidden by the Malikis and Hanbalis, citing the report of Umm Salama that God did not place the cure of this community in what He forbade. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15355} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15356}
 
-## kemurnian orang mati
-Hanafi, Maliki, Shafi'i, dan Hanbal berpendapat bahwa bangkai itu tidak murni bagi mata jahat, dan mereka mengutip ayat yang membahas larangan dan deskripsinya sebagai kemurnian, sementara Al-Razi melaporkan konsensus tentang kemurmurannya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15357}
+## Impurity
+The Hanafis, Malikis, Shafi'is and Hanbalis hold carrion impure in itself, citing the verse on its prohibition and its description as filth. Al-Razi reports agreement on its impurity. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15357}
 
-## Inflasi dan keju
-Para ahli hukum berbeda pendapat mengenai napas tubuh yang mati berdasarkan tiga pendapat: kekotorannya menurut mayoritas Maliki, Shafi'i, dan Hanbalis menurut aliran pemikiran yang tampak; pendapat rinci Abu Yusuf dan Muhammad; dan kemurniannya menurut Abu Hanifa dan Ahmad dalam narasi yang disukai oleh Ibn Taymiyyah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15357} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15358}
+## Rennet and cheese
+On the rennet of carrion there are three views: impure, the view of most Malikis, Shafi'is and Hanbalis in their school; a distinction by Abu Yusuf and Muhammad between liquid and solid; and purity, the view of Abu Hanifa and a Hanbali report that Ibn Taymiyya preferred. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15357} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15358}
 
-## Susu dan telur
-Para ahli hukum berbeda pendapat mengenai susu bangkai dan makanan: menurut Abu Hanifa dan Ahmad, dalam satu narasi, susu itu murni dan halal, sementara menurut mayoritas Maliki, Shafi'i, Hanbali, dan dua sahabat, telur itu tidak murni dan tidak diperbolehkan. Mereka berbeda mengenai telur bangkai: telur dengan cangkang keras murni menurut Hanbalis dan Shafi'i menurut pandangan paling benar, benar-benar murni menurut Hanafi, dan benar-benar tidak murni menurut Maliki. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15358} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15359}
+## Milk and eggs
+On the milk of carrion of an edible animal, Abu Hanifa and a Hanbali report hold it pure and lawful, while most Malikis, Shafi'is and Hanbalis and the two companions of Abu Hanifa hold it impure and unlawful. On eggs, a hard-shelled egg is pure in the Hanbali view and the sounder Shafi'i view; the Hanafis hold it pure in every case, and the Malikis impure in every case. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15358} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15359}
 
-## Manfaatkan kulit, wol, dan tulang
-Kulit menjadi tidak murni sebelum disamak, dan ada lima pendapat mengenai kemurnian kulit dengan penyamakan. Mereka berbeda mengenai wol dan rambut bangkai: mayoritas ahli hukum sepakat tentang kemurnian dan kelayakan untuk mendapatkan manfaat darinya, sementara Syafi'i dan Ahmad menceritakan kemurniannya. Mereka berbeda pendapat mengenai tulang dan tanduk bangkai: kekotorannya menurut Syafi'i, Maliki, dan Hanbali, serta kemurnian menurut Hanafi, Ibn Wahb, dan Ahmad dalam narasi yang dipilih oleh Ibn Taymiyyah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15359} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15360} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15361}
+## Hides, wool and bone
+A hide is impure before tanning, and the jurists differ on whether tanning purifies it in five views. On wool and hair, most jurists allow their use as pure, while the Shafi'is and a Hanbali report hold them impure. On bone and horn, the Shafi'is in their school, the Malikis and the Hanbalis hold them impure, while the Hanafis, Ibn Wahb and a Hanbali report that Ibn Taymiyya preferred hold them pure. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15359} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15360} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15361}
 
-## Memberi makan hewan dan lemak
-Ada perbedaan pendapat mengenai pemberian makan bangkai kepada hewan: Hanafi, Shafi'i, dan Ahmad dalam satu narasi melarangnya, sementara Malikis dan Hanbal mengizinkannya untuk anjing non-makanan dan anjing pemburu. Mayoritas ahli hukum melarang istishabha menggunakan minyak bangkai dan melapisi kapal dengan minyak mereka, serta mengizinkan diberikan di kapal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15361} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15362} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15363}
+## Feeding it to animals, and its fat
+On feeding carrion to animals there are three views: the Hanafis, Shafi'is and a Hanbali report forbid it; the Malikis and Hanbalis permit it for animals not eaten and for a trained dog or hawk. Most jurists forbid lighting with carrion fat or coating ships with it; 'Ata' allowed coating ships. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15361} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15362} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15363}
 
-## Laut mati dan belalang
-Mayoritas berpendapat bahwa kemurnian laut mati dan diperbolehkannya dimakan, mengutip ayat: 'Yang sah bagimu adalah tangkapan dan makanan laut,' serta hadis laut. Mayoritas berpendapat bahwa kemurnian belalang mati dan makanannya sah, berdasarkan hadis: 'Dua orang mati dan dua orang mati dan darah adalah sah bagi kami.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15363} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15364}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa teks Syariah sering melarang makan bangkai dan babi, mendefinisikan bangkai sebagai apa pun yang mati tanpa zakat yang sah, baik disembelih, disembelih, atau diganti dengan darah. Kartu ini membebaskan ikan dan belalang oleh Syariah, membenarkan larangan tersebut dengan mengatakan bahwa jika hewan mati di ujung hidungnya, darahnya terperangkap di pembuluh darahnya, membusuk, dan busuk. {cite:islamenc 114/22500}
+## Carrion of the sea and locusts
+Most jurists hold the carrion of the sea pure and lawful to eat, citing the verse on the game of the sea and the hadith on its water. They hold locust carrion pure and lawful, citing the hadith that two carrions and two bloods were made lawful for us. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15363} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15364}

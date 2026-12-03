@@ -2,22 +2,21 @@
 id: person/anusha-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/anusha-khan.md}
+translators: []
 ---
 
-## Ringkasan
+## Summary
 
-Abu al-Muzaffar Muhammad Anusha Khan (meninggal 1686) adalah Khan Khwarezm (Khiwa) dari tahun 1663 hingga 1686, dan satu-satunya putra dari Khan Abu Ghazi Bahadur beserta penerusnya. Ia melanjutkan kebijakan ayahnya untuk memperkuat otoritas Khan.{cite:wikipedia-anusha-khan-ru}{cite:wikipedia-anusha-khan-en}
+Abu al-Muzaffar Muhammad Anusha Khan (died 1686) was khan of Khwarazm (Khiva) from 1663 to 1686, the only son of the khan Abu al-Ghazi Bahadur and his successor, and he continued his father's policy of strengthening the khan's power.{cite:wikipedia-anusha-khan-ru}{cite:wikipedia-anusha-khan-en}
 
-## Kampanye di Bukhara
+## The campaigns against Bukhara
 
-Anusha ikut serta dalam kampanye ayahnya sejak kecil; selama kampanye Abu al-Ghazi melawan Carmina sekitar tahun 1657, saat ia berusia empat belas tahun, pasukan ayahnya yang terkepung berhasil menembus dan membubar-bubar barisan pasukan Abdul Aziz Khan.{cite:wikipedia-anusha-khan-en} Ia kemudian melancarkan serangan berulang kali ke Khanat Bukhara, sementara merebut Samarkand pada tahun 1685 namun terpaksa meninggalkannya. Faktanya, ia pernah masuk ke Bukhara sekali dan menyampaikan khotbah atas namanya di sana.{cite:wikipedia-anusha-khan-ru}{cite:wikipedia-anusha-khan-en}
+Anusha took part in his father's military campaigns from his adolescence; in about 1657, during Abu al-Ghazi's invasion of Karmina, he was fourteen years old, when his father's surrounded army broke through the troops of Abdulaziz Khan and scattered the Bukhara army.{cite:wikipedia-anusha-khan-en} He then launched repeated raids on the Bukhara Khanate, briefly took Samarkand in 1685 but was soon forced to leave it, and once captured the city of Bukhara itself and had the khutba preached in his own name.{cite:wikipedia-anusha-khan-ru}{cite:wikipedia-anusha-khan-en}
 
-## Hubungan dengan Rusia dan Urban
+## Russia and building at Khiva
 
-Anusha Khan berusaha pada tahun 1669 dan 1675 untuk memulihkan hubungan perdagangan dan diplomatik dengan Rusia, dan pada tahun 1668 ia mengirim surat kepada Tsar Alexei Mikhailovich.{cite:wikipedia-anusha-khan-ru} Selama masa pemerintahannya, beberapa bangunan dibangun di Khiva, termasuk sebuah madrasah dan pemandian yang dinamai menurut namanya, serta dua kanal besar, Shahabad dan Yarmish, digali.{cite:wikipedia-anusha-khan-ru}
+In 1669 and 1675 Anusha Khan tried to restore trade and diplomatic relations with Russia, having sent a letter to Tsar Alexei Mikhailovich in 1668.{cite:wikipedia-anusha-khan-ru} In his reign a number of buildings were raised at Khiva, among them a madrasa and a bath known by his name, and two great canals were dug, the Shahabad and the Yarmish.{cite:wikipedia-anusha-khan-ru}
 
-## Penghapusan dan kematian
+## Deposition and death
 
-Pemerintahannya berakhir dengan konspirasi para bangsawan yang menggulingkannya dan menutup matanya, dan ia meninggal setelahnya; artikel Rusia menyatakan kematiannya pada tahun 1686 dan dikutip dari Ensiklopedia Nasional Kazakhstan pada tahun 1687.{cite:wikipedia-anusha-khan-ru} Ia memiliki dua putra: Khudaydad Khan dan Arang Khan.{cite:wikipedia-anusha-khan-en}
+His rule ended in a conspiracy of courtiers who deposed and blinded him, and he died afterwards; the Russian article gives his death in 1686 and reports 1687 from the Kazakhstan National Encyclopedia.{cite:wikipedia-anusha-khan-ru} He had two sons, Khudaydad Khan and Arang Khan.{cite:wikipedia-anusha-khan-en}

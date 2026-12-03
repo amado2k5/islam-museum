@@ -2,15 +2,15 @@
 id: person/musa-al-khazzaz
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/musa-al-khazzaz.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b100, source: "حلية الأولياء (دار الكتب العلمية 1988) 10/396" }
 ---
-## Ringkasan
-Abu Abd al-Rahman Musa ibn Abd al-Rahman al-Khazzaz, seorang pertapa mulia yang sangat berbudi luhur. Biografi Beliau [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Pada bagian kesepuluh "[[work/hilyat-al-awliya|Ornamen para santo]]» (Biografi cetak 678) di halaman 396, serial 679. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
+## Summary
+Abu Abd al-Rahman Musa ibn Abd al-Rahman al-Khazzaz, a discerning ascetic of great merit. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 678, sequence 679, on page 396. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
 
-## Pemujaan dan kesendiriannya
-Ia memiliki kebajikan, ibadah, dan asketisme yang besar, dan ia suka mengasingkan diri di rumahnya, menikmati kenangan dan visi, serta mendukung banyak tradisi. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
+## Worship and seclusion
+He had great merit, worship and asceticism; he kept to his house, at home with remembrance and its witnesses, and transmitted much. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
 
-## Pembicaraan Etiket Makanan
-Abdullah ibn Muhammad ibn Ja'far menceritakan, dari Muhammad ibn Yahya ibn Mandah, dari Musa ibn Abd al-Rahman, dari ayahnya, dari al-Nu'man, dari Sufyan, dari Amr ibn Dinar dan Abu al-Zubayr, dari Jabir, sebuah hadis yang menyatakan bahwa ketika sepotong makanan jatuh, ia dihapus dari bahaya dan tidak diserahkan kepada Setan, dan tidak ada yang boleh mengelap tangannya dengan sapu tangan sampai mereka menjilatnya atau orang lain menjilatnya, karena berkat tidak diketahui di mana makanannya. Kata-kata hadis tidak disampaikan di sini. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
+## A report on the manners of eating
+Abd Allah ibn Muhammad ibn Ja'far relates from Muhammad ibn Yahya ibn Mandah, from Musa ibn Abd al-Rahman, from his father, from al-Nu'man, from Sufyan, from Amr ibn Dinar and Abu al-Zubayr, from Jabir, a report that a dropped morsel is wiped clean of dirt and not left for Satan, and that no one should wipe his hand on a cloth until he has licked it, since the blessing is not known to be in which part of the food. The wording of the report is not given here. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}

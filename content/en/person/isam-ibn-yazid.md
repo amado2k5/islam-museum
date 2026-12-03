@@ -2,12 +2,12 @@
 id: person/isam-ibn-yazid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/isam-ibn-yazid.md}
+translators: ["Claude Code, claude-fable-5-2, translation"]
+status: { review: draft }
+provenance: { generated_by: "Claude Code", model: claude-fable-5-2, run: microsd-books-b87, source: "حلية الأولياء ⁦(دار الكتب العلمية 1988)⁩ 10/390" }
 ---
-## Ringkasan
-Issam ibn Yazid ibn Ajlan, Abu Sa'id, dikenal sebagai Al-Khair. [[person/abu-nuaym-al-asbahani-ahmad|Abu Ya]] Dia memberinya pemberitahuan di volume sepuluh [[work/hilyat-al-awliya|Al-Awliyah Halliyat]], nomor cetak 664, seri 665, pada halaman 390. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/390}
+## Summary
+Isam ibn Yazid ibn Ajlan, Abu Sa'id, called Khayr. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] gives him a notice in the tenth volume of [[work/hilyat-al-awliya|Hilyat al-Awliya]], printed number 664, sequence 665, on page 390. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/390}
 
-## Pesannya kepada Mahdi
-Ia menemani Sufyan al-Thawri selama tiga belas tahun dan menjadi utusan kepada Pemimpin Orang Beriman, al-Mahdi, yang menawarkan hadiah dan uang, yang ditolaknya. Ia kembali kepada Sufyan dan berkata: Haruskah kita pergi kepada mereka? Sufyan berkata: Apakah kau pikir aku takut akan penghinaan mereka? Aku takut akan kehormatan mereka. Setelah kematian Sufyan, ia kembali ke Isfahan dan menetap di sana. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/390}
+## His message to al-Mahdi
+He kept the company of Sufyan al-Thawri for thirteen years and was his messenger to the commander of the faithful, al-Mahdi, who offered him gifts and money, which he refused. He returned to Sufyan and said: shall we go to them? Sufyan said: do you think I fear their humiliation? I fear their honour. After Sufyan died he returned to Isfahan and settled there. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/390}

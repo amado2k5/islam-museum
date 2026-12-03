@@ -2,18 +2,17 @@
 id: person/umayya-ibn-abd-shams
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/umayya-ibn-abd-shams.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Umayyah ibn Abd Shams ibn Abd Manaf ibn al-Qusay, leluhur dari mana Banu Umayyah berasal {cite:ansab-al-ashraf p.61-62}.
+Umayya ibn Abd Shams ibn Abd Manaf ibn Qusayy, the ancestor from whom the Banu Umayya trace their descent {cite:ansab-al-ashraf p.61-62}.
 
-## Persaingan dengan Hashem
-Baldhouri menyebutkan bahwa buta huruf itu kaya dan mencoba melakukan apa [[person/hashim-ibn-abd-manaf|Hashim]] Dia melakukan itu saat memberi makan Quraisy dan gagal. Beberapa orang mengejeknya dan menyalahkannya {cite:ansab-al-ashraf p.61-62}.
+## The rivalry with Hashim
+al-Baladhuri reports that Umayya was wealthy, and attempted to do what [[person/hashim-ibn-abd-manaf|Hashim]] did in feeding Quraysh, and failed. Some people mocked him and blamed him {cite:ansab-al-ashraf p.61-62}.
 
-Umayyah marah dan menantang Hashim dalam kompetisi untuk membantai lima puluh unta bermata hitam di Mekah, dan selama sepuluh tahun pengasingan. Mereka mengangkat Arafat Khuza'a sebagai penguasa, yang rumahnya berada di Asfan. {cite:ansab-al-ashraf p.61-62}.
+Umayya grew angry and challenged Hashim to a contest for fifty black-eyed she-camels to be slaughtered in Mecca, and for ten years of exile. They appointed as arbiter a Khuza'i soothsayer whose home was at Usfan {cite:ansab-al-ashraf p.61-62}.
 
-Peramal memutuskan mendukung Hashim. Hashim menyembelih unta dan memberi mereka dagingnya, dan Umayyah pergi ke Suriah dan tinggal di sana selama sepuluh tahun. Al-Baldhuri menyebut ini sebagai permusuhan pertama yang muncul antara Hashim dan Umayyah {cite:ansab-al-ashraf p.61-62}.
+The soothsayer ruled for Hashim. Hashim slaughtered the camels and fed their meat, and Umayya went out to Syria and stayed there for ten years. al-Baladhuri calls this the first enmity to arise between Hashim and Umayya {cite:ansab-al-ashraf p.61-62}.
 
-## Catatan untuk Peneliti
-- Tanggal kompetisi tidak disebutkan di halaman. Perlu sumber tambahan.
+## Notes for researchers
+- The date of the rivalry is not given on the page. It needs an additional source.

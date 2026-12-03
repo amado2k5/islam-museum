@@ -2,23 +2,22 @@
 id: person/tuaha-ibn-jalil
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/tuaha-ibn-jalil.md}
+translators: []
 ---
-## Ringkasan
-Taha bin Jalil adalah seorang pengkhotbah, pelatih, dan pelatih kehidupan asal Pakistan yang bekerja dengan organisasi pemuda 'Youth Club Pakistan'. {cite:oms-tuaha-ibn-jalil} {cite:speakrj-tuaha-ibn-jalil} Channel YouTube-nya mencapai 1.910.000 pelanggan pada November 2026 menurut vidIQ — angka untuk platform sejarawan, bukan pengukuran yang dilakukan oleh museum itu sendiri. {cite:vidiq-tuaha-ibn-jalil}
+## Summary
+Tuaha Ibn Jalil is a Pakistani Islamic public speaker, trainer and life coach who works with Youth Club Pakistan. {cite:oms-tuaha-ibn-jalil} {cite:speakrj-tuaha-ibn-jalil} His YouTube channel counted 1,910,000 subscribers in November 2026 — a dated platform figure, not a measurement the museum makes itself. {cite:vidiq-tuaha-ibn-jalil}
 
-## Perannya di Youth Club
-Ia menggambarkannya sebagai studi yang telah ditinjau sejawat tentang podcast keagamaan di Pakistan, yang diterbitkan di majalah Online Media & Society pada Maret 2025, dengan menyatakan: "Ibn Jalil adalah seorang pengkhotbah Islam, dan ia adalah pelatih serta direktur Qatar Youth Club Pakistan." {cite:oms-tuaha-ibn-jalil} Artikel tersebut menggambarkan Youth Club sebagai organisasi Islam nirlaba yang menyediakan platform untuk melatih pemuda sesuai nilai-nilai Islam. {cite:oms-tuaha-ibn-jalil} Adapun Youth Club Pakistan sendiri, ini adalah organisasi pemuda nirlaba yang didirikan pada tahun 2011 dan berkantor pusat di Islamabad, menyelenggarakan acara komunitas, konferensi keagamaan dan pendidikan, serta program untuk melibatkan pemuda. {cite:wikipedia-youth-club-pakistan-en}
+## Role at Youth Club
+A peer-reviewed study of religious podcasting in Pakistan, published in Online Media & Society in March 2025, describes him in its prose: "Ibn Jalil is an Islamic public speaker. He is an instructor and country head of Youth Club Pakistan." {cite:oms-tuaha-ibn-jalil} The same article describes Youth Club as a non-profit Islamic organisation that provides a platform for the training of youth according to Islamic values. {cite:oms-tuaha-ibn-jalil} Youth Club Pakistan itself is a non-profit youth organisation founded in 2011 and headquartered in Islamabad, which organises community events, religious and educational conferences and youth engagement programmes. {cite:wikipedia-youth-club-pakistan-en}
 
-## Kuliah dan Program
-Ia menyebut deskripsi diri salurannya, seperti yang dilaporkan oleh halaman audit SPEAKRJ, 'Youth Guide and Life Coach,' dan merekam kuliah yang telah ia berikan di TEDx, konferensi teknologi, dan institusi Pakistan seperti LUMS, GIKI, NUST, dan BNU. {cite:speakrj-tuaha-ibn-jalil} Studi Online Media & Society membahas penampilannya di podcast Hafiz Ahmed, di mana ia membagikan kisah pernikahan sederhana—pernikahan dengan seorang gadis yang belum pernah ia lihat, sengaja dijauhkan dari kemewahan—sebuah narasi yang berlawanan dengan budaya pernikahan konsumen. {cite:oms-tuaha-ibn-jalil} Studi tersebut mencatat bahwa tokoh seperti Taha ibn Jalil beresonansi dengan pemuda Muslim perkotaan, karena mereka menawarkan penjelasan kontemporer dan kisah realistis tentang ajaran Islam. {cite:oms-tuaha-ibn-jalil} Episode berulang yang paling terkenal adalah serial 'Wednesday Night Exclusive,' yang episodenya mengisi daftar klip yang paling banyak ditonton. {cite:vidiq-tuaha-ibn-jalil}
+## Talks and programmes
+His channel's own description, quoted by the SPEAKRJ audit, calls him a "Youth Mentor and Life coach" and records talks delivered at TEDx and tech conferences and at Pakistani institutes including LUMS, GIKI, NUST and BNU. {cite:speakrj-tuaha-ibn-jalil} The Online Media & Society study discusses his appearance on Hafiz Ahmed's podcast, where his story of a simple marriage — a wedding to a girl he had never met, kept deliberately free of extravagance — is presented as a counter-narrative to consumerist wedding culture. {cite:oms-tuaha-ibn-jalil} The study observes that figures such as Tuaha Ibn Jalil resonate with urban Muslim youth, offering contemporary explanations and realistic stories of Islamic teachings. {cite:oms-tuaha-ibn-jalil} His best-known recurring format is the Wednesday Night Exclusive, whose episodes fill his channel's most-viewed list. {cite:vidiq-tuaha-ibn-jalil}
 
-## Saluran dan Penonton
-Channel YouTube-nya dibuat pada 12 September 2019, dan negara channel-nya berlatar di Pakistan. {cite:vidiq-tuaha-ibn-jalil} {cite:speakrj-tuaha-ibn-jalil} Serial ini mencapai 1.910.000 pelanggan, total 175.764.688 penayangan, dan 1.168 klip saat vidIQ diperbarui pada 5 November 2026. {cite:vidiq-tuaha-ibn-jalil} Snapshot SPEAKRJ pada 3 November 2026 memberikan jumlah pelanggan yang sama kepada Independents, yaitu 1.910.000, dengan 175.702.492 tampilan dan 1.167 klip. {cite:speakrj-tuaha-ibn-jalil} Klip dengan penonton terbanyak adalah "Don't be Sad!" dari seri Wednesday Night Exclusive pada Agustus 2022, dengan sekitar 5,11 juta penayangan di daftar vidIQ, diikuti oleh klip Juli 2022 tentang kecanduan dengan sekitar 3,16 juta. {cite:vidiq-tuaha-ibn-jalil}
+## Channel and audience
+His YouTube channel was created on 12 September 2019, with its channel country set to Pakistan. {cite:vidiq-tuaha-ibn-jalil} {cite:speakrj-tuaha-ibn-jalil} It stood at 1,910,000 subscribers, 175,764,688 total views and 1,168 videos at vidIQ's update of 5 November 2026. {cite:vidiq-tuaha-ibn-jalil} SPEAKRJ's snapshot of 3 November 2026 independently gives the same 1,910,000 subscribers, with 175,702,492 views and 1,167 videos. {cite:speakrj-tuaha-ibn-jalil} His most-viewed video, "Don't be Sad!" from the Wednesday Night Exclusive series of August 2022, had about 5.11 million views in vidIQ's listing, followed by a July 2022 video on porn addiction at about 3.16 million. {cite:vidiq-tuaha-ibn-jalil}
 
-## Referensi
-- Faiza Idris dan Rabia Nour, "Podcasting Faith," Online Media & Society Magazine, Vol. 6, No. 1 (Maret 2025), dibaca sepenuhnya pada 5 November 2026. {cite:oms-tuaha-ibn-jalil}
-- halaman statistik vidIQ untuk salurannya (@tuahaibnjalil), dengan nomor 5 November 2026. {cite:vidiq-tuaha-ibn-jalil}
-- Halaman audit SPEAKRJ untuk salurannya, dengan data dari 3 November 2026. {cite:speakrj-tuaha-ibn-jalil}
-- Artikel Wikipedia bahasa Inggris "Youth Club Pakistan," ditinjau pada 26 Oktober 2026 (hanya untuk konteks organisasi). {cite:wikipedia-youth-club-pakistan-en}
+## References
+- Faiza Idrees & Rabia Noor, "Podcasting Faith", Online Media & Society Vol. 6 No. 1 (March 2025), read in full on 5 November 2026. {cite:oms-tuaha-ibn-jalil}
+- vidIQ statistics page for his channel (@tuahaibnjalil), figures as of 5 November 2026. {cite:vidiq-tuaha-ibn-jalil}
+- SPEAKRJ audit page for his channel, data of 3 November 2026. {cite:speakrj-tuaha-ibn-jalil}
+- English Wikipedia article "Youth Club Pakistan", consulted 26 October 2026 (organisation context only). {cite:wikipedia-youth-club-pakistan-en}

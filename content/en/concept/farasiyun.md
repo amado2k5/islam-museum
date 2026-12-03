@@ -2,33 +2,32 @@
 id: concept/farasiyun
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/farasiyun.md}
+translators: [ai]
 ---
 
 ## Nature
-herbal berrasa pahit {cite:canon-ibn-sina-print-v1 p.630}
+A herb of bitter taste {cite:canon-ibn-sina-print-v1 p.630}
 
 ## Temperament
-Arbesius mengatakan bahwa pemanasan dan pengeringan terjadi dengan dua gaya, sementara yang lain mengatakan panas pada derajat kedua dan kering pada derajat ketiga {cite:canon-ibn-sina-print-v1 p.630}
+Arbiyasiyus said that its heating and drying are by two powers, and another said that it is hot in the second degree and dry in the third {cite:canon-ibn-sina-print-v1 p.630}
 
-## Kata kerja dan Properti
-Saat dibuka, alat ini membersihkan, menghilang, meleleh, dan memotong {cite:canon-ibn-sina-print-v1 p.630}
+## Actions and properties
+Opening, it cleanses, removes, dissolves and cuts {cite:canon-ibn-sina-print-v1 p.630}
 
-## Organ kepala
-Extractor-nya dirancang untuk nyeri telinga kronis; alat ini membersihkan dan membuka jalur pendengaran serta menghilangkan rasa sakit lama. {cite:canon-ibn-sina-print-v1 p.630}
+## Organs of the head
+Its juice is for chronic ear pain; it cleanses and opens the passages of hearing and removes the old pain {cite:canon-ibn-sina-print-v1 p.630}
 
-## Organ mata
-Jus dengan madu untuk memperjernihkan penglihatan {cite:canon-ibn-sina-print-v1 p.630}
+## Ocular organs
+Its juice with honey is for sharpening the sight {cite:canon-ibn-sina-print-v1 p.630}
 
 ## Organs of the chest
-Membersihkan dada dan paru-paru melalui balgha {cite:canon-ibn-sina-print-v1 p.630}
+It cleanses the chest and the lung by expectoration {cite:canon-ibn-sina-print-v1 p.630}
 
-## Organ makanan
-Membuka sumbatan hati dan limpa secara signifikan {cite:canon-ibn-sina-print-v1 p.630}
+## Digestion and the organs of nourishment
+It greatly opens the obstructions of the liver and spleen {cite:canon-ibn-sina-print-v1 p.630}
 
 ## Womb, menses, foetus and desire (labelled book listing, held for the founder's ruling)
-Buku tersebut menyebutkan bahwa obat ini menurunkan siklus menstruasi dan membersihkan rahim {cite:canon-ibn-sina-print-v1 p.630}
+The book lists that it brings down the menses and cleanses the womb {cite:canon-ibn-sina-print-v1 p.630}
 
-## toksin
-Dengan garam, digunakan sebagai bahan gigitan untuk anjing yang gila. {cite:canon-ibn-sina-print-v1 p.630}
+## Poisons and bites
+With salt it is a poultice for the bite of a rabid dog {cite:canon-ibn-sina-print-v1 p.630}

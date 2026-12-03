@@ -2,11 +2,10 @@
 id: concept/canon-wrapping-the-nurse-and-sweating-the-infant
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-wrapping-the-nurse-and-sweating-the-infant.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam mengobati salah satu penyakit, Ibn Sina mengatakan pilihan terbaik adalah membungkus pasien dan memberi anak air delima dengan sakanjapine atau jus mentimun dengan kamper dan gula, lalu berkeringat dengan jus tebu segar {cite:canon-ibn-sina-print-v1 p.216}. Nama penyakit ini buram dalam teks hasil scan, jadi tidak disebutkan di sini.
+## Summary
+In treating one disease Ibn Sina says the better course is to wrap the nurse and give the child pomegranate water with sakanjabin or cucumber juice with camphor and sugar, then to sweat it with the juice of fresh cane {cite:canon-ibn-sina-print-v1 p.216}. The disease's name is garbled in the scanned text and so is not given here.
 
-## Metode
-Pilihan terbaik adalah membalut perawat dan juga memberikan air delima dengan sakanjabin dan jus mentimun dengan sedikit kamper dan gula, lalu membuat mereka berkeringat dengan menekan tebu segar dan menaruh jusnya di atas kepala dan kaki lalu membungkusnya, karena ini membuat mereka berkeringat {cite:canon-ibn-sina-print-v1 p.216}.
+## The method
+The better course in it is that the nurse be wrapped, and the child also be given such as pomegranate water with sakanjabin and cucumber juice with a little camphor and sugar, then they are made to sweat by pressing fresh cane and putting its juice on the crown of the head and the foot and wrapping them, for this makes them sweat {cite:canon-ibn-sina-print-v1 p.216}.

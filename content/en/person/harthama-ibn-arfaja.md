@@ -2,14 +2,13 @@
 id: person/harthama-ibn-arfaja
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/harthama-ibn-arfaja.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Harthama ibn Arafa al-Buraiqi, pemimpin periode Rashidun. Al-Baldhouri menyebutkan dalam "Penaklukan Tanah" bahwa ia adalah yang pertama mendirikan [[place/mosul|Mosul]], orang Arab menetap di sana, menjadikannya kota protektorat, dan Umar mengangkatnya di sana setelah pemecatan Utbah ibn Farqad. Dalam Ibn Duraid, nama tersebut muncul sebagai "Arafah ibn Harthamah." {cite:futuh-buldan-maarif-1407}
+Harthama ibn Arfaja al-Bariqi, a commander of the Rashidun period. Al-Baladhuri in "The Conquests of the Lands" reports that he was the first to lay out [[place/mosul|Mosul]], settled the Arabs in it, and made it a garrison city, and that Umar appointed him over it after the removal of Utba ibn Farqad. In Ibn Duraid the name appears as "Arfaja ibn Harthama". {cite:futuh-buldan-maarif-1407}
 
-## Pendirian Mosul sebagai kota garnisun
-Harthama menemukan benteng, gereja untuk umat Kristen di Mosul, beberapa rumah, dan seperempat orang Yahudi. Orang Arab menetap di rumah mereka, menata lahan mereka, dan membangun masjid komunal. {cite:futuh-buldan-maarif-1407} Dikatakan juga bahwa ia pertama kali menetap di Hadatha dan menjadikannya kota garnisun sebelum Mosul. {cite:futuh-buldan-maarif-1407}
+## The founding of Mosul as a garrison city
+Harthama found in Mosul a fortress, a church of the Christians, a few houses and a quarter of the Jews. He settled the Arabs in their houses, laid out the plots for them, and built the congregational mosque. {cite:futuh-buldan-maarif-1407} It is also said that he first settled al-Hadhitha and laid it out as a garrison city before Mosul. {cite:futuh-buldan-maarif-1407}
 
-Berpartisipasi dalam [[event/conquest-of-mosul|Penaklukan Mosul]].
+He took part in [[event/conquest-of-mosul|the conquest of Mosul]].

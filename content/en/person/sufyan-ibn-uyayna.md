@@ -2,17 +2,13 @@
 id: person/sufyan-ibn-uyayna
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sufyan-ibn-uyayna.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sufyan ibn 'Uyaynah al-Makki adalah seorang ahli hukum dan ulama hadis Hijaz pada abad kedua H. Ibn al-Nadim menyebutkan bahwa ia adalah al-Hilali, bahwa ia meninggal pada tahun 198 H, dan bahwa ia adalah seorang ahli hukum. Ia tidak diketahui memiliki sebuah buku, melainkan hanya mendengar kabar darinya, dan ia memiliki tafsir yang terkenal. {cite:fihrist-ibn-al-nadim p.316}
+## Overview
+Sufyan ibn Uyayna al-Makki, jurist and traditionist of the Hijaz in the second century AH. Ibn al-Nadim says that he was al-Hilali, and that he died in the year 198 AH. He was a jurist, no book of his is known, but he was heard from, and he has a well-known exegesis {cite:fihrist-ibn-al-nadim p.316}.
 
-## Fatwa tentang rakyat Siprus
-Al-Baladhuri menceritakan bahwa Abd al-Malik ibn Salih menulis kepadanya untuk meminta fatwa mengenai rakyat Siprus, dan ia menjawab bahwa ia tidak tahu bahwa Allah membuat perjanjian dengan bangsa yang melanggar perjanjian kecuali bahwa membunuh mereka diperbolehkan, kecuali bagi rakyat Mekah, yang disukai oleh mereka. Ia menjelaskan bahwa pelanggaran mereka adalah dukungan mereka kepada sekutu mereka dibandingkan sekutu Nabi dari Khuza'a. Ia menyebutkan masalah rakyat Najran, dan ia menginstruksikan mereka untuk tidak mengonsumsi riba, sehingga Umar memerintah melawan mereka ketika mereka mengusirnya dengan mengusirnya. Ringkasannya dalam riwayat adalah bahwa siapa pun yang melanggar perjanjian tidak memiliki utang. Untuk lebih lanjut, lihat [[event/fuqaha-consulta-on-cyprus|Referendum Ahli Hukum di Siprus]]. {cite:futuh-buldan-maarif-1407 p.212-213}
+## His legal opinion on the people of Cyprus
+al-Baladhuri reports that Abd al-Malik ibn Salih wrote to him asking for a legal opinion about the people of Cyprus. He answered that he did not know of any people with whom God had made a covenant and who broke it, whom it would not be lawful to kill, except the people of Mecca, to whom he had shown grace. He explained that their breach had been to help their allies against the allies of the Prophet from Khuza'a. He also mentions the people of Najran, who had been required not to take usury; when they took it, Umar judged that they should be expelled. The summary of the report is that whoever breaks a covenant has no protection. For more, see [[event/fuqaha-consulta-on-cyprus|the jurists' consultation on Cyprus]] {cite:futuh-buldan-maarif-1407 p.212-213}.
 
-## Al-Mas'udi Novel
-Al-Mas'udi melaporkan dari beliau laporan tentang al-Fudayl ibn 'Iyad bersama al-Rashid dan pengunduran dirinya dari Badra. {cite:muruj-al-dhahab p.341-342}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasinya sebagai Abu Muhammad al-Hilali, budak yang telah dibebaskan di Kufa, seorang ulama hadis dan ahli hukum yang lahir pada tahun 107 H di Kufa, tinggal di Mekah, dan meninggal di sana pada tahun 198 H. Kartu tersebut menggambarkannya sebagai ulama hadis Masjid Agung di Mekah, seorang penghafal yang dapat dipercaya dengan pengetahuan luas. Kartu ini juga mengutip Al-Shafi'i bahwa jika bukan karena Malik dan Sufyan, pengetahuan tentang Hijaz akan hilang, dan disebutkan bahwa ia menjalankan Haji selama tujuh puluh tahun {cite:islamenc 108/10188}.
+## The report of al-Mas'udi
+al-Mas'udi transmits from him the account of al-Fudayl ibn Iyad with al-Rashid, and his declining the purse of money {cite:muruj-al-dhahab p.341-342}.

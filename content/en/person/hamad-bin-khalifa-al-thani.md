@@ -2,55 +2,54 @@
 id: person/hamad-bin-khalifa-al-thani
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hamad-bin-khalifa-al-thani.md}
+translators: []
 ---
-## Ringkasan
-Hamad bin Khalifa Al Thani (1 Januari 1952 – 12 Juli 2026) adalah Emir Qatar dari tahun 1995 hingga pengunduran dirinya pada tahun 2013, setelah itu ia dijuluki Bapa Emir. {cite:wikipedia-hamad-bin-khalifa-al-thani-ar}
+## Summary
+Hamad bin Khalifa Al Thani (1 January 1952 – 12 July 2026) was Emir of Qatar from 1995 until his abdication in 2013, after which he was styled the Father Emir. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-Selama delapan belas tahun pemerintahannya, ia mengembangkan gas alam di Qatar, khususnya gas alam cair (LNG) yang menghasilkan 77 juta ton per tahun, menjadikan Qatar negara terkaya di dunia dalam hal pendapatan per kapita. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} Ia mendirikan Qatar Foundation, Al Jazeera, dan Qatar Museums Authority, dan selama masa jabatannya, Qatar memenangkan hak untuk menjadi tuan rumah Piala Dunia 2022. Ia sering disebut sebagai bapak pendiri Qatar modern. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+During his eighteen-year rule he developed Qatar's natural gas, in particular liquefied natural gas, which reached 77 million tonnes in annual production and made Qatar the richest country in the world per capita. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} He founded Qatar Foundation, Al Jazeera and the Qatar Museums Authority, and Qatar won the right to host the 2022 FIFA World Cup during his reign. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} He is often called the founding father of modern Qatar. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-## Masa Kanak-kanak Awal, Pendidikan, dan Karier Militer
-Hamad lahir di Doha, Qatar, pada 1 Januari 1952, dan ibunya meninggal tak lama setelah kelahirannya, sehingga pamannya membesarkannya, dan ia menerima pendidikan dasar di Qatar. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} {cite:wikipedia-hamad-bin-khalifa-al-thani-ar}
+## Early life, education and career
+Hamad was born in Doha, Qatar, on 1 January 1952. His mother died soon after his birth and he was raised by his uncle. He received his early education in Qatar. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} {cite:wikipedia-hamad-bin-khalifa-al-thani-ar}
 
-Ia lulus dari Royal Military Academy Sandhurst pada tahun 1971 dan diangkat dengan pangkat Letnan Kolonel di Angkatan Bersenjata Qatar. Ia kemudian kembali ke Qatar setelah beberapa bulan dan memimpin brigade bergerak yang dikenal sebagai Brigade Hamad. Pada tahun 1972, ia menjadi mayor jenderal dan Kepala Staf, kemudian Panglima Tertinggi Angkatan Bersenjata, dan Menteri Pertahanan pada tahun 1977. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+He graduated from the British Royal Military Academy at Sandhurst in 1971 and was commissioned as a lieutenant colonel in Qatar's armed forces. A few months later he returned to Qatar and was made commander of a mobile brigade, which later became a force called "Hamad Brigade". In 1972 he had the rank of general and became army chief of staff; he was then appointed commander-in-chief of the armed forces and, in 1977, minister of defence. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-Ia diangkat menjadi Putra Mahkota pada tahun 1977, dan mulai tahun 1992, ayahnya secara bertahap memindahkan tanggung jawab mengelola urusan harian negara, termasuk pengembangan sumber daya minyak dan gas alam. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+Hamad was appointed heir apparent in 1977. From 1992 his father began gradually handing over responsibility for the day-to-day running of the country, including the development of Qatar's oil and natural gas resources. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-## mengambil alih kekuasaan
-Setelah mendapatkan dukungan dari sebagian besar anggota senior keluarganya dan Amerika Serikat, Hamad melakukan kudeta kulit putih pada 27 Juni 1995, saat ayahnya, Khalifa bin Hamad Al Thani, sedang berlibur di Jenewa dan menjadi Emir Qatar. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} {cite:wikipedia-hamad-bin-khalifa-al-thani-ar}
+## Accession and reign
+After securing the support of most senior members of his family, as well as that of the United States, Hamad staged a bloodless coup d'état on 27 June 1995 while his father, Khalifa bin Hamad Al Thani, was on vacation in Geneva, and became Emir of Qatar. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} {cite:wikipedia-hamad-bin-khalifa-al-thani-ar}
 
-Ia sendiri memegang jabatan perdana menteri hingga 29 Oktober 1996, ketika ia mengangkat saudara dari pihak ayahnya, Abdullah bin Khalifa Al Thani, ke posisi tersebut. Upaya kudeta balasan pada Februari 1996 gagal, dan beberapa sekutu Arab tradisional Qatar dituduh terlibat. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+He served as his own prime minister until 29 October 1996, when he named his half-brother Abdullah bin Khalifa Al Thani to the post. A counter-coup was attempted against him in February 1996; it failed, and several of Qatar's traditional Arab allies were implicated in the plot. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-Hamad memerintah sebagai raja absolut dengan otoritas tertinggi atas semua otoritas negara, dan partai politik selama pemerintahannya tidak mengizinkannya. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} Ia diakui sebagai pengadopsi konstitusi permanen pertama Qatar dan mengadakan pemilihan untuk Dewan Penasihat Kota Pusat. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+As emir, Hamad ruled as an absolute monarch, with supreme authority over all branches of state power, and no political parties were allowed. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} At the same time he is credited with the adoption of Qatar's first permanent constitution and with elections to the advisory Central Municipal Council. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-## Kekayaan, Investasi, dan Pengaruh
-Hamad mendirikan Qatar Investment Authority, yang telah menginvestasikan lebih dari $100 miliar di seluruh dunia pada tahun 2013, dalam aset termasuk Shard Tower, Barclays Bank, Bandara Heathrow, toko Harrods, klub Paris Saint-Germain, Volkswagen, Siemens, dan Royal Dutch Shell. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+## Wealth, investment and soft power
+Hamad established the Qatar Investment Authority. By 2013 it had invested over $100 billion around the world, including in The Shard, Barclays Bank, Heathrow Airport, Harrods, Paris Saint-Germain, Volkswagen, Siemens and Royal Dutch Shell. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-Selama masa jabatannya, Qatar menjadi tuan rumah dua pangkalan militer Amerika sambil menjaga hubungan tetap terbuka bagi pihak-pihak yang berseteru di kawasan. Doha menjadi tuan rumah acara seperti Asian Games 2006, Piala Asia 2011, dan Konferensi Iklim Perserikatan Bangsa-Bangsa 2012. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+Qatar began hosting two United States military bases under his rule while also maintaining relations across the region's divides, and Doha hosted events including the 2006 Asian Games, the 2011 AFC Asian Cup and the 2012 UN Climate Change Conference. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-## Budaya, Pendidikan, dan Olahraga
-Dalam salah satu tindakan awalnya sebagai Emir pada tahun 1995, Hamad mendirikan Qatar Foundation for Education, Science and Community Development. Istri keduanya, Sheikha Moza bint Nasser, menjadi advokat terkemuka untuk pendidikan dan hak-hak anak, bertentangan dengan peran tradisional istri Emir. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+## Culture, education and sport
+In one of his first acts as emir in 1995, Hamad established the Qatar Foundation for Education, Science and Community Development. His second wife, Sheikha Moza bint Nasser, became a visible advocate for education and children's rights, in a break with the traditional role of an emir's wife. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-Di bidang seni, ia mendirikan Otoritas Museum Qatar pada tahun 2005, yang membangun Museum Seni Islam di Doha, yang dirancang oleh saya. M. Bey, dan selama masa jabatannya, Qatar menjadi pembeli seni kontemporer terbesar di dunia. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+In the arts, he established the Qatar Museums Authority in 2005, which built the Museum of Islamic Art in Doha, designed by I. M. Pei. Qatar became the world's biggest contemporary art buyer during his reign. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-Ia berperan aktif dalam mempromosikan olahraga di Qatar, dan menganggap pencapaian olahraga paling menonjol selama masa jabatannya adalah apa yang terjadi pada Desember 2010 ketika Qatar memenangkan hak untuk menjadi tuan rumah Piala Dunia 2022, menjadi negara Arab dan Muslim pertama yang menjadi tuan rumah turnamen tersebut. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+He played an active role in promoting sport in Qatar. The defining sporting achievement of his reign was considered to have occurred in December 2010, when Qatar was awarded the right to host the 2022 FIFA World Cup, making it the first Arab and Muslim country to host the tournament. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-Ia juga dikenal sebagai pendiri saluran satelit Al Jazeera yang berbasis di Doha. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+He was also noted for founding Al Jazeera, the satellite news channel based in Doha. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-## Pengkhianatan Putusan
-Pada 25 Juni 2013, Hamad menyerahkan kekuasaan kepada putranya Tamim bin Hamad Al Thani dalam pidato yang disiarkan televisi, mengatakan sudah saatnya membuka babak baru dalam perjalanan negara tersebut. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} {cite:wikipedia-hamad-bin-khalifa-al-thani-ar} Serah terima kekuasaan secara sukarela kepada putranya, bukan kudeta, adalah hal yang belum pernah terjadi sebelumnya di antara para penguasa Teluk pada generasinya. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
+## Abdication
+On 25 June 2013, Hamad handed over power to his son Tamim bin Hamad Al Thani in a televised speech, saying the time had come to open a new page in the journey of the country. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} {cite:wikipedia-hamad-bin-khalifa-al-thani-ar} The voluntary handover to a son, rather than a coup, was without precedent among the Gulf rulers of his generation. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
 
-Setelah turun tahta, ia dikenal sebagai Bapa Pangeran. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+Following his abdication he became known as the Father Emir. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-## Kesehatan dan Kematian
-Dipercaya bahwa Hamad telah mengalami kesehatan yang buruk selama bertahun-tahun; ia menjalani transplantasi ginjal pertamanya pada tahun 1997 dan setidaknya satu operasi lagi setelahnya, kemudian menjalani dialisis. Pada Desember 2015, ia diterbangkan ke Zurich untuk perawatan setelah mengalami patah kaki saat berlibur di Maroko. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+## Health and death
+Hamad was believed to have suffered from poor health for several years. He underwent his first kidney transplant in 1997 and at least one more at a later date, and later went on dialysis. In December 2015 he was flown to Zurich for treatment after breaking his leg while on vacation in Morocco. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-Hamad meninggal dunia di Doha pada 12 Juli 2026, pada usia 74 tahun, dan pemerintah Qatar mengumumkan berkabung nasional selama empat hari dengan bendera dikibarkan setengah tiang. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} {cite:wikidata-hamad-bin-khalifa-al-thani}
+Hamad died in Doha on 12 July 2026, at the age of 74. The Qatari government declared four days of national mourning with flags at half mast. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} {cite:wikidata-hamad-bin-khalifa-al-thani}
 
-## Dampak
-Obituari The New York Times menyatakan bahwa selama masa pemerintahannya, ia mengawasi transformasi Qatar dari "semenanjung gurun kecil" menjadi negara dengan kekayaan besar dan pengaruh global. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+## Legacy
+In their obituary, The New York Times stated that under his reign Hamad oversaw Qatar's transformation from a "little-known desert peninsula" into a country with vast wealth and global influence. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-## Referensi
-- Entitas dari sumber yang didefinisikan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+## Sources
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

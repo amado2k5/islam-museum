@@ -2,32 +2,31 @@
 id: person/ubaid-raza-attari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ubaid-raza-attari.md}
+translators: []
 ---
-## Ringkasan
-Ubaid Raza Attari — Maulana Ubaid Raza Attari Madani — seorang pendakwah Pakistan dari misi Islam. {cite:dawateislami-ubaid-europe} Ia adalah putra sulung dari pendiri gerakan tersebut, Muhammad Ilyas Qadri, dan penerusnya yang ditunjuk. {cite:dawateislami-ilyas-qadri-founder}
+## Summary
+Ubaid Raza Attari — Maulana Ubaid Raza Attari Madani — is a Pakistani preacher of Dawat-e-Islami. {cite:dawateislami-ubaid-europe} He is the elder son of the movement's founder, Muhammad Ilyas Qadri, and his designated successor. {cite:dawateislami-ilyas-qadri-founder}
 
-Saluran YouTube-nya (@maulanaubaidrazaattari) mencapai 167.000 pelanggan dalam pembaruan vidIQ pada 5 November 2026 — angka platform sejarawan, bukan fakta yang diverifikasi oleh museum. {cite:vidiq-ubaid-raza-attari}
+His YouTube channel, @maulanaubaidrazaattari, counted 167,000 subscribers in vidIQ's update of 5 November 2026 — a dated platform figure, not a museum-verified fact. {cite:vidiq-ubaid-raza-attari}
 
-## Keluarga dan jabatan
-Halaman resmi pendiri Da'wah Islam di bagian keluarga menyatakan: "Ia memiliki dua putra dan satu putri. Putra sulungnya adalah Obaid Reda al-Madani, yang diangkat sebagai penerus dan perwakilan spiritual Sheikh." {cite:dawateislami-ilyas-qadri-founder} Gerakan ini menyebutnya 'Khalifa Emir Ahl al-Sunnah'—yaitu, Khalifah 'Amir Ahl al-Sunnah,' yang merupakan gelar ayahnya dalam gerakan tersebut—dan pengumuman khotbahnya di Rotterdam pada April 2026 menyatakan bahwa ia mengikuti 'jejak ayahnya yang dihormati.' {cite:dawateislami-ubaid-holland} Pengangkatan ini adalah penunjukan dari ayahnya dalam gerakan, dan disebutkan di sini dalam prosa sebagaimana dirujuk dalam sumber. Deskripsi resmi salurannya menandai penunjukan tersebut: "Pada 11 Rabi' al-Thani 1437 H (22 Januari 2016), ia secara resmi diangkat sebagai penerus dari ayahnya yang terhormat." {cite:dawateislami-ubaid-channel-description}
+## Family and designation
+Dawat-e-Islami's own founder page states, in its Family section: "He has two sons and one daughter. His eldest son is Ubayd Raza al-Madani, who was appointed the shaykh's successor and spiritual representative." {cite:dawateislami-ilyas-qadri-founder} The movement styles him Khalifa-e-Ameer-e-Ahl-e-Sunnat — successor of Ameer-e-Ahl-e-Sunnat, his father's title within the movement — and its April 2026 announcement of his Rotterdam speech says he follows "in the footsteps of his respected father". {cite:dawateislami-ubaid-holland} The designation is a matter of his father's appointment within the movement, and it is stated here in prose, as the sources state it. His channel's official description dates the appointment: "On 11th Rabi-ul-Akhir 1437 AH (22 January 2016), he was officially appointed as the successor by his honorable father." {cite:dawateislami-ubaid-channel-description}
 
-## Berkhotbah
-Pekerjaan umumnya adalah berkhotbah di pertemuan gerakan Sunni, di Pakistan, dan dalam tur. {cite:dawateislami-ubaid-holland} Dari 19 April hingga 11 Mei 2018, ia melakukan tur ke Jerman, Norwegia, Yunani, Italia, Spanyol, Prancis, dan Belanda, meresmikan pusat banjir kota baru di Offenbach, dan menyampaikan khotbah Sunni. Majalah gerakan tersebut menghafal ringkasan teman perjalanannya di sana. {cite:dawateislami-ubaid-europe} Pengumuman gerakan ini pada April 2026 menandai tur khotbah Eropa lainnya tahun itu. {cite:dawateislami-ubaid-holland}
+## Preaching
+His public work is preaching at the movement's Sunnah-inspired gatherings, in Pakistan and on tour. {cite:dawateislami-ubaid-holland} From 19 April to 11 May 2018 he toured Germany, Norway, Greece, Italy, Spain, France and Holland, inaugurating a new Faizan-e-Madinah in Offenbach and delivering Sunnah-inspired speeches, of which a travelling companion's summary survives in the movement's magazine. {cite:dawateislami-ubaid-europe} The movement's April 2026 announcement records a further European preaching tour that year. {cite:dawateislami-ubaid-holland}
 
-Salurannya juga menampilkan khotbahnya: Di antara klip yang paling banyak ditonton adalah pidato pribadinya di pertemuan Grand Nestar Park tahun 2026 dan podcast tanya jawab tahun 2025. {cite:vidiq-ubaid-raza-attari}
+His channel carries his bayans (speeches): its most-viewed videos include his special bayan at the Nishtar Park grand gathering in 2026 and a 2025 question-and-answer podcast. {cite:vidiq-ubaid-raza-attari}
 
 ## Positions and faith
-Bagian ini menyajikan apa yang diberikan sumber, tidak selalu dari museum.
+This section presents what the sources give, not a verdict of the museum.
 
-Sumber-sumber mencatatnya pada halaman gerakannya sendiri, yang menampilkan dirinya melalui posisi dan khotbahnya, bukan melalui pernyataan pribadi di sekolah. {cite:dawateislami-ilyas-qadri-founder} {cite:dawateislami-ubaid-europe} Lingkungan gerakan ayahnya dan afiliasi ayahnya yang terdokumentasi adalah latar belakang keluarga dan lingkungan yang tidak pernah dianggap sebagai kesaksian bagi putranya; satu deskripsi di saluran yang dijalankan oleh gerakan menyebutnya murid dalam rantai Qadiriya, mempertahankan pengamatan iman dalam catatan datanya, dan menurut basis data sumber museum, dia tidak memiliki nilai yang tercatat untuk iman. {cite:dawateislami-ubaid-channel-description}
+The sources for his record are his own movement's pages, and they present him through his office and his preaching, not through a personal statement of school. {cite:dawateislami-ilyas-qadri-founder} {cite:dawateislami-ubaid-europe} His father's movement milieu and his father's documented affiliation are family background and milieu, which never count as attestation for the son; a single movement-managed channel description calling him a disciple in the Qadiriyyah silsila is preserved in his data record's faith note, and under the museum's two-source rule no faith value is recorded for him. {cite:dawateislami-ubaid-channel-description}
 
-## Distribusi
-Distribusi utamanya adalah saluran pribadinya: @maulanaubaidrazaattari mencapai 167.000 pelanggan, total 6.415.644 penayangan, dan 1.925 klip dalam pembaruan vidIQ tertanggal 5 November 2026. Saluran ini didirikan pada 27 Oktober 2018, dan negara yang direkam adalah Pakistan. {cite:vidiq-ubaid-raza-attari}
+## Reach
+His reach anchor is his personal channel: @maulanaubaidrazaattari counted 167,000 subscribers, 6,415,644 total views and 1,925 videos in vidIQ's update of 5 November 2026, on a channel created on 27 October 2018 with its country set to Pakistan. {cite:vidiq-ubaid-raza-attari}
 
-## Referensi
-- Undangan Islam, halaman 'Pendiri' (dawateislami.org), dibacakan pada 5 November 2026. {cite:dawateislami-ilyas-qadri-founder}
-- Undangan Islam, "Khalifah Pemimpin Ahl al-Sunnah Mengunjungi Eropa," 14 Juni 2018, dibacakan pada 5 November 2026. {cite:dawateislami-ubaid-europe}
-- Undangan Islam, 'Pertemuan Sunni di Belanda,' 22 April 2026, dibaca pada 5 November 2026. {cite:dawateislami-ubaid-holland}
-- vidIQ, "Statistik YouTube Mawlana Ubaid Reda Attari," diperbarui pada 5 November 2026. {cite:vidiq-ubaid-raza-attari}
+## References
+- Dawat-e-Islami, "Founder" page (dawateislami.org), as read on 5 November 2026. {cite:dawateislami-ilyas-qadri-founder}
+- Dawat-e-Islami, "Successor of Ameer-e-Ahl-e-Sunnat visited Europe", 14 June 2018, as read on 5 November 2026. {cite:dawateislami-ubaid-europe}
+- Dawat-e-Islami, "Sunnah inspired ijtima in Holland", 22 April 2026, as read on 5 November 2026. {cite:dawateislami-ubaid-holland}
+- vidIQ, "Maulana Ubaid Raza Attari YouTube Stats", updated 5 November 2026. {cite:vidiq-ubaid-raza-attari}

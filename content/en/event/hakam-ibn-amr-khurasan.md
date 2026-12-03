@@ -2,14 +2,13 @@
 id: event/hakam-ibn-amr-khurasan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/hakam-ibn-amr-khurasan.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Penunjukan Ziad [[person/al-hakam-ibn-amr|Al-Hakam bin Amr Al-Ghafari]] atas Khorasan. Sumber menggambarkannya sebagai sosok suci dan sebagai teman. {cite:futuh-buldan-maarif-1407}
+Ziyad appointed [[person/al-hakam-ibn-amr|al-Hakam ibn Amr al-Ghifari]] over Khurasan. The source describes him as chaste and as having been a Companion. {cite:futuh-buldan-maarif-1407}
 
-## Bagaimana janji temu itu dilakukan?
-Ziyad berkata kepada pelayan gajah: "Bawakan aku para penguasa," yang berarti al-Hakam ibn Abi al-As al-Thaqafi. Hamba itu membawakan al-Hakam ibn Amr kepadanya. Ketika Ziyad melihatnya, ia memohon berkah dan berkata: "Seorang orang benar di antara para sahabat Rasulullah," lalu mengarahkan pandangannya ke Khorasan. {cite:futuh-buldan-maarif-1407}
+## How the appointment happened
+Ziyad said to his chamberlain Fil: "Bring me al-Hakam", meaning al-Hakam ibn Abi al-As al-Thaqafi. The chamberlain brought him al-Hakam ibn Amr. When Ziyad saw him he sought his blessing and said: "A righteous man among the Companions of the Messenger of God", and appointed him over Khurasan. {cite:futuh-buldan-maarif-1407}
 
-## Kesimpulan
-Al-Hakam meninggal di Khorasan pada tahun 50 H dan menjadi orang pertama yang berdoa di belakang sungai. Sumber tersebut menceritakan bahwa Abdullah ibn al-Mubarak bertanya kepada seorang pria dari Saghaniyan: "Apakah Anda tahu siapa yang menaklukkan tanah Anda?" Dia berkata: "Tidak." Dia berkata: "Tanah itu ditaklukkan oleh al-Hakam ibn Amr al-Ghifari." {cite:futuh-buldan-maarif-1407}
+## Conclusion
+Al-Hakam died in Khurasan in 50 AH, and was the first to pray beyond the river. The source relates that Abd Allah ibn al-Mubarak asked a man from Saghaniyan: "Do you know who conquered your land?" He said: "No." He said: "It was conquered by al-Hakam ibn Amr al-Ghifari." {cite:futuh-buldan-maarif-1407}

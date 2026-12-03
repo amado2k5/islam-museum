@@ -2,16 +2,15 @@
 id: place/shahrazur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/shahrazur.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Shahrazor menaklukkannya melalui Utbah ibn Farqad setelah pertempuran, mirip dengan Perjanjian Helwan, rekonsiliasi rakyat Samghan, dan Darabaz untuk pembayaran upeti. Kemudian Shahrazur dan karya-karyanya tetap dianeksasi Mosul hingga mereka bubar pada akhir kekhalifahan al-Rashid. {cite:futuh-buldan-maarif-1407 p.466–467}
+## Overview
+Shahrazur was taken by Utba ibn Farqad after fighting, on terms like those of Hulwan. Al-Baladhuri reports that Utba's agreement with al-Samghan and Daraabad was a poll tax (jizya) and tribute, and that the Muslims' losses included men killed by scorpion stings. {cite:futuh-buldan-maarif-1407 p.466–467}
 
 ## Details
-Al-Baladhuri menyebutkan bahwa Azrah ibn Qays mencoba menaklukkannya saat ia menjadi gubernur Helwan pada masa kekhalifahan Umar, tetapi ia gagal. Utbah ibn Farqad menyerbu dan merebutnya setelah pertempuran, mirip dengan Perjanjian Helwan. Sengatan kalajengking akan menimpa seorang pria Muslim dan menyebabkan kematiannya. {cite:futuh-buldan-maarif-1407 p.466}
+Al-Baladhuri records that Azra ibn Qays, governor of Hulwan in Umar's caliphate, tried to take the city and failed. Utba then attacked and won after fighting, and the scorpions (al-Maqarib) struck Muslim fighters, some of whom died. {cite:futuh-buldan-maarif-1407 p.466}
 
-Ia mendamaikan rakyat Samghan dan Darabad dengan Utbah dalam bentuk upeti dan pajak, dengan syarat mereka tidak akan dibunuh, dihina, atau dicegah untuk mengambil rute. Ia melawan Kurdi dan membunuh beberapa dari mereka, serta menulis kepada Umar bahwa ia telah mencapai penaklukan Azerbaijan, mengangkatnya di sana, dan menunjuk Harthama ibn Arfajah sebagai gubernur Mosul. {cite:futuh-buldan-maarif-1407 p.467}
+Al-Samghan and Daraabad made peace with Utba on the poll tax and land tax, on condition that their people would not be killed or enslaved and would not be blocked from any road they chose to take. Utba fought the Kurds and killed many of them. He wrote to Umar that his conquests had reached Azerbaijan, and Umar gave him that province and appointed Harthama ibn Arfaja to Mosul. {cite:futuh-buldan-maarif-1407 p.467}
 
-Shahrazur dan karya-karyanya tetap terikat pada Mosul hingga mereka dibubarkan pada akhir masa kekhalifahan al-Rashid, ketika Shahrazur, Samghan, dan Darabad diangkat sebagai satu orang. {cite:futuh-buldan-maarif-1407 p.467}
+Shahrazur and its districts stayed attached to Mosul until late in al-Rashid's caliphate, when they were separated and a single governor was appointed to Shahrazur, al-Samghan and Daraabad. {cite:futuh-buldan-maarif-1407 p.467}

@@ -2,20 +2,19 @@
 id: person/danishmand-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/danishmand-khan.md}
+translators: []
 ---
 
 ## Summary
 
-Daneshmand Khan (meninggal 1670), yang nama aslinya adalah Shafi'a al-Yazdi, adalah seorang ulama dan prajurit Persia dari Yazd. Ia bekerja sebagai pedagang di Ahmad Naker dan kemudian masuk dinas militer Shah Jahan. Pada tahun 1654/55, ia diberi gelar 'Danishmand Khan'—yang berarti 'Penguasa Dunia'—sebagai pengakuan atas pengetahuannya, dan ia menjadi Mir Bakhshi dalam administrasi pusat selama masa pemerintahan Aurangzeb. Pengetahuan kita tentangnya berasal dari surat-surat pelancong Prancis François Bernier, yang menyoroti pengetahuan dan minat besarnya pada ilmu Barat. Pelancong Italia Niccolò Manucci mendukung penggambaran Bernier tentang dirinya.{cite:wikipedia-danishmand-khan-de}{cite:wikidata-danishmand-khan}
+Danishmand Khan (d. 1670), born Shafi'a Yazdi, was a Persian scholar and soldier from Yazd who worked as a merchant at Ahmednagar before entering Shah Jahan's military service, where in 1654/55 the emperor gave him the title Danishmand Khan — "the learned lord" — in recognition of his learning; he later held the office of Mir Bakhshi in the central administration under Aurangzeb. Knowledge of him is owed chiefly to the letters of the French traveller François Bernier, who stressed his scholarship and his great interest in Western science, a portrait the Italian traveller Niccolò Manucci confirmed.{cite:wikipedia-danishmand-khan-de}{cite:wikidata-danishmand-khan}
 
-## Dari Yazd ke istana Mongol
+## From Yazd to the Mughal court
 
-Daneshmand Khan tumbuh besar di Yazd dan menerima pendidikan di sana, memulai karier profesionalnya sebagai pedagang di Ahmad Nakar di Deccan, kemudian mengubah jalannya dan memasuki dinas militer pada masa pemerintahan kaisar Mughal Shah Jahan. Pengetahuannya yang langka tentang seorang prajurit menarik perhatian kaisar, dan pada tahun 1654/55 ia diberi gelar yang dikenal dalam sejarah: Daneshmand Khan, yang berarti 'Penguasa Dunia.' Selama masa pemerintahan Aurangzeb, ia naik ke salah satu posisi administratif pusat tertinggi: Mir Bakhshi.{cite:wikipedia-danishmand-khan-de}
+He came from Yazd and was educated there. His working life began in trade, as a merchant at Ahmednagar in the Deccan, before he changed course and entered military service under the Mughal emperor Shah Jahan. His learning, unusual in a soldier, brought him to the emperor's attention, and in 1654/55 Shah Jahan conferred on him the title by which history knows him, Danishmand Khan — the learned lord. Under Aurangzeb he rose to one of the great offices of the central administration, Mir Bakhshi.{cite:wikipedia-danishmand-khan-de}
 
-## Sarjana Bernier
+## Bernier's learned lord
 
-Apa yang diketahui generasi tentang Danshmand Khan sebagian besar berasal dari dokter dan pelancong Prancis François Bernier, yang menggambarkan pria itu dalam surat-suratnya dari India, menekankan pengetahuannya, dan terutama menyoroti minatnya yang tajam pada ilmu Barat, sebuah rasa ingin tahu yang membuatnya menjadi salah satu tokoh paling aktif secara intelektual di istana yang diamati Bernier. Pelancong Italia Niccolò Manucci, yang juga menghabiskan bertahun-tahun di India Mughal, secara independen mendukung citra yang dilukis Bernier tentang dirinya.{cite:wikipedia-danishmand-khan-de}
+What posterity knows of Danishmand Khan comes largely through the French physician and traveller François Bernier, whose letters from India describe him with emphasis on his scholarship. Bernier drew attention in particular to the Mughal noble's keen interest in the sciences of the West — a curiosity that made him one of the most intellectually alive figures at the court Bernier observed. The Italian traveller Niccolò Manucci, who also spent years in Mughal India, independently confirmed the picture Bernier had drawn of him.{cite:wikipedia-danishmand-khan-de}
 
-Daneshmand Khan meninggal pada tahun 1670.{cite:wikipedia-danishmand-khan-de}{cite:wikidata-danishmand-khan} Tidak ada teks yang disebutkan di tempat kematiannya, juga tidak ada teks yang bertanggal kelahirannya: tahun 1625, yang kadang-kadang dikaitkan dengannya, tidak didokumentasikan dalam sumber catatan ini, dan sekolahnya juga tercatat sebagai 'tidak diketahui'—dia adalah seorang Persia dari Yazd, Syiah Dua Belas, bertugas di istana Sunni, dan tidak ada teks yang disebut sebagai sekolahnya sendiri.
+He died in 1670.{cite:wikipedia-danishmand-khan-de}{cite:wikidata-danishmand-khan} No text read names his place of death, and none dates his birth: the year 1625 sometimes attached to him is not attested in the sources for this record, and his faith is likewise recorded as unknown — a Persian of Twelver Yazd who served a Sunni court, with no text naming a school for the man himself.

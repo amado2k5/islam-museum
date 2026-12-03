@@ -1,14 +1,14 @@
 ---
 id: event/killing-of-ibn-aisha
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/killing-of-ibn-aisha.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/killing-of-ibn-aisha.md}
 ---
 ## Overview
-Pada tahun 210 H, Khalifah al-Ma'mun menangkap Ibn Aisha dan para pengikutnya, lalu membunuh Ibn Aisha dan menyalibkannya. {cite:tabari-tarikh-abu-al-fadl j.8 p.602} {cite:tabari-tarikh-abu-al-fadl j.8 p.603}
+In 210 H, Caliph al-Ma'mun captured Ibn Aisha and his companions, then Ibn Aisha was killed and crucified. {cite:tabari-tarikh-abu-al-fadl j.8 p.602} {cite:tabari-tarikh-abu-al-fadl j.8 p.603}
 
-## Al-Mas'udi Novel
-Menurut al-Mas'adi, al-Ma'mun dipenjara pada malam hari hingga Ibn Aisha dibunuh, dan ia adalah Abbasiyah pertama yang disalibkan dalam Islam. Muhammad ibn Ibrahim al-Ifriqi dibunuh bersamanya. Ia mengutip sebuah ayat yang dibacakan al-Ma'mun saat ia membunuhnya. {cite:muruj-al-dhahab p.428}
+## The account of al-Mas'udi
+According to al-Mas'udi, al-Ma'mun went to prison at night until Ibn Aisha was killed, and he was the first Abbasid to be crucified in Islam. Muhammad ibn Ibrahim al-Ifriqi was killed with him. He quotes a verse that al-Ma'mun is said to have recited when he killed him. {cite:muruj-al-dhahab p.428}
 
-Yang tidak dibahas di sini: alasan penangkapannya dan rincian tuduhan terhadapnya. Ini memerlukan sumber tambahan.
+What is not covered here: the reasons for his arrest and the details of the charges against him. This requires an additional source.

@@ -2,12 +2,11 @@
 id: person/qatam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/qatam.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Quttum, seorang wanita dari Kharijit, dicintai oleh Abd al-Rahman ibn Muljam dan menikahinya. Menurut al-Suyuti, mas kawinnya adalah tiga ribu dirham, seorang budak, seorang gadis penyanyi, dan Ali dibunuh. Al-Farazdaq menulis bait-bait terkenalnya tentang hal ini. {cite:tarikh-khulafa-minhaj-1434 p.296}
+Qatam, a woman of the Kharijites, whom Abd al-Rahman ibn Muljam loved and married. According to al-Suyuti, her dowry was three thousand dirhams, a slave, a singing girl, and the killing of Ali. al-Farazdaq composed his well-known verses on this. {cite:tarikh-khulafa-minhaj-1434 p.296}
 
-## Al-Mas'udi Novel
-Al-Mas'udi mengatakan bahwa ia adalah wanita tercantik pada zamannya, dan bahwa Ali membunuh ayah dan saudaranya di Nahrawan. Ketika Al-Mas'udi melamarnya, ia menetapkan syarat untuk mahar yang disebutkan pada Ibn al-Muljam. Ia mendirikan tenda di Masjid Agung dan mengasingkan diri di sana. {cite:muruj-al-dhahab p.701-702}
+## al-Mas'udi's account
+al-Mas'udi says that she was the most beautiful woman of her time, and that Ali had killed her father and brother at Nahrawan. When he proposed to her, she made the dowry mentioned above a condition on Ibn Muljam. She pitched a tent in the Great Mosque and withdrew there in seclusion. {cite:muruj-al-dhahab p.701-702}

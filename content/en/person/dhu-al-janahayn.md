@@ -2,15 +2,14 @@
 id: person/dhu-al-janahayn
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/dhu-al-janahayn.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Dhu al-Janahayn, raja yang mengumpulkan orang Persia di Nahavand, disebutkan oleh al-Mas'udi dalam narasi misi tersebut [[person/al-mughira-ibn-shuba|Al-Mughira ibn al-Shu'bah]] Dari. {cite:muruj-al-dhahab p.618}
+Dhu al-Janahayn, a king who gathered the Persians at Nihawand, mentioned by al-Mas'udi in the account of the embassy of [[person/al-mughira-ibn-shuba|al-Mughira ibn Shu'ba]] to him. {cite:muruj-al-dhahab p.618}
 
-## Kedutaan Besar
-Al-Mas'udi menceritakan bahwa ia membuat mereka menyeberangi sungai untuk menerima Al-Mughira sebagai utusan. Ia duduk di takhta dan mahkotanya di Majal, bersama putra-putra raja di Siffin. Al-Mughira terus menusuk karpet mereka dengan tombaknya untuk membuat mereka marah, lalu melompat dan duduk bersama raja di atas takhtanya. Mereka menariknya turun, dan ia berkata, "Kami tidak memperlakukan utusanmu seperti ini." {cite:muruj-al-dhahab p.618}
+## The embassy
+Al-Mas'udi reports that he had them cross their river to receive al-Mughira as an envoy. He seated him on his throne with his crown in his splendour, with the sons of kings in two rows. Al-Mughira kept piercing their carpets with his spear to anger them, then leapt up and sat with the king on his throne. They pulled him down, and he said: "We do not treat your envoys in this way." {cite:muruj-al-dhahab p.618}
 
 ## The battle
-Menurut Al-Mas'udi, Muslim menyerang mereka dengan lima atau enam sekaligus. Dhu al-Janahin jatuh dari keledai abu-abu selama pertempuran dan perutnya terluka. {cite:muruj-al-dhahab p.619}
+According to al-Mas'udi, the Muslims crept up to them five or six at a time. Dhu al-Janahayn fell from a grey mule during the battle and his belly was split open. {cite:muruj-al-dhahab p.619}

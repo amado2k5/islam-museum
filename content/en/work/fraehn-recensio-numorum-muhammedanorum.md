@@ -2,16 +2,22 @@
 id: work/fraehn-recensio-numorum-muhammedanorum
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/fraehn-recensio-numorum-muhammedanorum.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/fraehn-recensio-numorum-muhammedanorum-1826 scan pp. 10, 13, 15–20"
+  translator_of: content/ar/work/fraehn-recensio-numorum-muhammedanorum.md
 ---
-## Ringkasan
-"Tawaran Pabrik Uang Mohammedan" adalah bagian pertama dari karya Martin Frein yang Kristen tentang koin Islam yang disimpan di Museum Asia Akademi Ilmu Pengetahuan Kekaisaran di St. Petersburg, diterbitkan oleh penerbit akademi pada tahun 1826. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 10} Judulnya menyatakan bahwa Vrén menafsirkan koin-koin ini dan mengaturnya dengan pengantar serta kaligrafi, penjelasan linguistik, dan sejarah, serta menambahkan tablet tembaga untuk menyorotnya. Bagian ini mencakup pameran semua koin museum beserta interpretasi atas tulisan-tulisan mereka. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 10} Saya dedikasikan ini untuk Presiden Akademi, Sergey Ovarov. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 13}
+## Summary
+The *Recensio* is the first volume of Christian Martin Fraehn's work on the Islamic coins held in the Asiatic Museum of the Imperial Academy of Sciences in St Petersburg, printed by the Academy press in 1826. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 10} Its title says Fraehn interpreted and arranged the coins with prolegomena and a palaeographic, philological and historical commentary, adding copper plates of the more notable ones, and that this volume contains the review of all the Museum's coins with interpretations of their legends. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 10} It is dedicated to the Academy's president, Sergei Uvarov. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 13}
 
-## Sejarah grup di latar depan
-- Vrein mengatakan ia tidak tahu pasti kapan koin-koin itu dikumpulkan dan siapa yang mengumpulkannya, tetapi ia percaya asal-usulnya kembali ke Peter yang Agung, yang memerintahkan pengumpulan barang antik dan barang-barang langka, termasuk yang digali dari makam di Siberia, serta memerintahkan restorasi reruntuhan kota Bulgar di Sungai Volga. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 15} {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 16}
-- Sebagian besar yang ia temukan di museum adalah koin kuno tipe yang dicetak dari pedalaman Rusia: koin khalifah, terutama Samanid dan Joji (Golden Horde), dan kemudian koin dari India, Turki, dan Persia. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 17}
-- Kahr dipanggil dari Leipzig pada tahun 1731 untuk menafsirkan koin Timur di museum. Ia membungkus setiap keping dengan kertas dengan nama penguasa, kota, dan tahun, tetapi Frein mengatakan ia menemukan Kahr sering melakukan kesalahan dan mengusulkan interpretasinya. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 18} {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 19}
-- Koin Islam di museum pada tahun 1817 berjumlah sekitar 19.800 koin, ketika akademi memintanya untuk memeriksa, mengatur, dan mendeskripsikannya setelah ia pindah dari Kazan. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 18}
-- Ia terhambat oleh banyaknya duplikat, karena beberapa koin Samanid dan Jogian ditemukan dalam seratus, dua ratus, atau lebih dari tiga ratus eksemplar, sehingga pada akhir tahun 1817, ia memilah 14.574 koin. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 20}
+## The collection's history in the preface
+- Fraehn says he cannot tell for certain when and by whom the coins were gathered, but traces their beginnings to Peter the Great, who ordered antiquities and rarities collected, including finds from Siberian graves, and ordered the remains of the city of Bulghar on the Volga repaired. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 15} {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 16}
+- Most of the older coins he found in the Museum were of the kinds dug up from Russian soil: caliphal coins and above all Samanid and Jochid (Golden Horde) ones; the later ones were mostly Indian, Turkish and Persian. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 17}
+- Kehr was called from Leipzig in 1731 to interpret the Museum's oriental coins and wrapped each in a paper noting ruler, city and year, but Fraehn found him often badly wrong and discarded his interpretations. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 18} {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 19}
+- In 1817, when the Academy entrusted him with examining, arranging and describing them after he left Kazan, the Museum's Islamic coins numbered about 19,800. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 18}
+- The mass of duplicates slowed him: of some Samanid and Jochid coins he found a hundred, two hundred or over three hundred specimens, and by the end of 1817 he had set aside 14,574 duplicates. {cite:fraehn-recensio-numorum-muhammedanorum-1826 p. 20}

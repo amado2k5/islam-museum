@@ -2,14 +2,13 @@
 id: event/demolition-of-husayn-tomb
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/demolition-of-husayn-tomb.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Pada tahun 236 H, Khalifah [[person/al-mutawakkil|Al-Mutawakkil]] Ia memerintahkan pembongkaran makam Hussein dan rumah-rumah di sekitarnya, mengubah lokasi tersebut menjadi lahan pertanian, dan mencegah orang mengunjunginya. Situs tersebut dibajak dan tetap menjadi gurun. {cite:tarikh-khulafa-minhaj-1434 p.539}
+In 236 AH the caliph [[person/al-mutawakkil|al-Mutawakkil]] ordered the tomb of al-Husayn and the houses around it demolished, the place to be made into farmland, and people were forbidden to visit it. The site was ploughed and remained a desert. {cite:tarikh-khulafa-minhaj-1434 p.539}
 
-## Reaksi
-Al-Suyuti mengatakan bahwa Al-Mutawakkil dikenal karena permusuhannya terhadap keluarga Nabi, dan umat Muslim merasa terluka karenanya. Orang-orang Baghdad menulis kutukan terhadapnya di dinding dan masjid, dan para penyair mengejeknya. Di antara ayat-ayat yang disampaikan, disebutkan bahwa Umayyah secara tidak adil membunuh putra putri Nabi mereka, dan kerabat dari pihak ayahnya membawa anak itu ke kuburnya, dihancurkan. {cite:tarikh-khulafa-minhaj-1434 p.539}
+## The reactions
+al-Suyuti says that al-Mutawakkil was known for hostility to the Prophet's family, and that the Muslims were pained by it. The people of Baghdad wrote curses against him on the walls and the mosques, and poets satirised him. Among the verses transmitted is one saying that if the Umayyads had killed the son of the daughter of their Prophet unjustly, his own paternal kin had brought upon his tomb the same thing, demolished. {cite:tarikh-khulafa-minhaj-1434 p.539}
 
-## Catatan
-Deskripsi "Family Hostile" ditulis dengan kata-kata Al-Soyuti. File tersebut tidak memuat sumber sekunder dan membutuhkan sumber tambahan.
+## Note
+The description "hostile to the family" is in al-Suyuti's words. The file does not include a second source, and it needs an additional source.

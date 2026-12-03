@@ -2,14 +2,13 @@
 id: person/hasan-al-utrush
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hasan-al-utrush.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Al-Hasan ibn Ali Al-Alawi, yang dikenal sebagai Al-Atrash, adalah salah satu Ala pada masa Abbasiyah. Al-Suyuti menyebutkan dalam "Tarikh al-Khilafa" bahwa Daylam, yang merupakan Majus, memeluk Islam di bawah pemerintahannya pada tahun 302 H. {cite:tarikh-khulafa-minhaj-1434 p.588}
+Al-Hasan ibn Ali al-Alawi, known as al-Utrush, an Alid of the Abbasid period. Al-Suyuti in "Tarikh al-Khulafa" reports that the Daylam, who had been Magians, embraced Islam at his hand in 302 AH. {cite:tarikh-khulafa-minhaj-1434 p.588}
 
-## Akhir hidupnya adalah di Al-Masoudi
-Al-Mas'udi menceritakan bahwa ia dikalahkan di depan tempat Bin Kaki al-Daylami dan dikejar oleh ksatria dari Khorasan, pegunungan, Daylam, dan Turki, termasuk Asfir ibn Shiruyya. Ia mundur ke sebuah pabrik di dekat A'mul, ibu kota Tabaristan, ketika para pendukungnya meninggalkannya dan dibunuh di sana. {cite:muruj-al-dhahab p.721}
+## His end in al-Mas'udi
+Al-Mas'udi reports that he was routed before Makan ibn Kaki al-Daylami, and horsemen from Khurasan, the Jabal, the Daylam and the Turks pursued him, among them Asfar ibn Shiruyah. He withdrew to a mill near Amul, the capital of Tabaristan, when his supporters had abandoned him, and was killed there. {cite:muruj-al-dhahab p.721}
 
-Halaman ini hanya mengandalkan dua sumber, dan Anda membutuhkan sumber tambahan.
+This page relies on only two sources, and needs an additional source.

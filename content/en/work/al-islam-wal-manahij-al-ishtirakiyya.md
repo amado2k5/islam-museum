@@ -2,11 +2,10 @@
 id: work/al-islam-wal-manahij-al-ishtirakiyya
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-islam-wal-manahij-al-ishtirakiyya.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Buku "Islam dan Metode Sosialis" karya Muhammad Al-Ghazali, di mana penulis membandingkan prinsip ekonomi Islam dengan pendekatan sosialis yang dikenal pada zamannya. Pendahuluan edisi tersebut menyatakan bahwa ini merupakan kelanjutan dari buku sebelumnya berjudul "Islam dan Kondisi Ekonomi." {cite:islam-wal-manahij-nahdat-misr-2005 p.2} {cite:islam-wal-manahij-nahdat-misr-2005 p.5}.
+## Summary
+"Islam and Socialist Methods" by Muhammad al-Ghazali, in which the author compares the economic principles of Islam with the socialist approaches known in his age. The preface to the edition says that it is a sequel to an earlier book titled "Islam and Economic Conditions" {cite:islam-wal-manahij-nahdat-misr-2005 p.2} {cite:islam-wal-manahij-nahdat-misr-2005 p.5}.
 
-## Posisi Penulis
-Kritik buku terhadap sosialisme adalah pembacaan penulis sendiri, dan disajikan di sini dengan cara ini, bukan sebagai penilaian umum dari museum. Pendahuluan ini memerlukan pembacaan yang lebih luas terhadap buku dan sumber independen sebelum dapat diberikan kerangka yang menempatkan pembacaan ini dalam yurisprudensi Sunni dan pemikiran ekonomi.
+## The author's position
+The book's critique of socialism is the author's own reading, and it is presented here in that way, not as a general judgement by the museum. The entry needs a wider reading of the book and independent sources before it can be given the frame that places this reading within Sunni jurisprudence and economic thought.

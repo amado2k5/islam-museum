@@ -2,31 +2,30 @@
 id: person/alladiya-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/alladiya-khan.md}
+translators: []
 ---
 
-# Allah Dia Khan
+# Alladiya Khan
 
-**Allah Dia Khan** (10 Agustus 1855 – 16 Maret 1946), lahir dengan nama **Ghulam Ahmad Khan**, adalah seorang penyanyi klasik India yang mendirikan Jaipur-Atrauli Grana, terkenal karena menghidupkan kembali, menafsirkan ulang, dan menciptakan banyak raghat langka, dengan nama-nama seperti Kisarpai Kirkar dan Mogobai Kordikar. Ia tidak memiliki artikel di Wikipedia bahasa Arab; teks ini ditulis dari artikel berbahasa Inggris dan Urdu serta dari sumber Wikidata.{cite:wikipedia-alladiya-khan-en}{cite:wikipedia-alladiya-khan-ur}
+**Alladiya Khan** (10 August 1855 – 16 March 1946), born **Ghulam Ahmad Khan**, was an Indian Hindustani classical singer who founded the Jaipur-Atrauli gharana, recognised for his revival, reinterpretation and creation of many rare ragas and compositions and for disciples such as Bhaskarbuwa Bakhale, Kesarbai Kerkar and Mogubai Kurdikar.{cite:wikipedia-alladiya-khan-en}
 
-## Kehidupan Awal dan Pendidikan
+## Early life and training
 
-Ia lahir pada 10 Agustus 1855 di desa Uniyara di distrik Tunk, Negara Bagian Jaipur saat itu, dalam keluarga musisi Muslim Syiah yang asal-usulnya berasal dari Brahma Goud dari Gutra Chandelia, dan mereka telah memeluk Islam selama era Mughal.{cite:wikipedia-alladiya-khan-en} Ayahnya, Ahmad Khan, meninggal muda, sehingga pamannya Jahangir dari Jaipur mengajarinya Droupad selama lima tahun, lalu penunggang kuda selama delapan tahun lagi, berlatih latihan belta selama enam jam sehari hingga ia berusia lima puluh tahun.{cite:wikipedia-alladiya-khan-en}{cite:wikipedia-alladiya-khan-ur}
+He was born on 10 August 1855 at Uniara, a small village in Tonk then under Jaipur State, to a Shia Muslim family of musicians; the family traced its history to the Gaud Brahmins of the Shandilya gotra, having converted to Islam during the Mughal era.{cite:wikipedia-alladiya-khan-en} His father Ahmed Khan died early, and his uncle Jehangir, of Jaipur, taught him dhrupad for five years and then khayal for another eight; he practised palta exercises for six hours daily well into his fifties.{cite:wikipedia-alladiya-khan-en}{cite:wikipedia-alladiya-khan-ur}
 
 ## Career
 
-Khan melayani di berbagai istana raja-raja Rajasthan, berkeliling Bihar, Patna, Allahabad, Nepal, dan Baroda, bernyanyi di hadapan raja sejak muda.{cite:wikipedia-alladiya-khan-en} Di usia akhir tiga puluhan, ia menegangkan suaranya sebagai respons atas permintaan salah satu patronnya, sehingga kehilangan suaranya selama sekitar dua tahun. Dikatakan bahwa suara terbatas yang ia pulihkan menyebabkan munculnya gaya bernyanyi Jaipur-Atrali.{cite:wikipedia-alladiya-khan-en} Dari tahun 1895 hingga 1922, ia menetap di Kolhapur sebagai musisi istana untuk Maharaja Shahu, kemudian pada tahun 1922 setelah kematian raja pindah ke Bombay, di mana ia belajar di bawah banyak murid dan bernyanyi dalam pertemuan hingga kematiannya.{cite:wikipedia-alladiya-khan-en}{cite:wikipedia-alladiya-khan-ur}
+Khan served at the courts of various kings of Rajasthan and toured Bihar, Patna, Allahabad, Nepal and Baroda to perform for kings in the early part of his life.{cite:wikipedia-alladiya-khan-en} In his late thirties, overextending his voice at a patron's request, he lost it for nearly two years; the limitations of the voice he recovered are said to have led to the conception of what became the Jaipur-Atrauli gayaki.{cite:wikipedia-alladiya-khan-en} From 1895 to 1922 he was settled at Kolhapur as court musician to Shahu Maharaj, and in 1922, after the king's death, he moved to Mumbai, where he taught many disciples and sang in mehfils until his death.{cite:wikipedia-alladiya-khan-en}{cite:wikipedia-alladiya-khan-ur}
 
-## Musik dan Dampaknya
+## Music and legacy
 
-Ia dikenal karena menciptakan dan menghidupkan kembali banyak ragat kompleks, termasuk Nath Kamud, Bob Nath, Kaunsi Kannada, Sampurna Malkauns, Basanti Kedar, Shoda Nath, dan Malavi, beberapa di antaranya berasal dari tradisi musik Haveli di Rajasthan utara tempat ia tumbuh.{cite:wikipedia-alladiya-khan-en} Ia tidak pernah diizinkan merekam suaranya karena takut dengan gaya suaranya, dan kisah muridnya Dondottai Kulkarni, yang diwariskan melalui putra bungsunya Burji Khan, menjadi subjek novel Namita Devidayal "The Music Room" (2007).{cite:wikipedia-alladiya-khan-en} Autobiografinya, yang diceritakan oleh cucunya Azizuddin Khan, diterjemahkan ke dalam bahasa Inggris dengan judul 'My Life' (Calcutta, 2000).{cite:wikipedia-alladiya-khan-en}
+He was acknowledged for creating and resurrecting many complex ragas — among them Nat Kamod, Bhoop Nat, Kaunsi Kanada, Sampoorna Malkauns, Basanti Kedar, Shuddha Nat and Malavi — drawing several from the Haveli sangeet tradition of northern Rajasthan in which he had grown up.{cite:wikipedia-alladiya-khan-en} He never allowed his voice to be recorded, fearing for his style; the story of his disciple Dhondutai Kulkarni, transmitted through his youngest son Bhurji Khan, became the subject of Namita Devidayal's novel *The Music Room* (2007).{cite:wikipedia-alladiya-khan-en} His autobiography, narrated to his grandson Azizuddin Khan, appeared in English translation as *My Life* (Thema, Kolkata, 2000).{cite:wikipedia-alladiya-khan-en} An annual Ustad Alladiya Khan Music Festival is held in Mumbai and Dharwad in his honour.{cite:wikipedia-alladiya-khan-en}
 
 ## Death
 
-Allah Dia Khan meninggal di Bombay pada 16 Maret 1946.{cite:wikipedia-alladiya-khan-en}{cite:wikipedia-alladiya-khan-ur}
+Alladiya Khan died in Bombay on 16 March 1946.{cite:wikipedia-alladiya-khan-en}{cite:wikipedia-alladiya-khan-ur}
 
-## Referensi
+## Sources
 
 - {cite:wikipedia-alladiya-khan-en}
 - {cite:wikipedia-alladiya-khan-ur}

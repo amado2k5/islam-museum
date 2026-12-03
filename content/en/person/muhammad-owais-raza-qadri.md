@@ -2,28 +2,27 @@
 id: person/muhammad-owais-raza-qadri
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-owais-raza-qadri.md}
+translators: []
 ---
-## Ringkasan
-Muhammad Owais Raza Qadri adalah seorang penyanyi pidato perpisahan asal Pakistan, yang dalam biografi populer digambarkan sebagai 'raja tak bermahkota' di antara para penyiar sina di dunia. Ia dikenal karena suaranya yang merdu dan gaya mengekspresikan cinta serta penghormatan kepada Nabi Muhammad. {cite:islamiclyrics-owais-raza-qadri}
+## Summary
+Muhammad Owais Raza Qadri is a Pakistani naat reciter (naat khawan) celebrated for his melodious voice and for the love and reverence his recitations express for the Prophet Muhammad. {cite:islamiclyrics-owais-raza-qadri} The circulated biography calls him the "crownless king" of present-day sana khawans (reciters of praise). {cite:islamiclyrics-owais-raza-qadri}
 
 ## Career
-Ia mulai menyanyikan na'at pada usia delapan tahun, terinspirasi oleh Haj Youssef Ashrafi, yang mengadopsinya sebagai cita-cita di antara para penyanyi na'at. {cite:islamiclyrics-owais-raza-qadri} Album pertamanya dirilis pada tahun 1983, diikuti oleh serangkaian album setelahnya. {cite:islamiclyrics-owais-raza-qadri}
+He started reciting naats at the age of eight, inspired by AlHaaj Yousuf Ashrafi, the naat khawan he took as his ideal. {cite:islamiclyrics-owais-raza-qadri} His first album was released in 1983, and numerous albums have followed since. {cite:islamiclyrics-owais-raza-qadri}
 
-Yang ia cintai adalah kata-kata Imam Ahmad Reza Khan Al-Barilavi, yang disebut biografi sebagai kepribadian favoritnya. {cite:islamiclyrics-owais-raza-qadri} Ia telah melakukan tur ke banyak negara sebagai penyanyi, termasuk Inggris, Dubai, Irak, Iran, India, Afrika Selatan, Zimbabwe, Tanzania, Malawi, Kenya, dan Suriah. {cite:islamiclyrics-owais-raza-qadri}
+The kalam he most likes to recite is that of Ahmad Raza Khan Barelvi, whom the biography names as his favourite personality. {cite:islamiclyrics-owais-raza-qadri} He has travelled to many countries to recite, including England, Dubai, Iraq, Iran, India, South Africa, Zimbabwe, Tanzania, Malawi, Kenya and Syria. {cite:islamiclyrics-owais-raza-qadri}
 
-Biografi tersebut menyebutkan bahwa pencapaian akademisnya mencapai tahap menengah, bahwa Umrah pertamanya pada tahun 1992, dan ziarah pertamanya pada tahun 1996. {cite:islamiclyrics-owais-raza-qadri}
+The biography records that he is educated to intermediate level, that his first Umra was in 1992 and his first Hajj in 1996. {cite:islamiclyrics-owais-raza-qadri}
 
-## Penghargaan
-Sebagai pengakuan atas jasanya dalam penyebaran naat, pemerintah Pakistan menobatkannya sebagai Best Naat Khawan Chanter pada tahun 2007. {cite:islamiclyrics-owais-raza-qadri} Pada tahun 2008, ia dianugerahi medali perak dalam upacara penghormatan Barakati Foundation atas jasanya. {cite:islamiclyrics-owais-raza-qadri}
+## Recognition
+In recognition of his services to the promotion of naats, the Government of Pakistan named him Best Naat Khawan in 2007. {cite:islamiclyrics-owais-raza-qadri} In 2008 the Barkati Foundation ceremonially weighed him in silver in honour of the same services. {cite:islamiclyrics-owais-raza-qadri}
 
-## Dampak dan Audiens
-Saluran YouTube resminya (@owaisrazaqadriofficial) mencapai 1.340.000 pelanggan dan 253.250.714 penayangan di 1.168 klip per 5 November 2026 — angka untuk platform yang sudah usang, belum diverifikasi oleh museum. {cite:vidiq-owais-raza-qadri} Saluran ini didirikan pada 24 Mei 2017, dan klip dengan jumlah penonton terbanyak berjudul "Gham Hogaye Beshumar," dengan sekitar 15,69 juta penayangan. {cite:vidiq-owais-raza-qadri}
+## Reach
+His official YouTube channel, @owaisrazaqadriofficial, counted 1,340,000 subscribers, 253,250,714 total views and 1,168 videos as of 5 November 2026 — dated platform figures, not museum-verified facts. {cite:vidiq-owais-raza-qadri} The channel was created on 24 May 2017, and its most-viewed upload is his naat "Gham Hogaye Beshumar", at 15.69 million views. {cite:vidiq-owais-raza-qadri}
 
-## Catatan dalam Sejarah
-Salinan biografi yang beredar berbeda dalam tanggal lahirnya; mereka menyebutkan 8 Juli 1970 di beberapa salinan dan 17 Oktober 1969 di salinan lain; oleh karena itu, museum tidak mencatat tanggal lahirnya. {cite:islamiclyrics-owais-raza-qadri}
+## A note on dates
+Copies of the same circulated biography disagree about his birth date, giving 8 July 1970 in some copies and 17 October 1969 in others, so this museum records no birth date for him. {cite:islamiclyrics-owais-raza-qadri}
 
-## Referensi
-- Situs lirik Islam, «Owais Qadri Lyrics, Naats, Videos & Albums», seperti yang dibaca pada 5 November 2026. {cite:islamiclyrics-owais-raza-qadri}
-- situs web vidIQ, statistik saluran Owais Reda Qadri, diperbarui pada 5 November 2026. {cite:vidiq-owais-raza-qadri}
+## References
+- Islamic Lyrics, "Owais Qadri Lyrics, Naats, Videos & Albums", as read on 5 November 2026. {cite:islamiclyrics-owais-raza-qadri}
+- vidIQ, "Owais Raza Qadri YouTube Stats", updated 5 November 2026. {cite:vidiq-owais-raza-qadri}

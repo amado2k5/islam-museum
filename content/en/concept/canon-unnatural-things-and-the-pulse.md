@@ -2,11 +2,10 @@
 id: concept/canon-unnatural-things-and-the-pulse
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-unnatural-things-and-the-pulse.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Dalam bab kesembilan belas dan terakhir tentang denyut nadi, Ibn Sunnah merangkum cara-cara hal-hal yang bertentangan dengan alam mengubah bentuk denyut nadi {cite:canon-ibn-sina-print-v1 p.182}.
+## Summary
+In the nineteenth chapter, the last on the pulse, Ibn Sina sums up the ways in which things contrary to nature change the form of the pulse {cite:canon-ibn-sina-print-v1 p.182}.
 
-## Tiga cara
-Hal-hal ini mengubah denyut nadi dengan tiga cara: karena suasana hati buruk yang mereka sebabkan, di mana denyut setiap suasana hati sudah diketahui sebelumnya; dengan menekan gaya sehingga denyut menjadi tidak merata; dan jika tekanan terlalu besar tanpa keteraturan atau ukuran, tekanan adalah kelebihan materi, baik membengkak maupun tidak; atau dengan melarutkan daya, sehingga denyut menjadi lemah, seperti yang terjadi pada rasa sakit hebat dan rasa sakit psikologis yang larut dengan intens {cite:canon-ibn-sina-print-v1 p.182}.
+## Three ways
+These things change the pulse in one of three ways: by the bad temperament they bring about, the pulse of each temperament being already known; by pressing power, so that the pulse becomes uneven, and if the pressure is very great without order or measure, the presser being any material excess, swelling or not; or by dissolving power, so that the pulse becomes weak, as severe pain and strongly dissolving psychic pains do {cite:canon-ibn-sina-print-v1 p.182}.

@@ -2,13 +2,12 @@
 id: person/al-muhalhil
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-muhalhil.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Penyair Uday bin Rabi'ah al-Taghlibi, yang dikenal sebagai kosmolog Abu Layla dan dijuluki "Sir Salim," adalah seorang penyair. [[group/banu-taghlib|Bani Taghlib]] dan saudara laki-laki [[person/kulayb-ibn-rabia|Kulayb bin Rabiah]]. Ibn al-Athir mengatakan bahwa ia adalah ayah dari Layla, ibu dari Amr ibn Kulthum. {cite:kamil-ibn-al-athir p.392}
+Al-Muhalhil Adi ibn Rabi'a al-Taghlibi, known by the kunya Abu Layla and the title "Zir Salim", a poet of the [[group/banu-taghlib|Banu Taghlib]] and the brother of [[person/kulayb-ibn-rabia|Kulayb ibn Rabi'a]]. Ibn al-Athir says that he was the father of Layla, the mother of Amr ibn Kulthum. {cite:kamil-ibn-al-athir p.392}
 
-## Balas dendam dari klip
-Ketika [[person/jasas-ibn-murra|Jasas bin Murrah]] Ia membunuh saudaranya Kulayb, sehingga Al-Muhal mencari balas dendam. Perang Basus pecah antara ia dan Al-Bakr, dan Ibn al-Athir mengatakan perang itu berlangsung selama empat puluh tahun. Ia menjadikannya peribahasa di kalangan orang Arab karena lamanya perang dan kesabaran balas dendam. {cite:kamil-ibn-al-athir p.392}
+## Vengeance for Kulayb
+When [[person/jasas-ibn-murra|Jassas ibn Murra]] killed his brother Kulayb, al-Muhalhil sought vengeance. The war of al-Basus broke out between him and Bakr, and Ibn al-Athir says it lasted forty years. He makes him a proverb among the Arabs for the length of war and the patience of vengeance. {cite:kamil-ibn-al-athir p.392}
 
-Tanggal lahir dan wafatnya memerlukan sumber tambahan.
+His birth and death dates need an additional source.

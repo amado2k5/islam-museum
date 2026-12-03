@@ -1,15 +1,15 @@
 ---
 id: event/am-al-jamaa
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/am-al-jamaa.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/event/am-al-jamaa.md}
 ---
 ## Overview
-Tahun persatuan (um al-Jama'ah) setara dengan 41 jam, yaitu tahun di mana [[person/hasan-ibn-ali|Al-Hassan]] Turun tahta demi [[person/muawiya-ibn-abi-sufyan|Muawiya]]. Muawiya kemudian mengambil alih kekhalifahan pada bulan Rabi' al-Khair, yang juga dikenal sebagai Jumada al-Ula. {cite:tarikh-khulafa-minhaj-1434 p.325}
+The Year of Unity (Am al-Jama'a) corresponds to 41 hours, the year in which [[person/hasan-ibn-ali|al-Hasan]] abdicated the caliphate in favor of [[person/muawiya-ibn-abi-sufyan|Mu'awiya]]. Mu'awiya then took control of the caliphate in the month of Rabi' al-Akhir or Jumada al-Ula. {cite:tarikh-khulafa-minhaj-1434 p.325}
 
-## Nama
-Tahun itu dinamai demikian karena komunitas tersebut bersatu di bawah satu khalifah. Pada tahun yang sama, Muawiya mengangkat Marwan ibn al-Hakam sebagai gubernur Al-Munawwarah. {cite:tarikh-khulafa-minhaj-1434 p.325}
+## The name
+That year was so named because the community had gathered under a single caliph. It was also that year that Mu'awiya appointed Marwan ibn al-Hakam governor of Medina. {cite:tarikh-khulafa-minhaj-1434 p.325}
 
-## Catatan
-Ciuti tidak mengonfirmasi tanggal pasti bulan tersebut. Tanggal kalender Gregorian adalah kesimpulan yang didasarkan pada satu sumber dan memerlukan konfirmasi dari sumber tambahan.
+## Note
+al-Suyuti does not confirm the exact date of the month. The date of the Gregorian calendar is a deduction based on a single source and requires an additional source to be confirmed.

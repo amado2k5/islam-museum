@@ -2,27 +2,26 @@
 id: person/moshood-abiola
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/moshood-abiola.md}
+translators: []
 ---
 
-# Mashoud Abiola
+# Moshood Abiola
 
-Mashood Kashimawo Olawale Abiola (24 Agustus 1937 – 7 Juli 1998) adalah seorang pengusaha, penerbit, dan politisi Nigeria dari Abeokuta. Ia membangun kerajaan bisnis yang luas, bekerja di ITT, dan mendirikan kelompok surat kabar Concord, menjadi salah satu pria terkaya di Afrika {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}. (Ia tidak memiliki artikel dalam bahasa Arab atau Urdu di Wikipedia; teks ini ditulis dari artikel bahasa Inggris dan Wikidata.) 
+Moshood Kashimawo Olawale Abiola (24 August 1937 – 7 July 1998) was a Nigerian business magnate, publisher and politician from Abeokuta. He built a sprawling business empire, worked for ITT and founded the Concord group of newspapers, and became one of Africa's wealthiest men {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}.
 
-## Pemilihan 12 Juni
+## The June 12 election
 
-Abiola mencalonkan diri sebagai presiden atas nama Partai Sosial Demokrat dan Babagana Kengibe sebagai wakilnya, mengalahkan Bashir Tufa, kandidat Kongres Nasional dari Partai Republik, dalam pemilihan 12 Juni 1993 dan bahkan memenangkan masa jabatan rivalnya di Kano. Pengamat lokal dan internasional menggambarkan pemilihan tersebut sebagai yang paling panas dan adil dalam sejarah Nigeria, tetapi Presiden militer Ibrahim Babangida membatalkan hasil sebelum selesai, yang menyebabkan krisis politik {cite:wikipedia-moshood-abiola-en}.
+Standing for the Social Democratic Party with Baba Gana Kingibe as his running mate, Abiola contested the presidential election of 12 June 1993 and defeated Bashir Tofa of the National Republican Convention, winning even in his opponent's home state of Kano. National and international observers called it Nigeria's freest and fairest election, but the military president, Ibrahim Babangida, annulled the results before they were completed, provoking a political crisis {cite:wikipedia-moshood-abiola-en}.
 
-## Penangkapan dan Kematian
+## Detention and death
 
-Pada Juni 1994, Abiola menyatakan dirinya sebagai presiden yang sah dan ditangkap oleh otoritas Sani Abasha. Istrinya, Qadiret, seorang pendukung utama kemenangannya, dibunuh pada tahun 1996. Abiola meninggal dalam tahanan di Abuja pada 7 Juli 1998, tepat malam sebelum pembebasannya yang dinantikan {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}. Pada tahun 2018, Presiden Muhammadu Buhari secara anumerta menganugerahkan kepadanya Ordo Panglima Tertinggi Republik Federal, medali yang biasanya diperuntukkan bagi kepala negara, dan menjadikan 12 Juni sebagai Hari Demokrasi Nigeria untuk menghormatinya {cite:wikipedia-moshood-abiola-en}.
+In June 1994 Abiola declared himself the lawful president and was arrested and detained by the regime of Sani Abacha. His wife Kudirat, a leading campaigner for the restoration of his mandate, was assassinated in 1996. Abiola died in detention in Abuja on 7 July 1998, on the eve of his expected release {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}. In 2018 President Muhammadu Buhari awarded him the Grand Commander of the Order of the Federal Republic posthumously — an honour normally reserved for heads of state — and moved Nigeria's Democracy Day to 12 June in his honour {cite:wikipedia-moshood-abiola-en}.
 
-## Afiliasi menurut sumber
+## Affiliation, as the sources attest it
 
-Artikel berbahasa Inggris menggambarkan Abiola sebagai "Muslim Selatan," menyebutkan keanggotaannya di Asosiasi Ansar al-Din, dan surat kabarnya "Concord" mendukung berbagai tujuan Islam termasuk pembentukan Pengadilan Banding Syariah di Barat Daya, aksesi Nigeria ke Organisasi Kerja Sama Islam, dan gelar "Baba Adini Europaland" yang diberikan kepadanya oleh ulama Muslim pada tahun 1984 {cite:wikipedia-moshood-abiola-en}. Namun, keanggotaan dalam asosiasi Islam, dukungan publik terhadap tujuan Islam, dan gelar kehormatan adalah afiliasi, aktivitas, dan kehormatan, bukan penunjukan sekte; Wikidata sudah cukup dengan nilai 'Islam,' dan tidak ada sumber yang menyebutkan aliran yurisprudensi. Oleh karena itu, catatan tersebut tidak menyebutkan afiliasinya. {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}.
+The English article's text calls Abiola personally "a Southern Muslim", records his membership of the Ansar-Ud-Deen society, his support through the National Concord for Islamic causes including a Sharia Court of Appeal in the south-west, and the title Baba Adinni of Yorubaland conferred on him by Muslim clerics in 1984. Membership of a Muslim society, public support for Islamic causes and a clerical title are association, activity and honour, not the naming of a school; Wikidata gives only Islam, and no source used names a madhhab. The record therefore keeps his affiliation unknown {cite:wikipedia-moshood-abiola-en} {cite:wikidata-moshood-abiola}.
 
 ## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Setiap ulasan artikel ini bertanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -2,20 +2,16 @@
 id: concept/dhul-hijja-month
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/dhul-hijja-month.md}
+translators: []
 ---
-## Definisi
-Dhu al-Hijjah, bulan kedua belas dan terakhir, adalah bulan suci ketiga berturut-turut, dinamai karena orang Arab melaksanakan Haji kepada Rumah Allah pada masa itu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Definition
+Dhu al-Hijja is the twelfth and last month, the third of the consecutive sacred months, named because the Arabs make the pilgrimage to God's house in it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## Sepuluh pertama
-Sepuluh hari pertama Dhu al-Hijjah adalah hari-hari terbaik dalam setahun; tidak ada hari perbuatan benar yang lebih disukai Allah daripada hari-hari ini. Disarankan untuk menambah Tahleel, Takbir, dan puji Allah selama hari-hari tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## The first ten days
+The first ten days of Dhu al-Hijja are the best days of the year: no days are more beloved to God for righteous work than these, and the tahlil, takbir and tahmid are multiplied in them. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
 
-## Hari Arafah dan pembantaian
-Hari Arafah adalah hari kesembilan Dhu al-Hijjah, dan puasa bagi non-jamaah ditebus pada tahun sebelum dan sesudahnya, serta hari kesepuluh, yaitu hari Idul Fitri dan upacara utama Haji. {cite:mubarakpuri-raheeq}
+## 'Arafa and the sacrifice
+The day of 'Arafa is the ninth of Dhu al-Hijja; its fast for the non-pilgrim expiates the year before and the year after. The day of sacrifice is the tenth, the feast of the sacrifice and the greatest rites of the hajj. {cite:mubarakpuri-raheeq}
 
-## Hari-hari Tashreeq
-Hari-hari Tashreeq adalah hari kesebelas, kedua belas, dan ketiga belas, yaitu hari makan, minum, dan mengingat Allah. Berpuasa hanya diperbolehkan bagi mereka yang tidak menemukan persembahan dalam Tamattu'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
-
-## In the Encyclopedia of Islamic Content
-Kartu Dhu al-Hijjah didefinisikan sebagai bulan kedua belas tahun lunar Hijriah, yang diambil setelah Dhu al-Qi'dah. Disebutkan bahwa kartu ini dinamai demikian karena Haji dilakukan pada masa itu dan merupakan salah satu bulan suci. Dikatakan bahwa bertempur selama bulan-bulan suci dilarang pada era pra-Islam sebelum Islam, karena orang Arab mewarisinya dari agama Ibrahim, sampai-sampai seorang pria di antara mereka akan bertemu dengan pembunuh ayah atau saudaranya di sana, meninggalkannya sendirian {cite:islamenc 105/1662}.
+## The days of Tashriq
+The days of Tashriq are the eleventh, twelfth and thirteenth — days of eating, drinking and remembrance of God — whose fast is unlawful save for one without a sacrificial animal in tamattu'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}

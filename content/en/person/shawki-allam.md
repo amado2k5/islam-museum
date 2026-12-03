@@ -2,28 +2,27 @@
 id: person/shawki-allam
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shawki-allam.md}
+translators: []
 ---
 
-# Shawqi Allam
+# Shawki Allam
 
 ## Summary
 
-Shawky Ibrahim Abdel Karim Allam (lahir 12 Agustus 1961) adalah seorang ahli hukum Mesir dan profesor hukum di Universitas Al-Azhar. Ia menjabat sebagai Mufti Agung Mesir dari tahun 2013 hingga 11 Agustus 2024.{cite:wikipedia-shawki-allam-ar} Ia digantikan oleh Ali Gomaa dan digantikan oleh Nazir Ayad.{cite:wikipedia-shawki-allam-en}
+Shawki Allam (born 12 August 1961) is an Egyptian jurist and professor of jurisprudence at Al-Azhar University who served as Grand Mufti of Egypt from 2013 to 11 August 2024.{cite:wikipedia-shawki-allam-en}{cite:wikipedia-shawki-allam-ar} He succeeded Ali Gomaa in the office and was succeeded by Nazir Ayyad.{cite:wikipedia-shawki-allam-en}
 
-## Latar Belakang Akademik dan Karier
+## Early life and academic career
 
-Ia lahir di desa Zawiya Abu Shusha di distrik Delengat, Gubernur Beheira.{cite:wikipedia-shawki-allam-ar} Ia meraih gelar PhD dalam bidang hukum dari Universitas Al-Azhar pada tahun 1996, memimpin Departemen Hukum di cabang universitas di Tanta, dan dipinjamkan ke Institut Syariah di Kesultanan Oman dari tahun 2001 hingga 2010.{cite:wikipedia-shawki-allam-en}{cite:wikipedia-shawki-allam-ar}
+He was born in the village of Zawiyat Abu Shusha in the El Delengat district of Beheira Governorate.{cite:wikipedia-shawki-allam-ar} He took his doctorate in Islamic jurisprudence from Al-Azhar in 1996, chaired the university's Jurisprudence Department at its Tanta branch, and was seconded to Oman's Institute of Sharia Sciences from 2001 to 2010.{cite:wikipedia-shawki-allam-en}{cite:wikipedia-shawki-allam-ar}
 
-## Mufti Mesir
+## Grand Mufti of Egypt
 
-Ia terpilih sebagai mufti pada Februari 2013 — dan artikel Arab menandai pengangkatan jabatannya pada 4 Maret 2013 — dan masa jabatannya diperpanjang dengan perpanjangan hingga berakhir pada 11 Agustus 2024.{cite:wikipedia-shawki-allam-en}{cite:wikipedia-shawki-allam-ar} Sejak 2025, ia menjabat sebagai Dekan Institut Tinggi Studi Islam di Agouza dan sebagai anggota Senat Mesir.{cite:wikipedia-shawki-allam-ar}{cite:wikipedia-shawki-allam-ur}
+He was chosen as Grand Mufti in February 2013 — the Arabic article dates his taking office to 4 March 2013 — and his tenure, repeatedly extended, ended on 11 August 2024.{cite:wikipedia-shawki-allam-en}{cite:wikipedia-shawki-allam-ar} Since 2025 he has been dean of the Higher Institute of Islamic Studies at Agouza in Cairo and a member of the Egyptian Senate.{cite:wikipedia-shawki-allam-ar}{cite:wikipedia-shawki-allam-ur}
 
-## Faith
+## School
 
-Sumber tidak mengonfirmasi doktrin pribadinya; artikel berbahasa Inggris mengutip laporan surat kabar Egypt Independent pada Februari 2013 yang menyatakan bahwa Allam Sufi, sementara Arab Information Fund memberikan yurisprudensi Maliki berdasarkan judul berita, Al-Ahram menggambarkannya sebagai profesor hukum Maliki yang terkait dengan posisi pendidikannya, bukan sekolah pribadinya.{cite:wikipedia-shawki-allam-en}{cite:wikipedia-shawki-allam-ar} Oleh karena itu, afiliasinya dalam catatannya tetap tidak dikatalogkan, meskipun kedua bacaan tersebut masih terjaga.
+The sources do not settle a personal school for him. The English article's text, citing an Egypt Independent report of February 2013, states that Allam is a Sufi, while the Arabic infobox gives Maliki fiqh on the strength of a news headline, and Al-Ahram's contemporary description of him as a professor of Maliki fiqh speaks to his teaching post rather than to a personal madhhab.{cite:wikipedia-shawki-allam-en}{cite:wikipedia-shawki-allam-ar} His record therefore leaves his affiliation unclassified, holding both readings on file.
 
-## Referensi
+## References
 
 {{cite:wikipedia-shawki-allam-en}} {{cite:wikipedia-shawki-allam-ar}} {{cite:wikipedia-shawki-allam-ur}} {{cite:wikidata-shawki-allam}}

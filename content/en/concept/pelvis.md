@@ -2,11 +2,10 @@
 id: concept/pelvis
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/pelvis.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Di sakrum, terdapat dua tulang, kanan dan kiri, yang dihubungkan di tengah oleh sendi tetap; keduanya membentuk dasar semua tulang atas dan membawa serta meluas ke tulang bawah {cite:canon-ibn-sina-print-v1 p.57}.
+## Summary
+At the sacrum there are two bones, right and left, joined in the middle by a secured joint; they are like the foundation of all the bones above and carry and transmit to those below {cite:canon-ibn-sina-print-v1 p.57}.
 
-## Bagian-bagiannya
-Masing-masing dari dua tulang tersebut dibagi menjadi empat bagian. Bagian yang menghadap ke luar disebut tulang kolateral; bagian depan adalah tulang pubis; bagian posterior adalah iskium; dan bagian bawah serta dalam adalah rongga femoral, karena bagian ini membawa rongga tempat kepala femur cembung masuk {cite:canon-ibn-sina-print-v1 pp.57-58}. Di tulang ini terdapat organ mulia seperti kandung kemih, rahim, pembuluh darah pada pria, dan anus {cite:canon-ibn-sina-print-v1 p.58}.
+## Its parts
+Each of the two bones divides into four parts. The part toward the outer side is called the ilium, the flank bone; the part to the front, the pubic bone; the part to the back, the ischium; and the part below and inward is the socket of the thigh, since it holds the hollow into which the convex head of the thigh bone enters {cite:canon-ibn-sina-print-v1 pp.57-58}. On this bone lie noble organs such as the bladder, the womb, the seminal vessels in men and the anus {cite:canon-ibn-sina-print-v1 p.58}.

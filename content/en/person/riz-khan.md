@@ -2,17 +2,16 @@
 id: person/riz-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/riz-khan.md}
+translators: []
 ---
-## Ringkasan
-Rizwan Ahmed Khan (lahir 1 April 1962), dikenal sebagai Breez Khan, adalah seorang penyiar, jurnalis, dan penulis asal Inggris. Ia lahir di Aden dari ayah Punjabi Pakistan dan ibu Gujarati. Ia adalah salah satu pendiri penyiar berita BBC World Service, membawakan program 'Q&A with Riz Khan' di CNN International sejak 1996, kemudian menjadi acara sendiri di Al Jazeera English dari 2006 hingga 2011, dan menulis buku tentang Pangeran Alwaleed bin Talal (2005). {cite:wikipedia-rizwan-khan-en}
+## Summary
+Rizwan Ahmad Khan (born 1 April 1962), known as Riz Khan, is a British broadcaster, journalist and author, born in Aden to a Pakistani Punjabi father and a Gujarati mother. A founding presenter of BBC World Service Television News, he hosted Q&A with Riz Khan on CNN International from 1996 and his own show on Al Jazeera English from 2006 to 2011, and wrote a biography of Prince Al-Waleed bin Talal (2005). {cite:wikipedia-rizwan-khan-en}
 
 ## Life
-Khan lahir pada 1 April 1962, di koloni Inggris Aden, yang kini menjadi bagian dari Yaman; artikel Arab dan Wikidata memberikan bulan tepat April 1962. {cite:wikipedia-rizwan-khan-en} {cite:wikipedia-rizwan-khan-ar} {cite:wikidata-rizwan-khan} Ayahnya lahir di Amritsar dan bermigrasi ke Lahore selama pemisahan India, dan ibunya lahir di Mukalla, Yaman, dari keluarga asal Kathiawar di Gujarat. {cite:wikipedia-rizwan-khan-en} Ia pindah bersama keluarganya ke London pada usia empat tahun, dan belajar di Hounslow Schools serta University of Wales. {cite:wikipedia-rizwan-khan-en}
+Khan was born on 1 April 1962 in the British colony of Aden, now part of Yemen; the Arabic article and Wikidata give April 1962 at month precision. {cite:wikipedia-rizwan-khan-en} {cite:wikipedia-rizwan-khan-ar} {cite:wikidata-rizwan-khan} His father was born in Amritsar and migrated to Lahore at the partition of India, and his mother was born in Mukalla, in Yemen, to a family from Kathiawar in Gujarat. {cite:wikipedia-rizwan-khan-en} He moved with his family to London at the age of four and was educated at schools in Hounslow and at the University of Wales. {cite:wikipedia-rizwan-khan-en}
 
-## Karya
-Khan bergabung dengan Program Trainee BBC News pada tahun 1987, menjadi reporter dan produser. Pada tahun 1991, ia menjadi salah satu presenter pendiri BBC World Service News dan membawakan buletin editorialnya. {cite:wikipedia-rizwan-khan-en} Ia pindah ke CNN International pada tahun 1993, di mana acara bincang-bincang 'Q&A with Riz Khan' berlanjut sejak 1996. Tamu-tamunya termasuk Kofi Annan, Jimmy Carter, Bill Clinton, Dalai Lama, dan Nelson Mandela; pada tahun 1999, ia memberikan wawancara pertamanya dengan Jenderal Pervez Musharraf setelah kudeta Pakistan. {cite:wikipedia-rizwan-khan-en} Pada tahun 2003, ia membawakan program 'International Questions', acara bincang-bincang berbahasa Inggris pertama di Pakistan, di saluran ARY, dan dari 2006 hingga April 2011, ia membawakan acaranya sendiri di Al Jazeera English. {cite:wikipedia-rizwan-khan-en} {cite:wikipedia-rizwan-khan-ar} Bukunya "Al-Waleed: The Businessman, Billionaire, and Prince" diterbitkan pada tahun 2005. {cite:wikipedia-rizwan-khan-en}
+## Work
+Khan joined the BBC News trainee scheme in 1987, became a reporter and producer, and in 1991 was one of the founding presenters of BBC World Service Television News, hosting its launch bulletin. {cite:wikipedia-rizwan-khan-en} He moved to CNN International in 1993, where his interviews programme Q&A with Riz Khan ran from 1996 and his guests included Kofi Annan, Jimmy Carter, Bill Clinton, the Dalai Lama and Nelson Mandela; in 1999 he secured the first interview with General Pervez Musharraf after the Pakistan coup. {cite:wikipedia-rizwan-khan-en} In 2003 he hosted International Questions, Pakistan's first English-language talk show, on ARY News, and from 2006 to April 2011 he presented his own show on Al Jazeera English. {cite:wikipedia-rizwan-khan-en} {cite:wikipedia-rizwan-khan-ar} His book Al-Waleed: Businessman, Billionaire, Prince was published in 2005. {cite:wikipedia-rizwan-khan-en}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di bawah `data/source/`.
+- The source entities cited above, registered under `data/source/`.

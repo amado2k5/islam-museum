@@ -2,11 +2,10 @@
 id: work/umama-al-muzayriyya-verses-on-abu-afak
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/umama-al-muzayriyya-verses-on-abu-afak.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Dua bait yang disampaikan oleh Ibn Ishaq setelah itu [[event/killing-of-abu-afak|Pembunuhan Abu Afaq]], dalam kata-kata [[person/umama-al-muzayriyya|Bangsa Moziria]]. {cite:ibn-hisham-saqqa 4/285} Di dalamnya, kamu membicarakannya [[person/abu-afak|Abu Afaq]]: Dia menyangkal agama Allah dan orang yang paling memuji; dan dia bersumpah demi yang melahirkannya bahwa apa yang dibawanya adalah jahat; kemudian dia berkata bahwa Hanif, Muslim seperti yang dijelaskan oleh editor, memukulnya di akhir malam dengan tombak, sehingga dia harus mengambilnya meskipun sudah tua. {cite:ibn-hisham-saqqa 4/285} Maknanya diberikan di sini; teks dibacakan dalam edisi.
+Two verses that Ibn Ishaq gives after [[event/killing-of-abu-afak|the killing of Abu Afak]], in the words of [[person/umama-al-muzayriyya|Umama al-Muzayriyya]]. {cite:ibn-hisham-saqqa 4/285} In them she addresses [[person/abu-afak|Abu Afak]]: he denies the religion of God and the man who is most praised; she swears by the one who bore him that what he bore was evil; and then she says that Hanif, who is the Muslim as the editors explain, struck him at the end of the night with a spear, so let him take it despite his old age. {cite:ibn-hisham-saqqa 4/285} The sense is given here; the text is read in the edition.
 
 ## In the museum
-Konsekuensi pembunuhan jarang diceritakan dengan kata-kata puitis dalam autobiografi. Kedua karya ini membawa sikap yang ingin dibaca novel ini: tombak adalah harga dari penyangkalan. {cite:ibn-hisham-saqqa 4/285}
+It is rare in the biography for the consequence of a killing to be told in the words of a woman poet. The two verses carry the attitude that the account is meant to be read with: the spear is the price of denial. {cite:ibn-hisham-saqqa 4/285}

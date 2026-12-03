@@ -1,12 +1,11 @@
 ---
 id: person/yaqub-sanu-abu-naddara
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yaqub-sanu-abu-naddara.md}
+source_lang: en
+translators: []
 ---
-## Ringkasan
-Yaqub ibn Raphael Sanu, yang dikenal sebagai Abu Nazara (James Sanu), adalah seorang dramawan Yahudi Mesir yang produktif (1839-1912). Materi ensiklopedia (tanpa tanda tangan) menyatakan bahwa ia secara tidak langsung memengaruhi pemberontakan Urabi, melalui pengajaran, kuliah, penulisan, dan akting satir singkat. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
+## Overview
+Yaqub b. Rafa'il Sanu, known as Abu Naddara (James Sanua), was a prolific Jewish Egyptian playwright (1839-1912). The unsigned Encyclopaedia of Islam (2nd ed.) entry says that he influenced the 'Urabi revolt indirectly, through teaching, lecturing, writing and performing short satirical plays. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
 
-## Abu Nazara berwarna biru dan pengasingan
-Abi mulai menerbitkan Kacamata Biru, yang berarti pemilik kacamata hijau, sebuah kertas yang dicetak di batu dengan penulis yang tidak dikenal, dihiasi karikatur dan ditulis dalam dialek petani Mesir. Karena ia mengkritik Khedive dan para penasihatnya, ia terpaksa meninggalkan Mesir pada tahun 1878. Ia terus menerbitkan surat kabar itu di Paris secara berkala, dalam bahasa Arab dan Prancis, menyelundupkannya ke Mesir dengan berbagai nama, dan salinannya sampai ke Afrika Utara dan Suriah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}
+## Abu Naddara Zarqa and exile
+He began the publication of Abu Naddara Zarqa, "the man with green spectacles", an anonymous lithographed sheet enlivened by cartoons and written in the Egyptian fellahin dialect. Because he had criticised the Khedive and his counsellors, he had to leave Egypt in 1878. He continued to publish the paper in Paris, intermittently, in Arabic and French, and smuggled it into Egypt under various names. Copies reached North Africa and Syria. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}

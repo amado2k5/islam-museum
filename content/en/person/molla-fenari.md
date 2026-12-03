@@ -2,10 +2,9 @@
 id: person/molla-fenari
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/molla-fenari.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
-## Ringkasan
-Shams al-Din Muhammad ibn Hamza al-Fanari adalah seorang ahli hukum dan ulama Ottoman. Alkitab mencatat kematiannya pada tahun 1431 M, dengan tanda tanya {cite:biblissima Q317098}. Kartu museum menunjukkan kelahirannya pada tahun 1350, sementara catatan Alkitab hanya menyebutkan seribu tiga ratus orang, sehingga tahun kelahirannya tidak disebutkan.
+## Summary
+Shams al-Din Muhammad ibn Hamza al-Fanari was an Ottoman jurist and scholar. Biblissima records his death in 1431 CE, with a question mark {cite:biblissima Q317098}. The museum's card puts his birth in 1350, while the Biblissima record gives only the thirteen hundreds, so his birth year is not settled.
 ## In the sources
-Kartunya juga mencatat diskusi tentang posisinya. Ensiklopedia Islam Turki menganggap pengangkatannya sebagai Mufti Bursa pada tahun 828 H (1425) sebagai awal tradisional bagi Mufti Ottoman, dengan catatan bahwa catatan pada zamannya tidak menyebutnya Sheikh al-Islam, dan menyatakan bahwa posisi abad keenam belas tidak boleh dikaitkan dengan posisinya {cite:tdv-seyhulislam}. Kartu tersebut mengaitkan kelahirannya dengan bursa saham dengan kepercayaan diri yang sedang.
+His card also records a debate over his office. The Turkish Islamic Encyclopaedia takes his appointment as mufti of Bursa in 828 AH (1425) as the conventional start of the Ottoman muftiship, notes that chronicles of his time do not call him shaykh al-islam, and says the sixteenth-century office should not be identified with his post {cite:tdv-seyhulislam}. The card links his birth to Bursa at medium confidence.

@@ -2,41 +2,40 @@
 id: person/ali-erbas
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-erbas.md}
+translators: []
 ---
-## Ringkasan
-Ali Erbaş (lahir 10 September 1961) adalah seorang ulama Islam Turki yang mengkhususkan diri dalam sejarah agama, yang menjabat sebagai kepala Direktorat Urusan Agama Turki (DYANET) dari tahun 2017 hingga 2025. Dari posisi pejabat tertinggi dalam urusan agama di Turki ini, pidatonya—terutama khotbah Hagia Sophia tahun 2020—menjangkau audiens luas di dalam dan luar Turki, beberapa di antaranya memicu kontroversi publik di luar perbatasan Turki. {cite:wikipedia-ali-erbas-en} {cite:wikipedia-ali-erbas-ar}
+## Summary
+Ali Erbaş (born 10 September 1961) is a Turkish Islamic scholar who was president of the Directorate of Religious Affairs (Diyanet) in Turkey from 2017 to 2025. From that office — the state's highest religious authority in Turkey — his sermons, above all the Hagia Sophia sermon of 2020, and his statements reached a wide audience inside and outside Turkey, and some of them drew public controversy beyond Turkey's borders. {cite:wikipedia-ali-erbas-en} {cite:wikipedia-ali-erbas-ar}
 
-Nama lengkapnya, seperti yang disebutkan dalam artikel Arab Ali bin Abdulrahman Turgut Arbaş, lahir di Qabaduz, Gubernur Urdu, pada tahun 1961, dan fasih berbahasa Arab serta Prancis. {cite:wikipedia-ali-erbas-ar} {cite:wikidata-ali-erbas}
+His full name, as the Arabic article gives it, is Ali bin Abd al-Rahman Turgut Erbaş; he was born in Kabadüz, Ordu province, in 1961, and speaks Arabic and French. {cite:wikipedia-ali-erbas-ar} {cite:wikidata-ali-erbas}
 
-## Kehidupan Awal dan Pendidikan
-Arbaş bersekolah di sekolah dasar di Yeşilyurt dan lulus dari Sekolah Imam Khatib di Pescarya pada tahun 1984. {cite:wikipedia-ali-erbas-en}
+## Early life and education
+Erbaş attended elementary school in Yeşilyurt, and graduated from the Imam Hatip School in Sakarya in 1984. {cite:wikipedia-ali-erbas-en}
 
-Ia meraih gelar master dari Universitas Marmara pada tahun 1987, dan meraih gelar PhD di Departemen Sejarah Agama di universitas yang sama pada tahun 1993. {cite:wikipedia-ali-erbas-en}
+He received a master's degree at Marmara University in 1987, and achieved a PhD in the Department of History of Religions in 1993 at the same university. {cite:wikipedia-ali-erbas-en}
 
-## Karier Akademik
-Pada tahun 1993, Erbaş diangkat sebagai dosen di Fakultas Teologi Universitas Sakarya. Ia kemudian melakukan studi di bidangnya sebagai dosen tamu di Fakultas Humaniora Universitas Strasbourg selama satu tahun penuh mulai tahun akademik 1996–1997. {cite:wikipedia-ali-erbas-en}
+## Academic career
+In 1993, Erbaş was appointed lecturer at the Theological Faculty of Sakarya University. He then carried out studies in his field as a guest member of the teaching staff of the Faculty of Human Sciences at the University of Strasbourg for a full year as of the beginning of the academic year 1996–1997. {cite:wikipedia-ali-erbas-en}
 
-Ia kembali ke Turki pada awal tahun akademik 1997–1998, menjadi profesor asosiasi pada November 1998 dan profesor penuh pada Januari 2004. Pada tahun 2016, ia dinominasikan sebagai presiden Universitas Yalova. {cite:wikipedia-ali-erbas-en}
+He returned to Turkey at the beginning of the 1997–1998 academic year and became an associate professor in November 1998 and professor in January 2004. In 2016 he was nominated as the rector of Yalova University. {cite:wikipedia-ali-erbas-en}
 
-## Kepresidenan Urusan Agama
-Ali Arbaş diangkat sebagai kepala Kepresidenan Urusan Keagamaan pada September 2017, menggantikan Mohamed Gürmez, menurut artikel berbahasa Arab. Masa jabatannya dalam posisi ini, sebagaimana tercatat dalam artikel berbahasa Inggris, berlangsung dari tahun 2017 hingga 2025. {cite:wikipedia-ali-erbas-en} {cite:wikipedia-ali-erbas-ar} {cite:wikidata-ali-erbas}
+## Presidency of the Diyanet
+Ali Erbaş was appointed President of the Directorate of Religious Affairs in September 2017, succeeding Mehmet Görmez according to the Arabic article. The English article records his presidency as running from 2017 to 2025. {cite:wikipedia-ali-erbas-en} {cite:wikipedia-ali-erbas-ar} {cite:wikidata-ali-erbas}
 
-Sebagai kepala otoritas agama, Erbaş adalah suara resmi paling menonjol dalam wacana keagamaan institusional di Turki: khotbah resmi hari Jumat, acara keagamaan besar, dan pernyataan publik, sebuah platform di mana pesan sampai ke masjid, masyarakat di Turki, dan komunitas Turki di luar negeri. Sorotan dari kehadiran ini adalah khotbahnya di Hagia Sophia pada 24 April 2020, yang disajikan dalam bagian berikut. {cite:wikipedia-ali-erbas-en}
+As Diyanet president, Erbaş was the most prominent official voice of institutional religious discourse in Turkey: official Friday sermons, major religious occasions and public statements, a pulpit whose messages reach mosques and the public in Turkey and in Turkish communities abroad. The most prominent moment of this public presence was his sermon in the Hagia Sophia on 24 April 2020, presented in the following section. {cite:wikipedia-ali-erbas-en}
 
-## Posisi dan Kritik
-Bagian ini harus dibaca sebagai presentasi berbagai posisi yang dikutip dari sumber, bukan sebagai penilaian oleh museum.
+## Positions and criticism
+This section should be read as a presentation of differing positions reported in the sources, not as the museum's verdict on them.
 
-Erbaş, sebagai kepala Kepresidenan Urusan Agama, menyatakan dalam pidatonya di Hagia Sophia pada 24 April 2020 bahwa homoseksualitas menyebabkan penyakit, yang memicu kritik dari Asosiasi Pengacara Ankara dan Diyarbakır. Kedua serikat tersebut diselidiki atas tuduhan menghina nilai-nilai agama akibat pernyataan kritis mereka terhadap Erbaş. Selama debat, Presiden Recep Tayyip Erdoğan mendukung Erbaş dan menyatakan bahwa menyerang kepala komunitas agama tidak akan ditoleransi. Erbaş juga mengklaim bahwa HIV dan segala kejahatan serta epidemi di dunia disebabkan oleh homoseksualitas, menurut artikel tersebut. Seorang mahasiswa di Universitas Teknik Istanbul menghadapi tindakan disipliner setelah membagikan selebaran yang digambarkan oleh Erbaş sebagai "reaksioner." {cite:wikipedia-ali-erbas-en}
+Erbaş, in his capacity as head of the Directorate of Religious Affairs, stated during a sermon in the Hagia Sophia on 24 April 2020 that homosexuality leads to illnesses, which drew criticism from the Bar Associations of Ankara and Diyarbakır. Both bar associations were investigated for insulting religious values over their critical remarks on Erbaş. During the dispute, Erbaş was supported by President Recep Tayyip Erdoğan, who mentioned that an assault on the Diyanet's head would not be tolerated. Erbaş also claimed that HIV and all the evil and pandemics in the world are caused by homosexuality, as the article reports. A student at Istanbul Technical University faced disciplinary action after distributing a leaflet that called Erbaş "reactionary". {cite:wikipedia-ali-erbas-en}
 
 ## Personal life
-Arbaş menikah dan memiliki empat anak, dan museum tidak mempublikasikan rincian keluarga selain yang diperlukan untuk memahami karyanya. {cite:wikipedia-ali-erbas-en}
+Erbaş is married and has four children; the museum does not publish family detail beyond what understanding his work requires. {cite:wikipedia-ali-erbas-en}
 
-## Dampak dan Audiens
-Kepresidenan Erbaş Lidayant berlangsung delapan tahun. Diyanat adalah institusi resmi yang mengawasi urusan keagamaan dan masjid di Turki, dengan kehadiran luas di komunitas Turki di luar negeri. Pidatonya dari posisi ini secara rutin menjangkau audiens besar melalui khotbah Jumat, acara keagamaan, dan media. {cite:wikipedia-ali-erbas-en} {cite:wikipedia-ali-erbas-ar}
+## Influence and audience
+Erbaş's presidency of the Diyanet lasted eight years. The Diyanet is the official institution overseeing religious affairs and mosques in Turkey, with a wide presence among Turkish communities abroad, so his discourse from that office regularly reached a large audience through Friday sermons, religious occasions and the media. {cite:wikipedia-ali-erbas-en} {cite:wikipedia-ali-erbas-ar}
 
-## Referensi
-- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
-- Artikel berbahasa Arab tentang Arbash adalah ringkasan singkat; halaman ini diselesaikan ketika artikel terdokumentasi yang lebih luas tersedia.
-- Terjemahan dan penyuntingan selanjutnya dari artikel memerlukan tinjauan berkala dengan tanggal pembaruan yang jelas.
+## References
+- The defined sources cited above, recorded in `data/source/`.
+- The Arabic article on Erbaş is a short stub; this page will be expanded as fuller documented articles become available.
+- Later translations and edits of this article require periodic review with clear update dates.

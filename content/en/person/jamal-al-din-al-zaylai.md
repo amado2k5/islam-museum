@@ -2,11 +2,10 @@
 id: person/jamal-al-din-al-zaylai
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/jamal-al-din-al-zaylai.md}
+translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ---
 ## Overview
-Abdullah ibn Yusuf ibn Muhammad al-Zayli, Abu Muhammad, Jamal al-Din, adalah seorang ahli hukum dan ahli hadis {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Al-Zarkali mengatakan bahwa asal-usulnya berasal dari Zila di Somalia dan bahwa ia meninggal di Kairo {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Ia menyebutkan kematiannya pada tahun 762 H, 1360 M, tetapi tidak menuliskan tahun kelahirannya {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}.
+Abdallah ibn Yusuf ibn Muhammad al-Zaylai, Abu Muhammad, Jamal al-Din, was a jurist learned in hadith {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Al-Zirikli says his origin was in Zayla in Somalia and that he died in Cairo {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. He gives his death as 762 AH, 1360 CE, and prints no birth year {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}.
 
-## Karya
-Di antara bukunya, Al-Zarkali menyebutkan buku 'Nasab al-Riya' fi Takhrij Hadith al-Hidayah, yang diterbitkan, yang merupakan karya dalam mazhab Hanafi, dan 'Takhrij Hadith al-Kashshaf,' dalam sebuah manuskrip {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Al-Zarkali membedakan antara Al-Zarakli [[person/uthman-al-zaylai|Othman Al-Zelayi]], komentator di saluran Al-Kanz {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Halaman tersebut juga mencetak plakat dari naskah buku Al-Shamayil yang disimpan di perpustakaan Hassan Hosni Abd al-Wahhab di Tunisia, dengan judul 'Abdullah bin Yusuf al-Zaylay' {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}.
+## Works
+Among his books al-Zirikli lists Nasb al-Raya fi Takhrij Ahadith al-Hidaya, printed, a work in the Hanafi school, and Takhrij Ahadith al-Kashshaf, in manuscript {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. Al-Zirikli distinguishes him from [[person/uthman-al-zaylai|Uthman al-Zaylai]], the commentator on al-Kanz {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}. The page also prints a plate of a manuscript page of al-Shama'il, held in the library of Hasan Husni Abd al-Wahhab in Tunis, captioned under the name of Abdallah ibn Yusuf al-Zaylai {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 147}.

@@ -2,33 +2,32 @@
 id: person/saadat-hasan-manto
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/saadat-hasan-manto.md}
+translators: []
 ---
 
-# Saadat Hassan Manto
+# Saadat Hasan Manto
 
-Saadat Hasan Manto (11 Mei 1912 – 18 Januari 1955) adalah seorang penulis cerita pendek, dramawan, dan novelis Punjabi. Ia dianggap sebagai penulis cerita pendek terbesar dalam sastra Urdu {cite:wikipedia-saadat-hasan-manto-en}. Sebagian besar ditulis dalam bahasa Urdu: dua puluh dua kumpulan cerita pendek dan novel, lima seri drama radio, tiga kumpulan esai, dan dua kumpulan refleksi pribadi {cite:wikipedia-saadat-hasan-manto-en}.
+Saadat Hasan Manto (11 May 1912 – 18 January 1955) was a writer, playwright and novelist from Punjab, regarded as the greatest short-story author in Urdu literature {cite:wikipedia-saadat-hasan-manto-en}. He wrote mainly in Urdu: twenty-two collections of short stories, a novel, five series of radio plays, three collections of essays and two collections of personal sketches {cite:wikipedia-saadat-hasan-manto-en}.
 
-## Kehidupan Awal dan Pendidikan
+## Early life and education
 
-Ia lahir pada 11 Mei 1912, di desa Babarwadi dekat Samrala di distrik Ladhayana, Punjab India Britania, dalam keluarga Muslim Punjabi asal Kashmir {cite:wikipedia-saadat-hasan-manto-en}{cite:wikipedia-saadat-hasan-manto-ur}. Keluarga bisnisnya menetap di Amritsar dan berpraktik hukum, dan ayahnya, Khwaja Ghulam Hasan, adalah hakim sesi {cite:wikipedia-saadat-hasan-manto-en}. Ia belajar di sekolah menengah Muslim di Amritsar dan gagal ujian sertifikat dua kali, lalu mendaftar sebentar di Hindu Sabha College {cite:wikipedia-saadat-hasan-manto-en}. Titik balik terjadi pada tahun 1933 ketika ilmuwan Abdel Bari Alik mendorongnya untuk membaca dan menerjemahkan penulis Rusia dan Prancis; ia menerbitkan terjemahan novel Victor Hugo 'The Last Day of a Death Condemned,' diikuti oleh cerita pertamanya, 'Tamasha,' tentang pembantaian Jallianwala Bagh {cite:wikipedia-saadat-hasan-manto-en}. Ia bergabung dengan Universitas Islam Aligarh pada Juli 1934 dan bergabung dengan lingkaran sastra yang kemudian menjadi Asosiasi Penulis Progresif, namun tuberkulosis menghentikan studinya setelah sembilan bulan {cite:wikipedia-saadat-hasan-manto-en}.
+He was born on 11 May 1912 at Paprodi village of Samrala in the Ludhiana district of British Punjab, into a Punjabi Muslim family with Kashmiri ancestry {cite:wikipedia-saadat-hasan-manto-en}{cite:wikipedia-saadat-hasan-manto-ur}. His trading family had settled in Amritsar and taken up the legal profession; his father, Khwaja Ghulam Hasan, was a sessions judge {cite:wikipedia-saadat-hasan-manto-en}. He was educated at a Muslim high school in Amritsar, where he twice failed his matriculation examination, then briefly at Hindu Sabha College {cite:wikipedia-saadat-hasan-manto-en}. The turning point came in 1933, when the scholar Abdul Bari Alig encouraged him to read Russian and French authors and to translate them; his rendering of Victor Hugo's The Last Day of a Condemned Man appeared as Sarguzasht-e-Aseer, and his first original story, "Tamasha", on the Jallianwala Bagh massacre, followed {cite:wikipedia-saadat-hasan-manto-en}. He joined Aligarh Muslim University in July 1934 and fell in with the circle that became the Indian Progressive Writers' Association, but tuberculosis cut his studies short after nine months {cite:wikipedia-saadat-hasan-manto-en}.
 
-## Bombay dan Pemisahan
+## Bombay and Partition
 
-Ia bekerja di Bombay sebagai jurnalis dan penulis skenario {cite:wikipedia-saadat-hasan-manto-en}. Ia sangat menentang pemisahan India, menganggapnya sebagai tragedi mendalam dan berniat tetap tinggal di India; namun pada tahun 1948, dengan berita kerusuhan yang pecah di Bombay sendiri, ia berlayar ke Pakistan dan menetap bersama keluarganya di Lahore, di antara jutaan Muslim yang telah bermigrasi {cite:wikipedia-saadat-hasan-manto-en}. Kisah-kisahnya tentang pemisahan — termasuk "Tobe Tik Singh," "Cool Do," dan "Hinda Gusht" — mengukuhkan statusnya {cite:wikipedia-saadat-hasan-manto-en}.
+He worked in Bombay as a journalist and film screenwriter {cite:wikipedia-saadat-hasan-manto-en}. He strongly opposed the Partition of India, which he saw as an overwhelming tragedy, and intended to stay in India; in 1948, as news of the partition riots reached him and communal riots flared in Bombay itself, he left by ship for Pakistan and settled with his family at Lahore, among the millions of Muslims who made that migration {cite:wikipedia-saadat-hasan-manto-en}. His stories of Partition — among them "Toba Tek Singh", "Khol Do" and "Thanda Gosht" — cemented his reputation {cite:wikipedia-saadat-hasan-manto-en}.
 
-## Persidangan dan Tahun-Tahun Terbaru
+## Trials and last years
 
-Ia diadili enam kali atas tuduhan cabul dalam tulisannya, tiga kali di India Britania dan tiga kali di Pakistan, dan tidak pernah dinyatakan bersalah {cite:wikipedia-saadat-hasan-manto-en}. Di Lahore, ia mengalami depresi dan kecanduan alkohol, namun pengobatan di Sanatorium Lahore tidak berhasil, dan ia meninggal karena sirosis hati pada 18 Januari 1955 di Lahore {cite:wikipedia-saadat-hasan-manto-en}{cite:wikipedia-saadat-hasan-manto-ur}. Ia dimakamkan di Pemakaman Miani Sahib di Lahore {cite:wikipedia-saadat-hasan-manto-en}.
+He was tried six times for alleged obscenity in his writings, three times in British India and three times in Pakistan, and never convicted {cite:wikipedia-saadat-hasan-manto-en}. In Lahore he sank into depression and alcoholism; treatment at the Lahore asylum did not hold, and he died of cirrhosis of the liver on 18 January 1955 at Lakshmi Mansions, Lahore {cite:wikipedia-saadat-hasan-manto-en}{cite:wikipedia-saadat-hasan-manto-ur}. He is buried in the Miani Sahib graveyard in Lahore {cite:wikipedia-saadat-hasan-manto-en}.
 
-Ia menikah dengan Safia Begum pada 26 April 1939, dan memiliki tiga putri {cite:wikipedia-saadat-hasan-manto-en}. Pakistan menganugerahkan Order of Excellence secara anumerta pada tahun 2012, dan dua film dibuat tentang kehidupannya pada tahun 2015 dan 2018 {cite:wikipedia-saadat-hasan-manto-en}.
+On 26 April 1939 he had married Safia Begum; they had three daughters {cite:wikipedia-saadat-hasan-manto-en}. Pakistan awarded him the Nishan-e-Imtiaz posthumously in 2012, and two biographical films, in 2015 and 2018, have told his life {cite:wikipedia-saadat-hasan-manto-en}.
 
-## Agama sebagaimana dibuktikan oleh sumber
+## Faith, as the sources attest it
 
-Artikel berbahasa Inggris itu membuktikan bahwa pria itu sendiri adalah Muslim: menggambarkan deskripsi The Guardian tentang dirinya sebagai "jurnalis, pendongeng, dan penulis skenario Muslim India," yang menghitungnya sebagai salah satu jutaan Muslim yang meninggalkan India saat ini pada tahun 1948 {cite:wikipedia-saadat-hasan-manto-en}. Wikidata hanya menyebutkan agamanya, "Islam." {cite:wikidata-saadat-hasan-manto}. Ujian, minum, dan keberaniannya diceritakan oleh sumber-sumber dalam biografi dan keadaan; itu bukan kesaksian afiliasi atau ateisme, dan tidak ada sumber yang menyebut doktrinnya. Dengan demikian, catatan museum tentang doktrinnya tetap tidak diketahui, sementara buktinya disajikan apa adanya.
+The English article attests him personally as a Muslim: it quotes The Guardian's description of him as "a Muslim journalist, short-story author and Indian film screenwriter", and counts him among the Muslims who migrated in 1948 {cite:wikipedia-saadat-hasan-manto-en}. Wikidata records his religion as Islam only {cite:wikidata-saadat-hasan-manto}. His obscenity trials, his drinking and his irreverence are recounted in the sources as biography; they are not attestations of any affiliation or unbelief, and no source names a school for him. The museum's data record therefore leaves his school unknown and sets out the evidence exactly.
 
 ## Sources
 
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

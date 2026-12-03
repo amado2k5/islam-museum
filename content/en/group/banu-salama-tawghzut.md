@@ -2,16 +2,15 @@
 id: group/banu-salama-tawghzut
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-salama-tawghzut.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Banu Salama, penguasa benteng Toghzut di Gunung Wanshrish. Kepala suku mereka berasal dari cabang Yadalathan Tujin, dan mereka adalah yang terkuat dan paling banyak. {cite:tarikh-ibn-khaldun-ibar}
+Banu Salama, lords of the fortress of Tawghzut in the mountain of Wanshrish. Their chiefs were Banu Yadallatan, from the branches of Tujin, and they were the most powerful and most numerous of them. {cite:tarikh-ibn-khaldun-ibar}
 
-## Perumahan
-Mereka menetap di Ja'abat dan menyerang setelah Banu Qadi dan Banu Madwad. {cite:tarikh-ibn-khaldun-ibar}
+## Dwellings
+They settled al-Ja'abat and Tawghzut after Banu Qadi and Banu Madun. {cite:tarikh-ibn-khaldun-ibar}
 
-## Sejarah mereka
-Beberapa orang bersimpati pada Kharijit dalam misi mereka. Pemimpin mereka adalah Nasr ibn Umar ibn Uthman ibn Mas'ud ibn Bu Zayd ibn Khalid ibn Abd al-Rahman, yang menunjukkan kesetiaan kepadanya ketika ia merebut Tlemcen. Mereka bertempur melawan Uday ibn Sultan dan rakyatnya, dan hasilnya adalah untuk mereka. {cite:tarikh-ibn-khaldun-ibar}
+## Their history
+Some of them sympathised with the Kharijites in their call. Their chief Nasr ibn Umar ibn Uthman al-Mas'ud ibn Bu Zayd ibn Khalid ibn Abd al-Rahman pledged allegiance to him when he took Tlemcen. They fought Adi ibn Sultan and his people, and the outcome was theirs. {cite:tarikh-ibn-khaldun-ibar}
 
-Kekuasaan mereka atas Toghzout berlanjut hingga masa Abu Zayan bin Sultan Abu Said dan konflik suku Marin, pada tahun 783 H. {cite:tarikh-ibn-khaldun-ibar}
+Their rule over Tawghzut continued until the days of Abu Zayyan ibn al-Sultan Abu Sa'id and the strife of the Banu Marin, and in the year 783 AH. {cite:tarikh-ibn-khaldun-ibar}

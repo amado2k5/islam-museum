@@ -2,21 +2,20 @@
 id: event/sacrifice-of-ismail
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/sacrifice-of-ismail.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
-## Ringkasan
-Visi [[person/ibrahim|Ibrahim]] Bahwa dia membantai putranya [[person/ismail|Ismail]], dan kepatuhan mereka terhadap perintah, serta pengorbanan untuk pengorbanan besar: kisah yang disebutkan dalam Al-Qur'an dalam Surah As-Saffat, yang nektar tersegel menganggap perjalanan Abraham yang pertama kali terjaga ke Mekah {cite:mubarakpuri-raheeq p.19}.
+## Summary
+[[person/ibrahim|Abraham]]'s vision that he was slaughtering his son [[person/ismail|Ishmael]], their compliance with the command, and the ransom with a great sacrifice: this is the story the Qur'an recounts in Sura al-Saffat. Al-Rahiq al-Makhtum regards it as the first of Abraham's recorded journeys to Mecca. {cite:mubarakpuri-raheeq p.19}
 
 ## The story
-Tuhan menyebutkan dalam Al-Qur'an bahwa Dia melihat Abraham dalam mimpi membantai Ishmael, jadi Dia mematuhi perintah ini, seperti dalam [[passage/quran-37-103|Al-Safat 103]] Ke [[passage/quran-37-107|107]] {cite:mubarakpuri-raheeq p.19}.
+God states in the Qur'an that He showed Abraham in a dream that he was slaughtering Ishmael, and he carried out the command, as in [[passage/quran-37-103|al-Saffat 103]] through [[passage/quran-37-107|107]]. {cite:mubarakpuri-raheeq p.19}
 
-## Pengaturannya dalam perjalanan Ibrahim
-Penulis menyebutkan tentang Kejadian bahwa Ismael tiga belas tahun lebih tua dari Ishak, dan percaya konteks cerita menunjukkan bahwa cerita itu terjadi sebelum kelahiran Ishak, karena kabar baik tentang Ishak disampaikan setelah cerita tersebut sepenuhnya diceritakan. Cerita ini mencakup setidaknya satu perjalanan Abraham ke Mekah sebelum Ismael tumbuh dewasa {cite:mubarakpuri-raheeq p.19} {cite:sifr-al-takwin 17/25}. lihat [[event/ibrahim-visits-ismail-in-mecca|Perjalanan Ibrahim ke Mekah]].
+## Its place in Abraham's journeys
+The author notes from the book of Genesis that Ishmael was thirteen years older than Isaac. He holds that the context of the story shows it happened before Isaac's birth, since the tidings of Isaac are given only after the whole story has been told. The story therefore includes at least one journey of Abraham to Mecca before Ishmael grew up. {cite:mubarakpuri-raheeq p.19} {cite:sifr-al-takwin 17/25} See [[event/ibrahim-visits-ismail-in-mecca|Abraham's visits to Mecca]].
 
-## Apa yang tidak disebutkan di sini
-Perselisihan lama mengenai pengorbanan (Ismael atau Ishak) tidak disajikan oleh nektar dalam konteks ini; diputuskan bahwa pengorbanan itu adalah Ismael, dan didasarkan pada urutan Kitab Kejadian {cite:mubarakpuri-raheeq p.19}.
+## What is not covered here
+The old disagreement over which son was the one to be sacrificed (Ishmael or Isaac) is not presented by al-Rahiq at this point. It determines that the one sacrificed was Ishmael, and relies on the order of events in Genesis. {cite:mubarakpuri-raheeq p.19}
 
-## Untuk pengunjung muda
-Abraham melihat dalam mimpi bahwa ia sedang membantai putranya, maka mereka berdua taat, dan Allah menebus putranya dengan pengorbanan besar.
+## For young visitors
+Abraham saw in a dream that he was slaughtering his son. Both of them obeyed the command, and God ransomed the son with a great sacrifice.

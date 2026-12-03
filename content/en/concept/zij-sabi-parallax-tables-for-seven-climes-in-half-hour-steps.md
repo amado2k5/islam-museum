@@ -1,12 +1,12 @@
 ---
 id: concept/zij-sabi-parallax-tables-for-seven-climes-in-half-hour-steps
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-parallax-tables-for-seven-climes-in-half-hour-steps.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-parallax-tables-for-seven-climes-in-half-hour-steps.md}
 ---
-## Ringkasan
-Al-Battani mengklaim bahwa tabel variasi penglihatan dalam bujur dan lintang ditentukan oleh seorang astronom dari Alexandria, yang memberikan selisih bulan ke tujuh puncak dalam fase setengah jam pada hari terpanjang, menarik bulan di garis depan sinyal setelah mengurangi perbedaan penglihatan terhadap matahari. {cite:zij-sabi-nallino-byblion p.124}.
+## Summary
+Al-Battani claims that the parallax tables in longitude and latitude were established by an astronomer from Alexandria, who gave the Moon's parallax for seven climaxes in half-hour stages of the longest day, drawn for the Moon at the head of the signs after the Sun's parallax had been subtracted. {cite:zij-sabi-nallino-byblion p.124}.
 
-## Atur tabel
-Teks tersebut mengaitkan tabel tersebut dengan penulisnya, tetapi namanya dipindai dan tidak disebutkan di sini. Al-Battani mengambil metode dari buku Ptolemy dan memodifikasinya sesuai dengan kecenderungan langsung. {cite:zij-sabi-nallino-byblion p.124}.
+## Assignment of the tables
+The text attributes the tables to their author, but the name is scrambled in the scan and is not mentioned here. Al-Battani took the method from Ptolemy's book and modified it according to obliqueness. {cite:zij-sabi-nallino-byblion p.124}.

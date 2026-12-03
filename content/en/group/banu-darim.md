@@ -2,11 +2,10 @@
 id: group/banu-darim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/banu-darim.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Cabang dari [[group/banu-tamim|Bani Tamim]], seperti yang diberikan Ibn Hisham garis keturunan: Darim ibn Malik ibn Handallah ibn Malik ibn Zayd Manat ibn Tamim. {cite:ibn-hisham-saqqa 4/206}
+A branch of [[group/banu-tamim|Banu Tamim]], as Ibn Hisham gives the lineage: Darim ibn Malik ibn Handhala ibn Malik ibn Zayd Manat ibn Tamim. {cite:ibn-hisham-saqqa 4/206}
 
-## Dalam biografi Ibn Hisham
-Dia berasal dari Bani Dream [[person/utarid-ibn-hajib|Atreed bin Hajib]], [[person/al-aqra-ibn-habis|Al-Aqraa bin Habis]] و [[person/al-hutat-ibn-yazid|Al-Hatatat bin Yazid]] dalam [[event/delegation-of-banu-tamim|Delegasi Bani Tamim]]. {cite:ibn-hisham-saqqa 4/206} {cite:ibn-hisham-saqqa 4/207} Dalam bait-bait yang disampaikan oleh Zubrayqan, ada klaim bahwa tidak ada yang seperti Darim di tanah Hijaz; para editor mencatat bahwa Darim milik Banu Tamim. {cite:ibn-hisham-saqqa 4/211} Sebagai tanggapan, Hassan menyapa mereka, berkata: "Bani Darim, jangan membanggakan diri." {cite:ibn-hisham-saqqa 4/212} Editor di tempat lain menunjukkan bahwa Al-Hatata berasal dari Banu Majshi, yang berasal dari Darim. {cite:ibn-hisham-saqqa 4/206}
+## In Ibn Hisham's biography
+From Banu Darim came [[person/utarid-ibn-hajib|Utarid ibn Hajib]], [[person/al-aqra-ibn-habis|al-Aqra ibn Habis]] and [[person/al-hutat-ibn-yazid|al-Hutat ibn Yazid]] in [[event/delegation-of-banu-tamim|the delegation of Banu Tamim]]. {cite:ibn-hisham-saqqa 4/206} {cite:ibn-hisham-saqqa 4/207} In the verses transmitted for al-Zibriqan, there is a claim that there is nothing in the land of the Hijaz like Darim; the editors note that Darim belongs to Banu Tamim. {cite:ibn-hisham-saqqa 4/211} Hassan, in his reply, addressed them: "Banu Darim, do not boast." {cite:ibn-hisham-saqqa 4/212} The editors note elsewhere that al-Hutat was of Banu Mujashi', who are of Darim. {cite:ibn-hisham-saqqa 4/206}

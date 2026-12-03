@@ -2,11 +2,10 @@
 id: concept/zij-sabi-moons-distance-from-the-earths-surface-in-parallax
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-moons-distance-from-the-earths-surface-in-parallax.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Batani mengatakan bahwa jarak terjauh bulan dari Bumi adalah enam puluh bagian ketika jari-jari Bumi adalah satu bagian; jari-jarinya dari permukaan Bumi ditentukan oleh hal itu. Jari-jari cincin pada tahap ini sulit dibaca dalam survei, sehingga jumlahnya tidak tercatat di sini. {cite:zij-sabi-nallino-byblion p.116}.
+## Summary
+Al-Battani says the Moon's farthest distance from the Earth is sixty parts when the Earth's half-radius is one part; its distance from the Earth's surface follows from this. The epicycle's half-radius at this point is read with difficulty in the scan, so its figure is not recorded here. {cite:zij-sabi-nallino-byblion p.116}.
 
-## Apa yang dibutuhkan akun
-Ketika pusat lingkaran berada di titik yang jauh, jarak terjauh bulan dari pusat Bumi adalah bentuk yang digunakan untuk melihat dari permukaan Bumi; perhitungan ini merupakan syarat untuk menyelesaikan bagian teosomik gerhana. {cite:zij-sabi-nallino-byblion p.116}.
+## What the reckoning requires
+When the epicycle's centre is at the far point, the Moon's farthest distance from the Earth's centre is the figure used for the view from the Earth's surface; this reckoning is a condition for completing the parallax in eclipses. {cite:zij-sabi-nallino-byblion p.116}.

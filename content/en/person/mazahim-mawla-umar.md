@@ -2,15 +2,14 @@
 id: person/mazahim-mawla-umar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/mazahim-mawla-umar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Mazahim, pelayan dan klien [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]]. {cite:salabi-umayyad-state-2020 p.175-177}
+Mazahim, servant and client of [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]]. {cite:salabi-umayyad-state-2020 p.175-177}
 
-## Bersama Omar
-Al-Passabi mengatakan bahwa Omar memenjarakan seorang pria di kota itu dan menahannya dalam waktu lama. Mazahim berbicara kepadanya tentang pembebasannya dan memperingatkan tentang Hari Penghakiman. Dia adalah orang pertama yang membangunkan Omar dan menemaninya saat meninggalkan kota sambil menangis. {cite:salabi-umayyad-state-2020 p.175-177}
+## With Umar
+Al-Salabi says that Umar imprisoned a man in Medina and kept him in prison for a long time. Mazahim spoke to him about releasing him, and admonished him with the Day of Judgement. He was the first to awaken him to this matter, and he accompanied him when he left Medina weeping. {cite:salabi-umayyad-state-2020 p.175-177}
 
-## Perbendaharaan
-Omar Mazahim memerintahkan pengembalian dana yang selama ini berasal dari Bahrain ke kas negara setiap tahun. Mazahim membacakan catatan ketidakadilan yang telah dipulangkan kepadanya. {cite:salabi-umayyad-state-2020 p.194-195}
+## The treasury
+Umar ordered Mazahim to return to the treasury the money that came to it from Bahrain every year. Mazahim used to read to him the registers of the injustices that had been returned. {cite:salabi-umayyad-state-2020 p.194-195}

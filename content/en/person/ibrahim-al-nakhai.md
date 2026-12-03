@@ -2,17 +2,13 @@
 id: person/ibrahim-al-nakhai
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibrahim-al-nakhai.md}
+translators: []
 ---
-## Ringkasan
-Abu Imran Ibrahim ibn Yazid ibn Qays ibn al-Aswad al-Kufi, al-Nakha'i, adalah seorang ahli hukum Irak; ia menceritakan dari Alqama, Masruq, al-Aswad, dan sekelompok orang, serta menceritakan kepada Ibu Para Mukmin, Aisha, dan Hammad ibn Abi Sulayman sang ahli hukum, Samak ibn Harb, al-Hakam ibn Utaybah, Ibn 'Awn, al-A'mash, Mansur, dan Khalq belajar darinya. {cite:tazkirat-al-huffaz j.1 p.73}
+## In brief
+Abu Imran Ibrahim b. Yazid b. Qays b. al-Aswad al-Nakha'i of Kufa, the jurist of Iraq; he narrated from Alqama, Masruq, al-Aswad, and a group, and entered upon the Mother of the Believers A'isha, while Hammad b. Abi Sulayman the jurist, Simak b. Harb, al-Hakam b. Utayba, Ibn Awn, al-A'mash, Mansur, and many others took from him. {cite:tazkirat-al-huffaz j.1 p.73}
 
-## Status dan kesalehannya
-Ia termasuk di antara para cendekiawan yang tulus; Mughira berkata, 'Kami dulu takut pada Ibrahim seperti kami takut pada pangeran.' Al-A'mash berkata, 'Mungkin saya melihat Ibrahim berdoa lalu datang kepada kami dan tinggal selama satu jam seolah-olah dia sakit.' Dia takut akan ketenaran dan tidak diam saja dengan catatan itu. {cite:tazkirat-al-huffaz j.1 p.73-74}
+## Standing and scrupulousness
+He was among the sincere scholars; al-Mughira said "we used to fear Ibrahim as an emir is feared", al-A'mash said "I would see Ibrahim praying, then he would come to us and stay a while like a sick man", and he shunned fame and would not sit against the column. {cite:tazkirat-al-huffaz j.1 p.73-74}
 
-## Kematiannya
-Abu Nu'aym mengatakan bahwa al-Nakha'i meninggal pada tahun sembilan puluh enam, dan Amr ibn Ali mengatakan ia meninggal pada akhir tahun sembilan puluh lima, dan dikatakan sebaliknya; ia termasuk salah satu ahli hukum terkemuka Kufa. {cite:tazkirat-al-huffaz j.1 p.73-74}
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut menyebutkan bahwa dia adalah Abu Imran al-Nakha'i al-Yamani al-Kufi, imam yang dapat dipercaya dan penghafal. {cite:islamenc 108/10315}.
+## His death
+Abu Nu'aym says al-Nakha'i died in 96 AH, Amr b. Ali says at the end of 95 AH, and other reports exist; he was one of the jurist imams of Kufa. {cite:tazkirat-al-huffaz j.1 p.73-74}

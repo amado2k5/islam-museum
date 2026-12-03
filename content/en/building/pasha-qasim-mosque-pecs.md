@@ -2,15 +2,14 @@
 id: building/pasha-qasim-mosque-pecs
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/pasha-qasim-mosque-pecs.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 
-## Ringkasan
-Masjid Gazi Kasem Pasha terletak di Alun-alun Sécéciny, pusat Pécs (Bacuy), Hungaria; masjid ini dibangun oleh Gazi Kasim Pasha di Klerbeki Buden antara tahun 1548 dan 1552 M. Ini adalah masjid Ottoman terbesar yang masih ada di Hungaria, dengan kubah besarnya berdiameter 16 meter {cite:yilmaz-ottoman-architecture-hungary-2024 pp.106-107}.
+## Overview
+The Gâzi Kasım Paşa Mosque stands on Széchenyi Square in central Pécs, Hungary; it was built between 1548 and 1552 by Gâzi Kasım Pasha, governor of Buda, and is the largest surviving Ottoman mosque in Hungary, crowned by a great dome 16 metres in diameter {cite:yilmaz-ottoman-architecture-hungary-2024 pp.106-107}.
 
-## Nasib
-Dengan berakhirnya pemerintahan Ottoman di Peecs, Austria merobohkan menara dan lengkungan (lokasi terakhir komune) pada tahun 1776 dan mengubahnya menjadi gereja. Struktur aslinya sepenuhnya diubah pada abad ke-18, kemudian dipulihkan pada tahun 1938 dan setelahnya kembali ke bentuk eksterior aslinya {cite:yilmaz-ottoman-architecture-hungary-2024 p.106}.
+## Fate
+After Ottoman rule in Pécs ended, the Austrians demolished its minaret and narthex in 1776 and converted it into a church; the original fabric was entirely altered in the eighteenth century, then restorations in 1938 and later years returned its exterior to its original appearance {cite:yilmaz-ottoman-architecture-hungary-2024 p.106}.
 
 ## In the sources
-Deskripsi paling awal tentang kubahnya adalah oleh Evliya Çelebi, yang menganggap kubahnya "seperti kubah langit," dengan panjang dan lebar seratus hasta, menyebutkan mimbar, mihrab, kumpulan muezzin, kursi seperti stud, dan kubah bulat tinggi seolah-olah dibuat oleh tukang kayu, yang hanya dapat dicapai melalui kubah Masjid Sultan Selim di Istanbul. Di kedua sisi pintunya terdapat enam kolom tinggi yang di atasnya terdapat tujuh kubah ukiran dan sebuah menara tinggi dengan satu balkon {cite:yilmaz-ottoman-architecture-hungary-2024 p.106}. Saat ini, masjid tersebut, dengan dinding dan kubahnya, berfungsi sebagai monumen penting bagi arsitektur Turki di Eropa Tengah, dan masih berfungsi sebagai gereja, dengan museum di ruang bawah tanahnya yang didedikasikan untuk sejarah wilayah tersebut {cite:yilmaz-ottoman-architecture-hungary-2024 pp.106-107}.
+Its oldest description is Evliya Çelebi's, who praised domes "like the dome of heaven" a hundred feet long and wide, a minber, mihrab, müezzin gallery and a kürsü like inlaid work, a lofty round dome rivalled only by that of the Sultan Selim Mosque in Istanbul, six tall columns bearing seven ornamented domes over the porch beside the door, and a tall single-balcony minaret {cite:yilmaz-ottoman-architecture-hungary-2024 p.106}. The mosque still stands with its walls and dome as an important monument of Turkish architecture in Central Europe; it remains in use as a church, with a museum of local history in its basement {cite:yilmaz-ottoman-architecture-hungary-2024 pp.106-107}.

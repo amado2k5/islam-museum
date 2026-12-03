@@ -1,12 +1,12 @@
 ---
 id: concept/zij-sabi-combined-parallax-of-the-sun-and-the-moon
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-combined-parallax-of-the-sun-and-the-moon.md}
+source_lang: fr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-01, source: content/fr/concept/zij-sabi-combined-parallax-of-the-sun-and-the-moon.md}
 ---
-## Ringkasan
-Al-Pattani menghitung perbedaan permukaan bulan dengan selisih permukaan matahari dalam lingkaran elevasi. Ia mengambil selisih matahari dari tabel kedua dan menambahkannya ke tabel bulan, atau menguranginya tergantung apakah jaraknya paling jauh atau lebih dekat; jumlahnya adalah bagian pandangan yang digunakan untuk pengamatan. {cite:zij-sabi-nallino-byblion p.120}.
+## Summary
+Al-Battani calculates the parallax of the Moon with that of the Sun in the circle of altitude. He takes the parallax of the Sun from the second table and adds it to that of the Moon, or subtracts it depending on whether the distance is the farthest or closest; the total is the parallax used for observation. {cite:zij-sabi-nallino-byblion p.120}.
 
-## Susunan meja
-Dua hasil ditempatkan dalam empat tabel setelah tabel Sun: ketiga, keempat, kelima, dan keenam, dan menit yang sesuai ditambahkan ke masing-masing sesuai dengan enam puluh kuota mereka. {cite:zij-sabi-nallino-byblion p.121}.
+## The order of the tables
+He enters the two results into the rows of the four tables following the Sun table, the third, fourth, fifth, and sixth, and adds the corresponding minutes of each, proportional to their share of sixty. {cite:zij-sabi-nallino-byblion p.121}.

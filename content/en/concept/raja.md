@@ -2,30 +2,20 @@
 id: concept/raja
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/raja.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Raj'ah adalah doktrin yang berkaitan dengan ajaran Mahdi, yang dianut oleh banyak ulama Imami menurut Ahmad Amin dalam "Duha al-Islam." Artinya, Nabi, Ali, Hasan, Husayn, dan para Imam lainnya, bersama dengan lawan mereka seperti Abu Bakr, Umar, Uthman, Muawiya, dan Yazid, kembali ke dunia ini setelah kemunculan Mahdi. {cite:duha-islam p.876}
+## Overview
+The *raj'a* (return) is a belief connected with the belief in the Mahdi, which according to Ahmad Amin in *Duha al-Islam* many of the Imamiyya hold. Its substance is that the Prophet, Ali, al-Hasan, al-Husayn, and the rest of the imams, and their opponents such as Abu Bakr, Umar, Uthman, Mu'awiya, and Yazid, will return to the world after the Mahdi appears. {cite:duha-islam p.876}
 
-## Seperti yang dijelaskan oleh Ahmed Amin
-Pada saat itu, mereka yang menyerang Imam, merebut hak mereka, atau membunuh mereka akan dihukum, lalu mereka semua akan mati dan hidup pada Hari Kiamat. Dinawayatkan dari Sharif al-Murtada bahwa Abu Bakr dan Umar disalibkan di atas pohon pada masa Mahdi. Ahmad Amin menggambarkannya sebagai lebih aneh dalam keanehannya dibandingkan dengan kepercayaan Mahdi, dan ini adalah deskripsi penulisnya. {cite:duha-islam p.876}
+## As Ahmad Amin describes it
+Then whoever attacked the imams, usurped their rights, or killed them will be punished; then they will all die, and then be brought back to life on the Day of Resurrection. He relates from al-Sharif al-Murtada that Abu Bakr and Umar will be crucified on a tree in the time of the Mahdi. Ahmad Amin describes it as more deeply strange than the belief in the Mahdi; this is the author's description. {cite:duha-islam p.876}
 
-Orang pertama yang menyerukan kepulangan pada era awal adalah Abdullah ibn Saba, yang biasa mengatakan kembalinya Ali. {cite:duha-islam p.874}
+The earliest to speak of the return in the first age was Abd Allah ibn Saba', for he used to say that Ali would return. {cite:duha-islam p.874}
 
-Ini adalah gambar dari satu sumber non-Imani, dan Anda membutuhkan sumber tambahan dari buku-buku Imami.
-
-## Dari buku Al-Sallabi: Kembalinya Dua Belas (Asma al-Matalib, Bagian Dua)
-Penulis mengutip Ibn Babawayh, Al-Mufid, Al-Tabarsi, dan Al-Hurr Al-Amili bahwa kembalinya adalah topik konsensus di antara Syiah Imami dan menjadi kebutuhan aliran tersebut, serta bahwa itu adalah kembalinya orang-orang yang telah meninggal ke dunia sebelum Hari Penghakiman. {cite:sallabi-ali-vol2 p. 368}
-
-Disebutkan bahwa kembalinya itu mencakup tiga kategori menurut Imam Dua Belas: Dua Belas Imam yang muncul dan kembali; gubernur Muslim yang mengklaim telah merebut tahta dan dikirim untuk mencari pembalasan; dan masyarakat umum, di mana iman murni milik Syiah dan ketidakpercayaan murni milik orang lain. {cite:sallabi-ali-vol2 p. 369}
-
-Penulis menyebutkan bahwa Ibn Saba adalah yang pertama mengatakannya, dan bahwa Al-Alusi berbicara tentang konsepnya yang bergeser dari kembalinya Imam ke makna umum pada abad ketiga. Penulis percaya bahwa mengutip ayat "Dan dilarang bagi sebuah kota yang Kami hancurkan agar mereka tidak kembali" dan ayat serupa menolak kembalinya ke dunia ini, dan menganggap klaim kembali ke dunia ini setelah kematian sebagai salah satu tahap paling ekstrem dalam Syiah. {cite:sallabi-ali-vol2 p. 369} {cite:sallabi-ali-vol2 p. 370}
-
-Apa yang disajikan penulis di sini adalah penyajian pandangan Syiah dan kritik terhadapnya, dan tidak ada keputusan dari Museum tentang hal itu.
+This is a picture from a single non-Imami source, and it needs a further source from the books of the Imamiyya.
 
 ## From Omar Abdelkafy's programme Wa Nafsin wa ma Sawwaha
-Sheikh percaya bahwa ketakutan dan harapan adalah sayap dari hati orang beriman dan kepalanya adalah cinta; mereka tidak terbang dengan satu sayap. Masalahnya adalah keseimbangan antara harapan yang menang atas ketakutan atau sebaliknya, terutama saat melakukan banyak dosa. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:02:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:05:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:09:00} Lihat: [[concept/khawf|Ketakutan]].
+The Sheikh holds that fear and hope are the two wings of the believer's heart, whose head is love, so that it cannot fly on one wing, and that the matter is a balance between hope prevailing over fear or the reverse, especially for one who sins often. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:02:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:05:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:09:00} See: [[concept/khawf|fear]].
 
 ## From Omar Abdelkafy's programme Bustan al-Amal
-Sheikh mengatakan bahwa orang beriman tidak putus asa pada Roh Allah, dan ia mengutip kata-kata Yakub kepada anak-anaknya untuk merasa kasihan pada Yusuf dan saudaranya, bukan putus asa terhadap Roh Allah. Ia percaya bahwa orang yang putus asa terhadap Roh Allah adalah orang kafir, pecundang, dan yang jauh dari Allah. Adapun orang percaya, ia tahu bahwa besok lebih baik daripada hari ini, dan lusa lebih baik daripada besok. {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:30} Lihat: [[concept/al-faraj-bad-al-shidda|Kelegaan setelah kesulitan]].
+The Sheikh says the believer does not despair of God's mercy, citing Ya'qub's words to his sons to seek news of Yusuf and his brother and not despair of God's mercy, and holds that one who despairs of it is the unbeliever, the loser and the one far from God, while the believer knows that tomorrow is better than today and the day after better than tomorrow. {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:30} See: [[concept/al-faraj-bad-al-shidda|relief after hardship]].

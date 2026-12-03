@@ -2,14 +2,13 @@
 id: person/wasif-al-khadim
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/wasif-al-khadim.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Wasif Al-Khadim, seorang pemimpin yang memberontak di perbatasan Suriah, seperti yang disebutkan Al-Masoudi {cite:muruj-al-dhahab p.627}.
+Wasif al-Khadim, a commander who rose up on the Syrian frontier, as al-Mas'udi reports {cite:muruj-al-dhahab p.627}.
 
-## Kontrol
-Sang agresor segera bergerak dari Baghdad, menyembunyikan kabar darinya, hingga ia menyeberangi Sungai Efrat. Ia mengirim para komandan untuk mengejarnya. Ia melawan mereka dan menggambarkan mereka dalam jalur tugas hingga rekan-rekannya meninggalkannya, dan ia ditangkap pada tahun 288 H {cite:muruj-al-dhahab p.627}.
+## Capture
+al-Mu'tadid hastened his march from Baghdad concealing news of him, until he crossed the Euphrates. He sent the commanders in pursuit of him. Wasif fought them at the Darb al-Jubb until his companions abandoned him, and he was captured in the year 288 AH {cite:muruj-al-dhahab p.627}.
 
-## Akhir Hidupnya
-Sang agresor ingin menjaga keberaniannya tetap hidup, lalu mengatakan bahwa sifatnya tidak menerima melampaui siapa pun. Ketika ditanya tentang keinginannya, ia meminta aroma basil untuk dicium dan menulis tentang kehidupan raja-raja sebelumnya. Ia meninggal pada awal tahun 289 AH dan tiba di jembatan. Al-Mas'udi menyebutkan bahwa orang biasa menjatuhkannya setelah bertahun-tahun, lalu melemparkannya ke Sungai Tigris {cite:muruj-al-dhahab p.628}.
+## His end
+al-Mu'tadid wished to keep him alive for his valour, then said that his nature would not accept that anyone should be over him. When he was asked about his desire, he asked for basil to smell and books of the lives of the past kings. He died at the beginning of the year 289 AH, and was crucified on the bridge. al-Mas'udi reports that the common people took him down years later, then threw him into the Tigris {cite:muruj-al-dhahab p.628}.

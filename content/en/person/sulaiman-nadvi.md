@@ -2,36 +2,35 @@
 id: person/sulaiman-nadvi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/sulaiman-nadvi.md}
+translators: []
 ---
 
-# Sayed Suleiman Al-Nadwi
+# Sulaiman Nadvi
 
-## Ringkasan
+## Summary
 
-Sayyid Suleiman Al-Nadwi (22 November 1884 – 22 November 1953) adalah seorang cendekiawan dan sejarawan India, yang saat itu berkarier di Pakistan. Di awal artikel Arabnya, ia menggambarkannya sebagai "Hanafi al-Naqshbandi al-Mujaddid" dan salah satu murid serta penerus Ashraf Ali al-Tianada yang paling menonjol.{cite:wikipedia-sulaiman-nadvi-ar} Ia menyelesaikan 'Biografi Nabi' oleh gurunya Shibli al-Nu'mani setelah kematiannya, mendirikan Kompleks Dar Al-Musannifin dalam Kebencian Terbesar, dan menerbitkan majalah 'Ma'arif.'{cite:wikipedia-sulaiman-nadvi-en}{cite:wikipedia-sulaiman-nadvi-ur}
+Sulaiman Nadvi (22 November 1884 – 22 November 1953) was an Indian, then Pakistani, scholar and historian, among the foremost pupils of Shibli Nomani.{cite:wikipedia-sulaiman-nadvi-en}{cite:wikipedia-sulaiman-nadvi-ar} He completed Shibli's Sirat-un-Nabi, founded Darul Musannifeen (the Shibli Academy) at Azamgarh, and edited the journal Ma'arif.{cite:wikipedia-sulaiman-nadvi-en}
 
-## Masa kecil dan pendidikannya
+## Early life and education
 
-Ia lahir di desa Disneh di distrik Batna, Bahar, pada hari Jumat, 23 Safar 1302 H, yang bertepatan dengan 22 November 1884. Ayahnya, Hakim Sayyid Abu Al-Hasan, adalah seorang tasufi.{cite:wikipedia-sulaiman-nadvi-ar}{cite:wikipedia-sulaiman-nadvi-en} Ia menerima pendidikan awal di desanya dan di Khanqah di Halwari Sharif, kemudian pada tahun 1901 ia bergabung dengan Dar al-Uloom Nadwat al-Ulama di Lucknow dan tinggal di sana selama tujuh tahun hingga lulus. Ia adalah salah satu murid Shibli al-Numani yang paling dicintainya.{cite:wikipedia-sulaiman-nadvi-ar}{cite:wikipedia-sulaiman-nadvi-ur} Pada tahun 1908, ia diangkat sebagai dosen bahasa Arab Modern dan Kalam di Seminar Cendekiawan, kemudian bekerja sebagai profesor sastra Arab di sana dan wakil direktur, serta dianugerahi gelar doktor kehormatan dalam bidang sastra oleh Universitas Islam Alikara.{cite:wikipedia-sulaiman-nadvi-en}{cite:wikipedia-sulaiman-nadvi-ar}
+He was born on Friday 23 Safar 1302 AH (22 November 1884) at Desna, a village in Nalanda district, Bihar; his father, Hakeem Sayyed Abul Hasan, was a Sufi.{cite:wikipedia-sulaiman-nadvi-ar}{cite:wikipedia-sulaiman-nadvi-en} After early schooling in his village and at the Khanqah Mujibiyya at Phulwari Sharif, he entered Darul Uloom Nadwatul Ulama at Lucknow in 1901, studied there seven years and graduated in 1906, becoming one of Shibli Nomani's favourite pupils.{cite:wikipedia-sulaiman-nadvi-ur}{cite:wikipedia-sulaiman-nadvi-en} In 1908 he was appointed an instructor of modern Arabic and theology at Nadwa, and Aligarh Muslim University conferred an honorary DLitt on him in 1941.{cite:wikipedia-sulaiman-nadvi-en}
 
-## Karya ilmiahnya
+## Scholarly work
 
-Ketika Shibli al-Numani wafat pada tahun 1914, Al-Nadwi menyelesaikan 'Biografi Nabi,' yang telah dimulai oleh sheikh-nya, yang menjadi salah satu bukunya yang paling terkenal. Di antara karya-karyanya yang lain adalah 'Khotbah Madras,' 'Biografi Aisha,' 'Hubungan Arab-India,' 'Navigasi Arab,' 'Sejarah Tanah Al-Qur'an,' dan risalah 'Ahl al-Sunnah wa al-Jama'ah.'{cite:wikipedia-sulaiman-nadvi-en}{cite:wikipedia-sulaiman-nadvi-ur} Atas kehendak sheikh-nya, ia mendirikan Dar Al-Musannifin (Akademi Shibli) dengan kebencian yang sangat besar, di mana ia bekerja selama dua puluh dua tahun, menerbitkan jurnal ilmiah 'Maaref,' dan menjadi salah satu anggota pendiri Universitas Islam Nasional serta editor pendirinya.{cite:wikipedia-sulaiman-nadvi-ar}{cite:wikipedia-sulaiman-nadvi-en}
+When Shibli Nomani died in 1914, Nadvi completed the Sirat-un-Nabi his teacher had begun; his works also include Khutbat-e-Madras, Seerat-e-Aisha, Arb-o-Hind Ke Talluqat (Arab–Indian relations), The Arab Navigation, Tarikh Ard-ul-Quran and a risala titled Ahl-us-Sunnah-wal-Jama'ah.{cite:wikipedia-sulaiman-nadvi-en}{cite:wikipedia-sulaiman-nadvi-ur} At his teacher's wish he founded Darul Musannifeen at Azamgarh and worked there twenty-two years, founded and edited the scholarly journal Ma'arif, and was a member of the founding committee of Jamia Millia Islamia.{cite:wikipedia-sulaiman-nadvi-ar}{cite:wikipedia-sulaiman-nadvi-en}
 
-## Hubungannya dengan Sufisme
+## Spiritual affiliation
 
-Menjelang akhir hidupnya, Al-Nadwi condong ke arah Sufisme; artikel bahasa Inggris menyebutkan bahwa ia menjalin hubungan spiritual erat dengan Ashraf Ali al-Tahanawi dan menjadi muridnya. Artikel Arab menganggapnya sebagai salah satu murid dan penerus al-Tahawawi yang paling menonjol, mengaitkannya dengan tarekat Mujaddid Naqshbandi.{cite:wikipedia-sulaiman-nadvi-en}{cite:wikipedia-sulaiman-nadvi-ar}
+Later in life he turned to Sufism: the English article states that he formed a close spiritual relation with Ashraf Ali Thanwi and became his disciple, and the Arabic article, written independently, names him among the foremost students and khulafa of Thanwi and styles him al-Naqshbandi al-Mujaddidi.{cite:wikipedia-sulaiman-nadvi-en}{cite:wikipedia-sulaiman-nadvi-ar}
 
-## Migrasi dan kematiannya
+## Migration and death
 
-Setelah pembagian India, ia bermigrasi ke Pakistan pada Juni 1950, menetap di Karachi, dan diangkat sebagai ketua Dewan Instruksi Islam serta penasihat aspek Islam dari Konstitusi Pakistan.{cite:wikipedia-sulaiman-nadvi-en}{cite:wikipedia-sulaiman-nadvi-ur} Ia meninggal di Karachi pada 22 November 1953, pada usia enam puluh sembilan tahun, tepat pada hari kelahirannya; awal artikel Urdu menyebutkan kematiannya pada 23 November, bertentangan dengan bagian obituari di dalamnya. Artikel Arab mengaitkan kematian dengan tanggal pertama Rabi' al-Thani 1373 H, tetapi mencetak tanggal Gregorian 2 November, bertentangan dengan kotaknya, sehingga kedua kesalahan tersebut tidak tercatat.{cite:wikipedia-sulaiman-nadvi-ur}{cite:wikipedia-sulaiman-nadvi-ar}{cite:wikidata-sulaiman-nadvi} Pada tahun 1992, Pakistan Post menerbitkan perangko peringatan untuknya dalam seri 'Freedom Pioneers'.{cite:wikipedia-sulaiman-nadvi-en}
+In June 1950 he moved to Pakistan and settled in Karachi, where he was appointed chairman of the Taleemat-e-Islami Board advising on the Islamic aspects of Pakistan's constitution.{cite:wikipedia-sulaiman-nadvi-en} He died at Karachi on 22 November 1953, aged sixty-nine, on his birthday; the Urdu article's lead gives 23 November against its own death section, and the Arabic article's body prints 2 November against its own infobox, and neither slip is followed.{cite:wikipedia-sulaiman-nadvi-ur}{cite:wikipedia-sulaiman-nadvi-ar}{cite:wikidata-sulaiman-nadvi} Pakistan Post issued a commemorative stamp for him in its Pioneers of Freedom series in 1992.{cite:wikipedia-sulaiman-nadvi-en}
 
-## Catatan tentang doktrin dan metode
+## A note on his school
 
-Catatannya mencatat afiliasi Sufinya sebagaimana didokumentasikan oleh dua teks independen yang menyebutkan kedisiplinan dan suksesinya: teks bahasa Inggris menyebutkan bahwa ia menjadi murid al-Thanawi, dan bagian Arab pembuka menganggapnya sebagai penerusnya serta mengaitkannya dengan Mujaddid Naqshbandi.{cite:wikipedia-sulaiman-nadvi-en}{cite:wikipedia-sulaiman-nadvi-ar} Adapun namanya Hanafi, hanya muncul di awal bahasa Arab tanpa teks independen kedua; ia disimpan dalam catatan register dan tidak dicatat sebagai cabang. Risalahnya 'Ahl al-Sunnah wa al-Jama'ah' ditulis sebagai karya, bukan sebagai kesaksian tekstual terhadap sekolahnya.{cite:wikipedia-sulaiman-nadvi-ar}{cite:wikipedia-sulaiman-nadvi-en}
+His record documents a Sufi affiliation, because two independent texts state his discipleship and khilafa: the English text's statement that he became Thanwi's disciple and the Arabic lead's naming of him among Thanwi's khulafa in the Naqshbandi-Mujaddidi line.{cite:wikipedia-sulaiman-nadvi-en}{cite:wikipedia-sulaiman-nadvi-ar} The Arabic lead also styles him Hanafi, but no second independent text names a madhhab for him, so that naming is preserved in the record's faith note rather than recorded as a segment; his risala titled Ahl-us-Sunnah-wal-Jama'ah is a work, not a text naming his school.{cite:wikipedia-sulaiman-nadvi-ar}{cite:wikipedia-sulaiman-nadvi-en}
 
-## Referensi
+## References
 
-{{cite:wikipedia-sulaiman-nadvi-ar}} {{cite:wikipedia-sulaiman-nadvi-en}} {{cite:wikipedia-sulaiman-nadvi-ur}} {{cite:wikidata-sulaiman-nadvi}}
+{{cite:wikipedia-sulaiman-nadvi-en}} {{cite:wikipedia-sulaiman-nadvi-ur}} {{cite:wikipedia-sulaiman-nadvi-ar}} {{cite:wikidata-sulaiman-nadvi}}

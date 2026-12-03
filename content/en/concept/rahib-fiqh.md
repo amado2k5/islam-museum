@@ -2,19 +2,18 @@
 id: concept/rahib-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: []
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/rahib-fiqh.md}
 ---
-## Ringkasan
-Biarawan, dalam arti leksikal, adalah seseorang yang takut kepada Tuhan; dalam penggunaan umum, orang Kristen yang menarik diri dari dunia untuk beribadah, dan jamak adalah dua roh. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572}
+## Summary
+A rahib is, in the lexical sense, one who fears God; in general use it is a Christian who withdraws from the world for worship, and the plural is ruhban. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572}
 
-## Fitur
-Al-Qusay adalah sarjana Kristen, dan Ahabbar adalah ulama Yahudi; Raheeb adalah murid yang menarik diri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}
+## Distinctions
+The qissis is the Christian scholar and the ahbar are the Jewish scholars; the rahib is the withdrawn devotee. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}
 
-## Membunuh dalam Jihad
-Jika biksu ikut bertarung, berbaur dengan orang-orang, atau membantu pejuang dengan nasihat mereka, mereka bisa dibunuh jika diambil berdasarkan kesepakatan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572}
-Jika mereka menjauh satu sama lain dalam monakota mereka tanpa berpartisipasi, mayoritas (Hanafi, Maliki, Hanbali, dan Shafi'i memiliki satu sudut pandang) mengatakan mereka tidak dibunuh; pandangan Shafi'i yang lebih jelas memungkinkan hal ini. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}
+## Killing in jihad
+If monks take part in fighting, mix with the people, or help the fighters with their counsel, they may be killed when taken, by agreement. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572}
+If they keep apart in their monasteries without taking part, the majority (Hanafis, Malikis and Hanbalis, and one view of the Shafi'is) say they are not killed; the more apparent Shafi'i view allows it. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8572} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}
 
 ## Jizya
-Apakah biksu membayar jizya masih menjadi perdebatan; detailnya berada di bawah jizya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}
+Whether monks owe the jizya is disputed; the detail is under jizya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8573}

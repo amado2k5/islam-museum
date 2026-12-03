@@ -2,14 +2,13 @@
 id: person/urban-cannon-founder
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/urban-cannon-founder.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Urban, seorang insinyur Hungaria yang terampil dalam membangun meriam, membawanya oleh Mehmed II untuk mempersiapkan invasi Konstantinopel.
+Orban, a Hungarian engineer masterful in cannon-founding, brought in by Mehmed II to prepare the conquest of Constantinople.
 
-## Meriam Sultan
-Sultan menerimanya dengan murah hati dan menyediakan semua sumber daya; Urban merancang meriam besar, terutama meriam terkenal milik Sultan—buku menyebutkan beratnya ratusan ton dan ratusan sapi untuk dipindahkan—sementara Mehmed secara pribadi mengawasi dan memasangnya {cite:dawlat-uthmaniyya-salabi p. 92}.
+## The Sultan's cannon
+The sultan received him handsomely and furnished every resource; Orban designed the great guns, foremost the famous Sultan's cannon — the book gives its weight in the hundreds of tons and hundreds of oxen to move it — while Mehmed himself supervised their casting and proving {cite:dawlat-uthmaniyya-salabi p. 92}.
 
-## Akhir Hidupnya
-Catatan pasif menunjukkan bahwa meriam besar meledak akibat penggunaan berlebihan di akhir pengepungan, yang mengakibatkan kematian krunya yang dipimpin oleh Orbán {cite:dawlat-uthmaniyya-salabi p. 104}.
+## His end
+Al-Salabi records that the great cannon burst from overuse late in the siege, killing its crew with Orban at their head {cite:dawlat-uthmaniyya-salabi p. 104}.

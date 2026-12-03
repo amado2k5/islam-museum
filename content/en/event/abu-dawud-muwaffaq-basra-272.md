@@ -2,11 +2,10 @@
 id: event/abu-dawud-muwaffaq-basra-272
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/abu-dawud-muwaffaq-basra-272.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
 ## Overview
-Setelah salat matahari terbenam di Baghdad, Pangeran Abu Ahmad al-Mufaq datang ke Abu Dawood dan berkata: Tiga harapan — pindah ke Basra dan jadikan itu rumahmu agar para pencari ilmu dapat datang dan berkembang melalui dirimu, karena Sunnah itu hancur dan ditinggalkan setelah penderitaan Zanj; sampaikan Sunnah kepada anak-anakku dan adakan sesi terpisah untuk mereka. {cite:tarikh-islam-dhahabi pp. 361-362}.
+After the sunset prayer at Baghdad the amir Abu Ahmad al-Muwaffaq came to Abu Dawud and said: three wishes — move to Basra and make it your home so that seekers of knowledge travel to you and it flourishes through you, for it lies ruined and deserted after the ordeal of the Zanj; transmit the Sunan to my sons; and hold them a separate session {cite:tarikh-islam-dhahabi pp. 361-362}.
 
-## Orang-orang setara dalam pengetahuan
-Abu Dawood menjawab: Adapun itu, tidak ada tempat — semua orang setara dalam pengetahuan. Jadi anak-anak konsensus datang, duduk di balik tirai yang menutupi keheningan, mendengarkan bersama rakyat biasa {cite:tarikh-islam-dhahabi p. 362}, dan Abu Dawood menjadikan Basra sebagai tanah airnya {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.
+## People are equal in knowledge
+Abu Dawud answered: as for that, there is no way — people are equal in knowledge. So al-Muwaffaq's sons attended, sitting behind a curtain drawn over a sleeve, hearing with the common folk {cite:tarikh-islam-dhahabi p. 362}, and Abu Dawud made Basra his home {cite:encyclopaedia-of-islam-2 vol. 1 p. 133}.

@@ -1,13 +1,12 @@
 ---
 id: place/ada-pazari
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/ada-pazari.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
 
 ## Summary
-Ada Bazari adalah sebuah kota komersial di barat laut Turki, terletak di dataran subur di hilir Sungai Sakarya. Namanya berarti 'pulau,' merujuk pada dua cabang sungai yang mengelilinginya.
+Adapazari is a trading town in north-west Turkey, on the fertile plain of the lower Sakarya river. Its name, Ada, means "island", after the two arms of the river that once enclosed it.
 
 ## Encyclopaedia of Islam account
-Ensiklopedia Islam (edisi kedua, ditandatangani oleh R. Anhegger) menyatakan bahwa kota ini terletak di bawah tangan Saqarya, di dataran yang dikenal sebagai Akwa, di wilayah Kocaeli (Kocaeli). Kota ini diduduki oleh Turki selama masa pemerintahan Orhan dan pertama kali disebutkan dalam pemberian yayasan pendiriannya. Nama modernnya Adapazari muncul pada tahun 1795 sebagai tempat duduk seorang deputi. Kota ini dinaikkan statusnya menjadi kota pada tahun 1852–1853, dengan populasi sekitar 24.500 jiwa sekitar tahun 1890, dan 36.210 menurut sensus tahun 1950. Kota ini merupakan pusat perdagangan tembakau, sayuran, dan buah-buahan, dan tidak mencakup landmark Islam yang penting. {cite:encyclopaedia-of-islam-2 vol. 1 p. 194}
+The Encyclopaedia of Islam (2nd ed.), signed R. Anhegger, says that the town lay between two arms of the Sakarya, and that it stood in the plain known as Akowa, in the province of Kodja-eli (Kocaeli). It was occupied by the Turks under Orkhan and first mentioned in a waqf founded by him. In 1795 it appeared under its modern name as the seat of a naib. It was raised to the rank of a town in 1852–3, had about 24,500 inhabitants around 1890, and 36,210 at the 1950 census. It is a trading centre for tobacco, vegetables and fruit, and has no Islamic monuments of importance. {cite:encyclopaedia-of-islam-2 vol. 1 p. 194}

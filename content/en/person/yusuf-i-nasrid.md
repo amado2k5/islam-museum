@@ -2,13 +2,12 @@
 id: person/yusuf-i-nasrid
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/yusuf-i-nasrid.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Abu al-Hajjaj Yusuf ibn Ismail ibn Nasr, Sultan Granada. Menurut Ibn Khaldun, ia adalah khalifah [[person/abu-al-hasan-nasrid|Abu al-Hasan al-Nasri]] dalam penilaian. Dia adalah ayah dari [[person/muhammad-v-nasrid|Mohammed V]] {cite:tarikh-ibn-khaldun-ibar}.
+Abu al-Hajjaj Yusuf ibn Isma'il ibn Nasr, sultan of Granada. According to Ibn Khaldun he was the successor of [[person/abu-al-hasan-nasrid|Abu al-Hasan al-Nasri]] in rule. He was the father of [[person/muhammad-v-nasrid|Muhammad V]] {cite:tarikh-ibn-khaldun-ibar}.
 
-## Kematiannya
-Ia ditikam di tempat shalat pada Idul Fitri tahun 755 H oleh seorang pria kulit hitam yang menanamnya untuk tujuan tersebut. Menurut sebuah kisah, Ibn Khaldun mengaitkan konspirasi tersebut dengan beberapa budak di istana. Kemudian rakyat al-Andalus mengangkat putranya Muhammad V, tetapi kliennya Ridwan menghalanginya dan menangkapnya {cite:tarikh-ibn-khaldun-ibar}.
+## His death
+He was killed by stabbing at the prayer-ground on the day of the Fitr festival in the year 755 AH, by a black man who had been planted for the purpose. Ibn Khaldun attributed the plot, by an account, to some of the slave-women of the palace. The people of al-Andalus then set up his son Muhammad V, but his client Ridwan blocked him from him and took control of him {cite:tarikh-ibn-khaldun-ibar}.
 
-Dia adalah seorang penguasa. [[polity/emirate-of-granada|Kadipaten Granada]] {cite:tarikh-ibn-khaldun-ibar}.
+He was the ruler of the [[polity/emirate-of-granada|Emirate of Granada]] {cite:tarikh-ibn-khaldun-ibar}.

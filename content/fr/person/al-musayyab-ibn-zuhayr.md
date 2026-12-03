@@ -2,19 +2,13 @@
 id: person/al-musayyab-ibn-zuhayr
 lang: fr
 source_lang: en
-translation_of: ar@1604ebebd937c7abf6b93efe853b7e4858712e3d
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-05
-  source: content/en/person/al-musayyab-ibn-zuhayr.md and localized fields from data/person/al-musayyab-ibn-zuhayr.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-musayyab-ibn-zuhayr.md}
 ---
-## Présentation
-Al-Musayyab ibn Zuhayr al-Dabbi, l'un des commandants de l'Abbasid al-Mansur. {cite:muruj-al-dhahab p.286-287}
+## Vue d'ensemble
+Al-Musayyib bin Zuhair Al-Dubai, l'un des chefs abbassides d'Al-Mansur. {cite:muruj-al-dhahab p.286-287}
 
-## Son combat avec Al-Mansur
-Al-Mas'udi dit qu'il a été envoyé avec les provisions le jour où Muhammad ibn Abd Allah s'est levé. {cite:muruj-al-dhahab p.286-287}
+## Une lutte avec Al-Mansour
+Al-Mas'udi déclara avoir envoyé des provisions le jour de la rébellion de Muhammad ibn Abdallah. {cite:muruj-al-dhahab p.286-287}
 
-Al-Mansour a dit : "Je n'ai vu personne plus sincèrement conseiller que al-Hajjaj aux Marwanides." Al-Musayab se leva et dit qu'al-Hajjaj ne les avait précédés dans aucune affaire dont ils étaient à la traîne al-Mansour leur avait ordonné de tuer les enfants de leur prophète et ils lui avaient obéi  ; il demanda s’ils lui avaient conseillé ou non. Al-Mansur lui dit  : « Assieds-toi, puisses-tu ne jamais t’asseoir.  » {cite:muruj-al-dhahab p.286-287}
+Dites qu'Al-Mansur a dit : « Je n'ai jamais vu personne conseiller sincèrement les pierres d'Al-Hajjaj à Marwani. » Al-Musayyib se leva et dit qu'Al-Hajjaj ne les avait pas précédés dans ce qu'ils avaient retardé, et qu'Al-Mansur leur avait ordonné de tuer les enfants de leur Prophète et qu'ils obéirent ; il demanda s'ils les conseillaient ou non. Al-Mansur lui dit : « Asseyez-vous, et asseyez-vous pour toujours. » {cite:muruj-al-dhahab p.286-287}

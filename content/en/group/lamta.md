@@ -2,13 +2,12 @@
 id: group/lamta
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/lamta.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Sebuah lumta dari perut tertutup Sanhaja ([[group/sanhaja|Sanhaja]]), yang merupakan saudara dari Mutuna, Dialla, dan Dalala, menurut Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
+## Overview
+Lamta are branches of the veiled Sanhaja ([[group/sanhaja|Sanhaja]]), and are brothers of Lamtuna, Jaddala and Gaddala, according to Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
 
-## rumah mereka
-Tanah air mereka adalah gurun selatan antara Sijilmasa dan tanah Sudan. Mereka, bersama dengan sepupu mereka, adalah orang-orang di jalan dan pelabuhan antara gurun dan Maroko. Mereka berdedikasi selama beberapa generasi pada tanah para topeng dan yang ditempatkan. {cite:tarikh-ibn-khaldun-ibar}
+## Their homelands
+Their homeland was the southern desert between Sijilmasa and the lands of the Sudan. Together with their cousins they were the people of the routes and the caravans between the desert and the Maghrib. Over generations they submitted to the states of the veiled peoples and the Almoravids. {cite:tarikh-ibn-khaldun-ibar}
 
-Lihat juga [[group/lamtuna|Lametuna]].
+See also [[group/lamtuna|Lamtuna]].

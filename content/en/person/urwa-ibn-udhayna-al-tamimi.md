@@ -2,14 +2,13 @@
 id: person/urwa-ibn-udhayna-al-tamimi
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/urwa-ibn-udhayna-al-tamimi.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Urwah ibn 'Udhaynah al-Tamimi, saudara Bilal al-Khurij. Al-Mas'udi menceritakan bahwa ia adalah orang pertama yang berkata: "Tidak ada hukuman kecuali dari Allah" ketika al-Ash'ath melewatinya saat membaca dokumen arbitrase Bani Tamim dengan sukacita {cite:muruj-al-dhahab p.683-684}.
+Urwa ibn Udhayna al-Tamimi, brother of Bilal the Kharijite. al-Mas'udi reports that he was the first to say "There is no judgement but God's" when al-Ash'ath passed by him, while he was reading the arbitration document to the Banu Tamim with joy {cite:muruj-al-dhahab p.683-684}.
 
-## Posisinya terhadap dokumen
-Urwah berkata kepada Al-Ash'ath: "Apakah engkau akan menjadikan orang sebagai penguasa dalam agama Allah?" Kemudian ia menyerangnya dengan pedangnya. Pukulan itu mengenai bagian belakang kudanya, dan Al-Ashath melarikan diri. {cite:muruj-al-dhahab p.683-684}.
+## His stand on the document
+Urwa said to al-Ash'ath: "Do you make men judges in the religion of God?" Then he charged him with his sword. The blow fell on the rump of his horse, and al-Ash'ath escaped {cite:muruj-al-dhahab p.683-684}.
 
-## Siapa yang pertama memerintah?
-Al-Mas'udi menyebutkan di tempat lain bahwa Urwah adalah yang pertama memerintah di Siffin, dan dikatakan bahwa Yazid ibn Asim al-Muharrabi, dan dikatakan bahwa ia adalah orang dari Banu Sa'd ibn Zayd Manat. Oleh karena itu, masalah ini menjadi bahan perselisihan menurut pendapatnya {cite:muruj-al-dhahab p.129}.
+## Who was the first to arbitrate?
+al-Mas'udi reports elsewhere that it was said that Urwa was the first to arbitrate at Siffin, and it was said Yazid ibn Asim al-Muharibi, and it was said a man of the Banu Sa'd ibn Zayd Manat. The question is therefore disputed in his view {cite:muruj-al-dhahab p.129}.

@@ -2,36 +2,36 @@
 id: work/kitab-al-umm
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/kitab-al-umm.md}
+translators: []
+provenance: { generated_by: "Claude Code (OCR-harvest worker D)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "kitab-al-umm-wafa-v8 pp. 1-19, 107, 149, 217-218, 391-392, 513-514, 541-544, 785-788; translated from the Arabic page" }
 ---
-## Ringkasan
+## Summary
 
-"The Mother," buku fiksi agung Imam [[person/al-shafii|Muhammad bin Idris al-Shafi'i]] (150-204 H), dan bab-babnya dimulai dengan bentuk "Al-Shafi'i berkata" atau "Al-Rabi" berkata kepada kita, ia berkata: Al-Shafi'i memberitahu kita," seperti yang diceritakan oleh muridnya [[person/al-rabi-ibn-sulayman-al-muradi|Al-Rabee bin Suleiman Al-Muradi]]. {cite:kitab-al-umm-wafa-v8 p.1} {cite:kitab-al-umm-wafa-v8 p.391} {cite:kitab-al-umm-wafa-v8 p.513} Dalam buku itu, Al-Shafi'i mempresentasikan isu dan putusannya, lalu argumennya, dan sering menggunakan bentuk debat: "Jika seseorang berkata..." Sudah diucapkan," dan ia berdebat dengan lawan dari Irak dan Madinah. {cite:kitab-al-umm-wafa-v8 p.5} {cite:kitab-al-umm-wafa-v8 p.15}
+Al-Umm is the great law book of the Imam [[person/al-shafii|Muhammad ibn Idris al-Shafi'i]] (150-204 AH); its chapters open with "al-Shafi'i said" or "al-Rabi' told us: al-Shafi'i told us", so it comes through his student [[person/al-rabi-ibn-sulayman-al-muradi|al-Rabi' ibn Sulayman al-Muradi]]. {cite:kitab-al-umm-wafa-v8 p.1} {cite:kitab-al-umm-wafa-v8 p.391} {cite:kitab-al-umm-wafa-v8 p.513} In it al-Shafi'i states the question and its ruling and then his argument, often in debate form, "if someone says... it is answered", arguing with opponents from Iraq and from Medina. {cite:kitab-al-umm-wafa-v8 p.5} {cite:kitab-al-umm-wafa-v8 p.15}
 
-## Bagian Delapan dalam edisi Dar Al-Wafa
+## Volume 8 in the Dar al-Wafa' edition
 
-Salinan di museum adalah bagian delapan, disunting dan diedit oleh Dr. Rifaat Fawzi Abdel Muttalib, Dar Al-Wafaa di Mansoura, edisi pertama 1422 AH / 2001 M. {cite:kitab-al-umm-wafa-v8 p.1} {cite:kitab-al-umm-wafa-v8 p.4} Editor menomor buku induk dalam angka yang berurutan, mencatat narasi dan hadits, serta mencatat perbedaan dalam salinan tulisan tangan yang ditandai dengan (B), (SAD), (DH), dan (M), serta mengambil narasi dari Muwatta, dua Sahih, Musnafifat, dan Ma'rifat al-Sunan oleh Al-Bayhaqi. {cite:kitab-al-umm-wafa-v8 p.5} {cite:kitab-al-umm-wafa-v8 p.217} {cite:kitab-al-umm-wafa-v8 p.392}
+The museum's copy is volume 8, edited with references by Dr Rif'at Fawzi Abd al-Muttalib, Dar al-Wafa', Mansura, first edition 1422 AH / 2001. {cite:kitab-al-umm-wafa-v8 p.1} {cite:kitab-al-umm-wafa-v8 p.4} The editor numbers the books of al-Umm continuously and numbers the reports, records variants of the manuscripts he marks (b), (s), (z) and (m), and traces reports to the Muwatta', the two Sahihs, the Musannafs and al-Bayhaqi's Ma'rifat al-Sunan. {cite:kitab-al-umm-wafa-v8 p.5} {cite:kitab-al-umm-wafa-v8 p.217} {cite:kitab-al-umm-wafa-v8 p.392}
 
-Bagian ini mencakup:
+The volume contains:
 
-- **Buku Klaim dan Bukti** (Buku 65), dimulai dengan bab tentang hal-hal yang tidak diputuskan dengan sumpah dengan saksi dan apa yang diputuskan, lalu "Sengketa sumpah dengan saksi." {cite:kitab-al-umm-wafa-v8 p.5} {cite:kitab-al-umm-wafa-v8 p.15} Lihat [[concept/al-qada-bil-yamin-maa-al-shahid|Lembaga peradilan sedang bersumpah bersama saksi]].
-- **Kitab Kesaksian** (Buku 66). {cite:kitab-al-umm-wafa-v8 p.107}
-- **Kitab Sumpah, Sumpah, dan Penebusan dalam Sumpah**. {cite:kitab-al-umm-wafa-v8 p.149}
-- **[[work/ikhtilaf-al-iraqiyyin|Buku Perbedaan Orang Irak]]** (Buku 68): Apa yang diperbedakan Abu Hanifa dan Ibn Abi Layla mengenai narasi Abu Yusuf, dengan komentar Al-Shafi'i. {cite:kitab-al-umm-wafa-v8 p.217}
-- **[[work/ikhtilaf-ali-wa-ibn-masud|Perselisihan antara Ali dan Abdullah bin Masoud]]** (Buku 69). {cite:kitab-al-umm-wafa-v8 p.391}
-- **[[work/ikhtilaf-malik-wal-shafii|Kitab Perselisihan antara Malik dan Al-Shafi'i]]** (Buku 70). {cite:kitab-al-umm-wafa-v8 p.513}
+- **The Book of Claims and Evidence** (book 65), opening with the chapter on what is and is not decided by an oath with one witness, then "the disagreement over the oath with a witness". {cite:kitab-al-umm-wafa-v8 p.5} {cite:kitab-al-umm-wafa-v8 p.15} See [[concept/al-qada-bil-yamin-maa-al-shahid|judgement on one witness and an oath]].
+- **The Book of Testimony** (book 66). {cite:kitab-al-umm-wafa-v8 p.107}
+- **The Book of Oaths, Vows and Expiations for Oaths**. {cite:kitab-al-umm-wafa-v8 p.149}
+- **[[work/ikhtilaf-al-iraqiyyin|The Disagreement of the Iraqis]]** (book 68): where Abu Hanifa and Ibn Abi Layla differed, as related by Abu Yusuf, with al-Shafi'i's comments. {cite:kitab-al-umm-wafa-v8 p.217}
+- **[[work/ikhtilaf-ali-wa-ibn-masud|The Disagreement of Ali and Abd Allah ibn Mas'ud]]** (book 69). {cite:kitab-al-umm-wafa-v8 p.391}
+- **[[work/ikhtilaf-malik-wal-shafii|The Disagreement of Malik and al-Shafi'i]]** (book 70). {cite:kitab-al-umm-wafa-v8 p.513}
 
-## Metodologi Shafi'i seperti yang ditunjukkan dalam bagian ini
+## Al-Shafi'i's method as this volume shows it
 
-Di awal 'Perselisihan Antara Malik dan Al-Shafi'i,' Al-Rabi bertanya kepada Al-Shafi'i: Dengan cara apa laporan dari Rasulullah dibuktikan? Ia merujuk pada kitabnya 'Jami' al-'Ilm,' lalu berkata: Jika seorang narator yang dapat dipercaya melaporkan dari orang yang dapat dipercaya sampai ia sampai kepada Rasulullah, maka maka itu ditetapkan, dan tidak ada hadits yang tersisa kecuali hadis yang ditemukan darinya yang bertentangan. {cite:kitab-al-umm-wafa-v8 p.513} Jika hadits berbeda, mereka memiliki dua pembatalan: apakah ada pembatalan dan narator yang dibatalkan dan bertindak atas penolakan, atau narator pembatalan tidak diketahui dan narasi otentik diadopsi. Jika keduanya setara, maka yang paling mirip adalah Kitab Allah dan Sunnah Nabi-Nya. {cite:kitab-al-umm-wafa-v8 p.513} Berbicara tentang Nabi, jika tidak ada yang bertentangan dengannya, tidak meningkatkan kekuatan setuju dengan pernyataan tanpa itu, juga tidak memperhatikan pernyataan lain selain itu jika bertentangan. {cite:kitab-al-umm-wafa-v8 p.514} Lihat [[concept/khabar-al-ahad|Berita Minggu]].
+At the start of the Disagreement of Malik and al-Shafi'i, al-Rabi' asks al-Shafi'i how a report from the Prophet is established; he refers to his book Jima' al-Ilm and then says: when a trustworthy narrator relates from a trustworthy one back to the Prophet, it is established, and no hadith of his is ever left except for another hadith from him that contradicts it. {cite:kitab-al-umm-wafa-v8 p.513} When hadiths conflict there are two cases: one abrogates the other, and the abrogating one is followed; or the abrogating one is not known, and the better-attested report is taken, and if they are equal, the one closer to the Book of God and the Prophet's sunna. {cite:kitab-al-umm-wafa-v8 p.513} A hadith from the Prophet with nothing from him against it gains no strength from agreement by anyone below him, and the view of anyone below him who contradicts it is disregarded. {cite:kitab-al-umm-wafa-v8 p.514} See [[concept/khabar-al-ahad|the solitary report]].
 
-Dalam bab tentang sumpah dengan saksi, ia membedakan antara apa yang ia miliki dari kekayaan dan apa yang tidak dimiliki pemiliknya, seperti pernikahan, pembebasan, dan hudud, dan menjadikan kedua saksi sebagai dasar hak, sementara sumpah adalah dasar saksi mengenai apa yang diputuskan dan apa maknanya. {cite:kitab-al-umm-wafa-v8 p.6} {cite:kitab-al-umm-wafa-v8 p.16}
+In the chapter on the oath with one witness he distinguishes property, which is owned, from what is not owned as property is, such as marriage, manumission and hadd penalties, and treats two witnesses as the basic rule for rights and the oath with one witness as a rule for what it was applied to and what is like it. {cite:kitab-al-umm-wafa-v8 p.6} {cite:kitab-al-umm-wafa-v8 p.16}
 
-## Edisi di museum dari bagian ini
+## Questions from this volume in the museum
 
-[[concept/al-qada-bil-yamin-maa-al-shahid|Lembaga peradilan sedang bersumpah bersama saksi]]، و [[concept/tadmin-al-sunna|Inklusi Produsen]]، و [[practice/raf-al-yadayn-fil-salah|Mengangkat tangan dalam doa]].
+[[concept/al-qada-bil-yamin-maa-al-shahid|Judgement on one witness and an oath]], [[concept/tadmin-al-sunna|liability of craftsmen]], [[practice/raf-al-yadayn-fil-salah|raising the hands in prayer]].
 
-## Apa yang tidak disebutkan di sini
+## Not covered here
 
-Bagian-bagian tertentu dari volume ini dibaca (halaman-halaman yang disebutkan); bagian lain dari buku atau pengantar editor tidak dibaca, sehingga museum tidak menyebutkan tanggal dikte buku atau narasinya di sini.
+Only the passages on the pages cited were read from this volume; the other volumes and the editor's introduction were not read, so the museum gives here neither the time when the book was dictated nor its transmissions.

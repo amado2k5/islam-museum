@@ -2,17 +2,13 @@
 id: person/ibn-hisham
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-hisham.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Abd al-Malik ibn Hisham, sang Imam, penulis biografi, menulis buku 'Silsilah Himyar dan Para Rajanya.' Ia meninggal pada tahun 213 H. {cite:kashf-zunun-furqan p.653}
+## Summary
+Abd al-Malik ibn Hisham was the imam famed as the author of the Sira; to him also belongs the book Ansab Himyar wa-Mulukiha, and he died in 213 AH. {cite:kashf-zunun-furqan p.653}
 
 ## Details
-Haji Khalifa menyebutkan dalam Kashf al-Zunun dalam bab silsilah bahwa buku 'Ansab al-Himyar wa al-Mulukha' karya Imam Abd al-Malik ibn Hisham, penulis biografi, yang meninggal pada tahun 213 H, dalam konteks pembahasannya tentang karya silsilah seperti silsilah al-Ashraf oleh al-Baladhuri, yang merupakan buku besar dan sangat bermanfaat, di mana dua puluh jilid telah ditulis tetapi belum selesai. 'Asab al-Sam'ani' adalah buku besar di bidang ini, lengkap dalam delapan jilid, namun jarang terjadi. Verifikasi buku ini menunjukkan bahwa biografi Abd al-Malik ibn Hisham muncul dalam Inbah al-Ruwa, Wafayat al-A'yan, Tarikh al-Islam, Siyar A'lam al-Nubala, dan lainnya. {cite:kashf-zunun-furqan p.653}
+In the chapter on genealogies in Kashf al-Zunun, Hajji Khalifa lists Ansab Himyar wa-Mulukiha as the work of the imam Abd al-Malik ibn Hisham, author of the Sira, who died in 213 AH, in the course of his survey of genealogical compilations such as al-Baladhuri's Ansab al-Ashraf — a large, very useful work of which twenty volumes were written and left unfinished — and al-Sam'ani's Ansab, a great work in this art whose complete text runs to eight volumes but is rarely found; the edition's notes add that Ibn Hisham's biography appears in Inbah al-Ruwat, Wafayat al-A'yan, Tarikh al-Islam, Siyar A'lam al-Nubala' and elsewhere. {cite:kashf-zunun-furqan p.653}
 
 ## In The Oxford Dictionary of Islam
-Kamus Oxford Islam Ibn Hisham, yang meninggal pada tahun 827, dikenal sebagai editor versi biografi Muhammad yang lebih pendek dan beranotasi oleh Ibn Ishaq, yang menjadi biografi yang diterima di dunia Islam dan menjadi dasar sebagian besar tulisan setelahnya. Ia mengatakan bahwa karyanya adalah sumber utama untuk memahami karya asli Ibn Ishaq, dan ia membuat catatan kritis tentang keaslian puisi yang terkandung di dalamnya. {cite:oxford-dictionary-of-islam e942} Ini adalah tanggal kematiannya menurut kamus, sementara catatan di atas menyebutkan kematiannya pada tahun 213 H.
-
-## In the Encyclopedia of Islamic Content
-Kartu tersebut mengidentifikasi Ibn Hisham sebagai Abu Muhammad Abd al-Malik ibn Hisham al-Basri, seorang ahli tata bahasa dan penduduk berita, sebagai seorang sejarawan yang menyempurnakan biografi Ibn Ishaq dan mendengarnya dari Ziyad al-Bakai, sahabat Ibn Ishaq, dan ia meredakan puisinya. Kartu ini menandai kematiannya pada tahun 213 {cite:islamenc 108/10419}.
+The Oxford Dictionary of Islam identifies Ibn Hisham, who died in 827, as the person who edited and annotated a condensed form of Ibn Ishaq's life of Muhammad. That version, it says, grew into the accepted biography throughout the Muslim world and underlies most later accounts. It adds that Ibn Ishaq's own original is known chiefly through his work, and that he commented critically on whether the verses quoted in it were genuine. {cite:oxford-dictionary-of-islam e942} This is the Dictionary's date for his death (827); the record above gives 213 AH.

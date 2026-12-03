@@ -2,15 +2,21 @@
 id: concept/lakabi-ware
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/lakabi-ware.md}
+translators: ["Claude Code (OCR-harvest worker I), claude-opus-5-5"]
+status:
+  review: published
+provenance:
+  generated_by: "Claude Code (OCR-harvest worker I)"
+  model: claude-opus-5-5
+  run: ocr-harvest-2026-11-04
+  source: "source/lane-early-islamic-pottery-1947 scan pp. 38, 52"
+  translator_of: content/ar/concept/lakabi-ware.md
 ---
-## Ringkasan
-Arthur Lane percaya bahwa porselen putih yang diukir populer di Persia pada abad kedua belas, diikuti oleh porselen ukir dengan satu cat berwarna, diikuti oleh langkah ketiga: menggunakan cat berwarna berbeda di samping setiap vas untuk menghias satu wadah, sehingga desain diukir dengan gaya cloisoneée untuk memisahkan warna. {cite:lane-early-islamic-pottery-1947 p. 52} Teknik ini terkenal sukses pada piring terbuka, sementara pada toples berdiri, warna mengalir ke bawah. {cite:lane-early-islamic-pottery-1947 p. 52}
+## Summary
+Arthur Lane sees plain white carved wares in vogue in twelfth-century Persia, followed by carved wares under a single coloured glaze, and then a third step: using glazes of different colours side by side on one vessel, the designs being carved in a kind of cloisonné manner to separate them. {cite:lane-early-islamic-pottery-1947 p. 52} The technique succeeded precariously on open dishes, but on upright jars the colours tended to run down. {cite:lane-early-islamic-pottery-1947 p. 52}
 
-## Warna dan Temanya
-Gunakan warna biru, kuning, ungu, dan hijau yang kaya, dengan nuansa bercahaya mulai dari kolam gelap di rongga hingga sapuan tipis di tonjolan tempat keputihan muncul. {cite:lane-early-islamic-pottery-1947 p. 52} Lin menggambarkan piring penari bersama pemain drum dan pemain jink, dan dikatakan berasal dari sumber Tiongkok, karena semua detailnya, termasuk penutup kepala penari, memiliki padanan dalam seni Islam Seljuk. {cite:lane-early-islamic-pottery-1947 p. 52}
+## Colours and subjects
+A rich blue, yellow, purple and green were used, in luminous tones from the dark pools in the hollows to the thin wash on the raised parts where the white body showed through. {cite:lane-early-islamic-pottery-1947 p. 52} Lane describes the dish with a dancer, drummer and harpist and rejects the suggestion that it derives from a Chinese source, since every detail, including the dancer's head-dress, has parallels in Saljuq Islamic art. {cite:lane-early-islamic-pottery-1947 p. 52}
 
-## Nama dan industrinya
-Keramik ini dijuluki 'Laqbi' (berarti yang dilukis), dan terbuat dari pasta putih padat yang sama dari mana porselen berwarna terbaik dibuat dari ukiran terbaik, sehingga Lin menyarankan bahwa ini berasal dari pabrik yang sama, mungkin di Kashan. {cite:lane-early-islamic-pottery-1947 p. 52} Tanaman ini diekspor jauh, dan bagian-bagiannya ditemukan di Mesir, termasuk satu bagian gagal dari tungku Fustat yang membuktikan tiruan lokalnya. {cite:lane-early-islamic-pottery-1947 p. 52} {cite:lane-early-islamic-pottery-1947 p. 38} Ia segera meninggalkan karena kesulitan hasilnya dan menjadi masa depan dekorasi lukisan. {cite:lane-early-islamic-pottery-1947 p. 52}
+## Name and manufacture
+These polychrome wares were nicknamed *lakabi* ("painted"); they are of the same fine hard paste as the best white and monochrome carved wares, so Lane thinks they came from the same factories, perhaps at Kashan. {cite:lane-early-islamic-pottery-1947 p. 52} They were exported widely: pieces have been found in Egypt, including a kiln-waster from Fustat that shows local imitation. {cite:lane-early-islamic-pottery-1947 p. 52} {cite:lane-early-islamic-pottery-1947 p. 38} The technique was soon given up as too uncertain, and the future lay with painted decoration. {cite:lane-early-islamic-pottery-1947 p. 52}

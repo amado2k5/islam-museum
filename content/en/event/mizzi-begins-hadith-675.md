@@ -2,11 +2,10 @@
 id: event/mizzi-begins-hadith-675
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/mizzi-begins-hadith-675.md}
+translators: ["Devin (SWE-2 Medium), draft translation"]
 ---
-## Ringkasan
-Al-Mizzi mulai meneliti hadits atas inisiatifnya sendiri pada awal tahun 675/1276 H, ketika usianya sekitar dua puluh satu tahun {cite:tarikh-islam-dhahabi p. 486} {cite:durar-kamina-jil-1993 4/457}; Di antara rekan-rekannya adalah Taqi al-Din ibn Taymiyyah, yang tetap menjadi sahabat seumur hidup {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
+## Summary
+Al-Mizzi began seeking hadith on his own initiative at the start of 675/1276, aged about twenty-one {cite:tarikh-islam-dhahabi p. 486} {cite:durar-kamina-jil-1993 4/457}; among his fellow pupils was Taqi al-Din Ibn Taymiyya, who remained a life-long friend {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
 
-## Guru dan Ujian
-Ia mendengarkan secara intensif murid-murid Ibn Tabarzad, Hanbal, Al-Kindi, Ibn Al-Khuristani, dan lainnya yang serupa, serta mendengarkan buku-buku utama — Musnad, Enam Kitab, Kamus Agung, Seerah, Muwatta, Asketisme, Hiliyat al-Awliya, Sunnah al-Bayhaqi, Dalal al-Nubuwwah, Sejarah Pengkhotbah, selain ribuan ulama; jumlah gurunya mencapai hampir seribu {cite:tarikh-islam-dhahabi p. 486-488} {cite:durar-kamina-jil-1993 4/457} Di antaranya adalah Mohyeddin al-Nawawi {cite:durar-kamina-jil-1993 4/457}.
+## Teachers and audition
+He heard extensively from the pupils of Ibn Tabarzad, Hanbal, al-Kindi, Ibn al-Kharistani and their likes, and heard the mother books — the Musnad, the Six Books, al-Mu'jam al-Kabir, the Sira, the Muwatta, the Zuhd, Hilyat al-Awliya, the Sunan of al-Bayhaqi, Dala'il al-Nubuwwa and the Tarikh of al-Khatib, plus thousands of ajza'; his teachers numbered near a thousand {cite:tarikh-islam-dhahabi p. 486-488} {cite:durar-kamina-jil-1993 4/457}, and among them was Muhyi al-Din al-Nawawi {cite:durar-kamina-jil-1993 4/457}.

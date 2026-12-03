@@ -2,13 +2,12 @@
 id: event/ismail-berber-dawah
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/ismail-berber-dawah.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Al-Baldhuri menyebutkan bahwa Ismail ibn Abdullah ibn Abi al-Muhajir, penguasa Maroko pada masa kekhalifahan [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]], memanggil orang Berber ke Islam. {cite:futuh-buldan-maarif-1407 p.323}
+Al-Baladhuri reports that Isma'il ibn Abd Allah ibn Abi al-Muhajir, governor of the Maghrib in the caliphate of [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]], called the Berbers to Islam. {cite:futuh-buldan-maarif-1407 p.323}
 
 ## The account
-Omar menunjuk Maroko [[person/ismail-ibn-abdallah-ibn-abi-al-muhajir|Ismail bin Abdullah]], dia adalah agen Banu Makhzum, yang memerintah dengan baik. Dia biasa memanggil [[group/berbers|Berber]] kepada Islam. Omar menulis surat kepada mereka tentang hal ini, dan Ismail membacakannya kepada mereka dalam Al-Hayya. Al-Baldhuri mengatakan bahwa Islam kemudian mendominasi di Maroko. {cite:futuh-buldan-maarif-1407 p.323}
+Umar appointed over the Maghrib [[person/ismail-ibn-abdallah-ibn-abi-al-muhajir|Isma'il ibn Abd Allah]], a client of the Banu Makhzum, who governed well. He called the [[group/berbers|Berbers]] to Islam. Umar wrote letters to them to this effect, and Isma'il read them to them in the districts. Al-Baladhuri says that Islam afterwards prevailed in the Maghrib. {cite:futuh-buldan-maarif-1407 p.323}
 
-Tanggalnya perkiraan, antara 717 dan 720 M, dan konversi ini diturunkan.
+The date is approximate, between 717 and 720 CE, and the conversion is derived.

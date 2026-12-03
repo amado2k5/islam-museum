@@ -6,32 +6,28 @@ names:
   - { kind: nisba, lang: ar, value: "التجيبي" }
   - { kind: nisba, lang: ar, value: "القرطبي" }
 gender: male
-roles: [scholar]
+roles: [scholar, astronomer]
 traditions: [sunni]
 died: { edtf: "1063", hijri: "0456", calendar: julian, precision: year, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
 summary:
-  ar: "من بطن تجيب من كندة، اشتهر باسم ابن حي، وسُمّي القرطبي لأنه من أهل قرطبة، وتوفي سنة 456هـ ⁦(1063م)⁩."
-  en: "Of the Tujib branch of Kinda, known as Ibn Hayy and called al-Qurtubi as a native of Cordoba; died 456 AH (1063 CE)."
-  es: "De la rama Tujib de Kinda, conocido como Ibn Hayy y llamado al-Qurtubi por ser natural de Córdoba; murió en el año 456 de la Hégira (1063 d. C.)."
-  fr: "De la branche Tujib de Kinda, connu sous le nom d'Ibn Hayy et appelé al-Qurtubi comme natif de Cordoue; mort en 456 AH (1063 CE)."
-  ur: "کندہ کی توجیب شاخ میں سے، جسے ابن حی کے نام سے جانا جاتا ہے اور قرطبی کو قرطبہ کا باشندہ کہا جاتا ہے۔ وفات 456ھ ⁦(1063ء)⁩۔"
-  tr: "Kinda'nın Tacib klanından İbn Hayy olarak ün kazandı ve Cordoba'dan olduğu için el-Qurtubi olarak anıldı. 456 Hicri (1063 M.S.) yılında öldü."
-  id: "Dari klan Tajib Kinda, ia menjadi terkenal sebagai Ibn Hayy, dan disebut al-Qurtubi karena berasal dari Cordoba. Ia meninggal pada tahun 456 H (1063 M)."
+  ar: "من بطن تجيب من كندة، اشتهر باسم ابن حي، وسُمّي القرطبي لأنه من أهل قرطبة، وهو عند الزركلي الحسين بن محمد بن حي، مهندس فلكي خرج من الأندلس سنة 442هـ ونزل بمصر ثم باليمن حيث حظي عند أميرها الصليحي وتوفي، وله «زيج مختصر»؛ توفي سنة 456هـ."
+  en: "Of the Tujib branch of Kinda, known as Ibn Hayy and called al-Qurtubi as a man of Cordoba; al-Zirikli names him al-Husayn ibn Muhammad ibn Hayy and calls him an astronomer-engineer who left al-Andalus in 442 AH, settled in Egypt, then went to Yemen, where he enjoyed the favour of the Sulayhid amir and died; author of a short zij; died 456 AH."
 wings: [people]
-themes: []
+themes: [astronomy-and-timekeeping]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [andalus-europe]
 story_roles:
   - { role: scholar, status: tradition, sources: [source/mawsuat-a3lam-ulama-adaba] }
-relations:
-  - { type: lived_in, target: place/cordoba, confidence: low, note: "Associated with قرطبة per the record's own summary text; relation type pending review.", sources: [source/mawsuat-a3lam-ulama-adaba] }
-sources: [source/mawsuat-a3lam-ulama-adaba]
+sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:
   review: published
   completeness: 3
+relations:
+  - { type: lived_in, target: place/cordoba, confidence: low, note: "Associated with Cordoba through the nisba al-Qurtubi.", sources: [source/mawsuat-a3lam-ulama-adaba] }
+  - { type: died_in, target: place/yemen, sources: [source/al-aalam] }
 provenance:
-  layer: "own-research"
-  source: "موسوعة أعلام العلماء والأدباء ⁦(أليكسو/دار الجيل 2004)⁩ ج7 ص403"
-  generated_by: "Devin (SWE-2 Medium)"
-  model: "SWE-2 Medium"
-  run: prose-fill-persons-batch58
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 2 p. 254; Mawsuat A'lam al-Ulama wa-al-Udaba p. 403"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49

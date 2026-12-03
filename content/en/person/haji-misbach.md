@@ -2,27 +2,26 @@
 id: person/haji-misbach
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/haji-misbach.md}
+translators: []
 ---
 
-# Haji Misbah
+# Haji Misbach
 
-## Ringkasan
-Al-Hajj Misbah (lahir dengan nama Ahmed, kemudian Muhammad Misbah; sekitar 1876 – 24 Mei 1926) adalah seorang pengkhotbah dan aktivis dari Surakarta, pemimpin sayap kiri Kemitraan Islam, terkenal di seluruh Jawa karena menyerukan rekonsiliasi Islam dan komunisme—dan baik lawan maupun pengagumnya menjulukinya "Peziarah Merah." Belanda mengasingkannya ke Manukwari di New Guinea, tempat ia meninggal pada tahun 1926. Ia tidak memiliki artikel tentang Wikipedia bahasa Arab atau Urdu; halaman ini ditulis dari artikel bahasa Inggris dan Indonesia serta elemen Wikidata. {cite:wikipedia-haji-misbach-en} {cite:wikipedia-haji-misbach-id} {cite:wikidata-haji-misbach}
+## Summary
+Haji Misbach (born Achmad, later Mohammad Misbach; c. 1876 – 24 May 1926) was a preacher and activist of Surakarta, a leader of the left wing of Sarekat Islam who became famous across Java for arguing that Islam and communism are compatible — his opponents and admirers alike called him the "Red Haji". Exiled by the Dutch to Manokwari in New Guinea, he died there in 1926. No Arabic or Urdu Wikipedia article exists for him; this page is written from the English and Indonesian articles and his Wikidata item. {cite:wikipedia-haji-misbach-en} {cite:wikipedia-haji-misbach-id} {cite:wikidata-haji-misbach}
 
-## Masa kecilnya
-Ia lahir sekitar tahun 1876 di Kauman, distrik Sentry Srakarta, putra seorang pedagang Batik kaya; orang tuanya adalah pejabat agama di istana Surakarta. Ia menerima pendidikan tradisional di lembaga keagamaan (basantrin) dan selama delapan bulan di sekolah negeri, terjun ke perdagangan batik, dan berkembang dalam bisnisnya sendiri. Saat menikah, ia dipanggil Darmodi Dibruno; setelah ibadah haji, ia diganti nama menjadi Hajj Muhammad Mesbah. {cite:wikipedia-haji-misbach-en} {cite:wikipedia-haji-misbach-id}
+## Early life
+He was born about 1876 in Kauman, the santri quarter of Surakarta, the son of a wealthy batik trader; his parents served as religious officials of the Surakarta court. He received a traditional pesantren education and eight months in a government school, entered the batik trade and prospered with his own workshop. On marriage he took the name Darmodiprono; after performing the Hajj he renamed himself Haji Mohammad Misbach. {cite:wikipedia-haji-misbach-en} {cite:wikipedia-haji-misbach-id}
 
-## Pengkhotbah dan penerbit
-Misbah bergabung dengan Partner Islam sejak didirikan pada tahun 1912 dan bangkit bersama 'Generasi Muda' reformis di Srakarta. Pada tahun 1915, ia ikut serta dalam pendirian majalah bulanan Islam kiri 'Madan Muslimin,' dan pada tahun 1917 harian 'Islam Bergirak' (Islam Bergerak), serta membuka 'Hotel Islam,' serta perpustakaan dan sekolah agama. Pada tahun 1918, ketika sebuah surat kabar di Surakta menerbitkan artikel yang dianggap Muslim kota sebagai penghinaan terhadap Nabi, ia membantu membangun gerakan pertahanan — 'Tentara Nabi Muhammad' dan asosiasi misionarisnya 'Siddiq Amana Tabligh Fatana' — yang kabarnya dilaporkan dipenuhi dua puluh ribu orang. Shirayshi, seperti yang diceritakan artikel Indonesia, menggambarkannya sebagai Muslim Ortodoks yang taat yang membuat Islam 'bergerak': melawan kemewahan, kemewahan, dan eksploitasi. Selama tahun-tahun itu, ia adalah sekutu dekat Muhammadisme dan pendirinya Ahmed Dahlan serta Haj Fakhruddin. {cite:wikipedia-haji-misbach-en} {cite:wikipedia-haji-misbach-id}
+## Preacher and publisher
+Misbach joined Sarekat Islam at its founding in 1912 and rose with Surakarta's reformist "young group". In 1915 he co-founded the left-wing Islamic monthly Medan Moeslimin, in 1917 the daily Islam Bergerak, and opened a Hotel Islam, a bookstore and a religious school. In 1918, when a Surakarta newspaper published a piece the city's Muslims judged an insult to the Prophet, he helped build the defence movement — the Tentara Kandjeng Nabi Muhammad and his own tabligh association, Sidik Amanat Tableg Vatonah — whose rallies drew crowds said to reach twenty thousand. Shiraishi, as the Indonesian article quotes him, called Misbach a pious, orthodox Muslim whose preaching made Islam "move": against waste, luxury and exploitation. He was a close ally in those years of Muhammadiyah, of its founder Ahmad Dahlan and of Haji Fachrodin. {cite:wikipedia-haji-misbach-en} {cite:wikipedia-haji-misbach-id}
 
-## Islam dan Komunisme
-Sejak 1919, kartun anti-kapitalisnya dan para petani yang mengorganisir membuatnya ditangkap berulang kali: ia dipenjara pada 1919, dipenjara di Bakalongan dari 1920 hingga 1922, dan ditangkap lagi pada 1923. Pada 1922, ia meninggalkan Mohammediah sebagai penguasa dan mitranya Islam dalam kerja sama berlebihan dengan pemerintah kolonial; ketika mitra tersebut pecah pada 1923, ia mengikuti sayap kiri partai itu ke Partai Komunis (PKI) dan mendirikan cabangnya di Surakarta. Pada kongres partai pada Maret 1923, ia membela hubungan antara Islam dan komunisme, mengutip Al-Qur'an — posisi yang ia uraikan dalam artikel serialnya "Islam dan Komunisme" yang ditulis saat pengasingan. Komunismenya adalah komitmen politik yang dipadukan dengan pesannya, dan kedua artikel tersebut menggambarkannya sebagai aktivis Muslim hingga akhir. {cite:wikipedia-haji-misbach-en} {cite:wikipedia-haji-misbach-id}
+## Islam and communism
+From 1919 his anti-capitalist cartoons and peasant organising brought repeated arrests: jailed in 1919, imprisoned at Pekalongan from 1920 to 1922, arrested again in 1923. In 1922 he left Muhammadiyah, judging it and Sarekat Islam too cooperative with the colonial government; when Sarekat Islam split in 1923 he followed its left into the Communist Party (PKI), founded its Surakarta section, and at the party's March 1923 congress argued the relevance of Islam to communism from the Qur'an — a case he set out in his serialised "Islamism and Communism", written in exile. His communism was a political commitment held alongside his preaching, and both articles present him as a Muslim activist to the end. {cite:wikipedia-haji-misbach-en} {cite:wikipedia-haji-misbach-id}
 
-## Pengasingan dan Kematiannya
-Ia dituduh mengorganisir mogok dan sabotase di sekitar Surakarta, ditangkap pada Juli 1924, dan diasingkan ke Manukwari di Papua Nugini Belanda bersama istri dan tiga anaknya. Di sana, ia mendirikan cabang kecil 'People's Partner' dan terus menulis, tetapi ia tertular malaria dan meninggal pada 24 Mei 1926; ia dimakamkan di Pemakaman Vaninde di samping istrinya. Doktrin Islamnya tidak disebutkan dalam sumber manapun, sehingga catatannya tetap tidak diketahui. {cite:wikipedia-haji-misbach-id} {cite:wikipedia-haji-misbach-en}
+## Exile and death
+Blamed for strikes and sabotage around Surakarta, he was arrested in July 1924 and exiled to Manokwari in Dutch New Guinea with his wife and three children. There he founded a small Sarekat Rakyat branch, kept writing, contracted malaria, and died on 24 May 1926; he was buried in the Fanindi cemetery beside his wife. His school of Islam is nowhere named in the sources, and his record leaves it unknown. {cite:wikipedia-haji-misbach-id} {cite:wikipedia-haji-misbach-en}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Ulasan artikel ini harus diberi tanggal dan disebutkan sumber yang mengubah setiap insiden.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

@@ -2,12 +2,11 @@
 id: work/qudat-misr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/qudat-misr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Buku 'Akhbar Qudat Misr' karya Abu Umar Muhammad ibn Yusuf al-Kindi, yang pertama mengumpulkan laporan mereka, hingga tahun 246 H. {cite:kashf-zunun-furqan p. 253}
+## Overview
+"Akhbar Qudat Misr" (Reports on the Judges of Egypt) by Abu Umar Muhammad ibn Yusuf al-Kindi, who was the first to gather their reports, up to the year 246 AH. {cite:kashf-zunun-furqan p. 253}
 
-Kemudian Ibn Zulaq al-Masri, Abu Muhammad Hasan ibn Ibrahim (wafat 387 H), ditambahkan kepadanya. Ia memulai dengan Qadi Bakkar dan berakhir dengan Muhammad ibn al-Nu'man di Rajab tahun 386 H. {cite:kashf-zunun-furqan p. 253}
+Ibn Zulaq al-Misri, Abu Muhammad Hasan ibn Ibrahim (d. 387 AH), then added a continuation. He began with the judge Bakkar and ended with Muhammad ibn al-Nu'man in Rajab 386 AH. {cite:kashf-zunun-furqan p. 253}
 
-Juga dilampirkan Hafiz Ibn Hajar dalam sebuah volume besar berjudul [[work/raf-al-isr-qudat-misr|Mencabut tuntutan terhadap hakim Mesir]]. {cite:kashf-zunun-furqan p. 253}
+The hafiz Ibn Hajar also added a continuation to it, a large volume which he called [[work/raf-al-isr-qudat-misr|Raf al-Isr an Qudat Misr]]. {cite:kashf-zunun-furqan p. 253}

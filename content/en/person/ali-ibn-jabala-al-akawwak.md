@@ -1,14 +1,14 @@
 ---
 id: person/ali-ibn-jabala-al-akawwak
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-jabala-al-akawwak.md}
+source_lang: en
+translators: ["Claude Code (claude-haiku-5-5)"]
 ---
-## Ringkasan
-Ali ibn Jabla al-Akook, seorang penyair Abbasiyah, memuji sejumlah pangeran dan menteri, tetapi al-Ma'mun menghukumnya dengan memotong lidahnya, dan ia meninggal pada tahun 213 H / 828 M. {cite:encyclopaedia-of-islam-2 vol. 1 p. 337}
+
+## Summary
+'Ali ibn Jabala al-'Akawwak was an Abbasid poet, a panegyrist of several patrons, who was punished by the caliph al-Ma'mun and died in 213/828.
 
 ## Encyclopaedia of Islam account
-Entri 'al-'akook', yang berarti 'kasar', dalam Ensiklopedia Islam (edisi kedua), menggambarkan Ali ibn Jibla sebagai lahir di Baghdad pada tahun 160 H / 776 M dalam keluarga Khorasani dari suku Mawali. Ia menghabiskan sebagian besar hidupnya di Irak dan menjadi pemuji Abu Dulf al-'Ajli, Hamid ibn Abd al-Hamid al-Tusi, dan wazir al-Hasan ibn Sahl. Pujian tersebut memicu pujian yang berlebihan dan hampir mencapai tingkat penistaan, yang membuat Khalifah al-Ma'mun marah pada masa awal, sehingga ia memotong lidahnya dan meninggal pada tahun 213 H/828 M. {cite:encyclopaedia-of-islam-2 vol. 1 p. 337}
+The Encyclopaedia of Islam (2nd ed.), article on al-'Akawwak, meaning "thick-set", describes 'Ali b. Jabala as born at Baghdad in 160/776 into a Khurasani family of mawali. He spent most of his life in Iraq, where he was a panegyrist of Abu Dulaf al-'Ijli, Humayd b. 'Abd al-Hamid al-Tusi and the vizier al-Hasan b. Sahl. The exaggerated and almost sacrilegious eulogies he addressed to the first two are said to have aroused the hostility of the caliph al-Ma'mun, who had his tongue torn out. He died of the mutilation in 213/828. {cite:encyclopaedia-of-islam-2 vol. 1 p. 337}
 
-Diwannya, yang berukuran besar, tidak tercapai; sebaliknya, puisinya dikenal dari ucapan tokoh sastra. Sebuah puisi panjang dikaitkan dengannya yang dikutip al-Tha'alibi dalam 'Yatimat al-Dahr,' tetapi atribusinya diragukan. Al-Jahiz mengagumi gaya nyanyiannya dan pernah mengutipnya sekali, sementara Ibn Qutaybah dan Abu al-Faraj al-Isfahani menganggapnya sebagai penyair dengan kualitas luar biasa. {cite:encyclopaedia-of-islam-2 vol. 1 p. 337}
+His diwan, a work of considerable size, has not survived, and his poetry is known only from anthologists. A long poem quoted by al-Tha'alibi in the Yatimat al-dahr is attributed to him, but doubtfully. Al-Jahiz admired the way he recited poetry and quoted him only once, while Ibn Qutayba and Abu l-Faraj al-Isfahani considered him a poet of exceptional merit. {cite:encyclopaedia-of-islam-2 vol. 1 p. 337}

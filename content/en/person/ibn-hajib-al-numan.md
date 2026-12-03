@@ -1,12 +1,12 @@
 ---
 id: person/ibn-hajib-al-numan
 lang: en
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-hajib-al-numan.md}
+source_lang: tr
+translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-en-2026-12-01, source: content/tr/person/ibn-hajib-al-numan.md}
 ---
-## Ringkasan
-Ali ibn Abd al-Aziz ibn Ibrahim ibn Bayan Abu al-Hasan; lahir pada tahun 340 H, pertama pada tahun 386 H, di Shawwal, kemudian di al-Qadir Billah selama empat puluh tahun, menulis surat kepada para khalifah. Ayahnya pernah melayani Abu Umar al-Mahalla; ia adalah seorang pembicara. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}
+## Abstract
+Ali ibn Abdulaziz ibn Ibrahim ibn Bayan Abu al-Hasan; He was born in the year 340 Hijri, first in 386 Hijri in Shawwal, and then al-Qadir Billah for forty years writing to two caliphs. His father had served in the service of Abu Umar al-Mahalla; he was a speaker. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}
 
-## Kematian dan penerus
-Ia meninggal di Rajab pada tahun 421 H, dimakamkan dalam shalat gempa bumi, lalu dipindahkan ke pemakaman Quraisy pada tahun 25 H. Putranya Abu al-Fadl menggantikannya secara tertulis selama delapan bulan hingga ia dipecat karena kekurangan barang. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}
+## Death and successor
+He died in Rajab in the year 421 Hijri, was buried in an earthquake prayer, and then transferred to Quraysh cemeteries in 25 AH; his son Abu al-Fadl took his place in writing for eight months until he was dismissed due to lack of goods. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}

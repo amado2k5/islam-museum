@@ -2,33 +2,32 @@
 id: concept/shitraj
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/shitraj.md}
+translators: [ai]
 ---
 
 ## Nature
-Tipe Indian sangat kecil, dengan potongan kayu dan kulit kayu tipis seperti kulit kayu manis, merah dan hitam di tempat ia patah; tumbuh di dinding tua di mana tidak ada salju turun, dan daunnya mirip daun harf; tidak berbau dan mirip harf, rasa dan baunya menyerupai kardmana, dan kekuatannya sama {cite:canon-ibn-sina-print-v1 p.672}
+The Indian kind is small, thin pieces of wood and bark like the bark of cinnamon, red and black where broken; it grows on old walls and where it does not snow, and has a leaf like the leaf of harf; it has no smell, and is like harf, its taste and smell resembling qardamana and its power the same {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Temperament
-Panas dan kering di akhir derajat kedua {cite:canon-ibn-sina-print-v1 p.672}
+Hot and dry at the end of the second degree {cite:canon-ibn-sina-print-v1 p.672}
 
-## Kata kerja dan Properti
-Menyucikan dan melukai tukak; rasa dan baunya menyerupai Kurdamane, begitu juga kekuatannya {cite:canon-ibn-sina-print-v1 p.672}
+## Actions and properties
+Cleansing and ulcerating; its taste and smell resemble qardamana, and so does its power {cite:canon-ibn-sina-print-v1 p.672}
 
-## Ornamen
-Ketika diaplikasikan dengan cuka, memberikan manfaat bagi vitiligo dan paraceter. {cite:canon-ibn-sina-print-v1 p.672}
+## Cosmetics
+Smeared with vinegar it benefits bahaq and baras {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Wounds and ulcers
-Ketika diaplikasikan dengan cuka ke kulit dan kulit mengelupas, kulit akan hilang {cite:canon-ibn-sina-print-v1 p.672}
+Smeared with vinegar on peeling and scab, it removes it {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Joints
-Minuman untuk mengatasi nyeri sendi dan pemulihan yang signifikan {cite:canon-ibn-sina-print-v1 p.672}
+It is drunk for pain of the joints and benefits greatly {cite:canon-ibn-sina-print-v1 p.672}
 
-## Organ makanan
-Ternoda di limpa, tumbuh {cite:canon-ibn-sina-print-v1 p.672}
+## Digestion and the organs of nourishment
+Smeared on the spleen, it wastes it {cite:canon-ibn-sina-print-v1 p.672}
 
 ## Excretory organs
-Ketika akarnya menempel pada telinga seseorang yang menderita nyeri kandung kemih, ia menenangkan mereka, seperti yang dikatakan {cite:canon-ibn-sina-print-v1 p.672}
+When its root is hung on the ear of one with pain of the bladder it soothes it, as is said {cite:canon-ibn-sina-print-v1 p.672}
 
-## Pemain Cadangan
-Alternatifnya adalah Alfa {cite:canon-ibn-sina-print-v1 p.672}
+## Substitutes
+Its substitute is fuwwa {cite:canon-ibn-sina-print-v1 p.672}

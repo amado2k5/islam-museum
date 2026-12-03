@@ -9,13 +9,8 @@ label:
 roles: [jurist, historian, writer]
 gender: male
 summary:
-  ar: "حسن بن حسين ابن الطولوني بدر الدين، مؤرخ حنفي من أهل القاهرة ⁦(٨٣٦–٩٠٩هـ)⁩، صاحب «النزهة السنية في أخبار الخلفاء والملوك المصرية»."
-  en: "Hasan ibn Husayn ibn al-Tuluni, Cairene Hanafi historian (836–909/1432–1503), author of al-Nuzha al-Sunniyya."
-  es: "Hasan ibn Husayn ibn al-Tuluni, historiador caireño hanafi (836–909/1432–1503), autor de al-Nuzha al-Sunniyya."
-  fr: "Hasan ibn Husayn ibn al-Tuluni, historien hanafi du Caire (836-909/1432-1503), auteur d'al-Nuzha al-Sunniyya."
-  ur: "حسن بن حسین ابن الطلونی، کیرین حنفی مؤرخ (836–909/1432–1503)، النزہ السنیہ کے مصنف۔"
-  tr: "Hasan ibn Hüseyin ibn el-Tuluni Badr al-Din, Kahire'den (836–909 H yılları) bir Hanefi tarihçisi ve 'Al-Nuzha al-Sunniyya fi Akhbar al-Khulafa' wa al-Muluk al-Misriyya adlı eserin yazarıdır."
-  id: "Hasan ibn Husayn ibn al-Tuluni Badr al-Din, seorang sejarawan Hanafi dari Kairo (836–909 H), penulis 'Al-Nuzha al-Sunniyya fi Akhbar al-Khulafa' wa al-Muluk al-Misriyya."
+  ar: "حسن بن حسين بن أحمد، بدر الدين، المعروف بابن الطولوني، مؤرخ حنفي من أهل القاهرة ⁦(836–909هـ / 1432–1503م)⁩، عني بالأنغام في القراءات والأذان، وصاحب «النزهة السنية في أخبار الخلفاء والملوك المصرية»."
+  en: "Hasan ibn Husayn ibn Ahmad, Badr al-Din, known as Ibn al-Tuluni, a Hanafi historian of Cairo (836-909 AH / 1432-1503 CE), interested in melody in recitation and the call to prayer, author of al-Nuzha al-Saniyya fi Akhbar al-Khulafa' wa-al-Muluk al-Misriyya."
 wings: [people]
 regions: [levant-iraq]
 periods: [period/mongol-post-mongol]
@@ -23,12 +18,6 @@ born: { edtf: "1432", hijri: "0836", calendar: gregorian, precision: year, note:
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q113723321
-provenance:
-  layer: own-research
-  source: "Wikidata candidate; book source: al-Zirikli, al-A'lam, entry read in the OpenITI/Shamela text (v.2 p.188)"
-  generated_by: "Devin (SWE-2 High)"
-  model: "SWE-2 High"
-  run: wikidata-import-0089
 status:
   review: published
   completeness: 3
@@ -40,3 +29,10 @@ occupations:
     sources: [source/al-aalam]
 relations:
   - { type: lived_in, target: place/cairo, note: "From text: من أهل القاهرة ⁦(٨٣٦–٩٠٩هـ)⁩", sources: [source/al-aalam], confidence: low }
+died: { edtf: "1503", hijri: "0909", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
+provenance:
+  layer: own-research
+  source: "al-Zirikli, al-A'lam, vol. 2 p. 189 (entry read in the OpenITI/Shamela text); the birth year also from Wikidata Q113723321"
+  generated_by: "Claude Code subagent (prose-gaps drafter)"
+  model: claude-sonnet-5-5
+  run: prose-gaps-vast-49

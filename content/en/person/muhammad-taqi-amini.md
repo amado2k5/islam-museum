@@ -2,29 +2,28 @@
 id: person/muhammad-taqi-amini
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-taqi-amini.md}
+translators: []
 ---
 
-# Mohammad Taqi Al-Amini
+# Muhammad Taqi Amini
 
-**Muhammad Taqi Al-Amini** (5 Mei 1926 – 21 Januari 1991) adalah seorang ulama dan penulis Islam Sunni India dalam bahasa Urdu, dikenal atas studinya dalam bidang hukum Islam dan jabatan dekan di Fakultas Teologi Universitas Islam Aligarh.{cite:wikipedia-muhammad-taqi-amini-en}{cite:wikipedia-muhammad-taqi-amini-ar}
+**Muhammad Taqi Amini** (5 May 1926 – 21 January 1991) was an Indian Sunni Islamic scholar and Urdu author, known for his studies of Islamic jurisprudence and for his deanship of the Faculty of Theology at Aligarh Muslim University.{cite:wikipedia-muhammad-taqi-amini-en}{cite:wikipedia-muhammad-taqi-amini-ar}
 
-## Kehidupan Awal dan Pelatihan
+## Early life and formation
 
-Al-Amini lahir di desa Sabiha di distrik Barbanki, Uttar Pradesh, dan belajar di Masjid Uloom di Kanpur serta di Sekolah Al-Amini di Delhi, di mana ia menyelesaikan kurikulum formal di bawah bimbingan Sheikh Kifayatullah Dehlawi.{cite:wikipedia-muhammad-taqi-amini-en}{cite:wikidata-muhammad-taqi-amini}
+Amini was born at Subeha in Barabanki district, Uttar Pradesh, and studied at Jami'ul Ulum in Kanpur and at Madrasa Aminia in Delhi, where he completed the dars-e-nizami curriculum under Kifayatullah Dihlawi.{cite:wikipedia-muhammad-taqi-amini-en}{cite:wikidata-muhammad-taqi-amini}
 
-## Jalur Pendidikan
+## Teaching career
 
-Al-Amini belajar di Konferensi Sarjana di Lucknow, kemudian mengelola Ma'inayya Darul Uloom di Ajmer, diangkat sebagai profesor teologi di Universitas Islam Aligarh, dan kemudian menjadi dekan fakultasnya hingga pensiun pada tahun 1986. Ia meninggal dunia di Aligarh pada 21 Januari 1991.{cite:wikipedia-muhammad-taqi-amini-en}
+Amini taught at Nadwatul Ulama in Lucknow, served as principal of Darul Uloom Muiniya in Ajmer, and became professor and then dean of the Faculty of Theology at Aligarh Muslim University, retiring in 1986. He died at Aligarh on 21 January 1991.{cite:wikipedia-muhammad-taqi-amini-en}
 
-## Karya-karyanya
+## Works
 
-Al-Amini menulis sekitar empat puluh buku dalam bahasa Urdu, yang paling terkenal adalah studinya tentang ahli hukum Muhammad ibn al-Hasan al-Shaybani dan studinya tentang Shah Waliullah al-Dehlawi.{cite:wikipedia-muhammad-taqi-amini-en}
+Amini wrote some forty books in Urdu, among them a study of the jurist Muhammad ibn al-Hasan al-Shaybani and a study of Shah Waliullah Dehlavi.{cite:wikipedia-muhammad-taqi-amini-en}
 
-## Memiliki
+## Affiliation
 
-Artikel dalam bahasa Inggris dan Urdu menggambarkan Al-Amini sebagai ulama Sunni, sementara aliran Hanafi dan kredo Maturidi hanya muncul di Kotak Informasi Biografi Agama pada kedua edisi, yang merupakan satu kotak duplikat; klasifikasi dalam edisi mengklasifikasikannya di bawah Deobandi tanpa menyebutkan afiliasi Deobandi dalam teks yang disebut sekolah.{cite:wikipedia-muhammad-taqi-amini-en}{cite:wikipedia-muhammad-taqi-amini-ur}{cite:wikipedia-muhammad-taqi-amini-ar}
+The English and Urdu articles call Amini a Sunni scholar in their text; the Hanafi school and the Maturidi creed appear only in the religious-biography infobox module shared by both editions, and the editions' categories file him among the Deobandis without any text naming the movement as his school.{cite:wikipedia-muhammad-taqi-amini-en}{cite:wikipedia-muhammad-taqi-amini-ur}{cite:wikipedia-muhammad-taqi-amini-ar}
 
 ## Sources
 

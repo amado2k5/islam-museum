@@ -2,23 +2,22 @@
 id: person/ubaydallah-ibn-umar
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ubaydallah-ibn-umar.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation", "Devin (SWE-2 Medium)"]
 ---
-## Ringkasan
-Ubaidullah bin Omar bin [[person/umar-ibn-al-khattab|Pidato]]. Setelah ayahnya meninggal, Hormozan dituduh duduk bersama Abu Lulu'ah atas pembunuhan Umar. Ubayd Allah berkata kepadanya: Mari kita lihat kudaku. Dia memukulnya dengan pedang saat dia tidak sadar, membunuhnya. {cite:futuh-buldan-maarif-1407}
+## Overview
+Ubayd Allah ibn Umar ibn [[person/umar-ibn-al-khattab|al-Khattab]]. After his father was killed, Hurmuzan was accused of sitting with Abu Lu'lu'a in planning the killing of Umar. Ubayd Allah said to him: "Come, let us go and look at a horse of mine", and struck him with the sword while he was unaware, and killed him {cite:futuh-buldan-maarif-1407}.
 
-Ia berada di Siffin di pihak Muawiyah. Al-Mas'udi menceritakan pernyataan tentang kematiannya: Ia dibunuh oleh Harith ibn Jabir al-Ju'fi, ada yang mengatakan al-Ashtar, dan ada yang mengatakan melawan dirinya sendiri. {cite:muruj-al-dhahab p.676-677}
+He was at Siffin in the line of Mu'awiya. al-Mas'udi reports several sayings about his death: he was killed by Hurayth ibn Jabir al-Ju'fi, it is said by al-Ashtar, and it is said by Ali himself {cite:muruj-al-dhahab p.676-677}.
 
-## Terjemahannya dalam Al-Isabah
-Ia adalah Ubayd Allah ibn Umar ibn al-Khattab al-Qurashi al-Adawi; ibunya adalah um Kulthum bint Jarul al-Khuza'iyyah, dan ia adalah saudara dari Haritha ibn Wahb al-Sahabi dari pihak ibu, dan ia lahir pada masa Nabi {cite:ibn-hajar-isaba p.988}. Setelah kematian ayahnya, ia pergi ke Jufaynah, seorang Kristen, dan membunuhnya. Kemudian ia pergi ke putri Abi, seorang budak perempuan muda, dan membunuhnya. Hari itu, kota itu digelapkan oleh penduduknya tiga kali, hingga Uthman ibn Affan menahan lengan bawahnya dan orang-orang berdiri di antara mereka {cite:ibn-hajar-isaba p.989}.
+## His entry in al-Isaba
+He is Ubayd Allah ibn Umar ibn al-Khattab, Qurashi Adawi; his mother was Umm Kulthum bint Jarwal al-Khuza'iyya, and he was the maternal brother of the well-known Companion Haritha ibn Wahb; he was born in the Prophet's lifetime {cite:ibn-hajar-isaba p.988}. After his father's killing he went to Jufayna, who was a Christian, and killed him, then went to Abu Lu'lu'a's small daughter and killed her, and Medina darkened over its people for three days, until Uthman ibn Affan seized him by the forelock and the people parted them {cite:ibn-hajar-isaba p.989}.
 
-## Kisah Pinjaman
-Malik menceritakan dalam Al-Muwatta dari Zayd ibn Aslam dari ayahnya bahwa Abdullah dan Ubaydullah, putra Umar, pergi bersama pasukan ke Irak. Abu Musa al-Ash'ari memberikan uang yang tidak bisa mereka beli dan untungkan, dan menulis kepada Umar tentang hal ini. Ketika mereka datang kepadanya untuk membayar dan mengambil keuntungan dari uang itu, Ubayd Allah mendekatinya hingga Umar meminjamkannya dan mengambil setengah keuntungannya. Rantai itu asli menurut Ibn Hajar {cite:ibn-hajar-isaba p.988}.
+## The qirad story
+Malik narrates in al-Muwatta from Zayd ibn Aslam from his father that Abd Allah and Ubayd Allah, the sons of Umar, went out in an army to Iraq; Abu Musa al-Ash'ari advanced them money to trade with and profit, and wrote to Umar about it. When they came before Umar he ordered them to repay the money and the profit; Ubayd Allah argued with him until Umar made it a qirad partnership, so they took half the profit — its chain is sound in Ibn Hajar's judgement {cite:ibn-hajar-isaba p.988}.
 
-## Untuk pengunjung muda
-Ubayd Allah ibn Umar, putra Khalifah Umar ibn al-Khattab, lahir pada masa Nabi; ia terkenal karena dibunuh setelah ayahnya Jufayna dan putri Abu Lulu'ah dibunuh, yang menyebabkan penangkapan Utsman. Ia kemudian berada di Siffin. {cite:ibn-hajar-isaba p.988-989}.
+## For younger visitors
+Ubayd Allah ibn Umar was the son of the caliph Umar ibn al-Khattab, born in the Prophet's time. After his father was killed he killed Jufayna and Abu Lu'lu'a's daughter, until Uthman stopped him; later he was at Siffin {cite:ibn-hajar-isaba p.988-989}.
 
-## Catatan untuk Peneliti
-- Al-Isabah fi Tamyiz al-Sahabah, biografi 5804 (Survei Perpustakaan Modern, hlm. 988-989).
-- Saat kematiannya: Kata-kata al-Mas'udi (Harith ibn Jabir, al-Ashtar, Ali); biografi dalam al-Isabah belum diputuskan.
+## Notes for researchers
+- al-Isaba fi Tamyiz al-Sahaba, entry 5804 (al-Maktaba al-Asriyya scan, pp. 988-989).
+- On his death: several reports in al-Mas'udi (Hurayth ibn Jabir, al-Ashtar, Ali); the Isaba entry does not settle it.

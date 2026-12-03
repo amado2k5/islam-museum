@@ -2,17 +2,16 @@
 id: concept/hadi-fiqh
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/hadi-fiqh.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Secara teknis, sedatif adalah istilah posesif yang merujuk pada cairan putih yang berasal dari wanita hamil yang mendekati persalinan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16764} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765}
+## Summary
+In the technical sense, hadi is a Maliki term for a whitish fluid that comes from a pregnant woman near childbirth. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16764} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765}
 
-## Konsep Khas
-Hadi berbeda dari materi, vadi, semen, siklus menstruasi, dan perdarahan pasca melahirkan dalam kedatangannya dari rahim; menstruasi memerlukan mandi, sedangkan Hadi tidak. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766}
+## Distinct notions
+Hadi differs from madhi, wadi, semen, menses and postpartum bleeding in coming from the womb; menses requires bathing, hadi does not. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16765} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766}
 
-## Apakah itu mematahkan pipi
-Malekis memiliki sudut pandang: yang diterima mengatakan itu melanggar ritual; yang lain mengatakan itu bukan apa-apa dan tidak perlu wudhu karena itu bukan kebiasaan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767}
+## Whether it breaks ablution
+The Malikis have two views: the accepted one says it breaks ablution; the other says it is nothing and needs no ablution, since it is not habitual. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16766} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767}
 
-## Kotoran
-Maliki menganggapnya tidak murni; sementara para ulama Hanafi, Shafi'i, dan Hanbali sepakat tentang kemurnian apa yang berasal dari wanita hamil sebelum melahirkan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16768}
+## Impurity
+The Malikis hold it impure; the Hanafis, Shafi'is and Hanbalis agree on the impurity of what comes from a pregnant woman before the birth. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16767} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16768}

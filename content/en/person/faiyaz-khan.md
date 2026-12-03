@@ -2,26 +2,25 @@
 id: person/faiyaz-khan
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/faiyaz-khan.md}
+translators: []
 ---
 
-# Fayyaz Khan
+# Faiyaz Khan
 
-**Profesor Fayyaz Khan** (8 Februari 1886 – 5 November 1950) adalah seorang penyanyi klasik India, salah satu tokoh paling menonjol dalam musik India, dan musisi lama di Baroda. Ia tidak memiliki artikel di Wikipedia bahasa Arab; teks ini ditulis dari sumber bahasa Inggris yang disebutkan di bawah.{cite:wikipedia-faiyaz-khan-en}
+**Ustad Faiyaz Khan** (8 February 1886 – 5 November 1950) was an Indian classical vocalist, the leading exponent of the Agra gharana of Hindustani music, and a long-serving court musician of Baroda.{cite:wikipedia-faiyaz-khan-en}
 
-## Asal Usul
+## Early life
 
-Ia lahir pada 8 Februari 1886 di Sikandra dekat Agra, putra Safdar Hussain, yang meninggal empat bulan sebelum kelahirannya; beberapa sumber sekunder berbeda dalam tahun kelahirannya, menempatkannya 1888 atau 1889. Ia dibesarkan oleh kakek dari pihak ibu, Ghulam Abbas, dan mengajarinya musik hingga usia dua puluh lima tahun. Ia juga belajar di bawah bimbingan Mehboob Khan 'Daras Piya,' Nathan Khan, dan pamannya Fida Hussain Khan.{cite:wikipedia-faiyaz-khan-en}
+He was born on 8 February 1886 at Sikandara near Agra, the son of Safdar Hussain, who died four months before his birth; some secondary works contest the birth year, giving 1888 or 1889.{cite:wikipedia-faiyaz-khan-en} He was brought up by his maternal grandfather Ghulam Abbas, who taught him music up to the age of twenty-five, and he also studied with Mehboob Khan "Daraspiya", Natthan Khan and his uncle Fida Hussain Khan.{cite:wikipedia-faiyaz-khan-en}
 
 ## Career
 
-Ia lama bertugas sebagai musisi istana untuk Siyagirao Gaikwad III, Maharaja Baroda, yang memberinya gelar 'Gyan Ratna' (Permata Pengetahuan); dan pada tahun 1908, Maharaja Mysore memberinya gelar **Matahari Musikal** — 'Matahari Musik.'{cite:wikipedia-faiyaz-khan-en} Keahliannya adalah dalam Dropad dan imajinasi, meskipun ia juga bernyanyi dan ghazal, serta menggubah bandha berjudul 'Prem Biya'; puisinya yang paling terkenal adalah 'Bajubind Khel Khel Jai'.{cite:wikipedia-faiyaz-khan-en} Ia bernyanyi di konferensi di Lucknow, Allahabad, Kolkata, Gwalior, Bombay, dan Mysore, serta dikagumi oleh maestro tabla Ahmed Jan Therakwa serta penyanyi Amir Khan dan Wilayat Khan.{cite:wikipedia-faiyaz-khan-en}
+He served for a long time as court musician of Sayajirao Gaekwad III, the Maharaja of Baroda, who awarded him the "Gyan Ratna" (Gem of Knowledge); the Maharaja of Mysore conferred on him the title **Aftab-e-Mausiqi** — "the Sun of Music" — in 1908.{cite:wikipedia-faiyaz-khan-en} His specialities were dhrupad and khyal, though he also sang thumri and ghazal, and he composed bandishes under the pen name **Prem Piya**; his most popular thumri was *Baaju band khul khul jaye*.{cite:wikipedia-faiyaz-khan-en} He performed in the musical conferences of Lucknow, Allahabad, Calcutta, Gwalior, Bombay and Mysore, and counted among his admirers the tabla maestro Ahmed Jan Thirakwa and the vocalists Amir Khan and Vilayat Khan.{cite:wikipedia-faiyaz-khan-en}
 
-## Kematian dan Dampak
+## Death and legacy
 
-Ia tertular tifus pada tahun 1945 dan kemudian tuberkulosis, memaksanya menurunkan nada suaranya di tahun-tahun terakhir dan meninggal karena tuberkulosis di Baroda pada 5 November 1950.{cite:wikipedia-faiyaz-khan-en} Di antara murid-muridnya adalah K. L. Saigal, Dilip Chand Bedi, Shririshna Ratangankar, Khadim Hussain Khan, dan Sharafat Hussain Khan.{cite:wikipedia-faiyaz-khan-en}
+Typhoid in 1945, followed by tuberculosis, forced him to lower his pitch in his last years, and he died of tuberculosis at Baroda on 5 November 1950.{cite:wikipedia-faiyaz-khan-en} Among his students were K. L. Saigal, Dilip Chand Bedi, Shrikrishna Ratanjankar, Khadim Hussain Khan and Sharafat Hussain Khan.{cite:wikipedia-faiyaz-khan-en}
 
-## Referensi
+## Sources
 
 - {cite:wikipedia-faiyaz-khan-en}

@@ -2,27 +2,26 @@
 id: person/shoqan-walikhanov
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/shoqan-walikhanov.md}
+translators: []
 ---
 
-# Shokan Vali Khanov
+# Shoqan Walikhanov
 
 ## Summary
-Shokan Vali Khanov (November 1835 – 10 April 1865) adalah seorang cendekiawan, etnografer, sejarawan, dan pelancong Kazakh, orang Kazakh pertama yang bekerja dalam tradisi ilmiah Rusia. Menurut 'Kamus Sejarah Kazakhstan,' ia dianggap sebagai bapak sejarah dan etnografi Kazakh modern. Ia keturunan Aplay Khan, dilatih di Korps Militer Omsk, melakukan perjalanan ke Issyk-Kul dan Kashgar dengan menyamar, merekam epik Kyrgyz 'Manas' untuk pertama kalinya, dan meninggal karena tuberkulosis pada usia dua puluh sembilan tahun. {cite:wikipedia-walikhanov-en} {cite:wikipedia-walikhanov-ru}
+Shoqan Walikhanov (November 1835 – 10 April 1865) was a Kazakh scholar, ethnographer, historian and traveller, the first Kazakh to work inside the Russian scholarly tradition and, in the judgement of the Historical Dictionary of Kazakhstan, the father of modern Kazakh history and ethnography. A descendant of Ablai Khan, he was trained at the Omsk Cadet Corps, travelled to Issyk-Kul and in disguise to Kashgar, recorded the Kyrgyz epic Manas for the first time, and died of tuberculosis at twenty-nine. {cite:wikipedia-walikhanov-en} {cite:wikipedia-walikhanov-ru}
 
-## Masa kecil dan pendidikannya
-Ia lahir di benteng Kushmuron pada November 1835, putra dari Grand Sultan Chingiz (Shingiz), penguasa Khanov, dan dinamai Muhammad Qanafiya sejak lahir; sedangkan untuk 'Shokan,' ia memulai dengan nama pena dan kemudian menjadi nama resminya. Ia memulai di sebuah sekolah kecil di Kontimes—artikel Rusia tersebut mengenang pelajaran awalnya dalam bahasa Kazakh, Chagatai, Arab, dan Persia—lalu tinggal di perkebunan neneknya Iganim di Serympet, dan pada tahun 1847 bergabung dengan korps militer Siberia (Omsk), di mana ia mempelajari sastra Rusia dan Inggris serta berteman dengan Dostoevsky yang diasingkan. Persahabatan dan surat-suratnya tetap bersama sepanjang hidupnya. {cite:wikipedia-walikhanov-en} {cite:wikipedia-walikhanov-ru}
+## Origins and schooling
+He was born at the Kushmurun fort in November 1835, the son of Chingis (Shyngys) Walikhanov, senior sultan of his district, and he was given the Muslim name Muhammed-Qanafiya; Shoqan began as his pen name and became his official name. He began at a small school at Kuntimes, where the Russian article lists his early studies — Kazakh, Chagatai, Arabic and Persian — then lived at his grandmother Aiganym's estate at Syrymbet, and in 1847 entered the Siberian (Omsk) Cadet Corps, where he read Russian and English literature and met the exiled Dostoevsky, whose friendship and letters accompanied him for the rest of his life. {cite:wikipedia-walikhanov-en} {cite:wikipedia-walikhanov-ru}
 
-## Perjalanannya
-Misi pertamanya adalah pada tahun 1855–1856 ke wilayah Issyk-Kul, dan pada tahun 1856 ia secara ilmiah mencatat untuk pertama kalinya sebuah bagian dari Epik Manas. Pada tahun 1857, ia dipanggil ke St. Petersburg dan terpilih menjadi anggota Russian Geographical Society. Kemudian datang perjalanan yang membangun reputasi Eropanya: pada 28 Juni 1858, ia berangkat dengan karavan perdagangan berisi 43 orang yang menyamar, menyeberangi perbatasan Tiongkok tanpa kecurigaan, dan menghabiskan sekitar enam bulan di Kashgar, mendokumentasikan kota, pasar, bahasa, dan kebiasaan secara teliti, hingga kecurigaan yang tumbuh memaksa karavan berangkat pada April 1859. Di St. Petersburg pada tahun 1860–1861, ia menerima referensi pertama Rusia dalam urusan Asia Tengah dan dianugerahi Ordo Santo Vladimir. {cite:wikipedia-walikhanov-en}
+## Expeditions
+His first expedition, in 1855–56, took him to the Issyk-Kul region; in 1856 he made the first scholarly recording of an episode of the Manas epic. In 1857 he was called to St Petersburg and elected to the Russian Geographical Society. Then came the journey that made his European reputation: from 28 June 1858 he travelled with a merchant caravan of 43 men in disguise, crossed the Chinese border unsuspected, and spent about six months in Kashgar taking meticulous notes on its towns, bazaars, languages and customs, until rising suspicion forced the caravan out in April 1859. In St Petersburg in 1860–61 he was received as the leading Russian authority on Central Asia and decorated with the Order of St Vladimir. {cite:wikipedia-walikhanov-en}
 
-## Tahun-tahun Akhir Hidupnya
-Tuberkulosis membuatnya keluar dari ibu kota pada musim semi 1861. Ia kembali ke stepa dan mengumpulkan materi tentang peradilan adat Kazakhstan. Memoarnya tahun 1864 memperkaya reformasi peradilan, menyertai kemajuan Kolonel Cherniyev menuju Uli Ata, yang gagal menyerukan solusi negosiasi, dan menghabiskan bulan-bulan terakhirnya di desa Sultan Tezik — menikahi saudara perempuannya Eysari — berkorespondensi dengan Jenderal Kolpakovsky tentang revolusi Muslim yang sedang menyebar di wilayah Golga saat itu. Ia meninggal di sana pada 10 April 1865, dan dimakamkan di Kochin Togan. Di antara tulisannya terdapat studi berjudul "Tentang Islam di Stepa." {cite:wikipedia-walikhanov-en} {cite:wikipedia-walikhanov-ru}
+## Last years
+Tuberculosis drove him from the capital in the spring of 1861. Back in the steppe he gathered materials on Kazakh judicial custom that fed his 1864 memorandum on judicial reform, accompanied Colonel Cherniaev's advance toward Aulie-Ata while unsuccessfully urging a negotiated outcome, and spent his final months in the village of Sultan Tezek — whose sultan's sister, Aisary, he married — reporting to General Kolpakovski on the Muslim revolt then spreading through the Qulja region. He died there on 10 April 1865 and was buried at Kochen-Togan. Among his writings is a study titled "On Islam in the Steppe". {cite:wikipedia-walikhanov-en} {cite:wikipedia-walikhanov-ru}
 
-## Agamanya
-Agamanya dicatat secara anonim dengan peringatan. Ia lahir dalam keluarga Muslim dan membawa nama Muslim, tanpa sumber yang menyebutkan sekte atau ordonya, dan Wikidata juga tidak memberikan bukti berharga untuk agamanya. Artikel berbahasa Inggris menggambarkan Vali Khanov dewasa sebagai pendukung setia Westernisasi dan kritikus pengaruh Islam di tanah kelahirannya—posisi yang terdokumentasi oleh museum—namun kritik terhadap pengaruh sosial suatu agama bukanlah penolakan iman secara pribadi, juga tidak sampai pada tingkat pendaftaran ketidakpercayaan di museum. Jika pendiri menganggap sikap ini sebagai pemberontakan, maka pembacaan yang menimbangnya adalah pemberontakan, bukan doktrin apapun. {cite:wikipedia-walikhanov-en} {cite:wikidata-walikhanov}
+## Faith
+His faith is recorded as unknown, flagged. He was born into a Muslim family and bore a Muslim name, and no source names a school or an order for him; Wikidata carries no religion value. The English article describes the adult Walikhanov as a staunch westernizer critical of the influence of Islam in his homeland — a documented stance, which the museum preserves — but criticism of a religion's social influence is not an attested personal renunciation, and it does not meet the museum's bar for recording unbelief. If the founder counts the stance as a departure, the reading to weigh is departure, not any school. {cite:wikipedia-walikhanov-en} {cite:wikidata-walikhanov}
 
 ## Sources
-- Entitas sumber yang disebutkan di atas, terdaftar di `data/source/`.
-- Revisi artikel ini harus diberi tanggal dan menyebutkan sumber yang mengubah setiap kejadian.
+- The defined source entities cited above, recorded in `data/source/`.
+- Revisions of this article must be dated, and must name the source that changed each fact.

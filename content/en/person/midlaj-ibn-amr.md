@@ -2,19 +2,18 @@
 id: person/midlaj-ibn-amr
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/midlaj-ibn-amr.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 
 ## Overview
-Mudlij ibn Amr al-Salami, sekutu Banu Abd al-Shams, mengatakan al-Baldhuri berada bersama Nabi. {cite:futuh-buldan-maarif-1407 p.246}
+Midlaj ibn Amr al-Sulami, an ally of the Banu Abd Shams. Al-Baladhuri says that he had companionship with the Prophet. {cite:futuh-buldan-maarif-1407 p.246}
 
-## Blow
-Al-Balduri menceritakan dari beberapa ulama bahwa ia berangkat dari Kufa menuju [[event/conquest-of-hit|Blow]] dan benteng-benteng yang ia tinggalkan, ia bertanggung jawab untuk merebutnya dan membangun benteng modern di Sungai Efrat. {cite:futuh-buldan-maarif-1407 p.246}
+## Hit
+Al-Baladhuri relays from some people of knowledge that he set out from Kufa toward [[event/conquest-of-hit|Hit]] and the fortresses beyond it, took charge of its conquest, and built al-Hadītha on the Euphrates. {cite:futuh-buldan-maarif-1407 p.246}
 
-Putranya menetap di Hit, dan di antara mereka tetap tinggal seorang pria yang dikenal sebagai Abu Harun. Dikatakan bahwa ia berasal dari pihak Sa'd ibn Amr ibn Haram. {cite:futuh-buldan-maarif-1407 p.246}
+His son settled in Hit, and among them remained a man known as Abu Harun. It is said that he came from the side of Sa'd ibn Amr ibn Haram. {cite:futuh-buldan-maarif-1407 p.246}
 
-## Di dunia — Al-Zarkali
-Mudlij ibn Amr al-Sulami, sekutu Banu Abd al-Shams. Ia menyaksikan Badr bersama saudara-saudaranya Malik, Thaqaf, dan setiap pertempuran berikutnya dengan Nabi, dan meninggal pada tahun 50 H.
+## In al-Alam — al-Zirikli
+Midlaj ibn Amr al-Sulami, an ally of Banu Abd Shams. He witnessed Badr with his brothers Malik and Thaqf and every later battle with the Prophet, and died in 50 AH.
 
 {cite:isti-ab-ibn-abd-al-barr p.703}

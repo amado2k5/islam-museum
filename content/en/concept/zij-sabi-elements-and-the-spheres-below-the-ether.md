@@ -2,11 +2,10 @@
 id: concept/zij-sabi-elements-and-the-spheres-below-the-ether
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-elements-and-the-spheres-below-the-ether.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Elemen dan Eter
-Teks menyatakan bahwa di bawah bola bulan terdapat empat unsur: Bumi, air, udara, dan api, dan di atasnya terdapat eter yang dilalui planet-planet tersebut. Keempat prinsip ini adalah prinsip sifat Bumi, dan hal-hal berbeda sesuai dengan pengaruh matahari, bulan, dan bintang. Jarak dari pusat Bumi ke eter ditentukan oleh kelipatan jari-jari Bumi; angka-angka ini membingungkan dan tidak disebutkan di sini. {cite:zij-sabi-nallino-byblion pp.185-186}
+## The elements and the ether
+The text says that below the lunar sphere are the four elements, earth, water, air and fire, and above them the ether through which the planets move. These four are the principles of the earthly natures, and by them things differ as the Sun, Moon and stars act on them. It states the distance from the earth's centre to the ether in multiples of the earth's radius; those figures are garbled and are not given here. {cite:zij-sabi-nallino-byblion pp.185-186}
 
-## Kepribadian bermasalah
-Nomor ruang item dipindahkan dan tidak dipindahkan; harus diperiksa dengan teks Latin. {cite:zij-sabi-nallino-byblion pp.185-186}
+## The disturbed figures
+The figures for the distances of the elements are disturbed and are not carried over; they are to be checked against the Latin text. {cite:zij-sabi-nallino-byblion pp.185-186}

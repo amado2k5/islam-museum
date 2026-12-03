@@ -2,11 +2,10 @@
 id: concept/zij-sabi-conjunction-time-by-the-minutes-method
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-conjunction-time-by-the-minutes-method.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
-## Ringkasan
-Al-Battani menjelaskan metode lain untuk menemukan waktu kopling dalam menit: konjungsi ekuivalen di sore hari dikalikan dua setengah menit. Jika hasil kali tiga puluh menit, konjungsi terjadi pada tengah malam; jika kurang, itu sebelum tengah malam; jika lebih, maka lebih lambat. {cite:zij-sabi-nallino-byblion p.145}.
+## Summary
+Al-Battani describes another way to find the time of conjunction, by minutes: the equated conjunction hours after noon are multiplied by two and a half minutes. If the product is thirty minutes the conjunction is at midnight; if less it is before midnight, and if more it is after. {cite:zij-sabi-nallino-byblion p.145}.
 
-## Konversi menit menjadi derajat
-Menit yang dihasilkan diperlakukan sebagai derajat dan detik sebagai menit; kemudian waktu siang dan malam ditentukan. Jika derajat kurang dari jam siang dikalikan jam, konjungsi sesuai dengan hari, dan hasilnya dibagi seperenam siang hari untuk memberikan jam siang musiman. {cite:zij-sabi-nallino-byblion p.145}.
+## Turning the minutes into degrees
+The resulting minutes are treated as degrees and the seconds as minutes; the times of the day and night hours are then found. If the degrees are fewer than the day-hour times the conjunction is by day, and the result is divided by a sixth of the day-hour times to give the seasonal hours after noon. {cite:zij-sabi-nallino-byblion p.145}.

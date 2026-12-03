@@ -2,11 +2,10 @@
 id: person/ibn-al-anmati-ismail
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-anmati-ismail.md}
+translators: []
 ---
-## Ringkasan
-Hafiz Taqi al-Din Abu al-Tahir Ismail ibn Abdullah ibn Abd al-Muhsin al-Masri al-Shafi'i, dikenal sebagai Ibn al-Anmati; Umar ibn al-Hajib mengatakan bahwa ia adalah seorang imam, dapat dipercaya, dan penghafal terkemuka yang banyak disebarkan dalam bidang fiji, sastra, puisi, dan sejarah manusia. {cite:shadharat-dhahab}
+## Summary
+The hafiz Taqi al-Din Abu'l-Tahir Isma'il b. 'Abdallah b. 'Abd al-Muhsin al-Misri al-Shafi'i, known as Ibn al-Anmati; 'Umar b. al-Hajib said he was an imam, trustworthy, a distinguished hafiz of wide transmission with fiqh, adab, poetry and the history of men. {cite:shadharat-dhahab}
 
-## Usaha
-Ibn al-Bukhari berkata: Ia lahir pada tahun 570, bekerja sejak kecil, belajar hukum, sastra, banyak mendengar, datang ke Damaskus pada tahun 593, melaksanakan Haji pada tahun 601, dan datang bersama kafilah — seorang pria yang sangat bertekad, rajin, memiliki pengetahuan lengkap, ingatan dan kefasih, pemahaman cepat dan penguasaan puisi serta prosa, yang tak tertandingi pada zamannya. {cite:shadharat-dhahab}
+## His pursuit
+Ibn al-Bukhari said: born 570, he worked from boyhood, studied fiqh, taught adab, heard much, came to Damascus in 593, made the hajj in 601 and came with the caravan — a man of ample resolve, diligence, complete knowledge, memory, eloquence, quick understanding and command of verse and prose, matchless in his time. {cite:shadharat-dhahab}

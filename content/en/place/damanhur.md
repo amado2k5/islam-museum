@@ -2,15 +2,14 @@
 id: place/damanhur
 lang: en
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/damanhur.md}
+translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 ---
 ## Overview
-Damanhur: Sebuah kota di Delta Mesir. Ibn Battuta melewatinya dalam perjalanannya dari Alexandria ke Damietta. {cite:rihla-ibn-battuta-1958}
+Damanhur: a city in the Delta of Egypt. Ibn Battuta passed through it on his way from Alexandria to Damietta. {cite:rihla-ibn-battuta-1958}
 
-Sumber tambahan diperlukan: identifikasi tempat lama dengan kota modern dengan nama yang sama belum dikonfirmasi.
+An additional source is needed: the identification of the old place with the modern city of the same name has not yet been confirmed.
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut menggambarkan Damanhur sebagai sebuah kota yang sehari jauhnya dari Alexandria di jalur menuju Mesir, berukuran sedang, dan mengatakan bahwa ia sendiri melihatnya. Ia mencatat kekalahan di sana di mana Khalid ibn Yazid ibn Yazid dikalahkan oleh sebuah kekuatan, kekalahan yang digambarkan dalam puisi oleh Maali al-. {cite:mujam-al-buldan-sader-1995 2 p.472}
+Yaqut describes Damanhur as a town one day's journey from Alexandria on the road to Misr, medium-sized, which he says he saw himself. He records a defeat there in which Khalid ibn Yazid ibn Mazyad was routed by a force, a defeat that a poem by Mu'alla al-Ta'i describes. {cite:mujam-al-buldan-sader-1995 2 p.472}
 
-Ia juga menyebutkan sebuah desa bernama Damanhour si Martir, yang terletak beberapa mil dari Fustat, dan sebuah desa di Mesir Hulu sebelah barat Sungai Nil yang memiliki gereja besar yang dikunjungi oleh umat Kristen. {cite:mujam-al-buldan-sader-1995 2 p.472}
+He also names a village called Damanhur al-Shahid, a number of miles from al-Fustat, and a village in Upper Egypt west of the Nile with a great church that Christians visit. {cite:mujam-al-buldan-sader-1995 2 p.472}
