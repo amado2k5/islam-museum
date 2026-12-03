@@ -2,11 +2,11 @@
 id: person/ali-ibn-ahmad-ibn-bakri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ali-ibn-ahmad-ibn-bakri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-ibn-ahmad-ibn-bakri.md}
 ---
 ## Vue d'ensemble
-Ali ibn Ahmad ibn Bakri, ou, comme certains le disent, ibn Umar ibn Ahmad ibn Abd al-Baqi ibn Bakri, Abu al-Hasan, était le gardien de la collection de livres à la Nizamiyya, et al-Safadi le titres de scribe. Al-Safadi indique sa mort en 575 H sans année de naissance {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}.
+Ali ibn Ahmad ibn Bakri, ou comme certains le disent, Ibn Umar ibn Ahmad ibn Abd al-Baqi ibn al-Bakri, Abu al-Hasan, était un mémorisateur de la collection de livres Nizamiyya, et son auteur l'a frappé. Al-Safadi mentionne sa mort en 575 H et n'a pas d'année de naissance {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}.
 
 ## Vie
-Al-Safadi affirme qu'il avait une bonne connaissance de la littérature, qu'il étudia la grammaire auprès d'Abu al-Sa'adat Ibn al-Shajari, d'Abu Mansur al-Jawaliqi et d'autres, et qu'il était accompli, avec une habileté et une copie précise {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}. Il ajoute qu'il a copié de nombreux livres littéraires, plus que ce qu'on peut compter {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}.
+Al-Safadi disait qu'il avait de bonnes connaissances littéraires et qu'il étudiait la grammaire sous la direction d'Abu al-Sa'dat ibn al-Shajari, Abu Mansur al-Jawaliqi et d'autres. Il était habile à écrire et à copier avec précision {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}. Il ajouta qu'il avait copié de nombreux livres littéraires, plus qu'on ne pouvait en compter {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 20 pp. 103-104}.

@@ -2,26 +2,20 @@
 id: person/alauddin-of-gowa
 lang: fr
 source_lang: en
-translation_of: ar@c1a8405ccef76b3c6d66607683bf6ac79b73607d
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-23
-  source: content/en/person/alauddin-of-gowa.md and localized fields from data/person/alauddin-of-gowa.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/alauddin-of-gowa.md}
 ---
 ## Résumé
-Alauddin Ier, né I Mangngarangi, était le quatorzième souverain de Gowa dans le sud de Sulawesi et le premier sultan du sultanat de Gowa (r. 1593-1639). {cite:wikipedia-alauddin-of-gowa-en} {cite:wikipedia-alauddin-of-gowa-id} Il a été le premier souverain de Gowa à embrasser l'islam, ce qu'il a fait en 1605, et il a fait de l'islam la religion de l'État. {cite:wikipedia-alauddin-of-gowa-en}
+Aladdin Ier, né E. Mangangarangi, fut le quatorzième souverain de Goa dans le Sulawesi du Sud et le premier sultan du sultanat de Goa (régna de 1593 à 1639). {cite:wikipedia-alauddin-of-gowa-en} {cite:wikipedia-alauddin-of-gowa-id} Il fut le premier souverain de Lugha à embrasser l'islam, l'ayant fait en 1605, faisant de l'islam la religion d'État. {cite:wikipedia-alauddin-of-gowa-en}
 
-## Enfance et conversion
-Il était le fils de Tunijalloq, le douzième roi de Gowa, et a été installé comme roi en 1593 à l'âge de sept ans après la fin du règne de son frère aîné Tunipasuluq. {cite:wikipedia-alauddin-of-gowa-en} {cite:wikipedia-alauddin-of-gowa-id} À environ neuf ans, il a été introduit à l'islam par Datuk ri Bandang, un prédicateur Minangkabau de Koto Tangah, et le 22 Septembre 1605, il se convertit, prenant le nom Alauddin ; le royaume Gowa-Talloq a ensuite été rebaptisé le Sultanat de Gowa. {cite:wikipedia-alauddin-of-gowa-en} {cite:wikipedia-alauddin-of-gowa-id}
+## Son enfance et sa conversion à l'islam
+Il était le fils de Tony Galuq, le douzième roi de Goa, et fut couronné roi en 1593 à l'âge de sept ans, après la fin du règne de son frère Tony Pasoluq. {cite:wikipedia-alauddin-of-gowa-en} {cite:wikipedia-alauddin-of-gowa-id} Vers l'âge de neuf ans, il fut initié à l'islam par le prédicateur minangkapui Datuk Re Bandang, et le 22 septembre 1605, il se convertit à l'islam et prit le nom d'Alauddin. Le royaume de Goa–Taluk fut plus tard nommé Sultanat de Goa. {cite:wikipedia-alauddin-of-gowa-en} {cite:wikipedia-alauddin-of-gowa-id}
 
-## Reign
-Son règne, partagé avec le ministre en chef Karaeng Matoaya, a vu une expansion à grande échelle à travers Sulawesi, a continué contre Bone, et a été conduit en grande partie par la propagation de l'Islam et par les ambitions commerciales du sultanat ; Il a construit les forts Ana Gowa et Garassi et a déclaré les mers du sultanat ouvertes aux commerçants de toutes origines. {cite:wikipedia-alauddin-of-gowa-en} {cite:wikipedia-alauddin-of-gowa-id} L'adoption de l'islam comme religion officielle de l'État sous son autorité s'est étendue à la population du royaume. {cite:wikipedia-alauddin-of-gowa-en}
+## Sagesse
+Durant son règne, en coopération avec le Premier ministre Karang Matwaya, Sulawesi étendit son territoire contre Pune, principalement motivé par le désir de répandre l'islam et les ambitions commerciales du sultanat ; il construisit le fort d'Anna Goa et le Garage, et déclara les mers du sultanat ouvertes aux commerçants de toutes les nations. {cite:wikipedia-alauddin-of-gowa-en} {cite:wikipedia-alauddin-of-gowa-id} En adoptant l'islam comme religion officielle d'État, son adhésion s'est répandue à l'ensemble de la population du royaume. {cite:wikipedia-alauddin-of-gowa-en}
 
-## Mort
-Il tomba malade à Cikkoang le 10 juin 1639 et mourut cinq jours plus tard, le 15 juin 1639, à Somba Opu. {cite:wikipedia-alauddin-of-gowa-id} {cite:wikidata-alauddin-of-gowa}
+## Sa mort
+Il tomba malade à Chekwang le 10 juin 1639 et mourut cinq jours plus tard, le 15 juin 1639, à Sumba Ubu. {cite:wikipedia-alauddin-of-gowa-id} {cite:wikidata-alauddin-of-gowa}
 
 ## Religion
-Les deux articles documentent sa conversion à l’islam et son établissement en tant que religion d’État. la boîte d'information indonésienne enregistre sa religion comme "Animisme, puis Islam". Aucune source lue ne lui nomme une branche ou une école de droit, et son dossier garde sa foi non attribuée au-delà de la conversion documentée. {cite:wikipedia-alauddin-of-gowa-en} {cite:wikipedia-alauddin-of-gowa-id} {cite:wikidata-alauddin-of-gowa}
+Les deux articles documentent sa conversion à l'islam et son établissement comme religion d'État, tandis que la case d'article indonésien indique sa religion comme « paganisme, puis islam ». Aucune source n'a jamais été lue mentionnant sa propre branche ou école de jurisprudence, si bien que sa foi reste documentée dans les notes au moment de sa conversion. {cite:wikipedia-alauddin-of-gowa-en} {cite:wikipedia-alauddin-of-gowa-id} {cite:wikidata-alauddin-of-gowa}

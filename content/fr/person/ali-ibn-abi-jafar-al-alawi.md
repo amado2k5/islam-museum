@@ -2,11 +2,11 @@
 id: person/ali-ibn-abi-jafar-al-alawi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/ali-ibn-abi-jafar-al-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-ibn-abi-jafar-al-alawi.md}
 ---
 ## Vue d'ensemble
-« Ali ibn Abi Jafar al-Alawi » est l'homme qui, dans le livre, répond au poème du [[person/muhammad-ibn-abd-al-malik-ibn-ghitrif-al-wadii|Wadi']] i {cite:sira-hadi-ila-al-haqq p.288}.
+« Ali ibn Abi Ja'far al-Alawi » est l'homme qui a répondu à un poème dans le livre [[person/muhammad-ibn-abd-al-malik-ibn-ghitrif-al-wadii|Vallée]] {cite:sira-hadi-ila-al-haqq p.288}.
 
 ## Détails
-Son poème va de la page 288 jusqu'au sommet de la p. 290, décrivant la demeure, son retour à la patience et à la courtoisie, son attachement à al-Hadi, et s'adressant au Ka'b de Hamdan comme ses partenaires de religion et de mérite {cite:sira-hadi-ila-al-haqq p.288} {cite:sira-hadi-ila-al-haqq p.289} {cite:sira-hadi-ila-al-haqq p.290}. Il est appelé « al-Alawi », de la lignée d'Ali, et le livre ne donne aucune descendance plus avancée. La kunya du père, « Abu Ja'far », est celle de [[person/abu-jafar-muhammad-ibn-ubaydallah-al-abbasi|Muhammad ibn Ubaydallah]] dans le livre, donc le poète est probablement [[person/ali-ibn-muhammad-ibn-ubaydallah-al-abbasi|Ali ibn Muhammad ibn Ubaydallah]] ; mais le livre nomme deux fils Ali pour l'homme nommé Abu Ja'far, et le musée ne relie ni les deux documents ni exclut ce lien. Voyez [[event/ali-ibn-abi-jafar-al-alawi-answers-the-poem-of-the-wadii-292|l'événement]].
+Son poème s'étend de la page 288 jusqu'au haut de la page 290, décrivant sa résidence, son attachement à la tolérance et à la politesse, son attachement à la guidance et son accueil du Ka'b à Hamdan en tant que partenaire en matière de religion et de droits. {cite:sira-hadi-ila-al-haqq p.288} {cite:sira-hadi-ila-al-haqq p.289} {cite:sira-hadi-ila-al-haqq p.290}. Il est appelé « Al-Alawi », issu de la lignée d'Ali, et ce livre ne fournit pas de lignée supplémentaire. La cosmologie du père « Abu Ja'far » est de la cosmologie [[person/abu-jafar-muhammad-ibn-ubaydallah-al-abbasi|Mohammed ben Ubaidullah]] dans les livres, donc poète très probablement [[person/ali-ibn-muhammad-ibn-ubaydallah-al-abbasi|Ali bin Muhammad bin Ubaidullah]]; Cependant, le livre mentionne deux fils, Ali, à un homme nommé Abu Ja'far, et le musée ne relie ni les deux documents ni rejette ce lien. Voir [[event/ali-ibn-abi-jafar-al-alawi-answers-the-poem-of-the-wadii-292|Événements]].

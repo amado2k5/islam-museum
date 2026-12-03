@@ -2,39 +2,34 @@
 id: person/al-yasa
 lang: fr
 source_lang: en
-translation_of: ar@2f50999238385fadc481896d7565c207cd69e73e
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-21
-  source: content/en/person/al-yasa.md and localized fields from data/person/al-yasa.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-yasa.md}
 ---
 ## Résumé
 
-Al-Yasa' (Elisée) est un prophète des enfants d'Israël dans la tradition islamique. Le volume 14 de [[person/al-nuwayri|al-Nuwayri]] de [[work/nihayat-al-arab-fi-funun-al-adab|Nihayat al-Arab]] rassemble deux récits de lui avec [[person/ilyas|Ilyas]] (Elijah) : celui d'al-Kisa'i dans ses histoires des prophètes, et celui de [[person/abu-ishaq-al-thalabi|al-Tha'labi]] d'Ibn Ishaq et les narrateurs de rapports {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 7} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 27}. Ce sont des récits qu'al-Nuwayri transmet comme il les a trouvés, les présentant souvent avec "ils prétendent" et "comme ils prétendent" {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 38} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 39}.
+El-Yasaa est un prophète parmi les prophètes des Enfants d'Israël issu d'un héritage islamique. Collection [[work/nihayat-al-arab-fi-funun-al-adab|Fin de l'arabe]] Le [[person/al-nuwayri|Al-Nuwairi]] Dans la quatorzième partie, il y a deux romans sur ses expériences avec [[person/ilyas|Elias]]: Le récit d'al-Sai dans les récits des prophètes, et le récit [[person/abu-ishaq-al-thalabi|Al-Thalabi]] À propos d'Ibn Ishaq et d'Akhbar {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 7} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 27}. Voici un récit narratif livré par Al-Nuwairi lorsqu'il l'a trouvé, souvent présenté en disant : « Ainsi est leur revendication » et « comme ils prétendent ». {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 38} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 39}.
 
-## Dans le compte d'al-Kisa'i
+## Dans le roman Al-Kisai
 
-Al-Kisa'i rapporte que quand Ilyas a été dit de retourner à son peuple après des années de sécheresse, il s'est arrêté avec une vieille femme qui adorait leur idole Ba'l, dont le fils al-Yasa' a suivi la religion d'Ilyas ; le garçon mourut de faim, Ilyas pria, et la rose d'al-Yasa témoigna qu'il n'y avait pas d'autre dieu que Dieu, et la vieille femme crut {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 25}. Plus tard, quand les gens ont gardé leur incrédulité après la sécheresse a été levée, Ilyas fait son successeur al-Yasa sur les croyants, et al-Yasa dit : Je suis faible parmi un peuple incrédule {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 26}. Ailleurs le texte le nomme "al-Yasa' ibn Akhtub" {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 26}.
+Al-Kisai raconte que lorsque Élie reçut l'ordre de revenir auprès de son peuple après des années de sécheresse, il vivait avec une vieille femme qui vénérait l'idole Ba'la. Son fils, Al-Yasa, suivit la religion d'Élias, si bien que le jeune homme mourut de faim. Élie l'appela, et Al-Yasa fut témoin qu'il n'y avait pas d'autre dieu qu'Allah, et la vieille femme le croyait {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 25}. Puis, lorsque le peuple insista sur l'incrédulité après la levée de la famine, Elias nomma Al-Yasa comme représentant des croyants. Al-Yasa dit : Je suis faible parmi les incroyants {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 26}. Le texte le désigne également ailleurs sous le nom d'« Al-Yasa' ibn Akhtop. » {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 26}.
 
-## Dans le compte d'al-Tha'labi
+## Roman Dalam Al-Thalabi
 
-Dans le récit d'al-Tha'labi, Ilyas se rend avec al-Yasa' ibn Akhtub à l'endroit où il a été commandé, et al-Yasa' l'appelle : Ilyas, que me commandez-vous ? {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 39}. Al-Tha'labi dit alors que quand Dieu a suscité Ilyas, Il a fait d'Al-Yasa' un prophète et l'a envoyé comme messager aux enfants d'Israël, le soutenant comme Il avait soutenu Ilyas ; les enfants d'Israël crurent en lui et l'honorèrent, "et la domination de Dieu se tint au milieu d'eux jusqu'à ce qu'al-Yasâ les quitta" {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 40}.
+Dans le récit d'Al-Tha'labi, Élie accompagna Al-Yasa ibn Akhtub à l'endroit où il avait été commandé, et Al-Yasa l'appela : Ô Ilyas, que m'ordonnes-tu ? {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 39}. Alors Al-Tha'labi dit : Quand Allah ressuscita la nouvelle concernant Élie et l'envoya comme messager aux enfants d'Israël, le soutenant avec ce qu'il soutenait Élie, les enfants d'Israël le crurent et le respectèrent, « et le jugement de Dieu resta sur eux jusqu'à ce que Jésus les quitte. » {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 40}.
 
 :::perspectives
-- **Le récit transmis par al-Nuwayri.** Il donne les deux versions et conclut : « Voilà ce qu’il a rapporté au sujet d’Ilyas et d’al-Yasa’ [passage omis], et Dieu sait mieux. » {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 42}.
-- **hadiths sunnites et exégètes sur de tels récits** Pas encore documenté avec une source citée sur cette page.
-- **Vue académique de la façon dont ces récits se rapportent à l'Elisée biblique** Pas encore documenté.
+- **Al-Nuwayri cite.** Il présente deux récitations et conclut : « Voilà ce qu'il rapporta dans le rapport d'Élie et Élisée » ; « Et Allah est Tout-Sapient. » {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 42}.
+- **L'attitude des spécialistes des hadiths et des commentateurs sunnites sur ce rapport anecdotique.** Aucune source citée sur cette page n'a été documentée.
+- **Opinion académique sur le lien de ces histoires avec celle d'Élisée dans la Torah.** Non documenté.
 :::
 
 ## Pour les jeunes visiteurs
 
-Les vieux livres racontent que al-Yasa était un jeune garçon quand il a rencontré le prophète Ilyas, puis est devenu son élève, et quand ilyas était parti, al-Yasa était celui qui a appelé son peuple à adorer Dieu {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 25} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 40}.
+Les anciens livres racontent qu'Elesa était encore un garçon lorsqu'il rencontra le prophète Élie, puis devint son disciple. Quand Élie n'était pas présent, c'est Élésa qui appela son peuple à vénérer le Seigneur {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 25} {cite:nihayat-al-arab-dar-al-kutub-v14-1943 p. 40}.
 
-## Notes pour les chercheurs
+## Note aux chercheurs
 
-- Les citations utilisent des numéros de page PDF ; sur ces pages imprimées page PDF 12 (PDF p. 26 porte « ١٤ », p. 39 porte « ٢٧ »).
-- Le nom de son père "Akhtub" est comme dans le récit transmis et n'a pas encore été comparé avec d'autres sources.
-- "Al-Kisa'i" est ici l'auteur d'histoires de prophètes comme le nomme al-Nuwayri ; il n'est pas lié à un dossier personnel parce que son identité n'a pas été réglée dans le musée.
+- Mentionnez le numéro de page PDF ; numéro d'impression = numéro PDF moins 12 sur ces pages (PDF p. 26 avec « 14 », p. 39 avec « 27 »).
+- Le nom de son père est « Akhtub » tel qu'il est raconté dans la narration, et il n'a jamais été comparé à d'autres sources.
+- « Al-Kisai », ici, est l'auteur des récits des prophètes, comme Al-Nuwairi est appelé ; il n'est pas associé aux archives d'une personne car son identité n'est pas décidée dans les musées.

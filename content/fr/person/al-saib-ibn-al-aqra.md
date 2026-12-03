@@ -2,20 +2,14 @@
 id: person/al-saib-ibn-al-aqra
 lang: fr
 source_lang: en
-translation_of: ar@9ca39f0b1037ad7c56b210aee224276d2af45a12
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-13
-  source: content/en/person/al-saib-ibn-al-aqra.md and localized fields from data/person/al-saib-ibn-al-aqra.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-saib-ibn-al-aqra.md}
 ---
-## Présentation
-Al-Sa'ib ibn al-Aqra' al-Thaqafi. Al-Baladhuri rapporte qu'Umar l'envoya avec une lettre à al-Nu'man ibn Muqarrin et le nomma sur le butin, et lui dit de ne pas susciter de mensonge ni de retenir un droit. {cite:futuh-buldan-maarif-1407 p.427}
+## Vue d'ensemble
+Sa'ib ibn al-Iqra al-Haqfi. Al-Baldhuri raconta qu'Umar lui envoya une lettre à al-Nu'man ibn al-Muqrin, le prenant pour butin et lui disant que le mensonge ne devait pas prévaloir et que la vérité ne devait pas être interdite. {cite:futuh-buldan-maarif-1407 p.427}
 
-## Le spoil
-Al-Sa'ib ramassa les dépouilles et les divisa. Dhu al-Mu'aynatayn vint à lui et lui montra le trésor de Nakhirkan qui se trouvait dans la forteresse. Il grimpa et prit les deux coffres de bijoux et les vendit sur ordre d'Umar. {cite:futuh-buldan-maarif-1407 p.428}
+## Rampasan
+Al-Sa'ib rassembla le butin et les partagea. Dhu al-Mu'ayytayn vint le voir et lui montra le trésor de Nakhrkan qui se trouvait dans la forteresse. Il monta à l'étage, prit les deux trésors et les vendit sur ordre d'Umar. {cite:futuh-buldan-maarif-1407 p.428}
 
-## Notes pour les chercheurs
-- Le rapport provient d’al-Baladhuri seul et a besoin d’une source supplémentaire.
+## Note aux chercheurs
+- Ce rapport provient entièrement de Beldouri et nécessite des sources supplémentaires.

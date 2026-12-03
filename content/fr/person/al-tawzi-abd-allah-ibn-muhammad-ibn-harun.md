@@ -2,15 +2,8 @@
 id: person/al-tawzi-abd-allah-ibn-muhammad-ibn-harun
 lang: fr
 source_lang: en
-translation_of: ar@2b64c227a857084b1b6d824c5c80e4ad18d68cb5
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-18
-  source: content/en/person/al-tawzi-abd-allah-ibn-muhammad-ibn-harun.md and localized
-    fields from data/person/al-tawzi-abd-allah-ibn-muhammad-ibn-harun.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-tawzi-abd-allah-ibn-muhammad-ibn-harun.md}
 ---
-## Présentation
-Abd Allah ibn Muhammad ibn Harun al-Tawzi, un philologue. Les livres de cours donnent sa biographie et mentionnent ses écrits, dont la plupart ont été perdus. Il mourut en 230 de l’hégire (844 de notre ère). {cite:mawsuat-a3lam-ulama-adaba p.694}
+## Résumé
+Abdullah ibn Muhammad ibn Harun al-Tuzi, linguiste. Il avait des biographies des livres du Tabaqat et mentionnait la plupart de ses œuvres, dont la plupart ont été perdues. Il mourut en 230 H (844 ap. J.-C.). {cite:mawsuat-a3lam-ulama-adaba p.694}

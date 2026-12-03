@@ -2,17 +2,10 @@
 id: person/al-talafari-abu-al-makarim-muhammad-ibn-yusuf
 lang: fr
 source_lang: en
-translation_of: ar@6aff8852afbf953e69c7599726a474fd3b243fd4
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-18
-  source: content/en/person/al-talafari-abu-al-makarim-muhammad-ibn-yusuf.md and localized
-    fields from data/person/al-talafari-abu-al-makarim-muhammad-ibn-yusuf.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-talafari-abu-al-makarim-muhammad-ibn-yusuf.md}
 ---
-## Présentation
-Shihab al-Din Abu al-Makarim Muhammad ibn Yusuf ibn Mas'ud al-Shaybani al-Talafari al-Mawsili, érudit et historien. Il est né à Mossoul en 593 de l’hégire (1196 de notre ère) et est mort en 675 de l’hégire (1276 de notre ère), selon l'"Encyclopédie des savants notables et des hommes de lettres". {cite:mawsuat-a3lam-ulama-adaba}
+## Résumé
+Shihab al-Din Abu al-Makarim Muhammad ibn Yusuf ibn Mas'ud al-Shaybani al-Tal'afari al-Mawsili était un érudit et historien. Il naquit à Mossoul en 593 H (1196 AD) et mourut en 675 H (1276 AD). {cite:mawsuat-a3lam-ulama-adaba}.
 
-Ses œuvres et ses professeurs, et la deuxième source pour ses dates, ont besoin d'une source supplémentaire.
+Nécessite des sources supplémentaires : écrits, enseignants, dates de naissance et de décès provenant de sources secondaires.

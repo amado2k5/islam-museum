@@ -2,21 +2,14 @@
 id: person/al-sharif-al-jurjani-ali-ibn-muhammad
 lang: fr
 source_lang: en
-translation_of: ar@eaf6e89672c97fb82e3d436a489843f2c25fdcbc
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-15
-  source: content/en/person/al-sharif-al-jurjani-ali-ibn-muhammad.md and localized
-    fields from data/person/al-sharif-al-jurjani-ali-ibn-muhammad.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-sharif-al-jurjani-ali-ibn-muhammad.md}
 ---
-## Présentation
-Ali ibn Muhammad ibn Ali al-Jurjani, connu sous le nom d’al-Sharif, un savant de la philosophie, de la logique, de la théologie et de la rhétorique. Il est né à Taju en 740 de l’hégire (1340 de notre ère) et est mort en 816 de l’hégire (1413 de notre ère), selon l'"Encyclopédie des notables savants et hommes de lettres". {cite:mawsuat-a3lam-ulama-adaba}
+## Vue d'ensemble
+Ali ibn Muhammad ibn Ali al-Jurjani, connu sous le nom d'al-Sharif, était un érudit en philosophie, logique, théologie et rhétorique. Il naquit à Tajo en 740 H (1340 ap. J.-C.) et mourut en 816 H (1413 ap. J.-C.), selon l'« Encyclopédie des érudits et des figures littéraires éminentes ». {cite:mawsuat-a3lam-ulama-adaba}
 
-## Notes pour les chercheurs
-- Ses œuvres, ses professeurs et ses élèves ont besoin d’une source supplémentaire.
+## Note aux chercheurs
+- Ses œuvres, ses enseignants et ses élèves nécessitent des ressources supplémentaires.
 
-## Dans la notice d’autorité de Biblissima
-Le fichier de Biblissima enregistre cette personne sous l'identifiant Q16861 avec la forme de nom Alī ibn Muḥammad al- urnn (1339 ?-1413) », la forme comprenant les années de naissance et de décès que le fichier leur donne. {cite:biblissima Q16861}
+## Dans le fichier d'autorité Biblissima
+Les fichiers de référence biblique française indiquent cette personne avec l'identifiant Q16861 comme « Ali ibn Muhammad al-Khurjani (1339 ?-1413) », ce chiffre incluant l'année de naissance et de décès mentionnée dans le dossier. {cite:biblissima Q16861}

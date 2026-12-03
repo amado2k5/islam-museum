@@ -2,37 +2,31 @@
 id: person/ali-bach-hamba
 lang: fr
 source_lang: en
-translation_of: ar@0e13c624841e7f712f20e6258e0a311e5144695d
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-24
-  source: content/en/person/ali-bach-hamba.md and localized fields from data/person/ali-bach-hamba.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-bach-hamba.md}
 ---
 
-# Ali Bach Hamba
+# Ali Bash Hanba
 
 ## Résumé
 
-Ali Bach Hamba (1876-1918) est un journaliste et homme politique tunisien, fondateur du mouvement national tunisien et des Jeunes Tunisiens, et fondateur du journal Le Tunisien en 1907.{cite:wikipedia-ali-bach-hamba-ar}
+Ali Bash Hanba (1876–1918) était un journaliste et homme politique tunisien, l'un des fondateurs du Mouvement national tunisien et du Mouvement de la jeunesse tunisienne, ainsi que le fondateur du journal « Al-Tunisi » en 1907.{cite:wikipedia-ali-bach-hamba-ar}
 
-## Enfance et éducation
+## Jeunesse et éducation
 
-Il est né à Tunis en 1876 dans une famille aisée d'origine turque ; son père était un assistant du ministre Mustafa ben Ismail.{cite:wikipedia-ali-bach-hamba-ar} Il a fait ses études au Sadiki College, puis a obtenu une licence en droit à l'Université de Paris.{cite:wikipedia-ali-bach-hamba-ar}{cite:wikipedia-ali-bach-hamba-fr} Il a d’abord travaillé en charge de l’immobilier et de la propriété habous, avant de passer à la pratique du droit.{cite:wikipedia-ali-bach-hamba-ar} (L'article en anglais lui donne plutôt une maîtrise puis un doctorat en droit à Aix-Marseille Université.){cite:wikipedia-ali-bach-hamba-en}
+Il naquit dans la ville de Tunis en 1876 dans une riche famille turque ; son père était assistant du ministre Mustafa Ben Ismail.{cite:wikipedia-ali-bach-hamba-ar} Il a fréquenté l'école Sadiqiya, puis s'est inscrit à l'Université de Paris, où il a obtenu un diplôme de droit.{cite:wikipedia-ali-bach-hamba-ar}{cite:wikipedia-ali-bach-hamba-fr} Au début, il a travaillé comme agent immobilier et hypothécaire avant de se tourner vers la pratique du droit.{cite:wikipedia-ali-bach-hamba-ar} (L'article anglais mentionne en fait qu'il a obtenu une maîtrise puis un doctorat en droit à l'Université d'Aix-Marseille.) {cite:wikipedia-ali-bach-hamba-en}
 
-## Activité politique
+## Activités politiques
 
-Il devient actif en 1906 au sein de l'association des anciens élèves du Collège Sadiki, devenant l'un de ses leaders aux côtés de Béchir Sfar.{cite:wikipedia-ali-bach-hamba-ar} Le 7 février 1907, il fonde l'hebdomadaire francophone Le Tunisien et le dirige, publiant le programme des Jeunes Tunisiens dans son premier numéro.{cite:wikipedia-ali-bach-hamba-ar} Abdelaziz Thâalbi a rejoint le mouvement en 1909, et il a acquis un caractère religieux ainsi que constitutionnel, avec une édition arabe ainsi qu'une édition française du Tunisien.{cite:wikipedia-ali-bach-hamba-en} Après les événements de 1911 et le boycott du tram de Tunis de 1912, le gouvernement déclare un complot politique et exile Bach Hamba et Thâalbi.{cite:wikipedia-ali-bach-hamba-en} Son frère Mohamed Bach Hamba a édité la Revue du Maghreb.{cite:wikipedia-ali-bach-hamba-en}
+Il a commencé ses activités en 1906 au sein de l'« Association des anciens élèves de l'école Sadiqiya » et en devint l'un des dirigeants aux côtés de Bashir Safar.{cite:wikipedia-ali-bach-hamba-ar} Le 7 février 1907, il fonda le journal hebdomadaire « Le Tunisien » publié en français, prit la direction de sa direction et publia le programme du Mouvement de la Jeunesse Tunisienne dès sa première édition.{cite:wikipedia-ali-bach-hamba-ar} Abdulaziz Al-Thaalabi rejoignit ce mouvement en 1909, et celui-ci prit un caractère religieux en plus de son caractère constitutionnel, et « Al-Tunisi » fut également publié en arabe.{cite:wikipedia-ali-bach-hamba-en} Après les événements de 1911 et le boycott des tramways de Tunis en 1912, le gouvernement accusa le mouvement d'être une conspiration et rejeta Bach Hanba et Thaalbi.{cite:wikipedia-ali-bach-hamba-en}
 
-## Mort
+## Décès
 
-Il meurt à Istanbul le 29 octobre 1918 et est enterré au cimetière de Jellaz à Tunis.{cite:wikipedia-ali-bach-hamba-ar}{cite:wikipedia-ali-bach-hamba-fr}
+Il mourut à Istanbul le 29 octobre 1918 et fut enterré au cimetière Jelaz à Tunis.{cite:wikipedia-ali-bach-hamba-ar}{cite:wikipedia-ali-bach-hamba-fr}
 
 ## Références
 
-- Il s'agit de l'ouvrage "Ali Bach Hamba".{cite:wikipedia-ali-bach-hamba-ar}
-- Wikipédia en anglais, "Ali Bach Hamba".{cite:wikipedia-ali-bach-hamba-en}
-- Wikipédia en français, "Ali Bach Hamba".{cite:wikipedia-ali-bach-hamba-fr}
+- Wikipédia arabe, « Ali Bash Hanba ».{cite:wikipedia-ali-bach-hamba-ar}
+- Wikipédia en anglais, « Ali Bach Hamba ».{cite:wikipedia-ali-bach-hamba-en}
+- Wikipédia français, « Ali Bach Slave ».{cite:wikipedia-ali-bach-hamba-fr}
 - Wikidata, Q2836120.{cite:wikidata-ali-bach-hamba}

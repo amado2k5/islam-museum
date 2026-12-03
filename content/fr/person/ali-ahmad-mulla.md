@@ -2,56 +2,50 @@
 id: person/ali-ahmad-mulla
 lang: fr
 source_lang: en
-translation_of: ar@a5a106d0989d50b754da74554beebd4312fce4b9
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-23
-  source: content/en/person/ali-ahmad-mulla.md and localized fields from data/person/ali-ahmad-mulla.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-ahmad-mulla.md}
 ---
 
-# Ali Ahmad Mulla
+# Ali Ahmed Mulla
 
 ## Résumé
 
-Ali Ahmad Ali Mulla est muezzin du [[building/masjid-al-haram|Masjid al-Haram]] et chef de ses muezzins, le muezzin contemporain le plus connu du sanctuaire mecquois ; sa voix est reconnue dans le monde entier, et certains l'appellent « le Bilal du Haram ». {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
+Ali Ahmed Ali Mullah Muezzin [[building/masjid-al-haram|Grande Mosquée]] Leur mouezzin cheikh est considéré comme le muezzin contemporain le plus célèbre de la Grande Mosquée de La Mecque, et sa voix est connue dans le monde entier au point que certains le surnomment même « Bilal al-Haram ». {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
 
-## Naissance
+## Naissances
 
-Il est né à [[place/mecca|La Mecque]] en 1366 de l’hégire. Les sources diffèrent sur l'année grégorienne : Wikidata donne 5 Juillet 1945, l'article anglais 5 Juillet 1947, et l'article arabe paires 1366 de l’hégire avec 1945 dans son texte et 1947 dans sa boîte d'information. Le musée donne les comptes et ne choisit pas. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en} {cite:wikidata-ali-ahmad-mulla}
+Né le [[place/mecca|La Mecque]] Année 1366 H. Les sources varient au sein de l'année grégorienne : Wikidata liste le 5 juillet 1945, l'article en anglais le 5 juillet 1947, l'article arabe fait référence à 1366 H à 1945 dans son contenu et 1947 dans son encadré ; le musée cite cette opinion mais ne la soutient pas. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en} {cite:wikidata-ali-ahmad-mulla}
 
 ## Éducation
 
-Il a étudié dans le cercle de Shaykh Ashur dans le Haram et à l'école primaire Rahmaniyya sur la Mas'a, a passé les quatrième et cinquième années à l'école modèle Thaghr à Jeddah, il est diplômé de l'institut modèle de la capitale vers 1390-1391 avec un diplôme en éducation artistique ; l'article anglais ajoute qu'il a ensuite enseigné à l'école intermédiaire Abdullah ibn al-Zubayr. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
+Il étudia au cercle Sheikh Ashour à Haram, puis à l'école élémentaire Al-Rahmaniyah à Al-Massa', et fréquenta les classes de quatrième et cinquième à l'école modèle Al-Thaghr à Djeddah. Il rejoignit ensuite l'Institut Capital Model pour l'Éducation Artistique, obtenant vers 1390–1391 H un diplôme en éducation artistique. Des articles en anglais mentionnent qu'il travailla ensuite comme enseignant au lycée Abdullah bin Al-Zubair. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
 
-## Une famille de muezzins
+## La famille des muezzins
 
-La plupart de sa famille a donné l'appel au Haram : son grand-père Ali Abd al-Rahman Mulla, son père, ses oncles Siddiq et Abd al-Rahman, ses cousins Abd al-Latif, Abdullah et Abd al-Malik, son grand-père maternel Abdullah Khoja et son oncle maternel Abd al-Hafiz Khoja. Il est devenu chef des muezzins après la mort de son cousin Abd al-Malik al-Mulla. Son fils Atef a donné son premier adhan au Haram le 4 avril 2022. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
+La plupart des membres de sa famille étaient Muezzins du Haram : son grand-père Ali Abdulrahman Mullah, son père, ses oncles Sadiq et Abdulrahman, ses cousins Abdul Latif, Abdullah et Abdul Malik, son grand-père maternel Abdullah Khoj et son oncle maternel Abdul Hafeez Khoj. Il a pris la direction du muezzin après la mort de son cousin Abdul Malik Al-Mulla. Son fils Atef a appelé pour la première fois l'adhan à Haram le 4 avril 2022. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
 
-## Au Haram
+## Interdit
 
-Il a commencé à appeler l'adhan au Haram à quatorze ans, se tenant debout pour les parents absents. L'article arabe et la liste des Haramain muezzins donnent sa nomination officielle comme 1975 ; l'article anglais donne 1984. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
+Il a commencé à appeler muezzin dans le Haram à l'âge de quatorze ans au nom d'un parent inexistant. L'article arabe et la liste mentionnent qu'il a été officiellement nommé muezzin en 1975, tandis que l'article anglais mentionne sa nomination officielle en 1984. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
 
-Il connaissait l'appel du minaret avant les haut-parleurs  : la famille Rayyis chronométrait l'adhan et l'appelait depuis la station Shafi'i, et les sept muezzins le reprenaient des minarets, une pratique qui a duré jusqu'à environ 1400 de l’hégire. Son premier adhan, les deux appels de l'aube, provenait du minaret Bab al-Ziyada, qui n'avait pas de microphone. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
+Il parvint à l'appel à la prière depuis la tour devant le haut-parleur : la Chambre des Dirigeants appelait l'adhan et l'appelait à la station chafi'i, suivie de sept muezzins sur la tour, et cela continua jusqu'à environ 1400 H. Le premier appel à la prière fut à la première et à la deuxième aube de la tour de Bab al-Ziyad, qui ne disposait pas de haut-parleurs. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
 
-Lors de la prise du Haram en 1979, l’appel à la prière s’est arrêté pendant vingt-trois jours  ; quand le siège a été levé, il a donné le premier adhan au coucher du soleil, en présence de [[person/khalid-bin-abdulaziz|Roi Khalid bin Abdulaziz]]. {cite:wikipedia-ali-ahmad-mulla-ar}
+Lors de l'incident du Haram en 1979, l'appel à la prière dans la mosquée fut suspendu pendant vingt-trois jours, et après la levée du siège, il devint la première personne à élever l'appel à la prière du Maghrib devant [[person/khalid-bin-abdulaziz|Raja Khalid bin Abdulaziz]]. {cite:wikipedia-ali-ahmad-mulla-ar}
 
-## Au-delà du Haram
+## Hors campus
 
-Il a été le premier à appeler l'adhan dans les mosquées construites à l'étranger par le Gardien des deux saintes mosquées, accompagnant le prince Abd al-Aziz bin Fahd - le premier au Venezuela, le dernier à Gibraltar - et une fois appelé à la [[building/prophets-mosque|Mosquée du Prophète]]. Il collectionne des timbres, des pièces de monnaie et des vieux papiers, des photographies et des films, et préside le conseil d’administration du club de jeunesse al-Awali. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
+Il fut la première personne à convoquer l'adhan dans les mosquées du Gardien des Deux Mosquées Saintes à l'étranger avec le prince Abdulaziz bin Fahd, et le premier adhan qu'il y prit eut lieu au Venezuela et le dernier à Gibraltar, et il appela un jour l'adhan en [[building/prophets-mosque|La Mosquée du Prophète]]. Il a pour passion la collection de timbres et de pièces de monnaie ainsi que la photographie, et il est président du conseil d'administration du Shabab Al Awali Club. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
 
 ## Empreinte
 
-Wikidata a listé des articles sur lui dans dix éditions de Wikipédia le 6 novembre 2026 (neuf langues plus l'anglais simple), dont l'arabe, l'anglais, le bengali, l'indonésien, l'ourdou et le haoussa. {cite:wikidata-ali-ahmad-mulla}
+Il a des articles dans dix éditions de Wikipédia selon Wikidata au 6 novembre 2026 (neuf langues et anglais simplifié), dont l'arabe, l'anglais, le bengali, l'indonésien, l'ourdou et le Hussa. {cite:wikidata-ali-ahmad-mulla}
 
 ## Références
 
-- Article en arabe sur Wikipédia, révision du 28 septembre 2026. {cite:wikipedia-ali-ahmad-mulla-ar}
+- Article Wikipédia en arabe, recensé le 28 septembre 2026. {cite:wikipedia-ali-ahmad-mulla-ar}
 
-- Article de Wikipédia, révision du 13 juin 2026. {cite:wikipedia-ali-ahmad-mulla-en}
+- Article Wikipédia en anglais, recensé le 13 juin 2026. {cite:wikipedia-ali-ahmad-mulla-en}
 
-- Wikidata Q4724579. {cite:wikidata-ali-ahmad-mulla}
+- Un Q4724579 Wikidata. {cite:wikidata-ali-ahmad-mulla}
 
-- Liste des muezzins des deux saintes mosquées, révision du 23 septembre 2026. {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
+- Liste des Muezzins des Deux Saintes Mosquées, révisée, 23 septembre 2026. {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}

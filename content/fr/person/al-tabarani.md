@@ -2,25 +2,22 @@
 id: person/al-tabarani
 lang: fr
 source_lang: en
-translation_of: ar@a0df40cd1504babae49580bfa87a9d0519061e19
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-17
-  source: content/en/person/al-tabarani.md and localized fields from data/person/al-tabarani.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-tabarani.md}
 ---
-## Présentation
-Abu'l-Qasim Sulayman b. Ahmad b. Ayyub b. Mutayr al-Lakhmi al-Tabarani, le hafiz, musnad de l'âge et des horizons ; Sa première audience a eu lieu en 273 à Tibériade, où il est attribué, puis il s'est rendu à Jérusalem en 274 et à Césarée en 275 où il a entendu les compagnons d'al-Firyabi, puis à Homs, Jabala et les villes de Syrie ; Il a fait le Hajj, est entré au Yémen, est retourné en Égypte, puis s'est rendu en Irak, Ispahan et Fars - Ibn Khallikan a compté un millier de cheikhs pour lui. {cite:shadharat-dhahab p. 30}
+## Résumé
+Abu al-Qasim Sulayman ibn Ahmad ibn Ayyub ibn Mutair al-Lakhmi al-Tabarani, mémorisateur de Musnad al-Asr et Musnad al-Afaq ; sa première audition eut lieu en 273 H à Tibériade, qui lui est associée. Il se rendit ensuite à Jérusalem en 174 H et à Césarée en 1975, où il apprit des nouvelles des compagnons d'al-Firyabi. Il se rendit ensuite à Homs, Jableh et dans des villes du Levant, accomplit le Hajj, entra au Yémen et retourna en Égypte. Il voyagea ensuite en Irak, Ispahan et en Perse. Ibn Khallikan comptait son maître comme mille cheikhs. {cite:shadharat-dhahab p. 30}
 
-## Les trois Mu'jams
-Ses trois Mu'jams - le Grand, le Milieu et le Petit - sont les plus célèbres de ses livres. Ibn Nasir al-Din l'appelait musnad des horizons, et il avait l'habitude de dire du milieu : « c'est mon âme, car je peinais dessus » ; il s'installa à Ispahan et y mourut. {cite:shadharat-dhahab p. 30}
+## Trois dictionnaires
+Il écrivit trois dictionnaires : Al-Kabir, Al-Awsat et Al-Saghir, qui sont ses livres les plus célèbres. Ibn Nasir al-Din disait que c'était Musnad al-Afaq, et il disait souvent à propos d'Al-Wasat : Il était spirituel parce qu'il travaillait dur pour cela ; il vécut à Ispahan jusqu'à sa mort là-bas. {cite:shadharat-dhahab p. 30}
 
-## Sa vie à la tête d'al-Mu'jam al-Awsat
+## Sa biographie parut au début du « Middle Dictionary »
 
-Les rédacteurs d'al-Mu'jam al-Awsat reproduisent sa biographie de Siyar A'lam al-Nubala'  : il s'agissait d'Abu al-Qasim Sulayman ibn Ahmad ibn Ayyub ibn Mutayr al-Lakhmi al-Shami al-Tabarani, auteur des trois Mu'jam, nés à Acre dans le Safar 260 de l’hégire d'une mère d'Acre  ; Il a entendu le hadith pour la première fois en 273 de l’hégire, et son père, lui-même un homme de hadith, l'a emmené voyager à partir de 275 de l’hégire, un voyage qui a duré seize ans. {cite:mujam-awsat-haramayn-1415-v1 p.14} Il a entendu des hadiths en Syrie, les deux sanctuaires, le Yémen, l’Égypte, Bagdad, Koufa, Bassorah [[place/isfahan|Ispahan]] et Khuzistan, puis s’est installé à Ispahan pendant une soixantaine d’années, enseignant et écrivant  ; al-Dhabi note qu’il n’a atteint l’Irak qu’après l’Égypte, la Syrie, le Hijaz et le Yémen, et s’il y était allé en premier, il aurait gagné de très grandes chaînes. {cite:mujam-awsat-haramayn-1415-v1 p.16} Parmi ceux qui ont relaté de lui étaient Abu Nu'aym al-Isfahani, Ibn Manda et Ibn Marduya, et parmi ses propres enseignants qui ont relaté de lui ont été Abu Khalifa al-Jumahi et Ibn Uqda. {cite:mujam-awsat-haramayn-1415-v1 p.16} Quand on lui a demandé comment il en était arrivé à avoir autant de hadiths, il a répondu qu’il avait dormi sur des nattes de roseaux pendant trente ans. {cite:mujam-awsat-haramayn-1415-v1 p.17}
+Il cite, comme vérificateur, « Siyar A'lam al-Nubala » : Il s'agit d'Abu al-Qasim Sulayman ibn Ahmad ibn Ayyub ibn Mutair al-Lakhmi al-Shami al-Tabarani, auteur des Trois Dictionnaires. Il naquit dans la ville d'Acre dans le Safar en 260 H, et sa mère était originaire d'Acre. Sa première audience eut lieu en 273 H. Son père voyagea avec lui, et il faisait partie des érudits des hadiths. Il commença son voyage en 275 H et y resta seize ans. {cite:mujam-awsat-haramayn-1415-v1 p.14} Et il entendit au Levant les Deux Saintes Mosquées, le Yémen, l'Égypte, Bagdad, Koufa, Bassorah et [[place/isfahan|Ispahan]] et le Khuzestan, puis s'est installé à Ispahan il y a environ soixante ans, diffusant le savoir et l'écrivant. Al-Dhahabi a mentionné qu'il est arrivé en Irak après avoir terminé ses jours en Égypte, au Levant, au Hidjaz et au Yémen. S'il le visitait en premier, il trouverait une vaste chaîne de transmission. {cite:mujam-awsat-haramayn-1415-v1 p.16} Parmi ses narrateurs figuraient Abu Nu'aym al-Isfahani, Ibn Mandah et Ibn Mardawayh. Parmi ses maîtres qui ont fait le narration de lui figuraient Abu Khalifa al-Jumahi et Ibn 'Uqda. {cite:mujam-awsat-haramayn-1415-v1 p.16} On lui a demandé comment il racontait souvent des histoires, et il a dit qu'il avait dormi chez al-Buwari pendant trente ans. {cite:mujam-awsat-haramayn-1415-v1 p.17}
 
-## Ce qui a été dit de lui
+## Qu'est-ce qu'on dit de lui
 
-Al-Dhahabi cite Ahmad ibn Mansur al-Shirazi, qui lui a écrit trois cent mille hadiths, le qualifiant de digne de confiance, sauf qu'il a pris le nom d'un enseignant égyptien, l'un des deux fils d'al-Barqi ; Il rapporte la mauvaise opinion d'Abou Ali al-Naysaburi à son sujet et qu'Ibn Marduya lui en voulait, et répond que Ibn Marduya a nommé et affaibli un certain nombre de personnes dans son histoire d'Ispahan mais n'a pas affaibli al-Tabarani. {cite:mujam-awsat-haramayn-1415-v1 p.20} {cite:mujam-awsat-haramayn-1415-v1 p.21} Outre les Mu'jams, la biographie énumère ses Tafsir, al-Awa'il, Dala'il al-Nubuwwa, le Musnad d'Aisha, Ma'rifat al-Sahaba et d'autres, pour la plupart des musnads de grands mémoriseurs. {cite:mujam-awsat-haramayn-1415-v1 p.22}
+Al-Dhahabi cita Ahmad ibn Mansur al-Shirazi disant qu'il avait écrit trois cent mille hadiths à son sujet et qu'il était digne de confiance, mais il mentionna à tort un cheikh en Égypte provenant d'Ibn al-Barqi. La déclaration d'Abu Ali al-Nisapuri montre sa mauvaise opinion et qu'Ibn Mardawayh avait quelque chose dans son cœur qui ne s'opposait pas à lui. Il réfuta ensuite cela en disant qu'Ibn Mardawayh avait mentionné un groupe dans l'histoire d'Ispahan, mais qu'ils étaient faibles, et pourtant Al-Tabarani ne les avait pas affaiblis. {cite:mujam-awsat-haramayn-1415-v1 p.20} {cite:mujam-awsat-haramayn-1415-v1 p.21} Ses livres comprennent de nombreuses biographies, à l'exception de dictionnaires tels que Tafsir, Al-Awalim, Dalail al-Nubuwwah, Musnad Aisha, Ma'rifat al-Sahabah, et d'autres, dont la plupart sont Musnad Hafiz et Figures. {cite:mujam-awsat-haramayn-1415-v1 p.22}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte l'identifie comme Sulayman ibn Ahmad ibn Ayyub al-Lakhmi al-Shami Abu al-Qasim al-Tabarani, l'un des grands érudits des hadiths. Il est né en 260 av. J.-C. et était originaire de Tibériade, avec laquelle il est lié. Il voyagea au Hijaz, au Yémen, en Égypte, en Irak, en Perse et dans la péninsule arabique, et mourut à Ispahan. Il possédait trois dictionnaires. {cite:islamenc 108/10295}.
