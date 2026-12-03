@@ -2,27 +2,28 @@
 id: journey/tangier-to-cairo
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/journey/tangier-to-cairo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/journey/tangier-to-cairo.md}
 ---
-## Vue d'ensemble
-L'itinéraire d' [[person/ibn-battuta-muhammad|Ibn]] Battuta du Maghrib au [[place/cairo|Caire]], tel qu'il le décrit au début de son voyage. Il dit être né à [[place/tanja|Tanger]], puis la route commence à [[place/tlemcen|Tlemcen]] {cite:rihla-ibn-battuta-1958 pp.5–19}.
 
-## L'itinéraire
-Il atteignit Tlemcen et rejoignit deux envoyés du roi d'Ifriqiya, et les suivit jusqu'à Miliana {cite:rihla-ibn-battuta-1958 p.5}. Puis il passa par Alger et Bejaia {cite:rihla-ibn-battuta-1958 p.5}, puis par Constantin et Bona {cite:rihla-ibn-battuta-1958 p.6}, puis par Tunis, où il séjourna, observa la fête d'al-Fitr, puis partit à la fin de Dhu al-Qa'da {cite:rihla-ibn-battuta-1958 pp.6–7}.
+## Résumé
+Routes [[person/ibn-battuta-muhammad|Ibn Battuta]] Du Maroc à [[place/cairo|Le Caire]] Il en parla également au début de son voyage. Il est mentionné qu'il est né en [[place/tanja|Tanger]], alors le chemin commence à [[place/tlemcen|Tlemcen]] {cite:rihla-ibn-battuta-1958 pp.5–19}.
 
-Le long de la côte vinrent Sousse et Sfax {cite:rihla-ibn-battuta-1958 p.7}, puis Gabes, où il resta dix jours en raison de la pluie continue {cite:rihla-ibn-battuta-1958 p.8}, puis Tripoli {cite:rihla-ibn-battuta-1958 p.8}. Il la quitta à la fin de Muharram de l'an 726, passant par Musalata, Misrata et les châteaux de Sirte, puis le Qasr de Barsisa et le Qubbat Salam {cite:rihla-ibn-battuta-1958 p.8}, et atteignit Alexandrie au début de la période Jumada al-Ula {cite:rihla-ibn-battuta-1958 p.8}.
+## Ligne
+Il arriva à Tlemcen et rejoignit les Prophetli, roi d'Ifriqiya, qui les suivirent jusqu'à Miliana {cite:rihla-ibn-battuta-1958 p.5}. Puis il passa par Alger et Bejaia {cite:rihla-ibn-battuta-1958 p.5}, Constantine et Bona {cite:rihla-ibn-battuta-1958 p.6}, en Tunisie, où il vécut et assista à l'Aïd al-Fitr et le quitta dans les derniers jours de Dhu al-Qi'dah {cite:rihla-ibn-battuta-1958 pp.6–7}.
 
-D'Alexandrie, il se rendit à Terrouge, puis à Damanhur, puis à Fuwwa {cite:rihla-ibn-battuta-1958 pp.14–15}, puis Damiette {cite:rihla-ibn-battuta-1958 p.17}. Depuis Damiette, il passa par Farskur, Ashmun al-Rumman et Samannud, et depuis Samannud, il remonta le Nil en bateau jusqu'à la ville de Misr {cite:rihla-ibn-battuta-1958 pp.18–19}.
+Sur la côte, Sousse et Sfax se suivent. {cite:rihla-ibn-battuta-1958 p.7}, puis Gabes, et il y resta dix jours pour résister à la pluie {cite:rihla-ibn-battuta-1958 p.8}, puis Tripoli {cite:rihla-ibn-battuta-1958 p.8}. Il la quitta à la fin de Muharram en vingt-sixième année, passant par Msalata, Masrata et les palais de Sirte, puis le palais de Barsaisa et le Dôme de la Paix {cite:rihla-ibn-battuta-1958 p.8}, et arriva à Alexandrie le premier jour de Jumada al-Awwal {cite:rihla-ibn-battuta-1958 p.8}.
 
-## Notes sur la pagination
-Les numéros de page sont les numéros imprimés de l'édition de 1958. La copie numérisée utilisée pour préparer cette page ajoute un numéro de page au numéro de page imprimé dans le fichier.
+Depuis Alexandrie, il marcha vers Troja, puis Damanhur, puis de là vers Fuwa {cite:rihla-ibn-battuta-1958 pp.14–15}, Lalu Damietta {cite:rihla-ibn-battuta-1958 p.17}. Depuis Damiette, il passa par Farskor, Ashmun al-Ruman et Samanud, et de Samanud, il traversa le Nil jusqu'à la ville d'Égypte. {cite:rihla-ibn-battuta-1958 pp.18–19}.
 
-Le texte ne décrit pas la route de Tanger à Tlemcen, et mentionne seulement sa naissance à Tanger {cite:rihla-ibn-battuta-1958 p.5}. C'est pourquoi l'itinéraire sauvegardé commence à Tlemcen.
+## Notes sur la ponctuation
+Le numéro était numéroté dans l'édition de 1958 ; la version scanner augmentait le numéro d'impression d'un au-dessus du numéro de page dans le fichier.
 
-Aucune date grégorienne n'a été fixée. La seule date indiquée par jour et mois est l'arrivée à Alexandrie au début de la Jumada al-Ula. L'année est prise de son départ de Tripoli à la fin de Muharram de l'année 726.
+Le texte ne mentionne pas l'itinéraire de Tanger à Tlemcen, ne mentionne qu'à sa naissance à Tanger {cite:rihla-ibn-battuta-1958 p.5}. Pour cette raison, l'itinéraire préservé part de Tlemcen.
 
-Les villes situées entre Tlemcen et Tripoli (Miliana, Alger, Bejaia, Constantine, Bona, Tunis, Sousse, Sfax et Gabes) n'ont pas encore de dossiers de places, elles ne sont donc pas incluses comme gares distinctes.
+Aucune date grégorienne n'est mentionnée. La seule date déterminée par jour et mois est son arrivée à Alexandrie le premier jour de Jumada al-Awwal, et l'année est tirée de la mention de son départ de Tripoli à la fin de Muharram dans la vingt-sixième année.
+
+Les villes situées entre Tlemcen et Tripoli (Miliana, Alger, Bejaia, Constantine, Bona, Tunis, Sousse, Sfax et Gabes) ne disposent pas encore de fichiers de localisation et ne sont pas listées comme gares indépendantes.
 
 ## Sources
 - {cite:rihla-ibn-battuta-1958}

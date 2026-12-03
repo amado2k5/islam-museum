@@ -2,42 +2,42 @@
 id: practice/aqiqa
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/practice/aqiqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/practice/aqiqa.md}
 ---
 ## Résumé
-« Aqiqa dans la langue s'applique à une pierre précieuse, aux cheveux avec lesquels un enfant naît dans le ventre, et à l'animal abattu pour le nouveau-né lorsque ses cheveux sont rasés ; juridiquement, c'est ce qui est abattu pour le nouveau-né en remerciement à Dieu, avec une intention et des conditions précises. Certains Shafi'is n'aimaient pas le nom 'aqiqa et préféraient l'appeler nasika. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11783}
+En linguistique, « aqiqah » désigne des perles faites de pierres précieuses, les cheveux d'un bébé poussant dans le ventre maternel, et le sacrifice sacrifié pour le bébé lors de son rasage ; en d'autres termes : ce qui brûle un nouveau-né comme signe de gratitude envers Allah selon certaines intentions et conditions. Certains Shafi'is n'aiment pas appeler cela « aqiqah » et préfèrent l'appeler Nasika. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11783}
 
-## Dans la leçon du Cheikh Omar Abdelkafy
-Le cheikh dit que l'aqiqa est réalisée le septième, quatorzième ou vingt-et-unième jour : deux moutons ou béliers pour un garçon et un pour une fille (needs_source: the days and numbers are spoken once in the transcript). {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:07:00}
-Il dit qu'un garçon est tenu en serment par son aqiqa, et que les cheveux sont rasés pour un garçon mais pas pour une fille. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:07:30} {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}
-Il décrit le tahnik, qui est accompli le septième jour en même temps que l'aqiqa. [[practice/tahnik|Tahnik]] {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}
+## Avec le cheikh Omar Abd El Kafi
+Le cheikh mentionna que l'« aqiqah » est célébrée le septième, quatorzième ou vingt-et-unième jour, pour un garçon avec deux moutons ou chèvres, et pour une esclave, un mouton ⁦(needs_source: الأيام والعدد يردان مرة واحدة في التسجيل)⁩. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:07:00}
+Il a dit que le garçon est lié par son 'aqiqah, et que si ses cheveux sont rasé, c'est pour ceux du garçon mais pas pour l'esclave. {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:07:30} {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}
+Ce livre décrit le tahnik accompli le septième jour avec l'aqiqah. [[practice/tahnik|Tahnik]] {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:30}
 
-## Tiré des conférences : raser les cheveux du nouveau-né
-L'orateur mentionne la coutume de raser les cheveux d'un nouveau-né le septième jour, et dit que le rasage s'applique aux cheveux du garçon et non à ceux de la fille (needs_source: partly garbled) {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}.
+## Extrait de l'épisode « Droits » : Raser les cheveux d'un nouveau-né
+Le cheikh a mentionné la coutume de raser les cheveux d'un bébé le septième jour, et a dit que le rasage est pour les garçons, pas pour les filles. ⁦(needs_source: الجملة مشوشة جزئيا)⁩ {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00}.
 
 :::perspectives
-- **Vue sunnite : pas encore source** : pas encore source.
-- **point de vue de l'orateur (Omar Abdelkafy)** : Il affirme que les cheveux du garçon sont rasés et ceux de la fille non, et présente cela comme sa propre croyance {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00} (needs_source: partly garbled).
-- **Avis académique : Pas encore sourceé** : Pas encore source.
-- **autre point de vue : pas encore source** : pas encore source.
+- **Ahl al-Sunnah : Source non mentionnée** : Non attribuée.
+- **point de vue de l'orateur (Omar Abdelkafy)** : Sheikh a déclaré que les cheveux des garçons sont rasés sans cheveux des filles, présentant cela comme ce qu'il pense {cite:assabile-omar-abdelkafy al-hoquq/ep05 00:08:00} ⁦(needs_source: الجملة مشوشة جزئيا)⁩.
+- **Vue académique : pas encore déterminée** : لم يُنسب بعد.
+- **Autre apparition : source non encore déterminée** : لم يُنسب بعد.
 :::
 
 ## Récit de l'Encyclopédie de l'Islam
-L'Encyclopédie de l'Islam (2e éd.), article 'AKIKA (signé Th. W. Juynboll et J. Pedersen), définit l'akika comme le sacrifice le septième jour suivant la naissance d'un enfant. Ce jour-là, il est recommandé de donner un nom à l'enfant, de se raser les cheveux et d'abattre une victime : deux béliers ou deux chèvres pour un garçon, et pour une fille l'un de ces derniers selon les Shafi'is, mais un seul animal pour chaque sexe selon les Malikis. Si le sacrifice a été négligé le septième jour, il peut être effectué plus tard, même par l'enfant lui-même une fois adulte. La plus grande partie de la viande est donnée aux pauvres et aux nécessiteux. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
+L'Encyclopédie islamique (deuxième édition), dans l'article « Aqiqah » écrit par W. J. J. J. Pedersen, définit l'Aqiqah comme un sacrifice le septième jour suivant la naissance d'un enfant. Ce jour-là, il est recommandé de nommer le nouveau-né, de lui raser les cheveux et d'abattre deux moutons ou chèvres pour un garçon et un animal pour une fille selon les Shafi'i, tandis que selon Maliki, c'est un seul sacrifice pour un garçon et une fille. Si l'Aqiqah est manquée le septième jour, elle peut être abattue par la suite, même si le nouveau-né est déjà adulte. La majeure partie de la viande est distribuée aux pauvres et aux personnes dans le besoin. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
 
-Certains érudits plus âgés, parmi lesquels Dawud al-Zahiri, considéraient l''akika comme un devoir ; Abu Hanifa la considérait comme facultative. Les cheveux tonds sont aussi appelés sakika, et la loi recommande de donner des aumônes en argent ou en or d'un poids égal à celui des cheveux. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
+Certains érudits anciens, dont Dawood al-Zahiri, considéraient l'« aqiqah » comme une obligation, tandis qu'Abu Hanifa la recommandait. Raser les cheveux d'un nouveau-né s'appelle « sakika », et selon la loi islamique, il est recommandé de faire de la charité avec de l'argent ou de l'or pesant les mêmes cheveux. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
 
-L''akika dérive de l'ancien paganisme arabe. Le Prophète aurait déclaré : « Lorsqu'on souhaite offrir un sacrifice pour son nouveau-né, il peut le faire. » À l'époque préislamique, la tête de l'enfant était mouillée par le sang de l'animal, et certaines traditions racontent que Mahomet permettait aux musulmans de faire de même ; les juristes considèrent cela comme peu souhaitable, bien que cela soit encore pratiqué, par exemple en Palestine. Doughty observa que l'akika est l'un des sacrifices les plus fréquents dans le désert arabe, et qu'elle n'y est accomplie qu'à la naissance d'un garçon, jamais à celle d'une fille. Des coutumes similaires sont enregistrées en Indonésie. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
+L'origine de l'« Aqiqah » provient de l'Arabie préislamique antique. Le Prophète raconte que quiconque voulait abattre son nouveau-né était autorisé à le faire. À l'époque préislamique, on souillait souvent la tête d'un nouveau-né avec le sang de la victime, et certains récits mentionnent que Muhammad autorisait les musulmans à le faire ; les experts juridiques considèrent cela comme découragé, bien que cela soit encore pratiqué comme en Palestine. Dutti mentionne que l'« Aqiqah » est l'un des sacrifices les plus courants dans le désert arabe, et n'y est accompli qu'à la naissance d'un garçon, et non au moment de la naissance d'une fille. Des coutumes similaires sont également enregistrées en Indonésie. {cite:encyclopaedia-of-islam-2 vol. 1 p. 359}
 
-## Le statut de l'aqiqa dans al-Majmu d'al-Nawawi
+## La décision concernant l'Aqiqah dans son ensemble selon Al-Nawawi
 
-[[person/al-nawawi|Al-Nawawi]] expose dans [[work/al-majmu-sharh-al-muhadhdhab|al-Majmu]] ' les points de vue des érudits sur le sacrifice de naissance :
+Affichage [[person/al-nawawi|nucléaire]] Dans "[[work/al-majmu-sharh-al-muhadhdhab|Total]]» École de pensée savante sur l'Aqiqah :
 
 :::perspectives
-- **Sunnite, Shafi'i et la majorité : recommandé** : ainsi le considéraient Malik, Abu Thawr et la plupart des érudits, et c'est la vision solide et bien connue de l'école d'Ahmad ; il rapporte d'Ibn al-Mundhir que parmi ceux qui la pratiquaient figuraient Ibn Umar, Ibn Abbas, Fatima, fille du Messager de Dieu, A'isha, Burayda al-Aslami, al-Qasim ibn Muhammad, Urwa, Ata', al-Zuhri, Malik, al-Shafi'i, Ahmad et Ishaq, et que la pratique s'est répandue dans la plupart des terres musulmanes. {cite:majmu-irshad-v8 p.434}
-- **Sunnites : ceux qui l'ont tenu obligatoire** : Burayda ibn al-Husayb, al-Hasan al-Basri, Abu al-Zinad, Dawud al-Zahiri, et un rapport d'Ahmad. {cite:majmu-irshad-v8 p.434}
-- **Sunnite, Hanafi : Abu Hanifa, comme al-Nawawi le rapporte** : ni obligatoire ni sunna, et al-Nawawi le décrit comme l'appelant une innovation. Al-Nawawi cite al-Shafi'i : deux hommes ont exagéré l'aqiqa, l'un qui a dit qu'elle est obligatoire et l'autre qui a dit que c'est une innovation. {cite:majmu-irshad-v8 p.434} La vision hanafite n'est pas donnée ici dans les livres hanafites (needs_source).
+- **Ahl al-Sunnah, Shafi'i, et majorité : recommandé** : C'est l'avis de Malik, Abu Thawr et de la majorité des érudits. C'est la célèbre vision authentique de l'école Ahmad ; Ibn al-Mundhir rapporte que parmi ceux qui l'ont vue figuraient Ibn Umar, Ibn Abbas, Fatimah bint Rasul Allah, Aisha, Buraidah al-Aslami, al-Qasim ibn Muhammad, Urwah, Ata, al-Zuhri, Malik, al-Shafi'i, Ahmad et Ishaq, et sa pratique s'est répandue dans tous les pays musulmans. {cite:majmu-irshad-v8 p.434}
+- **Ahl al-Sunnah : Les opinions de ceux qui la rendent obligatoire** : Buraidah ibn al-Husayb, al-Hasan al-Basri, Abu al-Zinad et Dawud al-Zahiri, ainsi que la narration d'Ahmad. {cite:majmu-irshad-v8 p.434}
+- **Ahl al-Sunnah, Hanafi : Abu Hanifa tel que narré par al-Nawawi** : Ce n'est ni obligatoire ni sunnah, et al-Nawawi rapporta de sa part qu'il disait que c'était une innovation. Al-Nawawi cita al-Shafi'i disant : Deux personnes ont fait de l''aqiqah' de façon excessive : l'une a dit que c'était obligatoire, l'autre a dit que c'était une innovation. {cite:majmu-irshad-v8 p.434} Et ici, le proverbe hanafite n'est pas cité dans leur livre (needs_source).
 :::
 
-Quant à sa quantité : pour les Shafi'is et la majorité, deux moutons pour un garçon et une pour une fille ; Ibn Umar sacrifia un mouton pour chacun, comme le soutenait Malik ; al-Hasan et Qatada estimaient qu'il n'y avait pas d'aqiqa pour une fille. {cite:majmu-irshad-v8 p.435} Ils recommandent de ne pas lui casser les os et désapprouvent l'idée de tacher la tête du nouveau-né de son sang, contre al-Hasan et Qatada. {cite:majmu-irshad-v8 p.435}
+Selon son Qadr : L'école Shafi'i et la majorité ont deux moutons pour un garçon et un mouton pour une esclave. Ibn Umar avait l'habitude d'accomplir l''iqiq pour chacun, un mouton pour les moutons, et Malik était d'accord. Al-Hasan et Qatadah ont dit qu'il n'y a pas d''aqiqah pour les esclaves. {cite:majmu-irshad-v8 p.435} Parmi eux, il est conseillé de ne pas leur casser les os, et il est détesté de souiller la tête du bébé avec son sang, contrairement à Al-Hasan et Qatadah. {cite:majmu-irshad-v8 p.435}

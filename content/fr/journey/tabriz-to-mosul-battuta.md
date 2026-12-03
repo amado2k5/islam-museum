@@ -2,35 +2,36 @@
 id: journey/tabriz-to-mosul-battuta
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/journey/tabriz-to-mosul-battuta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/journey/tabriz-to-mosul-battuta.md}
 ---
-## Vue d'ensemble
-La route d'Ibn Battua après son arrivée [[place/tabriz|à Tabriz]] : il retourna à [[place/baghdad|Bagdad]], puis passa par [[place/samarra|Samarra]] et [[place/tikrit|Tikrit]] jusqu'[[place/mosul|à Mossoul]], puis [[place/nasibin|Nasibin]], puis se dirigea vers Diyar Bakr, puis retourna à Mossoul et Bagdad {cite:rihla-ibn-battuta-1958 pp.147–151}.
 
-## L'itinéraire
-Après avoir atteint Tabriz et rencontré le sultan dans son camp, le sultan lui ordonna des provisions et une monture, puis écrivit au gouverneur de Bagdad, qui retourna donc à Bagdad {cite:rihla-ibn-battuta-1958 p.147}. Le temps précédant le départ de la caravane était de plus de deux mois, il partit donc pour Mossoul et Diyar Bakr pour les voir, puis planifia de retourner à Bagdad avant le départ de la caravane {cite:rihla-ibn-battuta-1958 p.147}.
+## Résumé
+Le Chemin d'Ibn Battuta après son arrivée dans [[place/tabriz|Tabriz]]: Retour à [[place/baghdad|Bagdad]], puis est passé [[place/samarra|Samarra]] و [[place/tikrit|Tikrit]] Le [[place/mosul|Mossoul]], alors [[place/nasibin|Destin]], puis à Diyarbakir, puis de retour à Mossoul et Bagdad {cite:rihla-ibn-battuta-1958 pp.147–151}.
 
-Depuis Bagdad, il se dirigea vers le nord le long de la rive du Tigris : une station arrosée par de nombreux villages, puis un grand village après deux jours, puis un lieu près de la forteresse d'al-Ma'shuq, avec Samarra à l'est {cite:rihla-ibn-battuta-1958 p.147}. De là, une étape menait à Tikrit {cite:rihla-ibn-battuta-1958 pp.147–148}.
+## Ligne
+Après être arrivé à Tabriz et avoir rencontré le sultan à proximité, il commanda des provisions et un logement pour lui, puis écrivit une lettre au gouverneur de Bagdad, qui retourna ensuite à Bagdad {cite:rihla-ibn-battuta-1958 p.147}. Le temps précédant le départ de la caravane fut de plus de deux mois, alors il se rendit à Mossoul et Diyarbakir pour les rejoindre, puis retourna à Bagdad avant le départ de la caravane {cite:rihla-ibn-battuta-1958 p.147}.
 
-De Tikrit, deux étapes menaient au village d'al-Maqar, puis à al-Qayyara et aux sources de pierre, puis deux étapes à Mossoul {cite:rihla-ibn-battuta-1958 p.148}. Il décrit Mossoul, sa citadelle, sa banlieue, le sanctuaire de Jirjis et le tertre de Yunus {cite:rihla-ibn-battuta-1958 pp.148–149}.
+Depuis Bagdad, il voyagea vers le nord sur le fleuve Tigre : une maison qui abreuvait de nombreux villages, puis un grand village deux jours plus tard, puis un lieu près de la forteresse Al-Ma'shooq et Samarra à l'est {cite:rihla-ibn-battuta-1958 p.147}. Et de là, la diligence est allée à Tikrit {cite:rihla-ibn-battuta-1958 pp.147–148}.
 
-De Mossoul à 'Ayn al-Rasad, puis al-Muwaylha, puis l'île d'Ibn 'Umar, puis deux étapes jusqu'à Nasibin {cite:rihla-ibn-battuta-1958 p.149}. Il décrit Nasibin, sa rivière et son eau {cite:rihla-ibn-battuta-1958 pp.149–150}.
+De Tikrit, deux étapes jusqu'au village d'Al-Maqar, puis Qayyarah et Uyun Al-Qar, puis deux étapes jusqu'à Mossoul {cite:rihla-ibn-battuta-1958 p.148}. Description de Mossoul, de ses forteresses, de ses périphéries, des vues sur Zarjis et Tel Younis {cite:rihla-ibn-battuta-1958 pp.148–149}.
 
-Après Nasibin, il mentionne Sinjar, Dara et Mardin, où il rencontra le juge et fut accueilli chez lui {cite:rihla-ibn-battuta-1958 pp.150–151}.
+De Mossoul à Ain al-Rasd, puis Al-Muwailiha, puis l'île d'Ibn Omar, puis deux étapes jusqu'à Nisibin {cite:rihla-ibn-battuta-1958 p.149}. Description de Nisibis, de ses rivières et de ses eaux {cite:rihla-ibn-battuta-1958 pp.149–150}.
 
-Depuis Mardin, il fit demi-tour vers Bagdad. Il arriva à Mossoul et trouva la caravane de pèlerins à l'extérieur en direction de Bagdad, puis il atteignit Bagdad {cite:rihla-ibn-battuta-1958 p.151}.
+Après que Nasibiyyin ait mentionné Sinjar, Dara et Mardin, où il a rencontré le juge et les a ajoutés à sa maison {cite:rihla-ibn-battuta-1958 pp.150–151}.
 
-## Notes sur la pagination
-Les numéros de page sont les numéros imprimés de l'édition de 1958. La copie numérisée utilisée pour préparer cette page ajoute un numéro de page au numéro de page imprimé dans le fichier.
+Depuis Mardin, il retourna à Bagdad, arriva à Mossoul, et trouva une caravane de pèlerins à l'extérieur en route vers Bagdad, puis arriva à Bagdad {cite:rihla-ibn-battuta-1958 p.151}.
 
-Le texte ne donne pas de dates quotidiennes pour chaque arrêt, donc aucune date n'a été saisie. Les numéros attachés aux stations ne montrent que l'ordre dans lequel le texte les mentionne.
+## Notes sur la ponctuation
+Le numéro était numéroté en version imprimée dans l'édition de 1958. La version scanner utilisée dans les réglages augmentait le numéro d'impression d'un au-dessus du numéro de page dans le fichier.
 
-## Ce que le texte ne dit pas ici
-- La route de Bagdad à Tabriz (environ dix jours avec le camp du sultan) se trouve à l'extérieur de ce passage et n'est pas incluse ici.
-- La route de retour de Tabriz à Bagdad n'est pas décrite en détail.
-- Sinjar, Dara et Mardin n'ont pas de fichiers de place dans les données, ils ne sont donc pas inclus dans les jambes ni dans les stations.
-- La route de Mardin à Mossoul n'est pas tracée étape par étape, et le trajet de Mossoul à Bagdad n'est pas divisé en étapes.
+Le texte ne mentionne pas les dates quotidiennes pour chaque foyer, donc aucune date n'est incluse. Les numéros des stations indiquent uniquement l'ordre dans lequel les numéros sont mentionnés dans le texte.
+
+## Ce qui n'est pas mentionné dans le texte ici
+- La route de Bagdad à Tabriz (environ dix jours avec le district de Sultan) se trouve en dehors de cette section et n'y entre pas.
+- L'itinéraire retour de Tabriz à Bagdad n'a pas été précisé.
+- Sinjar, Dara et Mardin n'ont pas de fichiers de localisation dans les données/emplacements, donc ils n'ont pas entré dans la section ni la station.
+- L'itinéraire de Mardin à Mossoul n'est pas mentionné par étapes, et le trajet de Mossoul à Bagdad n'est pas séparé.
 
 ## Sources
 - {cite:rihla-ibn-battuta-1958}

@@ -2,19 +2,19 @@
 id: polity/ziyarid-dynasty
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/polity/ziyarid-dynasty.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/polity/ziyarid-dynasty.md}
 ---
-## Vue d'ensemble
-L'État ziyaride de Mardavij ibn Ziyar et de son frère Vashmgir et de leurs fils, des Jil, frères des Daylam. {cite:tarikh-ibn-khaldun-ibar p.1222-1223} Il fut fondé, selon le récit de la source, par [[person/mardavij-ibn-ziyar|Mardavij ibn Ziyar]].
+## Résumé
+Ziyari : L'État de Mardawij ibn Ziyar, de son frère Shamkir et de ses fils, issus de la génération des frères Daylamit. {cite:tarikh-ibn-khaldun-ibar p.1222-1223} Basé sur la vue source [[person/mardavij-ibn-ziyar|Mardawij bin Ziyar]].
 
 ## Origine
-Ils furent commandants du Daylam pour al-Atrush, puis commandants des Alaouides, sur qui ils comptaient pour leur soutien. Lorsque l'État d'al-Atrush disparut à une époque où l'État abbasside était en déclin, ils traversèrent les régions à la recherche du pouvoir, dispersés. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
+Ils faisaient partie des commandants des Daylamites d'Atrush, qui devinrent plus tard des commandants alaouites, qu'ils amenèrent plus tard. Lorsque l'État d'Atrush prit fin et que l'État abbasside échoua, ils marchèrent dans la région à la recherche d'un roi, dispersés. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
 
-## Règle
-Mardavij régna sur Ispahan et al-Ray. Il fit venir son frère Vashmgir depuis le pays de Gilan en 320 H, et compta sur lui pour son soutien. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
+## Roi
+Il régna sur Mardavij à Ispahan et à Rayy. Il envoya des messages de son frère Ishmakir depuis le pays de Kilan en 320 H, ce qui le rendit digne de confiance. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
 
-Après la mort de Mardavij, Vashmgir régna sur le Tabaristan et Jurjan, et disputa al-Ray et Ispahan avec Rukn al-Dawla ibn Buya. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
+Après l'assassinat de Mardavij, le roi Shamkir du Tabaristan et de Jurjan. Rayy et Ispahan entrèrent également en conflit avec Rukn al-Dawla ibn Buyah. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}
 
-## Datation
-Les données situent le début vers 928 ap. J.-C. (environ 316 H), une date approximative. Les données n'incluent pas de date de fin, et une seconde source est nécessaire. {cite:tarikh-ibn-khaldun-ibar}
+## Histoire
+Les données estiment le début jusqu'à environ 928 apr. J.-C. (environ 316 H), et il s'agit d'une estimation. Les données n'incluent pas la date de fin, ce qui nécessite des sources supplémentaires. {cite:tarikh-ibn-khaldun-ibar}

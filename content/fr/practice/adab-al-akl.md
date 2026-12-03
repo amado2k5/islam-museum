@@ -2,20 +2,20 @@
 id: practice/adab-al-akl
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/practice/adab-al-akl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/practice/adab-al-akl.md}
 ---
 ## Résumé
-Le cheikh Omar Abdelkafy décrit l'étiquette de la nourriture, y compris le fait de nommer Dieu au début du repas, et les considère parmi les grandes règles islamiques {cite:assabile-omar-abdelkafy al-hoquq/ep02 00:26:30}.
+Le cheikh Omar Abdul Kafi mentionnait l'étiquette alimentaire, y compris l'expression « Bismillah » lors de l'alimentation, et la considérait comme l'une des grandes étiquettes islamiques. {cite:assabile-omar-abdelkafy al-hoquq/ep02 00:26:30}.
 
-## Nommer Dieu au début du repas
-Le locuteur dit que celui qui mange nomme Dieu lorsqu'il mange (needs_source: partly garbled) {cite:assabile-omar-abdelkafy al-hoquq/ep02 00:26:30}.
+## Nommage lors des repas
+Sheikh mentionna que le mangeur récitait le nom d'Allah le Tout-Puissant en mangeant ⁦(needs_source: الجملة مشوشة جزئيا)⁩ {cite:assabile-omar-abdelkafy al-hoquq/ep02 00:26:30}.
 
-## Autres étiquettes
-L'orateur énumère plusieurs règles de manger, les qualifie de grandes étiquettes islamiques, et dit que certaines d'entre elles apportent une récompense à celui qui les observe ; le détail n'est pas complet dans la transcription (needs_source) {cite:assabile-omar-abdelkafy al-hoquq/ep02 00:27:00}.
+## Autre littérature
+Le cheikh mentionne l'étiquette en matière de nourriture, la décrivant comme une grande étiquette islamique, mentionnant que parmi les règles alimentaires se trouve ce que le mangeur reçoit sans détails complets dans le texte (needs_source) {cite:assabile-omar-abdelkafy al-hoquq/ep02 00:27:00}.
 
-## Pas encore couvert ici
-Les décisions des juristes sur les détails de la consommation et de la consommation ne sont pas données ici, et aucune autre opinion n'est attribuée dans ce texte.
+## Ce qui n'est pas mentionné ici
+Les décisions des experts juridiques concernant les détails concernant l'alimentation et la consommation d'alcool ne sont pas mentionnées ici, ni rattachées à leurs auteurs dans ce texte.
 
-## Extrait du programme al-Munjiyat d'Omar Abdelkafy
-Dans al-Munjiyat, Omar Abdelkafy mentionne, dans les bonnes manières à table, que le Prophète ne mangeait pas le lézard lorsqu'il était offert tandis que Khalid ibn al-Walid le faisait, qu'Anas ibn Malik en vint à aimer la courge parce qu'il voyait le Prophète la chercher dans le plat, prononçant le nom de Dieu sur la nourriture, les jeunes attendant que l'aîné tendent la main, l'hôte ne se surchargeant pas pour les invités, et que le Prophète sirotait de l'eau plutôt que d'en avaler. {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:02:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:03:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:03:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:04:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:04:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:05:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:07:00}
+## Extrait du programme Al-Manjiyat (Omar Abdelkafi)
+Umar Abd al-Kafi mentionna dans « Al-Manjiyat » de l'étiquette alimentaire que le Prophète ne mangeait pas de lézards lorsque Khalid ibn al-Walid venait le voir, et qu'Anas ibn Malik aimait les citrouilles parce qu'il voyait le Prophète les suivre dans la cour, nommer la nourriture, attendre que les jeunes tendent la main, et ne pas faire en sorte que l'hôte décharge ses invités. Le Prophète avait l'habitude de siroter de l'eau avec précaution sans le fatiguer. {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:02:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:03:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:03:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:04:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:04:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:05:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:07:00}

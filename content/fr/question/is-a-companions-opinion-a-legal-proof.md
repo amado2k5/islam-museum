@@ -2,26 +2,26 @@
 id: question/is-a-companions-opinion-a-legal-proof
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/question/is-a-companions-opinion-a-legal-proof.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/question/is-a-companions-opinion-a-legal-proof.md}
 ---
 ## Résumé
-L'une des questions de théorie juridique sur lesquelles [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jawziyya]] écrit longuement dans *[[work/ilam-al-muwaqqiin|I'lam al-Muwaqqi'in]]* est de savoir si l'opinion d'un Compagnon constitue une preuve. Il avance de nombreux arguments selon lesquels suivre les Compagnons est obligatoire, et rapporte l'avis de ceux qui ne considèrent pas cela comme une preuve. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 5} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
+Parmi les questions de principes de jurisprudence, il a exposé [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jawziyyah]] Dans "[[work/ilam-al-muwaqqiin|Informer le Signataire]]» Autorité de la déclaration du Compagnon : Il présente de nombreuses raisons pour l'obligation de suivre les Compagnons, et il relate les opinions de ceux qui ne le considèrent pas comme une preuve. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 5} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
 
-## La position d'Ibn al-Qayyim
-Son vingt-quatrième argument est le rapport de Hudhayfa, narré par al-Tirmidhi, sur le suivi d'Abu Bakr et d'Umar. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 5} Il affirme que l'interprétation du Coran par les Compagnons passe avant toutes les autres dans toutes sortes d'interprétations. Ils connaissaient le mieux la langue des Arabes, dit-il, ont été témoins de la révélation et en connaissaient les circonstances. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 38} Il explique que ceux qui considèrent l'opinion d'un Compagnon comme une preuve ordonnent les preuves comme le Coran, puis la Sunne, puis l'opinion du Compagnon, puis l'analogie. Pour eux, l'opinion d'un Compagnon est plus forte qu'une analogie qui la contredit. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 40}
+## Ucapan Ibn al-Qayyim
+Parmi les notes citées figure le hadith de Hudhayfah, narré par al-Tirmidhi après Abu Bakr et Umar, qu'il considère comme la vingt-quatrième opinion. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 5} Il a souligné que l'opinion des Compagnons dans l'interprétation du Coran est supérieure à celle de tous les autres types d'interprétation, car ils étaient les plus compétents en arabe, avaient été témoins de la révélation et connaissaient les signes de la situation. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 38} Il est mentionné que quiconque considère les déclarations du Compagnon comme faisant autorité organisera les preuves : le Coran, puis la Sunna, ensuite la déclaration du Compagnon, puis l'analogie, et la déclaration du Compagnon est plus forte pour lui que l'analogie qui la contredit. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 40}
 
-## Le successeur
-Il discute de la question de savoir si l'opinion d'un Successeur constitue une preuve lorsqu'aucun Compagnon ni Successeur ne la contredit. Sa réponse est que les Successeurs étaient si largement dispersés qu'on peut difficilement être certain que personne n'y était en désaccord. Il note que certains Hanbali et Shafi'is estimaient qu'une telle opinion devait être suivie, et qu [[person/al-shafii|'al-Shafi'i]] a dit à un endroit qu'il avait une opinion en respect envers [[person/ata-ibn-abi-rabah|Ata]]. La plupart des érudits, ajoute-t-il, distinguent entre Compagnon et Successeur, et deux récits d'[[person/ahmad-ibn-hanbal|Ahmad]] sont rapportés sur l'utilisation de l'interprétation d'un Successeur comme preuve. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 38}
+## Partisans
+Il discuta de la question de savoir si les déclarations du Tabi'i étaient faisant autorité si ni les Compagnons ni les Disciples ne les contredissaient. Il répondit que les Disciples se répandaient si largement qu'il est difficile de croire qu'il n'y ait aucune contradiction. Il mentionna que certains Hanbal et Shafi'i sont censés le suivre, et que [[person/al-shafii|Al-Shafi'i]] Il a dit à un endroit qu'il disait qu'il copiait [[person/ata-ibn-abi-rabah|Tender]], et que la plupart des gens distinguent entre Compagnon et Disciple, et que [[person/ahmad-ibn-hanbal|Ahmed]] Deux récits soutiennent l'interprétation tabi'i. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 38}
 
-## L'autre position, comme il la rapporte
-Ibn al-Qayyim rapporte que ceux qui affirment que l'opinion d'un Compagnon n'est pas une preuve ont deux points de vue lorsqu'elle va à l'encontre de l'analogie. L'une est qu'elle n'est d'autant plus une preuve, puisqu'elle contredit une preuve juridique. L'autre est que, dans ce cas, c'est une preuve, en partant du principe que le Compagnon l'a dit sur la base de quelque chose qu'il a appris du Prophète, de sorte qu'elle ressemble à un rapport *mursal* guidé par celui qui l'a raconté. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
+## D'autres opinions selon ce qu'il leur a dit
+Ibn al-Qayyim raconta que ceux qui affirment que les déclarations des Compagnons ne constituent pas une preuve valable pour eux si l'analogie contredit l'analogie ont deux opinions : il vaut mieux ne pas être une preuve parce qu'elle contredit des preuves valides, ou, dans ce cas, c'est une preuve et est interprétée comme la déclaration des Compagnons comme wafq, devenant ainsi comme un mursal (mursal) sur lequel le mursal agit le mursal. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
 
 :::perspectives
-**Sunnite (Hanbali) : Ibn al-Qayyim dans I'lam al-Muwaqqi'in.** Suivre les Compagnons est obligatoire, et l'avis d'un Compagnon est une preuve qui vient après le Coran, la Sunna et avant l'analogie. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 40}
+**Ahl al-Sunnah (Hanbali) : Ibn al-Qayyim in I'lam al-Muwaqqi'in.** Il est nécessaire de suivre les Compagnons, et les déclarations des Compagnons constituent des preuves qui apparaissent après le Coran et la Sunna ainsi qu'avant les analogies. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39} {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 40}
 
-**L'opinion selon laquelle ce n'est pas une preuve, telle qu'elle l'a rapportée Ibn al-Qayyim.** L'opinion d'un Compagnon n'est pas une preuve en soi ; les défenseurs de cette vision adoptent deux positions lorsqu'elle contredit l'analogie. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
+**L'opinion selon laquelle ce n'est pas une preuve, telle qu'elle l'a racontée Ibn al-Qayyim.** La déclaration des Compagnons n'est pas une preuve en soi, et les partisans de cette vision ont deux opinions opposées par analogie. {cite:ilam-muwaqqiin-ibn-jawzi-v6 p. 39}
 :::
 
-## Non couvert ici
-Les défenseurs de l'idée qu'il ne s'agit pas d'une preuve n'ont pas encore été ajoutés nommément, avec leurs arguments tirés des livres de la théorie juridique. Les arguments antérieurs d'Ibn al-Qayyim, dans le volume précédent, n'ont pas non plus été ajoutés.
+## Ce qui n'est pas mentionné ici
+Ceux qui soutiennent que leurs noms et preuves ne sont pas faisant autorité dans le livre d'Usul, ainsi que le premier aspect présenté par Ibn al-Qayyim dans le volume précédent, n'ont pas été ajoutés.
