@@ -2,14 +2,14 @@
 id: person/baha-al-din-al-ikhmimi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/baha-al-din-al-ikhmimi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/baha-al-din-al-ikhmimi.md}
 ---
-## Genel Bakış
-Abd al-Wahhab ibn Abd al-Rahman ibn Abd al-Wali ibn Abd al-al-Salam, Baha'al-Din al-Akhmimi al-Maraghi, Mısırlı bir Şafii fili alimi ve usul âlimidi; al-Zarkali, doğumunu 700 Hicri yılında, yani 1300 M.S. ve ölümünü 764 Hicri'de, yani 1363 M.S. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183} olarak belirtir.
+## نظرة عامة
+عبد الوهاب بن عبد الرحمن بن عبد الولي بن عبد السلام، المعروف باسم بهاء الدين الإخميمي المراغي، كان فقها وشفيعي مصريا ومنظرا فقهيا. يعلن الزركلي ولادته في عام 700 ه، 1300 م، ووفاته في عام 764 ه، 1363 م {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}.
 
-## Biyografisi
-Kahire'de eğitim gördü, ardından Şam'a yerleşti ve orada veba hastalığından öldü {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}.
+## المسيرة المهنية
+درس في القاهرة، ثم استقر في دمشق وتوفي هناك بسبب الطاعون {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}.
 
 ## Eserleri
-Teoloji üzerine yazdığı "Al-Munqidh min al-Zalal fi al-'Ilm wa al-al-Amal" adlı kitabıyla ünlendi ve Al-Zarkali, Mısır Ulusal Kütüphanesi'nde Fayd Allah No. 1216 {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183} el yazmasının bir kopyasının bulunduğunu belirtti. Al-Zarkali, yazarın kitabında benzersiz bir yol izlediğini ve bilginlerin bunun sadece birkaç bölümünü ele aldığını belirtti {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}.
+اشتهر بكتابه اللاهوتي، المنقيذ من الجلال في العلم والأمال؛ يسجل الزركلي مخطوطة في دار الكتوب المصرية، مصورة من نسخة فيض الله رقم 1216 {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}. يقول الزركلي إن المؤلف اتبع مساره الخاص في الكتاب، وأن العلماء لديهم ملاحظات على بعض النقاط فيه {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 183}.

@@ -2,8 +2,8 @@
 id: person/ammar-ibn-yasir
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/ammar-ibn-yasir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/ammar-ibn-yasir.md}
 ---
 Banu Makhzum'un özgür bırakılmış bir adamı Ammar ibn Yasir; o ve ailesi İslam'ı benimsedi, hepsi işkence gördü ve öldü [[person/yasir-ibn-amir|Babası]] İşkence ve bıçaklama [[person/sumayya-bint-khayyat|Annesi Somaya]] O, İslam'daki ilk kadın şehitti ve Peygamber, işkence görürken onlara cennetin müjdesini verirdi. {cite:mubarakpuri-raheeq}
 
@@ -11,6 +11,9 @@ Göç eden seksen üç kişi arasında kendi sayından şüphe duyuyor [[event/s
 
 ## Ailesinin İşkencesi Üzerine (Al-Raheeq Al-Khatoum, s. 90)
 Putperestler Ammar ve babasını ortadan kaldırırdı [[person/yasir-ibn-amir|Yasra]] ve annesi [[person/sumayya-bint-khayyat|Somaiya]] Al-Abtah'a, kıvılcım ısındığında, deniziyle onları işkence edeceklerdir. Peygamber yanlarından geçip dedi ki: Ey Yasir ailesi, sabırlı olun, çünkü hedefiniz cennettir. Yasir işkence içinde öldü, Ebu Cehl Sumayyah'ın yüzüne mızrakla sapladı ve o da öldü. {cite:mubarakpuri-raheeq p.90}. Ammar'ın cezasını sıcaklık, kaya ve boğulma ile ağır hale getirdiler, ta ki tanrılarını zorla anmayı kabul edene kadar, Allah da ona zorlama ayetini indirdi {cite:mubarakpuri-raheeq p.90}.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onu, Banu Makhzum'un özgür bırakılmış bir kasabası olan Ebu el-Yaqzan el-Ansi el-Makki olarak tanımlar; annesi Sumayyah ise en yaşlı kadın sahabelerden biriydi. Allah davası uğruna ağır işkence gördüğünü, Bedr'e tanıklık ettiğini ve tüm savaşların Allah'ın Resulü ile olduğunu belirtir {cite:islamenc 108/10224}.
 
 ## Tomurcuklar için
 Banu Makhzum'un özgür kasabası Ammar ibn Yasir; o ve ailesi İslam'ı benimsedi ve annesi Sumayyah İslam'daki ilk şehit oldu. Peygamber, sınavları sırasında onlara cennetin müjdesini verirdi.

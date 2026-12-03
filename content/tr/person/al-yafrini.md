@@ -2,8 +2,8 @@
 id: person/al-yafrini
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-yafrini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-yafrini.md}
 ---
 ## Genel Bakış
 Ebu Zekeriye Yahya ibn Ali ibn Sultan el-Yafrini, bir hukukçu, dilbilgicisi ve edebiyatçı olarak, İbn Hubayş'a itiraz etti. 641 Hicri yılında doğdu ve Arapçada üstündü; Doğu'da ise "El-Kawa'id Dağı" olarak anılırdı. {cite:nafh-tib-maqqari p.150-151}

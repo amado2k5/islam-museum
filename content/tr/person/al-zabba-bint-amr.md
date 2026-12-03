@@ -2,8 +2,8 @@
 id: person/al-zabba-bint-amr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-zabba-bint-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-zabba-bint-amr.md}
 ---
 ## Genel Bakış
 El-Zabba, babasından sonra hüküm süren kraliçe Amr ibn Zarb ibn Hasan ibn 'Adina'nın kızıydı. Babasının krallığı, Bizanslılar adına doğu Suriye'den Fırat Nehri'ne kadar uzanıyordu ve evi Hanqa Boğazı ile Qarkısiya'daydı. {cite:muruj-al-dhahab p.409-412}

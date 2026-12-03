@@ -2,8 +2,8 @@
 id: person/al-saih-al-alawi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-saih-al-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/al-saih-al-alawi.md}
 ---
 ## Genel Bakış
 El-Seyh El-Alavi Ebu Bekir Ali bin Muhammed El-Horasani, El-Hasan bin Ali'nin Sufi soyundan gelmiştir. İbn El-Nadim, bu zanaat halkının görüşüne göre kimya sanatının kendisi için başarılı olduğunu söyler. {cite:fihrist-ibn-al-nadim p.506}

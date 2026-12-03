@@ -2,8 +2,8 @@
 id: person/asma-bint-abi-bakr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/asma-bint-abi-bakr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/asma-bint-abi-bakr.md}
 ---
 
 ## Özet
@@ -34,3 +34,6 @@ Peygamber göçü ayarlamak için geldiğinde, sır devredildi ve iki adam üç 
 Hamileyken göç etti ve Quba'ya vardığında doğum yaptı. Peygamber, hurma bebeğine damak diliyle isim verdi ve Abdullah adını verdi; Abdullah ise Medine'de ilk doğan bebeğin annesi olduğunu söyledi. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:11:00} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:12:00} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:13:00} El-Zubeyr fakirdi; başlangıçta sadece bir atı vardı, bu yüzden onu besleyip çürütüyor, tahıllar ise topraklarından şehrin kenarına taşınıyordu. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:13:30} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:14:00} Oğlunu sık sık Aisha'ya öğrenmesi için gönderirdi, bu yüzden ona Aisha um Abdullah denirdi. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:16:00}
 
 İlerleyen yıllarında, el-Hacć Mekke'de İbn el-Zubeyr'i kuşattığında, oğlunun yetmiş üç yaşında ve yüzde yüz kör olduğu, ancak zihninin ve dişlerinin sağlam olduğu belirtilir. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:24:00} Son hadisleri anlatılır: Eğer gerçek için savaşıyorsa, kararlı kalsın. Zırhına dokunduğunda, 'Bu şehit olmak isteyen birinin giysi mi?' diye sordu. O da zırhı çıkardı ve savaşmaya çıktı. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:24:30} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:25:00} Öldürülüp çarmıha gerildiğinde, hacılara söylemekte tereddüt etmedi ve atından inmesini istemedi, bu şövalyenin atından inme zamanı gelip gelmediğini merak etti. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:25:30} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:26:00} {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:27:30} Oğlundan yirmi gün veya daha kısa bir süre sonra öldüğü kaydedilmiştir. {cite:assabile-tareq-al-suwaidan nesaa-khalidat/ep19 00:28:00}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Abdullah'ın annesi olduğu belirtilir; Abdullah, Ebu Bekir el-Siddiq'in kızı, el-Zubeyr bin el-Avvam'ın eşi, Abdullah ibn el-Zubeyr'in annesi ve Aisha'nın kız kardeşidir. 'Dhat al-Nithayn' olarak bilinirdi ve göçmenler arasında vefat eden son kişiydi. Hadisleri rivayet etti, uzun yaşadı ve ilerleyen yıllarında kör oldu. Ölümü 73 yılına tarihlendirilir {cite:islamenc 108/10220}.

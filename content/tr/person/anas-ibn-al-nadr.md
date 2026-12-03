@@ -2,16 +2,15 @@
 id: person/anas-ibn-al-nadr
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/anas-ibn-al-nadr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/anas-ibn-al-nadr.md}
 ---
-
-## Özet
-[[person/anas-ibn-al-nadr|Enas ibn el-Nedr el-Ensari el-Hazraci]], Uhud Savaşı'nın [[event/battle-of-uhud|sarsılmaz savaşçılarından]] biri olup, Müslümanların Peygamber'in {cite:mubarakpuri-raheeq ص262} ölüm haberiyle huzursuz olduğu dönemde tutumuyla tanınan figürlerden biriydi.
+## Genel Bakış
+[[person/anas-ibn-al-nadr|Anas bin Al-Nadir Al-Ansari Al-Khazraji]], sadık savaşçılardan biri [[event/battle-of-uhud|Uhud Muharebesi]] Müslümanların Peygamber'in ölüm haberi nedeniyle kafası karıştığında tutumuyla ün kazandı. {cite:mubarakpuri-raheeq p.262}
 
 ## Uhud'daki görevi
-Bazı Müslümanların morali çöktüğünde ve bazıları Peygamber'in öldürüldüğünü söylediğinde Enas bin el-Nadir yanlarından geçip elleriyle fırlattı ve dedi ki: "Onun ardından hayatla ne yapacaksınız? Allah'ın Resulu gibi kalkın ve ölün" {cite:mubarakpuri-raheeq ص265}.
+Bazı Müslümanların morali çöktüğünde ve bazıları Peygamber'in öldürüldüğünü söyleyince, Enes bin Nadir silahlarını bırakmış olarak yanlarından geçti. Dedi ki: "Onun ardından hayatla ne yapacaksınız? Tanrı'nın Resulu'nun öldüğü gibi kalkın ve ölün." {cite:mubarakpuri-raheeq p.265}
 
 ## Araştırmacılar İçin Notlar
-- Ölüm tarihi ve şehit olduğu yer henüz yerel kaynaklarda okunmamıştır; bu nedenle burada belirtilmemiştir.
-- Rivayet mühürlü nektardan alınmıştır ve el-Buhari'nin hadislerine atıfta bulunur; henüz el-Buhari'nin metninde bunlarla karşılaşmadık.
+- Ölüm tarihi ve şehit olduğu yer henüz yerel kaynaklarda okunmadığı için burada belirtilmemiştir.
+- Rivayet, Buhari'nin hadislerine atıfta bulunan "Mühürlü Çatı"dan alınmıştır; henüz el-Buhari'nin metniyle karşılaştırmadık.

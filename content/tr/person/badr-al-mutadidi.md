@@ -2,11 +2,11 @@
 id: person/badr-al-mutadidi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/badr-al-mutadidi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/person/badr-al-mutadidi.md}
 ---
-## Genel Bakış
-Halife al-Mu'tadid'in özgür bırakılmış adamı ve ordularının lideri Prens Badr al-Mu'tadidi, 289 Hicri yılında, yaklaşık 902 yılında al-Safadi'nin {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58} belirttiği gibi, türev bir dönüşümle öldürülmüştür.
+## نظرة عامة
+قتل الأمير بدر المعتدي، محرر الخليفة المعتدي وقائد جيوشه، في عام 289 ه، حوالي عام 902 ميلادي ⁦(التحول المشتق)⁩، وفقا للصفدي {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}.
 
-## Biyografisi
-El-Safadi, el-Muktafi'nin onu aradığını ve korktuğunu, bu yüzden güvenli bir geçiş gönderdiğini, sonra onu ihanete uğrattığını ve Sabra'yı öldürdüğünü {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58} söyler. Efendisini Şam ve İsfahan'ın valisi olarak atadı, adil ve uslu davrandı {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. El-Safadi, Ebu Nuaym'den onun doğru olduğunu ve çağrıya cevap verdiğini bildirir {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. Ölüm haberini el-Muktafi Billah Ali ibn Ahmed'in biyografisine atıfta bulunur ve el-Bedriyah ile Bab Badr'ın ona atfedildiğini belirtir {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}.
+## الحياة
+يقول الصفدي إن المقتطفي استدعاه، فأصبح خائفا، وأرسل له المقتطفي وعدا بالأمان، ثم خانه وقتل بدم بارد {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. حكم دمشق وإسباهان لصالح سيده، وكان عادلا وحسن السلوك {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. يذكر الصفادي أبو نعم الذي وصفه بأنه رجل صالح استجابت صلواته {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}. يحول رواية قتله إلى مدخل المقتفي بالله علي بن أحمد، ويقول إن البدرية وباب بدر سميت باسمه {cite:wafi-bi-l-wafayat-safadi-dar-ihya-2000 vol. 10 p. 58}.
