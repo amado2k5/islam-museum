@@ -2,8 +2,8 @@
 id: person/ibn-mandah-al-isfahani
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-mandah-al-isfahani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-mandah-al-isfahani.md}
 ---
 ## خلاصہ
 محمد ابن اسحاق ابن محمد بن یحییٰ ابن مندا، ابو عبداللہ حافظ الاصفہانی، ایک ایسے خاندان سے تعلق رکھتے تھے جو حدیث اور حفظ کے لیے مشہور تھے۔ وہ سال 396 ہجری میں صفار کے شہر اصفہان میں وفات پا گئے۔ {cite:muntazam-ibn-al-jawzi j.7 p.233}

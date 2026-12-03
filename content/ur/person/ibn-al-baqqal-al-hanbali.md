@@ -2,8 +2,8 @@
 id: person/ibn-al-baqqal-al-hanbali
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/ibn-al-baqqal-al-hanbali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-al-baqqal-al-hanbali.md}
 ---
 ## خلاصہ
 ابو طالب احمد بن عبداللہ بن سہل، جنہیں ابن الباقیل الحنبلی کے نام سے جانا جاتا ہے — فتویٰ، اندازہ، علم، بلاغت اور زبان کے ماہر تھے؛ انہوں نے ابو عبداللہ بن حمید کے تحت فقہ کی تعلیم حاصل کی، مسجد المنصور میں حلقہ منعقد کیا، اور خلافت کے محل میں مشہور عہدے حاصل کیے۔ {cite:shadharat-dhahab p. 264-265}
