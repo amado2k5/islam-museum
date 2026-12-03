@@ -1,19 +1,15 @@
 ---
-
 id: concept/al-asha
-
 lang: en
-
 source_lang: ar
-
-translators: [ai]
-
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-asha.md}
 ---
 
-## Its definition, cause and those it befalls
+## Definisinya, penyebabnya, dan siapa yang mempengaruhinya
 
-Night blindness is the disabling of sight at night while it sees by day and weakens toward the end of day. Its cause is an abundance of moistures. It befalls the kohl-eyed rather than the blue-eyed, the small-pupilled, and those whose eye holds many colours and streaks, for these point to a scant visual spirit in their constitution; and this complaint may come from a disease in the eye itself or by participation of the stomach and brain, known by their signs {cite:canon-ibn-sina-print-v2 p.206}
+Kebutaan malam adalah gangguan penglihatan di malam hari saat terlihat di siang hari dan melemah pada akhir hari. Penyebabnya adalah kelembapan berlebihan. Penyakit ini menyerang mereka yang memiliki mata biru tua menggantikan biru, mereka yang bermata kecil, dan mereka yang matanya memiliki banyak warna dan garis, karena ini menunjukkan struktur visual yang lemah; keluhan ini bisa berasal dari penyakit pada mata itu sendiri atau dari keterlibatan lambung dan otak, yang dikenal dengan gejalanya {cite:canon-ibn-sina-print-v2 p.206}
 
-## The treatment
+## Pengobatan
 
-If there is abundance, let him be bled and use the known evacuants repeatedly; and among its tried medicines are the persevered compounds described for it ⁦(the names, recipes, and the drawing of what drips from the pierced goat liver and its compounds are not reproduced)⁩ {cite:canon-ibn-sina-print-v2 p.207}
+Jika jumlahnya melimpah, gel yang sudah dikenal harus dibuang darah dan digunakan berulang kali; di antara obat eksperimental adalah senaya-senyawa persisten yang diresepkan untuk itu (nama, resep, dan pengambilan distilasi hati kambing berlubang dan senyawanya tidak diulang). {cite:canon-ibn-sina-print-v2 p.207}

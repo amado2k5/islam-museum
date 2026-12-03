@@ -2,10 +2,11 @@
 id: concept/al-qaml-fi-al-ajfan
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-qaml-fi-al-ajfan.md}
 ---
-## Its matter and whom it afflicts
-The matter of the lice is a putrid moisture nature drives toward the skin, and the predisposing power for its generation an unnatural heat; those most afflicted are people of much food variety, little exercise, unclean and not using the bath {cite:canon-ibn-sina-print-v2 p.193}
+## Yang memengaruhinya adalah zat dan siapa yang memengaruhinya
+Sedangkan kutu adalah kelembapan busuk yang didorong oleh alam ke kulit, dan kemampuan lambung untuk menghasilkan panas abnormal; yang paling terdampak adalah orang yang lebih suka makan berlebihan, tidak aktif, tidak bersih, dan tidak menggunakan kamar mandi {cite:canon-ibn-sina-print-v2 p.193}
 
-## The treatment
-It begins with cleansing the body and the head toward the eye as you know, especially with gargles made of astringent kinds; then washing the eye and sprinkling it with sea salt and sulphurous waters; and the lid edge is smeared with a drug made of astringent drugs ⁦(the drug and gargle names and measures are not carried)⁩ {cite:canon-ibn-sina-print-v2 p.193}
+## Pengobatan
+Dimulai dengan membersihkan tubuh dan kepala menuju mata, seperti yang Anda tahu, terutama dengan berkumur dari jenis astringen; lalu mencuci mata dan menyemprotnya dengan garam laut dan air belerang; dan mengaplikasikan tepi kelopak mata dengan obat yang terbuat dari obat astringen (yang tidak memuat nama atau ukuran obat atau kumur) {cite:canon-ibn-sina-print-v2 p.193}

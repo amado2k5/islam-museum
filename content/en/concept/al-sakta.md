@@ -2,14 +2,15 @@
 id: concept/al-sakta
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-sakta.md}
 ---
 
-## Definition
-Apoplexy disables the organs from sense and motion by an obstruction occurring in the brain's ventricles and in the passages of the sensing and moving pneuma {cite:canon-ibn-sina-print-v2 p.130}
+## Definisi
+Stroke mengganggu fungsi sensorik dan motorik organ akibat penyumbatan pada ventrikel otak serta pada jalur sensorik dan motorik di saluran napas {cite:canon-ibn-sina-print-v2 p.130}
 
-## Its severities
-If the instruments of motion and breathing are disabled with it, or weakened so the breath does not come easily, there is foam and intervals like choking or like snoring — which is harder, showing the impotence of the power that moves the soul's organs; its hardest is when neither breath nor foam nor snoring appears. If the lesion in the breathing is not great and what makes him snore passes into his throat without coming out of the nose, then though more hopeful than the other it is not free of great danger {cite:canon-ibn-sina-print-v2 p.131}
+## Intensitasnya
+Jika alat untuk bergerak dan bernapas dilumpuhkan oleh penggunaannya, atau melemah hingga bernapas tidak bisa keluar dengan mudah, maka ada busa dan interval seperti tersedak atau mendengkur—yang lebih sulit, menandakan kurangnya tenaga yang menggerakkan organ jiwa; hal tersulit adalah ketika tidak ada napas, busa, atau dengkuran. Jika lesi dalam pernapasan tidak besar dan masuk hingga mendengkur ke tenggorokan tanpa keluar dari hidung, meskipun lebih penuh harapan daripada yang lain, maka tidak bebas dari bahaya besar {cite:canon-ibn-sina-print-v2 p.131}
 
-## Hippocrates' saying
-Hippocrates said that when apoplexy is strong its sufferer is not cured, and when it is weak he is not easily cured {cite:canon-ibn-sina-print-v2 p.131}
+## Kata-kata Hippocrates
+Hippocrates mengatakan bahwa ketika stroke kuat, korban tidak dapat disembuhkan, dan ketika lemah, tidak mudah disembuhkan {cite:canon-ibn-sina-print-v2 p.131}

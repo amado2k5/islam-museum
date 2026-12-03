@@ -2,22 +2,23 @@
 id: concept/al-masalah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-masalah.md}
 ---
-## Summary
-Asking people for help (al-masala) means asking others for gifts. Sheikh Omar Abdelkafy presents the Prophet's teaching to the beggar and the needy on this point. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:08:30}
+## Ringkasan
+Masalahnya adalah tentang meminta orang untuk memberi. Sheikh Omar Abdul Kafi menyampaikan ajaran Nabi kepada pengemis dan yang membutuhkan. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:08:30}
 
-## Poverty is not a trade
-He says poverty is not a trade a person follows, and that Islam gives the needy their right to help, not the honour of poverty. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:08:30} {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:09:00}
+## Kemiskinan bukanlah sebuah kerajinan
+Sheikh mengatakan bahwa kemiskinan bukanlah profesi yang bisa dikuasai seseorang, dan Islam memberikan hak kepada orang miskin yang membutuhkan untuk membantu, bukan kehormatan atas kemiskinan. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:08:30} {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:09:00}
 
-## The man with the cup and the mat
-He recounts that a poor man asked the Prophet, who asked what he owned; the man said he had a cup to drink from and a mat, part of which he spread and part of which he wore. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:09:00} The Prophet sold them to whoever would pay more, gave the man two dirhams, and told him to buy food with one and an axe with the other. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:10:00} He was told to cut wood and sell it; he came back after fifteen days with much money. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:10:00}
+## Kisah pria dengan cangkir dan gelas
+Syekh menceritakan bahwa seorang pria miskin bertanya kepada Nabi, yang kemudian menanyakan apa yang dimilikinya. Ia menyebutkan bahwa ia memiliki cangkir untuk minum air dan kain untuk diletakkan serta dipakai beberapa bagian. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:09:00} Kemudian Nabi menjualnya kepada mereka yang menaikkan harga, maka pria itu memberikan dua dirham, dan membeli makanan dengan satu dan dengan yang lain dengan kapak. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:10:00} Ia memerintahkannya untuk mengumpulkan kayu bakar dan menjual kayu bakar, sehingga ia kembali setelah lima belas hari dengan sejumlah besar uang. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:10:00}
 
-## Asking only in real need
-He says asking is lawful only for a person in extreme poverty, under a crushing debt, or facing a painful calamity, and that asking leaves its mark on the face of the one who asked on the Day of Judgement. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:10:30} (needs_source: the three categories are not clear in the automatic transcript.)
+## Masalah ini hanya terselesaikan karena kebutuhan
+Sheikh menyebutkan bahwa masalah ini hanya diperbolehkan bagi seseorang yang sangat miskin, memiliki hutang besar, atau menderita darah yang menyakitkan, dan bahwa masalah itu akan muncul pada Hari Penghakiman sebagai tanda di wajah pemiliknya. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:10:30} ⁦(needs_source: ألفاظ الأصناف الثلاثة غير واضحة في النسخة الآلية.)⁩
 
-## Complaint is made to God
-He warns against complaining to people about one's family, neighbours, the times or poverty, and says complaint is made to God. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:11:00}
+## Mengeluh kepada Tuhan
+Sheikh memperingatkan agar tidak mengeluh tentang keluarga, tetangga, waktu, dan kemiskinan kepada orang lain, dan mengatakan bahwa keluhan harus ditujukan kepada Tuhan. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:11:00}
 
 ## From Omar Abdelkafy's series on the Hikam of Ibn Ata Allah
-Explaining Ibn Ata Allah's maxim that asking from other than God comes from distance from Him, Omar Abdelkafy relates that a group of Companions pledged to the Prophet never to ask people for anything, so that if one of them dropped his whip while riding he would dismount to pick it up rather than ask anyone to hand it to him. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:31:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:32:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:32:30} He tells of a man who fell into a well; a passing caravan thought it a well with water, and he did not call to them for help, keeping to this pledge. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:33:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:34:00} (needs_source: the narrator's name and the name of the man in the well are unclear in the recording.)
+Dalam menjelaskan kebijaksanaan Ibn Ata Allah bahwa mencari sesuatu selain Allah berarti menjauhkan diri dari-Nya, Umar Abd al-Kafi menceritakan bahwa sekelompok Sahabat bersumpah setia kepada Nabi dengan syarat mereka tidak akan meminta apa pun kepada orang lain, sampai salah satu dari mereka menjatuhkan cambuknya saat menunggang unta betinanya, lalu turun untuk mengambilnya dan tidak meminta siapa pun menyerahkannya kepadanya. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:31:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:32:00} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:32:30} Cerita ini diceritakan tentang seorang pria yang jatuh ke dalam sumur dan melewati sebuah kendaraan yang mereka kira adalah sumur air, tetapi dia tidak memanggil mereka untuk memenuhi janji tersebut. {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:33:30} {cite:assabile-omar-abdelkafy sharh-al-hekam-al-ataeya/ep01 00:34:00} ⁦(needs_source: اسم الراوي واسم صاحب البئر غير واضحين في التسجيل.)⁩
