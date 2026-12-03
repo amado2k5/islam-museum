@@ -2,11 +2,11 @@
 id: event/dhimmi-dress-edict-429
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/dhimmi-dress-edict-429.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/dhimmi-dress-edict-429.md}
 ---
 ## Özet
-429 Hicri yılında, Halife [[person/al-qadir-billah|el-Kadir Billah'ın fermanı]], zimmileri, Bağdat'taki Halifelik'te soylular, yargıçlar, şahitler, hukukçular, Hristiyan Katolikleri ve Yahudi Golyat'ın başının huzurunda gördüklerinde gördükleri kıyafetleri değiştirmeye zorladı. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}
+في نهاية رجب عام 429، صدر مرسوم الخليفة [[person/al-qadir-billah|القادر بالله]] صدر النص الذي يلزم المحميين ⁦(الذميين)⁩ بتغيير الزي الخارجي الذي يتعرف عليه بمجرد رؤيتهم. صدر في مقر الكاليفال في بغداد، بحضور النبلاء والقضاة والشهود، والفقهاء، والكاثوليكوس للمسيحيين، ورئيس المنفى ⁦(رأس الجلوت)⁩ اليهود. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}
 
-## Okuma
-Okumada, Doğru Rehberli Halifelerin zimmi halkına hissetme, saklanma, itaatkarlık ve kıyafetlerinde benzersiz olma konusunda sıkı sınırlamalar getirdiği ve ihmal olduğunda grubun Müslümanları giydirdiği belirtildi. İnananlar Komutanı, tüm zimmilere kendilerini ayıran özellikleri sergilemelerini emretmeyi uygun gördü. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}
+## القراءة
+ذكرت القراءة أن الخلفاء الموجهين فرضوا على المحمي حدودا محددة من الخضوع والتواضع والخضوع، والتمييز عن المسلمين في اللباس. وأضافت أنه عندما أصبح هذا الجماعة مهملا لهذه الحدود، اتخذوا صورة المسلمين في لباسهم؛ لذا رأى قائد المؤمنين أنه من المناسب أن يأمر جميع المحميين بإظهار ما يميزهم. {cite:muntazam-ibn-al-jawzi j.8 p.438-439}

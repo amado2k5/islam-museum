@@ -2,17 +2,17 @@
 id: event/founding-of-madinat-musa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/founding-of-madinat-musa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/founding-of-madinat-musa.md}
 ---
-## Özet
-El-Baladhuri, Musa al-Hadi'nin Rayy'ye geldiğinde [[place/qazwin|Kâzvin'e]] geldiğini ve orada Musa şehri olarak bilinen bir şehir inşa edilmesini emrettiğini belirtir. {cite:futuh-buldan-maarif-1407}
+## Genel Bakış
+Al-Baldhuri, Musa al-Hadi'nin Ray'a geldiğinde [[place/qazwin|Qazvin]] Topraklarında Musa Şehri olarak bilinen bir şehir inşa edilmesini emretti. {cite:futuh-buldan-maarif-1407}
 
-## Vakıflar ve Yöneticiler
-Rustambadh adlı bir arazi satın aldı ve şehrin çıkarları için bağışladı. Özgür bırakılan kölesi Amr el-Rumi, ardından Muhammed bin Amr oldu. {cite:futuh-buldan-maarif-1407}
+## Vakıflar ve Hükümdarlar
+Rostamabad adlı bir arazi satın aldı ve şehrin ihtiyaçları için bir bağış yaptı. Ajanı Amr al-Rumi yönetti, ardından Muhammed bin Amr yönetti. {cite:futuh-buldan-maarif-1407}
 
 ## El-Mübarek Şehri
-Türk El-Mübarek, takipçilerinden oluşan bir grup tarafından yerleşilen El-Mübarek şehri adında bir kale inşa etti. {cite:futuh-buldan-maarif-1407}
+Türk El-Mübarek, müvekkilinin yaşadığı Mübarek Şehri adlı bir kale inşa etti. {cite:futuh-buldan-maarif-1407}
 
 ## Burada bahsedilmeyenler
-Veriler inşaat yılını belirtmiyor. Ek bir kaynağa ihtiyaç var. 'Musa Al-Hadi' kimliğiyle katılım ilişkisi belirtildi ve henüz dosya yok.
+Verilerde yapım yılı belirtilmemektedir. Ek bir kaynağa ihtiyaç vardır. Paylaşım ilişkisi, henüz dosyası olmayan "Musa Al-Hadi" tanımlayıcısına bağlıdır.

@@ -2,8 +2,8 @@
 id: event/conquest-of-ayla-566
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/conquest-of-ayla-566.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/conquest-of-ayla-566.md}
 ---
 ## Genel Bakış
 566 Hicri yılında [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] Mısır'dan Frank topraklarına yürüdü ve Aşkelon, Ramla ve Gazze banliyölerine baskınlar düzenleyerek Frank kralını yendi ve savaştı. Daha sonra Mısır'a döndü ve Rabi' al-Thani'nin ilk on günü boyunca Ayla'yı ele geçirdi. {cite:kamil-ibn-al-athir p. 31-32}

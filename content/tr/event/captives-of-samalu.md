@@ -2,18 +2,18 @@
 id: event/captives-of-samalu
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/captives-of-samalu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/captives-of-samalu.md}
 ---
-## Özet
-Al-Baladhuri, [[person/al-mahdi|el-Mehdi'nin 163 Hicri yılında oğlu]] Harun el-Reşid'e [[person/harun-al-rashid|baskın düzenlediğini ve Dhamalu halkını kuşattığını anlatır. {cite:futuh-buldan-maarif-1407 p.234}]]
+## Genel Bakış
+Al-Baldhouri şöyle anlatıyor [[person/al-mahdi|Mehdi]] Oğlunu gönder [[person/harun-al-rashid|Harun el-Reşid]] 163 Hicri Yılındaki seferde Samalo halkını kuşattı. {cite:futuh-buldan-maarif-1407 p.234}
 
-## Güvenlik
-Dhamlu halkı, yaygın olarak Samalu olarak adlandırılır, Qamiler de dahil olmak üzere on hane üyesinin güvenliğini istedi. Al-Rashid onlara cevap verdi ve aralarında ayrılık yapılmamasını şart koştu. Bağdat'taki Bab al-Shamasiyya'da yerleştiler ve yerlerine Samalu adı verildi. {cite:futuh-buldan-maarif-1407 p.234}
+## Güvenli Teslimat
+Samalo halkı, yaygın olarak Samalo olarak adlandırılır, Kumiyalar da dahil olmak üzere on eve güvenli erişim talep etti. Al-Rashid, ayrılmamaları şartıyla kabul etti. Güneş kapısında Bağdat'ta yerleştiler ve yerlerine Samalo adı verildi. {cite:futuh-buldan-maarif-1407 p.234}
 
-Al-Baladhuri'nin aktardığı başka bir anlatımda, hayatlarını yaşatan ve onları orada toplayan el-Mehdi'nin yönetimine indiler. {cite:futuh-buldan-maarif-1407 p.234}
+Al-Baldhouri tarafından sunulan başka bir raporda, Mahdi'nin yönetimine tabi olduğu belirtildi; Mahdi hayatlarını affetti ve orada topladı. {cite:futuh-buldan-maarif-1407 p.234}
 
-## Kalede kimler kaldı
-Al-Baladhuri, el-Reşid'in kalede kalanları çağırmasını emrettiğini ve bu yüzden satıldığını belirtir. El-Reşid'e ve Müslümanlara hakaret eden bir Habeşli, kulelerinden birinde çarmıha gerilmiştir. {cite:futuh-buldan-maarif-1407 p.234}
+## Kalede kalanlar
+Al-Baldhuri, el-Reşid'in kalede kalanları çağırma emri verdiğini ve bu yüzden satıldıklarını söylüyor. Bir Habeşli, el-Raşid ve Müslümanlardan şüphelenerek kulelerden birine ulaştı. {cite:futuh-buldan-maarif-1407 p.234}
 
-Bağdat [[place/baghdad|'a bakınız]].
+Ayrıca bakınız [[place/baghdad|Bağdat]].

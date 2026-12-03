@@ -2,18 +2,18 @@
 id: event/death-of-hisham-ibn-abd-al-malik
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/death-of-hisham-ibn-abd-al-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/death-of-hisham-ibn-abd-al-malik.md}
 ---
-## Özet
-Hisham bin Abdül-Malik, el-Tabari'ye göre, 125 Hicri yılında, Rabi'l-Tani olmadan altı gece öldü. {cite:tabari-tarikh-abu-al-fadl j.7 p.200}
+## نظرة عامة
+توفي هشام بن عبد الملك في عام 125 ه، في الليلة السادسة من ربيع الأخير، حسب الطبري. {cite:tabari-tarikh-abu-al-fadl j.7 p.200}
 
-## Kaynakların bahsettiği bilgiler
-El-Tabari, öldüğü hastalığı anlatır ve yaşamı boyunca farklı anlatımlar sunar. {cite:tabari-tarikh-abu-al-fadl j.7 p.200}
+## ما تقوله المصادر
+يذكر الطبري المرض الذي توفي بسببه، ويذكر روايات مختلفة عن عمره. {cite:tabari-tarikh-abu-al-fadl j.7 p.200}
 
-Al-Suyuti'ye göre, Rabi'al-Akhir'de öldü ve kırk yeminle evine para ile girmedi; ta ki hakkını aldığını ve hak ettiği herkese verdiğini kanıtlayana kadar. Kasnine'de El-Rusafa'yı inşa ettiği belirtilir. {cite:tarikh-khulafa-minhaj-1434 p. 401-402}
+يقول السيوتي إنه توفي في ربيع الآخر، وأنه لم يدخل المال إلى خزينته حتى يقسم أربعون قسما بأن المال قد أخذ من مالكه وأن كل شخص له حق قد منح حقه. ويذكر أنه بنى الرسافة في قنصرين. {cite:tarikh-khulafa-minhaj-1434 p. 401-402}
 
-Neden ve yaşla ilgili ayrıntılar bu sayfada ek kaynaklar gerektirir.
+تفاصيل المرض والعمر تحتاج إلى مصدر إضافي في هذه الصفحة.
 
 ## Halife ibn Khayyat ile
-Halife ibn Khayyat [[person/khalifa-ibn-khayyat|]], Hisham'ın Rabi' al-Thani'de yüz yirmi beş yılında, elli üç yaşında öldüğünü belirtir ve Hatim'e göre bu yılın altmış bir olduğu söylenir. {cite:tarikh-khalifa-umari-1985 p. 356} {cite:tarikh-khalifa-umari-1985 p. 357}
+[[person/khalifa-ibn-khayyat|خليفة بن الخيات]] يقول إن هشام توفي في ربيع الخير عام 125 عن عمر يناهز ثلاثة وخمسين، أو واحد وستين حسب حاتم. {cite:tarikh-khalifa-umari-1985 p. 356} {cite:tarikh-khalifa-umari-1985 p. 357}

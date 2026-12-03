@@ -2,13 +2,13 @@
 id: event/conquest-of-rayy-qumis
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/event/conquest-of-rayy-qumis.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/conquest-of-rayy-qumis.md}
 ---
-## Özet
-El-Baladhuri, Ebu Mikhnaf'tan rivayetle, [[person/umar-ibn-al-khattab|Ömer'in]] Nahavand Savaşı'ndan iki ay sonra Kufa valisi [[person/ammar-ibn-yasir|Ammar ibn Yasir'e]] yazdığı mektupta, [[person/urwa-ibn-zayd-al-khayl|Urva ibn Zayd el-Hayl el-Ta'i'yi]] sekiz bin adamla birlikte [[place/rayy|Rayy ve]] Dastaba'ya göndermesini emrettiğini aktarır. {cite:futuh-buldan-maarif-1407 p.443}
+## Genel Bakış
+Al-Baldhouri, Abu Mikhnaf'ın otoritesine dayanarak şöyle anlatır ki, [[person/umar-ibn-al-khattab|yaş]] Yazıldı [[person/ammar-ibn-yasir|Ammar bin Yaser]], Nahavand Muharebesi'nden iki ay sonra Kufe'deki valisiydi. Ona, göndermesini emretti. [[person/urwa-ibn-zayd-al-khayl|Urwah bin Zayd, Al-Khayal Al-Tai]] Ki [[place/rayy|Görüş]] ve sekiz bin adamla Dastappa. {cite:futuh-buldan-maarif-1407 p.443}
 
 ## Çatışma
-Delamlılar ona karşı toplandılar ve Rayy halkı da onlara destek verdi, böylece onunla savaştılar. Fakat Allah ona onlara karşı zafer verdi ve onları öldürdü. Sonra kardeşi [[person/hanzala-ibn-zayd|Hanzala ibn Zayd'ı]] yerine bırakıp Ammar'a gitti ve ondan Ömer'e müjdeyi iletmek üzere kendisini göndermesini istedi. {cite:futuh-buldan-maarif-1407 p.443}
+Al-Daylam onun için toplandı, görüş sahipleri onları güçlendirdi ve onunla savaştı. Tanrı ona üstünlük verdi ve onları öldürdü. Sonra kardeşini terk etti [[person/hanzala-ibn-zayd|Hanzala bin Zaid]] Ammar'a gidip onu Omar'a gönderip iyi haberi getirmesini istedi. {cite:futuh-buldan-maarif-1407 p.443}
 
-Ömer onu görünce, "Biz Allah'a aitiz ve O'na döneceğiz" dedi. Urve, "Aksine, Allah'a hamdolsun, çünkü O bize zafer verdi" diye karşılık verdi. Bunun üzerine Ömer ona "müjdeci" adını verdi. {cite:futuh-buldan-maarif-1407 p.443}
+Ömer onu görünce şöyle dedi: "Elbette biz Allah'a aitiz ve O'na döneceğiz." Urwa şöyle dedi: "Aksine, Allah'a şükürler olsun, çünkü O bize zafer verdi." Ömer onu "müjdeyi taşıyan" olarak tanımladı. {cite:futuh-buldan-maarif-1407 p.443}

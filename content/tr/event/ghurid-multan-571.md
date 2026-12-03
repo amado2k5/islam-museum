@@ -2,14 +2,14 @@
 id: event/ghurid-multan-571
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/ghurid-multan-571.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/ghurid-multan-571.md}
 ---
-## Özet
-Mu'izzeddin Muhammed bin Sam el-Guri, 571 Hicri / 1175 yılında Hindistan'a ilk seferini yönetti; İsmailileri Multan yönetiminden kovdu, oraya bir Sünni vali atadı ve {cite:encyclopaedia-of-islam-2 vol. 7 p. 461}'in zirvesini açtı.
+## Genel Bakış
+571/1175 yıllarında, ilk Hindistan seferi sırasında, Muizzeddin Muhammed bin Sam, İsmaili yöneticilerin Multan vadisinden sürüldü, eyalete Ortodoks vali atadı ve Oş'u ele geçirdi {cite:encyclopaedia-of-islam-2 vol. 7 p. 461}.
 
-## "Karamatların elinden almak"
-Al-Jawzjani, fethi Multan'ın Karamata'nın elinden kurtarılması olarak tanımlar ve ansiklopedi, İsmaililerin Gazneli Mahmud'un yenilgisini affettiğini belirtir; bu nedenle şehir yaklaşık bir yüzyıl yetmiş yıl boyunca ellerinde kalmıştır, ta ki al-Ghuri {cite:encyclopaedia-of-islam-2 vol. 7 p. 603} gelene kadar.
+## "Karmatislerin elinden alındı"
+Jowzjani, fethi Karmatidlerden Multan'ın ele geçirilmesi olarak tanımlar; ansiklopedi, İsmaililerin Gazni'li Mahmud'un yenilgisinden sonra toparlandığını ve Ghuridlerin gelişinden önce şehri yaklaşık yüz yetmiş yıl boyunca ellerinde tuttuklarını belirtir {cite:encyclopaedia-of-islam-2 vol. 7 p. 603}.
 
-## Tarihteki Konum
-Bu fetihle birlikte Multan, Ghuridlerin yönetimine geçti, ardından Mu'izz al-Din'in 603 Hicri / 1206 yılında suikasta uğramasından sonra kendi kölesi Nasir al-Din Kacaba'nın bir parçası oldu ve böylece kısa ömürlü bir devlet {cite:encyclopaedia-of-islam-2 vol. 7 p. 461} kuruldu.
+## Sonrasında ne oldu
+Bu fetihle birlikte Multan Ghurilerin yönetimine geçti ve 603/1206'da Mu'izz al-Din'in suikasta uğramasından sonra, kısa ömürlü bir devleti yöneten memlük Nasir al-Din Kabele'ye geçti {cite:encyclopaedia-of-islam-2 vol. 7 p. 461}.

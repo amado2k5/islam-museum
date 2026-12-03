@@ -2,8 +2,8 @@
 id: event/conquest-of-tawwaj
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/event/conquest-of-tawwaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/event/conquest-of-tawwaj.md}
 ---
 ## Genel Bakış
 Al-Baldhouri, Omar'ın atandığında [[person/uthman-ibn-abi-al-as|Osman bin Ebi el-As]] Kardeşini Bahreyn ve Umman üzerinden gönderdi [[person/al-hakam-ibn-abi-al-as|El-Hakam bin Abi Al-As]] Abd al-Kais, Al-Ezd, Tamim ve Banu Naciyyah'dan oluşan bir orduyla denizi geçip Pers'e gitti. Abr Kawan adasını ele geçirdi, ardından Banu Naciyye'ye doğru yola çıktı. [[place/tawwaj|Taçlandırma]] Ardeshir Khurra'nın topraklarında. {cite:futuh-buldan-maarif-1407}
