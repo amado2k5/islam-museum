@@ -2,18 +2,18 @@
 id: person/abd-al-majid-i-uthmani
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/abd-al-majid-i-uthmani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/person/abd-al-majid-i-uthmani.md}
 ---
 
-## Ringkasan
-Sultan Abdulmejid I bin [[person/mahmud-ii-uthmani|Mahmud II]], yang menggantikan ayahnya. {cite:dawlat-uthmaniyya-salabi p.548}
+## Ikhtisar
+Sultan Abdulmejid I, putra [[person/mahmud-ii-uthmani|Mahmud II]], yang naik takhta setelah ayahnya. {cite:dawlat-uthmaniyya-salabi p.548}
 
-## Karakteristiknya
-Al-Sallabi menggambarkannya sebagai sosok lemah, sangat cerdas, realistis, dan penuh kasih, serta pelayan yang layak bagi para Sultan dinasti Ottoman. {cite:dawlat-uthmaniyya-salabi p.548}
+## Kepribadian
+Al-Nabi menggambarkannya sebagai tubuh lemah, sangat cerdas, praktis dan penuh kasih, serta salah satu sultan paling dihormati dari Wangsa Osman. {cite:dawlat-uthmaniyya-salabi p.548}
 
-## Reformasi pada masanya
-Al-Sallabi menyebutkan bahwa ia berada di bawah pengaruh menterinya Rashid Pasha, dan bahwa gerakan reformasi selama masa pemerintahannya berpusat pada tiga poin: meminjam dari Barat dalam mengorganisasi tentara serta pemerintahan dan administrasi; orientasi masyarakat terhadap pembentukan sekuler; dan tren menuju sentralisasi kekuasaan di Istanbul dan provinsi-provinsi. {cite:dawlat-uthmaniyya-salabi p.548} Ini adalah penilaian penulis, bukan penilaian museum.
+## Reformasi selama masa pemerintahannya
+Al-Selbi mengatakan bahwa ia berada di bawah pengaruh wazir agungnya, Rashid Pasha, dan bahwa gerakan reformasi di bawah pemerintahannya didasarkan pada tiga poin: meminjam dari Barat dalam mengorganisasi militer, pemerintahan, dan administrasi; mengarahkan masyarakat ke bentuk sekuler; dan bergerak menuju sentralisasi kekuasaan di Istanbul dan provinsi-provinsi. {cite:dawlat-uthmaniyya-salabi p.548} Ini adalah penilaian penulis, bukan penilaian museum.
 
 ## Catatan untuk Peneliti
-- Data tidak mencakup tanggal negara bagian atau kematian; sumber tambahan diperlukan.
+- Data tersebut tidak mencantumkan tanggal pemerintahan atau kematiannya. Sumber tambahan diperlukan.
