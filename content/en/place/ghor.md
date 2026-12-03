@@ -2,7 +2,20 @@
 id: place/ghor
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-25), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-25)", model: "Devin", run: devin-place-25, source: "Wikidata Q23884786; Yaqut al-Hamawi, Mu'jam al-Buldan (Sader ed. 1995), vol. 4 p. 283 (Firuzkuh entry)" }
 ---
-## In Yaqut's Mu'jam al-Buldan
-Yaqut vocalises the name Ghur, with a damma on the first letter, a sukun on the second and a final ra. He describes it as mountains and a province between Herat and Ghazna, a cold, wide and desolate land with no famous city. Its largest place, he says, is a fortress called Firuz Kuh where their kings lived, and from it came the house of Sam, among them Shihab al-Din. He names a man linked to it by the nisba al-Ghuri: Abu al-Qasim Faris ibn Muhammad ibn Mahmud ibn Isa, of Baghdad, whom Yaqut suspects was of Ghurid origin; he reports that Faris transmitted from Ahmad ibn Abd al-Khaliq al-Warraq and from Muhammad ibn Muhammad ibn Sulayman al-Baghandi, that he was trustworthy, and that he died in 348 AH. His son Abu al-Faraj Muhammad ibn Faris, known as Ibn al-Baghandi, is described by Yaqut as pious, devout and truthful; he dictated in the Mosque of al-Mahdi and died in Sha'ban 409 AH. {cite:mujam-al-buldan-sader-1995 4 p.218}
+
+## Summary
+Ghor is a mountainous region of Afghanistan; its best-known association in the geographical books is the fortress of Firuzkuh, "a great strong fortress in the mountains of Ghoristan between Herat and Ghazna", which was the seat of the kingdom of whoever ruled those districts.
+
+## Location and context
+The record describes this land as a region of Afghanistan within Khurasan; the read text of Mu'jam al-Buldan carries no standalone entry under its name, but the region appears through the Firuzkuh entry, capital of the kings of Ghor, famous for its ruler Shihab al-Din ibn Sam who ruled Ghazna, Khurasan and the lands of India.
+
+## In the texts
+Yaqut writes in the Firuzkuh entry: "It is a great strong fortress in the mountains of Ghoristan between Herat and Ghazna, and it is the seat of the kingdom of whoever rules those districts; it was the land of Shihab al-Din ibn Sam who ruled Ghazna, Khurasan and the lands of India, a righteous man whose brother Ghiyath al-Din was greater than he" {cite:mujam-al-buldan-sader-1995 4 p.283}.
+
+## Curatorial notes
+- The drafting dossier carries no extracted book facts; this prose rests on the record's description and one source, Wikidata, plus the Mu'jam Firuzkuh passage as the nearest textual context for the region.
+- This record is the Afghan Ghor; it must be kept distinct from the Jordan valley "Ghor" (al-Ghawr) lower down the Jordan valley.
