@@ -15,6 +15,7 @@ open a new block on top with the new version and today's date.
 
 ## v3.2.0 — 2026-12-03
 ### Added
+- Place packet 22 — 17 places drafted from book dossiers: Kom Sharik, the mound on the Fustat-Alexandria road named for the Arab commander, Leon the capital of Castile four days from Zamora, Madhab the open waste where al-Hadi met al-Da'am under a cloud, Manbasa in the Zanj lands, al-Mansura the Marinid counter-city west of Tlemcen, Maqna whose Jewish people of Banu Habiba made peace with the Prophet for a quarter of their catch, Maskin in the Sawad raided with Qatarrabul, Mount Sal' in Medina where Ka'b ibn Malik heard the crier, Nahr al-Mar'a with its palace and its nameless-in-the-excerpt conqueror, the canals Nahr al-Mubarak, Nahr al-Sila and Nahr Ma'qil of the Sawad and Basra, Namira the caliphs' lodging at Arafat with its cave, Orléans as Arliyansh in the cities of France, Qal'at al-Rum on the Euphrates taken from the Tatar-held Christians' fortress, Qal'at Busr near Majjana by the silver mine, and Qandabil on its mountain between Makran and Sind.
 - Object packet 31 — 19 objects drafted from museum records: an illustrated
     folio of al-Jazari's Elephant Clock, probably Syria or Iraq, dated 715
     AH/1315 CE (Met 57.51.23), a rectangular carved wooden ceiling, Egyptian
