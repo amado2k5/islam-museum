@@ -2,12 +2,17 @@
 id: person/al-barmawi-shams
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-barmawi-shams.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-barmawi-shams.md}
 ---
 ## Shams al-Din al-Barmawi
-Shams al-Din al-Barmawi, savant chaféite né au milieu de dhu al-qi’da 763 H. Il étudia la jurisprudence encore jeune. Taj al-Din ibn al-Gharabil disait de lui qu’il était l’un des grands imams, une mer que l’eau trouble ne pouvait perturber, unique en son temps, et qu’il n’avait jamais vu personne plus habile dans les nombreuses branches du savoir, avec tant d’humilité. Il écrivit un bon commentaire d’al-Bukhari, un ouvrage intitulé « Inshirah al-Muhimmat » et un traité en vers sur les fondements de la jurisprudence, dont il rédigea un commentaire complet d’environ deux volumes. Il écrivit aussi un bon commentaire de la « Lamiyya » d’Ibn Malik et abrégea la biographie du Prophète. L’une des merveilles de son temps fut qu’il vécut un an à La Mecque, puis vint au Caire, où il fut nommé juge en chef des affaires du sultanat, avant d’aller à Jérusalem, où il vécut affaibli par un ulcère. Il y mourut le jeudi 18 jumada et fut enterré dans la tombe d’Umm Allah Ujad, près du cheikh Abd Allah al-Qurashi {cite:shadharat-dhahab p. 197-198}.
+
+Shams al-Din al-Barmawi, érudit shafiʿi, né au milieu de Dhu al-Qaʿda en 763 H. Il étudia la jurisprudence alors qu'il était encore jeune. Taj al-Din ibn al-Gharabil disait de lui qu'il était l'un des grands imams, une mer que l'eau trouble ne pouvait perturber, unique à son époque, et qu'il n'avait jamais vu quelqu'un de plus habile que lui dans les nombreuses branches de l'érudition, ainsi que dans son humilité. Il écrivit un bon commentaire sur al-Boukhari, un abrégé de « al-Muhimmat » et « al-Tawshih », ainsi qu'un traité en vers sur les principes de jurisprudence, dont il rédigea un article complet d'environ deux volumes. Il rédigea également un excellent commentaire sur le « Lamiyya » d'Ibn Malik, et il raccourcit la biographie du Prophète. L'une des merveilles de son époque fut qu'il vécut un an à La Mecque, puis vint au Caire, où il reçut le poste d'al-Salahiyya, puis partit à Jérusalem, où il vécut affaibli par un ulcère. Il y mourut jeudi, vingt-huitième de l'un des deux Jumadas, et fut enterré dans la tombe de Mamila à côté du Shaykh Abu Abd Allah al-Qurashi {cite:shadharat-dhahab p. 197-198}.
+
+## Dans Ibn al-Imad : Shadharat al-Dhahab
+
+Ibn al-Imad liste Shams al-Din Muhammad ibn Abd al-Da'im ibn Isa ibn Faris al-Barmawi, le Shafi'i, parmi les décès de 831 H. {cite:shadharat-dhahab vol. 9 p. 286} Il affirme être né au milieu de Dhu al-Qaïda, en 763 H ; le nom de son père était Faris et al-Barmawi le changea. Il étudia le fiqh lorsqu'il était jeune et écouta les hadiths d'Ibrahim ibn Ishaq al-Amidi et d'Abd al-Rahman ibn Ali al-Qari', entre autres. {cite:shadharat-dhahab vol. 9 p. 286}
+
+Il cite ensuite al-Hafiz Taj al-Din ibn al-Gharabili al-Karaki, qui le qualifie d'un des imams éminents, une mer que les seaux ne peuvent pas bouer, unique à son époque, et affirme n'avoir vu personne avec une maîtrise plus ferme des sciences, aux côtés de l'humilité et de la bonté. {cite:shadharat-dhahab vol. 9 p. 286} Le même passage énumère ses œuvres : un bon commentaire sur Sahih al-Bukhari ; un abrégé d'al-Muhimmat et d'al-Tawshih ; un Alfiyya versifié sur l'usul al-fiqh, sans précédent dans sa conception, avec un commentaire complet d'environ deux volumes, dont il disait que la majeure partie de ce livre était la somme de ce qu'il avait acquis au cours de sa longue vie ; un commentaire sur la Lamiyya d'Ibn Malik de la plus haute qualité ; et un abrégé de la Sira. Il laissa également des gloses utiles, des notes précieuses et des fatwas remarquables. {cite:shadharat-dhahab vol. 9 p. 286}
+
+Parmi les merveilles de son époque, dit le passage, il passa un an à La Mecque, puis vint au Caire, où il arriva pour découvrir que le cheikh Shams ibn Ata al-Harawi, le propre maître du locuteur, était décédé ; il reçut le poste d'al-Salahiyya et vint à Jérusalem, où il resta près d'un an, principalement malade d'un ulcère. {cite:shadharat-dhahab vol. 9 p. 286} {cite:shadharat-dhahab vol. 9 p. 287} Il mourut à Jérusalem le jeudi vingt-huitième de l'un des deux Jumadas et fut enterré dans le tombeau de Mamila, à côté du Shaykh Abu Abd Allah al-Qurashi. {cite:shadharat-dhahab vol. 9 p. 287} Ibn al-Imad ajoute alors qu'il y avait une certaine distance entre lui et Ibn Hajar, et dit : et Dieu sait mieux. {cite:shadharat-dhahab vol. 9 p. 287}

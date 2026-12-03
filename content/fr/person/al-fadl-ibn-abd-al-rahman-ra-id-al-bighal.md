@@ -2,8 +2,8 @@
 id: person/al-fadl-ibn-abd-al-rahman-ra-id-al-bighal
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/al-fadl-ibn-abd-al-rahman-ra-id-al-bighal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-fadl-ibn-abd-al-rahman-ra-id-al-bighal.md}
 ---
 ## Résumé
 Al-Fadl bin Abdul Rahman bin Al-Abbas bin Rabi'ah bin Al-Harith bin Abdul Muttalib fut surnommé le « Cavalier d'âne » en raison de son talent en équitation. {cite:futuh-buldan-maarif-1407}

@@ -2,9 +2,9 @@
 id: person/al-furaya-bint-malik
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-fr-2026-12-01, source: content/en/person/al-furaya-bint-malik.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-furaya-bint-malik.md}
 ---
 
 al-Furay'a bint Malik ibn Sinan al-Khudriyya al-Ansariyya, sœur d'Abu Sa'id al-Khudri ; elle est également appelée al-Fari'a. Elle participa au Serment d'al-Ridwan avec le Prophète et aux quatre livres de Sunan qui lui ont été transmis. L'intitulé indique que sa date de décès est incertaine (? - 2), ce qui n'est pas lu ici comme la date. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17457}

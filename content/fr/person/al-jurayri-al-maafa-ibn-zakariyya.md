@@ -2,11 +2,23 @@
 id: person/al-jurayri-al-maafa-ibn-zakariyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/al-jurayri-al-maafa-ibn-zakariyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-jurayri-al-maafa-ibn-zakariyya.md}
 ---
 ## Vue d'ensemble
 Abu al-Faraj al-Mu'afa ibn Zakariyya ibn Yahya ibn Humayd al-Nahrawani, connu sous le nom d'al-Jurayri et Ibn Tarar, un érudit originaire de Nahrawan. Il écrivit sur la langue et les hadiths. Il naquit en 305 H (917 ap. J.-C.) et mourut en 390 H (1000 ap. J.-C.). {cite:mawsuat-a3lam-ulama-adaba}
 
-## Ce que les sources ne donnent pas ici
-Les données de cette page ne donnent pas les titres de ses livres. Il faut une source supplémentaire.
+## Ce que l'encyclopédie omet
+L'encyclopédie ne donne pas les titres de ses livres ; Ibn al-Imad, ci-dessous, en nomme deux.
+
+## Chez Ibn Khallikan
+Ibn Khallikan le fait entrer en tant que juge Abu al-Faraj al-Mu'afa ibn Zakariyya ibn Yahya ibn Humayd ibn Hammad ibn Dawud, connu sous le nom d'Ibn Tarara al-Jariri al-Nahrawani. {cite:wafayat-ayan vol. 5 p. 221} Il le qualifie de juriste, d'homme de lettres et de poète, érudit dans tous les domaines, qui occupa la fonction de juge à Bagdad, à Bab al-Taq, comme adjoint du juge Ibn Sabr. {cite:wafayat-ayan vol. 5 p. 221} Il cite parmi ceux dont il a raconté Abu al-Qasim al-Baghawi et Abu Bakr ibn Abi Dawud, et affirme qu'il a pris la littérature d'Abu Abd Allah Ibrahim ibn Muhammad ibn Arafa, connu sous le nom de Niftawayh. {cite:wafayat-ayan vol. 5 p. 222} Parmi ceux qui ont raconté de lui, il cite Abu al-Qasim al-Azhari et le juriste shafi'i al-Qadi Abu al-Tayyib al-Tabari. {cite:wafayat-ayan vol. 5 p. 222}
+
+Ibn Khallikan rapporte l'autorité d'Ahmad ibn Umar ibn Ruh que, lors d'un rassemblement de savants chez un chef, il demanda à un garçon d'ouvrir la bibliothèque, de prendre un livre au hasard et de les laisser discuter de la science à laquelle il appartenait ; Ibn Ruh prit cela comme un signe de sa familiarité avec toutes les sciences. {cite:wafayat-ayan vol. 5 p. 222} Il dit qu'Abu Muhammad Abd al-Baqi disait que lorsque le juge Abu al-Faraj était présent, toutes les sciences étaient présentes, et que si un homme laissait un tiers de ses biens aux plus érudits des gens, il devait lui être donné. {cite:wafayat-ayan vol. 5 p. 222} Il ajoute qu'il était digne de confiance et fiable dans son récit et qu'il écrivait de la bonne poésie, et qu'Abu Ishaq al-Shirazi le mentionne avec louange dans son Tabaqat al-Fuqaha. {cite:wafayat-ayan vol. 5 p. 222}
+
+Ibn Khallikan raconte également, d'al-Humaydi, une histoire que al-Humaydi lut de sa main : lors d'un pèlerinage à Mina, il entendit un homme appeler Abu al-Faraj al-Mu'afa ibn Zakariyya al-Nahrawani, répondit, et on lui demanda s'il venait du Nahrawan de l'Est, car l'appelant cherchait le Nahrawan de l'Ouest ; il apprit donc qu'il existe un lieu dans le Maghrib appelé Nahrawan en plus de celui en Irak. {cite:wafayat-ayan vol. 5 p. 223} {cite:wafayat-ayan vol. 5 p. 224}
+
+Il affirme avoir écrit plusieurs ouvrages appréciables sur la littérature et d'autres sujets, et un supplément entre crochets ajoute le livre al-Jalis al-Anis. {cite:wafayat-ayan vol. 5 p. 224} Il indique sa naissance comme jeudi 7 Rajab 303, et affirme qu'elle est également dite 305, et sa mort le lundi 18 Dhu al-Hijja 390, à Nahrawan. {cite:wafayat-ayan vol. 5 p. 224} Il explique que la nisba al-Jariri est destinée à l'imam Muhammad ibn Jarir al-Tabari, car il suivait son école, et note qu'Ibn Jarir était un mujtahid avec une école indépendante et des disciples, dont Abu al-Faraj. {cite:wafayat-ayan vol. 5 p. 224}
+
+## Chez Ibn al-Imad
+Ibn al-Imad le mentionne parmi les morts de 390 H sous le nom d'al-Mu'afa ibn Zakariyya, le juge Abu al-Faraj al-Nahrawani al-Jariri, et dit que la nisba appartient à l'école d'Ibn Jarir al-Tabari car il étudia la jurisprudence sous sa direction ; il était également connu sous le nom d'Ibn Tarara. {cite:shadharat-dhahab vol. 4 p. 483} Il dit avoir beaucoup entendu de la part d'al-Baghawi et de sa génération, avoir rassemblé et conservé, et excellé dans plusieurs sciences. {cite:shadharat-dhahab vol. 4 p. 483} Citant al-Khatib, il affirme qu'il fut parmi les plus érudits de son époque en jurisprudence, grammaire, langue et autres types de littérature, et qu'il occupa le poste de juge à Bab al-Taq. {cite:shadharat-dhahab vol. 4 p. 484} Il cite Ibn Nasir al-Din le qualifiant de hafiz, de grand érudit dans de nombreux domaines et de transmetteur digne de confiance, et cite parmi ses œuvres al-Tafsir al-Kabir et al-Jalis wa-l-Anis. {cite:shadharat-dhahab vol. 4 p. 484} Il dit qu'il est mort à Nahrawan à Dhu al-Hijja à l'âge de quatre-vingt-cinq ans, satisfait et chaste. {cite:shadharat-dhahab vol. 4 p. 484}

@@ -2,17 +2,18 @@
 id: person/al-ansari-al-harawi-abd-allah
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-ansari-al-harawi-abd-allah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-ansari-al-harawi-abd-allah.md}
 ---
-## Présentation
-Abd Allah ibn Muhammad ibn Ali al-Ansari al-Harawi, savant d’Hérat. La source le décrit comme mémorisateur, historien, savant du hadith, soufi et commentateur du Coran, hanbalite faisant remonter sa lignée à Abu Ayyub al-Ansari. Il naquit vers 396 H (1005 ap. J.-C.) et mourut vers 481 H (1088 ap. J.-C.). Ces deux dates reposent sur une seule source et nécessitent une source supplémentaire. {cite:mawsuat-a3lam-ulama-adaba p.649}
+## Vue d'ensemble
+Abd Allah ibn Muhammad ibn Ali al-Ansari al-Harawi, un érudit originaire d'Hérat. La source le décrit comme mémorisateur, historien, érudit des hadiths, commentateur soufi et du Coran, un Hanbali, qui fait remonter sa descendance à Abu Ayyub al-Ansari. Il est né vers 396 H (1005 apr. J.-C.) et est mort vers 481 H (1088 apr. J.-C.). {cite:mawsuat-a3lam-ulama-adaba p.649}
 
-## Le récit de l’Encyclopédie de l’Islam
-La notice de l’Encyclopédie de l’Islam (2e éd.), imprimée sous l’entrée AL-HANBALI, traite du mystique d’Hérat et théologien hanbalite Abd Allah al-Ansari, né à Kuhandiz, la citadelle d’Hérat, le 2 sha’ban 396 H (4 mai 1005). Il étudia le hadith et le tafsir auprès de ses premiers maîtres et se tourna avec enthousiasme vers l’école hanbalite. Il voyagea à Nishapur, Tus et Bistam et, en 423 H/1031, se rendit à Bagdad pour entendre Abu Muhammad al-Khallal ; à son retour, il rencontra Abu al-Hasan al-Kharaqani, qui orienta sa carrière mystique. Il s’établit à Hérat, enseigna et polémiqua contre les théologiens ; menacé de mort cinq fois et exilé trois fois, il mourut dans sa ville natale avec le titre de Shaykh al-Islam le 22 dhu al-hijja 481 H (8 mars 1089). {cite:encyclopaedia-of-islam-2 vol. 1 p. 539}
+## Récit de l'Encyclopédie de l'Islam
+L'entrée de l'Encyclopédie de l'Islam (2e éd.), imprimée sous le titre AL-HANBALI, traite du mystique harat et théologien hanbali 'Abd Allah al-Ansari, né à Kuhandiz, la citadelle de Harat, le 2 Sha'ban 396 (4 mai 1005). Il étudia les hadiths et le tafsir auprès des premiers enseignants et se tourna vers l'école hanbali avec enthousiasme. Il voyagea à Nishapur, Tus et Bistam, et en 423/1031 se rendit à Bagdad pour écouter Abu Muhammad al-Khallal ; à son retour, il rencontra Abu 'l-Hasan al-Kharaqani, qui façonna sa carrière mystique. Il s'installa à Harat, enseigna et polémisa contre les théologiens ; menacé de mort cinq fois et exilé trois fois, il mourut dans son lieu de naissance sous le nom de Shaykh al-Islam le 22 Dhu 'l-Hijja 481 (8 mars 1089). {cite:encyclopaedia-of-islam-2 vol. 1 p. 539}
 
-Ses œuvres comprennent les Munajat, prières en prose rimée et en vers très admirées dans la littérature persane ; les Manazil al-sa’irin, guide spirituel ; les Tabaqat al-sufiyya, qui relient l’œuvre d’al-Sulami aux Nafahat al-uns de Jami et documentent le dialecte d’Hérat ; et le Dhamm al-kalam wa-ahlih, source majeure pour l’histoire de la lutte contre la théologie rationnelle. {cite:encyclopaedia-of-islam-2 vol. 1 p. 539-540}
+Ses œuvres incluent le Munajat, des prières en prose et vers rimés très admirées dans la littérature persane ; le Manazil al-sa'irin, un guide spirituel ; et le Tabaqat al-sufiyya, qui relie l'œuvre d'al-Sulami au Nafahat al-uns de Jami et documente le dialecte du Harat ; et le Dhamm al-kalam wa-ahlih, source principale pour la lutte contre la théologie rationnelle. {cite:encyclopaedia-of-islam-2 vol. 1 p. 539-540}
+
+## Dans al-A'lam et Shadharat al-Dhahab
+Al-Zirikli le fait entrer sous le nom d'Abd Allah ibn Muhammad ibn Ali al-Ansari al-Harawi, Abu Isma'il, indique ses années de 396 à 481 H, de 1006 à 1089 ap. J.-C., et l'appelle le cheikh du Khurasan de son époque, un important Hanbali, descendant d'Abu Ayyub al-Ansari. {cite:al-aalam vol. 4 p. 122} Il affirme qu'il était habile en langue, mémorisateur de hadiths et connaisseur de l'histoire et des généalogies, un homme qui manifesta la Sunna et l'appela, et qu'il fut jugé et blessé ; on rapporte qu'il avait été amené devant l'épée cinq fois et qu'on ne lui avait jamais dit d'abandonner son école, ne lui demandant qu'il gardait le silence sur ceux qui n'étaient pas d'accord, et qu'il répondit qu'il ne garderait pas le silence. {cite:al-aalam vol. 4 p. 122} Parmi ses livres, al-Zirikli mentionne Dhamm al-Kalam wa-Ahlih (en manuscrit), al-Faruq fi al-Sifat, un Arba'in sur l'unité divine, un Arba'in sur la Sunne, Manazil al-Sa'irin (imprimé) et une biographie de l'imam Ahmad ibn Hanbal dans un seul volume. {cite:al-aalam vol. 4 p. 122}
+
+Ibn al-Imad énumère parmi les décès de 481 H, Abu Isma'il al-Ansari, Shaykh al-Islam, Abd Allah ibn Muhammad ibn Ali al-Harawi, l'exemple soufi Hanbali et Hafiz, l'un des luminaires, qui mourut à Dhu al-Hijja à l'âge de quatre-vingts ans et quelques mois. {cite:shadharat-dhahab vol. 5 p. 349} Il dit avoir entendu Abd al-Jabbar al-Jarrahi, Abu Mansur Muhammad ibn Muhammad al-Azdi et bien d'autres, ainsi qu'à Nishapur, Abu Sa'id al-Sayrafi et Ahmad al-Sulayti, les deux disciples d'al-Asamm. {cite:shadharat-dhahab vol. 5 p. 349} Citant al-Ibar, il dit qu'il fut une épine dans les yeux des innovateurs et une épée contre les Jahmiyya, qu'il fut jugé à plusieurs reprises et écrivit plusieurs œuvres, et qu'il fut le shaykh incontesté du Khorasan à son époque. {cite:shadharat-dhahab vol. 5 p. 349}

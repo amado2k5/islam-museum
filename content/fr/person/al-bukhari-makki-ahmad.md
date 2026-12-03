@@ -2,15 +2,11 @@
 id: person/al-bukhari-makki-ahmad
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-bukhari-makki-ahmad.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-bukhari-makki-ahmad.md}
 ---
-## Présentation
-Shihab al-Din Ahmad al-Bukhari par son origine, de La Mecque, hanafite ; né à La Mecque en safar 883 H, il se consacra au savoir, étudiant les Sunan Abi Dawud et al-Shifa’ auprès d’al-Sakhawi, se rendant à plusieurs reprises au Caire et y entendant le hadith d’un groupe comprenant le hafiz al-Daymi et Jalal al-Din al-Suyuti. {cite:shadharat-dhahab p. 689}
+## Vue d'ensemble
+Ibn al-Imad énumère parmi les décès de 948 H, Shihab al-Din Ahmad ibn al-Shams Muhammad ibn al-Qutb Muhammad ibn al-Siraj, d'origine boukharane, un meccanais et un hanafite. {cite:shadharat-dhahab vol. 10 p. 391} Il naquit à La Mecque en Safar en 883 H et se consacra entièrement à l'apprentissage ; il lut le Sunan d'Abu Dawud et al-Shifa avec al-Sakhawi. {cite:shadharat-dhahab vol. 10 p. 391} Il entra à plusieurs reprises au Caire et y entendit des hadiths de la part de plusieurs érudits, parmi lesquels les hafiz al-Daymi (tels qu'imprimés) et al-Jalal al-Suyuti. {cite:shadharat-dhahab vol. 10 p. 391}
 
-## Ses charges
-Il revêtit la kharqa du tasawwuf auprès d’un cheikh et occupa les hautes charges : judicature, imamat et direction des cheikhs ; certains lui accordèrent des licences. Il lut les Six Livres et davantage, et entendit beaucoup de fiqh et de hadith ; il possédait une forte mémoire, une belle prédication et de l’éloquence. Il mourut à Djeddah à midi le samedi 10 rabi’ II, fut transporté à La Mecque et enterré à al-Ma’la. {cite:shadharat-dhahab p. 689}
+## Fonctions et décès
+Il porta la khirqa soufie de l'un des cheikhs, occupa de grandes fonctions telles que le poste de juge, l'imamat et le chaikh, et certains érudits lui délivrèrent une licence. {cite:shadharat-dhahab vol. 10 p. 391} Il lut les Six Livres et d'autres et entendit beaucoup de lois et de hadiths, avec une mémoire forte et une bonne écriture. {cite:shadharat-dhahab vol. 10 p. 391} Il mourut à Djeddah à midi, le samedi 10 de Rabi' II, et fut transporté à La Mecque et enterré à al-Mu'alla. {cite:shadharat-dhahab vol. 10 p. 391}
