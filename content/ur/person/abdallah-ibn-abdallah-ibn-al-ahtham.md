@@ -2,14 +2,14 @@
 id: person/abdallah-ibn-abdallah-ibn-al-ahtham
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abdallah-ibn-abdallah-ibn-al-ahtham.md}
 ---
+## جائزہ
+عبداللہ ابن عبداللہ ابن الاحثم، ابو حجان، تھے [[person/qutayba-ibn-muslim|قطیبہ]] وہ مرف کے نائب تھے جب وہ چھاپوں پر جاتے تھے۔ {cite:futuh-buldan-maarif-1407}
 
-## خلاصہ
-عبداللہ بن عبداللہ بن اہتم، ابوحاقان، جب [[person/qutayba-ibn-muslim|قتیبہ]] غزوے کے لیے نکلتے تو مرو میں ان کے نائب تھے۔ {cite:futuh-buldan-maarif-1407}
+## رپورٹنگ اور چھپنا
+رپورٹ میں کہا گیا ہے کہ انہوں نے [[person/al-hajjaj-ibn-yusuf|زائرین]] قطیبہ کے بارے میں برا کہا؛ الحجاج نے اپنا خط اس کے نام تہہ کیا، برا محسوس کرتے ہوئے، اور شام فرار ہو گیا۔ وہاں اس نے شراب اور کتان کی اشیاء بیچیں، پھر خود کو "ابو تینا" کے روپ میں چھپا لیا، جو ایک تیل کا تاجر تھا، اور اپنی ایک آنکھ پر کپڑا اور روئی رکھ دی۔ {cite:futuh-buldan-maarif-1407}
 
-## چغلی اور روپوشی
-روایت بیان کرتی ہے کہ انھوں نے [[person/al-hajjaj-ibn-yusuf|حجاج]] کو خط لکھ کر قتیبہ کی شکایت کی، تو حجاج نے ان کا خط تہہ کر کے رکھ دیا، اور وہ برائی کو بھانپ کر شام بھاگ گئے۔ وہاں انھوں نے شراب اور کتان کے کپڑے بیچے، پھر «ابوطینہ» زیات کے نام سے بھیس بدل لیا، اور آنکھ پر پٹی اور روئی رکھ لی۔ {cite:futuh-buldan-maarif-1407}
-
-## ولید کی وفات کے بعد
-جب ولید فوت ہوئے تو انھوں نے کھڑے ہو کر سلیمان کو مبارکباد دی، اور حجاج و قتیبہ پر تنقید کی، تو لوگوں نے کہا کہ ابوطینہ زیات سب سے فصیح ہے۔ {cite:futuh-buldan-maarif-1407} یہ روایت ایک ہی ماخذ سے ہے، اس لیے دوسرا ماخذ درکار ہے۔
+## الولید کی وفات کے بعد
+جب الولید کا انتقال ہوا، سلیمان نے تبلیغ روک دی، مبارکباد دی اور الحجاج اور قطیبہ پر حملہ کیا۔ لوگوں نے کہا کہ ابو تینا، تیل کا تاجر، لوگوں میں سب سے زیادہ فصیح تھا۔ {cite:futuh-buldan-maarif-1407} یہ رپورٹ ایک ماخذ سے ہے اور اس کے لیے دوسرا ماخذ درکار ہے۔

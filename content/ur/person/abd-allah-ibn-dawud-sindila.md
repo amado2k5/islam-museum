@@ -2,9 +2,9 @@
 id: person/abd-allah-ibn-dawud-sindila
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/abd-allah-ibn-dawud-sindila.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-allah-ibn-dawud-sindila.md}
 ---
 ## خلاصہ
 عبداللہ ابن داؤد السندیلہ نیک اور معزز عبادت گزاروں میں شامل تھے، اور ان کی دعائیں قبول ہوئیں؛ بہت سے لوگوں نے روایت کی ہے۔ [[person/abu-nuaym-al-asbahani-ahmad|ابو ہاں]] وہ اسے والیم دس میں نوٹس دیتا ہے [[work/hilyat-al-awliya|العولیہ حلیات]]، پرنٹ نمبر 671، سیریل نمبر 672، صفحہ 392 پر۔ {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
