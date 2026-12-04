@@ -2,15 +2,15 @@
 id: concept/iznik-pottery
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/iznik-pottery.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/iznik-pottery.md}
 ---
 ## Résumé
 R. L. Hobson décrit un style nouveau et frappant de décoration en poterie qui s'est développé dans les terres ottomanes vers le milieu du XVIe siècle, marqué par des motifs audacieux de fleurs naturalistes, d'après une céramique turque antérieure dominée par les arabesques et les fleurs stylisées influencées par la porcelaine chinoise. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130}
 
 ## Trois groupes
-- **Groupe I** : un rouge tomate éclatant avec des contours bleus, vert feuille, turquoise et noir, et des fleurs naturalistes où l'on peut reconnaître la rose, l'œillet, la tulipe, la jacinthe et d'autres, aux côtés de cyprès hors échelle et de feuilles plumeuses. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130} Le rouge est fabriqué à partir d'une argile appelée bole arménien et appliquée sous forme d'épais engobillons. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 136} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 137}
+- **Groupe I** : un rouge tomate éclatant avec des contours bleus, vert-feuilles, turquoise et noir, et des fleurs naturalistes où l'on peut reconnaître le rosier, l'œillet, la tulipe, la jacinthe et d'autres, aux côtés de cyprès hors échelle et de feuilles plumeuses. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130} Le rouge est fabriqué à partir d'une argile appelée bole arménienne et appliqué sous forme d'engobe épaisse. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 136} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 137}
 - **Groupe II** : longtemps connu sous le nom de « céramique de Damas », avec du violet manganèse à la place du rouge et un vert sauge ou verdigris. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
 - **Groupe III** : motifs similaires en deux nuances de bleu. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
 

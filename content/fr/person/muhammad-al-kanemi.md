@@ -2,8 +2,8 @@
 id: person/muhammad-al-kanemi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/muhammad-al-kanemi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/muhammad-al-kanemi.md}
 ---
 ## Résumé
 Muhammad al-Amin al-Kanemi (1776 – 8 juin 1837), surnommé Laminu, était un érudit islamique kanembu qui sauva l'empire Kanem–Bornu du jihad peul, en devint le shehu et le souverain de facto, supplantant l'ordre millénaire des Sayfawa tout en conservant ses formes. Il combattit Sokoto avec des armées et des arguments, et la dynastie qu'il fonda gouverna Bornu pendant le reste du siècle. {cite:wikipedia-muhammad-al-kanemi-en}

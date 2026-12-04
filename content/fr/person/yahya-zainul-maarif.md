@@ -2,8 +2,8 @@
 id: person/yahya-zainul-maarif
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/yahya-zainul-maarif.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/yahya-zainul-maarif.md}
 ---
 ## Résumé
 Yahya Zainul Ma'arif Jamzuri, connu sous le nom de Buya Yahya, est un prédicateur et érudit indonésien né à Blitar, Java oriental, le 10 août 1973. Il a été formé dans des écoles dirigées par les Ba'alawi — huit ans au pesantren Darullughah Wadda'wah à Bangil, puis neuf ans d'étude du fiqh à Hadramaut, au Yémen — et a fondé la fondation éducative et de dawah Al-Bahjah ainsi que son pesantren à Cirebon, Java occidental. Il a écrit une série de fiqh pratique ainsi que plusieurs livres de réponses de type fatwa. {cite:wikipedia-yahya-zainul-maarif-id}
