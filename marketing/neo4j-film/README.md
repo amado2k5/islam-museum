@@ -119,6 +119,7 @@ npm run render -- --quality delivery --video-frame-format png -o renders/islam-m
   "AI agents" and "Neo4j" (respelled for the voice), pauses too short after full stops (lengthened). Its second
   listen confirmed those and found two pauses the first repair had put inside a phrase ("Open | code", "step | by
   step"); both were real and came from placing pauses by a recogniser's word times, which `scripts/voice.mjs` no
-  longer does. Gemini's own timestamps drifted by up to five seconds and were not used; positions were measured.
+  longer does. Its third listen found nothing left to fix. Gemini's own timestamps drifted by up to five seconds
+  and were not used; positions were measured. A model's review is not a person's: the founder's ear decides.
 - Not checked: playback on LinkedIn itself, and the film on a phone.
 - No vertical cut and no Arabic cut yet.
