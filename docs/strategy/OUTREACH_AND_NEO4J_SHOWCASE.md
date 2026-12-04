@@ -12,20 +12,26 @@ must be read again on the day a text goes out.
 
 On 3 December 2026, when this file was written, the graph service was built and tested but **not live**:
 `https://api.islam.museum/v1/graph/health` and `https://islam.museum/en/graph/workbench/` answered 404. **State on
-4 December 2026, 20:00 UTC:** the graph service answers in production (released that day, 13:14 UTC), and the
-workbench and the views answer on the live site in Arabic and English; the pages of the other five languages were
-still uploading in the same deploy. Two lines below are ticked with their evidence; the rest are open. No outreach
+4 December 2026, 22:10 UTC:** the graph service answers in production (released that day, 13:14 UTC), and the site
+deploy of that evening (finished 22:07 UTC) published the workbench and the views in all seven languages. Two lines
+below are ticked with their evidence; the rest are open, some with a note of how far they have got. No outreach
 below is sent until every line here is ticked, by the founder or with evidence he can check:
 
 - [ ] Both instance passwords rotated (they appeared in screenshots on 3 December) and the four `NEO4J_*` values set
       in the `uat` and `production` GitHub Environments.
 - [ ] The Worker deployed to UAT, then to production; the site deployed with the workbench page.
+      (4 December 2026: released to production, and the site deployed to production with the workbench and the
+      views. UAT has had no release of the graph API and no sync.)
 - [x] `GET /v1/graph/health` answers 200 on the production address, with the node and relationship counts expected.
       (4 December 2026, 20:04 UTC: status ok, 93,517 nodes and 130,565 relationships, graph commit `84d77a90f5b`,
       synced 3 December. The production database has not been synced since; a sync will raise both counts.)
 - [ ] The five benchmark requests timed at the edge, cached and uncached, and written into the runbook with the date.
 - [ ] The keep-alive seen to run for seven days (the `Heartbeat` time in `/health` moves every day).
 - [ ] The workbench and the views opened in all seven languages on the live site, on a phone and on a desktop.
+      (4 December 2026, by script: the workbench, the five views, the views' index and the tools page in each of
+      the seven languages, at a desktop size and at an emulated phone's size; 112 page loads, none with a console
+      error, a failed request to the service or sideways overflow. Left open: no person has opened them and no real
+      phone was used.)
 - [ ] The views' strings translated into Urdu, French, Spanish, Turkish and Indonesian (they show English until then),
       or the texts below say "in Arabic and English" for the views.
 - [x] The film re-captured from the live site (section 6), or its end card left saying it was recorded from a local
