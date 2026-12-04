@@ -2,10 +2,23 @@
 id: place/tinbagh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-46), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-46)", model: "Devin", run: devin-place-46, source: "al-Idrisi, Nuzhat al-Mushtaq (Cairo 2002 ed.), scan pp. 510-511" }
 ---
-## Overview
-Tinbagh is the chief city of the Taghazghaz, a group of Turks. Al-Idrisi also calls it the city of the Khaqan, and says that the ruler of the Taghazghaz, the Khaqan, lived there. {cite:nuzhat-al-mushtaq-2002 p. 510}
-It was a great city with a strong wall, on a large river flowing eastward, and al-Idrisi says it had twelve gates of iron. {cite:nuzhat-al-mushtaq-2002 p. 511}
-He describes its people as zanadiqa, and separately notes that among the Taghazghaz Turks there was a group of Magians who worshipped fire. These are his descriptions, reported as his; the museum does not adopt them. {cite:nuzhat-al-mushtaq-2002 p. 511}
-From Tinbagh it is two months' journey to the upper Barsakhan, in the land bordering Farghana. Bakhwan, a city of the same region with a local ruler who was one of the Khaqan's men, lies twelve days away, between west and north. {cite:nuzhat-al-mushtaq-2002 p. 511}
+
+## Summary
+Of the lands of Khāqān al-Taghzaghaz is the city of Khāqān, also called Tuntabagh; it is the seat of the Taghzaghaz Khāqān kings, a great walled city on a great river, whose people al-Idrisi calls heretics, some of the Taghzaghaz Turks being Magians who worship fire.
+
+## Setting and context
+Tuntabagh appears in Nuzhat al-Mushtaq in the reports on the lands of Khāqān al-Taghzaghaz in the east; the place record gives approximate coordinates in Turkestan.
+
+## In the texts
+Al-Idrisi writes: "and of the lands of Khāqān al-Taghzaghaz is the city of Khāqān, also called Tuntabagh, and the cities of Māsha and Jarmaq and 5 Bākhwān." {cite:nuzhat-al-mushtaq-2002 scan p. 510}.
+And elsewhere he describes it: "and its great capital called Tantīgh has twelve iron gates and its people are heretics; and of the Taghzaghaz Turks are a people of Magians who worship fire; and the king of the Taghzaghaz Khāqāns resides in the city of Tuntabagh, a great city with a secure wall" {cite:nuzhat-al-mushtaq-2002 scan p. 511}.
+
+## Curatorial notes
+- The text spells the city "Tuntabagh" and "Tantīgh" while the record labels it "Tinbagh"; the dossier note records the variant and the quotations keep the text's spellings.
+- The scan carries "annā ʿashar" for twelve, a stray figure "5" in the list of cities, and the corrupted "khāqāt"; all preserved verbatim.
+- The descriptions "heretics" and "Magians who worship fire" are al-Idrisi's own attributed words, not the museum's judgement.
+- The coordinates are approximate; the Turkestan identification is a geocoding assignment.
