@@ -2,15 +2,12 @@
 id: building/suleyman-memorial-tomb-szigetvar
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-15
-  source: content/en/building/suleyman-memorial-tomb-szigetvar.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/building/suleyman-memorial-tomb-szigetvar.md}
 ---
-## Vue d’ensemble
-Soliman mourut sous tente à son treizième et dernier siège, Szigetvár, le 8 septembre 1566, veille de la chute. Mort cachée pour maintenir l’armée ; entrailles embaumées enterrées au camp, tombe commémorative après conquête, salle de prière, couvents, casernes, enceinte de bois et fossé d’eau. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155} {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155}
+## Vue d'ensemble
+Le sultan Soliman le Magnifique mourut dans sa tente lors de sa treizième et dernière campagne, le siège de Segetoir, un jour avant la prise de la forteresse, le 8 septembre 1566. Sa mort fut gardée pour préserver la cohésion de l'armée, et ses entrailles furent momifiées et enterrées sur le site de sa tente. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155} Après la prise de la forteresse, un mausolée commémoratif fut construit où furent enterrés les restes. À côté se trouve une mosquée, entourée de tekkiyas et de casernes, puis entourée d'un mur en bois et d'un fossé d'eau, devenant une forteresse. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155}
 
-## Histoire
-Après 1683, les Autrichiens prirent le site, firent un temps église de la mosquée puis tout démolirent ; oubli trois siècles. Accord TİKA–Szigetvár en 2012 ; fouilles turco-hongroises de Vineyard Hill en 2015–2017, fondations de mosquée, tombe et couvent, objets de pierre, métal et céramique. Musée prévu. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155} {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155}
+## Son histoire
+Après 1683, les Autrichiens occupèrent le sanctuaire, transformèrent la mosquée en église pendant un certain temps, puis la démolirent complètement, laissant son emplacement oublié pendant trois siècles. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155} En 2012, l'Agence turque de coopération et de coordination (TIKA) et la municipalité de Segutwar ont signé un accord pour déterminer son emplacement. Des fouilles menées par des équipes turques et hongroises sur Tell al-Krum entre 2015 et 2017 ont révélé les fondations d'une mosquée, d'un mausolée, d'un tekkiyeh, ainsi que de nombreuses pièces ottomanes en pierre, métal et céramique, et un musée est prévu pour les exposer. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155}
