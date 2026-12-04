@@ -2,11 +2,21 @@
 id: place/oujda
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/oujda.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/place/oujda.md}
 ---
-## Ringkasan
-Oujda adalah situs yang terdaftar oleh Institut Arkeologi Jerman sebagai tempat berpenghuni, di dalam Maroko. {cite:idai-gazetteer 2765527}
 
-## Dalam katalog Institut Arkeologi Jerman
-Katalog Institut Arkeologi Jerman mencatat situs ini dengan nomor 2765527 sebagai 'Oujda,' mengklasifikasikannya sebagai situs berpenghuni, dan asal-usulnya dalam urutan ini adalah Maroko. Nama-namanya meliputi 'Wadżda,' 'Ucda,' 'Oujda,' dan mengaitkannya dengan nomor 2540483 di Geumes. {cite:idai-gazetteer 2765527}
+## Kesimpulan
+Oujda adalah sebuah kota di ujung barat Maroko di perbatasan dengan Aljazair; koordinatnya berasal dari Wikidata dan kamus (DAI).
+
+## Lokasi dan latar
+Museum mencatat Jeddah sebagai kota kuno Maroko di perbatasan barat; survei tersebut tidak menemukan namanya dalam buku tinta yang diperiksa, karena sumber yang dapat dipercaya adalah Wikidata dan Kamus Institut Arkeologi Jerman.
+
+## Dalam teks-teks
+Tidak ada teks tercatat dalam berkas terlampir dari buku tinta yang diperiksa; entri Oujda dalam kamus negara, dan perjalanan yang hilang adalah Jeddah di pesisir Laut Merah di Hejaz, bukan Oujda, Maroko. {cite:wikidata Q193802} {cite:idai-gazetteer}.
+
+## Catatan untuk Penyidik
+- Berkas rancangan tidak memuat fakta yang diambil dari buku; teks di sini didasarkan pada deskripsi catatan dan penerbit terdaftarnya.
+- Al-Mas'ah memeriksa bentuk Wajdah dan Ojdah dalam Mu'jam al-Buldan dan Nuzhat al-Mushtaq dan menemukan Jeddah al-Hijaziyah saja; sehingga tidak ada kebingungan antara kedua nama tersebut.
+- Daftarkan koordinat dari entri Wikidata dan titik representatif; Koordinat Kamus (DAI) yang tercatat dalam log untuk ditinjau.
