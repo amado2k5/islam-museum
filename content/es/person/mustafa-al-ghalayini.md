@@ -2,8 +2,8 @@
 id: person/mustafa-al-ghalayini
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mustafa-al-ghalayini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mustafa-al-ghalayini.md}
 ---
 ## Visión general
 Mustafa ibn Muhammad Salim al-Ghalayini fue poeta y uno de los predicadores literarios, miembro de la Academia Árabe de Damasco, nacido y fallecido en Beirut en 1364 H (1944 d.C.). Estudió allí y en Egipto, y en 1320 H se convirtió en discípulo del Shaykh Muhammad 'Abduh. {cite:al-aalam v.7 p.244}

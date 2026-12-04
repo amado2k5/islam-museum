@@ -2,11 +2,11 @@
 id: person/muslim-ibn-ibrahim
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/muslim-ibn-ibrahim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muslim-ibn-ibrahim.md}
 ---
-## En resumen
-musulmán b. Ibrahim, el memorizador y maestro de musnad Abu Umar al-Azdi al-Farahidi, cliente de Basora; escuchó un solo hadiz de Ibn Awn y escuchó de Qurra b. Khalid, Hisham al-Dastuwa'i, Aban b. Yazid, Wahb, Shu'ba, Malik y Mughira, mientras que Abd al-Dari, Abu Muslim al-Kajji, al-Bukhari, Abu Dawud, Abu Khalifa al-Jumahi y los anfitriones también narraron de él. {cite:tazkirat-al-huffaz j.1 p.360-361}
+## Resumen
+Muslim ibn Ibrahim, el masculino y maestro de al-Nasd, Abu Umar al-Azdi al-Farhidi, un agente de Basora; escuchó un hadiz de Ibn Awn y escuchó de las aldeas de Ibn Khalid, Hisham al-Dastou'i, Aban ibn Yazid, Wahb, Shu'bah, Malik y Mughri, mientras que Abd al-Durri narraba desde Abu Muslim al-Kaji, al-Bukhari, Abu Dawood, Abu Khalifah al-Jumahi y ejércitos además de él. {cite:tazkirat-al-huffaz j.1 p.360-361}
 
-## Su memoria
-Ibn Ma'in lo llamó "confiable, digno de confianza", Abu Isma'il al-Tirmidhi le oyó decir "Escribí de cien shaykhs sin cruzar el puente", y preservó los hadices de Qurra b. Khalid, Hisham al-Dastuwa'i y Aban b. Yazid. Murió en Safar del año 222 de la Hégira. {cite:tazkirat-al-huffaz j.1 p.360-361}
+## Memoria
+Ibn Ma'in lo describió como «digno de confianza y digno de confianza», y Abu Isma'il al-Tirmidhi le oyó decir: «Escribí desde cien jeques sin cruzar el puente». Memorizó los hadices del Corán de Ibn Khalid, Hisham al-Dastou'i y Aban ibn Yazid (AH). Murió en Safar en el año 222 H. {cite:tazkirat-al-huffaz j.1 p.360-361}

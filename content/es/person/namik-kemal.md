@@ -2,8 +2,8 @@
 id: person/namik-kemal
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/namik-kemal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/namik-kemal.md}
 ---
 ## Resumen
 Namık Kemal (21 de diciembre de 1840 – 2 de diciembre de 1888) fue un escritor, poeta, periodista e intelectual otomano, una figura destacada de los Jóvenes Otomanos que impulsaron la reforma gubernamental a finales del periodo Tanzimat, y la voz más influyente de las ideas de patria y libertad en la literatura turca moderna. {cite:wikipedia-namik-kemal-en}
@@ -20,7 +20,7 @@ La naturaleza política de sus escritos le obligó a abandonar la Oficina de Tra
 
 Se unió a los Jóvenes Otomanos en 1862 y escribió continuamente sobre reformas políticas, administrativas, sociales y de política exterior. En París, en 1868, dirigió el periódico Hürriyet (Libertad), un espacio popular para las posturas antisultanato y proparlamentarias de los Jóvenes Otomanos. {cite:wikipedia-namik-kemal-en}
 
-Permitido regresar a Constantinopla alrededor de 1870, escribió para varios periódicos y publicó el suyo, İbret (Admonición). En este periodo escribió su obra más significativa, la obra Vatan Yahut Silistre, la historia de un soldado otomano movido por lealtad a su nación —no a su religión ni a su sultán— para defender Silistra contra los rusos en la Guerra de Crimea. {cite:wikipedia-namik-kemal-en}
+Permitido regresar a Constantinopla hacia 1870, escribió para varios periódicos y publicó el suyo, İbret (Admonición). En este periodo escribió su obra más significativa, la obra Vatan Yahut Silistre, la historia de un soldado otomano impulsado por lealtad a su nación —no a su religión ni a su sultán— para defender Silistra contra los rusos en la Guerra de Crimea. {cite:wikipedia-namik-kemal-en}
 
 El impacto nacionalista de la obra fue tan profundo que İbret fue clausurado y Kemal fue exiliado por segunda vez, a Chipre, donde pasó tres años (1873–1876) en el edificio aún conocido como la Mazmorra Namık Kemal en Famagusta. {cite:wikipedia-namik-kemal-en}
 

@@ -2,8 +2,8 @@
 id: person/murad-ebrahim
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/murad-ebrahim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/murad-ebrahim.md}
 ---
 ## Resumen
 Murad Ebrahim (nacido en 1949), nacido Ahod Balawag Ebrahim, es un político moro y antiguo comandante guerrillero. Se incorporó a la clandestinidad moro en 1968, adoptó "Murad" como seudónimo de guerra y ascendió en el Frente de Liberación Nacional Moro y luego en el Frente de Liberación Islámica Moro (MILF), que preside desde 2003. Tras la Ley Orgánica Bangsamoro de 2018, ejerció como primer ministro jefe interino de la Región Autónoma Bangsamoro en el Mindanao musulmán, desde 2019 hasta 2025. {cite:wikipedia-murad-ebrahim-en} {cite:wikidata-murad-ebrahim}
