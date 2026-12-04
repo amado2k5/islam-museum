@@ -2,8 +2,14 @@
 id: person/al-karukhi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-karukhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/person/al-karukhi.md}
 ---
 ## Özet
-Ebu el-Feth el-Kerukhi Abd al-Malik ibn Abdullah al-Haravi, Herat yakınlarındaki bir kasabanın Karukh'undan, doğru adam, Tirmidi Camii'nin rivayetçisinden adını almıştır; camide kopyalar yazan ve onu bağışlayan dindar ve güvenilir bir adamdı. El yazmaları aracılığıyla yaşadı ve Bağdat ile Mekke'de konuştu; seksen altı yıl yaşadı ve 548 Hicri yılında Zhu'lhicce'de öldü. {cite:shadharat-dhahab p. 628}
+Ebu el-Feth el-Karukhi, Abd al-Malik ibn Abdullah ibn Abi Sahl al-Harawi, doğru adam, 'Jami' al-Tirmidhi'nin anlatıcısıdır. Onun atfedilmesi Herat yakınlarındaki bir kasaba olan Karukh'a aittir. İbn al-İmad, onu 548 Hicri yılında ölen biri olarak anmıştır. {cite:shadharat-dhahab vol. 6 p. 244}
+
+## Romanı ve hayatı
+Dindar ve güvenilirdi, camide bir kopya yazdı ve ona bağışladı, el yazmalarıyla geçindi ve Bağdat ile Mekke'de konuşmalar yaptı. {cite:shadharat-dhahab vol. 6 p. 244}
+
+## Ölümü
+Seksen altı yıl yaşadı ve Dhu al-Hijjah'da öldü. {cite:shadharat-dhahab vol. 6 p. 244}
