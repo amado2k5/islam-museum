@@ -2,11 +2,11 @@
 id: place/velez-malaga
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/velez-malaga.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/velez-malaga.md}
 ---
 ## Visión general
-Vélez-Málaga, o Balash Malaqa, es una de las ciudades al este de [[place/malaga|Málaga]]. Se sumó a la llamada del sultán cautivo Abu Abd Allah, y en ella se proclamó la paz. {cite:nafh-tib-maqqari p.520}
+Vélez-Málaga, o Balash Malaqa, es una de las ciudades situadas al este de [[place/malaga|Málaga]]. Respondió al llamado del sultán cautivo Abu Abd Allah, y allí se proclamó la paz. {cite:nafh-tib-maqqari p.520}
 
-## El último asedio
-Al-Maqqari relata que el señor de Castilla la sitió por tierra y por mar en el segundo Rabi' del año 892 H. El ejército de socorro fue derrotado antes del combate, al llegar la noticia de la revuelta en Granada. Sus habitantes salieron con salvoconducto el viernes diez de Jumada I, y las tierras al este de Málaga y la fortaleza de Qamarish obedecieron. {cite:nafh-tib-maqqari p.523}
+## El último asiento
+Al-Maqqari informa que el señor de Castilla sitió Málaga por tierra y mar el segundo Rabi' del año 892 H. El ejército de socorro fue derrotado incluso antes de que comenzara la batalla, al enterarse de la revuelta de Granada. La población se retiró bajo salvoconducto el viernes 10 de Jumada I, y las tierras al este de Málaga, así como la fortaleza de Qamarish, obedecieron. {cite:nafh-tib-maqqari p.523}

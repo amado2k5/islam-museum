@@ -2,26 +2,26 @@
 id: work/al-ihsan-fi-taqrib-sahih-ibn-hibban
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/work/al-ihsan-fi-taqrib-sahih-ibn-hibban.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/work/al-ihsan-fi-taqrib-sahih-ibn-hibban.md}
 ---
-## Visión general
-*Al-Ihsan fi Taqrib Sahih Ibn Hibban* ("Excelencia en poner el Sahih de Ibn Hibban a su alcance") es la reorganización realizada por [[person/ibn-balban-ala-al-din-ali|al-Amir 'Ala' al-Din 'Ali ibn Balban al-Farisi]] (m. 739 H) de Ibn Hibban [[work/sahih-ibn-hibban|*al-Musnad al-Sahih 'ala al-Taqasim wa-al-Anwa'*]] en libros y capítulos. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 7, 49-50}
+## Resumen
+"Al-Ihsan fi Taqreeb Sahih Ibn Hibban" Arinejad [[person/ibn-balban-ala-al-din-ali|Príncipe Aladdin Ali bin Balban Al-Farsi]] (f. 739 H) del libro [[work/sahih-ibn-hibban|"El Correcto Museo, Divisiones y Tipos"]] Por Ibn Hibban sobre libros y capítulos. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 7, 49-50}
 
-## Por qué lo escribió
-En su prefacio, Ibn Balban afirma que el libro de Ibn Hibban se encuentra entre las obras más completas sobre los relatos del Profeta y que no seguía ningún modelo anterior, pero que su ingenioso diseño dificultaba su comprensión, por lo que muchos lo evitaban y sus rarezas eran difíciles de descubrir. Ibn Balban deseaba hacerlo accesible y facilitar su estudio a los estudiantes colocando cada hadiz en el capítulo que mejor le corresponde, y asegura haber completado la tarea en poco tiempo. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 49-50}
+## Motivo de su composición
+Ibn Balban dice en su sermón que el libro de Ibn Hibban es una de las obras más completas sobre relatos proféticos; no fue escrito de una manera única, pero fue una maravilla creada por él mismo, por lo que abundaban muchos de sus compañeros y resultaba difícil capturar su contenido. Quiso acercarlo y facilitarlo a sus alumnos situando cada hadiz en su primer capítulo, y mencionó que lo obtuvo en el momento más fácil. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 49-50}
 
-## Su introducción
-El libro constaba de una introducción en tres partes: primero, una biografía de Ibn Hibban; segundo, el texto de su prefacio junto con lo que escribió al inicio y al final de su obra; tercero, la lista de libros, secciones y capítulos de la nueva organización. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 50} Es a través de esta segunda parte que se han conservado el texto del prefacio de Ibn Hibban, su condición, su lista de cuatrocientos tipos y las palabras finales de sus cinco divisiones. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 55-126}
+## Introducción
+Dio a su libro una introducción en tres capítulos: el primero sobre la biografía de Ibn Hibban; el segundo sobre el texto de su sermón y lo que se expresó al principio y al final de su prefacio; y el tercero sobre los libros, capítulos y capítulos sobre los que se organizó el libro. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 50} En este segundo capítulo, memorizó el texto del sermón de Ibn Hibban, su estado, sus cuatrocientos tipos y las conclusiones de sus cinco secciones. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 55-126}
 
-## Método
-[[person/ahmad-muhammad-shakir|Ahmad Muhammad Shakir]] dice que Ibn Balban no hizo nada al libro sino que lo reorganizó y dividió de nuevo: no quitó ninguna palabra ni omitió ninguna letra, colocando todo el texto en sus lugares en el nuevo libro. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 10} Sus capítulos comienzan con la alabanza a Dios y el aferrarse a la Sunna, seguidos por los libros del Viaje Nocturno, la Revelación y el Conocimiento, el Libro de la Fe con capítulos sobre la responsabilidad legal, la disposición natural (fitra), el mérito de la fe, las cualidades de los creyentes, la hipocresía y la asociación de socios con Dios, y luego el Libro de la Excelencia (ihsan). {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 127} En la edición de al-Arna'ut, cada hadiz va seguido de su lugar en el original, por división y tipo. {cite:ihsan-ibn-hibban-risala-1988-v4 p. 5}
+## Metodología
+dice [[person/ahmad-muhammad-shakir|Ahmed Mohamed Shaker]] Ibn Balban no hizo nada en el libro salvo la nueva disposición y clasificación introducidas; no omitió ni una sola palabra ni una letra, y estableció todo el libro con su texto en su lugar en el nuevo libro. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 10} Sus capítulos comienzan con el capítulo sobre la alabanza a Dios, luego el capítulo sobre aferrarse firmemente a la Sunnah, después el Libro de Isra, el Libro del Apocalipsis, el Libro del Conocimiento, el Libro de la Fe, con sus capítulos sobre obligación, disposición natural, virtud de la fe, atributos de los creyentes, hipocresía y politeísmo, y finalmente el Libro de la Excelencia. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 127} En la edición de Al-Arna'ut, tras cada hadiz se menciona su lugar de clasificación y tipos por categoría y tipo. {cite:ihsan-ibn-hibban-risala-1988-v4 p. 5}
 
 ## Su manuscrito
-La copia en la Biblioteca Nacional Egipcia (n.º 35 Hadith) ocupa nueve volúmenes escritos a mano en el siglo VIII, sin fecha ni nombre del copista, excepto en un volumen suplementario escrito por Yusuf ibn 'Ali ibn Muhammad, conocido como Salah al-Su'udi. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 41} Shakir cree que los ocho volúmenes originales son la propia copia del autor, realizada a partir de su borrador bajo su supervisión, porque hadices y capítulos enteros están tachados con una línea fina, lo que no parece errores de copista; llevan una nota de donación de 'Abd al-Basit ibn Khalil al-Shafi'i fechada en Shawwal 1113 AH. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 41-42}
+Fue copiado en la Biblioteca Nacional de Egipto bajo el número de hadiz 35, en nueve volúmenes a partir de escrituras del siglo VIII, sin fecha ni nombre de copia, salvo en un volumen suplementario escrito por Yusuf ibn Ali ibn Muhammad, conocido como Salah al-Saudi. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 41} Shakir cree que los ocho volúmenes originales del manuscrito del autor fueron copiados de su manuscrito bajo su supervisión, ya que contienen hadices y capítulos completos multiplicados en una caligrafía fina en su lugar, una disposición distinta a los errores de los copistas; Abdul Basit ibn Khalil al-Shafi'i se colocó en él en Shawwal en el año 1113 H. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 41-42}
 
-## Ediciones en el museo
-- Edición de Ahmad Muhammad Shakir, Dar al-Ma'arif, Egipto, vol. 1, 1372/1952. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 1, 317}
-- Edición de Shu'ayb al-Arna'ut, Mu'assasat al-Risala, Beirut, 1ª ed. 1408/1988. {cite:ihsan-ibn-hibban-risala-1988-v4 p. 1-4}
-- Edición de Khalil ibn Ma'mun Shiha, Dar al-Ma'rifa, Beirut, 1ª ed. 1425/2004. {cite:ihsan-ibn-hibban-marifa-2004 p. 1-7}
+## Sus grabados se encuentran en el museo
+- Edición de Ahmed Muhammad Shakir, Dar Al-Ma'arif en Egipto, Volumen Uno 1372 H / 1952 d.C. {cite:sahih-ibn-hibban-shakir-maarif-v1 p. 1, 317}
+- Edición Shu'ayb al-Arna'ut, Fundación Al-Risalah, Beirut, 1ª edición 1408 H / 1988 d.C. {cite:ihsan-ibn-hibban-risala-1988-v4 p. 1-4}
+- Edición de Khalil ibn Ma'mun Shiha, Dar al-Ma'rifa, Beirut, 1ª edición 1425 H / 2004 d.C. {cite:ihsan-ibn-hibban-marifa-2004 p. 1-7}

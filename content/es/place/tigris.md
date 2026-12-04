@@ -2,9 +2,23 @@
 id: place/tigris
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/tigris.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/tigris.md}
 ---
 
-## En el Mu'jam al-Buldan de Yaqut
-Yaqut define el Tigris como el río de Bagdad, un nombre que no lleva artículo definido, y cita a Hamza diciendo que es una arabización de un nombre persa y que tiene otros dos nombres persas, uno que significa el pequeño mar. {cite:mujam-al-buldan-sader-1995 2 p.440} Luego transmite, a través de al-Marzubani, un texto atribuido a al-Kisrawi que traza el río desde su nacimiento en 'Ayn Dijla cerca de Amid y enumera los arroyos y valles que se unen a él, entre ellos el Gran y el Pequeño Zab, hasta Samarra. {cite:mujam-al-buldan-sader-1995 2 p.441} Da un segundo relato que dice que nace de una montaña cerca de Amid junto a la fortaleza de Dhu al-Qarnayn y corre pasando por Mayyafariqin, Hisn Kayfa, Jazirat Ibn 'Umar, Mosul, Tikrit, Bagdad, Wasit, Basora y 'Abbadan hasta el Océano Índico, dividiéndose debajo de Wasit en cinco grandes canales. {cite:mujam-al-buldan-sader-1995 2 p.441} Relata de Ibn 'Abbas que Dios le dijo al profeta Daniel que cavara dos ríos, dice que al-Dijla al-'Awra' es el nombre del Tigris en Basora, cita versículos de al-Ma'arri, al-Tanukhi y otros que lo alaban, y señala que Dijla es también el nombre de un lugar en la estepa árabe. {cite:mujam-al-buldan-sader-1995 2 p.442}
+## Resumen
+El Tigris es el gran río de los dos ríos; Yaqut lo llama «el río de Bagdad», sin alif ni lam en su nombre, y registra otros nombres como Arnak Ruzh y Kodak Darya, que significan «el pequeño mar»; pasa por Wasit, las ciudades gemelas se encuentran en ambas orillas unidas por un gran puente.
+
+## Ubicación y contexto
+El Tigris aparece en Mu'jam al-Buldan en una entrada lingüístico-geográfica que indica sus nombres, significados y su primer curso, y en Nuzhat al-Mushtaq en la descripción de Wasit y las tierras por las que fluye el río. En Yaqut, la primera salida del río está en un lugar llamado Ayn Dijla, a dos días y medio de marcha desde Amid.
+
+## En los textos
+Yaqut escribe en la entrada: "el río de Bagdad, alif y lam no desembocan en él; Hamza dijo: Dajla se arabiza de dild, y tiene" otros nombres {cite:mujam-al-buldan-sader-1995 2 p.440}.
+Registra su primer recorrido: "Dajla, a dos días y medio de marcha desde Amid, desde un lugar conocido como Hulus, desde una cueva oscura, y su primera salida" es desde un lugar conocido como Ayn Dijla {cite:mujam-al-buldan-sader-1995 2 p.440}.
+Al-Idrisi describe las dos ciudades de Wasit: "las dos ciudades de Wasit en ambas orillas del Tigris, entre ellas un gran puente construido sobre un puente" {cite:nuzhat-al-mushtaq-2002 p. 380}.
+
+## Notas curatoriales
+- La entrada de Yaqut mezcla la descripción del río con sus nombres y sus fuentes; los segmentos citados se reproducen tal como están en el escaneo, algunos comienzando o terminando a mitad de frase.
+- "Primera salida" se entiende desde el contexto de la entrada como el primer curso visible del río; la redacción en el texto escaneado es fragmentaria.
+- Los otros nombres del río (Arnak Ruzh, Kodak Darya) son transmitidos por Yaqut a partir de los informes de historiadores, no de nombres árabes comunes.
