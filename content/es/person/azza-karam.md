@@ -2,8 +2,8 @@
 id: person/azza-karam
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/azza-karam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/azza-karam.md}
 ---
 ## Resumen
 Azza Karam (nacida en 1968) es una profesora y autora egipcia que fue pionera en el trabajo de las Naciones Unidas vinculando la religión con el desarrollo sostenible. Asesora principal en el PNUD y el UNFPA durante más de una década, fundó en 2010 el Grupo de Trabajo Interinstitucional de la ONU sobre Religión y Desarrollo, y en 2019 fue elegida la primera mujer, primera musulmana y primera secretaria general norteafricana de Religiones por la Paz, cargo que desempeñó hasta su dimisión en julio de 2023. Es profesora de religión y desarrollo en la Vrije Universiteit Amsterdam y profesora afiliada en el Instituto Ansari para el Compromiso Global con la Religión de Notre Dame. {cite:wikipedia-azza-karam-en} {cite:wikidata-azza-karam}
