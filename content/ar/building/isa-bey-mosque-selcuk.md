@@ -1,13 +1,31 @@
 ---
 id: building/isa-bey-mosque-selcuk
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/building/isa-bey-mosque-selcuk.md}
+source_lang: ar
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-23)", model: "Devin", run: devin-building-23 }
 ---
 
-## نظرة عامة
+## الخلاصة
+جامع عيسى بك في سلجق قرب أفسس؛ يضعه كوران في إهدائه سنة 1375م ⁦(777هـ)⁩، وينقش على بوابته الغربية أمر السلطان الأعظم عيسى بن محمد بن أيدين بإنشائه.
+
+## الموضع والسياق
+يقع الجامع على سفوح آياصلوك بين معبد آرتميس والحصن البيزنطي-التركي. ويصفه سجل النقوش بأنه على «منحدرات آياصولوق»، وبوابة غربية رئيسية فوقها شريط كتابي من الرخام بخط الثلث.
+
+## في النصوص
+يقول كوران: «Mosque of Isa Bey (Fig. 174) at Selçuk near Ephesus dedicated in 1375 (A.H. 777).» {cite:kuran-mosque-early-ottoman p.173}
+وينقش فوق الباب الغربي: «أمر بإنشاء هذا الجامع المبارك السلطان الأعظم مالك رقاب الأمم» باسم «عيسى بن محمد بن أيدين» {cite:tei-epigraphie fiche 1062}، ويختم النقش «فى تاسع شهر شوّال سنة ستّة و سبعين و سبعمائة» {cite:tei-epigraphie fiche 1062}.
+
+## ملاحظات للمحققين
+- المصادر المقروءة: كتاب كوران ⁦(طبعة النص)⁩ وfiche TEI رقم 1062. لم يوجد نص لكتاب غودوين في الحصاد.
+- تاريخ النقش 776هـ/1374-75م أسبق بسنة من «تدشين» كوران 777هـ؛ الفارق في قراءة المراجع لا في النص، وسُجّل كما هو.
+
+## النص السابق
+نص الصفحة قبل هذه المراجعة، محفوظ كما كان:
+
+### نظرة عامة
 يقع مسجد عيسى بك في سلجوق قرب أفسس؛ وقد تم تدشينه في عام 1375 ⁦(777 ه)⁩ {cite:kuran-mosque-early-ottoman p.160}.
 
-## في المصادر
+### في المصادر
 يذكره كوران من بين المساجد اللاحقة التي تتبع نمط دمشق-قيروان الذي يعتمد على الممر المركزي المبسط، إلى جانب أولوكامي ديفريجي (1230) وكالي مسكيدي في أرزوروم {cite:kuran-mosque-early-ottoman p.160}. كما يشير إلى أنه، مع بناء مانيسا أولوكامي بعد عام، يعد من بين المساجد الكبرى النادرة التي كانت تمتلك ساحة نافورة قبل ظهور هذه المحاكم في العمارة العثمانية في منتصف القرن الخامس عشر — واقترح أن الزوج قد يكون أثرا مباشرة على ظهورها {cite:kuran-mosque-early-ottoman p.176}.

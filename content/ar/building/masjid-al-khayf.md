@@ -1,13 +1,31 @@
 ---
 id: building/masjid-al-khayf
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/building/masjid-al-khayf.md}
+source_lang: ar
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-23)", model: "Devin", run: devin-building-23 }
 ---
-## نظرة عامة
+
+## الخلاصة
+مسجد الخيف بمنى؛ ألحق به السلطان الأشرف قايتباي سنة 874هـ/1469م سبيلاً بأربعة شبابيك على أربع جهات، وصهريجاً تتغذى مياهه من صهريج مستجد وبئر قريبة.
+
+## الموضع والسياق
+يسجل الحداد أن قايتباي «أمر بإنشاء سبيل ملاصقا لمسجد الخيف بمنى فى سنة ٨٧٤ه/١٤٦٩م»، وأن وجود الشبابيك الأربعة جعل السبيلا مثالاً نادراً لا نموذج سابق له ولا لاحق حتى أواخر العصر المملوكي في الحجاز ومصر والشام. ويذكر أن صهريج المسجد تجرى إليه المياه من الصهريج المستجد خارج المسجد عبر قناة محكمة مبنية بالنورة.
+
+## في النصوص
+يقول الحداد: «فقد أمر بإنشاء سبيل ملاصقا لمسجد الخيف بمنى فى سنة ٨٧٤ه/ ١٤٦٩م» {cite:haddad-asbila-makka-madina-2004 p.22}.
+ويضيف: «كذلك فإن وجود الشبابيك الأربعة بسبيل قايتباى بمسجد الخيف بمنى» {cite:haddad-asbila-makka-madina-2004 p.48}.
+
+## ملاحظات للمحققين
+- المصدر المقروء: كتاب الحداد «الأسبلة في العمارة الإسلامية بمكة والمدينة» ⁦(مطبوعة = مسح −2)⁩. لم يظهر في نصوص الأعلام المقروءة مدخل للمسجد.
+- المسجد أقدم من السبيلا؛ وصفه المعماري الكامل ليس في النص المقروء.
+
+## النص السابق
+نص الصفحة قبل هذه المراجعة، محفوظ كما كان:
+
+### نظرة عامة
 في مسجد الخيف في [[place/mina|مينا]]، سلطان [[person/qaytbay|الأشرف قيتباي]] في عام 874 ه / 1469 طلب [[building/sabil-of-qaytbay-mina|سابيل]] وتجاور المسجد على يمين المدخل، بواجهة من الرخام الأصفر وأربع نوافذ، باب يؤدي إلى الطريق والآخر يؤدي إلى المسجد. {cite:haddad-asbila-makka-madina-2004 p.42}
 
-## الماء في المسجد
+### الماء في المسجد
 كان للمسجد خزان قديم في الداخل؛ أضافت أعمال قيتباي خزانا جديدا خارجيا يغذي الخزان الداخلي عبر قناة مبطنة بالجير جيدا، وأعادت حفر بئر مبطنة مقابل البوابة، وتبييض المسجد بالكامل من الداخل والخارج، كما وصفه نجم الدين عمر بن فهد في اقتباس الحداد. {cite:haddad-asbila-makka-madina-2004 p.42} {cite:haddad-asbila-makka-madina-2004 p.43}
