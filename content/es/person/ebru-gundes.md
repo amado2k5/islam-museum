@@ -2,16 +2,16 @@
 id: person/ebru-gundes
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ebru-gundes.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ebru-gundes.md}
 ---
 ## Resumen
-Ebru Gündeş es una cantante, actriz y personalidad televisiva turca de pop-folk y arabesco, nacida en Estambul el 12 de octubre de 1974. {cite:wikipedia-ebru-gundes-en} {cite:wikidata-ebru-gundes} Su álbum debut Tanrı Misafiri se publicó en 1993 y vendió 1.250.000 copias en todo el país, con su foto en vallas publicitarias por todo Estambul. {cite:wikipedia-ebru-gundes-en}
+Ebru Gündeş es una cantante, actriz y personalidad televisiva turca de pop-folk y arabesco, nacida en Estambul el 12 de octubre de 1974. {cite:wikipedia-ebru-gundes-en} {cite:wikidata-ebru-gundes} Su álbum debut Tanrı Misafiri se publicó en 1993 y vendió 1.250.000 copias en todo el país, con su imagen en vallas publicitarias por todo Estambul. {cite:wikipedia-ebru-gundes-en}
 
 Sus álbumes siguieron teniendo éxito durante más de dos décadas — quince álbumes de estudio hasta Âşık (2019) — y su trabajo en televisión incluye presentar programas populares y ser jurada en Popstar Alaturka y O Ses Türkiye, la versión turca de The Voice. {cite:wikipedia-ebru-gundes-en}
 
 ## Infancia y educación
-Ebru Gündeş nació en Estambul; el artículo en inglés y Wikidata indican el 12 de octubre de 1974, mientras que el artículo en árabe indica el 12 de junio de 1974, y la fecha en la que coinciden el artículo en inglés y Wikidata se utiliza aquí. {cite:wikipedia-ebru-gundes-en} {cite:wikipedia-ebru-gundes-ar} {cite:wikidata-ebru-gundes} Las fuentes consultadas no ofrecen un relato amplio sobre su crianza o escolaridad, y el museo no añade nada que no indique.
+Ebru Gündeş nació en Estambul; el artículo en inglés y Wikidata indican el 12 de octubre de 1974, mientras que el artículo en árabe indica el 12 de junio de 1974, y aquí se utiliza la fecha en la que el artículo en inglés y Wikidata coinciden. {cite:wikipedia-ebru-gundes-en} {cite:wikipedia-ebru-gundes-ar} {cite:wikidata-ebru-gundes} Las fuentes consultadas no ofrecen un relato amplio de su crianza o escolarización, y el museo no aporta nada que no mencionen.
 
 ## Comienzos y carrera
 Su álbum debut Tanrı Misafiri (1993) la presentó como una cantante dulce y de aspecto inocente, vestida de blanco, y ganó el premio a la Mejor Artista de Música Clásica turca de Kral TV en 1994, 1995 y 1996. {cite:wikipedia-ebru-gundes-en}
@@ -39,7 +39,7 @@ Su entonces marido, el empresario Reza Zarrab, fue detenido en Estambul el 17 de
 El artículo recoge que se casó con Hamdi Vardar a los 16 años, con el abogado Ömer Durak en 2002, con el empresario iraní-azerbaiyano Reza Zarrab en 2010 —con quien tiene una hija— y con el empresario Murat Osman Özdemir en febrero de 2024 en Dubái, divorciándose de él en septiembre de 2025. {cite:wikipedia-ebru-gundes-en} {cite:wikipedia-ebru-gundes-ar} El museo no publica detalles familiares más allá de lo que requiere comprender su vida pública.
 
 ## Impacto y audiencia
-Su alcance se extendió a través de ventas tempranas de discos, álbumes que siguieron vendiéndose por cientos de miles a medida que el mercado discográfico se reducía, y una presencia televisiva constante como cantante, presentadora y jueza en los concursos más conocidos de Turquía. {cite:wikipedia-ebru-gundes-en} El artículo en árabe añade que su fama no se limitó a Turquía, sino que llegó al mundo, y que en 2000 grabó una versión turca de una canción de la cantante árabe Diana Haddad. {cite:wikipedia-ebru-gundes-ar}
+Su alcance se extendió por ventas tempranas de récord, álbumes que siguieron vendiéndose por cientos de miles a medida que el mercado discográfico se reducía, y una presencia constante en televisión como cantante, presentadora y jueza en los concursos más conocidos de Turquía. {cite:wikipedia-ebru-gundes-en} El artículo en árabe añade que su fama no se limitó a Turquía, sino que llegó al mundo, y que en 2000 grabó una versión turca de una canción de la cantante árabe Diana Haddad. {cite:wikipedia-ebru-gundes-ar}
 
 ## Referencias
 - Las fuentes definidas citadas anteriormente, registradas en `data/source/`.

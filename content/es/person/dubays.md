@@ -2,8 +2,8 @@
 id: person/dubays
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/dubays.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/dubays.md}
 ---
-## Visión general
-Dubays (Muhammad ibn Yazid), discípulo de al-Kindi, que practicaba la artesanía y la fabricación de braseros; autor de Kitab al-Jami' y de un libro sobre la elaboración de tintes, tinta y líquido para escribir. {cite:fihrist-ibn-al-nadim p. 506}
+## Resumen
+Dabeis (Muhammad ibn Yazid) fue alumno de Al-Kindi, dedicado a la artesanía y al trabajo barnático. Escribió el libro Al-Jami' y un libro sobre teñido, tinta y trabajo con tinta. {cite:fihrist-ibn-al-nadim p. 506}

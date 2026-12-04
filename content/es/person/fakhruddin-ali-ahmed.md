@@ -2,8 +2,8 @@
 id: person/fakhruddin-ali-ahmed
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/fakhruddin-ali-ahmed.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/fakhruddin-ali-ahmed.md}
 ---
 ## Resumen
 Fakhruddin Ali Ahmed (13 de mayo de 1905 – 11 de febrero de 1977) fue un abogado y político indio que ejerció como quinto presidente de la India desde 1974 hasta 1977. Durante mucho tiempo figura del Congreso en Assam — dos veces ministro de Finanzas y una vez abogado general — y luego ministro del gabinete de la Unión, se convirtió en el segundo musulmán en ocupar la presidencia y falleció en el cargo. {cite:wikipedia-fakhruddin-ali-ahmed-en} {cite:wikidata-fakhruddin-ali-ahmed}

@@ -2,8 +2,8 @@
 id: person/dost-mohammad-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/dost-mohammad-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/dost-mohammad-khan.md}
 ---
 ## Resumen
 Dost Mohammad Khan Barakzai (23 de diciembre de 1792 – 9 de junio de 1863) fue el fundador de la dinastía Barakzai y emir de Afganistán desde 1826 hasta 1839 y de nuevo desde 1843 hasta su muerte. El artículo en inglés indica su año de nacimiento como 1792; el artículo en árabe y la tradición inglesa más antigua indican 1793, y la variante está registrada en el archivo de datos. {cite:wikipedia-dost-mohammad-khan-en} {cite:wikipedia-dost-mohammad-khan-ar}

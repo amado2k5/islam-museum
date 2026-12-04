@@ -2,14 +2,14 @@
 id: person/gazi-osman-pasha
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/gazi-osman-pasha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/gazi-osman-pasha.md}
 ---
 
 # Gazi Osman Pasha
 
 ## Resumen
-Osman Nuri Pasha (1832 – 5 de abril de 1900), conocido como Gazi Osman Pasha, fue un mariscal de campo otomano originario de Tokat. Se le recuerda sobre todo por mantener Plevna durante cinco meses frente a fuerzas ruso-rumanas superiores en la guerra ruso-turca de 1877–78; El sultán Abdul Hamid II le otorgó el título de Gazi y el rango de mariscal de campo, y más tarde sirvió cuatro veces como ministro de Guerra. {cite:wikipedia-gazi-osman-pasha-en}
+Osman Nuri Pasha (1832 – 5 de abril de 1900), conocido como Gazi Osman Pasha, fue un mariscal de campo otomano originario de Tokat. Se le recuerda sobre todo por mantener Plevna durante cinco meses frente a fuerzas ruso-rumanas superiores en la guerra ruso-turca de 1877–78; El sultán Abdul Hamid II le otorgó el título de Gazi y el rango de mariscal de campo, y más tarde ejerció cuatro veces como ministro de Guerra. {cite:wikipedia-gazi-osman-pasha-en}
 
 Su año de nacimiento aparece como 1832 tanto en artículos como en Wikidata, pero dos monografías listadas en la bibliografía del artículo en inglés están tituladas con los años 1833–1900, por lo que el año no está fuera de discusión. {cite:wikipedia-gazi-osman-pasha-en} {cite:wikidata-gazi-osman-pasha}
 

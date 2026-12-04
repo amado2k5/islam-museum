@@ -2,11 +2,11 @@
 id: person/fakhr-al-din-ibn-al-shaykh
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/fakhr-al-din-ibn-al-shaykh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/fakhr-al-din-ibn-al-shaykh.md}
 ---
 ## Visión general
-Fakhr al-Din Ibn al-Shaykh, hijo de Shaykh al-Shuyukh Sadr al-Din al-Juwayni, lugarteniente del sultanato; un jefe digno, un venerado maestro de la mente, el juicio, la astucia, el coraje y la generosidad. {cite:shadharat-dhahab p. 246-247}
+Fakhr al-Din ibn al-Sheikh, hijo del jeque Sheikh Sadr al-Din al-Juwayni, diputado del Sultanato; un líder respetado, un maestro respetado de la razón, la sabiduría, la astucia, el valor y la generosidad. {cite:shadharat-dhahab p. 246-247}
 
 ## Prisión y batallas
-El sultán lo encarceló en 640; soportó penurias y permaneció en al-Husn durante tres años, luego fue liberado, honrado y puesto al mando del ejército. Dirigió la conquista de Ascalón y Tiberíades en 644, se encontraba en Damietta el día en que los francos la sitiaron en 647, y el día de Mansura fue apuñalado: recibió dos golpes en la cara y cayó. {cite:shadharat-dhahab p. 246-247}
+El sultán lo encarceló en 640; soportó penurias y permaneció en la fortaleza durante tres años, luego fue liberado, honrado y destinado al ejército. Lideró la conquista de Asquelón y Tiberíades en 644, estuvo en Damieta cuando los francos la sitiaron en 647 y, el día de su victoria, fue apuñalado dos veces en la cara y cayó. {cite:shadharat-dhahab p. 246-247}

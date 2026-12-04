@@ -2,8 +2,8 @@
 id: person/fatima-barkatulla
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/fatima-barkatulla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/fatima-barkatulla.md}
 ---
 ## Resumen
 Fatima Barkatulla es una erudita islámica británica ('alimah), autora y podcaster, nacida en Londres. {cite:atlantic-books-fatima-barkatulla} {cite:wikidata-fatima-barkatulla}
@@ -13,7 +13,7 @@ Se especializó en fiqh (jurisprudencia islámica), fundó y lidera Muslim Woman
 ## Carrera
 Comenzó sus estudios de árabe e islámico en Egipto, estudiando en el Centro Al Fajr, el Instituto Qortoba y una universidad vinculada a la Universidad de Al-Azhar. {cite:albalagh-fatima-barkatulla}
 
-Se graduó con la Licencia Avanzada en Erudición Islámica del Instituto AlSalam y se especializó en fiqh en Ebrahim College. {cite:albalagh-fatima-barkatulla} Su página de autor en Islam21c describe dos títulos de Alimiyyah, uno del Ebrahim College con especialización en fiqh y otro del Instituto AlSalam con distinción, otorgado por Muhammad Akram Nadwi. {cite:islam21c-fatima-barkatulla}
+Se graduó en la Licencia Avanzada en Becas Islámicas del Instituto AlSalam y se especializó en fiqh en el Colegio Ebrahim. {cite:albalagh-fatima-barkatulla} Su página de autor en Islam21c describe dos títulos de Alimiyyah, uno del Colegio Ebrahim con especialización fiqh y otro del Instituto AlSalam con distinción, otorgado por Muhammad Akram Nadwi. {cite:islam21c-fatima-barkatulla}
 
 Obtuvo un máster en la Facultad de Derecho SOAS, Universidad de Londres, como becaria de la Fundación Aziz — "Derecho de Oriente Medio" en su biografía académica, "Derecho islámico" en su página de Islam21c — y recibió el Premio Conmemorativo Doreen Hinchcliffe en 2022 como mejor estudiante de máster en Derecho Islámico en general. {cite:albalagh-fatima-barkatulla} {cite:islam21c-fatima-barkatulla}
 

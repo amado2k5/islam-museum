@@ -2,8 +2,8 @@
 id: person/fahd-al-shumaimri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/fahd-al-shumaimri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/fahd-al-shumaimri.md}
 ---
 ## Resumen
 Fahd Abdulrahman Nasser Al-Shumaimri es un empresario y escritor saudí, nacido en La Meca en 1390 H, correspondiente a 1970. Es el fundador de la red satelital de orientación islámica Al-Majd y fue su presidente durante diez años. {cite:wikipedia-fahd-al-shumaimri-ar}
@@ -31,4 +31,4 @@ La cadena se presenta como 'los canales seguros para la familia' que operan bajo
 
 ## Referencias
 - el artículo de la Wikipedia en árabe sobre él (revisión 76871675); sus artículos sobre la red satelital Al-Majd (revisión 77043331) y sobre el canal científico Al-Majd (revisión 75737197); y el canal de YouTube de la cadena (@almajdchannels).
-- Las fuentes están definidas en `data/source/`.
+- Las fuentes se definen en `data/source/`.
