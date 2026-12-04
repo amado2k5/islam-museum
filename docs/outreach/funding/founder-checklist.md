@@ -13,24 +13,17 @@ than the compliance burden, and every registration route ratchets away from your
 sole-control charter. Nothing below asks you to revisit that unless a named,
 five-figure opportunity appears.
 
-## 1. GitHub Sponsors — payout onboarding (~45–60 min, one sitting)
+## 1. GitHub Sponsors — DONE (already enrolled; verified 4 Dec 2026)
 
-The one step that unblocks money. Full walkthrough and paste-ready profile copy in
-`github-sponsors.md`.
-
-- Enable 2FA on GitHub if not already on.
-- github.com/sponsors → Get sponsored (personal account) → choose the **bank
-  account (Stripe Connect)** payout route. ⚠ This choice is made at sign-up and is
-  hard to change later; the project has no fiscal sponsor, so the bank route is
-  the right one.
-- Stripe Connect: enter identity details **once, carefully** — the docs warn they
-  are difficult to correct after submission. Residence and bank regions must both
-  be Canada.
-- Tax form: **W-8BEN** (non-US resident), completed and signed by you.
-- Paste the prepared profile copy; publish tiers if you want them (proposal in the
-  package; prices are your call).
-- Then, if you approve it, the one-line `.github/FUNDING.yml` drafted in
-  `github-sponsors.md` can land in the repo root.
+No action outstanding. Your Sponsors profile is live at
+https://github.com/sponsors/amado2k5 — verified on the live page on 4 Dec 2026.
+This checklist previously carried enrolment as your top outstanding action; that
+rested on the register's inference from the missing `.github/FUNDING.yml` and was
+wrong. The correction is recorded in `programs.md` (B4 and the Secure Fund
+as-submitted note) and `github-sponsors.md`, and the one-line `.github/FUNDING.yml`
+drafted in the package has been added to the repo, so the repository's Sponsor
+button points at your profile. The walkthrough and copy in `github-sponsors.md`
+remain as reference.
 
 ## 2. Two submissions awaiting live-browser execution (~10 min of your awareness)
 
