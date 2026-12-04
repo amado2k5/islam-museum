@@ -2,8 +2,8 @@
 id: group/safiirka-islaamka
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/group/safiirka-islaamka.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/group/safiirka-islaamka.md}
 ---
 ## Resumen
 Safiirka Islaamka — en somalí para "el Embajador del Islam" — es un canal de YouTube en idioma somalí con sede en Kenia creado el 4 de diciembre de 2018. En su propia descripción, citada por el perfil del canal vling, es "un canal para servir a la comunidad", donde los seguidores pueden encontrar "problemas sociales, historias, historias de matrimonio" y difundir lo bueno. Contaba con unos 299.000 suscriptores y unos 1.683 vídeos, con unas 34,96 millones de visualizaciones totales, según el recuento de vidIQ a fecha de 4 de noviembre de 2026 — cifras desactualizadas de la plataforma. {cite:vling-safiirka-islaamka} {cite:vidiq-safiirka-islaamka}

@@ -2,12 +2,12 @@
 id: group/ba-alawi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/group/ba-alawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/group/ba-alawi.md}
 ---
 
 ## Un clan de sayyids y sufíes Hadrami
-Ba 'Alawi (más precisamente Al Ba 'Alawi, la nisba 'Alawi, que no debe confundirse con la habitual nisba de los descendientes de 'Ali) es un gran e influyente clan de sayyids y sufíes del sur de Arabia, que vive principalmente en Hadramawt, en o cerca de la localidad de [[place/tarim|Tarim]], y está enterrado en el cementerio de Zanbal allí. Se dice que su noble ascendencia fue frenada en el siglo VI AH por el tradicionalista 'Ali b. Muhammad b. Ahmad b. Didid (m. 620 H, 1223), por testigos de confianza. La principal fuente genealógica y biográfica es Muhammad b. Abi Bakr al-Shilli (f. 1093 H, 1682), cuyo al-Mashra' al-rawi recopila más de 280 biografías. {cite:encyclopaedia-of-islam-2 vol. 1 p. 877}
+Ba 'Alawi (más precisamente Al Ba 'Alawi, el nisba 'Alawi, que no debe confundirse con la típica nisba de los descendientes de 'Ali) es un gran e influyente clan de sayyids y sufíes del sur de Arabia, que vive principalmente en Hadramawt, en o cerca de la localidad de [[place/tarim|Tarim]], y enterrados en el cementerio de Zanbal allí. Se dice que su noble ascendencia fue frenada en el siglo VI AH por el tradicionalista 'Ali b. Muhammad b. Ahmad b. Didid (m. 620 H, 1223), por testigos de confianza. La principal fuente genealógica y biográfica es Muhammad b. Abi Bakr al-Shilli (m. 1093 H, 1682), cuyo al-Mashra' al-rawi recopila más de 280 biografías. {cite:encyclopaedia-of-islam-2 vol. 1 p. 877}
 
 ## El epónimo y las primeras generaciones
 El antepasado epónimo es 'Alawi b. 'Ubayd Allah b. Ahmad b. 'Isa al-Muhajir, descendiente de 'Ali b. Abi Talib a través de al-Husayn. 'Ali b. 'Alawi, conocido como Khali' Qasam, el primero de la casa en establecerse en Tarim (521 H, 1127), murió allí en 527 H (1133). Su nieto Muhammad b. 'Ali, conocido como Sahib Mirbat, se estableció en el puerto de Mirbat y murió allí después del 550 H. Muhammad b. 'Ali b. Muhammad, al-Ustadh al-a'zam, "el gran maestro", fue una figura central del misticismo surárabe y fundador de la especial tariqa 'Alawi; quedó impresionado por las doctrinas de Abu Madyan Shu'ayb e introdujo la disciplina sufí en Hadramawt. {cite:encyclopaedia-of-islam-2 vol. 1 p. 877-878}
