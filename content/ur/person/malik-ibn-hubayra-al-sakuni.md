@@ -2,17 +2,20 @@
 id: person/malik-ibn-hubayra-al-sakuni
 lang: ur
 source_lang: ar
-translators: ["Devin, draft translation"]
-status:
-  review: draft
-provenance:
-  generated_by: "Devin"
-  model: "unknown"
-  run: companions-phase5-batch7
-  source: "{cite:al-aalam}"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/malik-ibn-hubayra-al-sakuni.md}
 ---
 ## خلاصہ
+مالک بن حبیرہ السکونی کو مصریوں میں شمار کیا جاتا ہے، اور ان کی حدیث ابو الخیر الیزنی کے ساتھ ہے۔ {cite:marifat-sahaba-abu-nuaym PDF pp. 2467-2468} پرانے صفحے پر ذکر ہے کہ وہ سکونی کے ایک صحابی تھے۔ {cite:al-aalam}
 
-مالک بن ہبیرہ سکونی؛ صحیح مسلم میں سو مسلمانوں کی نماز جنازہ کی ان کی حدیث ہے۔
+## حدیث تین قطاروں کا
+ابو نعیم اپنی نقل کی زنجیر سے روایت کرتے ہیں، حماد بن زید سے محمد بن اسحاق سے یزید بن ابی حبیب سے مراد بن عبداللہ الیزنی ابو الخیر سے مالک بن حبیرہ السکونی سے، جنہوں نے فرمایا: رسول اللہ نے فرمایا: کوئی مسلمان اس پر تین قطاریں نماز نہیں پڑھتا سوائے اس کے کہ یہ واجب ہے۔ {cite:marifat-sahaba-abu-nuaym PDF pp. 2467-2468} راوی مزید کہتا ہے کہ جب ملک نے جنازے کے مہمانوں کو وصول کیا تو انہیں تین قطاروں میں تقسیم کر دیا۔ {cite:marifat-sahaba-abu-nuaym PDF pp. 2467-2468}
 
-{cite:al-aalam}
+## اس کی ترسیل کی زنجیر میں فرق
+ابو نعیم ذکر کرتے ہیں کہ حدیث جریر بن حازم، عبداللہ بن مبارک، عبداللہ ابن نغیر جیسا کہ سروے میں ذکر ہے، اور عبد العلاء ابن اسحاق نے روایت کی ہے۔ {cite:marifat-sahaba-abu-nuaym PDF pp. 2467-2468} اور کہ ابراہیم بن سعد نے ان کی مخالفت کی اور ابو الخیر کے بارے میں الحارث بن مالک سے ملک بن حبیرہ سے کہا، تو اس نے اسے صوفہ بنایا۔ {cite:marifat-sahaba-abu-nuaym PDF pp. 2467-2468} یہ اختلاف اس حدیث کی نقل کی زنجیر سے متعلق ہے، نہ کہ خود مالک پر فیصلے سے۔
+
+## انویسٹیگیٹر ریفرلز
+کتاب کے مدیر نے ان کی سوانح حیات کا حوالہ "الاستعب" 3/417، "اسد الغبة" 5/54، اور "العصابة" 3/357 میں دیا ہے۔ {cite:marifat-sahaba-abu-nuaym PDF pp. 2467-2468}
+
+## اس صفحے کا پرانا متن
+ایک صحابی سکونی؛ ان کی حدیث سے: ان پر سو مسلمانوں کی نماز جنازہ صحیح مسلم میں پڑھی گئی۔ {cite:al-aalam} صفحہ "معارف الصحابہ" میں نہ تو یہ حدیث ہے اور نہ ہی صحیح مسلمان، اس لیے یہ جملہ اپنے اصل ماخذ سے منسوب رہتا ہے۔

@@ -2,18 +2,19 @@
 id: person/al-fath-ibn-khaqan
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-fath-ibn-khaqan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/al-fath-ibn-khaqan.md}
 ---
 ## جائزہ
-فتح بن خاقان، وزیر [[person/al-mutawakkil|المتوکل]]. {cite:tarikh-khulafa-minhaj-1434 p.544}
+الفتح بن خاقان، وزیر [[person/al-mutawakkil|المتوکل]]. {cite:tarikh-khulafa-minhaj-1434 p.544}
 
-## قتل
-وہ المتوکل کے ساتھ اس رات مارا گیا جب المتوکل کو پانچ ترکوں نے قتل کیا، یعنی پانچ شوال کی تاریخ 247 ہجری پر۔ {cite:tarikh-khulafa-minhaj-1434 p.544}
+## ان کا قتل
+وہ المتوکل کے ساتھ اس رات مارا گیا جب اسے پانچ ترکوں نے قتل کیا، یعنی پانچ شوال کی تاریخ 247 ہجری کو۔ {cite:tarikh-khulafa-minhaj-1434 p.544}
 
-المسعودی روایت کرتے ہیں کہ جب الباقر اور ترکوں نے المتوکل پر حملہ کیا تو شرکاء منتشر ہو گئے اور اس کے علاوہ کوئی اس کا دفاع نہ کر سکا۔ {cite:muruj-al-dhahab p.506}
+المسعودی روایت کرتے ہیں کہ جب باقر اور ترکوں نے المتوکل پر حملہ کیا، تو موجود لوگ بھاگ گئے اور اجتماع میں کوئی مزاحمت نہ کر سکے۔ اس نے تلوار سے ایک کو تلوار مار کر تلوار بھی ماری، پھر خود اسے المتوکل پر پھینکا، اور وہ سب مارے گئے۔ {cite:muruj-al-dhahab p.506}
 
-## ایک اور رپورٹ
-المسعودی کہتے ہیں کہ وہ اور المتوکل ایک آیت کی تشریح میں اختلاف رکھتے تھے، اس لیے المتوکل نے بصرہ کے گورنر محمد ابن قاسم الهاشمی کو پیغام بھیجا۔ {cite:muruj-al-dhahab p.476}
+## تازہ ترین خبریں
+المسعودی کا ذکر ہے کہ انہوں نے ایک آیت کی تشریح پر المتوکل سے اختلاف کیا، اس لیے المتوکل نے مبارک کو بصرہ کے گورنر محمد بن القاسم الهاشمی کے پاس بھیجا۔ {cite:muruj-al-dhahab p.476}
 
-وزیر کے سامنے اس کی زندگی کو ایک اضافی ذریعہ کی ضرورت ہے۔
+## الزرکلی کے ہاں
+الزرکلی نے ان کی وفات 247 ہجری ⁦(861 عیسوی)⁩ میں ذکر کی ہے، اور ان کا نام الفتح ابن خاقان ابن احمد بن غرتوج، ابو محمد تھا؛ وہ انہیں ایک ادبی اور فصیح شاعر کے طور پر بیان کرتے ہیں، انتہائی بصیرت اور ذہانت رکھنے والے، فارسی نسل کے اور بادشاہوں کے بیٹوں میں شامل تھے۔ العباسید کے المتوکل نے انہیں اپنا بھائی بنایا، لیونٹ کا گورنر مقرر کیا، اور اپنی طرف سے شام کا گورنر مقرر کیا، اور اپنے تمام خاندان اور بچوں پر اسے فوقیت دی۔ انہوں نے کتابوں کی ایک وسیع لائبریری جمع کی، کچھ عظیم خزانے جمع کیے، اور ایک کتاب لکھی جس کا نام 'اخترالف الملوک' تھا۔ 'شکار اور شکاری' پر ایک کتاب، اور 'الروضہ و الزهر' پر ایک کتاب۔ وہ المتوکل کے ساتھ مارا گیا۔ الزرکلی مزید کہتے ہیں کہ وہ الفتح ابن محمد سے بدل گیا، جو 'القلعہ' کے مصنف تھے۔ {cite:al-aalam vol. 5 p. 133}
