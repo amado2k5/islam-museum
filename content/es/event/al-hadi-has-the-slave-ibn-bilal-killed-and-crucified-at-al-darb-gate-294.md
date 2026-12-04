@@ -2,12 +2,12 @@
 id: event/al-hadi-has-the-slave-ibn-bilal-killed-and-crucified-at-al-darb-gate-294
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma:27b, run locally with Ollama), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: 'translategemma:27b', run: local-mt-es-2026-11-18, source: content/en/event/al-hadi-has-the-slave-ibn-bilal-killed-and-crucified-at-al-darb-gate-294.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/al-hadi-has-the-slave-ibn-bilal-killed-and-crucified-at-al-darb-gate-294.md}
 ---
 
 ## Visión general
-Al-Hadi ordenó que sacaran a un esclavo de la prisión, le entregó su espada a al-Huraini para que lo matara, y el cuerpo fue crucificado en la puerta de al-Darb. Según el libro, la ciudad se calmó y quedó asombrada por la medida.
+Al-Hadi sacó a Abd de la cárcel y entregó su espada a Al-Hurini para que la matara, crucificando el cuerpo en la puerta de al-Darb. Según el libro, la ciudad se calmó y quedó asombrada por el régimen.
 
 ## Detalle
-El esclavo, llamado Ibn Bilal y cliente de Abu Quhayna, fue sacado de la prisión. Al-Hadi llamó a al-Huraini, le entregó su espada y le ordenó que golpeara el cuello del hombre; así se hizo. Luego, el cuerpo fue crucificado en la puerta de al-Darb. El libro dice que la ciudad se calmó y su gente quedó asombrada. El narrador describe el acto y el libro indica que la razón es la orden del imán; este registro no añade ningún juicio.
+El esclavo, llamado Ibn Bilal y agente de Abu Qahina, fue liberado de prisión. Al-Hadi Al-Murad Al-Harini le entregó su espada y le ordenó decapitar al hombre; así se hizo. Luego el cuerpo fue crucificado en la puerta del al-Darb. El libro dice que la ciudad se calmó y su gente estaba en estado de miedo. La narración narra el acto y menciona la razón como una orden del imán; sin embargo, este registro no aporta ninguna sentencia.

@@ -2,12 +2,12 @@
 id: event/al-hadi-frees-the-prisoners-at-the-plea-of-two-men-of-his-circle-294
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/al-hadi-frees-the-prisoners-at-the-plea-of-two-men-of-his-circle-294.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/al-hadi-frees-the-prisoners-at-the-plea-of-two-men-of-his-circle-294.md}
 ---
 
 ## Visión general
-Muhammad ibn al-Haytham y Ahmad ibn al-Arbad al-Masrabani, quienes habían demostrado lealtad a al-Hadi, intercedieron por Abdallah ibn Musa al-Dahhaf al-Amri, sus compañeros y los hombres de los Jasiyin. Al-Hadi los liberó. Los hombres problemáticos se reunieron entonces en Wadi Najran y se volvieron aún más resentidos.
+Muhammad ibn al-Haytham y Ahmad ibn al-Arbad al-Misriani, que habían mostrado su lealtad a al-Hadi, suplicaron por Abdullah ibn Musa al-Dahf al-Amiri, sus compañeros y los hombres Jasin. al-Hadi los liberó. Entonces los hombres problemáticos se reunieron en el valle de Najran y se volvieron más resentidos.
 
 ## Detalle
-Según el libro, Muhammad ibn al-Haytham y Ahmad ibn al-Arbad al-Masrabani, quienes mostraron a al-Hadi buena voluntad y ofrecieron consejos sinceros, hablaron en favor de Abdallah ibn Musa al-Dahhaf al-Amri, sus compañeros y los hombres de los Jasiyin. Al-Hadi accedió a su petición y los liberó. El narrador señala que estos hombres problemáticos no le agradecieron al gobernante por este favor; todos se reunieron en Wadi Najran y su resentimiento hacia el gobernante aumentó.
+El libro afirma que Muhammad ibn al-Haytham y Ahmad ibn al-Arbad al-Misriani, que mostraron buenas intenciones y sinceros consejos, hablaron en nombre de Abdullah ibn Musa al-Duhf al-Amiri, sus compañeros y los hombres de los Jasis. Al-Hadi aceptó su petición y los liberó. El narrador señala que los hombres de los atribulados no agradecieron al gobernante por esta bendición; más bien, todos se reunieron en el valle de Najran, y su descontento con el gobernante aumentó.

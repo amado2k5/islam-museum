@@ -2,12 +2,12 @@
 id: event/abu-jafar-is-struck-from-behind-at-the-door-and-killed-among-banu-al-harith-295
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/abu-jafar-is-struck-from-behind-at-the-door-and-killed-among-banu-al-harith-295.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/abu-jafar-is-struck-from-behind-at-the-door-and-killed-among-banu-al-harith-295.md}
 ---
 
 ## Visión general
-Al-Harith ibn al-Harith se escondió detrás de la puerta y atacó a Abu Ja’far por la espalda; este cayó entre los Banu al-Harith, quienes lo golpearon con espadas hasta que murió, y luego le quitaron sus armas, su montura y sus pertenencias.
+Al-Harith ibn al-Harith se escondió tras la puerta y golpeó a Abu Ja'far por la espalda; cayó entre los Banu al-Harith, quienes lo golpearon con espadas hasta que murió, y luego le despojaron de las armas, la montura y las pertenencias.
 
 ## Detalle
-Según el narrador, al-Harith ibn al-Harith se había escondido detrás de la puerta. Cuando Abu Ja’far salió hacia ellos, al-Harith lo siguió y lo golpeó por la nuca, y este cayó entre ellos. Entonces, lo apuñalaron con sus espadas hasta que murió. Después, le quitaron sus armas y su ropa. Al-Harith ibn al-Harith se quedó con su espada. Un miembro de un clan cuyo nombre no se menciona en este registro se quedó con su cota de malla y su lanza. Otros se quedaron con su turbante, su anillo de sello, su escudo, su caballo y su lanza. El libro menciona el nombre de cada uno de estos hombres, pero esos nombres no se registran aquí.
+El narrador dice que al-Harith ibn al-Harith se había escondido tras la puerta. Cuando Abu Ja'far salió hacia ellos, al-Harith le siguió por detrás y le golpeó en la nuca, y cayó entre ellos. Le clavaron sus espadas hasta que murió. Luego le desnudaron los brazos y la ropa. Al-Harith ibn al-Harith tomó su espada. Un hombre de un clan cuyo nombre no aparece en este registro se llevó su cota de malla y su lanza. Otros se llevaron su turbante, su anillo de sello, su escudo, su caballo y su lanza. El libro nombra a cada uno de estos hombres, y los nombres no figuran aquí.

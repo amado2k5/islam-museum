@@ -2,13 +2,13 @@
 id: event/abbasid-investiture-ibn-hud
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/abbasid-investiture-ibn-hud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/abbasid-investiture-ibn-hud.md}
 ---
 ## Visión general
-al-Maqqari, en su obra “Nafh al-Tib”, informa que Ibn Hud se rebeló contra los almohades, tomó el control de al-Ándalus y solicitó el apoyo del califa abasí. Menciona que la mayoría de los gobernantes de la época reconocieron su autoridad. {cite:nafh-tib-maqqari p. 319-321}
+al-Maqqari, en "Nafh al-Tib", relata que Ibn Hud se levantó contra los almóadas, tomó al-Ándalus y convocó al califa abasí. Menciona que la mayoría de los gobernantes de aquella época reconocieron su autoridad. {cite:nafh-tib-maqqari p. 319-321}
 
-## Una carta de nombramiento y felicitación
-Una carta abasí procedente de Bagdad, en la que se concede a Ibn Hud el cargo de gobernador de al-Ándalus, llegó a [[person/ibn-hud-al-judhami|Ibn Hud]]. Abu al-Mutarrif, juez de Shatiba, lo felicitó con una carta en la que describe las vestimentas de honor abasíes y cómo se exhibieron ante el público. Concluye que se oró por el bienestar del estado abasí en los territorios de al-Ándalus. {cite:nafh-tib-maqqari p. 319-321}
+## La carta de nombramiento y la felicitación
+Llegó una carta abasí desde Bagdad, que otorgaba a Ibn Hud el gobierno de al-Ándalus, [[person/ibn-hud-al-judhami|Ibn Hud]]. Abu al-Mutarrif, juez de Shatiba, le felicitó con una carta describiendo las túnicas de honor abasí y lo que de ellas había sido mostrado ante los ojos del pueblo. Concluye que se rezó por el Estado abasí en las tierras de al-Ándalus. {cite:nafh-tib-maqqari p. 319-321}
 
-Es necesario añadir una fuente adicional: la fecha aproximada de 626 H se deduce del contexto de la rebelión; esta fecha es una inferencia.
+Necesita una fuente adicional: la fecha de aproximadamente 626 H se toma del contexto de la revuelta; la conversión se deriva.

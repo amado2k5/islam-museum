@@ -2,18 +2,18 @@
 id: event/almoravid-takes-seville-484
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/almoravid-takes-seville-484.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/almoravid-takes-seville-484.md}
 ---
 ## Visión general
-En 484 H, los almorávides entraron en [[place/seville|Sevilla]]. [[person/al-mutamid-ibn-abbad|al-Mu’tamid ibn Abbad]] salió a recibirlos en el patio del palacio y se lanzó contra ellos una y otra vez, hasta que los obligó a retirarse hasta el río. Entonces, se convenció de que su reinado había llegado a su fin. {cite:nafh-tib-maqqari p.216-218}
+En 484 H entraron los almorávides [[place/seville|Sevilla]]. [[person/al-mutamid-ibn-abbad|al-Mu'tamid ibn Abbad]] salió a recibirlos en el patio del palacio y les lanzó una y otra vez, hasta que los llevó al río. Entonces se convenció de que su gobierno había llegado a su fin. {cite:nafh-tib-maqqari p.216-218}
 
-## El fin
-al-Maqqari informa que, tras esto, descendió del palacio y fue hecho prisionero. Lo encadenaron y lo llevaron a Aghmat, en el Magreb. Con ello, llegó a su fin el reinado de los Banu Abbad en Sevilla, después de haber durado unos sesenta años, desde la época de al-Mu’tadid Abbad ibn Isma’il. {cite:nafh-tib-maqqari p.216-218}
+## El final
+al-Maqqari relata que bajó del palacio y se hizo cautiverio. Fue encadenado y llevado a Aghmat en el Magrib. Con ello, el gobierno de la Abbad Banu en Sevilla llegó a su fin, tras haber durado unos sesenta años, desde los tiempos de al-Mu'tadid Abbad ibn Isma'il. {cite:nafh-tib-maqqari p.216-218}
 
-al-Maqqari describe a al-Mu’tamid como el más famoso de los reyes de taifas en poesía, cultura y gobierno. {cite:nafh-tib-maqqari p.216-218}
+Al-Maqqari describe a al-Mu'tamid como el más famoso de los reyes taifa en poesía, cultura y gobierno. {cite:nafh-tib-maqqari p.216-218}
 
-Los datos indican que [[person/yusuf-ibn-tashfin|Yusuf ibn Tashfin]] era el emir almorávide en este evento.
+Los nombres de los datos [[person/yusuf-ibn-tashfin|Yusuf ibn Tashfin]] como el emir almorávide en este evento.
 
 ## Nota
-La fecha se ha obtenido a partir de una única fuente y requiere confirmación con una fuente adicional.
+La fecha se deriva y se basa en una única fuente. Necesita una fuente adicional.
