@@ -2,22 +2,19 @@
 id: building/emir-erdogmus-tomb
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-18), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-18)", model: "Devin", run: devin-building-18, source: "TEI-Épigraphie Islamicum fiche 1514; Wikidata candidate Q131391443" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-18), rewritten by verifier claude-sonnet-verifier-b18fix", model: "Devin", run: devin-building-18, source: "Thesaurus d'Epigraphie Islamique, fiche 1514" }
 ---
 
 ## Summary
-The tomb of Emir Erdoğmuş (Tatarhaniler) near the Seyyid Burhaneddin türbe on Talas Caddesi, Kayseri, bears a funerary inscription dated 749 AH / 1348-1349 CE in marble {cite:tei-epigraphie 1514}. The inscription is a "texte funéraire" — the amir's death date, not the tomb's construction date {cite:tei-epigraphie 1514}.
+Above the door of the tomb of the amir Erdogmus (Tatarhaniler), near the tomb of Seyyid Burhaneddin on Talas Caddesi in [[place/kayseri|Kayseri]], is a marble slab with an Arabic funerary text dated 0749 AH / 1348-1349 CE {cite:tei-epigraphie 1514}.
 
-## The portal inscription
-An Arabic inscription is carved on marble in a rectangular frame of two lines separated by a listel, on the tomb's portal {cite:tei-epigraphie 1514}. It is dated 749 AH / 1348-1349 CE — a "texte funéraire" in TEI's classification.
+## The slab
+The slab is of marble, above the entrance door of the tomb, in a rectangular frame with two lines separated by a listel, in raised cursive letters; the fiche marks it "in situ?", classes it as a "funerary text" and takes it from the Répertoire chronologique d'épigraphie arabe (RCEA) {cite:tei-epigraphie 1514}.
 
-## The tomb and location
-The TEI fiche describes the türbe as "Emir Erdoğmuş (Tatarhaniler) Türbesi" near the Seyyid Burhaneddin türbe on Talas Caddesi, Kayseri {cite:tei-epigraphie 1514}. The funerary inscription records the amir's death; the date is conventionally treated as the tomb's construction date.
+## The text
+Its text is: "This is the shrine of the amir Ardaghmish, in the months of the year nine and forty and seven hundred" {cite:tei-epigraphie 1514}.
 
-## Curatorial notes
-- Sources read: TEI fiche 1514; Wikidata item Q131391443.
-- The 749 AH (1348-1349 CE) date is funerary — Emir Erdoğmuş's death; conventionally treated as the tomb's construction date.
-- The TEI fiche calls the türbe "Tatarhaniler" — the amir's title, not a family name.
-- The tomb's exact construction date requires local sources.
+## Limits of the source
+The text does not say whether the date is that of the death or of the building, does not identify the amir, and the fiche does not explain his association with "Tatarhaniler".

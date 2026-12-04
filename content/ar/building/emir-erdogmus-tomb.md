@@ -4,20 +4,17 @@ lang: ar
 source_lang: ar
 translators: []
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-18)", model: "Devin", run: devin-building-18, source: "TEI-Épigraphie Islamicum fiche 1514; Wikidata candidate Q131391443" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-18), rewritten by verifier claude-sonnet-verifier-b18fix", model: "Devin", run: devin-building-18, source: "Thesaurus d'Epigraphie Islamique, fiche 1514" }
 ---
 
 ## الخلاصة
-تربة Emir Erdoğmuş ⁦(Tatarhaniler)⁩ قرب تربة Seyyid Burhaneddin في طلاس جادده قيصري، عليها نقش جنائزي مؤرخ سنة ٧٤٩هـ ⁦(١٣٤٨-١٣٤٩م)⁩ على رخام {cite:tei-epigraphie 1514}. والنقش «نص جنائزي» — تاريخ وفاة الأمير لا تاريخ بناء التربة {cite:tei-epigraphie 1514}.
+فوق باب ضريح الأمير أردوغموش ⁦(التتارخانيين)⁩ قرب ضريح السيد برهان الدين في شارع طلس بـ[[place/kayseri|قيصرية]] لوح رخامي بنص جنائزي بالعربية مؤرَّخ بسنة ٠٧٤٩هـ ⁦(١٣٤٨-١٣٤٩م)⁩ {cite:tei-epigraphie 1514}.
 
-## النقش على البوابة
-نقش عربي منقوش على رخام في إطار مستطيل من سطرين مفصولين بشريط زخرفي، على بوابة التربة {cite:tei-epigraphie 1514}. ويؤرخ سنة ٧٤٩هـ ⁦(١٣٤٨-١٣٤٩م)⁩ — «نص جنائزي» في تصنيف TEI.
+## اللوح
+لوح من الرخام فوق باب مدخل الضريح، في إطار مستطيل من سطرين يفصل بينهما إطار، بحروف بارزة بخط مسيّر، وتشير الفيشة إلى أنه ربما لا يزال في مكانه، وتصنّفه «نصاً جنائزياً»، وتنقله عن «الفهرس الزمني للنقوش العربية» {cite:tei-epigraphie 1514}.
 
-## التربة والموضع
-ملف TEI يصف التربة بأنها «Emir Erdoğmuş (Tatarhaniler) Türbesi» قرب تربة Seyyid Burhaneddin في طلاس جادده قيصري {cite:tei-epigraphie 1514}. والنقش الجنائزي يوثّق وفاة الأمير؛ والتاريخ يُعامل تقليديًا كتاريخ بناء التربة.
+## النص
+نصه: «هذا مشهد الأمير اردغمش في شهور سنة تسع وأربعين وسبعمائة» {cite:tei-epigraphie 1514}.
 
-## ملاحظات للمحققين
-- المصادر المقروءة: بطاقة TEI fiche 1514؛ سجل ويكيداتا Q131391443.
-- التاريخ ٧٤٩هـ ⁦(١٣٤٨-١٣٤٩م)⁩ هو تاريخ جنائزي — وفاة Emir Erdoğmuş؛ يُعامل تقليديًا كتاريخ بناء التربة.
-- ملف TEI يصف التربة بأنها «Tatarhaniler» — لقب الأمير لا اسم عائلة.
-- يحتاج تاريخ بناء التربة الدقيق إلى مصادر محلية.
+## حدود المصدر
+لا يذكر النص هل التاريخ تاريخ الوفاة أو البناء، ولا يعرّف بالأمير، ولا تفسّر الفيشة نسبته إلى «التتارخانيين».

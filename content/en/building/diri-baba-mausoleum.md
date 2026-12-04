@@ -2,22 +2,16 @@
 id: building/diri-baba-mausoleum
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-18), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-18)", model: "Devin", run: devin-building-18, source: "TEI-Épigraphie Islamicum fiche 36162; Wikidata candidate Q4273760" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-18), rewritten by verifier claude-sonnet-verifier-b18fix", model: "Devin", run: devin-building-18, source: "Thesaurus d'Epigraphie Islamique, fiche 36162" }
 ---
 
 ## Summary
-The Diri-baba mausoleum at Maragha, Azerbaijan, bears a builder's signature dated 805 AH / 1402-1403 CE in a piriform compartment beneath the dome's arch {cite:tei-epigraphie 36162}. The signature is a "maker's text", not a funerary text — it dates the construction, not a death {cite:tei-epigraphie 36162}.
+Fiche 36162 keeps an Arabic maker's signature in the Diri-baba mausoleum, beneath its dome; it places the mausoleum at [[place/maragha|Maragha]] and says the building "would be dated" to 0805 AH / 1402-1403 CE {cite:tei-epigraphie 36162}.
 
-## The builder's signature
-An Arabic signature is carved in a piriform compartment in the angle of the arch beneath the dome, probably distributed across several compartments invisible in the published reproduction {cite:tei-epigraphie 36162}. It is dated 805 AH / 1402-1403 CE — the likely construction date.
+## The signature
+In the angle of the arch under the dome, inside a pear-shaped compartment, is a register in raised cursive; the fiche classes the inscription as a "signature" and supposes that it is spread over several compartments not visible in the published picture {cite:tei-epigraphie 36162}. Only "Ustad Haji son of" is read, and the fiche gives O'Kane's translation as "[name] son of Ustad Haji", so the order of name and patronymic is not settled {cite:tei-epigraphie 36162}.
 
-## Location of the mausoleum
-The TEI fiche describes the mausoleum as "Dīrī-bābā" at Maragha; the museum record mentions Gobustan and a tomb built into the cliff — a location discrepancy needing verification {cite:tei-epigraphie 36162} {cite:wikidata Q4273760}.
-
-## Curatorial notes
-- Sources read: TEI fiche 36162; Wikidata item Q4273760.
-- TEI places the mausoleum at Maragha; the museum record mentions Gobustan — the discrepancy needs verification.
-- The signature is a "maker's text", not funerary; 805 AH (1402-1403 CE) dates the construction.
-- The museum record's "fifteenth century" is consistent with 805 AH.
+## What is not certain
+The part read carries no date, so 0805 AH is a date for the building that the fiche gives only as a possibility {cite:tei-epigraphie 36162}. The fiche places the mausoleum at Maragha in Iran, whereas the museum's preliminary record places it at Gobustan in Azerbaijan; this page does not decide the location.

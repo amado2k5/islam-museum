@@ -2,22 +2,19 @@
 id: building/deh-dome-tomb
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-18), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-18)", model: "Devin", run: devin-building-18, source: "TEI-Épigraphie Islamicum fiche 796; Wikidata candidate Q131391807" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-18), rewritten by verifier claude-sonnet-verifier-b18fix", model: "Devin", run: devin-building-18, source: "Thesaurus d'Epigraphie Islamique, fiche 796" }
 ---
 
 ## Summary
-The Deh Kubbe mausoleum ("the ten-dome tomb") on the bank of the Euphrates opposite the citadel at Birecik bears a funerary inscription dated 735 AH / 1334-1335 CE above a window {cite:tei-epigraphie 796}. The inscription is a "texte funéraire" — the occupant's death date, not the tomb's construction date {cite:tei-epigraphie 796}.
+Above a window of the mausoleum called "Deh Kubbe", on the bank of the Euphrates opposite the citadel at Birecik in Turkey, is a stone slab with an Arabic funerary text dated 0735 AH / 1334-1335 CE {cite:tei-epigraphie 796}.
 
-## The window inscription
-An Arabic inscription is carved on stone above the mausoleum's window, in two lines separated by a listel, in situ {cite:tei-epigraphie 796}. It is dated 735 AH / 1334-1335 CE — a "texte funéraire" in TEI's classification.
+## The slab
+The fiche describes a rectangular stone slab above the east window of the mausoleum, with two lines separated by a listel, in raised cursive letters, in situ; the text is taken from a photocopy of a photograph available to L. Kalus in 1995, so the reading is not complete {cite:tei-epigraphie 796}. The fiche classes the inscription as a "funerary text", not a construction text {cite:tei-epigraphie 796}.
 
-## Function
-The TEI fiche describes the monument as "Deh Kubbe" on the Euphrates bank opposite the citadel at Birecik; the record calls it Deh Dome Tomb — the "ten-dome" tomb {cite:tei-epigraphie 796}. The funerary inscription records the occupant's death, not the mausoleum's construction.
+## The text
+The text reads: "this blessed tomb" of the amir Muhammad ibn Nasr [?] ibn Ali [?] ibn al-Hajji Husayn, with several words in the line of descent marked uncertain by the reader, and ends "dated the year five and thirty and seven hundred" {cite:tei-epigraphie 796}. The fiche lists other readings of the words "this tomb" in Durukan and Bauden {cite:tei-epigraphie 796}.
 
-## Curatorial notes
-- Sources read: TEI fiche 796; Wikidata item Q131391807.
-- The TEI fiche files the monument as "Deh Kubbe" at Birecik on the Euphrates — the same "ten-dome" tomb the record calls Deh Dome Tomb.
-- The 735 AH (1334-1335 CE) date is funerary — the occupant's death, not the tomb's construction.
-- The mausoleum's construction date requires local sources.
+## Limits of the source
+The text does not say whether the date is that of the amir's death or of the building of the mausoleum, and the fiche does not explain the name "Deh Kubbe".

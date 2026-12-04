@@ -2,21 +2,16 @@
 id: building/dar-al-quran-al-rashaiyya
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-18), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-18)", model: "Devin", run: devin-building-18, source: "al-A'lam (Zirikli) biographical entry رشأ بن نظيف; Wikidata candidate Q141493631" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-18), rewritten by verifier claude-sonnet-verifier-b18fix", model: "Devin", run: devin-building-18, source: "al-A'lam (al-Zirikli), vol. 3 p. 20, entry Rasha ibn Nazif (Ibn Ma Sha' Allah)" }
 ---
 
 ## Summary
-Dar al-Qur'an al-Karim al-Rasha'iyya — "Dar al-Qur'an al-Rasha'iyya" in the dictionary — is one of the "Dar al-Qur'an" schools of Damascus, founded as a waqf by the qira'at scholar Rasha' ibn Nazif al-Dimashqi in the fifth century AH; it is the only one of the six Damascus "Dar al-Qur'an" foundations named explicitly in al-A'lam {cite:al-aalam s.v. رشأ بن نظيف}.
+The "Dar al-Qur'an al-Rasha'iyya" is a house in [[place/damascus|Damascus]] that al-A'lam, in its entry on the reciter Rasha ibn Nazif, ascribes to him on the authority of al-Dhahabi, and describes as endowed for the Qur'an reciters {cite:al-aalam vol. 3 p. 20}.
 
-## The endowment for the qurra'
-Al-A'lam (Zirikli), in its entry on Rasha' ibn Nazif al-Dimashqi — a qira'at scholar who lived in Damascus and died after 444 AH — cites al-Dhahabi in recording that he had in Damascus a waqf "for the qurra' up to al-Shamisatiyya, called Dar al-Qur'an al-Rasha'iyya" {cite:al-aalam s.v. رشأ بن نظيف}. The institution was thus an endowment for students of the Qur'anic readings, extending from al-Shamisatiyya, a district of Damascus's outskirts, across Syria.
+## What the entry says
+Al-A'lam has an entry for Rasha ibn Nazif ibn Ma Sha' Allah al-Dimashqi, Abu al-Hasan, a reciter and scholar whose family came from al-Ma'arra; it says he studied in Egypt, Syria and Iraq and lived in Damascus, and gives his dates as 0370-0444 AH {cite:al-aalam vol. 3 p. 20}. It then quotes al-Dhahabi that he had in Damascus a house endowed for the reciters "up to al-Shumaysatiyya", called "Dar al-Qur'an al-Rasha'iyya" {cite:al-aalam vol. 3 p. 20}.
 
-## The other "Dar al-Qur'an" schools
-The dictionary records other Damascus "Dar al-Qur'an" schools named after their founders, including Ibn al-Jazari's school called "Dar al-Qur'an" {cite:al-aalam s.v. ابن الجزري}; the text of Rasha' ibn Nazif is the only one that names its foundation explicitly.
-
-## Curatorial notes
-- Sources read: the Rasha' ibn Nazif and Ibn al-Jazari entries in Zirikli's al-A'lam; Wikidata item Q141493631.
-- This is the only institution of the six "Dar al-Qur'an" foundations in the dossier explicitly named in al-A'lam.
-- The institution's location in Damascus and the date of its endowment require local sources; the dictionary gives no date for the waqf.
+## Limits of the source
+The entry does not explain the phrase "up to al-Shumaysatiyya", and it gives no date for the endowment and no description of the building {cite:al-aalam vol. 3 p. 20}. The entry puts the house in Damascus, whereas the museum's preliminary record places it in Yemen; this page follows the source.

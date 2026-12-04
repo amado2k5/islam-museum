@@ -2,25 +2,19 @@
 id: building/buyuk-aga-medrese
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-18), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-18)", model: "Devin", run: devin-building-18, source: "TEI-Épigraphie Islamicum fiche 11936; Wikidata candidate Q16255962" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-18), rewritten by verifier claude-sonnet-verifier-b18fix", model: "Devin", run: devin-building-18, source: "Thesaurus d'Epigraphie Islamique, fiche 11936" }
 ---
 
 ## Summary
-The Büyük Ağa Medrese in Amasya — originally called Kapı Agası — bears a construction inscription dated 894 AH / 1488-1489 CE on its portal; the inscription is now in Amasya Museum, not in situ {cite:tei-epigraphie 11936}.
+The inscription thesaurus records a madrasa in [[place/amasya|Amasya]] originally called the Kapı Ağası madrasa and also known as the Büyük Ağa madrasa, and keeps its construction slab dated 0894 AH / 1488-1489 CE, now in the Amasya Museum {cite:tei-epigraphie 11936}.
 
-## The portal inscription
-An Arabic construction inscription is carved in stone on the school's portal, in five lines, in a frame on stone {cite:tei-epigraphie 11936}. It is dated 894 AH / 1488-1489 CE — a "texte de construction" in TEI's classification.
+## The slab
+The slab was originally above the madrasa's portal; in the 1940s it fell and broke into pieces, and it was later moved, incomplete, to the Amasya Museum, no. 024-143, acquired in 1973; it is of stone, in five lines of naskh {cite:tei-epigraphie 11936}.
 
-## The inscription's location
-The five-line inscription is now in the Amasya Museum (no. 024-143, acquired 1973), not on the portal {cite:tei-epigraphie 11936}. TEI notes that the inscription text is identical to that of fiche 11554 but with the year 888 H. instead of 894 H. — a six-year difference in date.
+## The text
+The text says that the "owner of good works" Husayn Ağa ibn Abd al-Mu'in, known as Kapı Ağası, built this building at the exalted threshold of the sultan Bayezid ibn Muhammad Khan, in the days of his rule, in the year "four and ninety and eight hundred", with a prayer for the sultan and for the builder {cite:tei-epigraphie 11936}.
 
-## The eponym
-The school was originally known as Kapı Agası then Büyük Ağa medresesi {cite:tei-epigraphie 11936}. TEI notes that the physical medrese in Amasya reportedly bears no visible inscription today.
-
-## Curatorial notes
-- Sources read: TEI fiche 11936; Wikidata item Q16255962.
-- TEI notes that the inscription text matches fiche 11554 but with a different year (888 H. vs 894 H.); the discrepancy is confirmed.
-- The school bears no visible inscription today; the inscription is in the museum.
-- The date of restoration or re-inscription requires local sources.
+## What the fiche points out
+The text of the slab is identical to that of fiche 11554, but the year there is 0888 AH {cite:tei-epigraphie 11936}. The fiche adds that the building called the Kapı Ağası madrasa exists, and that a description of it in the 1972 survey of waqf monuments of Turkey mentions no inscription but gives 0894 AH as its date of construction {cite:tei-epigraphie 11936}.
