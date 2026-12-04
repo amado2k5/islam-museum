@@ -2,8 +2,8 @@
 id: group/bayt-al-hikma
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/group/bayt-al-hikma.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/group/bayt-al-hikma.md}
 ---
 ## Visión general
 La Casa de la Sabiduría era un tesoro de conocimiento y libros en Bagdad. Sahl ibn Harun, jefe de la Casa de la Sabiduría, estaba a cargo de ella, y luego Salm. Allí se hacía copia para al-Rashid y al-Ma'mun. {cite:fihrist-ibn-al-nadim p.339-340,358}
@@ -17,3 +17,6 @@ Ahmad Amin sostiene que su fundador fue, en apariencia, al-Rashid, quien sentó 
 También dice que al-Ma'mun escribió al rey de los romanos pidiendo permiso para enviar las ciencias antiguas que eligiera entre las almacenadas en sus tierras, y el rey accedió tras vacilación. Envió un grupo de hombres, entre ellos al-Hajjaj ibn Matar, Ibn al-Bitriq y Salm, jefe de la Casa de la Sabiduría. {cite:duha-islam p.426-427}
 
 También dice que cuando al-Ma'mun hizo una tregua con el gobernante de Chipre, le pidió una biblioteca de libros griegos; el gobernante la envió, y al-Ma'mun nombró a Sahl ibn Harun su guardián. {cite:duha-islam p.426-427}
+
+## Su fin
+El artículo sobre Bayt al-Hikma en el TDV İslâm Ansiklopedisi afirma que este centro, que durante más de quinientos años fue fuente para el mundo islámico del saber, fue incendiado y destruido por [[person/hulagu|Hulagu]] en 1258. {cite:dia-beytulhikme beytulhikme} Véase [[event/sack-of-baghdad-656|El saqueo de Bagdad]] por lo que dice esa misma enciclopedia sobre las bibliotecas de la ciudad.

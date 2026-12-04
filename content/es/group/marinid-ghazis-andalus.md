@@ -2,8 +2,8 @@
 id: group/marinid-ghazis-andalus
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/group/marinid-ghazis-andalus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/group/marinid-ghazis-andalus.md}
 ---
 ## Visión general
 Son los Ai'as, descendientes de Abd al-Haqq ibn Abd al-Haqq de los meriníes, que cruzaron a al-Ándalus como voluntarios para la guerra santa desde el año 661, según Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar p.2034}

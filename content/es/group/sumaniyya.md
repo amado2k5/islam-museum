@@ -2,8 +2,8 @@
 id: group/sumaniyya
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/group/sumaniyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/group/sumaniyya.md}
 ---
 ## Visión general
 Los Sumaniyya son una comunidad cuyo profeta, dice Ibn al-Nadim, fue Budasaf. Él dice que la mayoría de la gente más allá del Oxus siguió esta doctrina antes del Islam y en tiempos antiguos. {cite:fihrist-ibn-al-nadim p.484}

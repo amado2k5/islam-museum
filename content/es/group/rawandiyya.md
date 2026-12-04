@@ -2,8 +2,8 @@
 id: group/rawandiyya
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/group/rawandiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/group/rawandiyya.md}
 ---
 ## Visión general
 Los Rawandiyya, según al-Mas'udi, eran chiíes de los hijos de al-Abbas ibn Abd al-Muttalib, de Jorasán y de otros lugares. Sostenían que la persona con más derecho al imamato después del Profeta era al-Abbas, porque era su tío, heredero y pariente. {cite:muruj-al-dhahab p.224}
