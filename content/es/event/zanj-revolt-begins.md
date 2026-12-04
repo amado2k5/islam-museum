@@ -2,13 +2,13 @@
 id: event/zanj-revolt-begins
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/zanj-revolt-begins.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/zanj-revolt-begins.md}
 ---
 ## Visión general
-Las fuentes difieren en cuanto al año en que el [[person/sahib-al-zanj|Sahib al-Zanj]] apareció cerca de Basra. Al-Tabari afirma que apareció en el Éufrates de Basra, en Shawwal del 255 H, y que a su alrededor se reunieron los Zanj que habían estado trabajando en la limpieza de las marismas salinas. {cite:tabari-tarikh-abu-al-fadl j.9 p.410}
+Las fuentes difieren en el año en que la [[person/sahib-al-zanj|Sahib al-Zanj]] apareció cerca de Basora. Al-Tabari dice que apareció en el Éufrates de Basora en Shawwal 255 H, y reunió a él a los Zanj que habían estado despejando las salinas. {cite:tabari-tarikh-abu-al-fadl j.9 p.410}
 
-## Los diferentes relatos
-Al-Tabari afirma en otro lugar que su llegada a Basra fue en el 254 H. {cite:tabari-tarikh-abu-al-fadl j.9 p.411} Según al-Mas'udi, su aparición tuvo lugar en Bi'r Nakhl, en la ciudad de Fath y en el Karkh de Basra, la noche del jueves, tres días antes del final del Ramadán del 255 H, durante el califato de al-Muhtadi. {cite:muruj-al-dhahab p.568}
+## Los diferentes informes
+Al-Tabari dice en otro lugar que su llegada a Basora fue en el año 254 H. {cite:tabari-tarikh-abu-al-fadl j.9 p.411} Según al-Mas'udi, su aparición fue en Bi'r Nakhl, en la ciudad de Fath y en el Karkh de Basora, la noche del jueves, tres noches antes del final del Ramadán 255 H, en el califato de al-Muhtadi. {cite:muruj-al-dhahab p.568}
 
-Al-Suyuti afirma que los enfrentamientos con los Zanj continuaron desde el califato de al-Mu'tamid, en el 256 H, hasta el 270 H, momento en que su líder fue asesinado. {cite:tarikh-khulafa-minhaj-1434 p.564}
+Al-Suyuti afirma que los combates con los Zanj continuaron desde el califato de al-Mu'tamid en 256 H hasta 270 H, cuando su líder fue asesinado. {cite:tarikh-khulafa-minhaj-1434 p.564}

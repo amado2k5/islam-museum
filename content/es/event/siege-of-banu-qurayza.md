@@ -2,14 +2,21 @@
 id: event/siege-of-banu-qurayza
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/event/siege-of-banu-qurayza.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/siege-of-banu-qurayza.md}
 ---
-## Resumen
-La mañana en que los musulmanes regresaron de la Zanja a Medina y habían depuesto las armas, Jibril vino al Profeta ordenándole marchar contra los Banu Qurayza; el Profeta llamó a sus compañeros: «que nadie rece la oración de la tarde salvo entre los Banu Qurayza» — y los musulmanes marcharon contra ellos, tres mil combatientes, con [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] portando el estandarte. {cite:sahih-al-bukhari}
+En la mañana del día en que los musulmanes regresaron de la trinchera a Medina y dejaron las armas, Gabriel se acercó al Profeta y le ordenó marchar hacia Banu Qurayza, y el Profeta gritó a sus compañeros: 'Nadie debe rezar Asr excepto en Banu Qurayza.' Los musulmanes marcharon hacia ellos con tres mil combatientes y llevaron la bandera [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]. {cite:sahih-al-bukhari}
 
-Sus fortalezas fueron asediadas durante veinticinco noches hasta que el asedio los agotó y Dios arrojó el terror en sus corazones; su jefe [[person/kaab-ibn-asad|Ka'b ibn Asad]] les ofreció tres cursos de acción, y todos los rechazaron. Entonces descendieron al juicio del Mensajero de Dios; sus aliados aws le pidieron que los tratara con benevolencia como había tratado a los Banu Qaynuqa', y las partes acordaron el arbitraje del jefe de los Aws, [[person/sad-ibn-muadh|Sa'd ibn Mu'adh]]. {cite:mubarakpuri-raheeq}
+Así que el asedio impuesto a sus fortalezas durante veinticinco noches hasta que los agotó, Dios sembró terror en sus corazones y les presentó a su amo. [[person/kaab-ibn-asad|Ka'b ibn Asad]] tres cualidades que rechazó todas; luego se sometieron al juicio del Mensajero de Dios. Sus aliados pidieron al Aws que los tratara bien como había hecho con Banu Qaynuqa, por lo que el pueblo se vio obligado a juzgar al amo del Aws [[person/sad-ibn-muadh|Saad bin Muadh]]. {cite:mubarakpuri-raheeq}
 
-Sa'd había sido herido en el antebrazo por una flecha el día de la Zanja y se le había levantado una tienda en la mezquita; montó en un asno y llegó llevado en volandas. De pie ante el Profeta y la concurrencia dijo: «Dictamino que los hombres combatientes sean muertos, que la descendencia y las mujeres sean tomadas cautivas y que los bienes sean repartidos». El Profeta le dijo: «Has juzgado entre ellos con el juicio de Dios desde encima de los siete cielos». {cite:sahih-al-bukhari}
+Sa'd había herido a su hombre ennegrecido con una flecha el día de la trinchera, y se le levantó una tienda en la mezquita. Montó un burro y vino llevándolo. Cuando se presentó ante el Profeta y el pueblo, dijo: "Decreto que se maten las mujeres que combaten, que se capturen las descendencias y las mujeres, y que se reparta la riqueza." El Profeta le dijo: "Las he juzgado por el juicio de Dios desde lo alto de los siete cielos." {cite:sahih-al-bukhari}
 
-Se cavaron zanjas para ellos en el mercado de Medina y el juicio se ejecutó sobre sus hombres combatientes — entre ellos Huyayy ibn Akhtab, que había cumplido su promesa a Ka'b y había entrado con él en la fortaleza. Dios respondió a la súplica de Sa'd: su herida había sanado hasta que su ojo halló reposo respecto de Qurayza; luego su vena reventó en la mezquita y murió mártir — y el Trono del Misericordioso se estremeció con su muerte. {cite:sahih-al-bukhari}
+Se cavaron trincheras para ellos en el mercado de la ciudad, y la regla se cumplió en su lucha. Entre ellos estaba Huyay ibn Akhtab, que había cumplido su pacto con Ka'b y entró en la fortaleza con él. Dios respondió a la plegaria de Sa'd cuando su herida sanó hasta que su ojo fue alcanzado por Qurayza. Entonces su herida en la mezquita explotó, y murió como mártir, y el trono del Misericordioso se sacudió con su muerte. {cite:sahih-al-bukhari}
+
+## Ali en Bani Qurayza (Al-Sallabi)
+Era [[person/ali-ibn-abi-talib|Ali]] Fue el abanderado del Profeta en primera línea en la batalla de Banu Qurayza. Cuando los musulmanes sitiaron sus fortalezas, llamó al Batallón de la Fe, y él y [[person/zubayr-ibn-al-awwam|Al Zubair]] {cite:sallabi-ali-vol1 p.99}. El libro menciona que los Banu Qurayza no descendieron inicialmente tras un fallo [[person/sad-ibn-muadh|Saad bin Muadh]], y luego se abalanzaron sobre él {cite:sallabi-ali-vol1 p.99}.
+
+El libro narra que Sa'had dictaminó que sus combatientes fueran asesinados, que se capturaran mujeres y descendencia, que se dividieran las riquezas, y que Ali y al-Zubair estuvieron entre quienes iniciaron el asesinato {cite:sallabi-ali-vol1 p.99}. Cita esto de Ibn Hisham y lo presenta aquí sin ningún juicio por su parte {cite:sallabi-ali-vol1 p.99}.
+
+## Notas para investigadores
+- La sentencia es cuestionada; en el libro se presenta como la opinión de Al-Sallabi (Ahl al-Sunnah), y aún no se ha añadido ninguna opinión académica ni de otro tipo basada en una referencia específica.
