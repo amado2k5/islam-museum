@@ -2,11 +2,16 @@
 id: person/ali-ibn-yahya-al-zayri
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ali-ibn-yahya-al-zayri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ali-ibn-yahya-al-zayri.md}
 ---
 ## خلاصہ
 علی ابن یحییٰ بن تمیم السنحاجی الزرعی، افریقیہ کے گورنر؛ ان کے والد نے انہیں اپنا حکمران مقرر کیا۔ جب ان کے والد کا انتقال ہوا، تو ان کے علاقے کے اشرافیہ ایک خط کے گرد جمع ہوئے جو انہوں نے انہیں لکھا تھا اور انہیں فورا شرکت کا حکم دیا تھا۔ وہ عید فطر کے دوسرے دن دوپہر پہنچے اور جمعہ کی صبح، 13 ذوالحجہ کو عوام کے سامنے بیٹھے اور انہوں نے امارت قبول کی۔ {cite:wafayat-ayan}
 
 ## سوانح حیات
 ان کے معاملات ان کی وفات تک جاری رہے، جس کے بعد انہیں ان کے بیٹے الحسن ابن علی کے سپرد کر دیا گیا۔ {cite:wafayat-ayan}
+
+## ال عالم، الزرکالی کی کتاب
+الزرکالی کا ترجمہ علی ابن یحییٰ بن تمیم بن المعز السنحاجی ⁦(000 - 515 ہجری = 000 - 1121 عیسوی)⁩ ہے، جو افریقیہ کا حکمران تھا۔ ذکر ہے کہ وہ اپنے والد کی وفات کے بعد 509 ہجری میں صفاقس میں اس کے جانشین بنے، لہٰذا وہ اگلے دن مہدی پہنچے اور وہاں آباد ہو گئے۔ تیونس ایک شہزادے کے قبضے میں تھا، لیکن علی نے اسے اس سے واپس لے لیا۔ {cite:al-aalam vol. 5 p. 32}
+
+ان کے اور بدو کے درمیان تنازعات جاری رہے، اور ان کے ساتھ ان کی صورتحال ان کے والد اور دادا جیسی ہی تھی۔ ان کے اور سسلی کے حکمران راجر دوم کے درمیان کشیدگی بڑھ گئی، اس لیے انہوں نے سسلی پر حملہ کرنے کی تیاری کی، لیکن ان کی موت جلد ہی ہوئی۔ الزرکالی انہیں بہادر اور پرعزم قرار دیتے ہیں۔ {cite:al-aalam vol. 5 p. 32}
