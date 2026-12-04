@@ -2,8 +2,8 @@
 id: person/mohsin-ul-mulk
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mohsin-ul-mulk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mohsin-ul-mulk.md}
 ---
 ## Resumen
 Nawab Mohsin-ul-Mulk, nacido como Syed Mir Mehdi Ali (9 de diciembre de 1837 – 16 de octubre de 1907), fue un político musulmán indio, el asociado más cercano y sucesor de Syed Ahmad Khan en el Movimiento de Aligarh, y uno de los fundadores de la Liga Musulmana de Toda la India en 1906. Sirvió al estado de Hyderabad durante dos décadas, donde el Nizam le otorgó los títulos de Munir Nawaz Jang (1884) y Nawab Mohsin-ul-Mulk (1887). Nacido en una familia chií, aceptó el credo suní y lo defendió en su libro *Ayat-i Bayanat*. {cite:wikipedia-mohsin-ul-mulk-en} {cite:nadwi-mohsin-ul-mulk}

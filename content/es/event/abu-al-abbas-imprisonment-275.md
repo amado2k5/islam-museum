@@ -2,12 +2,12 @@
 id: event/abu-al-abbas-imprisonment-275
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma:27b, run locally with Ollama), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: 'translategemma:27b', run: local-mt-es-2026-11-18, source: content/en/event/abu-al-abbas-imprisonment-275.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/abu-al-abbas-imprisonment-275.md}
 ---
 
 ## Resumen
-En 275 H, Abu Ahmad al-Muwaffaq encarceló a su hijo, Abu al-Abbas, quien más tarde sería conocido como al-Mu'tadid billah. Sus seguidores se amotinaron y se armaron, y Bagdad se sumió en el caos. {cite:muntazam-ibn-al-jawzi p. 98}
+En 275 H Abu Ahmad al-Muwaffaq encarceló a su hijo Abu al-Abbas, más tarde conocido como al-Mu'tadid billah. Sus seguidores se amotinaron y tomaron las armas, y Bagdad quedó sumida en el caos. {cite:muntazam-ibn-al-jawzi p. 98}
 
 ## La escena
-Los sirvientes del joven príncipe se armaron, hasta que el propio Abu Ahmad salió y llegó a al-Rusafa. Les dijo: "¿Qué os pasa? ¿Pensáis que os preocupáis más por mi hijo de lo que lo hago yo? Él es mi hijo, y yo necesitaba corregirlo". Y se dispersaron. Esto ocurrió el martes, el sexto de Shawwal. Cuatro años después, Ja'far al-Mufawwad fue destituido de la sucesión al trono, y en 279 H, Abu al-Abbas hizo que se le jurara lealtad en su propio nombre en ese puesto. {cite:muntazam-ibn-al-jawzi p. 98,122-123}
+Los asistentes del joven príncipe se armaron, hasta que el propio Abu Ahmad salió a caballo y llegó hasta al-Rusafa. Les dijo: "¿Qué os pasa? ¿Creéis que os importa más mi hijo que yo? Él es mi hijo, y necesitaba corregirle." Y se dispersaron. Esto fue el martes, día seis de Shawwal. Cuatro años después, Ja'far al-Mufawwad fue removido de la apariencia de heredero, y en el año 279 H Abu al-Abbas hizo que se jurara lealtad en su propio nombre en ese cargo. {cite:muntazam-ibn-al-jawzi p. 98,122-123}

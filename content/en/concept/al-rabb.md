@@ -2,13 +2,23 @@
 id: concept/al-rabb
 lang: en
 source_lang: ar
-translators: [draft, machine-assisted, not yet reviewed]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-rabb.md}
 ---
 ## Summary
-"Rabb" in Arabic speech has several senses: the lord who is obeyed among his people, the one who sets a thing right, and the owner of a thing. Al-Tabari reads "Lord of the worlds" as joining all three: God is the sayyid who has no like, the one who sets the affairs of His creation right with the blessings He has poured out, and the owner to whom creation and command belong. {cite:tafsir-tabari-shakir-v01 p. 141} {cite:tafsir-tabari-shakir-v01 p. 142}
+"Lord" in Arabic speech comes in various meanings, including the master who is obeyed among them, the one who reconciles something, and the owner of something, all of which refer to these three meanings. Al-Tabari combined the three meanings in his interpretation of "Lord of the Worlds," saying: God is the master who has no equal, the reformer commands His creation with His blessings bestowed upon them, and the owner who owns creation and command. {cite:tafsir-tabari-shakir-v01 p. 141} {cite:tafsir-tabari-shakir-v01 p. 142}
 
-## The senses of rabb among the Arabs
-Al-Tabari supports each sense with verse. The lord who is obeyed is called rabb, as in a line of Labid on "the lord of Kinda"; the one who sets a thing right is called rabb, as in verses of al-Farazdaq and of al-Nabigha of Dhubyan; and the owner of a thing is called its rabb. He also uses a line of 'Alqama ibn 'Abda where the word means the one who keeps a matter in order. The editor notes that the attribution of some of these lines is uncertain. {cite:tafsir-tabari-shakir-v01 p. 141} {cite:tafsir-tabari-shakir-v01 p. 142}
+## The meanings of the Lord among the Arabs
+Al-Tabari cites each meaning from pre-Islamic and Islamic poetry: the master of the obedient is called 'Ribba' as in Labid's statement about 'Rab Kinda'; the one who repairs something is called 'Ruba' as in the words of Al-Farazdaq and Nabigha Banu Dhubyan; and the owner of something is called 'Rabbah'. The meaning appears in 'Islah and Al-Damama' as in the statement of Alqama ibn Abduh. The editor mentioned differences in attributing some of these verses. {cite:tafsir-tabari-shakir-v01 p. 141} {cite:tafsir-tabari-shakir-v01 p. 142}
 
-## Lord of the worlds in Ibn Abbas
-Al-Tabari gives a report from Ibn Abbas, through Abu Rawq and al-Dahhak, that the Lord of the worlds is the one to whom all creation belongs: the heavens and all in them, the earths and all in them and between them, what is known and what is not known, and that nothing resembles Him. {cite:tafsir-tabari-shakir-v01 p. 142} {cite:tafsir-tabari-shakir-v01 p. 143}
+## The Lord of the Worlds according to Ibn Abbas
+Al-Tabari transmits a narration from Ibn Abbas through Abu Ruq, from Al-Dahhak in the interpretation of 'Lord of the Worlds,' that Allah is the One who owns all creation: the heavens and what is in them, the earth and what is in them and what is between them, what He knows and what He does not know, and that nothing resembles Him. {cite:tafsir-tabari-shakir-v01 p. 142} {cite:tafsir-tabari-shakir-v01 p. 143}
+
+## In the Encyclopedia of Islamic Content
+The card defines the name "The Lord" as the Master Owner who rectifies the affairs of others and nurtures all His creation through His management and various blessings. It also quotes from Al-Tabari, Ibn Taymiyyah, Ibn Al-Qayyim, and Sa'di, stating that it is among the established names of Allah Almighty, although most of those who wrote about the Most Beautiful Names mentioned Him {cite:islamenc 104/1544}.
+
+It is mentioned among the places of the name in the Qur'an: [[passage/quran-1-2|1:2]]، [[passage/quran-2-131|2:131]]، [[passage/quran-55-17|55:17]] {cite:islamenc 104/1544}.
+
+The card defines the name 'Lord of the Worlds' as the Master, the Owner who reforms others and nurtures all His creation through management and various blessings. It quotes Al-Tabari in its meaning, stating that Ibn Taymiyyah and Al-Sharbasi are mentioned in the names {cite:islamenc 104/1637}.
+
+It is mentioned among the places of the name in the Qur'an: [[passage/quran-1-2|1:2]]، [[passage/quran-2-131|2:131]]، [[passage/quran-5-28|5:28]] {cite:islamenc 104/1637}.

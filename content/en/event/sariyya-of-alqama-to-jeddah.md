@@ -2,24 +2,25 @@
 id: event/sariyya-of-alqama-to-jeddah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/sariyya-of-alqama-to-jeddah.md}
 ---
 
 ## Summary
-A raid the Prophet sent in Rabi' al-Akhir of year 9 AH, under the leadership of [[person/alqama-ibn-mujazziz|Alqama ibn Mujazziz al-Mudliji]] with three hundred fighters, against men of Abyssinia who had gathered near the coasts of Jeddah to carry out piracy against the people of Mecca. {cite:mubarakpuri-raheeq p.426}
+A company sent by the Prophet in Rabi' al-Thani in the year 9 AH under the leadership of [[person/alqama-ibn-mujazziz|Alqama bin Mujazzaz Al-Mudlaji]] Three hundred fighters from Abyssinia gathered near the coasts of Jeddah to carry out acts of piracy against the people of Mecca. {cite:mubarakpuri-raheeq ص426}.
 
-## The raid
-Alqama crossed the sea until he reached an island where the pirates were entrenched. When they heard of the Muslims' approach they fled, and the mission ended without fighting. {cite:mubarakpuri-raheeq p.426}
+## The news of the secrecy
+He ventured into the sea until he reached an island where the pirates were fortified. When they heard the Muslims were approaching, they fled, and the mission ended without a fight {cite:mubarakpuri-raheeq ص426}.
 
 ## For young visitors
-A large detachment of three hundred men went out to protect the Red Sea coast from pirates who attacked Mecca's caravans. The pirates fled when they heard that they were coming.
+A large detachment of three hundred men set out to protect the Red Sea coast from pirates attacking Mecca's caravans, but the pirates fled when they heard of their arrival.
 
-## Ibn Hisham's account
-Ibn Hisham gives another reason for the dispatch. When Waqqas ibn Mujazziz al-Mudliji was killed on the day of [[event/expedition-of-dhu-qarad|Dhu Qarad]], [[person/alqama-ibn-mujazziz|Alqama ibn Mujazziz]] asked the Prophet to send him in pursuit of the people, so that he might avenge him among them. {cite:ibn-hisham-saqqa 4/289} He reports, on the authority of Abd al-Aziz ibn Muhammad, from Muhammad ibn Amr ibn Alqama, from Umar ibn al-Hakam ibn Thawban, from [[person/abu-said-al-khudri|Abu Sa'id al-Khudri]], who was in the army, that when Alqama had reached the end of his raid, or was on part of the road, he gave leave to a group from the army and appointed over them [[person/abdullah-ibn-hudhafa-al-sahmi|Abdullah ibn Hudhafa al-Sahmi]], who had a playful nature. {cite:ibn-hisham-saqqa 4/289}
+## The Narration of Ibn Hisham
+Ibn Hisham narrates another reason for the resurrection: when Waqqas ibn Mujazz al-Mudlaji was killed on [[event/expedition-of-dhu-qarad|The monkey]] Ask [[person/alqama-ibn-mujazziz|Alqama bin Mujazez]] The Prophet to send him among the people to realize His revenge against them. {cite:ibn-hisham-saqqa 4/289} It is mentioned from Abdul Aziz bin Muhammad from Muhammad bin Amr bin Alqamah from Umar bin Al-Hakam bin Thawban from [[person/abu-said-al-khudri|Abu Saeed Al-Khudri]], and it was in the army: when Alqama reached the head of his invaders or was on some road, he authorized a group of the army and appointed them [[person/abdullah-ibn-hudhafa-al-sahmi|Abdullah bin Hudhafa Al-Sahmi]] It had humor. {cite:ibn-hisham-saqqa 4/289}
 
-## Ibn Hudhafa's joke
-Ibn Hudhafa lit a fire and said to the men: "Do I not have your hearing and obedience?" They said: "Yes." He said: "Then I command you, by my right and my authority, to leap into this fire." Some of them began to gird themselves, that is, to tie their garments tight at the waist, until he thought they were about to leap into it. Then he said: "Sit down; I was only joking with you." {cite:ibn-hisham-saqqa 4/289} When they came back, this was mentioned to the Prophet, and he said: "Whoever among them commands you to disobey, do not obey him." {cite:ibn-hisham-saqqa 4/289} Ibn Hisham reports, on the authority of Muhammad ibn Talha, that Alqama returned with his companions and met with no plot. {cite:ibn-hisham-saqqa 4/289}
+## Ibn Hudhafah's joke
+Ibn Hudhafah lit a fire and said to the people: Do I not have to listen and obey you? They said: Yes; he said: I am determined to obey you by my right and obedience unless you leap into this fire. Some of them stood up, tightening their garments around their waists, until they thought they were leaping there, so he said: Sit down, for I was just laughing with you. {cite:ibn-hisham-saqqa 4/289} He mentioned this to the Prophet after they had arrived, saying: Whoever commands you to commit a disobedience among them, do not obey him. {cite:ibn-hisham-saqqa 4/289} Ibn Hisham mentions from Muhammad ibn Talha that Alqama returned with his companions and did not encounter any plot. {cite:ibn-hisham-saqqa 4/289}
 
-## Marks of the narration
-- Ibn Hisham does not mention Jeddah or Abyssinia. The cause he gives is the revenge for Waqqas, killed at Dhu Qarad (in year 6 AH according to the popular account). This does not match the date of Rabi' al-Akhir in year 9 AH taken from al-Rahiq al-Makhtum, so the date is disputed (needs_source). {cite:ibn-hisham-saqqa 4/289}
-- "After they came" ("bada an qadimu") appears in the text; one copy reads "qadimna" ("we came"). {cite:ibn-hisham-saqqa 4/289}
+## Novel Signs
+- Ibn Hisham does not mention Jeddah or Abyssinia; the reason for him is the revenge of Waqsā for the murdered man at Dhi Qard (in the well-known year 6 AH), which does not align with the date of Rabi' al-Thani in 9 AH, taken from sealed nectar, as the date is disputed (needs_source). {cite:ibn-hisham-saqqa 4/289}
+- "After they presented" and in the version "We Presented." {cite:ibn-hisham-saqqa 4/289}

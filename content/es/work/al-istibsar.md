@@ -2,8 +2,8 @@
 id: work/al-istibsar
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/work/al-istibsar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/work/al-istibsar.md}
 ---
-## Visión general
-"Al-Istibsar" (Perspicacia), un libro de al-Mas'udi [[person/al-masudi|al-Mas'udi]] sobre las doctrinas de los seguidores de religiones y sectas. Lo menciona al abordar la cuestión de la fe de Abd al-Muttalib, junto con su libro "Al-Maqalat fi Usul al-Diyanat" {cite:muruj-al-dhahab p. 447}.
+## Resumen
+"Al-Istibsar" es un libro de Al-Mas'udi ([[person/al-masudi|Al-Masoudi]]) en el artículo sobre Comunidades Religiosas y de Creencias. Se refirió a él en relación con la cuestión de la fe de Abdul Muttalib, junto con su libro "Artículos sobre los fundamentos de las religiones." {cite:muruj-al-dhahab p. 447}

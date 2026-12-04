@@ -2,22 +2,17 @@
 id: person/abdallah-ibn-ali-ibn-abdallah
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdallah-ibn-ali-ibn-abdallah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdallah-ibn-ali-ibn-abdallah.md}
 ---
+## Résumé
+Abdullah ibn Ali ibn Abdullah ibn al-Abbas fut l'un des chefs de la dynastie abbasside. Al-Baladhuri mentionne qu'il résidait à Bassorah et qu'Abu al-Asad fut celui qui l'amena à Koufa {cite:futuh-buldan-maarif-1407}.
 
-## Vue d'ensemble
-Abd Allah ibn Ali ibn Abd Allah ibn al-Abbas, l'un des Abbassides de premier rang. Al-Baladhuri dit qu'il résidait à Bassora, et qu'Abu al-Asad fut celui qui le fit entrer à Koufa. {cite:futuh-buldan-maarif-1407}
+## À Damas
+Al-Mas'udi raconte qu'il démolit le palais de Marwan Bahran, descendit et assiégea Damas, puis traversa la rivière Abu Fumus, tuant environ quatre-vingts hommes des Omeyyades {cite:muruj-al-dhahab p.232}.
 
-## En Syrie
-Al-Mas'udi rapporte qu'il démolit le palais de Marwan à Harran, s'établit devant Damas et l'assiégea, campa sur la rivière d'Abu Futrus, et tua quelque quatre-vingts hommes des Omeyyades. {cite:muruj-al-dhahab p.232}
+## Le différend avec Al-Mansur
+Il fit appel à lui-même parmi ceux du peuple du Levant qui étaient avec lui, affirmant que le boucher avait désigné le califat parmi ceux chargés de combattre Marwan. Il combattit aux côtés d'Abu Muslim pendant des mois, puis s'enfuit à Bassorah avec son frère Soliman {cite:muruj-al-dhahab p.279}. Selon Al-Baladhuri, les habitants de Bassorah se rassemblèrent à sa porte pour lui prêter allégeance, et Salomon les en empêcha ([[event/basra-crowd-abdallah-ibn-ali|Réunion du peuple de Bassorah]]) {cite:futuh-buldan-maarif-1407}.
 
-## Le conflit avec al-Mansur
-Il appela à lui-même les gens de Syrie qui étaient avec lui, prétendant qu'al-Saffah avait réservé le califat à celui qui serait désigné pour combattre Marwan. Lui et Abu Muslim se combattirent pendant des mois, puis il s'enfuit à Bassora chez son frère Sulayman. {cite:muruj-al-dhahab p.279} Chez al-Baladhuri, les gens de Bassora se rassemblèrent à sa porte pour lui prêter allégeance, et Sulayman les retint ([[event/basra-crowd-abdallah-ibn-ali|le rassemblement des gens de Bassora]]). {cite:futuh-buldan-maarif-1407}
-
-## Ses derniers jours
-Il resta neuf ans en prison, puis al-Mas'udi dit qu'al-Mansur ordonna sa mort, et il fut inhumé au cimetière d'Abu Suwayd à la porte de Syrie. {cite:muruj-al-dhahab p.293-294}
+## Sa dernière commande
+Il resta neuf ans en prison, puis Al-Mas'udi raconte qu'Al-Mansur ordonna son exécution et qu'il fut enterré au cimetière Abu Suwaid à Bab al-Sham {cite:muruj-al-dhahab p.293-294}.

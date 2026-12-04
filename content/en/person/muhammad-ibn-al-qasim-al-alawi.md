@@ -2,14 +2,15 @@
 id: person/muhammad-ibn-al-qasim-al-alawi
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muhammad-ibn-al-qasim-al-alawi.md}
 ---
 
 ## Overview
-Muhammad ibn al-Qasim ibn Ali ibn Umar ibn Ali ibn al-Husayn. The reports describe him as devout and pious in Kufa.
+Muhammad ibn al-Qasim ibn Ali ibn Umar ibn Ali ibn Ali ibn al-Husayn. Reports describe him as a religious and sophisticated man in Kufa.
 
-## Flight and imprisonment
-Al-Mu'tasim frightened him in 219 AH, and he fled to Khurasan and moved between Marw, Sarakhs, Taliqan and Nasa, and a great many people followed him. Then Abdallah ibn Tahir carried him to al-Mu'tasim, who imprisoned him in a vault in the garden at Samarra. {cite:muruj-al-dhahab p.443-444}
+## Escape and imprisonment
+Al-Mu'tasim frightened him in 219 AH, so he fled to Khorasan and moved between Marw, Sarakhs, Taliqan, and Nasa, and many people followed him. Then Abdullah ibn Tahir took him to Al-Mu'tasim, who imprisoned him in a cellar in the Samarra garden. {cite:muruj-al-dhahab p.443-444}
 
 ## His fate
-Accounts of his fate differ: it is said that he was killed by poison, and it is said that his followers breached the vault and brought him out, after which his trace was lost. Al-Mas'udi says that many of the Zaydis claim that he did not die and that he is the Mahdi of this community. {cite:muruj-al-dhahab p.443-444}
+Accounts differ regarding his fate: it is said he was killed by poison, and it is said that his followers broke into the vault and expelled him, after which he was lost. Al-Mas'udi says many Zaydis claim he did not die and that he was the Mahdi of this community. {cite:muruj-al-dhahab p.443-444}

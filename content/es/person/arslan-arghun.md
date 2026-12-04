@@ -2,11 +2,11 @@
 id: person/arslan-arghun
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/arslan-arghun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/arslan-arghun.md}
 ---
 ## Visión general
-Arslan Arghun b. Sultan Alp Arslan el Selyúcida — señor de Marw, Balkh, Nishapur y Tirmidh; un hombre tiránico y testarudo. {cite:shadharat-dhahab p. 394}
+Arslan Arghun b. Sultán Alp Arslan el selyúcida — señor de Marw, Balkh, Nishapur y Tirmidh; un hombre tiránico y testarudo. {cite:shadharat-dhahab p. 394}
 
 ## Su asesinato
 Un mameluco suyo lo mató en Damghan en 490, y su sobrino Barkiyaruq tomó Jorasán sin luchar. {cite:shadharat-dhahab p. 394}

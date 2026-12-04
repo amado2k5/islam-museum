@@ -2,9 +2,9 @@
 id: person/husayn-ibn-siddiq-al-ahdal
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/husayn-ibn-siddiq-al-ahdal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/husayn-ibn-siddiq-al-ahdal.md}
 ---
 
-## Visión general
-Husayn ibn Siddiq ibn Abd al-Rahman al-Ahdal, un erudito yemení. Nació en Bayat en el año 850 de la Hégira (1446 d. C.) y falleció en el año 903 de la Hégira (1497 d. C.). Dejó una extensa obra manuscrita. {cite:mawsuat-a3lam-ulama-adaba p.522}
+## Resumen
+Hussein bin Siddiq bin Abdul Rahman Al-Ahdal fue un erudito yemení. Nació en Bayat en el año 850 H (1446 d.C.) y murió en el 903 H (1497 d.C.). Escribió obras manuscritas. {cite:mawsuat-a3lam-ulama-adaba p.522}

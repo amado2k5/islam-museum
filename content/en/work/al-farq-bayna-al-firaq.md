@@ -2,41 +2,40 @@
 id: work/al-farq-bayna-al-firaq
 lang: en
 source_lang: ar
-translators: ["Claude Opus 5.5 (claude-opus-5-5)"]
-status:
-  review: published
-provenance: { generated_by: "Claude Code (OCR-harvest worker L)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "farq-bayn-al-firaq-khisht-ibn-sina pp. 1, 5, 7-10, 23-25, 28-29, 271-274; translated from the Arabic page" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/work/al-farq-bayna-al-firaq.md}
 ---
 ## Summary
-Al-Farq bayn al-Firaq wa-Bayan al-Firqa al-Najiya minhum ("The Difference between the Sects, and the Saved Group among Them") is a work on sects and doctrines by Abu Mansur [[person/al-baghdadi-abd-al-qahir-ibn-tahir|Abd al-Qahir ibn Tahir ibn Muhammad al-Baghdadi]] (d. 429 AH / 1037). {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 1} Its editor, Muhammad Uthman al-Khisht, notes that al-Baghdadi's scholarly lineage was Ash'ari: he studied with Abu Ishaq al-Isfara'ini, who studied with Abu al-Hasan al-Bahili, a student of [[person/al-ashari|Abu al-Hasan al-Ash'ari]]. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 7}
+"The Difference Between Sects and the Explanation of the Saved Sect Among Them" is a book on sects and articles by Abu Mansur [[person/al-baghdadi-abd-al-qahir-ibn-tahir|Abd al-Qahir ibn Tahir ibn Muhammad al-Baghdadi]] (d. 429 AH / 1037 AD). {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 1} Its editor, Muhammad Uthman Al-Khosht, mentions that Al-Baghdadi is Ash'ari in scholarly lineage, as he studied from Abu Ishaq Al-Isfarayini, who learned from Abu Al-Hasan Al-Bahili from [[person/al-ashari|Abu al-Hasan al-Ash'ari]]. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 7}
 
-## Why it was written
-The editor says al-Baghdadi states at the start that he wrote it at the request of his students, who asked him to explain the hadith on the community's division, show the differences among the sects and describe the saved group, and that he considered this a duty so that sound religion would be distinguished from "the caprices of the misguided sects", in his words. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 8} See: [[concept/al-iftiraq-al-ummah|The division of the community]].
+## Reason for its composition
+The editor says that al-Baghdadi explicitly states at the beginning of the book that he wrote it in response to his students who asked him to explain the hadith of the nation's division, to clarify to them the differences between sects and the features of the saved sect, and that he saw this as a duty to distinguish the upright religion from the "whims of misguided sects," as he put it. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 8} See also: [[concept/al-iftiraq-al-ummah|The Nation's Division]].
 
-## Its five chapters
-The book has five main chapters, each with sections: {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 8}
-1. **The transmitted hadith on the community's division**: he gives versions from Abu Hurayra, Abd Allah ibn Amr and Anas with his chains, and holds that the groups meant are groups in doctrine - divine unity, justice, prophecy, the return - not the legal schools. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 9} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 23} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 24} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 25}
-2. **How the community divided into seventy-three groups**, with what unites the groups that share the name of Islam; he reports the views of al-Ka'bi, the Karramiyya and others on who belongs to "the community of Islam". {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 9} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 28} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 29}
-3. **The doctrines of the sects of caprice** in eight sections: the Rafida, the Khawarij, the Mu'tazila and Qadariyya, the Murji'a, the Najjariyya, the Dirariyya, Bakriyya and Jahmiyya, the Karramiyya, and the anthropomorphists. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 9} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 10}
-4. **The groups that claimed Islam without belonging to it**, in al-Baghdadi's view, in seventeen sections, such as the Saba'iyya, the Batiniyya, the Maymuniyya and the Yazidiyya. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 10}
-5. **The features of the saved group**, which for him is Ahl al-Sunna wa-l-Jama'a, in seven sections: its classes, its salvation, its agreed principles, its view of the forebears, its refraining from declaring one another unbelievers, its virtues and leading figures, and its works in religion and the world. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 10} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 271}
+## Its five gates
+The book consists of five main chapters, each containing chapters: {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 8}
+1. **The transmitted hadith on the division of the nation**: In it, narrations from the hadiths of Abu Huraira, Abdullah ibn Amr, and Anas are cited with their chains of transmission, and it is established that the intended differences are the differences in beliefs in monotheism, justice, prophethood, and resurrection, not jurisprudential schools. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 9} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 23} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 24} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 25}
+2. **How the Ummah Splits into Seventy-Three Sects** It explains the unifying meaning of the sects united by the name of the Sect of Islam; it narrates the views of Al-Ka'bi, Al-Karamiyyah, and others regarding those who fall under the 'Ummah of Islam.' {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 9} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 28} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 29}
+3. **Detailed Articles on the Factions of Whims** in eight chapters: the Rafidah, the Kharijites, the Mu'tazilites, the Qadariyyah, the Murji'ah, the Najariyyah, the Darariyyah, the Bakriyyah, the Jahmiyyah, the Karamiyyah, and the Mashbiha. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 9} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 10}
+4. **The sects that joined Islam and not from it** from al-Baghdadi's perspective, divided into seventeen chapters, such as the Sabaeans, Batiniyyas, Maimunids, and Yazidis. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 10}
+5. **Descriptions of the Saved Sect**, which according to him are Ahl al-Sunnah wa al-Jama'ah, in seven chapters: their types, achieving their salvation, the principles they agreed upon, their statements on the Salaf, their infallibility from declaring each other unbelievers, their virtues and imams, and their effects on religion and worldly life. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 10} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 271}
 
-## His eight classes of Ahl al-Sunna
-Al-Baghdadi counts Ahl al-Sunna wa-l-Jama'a as eight classes: {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 272}
-1. theologians of the "affirmers of attributes" (sifatiyya) who mastered divine unity, prophecy, promise and threat and the imamate, and rejected both anthropomorphism and denial of attributes; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 272}
-2. the leading jurists of both the people of opinion and the people of hadith who held the sifatiyya's doctrines in the principles of religion; he includes the followers of [[person/malik-ibn-anas|Malik]], [[person/al-shafii|al-Shafi'i]], al-Awza'i, al-Thawri, [[person/abu-hanifa|Abu Hanifa]], Ibn Abi Layla, Abu Thawr, [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] and the Zahiris; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 272} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 273}
-3. the hadith scholars who knew the paths of transmission and the grounds of criticism and approval; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 273}
-4. the masters of literature, grammar and language in the manner of al-Khalil, Abu Amr ibn al-Ala', Sibawayh, al-Farra' and al-Asma'i; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 273}
-5. the scholars of the Qur'an readings and exegesis in accord with Ahl al-Sunna; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 273}
-6. the ascetic Sufis whose speech, "by way of statement and of allusion", followed the manner of the hadith scholars; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 273} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 274}
-7. those garrisoned on the Muslim frontiers; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 274}
-8. the common people of lands where the marks of Ahl al-Sunna prevail, who follow their scholars, whom - he says - the Sufis called "the filling of Paradise". {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 274}
+## The eight categories of Ahl al-Sunnah according to him
+Al-Baghdadi classifies Ahl al-Sunnah wal-Jama'ah into eight categories: {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 272}
+1. The theologians of the attributes who surrounded the chapters of monotheism, prophethood, promise, warning, and imamate, and disassociated themselves from analogy and negation; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 272}
+2. The imams of jurisprudence from both opinion and hadith who believed in the fundamentals of religion are the schools of the Safati traditions, and among them are the scholars [[person/malik-ibn-anas|Owner]] و [[person/al-shafii|Al-Shafi'i]] And Al-Awza'i and the revolutionary and [[person/abu-hanifa|Abu Hanifa]] And the son of Abi Layla and Abu Thawr and [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]] And the people of Al-Zahir; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 272} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 273}
+3. The hadith scholars who knew the methods of reports, criticism, and authentication; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 273}
+4. Imams of literature, grammar, and language in the name of Al-Khalil, Abu Amr ibn Al-Ala, Sibawayh, Al-Farra', and Al-Asma'i; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 273}
+5. The people of Quranic readings and interpretation according to the schools of Ahl al-Sunnah; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 273}
+6. The Sufi ascetics whose speech was 'in the path of expression and allusion' in the style of the people of hadith; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 273} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 274}
+7. The Al-Murabitun at the Frontiers of Muslims; {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 274}
+8. In most countries where the slogan of Ahl al-Sunnah prevailed, those who followed their scholars. It is mentioned that the Sufis called them 'the fillers of Paradise.' {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 274}
 
-## Its method as the editor describes it
-The editor divides the methods of creed books into rhetorical, dialectical and demonstrative, ranking demonstrative works highest, then dialectical, then rhetorical, and notes that an author may combine them as the context demands. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 10} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 11} His study lists works on sects and doctrines before al-Baghdadi, among them Abu al-Aswad al-Du'ali's epistle against the Qadariyya, Wasil ibn Ata's al-Manzila bayn al-Manzilatayn, and Abu Isa al-Warraq's al-Maqalat, which al-Baghdadi used. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 14} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 15} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 16}
+## His methodology as described by the investigator
+The editor divides the methodologies of the books of creed into discourse, dialectical, and demonstrative, and considers the evidential books to be the most valuable, followed by dialectical ones, then rhetorical, and believes that the author may combine them according to the context. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 10} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 11} In his studies, he lists books of sects and treatises before al-Baghdadi, including 'A Treatise on the Criticism of Qadariyya' by Abu al-Aswad al-Du'ali, 'Manzala bayn al-Manzanatayn' by Wasil ibn Ata', and 'Maqalat' by Abu Isa al-Warraq, from which al-Baghdadi benefited. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 14} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 15} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 16}
 
-## The copy in the museum
-The Maktabat Ibn Sina edition, Cairo, studied and edited by Muhammad Uthman al-Khisht, with biographical notes and hadith references in the margins. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 1} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 5}
+## The version in the museum
+Ibn Sina Library Edition in Cairo, study and verification by Muhammad Othman Al-Khosht, with biographies of prominent figures and authentication of hadiths in the margins. {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 1} {cite:farq-bayn-al-firaq-khisht-ibn-sina p. 5}
 
-## Not covered here
-The sections of chapters 3 and 4 on the sects' doctrines are not read here; the book's descriptions of other groups are al-Baghdadi's, written from his Ash'ari position, and those groups' accounts of themselves are not given here.
+## What is not mentioned here
+I have not read here the chapters of chapters three and four in the articles of sects; what the book describes for other sects is Al-Baghdadi's description from his Ash'ari perspective, and the words of those sects about themselves are not presented here.

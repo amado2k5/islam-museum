@@ -2,19 +2,19 @@
 id: event/tigris-dredging-400
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/tigris-dredging-400.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/tigris-dredging-400.md}
 ---
 
 ## Resumen
-En Rabi’ I del año 400 H, el Tigris alcanzó un nivel tan bajo, nunca antes visto; aparecieron en su lecho islas que antes no existían, y las embarcaciones ya no pudieron navegarlo desde Anah y al-Rashidiyya, en sus tramos superiores {cite:muntazam-ibn-al-jawzi p.245}.
+En Rabi' I del año 400 el Tigris cayó a un nivel nunca antes conocido; aparecieron en él islas que no existían, y los barcos no podían navegarlo desde Anah y al-Rashidiyya en los tramos altos {cite:muntazam-ibn-al-jawzi p.245}.
 
-## La excavación y su singularidad
-Ibn al-Jawzi afirma que se envió a hombres para que excavaran ese punto, “y se descubrió que la excavación del Tigris era algo asombroso y digno de admiración, ya que nunca antes se había excavado el Tigris hasta ese año” {cite:muntazam-ibn-al-jawzi p.245}.
+## El dragado y su extrañeza
+Ibn al-Jawzi dice que se enviaron hombres a dragar ese lugar, "y el dragado del Tigris fue considerado una maravilla y admirado, pues el Tigris nunca había sido dragado antes de este año" {cite:muntazam-ibn-al-jawzi p.245}.
 
 ## Para los visitantes jóvenes
-En el año 400 H, el nivel del Tigris descendió tanto que surgieron nuevas islas y la navegación se detuvo, por lo que se envió a trabajadores para que excavaran el lecho del río; fue la primera vez que alguien recordaba que se realizara una excavación en el Tigris.
+En el año 400 el Tigris estaba tan bajo que aparecieron nuevas islas y los barcos dejaron de moverse, por lo que se enviaron trabajadores a excavar el lecho del río — la primera vez que alguien recordaba que el Tigris fuera dragado.
 
 ## Notas de investigación
-- Fuente consultada: Ibn al-Jawzi, al-Muntazam, escaneo obtenido (muntazam/AAlexandrina-224011), p. 245, primer evento del año 400.
-- Kara = excavación/profundización del lecho del río; un contraste notable con la crecida del año siguiente (véase el evento/tigris-flood-401).
+- Fuente: Ibn al-Jawzi, al-Muntazam, escaneo extraído (muntazam/AAlexandrina-224011), p.245, primer evento del año 400.
+- Kara = rastrear/profundizar el lecho del río; un contrapunto llamativo a la inundación del año siguiente (véase evento/Tigris-flood-401).

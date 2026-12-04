@@ -2,23 +2,19 @@
 id: person/abu-mahdhura
 lang: fr
 source_lang: en
-translators: ['Claude Code subagent (claude-haiku-5-5), machine translation, not read by a human']
-status:
-  review: published
-provenance:
-  generated_by: "Claude Code subagent (prose-gaps translation)"
-  model: claude-haiku-5-5
-  run: prose-gaps-translate-claude-person-9
-  source: "content/en/person/abu-mahdhura.md"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-mahdhura.md}
 ---
-
 ## Résumé
-Un Compagnon originaire de La Mecque, qui était muezzin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
+Un compagnon venu de La Mecque, et il était un muezzin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
 
-## Transmission et appel à la prière
-Il transmit du Prophète, et son fils Abd al-Malik, son petit-fils Abd al-Aziz, et Abd Allah ibn Ubayd Allah ibn Abi Mulayka, parmi d'autres, transmirent de lui. Le Prophète lui confia l'appel à la prière à La Mecque le jour de la conquête. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
+## Le roman et l'Adhan
+Il a raconté le Prophète, ainsi que son fils Abd al-Malik, son petit-fils Abd al-Aziz, Abdullah ibn Ubayd Allah ibn Abi Mulaykah, et d'autres ont été racontés de lui. Le Prophète lui a confié la mission d'appeler l'adhan à La Mecque le jour de la conquête. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5143}
 
-## Dans l'al-A'lam d'al-Zirikli
-La notice d'al-Zirikli le nomme Aws ibn Mi'yar al-Jumahi, connu sous son surnom Abu Mahdhura ; elle date sa mort à 59 AH (679 CE) et le qualifie de premier muezzin de l'islam ; il était qurayshite, par une mère de Khuza'a, et al-Zirikli note qu'on ne s'accorde pas sur son nom ni sur celui de son père. {cite:al-aalam vol. 2 p. 31} Il dit qu'Abu Mahdhura embrassa l'islam après Hunayn, qu'avant lui l'appel à la prière était une convocation des gens sans aucune règle, et il rapporte qu'une voix discordante fut entendue à al-Ji'rana qui s'en moquait en l'imitant ; le Prophète aima la voix d'Abu Mahdhura, l'invita à l'islam, et il accepta. {cite:al-aalam vol. 2 p. 31}
+## Sa traduction dans les médias
+Al-Zarkali traduit Aws ibn Mu'ayr al-Jumahi, connu sous sa kunya Abu Mahdhura, et date sa mort à 59 H (679 apr. J.-C.), le qualifiant de premier muezzin de l'islam. Il était Qurayshi, sa mère originaire de Khuza'a, et il est mentionné que les érudits différaient quant à son nom et à celui de son père. {cite:al-aalam vol. 2 p. 31} Il affirme avoir embrassé l'islam après Hunayn, et que l'appel à la prière avant celui-ci était une invitation pour les gens à prier sans base adéquate. Il rapporte également une voix discordante entendue à Al-Ja'ranah se moquant de lui, donc le Messager d'Allah a aimé la voix d'Abu Mahdhura et l'a invité à l'islam, alors il a embrassé l'islam. {cite:al-aalam vol. 2 p. 31}
 
-Quand il eut appris l'adhan, dit al-Zirikli, le Prophète en fit son propre muezzin ; il demanda à être muezzin de La Mecque, et il le fut ; l'adhan resta quelque temps entre ses fils et les fils de son frère ; et des hadiths sont rapportés de lui. {cite:al-aalam vol. 2 p. 31}
+Il est mentionné que lorsqu'il apprit l'appel à la prière, le Prophète le nomma son muezzin spécial, et il demanda à devenir muezzin de La Mecque, ce qu'il accepta. L'adhan resta un temps avec ses fils et ceux de son frère, et des hadiths furent narrés par lui. {cite:al-aalam vol. 2 p. 31}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte indique que son nom et celui de son père diffèrent, et qu'il était un Quraysh de Banu Jumah. Il se convertit à l'islam après la bataille de Hunayn, lorsque le Messager d'Allah apprécia sa voix et l'invita à l'islam. Il apprit l'appel à la prière directement de lui, faisant de lui son muezzin à La Mecque. Des hadiths ont été narrés de lui, et il mourut en 59 H {cite:islamenc 108/10140}.

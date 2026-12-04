@@ -2,14 +2,14 @@
 id: event/digging-of-nahr-ibn-umar
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/digging-of-nahr-ibn-umar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/digging-of-nahr-ibn-umar.md}
 ---
 ## Visión general
-Al-Baladhuri informa que Abd Allah ibn Umar ibn Abd al-Aziz, el gobernador de Yazid ibn al-Walid, recibió quejas de los habitantes de [[place/basra|Basra]] sobre el sabor salobre de su agua, por lo que se excavó el canal conocido como el Canal de Ibn Umar. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri informa que Abd Allah ibn Umar ibn Abd al-Aziz, gobernador de Yazid ibn al-Walid, fue quejado por la gente de [[place/basra|Basora]] sobre la salobresidad de su agua, por lo que se excavó el canal conocido como el Canal de Ibn Umar. {cite:futuh-buldan-maarif-1407}
 
-## La queja y el permiso
-Los habitantes de Basra le presentaron dos frascos, uno con agua de Basra y el otro con agua de al-Bataiha, y él observó una diferencia entre ambas. Le dijeron que, si les excavaba un canal, beberían agua dulce. Escribió a Yazid, quien respondió que, si el costo del canal llegara a ser igual al impuesto sobre la tierra de Irak, debía invertir en él. {cite:futuh-buldan-maarif-1407}
+## La denuncia y el permiso
+La gente de Basora le trajo dos frascos, en uno de los cuales era el agua de Basora y en el otro el agua de al-Bataiha, y él vio una diferencia entre ambos. Dijeron que si les cavaba un canal, beberían agua fresca. Escribió a Yazid, quien respondió que si el coste del canal llegaba al impuesto sobre la tierra de Irak, debería gastarlo en ello. {cite:futuh-buldan-maarif-1407}
 
-## El costo
-Un hombre dijo, durante una reunión con Ibn Umar, que estimaba que el costo ascendería a trescientas mil unidades monetarias o más. Ibn Umar respondió que, incluso si el costo llegara a ser igual al impuesto sobre la tierra de Irak, él lo cubriría. {cite:futuh-buldan-maarif-1407}
+## El coste
+Un hombre dijo en la asamblea de Ibn Umar que calculaba que el coste alcanzaría trescientos mil o más. Ibn Umar dijo que incluso si llegaba al impuesto sobre la tierra de Irak, lo gastaría. {cite:futuh-buldan-maarif-1407}

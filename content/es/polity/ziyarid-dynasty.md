@@ -2,11 +2,11 @@
 id: polity/ziyarid-dynasty
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/polity/ziyarid-dynasty.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/polity/ziyarid-dynasty.md}
 ---
 ## Visión general
-El estado ziyarida de Mardavij ibn Ziyar y su hermano Vashmgir y sus hijos, de los Jil, hermanos de los Daylam. {cite:tarikh-ibn-khaldun-ibar p.1222-1223} Fue fundado, según el relato de la fuente, por [[person/mardavij-ibn-ziyar|Mardavij ibn Ziyar]].
+El estado ziyarí de Mardavij ibn Ziyar y su hermano Vashmgir y sus hijos, de los Jil, hermanos de los Daylam. {cite:tarikh-ibn-khaldun-ibar p.1222-1223} Fue fundado, según el relato de la fuente, por [[person/mardavij-ibn-ziyar|Mardavij ibn Ziyar]].
 
 ## Origen
 Fueron comandantes del Daylam para al-Atrush, y luego comandantes de los alauitas, de quienes confiaban para apoyo. Cuando el estado de al-Atrush se extinguió en un momento en que el estado abasí estaba fallando, recorrieron las regiones en busca de poder, dispersos. {cite:tarikh-ibn-khaldun-ibar p.1222-1223}

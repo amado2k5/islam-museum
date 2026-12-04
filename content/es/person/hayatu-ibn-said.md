@@ -2,8 +2,8 @@
 id: person/hayatu-ibn-said
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hayatu-ibn-said.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hayatu-ibn-said.md}
 ---
 ## Visión general
 Shehu Hayatu ibn Sa'id (c. 1840 – 1898), también conocido como Hayatu Balda, fue un erudito de Sokoto del siglo XIX y el principal líder mahdista del Sudán Central. Bisnieto de Usman dan Fodio, rompió con el Califato de Sokoto que su antepasado había fundado para seguir al Mahdi sudanés, construyó un estado mahdista en Balda, en Adamawa, derrotó al gobernante del emirato en 1893 y terminó como imán de Bornu de Rabih az-Zubayr. {cite:wikipedia-hayatu-ibn-said-en} {cite:wikipedia-hayatu-ibn-said-fr}

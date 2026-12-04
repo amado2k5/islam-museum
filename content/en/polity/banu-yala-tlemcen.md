@@ -2,13 +2,14 @@
 id: polity/banu-yala-tlemcen
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/polity/banu-yala-tlemcen.md}
 ---
-## Overview
-The emirate of Banu Ya'la in Tlemcen, of the Al Khazar of the Maghrawa, descended from Ya'la ibn al-Khayr ibn Muhammad ibn Khazar. Their state ended with the Almoravid conquest of Tlemcen in 475 AH (1082 CE). {cite:tarikh-ibn-khaldun-ibar}
+## Summary
+The Emirate of Banu Ya'la in Tlemcen, from the Khazar family of Maghrawa, descended from Ya'la bin Al-Khayr bin Muhammad bin Khazar. Their state ended with the Almoravid conquest of Tlemcen in 475 AH (1082 AD). {cite:tarikh-ibn-khaldun-ibar}
 
-## Neighbours and wars
-The Banu Ya'la were neighbours of the Zirids in Fez, and of the Banu Yifran al-Yifrani in Sala and Tadla. Their emirs had wars and battles with the Zughba of the Arabs, and with the Banu Hammad, the Masmuda and Barghawata. {cite:tarikh-ibn-khaldun-ibar}
+## Neighborhood and wars
+He neighbored Banu Ya'la Banu Ziri in Fez, and Banu Yafran al-Yafrani in Salé and Tadla. Their princes had wars and conflicts with a Zhuba of the Arabs, and with Banu Hammad, Al-Masamada, and Barghawata. {cite:tarikh-ibn-khaldun-ibar}
 
-## The end of the state
-Their last emir was al-Abbas ibn Bakhti, lord of Tlemcen. Yusuf ibn Tashfin sent Mazdali ibn Tiblakan to him with the armies of Lamtuna, and they subdued the central Maghrib and killed his son Ya'la. Al-Abbas was then killed in the conquest of Tlemcen in 475 AH, their state died out, and Tlemcen became a frontier town for the Almoravid king. {cite:tarikh-ibn-khaldun-ibar}
+## The End of the State
+The last of their princes was al-Abbas ibn Bakhti, ruler of Tlemcen. Yusuf ibn Tashfin sent Mazdali ibn Tabulkan with troops from Metouna, who bewildered the central Maghreb and killed his son Ya'la. Then al-Abbas was killed in the conquest of Tlemcen in 475 AH, causing their state to vanish and Tlemcen becoming a stronghold of the Almoravid kingdom. {cite:tarikh-ibn-khaldun-ibar}

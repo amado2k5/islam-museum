@@ -2,10 +2,11 @@
 id: person/fatima-bint-abbas-al-baghdadiyya
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/fatima-bint-abbas-al-baghdadiyya.md}
 ---
 ## Overview
-Fatima bint 'Abbas ibn Abi'l-Fath, the shaykha, muftiya, jurist, scholar, ascetic and worshipper Umm Zaynab al-Baghdadiyya al-Hanbaliyya the preacher; the women of Damascus were reformed through her, by her sincere admonition and contentment with little. She knew fiqh well and asked after it, and Shaykh Taqi al-Din marvelled at her knowledge and intelligence and praised her often. {cite:siyar-alam-nubala-ideas-house p.3015}
+Fatimah bint Abbas ibn Abi al-Fath, the sheikha, mufti, jurists, scholars, ascetic, and devout Umm Zaynab al-Baghdadiyyah Hanbali preacher; through her, the women of Damascus were reformed, with her sincere advice and limited satisfaction. She knew jurisprudence well and asked about it, and Sheikh Taqi al-Din admired her knowledge and intelligence and praised her greatly. {cite:siyar-alam-nubala-ideas-house p.3015}
 
-## Later years
-She moved to Egypt after 700 AH, where the women of Cairo benefited from her; she had studied fiqh under the Maqadisa and Shaykh Shams al-Din among others. She died on the night of 'Arafa, 704 AH, aged over eighty. {cite:siyar-alam-nubala-ideas-house p.3015}
+## Later Years
+She moved to Egypt after 700 AH, where the women of Cairo benefited; she studied jurisprudence under Al-Muqaddasa, Sheikh Shams al-Din, and others. She died on the Night of Arafah in 704 AH at the age of over eighty. {cite:siyar-alam-nubala-ideas-house p.3015}

@@ -2,34 +2,31 @@
 id: person/abdurauf-fitrat
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b02
-  source: content/en/person/abdurauf-fitrat.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdurauf-fitrat.md}
 ---
-# Abdurauf Fitrat
 
-Abdurauf Fitrat (1886 – 4 octobre 1938) était un auteur, journaliste, homme politique et intellectuel public ouzbek de Boukhara, et un chef idéologique du mouvement djadid d'Asie centrale {cite:wikipedia-fitrat-en}.
+# Abd El Raouf a rompu mon jeûne
 
-## Formation et Istanbul
+Abdul Rauf Fetrat (1886 – 4 octobre 1938) était un écrivain, journaliste, homme politique et penseur ouzbek originaire de Boukhara, ainsi qu'un théoricien éminent du Nouveau Mouvement en Asie centrale {cite:wikipedia-fitrat-en}.
 
-Fitrat naquit à Boukhara en 1886 — année qu'il donna lui-même ailleurs comme 1884, tandis que l'article russe indique 1885 et l'infobox ouzbèke 1887 {cite:wikipedia-fitrat-en} {cite:wikipedia-fitrat-ru} {cite:wikipedia-fitrat-uz} {cite:wikidata-fitrat}. Il étudia dans un maktab et à la madrasa Mir-i-Arab de Boukhara, puis partit pour le hajj et s'établit à Istanbul au début des années 1910, où il fréquenta la madrasa Vaizin et entra en contact avec le réformisme islamique {cite:wikipedia-fitrat-en}. Selon l'article anglais, Mahmudkhodja Behbudiy fut son mentor : il publia dans la revue de Behbudiy, Oyina, et Behbudiy préfaça son Bayonoti sayyohi hindi {cite:wikipedia-fitrat-en}.
+## Son éducation et Istanbul
 
-## Le chef djadid et ministre
+Il est né à Boukhara en 1886 — année qu'il a lui-même mentionnée comme 1884, tandis que l'article russe mentionne 1885 comme alternative et donne la base de données d'information ouzbèke 1887. {cite:wikipedia-fitrat-en} {cite:wikipedia-fitrat-ru} {cite:wikipedia-fitrat-uz} {cite:wikidata-fitrat}. Il a étudié au bureau, puis à l'école Mir Arab à Boukhara, puis a célébré le Hajj et s'est installé à Istanbul au début des années 2000, où il a rejoint l'École des prédicateurs et a été influencé par le réformateur islamique {cite:wikipedia-fitrat-en}. L'article anglais mentionne que Mahmoud Khoja Behboudi fut son mentor : il publia dans sa revue « Aineh », et Behboudi rédigea une introduction à son livre « Indian Tourist Data » {cite:wikipedia-fitrat-en}. Il existe des articles écrits par Lattr en anglais, russe et ouzbek, et il n'existe pas d'édition arabe de son article ; ce texte arabe a été rédigé à partir de sources disponibles.
 
-De retour en Asie centrale, Fitrat devint l'un des chefs des djadids de Boukhara et, après la chute de l'émirat, occupa des postes dans le gouvernement de la République soviétique populaire de Boukhara {cite:wikipedia-fitrat-en}. Il fut responsable de l'adoption de l'ouzbek comme langue nationale de Boukhara en 1921, prit part à la latinisation de l'ouzbek et du tadjik, et sa défense du nouvel alphabet en 1921 suscita la résistance d'autres militants, dont Sadriddin Ayni {cite:wikipedia-fitrat-en}. Il enseigna ensuite dans des collèges et des universités de Tachkent et de Samarcande et occupa un poste de chercheur à l'Académie des sciences de la RSS d'Ouzbékistan, devenant en 1926 le premier Ouzbek à recevoir le titre de professeur {cite:wikipedia-fitrat-en} {cite:wikipedia-fitrat-ru}.
+## Le nouveau leader et le ministre
 
-## Mort
+Après son retour en Asie centrale, il devint l'un des dirigeants du nouveau peuple de Boukhara et, après la chute de l'émirat, il occupa des postes au sein du gouvernement de la République populaire soviétique de Boukhara {cite:wikipedia-fitrat-en}. Il fut à l'origine de l'ouzbek comme langue nationale de Boukhara en 1921, participa au latin ouzbek et tadjik, et son appel au nouvel alphabet en 1921 suscita la résistance de ses camarades, dont Sadruddin Aini {cite:wikipedia-fitrat-en}. Il étudia ensuite dans les collèges et universités de Tachkent et de Samarcande et occupa un poste de chercheur à l'Académie soviétique des sciences d'Ouzbékistan, devenant le premier Ouzbek à recevoir le titre de professeur en 1926 {cite:wikipedia-fitrat-en} {cite:wikipedia-fitrat-ru}.
 
-Lors de la Grande Purge de Staline, Fitrat fut arrêté et poursuivi pour activités contre-révolutionnaires et nationalistes ; des documents d'archives cités par l'article anglais montrent qu'il fut exécuté à Tachkent le 4 octobre 1938, la veille de sa condamnation, tandis que Wikidata porte le 5 octobre {cite:wikipedia-fitrat-en} {cite:wikidata-fitrat}. Son œuvre fut interdite pendant des décennies ; il fut réhabilité en 1956 {cite:wikipedia-fitrat-en}.
+## Sa mort
+
+Pendant la Grande Purge de Staline, Fetrat fut arrêté et jugé pour des accusations d'activités contre-révolutionnaires et nationalistes ; les documents d'archives cités dans l'article anglais montrent qu'il fut exécuté à Tachkent le 4 octobre 1938, la veille de sa condamnation, tandis que Wikidata publie les données du 5 octobre {cite:wikipedia-fitrat-en} {cite:wikidata-fitrat}. Son travail fut interdit pendant des décennies, et il fut réintégré en 1956 {cite:wikipedia-fitrat-en}.
 
 ## Foi
 
-Aucune source consultée ne lui attribue d'école ou d'ordre : les infobox anglaise, russe et ouzbèke n'ont pas de champ religion et Wikidata ne consigne que l'islam en général {cite:wikidata-fitrat}. Les textes attestent sa formation en madrasa, un père pieux, des essais panislamiques de jeunesse et une critique réformiste ultérieure — dont une déclaration de 1929 selon laquelle il avait voulu séparer la religion de la superstition et avait constaté qu'il ne restait rien de la religion une fois cette séparation faite — mais rien de cela n'atteste une affiliation, et le djadidisme est un mouvement, non une école {cite:wikipedia-fitrat-en}. Le segment de sa foi est donc consigné comme inconnu selon la règle des deux sources.
+Aucune source lisible ne mentionne une école ou une méthode de Fitr : les infoboxes des éditions anglaise, russe et ouzbèke ne contiennent pas de section religieuse, et seul Wikidata contient l'islam en général {cite:wikidata-fitrat}. Les textes mentionnent son éducation à l'école, son père religieux, ses premiers articles islamiques complets, ainsi que ses critiques réformistes ultérieures — notamment sa déclaration en 1929 selon laquelle il voulait séparer la religion de la superstition, mais qu'il constata qu'il ne restait rien de religieux après la séparation — mais rien de tout cela ne prouve l'appartenance. Le mouvement jadidisme n'est pas une école {cite:wikipedia-fitrat-en}. Ainsi, son credo fut enregistré comme inconnu selon le principe des sources.
 
 ## Sources
 
-- Les entités de sources définies citées ci-dessus, enregistrées dans `data/source/`.
-- Les révisions de cet article doivent être datées et nommer la source qui a modifié chaque fait.
+- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
+- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.

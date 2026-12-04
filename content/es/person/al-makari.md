@@ -2,11 +2,11 @@
 id: person/al-makari
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-makari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-makari.md}
 ---
 ## Visión general
-Abu'l-Hasan 'Ali b. Ahmad b. Yusuf b. Ja'far b. 'Urafa al-Makari, apodado Shaykh al-Islam, descendía de 'Utba b. Abi Sufyan Sakhr b. Harb b. Umayya; abundante en bondad y devoción, recorrió las tierras, se reunió con eruditos y shaykhs y tomó hadices de ellos, luego regresó a su tierra natal y se retiró. {cite:wafayat-ayan}
+Abu al-Hasan Ali ibn Ahmad ibn Yusuf ibn Ja'far ibn Arafat al-Makari, apodado Sheikh al-Islam, descendía de Utbah ibn Abi Sufyan Sakhr ibn Harb ibn Umayyah; estaba lleno de bondad y adoración, viajaba por las tierras, conocía eruditos y jeques, y aprendía hadices de ellos, luego regresaba a su tierra natal y se retiraba. {cite:wafayat-ayan}
 
-## Con al-Ma'arri; su título
-Se encontró con el jeque Abu'l-'Ala' al-Ma'arri y, al despedirse, uno de sus compañeros le preguntó qué había visto en él, a lo que respondió: «Un hombre de los musulmanes». Se oyó que algunos notables le dijeron: «Eres el jeque DEL Islam», y él contestó: «Más bien, un jeque EN el Islam». De sus hijos y nietos surgió una compañía que llegó a las cortes de los reyes. {cite:wafayat-ayan}
+## Con el Ma'ari; Su título
+Se encontró con el jeque Abu al-Alaa al-Ma'arri y escuchó de él — y cuando se separaron, uno de sus compañeros le preguntó qué veía de él, y él dijo: «Un hombre musulmán». Oyó que algunas figuras destacadas le dijeron: «Tú eres el jeque del islam», y él respondió: «Más bien, un jeque en el islam». De sus hijos y nietos, un grupo acudió a las cortes reales. {cite:wafayat-ayan}

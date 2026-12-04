@@ -2,8 +2,8 @@
 id: person/ibtihaj-muhammad
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibtihaj-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibtihaj-muhammad.md}
 ---
 ## Resumen
 Ibtihaj Muhammad es una esgrimista estadounidense, autora y empresaria, nacida el 4 de diciembre de 1985 en Nueva Jersey y criada en Maplewood. Ganó oro por equipos en el Campeonato Mundial de Esgrima de 2014 y cinco medallas en total. En los Juegos Olímpicos de Río 2016 se convirtió en la primera mujer estadounidense en competir en los Juegos Olímpicos llevando hiyab, la primera mujer musulmana estadounidense en ganar una medalla olímpica y la primera mujer negra en ganar una medalla olímpica en la prueba de sable, al conseguir el bronce en el sable por equipos femenino. {cite:wikipedia-ibtihaj-muhammad-en} {cite:wikipedia-ibtihaj-muhammad-ur}

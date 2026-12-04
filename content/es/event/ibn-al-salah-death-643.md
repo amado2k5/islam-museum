@@ -2,11 +2,11 @@
 id: event/ibn-al-salah-death-643
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/ibn-al-salah-death-643.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/ibn-al-salah-death-643.md}
 ---
 ## Resumen
-Ibn al-Salah falleció al amanecer del miércoles veinticinco de Rabi' II de 643 (septiembre de 1245) en Damasco; tenía sesenta y seis años. {cite:tarikh-islam-dhahabi p. 188} {cite:shadharat-dhahab p. 230}
+Ibn al-Salah murió al amanecer, el miércoles 25 de Rabi' II 643 (septiembre de 1245), en Damasco; tenía sesenta y seis años. {cite:tarikh-islam-dhahabi p. 188} {cite:shadharat-dhahab p. 230}
 
-## Un funeral bajo asedio
-Fue llevado a hombros y las multitudes se apretaron a su alrededor con temor reverencial y humildad; la oración se celebró en el Jami', y luego una segunda oración dentro de Bab al-Faraj. La gente dio la vuelta a causa del asedio de la ciudad por los joresmios, de modo que menos de diez lo sacaron y lo enterraron en el cementerio de los sufíes, con su tumba visible en el camino, en su extremo occidental. {cite:tarikh-islam-dhahabi p. 188}
+## Funerales bajo asedio
+Lo llevaban a hombros y la multitud se reunió a su alrededor, llena de admiración y humildad; la oración funeral se celebró en la mezquita, luego se recitó una segunda oración dentro de Bab al-Faraj. Debido al asedio de la ciudad por parte de los jerizmianos, la gente tuvo que regresar; menos de diez personas lo llevaron a su lugar de descanso final y lo enterraron en el cementerio sufí, siendo visible su tumba en el lado oeste de la carretera. {cite:tarikh-islam-dhahabi p. 188}

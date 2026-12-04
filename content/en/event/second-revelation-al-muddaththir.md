@@ -2,23 +2,25 @@
 id: event/second-revelation-al-muddaththir
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/second-revelation-al-muddaththir.md}
 ---
-## Overview
-After [[event/fatrat-al-wahy|the pause in revelation]], Gabriel came to [[person/muhammad|the Prophet]] a second time, and God sent down the opening verses of [[passage/quran-74-1|Surat al-Muddaththir]], commanding him to rise and warn. Revelation then came back and followed one after another. {cite:mubarakpuri-raheeq p.69} {cite:mubarakpuri-raheeq p.70} {cite:sahih-al-bukhari 2/733}
 
-## Jabir's report
-Al-Bukhari relates from [[person/jabir-ibn-abdullah|Jabir ibn Abd Allah]] that he heard the Prophet speak of the pause in revelation: while he was walking he heard a voice from heaven, and raised his eyes to see the angel who had come to him at Hira sitting on a chair between heaven and earth; he was seized with fear until he fell to the ground. He came home and asked to be wrapped up, and God sent down [[passage/quran-74-1|al-Muddaththir 1]] to His words "and abandon" ([[passage/quran-74-5|al-Muddaththir 5]]), and then revelation came back and followed one after another. {cite:mubarakpuri-raheeq p.69} {cite:mubarakpuri-raheeq p.70} {cite:sahih-al-bukhari 2/733}
+## Summary
+After [[event/fatrat-al-wahy|The Period of Revelation]] Gabriel came [[person/muhammad|The Prophet]] For the second time, God sent down the first [[passage/quran-74-1|Surat Al-Muddathir]] with the command to perform and warn, then the revelation was protected and followed {cite:mubarakpuri-raheeq p.69} {cite:mubarakpuri-raheeq p.70} {cite:sahih-al-bukhari 2/733}.
+
+## Jaber's novel
+Al-Bukhari narrated from [[person/jabir-ibn-abdullah|Jabir bin Abdullah]] He heard the Prophet narrate about the period of revelation: that while he was walking, he heard a voice from the sky, so he lifted his gaze and saw the angel who had come to him with freedom sitting on a throne between heaven and earth. He came from it until he descended to the earth. Then his family came and asked him to be caught, so God revealed. [[passage/quran-74-1|Al-Mudathir 1]] Up to His saying 'So forsake' ([[passage/quran-74-5|Al-Mudathir 5]]), then the revelation was heated and continued {cite:mubarakpuri-raheeq p.69} {cite:mubarakpuri-raheeq p.70} {cite:sahih-al-bukhari 2/733}.
 
 ## The commands of the verses according to the author
-The author holds that the commands at the start of al-Muddaththir, to rise and warn, to magnify the Lord, to purify garments, to abandon uncleanness, and not to seek increase by favour, and to be patient for the Lord, are simple in their outward sense and far-reaching in their effect. {cite:mubarakpuri-raheeq p.71} He explains their aims: that no one opposed to God's pleasure is left without warning; that no pride remains on earth without being broken before the pride of God; that the purification of the outward and the inward should reach its goal; that a man should not count his efforts great; and that he should bear the harm of the obstinate purely for the pleasure of his Lord. {cite:mubarakpuri-raheeq p.71} The materials of the call he drew from them are set out in [[concept/mawad-al-dawa|the materials of the call]]. {cite:mubarakpuri-raheeq p.72}
+The author believes that the commands mentioned in the early days of Al-Muddathir—standing to warn others, saying the Lord's Takbir, purifying clothes, abandoning the ritual offerings, and refraining from excessive manna and patience with the Lord—appear simple on the surface but far-reaching in their impact {cite:mubarakpuri-raheeq p.71}. He explains its goals: that no one should be left opposed to God's pleasure except a warning, that no pride on earth remains broken except that of God's pride, that purification of the outward and inward reaches its goal, that one's efforts are not great, and that one endures the harm of stubbornness merely to please their Lord {cite:mubarakpuri-raheeq p.71}. And the details of what I extracted from it of the materials of the call in [[concept/mawad-al-dawa|Advocacy Materials]] {cite:mubarakpuri-raheeq p.72}.
 
-## The call to rise
-The author quotes from Sayyid Qutb's Fi Zilal al-Qur'an the meaning of the call at the opening of the surah: one who lives for himself may live at ease, but the bearer of this burden has passed the time of sleep and rest; the Prophet rose after it and stood in the call for more than twenty years, not resting and not living for himself or his family. {cite:mubarakpuri-raheeq p.72} {cite:mubarakpuri-raheeq p.73} {cite:fi-zilal-al-quran 29/168-172}
+## Call to Carry Out
+The author quotes the author of the letter from the author of the Shadows at the beginning of the surah: that whoever lives for himself may live in peace, but the bearer of this burden has passed the time for sleep and rest, and that the Prophet stood up after that and remained steadfast in the call for more than twenty years, neither resting nor living for himself or his family {cite:mubarakpuri-raheeq p.72} {cite:mubarakpuri-raheeq p.73} {cite:fi-zilal-al-quran 29/168-172}.
 
-## Notes for researchers
-- The last two paragraphs are the author's and Sayyid Qutb's interpretation, not a historical description.
-- The hadith in al-Bukhari, in the book of commentary, chapter "And the uncleanness, abandon", is the one the author refers to. {cite:mubarakpuri-raheeq p.70}
+## Notes for Researchers
+- The last two paragraphs are interpretations by the author and the author of the shadows, not historical description.
+- The hadith according to Al-Bukhari in the book of Tafsir, chapter "And the rajaz, so abandon it" as the author refers {cite:mubarakpuri-raheeq p.70}.
 
 ## For young visitors
-After some days of silence the Prophet saw the angel Gabriel again. He came home and asked them to cover him, and verses came down telling him: rise and warn the people. From that day he did not stop calling people for more than twenty years.
+After days of silence, the Prophet saw King Gabriel again, so he returned to his house and asked to be covered. Verses were revealed saying: Arise and warn the people. From that day on, he did not stop preaching for more than twenty years.

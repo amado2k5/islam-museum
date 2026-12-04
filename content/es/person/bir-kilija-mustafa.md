@@ -2,8 +2,8 @@
 id: person/bir-kilija-mustafa
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/bir-kilija-mustafa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/bir-kilija-mustafa.md}
 ---
 ## Resumen
-Börklüce Mustafa — según al-Sallabi, el predicador y comandante de campo más conocido del movimiento del jeque Badr al-Din. Mató al comandante de Mehmed, Shishman, y derrotó a su ejército, luego cayó ante un segundo ejército al mando del visir Bayezid Pasha en Qara Burnu y fue ejecutado bajo la ley hiraba {cite:dawlat-uthmaniyya-salabi p. 75}.
+Bir Kalja Mustafa es el defensor más famoso del jeque Badr al-Din al-Samawuni y de los comandantes de sus soldados en la narración de al-Sallabi. El libro menciona que mató al comandante Sisman, a quien el sultán Muhammad Çelebi envió para luchar contra Badr al-Din y derrotó a su ejército. El sultán entonces preparó otro ejército dirigido por su primer visir Bayezid Pasha, luchó contra él y lo derrotó en la batalla de Karaburnu. Posteriormente, se le impuso el castigo por declarar la guerra y fue ejecutado. {cite:dawlat-uthmaniyya-salabi p. 75}.

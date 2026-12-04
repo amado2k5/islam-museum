@@ -2,11 +2,11 @@
 id: place/semarang
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/semarang.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/semarang.md}
 ---
 ## Visión general
-Semarang es una ciudad de la isla de Java, en Indonesia, registrada por el Instituto Arqueológico Alemán como lugar poblado. {cite:idai-gazetteer 2769270}
+Semarang es una ciudad situada en la isla de Java en Indonesia, y ha sido registrada como lugar poblado por el Instituto Alemán de Arqueología. {cite:idai-gazetteer 2769270}
 
 ## En el iDAI.gazetteer
-El iDAI.gazetteer del Instituto Arqueológico Alemán registra este lugar con el n.º 2769270 y el nombre preferido «Semarang» (inglés), clasificado como lugar poblado; su superior en la jerarquía es la isla de Java. Entre los nombres que registra figuran «Семаранг» (ucraniano), «Σεμαράνγκ» (griego), «スマラン» (japonés) y «سمارانگ» (persa). Vincula el lugar con GeoNames n.º 1627896. {cite:idai-gazetteer 2769270}
+La página web iDAI.gazetteer, afiliada al Instituto Alemán de Arqueología, lista este lugar bajo el número 2769270 con el nombre preferido 'Semarang' (en inglés), y está clasificado como un lugar poblado; la isla original en la jerarquía es Java. Entre los nombres registrados figuran 'Семаранг' (en ucraniano), 'Σεμαράνγκ' (en griego), 'スマラン' (en japonés) y 'Semarang' (en persa). El sitio está vinculado al número 1627896 de GeoNames. {cite:idai-gazetteer 2769270}

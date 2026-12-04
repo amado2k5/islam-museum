@@ -2,13 +2,14 @@
 id: event/dayr-atiq-riot-271
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/dayr-atiq-riot-271.md}
 ---
 ## Overview
-In 271 AH the common people of Baghdad rose against the Christians and ruined the old monastery beyond the River of Isa. {cite:muntazam-ibn-al-jawzi p. 81-82}
+In 271 AH, the common people in Baghdad revolted against the Christians and destroyed the old monastery behind the Isa River. {cite:muntazam-ibn-al-jawzi p. 81-82}
 
 ## The account
-Ibn al-Jawzi, in "al-Muntazam", relates that they plundered what was in it of goods, tore out the doors and wood, demolished some walls and roofs, and dug up the dead. al-Husayn ibn Isma'il, the chief of police of Baghdad, came to them and prevented them from demolishing what was left. He kept coming for days while the common people gathered, until there was fighting between them. Then what they had demolished was rebuilt, and its rebuilding was by the power of Abdun ibn Mukhallad the Christian. {cite:muntazam-ibn-al-jawzi p. 81-82}
+Ibn al-Jawzi narrates in "Al-Muntazim" that they looted the goods, tore open doors and wood, demolished some walls and roofs, and dug up the dead. Al-Husayn ibn Ismail, the chief of Baghdad police, came to them and prevented them from demolishing what remained. He kept coming for days while ordinary people gathered until fighting broke out among them. Then what they had demolished was rebuilt, and it was rebuilt under the authority of Abd al-Bin Mikhlad al-Masih. {cite:muntazam-ibn-al-jawzi p. 81-82}
 
 ## Note
-The Gregorian year (around 884 CE) is derived by conversion. The report needs an additional source.
+The Gregorian year (circa 884 AD) is derived by conversion. The report needs an additional source.

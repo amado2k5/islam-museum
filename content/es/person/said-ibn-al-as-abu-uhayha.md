@@ -2,17 +2,17 @@
 id: person/said-ibn-al-as-abu-uhayha
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/said-ibn-al-as-abu-uhayha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/said-ibn-al-as-abu-uhayha.md}
 ---
-## Resumen
-Abu Khalid, Amr y Aban; pereció en al-Zurayba, camino de Ta'if, por una disputa sobre sus riquezas, e Ibn Ishaq relata versículos que pronunció a su hijo Amr. {cite:ibn-hisham-saqqa 4/4}
+## Sinopsis
+Los kunyas de Abu Khalid, Amr y Aban. Murió cerca de su propiedad en el lugar de Zariba en la región de Taif. Ibn Ishaq ha citado algunos versos compuestos para su hijo Amr. {cite:ibn-hisham-saqqa 4/4}
 
-## En el capítulo sobre los emigrantes abisinios
-Ibn Ishaq lo nombra padre de Amr ibn Sa'id y le atribuye versículos que le dijo a su hijo Amr. {cite:ibn-hisham-saqqa 4/4} Dice que pereció en al-Zurayba, camino a Ta'if, por las riquezas que poseía allí. {cite:ibn-hisham-saqqa 4/4}
+## En el capítulo de emigrantes abisinios
+Ibn Ishaq lo consideraba el padre de Amr bin Saeed y le atribuyó los versos que compuso para su hijo Amr. {cite:ibn-hisham-saqqa 4/4} Dijo que falleció cerca de su propiedad en Zariba, en la zona de Taif. {cite:ibn-hisham-saqqa 4/4}
 
 ## Tribu
-Pertenece, según Ibn Ishaq, a [[group/banu-abd-shams|Banu Abd Shams]] {cite:ibn-hisham-saqqa 4/4}
+Según Ibn Ishaq, su conexión [[group/banu-abd-shams|Banu Abd Shams]] Lo es. {cite:ibn-hisham-saqqa 4/4}
 
-## Notas de la fuente y marcadores de duda
-- El topónimo está escrito como "al-Zurayba", como se muestra en la imagen de la página 4; su ubicación no fue verificada en este lote.
+## Notas sobre el origen y la tradición
+- El nombre del lugar «Al-Zariba» está escrito según la imagen de la página 4; esta vez no se investigó su ubicación.

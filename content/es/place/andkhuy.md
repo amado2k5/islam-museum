@@ -2,11 +2,11 @@
 id: place/andkhuy
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/andkhuy.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/andkhuy.md}
 ---
 ## Visión general
-Andkhuy es una ciudad de unos 25 000 habitantes en el noroeste de Afganistán, en la provincia de Mazar-i Sharif, en las estepas que descienden hacia el norte unos 50 kilómetros hasta el Oxus. Se halla en el río perenne Andkhuy y en la carretera que une Herat, Mazar-i Sharif y Kabul. {cite:encyclopaedia-of-islam-2 vol. 1 p. 530}
+Andkhoy es una ciudad con una población de aproximadamente 25.000 habitantes en el noroeste de Afganistán, en la provincia de Mazar-i-Sharif, en las estepas que se extienden hacia el norte durante unos 50 kilómetros hasta el río Oxus. Se encuentra situada junto al río Andkhoy permanente, y en la autopista que conecta Herat, Mazar-i-Sharif y Kabul. {cite:encyclopaedia-of-islam-2 vol. 1 p. 530}
 
-## Comercio y santuario
-Su fama moderna se debe a ser un centro destacado del comercio de karakul (piel de cordero). Su único edificio de interés arquitectónico y de considerable antigüedad es el santuario con cúpula de Baba Wali Sahib, un santo musulmán local cuyo nombre propio pudo ser Baba Shukr Allah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 530}
+## Comercio y atracciones
+Su fama moderna es un centro líder para el comercio de caracol (piel de cordero). Uno de sus edificios arquitectónicos importantes y de su gran antigüedad es la tumba en forma de cúpula de Baba Wali Sahib, un santo musulmán local cuyo nombre correcto podría ser Baba Shukrullah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 530}

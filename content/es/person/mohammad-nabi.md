@@ -2,8 +2,8 @@
 id: person/mohammad-nabi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mohammad-nabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mohammad-nabi.md}
 ---
 ## Resumen
 Mohammad Nabi Eisakhil es un jugador afgano de críquet y ex capitán del equipo nacional afgano de críquet, nacido en la provincia de Logar. Apodado "El Presidente", es un atacante polivalente que batea con la derecha y lanza off spin. Desempeñó un papel fundamental en el ascenso de Afganistán al máximo nivel del cricket internacional, disputando tanto su primer partido internacional de un día (ODI) en abril de 2009 como su primer partido Test en junio de 2018, y formó parte del primer equipo de T20I de Afganistán y de su primer equipo de la Copa Mundial de T20 en 2010. {cite:wikipedia-mohammad-nabi-en} {cite:wikipedia-mohammad-nabi-ur} {cite:wikidata-mohammad-nabi}

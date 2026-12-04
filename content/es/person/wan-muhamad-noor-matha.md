@@ -2,8 +2,8 @@
 id: person/wan-muhamad-noor-matha
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/wan-muhamad-noor-matha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/wan-muhamad-noor-matha.md}
 ---
 ## Resumen
 Wan Muhamad Noor Matha (nacido en 1944), también llamado Wan Noor, es un político tailandés que ejerció como presidente de la Cámara de Representantes desde 1996 hasta 2000 y nuevamente desde 2023 hasta 2025 — el primer musulmán tailandés, malayo étnico y miembro de una minoría étnica en ocupar la presidencia de la Cámara. También ejerció como viceprimer ministro y como ministro del Interior, Transporte, Agricultura y Cooperativas. {cite:wikipedia-wan-muhamad-noor-matha-en} {cite:wikidata-wan-muhamad-noor-matha}

@@ -2,12 +2,12 @@
 id: person/ali-ibn-bakkar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ali-ibn-bakkar.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ali-ibn-bakkar.md}
 ---
 ## Resumen
-Abu al-Hasan Ali ibn Bakkar fue uno de los ascetas de la frontera. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da el aviso 452 en el noveno volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], llamándolo un guardia fronterizo firme y un combatiente que regresó a la carga. Registra que Ali vivió en [[place/massisa|al-Massisa]] como guardia fronterizo y hacía compañía a [[person/ibn-adham-ibrahim|Ibrahim ibn Adham]], [[person/abu-ishaq-al-fazari|Abu Ishaq al-Fazari]] y Makhlad ibn al-Husayn. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/317}
+Abu al-Hasan Ali ibn Bakkar fue uno de los ascetas de la frontera. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da el aviso 452 en el noveno volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], llamándole un guardia fronterizo firme y un combatiente que volvió a la carga. Registra que Ali vivió en [[place/massisa|al-Massisa]] como guardia fronteriza y acompañado de [[person/ibn-adham-ibrahim|Ibrahim ibn Adham]], [[person/abu-ishaq-al-fazari|Abu Ishaq al-Fazari]] y Makhlad ibn al-Husayn. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/317}
 
 ## Informes
 Abd Allah ibn Khubayq relata que Alí le preguntó dónde vivía, un año poco después del 200 H, y al oír "Antioquía" le aconsejó que se quedara en su casa y saliera solo por lo que necesitara. Esta fecha es la única indicación de la hora en el aviso, y las unidades del año no pueden leerse en el texto escaneado. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/318}

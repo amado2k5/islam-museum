@@ -2,8 +2,17 @@
 id: person/ibn-suwar
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-suwar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-suwar.md}
 ---
-## Resumen
-Ibn Suwar, muqri' de Irak Abu Tahir Ahmad ibn 'Ali ibn 'Ubaydallah ibn 'Umar ibn Suwar, autor del Mustanir sobre las lecturas; confiable y competente, impartió iqra' a multitudes, escuchó mucho y transmitió de Ibn Ghaylan y su generación; murió en 496. {cite:shadharat-dhahab p. 403}
+## Visión general
+Ibn Suwar, Abu Tahir Ahmad ibn Ali ibn Ubayd Allah ibn Umar ibn Suwar, fue el recitador (muqri') de Irak y autor de al-Mustanir fi al-Qira'at. Ibn al-Imad registra su muerte entre los acontecimientos del año 496 H (1102 a 1103 d.C.). {cite:shadharat-dhahab vol. 5 p. 412}
+
+## Nombre y posición
+Ibn al-Imad abre la entrada nombrándolo Ibn Suwar, recitador de Irak, Abu Tahir Ahmad ibn Ali ibn Ubayd Allah ibn Umar ibn Suwar, autor de al-Mustanir sobre las lecturas. {cite:shadharat-dhahab vol. 5 p. 412}
+
+## Enseñanza y transmisión
+Era fiable y un maestro del arte, enseñaba las lecturas a mucha gente y escuchaba muchísimo. Narraba a través de Ibn Ghaylan y hombres de su generación. {cite:shadharat-dhahab vol. 5 p. 412}
+
+## Muerte
+La entrada figura entre las muertes del año 496 H, como señala la tarjeta anterior en la página 403 de otra edición. Ibn al-Imad no indica ni el mes ni el lugar de su muerte. {cite:shadharat-dhahab vol. 5 p. 412} {cite:shadharat-dhahab p. 403}

@@ -2,11 +2,11 @@
 id: person/al-harith-ibn-malik-ibn-al-barsa
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-harith-ibn-malik-ibn-al-barsa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-harith-ibn-malik-ibn-al-barsa.md}
 ---
 ## Visión general
-Un hombre de Layth, a quien [[event/raid-of-ghalib-on-banu-al-mulawwah|la incursión de Ghalib ibn Abd Allah]] encontró en Qudayd, fue capturado. Dijo que había venido buscando el Islam y que solo había salido para encontrarse con el Mensajero de Dios. Le dijeron: «Si eres musulmán, una noche de ataduras no te hará daño; si no lo eres, te apresaremos». Lo ataron, dejaron a un hombre negro sobre él y luego se lo llevaron consigo en su regreso. {cite:ibn-hisham-saqqa 4/258} {cite:ibn-hisham-saqqa 4/259}
+Un hombre del Lith que [[event/raid-of-ghalib-on-banu-al-mulawwah|La incursión de Ghalib bin Abdullah]] Se reunieron en Qudid y lo llevaron. Dijo que vino deseoso de abrazar el Islam y que solo fue al Mensajero de Dios. Le dijeron: "Si eres musulmán, el contrato nocturno no te hará daño; y si lo eres, nos mantendremos firmes." Lo amarraron, dejaron a un hombre negro encima de él y luego se lo llevaron con ellos en su regreso. {cite:ibn-hisham-saqqa 4/258} {cite:ibn-hisham-saqqa 4/259}
 
 ## Notas para investigadores
-- Su historia proviene únicamente del relato de Jundab ibn Makith, y lo que le sucedió después no es mencionado por Ibn Ishaq. {cite:ibn-hisham-saqqa 4/259}
+- Su historia se basa únicamente en la narración de Jundab ibn Makith, y lo que le ocurrió después no fue mencionado por Ibn Ishaq. {cite:ibn-hisham-saqqa 4/259}

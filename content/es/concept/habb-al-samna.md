@@ -2,19 +2,19 @@
 id: concept/habb-al-samna
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/habb-al-samna.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/habb-al-samna.md}
 ---
 
 ## Naturaleza
-Un arbusto del desierto de aproximadamente un codo de altura, con hojas pálidas, no muy blancas, cuyo fruto es como la pimienta, aceitoso y lechoso. {cite:canon-ibn-sina-print-v1 p.490}
-Algunos dicen que es la semilla de otra planta que el libro nombra en griego, pero que aquí se omite. La nota del editor la identifica como kardamana. {cite:canon-ibn-sina-print-v1 p.490}
+Un arbusto desértico de aproximadamente un brazo de altura, con hojas pálidas, no muy blancas, sus frutos son como la pimienta, grasos y lechosos. {cite:canon-ibn-sina-print-v1 p.490}
+Algunos dicen que es la semilla de otra planta que el libro llama en griego, pero se deja aquí. La nota del editor la especifica como cardamana. {cite:canon-ibn-sina-print-v1 p.490}
 
 ## Temperamento
-Caliente, con un poco de humedad. {cite:canon-ibn-sina-print-v1 p.490}
+Caliente, con poca humedad. {cite:canon-ibn-sina-print-v1 p.490}
 
-## Usos por órgano
-Adorno: engorda y embellece. {cite:canon-ibn-sina-print-v1 p.490}
-Órganos de digestión: es lento en el estómago, pero una vez digerido proporciona muchos nutrientes. {cite:canon-ibn-sina-print-v1 p.490}
-Listado etiquetado, reservado para la decisión del fundador: órganos excretores: aumenta el semen y estimula el deseo. {cite:canon-ibn-sina-print-v1 p.490}
+## Usos del órgano
+Decoración: rellenado y embellecimiento. {cite:canon-ibn-sina-print-v1 p.490}
+Órganos digestivos: lentos en el estómago, pero al ser digieros, proporcionan mucha nutrición. {cite:canon-ibn-sina-print-v1 p.490}
+El inserto etiquetado, dedicado al juicio del fundador: Excretar: aumenta el semen y despierta el deseo. {cite:canon-ibn-sina-print-v1 p.490}
 

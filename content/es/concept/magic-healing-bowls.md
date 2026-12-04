@@ -2,12 +2,12 @@
 id: concept/magic-healing-bowls
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/magic-healing-bowls.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/magic-healing-bowls.md}
 ---
 ## Resumen
-En un artículo de la revista *Bonyan-e Honar*, Asadollah Joudaki Azizi estudia una clase de vasos conocida en siglos islámicos posteriores como *tas/jam-i chihil kilid* («cuenco de cuarenta llaves») o *jam-i batil al-sihr* («cuenco que anula la magia»). {cite:joudaki-azizi-batil-al-sihr-bowl p. 3} Los sitúa entre lo que él llama los constantes esfuerzos de la humanidad por ahuyentar el mal y predecir lo invisible, y considera algunas de estas prácticas, como talismanes, astrología y magia, entre ilusiones, al tiempo que reconoce el valor artístico de los objetos. {cite:joudaki-azizi-batil-al-sihr-bowl p. 3} {cite:joudaki-azizi-batil-al-sihr-bowl p. 5} {cite:joudaki-azizi-batil-al-sihr-bowl p. 23}
+En un artículo de la revista *Bonyan-e Honar*, Asadollah Joudaki Azizi estudia una clase de vasijas conocida en siglos islámicos posteriores como *tas/jam-i chihil kilid* ("cuenco de cuarenta llaves") o *jam-i batil al-sihr* ("cuenco que anula la magia"). {cite:joudaki-azizi-batil-al-sihr-bowl p. 3} Los sitúa entre lo que llama los constantes esfuerzos de la humanidad por ahuyentar el mal y predecir lo invisible, y considera algunas de estas prácticas, como los talismanes, la astrología y la magia, entre ilusiones, reconociendo al mismo tiempo el valor artístico de los objetos. {cite:joudaki-azizi-batil-al-sihr-bowl p. 3} {cite:joudaki-azizi-batil-al-sihr-bowl p. 5} {cite:joudaki-azizi-batil-al-sihr-bowl p. 23}
 
 ## Su historia desde la perspectiva del autor
 - Rastrea su origen a las leyendas de los primeros reyes iraníes como Jamshid y Kaykhusraw, y ve ejemplos sencillos de cerámica que aparecieron en el periodo sasánida tardío con inscripciones que buscaban sustento y protección contra el mal. {cite:joudaki-azizi-batil-al-sihr-bowl p. 23}

@@ -2,10 +2,11 @@
 id: person/ibn-al-qutiyya
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-al-qutiyya.md}
 ---
 ## Summary
-Abu Bakr Muhammad b. 'Umar b. 'Abd al-'Aziz b. Ibrahim b. 'Isa b. Muzahim, known as Ibn al-Qutiyya; Sevillan by origin, Cordoban by birth and home, he heard at Seville and Cordoba — among his contemporaries' most learned in Arabic, and with that a memoriser of hadith, fiqh, report and rarity, the most transmitting of poetry and most discerning of traditions. {cite:wafayat-ayan}
+Abu Bakr Muhammad ibn Umar ibn Abd al-Aziz ibn Ibrahim ibn Isa ibn Muzahm, known as Ibn al-Qutiyyah; originally from Seville, a Cordobanian by birth and homeland, heard in Seville and Cordoba—one of his most knowledgeable contemporaries in Arabic. Thus, he was a memorizer of hadith, jurisprudence, narration, and rarity. He is the most prose poet and the most distinguished narrator. {cite:wafayat-ayan}
 
-## His domain
-Master of al-Andalus's news and people, the siras of its amirs and the states of its jurists and poets; he authored *Tasarif al-af'al* which opened this door — Ibn al-Qatta' came after and followed; with all his merits he was among the devout worshippers and a good poet. {cite:wafayat-ayan}
+## His Kingdom
+The master of the news of al-Andalusia and its people, the biographies of its princes, the states of its jurists, and its poets; he authored *Tasrif al-Afl*, which opened this chapter — then Ibn al-Qatta' came and followed him; with all his virtues, he was among the devout worshippers and a righteous poet. {cite:wafayat-ayan}

@@ -1,16 +1,21 @@
 ---
 id: concept/asma-al-matin
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-02, source: content/id/concept/asma-al-matin.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-matin.md}
 ---
 
 ## Summary
-Strong: the very strong whose power never runs out. This is the 54th name in the list of the Most Beautiful Names of Allah mentioned in the hadith of Abu Huraira in Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in Jala al-Afham {cite:jala-afham-ibn-qayyim}.
+Al-Qawi: The very strong one whose strength never runs out. This is the fifty-fourth name in the list of the most beautiful names of Allah mentioned in the hadith of Abu Harira in Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in Jalal al-Afham {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
 This name appears in verses, including: [[passage/quran-51-58|51:58]].
 
 ## Per year
-He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.
+They narrated in the hadith of Abu Harira: "Allah has ninety-nine names, one hundred except one; and whoever remembers them will enter Paradise." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+The card defines the name "Al-Mateen" as the extremely powerful and ultimate in power and power, so it is neither weak nor hardship. It quotes about its meaning from Al-Khattabi, Al-Zajjaj, and Al-Sa'di, and it says that a group of scholars is his enemy in the Most Beautiful Names, naming among them Al-Khattabi, Al-Halimi, Al-Bayhaqi, Ibn Al-Arabi, Al-Qurtubi, Ibn Al-Wazir, Ibn Hajar, Al-Saadi, Al-Uthaymeen, Al-Hamoud, Al-Sharbasi, and Noor Al-Hasan Khan {cite:islamenc 104/1571}.
+
+It is mentioned among the places of the name in the Qur'an: [[passage/quran-51-58|51:58]] {cite:islamenc 104/1571}.

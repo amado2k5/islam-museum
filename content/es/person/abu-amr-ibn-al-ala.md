@@ -2,16 +2,19 @@
 id: person/abu-amr-ibn-al-ala
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-amr-ibn-al-ala.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-amr-ibn-al-ala.md}
 ---
-## Visión general
-Abu Amr ibn al-Ala' fue filólogo y, en el índice de Fihrist, es el primero de los siete lectores. Ahmad ibn Zayd al-Halwani, Isma ibn Abi Isma y al-Yazidi transmitieron su lectura de él. {cite:fihrist-ibn-al-nadim p. 71-72}
+## Resumen
+Abu Amr ibn al-Ala' es un lingüista, el primero de los siete recitadores en el índice de Ibn al-Nadim. Ahmad ibn Zayd al-Halwani, Isma ibn Abi Ismah y al-Yazidí narraron a partir de él. {cite:fihrist-ibn-al-nadim p. 71-72}
 
-Al-Mas'udi dice que murió en el año 154 H, en los días de al-Mansur. {cite:muruj-al-dhahab p. 293}
+Al-Mas'udi menciona que murió en 154 H durante los días de Al-Mansur. {cite:muruj-al-dhahab p. 293}
 
-Al-Baladhuri cita de él una razón para nombrar la tierra "al-Sawad": cuando los árabes vieron la abundancia de aldeas, palmeras y árboles, dijeron "no hemos visto un sawad mayor", y "al-sawad" significa la masa de una persona. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri le cita explicando el nombre 'al-sawad': Cuando los árabes vieron la abundancia de aldeas, palmeras y árboles, dijeron: 'No hemos visto más negrura.' Al-sawad significa una persona. {cite:futuh-buldan-maarif-1407}
 
-## Cadena y lectura en al-Nashr de Ibn al-Jazari
+## Su cadena de transmisión y su lectura por Ibn al-Jazari
 
-Ibn al-Jazari dice que Abu 'Amr leyó sobre muchos maestros del Hijaz, Basora y Kufa, entre ellos Abu Ja'far, Yazid ibn Ruman, Shayba ibn Nisah, [[person/abdallah-ibn-kathir|'Abd Allah ibn Kathir]], Mujahid ibn Jabr, [[person/al-hasan-al-basri|al-Hasan al-Basri]], Abu al-'Aliya, Humayd ibn Qays al-A'raj, 'Abd Allah ibn Abi Ishaq al-Hadrami, 'Ata' ibn Abi Rabah, 'Ikrima, el cliente de Ibn 'Abbas, [[person/ibn-muhaysin|Ibn Muhaysin]], [[person/asim-ibn-abi-al-najud|'Asim ibn Abi al-Najud]], [[person/nasr-ibn-asim|Nasr ibn 'Asim]] y [[person/yahya-ibn-yamur|Yahya ibn Ya'mar]]. {cite:nashr-dahman-damascus-1345-v1 p. 143} La cadena de Nasr y Yahya ibn Ya'mar pasa por Abu al-Aswad al-Du'ali desde 'Uthman y 'Ali, y la de al-Hasan a través de Hattan ibn 'Abd Allah al-Raqashi desde Abu Musa al-Ash'ari y a través de Abu al-'Aliya desde 'Umar, Ubayy, Zayd e Ibn 'Abbas. {cite:nashr-dahman-damascus-1345-v1 p. 143} Murió, según la mayoría de los relatos, en 154 H, otros dicen 155 o 157, y nació en 68 o 70; Ibn al-Jazari lo llama el hombre más sabio del Corán y en árabe, con veracidad, fiabilidad, honestidad y religión. {cite:nashr-dahman-damascus-1345-v1 p. 143} Su transmisor es al-Yazidí, y a través de al-Yazidí [[person/abu-umar-al-duri|al-Duri]] y [[person/abu-shuayb-al-susi|al-Susi]]; Ibn al-Jazari cuenta ciento cincuenta y cuatro líneas de transmisión. {cite:nashr-dahman-damascus-1345-v1 p. 144}
+Ibn al-Jazari menciona que Abu Amr estudió con un gran grupo de personas del Hijaz, Basora y Kufa, incluyendo a Abu Ja'far, Yazid ibn Roman, Shaybah ibn Nasah y [[person/abdallah-ibn-kathir|Abdullah bin Kathir]] Y Muyahid bin Jabr y [[person/al-hasan-al-basri|Al-Hassan Al-Basri]] Abu al-'Aliyah, Humaid ibn Qays al-A'raj, Abdullah ibn Abi Ishaq al-Hadrami, Ata ibn Abi Rabah, Ikrimah, el liberto de Ibn Abbas, y [[person/ibn-muhaysin|Ibn Muhayysin]] و [[person/asim-ibn-abi-al-najud|Asim bin Abi al-Najood]] و [[person/nasr-ibn-asim|Nasr bin Asim]] و [[person/yahya-ibn-yamur|Yahya bin Yamar]]. {cite:nashr-dahman-damascus-1345-v1 p. 143} La cadena de Nasr y Yahya ibn Ya'mar se transmite a través de Abu al-Aswad al-Du'ali desde Uthman y Ali, y la cadena de al-Hasan es con Hattan ibn Abdullah al-Raqashi desde Abu Musa al-Ash'ari, y con Abu al-'Aliya desde Umar, Abu Zayd e Ibn Abbas. {cite:nashr-dahman-damascus-1345-v1 p. 143} Según la opinión más común, murió en 154 H, y algunos dicen 155 o 157 H. Nació en 68 H o 70 H. Fue el más sabio de las personas en el Corán y el árabe, con honestidad, fiabilidad y dignidad de confianza. {cite:nashr-dahman-damascus-1345-v1 p. 143} y narrado por los yazidíes, entonces [[person/abu-umar-al-duri|Liga]] و [[person/abu-shuayb-al-susi|Soussi]] De al-Yazidi, Ibn al-Jazari contó ciento cincuenta y cuatro cadenas de transmisión para su lectura. {cite:nashr-dahman-damascus-1345-v1 p. 144}
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta lo identifica como Abu Amr ibn al-Ala' al-Tamimi, luego al-Mazini al-Basri, maestro de recitadores y árabe y uno de los autores de las siete lecturas mutawatir. Se menciona que su nombre es objeto de disputa y que su nombre famoso es Zaban {cite:islamenc 108/10293}.

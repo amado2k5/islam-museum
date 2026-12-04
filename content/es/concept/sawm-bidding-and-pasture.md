@@ -2,8 +2,8 @@
 id: concept/sawm-bidding-and-pasture
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/sawm-bidding-and-pasture.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/sawm-bidding-and-pasture.md}
 ---
 ## Definición
 En el idioma, sawm significa ofrecer bienes a la venta; se dice que un comprador que pide los bienes pide su venta, y el ganado que pasta por su cuenta donde quiere se llama saa'ima. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9864}

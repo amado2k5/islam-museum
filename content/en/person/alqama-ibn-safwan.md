@@ -2,14 +2,15 @@
 id: person/alqama-ibn-safwan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/alqama-ibn-safwan.md}
 ---
 ## Overview
-Alqama ibn Safwan ibn Umayya ibn Muharrib al-Kinani, the maternal grandfather of Marwan ibn al-Hakam. {cite:muruj-al-dhahab p.473-474}
+Al-Qama ibn Safwan ibn Umayyah ibn Muhairib al-Kinani, the maternal grandfather of Marwan ibn al-Hakam. {cite:muruj-al-dhahab p.473-474}
 
 ## The report
-Al-Mas'udi relates that he went out one night seeking some money of his in Mecca, and came to a wall of Hirman, where the split-faced jinn appeared to him. They exchanged verses and then blows, and both fell dead. It is well known among the Arabs that the jinn killed Alqama. {cite:muruj-al-dhahab p.473-474}
+Al-Mas'udi narrates that one night he went out searching for his money in Mecca and reached the Wall of Deprivation, where a jinn with a split face appeared to him. They exchanged verses, then struck, and both fell dead. It is well known among the Arabs that the jinn killed the tall. {cite:muruj-al-dhahab p.473-474}
 
-## Notes for researchers
-- The report comes from "Muruj al-Dhahab" alone and needs an additional source.
-- The museum's data place him in the pre-Islamic period, though he was the maternal grandfather of Marwan ibn al-Hakam; this needs review.
+## Notes for Researchers
+- The report is issued solely by "Muruj Al-Dhahab" and requires an additional source.
+- Museum data indicate that in the pre-Islamic period, although he was the maternal grandfather of Marwan ibn al-Hakam, this requires further review.

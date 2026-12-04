@@ -2,23 +2,19 @@
 id: person/abu-hamza-al-khariji
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b16
-  source: content/en/person/abu-hamza-al-khariji.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abu-hamza-al-khariji.md}
 ---
-## Vue d'ensemble
-Abu Hamza al-Khariji, l'un des kharijites. Il rencontra Abd Allah ibn Yahya Talib al-Haqq en 128 H, et entra à Médine en 130 H après la bataille de Qudayd. {cite:tabari-tarikh-abu-al-fadl j.7 p.348} {cite:tabari-tarikh-abu-al-fadl j.7 p.393}
+## Résumé
+Abu Hamza al-Khariji était l'un des Kharijites. Il rencontra Abdullah ibn Yahya Talib al-Haqq en 128 H et entra à Médine en 130 H après la bataille de Quddid. {cite:tabari-tarikh-abu-al-fadl j.7 p.348} {cite:tabari-tarikh-abu-al-fadl j.7 p.393}
 
-## Le récit d'al-Tabari
-Al-Tabari place sa rencontre avec Abd Allah ibn Yahya en 128 H, et son entrée à Médine en 130 H. {cite:tabari-tarikh-abu-al-fadl j.7 p.348} {cite:tabari-tarikh-abu-al-fadl j.7 p.394}
+## Narration d'al-Tabari
+Al-Tabari relate sa rencontre avec Abdullah ibn Yahya en l'an 128 H, et son entrée à Médine en 130 H. {cite:tabari-tarikh-abu-al-fadl j.7 p.348} {cite:tabari-tarikh-abu-al-fadl j.7 p.394}
 
-## Le récit d'al-Mas'udi
-Selon al-Mas'udi, il s'agissait d'al-Mukhtar ibn Awf al-Azdi. Il entra à La Mecque et à Médine avec Bulkh ibn Uqba en 129 H, appelant à Abd Allah ibn Yahya al-Kindi, Talib al-Haqq. Abd al-Malik ibn Muhammad ibn Atiyya les affronta, tua Bulkh à Wadi al-Qura, rattrapa Abu Hamza et le tua avec la plupart de ses compagnons. {cite:muruj-al-dhahab p.228-229}
+## Romans Al-Mas'udi
+Selon al-Mas'udi, il est al-Mukhtar ibn Awf al-Azdi. Il entra avec Balkh ibn Uqbah à La Mecque et à Médine en 129 H, faisant appel à Abdullah ibn Yahya al-Kindi, un chercheur de vérité. Abd al-Malik ibn Muhammad ibn Atiyyah les rencontra, tua Balkha dans la vallée des villages et suivit Abu Hamza, qui le tua ainsi que nombre de ses compagnons. {cite:muruj-al-dhahab p.228-229}
 
-Al-Mas'udi mentionne un autre lieu où il se tint, et il sortit en 129 H au temps de l'émir du pèlerinage Abd al-Wahid ibn Sulayman ibn Abd al-Malik ; les gens lui parlèrent jusqu'à ce qu'Abd al-Wahid descende diriger la prière des gens, puis se retire dans sa maison. {cite:muruj-al-dhahab p.743}
+Al-Mas'udi mentionne un autre endroit où il se tenait et sortit en l'an 129 H, à l'époque du prince du Hajj, Abd al-Wahid ibn Sulayman ibn Abd al-Malik. Le peuple lui parlait jusqu'à ce qu'Abd al-Wahid descende de cheval pour mener le peuple à la prière, puis se rendit chez lui. {cite:muruj-al-dhahab p.743}
 
 ## Notes pour les chercheurs
-- Les deux récits divergent sur l'année (128 puis 130 H chez al-Tabari, 129 H chez al-Mas'udi) et sur le sort d'Abu Hamza ; ils n'ont pas été conciliés ici. Une seconde source est nécessaire.
+- Les deux récits diffèrent par l'année (128 H puis 130 H selon al-Tabari, 129 H selon al-Mas'udi), et concernant le sort d'Abu Hamza ; ils ne sont pas efficaces ici. Besoin d'une source supplémentaire.

@@ -2,14 +2,15 @@
 id: concept/ushnan
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/ushnan.md}
 ---
 
 ## Nature and selection
-Its kinds: the finest is the white, called sparrow dung; the sharpest is the green {cite:canon-ibn-sina-print-v1 p.361}.
+Its types: white, called sparrow dung; the sharpest is green {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## Temperament and actions
-It cleanses, scours and opens {cite:canon-ibn-sina-print-v1 p.361}.
+Cleans, cleans, and unlocks {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## Uses by organ
-Excretory organs: a small measured weight of it relieves difficult urination. The book states that a larger measure expels the foetus, alive or dead, and brings on menses, with measures given; this is the book's listing, not a recommendation. It also helps the watery kind of dropsy {cite:canon-ibn-sina-print-v1 p.361}. Poisons: the book says a large measure is a deadly poison, and the smoke of the green kind drives vermin away {cite:canon-ibn-sina-print-v1 p.361}.
+Excretal organs: a small measured weight reduces difficulty in urination. The book states that a larger amount expels the fetus, alive or dead, and causes menstruation, with precautionary measures; this is the book's list, not a recommendation. It also helps with the type of water loss {cite:canon-ibn-sina-print-v1 p.361}. Poisons: The book states that a large amount of them is a deadly poison, and green smoke drives pests away. {cite:canon-ibn-sina-print-v1 p.361}.

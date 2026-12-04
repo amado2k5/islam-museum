@@ -2,11 +2,11 @@
 id: concept/ushri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/ushri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/ushri.md}
 ---
 ## Visión general
-*Ushri* (tierra del diezmo) describe la tierra cuya gente paga el diezmo (*'ushr*) en lugar del impuesto sobre la tierra (*kharaj*). Es la contraparte del [[concept/kharaj|kharaj]]. {cite:futuh-buldan-maarif-1407 p.419}
+*Ushri* (tierra del diezmo) describe la tierra cuya gente paga el diezmo (*'ushr*) en lugar del impuesto sobre la tierra (*kharaj*). Es la contraparte de [[concept/kharaj|El Kharaj]]. {cite:futuh-buldan-maarif-1407 p.419}
 
 ## En Futuh al-Buldan
 Al-Baladhuri menciona que lo que los árabes cultivaron de las tierras de los manantiales de al-Taff tras Dhu Qar y la conquista se convirtió en tierra de diezmo. Del mismo modo, lo concedido de las tierras de esos manantiales cuyos habitantes las abandonaron tras al-Qadisiyya y al-Mada'in. {cite:futuh-buldan-maarif-1407 p.419}

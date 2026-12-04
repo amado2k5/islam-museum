@@ -2,14 +2,15 @@
 id: concept/talaiyun
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/talaiyun.md}
 ---
 
 ## Nature
-The book says this plant is also called wild abrun and wild purslane. Its stalk and leaves resemble those of purslane. From the base of each leaf grow branches with six or seven small shoots, and when rubbed a sticky moisture appears. It has a white flower and grows between vines. The editor's note calls it the herb of leprosy. {cite:canon-ibn-sina-print-v1 p.507}
+The book says this plant is also called wild berry and wild purslane. Its stem and leaves resemble those of a cartouche. From the base of each leaf, branches grow with six or seven small buds, and when rubbed, sticky moisture appears. It has a white flower and grows among the vines. The editor's note calls it leprosy weed. {cite:canon-ibn-sina-print-v1 p.507}
 
 ## Temperament
 Cold and moist. {cite:canon-ibn-sina-print-v1 p.507}
 
-## Adornment and leprosy
-A leaf poultice on leprosy, left on for a time and followed by barley flour, is said to be a good treatment. Ground and applied to vitiligo, then left in the sun to dry and wiped off, it heals greatly, the book says. {cite:canon-ibn-sina-print-v1 p.507}
+## Ornaments and leprosy
+It is said that leaf compresses for leprosy are left for a while, followed by barley flour, which is a good remedy. Grind and apply it to vitiligo, then leave it under the sun to dry and wipe it off; it heals greatly, as the book says. {cite:canon-ibn-sina-print-v1 p.507}

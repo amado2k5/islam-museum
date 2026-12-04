@@ -2,10 +2,11 @@
 id: concept/zij-sabi-parallax-in-latitude-and-longitude-by-the-horizon
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/zij-sabi-parallax-in-latitude-and-longitude-by-the-horizon.md}
 ---
 ## Summary
-Al-Battani shows that the parallax falls in altitude only, and not in longitude, when the setting part of the zodiac is opposite, that is half a circle away. It lies on the mid-heaven line only at the two solstitial points; elsewhere the parallax in latitude and longitude tilts according to the angle of the zodiac with the horizon. {cite:zij-sabi-nallino-byblion p.115}.
+The blanket shows that the cross-sectional section decreases only in height, not in longitude, when the fixed part of the zodiac is opposite, that is, at a distance of half a circle. It lies only at the midpoint of the sky at the points of the military solstice; elsewhere, the cross-section slopes in latitude and longitude according to the angle of the zodiac with the horizon. {cite:zij-sabi-nallino-byblion p.115}.
 
-## The ratio of the two angles
-The ratio of the parallax in latitude to the parallax in longitude is the ratio of the chord of one angle to the chord of its complement to a right angle; the product of each of the two parallaxes with itself equals the product of the parallax between the zenith point and the Moon on the altitude circle with itself. {cite:zij-sabi-nallino-byblion p.115}.
+## Percentage of Zueatin
+The ratio of the difference in view from latitude to the oblique cross-section of longitude is the ratio of a single angle chord to a perfected to a right angle; the product of both farallaxin and itself equals the product of the view between the apogee and the moon on the circle of altitude with itself. {cite:zij-sabi-nallino-byblion p.115}.

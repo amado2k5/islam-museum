@@ -2,8 +2,8 @@
 id: person/marwan-al-asfar
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/marwan-al-asfar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/marwan-al-asfar.md}
 ---
 ## Resumen
-Marwan al-Asfar, Abu Khalaf de Basora; algunos dicen que su nombre era Marwan ibn Khaqan, y otros que eran dos hombres. Narró de Anas ibn Malik, Amir al-Sha'bi, Abd Allah ibn Umar, Masruq y Abu Hurayra; Ja'far ibn Burqan y Harb ibn Thabit narraron de él. Al-Bujari, Muslim, Abu Dawud y al-Tirmidhi lo mencionan. Abu Dawud lo consideró fiable. Fechas no indicadas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13367}
+Marwan al-Asfar Abu Khalaf al-Basri, también llamado Marwan ibn Khaqan, y se dice que son dos. Narró a partir de Anas ibn Malik, Amir al-Sha'bi, Abdullah ibn Umar, Masruq, Abu Huraira y otros. De él estaban Ja'far ibn Barqan, Harb ibn Tabit y al-Hasan ibn Dhakwan. Fue narrado por al-Bukhari, Muslim, Abu Dawood y al-Tirmidhi. Abu Dawood dijo que era digno de confianza, e Ibn Hibban lo mencionó entre los dignos de confianza. (?-?). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13367}

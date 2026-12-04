@@ -2,28 +2,24 @@
 id: person/abdul-karim-amrullah
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdul-karim-amrullah.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdul-karim-amrullah.md}
 ---
 
-# Abdul Karim Amrullah
+# Abd al-Karim Amr Allah
 
-## Résumé
-Abdul Karim Amrullah (10 février 1879 – 2 juin 1945), connu sous le nom de Haji Rasul, était un savant et réformateur minangkabau : un enseignant formé à La Mecque qui revint à Sungai Batang et à Padang Panjang et y refonda l'enseignement islamique à travers les écoles Thawalib, fit campagne contre des pratiques de l'adat qu'il jugeait illicites et contre les impôts coloniaux, subit l'exil à Java, et mourut à Jakarta quelques semaines avant l'indépendance. Il était le père de Hamka. {cite:wikipedia-abdul-karim-amrullah-en} {cite:wikipedia-abdul-karim-amrullah-id} {cite:wikidata-abdul-karim-amrullah}
+## Aperçu
+Abdul Karim Amrullah (10 février 1879 – 2 juin 1945), connu sous le nom de Haji Rasul, était un érudit et réformateur originaire de Minangkapo : un enseignant qui se forma à La Mecque, puis retourna à Sufai Batang et à Padang Panjang, reconstruisit l'enseignement islamique là-bas à travers des écoles étudiantes, combattit des coutumes jugées contraires à l'islam et aux taxes coloniales, endura l'exil à Java et mourut à Jakarta quelques semaines avant l'indépendance. Il était le père de Hamka. {cite:wikipedia-abdul-karim-amrullah-en} {cite:wikipedia-abdul-karim-amrullah-id} {cite:wikidata-abdul-karim-amrullah}
 
-## Sungai Batang et La Mecque
-Il naquit Muhammad Rasul à Sungai Batang, près de Maninjau, septième enfant du cheikh Muhammad Amrullah, un cheikh naqshbandi — l'appartenance de son père, consignée ici comme contexte familial et rien de plus. En 1894, il partit pour La Mecque et étudia le droit islamique auprès du cheikh Ahmad Khatib al-Minangkabawi ; l'article indonésien affirme indépendamment la même relation d'études, qui est inscrite comme relation student_of dans sa fiche. Après sept ans, il revint chez lui en 1901, déjà connu comme Haji Rasul. {cite:wikipedia-abdul-karim-amrullah-en} {cite:wikipedia-abdul-karim-amrullah-id}
+## Sofai Batang et La Mecque
+Muhammad Rasul est né à Sufai Batang près de Maningao, septième fils du cheikh Muhammad Amrullah, un cheikh naqshbandi — l'affiliation de son père n'est qu'un milieu familial. En 1894, il se rendit à La Mecque et étudia la jurisprudence islamique sous la direction du cheikh Ahmad Al-Khatib Al-Mankabawi ; l'article indonésien mentionne la relation d'étude indépendante, qui est consignée dans son registre comme une relation étudiante. Après sept ans, il retourna dans sa terre natale en 1901 et devint connu sous le nom de Haji Rasul. {cite:wikipedia-abdul-karim-amrullah-en} {cite:wikipedia-abdul-karim-amrullah-id}
 
-## Réforme et écoles Thawalib
-Depuis Sungai Batang, puis à Padang Panjang, il s'attaqua à des pratiques qu'il tenait pour contraires à l'islam — parmi lesquelles des éléments de l'ordre matrilinéaire de l'adat — et refonda l'enseignement sur un modèle scolaire par niveaux : les écoles Thawalib associaient les matières religieuses aux matières générales et se répandirent dans tout le Sumatra occidental. Ses campagnes contre la capitation coloniale et contre l'autorité de l'adat lui valurent des conflits répétés avec l'administration néerlandaise comme avec les chefs coutumiers, et dans sa dernière décennie il fut exilé à Sukabumi et à Cianjur, à Java. {cite:wikipedia-abdul-karim-amrullah-id} {cite:wikipedia-abdul-karim-amrullah-en}
+## Écoles de rééducation et écoles étudiantes
+Depuis Sufai Batang, alors à Padang Bangang, il attaqua des pratiques qu'il considérait comme contraires à l'islam — y compris certains éléments du système des douanes matriarcales — et reconstruisit l'enseignement selon un modèle d'école supérieure : les écoles présentèrent les matières religieuses au public et se répandirent dans tout l'ouest de Sumatra. Ses campagnes contre la taxe de tête coloniale et l'autorité des douanes provoquèrent des conflits répétés avec l'administration néerlandaise et les chefs des douanes, et durant sa dernière décennie, il fut exilé à Soukaphumi et à Syangur à Java. {cite:wikipedia-abdul-karim-amrullah-id} {cite:wikipedia-abdul-karim-amrullah-en}
 
-## Foi et mort
-Aucune source ne nomme d'école de l'islam pour lui. L'infobox indonésienne donne pour religion l'islam et laisse vide son champ d'école ; l'article anglais et sa traduction arabe n'en nomment aucune ; Wikidata donne l'islam en général. Le cheikhat naqshbandi de son père, sa propre formation mecquoise et l'appartenance de son fils Hamka sont des faits concernant trois hommes ou générations différents, dont aucun n'atteste la sienne. Il mourut à Jakarta le 2 juin 1945 ; d'abord inhumé à Karet Bivak, ses restes furent transférés à Sungai Batang en 1975, si bien qu'aucune relation d'inhumation n'est inscrite. La fiche de son fils Hamka porte la relation child_of vers lui, ajoutée lors de la constitution de cette fiche. {cite:wikipedia-abdul-karim-amrullah-en} {cite:wikipedia-abdul-karim-amrullah-id} {cite:wikidata-abdul-karim-amrullah}
+## Doctrine et mort
+Aucune source ne mentionne une de ses écoles islamiques. La case d'article indonésien indique sa religion comme « Islam » et laisse le champ de l'école vide ; l'article en anglais et sa traduction arabe ne mentionnent rien ; Wikidata donne l'islam en général. Le cheikhat naqshbandi de son père, sa composition meccane et l'affiliation Hamka de son fils sont des faits appartenant à des hommes ou à des générations différentes, dont aucune ne témoigne de lui. Il mourut à Jakarta le 2 juin 1945 ; il fut d'abord enterré à Karit Bivac, puis ses restes furent transférés en 1975 à Sufai Batang, si bien qu'aucun lien funéraire n'est enregistré. Quant au registre Hamka de son fils, il porte un lien de filiation avec lui, ajouté lors de la création de ce document. {cite:wikipedia-abdul-karim-amrullah-en} {cite:wikipedia-abdul-karim-amrullah-id} {cite:wikidata-abdul-karim-amrullah}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, consignées dans `data/source/`.
-- Les révisions de cet article doivent être datées et nommer la source qui a modifié chaque fait.
+- Les entités des sources définies mentionnées ci-dessus, enregistrées dans `data/source/`.
+- Les révisions de cet article doivent être datées et la source ayant modifié chaque incident doit être citée.

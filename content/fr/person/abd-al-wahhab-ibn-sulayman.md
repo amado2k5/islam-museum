@@ -2,19 +2,17 @@
 id: person/abd-al-wahhab-ibn-sulayman
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-wahhab-ibn-sulayman.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-wahhab-ibn-sulayman.md}
 ---
-
 ## Vue d'ensemble
-Abd al-Wahhab ibn Sulayman ibn Ali ibn Mushrif al-Tamimi al-Najdi était un juriste hanbalite, qu'al-Zirikli recense dans al-A'lam sous l'entrée Ibn Mushrif. Il donne sa mort en 1153 H, 1740 ap. J.-C., et imprime un zéro pour l'année de naissance, signifiant qu'elle est inconnue {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}.
 
-## Vie
-Il venait d'al-Uyayna dans le Najd et en tint la judicature, puis s'installa de là à Huraymila {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}. Al-Zirikli le nomme comme le père de Muhammad ibn Abd al-Wahhab, qu'il appelle l'imam des hanbalites du Najd {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}.
+Abdul Wahhab ibn Sulayman ibn Ali ibn Mushrif al-Tamimi al-Najdi était un juriste hanbali, mentionné par al-Zarkali dans « Al-A'lam » dans une biographie intitulée « Ibn Mushrif ». Il mentionne sa mort en 1153 H, correspondant à 1740 ap. J.-C., et imprime un zéro à la place de l'année de naissance, ce qui signifie qu'il est inconnu. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}
 
-## Écrits
-Il laissa des écrits sur quelques questions de jurisprudence {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}.
+## Sa biographie
+
+Il était issu du peuple d''Uyaynah au Najd, et il en fut nommé juge, puis transféré de là à Harimla. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182} Al-Zarkali le qualifie de père de Muhammad ibn Abd al-Wahhab, et le décrit comme l'imam du Najd hanbali. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}
+
+## Ses écrits
+
+Il laissa des écrits sur certaines questions juridiques. {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 182}

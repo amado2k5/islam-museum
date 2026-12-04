@@ -2,18 +2,18 @@
 id: event/uthman-al-khamis-debates
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/uthman-al-khamis-debates.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/uthman-al-khamis-debates.md}
 ---
 ## Resumen
-Los debates televisados e impresos de Uthman al-Khamis sobre el tema del Imamat, los Compañeros y el hadiz. {cite:youtube-sunni-jewish-debate}
+Los debates televisados y impresos de Uthman al-Khamis sobre el Imamate, los Compañeros y los hadices. {cite:youtube-sunni-jewish-debate}
 
 ## Impacto
-El formato moderno del debate intra-comunitario: una plataforma, grabación, transcripción en folletos y, posteriormente, el intercambio de respuestas escritas.
+El formato moderno de debate intra-ummah: plataforma, grabación, transcripción del folleto, luego intercambian respuestas escritas.
 
-## El intercambio: lo que cada parte argumentó
-- **Al-Khamis**: basó su método en la verificación de fuentes, examinando texto por texto los Sahihs y los Musnads; su regla declarada era que ningún relato sobre el Imamat sería aceptado a menos que fuera autenticado por los críticos del hadiz; y defendió la integridad de los Compañeros como la piedra angular de la transmisión profética.
-- **Sus interlocutores chiíes (en televisión y en las plataformas)**: argumentaron a partir de Ghadir, Thaqalayn y la historia registrada, sosteniendo que el corpus suní en sí mismo contiene material relacionado con el Imamat.
-- **Al-Khamis (réplica)**: distinguió entre un mérito establecido y un cargo asignado: los textos acordados demuestran la excelencia, pero no la infalibilidad ni una designación política; y pidió a sus oponentes que justificaran la fiabilidad de las cadenas de transmisión de sus afirmaciones, según los criterios de los imanes del hadiz.
-- **Los interlocutores (réplica)**: sostuvieron que los textos, considerados en conjunto, implican el Imamat, presentando las interpretaciones de la Saqifa y las posturas registradas.
-- El resultado: sus encuentros fueron publicados en forma de folletos de “debate” ampliamente difundidos en todo el mundo árabe, convirtiéndose en la referencia principal para los oradores suníes sobre el tema. {cite:youtube-sunni-jewish-debate}
+## El intercambio — lo que dijo cada parte
+- **Al-Khamis**: basó su método en la verificación de fuentes — texto por texto de los Sahihs y Musnads primero — su regla declarada: ningún informe de imamado se acepta salvo lo que los críticos del hadiz autentican; y defendió la rectitud de los Compañeros como piedra angular de la transmisión profética.
+- **Sus interlocutores chiíes (en televisión y plataformas)**: argumentados desde Ghadir, Thaqalayn y la historia registrada, sosteniendo que el propio corpus suní contiene el material del imamato.
+- **Al-Khamis (refutación)**: distinguía un mérito establecido de un cargo asignado: los textos acordados demuestran excelencia, no infalibilidad ni designación política; y preguntó a sus oponentes sobre la posición de las cadenas de sus reclamaciones ante los imanes del hadic.
+- **Los interlocutores (refutación)**: sostenían que los textos unidos implican el imamato, que presenta las lecturas de la Saqifa y las posturas registradas.
+- **El veredicto**: sus encuentros se publicaron como folletos de 'debate' ampliamente difundidos en todo el mundo árabe — la referencia de los oradores suníes sobre la cuestión. {cite:youtube-sunni-jewish-debate}

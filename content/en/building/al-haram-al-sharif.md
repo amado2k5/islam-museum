@@ -2,11 +2,12 @@
 id: building/al-haram-al-sharif
 lang: en
 source_lang: ar
-translators: ["Devin (swe-2-medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/al-haram-al-sharif.md}
 ---
 
 ## Summary
-al-Haram al-Sharif is the sanctuary esplanade of the Aqsa mosque in Jerusalem, holding the Dome of the Rock, its domes and arcades; al-Muqaddasi describes it in Ahsan al-Taqasim. The name is taken from an open reference description (Wikidata), and its details are not yet checked on this page {cite:wikidata}.
+The Noble Sanctuary is the shrine of Al-Aqsa Mosque in Jerusalem, and it includes the Dome of the Rock, its domes, and arches; Al-Qudsi described it in his book 'The Best Division.' The name is taken from an open reference description (Wikidata), and its details have not yet been verified on this page {cite:wikidata}.
 
 ## In the sources
-The Aqsa mosque within this sanctuary is named in the verse of the Night Journey, and the sources of the Sunnah, the seerah and the history books carry reports of Bayt al-Maqdis and its surroundings; this place's page in the Sacred Places Browser gathers those mentions grouped by corpus.
+Al-Aqsa Mosque inside this sanctuary is named in the verse 'The Night Journey,' and the sources of the Sunnah, biography, and history books contain reports about Jerusalem and its surroundings; the page of this place in the Holy Sites Browser compiles those memories organized by collection.

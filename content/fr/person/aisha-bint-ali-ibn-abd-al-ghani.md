@@ -2,18 +2,15 @@
 id: person/aisha-bint-ali-ibn-abd-al-ghani
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/aisha-bint-ali-ibn-abd-al-ghani.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/aisha-bint-ali-ibn-abd-al-ghani.md}
 ---
+
 ## Résumé
-Aïcha bint Ali ibn Muhammad ibn Abd al-Ghani ibn Mansur, de La Mecque, était une traditionniste de la fin de l’époque mamelouke {cite:alam-al-nisa-kahhala-risala-1984-v3 p. 184}.
+Aisha bint Ali bin Muhammad bin Abdul Ghani bin Mansur de La Mecque, traditionaliste de la fin de l'ère mamelouk {cite:alam-al-nisa-kahhala-risala-1984-v3 p. 184}.
 
-## Auditions
-Elle assista aux lectures d’Umar ibn Uthman ibn Salim ibn Khalaf (le Juz’ al-Ghatraf), de la neuvième partie des Muhammaliyyat auprès de Muhammad ibn Azbak al-Khazindari, du Juz’ d’Abu Umar al-Zahid ghulam Tha’lab auprès de Muhammad ibn Ibrahim al-Bayyani, du Muntaqa al-Mizzi auprès d’al-Badr Abu al-Abbas ibn al-Jawkh, d’un juz’ de Muhammad ibn Harun al-Hadrami, ainsi qu’aux lectures d’Ali ibn al-Khabbaz et du Juz’ d’Ibn Arafa auprès d’Ahmad ibn Abd al-Rahman al-Mardawi {cite:alam-al-nisa-kahhala-risala-1984-v3 p. 184-185}. Elle transmit à son tour, et des savants l’écoutèrent, notamment Ibn Musa et al-Ubbi {cite:alam-al-nisa-kahhala-risala-1984-v3 p. 185}.
+## Audiences
+J'ai entendu des lectures d'Umar ibn Uthman ibn Sulaym ibn Khalaf (l'épouse d'al-Ghatraf), de Muhammad ibn Azbak al-Khuzandari, neuvième membre de la communauté musulmane, du mariage de Muhammad ibn Ibrahim al-Bayani avec Abu Umar al-Zahid, esclave de Thalab, du livre « Mutlaqat al-Mizzi » de Badr Abu al-Abbas ibn al-Jawkh, du mariage de Muhammad ibn Harun al-Hadrami, du mariage de Muhammad ibn Harun al-Hadrami, et du mariage d'Ahmad ibn Abd al-Rahman al-Mardawi avec Ibn 'Arafa {cite:alam-al-nisa-kahhala-risala-1984-v3 p. 184-185}. Elle fut transmise et entendue par des savants, dont Ibn Musa et Al-Ubay {cite:alam-al-nisa-kahhala-risala-1984-v3 p. 185}.
 
-## Mort
-Elle mourut en Ramadan 815 H vers l’âge de soixante-quatorze ans {cite:alam-al-nisa-kahhala-risala-1984-v3 p. 185}.
+## Décès
+Elle mourut au Ramadan 815 H à l'âge d'environ soixante-quatorze ans {cite:alam-al-nisa-kahhala-risala-1984-v3 p. 185}.

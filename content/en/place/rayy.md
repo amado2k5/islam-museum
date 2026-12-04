@@ -2,21 +2,26 @@
 id: place/rayy
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/rayy.md}
 ---
-## Overview
-Rayy is an ancient city near present-day Tehran. It was among the greatest cities of Persia in the Abbasid era. The physician Abu Bakr al-Razi is attributed to it. {cite:geonames-gazetteer}
+## Summary
+Ray is an ancient city near present-day Tehran. It was one of the largest cities of Persia during the Abbasid era. It is attributed to the physician Abu Bakr al-Razi. {cite:geonames-gazetteer}
 
-An additional source is needed: the Arabic summary awaits matching against the specialist references.
+Needs an additional source: the Arabic summary pending reference matching.
+
+Golius mentions that irrigation is in a flat plain adjacent to a smooth mountain, and that it is one day away from Qumis towards the northwest. {cite:farghani-elements-astronomy p. 453} Umar ibn Al-Khattab subjected her in the year 13 AH according to the text. {cite:farghani-elements-astronomy p. 454}
+
+Yaqut reported that the fighting between the Shafi'is and the Hanafis destroyed Medina in 617 AH. {cite:farghani-elements-astronomy p. 456} Julius mentioned that Abu Bakr Muhammad ibn Zakariya al-Razi was born in Rayy and died there in 311 AH. {cite:farghani-elements-astronomy p. 456} {cite:farghani-elements-astronomy p. 457}
 
 ## For Sprouts
-Rayy, an ancient city near today's Tehran, one of Persia's greatest cities in the Abbasid era, and the home of the physician Abu Bakr al-Razi.
+Ray is an ancient city near present-day Tehran, one of the largest cities of Persia during the Abbasid era, and it is attributed to the physician Abu Bakr al-Razi.
 
 ## For Explorers
-Rayy, an ancient city near today's Tehran, one of Persia's greatest cities in the Abbasid era, and the home of the physician Abu Bakr al-Razi. Golius says it lies on a level plain against a smooth mountain, a day's journey northwest of Qumis, and that Umar ibn al-Khattab subdued it in 13 AH per the text. Yaqut transmits that fighting between the Shafi'is and Hanafis ruined the city in 617 AH, and Golius says Abu Bakr Muhammad ibn Zakariya al-Razi was born in Rayy and died there in 311 AH.
+Rayy is an ancient city near present-day Tehran, one of the largest cities of Persia during the Abbasid era, and it is attributed to the physician Abu Bakr al-Razi. Julius mentions that it is in a flat plain adjacent to a smooth mountain, one day northwest of Qumis, and that Umar ibn al-Khattab subdued it in 13 AH according to the text. Yaqut reported that fighting between the Shafi'is and Hanafis destroyed the city in 617 AH, and Julius mentioned that Abu Bakr Muhammad ibn Zakariya al-Razi was born in Rayy and died there in 311 AH.
 
 ## For Scholars
-Rayy, an ancient city near today's Tehran, one of Persia's greatest cities in the Abbasid era, and the home of the physician Abu Bakr al-Razi. Golius says Rayy lies on a level plain against a smooth mountain, a day's journey northwest of Qumis, and that Umar ibn al-Khattab subdued it in 13 AH per the text. Yaqut transmits that fighting between the Shafi'is and Hanafis ruined the city in 617 AH. And Golius says Abu Bakr Muhammad ibn Zakariya al-Razi was born in Rayy and died there in 311 AH.
+Rayy is an ancient city near present-day Tehran. It was one of the largest cities of Persia during the Abbasid era, and the physician Abu Bakr al-Razi is attributed to it. Julius mentions that Rayy is in a flat plain adjacent to a smooth mountain, located one day from Qumis towards the northwest, and that Umar ibn al-Khattab subdued it in 13 AH according to the text. Yaqut reported that fighting between the Shafi'is and the Hanafis destroyed the city in 617 AH. Julius mentioned that Abu Bakr Muhammad ibn Zakariya al-Razi was born in Rayy and died there in 311 AH.
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Rhaga(i)/Europos/Arsakia/Ray» (Pleiades no. 903104), classed as settlement, with activity attested from 750 BCE to 640 CE. Among its recorded names are «Rhagai», «Europos» and «Arsakia». Pleiades describes Rhagai, now the city of Rey in Iran, as an important settlement of the Medes that declined after the Mongol invasions. {cite:pleiades 903104}
+The open Pleiades catalogue of ancient world sites lists this site as 'Rhaga(i)/Europos/Arsakia/Ray' and its number 903104, classifying it as a settlement, with documented activity from 750 BC to 640 AD. Its recorded names include 'Rhagai', 'Europos', and 'Arsakia'. It describes Rajai, now Re in Iran, as an important Medean settlement that declined after the Mongol invasion. {cite:pleiades 903104}

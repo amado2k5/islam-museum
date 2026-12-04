@@ -2,8 +2,8 @@
 id: person/najib-razak
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/najib-razak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/najib-razak.md}
 ---
 ## Resumen
 Najib Razak (nacido en 1953) es un político malasio que fue el sexto primer ministro del país desde 2009 hasta 2018. Nacido en Kuala Lipis, Pahang, hijo mayor del segundo primer ministro, Abdul Razak Hussein, entró en el parlamento a los veintitrés años en el escaño de su difunto padre, ascendió en una sucesión de cargos en el gabinete hasta la presidencia de primer ministro y vio caer su gobierno en las históricas elecciones de 2018 en medio del escándalo 1Malaysia Development Berhad (1MDB), por el que fue posteriormente condenado y encarcelado. {cite:wikipedia-najib-razak-en} {cite:wikidata-najib-razak}

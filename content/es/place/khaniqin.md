@@ -2,8 +2,22 @@
 id: place/khaniqin
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 9)", model: "claude-sonnet-5-5", run: "spanish-w9-2026-11-18", source: "content/en/place/khaniqin.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/khaniqin.md}
 ---
-## Visión general
-Khaniqin es una tierra al este del Tigris. Al-Baladhuri refiere que los persas depositaron en ella a sus dependientes y su equipaje el día de [[place/jalula|Jalula]]. Después Jarir ibn Abd Allah llegó a Khaniqin, donde algunos de ellos se habían quedado, y los mató. {cite:futuh-buldan-maarif-1407}
+
+## Resumen
+Khaniqin es una ciudad al este del Tigris; los persas colocaron allí a sus dependientes y equipaje el día de Jalula, y Jarir ibn Abd Allah acudió allí, donde había un remanente de los persas, y los mató.
+
+## Ubicación y contexto
+Khaniqin aparece en Futuh al-Buldan en el contexto del Día de Jalula entre las guerras de conquista; fue un escenario para el ejército musulmán tras la batalla de Jalula, reuniendo los restos de los persas.
+
+## En los textos
+Al-Baladhuri escribe en el Día de Jalula: "Los derrotaron y huyeron, y los musulmanes montaron sus talones matándolos de una terrible muerte" {cite:futuh-buldan-maarif-1407 p. 369}; y Jarir ibn Abd Allah había sido nombrado por Hashim ibn Utba en Jalula con una fuerte caballería para interponerse entre los musulmanes y el enemigo.
+Continúa: "Y Jarir ibn Abd Allah vino a Khaniqin, donde había un remanente de los persas, y los mató" {cite:futuh-buldan-maarif-1407 p. 369}.
+
+## Notas curatoriales
+- Fuente leía: Futuh al-Buldan, Ma'arif edición 1407 H, texto OCR escaneado; los números de página son páginas impresas.
+- "al-A'ajim" en el texto de al-Baladhuri significa a los persas en este contexto histórico.
+- No aparecen palabras prestadas ni restos de lenguas extranjeras en el texto.

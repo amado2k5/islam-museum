@@ -2,12 +2,12 @@
 id: concept/ahl-al-nazar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/ahl-al-nazar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/ahl-al-nazar.md}
 ---
 
 ## Resumen
-Ahl al-nazar, «aquellos que aplican el razonamiento», fue primero el nombre de los Mu'tazila, que probablemente lo acuñaron ellos mismos. Más tarde significó eruditos cuidadosos que sostenían una opinión sólida y bien fundamentada sobre una cuestión.
+El pueblo de Nizar, «aquellos que aplican el pensamiento», fue el primer término para los mu'tazilitas, que quizá ellos mismos acuñaron. Más tarde, significó eruditos cautelosos que tenían opiniones sólidas y lógicas sobre un tema concreto.
 
-## Relato de la Enciclopedia del Islam
-El término originalmente denota Mu'tazila, y el artículo considera probable que ellos lo acuñaran. Aparece en Ta'wil mukhtalif al-hadiz de Ibn Qutayba; al-Mas'udi habla de ahl al-bahth wa l-nazar. Sus sinónimos son ahl al-kalam (usado por al-Shafi'i) y al-mutakallimun (usado por al-Ash'ari). Más tarde, ahl (o ashab) al-nazar pasó a significar a los eruditos cuidadosos que sostenían una opinión sólida y bien fundamentada sobre cualquier cuestión en particular. {cite:encyclopaedia-of-islam-2 vol. 1 p. 288}
+## Enciclopedia Novelosa del Islam
+El término originalmente se refiere a los Mu'tazilitas, y el artículo concluye que probablemente lo acuñaron ellos. En el libro de Ibn Qutaybah "Tawil - Mukhtafiṭat al-Hadith", al-Mas'udi habla de la gente de al-Bahth y al-Nizar. Sus sinónimos son "Ahl al-Kalam" (usado por al-Shafi'i) y al-Mutakallalimun (usado por al-Ashari). Más tarde, "Ahl" (o Ash'ab) al-Nazir pasó a significar eruditos precisos que sostienen opiniones sólidas y bien estudiadas sobre cualquier cuestión concreta. {cite:encyclopaedia-of-islam-2 vol. 1 p. 288}

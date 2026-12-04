@@ -2,13 +2,12 @@
 id: building/souk-al-ghazal-mosque-constantine
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-status:
-  review: published
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/souk-al-ghazal-mosque-constantine.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/building/souk-al-ghazal-mosque-constantine.md}
 ---
 ## Visión general
-La Mezquita Souk al-Ghazal se alza junto al histórico palacio del Bey en [[place/constantine|Constantina]], ciudad que, según el autor, fue conquistada en 1519. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} Según su inscripción, fue construida por Kelyani Hüseyin Bey en 1731. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}
+La Mezquita del Mercado Hilado está situada junto al histórico Palacio Al-Baki en [[place/constantine|Constantino]], que según el autor fue invadida en 1519. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} Según su inscripción, fue construida por Kalyani Husayn Bey en 1731. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}
 
-## Su inscripción y su conversión
-Tras la ocupación francesa del 13 de octubre de 1837, la mezquita pasó a ser la iglesia de Notre-Dame, y su inscripción fundacional fue retirada y colocada en el muro de una sala del palacio del Bey. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} El autor la cuenta entre las inscripciones más antiguas y más bellas hechas vertiendo plomo en mármol, y como la inscripción en piedra más antigua de la ciudad. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} Tras la independencia de Argelia volvió a ser mezquita y hoy está abierta a la oración. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}
+## Grabado y transformado
+Tras la ocupación francesa el 13 de octubre de 1837, la mezquita se convirtió en la iglesia de Notre-Dame, y la inscripción de los cimientos fue retirada y colocada en la pared de una sala del Palacio Albie. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} El autor lo considera uno de los grabados más antiguos y magníficos producidos mediante la fundición de plomo en mármol, y el grabado en piedra más antiguo de la ciudad. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230} Tras la independencia de Argelia, volvió a ser una mezquita y sigue abierta a la oración hasta hoy. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 230}

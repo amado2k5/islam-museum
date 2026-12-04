@@ -2,19 +2,19 @@
 id: person/ali-ahmad-mulla
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ali-ahmad-mulla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ali-ahmad-mulla.md}
 ---
 
 # Ali Ahmad Mulla
 
 ## Resumen
 
-Ali Ahmad Ali Mulla es muecín de la [[building/masjid-al-haram|Mezquita al-Haram]] y jefe de sus muezins, el muecín contemporáneo más conocido del santuario mequense; su voz es reconocida en todo el mundo, y algunos le llaman 'el Bilal del Haram'. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
+Ali Ahmad Ali Mulla es el muecín de la [[building/masjid-al-haram|Mezquita al-Haram]] y jefe de sus muezins, el muecín contemporáneo más conocido del santuario mequense; su voz es reconocida en todo el mundo, y algunos le llaman 'el Bilal del Haram'. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
 
 ## Nacimiento
 
-Nació en [[place/mecca|La Meca]] en 1366 H. Las fuentes difieren en el año gregoriano: Wikidata indica el 5 de julio de 1945, el artículo en inglés el 5 de julio de 1947, y el artículo en árabe empareja 1366 H con 1945 en su texto y 1947 en su cuadro informativo. El museo da los relatos y no elige. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en} {cite:wikidata-ali-ahmad-mulla}
+Nació en [[place/mecca|La Meca]] en 1366 H. Las fuentes difieren en cuanto al año gregoriano: Wikidata indica el 5 de julio de 1945, el artículo en inglés el 5 de julio de 1947, y el artículo en árabe empareja 1366 H con 1945 en su texto y 1947 en su recuadro informativo. El museo da las versiones y no elige. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en} {cite:wikidata-ali-ahmad-mulla}
 
 ## Educación
 
@@ -30,11 +30,11 @@ Empezó a llamar al adhan en el Haram a los catorce años, sustituyendo a famili
 
 Conocía la llamada del minarete antes que los altavoces: la familia Rayyis cronometraba el adhan y lo llamaba desde la estación Shafi'i, y los siete muezins lo tomaron de los minaretes, una práctica que duró hasta aproximadamente el año 1400 H. Su primer adhan, los dos llamados del amanecer, provenía del minarete Bab al-Ziyada, que no tenía micrófono. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
 
-Durante la toma del Haram en 1979, la llamada a la oración se detuvo durante veintitrés días; cuando se levantó el asedio, dio el primer atardecer adhan, en presencia del [[person/khalid-bin-abdulaziz|rey Khalid bin Abdulaziz]]. {cite:wikipedia-ali-ahmad-mulla-ar}
+Durante la toma del Haram en 1979, la llamada a la oración se detuvo durante veintitrés días; cuando se levantó el asedio, dio el primer atardecer adhan, en presencia de [[person/khalid-bin-abdulaziz|El rey Khalid bin Abdulaziz]]. {cite:wikipedia-ali-ahmad-mulla-ar}
 
 ## Más allá del Haram
 
-Fue el primero en convocar el adhan en las mezquitas construidas en el extranjero por el Custodio de las Dos Mezquitas Sagradas, acompañando al príncipe Abd al-Aziz bin Fahd — el primero en Venezuela, el último en Gibraltar — y una vez lo llamó en la [[building/prophets-mosque|Mezquita del Profeta]]. Colecciona sellos, monedas y papeles antiguos, fotografías y películas, y preside la junta directiva del club juvenil al-Awali. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
+Fue el primero en convocar el adhan en las mezquitas construidas en el extranjero por el Custodio de las Dos Mezquitas Sagradas, acompañando al príncipe Abd al-Aziz bin Fahd — el primero en Venezuela, el último en Gibraltar — y una vez lo llamó en el [[building/prophets-mosque|Mezquita del Profeta]]. Colecciona sellos, monedas y papeles antiguos, fotografías y películas, y preside la junta directiva del club juvenil al-Awali. {cite:wikipedia-ali-ahmad-mulla-ar} {cite:wikipedia-ali-ahmad-mulla-en}
 
 ## Huella
 

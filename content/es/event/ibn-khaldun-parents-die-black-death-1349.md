@@ -2,8 +2,8 @@
 id: event/ibn-khaldun-parents-die-black-death-1349
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/ibn-khaldun-parents-die-black-death-1349.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/ibn-khaldun-parents-die-black-death-1349.md}
 ---
 ## Resumen
 En 1349 d.C., golpeó la Peste Negra [[place/tunis|Túnez]], matar [[person/ibn-khaldun|su padre y su madre Ibn Khaldun]]. {cite:britannica-ibn-khaldun}

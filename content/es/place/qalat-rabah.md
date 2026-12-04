@@ -2,18 +2,23 @@
 id: place/qalat-rabah
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/qalat-rabah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/qalat-rabah.md}
 ---
-## Visión general
-Qal'at Rabah es una fortaleza a orillas del río Yana. El río desciende de los prados que se encuentran más arriba, pasa por el pueblo de Yana y luego llega a la fortaleza, según al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 550} La ubica en el distrito de al-Wulja, junto con Sarta y Fatta. {cite:nuzhat-al-mushtaq-2002 p. 538}
 
-Desde Mérida hasta la fortaleza de Karkuwi hay tres etapas; desde Karkuwi hasta Qal'at Rabah el camino discurre por la orilla del río Yana. {cite:nuzhat-al-mushtaq-2002 p. 550}
+## Resumen
+Qal'at Rabah es una fortaleza situada a orillas del río Yana, en el distrito de al-Walaja en al-Ándalus; el contexto la incluye entre las tierras de ese distrito junto con Sirta y Fatta, y desde allí circulan caminos hasta el fuerte de Aranda, Merida, Qal'at Arliyya, Toledo y Hisn al-Ballat, mientras que por otra ruta procede de Qal'at Ghafiq pasando por el monte 'Afur y Dar al-Baqar.
 
-Desde la fortaleza, el río fluye hacia Arinda, luego hacia Mérida, después pasa por Badajoz, y cerca de la fortaleza de Martila desemboca en lo que al-Idrisi llama el Mar Oscuro. {cite:nuzhat-al-mushtaq-2002 p. 550}
+## Ubicación y contexto
+Qal'at Rabah aparece en Nuzhat al-Mushtaq en dos lugares de la descripción de al-Ándalus: dentro del levantamiento del distrito de al-Walaja y en el relato del curso del río Yana y las fortalezas que lo rodean.
 
-De Qal'at Rabah a Arliya hay dos días; Arliya es, en sus palabras, una fortaleza inexpugnable, y de allí a Toledo hay una sola etapa. {cite:nuzhat-al-mushtaq-2002 p. 550}
+## En los textos
+Lo considera entre las tierras del distrito de al-Walaja: «en esa de las tierras están Sirta, Fatta y Qal'at Rabah» {cite:nuzhat-al-mushtaq-2002 p. 538}.
+Sobre el curso del río después de él: "hasta Qal'at Rabah, luego continúa desde allí hasta el fuerte de Aranda, de ahí hasta Mérida y pasa por Badajoz" {cite:nuzhat-al-mushtaq-2002 p. 550}.
+Sobre su distancia a Toledo: "desde Qal'at Rabah hasta Qal'at Arliyya son dos días — y es una fortaleza inexpugnable — y desde allí hasta Toledo" {cite:nuzhat-al-mushtaq-2002 p. 550}.
+En la otra carretera: "desde Qal'at Ghafiq hasta el monte 'Afur una etapa, de allí a Dar al-Baqar una etapa, y después a Qal'at Rabah" {cite:nuzhat-al-mushtaq-2002 p. 580}.
 
-Desde Qal'at Rabah, al norte, Hisn al-Balat está a dos etapas, y desde Hisn al-Balat hasta Talavera hay dos días. {cite:nuzhat-al-mushtaq-2002 p. 550}
-
-En otra ruta, desde la fortaleza de Ghafiq hasta Jabal Afur hay una etapa, luego Dar al-Baqar otra etapa, y luego Qal'at Rabah, a la que llama una hermosa ciudad. {cite:nuzhat-al-mushtaq-2002 p. 580}
+## Notas curatoriales
+- Fuente leía: Nuzhat al-Mushtaq, edición de El Cairo 2002, texto OCR del escaneo; los números de página son índices de escaneo.
+- El museo registra geocodifica la fortaleza en (39.0743, -3.8325) en lo que hoy es el este de España; esa geocodificación es una identificación histórica propuesta que el texto no afirma literalmente — el texto la sitúa en el distrito de al-Walaja a orillas del río Yana y describe caminos que conducen a Mérida y Toledo.

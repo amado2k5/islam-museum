@@ -2,8 +2,8 @@
 id: person/muhammad-asad
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muhammad-asad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-asad.md}
 ---
 ## Resumen
 Muhammad Asad (nacido Leopold Weiss; 2 de julio de 1900 – 20 de febrero de 1992) fue un escritor, periodista, viajero, teórico político, lingüista y diplomático paquistaní de origen austrohúngaro. Nacido en una familia judía de ascendencia rabínica en Lemberg, Galicia, se convirtió al islam en Berlín en 1926 y adoptó el nombre de Muhammad Asad. Sirvió al nuevo estado de Pakistán como Director del Departamento de Reconstrucción Islámica y como enviado de Pakistán ante las Naciones Unidas, convirtiéndose en uno de los musulmanes europeos más influyentes del siglo XX. Sus obras más conocidas son su autobiografía *El camino a La Meca* (1954) y *El mensaje del Corán*, su traducción al inglés y comentario del Corán, publicado tras diecisiete años de trabajo y clasificado al nivel de las traducciones de Pickthall y Yusuf Ali. {cite:wikipedia-muhammad-asad-en} {cite:wikipedia-muhammad-asad-ar}

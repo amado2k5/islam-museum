@@ -2,12 +2,12 @@
 id: place/safad
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/safad.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/safad.md}
 ---
 
 ## Resumen
-La ciudad principal de la Alta Galilea, sobre una colina dominante. Los francos construyeron allí su primera fortaleza en 495/1101-2 y más tarde la entregaron a los templarios; Saladino la tomó en Shawwal de 584/diciembre de 1187 tras un asedio de seis semanas; al-Mu'azzam Isa arrasó la fortaleza en 617/1219-20, y al-Malik al-Salih Isma'il la devolvió a los francos en 638/1240; bajo los mamelucos se convirtió en capital de una provincia (mamlaka) {cite:encyclopaedia-of-islam-2 vol. 8 p. 757-758}.
+La ciudad principal de la Alta Galilea está situada en una colina elevada. Los francos construyeron su primera fortaleza en 495/1101-2 y más tarde la entregaron a la caballería; fue capturada por Saladino en Shawwal 584/diciembre de 1187 tras un asedio de seis semanas; la mayor parte de la fortaleza fue destruida en 617/1219-20, y el rey al-Salih Ismail la devolvió a los francos en 638/1240; y bajo dominio mameluco, se convirtió en la capital de la provincia de Mamlaka. {cite:encyclopaedia-of-islam-2 vol. 8 p. 757-758}.
 
-## En el Mu'jam al-buldan de Yaqut
-Yaqut describe Safad como una ciudad en las montañas de Amila, que domina Homs en Siria, en la cordillera del Líbano. {cite:mujam-al-buldan-sader-1995 3 p.412}
+## En Mu'jam al-buldan de Yaqut
+Yaakov Safed la describe como una ciudad en las montañas de Amla, con vistas a Homs en Siria, en la cordillera del Líbano. {cite:mujam-al-buldan-sader-1995 3 p.412}

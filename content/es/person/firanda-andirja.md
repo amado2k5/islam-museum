@@ -2,8 +2,8 @@
 id: person/firanda-andirja
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/firanda-andirja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/firanda-andirja.md}
 ---
 ## Resumen
 Firanda Andirja (nombre completo Firanda Andirja Abidin) es un erudito y predicador indonesio, nacido en Surabaya el 28 de octubre de 1979. Estudió en la Universidad Islámica de Medina con un doctorado en aqidah, impartió estudios religiosos en idioma indonesio en la Mezquita del Profeta en Medina desde 2012 hasta 2018, y es profesor habitual en Radio Rodja y Rodja TV, con decenas de libros publicados. {cite:wikipedia-firanda-andirja-id}

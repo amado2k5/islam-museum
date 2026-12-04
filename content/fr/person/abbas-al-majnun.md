@@ -2,16 +2,12 @@
 id: person/abbas-al-majnun
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abbas-al-majnun.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abbas-al-majnun.md}
 ---
-
 ## Résumé
-al-Abbas, dit al-Majnun, était éprouvé par le désir et retiré des gens, attentif à son Bien-Aimé et séparé des siens. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui consacre une notice au dixième volume de la [[work/hilyat-al-awliya|Hilyat al-Awliya]], numéro imprimé 508, rang 509, à la page 145. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145}
+Al-Abbas, surnommé le fou, troublé par le désir et détaché de la création, était un serviteur vigilant de son bien-aimé et un compagnon de son espèce. Biographie de lui [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans la dixième partie de "[[work/hilyat-al-awliya|L'ornement des saints]]» (traduction imprimée 508) à la page 145, série 509. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145}
 
-## Ibn al-Mubarak sur le mont Liban
-Ibn al-Mubarak raconte qu'il gravit le mont Liban et vit un homme vêtu d'une robe de laine aux manches déchirées, sur laquelle était écrit : ni à vendre ni à acheter. L'homme portait un cilice, un manteau de contentement et un turban de confiance en Dieu. En voyant Ibn al-Mubarak, il se cacha derrière un arbre, et Ibn al-Mubarak l'adjura par Dieu jusqu'à ce qu'il se montre. Ibn al-Mubarak dit : vous, serviteurs, endurez la solitude et souffrez l'isolement de ces déserts. Il rit, posa sa manche sur sa tête et récita des vers de désir pour son Bien-Aimé, demandant au Paradis non ses propres délices mais de Le voir. Puis il disparut. Ibn al-Mubarak guetta cet endroit pendant un an sans le revoir. Il rencontra Abu Sulayman al-Darani, le lui décrivit, et al-Darani pleura et dit : hélas, combien je désire le revoir une fois encore. Il dit : c'est al-Abbas al-Majnun, qui prend deux repas par mois de fruits d'arbres ou de plantes de la terre, et qui s'adonne à l'adoration depuis soixante ans. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145}
+## La rencontre du fils de Moubarak sur le Mont Liban
+Ibn al-Moubarak raconte qu'il a gravi le Mont Liban et vu un homme vêtu d'une robe de laine aux manches non coupées, avec l'inscription « Ni à acheter ni à vendre. » Il était enveloppé dans un tablier de cheveux, vêtu du manteau du contentement, et coiffé d'un turban de confiance. Lorsqu'il le vit, il se cacha derrière un arbre, pria Dieu et apparut. Il lui dit : Vous êtes le peuple de tous, endurant la solitude et les difficultés dans ces terres désolées. Il ria, mit sa manche sur sa tête et récita des vers sur le désir de son bien-aimé, demandant le paradis non pas pour le plaisir mais pour le voir. Puis il disparut, alors Ibn al-Moubarak prit la tête de cet endroit pendant un an sans le voir. Il rencontra Abu Sulayman al-Darani et lui décrivit son caractère, alors Al-Darani pleura et dit : J'avais hâte d'un autre regard de sa part. Il a dit : Que le fou Abbas mange deux repas par mois avec les fruits des arbres ou des plantes de la terre, et qu'il adore depuis soixante ans. Le mot « al-shawa » apparaît dans la description mais n'est pas clair lors de l'analyse et il est confirmé comme signifiant de la poésie. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/145}

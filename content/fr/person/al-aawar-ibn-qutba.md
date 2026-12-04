@@ -2,17 +2,13 @@
 id: person/al-aawar-ibn-qutba
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-aawar-ibn-qutba.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-aawar-ibn-qutba.md}
 ---
-## Présentation
-Al-A’war ibn Qutba est mentionné par al-Mas’udi dans « Muruj al-Dhahab » à propos de la journée d’Aghwath, pendant les batailles d’al-Qadisiyya. Ce jour-là, Shahriyar du Sistan l’affronta en combat singulier, et chacun tua l’autre. {cite:muruj-al-dhahab p.610-613}
+## Vue d'ensemble
+Al-'Awwar ibn Qutbah est mentionné dans « Muruj al-Dhahab » dans le contexte du Jour d'Aghuth lors des batailles d'al-Qadisiyyah. Ce jour-là, Shahryar al-Sistan combattit une seule bataille, et tous deux tuèrent l'autre. {cite:muruj-al-dhahab p.610-613}
 
-## Après le duel
-Grièvement blessé, al-A’war fut emporté hors du champ de bataille et installé sous l’unique palmier entre celui-ci et le fort d’al-Udhayb. Il y prononça un vers qu’al-Mas’udi lui attribue. {cite:muruj-al-dhahab p.610-613}
+## Après la clôture
+Al-Awar fut grièvement blessé, emporté hors de la bataille, et reposa sous le seul palmier situé entre le champ de bataille et la forteresse d'Al-Adheeb. Il dit qu'il existe un verset qui lui est attribué par Al-Mas'adi. {cite:muruj-al-dhahab p.610-613}
 
-Sa lignée et sa vie en dehors de ce récit nécessitent une source supplémentaire ; elles ne sont pas encore consignées.
+Sa lignée et sa vie en dehors de ce rapport nécessitent une source supplémentaire ; elle n'est pas encore enregistrée.

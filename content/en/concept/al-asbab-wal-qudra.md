@@ -2,13 +2,14 @@
 id: concept/al-asbab-wal-qudra
 lang: en
 source_lang: ar
-translators: [draft, machine-assisted, not yet reviewed]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-asbab-wal-qudra.md}
 ---
 ## Summary
-Sha'rawi holds that a person sees things respond to him and thinks he has mastery over them: the earth, electricity, the aircraft, television. He forgets that God created their laws and properties. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
+Al-Sha'rawi believes that humans see things respond to them and think they control them: the earth, electricity, the airplane, television. He forgets that God created its laws and characteristics. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
 
 ## Self-sufficiency belongs to God
-Sha'rawi holds that self-sufficiency belongs to God alone, since a person starts in need and ends in need, things around him change without his will, and strength passes with old age. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
+Al-Shaarawi believes that self-sufficiency belongs solely to God; a person begins with need and ends with need, and things around him change without their will, and strength passes with age. {cite:tafsir-sharawi-khawatir-scan p.139} {cite:tafsir-sharawi-khawatir-scan p.140}
 
-## Author's view
-This is Sha'rawi's reading and is attributed to him. His position on causality is given here; kalam and philosophical views on causality were not checked and must be checked before citing.
+## Author's Opinion
+This is Al-Shaarawi's reading and is attributed to him. His position on causality is mentioned here; the theology and philosophical opinions on causality have not been verified and must be verified before citation.

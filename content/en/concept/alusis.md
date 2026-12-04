@@ -2,20 +2,21 @@
 id: concept/alusis
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/alusis.md}
 ---
 
 ## Nature
-Some claimed that the people of Tabaristan call alusis barbaham; it is a plant like the nettle in everything, except that its leaf is smoother than the nettle leaf and, when rubbed, gives off a very foul smell; it has fine flowers and small purple fruit, and, so it is said, grows in salt marshes, on roads and in ruins {cite:canon-ibn-sina-print-v1 p.621}
+Some claimed that the people of Tabaristan call Aloysis barbham; it is a plant that resembles nettle in every way, except that its leaf is softer than nettle leaves, and when rubbed, it emits a very foul odor; it has beautiful flowers and small purple fruits. It is said to grow in salt marshes, on roads, and in rubble {cite:canon-ibn-sina-print-v1 p.621}
 
-## Actions and properties
-Its power dissolves hardness {cite:canon-ibn-sina-print-v1 p.621}
+## Verbs and Properties
+Its strength melts hardness {cite:canon-ibn-sina-print-v1 p.621}
 
 ## Wounds and ulcers
-Useful for malignant and eating ulcers {cite:canon-ibn-sina-print-v1 p.621}
+Beneficial for malignant and nutritional ulcers {cite:canon-ibn-sina-print-v1 p.621}
 
 ## Swellings and pustules
-Useful as a lukewarm poultice for cancerous swellings, scrofula and other swellings {cite:canon-ibn-sina-print-v1 p.621}
+Useful as a lukewarm compress for cancerous swellings, scrofula, and other swellings {cite:canon-ibn-sina-print-v1 p.621}
 
-## Organs of the head
-The power of the leaf and the rods is useful for a swelling behind the ear and of the tonsils {cite:canon-ibn-sina-print-v1 p.621}
+## Head organs
+The strength of the leaf and rods is beneficial for swelling behind the ear and tonsils {cite:canon-ibn-sina-print-v1 p.621}

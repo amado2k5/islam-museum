@@ -2,8 +2,8 @@
 id: person/mir-masjidi-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mir-masjidi-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mir-masjidi-khan.md}
 ---
 ## Resumen
 Mir Masjidi Khan (fallecido en 1841) es uno de los célebres líderes de la resistencia afgana de la Llanura Shamali que se opuso a la instalación de Shuja Shah Durrani como emir de Afganistán por parte del Gobierno de la India británica durante la Primera Guerra Anglo-Afgana. Mantuvo una feroz lucha contra las fuerzas de ocupación en Kabul y el norte de Afganistán hasta su muerte. {cite:wikipedia-mir-masjidi-khan-en}

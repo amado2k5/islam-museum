@@ -2,13 +2,14 @@
 id: person/urban-cannon-founder
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/urban-cannon-founder.md}
 ---
 ## Overview
-Orban, a Hungarian engineer masterful in cannon-founding, brought in by Mehmed II to prepare the conquest of Constantinople.
+Urban, a skilled Hungarian engineer in founding cannons, brought him by Mehmed II to prepare for the invasion of Constantinople.
 
-## The Sultan's cannon
-The sultan received him handsomely and furnished every resource; Orban designed the great guns, foremost the famous Sultan's cannon — the book gives its weight in the hundreds of tons and hundreds of oxen to move it — while Mehmed himself supervised their casting and proving {cite:dawlat-uthmaniyya-salabi p. 92}.
+## Sultan's Cannon
+The Sultan received him generously and provided all resources; Urban designed the great cannons, especially the Sultan's famous cannon—the book mentions its weight as hundreds of tons and hundreds of oxen to move—while Mehmed personally supervised and installed them {cite:dawlat-uthmaniyya-salabi p. 92}.
 
-## His end
-Al-Salabi records that the great cannon burst from overuse late in the siege, killing its crew with Orban at their head {cite:dawlat-uthmaniyya-salabi p. 104}.
+## His End
+The passive records that the great cannon exploded from excessive use late in the siege, resulting in the death of his crew, led by Orbán {cite:dawlat-uthmaniyya-salabi p. 104}.

@@ -2,10 +2,11 @@
 id: concept/four-degrees-of-drugs
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/four-degrees-of-drugs.md}
 ---
 ## Summary
-Ibn Sina records that the ranks of drugs have been set at four, according to their action by quality {cite:canon-ibn-sina-print-v1 p.133}.
+Ibn Sina records that the classification of drugs was determined at four levels according to their type {cite:canon-ibn-sina-print-v1 p.133}.
 
-## The ranks
-In the first rank, the taker's effect on the body by its quality is imperceptible, as when it heats or cools so slightly that it is noticed only when repeated or taken in quantity. In the second the effect is stronger but does no clear harm to the functions and alters their natural course only incidentally, or when repeated and abundant. In the third the effect by its nature causes clear harm without reaching destruction. In the fourth it reaches destruction and ruin, which is the mark of poisonous drugs {cite:canon-ibn-sina-print-v1 p.133}.
+## Ranks
+In the first degree, the effect on the body is not noticeable due to its quality, as happens when it is heated or cooled so slightly that it is only noticeable when repeated or consumed in large amounts. In the second degree, the effect is stronger but does not clearly harm its functions and changes its natural course only occasionally or when repeated and frequently. In the third, the effect naturally causes obvious harm without reaching destruction. In the fourth stage, it leads to destruction and ruin, which is a sign of toxic drugs {cite:canon-ibn-sina-print-v1 p.133}.

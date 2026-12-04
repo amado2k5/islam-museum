@@ -2,8 +2,8 @@
 id: person/mostafa-al-adwy
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mostafa-al-adwy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mostafa-al-adwy.md}
 ---
 ## Resumen
 Mustafa ibn al-Adawi ibn Ahmad Shalabaya, conocido como kunya Abu Abdullah, es un erudito y predicador egipcio de hadices, nacido en 1954 (1374 H) en la aldea de Minya Samannud, en la gobernación de Dakahlia. Se licenció en ingeniería mecánica en la Facultad de Ingeniería de la Universidad de Mansoura en 1977, y luego viajó a Yemen para estudiar hadices bajo la tutela del jeque Muqbil ibn Hadi al-Wadi'i en Dammaj. De vuelta en su aldea fundó una mezquita, una escuela de sharia y una gran biblioteca, y ha escrito numerosos libros sobre hadices, exégesis y jurisprudencia. {cite:wikipedia-mostafa-al-adwy-ar} {cite:mostafaaladwy-official-bio}
@@ -41,7 +41,7 @@ Ha escrito libros sobre jurisprudencia, hadices, terminología de hadices y exé
 Sus ediciones de obras anteriores incluyen: el "Muntakhab" de Abd ibn Humayd; "al-Furqan bayn Awliya' al-Rahman wa-Awliya' al-Shaytan de Ibn Taymiyya; "al-Wabil al-Sayyib" de Ibn al-Qayyim; "Sharh al-'Aqida al-Tahawiyya" de Ibn Abi al-Izz; y "Tafsir al-Quran al-'Azim" de Ibn Kathir. {cite:wikipedia-mostafa-al-adwy-ar}
 
 ## Alcance
-Al-Adawi es uno de los estudiosos de hadiz contemporáneos más destacados de Egipto; estudiantes de dentro de Egipto y del extranjero asisten a sus clases, y sus lecciones y fatwas circulan a través de su página web oficial, canales satélite y plataformas de internet. Wikidata registra dos canales de YouTube para él y identificadores en bases de datos internacionales de bibliotecas. {cite:wikipedia-mostafa-al-adwy-ar} {cite:wikidata-mostafa-al-adwy} Su propio canal de lecciones en YouTube se publica bajo el nombre @mostafaaladwy y aparece como su canal oficial en sus propios vídeos; fue verificado en un canal Harvest comprobado el 25 de octubre de 2026. {cite:youtube-mostafaaladwy}
+Al-Adawi es uno de los estudiosos de hadiz contemporáneos más destacados de Egipto; estudiantes de dentro de Egipto y del extranjero asisten a sus clases, y sus lecciones y fatwas circulan a través de su página web oficial, canales satélite y plataformas de internet. Wikidata registra dos canales de YouTube para él y identificadores en bases de datos internacionales de bibliotecas. {cite:wikipedia-mostafa-al-adwy-ar} {cite:wikidata-mostafa-al-adwy} Su propio canal de lecciones en YouTube se publica bajo el nombre @mostafaaladwy y aparece como su canal oficial en sus propios vídeos; fue verificado en un canal revisado el 25 de octubre de 2026. {cite:youtube-mostafaaladwy}
 
 ## Fuentes
 - Las entidades fuente definidas citadas anteriormente, registradas en `data/source/`.

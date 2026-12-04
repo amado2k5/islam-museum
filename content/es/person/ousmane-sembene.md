@@ -2,8 +2,8 @@
 id: person/ousmane-sembene
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ousmane-sembene.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ousmane-sembene.md}
 ---
 ## Resumen
 Ousmane Sembène (1 de enero de 1923 – 9 de junio de 2007) fue un escritor y director de cine senegalés, nacido en Ziguinchor, en la región de Casamance, en lo que entonces era África Occidental Francesa. {cite:wikipedia-ousmane-sembene-en} {cite:britannica-ousmane-sembene}

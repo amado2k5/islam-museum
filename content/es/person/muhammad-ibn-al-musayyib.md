@@ -2,12 +2,12 @@
 id: person/muhammad-ibn-al-musayyib
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/muhammad-ibn-al-musayyib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-ibn-al-musayyib.md}
 ---
 
 ## Visión general
-Abu al-Dardaʾ Muhammad ibn al-Musayyib ibn Rafi' ibn Muqallad, emir de los [[group/banu-uqayl|Banu Uqayl]]. Fundó su reino en Mosul tras matar a Abu Tahir y sus compañeros y marchar hasta allí, y la conquistó. {cite:tarikh-ibn-khaldun-ibar}
+Abu al-Dardaʾ Muhammad ibn al-Musayyib ibn Rafi' ibn Muqallad, amir de la [[group/banu-uqayl|Banu Uqayl]]. Fundó su dominio en Mosul tras matar a Abu Tahir y sus compañeros y marchar allí, y lo tomó. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Mosul
-Baha' al-Dawla envió a Abu Ja'far al-Hajjaj ibn Hurmuz, quien prevaleció sobre él. Muhammad marchó contra él con su pueblo y los árabes que se habían reunido con él, y la victoria fue para Daylam. Murió en el año 386 de la Hégira (996 d. C., de donde se deriva la conversión), y su hermano Ali lo sucedió, hasta que el gobierno fue establecido para su hermano al-Muqallad. {cite:tarikh-ibn-khaldun-ibar}
+Bahá' al-Dawla envió a Abu Ja'far al-Hajjaj ibn Hurmuz, quien prevaleció. Mahoma marchó contra él con su pueblo y los árabes que se habían reunido a su alrededor, y la victoria fue para el Daylam. Murió en 386 H (996 d.C., según se deduce la conversión), y su hermano Ali le sucedió, hasta que la regla se estableció para su hermano al-Muqallad. {cite:tarikh-ibn-khaldun-ibar}

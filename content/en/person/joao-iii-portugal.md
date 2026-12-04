@@ -2,10 +2,11 @@
 id: person/joao-iii-portugal
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/joao-iii-portugal.md}
 ---
 ## Summary
-King of Portugal in [[person/khayr-al-din-barbarossa|Khayr al-Din Barbarossa]]'s day {cite:dawlat-uthmaniyya-salabi p. 219}.
+King of Portugal in [[person/khayr-al-din-barbarossa|Khair al-Din Barbarossa]] Day {cite:dawlat-uthmaniyya-salabi p. 219}.
 
-## The consultation
-When word reached him that the Ottoman fleet under Khayr al-Din had reached North Africa on 3 Rabi' I 941/13 September 1534, he sent a consultation to the nobles, notables and bishops of his realm: should Safi and Azemmour be left to the Moroccans, or held as fortresses? The clergy's answers were near-unanimous in advising abandonment of the southern posts — Santa Cruz, Safi, Azemmour — as worth far less than their cost, and the concentration of force on the northern positions and Ceuta's defences against a feared attack by Khayr al-Din {cite:dawlat-uthmaniyya-salabi p. 219}.
+## Consultation
+When he received news that the Ottoman fleet led by Khair ad-Din had reached North Africa on 3 Rabi' al-Awwal 941/13 September 1534, he sent advice to the nobles, nobles, and bishops of his kingdom: Should Safi and Azmour be left to the Moroccans or held as fortresses? The clergy's answers were almost unanimous in advising to abandon the southern positions—Santa Cruz, Safi, Azmour—considering them far less valuable than their cost, and to concentrate the force on the northern positions and the defenses of Ceuta against a fearsome attack from Khayr ad-Din {cite:dawlat-uthmaniyya-salabi p. 219}.

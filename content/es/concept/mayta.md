@@ -2,8 +2,8 @@
 id: concept/mayta
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/mayta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/mayta.md}
 ---
 ## Definición
 En el léxico, la carroña (mayta) es la que muere por su propia voluntad. En la ley, es un animal que muere sin una matanza válida (tadhkiya), y también puede resultar de un acto humano que no fue una matanza válida. En la ley, también cubre una extremidad cortada de un animal vivo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15349}

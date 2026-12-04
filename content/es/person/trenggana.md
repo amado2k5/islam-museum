@@ -2,8 +2,8 @@
 id: person/trenggana
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/trenggana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/trenggana.md}
 ---
 ## Resumen
 Trenggana (reinó 1521–1546), también llamado Trenggono, fue el tercer sultán de Demak, sucediendo a Pati Unus, y es recordado como el tercer y más grande gobernante del primer reino islámico de Java. Coronado por Sunan Gunungjati, uno de los Wali Songo que difundieron el islam en Java, llevó el poder de Demak a través del centro y el este de Java. {cite:wikipedia-trenggana-en}

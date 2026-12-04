@@ -2,22 +2,22 @@
 id: person/abdur-raheem-green
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abdur-raheem-green.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abdur-raheem-green.md}
 ---
-# Abdur Raheem Green
+# Abd al-Rahim Green
 
 ## Resumen
-Abdur Raheem Green es un predicador de dawah británico, fundador y presidente de iERA, la Academia de Educación e Investigación Islámica. Nació como Anthony Waclaw Gavin Green en Dar es Salaam en septiembre de 1964, hijo de un padre que era administrador colonial en el Imperio Británico y de una madre polaca; El ítem de Wikidata para él coincide con el nacimiento de septiembre de 1964 y también tiene un valor rival de 1962, que no se sigue. {cite:wikipedia-abdur-raheem-green-en} {cite:wikidata-abdur-raheem-green}
+Abdul Rahim Green es un predicador británico, fundador de la IRA (Academia de Educación e Investigación Islámica) y presidente de su junta directiva. Nació como Anthony Wacław Gavin Green en Dar es Salaam en septiembre de 1964, hijo de un padre que era administrador en el Imperio Británico y de una madre polaca; su tarjeta de Wikidata coincide con su fecha de nacimiento con septiembre de 1964, y también tiene un valor competitivo de 1962 que no se deriva. {cite:wikipedia-abdur-raheem-green-en} {cite:wikidata-abdur-raheem-green}
 
-## Dawah e iERA
-Criado como católico romano y educado en Ampleforth College, Green abrazó el islam en 1988 y se hizo conocido por la dawah en Speakers' Corner en Hyde Park y en eventos formales televisados. {cite:wikipedia-abdur-raheem-green-en} En 2009 fundó iERA en el Reino Unido como una organización misionera para la propagación del islam, y preside la organización benéfica. {cite:wikipedia-iera-en} {cite:wikipedia-abdur-raheem-green-en}
+## Invitation y Aira
+Green fue criado como católico, educado en Ampleforth College, se convirtió al islam en 1988 y se hizo conocido por predicar en el Preachers' Corner de Hyde Park y en plataformas de televisión. {cite:wikipedia-abdur-raheem-green-en} En 2009, el IRA fundó una organización misionera en el Reino Unido para difundir el islam, y él preside la junta directiva de su asociación benéfica. {cite:wikipedia-iera-en} {cite:wikipedia-abdur-raheem-green-en}
 
-## Posiciones y fe
-Esta sección debe interpretarse como una presentación de lo que ofrecen las fuentes, no como un veredicto del museo.
+## Cargos y religión
+Esta sección debe interpretarse como una presentación de lo que ofrecen las fuentes, no como un juicio del museo.
 
-La caja de información del artículo en inglés indica su denominación como suní, sin fuente citada en su texto, y sus categorías lo clasifican como musulmán suní británico; esas son las presentaciones de uno de los artículos. El texto del artículo cita al académico Innes Bowen describiéndolo como alguien que "permaneció como salafista" mientras se convertía en un orador popular en una amplia variedad de organizaciones, y Wikidata señala su religión únicamente como islam en su valor genérico. No hay dos fuentes independientes que mencionen una escuela jurídica para él, y el movimiento que describen los académicos no tiene valor en el vocabulario religioso del museo, por lo que no se registra ningún valor de fe para él; la pregunta se marca para el fundador. {cite:wikipedia-abdur-raheem-green-en} {cite:wikidata-abdur-raheem-green}
+El cuadro de información del artículo en inglés indica que su secta es "suní" sin una fuente citada en su texto, y las mismas categorías en el artículo lo clasifican como "musulmanes suníes británicos"; estas son clasificaciones en un solo artículo. El artículo cita al académico Ennis Bowen describiéndolo como "salafista permaneciente" y convertido en un orador conocido para diversas organizaciones. Wikidata menciona su religión como "Islam" solo en una forma general. Dos fuentes independientes no mencionan su escuela de jurisprudencia, y el movimiento descrito por académicos no tiene valor en el vocabulario religioso del museo, por lo que no tiene valor religioso, y el asunto está ante el fundador. {cite:wikipedia-abdur-raheem-green-en} {cite:wikidata-abdur-raheem-green}
 
 ## Referencias
-- Las fuentes definidas citadas anteriormente, registradas en `data/source/`.
-- Las traducciones y ediciones posteriores de este artículo necesitan una revisión periódica con fechas de actualización claras.
+- Las fuentes especificadas mencionadas anteriormente, registradas en `data/source/`.
+- Las traducciones y correcciones posteriores de este artículo requieren revisión periódica con fechas de actualización claras.

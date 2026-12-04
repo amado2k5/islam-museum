@@ -2,8 +2,8 @@
 id: person/mohamed-hussein-yaqoub
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mohamed-hussein-yaqoub.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mohamed-hussein-yaqoub.md}
 ---
 ## Resumen
 Muhammad Hussein Yacoub es un predicador salafista egipcio, nacido en Al-Mu'tamadiya, en Imbaba, Gobernación de Guiza, en 1375 H / 1956 d.C. {cite:wikipedia-mohamed-hussein-yaqoub-ar} {cite:wikidata-mohamed-hussein-yaqoub}

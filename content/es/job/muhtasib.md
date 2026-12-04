@@ -2,8 +2,8 @@
 id: job/muhtasib
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/job/muhtasib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/job/muhtasib.md}
 ---
 ## Resumen
 El muhtasib es el funcionario encargado de la hisba: prohibir lo bueno y prohibir el mal en la vida pública. Vigila los mercados, los pesos y medidas, y los precios, y mantiene el orden público y la moral pública. Los juristas tratan la hisba como un deber colectivo para todos los musulmanes y como un deber personal para el funcionario que la ostenta. {cite:tdv-hisbe}
@@ -61,3 +61,6 @@ Las secciones sobre la geografía detallada, el lugar de trabajo (la oficina del
 
 ## Referencias
 - Enciclopedia del Islam TDV, "REPORT", Cengiz Kallek, A. S. Bazmee Ansari y Ziya Kazıcı. {cite:tdv-hisbe}
+
+## Con más detalle
+El golpe del muhtasib era el mercado mismo: pesos y medidas, precios del pan, la carne y el aceite, productos estropeados, calles bloqueadas, baños públicos y moral pública — bajo el mandato del Corán 3:104 sobre lo correcto y prohibiendo lo incorrecto, aplicado al mercado. Los manuales clásicos (al-Hisba de Ibn Taymiyya, Nihayat al-Rutba de al-Shayzari) le otorgan autoridad para inspeccionar, advertir, multar y demoler — pero no para azotar ni encarcelar; esos seguían siendo de los cadi y del gobernante. Nombrado entre los inspectores del mercado de Umar (al-Shifa bint Abd Allah fue colocado sobre el mercado de Medina según los informes) para un cargo abasí definido, el muhtasib era el encuentro cotidiano del ciudadano con la autoridad moral del Estado.

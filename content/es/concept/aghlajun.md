@@ -2,15 +2,15 @@
 id: concept/aghlajun
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/aghlajun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/aghlajun.md}
 ---
 
 ## Naturaleza y selección
-Madera traída de la India y de las tierras occidentales. Es dura, moteada y huele agradable, con una piel parecida a corteza marcada de colores variados {cite:canon-ibn-sina-print-v1 p.356}.
+Madera traída de la India y de tierras occidentales. Dura, moteada y agradablemente perfumada, con una corteza parecida a piel caracterizada por varios colores {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## Temperamento y acciones
-El pasaje no da ningún temperamento para ello en este punto {cite:canon-ibn-sina-print-v1 p.356}.
+El clip no le da ningún carácter a eso en esta etapa. {cite:canon-ibn-sina-print-v1 p.356}.
 
 ## Usos del órgano
-Adorno: masticado o usado como enjuague bucal en decocción, endulza el aliento; puede convertirse en polvo espolvoreado sobre el cuerpo para perfumarlo, y usarse en incienso en lugar del incienso {cite:canon-ibn-sina-print-v1 p.356}. Estómago: una dosis medida de raíz, bebida, evita la pegajosidad del estómago y ayuda con el dolor hepático {cite:canon-ibn-sina-print-v1 p.356}. Órganos excretores: beberlo ayuda a las úlceras intestinales y a las molestias; el libro dice Dioscórides lo confirma {cite:canon-ibn-sina-print-v1 p.356}.
+Decoración: Masticado o usado como enjuague bucal en ebullición y endulzante para el aliento; puede transformarse en polvo rociado sobre el cuerpo para su fragancia y emplearse en incienso en lugar de incienso {cite:canon-ibn-sina-print-v1 p.356}. Estómago: dosis calculada desde las raíces, previene la viscosidad gástrica y ayuda con el dolor hepático {cite:canon-ibn-sina-print-v1 p.356}. excretan órganos: beberlo ayuda con úlceras intestinales y dolencias; el libro dice Dioscórides lo confirma {cite:canon-ibn-sina-print-v1 p.356}.

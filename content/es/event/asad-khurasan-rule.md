@@ -2,14 +2,14 @@
 id: event/asad-khurasan-rule
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/asad-khurasan-rule.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/asad-khurasan-rule.md}
 ---
 ## Visión general
-El informe trata sobre el gobierno de [[person/asad-ibn-abdallah-al-qasri|Asad ibn Abd Allah]] sobre Jurasán durante el período Omeya. {cite:futuh-buldan-maarif-1407}
+El informe abarca la gobernación de [[person/asad-ibn-abdallah-al-qasri|Asad ibn Abd Allah]] sobre Jorasán en el periodo omeya. {cite:futuh-buldan-maarif-1407}
 
-## Se ofrecen relatos sobre dicho gobierno
-Asad llegó a Samarcanda y nombró a al-Hasan ibn Abi al-Mumarrita como su gobernador. Los turcos solían atacar Samarcanda, y al-Hasan huía, sin que pudieran alcanzarlo. Según el informe, los insultó en su sermón, y los habitantes de Samarcanda le respondieron burlándose. Asad atacó las montañas de Nimrud, y Ghurud hizo las paces con él y se convirtió al Islam; luego, atacó al-Khatt. Ordenó la construcción de una ciudad en [[place/balkh|Balkh]] y el traslado de los registros allí. No logró nada en al-Khatt, y la población sufrió daños y escasez de alimentos.
+## Relatos del gobierno
+Asad llegó a Samarcanda y nombró a al-Hasan ibn Abi al-Mumarrita para su cargo. Los turcos solían saquear Samarcanda, y al-Hasan huía y no le alcanzaban. El informe dice que los maldijo en su sermón, y el pueblo de Samarcanda le respondió burlonamente. Asad saqueó las montañas de Nimrud, y Ghurud hizo las paces con él y se hizo musulmán; luego saqueó a al-Khatt. Ordenó la construcción de una ciudad en [[place/balkh|Balkh]] y el traslado de los registros allí. No pudo lograr nada en al-Khatt, y la gente sufrió daño y hambre.
 
 ## Nasr ibn Sayyar
-Llegó a oídos de Asad una noticia sobre algo que se había dicho acerca de [[person/nasr-ibn-sayyar|Nasr ibn Sayyar]], y lo golpeó y lo envió a Khalid. Luego, Asad abandonó Jurasán y dejó como su representante a [[person/al-hakam-ibn-awana|al-Hakam ibn Awana]] al-Kalbi. {cite:futuh-buldan-maarif-1407}
+Rumores de algo dicho sobre [[person/nasr-ibn-sayyar|Nasr ibn Sayyar]] llegó a Asad, y este le golpeó y lo envió a Khalid. Entonces Asad dejó Jorasán y se marchó como su lugarteniente [[person/al-hakam-ibn-awana|al-Hakam ibn Awana]] al-Kalbi. {cite:futuh-buldan-maarif-1407}

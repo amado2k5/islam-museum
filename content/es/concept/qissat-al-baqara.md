@@ -2,8 +2,8 @@
 id: concept/qissat-al-baqara
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/qissat-al-baqara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/qissat-al-baqara.md}
 ---
 ## Resumen
 Sha'rawi sostiene que al-Baqara toma su nombre de la historia de la vaca: un hombre asesinado, golpeado con parte de la vaca, se levantó y nombró a su asesino, lo que él toma como prueba de resurrección. Cita el versículo en [[passage/quran-2-73|Al-Baqara 73]]. {cite:tafsir-sharawi-khawatir-scan p.95} {cite:tafsir-sharawi-khawatir-scan p.96}

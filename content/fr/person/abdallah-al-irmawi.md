@@ -2,16 +2,11 @@
 id: person/abdallah-al-irmawi
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdallah-al-irmawi.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdallah-al-irmawi.md}
 ---
-
 ## Vue d'ensemble
-'Abdallah al-Irmawi, l'ascète exemplaire, maître de la zawiya du mont Qasyun ; vertueux, humble, rejetant toute affectation — marchant seul, achetant lui-même ce dont il avait besoin —, homme d'états spirituels, d'efforts et de constance dans la pauvreté, qui parcourut les pays et rencontra des abdal et des saints, et qui, à ses débuts, ne logeait que dans les terres désertes. {cite:shadharat-dhahab p. 145-146}
+Abdullah Al-Irmawi, l'ascète parfait, maître de la zawiya sur le mont Al-Qasiyoun ; juste, humble, qui abandonne toute prétention — marche seul, achète ses propres besoins — homme d'États, de conflits et de pauvreté, parcourut les terres et rencontré un esclave et mes enfants, et dans ses jeunes jours il ne vécut que dans les ruines. {cite:shadharat-dhahab p. 145-146}
 
-## Le récit de la compagnie
-Il raconta de lui-même qu'il tomba entre les mains de brigands francs qui le torturèrent et le ligotèrent ; pendant leur sommeil, des brigands musulmans arrivèrent ; il les réveilla et les conduisit dans une grotte. Quand les autres furent loin, les Francs demandèrent : « pourquoi ne nous as-tu pas trahis pour t'échapper ? » Il dit : « je vous ai tenu compagnie et j'ai mangé votre pain — et dans notre voie la compagnie est précieuse ; je ne voyais pas de salut pour moi dans votre perte. » Ils le remercièrent et le libérèrent. {cite:shadharat-dhahab p. 145-146}
+## L'histoire de la Fraternité
+Il disait de lui-même qu'il était tombé parmi les voleurs francs qui le torturaient et l'avaient lié ; et quand ils dormaient, des voleurs musulmans vinrent, les réveillèrent et les poussèrent dans une grotte. Lorsqu'ils s'éloignèrent, il demanda aux Francs : « Pourquoi ne nous avez-vous pas trahis et n'avez-vous pas fui ? » Il répondit : « Je vous ai accompagnés et mangé votre pain — et à notre façon, la compagnie est précieuse ; Je ne voyais aucun salut pour moi-même dans ma destruction. » Ils le remercièrent et le libérèrent. {cite:shadharat-dhahab p. 145-146}

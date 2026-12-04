@@ -2,12 +2,12 @@
 id: person/musa-al-khazzaz
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/musa-al-khazzaz.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/musa-al-khazzaz.md}
 ---
 ## Resumen
-Abu Abd al-Rahman Musa ibn Abd al-Rahman al-Khazzaz, un asceta perspicaz de gran mérito. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le menciona una nota en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], número impreso 678, secuencia 679, en la página 396. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
+Abu Abd al-Rahman Musa ibn Abd al-Rahman al-Khazzaz, un asceta perspicaz de gran mérito. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da un aviso en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], número impreso 678, secuencia 679, en la página 396. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}
 
 ## Culto y aislamiento
 Tenía gran mérito, culto y ascetismo; se quedaba en su casa, en casa con el recuerdo y sus testigos, y transmitía mucho. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/396}

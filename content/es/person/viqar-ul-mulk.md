@@ -2,8 +2,8 @@
 id: person/viqar-ul-mulk
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/viqar-ul-mulk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/viqar-ul-mulk.md}
 ---
 ## Resumen
 Nawab Viqar-ul-Mulk, nacido Mushtaq Hussain (24 de marzo de 1841 – 27 de enero de 1917), fue un político musulmán indio del Movimiento de Aligarh y uno de los fundadores de la Liga Musulmana de Toda la India, cuya sesión inaugural presidió como su primer secretario general. Sirvió al estado de Hyderabad durante diecisiete años, ascendiendo a viceprimer ministro. Su artículo en la Wikipedia en inglés aparece bajo la grafía "Waqar-ul-Mulk"; no tiene ningún elemento en Wikidata ni artículo en árabe o urdu, y este registro se basa en ese único artículo, según lo permite el estándar de publicación del museo. {cite:wikipedia-viqar-ul-mulk-en}

@@ -2,8 +2,8 @@
 id: group/zawawa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/group/zawawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/group/zawawa.md}
 ---
 ## Visión general
 Los Zawawa están entre las ramas de Kutama, y Kutama es una de las ramas más importantes de los bereberes. Ibn Khaldun dice que sus tierras natales eran las montañas imponentes y la tierra accidentada alrededor de Bejaia hasta Tadlis. {cite:tarikh-ibn-khaldun-ibar}

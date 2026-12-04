@@ -2,8 +2,8 @@
 id: concept/zij-sabi-sun-earth-moon-diameters-and-distances
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/zij-sabi-sun-earth-moon-diameters-and-distances.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/zij-sabi-sun-earth-moon-diameters-and-distances.md}
 ---
 ## Resumen
 Al-Battani estima la distancia desde el Sol hasta el centro de la Tierra en unos 1210 radios terrestres. Calcula que el diámetro del Sol es aproximadamente dieciocho y cuatro quintas partes multiplicado por el de la Luna, y aproximadamente cinco veces y media el de la Tierra. {cite:zij-sabi-nallino-byblion p.90}.

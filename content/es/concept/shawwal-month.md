@@ -2,8 +2,8 @@
 id: concept/shawwal-month
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/shawwal-month.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/shawwal-month.md}
 ---
 ## Definición
 Shawwal es el mes lunar posterior al Ramadán, el mes del festival de romper el ayuno, y el primero de los meses de la peregrinación nombrados en el verso de la vaca (197): la peregrinación es en meses conocidos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10259}

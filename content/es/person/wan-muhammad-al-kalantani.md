@@ -2,8 +2,8 @@
 id: person/wan-muhammad-al-kalantani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/wan-muhammad-al-kalantani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/wan-muhammad-al-kalantani.md}
 ---
 ## Resumen
 Haji Wan Muhammad bin Haji Abdul Samad (septiembre de 1870 – 1920), conocido como Wan Muhammad al-Kalantani, fue un erudito musulmán malayo de Kelantan que ejerció como el cuarto muftí del estado desde 1916 hasta su muerte. Fue el hijo mayor de Tuan Tabal, uno de los destacados eruditos de Kelantan del siglo XIX. {cite:wikipedia-wan-muhammad-ms} {cite:wikidata-wan-muhammad}

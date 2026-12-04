@@ -2,50 +2,61 @@
 id: person/rabia-yalcin
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/rabia-yalcin.md}
 ---
-## Summary
-Rabia Yalçın is a Turkish haute-couture fashion designer born in Adana in 1967, one of the most established names in Turkish couture; The Muslim 500 lists her among influential figures in arts and culture. {cite:muslim500-rabia-yalcin} {cite:wikipedia-rabia-yalcin}
+## Overview
+Rabaa Yalçın is a Turkish haute couture designer born in Adana in 1967. She is one of the most established names in Turkish couture; Muslims consider her one of the five hundred influential figures in the arts and culture. {cite:muslim500-rabia-yalcin} {cite:wikipedia-rabia-yalcin}
 
 ## Career
-She entered Istanbul fashion in the 1990s, building a couture house known for hand-embellished evening wear and bridal gowns, and showing collections in Turkey and abroad; her house has dressed celebrities, first ladies and — according to press accounts — the late Princess Diana. {cite:wikipedia-rabia-yalcin}
+Istanbul fashion entered in the 1990s, as the house of couture became known for its hand-embroidered evening and wedding dresses, showcasing collections in Turkey and abroad; the house dressed celebrities and first ladies, and — according to press reports — the late Princess Diana. {cite:wikipedia-rabia-yalcin}
 
 ## Style
-Her signature joins Ottoman and Anatolian heritage motifs — calligraphic and floral ornament, rich embroidery — to contemporary couture silhouettes, placing her within Turkey's tradition of heritage-revival fashion. {cite:wikipedia-rabia-yalcin}
+Its signature combines Ottoman and Anatolian heritage decorations — calligraphy, floral ornamentation, and rich embroidery — with contemporary couture cuts, placing it within the tradition of Turkish fashion that renews heritage. {cite:wikipedia-rabia-yalcin}
 
-## Public role
-Beyond the atelier she has appeared as a television fashion commentator and competition judge in Turkey, and her brand has served as a Turkish fashion ambassador at international showcases. {cite:wikipedia-rabia-yalcin}
+## General Role
+Alongside the operator, she appeared as a fashion pendant and judge on Turkish television competition programs, and her brand served as an ambassador for Turkish fashion at international forums. {cite:wikipedia-rabia-yalcin}
 
-## Assessment
-She is credited with sustaining an Ottoman-inflected couture line through decades of Turkish fashion change and with carrying Turkish couture to diplomatic and royal wardrobes; the museum reports assessments attributed, without verdict. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
-
-
-## Collections and runway
-She shows couture collections internationally — Paris, London, New York and Middle-Eastern fashion weeks — and is credited by industry profiles with helping mainstream fashion weeks take modest couture seriously as a category. {cite:wikipedia-rabia-yalcin}
-
-## Celebrity clientele
-Her gowns have dressed actresses, broadcasters and Gulf socialites; press coverage of red-carpet modest wear frequently names her among the designers who built the niche. {cite:wikipedia-rabia-yalcin}
-
-## Modest-fashion movement
-She joined the early Istanbul modest-fashion movement of the 1990s, showing alongside the founding names of Turkish tesettür couture, and remains one of its most-travelled ambassadors abroad. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
-
-## Origins
-Born in Malatya in 1978, she studied fashion design and opened her Istanbul atelier in the 1990s — part of the first wave of designers to build a couture house around modest dress. {cite:wikipedia-rabia-yalcin}
-
-## The Rabia Yalçin label
-Her label's evening gowns and bridal couture — heavily embroidered, floor-length, structured silhouettes — became staples of Gulf and Turkish high-society weddings and ceremonies. {cite:wikipedia-rabia-yalcin}
-
-## Pioneering modest couture
-Industry retrospectives place her among the designers who proved modest eveningwear could command couture prices and fashion-week stages, paving the way for the global modest-fashion market of the 2010s. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
-
-## The modest-couture field
-Rabia Yalçin's career spans the emergence of modest couture as a category: she was among the first wave of Istanbul designers in the 1990s to build a couture house around modest dress, and her label's evening gowns and bridal couture — heavily embroidered, floor-length, structured silhouettes — became staples of Gulf and Turkish high-society weddings. Industry retrospectives place her among the designers who proved modest eveningwear could command couture prices and fashion-week stages, paving the way for the global modest-fashion market of the 2010s. {cite:wikipedia-rabia-yalcin}
-
-## The Muslim 500 listing
-The Muslim 500 lists her among the most influential Muslims in arts and fashion, citing her position as a pioneer of Turkish modest couture and her international runway presence across three decades. {cite:muslim500-rabia-yalcin}
+## Appreciation
+It is credited with the sustainability of the Ottoman couture line through decades of Turkish fashion transformation, carrying Turkish couture into diplomatic and royal cabinets; the museum displays the appraisals attributed without judgment. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
 
 
+## Collections and Display Platforms
+Couture collections are exhibited internationally — Paris, London, New York, and Middle East Fashion Weeks — and industry profiles credit them with supporting mainstream fashion weeks for taking modest couture seriously. {cite:wikipedia-rabia-yalcin}
 
-## Standing in the field
+## Celebrity clients
+Her dresses were worn by actresses, presenters, and Gulf women; press coverage of modest attire on the red carpet regularly calls her among the designers who have built the field. {cite:wikipedia-rabia-yalcin}
 
-Within modest couture, Rabia Yalçin stands as a pioneer of Turkish modest couture showing internationally since the 1990s — a position that explains the scale of public attention the career has attracted. The Muslim 500's listing places Rabia Yalçin among the most influential Muslims of the present generation in this field, reflecting both the size of the audience the work reaches and the extent to which the figure has come to represent it beyond specialist circles. {cite:muslim500-rabia-yalcin}
+## Modest fashion movement
+She joined the early modest Istanbul fashion movement in the 1990s, modeling alongside the founding names of Turkish couture and remains one of its most traveled ambassadors abroad. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
+
+## Assets
+Born in Malatya in 1978, she studied fashion design and opened her workshop in Istanbul in the 1990s — part of the first wave of designers building a couture house around modest clothing. {cite:wikipedia-rabia-yalcin}
+
+## Alama Rabia Yalqin
+Evening dresses of her signature and wedding couture — densely embroidered, stretched to the floor, and cut with a structure — have become staples of weddings and celebrations in the sophisticated Gulf and Turkish society. {cite:wikipedia-rabia-yalcin}
+
+## Modest Couture Leadership
+Industry recalls place her among designers who have proven that modest evening wear can capture couture prices and fashion week runways, paving the way for the global modest fashion market in the 2010s. {cite:wikipedia-rabia-yalcin} {cite:muslim500-rabia-yalcin}
+
+## The modest couture field
+Rabia Yalçin's journey extends to the rise of modest couture in a category: she was one of the first wave of Istanbul designers in the 1990s to build a couture house around modest dress, and her signature evening dresses and wedding couture—densely embroidered, ground-lengthed, and cut with a structure—have become staples of the high-end Gulf and Turkish wedding communities. Industry revivals place her among the designers who have proven that modest evening dresses can capture couture prices and the runways of fashion weeks, paving the way for the global modest fashion market in the 2010s. {cite:wikipedia-rabia-yalcin}
+
+## Listing Muslim 500
+Muslim 500 ranks her among the most influential Muslims in the arts and fashion, citing her pioneering position as a modest Turkish couture and her international presence on the stage for three decades. {cite:muslim500-rabia-yalcin}
+
+
+
+## Status in the field
+
+Rabia Yalçín stands among the modest couture, the pioneer of modest Turkish couture that has exhibited internationally since the 1990s — a position that explains the level of public attention the career has attracted. The inclusion of Muslim 500 places Rabia Yalçín among the most influential Muslims in the current generation in this field, reflecting the size of the audience the work reaches and the extent to which the character has become a representation outside specialized circles. {cite:muslim500-rabia-yalcin}
+
+
+## Legacy and Impact
+
+Rabia Yalçin's name is today recorded among the Muslim figures who shaped the features of modest couture in recent decades; her work and visibility accumulated until she became a widely used reference among the general public, not just among specialists. The selection of Muslim 500 among its list of the most influential Muslims reflects this position, as the list is based on the overall influence of the personality in her field rather than on a single criterion. {cite:muslim500-rabia-yalcin}
+
+
+## Echo in a wider audience
+
+What is striking about Rabia Yalchin's career is that her impact went beyond the modest couture audience to broader circles; her name is mentioned in public media coverage whenever the field develops and expands. This makes listing her among the most influential figures of Muslim 500 consistent with the numbers and follow-up records. {cite:muslim500-rabia-yalcin}

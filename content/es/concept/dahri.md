@@ -2,20 +2,23 @@
 id: concept/dahri
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/dahri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/dahri.md}
 ---
 ## Resumen
-Como término, los Dahriyya son un grupo de incrédulos que sostenían que el tiempo es eterno y le atribuían los acontecimientos, negando la existencia de un Creador que elige y negando la vida después de la muerte, la resurrección y la recompensa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8239}
-El Corán recoge la opinión de este grupo en la sura de al-Jathiya; al-Razi explica que atribuían la vida y la muerte a la influencia de la naturaleza, sin necesidad de un agente elegido. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8239}
+En terminología, los incrédulos basados en el tiempo son un grupo de incrédulos que han retrocedido a las eras y les han atribuido eventos, negando la existencia del Creador elegido y negando el Más Allá, la resurrección y la recompensa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8239}
+El Corán expone explícitamente la visión de esta secta en la sura Al-Jathiyah, y Al-Razi la interpretó como la causa de la vida y la muerte para ellos influidos por naturalezas naturales, y no hay necesidad de un agente elegido. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8239}
 
 ## Términos relacionados
-La mayoría de los juristas definen al zindiq como aquel que oculta su incredulidad y muestra el Islam; algunos dicen que es aquel que no sigue ninguna religión. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8239}
-El mulhid ataca la religión mientras se declara musulmán, o interpreta sus necesidades para que se ajusten a sus deseos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8239}
-El hipócrita (munafiq) oculta la incredulidad en su corazón y muestra el Islam en sus palabras. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8239}
-El apóstata (murtadd) se aparta del Islam pronunciando una palabra de incredulidad o realizando un acto que la implique, después de haber creído. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8240}
-Todos ellos comparten la incredulidad con los Dahri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8240}
+Según la mayoría de los juristas, un hereje es alguien que oculta su incredulidad y abraza abiertamente el islam, y es cercano a un hipócrita. También se dice que no adopta la religión. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8239}
+Un ateo es alguien que desafía la religión mientras reivindica el Islam o interpreta sus necesidades como un medio para satisfacer deseos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8239}
+Un hipócrita es aquel que guarda incredulidad en la creencia y manifiesta el Islam en palabras, mientras que la hipocresía es el corazón. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8239}
+Un apóstata es aquel que se aparta del Islam pronunciando la palabra 'incredulidad' en su lengua o mediante un acto que la incluye después de la fe. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8240}
+Todas estas personas comparten incredulidad con Al-Dahri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8240}
 
-## Decisión
-Un incrédulo original de este tipo, que nunca abrazó el Islam, es un harbi si vive en la morada de la guerra, un musta'min si vive en la morada del Islam bajo un salvoconducto temporal, y un dhimmi si vive allí bajo un contrato de protección permanente; cada uno tiene su propia entrada. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8240}
-Un musulmán que luego declara la eternidad del tiempo y niega que los eventos se atribuyan al Creador elegido es un apóstata, y su dictamen se considera apostasía. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8240}
+## Sabiduría
+Si el Dahiri es originalmente un incrédulo y nunca ha abrazado el Islam, si vive en una tierra de guerra, es un caudillo; si vive en una tierra del Islam con seguridad temporal, está seguro; y si vive en seguridad eterna bajo un contrato de dhimma, es un dhimmi, y la decisión sobre cada uno se determina en su lugar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8240}
+En cuanto a alguien que era musulmán y luego declaró incredulidad diciendo 'la edad del tiempo' y negando la atribución de incidentes al Creador elegido, es un apóstata y su fallo está en el capítulo de apostasía. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8240}
+
+## En la Enciclopedia del Contenido Islámico
+La Carta Eterna los define como un grupo que cree en la permanencia del mundo y en su no perecedero, y menciona que aparecieron antes del Islam, que ven el tiempo como la causa principal de la existencia, que es increado e infinito, y que la materia no tiene fin. Dice que algunos estudiosos los llaman invalidadores de los árabes, dividiéndolos en tres grupos: quienes dicen que el mundo surgió por sí mismo, quienes creen que morirán y vivirán para siempre, y quienes reconocen que Dios los creó pero niegan la resurrección y la aniquilación. En el lenguaje dice que el tiempo es el largo tiempo y la duración de la vida mundana {cite:islamenc 109/10476}.

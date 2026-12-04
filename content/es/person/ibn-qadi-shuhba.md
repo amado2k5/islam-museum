@@ -2,8 +2,8 @@
 id: person/ibn-qadi-shuhba
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibn-qadi-shuhba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-qadi-shuhba.md}
 ---
 ## Visión general
 Qadi Taqi al-Din Abu Bakr Ibn Qadi Shuhba al-Asadi al-Dimashqi al-Shafi'i (f. 851/1448), jurista, historiador y erudito de Damasco en su época; se le llamaba Ibn Qadi Shuhba porque su bisabuelo había ocupado el cargo de juez de Shahba, una ciudad de Hawran, durante cuarenta años. {cite:al-aalam p. 163} {cite:nujum-zahira 15/523}
@@ -15,7 +15,7 @@ Ocupó repetidamente el cargo de juez principal de Damasco, junto con el predica
 Cuando el emir Inal al-Hakimi, gobernador de Damasco, se rebeló contra el sultán al-Zahir Jaqmaq y restauró el nombre del sultán depuesto al-Aziz Yusuf ibn Barsbay, Ibn Qadi Shuhba, como juez principal, invocó a al-Aziz desde el minbar de la mezquita omeya un viernes, mientras que la khutba de la ciudadela permanecía para Jaqmaq; Jaqmaq retuvo ese sermón en su contra, y fue una de las causas de su posterior destitución. {cite:suluk-maqrizi p. 1112} {cite:nujum-zahira 15/523}
 
 ## Sus obras
-Sus obras incluyen Tabaqat al-Shafi'iyya, Sharh al-Minhaj, Lubab al-Tahdhib, el Dhayl sobre la historia de Ibn Kathir y las selecciones de Muntaga de la Historia de Alejandría de al-Nuwayri, del Ansab de Ibn al-Sam'ani, de Nukhbat al-Dahr y de la Historia de Ibn Asakir. {cite:shadharat-dhahab p. 269} También escribió una gran historia que comienza en el año 200 H y termina en 792, y una continuación (Dhayl) de las historias de al-Dhahabi y al-Birzali que abarca de 741 a 821 en ocho volúmenes, que abrevió en dos, y crónicas de los acontecimientos de su propio tiempo hasta el día de su muerte; y Tabaqat al-Nahwiyyin. {cite:al-aalam p. 163} Entre ellos está al-I'lam bi-Tarikh Ahl al-Islam. {cite:kashf-zunun-furqan p. 479}
+Entre sus obras figuran Tabaqat al-Shafi'iyya, Sharh al-Minhaj, Lubab al-Tahdhib, el Dhayl sobre la historia de Ibn Kathir y las selecciones de Muntaga de la Historia de Alejandría de al-Nuwayri, del Ansab de Ibn al-Sam'ani, de Nukhbat al-Dahr y de la Historia de Ibn Asakir. {cite:shadharat-dhahab p. 269} También escribió una gran historia que comenzó en el año 200 H y terminó en 792, y una continuación (Dhayl) de las historias de al-Dhahabi y al-Birzali que abarca desde 741 hasta 821 en ocho volúmenes, que abrevió en dos, y crónicas de los acontecimientos de su propia época hasta el día de su muerte; y Tabaqat al-Nahwiyyin. {cite:al-aalam p. 163} Entre ellos está al-I'lam bi-Tarikh Ahl al-Islam. {cite:kashf-zunun-furqan p. 479}
 
 ## Muerte
 Murió repentinamente en Damasco mientras estaba sentado escribiendo y hablando con su hijo, el jueves undécimo de Dhu al-Qa'da 851, después de que la dirección de la jurisprudencia de su escuela pasara a él y la mayoría de los alumnos de Damasco se beneficiaran de él. {cite:shadharat-dhahab p. 269} {cite:nujum-zahira 15/523} {cite:al-aalam p. 163}

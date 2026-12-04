@@ -2,15 +2,20 @@
 id: concept/asma-al-hadi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/asma-al-hadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/asma-al-hadi.md}
 ---
 
 ## Visión general
-al-Hadi — El Guía. Es el nombre número 94 en la enumeración de los nombres más hermosos de Dios en el hadiz de Abu Hurayra en al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya dedicó un capítulo de Jala' al-Afham a explicar estos nombres {cite:jala-afham-ibn-qayyim}.
+Al-Hadi — La guía. Es el número 94 del nombre en la lista de los nombres más bellos de Alá en el hadiz de Abu Huraira en Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicó un capítulo de la 'Clarificación de Entendimientos' para explicar estos nombres {cite:jala-afham-ibn-qayyim}.
 
-## En la Sunna
-Abu Hurayra informa: 'Dios tiene noventa y nueve nombres, cien menos uno; quien los enumere entrará en el Paraíso' {cite:sahih-muslim}.
+## Por año
+Abu Huraira menciona: "Alá tiene noventa y nueve nombres — cien menos de uno; quien los cuente entrará en el Paraíso." {cite:sahih-muslim}.
 
 ## En la vida de las personas
-Y entre las manifestaciones de guía de la sirah: el viaje de Salman al-Farisi en busca de la verdad —desde el zoroastrismo hasta el cristianismo— hasta que Dios lo guió al islam en Medina. {cite:mubarakpuri-raheeq}
+Entre las manifestaciones de la guía en la Syrah está el viaje de Salman el persa en busca de la verdad—del zoroastrismo al cristianismo—hasta que Dios lo salvó para el islam en Medina. {cite:mubarakpuri-raheeq}
+
+## En la Enciclopedia del Contenido Islámico
+La carta define el nombre «Al-Hadi» como aquel que guía a sus siervos hacia todo lo que les beneficia, repele lo que les hace daño y guía a quien Él quiera para guiarlo. También cita a Al-Halimi, Ibn Taymiyyah, Ibn Al-Qayyim y Al-Sa'di. También afirma que un grupo de eruditos son su enemigo en los Nombres Más Hermosos, nombrando entre ellos Ja'far Al-Sadiq, Sufyan bin Uyaynah, Al-Khattabi, Ibn Mandah, Al-Halimi, Al-Bayhaqi, Ibn Al-Arabi, Al-Qurtubi, Ibn Al-Wazir, Ibn Hajar y Al-Saadi {cite:islamenc 104/1556}.
+
+Se menciona entre los lugares del nombre en el Corán: [[passage/quran-25-31|25:31]]، [[passage/quran-22-54|22:54]] {cite:islamenc 104/1556}.

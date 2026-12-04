@@ -2,14 +2,14 @@
 id: person/abu-al-khayr-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-al-khayr-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-al-khayr-khan.md}
 ---
-## Visión general
-Abu l-Khayr Khan fue gobernante de los uzbekos y fundador del poder de este descendiente de Shayban, una rama de la casa de Juchi. La entrada no firmada de la Enciclopedia del Islam (2ª ed.) indica su nacimiento en el año del dragón (1412) y afirma que el año hijri 816/1413-4 mencionado en otro lugar es un error. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
+## Resumen
+Abu al-Khair Khan, gobernante uzbeko y fundador de la autoridad de esta rama, descendía de Shaiban. El material enciclopédico (sin firmar) indica que nació en el Año del Dragón (1412 d.C.), y que la fecha hijri 816 H / 1413-1414 d.C. mencionada en otro lugar es incorrecta. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
 
-## Ascenso al poder
-Al principio sirvió a otro descendiente de Shayban, Jamaduk Khan. Cuando Jamaduk murió en una revuelta, Abu l-Khayr fue hecho prisionero, pero fue liberado y pronto proclamado kan en el territorio de Tura (Siberia) a la edad de diecisiete años, en el año del simio (1428). Tras una victoria sobre otro kan de la casa de Juchi, la mayoría de los Qipchaq se sometieron a él. En 834/1430-1431 conquistó Khwarazm y su capital Urgandi, que saqueó, pero pronto devolvió. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
+## Su ascenso al poder
+Primero sirvió a otro nieto de Shayban, Jamaduk Kan. Cuando Jamaduk fue asesinado en una revuelta, Abu al-Khair fue capturado y luego liberado. Fue declarado kan en Turán (Siberia) a la edad de diecisiete años, en el Año del Simio (1428 d.C.). Tras su victoria sobre otro kan del linaje Jochi, la mayoría de los kibchaks fueron sometidos a él. En 834 H / 1430-1431 d.C., conquistó Khwarezm con su capital Urganj como capital, la saqueó y luego la recuperó. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
 
-## Las localidades del Syr Darya
-Sus biógrafos afirman que más tarde derrotó a dos príncipes más, Mahmud Khan y Ahmad Khan, tomó Urdu-Bazar y ostentó el trono de dicha Khan (Batu) durante un breve periodo. Poco antes de la muerte de Shahrukh (850/1447) se estableció tomando las fortalezas de Sighnak, Arkuk, Suzak, Ak-Kurghan y Uzkand en el Syr Darya, que el artículo denomina el acontecimiento más significativo de su reinado para la historia posterior de los uzbecos. Sighnak se convirtió en su capital a partir de entonces. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
+## Ciudades de Seihun
+Las fuentes de su biografía mencionan que más tarde derrotó a otros dos príncipes, Mahmud Khan y Ahmad Khan, capturó el Bazar de Ordu y ascendió brevemente al trono de Sain Khan (Batu). Antes de la muerte de Shah Rukh (850 H/1447 d.C.), su dominio se estableció subyugando las fortalezas de Sighnak, Arkuk, Suzak, Ak Qorgan y Uzkent a Seyhun, lo que la enciclopedia considera el acontecimiento más importante de su reinado en la historia posterior de Uzbekistán. Sighnak se convirtió en su capital a partir de entonces. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}

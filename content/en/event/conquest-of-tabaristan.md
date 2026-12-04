@@ -2,10 +2,11 @@
 id: event/conquest-of-tabaristan
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/conquest-of-tabaristan.md}
 ---
 ## Overview
-al-Baladhuri relates that Uthman appointed [[person/said-ibn-al-as|Sa'id ibn al-As]] over Kufa in 29 AH. The patrician of Tus wrote to him and to [[person/abd-allah-ibn-amir|Abd Allah ibn Amir]], governor of Basra, inviting them to Khurasan on condition that he would make king over it whichever of the two prevailed. Ibn Amir got there first, and Sa'id raided [[place/tabaristan|Tabaristan]]. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri narrates that Othman appointed [[person/said-ibn-al-as|Saeed bin Al-As]] to Kufa in the year 29 AH. Patriarchate wrote to him in Tus and to [[person/abd-allah-ibn-amir|Abdullah bin Amir]], the governor of Basra, and invited them to Khorasan on the condition that he appoint a king over it who would be victorious. The son of Amir arrived first, and Sa'id launched a raid [[place/tabaristan|Tabaristan]]. {cite:futuh-buldan-maarif-1407}
 
-## The campaign
-It is said that [[person/hasan-ibn-ali|al-Hasan]] and [[person/husayn-ibn-ali|al-Husayn]], sons of Ali, were with him on the campaign. It is also said that he raided it without a letter reaching him. He took Tumaysa and Namana, and made peace with the king of Jurjan for two hundred thousand dirhams. {cite:futuh-buldan-maarif-1407}
+## The Campaign
+It is said that [[person/hasan-ibn-ali|Al-Hassan]] و [[person/husayn-ibn-ali|Al-Hussein]] Ali's sons were with him in the campaign. It is also said that he attacked it without receiving a message. He took Tomisa and Manmana and made peace with the king of Gorjan in exchange for two hundred thousand dirhams. {cite:futuh-buldan-maarif-1407}

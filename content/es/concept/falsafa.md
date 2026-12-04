@@ -2,15 +2,18 @@
 id: concept/falsafa
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/concept/falsafa.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/falsafa.md}
 ---
-## Visión general
-La filosofía en la civilización islámica. Los datos aquí presentan dos ejemplos tomados de *al-A'lam* de Zirikli: Ibn Bajja e Ibn Rushd. {cite:al-aalam}
+## Resumen
+Filosofía en la civilización islámica. Los datos aquí presentan dos ejemplos del libro de Al-Zarkali "Al-A'lam": Ibn Bajjah e Ibn Rushd. {cite:al-aalam}
 
-## De al-A'lam
-Zirikli menciona a Ibn Bajja entre los filósofos del islam y como uno de los adscritos a la escuela de los sabios. {cite:al-aalam p.868}
+## Personas notables
+Al-Zarkali menciona a Ibn Bajjah como uno de los filósofos del islam y lo atribuye a la escuela de los sabios. {cite:al-aalam p.868}
 
-Ibn Rushd se dedicó a las palabras de Aristóteles, lo tradujo al árabe y escribió unos cincuenta libros sobre él. {cite:al-aalam p.849}
+Ibn Rushd prestó atención a las palabras de Aristóteles, las tradujo al árabe y escribió unos cincuenta libros sobre ellas. {cite:al-aalam p.849}
 
-El tema necesita otra fuente que defina la filosofía y su historia.
+El tema necesita una fuente adicional para definir la filosofía y su historia.
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta dice que la filosofía se definió originalmente como el estudio de los principios primarios y la interpretación racional del conocimiento, y que su propósito es la búsqueda de la verdad. Está dividida en cuatro partes: geometría y aritmética, lógica, teología y naturalismo. En el lenguaje dice que la palabra es un compuesto griego que significa sabiduría. La carta aborda críticamente a los filósofos desde una perspectiva suní-salafista, describiendo la filosofía como priorizando la razón sobre la revelación, un juicio atribuido a ella y no adoptado por el museo {cite:islamenc 109/10477}.

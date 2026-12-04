@@ -2,19 +2,19 @@
 id: concept/iktisab
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/iktisab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/iktisab.md}
 ---
 ## Definición
-Iktisab significa buscar el sustento y adquirir bienes en general; los juristas añaden que se trata de adquirir bienes por medios lícitos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234} Kasb se diferencia en que iktisab requiere esfuerzo, mientras que kasb puede obtenerse sin esfuerzo, como por ejemplo mediante herencia. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234}
+Iktisab significa buscar el sustento y obtener bienes en general; los juristas añaden que se trata de obtener propiedad por medios legales. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234} Kasb se diferencia en que iktisab requiere esfuerzo, mientras que kasb puede obtenerse sin esfuerzo, por ejemplo, por herencia. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3234}
 
-## Decisión
-El iktisab es obligatorio para una persona capaz y necesitada, ya que mediante él se satisfacen las necesidades básicas: las propias, las de la esposa, las de los hijos pequeños, las de los padres pobres y las de la yihad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
-Ibn Muflih divide su dictamen según la situación del buscador de ingresos: es una sunna para quien tiene suficiente, permitida para quien posee mayor riqueza y estatus, y obligatoria para quien carece de sustento o tiene una deuda, un voto o una expiación. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235} Al-Mawardi sostuvo que buscar ingresos solo hasta cubrir las necesidades básicas es la mejor de las condiciones para quienes buscan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
+## Sentencia
+El iktisab es obligatorio para una persona capaz y necesitada, ya que a través de él una persona cumple con lo que corresponde en el mantenimiento: a sí misma, a su esposa, a sus hijos pequeños, a sus padres pobres y a la yihad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
+Ibn Muflih divide su decisión según la situación del que trabaja: es una sunna para quien tiene suficiente, permite más riqueza y estatus, y obligatoria para alguien sin subsistencia o con deuda, juramento o expiación. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235} Al-Mawardi sostenía que buscar ingresos solo en la medida de las necesidades de uno es la mejor de las condiciones para los buscadores. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
 
-## ¿Quién no está obligado a ganar?
-- Una mujer no está obligada a ganar dinero para sí misma ni para los demás; su sustento, si es pobre, corre a cargo de otros. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
-- No se requiere que un niño no sea apto para trabajar; la aptitud incluye la capacidad física y mental para distinguir entre lo lícito y lo ilícito, y el Muwatta' contiene un informe de Uthman sobre esto. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
+## Quién no está obligado a ganar dinero
+- A una mujer no se le exige ganarse dinero para sí misma ni para otros; su sustento, si es pobre, lo deben los demás. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
+- No se requiere que un niño no esté apto para ganar dinero; la aptitud física y mental incluye la capacidad física y mental para distinguir lo que es legal de lo ilegal, y el Muwatta' lleva un informe de Uthman al respecto. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}
 
 ## Formas de ganar dinero
-Iktisab requiere trabajo, y este debe ser lícito; no está permitido ganarse la vida sirviendo vino a los bebedores. Los oficios de baja categoría son mal vistos, con las condiciones establecidas en ihtiraf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3236}
+Iktisab requiere trabajo, y este trabajo debe ser lícito; no se permite ganar dinero sirviendo vino a los bebedores. Los oficios humildes son rechazados, con condiciones establecidas bajo ihtiraf. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3235}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3236}

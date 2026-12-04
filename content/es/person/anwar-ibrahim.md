@@ -2,8 +2,8 @@
 id: person/anwar-ibrahim
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/anwar-ibrahim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/anwar-ibrahim.md}
 ---
 ## Resumen
 Anwar Ibrahim (nacido en 1947) es un político malasio que ha ejercido como décimo primer ministro del país desde el 24 de noviembre de 2022. Estudiante y líder juvenil islámico que cofundó el Movimiento Juvenil Islámico de Malasia (ABIM), se incorporó a la UMNO en 1982, ascendió en los ministerios de educación y finanzas hasta convertirse en viceprimer ministro en 1993, fue destituido y encarcelado en 1998, liberado en 2004 tras la anulación de su condena por sodomía, encarcelado por segunda vez en 2015 y indultado en 2018, y alcanzó el cargo de primer ministro tras las elecciones generales de 2022 al frente de la coalición Pakatan Harapan. {cite:wikipedia-anwar-ibrahim-en} {cite:wikidata-anwar-ibrahim}

@@ -2,12 +2,23 @@
 id: place/jur
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/jur.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/jur.md}
 ---
-## Visión general
-Una ciudad de Fars. Al-Baladhuri refiere que ella e [[place/istakhr|Istakhr]] seguían siendo partes sin conquistar de Fars cuando [[person/abd-allah-ibn-amir|Abd Allah ibn Amir]] llegó a Basora en 29 H. {cite:futuh-buldan-maarif-1407}
 
-Al-Mas'udi dice que en ella hay un templo del fuego construido por Ardashir ibn Babak, sobre un manantial maravilloso que tiene una fiesta, y que es uno de los lugares de recreo de Fars; él mismo lo vio. {cite:muruj-al-dhahab p.551}
+## Resumen
+Jur es una ciudad de Fars a veinte farsakhs de Shiraz; los persas la llaman Kur, «el nombre de la tumba en persa», y era un balneario que frecuentaba Adud al-Dawla ibn Buya, mientras los conquistadores lo buscaban en la temprana era islámica.
 
-En su centro hay un edificio que los persas veneraban, llamado al-Tirbal, que los musulmanes arruinaron. Se halla a diez farsakhs de la ciudad de Kawar, y allí se elabora agua de rosas de tipo damasceno, que él considera la mejor agua de rosas del mundo. {cite:muruj-al-dhahab p.551}
+## Ubicación y contexto
+Jur aparece en Futuh al-Buldan en las noticias de la conquista de Fars bajo Abdallah ibn Amir en el año 29 H, y en Mu'jam al-Buldan como ciudad turística de Fars. Su emplazamiento se encuentra en la región de Fars, en el actual Irán.
+
+## En los textos
+Al-Baladhuri escribe: "salió a buscar a Jur, pero cuando lo dejó rompieron su palabra" y mataron a su agente por ellos; luego, cuando lo abrió de nuevo, se volvió contra Istakhr y lo abrió por la fuerza {cite:futuh-buldan-maarif-1407 p. 548}.
+Concluye: "mataron a su agente por ellos, y cuando Ibn Amir volvió y abrió Jur, se volvió contra ellos y lo abrió" por la fuerza {cite:futuh-buldan-maarif-1407 p. 548}.
+Yaqut la describe: "Jur: una ciudad turística magnífica; los persas la llaman Kur, y Kur es el nombre de la tumba en persa", y Adud al-Dawla ibn Buya solía ir allí para recrearse, diciendo "el rey fue a la tumba" {cite:mujam-al-buldan-sader-1995 2 p.180}.
+
+## Notas curatoriales
+- Al-Baladhuri registra que Abdallah ibn Amir abandonó Istakhr en el año 29 H buscando a Jur; cuando partió rompieron el pacto y mataron a su agente, luego, cuando lo abrió de nuevo, se volvió contra Istakhr y lo tomó por la fuerza; esta secuencia procede del texto Futuh leído.
+- "Kur es el nombre de la tumba en persa" es un dicho transmitido en la entrada, que da la sensación de que su gente salía a ella como a un jardín o santuario.
+- Ibn al-Faqih atribuye el edificio de Jur a Ardashir ibn Babak en un yacimiento salvaje al que llamó Ardashir Khurra, que los árabes llamaron Jur; al-Istakhri afirma que su agua se mantenía como un lago hasta que Ardashir juró construir donde debía vencer a un enemigo — estos dichos se transmiten de los historiadores en la entrada.

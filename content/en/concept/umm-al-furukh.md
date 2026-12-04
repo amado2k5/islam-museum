@@ -2,11 +2,12 @@
 id: concept/umm-al-furukh
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/umm-al-furukh.md}
 ---
 ## Definition
-Umm al-furukh is a named case in inheritance with a husband, a mother, two sisters of the full or paternal side, and two or more uterine siblings. It is named for the many shares that rise in it, like a bird surrounded by its young. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
-It is also called al-balja', for its clarity, and al-shurayhiyya, after the judge Shurayh, in whose time it arose; some say the name applies to any case that rises to ten. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
+The mother of a chick is a condition named in inheritance with a husband, mother, two sisters on the full side or father, and two or more siblings. It is named after the many shares it raises, such as a bird surrounded by its young. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
+It is also called 'balja' for its clarity, and 'al-sharayhiya', named after the judge al-shil'ah who emerged in his time; some say the name applies to any case that reaches ten. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3402}
 
-## Shares
-The husband takes a half, the two full or paternal sisters take two thirds, the mother takes a sixth, and the uterine siblings take a third; the total is ten, and the base is six by the majority view. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3403}
+## Stocks
+The husband receives half, the full sisters or sisters on the father's side receive two-thirds, the mother receives a sadd, and the half-brothers take one-third; a total of ten, and the rule is six according to the majority opinion. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3403}

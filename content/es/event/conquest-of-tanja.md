@@ -2,13 +2,13 @@
 id: event/conquest-of-tanja
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/conquest-of-tanja.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/conquest-of-tanja.md}
 ---
 ## Visión general
-al-Baladhuri, con la autoridad de al-Waqidi, relata que Abd al-Aziz ibn Marwan envió a [[person/musa-ibn-nusayr|Musa ibn Nusayr]] como gobernador de Ifriqiya. También se dice que lo nombró en tiempos de al-Walid ibn Abd al-Malik, en el año 89 H. {cite:futuh-buldan-maarif-1407 p.322}
+Según la autoridad de Al-Waqidi, Al-Balduri narra que Abdulaziz bin Marwan envió [[person/musa-ibn-nusayr|Musa ibn Nusayr]] como gobernador de África. También se dice que lo nombró durante el reinado de Al-Walid ibn Abd al-Malik en el año 89 H. {cite:futuh-buldan-maarif-1407 p.322}
 
 ## La conquista
-Conquistó [[place/tanja|Tangier]] y se estableció en ella, y fue el primero en asentarse allí, y trazó en ella los barrios de los musulmanes. Sus jinetes llegaron a [[place/sus-al-adna|al-Sus al-Adna]], donde los asentó y tomó cautivos de entre ellos, y se le sometieron. La fecha de la conquista es objeto de disputa. {cite:futuh-buldan-maarif-1407 p.322}
+Invadió. [[place/tanja|Tánger]] Se estableció allí, siendo el primero en establecerse allí, y estableció viviendas musulmanas allí. Sus jinetes llegaron [[place/sus-al-adna|Al-Suss Al-Adna]], donde se estableció en el lugar, tomó prisioneros entre ellos, y estos se sometieron a él. La fecha de la conquista es objeto de disputa. {cite:futuh-buldan-maarif-1407 p.322}
 
-El comandante según un relato: [[person/abd-al-aziz-ibn-marwan|Abd al-Aziz ibn Marwan]].
+El líder en una de las novelas: [[person/abd-al-aziz-ibn-marwan|Abd al-Aziz bin Marwan]].

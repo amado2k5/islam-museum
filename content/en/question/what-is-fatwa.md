@@ -2,19 +2,21 @@
 id: question/what-is-fatwa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-fatwa.md}
 ---
-## Overview
-A fatwa is an account of a legal ruling for a particular case. It is issued by a qualified mufti. It does not bind as a judgment does, but it binds whoever has committed to it. {cite:wikidata}
 
-## From Sheikh Omar Abdelkafy's Tafsir lectures (episode 2)
-The Sheikh recalls that in the late 1990s, at the start of a new satellite channel, a woman phoned in on air after the interview to ask about a country where taxes take a large part of the national income (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:53:30}.
+## Summary
+A fatwa is a notification of a religious ruling in a case issued by a qualified mufti and is not binding like a judiciary but obligates those who adhere to it. {cite:wikidata}
 
-She asked whether evading taxes is forbidden or permitted. The reply was that what the answerer had studied in jurisprudence is that evading zakat is forbidden, while she wanted a specific answer about taxes, and the Sheikh comments in amazement (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:54:00}.
+## From the lesson of Sheikh Omar Abdul Kafi: Quranic Interpretation (Episode 2)
+The Sheikh recounts that in the late 1990s, with the start of a new satellite channel, a woman called live after the interview asking about a country where taxes take a large part of national income (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:53:30}.
 
-He cites a saying to the effect that among the worst of God's servants is one who asks about something and it is forbidden because of his asking, and he mentions young people who live in the West (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:55:00}.
+She asked: Is tax evasion forbidden or permissible? The answer was that what the respondent studied in jurisprudence was that evading zakat is forbidden, and she wanted a specific answer about taxes, and the sheikh commented in surprise (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:54:00}.
 
-He describes someone who halts the breakfast table in the morning with a question about how a cheese was made, and holds that there is no need to press so hard in asking; he reminds listeners of God's favour in the night, the day and the heavens built above us {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:55:30}.
+He narrates a hadith stating that among the worst servants in the sight of God is the one who, when asked about something, is forbidden because of it, and he mentions the children who live in the West (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:55:00}.
+
+He describes someone who stops the iftar table in the morning by asking about cheese and how it was made, believes there is no need to insist on asking, and reminds of God's blessing day and night and the heavens built above us {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:55:30}.
 
 ## From Omar Abdelkafy's programme Wa Nafsin wa ma Sawwaha
-The Sheikh criticises that people discuss medicine only with doctors, engineering only with engineers and law only with lawyers, but in religion everyone is a mufti, joking that a family of fifty has fifty-five muftis; he says that after more than forty-five years in preaching he hopes, before he dies, to hear a Muslim say 'God knows best' or 'I do not know', and recalls that the boldest in giving fatwas are the boldest toward the Fire; this is his view and criticism. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep25 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep25 00:08:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep25 00:08:30}
+The Sheikh criticizes that people only discuss medicine with doctors, engineering only with engineers, and law only with a legal scholar. As for religion, they are all fascinated. He sarcastically says that a family of fifty members includes fifty-five muftis. He says that after more than forty-five years in preaching, he wishes before dying to hear a Muslim say, "God knows best," or "I do not know," and mentions that the daring people to issue fatwas are the daring ones to face the fire; this is his opinion and criticism. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep25 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep25 00:08:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep25 00:08:30}

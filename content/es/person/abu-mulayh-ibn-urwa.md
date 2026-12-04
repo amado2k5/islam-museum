@@ -2,14 +2,14 @@
 id: person/abu-mulayh-ibn-urwa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-mulayh-ibn-urwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-mulayh-ibn-urwa.md}
 ---
 ## Visión general
-Abu Mulayh ibn [[person/urwa-ibn-masud|Urwa ibn Mas']] ud de los [[group/thaqif|Thaqif]]. Vino con [[person/qarib-ibn-al-aswad|Qarib ibn al-Aswad]] ante la delegación Thaqif, deseando separarse de su pueblo, y ambos abrazaron el Islam. El Profeta les dijo: «Tomad como aliados a quienes deseéis». Ellos dijeron: "Tomamos a Dios y a Su Mensajero como aliados." {cite:ibn-hisham-saqqa 4/186}
+Abu Malai bin [[person/urwa-ibn-masud|Urwah ibn Mas'ud]] ¿Quién es? [[group/thaqif|Al, Saqif]]. Él vino conmigo [[person/qarib-ibn-al-aswad|Qarib bin Al-Aswad]] Ante la delegación de Al-Saqif, deseando separarse de su pueblo, abrazaron el Islam. El Profeta les dijo: «Toma a quien quieras como hermoso». Ellos dijeron: «Tomamos a Alá y a Su Mensajero como dos uniones». {cite:ibn-hisham-saqqa 4/186}
 
-## La deuda de su padre
-Cuando el Profeta ordenó [[person/abu-sufyan-ibn-harb|a Abu Sufyan]] demoler [[place/taif|al-Lat]], Abu Mulayh pidió que una deuda que tenía su padre Urwa se pagara con la propiedad del ídolo. El Profeta dijo que sí, y Abu Sufyan la pagó. {cite:ibn-hisham-saqqa 4/187}
+## La religión de su padre
+Cuando el profeta ordenó [[person/abu-sufyan-ibn-harb|Abu Sufyan]] para demolición [[place/taif|Latt]] Abu Mawlayh pidió a su padre Urwah que saldara la deuda de su padre con la propiedad de la estatua. El Profeta dijo que sí, y Abu Sufyan la pagó. {cite:ibn-hisham-saqqa 4/187}
 
 ## Notas para investigadores
-- No aparece nada más sobre él en el texto de Ibn Ishaq que hayamos leído; esto necesita una segunda fuente.
+- No hay nada más al respecto en el texto de Ibn Ishaq que leamos; esto requiere una segunda fuente.

@@ -2,12 +2,8 @@
 id: person/al-baghdadi-abu-ishaq-ibrahim-ibn-jabir
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-baghdadi-abu-ishaq-ibrahim-ibn-jabir.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-baghdadi-abu-ishaq-ibrahim-ibn-jabir.md}
 ---
-## Présentation
-Abu Ishaq Ibrahim ibn Jabir al-Baghdadi, grand savant de l’école zahirite, rattachée à Dawud ibn Ali al-Isbahani. Il écrivit sur les divergences des juristes. L’encyclopédie situe sa naissance en 235 H et sa mort en 310 H (922 ap. J.-C.). {cite:mawsuat-a3lam-ulama-adaba p.613-614}
+## Résumé
+Abu Ishaq Ibrahim ibn Jabir al-Baghdadi fut un grand érudit de l'école de pensée Zahiri, attribuée à Dawud ibn Ali al-Ispahani. Il a écrit sur les différences entre juristes. L'encyclopédie mentionne sa naissance en 235 H et sa mort en 310 H (922 AD). {cite:mawsuat-a3lam-ulama-adaba p.613-614}

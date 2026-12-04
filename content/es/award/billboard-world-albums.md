@@ -2,15 +2,15 @@
 id: award/billboard-world-albums
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/award/billboard-world-albums.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/award/billboard-world-albums.md}
 ---
 
 ## Resumen
-Billboard World Albums es la lista de álbumes de música del mundo más vendidos en Estados Unidos de la revista estadounidense Billboard, citada en la tabla de listas del artículo sobre el álbum Egypt. {cite:wikipedia-egypt-youssou-ndour-en}
+Billboard World Albums es el ranking de los álbumes de música mundial más vendidos en Estados Unidos por la revista estadounidense Billboard, que figura en la tabla de listas del artículo dedicado al álbum Egypt. {cite:wikipedia-egypt-youssou-ndour-en}
 
 ## En el museo
-El museo registra la posición máxima de un álbum en esta lista, según lo indican sus fuentes: por ejemplo, el número 6 para [[work/egypt-youssou-ndour|Egypt]] del cantante senegalés [[person/youssou-ndour|Youssou N']] Dour en 2004, el álbum que luego ganó un Grammy. {cite:wikipedia-egypt-youssou-ndour-en}
+El museo registra la posición más alta de un álbum en este ranking, según informan sus fuentes: por ejemplo, 6º puesto para [[work/egypt-youssou-ndour|Egipto]] por la cantante senegalesa [[person/youssou-ndour|Youssou N'Dour]] en 2004, el álbum que más tarde ganó un Grammy. {cite:wikipedia-egypt-youssou-ndour-en}
 
 ## Referencias
-- La tabla de gráficos del artículo de Wikipedia en inglés sobre Egipto, cuya fila cita el historial de las listas de Billboard. {cite:wikipedia-egypt-youssou-ndour-en}
+- La tabla gráfica del artículo de la Wikipedia en inglés sobre Egipto, cuya línea cita la historia de la lista Billboard. {cite:wikipedia-egypt-youssou-ndour-en}

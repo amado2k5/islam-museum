@@ -2,18 +2,21 @@
 id: person/abu-yusuf-al-qadi
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/person/abu-yusuf-al-qadi.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-yusuf-al-qadi.md}
 ---
-## Visión general
-Abu Yusuf Ya'qub ibn Ibrahim al-Ansari, discípulo de Abu Hanifa y el mayor transmisor de su escuela. Ocupó el cargo de juez bajo al-Rashid. {cite:fihrist-ibn-al-nadim p.286-287}
+## Resumen
+Abu Yusuf Ya'qub ibn Ibrahim al-Ansari, compañero de Abu Hanifa y el mayor transmisor de su escuela. Ejerció el poder judicial para al-Rashid. {cite:fihrist-ibn-al-nadim p.286-287}
 
-## Sus libros
-Ibn al-Nadim cuenta entre sus libros: sobre la oración, la limosna, el ayuno, las porciones hereditarias, las ventas, los hudud, la representación, los legados, la caza, el sacrificio y la usurpación. Tiene también «Amali», transmitido por Bishr ibn al-Walid el juez. Entre otras obras menciona «el Libro de las diferencias entre las ciudades», «la Refutación de Malik ibn Anas», su carta sobre el kharaj a al-Rashid y el «Libro de las compilaciones» que escribió para Yahya ibn Khalid. {cite:fihrist-ibn-al-nadim p.286-287}
+## Libros
+Entre sus libros Ibn al-Nadim se cuentan como: Oración, Zakat, Ayuno, Obligaciones, Ventas, Hudud, Agencia para la Voluntad, Voluntades, Caza, Matanza y Usurpación. También escribió 'Amali', narrada por Bishr ibn al-Walid al-Qadi. Entre sus otras obras se encuentran el libro 'Ikhtilaf al-Amsar', el libro 'Refutación de Malik ibn Anas', su carta sobre la tributación a al-Rashid y el libro 'Al-Jawami' escrito por Yahya ibn Khalid. {cite:fihrist-ibn-al-nadim p.286-287}
 
 ## Su hijo
-Su hijo Abu Ishaq ocupó el cargo de juez en vida de su padre y murió después que él, en 192 H. {cite:fihrist-ibn-al-nadim p.286-287}
+Su hijo Abu Ishaq ejerció como juez durante la vida de su padre y murió después que él en 192 H. {cite:fihrist-ibn-al-nadim p.286-287}
 
-## Kitab al-Kharaj
+## El Libro de Kharaj
 
-Abu Yusuf escribió [[work/kitab-al-kharaj-abu-yusuf|Kitab al-Kharaj]] para el Comendador de los Creyentes [[person/harun-al-rashid|Harun al-Rashid]], quien le pidió un libro completo en el que basarse para recaudar el impuesto sobre la tierra, los diezmos, la limosna y la capitación, con el deseo de levantar la injusticia sobre sus súbditos; la portada de la edición Salafiyya lo llama «discípulo del imán Abu Hanifa» y sitúa su vida en 113-182 H. {cite:kitab-al-kharaj-salafiyya-1392 p.1} {cite:kitab-al-kharaj-salafiyya-1392 p.5} Abre el libro con una exhortación que recuerda al califa que Dios ha puesto a la comunidad a su cargo y lo insta a la justicia entre cercanos y lejanos y a evitar gobernar por capricho e ira. {cite:kitab-al-kharaj-salafiyya-1392 p.5} {cite:kitab-al-kharaj-salafiyya-1392 p.6}
+Abu Yusuf escribió «[[work/kitab-al-kharaj-abu-yusuf|El Libro de Kharaj]]» Para el Comandante de los Fieles [[person/harun-al-rashid|Harun al-Rashid]], quien le pidió que preparara un libro completo para que trabajara en la recaudación de impuestos, diezmos, limosnas e impuestos de viaje, con la intención de eliminar la injusticia de sus súbditos; la portada de la edición salafista lo describe como «el compañero del imán Abu Hanifa» y relata su vida entre 113 y 182 H. {cite:kitab-al-kharaj-salafiyya-1392 p.1} {cite:kitab-al-kharaj-salafiyya-1392 p.5} El libro comienza con un sermón dirigido al califa en el que le recuerda que Dios le ha confiado los asuntos de la nación, instándole a ser justo entre cerca y lejano, y a evitar gobernar por capricho y ira. {cite:kitab-al-kharaj-salafiyya-1392 p.5} {cite:kitab-al-kharaj-salafiyya-1392 p.6}
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta menciona que fue Abu Yusuf Ya'qub ibn Ibrahim al-Ansari al-Kufi, el jurista, juez mujtahid, un jurista hanafí de confianza en hadices, uno de los compañeros de Abu Hanifa y uno de los jeques de Muhammad ibn al-Hasan. {cite:islamenc 108/10412}.

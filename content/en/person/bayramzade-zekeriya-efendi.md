@@ -2,27 +2,28 @@
 id: person/bayramzade-zekeriya-efendi
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/bayramzade-zekeriya-efendi.md}
 ---
 
-# Bayramzade Zekeriya Efendi
+# Bairam Zakaria Effendi
 
-Bayramzade Zekeriya Efendi (1514–1593) was an Ottoman scholar and jurist who climbed the whole ladder of the learned hierarchy — medrese, kadiship and kazaskerlik — to the Shaykh al-Islamate, the empire's chief muftiate, in the last year of his life.
+Bayramzadeh Zakariya Effendi (1514–1593 AD) was an Ottoman scholar and jurist who rose through the ranks of the entire scholarly body — teaching, judiciary, and military judiciary — until he reached the Sheikh of Islam, the highest position of fatwa in the state, in the last year of his life.
 
-## Life and career
+## His Life and Career
 
-He was born at Ankara in 920/1514, the son of Bayram Efendi. He studied under Arapzade Abdülbaki Efendi and Malul Emir Efendi, spent time in Cairo in 950/1543, and then taught in the medreses of Bursa. In 973/1565 he won the post at Istanbul's Atik Ali Paşa medrese by examination, and in 977/1570 reached the Sahn-ı Seman, the summit of Ottoman teaching. The judicial career followed: kadi of Aleppo in 981/1573, of Bursa in 985/1577 and of Istanbul in 988/1581; kazasker of Anatolia in 989/1582; retirement in 991/1583 and the hajj in 994/1586; then kazasker of Rumelia in 997/1589, dismissal in 998/1590 and reappointment in 999/1591.
+He was born in Ankara in 920 AH / 1514 AD, his father was Bayram Efendi. He studied under Arabzadeh Abdul Baqi Efendi and Ma'loul Amir Efendi, and lived in Cairo for a period in 950 AH / 1543 AD, then taught in schools in Bursa. In 973 AH / 1565 AD, he passed the teaching exam at the Ali Pasha Ancient School in Istanbul, and in 977 AH / 1570 AD, he reached the peak of Ottoman teaching. Then came the judicial governorships: judge of Aleppo in 981 AH/1573 AD, Bursa in 985 AH/1577 AD, and Istanbul in 988 AH/1581 AD; then judge of Anatolian military in 989 AH/1582 AD; retired in 991 AH/1583 AD and performed Hajj in 994 AH/1586 AD; then judge of Askar al-Rumeli in 997 AH/1589 AD, was dismissed in 998 AH/1590 AD, and was reinstated in 999 AH/1591 AD.
 
-On 27–28 Rajab 1000 / 9–10 May 1592, aged seventy-eight, he succeeded Bostanzade Mehmed Efendi as Shaykh al-Islam. Fourteen months later, on 11 Shawwal 1001 / 11 July 1593, while waiting at the palace to be received by the sultan, he recounted a dream in which he had seen the Prophet — and died suddenly on the spot. The funeral prayer was held at Fatih Mosque, and he was buried beside the complex he had built near the Sultan Selim Mosque — a medrese, a dar al-hadith and a dar al-qurra completed in Muharram 1001 / October 1592; his son Yahya arranged the endowment deed in 1594. His elder son was Zekeriyazade Yahya Efendi, who would hold the Shaykh al-Islamate three times; the younger was Şeyhi Lutfullah.
+On 27–28 Rajab 1000 AH, corresponding to May 9–10, 1592 AD, at the age of seventy-eight, he succeeded Bustan Zadeh Muhammad Effendi as the sheikh of Islam. Fourteen months later, on 11 Shawwal 1001 AH, corresponding to July 11, 1593 AD, while he was in the palace awaiting his appearance before the sultan, he had a vision in which he saw the Prophet, and he died suddenly in his place. He was prayed over at Al-Fatih Mosque and buried next to the complex he built near Sultan Selim Mosque — a school, a house of hadith, and a house for reciters completed in Muharram 1001 AH / October 1592 CE — and his son Yahya arranged his endowment in 1594 CE. His eldest son was Zakaria Zada Yahya Effendi, who served as the sheikhs of Islam three times, and the youngest was Sheikh Lutfullah.
 
-## Works
+## His Works
 
-His surviving scholarly work is in the gloss form of his milieu: a Ḥāshiya on Ṣadr al-sharīʿa and a Ḥāshiya on the Sharḥ al-Miftāḥ, together with a Divan of poetry.
+Among his scholarly works are those of his contemporary style of marginal notes: "Marginalia on Sadr al-Shari'ah" and "Marginalia on Sharh al-Miftah," and he also wrote a poetry collection.
 
-## Faith
+## sect
 
-No text read for this record names a madhhab for Zekeriya Efendi personally, and his faith is recorded unknown. He headed the Shaykh al-Islamate, the chief mufti's office of a Hanafi establishment, and spent his career inside that institution — but office and milieu are not attestation, any more than they were for his son Yahya, whose record is unknown on the same ground.
+No text read on this card calls Zakaria Effendi his own doctrine, so his doctrine is recorded as "unknown." He led the Islamic sheikhdom, the higher Dar al-Ifta of the Hanafi institution, and spent his career within that institution — but position and environment are not testimony, as is the case with his son Yahya's registered card, which is unknown for the same reason.
 
-## Sources and method
+## Sources and Methodology
 
-This page rests on Mehmet İpşirli's entry in the TDV İslâm Ansiklopedisi (vol. 44, 2013, pp. 211–212), read in full and registered as a source for the card, and on the Turkish Wikipedia article, whose sole citation is that entry. Al-Salabi's al-Dawla al-Uthmaniyya is kept as an unread pointer from the earlier draft card. Ankara, his birthplace, has no place record in the museum yet, so no birthplace edge is written; the father–son edge is written once, on his son's card.
+This page is based on the entry by Mehmet Ibsirli in the "Encyclopedia of Islam" of the Turkish Religious Affairs Foundation (Vol. 44, 2013, pp. 211–212), which has been fully read and recorded as a source for the card, as well as on the Turkish Wikipedia article, whose sole reference is that entry. Al-Sallabi's book "The Ottoman State" preserves an illegible index from the previous primary card. For Ankara, his birthplace, there is not yet a location card in the museum, so no link to the place of birth was written; the father-son relationship was written once on his son's card.

@@ -1,11 +1,12 @@
 ---
 id: person/abu-al-khayr-al-ishbili
 lang: en
-source_lang: en
-translators: []
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/abu-al-khayr-al-ishbili.md}
 ---
-## Overview
-Abu l-Khayr al-Ishbili, surnamed al-Mushajjir, "the arboriculturist", was a native of Seville and the author of a book on agriculture. The unsigned Encyclopaedia of Islam (2nd ed.) entry says that neither his birth nor his death is known. He is quoted by Ibn al-'Awwam, who lived in the second half of the sixth/twelfth century, so he must belong to an earlier period, probably contemporary with the botanist-physicians of the fifth/eleventh century. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
+## Summary
+Abu al-Khair al-Ishbil, known as al-Mushajar (meaning the planting expert), was from Seville and author of a book on agriculture. The date of his birth or death is unknown, and Ibn al-Awwam, who lived in the second half of the sixth century AH / twelfth century AD, is quoted as belonging to an earlier era and may have been contemporary with plant physicians in the fifth century AH. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
 
-## The Kitab al-Filaha
-His Kitab al-Filaha survives in manuscripts in the Bibliotheque Nationale in Paris, the Zaytuna mosque in Tunis, and private libraries in North Africa. The article summarises its parts: general matters of planting (the months, the moon, the time trees take to bear fruit, damage from weather, animals, fire and water, and the care of olives, vines, figs and palms); plantations, including grafting, pruning and conserves; and animals of the yard, bees and wild animals. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
+## The Book of Agriculture
+His book 'Agriculture' remains in manuscripts in the National Library in Paris, the Zitouna Mosque in Tunisia, and private libraries in North Africa. The material summarizes its sections: planting in general (months, the effect of the moon, the duration of tree fruiting, pests such as weather, animals, fire, water, and care for olives, vineyards, figs, and palm trees), then plantings such as grafting, pruning, and breeding, then domesticated animals, bees, and wild animals. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}

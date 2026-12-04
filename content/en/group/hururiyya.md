@@ -2,15 +2,19 @@
 id: group/hururiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/hururiyya.md}
 ---
 ## Overview
-The first withdrawn camp of the Kharijites, named after Harura', a village of Kufa where they gathered. {cite:muruj-al-dhahab p.685}
+The first withdrawn camp of the Kharijites was named after Haru'ah, a village in Kufa where they gathered. {cite:muruj-al-dhahab p.685}
 
-## Gathering at Harura'
-Twelve thousand, from the reciters and others, broke away from Ali after the document of arbitration. They placed over them Shabib ibn Ri'i al-Tamimi, and over their prayers Abd Allah ibn al-Kawwa al-Yashkuri. {cite:muruj-al-dhahab p.685}
+## The gathering in Harura'
+Twelve thousand separated from Ali after the arbitration document, from the reciter and others. They placed Shibin bin Ra'i al-Tamimi over them, and above their prayers Abdullah bin al-Kuwa al-Yashquri. {cite:muruj-al-dhahab p.685}
 
-## Ali's debate
-Ali went out to them and debated with them, and they entered Kufa. As they called out to him while he was on the pulpit, "You were distressed by the trial and accepted the arbitration; there is no judgement but God's", he answered them, "I await God's judgement concerning you." {cite:muruj-al-dhahab p.685}
+## Debate on
+Ali went out to them and argued with them, so they entered Kufa. While they were calling out to him from the pulpit: "You are saddened by the trial and accepted arbitration; there is no judgment except God's judgment," he replied, "I await God's judgment upon you." {cite:muruj-al-dhahab p.685}
 
-See also [[group/khawarij|the Kharijites]].
+See also [[group/khawarij|Kharijites]].
+
+## In the Encyclopedia of Islamic Content
+The Haruri card is defined as a group of Kharijites who opposed Ali ibn Abi Talib and rebelled against him when he accepted arbitration between him and Muawiya. It is mentioned that they were named so because they met after his return from Siffin at a place near Kufa called Harura, and they were also called the people of Nahrawan because Ali fought them there, and the court was their slogan: 'There is no judgment except with Allah.' It is also mentioned that they were called Al-Wa'idiyah because they said that the perpetrator of a major sin would be immortalized in the Fire. {cite:islamenc 109/10468}. The card rules this group based on rulings issued from a critical Sunni Salafi perspective; it is attributed to the card and not adopted by the museum, and is not reported here. {cite:islamenc 109/10468}

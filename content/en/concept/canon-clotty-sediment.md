@@ -2,13 +2,14 @@
 id: concept/canon-clotty-sediment
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-clotty-sediment.md}
 ---
 ## Summary
-Ibn Sina says closely mixed clotted sediment shows weakness of the liver, less mixed shows a wound in the urinary passages, and separate clots come mostly from the bladder and penis; he defers detail to the section on bloody urine. {cite:canon-ibn-sina-print-v1 p.195}.
+Ibn Sina says that closely mixed clot deposits show liver weakness, less mixed deposits show wounds in the urinary tract, and that separate clots mostly come from the bladder and penis; he leaves the details to the section on deciduous urine. {cite:canon-ibn-sina-print-v1 p.195}.
 
 ## What it shows
-If closely mixed it shows weakness of the liver; if less so, a wound and break of continuity in the urinary passages; if separate, mostly the bladder and penis, to be treated fully in the section on bloody urine. {cite:canon-ibn-sina-print-v1 p.195}.
+If it is closely mixed, liver weakness appears; if less affected, there is a wound and a rupture in the continuity of the urinary tract; if it is separate, usually the bladder and penis, it must be treated entirely in the section on the bloody urine. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Red clots and bladder ailments
-When the urine holds red clots like leeches and the patient is splenic, his spleen has shrivelled. Not much blood comes out in bladder ailments, because its vessels are narrow, few and buried in its substance. {cite:canon-ibn-sina-print-v1 p.195}.
+## Red Clots and Bladder Diseases
+When urine retains red clots resembling leeches and the patient has a spleen, their spleen is wrinkled. Not much blood is produced in bladder diseases because blood vessels are narrow, few, and buried in their substances. {cite:canon-ibn-sina-print-v1 p.195}.

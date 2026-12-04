@@ -2,13 +2,14 @@
 id: concept/canon-signs-of-excess-of-phlegm
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/canon-signs-of-excess-of-phlegm.md}
 ---
 ## Summary
-Ibn Sina lists the signs of a dominant phlegm from colour, touch, saliva, urine, sleep, pulse and dreams {cite:canon-ibn-sina-print-v1 p.165}.
+Ibn Sina lists the dominant phlegm signs such as color, touch, saliva, urine, sleep, pulse, and dreams {cite:canon-ibn-sina-print-v1 p.165}.
 
-## The signs
-Excess whiteness of colour, puffiness, softness to the touch, coldness, much sticky saliva and little thirst unless the phlegm is salty, especially in old age, weak digestion, sour belching, white urine, much sleep and laziness, slackness of the nerves, dullness, and a soft pulse tending to slowness and irregular spacing {cite:canon-ibn-sina-print-v1 p.165}.
+## Tags
+Increased paleness, puffiness, softness to the touch, coldness, excessive stickiness, and little thirst unless the phlegm is salty, especially in old age, poor digestion, acid belching, white urine, excessive sleep and laziness, nerve sagging, lethargy, and a soft pulse tending to slow down and irregular spacing {cite:canon-ibn-sina-print-v1 p.165}.
 
-## Indications and dreams
-Age, habit, earlier regimen, trade and country also count, and dreams in which waters, rivers, snow, rain and cold with shivering are seen {cite:canon-ibn-sina-print-v1 p.165}.
+## Indicators and Dreams
+Age, habit, early order, trade, and homeland also have an impact, and dreams in which water, rivers, snow, rain, and cold appear with trembling {cite:canon-ibn-sina-print-v1 p.165}.

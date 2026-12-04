@@ -2,12 +2,13 @@
 id: event/dahir-battle
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/dahir-battle.md}
 ---
 ## Overview
-al-Baladhuri relates that [[person/muhammad-ibn-al-qasim|Muhammad ibn al-Qasim]] devised a way to cross the Mihran by a bridge he built, while Dahir was distracted from him. [[person/dahir|Dahir]] met him on an elephant with elephants around him, and they fought very fiercely. {cite:futuh-buldan-maarif-1407}
+Al-Baldhouri narrates that [[person/muhammad-ibn-al-qasim|Muhammad bin Al-Qasim]] He devised a way to cross Mehran across a bridge he built, while Daher was distracted from it. [[person/dahir|Daher]] They met him on an elephant surrounded by elephants, and fought fiercely. {cite:futuh-buldan-maarif-1407}
 
-## The death of Dahir
-Dahir dismounted and fought, and he was killed toward evening, and his companions were routed. In the report of al-Mada'ini, the one who killed him was a man of Banu Kilab. {cite:futuh-buldan-maarif-1407}
+## The Death of Daher
+Dhahir dismounted from his horse and fought, was killed near evening, and his companions were defeated. In the plaintiffs' report, the one who killed him was a man from Banu Kalb. {cite:futuh-buldan-maarif-1407}
 
-The place is [[place/mihran|the Mihran]]. The date of the battle is not given on the page, and it needs an additional source.
+The place is [[place/mihran|Al-Mahran]]. The date of the battle is not mentioned on the page and needs an additional source.

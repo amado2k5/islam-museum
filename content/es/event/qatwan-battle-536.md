@@ -2,19 +2,19 @@
 id: event/qatwan-battle-536
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/qatwan-battle-536.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/qatwan-battle-536.md}
 ---
 ## Visión general
-Esta fue una batalla entre el sultán Sanjar y el ejército de los Jita (los Qarakhánidas) el primer día de Safar del 536 H. Ibn Jaldún relata que Sanjar y los musulmanes fueron derrotados en ella, y que la matanza continuó entre ellos. {cite:tarikh-ibn-khaldun-ibar}
+Se trató de una batalla entre el sultán Sanjar y el ejército de los Khita (los Qarakhanidas) el primero de Safar 536 H. Ibn Khaldun relata que Sanjar y los musulmanes fueron derrotados en ella, y que la matanza continuó entre ellos. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Antecedentes
-Ibn Jaldún afirma que Kuchlug, rey de los Jita, gobernaba Transoxiana. Mahmud Jan ibn Arslan Jan se quejó ante él de los Qarakhánidas y solicitó la ayuda del sultán Sanjar. Sanjar marchó y cruzó el río en Dhu al-Qa’da del 535 H, y envió una carta a su rey, instándolo a convertirse al Islam y amenazándolo. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun dice que Kuchlug, rey de los Khita, gobernó Transoxiana. Mahmud Khan ibn Arslan Khan se quejó ante él contra los Qarakhanidas y pidió ayuda al sultán Sanjar. Sanjar marchó y cruzó el río en Dhu al-Qa'da en el 535 H, y escribió a su rey, llamándolo al Islam y amenazándole. {cite:tarikh-ibn-khaldun-ibar}
 
 ## La batalla y sus resultados
-Los Qarakhánidas se enfrentaron a él el primer día de Safar del 536 H. Sanjar y los musulmanes fueron derrotados, y el señor de Sistan, el emir Qamaj, y la esposa del sultán, hija de Arslan Jan, fueron tomados prisioneros. {cite:tarikh-ibn-khaldun-ibar}
+Los Qarakhanidas se enfrentaron a él el primero de Safar del año 536 H. Sanjar y los musulmanes fueron derrotados, y el señor de Sistán, el amir Qamaj, y la esposa del sultán, hija de Arslan Khan, fueron capturados. {cite:tarikh-ibn-khaldun-ibar}
 
-Ibn Jaldún afirma que no había habido una batalla mayor que esta en la historia del Islam, ni una con tantas bajas. Añade que el poder más allá del río quedó establecido entre los Jita y los turcos, y que el estado musulmán Janíd llegó a su fin. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun dice que no hubo batalla en el Islam mayor que esta, ni una con más muertes. Añade que el poder más allá del río se estableció entre los Khita y los turcos, y que el estado musulmán de los Khanides llegó a su fin. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Nota
-Este informe proviene de una única fuente y requiere una fuente adicional.
+Este informe procede de una única fuente y necesita una fuente adicional.

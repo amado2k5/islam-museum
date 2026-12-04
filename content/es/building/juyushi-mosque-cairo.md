@@ -2,14 +2,14 @@
 id: building/juyushi-mosque-cairo
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/juyushi-mosque-cairo.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/building/juyushi-mosque-cairo.md}
 ---
 ## Visión general
-La mezquita Juyushi de El Cairo, llamada también al-Rasd (el observatorio), se alzaba junto a la casa de al-Antaki. Al-Afdal la comenzó y no la terminó; se completó cuando fue destinada al observatorio {cite:khitat-maqrizi-1998 p.400}.
+La mezquita Juwaishi en El Cairo, también conocida como el Ras (Observatorio), estaba situada junto a la Casa Al-Antaki. Al-Afdal inició la mezquita pero no la terminó; se completó cuando fue nombrado miembro del observatorio {cite:khitat-maqrizi-1998 p.400}.
 
-## El gran anillo
-Un gran anillo que había estado en la mezquita de Fil fue trasladado aquí. Se trajeron sus largos mástiles, el anillo fue izado hasta el tejado y colocado sobre dos columnas de mármol {cite:khitat-maqrizi-1998 p.400}.
+## El Gran Anillo
+Un gran anillo que estaba situado en la Mezquita del Elefante fue trasladado aquí. Se insertaron sus largos mástiles, el anillo se elevó hasta el techo y se colocó sobre dos columnas de mármol {cite:khitat-maqrizi-1998 p.400}.
 
-## El traslado del observatorio
-Se construyó un segundo anillo, de ladrillo rojo, bajo la mezquita. Cuando estuvo terminado, al-Afdal fue asesinado, y el dinero del sultán gastado en salarios y suministros no sumó más que unos ciento sesenta dinares. Más tarde al-Ma'mun al-Bata'ihi ordenó trasladar el observatorio a Bab al-Nasr, en El Cairo {cite:khitat-maqrizi-1998 p.401}.
+## Observatorio Transporte
+Se construyó un segundo anillo de ladrillo rojo bajo la mezquita. Cuando la mezquita estuvo terminada, Al-Afdal fue asesinado y el dinero del sultán gastado en salarios y suministros ascendió a sólo unos ciento sesenta dinares. Más tarde, Al-Ma'mun Al-Bataihi ordenó trasladar el observatorio a Bab al-Nasr en El Cairo {cite:khitat-maqrizi-1998 p.401}.

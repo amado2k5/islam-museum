@@ -2,14 +2,15 @@
 id: concept/arnab-bahri
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/arnab-bahri.md}
 ---
 
 ## Nature and selection
-A reddish shell-bearing animal, with parts inside that resemble tooth leaves {cite:canon-ibn-sina-print-v1 p.377}. The book lists it as the marine rabbit (arnab bahri), separate from the wild rabbit (arnab barri) that appears earlier under the letter alif {cite:canon-ibn-sina-print-v1 p.377}.
+An animal with a reddish shell, containing internal parts resembling tooth leaves {cite:canon-ibn-sina-print-v1 p.377}. The book mentions him as a sea rabbit (Rabbit Bahri), separate from the wild rabbit (Rabbit Barry) that previously appeared under the letter Alif {cite:canon-ibn-sina-print-v1 p.377}.
 
 ## Temperament and actions
-The book gives no temperament for it in this entry; its blood is said to be hot {cite:canon-ibn-sina-print-v1 p.378}.
+The book does not give any character to it in this class; it is said that his blood is hot {cite:canon-ibn-sina-print-v1 p.378}.
 
 ## Uses by organ
-Beauty: its blood is hot and clears freckles and vitiligo; its head, burnt, makes hair grow in alopecia, especially with bear and snake fat; and when it is poulticed whole, it removes hair {cite:canon-ibn-sina-print-v1 p.378}. Eyes: it clears the sight as a poultice and as a kohl {cite:canon-ibn-sina-print-v1 p.378}. Poisons: it is counted among the poisonous drugs and kills by ulcerating the lung {cite:canon-ibn-sina-print-v1 p.378}.
+Camel: His blood is hot and removes freckles and vitiligo; his burnt head causes hair to grow in alopecia, especially with bear and snake oil; and when fully covered, it removes hair {cite:canon-ibn-sina-print-v1 p.378}. Eyes: Cleanses vision as a compress and as a saffron {cite:canon-ibn-sina-print-v1 p.378}. Poisons: Considered toxic drugs and killed through lung ulcers {cite:canon-ibn-sina-print-v1 p.378}.

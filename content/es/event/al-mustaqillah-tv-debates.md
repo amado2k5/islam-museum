@@ -2,17 +2,17 @@
 id: event/al-mustaqillah-tv-debates
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/al-mustaqillah-tv-debates.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/al-mustaqillah-tv-debates.md}
 ---
 ## Resumen
-Los debates en Londres, a principios de la década de 2000, en el canal al-Mustaqillah: al-Ar’ur y al-Khamis contra al-Qazwini y al-Milani, transmitidos por televisión satelital. {cite:youtube-sunni-jewish-debate}
+Los debates del canal al-Mustaqillah en el Londres de principios de los 2000: al-Ar'your y al-Khamis contra al-Qazwini y al-Milani en la televisión por satélite. {cite:youtube-sunni-jewish-debate}
 
 ## Impacto
-La primera plataforma de debate público, moderada, entre suníes y chiíes; sus fragmentos siguen siendo la referencia para el desacuerdo que se transmitió.
+La primera disputa suní-chií moderada por una plataforma de gran audiencia; sus fragmentos siguen siendo la referencia al desacuerdo emitido.
 
-## El intercambio: lo que cada parte dijo
-- **Los debatientes suníes (al-Ar’ur, al-Khamis y sus colegas)**: argumentaron que el imanato es una rama de la fe, no una raíz; que los textos de Ghadir tienen mérito, pero no constituyen una designación; y defendieron la rectitud de los Compañeros como regla fundamental de transmisión, dando prioridad a los textos Sahih sobre cualquier parcialidad.
-- **Los debatientes chiíes (al-Qazwini, al-Milani y sus colegas)**: se basaron en la designación de Ali y la Ahl al-Bayt, así como en los problemas registrados en Saqifa y en la historia, exigiendo un texto equivalente que designe a Abu Bakr.
-- **El intercambio (tal como se transmitió)**: se desarrolló en torno a tres ejes: la designación, la rectitud de los Compañeros y la transmisión, y la postura suní hacia el corpus chií; el presentador mantuvo el formato de debate episódico; el programa no declaró ningún veredicto, dejando el juicio a la audiencia.
-- **El valor**: los registros del episodio constituyen la referencia para los debates televisados en árabe; cada parte presentó el método de su escuela de pensamiento en el programa. {cite:youtube-sunni-jewish-debate}
+## El intercambio — lo que dijo cada parte
+- **Los debatientes suníes (al-Ar'your, al-Khamis y sus colegas)**: argumentaron que el imamato es una rama de la fe, no una raíz; que los textos Ghadir tienen mérito, no designación; y defendieron la rectitud de los Compañeros como regla fundamental de transmisión, situando los textos Sahih por delante del partidismo.
+- **Los debatientes chiíes (al-Qazwini, al-Milani y sus colegas)**: basados en la designación de Ali y el Ahl al-Bayt, y en los problemas registrados de la Saqifa y la historia, exigiendo un texto de designación equivalente para Abu Bakr.
+- **El intercambio (tal como se emitió)**: se desarrollaba en tres ejes — designación, rectitud y transmisión de Compañero, y la postura suní hacia el corpus chií — el presentador mantuvo el formato de debate episódico; el programa no dictó veredicto, dejando el juicio a los espectadores.
+- **El valor**: los registros de los episodios son la referencia para la disputa televisada en árabe — cada parte presentó en antena el método de su escuela. {cite:youtube-sunni-jewish-debate}

@@ -2,33 +2,37 @@
 id: person/khaled-al-bakar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/khaled-al-bakar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/khaled-al-bakar.md}
 ---
 ## Resumen
-Khaled al-Bakar es un jeque y autor afincado en Canadá que tomó ijazas en el Corán, hadices, fiqh y sirah de eruditos de Trípoli, Líbano, luego emigró a Canadá y se dedicó a tiempo completo a predicar y enseñar en la mezquita al-I'tissam en Laval, Quebec. {cite:muslim500-khaled-al-bakar}
+Khaled Al-Bakkar es un jeque y escritor residente en Canadá. Obtuvo títulos en Corán, Hadiz, jurisprudencia y biografía de los eruditos de Trípoli en Líbano. Posteriormente emigró a Canadá, donde se dedicó a predicar y enseñar, enseñando en la mezquita Al-I'tisam en la ciudad de Laval, Quebec. {cite:muslim500-khaled-al-bakar}
 
 ## Formación académica
-Su perfil Muslim 500 recoge ijazas en el Corán, hadices, fiqh y la biografía del Profeta de destacados eruditos en Trípoli —una ciudad consolidada desde hace tiempo en la enseñanza religiosa suní— antes de que él emigrara a Canadá y hiciera de la predicación y la enseñanza su vocación a tiempo completo. {cite:muslim500-khaled-al-bakar}
+Su expediente en el Libro de los Quinientos Musulmanes afirma que obtuvo licencias en el Corán, Hadiz, jurisprudencia y la biografía del Profeta de destacados jeques en Trípoli, Líbano, una ciudad reconocida por su educación religiosa suní, antes de emigrar a Canadá, donde hizo de la predicación y la enseñanza su profesión completa. {cite:muslim500-khaled-al-bakar}
 
-## Ijaza y cadena
-Los ijazas que tomó en Trípoli significan la entrada en la cadena tradicional de transmisión: estudió recitación, hadices, fiqh y sirah con los jeques de la ciudad hasta que éste le autorizaron a transmitir y enseñar — el capital erudito que llevó del Líbano a Canadá. {cite:muslim500-khaled-al-bakar}
+## Permiso y certificado
+Las licencias que obtuvo en Trípoli significaron que entró en la cadena tradicional del isnad: estudió bajo los jeques de la ciudad en lectura, hadices, jurisprudencia y biografía hasta que se le permitió narrar y enseñar, que fue su capital erudita que llevó del Líbano a Canadá. {cite:muslim500-khaled-al-bakar}
 
-## Docencia en Laval
-Actualmente enseña en la mezquita al-I'tissam en Laval, y sus lecciones se centran en tres campos: la biografía del Profeta, el tafsir y los nombres divinos. Su objetivo declarado según el perfil es guiar a las generaciones hacia una práctica religiosa equilibrada y moderada en el contexto occidental. {cite:muslim500-khaled-al-bakar}
+## Educación en Laval
+Hoy enseña en la mezquita Al-I'tisam en la ciudad de Laval, centrando sus lecciones en tres campos: la biografía profética, la exégesis y los Nombres de Dios. Según su perfil, su discurso tiene como objetivo guiar a las generaciones hacia una práctica religiosa equilibrada y moderada en el contexto occidental. {cite:muslim500-khaled-al-bakar}
 
 ## Moderación en Occidente
-Su perfil describe su objetivo como una «práctica religiosa equilibrada y moderada en el contexto occidental»: una fórmula que une la herencia levantina a las necesidades de una congregación que vive en una sociedad secular — lecciones de sirah, tafsir y los nombres divinos, y un discurso que guía a los jóvenes a mantener su fe en la vida cotidiana. {cite:muslim500-khaled-al-bakar}
+Su expediente describe su enfoque como orientado a una «práctica religiosa equilibrada y moderada en el contexto occidental», una fórmula que combina la herencia levantina con las necesidades de una comunidad que vive en una sociedad laica: lecciones de biografía, interpretación, nombres y un discurso que guía a los jóvenes a adherirse a la religión en la vida cotidiana. {cite:muslim500-khaled-al-bakar}
 
-## Obras
-Es conocido principalmente por una aclamada serie de cuatro volúmenes sobre la vida del Profeta, junto con lecciones grabadas y sermones en mezquitas al servicio de la creciente congregación de habla árabe de Quebec. {cite:muslim500-khaled-al-bakar}
+## Publicaciones
+Se hizo famoso por escribir una serie de cuatro volúmenes sobre la biografía del Profeta, que su expediente describe como una de sus obras más destacadas, junto con sus lecciones grabadas y sermones en mezquitas que sirven a una creciente comunidad árabe en Quebec. {cite:muslim500-khaled-al-bakar}
 
 ## Legado
-Su camino sigue el patrón del predicador emigrante: formación clásica en una ciudad levantina llevada a una congregación expatriada en Occidente, donde las lecciones de la mezquita y los volúmenes de sirah se convierten en la referencia de la comunidad. El Muslim 500 lo sitúa entre los predicadores y guías espirituales en Canadá. {cite:muslim500-khaled-al-bakar}
-## Trípoli, una ciudad de aprendizaje
-Trípoli en Líbano está entre las antiguas capitales de la enseñanza religiosa suní, situándose al lado de al-Azhar en la formación de eruditos y muftis para el Oriente Árabe y la diáspora, y fue allí donde al-Bakar recibió sus ijazas en el Corán, hadices, fiqh y sirah de sus jeques conocidos. {cite:muslim500-khaled-al-bakar}
+Lee su camino al estilo del predicador migrante: una formación tradicional en una ciudad levantina, luego trasladado a un grupo de expatriados en Occidente, donde las lecciones y obras biográficas de la mezquita se convierten en la referencia para la comunidad. Es clasificado por los quinientos musulmanes como los "predicadores y guías espirituales" de Canadá. {cite:muslim500-khaled-al-bakar}
+## Trípoli, la Capital de la Ciencia
+Trípoli, Líbano, es una de las ciudades más antiguas en la educación suní de la Sharía. Está junto a la Escuela Al-Azhar, donde se gradúan eruditos y muftis del Oriente Árabe y de la diáspora. Allí, Al-Bakkar recibió sus ijazahs en el Corán, Hadiz, jurisprudencia y biografía de sus conocidos jeques. {cite:muslim500-khaled-al-bakar}
 
-## Una congregación árabe en Quebec
-Quebec acoge una gran y creciente comunidad árabe musulmana centrada en Laval y Montreal, a la que al-Bakar sirve en la mezquita al-I'tissam como maestro y predicador; sus lecciones semanales de sirah, tafsir y los nombres divinos se han convertido en una referencia para las familias de la congregación en un momento en que generaciones se mueven entre identidad y lengua. {cite:muslim500-khaled-al-bakar}
-## Un archivo de predicador
-Más allá de la serie de cuatro volúmenes de sirah, sus lecciones grabadas y sermones de los viernes circulan en línea, ampliando el alcance de la enseñanza de al-I'tissam más allá de Laval a los musulmanes de habla árabe de todo Canadá y la diáspora, de modo que las lecciones de una sola mezquita se conviertan en un currículo portátil. {cite:muslim500-khaled-al-bakar}
+## Comunidad árabe en Quebec
+Una gran comunidad árabe y musulmana está creciendo en la provincia de Quebec, con sede en Laval y Montreal. Al-Bakkar sirve a la mezquita Al-I'tisam como maestro y predicador, haciendo de sus lecciones de biografía, interpretación y nombres de Dios una referencia semanal para las familias comunitarias en un momento en que generaciones migran entre identidad y lengua. {cite:muslim500-khaled-al-bakar}
+## Biografía como proyecto
+Al-Bakkar sitúa la biografía profética en el centro de su proyecto educativo: se especializó en ella desde sus estudios en Trípoli, escribió una serie de cuatro volúmenes, convirtiéndola en el eje central de sus lecciones en la mezquita, considerando —en su discurso— la puerta fundamental para entender el Islam en Occidente. {cite:muslim500-khaled-al-bakar}
+## Predicador de la mezquita
+Junto a su escritura, su trabajo diario sigue siendo el sermón y la lección de mezquitas de los viernes en Laval: un sermón semanal en árabe dirigido a una comunidad cuyas generaciones migran entre dos idiomas, y lecciones sobre biografía, interpretación y nombres que su expediente describe como una guía hacia la moderación en la práctica religiosa en el contexto occidental. {cite:muslim500-khaled-al-bakar}
+## entre dos países
+Su historial se sitúa entre dos ciudades: Trípoli, que le concedió formación y licencia, y Laval, que le concedió el púlpito y el público. Representa el estilo del erudito itinerante que lleva su cadena de este a oeste y se instala como maestro en una mezquita de una comunidad expatriada. {cite:muslim500-khaled-al-bakar}

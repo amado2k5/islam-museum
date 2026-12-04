@@ -2,8 +2,8 @@
 id: person/amina-wadud
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/amina-wadud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/amina-wadud.md}
 ---
 ## Resumen
 Amina Wadud (nacida Mary Teasley, 25 de septiembre de 1952) es una teóloga musulmana estadounidense y estudiosa de estudios islámicos, nacida en Bethesda, Maryland. {cite:wikipedia-amina-wadud-en} {cite:wikidata-amina-wadud}

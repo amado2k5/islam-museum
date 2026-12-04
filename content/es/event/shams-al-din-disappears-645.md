@@ -2,11 +2,11 @@
 id: event/shams-al-din-disappears-645
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/shams-al-din-disappears-645.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/shams-al-din-disappears-645.md}
 ---
 ## Resumen
-Una noche de 645/1247, Shams al-Din de Tabriz desapareció en Konya para siempre. {cite:britannica-rumi}
+Una noche de 645/1247, Shams al-Din desapareció para siempre de Tabriz en Konya. {cite:britannica-rumi}
 
-## Lo que se estableció más tarde
-La investigación del siglo XX estableció que Shams fue, en efecto, asesinado, no sin el conocimiento de los hijos de Rumi, que lo enterraron apresuradamente cerca de un pozo que aún existe en Konya. Esta experiencia de amor, anhelo y pérdida convirtió a Jalal al-Din en poeta: compuso ghazales y cuartetas y firmó la mayoría de sus poemas líricos con el nombre de Shams en lugar del suyo, por lo que la colección llegó a conocerse como el Divan-e Shams. {cite:britannica-rumi}
+## Lo que demostramos al final
+Investigaciones realizadas en el siglo XX confirmaron que Shams fue efectivamente asesinado—no sin el conocimiento de los hijos de Rumi, que corrieron a enterrarlo junto a un pozo aún en pie en Konya. Esta experiencia de amor, deseo y pérdida convirtió a Jalaluddin en poeta: compuso ghazales y cuartetos y escribió la mayoría de sus poemas líricos bajo el nombre de Shams en lugar del suyo, dando a conocer la colección como el Diwan de Shams. {cite:britannica-rumi}

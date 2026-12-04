@@ -2,8 +2,8 @@
 id: person/ibn-hajib-al-numan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/ibn-hajib-al-numan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-hajib-al-numan.md}
 ---
 ## Resumen
 Ali ibn Abdulaziz ibn Ibrahim ibn Bayan Abu al-Hasan; Nació en el año 340 de la Hégira, primero en el año 386 de la Hijria en Shawwal, y luego como al-Qadir Billah durante cuarenta años escribiendo a dos califas. Su padre había servido al servicio de Abu Umar al-Mahalla; era un orador. {cite:muntazam-ibn-al-jawzi j.8 p.393-394}

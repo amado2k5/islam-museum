@@ -2,31 +2,27 @@
 id: person/abdulla-qodiriy
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdulla-qodiriy.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdulla-qodiriy.md}
 ---
 
-# Abdulla Qodiriy
+# Abdullah Qadri
 
-Abdulla Qodiriy (10 avril 1894 – 4 octobre 1938) était un dramaturge, poète, écrivain et traducteur littéraire ouzbek de Tachkent, l'un des écrivains ouzbeks les plus influents du XXe siècle, qui introduisit le réalisme dans la littérature ouzbèke par ses romans historiques {cite:wikipedia-qodiriy-en}.
+Abdullah Qadri (10 avril 1894 – 4 octobre 1938) était un dramaturge, poète, écrivain littéraire et traducteur ouzbek originaire de Tachkent. Il fut l'un des écrivains ouzbek les plus influents du XXe siècle, introduisant le réalisme dans la littérature ouzbèke à travers ses romans historiques {cite:wikipedia-qodiriy-en}.
 
-## Vie
+## Sa vie
 
-Qodiriy naquit à Tachkent le 10 avril 1894, fils de Qodirbobo, alors âgé de 74 ans ; après de petits emplois, un marchand l'engagea comme copiste de livres, et il se tourna vers l'écriture au milieu des années 1910 {cite:wikipedia-qodiriy-en}. L'article russe indique qu'il étudia d'abord dans une école musulmane en 1904–1906, puis dans une école russo-indigène {cite:wikipedia-qodiriy-ru}. Il écrivit sous plusieurs pseudonymes, dont le plus célèbre est Julqunboy, et ses premières œuvres furent influencées par le mouvement jadid {cite:wikipedia-qodiriy-en}. Il fut brièvement arrêté en 1926 à cause de son article « Yigʻindi gaplar », protégé ensuite par le dirigeant du parti ouzbek Akmal Ikramov, puis de nouveau exposé par l'arrestation d'Ikramov en 1937 {cite:wikipedia-qodiriy-en}.
+Qadiri est né à Tachkent le 10 avril 1894, fils de Qadir Baba, qui avait soixante-quatorze ans au moment de sa naissance ; après un emploi modeste, il engagea un marchand de copies de livres, et il se tourna donc vers l'écriture au milieu des années 2000 {cite:wikipedia-qodiriy-en}. L'article russe mentionne qu'il a d'abord étudié dans une école musulmane en 1904–1906, puis dans une école locale russe-locale {cite:wikipedia-qodiriy-ru}. Il écrivit sous plusieurs pseudonymes, le plus célèbre étant « Gulqunboy », et ses premières œuvres furent influencées par le Nouveau Mouvement {cite:wikipedia-qodiriy-en}. Il fut brièvement arrêté en 1926 à cause de son article « Yegende Gabblar », alors protégé par le chef du parti ouzbek Akmal Ikramov, et fut de nouveau démasqué lors de l'arrestation d'Ikramov en 1937 {cite:wikipedia-qodiriy-en}.
 
-## Œuvre et mort
+## Ses œuvres et sa mort
 
-Ses romans historiques Oʻtgan kunlar (Les Jours révolus, 1922) — le premier roman de grande ampleur d'un auteur ouzbek — et Mehrobdan chayon (Le Scorpion du mihrab, 1929) firent sa réputation, aux côtés de nouvelles satiriques et de pièces de théâtre {cite:wikipedia-qodiriy-en}. Arrêté de nouveau le 31 décembre 1937 comme ennemi du peuple, il fut exécuté à Tachkent le 4 octobre 1938 ; l'article ouzbek précise qu'il fut exécuté en même temps que des collègues partageant ses idées, dont Choʻlpon et Abdurauf Fitrat {cite:wikipedia-qodiriy-en} {cite:wikipedia-qodiriy-uz}.
+Ses deux romans historiques, « Les Jours passés » (1922) — le premier roman complet d'un écrivain ouzbek — et « Le Scorpion de la chaire » (1929), lui valurent une renommée, aux côtés d'histoires satiriques et de pièces de théâtre {cite:wikipedia-qodiriy-en}. Il fut de nouveau arrêté le 31 décembre 1937 en tant qu'ennemi du peuple, et exécuté à Tachkent le 4 octobre 1938 ; l'article ouzbek mentionne qu'il fut exécuté avec ses collègues partageant les mêmes idées, dont Gulbin et Abdul Rauf Fitrat {cite:wikipedia-qodiriy-en} {cite:wikipedia-qodiriy-uz}.
 
 ## Foi
 
-Aucune source lue ne nomme d'école ni de confrérie pour Qodiriy : l'infobox ouzbèke indique l'islam de manière générale, les infobox anglaise et russe ne comportent pas de champ religion, et Wikidata n'enregistre aucune valeur de religion {cite:wikipedia-qodiriy-uz} {cite:wikidata-qodiriy}. Sa scolarité dans une école musulmane relève de la formation, et l'influence jadid sur ses premières œuvres d'un descripteur de mouvement. Le segment de sa foi est donc consigné comme inconnu selon la règle des deux sources.
+Aucune source lisible ne mentionne une école ou une méthode de Qadri : la boîte d'information ouzbèke mentionne l'islam en général, les cases anglais et russe ne contiennent pas de section religieuse, et Wikidata n'a aucune valeur religieuse {cite:wikipedia-qodiriy-uz} {cite:wikidata-qodiriy}. Il l'apprit à l'école musulmane Takween, et ses premiers travaux furent influencés par la nouvelle description du mouvement. Ainsi, son credo fut considéré comme inconnu selon le principe des sources sources.
 
 ## Sources
 
-- Les entités sources définies citées ci-dessus, consignées dans `data/source/`.
-- Les révisions de cet article doivent être datées et nommer la source qui a modifié chaque fait.
+- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
+- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.

@@ -2,8 +2,8 @@
 id: person/mubarak-ahmad-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mubarak-ahmad-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mubarak-ahmad-khan.md}
 ---
 ## Resumen
 Mubarak Ahmad Khan es un científico bangladesí que trabaja en los usos comerciales y posibilidades del yute, considerado por la base de datos de investigación Scopus como el científico líder en el estudio del yute a nivel mundial. Trabajó en la Comisión de Energía Atómica de Bangladesh desde 1984, ascendiendo hasta su director general (2015–2017), y desde 2017 es asesor científico de la Bangladesh Jute Mills Corporation. Entre sus inventos figuran la bolsa Sonali, una bolsa biodegradable de yute-celulosa ofrecida como alternativa a las bolsas de polietileno, y el jutin, una lámina corrugada reforzada con yute, así como un apósito avanzado para heridas, y cascos y azulejos hechos de yute. Recibió el Premio a la Independencia, el máximo galardón civil de Bangladesh, en 2024. {cite:wikipedia-mubarak-ahmad-khan-en} {cite:wikidata-mubarak-ahmad-khan}

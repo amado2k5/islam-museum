@@ -2,8 +2,8 @@
 id: person/sulayman-bal
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sulayman-bal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sulayman-bal.md}
 ---
 ## Resumen
 Thierno Sulayman Bal (c. 1720–1775/1776) fue un erudito Torodbe de Futa Toro, en el valle del Senegal, que lideró la revolución que puso fin al reino Denyanke y fundó el imamado islámico de Futa Toro — y luego se negó a ser su imán. En Senegal se le recuerda como un guerrero-erudito que luchó contra la esclavitud y la casta, y por la acusación que dejó a su pueblo sobre cómo debe rendir cuentas a un imán. {cite:wikipedia-sulayman-bal-en} {cite:wikipedia-sulayman-bal-fr}

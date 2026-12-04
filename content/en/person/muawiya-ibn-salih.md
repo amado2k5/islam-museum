@@ -2,10 +2,11 @@
 id: person/muawiya-ibn-salih
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/muawiya-ibn-salih.md}
 ---
 ## Overview
-Mu'awiya ibn Salih ibn Mu'awiya ibn Yasar al-Ash'ari, Abu 'Ubaydallah of Damascus, was among the hadith memorisers of Syria who travelled in pursuit of reports. His grandfather Mu'awiya ibn 'Ubaydallah was the vizier of al-Mahdi famed for long prayer and daily alms. Mu'awiya ibn Salih died in Damascus in 263 AH, past seventy years of age. {cite:siyar-alam-nubala-ideas-house p.3893}
+Muawiyah ibn Salih ibn Muawiyah ibn Yasar al-Ashari, Abu Ubayd Allah from Damascus, was among the hadith memorizers in Syria who traveled in search of narrations. His grandfather, Muawiyah ibn Ubaydallah, was the minister of the Mahdi, known for his long prayers and daily alms. Muawiyah ibn Salih died in Damascus in the year 263 AH, at over seventy years old. {cite:siyar-alam-nubala-ideas-house p.3893}
 
-## Transmission
-He learnt from Abu Mushir al-Ghassani, Khalid ibn Mukhallad, Abu 'Abd al-Rahman al-Muqri', 'Ubaydallah ibn Musa, Abu al-Walid al-Tayalisi and others; al-Nasa'i, Abu Hatim, Abu Zur'a al-Dimashqi and Abu 'Awana narrated from him, and al-Nasa'i said "there is no harm in him". {cite:siyar-alam-nubala-ideas-house p.3893}
+## Transportation
+He learned from Abu Mushir al-Ghassani, Khalid ibn Mukhlad, Abu Abd al-Rahman al-Maqri, Ubayd Allah ibn Musa, Abu al-Walid al-Tayalisi, and others; al-Nasa'i, Abu Hatim, Abu Zurah al-Dimashqi, and Abu Awan narrated from him. Al-Nasa'i said: "There is no harm in it." {cite:siyar-alam-nubala-ideas-house p.3893}

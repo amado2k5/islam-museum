@@ -2,14 +2,15 @@
 id: person/ibn-abi-bakkar-al-zubayr-abu-ubayd-allah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ibn-abi-bakkar-al-zubayr-abu-ubayd-allah.md}
 ---
 
 ## Overview
-Abu Ubayd Allah al-Zubayr ibn Abi Bakr, known as Bakkar, from [[place/medina|Medina]]. He was born there in 172 AH (788 CE), took knowledge from his father and from a number of teachers, and died in 256 AH (870 CE). {cite:mawsuat-a3lam-ulama-adaba p.703-704}
+Abu Ubayd Allah al-Zubayr ibn Abi Bakr, known as Bakr, from [[place/medina|City]]. He was born there in 172 AH (788 AD), learned knowledge from his father and several teachers, and died in 256 AH (870 AD). {cite:mawsuat-a3lam-ulama-adaba p.703-704}
 
 ## Lineage
-The book gives his full lineage: al-Zubayr ibn Abi Bakr ibn Abdallah ibn Mus'ab ibn Thabit ibn Abdallah ibn al-Zubayr. His kunya is Abu Ubayd Allah and his title is Bakkar. {cite:mawsuat-a3lam-ulama-adaba p.703}
+The book mentions his full lineage: Al-Zubayr ibn Abi Bakr ibn Abdullah ibn Mus'ab ibn Thabit ibn Abdullah ibn Al-Zubayr. His cosmology was Abu Ubayd Allah and his title was Bakr. {cite:mawsuat-a3lam-ulama-adaba p.703}
 
-## Standing
-The data classify him as a historian and a scholar of the Sunni community, and place him in the early Abbasid period. His birth and death dates come from a single source, so they need an additional source.
+## The situation
+Data classifies him as a historian and scholar in the Sunni community, placing him in the early Abbasid period. His birth and death dates are taken from a single source, so an additional source is needed.

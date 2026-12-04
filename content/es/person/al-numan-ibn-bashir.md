@@ -2,11 +2,11 @@
 id: person/al-numan-ibn-bashir
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-numan-ibn-bashir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-numan-ibn-bashir.md}
 ---
 ## Visión general
-[[person/al-numan-ibn-bashir|Al-Nu'man ibn Bashir al-Ansari]], de los Khazraj, el primer hijo nacido de los Ansar tras la Hégira según una versión, y él y sus padres fueron compañeros. Relató del Profeta, gobernó Homs y luego Kufa en tiempos de Mu'awiya, y murió tras la batalla de Marj Rahit en el año 64 H. {cite:usd-al-ghaba p.1193-1194}
+[[person/al-numan-ibn-bashir|Al-Nu'man ibn Bashir al-Ansari]], del Khazraj, el primer hijo nacido de los Ansar tras la Hégira según un relato, y él y sus padres fueron Compañeros. Relata según el Profeta, gobernó Homs y luego Kufa en tiempos de Mu'awiya, y murió tras la batalla de Marj Rahit en el año 64 H. {cite:usd-al-ghaba p.1193-1194}
 
 ## Linaje y nacimiento
 Era al-Nu'man ibn Bashir ibn Tha'laba ibn Sa'd ibn Khallas al-Ansari al-Khazraji, y su kunya era Abu Abd Allah. Su madre era Amra, hija de Rawaha, hermana de Abd Allah ibn Rawaha. {cite:usd-al-ghaba p.1193}

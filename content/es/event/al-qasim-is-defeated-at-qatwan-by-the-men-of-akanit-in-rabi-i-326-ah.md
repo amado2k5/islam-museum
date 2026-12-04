@@ -1,13 +1,13 @@
 ---
-id: "event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah"
+id: event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/al-qasim-is-defeated-at-qatwan-by-the-men-of-akanit-in-rabi-i-326-ah.md}
 ---
 
 ## Visión general
-Tiene lugar una batalla en el este de Hamdan, cerca de Akanit, en un sitio llamado Qatwan. La gente de Akanit acampa frente a al-Qasim ibn Ahmad, sus hombres son puestos en fuga y muchos mueren, y él regresa a Warwar.
+Tuvo lugar una batalla en el este de Hamdan, cerca de Akant, en un lugar llamado Qatwan. El pueblo akanith acampó contra al-Qasim ibn Ahmad, y sus hombres derrotaron y mataron a muchos, lo que le llevó a regresar a la guerra.
 
 ## Detalle
-El libro dice que tuvo lugar una batalla en el este de Hamdan, cerca de Akanit, en un sitio llamado Qatwan. La gente de Akanit acampó frente a al-Qasim ibn Ahmad, sus hombres fueron puestos en fuga, muchos de ellos murieron, y él regresó a Warwar y permaneció allí. Esto ocurrió en Rabi I de 326 H. El libro no da una cifra de muertos más allá de decir que fueron muchos.
+El libro dice que tuvo lugar una batalla al este de Hamdan, cerca de Akant, en un lugar llamado Qatwan. El pueblo akkanita acampó contra al-Qasim ibn Ahmad, derrotó a sus hombres, mató a muchos de ellos, así que regresaron a la guerra y se quedaron allí. Esto fue en Rabi' al-Awwal 326 H. El libro no menciona el número de bajas salvo el número.

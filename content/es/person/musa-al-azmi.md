@@ -2,8 +2,8 @@
 id: person/musa-al-azmi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/musa-al-azmi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/musa-al-azmi.md}
 ---
 ## Resumen
 Musa ibn Rashid al-Azmi es un investigador kuwaití en la biografía profética (Seerah), conocido por su libro "Al-Lu'lu' al-Maknun fi Sirat al-Nabi al-Ma'mun", publicado por Dar al-Sumay'i en Riad en su primera edición en 2013. {cite:makkahnewspaper-musa-al-azmi}
@@ -23,8 +23,8 @@ El periódico Makkah cita el libro en un artículo sobre las tumbas de Khadija y
 ## Posiciones y críticas
 Esta sección expone lo que informan las fuentes; no es un veredicto del museo.
 
-La introducción de Saaid a sus tuits recoge el respaldo de Othman al-Khamees a su libro; un respaldo es un testimonio de la obra, no una atribución de una escuela a su autor, y aquí no se ha construido ninguna atribución ni relación sobre ello. {cite:saaid-musa-al-azmi} No se encontró ninguna cobertura crítica independiente sobre él en las fuentes consultadas, y el museo registra únicamente lo que las fuentes registradas establecen. {cite:makkahnewspaper-musa-al-azmi}
+La introducción de Saaid a sus tuits recoge el respaldo de Othman al-Khamees a su libro; un respaldo es un testimonio de la obra, no una atribución de una escuela a su autor, y aquí no se ha construido ninguna atribución ni relación al respecto. {cite:saaid-musa-al-azmi} No se encontró ninguna cobertura crítica independiente sobre él en las fuentes consultadas, y el museo registra únicamente lo que las fuentes registradas establecen. {cite:makkahnewspaper-musa-al-azmi}
 
 ## Referencias
 - La página de Saaid que recopila sus tuits de Seerah (leído íntegro, 25 de octubre de 2026) y el artículo del periódico Makkah citando su libro (consultado el 25 de octubre de 2026).
-- Las fuentes están definidas en `data/source/`.
+- Las fuentes se definen en `data/source/`.

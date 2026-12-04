@@ -2,8 +2,8 @@
 id: person/muhammad-ajmal-raza-qadri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muhammad-ajmal-raza-qadri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-ajmal-raza-qadri.md}
 ---
 ## Resumen
 Muhammad Ajmal Raza Qadri, conocido como Peer Ajmal Raza Qadri, es un predicador paquistaní residente en Gujranwala, Punjab. Es el khateeb de Jama Masjid Rahmaniya Rizvia, fundador de Tehreek-e-Islahe Muashra (el Movimiento para la Reforma de la Sociedad) y presentador de "Rah-e-Aamaal" en ARY Qtv. No tiene artículo en Wikipedia ni fuente disponible que indique su fecha de nacimiento, por lo que el museo recopila este registro en su canal oficial y en una biografía publicada difundida, tomada como son. {cite:youtube-muhammad-ajmal-raza-qadri} {cite:clipzag-ajmal-raza-qadri-bio}

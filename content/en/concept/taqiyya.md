@@ -2,19 +2,33 @@
 id: concept/taqiyya
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/taqiyya.md}
 ---
-## Overview
-Ahmad Amin, in *Duha al-Islam*, presents dissimulation (*taqiyya*) as a complementary part of the Shi'i teachings, to which they enjoined one another, and which for them is the secret system in their affairs. {cite:duha-islam p.876}
+## Summary
+Ahmed Amin presents in "The Dawn of Islam Taqiyya" a complementary part to the teachings of the Shiites they adhered to, which for them is the secret system in their affairs. {cite:duha-islam p.876}
 
-## As Ahmad Amin describes it
-If an imam wished to rise against the caliph, he would devise a system and measures and inform his companions, who would conceal it and show obedience until the plans were complete. If they sensed harm from an unbeliever or a Sunni, they would manage it and show agreement. Al-Kulayni relates from Abu Abd Allah: "Nine tenths of religion lie in dissimulation, and there is no religion for one who has no dissimulation." {cite:duha-islam p.877}
+## As described by Ahmed Amin
+If the Imam wants to rebel against the caliph, he sets a system and measures and informs his companions, so they conceal him and show obedience until the plans are completed. And if they sense harm from a disbeliever or a Sunni, they should remedy him and show approval. Al-Kulayni narrated from Abu Abdullah: "Nine-tenths of the religion is in taqiyya, and there is no religion for one who has no taqiyya." {cite:duha-islam p.877}
 
-They interpreted the acts of the imams by it: they counted Ali's silence toward Abu Bakr, Umar, and Uthman as dissimulation, and the reconciliation of al-Hasan with Mu'awiya as dissimulation. It became a cause of loading speech with hidden meanings and an inner sense understood only by the elect. The Kharijites, on the other side, held that dissimulation is not permitted at all. {cite:duha-islam p.878}
+They interpreted the actions of the Imams as taqiyya, considering Ali's silence over Abu Bakr, Umar, and Uthman as taqiyya, and the reconciliation of al-Hasan Muawiya as taqiyya. It was a reason for the words to carry hidden and hidden meanings that he understood in his own way. In contrast, the Kharijites said: taqiyya is not permissible under any circumstances. {cite:duha-islam p.878}
 
-## Points of view
-**The people of the Sunna:** for them dissimulation is a licence of necessity to preserve the self, not a permanent secret system. They confine it to outward courtesy in the face of a fearful harm, and they reject making it a pillar of religion. {cite:duha-islam p.877}
+## Perspectives
+**Ahl al-Sunnah:** Taqiyya is a necessary license for preserving life, not a permanent secret system. They limit it to tolerance in cases of dangerous harm and reject making it a pillar of religion. {cite:duha-islam p.877}
 
-**The academic view (Ahmad Amin):** dissimulation was employed as a secret system for the call and the revolt, and their history was built upon it: a hidden imam sends missionaries to the cities who take the oath of allegiance and ask for secrecy until the revolt ripens. {cite:duha-islam p.877}
+**Academic Opinion (Ahmed Amin):** Taqiyya employed a secret system for calling and revolution, and their history was built upon it: a hidden imam who sends preachers in the provinces who take allegiance and demand secrecy until the revolution matures. {cite:duha-islam p.877}
 
-**The Twelver Imamiyya:** dissimulation is part of our religion and the religion of our fathers, and it is a complementary part of the teachings. In *al-Kafi*, the previous saying is related from Abu Abd Allah. {cite:duha-islam p.877}
+**Imami Shi'a:** Taqiyya is part of our religion and the religion of our forefathers, and it is a complementary part of the teachings. And in Al-Kafi from Abu Abdullah, the previous phrase is mentioned. {cite:duha-islam p.877}
+
+## From Al-Sallabi's book: The Shi'a's Presentation of Taqiyya and Its Critique (Asma al-Matalib, Part Two)
+The author presents four rulings around which taqiyya revolves among the Shia: that a person appears contrary to what is hidden, that it is with opponents, who are all Muslims, that it is in what the opponents of religion reveal, and that it is when there is fear for religion, life, or wealth. {cite:sallabi-ali-vol2 p. 358}
+
+The author quotes the narrations of Al-Kafi and Al-Mahasin: "Taqiyya is from my religion and the religion of my ancestors, and there is no faith for one who has no Taqiyya," "Taqiyya applies in everything except wine and wiping over leather socks," and "There is not one among us who does not adhere to taqiyya." It is mentioned that the author believes that the Shiites considered taqiyya to be nine-tenths of the religion. {cite:sallabi-ali-vol2 p. 358} {cite:sallabi-ali-vol2 p. 359}
+
+The author presents the reasons for this exaggeration among the Shi'a as follows: that the Imamate of the three caliphs is invalid according to them, that Ali pledged allegiance to them and led prayers behind them, so they considered his silence as taqiyya, as well as the concession of al-Hasan and the occultation of the imams; and that the imams transmitted contradictory statements from them, so the contradiction is interpreted as taqiyya, as in the narration of Al-Kafi from Mansur ibn Hazim that the imams respond to people regarding increases and decreases. {cite:sallabi-ali-vol2 p. 359} {cite:sallabi-ali-vol2 p. 360}
+
+The author mentions that Al-Tusi brought reports about wiping over the feet, the prohibition of temporary marriage, and the inheritance of women according to taqiyya, because these issues are agreed upon by the general public. The author of Al-Hada'iq said he knew only a little of the religious rulings to mix the reports of taqiyya. {cite:sallabi-ali-vol2 p. 360} {cite:sallabi-ali-vol2 p. 361} {cite:sallabi-ali-vol2 p. 362}
+
+The author presents the concept of Ahl al-Sunnah: taqiyya is a concession in cases of necessity that is only with disbelievers. He cites the verse from Al-Imran, the interpretations of Al-Tabari, and Ibn Kathir, and believes that taqiyya is with Muslims who oppose them, and that the Shiites made it a continuous obligation until the Mahdi emerges. {cite:sallabi-ali-vol2 p. 362} {cite:sallabi-ali-vol2 p. 363}
+
+What the author presents here is a presentation of the Shiite stance as described and a critique of it, and does not include a judgment from the museum on either side.

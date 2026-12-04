@@ -2,12 +2,8 @@
 id: person/al-bukhari-iftikhar-al-din-tahir
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-bukhari-iftikhar-al-din-tahir.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-bukhari-iftikhar-al-din-tahir.md}
 ---
-## Présentation
-Tahir ibn Ahmad ibn Abd al-Rashid al-Bukhari, portant le titre d’Iftikhar al-Din, juriste hanafite de Boukhara. Il naquit probablement dans le village voisin de Maymurgh. Il mourut en 582 H (1186 ap. J.-C.). {cite:mawsuat-a3lam-ulama-adaba}
+## Résumé
+Tahir ibn Ahmad ibn Abd al-Rashid al-Bukhari, surnommé Iftikhar al-Din, était un juriste hanafite originaire de Boukhara. On pense qu'il est né dans le village voisin de Maymargh. Il mourut en 582 H (1186 AD). {cite:mawsuat-a3lam-ulama-adaba}

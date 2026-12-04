@@ -2,8 +2,8 @@
 id: person/hassan-ii-of-morocco
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hassan-ii-of-morocco.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hassan-ii-of-morocco.md}
 ---
 ## Resumen
 Hassan II fue rey de Marruecos desde 1961 hasta su muerte en 1999. Nació el 9 de julio de 1929 en Rabat, hijo mayor de Mohamed V, recibió una educación que combinaba la enseñanza islámica tradicional con estudios modernos en el Real Colegio de Rabat y cursó estudios de Derecho en la Universidad de Burdeos. Acompañó a su padre durante su exilio y participó en las negociaciones que culminaron con la independencia de Marruecos en 1956; como príncipe heredero fue nombrado comandante en jefe de las Fuerzas Armadas Reales. {cite:wikipedia-hassan-ii-of-morocco-en}

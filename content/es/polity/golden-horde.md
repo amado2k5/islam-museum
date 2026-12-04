@@ -2,8 +2,8 @@
 id: polity/golden-horde
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/polity/golden-horde.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/polity/golden-horde.md}
 ---
 ## Visión general
 El estado de los hijos de Jochi (Batu Khan), hijo de Genghis Khan, en la estepa de Qipchaq, desde Filaq hasta Bulghar; es la Horda Dorada. Fue fundada por [[person/jochi-ibn-genghis|Jochi]], según Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}

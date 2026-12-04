@@ -2,23 +2,30 @@
 id: person/al-mughira-ibn-shuba
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-mughira-ibn-shuba.md}
 ---
 
 ## Summary
-A Thaqafi Companion famed for cunning; he struck al-Lat's door with the iron mallet on the day of its demolition in year 9 AH, after terrifying al-Ta'if's people with his feigned fall {cite:mubarakpuri-raheeq p. 449}.
+A Thaqafi companion known for his cunning knocked on the gate of Al-Lat in Al-Karzan on the day it was demolished in the year 9 AH after terrifying the people of Taif with its claimed fall. {cite:mubarakpuri-raheeq ص449}.
 
-## His account
-In the mission to demolish al-Lat, al-Mughira ibn Shu'ba took the mallet and told his companions: "by God I will make you laugh at Thaqif" {cite:mubarakpuri-raheeq p. 449}. He struck with the mallet, then fell and rolled; al-Ta'if's people shuddered and cried: God keep al-Mughira far — the goddess has slain him! He sprang up saying: God confound you — she is naught but a lowly heap of stones and clay {cite:mubarakpuri-raheeq p. 449}. Then he struck the door and broke it, climbed her highest wall with the men, and al-Lat was demolished and razed to the ground until her foundation was dug up and her jewellery and covering brought out {cite:mubarakpuri-raheeq p. 449}.
+## Experience
+Al-Mughira ibn Shu'ba began to demolish Al-Lat, took Al-Karzan, and said to his companions: By God, I will make you laugh at Thaqif {cite:mubarakpuri-raheeq ص449}. He struck the crane, then fell running. The people of Taif trembled and said: May Allah keep the Mughira away, I killed him. He jumped up and said: May Allah disgrace you; it is nothing but stones and dust {cite:mubarakpuri-raheeq ص449}. Then he knocked on the door and broke it and raised its wall and raised the men so it destroyed the Lat and leveled it to the ground until its foundation was dug and its ornaments and clothing were taken out {cite:mubarakpuri-raheeq ص449}.
 
 ## For young visitors
-A clever man who pretended to fall to show al-Ta'if's people that an idol neither harms nor helps — then broke its door, and the building was torn down.
+A clever man pretended to fall to show the people of Taif that the idol neither harmed nor benefited, then broke its door and demolished the house.
+
+## In the Novels of Consultation on Ali (from the Book of Al-Sallabi)
+Accounts attribute to al-Mughira ibn Shu'bah that he advised Ali to approve Muawiyah, Ibn Amir, and Uthman's governors to pledge allegiance, then dismissed them in one account. According to Abu Mikhnaf, he was appointed governor of Basra and Kufa by Talha and al-Zubayr. {cite:sallabi-ali-vol1 p. 352}{cite:sallabi-ali-vol1 p. 353}. The author attributes these narratives to their weakness and believes they portray him as flattering and deceitful during a difficult time, which does not align with his ethics and political biography {cite:sallabi-ali-vol1 p. 354}. see [[event/ibn-abbas-advice-on-keeping-mu-awiya|Advice Novels]].
 
 ## For Sprouts
-Al-Mughira ibn Shu'ba was a Thaqafi Companion known for his cleverness. On the mission to bring down al-Lat in 9 AH he pretended to fall, to show the people of Ta'if the idol could neither harm nor help, then broke its gate with the iron club until the house was razed.
+Al-Mughira ibn Shu'bah was a Thaqafi companion known for his cunning. In the destruction of Al-Lat in the year 9 AH, he pretended to fall to show the people of Taif that the idol neither harmed nor benefited, then he broke its door with a karzan, demolished the house, and leveled it to the ground.
 
 ## For Explorers
-Al-Mughira ibn Shu'ba was a Thaqafi Companion famed for his wits. On the mission to demolish al-Lat in 9 AH he took the iron club and told his companions he would make them laugh at Thaqif: he struck, then fell running, and the people of Ta'if trembled saying the goddess had struck him — so he sprang up and said she is only stones and clay, then broke the gate, climbed the wall with the men, and al-Lat was leveled to the ground, its foundations dug up and its ornaments removed. Accounts also attribute to him — al-Sallabi rejects them as weak — advising Ali to confirm Mu'awiya and Uthman's governors.
+Al-Mughira ibn Shu'bah was a Thaqafi companion known for his cunning. He led the destruction of Al-Lat in the year 9 AH, took the caravan, and said to his companions, "I will make you laugh at Thaqif." He struck, then fell running, causing the people of Taif to tremble and say he had been struck by the wind. He jumped and said, "It is only a pile of stones and rubble." Then he knocked on the door, broke it, and raised the top of the wall and raised the men, so Al-Lat was demolished and leveled to the ground until its foundation was dug and its jewelry removed. There are narrations attributed to him—which Al-Salabi refutes due to their weakness—that he advised Ali to approve Muawiyah and Uthman's agents, then to dismiss them.
 
 ## For Scholars
-Al-Mughira ibn Shu'ba al-Thaqafi was a Companion famed for his wits. On the 9 AH mission to demolish al-Lat he took the club, promised to make his companions laugh at Thaqif, struck, then fell running so that the people of Ta'if trembled and said 'the goddess got him' — and he sprang up saying she is only stones and clay, broke the gate, climbed the wall with the men, and al-Lat was leveled until its foundations were dug and its ornaments and cloth removed. The counsel accounts attribute to him advising Ali to confirm Mu'awiya, Ibn Amir and Uthman's governors for their pledge then to remove them — Abu Mikhnaf's account adding his giving Talha and al-Zubayr Basra and Kufa — al-Sallabi rejects these as weak, reading them as painting him a flatterer in a hard hour, which his character and political record belie.
+Al-Mughira ibn Shu'bah al-Thaqafi was a companion known for his cunning. During the demolition of al-Lat in 9 AH, al-Karzan was taken and promised to make his companions laugh from Thaqif. He was beaten and then fell running, causing the people of Ta'if to tremble and say, 'The Lord killed him.' He jumped and said, 'It is just a stone and rubble.' Then he broke the door, climbed the top of the wall, and raised the men, demolished al-Lat and leveled it to the ground until its foundation was dug and its jewelry and clothing removed. In the narrations of consultation against Ali, it is attributed to him that he advised Muawiyah, Ibn Amir, and Uthman's workers to pledge allegiance and then dismissed them. Abu Mikhnaf's narration attributes the appointment of Talha and al-Zubayr in Basra and Kufa — al-Sallabi rejected these accounts due to their weakness, believing they portray him as flattering and deceitful during difficult times in ways that did not align with his morals and conduct.
+
+## In the Encyclopedia of Islamic Content
+Al-Al-Mughira ibn Shu'bah ibn Abi Amir al-Thaqafi is known as a companion among the great companions, known for courage and cunning. It states that he embraced Islam in the year of the Trench and witnessed the battles thereafter and the pledge of Ridwan. He was called Mughira al-Ra'i and described as a shrewd man, and that he died during the caliphate of Muawiyah {cite:islamenc 108/10270}.

@@ -2,14 +2,15 @@
 id: event/umar-prayer-at-the-sunrise
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 High), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/umar-prayer-at-the-sunrise.md}
 ---
 
 ## The story
-Malik relates from Ibn Umar that Umar ibn al-Khattab used to say: "do not seek your prayer at sunrise or sunset, for the shaytan's horns rise with the sunrise and set with the sunset," and he would beat people for praying then {cite:muwatta-maruf-1997} [[passage/muwatta-1-589|Muwatta 589]].
+Malik narrates from Ibn Umar that Umar ibn Al-Khattab used to say: "Do not seek your prayer at sunrise or sunset, because the horns of Satan rise with sunrise and set at sunset," and he used to strike people because they pray at that time {cite:muwatta-maruf-1997} [[passage/muwatta-1-589|Moata 589]].
 
-## The meaning
-In Umar's saying the prohibited prayer-times are tied to the shaytan's horn; at sunrise and sunset the sun is where the shaytan holds sway, which is why prayer was forbidden in those hours {cite:muwatta-maruf-1997}. The Muwatta cites parallels of this prohibition in the chapters of prayer-times {cite:muwatta-maruf-1997}.
+## Meaning
+According to Umar, the forbidden prayer times are linked to the horn of Satan; at sunrise and sunset, the sun is the place where Satan rules, and for this reason, prayer was forbidden during those hours {cite:muwatta-maruf-1997}. Moata cites similar encounters with this ban during prayer times {cite:muwatta-maruf-1997}.
 
 ## Notes
-This is among the reports of the Companions' dealings with the shaytan in the Muwatta; this browser shows it in the devils section {cite:muwatta-maruf-1997}.
+This is among the reports about the Companions' dealings with Satan in mutual support; this browser displays it in the section on devils {cite:muwatta-maruf-1997}.

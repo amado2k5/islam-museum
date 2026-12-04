@@ -2,8 +2,8 @@
 id: person/wahb-ibn-masarra
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/wahb-ibn-masarra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/wahb-ibn-masarra.md}
 ---
 ## Resumen
 Wahb ibn Masarra, Abu al-Hazm, fue un jurista Maliki de al-Ándalus, llamado así en honor a Wadi al-Hijara, una localidad de la zona. Fue jurista, transmisor de hadices, hafiz y experto en los hombres que transmitían hadices. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6457}

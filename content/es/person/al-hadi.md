@@ -2,64 +2,64 @@
 id: person/al-hadi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-hadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-hadi.md}
 ---
 
 ## Resumen
-Musa al-Hadi ibn Muhammad al-Mahdi ibn Abi Ja'far al-Mansur, el cuarto califa abasí; su madre fue al-Khayzuran. Nació en al-Rayy en 147 H, fue aclamado califa tras su padre en 169 H, reinó un año y algunos meses, y murió en Rabi' al-Akhar en 170 H {cite:tarikh-khulafa-minhaj-1434 p.442} {cite:tarikh-khulafa-minhaj-1434 p.451}.
+Musa al-Hadi ibn Muhammad al-Mahdi ibn Abi Ja'far al-Mansur, el cuarto califa abasí, su madre fue al-Khayzan; nació en Rayy en 147 H y fue jurado lealtad al califato tras su padre en 169 H. Permaneció allí durante un año y meses y murió en Rabi' al-Thani en el año 170 H {cite:tarikh-khulafa-minhaj-1434 p.442} {cite:tarikh-khulafa-minhaj-1434 p.451}.
 
-## Su califato
-Al-Mahdi lo proclamó heredero en 159 H, seguido por Harun al-Rashid; cuando al-Mahdi murió en 169 H, al-Hadi fue aclamado bajo la designación de su padre, y al-Khatib señala que nadie había ostentado el califato a su edad antes de {cite:tarikh-khulafa-minhaj-1434 p.442} {cite:tarikh-khulafa-minhaj-1434 p.451}. Al-Suyuti relata que su padre le encargó la misión de perseguir la zanadiqa, cosa que hizo con energía, y que fue el primero en tener hombres que caminaban ante él con espadas desenvainadas, lanzas y arcos tensados, una pompa que sus funcionarios imitaban para que las armas se multiplicaran en su tiempo {cite:tarikh-khulafa-minhaj-1434 p.451}.
+## Su califato y noticias
+Al-Mahdi juró lealtad a él como príncipe heredero en 159 H, y después de él a Harun al-Rashid. Cuando al-Mahdi murió en 169 H, su padre le juró lealtad. Al-Khatib dijo que nadie antes que él había ostentado el califato en su época {cite:tarikh-khulafa-minhaj-1434 p.442} {cite:tarikh-khulafa-minhaj-1434 p.451}. Al-Suyuti menciona que su padre le aconsejó matar a los herejes, por lo que tomó en serio su causa y mató a muchos de ellos. Fue el primero en tener hombres que caminaban ante él con delicadas espadas, columnas y arcos afilados, así que sus obreros le siguieron y las armas se generalizaron en su época {cite:tarikh-khulafa-minhaj-1434 p.451}.
 
-## Su muerte
-Murió en Rabi' al-Akhar en el año 170 H, y los relatos sobre la causa difieren: una caída desde un banco con un compañero de copas en la que le entró un tallo de junco; un absceso interno; o envenenamiento por parte de su madre al-Khayzuran cuando decidió adelantar a su hijo a su hermano al-Rashid {cite:tarikh-khulafa-minhaj-1434 p.451-452}. Dejó siete hijos {cite:tarikh-khulafa-minhaj-1434 p.452}.
+## Mátalo
+Murió en Rabi' al-Thani en el año 170 H, y hay desacuerdo sobre la causa de su muerte: se dice que cayó de un acantilado con un compañero suyo, y una caña salió de su salida, provocándoles la muerte. También se dice que sufrió una úlcera en la cavidad. También se dice que su madre le puso el nombre Al-Khayzan cuando decidió ceder a su hijo antes que a su hermano Al-Rashid {cite:tarikh-khulafa-minhaj-1434 p.451-452}. Dejó siete hijos {cite:tarikh-khulafa-minhaj-1434 p.452}.
 
 ## Para los visitantes jóvenes
-Al-Hadi fue el cuarto califa abasí; gobernó aproximadamente un año, 169-170 H, y fue sucedido por su hermano Harun al-Rashid.
+Al-Hadi, el cuarto califa abasí, gobernó durante aproximadamente un año entre 169 y 170 H, y fue sucedido por su hermano Harun al-Rashid.
 
-## Notas de investigación
-- Las causas de muerte coinciden con el propio relato de al-Suyuti y aquí se indican como se han transmitido, sin adjudicación.
+## Notas para investigadores
+- Las causas de muerte son contradictorias según el propio Al-Suyuti, quien las citó sin lugar a dudas en sus relatos; hicimos lo mismo aquí.
 
-## Sus funcionarios en el Jalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] cierra su relato de este reinado nombrando a sus gobernadores y titulares de cargos. Aquí se indican en su orden; las líneas que el editor restauró de autores posteriores están marcadas como tales. {cite:tarikh-khalifa-umari-1985 p. 446–447}
+## Su labor para Khalifa bin Khayyat
+él estampa [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] Noticias de esta época sobre la denominación de trabajadores y titulares de cargos. Los citó aquí en su orden, junto con las líneas que el editor corrigió de fuentes posteriores para aclararlas. {cite:tarikh-khalifa-umari-1985 p. 446–447}
 
 - **La Meca:** Ubayd Allah ibn Qutham ibn al-Abbas ibn Ubayd Allah ibn al-Abbas (hasta que Musa murió) {cite:tarikh-khalifa-umari-1985 p. 446}
-- **Yemen:** Ibrahim ibn Salm ibn Qutayba {cite:tarikh-khalifa-umari-1985 p. 446}
-- **Basora:** [[person/rawh-ibn-hatim|Rawh ibn Hatim]] (destituido por Musa); luego [[person/muhammad-ibn-sulayman-al-abbasi|Muhammad ibn Sulayman ibn Ali]] (hasta que murió Musa) {cite:tarikh-khalifa-umari-1985 p. 446}
-- **Kufa:** Musa ibn Isa (confirmado) {cite:tarikh-khalifa-umari-1985 p. 446}
-- **Khurasan:** Abu al-Abbas al-Tusi (confirmado) {cite:tarikh-khalifa-umari-1985 p. 446}
-- **Sijistan:** Tamim ibn Sa'd (destituido por Musa); luego Kathir ibn Salm {cite:tarikh-khalifa-umari-1985 p. 446}
-- **Sind:** al-Layth, su mawla (ordenado a bajar); luego Muhammad ibn al-Layth (el lugarteniente de su padre) {cite:tarikh-khalifa-umari-1985 p. 446}
-- **Jazira:** Abu Hurayra, un hombre de Jorasán (un hombre de Jorasán); luego Ibrahim ibn Salih {cite:tarikh-khalifa-umari-1985 p. 446}
-- **Ifriqiya:** [[person/yazid-ibn-hatim|Yazid ibn Hatim]] (confirmado) {cite:tarikh-khalifa-umari-1985 p. 446}
-- **Juez de Basora:** Umar ibn Uthman (confirmado; destituido por Muhammad ibn Sulayman); luego Mu'adh ibn Mu'adh {cite:tarikh-khalifa-umari-1985 p. 447}
-- **Juez de Kufa:** [[person/sharik-ibn-abdallah|Sharik]] (destituido por Musa); luego al-Qasim ibn Ma'n {cite:tarikh-khalifa-umari-1985 p. 447}
-- **Juez de Medina:** Sa'id ibn Abd al-Rahman al-Jumahi {cite:tarikh-khalifa-umari-1985 p. 447}
-- **Policía:** [[person/abdallah-ibn-malik-al-khuzai|Abd Allah ibn Malik al-Khuza'i]] {cite:tarikh-khalifa-umari-1985 p. 447}
-- **Cancillería y diwan:** Umar ibn Bazi' {cite:tarikh-khalifa-umari-1985 p. 447}
-- **Sello:** [[person/ali-ibn-yaqtin|Ali ibn Yaqtin]] {cite:tarikh-khalifa-umari-1985 p. 447}
-- **Guardia, almacenes y tesoros:** [[person/ali-ibn-isa-ibn-mahan|Ali ibn Isa ibn Mahan]] {cite:tarikh-khalifa-umari-1985 p. 447}
-- **Chambelán:** [[person/fadl-ibn-al-rabi|al-Fadl ibn al-Rabi']] {cite:tarikh-khalifa-umari-1985 p. 447}
-- **Visir:** Ibrahim ibn Dhakwan al-Harrani (encargado de todos sus asuntos) {cite:tarikh-khalifa-umari-1985 p. 447}
+- **Yemen:** Ibrahim bin Salm bin Qutaybah {cite:tarikh-khalifa-umari-1985 p. 446}
+- **Basora:** [[person/rawh-ibn-hatim|Rouh bin Hatim]] (Moisés fue destituido), entonces [[person/muhammad-ibn-sulayman-al-abbasi|Mohammed bin Suleiman bin Ali]] (Hasta que murió) {cite:tarikh-khalifa-umari-1985 p. 446}
+- **Kufa:** Musa ibn Isa (reconocido) {cite:tarikh-khalifa-umari-1985 p. 446}
+- **Jorasán:** Abu al-Abbas al-Tusi (Iqra) {cite:tarikh-khalifa-umari-1985 p. 446}
+- **Sijistan:** Tamim ibn Sa'd (destituido por Musa), luego Kathir ibn Salm {cite:tarikh-khalifa-umari-1985 p. 446}
+- **Fuente:** Al-Layth fue su esclavo liberado (se le ordenó descender), luego Muhammad ibn Al-Layth (su padre lo nombró sucesor) {cite:tarikh-khalifa-umari-1985 p. 446}
+- **Al-Jazirah:** Abu Huraira (un hombre de Jorasán), luego Ibrahim ibn Salih {cite:tarikh-khalifa-umari-1985 p. 446}
+- **África:** [[person/yazid-ibn-hatim|Yazid bin Hatim]] (Aprobado) {cite:tarikh-khalifa-umari-1985 p. 446}
+- **Judicial de Basora:** Umar ibn Uthman (a quien Muhammad ibn Sulayman aprobó), luego Muadh ibn Mu'adh {cite:tarikh-khalifa-umari-1985 p. 447}
+- **Distrito de Kufa:** [[person/sharik-ibn-abdallah|Socio]] (Musa fue destituido), luego Al-Qasim ibn Ma'an {cite:tarikh-khalifa-umari-1985 p. 447}
+- **Distrito de Medina:** Saeed bin Abdulrahman Al-Jumahi {cite:tarikh-khalifa-umari-1985 p. 447}
+- **Condición:** [[person/abdallah-ibn-malik-al-khuzai|Abdullah bin Malik Al-Khuza'i]] {cite:tarikh-khalifa-umari-1985 p. 447}
+- **Cartas y Diwan:** Umar ibn Bazi' {cite:tarikh-khalifa-umari-1985 p. 447}
+- **Ring:** [[person/ali-ibn-yaqtin|Ali bin Yaqteen]] {cite:tarikh-khalifa-umari-1985 p. 447}
+- **Guardias, cajas fuertes y casas del tesoro:** [[person/ali-ibn-isa-ibn-mahan|Ali bin Isa bin Mahan]] {cite:tarikh-khalifa-umari-1985 p. 447}
+- **Ceja:** [[person/fadl-ibn-al-rabi|Al-Fadl bin Al-Rabi']] {cite:tarikh-khalifa-umari-1985 p. 447}
+- **El ministro:** Ibrahim bin Dhakwan Al-Harrani (el maestro de todos los asuntos) {cite:tarikh-khalifa-umari-1985 p. 447}
 
 ## En al-Baladhuri
-Musa ibn al-Mahdi, el califa abasí al-Hadi. Al-Baladhuri dice que descendió a la Ciudad de la Paz (Bagdad) y murió allí. {cite:futuh-buldan-maarif-1407}
+Musa ibn al-Mahdi, el califa abasí al-Hadi. Se estableció en la ciudad de paz con al-Baladhuri y murió allí. {cite:futuh-buldan-maarif-1407}
 
-## Su vida en al-Suyuti
-Su madre era al-Khayzuran, una concubina bereber. Nació en al-Rayy en el año 147 H. Ningún califa antes que él había llegado al poder a su edad. {cite:tarikh-khulafa-minhaj-1434 p.451-453}
+## Su biografía con Al-Suyuti
+Su madre era Al-Khaysran, una madre bereber, y él nació en Rayy en el año cuarenta y siete. Nadie antes que él ostentaba el califato a su edad. {cite:tarikh-khulafa-minhaj-1434 p.451-453}
 
-Su padre le encargó matar a los herejes, y él los persiguió con fuerza. Le llamaron "Musa el Apretado" porque tenía el labio superior apretado. {cite:tarikh-khulafa-minhaj-1434 p.451-453}
+Su padre le aconsejó matar a los herejes, así que se tomó en serio con ellos. Le llamaron 'Musa Aftab' debido a la contracción de su labio superior. {cite:tarikh-khulafa-minhaj-1434 p.451-453}
 
-Al-Suli relata que el único califa conocido que viajó a caballo fue al-Hadi, desde Jurjan hasta Bagdad. {cite:tarikh-khulafa-minhaj-1434 p.451-453}
+Al-Suli informa que nadie conoce a ningún califa que llevara el correo excepto Al-Hadi, desde Jurjan hasta Bagdad. {cite:tarikh-khulafa-minhaj-1434 p.451-453}
 
-## En al-Mas'udi
-Al-Mas'udi lo describe como severo, valiente y de corazón duro, y dice que los hombres caminaban delante de él con espadas, bastones y arcos, por lo que las armas abundaban en su tiempo. {cite:muruj-al-dhahab p.669-670}
+## En Al-Masoudi
+Al-Mas'udi lo describe como feroz, valiente y de corazón duro, y que hombres caminaban ante él con espadas, palos y arcos, por lo que las armas se hicieron abundantes en su época. {cite:muruj-al-dhahab p.669-670}
 
-En su época, al-Husayn ibn Ali, de la batalla de Fakh, se levantó el día de Tarwiya, a seis millas de La Meca. {cite:muruj-al-dhahab p.314-316}
+Durante sus días, al-Husayn ibn Ali, el dueño de la Trampa del Día de Tarwiyah, apareció a seis millas de La Meca. {cite:muruj-al-dhahab p.314-316}
 
-Quería destituir [[person/harun-al-rashid|a al-Rashid]] de la heredería en favor de su hijo Ja'far. {cite:muruj-al-dhahab p.314-316}
+Quería despegar [[person/harun-al-rashid|Al-Rasheed]] Del príncipe heredero a su hijo Ja'far. {cite:muruj-al-dhahab p.314-316}
 
-Al-Mas'udi dice que nombró a al-Rabi' visir, que al-Rabi' murió, y se dice que al-Hadi le dio una poción. Este es un informe atribuido y no se establece aquí. {cite:muruj-al-dhahab p.314-316}
+Al-Mas'udi menciona que buscó la guía de Al-Rabi y que Al-Rabi' murió, y se dice que Al-Hadi le dio una bebida. Esta es una narración atribuida y no se establece aquí. {cite:muruj-al-dhahab p.314-316}
 
-La noche de su muerte le dijo a al-Khayzuran que moriría esa noche, que su hermano Harun gobernaría esa noche y que al-Ma'mun nació esa noche. {cite:muruj-al-dhahab p.321-323}
+La noche de su muerte, le dijo al bambú que había perecido allí, que su hermano Aarón estaría allí y que era el lugar de nacimiento de al-Ma'mun. {cite:muruj-al-dhahab p.321-323}

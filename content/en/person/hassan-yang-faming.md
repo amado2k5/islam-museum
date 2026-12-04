@@ -2,29 +2,34 @@
 id: person/hassan-yang-faming
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/hassan-yang-faming.md}
 ---
 ## Summary
-Hassan Yang Faming (Yang Faming, born July 1965) is a Chinese Hui Muslim imam (ahong) who was elected president of the China Islamic Association in November 2016 — the state-linked body that liaises between the government of the People's Republic of China and the country's Muslim communities. He is also a member of the National Committee of the Chinese People's Political Consultative Conference (CPPCC). {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
+Hassan Yang Faming (Yang Faming, born July 1965) is a Chinese Muslim Imam (Ahung) of the Hui ethnic group, elected president of the China Islamic Association in November 2016, the official state-affiliated body linking the government of the People's Republic of China with the Muslim communities in the country. He is also a member of the National Committee of the Chinese People's Political Consultative Conference. {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
 
-## Origins and formation
-Yang Faming was born in July 1965 in Helan County in the Ningxia Hui Autonomous Region, a historic heartland of the Hui — Chinese-speaking Muslims who form the most populous of China's recognised Muslim ethnic groups. His religious (scriptural) name is Hassan. He was trained as a member of the clergy and rose through the religious administration of Ningxia, serving as vice-president of the Ningxia regional Islamic association and as president of the Islamic association of Yinchuan, the regional capital. {cite:wikipedia-yang-faming-zh}
+## Origin and Composition
+Yang Faming was born in July 1965 in Khilan District in the Ningxia Hui Autonomous Region, one of the historic strongholds of the Hui—Chinese-speaking Muslims who form the largest recognized Muslim ethnic group in China. His religious name (religious assignment) is Hassan. He trained in the clergy and rose through the ranks of religious administration in Ningxia, serving as vice president of the Ningxia Regional Islamic Association and president of the Yinchuan Islamic Association in the provincial capital. {cite:wikipedia-yang-faming-zh}
 
-## The China Islamic Association
-The China Islamic Association is the official, government-linked umbrella body for Islam in China. Founded in the 1950s, it organises pilgrimage affairs, oversees the training and accreditation of imams, publishes Qur'an editions and religious materials, and represents the country's Muslims in relations with the state. Its national congress, held once every five years, elects the leadership of the organisation. {cite:themuslim500-hassan-yang-faming}
+## Chinese Islamic Association
+The China Islamic Association is the official umbrella affiliated with the state for Islamic affairs in China. It was established in the 1950s, organizes the Hajj rituals, oversees the training and certification of imams, issues editions of the Quran and religious materials, and represents the country's Muslims in their relations with the state. Its national congress, held every five years, elects the leadership of the organization. {cite:themuslim500-hassan-yang-faming}
 
-## Presidency and national role
-At the association's tenth national congress in Beijing in November 2016, more than 370 delegates from across China elected Yang Faming president, succeeding Chen Guangyuan; state media described him at the time as a renowned imam from Ningxia, then aged fifty-one. He was re-elected at the following congress, and in that capacity he addresses national conferences of clergy, signs off on the association's positions and represents Chinese Islam abroad. He entered the CPPCC — China's top political advisory body — as a member for the religious sector in 2008 and has retained his seat in successive committees. {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
+## The Presidency and the National Role
+At the 10th National Congress of the Assembly in Beijing in November 2016, more than 370 delegates from across China elected Yang Faming as president, succeeding Chen Guangyuan, and official media at the time described him as a famous imam from Ningxia at the age of fifty-one. He was re-elected at the next congress, and in this capacity, he addresses national conferences of clergy, signs the association's positions, and represents Chinese Islam abroad. The People's Political Consultative Conference — the highest political advisory body in China — became a member of the religious sector in 2008 and retained his seat on successive committees. {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
 
-## Context and debate
-The Muslim 500 profile notes that the association operates under the state's religious-affairs framework, at a time when the policy known as the Sinicization of religion has intensified, and when an estimated thirty million Muslims of several ethnicities — Hui the most numerous, Uyghurs the most concentrated in Xinjiang — live under close regulation of religious practice. Human-rights organisations attribute to this framework the internment of a large number of Uyghur Muslims; the Chinese government describes the same facilities as vocational education. The museum reports these positions attributed, without verdict. {cite:themuslim500-hassan-yang-faming}
+## Context and Controversy
+The file of the '500 Muslims' notes that the association operates within the framework of state religious affairs, during a period when the policy known as 'secularization' intensified, with about thirty million Muslims of various ethnicities—the Hui being the largest in number, and the Uyghurs the most concentrated in Xinjiang—living under strict regulation of religious practice. Human rights organizations attribute to this framework the detention of large numbers of Uyghur Muslims, while the Chinese government describes it as vocational education centers; the museum attributes these situations without judgment. {cite:themuslim500-hassan-yang-faming}
 
-## Notes on this record
-No source read names a religious school for Yang Faming, and this record records none; the predominantly Sunni character of Hui Islam is community context, not a personal attestation. His entry rests principally on the Chinese-language record of his offices and on the Muslim 500 listing. {cite:wikipedia-yang-faming-zh}
+## Notes on the record
+Written sources do not mention Liang Faming's doctrine, so this record does not mention him; the predominance of Sunnis over Hui Muslims is a social context, not a personal testimony. This record is mainly based on Chinese-language documentation of his positions and the list of the '500 Muslims.' {cite:wikipedia-yang-faming-zh}
 
-## Duties of the office
-As president, Yang presides over a bureaucracy of religious administration that reaches from the central secretariat in Beijing to provincial and county-level Islamic associations. The association arranges the annual pilgrimage mission to Mecca, reviews the appointment of ahongs, and issues guidance on sermons and religious education within the limits set by the state's religious-affairs regulations. Yang's public statements, carried by official media, consistently frame the work of Chinese Islam in the vocabulary of patriotism and harmony between religion and the socialist society in which it exists. {cite:wikipedia-yang-faming-zh}
+## Duties of the position
+As president, Yang oversees a religious administrative body extending from the central secretariat in Beijing to Islamic associations at the provincial and provincial levels. The association organizes the annual pilgrimage mission to Mecca, renews the appointment of the Ahung, and issues directives on religious sermons and education within the limits set by the state's religious affairs regulations. His public statements, as reported by official media, frame the work of Chinese Islam consistently in terms of nationalism and harmony between religion and the socialist society within which it exists. {cite:wikipedia-yang-faming-zh}
+
+It is worth noting that the Hui, the largest Muslim group in China, are distributed throughout the country and owe their long history to a special place among minorities; their historical leadership has served as a bridge between Islamic rituals and Chinese language and culture, a role that today, institutionally and officially regulated, is played by the association headed by Yang Faming. {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
+
+It is worth noting that its position combines institutional religious authority and consultative political representation, within the Chinese state's tradition of managing religious affairs through recognized 'national' assemblies—a framework that defines its public presence and the scope of what the assembly can say on behalf of Chinese Muslims. {cite:wikipedia-yang-faming-zh} {cite:themuslim500-hassan-yang-faming}
 
 ## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- The above-mentioned source entities, registered in `data/source/`.
+- Revisions to this article must be dated and name the source who changed each event.

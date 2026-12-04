@@ -2,12 +2,12 @@
 id: building/samanveren-mosque
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/samanveren-mosque.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/building/samanveren-mosque.md}
 ---
 
 ## Visión general
-Samanveren Camii, la «Mezquita del Inspector de la Paja», se alza cuesta arriba desde Ağızlıkçı Sokağı, en Estambul; la erigió un tal Sinan Ağa, que en tiempos de Mehmet el Conquistador fue inspector de la paja, de ahí su nombre {cite:freely-ottoman-architecture-2011 pp.130-131}.
+Samanveren Camii, la "Mezquita del Inspector de Paja", se alza cuesta arriba desde Ağızlıkçı Sokağı en Estambul; fue erigida por un tal Sinan Ağa, que en tiempos de Mehmet el Conquistador era inspector de paja, de ahí su nombre {cite:freely-ottoman-architecture-2011 pp.130-131}.
 
 ## Arquitectura
-Es un edificio pintoresco de construcción en ladrillo y piedra, con curiosas decoraciones de ladrillo en forma de hojas en lo que sobrevive de su alminar original; el alminar actual, cuya loggia con arcadas para el muecín sustituye a una şerefe, forma parte de una restauración moderna {cite:freely-ottoman-architecture-2011 p.131}. La mezquita propiamente dicha se asienta en el primer piso sobre una planta baja abovedada, y es casi gemela de la vecina Timurtaş Camii; ambas pertenecen a la época de Fatih, aunque no se conoce la fecha exacta de ninguna de las dos {cite:freely-ottoman-architecture-2011 pp.131-132}.
+Es un pintoresco edificio de construcción de ladrillo y piedra con curiosas decoraciones de ladrillo en forma de hojas sobre lo que se conserva de su minarete original; el minarete actual, cuya logia arcada para el müezzin sustituye a un şerefe, forma parte de una restauración moderna {cite:freely-ottoman-architecture-2011 p.131}. La mezquita en sí se encuentra en la primera planta, sobre una planta baja abovedada, y es casi gemela del vecino Timurtaş Camii; ambas pertenecen a la época de Fatih, aunque se conoce la fecha exacta de ninguna {cite:freely-ottoman-architecture-2011 pp.131-132}.

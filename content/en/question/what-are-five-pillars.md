@@ -2,16 +2,17 @@
 id: question/what-are-five-pillars
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-are-five-pillars.md}
 ---
 
-## Short answer
-The five pillars of Islam, as the authentic hadith lists them: the testimony that there is no god but God and that Muhammad is the Messenger of God; establishing the prayer; giving zakat; fasting Ramadan; and pilgrimage to the House for whoever is able.
+## The short answer
+The five pillars of Islam, as mentioned in the authentic hadith: bearing witness that there is no god but Allah and that Muhammad is the Messenger of Allah; establishing prayer; giving zakat; fasting in Ramadan; and performing Hajj to the House for those who can.
 
 ## Detailed answer
-The five pillars of Islam are the acts on which Islam is built, as the authentic hadith states {cite:sahih-al-bukhari 8}. Their details are in the entry on [[concept/five-pillars|the five pillars of Islam]].
-They are: the testimony, then [[practice/salah|the prayer]], then [[practice/zakat|zakat]], then [[practice/sawm-ramadan|fasting Ramadan]], then [[practice/hajj|the pilgrimage]] for whoever is able to make the journey.
-The first pillar is [[concept/shahada|the testimony]], the gate through which a Muslim enters Islam. It is linked to [[concept/tawhid|tawhid]], the root of belief.
+The five pillars of Islam are the actions upon which Islam is built, as the authentic hadith says {cite:sahih-al-bukhari 8}. Their details are available in the entry on [[concept/five-pillars|The Five Pillars of Islam]].
+It is: the certificate if [[practice/salah|Prayer]], so [[practice/zakat|Zakat]], so [[practice/sawm-ramadan|Fasting Ramadan]], so [[practice/hajj|Hajj]] For those who can make the trip.
+The first column is [[concept/shahada|Certification]], the gateway through which a Muslim enters Islam. It is connected to [[concept/tawhid|Unification]], the root of faith.
 
-## Not covered here
-The details and the disagreements are added in their related entries.
+## What is not mentioned here
+Details and discrepancies are added in the relevant entries.

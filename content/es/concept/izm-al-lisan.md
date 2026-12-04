@@ -2,12 +2,12 @@
 id: concept/izm-al-lisan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/izm-al-lisan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/izm-al-lisan.md}
 ---
-## Su causa
-El agrandamiento de la lengua puede deberse a la sangre predominante o a una gran flema relajante y irritante humedad; puede crecer tanto que sale de la boca y la boca no puede sostenerla; esta grandeza se menciona aparte del capítulo sobre tumores, por la distinción propia que le corresponde {cite:canon-ibn-sina-print-v2 p.257}
-## Su tratamiento
-El sanguíneo y el de materia caliente se tratan manteniendo su frotamiento con los astringentes acidos cortantes de este tipo; el de humedad manteniendo el frotamiento de este tipo tras las evacuaciones, hasta que vuelve a su tamaño y la parte sobresaliente vuelve a entrar (se omiten los nombres de los medicamentos) {cite:canon-ibn-sina-print-v2 p.257} {cite:canon-ibn-sina-print-v2 p.258}
-## La relajación de los chicos
-Cuando la relajación de la lengua ocurre en los niños, la tarea importante es la dieta y la alimentación de aves y carnes ligeras {cite:canon-ibn-sina-print-v2 p.258}
+## Causa
+El agrandamiento de la lengua puede deberse a la sangre dominante o a un gran flema que calma la molesta humedad; puede crecer hasta el punto de salir de la boca y no poder retenerla; este hueso se retira a sí mismo, salvo para separar el tumor para su correcta identificación {cite:canon-ibn-sina-print-v2 p.257}
+## Procesándolo
+En cuanto a las sustancias hematológicas y otras sustancias calientes, se tratan frotando continuamente contra ellas usando este tipo de grues ácidas; la solución de humedad continúa friccionándose tras la evacuación hasta que vuelve a su tamaño y la parte saliente vuelve hacia el interior (los nombres de los medicamentos se dejan fuera del fármaco). {cite:canon-ibn-sina-print-v2 p.257} {cite:canon-ibn-sina-print-v2 p.258}
+## Relajación para chicos
+Cuando la lengua se relaja en los machos, la tarea principal es la dieta y alimentarse de aves y carnes ligeras {cite:canon-ibn-sina-print-v2 p.258}

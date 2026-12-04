@@ -2,10 +2,11 @@
 id: concept/al-qaml-fi-al-ajfan
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-qaml-fi-al-ajfan.md}
 ---
-## Its matter and whom it afflicts
-The matter of the lice is a putrid moisture nature drives toward the skin, and the predisposing power for its generation an unnatural heat; those most afflicted are people of much food variety, little exercise, unclean and not using the bath {cite:canon-ibn-sina-print-v2 p.193}
+## It is the substance and who affects it
+As for lice, they are foul moisture pushed by nature toward the skin, and the stomach's ability to generate abnormal heat; the most affected are people who prefer too much food, are inactive, are unclean, and do not use the bathroom {cite:canon-ibn-sina-print-v2 p.193}
 
-## The treatment
-It begins with cleansing the body and the head toward the eye as you know, especially with gargles made of astringent kinds; then washing the eye and sprinkling it with sea salt and sulphurous waters; and the lid edge is smeared with a drug made of astringent drugs ⁦(the drug and gargle names and measures are not carried)⁩ {cite:canon-ibn-sina-print-v2 p.193}
+## Treatment
+It starts with cleansing the body and head toward the eyes, as you know, especially with gargling made from astringent types; then washing the eye and spraying it with sea salt and sulfur water; and applying the edge of the eyelid with a medicine made from astringent drugs (which does not carry the names or measurements of the drug or gargle) {cite:canon-ibn-sina-print-v2 p.193}

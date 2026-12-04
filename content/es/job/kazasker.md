@@ -2,8 +2,8 @@
 id: job/kazasker
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/job/kazasker.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/job/kazasker.md}
 ---
 ## Resumen
 El kazasker, o juez militar principal, escuchaba disputas entre soldados. En el estado otomano fue uno de los jueces más altos, miembro del consejo imperial (Divan-i Humayun) y responsable de parte del nombramiento, destitución y formación de la clase erudita. El cargo comenzó en el Islam temprano como juez militar, se convirtió en una institución formal dentro del Estado otomano y se dividió en el kazasker de Rumelia y el kazasker de Anatolia. {cite:tdv-kazasker}
@@ -34,7 +34,7 @@ En los primeros tiempos, el kazasker resolvía disputas militares y juzgaba en e
 En el consejo imperial el kazasker resolvía cuestiones religiosas y legales y sus decisiones se redactaban a su nombre. Allí juzgó a algunos soldados y eruditos, y en algunos casos se dictó una sentencia de muerte en su nombre. Los soldados podían solicitar ser juzgados ante el kazasker, no ante el juez de la ciudad. {cite:tdv-kazasker}
 
 ## La corte del kazasker en casa
-La entrada indica que un kazako celebraba audiencia en su casa en días fijos de la semana. Los registros de finales del siglo XVI registran casos de dotación, propiedades, asuntos sociales y económicos, timares y granjas fiscales, y el tesoro. La mayoría de los partidos pertenecían a la clase militar. {cite:tdv-kazasker}
+La entrada dice que un kazasker celebraba audiencia en su casa en días fijos de la semana. Los registros de finales del siglo XVI registran casos de dotación, propiedades, asuntos sociales y económicos, timarios y granjas fiscales, y la Hacienda. La mayoría de los partidos pertenecían a la clase militar. {cite:tdv-kazasker}
 
 ## Posición de pie y ceremonia
 En el consejo el kazasker se sentaba con los visires y el defterdar, y precedía a los gobernadores de las provincias (beylerbeyi). Los viernes llevaba el turbante retorcido llamado *örf*. Los kazaseros dirigían las ceremonias de acceso al trono, las fiestas y los funerales de los sultanes, y cabalgaban con el sultán en campaña. {cite:tdv-kazasker}

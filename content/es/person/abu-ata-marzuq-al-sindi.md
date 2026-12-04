@@ -2,11 +2,11 @@
 id: person/abu-ata-marzuq-al-sindi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-ata-marzuq-al-sindi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-ata-marzuq-al-sindi.md}
 ---
-## Visión general
-Abu 'Ata' Marzuq al-Sindi el poeta — también llamado Abu'l-'Anas, algunos dicen que era al-Hasan — un mawla de Asad b. Khuzayma; su lengua tenía acento, convirtiendo a Jim en zay y a shin en pecado, y a Hammad al-Rawiya, Hammad 'Ajrad, Hammad b. al-Zibriqan y Bakr b. Mus'ab al-Muzani contó cómo le invitaron una noche y lograron hacerle decir "jarada, zajj, shaytan" para mostrar su ceceo; se inclinaba hacia el chiísmo e intercambiaba sátiras con al-Buhturi. {cite:wafayat-ayan}
+## Resumen
+Abu Ata Marzuq al-Sindi el poeta, también llamado Abu al-Anas y que se dice que era al-Hasan, fue un liberto de Asad ibn Khuzaymah; tenía una lengua extranjera que indicaba una 'j' con una 'za' y 'sh' con una 's'. Hammad al-Rawiyah, Hammad 'Ajrad, Hammad ibn al-Zubarqan y Bakr ibn Mus'ab al-Muzani narraron que le llamaron una noche y conspiraron para decir 'langostas, zaj y shaytan' para revelar su extremidad; era chií y satírico de al-Buhturi. {cite:wafayat-ayan}
 
 ## Relato de la Enciclopedia del Islam
-La entrada de la Enciclopedia del Islam (2ª ed.), que no está firmada en el texto impreso, indica Abu 'Ata, Aflah o Marzuq b. Yasar, como poeta árabe nacido en Kufa. Su apellido al-Sindi proviene del origen de su padre en Sind, y vivió en Kufa como cliente de los Banu Asad. Defendió a los omeyas en declive en verso y espada, pero cuando los abasíes tomaron el poder buscó su favor con panegíricos; al-Saffah no se inmovilizó, y bajo al-Mansur el poeta tuvo que mantenerse oculto hasta 158/774. Se le recuerda por una elegía sobre Ibn Hubayra, aunque hablaba mal árabe y tartamudeaba, y por lo que otros recitaran sus poemas. {cite:encyclopaedia-of-islam-2 vol. 1 p. 126}
+El material enciclopédico (no firmado en el texto impreso) describe a Abu Ata, llamado Aflah o Marzuq ibn Yasir, un poeta árabe nacido en Kufa, atribuido a la cadena porque su padre era de allí y él era un liberto de Banu Asad. Defendió a los omeyas con poesía y espada, y cuando el califato llegó a los abasíes, se acercó a ellos con alabanza. Al-Saffah no se vio afectado por esto y desapareció durante el reinado de al-Mansur hasta el año 158 H/774 d.C. Se menciona una elegía en su honor en Ibn Hubayrah, aunque compuso en árabe pero tartamudeó, por lo que recitó poesía en otros lugares. {cite:encyclopaedia-of-islam-2 vol. 1 p. 126}

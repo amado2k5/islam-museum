@@ -2,15 +2,15 @@
 id: person/zirr-ibn-hubaysh
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/zirr-ibn-hubaysh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/zirr-ibn-hubaysh.md}
 ---
 
 ## Resumen
 Zirr ibn Hubaysh al-Asadi, Abu Maryam, sucesor kufan de Banu Ghadira; transmitió de Umar y Ali y el pueblo de Kufa transmitió de él; murió allí en el año 82 H a los ciento veintidós años, y fue uno de los árabes más elocuentes {cite:thiqat-ibn-hibban p.275}.
 
 ## Su entrada en el al-Thiqat de Ibn Hibban
-Ibn Hibban escribe en al-Thiqat: Zirr ibn Hubaysh al-Asadi del pueblo de Kufa, de Banu Ghadira, su kunya Abu Maryam — también se dice Abu Mutarrif — transmite de Umar y Ali; los kufanes transmitieron de él; murió allí en el año ochenta y dos ante el Jamajim, a los ciento veintidós años; fue uno de los árabes más elocuentes, y Abdallah ibn Mas'ud solía preguntarle sobre el árabe {cite:thiqat-ibn-hibban p.275}.
+Ibn Hibban escribe en al-Thiqat: Zirr ibn Hubaysh al-Asadi del pueblo de Kufa, de Banu Ghadira, su kunya Abu Maryam — también se dice Abu Mutarrif — transmite desde Umar y Ali; los kufanos transmitieron desde él; murió allí en el año ochenta y dos ante el Jamajim, a los ciento veintidós años; fue uno de los árabes más elocuentes, y Abdallah ibn Mas'ud solía preguntarle sobre el árabe {cite:thiqat-ibn-hibban p.275}.
 
 ## Para visitantes más jóvenes
 Zirr ibn Hubaysh fue un erudito kufan de los Sucesores que vivió más allá de los ciento veinte años; El propio Ibn Mas'ud solía consultarle sobre la lengua árabe porque era uno de sus hablantes más elocuentes.

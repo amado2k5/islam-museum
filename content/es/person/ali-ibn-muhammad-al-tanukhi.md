@@ -2,8 +2,8 @@
 id: person/ali-ibn-muhammad-al-tanukhi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ali-ibn-muhammad-al-tanukhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ali-ibn-muhammad-al-tanukhi.md}
 ---
 ## Visión general
 Abu al-Qasim Ali ibn Muhammad Abi al-Fahm al-Tanukhi, de la tribu Tanukh, y padre de Abu Ali al-Muhsin ibn Ali al-Tanukhi. El nombre de su padre era Dawud ibn Ibrahim ibn Tamim. {cite:mawsuat-a3lam-ulama-adaba}

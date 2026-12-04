@@ -1,0 +1,56 @@
+<template>
+  <style>
+    @font-face { font-family: "IM Inter"; font-weight: 900; src: url("assets/fonts/inter-latin-900-normal.woff2") format("woff2"); }
+    @font-face { font-family: "IM Inter"; font-weight: 500; src: url("assets/fonts/inter-latin-500-normal.woff2") format("woff2"); }
+    #root { position: absolute; inset: 0; background: #0a2533; font-family: "IM Inter", sans-serif; font-weight: 900; color: #f9f8f6; text-transform: uppercase; letter-spacing: -0.035em; line-height: 0.9; }
+    .clip { position: absolute; inset: 0; }
+    .abs { position: absolute; white-space: nowrap; }
+    .gold { color: #c5a059; }
+    #pos-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 2000px; }
+    #pos-page { position: absolute; left: 0; top: 0; width: 1920px; height: 2000px; }
+    #pos-shade { background: linear-gradient(90deg, #0a2533 0px, #0a2533 600px, rgba(10, 37, 51, 0) 645px); }
+    .kick { left: 96px; top: 276px; font-size: 30px; letter-spacing: 0.08em; line-height: 1; color: #0a2533; background: #c5a059; padding: 9px 14px 10px; }
+    .hl { left: 96px; font-size: 78px; }
+    .fact { left: 98px; font-weight: 500; font-size: 29px; letter-spacing: 0; line-height: 1.32; text-transform: none; color: #e6d5b8; white-space: normal; width: 400px; }
+    #pos-h1 { top: 342px; } #pos-h2 { top: 418px; } #pos-h3 { top: 524px; font-size: 68px; } #pos-fact { top: 632px; }
+    #pos-ring { position: absolute; left: 686px; top: 502px; width: 734px; height: 196px; border: 5px solid #c5a059; border-radius: 12px; }
+  </style>
+  <div id="root" data-composition-id="positions" data-width="1920" data-height="1080">
+    <!-- The real workbench on the recorded positions of one matter (the probity of the Companions), photographed at
+         twice the size with the first position on record, the Sunni one, opened in the reading panel
+         (scripts/capture.mjs). The last line of that panel is the page's own: "The museum gives no verdict." -->
+    <div id="pos-cam" data-layout-ignore>
+      <img id="pos-page" class="clip" data-start="0" data-duration="4.4" data-track-index="1" src="assets/footage/positions.png" alt="" />
+    </div>
+    <div id="pos-shade" class="clip" data-start="0" data-duration="4.4" data-layout-ignore></div>
+    <div id="pos-mark" class="clip" data-start="3.2" data-duration="1.2" data-layout-ignore>
+      <div id="pos-ring"></div>
+    </div>
+    <div id="pos-type" class="clip" data-start="0" data-duration="4.4">
+      <div id="pos-kick" class="abs kick">Where scholars disagreed</div>
+      <div id="pos-h1" class="abs hl">Each</div>
+      <div id="pos-h2" class="abs hl">position.</div>
+      <div id="pos-h3" class="abs hl gold">No verdict.</div>
+      <div id="pos-fact" class="abs fact">Who held it, and where it is written.</div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const tl = gsap.timeline({ paused: true });
+      // F1: the positions drawn [629, 481, 592, 640] with the reading panel [1249, 452, 294, 879] beside them.
+      // F2: the reading panel alone, on its last line [1249, 1060, 294, 70] (boxes.json, positions).
+      const F1 = { scale: 1.4, x: -240.6, y: -470 }, F2 = { scale: 2.4, x: -2297.6, y: -2028 };
+      tl.fromTo("#pos-cam", { scale: F1.scale * 1.05, x: F1.x - 70, y: F1.y - 50, transformOrigin: "0 0" }, { ...F1, duration: 0.5, ease: "expo.out" }, 0);
+      tl.fromTo("#pos-cam", { ...F1 }, { scale: 1.4, x: -240.6, y: -505, duration: 2.15, ease: "none", immediateRender: false }, 0.5);
+      tl.fromTo("#pos-cam", { scale: 1.4, x: -240.6, y: -505 }, { ...F2, duration: 0.6, ease: "power3.inOut", immediateRender: false }, 2.65);
+      tl.fromTo("#pos-ring", { opacity: 0, scale: 1.05 }, { opacity: 1, scale: 1, duration: 0.18, ease: "power3.out" }, 3.28);
+      tl.fromTo("#pos-kick", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.25, ease: "power4.out" }, 0.1);
+      tl.fromTo("#pos-h1", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.45);
+      tl.fromTo("#pos-h2", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.7);
+      tl.fromTo("#pos-h3", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 3.18);
+      tl.fromTo("#pos-fact", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 1.5);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["positions"] = tl;
+    })();
+  </script>
+</template>

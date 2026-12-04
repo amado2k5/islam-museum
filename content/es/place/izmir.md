@@ -2,13 +2,13 @@
 id: place/izmir
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/izmir.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/izmir.md}
 ---
 ## Visión general
-Izmir es una ciudad costera del oeste de Anatolia, en el mar Egeo. Fue uno de los puertos más importantes del estado otomano, y los griegos la ocuparon en 1919 d. C. {cite:geonames-gazetteer}
+Esmirna es una ciudad costera en el oeste de Anatolia, situada en el mar Egeo. Fue uno de los puertos más importantes del Imperio otomano y fue ocupada por los griegos en 1919 d.C. {cite:geonames-gazetteer}
 
-Se necesita una fuente adicional: la ubicación y la fecha aún no están vinculadas a una página concreta.
+Se necesita una fuente adicional: la ubicación y la fecha aún no han sido vinculadas a una página específica.
 
 ## En el iDAI.gazetteer
-El gazetario del Instituto Arqueológico Alemán, iDAI.gazetteer, registra este lugar con el n.º 1008167, tipificado como sitio arqueológico y lugar poblado, con el nombre preferido «İzmir» bajo «İzmir (Provinz)» en su jerarquía, y entre los nombres registrados figuran Smyrne, Izmir, Ismir. {cite:idai-gazetteer 1008167}
+El Instituto Arqueológico Alemán, iDAI.gazetteer, registró este sitio como número 1008167, clasificado como yacimiento arqueológico y lugar habitado, con el nombre preferido de 'Izmir' bajo 'Izmir (Provinciales)' en su orden jerárquico, e incluye nombres como Smir, Izmir, Izmir. {cite:idai-gazetteer 1008167}

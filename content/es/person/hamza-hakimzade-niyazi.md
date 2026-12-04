@@ -2,8 +2,8 @@
 id: person/hamza-hakimzade-niyazi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hamza-hakimzade-niyazi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hamza-hakimzade-niyazi.md}
 ---
 
 # Hamza Hakimzade Niyazi
@@ -16,15 +16,15 @@ Nació en Kokand el 6 de marzo de 1889 (Nuevo Estilo; el artículo ruso y Wikida
 
 ## Campañas y muerte
 
-Destinado en Shohimardon, Hamza hizo campaña por el hujum y la alfabetización y sostuvo que el santuario de Alí allí no era el lugar de descanso de Alí y que sus custodios lo usaban para extorsionar a los campesinos; el clero local le acusó de promover el ateísmo y el 18 de marzo de 1929 fue apedreado hasta la muerte {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikipedia-hamza-hakimzade-niyazi-uz}. El artículo en urdu da la misma fecha con un relato diferente del asesinato — abatido por hombres armados basmachi {cite:wikidata-hamza-hakimzade-niyazi}.
+Destinado en Shohimardon, Hamza hizo campaña por el hujum y la alfabetización y sostuvo que el santuario de Alí allí no era el lugar de descanso de Alí y que sus custodios lo usaban para extorsionar a los campesinos; el clero local le acusó de promover el ateísmo y el 18 de marzo de 1929 fue apedreado hasta la muerte {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikipedia-hamza-hakimzade-niyazi-uz}. El artículo en urdu da la misma fecha con un relato diferente del asesinato: disparados por pistoleros basmachis {cite:wikidata-hamza-hakimzade-niyazi}.
 
 ## Vida después de la muerte del retrato
 
-Durante el periodo soviético, Hamza fue aclamado como mártir en la lucha contra el feudalismo y el fanatismo religioso, y las calles, un teatro y un premio estatal de literatura llevaron su nombre {cite:wikipedia-hamza-hakimzade-niyazi-en}. Tras la independencia se volvió significativamente menos venerado en Uzbekistán, y el artículo ruso registra que fue declarado públicamente enemigo del pueblo uzbeko y del Islam en medio del cambio de nombre de lugares que llevaban su nombre {cite:wikipedia-hamza-hakimzade-niyazi-ru}.
+En el periodo soviético, Hamza fue aclamado como mártir en la lucha contra el feudalismo y el fanatismo religioso, y en las calles, un teatro y un premio estatal de literatura llevaban su nombre {cite:wikipedia-hamza-hakimzade-niyazi-en}. Tras la independencia se volvió significativamente menos venerado en Uzbekistán, y el artículo ruso registra que ha sido declarado públicamente enemigo del pueblo uzbeko y del Islam en medio del cambio de nombre de lugares que llevan su nombre {cite:wikipedia-hamza-hakimzade-niyazi-ru}.
 
 ## Fe
 
-El inicio del artículo en inglés afirma que Hamza, nacido en una familia musulmana devota, se convirtió en ateo con el tiempo, y Wikidata publica ateísmo {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikidata-hamza-hakimzade-niyazi}. Los artículos rusos y uzbekos no hacen ninguna declaración atea, y ese retrato desciende sustancialmente de la hagiografía soviética de un activista antirreligioso, una familia interesada, que las fuentes postsoviéticas cuestionan en lugar de corroborar {cite:wikipedia-hamza-hakimzade-niyazi-ru} {cite:wikipedia-hamza-hakimzade-niyazi-uz}. Ambas lecturas se conservan en la nota de su registro, y su segmento de fe aparece registrado como desconocido, marcado para el fundador, bajo la regla de la duda.
+El inicio del artículo en inglés afirma que Hamza, nacido en una familia musulmana devota, se convirtió en ateo con el tiempo, y Wikidata defende el ateísmo {cite:wikipedia-hamza-hakimzade-niyazi-en} {cite:wikidata-hamza-hakimzade-niyazi}. Los artículos rusos y uzbekos no hacen ninguna declaración atea, y ese retrato desciende sustancialmente de la hagiografía soviética de un activista antirreligioso, una familia interesada, que las fuentes postsoviéticas cuestionan en lugar de corroborar {cite:wikipedia-hamza-hakimzade-niyazi-ru} {cite:wikipedia-hamza-hakimzade-niyazi-uz}. Ambas lecturas se conservan en la nota de su registro, y su segmento de fe aparece registrado como desconocido, marcado para el fundador, bajo la regla de la duda.
 
 ## Fuentes
 

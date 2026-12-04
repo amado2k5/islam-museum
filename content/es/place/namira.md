@@ -2,8 +2,21 @@
 id: place/namira
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/namira.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/namira.md}
 ---
-## Visión general
-Namira es un distrito de 'Arafa, donde el Profeta permaneció antes del wuquf, y fue lugar de descanso de los califas. Al-Azraqi refiere, de 'Ata', que sobre la roca caída al pie de la montaña en Namira, a la derecha de quien va hacia [[place/arafat|'Arafa]], se solía echar una prenda para dar sombra. {cite:azraqi-akhbar-makka p.27} Las coordenadas registradas para la Mezquita de Namira, que es un hito del distrito y no su límite, proceden de GeoNames. {cite:geonames-gazetteer}
+
+## Resumen
+Namira es un distrito de Arafat donde el Profeta se posó ante la posición de pie y fue el campamento de los califas; bajo su montaña hay una pequeña cueva a la que el Profeta solía entrar el día de 'Arafa hasta que fue al lugar de descanso, y sigue siendo el alojamiento de los imanes hasta hoy.
+
+## Ubicación y contexto
+Aparece en Akhbar Makka dentro de las estaciones de la peregrinación en Arafat; las coordenadas registradas corresponden a la Mezquita de Namira en Arafat según GeoNames, un hito dentro del distrito, no de sus límites.
+
+## En los textos
+Al-Azraqi transmite de Muslim ibn Khalid desde Ibn Jurayj que le preguntó a 'Ata' dónde solía alojarse el Mensajero de Dios el día de 'Arafa, y respondió: «Namira, el alojamiento de los califas, a la roca caída al pie de la montaña a tu derecha mientras te diriges a 'Arafa, sobre la cual se arroja un paño para dar sombra» {cite:azraqi-akhbar-makka p. 803}.
+También dice: "Bajo el monte Namira hay una cueva de cuatro codos por cinco, a la que el Profeta solía entrar el día de 'Arafa hasta que fue al lugar de pie — sigue siendo el alojamiento de los imanes hasta hoy" {cite:azraqi-akhbar-makka p. 795}.
+
+## Notas curatoriales
+- En el texto escaneado «وَاِيقِ», después de «النبي» aparece un artefacto tipográfico o vocalizado; se conserva tal cual.
+- Las coordenadas proceden de GeoNames de la Mezquita de Namira (un punto de referencia dentro del distrito), no de las coordenadas propias del distrito — como señala la propia nota del registro.

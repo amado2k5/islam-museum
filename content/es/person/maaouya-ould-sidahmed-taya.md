@@ -2,8 +2,8 @@
 id: person/maaouya-ould-sidahmed-taya
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/maaouya-ould-sidahmed-taya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/maaouya-ould-sidahmed-taya.md}
 ---
 
 # Maaouya Ould Sid'Ahmed Taya
@@ -16,11 +16,11 @@ Taya nació en Atar, estudió en una escuela franco-árabe y luego en una escuel
 
 ## Presidencia
 
-Taya ocupó el cargo de primer ministro junto con la presidencia hasta 1992. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} Siguió una línea fuertemente nacionalista árabe, estableció una estrecha cooperación con el Irak de Sadam Husein y ganó las elecciones de 2003 en medio de acusaciones de fraude por parte de la oposición; el 28 de octubre de 1999 Mauritania se unió a Egipto, Palestina y Jordania como el cuarto miembro de la Liga Árabe en reconocer oficialmente a Israel. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} Los últimos años de su gobierno estuvieron marcados por disturbios militares y hostilidad entre el régimen y los islamistas del país. {cite:wikipedia-maaouya-ould-sidahmed-taya-en}
+Taya ocupó el cargo de primer ministro junto con la presidencia hasta 1992. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} Siguió una línea fuertemente nacionalista árabe, estableció una estrecha cooperación con el Irak de Sadam Husein y ganó las elecciones de 2003 en medio de acusaciones de fraude por parte de la oposición; el 28 de octubre de 1999 Mauritania se unió a Egipto, Palestina y Jordania como el cuarto miembro de la Liga Árabe en reconocer oficialmente a Israel. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} Los últimos años de su mandato estuvieron marcados por disturbios militares y hostilidad entre el régimen y los islamistas del país. {cite:wikipedia-maaouya-ould-sidahmed-taya-en}
 
 ## Derrocamiento y exilio
 
-Mientras Taya estaba fuera del país para el funeral del rey Fahd de Arabia Saudí, soldados tomaron el poder el 3 de agosto de 2005. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} Abandonó Níger rumbo a Banjul, en Gambia, el 9 de agosto y voló con su familia a Catar, llegando el 22 de agosto de 2005; el artículo en árabe también indica que reside como Doha. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} {cite:wikipedia-maaouya-ould-sidahmed-taya-ar} A finales de 2013 fue nombrado profesor en la Escuela Militar Ahmed Bin Mohammad, una academia militar en Qatar. {cite:wikipedia-maaouya-ould-sidahmed-taya-en}
+Mientras Taya estaba fuera del país para el funeral del rey Fahd de Arabia Saudí, soldados tomaron el poder el 3 de agosto de 2005. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} Salió de Níger rumbo a Banjul, en Gambia, el 9 de agosto y voló con su familia a Catar, llegando el 22 de agosto de 2005; el artículo en árabe también indica su residencia como Doha. {cite:wikipedia-maaouya-ould-sidahmed-taya-en} {cite:wikipedia-maaouya-ould-sidahmed-taya-ar} A finales de 2013 fue nombrado profesor en la Escuela Militar Ahmed Bin Mohammad, una academia militar en Qatar. {cite:wikipedia-maaouya-ould-sidahmed-taya-en}
 
 ## Una nota en el registro
 

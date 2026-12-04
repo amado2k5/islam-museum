@@ -2,8 +2,8 @@
 id: person/hamka
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hamka.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hamka.md}
 ---
 ## Resumen
 Haji Abdul Malik Karim Amrullah (17 de febrero de 1908 – 24 de julio de 1981), más conocido por su seudónimo Hamka — acrónimo de su nombre completo — fue un ʿālim minangkabau indonesio, filósofo, escritor, novelista, conferenciante, político y periodista. {cite:wikipedia-hamka-en} {cite:wikipedia-hamka-ar}

@@ -2,21 +2,27 @@
 id: group/al-majus
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/group/al-majus.md}
 ---
 
 ## Summary
-The Magians in Arab speech are the people of Fars, the fire-worshippers: the Sasanian kings and their commons on the religion of Zardusht, and the name came to cover the whole Persian kingdom until Islam conquered it.
+The Magi in Arab language are the people of Persia, the worshippers of fire: the kings of Sasan and their common people who followed the Zoroastrian faith. The name Magi extended to the entire kingdom of Persia until Islam conquered it.
 
 ## In the texts
-The Qur'an names them in Surat al-Hajj: «the believers, the Jews, the Sabians, the Christians, the Magians and the polytheists — God will judge between them on the Day of Rising»; the hadith treats them in «treat them as you treat the People of the Book» and in marriage, slaughtered animals and jizya {cite:tafsir-tabari-shakir-v01} {cite:sahih-al-bukhari}.
+The Quran mentions them in Surah Al-Hajj: "Indeed, those who have believed and those who were Jews and the Sabians and the Christians and the Magians and those who associated others with Allah - indeed Allah will judge them on the Day of Resurrection." The hadith mentions them in "They prescribed through them the Sunnah of the People of the Book" and in marriage, sacrifices, and jizya {cite:tafsir-tabari-shakir-v01} {cite:sahih-al-bukhari}.
 
 ## In the Sira and history
-The Magians' king when the Prophet was sent was Khosrow Parviz: he tore the Prophet's letter when it was read to him, and the Prophet's saying on the fall of his rule is famous; Khosrow was killed in his son Shirawayh's revolt, then the conquests took Ctesiphon and Fars under 'Umar, and the Magians remained on dhimma and jizya, whom the jurists discuss among the People of the Book and those whose slaughtered animals are eaten {cite:ibn-hisham-sira} {cite:tarikh-al-tabari} {cite:mubarakpuri-raheeq}.
+The Magi king was Khosrow Abruwiz at the time the Prophet was sent. When his letter was read to him, he tore it up. The Prophet said about the fall of his kingdom; Khosrow was killed in the sedition of his son Shiruyah, then successive conquests led to the fall of the cities and Persia during Umar's reign. The Magians remained obligated to pay the tribute and jizya, as the jurists mention them in the People of the Book and the people of sacrifice {cite:ibn-hisham-sira} {cite:tarikh-al-tabari} {cite:mubarakpuri-raheeq}.
 
-## For younger visitors
-The Magians were Persia's fire-worshippers in the Prophet's time; their king Khosrow tore his letter, then Islam conquered their land and they remained on jizya.
+## For young visitors
+The Magi were the people of Persia, the worshippers of fire during the time of the Prophet; their king, Khosrow, tore up what was written, then Islam conquered their lands and they remained on jizya.
 
-## Notes for researchers
-The historians distinguish official Sasanian Zoroastrianism from the other faiths inside the kingdom — Iraqi Christianity and Judaism, Khurasani Zardushtism and Manichaeism — and the heresiographies list their sects.
+## Notes for Researchers
+Historians distinguish Magianism, the official religion of Persia, from other religions in their kingdom—Iraqi Christianity and Judaism, Zoroastrianism of the Khorasanis, and Manichaeans—and the books of sects mention their differences.
 
+## In the Encyclopedia of Islamic Content
+The card defines the Magi as a people who worship fire, the sun, and the moon, and explains that Magianism is an ancient religion based on the sanctification of planets and fire, which was renewed and revealed by Zoroaster and expanded upon it. Their doctrine holds two principles: light and darkness, attributing good to the act of light and evil to the actions of darkness. It notes that this title was given to them since the third century AD, and that the term 'Magi' is Arabized from Persian {cite:islamenc 109/10432}.
+
+## In the Islamic Content Encyclopedia: Another Card
+In another card, the Zoroastrian encyclopedia is described as an ancient Magian religion founded by Zoroaster, mentioning that he was born about 660 years before the birth of Jesus in Azerbaijan in Persia during the reign of King Keshtasp ibn Harast, and that his book is called the Zendevasta. Its followers are attributed with the existence of two gods: one is the god of good, Ahuramzda, the lord of light, and the other is the god of evil, Ahriman, the god of darkness. The sanctification of fire is a symbol of Ahura Mazda, followed by the sanctification of earth, air, and water. This is the encyclopedia's doctrinal description, not the Zoroastrians' description of themselves. The card adds a doctrinal ruling on this religion that the museum does not convey. {cite:islamenc 109/10480}

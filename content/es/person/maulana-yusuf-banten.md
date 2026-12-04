@@ -2,8 +2,8 @@
 id: person/maulana-yusuf-banten
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/maulana-yusuf-banten.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/maulana-yusuf-banten.md}
 ---
 ## Resumen
 Maulana Yusuf fue el segundo sultán de Banten en Java occidental, reinando aproximadamente desde 1570 hasta 1580. Hijo del fundador Maulana Hasanuddin, pasó su década en el poder desarrollando Banten hasta convertirlo en uno de los grandes puertos comerciales del sudeste asiático, y alrededor de 1579 conquistó Pajajaran, el último reino hindú-budista significativo de Java. {cite:wikipedia-maulana-yusuf-banten-en}

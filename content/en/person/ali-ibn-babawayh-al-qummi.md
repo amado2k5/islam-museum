@@ -2,10 +2,11 @@
 id: person/ali-ibn-babawayh-al-qummi
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ali-ibn-babawayh-al-qummi.md}
 ---
 ## Overview
-Ali ibn al-Husayn ibn Musa ibn Babawayh, Abu al-Hasan al-Qummi, is described by al-Zirikli as the shaykh of the Imamis in Qum in his time. The Imami (Twelver Shia) scholarly tradition is not the museum's main frame, so that description is attributed to al-Zirikli. He was born and died in Qum; al-Zirikli gives his death as 329 AH, 941 CE, and no year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 277}.
+Ali ibn al-Husayn ibn Musa ibn Babawiyah, Abu al-Hasan al-Qammi, described by al-Zarkali as the sheikh of the Imams in Qom in his era. Imami scholarly tradition (Twelver Shi'a) is not the main framework of the museum, so this description is attributed to al-Zarkali. He was born and died in Qom; al-Zarkali mentions his death in 329 AH, 941 AD, but does not mention the year of birth {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 277}.
 
 ## Works
-Al-Zirikli lists books on divine unity, on the imamate and on Qur'anic exegesis, and a treatise on the laws, al-Shara'i', in manuscript; he adds that there are others {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 277}.
+Al-Zarkili mentions books on divine unity, the Imamate, Quranic interpretation, and a treatise on "Sharia" laws in a manuscript; he adds that there are others {cite:alam-zirikli-dar-al-ilm-2002 vol. 4 p. 277}.

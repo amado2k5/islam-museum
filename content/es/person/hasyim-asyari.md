@@ -2,8 +2,8 @@
 id: person/hasyim-asyari
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hasyim-asyari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hasyim-asyari.md}
 ---
 ## Resumen
 Hasyim Asy'ari fue un ulama indonesio y héroe nacional, y fundador en 1926 de Nahdlatul Ulama, la mayor organización islámica de Indonesia. Nació como Muhammad Hasyim en Gedang, distrito de Jombang, Java Oriental, y murió el 25 de julio de 1947. El propio artículo en inglés indica dos fechas de nacimiento: 14 de febrero de 1871 y 10 de abril de 1875; Wikidata indica la primera y el artículo en árabe la segunda. El museo registra la discrepancia en lugar de resolverla en una sola fuente, y registra el año 1871 como la única fecha que comparten Wikidata y la primera fecha del artículo. {cite:wikipedia-hasyim-asyari-en} {cite:wikipedia-hasyim-asyari-ar} {cite:wikidata-hasyim-asyari}

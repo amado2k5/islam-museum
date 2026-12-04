@@ -2,11 +2,11 @@
 id: person/ibn-al-ustadh-aleppo
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-al-ustadh-aleppo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-ustadh-aleppo.md}
 ---
 ## Resumen
-Ibn al-Ustadh, cadí de Alepo, trabajó en la escuela jurídica y sobresalió en las ciencias y el hadiz, emitió fatuas, enseñó y ejerció como juez de Alepo bajo las dinastías Nasiri y Zahiri. Al-Dhahabi dijo que era un hombre de gran dignidad, profundo en reverencia y lleno de virtudes. {cite:shadharat-dhahab p. 534-535}
+Ibn al-Ustadh, el juez de Alepo; trabajó en la escuela de pensamiento y destacó en ciencias y hadices, pronunció fatwas, enseñó y asumió el poder en Alepo bajo el dominio de las dos tribus al-Nusayri y al-Zahiri; al-Dhahabi dijo que era una figura respetada, profundamente venerada y unida en virtudes. {cite:shadharat-dhahab p. 534-535}
 
-## Su comentario perdido
-Entre sus obras se encontraba un comentario sobre el Wasit en unos diez volúmenes, del cual casi nada sobrevive; aparentemente se perdió en la calamidad tártara de Alepo, en la que perdió riquezas y familia. Al-Subki afirmó tener notas marginales sobre las fatuas de Ibn al-Salah que demuestran una gran excelencia y un sólido conocimiento de la escuela jurídica (madhhab). {cite:shadharat-dhahab p. 534-535}
+## Comenta sobre su comentario perdido
+Entre sus obras había un comentario sobre el centro en unos diez volúmenes, de los cuales casi no queda nada — parece que se perdió en el desastre tártaro de Alepo, donde perdió su riqueza y su familia; al-Subki dijo que tenía notas marginales sobre las fatwas de Ibn Salah que muestran abundante distinción y un sólido entendimiento de la escuela. {cite:shadharat-dhahab p. 534-535}

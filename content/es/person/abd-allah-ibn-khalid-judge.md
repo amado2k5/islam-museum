@@ -2,15 +2,15 @@
 id: person/abd-allah-ibn-khalid-judge
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abd-allah-ibn-khalid-judge.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abd-allah-ibn-khalid-judge.md}
 ---
 ## Resumen
-Abd Allah ibn Khalid tenía gran adoración y escrupulosidad, y se vio obligado a juzgar la ciudad. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le menciona en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], impreso número 669, secuencia 670, en la página 392. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
+Abdullah ibn Khalid era devoto y devoto en las altas esferas, por lo que se vio obligado a juzgar la ciudad. Biografía de él [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] En la décima parte de "[[work/hilyat-al-awliya|El ornamento de los santos]]» (Biografía impresa 669) en la página 392, secuencia 670. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
 
-## Sus profesores
-Conoció a Sufyan ibn Uyayna, Shu'ayb ibn Harb e Ibrahim ibn Bakr al-Shaybani. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
+## De sus profesores
+Conoció a Sufyan ibn 'Uyaynah, Shu'ayb ibn Harb e Ibrahim ibn Bakr al-Shaybani. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
 
-## La cesta y su juicio
-Abu Abd Allah al-Sulami, jurista, relata en Yahya ibn Mutarrif que Abd Allah ibn Khalid pasó una vez camino al tribunal con su cesta colgada en el cuello de su esclavo. La carga de un hombre cayó de su burro y pidió ayuda. Abd Allah dijo a su esclavo que dejara la cesta, se pusiera la capa en la cabeza, llevara la carga con su esclavo a la casa del vecino, luego se puso la capa y fue al tribunal. En la ciudad se sentó para sentarse y dictó una sentencia; el hombre condenado por ella comenzó a hablar, y el resto de la frase está distorsionada en el escaneo y no se menciona aquí. El informe continúa diciendo que el juez se puso la mano sobre la cabeza y la golpeó, y el condenado huyó; el juez dejó su cesta y su registro y también huyó; posteriormente solo se le supo que fue guardia en la frontera durante un día. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/392}
+## Campaña de El Gouna y su eliminación
+Abu Abdullah al-Sulaymi, el jurista, narra de Yahya ibn Mutarrif que un día Abdullah ibn Khalid estaba a punto de celebrar el consejo de jueces y su túnica estaba alrededor del cuello de su sirviente. Se abalanzó sobre un hombre que lo llevó desde su burro y le dijo: Ayúdame a llevar esto. Abdullah dijo a su sirviente: Ponte el juneh y ponte su capa sobre la cabeza. Lo llevó con su sirviente sobre el vecino del hombre, luego se puso la capa y se dirigió al consejo. Un día, se sentó en Medina como juez y decidió algo. El condenado pronunció una frase misteriosa durante el escaneo que no se confirmó aquí. Luego el juez puso la mano sobre su cabeza, le golpeó la cabeza con la mano y dijo palabras vagas durante el escaneo. Dejó su abrigo y su corte y huyó, a solo un día de distancia de él, en la guardia fronteriza. {{H 10/392}}

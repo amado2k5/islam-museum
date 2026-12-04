@@ -2,17 +2,21 @@
 id: person/al-bayhaqi-abu-bakr-ahmad-ibn-al-husayn
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/person/al-bayhaqi-abu-bakr-ahmad-ibn-al-husayn.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-bayhaqi-abu-bakr-ahmad-ibn-al-husayn.md}
 ---
+
 ## Resumen
-El imán, memorizador de hadices, teórico del derecho y jurista Abu Bakr Ahmad ibn al-Husayn ibn Ali ibn Musa al-Bayhaqi al-Khusrawjirdi, el sheij de la sunna y tradicionista de su época; nació en 384/994, murió en Nishapur en 458/1066 y fue enterrado en Khusrawjird {cite:encyclopaedia-of-islam-2 vol. 1 p. 1190}.
+El imán y erudito del hadiz y jurista Abu Bakr Ahmad ibn al-Husayn ibn Ali ibn Musa al-Bayhaqi al-Khasrojerdi, jeque de la Sunna en su época y erudito de hadiz de su época; nacido en 384 H (994 d.C.), murió en Nishapur en 458 H (1066 d.C.) y fue enterrado en Khosrowjerd. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1190}.
 
 ## Su vida
-Transmitió de al-Hakim Abu Abd Allah Muhammad ibn Abd Allah al-Nisaburi y de otros, y viajó por muchas tierras en busca de hadices hasta que se dijo que sus maestros sumaban unos cien; en credo era asharí y, de carácter, frugal, piadoso y erudito {cite:encyclopaedia-of-islam-2 vol. 1 p. 1190}. A comienzos de 445/1053 la prueba golpeó Nishapur: el visir Amid al-Mulk al-Kunduri ordenó maldecir a los innovadores desde los púlpitos y la dirigió contra los asharíes. Al-Bayhaqi se encontraba entonces en la ciudad de Bayhaq; cuando le llegó la noticia, le afligió, y escribió a al-Kunduri su famosa carta en defensa de al-Ash'ari, pidiéndole que apagara el fuego y abandonara las maldiciones {cite:tabaqat-shafiiyya-subki pp. 269-276}. Se unió entonces al éxodo de los eruditos y realizó la peregrinación con Abu al-Qasim al-Qushayri y otros, mientras el imán al-Haramayn al-Juwayni partía hacia el Hiyaz, donde recibió su título {cite:tabaqat-shafiiyya-subki pp. 271-272}.
+Narró de Al-Hakim Abu Abdullah Muhammad bin Abdullah Al-Naysaburi y otros, y viajó a muchas tierras en busca de hadices, hasta el punto de que se decía que sus maestros llegaron a unos cien jeques; era ash'ari en creencia, piadoso, modesto y sabio. {cite:encyclopaedia-of-islam-2 vol. 1 p. 1190}. A comienzos del año 445 H, ocurrió una sedición en Nishapur, durante la cual el visir, el comandante real al-Kandari, ordenó la maldición de los innovadores sobre los púlpitos, usándola como pretexto para mencionar a los Ash'aris. En ese momento, al-Bayhaqi estaba en la ciudad de Bayhaq, pero al recibir la noticia, se consternó y escribió a al-Kandari su famosa carta defendiendo al jeque Abu al-Hasan al-Ash'ari, pidiéndole que extinguiera la rebelión y dejara de maldecir {cite:tabaqat-shafiiyya-subki pp. 269-276}. Luego emigró con los eruditos, realizando el Hajj con el profesor Abu al-Qasim al-Qushayri y un grupo. El imam al-Haramayn al-Juwayni fue al Hijaz y recibió su nombre en honor a él {cite:tabaqat-shafiiyya-subki pp. 271-272}.
 
-## Obras y muerte
-Fue un autor prolífico, y se dice que sus obras llegan a mil cuadernillos; la más famosa es el Sunan al-Kubra, del que al-Subki dijo que no conocía nada igual en precisión, ordenación y calidad, junto con el Dala'il al-Nubuwwa, al-Adab y al-I'tiqad wa-l-Hidaya; el imán al-Haramayn elogió sus escritos en apoyo de la escuela shafi'í {cite:encyclopaedia-of-islam-2 vol. 1 p. 1190}. Hacia el final de su vida se trasladó a Nishapur y permaneció allí hasta su muerte en 458/1066 {cite:encyclopaedia-of-islam-2 vol. 1 p. 1190}.
+## Sus obras y muerte
+Fue un autor prolífico hasta el punto de que se decía que sus obras alcanzaban mil cuadernos, el más famoso de los cuales es 'Al-Sunan Al-Kubra', que Al-Subki dijo no conocer igual en precisión, organización o calidad. También fue autor de 'Dalail al-Nubuwwah', 'Al-Adab' y 'Al-I'tiqad wa al-Hidayah'. Elogió las obras del imam al-Haramayn en apoyo a la escuela Shafi'i {cite:encyclopaedia-of-islam-2 vol. 1 p. 1190}. En sus últimos años, se trasladó a Nishapur y permaneció allí hasta su muerte en 458 H (1066 d.C.). {cite:encyclopaedia-of-islam-2 vol. 1 p. 1190}.
 
 ## Obras en el corpus OpenITI
-El corpus OpenITI contiene 26 obras bajo el identificador de autor 0458Bayhaqi, entre ellas: Adab; Ahkam Quran Li Shafici; Arbacuna Sughra; Asma Wa Sifat. {cite:openiti-corpus 0458Bayhaqi}
+El blog OpenITI de este autor conserva 26 obras bajo el identificador 0458Bayhaqi, entre ellas: Al-Adab de Al-Bayhaqi, Ahkam Al-Qur'an de Al-Shafi'i - la colección de Al-Bayhaqi, El libro de los Cuarenta Menores, Al-Asma' wa Sifat de Al-Bayhaqi. {cite:openiti-corpus 0458Bayhaqi}
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta lo identifica como Abu Bakr Ahmad ibn al-Husayn al-Khosrowjerdi al-Khurasani, el memorizador, el erudito, Sheikh al-Islam, erudito del hadic, jurista shafi'í, nacido en 384 H, contento con lo pequeño, asceta, piadoso y uno de los compañeros veteranos del gobernante {cite:islamenc 108/10320}.

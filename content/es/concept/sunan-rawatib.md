@@ -2,8 +2,8 @@
 id: concept/sunan-rawatib
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/sunan-rawatib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/sunan-rawatib.md}
 ---
 ## Definición
 Rawatib es el plural de ratiba, de "la cosa establecida y duradera"; las sunnas regulares se llaman así porque es lícito mantenerlas constantemente. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9848} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9849}
@@ -59,7 +59,7 @@ Los Malikis componen solo la sunna del amanecer entre las oraciones voluntarias.
 Los Hanbalis compensan las sunnas regulares perdidas con las oraciones obligatorias cuando son pocas; cuando muchos, es mejor dejarlas, excepto la sunna del amanecer, que está compuesta por cuántas. Una esposa o trabajador contratado puede rezar las sunnas regulares con la oración obligatoria, ya que la sigue. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9859}
 
 ## En las lecciones de Ahmad Farid 'El barco'
-En [[work/the-boat-ahmad-farid|'El Barco']] [[person/ahmad-farid|, Ahmad Farid]] concede a los doce rak'as al día además de las oraciones obligatorias como primer ejemplo de oración supererogatoria, según el hadiz de [[person/umm-habiba-bint-abi-sufyan|um Habiba]] según el cual quien las reza en un día y una noche tiene construida una casa para él en el paraíso. {cite:assabile-ahmad-farid the-boat/ep10 00:01:30} {cite:assabile-ahmad-farid the-boat/ep10 00:02:00} Los coloca tras cumplir las obligaciones, entre las obras por las que un siervo se acerca a Dios hasta que Dios le ame. {cite:assabile-ahmad-farid the-boat/ep10 00:01:00}
+En [[work/the-boat-ahmad-farid|'El barco']] [[person/ahmad-farid|Ahmad Farid]] otorga a los doce rak'as un día además de las oraciones obligatorias como primer ejemplo de oración supererogatoria, del hadiz de [[person/umm-habiba-bint-abi-sufyan|Um Habiba]] que quien los reza día y noche hace construir una casa para él en el paraíso. {cite:assabile-ahmad-farid the-boat/ep10 00:01:30} {cite:assabile-ahmad-farid the-boat/ep10 00:02:00} Los coloca tras el cumplimiento de las obligaciones, entre las obras por las que un siervo se acerca a Dios hasta que Dios le ame. {cite:assabile-ahmad-farid the-boat/ep10 00:01:00}
 
 ## En el programa 'Ahalina' de Abd al-Rahman Mansour
-[[person/abd-al-rahman-mansour|Abd al-Rahman Mansour]] aconseja en su programa [[work/ahaleena|'Ahalina']] que un niño en la edad avanzada sea llevado gradualmente a las oraciones voluntarias una vez que esté firme en las obligatorias, nombrando entre ellos doce rak'as enfatizados cada día, y diciendo esto también debe ir paso a paso, como hacían las oraciones obligatorias. {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:00} {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:30} En la niñez media, cuenta la alabanza a un niño que ama las oraciones voluntarias entre las recompensas que un padre puede ofrecer. {cite:assabile-abd-al-rahman-mansour ahaleena/ep08 00:12:30}
+[[person/abd-al-rahman-mansour|Abd al-Rahman Mansour]] asesora en su programa [[work/ahaleena|'Ahalina']] Que un niño en la edad tardía sea llevado gradualmente a las oraciones voluntarias una vez que esté firme en las obligatorias, nombrando entre ellos a doce Rak'as un día, y decir esto también debía ir paso a paso, como hacían las oraciones obligatorias. {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:00} {cite:assabile-abd-al-rahman-mansour ahaleena/ep09 00:13:30} En la infancia media, considera elogios a un niño que ama las oraciones voluntarias entre las recompensas que un padre puede dar. {cite:assabile-abd-al-rahman-mansour ahaleena/ep08 00:12:30}

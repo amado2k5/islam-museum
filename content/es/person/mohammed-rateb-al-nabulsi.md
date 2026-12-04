@@ -2,8 +2,8 @@
 id: person/mohammed-rateb-al-nabulsi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mohammed-rateb-al-nabulsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mohammed-rateb-al-nabulsi.md}
 ---
 ## Resumen
 Mohammed Rateb al-Nabulsi es un predicador y escritor sirio, nacido en Damasco el 29 de enero de 1938. Enseñó en la Universidad de Damasco durante unos treinta años, se hizo famoso por sus lecciones y charlas sobre la inimitabilidad científica (i'jaz) del Corán y la Sunna y por su serie sobre los nombres de Dios y el carácter del Profeta (al-Shama'il), y es el fundador y gestor de la Enciclopedia en línea de Ciencias Islámicas de Nabulsi. {cite:wikipedia-mohammed-rateb-al-nabulsi-ar} {cite:wikipedia-mohammed-rateb-al-nabulsi-en}

@@ -2,8 +2,8 @@
 id: person/ali-hajji-of-akusha
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ali-hajji-of-akusha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ali-hajji-of-akusha.md}
 ---
 # Ali-Hajji de Akusha
 
@@ -15,7 +15,7 @@ Nació en 1847 en la aldea de Akusha, entonces perteneciente a la Unión Akusha-
 
 Ali consideró abandonar Daguestán para continuar sus estudios, pero As-Suguri le convenció para que permaneciera y alcanzara renombre en su tierra natal. En 1890, por recomendación del imán de la mezquita congregacional de Akusha, le sucedió como qadi de la mezquita; el artículo en inglés señala una versión controvertida sobre si sucedió a Gadzhilaali tras su jubilación o tras su muerte. Ese mismo año realizó el hajj, tras lo cual llevó un turbante verde y añadió "Hajji" a su nombre. Tuvo muchos murids en los distritos de Temir-Khan-Shura, Dargin y Kaytago-Tabasaran, cuyas poblaciones le tenían gran respeto, y figuras religiosas y gente común de todo Daguestán acudieron a él para resolver cuestiones disputadas. {cite:wikipedia-ali-hajji-of-akusha-en} {cite:wikipedia-ali-hajji-of-akusha-ru}
 
-La leyenda local en Akusha cuenta que rechazó un qotan (pasto) ofrecido por un comerciante de Derbent cuyas propiedades familiares había distribuido según la sharía, una vez que supo que la riqueza había sido adquirida de forma deshonesta, declarando que no pertenecía a la familia sino al pueblo; y su hijo Muhammad recordó que se negó a permitir que un funcionario local realizara el hajj hasta que éste le devolviera primero los sobornos que había recibido. Fue crítico con el gobierno imperial ruso y apoyó el movimiento anti-clerks en Daguestán de 1913–1914; fue condenado a tres años de prisión por su crítica al gobierno, su promoción del islam y su condena a los no musulmanes. A pesar de ello, participó en la ceremonia de noviembre de 1914 en la que se saludó al emperador Nicolás II en la estación de Derbent mientras el emperador viajaba para observar la campaña del Cáucaso durante la Primera Guerra Mundial. {cite:wikipedia-ali-hajji-of-akusha-en} {cite:wikipedia-ali-hajji-of-akusha-ru}
+La leyenda local en Akusha cuenta que rechazó un qotan (pasto) ofrecido por un comerciante de Derbent cuya propiedad familiar había distribuido según la sharia, una vez que supo que la riqueza había sido adquirida de forma deshonesta, declarando que no pertenecía a la familia sino al pueblo; y su hijo Muhammad recordó que se negó a permitir que un funcionario local realizara el hajj hasta que este le devolviera primero los sobornos que había recibido. Fue crítico con el gobierno imperial ruso y apoyó el movimiento anti-secretarios de 1913–1914 en Daguestán; fue condenado a tres años de prisión por su crítica al gobierno, su promoción del islam y su condena a los no musulmanes. A pesar de ello, participó en la ceremonia de noviembre de 1914 en la que se saludó al emperador Nicolás II en la estación de Derbent mientras el emperador viajaba para observar la campaña del Cáucaso durante la Primera Guerra Mundial. {cite:wikipedia-ali-hajji-of-akusha-en} {cite:wikipedia-ali-hajji-of-akusha-ru}
 
 ## Revolución y Guerra Civil
 

@@ -2,12 +2,12 @@
 id: person/usayd-ibn-asim
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/usayd-ibn-asim.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/usayd-ibn-asim.md}
 ---
 ## Resumen
-Abu al-Husayn Usayd ibn Asim ibn Muhammad; él y su hermano Muhammad ibn Ali siguieron el camino de los compañeros de Sufyan al-Thawri en conocimiento, culto y conducta noble. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le menciona una nota en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], impreso número 675, secuencia 676, en la página 394. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}
+Abu al-Husayn Usayd ibn Asim ibn Muhammad; él y su hermano Muhammad ibn Ali siguieron el camino de los compañeros de Sufyan al-Thawri en conocimiento, culto y conducta noble. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da un aviso en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], número impreso 675, secuencia 676, en la página 394. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}
 
 ## Sus oraciones y la respuesta
 Cuando el cuidado y la enfermedad descendieron, la gente recurrió a sus oraciones y encontró una respuesta de inmediato; vinieron a ellos desde tierras lejanas, pidieron sus oraciones en sus aflicciones y vieron la respuesta. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/394}

@@ -2,18 +2,14 @@
 id: person/al-dahhak-ibn-khalifa
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-dahhak-ibn-khalifa.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-dahhak-ibn-khalifa.md}
 ---
 ## Résumé
-Ibn Hisham le nomme parmi les personnes présentes dans la maison de Suwaylim lorsque Talha y mit le feu ; il s’échappa par l’arrière de la maison, se brisa la jambe et prononça des vers à ce sujet. {cite:ibn-hisham-saqqa 4/160}
+Ibn Hisham se souvient de lui parmi ceux de la maison de Suwaylam lorsqu'il fut brûlé par la montée ; il quitta l'arrière de la maison, se cassa la jambe et récita des vers à ce sujet. {cite:ibn-hisham-saqqa 4/160}
 
-## Dans l’expédition de Tabuk
-Ibn Hisham le nomme dans le récit de l’incendie de la maison de Suwaylim : il passa par l’arrière de la maison et se brisa la jambe ; ses compagnons sortirent et s’échappèrent. {cite:ibn-hisham-saqqa 4/160} Des vers qu’il prononça à ce sujet lui sont attribués, disant qu’il ne recommencerait pas. {cite:ibn-hisham-saqqa 4/160}
+## Lors de l'expédition de Tabuk
+Ibn Hisham le mentionna dans le récit de l'incendie de la maison de Suwaylam : Il s'introduisit par l'arrière de la maison et se cassa la jambe ; ses compagnons s'enfuirent encore et encore. {cite:ibn-hisham-saqqa 4/160} Il lui attribue des versets qui parlent de lui, disant qu'il ne le fera plus jamais. {cite:ibn-hisham-saqqa 4/160}
 
-## Notes sur la source et marques de doute
-- Le texte ne le rattache pas à une tribu et ne déclare ici ni son islam ni son hypocrisie, au-delà de la description générale du groupe comme « hypocrites » dans le récit.
+## Notes de source et marqueurs de doute
+- Le texte ne l'attribue à aucune tribu, ni mentionne son islam ou son hypocrisie, sauf pour la description générale du groupe comme « hypocrites » dans le rapport.

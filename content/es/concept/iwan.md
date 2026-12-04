@@ -2,12 +2,12 @@
 id: concept/iwan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/iwan.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/iwan.md}
 ---
-## Visión general
-El iwan es un salón abovedado abierto por un lado hacia un patio, una antigua característica arquitectónica que se remonta a la época preislámica parto y sasánida. {cite:yeomans-islamic-cairo-2006 p.116} Yeomans escribe que el plan introvertido de iwanes frente a frente a frente a otro al otro lado de una corte deriva de Persia. {cite:yeomans-islamic-cairo-2006 p.116}
+## Resumen
+El iwan es un salón abovedado abierto por un lado sobre un patio, un elemento arquitectónico antiguo que data de la arquitectura parta y sasánida anterior al islam. {cite:yeomans-islamic-cairo-2006 p.116} Youmans dice que el plan autosuficiente, es decir, iwans reuniéndose alrededor de un patio, es de origen persa. {cite:yeomans-islamic-cairo-2006 p.116}
 
-## En la madrasa
-La enseñanza se llevaba a cabo en los iwans: en la [[building/al-madrasa-al-salihiyya-cairo|Salihiyya]] de El Cairo (1242) cada corte tenía dos iwans, en los lados de qibla y noroeste, con habitaciones para estudiantes en los otros dos; en el ala norte el iwan noroeste servía a los Malikis y el iwan de qibla a los Shafi'is. {cite:yeomans-islamic-cairo-2006 p.116} {cite:yeomans-islamic-cairo-2006 p.117} Yeomans señala que la Salihiyya no fue la primera madrasa en traer el patio del iwan a Egipto, sino la más antigua que se conserva, con gran influencia en la arquitectura cairena posterior; la asimetría de su plan proviene de la conciliación de las calles públicas existentes con la dirección de La Meca. {cite:yeomans-islamic-cairo-2006 p.116} {cite:yeomans-islamic-cairo-2006 p.117}
+## En el colegio
+La enseñanza se impartía en iwans, ya que en [[building/al-madrasa-al-salihiyya-cairo|Escuela Al-Salihiyah]] En El Cairo (1242 d.C.), cada patio está dominado por dos iwans en los lados Qibla y noroeste, con habitaciones para estudiantes en los otros dos lados. El iwan noroccidental está destinado a la familia Maliki, y el iwan de qibla es para los Shafi'is en el ala norte. {cite:yeomans-islamic-cairo-2006 p.116} {cite:yeomans-islamic-cairo-2006 p.117} Youmans considera que Al-Salihiya no fue la primera escuela en introducir el patio iwan en Egipto, pero es la escuela más antigua que se conserva, y su instalación tuvo un profundo impacto en la arquitectura posterior de El Cairo; la asimetría en su plano se debe a la armonía entre las carreteras públicas existentes y la dirección de la Qibla. {cite:yeomans-islamic-cairo-2006 p.116} {cite:yeomans-islamic-cairo-2006 p.117}

@@ -2,26 +2,22 @@
 id: person/abdul-bari-al-thubaiti
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdul-bari-al-thubaiti.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdul-bari-al-thubaiti.md}
 ---
 
-# Abdul Bari Al-Thubaiti
+# Abd al-Bari al-Thubaiti
 
 ## Résumé
 
-Abdul Bari Al-Thubaiti (né en 1960 à La Mecque) est un imam et récitant saoudien : imam invité pour les prières de tarawih à la Mosquée sacrée de 1990 à 1993, et imam et khatib de la Mosquée du Prophète à Médine depuis 1994, docteur en fiqh de l'université islamique de Médine. {cite:wikipedia-abdul-bari-al-thubaiti-en}{cite:wikipedia-abdul-bari-al-thubaiti-ar}
+Abdul Bari Al-Thubaiti (né en 1960 à La Mecque) est un imam et récitateur saoudien : imam invité pour les prières de Taraweeh à la Grande Mosquée entre 1990 et 1993, et imam et prédicateur de la mosquée du Prophète depuis 1994. Il est titulaire d'un doctorat en droit de l'Université islamique de Médine. {cite:wikipedia-abdul-bari-al-thubaiti-ar}{cite:wikipedia-abdul-bari-al-thubaiti-en}
 
-## Vie et imamats
+## Sa vie et ses imamats
 
-Il naquit à La Mecque en 1960 (1380 H), y fut scolarisé et mémorisa le Coran jeune ; il obtint sa licence et son master à l'université du roi Abdulaziz et un doctorat en fiqh à l'université islamique de Médine en 2001, et enregistra l'intégralité du Coran pour la radio saoudienne dès 1978. Enfant, il enseignait la mémorisation dans les mosquées de La Mecque, et il supervisa plus tard des cercles coraniques à Djeddah. {cite:wikipedia-abdul-bari-al-thubaiti-ar}{cite:wikipedia-abdul-bari-al-thubaiti-en}
+Il est né à La Mecque en 1960 (1380 H), y a reçu son éducation et a mémorisé le Coran dès son plus jeune âge. Il a obtenu sa licence et sa maîtrise à l'Université King Abdulaziz ainsi qu'un doctorat en droit à l'Université islamique de Médine en 2001. Il a enregistré l'intégralité du Coran pour Kingdom Radio au début de 1978. Il a enseigné la mémorisation lorsqu'il était enfant dans les mosquées de La Mecque, puis a supervisé des cercles de mémorisation à Djeddah. {cite:wikipedia-abdul-bari-al-thubaiti-ar}{cite:wikipedia-abdul-bari-al-thubaiti-en}
 
-Il dirigea les tarawih à la Mosquée sacrée pendant quatre saisons de ramadan à partir de 1990, et fut nommé en 1994 imam et khatib de la Mosquée du Prophète. {cite:wikipedia-abdul-bari-al-thubaiti-en}{cite:wikipedia-abdul-bari-al-thubaiti-ar}
+Il fut la mère de Taraweeh à la Grande Mosquée pendant quatre saisons du Ramadan à partir de 1990, et fut nommé en 1994 imam et prédicateur de la mosquée du Prophète. {cite:wikipedia-abdul-bari-al-thubaiti-ar}{cite:wikipedia-abdul-bari-al-thubaiti-en}
 
-## Maladie et fonctions réduites
+## Sa maladie et la réduction de ses fonctions
 
-À partir de 2008–09, la maladie — l'article arabe évoque une affection des cordes vocales, l'article anglais un cancer de la thyroïde — l'empêcha de diriger les prières à voix haute, et après de brefs retours (l'asr seulement en 2011, puis le fajr en 2012) son imamat public resta limité, bien qu'il continuât à prononcer des sermons occasionnels. {cite:wikipedia-abdul-bari-al-thubaiti-ar}{cite:wikipedia-abdul-bari-al-thubaiti-en}
+Depuis 2008–2009, sa maladie — l'article arabe mentionne une maladie des cordes vocales et l'article anglais mentionne un cancer de la thyroïde — cessa de diriger les prières bruyantes, et après deux brefs retours (Asr seulement en 2011, puis Fajr en 2012), son imamat public resta limité, bien qu'il ait continué à prononcer des sermons sporadiques. {cite:wikipedia-abdul-bari-al-thubaiti-ar}{cite:wikipedia-abdul-bari-al-thubaiti-en}

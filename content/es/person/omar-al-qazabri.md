@@ -2,23 +2,23 @@
 id: person/omar-al-qazabri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/omar-al-qazabri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/omar-al-qazabri.md}
 ---
 
 # Omar al-Qazabri
 
 ## Resumen
 
-Omar al-Qazabri (nacido el 4 de agosto de 1974) es un recitador e imán marroquí, imán de la [[building/hassan-ii-mosque|mezquita Hassan]] II en Casablanca desde el Ramadán de 2005 y predicador en la mezquita al-Nasim de la ciudad. {cite:wikipedia-omar-al-qazabri-ar} {cite:wikidata-omar-al-qazabri}
+Omar al-Qazabri (nacido el 4 de agosto de 1974) es un recitador e imán marroquí de la [[building/hassan-ii-mosque|Mezquita Hassan II]] en Casablanca desde el Ramadán de 2005 y predicador en la mezquita al-Nasim de la ciudad. {cite:wikipedia-omar-al-qazabri-ar} {cite:wikidata-omar-al-qazabri}
 
 ## Primeros años
 
-Aprendió el Corán de niño de su padre, Ahmad al-Qazabri, un erudito de [[place/marrakesh|Marrakech]], y lo completó a los once años; en una entrevista con Iqraa TV dice que su padre dejó la huella más grande en su vida. Obtuvo su certificado de educación secundaria tradicional en la escuela Ibn Yusuf de Marrakech. {cite:wikipedia-omar-al-qazabri-ar}
+Aprendió el Corán de niño de su padre, Ahmad al-Qazabri, un erudito de [[place/marrakesh|Marrakech]], completándolo a los once años; en una entrevista con Iqraa TV dice que su padre dejó la huella más grande en su vida. Obtuvo su certificado de educación secundaria en educación tradicional en la escuela Ibn Yusuf de Marrakech. {cite:wikipedia-omar-al-qazabri-ar}
 
 ## En Arabia Saudí
 
-Tras la muerte de su padre, fue a Arabia Saudí por invitación de Abd al-Rahman Nasif, propietario de una de las mayores bibliotecas privadas de [[place/jeddah|Yeda]], quien le había escuchado recitar en Casablanca y lo acogió durante cinco años. Asistió a clases en el Instituto Islámico de La Meca en 1997, dirigió la oración del amanecer en la mezquita al-Mi'mar en Jeddah y enseñó tajwid, las lecturas y el tafsir, dirigió las oraciones vespertinas y el tarawih en la mezquita al-Jami'a, y leyó con maestros como Mahmud Isma'il de al-Azhar y el jeque mauritano al-Fah. {cite:wikipedia-omar-al-qazabri-ar}
+Tras la muerte de su padre, se trasladó a Arabia Saudí por invitación de Abd al-Rahman Nasif, propietario de una de las mayores bibliotecas privadas de [[place/jeddah|Jeddah]], que le había escuchado recitar en Casablanca y lo acogió durante cinco años. Asistió a clases en el Instituto Islámico de La Meca en 1997, dirigió la oración del amanecer en la mezquita al-Mi'mar en Jeddah y enseñó tajwid, las lecturas y el tafsir, dirigió las oraciones vespertinas y el tarawih en la mezquita al-Jami'a, y leyó con maestros como Mahmud Isma'il de al-Azhar y el Shaykh mauritano al-Fah. {cite:wikipedia-omar-al-qazabri-ar}
 
 ## De vuelta en Marruecos
 

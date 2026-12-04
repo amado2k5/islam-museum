@@ -2,9 +2,12 @@
 id: concept/hubb-fi-allah
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/hubb-fi-allah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/hubb-fi-allah.md}
 ---
 
 ## Resumen
-El amor por Dios es amar a un hermano por el favor de Dios, más que por parentesco o beneficio mundano. Entre los siete amados por Dios están "dos personas que se amaron en Dios, reuniéndose y separándose por Él" {cite:sahih-al-bukhari 660}, y Sahih Muslim registra "quien ama por Dios, odia por Dios, da por Dios y se abstiene por Dios, ha completado la fe" {cite:sahih-muslim}. El Muwatta de Malik dedica un capítulo al amor mutuo {cite:muwatta-malik}.
+El amor por amor a Dios es cuando un creyente ama a su hermano por causa de Dios, no por parentesco ni beneficio mundano. Se dice que entre los siete a quienes Dios sombrea hay "dos hombres que se aman mutuamente por causa de Dios, que se han reunido sobre él y se han separado de él." {cite:sahih-al-bukhari 660}, y en Sahih Muslim: 'Quien ama a Alá, odia a Alá, da por Alá y se niega a Alá, ha completado la fe.' {cite:sahih-muslim}. Algunos estudiosos la consideran el vínculo de fe más fuerte; y en Muwatta de Malik hay un capítulo sobre el amor {cite:muwatta-malik}.
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta hace que el amor por el amor por Dios y el odio por el amor de Dios sean prueba de la corrección de la fe y de una de sus ramas más importantes. Define el amor por el amor de Dios como una persona que ama a su hermano musulmán porque es un musulmán monoteísta obediente a Dios. {cite:islamenc 114/22387}

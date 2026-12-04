@@ -2,8 +2,8 @@
 id: concept/nutfa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/nutfa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/nutfa.md}
 ---
 ## Resumen
 Nutfa, en el léxico, es el fluido de un hombre o una mujer, y una pequeña cantidad de agua. Es la primera etapa del feto, seguida por el coágulo (alaqa), el bulto (mudgha) y el feto (janin). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15757} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15758}

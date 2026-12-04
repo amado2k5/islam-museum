@@ -2,8 +2,8 @@
 id: person/kazi-nazrul-islam
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/kazi-nazrul-islam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/kazi-nazrul-islam.md}
 ---
 ## Resumen
 Kazi Nazrul Islam fue un poeta, escritor y músico bengalí, nacido el 24 de mayo de 1899 en Churulia, Bengala, y fallecido el 29 de agosto de 1976 en Daca. Es el poeta nacional de Bangladesh y recibe el título de "Poeta Rebelde" (Bidrohi Kobi). {cite:wikipedia-kazi-nazrul-islam-en} {cite:wikipedia-kazi-nazrul-islam-ar}

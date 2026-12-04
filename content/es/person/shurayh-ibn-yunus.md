@@ -2,12 +2,12 @@
 id: person/shurayh-ibn-yunus
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/shurayh-ibn-yunus.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/shurayh-ibn-yunus.md}
 ---
 ## Resumen
-Abu al-Harith Shurayh ibn Yunus. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da el aviso en el 468 del décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], el aviso va de la página 113 a la página 115, y el siguiente aviso, al-Sari al-Saqati, comienza en la página 116. Se le describe como alguien conocido por la perfección del culto y la servidumbre, de quien se tomaron los modales nobles, de quien se extrajeron gran parte de las huellas de la ley y de quien se relacionaron los estados nobles; murió en el año 235 H. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/113}
+Abu al-Harith Shurayh ibn Yunus. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da el aviso 468 en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], el aviso va de la página 113 a la página 115, y el siguiente aviso, al-Sari al-Saqati, comienza en la página 116. Se le describe como alguien conocido por la perfección del culto y la servidumbre, de quien se tomaron los costumbres nobles, de quien se extrajeron gran parte de las huellas de la ley y de quienes estaban relacionados los estados nobles; murió en el año 235 H. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/113}
 
 ## Un sueño
 Ahmad ibn al-Dahhak, uno de los llorones frecuentes, relata que vio a Shurayh en un sueño y preguntó cómo le estaba. Shurayh dijo que había sido perdonado y que su palacio estaba junto al palacio de Muhammad ibn Bishr ibn Ata al-Sakandi. Ahmad dijo: ¡eres más grande para nosotros que Muhammad ibn Bishr! Shurayh dijo: no digas eso; Dios le dio a Muhammad una parte en el sustento de cada hombre y mujer creyentes, porque cada vez que oraba decía: Oh Dios, perdona a los hombres y mujeres creyentes, a los hombres y mujeres musulmanes y a los que están entre ellos. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/113}

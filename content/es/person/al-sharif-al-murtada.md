@@ -2,8 +2,8 @@
 id: person/al-sharif-al-murtada
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-sharif-al-murtada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-sharif-al-murtada.md}
 ---
 ## Visión general
 Abu Talib Ali ibn al-Husayn ibn Musa al-Husayni al-Musawi, el naqib de los talíbíes y jeque y jefe de los chiíes en Irak. Fue imán en el chiismo, la teología, la poesía y la elocuencia, y escribió mucho. Vivió hasta ochenta y un años. {cite:shadharat-dhahab p.264-265}

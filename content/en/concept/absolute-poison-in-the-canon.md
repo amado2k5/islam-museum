@@ -2,10 +2,11 @@
 id: concept/absolute-poison-in-the-canon
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/absolute-poison-in-the-canon.md}
 ---
 ## Summary
-Absolute poison, for Ibn Sina, is what is not changed in its natural form by the body but keeps acting with its power and form unchanged until the body is corrupted. He does not mean that it is not warmed in the body by the innate heat, since most poisons have no effect until so warmed {cite:canon-ibn-sina-print-v1 p.133}.
+Absolute poison, according to Ibn Sina, is what does not change in its natural form by the body but continues to function with its strength and shape without change until the body is corrupted. This does not mean it does not heat the body with innate heat, because most poisons only affect after the body is warm {cite:canon-ibn-sina-print-v1 p.133}.
 
-## Hot and cold poisons
-A poison's nature may be hot, so that its nature assists its specific property of dissolving the spirit, as with viper venom and aconite; or cold, so that its nature assists its property of quenching and weakening the spirit, as with scorpion venom and hemlock and everything that chills {cite:canon-ibn-sina-print-v1 p.133}.
+## Hot and cold toxins
+The nature of poison may be hot, so that its nature helps dissolve the soul, as is the case with snake venom and aconite; or cold, so its nature helps suppress and weaken the spirit, as is the case with scorpion venom, hemlock, and anything that cools {cite:canon-ibn-sina-print-v1 p.133}.

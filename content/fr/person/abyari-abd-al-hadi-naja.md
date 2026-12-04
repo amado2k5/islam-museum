@@ -2,14 +2,10 @@
 id: person/abyari-abd-al-hadi-naja
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-03
-  source: content/en/person/abyari-abd-al-hadi-naja.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abyari-abd-al-hadi-naja.md}
 ---
-## Présentation
-Abd al-Hadi Naja ibn Ridwan ibn Muhammad al-Abyari était un grammairien égyptien formé à al-Azhar. Précepteur des enfants du khédive Isma'il, il fut aussi imam et mufti de l'entourage du khédive Tawfiq. {cite:mawsuat-a3lam-ulama-adaba}
+## Résumé
+Abdulhadi Naja bin Ridwan bin Muhammad Al-Abiyari était un grammairien égyptien qui étudia à Al-Azhar. Il fut mentor des enfants du khédive Ismail et fut imam et mufti du khédive Tawfiq. {cite:mawsuat-a3lam-ulama-adaba}
 
-Les données du musée situent sa naissance en 1236 H (1821 ap. J.-C.) et sa mort en 1305 H (1888 ap. J.-C.), sur la seule foi de cette source ; elles nécessitent donc une source supplémentaire. {cite:mawsuat-a3lam-ulama-adaba}
+Les données du musée mentionnent sa naissance en 1236 H (1821 AD) et sa mort en 1305 H (1888 AD) uniquement grâce à cette source, car des sources supplémentaires sont nécessaires. {cite:mawsuat-a3lam-ulama-adaba}

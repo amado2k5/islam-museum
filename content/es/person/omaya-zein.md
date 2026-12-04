@@ -2,13 +2,13 @@
 id: person/omaya-zein
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/omaya-zein.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/omaya-zein.md}
 ---
-# Omaya Zein
+# Umayya Zain
 
 ## Resumen
-Omaya Zein es una creadora de contenido sobre moda modesta y belleza. Su canal de YouTube (@omayazein) ha logrado una gran audiencia con tutoriales sobre hijabs y turbantes, además de tutoriales de maquillaje y vlogs de belleza. {cite:youtube-omayazein}
+Omaya Zain es una modesta emprendedora de moda y belleza. Su canal de YouTube (@omayazein) ha construido una gran audiencia gracias a clases de hijab y turbantes, junto con clases de maquillaje y blogs de belleza. {cite:youtube-omayazein}
 
-## Canal y vida familiar
-Su tutorial sobre turbantes ha sido visto millones de veces, y también ha publicado tutoriales sobre hijabs en español, incluyendo estilos de verano y una serie de tutoriales en español. En los últimos años, su canal se ha centrado en vlogs familiares con su esposo y en su proceso de fertilidad, que documentó desde el tratamiento hasta el nacimiento de su hijo Adam, además de vlogs sobre el Ramadán y su vida cotidiana. {cite:youtube-omayazein}
+## El canal y la vida familiar
+Sus clases de turbante han sido vistas millones de veces, y también ha publicado lecciones sobre el hiyab en español, incluyendo patrones de verano y una serie de lecciones en español. En los últimos años, su canal se ha centrado en blogs familiares con su marido y su camino hacia la fertilidad, documentándola durante el tratamiento hasta el nacimiento de su hijo Adam, junto con blogs sobre Ramadán y la vida diaria. {cite:youtube-omayazein}

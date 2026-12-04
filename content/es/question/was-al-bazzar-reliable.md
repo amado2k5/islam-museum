@@ -2,34 +2,34 @@
 id: question/was-al-bazzar-reliable
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/question/was-al-bazzar-reliable.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/question/was-al-bazzar-reliable.md}
 ---
 
 ## Resumen
 
-Los críticos del hadiz discrepaban sobre [[person/al-bazzar-abu-bakr-ahmad-ibn-amr|al-Hafiz Abu Bakr al-Bazzar]], autor del [[work/musnad-al-bazzar|Musnad]]: la mayoría lo calificó de digno de confianza y alabó su memoria, mientras que algunos reportan críticas a errores en cadenas y textos. Un estudio universitario de una sección del Musnad de Anas de su obra expone las opiniones y cómo pueden interpretarse. {cite:musnad-bazzar-anas-thesis-1413 p.28} {cite:musnad-bazzar-anas-thesis-1413 p.29} {cite:musnad-bazzar-anas-thesis-1413 p.30}
+Los críticos de los hadices diferían en [[person/al-bazzar-abu-bakr-ahmad-ibn-amr|Al-Hafiz Abu Bakr Al-Bazzar]] Propietario «[[work/musnad-al-bazzar|Musnad]]": La mayoría está comprometida con autenticarlo y elogiar su memorización, y algunos han reportado críticas a su debido a errores en su cadena y texto. Un estudio universitario aborda parte del Musnad de Anas a partir de su Musnad y sus indicaciones. {cite:musnad-bazzar-anas-thesis-1413 p.28} {cite:musnad-bazzar-anas-thesis-1413 p.29} {cite:musnad-bazzar-anas-thesis-1413 p.30}
 
-## Alabanza
+## ¡Alabado por ello
 
-El estudio cita a Ibn Abi Khaythama, contemporáneo (m. 279 H), que fue un pilar del Islam, comparado con Ibn Hanbal por su ascetismo y escrupulosidad; Ya'qub ibn al-Mubarak: «No he visto a nadie más noble que al-Bazzar, ni a un mejor memorizador»; y a su discípulo [[person/abu-al-shaykh-al-isfahani|Abu al-Shaykh al-Isfahani]] (f. 369 H), que fue uno de los memorizadores más destacados del mundo, con el informe de que, después de Ali ibn al-Madini, nadie conocía mejor el hadic. {cite:musnad-bazzar-anas-thesis-1413 p.28} [[person/al-khatib-al-baghdadi-ahmad|Al-Khatib al-Baghdadi]] (f. 463 H) y al-Sam'ani (f. 563 H) dijeron que era digno de confianza y un memorizador que escribió el Musnad, discutió sus hadices y mostró sus defectos; Ibn al-Jawzi lo llamó memorizador de hadices, Ibn al-Qattan al-Fasi el mejor memorizador de hadices, y [[person/al-dhahabi|al-Dhahabi]] el erudito memorizador, autor del extenso Musnad anotado. {cite:musnad-bazzar-anas-thesis-1413 p.28}
+El estudio citaba la afirmación de Ibn Abi Khaythamah, uno de sus contemporáneos (fallecido en 279 H), de que era un pilar del Islam y se parecía a Ibn Hanbal en su ascetismo y piedad, y la frase de Ya'qub ibn al-Mubarak: Nunca he visto a nadie más noble que al-Bazzar o más memorizante, y la declaración de su alumno [[person/abu-al-shaykh-al-isfahani|Abu Sheikh al-Isfahani]] (f. 369 H): Fue uno de los principales memorizadores del mundo, y se narra que no había nadie más sabio en hadiz que Alí ibn al-Madini. {cite:musnad-bazzar-anas-thesis-1413 p.28} Dijo [[person/al-khatib-al-baghdadi-ahmad|Al-Khatib al-Baghdadi]] (f. 463 H) y Al-Sam'ani (f. 563 H): Era digno de confianza y memorizado. Escribió el Musnad, discutió los hadices, explicó sus defectos, e Ibn al-Jawzi lo describió como un memorizador de hadices, y Ibn al-Qattan al-Fasi lo describió como el más memorizador de los hadices.[[person/al-dhahabi|Golden]] Por el erudito Hafiz, autor del gran y razonado Musnad. {cite:musnad-bazzar-anas-thesis-1413 p.28}
 
-## Críticas
+## Habla de ello
 
-[[person/al-daraqutni|Al-Daraqutni]] respondió a una pregunta sobre él: se equivoca encadenado y en textos; relató el Musnad en Egipto de memoria, mirando los libros de otros y relatando de memoria sin sus propios libros, y por eso erró en muchos hadices; la gente habla contra él; Abu Abd al-Rahman [[person/al-nasai|al-Nasa'i]] le criticó. {cite:musnad-bazzar-anas-thesis-1413 p.29} Abu Ahmad al-Hakim (f. 378 H) dijo: se equivoca en cadenas y textos. {cite:musnad-bazzar-anas-thesis-1413 p.29} En otros lugares al-Daraqutni dijo: fiable, a menudo equivocado, confiando en su memoria. {cite:musnad-bazzar-anas-thesis-1413 p.30}
+Muévete [[person/al-daraqutni|Al-Daraqutni]] En respuesta a una pregunta sobre él: comete errores en la cadena de transmisión y en el texto. Narraba desde el Musnad en Egipto para memorizarlo, revisaba los libros de la gente y narraba a quienes los habían memorizado, pero no llevaba libros consigo, así que erró en muchos hadices que se discuten sobre él. Abu Abd al-Rahman le criticó. [[person/al-nasai|Femenino]]. {cite:musnad-bazzar-anas-thesis-1413 p.29} Abu Ahmad al-Hakim (f. 378 H) dijo: Él se equivoca en la cadena de transmisión y en el texto principal. {cite:musnad-bazzar-anas-thesis-1413 p.29} Al-Daraqutni dijo en otro lugar: fiable, comete muchos errores y depende de la memorización. {cite:musnad-bazzar-anas-thesis-1413 p.30}
 
-## La lectura del estudio moderno
+## Orientación de Estudio Contemporáneo
 
-El autor de la tesis sostiene que la crítica se origina en al-Nasa'i, un crítico destacado y estrito, contemporáneo y compañero de al-Bazzar en Egipto, cuando relató su Musnad de memoria, quien quizá escuchó algunos de sus lapsos; que no le ha llegado ninguna declaración detallada sobre él en los libros de al-Nasa'i; que Abu Ahmad al-Hakim y al-Daraqutni explicaron esa crítica general como errores en cadenas y textos; y que Ibn Hajar en al-Lisan señaló algunos de sus errores mientras mostraba que provenían de otros. {cite:musnad-bazzar-anas-thesis-1413 p.29} {cite:musnad-bazzar-anas-thesis-1413 p.30} Compara esto con los mil hadices en los que se culpó a Abu Dawud al-Tayalisi aunque Ibn al-Madini testificó sobre su memoria, sostiene que los errores no son sorprendentes en quien relató tal Musnad de memoria, y señala que quienes lo llamaron digno de confianza son más numerosos. {cite:musnad-bazzar-anas-thesis-1413 p.30}
+El investigador cree que la fuente de la crítica es al-Nasa'i, quien fue uno de los críticos más destacados y estrictos. Fue contemporáneo de al-Bazzar y su compañero en Egipto cuando narró a partir de su Musnad a partir de su memoria. Quizá escuchó algunos de sus conceptos erróneos; que el discurso detallado sobre él no ha llegado a esa información en los libros de al-Nasa'i, y que Abu Ahmad al-Hakim y al-Daraqutni interpretaron esta crítica general como errónea en su cadena y texto, y que Ibn Hajar señaló algunos de sus errores en 'Lisan' y aclaró que procedían de otros. {cite:musnad-bazzar-anas-thesis-1413 p.29} {cite:musnad-bazzar-anas-thesis-1413 p.30} Compara esto con el error de Abu Dawud al-Tayalisi en mil hadices con el testimonio de Ibn al-Madini sobre la memorización, y ve que el error no sorprende a quienes han narrado tal Musnad al memorizarlo, y que el número de autenticadores es mayor. {cite:musnad-bazzar-anas-thesis-1413 p.30}
 
 :::perspectives
-**Suní (la mayoría de los críticos): digno de confianza, memorizador.** Ibn Abi Khaythama, Abu al-Shaykh, al-Khatib, al-Sam'ani, Ibn al-Qattan y al-Dhahabi lo calificaron de fiable y alabaron su memoria. {cite:musnad-bazzar-anas-thesis-1413 p.28}
+**Ahl al-Sunnah (la mayoría de los críticos): Digno de confianza y memorizador.** Ibn Abi Khaythamah, Abu al-Sheikh, al-Khatib, al-Sam'ani, Ibn al-Qattan y al-Dhahabi fueron dignos de confianza y alabados por su memorización. {cite:musnad-bazzar-anas-thesis-1413 p.28}
 
-**Suní (al-Nasa'i, según lo reportaron al-Daraqutni y Abu Ahmad al-Hakim): se equivoca encadenado y en textos.** Porque relató el Musnad en Egipto de memoria sin libros. {cite:musnad-bazzar-anas-thesis-1413 p.29}
+**Ahl al-Sunnah (al-Nasa'i, según lo relataron al-Daraqutni y Abu Ahmad al-Hakim): Él se equivoca en la cadena de transmisión y en el texto.** Porque narró el Musnad en Egipto memorizándolo sin libros. {cite:musnad-bazzar-anas-thesis-1413 p.29}
 
-**Un estudio académico moderno.** La crítica es general, explicada como errores de memoria; quienes lo llamaron fiable son más; eso no disminuye su valor. {cite:musnad-bazzar-anas-thesis-1413 p.29} {cite:musnad-bazzar-anas-thesis-1413 p.30}
+**Un estudio académico contemporáneo.** La crítica es un resumen general explicado por error de memoria, con fuentes más documentadas, lo que no disminuye su valor. {cite:musnad-bazzar-anas-thesis-1413 p.29} {cite:musnad-bazzar-anas-thesis-1413 p.30}
 :::
 
-## Aún no está cubierto aquí
+## Lo que no se menciona aquí
 
-Las opiniones se presentan según lo que informa el estudio universitario; aún no han sido comprobadas en sus fuentes originales (Tarikh Bagdad, Su'alat de al-Daraqutni, Lisan al-Mizan).
+Las afirmaciones aquí se citan del estudio universitario y aún no han sido revisadas en sus fuentes originales ('Tarikh Bagdad', 'Su'alat' de Al-Daraqutni y 'Lisan Al-Mizan').

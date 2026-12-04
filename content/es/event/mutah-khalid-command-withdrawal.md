@@ -2,8 +2,8 @@
 id: event/mutah-khalid-command-withdrawal
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/mutah-khalid-command-withdrawal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/mutah-khalid-command-withdrawal.md}
 ---
 ## Visión general
 Tras la muerte de los tres comandantes en [[event/battle-of-mutah|Mu'tah]], [[person/thabit-ibn-aqram|Thabit ibn Akram]] tomó la bandera pero se negó a tomar el mando. Los musulmanes entonces se reunieron alrededor [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]]. {cite:ibn-hisham-saqqa}

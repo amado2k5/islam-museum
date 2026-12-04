@@ -2,14 +2,14 @@
 id: work/hadith-muhammads-legacy
 lang: es
 source_lang: en
-translators: ["Devin, translation from the English, run ulama-books210-art2b"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art2b", source: "content/en/work/hadith-muhammads-legacy.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/work/hadith-muhammads-legacy.md}
 ---
 ## Resumen
 
-*Hadith: Muhammad's Legacy in the Medieval and Modern World* es un libro de Jonathan A. C. Brown, publicado por Oneworld en Oxford en 2009. {cite:openlibrary-hadith-muhammads-legacy-brown} El catálogo lo presenta como una amplia introducción a la recopilación y la crítica del hadiz; señala que buena parte del derecho islámico procede del hadiz y no solo del Corán, y que la tardía puesta por escrito de muchos relatos planteó a los sabios complejas cuestiones de autenticidad histórica. {cite:openlibrary-hadith-muhammads-legacy-brown}
+*Hadiz: El legado de Mahoma en el mundo medieval y moderno* es un libro de Jonathan A. C. Brown, publicado por Oneworld en Oxford en 2009. {cite:openlibrary-hadith-muhammads-legacy-brown} El catálogo lo describe como una introducción amplia a la recopilación y crítica de los hadices; señala que gran parte de la ley islámica proviene de los hadices y no solo del Corán, y que la posterior redacción de numerosos informes ha planteado a los estudiosos cuestiones complejas sobre la autenticidad histórica. {cite:openlibrary-hadith-muhammads-legacy-brown}
 
 ## Publicación y ediciones
 
-Examina también la controversia sobre el lugar del hadiz en el islam moderno, e incluye un glosario, una amplia bibliografía y diagramas explicativos. {cite:openlibrary-hadith-muhammads-legacy-brown}
+También examina la controversia sobre el lugar del hadiz en el islam moderno, e incluye un glosario, una extensa bibliografía y diagramas explicativos. {cite:openlibrary-hadith-muhammads-legacy-brown}

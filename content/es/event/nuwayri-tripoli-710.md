@@ -2,11 +2,11 @@
 id: event/nuwayri-tripoli-710
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/nuwayri-tripoli-710.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/nuwayri-tripoli-710.md}
 ---
 ## Resumen
-Al-Nuwayri llegó a Trípoli en el mes de Safar del año 710 H (julio de 1310) como *sahib diwan al-insha’* —jefe de la oficina de correspondencia—, reemplazando al alto funcionario Taj al-Din al-Tawil, *mustawfi al-dawla* (f. 711 H); unos meses después, ese mismo año, fue nombrado *nazir al-jaysh* en sustitución de Najm al-Din al-Qasir, quien había fallecido recientemente {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+Al-Nuwayri llegó a Trípoli en un viaje en 710 (julio de 1310) como jefe del Diwan al-Insha—jefe de la oficina de correspondencia—sucediendo al alto funcionario Taj al-Din al-Tuwl, el mustafin estatal (fallecido en 711); y tras varios meses ese mismo año, fue nombrado guardián del ejército, sustituyendo al recientemente fallecido Najm al-Din al-Qasr {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
 
-## Tripoli, según se desprende de su libro
-Durante su estancia en Trípoli, realizó numerosos viajes, por ejemplo, al Alto Egipto y a Damasco, y este destino marcó su obra: describe la conquista de la ciudad por Qalawun, repasa su historia desde la conquista árabe hasta el año 688, y enumera sus *nuwwab* hasta el 725 —a partir de ahí, anota cada año los cambios de amires y funcionarios, las revisiones catastrales, las noticias sobre los nusayríes y los fenómenos climáticos {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.
+## Trípoli en su libro
+Viajó extensamente durante sus años en Trípoli, así como en las ciudades sagradas del Alto Egipto y Damasco, y este nombramiento fue una muestra de su labor: describió la conquista de Qalawun para la ciudad, la documentó desde la conquista árabe hasta el 688 y relató sus sucesores hasta el 725—y luego registró cambios anuales para princesas y funcionarios, reseñas inmobiliarias, noticias sobre la Nusayriyah y fenómenos climáticos {cite:encyclopaedia-of-islam-2 vol. 8 p. 158}.

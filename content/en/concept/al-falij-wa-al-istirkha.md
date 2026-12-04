@@ -2,14 +2,15 @@
 id: concept/al-falij-wa-al-istirkha
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-falij-wa-al-istirkha.md}
 ---
 
-## The word absolutely and specifically
-Falij may be said absolutely and may be said in the specific verified sense: the word falij in the absolute usage may mean what relaxation means, while falij in the specific sense is the relaxation general to one side of the body lengthwise {cite:canon-ibn-sina-print-v2 p.136}
+## The Word is absolute and specific
+The word 'fleej' can be said in an absolute and specific sense: the word 'fleej' in the absolute usage may mean relaxation, while the specific meaning is general relaxation on one side of the body longitudinally {cite:canon-ibn-sina-print-v2 p.136}
 
-## The two kinds of the specific
-Of it is the kind in the side beginning at the neck, where the face and head with it remain sound, and the kind that runs through the whole side from head to foot; the Arabic language points to this meaning by falij, for falj in their tongue may signify a half, a halving {cite:canon-ibn-sina-print-v2 p.136}
+## Kind of two types of type
+The type that starts on the side at the neck, where the face and head remain intact, and the type that extends across the entire side from the head to the foot; the Arabic language refers to this meaning as 'al-falij,' because 'al-falaj' in their language may mean half, that is, half {cite:canon-ibn-sina-print-v2 p.136}
 
-## Its boundary with apoplexy, and its smallness
-If falij takes the organs of the head, were it general to them it would be apoplexy; and of it is what is confined to a single finger {cite:canon-ibn-sina-print-v2 p.136}
+## Its limitations with stroke, and its smallness
+If the phleg takes the head organs, if it were general for them, it would be a stroke; some of them are confined to a single finger {cite:canon-ibn-sina-print-v2 p.136}

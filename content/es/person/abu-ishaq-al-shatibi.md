@@ -2,21 +2,24 @@
 id: person/abu-ishaq-al-shatibi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-ishaq-al-shatibi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-ishaq-al-shatibi.md}
 ---
 ## Resumen
-Abu Ishaq Ibrahim ibn Musa ibn Muhammad al-Lakhmi de Granada, conocido como al-Shatibi, fue un teórico jurídico y memorizador de hadices [[place/granada|de Granada]] y uno de los [[group/maliki-madhhab|imames malikes; murió en el año 790 H. {cite:muwafaqat-draz-ilmiyya p. 1} {cite:muwafaqat-draz-ilmiyya p. 4} Se distingue de]] al-Qasim ibn Firruh al-Shatibi [[person/al-shatibi|, autor del poema sobre las lecturas del Corán]].
+Abu Ishaq Ibrahim ibn Musa ibn Muhammad al-Lakhmi al-Gharnati, conocido como al-Shatibi, erudito y memorizador de Usuli entre el pueblo de [[place/granada|Granada]], de los Imames [[group/maliki-madhhab|Maliki]], murió en 790 H. {cite:muwafaqat-draz-ilmiyya p. 1} {cite:muwafaqat-draz-ilmiyya p. 4} y distingue de [[person/al-shatibi|Al-Qasim bin Firah Al-Shatibi]] El autor del poema en las lecturas.
 
-## Obras
-El editor de la edición Dar al-Kutub al-Ilmiyya enumera, según al-A'lam de al-Zirikli: [[work/al-muwafaqat|al-Muwafaqat fi Usul al-Fiqh]] en cuatro volúmenes; al-Majalis, un comentario sobre el libro de ventas de Sahih al-Bukhari; al-Ifadat wa-l-Inshadat, un tratado literario del que se publicó parte en la revista al-Muqtabas; al-Ittifaq fi Ilm al-Ishtiqaq; Usul al-Nahw; al-I'tisam sobre teoría jurídica en tres volúmenes; y al-Maqasid al-Shafiya fi Sharh Khulasat al-Kafiya en cinco volúmenes, citando a al-Tunbukti que ningún comentario sobre Alfiyya lo iguala en investigación y precisión; y un manuscrito en la biblioteca de Rabat atribuido a él, al-Juman fi Mukhtasar Akhbar al-Zaman. {cite:muwafaqat-draz-ilmiyya p. 4}
+## Sus obras
+El editor de Dar Al-Kutub Al-Ilmiyya Edition cita Al-A'lam de Al-Zarkali de sus libros: "[[work/al-muwafaqat|Acuerdos en los Principios de la Jurisprudencia]]" en cuatro volúmenes; " Al-Majalis", explicando el libro Al-Buyu' de Sahih al-Bukhari; "Al-Ifadat wa al-Inshadat", un tratado sobre literatura del que se publicó un extracto en la revista Al-Muqtabis; "Al-Ittifaq fi 'Ilm al-Ishtiqaq"; "Usul al-Nahw"; "Al-I'tisam" sobre los principios de jurisprudencia en tres volúmenes; y "Al-Maqasid al-Shafiyya fi Sharh Khulasat al-Kafiya" en cinco volúmenes. Cita a Al-Tinbukti diciendo que no fue autor de una investigación o verificación similar sobre Al-Alfiyyah; y menciona un manuscrito atribuido a él en la Biblioteca de Rabat titulado "Al-Juman fi Mukhtasar Akhbar al-Zaman." {cite:muwafaqat-draz-ilmiyya p. 4}
 
-## Su método en sus propias palabras
-En el prefacio de al-Muwafaqat, al-Shatibi dice que pasó mucho tiempo luchando en perplejidad para alcanzar su objetivo y, al registrar las preguntas del libro, se basó en introducciones exhaustivas en lugar de detalles aislados, explicando sus bases transmitidas con consideraciones racionales, para exponer los objetivos del Libro y de la sunna. {cite:muwafaqat-mashhur-ibn-affan-v1 p. 8} {cite:muwafaqat-mashhur-ibn-affan-v1 p. 9} Menciona poner el trabajo ante los profesores cuyas sesiones asistió, uno de los cuales vio un sueño que dio lugar al título al-Muwafaqat. {cite:muwafaqat-mashhur-ibn-affan-v1 p. 10} {cite:muwafaqat-mashhur-ibn-affan-v1 p. 11}
+## Su metodología tal y como él la describe
+Al-Shatibi dice en el sermón de 'Al-Muwafaqat' que pasó un tiempo luchando con la confusión al buscar su propósito, y luego se basó en limitar las cuestiones del Libro a introducciones generales en lugar de detalles individuales, mientras aclaraba sus fundamentos transmitidos con partes de cuestiones racionales, aclarando los objetivos del Libro y de la Sunnah. {cite:muwafaqat-mashhur-ibn-affan-v1 p. 8} {cite:muwafaqat-mashhur-ibn-affan-v1 p. 9} Se menciona que presentó el asunto del Libro a algunos de sus maestros cuyos encuentros asistía, y que uno de ellos tuvo una visión de él, razón por la que se le llamó 'Al-Muwafaqat'. {cite:muwafaqat-mashhur-ibn-affan-v1 p. 10} {cite:muwafaqat-mashhur-ibn-affan-v1 p. 11}
 
-## Su posición en Draz
-Abd Allah Draz sostiene que Dios levantó a Abu Ishaq al-Shatibi en el siglo VIII para corregir la carencia de la teoría jurídica respecto a los objetivos de la ley, y que escribió tras dominar la sunna, los exegetas, el kalam, la teoría jurídica de las primeras autoridades, la ley sustantiva de los mujtahides y el camino de los sufíes. {cite:muwafaqat-draz-ilmiyya p. 7} {cite:muwafaqat-draz-ilmiyya p. 10}
+## Su estatus con Daraz
+Abdullah Daraz cree que Dios preparó a Abu Ishaq al-Shatibi en el siglo VIII para compensar la carencia en la ciencia de los principios respecto a los objetivos de la Sharía. Escribió tras abarcar la Sunnah, las palabras de los comentaristas, las discusiones teológicas, los principios de los primeros eruditos, las ramas de los juristas y el camino de los sufíes. {cite:muwafaqat-draz-ilmiyya p. 7} {cite:muwafaqat-draz-ilmiyya p. 10}
 
-## No cubierto aquí
-No se leyó ninguna biografía detallada que indique su nacimiento, profesores y estudiantes en este lote; solo su fecha de fallecimiento aparece en la portada.
+## Lo que no se menciona aquí
+Este lote no incluía una biografía detallada que mencionara su nacimiento, sus profesores y sus alumnos; la fecha de su muerte se menciona únicamente en la portada.
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta lo identifica como Ibrahim ibn Musa ibn Muhammad Abu Ishaq al-Lakhmi al-Gharnati, conocido como al-Shatibi, jurista y erudito de jurisprudencia islámica. Se menciona que lo más evidente es que nació en Granada y que no era consciente de que la abandonó, y que murió en 790. {cite:islamenc 108/10214}

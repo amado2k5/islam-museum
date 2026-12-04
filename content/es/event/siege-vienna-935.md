@@ -2,15 +2,15 @@
 id: event/siege-vienna-935
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/event/siege-vienna-935.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/siege-vienna-935.md}
 ---
 ## Visión general
-Al-Salabi relata que los ejércitos del [[person/sulayman-al-qanuni|sultán Solimán el Magnífico]] llegaron a las murallas de Viena, capital del Sacro Imperio Romano Germánico, en 1529 d. C., y después se retiraron de ella. {cite:dawlat-uthmaniyya-salabi p. 202}
+El negativo narra que los ejércitos [[person/sulayman-al-qanuni|Sultán Solimán el Grande]] Llegaron a las murallas de Viena, la capital del Sacro Imperio Romano Germánico, en 1529 d.C., y luego se retiraron de ella. {cite:dawlat-uthmaniyya-salabi p. 202}
 
-## El asedio y la retirada
-Al-Salabi sostiene que la longitud de las líneas de comunicación hizo imposible para Solimán la toma de la capital. Añade que Carlos hizo la paz con Francisco para poder dedicarse a combatir a los otomanos y a rescatar la capital de los Habsburgo. {cite:dawlat-uthmaniyya-salabi p. 202}
+## Asedio y retirada
+Al-Nasbi cree que las largas líneas de comunicación hicieron imposible para Suleimán capturar la capital. Añade que Carlos hizo las paces con Francisco para dedicarse a luchar contra los otomanos y salvar la capital de los Habsburgo. {cite:dawlat-uthmaniyya-salabi p. 202}
 
-El conflicto continuó después entre Solimán y las potencias europeas que apoyaban al rey de Hungría por el control de ese reino, hasta la muerte de Solimán. {cite:dawlat-uthmaniyya-salabi p. 202}
+El conflicto continuó entonces entre Suleimán y las potencias europeas que apoyaban al rey de Hungría en el control de ese reino hasta la muerte de Suleimán. {cite:dawlat-uthmaniyya-salabi p. 202}
 
-La fecha del suceso es derivada. {cite:dawlat-uthmaniyya-salabi p. 202}
+Se deriva la fecha del evento. {cite:dawlat-uthmaniyya-salabi p. 202}

@@ -2,27 +2,24 @@
 id: person/al-arqam-ibn-abi-al-arqam
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-arqam-ibn-abi-al-arqam.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-arqam-ibn-abi-al-arqam.md}
 ---
+
 ## Résumé
-Al-Arqam ibn Abi al-Arqam al-Makhzumi al-Qurashi, compté dans Le Nectar cacheté parmi les premiers musulmans de la [[event/al-dawa-al-sirriyya|prédication secrète]] à La Mecque. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}
+Al-Arqam ibn Abi Al-Arqam Al-Makhzumi Al-Qurashi, l'un des premiers musulmans à [[event/al-dawa-al-sirriyya|L'Appel Secret]] À La Mecque, le comptage du nectar scellé {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}.
 
-## Dans Le Nectar cacheté
-Le livre le mentionne avec [[person/abu-salama|Abu Salama ibn Abd al-Asad]], les qualifiant tous deux de Makhzumites, parmi ceux qui suivirent la première avant-garde des premiers musulmans. {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262} Il appartient aux [[group/banu-makhzum|Banu Makhzum]]. {cite:mubarakpuri-raheeq p.76} Le livre revient dans un chapitre ultérieur sur sa maison, où les musulmans se réunissaient.
+## Dans le nectar scellé
+Le livre le mentionne ainsi que [[person/abu-salama|Abu Salama ibn Abd al-Asad]] et les appelèrent les Makhzumiyyin, parmi ceux qui suivirent la première génération des premiers musulmans {cite:mubarakpuri-raheeq p.76} {cite:ibn-hisham-sira 1/245-262}. Il fait partie de l'un des [[group/banu-makhzum|Bani Makhzoom]] {cite:mubarakpuri-raheeq p.76}. Le livre revient à son domicile où les musulmans se sont rassemblés dans un chapitre ultérieur.
 
-## Ce qui n’est pas traité ici
-Ce chapitre du livre ne dit rien de lui au-delà de son entrée précoce dans l’islam. Les autres récits le concernant sont complétés à leur place dans le livre et dans d’autres sources.
+## Ce qui n'est pas mentionné ici
+Ce chapitre du livre ne mentionne que son islam primitif ; tous ses rapports sont complétés à leur emplacement respectif à partir du livre et d'autres sources.
 
 ## Pour les jeunes visiteurs
-Al-Arqam fut l’un des premiers musulmans. Sa maison devint ensuite le lieu où le Prophète rencontrait secrètement ses Compagnons.
+Al-Arqam fut l'un des premiers musulmans, et sa maison devint plus tard le lieu où le Prophète rencontrait secrètement ses compagnons.
 
-## Le récit de l’Encyclopédie de l’Islam
-Al-Arqam ibn Abi al-Arqam, portant la kunya Abu Abd Allah, appartenait au clan Makhzum de La Mecque. Son père était Abd Manaf, et sa mère, généralement dite issue de Khuza’a, porte différents noms selon les sources. Il mourut en 53 H/673 ou 55 H/675, à plus de quatre-vingts ans ; il était donc probablement né vers 594. Il devint musulman très jeune : une source le compte comme le septième converti, une autre comme le douzième. {cite:encyclopaedia-of-islam-2 vol. 1 p. 681}
+## Ce que mentionne l'Encyclopédie islamique
+Al-Arqam ibn Abi Al-Arqam, dont la kunya était Abu Abdullah, était originaire de Banu Makhzum à La Mecque. Son père était Abd Manaf, et sa mère était généralement originaire de Khuza'ah, bien que les sources divergent quant à son nom. Il mourut en 53 H (673 apr. J.-C.) ou 55 H (675 apr. J.-C.), ayant dépassé quatre-vingts ans, et on pense qu'il naquit vers 594 apr. J.-C.. Il embrassa l'islam très jeune ; certaines sources le considèrent comme le septième à embrasser l'islam, tandis que d'autres le considèrent comme le douzième. {cite:encyclopaedia-of-islam-2 vol. 1 p. 681}
 
-## Sa maison
-Vers 614, il offrit à Muhammad l’usage de sa maison sur la colline d’al-Safa, qui fut le centre de la nouvelle communauté jusqu’à la conversion d’Umar ibn al-Khattab. Ibn Sa’d dit souvent que des conversions et d’autres événements eurent lieu lorsque Muhammad était dans la maison d’al-Arqam, ou avant qu’il y entre ; Ibn Hisham ne dit rien sur ce point. Al-Arqam émigra à Médine avec Muhammad et participa à Badr et aux autres principales expéditions, mais sans s’y distinguer particulièrement. La maison, qui contenait un lieu de culte, resta dans la famille jusqu’à son achat par le calife al-Mansur. Elle passa ensuite à al-Khayzuran, mère de Harun al-Rashid, et fut connue comme la maison d’al-Khayzuran. {cite:encyclopaedia-of-islam-2 vol. 1 p. 681}
+## A
+Vers 614 apr. J.-C., Muhammad se vit proposer d'utiliser sa maison sur Tell Safa, qui devint le centre de la nouvelle communauté jusqu'à la conversion d'Umar ibn al-Khattab. Ibn Sa'd affirme à plusieurs reprises que l'islam et d'autres événements se sont produits alors que Muhammad était à Dar al-Arqam ou avant d'y entrer, et qu'Ibn Hisham est resté silencieux à ce sujet. Al-Arqam migra avec Muhammad à Médine et assista à Badr et à d'autres grandes batailles, mais il ne fut en aucun cas en vue. La maison, qui possédait également un lieu de culte, resta dans la famille jusqu'à ce que le calife al-Mansur l'achète, puis elle déménagea à Al-Khayzaran, um Harun al-Rashid, et devint connue sous le nom de Dar Al-Khayzaran. {cite:encyclopaedia-of-islam-2 vol. 1 p. 681}

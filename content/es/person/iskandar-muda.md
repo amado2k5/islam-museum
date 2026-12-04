@@ -2,8 +2,8 @@
 id: person/iskandar-muda
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/iskandar-muda.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/iskandar-muda.md}
 ---
 ## Resumen
 Iskandar Muda (c. 1583 – 27 de diciembre de 1636) fue el duodécimo sultán de Aceh, bajo cuyo mando el sultanato alcanzó su mayor extensión territorial y dominó como la potencia más fuerte y el estado más rico del archipiélago occidental de Indonesia y del estrecho de Melaka. "Iskandar Muda" significa "joven Alejandro", y sus conquistas fueron a menudo comparadas con las de Alejandro Magno. {cite:wikipedia-iskandar-muda-en}

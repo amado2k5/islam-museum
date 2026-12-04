@@ -2,14 +2,14 @@
 id: person/sufyan-ibn-mamar-jumahi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sufyan-ibn-mamar-jumahi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sufyan-ibn-mamar-jumahi.md}
 ---
 ## Resumen
 de Banu Jumah; emigró a Abisinia con sus hijos Janada y Jabir y su esposa Hasana, y pereció en el califato de Umar. {cite:ibn-hisham-saqqa 4/8}
 
 ## En el capítulo de emigrantes abisinios
-Ibn Ishaq lo nombra de Banu Jumah junto a sus hijos Janada y Jabir y su madre Hasana, diciendo que pereció junto a sus dos hijos en el califato de Umar ibn al-Khattab. {cite:ibn-hisham-saqqa 4/8} Coloca a su hermano junto a su madre Shurahbil ibn Hasana con ellos, contando seis hombres de Banu Jumah en esta sección. {cite:ibn-hisham-saqqa 4/8}
+Ibn Ishaq lo nombra Banu Jumah junto con sus hijos Janada y Jabir y su madre Hasana, diciendo que pereció junto a sus dos hijos en el califato de Umar ibn al-Khattab. {cite:ibn-hisham-saqqa 4/8} Él coloca a su hermano junto a su madre Shurahbil ibn Hasana con ellos, contando seis hombres de Banu Jumah en esta sección. {cite:ibn-hisham-saqqa 4/8}
 
 ## Tribu
 Pertenece, según Ibn Ishaq, a [[group/banu-jumah|Banu Jumah]] {cite:ibn-hisham-saqqa 4/8}

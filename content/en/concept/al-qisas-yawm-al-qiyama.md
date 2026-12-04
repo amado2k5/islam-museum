@@ -2,11 +2,12 @@
 id: concept/al-qisas-yawm-al-qiyama
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/al-qisas-yawm-al-qiyama.md}
 ---
 
 ## Overview
-Retaliation on the Day is God's justice among His creatures; no wrong is lost, even between animals {cite:sahih-al-bukhari}.
+Revenge on that day is God's justice among His creatures; He loses no injustice, even among animals {cite:sahih-al-bukhari}.
 
-## In the hadith
-Al-Bukhari records from Abu Hurayra: whoever owes his brother a wrong of honour or anything else should clear it today before there is no dinar and no dirham — if he has good deeds they are taken in the measure of his wrong, and if not, the wronged's bad deeds are loaded onto him {cite:sahih-al-bukhari}. Muslim records that when creatures stand for the reckoning, retaliation is taken for the hornless from the horned {cite:sahih-muslim}. Musnad Ahmad carries among the day's reports the claims of creatures until God decides between them {cite:musnad-ahmad}.
+## In the Hadith
+Al-Bukhari records from Abu Huraira: Whoever owes his brother a bad reputation or anything else should be cleared today before there is not a dinar or a dirham — if he has good deeds that are counted according to his injustice, and if not, the bad deeds of the oppressed are held accountable for him {cite:sahih-al-bukhari}. Muslims record that when creatures stand before the reckoning, vengeance is taken on the hornless ones of the hornless {cite:sahih-muslim}. Musnad Ahmad among today's reports carries the claims of creatures until God decides between them {cite:musnad-ahmad}.

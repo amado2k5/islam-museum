@@ -2,30 +2,27 @@
 id: person/al-ashath-ibn-qays
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-ashath-ibn-qays.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-ashath-ibn-qays.md}
 ---
+
 ## Résumé
-[[person/al-ashath-ibn-qays|Al-Ash’ath ibn Qays]] ibn Ma’dikarib al-Kindi, connu sous la kunya Abu Muhammad. Son nom était Ma’dikarib, et il reçut le surnom d’al-Ash’ath. Muhammad ibn Yazid dit : il avait toujours les cheveux ébouriffés, aussi l’appela-t-on al-Ash’ath. {cite:ibn-hajar-isaba p.70}
+[[person/al-ashath-ibn-qays|Al-Ash'ath ibn Qays]] ibn Ma'dikarib al-Kindi, surnommé Abu Muhammad. Il s'appelait Ma'dikarib, et il fut surnommé al-Ash'ath. Muhammad ibn Yazid déclara : Il avait toujours la tête ébouriffée, c'est pourquoi on l'appelait al-Ash'ath {cite:ibn-hajar-isaba p.70}.
 
-## La délégation
-Ibn Sa’d dit qu’il vint auprès du Prophète en 10 H à la tête de soixante-dix cavaliers de Kinda. Il était l’un des rois de Kinda et détenait le mirba’ du Hadramaout, selon Ibn al-Kalbi. Al-Bukhari et Muslim ont tous deux consigné ses hadiths dans leurs recueils Sahih. {cite:ibn-hajar-isaba p.70}
+## Al-Wafd
+Ibn Sa'd dit : Il vint voir le Prophète en l'an 10 de l'A.H. avec soixante-dix cavaliers venus de Kindah, et il était l'un des rois de Kinda et le propriétaire du district de Hadramaut, comme le rapporte Ibn al-Kalbi. Al-Bukhari et Muslim narrèrent son hadith dans son Sahih {cite:ibn-hajar-isaba p.70}.
 
-## La Ridda
-Al-Ash’ath avait apostasié avec d’autres Kindites. Il fut capturé et conduit à Abu Bakr ; il devint musulman, et Abu Bakr le libéra et le maria à sa sœur Umm Farwa, selon un long récit. {cite:ibn-hajar-isaba p.70} Al-Waqidi rapporte de Zayd ibn Aslam, d’après son père, qu’il entendit al-Ash’ath dire à Abu Bakr lorsqu’il fut amené pendant la Ridda : « Garde-moi pour ta guerre et marie-moi à ta sœur. » Abu Bakr le fit. {cite:ibn-hajar-isaba p.70} Dans le récit d’al-Tabarani, après qu’Abu Bakr l’eut marié à sa sœur, al-Ash’ath tira son épée, entra au marché aux chameaux et se mit à couper les jarrets de chaque chameau et chamelle. Les gens s’écrièrent qu’al-Ash’ath avait renié la foi. Lorsqu’il eut fini, il jeta son épée et dit qu’il n’avait nullement renié la foi : cet homme l’avait marié à sa sœur, et, s’ils avaient été dans leur propre pays, le festin aurait été tout autre. Il dit aux gens de Médine de manger et aux propriétaires des chameaux de venir en prendre le prix. {cite:ibn-hajar-isaba p.70} Dans le récit de Qays ibn Abi Hazim, d’après Isma’il ibn Abi Khalid, al-Ash’ath fit avancer Jarir pour diriger une prière funéraire et dit : il n’a pas apostasié, mais moi, j’avais apostasié. {cite:ibn-hajar-isaba p.70}
+## Apostasie
+Al-Ash'ath avait apostasé parmi ceux qui avaient apostasé parmi les Canadiens, l'avait capturé et amené à Abu Bakr, qui s'était converti à l'islam, qui l'avait ensuite divorcé et marié sa sœur um Farwah, dans une longue histoire {cite:ibn-hajar-isaba p.70}. Al-Waqidi raconte selon Zayd ibn Aslam, de son père, qu'il a entendu Al-Ash'ath dire à Abu Bakr lorsqu'il fut amené à l'apostasie : « Cours-moi jusqu'à ta guerre et marie-moi à ta sœur », et il l'a fait {cite:ibn-hajar-isaba p.70}. Dans le récit d'Al-Tabarani, lorsque Abu Bakr maria sa sœur à lui, Al-Ash'ath débarrassa son épée et entra dans le marché aux chameaux, massacrant tous les chameaux et toutes les femelles. Le peuple cria : « Al-Ash'ath est un incréduleur. » Quand il eut terminé, il dépandit son épée et dit : « Par Dieu, je n'ai pas d'incroyance, mais cet homme m'a mariée à sa sœur. Si nous étions dans notre terre, le festin serait différent. Ô peuple de Médine, mangez, et ô propriétaires de chameaux, venez prendre leur part. » {cite:ibn-hajar-isaba p.70}. Dans le récit de Qays ibn Abi Hazim d'Isma'il ibn Abi Khalid, Al-Ash'ath présenta Jarir lors d'une prière funéraire et dit : « Il n'apostatisa pas, et j'étais déjà revenu. » {cite:ibn-hajar-isaba p.70}.
 
-## Conquêtes et conflits
-Il participa au Yarmuk en Syrie, à al-Qadisiyya et à d’autres batailles en Irak, puis s’établit à [[place/kufa|Kufa]]. Il assista à Siffin avec [[person/ali-ibn-abi-talib|Ali]], et des récits relatent ses rapports avec lui. {cite:ibn-hajar-isaba p.70}
+## Conquêtes et sédition
+Il a vu Yarmouk à Damas, Qadisiyyah et d'autres en Irak, et a vécu à [[place/kufa|Kufa]], et attesté avec [[person/ali-ibn-abi-talib|Ali]] Siffin, et il a des nouvelles avec lui {cite:ibn-hajar-isaba p.70}.
 
-## Mort
-Khalifa, Abu Nu’aym et plusieurs autres dirent qu’il mourut quarante nuits après l’assassinat d’Ali et qu’al-Hasan ibn Ali dirigea la prière funéraire sur lui. On dit aussi qu’il mourut en 42 H. Un récit d’al-Tabarani suggère une mort plus tardive. {cite:ibn-hajar-isaba p.70}
+## Sa mort
+Khalifa, Abu Nu'aym et d'autres ont dit : Il est mort quarante nuits après avoir tué Ali, et Hasan ibn Ali a dirigé la prière funèbre à son sujet. On dit aussi qu'il est mort en l'an 42 H ; et dans un récit d'Al-Tabarani, il existe des preuves qu'il a été retardé dans cette mesure {cite:ibn-hajar-isaba p.70}.
 
-## Dans la Sira d’Ibn Hisham
-Ibn Ishaq rapporte d’al-Zuhri qu’il vint avec quatre-vingts cavaliers de [[group/kinda|Kinda]]. Ils entrèrent dans la mosquée du Prophète les cheveux peignés et les yeux soulignés de khôl, portant des robes de style hiraïte bordées de soie. Le Prophète leur ordonna d’ôter la soie, qu’ils arrachèrent et jetèrent ; voir [[event/delegation-of-kinda|la délégation de Kinda]]. {cite:ibn-hisham-saqqa 4/232} Al-Ash’ath dit : « Nous sommes les fils d’[[person/akil-al-murar|Akil al-Murar]], et tu es le fils d’Akil al-Murar. » Le Prophète sourit, attribua cette affirmation à al-Abbas et à Rabi’a ibn al-Harith et dit : « Nous sommes plutôt les fils d’al-Nadr ibn Kinana. Nous ne calomnions pas notre mère et ne renions pas notre père. » Al-Ash’ath dit : « Par Dieu, je ne laisserai aucun homme le dire sans le frapper quatre-vingts fois. » {cite:ibn-hisham-saqqa 4/232} Ibn Hisham dit qu’al-Ash’ath descend d’Akil al-Murar par ses mères. {cite:ibn-hisham-saqqa 4/232}
+## Dans la biographie d'Ibn Hisham
+Ibn Ishaq raconte d'Al-Zuhri qu'il est arrivé avec quatre-vingts passagers de [[group/kinda|Un peu]] Ils entrèrent dans la mosquée du Prophète avec leurs hommes sur leurs épaules et portant des manteaux de kohl recouverts de soie. Le Prophète leur ordonna d'enlever la soie, de la fendre et de la jeter ; voir [[event/delegation-of-kinda|Sorte de délégation]]. {cite:ibn-hisham-saqqa 4/232} Al-Ash'ath dit : Nous sommes les fils de [[person/akil-al-murar|Mangeur d'amer]] Et tu es le fils du mangeur amer. Le Prophète sourit et attribua cette affirmation à Al-Abbas et à Rabi'ah ibn al-Harith, disant : Au contraire, nous sommes les fils de Nadr ibn Kinana ; nous ne soutenons ni ne soutenons notre mère ni ne retirons à notre père. Al-Ashath dit : Par Dieu, je n'entends aucun homme dire cela, sauf qu'il a été frappé de quatre-vingts ans. {cite:ibn-hisham-saqqa 4/232} Ibn Hisham dit qu'Al-Ash'ath est un enfant qui mange l'amertume des femmes. {cite:ibn-hisham-saqqa 4/232}
 
-## Encyclopédie de l’Islam : le chef de Kinda
-Al-Ash’ath, Abu Muhammad Ma’dikarib ibn Qays, du clan d’al-Harith ibn Mu’awiya, était un chef de Kinda au Hadramaout, connu sous un nom signifiant « aux cheveux ébouriffés ». En 10 H (631), il conduisit la délégation qui offrit la soumission d’une partie de Kinda au Prophète à Médine ; un mariage avec la sœur du Prophète, Kayla, fut arrangé, mais il mourut avant son arrivée. Après la mort de Muhammad, il se révolta et fut assiégé au château d’al-Nudjayr ; Abu Bakr le gracia et le maria à sa propre sœur Umm Farwa. Il combattit au Yarmuk, où il perdit un œil, participa à al-Qadisiyya et s’établit à Kufa comme chef du secteur kindite. À Siffin, il joua un rôle majeur dans les combats et les négociations ; on le présente comme ayant persuadé Ali d’accepter l’arbitrage. Il mourut à Kufa en 40 H (661), à l’époque d’al-Hasan ibn Ali. {cite:encyclopaedia-of-islam-2 vol. 1 p. 745}
+## Dans l'Encyclopédie du contenu islamique
+La carte indique qu'il était un Canadien qui s'est converti à l'islam l'année des délégations et qu'il fut l'un des rois de Kinda. Il s'appelait Maadi Karb, et il était surnommé Al-Ash'ath parce que sa tête était toujours décoiffée. Sa mort est datée de l'an 40 à Koufa, et il est mentionné qu'Al-Hasan ibn Ali pria pour lui {cite:islamenc 108/10223}.

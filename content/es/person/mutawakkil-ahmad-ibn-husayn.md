@@ -2,8 +2,8 @@
 id: person/mutawakkil-ahmad-ibn-husayn
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mutawakkil-ahmad-ibn-husayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mutawakkil-ahmad-ibn-husayn.md}
 ---
 
 ## Visión general
@@ -15,6 +15,6 @@ Ibn Khaldun lo describe como jurista, hombre de letras, erudito de la escuela za
 ## El conflicto con los Banu Rasul
 [[person/mansur-umar-ibn-ali-rasuli|Al-Mansur Umar ibn Ali ibn Rasul]] lo sitió durante un tiempo en la fortaleza de Mala, luego lo liberó y lo sitió desde las fortalezas vecinas. {cite:tarikh-ibn-khaldun-ibar}
 
-En los tiempos de [[person/muzaffar-yusuf-rasulid|al-Muzaffar Yusuf]] poseía veinte fortalezas zaydíes y avanzó hacia Safad y la tomó de manos de los Sulaymanis. Mató a cualquiera que se opusiera a él, hasta que fue asesinado. Los hijos de al-Rassi continuaron llamándole imán. {cite:tarikh-ibn-khaldun-ibar}
+En los tiempos de [[person/muzaffar-yusuf-rasulid|al-Muzaffar Yusuf]] defendió veinte fortalezas zaydíes y avanzó hacia Safad, arrebatándola a los Sulaymanis. Mató a cualquiera que se opusiera a él, hasta que fue asesinado. Los hijos de al-Rassi continuaron llamándole imam. {cite:tarikh-ibn-khaldun-ibar}
 
 El año de su muerte no está confirmado en los datos (alrededor del 648 H); necesita documentación y es motivo de desacuerdo.

@@ -2,12 +2,12 @@
 id: event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma:27b, run locally with Ollama), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: 'translategemma:27b', run: local-mt-es-2026-11-18, source: content/en/event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/ibn-dhi-al-tawq-is-killed-by-abd-allah-ibn-abi-al-faraat-in-dhu-al-hijja-299-ah.md}
 ---
 
 ## Visión general
-El viernes, trece días después del inicio de Dhu al-Hijja del 299 H, Abd Allah ibn Abi al-Faraat captura a Ibn Dhi al-Tawq al-Jayshani junto con un compañero y los mata a ambos. Sus cabezas son enviadas a Mulahiz ibn Abd Allah.
+El viernes, trece días después de Dhu al-Hijjah 299 H, Abdullah ibn Abi al-Furat ibn Dhi al-Tawuq capturó al ejército con uno de sus compañeros y los mató juntos. Envió sus cabezas a Malhaz ibn Abdullah.
 
 ## Detalle
-El libro dice que Abd Allah ibn Abi al-Faraat capturó a Ibn Dhi al-Tawq al-Jayshani y lo mató a él y a otro hombre que estaba con él, y envió sus cabezas a Mulahiz ibn Abd Allah. El autor califica a Ibn Dhi al-Tawq como un hombre que causó muchos problemas y que mostró incredulidad y apostasía; esa es la opinión del autor, que se registra como suya. La frase termina al pie de la página 400 con «y él envió», y continúa en la página 401, donde Ibn al-Fadl envía su ejército contra Abu al-Faraat.
+El libro afirma que Abdullah ibn Abi al-Furat capturó a Ibn Dhi al-Tawq al-Jaishani y lo mató a él y a uno de sus hombres, y envió sus cabezas a Malahiz ibn Abdullah. El autor describe a Ibn Dhi al-Tawuq como un alborotador que declaró abiertamente su incredulidad y apostasía; esta es la sentencia del autor, registrada como propia. La frase termina al final de la página 400 con la frase 'y enviado' y continúa en la página 401, donde Ibn al-Fadl envía su ejército contra Abu al-Fara'at.

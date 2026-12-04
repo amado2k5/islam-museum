@@ -2,12 +2,12 @@
 id: event/birth-ibn-fadl-allah-umari-700
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/birth-ibn-fadl-allah-umari-700.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/birth-ibn-fadl-allah-umari-700.md}
 ---
 
 ## Resumen
-Shihab al-Din Abu al-Abbas Ahmad ibn Yahya ibn Fadl Allah al-Adawi al-Umari nació en Damasco el 3 de Shawwal del año 700 (12 de junio de 1301), en una familia shafi'í ya establecida en la cancillería mameluca; el nasab que él mismo dictó remontaba la línea hasta Umar ibn al-Khattab, de ahí la nisba al-Umari {cite:durar-kamina-jil-1993 1/331} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
+Shihab al-Din Abu al-Abbas Ahmad ibn Yahya ibn Fadlallah al-Adawi al-Umari nació en Damasco el 3 de Shawwal del año 700 (12 de junio de 1301), en una familia shafií ya establecida dentro del círculo mameluco; el linaje dictado por él mismo remontaba el linaje a Umar ibn al-Khattab—de ahí el linaje de al-Umari {cite:durar-kamina-jil-1993 1/331} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
 
 ## Detalles
-Leyó gramática árabe con Kamal al-Din Ibn Qadi Shuhba y los Ahkam al-Sughra con Ibn Taymiyya, se formó en letras con al-Shihab Mahmud y otros, y oyó hadiz de Ibn al-Wazir y al-Hajjar, hasta ser conocido por su ingenio vivo, su memoria firme y su dominio del verso y de la prosa {cite:durar-kamina-jil-1993 1/331-332}.
+Estudió gramática árabe bajo la supervisión de Kamal al-Din ibn Qadi Shibah, y bajo la dirección menor bajo Ibn Taymiyyah. Se formó en literatura bajo la tutela de al-Shihab Mahmoud y otros, y escuchó hadices de Ibn al-Wazir y al-Hajjar, haciéndose famoso por su rápida inteligencia, memoria aguda y dominio de la poesía y la prosa {cite:durar-kamina-jil-1993 1/331-332}.

@@ -2,8 +2,8 @@
 id: person/aziz-sancar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/aziz-sancar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/aziz-sancar.md}
 ---
 ## Resumen
 Aziz Sancar es un bioquímico turco-estadounidense, nacido el 8 de septiembre de 1946 en el distrito de Saur, en la provincia de Mardin, en el sureste de Turquía. Formado como médico, dedicó su carrera a cómo las células reparan el ADN dañado, esclareciendo los mecanismos de reparación de la excisión de nucleótidos en bacterias y posteriormente en humanos. En 2015 compartió el Premio Nobel de Química con Tomas Lindahl y Paul L. Modrich "por estudios mecanicistas de reparación del ADN", convirtiéndose en el segundo turco en ganar un Premio Nobel después de Orhan Pamuk. {cite:nobelprize-aziz-sancar-facts} {cite:wikipedia-aziz-sancar-en}

@@ -2,14 +2,14 @@
 id: event/haramiyya-anarchy-424
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/haramiyya-anarchy-424.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/haramiyya-anarchy-424.md}
 ---
 ## Resumen
-En 424 H Bagdad estaba en conmoción bajo el dominio de los bandoleros, que se apoderaban del dinero de la gente a plena luz del día, mataron a los hombres del jefe de policía y se llevaron mercancías por valor de 10.000 dinares de un solo comerciante {cite:shadharat-dhahab p. 227}.
+En el año 424 H, Bagdad estaba en crisis bajo el dominio de bandidos, que se robaban el dinero de la gente a plena luz del día, mataban al jefe de policía y se quedaban con mercancías valoradas en 10.000 dinares de un solo comerciante {cite:shadharat-dhahab p. 227}.
 
-## Al-Barjami
-La gente irrumpía en las casas, cosa que antes pensaban que nadie podía hacer, por miedo a su jefe al-Barjami. Era conocido por no tocar nunca a una mujer y por no permitir que nadie le quitara nada a una {cite:shadharat-dhahab p. 227}.
+## Barjami
+La gente asaltaba casas, cosa que pensaban que nadie podía hacer, temiendo a su líder Barjami. Se sabía que nunca tocaba a una mujer y no permitía que nadie le quitara nada {cite:shadharat-dhahab p. 227}.
 
-## El agravamiento de los disturbios
-En 426 H el daño de los bandoleros aumentó. Tomaban el dinero abiertamente, mostraban inmoralidad y rompían abiertamente el ayuno en Ramadán, hasta que de hecho controlaron Bagdad {cite:shadharat-dhahab p. 230}.
+## Problemas cada vez más graves
+En 426 H, los daños causados por bandidos aumentaron. Tomaron dinero abiertamente, expusieron la corrupción y quedaron abiertamente sitiados durante el Ramadán, hasta que tomaron efectivamente el control de Bagdad {cite:shadharat-dhahab p. 230}.

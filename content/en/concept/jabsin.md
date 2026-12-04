@@ -2,16 +2,17 @@
 id: concept/jabsin
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/jabsin.md}
 ---
 
 ## Nature and selection
-It is the gypsum stone, white, flaky and translucent; burnt, it becomes finer {cite:canon-ibn-sina-print-v1 p.424}. The footnote calls it jifsin {cite:canon-ibn-sina-print-v1 p.424}.
+It is gypsum, white, flaky, and transparent; and when burned, it becomes softer {cite:canon-ibn-sina-print-v1 p.424}. The Jeffsin entourage calls it {cite:canon-ibn-sina-print-v1 p.424}.
 
 ## Temperament and actions
-Temperament: cold and dry {cite:canon-ibn-sina-print-v1 p.424}. Actions: astringent, placed on the areas of bleeding; it has stickiness, and burnt it becomes finer and dries more {cite:canon-ibn-sina-print-v1 p.424}.
+Temperament: Cold and dry {cite:canon-ibn-sina-print-v1 p.424}. Verbs: Astringent, applied to bleeding areas; it has a stickiness, and when burned, it becomes softer and dries more {cite:canon-ibn-sina-print-v1 p.424}.
 
 ## Uses by organ
-Head: spread on the forehead, or the head wrapped in it, stops nosebleed, especially with Armenian clay, lentil, myrtle water and a little vinegar {cite:canon-ibn-sina-print-v1 p.424}.
-Eyes: mixed with egg white so it does not harden, and placed on bloody ophthalmia {cite:canon-ibn-sina-print-v1 p.424}.
-Poisons: among the choking poisons, and extreme in that {cite:canon-ibn-sina-print-v1 p.424}.
+Head: Spread on the forehead or wrapped around the head, preventing nosebleeds, especially using Armenian clay, lentils, myrtle water, and a little vinegar {cite:canon-ibn-sina-print-v1 p.424}.
+Eyes: mixed with egg whites to prevent hardening, and applied to bloody eyes {cite:canon-ibn-sina-print-v1 p.424}.
+Poisons: Among the suffocating poisons, and severe in them {cite:canon-ibn-sina-print-v1 p.424}.

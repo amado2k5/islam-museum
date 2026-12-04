@@ -2,8 +2,8 @@
 id: person/arshad-nadeem
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/arshad-nadeem.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/arshad-nadeem.md}
 ---
 ## Resumen
 Arshad Nadeem es un lanzador de jabalina pakistaní, nacido en Mian Channu, distrito de Khanewal, Punjab, el 2 de enero de 1997. Es el vigente campeón olímpico y asiático; su lanzamiento de 92,97 metros en los Juegos Olímpicos de París 2024 es un récord olímpico y asiático y el sexto lanzamiento más largo en la historia de la jabalina. {cite:wikipedia-arshad-nadeem-en} {cite:wikipedia-arshad-nadeem-ar}
@@ -21,7 +21,7 @@ En el Campeonato Mundial de 2019 en Doha estableció un récord nacional de 81,5
 
 En Tokio 2020 terminó quinto en la final con 84,62 m, habiendo entrenado previamente en el patio de su casa y en las calles; su padre dijo que no le habían dado un campo de entrenamiento adecuado ni ayuda financiera gubernamental tras clasificarse. En 2022 entrenó en Sudáfrica bajo la dirección de Terseus Liebenberg y terminó quinto en el Campeonato Mundial de Eugene con 86,16 m, siendo el primer pakistaní en llegar a una final de Campeonato del Mundo. {cite:wikipedia-arshad-nadeem-en}
 
-El 7 de agosto de 2022 ganó el oro en los Juegos de la Commonwealth en Birmingham con un récord de 90,18 m — el primer surasiático en superar los 90 metros y el primer oro de atletismo de la Commonwealth para Pakistán desde 1962 — y cinco días después ganó el oro en los Juegos de la Solidaridad Islámica con 88,55 m {cite:wikipedia-arshad-nadeem-en} {cite:wikipedia-arshad-nadeem-ar}
+El 7 de agosto de 2022 ganó el oro en los Juegos de la Commonwealth en Birmingham con un récord de 90,18 m — el primer surasiático en superar los 90 metros y el primer oro de atletismo de la Commonwealth para Pakistán desde 1962 — y cinco días después ganó el oro en los Juegos de la Solidaridad Islámica con 88,55 m. {cite:wikipedia-arshad-nadeem-en} {cite:wikipedia-arshad-nadeem-ar}
 
 Consiguió la plata en el Campeonato Mundial de Budapest 2023 con 87,82 m, la primera medalla de Pakistán en el Campeonato Mundial de Atletismo. {cite:wikipedia-arshad-nadeem-en}
 

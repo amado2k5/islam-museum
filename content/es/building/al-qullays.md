@@ -2,14 +2,14 @@
 id: building/al-qullays
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/al-qullays.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/building/al-qullays.md}
 ---
 ## Visión general
-Al-Qullays: la iglesia que Abraha construyó en Yemen y llamó la Kaaba yemení, para desviar hacia ella la peregrinación de los árabes; el preludio de la campaña del Elefante.
+Al-Qalis: La iglesia construida por Abraha en Yemen y nombrada Kaaba yemení para desviar la peregrinación de los árabes hacia ella — es la precursora de la Campaña del Elefante.
 
 ## La historia
-Una vez que Abraha tuvo en sus manos el gobierno de Yemen, empezó a difundir la religión cristiana con la mayor energía y el más amplio alcance, hasta el punto de construir en Yemen una iglesia llamada la Kaaba yemení, con la intención de desviar hacia ella la peregrinación de los árabes y de demoler la Casa de Dios en La Meca {cite:mubarakpuri-raheeq}.
+Después de que Abraham asumiera el dominio de Yemen, comenzó a difundir el cristianismo con toda su energía y amplitud, llegando incluso a construir una iglesia en Yemen llamada la Kaaba yemení, con el objetivo de convertir a los árabes a la peregrinación y demoler la Casa de Dios en La Meca {cite:mubarakpuri-raheeq}.
 
 ## Para los visitantes jóvenes
-Al-Qullays es una gran iglesia que Abraha construyó para rivalizar con la Kaaba de La Meca; su plan fracasó, como relató el Corán en la sura al-Fil.
+Al-Quliz es una gran iglesia construida por Abraham para competir con la Kaaba en La Meca; pero su plan fracasó, como se menciona en el Corán en la sura Al-Fil.

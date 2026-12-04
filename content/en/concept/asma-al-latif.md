@@ -1,16 +1,21 @@
 ---
 id: concept/asma-al-latif
 lang: en
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-en-2026-12-01, source: content/id/concept/asma-al-latif.md}
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/concept/asma-al-latif.md}
 ---
 
 ## Summary
-Al-Latif: A person honorable to his servants, loyal to them in matters they do not understand. This is the 30th name in the list of the Most Beautiful Names of Allah, as mentioned in the hadith of Abu Huraira by Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in Jala al-Afham {cite:jala-afham-ibn-qayyim}.
+Al-Latif: A respectful person to his servants, loyal to them in matters they do not understand. This is the thirty name in the list of the most beautiful names of Allah, as mentioned in the hadith of Abu Huraira from Al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicates a chapter to explaining these names in Jalal al-Afham {cite:jala-afham-ibn-qayyim}.
 
 ## In the Qur'an
 This name appears in verses, including: [[passage/quran-6-103|6:103]], [[passage/quran-67-14|67:14]].
 
 ## Per year
-He is narrated in the hadith of Abu Huraira: "Indeed, Allah has ninety-nine names, one hundred except one; whoever mentions them will enter Paradise." {cite:sahih-muslim}.
+They narrated in the hadith of Abu Harira: "Allah has ninety-nine names, one hundred except one; and whoever remembers them will enter Paradise." {cite:sahih-muslim}.
+
+## In the Encyclopedia of Islamic Content
+The card defines the name 'Al-Latif' as the one to whom things are not hidden no matter how precise they are, the dutiful to His servants, who is gentle with them and guides them to what is good for them. Its meaning is transmitted from Al-Khattabi, Al-Halimi, Ibn Taymiyyah, Ibn Al-Qayyim, and Al-Sa'di, and it is said to be among the established names of Allah Almighty, even though most of those who wrote about the Beautiful Names mentioned him {cite:islamenc 104/1562}.
+
+It is mentioned among the places of the name in the Qur'an: [[passage/quran-6-103|6:103]]، [[passage/quran-12-100|12:100]]، [[passage/quran-67-14|67:14]] {cite:islamenc 104/1562}.

@@ -2,8 +2,8 @@
 id: event/shirazi-arrives-baghdad-415
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 9)", model: "claude-sonnet-5-5", run: "spanish-w9-2026-11-18", source: "content/en/event/shirazi-arrives-baghdad-415.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/shirazi-arrives-baghdad-415.md}
 ---
 ## Resumen
-En 415/1024, Abu Ishaq al-Shirazi estaba en Bagdad, asistiendo a las clases del jurista al-Qazwini (m. 440/1048), partidario del pensamiento jurídico desarrollado por al-Baqillani, y — lo que es más significativo — convirtiéndose en el principal discípulo y ayudante acreditado (mu'id) del cadí Abu al-Tayyib al-Tabari (m. 450/1058) {cite:encyclopaedia-of-islam-2 vol. 9 p. 494}.
+En el año 415 H, Abu Ishaq al-Shirazi en Bagdad asistió a las clases de al-Qazwini, jurista y portador de la orden Baqillani (m. 440 H), y se convirtió en uno de los alumnos más destacados del juez Abu al-Tayyib al-Tabari (m. 450 H) y su maestro de confianza. {cite:encyclopaedia-of-islam-2 vol. 9 p. 494}.

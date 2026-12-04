@@ -2,16 +2,16 @@
 id: concept/jadhwar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/jadhwar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/jadhwar.md}
 ---
 
 ## Naturaleza y selección
-Piezas como zarawand, más finas que ésta y de la misma resistencia, mejores que ella; crece con bish y debilita el bish que hay junto a ella {cite:canon-ibn-sina-print-v1 p.429}. La nota a pie de página del editor indica un origen sánscrito y un nombre latino, que no se utilizan aquí.
+Piezas como Zaravand, más suaves y con igual fuerza, mejores que ellas; crecen con el bish y debilitan el bish junto a él. {cite:canon-ibn-sina-print-v1 p.429}. La nota a pie de página del editor hace referencia al origen sánscrito y a un nombre latino, que no se utilizan aquí.
 
-## Acciones
-Se cita a Ibn Masarjawayh diciendo que actúa como daronj pero es más débil. El autor refuta esto: si significa que jadhwar es más débil, la afirmación es errónea; si significa que daronj es más débil, eso es posible; y ningún informe transmitido de Ibn Masarjawayh respalda la comparación {cite:canon-ibn-sina-print-v1 p.429}.
+## Verbos y propiedades
+Ibn Masrajuya menciona que funciona como el drang pero es más débil. El autor contradice esto: si significa que el jadwar es más débil, entonces la afirmación es falsa; y si significa que el drang es más débil, entonces esto es posible; y no existe ningún informe transmitido de Ibn Masrajuyeh que respalde esta analogía {cite:canon-ibn-sina-print-v1 p.429}.
 
 ## Usos del órgano
-Venenos: forma parte del teríaco contra todos los venenos, incluidos los de la víbora y el bish {cite:canon-ibn-sina-print-v1 p.429}.
-Sustitutos: zarnabad es el sustituto del libro en el Teriaque {cite:canon-ibn-sina-print-v1 p.429}.
+Venenos: forman parte del teríaco contra todas las toxinas, incluidas las de serpientes y secciones en dos {cite:canon-ibn-sina-print-v1 p.429}.
+Sustitutos: Zarnabad es la alternativa en el libro del Theriac {cite:canon-ibn-sina-print-v1 p.429}.

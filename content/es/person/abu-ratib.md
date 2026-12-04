@@ -2,38 +2,38 @@
 id: person/abu-ratib
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-ratib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-ratib.md}
 ---
 
-# Abu Ratib
+# Abu Rateb
 
 ## Resumen
 
-Muhammad Mustafa Ali, conocido como Abu Ratib (nacido en 1962), es un munshid sirio de canciones islámicas y árabes basadas en la poesía clásica árabe y el líder del conjunto internacional de nasheed al-Huda. {cite:wikipedia-abu-ratib-ar} {cite:wikidata-abu-ratib}
+Muhammad Mustafa Ali, conocido como Abu Rateb (nacido en 1962), es un vocalista sirio de música islámica y árabe basada en la poesía clásica árabe, y el líder del Grupo Internacional de Canto Al-Huda. {cite:wikipedia-abu-ratib-ar} {cite:wikidata-abu-ratib}
 
-## Infancia y estudios
+## Infancia y educación
 
-Nació en [[place/aleppo|Alepo]] y se sumergió desde temprano en las tradiciones musicales del mundo árabe; ingresó en el instituto de música árabe de Alepo, donde estudió solfeo y violín, y más tarde estudió dirección de radiodifusión y televisión en Amán, Jordania, adquiriendo experiencia en ingeniería de radiodifusión. {cite:wikipedia-abu-ratib-ar}
+Nacido en [[place/aleppo|Alepo]] Desde joven se sumergió en las tradiciones musicales del mundo árabe, ingresando en el Instituto de Música Árabe de Alepo, donde estudió notación musical (solfeo) y violín. Posteriormente estudió dirección de radiodifusión y televisión en Amán, Jordania, adquiriendo experiencia en ingeniería de radiodifusión. {cite:wikipedia-abu-ratib-ar}
 
 ## Premios
 
-En 2006 recibió el Premio Mundial de la Juventud por su trabajo islámico en el ámbito de la canción religiosa. {cite:wikipedia-abu-ratib-ar}
+En 2006, recibió el Premio Internacional de la Juventud por el trabajo islámico en el ámbito del canto religioso. {cite:wikipedia-abu-ratib-ar}
 
 ## 2010
 
-El artículo, citando a mlive y a Arab American News, informa que en 2010, tras regresar de Canadá, fue detenido en Estados Unidos por un asunto relacionado con la Fundación Tierra Santa, que admitió haber hecho declaraciones falsas durante el procedimiento de naturalización y que luego se marchó a un país de su elección. El museo informa de lo que afirman las fuentes, sin caracterización. {cite:wikipedia-abu-ratib-ar}
+El artículo menciona, citando los periódicos mlive y Arab American News, que fue arrestado en Estados Unidos en 2010 tras regresar de Canadá en un caso relacionado con la Holy Land Foundation, admitió haber hecho declaraciones falsas durante los procedimientos de naturalización y luego se marchó a un país de su elección. El museo transmite lo que las fuentes mencionan sin descripción ni juicio. {cite:wikipedia-abu-ratib-ar}
 
 ## Familia
 
-Está casado con Batoul Kawakji y tiene cinco hijas. {cite:wikipedia-abu-ratib-ar}
+Se casó con Batul Qavakci y tuvo cinco hijas. {cite:wikipedia-abu-ratib-ar}
 
 ## Huella
 
-Wikidata listó artículos sobre él en cuatro ediciones de Wikipedia el 6 de noviembre de 2026: árabe, árabe egipcio, inglés y mazanderani. {cite:wikidata-abu-ratib}
+Tiene artículos en cuatro ediciones de Wikipedia según Wikidata a fecha de 6 de noviembre de 2026: árabe, egipcio, inglés y mazandarani. {cite:wikidata-abu-ratib}
 
 ## Referencias
 
-- Artículo de Wikipedia en árabe, revisión del 23 de julio de 2026. {cite:wikipedia-abu-ratib-ar}
+- Artículo en árabe de Wikipedia, reseñado el 23 de julio de 2026. {cite:wikipedia-abu-ratib-ar}
 
-- Artículo Wikidata Q4670325. {cite:wikidata-abu-ratib}
+- Elemento Wikidata Q4670325. {cite:wikidata-abu-ratib}

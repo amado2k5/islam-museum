@@ -2,17 +2,17 @@
 id: person/al-harith-ibn-khalid
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-harith-ibn-khalid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-harith-ibn-khalid.md}
 ---
 ## Resumen
-Un compañero de Banu Taym ibn Murra; emigró a Abisinia con su esposa Rayta y llegó en los dos barcos. {cite:ibn-hisham-saqqa 4/5}
+El compañero de Banu Taym ibn Murra; emigró a Abisinia con su esposa Rita y llegó en ambos barcos. {cite:ibn-hisham-saqqa 4/5}
 
-## En el capítulo sobre los emigrantes abisinios
-Ibn Ishaq lo nombra entre los Banu Taym, junto con su esposa Rayta bint al-Harith ibn Jubayla. {cite:ibn-hisham-saqqa 4/5} Nombra a su hijo Musa ibn al-Harith ibn Khalid ibn Sakhr ibn Amir entre los niños que perecieron. {cite:ibn-hisham-saqqa 4/10}
+## En el capítulo de emigrantes abisinios
+Ibn Ishaq lo menciona entre los Banu Taym, junto con su esposa Rita bint al-Harith ibn Jubayla. {cite:ibn-hisham-saqqa 4/5} Su hijo Musa bin Al-Harith bin Khalid bin Sakhr bin Amir estuvo entre los hijos que fallecieron. {cite:ibn-hisham-saqqa 4/10}
 
 ## Tribu
-Pertenece, según Ibn Ishaq, a [[group/banu-tahm|Banu Taym ibn Murra]] {cite:ibn-hisham-saqqa 4/5}
+Según Ibn Ishaq, pertenece a [[group/banu-tahm|Bani Taym bin Marri]] {cite:ibn-hisham-saqqa 4/5}
 
-## Notas de la fuente y marcadores de duda
-- Existe una contradicción en el libro: en la página 5 se dice que Rayta "pereció en la tierra de Abisinia" y en la página 11 que "pereció en el camino"; véase Rayta.
+## Notas de origen y marcadores de duda
+- Hay una contradicción en el libro: en la página 5 dice que Raita "pereció en la tierra de Abisinia", y en la página 11 dice que "pereció en el camino"; véase Raita.

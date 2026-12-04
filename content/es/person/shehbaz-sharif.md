@@ -2,8 +2,8 @@
 id: person/shehbaz-sharif
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/shehbaz-sharif.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/shehbaz-sharif.md}
 ---
 ## Resumen
 Mian Muhammad Shehbaz Sharif (nacido el 23 de septiembre de 1951) es un político y empresario paquistaní que ha ejercido como primer ministro de Pakistán desde marzo de 2024, habiendo ocupado anteriormente el cargo desde abril de 2022 hasta agosto de 2023 — siendo la única persona que lo ha ocupado durante dos mandatos consecutivos de esta manera. Cumplió tres mandatos como jefe de gobierno de Punjab, que duraron más de doce años, lo que le convierte en el presidente de la oposición con más años en ese cargo, y fue líder de la oposición y presidente de la Liga Musulmana de Pakistán (N). {cite:wikipedia-shehbaz-sharif-en} {cite:wikipedia-shehbaz-sharif-ar}

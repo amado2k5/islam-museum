@@ -2,19 +2,19 @@
 id: event/tabuk-departure-and-deputies
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/tabuk-departure-and-deputies.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/tabuk-departure-and-deputies.md}
 ---
 ## Resumen
-El Profeta estableció su campamento en Thaniyyat al-Wada’; según Ibn Hisham, designó a Muhammad ibn Maslama al-Ansari como gobernador de Medina, y relata, a través de al-Darawardi, lo que este último le contó a su padre, que también designó a Siba’ ibn Urfuta. {cite:ibn-hisham-saqqa 4/162}
+El Profeta instaló su campamento en Thaniyyat al-Wada'; Ibn Hisham dice que nombró a Muhammad ibn Maslama al-Ansari como responsable de Medina, y relata de al-Darawardi de su padre que nombró a Siba' ibn Urfuta. {cite:ibn-hisham-saqqa 4/162}
 
-## El relato
-Cuando el Profeta partió, estableció su campamento en Thaniyyat al-Wada’, una elevación con vistas a Medina, según los editores. {cite:ibn-hisham-saqqa 4/162}
+## La cuenta
+Cuando el Profeta salió, instaló su campamento en Thaniyyat al-Wada', una cresta con vistas a Medina, según los editores. {cite:ibn-hisham-saqqa 4/162}
 
-Ibn Hisham afirma: designó a Muhammad ibn Maslama al-Ansari como gobernador de Medina. {cite:ibn-hisham-saqqa 4/162}
+Ibn Hisham dijo: nombró a Muhammad ibn Maslama al-Ansari por encima de Medina. {cite:ibn-hisham-saqqa 4/162}
 
-Y Ibn Hisham relata, a través de Abd al-Aziz ibn Muhammad al-Darawardi, lo que este último le contó a su padre, que, antes de su partida hacia Tabuk, el Profeta designó a Siba’ ibn Urfuta como gobernador de Medina. {cite:ibn-hisham-saqqa 4/162}
+Y Ibn Hisham relata de Abd al-Aziz ibn Muhammad al-Darawardi de su padre que, al partir hacia Tabuk, el Profeta nombró a Siba' ibn Urfuta sobre Medina. {cite:ibn-hisham-saqqa 4/162}
 
-## Indicadores de incertidumbre y duda
-- Existe desacuerdo sobre quién quedó a cargo de Medina: Muhammad ibn Maslama (según la propia afirmación de Ibn Hisham) o Siba’ ibn Urfuta (según el relato de al-Darawardi transmitido por su padre); Ibn Hisham no resuelve esta discrepancia (p. 162).
-- La grafía “al-Darawardi” que aparece en la versión de los editores, frente a la grafía “al-Andarawardi” que aparece en el relato; la forma utilizada por los editores es la más conocida (véase la nota en la p. 162).
+## Marcadores de debilidad y duda
+- Desacuerdo sobre quién quedaba a cargo de Medina: Muhammad ibn Maslama (declaración del propio Ibn Hisham) o Siba' ibn Urfuta (relato de al-Darawardi a partir de su padre); Ibn Hisham no juzga (p. 162).
+- La ortografía "al-Darawardi" en la versión de los editores frente a la "al-Andarawardi" de la cuenta — la forma de los editores es la más conocida (nota p. 162).

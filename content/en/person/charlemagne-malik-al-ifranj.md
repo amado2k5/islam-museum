@@ -2,15 +2,16 @@
 id: person/charlemagne-malik-al-ifranj
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/charlemagne-malik-al-ifranj.md}
 ---
 ## Overview
-Qarla ibn Tabin, king of the Franks in the list of their kings that al-Mas'udi gives. In the Latin histories he is known as Charlemagne. {cite:muruj-al-dhahab p.358}
+Charla ibn Tabin, King of the Franks, in the list of their kings presented by Al-Mas'udi. In Latin history, he is known as Charlemagne. {cite:muruj-al-dhahab p.358}
 
 ## In the list of kings
-Al-Mas'udi says that the list came from Armaz, bishop of Jarbada, that his episcopate lasted twenty-six years, and that its dates coincided with the reign of al-Hakam, ruler of al-Andalus. {cite:muruj-al-dhahab p.358}
+Al-Mas'udi says the list came from Armaz, the Bishop of Jarbada, and that its bishop lasted twenty-six years, and that its dates coincided with the era of the rulers, the ruler of Al-Andalus. {cite:muruj-al-dhahab p.358}
 
-According to this list, after him his sons quarrelled with one another, and the Franks were destroyed because of them. {cite:muruj-al-dhahab p.359}
+According to this list, his sons then quarreled with each other, and the Franks were destroyed because of them. {cite:muruj-al-dhahab p.359}
 
 ## Notes
-- The identification with Charlemagne rests on the data's reading of the Latin dates. It needs an additional source.
+- Identifying Charlemagne is based on reading data for Latin dates. It requires an additional source.

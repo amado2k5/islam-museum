@@ -2,15 +2,15 @@
 id: person/munshi-raziuddin
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/munshi-raziuddin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/munshi-raziuddin.md}
 ---
 
 # Munshi Raziuddin
 
 ## Resumen
 
-Munshi Raziuddin Ahmed Khan (1912 – 2003) fue un qawwal pakistaní, músico clásico y erudito de música de la conocida Gharana Qawwal Bachon ka de Delhi, y padre de los qawwals [[person/fareed-ayaz|Fareed Ayaz]] y Abu Muhammad. {cite:wikipedia-munshi-raziuddin-en} {cite:wikidata-munshi-raziuddin}
+Munshi Raziuddin Ahmed Khan (1912 – 2003) fue un qawwal pakistaní, músico clásico y erudito de música de la conocida Gharana Qawwal Bachon ka de Delhi, y el padre de los qawwals [[person/fareed-ayaz|Fareed Ayaz]] y Abu Muhammad. {cite:wikipedia-munshi-raziuddin-en} {cite:wikidata-munshi-raziuddin}
 
 ## Carrera
 
@@ -20,7 +20,7 @@ Formó a sus hijos Fareed Ayaz, Abu Muhammad, Ghulam Akram y Ali Akbar, así com
 
 ## Honores
 
-El presidente de Pakistán le concedió el [[award/pride-of-performance|Orgullo de la]] Interpretación en 1967 por su contribución a la música sufí. {cite:wikipedia-munshi-raziuddin-en}
+El presidente de Pakistán le otorgó la [[award/pride-of-performance|Orgullo de la Actuación]] en 1967 por su contribución a la música sufí. {cite:wikipedia-munshi-raziuddin-en}
 
 ## Huella
 

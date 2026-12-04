@@ -2,10 +2,14 @@
 id: person/majd-al-din-ibn-taymiyya
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/majd-al-din-ibn-taymiyya.md}
 ---
-## Overview
-Majd al-Din Ibn Taymiyya, the Hanbali shaykh al-islam, grandfather of Shaykh al-Islam Taqi al-Din Ibn Taymiyya; born at Harran where he memorised the Qur'an, he heard his uncle the khatib Fakhr al-Din and the hafiz 'Abd al-Qadir al-Ruhawi, journeyed to Baghdad in 603 with his cousin Sayf al-Din 'Abd al-Ghani and stayed six years, studied fiqh under Abu Bakr ibn Ghunayma and al-Fakhr Isma'il, and mastered Arabic, arithmetic and algebra. {cite:shadharat-dhahab}
+## Summary
+Majd al-Din Ibn Taymiyyah, Shaykh al-Islam al-Hanbali and grandfather of Shaykh al-Islam Taqi al-Din Ibn Taymiyyah; he was born in Bahran and memorized the Qur'an there. He learned from his uncle al-Khatib Fakhr al-Din and the hafiz Abd al-Qadir al-Rahhawi. He traveled to Baghdad in the year 603 AH with his cousin Saif al-Din Abd al-Ghani, where he stayed for six years, studied jurisprudence under Abu Bakr ibn Ghanimah and Fakhr Ismail, and mastered Arabic, arithmetic, algebra, and counter-analysis. {cite:shadharat-dhahab}
 
-## Testimonies and works
-Al-Dhahabi reports of his grandson that "his grandfather raised orphans"; Jamal al-Din ibn Malik told him "fiqh was made pliant for you as iron was made pliant for Dawud"; Ibn Rajab notes he sometimes gave the fatwa that a triple divorce uttered at once counts as one only; his works include al-Muntaqa of the legal hadiths, al-Muharrar in fiqh, Muntaha'l-ghaya, a sharh of the Hidaya, and the atraf of the hadiths of tafsir and ahkam. {cite:shadharat-dhahab}
+## His Certificates and Classifications
+Al-Dhahabi said from our Sheikh Taqi al-Din that his grandfather raised orphans; and Jamal al-Din ibn Malik said to Al-Majd: 'Jurisprudence is as gentle for you as iron is for David.' Ibn Rajab said sometimes he issued fatwas that three combined divorces only apply to one; among his works are Al-Muntaṣāḥ min Ahadith al-Ahkam, al-Muharrar fi al-Fiqh, Muntaha al-Ghaya fi Sharh al-Hidayah, and 'Rafāt Ahdith al-Tafsir wa al-Ahkam.' {cite:shadharat-dhahab}
+
+## In the Encyclopedia of Islamic Content
+The card identifies Majd al-Din Abu al-Barakat Abd al-Salam ibn Abdullah al-Harrani ibn Taymiyyah as a Hanbali jurist born in 590 AH and held the leadership in jurisprudence. It states that he knew the readings and composed a poem in them. It also quotes his grandson, Shaykh al-Islam Ibn Taymiyyah, that Jamal al-Din Ibn Malik used to say that he was now for Majd in jurisprudence just as he was for Dawud al-Hadid. His death is dated to 652 {cite:islamenc 108/10311}.

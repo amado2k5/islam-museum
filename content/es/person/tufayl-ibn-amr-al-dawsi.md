@@ -2,8 +2,8 @@
 id: person/tufayl-ibn-amr-al-dawsi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/tufayl-ibn-amr-al-dawsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/tufayl-ibn-amr-al-dawsi.md}
 ---
 Tufayl ibn Amr al-Dawsi fue un noble de la tribu Daws y su destacado poeta, conocido como Dhu al-Nur. Llegó a La Meca hacia el final del undécimo año de la profecía. Los líderes de Quraysh acudieron a él y le advirtieron sobre el Profeta, afirmando que su discurso era como magia que separa a un hombre de su padre y de su hermano. {cite:mubarakpuri-raheeq}
 

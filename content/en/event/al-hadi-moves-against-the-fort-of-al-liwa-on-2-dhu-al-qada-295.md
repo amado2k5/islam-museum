@@ -2,11 +2,12 @@
 id: event/al-hadi-moves-against-the-fort-of-al-liwa-on-2-dhu-al-qada-295
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-moves-against-the-fort-of-al-liwa-on-2-dhu-al-qada-295.md}
 ---
 
 ## Overview
-After some days at al-Hijr, al-Hadi went out on Sunday, two days into Dhu al-Qa'da, to the place where Banu al-Harith had fortified themselves, a rugged mountain called al-Liwa, which they believed no one could reach.
+After several days in exile, Al-Hadi left on Sunday, two days after Dhu al-Qa'idah, to the place where Banu Al-Harith had fortified themselves, a rugged mountain called Al-Liwa, which they believed no one could reach.
 
 ## Detail
-The book says that al-Hadi stayed some days at al-Hijr, the village of Najran, and then went out on Sunday, two days into Dhu al-Qa'da, to the place where Banu al-Harith had fortified themselves. It was a rugged, steep mountain called al-Liwa, and Banu al-Harith believed that no one could take them there. The page ends at this point; the account of the assault continues on the next page, outside this packet.
+The book says that al-Hadi stayed for several days in al-Hajr, the village of Najran, then left on Sunday, two days after Dhu al-Qi'dah, to the place where Banu al-Harith had fortified. It was a rugged and steep mountain called Al-Liwa, and Banu al-Harith believed no one could take them there. The page ends at this point; the account of the attack continues on the next page, outside this package.

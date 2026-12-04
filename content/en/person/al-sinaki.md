@@ -2,10 +2,11 @@
 id: person/al-sinaki
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/al-sinaki.md}
 ---
 ## Summary
-Al-Sinaki, clerk of works of the Damascus Umayyad Mosque, an accomplished, extremely humble littérateur with poetry; appointed supervisor at the mint, he was asked to hold a sealed chest in trust until the depositor returned from the Hijaz — knowing nothing of its contents. Then word was written to the amir Taybars the vizier's deputy that the chest held dies for striking false coin; his house was raided, the chest found, and his defence was not accepted. He was disgraced through Damascus and expelled. {cite:shadharat-dhahab p. 546-547}
+Al-Sinaki, the author of the Umayyad Mosque in Damascus, was a very modest poet; he was appointed supervisor of the mint and asked him to keep a sealed box in trust until the depositor returned from the Hijaz without knowing its contents. Then news was sent to Prince Taybar, the deputy minister, that the box was dying due to a counterfeit coin; his house was raided, the box was found, and his defense was not accepted. He was humiliated through Damascus and expelled. {cite:shadharat-dhahab p. 546-547}
 
 ## Exile
-From the road he sent a companion: 'My land, though it wronged me, is dear; I am but musk — away from your soil, I fade.' {cite:shadharat-dhahab p. 546-547}
+He sent a companion from the road: 'My land, though it has wronged me, dear; I am merely musk — far from your soil, I wither.' {cite:shadharat-dhahab p. 546-547}

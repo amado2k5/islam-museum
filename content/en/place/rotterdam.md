@@ -2,10 +2,11 @@
 id: place/rotterdam
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/rotterdam.md}
 ---
 ## Overview
-Rotterdam is a city in South Holland in the Netherlands, recorded by the German Archaeological Institute as a populated place. {cite:idai-gazetteer 2086056}
+Rotterdam is a city in southern Netherlands, in the Netherlands, and has been registered as a populated place by the German Archaeological Institute. {cite:idai-gazetteer 2086056}
 
 ## In the iDAI.gazetteer
-The iDAI.gazetteer of the German Archaeological Institute lists this place under no. 2086056 with the preferred name «Rotterdam» (German), classed as a populated place; its parent in the hierarchy is the province of Zuid-Holland. Among the names it records are «Roterodamum» (Latin), «Ρότερνταμ» (Greek), «Роттердам» (Russian) and «روتردام» (Arabic). It links the place to GeoNames no. 2747891, to a GND record and to two Zenon identifiers. {cite:idai-gazetteer 2086056}
+iDAI.gazetteer, affiliated with the German Institute of Archaeology, lists this place under the number 2086056 with the preferred name 'Rotterdam' (in German), and it is classified as a populated place; the Zuid district is the mother of the Netherlands in the hierarchy. Among the names recorded by it are 'Roterodamum' (in Latin), 'Ρότερνταμ' (in Greek), 'Роттердам' (in Russian), and 'Rotterdam' (in Arabic). The place is linked to geomes number 2747891, the GND register, and the two Xenon identifiers. {cite:idai-gazetteer 2086056}

@@ -2,25 +2,22 @@
 id: person/al-amin
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-04
-  source: content/en/person/al-amin.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-amin.md}
 ---
-## Le récit de l’Encyclopédie de l’Islam : succession et documents de La Mecque
-Muhammad al-Amin naquit en shawwal 170 H/avril 787 de Harun al-Rashid et de Zubayda, fille de Ja’far ibn al-Mansur ; il était donc de pure ascendance hachémite des deux côtés. Il eut la priorité sur son frère Abd Allah, le futur al-Ma’mun, né six mois plus tôt d’une mère esclave. La première bay’a comme héritier lui fut prêtée en 175 H/792, et al-Ma’mun fut désigné deuxième successeur en 183 H/799. En 186 H/802, al-Rashid régla la double succession dans les « documents de La Mecque » : al-Amin reconnaissait à al-Ma’mun le droit de lui succéder immédiatement et une souveraineté presque absolue sur la moitié orientale de l’empire ; al-Ma’mun reconnaissait en retour son frère comme calife. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
 
-## La guerre civile
-Al-Rashid mourut à Tus le 24 mars 809 ; al-Amin fut reconnu calife à Bagdad, tandis qu’al-Ma’mun regagnait le Khorassan. En 194 H/810, al-Amin fit prononcer le nom de son propre fils Musa après celui d’al-Ma’mun à la prière du vendredi ; en 195 H/810–811, il viola formellement les documents de La Mecque en substituant son fils à al-Ma’mun et au troisième frère, al-Qasim, comme héritier direct. Ali ibn Isa ibn Mahan fut envoyé contre al-Ma’mun, et les hostilités ouvertes commencèrent. Les troupes khorassaniennes de Tahir ibn al-Husayn vainquirent Ali ibn Isa près d’al-Rayy, puis la deuxième armée, et prirent al-Jibal ; des contingents arabes syriens ne purent les arrêter. Une tentative de déposer al-Amin à Bagdad échoua en 196 H/812 ; à la fin de cette année, Harthama ibn A’yan et Tahir avaient investi Bagdad. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
+## Encyclopédie de l'Islam : La principauté héritière et les documents de La Mecque
+Muhammad al-Amin naquit en Shawwal en 170 H / avril 787 AD de Harun al-Rashid et Zubaydah bint Ja'far ibn al-Mansur, ce qui fait de lui un homme hachémite de parents purs. Il succéda à son frère Abdallah, c'est-à-dire al-Ma'mun, qui était né six mois avant lui d'une mère esclave. Il fut engagé comme premier prince héritier en 175 H / 792 AD, et al-Ma'mun fut nommé second prince héritier en 183 H / 799 AD. En 186 H / 802 ap. J.-C., al-Rashid régla la question de la double succession avec les « Documents de La Mecque » : al-Amin reconnut après lui le droit d'al-Ma'mun au califat et son autorité quasi absolue sur la moitié orientale de l'État, et al-Ma'mun reconnut le droit de son frère au califat et son obéissance envers lui. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
 
-## Le siège, la mort et l’appréciation
-La défense de Bagdad dura plus d’un an, soutenue par les éléments les plus turbulents de la ville. En muharram 198 H/septembre 813, al-Amin demanda un sauf-conduit à Harthama ; en chemin, il fut intercepté par les hommes de Tahir, qui craignaient sa fuite, puis capturé et tué dans la nuit du 24 au 25 muharram 198 H/24 au 25 septembre 813. L’article estime qu’al-Ma’mun n’en était pas directement responsable, mais ne regretta pas le meurtre. La guerre fut avant tout un conflit dynastique, non une lutte consciente entre arabisme et iranisme. Al-Amin est dépeint comme un hédoniste ignorant les subtilités de la politique, dont le ministre al-Fadl ibn al-Rabi’ fut largement responsable des orientations et dont les compagnons comprenaient Abu Nuwas, qui le pleura. Ses quatre années de règne ne virent aucune mesure administrative remarquable, en dehors de la guerre contre son frère. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
+## Guerre de Sécession
+Al-Rashid Butus mourut à Tus le 3 Jumada al-Akhirah 193 H / 24 mars 809 AD, il prêta donc allégeance à Al-Amin à Bagdad et dans tout l'État, et Al-Ma'mun retourna dans son fief au Khorasan. En 194 H/810 AD, Al-Amin inclut le nom de son fils Musa dans le sermon du vendredi après celui d'Al-Ma'mun, puis en 195 H/810–811 AD, il viola ouvertement les documents de La Mecque en désignant son fils comme prince héritier direct à la place d'Al-Ma'mun et de leur frère Al-Qasim. Ali ibn Isa ibn Mahan fut envoyé combattre Al-Ma'mun et entama un combat ouvert. L'armée de Tahir ibn al-Husayn al-Khurasani vainquit Ali ibn Isa près de Rayy, alors la deuxième armée, et captura les montagnes, mais un groupe d'Arabes syriens ne parvint pas à l'arrêter. Lorsque les partisans d'al-Amin tentèrent de le destituer à Bagdad en 196 H / 812 ap. J.-C., ils échouèrent, et à la fin de cette année-là, Harthama ibn A'in et Tahir assiégèrent Bagdad. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
 
-## Ses fonctionnaires chez Khalifa ibn Khayyat
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] clôt son récit de ce règne en nommant les gouverneurs et titulaires de charges. Ils sont donnés ici dans son ordre ; les lignes rétablies par l’éditeur d’après des auteurs postérieurs sont signalées comme telles. {cite:tarikh-khalifa-umari-1985 p. 468}
+## Siège, mort et calendrier
+Bagdad résista plus d'un an, soutenue par les éléments les plus troublés de la ville. À Muharram 198 H / septembre 813 AD, al-Amin demanda la sécurité à Harthama, mais les soldats de Tahir l'interceptèrent craignant qu'il ne s'échappe, si bien qu'il fut capturé et tué dans la nuit du 24–25 Muharram 198 H / 24–25 septembre 813 AD. Le passage indique qu'al-Ma'mun n'ordonna pas immédiatement le meurtre, mais il ne détesta pas que cela se produise. La guerre fut avant tout un différend familial, non un conflit conscient entre arabisme et perssanisme. Al-Amin dépeint un homme luxueux et paresseux, ignorant les complexités politiques, et son ministre al-Fadl ibn al-Rabi' fut responsable d'une grande partie de sa politique, y compris Abu Nuwas, qui le pleura. Durant ses quatre jours, il n'y eut aucune mesure administrative marquante à part la guerre contre son frère. {cite:encyclopaedia-of-islam-2 vol. 1 p. 459-460}
 
-- **Police :** Abd Allah ibn Khazim ; puis Muhammad ibn Hamza ibn Malik (ensuite révoqué et remplacé par Abd Allah ibn Khazim, rétabli) {cite:tarikh-khalifa-umari-1985 p. 468}
-- **Judicature :** Isma’il ibn Hammad ibn Abi Hanifa (plus tard juge de Kufa, où il mourut) ; puis Abu al-Bakhtari Wahb ibn Wahb (195 H) {cite:tarikh-khalifa-umari-1985 p. 468}
-- **Judicature de Bassora :** Abd Allah ibn Sawwar {cite:tarikh-khalifa-umari-1985 p. 468}
+## Son travail pour Khalifa bin Khayyat
+il estampe [[person/khalifa-ibn-khayyat|Khalifa bin Khayyat]] Des nouvelles de cette époque concernant la dénomination des travailleurs et des titulaires de postes. Il les cita ici dans leur ordre, ainsi que les lignes que le rédacteur avait corrigées à partir de sources ultérieures pour les clarifier. {cite:tarikh-khalifa-umari-1985 p. 468}
+
+- **Condition :** Abdallah bin Khazim, puis Muhammad ben Hamza bin Malik (puis réaffecté et rétabli Abdallah ben Khazim) {cite:tarikh-khalifa-umari-1985 p. 468}
+- **Judiciaire : ** Ismail ibn Hammad ibn Abi Hanifa (alors nommé juge de Koufa et décédé là-bas), puis Abu al-Bakhtari Wahb ibn Wahb (en l'an quatre-vingt-quinze) {cite:tarikh-khalifa-umari-1985 p. 468}
+- **District de Bassorah :** Abdullah bin Suwar {cite:tarikh-khalifa-umari-1985 p. 468}

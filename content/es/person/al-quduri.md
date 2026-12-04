@@ -2,11 +2,11 @@
 id: person/al-quduri
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-quduri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-quduri.md}
 ---
 ## Visión general
-Abu'l-Husayn Ahmad b. Muhammad b. Ahmad b. Ja'far b. Hamdan al-Baghdadi al-Quduri, jurista y shaykh de los hanafíes iraquíes; la dirección de la escuela jurídica terminó con él; su prestigio creció enormemente y su fama se extendió; poseía una gran elocuencia en verso; escribió el famoso Mukhtasar sobre la escuela jurídica, entre otras obras, y debatió con el jurista shafi'í Shaykh Abu Hamid al-Isfarayini, honrándolo profundamente. {cite:shadharat-dhahab p. 233-234}
+Abu al-Husayn Ahmad ibn Muhammad ibn Ahmad ibn Ja'far ibn Hamdan al-Baghdadi al-Quduri, jurista y jeque de los hanafis de Irak; el liderazgo del madhhab terminó con un aumento considerable de su estatus y fama — y su excelente expresión poética; escribió el famoso resumen sobre el madhhab y otros, y habló con gran honor del jurista shafií Sheikh Abu Hamid al-Isfarayini. {cite:shadharat-dhahab p. 233-234}
 
 ## Nacimiento y muerte
-Nació en el año 362; murió en Bagdad, fue enterrado el mismo día en su casa en Darb Abi Khalaf, luego trasladado a un mausoleo en la calle Mansur y enterrado junto al jurista hanafí Abu Bakr al-Khwarizmi. {cite:shadharat-dhahab p. 233-234}
+Nació en 362; murió en Bagdad y fue enterrado ese mismo día en su casa en Darb Abu Khalaf, luego trasladado a un santuario en la calle Mansur y enterrado junto al jurista hanafí Abu Bakr al-Khwarizmi. {cite:shadharat-dhahab p. 233-234}

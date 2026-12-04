@@ -2,8 +2,8 @@
 id: person/zulfikar-ali-bhutto
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/zulfikar-ali-bhutto.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/zulfikar-ali-bhutto.md}
 ---
 ## Resumen
 Zulfikar Ali Bhutto (5 de enero de 1928 – 4 de abril de 1979) fue un abogado y estadista paquistaní que ejerció como cuarto presidente de Pakistán desde 1971 hasta 1973 y como noveno primer ministro desde 1973 hasta su derrocamiento en 1977. Fue el fundador y primer presidente del Partido Popular de Pakistán (PPP). Sus partidarios le llaman Quaid-e-Awam, «el Líder del Pueblo»; su legado sigue siendo uno de los más controvertidos en la historia moderna de Pakistán. {cite:wikipedia-zulfikar-ali-bhutto-en} {cite:wikipedia-zulfikar-ali-bhutto-ar}

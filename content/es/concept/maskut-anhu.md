@@ -2,8 +2,8 @@
 id: concept/maskut-anhu
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/maskut-anhu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/maskut-anhu.md}
 ---
 ## Sinopsis
 Una prohibición silenciosa en la que no hay ni prohibición escrita ni obligación. {cite:ibn-rajab-jami-ulum-hikam}
@@ -13,4 +13,4 @@ El hadiz de Abu Thalaba al-Khashni divide el sufrimiento en cuatro tipos: debere
 
 Y se narra por Abu Darda que quien permanece en silencio es perdonado, y Salman narra que él está entre aquello que Alá ha perdonado. Y en el silencio de todo ello existe la no-prohibición original, tal como presenta Ibn Rajab. {cite:ibn-rajab-jami-ulum-hikam}
 
-Se basa en el capítulo sobre [[concept/halal-haram|Halal y Haram]]. {cite:ibn-rajab-jami-ulum-hikam}
+Esto se basa en el capítulo sobre [[concept/halal-haram|Halal y Haram]]. {cite:ibn-rajab-jami-ulum-hikam}

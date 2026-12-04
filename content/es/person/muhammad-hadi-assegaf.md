@@ -2,8 +2,8 @@
 id: person/muhammad-hadi-assegaf
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muhammad-hadi-assegaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-hadi-assegaf.md}
 ---
 ## Visión general
 Muhammad Hadi Assegaf es un cantante indonesio de shalawat (canciones devocionales en alabanza al Profeta), nacido en 2012, que comenzó su carrera como artista infantil de seis años en 2018, según su entrada en la lista de artistas infantiles de la Wikipedia indonesia, que indica sus géneros como qasidah, pop islámico y gambus. {cite:wikipedia-muhammad-hadi-assegaf-id}

@@ -2,8 +2,8 @@
 id: person/zakir-husain
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/zakir-husain.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/zakir-husain.md}
 ---
 ## Resumen
 Zakir Husain (8 de febrero de 1897 – 3 de mayo de 1969) fue un educador y político indio que ejerció como vicepresidente de la India desde 1962 hasta 1967 y como presidente desde el 13 de mayo de 1967 hasta su muerte en el cargo. Miembro fundador de Jamia Millia Islamia, fue su vicerrector durante más de dos décadas, luego vicerrector de la Universidad Musulmana de Aligarh y gobernador de Bihar, antes de alcanzar la presidencia como el primer musulmán en ocuparla. {cite:wikipedia-zakir-husain-en} {cite:wikidata-zakir-husain}

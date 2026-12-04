@@ -2,16 +2,16 @@
 id: event/harith-ghassani-taghlib-war
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/harith-ghassani-taghlib-war.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/harith-ghassani-taghlib-war.md}
 ---
 ## Visión general
-La incursión de [[person/al-harith-ibn-abi-shamir|al-Harith ibn Abi Shamir al-Ghassani]], conocido como “el Cojo”, contra los [[group/banu-taghlib|Taghlib]]. El rey de [[group/ghassan|Ghassan]] en Siria pasó junto a algunos grupos de Taghlib que no lo recibieron adecuadamente. {cite:kamil-ibn-al-athir p.403}
+La incursión de [[person/al-harith-ibn-abi-shamir|al-Harith ibn Abi Shamir al-Ghassani]], llamado «el Cojo», frente a la [[group/banu-taghlib|Taghlib]]. El rey de [[group/ghassan|Ghassan]] en Siria pasó por algunos grupos taghlibi que no le recibieron. {cite:kamil-ibn-al-athir p.403}
 
 ## El intercambio
-Al-Harith los amenazó con una incursión que los mantendría en alerta hasta su regreso. [[person/amr-ibn-kulthum|Amr ibn Kulthum]] respondió que la gente solo había despertado a la agudeza de su juicio y a la fuerza de su grupo. Al-Harith amenazó con destruir sus linajes. {cite:kamil-ibn-al-athir p.403}
+Al-Harith les amenazó con una redada que los dejaría despiertos para su llegada. [[person/amr-ibn-kulthum|Amr ibn Kulthum]] respondió que el pueblo solo había despertado ante la agudeza de su juicio y la fuerza de su banda. Al-Harith amenazó con arrancar su ganado. {cite:kamil-ibn-al-athir p.403}
 
-## El enfrentamiento
-Lucharon con ferocidad, y al-Harith y los Banu Ghassan fueron derrotados, y un hermano de al-Harith murió junto con un gran número de hombres. Según Ibn al-Athir, Amr ibn Kulthum compuso su famosa oda sobre este evento. {cite:kamil-ibn-al-athir p.403}
+## La lucha
+Lucharon ferozmente, y al-Harith y los Banu Ghassan fueron derrotados, y un hermano de al-Harith murió entre un gran número. Amr ibn Kulthum compuso su famosa oda sobre ello, según Ibn al-Athir. {cite:kamil-ibn-al-athir p.403}
 
-Se necesita una fuente adicional: la fecha es aproximada y se deriva de la tradición.
+Se necesita una fuente adicional: la fecha es aproximada y deriva de la tradición.

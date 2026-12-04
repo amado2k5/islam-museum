@@ -2,19 +2,19 @@
 id: person/hamza-shakkur
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hamza-shakkur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hamza-shakkur.md}
 ---
 
 # Hamza Shakkur
 
 ## Resumen
 
-Hamza Shakkur (1944 – 4 de febrero de 2009) fue uno de los principales munshid de Siria de finales del siglo XX, llamado 'el shaykh de los munshids', cantante de la [[building/umayyad-mosque|Mezquita Omeya]] de Damasco y presidente de la liga de munshids de Siria. {cite:wikipedia-hamza-shakkur-ar} {cite:wikidata-hamza-shakkur}
+Hamza Shakkur (1944 – 4 de febrero de 2009) fue uno de los munshids más destacados de Siria a finales del siglo XX, llamado 'el shaykh de los munshids', cantante de la [[building/umayyad-mosque|Mezquita Omeya]] de Damasco y presidente de la Liga de Munshids de Siria. {cite:wikipedia-hamza-shakkur-ar} {cite:wikidata-hamza-shakkur}
 
 ## Primeros años
 
-Nació en 1944 en el barrio al-Qaboun de [[place/damascus|Damasco]]. Su padre, un muecín en la gran mezquita del barrio, lo llevó a la mezquita y a las logias sufíes — la Rashidiyya, Hashimiyya, Rifa'iyya, Sa'diyya y Naqshbandiyya. Aprendió el adhan a los diez años; Shaykh Muhammad Hamza al-Qabuni descubrió su voz y le enseñó tajwid, árabe, poesía e improvisación, y luego se unió al conjunto del Shaykh Sa'id Farhat, quien le enseñó las artes del inshad y la composición. {cite:wikipedia-hamza-shakkur-ar}
+Nació en 1944 en el barrio de al-Qaboun de [[place/damascus|Damasco]]. Su padre, muecín en la gran mezquita del barrio, lo llevó a la mezquita y a las logias sufíes — la Rashidiyya, Hashimiyya, Rifa'iyya, Sa'diyya y Naqshbandiyya. Aprendió el adhan a los diez años; Shaykh Muhammad Hamza al-Qabuni descubrió su voz y le enseñó tajwid, árabe, poesía e improvisación, y luego se unió al conjunto del Shaykh Sa'id Farhat, quien le enseñó las artes del inshad y la composición. {cite:wikipedia-hamza-shakkur-ar}
 
 ## Munshid y atleta
 
@@ -22,7 +22,7 @@ En 1958 grabó por primera vez súplicas para televisión y un himno nacional du
 
 ## Ensemble Al-Kindi
 
-En 1983 fundó un conjunto de canciones religiosas por iniciativa del músico francés Julien Weiss, que había llegado a Damasco, abrazó el islam y adoptó el nombre de Jalal al-Din Weiss; fue nombrado Al-Kindi en honor al filósofo [[person/al-kindi|Ya'qub ibn Ishaq al-Kindi]]. Shakkur le construyó un programa sufí damasceno renovado cada tres años, y el conjunto realizó giras desde la India hasta Estados Unidos con canciones y la ceremonia Mevlevi. {cite:wikipedia-hamza-shakkur-ar}
+En 1983 fundó un conjunto de canciones religiosas por iniciativa del músico francés Julien Weiss, que había llegado a Damasco, abrazó el islam y adoptó el nombre de Jalal al-Din Weiss; fue llamado Al-Kindi en honor al filósofo [[person/al-kindi|Ya'qub ibn Ishaq al-Kindi]]. Shakkur le construyó un programa sufí damasceno renovado cada tres años, y el conjunto realizó giras desde India hasta Estados Unidos con canciones y la ceremonia Mevlevi. {cite:wikipedia-hamza-shakkur-ar}
 
 Desde 2001 ofreció varios conciertos con el padre Elías Zahlaoui para promover la fraternidad musulmana-cristiana, y participó en festivales internacionales. {cite:wikipedia-hamza-shakkur-ar}
 

@@ -2,17 +2,17 @@
 id: person/abu-layla-abd-al-rahman-ibn-kab
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abu-layla-abd-al-rahman-ibn-kab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-layla-abd-al-rahman-ibn-kab.md}
 ---
 ## Resumen
-El tercero de los Llorones, hermano de Banu Mazin ibn al-Najjar; Ibn Ishaq lo menciona entre quienes pidieron monturas al Profeta en la expedición de Tabuk cuando no encontró ninguna para transportarlos. {cite:ibn-hisham-saqqa 4/161}
+El tercero de los llorones es el hermano de Banu Mazin ibn al-Najjar; Ibn Ishaq lo menciona entre quienes pidieron caballos al Profeta en la campaña de Tabuk cuando no encontró nada que cargar. {cite:ibn-hisham-saqqa 4/161}
 
-## En la expedición de Tabuk
-Ibn Ishaq lo nombra tercero de los Llorones, hermano de Banu Mazin ibn al-Najjar, entre los siete hombres que acudieron al Profeta pidiendo monturas; él dijo que no encontró nada para transportarlos, y ellos regresaron con los ojos llenos de lágrimas. {cite:ibn-hisham-saqqa 4/161}
+## En la expedición a Tabuk
+Ibn Ishaq lo mencionó como el tercero de los llorones y hermano de Banu Mazin ibn al-Najjar, entre los siete que vinieron a pedir caballos al Profeta, pero dijo que no encontró nada con lo que cargarlos, así que se dieron la vuelta, con los ojos llenos de lágrimas. {cite:ibn-hisham-saqqa 4/161}
 
 ## Tribu
-Ibn Ishaq da su linaje: hermano de Banu Mazin ibn al-Najjar. {cite:ibn-hisham-saqqa 4/161}
+Ibn Ishaq indica su linaje: hermano de Banu Muzayin ibn al-Najjar. {cite:ibn-hisham-saqqa 4/161}
 
-## Notas de la fuente y marcadores de duda
-- Los editores señalan un desacuerdo sobre algunos de los nombres de los Weepers (véase la página 161).
+## Notas de origen y marcadores de duda
+- Los editores señalan una disputa sobre los nombres de algunos llorones (nota p. 161).

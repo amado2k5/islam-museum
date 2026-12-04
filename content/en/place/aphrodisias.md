@@ -2,10 +2,11 @@
 id: place/aphrodisias
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/aphrodisias.md}
 ---
 ## Overview
-Pleiades records Aphrodisias as an ancient Greek city in Caria, noted above all for the state of its archaeological preservation; its directory entry places it near Geyre in Turkey. {cite:pleiades 638753}
+The Pleiades Aphrodisias is recorded as an ancient Greek city in Caria, especially known for its archaeological preservation; the Evidence Guide places it near Gyir in Turkey. {cite:pleiades 638753}
 
 ## In the Pleiades gazetteer
-Pleiades, the open gazetteer of ancient places, lists this place under the title «Aphrodisias» (Pleiades no. 638753), classed as a settlement, with activity attested from 550 BCE to 2099 CE. Among the names it records are «Aphrodisias» (Ἀφροδισιάς), «Ninoe» and «Stauropolis». Its description calls it a Greek city of Caria, notable for the state of its archaeological preservation, and notes that the site was inscribed on UNESCO's World Heritage List in July 2017. {cite:pleiades 638753}
+The Pleiades, the open register of ancient sites, lists this place under the title 'Aphrodicias' (Pleiades No. 638753), classified as a settlement, with documented activity from 550 BC to 2099 AD. Among the names recorded by the site are 'Aphrodesias' (Ἀφροδισιάς), 'Nino,' and 'Stauropolis.' It was described as a Greek city called Caria, known for its archaeological preservation, and noted that the site was inscribed on the UNESCO World Heritage List in July 2017. {cite:pleiades 638753}

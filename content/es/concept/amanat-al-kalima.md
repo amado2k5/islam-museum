@@ -2,17 +2,17 @@
 id: concept/amanat-al-kalima
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/amanat-al-kalima.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/amanat-al-kalima.md}
 ---
 ## Resumen
 El jeque Omar Abdelkafy presenta la palabra como un fideicomiso y sostiene que quien hable ante la gente será responsabilizado por lo que diga. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:25:00}
-Una palabra tiene peso, y puede elevar o bajar su altavoz. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:00:30} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:19:00}
+Una palabra tiene peso, y puede elevar o bajar su altavoz. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:00:30}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep03 00:19:00}
 
 ## La palabra es fideicomiso
 El jeque dice que la confianza es más amplia que el simple hecho de guardar dinero, y cita un hadiz en el que la pérdida de confianza es un signo de la Hora. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:03:00}
 Menciona un verso sobre el fideicomiso ofrecido a los cielos, a la tierra y a las montañas, que el ser humano aceptó; no nombra la sura del verso en la grabación. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:03:30}
-Dice que la confianza es adorar a Dios según sus mandatos y prohibiciones, y que actos de adoración como la ablución y la humildad en la oración son fideicomisos. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:04:00} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:05:00}
+Dice que la confianza es adorar a Dios según sus mandatos y prohibiciones, y que actos de adoración como la ablución y la humildad en la oración son fideicomisos. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:04:00}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:05:00}
 La opinión del hablante es que todo lo que se le da a una persona es un fideicomiso, y que el creyente es responsable de mantener su religión en él. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:08:00}
 
 ## El peso de una palabra
@@ -45,5 +45,5 @@ Relata a un hombre que se negó a negar su culpa ante el gobernante y fue libera
 
 ## La opinión del orador: hablar ante la gente
 La opinión del orador es que quien habla ante la gente debe respetar sus mentes y que se le exigirá cuentas por sus palabras. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:25:00}
-Sostiene que la honestidad en los medios es una de las confianzas más graves, que un orador público debe verificar antes de hablar, y que es mejor cubrir los defectos de un musulmán. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:00} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:31:00}
+Sostiene que la honestidad en los medios es una de las confianzas más graves, que un orador público debe verificar antes de hablar, y que es mejor cubrir los defectos de un musulmán. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:40:00}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:31:00}
 Da el ejemplo de un padre que escuchó a su hijo prometer estudiar, mientras que la conducta del hijo a lo largo de los años contradecía sus palabras, y dice que la lengua del Estado habla más alto que la lengua del habla. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:26:30}

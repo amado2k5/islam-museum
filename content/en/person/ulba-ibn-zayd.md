@@ -2,16 +2,17 @@
 id: person/ulba-ibn-zayd
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ulba-ibn-zayd.md}
 ---
 ## Summary
-The second of the Weepers, brother of Banu Haritha; Ibn Ishaq names him among those who asked the Prophet for mounts in the Tabuk expedition, when he found nothing to carry them on. {cite:ibn-hisham-saqqa 4/161}
+The second of the weeping is the brother of Banu Haritha; Ibn Ishaq mentions him among those who asked the Prophet for horses in the Tabuk campaign when he found nothing to carry. {cite:ibn-hisham-saqqa 4/161}
 
 ## In the Tabuk expedition
-Ibn Ishaq names him second of the Weepers, brother of Banu Haritha, among the seven men who came asking the Prophet for mounts — he said he found nothing to carry them on, and they turned back with eyes overflowing with tears. {cite:ibn-hisham-saqqa 4/161}
+Ibn Ishaq II considered him one of the weeping ones, brother of Banu Haritha, among the seven men who came to ask the Prophet for horses—he said he found nothing to carry them, so they turned and their eyes overflowed with tears. {cite:ibn-hisham-saqqa 4/161}
 
 ## Tribe
-Ibn Ishaq's lineage for him: brother of Banu Haritha. {cite:ibn-hisham-saqqa 4/161}
+Ibn Ishaq's lineage to him was the brother of Banu Haritha. {cite:ibn-hisham-saqqa 4/161}
 
 ## Source notes and markers of doubt
-- The editors note a disagreement on some of the Weepers' names (note p. 161).
+- The editors point to a dispute over the names of some weeping (note p. 161).

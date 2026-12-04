@@ -1,12 +1,13 @@
 ---
-id: "event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295"
+id: event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/al-hadi-leads-the-prayers-teaches-and-judges-in-saada-as-muhammad-ibn-said-reports-after-295.md}
 ---
 
 ## Overview
-Muhammad ibn Sa'id reports that al-Hadi led the congregational prayers in Sa'da, taught the duties of religion and inheritance, and settled disputes gently.
+Mohammed bin Saeed mentions that Al-Hadi led congregational prayers in Saada, taught the duties of religion and inheritance, and resolved disputes gently.
 
 ## Detail
-Muhammad ibn Sa'id reports that when al-Hadi came down to Sa'da and lived in the government house, he led the people in congregational prayer, never cutting the prayers short by night or day. Between the prayers he sat and taught the people the duties of religion and the duties of inheritance, and they brought their disputes to him, and he explained the matter to them gently.
+Muhammad ibn Sa'id narrates that when al-Hadi went down to Asud and lived in the government house, he led people in congregational prayer without shortening the prayer day or night. During prayers, he sat and taught people the duties of religion and inheritance, so they would bring their disputes to him, and he would gently explain the matter to them.

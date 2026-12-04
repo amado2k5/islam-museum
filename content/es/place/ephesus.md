@@ -2,11 +2,11 @@
 id: place/ephesus
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/ephesus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/ephesus.md}
 ---
 ## Visión general
-Éfeso es una antigua ciudad griega en Anatolia, cerca de la costa del Egeo. No se encontró ninguna entrada sobre ella en los volúmenes del Mu'jam al-buldan que se consultan aquí, por lo que esta página se basa en lo que registra el nomenclátor de las Pléyades.
+Éfeso es una antigua ciudad griega en Anatolia, cerca de la costa del mar Egeo. No se encontró ninguna entrada al respecto en los volúmenes del Consejo de Tierras que leo aquí, así que esta página se basa en lo que recogió el registro de las Pléyades.
 
-## En el nomenclátor de las Pléyades
-Pleiades, el nomenclátor público de lugares antiguos, cataloga este lugar con el título «Éfeso/Arsinoe(ia)» (Pleiades n.º 599612), clasificado como asentamiento y yacimiento arqueológico, con un periodo comprendido entre el 1200 a. C. y el 2000 d. C. Entre los nombres que registra se encuentran «Éfeso» en griego, «Arsinoe» y «Selçuk» en turco, y también incluye nombres árabes como «Ufsus» y «Afsis». Describe el lugar como la metrópolis antigua más importante de Asia Menor jónica. {cite:pleiades 599612}
+## En el boletín de las Pléyades
+El Libro de las Pléyades, el plano abierto de los yacimientos antiguos, enumera este lugar bajo el título 'Éfeso/Arsino(ya)' (Pléyades nº 599612), clasificado como asentamiento y yacimiento arqueológico, que data de 1200 a.C. a 2000 d.C. Entre los nombres registrados por Éfeso se encuentran 'Éfeso' en griego, 'Arsinoe' y 'Selyúcida' en turco, y se mencionan nombres árabes, entre ellos 'Éfeso' y 'Éfeso'. El lugar está descrito como la ciudad antigua más importante de la Asia Menor Jónica. {cite:pleiades 599612}

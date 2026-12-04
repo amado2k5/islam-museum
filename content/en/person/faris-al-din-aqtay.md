@@ -2,10 +2,11 @@
 id: person/faris-al-din-aqtay
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/faris-al-din-aqtay.md}
 ---
 ## Summary
-Faris al-Din Aqtay, the renowned amir; master of seven hundred mamluks, his estate feared — a peerless sword and a valiant slayer. Shajar al-Durr, al-Malik al-Mu'izz and their party agreed his intent was ill, saying only guile could remove him from Egypt. {cite:shadharat-dhahab}
+Faris al-Din al-Aqtay, the famous prince; a Mamluk lord of seven hundred, was supposed to have an unparalleled sword and a brave fighter. Shaqar al-Durr, King al-Mu'izz, and their team agreed that his intentions were bad, saying that only cunning could drive him out of Egypt. {cite:shadharat-dhahab}
 
-## His killing
-Al-Mu'izz called him to the Citadel, took him aside, beat him and returned him bruised with the marks of ill on his face — poison was slipped him and he died in agony; or, it was said, run through with a lance, he witnessed his fay' assigned to 'Abda b. 'Abd al-Rahman al-Sulami, qadi of his town. His death was reckoned the herald of their state's fall; he has an ode praising the Prophet. {cite:shadharat-dhahab}
+## Murder
+Al-Mu'izz summoned him to the fortress, took him aside, beat him, and brought him back with bruises on his face—he poisoned him and died in agony; or, it is said, he was destroyed by a spear, whose death is attributed to Abd ibn Abd al-Rahman al-Sulami, the judge of his town. His death was considered related to the fall of their state; he has a poem praising the Prophet. {cite:shadharat-dhahab}

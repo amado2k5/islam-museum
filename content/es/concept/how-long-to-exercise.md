@@ -2,14 +2,14 @@
 id: concept/how-long-to-exercise
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/how-long-to-exercise.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/how-long-to-exercise.md}
 ---
 ## Resumen
-Ibn Sina fija la medida del ejercicio en tres cosas: el color mientras sigue mejorando, los movimientos mientras son ligeros y el estado de los órganos y su hinchazón mientras sigue aumentando; cuando estos empiezan a caerse y el sudor vaporoso se convierte en un rezumamiento, se debe detener el ejercicio {cite:canon-ibn-sina-print-v1 pp.224-225}.
+Ibn Sina define la escala del ejercicio con tres cosas: el color a medida que mejora, los movimientos ligeros y el estado e hinchazón de las extremidades durante el crecimiento; cuando estos órganos empiezan a caer y el sudor de vapor se convierte en un líquido fluyente, el ejercicio debe detenerse {cite:canon-ibn-sina-print-v1 pp.224-225}.
 
-## Los tres signos
-Se observan tres cosas en la medición del ejercicio: primero el color, que mientras mejora significa que aún es temprano; segundo los movimientos, que mientras son leves significan que aún es temprano; tercero el estado de los órganos y su hinchazón, que mientras crece significa que aún es temprano {cite:canon-ibn-sina-print-v1 p.224}.
+## Los Tres Signos
+Se monitorizan tres aspectos en la escala de ejercicio: primero, el color, que aunque mejora, significa que aún es temprano; segundo, movimientos, que aunque ligeros significan aún tempranos; tercero, el estado e hinchazón de los órganos, que, a pesar de su crecimiento, siguen significando que siguen siendo prematuros {cite:canon-ibn-sina-print-v1 p.224}.
 
-## Cuándo parar
-Cuando estos estados comienzan a desaparecer y el sudor humeante se convierte en un rezumamiento, se debe detener el ejercicio {cite:canon-ibn-sina-print-v1 pp.224-225}.
+## ¿Cuándo para?
+Cuando estas condiciones empiecen a desaparecer y el sudor de vapor se convierte en líquido, deberías dejar de hacer ejercicio {cite:canon-ibn-sina-print-v1 pp.224-225}.

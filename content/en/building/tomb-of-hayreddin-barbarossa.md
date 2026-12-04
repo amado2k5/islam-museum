@@ -2,18 +2,19 @@
 id: building/tomb-of-hayreddin-barbarossa
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/building/tomb-of-hayreddin-barbarossa.md}
 ---
 
 ## Summary
-The türbe of Hayrettin Pasha — better known in the West as Barbarossa, chief admiral of Süleyman's navy — stands beside the highway in Beşiktaş on the European shore of the lower Bosphorus; it is Sinan's earliest mausoleum, dated by the inscription over its door to A.H. 948 (1541–2), four to five years before Barbarossa's death {cite:freely-ottoman-architecture-2011 p.253}.
+The tomb of Khair al-Din Pasha (Barbaross) next to the highway in Beşiktaş on the European shore of the lower Bosphorus, is the oldest tomb built by Sinan; the inscription on its door dates back to 948 AH (1541–1542 AD), four or five years before Barbarossos's death {cite:freely-ottoman-architecture-2011 p.253}. Khair al-Din was the most famous Ottoman sailor who became the supreme commander of Suleiman the Magnificent's fleet. {cite:freely-ottoman-architecture-2011 p.253}.
 
-## Form and memory
-The structure is octagonal with two rows of windows; the upper row was filled in the 1960s with modern stained glass, and the dome repainted with white arabesques on a rust ground {cite:freely-ottoman-architecture-2011 p.253}. Three catafalques occupy the centre, and a cluster of handsome marble sarcophagi stands in the little garden {cite:freely-ottoman-architecture-2011 p.253}. In 1946, on the fourth centennial of Barbarossa's death, a statue by the sculptor Zühtü Müridoğlu was unveiled in the square facing the tomb, bearing on its back six verses by the poet Yahya Kemal imagining Barbarossa's return from Tunis or Algiers {cite:freely-ottoman-architecture-2011 p.253-254}.
+## The Authority and the Anniversary
+The building is octagonal with two rows of windows; the upper row was filled with modern stained glass from the 1960s, and the dome was repainted with white arabesque on a rusty floor {cite:freely-ottoman-architecture-2011 p.253}. In the middle of the soil are three coffins, and in her small garden is a collection of beautiful marble cellars. {cite:freely-ottoman-architecture-2011 p.253}. In 1946, on the 400th anniversary of his death, a statue of him was unveiled in the square opposite, painted by the sculptor Zühto Muredoğlu, with six verses by the poet Yahya Kamal describing Barbarossaros' return from Tunisia or Algeria {cite:freely-ottoman-architecture-2011 p.253-254}.
 
 ## For young visitors
-The tomb of the most famous Ottoman admiral was built for him by Sinan before he died — and four hundred years later a statue was raised in his honour.
+The tomb of the most famous Navy was built for him by architect Sinan before his death — and people erected a statue of him four hundred years later.
 
 ## Curatorial notes
-- Source read: Freely, *A History of Ottoman Architecture* (2011), pp. 253–254 (Türbe of Barbarossa).
-- Existing wikidata-import stub completed and upgraded in this batch.
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص253-254 (Türbe of Barbarossa).
+- An existing card (wikidata-import) that I completed scattering and passed in this batch.

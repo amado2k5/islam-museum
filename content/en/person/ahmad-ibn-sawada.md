@@ -2,10 +2,11 @@
 id: person/ahmad-ibn-sawada
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/person/ahmad-ibn-sawada.md}
 ---
 ## Overview
-Ahmad b. Sawada, Abu'l-'Abbas, known as Khashish — of Kufa by origin, settled Baghdad and related from 'Ubayda b. Humayd, Zayd b. al-Hubab and others; Waki' the qadi and Qasim al-Mutarriz transmitted from him. Al-Daraqutni: his hadith is considered but not proof; al-Khatib: "I saw nothing sound in his hadith." {cite:muntazam-ibn-al-jawzi p. 102}
+Ahmad ibn al-Sawadah, Abu al-Abbas, known as Khashash — originally from Kufa, settled in Baghdad and was connected to Ubaydah ibn Humayd, Zayd ibn al-Habbab, and others; al-Waki al-Qadi and al-Qasim al-Mutarzir transmitted it from him. Al-Daraqut: His hadith is a reference to him but not a guide; Al-Khatib: "I did not see anything sound in his narration." {cite:muntazam-ibn-al-jawzi p. 102}
 
-## His turn
-He recited for himself: "be busy with God's remembrance, withdrawn from all people"; the hammaz said to him, "you are bound to hear and obey, may God mend you — al-Mutawakkil has sent you ten thousand dirhams; take them — what ails you?" And the joy constricted him and he was silent, inwardly gladdened. He died in 258. {cite:muntazam-ibn-al-jawzi p. 102}
+## Course
+He repeated to himself: "Busy with the remembrance of God, withdrawing from everyone"; Al-Hamaz said to him: "You are obliged to listen and obey so that God may reform you—al-Mutawakkil sent you ten thousand dirhams; take it—what hurts?" His joy narrowed and he remained silent, inwardly happy. He died in 258. {cite:muntazam-ibn-al-jawzi p. 102}

@@ -2,11 +2,11 @@
 id: person/badr-al-din-al-kalastani
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/badr-al-din-al-kalastani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/badr-al-din-al-kalastani.md}
 ---
 ## Resumen
-Badr al-Din al-Kalastani, katib al-sirr de Egipto; trabajó en su tierra natal, luego en Bagdad, llegó a Damasco como un desconocido, y después a Egipto, donde su cercanía a al-Juybani le brindó una modesta estabilidad. Cuando al-Juybani asumió la regencia de Siria, lo acompañó y recibió la enseñanza zahirí, el shaykhdom asadií y la dirección de la Mezquita Omeya. {cite:shadharat-dhahab}
+Badr al-Din al-Kulistani, biógrafo en Egipto, trabajó en su tierra natal, luego en Bagdad, después llegó a Damasco desconocido y después a Egipto, donde la proximidad a al-Juwaybani le proporcionó un modesto consuelo; y cuando al-Juwaybani asumió la tutela de Siria, fue con él y le enseñó las enseñanzas de la Zahriya, del jeque asadiyya y de la dirección de la mezquita omeya. {cite:shadharat-dhahab}
 
-## La carta turca
-Cuando el sultán marchó hacia Alepo, llegó una carta de la Armenia Menor en turco que nadie podía leer; fue convocado, la leyó, redactó una excelente respuesta y permaneció en compañía del sultán hasta que le asignaron la secretaría. Solía contar que se levantó sin un solo dirham y al anochecer ya tenía caballos y una riqueza incalculable. {cite:shadharat-dhahab}
+## El mensaje turco
+Cuando el sultán marchó hacia Alepo, llegó una carta procedente de la Pequeña Armenia en turco que nadie pudo leer; fue convocado, la leyó, escribió una excelente respuesta y permaneció con el sultán hasta que se le confió el fideicomiso — dijo que se despertó sin un solo dirham y que por la noche tenía caballos y una riqueza indescriptible. {cite:shadharat-dhahab}

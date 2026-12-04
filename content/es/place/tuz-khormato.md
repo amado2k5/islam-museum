@@ -2,11 +2,11 @@
 id: place/tuz-khormato
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/tuz-khormato.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/tuz-khormato.md}
 ---
 ## Visión general
-Tuz Khormato es una ciudad de Irak. No apareció en los dos primeros volúmenes del Mu'jam al-buldan de Yaqut, así que esta página se limita a lo que registra el gazetteer Pleiades. {cite:pleiades 320150993}
+Tuz Khurmatu es una ciudad en Irak. No apareció en los dos primeros volúmenes del libro de Jacob "Majma' al-Buldan", por lo que esta página conserva lo que está registrado en el Registro de las Pléyades. {cite:pleiades 320150993}
 
-## En el gazetteer Pleiades
-Pleiades, el gazetteer abierto de lugares antiguos, enumera este lugar con el título «Ṭūz Khūrmātū» (n.º 320150993 de Pleiades), clasificado como lugar de hallazgo. Registra un nombre en las formas «Ṭūz Khūrmātū» y «طوز خورماتو», de 1700 a 2100 d. C., un límite superior abierto para el período moderno. Su descripción dice solo que es el lugar de hallazgo de una inscripción cuneiforme. Su ubicación se apoya en dos fuentes, OpenStreetMap y datos del CIGS. {cite:pleiades 320150993}
+## En el boletín de las Pléyades
+Las Pléyades, el plano abierto de los yacimientos antiguos, listan este lugar bajo el título de 'Tuz Khurmatu' (Pléyades nº 320150993), y se clasifican como un lugar para encontrar. Registra un único nombre en las formas 'Tuz Khurmatu' y 'Tuz Khurmatu' desde 1700 hasta 2100 d.C., un límite superior abierto para la época moderna. Su descripción solo indica que este es el lugar donde se encontró una inscripción cuneiforme. Su ubicación se basa en dos fuentes: OpenStreetMap y datos de CIGS. {cite:pleiades 320150993}

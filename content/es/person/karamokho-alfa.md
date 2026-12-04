@@ -2,8 +2,8 @@
 id: person/karamokho-alfa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/karamokho-alfa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/karamokho-alfa.md}
 ---
 ## Resumen
 Karamokho Alfa (c. 1700 – c. 1751), nacido Ibrahima Musa Sambeghu, fue el erudito fula que lideró la yihad que creó el imamado de Futa Jallon en lo que hoy es Guinea — el primer estado musulmán fundado por los fulbe en África Occidental. Elegido líder por los nueve ulemas del nuevo estado, gobernó desde Timbo como su primer almamí, siempre limitado por su consejo, y fue recordado por su erudición y piedad más que por la guerra: los combates fueron liderados por su primo Ibrahim Sori, quien le sucedió. {cite:wikipedia-karamokho-alfa-en} {cite:wikipedia-karamokho-alfa-fr}

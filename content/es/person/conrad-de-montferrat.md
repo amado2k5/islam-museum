@@ -2,8 +2,8 @@
 id: person/conrad-de-montferrat
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/conrad-de-montferrat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/conrad-de-montferrat.md}
 ---
 ## Visión general
 Conrado, marqués de Tiro, príncipe franco entre los comandantes de las Cruzadas. Ibn al-Athir lo describió como el mayor de los demonios de los francos, y fue asesinado el 13 de Rabi al-Akhir del año 588 H. {cite:kamil-ibn-al-athir p.213}

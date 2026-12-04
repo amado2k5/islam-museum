@@ -2,15 +2,15 @@
 id: event/angels-alternating-day-and-night
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma:27b, run locally with Ollama), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: 'translategemma:27b', run: local-mt-es-2026-11-18, source: content/en/event/angels-alternating-day-and-night.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/angels-alternating-day-and-night.md}
 ---
 
 ## La historia
-Al-Nasai relata, como una tradición transmitida de forma continua, que el Profeta dijo que Dios dijo: los ángeles se alternan entre ustedes de noche y los ángeles de día, y se reúnen en las oraciones del Fajr y el Asr; luego, aquellos que pasaron la noche entre ustedes ascienden y Él les pregunta —aunque Él lo sabe mejor— cómo dejaron a Mis siervos, y ellos responden: los dejamos orando y fuimos a encontrarlos orando {cite:sunan-al-nasai} [[passage/nasai-0485|Nasai 485]].
+Es narrado por mujeres en tono elevado que el Profeta dijo: Alá dijo: Los ángeles se alternan entre vosotros por la noche y los ángeles durante el día, reuniéndose al amanecer y en oraciones vespertinas; luego los que pasaron la noche entre vosotros ascienden y les preguntan —aunque Él sabe bien— cómo abandonaron a Mis siervos. Dijeron: Los dejamos a orar y fuimos a orar a ellos. {cite:sunan-al-nasai} [[passage/nasai-0485|NASA 485]].
 
-## El significado
-En este hadiz qudsi, los ángeles son testigos de la adoración de los siervos en sus hogares, se reúnen en las oraciones prescritas y se les pregunta sobre el estado de los siervos ante Dios {cite:sunan-al-nasai}.
+## Significado
+En este sagrado hadic, los ángeles presencian la adoración de los siervos en sus hogares, se reúnen en las oraciones prescritas y preguntan sobre el estatus de los siervos ante Dios {cite:sunan-al-nasai}.
 
 ## Notas
-Del hadiz qudsi en Sunan al-Nasai; el navegador de Yinn y Demonios lo muestra en la sección de los ángeles {cite:sunan-al-nasai}.
+Del Hadiz de Jerusalén en la era de las mujeres; El explorador de los genios y demonios muestra esto en la sección de ángeles {cite:sunan-al-nasai}.

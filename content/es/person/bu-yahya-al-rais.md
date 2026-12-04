@@ -2,8 +2,8 @@
 id: person/bu-yahya-al-rais
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/bu-yahya-al-rais.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/bu-yahya-al-rais.md}
 ---
 ## Resumen
 El comandante de Badis, liderado por Hasan bin Khair al-Din, ostenta legítimamente el título de Maestro del Estrecho de Gibraltar {cite:dawlat-uthmaniyya-salabi p. 247-251}.

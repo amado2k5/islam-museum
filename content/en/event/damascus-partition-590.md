@@ -2,10 +2,11 @@
 id: event/damascus-partition-590
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/event/damascus-partition-590.md}
 ---
 ## Overview
-In 590 AH al-Malik al-Aziz Uthman ibn Salah al-Din, ruler of Egypt, reached [[place/damascus|Damascus]] and besieged it, while his brother al-Afdal was in it. al-Afdal sought help from his uncle [[person/al-malik-al-adil-ayyub|al-Malik al-Adil]], who marched, with the kings of Aleppo, Hama and Homs and the army of Mosul with him. {cite:kamil-ibn-al-athir p.234}
+In 590 AH, King Uthman bin Salah al-Din, ruler of Egypt, arrived at [[place/damascus|Damascus]] and besieged him, while his brother was the best in it. The best asked his uncle for help [[person/al-malik-al-adil-ayyub|The Just King]], who marched with him, along with the kings of Aleppo, Hama, Homs, and the army of Mosul. {cite:kamil-ibn-al-athir p.234}
 
-## The settlement
-When al-Aziz saw their gathering, he knew he had no power over the city. The peace was settled on the terms that Jerusalem and the lands around it in Palestine should go to al-Aziz, and Damascus, Tiberias and al-Ghawr should remain with al-Afdal, and al-Afdal would give his brother al-Zahir Jabala and Latakia. Then al-Aziz returned to Egypt, and each king returned to his own land. {cite:kamil-ibn-al-athir p.234}
+## Settlement
+When Al-Aziz saw their meeting, he learned that he had no authority over the city. Peace was reached on the condition that Jerusalem and the surrounding lands in Palestine would go to Al-Aziz, and Damascus, Tiberias, and the Jordan Valley would remain with Al-Afdal, and that Al-Fadl would give his brother Al-Zahir the mountains and Latakia. Then Al-Aziz returned to Egypt, and each king returned to his land. {cite:kamil-ibn-al-athir p.234}

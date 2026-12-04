@@ -2,8 +2,8 @@
 id: person/leopold-sedar-senghor
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/leopold-sedar-senghor.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/leopold-sedar-senghor.md}
 ---
 ## Resumen
 Léopold Sédar Senghor (9 de octubre de 1906 – 20 de diciembre de 2001) fue un poeta y estadista senegalés, primer presidente de Senegal desde 1960 hasta 1980, y cofundador de la idea intelectual y literaria de la négritud. {cite:wikipedia-leopold-sedar-senghor-en} {cite:wikidata-leopold-sedar-senghor}

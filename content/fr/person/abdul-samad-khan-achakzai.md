@@ -2,32 +2,27 @@
 id: person/abdul-samad-khan-achakzai
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abdul-samad-khan-achakzai.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abdul-samad-khan-achakzai.md}
 ---
-
 ## Résumé
-Abdul Samad Khan Achakzai (7 juillet 1907 – 2 décembre 1973), connu sous le titre de Khan Shaheed, était un nationaliste et dirigeant politique pachtoune du Baloutchistan. Il fonda l'Anjuman-i-Watan Baluchistan en 1938, allié au Congrès national indien sans jamais s'y fondre, et s'opposa à la partition de l'Inde. Au cours des périodes britannique et pakistanaise, il passa quelque trente-cinq ans en prison. Membre de l'Assemblée provinciale du Baloutchistan, il fut assassiné lors d'une attaque à la grenade contre sa maison en 1973 ; ses assassins ne furent jamais identifiés. Il était aussi un homme de lettres : il réforma l'écriture pachtoune, fonda le premier journal de la province et traduisit des œuvres majeures en pachto. {cite:wikipedia-abdul-samad-khan-achakzai-en} {cite:wikipedia-abdul-samad-khan-achakzai-ur}
+Abdul Samad Khan Ashkzai (7 juillet 1907 – 2 décembre 1973), connu sous le nom de « Khan Shaheed », était un dirigeant national pachtoune originaire du Baloutchistan. En 1938, il fonda l'« Anjman Watan Balochistan », un allié du Congrès national indien sans fusionner avec celui-ci, et s'opposa à la partition de l'Inde. Il passa environ trente-cinq ans en prison durant les périodes britannique et pakistanaise. Il était membre du Conseil régional du Baloutchistan lorsqu'il fut assassiné lors d'un attentat à la bombe contre son domicile en 1973, et ses meurtriers restent inconnus. Il était également une figure littéraire : il corrigea l'écriture pachto, fonda le premier journal de la région et traduisit d'importantes œuvres en pachtou. {cite:wikipedia-abdul-samad-khan-achakzai-en} {cite:wikipedia-abdul-samad-khan-achakzai-ur}
 
-## Jeunesse
-Il naquit le 7 juillet 1907 au village d'Inayatullah Karez, près de Gulistan, au Baloutchistan, et perdit tôt son père ; lui et son frère Abdul Salam Khan furent élevés par la matriarche de la famille, Dilbara. Instruit d'abord à la maison, où il acquit une solide connaissance des textes classiques pachtounes, arabes et persans et étudia le fiqh, le hadith et le tafsir, il entra ensuite au collège local, se montra un élève remarquable et obtint une bourse. {cite:wikipedia-abdul-samad-khan-achakzai-en} {cite:wikipedia-abdul-samad-khan-achakzai-ur}
+## Sa jeunesse
+Il est né le 7 juillet 1907 dans le village d'Inayatullah Kariz près du Golistan au Baloutchistan. Il a perdu son père lorsqu'il était jeune, donc lui et son frère Abdul Salam Khan ont été élevés par Delbara, le chef de famille. Il a d'abord étudié à la maison, maîtrisant les textes pachtos classiques, arabes et persans, et a étudié la jurisprudence, le hadith et l'exégèse. Puis il a intégré l'école intermédiaire locale, excellé et obtenu une bourse. {cite:wikipedia-abdul-samad-khan-achakzai-en} {cite:wikipedia-abdul-samad-khan-achakzai-ur}
 
-## Lutte politique
-Il fut emprisonné pour la première fois en mai 1930, après avoir déjà été averti par les autorités pour ses causeries aux villageois à la mosquée. Le 30 mai 1938, il fonda l'Anjuman-i-Watan, qui s'opposait à la partition de l'Inde. Après la création du Pakistan, il fonda le mouvement Wror Pashtun, fusionné plus tard dans le Parti national Awami ; il se sépara du NAP après la fusion des terres pachtounes dans la province du Baloutchistan, contrairement au manifeste du parti sur les unités nationales. Il passa ses quatre dernières années (1969–1973), sa plus longue période hors de prison, à faire campagne pour le suffrage universel — un homme, une voix — au Baloutchistan et dans les zones tribales, et défendit l'inscription des femmes sur les listes électorales pour les élections générales de 1970. L'article ourdou totalise ses emprisonnements au cours de sa vie à quelque trente-cinq ans, dans des prisons dont celles de Peshawar, Machh, Haripur, le fort de Lahore, Montgomery, Malte et les îles Andaman. {cite:wikipedia-abdul-samad-khan-achakzai-en} {cite:wikipedia-abdul-samad-khan-achakzai-ur}
+## Sa lutte politique
+Il fut emprisonné pour la première fois en mai 1930, après que les dirigeants l'eurent mis en garde contre ses conférences aux villageois dans la mosquée. Le 30 mai 1938, il fonda l'« Anjuman Watan », qui s'opposait à la partition de l'Inde. Après la création du Pakistan, il fonda le mouvement « Warur Pashtoun », qui fusionna plus tard avec l'Awami National Party ; il quitta ensuite le parti après que les terres pachtounes furent annexées à la province du Baloutchistan, contrairement à la déclaration du parti sur l'unité nationale. Il passa ses quatre dernières années (1969–1973), les plus longues de son temps hors de prison, à lutter pour le suffrage universel — un vote par personne — au Baloutchistan et dans les zones tribales, et à plaider pour l'inscription des femmes électrices lors des élections générales de 1970. L'article en ourdou rassemble ses prisons durant environ trente-cinq ans de sa vie, dans des prisons telles que Peshawar, Mtch, Haripur, le Fort de Lahore, Montgomery, Malte, et les îles Andaman. {cite:wikipedia-abdul-samad-khan-achakzai-en} {cite:wikipedia-abdul-samad-khan-achakzai-ur}
 
-## Œuvre littéraire
-Achakzai maîtrisait l'arabe, le persan, l'anglais, l'ourdou, le baloutchi et le sindhi, mais tenait sa langue maternelle, le pachto, pour centrale dans la lutte nationale. Il réforma l'écriture pachtoune de Bayazid Roshan en supprimant des lettres arabes que ses compatriotes pachtounes ne pouvaient prononcer, prônant une écriture conforme à la langue parlée. Il traduisit en pachto, entre autres œuvres, le *Tarjuman-ul-Quran* de Maulana Abul Kalam Azad, le *Gulistan* de Saadi et la *Seerat-ul-Nabi* de Shibli Nomani et, après sept ans d'efforts, publia à Quetta en 1938 *Istiqlal*, le premier journal de l'histoire de la province. Il avait commencé à écrire ses mémoires. {cite:wikipedia-abdul-samad-khan-achakzai-en}
+## Son œuvre littéraire
+Il maîtrisa l'arabe ashkzaï, le persan, l'anglais, l'ourdou, le baloutchi et le sindhi, mais fit de sa langue maternelle, le pachtou, le centre de la lutte nationale. Il corrigea l'écriture pachtovine de Bayezid Roshan en omettant des lettres arabes que les Pachtounes ne pouvaient pas prononcer, réclamant une écriture écrite telle qu'elle est prononcée. Il traduisit des œuvres en pachto, notamment « Tarjuman al-Coran » de Mawlana Abu al-Kalam Azad, « Gulistan » de Saadi et « Sirat al-Nabi » de Shibli al-Numani. Après sept ans d'efforts, en 1938, il publia depuis Quetta le journal « Istiqlal », le premier journal de l'histoire de la région. Il avait déjà commencé à écrire ses mémoires. {cite:wikipedia-abdul-samad-khan-achakzai-en}
 
-## Assassinat et héritage
-Dans la nuit du 2 décembre 1973, sous le régime de gouverneur imposé au Baloutchistan par le gouvernement Bhutto, Achakzai fut assassiné lors d'une attaque à la grenade contre sa maison ; l'identité de ses assassins n'a jamais été découverte. Il était alors membre de l'Assemblée provinciale du Baloutchistan. Après sa mort, son fils Mahmood Khan Achakzai fut élu président de son parti. {cite:wikipedia-abdul-samad-khan-achakzai-en} {cite:wikidata-abdul-samad-khan-achakzai}
+## Son assassinat et son héritage
+Dans la nuit du 2 décembre 1973, pendant le régime militaire imposé par le gouvernement de Bhutto au Baloutchistan, Ashkzai fut assassiné lors d'un attentat à la bombe contre sa maison ; l'identité de ses meurtriers ne fut jamais connue. À cette époque, il était membre du Conseil régional du Baloutchistan. Après sa mort, son fils Mahmood Khan Ashkzai fut élu chef de son parti. {cite:wikipedia-abdul-samad-khan-achakzai-en} {cite:wikidata-abdul-samad-khan-achakzai}
 
-## Foi
-Aucune source lue pour cette fiche ne nomme d'école ni de confession pour lui, et le musée n'en consigne aucune : son éducation religieuse et ses causeries à la mosquée relèvent de l'instruction et de la pratique, non d'une attestation d'école, et Wikidata ne porte aucune valeur religion pour lui. {cite:wikipedia-abdul-samad-khan-achakzai-ur} {cite:wikidata-abdul-samad-khan-achakzai}
+## Secte
+Aucune source lisant ce document ne mentionne une de ses sectes ou sectes, et le musée ne mentionne rien à son sujet : son éducation religieuse et ses conférences à la mosquée sont de l'éducation et de la pratique, non un témoignage d'une quelconque secte, et Wikidata n'a aucune valeur religieuse pour lui. {cite:wikipedia-abdul-samad-khan-achakzai-ur} {cite:wikidata-abdul-samad-khan-achakzai}
 
 ## Sources
-- Les entités sources définies citées ci-dessus, consignées dans `data/source/`.
-- Les révisions de cet article doivent être datées et nommer la source qui a modifié chaque fait.
+- Les entités sources identifiées citées ci-dessus, enregistrées dans `data/source/`.
+- Les critiques de cet article doivent être datées et indiquer la source qui a modifié chaque incident.

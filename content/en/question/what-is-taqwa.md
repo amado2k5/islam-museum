@@ -2,16 +2,17 @@
 id: question/what-is-taqwa
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/question/what-is-taqwa.md}
 ---
 
-## Short answer
-Taqwa is when a servant places between himself and what he fears and dreads a shield that protects him from it. It is a meaning the Qur'an repeats when it commands worship.
+## The short answer
+Encounter is when a servant places a shield between him and what he fears and fears to protect him from. It is a meaning repeated by the Quran when commanding worship.
 
 ## Detailed answer
-Taqwa, in language and in the Islamic law, is when a person places a shield between himself and what he dreads. In Islam it is the fear of God and obedience to Him, as the entry [[concept/taqwa|Taqwa]] sets out.
-The Qur'an links fasting to taqwa in [[passage/quran-2-183|Al-Baqara 183]], so fasting counts among the means to taqwa, as the entry [[practice/sawm-ramadan|Fasting in Ramadan]] sets out.
-It is a meaning from which many moral qualities and acts of worship branch out. The entry [[concept/iman|Iman]] explains its connection to belief.
+Piety, in language and Islamic law, is when a person places a shield between himself and what he fears. In Islam, it is the fear of God and obedience to Him, as the gateway [[concept/taqwa|piety]] It goes.
+The Quran links fasting with piety in [[passage/quran-2-183|Al-Baqarah 183]] Therefore, fasting is considered a means of piety, as is the case with the introduction [[practice/sawm-ramadan|Fasting in Ramadan]] It goes.
+It is a meaning from which many moral qualities and acts of worship originate. Introduction [[concept/iman|faith]] It explains its connection to belief.
 
-## Not covered here
-Details and disagreements are added in the related entries.
+## What is not mentioned here
+Details and discrepancies are added in the relevant entries.

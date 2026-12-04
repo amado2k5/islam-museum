@@ -2,8 +2,8 @@
 id: place/arshdhuna
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/arshdhuna.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/arshdhuna.md}
 ---
 ## Resumen
 Según Al-Idrisi, era una ciudad situada entre Málaga y Córdoba. Este lugar e Intiqira fueron dos ciudades vaciadas por conflictos junto con Intiqira, y ostentaron un estatus significativo durante el reinado de Ibn Abi Emir. {cite:nuzhat-al-mushtaq-2002 p.570}

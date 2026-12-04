@@ -2,11 +2,11 @@
 id: place/pre-ov
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/pre-ov.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/pre-ov.md}
 ---
 ## Visión general
-Prešov es una ciudad de Eslovaquia. No apareció en los dos primeros volúmenes del Mu'jam al-buldan de Yaqut, por lo que esta página se limita a lo que registra el gazetario de Pleiades. {cite:pleiades 128495}
+Berešov es una ciudad en Eslovaquia. Liaqat no apareció en los dos primeros volúmenes del libro "Jami' al-Buldan", por lo que esta página conserva lo que se recoge en el libro de las Pléyades. {cite:pleiades 128495}
 
-## En el gazetario de Pleiades
-Pleiades, el gazetario abierto de lugares antiguos, enumera este lugar con el título «Prešov» (Pleiades n.º 128495), clasificado como asentamiento, con su ubicación registrada fechada de 30 a. C. a 640 d. C., es decir, los periodos romano y tardoantiguo. No registra ningún nombre. Su descripción dice solamente que es un lugar antiguo citado en el Barrington Atlas, mapa 13, cuadrícula G4, y que el directorio del Atlas lo da como «Prešov, SVK». {cite:pleiades 128495}
+## En el boletín de las Pléyades
+El Libro de las Pléyades, el registro abierto de yacimientos antiguos, enumera este lugar bajo el título 'Preshov' (Pléyades nº 128495), lo clasificó como asentamiento y registra su ubicación desde el 30 a.C. hasta el 640 d.C., es decir, los periodos romano tardío y antiguo. No se registran nombres. Su descripción solo indica que se trata de un lugar antiguo mencionado en el Atlas de Barrington, Mapa 13, Recuadro G4, y que la Guía del Atlas lo menciona como 'Preshov, SVK.' {cite:pleiades 128495}

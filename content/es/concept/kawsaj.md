@@ -2,8 +2,8 @@
 id: concept/kawsaj
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/kawsaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/kawsaj.md}
 ---
 ## Visión general
 El *kawsaj*, según al-Masudi, es un hombre que sale el primer día de Adharmah montando una mula, en Irak y en la tierra de Persia, pero no en Siria, ni en Jazira, ni Egipto ni Yemen. {cite:muruj-al-dhahab p. 507}

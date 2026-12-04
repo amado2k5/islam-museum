@@ -2,16 +2,12 @@
 id: person/abd-al-rahman-sanjul
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-01
-  source: content/en/person/abd-al-rahman-sanjul.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/abd-al-rahman-sanjul.md}
 ---
 
 ## Vue d'ensemble
-Abd al-Rahman Sanjul, fils d'[[person/al-mansur-ibn-abi-amir|al-Mansur ibn Abi Amir]], dont le surnom Sanjul signifie « le petit Sanche ». Il prit les affaires en main après son frère al-Muzaffar, et prit le titre d'al-Nasir li-Din Allah, et, dit-on, d'al-Ma'mun. {cite:nafh-tib-maqqari p. 460-461}
+Abdulrahman Sanjoul, fils de [[person/al-mansur-ibn-abi-amir|Al-Mansur bin Abi Amir]], dont le titre Sanjul signifie « Petit Sancho ». Il prit en charge l'administration des affaires après son frère Al-Muzaffar et prit le titre d'Al-Nasir li-Din Allah, et on dit qu'il était Al-Ma'mun. {cite:nafh-tib-maqqari p. 460-461}
 
-## Succession
-Il suivit la pratique de son père et de son frère consistant à tenir en tutelle le calife [[person/hisham-ii-al-muayyad|Hisham]]. Puis il demanda à Hisham de le désigner comme héritier, et l'acte fut rédigé pour lui en rabi al-awwal 398 H. Al-Maqqari dit que ce fut la cause de la discorde qui s'acheva par sa capture et sa mise à mort. {cite:nafh-tib-maqqari p. 460-461}
+## Le Califat
+Il suivit la coutume de son père et de son frère de garder le calife sous tutelle [[person/hisham-ii-al-muayyad|Hisham]]. Il demanda ensuite à Hisham de le nommer comme héritier, et l'acte fut rédigé pour lui dans Rabi' al-Awwal 398 H. Al-Maqri affirme que c'était la cause du conflit, qui se termina par son arrestation et son exécution. {cite:nafh-tib-maqqari p. 460-461}

@@ -2,8 +2,8 @@
 id: person/mumtaz-daultana
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mumtaz-daultana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mumtaz-daultana.md}
 ---
 ## Resumen
 Mian Mumtaz Daultana (20 de febrero de 1916 – 30 de enero de 1995) fue un político paquistaní y activista por la independencia. Fue el segundo primer ministro del Punjab Occidental, de 1951 a 1953, y dimitió pocos días tras la imposición de la ley marcial en Lahore durante los disturbios anti-Ahmadíes de 1953. Posteriormente ejerció como ministro de Defensa en 1957 y como alto comisionado de Pakistán en el Reino Unido de 1972 a 1979. No existe ningún artículo en árabe de la Wikipedia sobre él; este relato está escrito a partir de los artículos en inglés y urdu y del elemento de Wikidata. {cite:wikipedia-mumtaz-daultana-en} {cite:wikipedia-mumtaz-daultana-ur} {cite:wikidata-mumtaz-daultana}

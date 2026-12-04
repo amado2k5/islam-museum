@@ -2,15 +2,15 @@
 id: event/shaytan-eats-and-drinks-with-the-left-hand
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/shaytan-eats-and-drinks-with-the-left-hand.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/shaytan-eats-and-drinks-with-the-left-hand.md}
 ---
 
 ## La historia
-Malik relata de Ibn Shihab, de Abu Bakr ibn Ubayd Allah ibn Abdullah ibn Umar, de Abdullah ibn Umar, que el Mensajero de Dios dijo: cuando uno de vosotros coma, que coma con la mano derecha, y que beba con la mano derecha, pues el shaytan come con la izquierda y bebe con la izquierda {cite:muwatta-maruf-1997} [[passage/muwatta-31-2671|Muwatta 2671]].
+Malik narra de Ibn Shihab de Abu Bakr ibn Ubaydullah ibn Abdullah ibn Umar de Abdullah ibn Umar que el Mensajero de Alá dijo: Cuando uno de vosotros coma, que coma con la mano derecha y beba con la derecha, porque Satanás come con la mano izquierda y bebe con la izquierda. {cite:muwatta-maruf-1997} [[passage/muwatta-31-2671|Moata 2671]].
 
-## El significado
-En este hadiz la mano derecha es la norma de cortesía al comer y beber, y el shaytan se diferencia del creyente en ello, pues come y bebe con la izquierda {cite:muwatta-maruf-1997}.
+## Significado
+En este hadic, la mano derecha es la etiqueta de comer y beber, y Satanás se diferencia del creyente en ella, ya que come y bebe con la mano izquierda {cite:muwatta-maruf-1997}.
 
 ## Notas
-Entre los textos sobre las normas de la mesa en el Muwatta; este explorador lo muestra en su sección de demonios {cite:muwatta-maruf-1997}.
+Entre los textos de etiqueta en tablas en Moata, este navegador muestra eso en la sección Demonios {cite:muwatta-maruf-1997}.

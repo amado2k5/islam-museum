@@ -2,13 +2,25 @@
 id: place/farghana
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-03, source: content/ar/place/farghana.md}
 ---
-## Overview
-Farghana is a region beyond the river (Transoxiana), on the river Syr Darya. Salih ibn Muslim al-Bahili conquered from it Kasan, Awrasht, Sukhr and Akhsikat, its old city. Nasr ibn Sayyar was in his army. {cite:futuh-buldan-maarif-1407}
+## Summary
+Fergana is a region beyond the river on the Seyhun River. Saleh ibn Muslim al-Bahili conquered Kasan, Orsht, Sakhr, and Akhsket, its ancient city, and Nasr ibn Sayyar was in his army. {cite:futuh-buldan-maarif-1407}
+
+## In the book of Al-Farghani
+Al-Farghani mentions Fergana among the countries of the fourth region, after Khujand, Ashurusana, and before Samarkand {cite:farghani-elements-astronomy p. 93}. The author describes him as "al-Farghani" in the title of the Latin edition {cite:farghani-elements-astronomy p. 5}.
+
+## From pages 389 to 549: Footnotes of Julius
+In his commentary on the fourth region, Julius mentions that Fergana is the home of the author, linking this with descriptions of its cities: Andijan and Ahsikte, which contain oil, gold, silver, and turquoise minerals. {cite:farghani-elements-astronomy p. 411} {cite:farghani-elements-astronomy p. 412}
+
+Julius defends Al-Farghani against Abu al-Fida, who attributed a greater honor to Fergana than to the region, and believes that the mistake lies with the version of Abu al-Fida, not with the others. {cite:farghani-elements-astronomy p. 413}
+
+## From pages 201 to 388: Footnotes of Golius
+Julius quotes Abu al-Fida and Yaqut that Fergana is a city and region in Sogdia, from which al-Ferghani is attributed to his country {cite:farghani-elements-astronomy p. 245}.
 
 ## In Yaqut's Mu'jam al-buldan
-Yaqut records Farghana with fatha then sukun, a dotted ghayn and a nun after the alif: a city and a broad kura beyond the River adjoining the lands of Turkestan, in a corner on the Khaytal side toward the sunrise, right of the traveller for the Turks' country; rich in good, wide of rustaq, said once to have held forty minbars; between it and Samarkand fifty farsakhs, and Khujanda is of its province. He gives Ptolemy's longitude, latitude and ascendants, then says the mountains stretching between it and the Turks bear grapes, walnuts, apples and every fruit, roses, violets and herbs, free to all with no owner and none to forbid the taker — as the pistachios of its mountains and of much of Transoxiana are free, unlike any other land. Al-Istakhri says Farghana is the name of the whole region, spread over the breadth of its towns and villages, its qasaba Akhsikath, and there are no more villages beyond the River than Farghana's, a single village's bounds sometimes stretching a stage. In Ibn al-Faqih's book Anushirwan built it, moved one of every household into it and named it Azharkhana, "of every house"; and Farghana is also said to be a village of Fars. {cite:mujam-al-buldan-sader-1995 4 p.253-254}
+Yaqut mentions 'Fergana' with a fatha, then sukun, and a 'gīn' after the alif nun: a city and a vast city beyond the river, adjacent to the lands of Turkestan, in a corner on the side of Haitl, on the right side of the sunrise, to the right of the Turks. It is said to have been rich in goodness, wide in Rastak, and it is said to have forty pulpits, with fifty farsakhs between it and Samarkand. Its province is Khujanda; Ptolemy mentioned its length, width, and its astronomical houses, and said that in its mountains stretching between the Turks and it are grapes, walnuts, apples, all fruits, roses, violets, and various types of wind. It is permissible with no owner or obstacle, and in its mountains and many mountains beyond the river, there are pistachios that are not found in any other town. Al-Istakhri said: Farghana is the name of the region, and it is broad and spread over the vastness of its cities, villages, and towns. There are few villages beyond the river called Farghana, and perhaps the village reached a certain stage. In Ibn al-Faqih's book, Anushirwan built it and transferred it from every household and named it Azhar Khan, meaning from every household. It is also said that Farghana is one of the villages of Persia. {cite:mujam-al-buldan-sader-1995 4 p.253-254}
 
 ## The museum's identification
-Yaqut's Farghana is the record's Transoxanian region, whose qasaba Akhsikath he gives on al-Istakhri's word (Khujanda in its province; the Fars village of the same name is another place). The fifty farsakhs to Samarkand is the printed figure; by the record's own point the distance is about 418.9 km, a museum calculation rather than a source number.
+Fergana Yaqut is the region beyond the river in the card, and its kasbah is Akhasikth, as reported by al-Istakhri (and Khujanda is from its province, and the Persian village of Fergana is another place); and fifty farsakhs between it and Samarkand is a printed number. At the card point, it is about 418.9 km from Samarkand, which is the museum's account, not the source number.

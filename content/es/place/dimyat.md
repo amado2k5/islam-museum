@@ -2,17 +2,21 @@
 id: place/dimyat
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/place/dimyat.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/dimyat.md}
 ---
-## Visión general
-Damieta: una ciudad del norte del Delta en la desembocadura del Nilo. Según las conquistas de las tierras, Amr ibn al-As envió a ella a Umayr ibn Wahb al-Jumahi, junto con Tanis, Tunah, Dumayra, Shata, Daqhaliya, Bana y Busir, y la gente de sus aldeas hizo la paz en los mismos términos que el dictamen sobre Fustat. {cite:futuh-buldan-maarif-1407 p.304}
+## Resumen
+Damietta es una de las ciudades del delta en la frontera del Nilo. Amr ibn al-As envió allí, según las conquistas de las ciudades, a Umair ibn Wahb al-Jumahi junto con Tinis, Tuna, Dumayra, Shatta, Dakahla, Banna y Busir, por lo que reconcilió a sus aldeanos con el mismo gobierno que Fustat. {cite:futuh-buldan-maarif-1407 p.304}
 
-En los datos del museo, Damieta está vinculada con [[event/four-lieutenants-egypt|el suceso de los cuatro comandantes en Egipto]], y [[person/amr-ibn-al-as|Amr ibn al-As]] es quien envió a Umayr ibn Wahb a ella.
+Damietta está vinculada en los datos del museo a [[event/four-lieutenants-egypt|El Evento de los Cuatro Líderes en Egipto]]، و [[person/amr-ibn-al-as|Amr ibn al-As]] Él es quien envió a Umair ibn Wahb a ella.
 
-## En el Mu'jam al-buldan de Yaqut
-Yaqut describe Damieta como una ciudad antigua entre Tinnis y El Cairo, en el ángulo entre el mar salado y el Nilo, conocida por su buen aire y por el fino tejido de telas de lino. {cite:mujam-al-buldan-sader-1995 2 pp.472-473}
+Julius relata que los francos sitiaron Damieta en 1169 d.C. bajo el mando de Amouri, rey de Jerusalén, pero no obtuvieron nada, y luego la tomaron en 616 H tras un asedio de unos dieciséis meses. {cite:farghani-elements-astronomy p. 392}
 
-La llama uno de los puestos fronterizos del islam y da un relato en su alabanza, junto con Alejandría. Donde el Nilo se encuentra con el mar al norte de Damieta, en un lugar llamado al-Ashtum, el río tiene unos cien codos de ancho; dos torres con una cadena de hierro entre ellas, vigiladas, no dejan que ningún barco salga al mar ni entre sin permiso. {cite:mujam-al-buldan-sader-1995 2 pp.472-473}
+Entonces el rey Al-Kamil, sobrino de Saladino, fundó la ciudad de Mansoura frente a Damieta en el ramal del Nilo para proteger el país. {cite:farghani-elements-astronomy p. 393} En Safar 647 H, Luis IX se apoderó de Damietta, pero el texto menciona los detalles de la fecha y hora y necesita ser revisado. {cite:farghani-elements-astronomy p. 394}
 
-Citando a al-Hasan ibn Muhammad al-Muhallabi, señala que los tejedores de la tela fina en Damieta y Tinnis eran coptos de la clase más humilde, y que la mayor parte de su comida era pescado. {cite:mujam-al-buldan-sader-1995 2 p.473}
+## En Mu'jam al-buldan de Yaqut
+Yaqut describe Damieta como una ciudad antigua entre el tenis y Egipto, situada en una esquina entre el Mar Salado y el Nilo, conocida por su aire fresco y la fabricación de prendas de lino fina. {cite:mujam-al-buldan-sader-1995 2 pp.472-473}
+
+Yaqut menciona que es una de las fronteras del Islam, y relata su virtud y la de Alejandría. Describe la desembocadura del Nilo al norte de Damietta, en un lugar llamado Al-Ashtum, que mide unos cien cúbados de ancho, y tiene dos torres separadas por una cadena de hierro custodiada por soldados, por lo que ningún barco puede entrar en el mar salvo con permiso. {cite:mujam-al-buldan-sader-1995 2 pp.472-473}
+
+Se narra en Al-Hasan bin Muhammad Al-Muhallabi que los tejedores que tejen prendas finas en Damieta y Tanis son gente común, y su principal alimento es el pescado. {cite:mujam-al-buldan-sader-1995 2 p.473}
