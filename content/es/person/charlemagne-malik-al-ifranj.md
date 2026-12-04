@@ -2,16 +2,16 @@
 id: person/charlemagne-malik-al-ifranj
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/charlemagne-malik-al-ifranj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/charlemagne-malik-al-ifranj.md}
 ---
 ## Visión general
-Qarla ibn Tabin, rey de los francos en la lista de sus reyes que proporciona al-Mas'udi. En las historias latinas se le conoce como Carlomagno. {cite:muruj-al-dhahab p.358}
+Charla ibn Tabin, rey de los francos, en la lista de sus reyes presentada por Al-Mas'udi. En la historia latina, es conocido como Carlomagno. {cite:muruj-al-dhahab p.358}
 
 ## En la lista de reyes
-Al-Mas'udi dice que la lista provino de Armaz, obispo de Jarbada, que su episcopado duró veintiséis años y que sus fechas coincidieron con el reinado de al-Hakam, gobernante de al-Ándalus. {cite:muruj-al-dhahab p.358}
+Al-Mas'udi afirma que la lista proviene de Armaz, obispo de Jarbada, y que su obispo duró veintiséis años y que sus fechas coincidieron con la época de los gobernantes, gobernantes de Al-Ándalus. {cite:muruj-al-dhahab p.358}
 
-Según esta lista, después de él sus hijos se pelearon entre sí, y los francos fueron destruidos por su culpa. {cite:muruj-al-dhahab p.359}
+Según esta lista, sus hijos se pelearon entre ellos y los francos fueron destruidos por culpa de ellos. {cite:muruj-al-dhahab p.359}
 
 ## Notas
-- La identificación con Carlomagno se basa en la interpretación de las fechas latinas que ofrecen los datos. Se necesita una fuente adicional.
+- Identificar a Carlomagno se basa en la lectura de datos para fechas latinas. Requiere una fuente adicional.

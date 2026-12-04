@@ -2,8 +2,8 @@
 id: person/cahit-arf
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/cahit-arf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/cahit-arf.md}
 ---
 ## Resumen
 Cahit Arf (1910–1997) fue un matemático turco cuyo nombre se ve derivado del invariante de Arf, el teorema de Hasse–Arf y de los anillos y semigrupos de Arf. Nacido en Salónica y formado en París y Göttingen, se convirtió en una de las figuras centrales de las matemáticas modernas en Turquía: profesor en la Universidad de Estambul y en la Universidad Técnica de Oriente Medio, director fundador del Consejo Turco de Investigación Científica y Técnica (TÜBİTAK) y en la cara del billete turco de diez liras emitido en 2009. {cite:wikipedia-cahit-arf-en}

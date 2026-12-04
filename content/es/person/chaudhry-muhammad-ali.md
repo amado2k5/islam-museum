@@ -2,8 +2,8 @@
 id: person/chaudhry-muhammad-ali
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/chaudhry-muhammad-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/chaudhry-muhammad-ali.md}
 ---
 ## Resumen
 Chaudhri Muhammad Ali (15 de julio de 1905 – 2 de diciembre de 1982) fue un funcionario público y político pakistaní que ejerció como cuarto primer ministro de Pakistán, desde el 12 de agosto de 1955 hasta el 12 de septiembre de 1956. Su gobierno promulgó la primera Constitución de Pakistán en 1956, transformando el país de un dominio a una república. {cite:wikipedia-chaudhry-muhammad-ali-en}

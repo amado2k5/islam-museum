@@ -2,15 +2,15 @@
 id: person/balam-ibn-baura
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/balam-ibn-baura.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/balam-ibn-baura.md}
 ---
 ## Resumen
 Bal'am fue uno de los eruditos de Bani Israel, como lo menciona el jeque Omar Abdelkafy {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:07:30}. El jeque dice que recorrió un largo camino en conocimiento y guía, de modo que cuando se desviaba su desviación era igualmente larga {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:08:00}.
 
 ## De las conferencias Tafsir del jeque Omar Abdelkafy (episodio 03)
 
-El jeque menciona que el versículo del que habla proviene de la historia de Bal'am, uno de los eruditos de Bani Israel {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:07:30}.
+El jeque menciona que el versículo que está comentando viene después de la historia de Bal'am, uno de los eruditos de Bani Israel {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:07:30}.
 
 Dice que Bal'am recorrió un largo camino en conocimiento y guía, de modo que cuando se desviaba su desviación era igual de larga, aunque Dios le había dado una amplia dosis de conocimiento y guía {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:08:00}.
 
