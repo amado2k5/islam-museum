@@ -2,11 +2,11 @@
 id: person/hammad-al-dabbas
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/hammad-al-dabbas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hammad-al-dabbas.md}
 ---
 ## Resumen
-Hammad b. Muslim al-Dabbas, el asceta, jeque de Shaykh 'Abd al-Qadir al-Jilani; criado en Bagdad en un taller de jarabe de dátiles, analfabeto, sin embargo tuvo compañeros, seguidores, estados y gracias, y sus dichos fueron registrados en volúmenes; jeque de los gnósticos de su tiempo, Ibn 'Aqil solía menospreciarlo y acosarlo. {cite:shadharat-dhahab}
+Hammad ibn Muslim al-Dibs al-Zahid, el jeque de Abdul Qadir al-Jilani; creció en Bagdad en un taller de jarabe de dátiles, mi madre—pero tenía compañeros, seguidores, estados y bendiciones. Sus dichos fueron recogidos en volúmenes; el jeque de los gnósticos de su época, Ibn Aqil, solía insultarle y molestarle. {cite:shadharat-dhahab}
 
-## Su manera
-Al-Sakhawi relata que viajó al extranjero, conoció a los jeques, luchó contra sí mismo y se dedicó a diversos oficios buscando lo lícito, para luego dictar normas de conducta y obras; no comía nada más que lo que le habían sido revelado en sueños; murió la noche del sábado 5 de Ramadán de 525 y fue enterrado en Shuniziyya. {cite:shadharat-dhahab}
+## Su método
+Al-Sakhawi menciona que viajó al extranjero, se reunió con jeques, luchó contra sí mismo y se dedicó al comercio en busca de velas, para luego imponer su comportamiento y acciones; solo comía lo que le había sido regalado por medio de sus sueños. Murió la noche del sábado, quinto de Ramadán, 525 H, y fue enterrado en Al-Shunziyya. {cite:shadharat-dhahab}

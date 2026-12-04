@@ -2,8 +2,8 @@
 id: person/hafizullah-amin
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hafizullah-amin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hafizullah-amin.md}
 ---
 ## Resumen
 Hafizullah Amin (1 de agosto de 1929 – 27 de diciembre de 1979) fue un político comunista afgano. Figura destacada de la facción Khalq del PDPA, organizó la Revolución de Saur de 1978, ejerció como ministro de Asuntos Exteriores y luego primer ministro bajo Nur Muhammad Taraki, derrocó y asesinó a Taraki en septiembre de 1979, y dirigió el estado durante unos cien días hasta que las fuerzas especiales soviéticas lo mataron en el asalto al Palacio de Tajbeg que abrió la intervención soviética. {cite:wikipedia-hafizullah-amin-en}

@@ -2,12 +2,12 @@
 id: person/hanzala-ibn-abi-amir
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hanzala-ibn-abi-amir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hanzala-ibn-abi-amir.md}
 ---
 
 ## Visión general
-[[person/hanzala-ibn-abi-amir|Hanzala ibn Abi Amir al-Ansari al-Awsi]], conocido como «el Lavador», uno de los que lucharon en [[event/battle-of-uhud|la batalla de Uhud]]. {cite:mubarakpuri-raheeq p.262}. Su padre Abu Amir fue el monje al que se le llamó «el Pecador». {cite:mubarakpuri-raheeq p.262}.
+[[person/hanzala-ibn-abi-amir|Hanzala ibn Abi Amir al-Ansari al-Awsi]], conocido como "el Lavador", uno de los que lucharon en [[event/battle-of-uhud|la batalla de Uhud]]. {cite:mubarakpuri-raheeq p.262}. Su padre, Abu Amir, era el monje al que se le llamaba «el pecador». {cite:mubarakpuri-raheeq p.262}.
 
 ## En Uhud
 Hanzala se había casado hace poco. Cuando escuchó el grito de guerra mientras estaba con su esposa, se soltó de su abrazo y se levantó para luchar, y comenzó a abrirse paso entre las filas hasta llegar al campo de batalla. {cite:mubarakpuri-raheeq p.262}.

@@ -2,8 +2,8 @@
 id: person/hamad-ibn-isa-al-khalifa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hamad-ibn-isa-al-khalifa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hamad-ibn-isa-al-khalifa.md}
 ---
 ## Resumen
 Hamad bin Isa Al Khalifa (1872–1942) fue Hakim (gobernante) de Bahréin desde la muerte de su padre, Isa bin Ali, el 9 de diciembre de 1932 hasta su propia muerte el 20 de febrero de 1942, y de hecho había sido vicegobernante desde 1923. El segundo de los hijos de Isa bin Ali en sobrevivir hasta la edad adulta, gobernó a través del asesor Charles Belgrave, fundó el gobierno municipal y presidió el inicio de la era petrolera de Bahréin: el primer pozo en la orilla occidental del Golfo entró en producción en 1932. No es su bisnieto, el actual rey Hamad bin Isa Al Khalifa (nacido en 1950), quien tiene su propio registro en este museo. {cite:wikipedia-hamad-ibn-isa-al-khalifa-en} {cite:wikidata-hamad-ibn-isa-al-khalifa}

@@ -2,8 +2,8 @@
 id: person/hasrat-jaipuri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hasrat-jaipuri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hasrat-jaipuri.md}
 ---
 ## Resumen
 Hasrat Jaipuri (15 de abril de 1922 – 17 de septiembre de 1999) fue un poeta indio y letrista de cine hindi. Nacido como Iqbal Husain en Jaipur, escribió en hindi y urdu, y junto a Shailendra formó el dúo de letristas de las películas de Raj Kapoor, componiendo para los directores musicales Shankar–Jaikishan. Ganó el Premio Filmfare al Mejor Letrista en dos ocasiones, en 1966 y 1972. {cite:wikipedia-hasrat-jaipuri-en} {cite:wikipedia-hasrat-jaipuri-ur} {cite:wikidata-hasrat-jaipuri}
