@@ -83,34 +83,46 @@ Founder goal (14 November 2026): every entity in the prose classes has full pros
 <!-- COUNTS:START -->
 | Gap | Total open | Claimed or closed | By class (open) |
 |---|---|---|---|
-| `fact.author` | 1512 | 0 | work 1512 |
-| `fact.born` | 5966 | 0 | person 5966 |
-| `fact.composed` | 2206 | 0 | work 2206 |
-| `fact.coordinates` | 76 | 0 | place 76 |
-| `fact.date` | 345 | 0 | event 345 |
-| `fact.died` | 2557 | 0 | person 2557 |
-| `id.biblissima` | 1683 | 0 | work 1683 |
-| `id.geonames` | 3247 | 0 | place 3247 |
-| `id.idai` | 3760 | 0 | place 3760 |
-| `id.openiti` | 2080 | 0 | work 1683, person 397 |
-| `id.pleiades` | 3843 | 0 | place 3843 |
-| `id.viaf` | 1938 | 0 | work 1683, person 255 |
-| `ledger.flagged` | 92 | 0 | ledger 92 |
-| `ledger.gemini` | 0 | 186 |  |
-| `ledger.open` | 36 | 13 | ledger 36 |
-| `prose.missing.ar` | 13760 | 0 | building 5384, person 2442, event 2417, place 1903, work 1236, concept 151, group 114, polity 109, object 4 |
-| `prose.missing.en` | 13966 | 0 | building 5384, event 2474, person 2460, place 1918, work 1236, concept 265, group 114, polity 109, object 4, journey 1, practice 1 |
-| `prose.missing.ur` | 13980 | 0 | building 5386, event 2474, person 2460, place 1918, work 1236, concept 276, group 114, polity 109, object 5, journey 1, practice 1 |
-| `prose.partial.ar` | 10799 | 0 | person 4789, event 1537, place 1277, concept 840, object 501, screen 310, exhibit 307, course 290, work 261, question 193, group 189, building 133, listing 87, polity 34, journey 16, language 13, practice 12, award 9, period 1 |
-| `prose.partial.en` | 8479 | 0 | person 3657, place 1110, event 1071, concept 548, object 488, exhibit 305, course 286, screen 275, work 212, question 176, group 125, building 84, listing 83, polity 18, language 13, journey 11, award 10, practice 7 |
-| `prose.partial.ur` | 9682 | 0 | person 4085, event 1194, place 1157, concept 927, object 491, exhibit 307, screen 294, course 293, work 270, question 178, group 158, listing 134, building 112, award 26, polity 20, language 13, journey 12, practice 10, period 1 |
-| `review.draft.ar` | 200 | 0 | person 178, concept 17, event 5 |
-| `review.draft.en` | 213 | 0 | person 178, concept 34, work 1 |
-| `review.draft.ur` | 212 | 0 | person 178, concept 33, work 1 |
-| `sources.none` | 22 | 0 | place 17, event 5 |
-| `sources.weak` | 70 | 0 | person 52, event 6, award 5, work 5, building 1, listing 1 |
-| `stub` | 1871 | 0 | person 1465, concept 92, group 89, place 86, work 80, practice 22, language 20, source 7, listing 4, event 3, building 2, object 1 |
-| `wikidata` | 15417 | 0 | person 5600, concept 3084, event 2852, place 1537, work 1109, object 479, group 331, building 253, invention 100, polity 52, period 13, award 7 |
+| `fact.author` | 3091 | 0 | work 3091 |
+| `fact.born` | 5867 | 0 | person 5867 |
+| `fact.composed` | 4452 | 0 | work 4452 |
+| `fact.coordinates` | 66 | 0 | place 66 |
+| `fact.date` | 464 | 0 | event 464 |
+| `fact.died` | 2863 | 0 | person 2863 |
+| `id.biblissima` | 2031 | 0 | work 2031 |
+| `id.geonames` | 3297 | 0 | place 3297 |
+| `id.idai` | 3779 | 0 | place 3779 |
+| `id.openiti` | 2470 | 0 | work 2031, person 439 |
+| `id.pleiades` | 3893 | 0 | place 3893 |
+| `id.viaf` | 2355 | 0 | work 2031, person 324 |
+| `ledger.flagged` | 465 | 0 | ledger 465 |
+| `ledger.gemini` | 0 | 865 |  |
+| `ledger.open` | 186 | 13 | ledger 186 |
+| `prose.missing.ar` | 14634 | 0 | building 5281, work 2632, event 2393, person 2265, place 1727, concept 157, group 97, polity 62, listing 13, object 3, question 3, exhibit 1 |
+| `prose.missing.en` | 14641 | 0 | building 5281, work 2635, event 2393, person 2265, place 1727, concept 161, group 97, polity 62, listing 13, object 3, question 3, exhibit 1 |
+| `prose.missing.es` | 15498 | 0 | building 5281, work 3271, event 2400, person 2314, place 1727, concept 310, group 113, polity 62, listing 13, object 3, question 3, exhibit 1 |
+| `prose.missing.fr` | 14723 | 0 | building 5281, work 2686, event 2394, person 2292, place 1727, concept 164, group 97, polity 62, listing 13, object 3, question 3, exhibit 1 |
+| `prose.missing.id` | 14693 | 0 | building 5281, work 2636, event 2395, person 2314, place 1727, concept 161, group 97, polity 62, listing 13, object 3, question 3, exhibit 1 |
+| `prose.missing.tr` | 14700 | 0 | building 5281, work 2638, event 2400, person 2314, place 1727, concept 161, group 97, polity 62, listing 13, object 3, question 3, exhibit 1 |
+| `prose.missing.ur` | 14704 | 0 | building 5281, work 2639, event 2401, person 2314, place 1727, concept 163, group 97, polity 62, listing 13, object 3, question 3, exhibit 1 |
+| `prose.partial.ar` | 9278 | 0 | person 3596, concept 1579, event 1434, work 903, screen 309, exhibit 307, place 298, course 290, question 183, group 147, listing 87, building 61, object 21, polity 20, journey 14, language 13, award 9, practice 6, period 1 |
+| `prose.partial.en` | 6443 | 0 | person 2536, concept 1039, event 946, work 490, exhibit 304, course 286, screen 268, question 176, place 153, group 93, listing 83, building 17, language 13, object 13, journey 11, award 7, polity 6, practice 2 |
+| `prose.partial.es` | 7497 | 0 | person 2952, concept 993, event 940, place 714, object 338, work 326, exhibit 303, course 286, screen 247, question 174, group 93, listing 83, language 13, journey 11, building 10, award 7, polity 5, practice 2 |
+| `prose.partial.fr` | 6646 | 0 | person 2572, concept 930, event 923, work 445, place 391, exhibit 299, course 286, screen 246, question 174, object 160, group 90, listing 81, language 13, building 11, journey 11, award 6, polity 6, practice 2 |
+| `prose.partial.id` | 7019 | 0 | person 2641, concept 992, event 974, work 558, place 473, exhibit 301, course 286, screen 242, question 175, object 151, group 91, listing 82, building 13, language 13, journey 11, award 7, polity 7, practice 2 |
+| `prose.partial.tr` | 8069 | 0 | person 2935, concept 1175, event 1074, work 812, place 574, exhibit 304, course 286, screen 247, object 239, question 177, group 102, listing 84, building 19, journey 13, language 13, award 7, polity 5, practice 3 |
+| `prose.partial.ur` | 8244 | 0 | person 2994, concept 1199, event 1098, work 796, place 592, exhibit 307, course 290, object 264, screen 261, question 177, group 111, listing 84, building 26, journey 14, language 13, award 7, polity 7, practice 3, period 1 |
+| `review.draft.ar` | 1793 | 0 | place 786, object 483, job 181, person 171, building 132, concept 17, invention 14, work 5, event 4 |
+| `review.draft.en` | 1804 | 0 | place 786, object 483, job 181, person 170, building 132, concept 33, invention 14, work 5 |
+| `review.draft.es` | 907 | 0 | place 213, job 181, person 172, object 156, building 132, concept 34, invention 14, work 5 |
+| `review.draft.fr` | 1356 | 0 | place 530, object 334, job 181, building 132, person 130, concept 30, invention 14, work 5 |
+| `review.draft.id` | 1326 | 0 | place 460, object 344, job 181, person 169, building 132, concept 17, invention 14, work 5, event 4 |
+| `review.draft.tr` | 1174 | 0 | place 394, object 258, job 181, person 169, building 132, concept 17, invention 14, work 5, event 4 |
+| `review.draft.ur` | 1143 | 0 | place 375, object 234, job 181, person 169, building 132, concept 32, invention 14, work 6 |
+| `sources.none` | 19 | 0 | place 16, event 3 |
+| `sources.weak` | 189 | 0 | person 152, practice 12, work 9, event 6, award 5, concept 2, building 1, group 1, listing 1 |
+| `stub` | 1873 | 0 | person 1474, concept 90, group 89, place 85, work 78, language 20, practice 20, source 7, listing 4, event 3, building 2, object 1 |
+| `wikidata` | 20990 | 0 | person 6037, concept 5179, work 3562, event 3215, place 1583, object 489, group 399, building 254, invention 200, polity 52, period 13, award 7 |
 <!-- COUNTS:END -->
 
 `status.yaml` holds the same counts by class with the date and the run time.

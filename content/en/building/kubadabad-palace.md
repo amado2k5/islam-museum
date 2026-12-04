@@ -4,18 +4,17 @@ lang: en
 source_lang: ar
 translators: ["Devin subagent (prose-gaps building-17), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-17)", model: "Devin", run: devin-building-17, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-17), rewritten by verifier claude-sonnet-verifier-b17", model: "Devin", run: devin-building-17, source: "Thesaurus d'Epigraphie Islamique, fiche 30597, 30599, 30607" }
 ---
 
 ## Summary
-The Kubadabad Palace on Lake Beyşehir in Turkey was the lakeside palace of the Seljuk sultan Ala al-Din Kayqubad; the TEI fiches hold only inscription fragments dated to the reign of his son Kaykhusraw b. Kayqubad (644 AH / 1246-1247 CE), so they attest the palace's decoration, not its foundation date {cite:tei-epigraphie 30597} {cite:tei-epigraphie 30607}.
+For the Kubadabad Palace in Turkey, the Epigraphy Thesaurus records only fragments from the 1966 excavation, in stucco and ceramic, approximately dated 644 AH / 1246-1247 CE {cite:tei-epigraphie 30597}.
 
-## The three inscription fragments
-Three fiches — 30597, 30599 and 30607 — record three dated fragments of 644 AH / 1246-1247 CE on stucco and ceramic supports: a wide band on ceramic sherds, vestiges of a band crowning two spandrels of an arch, and a signature on a ceramic tile preserving the end of an executor's name read as "استاذ ⁦[مـ]ـحمّد⁩ ⁦(Muhammad)⁩" {cite:tei-epigraphie 30597} {cite:tei-epigraphie 30607}. The surviving letters of the sovereign Arabic texts are too uncertain for secure reading, though "'ād" possibly from "Kayqubād" and "al-salām"/"al-Islām" have been proposed {cite:tei-epigraphie 30597}.
+## The stucco fragments
+Of the "sovereign testimony" text there are two stucco fragments, each with a wide band of which only a few letters remain, too few for a secure reading {cite:tei-epigraphie 30597}. On the right are the base of an alif and a dal, perhaps the ending of a word such as Kayqubad; on the left two lams, a sin and probably a lam-alif, which might come from expressions such as al-salam or al-Islam, written faultily {cite:tei-epigraphie 30597}. A second fiche records the remains of a band crowning two arch spandrels, with the same letters, too uncertain for any hypothesis {cite:tei-epigraphie 30599}.
 
-## Interpretation and limits
-Janine Sourdel-Thomine dates the inscriptions to the reign of the Seljuk sultan Kaykhusraw b. Kayqubad (634-644 AH / 1237-1246 CE) {cite:tei-epigraphie 30597}. They are fragmentary finds of the 1966 Kubadabad excavation, attesting the palace's decoration under Kaykhusraw II, and cannot date the original foundation by Ala al-Din Kayqubad I.
+## The tile fragment
+A fragment of a ceramic tile has an epigraphic border enclosing variously decorated circular medallions, and at the end of a signature two words that seem to be the end of an executant's name, read by Janine Sourdel-Thomine as "ustadh Muhammad" {cite:tei-epigraphie 30607}.
 
-## Curatorial notes
-- Sources read: TEI fiches 30597, 30599 and 30607 — all fragmentary; no clear foundation inscription exists.
-- The museum record lists Wikidata Q3384325; its summary describes the palace under Kayqubad I, a detail no fiche here supports.
+## The date
+The date is approximate, proposed by Sourdel-Thomine in her report on the 1966 excavation, who places the inscriptions in the reign of the Seljuk sultan Kayhusraw ibn Kayqubad, from 634 AH / 1237 CE to 644 AH / 1246 CE {cite:tei-epigraphie 30597}. These fragments do not date the founding of the palace itself {cite:tei-epigraphie 30599}.

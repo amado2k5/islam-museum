@@ -4,21 +4,17 @@ lang: en
 source_lang: ar
 translators: ["Devin subagent (prose-gaps building-17), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-17)", model: "Devin", run: devin-building-17, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-17), rewritten by verifier claude-sonnet-verifier-b17", model: "Devin", run: devin-building-17, source: "Thesaurus d'Epigraphie Islamique, fiche 2536, 2538, 32783" }
 ---
 
 ## Summary
-The al-Firdaws Madrasa in Aleppo is the Ayyubid college built by al-Malik al-'Aziz; three TEI fiches support its construction date: two construction texts dated 633 AH / 1235-1236 CE and a mihrab signature dated 634 AH / 1236-1237 CE, which Ernst Herzfeld reads as "the date of the building itself" {cite:tei-epigraphie 2536} {cite:tei-epigraphie 2538} {cite:tei-epigraphie 32783}.
+The al-Firdaws Madrasa of Aleppo was founded by Dayfa Khatun, daughter of Sultan al-Malik al-'Adil Sayf al-Din Abu Bakr ibn Ayyub, in the days of al-Malik al-Nasir Yusuf; the Epigraphy Thesaurus records two building texts of 633 AH / 1235-1236 CE and a signature at the mihrab {cite:tei-epigraphie 2536}.
 
-## The two construction texts
-A stone of the madrasa carries an Arabic construction inscription dated 633 AH / 1235-1236 CE {cite:tei-epigraphie 2536}. On the east wall under the colonnade, south-west-south of Bab al-Maqam, a second band of the same date runs as a 14-metre frieze {cite:tei-epigraphie 2538}.
+## The entrance text
+On the east wall at the outer entrance, one continuous line of Arabic opens with the basmala and a Qur'anic passage, then says that this was ordered built by the queen 'Ismat al-Dunya wa'l-Din Dayfa Khatun, daughter of Sultan al-Malik al-'Adil Sayf al-Din Abu Bakr ibn Ayyub, in the days of Sultan al-Malik al-Nasir Salah al-Din Yusuf, under the supervision of the poor servant 'Abd al-Muhsin al-'Azizi al-Nasiri, in the year 633 {cite:tei-epigraphie 2536}.
+
+## The courtyard band
+On the east wall of the courtyard, under the colonnade and interrupted by the middle door, a band 14 metres long in one line of Mamluk naskh, published from Ernst Herzfeld, says that Dayfa Khatun, daughter of Sultan al-Malik al-'Adil and mother of Sultan al-Malik al-'Aziz, built it in the days of al-Malik al-Nasir Yusuf {cite:tei-epigraphie 2538}. The transcribed text carries no year; the Thesaurus assigns it 1235-1236 CE {cite:tei-epigraphie 2538}. The madrasa lies about 650 metres south-south-west of Bab al-Maqam {cite:tei-epigraphie 2538}.
 
 ## The mihrab signature
-A signature dated 634 AH / 1236-1237 CE appears in two segments on the marble of the madrasa's great mihrab; Herzfeld states "La date est celle du bâtiment même" — the date is that of the building itself {cite:tei-epigraphie 32783}. This is the strongest epigraphic evidence for the madrasa's 1236-1237 construction under al-Malik al-'Aziz.
-
-## What the dates show
-The two texts dated 633 AH and the east-wall band of the same date suggest the madrasa was built in one campaign under the Ayyubid al-Malik al-'Aziz; the 634 AH mihrab signature confirms — in Herzfeld's reading — that the date is that of the building itself rather than a later restoration {cite:tei-epigraphie 2536} {cite:tei-epigraphie 32783}. The whole epigraphic set clusters within two consecutive years.
-
-## Curatorial notes
-- Sources read: TEI fiches 2536, 2538 and 32783.
-- The museum record describes the madrasa as "college of 1236" — consistent with Herzfeld's reading.
+In two segments of the knot above the top of the great mihrab niche, in letters of marble inlay, a signature survives of which the transcribed text gives only names; Herzfeld found their reading ambiguous and could not link them to other craftsmen of the time {cite:tei-epigraphie 32783}. The Thesaurus dates it 634 AH / 1236-1237 CE, and Herzfeld comments that the date is that of the building itself {cite:tei-epigraphie 32783}.

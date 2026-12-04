@@ -4,22 +4,17 @@ lang: en
 source_lang: ar
 translators: ["Devin subagent (prose-gaps building-17), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-17)", model: "Devin", run: devin-building-17, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-17), rewritten by verifier claude-sonnet-verifier-b17", model: "Devin", run: devin-building-17, source: "Thesaurus d'Epigraphie Islamique, fiche 1009, 17295, 3366, 7043, 801, 9881" }
 ---
 
 ## Summary
-The Shah-i Zinda necropolis in Samarkand is a Timurid burial ensemble on the road said to lead toward the tomb of Qutham ibn Abbas; the museum record lists about eighty TEI fiches, mostly epitaphs and funerary texts dating from the eighth to ninth centuries AH, and the fiches sampled here show dense epigraphic activity from 722 to ca. 870 AH {cite:tei-epigraphie 9881} {cite:tei-epigraphie 3366}.
+The Shah-i Zinda complex in Samarkand carries on its main gateway a construction text dated 838 AH / 1434-1435 CE, and its mausolea have building and funerary texts of about 722 to 808 AH; this page reads six fiches of the roughly eighty that the museum's records link to the site {cite:tei-epigraphie 9881}.
 
-## The ensemble gate and the princes' portal
-The entrance portal of the whole ensemble carries a construction inscription dated 838 AH / 1434-1435 CE; Masson and Pugachenkova note that the long-standing impression it names Ulugh Beg (d. 853 AH / 1449 CE) is mistaken {cite:tei-epigraphie 9881}. The portal of the Amir-zade mausoleum carries a construction inscription dated 788 AH / 1386-1387 CE {cite:tei-epigraphie 7043}.
+## The main gateway
+In the bay of the entrance gate to the ensemble, on the right, at the back and on the left, runs a horizontal one-line band in mosaic, white thuluth on blue, preserved completely on the right according to Shishkin, with only a small fragment in the middle and gaps on the left {cite:tei-epigraphie 9881}. The fiche gives Edvard Rtveladze's translation: a blessed, magnificently decorated building, then the name of 'Abd al-'Aziz Bahadur, son of Sultan Ulughbek Kuragan, and "built in 838" {cite:tei-epigraphie 9881}. It was long thought that the text was in the name of 'Abd al-'Aziz "Khan"; Masson's re-reading of 1942 gave "'Abd al-'Aziz Bahadur b. Ulugh Beg Gurkan", so that "Khan" is a misreading of "Gurkan", according to Masson and Pugachenkova {cite:tei-epigraphie 9881}.
 
-## Mausolea inside the necropolis
-Dated attestations include the mausoleum of Ulugh Shadi Mulk Aga (also called Turkan Aga) with a funerary inscription of 773 AH / 1371-1372 CE around its main portal {cite:tei-epigraphie 1009}, a construction inscription of 762 AH / 1360-1361 CE on the portal of an anonymous woman's mausoleum {cite:tei-epigraphie 801}, and a small mosque adjoining the Tuman Aga mausoleum with a construction inscription dated ca. 808 AH / 1405-1406 CE above its south entrance {cite:tei-epigraphie 17295}.
+## The mausolea
+Amir-zade mausoleum: on either side of its portal are vertical bands of glazed ceramic, the right preserving only the beginning and the left the end; they say that the raising of this building was ordered by a great amir whose name is cut off, in Shawwal 788 AH / 1386-1387 CE {cite:tei-epigraphie 7043}. Mausoleum of an anonymous woman: only the left band of the portal survives, saying that the building was completed on the thirteenth of Safar 762 AH / 1360-1361 CE; Soustiel and Porter consider that Shishkin misread the date, and he and Golombek and Wilber give 12 December 1361 {cite:tei-epigraphie 801}. Mausoleum of Ulchay Shadi Mulk Aga, also called Turkan Aga: a funerary text around the great portal records a passing on the twentieth of Jumada al-Akhira 773 AH / 1371-1372 CE, and Shishkin's and Rtveladze's readings differ in some words {cite:tei-epigraphie 1009}. The mosque beside the Tuman Aga mausoleum: a two-line text above its south entrance says that God granted success to the founding of this mosque for the queen Tuman Aqa, daughter of the just amir Amir Musa, and is dated approximately to about 808 AH / 1405-1406 CE from the date in the funerary text of her mausoleum {cite:tei-epigraphie 17295}.
 
-## The madrasa panel in London
-The earliest dated piece among the sampled fiches is a ceramic panel inscribed Jumada II 722 AH / June-July 1322 CE, originally from the Shah Zindeh madrasa and now in the Victoria and Albert Museum, London {cite:tei-epigraphie 3366}.
-
-## Curatorial notes
-- Sources read: six TEI fiches out of the roughly eighty in the museum record (801, 1009, 3366, 7043, 9881, 17295) — the rest are individual epitaphs and religious texts.
-- The museum record notes epigraphic activity chiefly between 722 and 870 AH; the sampled texts form a consistent picture.
-- Verify the Turkan Aga inscription date: the fiche header gives 773 AH = 1371-1372 CE.
+## The panel in London
+A wall-tile panel in turquoise glazed ceramic, from Samarkand and originally from the madrasa the fiche calls Shah Zindeh, is kept in the Victoria and Albert Museum, London, as no. 644-1900; Venetia Porter says it is "said to come from a mosque in the Shah-i Zindah", and it is dated Jumada al-Akhira 722 AH, June-July 1322 CE {cite:tei-epigraphie 3366}.

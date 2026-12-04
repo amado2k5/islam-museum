@@ -68,7 +68,9 @@ def main():
     a = ap.parse_args()
     running = {s for s in a.running.split(",") if s}
     state = json.load(open(STATE)) if os.path.exists(STATE) else {}
-    json.dump({"a6000": "up" if "vast" in running else "down", "time": time.strftime("%H:%M:%S")}, open(os.path.join(HARVEST, "prose-gaps", "vast-route.json"), "w"))
+    rp = os.path.join(HARVEST, "prose-gaps", "vast-route.json")
+    old = json.load(open(rp)) if os.path.exists(rp) else {}
+    json.dump({**old, "a6000": "up" if "vast" in running else "down", "time": time.strftime("%H:%M:%S")}, open(rp, "w"))  # keeps the h100 flag
     v.sync()
     counts = {s: len(v.pending(s)) for s in v.SERVERS}
     prepared = []
