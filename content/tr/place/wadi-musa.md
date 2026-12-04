@@ -2,8 +2,24 @@
 id: place/wadi-musa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/wadi-musa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/wadi-musa.md}
 ---
-## Yaqut'un ülkeler sözlüğünde
-Yaqut, Wadi Musa'nın, Kudüs'ün güneyinde, Hicaz toprakları ile arasında yer alan ve birçok güzel zeytinle dolu Musa ibn İmran'a atfedildiğini söyler. {cite:mujam-al-buldan-sader-1995 5 p.346} İsmin nedeni, Musa İsrailoğulları ile çölden ayrılırken, kabileleri için on iki pınarın fışkırdığı taşı taşımasıdır. Bu vadiye ulaştığında ve yakınlığını öğrendiğinde, taş oradaki dağa sabitlendi ve ondan on iki pınar, her biri bir köye bölünmüş, on iki köye dağıtıldı ve taş orada kaldı. {cite:mujam-al-buldan-sader-1995 5 p.346} Hakim Cemaleddin Ebu el-Hasan Ali ibn Yusuf'un ona taş üzerinde keçi başı kadar büyük gördüğünü söylediğini ekler. {cite:mujam-al-buldan-sader-1995 5 p.346}
+
+## Sonuç
+Wadi Musa, Kudüs'ün güneyinde zeytin ağaçlarıyla zengin güzel bir vadidir. İsrailoğulları'nın yolculuğu sırasında taşıdığı taşı açtığı için Musa ibn İmran adını almıştır; bu taşlardan on iki kaynak çıkmış ve on iki köye dağılmıştır.
+
+## Konum ve bağlam
+Yaqut, Mu'jam al-Buldan'da burayı Kudüs'ten önceki vadide, Hicaz toprakları ile arasında bir vadi olarak tanımlar; hikâyeyi, Musa'nın o vadide ölümüne tarihlendirir; bu, Hakim Cemaldin Ali ibn Yusuf'un öğretmenlerinden anlattığı gibidir.
+
+## Metinlerde
+Yaqut şöyle der: "Kudüs'ten önceki vadide, ~~ ile Hicaz toprakları arasında bir vadi ve zeytinlerle zengin, güzel bir vadi." {cite:mujam-al-buldan-sader-1995 vol. 5, p. 345}.
+İsmin nedenini şöyle açıklıyor: "İsrailoğulları ile çölden ayrıldığında, yanında Kur'an'da ~~Yüce Tanrı'dan bahsedilen taşı taşıyordu." {cite:mujam-al-buldan-sader-1995 vol. 5, p. 345}.
+Vadide olanları şöyle anlatır: "Bu vadiye ulaştığında ve yakınlığını öğrendiğinde, o taşa gitti ve onu ~~oradaki dağa çiviledi. On iki kaynak çıktı ve her ~~kabilelerden bir kabileye ait olan on iki köye dağıldı." {cite:mujam-al-buldan-sader-1995 vol. 5, p. 345}.
+
+## Araştırmacılar İçin Notlar
+- Okuma kaynağı: Mu'jam al-Buldan, 1995 yayımlanmış baskı, cilt 5, s. 345.
+- ~~ Tırnak içinde etiketler ve çıkarılan metinde sayfa işareti ile kaydedilir.
+- Alıntı sınırlarında orijinal olarak yer alan yüceltme biçimleri kasıtlı olarak çıkarıldı (ansiklopedi kuralı).
+- Açık bir veri girişinden kayıt koordinatları (30.32, 35.4784); metin, Kudüs'ün güneyindeki vadinin Hicaz topraklarından önce olduğunu ve bu da Petra/Wadi Musa'nın mevcut konumuna karşılık geldiğini belirtmektedir.

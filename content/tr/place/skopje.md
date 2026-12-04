@@ -2,11 +2,20 @@
 id: place/skopje
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/skopje.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/skopje.md}
 ---
-## Özet
-Üsküp, Alman Arkeoloji Enstitüsü tarafından 'Üsküp (Bölgesi)' içinde yerleşim alanı olarak tescil edilen bir alandır. {cite:idai-gazetteer 2096277}
 
-## Alman Arkeoloji Enstitüsü kataloğunda
-Alman Arkeoloji Enstitüsü kataloğunda bu alanın 2096277 numarası 'Üsküp' olarak kaydedilmiş, bu da yerleşim yeri olarak sınıflandırmış ve dizinin kökeni 'Üsküp (Bölge)'dir. İsimleri arasında 'Scupi', 'Üsküp', 'Üsküp' ve 'Üsküp' bulunur ve Geumims'deki 785842 sayısına, Pleiades'teki 481987 sayısına bağlanır. {cite:idai-gazetteer 2096277}
+## Sonuç
+Kuzey Makedonya'nın başkenti Üsküp; incelenen Arapça metinlerde ona dair hiçbir referans bulunmamıştır.
+
+## Konum ve bağlam
+Kuzey Makedonya'daki şehir, açık veri girişi ve arkeolojik coğrafi dizinden yerel koordinatlarla (41.9961, 21.4317) kayıtlıdır.
+
+## Metinlerde
+İncelenen metinlerde şehirden bahsedilmemiştir; taslak Al-Idrisi'nin Nuzhat al-Mushtaq, Mu'jam al-Buldan, Muruj al-Dhahab, Futuh al-Buldan ve İbn Battuta'nın Escopia ve Uskoub biçimleri üzerine Al-Rihlah eserlerinde tartışılmıştır, ancak hiçbir şey bulunamamıştır. Bu kaynakların kapsadığı Balkan ülkeleri çoğunlukla Bulgaristan, Kuyaba ve Salawa'dır.
+
+## Araştırmacılar İçin Notlar
+- Taslak paket gerçekler üretmemiştir; kayıt açık veri girişi ve arkeolojik coğrafi dizine dayanmaktadır.
+- Modern Üsküp adı tarihi Oskop ile örtüşür, ancak mevcut metinlerde metinsel bir tanıklık yoktur; düzyazı, kaydı boş bir ifşa ile takip eder.

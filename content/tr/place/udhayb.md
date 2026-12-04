@@ -2,16 +2,21 @@
 id: place/udhayb
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/udhayb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/udhayb.md}
 ---
-## Özet
-Adhib, şehirden komşuya giden yol üzerindeki dağın en alçak noktasında bulunan bir etaptır ve Al-Idrisi'ye göre tatlı içme suyu sağlayan özel bir kuyuya sahiptir. {cite:nuzhat-al-mushtaq-2002 p. 144}
 
-Şehirden çıkan yol, bir sahne olan Dhi Khashab'tan başlar, ardından Adhib'e ulaşır ve oradan Al-Jayar'a gider. Al-Jayar, Tuz Denizi kıyısında iyi yerleşim görmüş ve refah içinde bir köydür. Bundan önce, şehrin kapısı olan Cidde yakınlarında bir şehirdi; burası sık sık gelen tekneler ve ayrılan yerler tarafından ziyaret edilirdi ve büyük bir ticaret merkezi yoktur. {cite:nuzhat-al-mushtaq-2002 p. 144}
+## Sonuç
+Adhib, şehirden kıyıya giden yolda, Dhi Khashab'tan sonra bir aşamada bir istasyondur; bir dağın eteğinde yer alır ve özel bir taze içme kuyusuna sahiptir, oradan da tuzlu deniz kıyısındaki komşuya ulaşır.
 
-Komşundan Cidde'ye kadar yaklaşık on gün boyunca kara yolu boyunca sahil boyunca, deniz bazen daha uzak, bazen daha yakın. Bu aşamaların çoğu kuru kumlar ve incelenmiş yollar üzerindedir; burada deniz ve dağlar çıkarılır. {cite:nuzhat-al-mushtaq-2002 p. 144}
+## Konum ve bağlam
+'Nuzhat al-Mushtaq'ta, Medine'den batı kıyısına, Tuz Denizi kıyısındaki Dhi Khashab ile Al-Jar arasında bir güzergah boyunca geçmektedir. Kayıtlarda burayı Cidde'den gelen Taif yolu üzerinde bir istasyon olarak gösterirken, Al-Dusayh metni burayı Medine'ye giden yol olarak gösterir — bu notlarda belirttiğimiz güzergahtan farklıdır.
 
-El-İdrisi, Irak'ta çöl hattının başında, El-Kadisiye yakınlarında başka bir 'Athayb'dan bahseder; burası farklı bir yerdir. {cite:nuzhat-al-mushtaq-2002 p. 383}
+## Metinlerde
+El-İdrisi yolda şöyle der: "Medine'den oraya giden yol bir etaptır, oradan da bir etaptır. Adhib'e ise bir dağın eteğinde bazı taze içme suyu kapları bulunan bir etaptır. Oradan komşuya giden bir etap vardır." {cite:nuzhat-al-mushtaq-2002 p. 144}.
 
-Yaqut al-Hamawi, komşu ile Yanbu arasında Al-Athaybah adlı bir köyden bahseder. {cite:mujam-al-buldan-yaqut p. 332}
+## Araştırmacılar İçin Notlar
+- Al-Dusiyah'ın metni, 'Atheeb'i Medine'den ona giden yolda' olarak gösterir; bu da Medine'den kıyıya doğru anlamına gelir; kayıt özeti ise burayı Cidde'den Taif yolunda bir etap olarak tanımlar. İki yön aynı değildir: okunan metin ve anlaşmazlık kaydı üzerinde açıklama düzeltilmiştir.
+- Anket metninde, dağınık belirsiz noktalama işaretleri vardır (ع. ve ondan.) ; alındığı gibi korunmuştur.
+- Metinde "belirli bir kuyu" (ankette "özel su toplamları") tatlı su içerdiği belirtilmiştir; el-İdrisi istasyon hakkında başka bir şey belirtmemektedir.
