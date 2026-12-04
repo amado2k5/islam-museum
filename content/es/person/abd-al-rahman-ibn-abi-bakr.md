@@ -2,23 +2,23 @@
 id: person/abd-al-rahman-ibn-abi-bakr
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/person/abd-al-rahman-ibn-abi-bakr.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abd-al-rahman-ibn-abi-bakr.md}
 ---
-## Visión general
-Abd al-Rahman ibn Abi Bakr, hijo de [[person/abu-bakr|Abu Bakr al-Siddiq]]. Combatió del lado de los politeístas en Badr, luego aceptó el islam y su islam fue sólido. {cite:muruj-al-dhahab p. 597}
+## Resumen
+Abd al-Rahman ibn Abi Bakr ibn [[person/abu-bakr|Abu Bakr al-Siddiq]]. Fue testigo del Día de Badr con los politeístas, luego abrazó el Islam y mejoró su Islam. {cite:muruj-al-dhahab p. 597}
 
-## Su entrada en al-Isaba
-Es Abd al-Rahman ibn Abi Bakr al-Siddiq ibn Abi Quhafa; al-Bujari lo incluyó en su libro, mientras que Muslim lo incluyó entre los Sucesores, de modo que los eruditos sostienen dos lecturas sobre si contaba como Compañero o como Sucesor {cite:ibn-hajar-isaba p.783}. Ibn Hajar señala que el resto de su entrada viene en otro lugar, en la entrada de Abd al-Rahman ibn Abd Allah ibn Uthman {cite:ibn-hajar-isaba p.783}.
+## Su traducción en Al-Isabah
+Es Abd al-Rahman ibn Abi Bakr al-Siddiq ibn Abi Quhafa; al-Bukhari lo mencionó en su libro, y Muslim lo mencionó entre los Tabi'in. Existen dos opiniones entre los estudiosos respecto a su conteo entre los Compañeros o los Seguidores. {cite:ibn-hajar-isaba p.783}. Ibn Hajar señaló que el resto de su biografía aparece en otra parte de la biografía de Abd al-Rahman ibn Abdullah ibn Uthman {cite:ibn-hajar-isaba p.783}.
 
-## Sus descendientes
-Al-Mas'udi dice que tuvo muchos descendientes, nómadas y sedentarios, en la región del Hiyaz, en el lado del camino hacia Irak, en el lugar conocido como al-Safiniyyat y al-Masih. {cite:muruj-al-dhahab p. 597}
+## Aqaba
+Al-Mas'udi menciona que tuvo muchos descendientes, tanto nómadas como urbanos, en la región del Hijaz, siguiendo el camino desde el camino de Irak, en los lugares conocidos como Al-Safiniyat y Al-Masah. {cite:muruj-al-dhahab p. 597}
 
-## Para los visitantes más jóvenes
-Abd al-Rahman ibn Abi Bakr fue hijo del califa Abu Bakr al-Siddiq; aceptó el islam después de Badr y su islam fue sólido, y los eruditos lo mencionan entre los transmisores de la generación de los Compañeros {cite:ibn-hajar-isaba p.783}.
+## En 'Hombres alrededor del Profeta' de Khaled Mohammed Khaled
+Quieren decir [[person/khalid-muhammad-khalid|Khalid Mohammed Khalid]] Fue un héroe hasta el final, y se menciona que Abdul Rahman permaneció firme en la religión de su pueblo durante mucho tiempo, saliendo con los politeístas el Día de Badr, y el Día de Uhud estuvo al frente de los arqueros de Quraysh. Convocó un duelo, y su padre se levantó [[person/abu-bakr|Abu Bakr]] para enfrentarse a él, pero el Profeta lo atrapó. {cite:rijal-hawl-al-rasul-muqattam-1994 p.530} Luego se convirtió al islam y acudió al Profeta, jurándole lealtad. Aún no se quedó atrás en una campaña. El día de Yamama, sufrió una gran aflicción. El autor menciona que fue él quien mató a Muhkam ibn al-Tufayl, el cerebro de Musaylimah, y que se abrió la entrada a la fortaleza por la que fluían los musulmanes. {cite:rijal-hawl-al-rasul-muqattam-1994 p.531} Se narra que cuando Marwan ibn al-Hakam leyó el juramento de lealtad de Muawiya a Yazid en la mezquita, Abd al-Rahman se levantó y dijo: "Por Dios, ¿qué elección tenías para la nación de Mahoma? Pero quieres que sea Heraclio. Cada vez que Heraclio muere, Heraclio resucita." Esto fue apoyado por un grupo que incluía a Husayn ibn Ali, Abdullah ibn al-Zubayr y Abdullah ibn Umar; el comentario al respecto es que él lo veía como convertir la consulta en propiedad hereditaria, que es la opinión del autor. {cite:rijal-hawl-al-rasul-muqattam-1994 p.532}
 
-## En Rijal Hawl al-Rasul de Khalid Muhammad Khalid
-[[person/khalid-muhammad-khalid|Khalid Muhammad Khalid]] titula su capítulo «Un héroe hasta el final». Dice que Abd al-Rahman se mantuvo mucho tiempo en la religión de su pueblo: combatió con los politeístas en Badr y en Uhud dirigió a los arqueros de Quraysh, y cuando pidió combate singular su padre [[person/abu-bakr|Abu Bakr]] se levantó para enfrentarlo, pero el Profeta lo detuvo. {cite:rijal-hawl-al-rasul-muqattam-1994 p.530} Más tarde abrazó el islam, vino al Profeta y le prestó juramento de lealtad, y desde entonces no faltó a ninguna campaña; en al-Yamama combatió con distinción, y el autor dice que fue él quien mató a al-Muhakkam ibn al-Tufayl, el principal estratega de Musaylima, abriendo una brecha en el fuerte por la que irrumpieron los musulmanes. {cite:rijal-hawl-al-rasul-muqattam-1994 p.531} Relata que cuando Marwan ibn al-Hakam leyó en la mezquita la carta de Mu'awiya que pedía lealtad para Yazid, Abd al-Rahman se levantó y dijo: «Por Dios, no es una elección lo que queréis para la comunidad de Muhammad — queréis hacerla heracliana: cada vez que muere un Heraclio, se alza un Heraclio», y un grupo lo apoyó, entre ellos al-Husayn ibn Ali, Abd Allah ibn al-Zubayr y Abd Allah ibn Umar. El comentario de que vio en esto la conversión de la consulta en realeza hereditaria es del propio autor. {cite:rijal-hawl-al-rasul-muqattam-1994 p.532}
+## Para los visitantes jóvenes
+Abd al-Rahman ibn Abi Bakr, hijo del califa Abu Bakr al-Siddiq, abrazó el islam tras Badr, por lo que su conversión fue buena. Los estudiosos lo mencionaron en las narraciones de los Compañeros {cite:ibn-hajar-isaba p.783}.
 
 ## Notas para investigadores
-- al-Isaba fi Tamyiz al-Sahaba, entrada 4654 (escaneo de al-Maktaba al-Asriyya, p. 783); al-Bujari lo incluyó, Muslim lo situó entre los Sucesores — se registra el desacuerdo sobre su condición de Compañero.
+- Al-Isabah fi Tamyiz al-Sahabah, biografía 4654 (Survey of the Modern Library, p. 783); mencionado por Al-Bukhari y mencionado por Muslim en los Seguidores — se registra el desacuerdo sobre su compañía.
