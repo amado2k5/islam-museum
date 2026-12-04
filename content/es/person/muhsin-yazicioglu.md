@@ -2,8 +2,8 @@
 id: person/muhsin-yazicioglu
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muhsin-yazicioglu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhsin-yazicioglu.md}
 ---
 ## Resumen
 Muhsin Yazıcıoğlu (31 de diciembre de 1954 – 25 de marzo de 2009) fue un político turco y miembro del Parlamento de Turquía. Fue el líder y fundador del Partido de la Gran Unidad (BBP), un partido político nacionalista-islamista de derechas. Su nombre siguió siendo prominente en la vida pública turca debido a las circunstancias de su muerte en un accidente de helicóptero en 2009, que siguió siendo objeto de disputa y bajo investigación. {cite:wikipedia-muhsin-yazicioglu-en}
@@ -28,12 +28,12 @@ Yazıcıoğlu recibió un funeral de Estado al que asistieron la mayoría de los
 ## Posiciones y críticas
 Esta sección debe interpretarse como una presentación de las diferentes posiciones recogidas en las fuentes, no como el veredicto del museo sobre ellas.
 
-El artículo lo describe como el líder de un partido nacionalista de derechas con una ideología islamista, formado a partir del entorno de los Lobos Grises y el Partido del Movimiento Nacionalista, del que se separó para construir un discurso más islamista. {cite:wikipedia-muhsin-yazicioglu-en} La mayor controversia en torno a su nombre no se refiere a su discurso sino a su muerte: el artículo califica el accidente del helicóptero de "sospechoso", informa de las investigaciones y cargos contra funcionarios por el retraso en el rescate de los pasajeros, y señala la atribución de ese retraso a la infiltración del movimiento Gülen en las instituciones estatales, tal como se presenta en las investigaciones, sin que el artículo resuelva la causa del accidente. {cite:wikipedia-muhsin-yazicioglu-en}
+El artículo lo describe como líder de un partido nacionalista de derechas con una ideología islamista, formado a partir del entorno de los Lobos Grises y el Partido del Movimiento Nacionalista, del que se separó para construir un discurso más islamista. {cite:wikipedia-muhsin-yazicioglu-en} La mayor controversia en torno a su nombre no se refiere a su discurso sino a su muerte: el artículo califica el accidente del helicóptero de «sospechoso», informa de las investigaciones y cargos contra los funcionarios por el retraso en el rescate de los pasajeros, y señala la atribución de ese retraso a la infiltración del movimiento Gülen en las instituciones estatales tal y como se presenta en las investigaciones, sin que el artículo resuelva la causa del accidente. {cite:wikipedia-muhsin-yazicioglu-en}
 
 ## Influencia y público
 El Partido de la Gran Unidad que fundó permaneció presente en la política turca tras su muerte, y su nombre permaneció ligado en la memoria pública turca al caso de su muerte y a las demandas de que se descubrieran sus circunstancias, lo que mantuvo vivo el caso en los medios y en las investigaciones durante años. {cite:wikipedia-muhsin-yazicioglu-en}
 
 ## Referencias
-- Las fuentes definidas citadas anteriormente, recogidas en `data/source/`.
+- Las fuentes definidas citadas anteriormente, registradas en `data/source/`.
 - No existe ningún artículo en árabe de la Wikipedia sobre Yazıcıoğlu a fecha de comprobación (24 de octubre de 2026); este registro se basa, por tanto, en el artículo en inglés y en Wikidata.
 - Las traducciones y ediciones posteriores de este artículo requieren revisiones periódicas con fechas de actualización claras.
