@@ -2,8 +2,25 @@
 id: place/bayt-yathi-yemen
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/bayt-yathi-yemen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/bayt-yathi-yemen.md}
 ---
-## Tanım
-Bayt Yathi', al-Hadi'nin [[place/athafit|286 Hicri Cuma el-Avval'da istediği sabah Atafat'tan ayrıldığı bir kasabaydı. Yüzü ona yazmış ve sevgisini göstermişti, destek ona]] sahipti. El-Hadi ona yaklaştığında, ailesi yanına gidip içeri girdi ve ona bağlılık yemini etti {cite:sira-hadi-ila-al-haqq p.125}. Oradan Cuma günü ayrıldı ve {cite:sira-hadi-ila-al-haqq p.126}. tarihinde Atafat'a vardı. Metindeki başlık "Gerçeğe Yolculuk Eden Rehber, Beyt Yathi'ye Yolculuk" {cite:sira-hadi-ila-al-haqq p.125}; isim metinde farklı noktalarla yer alır ve başlık işaret olarak alınmıştır; editör yerini belirtmediği için bir dipnot vermemiştir, çünkü bir yer veya koordinatlardan bahsetmemiştir. Bkz. [[event/al-hadi-and-the-people-of-al-asum-at-bayt-yathi-286]]. [[person/al-daam-ibn-ibrahim|]]
+
+## Sonuç
+Bayt Yathi', Yemen'de halkının El-Hadi'ye yazdığı ve ona olan sevgilerini gösterdiği bir kasabadır. Şehir destekçilerin elindeydi; El-Hadi, 286 Hicri yılında Cumesi günü Cumede el-Avval'de İtafit'ten ayrılarak onu istedi. Yanına geldiğinde, halkı ona doğru çıktı ve ona bağlılık yemini ederek içeri girdi.
+
+## Konum ve bağlam
+Hadi'nin Yemen'deki ilk fetihleri sırasında biyografisinde haber, kasaba halkının sevgilerini göstermek için yazdığı bir kasaba. Athafit'ten sonra yolunda girdi ve el-Asam'a gönderdi; onun adamları ve yaşlıları gelip onlara vaaz verdiler.
+
+## Metinlerde
+Biyografide şöyle denir: "Dışarı çıktı, sonra Athafat'ta kaldı ve orada geceyi geçirdi, sonra bir gün Yathi'nin evine gitti." {cite:sira-hadi-ila-al-haqq p. 125}.
+Yazışmalardan bahsediyor: "Onlar onun yazarlarıydı ve sevgisini gösterdiler, ülke destekçilerinin elindeydi." {cite:sira-hadi-ila-al-haqq p. 125}.
+Girişi şöyle anlatıyor: "İnsanlar ona çıktı ve o kasabaya girdi, onlar annesi ve yoldaşıydı." {cite:sira-hadi-ila-al-haqq p. 125}.
+
+## Araştırmacılar İçin Notlar
+- Yayınlanmış kaynak: Gerçeğe Rehberin Biyografisi, basılı sayfa 125.
+- Bilgi paketindeki alıntılar anketteki cümlelerinden kesilmiştir; sadece bağlantılı bölümler kullanılmıştır.
+- Üçüncü atıfta, ankette "ülke" öncesi "(2") kenar işareti çıkarılmıştır.
+- "Geçiyorlar" ifadesi, "geçiyorlar"/"pave" ifadesinin muhtemel okumasıdır; ankette olduğu gibi ezberlenir.
+- Metinde koordinat yok; kayıt genel Yemen tanımıyla yeterli.

@@ -2,9 +2,9 @@
 id: concept/yatim-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/yatim-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/yatim-fiqh.md}
 ---
 ## Özet
 
@@ -12,7 +12,7 @@ yetim
 
 Tanım: Dilde yetim, bireydir ve her şey eşiti tarafından değer görür. Yetim, babanın yalnızlığı veya kaybıdır. İbn al-Sikkit şöyle demiştir: İnsanlar arasında yetim, babanın tarafındandır, hayvanlar arasında ise annedendir. Terminolojide, hadise göre babası ergenlikten önce ölen kişi 'rüya görmeden sonra tamamlanmaz.' {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17968}
 
-İlgili terimler: zina çocuğu (bkz. zina çocuğu, s. 1), ve aralarındaki bağlantı şudur: ikisinin de babası yoktur, ancak zina çocuğunun yasal babası yoktur ve yetim bir babaya sahiptir. Ve li'an'ın çocuğu, ve bağlantı şudur ki, yetim doğduktan sonra babasını kaybetmiş ve li'an'ın çocuğunun meşru babası yoktur. Ve gayrimeşru olan, bağlantı şu ki, buluntu çocuk ona görünebilir, ancak yetim doğduktan sonra babasını kaybetmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17968} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
+İlgili terimler: zina çocuğu (bkz. zina çocuğu, s. 1), ve aralarındaki bağlantı şudur: ikisinin de babası yoktur, ancak zina çocuğunun yasal babası yoktur ve yetim bir babaya sahiptir. Ve li'an'ın çocuğu, ve bağlantı şudur ki, yetim doğduktan sonra babasını kaybetmiş ve li'an'ın çocuğunun meşru babası yoktur. Ve gayrimeşru olan, bağlantı şu ki, buluntu çocuk ona görünebilir, ancak yetim doğduktan sonra babasını kaybetmiştir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17968}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
 
 Yetimlere iyilik: Onlara bakmak, iyilik göstermek ve onlara iyi olmak gereklidir; Peygamber'in dediği gibi, "Ben ve yetimi destekleyen bunlar gibiyiz," ve Allah zulüm, aşağılama ve zulmü yasaklamıştır. Bunun kanıtı, Yüce Allah'ın Duha Suresi'ndeki sözleridir (ayet 9). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17969}
 
@@ -32,7 +32,7 @@ Yetim kira sözleşmesi ve yetim malvarlığı: Konu, vasi yetimin kendi malın�
 
 Yetimin mal varlığının ipotek edilmesi: Bu ya reşit olmayana ya da vasiye borçlu olabilir. Hukukçuların görüşleri vesayeti dikkate alır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971}
 
-Yetim mal varlığının bağışlanması: Eğer tazminatsızsa, hukukçuların uzlaşmasıyla izin verilmez; eğer karşılığıysa hukukçular bu konuda farklı görüştedir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
+Yetim mal varlığının bağışlanması: Eğer tazminatsızsa, hukukçuların uzlaşmasıyla izin verilmez; eğer karşılığıysa hukukçular bu konuda farklı görüştedir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17971}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
 
 Yetimin serveti üzerine zekat: Hukukçular, yetimin serveti üzerindeki zekatın yükümlülüğü konusunda farklı görüşlere sahiptir ve zekatı kabul ederler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17972}
 
@@ -46,3 +46,6 @@ Bir yetimden bariyeri kaldırmak: Allah'ın En-Nisa Suresi'nde (6. ayet) dediği
 
 Yetimler için vasiyetnameler: Hanefiler, Malikiler ve Şafi'ler, 'falancının oğullarının yetimlerine' verilen vasiyetlerin kısıtlı tutulması halinde izin verildiğini, çünkü bu vasiyetnamenin onların eşyalarıyla birlikte yapıldığını ve bu evin yetimlerine bırakılmış gibi geçerli olduğunu savunurlar. Hapsedilmeseler bile, vasiyetname Hanafi ve Şafiilere göre caiz ve yoksullarına verilir, çünkü zenginlere verilirse cehalet nedeniyle geçersiz olurdu. Bazıları, genç olmanın ve babasından yalnız kalmanın en büyük ihtiyaç sebebi olduğunu savundu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17973}
 Hanefiler, Haneliler ve Şafii mezhebinden birine göre zengin ve fakir eşit kabul edilir; çünkü dilde yetim, babası ergenliğe ulaşmadan önce ölmüş kişidir ve anlamı zenginlik veya yoksullukla ilgili değildir. Hanbalılar, vasiyeti geçerli ve hem fakirlere hem zenginlere eşit olarak uygular, çünkü zenginlerin iradesi Allah'a yaklaşmanın bir yoludur. Şafiiler ve Hanbaliler, yetim için vasiyetin zina eden çocuğu veya li'an tarafından sürgün edilenleri içermediğini, Şafiilere göre ise buluntu çocuğu içermediğini belirtmişlerdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17973}
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta, Şeriatın yetimlerin haklarına özen göstermeyi teşvik ettiğini ve bunları en iyi işler arasında saydığı belirtilir; yetimi ergenliğe ulaşmamış ve babasını kaybetmiş çocuk olarak tanımlar. Olgunluğa ulaştıktan sonra annesini veya babasını kaybeden hiç kimse dahil edilmez. {cite:islamenc 114/22442}
