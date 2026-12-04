@@ -2,37 +2,37 @@
 id: person/abdirashid-ali-shermarke
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abdirashid-ali-shermarke.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/person/abdirashid-ali-shermarke.md}
 ---
 
-# Abdirashid Ali Shermarke
+# Abd al-Rashid Ali Sharmarki
 
-Abdirashid Ali Shermarke (1919 – 15 de octubre de 1969) fue un político somalí, primer primer ministro de la República de Somalia (1960–1964) y su segundo presidente, desde el 6 de julio de 1967 hasta su asesinato. {cite:source/wikipedia-abdirashid-ali-shermarke-en} {cite:source/wikipedia-abdirashid-ali-shermarke-fr}
+Abdul Rashid Ali Sharmarki (1919 – 15 de octubre de 1969) fue un político somalí, primer primer ministro de la República de Somalia (1960–1964) y su segundo presidente desde el 6 de julio de 1967 hasta su asesinato.{cite:source/wikipedia-abdirashid-ali-shermarke-ar}{cite:source/wikipedia-abdirashid-ali-shermarke-fr}
 
-## Educación
+## Composición
 
-Shermarke nació en 1919 en Harardhere, en la región de Mudug — el artículo en inglés indica el 8 de junio, el en árabe el 16 de octubre, y Wikidata incluye ambos — hijo de un padre de Osman Mahmoud Majeerteen y madre del clan Habar Gidir. {cite:source/wikipedia-abdirashid-ali-shermarke-en} {cite:source/wikipedia-abdirashid-ali-shermarke-ar} Criado en Mogadiscio por su madre, asistió a escuelas coránicas, completó la educación primaria en 1936, trabajó como comerciante y luego como funcionario público en las administraciones coloniales, se unió a la Liga Juvenil Somalí en 1943, terminó la educación secundaria en 1953 y obtuvo una licenciatura en ciencias políticas en la Universidad Sapienza de Roma. {cite:source/wikipedia-abdirashid-ali-shermarke-en}
+Shermarki nació en 1919 en Harartiri, en la región de Medj — el artículo en inglés menciona el 8 de junio y el árabe como el 16 de octubre, y Wikidata contiene ambos valores — de un padre de Othman Mahmoud de Al-Majirtain y una madre de Heber Ghadir.{cite:source/wikipedia-abdirashid-ali-shermarke-en}{cite:source/wikipedia-abdirashid-ali-shermarke-ar} Creció en Mogadiscio con su madre, estudió en escuelas coránicas, completó su educación primaria en 1936, trabajó como comerciante, luego empleado en administraciones coloniales, se unió a la Liga Juvenil Somalí en 1943, completó la educación secundaria en 1953 y obtuvo un título en ciencias políticas en la Universidad Sapienza de Roma.{cite:source/wikipedia-abdirashid-ali-shermarke-en}
 
-## Primer ministro y presidente
+## El Primer Ministro y luego el Presidente
 
-Elegido para la Asamblea Legislativa en 1959, Shermarke fue nombrado primer ministro el 1 de julio de 1960, día de la independencia, y ejerció hasta junio de 1964, viajando ampliamente en la búsqueda de una política exterior no alineada. {cite:source/wikipedia-abdirashid-ali-shermarke-en} En las elecciones presidenciales de 1967 derrotó al titular, Aden Abdulle Osman Daar, sucediendo a él el 6 de julio de 1967. {cite:source/wikipedia-abdirashid-ali-shermarke-en} Sobrevivió a un ataque con granadas en 1968. {cite:source/wikipedia-abdirashid-ali-shermarke-en}
+Schermarky fue elegido miembro de la Asamblea Legislativa en 1959, nombrado primer ministro el 1 de julio de 1960, Día de la Independencia, y permaneció hasta junio de 1964, viajando con frecuencia por una política exterior neutral.{cite:source/wikipedia-abdirashid-ali-shermarke-en} En las elecciones presidenciales de 1967, el presidente en funciones Adam Abdullah Osman Dar fue derrotado y sucedió el 6 de julio de 1967.{cite:source/wikipedia-abdirashid-ali-shermarke-en} Sobrevivió a un ataque con granada en 1968.{cite:source/wikipedia-abdirashid-ali-shermarke-en}
 
 ## Asesinato
 
-El 15 de octubre de 1969, mientras visitaba zonas afectadas por la sequía alrededor de Las Anod, Shermarke fue abatido a tiros a corta distancia por uno de sus propios guardaespaldas, supuestamente por motivos personales más que políticos. {cite:source/wikipedia-abdirashid-ali-shermarke-en} Su funeral se celebró al día siguiente, y el 21 de octubre el ejército bajo el mando de Siad Barre tomó el poder mediante un golpe de Estado sin derramamiento de sangre. {cite:source/wikipedia-abdirashid-ali-shermarke-en}
+El 15 de octubre de 1969, mientras visitaba zonas afectadas por la sequía alrededor de Las Anud, Sharmarki fue disparado a corta distancia, matando a uno de sus guardias, que según se decía estaba motivado por motivos personales más que políticos.{cite:source/wikipedia-abdirashid-ali-shermarke-en} Se lamentó al día siguiente y, el 21 de octubre, el ejército dirigido por Siad Berri tomó el poder mediante un golpe de Estado sin derramamiento de sangre.{cite:source/wikipedia-abdirashid-ali-shermarke-en}
 
-## Una nota en el registro
+## Nota sobre el disco
 
-Los artículos discrepan sobre su fecha de nacimiento (8 de junio frente al 16 de octubre de 1919) y, en el artículo en árabe, sobre el inicio de su presidencia (10 de junio frente a 6 de julio de 1967); el registro sigue el artículo en inglés y mantiene las variantes en sus notas. {cite:source/wikipedia-abdirashid-ali-shermarke-en} {cite:source/wikipedia-abdirashid-ali-shermarke-ar}
+Los artículos difieren en su fecha de nacimiento (8 de junio frente al 16 de octubre de 1919) y en el artículo en árabe al inicio de su presidencia (10 de junio frente al 6 de julio de 1967); el registro seguía al artículo en inglés y conservaba otras formas en sus notas.{cite:source/wikipedia-abdirashid-ali-shermarke-en}{cite:source/wikipedia-abdirashid-ali-shermarke-ar}
 
-Por fe, ningún texto menciona una escuela para él: el infobox francés indica su religión como islam, y Wikidata incluye el islam y el islam suní en un solo elemento. {cite:source/wikipedia-abdirashid-ali-shermarke-fr} {cite:source/wikidata-abdirashid-ali-shermarke} El único detalle religioso del texto en inglés — su asistencia a escuelas coránicas cuando era niño — es la formación infantil, no una acreditación. {cite:source/wikipedia-abdirashid-ali-shermarke-en} Una sola familia estructurada, por lo que su fe se registra como desconocida, conservando la lectura suní en el registro.
+En cuanto a la religión, ningún texto se menciona como su doctrina: el recuadro francés indica que su religión es el islam, y Wikidata recoge los valores del islam y del islam suní sobre el mismo elemento.{cite:source/wikipedia-abdirashid-ali-shermarke-fr}{cite:source/wikidata-abdirashid-ali-shermarke} El único detalle religioso en el texto en inglés —su estudio en escuelas coránicas cuando era niño— es la formación infantil, no un certificado.{cite:source/wikipedia-abdirashid-ali-shermarke-en} Solo tenía una familia estructural, así que ingresó su religión como 'desconocida', mientras mantenía la lectura suní en el registro.
 
-No existe ningún artículo en urdu de la Wikipedia sobre Shermarke; el texto en urdu de este registro está escrito a partir de los artículos en inglés, árabe y francés.
+No hay ningún artículo sobre Sharmarki en la Wikipedia en urdu; el texto en urdu para este registro fue escrito a partir de artículos en inglés, árabe y francés.
 
 ## Fuentes
 
-- {cite:source/wikipedia-abdirashid-ali-shermarke-en}
 - {cite:source/wikipedia-abdirashid-ali-shermarke-ar}
+- {cite:source/wikipedia-abdirashid-ali-shermarke-en}
 - {cite:source/wikipedia-abdirashid-ali-shermarke-fr}
 - {cite:source/wikidata-abdirashid-ali-shermarke}

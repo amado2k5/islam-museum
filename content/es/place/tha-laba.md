@@ -2,14 +2,23 @@
 id: place/tha-laba
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/tha-laba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/place/tha-laba.md}
 ---
-## Visión general
-Al-Tha'labiyya es una ciudad de las tierras desérticas, donde se reúnen los árabes y donde hay un mercado bullicioso, según al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 381} En el mismo pasaje menciona Zubala, que antaño fue una ciudad, de la que ahora solo quedan vestigios y un lugar donde se detienen los viajeros. {cite:nuzhat-al-mushtaq-2002 p. 381} Al-Qadisiyya, señala, se encuentra al borde del desierto, a dos etapas de Kufa, y allí se recoge forraje para los camellos en el camino hacia el Hiyaz. {cite:nuzhat-al-mushtaq-2002 p. 381}
 
-Yaqut describe Batan como una estación en el camino a Kufa desde el lado de La Meca, después de al-Shuqq y antes de al-Tha'labiyya. {cite:mujam-al-buldan-yaqut p. 619}
+## Resumen
+Al-Taʿlabiyya, como la escribe el texto, es una ciudad de las ciudades desérticas donde se reúnen los árabes, con un próspero mercado; le sigue Zubala, de la que solo queda una marca guía y un refugio para los viajeros.
 
-Yaqut sitúa al-Tanahi entre Batan y al-Tha'labiyya en el camino a La Meca, y le asigna una mezquita de al-Tha'labiyya a ocho millas más allá. {cite:mujam-al-buldan-yaqut p. 817}
+## Contexto y ambientación
+Al-Taʿlabiyya aparece en Nuzhat al-Mushtaq entre las ciudades desérticas en la carretera de Kufa y sus alrededores, antes de Zubala y al-Qadisiyya, la frontera de Irak.
 
-Yaqut también relata que al-Waqidi dijo que Khalid ibn al-Walid, después de Yamama y Bahrain, fue de Medina a Irak por la ruta de Fayd y al-Tha'labiyya, y que al-Waqidi negó que pasara por Basora. {cite:mujam-al-buldan-yaqut p. 598}
+## En los textos
+Al-Idrisi escribe: "y de las ciudades desérticas está la ciudad de al-Taʿlabiyya, donde se reúnen los árabes, y tiene un próspero mercado, y después de ella la ciudad de Zubala, que en su día fue una ciudad pero que ahora solo es una marca que guía y un lugar donde los viajeros se refugian, ni ciudad ni fortaleza" {cite:nuzhat-al-mushtaq-2002 scan p. 381}.
+Describe lo que le sigue, al-Qadisiyya: "y en cuanto a al-Qadisiyya, es una ciudad en el 5" {cite:nuzhat-al-mushtaq-2002 scan p. 381}, y continúa con su posición: «al oeste de la ciudad de Bagdad, una frontera de las fronteras de Irak» {cite:nuzhat-al-mushtaq-2002 scan p. 381}.
+Y sus distancias: "y desde al-Qadisiyya hasta la ciudad de al-Salam, Bagdad, sesenta y un farsakhs." {cite:nuzhat-al-mushtaq-2002 scan p. 381}.
+
+## Notas curatoriales
+- El texto escribe el nombre "al-Taʿlabiyya" (al-taʿlabiyya) mientras que el registro lo etiqueta como "al-Thaʿlabiyya"; la nota del expediente recoge la variante y las citas mantienen la ortografía del texto.
+- El escaneo lleva una cifra errante "5" dentro de la frase sobre al-Qadisiyya, conservada literalmente.
+- Las coordenadas del registro (Darb Zubayda) son una asignación de geocodificación no atestiguada por el texto del dossier.

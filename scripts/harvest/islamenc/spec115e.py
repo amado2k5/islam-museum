@@ -1,0 +1,3 @@
+CARDS = "islamenc.com encyclopedia card enc-cards/115/35781 (God's oneness), read from the saved page in sources/islamenc/raw/ar/enc-cards/115"
+CANARY = "The page on tawhid gains a further section from the islamenc.com card on God's oneness, restating its three divisions, attributed to the card; stacked on the packet that already edits this record."
+ITEMS = [("concept/tawhid", ["115/35781"], "وتعرّف بطاقة أخرى توحيد الله بأنه إفراده بما يختص به من الربوبية والألوهية والأسماء والصفات، وتقسمه ثلاثة أقسام هي توحيد الربوبية وهو اعتقاد أن الله وحده الخالق الرازق المالك المدبر، وتوحيد الألوهية وهو إفراده بالعبادة، وتوحيد الأسماء والصفات وهو الإيمان بما وصف الله به نفسه من صفات الكمال مع تنزيهه عن مشابهة المخلوقين.", True)]

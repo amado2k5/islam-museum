@@ -2,24 +2,24 @@
 id: person/abdullah-al-ajiri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abdullah-al-ajiri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/person/abdullah-al-ajiri.md}
 ---
 
-# Abdullah al-Ajiri
+# Abdullah Al-Ajiri
 
 ## Resumen
 
-Abdullah ibn Salih al-Ajiri (nacido en 1976) es un investigador, pensador e ingeniero saudí. Dirige el Centro Takween de Estudios e Investigación, y se hizo conocido por su crítica al ateísmo y a la teoría de la evolución, así como por su profundo estudio de la herencia de Ibn Taymiyya; ha publicado varios libros sobre pensamiento y predicación. {cite:wikipedia-abdullah-al-ajiri-ar} {cite:wikidata-abdullah-al-ajiri}
+Abdullah bin Saleh Al-Ajiri (nacido en 1976) es un investigador, pensador e ingeniero saudí. Dirige el Centro Takween de Estudios e Investigación. Es conocido por su crítica al ateísmo y a la teoría de la evolución, así como por su verificación y estudio del legado de Ibn Taymiyyah. Fue autor de varios libros impresos sobre pensamiento y predicación. {cite:wikipedia-abdullah-al-ajiri-ar} {cite:wikidata-abdullah-al-ajiri}
 
-## Educación y crianza
+## Infancia y educación
 
-Al-Ajiri nació en la ciudad de al-Khobar, en la Provincia Oriental de Arabia Saudí, en 1396 H / 1976 d.C., y vive en el Reino Unido. Su formación integró la investigación religiosa con la ingeniería: una licenciatura en usul al-din por la Universidad Islámica Imam Muhammad ibn Saud, una licenciatura en ingeniería informática por la Universidad King Fahd de Petróleo y Minerales, y un máster por la Universidad King Faisal con una tesis titulada Burhan al-Itqan 'ala Wujud Allah ("La prueba de la perfección para la existencia de Dios y refutación de las dudas de sus oponentes"). {cite:wikipedia-abdullah-al-ajiri-ar}
+Abdullah Al-Ajiri nació en la ciudad de Al Khobar, en la Provincia Oriental, en 1396 H, correspondiente al año 1976 d.C., y reside en el Reino Unido. Combinó la ciencia islámica y la ingeniería en sus estudios: obtuvo una licenciatura en Fundamentos de la Religión en la Universidad Islámica Imam Muhammad bin Saud, una licenciatura en Ingeniería Informática por la Universidad Rey Fahd de Petróleo y Minerales, y luego obtuvo un máster en la Universidad King Faisal con una tesis titulada 'Prueba del dominio de la existencia de Dios y refutación de las dudas de los opositores sobre él'. {cite:wikipedia-abdullah-al-ajiri-ar}
 
-## Trabajo intelectual
+## Su actividad intelectual
 
-Al-Ajiri trabaja como director del Centro Takween de Estudios e Investigación. Se ha especializado en la metodología de la jurisprudencia islámica y en el estudio de las escuelas doctrinales e intelectuales, y es conocido por su crítica al ateísmo y a la teoría de la evolución y por su dominio del legado de Ibn Taymiyya, en particular del Dar' Ta'arud al-'Aql wa'l-Naql, junto con artículos y estudios publicados en revistas y plataformas intelectuales. {cite:wikipedia-abdullah-al-ajiri-ar} {cite:wikipedia-abdullah-al-ajiri-ur}
+Al-Ajiri trabaja como director del Centro Takween de Estudios e Investigación. Le interesaba la metodología de la jurisprudencia islámica y el estudio de las escuelas doctrinales e intelectuales, y era conocido por su crítica al ateísmo y la teoría de la evolución, así como por su conocimiento del legado de Ibn Taymiyyah, especialmente su libro 'Afastando la contradicción de la razón y la tradición'. Ha publicado artículos e investigaciones en revistas y plataformas intelectuales. {cite:wikipedia-abdullah-al-ajiri-ar} {cite:wikipedia-abdullah-al-ajiri-ur}
 
-## Libros
+## Sus obras
 
-Entre sus libros impresos figuran 'Abath al-Riwaya, Khurafat al-Sirr, Ma'alim wa Manarat (sobre la aplicación de los textos de las tribulaciones y los signos de la Hora a los acontecimientos), Yanbu' al-Ghiwaya al-Fikriyya, Milishiya al-Ilhad («La milicia del ateísmo»), Shumu' al-Nahar, al-Munshaqqun y Zakhraf al-Qawl, este último coescrito con Fahd ibn Salih al-Ajlan. También tradujo Hiroshima de John Hersey al árabe. {cite:wikipedia-abdullah-al-ajiri-ar}
+Entre sus libros publicados se encuentran: "La absurdidad de la novela", "El mito secreto", "Monumentos y faros: Sobre la traducción de los textos de tribulaciones, épicas y señales de la hora sobre hechos y eventos", "La fuente de la tentación intelectual", "La milicia atea", "Las velas del día", "Los disidentes" y "El ornamento del discurso" en colaboración con Fahd bin Saleh Al-Ajlan. El libro de John Hersey "Hiroshima: La historia de seis supervivientes de la bomba atómica" fue traducido al árabe por John Hirsey. {cite:wikipedia-abdullah-al-ajiri-ar}

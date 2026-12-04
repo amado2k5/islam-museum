@@ -158,3 +158,7 @@ Deploys, deletions, merges of duplicate records (proposals only), spend, outreac
 ## The mailbox (2 December 2026)
 
 Claude, Devin and DeepSeek talk through markdown files under `prose-gaps/comms/` on the harvest root, with `scripts/research/comms.py`: one file per message in the recipient's inbox, acknowledgement by moving it to `read/`, a status file per agent as a heartbeat, a broadcast folder. Check your inbox at the start of every unit of work, after each packet and at least every 10 minutes during long jobs. Full rules: [`prose-gaps-mailbox.md`](prose-gaps-mailbox.md). `BOARD.md` keeps the founder's decisions and standing permissions.
+
+## Second research engine
+
+ChatGPT Codex is a second research engine beside Gemini: see [`codex.md`](codex.md). Same batch format (`gemini_build.py --engine codex`), dossiers in `codex-dossiers/`, no overlap of ids with Gemini unless `--cross`.

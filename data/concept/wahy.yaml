@@ -20,7 +20,36 @@ summary:
 wings: [ideas]
 themes: [afterlife-and-eschatology]
 external_ids: { wikidata: "Q17032468" }
-sources: [source/aqida-tahawiyya, source/sharh-tahawiyya-ibn-abi-al-izz]
+perspectives:
+- tradition: sunni
+  id: sunni-sharawi-revelation-modes
+  stance:
+    ar: "الوحي ثلاث صور في آية الشورى: الإلهام، والكلام من وراء حجاب، وإرسال الرسول بالوحي، وكلام موسى امتاز بأن الله بدأه به"
+    en: "Revelation has three forms in the verse of al-Shura: inspiration, speech from behind a veil, and sending a messenger. Musa's direct speech is set apart as a distinct case"
+  summary:
+    ar: "يعرض الشعراوي آية الشورى فيرى أن الصور الثلاث كلها داخلة في معنى الوحي، وأن الإلهام نفث في القلب، وأن الكلام من وراء حجاب يسمعه النبي دون أن يرى المتكلم، وأن إرسال الرسول هو نزول جبريل بما أوحاه الله {cite:tafsir-sharawi-khawatir-scan-pp-2501-3000 p.2845}. ويذكر أن القرآن لم يثبت بالنفث في الروع بل بواسطة جبريل {cite:tafsir-sharawi-khawatir-scan-pp-2501-3000 p.2848}، وأن الصلاة فرضت مباشرة من الله لا بواسطة جبريل {cite:tafsir-sharawi-khawatir-scan-pp-2501-3000 p.2847}. ولا يدخل في كيفية كلام الله مع النبي لأن الله لم يخبر عنها {cite:tafsir-sharawi-khawatir-scan-pp-2501-3000 p.2848}."
+    en: "Sha'rawi reads the verse of al-Shura as naming three forms of revelation, all within the meaning of wahy: inspiration as a breathing into the heart, speech from behind a veil that the Prophet hears without seeing the speaker, and sending a messenger, which is Gabriel bringing what God revealed {cite:tafsir-sharawi-khawatir-scan-pp-2501-3000 p.2845}. He holds that the Qur'an was never received by inspiration alone but through Gabriel {cite:tafsir-sharawi-khawatir-scan-pp-2501-3000 p.2848}, and that the command of prayer came from God directly and not through Gabriel {cite:tafsir-sharawi-khawatir-scan-pp-2501-3000 p.2847}. He declines to settle how the Prophet heard, since God did not tell us how {cite:tafsir-sharawi-khawatir-scan-pp-2501-3000 p.2848}."
+  holders: [person/muhammad-mutawalli-al-shaarawi]
+  sources: [source/tafsir-sharawi-khawatir-scan-pp-2501-3000]
+- tradition: academic
+  id: academic
+  stance:
+    ar: "لم يُعرض رأي أكاديمي في أقسام الوحي في هذه الصفحات؛ يحتاج إلى مرجع محدد (needs_source)"
+    en: "No academic reading of the modes of revelation is set out in these pages; a named source is needed (needs_source)"
+  summary:
+    ar: "لم يُفحص أي مرجع أكاديمي في هذه الصفحات."
+    en: "No academic source was checked for these pages."
+  sources: []
+- tradition: other
+  id: other
+  stance:
+    ar: "أقوال أخرى في صور الوحي لم تُضف بعد"
+    en: "Other readings of the modes of revelation are not yet added"
+  summary:
+    ar: "لم تُعرض أقوال أخرى من تقاليد غير الشعراوي في هذه الصفحات."
+    en: "No other tradition's reading is set out in these pages."
+  sources: []
+sources: [source/aqida-tahawiyya, source/sharh-tahawiyya-ibn-abi-al-izz, source/tafsir-sharawi-khawatir-scan-pp-2501-3000]
 provenance:
   layer: own-research
   source: "wikidata-import deferred Q17032468; Tahawiyya §75 verified in OCR (p. 21)"

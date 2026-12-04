@@ -9,7 +9,7 @@ Lane document: [`../agents/lanes/enc-family.md`](../agents/lanes/enc-family.md).
 | 1 Recon, four sites | done 4 Dec 2026 (reports below) | |
 | 2 Recon reports | done (this file) | |
 | 3 Registration pull request | this pull request: lane document, `source/terminologyenc`, harvest-register entry `web-terminologyenc`, `sources.yaml` entry, source-families and attribution rows, lanes and status rows, two decision-inbox items | merge it |
-| 4 Acquire | not started; HadeethEnc first, from the mirror (no network needed) | read the seven language files of the mirror into `sources/enc-family/hadeethenc/` as a language-filtered index |
+| 4 Acquire | HadeethEnc running since 4 Dec 2026 (site pages, seven languages, about 16,300 pages at 2.5 to 3.5 s a page, about 14 hours): `python3 scripts/harvest/enc-family/acquire.py hadeethenc`, resumable, log `<harvest-root>/sources/enc-family/hadeethenc/harvest.log`; then terminologyenc, islamhouse, quranenc | rerun the same command after an interruption; it skips pages on disk |
 | 5 Match, draft, verify | not started | after step 4, in the lane order |
 
 ## Report 1 — HadeethEnc.com
@@ -59,3 +59,5 @@ Lane document: [`../agents/lanes/enc-family.md`](../agents/lanes/enc-family.md).
 ## Log
 
 - 2026-12-04 | Claude (claude-sonnet-5-5), Claude Code, coordinator `enc-family` | recon of all four sites, reports, registration prepared; no acquire, no packet.
+
+- 2026-12-04 | Claude (claude-sonnet-5-5), coordinator `enc-family` | founder's instruction relayed by the orchestrator (pages, no API, ai-train signal not a blocker; recorded in `docs/decisions/inbox/enc-family-islamhouse-ai-signals.yaml`). Chrome as transport failed: a page script's POST to a local receiver on 127.0.0.1 stays pending (Chrome's local-network permission, which only the user can grant), so the acquire script reads the same public HTML pages itself (`scripts/harvest/enc-family/acquire.py`: museum User-Agent, robots.txt paths respected, 2.5 to 3.5 s, stop on 403, 429 or challenge). If the founder wants Chrome as transport, grant the local-network permission for the four sites in Chrome and say so.
