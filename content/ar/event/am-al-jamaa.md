@@ -1,15 +1,23 @@
 ---
 id: event/am-al-jamaa
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/am-al-jamaa.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-59, source: "al-Dhahabi, Siyar A'lam al-Nubala', entry of Mu'awiya (PDF pp. 3887-3888); al-Suyuti, Tarikh al-Khulafa, Minhaj ed. 1434 p. 325 (as cited on the earlier page)" }
 ---
-## نظرة عامة
-سنة الوحدة ⁦(أم الجماعة)⁩ تتوافق مع 41 ساعة، وهي السنة التي يمر فيها [[person/hasan-ibn-ali|الحسن]] تنازل عن الخلافة لصالح [[person/muawiya-ibn-abi-sufyan|معاوية]]. ثم تولى معاوية السيطرة على الخلافة في شهر ربيع الخير أو جمادة العلا. {cite:tarikh-khulafa-minhaj-1434 p.325}
+## موجز
+عام الجماعة هو عام 41هـ، العام الذي تنازل فيه [[person/hasan-ibn-ali|الحسن]] عن الخلافة لمصلحة [[person/muawiya-ibn-abi-sufyan|معاوية]]. وتولى معاوية الخلافة في شهر ربيع الآخر أو جمادى الأولى. {cite:tarikh-khulafa-minhaj-1434 p.325} ويقول الذهبي في «سير أعلام النبلاء» إن معاوية تسلّم الخلافة في آخر ربيع الآخر، وإن الحسن بايعه، بحسب أبي معشر، بأذرح في جمادى الأولى، وكلاهما يسمّى عام الجماعة. {cite:siyar-alam-nubala PDF pp. 3887-3888}
 
 ## الاسم
-سمي ذلك العام بهذا الاسم لأن المجتمع كان مجتمعا تحت خليفة واحد. وفي نفس العام عين معاوية مروان بن الحكم حاكما للمنورة. {cite:tarikh-khulafa-minhaj-1434 p.325}
+سُمّي ذلك العام بهذا الاسم لأن الناس اجتمعوا فيه على خليفة واحد. {cite:tarikh-khulafa-minhaj-1434 p.325} ويقول الذهبي إنه سُمّي عام الجماعة لاجتماعهم على إمام، وهو عام إحدى وأربعين. {cite:siyar-alam-nubala PDF pp. 3887-3888} وفي العام نفسه ولّى معاوية [[person/marwan-ibn-al-hakam|مروان بن الحكم]] على المدينة. {cite:tarikh-khulafa-minhaj-1434 p.325}
+
+## الطريق إلى الصلح كما يرويه الذهبي
+ينقل الذهبي عن المدائني أن معاوية أقبل إلى العراق في ستين ألفاً واستخلف على الشام الضحاك بن قيس. فلما بلغ الحسن أنه عبر جسر منبج، أرسل [[person/qays-ibn-sad|قيس بن سعد]] في اثني عشر ألفاً فسار إلى مسكن. وأقبل معاوية إلى الأخنونية ومعه القصّاص يعظون ويحضّون أهل الشام، فنزلوا بإزاء عسكر قيس، وقدم عليهم بسر بن أبي أرطاة، فكانت مناوشة ثم تحاجزوا. {cite:siyar-alam-nubala PDF pp. 3887-3888}
+
+ويقول الذهبي إن معاوية والحسن دخلا الكوفة راكبين وإن معاوية سُرّ بذلك. {cite:siyar-alam-nubala PDF pp. 3887-3888}
+
+## بعد ذلك
+ينقل الذهبي عن أبي بكر الهذلي، عن الشعبي، أنه لما قدم معاوية المدينة عام الجماعة تلقّته قريش. {cite:siyar-alam-nubala PDF pp. 3887-3888} ويروي عن الزهري أن معاوية عمل عامين لم يخرم عمل عمر. {cite:siyar-alam-nubala PDF pp. 3887-3888} وهذه أقوال مروية بأسانيدها في ترجمة معاوية، لا يُحكم عليها هنا.
 
 ## ملاحظة
-لا يؤكد السيوتي التاريخ الدقيق للشهر. تاريخ التقويم الغريغوري هو استنتاج بناء على مصدر واحد ويتطلب تأكيد مصدر إضافي.
+لا يؤكد السيوطي الشهر على وجه الدقة، فالروايات المنقولة هنا تختلف: آخر ربيع الآخر عند الذهبي، وجمادى الأولى عند أبي معشر. وتاريخ التقويم الميلادي استنتاج مبني على مصدر واحد ويحتاج إلى مصدر إضافي.

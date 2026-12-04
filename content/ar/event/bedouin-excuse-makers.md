@@ -1,17 +1,29 @@
 ---
 id: event/bedouin-excuse-makers
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/bedouin-excuse-makers.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-59, source: "Ibn Hisham, Sira, Saqqa ed. 4/162 (as cited on the earlier page); Abd al-Rahman al-Sa'di, Taysir al-Karim al-Rahman, Obeikan ed. 2001 (PDF pp. 397-398)" }
 ---
 ## موجز
-جاء المدعجون من البدو وقدموا أعذارهم للنبية، لكن الله لم يقبلهم، بكلمات ابن إسحاق؛ ذكر له أنهم كانوا من جماعة بني غفار. {cite:ibn-hisham-saqqa 4/162}
+جاء المعذّرون من الأعراب فاعتذروا للنبي فلم يعذرهم الله، بتعبير ابن إسحاق، وقال ابن إسحاق إنه ذُكر له أنهم نفر من بني غفار. {cite:ibn-hisham-saqqa 4/162}
 
-## الحساب
-جاء المدعون من البدو وقدموا له أعذارا، ولم يقبلهم الله — حسب تعبير ابن إسحاق. {cite:ibn-hisham-saqqa 4/162}
+## الخبر عند ابن إسحاق
+جاء المعذّرون من الأعراب فاعتذروا إليه، فلم يعذرهم الله، بحسب تعبير ابن إسحاق. {cite:ibn-hisham-saqqa 4/162} وقال ابن إسحاق إنه ذُكر له أنهم نفر من [[group/banu-ghifar|بني غفار]]. {cite:ibn-hisham-saqqa 4/162}
 
-قال ابن إسحاق: ذكر لي أنهم كانوا من جماعة بني غفار. {cite:ibn-hisham-saqqa 4/162}
+## تفسير السعدي
+يتناول عبد الرحمن السعدي في «تيسير الكريم الرحمن» الآيات ⁦([[passage/quran-9-90|التوبة 90]] إلى [[passage/quran-9-93|93]])⁩ في الموضوع نفسه، ويحتمل عنده في معنى «المعذّرون» وجهان. {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398}
+
+الأول أنهم الذين تهاونوا وقصّروا في الخروج فجاؤوا ليؤذن لهم في ترك الجهاد، لا يبالون بالاعتذار لغلظتهم وقلة حيائهم، وكان مجيئهم بحسب ما معهم من الإيمان الضعيف، أما الذين كذّبوا الله ورسوله منهم فقعدوا وتركوا الاعتذار بالكلية. {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398}
+
+والثاني، وهو احتمال يذكره السعدي، أن المراد الذين لهم عذر حقيقي فأتوا إلى الرسول ليعذرهم، ومن عادته أن يعذر من له عذر. {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398}
+
+## من عُذر ومن لم يُعذر
+يقول السعدي إن الله لما ذكر المعتذرين، وكانوا على قسمين، قسم معذور في الشرع وقسم غير معذور، ذكر العاذرين بقوله إنه ليس على الضعفاء في أبدانهم وأبصارهم، الذين لا قوة لهم على الخروج والقتال، وليس على المرضى، حرج. {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398} ويقول إنه أسقط توجه اللوم عنهم. {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398}
 
 ## علامات التمريض والشك
-- قال ابن إسحاق: "ذكر لي أنهم كانوا من جماعة بني غفر" — وهو علامة على ضعف الانتقال ⁦(ص. 162)⁩.
+- قول ابن إسحاق «ذُكر لي» في نسبتهم إلى بني غفار علامة على نقل غير مباشر، فتُسجَّل النسبة على أنها مما ذُكر له لا أنها من الثابت. {cite:ibn-hisham-saqqa 4/162}
+- السعدي نفسه يعرض معنى «المعذّرين» بصيغة الاحتمال. {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398}
+
+## ما لم يُذكر هنا
+لا تتناول الصفحات المقروءة تعيين غزوة بعينها ولا عدد هؤلاء الأعراب.
