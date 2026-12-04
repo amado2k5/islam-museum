@@ -1,0 +1,8 @@
+---
+id: passage/muslim-api-7306
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالحديث
+هذا المقطع هو الحديث رقم 7306 في [[work/sahih-muslim|صحيح مسلم]] بحسب ترقيم مستودع hadith-api. {cite:hadith-api-fawazahmed0 ara-muslim 7306} ويقع في «كتاب الفتن وأشراط الساعة» بحسب تقسيم المستودع، ورقمه في ذلك القسم 72. {cite:hadith-api-fawazahmed0 ara-muslim 7306} ورقمه في ترقيم محمد فؤاد عبد الباقي 2909. {cite:hadith-api-fawazahmed0 ara-muslim 7306}

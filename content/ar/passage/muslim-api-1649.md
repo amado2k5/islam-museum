@@ -1,0 +1,8 @@
+---
+id: passage/muslim-api-1649
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالحديث
+هذا المقطع هو الحديث رقم 1649 في [[work/sahih-muslim|صحيح مسلم]] بحسب ترقيم مستودع hadith-api. {cite:hadith-api-fawazahmed0 ara-muslim 1649} ويقع في «كتاب صلاة المسافرين وقصرها» بحسب تقسيم المستودع، ورقمه في ذلك القسم 79. {cite:hadith-api-fawazahmed0 ara-muslim 1649} ورقمه في ترقيم محمد فؤاد عبد الباقي 711. {cite:hadith-api-fawazahmed0 ara-muslim 1649}
