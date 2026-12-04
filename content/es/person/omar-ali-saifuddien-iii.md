@@ -2,8 +2,8 @@
 id: person/omar-ali-saifuddien-iii
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/omar-ali-saifuddien-iii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/omar-ali-saifuddien-iii.md}
 ---
 ## Resumen
 Omar Ali Saifuddien III (1914–1986) fue el vigésimo octavo sultán de Brunéi, reinando desde 1950 hasta su abdicación en 1967, y es recordado como el arquitecto del Brunéi moderno. Hermano menor del sultán Ahmad Tajuddin, dio a Brunei su primera constitución escrita en 1959, mantuvo al sultanato fuera de la nueva federación malaya en 1963, regularizó su administración islámica y construyó sus escuelas religiosas, luego abdicó en favor de su hijo mayor, Hassanal Bolkiah, y lo guió como sultán retirado Seri Begawan hasta su muerte, tres años después de haber asistido a la proclamación de independencia de Brunei en 1984. {cite:wikipedia-omar-ali-saifuddien-iii-en} {cite:wikidata-omar-ali-saifuddien-iii}

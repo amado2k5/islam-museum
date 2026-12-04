@@ -2,8 +2,8 @@
 id: person/nur-misuari
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/nur-misuari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/nur-misuari.md}
 ---
 ## Resumen
 Nur Misuari (nacido en 1939) es un revolucionario y político moro de Sulu, fundador y líder del Frente Nacional de Liberación Moro (MNLF). Antiguo profesor de la Universidad de Filipinas, lideró la lucha armada del MNLF desde 1972, firmó el Acuerdo de Paz Final de 1996 con el gobierno filipino y gobernó la Región Autónoma en el Mindanao musulmán de 1996 a 2001. Su carrera posterior trajo lugar a una rebelión fallida en 2001, a la crisis de Zamboanga de 2013, a una condena por corrupción y al nombramiento como enviado económico especial de Filipinas para asuntos islámicos ante la Organización de Cooperación Islámica en 2019. {cite:wikipedia-nur-misuari-en} {cite:wikidata-nur-misuari}

@@ -2,8 +2,8 @@
 id: person/omar-hisham-al-arabi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/omar-hisham-al-arabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/omar-hisham-al-arabi.md}
 ---
 ## Resumen
 Omar Hisham Al-Arabi es un recitador egipcio del Corán que recita en la narración Hafs 'an Asim. Una recitación completa grabada suya se ofrece en las plataformas Muslim Central y Quran Central como un podcast en funcionamiento desde el 8 de julio de 2019. Es conocido mundialmente a través de su canal oficial de YouTube, que ha publicado sus recitaciones durante aproximadamente nueve años; las recitaciones individuales han alcanzado decenas de millones de visualizaciones, entre ellas Surah Ar-Rahman, con unas 59 millones. {cite:muslim-central-omar-hisham-al-arabi} {cite:youtube-omar-hisham-al-arabi}

@@ -2,8 +2,8 @@
 id: person/onn-jaafar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/onn-jaafar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/onn-jaafar.md}
 ---
 ## Resumen
 Onn bin Jaafar (12 de febrero de 1895 – 19 de enero de 1962) fue un político malayo que fundó la Organización Nacional Malaya Unida (UMNO) en 1946 para oponerse a la Unión Malaya, y fue su primer presidente y Menteri Besar de Johor desde 1947 hasta 1950. Se le considera el pionero del nacionalismo malayo organizado; más tarde rompió con la UMNO por sus políticas comunales y fundó el Partido de la Independencia de Malaya y el Partido Negara. {cite:wikipedia-onn-jaafar-en} {cite:wikipedia-onn-jaafar-ms} {cite:wikidata-onn-jaafar}
