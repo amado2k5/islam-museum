@@ -2,8 +2,8 @@
 id: person/nuriddin-khaliqnazar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/nuriddin-khaliqnazar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/nuriddin-khaliqnazar.md}
 ---
 ## Visión general
 Nuriddin Khaliqnazar (ruso: Nuriddin Khaliknazarov; uzbeko: Nuriddin Xoliqnazarov), un erudito religioso uzbeko nacido en 1968 en Asaka, región de Andyán, es Gran Muftí de Uzbekistán y presidente de la Junta Musulmana de Uzbekistán desde el 19 de octubre de 2021, siendo el quinto titular de la presidencia. {cite:wikipedia-nuriddin-khaliqnazar-ru}

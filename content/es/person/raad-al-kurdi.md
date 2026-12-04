@@ -2,8 +2,8 @@
 id: person/raad-al-kurdi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/raad-al-kurdi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/raad-al-kurdi.md}
 ---
 ## Resumen
 Raad Muhammad Abd al-Rahman Salih al-Kurdi es un recitador kurdo iraquí del Corán y hafiz, nacido en Kirkuk el 16 de abril de 1991. Se convirtió en imán de la mezquita Imam al-Shafi'i en Kirkuk a los quince años y sigue siendo su imán; está invitado, especialmente durante el Ramadán, a dirigir oraciones en mezquitas de los Emiratos, y se hizo conocido mundialmente gracias a las recitaciones publicadas en su canal de YouTube. {cite:wikipedia-raad-al-kurdi-ur} {cite:wikipedia-raad-al-kurdi-ckb} {cite:wikidata-raad-al-kurdi}

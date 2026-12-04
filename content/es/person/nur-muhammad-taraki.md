@@ -2,8 +2,8 @@
 id: person/nur-muhammad-taraki
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/nur-muhammad-taraki.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/nur-muhammad-taraki.md}
 ---
 ## Resumen
 Nur Muhammad Taraki (14 de julio de 1917 – 9 de octubre de 1979) fue un político, periodista y escritor comunista afgano. Fundó el Partido Democrático Popular de Afganistán (PDPA) y fue su secretario general de 1965 a 1979, y dirigió la República Democrática de Afganistán como presidente del Consejo Revolucionario desde abril de 1978 hasta que Hafizullah Amin le derrocó en septiembre de 1979; fue asesinado al mes siguiente. {cite:wikipedia-nur-muhammad-taraki-en}

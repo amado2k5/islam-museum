@@ -2,8 +2,8 @@
 id: person/qazi-muhammad-isa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/qazi-muhammad-isa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/qazi-muhammad-isa.md}
 ---
 
 Qazi Muhammad Isa (17 de julio de 1914 – 19 de junio de 1976) fue un abogado y político de Pishin que fundó la Liga Musulmana en Baluchistán y llevó el movimiento pakistaní a la provincia más lejana de la India — el miembro más joven del Comité de Trabajo de la Liga Musulmana de Toda la India, miembro de la primera Asamblea Constituyente de Pakistán y posteriormente embajador de su país en Brasil. Los artículos en inglés y árabe indican su nacimiento el 17 de julio de 1914 en Pishin; Wikidata indica el 13 de abril de 1913 en su lugar. Era hijo de Qazi Jalaluddin, un qadi de Kandahar, y — en palabras del artículo en inglés, siguiendo el relato de Dawn sobre los hazaras de Pakistán — "de un hazara suní de la tribu Sheikh Ali"; el artículo árabe también lo llama hijo de la tribu suní Hazara. Estudió en Quetta, en los institutos Sandeman y en los colegios públicos. {cite:wikipedia-qazi-muhammad-isa-en} {cite:wikipedia-qazi-muhammad-isa-ar} {cite:wikidata-qazi-muhammad-isa}
