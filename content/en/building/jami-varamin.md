@@ -4,19 +4,14 @@ lang: en
 source_lang: ar
 translators: ["Devin subagent (prose-gaps building-17), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-17)", model: "Devin", run: devin-building-17, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-17), rewritten by verifier claude-sonnet-verifier-b17", model: "Devin", run: devin-building-17, source: "Thesaurus d'Epigraphie Islamique, fiche 1355" }
 ---
 
 ## Summary
-The Jameh Mosque of Varamin near Tehran is a congregational mosque whose epigraphy is reported in a single TEI fiche carrying two dated texts: a Timurid construction inscription of 821 AH / 1418-1419 CE and an earlier Ilkhanid band of 722 AH, suggesting a multi-phase building {cite:tei-epigraphie 1355}.
+The congregational mosque of Varamin near Tehran has two inscriptions on its portal: a construction text dated 821 AH / 1418-1419 CE in the name of Sultan Shah Rukh, and an older text of 722 AH that attributes the mosque's building to the reign of Abu Sa'id Bahadur Khan {cite:tei-epigraphie 1355}.
 
-## The Timurid construction inscription
-The dated construction text records that the "Jami' mosque of Varamin" was built in the days of Sultan Shah Rukh through the zeal (sa'y) of the great amir Ghiyath al-Dawla wa'l-Din Yusuf Khwaja, in the month of Muharram, dated 821 AH / 1418-1419 CE {cite:tei-epigraphie 1355}. The text survives on two square panels beside the courtyard portal, below the central piece of the frieze, and on the architrave above the door carrying Quranic verses (62:9-10) in a smaller archaic script {cite:tei-epigraphie 1355}.
+## The Shah Rukh text
+On either side of the courtyard portal, under the central piece of the frieze, are two square panels of five lines each {cite:tei-epigraphie 1355}. The text says that the congregational mosque was completed in the days of the great sultan Shah Rukh Bahadur, through the zeal of the great and most just amir, pride of the amirs of the age, Amir Ghiyath al-Dawla wa'l-Din Yusuf Khwaja, in the month of Muharram of a year whose tens digit reads 2 {cite:tei-epigraphie 1355}. Friedrich Sarre read the year as 815; Vera Kratchkovskaya judged the units digit doubtful but probably 1, so that the date falls after 820 and is perhaps 821, the reading the fiche adopts {cite:tei-epigraphie 1355}.
 
-## The earlier Ilkhanid band
-On the same frieze a second, earlier inscription band orders "the building of this blessed mosque" under Sultan Abu Sa'id Bahadur Khan and his son al-Hasan, dated 722 AH — evidence of an earlier Ilkhanid phase of the mosque, per Sarre's reading via Kratchkovskaya {cite:tei-epigraphie 1355}. Kratchkovskaya reads the year of the band as probably 821 with the units digit doubtful.
-
-## Curatorial notes
-- Sources read: TEI fiche 1355 only.
-- The museum record's summary dates the mosque to 1322 CE and describes a muqarnas vault; the epigraphy attests two phases (722 and 821 AH) and neither can be proven the original construction date — the earlier Ilkhanid attribution should not be dismissed.
-- The museum record lists Wikidata Q3445267.
+## The older inscription
+On the same portal frieze, according to Sarre's German translation, an upper row in smaller, archaizing script stands above a lower row in ordinary naskh that gives Qur'an 62:9-10 {cite:tei-epigraphie 1355}. The fiche reports that the older text says that the servant Muhammad ibn Muhammad ibn Mansur al-Kuharni, a name Sarre calls very doubtful, ordered the building of this blessed mosque in the reign of Sultan Abu Sa'id Bahadur Khan, through the zeal of his son and successor al-Hasan ibn Muhammad, in the year 722 {cite:tei-epigraphie 1355}. The fiche gives only Sarre's translation of this text, with no Arabic text for it {cite:tei-epigraphie 1355}.

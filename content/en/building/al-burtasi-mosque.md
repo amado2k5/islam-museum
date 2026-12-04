@@ -4,22 +4,17 @@ lang: en
 source_lang: ar
 translators: ["Devin subagent (prose-gaps building-17), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-17)", model: "Devin", run: devin-building-17, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-17), rewritten by verifier claude-sonnet-verifier-b17", model: "Devin", run: devin-building-17, source: "Thesaurus d'Epigraphie Islamique, fiche 7237" }
 ---
 
 ## Summary
-The al-Burtasi Mosque in Tripoli (Lebanon) is a Mamluk mosque on the left bank of the Nahr Qadisha near the Jisr al-Atiqa; it is carried by a foundation inscription on its portal, dated approximately ca. 800 AH / ca. 1397-1398 CE {cite:tei-epigraphie 7237}.
+The al-Burtasi Mosque stands in Tripoli, Lebanon, on the left bank of the Nahr Qadisha near the old bridge; its portal carries a foundation inscription that gives no year, which Gaston Wiet dated approximately to about 800 AH / 1397-1398 CE {cite:tei-epigraphie 7237}.
 
-## The portal inscription
-The inscription is a "texte de fondation" — a foundation text — a single line on stone inside the arch opening of the mosque's portal, set in three parts (right, centre, left) {cite:tei-epigraphie 7237}. The mosque stands on the left bank of the Nahr Qadisha near the Jisr al-Atiqa in Tripoli {cite:tei-epigraphie 7237}.
+## The inscription
+The inscription is a single line of stone, divided into a right, a middle and a left part, on a band decorated with stalactites about three and a half metres above the ground, in small letters in flat relief {cite:tei-epigraphie 7237}. The fiche classes it as a foundation text {cite:tei-epigraphie 7237}.
 
-## The approximate date
-The date 800 AH is approximate, proposed by Gaston Wiet; the inscription gives no fixed construction date {cite:tei-epigraphie 7237}.
+## What the text says
+After the basmala, the text says that the poor servant 'Isa ibn 'Umar al-Burtasi endowed "this blessed madrasa" for those who study the noble knowledge according to the school of Imam al-Shafi'i and for holding the Friday prayer and the prescribed prayers {cite:tei-epigraphie 7237}. The donor set two conditions: that no one be placed under restraint in it, and that no one without a right to it lodge there; the ending is damaged and its restored words are in brackets {cite:tei-epigraphie 7237}. The text thus calls the building a madrasa, though the museum lists it as a mosque {cite:tei-epigraphie 7237}.
 
-## Type of text
-The inscription is a "texte de fondation", a foundation text — not a restoration or votive record — on stone inside the arch of the mosque's portal {cite:tei-epigraphie 7237}. It is the only epigraphic witness recorded for the mosque in this set, so its building date rests on it partially.
-
-## Curatorial notes
-- Sources read: TEI fiche 7237 only.
-- The museum record's summary dates the mosque to 1310 CE — likely from another source, not this inscription; the inscription here says ca. 1397-1398 CE approximately. The discrepancy must be disclosed.
-- The museum record lists a Wikidata identifier but it was not cited for lack of additional facts in the fiche.
+## The date
+The date of about 800 AH is Gaston Wiet's approximate proposal; the text carries no year {cite:tei-epigraphie 7237}. The fiche also quotes Moritz Sobernheim (1909), who found the inscription undated and in the style of the Bahri Mamluk sultans {cite:tei-epigraphie 7237}.

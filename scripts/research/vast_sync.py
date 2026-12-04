@@ -58,6 +58,11 @@ def balance():
     w1, w2 = os.path.join(BR, "to-vast", "work"), os.path.join(BR, "to-vast2", "work")
     os.makedirs(w2, exist_ok=True)
     p1, p2 = pending("vast"), len(pending("vast2"))
+    try:  # the H100 is paused while the YouTube channel run has priority (founder, 3 Dec 2026): send it nothing
+        if json.load(open(os.path.join(os.path.dirname(os.path.dirname(RES)), "vast-route.json"))).get("h100") == "paused":
+            return 0
+    except Exception:
+        pass
     # Founder, 3 Dec 2026: the A6000 (vast) is dedicated to harvesting and mining (browser harvest, Assabile download and transcription,
     # web research). Those orders stay on it; everything else (drafts, extraction, identity) goes to the H100 (vast2).
     A6000_ONLY = ("assabile__", "transcribe__", "harvest__", "research__", "ocr__", "ocrclean__")

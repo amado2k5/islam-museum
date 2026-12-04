@@ -4,22 +4,17 @@ lang: en
 source_lang: ar
 translators: ["Devin subagent (prose-gaps building-17), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-17)", model: "Devin", run: devin-building-17, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-17), rewritten by verifier claude-sonnet-verifier-b17", model: "Devin", run: devin-building-17, source: "Thesaurus d'Epigraphie Islamique, fiche 1019" }
 ---
 
 ## Summary
-The Al-Tawashi Mosque in Aleppo stood next to the now-vanished Madrasa 'Alja'iyya inside Bab al-Maqam, contiguous to the mosque of the eunuch al-Tawashi Safi al-Din Jawhar; it is carried only by a restoration inscription on its fountain, dated 774 AH / 1372-1373 CE {cite:tei-epigraphie 1019}.
+The Jami' al-Tawashi of Aleppo stood next to the now vanished 'Aljaya Madrasa inside Bab al-Maqam; the Epigraphy Thesaurus records for it a restoration text, on a fountain belonging to it, dated Rabi' al-Awwal 774 AH / 1372-1373 CE {cite:tei-epigraphie 1019}.
+
+## The site
+The fiche, citing Ibn Shihna, places the 'Aljaya Madrasa, now gone, next to the mosque of the eunuch Safi al-Din Jawhar al-Tawashi, inside Bab al-Maqam, on the left of the main street at its end {cite:tei-epigraphie 1019}.
 
 ## The fountain inscription
-The inscription is in Arabic on stone on a fountain belonging to the mosque, beside the mosque itself, dated 774 AH / 1372-1373 CE, of three lines separated by listels; it had been hidden under a layer of plaster or mortar {cite:tei-epigraphie 1019}. It is a "texte de restauration", not a foundation text {cite:tei-epigraphie 1019}.
+At the bottom of a fountain belonging to the mosque and beside it is a stone plaque of 1.73 by 0.39 m, in three lines separated by listels, which had been hidden under a layer of plaster or mortar; the fiche classes it as a restoration text {cite:tei-epigraphie 1019}.
 
-## Location and name
-The mosque stood next to the Madrasa 'Alja'iyya — today disappeared — inside Bab al-Maqam, contiguous to the mosque of the eunuch al-Tawashi Safi al-Din Jawhar {cite:tei-epigraphie 1019}. The name "al-Tawashi" derives from the patron eunuch's name.
-
-## Discovery of the inscription
-The inscription had been hidden under a layer of plaster or mortar until uncovered; it runs in three lines separated by listels — horizontal dividing strips {cite:tei-epigraphie 1019}. That it sits on the fountain rather than the mosque itself makes its date evidence of care for the complex, not the mosque alone.
-
-## Curatorial notes
-- Sources read: TEI fiche 1019 only.
-- The epigraphic date 774 AH is the restoration date of the fountain, not the mosque's foundation; the foundation is not epigraphically attested here.
-- The museum record lists a Wikidata identifier but it was not cited for lack of additional facts in the fiche.
+## What the text says
+The text says that this blessed fountain, known as built by the late steward Safi al-Din Jawhar al-Ghulami, freedman of the emir Sayf al-Din Taqtamur al-Kiltawi al-Ashrafi, chief chamberlain in the Aleppan kingdom, was renewed when the emir Sayf al-Din Aljay al-Ashrafi, master of arms, ordered the building of "this blessed zawiya", in Rabi' al-Awwal 774 {cite:tei-epigraphie 1019}. It does not found the mosque; it restores the fountain beside it {cite:tei-epigraphie 1019}.

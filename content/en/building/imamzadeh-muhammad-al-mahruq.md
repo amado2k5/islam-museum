@@ -4,22 +4,14 @@ lang: en
 source_lang: ar
 translators: ["Devin subagent (prose-gaps building-17), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-17)", model: "Devin", run: devin-building-17, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-17), rewritten by verifier claude-sonnet-verifier-b17", model: "Devin", run: devin-building-17, source: "Thesaurus d'Epigraphie Islamique, fiche 13383" }
 ---
 
 ## Summary
-The Imamzadeh Muhammad al-Mahruq in Nishapur is a historic Iranian shrine; its presence is attested not by a foundation inscription but by a signed and dated wooden cenotaph inside, reported in a single card of the Islamic Epigraphy Thesaurus {cite:tei-epigraphie 13383}.
+The Imamzadeh Muhammad Mahruq is a mausoleum in Nishapur, Iran, holding a wooden cenotaph signed by the craftsman Imam Quli Najjar; the Epigraphy Thesaurus records it under 978 AH / 1570-1571 CE {cite:tei-epigraphie 13383}.
 
-## Signature and date
-TEI fiche 13383 records a signature dated 978 AH / 1570-1571 CE on the wooden cenotaph of the Imamzadeh mausoleum {cite:tei-epigraphie 13383}. The signature is attributed, per Arthur Upham Pope's published comment relayed in the fiche, to the carpenter Imam Quli Najjar, and the inscription is dated 978 H {cite:tei-epigraphie 13383}.
+## The cenotaph
+The cenotaph is of wood and stands inside the mausoleum; the fiche quotes A. U. Pope (1938-1939), who describes it as having strong hexagonal interlace focused on two ten-pointed stars that frame delicate leaf patterns, and says it is signed by Imam Quli Najjar and dated {cite:tei-epigraphie 13383}.
 
-## The carved cenotaph
-The inscribed support — a wooden sarcophagus inside the shrine — is carved with a strong hexagonal interlacing focusing on two ten-pointed stars framing delicate leaf patterns, as recorded in the fiche {cite:tei-epigraphie 13383}.
-
-## Limits of the evidence
-The single fiche reports no published inscription text — it records "Texte non publié" — so everything known about the shrine from this fiche is the wooden support's carved form, its carpenter's signature and its date {cite:tei-epigraphie 13383}. There is no foundation inscription or building text for the shrine itself.
-
-## Curatorial notes
-- Sources read: TEI fiche 13383 only; the inscription text itself is "unpublished" on the fiche, so all facts derive from its description and Pope's published comment.
-- Pope's text is internally inconsistent — it gives "1510" alongside "978H"; the correct conversion is 978 AH = 1570-1571 CE per the fiche header, so the CE date should be treated cautiously.
-- The museum record lists Wikidata Q3583062.
+## The date
+Pope writes the date as 1510 (978 AH), two figures that do not agree, and the fiche indexes it under 978 AH / 1570-1571 CE {cite:tei-epigraphie 13383}. The text of the inscription itself is unpublished, so the fiche rests on Pope's description alone {cite:tei-epigraphie 13383}.
