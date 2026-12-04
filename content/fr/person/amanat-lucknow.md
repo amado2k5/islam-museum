@@ -2,14 +2,14 @@
 id: person/amanat-lucknow
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/amanat-lucknow.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/amanat-lucknow.md}
 ---
 ## Vue d'ensemble
-Amanat était le nom poétique de Sayyid Agha Hasan (1231-75 H, 1815-58 apr. J.-C.), un poète de l'Inde musulmane. {cite:encyclopaedia-of-islam-2 vol. 1 p. 452}
+Amana est le nom poétique de Syed Agha Hassan (1231–1275 H / 1815–1858 AD), un poète issu des musulmans de l'Inde. {cite:encyclopaedia-of-islam-2 vol. 1 p. 452}
 
-## Poésie
-Il commença par écrire des marthiyas, élégies sur la mort de Husayn, mais se tourna rapidement vers le ghazal. Ses poèmes subsistent dans deux recueils : le Guldasta-i Amanat, compilé en 1269/1853, et son Diwan, également connu sous le nom de Kharai'in al-fasaha, recueilli en 1278 H et publié à Lucknow en 1285 H. Il écrivit également deux masnavis, le second plus long et de meilleure qualité. {cite:encyclopaedia-of-islam-2 vol. 1 p. 452}
+## Sa poésie
+Il commença à composer des élégies sur le martyre de Husayn, puis se tourna rapidement vers la poésie d'amour. Ses poèmes parvinrent en deux recueils : « Guldasta Amanat », compilé en 1269 H/1853 AD, et « Diwan », connu sous le nom de « Khrain al-Fasaha », collecté en 1278 H et imprimé pour la première fois à Lucknow en 1285 H. Il écrivit deux masnavis, le second plus long et le plus remarquable de la littérature. {cite:encyclopaedia-of-islam-2 vol. 1 p. 452}
 
-## Indar Sabha
-On se souvient surtout de lui pour la comédie musicale Indar Sabha, achevée en 1270/1853 et publiée l'année suivante avec un commentaire, le Sharh Indar Sabha, en marge. Elle a conquis le public indien et est devenue le prototype de nombreuses pièces similaires, et le commentaire décrit l'action scène par scène pour les lecteurs qui ne pouvaient pas voir la scène. {cite:encyclopaedia-of-islam-2 vol. 1 p. 452}
+## Inder Sabha
+Il est particulièrement mentionné pour sa pièce musicale « Inder Sabha », qu'il acheva en 1270 H / 1853 AD et publia l'année suivante avec un commentaire sur « Explication de l'Inder Sabha » imprimé en marge. Il a conquis le public indien et est devenu un modèle pour de nombreuses pièces similaires par la suite. Le commentaire décrit les scènes de la pièce une après l'autre pour ceux qui ne pouvaient pas la voir sur scène. {cite:encyclopaedia-of-islam-2 vol. 1 p. 452}

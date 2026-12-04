@@ -2,28 +2,28 @@
 id: person/fatma-nsoumer
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/fatma-nsoumer.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/fatma-nsoumer.md}
 ---
 
-# Lalla Fatma N'Soumer
+# Lalla Fatima Nasomer
 
 ## Résumé
 
-Lalla Fatma N'Soumer (v. 1830 – septembre 1863), née Fadhma Si Ahmed Ou Méziane, était une dirigeante kabyle de la résistance algérienne à la conquête française, connue comme l'héroïne du Djurdjura. {cite:wikipedia-fatma-nsoumer-en}
+Lalla Fatima N'Soumer (vers 1830 – septembre 1863), née Dhamma Si Ahmed ou Meziane, était une dirigeante de la résistance kabyle contre l'invasion française de l'Algérie et une héroïne de Djurdjura.{cite:wikipedia-fatma-nsoumer-ar}
 
-## Jeunesse
+## Sa jeunesse
 
-Elle naquit vers 1830 à Ouerdja, près d'Aïn El Hammam en Kabylie, dans une famille maraboutie ; son père dirigeait une école coranique rattachée à une zawiya de l'ordre Rahmaniyya, et elle reçut l'enseignement habituellement réservé aux garçons. {cite:wikipedia-fatma-nsoumer-fr} Elle refusa le mariage arrangé pour elle et se consacra à la prière, à l'enseignement et aux soins des pauvres. {cite:wikipedia-fatma-nsoumer-fr}
+Elle naquit vers 1830 à Warja près d'Ain al-Hammam, au sein de la famille Kabylie ; son père dirigeait une école coranique affiliée à une zawiya de l'ordre Rahmaniyya, et son éducation religieuse et sociale suivait l'ordre Rahmaniyya, si bien qu'elle reçut une éducation généralement limitée aux enfants. Elle refusa le mariage qui lui fut imposé et consacra sa vie au culte, à l'éducation et à l'aide aux pauvres.{cite:wikipedia-fatma-nsoumer-ar}
 
-## La résistance
+## Résistance
 
-À la Dahra, elle rencontra le shérif Boubaghla, qui à partir de 1850 mena un soulèvement dans les montagnes de Babor, et elle devint son alliée dans la résistance en Kabylie. {cite:wikipedia-fatma-nsoumer-en} Après la mort de Boubaghla, elle poursuivit la lutte dans le Djurdjura, organisant les ravitaillements et menant les tribus au combat contre les colonnes françaises du maréchal Randon. {cite:wikipedia-fatma-nsoumer-fr}
+Elle rencontra Sharif Boubaghla, qui mena une révolution dans les montagnes Babur depuis 1850, et devint son allié dans la résistance kabylie. Après son martyre, elle continua à diriger la résistance à Djurdjura, organisant des approvisionnements et avançant des combattants contre les forces du maréchal français Randon.{cite:wikipedia-fatma-nsoumer-en}
 
-## Capture et mort
+## Sa captivité et sa mort
 
-Le 11 juillet 1857, elle fut capturée et emprisonnée dans la zawiya d'El-Aissaouia à Beni Slimane, alors assignée à résidence ; elle y mourut en septembre 1863, à environ 33 ans. {cite:wikipedia-fatma-nsoumer-ar} En 1995, ses restes furent transférés au cimetière d'El Alia à Alger. {cite:wikipedia-fatma-nsoumer-ar}
+Elle fut capturée le 11 juillet 1857 et emprisonnée à la Zawiya Al-Issawiya à Beni Slimane, puis placée en résidence surveillée, où elle mourut en septembre 1863 à l'âge d'environ 33 ans. Elle fut d'abord enterrée près de Beni Slimane, puis ses restes furent transférés en 1995 au cimetière Alia à Alger.{cite:wikipedia-fatma-nsoumer-ar}
 
 ## Références
 
-{{cite:wikipedia-fatma-nsoumer-en}} {{cite:wikipedia-fatma-nsoumer-fr}} {{cite:wikipedia-fatma-nsoumer-ar}}
+{{cite:wikipedia-fatma-nsoumer-ar}} {{cite:wikipedia-fatma-nsoumer-en}} {{cite:wikipedia-fatma-nsoumer-fr}}
