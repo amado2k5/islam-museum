@@ -2,17 +2,17 @@
 id: person/abdallah-ibn-ali-ibn-abdallah
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abdallah-ibn-ali-ibn-abdallah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/person/abdallah-ibn-ali-ibn-abdallah.md}
 ---
-## Visión general
-Abd Allah ibn Ali ibn Abd Allah ibn al-Abbas, uno de los abasíes más veteranos. Al-Baladhuri dice que residía en Basora, y que fue Abu al-Asad quien lo llevó a Kufa. {cite:futuh-buldan-maarif-1407}
+## Resumen
+Abdullah ibn Ali ibn Abdullah ibn al-Abbas fue uno de los líderes de la dinastía abasí. Al-Baladhuri menciona que residía en Basora, y que fue Abu al-Asad quien lo llevó a Kufa {cite:futuh-buldan-maarif-1407}.
 
-## En Siria
-Al-Mas'udi relata que demolió el palacio de Marwan en Harran, se estableció en Damasco y lo sitió, acampó junto al río Abu Futrus y mató a unos ochenta hombres de los omeyas. {cite:muruj-al-dhahab p.232}
+## En Damasco
+Al-Mas'udi narra que demolió el palacio de Marwan Bahran, descendió y sitió Damasco, y cruzó el río Abu Fusus, matando a unos ochenta hombres de los omeyas {cite:muruj-al-dhahab p.232}.
 
-## La disputa con al-Mansur
-Llamó a sí mismo a quienes estaban con él del pueblo sirio, afirmando que al-Saffah había creado el califato para quien fuera designado para luchar contra Marwan. Él y Abu Muslim lucharon durante meses, luego huyó a Basora con su hermano Sulayman. {cite:muruj-al-dhahab p.279} En al-Baladhuri, el pueblo de Basora se reunió a su puerta para darle lealtad, y Sulayman les retuvo ([[event/basra-crowd-abdallah-ibn-ali|la reunión del pueblo de Basora]]). {cite:futuh-buldan-maarif-1407}
+## La disputa con Al-Mansur
+Llamó a sí mismo a aquellos del pueblo del Levante que estaban con él, alegando que el carnicero había designado el califato entre los asignados a luchar contra Marwan. Luchó con Abu Muslim durante meses y luego huyó a Basora con su hermano Suleimán {cite:muruj-al-dhahab p.279}. Según Al-Baladhuri, la gente de Basora se reunió en su puerta para jurarle lealtad, y Salomón les detuvo ([[event/basra-crowd-abdallah-ibn-ali|Reunión del Pueblo de Basora]]) {cite:futuh-buldan-maarif-1407}.
 
-## Sus últimos días
-Permaneció en prisión durante nueve años, luego al-Mas'udi dice que al-Mansur ordenó su asesinato y fue enterrado en el cementerio de Abu Suwayd, en la Puerta de Siria. {cite:muruj-al-dhahab p.293-294}
+## Su último pedido
+Permaneció en su prisión durante nueve años, luego Al-Mas'udi relata que Al-Mansur ordenó su ejecución y fue enterrado en el cementerio de Abu Suwaid en Bab al-Sham {cite:muruj-al-dhahab p.293-294}.

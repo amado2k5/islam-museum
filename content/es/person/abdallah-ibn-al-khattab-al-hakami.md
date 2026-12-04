@@ -2,11 +2,11 @@
 id: person/abdallah-ibn-al-khattab-al-hakami
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abdallah-ibn-al-khattab-al-hakami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/person/abdallah-ibn-al-khattab-al-hakami.md}
 ---
 ## Visión general
-De los Hakam, llegó a al-Hadi en el año 294 de la Hégira con un grupo de jinetes y hombres, huyendo por temor a su primo al-Futayf ibn Muhammad al-Ashajj, y fue con él a Najran.
+Desde la línea gobernante, llegó a al-Hadi en el año 294 H con un grupo de caballeros y hombres, que huyeron por miedo a su primo al-Futaif ibn Muhammad al-Ahjj y fueron con él a Najran.
 
 ## Detalle
-El libro afirma que Abdallah ibn al-Khattab al-Hakami llegó a al-Hadi acompañado de jinetes y hombres, huyendo por temor a su primo al-Futayf ibn Muhammad al-Ashajj, y partió con al-Hadi hacia Najrán durante la marcha de Rajab del año 294 de la Hégira. El libro describe al primo como corrupto y tirano; esa es la descripción del narrador. No se menciona nada más sobre Abdallah en estas páginas.
+El libro dice que Abdullah ibn al-Khattab al-Hakkami llegó a al-Hadi con jinetes y hombres, huyendo por miedo a su primo al-Futaif ibn Muhammad al-Asaj, y fue con al-Hadi a Najran en la marcha de Rajab del año 294 H. El libro describe al primo como corrupto y tiránico; esta es la descripción del narrador. En estas páginas no se menciona nada más sobre Abdullah.

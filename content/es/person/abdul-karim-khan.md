@@ -2,27 +2,27 @@
 id: person/abdul-karim-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abdul-karim-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/person/abdul-karim-khan.md}
 ---
 
 # Abdul Karim Khan
 
-**Ustad Abdul Karim Khan** (11 de noviembre de 1872 – 27 de octubre de 1937) fue un cantante clásico indio que, junto con su primo Abdul Wahid Khan, fundó la gharana Kirana de la música hindustani. {cite:wikipedia-abdul-karim-khan-en}
+**El profesor Abdul Karim Khan** (11 de noviembre de 1872 – 27 de octubre de 1937) fue un cantante clásico indio que, junto con su primo Abdul Wahid Khan, fundó Grana Kirana en la música india. No tiene un artículo en la Wikipedia árabe; escribió este texto a partir de las fuentes en inglés y urdu que se enumeran a continuación.{cite:wikipedia-abdul-karim-khan-en}{cite:wikipedia-abdul-karim-khan-ur}
 
-## Primeros años
+## Origen
 
-Nació el 11 de noviembre de 1872 en Kairana, Uttar Pradesh, en una familia cuya tradición musical se remontaba a los hermanos Ghulam Ali y Ghulam Maula; su padre Kale Khan era nieto de Ghulam Ali. {cite:wikipedia-abdul-karim-khan-en} Fue formado por su padre y por sus tíos Abdullah Khan y Nanhe Khan, fue influenciado por Rahmat Khan de la gharana de Gwalior y aprendió veena, sitar y tabla, además de cantar y sarangi. {cite:wikipedia-abdul-karim-khan-en} Comenzando como intérprete de sarangi, cantó en sus primeros años junto a su hermano Abdul Haq; ambos impresionaron tanto al gobernante de Baroda que los convirtió en músicos de corte. {cite:wikipedia-abdul-karim-khan-en}
+Nació el 11 de noviembre de 1872 en Kirana, Uttar Pradesh, en una familia cuyas tradiciones musicales se remontan a los hermanos Ghulam Ali y Ghulam Mawla; su padre, Kali Khan, era nieto de Ghulam Ali. Fue formado por su padre y sus tíos Abdullah Khan y Nhanhi Khan, y fue influenciado por Rahmat Khan de Grana Gwalior, aprendiendo el pien, sitar y tabla junto con el canto y el sarangi.{cite:wikipedia-abdul-karim-khan-en} Comenzó como intérprete de sarangi y solía cantar en su juventud junto a su hermano Abdul Haq; el gobernante de Baroda admiraba a este dúo y los convirtió en músicos en su corte.{cite:wikipedia-abdul-karim-khan-en}
 
-## Carrera y estilo
+## Estilo y carrera
 
-El estilo Kirana que moldeó se caracteriza por el lento desarrollo melódico del raga en tempo vilambit, por una entonación exacta y por un thumri que se mueve a un ritmo pausado, diferente a los modos purab o punjabíes. {cite:wikipedia-abdul-karim-khan-en} Fue uno de los primeros músicos hindustani en estudiar seriamente el sistema carnático, y su canto de sargam muestra su influencia directa; la corte de Mysore le otorgó el título **Sangeet Ratna**. {cite:wikipedia-abdul-karim-khan-en} En 1913 fundó la Arya Sangeet Vidyalaya en Poona para enseñar música, y finalmente se estableció en Miraj. {cite:wikipedia-abdul-karim-khan-en} Entre sus discípulos figuraban Sawai Gandharva —él mismo maestro de Bhimsen Joshi—, Sureshbabu Mane, Hirabai Barodekar y Roshan Ara Begum. {cite:wikipedia-abdul-karim-khan-en}
+El estilo de Kirana se caracteriza por un desarrollo melódico lento del raga con un ritmo lento, un ajuste melódico preciso y un thomri de tempo suave que difiere de los estilos de Puraab y Punjabi.{cite:wikipedia-abdul-karim-khan-en} Fue uno de los primeros músicos en India en estudiar seriamente el sistema carnático, cuya influencia es directamente evidente en su canto del sargham; y la corte de Mesower le concedió el título **Sangeet Ratna**.{cite:wikipedia-abdul-karim-khan-en} En 1913 fundó la Escuela de Música Arya Sangeet Vidyalaya en Pune y finalmente se estableció en Mirage.{cite:wikipedia-abdul-karim-khan-en} Entre sus alumnos estuvieron Suwai Gandharva —más tarde Ustad Bhimsen Joshi—, Sreesh Babu Mani, Hirabai Parodikar y Roshan Ara Begum.{cite:wikipedia-abdul-karim-khan-en}
 
 ## Muerte
 
-Al regresar de una gira de conciertos por el Sur, falleció el 27 de octubre de 1937 en la estación de tren de Singaperumalkoil; el artículo narra que en sus últimas horas ofreció namaz y recitó el kalma en Raga Darbari. {cite:wikipedia-abdul-karim-khan-en} Cada agosto se celebran conciertos conmemorativos en su honor en Miraj. {cite:wikipedia-abdul-karim-khan-en}
+Murió el 27 de octubre de 1937 en la estación de Singabirumalkoil, regresando de una gira de conciertos en el sur; el artículo en inglés relata que pasó sus últimas horas rezando y repitiendo la palabra en el Raga Darbari.{cite:wikipedia-abdul-karim-khan-en} Cada agosto se celebran conciertos musicales en Mirage en su memoria.{cite:wikipedia-abdul-karim-khan-en}
 
-## Fuentes
+## Referencias
 
 - {cite:wikipedia-abdul-karim-khan-en}
 - {cite:wikipedia-abdul-karim-khan-ur}
