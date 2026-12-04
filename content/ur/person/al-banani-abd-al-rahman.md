@@ -2,9 +2,14 @@
 id: person/al-banani-abd-al-rahman
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/al-banani-abd-al-rahman.md}
 ---
 ## خلاصہ
-عبدالرحمن بن جاد اللہ البنانی شام کے ایک عالم تھے، جن کی نسبت «بنّان» کی طرف کی جاتی ہے، جو شام کا ایک گاؤں ہے۔ ان کی وفات 1198ھ ⁦(1783ء)⁩ میں ہوئی۔ {cite:mawsuat-a3lam-ulama-adaba}
+عبدالرحمن بن جاد اللہ البنانی المغربی، جو فقیہ اور اصولی عالم تھے، مصر آئے اور الازہر کے قریب رہائش پذیر ہوئے۔ ان کا نسبہ بنانا سے ہے، جو افریقہ کے منستیر کے گاؤں میں سے ایک ہے۔ {cite:al-aalam vol. 3 p. 302}
 
-میوزیم کے ڈیٹا میں ان کی سوانح کے بارے میں اس کے سوا کچھ درج نہیں، اس لیے ایک اضافی ماخذ درکار ہے۔ ان کی وفات کی تاریخ ایک ہی ماخذ سے درج ہے، اس لیے دوسرے ماخذ کی ضرورت ہے۔
+## تصانیف
+انہوں نے اصول فقہ میں المحلہ کی وضاحت پر دو جلدوں میں ایک تفسیر تحریر کی جو شائع ہوئی۔ {cite:al-aalam vol. 3 p. 302}
+
+## وفات
+الزرکالی نے ان کی وفات 1198 ہجری ⁦(1784 عیسوی)⁩ میں درج کی ہے لیکن ان کی پیدائش کا ذکر نہیں کیا۔ {cite:al-aalam vol. 3 p. 302}

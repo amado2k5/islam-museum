@@ -31983,6 +31983,23 @@ websites:
     unverified:
     - whether the terms, written for translations, also bind the Arabic explanation (read cautiously: they do)
   # END websites:hadeethenc
+  # BEGIN websites:terminologyenc
+  - id: web-terminologyenc
+    title: TerminologyEnc.com, Encyclopedia of Translated Islamic Terms
+    site_url: https://terminologyenc.com/en/home
+    licence: no licence or terms page, no sitemap and no API found (read 4 Dec 2026); a sister of HadeethEnc.com and QuranEnc.com — facts only in the museum's own words, nothing republished
+    lane: enc-family
+    completion: claimed
+    state: recon done 4 Dec 2026 (robots.txt, home page, one category page); counts on the home page, 2,795 terms in eight main categories and 486 entries in four dictionaries; acquisition of the seven museum languages only (ar, en, ur, fr, es, tr, id) not started; second in the lane order after HadeethEnc
+    registered: '2026-12-04'
+    pages:
+    - {url: 'https://terminologyenc.com/robots.txt', taken: 'Disallow /assets/ and /*ajax; no crawl delay', date: '2026-12-04', lane: enc-family, state: read}
+    - {url: 'https://terminologyenc.com/en/home', taken: 'main categories and dictionaries with their counts, the language bar, the About text', date: '2026-12-04', lane: enc-family, state: read}
+    - {url: 'https://terminologyenc.com/en/browse/category/1', taken: 'structure of a category page: term links /en/browse/term/<id>, Arabic term, short definition, list of languages it is translated into', date: '2026-12-04', lane: enc-family, state: read}
+    unverified:
+    - operator
+    - licence
+  # END websites:terminologyenc
   # END websites
 
 datasets:

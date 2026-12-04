@@ -1,18 +1,41 @@
 ---
 id: concept/zujaj
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/concept/zujaj.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04h", source: "source/canon-ibn-sina-print-v1, p. 461" }
 ---
+## موجز
+أورد [[person/ibn-sina|ابن سينا]] الزجاج في بيان الأدوية المفردة من الكتاب الثاني من القانون، في حرف الزاي، بين مادة الزنجفر ومادة الزرنب. {cite:canon-ibn-sina-print-v1 p. 461}
+وافتتح المادة بطبه فقال: «الطبع: حار في الأولى يابس في الثانية». {cite:canon-ibn-sina-print-v1 p. 461}
+وذكر في الأفعال والخواص: «فيه قبض ولطافة». {cite:canon-ibn-sina-print-v1 p. 461}
 
-## الماهية والاختيار
+## في أعضاء الرأس
+وقال في أعضاء الرأس: «يجلو الأسنان وينبت الشعر إذا طلي بدهن الزنبق وإذا غسل به». {cite:canon-ibn-sina-print-v1 p. 461}
+ثم عاد إلى أعضاء الرأس مرة ثانية فقال: «ينقّي الأبرية إذا غسل به ويجلو الأسنان». {cite:canon-ibn-sina-print-v1 p. 461}
+فاجتمع له في الرأس نفعان: جلاء الأسنان وإنبات الشعر إذا طلي بدهن الزنبق، وتنقية الأبرية والجلاء إذا غسل به. {cite:canon-ibn-sina-print-v1 p. 461}
+
+## في العين وأعضاء النفض
+وقال في أعضاء العين: «يجلو العين ويذهب بياضها والمحرق أقوى». {cite:canon-ibn-sina-print-v1 p. 461}
+وقال في أعضاء النفض: «المسحوق والمحرق منه نافع جدًا لحصاة المثانة». {cite:canon-ibn-sina-print-v1 p. 461}
+فهذه مواضع الزجاج في مادته: الرأس والعين وأعضاء النفض، مع قبض ولطافة ذكرهما في خواصه. {cite:canon-ibn-sina-print-v1 p. 461}
+
+## الزجاج في مواضع أخرى من القانون
+وعدّ في أقسام البلغم نوعًا زجاجيًا «ثخين غليظ يشبه الزجاج الذائب في لزوجته وثقله»، وربما كان حامضًا وربما كان مسيخًا. {cite:canon-ibn-sina-print-v1 p. 30}
+وقال إن هذا النوع كان في أول الأمر مائيًا باردًا فلم يعفن ولم يخالطه شيء، بل بقي مخنوقًا حتى غلظ وازداد بردًا. {cite:canon-ibn-sina-print-v1 p. 30}
+وسمّى في تشريح العصب الدماغي الرطوبة التي تشتمل عليها فوهتا العصب «زجاجية». {cite:canon-ibn-sina-print-v1 p. 78}
+وقال في باب البول إن آلة أخذ البول «هي الجسم الشفاف النقي الجوهر كالزجاج الصافي والبلور». {cite:canon-ibn-sina-print-v1 p. 184}
+وأثبت في حرف الحاء مادة لحشيشة الزجاج، قال في ماهيتها: «هذه حشيشة يجلى بها الزجاج». {cite:canon-ibn-sina-print-v1 p. 487}
+فالزجاج في القانون يُستعمل جلاءً للرأس والعين، ويوصف به البلغم والرطوبة تشبيهًا، ويُجلى هو نفسه بحشيشة نسبت إليه. {cite:canon-ibn-sina-print-v1 p. 461}
+
+## النص السابق
+### الماهية والاختيار
 الطباع: حار في الدرجة الأولى وجاف في الدرجة الثانية. {cite:canon-ibn-sina-print-v1 p.461}
 
-## الأفعال والخواص
+### الأفعال والخواص
 الأفعال: لها قاطة ودقة. {cite:canon-ibn-sina-print-v1 p.461}
 
-## المنافع بحسب الأعضاء
+### المنافع بحسب الأعضاء
 الأعضاء الرأسية: تلمع الأسنان وتجعل الشعر ينمو عند إزالته من زيت الزنابق وعند غسلها. {cite:canon-ibn-sina-print-v1 p.461}
 أعضاء الرأس: تغسل به، تنظف العبرية ⁦(مصطلح مستخدم في الكتاب)⁩ وتلميع الأسنان. {cite:canon-ibn-sina-print-v1 p.461}
 الأعضاء العينية: تنقي العين وتزيل بياضها؛ الشكل المحترق أقوى. {cite:canon-ibn-sina-print-v1 p.461}
