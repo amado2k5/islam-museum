@@ -2,10 +2,12 @@
 id: source/dawlat-uthmaniyya-salabi
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/source/dawlat-uthmaniyya-salabi.md}
 ---
-## خلاصہ
-«الدولۃ العثمانیۃ: عوامل النہوض واسباب السقوط» — علی محمد صلابی، پہلا ایڈیشن 1421 ہجری / 2001ء، سلسلہ صفحات من التاریخ الاسلامی (6)۔ ثانوی ماخذ — کتاب — عربی میں۔
+
+## جائزہ
+"عثمانی ریاست: عروج کے عوامل اور زوال کی وجوہات" — السلبی، السلبی۔ ثانوی ماخذ — کتاب — عربی میں۔ کتاب از علی محمد السلبی "عثمانی ریاست: عروج کے عوامل اور زوال کی وجوہات،" پہلا ایڈیشن 1421 ہجری / 2001 عیسوی، اسلامی تاریخ کے صفحات کی سیریز (6)۔
 
 ## اعتماد کی بنیاد
-اس ماخذ کا حوالہ میوزیم کے 238 ریکارڈز میں آیا ہے۔
+یہ ماخذ 238 میوزیم ریکارڈز میں حوالہ دیا گیا ہے۔
