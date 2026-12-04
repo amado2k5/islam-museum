@@ -1,0 +1,3 @@
+CARDS = "islamenc.com encyclopedia card enc/103/5380 (the mosque at Dhu al-Hulayfa), read from the saved page in sources/islamenc/raw/ar/enc/103"
+CANARY = "The page on Dhu al-Hulayfa gains a further section from the islamenc.com card on its mosque (the miqat mosque of Medina), attributed to the card."
+ITEMS = [("place/dhu-al-hulayfa", ["103/5380"], "وتعرّف بطاقة أخرى مسجد ذي الحليفة بأنه مسجد كبير عند ميقات أهل المدينة المنورة، وتذكر من أسمائه مسجد الشجرة ومسجد الميقات ومسجد الإحرام، وأن النبي صلى فيه ونزل تحت شجرة كانت فيه، وأنه بني في عهد عمر بن عبد العزيز وجدد في العصور العباسية والعثمانية ثم في عهد الملك فهد.", True)]

@@ -68,6 +68,7 @@ def main() -> None:
         shutil.rmtree(pdir)
     sha = subprocess.check_output(["git", "-C", str(repo), "rev-parse", "HEAD"], text=True).strip()
     ents, new_ents, excl = [], [], list(spec.get("exclusions", []))
+    stacked = []
     for it in spec.get("items", []):
         cls, slug = it["id"].split("/")
         dp = repo / "data" / cls / f"{slug}.yaml"
@@ -77,6 +78,22 @@ def main() -> None:
             continue
         d = dp.read_text(encoding="utf8")
         p = pp.read_text(encoding="utf8") if pp.exists() else None
+        stack = it.get("stack")
+        if stack:
+            for base in ("drafting", "verified"):
+                for pk in sorted(OUT.parent.joinpath(base).glob("islamenc-*")):
+                    if pk.name == pid:
+                        continue
+                    bd = pk / "files" / "data" / cls / f"{slug}.yaml"
+                    bp = pk / "files" / "content" / "ar" / cls / f"{slug}.md"
+                    if bp.exists():
+                        p = bp.read_text(encoding="utf8")
+                        if bd.exists():
+                            d = bd.read_text(encoding="utf8")
+                        stack = pk.name
+                        break
+                if stack is not True and isinstance(stack, str):
+                    break
         for old, new_ in it.get("fix_data", []):
             if old not in d:
                 sys.exit(f"{it['id']}: fix_data text not found: {old[:40]}")
@@ -85,27 +102,39 @@ def main() -> None:
             if p is None or old not in p:
                 sys.exit(f"{it['id']}: fix_prose text not found: {old[:40]}")
             p = p.replace(old, new_)
-        if BAD.search(d) or (p and BAD.search(p)):
+        po = it.get("prose_only")
+        if not po and BAD.search(d) and not (p and BAD.search(p)):
+            po = True  # only the data text has an ellipsis: add the note to the prose page alone
+        if p and BAD.search(p):
             excl.append({"id": it["id"], "reason": "existing text contains an ellipsis, which fails check:packet; left unedited; proposal: fix the ellipsis from the cited source, then add the card section"})
             continue
-        if p and HEAD_RE in p:
+        HEAD = HEAD_RE
+        if it.get("stack"):
+            HEAD = "## في موسوعة المحتوى الإسلامي: بطاقة أخرى"
+            if p and HEAD in p:
+                excl.append({"id": it["id"], "reason": "page already has the further-card section"})
+                continue
+        elif p and HEAD_RE in p:
             excl.append({"id": it["id"], "reason": "page already has the islamenc section"})
             continue
         sec = it["section"].strip()
         for pat, nm in ((BAD, "ellipsis"), (HONOR, "honorific"), (ARPAREN, "bare Arabic parenthesis")):
             if pat.search(sec):
                 sys.exit(f"{it['id']}: section has {nm}: {pat.search(sec).group(0)}")
-        d2 = add_source(d)
+        d2 = d if po else add_source(d)
         yaml.safe_load(d2)
         if p is None:
-            p2 = f"---\nid: {it['id']}\nlang: ar\nsource_lang: ar\ntranslators: []\n---\n\n{HEAD_RE}\n{sec}\n"
+            p2 = f"---\nid: {it['id']}\nlang: ar\nsource_lang: ar\ntranslators: []\n---\n\n{HEAD}\n{sec}\n"
         else:
-            p2 = p.rstrip("\n") + f"\n\n{HEAD_RE}\n{sec}\n"
+            p2 = p.rstrip("\n") + f"\n\n{HEAD}\n{sec}\n"
         (files / "data" / cls).mkdir(parents=True, exist_ok=True)
         (files / "content" / "ar" / cls).mkdir(parents=True, exist_ok=True)
-        (files / "data" / cls / f"{slug}.yaml").write_text(d2, encoding="utf8")
+        if not po:
+            (files / "data" / cls / f"{slug}.yaml").write_text(d2, encoding="utf8")
         (files / "content" / "ar" / cls / f"{slug}.md").write_text(p2, encoding="utf8")
         ents.append(it["id"])
+        if isinstance(it.get("stack"), (bool, str)) and it.get("stack"):
+            stacked.append(it["id"] + " (stacked on the packet that already edits this record, if any: land after it)")
     for it in spec.get("new", []):
         cls, slug = it["id"].split("/")
         if (repo / "data" / cls / f"{slug}.yaml").exists():
@@ -137,6 +166,8 @@ def main() -> None:
         "exclusions": excl,
         "checks": {"scoped_check": "not-run", "cite_check": "not-run", "verifier_notes": ""},
     }
+    if stacked:
+        man["stack_notes"] = stacked
     if spec.get("sensitive"):
         man["sensitive"] = True
     (pdir).mkdir(parents=True, exist_ok=True)

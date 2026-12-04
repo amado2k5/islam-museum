@@ -1,0 +1,136 @@
+# Hadith Unlocked (hadithunlocked.com/books): every book the site publishes as a download, by group.
+# Downloads: hadith and sira from https://hadithunlocked.com/<id>.json and .epub; tafsir and Quran translations from
+# https://quran.islamunlocked.com/quran/tafsir/<id>.json and https://quran.islamunlocked.com/quran/<id>.json (same site, same terms).
+# The sharh books on the site (hadithunlocked.com/sharh/*) publish no download; they are listed in scripts/harvest/library/books.yaml only.
+# canon: the matching entry in scripts/harvest/library/books.yaml (same work, for the PDF search), where one exists.
+# Read by scripts/harvest/hadithunlocked/fetch.py and extract.py. Ids are unique within a group.
+groups:
+  hadith: {base: https://hadithunlocked.com, formats: [json, epub]}
+  sira: {base: https://hadithunlocked.com, formats: [json, epub]}
+  history: {base: https://hadithunlocked.com, formats: [json, epub]}
+  tafsir: {base: https://quran.islamunlocked.com/quran/tafsir, formats: [json, epub]}
+  translation: {base: https://quran.islamunlocked.com/quran, formats: [json, epub]}
+books:
+  - {id: ibnrajab50, group: hadith, canon: jami-ulum-hikam}
+  - {id: riyad, group: hadith, canon: riyad-salihin}
+  - {id: adab, group: hadith, canon: adab-mufrad}
+  - {id: shamail, group: hadith, canon: shamail-tirmidhi}
+  - {id: lulu-marjan, group: hadith, canon: lulu-marjan}
+  - {id: mishkat, group: hadith, canon: mishkat-masabih}
+  - {id: bukhari, group: hadith, canon: sahih-bukhari}
+  - {id: muslim, group: hadith, canon: sahih-muslim}
+  - {id: abudawud, group: hadith, canon: sunan-abi-dawud}
+  - {id: tirmidhi, group: hadith, canon: jami-tirmidhi}
+  - {id: nasai, group: hadith, canon: sunan-nasai}
+  - {id: ibnmajah, group: hadith, canon: sunan-ibn-majah}
+  - {id: ahmad, group: hadith, canon: musnad-ahmad}
+  - {id: darimi, group: hadith, canon: sunan-darimi}
+  - {id: malik, group: hadith, canon: muwatta-malik}
+  - {id: ibnkhuzaymah, group: hadith, canon: sahih-ibn-khuzayma}
+  - {id: daraqutni, group: hadith, canon: sunan-daraqutni}
+  - {id: bazzar, group: hadith, canon: musnad-bazzar}
+  - {id: ibnhibban, group: hadith, canon: sahih-ibn-hibban}
+  - {id: hakim, group: hadith, canon: mustadrak-hakim}
+  - {id: tayalisi, group: hadith, canon: musnad-tayalisi}
+  - {id: nasai-kubra, group: hadith, canon: sunan-nasai-kubra}
+  - {id: bayhaqi, group: hadith, canon: sunan-bayhaqi-kubra}
+  - {id: abdalrazzaq, group: hadith, canon: musannaf-abd-al-razzaq}
+  - {id: ibnabishaybah, group: hadith, canon: musannaf-ibn-abi-shayba}
+  - {id: abuyaala, group: hadith, canon: musnad-abu-yala}
+  - {id: matalib, group: hadith, canon: matalib-aliya}
+  - {id: tabarani-saghir, group: hadith, canon: muallam-saghir-tabarani}
+  - {id: tabarani-awsat, group: hadith, canon: muallam-awsat-tabarani}
+  - {id: tabarani, group: hadith, canon: muallam-kabir-tabarani}
+  - {id: shuab, group: hadith, canon: shuab-iman}
+  - {id: suyuti, group: hadith}
+  - {id: ahmad-zuhd, group: hadith}
+  - {id: ibnhisham, group: sira, canon: sira-ibn-hisham}
+  - {id: history, group: history}
+  - {id: mokhtasar, group: tafsir}
+  - {id: tabari, group: tafsir, canon: tafsir-tabari}
+  - {id: samarqandi, group: tafsir}
+  - {id: abu-zamanayn, group: tafsir}
+  - {id: thalabi, group: tafsir}
+  - {id: makki, group: tafsir}
+  - {id: mawardi, group: tafsir}
+  - {id: wahidi, group: tafsir}
+  - {id: basit, group: tafsir}
+  - {id: wajiz, group: tafsir}
+  - {id: samaani, group: tafsir}
+  - {id: baghawi, group: tafsir, canon: tafsir-baghawi}
+  - {id: zamakhshari, group: tafsir, canon: tafsir-zamakhshari}
+  - {id: ibn-atiyah, group: tafsir, canon: tafsir-ibn-atiyya}
+  - {id: ibn-al-jawzi, group: tafsir, canon: zad-masir}
+  - {id: razi, group: tafsir, canon: tafsir-razi}
+  - {id: qurtubi, group: tafsir, canon: tafsir-qurtubi}
+  - {id: baydawi, group: tafsir, canon: tafsir-baydawi}
+  - {id: nasafi, group: tafsir, canon: tafsir-nasafi}
+  - {id: ibn-juzay, group: tafsir}
+  - {id: abu-hayyan, group: tafsir}
+  - {id: ibn-kathir, group: tafsir, canon: tafsir-ibn-kathir}
+  - {id: ibn-adil, group: tafsir}
+  - {id: biqaii, group: tafsir}
+  - {id: iji, group: tafsir}
+  - {id: jalalayn, group: tafsir, canon: tafsir-jalalayn}
+  - {id: suyuti-t, group: tafsir}
+  - {id: shawkani, group: tafsir, canon: tafsir-shawkani}
+  - {id: alusi, group: tafsir, canon: tafsir-alusi}
+  - {id: qinnawji, group: tafsir}
+  - {id: qasimi, group: tafsir}
+  - {id: rida, group: tafsir}
+  - {id: yusuf-ali, group: tafsir}
+  - {id: irab-al-quran, group: tafsir}
+  - {id: saadi, group: tafsir, canon: tafsir-saadi}
+  - {id: maududi, group: tafsir}
+  - {id: ibn-ashur, group: tafsir, canon: tafsir-ibn-ashur}
+  - {id: shanqiti, group: tafsir, canon: adwa-bayan}
+  - {id: maarif-al-quran, group: tafsir}
+  - {id: ibn-uthaymin, group: tafsir}
+  - {id: wasit, group: tafsir, canon: tafsir-tantawi-wasit}
+  - {id: aysar, group: tafsir}
+  - {id: tazkir-al-quran, group: tafsir}
+  - {id: unal, group: tafsir}
+  - {id: dawat, group: tafsir}
+  - {id: dorar-t, group: tafsir}
+  - {id: easy-tajwid, group: tafsir}
+  - {id: irab-daas, group: tafsir}
+  - {id: ishraq, group: tafsir}
+  - {id: khadiri, group: tafsir}
+  - {id: mathur, group: tafsir}
+  - {id: muntakhab, group: tafsir}
+  - {id: muyassar, group: tafsir}
+  - {id: qiraat, group: tafsir}
+  - {id: shawi, group: tafsir}
+  - {id: tadabbur-wa-amal, group: tafsir}
+  - {id: yasir, group: tafsir}
+  - {id: ibn-alqayyim, group: tafsir}
+  - {id: ibn-taymiyyah, group: tafsir}
+  - {id: abu-alsuod, group: tafsir}
+  - {id: ibn-abi-hatim, group: tafsir}
+  - {id: en-wahidi, group: tafsir}
+  - {id: en-maududi, group: tafsir}
+  - {id: en-maarif-al-quran, group: tafsir}
+  - {id: en-tazkir-al-quran, group: tafsir}
+  - {id: en-easy-tajwid, group: tafsir}
+  - {id: yusuf-ali, group: translation}
+  - {id: en-khattab, group: translation}
+  - {id: en-saheeh-intl, group: translation}
+  - {id: en-hilali-khan, group: translation}
+  - {id: en-bridges, group: translation}
+  - {id: en-taqi-usmani, group: translation}
+  - {id: en-itani, group: translation}
+  - {id: en-bewley, group: translation}
+  - {id: en-ahmedraza, group: translation}
+  - {id: en-asad, group: translation}
+  - {id: en-busool, group: translation}
+  - {id: en-daryabadi, group: translation}
+  - {id: en-ghali, group: translation}
+  - {id: en-pickthall, group: translation}
+  - {id: en-qarai, group: translation}
+  - {id: en-qaribullah, group: translation}
+  - {id: en-rowwad, group: translation}
+  - {id: en-sarwar, group: translation}
+  - {id: en-shakir, group: translation}
+  - {id: en-study-quran, group: translation}
+  - {id: en-tahir-ul-qadri, group: translation}
+  - {id: en-wahiduddin, group: translation}

@@ -87,8 +87,7 @@ export class Rec {
     if (waitFor) await this.page.waitForFunction(waitFor, null, { timeout: 60000 });
     await this.page.evaluate(() => document.fonts.ready);
     await this.page.waitForTimeout(settle);
-    const nowFake = await this.page.evaluate(() => Date.now());
-    await this.page.clock.pauseAt(nowFake + 100);
+    await this.freeze();
     await this.page.evaluate(() => { window.__recSeen = new WeakMap(); });
   }
 
@@ -99,9 +98,18 @@ export class Rec {
     if (waitFor) await this.page.waitForFunction(waitFor, null, { timeout: 60000 });
     await this.page.evaluate(() => document.fonts.ready);
     await this.page.waitForTimeout(settle);
-    const nowFake = await this.page.evaluate(() => Date.now());
-    await this.page.clock.pauseAt(nowFake + 100);
+    await this.freeze();
     await this.page.evaluate(() => { window.__recSeen = new WeakMap(); });
+  }
+
+  // Freeze the running clock a moment ahead of the page's own time. On a busy machine the page can pass that moment
+  // before the call lands ("Cannot fast-forward to the past"), so it is tried again with a wider margin.
+  async freeze() {
+    for (let k = 0; ; k++) {
+      const nowFake = await this.page.evaluate(() => Date.now());
+      try { await this.page.clock.pauseAt(nowFake + 100 * 4 ** k); return; }
+      catch (e) { if (k >= 4 || !/past/.test(String(e))) throw e; }
+    }
   }
 
   // Wait in real time for something the page fetches, without advancing the film.

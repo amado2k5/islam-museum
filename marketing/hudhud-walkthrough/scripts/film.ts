@@ -15,6 +15,7 @@
 // what the lines are written from.
 import { readFileSync, mkdirSync, writeFileSync, existsSync } from "node:fs";
 import { spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { Rec, FPS } from "../../place-walkthrough/scripts/rec.mjs";
 import { ROOMS, ORDER, type H } from "./rooms";
 
@@ -31,6 +32,16 @@ const dur = (f: string) => +spawnSync("ffprobe", ["-v", "error", "-show_entries"
 const scriptFile = `${ROOT}script/${lang}.json`;
 const lines: Record<string, Line> = {};
 if (!dry && existsSync(scriptFile)) for (const l of JSON.parse(readFileSync(scriptFile, "utf8")).lines as Line[]) lines[l.id] = { ...l, dur: dur(`${ROOT}voice/${lang}/${l.id}.wav`) };
+// The room's conversations, spoken (founder's note, 30 November 2026: the films stood silent while each talk was read).
+// A dry run writes every talk line shown, with its speaker, to script/<lang>-talk.json; export_talk.mjs sends them to
+// be recorded; a line whose recording is in voice/<lang>/<id>.wav is then said while it is shown, and a line without
+// one is still held for reading, as before.
+const talkFile = `${ROOT}script/${lang}-talk.json`;
+const talkId = (who: string, text: string) => `talk-${createHash("sha1").update(`${lang}|${who}|${text}`).digest("hex").slice(0, 10)}`;
+const talkSeen: { id: string; who: string; text: string; room: string }[] = [];
+if (!dry && existsSync(talkFile))
+  for (const l of JSON.parse(readFileSync(talkFile, "utf8")).lines as { id: string; who: string; text: string }[])
+    if (existsSync(`${ROOT}voice/${lang}/${l.id}.wav`)) lines[l.id] = { id: l.id, show: `${l.who}: ${l.text}`, dur: dur(`${ROOT}voice/${lang}/${l.id}.wav`) };
 
 const W = 1920, HT = 1080;
 const r = await Rec.open({ width: W, height: HT, dpr: 1, lang, kind: "mouse", quality: 90, channel: "chrome", asBrowser: true });
@@ -80,8 +91,14 @@ async function talk(picks: (string | number)[] = [], scope = ""): Promise<void> 
   for (let i = 0; i < 30 && (await talkOpen()); i++) {
     const box = page.locator(`${scope} .talk`).filter({ visible: true }).first();
     const text = ((await box.textContent()) ?? "").trim();
+    const who = ((await box.locator(".who").first().textContent().catch(() => "")) ?? "").trim();
+    const said = ((await box.locator(".visually-hidden").first().textContent().catch(() => "")) ?? "").trim();
+    const id = said ? talkId(who, said) : "";
+    if (dry && id && !talkSeen.some((s) => s.id === id)) talkSeen.push({ id, who, text: said, room });
     const nb = await narrateBeatInTalk(text);
-    await r.hold(nb ? 0.4 : readTime(text));
+    if (nb) await r.hold(0.4);
+    else if (id && lines[id]) await say(id, 0.3);
+    else await r.hold(readTime(text));
     const choices = box.locator(".choices button");
     const n = await choices.count();
     if (n > 0) {
@@ -168,6 +185,7 @@ await r.hold(2);
 const seconds = r.n / FPS;
 if (!dry) r.end(`${OUT}film.mp4`);
 await r.close();
+if (dry) writeFileSync(talkFile, JSON.stringify({ lang, lines: talkSeen }, null, 1) + "\n");
 writeFileSync(`${OUT}${dry ? "beats" : "cues"}.json`, JSON.stringify({ lang, fps: FPS, seconds: +seconds.toFixed(3), view: { width: W, height: HT }, cues, beats, errors }, null, 1));
 const missing = Object.keys(lines).filter((id) => !cues.some((c) => c.id === id));
 console.log(`${lang}${dry ? " (dry)" : ""}: ${seconds.toFixed(1)} s, ${beats.length} beats, ${cues.length} lines${missing.length ? ", NOT SAID: " + missing.join(" ") : ""}${errors.length ? ", page errors: " + errors.join(" | ") : ""}`);

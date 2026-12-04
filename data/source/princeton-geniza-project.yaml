@@ -1,0 +1,22 @@
+id: source/princeton-geniza-project
+class: source
+kind: reference_data
+type: dataset
+label:
+  ar: مشروع جنيزة برينستون
+  en: Princeton Geniza Project
+summary:
+  ar: "قاعدة بيانات مفتوحة لوثائق جنيزة القاهرة: معرّفات الوثيقة (pgpid) ورقم الرف وتاريخ الوثيقة ومكانها ومن ورد فيها؛ نستمد منها الحقائق والمعرّفات فقط."
+  en: "Open metadata of the Cairo Geniza documents: pgpid, shelfmark, date, place and the people named. We take facts and identifiers only; the transcriptions and translations are not used."
+title: "Princeton Geniza Project: metadata dataset (v1.2)"
+publisher: Princeton University, Program in Judaic Studies; Zenodo
+URL: https://geniza.princeton.edu
+language: en
+reliability_note: "Dataset published on Zenodo (record 22663982, v1.2, CC BY-NC 4.0), checked against the dataset README on 24 Oct 2026. Dates in the dataset carry their own rationale fields; cite the pgpid and keep the dataset's uncertainty markers. Non-commercial licence: facts only, permanently."
+open_access: true
+provenance:
+  generated_by: "Claude Haiku 5.5 (AI-Agent: Claude Code, harvest-hadithunlocked-books-30f41f)"
+  model: claude-haiku-5-5
+  run: harvest-hadithunlocked-books-30f41f
+  source: "Zenodo record 22663982; dataset README (licence, field definitions)"
+status: { review: published, completeness: 1 }
