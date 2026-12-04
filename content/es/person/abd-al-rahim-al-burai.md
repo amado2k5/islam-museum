@@ -2,10 +2,10 @@
 id: person/abd-al-rahim-al-burai
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abd-al-rahim-al-burai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abd-al-rahim-al-burai.md}
 ---
-## Visión general
-Abd al-Rahim ibn Ahmad ibn Ali al-Yamani al-Bura'i: poeta sufí de al-Niyabateyn, Yemen, que impartió dictámenes jurídicos y enseñanzas. Falleció en el año 803 de la Hégira (1400 d. C.); su nisba hace referencia a Bura', una montaña de Yemen. {cite:al-aalam v.3 p.343}
+## Resumen
+Abdul Rahim bin Ahmad bin Ali Al-Yamani Al-Barai: Un poeta sufí, originario de los habitantes de Al-Nayyabatin en Yemen, que emitió fatwas y enseñó. Murió en el año 803 H (1400 d.C.). Se le atribuye a Bara', una montaña en Yemen. {cite:al-aalam v.3 p.343}
 
-Dejó un diván impreso de poesía, la mayor parte en alabanza del Profeta. {cite:al-aalam v.3 p.343}
+Tiene un 'Diwan de la Poesía' publicado, principalmente sobre elogios proféticos. {cite:al-aalam v.3 p.343}
