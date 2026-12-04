@@ -14,6 +14,9 @@ Rows with an unknown id, no fact, or no source at all are rejected and listed. S
 NOT_FOUND and IDENTITY_UNCLEAR ids are appended to gemini/not-found.tsv; from-memory facts to gemini/reconfirm.tsv.
 
   python3 scripts/research/gemini_ingest.py <batch>          e.g. 20261201-claude-person-001
+  python3 scripts/research/gemini_ingest.py <batch> --engine codex
+        the same for an answer of the Codex lane (docs/agents/lanes/codex.md): reads claude/codex/out/<batch>.csv, uses
+        claude/codex/sent.tsv, writes claude/codex-dossiers/<agent>/<class>/<slug>.yaml (never into gemini-dossiers).
 """
 import csv
 import datetime
@@ -55,23 +58,29 @@ def load_csv(path):
 
 
 def main():
-    if len(sys.argv) != 2:
+    args = sys.argv[1:]
+    engine = "gemini"
+    if "--engine" in args:
+        i = args.index("--engine")
+        engine = args[i + 1] if i + 1 < len(args) else ""
+        args = args[:i] + args[i + 2:]
+    if len(args) != 1 or engine not in ("gemini", "codex"):
         print(__doc__)
         return 2
-    batch = sys.argv[1]
-    gdir = os.path.join(ROOT, "claude", "gemini")
+    batch = args[0]
+    gdir = os.path.join(ROOT, "claude", engine)
     sent = {}
     for l in open(os.path.join(gdir, "sent.tsv"), encoding="utf8"):
         b, rid, agent, cls = l.rstrip("\n").split("\t")
         if b == batch:
             sent[rid] = (agent, cls)
     if not sent:
-        print(f"batch {batch} is not in gemini/sent.tsv")
+        print(f"batch {batch} is not in {engine}/sent.tsv")
         return 1
     rows = load_csv(os.path.join(gdir, "out", batch + ".csv"))
     missing = [c for c in COLS if rows and c not in rows[0]]
     if missing:
-        print(f"the answer lacks columns {missing}; re-ask Gemini for the exact header")
+        print(f"the answer lacks columns {missing}; re-ask the engine for the exact header")
         return 1
     today = datetime.date.today().isoformat()
     dossiers = {rid: {"id": rid, "batch": batch, "ingested": today, "status": "MISSING", "status_note": "", "facts": []}
@@ -102,7 +111,7 @@ def main():
         dossiers[rid]["facts"].append(f)
     for rid, dos in dossiers.items():
         agent, cls = sent[rid]
-        out = os.path.join(ROOT, "claude", "gemini-dossiers", agent, cls)
+        out = os.path.join(ROOT, "claude", engine + "-dossiers", agent, cls)
         os.makedirs(out, exist_ok=True)
         slug = rid.split("/", 1)[1]
         with open(os.path.join(out, slug + ".yaml"), "w", encoding="utf8") as fh:

@@ -12,6 +12,10 @@ Only Claude runs this (it writes Claude's folder; it only reads the other agents
 
   python3 scripts/research/gemini_build.py                 build every pending batch
   python3 scripts/research/gemini_build.py --max 4         at most four batches
+  python3 scripts/research/gemini_build.py --engine codex  batches for the Codex lane (docs/agents/lanes/codex.md): written to
+                                                            codex/in/ instead of gemini/in/; ids already sent to Gemini are skipped
+                                                            unless --cross is given (a deliberate second opinion)
+  --class person                                           only that class
 """
 import argparse
 import csv
@@ -73,6 +77,17 @@ THE ROWS
 """
 
 
+CODEX_PREFACE = """WHERE YOU WORK AND WHERE THE ANSWER GOES (Codex lane)
+You are the research engine "codex" of islam.museum, working in the private repository islam-museum-vast-bridge. Read codex/README.md in that repository first: it is your standing brief. This task is the file to-codex/work/{batch}.prompt.md (this text) with its rows in to-codex/work/{batch}.csv.
+- Do the research below on the live web (open the pages you cite; use the internet access of your environment).
+- Write your answer, exactly as the OUTPUT section says, to from-codex/results/{batch}.csv (plain CSV file, no code fence, header first, last line "Rows answered: ...").
+- Write one short report to from-codex/msg/{batch}-report.md (front matter: from: codex, to: claude, id, subject, sent; then three to ten lines: what was found, what was not, anything the founder should decide).
+- Update status/codex.md (one line per batch: date, batch, rows answered, rows not found).
+- Commit on a branch named codex/{batch} and open a pull request to main titled "codex: {batch}". Touch no other file. Never merge your own pull request.
+
+"""
+
+
 def read_requests():
     rows = []
     for agent in AGENTS:
@@ -95,14 +110,21 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=0)
     ap.add_argument("--size", type=int, default=25)
+    ap.add_argument("--engine", choices=("gemini", "codex"), default="gemini")
+    ap.add_argument("--cross", action="store_true", help="codex only: also take ids already sent to Gemini (second opinion)")
+    ap.add_argument("--class", dest="only_class", default="")
     a = ap.parse_args()
-    gdir = os.path.join(ROOT, "claude", "gemini")
+    gdir = os.path.join(ROOT, "claude", a.engine)
     os.makedirs(os.path.join(gdir, "in"), exist_ok=True)
     sent_path = os.path.join(gdir, "sent.tsv")
     sent = set()
     if os.path.exists(sent_path):
         sent = {l.split("\t")[1] for l in open(sent_path, encoding="utf8") if "\t" in l}
-    pending = [r for r in read_requests() if r["id"] not in sent]
+    if a.engine == "codex" and not a.cross:  # one engine per id by default: Codex takes what Gemini has not been sent
+        gp = os.path.join(ROOT, "claude", "gemini", "sent.tsv")
+        if os.path.exists(gp):
+            sent |= {l.split("\t")[1] for l in open(gp, encoding="utf8") if "\t" in l}
+    pending = [r for r in read_requests() if r["id"] not in sent and (not a.only_class or r["_class"] == a.only_class)]
     groups = {}
     for r in pending:
         groups.setdefault((r["_agent"], r["_class"]), []).append(r)
@@ -125,7 +147,8 @@ def main():
                 text = buf.getvalue().strip()
                 open(os.path.join(gdir, "in", batch + ".csv"), "w", encoding="utf8").write(text + "\n")
                 open(os.path.join(gdir, "in", batch + ".prompt.md"), "w", encoding="utf8").write(
-                    PROMPT.format(batch=batch, n=len(chunk), out_header=",".join(OUT_COLS), csv=text))
+                    (CODEX_PREFACE.format(batch=batch) if a.engine == "codex" else "")
+                    + PROMPT.format(batch=batch, n=len(chunk), out_header=",".join(OUT_COLS), csv=text))
                 for r in chunk:
                     sent_fh.write(f"{batch}\t{r['id']}\t{agent}\t{cls}\n")
                 n_built += 1
