@@ -2,22 +2,22 @@
 id: concept/hajah
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/hajah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/hajah.md}
 ---
 
 ## Visión general
 
-Hajah en el idioma significa necesidad; como término técnico es lo que la gente necesita para superar una dificultad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
+Hajah significa "necesidad" en hebreo; como término técnico, se refiere a lo que las personas necesitan para superar una dificultad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6706}
 
 ## Donde la necesidad importa
 
-La necesidad se tiene en cuenta en el culto, como las normas más flexibles para los enfermos y los viajeros, y en las costumbres, los tratos y las ofensas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
+Las necesidades se tienen en cuenta en el culto, como lo demuestran las normas relajadas para los enfermos y viajeros, así como en las costumbres, transacciones y delitos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6709}
 
 ## Ejemplos
 
-La necesidad permite lo que no estaría permitido sin ella, como la venta de dátiles frescos por dátiles secos en el árbol, y el baño de plata en un recipiente para quien lo necesita. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
+La necesidad permite lo que estaría prohibido sin ella, como vender dátiles frescos a cambio de dátiles secos en el árbol, o colocar plata en un recipiente para quienes lo necesitan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6716}
 
-## Necesidad como base
+## La necesidad como base
 
-Las escuelas difieren en si la necesidad es una base en sí misma, aparte del texto. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6708}
+Las escuelas difieren en si la necesidad es un criterio en sí misma, independientemente del texto. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6707} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6708}
