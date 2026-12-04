@@ -2,25 +2,25 @@
 id: event/sariyya-of-alqama-to-jeddah
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/event/sariyya-of-alqama-to-jeddah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/sariyya-of-alqama-to-jeddah.md}
 ---
 
 ## Resumen
-Una incursión que el Profeta envió en Rabi' al-Akhir del año 9 H, bajo el liderazgo de [[person/alqama-ibn-mujazziz|Alqama ibn Mujazziz al-Mudliji]] con trescientos combatientes, contra hombres de Abisinia que se habían reunido cerca de las costas de Yeda para llevar a cabo actos de piratería contra la gente de La Meca. {cite:mubarakpuri-raheeq p.426}
+Una compañía enviada por el Profeta en Rabi' al-Thani en el año 9 H bajo el liderazgo de [[person/alqama-ibn-mujazziz|Alqama bin Mujazzaz Al-Mudlaji]] Trescientos combatientes procedentes de Abisinia se reunieron cerca de las costas de Jeddah para llevar a cabo actos de piratería contra el pueblo de La Meca. {cite:mubarakpuri-raheeq ص426}.
 
-## La incursión
-Alqama cruzó el mar hasta llegar a una isla donde los piratas estaban atrincherados. Al enterarse de la llegada de los musulmanes, huyeron, y la misión terminó sin combate. {cite:mubarakpuri-raheeq p.426}
+## La noticia del secreto
+Se adentró en el mar hasta llegar a una isla donde los piratas estaban fortificados. Cuando supieron que los musulmanes se acercaban, huyeron y la misión terminó sin combate {cite:mubarakpuri-raheeq ص426}.
 
 ## Para los visitantes jóvenes
-Un numeroso destacamento de trescientos hombres partió para proteger la costa del Mar Rojo de los piratas que atacaban las caravanas de La Meca. Los piratas huyeron al enterarse de su llegada.
+Un gran destacamento de trescientos hombres partió para proteger la costa del Mar Rojo de piratas que atacaban las caravanas de La Meca, pero los piratas huyeron al enterarse de su llegada.
 
-## El relato de Ibn Hisham
-Ibn Hisham da otra razón para el envío. Cuando Waqqas ibn Mujazziz al-Mudliji fue asesinado el día de [[event/expedition-of-dhu-qarad|Dhu Qarad]], [[person/alqama-ibn-mujazziz|Alqama ibn Mujazziz]] pidió al Profeta que lo enviara en persecución del pueblo, para que pudiera vengarlo entre ellos. {cite:ibn-hisham-saqqa 4/289} Relata, según la autoridad de Abd al-Aziz ibn Muhammad, de Muhammad ibn Amr ibn Alqama, de Umar ibn al-Hakam ibn Thawban, de [[person/abu-said-al-khudri|Abu Sa'id al-Khudri]], que estaba en el ejército, que cuando Alqama llegó al final de su incursión, o estaba en parte del camino, dio permiso a un grupo del ejército y nombró sobre ellos a [[person/abdullah-ibn-hudhafa-al-sahmi|Abdullah ibn Hudhafa al-Sahmi]], que tenía un carácter juguetón. {cite:ibn-hisham-saqqa 4/289}
+## La narración de Ibn Hisham
+Ibn Hisham narra otra razón de la resurrección: cuando Waqqas ibn Mujazz al-Mudlaji fue asesinado en [[event/expedition-of-dhu-qarad|El mono]] Pregunta [[person/alqama-ibn-mujazziz|Alqama bin Mujazez]] El Profeta para enviarlo entre el pueblo a realizar Su venganza contra ellos. {cite:ibn-hisham-saqqa 4/289} Se menciona a partir de Abdul Aziz bin Muhammad, de Muhammad bin Amr bin Alqamah, de Umar bin Al-Hakam bin Thawban, [[person/abu-said-al-khudri|Abu Saeed Al-Khudri]], y estaba en el ejército: cuando Alqama llegaba al frente de sus invasores o estaba en algún camino, autorizaba a formar un grupo del ejército y los nombraba [[person/abdullah-ibn-hudhafa-al-sahmi|Abdullah bin Hudhafa Al-Sahmi]] Tenía humor. {cite:ibn-hisham-saqqa 4/289}
 
-## El chiste de Ibn Hudhafa
-Ibn Hudhafa encendió un fuego y les dijo a los hombres: "¿Acaso no me escuchan y obedecen?". Dijeron: "Sí". Él dijo: "Entonces, por mi derecho y mi autoridad, les ordeno que salten a este fuego". Algunos de ellos comenzaron a ceñirse, es decir, a ajustarse las vestiduras a la cintura, hasta que él pensó que estaban a punto de saltar. Entonces dijo: "Siéntense; solo estaba bromeando". {cite:ibn-hisham-saqqa 4/289} Cuando regresaron, esto se le mencionó al Profeta, y él dijo: "Quien de entre ellos les ordene desobedecer, no le obedezcan". {cite:ibn-hisham-saqqa 4/289} Ibn Hisham relata, según la autoridad de Muhammad ibn Talha, que Alqama regresó con sus compañeros y no encontró ninguna conspiración. {cite:ibn-hisham-saqqa 4/289}
+## La broma de Ibn Hudhafah
+Ibn Hudhafah encendió un fuego y dijo al pueblo: ¿No tengo que escucharos y obedeceros? Ellos dijeron: Sí; él dijo: Estoy decidido a obedeceros por mi derecho y obediencia a menos que saltéis a este fuego. Algunos se pusieron de pie, ajustándose las ropas alrededor de la cintura, hasta que pensaron que saltaban allí, así que dijo: Siéntate, porque yo acababa de reírme contigo. {cite:ibn-hisham-saqqa 4/289} Lo mencionó al Profeta después de que llegaron, diciendo: Quien os ordene que cometáis desobediencia entre ellos, no le obedezis. {cite:ibn-hisham-saqqa 4/289} Ibn Hisham menciona a través de Muhammad ibn Talha que Alqama regresó con sus compañeros y no se encontró con ninguna conspiración. {cite:ibn-hisham-saqqa 4/289}
 
-## Marcas de la narración
-- Ibn Hisham no menciona Yeda ni Abisinia. La causa que aduce es la venganza por Waqqas, asesinado en Dhu Qarad (en el año 6 de la Hégira, según la versión popular). Esto no coincide con la fecha de Rabi' al-Akhir del año 9 de la Hégira, según al-Rahiq al-Makhtum, por lo que la fecha es objeto de controversia (needs_source). {cite:ibn-hisham-saqqa 4/289}
-- "Después de que vinieron" ("bada an qadimu") aparece en el texto; una copia dice "qadimna" ("vinimos"). {cite:ibn-hisham-saqqa 4/289}
+## Signos novelísticos
+- Ibn Hisham no menciona Jeddah ni Abisinia; la razón para él es la venganza de Waqsā por el hombre asesinado en Dhi Qard (en el conocido año 6 H), que no coincide con la fecha de Rabi' al-Thani en 9 H, tomada de néctar sellado, ya que la fecha es disputada (needs_source). {cite:ibn-hisham-saqqa 4/289}
+- "Después de que presentaron" y en la versión "We Presented." {cite:ibn-hisham-saqqa 4/289}

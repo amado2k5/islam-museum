@@ -2,11 +2,11 @@
 id: event/muhammad-ibn-ubaydallah-writes-to-al-hadi-about-the-disorder-294
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma:27b, run locally with Ollama), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: 'translategemma:27b', run: local-mt-es-2026-11-18, source: content/en/event/muhammad-ibn-ubaydallah-writes-to-al-hadi-about-the-disorder-294.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/muhammad-ibn-ubaydallah-writes-to-al-hadi-about-the-disorder-294.md}
 ---
 ## Visión general
-Muhammad ibn Ubaydallah le escribió a al-Hadi sobre el desorden en Najran y le instó a que saliera y lo solucionara; el libro indica el propósito de la carta, no su texto.
+Muhammad ibn Ubaydallah escribió a al-Hadi sobre el desorden en Najran y le instó a salir y arreglarlo; el libro indica el propósito de la carta, no su texto.
 
 ## Detalle
-Muhammad ibn Ubaydallah le escribió a al-Hadi para informarle del desorden que había surgido e instarle a que saliera al país para solucionarlo y para corregir a su gente. El libro indica el propósito de la carta, no su redacción. El narrador informa entonces que Ali ibn Muhammad compuso versos instando a al-Hadi a que saliera a Najran. El encabezado que aparece sobre el informe dice «el desorden y la corrupción», y se incluye dentro del año 294 que figura en la página 330. El relato es del narrador; el museo no adopta ninguno de sus juicios.
+Muhammad ibn Ubaydallah escribió a al-Hadi para informarle del desorden que había estallado y para instarle a salir al campo para corregirlo y poner en orden a su pueblo. El libro indica el propósito de la carta, no su redacción. El narrador informa entonces que Ali ibn Muhammad compuso versos instando a al-Hadi a ir a Najran. El encabezado superior al informe dice «el desorden y la corrupción», y se encuentra dentro del año 294 indicado en la p. 330. El relato es del narrador; el museo no adopta ninguno de sus juicios.

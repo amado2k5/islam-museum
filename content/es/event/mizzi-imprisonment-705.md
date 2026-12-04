@@ -2,11 +2,11 @@
 id: event/mizzi-imprisonment-705
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/mizzi-imprisonment-705.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/mizzi-imprisonment-705.md}
 ---
 ## Resumen
-En 705/1305, al-Mizzi se vio afectado a causa de Ibn Taymiyya: comenzó a leer el *Khalq Af'al al-Ibad* de al-Bujari, que contiene un capítulo refutando a los jahmiyyas; algunos consideraron que se refería a ellos mismos, y el qadi shafi'i de la época ordenó su encarcelamiento {cite:durar-kamina-jil-1993 4/458}.
+En 705/1305 al-Mizzi sufrió daños a causa de Ibn Taymiyya: comenzó a leer el Khalq Af'al al-Ibad de al-Bukhari, que contiene un capítulo que refuta la Jahmiyya; algunos se consideraban serios con ello y el qadi shafi'í de la época ordenó encarcelarlo {cite:durar-kamina-jil-1993 4/458}.
 
-## Lo que ocurrió
-Ibn Taymiyya intervino y lo liberó; luego, el vicegobernador al-Afram ordenó su nuevo encarcelamiento y, posteriormente, su liberación, además de ordenar que se proclamara que quienquiera que discutiera cuestiones de doctrina sería castigado con la muerte {cite:durar-kamina-jil-1993 4/458}. Al-Dhahabi relata que fue encarcelado por leer una parte del libro *Af'al al-Ibad*, que había sido incautado por algunos de sus oponentes académicos, y que lo soportó con paciencia {cite:tarikh-islam-dhahabi p. 490-491}. Al-Mizzi, de escuela legal shafi'i, había adoptado con entusiasmo las nuevas ideas y la doctrina de Ibn Taymiyya, lo que le acarreó una breve estancia en prisión {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
+## ¿Qué pasó?
+Ibn Taymiyya fue y lo liberó; el diputado al-Afram lo volvió a encarcelar y luego lo liberó, y ordenó proclamar que quien discuta el credo sea asesinado {cite:durar-kamina-jil-1993 4/458}. Al-Dhahabi relata que fue encarcelado por leer parte del libro Af'al al-Ibad que se apoderaron de eruditos rivales, y lo soportó pacientemente {cite:tarikh-islam-dhahabi p. 490-491}. Shafi'i por preferencia legal, al-Mizzi había defendido de todo corazón las nuevas ideas y credo de Ibn Taymiyya, lo que le llevó a encarcelar durante un breve periodo {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
