@@ -2,8 +2,25 @@
 id: place/bayt-yathi-yemen
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/place/bayt-yathi-yemen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/place/bayt-yathi-yemen.md}
 ---
-## identifikasi
-Rumah Yathi'a adalah sebuah kota yang ditinggalkan al-Hadi dari [[place/athafit|Athafat]] pada pagi hari, dengan maksud untuk dikunjungi pada Jumada al-Ula 286 H. Para pemimpinnya telah menulis surat kepadanya dan menyatakan kasih sayang mereka kepadanya, dan kota itu berada di bawah kendali [[person/al-daam-ibn-ibrahim|al-Da'am]]. Ketika al-Hadi mendekat, penduduknya keluar menyambutnya, dan dia masuk dan mereka berjanji setia kepadanya {cite:sira-hadi-ila-al-haqq p.125}. Dari sana, dia berangkat pada hari Jumat dan sampai di Athafat pada hari yang sama {cite:sira-hadi-ila-al-haqq p.126}. Judul dalam teks adalah "Perjalanan al-Hadi Menuju Kebenaran ke Rumah Yathi'a" {cite:sira-hadi-ila-al-haqq p.125}; nama tersebut muncul dalam teks dengan titik yang berbeda, dan bentuk judulnya telah diadopsi. Editor di sini tidak memberikan catatan kaki tentang lokasinya, sehingga tidak ada tempat atau koordinat yang disebutkan. Lihat [[event/al-hadi-and-the-people-of-al-asum-at-bayt-yathi-286]].
+
+## Kesimpulan
+Bayt Yathi' adalah sebuah kota di Yaman yang rakyatnya telah menulis surat kepada Al-Hadi dan menunjukkan kasih sayang mereka kepadanya. Kota itu berada di tangan para pendukung; Al-Hadi meninggalkan Ithafit pada hari Sabtu di Jumada al-Awwal tahun 286 H, menginginkannya. Ketika ia mendekat, rakyatnya keluar kepadanya, dan mereka masuk dengan janji setia kepadanya.
+
+## Lokasi dan latar
+Berita ini ada dalam biografi al-Hadi selama penaklukan pertamanya di Yaman; sebuah kota yang penduduk kotanya menulis surat kepada al-Hadi, menunjukkan kasih sayang mereka. Ia masuk ke kota itu dalam perjalanannya setelah Athafit, dan mengirim surat kepada al-Asam, yang para pria dan tetuanya datang kepadanya dan berkhotbah kepada mereka.
+
+## Dalam teks-teks
+Biografi itu mengatakan: "Ia pergi sampai tinggal di Athafat dan menginap di sana, lalu suatu hari ia pergi ke rumah Yathi'." {cite:sira-hadi-ila-al-haqq p. 125}.
+Ia menyebutkan korespondensi tersebut: "Mereka adalah penulisnya dan menunjukkan cintanya, dan negara berada di tangan para pendukung." {cite:sira-hadi-ila-al-haqq p. 125}.
+Ia menggambarkan pintu masuknya: "Orang-orang keluar kepadanya, dan ia masuk ke kota saat mereka masih ibunya dan temannya." {cite:sira-hadi-ila-al-haqq p. 125}.
+
+## Catatan untuk Penyidik
+- Sumber yang diterbitkan: The Biography of the Guide to Truth, cetak halaman 125.
+- Kutipan dalam paket fakta dipotong dari kalimatnya dalam survei; hanya segmen yang terhubung yang digunakan.
+- Dalam kutipan ketiga, tanda margin "(2") sebelum "negara" dalam survei dihilangkan.
+- "Mereka lewat" kemungkinan adalah bacaan dari "mereka lewat"/"pave"; dihafal seperti dalam survei.
+- Tidak ada koordinat dalam teks; catatan sudah cukup dengan sebutan umum Yaman.
