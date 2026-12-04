@@ -2,17 +2,18 @@
 id: person/abu-umayya-ibn-al-mughira
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-umayya-ibn-al-mughira.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-umayya-ibn-al-mughira.md}
 ---
-## Visión general
-Abu Umayya ibn al-Mughira de los [[group/banu-makhzum|Banu Makhzum]]. Fue el hombre cuya opinión resolvió la disputa de Quraysh sobre la colocación de la Piedra Negra en la [[event/rebuilding-of-the-kaaba|reconstrucción de la Kaaba]]: que deberían hacer del árbitro la primera persona que entrara en ellos por la puerta de la mezquita. {cite:mubarakpuri-raheeq p.62} {cite:ibn-hisham-sira 1/192-197}
 
-## Su opinión en el arbitraje
-Cuando el edificio llegó al lugar de la Piedra Negra, las tribus difirieron sobre quién debía tener el honor de colocarlo, y la disputa duró cuatro o cinco noches hasta casi convertirse en guerra dentro del territorio sagrado. {cite:mubarakpuri-raheeq p.62} {cite:ibn-hisham-sira 1/192-197} Abu Umayya ibn al-Mughira al-Makhzumi propuso que fueran árbitros en lo que disputaran a quien primero entrara en ellos por la puerta de la mezquita. Lo aceptaron, y quien entró fue [[person/muhammad|Mahoma]]. Gritaron que él era el digno de confianza, y aceptaron su juicio. {cite:mubarakpuri-raheeq p.62} {cite:ibn-hisham-sira 1/192-197} {cite:fiqh-al-sira-al-ghazali p.62-63}
+## Resumen
+Abu Umayyah ibn al-Mughira de [[group/banu-makhzum|Bani Makhzoom]]; autor de la opinión que resolvió la disputa de Quraysh colocando la Piedra Negra en [[event/rebuilding-of-the-kaaba|Construcción de la Kaaba]] Juzgar al primero que entró en ellas desde la puerta de la mezquita {cite:mubarakpuri-raheeq p.62} {cite:ibn-hisham-sira 1/192-197}.
 
-## Lo que no está registrado aquí
-Al-Rahiq al-Makhtum no revela su linaje completo en este momento, ni que fuera padre de um Salama, la esposa del Profeta, ni su título "Zad al-Rakib". La ficha del libro "Nisa' hawl al-Rasul" hace referencia a esto (p. 93), pero ese texto aún no ha sido leído, así que se completará a partir de ahí.
+## Su opinión sobre el caso de arbitraje
+Cuando el edificio llegó al lugar de la Piedra Negra, las tribus discreparon sobre quién sería honrado con su ubicación, y el conflicto duró cuatro o cinco noches hasta que casi se convirtió en una guerra en la tierra sagrada {cite:mubarakpuri-raheeq p.62} {cite:ibn-hisham-sira 1/192-197}. Abu Umayyah ibn al-Mughira al-Makhzumi les ofreció juzgar la disputa entre ellos, la primera persona que entró por la puerta de la mezquita y la aceptó, y el insider [[person/muhammad|Mohammed]] Así que corearon que él era el digno de confianza y lo aceptaron {cite:mubarakpuri-raheeq p.62} {cite:ibn-hisham-sira 1/192-197} {cite:fiqh-al-sira-al-ghazali p.62-63}.
+
+## Lo que no se menciona aquí
+El néctar sellado no menciona aquí su linaje completo, ni menciona que fue el padre de um Salamah, el esposo del Profeta, ni su título de 'Zad al-Rakeeb'; la tarjeta de verificación del libro 'Mujeres sobre el Profeta' lo indica (p. 93), y él aún no ha leído el texto, así que continúa desde ahí.
 
 ## Para los visitantes jóvenes
-Cuando la gente de La Meca casi se peleó por quién colocaría la Piedra Negra, Abu Umayya sugirió que hicieran árbitro a quien entrara primero en la mezquita. Mahoma entró, y todos aceptaron su juicio.
+Cuando la gente de La Meca estaba a punto de pelear por quién colocaría la Piedra Negra, Abu Umayyah sugirió que gobernaran primero para entrar en la mezquita. Mahoma entró, y todos aceptaron su gobierno.

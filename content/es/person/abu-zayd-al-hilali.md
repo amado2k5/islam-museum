@@ -2,12 +2,12 @@
 id: person/abu-zayd-al-hilali
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-zayd-al-hilali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-zayd-al-hilali.md}
 ---
 
 ## Resumen
-Abu Zayd es el héroe legendario de los romances Banu Hilal, el ciclo de epopeyas tribales árabes sobre la migración de las tribus Hilal al Magrib. En los romances es hijo de Rizq, gobernante de Bilad al-Sarw, y de Khadra', hija del sharif de La Meca. No es conocido como figura histórica.
+Abu Zayd es un héroe legendario en la biografía de Banu Hilal, que es el ciclo de epopeyas tribales árabes sobre la migración de las tribus Hilal al Magreb. En la biografía, es Ibn Rizq, el gobernante de la tierra de Sar, y Khadra bint Sharif de La Meca. No es conocido históricamente.
 
 ## Relato de la Enciclopedia del Islam
-La Enciclopedia del Islam (2ª ed.) describe a Abu Zayd como de piel negra y afirma que su nombre original era Barakat. Tras varias aventuras en Arabia, fue con su pueblo al Magreb, donde la otra figura principal de los romances, Diyab (o Dhi'ab), lo asesinó traicioneramente. Abu Zayd fue vengado entonces con el asesinato de Diyab. El artículo señala que aún no se ha encontrado evidencia documental que demuestre que Abu Zayd fuera una figura histórica, y remite a los lectores al artículo sobre los Banu Hilal para obtener detalles y bibliografía. {cite:encyclopaedia-of-islam-2 vol. 1 p. 186}
+La Enciclopedia Islámica (Segunda Edición) describe a Abu Zayd como de piel oscura y afirma que su nombre original era Barakat. Tras múltiples aventuras en la Península Arábiga, fue con su pueblo a Marruecos, donde fue asesinado traicioneramente por el otro personaje principal de las biografías, Diab (o Diab), y luego lo vengó matando a Diab. El artículo afirma que aún no se ha encontrado evidencia documental que demuestre que Abu Zayd sea una figura histórica, y hace referencia al artículo de Bani Hilal para detalles y referencias. {cite:encyclopaedia-of-islam-2 vol. 1 p. 186}
