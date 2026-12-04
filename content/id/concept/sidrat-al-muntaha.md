@@ -2,9 +2,32 @@
 id: concept/sidrat-al-muntaha
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/concept/sidrat-al-muntaha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/concept/sidrat-al-muntaha.md}
 ---
-
 ## Dalam konteks yang tak terlihat
-Titik terakhir di mana pengetahuan tentang malaikat berakhir; pada saat itu, Gabriel berhenti dari Mi'raj dan di sampingnya terdapat Taman Perlindungan— [[passage/quran-53-14|di Pohon Lote dari Batas Tertinggi]].
+Titik terakhir di mana pengetahuan tentang malaikat berakhir; kemudian Gabriel menghentikan Mi'raj dan di sampingnya ada Taman Perlindungan ([[passage/quran-53-14|Di Pohon Lote dari Batas Paling Jauh]]).
+
+## Deskripsi dalam Hadis
+Al-Qurtubi menceritakan dalam tafsirnya dari al-Tirmidhi, dengan rantai dari putri Abu Bakr, bahwa Nabi menyebutkan Pohon Lote dari Wates Tertinggi, dan ia berkata bahwa seorang penunggang dapat berjalan di bawah naungan cabangnya selama seratus tahun atau menaungi seratus penunggang di bawah naungannya, dan pohon itu ditutupi lapisan emas, seolah-olah buahnya langka. Al-Tirmidhi berkata hadis itu baik. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6522-6523} Al-Qurtubi juga menyebutkan kata-kata Muslim dari Anas: Daunnya seperti telinga gajah dan buahnya seperti panci, dan ketika ditutupi oleh perintah Allah, apa yang tertutup olehnya, ia berubah, sehingga tidak ada satu pun di antara ciptaan Allah yang dapat menggambarkan keindahannya. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6522-6523} Juga disebutkan bahwa asal-usulnya berasal dari langit keenam dan yang tertinggi di langit ketujuh. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6522-6523}
+
+## Mengapa disebut Sidrat al-Muntaha
+Al-Qurtubi menyebutkan bahwa para ulama berbeda pendapat mengenai alasan penamaan tersebut menurut sembilan pendapat: apa yang berakhir di sana, dari apa yang turun dari atas dan naik dari bawahnya, yang dilaporkan dari Ibn Mas'ud; akhir pengetahuan para nabi tentang hal itu dan ketidakhadiran mereka dari apa yang ada di luar, yang merupakan pandangan Ibn Abbas; penyelesaian perbuatan dan pengambilalihan mereka darinya, yang merupakan pandangan Al-Dahhak; akhir malaikat dan nabi serta kedudukan mereka di hadapan mereka, yang merupakan pandangan Ka'b; akhir dari jiwa para martir kepadanya, yang merupakan pandangan Al-Rabi' ibn Anas; akhir jiwa orang beriman, yang merupakan pandangan Qatadah; akhir setiap orang yang mengikuti Sunnah dan metodologi Muhammad, yang juga merupakan pandangan Ali dan Al-Rabi' ibn Anas; bahwa itu adalah pohon di kepala para pemegang Takhta yang menjadi akhir pengetahuan tentang penciptaan, yang juga merupakan pendapat Ka'b; dan bahwa siapa pun yang diangkat ke sana telah mencapai akhir kehormatan. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6522-6523}
+
+Al-Qurtubi mengomentari pernyataan Ka'b bahwa, Tuhan yang paling tahu, ia ingin ketinggian dan cabang-cabang tertinggi Ka'b melampaui kepala para pemegang takhta. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6522-6523}
+
+## Hadis Abu Huraira
+Al-Qurtubi menceritakan dari Al-Tha'labi dari Abu Huraira bahwa ketika ia membawa Nabi dalam perjalanan, ia sampai di Pohon Lote dari Perbatasan Tertinggi, di mana ia diberitahu: Inilah Pohon Lote dari Perbatasan Tertinggi, tempat semua yang telah melewati tradisi Anda berakhir, dan dari sumbernya muncul sungai air yang tidak bergendang, sungai susu, anggur, dan madu yang telah dimurnikan. Pengembara yang cepat bepergian di bawah teduhnya selama seratus tahun tanpa menyeberanginya, dan sehelai daun dari pohon itu menutupi seluruh bangsa. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6522-6523}
+
+## Surga Suaka
+Al-Qurtubi kemudian menyebutkan bahwa Surga perlindungan berada di Pohon Lote di Batas Tertinggi ([[passage/quran-53-15|Bintang 15]]), dan ia juga mengutip sebuah bacaan yang dikaitkan dengan Ali, Abu Huraira, Anas, Abdullah ibn al-Zubayr, dan Mujahid, serta beberapa pendapat tentang maknanya: menurut Al-Hasan, ini adalah tempat yang diarahkan oleh orang-orang saleh; dan dari Ibn Abbas, itu adalah surga tempat jiwa para syuhada pergi, dan berada di sebelah kanan Takhta. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6522-6523}
+
+## Sharh al-Aini
+Badr al-Din al-'Ayni menjelaskan dalam 'Umdat al-Qari' hadits 'Kemudian ia diangkat ke Pohon Lote dari Wates Tertinggi,' dengan mengatakan bahwa 'al-no' berarti membawa sesuatu lebih dekat. Ia menyebutkan bahwa narator yang berbeda berada dalam hubungan verbal; sebagian besar memiliki preposisi 'l' dan 'al-kushmihini' sebagai 'lam'. {cite:umdat-qari-ilmiyya-2001-v1 PDF p. 38} Ia mengatakan bahwa tempat itu disebut Sidrat al-Muntaha karena pengetahuan tentang malaikat berakhir di sana, dan tidak ada yang melampauinya kecuali Rasulullah. {cite:umdat-qari-ilmiyya-2001-v1 PDF p. 38}
+
+Ia bertanya mengapa Sidra dipilih dibandingkan yang lain, dan ia menjawab bahwa Sidra memiliki tiga kualitas: bayangan memanjang, makanan lezat, dan aroma yang menyenangkan. {cite:umdat-qari-ilmiyya-2001-v1 PDF p. 38} Dilaporkan dari Al-Khattabi bahwa kata 'qallal' adalah bentuk jamak dari 'qala,' yang berarti 'jarar,' yang berarti buahnya saat dewasa mirip dengannya, dan bahwa kata 'Hajar' yang disebutkan merujuk pada sebuah kota dekat Madinah, bukan 'Hajar al-Bahrain.' {cite:umdat-qari-ilmiyya-2001-v1 PDF p. 38}
+
+## Empat Sungai
+Di titik asalnya, terdapat empat sungai: dua sungai Batnan dan dua sungai yang terlihat. {cite:umdat-qari-ilmiyya-2001-v1 PDF p. 38} Al-Ayni melaporkan dari Muqatil bahwa bagian dalam adalah Salsabil dan Al-Kawthar, dan yang dalam lebih unggul dari yang tampak karena berada di tempat kekal, sedangkan yang tampak berada di tempat pemusnahan, dan yang tampak adalah Sungai Nil dan Efrat. {cite:umdat-qari-ilmiyya-2001-v1 PDF p. 38} Ketika ditanya tentang hadits Muslim yang menjadikan Nil, Efrat, Sihan, dan Yahan bagian dari Surga, ia percaya bahwa pohon lote mungkin ditanam di Surga dan sungai-sungai muncul dari sumbernya, sehingga pohon ini secara otentik dianggap sebagai bagian dari Surga. {cite:umdat-qari-ilmiyya-2001-v1 PDF p. 38} Diceritakan dari Al-Taybi bahwa Sungai Nil dan Efrat muncul dari asalnya, lalu mengalir ke mana pun Allah menghendaki, kemudian keluar ke bumi, dan hal ini tidak dicegah oleh hukum atau akal. {cite:umdat-qari-ilmiyya-2001-v1 PDF p. 38} Dilaporkan oleh hakim bahwa ini menunjukkan bahwa Pohon Lote berasal dari bumi, sementara Al-Ayni menjawab bahwa tidak harus sungai-sungai itu berasal dari sumbernya dan asalnya dari bumi. {cite:umdat-qari-ilmiyya-2001-v1 PDF p. 38}
+
+Halaman ini menyajikan komentar para komentator dan komentator sebagaimana mereka muncul, serta narasi yang dikaitkan Al-Qurtubi dengan narator dan ulama mereka atas tafsirannya, dan museum tidak menghakimi mereka.

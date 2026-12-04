@@ -1,0 +1,18 @@
+---
+id: work/zad-al-maad
+lang: id
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/work/zad-al-maad.md}
+---
+## Ringkasan
+Penerbit menyajikan buku ini sebagai ensiklopedia unik berjudul "Penyediaan Kebangkitan dari Panduan Ibadah Terbaik." {cite:zad-al-maad-risala-2009 ص5} Dia bilang itu [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jawziyyah]] Judulnya terinspirasi dari kata-kata Nabi. {cite:zad-al-maad-risala-2009 ص5} Ia mengatakan isi tersebut sesuai dengan judulnya, dan penulis menjelaskan ciri-ciri dari bimbingan nubuat serta ilustrasi dari bimbingan Muhammad. {cite:zad-al-maad-risala-2009 ص5} Ia juga bertujuan membuat orang memahami bahwa perjalanan panjang menuju akhirat hanya terputus dengan peningkatan kesalehan, dan kesalehan hanya dicapai melalui kepatuhan penuh. {cite:zad-al-maad-risala-2009 ص5}
+
+## Edisi Arnaout
+Ia mengatakan bahwa buku ini pertama kali dicetak dengan verifikasi Shu'ayb al-Arna'ut dan Abd al-Qadir al-Arna'ut. {cite:zad-al-maad-risala-2009 ص5} Perlu disebutkan bahwa verifikasi didasarkan pada manuskrip, dengan autentikasi hadits, studi rantai transmisi, penilaian mereka, dan komentar atas hal-hal langka dan yang tidak sepakat. {cite:zad-al-maad-risala-2009 ص5-6} Ia mengatakan edisi pertama diterbitkan dalam enam volume, volume keenam merupakan indeks seluruh buku. {cite:zad-al-maad-risala-2009 ص6}
+
+## Edisi ini
+Ia mengatakan edisi baru ini terdiri dari satu volume, bukan enam, untuk memudahkan ukuran dan harga. {cite:zad-al-maad-risala-2009 ص6} Perlu dicatat bahwa buku ini menyajikan manfaat ilmiah dengan judul dan paragraf, mendokumentasikan referensi dalam tanda kurung, dan menilai hadits secara singkat. {cite:zad-al-maad-risala-2009 ص6} Ia menambahkan bahwa buku tersebut merujuk pada buku-buku yang dicetak di institusi tersebut seperti Musnad Ahmad, Sahih Ibn Hibban, dan biografi Ibn Hisham. {cite:zad-al-maad-risala-2009 ص6} Ia mengatakan bahwa edisi tersebut mengadopsi teks edisi yang diedit oleh Al-Arna'ut dan diterbitkan bersama terjemahan dari penulisnya. {cite:zad-al-maad-risala-2009 ص6}
+
+## Penulis
+Disebutkan bahwa Ibn Qayyim al-Jawziyyah adalah Shams al-Din Abu Abdullah Muhammad ibn Abi Bakr al-Zar'i al-Dimashqi al-Hanbali, dan bahwa al-Jawziyyah adalah sebuah sekolah dekat Masjid Umayyah, yang didirikan oleh Abu al-Mahasin ibn al-Jawzi, dan ayahnya adalah penjaganya. {cite:zad-al-maad-risala-2009 ص7} Ia mengatakan bahwa ia lahir pada tahun 691 AH di sebuah rumah pengetahuan, dan menerima yurisprudensi serta prinsip-prinsipnya pada [[person/ibn-taymiyya|Ibn Taymiyyah]], dan ia juga membacakan Rawdah karya Ibn Qudamah dan Al-Muharrar. {cite:zad-al-maad-risala-2009 ص7} Disebutkan bahwa ia menemani Ibn Taymiyyah selama 16 tahun dan dipenjara bersamanya di Benteng Damaskus. {cite:zad-al-maad-risala-2009 ص7} Ia mengutip dari [[person/ibn-kathir|Ibn Kathir]] Bahwa tidak ada seorang pun di zaman kita yang diketahui menyembah lebih dari dia. {cite:zad-al-maad-risala-2009 ص7} Ia mengutip dari [[person/ibn-hajar-al-asqalani|Ibn Hajar al-Asqalani]] Ia memiliki pengetahuan dan pengetahuan tentang aliran pemikiran generasi awal. {cite:zad-al-maad-risala-2009 ص7} Disebutkan bahwa karya-karyanya mencapai lebih dari 60 buku, dan ia menulis "Zad al-Ma'ad" berdasarkan biografi tersebut. {cite:zad-al-maad-risala-2009 ص7} Ia mengatakan bahwa ia meninggal pada tahun 751 H, didoakan secara resmi di Masjid Agung Damaskus, dan dimakamkan di pemakaman Bab al-Saghir. {cite:zad-al-maad-risala-2009 ص8}
