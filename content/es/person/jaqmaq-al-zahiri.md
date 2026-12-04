@@ -2,8 +2,8 @@
 id: person/jaqmaq-al-zahiri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/jaqmaq-al-zahiri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/jaqmaq-al-zahiri.md}
 ---
 
 ## Visión general
@@ -20,4 +20,4 @@ Cayó enfermo a finales de Dhu al-Hijja 856 H, se depusó en Muharram en 857 H y
 La fecha de muerte (3 Safar 857 H) se deriva y se convierte al calendario gregoriano, y necesita una fuente adicional.
 
 ## En al-Daw' al-Lami de al-Sakhawi'
-[[person/al-sakhawi|Al-Sakhawi]] menciona a Jaqmaq al-Zahir Abu Sa'id al-Jarkasi al-Ala'i: se convirtió en sultán el miércoles 19 de Rabi' al-Awwal de 842. {cite:daw-lami-jil-1992 3/71} Abdicó en favor de su hijo al-Mansur Uthman el miércoles 20 de al-Muharram de 857, tras quince años menos de aproximadamente un mes. {cite:daw-lami-jil-1992 3/72} Restauró las mezquitas de al-Zahir y al-Hakim y construyó puentes y un muelle en Bulaq. {cite:daw-lami-jil-1992 3/72} Murió después de los ochenta años en vísperas del martes 3 de Safar de 857. {cite:daw-lami-jil-1992 3/74} Al-Sakhawi lo describe como justo, piadoso, humilde y generoso, señalando entre sus defectos un temperamento irascible. {cite:daw-lami-jil-1992 3/73} {cite:daw-lami-jil-1992 3/74}
+[[person/al-sakhawi|Al-Sakhawi]] da una entrada para Jaqmaq al-Zahir Abu Sa'id al-Jarkasi al-Ala'i: se convirtió en sultán el miércoles 19 de Rabi' al-Awwal 842. {cite:daw-lami-jil-1992 3/71} Abdicó en favor de su hijo al-Mansur Uthman el miércoles 20 de al-Muharram de 857, tras quince años menos de aproximadamente un mes. {cite:daw-lami-jil-1992 3/72} Restauró las mezquitas de al-Zahir y al-Hakim y construyó puentes y un muelle en Bulaq. {cite:daw-lami-jil-1992 3/72} Murió después de los ochenta años en vísperas del martes 3 de Safar de 857. {cite:daw-lami-jil-1992 3/74} Al-Sakhawi lo describe como justo, piadoso, humilde y generoso, señalando entre sus defectos un temperamento irascible. {cite:daw-lami-jil-1992 3/73} {cite:daw-lami-jil-1992 3/74}
