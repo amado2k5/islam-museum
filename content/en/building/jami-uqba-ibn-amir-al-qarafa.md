@@ -2,21 +2,19 @@
 id: building/jami-uqba-ibn-amir-al-qarafa
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-18), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-18)", model: "Devin", run: devin-building-18, source: "al-A'lam (Zirikli) biographical entry عقبة بن عامر; Wikidata candidate Q141341958" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-18), rewritten by verifier claude-sonnet-verifier-b18fix", model: "Devin", run: devin-building-18, source: "al-A'lam (al-Zirikli), vol. 4 p. 240, entry Uqba ibn Amir; vol. 1 p. 268, entry Ibn Abi Hajala" }
 ---
 
 ## Summary
-The mosque of Sayyidi Uqba ibn Amir at al-Qarafa in Cairo is named for the Companion Uqba ibn Amir al-Juhani, amir of Egypt in early Islam; al-A'lam records that in Cairo there is a mosque named after him beside his grave {cite:al-aalam s.v. عقبة بن عامر}. The dictionary gives no construction date or endowment.
+Al-A'lam's entry on the Companion [[person/uqba-ibn-amir-al-juhani|Uqba ibn Amir al-Juhani]] says that in [[place/cairo|Cairo]] there is a "mosque of Uqba ibn Amir" beside his grave {cite:al-aalam vol. 4 p. 240}.
 
-## The Companion and amir of Egypt
-Al-A'lam (Zirikli), in its entry on Uqba ibn Amir al-Juhani, records that he was a Companion and commander who "took part in the conquest of Egypt with Amr ibn al-As and governed Egypt in 44 AH" {cite:al-aalam s.v. عقبة بن عامر}. It adds that he died in Egypt, and that in Cairo there is a mosque named after him beside his grave {cite:al-aalam s.v. عقبة بن عامر}.
+## The man
+The entry describes him as an amir and Companion who was at Siffin with Mu'awiya and took part in the conquest of Egypt with Amr ibn al-As; he governed Egypt from 0044 AH, was dismissed in 0047 AH, then took charge of the sea campaigns and died in Egypt, in 0058 AH / 0678 CE {cite:al-aalam vol. 4 p. 240}.
 
-## The mosque at al-Qarafa
-The museum records the mosque of Sayyidi Uqba ibn Amir among the mosques of Cairo's al-Qarafa cemetery {cite:wikidata Q141341958}. The only attestation of the mosque's existence is the dictionary's line; its date and founder are unknown.
+## The mosque and the grave
+The entry says that in Cairo there is a "mosque of Uqba ibn Amir" beside his grave; it does not name the quarter, nor give a date of building or a description {cite:al-aalam vol. 4 p. 240}. In its entry on the scholar Shihab al-Din Ahmad ibn Abi Hajala al-Tilimsani, al-A'lam adds that his book "Jiwar al-akhyar fi dar al-qarar", on the merits of Uqba ibn Amir, was composed because he had buried one of his sons in Uqba's neighbourhood {cite:al-aalam vol. 1 p. 268}.
 
-## Curatorial notes
-- Sources read: the Uqba ibn Amir entry in Zirikli's al-A'lam; Wikidata item Q141341958.
-- Al-A'lam is a biographical dictionary and describes no building; every fact in the text concerns the Companion himself, and the bridge to the mosque is the single line "beside his grave".
-- The dictionary names no construction date or endowment; the mosque's history needs local sources or waqf documents.
+## A note on the record
+The museum's preliminary record names the mosque "Jami' Sayyidi Uqba ibn Amir, al-Qarafa". Al-A'lam says only "in Cairo" and does not mention al-Qarafa, so this page does not attribute that detail to the source.

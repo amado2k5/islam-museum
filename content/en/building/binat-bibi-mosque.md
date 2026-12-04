@@ -2,21 +2,19 @@
 id: building/binat-bibi-mosque
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-18), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-18)", model: "Devin", run: devin-building-18, source: "TEI-Épigraphie Islamicum fiche 23586; Wikidata candidate Q2667428" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-18), rewritten by verifier claude-sonnet-verifier-b18fix", model: "Devin", run: devin-building-18, source: "Thesaurus d'Epigraphie Islamique, fiche 23586" }
 ---
 
 ## Summary
-The Binat Bibi Mosque in the eastern quarter of Narinda, Dhaka, is the city's oldest surviving mosque {cite:wikidata Q2667428}. Its door carries a construction inscription dated 861 AH / 1456-1457 CE in Arabic and Persian — the epigraphic attestation of its building {cite:tei-epigraphie 23586}.
+Above the central entrance door of the Binat Bibi Mosque, in the eastern quarter of Narinda in [[place/dhaka|Dhaka]], is a stone plaque with a construction text in Arabic and Persian, which the fiche dates to 0861 AH / 1456-1457 CE {cite:tei-epigraphie 23586}.
 
-## The door inscription
-A construction inscription is carved in stone on the mosque's door, in six lines, the last — containing the date — set vertically in the right border {cite:tei-epigraphie 23586}. It is dated 861 AH / 1456-1457 CE; the bilingual (Arabic-Persian) inscription reflects the Bengal sultanate period.
+## The plaque
+The plaque measures one foot by eight inches, is of stone, in nasta'liq, in six lines, the last of which carries the date and is set vertically in the right border; the lettering is careless, with few dots, and the inscription was in situ around 2016 {cite:tei-epigraphie 23586}. The text is taken from Abdul Karim, 1992 {cite:tei-epigraphie 23586}.
 
-## Oldest surviving mosque
-The museum's summary records the mosque as Dhaka's oldest surviving mosque {cite:wikidata Q2667428}. The 861 AH inscription makes it among the earliest epigraphically documented Bengali mosques.
+## The text
+After the basmala, the declaration of God's oneness and the testimony of Muhammad's mission, there are Persian lines speaking of "the mosque of this poor one, night and morning", and naming "Musammat Bakht Binat, daughter of Marhamat", followed by a date written in numerals {cite:tei-epigraphie 23586}. The fiche notes that Abdul Karim reads "hayy falah" in the third line where Siddiq reads "hayya 'ala al-falah" {cite:tei-epigraphie 23586}.
 
-## Curatorial notes
-- Sources read: TEI fiche 23586; Wikidata item Q2667428.
-- The bilingual inscription (Arabic and Persian) is on the door; the date is in the last, vertical line.
-- The museum record's summary gives 1454 CE; the inscription gives 1456-1457 CE — a two-year difference needing verification.
+## Limits of the source
+The fiche does not say that the woman named was the builder, and gives no translation of the Persian lines, so the sense above is a general description of a printed text. The museum's preliminary record gives 1454 CE, whereas the fiche dates the inscription to 0861 AH / 1456-1457 CE; this page follows the fiche.

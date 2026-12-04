@@ -2,22 +2,19 @@
 id: building/castle-of-tarifa
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-18), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-18)", model: "Devin", run: devin-building-18, source: "TEI-Épigraphie Islamicum fiche 5398; Wikidata candidate Q5050417" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-18), rewritten by verifier claude-sonnet-verifier-b18fix", model: "Devin", run: devin-building-18, source: "Thesaurus d'Epigraphie Islamique, fiche 5398" }
 ---
 
 ## Summary
-The Castle of Tarifa (Castillo de Guzmán el Bueno) in al-Andalus, above the Strait of Gibraltar, bears a construction inscription dated 349 AH / 960-961 CE in marble in a relief frame above the western outer door, seen in situ in 2002 {cite:tei-epigraphie 5398}.
+Above the western outer door of the Castle of Guzmán el Bueno at [[place/tarifa|Tarifa]] is a marble slab with an Arabic construction text dated Safar 0349 AH / 0960-0961 CE that speaks of the building of "this tower" {cite:tei-epigraphie 5398}.
 
-## The door inscription
-An Arabic construction inscription is carved on marble in a relief frame of eleven lines, set into the wall above the castle's western outer door {cite:tei-epigraphie 5398}. It is dated 349 AH / 960-961 CE — a "texte de construction" in TEI's classification, seen in situ in 2002.
+## The slab
+The slab is a rectangular piece of marble, 0.55 m wide and 0.74 m high, broken across, set above the western outer door; it has eleven lines in a raised frame in floriated Kufic, in small, worn, hardly legible raised letters, and it was in place in 2002; the National Archaeological Museum in Madrid holds a cast of it, no. 00382 {cite:tei-epigraphie 5398}.
 
-## Dating the castle
-The 349 AH inscription matches the order to build the castle in the reign of Abd al-Rahman III; it is the primary epigraphic source for the fortress's construction {cite:tei-epigraphie 5398}. The inscription itself is the primary epigraphic source for the castle's building.
+## The text
+After the basmala, the praise of God and a blessing on Muhammad, the text says that "Abd Allah Abd al-Rahman, Commander of the Faithful" ordered the building of "this tower", which was completed with God's help in the month of Safar of the year "nine and forty and three hundred", at the hand of the vizier Abd al-Rahman ibn Ya'l, his client {cite:tei-epigraphie 5398}. Editors differ on some words: Souto's "with God's help" corresponds to "its building" in Martinez Nunez, and the reading "Ya'l" to a doubtful "Khayr" in Levi-Provencal {cite:tei-epigraphie 5398}.
 
-## Curatorial notes
-- Sources read: TEI fiche 5398; Wikidata item Q5050417.
-- The museum record's summary names "Abd al-Rahman II"; the TEI dossier says "Abd al-Rahman III" — the discrepancy needs verification.
-- The inscription is in situ above the western outer door; 349 AH (960-961 CE) matches the castle's construction order.
-- The date of restoration or re-inscription requires local sources.
+## Limits of the source
+The fiche does not say which Abd al-Rahman is meant, and it does not claim that the slab dates the whole castle, since the text concerns "this tower". The museum's preliminary record names Abd al-Rahman III; this page leaves the question open.

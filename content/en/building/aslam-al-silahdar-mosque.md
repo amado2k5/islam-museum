@@ -2,21 +2,19 @@
 id: building/aslam-al-silahdar-mosque
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-18), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-18)", model: "Devin", run: devin-building-18, source: "TEI-Épigraphie Islamicum fiches 2057, 2061, 21240; Wikidata candidate Q23975608" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-18), rewritten by verifier claude-sonnet-verifier-b18fix", model: "Devin", run: devin-building-18, source: "Thesaurus d'Epigraphie Islamique, fiches 2057, 2061, 21240" }
 ---
 
 ## Summary
-The Mosque of Aslam al-Silahdar east of Cairo is a Mamluk mosque built by the amir Aslam al-Baha'i al-Silahdar in 746 AH / 1345-1346 CE {cite:tei-epigraphie 2057} {cite:wikidata Q23975608}. It carries construction inscriptions on its south and west portals of the same date, plus a sovereign testimony now in Cairo's Museum of Arab Art {cite:tei-epigraphie 2057} {cite:tei-epigraphie 2061} {cite:tei-epigraphie 21240}.
+The mosque of the amir Aslam al-Silahdar, east of Cairo, has construction texts on its south and west portals, both dated 0746 AH / 1345-1346 CE; the first says that building began in Jumada I 0745 AH {cite:tei-epigraphie 2057}.
 
-## The two portal inscriptions
-A construction inscription dated 746 AH / 1345-1346 CE is carved on the portal of the mosque's south facade {cite:tei-epigraphie 2057}. A second construction inscription of the same date stands on the west portal's jambs {cite:tei-epigraphie 2061}. Both are "textes de construction" in TEI's classification.
+## The south portal
+A large marble plaque above the door in the south facade carries three lines in Mamluk naskh, in situ and well preserved; it says that "the servant in need of God, Aslam ibn Abd Allah al-Silahdar al-Malaki al-Salihi" ordered the building of "this blessed congregational mosque", that building began in Jumada I of the year seven hundred and forty-five and was finished in Rabi' I of the year seven hundred and forty-six {cite:tei-epigraphie 2057}.
 
-## The sovereign testimony
-A sovereign testimony of 746 AH originally in the mosque is now in the Cairo Museum of Arab Art; G. Wiet notes that the mosque "was founded in 746/1345" and that the amir Aslam was an official of Malik Salih Isma'il {cite:tei-epigraphie 21240}. TEI thus places the mosque in the late Mamluk period.
+## The west portal
+On the jambs of the west portal there is one line on each side in the same script; it opens with a Qur'anic verse on the building of mosques, then says that Aslam al-Silahdar ordered the building of this congregational mosque and that the work was completed in Rajab al-Fard of the year seven hundred and forty-six {cite:tei-epigraphie 2061}. The south portal therefore gives completion in Rabi' I and the west portal in Rajab of the same year; the fiches do not comment on the difference.
 
-## Curatorial notes
-- Sources read: TEI fiches 2057, 2061 and 21240; Wikidata item Q23975608.
-- Three TEI fiches date the mosque to 746 AH; the museum record's 1344 CE is a close approximation of 746 AH (1345-1346 CE).
-- The sovereign testimony is displaced to the Museum of Arab Art; the portal inscriptions remain in situ.
+## A slab in the Museum of Arab Art
+A limestone slab originally from the mosque, now in the Museum of Arab Art in Cairo, no. 02728, carries one line, of which only "al-Salihi, may God make his glory last" remains; the fiche quotes G. Wiet that the epithet "al-Salihi" refers to al-Malik al-Salih Isma'il, whose official the amir Aslam was, and that the mosque was founded in 0746 AH / 1345 CE {cite:tei-epigraphie 21240}.

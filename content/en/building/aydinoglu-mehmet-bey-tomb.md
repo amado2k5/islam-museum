@@ -2,21 +2,16 @@
 id: building/aydinoglu-mehmet-bey-tomb
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-18), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-18)", model: "Devin", run: devin-building-18, source: "TEI-Épigraphie Islamicum fiche 1170; Wikidata candidate Q131390834" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-18), rewritten by verifier claude-sonnet-verifier-b18fix", model: "Devin", run: devin-building-18, source: "Thesaurus d'Epigraphie Islamique, fiche 1170" }
 ---
 
 ## Summary
-A grave in the cemetery around the mausoleum of Mehmet Bey b. Aydin at Birgi, Anatolia, bears an Arabic tombstone inscription dated 783 AH / 1381-1382 CE {cite:tei-epigraphie 1170}. The inscription is classified as a "Date" — a date for an individual grave, not a construction text for the mausoleum itself {cite:tei-epigraphie 1170}.
+The mausoleum of Mehmet Bey ibn Aydin at Birgi in Turkey is surrounded by a cemetery, and in that cemetery a tombstone is inscribed with the year 0783 AH / 1381-1382 CE; the year dates the grave, not the building of the mausoleum {cite:tei-epigraphie 1170}.
 
-## The tombstone and inscription
-An Arabic inscription is carved on a stone tombstone in the cemetery around the mausoleum of Mehmet Bey b. Aydin at Birgi, in four lines on one face {cite:tei-epigraphie 1170}. TEI classifies it as a "Date" rather than a "construction text" {cite:tei-epigraphie 1170}. The tombstone documents an individual grave, not the mausoleum's construction.
+## What the source documents
+The fiche places the inscription in the "cemetery around the mausoleum of Mehmet Bey b. Aydin" at Birgi, describes it as on a gravestone, four lines on one face, in Arabic, and classes it as a "date", not a construction text {cite:tei-epigraphie 1170}. Its whole text is "the year three and eighty and seven hundred of the Hijra", after A. Aziz's report in the Turkish Ministry of Education journal of 1929; the fiche marks with a question mark whether the stone is still in place {cite:tei-epigraphie 1170}.
 
-## Date of the grave
-The inscription is dated 783 AH / 1381-1382 CE; the Aydinoglu Mehmet Bey of the beylik died around 792 AH / 1390 CE, so the 783 date falls within his lifetime {cite:tei-epigraphie 1170}. The inscription likely records a grave of a deceased person or an earlier burial, not the mausoleum's foundation.
-
-## Curatorial notes
-- Sources read: TEI fiche 1170; Wikidata item Q131390834.
-- The TEI fiche describes the site as "the mausoleum of Mehmet Bey b. Aydin" in a cemetery at Birgi; the 783 AH date pertains to an individual grave, not the mausoleum's construction.
-- The museum record gives no date for the mausoleum; its construction date requires local sources.
+## Limits of the source
+The inscription names no one and gives no date of building for the mausoleum itself, and it does not say whose grave carries the date {cite:tei-epigraphie 1170}.
