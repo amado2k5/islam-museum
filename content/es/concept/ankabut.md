@@ -2,18 +2,18 @@
 id: concept/ankabut
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/ankabut.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/ankabut.md}
 ---
 
-## Acciones y propiedades
-Su telaraña detiene el flujo de sangre cuando se deposita sobre heridas {cite:canon-ibn-sina-print-v1 p.617}
+## Verbos y propiedades
+Su malla detiene el flujo sanguíneo cuando se aplica en las heridas {cite:canon-ibn-sina-print-v1 p.617}
 
 ## Heridas y úlceras
-Cuando su telaraña se extiende sobre úlceras y heridas, evita que se hinchen {cite:canon-ibn-sina-print-v1 p.617}
+Cuando su malla se aplica sobre heridas y heridas, previene la hinchazón {cite:canon-ibn-sina-print-v1 p.617}
 
-## Órganos de la cabeza
-Cuando la araña blanca de telaraña gruesa se cocina en aceite de rosa y se coloca en la oreja, el dolor se calma {cite:canon-ibn-sina-print-v1 p.617}
+## Órganos de cabeza
+Cuando la araña blanca de telaraña gruesa se cocina en aceite de rosa y se introduce en la oreja, alivia el dolor {cite:canon-ibn-sina-print-v1 p.617}
 
 ## Fiebres
-Algunos decían que la telaraña, mezclada con ciertos ungüentos, extendida sobre un paño de lino y fijada en la frente o en las sienes, cura la fiebre terciana; otros afirmaban que la telaraña de la densa rama blanca, enredada en una piel y colgada del cuello o del brazo superior, cura la fiebre terciana; y Dioscórides decía que cura la fiebre cuartana. Estas son afirmaciones atribuidas que relata el libro {cite:canon-ibn-sina-print-v1 p.617}
+Algunos han dicho que la red, mezclada con algunas pomadas y afloja sobre un trozo de tela de lino y fijada en la frente o en las sienes, trata la fiebre triple; otros afirman que la malla blanca densa, atada a la piel y colgada en el cuello o en el brazo, trata la fiebre triple; Dioscórides dijo que trata la fiebre de la rareza. Estas son afirmaciones atribuidas al libro {cite:canon-ibn-sina-print-v1 p.617}

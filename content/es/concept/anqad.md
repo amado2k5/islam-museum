@@ -2,8 +2,8 @@
 id: concept/anqad
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/anqad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/anqad.md}
 ---
 ## Definición
 Anqad es el plural de naqd, los escombros de un edificio demolido; naqd denota la estructura demolida y la propia demolición. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3538}
