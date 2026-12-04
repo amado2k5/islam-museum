@@ -2,8 +2,8 @@
 id: person/mishari-al-kharraz
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mishari-al-kharraz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mishari-al-kharraz.md}
 ---
 ## Resumen
 Mishari Sulayman Al-Kharraz es un predicador kuwaití nacido en 1985. Trabaja como imán y khatib en el Ministerio de Awqaf y Asuntos Islámicos en Kuwait, es graduado de la Facultad de Sharia de la Universidad de Kuwait y preside la junta de la organización benéfica Mabarrat Al-Saada. {cite:wikipedia-mishari-al-kharraz-ar}
@@ -27,4 +27,4 @@ Las fuentes consultadas no informan de controversia doctrinal o legal en torno a
 
 ## Referencias
 - artículo de la Wikipedia en árabe sobre él (revisión 74681639); elemento Q6857360 de Wikidata; y su canal de YouTube (@mesharialkharaz).
-- Las fuentes están definidas en `data/source/`.
+- Las fuentes se definen en `data/source/`.

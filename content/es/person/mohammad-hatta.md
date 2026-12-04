@@ -2,8 +2,8 @@
 id: person/mohammad-hatta
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mohammad-hatta.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mohammad-hatta.md}
 ---
 ## Resumen
 Mohammad Hatta (1902–1980), conocido por los indonesios como Bung Hatta, fue un estadista y economista que, junto con Sukarno, proclamó la independencia de Indonesia el 17 de agosto de 1945 y ejerció como primer vicepresidente de la república (1945–1956) y tercer primer ministro (1948–1950). La pareja de Sukarno y Hatta — el dwitunggal, el "duunvirato" — condujo el movimiento nacional desde la política estudiantil de los Países Bajos hasta la fundación de la república. También se le recuerda como el padre de las cooperativas indonesias. {cite:wikipedia-mohammad-hatta-en} {cite:wikidata-mohammad-hatta}

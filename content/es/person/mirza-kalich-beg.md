@@ -2,8 +2,8 @@
 id: person/mirza-kalich-beg
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mirza-kalich-beg.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mirza-kalich-beg.md}
 ---
 ## Visión general
 Mirza Kalich Beg (4 de octubre de 1853 – 3 de julio de 1929), también escrito Mirza Qaleech Baig, fue un erudito sindhi y hombre de letras de Hyderabad, Sindh, al que se le atribuyen unos 457 libros en ocho idiomas en 43 disciplinas —uno de los mayores cuerpos de obra de la literatura sindhi— y con la primera novela sindhi. {cite:wikipedia-mirza-kalich-beg-en} {cite:wikipedia-mirza-kalich-beg-ur}

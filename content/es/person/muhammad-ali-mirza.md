@@ -2,8 +2,8 @@
 id: person/muhammad-ali-mirza
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muhammad-ali-mirza.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-ali-mirza.md}
 ---
 ## Resumen
 Muhammad Ali Mirza, conocido como el ingeniero Muhammad Ali Mirza, es un erudito y comentarista islámico paquistaní e ingeniero mecánico, nacido el 4 de octubre de 1977 en Jhelum, Punjab, Pakistán. Imparte conferencias en vídeo sobre cuestiones religiosas a través de su canal de YouTube y dirige una academia de investigación en su ciudad que enseña religión basándose en su comprensión del Corán y la Sunna, presentándose como un crítico de la división sectaria. Sus conferencias han generado una amplia controversia; fue detenido en 2020 y 2025 y sobrevivió a intentos de asesinato. {cite:wikipedia-muhammad-ali-mirza-en} {cite:wikipedia-muhammad-ali-mirza-ur}

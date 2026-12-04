@@ -2,8 +2,8 @@
 id: person/mohammed-v-of-morocco
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mohammed-v-of-morocco.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mohammed-v-of-morocco.md}
 ---
 ## Resumen
 Muhammad V (Mohammed V) fue el gobernante de Marruecos desde 1927 hasta 1961, reinando como sultán hasta 1957 y luego como primer rey de Marruecos. Miembro de la dinastía alauita, nació el 10 de agosto de 1909 en Fés, siendo el tercer y más joven hijo del sultán Yusef, y fue entronizado como sultán tras la muerte de su padre en 1927. Desempeñó un papel fundamental en la restauración de la independencia de Marruecos frente a los protectorados francés y español, y falleció el 26 de febrero de 1961 en Rabat, sucedido por su hijo mayor Hassan II. {cite:wikipedia-mohammed-v-of-morocco-en} {cite:wikipedia-mohammed-v-of-morocco-ar}

@@ -2,8 +2,8 @@
 id: person/mir-hazar-khan-khoso
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mir-hazar-khan-khoso.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mir-hazar-khan-khoso.md}
 ---
 ## Resumen
 Mir Hazar Khan Khoso (30 de septiembre de 1929 – 26 de junio de 2021), escrito "Khosa" en el artículo en inglés, fue un jurista pakistaní que ejerció como primer ministro interino de Pakistán desde el 25 de marzo hasta el 5 de junio de 2013, nombrado por la Comisión Electoral para celebrar las elecciones generales de 2013. Antes de eso había sido presidente del Tribunal Superior de Baluchistán, dos veces brevemente gobernador de Baluchistán y presidente del Tribunal Federal de la Sharia. {cite:wikipedia-mir-hazar-khan-khoso-en} {cite:wikipedia-mir-hazar-khan-khoso-ar}

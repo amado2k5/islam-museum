@@ -2,8 +2,8 @@
 id: person/mohammad-hidayatullah
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mohammad-hidayatullah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mohammad-hidayatullah.md}
 ---
 ## Resumen
 Mohammad Hidayatullah (17 de diciembre de 1905 – 18 de septiembre de 1992) fue un jurista y estadista indio que ejerció como presidente del Tribunal Supremo de la India de 1968 a 1970, como presidente interino de la India en 1969 y como vicepresidente de 1979 a 1984. Educado en Cambridge y Lincoln's Inn, también fue estudioso de la literatura urdu y escribió poesía él mismo. {cite:wikipedia-mohammad-hidayatullah-en} {cite:wikidata-mohammad-hidayatullah}

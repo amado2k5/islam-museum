@@ -2,8 +2,8 @@
 id: person/montek-singh-ahluwalia
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/montek-singh-ahluwalia.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/montek-singh-ahluwalia.md}
 ---
 ## Resumen
 Montek Singh Ahluwalia es un economista y funcionario público indio, nacido el 24 de noviembre de 1943, que fue vicepresidente de la Comisión de Planificación de la India de 2004 a 2014, cargo que tenía rango de ministro de gabinete, y antes de eso fue el primer director de la Oficina de Evaluación Independiente del Fondo Monetario Internacional, de 2001 a 2004. Es una figura central de la era de la reforma económica de la India, fue galardonado con el Padma Vibhushan, el segundo mayor honor civil de la India, en 2011, y aquí figura como contemporáneo nombrado de los súbditos de este grupo en la fila de figuras modernas. {cite:wikipedia-montek-singh-ahluwalia-en} {cite:wikidata-montek-singh-ahluwalia}
