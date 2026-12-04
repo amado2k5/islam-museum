@@ -2,8 +2,8 @@
 id: concept/al-bayt-al-muslim
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/al-bayt-al-muslim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/al-bayt-al-muslim.md}
 ---
 ## La opinión del orador: el estado actual de los hogares musulmanes
 El jeque Omar Abdelkafy pregunta si los hogares musulmanes de hoy agradarían al Profeta y a los grandes eruditos, y dice que algunos de ellos se han vuelto estrechos, oscuros o sin vida. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:00:30}
@@ -18,7 +18,7 @@ Hace referencia a un versículo sobre los pocos siervos agradecidos de Dios y da
 El jeque dice que los secretos que se dicen en una reunión son una confianza, y que solo puede repetirse lo que conlleva conocimiento útil. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:07:30}
 Dice que los hogares y las reuniones tienen sus secretos, y que la gente no debería llevar noticias de reuniones fuera. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:23:00}
 Relata un hadiz que dice que una de las traiciones más graves es que un cónyuge transmita los asuntos privados del otro, y dice que esto se aplica tanto a los maridos como a las esposas. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:22:00}
-Cita un hadiz que entre las mayores traiciones es que un marido confiéllate un secreto a su esposa y ella lo difundió, y da a las esposas de Noé y Lot como ejemplos de traición a un secreto (needs_source: the hadith is not named in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:08:00}
+Cita un hadiz que entre las mayores traiciones es que un marido confiésalle un secreto a su esposa y ella lo difunde, y da a las esposas de Noé y Lot como ejemplos de traición a un secreto (needs_source: the hadith is not named in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:08:00}
 Dice que la gente debería ser dejada adorar a Dios y vivir como quiera, y que interrogarles les empuja a mentir. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:09:30}
 
 ## La opinión del orador: espionaje, sospecha y privacidad
@@ -27,7 +27,7 @@ Critica a familiares de ambos bandos que preguntan a sus cónyuges sobre sus ave
 Cita la prohibición coránica del espionaje y un dicho de los eruditos que dice que cuando surge la duda no se debe investigar (needs_source: the sura is not named in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:38:30}
 Dice que todo cónyuge que espía trae mal a su hogar. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:40:00}
 Afirma que los dispositivos modernos usados para vigilar a un cónyuge generan sospechas y malos resultados, y aboga por la confianza como base del matrimonio. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:39:00}
-Relata un hadiz sobre un hombre que miró a un hogar a través de un hueco y la reprimenda del Profeta hacia él (needs_source: the hadith is not named in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:35:30}
+Relata un hadiz sobre un hombre que miró a una casa a través de un hueco, y la reprimenda del Profeta hacia él (needs_source: the hadith is not named in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:35:30}
 
 ## Parientes, suegros y la familia
 El jeque critica a las familias que preguntan a un pretendiente por su trabajo, su salario, su casa y su madre, y dice que los suegros entrometidos son el mayor peligro para los nuevos hogares. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep09 00:08:30}
@@ -43,8 +43,8 @@ Dice que un visitante no debe quedarse más tiempo y cita a un imán, no nombrad
 
 ## Provisión legal y paciencia en casa
 El jeque dice que un hombre debe alimentar a su familia con ingresos legales, y critica el soborno, la incautación de bienes, el abuso de poder y la toma de derechos de las personas. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep18 00:26:30}
-Cuenta que, tras la muerte del hijo de Jabir ibn Abdullah, su esposa se hizo cargo de un asunto de un fideicomiso, la propiedad de un vecino volvió a sus dueños, y elogia su paciencia y su buena gestión, para que no se extendiera el dolor (needs_source: the story is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep13 00:26:30}
+Cuenta que, tras la muerte del hijo de Jabir ibn Abdullah, su esposa se hizo cargo de un asunto de un fideicomiso, la propiedad de un vecino volvió a sus dueños, y elogia su paciencia y su buena gestión, para que el dolor no se extendiera (needs_source: the story is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep13 00:26:30}
 Dice que la oración voluntaria debe hacerse en casa y que la zakat puede declararse abiertamente mientras que la caridad debe darse en secreto. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:34:00}
 
 ## Del programa Wa Nafsin wa ma Sawwaha de Omar Abdelkafy
-El jeque pregunta qué ha hecho que tantas casas pierdan el afecto y la misericordia, hasta que la casa se convierte en una prisión o una celda para algunos de sus miembros, aunque sea un palacio elevado, y los cónyuges ya no hablen bien unos de otros ante sus familias; lo atribuye a un lenguaje débil del diálogo y al abandono de convivir juntos en amabilidad. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep05 00:01:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep05 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep05 00:02:30} Véase: [[concept/fann-al-hiwar|el arte del diálogo y la]] escucha.
+El jeque pregunta qué ha hecho que tantas casas pierdan el afecto y la misericordia, hasta que la casa se convierte en una prisión o una celda para algunos de sus miembros, aunque sea un palacio elevado, y los cónyuges ya no hablan bien el uno del otro ante sus familias; lo atribuye a un lenguaje débil de diálogo y al abandono de convivir juntos en amabilidad. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep05 00:01:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep05 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep05 00:02:30} Ver: [[concept/fann-al-hiwar|El arte del diálogo y la escucha]].

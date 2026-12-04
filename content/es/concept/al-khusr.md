@@ -2,8 +2,8 @@
 id: concept/al-khusr
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/al-khusr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/al-khusr.md}
 ---
 ## Resumen
 El jeque Omar Abdelkafy presenta la Sura al-Asr como una sura que reúne todo lo bueno para el musulmán. Explica que al-asr no es solo el tiempo entre el mediodía y el atardecer, sino el periodo de tiempo que una persona vive. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:01:30}
@@ -19,20 +19,20 @@ Sostiene que quien descuida su qibla en la vida pierde, como quien oró mirando 
 Dice que la mayor pérdida es que una persona desperdicie su vida lejos de la sinceridad, y que el corazón debe ser despejado de fanfarronería, vanidad, orgullo, malicia y envidia. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:08:30}
 
 ## El hombre lloroso
-El jeque cuenta la historia de un hombre que solía llorar en oración y se conmovió por el Corán y por las reuniones de conocimiento, pero luego se enfrió. Uno de los eruditos le dijo que un ladrón había entrado en su corazón y le había robado la fe (needs_source: the anecdote is not sourced in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:09:30}
+El jeque cuenta la historia de un hombre que solía llorar en oración y se conmovió con el Corán y por las reuniones de conocimiento, pero luego se enfrió. Uno de los eruditos le dijo que un ladrón había entrado en su corazón y le había robado la fe (needs_source: the anecdote is not sourced in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:09:30}
 
 ## La opinión del hablante: el creyente influye y no es influenciado
-El jeque sostiene que el creyente afecta a los demás sin cambiar sus principios, y que una persona está perdida excepto aquella en la que se encuentran las cuatro categorías que representan los nombres de la sura. [[passage/quran-103-3|Versículo 3 de la Sura al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:15:30}
+El jeque sostiene que el creyente afecta a los demás sin cambiar sus principios, y que una persona está perdida excepto aquella en la que se encuentran las cuatro categorías que representan los nombres sura. [[passage/quran-103-3|Versículo 3 de la Sura al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:15:30}
 
 ## La opinión del orador: la excepción en la sura
 El jeque resume la excepción en la sura como quienes creen y realizan obras justas, y quienes añaden a ellas el llamado a la verdad y la paciencia en ella. Luego abre la puerta a preguntas de los espectadores. [[passage/quran-103-3|Versículo 3 de la Sura al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:31:30}
 
 ## Una pregunta sobre la excepción
-El espectador pregunta por la excepción en el versículo y si los cuatro descritos son la única manera. El jeque responde que estas descripciones son suficientes y completas. [[passage/quran-103-3|Versículo 3 de la Sura al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:42:00}
+Un espectador pregunta por la excepción en el versículo y si los cuatro descritos son la única manera. El jeque responde que estas descripciones son suficientes y completas. [[passage/quran-103-3|Versículo 3 de la Sura al-Asr]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:42:00}
 
 ## La opinión del orador: comparación con Sura al-Duha
-El jeque compara la Sura al-Duha, en la que se menciona la ganancia, con la Sura al-Asr, en la que se menciona la pérdida, y ve en ella un aspecto de la inimitabilidad del Corán. [[passage/quran-93-1|Versículo 1 de la Sura al-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:00}
-Enumera los mandamientos de la Sura al-Duha, como la bondad hacia el huérfano y el mendigo, y hablar de las bendiciones de Dios, y sostiene que una persona debe establecer un plan para su vida desde la edad de la responsabilidad. [[passage/quran-93-9|Versículo 9 de Sura al-Duha]] [[passage/quran-93-10|Versículo 10 de Sura al-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:30}
+El jeque compara la Sura al-Duha, en la que se menciona la ganancia, con la Sura al-Asr, en la que se menciona la pérdida, y ve en ello una faceta de la inimitabilidad del Corán. [[passage/quran-93-1|Versículo 1 de la Sura al-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:00}
+Enumera los mandamientos de la Sura al-Duha, como la bondad hacia el huérfano y el mendigo, y hablar de las bendiciones de Dios, y sostiene que una persona debe establecer un plan para su vida desde la edad de la responsabilidad. [[passage/quran-93-9|Versículo 9 de la Sura al-Duha]] [[passage/quran-93-10|Versículo 10 de la Sura al-Duha]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:05:30}
 
 ## La opinión del orador: luz de la mañana y el fin de la vida
 El jeque sostiene que la mañana es el amamanencia de la luz de la fe en el corazón, y que la tarde recuerda el fin de la vida. Explica que Dios jura por sus criaturas recordarnos sus bendiciones y la necesidad de hacer uso de ellas. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:41:00}

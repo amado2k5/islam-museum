@@ -2,8 +2,8 @@
 id: concept/adl-wal-fadl
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/adl-wal-fadl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/adl-wal-fadl.md}
 ---
 ## Resumen
 El jeque Omar Abdelkafy distingue la justicia, que es un deber, de la gracia, que se recomienda. Sostiene que la justicia requiere recuperar derechos por medios lícitos, que la gracia no es producto de la debilidad y que perdonar a quien hace daño en asuntos mundanos es mejor si uno es capaz. También se dedica a ocupar la tierra y los lugares santos. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep08 00:37:00}

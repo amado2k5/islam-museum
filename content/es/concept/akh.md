@@ -2,8 +2,8 @@
 id: concept/akh
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/akh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/akh.md}
 ---
 ## Definición
 Un hermano, en el léxico, es aquel nacido del mismo padre y madre o de uno de ellos: un hermano completo (shaqiq) es aquel con ambos padres, llamados hermanos de la misma sangre; un medio hermano del padre es llamado hermano por el padre, cuyos hermanos son llamados hijos de las madrastras, y un medio hermano por la madre es llamado hermano por madre, cuyos hermanos son llamados parentescos uterinos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1900}

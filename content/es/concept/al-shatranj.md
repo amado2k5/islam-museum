@@ -2,11 +2,11 @@
 id: concept/al-shatranj
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/al-shatranj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/al-shatranj.md}
 ---
 ## Visión general
-El ajedrez es un juego cuyas formas y origen [[person/al-masudi|al-Masudi]] lo describen en *Muruj al-dhahab*. {cite:muruj-al-dhahab p.678-681}
+El ajedrez es un juego cuyas formas y origen [[person/al-masudi|al-Masudi]] describe en *Muruj al-dhahab*. {cite:muruj-al-dhahab p.678-681}
 
 ## Sus seis formas
 Al-Masudi señala que todos los instrumentos del ajedrez existen en seis formas:

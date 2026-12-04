@@ -2,12 +2,12 @@
 id: concept/ahwal-yawm-al-qiyama
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/ahwal-yawm-al-qiyama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/ahwal-yawm-al-qiyama.md}
 ---
 
 ## Visión general
-Los terrores son las dificultades que enfrentan a la creación el día antes de asentarse en el ajuste de cuentas; el Corán lo nombra el día del miedo, el día del arrepentimiento y el día del encuentro {cite:tafsir-ibn-kathir}.
+El terror es las dificultades que enfrenta la gente el día antes de su ajuste de cuentas; el Corán lo llama Día del Terror, Día del Arrepentimiento y Día del Encuentro {cite:tafsir-ibn-kathir}.
 
 ## En los textos
-El Corán describe los terrores del día: el sol doblado, las estrellas dispersas, las montañas [[passage/quran-81-1|movidas la abertura de la surat al-Takwir]], el cielo partido por las nubes y los ángeles enviaron [[passage/quran-25-25|el verso del cielo dividido]] {cite:tafsir-ibn-kathir}. En la Sunna la gente se congrega descalza, desnuda y sin circuncidar, Ibrahim el primero vestido, y el creyente suda según Dios quiera {cite:sahih-al-bukhari}.
+El Corán describe los horrores del día: el sol inclinado hacia arriba, las estrellas dispersas, las montañas moviéndose [[passage/quran-81-1|Apertura de la Sura At-Takwair]], el cielo se abrió con nubes y envió a los ángeles abajo [[passage/quran-25-25|Clip de cielo separado]] {cite:tafsir-ibn-kathir}. Durante el año, la gente se reúne descalza, desnuda y sin circuncidar; Abraham I viste ropa, y el creyente suda según Dios quiera {cite:sahih-al-bukhari}.
