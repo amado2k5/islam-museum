@@ -28590,6 +28590,19 @@ websites:
     unverified:
     - pr_numbers
     - licence
+  - id: web-hadeethenc-com
+    title: hadeethenc.com (authenticity-ledger site)
+    site_url: https://hadeethenc.com
+    licence: 'site terms on the API page, read 2026-12-02: text integrity (no meaning-altering modification), credit HadeethEnc.com, no inappropriate ads; download and offline storage allowed; version display, metadata retention, update sync and reporting notes recommended'
+    lane: authenticity gate (library lane)
+    completion: claimed
+    state: registered in the authenticity ledger as tier T3, status reference-scoped (verified by the founder decision of 2026-12-02), allowed uses pointer, text and facts; the harvest itself is registered separately as web-hadeethenc (lane gh-harvest)
+    registered: '2026-12-03'
+    pages:
+    - {url: 'https://hadeethenc.com', taken: site URL of the ledger entry, date: '2026-12-02', lane: authenticity gate (library lane), state: registered}
+    - {url: 'https://hadeethenc.com/en/home', taken: 'home page read: project scope (selected hadiths, simplified explanations, translations), stated scale (50+ languages, 40+ thousand translated hadiths) and the downloads section', date: '2026-12-02', lane: authenticity gate (library lane), state: registered}
+    unverified:
+    - pr_numbers
   - id: web-hadithbd-com
     title: hadithbd.com (authenticity-ledger site)
     site_url: https://www.hadithbd.com
@@ -28630,6 +28643,19 @@ websites:
     unverified:
     - pr_numbers
     - licence
+  - id: web-islamhouse-com
+    title: islamhouse.com (authenticity-ledger site)
+    site_url: https://islamhouse.com
+    licence: 'house terms restated by the operating team 2026-12-02: free to use with the source credited, the text unmodified, and the content kept free; per-item terms vary by publisher — see the ledger entry'
+    lane: authenticity gate (library lane)
+    completion: claimed
+    state: registered in the authenticity ledger as tier T3, status reference-scoped (verified by the founder decision of 2026-12-02), allowed uses pointer, text and facts
+    registered: '2026-12-03'
+    pages:
+    - {url: 'https://islamhouse.com', taken: site URL of the ledger entry, date: '2026-12-02', lane: authenticity gate (library lane), state: registered}
+    - {url: 'https://developers.islamhouse.com', taken: 'API v3 documentation read: item model (type, source language, interface languages, authors, publisher, categories), endpoints and the published public key', date: '2026-12-02', lane: authenticity gate (library lane), state: registered}
+    unverified:
+    - pr_numbers
   - id: web-islamqa-info
     title: islamqa.info (authenticity-ledger site)
     site_url: https://islamqa.info
@@ -28764,16 +28790,20 @@ websites:
   - id: web-quranenc-com
     title: quranenc.com (authenticity-ledger site)
     site_url: https://quranenc.com
-    licence: 'not stated in the ledger; allowed uses: pointer'
+    licence: 'QuranEnc re-publication terms (seven conditions, read on the translation pages 2026-11-20): no modification; credit publisher and source; state the version; keep transcript information; notify the source of notes; update to the latest version; no inappropriate advertisements — full record in docs/data/quran-translations.md'
     lane: authenticity gate (library lane)
     completion: claimed
-    state: registered in the authenticity ledger as tier T3, status not-verified, allowed uses pointer (retrieved 2026-10-24)
+    state: 'registered in the authenticity ledger as tier T3, status reference-scoped (verified by the founder decision of 2026-12-02), allowed uses pointer, text and facts (retrieved 2026-10-24); four translations downloaded from the site API and republished as third-party content under the site terms on the founder decision of 2026-11-20 (docs/data/quran-translations.md); the text use is confined to that licence-based republication'
     registered: '2026-10-24'
     pages:
     - {url: 'https://quranenc.com', taken: site URL of the ledger entry, date: '2026-10-24', lane: authenticity gate (library lane), state: registered}
+    - {url: 'https://quranenc.com/api/v1/translation/sura/french_rashid/<1-114>', taken: 'French translation by Rachid Maach, version 1.0.3, all 114 suras, rebuilt whole into site/src/data/quran-translations/french_rashid.json (third-party content, outside data/ and the graph)', date: '2026-11-20', lane: quran translations (site), state: ingested}
+    - {url: 'https://quranenc.com/api/v1/translation/sura/spanish_garcia/<1-114>', taken: 'Spanish translation by Muhammad Isa García, version 1.0.2, all 114 suras, rebuilt whole into site/src/data/quran-translations/spanish_garcia.json (third-party content, outside data/ and the graph)', date: '2026-11-20', lane: quran translations (site), state: ingested}
+    - {url: 'https://quranenc.com/api/v1/translation/sura/turkish_rwwad/<1-114>', taken: 'Turkish translation by the Rowwad Translation Center team, version 1.0.4, all 114 suras, rebuilt whole into site/src/data/quran-translations/turkish_rwwad.json (third-party content, outside data/ and the graph)', date: '2026-11-22', lane: quran translations (site), state: ingested}
+    - {url: 'https://quranenc.com/api/v1/translation/sura/indonesian_affairs/<1-114>', taken: 'Indonesian translation by the Ministry of Religious Affairs (Kemenag), version 1.0.1, all 114 suras, rebuilt whole into site/src/data/quran-translations/indonesian_affairs.json (third-party content, outside data/ and the graph)', date: '2026-11-22', lane: quran translations (site), state: ingested}
+    - {url: 'https://quranenc.com/en/home/api', taken: 'API v1 documentation read: endpoints, version fields, download links, audio URL pattern and the note endpoint', date: '2026-12-02', lane: authenticity gate (library lane), state: registered}
     unverified:
     - pr_numbers
-    - licence
   - id: web-quranislam-github-io
     title: quranislam.github.io (authenticity-ledger site)
     site_url: https://quranislam.github.io

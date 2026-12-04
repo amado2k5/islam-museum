@@ -1,0 +1,28 @@
+id: islamhouse.com
+kind: website
+url: https://islamhouse.com
+tier: T3
+status: reference-scoped
+allowed_uses:
+- pointer
+- text
+- facts
+owner: see the register entry
+decided_by: founder
+authorised_as: trusted source by the founder's decision of 2 Dec 2026 (pointer, text and facts); its texts are held under the house terms as third-party content, never as museum CC0
+evidence:
+- Home page and services page checked 2 Dec 2026: a multilingual da'wa library (books, articles, fatwas, audio, video) in 135 languages; Arabic carries 13,719 titles, English 4,267, Bosnian 4,379, Chinese 3,379, Urdu 3,225. Run by the Da'wa and Community Awareness Society in al-Rabwah, Riyadh (see data/work/islamhouse.yaml and data/source/islamhouse-about).
+- Developer portal checked 2 Dec 2026 (developers.islamhouse.com): API v3 covers the whole catalogue; every item carries a type (book, article, audio, video), a source language, interface languages, named authors and a named source (publisher), and categories. A public key is published on the portal for free use.
+- Republishing terms restated by the operating team on 2 Dec 2026 (Abdullah Radman, admin@islamhouse.com): content is free to use provided the source is credited, the text is not modified, and it stays free for the people it is offered to.
+checks:
+- date: '2026-12-02'
+  type: founder decision and terms compliance record (not a 30-row sample)
+  basis: the founder's ruling of 2 Dec 2026 that IslamHouse.com, QuranEnc.com and HadeethEnc.com are trusted sources for the museum, registered at T3 with pointer, text and facts uses; the house terms restated by the operating team the same day (credit the source, the text unmodified, the content kept free)
+  result: verified by founder decision. Facts are distilled into data/ in the museum's own words with citation to the source entity (source/islamhouse). Verbatim text is taken only under the house terms — and, per item, the item publisher's own terms — as third-party content outside data/ and the graph. Media is never republished — the house terms are not a licence in schema/enums/licenses.yaml.
+  valid: true
+history:
+- date: '2026-12-02'
+  event: 'drafted as not-verified, pointer only, in the Rabwah onboarding package; the founder ruled the Rabwah sites trusted the same day (T3, verified by founder decision, pointer, text and facts)'
+- date: '2026-12-03'
+  event: 'registered as reference-scoped on the founder decision of 2 Dec 2026; founder override recorded for text use (founder_override.text in scripts/harvest/library/authenticity.yaml); source family registered in the same change (scripts/harvest/sources.yaml, data/source/islamhouse.yaml, docs/attribution.md)'
+retrieved_on: '2026-12-02'
