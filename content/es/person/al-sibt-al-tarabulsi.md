@@ -2,8 +2,8 @@
 id: person/al-sibt-al-tarabulsi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-sibt-al-tarabulsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-sibt-al-tarabulsi.md}
 ---
 ## Visión general
-Al-Sibt al-Tarabulsi, nieto del anciano hafiz al-Silafi (m. 4 Shawwal 651); vino a Egipto, escuchó y dio ijazas allí, y con él finalmente se rompió el elevado isnad de Egipto, el último por quien pasó {cite:shadharat-dhahab p. 260}.
+Al-Sabt al-Tarabulsi, nieto del más grande hafiz salafista (fallecido el 4 Shawwal 651 H); vino a Egipto, se enteró del asunto y dio permiso, y la cadena de transmisión se rompió — esta última teniendo la cadena de transmisión más alta de Egipto {cite:shadharat-dhahab p. 260}.

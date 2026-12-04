@@ -2,8 +2,8 @@
 id: person/al-mutadid-billah-ii-cairo
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-mutadid-billah-ii-cairo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-mutadid-billah-ii-cairo.md}
 ---
 ## Visión general
 Al-Mu'tadid billah Dawud ibn al-Mutawakkil, Abu al-Fath, califa abasí en El Cairo entre 815 y 845 H. Su madre era una concubina turca llamada Kazal. {cite:tarikh-khulafa-minhaj-1434 p. 769-770}

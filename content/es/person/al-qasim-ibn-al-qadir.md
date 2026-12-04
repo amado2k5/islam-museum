@@ -2,8 +2,8 @@
 id: person/al-qasim-ibn-al-qadir
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-qasim-ibn-al-qadir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-qasim-ibn-al-qadir.md}
 ---
 ## Visión general
-Abu'l-Qasim, hijo del califa al-Qadir bi'llah, falleció en la víspera del sábado, la última noche de Jumada II de 418. Su hermano Abu Ja'far (posteriormente al-Qa'im) rezó por él, el pueblo acompañó su féretro desde el inicio del puente hasta el mausoleo de Rusafa, Abu'l-Hasan b. 'Isa b. al-Muqtadir repitió la oración por él, y los tambores del estado enmudecieron durante veinte días. {cite:muntazam-ibn-al-jawzi j.8 p.376}
+Abu'l-Qasim, hijo del califa al-Qadir bi'llah; murió en vísperas del sábado, la última noche de Jumada II 418 — su hermano Abu Ja'far (más tarde al-Qa'im) oró por él, la gente caminó con su féretro desde la cabecera del puente hasta el mausoleo de Rusafa, Abu'l-Hasan b. 'Isa b. al-Muqtadir repitió la oración sobre él, y los tambores del Estado guardaron silencio durante veinte días. {cite:muntazam-ibn-al-jawzi j.8 p.376}

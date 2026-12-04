@@ -2,11 +2,11 @@
 id: person/al-mustansir-hafsi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-mustansir-hafsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-mustansir-hafsi.md}
 ---
 ## Visión general
-Abu Abd Allah Muhammad ibn [[person/abu-zakariya-al-hafsi|Abu Zakariya]], al-Mustansir Billah, el segundo de los califas del [[polity/hafsid-dynasty|estado hafsí]]. {cite:tarikh-ibn-khaldun-ibar}
+Abu Abd Allah Muhammad ibn [[person/abu-zakariya-al-hafsi|Abu Zakariya]], al-Mustansir Billah, el segundo de los califas de la [[polity/hafsid-dynasty|Estado hafsída]]. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Lealtad y gobierno
 Se le concedió la lealtad tras la muerte de su padre en el año 647 H. Eligió como signo la frase de alabanza y agradecimiento a Dios, y se tituló a sí mismo Imam al-Mustansir billah, Comandante de los Fieles. {cite:tarikh-ibn-khaldun-ibar}
