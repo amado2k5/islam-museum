@@ -13,3 +13,6 @@ evidence:
   - "The museum uses models only in the building phase to draft facts, never to train a model on the site's content."
 proposed_action: "Proceed with option 1 for catalogue and facts (reference use, no training), reading only the API and the sitemap, never page scraping; hold if the founder prefers option 3."
 source: "enc-family coordinator, 2026-12-04"
+verdict: "Founder, in chat, 4 December 2026 (relayed to the enc-family lane by the orchestrator session, quoted: use the browser to browse and get the data from these websites, we are not using API and you should not consider the ai train no): the museum reads the public HTML pages of the four sites, calls no API, and does not treat the ai-train=no signal or the Article 4 reservation of IslamHouse's robots.txt as a blocker, because the museum trains no model: it records facts and rewrites them in its own words with citations. Every Disallow rule for paths in robots.txt still stands (/*ajax, /*/export/, /assets/, search pages), with 2.5 s or more between page loads, no CAPTCHA solving, and a stop at the first 403, 429 or challenge page."
+rationale: "No model is trained on the content; the use is reference with citation, which the robots.txt content signal itself permits (use=reference)."
+reversibility: "Reversible: the harvest is on the microSD only; stop the script and delete the raw files."
