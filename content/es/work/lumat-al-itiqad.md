@@ -2,13 +2,13 @@
 id: work/lumat-al-itiqad
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/work/lumat-al-itiqad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/work/lumat-al-itiqad.md}
 ---
 ## Visión general
-Un breve tratado sobre el credo de la Gente de la Sunna según la tradición de los primeros musulmanes, escrito por Muwaffaq al-Din [[person/ibn-qudama-al-maqdisi|Ibn Qudama al-Maqdisi]], el Hanbali. {cite:lumat-al-itiqad}
+Un breve tratado sobre el credo de Ahl al-Sunnah según el camino de los primeros musulmanes, escrito por Muwaffaq al-Din [[person/ibn-qudama-al-maqdisi|Ibn Qaymah al-Maqdisi]], Hanbali, {cite:lumat-al-itiqad}
 
-## Cómo está estructurado el tratado
-Comienza con los atributos de Dios, su palabra y la visión de Dios por parte de los creyentes. Luego pasa a la predestinación y la fe; a la creencia en lo que el Profeta relató sobre el Viaje Nocturno y la Ascensión, las señales de la Hora, la tumba, la resurrección, la Cuenca, el Puente y la intercesión. {cite:lumat-al-itiqad}
+## Cómo se construye la misión
+Comienza con los atributos de Alá, su discurso y el adivinamiento de Alá por parte de los creyentes. Luego pasa a la predestinación y la fe; a la creencia en lo que el Profeta narró sobre el viaje nocturno y el ascenso, los signos de la Hora, la tumba, la resurrección, la cuenca, el puente y la intercesión. {cite:lumat-al-itiqad}
 
-Luego menciona el sello de la profecía en Mahoma, el orden de los califas, los diez Paraísos prometidos, la excomunión, la obediencia a los gobernantes, el amor a los Compañeros, y termina con el rechazo a la gente innovadora. {cite:lumat-al-itiqad}
+Luego menciona el sello de la profecía en Mahoma, la disposición de los califas, el Paraíso prometido diez, el más devoto, la obediencia a los gobernantes y el amor por los compañeros, terminando por evitar a los pueblos de la innovación. {cite:lumat-al-itiqad}
