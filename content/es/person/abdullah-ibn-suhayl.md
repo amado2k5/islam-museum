@@ -2,22 +2,22 @@
 id: person/abdullah-ibn-suhayl
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abdullah-ibn-suhayl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abdullah-ibn-suhayl.md}
 ---
 
 ## Resumen
-Abdallah ibn Suhayl ibn Amr — Abu Suhayl — su madre Fakhita bint Amir ibn Nawfal ibn Abd Manaf, una compañera entre los emigrantes a Abisinia, que hizo el juramento de seguridad para su padre el día de la Conquista y fue martirizado en al-Yamama a los ochenta y ocho {cite:ibn-hajar-isaba p.892}.
+Abdullah bin Suhail bin Amr, Abu Suhail, su madre y su hermana bint Amir bin Nawfal bin Abd Manaf, un compañero de la migración abisinia, buscaron refugio en manos de su padre el día de la conquista y fueron martirizados en Al-Yamama a los ochenta y ocho años {cite:ibn-hajar-isaba p.892}.
 
-## La emigración abisinia y su escape en Badr
-Ibn Ishaq lo nombra entre los emigrantes a Abisinia, y Ibn Manda transmite con su cadena a Ibn Abbas: «y entre los que emigraron a Abisinia estaba Abdallah ibn Suhayl ibn Amr»; al-Baladhuri dice que su compañía está aceptada {cite:ibn-hajar-isaba p.892}. Al-Waqidi dice que su padre lo capturó tras su regreso de Abisinia y le obligó a renunciar a su fe, así que se retractó abiertamente y marchó con ellos hacia Badr — y luego huyó hacia los musulmanes; posteriormente fue uno de los testigos en la tregua de al-Hudaybiyya, era mayor que su hermano Abu Jandal, y fue él quien obtuvo el salvoconducto para su padre el día de la Conquista; Suhayl solía decir después de eso: Dios ha concedido mucho bien a mi hijo en el Islam {cite:ibn-hajar-isaba p.892}. Al-Baghawi transmite de Ibn Shihab y de Ibn Ishaq la historia de su huida de su padre en Badr: estaba con su padre, lo dejó y cruzó al paso de los musulmanes y se quedó con ellos {cite:ibn-hajar-isaba p.892}.
+## Su migración a Abisinia y su huida el día de Badr
+Ibn Ishaq lo mencionó en la migración a Abisinia, y Ibn Mandah narró su cadena de transmisión a Ibn Abbas, quien dijo: Entre los que emigraron a Abisinia estaba Abdullah ibn Suhail ibn Amr. Al-Baladhuri dijo: Esto está de acuerdo {cite:ibn-hajar-isaba p.892}. Al-Waqidi dijo: Su padre lo llevó tras su regreso de Abisinia, lo que le llevó a abandonar su religión, así que se apartó abiertamente. Fue con ellos a Badr y huyó hacia los musulmanes. Fue uno de los testigos más tarde en el Tratado de Hudaybiyyah, y era mayor que su hermano Abu Jandal, quien fue quien aseguró la seguridad de su padre el día de la conquista. Suhail diría después: Alá ha hecho mucho bien para mi hijo en el Islam {cite:ibn-hajar-isaba p.892}. Al-Baghawi narró de Ibn Shihab e Ibn Ishaq la historia de su fuga de su padre el día de Badr: Estaba con su padre, luego lo dejó y se trasladó a los musulmanes, donde permaneció con ellos {cite:ibn-hajar-isaba p.892}.
 
-## Su hadiz y muerte
-Se le preguntó sobre las tres veces de privacidad (el 'awrat), como en el Maghazi de A'idh de al-Zuhri de Tha'laba ibn Abi Malik, quien preguntó a Abdallah ibn Suhayl al-Harithi {cite:ibn-hajar-isaba p.892}. Este Abdallah fue martirizado en al-Yamama — o, según se dice, en Jawatha en Bahrayn — a los ochenta y ocho años {cite:ibn-hajar-isaba p.892}. Ibn Manda le hizo dos entradas separadas, aunque es hermano de Abu Jandal e hijo de Suhayl ibn Amr ibn Abd Shams {cite:ibn-hajar-isaba p.893}.
+## Su discurso y muerte
+Se le preguntó sobre los tres 'awrat, como en el Maghazi de A'idh de Al-Zuhri de Tha'laba ibn Abi Malik, que le preguntó a Abdullah ibn Suhail Al-Harthi {cite:ibn-hajar-isaba p.892}. Abdullah fue martirizado en Al-Yamama, y se dice que era un guerrero de Bahréin y tenía ochenta y ocho años {cite:ibn-hajar-isaba p.892}. Ibn Manda lo mencionó y le escribió dos biografías. El hermano de Abu Jandal es Ibn Suhail ibn Amr ibn Abd Shams {cite:ibn-hajar-isaba p.893}.
 
-## Para visitantes más jóvenes
-Abdallah ibn Suhayl fue un Compañero que emigró a Abisinia; su padre Suhayl ibn Amr entonces le obligó a retractarse, salió con la gente de su padre a Badr y huyó a las filas musulmanas, presenció la tregua de al-Hudaybiyya, consiguió seguridad para su padre el día en que se conquistó La Meca y fue martirizado más tarde en al-Yamama.
+## Para los visitantes jóvenes
+Abdullah ibn Suhail fue un compañero que emigró a Abisinia, pero su padre Suhail ibn Amr lo sedujo de su religión, así que él se retiró abiertamente. Salió el día de Badr, huyó a las filas de los musulmanes, presenció el Tratado de Hudaybiyyah, aseguró seguridad para su padre el día de la conquista de La Meca y más tarde fue martirizado en Al-Yamama.
 
 ## Notas para investigadores
-- Sus dos entradas en al-Isaba son las números 5222 y 5223 (al-Maktaba al-Asriyya scan, pp. 892–893); Ibn Manda lo dividió en dos, mientras que otros preferían que fuera un solo hombre.
-- El lugar del martirio tiene dos relatos: al-Yamama, o Jawatha en Barayn; su edad de ochenta y ocho según el texto.
+- Sus dos traducciones en Al-Isabah fueron 5222 y 5223 (Survey of the Modern Library, pp. 892–893); Ibn Manda la hizo como segunda y otros preferían que fuera una.
+- El lugar de su martirio son dos narraciones: Al-Yamama, también considerado un joven de Bahréin; tenía ochenta y ocho años según el texto.
