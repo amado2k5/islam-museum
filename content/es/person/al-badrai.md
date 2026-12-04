@@ -2,11 +2,11 @@
 id: person/al-badrai
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-badrai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-badrai.md}
 ---
 ## Visión general
-Al-Badra'i, el erudito fara'idi; enseñó en la Nizamiyya, dirigió la correspondencia de la cancillería en más de una ocasión y transmitió mensajes en Alepo, Damasco, Egipto y Bagdad; construyó en Damasco la gran madrasa que lleva su nombre, la Badra'iyya. {cite:shadharat-dhahab p. 277}
+Al-Badra'i, erudito de Fara'i; estudió en la Nizamiyya, mantuvo correspondencia con el Diwan varias veces y fue trasladado a Alepo, Damasco, Egipto y Bagdad; construyó la gran escuela que lleva su nombre en Damasco, Al-Badriyyah. {cite:shadharat-dhahab p. 277}
 
-## Elogio
-Al-Dhahabi dijo que era "un jurista-erudito, piadoso, dignatario, reservado, de noble valía y abundante santidad, humilde, de carácter afable y accesible"; ocupó el cargo de juez de Bagdad a regañadientes y murió quince días después en Dhu'l-Qa'da; Dios lo libró de la calamidad de los tártaros. Al-Suyuti: de Badraya, una aldea en el territorio de Wasit. {cite:shadharat-dhahab p. 277}
+## Alabanza
+Al-Dhahabi dijo que era «un jurista-erudito, piadoso, una personalidad respetable, reservada, de noble valor y abundante santidad, humilde, de naturaleza amable y cercano a ella»; asumió a regañadientes el gobierno de Bagdad y murió quince días después en Dhu al-Qi'dah — pues Dios lo salvó de las calamidades de los tártaros. Al-Suyuti: De Badriya, una aldea en las tierras de Al-Wasit. {cite:shadharat-dhahab p. 277}

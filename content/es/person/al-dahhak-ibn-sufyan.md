@@ -2,15 +2,15 @@
 id: person/al-dahhak-ibn-sufyan
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-dahhak-ibn-sufyan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-dahhak-ibn-sufyan.md}
 ---
 
 ## Resumen
-Al-Dahhak ibn Sufyan al-Kilabi, un Compañero de [[group/banu-kilab|Banu Kilab]] ; el Profeta lo designó sobre las limosnas de su pueblo en el despacho de los recolectores de limosnas del año 9 H {cite:mubarakpuri-raheeq p. 424}.
+Al-Zahaq bin Sufyan Al-Kilabi fue un compañero y [[group/banu-kilab|Bano Club]] Lo eran. El profeta Mahoma nombró a quienes recogen caridad en el año 9 H cuando partieron a recoger limosnas de su pueblo. {cite:mubarakpuri-raheeq ص424}
 
-## El destacamento Banu Kilab
-Cuando su pueblo se negó a responder al Islam y luchó, el Profeta lo puso al mando [[event/sariyya-of-al-dahhak-to-banu-kilab|de un destacamento contra ellos]] en Rabi' al-Awwal del año 9 H; los musulmanes los derrotaron y mataron a un hombre {cite:mubarakpuri-raheeq p. 426}.
+## Perros de Saria Labano
+Cuando su nación se negó a aceptar el Islam y luchó, él se rindió en Rabi' al-Awwal 9 H [[event/sariyya-of-al-dahhak-to-banu-kilab|columna única]] Fue nombrado comandante y enviado ante ellos. Los musulmanes los derrotaron y uno de ellos fue asesinado. {cite:mubarakpuri-raheeq ص426}
 
 ## Para los visitantes jóvenes
-Al-Dahhak era un hombre de Banu Kilab que se convirtió al Islam; el Profeta lo envió a convocar primero a su pueblo, y cuando lucharon, él lideró el destacamento y prevaleció.
+Al-Zahaq era un hombre de Banu Kilab que se convirtió al islam. El Profeta primero los envió para invitar a su pueblo, y cuando lucharon, él lideró a los siríacos y logró la victoria.
