@@ -2,11 +2,11 @@
 id: person/ibn-al-qatta-al-siqilli
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-al-qatta-al-siqilli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-qatta-al-siqilli.md}
 ---
 ## Resumen
-Abu'l-Qasim 'Ali b. Ja'far b. 'Ali b. Muhammad b. 'Abdallah b. al-Husayn al-Shantarini al-Sa'di, conocido como Ibn al-Qatta' — Siciliano de nacimiento, egipcio de residencia y muerte, filólogo; uno de los imanes del adab, especialmente del lugha. {cite:wafayat-ayan}
+Abu al-Qasim Ali ibn Ja'far ibn Ali ibn Ali ibn Muhammad ibn Abdullah ibn al-Husayn al-Shantirini al-Sa'di, conocido como Ibn al-Qatta — originalmente siciliano, egipcio en patria y muerte, lingüista; uno de los principales estudiosos de justicia, especialmente en lengua. {cite:wafayat-ayan}
 
-## Obras y salida
-Sus obras: *Kitab al-Af'al* —superior a la de Ibn al-Qutiyya—, *Abniyat al-asma'*, *al-Durra al-khatira* sobre los poetas selectos de la isla, y *Lamh al-malh*, que reúne a poetas andalusíes, con un excelente arud también; abandonó Sicilia cuando los francos estaban cerca de dominarla y llegó a Egipto alrededor del año 450. {cite:wafayat-ayan}
+## Negocios y salidas
+Sus obras: *Kitab al-'Af'l* — Al-Ajmal min Ibn al-Qatiyya — *Abniyat al-Asaba*, *La perla peligrosa* sobre los poetas seleccionados de la Jazira, y *Lam al-Milh*, que reúne a poetas andaluces, junto con un maravilloso 'Arud'; abandonó Sicilia cuando los francos se acercaron a su control y llegó a Egipto alrededor del año 450. {cite:wafayat-ayan}

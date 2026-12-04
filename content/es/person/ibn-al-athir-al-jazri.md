@@ -2,35 +2,38 @@
 id: person/ibn-al-athir-al-jazri
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 5)", model: "claude-sonnet-5-5", run: "spanish-w5-2026-11-18", source: "content/en/person/ibn-al-athir-al-jazri.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-athir-al-jazri.md}
 ---
 
-## Visión general
-[[person/ibn-al-athir-al-jazri|Ibn al-Athir al-Jazari]], Abu al-Sa'adat al-Mubarak ibn Muhammad, erudito del hadiz y de la lengua, autor de *al-Nihaya fi Gharib al-Hadith wa al-Athar* (La última palabra sobre los hadices y relatos oscuros), que es su obra más importante, y de *Jami' al-Usul fi Ahadith al-Rasul* (Compendio de las raíces en los hadices del Mensajero). {cite:mawsuat-a3lam-ulama-adaba p.268} {cite:mawsuat-a3lam-ulama-adaba p.269}
+## Resumen
+[[person/ibn-al-athir-al-jazri|Ibn al-Athir al-Jazari]], Abu al-Sa'adat al-Mubarak ibn Muhammad, erudito de hadices y lingüística, autor de 'Al-Nihaya fi Gharib al-Hadith wa al-Athar', que es su obra más importante {cite:mawsuat-a3lam-ulama-adaba ص268}, y "Jami' al-Usul fi Ahadith al-Rasul" {cite:mawsuat-a3lam-ulama-adaba ص269}.
 
-## Su hermano
-Su hermano fue Izz al-Din Ibn al-Athir, el historiador, autor de *al-Kamil fi al-Tarikh* (La historia completa). {cite:mawsuat-a3lam-ulama-adaba p.268} El libro afirma que el propio Ibn al-Athir al-Jazari era shafií. {cite:mawsuat-a3lam-ulama-adaba p.268}
+## su hermano
+Su hermano fue Izz al-Din Ibn al-Athir, historiador y autor de 'Al-Kamil fi al-Tarikh' {cite:mawsuat-a3lam-ulama-adaba ص268}, y el libro menciona que el propio Ibn al-Athir al-Jazari era un Shafi'i {cite:mawsuat-a3lam-ulama-adaba ص268}.
 
-## Su trabajo y su enfermedad
-Estuvo al frente del diwan de al-Jazira y luego se convirtió en uno de los compañeros de Izz al-Din Mas'ud ibn Mawdud en Mosul, quien lo nombró jefe de la cancillería (diwan al-insha'). Tras la muerte de Mas'ud, el diwan pasó a su hijo Nur al-Din Arslan Shah. La gota le impedía escribir, por lo que permaneció en casa, visitado por eruditos y estudiantes. Se dice que completó la mayor parte de sus obras estando enfermo, dictándolas a sus discípulos. {cite:mawsuat-a3lam-ulama-adaba p.268}
+## Su trabajo y enfermedad
+Tomó el control del Diwan de Al-Jazira, y luego se convirtió en uno de los compañeros de Izz al-Din Mas'ud ibn Mawdud en Mosul, nombrándolo Diwan de la Composición. Tras la muerte de Mas'ud, asumió el Diwan para su hijo Nur al-Din Arslan Shah. Contrajo gota, lo que le impidió escribir, por lo que se quedó en su casa rodeado de eruditos y estudiantes. Se dice que completó la mayoría de sus obras mientras estaba enfermo, dictando a sus alumnos {cite:mawsuat-a3lam-ulama-adaba ص268}.
 
 ## Notas para investigadores
-- La entrada se basa en el primer volumen de la *Mawsu'at A'lam al-Ulama' wa al-Udaba'*, una obra de consulta moderna usada aquí solo para los hechos.
-- Sus fechas de nacimiento y muerte no aparecen en las páginas leídas, por lo que no se registran aquí.
-- El número de sus obras (unas dieciséis según la entrada) debe contrastarse con una lista de libros antes de darlo por bueno.
+- El material se basa en la entrada de la "Enciclopedia de Notables" (Volumen Uno), que es una referencia moderna utilizada aquí únicamente para datos reales.
+- Sus fechas de nacimiento y fallecimiento no se mencionaron en las páginas leídas, por lo que no se registran aquí.
+- El número de publicaciones (unos dieciséis libros según la entrada) debe revisarse junto con el índice de libros antes de su aprobación.
 
-## De la biografía del editor en Jami' al-Usul
-En su introducción a [[work/jami-al-usul|Jami' al-Usul]], 'Abd al-Qadir al-Arna'ut da su nombre completo: Majd al-Din Abu al-Sa'adat al-Mubarak b. Muhammad b. Muhammad b. 'Abd al-Karim b. 'Abd al-Wahid al-Shaybani al-Jazari, más tarde de Mosul, conocido como Ibn al-Athir. {cite:jami-al-usul-arnaut-2016 p. 17}
+## De la traducción del editor de Jami' al-Usul
+Abdelkader Al-Arnaout está liderando el camino [[work/jami-al-usul|Coleccionista de Principios]] Su linaje: Majd al-Din Abu al-Sa'adat al-Mubarak ibn Muhammad ibn Muhammad ibn Abd al-Karim ibn Abd al-Wahid al-Shaybani al-Jazari, luego al-Mawsili, conocido como Ibn al-Athir. {cite:jami-al-usul-arnaut-2016 p. 17}
 
-**Nacimiento y formación:** nació en uno de los dos meses de Rabi' del 544 H en [[place/jazirat-ibn-umar|Jazirat Ibn 'Umar]], una ciudad sobre Mosul a tres días de camino, según dice Yaqut; creció allí y estudió con sus eruditos exégesis coránica, hadiz, gramática, lexicografía y fiqh; luego se trasladó en el 565 H a [[place/mosul|Mosul]], donde permaneció hasta su muerte. {cite:jami-al-usul-arnaut-2016 p. 17}
+**Nacimiento y crianza:** Nació en una de las dos fuentes del año quinientos cuarenta y cuatro en [[place/jazirat-ibn-umar|Isla Ibn Omar]], y es una ciudad situada por encima de Mosul con tres días de diferencia, como dice Yaqut. Creció allí y estudió exégesis, hadices, gramática, lengua y jurisprudencia de sus eruditos, y luego, en el año 565 H, cambió a [[place/mosul|Mosul]] Permaneció allí hasta su muerte. {cite:jami-al-usul-arnaut-2016 p. 17}
 
-**Maestros:** leyó literatura con Nasih al-Din Sa'id b. al-Mubarak Ibn al-Dahhan de Bagdad, con [[person/al-azdi-yahya-ibn-sadun|Abu Bakr Yahya b. Sa'dun de Córdoba]] y con el gramático ciego Abu al-Hazm Makki b. al-Rayyan; oyó hadices en Mosul de su predicador Abu al-Fadl 'Abd Allah b. Ahmad al-Tusi y de otros, y en Bagdad, que visitó en peregrinación, de 'Abd al-Wahhab b. Sukayna y de otros; después regresó a Mosul y enseñó allí. {cite:jami-al-usul-arnaut-2016 p. 17}
+**Sus maestros:** Estudió literatura bajo la tutela de Nasih al-Din Sa'id ibn al-Mubarak ibn al-Dahhan al-Baghdadi, y [[person/al-azdi-yahya-ibn-sadun|Abu Bakr Yahya ibn Sa'dun al-Qurtubi]], y Abu al-Hazm Makki ibn al-Rayyan, el gramático ciego; escuchó hadiz en Mosul de su predicador Abu al-Fadl Abdullah ibn Ahmad al-Tusi y otros. Viajó a Bagdad en peregrinación y escuchó a Abd al-Wahhab ibn Sukayna y otros, luego regresó a Mosul y narró allí. {cite:jami-al-usul-arnaut-2016 p. 17}
 
-**Servicio en las cancillerías:** Yaqut refiere, por su hermano Abu al-Hasan, que estuvo al frente de la tesorería de Sayf al-Din Ghazi b. Mawdud, luego de la cancillería de Jazirat Ibn 'Umar, luego fue lugarteniente en la cancillería de Mosul del visir Jalal al-Din al-Isfahani, y luego sirvió a [[person/mujahid-al-din-qaymaz|Mujahid al-Din Qaymaz]], el regente; cuando Qaymaz fue arrestado en el 589 H entró al servicio del atabeg [[person/izz-al-din-masud|'Izz al-Din Mas'ud b. Mawdud]] y después de su hijo [[person/nur-al-din-arslan-shah|Nur al-Din Arslan Shah]], y llegó a ser el hombre principal del Estado: el sultán acudía a su casa cuando él ya no podía caminar. {cite:jami-al-usul-arnaut-2016 p. 18}
+**Servicio en los Diwanes:** Yaqut narra por su hermano Abu al-Hasan que fue la tesorería de Saif al-Din Ghazi ibn Mawdud, luego el Diwan de Jazira Ibn Umar, después fue nombrado diputado en el Diwan en Mosul bajo el visir Jalal al-Din al-Isfahani, y después se vinculó con [[person/mujahid-al-din-qaymaz|Mujahid al-Din Qaimaz]] diputado del reino. Cuando fue arrestado en 589 H, pidió el servicio del Atabeg [[person/izz-al-din-masud|Izz al-Din Masoud bin Mawdud]], luego su hijo [[person/nur-al-din-arslan-shah|Nuruddin Arslan Shah]] Hasta que uno se convirtió en su estado, y el sultán solía visitarle en su casa cuando se sentaba. {cite:jami-al-usul-arnaut-2016 p. 18}
 
-**Rechazo del visirato:** se le ofreció el visirato más de una vez y lo rechazó, explicando que era viejo y que había servido al saber toda su vida; que ni con su máximo esfuerzo podría hacerle justicia; que si un labrador sufriera una injusticia en el rincón más lejano de las tierras del sultán, la injusticia se le imputaría a él; y que el reino no puede gobernarse sin cierta dureza que no le convenía; así que el sultán lo excusó. {cite:jami-al-usul-arnaut-2016 p. 18-19}
+**Su negativa a ser ministro:** Se le ofreció el ministerio varias veces, pero él lo rechazó, disculpándose porque era un gran hombre que sirvió al conocimiento toda su vida. Dijo que si hubiera luchado por la justicia, no habría podido cumplir con su deber. Si hubiera hecho daño a Har en las funciones más extremas del sultán, le habría atribuido su injusticia, y que el rey solo podía mantenerse recto con alguna opresión indigna de él. El sultán lo excusó y le perdonó. {cite:jami-al-usul-arnaut-2016 p. 18-19}
 
-**Enfermedad y retiro:** cuando quedó tullido en los últimos años de su vida, un magrebí lo trató con un ungüento de su propia hechura que empezó a dar resultado; pero pidió a su hermano [[person/ibn-al-athir-izz-al-din|'Izz al-Din 'Ali]] que pagara al hombre y lo despidiera, diciendo que ahora estaba libre de la compañía de emires y sultanes, que acudían a él en lugar de acudir él a ellos, y que deseaba vivir sus días libre y a salvo de la humillación; se quedó en su casa, visitado por eruditos y gobernantes, hasta que murió en Mosul en el 606 H. {cite:jami-al-usul-arnaut-2016 p. 19}
+**Enfermedad y aislamiento:** Cuando estaba en las últimas etapas de su vida, un hombre marroquí le trató con un aceite casero que mostró sus efectos, así que se lo preguntó a su hermano [[person/ibn-al-athir-izz-al-din|Ezzedine Ali]] Quería darle lo que le agradara y gastarlo. Dijo que ahora se sentía cómodo en compañía de príncipes y sultanes, que acudirían a su hogar y no los buscarían. Quería vivir el resto de su vida libre y libre de humillaciones; así que se quedó en casa con eruditos y príncipes hasta que murió en Mosul en el año 606 H. {cite:jami-al-usul-arnaut-2016 p. 19}
 
-**Obras:** entre ellas *al-Nihaya*, sobre las palabras raras del hadiz por orden alfabético; *al-Shafi fi Sharh Musnad al-Shafi'i*; *al-Insaf bayn al-Kashf wa-al-Kashshaf*, que combina los comentarios coránicos de al-Tha'labi y al-Zamakhshari; *al-Badi'* y *al-Bahir fi al-Furuq*, sobre gramática; *Tahdhib Fusul Ibn al-Dahhan*; tratados de aritmética; y *Jami' al-Usul fi Ahadith al-Rasul*. {cite:jami-al-usul-arnaut-2016 p. 17-18}
+**Sus obras:** Entre ellas se encuentran "Al-Nihaya" sobre los raros hadices de las letras del diccionario, "Al-Shafi fi Sharh Musnad Al-Shafi'i", "Al-Insaf bayn Al-Kashf wa Al-Kashshaf", en la que combinó los tafsirs de Al-Thalabi y Al-Zamakhshari, "Al-Badi" y "Al-Bahir fi al-Furuq" en gramática, "Tahdhib Fusul Ibn al-Dahan", "Tratados de Aritmética" y "Jami' al-Usul fi Ahadith al-Rasul." {cite:jami-al-usul-arnaut-2016 p. 17-18}
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta identifica al glorioso Abu al-Sa'adat al-Mubarak ibn Muhammad al-Shaybani al-Jazari, conocido como Ibn al-Athir el erudito del hadic, como uno de los eruditos del hadiz shafi, nacido en 544. Entre sus obras figuran "Jami' al-Usul fi Ahadith al-Rasul", "Al-Nihaya fi Gharib al-Hadith" y "Al-Mustafa wa al-Mukhtar fi al-Supa'iyya wa al-Adhkar." Menciona a sus hermanos, al historiador al-Izz Ali, autor de "Asad al-Ghabah" y "Al-Kamil fi al-Tarikh", que murió en 630, y al escritor Al-Diya Nasrallah, autor de "Al-Mathal al-Sa'ir", que murió en 637 y fecha su muerte en 606. {cite:islamenc 108/10349}.

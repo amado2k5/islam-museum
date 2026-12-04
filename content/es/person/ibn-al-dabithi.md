@@ -2,11 +2,11 @@
 id: person/ibn-al-dabithi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-al-dabithi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-dabithi.md}
 ---
 ## Resumen
-Ibn al-Dabithi, el hafiz, historiador y muqri', nombró a Dabitha una aldea de Wasit; escuchó a Abu Talib al-Kinani, Ibn Shatil, 'Abd al-Mun'im b. al-Farawi y sus discípulos, estudió fiqh con Abu'l-Hasan Ibn al-Buqi, dominó el árabe, ascendió y lideró; extrajo usul y khilaf, se dedicó al hadiz y a sus autores, y compuso una historia de Wasit y un dhayl sobre la obra de Ibn al-Sam'ani, dictando ambos. {cite:shadharat-dhahab p. 185-186}
+Ibn al-Dubaithi fue un memorizador, historiador y recitador, llamado así por Dubaytha, una aldea de la región central; escuchó a Abu Talib al-Kinani, Ibn Shatil y Abd al-Mun'im ibn al-Farawi y estudió con ellos. Estudió jurisprudencia bajo la tutela de Abu al-Hasan ibn al-Buqi, dominó el árabe y dirigió el libro citando el original y el califa, se dedicó a los hadices y sus narradores, escribió la historia de al-Wasit y la transcribió de Ibn al-Sam'ani, y escribió ambos. {cite:shadharat-dhahab p. 185-186}
 
-## Diya' al-Din sobre él
-El hafiz Diya' al-Din al-Maqdisi dijo: «Él es mi shaykh y el último de los numerosos hafiz; jamás vi a nadie como él memorizando las historias, las siras y los días de los hombres». Falleció en la vejez. {cite:shadharat-dhahab p. 185-186}
+## La pérdida de la religión para él
+Hafiz Ziah al-Din Al-Muqaddas dijo: "Él es mi jeikhi y el último de los abundantes memorizadores; Nunca he visto a nadie como él preservando la historia, las biografías y los días humanos." Resultó herido en los últimos años de su vida. {cite:shadharat-dhahab p. 185-186}

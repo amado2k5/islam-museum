@@ -2,11 +2,11 @@
 id: person/ibn-al-raffa-qari
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-al-raffa-qari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-raffa-qari.md}
 ---
 ## Visión general
-Abu'l-Husayn Ibn al-Raffa', el lector, discípulo de Abu'l-Hasan Ibn al-Khashshab; de dulce voz y excelente recitador, fue uno de los mejores lectores de su tiempo junto con Abu 'Abdallah Ibn al-Dajjaji. {cite:muntazam-ibn-al-jawzi j.7 p.227-228}
+Abu al-Husayn ibn al-Rafa, el recitador, discípulo de Abu al-Hasan ibn al-Khashab; tenía una voz suave y excelente en la recitación, y fue uno de los mejores recitadores de su época junto a Abu Abdullah ibn al-Dajaji. {cite:muntazam-ibn-al-jawzi j.7 p.227-228}
 
-## El asunto de al-Usayfir
-En el año 94 [sic: es decir, el siglo IV], al-Usayfir al-Muntafiqi detuvo la caravana del Hajj; los dos lectores se presentaron ante él y les concedió los regalos y el dinero de los peregrinos, más de mil dinares; y cuando Abu'l-Husayn b. Buwayh llegó a Bagdad, los tomó y los preparó para la oración del Tarawih, alternando la dirección, y la gente se entusiasmó con el Tarawih gracias a ellos. {cite:muntazam-ibn-al-jawzi j.7 p.227-228}
+## El asunto del pájaro
+En el año 94 [es decir, siglo IV], al-Asifir al-Muntafiqi levantó el carro de peregrinación; los recitadores entraron en él y entregaron a los peregrinos y dinero más de mil mil dinares a los peregrinos; y cuando Abu al-Husayn ibn Buyah llegó a Bagdad, llevó a la pareja y organizó las oraciones de Taraweeh, alternando entre las cabezas — y la gente empezó a ansiar Tarawih por ello. {cite:muntazam-ibn-al-jawzi j.7 p.227-228}
