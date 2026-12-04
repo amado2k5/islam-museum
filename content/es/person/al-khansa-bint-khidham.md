@@ -2,21 +2,21 @@
 id: person/al-khansa-bint-khidham
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-khansa-bint-khidham.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-khansa-bint-khidham.md}
 ---
 
 ## Resumen
-[[person/al-khansa-bint-khidham|Khansa' bint Khidham]] ibn Khalid al-Ansariyya de Banu Amr ibn Awf; su hadiz está establecido en el Muwatta: su padre la casó contra su voluntad, así que acudió al Mensajero de Dios y él anuló su matrimonio {cite:ibn-hajar-isaba p. 1858}.
+[[person/al-khansa-bint-khidham|Khansa bint Khidham]] ibn Khalid al-Ansariyyah de Banu Amr ibn Awf. Su hadiz en Al-Muwatta' es que su padre se casó con ella mientras no era querida, así que acudió al Mensajero de Alá y resolvió su matrimonio {cite:ibn-hajar-isaba p.1858}.
 
-## Su estado en el momento del matrimonio
-Ibn Hajar señala desacuerdo en la cadena: Malik lo relató de Abd al-Rahman ibn al-Qasim de su padre de Abd al-Rahman y Mujamma', hijos de Zayd ibn Haritha — y al-Thawri divergió en cadena y texto, diciendo: de Abdullah ibn Yazid ibn Wadi'a de Khansa', que ella era virgen entonces, como afirma Ibn Abd al-Barr; Ibn Manda dijo que Ibn Uyayna lo relató de acuerdo con Malik, y Yahya ibn Sa'id lo relató tanto mursal como conectado {cite:ibn-hajar-isaba p. 1858}.
+## Su situación en el momento del matrimonio
+Ibn Hajar menciona un desacuerdo en la narración: Malik lo narró de Abd al-Rahman ibn al-Qasim de su padre de Abd al-Rahman y de la asamblea de los hijos de Zayd ibn Harithah. Al-Thawri discrepó respecto a la cadena y al texto, diciendo: De Abdullah ibn Yazid ibn Wadi'ah de Khansa que ella era temprana en ese momento. Del mismo modo, Ibn Abd al-Barr dijo; y Ibn Mandah dijo que Ibn Uyaynah lo narró y estuvo de acuerdo con Malik, y Yahya ibn Sa'id lo narró como un mursal y cadena conectada {cite:ibn-hajar-isaba p.1858}.
 
-## Relato de Ibn Ishaq
-A través de Ibn Ishaq de Hajjaj ibn al-Sa'ib de su padre por parte de su abuela Khansa': ella había quedado viuda de un hombre, su padre la casó con un hombre de Banu Amr ibn Awf, y Abu Lubaba ibn Abd al-Mundhir la buscó; su relación llegó al Mensajero de Dios, quien ordenó a su padre que la dejara seguir su corazón — se casó con Abu Lubaba y es madre de su hijo al-Sa'ib. Ahmad lo registró {cite:ibn-hajar-isaba p. 1859}.
+## Narración de Ibn Ishaq
+Se narró a través de Ibn Ishaq desde Hajjaj ibn al-Sa'ib por su padre y su abuela Khansa, que ella había estado hermanada con un hombre, y que su padre la casó con un hombre de Banu Amr ibn Awf. Estaba prometida con Abu Lubabah ibn Abd al-Mundhir, y su estatus fue elevado a Mensajero de Alá. Su padre le ordenó seguir sus deseos, así que se casó con Abu Lubabah, que era la madre de su hijo al-Sa'ib. Narrado por Ahmad {cite:ibn-hajar-isaba p.1859}.
 
-## Otros relatos
-Ibn Manda recogió de Abu Hurayra que el padre de Khansa' bint Khidham la casó con un hombre mientras ella era amante de su propio asunto; a ella no le gustó, acudió al Profeta y él dijo: «tu aventura está en tus manos» — entonces Abu Lubaba la buscó y ella le dio al-Sa'ib {cite:ibn-hajar-isaba p. 1859}. Ibn Sa'd recogió de Nafi' ibn Jubayr: "Khansa' bint Khidham quedó viuda de su marido; su padre la casó y ella acudió al Profeta diciéndole: Mensajero de Dios, mi padre me superó, casándose conmigo sin decirme nada — dijo: no hay matrimonio para él; cásate con quien quieras — así que se casó con Abu Lubaba" {cite:ibn-hajar-isaba p. 1859}.
+## Otras novelas
+Ibn Mandah narró de Abu Huraira que Khansa bint Khadham se casó por su padre como hombre y que ella había gobernado sus asuntos, así que eso no le gustaba. Fue al Profeta y le dijo: «Tu asunto está en tus manos». Abu Lubaba le propuso matrimonio, y ella le dio un sa'ib {cite:ibn-hajar-isaba p.1859}. Ibn Sa'd narró de Nafi' ibn Jubayr: "Khansa bint Khadham estaba casada con su marido, y su padre se casó con ella. Ella se acercó al Profeta y dijo: Oh Mensajero de Alá, mi padre me echa de menos, así que se casó conmigo sin avisarme." Él dijo: "No hay matrimonio para él; cásate con quien quieras." Así que se casó con Abu Lubabah {cite:ibn-hajar-isaba p.1859}.
 
-## Nota
-En algunas cadenas aparece su nombre como "Khunas" (con un damma, aligerado) {cite:ibn-hajar-isaba p. 1859}.
+## Alerta
+En algunas narraciones, aparece como 'Khannas' (con un damma diluido al principio) {cite:ibn-hajar-isaba p.1859}.

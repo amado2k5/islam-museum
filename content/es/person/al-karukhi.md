@@ -2,8 +2,14 @@
 id: person/al-karukhi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-karukhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-karukhi.md}
 ---
 ## Visión general
-Abu'l-Fath al-Karukhi 'Abd al-Malik b. 'Abdallah al-Harawi, de Karukh, una ciudad cerca de Herat, el hombre justo, transmisor del Jami' de Tirmidhi; escrupuloso y digno de confianza, escribió una copia del Jami' y la dotó, vivió de la copia y la transmitió en Bagdad y La Meca; vivió ochenta y seis años y murió en Dhu'l-Hijja 548. {cite:shadharat-dhahab p. 628}
+Abu al-Fath al-Karukhi, Abd al-Malik ibn Abd Allah ibn Abi Sahl al-Harawi, el hombre justo y transmisor de la Jami' de al-Tirmidhi. Su nisba es Karukh, un lugar en las cercanías de Herat. Ibn al-Imad lo enumera entre las muertes del año 548 H. {cite:shadharat-dhahab vol. 6 p. 244}
+
+## Su transmisión y medios de vida
+Era escrupuloso y digno de confianza; escribió un ejemplar del Jami y lo dotó, vivía copiando manuscritos y narraba hadices en Bagdad y La Meca. {cite:shadharat-dhahab vol. 6 p. 244}
+
+## Su muerte
+Vivió ochenta y seis años y murió en Dhu al-Hijja. {cite:shadharat-dhahab vol. 6 p. 244}

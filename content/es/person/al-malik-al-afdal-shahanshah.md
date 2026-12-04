@@ -2,11 +2,11 @@
 id: person/al-malik-al-afdal-shahanshah
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-malik-al-afdal-shahanshah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-malik-al-afdal-shahanshah.md}
 ---
 ## Visión general
-Abu'l-Qasim Shahanshah, con el título de al-Malik al-Afdal, hijo del emir al-Juyush Badr al-Jamali, asumió el visir en lugar de su padre durante la enfermedad de este último, nombró a al-Musta'li Ahmad en sustitución de su padre al-Mustansir y permaneció como visir. Era un hombre de excelente administración y juicio decisivo. {cite:wafayat-ayan}
+Abu al-Qasim Shahanshah, apodado rey al-Afdal, hijo del emir de los ejércitos Badr al-Jamali, asumió el cargo de visir en lugar de su padre durante su enfermedad, nombró a al-Musta'li Ahmad en lugar de su padre al-Mustansir y permaneció como visir—un hombre de buena administración y gobierno decidido. {cite:wafayat-ayan}
 
 ## Su asesinato
-Fue él quien colocó a al-Amir b. al-Musta'li en el lugar de su padre, gobernó su reino y lo confinó, impidiéndole disfrutar de la vida, lo que impulsó a al-Amir a planear su asesinato. Un grupo de hombres lo atacó y lo mató. Solía residir en Egipto, en Dar al-Malik, en la desembocadura del Nilo. {cite:wafayat-ayan}
+Fue él quien colocó al príncipe ibn al-Mustali en el lugar de su padre, gestionó su estado y lo encarceló, impidiendo que fuera perdonado—lo que llevó al príncipe a trabajar para matarlo; una banda se abalanzó sobre él y lo mató. Vivió en Egipto, cerca de la casa del rey a orillas del Nilo. {cite:wafayat-ayan}
