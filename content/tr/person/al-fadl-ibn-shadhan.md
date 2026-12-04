@@ -2,11 +2,11 @@
 id: person/al-fadl-ibn-shadhan
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-01, source: content/ar/person/al-fadl-ibn-shadhan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/person/al-fadl-ibn-shadhan.md}
 ---
 ## Genel Bakış
-Bu bir İmam ve bir Şii, bir alimdir. Kayıt, el-Zerkali tarafından belirtilen şekilde geçmektedir: El-Fadl ibn Şadhan ibn el-Halil, Ebu Muhammed el-Azdi el-Nesaburi, bir ilahiyatçı ve İmamiyiye'nin hukukçularından biri; 260 Hicri / 874 yılında ölmüştür ve doğum yılı belirtilmemiştir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149}.
+Bu, Şii'den gelen bir İmam âlimidir. Biyografi, el-Zerkali'nin de belirttiği gibi, el-Fadl bin Şadhan bin el-Halil, teoloji alimi ve İmamiyye'nin hukukçularından biri olan Ebu Muhammed el-Azdi el-Nisaburi; 260 Hicri'de, yani 874 M.S.'de ölmüştür ve el-Zerkali doğum yılından bahsetmemektedir. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149}
 
 ## Eserleri
-El-Zerkali, "El-Ridha ala İbn Kerem," "El-İman," "İslam Mesleği", "El-Rida 'ala el-Damgha el-Tanvaniyya", "El-Ridha 'ala el-Ghalaat," "Tevhid" ve "El-Rida 'ala el-Abtiniya ve el-Qurmiyye" dahil olmak üzere yaklaşık 180 kitabı olduğunu söylüyor. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149}.
+El-Zarkali, "İbn Kerem'in Çürütmesi", "İnanç", "İslam'ın Sınavı", "İkili Argümanın Çürütülmesi", "Aşırılıkçıların Çürütülmesi", "Tek Tanrıcılık" ve "Batiniye ve Karmatlıların Reddi" gibi yaklaşık 180 kitap yazdığını söylüyor. {cite:alam-zirikli-dar-al-ilm-2002 vol. 5 p. 149}

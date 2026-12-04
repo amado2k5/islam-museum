@@ -2,8 +2,8 @@
 id: person/abd-al-rahman-ibn-awf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/abd-al-rahman-ibn-awf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/person/abd-al-rahman-ibn-awf.md}
 ---
 
 ## Özet
@@ -24,7 +24,10 @@ Aktif [[person/abu-bakr|Ebu Bekir]] İslam'a geçtikten sonra yaptığı çağr�
 ## Burada bahsedilmeyenler
 Kitabın bu bölümü sadece erken İslam'ından bahseder; tüm raporları kitap ve diğer kaynaklardan kendi yerlerinde tamamlanmıştır.
 
-## Genç ziyaretçiler için
+## Daha ayrıntılı
+Kaynaklar nadir bir servet doğruluğuna sahiptir: her yaşayan Bedri'ye dört yüz dinar bağışlamıştır—yüz adam, kırk bin dinar—elli bin sadaka ve bin at, dört eşinin her birine 80.000–100.000 dinar bırakmış, böylece sadece likit mal varlığı yaklaşık iki buçuk milyon dinar civarındaydı (İbn Abi Şeybe 37412; İbn Said 3/135; el-Siyar el-Dhahabi'den). Osman payını kabul ederken şöyle dedi: "Abdülrahman iyi ve bereketli servete sahiptir; ondan yemek şifadır."
+
+
 Abdurrahman bin Avf, Peygamber'e inanan ilk kişilerden biriydi. Arkadaşı Ebu Bekir onu davet etti ve İslam'ı benimsedi. O, İslam'dan önce gelen sekiz kişiden biriydi.
 
 ## Şeyh Ömer Abdul Kafi'ye Öğreten Kişi: Değerli Din
@@ -49,3 +52,9 @@ Alıntı yapıyor [[person/al-dhahabi|Altın]] Talha ibn Abdülrahman ibn Awf'un
 Ve Sahih el-Buhari'den rivayet eder [[person/sad-ibn-ibrahim-al-zuhri|Saad bin İbrahim]] Babası sayesinde İbn Awf, hizmetkarları arasında sade giysileri nedeniyle tanınmıyordu. {cite:assabile-mosaad-anwar the-ten-promised-paradise/ep05 00:17:00}, ve oruç tutarken ona yiyecek getirildiği, bu yüzden ağladığı ve şöyle söylendiği söylendi [[person/musab-ibn-umayr|Musab bin Umair]] Kendisinden daha iyiyken öldürüldü, bu yüzden başını örten ve bacaklarını açıkta bırakan bir pelerin ile örtüldü [[person/hamza|Hamza]], iyi işlerinin bu dünyada onlar için acele edildiğinden korkarak yemeği bıraktı {cite:assabile-mosaad-anwar the-ten-promised-paradise/ep05 00:17:30}. Ahmed ve İbn Majah'a atfedilen bir hadise atıfta bulunarak, görünüşteki sadeliğin inancın bir parçası olduğunu, giyimde alçakgönüllülük olarak yorumlandığını ve giyimde savurganlığı yasakladığını, iyi kıyafetlerin giyinmenin ise caiz olduğunu belirtir {cite:assabile-mosaad-anwar the-ten-promised-paradise/ep05 00:21:30}, ve Al-Tirmidhi ile Al-Hakim'den, Al-Albani'nin iyi katılımıyla şöyle der: Tanrı'nın önünde alçakgönüllülükten güzel giysiler bırakan ve bunu yapabilen, Tanrı Diriliş Günü'nde tüm yaratıkların başları üzerinde onu inanç giysilerinden istediği gibi seçmesi için çağıracaktır {cite:assabile-mosaad-anwar the-ten-promised-paradise/ep05 00:22:00}.
 
 Al-Siyar'daki Al-Dhahabi'den, Abd al-Rahman ibn Azhar'dan Osman'ın hastalandığı ve efendisine emrettiği anlatılır [[person/humran-ibn-aban|kırmızı]] ardından Abd al-Rahman ibn Awf'a yemin yazmak için. Bunu duyunca, kürsü ile mezar arasında durdu ve Osman'ın kendisinden önce onu öldüreceğine söz verdiğini Allah'a dua etti, ancak yaklaşık altı ay önce öldü {cite:assabile-mosaad-anwar the-ten-promised-paradise/ep05 00:18:30}. Bunu Ebu Bekir ile Ömer arasındaki döneme benzetir ve Osman'ın dönemin dilinde yaklaşık altmış devleti yönettiğini söyler; İbn Awf'ın emirlikteki çilesini tamamlar {cite:assabile-mosaad-anwar the-ten-promised-paradise/ep05 00:19:00}. Al-Dhahabi'den bildirildiğine göre, en iyi eserlerinden biri bir dönem kendini bu konudan izole etmesidir [[event/shura-council-of-uthman|Şura Konseyi]] Ulus için kararlı ve sözleşmeli insanların önerdiği kişileri seçti ve otoriteyi sevseydi, bunu kendisi ya da kuzeni için yapardı [[person/saad-ibn-abi-waqqas|Saad bin Abi Waqkas]] {cite:assabile-mosaad-anwar the-ten-promised-paradise/ep05 00:20:30}. El-Hakim'den, El-Busiri'nin aktarım zincirini doğruladığını söyler; İbrahim ibn Abdurrahman ibn Avf'tan, babasının hastalığı sırasında bayıldığını ve öldüğünü sandığını anlatır. Bilinci yerine geldiğinde, iki sert adamın onu yargılamaya gittiğini bildirdi. Bir adam onları karşıladı ve gönderilmelerini emretti, çünkü annelerinin rahmindeyken mutluluk ve bağışlamaya mahkum olanlardan biriydi ve oğullarının Allah'ın istediği kadar ondan hoşlanacaklarını söyledi {cite:assabile-mosaad-anwar the-ten-promised-paradise/ep05 00:22:30}. 32 Hicri yılında, Osman zamanında öldüğü ve onun için dua edip gömüldüğü belirtilir [[place/baqi-al-gharqad|Al-Baki'de]] {cite:assabile-mosaad-anwar the-ten-promised-paradise/ep05 00:24:30}, ve [[person/ali-ibn-abi-talib|Bana]] Cenazesinde dünyanın barışını fark ettiğini ve onun sorunlarından önce geldiğini söyledi {cite:assabile-mosaad-anwar the-ten-promised-paradise/ep05 00:24:30}.
+
+## Daha ayrıntılı
+Zenginliğin vicdan vardır. Medine toprakları, yedi yüz deveden oluşan kervanı tarafından sarsıldığında ve Aişe, Peygamber'in mal-mülkü için sevgiyle cennete gireceğini hatırlattığında, hemen tüm kervana sadaka verdi (Ahmed 24834). 32 Hile yılında öldüğünde, vasiyetnamede şöyle deniyordu: her yaşayan çocuk için dört yüz dinar — yüz adam kırk bin dinar — ve Allah için elli bin dinar ve bin at; ancak lütuf o kadar büyüktü ki, bıçakları baltayla kesilerek elleri yaralanana kadar bu yüzden dört karısının her biri fiyatın her payı için seksen ila yüz bin dinar arasında pay aldı (İbn Sa'd, El-Tebaqat 3/136).
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onu, Fil Yılı'ndan on yıl sonra doğan Ebu Muhammed el-Kuraşi el-Zuhri olarak tanımlar. Cennetle tanınan on kişiden biri ve Şura Konseyi'nin altı üyesinden biridir. Dar al-Arqam'a girmeden çok önce İslam'a geçti, iki göçten geçti ve Bedr'e tanık oldu {cite:islamenc 108/10211}.
