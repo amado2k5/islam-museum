@@ -1,0 +1,15 @@
+id: enc-family-quranenc-scope
+lane: "enc-family"
+class: "licence"
+modality: "website"
+question: "Beyond the four translations already republished on the site, may the museum take the text of further QuranEnc translations or tafsir sets (the Arabic Muyassar and Mukhtasar tafsir, other translations in the seven museum languages), or only facts about them?"
+options:
+  - "Facts and metadata only (translator, publisher, version, language, number of verses), no translation or tafsir text in the graph"
+  - "Further translations republished whole under the site's seven conditions as third-party content outside data/, like the four already displayed"
+  - "Tafsir text used as a source for own-words prose, cited by translation key and version"
+evidence:
+  - "QuranEnc API v1 lists 78 translation sets, 15 of them in the museum's languages (en 3, fr 2, es 3, tr 3, id 3, ur 1), read 4 Dec 2026."
+  - "The site's seven conditions forbid any modification, addition or deletion and require the version number to be kept; they are not a CC0 or CC BY-SA licence."
+  - "Qur'an text is never typed or taken from this site (AGENTS.md); Tanzil is the only source."
+proposed_action: "Hold; do metadata and facts only (option 1) until the founder rules. The lane's QuranEnc stage is last in the order."
+source: "enc-family coordinator, 2026-12-04"
