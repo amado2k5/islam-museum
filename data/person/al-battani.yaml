@@ -96,13 +96,18 @@ sources: [source/nallino-albatenii-opus-astronomicum, source/muruj-al-dhahab, so
 external_ids: { wikidata: Q11079, viaf: "97655156", openiti: "0317IbnJabirBattani" }
 provenance:
   layer: own-research
-  source: "source/nallino-albatenii-opus-astronomicum, Latin preface scan pp. 16–71 (printed VII–LXII); source/muruj-al-dhahab p. 519"
-  generated_by: "Claude Code (OCR-harvest worker I)"
+  source: source/nallino-albatenii-opus-astronomicum, Latin preface scan pp. 16–71 (printed VII–LXII); source/muruj-al-dhahab p. 519
+  generated_by: Claude Code (OCR-harvest worker I)
   model: claude-opus-5-5
   run: ocr-harvest-2026-11-04
-  note: "Enriched from the earlier record by Devin (SWE-2 Medium), prose-fill-persons-batch27."
+  note: Enriched from the earlier record by Devin (SWE-2 Medium), prose-fill-persons-batch27.
   extensions:
-    - { generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b29", source: "Primary Arabic/Latin chapter3 and actual identity argument/opening; added bounded sine-table tie and trilingual sections, preserving Claude/Devin prose and labelled older views" }
+  - generated_by: Copilot SDK in VS Code
+    model: unknown
+    run: inventions-p3-b29
+    source: Primary Arabic/Latin chapter3 and actual identity argument/opening; added bounded sine-table tie and trilingual sections, preserving Claude/Devin prose and labelled older views
+  extra_runs:
+  - farghani-389-577 (claude-haiku-5-5, Claude Code)
 importance: 2
 status:
   review: published
