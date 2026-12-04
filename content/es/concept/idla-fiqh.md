@@ -2,10 +2,10 @@
 id: concept/idla-fiqh
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/idla-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/idla-fiqh.md}
 ---
 ## Significado
-En el léxico, idla significa bajar un cubo a un pozo para sacar agua, y la palabra se usó entonces figurativamente para referirse a arrojar algo. Uno «presenta» un argumento (adla bi-hujjatihi) cuando lo expone, «entrega» su propiedad (adla ilayhi bi-malihi) cuando la entrega, y se vincula con el difunto por filiación (adla ila al-mayyit bil-bunuwwa) cuando se une a él mediante ese vínculo. El uso que hacen los juristas no se aparta de este sentido léxico. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2004}
-## Norma general y dónde se discute
-Los juristas utilizan la palabra principalmente en los capítulos sobre herencia y custodia, donde idla por descendencia significa el vínculo que une a una persona con el difunto o con el menor bajo custodia. Priorizan a quien se conecta directamente sobre quien se conecta a través de otro, y a quien se conecta por dos líneas sobre quien se conecta por una sola línea. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2004}
+En el diccionario, creed significa bajar un cubo a un pozo para extraer agua, y la palabra se usaba figuradamente para enviar cualquier cosa hacia abajo. Se presenta un argumento (adl bil-hujjah) al presentarlo, se "entrega" las posesiones (adl al-ilihi bil-malhi) al presentarlas, y se conecta al fallecido con el hijo (adl excepto el difunto por hijo) cuando se le conecta a través de ese vínculo. El uso de juristas no va más allá de este significado léxico. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2004}
+## Juicio general y dónde discutir
+Los juristas suelen emplear la palabra en los capítulos sobre herencia y custodia, donde significa un idla por linaje —la conexión que une a una persona con el fallecido o con el niño detenido. Clasifican a quienes se conectan directamente con alguien que se conecta a través de otro, y que conectan dos líneas antes que a quienes conectan a una línea. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.2004}
