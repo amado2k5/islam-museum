@@ -2,12 +2,12 @@
 id: person/ali-ibn-sahl-al-isfahani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ali-ibn-sahl-al-isfahani.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ali-ibn-sahl-al-isfahani.md}
 ---
 ## Resumen
-Abu al-Hasan Ali ibn Sahl al-Isfahani al-Sufi, un erudito unido a Dios y preservado en la virtud, que se disciplinó hasta refinarlo, pasó días sin comer y pasó noches de pie. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da un aviso en [[work/hilyat-al-awliya|Hilyat al-Awliya]] (impreso número 687, páginas 404 y 405). {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
+Abu al-Hasan Ali ibn Sahl al-Isfahani al-Sufi, un erudito unido a Dios y preservado en la virtud, que disciplinó su propio ser hasta perfeccionarlo, pasó días sin comer y pasó noches de pie. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da un aviso en [[work/hilyat-al-awliya|Hilyat al-Awliya]] (número impreso 687, páginas 404 y 405). {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
 
 ## Su disciplina
 Abu Hamid Ahmad ibn Rustam, citado como fuente, afirma que Alí fue uno de los ayudados a oponerse al yo. Había sido criado en lujo y comodidad, y su disciplina lo refinaba; a veces le mantenía sin comer durante veinte días, durante los cuales permanecía de pie durante toda la noche. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/404}
