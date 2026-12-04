@@ -4,8 +4,12 @@
 **Official sources (read 4 Dec 2026):** docs.github.com/en/sponsors — "About GitHub
 Sponsors"; "Setting up GitHub Sponsors for your personal account"; GitHub Sponsors
 Additional Terms.
-**Prepared 4 December 2026. Status: prepared up to the founder-only payout/tax
-steps; nothing enrolled.**
+**Prepared 4 December 2026. Status: ENROLMENT COMPLETE — the founder's Sponsors
+profile is live at https://github.com/sponsors/amado2k5 (verified 4 Dec 2026 by
+reading the live page, which carries his own profile text). The founder completed
+enrolment himself; this package's earlier "nothing enrolled" rested on an
+inference from the missing `.github/FUNDING.yml` and was wrong. The setup
+sequence, profile copy and tier proposal below are retained as reference.**
 
 ## Eligibility — confirmed
 
@@ -20,7 +24,7 @@ from organization accounts. Stripe Connect payouts land on the **22nd of the
 month**. Sponsorship income is the founder's personal income for Canadian tax
 purposes; the W-8BEN below is a US withholding form, not a Canadian filing.
 
-## Setup sequence (official order) — what the founder does
+## Setup sequence (official order) — what the founder does (completed by the founder; retained as reference)
 
 1. **Enable 2FA** on the GitHub account (mandatory before enrolment).
 2. github.com/sponsors → **Get sponsored** (personal account) → contact information
@@ -42,8 +46,9 @@ purposes; the W-8BEN below is a US withholding form, not a Canadian filing.
 8. **Request approval** (final documented step).
 
 Steps 6–7 are exactly the banking/tax-identity steps the founder reserved to
-himself; everything else is prepared here. Estimated founder time: ~1 hour plus
-the review wait.
+himself; everything else is prepared here. **The founder has since completed the
+sequence himself — the profile is live (verified 4 Dec 2026) — so this section
+now stands as reference only.**
 
 ## Profile copy — paste-ready
 
@@ -80,17 +85,17 @@ thank-you tiers. A published tier's price cannot be edited — retire and recrea
 instead. Suggested goal: "$500/month toward running costs" with the introduction's
 cost framing. Tiers are optional in the program; publishing none is also fine.
 
-## `.github/FUNDING.yml` — DRAFT, docs only
+## `.github/FUNDING.yml` — landed in the repo (4 Dec 2026)
 
-⚠ This file is drafted here only. It is **not** created in the repo root by this
-package; the founder approves before it lands at `.github/FUNDING.yml`.
+This draft landed at `.github/FUNDING.yml` in the repository with the Sponsors
+correction of 4 Dec 2026, once the founder's enrolment had been verified live.
 
 ```yaml
 github: [amado2k5]
 ```
 
 (That single line is the whole file: it points the repo's Sponsor button at the
-founder's personal Sponsors profile once enrolment is live. Do not add other
+founder's personal Sponsors profile, which is live. Do not add other
 platform keys that do not exist.)
 
 ## Evidence list

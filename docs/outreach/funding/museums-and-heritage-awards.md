@@ -8,9 +8,33 @@ two ceremony tickets (GBP 256 + VAT each) must be bought — a founder decision,
 an agent one.
 
 Prepared 4 December 2026. The entry copy on file (`entry-copy-v3.md`, 15 November
-2026, "honest basis") is well built; what it needs by January is a **figures
-refresh and three flagged repairs**, not a rewrite. Nothing here has been entered
-in the portal. The founder edits and submits.
+2026, "honest basis") is well built; what it needed was a **figures refresh and
+three flagged repairs**, not a rewrite. **The refresh was entered in the portal
+on 4 December 2026 by Muse at the founder's direction** (entry updated and
+saved; still "Submitted, Paid") — see the record immediately below. The
+classroom-evaluation item (§2 item 1) remains a founder decision for January.
+
+## Entered in the portal — 4 December 2026
+
+The refresh in §1 **was entered in the portal on 4 December 2026 by Muse at the
+founder's direction**: entry 2636-Digital on mandhawards.awardsplatform.com was
+updated and saved, and remains **"Submitted, Paid"**; it is still editable until
+29 January 2027. Refreshed to the 4 December figures: Brief overview, Overall
+Objective, Implementation, Creativity, Outcome and Income & Expenditure —
+91,634 records; seven language editions; 67.4% of records in draft status (with
+the 61,812 figure stated in Outcome); the licence split (data CC0 / prose
+CC BY-SA 4.0 / code MIT); "sells nothing" replaced with a truthful gift-shop
+line, with no income figures stated; and "five weeks into its first year"
+replaced with "opened on 11 October 2026".
+
+**Not added** — the fields sit at 248–249 of their 250-word limits: Tranco
+#426,365, the Cloudflare Radar Top 100K tier, the 12.68M pageviews, and the
+expanded record form (26 classes / 1,868 stubs / 128,275 edges / 279,675 prose
+files).
+
+**Left exactly as submitted:** the classroom-evaluation paragraph in Outcome
+(§2 item 1) — whether the evaluation happened, and what replaces that paragraph,
+remains a founder decision for January.
 
 ## 1. Figures refresh (replace the 15 November numbers)
 
@@ -33,7 +57,8 @@ All figures re-read 4 December 2026 from `docs/coverage.md` and
    replace this paragraph before the final deadline." If no evaluation has run by
    January, that sentence must come out or be reworded — an unkept promise in a
    judged entry is worse than the honest gap it replaced. **Founder to confirm
-   whether the evaluation happened.**
+   whether the evaluation happened.** The paragraph was left exactly as submitted
+   in the portal refresh of 4 Dec 2026.
 2. **Income & Expenditure: "sells nothing".** V3 says the museum "sells nothing"
    and support is "optional donations through public platforms". Since then the
    gift shop at shop.islam.museum has gone live with a supplier catalogue
@@ -43,10 +68,15 @@ All figures re-read 4 December 2026 from `docs/coverage.md` and
    no-legal-entity position (GOVERNANCE.md: none exists). **Founder to state the
    shop's true income position for the entry** — agents do not guess at income
    figures — and to settle the storefront beneficiary wording separately.
+   **Update (4 Dec 2026):** the "sells nothing" line was replaced in the portal
+   with a truthful gift-shop line (no income figures entered); the income
+   position and the beneficiary wording remain the founder's to settle.
 3. **Licence line.** V3's overview says "The dataset is CC0" and the team field
    omits the prose licence. The reconciled line (`docs/outreach/unesco-2027/
    claims-corrections.md` F8) is the three-part one: **data CC0, prose CC BY-SA
    4.0, code MIT** — the founder picks the one wording and uses it everywhere.
+   **Update (4 Dec 2026):** the three-part line was entered in the portal in the
+   refresh of the same day.
 
 ## 3. What is NOT missing
 

@@ -34,12 +34,12 @@ eligibility.
 
 | # | Program | Decision | Why this rank |
 |---|---|---|---|
-| 1 | GitHub Sponsors (B4) | **Pursue** — enrolment prepared; payout onboarding is founder-only | Free, unblocked, the payout rail other programs expect |
+| 1 | GitHub Sponsors (B4) | **Enrolled** — profile live (verified 4 Dec 2026) | Free, unblocked, the payout rail other programs expect |
 | 2 | GitHub Secure Open Source Fund (B3) | **Submitted** 4 Dec 2026 | US$10,000 + $10,000 Azure credits; rolling; one form |
 | 3 | OpenAI Codex for Open Source (C7) | **Submitted** 4 Dec 2026 | 6 months ChatGPT Pro + API credits; one short form; long shot |
 | 4 | Claude for Open Source (C6) | **FILED 4 Dec 2026** | 6 months of Claude Ultra/Max (see discrepancy note) |
 | 5 | DPGA (A1) | **Under review** — corrections note ready to send | Binary review; licences fit exactly; day 48 of a nominal 30-day target |
-| 6 | Museums + Heritage Awards 2027 (A2) | **Submitted** — refresh package prepared | Editable until 29 Jan 2027; shortlist ~10–20% |
+| 6 | Museums + Heritage Awards 2027 (A2) | **Submitted** — refresh entered in the portal 4 Dec 2026 | Editable until 29 Jan 2027; shortlist ~10–20% |
 | 7 | Devin Open Source Initiative (C8) | Prepare-for-later — probe the form first | $500 ACUs for a tool already in daily use; liveness unconfirmed |
 | 8 | NLnet Restack (C9) | Watch — founder-written proposal only | €5k–€50k, but NLnet's GenAI policy bars AI-written proposals |
 | 9 | Wikimedia Rapid Fund (F) | Prepare-for-later | US$500–$5,000; needs a Wikimedia-scoped sub-project + community partner |
@@ -84,17 +84,22 @@ eligibility.
 - **Status:** SUBMITTED. Category **"Best Digital Experience – Global"** (verified
   in `docs/outreach/`; eligibility confirmed by the Awards Director 21 Oct 2026).
   **Editable until 29 January 2027.** Ceremony London, 12 May 2027; if shortlisted,
-  two tickets at GBP 256 + VAT each are obligatory — a founder decision.
+  two tickets at GBP 256 + VAT each are obligatory — a founder decision. The
+  figures refresh was entered in the portal on 4 Dec 2026 by Muse at the
+  founder's direction (entry updated and saved; still "Submitted, Paid").
 - **Full package:** `museums-and-heritage-awards.md` in this folder — figures
   refresh table (63,078 → 91,634 records; 3 → 7 languages; Tranco/Radar/Cloudflare
-  figures with the "Cloudflare metrics ≠ people" caveat) and three flagged founder
-  repairs that must not be silently patched: (1) the entry's promise that
-  classroom-evaluation results "will replace this paragraph before the final
-  deadline" — founder to confirm whether the evaluation happened; (2) the entry's
-  "sells nothing" line — the gift shop at shop.islam.museum is now live, and the
-  storefront's beneficiary wording conflicts with the no-entity position;
-  (3) the licence line — use the reconciled three-part line (data CC0 · prose
-  CC BY-SA 4.0 · code MIT).
+  figures with the "Cloudflare metrics ≠ people" caveat) and three flagged
+  repairs. The refresh was entered in the portal on 4 Dec 2026 at the founder's
+  direction: the fields now carry the 4 Dec figures, the three-part licence line
+  (data CC0 · prose CC BY-SA 4.0 · code MIT) and a truthful gift-shop line in
+  place of "sells nothing" (no income figures); the Tranco/Radar/pageview
+  figures were left out for word limits. Still founder decisions: (1) the
+  entry's promise that classroom-evaluation results "will replace this paragraph
+  before the final deadline" — the paragraph was left exactly as filed, and the
+  founder is to confirm whether the evaluation happened, by January; (2) the
+  shop's true income position, and the storefront's beneficiary wording, which
+  conflicts with the no-entity position.
 - **Odds:** shortlist plausible, win unlikely — **~10–20% for a shortlist place**.
   The highest-value January action is real evaluation evidence, not more copy.
 - **Correction to the original brief:** the entry is not merely "eligible, entries
@@ -130,8 +135,9 @@ eligibility.
   fetch on 4 Dec 2026; the field list was reconstructed from the search-indexed
   copy of the same form cross-checked against its earlier version — **verify
   field-by-field in the live form at submission**. Payment runs through GitHub
-  Sponsors, so Sponsors enrolment (B4) is effectively required before payout even
-  though the README requires only residence in a supported region.
+  Sponsors, so the Sponsors payout rail (B4) must be in place before payout even
+  though the README requires only residence in a supported region — and the
+  founder's enrolment is in fact complete (see B4).
 - **Effort:** 30–60 minutes. **Decision: PURSUE.** Full package:
   `github-secure-open-source-fund.md`. **Odds: low** until GitHub-side traction
   grows; the rolling design means applying now costs nothing and the application
@@ -144,6 +150,13 @@ eligibility.
 
 ## B4 — GitHub Sponsors (individual, Canada)
 
+- **Status: ENROLLED.** The founder's Sponsors profile is live at
+  https://github.com/sponsors/amado2k5 (verified 4 Dec 2026, read from the live
+  page, which carries his own profile text). This corrects this register's
+  earlier inference — drawn from the absence of `.github/FUNDING.yml` — that
+  enrolment was probably not set up; the profile existed all along. The
+  `.github/FUNDING.yml` itself was added to the repo with this correction, so
+  the repository's Sponsor button now points at the profile.
 - **Official sources (read 4 Dec 2026):** docs.github.com/en/sponsors (About GitHub
   Sponsors; Setting up GitHub Sponsors for your personal account; Sponsors
   Additional Terms).
@@ -158,14 +171,15 @@ eligibility.
   registration or fiscal sponsor is required for a personal account.
 - **Qualify: YES.** **Deadline/cap:** none; tiers capped at US$12,000/month.
   **Effort:** ~1 hour plus GitHub's review (a few days).
-- **Founder-only steps (guardrail):** setup requires choosing the payout route at
+- **Founder-only steps (guardrail):** setup required choosing the payout route at
   sign-up (bank account via Stripe Connect — the fiscal-host choice is hard to
   change later), entering Stripe Connect identity details (hard to correct after
-  submission), and filing **Form W-8BEN** as a non-US resident. These are the
-  founder's to complete; everything else is prepared in `github-sponsors.md`
-  (profile copy, tier proposal, and the `.github/FUNDING.yml` draft — **drafted in
-  docs only; the repo-root file is not changed without the founder's approval**).
-- **Decision: PURSUE — first in the cluster.**
+  submission), and filing **Form W-8BEN** as a non-US resident. The founder
+  completed enrolment himself — the profile is live (see the status line above).
+  `github-sponsors.md` retains the prepared profile copy and tier proposal as
+  reference, and the `.github/FUNDING.yml` it drafted has now landed in the repo
+  with this correction.
+- **Decision: DONE — enrolled; profile live.**
 
 ## B5 — GitHub Copilot Pro, free for open-source maintainers
 
@@ -422,7 +436,7 @@ Full analysis in `nonprofit-and-fiscal-sponsorship.md`. Headlines:
 | GitHub Secure Open Source Fund (B3) | 4 Dec 2026, 10:08 a.m. EST | Submitted via the official Microsoft Form linked from the program README. Confirmation shown: "Thank you for applying to the GitHub Secure Open Source Fund. If your project is a fit for the program, we will be sure to reach out and contact you." No reference number issued. |
 | OpenAI Codex for Open Source (C7) | 4 Dec 2026, 10:17 a.m. EST | Confirmation shown: "Thanks for your submission! We'll be reviewing entries and will reach out if you're selected. We appreciate your interest." No reference number issued; selected applicants are notified by email at ahamdy@gmail.com. |
 
-**Secure Fund — as submitted (4 Dec 2026):** general security level Intermediate (the form's scale; the package said Medium); AI security level Intermediate (founder's own answer, given 4 Dec); the underrepresented-in-tech answer is the founder-approved text composed at his direction from his three chosen drafts; GitHub Sponsors answered "No" (enrolment not yet live); the attestation covered current GitHub/Microsoft employment/contractor status only. Application stays eligible for all future sessions (rolling program).
+**Secure Fund — as submitted (4 Dec 2026):** general security level Intermediate (the form's scale; the package said Medium); AI security level Intermediate (founder's own answer, given 4 Dec); the underrepresented-in-tech answer is the founder-approved text composed at his direction from his three chosen drafts; GitHub Sponsors answered "No" — **in error**: the founder is in fact enrolled in GitHub Sponsors and his profile is live at https://github.com/sponsors/amado2k5 (verified 4 Dec 2026); the research had inferred "not set up" from the absence of `.github/FUNDING.yml`, and the live profile was not checked before submission. No corrected resubmission will be filed — the error understates the applicant's position, and a duplicate application is the greater risk — unless the founder directs otherwise; the attestation covered current GitHub/Microsoft employment/contractor status only. Application stays eligible for all future sessions (rolling program).
 
 **Codex — as submitted (4 Dec 2026):** the live form contained only six fields — first name Ahmed, last name Abdel Aal, email ahamdy@gmail.com, GitHub username amado2k5, repository URL https://github.com/amado2k5/islam-museum, role Primary maintainer. The live form has NO Organization ID field, no benefits-selection field and no free-text fields, so the package's prepared narrative answers could not be entered anywhere (this corrects the package's corroborated field list, which came from OSS.Fund and walkthroughs). The form's Cloudflare Turnstile rejected the cloud browser on every attempt; the submission succeeded from the founder's own Mac Chrome.
 
@@ -434,9 +448,9 @@ under SUBMITTED above. Nothing remains outstanding in this category.
 ### PREPARED-ONLY (not submitted, with the reason)
 | Program | Reason |
 |---|---|
-| GitHub Sponsors (B4) | Stops at founder-only steps: Stripe Connect payout onboarding, identity details, W-8BEN (guardrail: banking/tax-identity). Profile copy, tiers and FUNDING.yml draft prepared in `github-sponsors.md`. |
+| GitHub Sponsors (B4) | **Enrolment COMPLETE** — the founder's profile is live at https://github.com/sponsors/amado2k5 (verified 4 Dec 2026), so nothing here is outstanding; this row is retained for the record. The prepared copy and tier proposal remain in `github-sponsors.md` as reference, and the drafted `.github/FUNDING.yml` has landed in the repo. |
 | DPGA corrections (A1) | Submission-impacting; the DPGA portal offers no completable form for this application (view-only). Note is send-ready for the founder (`dpga-follow-up.md`). |
-| Museums + Heritage refresh (A2) | Portal edits inside the founder's awards account, and three items are founder decisions (evaluation promise, shop income position, licence wording). Package prepared. |
+| Museums + Heritage refresh (A2) | **Refresh ENTERED in the portal 4 Dec 2026** by Muse at the founder's direction (entry 2636-Digital updated and saved; still "Submitted, Paid", editable until 29 Jan 2027). Remaining founder items: the classroom-evaluation promise (January), the shop's income position and the storefront beneficiary wording. |
 | Devin OSI (C8) | Eligibility unproven: no evidence the program operated in 2026; the Typeform must be probed in a live browser first. |
 | NLnet Restack (C9) | Not submittable by an agent: NLnet GenAI Policy v2.0 bars AI-written proposals and AI-produced funded artefacts. Founder-written path only. |
 | Copilot Pro (B5) | No application exists; a 30-second settings check by the founder. |
@@ -475,6 +489,10 @@ under SUBMITTED above. Nothing remains outstanding in this category.
    form would breach the program's rules.
 5. **FUNDING.yml:** drafted inside `github-sponsors.md` only. The repo-root
    `.github/FUNDING.yml` is **not** created or changed by this package.
+   **Update (4 Dec 2026):** superseded — the founder's Sponsors enrolment was
+   verified live the same day (the register's contrary inference is corrected in
+   B4), and `.github/FUNDING.yml` has been added to the repo carrying the drafted
+   content (`github: [amado2k5]`).
 6. **Devin for Startups wording:** the brief's "requires incorporation" premise is
    not supported by the official page and is recorded as a fit-based drop instead.
 7. **Cursor verification gap:** the official pricing page could not be cleanly
@@ -494,4 +512,7 @@ under SUBMITTED above. Nothing remains outstanding in this category.
     note and `dpga-follow-up.md` §3 instead.
 12. **Museums + Heritage repairs:** the three flagged items are founder decisions
     and are presented as such; the package refreshes figures only and does not
-    silently patch the filed entry copy.
+    silently patch the filed entry copy. **Update (4 Dec 2026):** at the founder's
+    direction the refresh was entered in the portal the same day (see
+    `museums-and-heritage-awards.md`); the classroom-evaluation paragraph was left
+    exactly as filed and remains a founder decision for January.
