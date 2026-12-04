@@ -2,14 +2,14 @@
 id: concept/canon-pus-like-and-raw-sediment
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/canon-pus-like-and-raw-sediment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/canon-pus-like-and-raw-sediment.md}
 ---
 ## Resumen
-Ibn Sina dice que el sedimento purulento muestra una úlcera reventada, especialmente en los órganos urinarios, y la distingue del sedimento crudo por el hedor, una hinchazón previa y partes que se acumulan y se dispersan fácilmente. {cite:canon-ibn-sina-print-v1 p.195}.
+Ibn Sunnah afirma que los depósitos tipo pus muestran una erupción, especialmente en los órganos urinarios, y esto se indica por depósitos crudos a través de olor, hinchazón previa y partes que se disuelven fácilmente. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Como pus
-El sedimento purulento muestra una úlcera abierta, especialmente en los órganos urinarios, particularmente cuando va acompañado de un residuo sedimentado notable. Parte de este se mezcla completamente con la parte acuosa y otra parte se separa. {cite:canon-ibn-sina-print-v1 p.195}.
+## Pus-like
+Los depósitos en forma de pus presentan úlceras explosivas, especialmente en los órganos urinarios, especialmente cuando van acompañadas de residuos estables y dignos de apreciación. Algunos se mezclan bien con la parte acuosa, mientras que otros se separan. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## En qué se diferencia de la materia prima
-El sedimento purulento viene acompañado de hedor y un signo previo de hinchazón, y sus partes se acumulan y dispersan fácilmente; el sedimento crudo es turbio y espeso, y no se acumula ni se dispersa fácilmente. {cite:canon-ibn-sina-print-v1 p.195}.
+## Cómo se diferencia de la materia prima
+Los depósitos en forma de pus presentan un olor desagradable y una marca previa de hinchazón, y sus partes se acumulan y dispersan fácilmente; los depósitos crudos son turbios y gruesos y no se acumulan ni se dispersan fácilmente. {cite:canon-ibn-sina-print-v1 p.195}.

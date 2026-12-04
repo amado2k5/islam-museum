@@ -2,11 +2,11 @@
 id: concept/canon-wine-of-the-old
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/canon-wine-of-the-old.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/canon-wine-of-the-old.md}
 ---
 ## Resumen
-En el tercer capítulo, Ibn Sina afirma que la mejor bebida para los ancianos es el vino tinto añejo, ya que promueve la micción y calienta al mismo tiempo; evitan el vino nuevo y el blanco, excepto aquel que se ha bañado después de una comida y tiene sed, a quien se le da un vino ligero y poco nutritivo en lugar de agua; se evitan las bebidas dulces y pesadas {cite:canon-ibn-sina-print-v1 p.253}.
+En el tercer capítulo, Ibn Sunnah menciona que la mejor bebida para los viejos es el vino tinto viejo porque realza la orina y la calienta conjuntamente; evitan tanto el vino nuevo como el blanco, excepto aquellos que se bañan después de la comida y tienen sed, y reciben un vino fino y nutritivo en lugar de agua; y evitan las bebidas dulces e insultantes. {cite:canon-ibn-sina-print-v1 p.253}.
 
 ## Su mejor bebida
-Su mejor bebida es el vino tinto añejo, ya que favorece la micción y a la vez calienta. Evitan el vino nuevo y el blanco, a menos que se hayan bañado después de comer y tengan sed; en ese caso, se les da un vino ligero y poco nutritivo en lugar de agua. Deben evitar las bebidas dulces que dificultan la micción. Este es el relato del médico sobre un régimen medieval, tal como aparece en el libro y no como consejo {cite:canon-ibn-sina-print-v1 p.253}.
+Su mejor bebida es el vino tinto viejo, que fortalece la orina y los calienta juntos. Evitan el vino nuevo y el vino blanco, a menos que se bañen después de comer y tengan sed; entonces se les da vino ligero y de baja nutrición en lugar de agua. Deben evitarse las bebidas dulces que les dificulten. Este es el relato del médico sobre un sistema medieval, como menciona el libro, no como consejo {cite:canon-ibn-sina-print-v1 p.253}.
