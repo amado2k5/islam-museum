@@ -2,11 +2,17 @@
 id: person/abu-al-khayr-al-alai
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abu-al-khayr-al-alai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-al-khayr-al-alai.md}
 ---
 ## Visión general
-Abu'l-Khayr al-'Ala'i, el musnid de Jerusalén, se benefició de las enseñanzas de su padre, quien las recibió de los ancianos —al-Hajjar y al-Mizzi— que viajaron con él a El Cairo y le hicieron escuchar a Abu Hayyan y a varios compañeros de al-Najib. Residió en Jerusalén hasta convertirse en una de sus personalidades más destacadas, y allí le correspondía la autoridad para escuchar hadices. {cite:shadharat-dhahab p. 23}
+Abu al-Khayr Ahmad ibn Khalil ibn Kaykaldi al-Ala'i al-Maqdisi fue un transmisor de hadices, un musnid, que vivía en Jerusalén, donde los estudiantes de hadiz viajaban para escucharlo. Ibn al-Imad lo enumera entre las muertes del año 802 H. {cite:shadharat-dhahab vol. 9 pp. 28-29}
 
-## El relato de Ibn Hajar
-Ibn Hajar dijo: «En sus últimos años, tuvo la oportunidad de escuchar a Ibn Majah hablar sobre al-Hajjar, así que viajé desde El Cairo ese año para verlo. La noticia de su muerte me llegó en Ramla, y partí de Jerusalén hacia Damasco; él me había dado permiso para visitarlo en más de una ocasión». {cite:shadharat-dhahab p. 23}
+## Profesores y viajes
+Ibn al-Imad cita a Ibn Hajar que, gracias a la disposición de su padre, escuchó de los transmisores superiores, como al-Hajjar y otros musnidos, y de al-Mizzi y otros memorizadores en Damasco. Su padre lo llevó entonces a El Cairo, donde recibió noticias de Abu Hayyan y de varios discípulos de al-Najib, y se estableció en Jerusalén hasta convertirse en uno de sus notables. {cite:shadharat-dhahab vol. 9 pp. 28-29}
+
+## Viajando para escucharle
+La gente viajaba a Jerusalén para escuchar hadices de su parte, y él narraba mucho. Ya en la vida adulta salió a la luz que escuchó hablar de Ibn Majah con al-Hajjar. Ibn Hajar dice que viajó desde El Cairo ese año por ello, pero la noticia de la muerte le llegó a Ramla, así que se dirigió de Jerusalén hacia Siria; al-Ala'i le había concedido una licencia para narrar más de una vez. {cite:shadharat-dhahab vol. 9 p. 29}
+
+## Muerte
+Murió en Rabi' al-Awwal, a los setenta y seis años. {cite:shadharat-dhahab vol. 9 p. 29}
