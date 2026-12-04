@@ -2,8 +2,8 @@
 id: person/ibrahim-al-nakhai
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibrahim-al-nakhai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibrahim-al-nakhai.md}
 ---
 ## En resumen
 Abu Imran Ibrahim b. Yazid b. Qays b. al-Aswad al-Nakha'i de Kufa, jurista de Irak; narró desde Alqama, Masruq, al-Aswad y un grupo, y entró en la Madre de los Creyentes A'isha, mientras que Hammad b. Abi Sulayman, el jurista, Simak b. Harb, al-Hakam b. Utayba, Ibn Awn, al-A'mash, Mansur y muchos otros le arrebataron de él. {cite:tazkirat-al-huffaz j.1 p.73}

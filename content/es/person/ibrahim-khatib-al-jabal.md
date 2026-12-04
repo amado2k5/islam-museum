@@ -2,11 +2,11 @@
 id: person/ibrahim-khatib-al-jabal
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibrahim-khatib-al-jabal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibrahim-khatib-al-jabal.md}
 ---
 ## Visión general
-Ibrahim, khatib de al-Jabal, el asceta; escuchó de al-'Imad, Shaykh Muwaffaq al-Din, Abu'l-Yumn al-Kindi, Abu'l-Qasim Ibn al-Hurastani y muchos; un imán en conocimiento y obras, versado en la madhhab, justo, devoto, asceta, sincero, un hombre de estados y maravillas, que mandaba en lo correcto y decía la verdad. {cite:shadharat-dhahab p. 560-561}
+Ibrahim, el predicador de la montaña, asceta; escuchó de la fundación al jeque Muwaffaq al-Din, Abu al-Yaman al-Kindi, Abu al-Qasim ibn al-Haristani y muchos otros — un imán en conocimiento y en hazañas, conocedor en sectas, justo, adoradorador, ascético, sincero, hombre de maravillas, que manda la verdad y dice la verdad. {cite:shadharat-dhahab p. 560-561}
 
-## Su vida y su muerte
-El muhaddith Abu'l-Fida' Ibn al-Khabbaz recopiló su sira en un solo volumen; un grupo de personas transmitió y escuchó sus enseñanzas, entre ellas Abu'l-'Abbas al-Hayri, su último compañero. Falleció el 19 de Rabi' I y fue enterrado al pie de Qasyun, padre de los dos imanes Izz al-Din el fara'idi e Izz al-Din Muhammad, khatib de la mezquita de Muzaffari. {cite:shadharat-dhahab p. 560-561}
+## Su vida y muerte
+Los estudiosos del hadiz Abu al-Fidya ibn al-Khabbaz recopilaron su biografía en un solo volumen; un grupo le transmitió y escuchó, entre ellos Abu al-Abbas al-Hayri, su último compañero. Murió el 19 de Rabi' al-Awwal y fue enterrado a los pies de Qasioun—padre de los dos imanes Izz al-Din al-Fareidi e Izz al-Din Muhammad, predicador de la mezquita Muzaffar (al-Muzaffari). {cite:shadharat-dhahab p. 560-561}
