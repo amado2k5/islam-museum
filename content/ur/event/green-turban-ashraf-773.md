@@ -2,9 +2,18 @@
 id: event/green-turban-ashraf-773
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/event/green-turban-ashraf-773.md}
 ---
 ## خلاصہ
-سیوطی «تاریخ الخلفاء» میں ذکر کرتے ہیں کہ سنہ 773ھ میں سلطان کے حکم سے شرفاء کی پگڑیوں پر سبز نشان لگایا گیا تاکہ وہ دوسروں سے ممتاز ہوں، اور یہ اس طرح کی پہلی چیز تھی {cite:tarikh-khulafa-minhaj-1434 p.757-758}۔
+السیوطی نے 'تاریخ خلیفہ' میں ان دنوں کے واقعات میں ذکر کیا ہے [[person/al-mutawakkil-ala-llah|المتوکل الا اللہ]] کہ سال سات سو ترہتر میں، اشرافیہ کے پگڑیوں پر سبز نشان لگایا گیا۔ {cite:tarikh-khulafa-minhaj-1434 PDF pp. 756-758}
 
-وہ «الألفیہ» کی شرح کے مصنف ابو عبد اللہ ابن جابر الاعمی النحوی کے کچھ اشعار بھی نقل کرتے ہیں، جن میں وہ کہتے ہیں کہ یہ نشان اس کے لیے ہے جو مشہور نہ ہو، اور یہ کہ نبوت کا نور ان شرفاء کے چہروں پر ہے، اس لیے شریف کو سبز پٹی کی ضرورت نہیں {cite:tarikh-khulafa-minhaj-1434 p.757-758}۔
+## اس کا مقصد
+اس عالم کا مقصد سلطان کے حکم سے معزز افراد کو ممتاز کرنا تھا، اور یہ ان کی پہلی جدت تھی۔ {cite:tarikh-khulafa-minhaj-1434 PDF pp. 756-758}
+
+## پچھلا صفحہ متن
+
+### خلاصہ
+السیوطی نے 'تاریخ الخلفہ' میں ذکر کیا کہ سن 773 ہجری میں اشرافیہ کے پگڑیوں پر سبز نشان لگایا گیا تاکہ انہیں اس سے ممتاز کیا جا سکے، سلطان کے حکم پر، اور یہ پہلی بار ایسا نشان تھا۔ {cite:tarikh-khulafa-minhaj-1434 p.757-758}
+
+وہ ابو عبداللہ ابن جابر کی آیات بھی نقل کرتے ہیں، جو نابینا نحور دان اور کتاب 'شار الفیہ' کے مصنف ہیں، جن میں وہ کہتے ہیں کہ عالم ایسے شخص کی مانند ہے جو مشہور نہ ہو، اور ان کے چہروں پر نبوت کی روشنی شریف کو سبز انداز سے بچا دیتی ہے۔ {cite:tarikh-khulafa-minhaj-1434 p.757-758}

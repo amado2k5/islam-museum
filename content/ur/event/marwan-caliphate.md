@@ -2,13 +2,24 @@
 id: event/marwan-caliphate
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/marwan-caliphate.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/event/marwan-caliphate.md}
 ---
-## جائزہ
+## خلاصہ
+"الاخبار التیوال" ⁦(منسوب ابو حنیفہ الدیناواری)⁩ میں "مروان ابن الحکم کی خلافت" کے عنوان سے ذکر ہے کہ مروان عبداللہ بن الزبیر کے ساتھ بیعت کرنے کے لیے پرعزم تھے۔ عبید اللہ ان کے پاس آئے اور کہا: "تم اپنے قوم کے مالک ہو اور اس معاملے کے سب سے مستحق ہو۔ میں تمہاری وفاداری تم سے واپس لوں گا۔" {cite:akhbar-tiwal-amir PDF pp. 320-321}
+
+## وفاداری
+جواب [[person/marwan-ibn-al-hakam|مروان]]: "اور صرف تمہارا عہد کس تک پہنچتا ہے؟ لوگوں کے پاس جاؤ اور انہیں اس میں تاخیر کرو۔" {cite:akhbar-tiwal-amir PDF pp. 320-321} عبید اللہ نے اس کی موجودگی چھوڑ دی، امویوں سے ملاقات کی، ان کی کمزوری پر انہیں ڈانٹا اور انہیں مروان سے بیعت کرنے پر مجبور کیا۔ وہ جمع ہوئے اور مروان سے بیعت کی۔ {cite:akhbar-tiwal-amir PDF pp. 320-321}
+
+## ان کی شادی اور وفات
+مروان نے ام خالد بنت ہاشم بن عتبہ سے شادی کی، جو ایک عورت تھیں۔ [[person/yazid-ibn-muawiya|یزید ابن معاویہ]]، پھر ان کی بیوی ام خالد نے ان کے دور حکومت کے چند ماہ بعد انہیں قتل کر دیا ⁦(ایڈیشن میں درست تعداد واضح نہیں ہے)⁩۔ {cite:akhbar-tiwal-amir PDF pp. 320-321} مصنفہ بیان کرتی ہے کہ مروان نے اپنے بیٹے خالد بن یزید کو دیکھا، جو تقریبا سات سال کا لڑکا تھا، جو اس انداز میں چل رہا تھا جسے وہ ناپسند کرتا تھا، تو اس نے اسے ملامت کی۔ لڑکے نے اس بارے میں اپنی ماں سے شکایت کی، جس نے اسے زہر دے دیا۔ {cite:akhbar-tiwal-amir PDF pp. 320-321} جب اسے موت کا احساس ہوا، تو اس نے امویوں اور لیونٹ کے لوگوں کے اشرافیہ کو جمع کیا اور اپنے بیٹے سے وفاداری کا عہد کیا [[person/abd-al-malik-ibn-marwan|عبد الملک ابن مروان]]. {cite:akhbar-tiwal-amir PDF pp. 320-321} یہ ذکر ہے کہ مروان ترہتر سال کی عمر میں وفات پا گئے، اور کتاب کے مطابق عبد الملک نے چھیسٹھ سال کی عمر میں حکومت کی۔ {cite:akhbar-tiwal-amir PDF pp. 320-321}
+
+## پچھلا صفحہ متن
+
+### جائزہ
 معاویہ ابن یزید کی وفات کے بعد [[person/marwan-ibn-al-hakam|مروان بن الحکم]] اس نے شام اور پھر مصر کو شکست دی، اور اپنی وفات 65 ہجری تک رہا۔ اس نے اپنے بیٹے کو مقرر کیا [[person/abd-al-malik-ibn-marwan|عبد الملک]] اپنے جانشین کے طور پر۔ {cite:tarikh-khulafa-minhaj-1434 p. 349}
 
-## حکم الظہابی
+### حکم الظہابی
 السیوطی نے الذاہبی کا حوالہ دیا کہ سب سے درست رائے یہ ہے کہ مروان کو مومنین کے رہنماؤں میں شمار نہیں کیا جاتا، وہ ابن الزبیر کے خلاف بغاوت کر چکا تھا، اور اس کے بیٹے کا نام لینا غلط ہے۔ وہ کہتا ہے کہ عبدالملک کی خلافت ابن الزبیر کے قتل کے بعد درست تھی۔ {cite:tarikh-khulafa-minhaj-1434 p. 349}
 
 مخالف رائے کو اضافی ماخذ کی ضرورت ہے۔
