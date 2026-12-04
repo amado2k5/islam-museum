@@ -2,8 +2,8 @@
 id: work/mawsuat-a3lam-ulama-adaba
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/work/mawsuat-a3lam-ulama-adaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/work/mawsuat-a3lam-ulama-adaba.md}
 ---
 ## Visión general
 Una enciclopedia institucional en ocho volúmenes, que contiene biografías de eruditos y hombres de letras árabes y musulmanes, ordenadas alfabéticamente. Forma parte de los proyectos de la Organización Árabe para la Educación, la Cultura y la Ciencia. {cite:mawsuat-a3lam-ulama-adaba}

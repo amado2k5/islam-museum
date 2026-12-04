@@ -2,14 +2,14 @@
 id: work/quran-liberation-and-pluralism
 lang: es
 source_lang: en
-translators: ["Devin, translation from the English, run ulama-books210-art1b"]
-status: { review: published }
-provenance: { generated_by: "Devin", model: "unknown", run: "ulama-books210-art1b", source: "content/en/work/quran-liberation-and-pluralism.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/work/quran-liberation-and-pluralism.md}
 ---
 ## Resumen
 
-*Qur'an, Liberation and Pluralism: An Islamic Perspective of Interreligious Solidarity Against Oppression* es un libro de Farid Esack, publicado por Oneworld en Oxford el 1 de febrero de 1997, en 280 páginas. {cite:openlibrary-quran-liberation-pluralism-1997} El registro de la biblioteca de préstamo indica como lugares de publicación Oxford y Rockport, Massachusetts. {cite:archive-org-quran-liberation-pluralism-1997}
+*Corán, liberación y pluralismo: una perspectiva islámica de solidaridad interreligiosa contra la opresión* es un libro de Farid Esack, publicado por Oneworld en Oxford el 1 de febrero de 1997 en 280 páginas. {cite:openlibrary-quran-liberation-pluralism-1997} El registro de la biblioteca de préstamo indica los lugares de publicación como Oxford y Rockport, Massachusetts. {cite:archive-org-quran-liberation-pluralism-1997}
 
 ## Publicación y ediciones
 
-El registro clasifica el libro bajo las materias Corán, islam y apartheid, y señala una bibliografía en las páginas 273–282 y un índice. {cite:archive-org-quran-liberation-pluralism-1997} El registro de Open Library añade otras materias, entre ellas los aspectos religiosos del apartheid, las relaciones interreligiosas y los musulmanes de África. {cite:openlibrary-quran-liberation-pluralism-1997}
+El registro archiva el libro bajo los temas Corán, Islam y Apartheid, y anota una bibliografía en las páginas 273–282 y un índice. {cite:archive-org-quran-liberation-pluralism-1997} El registro de la Biblioteca Abierta añade más temas, entre ellos los aspectos religiosos del apartheid, las relaciones interreligiosas y los musulmanes en África. {cite:openlibrary-quran-liberation-pluralism-1997}
