@@ -79,6 +79,63 @@ test("withRetry repeats a failing step and gives up after the attempts", async (
   );
 });
 
+// The time limits on the publish's waits. (These two imports stand here, apart from the list at the top, so that this
+// block merges cleanly with other changes to that list.)
+import { createServer } from "node:http";
+import { postProcess, runCommand } from "../batch/publish.mjs";
+
+// A local stand-in for a sync Worker: `answer` decides what a request gets back (nothing at all, when it never answers).
+const listen = (answer) => new Promise((resolve) => {
+  const server = createServer(answer);
+  server.listen(0, "127.0.0.1", () => resolve({ server, url: `http://127.0.0.1:${server.address().port}` }));
+});
+const shut = (server) => new Promise((resolve) => { server.closeAllConnections(); server.close(resolve); });
+
+// The production deploy of 4 December 2026 (run 47327736468) waited an hour and 27 minutes on one archive that never
+// came back, until the run was cancelled. Each wait now has a limit, so the retry around it can send the archive again.
+test("postProcess gives up on a Worker that accepts the request and never answers", async () => {
+  const { server, url } = await listen(() => {});
+  const started = Date.now();
+  try {
+    await assert.rejects(postProcess(url, "_staging/a.zip", { replyTimeoutMs: 150 }), (err) => err.code === "EREPLY_TIMEOUT" && /no reply from the Worker/.test(err.message));
+    assert.ok(Date.now() - started < 5000, "the wait ended at its limit");
+  } finally {
+    await shut(server);
+  }
+});
+
+test("postProcess gives up on a reply that starts and then stalls", async () => {
+  const { server, url } = await listen((req, res) => { res.writeHead(200, { "content-type": "application/json" }); res.write('{"summary":'); });
+  try {
+    await assert.rejects(postProcess(url, "_staging/a.zip", { replyTimeoutMs: 150 }), (err) => err.code === "EREPLY_TIMEOUT");
+  } finally {
+    await shut(server);
+  }
+});
+
+test("postProcess returns the Worker's status and report when it answers within the limit", async () => {
+  const { server, url } = await listen((req, res) => {
+    let body = "";
+    req.on("data", (chunk) => (body += chunk));
+    req.on("end", () => { res.writeHead(200, { "content-type": "application/json" }); res.end(JSON.stringify({ summary: { archive: JSON.parse(body).archive } })); });
+  });
+  try {
+    assert.deepEqual(await postProcess(url, "_staging/a.zip", { replyTimeoutMs: 60000 }), { status: 200, report: { summary: { archive: "_staging/a.zip" } } });
+  } finally {
+    await shut(server);
+  }
+});
+
+test("runCommand stops a command that outlasts its limit and leaves the others as they were", async () => {
+  const node = process.execPath, quiet = { stdio: "ignore" };
+  const started = Date.now();
+  await assert.rejects(runCommand(node, ["-e", "setTimeout(() => {}, 60000)"], quiet, 200), (err) => err.code === "ECOMMAND_TIMEOUT" && /was still running after/.test(err.message));
+  assert.ok(Date.now() - started < 10000, "the command was stopped at its limit");
+  await runCommand(node, ["-e", ""], quiet, 30000);
+  await runCommand(node, ["-e", ""], quiet); // no limit, as before
+  await assert.rejects(runCommand(node, ["-e", "process.exit(3)"], quiet, 30000), /ended with exit code 3/);
+});
+
 test("abortStagingMultipartUploads aborts every listed upload and survives a failing call", () => {
   const calls = [];
   const fake = (args) => {
