@@ -1,14 +1,22 @@
 ---
 id: event/conquest-of-tulaytula
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/conquest-of-tulaytula.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-60, source: "al-Tabari, al-Baladhuri and al-Maqqari as cited on the earlier page; Ibn Idhari, al-Bayan al-Mughrib (PDF pp. 207-208)" }
 ---
-## نظرة عامة
-تقرير الطبري يذكر أن [[person/musa-ibn-nusayr|موسى بن نصير]] تمت إزالة [[person/tariq-ibn-ziyad|طارق بن زياد]] من الأندلس في عام 93 ه وأرسله إلى طليطلة. {cite:tabari-tarikh-abu-al-fadl j.6 p.481}
+## موجز
+تذكر رواية الطبري أن [[person/musa-ibn-nusayr|موسى بن نصير]] نحّى [[person/tariq-ibn-ziyad|طارق بن زياد]] عن الأندلس سنة 93هـ وأرسله إلى طليطلة. {cite:tabari-tarikh-abu-al-fadl j.6 p.481} وتفصّل رواية ابن عذاري في «البيان المغرب» ما فعله طارق في [[place/tulaytula|طليطلة]] وما وراءها. {cite:bayan-mughrib-idhari PDF pp. 207-208}
 
-## رواية البلضوري
-يروي البلذوري أن موسى كتب رسالة قاسية إلى طارق لأنه خدع المسلمين، وأمره بعدم الذهاب خارج قرطبة. ثم سار موسى إلى قرطبة، فهدأه طارق واكتفى به، ففتح طارق [[place/tulaytula|طليطلة]]. هناك وجد طاولة كبيرة، أرسلها موسى كهدية لها [[person/al-walid-ibn-abd-al-malik|الوليد بن عبد المالك]] في دمشق عام 96 ه. {cite:futuh-buldan-maarif-1407}
+## رواية البلاذري
+يروي البلاذري أن موسى كتب إلى طارق كتاباً شديداً لأنه غرّر بالمسلمين، وأمره ألا يتجاوز قرطبة. ثم سار موسى إلى قرطبة فأرضاه طارق ورضي عنه، ففتح طارق طليطلة. وجد هناك مائدة عظيمة بعث بها موسى هدية إلى [[person/al-walid-ibn-abd-al-malik|الوليد بن عبد الملك]] بدمشق سنة 96هـ. {cite:futuh-buldan-maarif-1407}
 
-يذكر المقري من بعض كتب التاريخ أن العديد من الكنوز وجدت في طليطلة، من بينها طاولة سليمان. {cite:nafh-tib-maqqari p.325}
+ويذكر المقري عن بعض كتب التاريخ أن كنوزاً كثيرة وُجدت في طليطلة، من بينها مائدة سليمان. {cite:nafh-tib-maqqari p.325}
+
+## رواية ابن عذاري
+يقول ابن عذاري إن طارقاً ألقى طليطلة خالية ليس فيها إلا اليهود في عدد قليل، وإن ملكها هرب مع أصحابه إلى مدينة خلف الجبل. {cite:bayan-mughrib-idhari PDF pp. 207-208} فضم طارق اليهود وترك معهم بعض رجّالته وأصحابه في طليطلة، ثم سلك إلى وادي الحجارة، وقطع الجبل من فج يسمى به إلى اليوم. {cite:bayan-mughrib-idhari PDF pp. 207-208} فبلغ المدينة التي خلف الجبل، وتسمى مدينة المائدة، ففتحها. {cite:bayan-mughrib-idhari PDF pp. 207-208}
+
+ووجد فيها مائدة سليمان بن داود، وكانت من زبرجد أخضر، حافاتها وأرجلها منه، وأصاب فيها مالاً وحلياً كثيراً، ثم رجع إلى طليطلة. {cite:bayan-mughrib-idhari PDF pp. 207-208} ويقول ابن عذاري إن الناس رووا هذا كله على أن طارقاً فعله، وقال آخرون إن طارقاً أقام حيث كانت الوقعة وجاز إليه موسى، وقيل بل وجده بقرطبة. {cite:bayan-mughrib-idhari PDF pp. 207-208}
+
+## سبب عبور موسى
+يعرض ابن عذاري أسباباً قيلت في عبور موسى بن نصير إلى الأندلس: أن عبده أغراه بطارق وذكر له ما أفاء الله عليه، فكتب إليه موسى بأقبح السب وأمره ألا يتجاوز قرطبة حتى يقدم عليه. {cite:bayan-mughrib-idhari PDF pp. 207-208} ونقل عن ابن القطان قولاً إن ما حمله على العبور تعدي طارق ما أُمر به أن لا يتعدى قرطبة، أو موضع هزيمة لذريق على قول آخر، وقيل أيضاً الحسد لطارق على ما أصاب من الفتوح والغنائم، وقيل إنه جاز باستدعاء طارق إياه في رمضان. {cite:bayan-mughrib-idhari PDF pp. 207-208}
