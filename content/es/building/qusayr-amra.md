@@ -2,16 +2,16 @@
 id: building/qusayr-amra
 lang: es
 source_lang: en
-translators: ["claude-sonnet-5-5, draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/qusayr-amra.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/building/qusayr-amra.md}
 ---
 ## Visión general
-Un palacio del desierto a unas cincuenta millas al este de Amán. El libro dice que Musil lo descubrió en 1898 d. C., y los investigadores lo atribuyen al califa [[person/al-walid-ibn-abd-al-malik|al-Walid ibn Abd al-Malik]]. {cite:umayyad-birth-to-fall-2006 p.157}
+Un palacio en el desierto a unos cincuenta kilómetros al este de Ammán. El libro dice que Musil lo descubrió en 1898 d.C., y los investigadores lo atribuyen al califa [[person/al-walid-ibn-abd-al-malik|al-Walid ibn Abd al-Malik]]. {cite:umayyad-birth-to-fall-2006 p.157}
 
 ## Su construcción
-Tiene dos partes: una sala de recepción cubierta por tres bóvedas semicilíndricas, que contiene el nicho del trono, y un baño caliente de tres estancias. {cite:umayyad-birth-to-fall-2006 p.158}
+Consta de dos partes: un salón de recepción cubierto por tres bóvedas semicilíndricas, que alberga la hornacina del trono, y un baño caliente de tres habitaciones. {cite:umayyad-birth-to-fall-2006 p.158}
 
-## Las seis figuras
-El libro dice que las figuras de seis personas en sus muros eran famosas por representar a los «enemigos del Islam». Los investigadores, sin embargo, ven en ellas a los reyes de las potencias vecinas: el César de Roma, Rodrigo rey de los visigodos, Cosroes, el Negus, el rey de China y el rey de los turcos. {cite:umayyad-birth-to-fall-2006 p.159}
+## Las seis cifras
+El libro dice que las figuras de seis personas en sus muros eran famosas por representar a los "enemigos del Islam". Sin embargo, los investigadores las ven como representativas de los reyes de las potencias vecinas: el César de Roma, el rey roderico de los visigodos, Joso, el Negus, el rey de China y el rey de los turcos. {cite:umayyad-birth-to-fall-2006 p.159}
 
-Esta identificación es la opinión de los investigadores, tal como la presenta el libro.
+Esta identificación es la opinión de los investigadores, tal y como la presenta el libro.

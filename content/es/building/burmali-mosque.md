@@ -2,19 +2,19 @@
 id: building/burmali-mosque
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 8)", model: "claude-sonnet-5-5", run: "spanish-w8-2026-11-18", source: "content/en/building/burmali-mosque.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/building/burmali-mosque.md}
 ---
 
 ## Resumen
-Burmalı Camii es una pequeña mezquita situada justo al norte del complejo Şehzade, en la Tercera Colina, construida hacia 1550 por el kadı de Egipto, Emin Nurettin Osman Efendi, y restaurada a comienzos de los años setenta {cite:freely-ottoman-architecture-2011 p.256-257}. Aunque es del tipo más sencillo —una sala cuadrada con techo plano de madera—, tiene peculiaridades propias {cite:freely-ottoman-architecture-2011 p.257}.
+Burmalı Camii es una pequeña mezquita situada al norte del complejo Şehzade en la Tercera Colina, construida alrededor de 1550 por el kadı de Egipto, Emin Nurettin Osman Efendi, y restaurada a principios de la década de 1970 {cite:freely-ottoman-architecture-2011 p.256-257}. Aunque es de la más sencilla —una habitación cuadrada con un techo plano de madera—, tiene peculiaridades propias {cite:freely-ottoman-architecture-2011 p.257}.
 
-## El minarete en espiral
-Lo más notable es el minarete de ladrillo con nervaduras en espiral del que la mezquita toma su nombre (burmalı = en espiral): único en Estambul y supervivencia tardía de una tradición más antigua que se encuentra en Amasya, Antalya y otros lugares {cite:freely-ottoman-architecture-2011 p.257}. El pórtico, de cubierta a dos aguas (no de cúpula), descansa sobre cuatro columnas con capiteles corintios bizantinos —los capiteles antiguos reutilizados son muy raros en Estambul—; la restauradora Bayan Cahide Tamer encontró en el Museo Arqueológico cuatro capiteles iguales para sustituir los originales deteriorados {cite:freely-ottoman-architecture-2011 p.257}. El portal de entrada está a la derecha y no en el centro, sin motivo aparente {cite:freely-ottoman-architecture-2011 p.257-258}.
+## El minarete espiral
+Lo más notable es el minarete de ladrillo con costillas en espiral del que la mezquita toma su nombre (burmalı = espiral): único en Estambul y una supervivencia tardía de una tradición más antigua encontrada en Amasya, Antalya y otros lugares {cite:freely-ottoman-architecture-2011 p.257}. El pórtico inclinado (no con doma) se asienta sobre cuatro columnas con capiteles corintios bizantinos — los capiteles antiguos reutilizados son muy raros en Estambul; el restaurador Bayan Cahide Tamer encontró cuatro capiteles iguales en el Museo Arqueológico para reemplazar los originales deteriorados {cite:freely-ottoman-architecture-2011 p.257}. El portal de entrada está situado a la derecha en lugar de en el centro, sin motivo aparente {cite:freely-ottoman-architecture-2011 p.257-258}.
 
 ## Para los visitantes jóvenes
-El minarete de esta pequeña mezquita gira como un tornillo: es el único de su clase en toda Estambul.
+El minarete de esta pequeña mezquita se retuerce como un tornillo — el único de su tipo en toda Estambul.
 
 ## Notas curatoriales
-- Fuente leída: Freely, *A History of Ottoman Architecture* (2011), pp. 256–258 (Burmalı Camii).
+- Fuente: Freely, *A History of Otoman Architecture* (2011), pp. 256–258 (Burmalı Camii).
 - Registro creado en este lote.

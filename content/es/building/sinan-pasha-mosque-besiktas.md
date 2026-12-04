@@ -2,19 +2,19 @@
 id: building/sinan-pasha-mosque-besiktas
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 8)", model: "claude-sonnet-5-5", run: "spanish-w8-2026-11-18", source: "content/en/building/sinan-pasha-mosque-besiktas.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/building/sinan-pasha-mosque-besiktas.md}
 ---
 
 ## Resumen
-Sinan Pasha Camii, en Beşiktaş, en la orilla europea del Bósforo, fue construida por el arquitecto Sinan para Sinan Pasha —hermano del gran visir Rüstem Pasha y almirante en jefe de la flota otomana bajo Süleyman el Magnífico—; las inscripciones del şadırvan y del portal fechan su conclusión en el año 963 H (1555–6), dos años después de la muerte de su fundador {cite:freely-ottoman-architecture-2011 p.296}.
+La mezquita Sinan Pasha en Beşiktaş, en la costa europea del Bósforo, fue construida por el arquitecto Sinan Pasha, hermano del Gran Visir Mustam Pasha, quien fue el comandante de la flota otomana durante el reinado de Solimán el Magnífico; las inscripciones en el Shadroan y en la entrada indican que la mezquita se completó en 963 H (1555-1556 d.C.), dos años después de la muerte de su fundador {cite:freely-ottoman-architecture-2011 p.296}.
 
-## El relato de Freely
-Freely describe su planta como esencialmente una copia de Üç Şerefeli Cami, en Edirne (1447): la cúpula central descansa sobre seis arcos, uno en el muro sur y el resto sobre cuatro pilares —dos rectangulares al norte y dos hexagonales al este y al oeste—, con dos tramos laterales con cúpula más allá; aquí, sin embargo, Sinan añadió un pórtico de cinco tramos a modo de nártex {cite:freely-ottoman-architecture-2011 p.297}. Freely encuentra las proporciones desgarbadas y el interior achaparrado y pesado, y juzga que Sinan tuvo menos éxito cuando copió directamente un edificio más antiguo a menor escala {cite:freely-ottoman-architecture-2011 p.297}.
+## Descripción por Freilly
+Freilly describe su plano como una réplica del Complejo de los Tres Balcones en Edirne (1447 d.C.): la cúpula central está dividida en seis arcos, uno en el muro sur y el resto sobre cuatro pilares — dos rectangulares al norte y dos hexagonales al este y oeste — detrás de ellos dos naves laterales, cada una con dos secciones abovedadas; pero Sinan añadió aquí un pórtico semifrontal de cinco secciones {cite:freely-ottoman-architecture-2011 p.297}. Freilly cree que la armonía de la mezquita no está en su mejor momento y que su interior parece muy bajo, y que Sinan tuvo más éxito cuando no copió un edificio antiguo a menor escala {cite:freely-ottoman-architecture-2011 p.297}.
 
 ## Para los visitantes jóvenes
-El almirante Sinan Pasha quiso una mezquita en el Bósforo, en Beşiktaş, y el más célebre arquitecto otomano se la construyó, pero la terminó dos años después de la muerte del almirante.
+El príncipe de la Marina otomana Sinan Pasha quería una mezquita en el mar del Bósforo en Beşiktaş, por lo que el arquitecto otomano más famoso la construyó para él, pero el arquitecto la completó dos años después de la muerte del propietario.
 
 ## Notas curatoriales
-- Fuente leída: Freely, *A History of Ottoman Architecture* (2011), pp. 296–297 (Sinan Pasha Camii).
-- La fecha hégira 963 procede de la inscripción del portal tal como la recoge Freely.
+- المصدر المقروء: Freely, A History of Ottoman Architecture (2011)، ص296-297 ⁦(قسم Sinan Pasha Camii)⁩.
+- La fecha hijria 963 proviene de la inscripción de entrada transmitida por Freilly.
