@@ -2,19 +2,19 @@
 id: polity/ghana-empire
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/polity/ghana-empire.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/polity/ghana-empire.md}
 ---
-## Visión general
-El antiguo reino de Ghana, que Ibn Jaldún describe como el mayor de los reinos del Sudán en los primeros tiempos. Su sede era Ghana, dos ciudades en las dos orillas del Nilo, que según su descripción estaban entre las mayores ciudades del mundo. {cite:tarikh-ibn-khaldun-ibar}
+## Resumen
+El antiguo Reino de Ghana, descrito por Ibn Khaldun como el mayor reino de Sudán en la antigüedad. Su capital era Ghana, con dos ciudades a orillas del Nilo, una de las ciudades más grandes del mundo según su descripción. {cite:tarikh-ibn-khaldun-ibar}
 
-## El islam y la peregrinación
-Ibn Jaldún dice que fue musulmán desde antiguo. El primero de sus reyes en abrazar el islam fue Barmandana, que realizó la peregrinación, y los reyes que le siguieron imitaron su práctica en la peregrinación. {cite:tarikh-ibn-khaldun-ibar}
+## Islam y Hajj
+Ibn Khaldun menciona que ha sido musulmana desde tiempos antiguos. El primero de sus reyes en convertirse al islam fue Barmandanah, que realizó el Hajj, y sus reyes siguieron sus tradiciones en el Hajj después de él. {cite:tarikh-ibn-khaldun-ibar}
 
-## Declive
-Su rey se debilitó, y la gente de Sosso se impuso sobre ella, luego la gente de Mali. Los datos fechan este declive aproximadamente en 633 H (1235 d. C.); la conversión es derivada. {cite:tarikh-ibn-khaldun-ibar}
+## Debilidad
+Su dominio se debilitó, por lo que estuvo dominada por el pueblo de Susu y luego por el pueblo de Malí. Los datos datan este declive aproximadamente alrededor del año 633 H (1235 d.C.), y es una transformación derivada. {cite:tarikh-ibn-khaldun-ibar}
 
-## Un relato sobre un rey de los Banu Salih
-En los relatos de los idrisíes, Ibn Jaldún menciona que en la ciudad de Ghana, en el lado que da al mar, había un rey de los Banu Salih ibn Abd Allah, de los descendientes de Musa al-Jawn ibn Abd Allah ibn al-Hasan al-Muthanna. Se dice que se unieron al Magreb después de que al-Ma'mun encarcelara a su abuelo en Jorasán. Esto se refiere de algunos historiadores, y Ibn Hazm no lo mencionó. {cite:tarikh-ibn-khaldun-ibar}
+## Una narrativa sobre el rey de Banu Salih
+En las tradiciones idrisidas, Ibn Khaldun menciona que en la ciudad de Ghana, cerca del mar, pertenecía a Banu Salih ibn Abdullah, descendientes de Musa al-Jawn ibn Abdullah ibn al-Muthanna. Se dice que llegaron al Magreb cuando al-Ma'mun encarceló a su abuelo en Jorasán. Esto fue reportado por algunos historiadores, pero Ibn Hazm no lo mencionó. {cite:tarikh-ibn-khaldun-ibar}
 
-Hace falta una segunda fuente: los datos no fijan el comienzo del reino más allá de una antigua estimación aproximada.
+Necesita una fuente adicional: El inicio del reino no se especifica en los datos salvo mediante una estimación antigua aproximada.

@@ -2,8 +2,8 @@
 id: job/shaykh-al-islam
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/job/shaykh-al-islam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/job/shaykh-al-islam.md}
 ---
 ## Resumen
 El Shaykh al-Islam era el título del máximo erudito en la ilmiye otomana, la jerarquía religioso-erudita. Quedó vinculado al cargo de muftí de Estambul. El titular otorgaba fatwas sobre cuestiones religiosas, políticas y administrativas, participaba en el nombramiento de eruditos, jueces y muftis, participaba en los consejos consultivos y emitía fatwas en caso de crisis, incluidas fatwas para deponer sultanes. El cargo fue abolido en 1924 junto con el califato. {cite:tdv-seyhulislam}
@@ -58,4 +58,4 @@ El cargo fue abolido en 1924 con el califato. Su ministerio sucesor fue abolido 
 Las secciones sobre lugar, herramientas, registros, encuentros e imagen aún no están escritas. Necesitan fuentes no leídas para este registro. Poseedor Los nombres de las inscripciones más allá de las cuatro mencionadas aquí aún no se han añadido, porque el museo no dispone de registros de personas correspondientes. La segunda ola los añade.
 
 ## Referencias
-- Enciclopedia del Islam TDV, "ŞEYHÜLİLİLÂM", Mehmet İpşirli, vol. 39, pp. 91–96. {cite:tdv-seyhulislam p.91-96}
+- Enciclopedia TDV del Islam, "ŞEYHÜLİSLÂM", Mehmet İpşirli, vol. 39, pp. 91–96. {cite:tdv-seyhulislam p.91-96}
