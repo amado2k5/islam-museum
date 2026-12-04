@@ -89,6 +89,7 @@ open a new block on top with the new version and today's date.
 - The translation importer crashed with a NameError on any record whose numbers were compared, because the digit-script comparison added on 3 December used the unicodedata module without importing it. The import line now includes it; no page content changes.
 
 ### Data
+- The harvest register now records the islamenc.com encyclopedia as fully acquired (2,756 of 2,756 Arabic cards) and mined, so no one repeats the download; 239 cards stay held for the reasons listed in the register.
 - 87 pages in Urdu (course, object, place, practice, source, work), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 pages in Urdu (place), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 pages in Urdu (place), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.

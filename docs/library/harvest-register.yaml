@@ -31961,13 +31961,12 @@ websites:
     site_url: https://islamenc.com/ar/enc-cards
     licence: all rights reserved (footer); no licence or terms page (read 2 Dec 2026) — facts-only, card text never republished
     lane: islamenc
-    completion: claimed
-    state: card sitemap read 2 Dec 2026 (2,756 Arabic card URLs, equal to the hub total); card pages being acquired on the Mac into sources/islamenc/raw/ar/ (resumable); see sources/islamenc/REPORT.md for what is on disk
+    completion: downloaded
+    state: all 2,756 Arabic card pages acquired 2-3 Dec 2026 (2,756 of 2,756 by the site's counts, 2,656 requests, run ended complete per REPORT.md of 3 Dec 2026) into sources/islamenc/raw/ar/; mined by packets islamenc-101 to -115, hnew, fatwa and khutba (140 landed); on 4 Dec 2026 main cites 2,517 of the 2,756 cards; the remaining 239 are held (163 of enc/101 with no matching passage record, 31 of enc/102 and 39 of enc-cards/110 anonymous answers that are founder-held, 1 of enc/103, 5 polemical cards of enc/109)
     pages:
     - {url: 'https://islamenc.com/ar/enc-cards', taken: 'hub of twelve encyclopedias, 2,756 Arabic cards by the site''s counts; to be saved as sources/islamenc/raw/ar/ with manifest.jsonl and cards.tsv', date: '2026-12-02', lane: islamenc, state: claimed}
     unverified:
     - operator
-    - card_counts
   # END websites:islamenc
   # BEGIN websites:hadeethenc
   - id: web-hadeethenc
