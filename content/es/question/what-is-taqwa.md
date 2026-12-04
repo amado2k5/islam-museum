@@ -2,17 +2,17 @@
 id: question/what-is-taqwa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/question/what-is-taqwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/question/what-is-taqwa.md}
 ---
 
-## Respuesta corta
-Taqwa es cuando un siervo pone entre sí mismo y aquello que teme y teme un escudo que le protege de ello. Es un significado que el Corán repite cuando ordena la adoración.
+## La respuesta corta
+El encuentro es cuando un sirviente coloca un escudo entre él y aquello de lo que teme y de lo que teme para protegerle. Es un significado que el Corán repite al ordenar la adoración.
 
 ## Respuesta detallada
-Taqwa, tanto en el lenguaje como en la ley islámica, es cuando una persona coloca un escudo entre sí misma y aquello que teme. En el islam es el temor a Dios y la obediencia a Él, tal y como expone la entrada [[concept/taqwa|de]] Taqwa.
-El Corán vincula el ayuno con el taqwa en [[passage/quran-2-183|Al-Baqara 183]], por lo que el ayuno cuenta entre los medios para el taqwa, como indica la entrada [[practice/sawm-ramadan|Ayuno en el Ramadán]].
-Es un significado del que se ramifican muchas cualidades morales y actos de adoración. La entrada [[concept/iman|Iman]] explica su conexión con la creencia.
+La piedad, en el lenguaje y en la ley islámica, es cuando una persona coloca un escudo entre sí misma y aquello que teme. En el Islam, es el temor a Dios y la obediencia a Él, como puerta de entrada [[concept/taqwa|piedad]] Va bien.
+El Corán vincula el ayuno con la piedad en [[passage/quran-2-183|Al-Baqarah 183]] Por tanto, el ayuno se considera un medio de piedad, como ocurre con la introducción [[practice/sawm-ramadan|Ayuno durante el Ramadán]] Va bien.
+Es un significado del que se originan muchas cualidades morales y actos de culto. Introducción [[concept/iman|Fe]] Explica su conexión con la creencia.
 
-## No cubierto aquí
-Los detalles y desacuerdos se añaden en las entradas relacionadas.
+## Lo que no se menciona aquí
+Los detalles y discrepancias se añaden en las entradas correspondientes.

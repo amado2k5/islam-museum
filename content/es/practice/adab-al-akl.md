@@ -2,8 +2,8 @@
 id: practice/adab-al-akl
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/practice/adab-al-akl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/practice/adab-al-akl.md}
 ---
 ## Resumen
 El jeque Omar Abdelkafy describe la etiqueta de la comida, incluyendo nombrar a Dios al comienzo de la comida, y los considera entre las grandes normas islámicas {cite:assabile-omar-abdelkafy al-hoquq/ep02 00:26:30}.
@@ -12,7 +12,7 @@ El jeque Omar Abdelkafy describe la etiqueta de la comida, incluyendo nombrar a 
 El hablante dice que quien come nombra a Dios cuando come (needs_source: partly garbled) {cite:assabile-omar-abdelkafy al-hoquq/ep02 00:26:30}.
 
 ## Otras normas de etiqueta
-El orador enumera varias normas de etiqueta para comer, las llama grandes normas islámicas y dice que algunas de ellas traen una recompensa a quien las observa; el detalle no está completo en la transcripción (needs_source) {cite:assabile-omar-abdelkafy al-hoquq/ep02 00:27:00}.
+El orador enumera varias etiquetas para comer, las llama grandes etiquetas islámicas y dice que algunas de ellas traen una recompensa a quien las observa; el detalle no está completo en la transcripción (needs_source) {cite:assabile-omar-abdelkafy al-hoquq/ep02 00:27:00}.
 
 ## Aún no está cubierto aquí
 Aquí no se dan las sentencias de los juristas sobre los detalles de comer y beber, y no se atribuyen otras opiniones en este texto.

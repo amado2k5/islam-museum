@@ -2,14 +2,14 @@
 id: practice/salat-al-khawf
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/practice/salat-al-khawf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/practice/salat-al-khawf.md}
 ---
 ## Resumen
 La oración con miedo es la oración realizada cuando se teme a un enemigo. Sha'rawi sostiene que no caduca en el encuentro con el enemigo. Lee las formas detalladas que los juristas describen como pertenecientes a batallas dirigidas por el Profeta, y sostiene en su propia opinión que, tras la muerte del Profeta, cada grupo puede rezar detrás de su propio imán. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1027}
 
 ## La oración no se pronuncia
-Sobre las palabras 'si temes, a pie o montado' en [[passage/quran-2-239|al-Baqara 239]], Sha'rawi sostiene que el creyente no abandona el recuerdo de Dios en batalla, cuando la necesidad de Dios es mayor. Explica que el creyente reza a pie o montado. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026}
+Sobre las palabras 'si tienes miedo, a pie o a caballo' en [[passage/quran-2-239|al-Baqara 239]], Sha'rawi sostiene que el creyente no abandona el recuerdo de Dios en batalla, cuando la necesidad de Dios es mayor. Explica que el creyente reza a pie o montado. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026}
 
 ## Los enfermos y los incapaces
 Sha'rawi sostiene que la persona enferma reza de pie, luego sentada y después tumbada. Quien no puede rezar con miedo dice el takbir dos veces, como informa en la nota a su texto. {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1026} {cite:tafsir-sharawi-khawatir-scan-vol-2 p.1027}
