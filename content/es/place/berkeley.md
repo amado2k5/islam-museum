@@ -2,11 +2,11 @@
 id: place/berkeley
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/berkeley.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/berkeley.md}
 ---
 ## Visión general
-Berkeley es un lugar poblado de California, en Estados Unidos, según el iDAI.gazetteer, que da como nombre preferido «Berkeley / Kalifornien». {cite:idai-gazetteer 2087380}
+Berkeley es una zona habitada en California, Estados Unidos, según la página web iDAI.gazetteer, popularmente llamada 'Berkeley / Californians'. {cite:idai-gazetteer 2087380}
 
 ## En el iDAI.gazetteer
-El iDAI.gazetteer del Instituto Arqueológico Alemán registra este lugar con el n.º 2087380 y el nombre preferido «Berkeley / Kalifornien», clasificado como lugar poblado; su superior en la jerarquía es «United States of America», una unidad administrativa. Entre los nombres que registra figuran «Berkeley» (inglés), «Беркли» (ruso) y «بيركيلي، كاليفورنيا» (árabe). Vincula el lugar con el n.º 5327684 de GeoNames. {cite:idai-gazetteer 2087380}
+La página web iDAI.gazetteer, afiliada al Instituto Alemán de Arqueología, lista este lugar bajo el número 2087380 con el nombre preferido 'Berkeley / Californian', y está clasificado como un lugar poblado; el nombre principal en la jerarquía es 'Estados Unidos de América', que es una unidad administrativa. Entre los nombres registrados están 'Berkeley' (en inglés), 'Беркли' (en ruso) y 'Berkeley, California' (en árabe). El lugar está vinculado por el nombre de Geomas número 5327684. {cite:idai-gazetteer 2087380}

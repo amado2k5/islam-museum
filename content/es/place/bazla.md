@@ -2,11 +2,11 @@
 id: place/bazla
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/bazla.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/bazla.md}
 ---
 ## Resumen
-Bazla era una ciudad en la orilla occidental del río Rin, en tierras de los germanos: una hermosa ciudad con muralla de tierra, muchas aldeas y granjas, amplios canales y abundantes recursos; al-Idrisi la cuenta entre las tierras germanas que se propone describir en su libro. {cite:nuzhat-al-mushtaq-2002 p.745}
+Zalla es una ciudad situada en la orilla oeste del río Rennes, en la tierra de los lamanes. Es una ciudad hermosa con muchas murallas polvorientas, muchas aldeas y granjas, y muchas ventajas. Al-Idrisi la considera una de las tierras de los lamanes en su libro. {cite:nuzhat-al-mushtaq-2002 p.745}
 
 ## Detalles
-Al-Idrisi dice que contigua a la Borgoña de los germanos hay una estrecha franja de tierra de los germanos que contiene Bazla, y que la ciudad de Bazla se halla en el lado occidental del río Rin. {cite:nuzhat-al-mushtaq-2002 p.745} De la ciudad de Alma a la ciudad de Bazla, en tierras de Borgoña, había ciento setenta millas. {cite:nuzhat-al-mushtaq-2002 p.746}
+Al-Idrisi afirma que está conectada con la Borgoña de los alemanes por una parte estrecha de la tierra alemana y contiene un bazala, y que la ciudad de Bazala está situada al oeste del río Rin. {cite:nuzhat-al-mushtaq-2002 p.745} Desde la ciudad de Alma hasta la ciudad de Bazzala en la tierra de Borgoña hay ciento setenta millas. {cite:nuzhat-al-mushtaq-2002 p.746} Conectada con la tierra más alta de los alemanes hay una tierra jabonera rodeada al sur por una montaña, al este por la tierra de Bir y al oeste por la tierra de los alemanes. {cite:nuzhat-al-mushtaq-2002 p.745} En Borgoña, los alemanes están conectados con el yacimiento de Zlaza, Jinbara, Zanna y una parte de la región de Souaba, y entre sus tierras nativas se encuentran Ishkenja, Akriza y Alma. {cite:nuzhat-al-mushtaq-2002 p.738}
