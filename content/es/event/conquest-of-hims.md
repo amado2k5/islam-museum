@@ -2,16 +2,25 @@
 id: event/conquest-of-hims
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/conquest-of-hims.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/event/conquest-of-hims.md}
 ---
+
 ## Visión general
-al-Baladhuri relata que, una vez que [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda]] terminó con Damasco, pasó por Ba’labakk y estableció la paz con su gente, y luego llegó a [[place/homs|Homs]], cuya gente estableció la paz con él a cambio de ciento setenta mil dinares. Esto forma parte de la [[event/conquest-of-syria|conquista de Siria]]. {cite:futuh-buldan-maarif-1407}
+Khalifa ibn Khayyat relata el dicho de Ibn Ishaq y otros que [[place/homs|Hims]] y [[place/baalbek|Baalbek]] fueron conquistados por tratado a manos de [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda]] en Dhu al-Qa'da del año catorce, "y se dice, en el año quince." {cite:tarikh-khalifa-umari-1985 PDF pp. 126-128} Pertenece a la [[event/conquest-of-syria|Conquista de Siria]].
 
-## Ba’labakk
-Abu Ubayda envió por delante a [[person/khalid-ibn-al-walid|Khalid]] y a Malhan ibn Ziyar al-Ta’i. Establecieron la paz con la gente de Ba’labakk, garantizando la seguridad de sus vidas, sus propiedades, sus iglesias, sus casas y sus molinos, así como el pago del [[concept/jizya|yizia]] y el kharaj para aquellos que permanecieran. {cite:futuh-buldan-maarif-1407}
+## Una conquista por tratado
+Khalifa escribe: "Ibn Ishaq y otros dijeron: en él, es decir, el año catorce, Hims y Baalbek fueron conquistados por tratado a manos de Abu Ubayda en Dhu al-Qa'da, y se dice que en el año quince." {cite:tarikh-khalifa-umari-1985 PDF pp. 126-128} El índice del libro enumera «la conquista de Hims y Baalbek» bajo el año catorce. {cite:tarikh-khalifa-umari-1985 PDF pp. 614-615}
 
-## Homs
-al-Baladhuri, citando a al-Waqidi, relata que una fuerza enemiga huyó hacia Homs, y sus habitantes se rindieron y solicitaron un salvoconducto. Abu Ubayda se detuvo en la Puerta de al-Rastan, y sus habitantes establecieron la paz con él, garantizando la seguridad de sus vidas, sus propiedades y sus iglesias, con la excepción de una cuarta parte de la iglesia de Juan, que se destinó a una mezquita. {cite:futuh-buldan-maarif-1407}
+## Texto anterior de esta página
 
-Abu Ubayda nombró a [[person/ubada-ibn-al-samit|Ubada ibn al-Samit]] como gobernador de Homs. Después de eso, Homs y Qinnasrin pasaron a formar un solo territorio. {cite:futuh-buldan-maarif-1407}
+### Visión general
+al-Baladhuri relata que cuando [[person/abu-ubayda-ibn-al-jarrah|Abu Ubayda]] había terminado con Damasco, pasó por Ba'labakk y hizo las paces con su pueblo, y luego llegó a [[place/homs|Homs]], cuyo pueblo hizo las paces con él por ciento setenta mil dinares. Forma parte de la [[event/conquest-of-syria|Conquista de Siria]]. {cite:futuh-buldan-maarif-1407}
+
+### Ba'labakk
+Abu Ubayda envió adelante [[person/khalid-ibn-al-walid|Khalid]] y Malhan ibn Ziyar al-Ta'i. Hicieron las paces con el pueblo de Ba'labakk para asegurar su vida, sus propiedades, sus iglesias, sus casas y sus molinos, y el [[concept/jizya|Jizya]] y el kharaj para los que quedaron. {cite:futuh-buldan-maarif-1407}
+
+### Homs
+al-Baladhuri, citando a al-Waqidi, relata que una tropa enemiga huyó hacia Homs, y su pueblo se rindió y pidió salvoconducto. Abu Ubayda se detuvo en la Puerta de al-Rastan, y su gente hizo las paces con él para asegurar sus vidas, sus propiedades y sus iglesias, con la excepción de una cuarta parte de la iglesia de Juan para la mezquita. {cite:futuh-buldan-maarif-1407}
+
+Nombramiento de Abu Ubayda [[person/ubada-ibn-al-samit|Ubada ibn al-Samit]] sobre Homs. Después de eso, Homs y Qinnasrin se convirtieron en una sola cosa. {cite:futuh-buldan-maarif-1407}

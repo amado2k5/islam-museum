@@ -2,17 +2,17 @@
 id: person/abda-sister-of-abu-sulayman-al-darani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abda-sister-of-abu-sulayman-al-darani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/person/abda-sister-of-abu-sulayman-al-darani.md}
 ---
 ## Resumen
-Abda, hermana de [[person/abu-sulayman-al-darani|Abu Sulayman al-Darani]], figura entre las ascetas de Siria en [[work/sifat-al-safwa|Sifat al-Safwa]] (nº 822). {cite:sifat-al-safwa-tartusi-2012 p.858} Abu Abd al-Rahman al-Sulami registra que Abu Sulayman tenía dos hermanas, Abda y Amina, que ambas tenían un alto nivel de inteligencia y religión. {cite:sifat-al-safwa-tartusi-2012 p.858}
+Hermana esclava [[person/abu-sulayman-al-darani|Abu Sulayman al-Darani]] De los fieles de Damasco en [[work/sifat-al-safwa|Característica de la élite]] (Traducción 822). {cite:sifat-al-safwa-tartusi-2012 p.858} Abu Abd al-Rahman al-Sulami mencionó que Abu Sulayman tenía dos hermanas: Abda y Amina, que eran de gran inocencia y religión. {cite:sifat-al-safwa-tartusi-2012 p.858}
 
-## Un puente sobre el infierno
-Ibn al-Jawzi relata de Abu Sulayman que describió a su hermana Abda uno de los puentes sobre el Infierno, y ella permaneció un día y una noche en un solo grito que no se detuvo; luego se fue de ella, pero cada vez que se mencionaba ella gritaba. Cuando le preguntaron cuál era su llanto, dijo que ella se imaginaba a sí misma en el puente mientras la volcaba. {cite:sifat-al-safwa-tartusi-2012 p.858}
+## Un puente desde los puentes del infierno
+Ibn al-Jawzi narra desde Abu Sulayman que describió a su hermana Abda un puente que se libraba de las barranas del Infierno, para que ella pasara un día y una noche en un solo llanto, no en silencio, y luego él lo detuviera. Cada vez que lo mencionaba, ella gritaba; cuando le preguntaron por el motivo de su llanto, dijo: Ella se representaba a sí misma en el puente mientras descansaba en él. {cite:sifat-al-safwa-tartusi-2012 p.858}
 
 ## Pobreza y satisfacción
-[[person/ahmad-ibn-abi-al-hawari|Ahmad ibn Abi al-Hawari]] relata las palabras de Abu Sulayman: "Escuché a mi hermana decir: todos los pobres están muertos, excepto aquellos a quienes Dios revive con la dignidad de la satisfacción y la aceptación de su pobreza." {cite:sifat-al-safwa-tartusi-2012 p.858}
+Él narró [[person/ahmad-ibn-abi-al-hawari|Ahmad ibn Abi al-Hawari]] Desde Abu Sulayman dijo: Oí a mi hermana decir: Todos los pobres están muertos excepto aquellos a quienes Alá Todopoderoso ha dado vida con gran satisfacción y satisfacción por su pobreza. {cite:sifat-al-safwa-tartusi-2012 p.858}
 
 ## Para los visitantes jóvenes
-Abda era hermana del asceta erudito Abu Sulayman; solía decir que una persona pobre satisfecha con lo que tiene lleva una vida honorable.
+Abduh era hermana del erudito asceta Abu Suleiman, y solía decir que una persona pobre satisfecha con lo que tiene vive una vida digna.

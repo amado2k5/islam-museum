@@ -2,11 +2,20 @@
 id: place/rostov-on-don
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 9)", model: "claude-sonnet-5-5", run: "spanish-w9-2026-11-18", source: "content/en/place/rostov-on-don.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/place/rostov-on-don.md}
 ---
-## Visión general
-Rostov del Don está registrada por el Instituto Arqueológico Alemán como lugar poblado, dentro de Rusia. {cite:idai-gazetteer 2095672}
 
-## En el iDAI.gazetteer
-El iDAI.gazetteer del Instituto Arqueológico Alemán recoge este lugar con el n.º 2095672 y el nombre preferido «Rostov-na-Donu», clasificado como lugar poblado; su superior en la jerarquía es Rusia. Entre los nombres que registra figuran «Ростов», «Ростів», «顿河畔罗斯托夫», y vincula el lugar con GeoNames n.º 501175. {cite:idai-gazetteer 2095672}
+## Resumen
+Rostov del Don es una ciudad en el sur de Rusia y el centro administrativo de la región de Rostov; fue fundada en 1749, tras todo el periodo cubierto por los textos geográficos e históricos árabes.
+
+## Contexto y ambientación
+La ciudad está registrada en el sur de Rusia a orillas del río Don con coordenadas de localidad (47.2225, 39.71) a partir de un elemento de datos abierto.
+
+## En los textos
+No aparece nombre árabe medieval ni ninguna atestación de la ciudad en los textos verificados; su fundación es posterior a las fuentes árabes cubiertas por este museo, y está ausente en las geografías e historias verificadas.
+
+## Notas curatoriales
+- El expediente no aportó datos; el expediente se basa en un elemento de datos abierto.
+- La ciudad moderna se sustenta únicamente por la referencia abierta; ningún texto árabe la menciona, y la prosa se limita a lo que el registro establece con el vacío revelado.

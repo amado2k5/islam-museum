@@ -2,25 +2,25 @@
 id: person/abdul-haq
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abdul-haq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/person/abdul-haq.md}
 ---
 
-# Maulvi Abdul Haq
+# Mawlawi Abd al-Haq
 
-**Maulvi Abdul Haq** (20 de abril de 1870 – 16 de agosto de 1961), titulado **Baba-e-Urdu**, fue un erudito y lingüista indio y posteriormente paquistaní en urdu que dedicó su vida a promover la lengua urdu a través del Anjuman Taraqqi-i-Urdu, del que ejerció como secretario durante casi medio siglo. {cite:wikipedia-abdul-haq-en} {cite:wikipedia-abdul-haq-ar}
+**Maulvi Abdul Haq** (20 de abril de 1870 – 16 de agosto de 1961), apodado **Baba Urdu**, fue un erudito y lingüista de urdu procedente de la India y luego de Pakistán. Pasó su vida promoviendo el idioma urdu durante el Renacimiento urdu, que lo aseguró durante casi medio siglo.{cite:wikipedia-abdul-haq-en}{cite:wikipedia-abdul-haq-ar}
 
 ## Infancia y formación
 
-Abdul Haq nació en Sarawan, cerca de Hapur, en Uttar Pradesh; el artículo en urdu recoge que sus antepasados eran Kayasths hindúes de Hapur que se convirtieron al islam en la era mogol. Fue educado en Aligarh bajo la influencia de Sir Syed Ahmad Khan, ingresó al servicio del Estado de Hyderabad y ascendió hasta inspector jefe de escuelas. {cite:wikipedia-abdul-haq-ur} {cite:wikipedia-abdul-haq-en}
+Abdul Haq nació en Sarawan, cerca de la ciudad de Hapur, en Uttar Pradesh, y el artículo en urdu narra que sus antepasados pertenecían a la comunidad hindú Kaisit en Hapur y se convirtieron al islam durante la era mogol. Estudió en Aligarh y se vio influenciado por el secreto de Syed Ahmad Khan, entró al servicio del estado de Hyderabad y ascendió al puesto de inspector jefe de escuelas.{cite:wikipedia-abdul-haq-ur}{cite:wikipedia-abdul-haq-en}
 
-## El Anjuman Taraqqi-A Urdu
+## Promoción en urdu de Anjman
 
-Elegido secretario del Anjuman en 1912, Abdul Haq editó las revistas Urdu, Science y Hamari Zaban y produjo diccionarios inglés–urdu, gramáticas urdu y un libro de texto estándar en urdu. Tras jubilarse de la Universidad Osmania en 1930 vivió en Delhi, luego emigró a Pakistán en 1948 y continuó la labor del Anjuman y el Colegio Urdu de Karachi. {cite:wikipedia-abdul-haq-en}
+En 1912, Abdul Haq fue elegido secretario de la Asociación Tarqi en Urdu, publicando las revistas 'Urdu', 'Science' y 'Hamari Zaban', y redactó diccionarios inglés-urdu, gramática urdu y su libro de referencia. Tras jubilarse de la Universidad Osmaniya en 1930, se estableció en Delhi y luego emigró en 1948 a Pakistán, donde continuó su trabajo en el Urdu Engineers and College de Karachi.{cite:wikipedia-abdul-haq-en}
 
 ## Muerte y legado
 
-Abdul Haq exigió que el urdu fuera la única lengua nacional de Pakistán. Murió de cáncer de vejiga en Karachi el 16 de agosto de 1961 y fue enterrado en los terrenos del Colegio Federal de Urdu; Pakistan Post emitió un sello conmemorativo en su honor en 2004. {cite:wikipedia-abdul-haq-en} {cite:wikidata-abdul-haq}
+Abdul Haq exigió que el urdu fuera la única lengua nacional de Pakistán. Murió de cáncer de vejiga en Karachi el 16 de agosto de 1961 y fue enterrado en el campus del Colegio Federal de Urdu. La Oficina de Correos de Pakistán emitió un sello conmemorativo en su nombre en 2004.{cite:wikipedia-abdul-haq-en}{cite:wikidata-abdul-haq}
 
 ## Fuentes
 
