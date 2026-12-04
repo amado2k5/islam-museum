@@ -2,8 +2,8 @@
 id: person/ali-mughayat-syah
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ali-mughayat-syah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ali-mughayat-syah.md}
 ---
 ## Resumen
 Ali Mughayat Syah (fallecido el 7 de agosto de 1530) fue el fundador y primer sultán del Sultanato de Aceh en el norte de Sumatra, reinando desde aproximadamente 1514 hasta su muerte. Su reinado vio no solo la fundación del sultanato, sino también la conquista de Daya (1520), Pidie (1521) y Pasai (1524), que crearon el estado acehense más amplio. {cite:wikipedia-ali-mughayat-syah-en}

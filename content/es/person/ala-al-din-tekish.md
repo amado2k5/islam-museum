@@ -2,9 +2,9 @@
 id: person/ala-al-din-tekish
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ala-al-din-tekish.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ala-al-din-tekish.md}
 ---
 ## Resumen
 Ala al-Din Tekish, Khwarazmshah, fue el padre de Ala al-Din Muhammad. Tomó Rayy en el año 588 H por invitación de Qutlugh Inanj, hijo de al-Bahlawan. {cite:kamil-ibn-al-athir p.232-233}

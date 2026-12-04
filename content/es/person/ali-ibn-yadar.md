@@ -2,11 +2,11 @@
 id: person/ali-ibn-yadar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ali-ibn-yadar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ali-ibn-yadar.md}
 ---
 ## Visión general
-Ali ibn Yadar, de los Banu Badas, pariente del visir Abu Muhammad ibn Yunus al-Hantati. Fue el primer amir de los [[group/banu-yadar|Banu Yadar]] en Sus. {cite:tarikh-ibn-khaldun-ibar}
+Ali ibn Yadar, de los Banu Badas, pariente del visir Abu Muhammad ibn Yunus al-Hantati. Fue el primer amir de la [[group/banu-yadar|Banu Yadar]] en Sus. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Su ascenso en Sus
 Huyó a Sus y declaró abiertamente su oposición al estado en 651 H. Se detuvo en la fortaleza de Tiyunudin, la construyó y fortificó, y conquistó la fortaleza de Tizakht. Muchas tribus le obedecieron y él recaudó sus impuestos. {cite:tarikh-ibn-khaldun-ibar}

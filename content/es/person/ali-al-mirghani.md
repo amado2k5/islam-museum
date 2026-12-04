@@ -2,8 +2,8 @@
 id: person/ali-al-mirghani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ali-al-mirghani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ali-al-mirghani.md}
 ---
 ## Visión general
 Sayyid Ali al-Mirghani (1873–1968) fue un líder religioso y político sudanés, jefe de la familia Maragna, que lideró la orden sufí Khatmiyya en Egipto, Sudán y Eritrea; a la muerte de su hermano Ahmed en 1928, se convirtió en el líder religioso y político de la familia, y permaneció en ese cargo hasta su propia muerte cuarenta años después. {cite:wikipedia-ali-al-mirghani-ar} {cite:wikipedia-ali-al-mirghani-en}
