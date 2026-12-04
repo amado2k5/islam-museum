@@ -2,8 +2,8 @@
 id: person/wafaa-abdel-salam
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/wafaa-abdel-salam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/wafaa-abdel-salam.md}
 ---
 
 # Wafaa Abdel Salam
@@ -16,7 +16,7 @@ Abdel Salam participa en los cursos de formación del ministerio y en caravanas 
 ## Carrera
 Abdel Salam afirma que su formación, y la de las predicadoras del Ministerio de Awqaf, comenzó en 2017 con cursos que no habían recibido antes, que estudió lenguas avanzadas, informática y filosofía en la Academia Internacional de Awqaf, y que estuvo entre las homenajeadas por el presidente Abdel Fattah el-Sisi en una celebración de Mawlid. {cite:arabkhabar-wafaa-abdel-salam}
 
-En agosto de 2025 habló en un curso de formación organizado por la dirección de Beni Suef Awqaf para predicadoras sobre la cuestión de los hombres y mujeres endeudados (al-gharimin), en el salón de actos de la mezquita Omar ibn Abd al-Aziz en Beni Suef, con la participación de representantes de instituciones de la sociedad civil, incluido Misr El Kheir. {cite:newsroom-wafaa-abdel-salam}
+En agosto de 2025 intervino en un curso de formación organizado por la dirección Beni Suef Awqaf para predicadoras sobre la cuestión de los hombres y mujeres endeudados (al-gharimin), en la sala de actos de la mezquita Omar ibn Abd al-Aziz en Beni Suef, con la participación de representantes de instituciones de la sociedad civil, incluido el señor El Kheir. {cite:newsroom-wafaa-abdel-salam}
 
 También apareció en el programa "Ma'a al-Nas" (Con el Pueblo) del canal Al-Nas, hablando de la fe como primer componente de la victoria, en el contexto del aniversario de la Guerra de Octubre. {cite:arabkhabar-wafaa-abdel-salam}
 

@@ -2,8 +2,8 @@
 id: person/umi-laila
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/umi-laila.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/umi-laila.md}
 ---
 ## Resumen
 Umi Laila — cuyo nombre completo es Ummi Lailatul Rahmah Hadi, conocida como Ning Umi Laila — es una joven predicadora y cantante religiosa indonesia, nacida en Surabaya el 8 de agosto de 2000. Hija mayor del kiai de Java Oriental Edy Rahmatullah, se convirtió en una predicadora online muy seguida gracias a un alegre dakwah entrelazado con el canto sholawat, se graduó en UIN Sunan Ampel Surabaya en 2023 y gestiona el pesantren de su padre en Surabaya. {cite:wikipedia-ning-umi-laila-id}

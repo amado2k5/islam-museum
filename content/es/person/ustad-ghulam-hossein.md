@@ -2,8 +2,8 @@
 id: person/ustad-ghulam-hossein
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ustad-ghulam-hossein.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ustad-ghulam-hossein.md}
 ---
 ## Resumen
 Ustad Ghulam Hossein fue un músico, compositor y profesor de música afgano de Kharabat, Kabul, nacido en 1876 y fallecido en Kabul en 1967. Fundó una escuela de música en Kharabat que, junto con la de Ustad Qasem Jo, se convirtió en una de las dos principales escuelas de música clásica y moderna de Kabul; ideó el concepto para la enseñanza de la música en las escuelas estatales, y su conjunto fue integrado en la orquesta de Radio Afganistán. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
@@ -24,7 +24,7 @@ Con la fundación de la emisora nacional Radio Afganistán en 1939, el grupo mus
 Como compositor fue tan famoso como Qasem Jo; puso poemas y canciones folclóricas en música, muchos de ellos de generaciones de antigüedad. Tocaba instrumentos iraníes e indios, además del piano, y fomentaba también el contacto con la música occidental. {cite:wikipedia-ghulam-hossein-de}
 
 ## Muerte y legado
-Ghulam Hossein falleció en Kabul en 1967. El artículo alemán indica su muerte el 18 de septiembre de 1967, mientras que el artículo persa indica 27 Tir 1346 Solar Hijri, es decir, 18 de julio de 1967; ambos artículos también difieren en su año de nacimiento, el alemán indica 1876 y el persa 1265 Solar Hijri (alrededor de 1886/87). Aunque frágil por la edad, vivió para ver el éxito de su obra en la sociedad abierta y amante de la música de Afganistán durante las décadas de 1950 y 1960. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
+Ghulam Hossein falleció en Kabul en 1967. El artículo alemán indica su muerte como el 18 de septiembre de 1967, mientras que el artículo persa indica 27 Tir 1346 Solar Hijri, es decir, 18 de julio de 1967; ambos artículos también difieren en su año de nacimiento, el alemán indica 1876 y el persa 1265 Solar Hijri (alrededor de 1886/87). Aunque frágil por la edad, vivió para ver el éxito de su obra en la sociedad abierta y amante de la música en Afganistán durante las décadas de 1950 y 1960. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
 
 Su hijo Ustad Mohammad Hossein Sarahang continuó su trabajo después de él, al igual que sus alumnos, entre ellos Abdul Wahab Madadi, compositor y autor de la historia de la música afgana en la que se basa este relato. {cite:wikipedia-ghulam-hossein-de} {cite:wikipedia-ghulam-hossein-fa}
 

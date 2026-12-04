@@ -2,8 +2,8 @@
 id: person/wazir-akbar-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/wazir-akbar-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/wazir-akbar-khan.md}
 ---
 ## Resumen
 Mohammad Akbar Khan Barakzai (1816 – 10 de diciembre de 1847), famoso como Wazir Akbar Khan, fue un príncipe y general Barakzai, hijo del emir Dost Mohammad Khan. Fue emir de Kabul desde diciembre de 1842 hasta abril de 1843, y visir y heredero aparente de su padre hasta su muerte. El año de nacimiento es objeto de disputa: el texto del artículo en inglés y los artículos en árabe y urdu indican 1816, su infobox 1817 y el año de fallecimiento igualmente (1847 en el artículo en inglés, 1845 en los infoboxes en árabe y urdu); ambas divisiones están registradas en el archivo de datos. {cite:wikipedia-wazir-akbar-khan-en} {cite:wikipedia-wazir-akbar-khan-ar} {cite:wikipedia-wazir-akbar-khan-ur}
