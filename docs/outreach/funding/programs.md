@@ -35,7 +35,7 @@ eligibility.
 | # | Program | Decision | Why this rank |
 |---|---|---|---|
 | 1 | GitHub Sponsors (B4) | **Pursue** — enrolment prepared; payout onboarding is founder-only | Free, unblocked, the payout rail other programs expect |
-| 2 | GitHub Secure Open Source Fund (B3) | **Pursue** — package complete, submission authorized | US$10,000 + $10,000 Azure credits; rolling; one form |
+| 2 | GitHub Secure Open Source Fund (B3) | **Submitted** 4 Dec 2026 | US$10,000 + $10,000 Azure credits; rolling; one form |
 | 3 | OpenAI Codex for Open Source (C7) | **Pursue** — package complete, submission authorized | 6 months ChatGPT Pro + API credits; one short form; long shot |
 | 4 | Claude for Open Source (C6) | **FILED 4 Dec 2026** | 6 months of Claude Ultra/Max (see discrepancy note) |
 | 5 | DPGA (A1) | **Under review** — corrections note ready to send | Binary review; licences fit exactly; day 48 of a nominal 30-day target |
@@ -140,6 +140,7 @@ eligibility.
   LinkedIn rumour; the team maximum is **2 people**, not the "2–3" in secondary
   summaries; old "applications close January 7" reporting was the 2024 Session 1
   window — the program is rolling now.
+- **Status: SUBMITTED 4 Dec 2026, 10:08 a.m. EST** — see the Submissions log below.
 
 ## B4 — GitHub Sponsors (individual, Canada)
 
@@ -413,17 +414,18 @@ Full analysis in `nonprofit-and-fiscal-sponsorship.md`. Headlines:
 | Program | Date | Confirmation |
 |---|---|---|
 | Claude for Open Source (C6) | 4 Dec 2026, 09:43 EST | Form confirmation: "Thank you for applying to the Claude for Open Source program. If approved, you'll get a link to activate Claude Max on your account for the subscription period." (Terms describe the benefit as Claude Ultra — discrepancy recorded in C6.) Filed under the Ecosystem Impact Track; terms accepted as part of that filing. |
+| GitHub Secure Open Source Fund (B3) | 4 Dec 2026, 10:08 a.m. EST | Submitted via the official Microsoft Form linked from the program README. Confirmation shown: "Thank you for applying to the GitHub Secure Open Source Fund. If your project is a fit for the program, we will be sure to reach out and contact you." No reference number issued. |
+
+**Secure Fund — as submitted (4 Dec 2026):** general security level Intermediate (the form's scale; the package said Medium); AI security level Intermediate (founder's own answer, given 4 Dec); the underrepresented-in-tech answer is the founder-approved text composed at his direction from his three chosen drafts; GitHub Sponsors answered "No" (enrolment not yet live); the attestation covered current GitHub/Microsoft employment/contractor status only. Application stays eligible for all future sessions (rolling program).
 
 ### AUTHORIZED AND PACKAGE-COMPLETE — live-browser execution handed to the parent agent
-This agent cannot operate a live browser; both forms below are JavaScript-driven
-and do not accept submissions by any other channel. No fetch was passed off as a
-submission. The packages are paste-ready; the parent agent executes each as a
-single browser task, one at a time, capturing the confirmation wording before the
-next begins, and records it here.
+This agent cannot operate a live browser; the remaining form is JavaScript-driven
+and does not accept submissions by any other channel. No fetch was passed off as a
+submission. The package is paste-ready; the parent agent executes it as a single
+browser task, capturing the confirmation wording, and records it here.
 
 | Program | Package | Notes for the executing agent |
 |---|---|---|
-| GitHub Secure Open Source Fund (B3) | `github-secure-open-source-fund.md` | Verify the live Microsoft Form field-by-field before pasting (field list was reconstructed, not read off the live form). Q14 (Sponsors): answer truthfully at the moment of submission. Submitting attests to the form's eligibility checkbox, including the contractor/Microsoft exclusion — founder confirms at submission. |
 | OpenAI Codex for Open Source (C7) | `openai-codex-for-oss.md` | Re-check the live form's fields first (list corroborated, not extracted). Needs the founder's OpenAI Organization ID. Submitting accepts the Codex for Open Source Program Terms — covered by the founder's authorization; application materials are non-confidential under those Terms. |
 
 ### PREPARED-ONLY (not submitted, with the reason)
