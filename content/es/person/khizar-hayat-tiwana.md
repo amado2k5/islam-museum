@@ -2,8 +2,8 @@
 id: person/khizar-hayat-tiwana
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/khizar-hayat-tiwana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/khizar-hayat-tiwana.md}
 ---
 ## Resumen
 Malik Sir Khizar Hayat Tiwana (7 de agosto de 1900 – 20 de enero de 1975) fue un estadista británico-indio, terrateniente y oficial del ejército del Partido Unionista del Punjab que ejerció como último primer ministro del Punjab no dividido entre 1942 y 1947. Se opuso a la partición de la India y a la teoría de las dos naciones, fue expulsado de la Liga Musulmana en 1944 y dimitió el 2 de marzo de 1947, tras lo cual el gobernador gobernó directamente hasta la partición. Era hijo de Sir Umar Hayat Khan Tiwana. No existe ningún artículo en árabe de la Wikipedia sobre él; este relato está escrito a partir de los artículos en inglés y urdu y del ítem de Wikidata. {cite:wikipedia-khizar-hayat-tiwana-en} {cite:wikipedia-khizar-hayat-tiwana-ur} {cite:wikidata-khizar-hayat-tiwana}

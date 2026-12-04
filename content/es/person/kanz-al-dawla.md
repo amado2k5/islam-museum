@@ -2,12 +2,12 @@
 id: person/kanz-al-dawla
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/kanz-al-dawla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/kanz-al-dawla.md}
 ---
 
 ## Visión general
-Al-Kanz, señor del Alto Egipto (al-Sa'id) en Egipto. Se rebeló a principios del año 570 de la Hégira, y un gran número de personas de la región, del Sudán y de los árabes se unieron a él. {cite:kamil-ibn-al-athir p. 64-65}
+Al-Kanz, señor del Alto Egipto (al-Sa'id) en Egipto. Se rebeló a principios del año 570 H, y un gran número de habitantes de la tierra, de Sudán y de los árabes se reunieron a su alrededor. {cite:kamil-ibn-al-athir p. 64-65}
 
-## Su resurrección y muerte
-Mató a un emir de la Salahiyya en su feudo, que era hermano del emir [[person/abu-al-hayja-al-samin|Abu al-Hayja al-Samin]]. Abu al-Hayja marchó contra él con un ejército que Saladino le había enviado. Tras derrotar a Tud, luchó contra él y lo mató junto con los beduinos que lo acompañaban, y la tierra quedó asegurada después de su muerte. {cite:kamil-ibn-al-athir p. 64-65} Ibn al-Athir dice que murió en el año 570 de la Hégira. {cite:kamil-ibn-al-athir p. 65}
+## Su resurgimiento y muerte
+Mató a un amir de los Salahiyya en su feudo, que era hermano del amir [[person/abu-al-hayja-al-samin|Abu al-Hayja al-Samin]]. Abu al-Hayja marchó contra él con un ejército que Salah al-Din le había enviado. Luchó contra él tras terminar con Tud, lo mató a él y a los beduinos con él, y la tierra quedó asegurada tras él. {cite:kamil-ibn-al-athir p. 64-65} Ibn al-Athir dice que fue asesinado en el año 570 H. {cite:kamil-ibn-al-athir p. 65}

@@ -2,11 +2,11 @@
 id: person/jamal-al-din-ibn-matruh
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/jamal-al-din-ibn-matruh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/jamal-al-din-ibn-matruh.md}
 ---
 ## Visión general
-Jamal al-Din Ibn Matruh, el katib y poeta; nacido en Asyut en 592, entró al servicio de al-Malik al-Kamil y luego de su hijo al-Salih, quien lo nombró administrador del tesoro; ocupó el cargo de visir de Damasco en 643, pero al-Salih se volvió contra él y permaneció en su casa hasta su muerte. {cite:shadharat-dhahab p. 255-257}
+Jamal al-Din ibn Matrouh, escriba y poeta, nació en Assiut en el año 592 H y entró al servicio del rey al-Kamil, quien en ese momento estaba con su hijo al-Salih, quien lo nombró supervisor del tesoro. Ocupó el cargo de visir de Damasco en 643, pero al-Salih se rebeló contra él y permaneció en su hogar hasta su muerte. {cite:shadharat-dhahab p. 255-257}
 
-## Su verso
-Ibn Khallikan dijo: «Entre nosotros había cartas y un afecto sincero»; tenía un diván, y entre él y Baha' Zuhayr existía un amor que se remontaba a la niñez, hasta el punto de que eran como hermanos. Dispuso que sus dos versos se escribieran en su cabecera: «En el fondo de mi abismo, ahora estoy en manos de un peón; de mi mundo no poseo más que una mortaja». {cite:shadharat-dhahab p. 255-257}
+## Su poesía
+Ibn Khallikan dijo: "Entre nosotros hubo cartas y un amor profundamente arraigado"; tiene una colección de poesía, y entre él y Bahaa Zuhair hubo un viejo amor desde la infancia hasta que se convirtieron en hermanos. Ordenó que sus versos fueran escritos sobre su cabeza: "En el fondo de un pozo, ahora estoy comprometido — a mi mundo, sólo poseo un sudario." {cite:shadharat-dhahab p. 255-257}
