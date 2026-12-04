@@ -2,7 +2,11 @@
 id: person/al-hasan-ibn-abi-al-rabi
 lang: ur
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-hasan-ibn-abi-al-rabi.md}
 ---
 ## خلاصہ
-الحسن بن ابی الربیع — اور ابی الربیع کا نام یحییٰ بن الجعد بن نشیط ہے — عبد الرزاق، یزید، شبابہ، العقدي اور دیگر سے حدیث بیان کی؛ البغوی، ابن صاعد اور المحاملی نے اس سے روایت کی اور ابن ابی حاتم نے کہا "وہ صادق ہے"؛ مدینہ السلام کے کرخ میں جمادی الاولیٰ 163 کو پچاسی برس کی عمر میں فوت ہوا۔ {cite:muntazam-ibn-al-jawzi p. 133}
+الحسن ابن ابی الربیع — جن کا نام ابو الربیع یحییٰ بن الجعد بن نشیت تھا — نے عبد الرزاق، یزید، شبابہ، العقدی اور دیگر سے روایت کی؛ البغاوی، ابن سعید اور المحمدی نے ان سے روایت کی۔ ابن ابی حاتم نے فرمایا: وہ سچے ہیں؛ وہ کرخ، شہر سلام کے جمادہ الاول میں دو سو تینسٹھ سال میں وفات پا گئے، اور ان کی عمر پچاسی سال تھی۔ {cite:muntazam-ibn-al-jawzi p. 133}
+
+## ابن العماد کے ہاں
+ابن عماد نے سال 263 ہجری میں الحسن ابن ابی الربیع الجرجانی کا ذکر کیا ہے، جو بغداد میں یاد کرنے والے تھے، اور کہتے ہیں کہ انہوں نے ابو یحییٰ الحمانی کے بارے میں سنا اور عبدالرزاق اور ان کے ساتھیوں کے پاس گئے۔ {cite:shadharat-dhahab vol. 3 p. 276}

@@ -2,14 +2,14 @@
 id: person/al-hasan-ibn-mahbub
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-hasan-ibn-mahbub.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-hasan-ibn-mahbub.md}
 ---
-## جائزہ
-الحسن ابن محبوب السرد، یا الزرید، ابو علی، ایک امامی فقیہ تھے، یعنی شیعہ امامیہ سے جیسا کہ تعارف میں بیان کیا گیا ہے، اور وہ الکوفہ میں پیدا ہوئے۔ ریکارڈز ان کی پیدائش 149 ہجری، یعنی 766 ہجری اور وفات 224 ہجری یعنی 839 ہجری میں درج ہیں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 212}.
+## خلاصہ
+الحسن ابن محبوب السراد، یا الزرد، ابو علی، کوفہ کے ایک امامی فقیہ تھے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 212}
 
-## تصانیف
-ان کی کتابوں میں 'النوادر' شامل ہیں، جو تقریبا ہزار صفحات پر محیط ہے؛ 'التفسیر'، 'الفارض'؛ 'المشیہ'؛ اور 'الحدود' {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 212}.
+## ان کے سال
+الزرکالی اپنی پیدائش 149 ہجری ⁦(766 عیسوی)⁩ اور وفات 224 ہجری ⁦(839 عیسوی)⁩ میں بیان کرتے ہیں، لیکن موت کی جگہ کا ذکر نہیں کرتے۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 212}
 
-## Décès
-وہ 224 ہجری میں وفات پا گئے، جو 839 عیسوی کے برابر ہے، جیسا کہ اس اندراج میں موت کی جگہ کا ذکر نہیں ہے {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 212}.
+## کتابیں
+الزرکلی اپنی کتابوں 'نوادر' سے تقریبا ہزار صفحات، تفسیر، وراثت، شیخ نشینی اور حدود کا ذکر کرتے ہیں۔ {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 212}

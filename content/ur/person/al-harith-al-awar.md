@@ -2,13 +2,16 @@
 id: person/al-harith-al-awar
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/al-harith-al-awar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-harith-al-awar.md}
 ---
 ## جائزہ
-الحارث العوار الحمدانی، کوفہ کے فقہ۔ {cite:tabaqat-fuqaha-abbas-1981 p.43}
+الحارث العوار الحمدانی، کوفہ کے فقہاء میں سے ایک۔ {cite:tabaqat-fuqaha-abbas-1981 p.43}
 
 ## کوفہ کے فقہاء میں ان کی حیثیت
-ابو اسحاق نے فرمایا کہ کوفہ میں وراثت کے قانون کے بارے میں عبیدہ اور حارث العوار سے زیادہ کوئی نہیں جانتا۔ ابن سیرین نے اپنے دور کے کوفہ کے چار فقہاء کا ذکر کیا: الحارث، العبیدة، القمہ، اور الشریحہ۔ الحارث اور العبیدہ کے طریقے نقل میں مختلف ہیں۔ {cite:tabaqat-fuqaha-abbas-1981 p.43}
+ابو اسحاق نے فرمایا کہ کوفہ میں کوئی بھی اس دینی فرض کے بارے میں عبیدہ اور الحارث سے زیادہ علم نہیں رکھتا تھا، جو ایک آنکھ والا تھا۔ ابن سیرین نے اپنے زمانے میں کوفہ کے چار فقہاء کا ذکر کیا: الحارث، عبیدہ، القامہ، اور الشریہ، اور الحارث اور العبیدہ کی ترتیب میں روایت میں فرق تھا۔ {cite:tabaqat-fuqaha-abbas-1981 p.43}
 
-اسی کتاب میں معلوم ریکارڈ کے مطابق، طلبہ میں سے ایک [[person/abdullah-ibn-masud|عبداللہ بن مسعود]]. {cite:tabaqat-fuqaha-abbas-1981 p.43} یہ کنکشن ایک ہی ماخذ پر مبنی ہے اور اس کے لیے ایک اضافی ماخذ درکار ہے۔ صفحہ تاریخیں فراہم نہیں کرتا۔
+کتاب کے مطابق، وہ شاگرد تھے [[person/abdullah-ibn-masud|عبداللہ بن مسعود]]. {cite:tabaqat-fuqaha-abbas-1981 p.43}
+
+## ابن العماد کی سوانح حیات میں
+ابن عماد نے 65 ہجری میں الحارث بن عبداللہ الحمدانی الکوفی العوار، جو علی اور ابن مسعود کے ساتھی تھے، کا ذکر کیا اور کہا کہ ان پر جھوٹ بولنے کا الزام لگا، اور ان کا حدیث چار سننوں میں ہے۔ {cite:shadharat-dhahab vol. 1 p. 290} ابن عماد اس کا ذکر کرتے ہیں بغیر اس کے ماخذ کا ذکر کیے، اور یہاں وہ اسے بغیر کسی فیصلے کے اپنی ذاتی بیان کے طور پر پیش کرتے ہیں، ساتھ ہی مذکورہ فقہاء کی تعریف بھی کرتے ہیں۔

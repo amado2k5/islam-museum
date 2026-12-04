@@ -2,8 +2,8 @@
 id: person/ali-ibn-muhammad-al-ashmuni
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/ali-ibn-muhammad-al-ashmuni.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ali-ibn-muhammad-al-ashmuni.md}
 ---
 ## جائزہ
 علی ابن محمد ابن عیسیٰ ابن یوسف الاشمونی القاہری قاہرہ میں ایک شافعی فقیہ تھے۔ {cite:mawsuat-a3lam-ulama-adaba}
@@ -14,5 +14,12 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## ان کی تقرریاں
 انسائیکلوپیڈیا ان کی پیدائش کا اندازہ تقریبا 1435 عیسوی اور وفات کو تقریبا 1524 عیسوی میں بتاتی ہے۔ {cite:mawsuat-a3lam-ulama-adaba}
 
+## ال عالم، الزرکالی کی کتاب
+الزرکلی نے الاشمونی علی ابن محمد ابن عیسیٰ، ابو الحسن، نور الدین ⁦(838 - تقریبا 900 ہجری = 1435 - تقریبا 1495 عیسوی)⁩ کا ترجمہ کیا ہے، اور انہیں شافعی فقہاء میں گرامر کے طور پر بیان کیا ہے۔ وہ اصل میں مصر کے اشمون سے تھے، قاہرہ میں پیدا ہوئے، اور دمیاطہ میں قاضی کے طور پر خدمات انجام دیں۔ {cite:al-aalam vol. 5 p. 10}
+
+ان کے کاموں میں "شر الفیہ ابن ملک" ⁦(شائع شدہ)⁩ گرامر میں، "نظم المنهاج" فقہ اور اس کی تفسیر میں، "نظام جامع الجوامع" اور منطق میں "نظام اسگوجی" شامل ہیں۔ {cite:al-aalam vol. 5 p. 10}
+
+الزرکالی السخاوی کا حوالہ دیتے ہیں کہ ان کا معاملہ الجلال پر غالب اور پسندیدہ تھا، کیونکہ ان کا نام متن میں آتا ہے، اور السخاوی دونوں کی تنقیدی وضاحت کرتے ہیں۔ {cite:al-aalam vol. 5 p. 10}
+
 ## محققین کے لیے نوٹس
-- انسائیکلوپیڈیا ایک ثانوی حوالہ ہے اور تاریخیں تقریبی ہیں؛ اضافی ذرائع کی ضرورت ہے۔
+- 'انسائیکلوپیڈیا آف نوٹیبلز آف اسکالرز اینڈ رائٹرز' ان کی وفات کو تقریبا 1524 عیسوی قرار دیتی ہے، جبکہ الزرکالی ان کی وفات کو تقریبا 900 ہجری ⁦(تقریبا 1495 عیسوی)⁩ قرار دیتی ہے؛ وہ متفق ہیں کہ ان کی پیدائش تقریبا 1435 عیسوی تھی۔ وفات کی تاریخ کو متنازعہ قرار دیا گیا ہے۔
