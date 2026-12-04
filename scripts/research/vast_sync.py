@@ -99,7 +99,7 @@ def sync():
                 if f.endswith(".md") and not f.startswith(".") and f not in seen:
                     shutil.copy(os.path.join(box, f), os.path.join(BR, "to-" + srv, "msg", f))
                     open(STATE, "a", encoding="utf8").write(f + "\n")
-    git("pull", "-q", "--rebase", "--autostash", "origin", "main")
+    git("pull", "-q", "--no-rebase", "-X", "theirs", "--no-edit", "origin", "main")
     moved = balance()
     for extra in ("to-vast3", "to-vast5", "to-vast6"):
         os.makedirs(os.path.join(BR, extra, "work"), exist_ok=True)
@@ -108,7 +108,7 @@ def sync():
             open(k, "w").close()
     git("add", "-A", "to-vast", "to-vast2", "to-vast3", "to-vast5", "to-vast6")
     git("commit", "-q", "-m", "to-vast to-vast6: orders and messages")
-    git("pull", "-q", "--rebase", "origin", "main")
+    git("pull", "-q", "--no-rebase", "-X", "theirs", "--no-edit", "origin", "main")
     code, out = git("push", "-q", "origin", "main")
     n = 0
     for srv in SERVERS:

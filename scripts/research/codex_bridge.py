@@ -95,11 +95,11 @@ def sync():
     # 2. push what the Mac wrote, then merge Codex's pull requests and pull
     v.git("add", "-A", "to-codex")
     v.git("commit", "-q", "-m", "to-codex: batches and messages")
-    v.git("pull", "-q", "--rebase", "--autostash", "origin", "main")
+    v.git("pull", "-q", "--no-rebase", "-X", "theirs", "--no-edit", "origin", "main")
     v.git("push", "-q", "origin", "main")
     merged, left = merge_codex_prs()
     if merged:
-        v.git("pull", "-q", "--rebase", "--autostash", "origin", "main")
+        v.git("pull", "-q", "--no-rebase", "-X", "theirs", "--no-edit", "origin", "main")
     # 3. collect answers, messages and status
     os.makedirs(OUT, exist_ok=True)
     got = []
