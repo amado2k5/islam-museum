@@ -2,11 +2,20 @@
 id: place/rostov-on-don
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/rostov-on-don.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/rostov-on-don.md}
 ---
-## Vue d'ensemble
-Rostov-sur-le-Don est répertoriée par l'Institut archéologique allemand comme une ville habitée, située en Russie. {cite:idai-gazetteer 2095672}
 
-## Dans le iDAI.gazetteer
-Le répertoire iDAI de l'Institut archéologique allemand recense ce lieu sous le numéro 2095672, avec le nom privilégié « Rostov-sur-le-Don », classé comme lieu habité ; il est rattaché à la Russie. Parmi les noms répertoriés figurent « Ростов », « Ростів », « 顿河畔罗斯托夫 », et il associe ce lieu au GeoNames n° 501175. {cite:idai-gazetteer 2095672}
+## Résumé
+Rostov-sur-le-Don est une ville du sud de la Russie et le centre administratif de l'oblast de Rostov ; elle a été fondée en 1749, après toute la période couverte par les textes géographiques et historiques arabes.
+
+## Cadre et contexte
+La ville est enregistrée dans le sud de la Russie sur le fleuve Don avec des coordonnées de localité (47.2225, 39.71) issues d'un élément de données ouvertes.
+
+## Dans les textes
+Aucun nom arabe médiéval ni attestation de la ville n'apparaît dans les textes vérifiés ; sa fondation est postérieure aux sources arabes couvertes par ce musée, et elle est absente des géographies et des histoires vérifiées.
+
+## Notes de conservation
+- Le dossier n'a fourni aucun fait ; le dossier repose sur un élément de données ouvert.
+- La ville moderne est étayée uniquement par la référence ouverte ; aucun texte arabe ne la mentionne, et la prose se limite à ce que le document établit avec la lacune révélée.

@@ -2,8 +2,21 @@
 id: place/tumushkat
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/tumushkat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/tumushkat.md}
 ---
-## Vue d'ensemble
-Tumushkat est une terre située au-delà du fleuve. [[person/qutayba-ibn-muslim|Qutayba ibn Muslim]] l'a pillée avec les Karminiyya en l'an 88 de l'Hégire et a conclu la paix avec eux, selon al-Baladhuri. {cite:futuh-buldan-maarif-1407}
+
+## Résumé
+Tumushkat et Karminiya sont des terres au-delà de la rivière ; Qutayba ibn Muslim les pilla en l'an 88, laissant son frère Bashshar ibn Muslim au-dessus de Marw, fit la paix avec eux et ouvrit de petites forteresses.
+
+## Cadre et contexte
+Tumushkat apparaît à Futuh al-Buldan parmi les campagnes de Qutayba ibn Muslim au-delà de la rivière ; le document local donne des coordonnées approximatives près de Samarcande.
+
+## Dans les textes
+Al-Baladhuri écrit : « et Qutayba a pillé Tumushkat et Karminiya en l'an 88, laissant sur Marw son frère Bashshar ibn Muslim, qui a fait la paix avec eux et a ouvert de petites forteresses » {cite:futuh-buldan-maarif-1407 printed p. 591}.
+
+## Notes de conservation
+- Le scan indique « Tūmushkat » avec une vocalisation complète et « faṣālaṭahum », corrompu parce qu'« il fit la paix avec eux » ; les deux sont conservés mot pour mot.
+- L'année dans le texte est « 88 », c'est-à-dire 88 H ; les traductions du document dans d'autres langues semblent indiquer « 888 », une erreur de copie probable, mais ce paquet ne couvre pas ces fichiers.
+- Les coordonnées sont approximatives ; l'identification près de Samarcande est une assignation de géocodage.

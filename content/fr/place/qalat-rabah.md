@@ -2,18 +2,23 @@
 id: place/qalat-rabah
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/qalat-rabah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/qalat-rabah.md}
 ---
-## Vue d'ensemble
-Qal'at Rabah est une forteresse située sur la rive de la rivière Yana. La rivière descend des prairies en amont, traverse le village de Yana, puis atteint la forteresse, selon al-Idrisi {cite:nuzhat-al-mushtaq-2002 p. 550}. Il la situe dans le district d'al-Wulja, avec Sarta et Fatta {cite:nuzhat-al-mushtaq-2002 p. 538}.
 
-De Mérida à la forteresse de Karkuwi, il y a trois étapes ; de Karkuwi à Qal'at Rabah, la route longe la rive du fleuve Yana. {cite:nuzhat-al-mushtaq-2002 p. 550}
+## Résumé
+Qal'at Rabah est une forteresse située sur la rive de la rivière Yana dans le district d'al-Walaja en al-Andalus ; le contexte la compte parmi les terres de ce district avec Sirta et Fatta, et des routes partent de celle-ci jusqu'au fort d'Aranda, Merida, Qal'at Arliyya, Toledo et Hisn al-Ballat, tandis que sur une autre route elle vient de Qal'at Ghafiq via le mont 'Afur et Dar al-Baqar.
 
-Depuis la forteresse, le fleuve coule vers Arinda, puis Mérida, passe ensuite Badajoz, et près de la forteresse de Martila, il se jette dans ce qu'al-Idrisi appelle la Mer Sombre. {cite:nuzhat-al-mushtaq-2002 p. 550}
+## Localisation et contexte
+Qal'at Rabah apparaît dans Nuzhat al-Mushtaq à deux endroits de la description d'al-Andalus : dans le relevé du district d'al-Walaja, et dans le récit du cours de la rivière Yana et des forteresses qui l'entourent.
 
-Le trajet de Qal'at Rabah à Arliya prend deux jours ; Arliya est, selon lui, une forteresse imprenable, et de là à Tolède, il n'y a qu'une seule étape. {cite:nuzhat-al-mushtaq-2002 p. 550}
+## Dans les textes
+Il la compte parmi les terres du district d'al-Walaja : « parmi ces terres se trouvent Sirta, Fatta et Qal'at Rabah » {cite:nuzhat-al-mushtaq-2002 p. 538}.
+Sur le cours de la rivière après : « jusqu'à Qal'at Rabah, puis elle continue jusqu'au fort d'Aranda, puis jusqu'à Merida, puis passe par Badajoz » {cite:nuzhat-al-mushtaq-2002 p. 550}.
+Sur sa distance jusqu'à Toledo : « de Qal'at Rabah à Qal'at Arliyya, c'est deux jours — et c'est une forteresse imprenable — et de là à Toledo » {cite:nuzhat-al-mushtaq-2002 p. 550}.
+Sur l'autre route : « de Qal'at Ghafiq au mont 'Afur une étape, de là à Dar al-Baqar une étape, puis à Qal'at Rabah » {cite:nuzhat-al-mushtaq-2002 p. 580}.
 
-En partant de Qal'at Rabah et en allant vers le nord, Hisn al-Balat est à deux étapes, et le trajet de Hisn al-Balat à Talavera prend deux jours. {cite:nuzhat-al-mushtaq-2002 p. 550}
-
-Sur un autre itinéraire, de la forteresse de Ghafiq à Jabal Afur (une étape), puis Dar al-Baqar (une autre étape), puis Qal'at Rabah, qu'il qualifie de belle ville. {cite:nuzhat-al-mushtaq-2002 p. 580}
+## Notes de conservation
+- Source : Nuzhat al-Mushtaq, édition 2002 du Caire, texte OCR du scan ; les numéros de page sont des indices de scan.
+- Le musée enregistre la géocodage de la forteresse à (39.0743, -3.8325) dans ce qui est aujourd'hui l'est de l'Espagne ; ce géocodage est une identification historique proposée que le texte ne précise pas littéralement — le texte la situe dans le district d'al-Walaja sur la rivière Yana et décrit des routes menant à Mérida et Tolède.

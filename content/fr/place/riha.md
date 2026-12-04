@@ -2,20 +2,23 @@
 id: place/riha
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/riha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/riha.md}
 ---
-## Vue d'ensemble
-Riha est l'un des plus beaux endroits du Ghawr, avec 'Amta et Baysan, et la majeure partie de la production du Ghawr est constituée d'indigo, selon al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 356}
 
-Sur le lac de Zughar, de petites embarcations transportent des céréales et différentes sortes de dattes de Zughar et d'al-Darra à Riha et aux autres districts du Ghawr. {cite:nuzhat-al-mushtaq-2002 p. 355}
+## Résumé
+Riha est l'un des plus beaux lieux du Ghawr, aux côtés d''Amta et de Baysan ; la plupart des produits du Ghawr y sont indigo, et ses habitants sont plus proches de la couleur pâle. Elle se trouve à deux jours de Zaghir et à une étape de Jérusalem ; Yaqut la décrit comme la ville des tyrans du Ghawr, dans la région de Jordanie en Syrie.
 
-Le trajet de Riha à Zughar dure deux jours, et celui de Riha à [[place/jerusalem|Bayt al-Maqdis]] se fait en une seule étape. {cite:nuzhat-al-mushtaq-2002 p. 355}
+## Localisation et contexte
+Riha apparaît dans Nuzhat al-Mushtaq dans la description des terres Ghawr et de leur tilth, est nommée par Yaqut dans le Mujam al-Buldan comme une ville du Ghawr du pays de Jordanie en Syrie, à une journée de cheval depuis Jérusalem, et près — comme l'indique Ibn Battuta — se trouve le lieu appelé al-Kathib al-Ahmar que les Juifs vénèrent.
 
-Riha se situe à trois milles de la vallée du Jourdain. La route de Bayt al-Maqdis à la vallée prend une journée et passe par Riha avant d'atteindre la vallée. {cite:nuzhat-al-mushtaq-2002 p. 361}
+## Dans les textes
+Al-Idrisi écrit : « de Riha à Zaghir, c'est deux jours » {cite:nuzhat-al-mushtaq-2002 p. 355}, « et de Riha à Jérusalem il y a une étape » {cite:nuzhat-al-mushtaq-2002 p. 355}, et « ladite Rayja est l'un des plus beaux lieux du Ghawr, d'Amta et de Baysan, et la plupart des produits des terres du Ghawr sont indigos, et ses habitants sont pâles, plutôt proches du noir » {cite:nuzhat-al-mushtaq-2002 p. 356}.
+Et Yaqut écrit : « c'est la ville des tyrans dans le Ghawr du pays de Jordanie » {cite:mujam-al-buldan-sader-1995 vol. 1 p. 164}.
+Et Ibn Battuta écrit : « et près de Jérusalem se trouve Ariha, un lieu connu sous le nom d'al-Kathib al-Ahmar que les Juifs vénèrent » {cite:rihla-ibn-battuta-1958 p. 61}.
 
-Al-Idrisi énumère les districts de la province de Jordanie, dont la plus grande ville est Tibériade. Parmi ces districts, il cite celui de Samarie, qui comprend Naplouse, ainsi que Baysan, Riha et Zughar. {cite:nuzhat-al-mushtaq-2002 p. 377}
-
-Yaqut al-Hamawi décrit Arihā comme la cité des géants dans le Ghawr du pays jordanien en Syrie, à une journée de voyage de Bayt al-Maqdis. {cite:mujam-al-buldan-yaqut p. 214}
-
-Yaqut dit aussi que le lac de Zughar, qu'il appelle le lac immonde, se trouve à l'ouest du Jourdain, près d'Ariha. Il le décrit comme un lac dont rien ne profite et où aucune créature vivante ne surgit. {cite:mujam-al-buldan-yaqut p. 485}
+## Notes de conservation
+- Sources : Nuzhat al-Mushtaq, édition 2002 du Caire, texte OCR numérisé ; Mujam al-Buldan, Sader édition 1995, avec index internes des pages ; Rihla d'Ibn Battuta, édition 1958, texte scanné.
+- Le musée enregistre les géocodes Riha à Ariha en Cisjordanie (31.856, 35.463) ; le géocodage concorde avec la description faite par Yaqut de la région comme faisant partie du Ghawr du pays de Jordanie, et son nom apparaît explicitement dans la description d'Ibn Battuta.
+- Les orthographes scannées « rayja », « al-nilaj » et « al-kathib al-ahmar » sont conservées telles qu'elles apparaissent dans les guillemets.

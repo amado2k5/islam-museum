@@ -2,11 +2,20 @@
 id: place/skopje
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/skopje.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/skopje.md}
 ---
-## Vue d'ensemble
-Skopje est répertoriée par l'Institut archéologique allemand comme un lieu habité, au sein de « Skopje (Région) ». {cite:idai-gazetteer 2096277}
 
-## Dans le iDAI.gazetteer
-Le répertoire iDAI de l'Institut archéologique allemand recense ce lieu sous le numéro 2096277, avec le nom privilégié « Skopje », classé comme lieu habité ; son parent dans la hiérarchie est « Skopje (Région) ». Parmi les noms qu'il répertorie figurent « Scupi », « Üsküp », « سكوبيه », et il associe le lieu à GeoNames n° 785842 et à Pleiades n° 481987. {cite:idai-gazetteer 2096277}
+## Résumé
+Skopje est la capitale de la Macédoine du Nord ; aucune occurrence n'a été trouvée pour elle dans les textes arabes vérifiés.
+
+## Cadre et contexte
+La ville est enregistrée en Macédoine du Nord avec des coordonnées de localité (41.9961, 21.4317) issues d'un document de données ouvertes et d'un journal archéologique.
+
+## Dans les textes
+La ville n'apparaît pas dans les textes vérifiés ; le dossier a fouillé dans Nuzhat al-Mushtaq, Mu'jam al-Buldan, Muruj al-Dhahab, Futuh al-Buldan et Rihla d'Ibn Battua pour les formes Iskubiyya et Uskub d'al-Idrisi et n'a rien trouvé, les terres balkaniques couvertes par ces sources étant principalement les Bulghar, Kuyaba et Salawa en Bulgarie.
+
+## Notes de conservation
+- Le dossier ne fournissait aucun fait ; le dossier repose sur un document de données ouvert et un journal archéologique.
+- Le nom moderne Iskubiyya correspond à l'historique Uskub, mais il n'existe aucune attestation textuelle dans le corpus actuel ; la prose suit le registre avec l'écart révélé.
