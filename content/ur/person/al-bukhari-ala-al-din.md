@@ -2,9 +2,12 @@
 id: person/al-bukhari-ala-al-din
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/al-bukhari-ala-al-din.md}
 ---
 ## خلاصہ
-عبدالعزیز بن احمد بن محمد البخاری، جو علاء الدین کے نام سے معروف ہیں، بخارا کے حنفی فقیہ اور اپنے زمانے کے حنفی علماء میں سے تھے۔ انسائیکلوپیڈیا ان کی وفات 1331ء بتاتا ہے۔ {cite:mawsuat-a3lam-ulama-adaba}
+عبدالعزیز بن احمد بن محمد، علاء الدین بخاری: حنفی فقہ، علماء اوصل، لوگوں سے [[place/bukhara|بخاری]]. {cite:al-aalam vol. 4 p. 13} انسائیکلوپیڈیا آف نوٹیبلز آف اسکالرز اینڈ لٹریٹی ان کی وفات کا ذکر 1331 عیسوی میں کرتی ہے، جبکہ الزرکلی ان کی وفات 730 ہجری ⁦(1330 عیسوی)⁩ میں ذکر کرتی ہے۔ {cite:mawsuat-a3lam-ulama-adaba} {cite:al-aalam vol. 4 p. 13} سال 730 ہجری خزاں 1330 عیسوی میں ختم ہوتا ہے، اس لیے الزرکلی کی تاریخ لی جاتی ہے۔
 
-ماخذ میں چھپا ہوا ہجری سال عیسوی سال سے مطابقت نہیں رکھتا، اس لیے میوزیم کا ڈیٹا اسے درج نہیں کرتا۔
+## تصانیف
+- "شر اصول البزدوی،" دو جلدوں میں شائع ہوا، جس کا عنوان "کاش الاسرار" تھا۔ {cite:al-aalam vol. 4 p. 13}
+- "شرح المنتخب الحسامی" از الاخسیکیتی، شائع شدہ۔ {cite:al-aalam vol. 4 p. 13}

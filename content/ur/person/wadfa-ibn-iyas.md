@@ -2,17 +2,19 @@
 id: person/wadfa-ibn-iyas
 lang: ur
 source_lang: ar
-translators: ["Devin, draft translation"]
-status:
-  review: draft
-provenance:
-  generated_by: "Devin"
-  model: "unknown"
-  run: companions-phase5-batch7
-  source: "{cite:al-aalam}"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/wadfa-ibn-iyas.md}
 ---
 ## خلاصہ
+مدینہ سے تعلق رکھنے والے ایک ساتھی، ان کا نام سوانحی کتابوں میں بھی آتا ہے۔ {cite:al-aalam} وہ وضفہ ابن ایاس الانصاری ہیں، جنہیں وضفہ بھی کہا جاتا ہے، جیسا کہ ابو زکریا ابن مندا نے کہا، اور وہ ان لوگوں میں شامل ہیں جنہوں نے بدر کو گواہ بنایا۔ {cite:usd-ghaba PDF pp. 416-417}
 
-وذفہ بن ایاس، مدینہ کے ایک صحابی جن کا نام کتب تراجم میں آیا ہے۔
+## ان کی نسل اور بہن بھائی
+ابن الاثیر نے ابن اسحاق کا حوالہ دیا ہے، جب انہوں نے انصار سے بدر کو بنو لذان ابن غنام سے دیکھا، ربیع ابن ایاس ابن عمرو ⁦(ان کے بھائی)⁩ اور دفا ابن عیاس کے نام لیے۔ {cite:usd-ghaba PDF pp. 416-417} جعفر اپنی زنجیر سے ابن اسحاق کی روایت کرتا ہے کہ وہ اور اس کے بھائی ربیع اور عمرو نے بدر میں گواہی دی۔ {cite:usd-ghaba PDF pp. 416-417}
 
-{cite:al-aalam}
+## نام کی تبدیلی
+ابن الاثیر کا ذکر ہے کہ ابو عمر نے اسے 'ل' اور 'فا' حروف کے ساتھ درج کیا، اور ان کے اوپر ایک نظر انداز شدہ 'دل' لکھا، اور ابو موسیٰ اور ابو نعیم نے اسے 'ظل' اور 'قاف' سے 'ال' کے طور پر نشان زد کیا۔ {cite:usd-ghaba PDF pp. 416-417}
+
+## اسے دیکھنا اور مارنا
+ابن الاثیر کہتے ہیں کہ ابو موسیٰ اور ابو نعیم نے کہا کہ انہوں نے بدر، احود، خندق اور رسول اللہ کے ساتھ تمام میدان جنگ دیکھے، اور وہ یمامہ کے دن شہید ہو گئے۔ {cite:usd-ghaba PDF pp. 416-417} دیکھیں [[event/battle-of-badr|بدر کی جنگ]].
+
+پڑھی جانے والی صفحہ میں یاما کی جنگ کا سال یا ان کی موت کا سال تعداد میں ذکر نہیں ہے۔

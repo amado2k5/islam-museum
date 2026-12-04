@@ -2,17 +2,20 @@
 id: person/wadia-ibn-amr
 lang: ur
 source_lang: ar
-translators: ["Devin, draft translation"]
-status:
-  review: draft
-provenance:
-  generated_by: "Devin"
-  model: "unknown"
-  run: companions-phase5-batch6
-  source: "{cite:isti-ab-ibn-abd-al-barr p.756}"
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/wadia-ibn-amr.md}
 ---
 ## خلاصہ
+وادیعہ ابن عمرو بن جرد الجہانی، جو بنی النجر سے بنی سواد کے اتحادی تھے؛ انہوں نے بدر اور احود کو دیکھا۔ {cite:isti-ab-ibn-abd-al-barr p.756} ابن الاثیر نے اپنی سوانح عمری 'اسد الغبة' میں شامل کی ہے اور ذکر کیا ہے کہ ابو عمر اور ابو موسیٰ نے اسے روایت کیا۔ {cite:usd-ghaba PDF pp. 417-418}
 
-ودیعہ بن عمرو بن جراد جہنی، بنو سواد بن نجار کے حلیف۔ وہ بدر اور احد میں شریک ہوئے۔
+## فیصد
+ابن الاثیر ابو عمر سے روایت کرتے ہیں کہ وہ وادیعہ ابن عمرو بن جرد بن یربوع الجہانی ہیں۔ {cite:usd-ghaba PDF pp. 417-418} وہ ابن الکلبی سے ایک طویل نسب بیان کرتے ہیں: وادیعہ ابن عمرو بن یسار بن اوف بن جرد بن یربوع بن تہیل ابن عدی بن الرباہ بن رشدان بن قیس بن جحینہ جو بنی سود بن ملک بن غنام بن ملک بن مالک ابن نجار کا اتحادی تھا۔ {cite:usd-ghaba PDF pp. 417-418}
 
-{cite:isti-ab-ibn-abd-al-barr p.756}
+## شاہودہ بدرا
+ابن الاثیر کہتے ہیں کہ انہوں نے بدر کو دیکھا، اور یہ موسیٰ اور ابن اسحاق کا نقطہ نظر ہے۔ {cite:usd-ghaba PDF pp. 417-418} وہ ابو جعفر کی نقل و حمل کی زنجیر کے ذریعے یونس سے ابن اسحاق سے بیان کرتے ہیں، جب میں بدر کے گواہ 'وادیع بن عمرو الجہانی' کے نام لیتے ہیں۔ {cite:usd-ghaba PDF pp. 417-418} دیکھیں [[event/battle-of-badr|بدر کی جنگ]].
+
+## ان کے قبیلے کے اندر تنازعہ
+ابن الاثیر ابن اسحاق سے ایک اور روایت سناتے ہیں کہ وہ سب سے بہادر ہیں، پھر کہتے ہیں کہ پہلا، یعنی الجہانی، زیادہ مستند ہے۔ {cite:usd-ghaba PDF pp. 417-418}
+
+## ساتھ والے داخلی راستے پر الرٹ
+اسی صفحے پر وضافہ ابن ایاس الانصاری کا خط اور ان کا خط موجود ہے، جو بنو لذان بن غنم کا ہے، جو وادیع بن عمرو کے علاوہ ایک اور شخص ہے، جس سے نہ وادیعہ اور نہ ہی اس کی روایات منسوب کی گئی ہیں۔ {cite:usd-ghaba PDF pp. 417-418}

@@ -423,7 +423,7 @@ class Harvest:
             card_id = url.rsplit("/", 1)[1]
             rel = str(path.relative_to(self.out)) if path.exists() else ""
             rows.append("\t".join([enc, card_id, f"{enc.split('/')[1]}/{card_id}", title.replace("\t", " "), url, rel]))
-        (self.out / "cards.tsv").write_text(
+        (self.out / ("cards.tsv" if self.lang == "ar" else f"cards-{self.lang}.tsv")).write_text(
             "encyclopedia\tcard_id\tcite_anchor\ttitle\turl\tfile\n" + "\n".join(rows) + "\n", encoding="utf-8")
 
         known: dict[str, int] = {}
@@ -449,7 +449,7 @@ class Harvest:
             lines += ["## Pages the site answered 404 or 410 for", ""] + [f"- {u}" for u in sorted(self.gone)] + [""]
         if self.errors:
             lines += ["## Requests that failed after three tries", ""] + [f"- {e}" for e in self.errors] + [""]
-        (self.out / "REPORT.md").write_text("\n".join(lines), encoding="utf-8")
+        (self.out / ("REPORT.md" if self.lang == "ar" else f"REPORT-{self.lang}.md")).write_text("\n".join(lines), encoding="utf-8")
         self.log(f"wrote cards.tsv ({len(rows)} rows) and REPORT.md in {self.out}")
 
     # ---------- run ----------
