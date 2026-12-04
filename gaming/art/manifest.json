@@ -4590,7 +4590,7 @@
     },
     {
      "path": "art/blender/golden_age_district.py",
-     "sha256": "c46121f14fda53ec51e588b537ec00290e5baa22e35283dc12e805f4358f277b"
+     "sha256": "862a5bd59cc66d34cb825f50b77fdca227ec703f6a526ba72e6013671044f08d"
     }
    ],
    "objects": [
@@ -4621,12 +4621,12 @@
    "placed": {
     "caravanserai-range": [
      0,
-     2.425,
+     2.39,
      -6
     ],
     "caravanserai-stables": [
      0,
-     1.625,
+     1.59,
      5.8
     ],
     "caravanserai-yard": [
@@ -4641,7 +4641,7 @@
     ],
     "dyehouse-block": [
      0,
-     1.825,
+     1.79,
      -4.6
     ],
     "dyehouse-vats": [
@@ -4651,12 +4651,12 @@
     ],
     "farmhouse": [
      5.5,
-     1.375,
+     1.34,
      -5.7
     ],
     "fountain-kiosk": [
      0,
-     1.625,
+     1.59,
      0
     ],
     "granary-floor": [
@@ -4666,7 +4666,7 @@
     ],
     "granary-store": [
      -5.6,
-     1.375,
+     1.34,
      -6
     ],
     "granary-vaults": [
@@ -4676,37 +4676,37 @@
     ],
     "house-a": [
      0,
-     2.425,
+     2.39,
      5.8
     ],
     "house-b": [
      -4.75,
-     2.725,
+     2.69,
      1.6
     ],
     "house-c": [
      0.3,
-     3.525,
+     3.49,
      0.6
     ],
     "mill-house": [
      0,
-     2.525,
+     2.49,
      -4
     ],
     "observatory-rooms": [
      0,
-     1.525,
+     1.49,
      0
     ],
     "observatory-tower": [
      0,
-     3.575,
+     3.54,
      0
     ],
     "papermill-beater": [
      0,
-     2.125,
+     2.09,
      -4.2
     ],
     "papermill-dry": [
@@ -4721,7 +4721,7 @@
     ],
     "workshop-hall": [
      -1.5,
-     2.125,
+     2.09,
      -4
     ],
     "workshop-kilns": [
@@ -4731,17 +4731,22 @@
     ],
     "workshop-store": [
      -5.6,
-     1.425,
+     1.39,
      -6
     ]
    },
    "materials": [
     "plaster",
     "roof",
+    "roof2",
+    "roof1",
+    "brick2",
+    "brick",
     "darkwood",
     "lattice",
     "ashlar",
     "plaster_dark",
+    "fabric70",
     "canalwater",
     "fabric40",
     "fabric41",
@@ -4749,6 +4754,7 @@
     "fabric43",
     "fabric44",
     "fabric45",
+    "plaster2",
     "fabric60",
     "fabric61",
     "fabric62",
@@ -4756,6 +4762,7 @@
     "glaze",
     "paving",
     "fabric50",
+    "wood",
     "fabric52",
     "fabric51",
     "fabric10",
@@ -4764,27 +4771,25 @@
     "fabric13",
     "fabric14",
     "fabric15",
-    "wood",
     "fabric20",
     "fabric30",
     "fabric21",
     "fabric31",
     "fabric22",
-    "fabric32",
-    "brick"
+    "fabric32"
    ],
-   "triangles": 9928,
-   "bytes": 766902,
+   "triangles": 35920,
+   "bytes": 2606689,
    "files": [
     {
      "path": "golden-age/district.gltf",
-     "bytes": 116414,
-     "sha256": "eaff0a6332106063d7dac142403805b4d7080cf2aaaec059b2d3f81b6e8f526b"
+     "bytes": 167553,
+     "sha256": "b8322881ed5c740e0c6ea1e5323cbd6ef6bf7fa896cf898b3707a2dec5fe7ccc"
     },
     {
      "path": "golden-age/district.bin",
-     "bytes": 650488,
-     "sha256": "ff4809aa7ca5c2959556140102e0314f429a1fe7f361a9680303129d9693be36"
+     "bytes": 2439136,
+     "sha256": "0802973dbd50deb2d3ff3db2a3afb203ef993ae0a1af1b4da64f11462effa46a"
     }
    ]
   },

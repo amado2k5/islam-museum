@@ -1,0 +1,52 @@
+{
+ "measured": "2026-12-03",
+ "asset": "golden-age/district \u2014 gaming/art/blender/golden_age_district.py, 23 named quarter pieces, 35,920 triangles (was 9,928)",
+ "note": "before/ = the district kit at ab1a3c7 (flat roofs: thin parapet, one flat cap); after/ = the dressed roofs (thicker parapet with coping and scupper gaps, a shallow roof fall with plaster-and-straw patches, palm beam ends, and per-wing fixtures: stair-house, skylight, vent pots, reed shade, drying rack, jars, pigeon coop, ladder). roofs-* are high-pitch poses over the house quarters; the rest are the standard board poses. info() after the last pose: modelFailures empty \u2014 district.gltf arrived and every piece extracted.",
+ "views": {
+  "after-last-pose": {
+   "drawCalls": 210,
+   "triangles": 1858134,
+   "geometries": 118,
+   "textures": 63,
+   "cpuRenderMs": 2.0,
+   "engine": "three r187 webgpu",
+   "pixels": [
+    1920,
+    1080
+   ],
+   "walkers": 22,
+   "modelFailures": [],
+   "frames": 779
+  },
+  "after-roof-poses": {
+   "drawCalls": 162,
+   "triangles": 1968258,
+   "geometries": 86,
+   "textures": 63,
+   "cpuRenderMs": 1.7,
+   "engine": "three r187 webgpu",
+   "pixels": [
+    1920,
+    1080
+   ],
+   "walkers": 22,
+   "modelFailures": [],
+   "frames": 420
+  },
+  "before-roof-poses": {
+   "drawCalls": 159,
+   "triangles": 1808550,
+   "geometries": 85,
+   "textures": 63,
+   "cpuRenderMs": 1.7,
+   "engine": "three r187 webgpu",
+   "pixels": [
+    1920,
+    1080
+   ],
+   "walkers": 22,
+   "modelFailures": [],
+   "frames": 428
+  }
+ }
+}
