@@ -2,14 +2,36 @@ id: quranenc.com
 kind: website
 url: https://quranenc.com
 tier: T3
-status: not-verified
+status: reference-scoped
 allowed_uses:
 - pointer
+- text
+- facts
 owner: see the register entry
+decided_by: founder
+authorised_as: trusted source by the founder's decision of 2 Dec 2026 (pointer, text and facts); the text use is confined to licence-based republication of the four named translations under the site's seven conditions, held as third-party content outside data/, the graph and the static API, never as museum CC0
 evidence:
 - Home page checked 24 Oct 2026: the site states its translations are based on the methodology of Ahl al-Sunna wal-Jama'a and can be downloaded and republished under its terms.
-checks: []
+- Translation pages read 20 Nov 2026 — re-publication is allowed under seven conditions (no modification, addition or deletion; credit the publisher and the source, QuranEnc.com; state the version; keep the transcript information; notify the source of any note; update to the latest version; no inappropriate advertisements). Full record in docs/data/quran-translations.md.
+- API documentation checked 2 Dec 2026 (quranenc.com/en/home/api) — a public API v1 with no authentication; translation lists per language with version and download links (SQLite, PDF, EPUB), per-sura and per-aya endpoints, per-aya audio of the translations, and a note endpoint (POST /api/v1/translations/note) that is the machine channel for condition 5.
+checks:
+- date: '2026-11-20'
+  type: founder per-item decision and terms compliance record (not a 30-row sample)
+  basis: the site's own published re-publication terms (seven conditions, read on the translation pages 20 Nov 2026) and the founder decision of 20 Nov 2026 recorded in docs/data/quran-translations.md
+  result: four translations republished verbatim as third-party content in site/src/data/quran-translations/ (French Maach v1.0.3, Spanish García v1.0.2 on 20 Nov 2026; Turkish Rowwad v1.0.4, Indonesian Kemenag v1.0.1 added 22 Nov 2026), shown with translator, publisher, version and a link to QuranEnc.com in Extras.astro and the sura reader; kept out of data/ (CC0), the graph and the static API because condition 1 (no modification) cannot live under CC0. scripts/quran-translations.test.ts checks each file holds the 6,236 verses.
+  valid: true
+- date: '2026-12-02'
+  type: founder decision (not a 30-row sample)
+  basis: the founder's ruling of 2 Dec 2026 that IslamHouse.com, QuranEnc.com and HadeethEnc.com are trusted sources for the museum, registered at T3 with pointer, text and facts uses
+  result: verified by founder decision. The facts use covers facts about the translations and tafsir sets, distilled into data/ in the museum's own words with citation to the source entity (source/quranenc-translations). The text use stays confined to the licence-based republication recorded in the 20 Nov 2026 check; no other verbatim text is taken. The Qur'an text itself comes only from the frozen Tanzil files; the API's Arabic text field is never a text source.
+  valid: true
 history:
 - date: '2026-10-24'
   event: 'registered as not-verified, pointer only, at the founder request to add these sites as resources'
+- date: '2026-11-20'
+  event: 'founder decision: four translations to be downloaded from the site API and republished under its seven conditions as third-party content (docs/data/quran-translations.md); two landed 20 Nov 2026, two more 22 Nov 2026'
+- date: '2026-12-02'
+  event: 'draft update prepared in the Rabwah onboarding package; the founder ruled the Rabwah sites trusted the same day (T3, verified by founder decision, pointer, text and facts), the text use confined to the licence-based republication of the four named translations'
+- date: '2026-12-03'
+  event: 'registered as reference-scoped on the founder decision of 2 Dec 2026; founder override recorded for text use (founder_override.text in scripts/harvest/library/authenticity.yaml); source family registration completed in the same change (scripts/harvest/sources.yaml, reliability note on data/source/quranenc-translations.yaml, docs/attribution.md)'
 retrieved_on: '2026-10-24'
