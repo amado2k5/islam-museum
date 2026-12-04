@@ -2,18 +2,16 @@
 id: building/al-madrasa-al-salahiyya-zabid
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-16), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-16)", model: "Devin", run: devin-building-16, source: "al-A'lam (al-Zirikli), biographical entries for persons linked to the building" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-16), rewritten by verifier claude-sonnet-verifier-b16fix", model: "Devin", run: devin-building-16, source: "al-A'lam (al-Zirikli), vol. 1 p. 24, entry al-Adar al-Karima" }
 ---
 
 ## Summary
-The al-Salahiyya Madrasa ⁦(Zabid)⁩ is a historic madrasa in Zabid founded by al-Adar al-Karima — mother of Sultan al-Mujahid al-Rasuli — among a group of works she endowed with deliberate endowments while she held the reins of government in Yemen and her son was captive in Egypt.
+The Salahiyya Madrasa in [[place/zabid|Zabid]] is listed in al-A'lam's entry on al-Adar al-Karima among the works of this princess, mother of the Rasulid sultan al-Mujahid of Yemen {cite:al-aalam vol. 1 p. 24}.
 
-## The mother of al-Mujahid
-Al-A'lam's entry on al-Adar al-Karima — mother of Sultan al-Malik al-Mujahid — records among her works "the Salahiyya Madrasa in Zabid" {cite:al-aalam}, together with a madrasa at al-Musalab village in Wadi Zabid, a mosque at al-Tarbiya, a madrasa at al-Salama, and a mosque at Taiz, all with adequate waqfs. Al-Adar al-Karima took over the reins of government in Yemen while her son al-Mujahid was held captive in Egypt, and died at the fortress of Taiz.
+## The patroness
+Al-A'lam gives an entry to al-Adar al-Karima, called "Jihat Salah", and describes her as the mother of Sultan al-Mujahid, ruler of Yemen: a prudent, firm woman of leadership, statecraft and generosity {cite:al-aalam vol. 1 p. 24}. It says that when her son was held captive in Egypt for fourteen months she took over the reins of government and kept the country in order until he returned, and that she died in the fortress of Taiz in 0762 AH {cite:al-aalam vol. 1 p. 24}.
 
-## Curatorial notes
-- Al-A'lam names the Salahiyya Madrasa in Zabid explicitly {cite:al-aalam}, the clearest institution-to-work link in this packet.
-- The patroness appears in al-A'lam under the entry "al-Jiha al-Karima" — mother of al-Malik al-Mujahid.
-- The data record is a draft Wikidata card (Q141261450), completeness 1; caution: the Wikidata item attached to the al-Mujahidiyya ⁦(Taiz)⁩ record carries the label "al-Salahiyya ⁦(Zabid)⁩" and appears swapped.
+## The madrasa
+Her works, the entry says, include the Salahiyya Madrasa in Zabid, a madrasa in the village of al-Musalab in Wadi Zabid, a mosque in the village of al-Tarbiya, a madrasa in the village of al-Salama and a mosque in Taiz, and she endowed all of them with sufficient waqfs {cite:al-aalam vol. 1 p. 24}. The entry gives no date of construction and no description of the Salahiyya {cite:al-aalam vol. 1 p. 24}.
