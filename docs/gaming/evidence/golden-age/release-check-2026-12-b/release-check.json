@@ -1,0 +1,89 @@
+{
+ "base": "http://127.0.0.1:62030",
+ "ran": "2026-12-04T02:20:29.188Z",
+ "firefox": {
+  "blocked": "Playwright's firefox binary is not installed or could not start; no binary was downloaded (the founder's word is needed to install one). Error: browserType.launch: Executable doesn't exist at /Users/ahmedabdelaal/Library/Caches/ms-playwright/firefox-1555/firefox/Nightly.app/Contents/MacOS/firefox"
+ },
+ "webkit": {
+  "blocked": "Playwright's webkit binary is not installed or could not start; no binary was downloaded (the founder's word is needed to install one). Error: browserType.launch: Executable doesn't exist at /Users/ahmedabdelaal/Library/Caches/ms-playwright/webkit-2370/pw_run.sh"
+ },
+ "touch": {
+  "viewport": "1280x800",
+  "hasTouch": true,
+  "isMobile": false,
+  "preflightOff": true,
+  "oneFingerMovesView": true,
+  "poseAfterDrag": {
+   "before": {
+    "tx": -66,
+    "tz": -88,
+    "yaw": 0.3,
+    "pitch": 0.66,
+    "distance": 330
+   },
+   "after": {
+    "tx": -102.25452288591845,
+    "tz": -111.0045019145528,
+    "yaw": 0.3,
+    "pitch": 0.66,
+    "distance": 330
+   }
+  },
+  "twoFingerZoom": true,
+  "twoFingerTurn": true,
+  "poseZoomTurn": {
+   "zoom": {
+    "before": {
+     "tx": -102.25452288591845,
+     "tz": -111.0045019145528,
+     "yaw": 0.3,
+     "pitch": 0.66,
+     "distance": 330
+    },
+    "after": {
+     "tx": -102.25452288591845,
+     "tz": -111.0045019145528,
+     "yaw": 0.3,
+     "pitch": 0.66,
+     "distance": 164.99999999999997
+    }
+   },
+   "turn": {
+    "before": {
+     "tx": -102.25452288591845,
+     "tz": -111.0045019145528,
+     "yaw": 0.3,
+     "pitch": 0.66,
+     "distance": 164.99999999999997
+    },
+    "after": {
+     "tx": -102.25452288591845,
+     "tz": -111.0045019145528,
+     "yaw": 2.411215827065481,
+     "pitch": 0.66,
+     "distance": 160.35117710824576
+    }
+   }
+  },
+  "tapChoosesPlot": {
+   "tapped": [
+    2,
+    15
+   ],
+   "probe": {
+    "atA": "CANVAS.",
+    "atB": "CANVAS.",
+    "canvas": true
+   },
+   "pointerCounts": {
+    "down": 2,
+    "up": 2
+   },
+   "nameA": "Plot C1 Open ground",
+   "nameB": "Plot H2 Open ground",
+   "pass": true
+  },
+  "tapPass": true,
+  "consoleErrors": []
+ }
+}
