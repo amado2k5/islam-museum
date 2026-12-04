@@ -2,14 +2,14 @@
 id: concept/canon-winds-known-by-sound-and-touch
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/canon-winds-known-by-sound-and-touch.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/canon-winds-known-by-sound-and-touch.md}
 ---
 ## Resumen
-Ibn Sina completa las formas de conocer los vientos con el sonido y el tacto, y dice que la diferencia entre un soplo y un viento radica en la forma de movimiento y no en la sustancia {cite:canon-ibn-sina-print-v1 p.166}.
+Ibn Sina completa las formas de conocer los vientos con sonido y tacto, y dice que la diferencia entre un soplón y un viento radica en el modo de moverse y no en el fondo {cite:canon-ibn-sina-print-v1 p.166}.
 
 ## Sonidos
-Los sonidos pueden provenir de los vientos mismos, como un retumbo, o como se siente en el bazo cuando su dolor proviene del viento y se presiona; o el sonido puede surgir por percusión, como se distinguen los tipos de hidropesía abdominal tipo tambor y tipo odre de agua al golpear {cite:canon-ibn-sina-print-v1 p.166}.
+Los sonidos pueden provenir de los propios vientos, como un retumbo, o como se siente en el bazo cuando su dolor proviene del viento y se presiona; o el sonido puede surgir por percusión, ya que la hidropesía abdominal tipo tambor y la hidropesa abdominal tipo odre de agua se distinguen mediante golpes {cite:canon-ibn-sina-print-v1 p.166}.
 
-## Tocar
-El tacto distingue un soplo de un tumor por el estiramiento con una cesión que no se debe a una humedad fluida y fluctuante ni a un humor pegajoso. La diferencia entre un soplo y un viento no radica en la sustancia, sino en la forma de movimiento, quietud y agitación {cite:canon-ibn-sina-print-v1 p.166}.
+## Touch
+El tacto distingue una bocanada de un tumor mediante el estiramiento con una elasticidad que no se debe a una humedad fluyente ni a un humor pegajoso. La diferencia entre una bocanada y un viento no está en la sustancia, sino en forma de movimiento, quietud y agitación {cite:canon-ibn-sina-print-v1 p.166}.
