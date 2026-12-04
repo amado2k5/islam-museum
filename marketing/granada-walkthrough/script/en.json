@@ -1,0 +1,302 @@
+{
+ "note": "One line per beat (scene.beat, as scripts/scenes.ts names them). A beat without a line passes in silence. `check` marks a line to be re-read against the final game before recording (the palace's finish and the bathhouse were being built on 30 November 2026). Every fact must be on screen, or in the game's own strings, when it is said.",
+ "lines": [
+  {
+   "id": "opening.card",
+   "show": "This is Granada, a free browser game from islam.museum. Its subtitle is The Last Kingdom of al-Andalus, and its year is fourteen seventy-five."
+  },
+  {
+   "id": "opening.brief",
+   "show": "The opening card sets the task. It is late spring, and you are the steward of a valley district: sixty households, a store nearly full, and ninety-six days until the end of winter. The wheat of the mill field stands ripe; the olive terrace is thirsty behind a broken branch."
+  },
+  {
+   "id": "opening.game-not-history",
+   "show": "One thing the card says plainly, and this film says it once too: this is a game, not a history. The valley, its steward, its crops, prices and seasons are invented for play. The places it names are real, and the museum's records of them are one link away."
+  },
+  {
+   "id": "setup.graphics",
+   "show": "Before you begin, two choices. The first is picture quality: high, medium or low, from the fullest picture with sharp shadows to a simpler one for an older computer. We film on high."
+  },
+  {
+   "id": "setup.difficulty",
+   "show": "The second is difficulty. Easy gives more money, a fuller river and a gentler goal; hard gives less of everything and asks more at the end. Medium is the valley as the game was made. We play medium."
+  },
+  {
+   "id": "setup.begin",
+   "show": "Begin. The valley opens behind the card, with the year's tasks on the left and the days ahead on the right."
+  },
+  {
+   "id": "plan.map",
+   "show": "There are two ways to see the valley. This is the plan: the river, the pool, the village, the store and the market, drawn as a map."
+  },
+  {
+   "id": "plan.legend",
+   "show": "On the plan, the channels show their state at a glance: where water flows, where a branch is broken, and where no channel reaches at all."
+  },
+  {
+   "id": "plan.panel",
+   "show": "The Overview panel keeps the year's tasks in one place: water for the valley, the first harvest, food for the winter, a new home and room in the store."
+  },
+  {
+   "id": "valley.whole",
+   "show": "And this is the 3D view, the whole valley at once."
+  },
+  {
+   "id": "valley.sierra",
+   "show": "Snow lies on the mountains behind. In the game that snow matters: it is the river's water for the year."
+  },
+  {
+   "id": "valley.village",
+   "show": "Down on the plain is the village: whitewashed houses under tiled roofs, the store, and the mosque with its court."
+  },
+  {
+   "id": "valley.hill",
+   "show": "Across the valley a fortified town climbs a hill, with a palace at its top. It is a backdrop, not something you manage."
+  },
+  {
+   "id": "river.river",
+   "show": "Everything here starts with the river. The panel says how strong it runs this year, as a share of a usual year, season by season."
+  },
+  {
+   "id": "river.pool",
+   "show": "Beside the river lies the pool. It holds water for the dry months; the top bar shows how full it is."
+  },
+  {
+   "id": "river.branches",
+   "show": "From the river, channels branch out to the fields. A branch can break, and a broken branch carries only part of what its field wants."
+  },
+  {
+   "id": "river.water-today",
+   "show": "Each day the game compares two numbers: what the river gives, and what the valley wants. When the first is smaller, someone goes short."
+  },
+  {
+   "id": "shortwater.choice",
+   "show": "Who goes short is your decision. The card is called When water is short, and it has two answers: households first, or fields first."
+  },
+  {
+   "id": "shortwater.trade-off",
+   "show": "Households first keeps people drinking and washing, but the crops may suffer. Fields first protects the harvest, and the households feel it. Neither answer is free."
+  },
+  {
+   "id": "fields.cards",
+   "show": "The Agriculture panel has a card for each field, with its painted picture, its crop and how far it has grown."
+  },
+  {
+   "id": "fields.mill-field",
+   "show": "The mill field grows wheat. Its card shows the water it had yesterday, the hands that worked it, and what stands in the field."
+  },
+  {
+   "id": "fields.olive-terrace",
+   "show": "The olive terrace waits behind its broken branch. Mending that branch is one of the first tasks of the year."
+  },
+  {
+   "id": "fields.meadow",
+   "show": "And the river meadow has never been watered. A channel can be extended to it, and then it can be sown."
+  },
+  {
+   "id": "seasons.pace",
+   "show": "The days can pass one at a time, at a steady pace, or faster. Here they go faster, and the steward gives the orders a careful player would."
+  },
+  {
+   "id": "seasons.summer",
+   "show": "Spring turns to summer. The forecast on the right shows the weather to come, and the game is honest about it: this is the weather that will come, not a guess."
+  },
+  {
+   "id": "seasons.autumn",
+   "show": "Then autumn. The fields change colour with the season, and the counter of days to the end of winter keeps falling."
+  },
+  {
+   "id": "harvest.ripe",
+   "show": "When a field stands ripe, its card says how many days remain before it begins to spoil."
+  },
+  {
+   "id": "harvest.bring-in",
+   "show": "Bringing it in takes days and hands. What does not fit in the store can wait in the field, or be sold from the field."
+  },
+  {
+   "id": "harvest.spoil",
+   "show": "A crop left too long spoils, and the card keeps the account: brought in, sold, spoiled."
+  },
+  {
+   "id": "store.store",
+   "show": "The Ledger shows the store: how much it holds, and how much room is left."
+  },
+  {
+   "id": "store.food",
+   "show": "Food is counted in days. Sixty households eat every day, and at the end of winter the game will ask how many days of food are left."
+  },
+  {
+   "id": "economy.market",
+   "show": "Now the Economy panel. At the top is the village market. You buy at the higher price and are paid the lower, and the market has only so much to sell and so much money to pay."
+  },
+  {
+   "id": "economy.prices",
+   "show": "Prices move overnight with what the market holds: lower when it has more than usual, higher when it has less. The Trend column says which way each price went."
+  },
+  {
+   "id": "economy.spare",
+   "show": "And the panel warns you. By the forecast, it says whether any food can be sold without leaving too little for the winter."
+  },
+  {
+   "id": "chain.chain",
+   "show": "Along the bottom runs a chain of painted steps: From the grove to the port."
+  },
+  {
+   "id": "chain.grove",
+   "show": "First the grove, with the olives expected and the days until they ripen."
+  },
+  {
+   "id": "chain.press",
+   "show": "Then the olive press. A number of measures of olives make one of oil, and each pressing costs dinars."
+  },
+  {
+   "id": "chain.oil",
+   "show": "Then the oil in the store, and the room left in the store, which the oil shares with everything else."
+  },
+  {
+   "id": "port.port",
+   "show": "The last step is the port of Málaga, on the coast. It pays its own prices, and carriage is paid on every measure."
+  },
+  {
+   "id": "port.carts",
+   "show": "The goods travel by cart. There are only so many carts a day, and a load takes days on the road."
+  },
+  {
+   "id": "port.contract",
+   "show": "Sometimes the port offers a contract: a number of measures of a good, delivered by a certain day, for a set price. Take it, and it must be kept, or a penalty is charged."
+  },
+  {
+   "id": "port.road",
+   "show": "Loads on their way are listed under On the road, each with the days left until it arrives."
+  },
+  {
+   "id": "catalogue.catalogue",
+   "show": "The Construction panel is a catalogue: Build on the land."
+  },
+  {
+   "id": "catalogue.groups",
+   "show": "Its buildings come in groups: housing, agriculture, infrastructure and gardens. Each says what it adds: room for households, room in the store, water for the dry months, or the households' welfare."
+  },
+  {
+   "id": "catalogue.castle",
+   "show": "A further group, for the castle, is being added to the game as this film is prepared. This line will be checked against the finished catalogue.",
+   "check": "final game"
+  },
+  {
+   "id": "placing.choose",
+   "show": "To build, you choose a building, then its ground."
+  },
+  {
+   "id": "placing.ground",
+   "show": "The ground has rules. It refuses water, fields, roads, steep slopes, trees, and whatever already stands there."
+  },
+  {
+   "id": "placing.built",
+   "show": "When the ground is accepted, work begins. Building takes days, and then the house stands among the others."
+  },
+  {
+   "id": "people.work",
+   "show": "The valley is full of people at work. They walk out to the fields, and the game counts their hands in each field's card."
+  },
+  {
+   "id": "people.street",
+   "show": "In the town there is a street of shops, and carts on the road.",
+   "check": "final game"
+  },
+  {
+   "id": "people.animals",
+   "show": "And there are animals: flocks grazing on the pastures near the water.",
+   "check": "final game"
+  },
+  {
+   "id": "mosque.mosque",
+   "show": "This is the village mosque: a prayer hall under tiled roofs, a walled court before it, and a square minaret at the court's corner."
+  },
+  {
+   "id": "mosque.rows",
+   "show": "At the times of prayer, the townspeople walk from their homes to the mosque and stand in rows. The game shows it as part of the village's day.",
+   "check": "final game"
+  },
+  {
+   "id": "mosque.after",
+   "show": "Then they go back to the fields and the houses, and the day goes on.",
+   "check": "final game"
+  },
+  {
+   "id": "palace.palace",
+   "show": "On the hill stands the palace, behind its walls. Its finish is still being built, and this part of the film will be recorded when it is done.",
+   "check": "final game"
+  },
+  {
+   "id": "palace.gate",
+   "show": "A watch walks at the hill's gate.",
+   "check": "final game"
+  },
+  {
+   "id": "bath.bath",
+   "show": "The bathhouse is the newest building in the town. It is still being built, and this scene will be filmed when it stands.",
+   "check": "final game"
+  },
+  {
+   "id": "dusk.dawn",
+   "show": "The game also has a clock. A day begins at six in the morning."
+  },
+  {
+   "id": "dusk.day",
+   "show": "At the steady pace a whole day takes about twenty-four seconds: long enough to watch the sun cross the valley."
+  },
+  {
+   "id": "dusk.dusk",
+   "show": "Towards evening the light turns warm, and the shadows grow long."
+  },
+  {
+   "id": "dusk.lights",
+   "show": "And at dusk the night lights come on: windows in the houses, lamps at the doors, candles in the mosque, and a lantern on each cart."
+  },
+  {
+   "id": "dusk.night",
+   "show": "Night falls over the valley. The game keeps running; only the light changes."
+  },
+  {
+   "id": "dusk.dawn-again",
+   "show": "And at six the next morning, a new day begins."
+  },
+  {
+   "id": "photo.photo",
+   "show": "Photo mode pauses the game. Nothing in the game changes here."
+  },
+  {
+   "id": "photo.controls",
+   "show": "You can choose the season, rain or dry, the light, and the lens, for the picture only, and save it as an image."
+  },
+  {
+   "id": "photo.bare",
+   "show": "The controls can be hidden, to leave nothing but the valley."
+  },
+  {
+   "id": "region.region",
+   "show": "At the bottom left is the region. Places stand where the museum's records put them, and distances are straight lines."
+  },
+  {
+   "id": "region.ports",
+   "show": "The Trade layer shows the road to the port, the carts used today, and whether a contract is on offer. Málaga and Almería lie on the coast."
+  },
+  {
+   "id": "region.records",
+   "show": "The valley itself is invented, and the map says so. Granada, the Sierra Nevada and the ports are the real places."
+  },
+  {
+   "id": "end.won",
+   "show": "The end of winter. The game checks the year's goals, and here the card says: The valley is fed, housed and watered."
+  },
+  {
+   "id": "end.carry",
+   "show": "A won year can go on into the next. The card says what is carried over: the households, the dinars, the food, and everything built.",
+   "check": "final game"
+  },
+  {
+   "id": "end.thanks",
+   "show": "That was a year in Granada. The game is free, in seven languages, at games dot islam dot museum."
+  }
+ ]
+}

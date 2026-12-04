@@ -1,0 +1,109 @@
+{
+ "note": "One line per beat (scene.beat, as scripts/scenes.ts names them). A beat without a line passes in silence. Every fact is on the screen, or in the game's own strings, when it is said.",
+ "lines": [
+  {
+   "id": "opening.card",
+   "show": "This is The Golden Age, a free browser game from islam.museum. In its first chapter, The Failing Canal, you inherit a district on the river: an old canal choked with silt, two houses without water, and a thin treasury."
+  },
+  {
+   "id": "opening.goals",
+   "show": "The card asks four things by the end of year six: two hundred households, two hundred learning, welfare of sixty or more for four seasons running, and a treasury that is not in debt."
+  },
+  {
+   "id": "opening.history",
+   "show": "Beneath the goals, the card links to the museum's own records behind the chapter: Mansur's covered water conduits in Baghdad, and al-Karaji's methods of levelling. The district is fictional. The records are real. This is a game, not a history."
+  },
+  {
+   "id": "district.district",
+   "show": "Press Begin, and the district is yours: houses, fields, a river quay, and the canal that feeds them. Drag to turn the view, and scroll to come closer."
+  },
+  {
+   "id": "district.controls",
+   "show": "The buttons on the right do the same: closer, farther, turn left, turn right, and the whole district at once."
+  },
+  {
+   "id": "district.figures",
+   "show": "Along the top are the six numbers to watch: the treasury, the grain, the households, the welfare, the learning, and the water, each with how it will change this season."
+  },
+  {
+   "id": "district.plan",
+   "show": "The Plan shows the district as a map, with the river at the bottom. Every plot, and every link of the canal, is a button."
+  },
+  {
+   "id": "canal.canal",
+   "show": "Two houses have no water. Water reaches a plot when a canal touches it, or one of its neighbours. So choose the Canal tool, and dig a link toward them, for twelve coins."
+  },
+  {
+   "id": "canal.reach",
+   "show": "The link is dug, and the houses are in reach of water again."
+  },
+  {
+   "id": "build.tools",
+   "show": "Along the bottom is everything that can be built, each with its price, and a letter or number to choose it from the keyboard."
+  },
+  {
+   "id": "build.farm",
+   "show": "A farm gives grain. It must stand where the canal reaches, and it wants water most in the growing seasons."
+  },
+  {
+   "id": "build.market",
+   "show": "A market lets the houses round it trade, and the trade fills the treasury."
+  },
+  {
+   "id": "build.school",
+   "show": "A school adds learning, and learning is the second thing the card asks for."
+  },
+  {
+   "id": "build.house",
+   "show": "And houses bring in households. A house served by water holds more of them than a house without."
+  },
+  {
+   "id": "upgrade.upgrade",
+   "show": "Money left over can improve what stands. The Upgrade tool improves a building in place, once, for a price: a house, a farm, a market, a school, a bath, a granary or a workshop, each in its own way."
+  },
+  {
+   "id": "upgrade.courtyard",
+   "show": "Here a house becomes a courtyard house, with a second storey round its court, and room for ten more households."
+  },
+  {
+   "id": "season.season",
+   "show": "Now end the season. The district lives it: the harvest comes in, the households eat, the tax is paid, and the upkeep is met."
+  },
+  {
+   "id": "season.ledger",
+   "show": "The Ledger says exactly what happened, and why: the water carried, the harvest and what was eaten, the trade, the upkeep, and the change in the treasury."
+  },
+  {
+   "id": "season.research",
+   "show": "Learning buys research, and research opens new buildings, such as the library and the hospital."
+  },
+  {
+   "id": "lapse.lapse",
+   "show": "From here, the seasons pass. A steady player keeps the canal clear, builds where water reaches, sets the tax fairly, and lets the district grow."
+  },
+  {
+   "id": "lapse.watch",
+   "show": "Watch the households along the top as the seasons pass: they rise as water, work and food reach them."
+  },
+  {
+   "id": "lapse.horizon",
+   "show": "And the On the horizon card in the City tab warns a season ahead of what is coming, such as fever or drought."
+  },
+  {
+   "id": "ending.won",
+   "show": "Year six ends, and the district flourishes: the households, the learning and the welfare are all where the card asked, and the treasury is not in debt."
+  },
+  {
+   "id": "ending.ended",
+   "show": "The term is over. Some of what the card asked was met, and some was not, and the Ledger says which. A different plan might end differently."
+  },
+  {
+   "id": "ending.chapters",
+   "show": "A chapter that is won can be carried on: into The House of Books, and then What Endures, with the same city, and with its history alongside."
+  },
+  {
+   "id": "ending.close",
+   "show": "The Golden Age is free to play at games dot islam dot museum. A game, not a history."
+  }
+ ]
+}

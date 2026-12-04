@@ -1,0 +1,10 @@
+# Recordings, voice, renders and scratch stay out of git (AGENTS.md: no media in the repository).
+voice/
+footage/
+build/
+renders/
+scratch/
+*.wav
+*.mp4
+*.png
+scratch/*.log
