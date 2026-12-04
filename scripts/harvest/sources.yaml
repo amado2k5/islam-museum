@@ -1837,6 +1837,18 @@ sources:
       note: "cite as {cite:islamhouse <catalogue id>}; trusted by the founder's decision of 2 Dec 2026 (authenticity ledger, T3, pointer/text/facts); a fatwa is recorded as its named mufti's or office's position, never voiced as the museum's; audio and video are catalogue facts only, never republished"
     status: enabled
 
+  terminologyenc:
+    name: TerminologyEnc.com, Encyclopedia of Translated Islamic Terms (Arabic terms with definitions and translations)
+    url: https://terminologyenc.com/en/home
+    licence: "no licence or terms page and no sitemap or API found (read 4 Dec 2026); a sister site of HadeethEnc.com and QuranEnc.com, which publish seven re-publication conditions; until the operator's terms are read, facts only in the museum's own words, nothing republished, term labels and definitions never copied beyond a 40-word quotation"
+    layer: copyrighted-reference
+    method: "polite page reads of /en/browse/category/<id> and /en/browse/term/<id> (server-rendered HTML), seven museum languages only; raw HTML to the harvest workspace, never git; Arabic first, then English, Urdu, French, Spanish, Turkish, Indonesian"
+    limits:
+      pause_seconds: 2.5
+      robots_txt: "read 4 Dec 2026: Disallow /assets/ and /*ajax; no crawl delay; no sitemap (404)"
+      note: 'cite as {cite:terminologyenc <term id>}; stop on the first 403 or 429; content in any other language is never saved'
+    status: enabled
+
   quranenc-translations:
     name: QuranEnc.com, Encyclopedia of the Noble Quran — translations of the meanings of the Qur'an
     url: https://quranenc.com
