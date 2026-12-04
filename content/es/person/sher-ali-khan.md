@@ -2,8 +2,8 @@
 id: person/sher-ali-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sher-ali-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sher-ali-khan.md}
 ---
 ## Resumen
 Sher Ali Khan Barakzai (c. 1825 – 21 de febrero de 1879) fue emir de Afganistán tras la muerte de su padre Dost Mohammad Khan el 9 de junio de 1863, hasta su derrocamiento en 1866, y fue restaurado en el trono el 8 de septiembre de 1868, gobernando hasta su muerte el 21 de febrero de 1879. {cite:wikipedia-sher-ali-khan-en}
@@ -23,7 +23,7 @@ La rivalidad se repitió cuando Sher Ali nombró a su hijo menor Abdullah herede
 ## Reformas
 Sher Ali intentó limitar el poder de los sardares Barakzai, nombrando gobernadores leales a sí mismo en lugar de permitir que sus hijos administraran provincias, y creó un consejo de doce miembros y cargos ministeriales, incluyendo primer ministro, finanzas, interior, guerra, asuntos exteriores y tesorería. Bajo su reinado, Afganistán se dividió en cinco provincias: Kabul, Herat, Turkestán afgano, Kandahar y Farah. {cite:wikipedia-sher-ali-khan-en}
 
-Sus cambios incluyeron la introducción del primer servicio postal en Afganistán y la apertura de la primera escuela, así como los primeros intentos de un líder afgano de promover la lengua pastún. También modernizó sus fuerzas armadas, estandarizando uniformes y equipo, y sus artesanos en el Arsenal Bala Hissar pronto produjeron de cuatro a cinco cañones modernos de cierre por culata cada mes, aunque la mala disciplina y la falta de oficiales competentes hicieron que los nuevos cañones fueran rápidamente capturados por los británicos en la Segunda Guerra Anglo-Afgana. {cite:wikipedia-sher-ali-khan-en}
+Sus cambios incluyeron la introducción del primer servicio postal en Afganistán y la apertura de la primera escuela, así como los primeros intentos de un líder afgano de promover la lengua pastún. También modernizó sus fuerzas armadas, estandarizando uniformes y equipo, y sus artesanos en el Arsenal de Bala Hissar pronto produjeron de cuatro a cinco cañones modernos de retrocarga cada mes, aunque la mala disciplina y la falta de oficiales competentes hicieron que los nuevos cañones fueran rápidamente capturados por los británicos en la Segunda Guerra Anglo-Afgana. {cite:wikipedia-sher-ali-khan-en}
 
 ## Últimos días y muerte
 El gobierno de Sher Ali se vio obstaculizado por la presión tanto del imperio británico como del ruso, aunque intentó mantener Afganistán neutral; en 1878 resistió las exigencias británicas de aceptar un enviado permanente en Kabul, los británicos reunieron sus fuerzas y marcharon hacia Kabul, y abandonó la capital para buscar ayuda política y militar del Imperio ruso. {cite:wikipedia-sher-ali-khan-en}

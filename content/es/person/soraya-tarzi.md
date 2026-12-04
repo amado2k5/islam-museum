@@ -2,8 +2,8 @@
 id: person/soraya-tarzi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/soraya-tarzi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/soraya-tarzi.md}
 ---
 ## Resumen
 Soraya Tarzi (24 de noviembre de 1899 – 20 de abril de 1968) fue reina de Afganistán como esposa del rey Amanullah Khan, y como reina se convirtió en una de las mujeres más influyentes del mundo en aquel momento. Desempeñó un papel fundamental en las reformas de modernización de Amanullah Khan, especialmente en lo relativo a la emancipación de las mujeres. {cite:wikipedia-soraya-tarzi-en}

@@ -2,8 +2,8 @@
 id: person/shahabuddin-ahmed
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/shahabuddin-ahmed.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/shahabuddin-ahmed.md}
 ---
 ## Resumen
 Shahabuddin Ahmed (1 de febrero de 1930 – 19 de marzo de 2022) fue un jurista y estadista bangladesí que ejerció como presidente del Tribunal Supremo de Bangladés de 1990 a 1995 y como presidente en dos ocasiones: como presidente interino en 1990–91, encabezando el gobierno interino que celebró las elecciones generales de febrero de 1991, y durante un mandato completo de 1996 a 2001. {cite:wikipedia-shahabuddin-ahmed-en} {cite:wikipedia-shahabuddin-ahmed-ar}

@@ -2,8 +2,8 @@
 id: person/shamsheer-vayalil
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/shamsheer-vayalil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/shamsheer-vayalil.md}
 ---
 
 ## Resumen
@@ -12,11 +12,11 @@ Shamsheer Vayalil (nacido el 11 de enero de 1977) es un radiólogo indio y empre
 
 ## Vida
 
-Vayalil nació el 11 de enero de 1977 en Kozhikode, Kerala, hijo de Hashim Pokkinari y Mariyam Barakkool. {cite:wikipedia-shamsheer-vayalil-en} {cite:wikidata-shamsheer-vayalil} Se formó como radiólogo, obtuvo su MBBS en Kasturba Medical College y su doctorado en Sri Ramachandra, y trabajó durante doce meses en Sheikh Khalifa Medical City en Abu Dhabi antes de fundar su propio grupo. {cite:wikipedia-shamsheer-vayalil-en} Está casado con Shabeena, la hija mayor de M. A. Yusuff Ali, fundador del Grupo LuLu, y tienen cuatro hijos. {cite:wikipedia-shamsheer-vayalil-en} La Universidad Musulmana de Aligarh le concedió un doctorado honoris causa en 2014, un honor institucional registrado aquí como tal. {cite:wikipedia-shamsheer-vayalil-en}
+Vayalil nació el 11 de enero de 1977 en Kozhikode, Kerala, hijo de Hashim Pokkinari y Mariyam Barakkool. {cite:wikipedia-shamsheer-vayalil-en} {cite:wikidata-shamsheer-vayalil} Se formó como radiólogo, obtuvo su MBBS en Kasturba Medical College y su MD en Sri Ramachandra, y trabajó durante doce meses en Sheikh Khalifa Medical City en Abu Dhabi antes de fundar su propio grupo. {cite:wikipedia-shamsheer-vayalil-en} Está casado con Shabeena, la hija mayor de M. A. Yusuff Ali, fundador del Grupo LuLu, y tienen cuatro hijos. {cite:wikipedia-shamsheer-vayalil-en} La Universidad Musulmana de Aligarh le concedió un doctorado honoris causa en 2014, un honor institucional registrado aquí como tal. {cite:wikipedia-shamsheer-vayalil-en}
 
 ## Trabajo
 
-En 2007 Vayalil fundó VPS Healthcare y abrió su primer hospital, LLH Hospital en Abu Dhabi. {cite:wikipedia-shamsheer-vayalil-en} El grupo creció por los Emiratos, Omán e India bajo los nombres Burjeel, Medeor y LLH, y ahora está dirigido por él como fundador y presidente de Burjeel Holdings. {cite:wikipedia-shamsheer-vayalil-en} Recibió el Pravasi Bharatiya Samman en 2014. {cite:wikipedia-shamsheer-vayalil-en}
+En 2007 Vayalil fundó VPS Healthcare y abrió su primer hospital, LLH Hospital, en Abu Dhabi. {cite:wikipedia-shamsheer-vayalil-en} El grupo creció en Emiratos, Omán e India bajo los nombres Burjeel, Medeor y LLH, y ahora está dirigido por él como fundador y presidente de Burjeel Holdings. {cite:wikipedia-shamsheer-vayalil-en} Recibió el Pravasi Bharatiya Samman en 2014. {cite:wikipedia-shamsheer-vayalil-en}
 
 ## Fuentes
 
