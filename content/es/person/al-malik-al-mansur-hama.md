@@ -2,8 +2,20 @@
 id: person/al-malik-al-mansur-hama
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-malik-al-mansur-hama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-malik-al-mansur-hama.md}
 ---
 ## Visión general
-Al-Malik al-Mansur, señor de Hama — Muhammad b. al-Muzaffar Taqi al-Din 'Umar b. Shahanshah b. Ayyub; escuchó de Abu'l-Zahir Ibn 'Awf y compiló una historia año por año en volúmenes conocidos como su Tarikh; su hijo al-Nasir Qilij Arslan gobernó Hama después de él hasta que al-Kamil la tomó, lo encarceló y se la dio a su hermano al-Malik al-Muzaffar; al-Mansur murió en 617. {cite:shadharat-dhahab p. 77-78}
+Al-Malik al-Mansur Muhammad ibn al-Muzaffar [[person/taqi-al-din-umar|Taqi al-Din Umar]] ibn Shahanshah ibn Ayyub fue el gobernante de [[place/hama|Hama]]. Escuchó hadiz de Abu al-Tahir ibn Awf, compiló una crónica ordenada por años en varios volúmenes y murió en 617 H. Su hijo al-Nasir Qilij Arslan tomó Hama tras él. {cite:shadharat-dhahab vol. 7 p. 138}
+
+## Nombre y descendencia
+Ibn al-Imad le llama «el señor de Hama, al-Malik al-Mansur Muhammad ibn al-Muzaffar Taqi al-Din Umar ibn Shahanshah ibn Ayyub», por lo que su línea se remonta a través de Shahanshah hasta Ayyub. {cite:shadharat-dhahab vol. 7 p. 138}
+
+## Gobierno de Hama
+Ibn al-Imad lo describe como el señor (sahib) de Hama. {cite:shadharat-dhahab vol. 7 p. 138}
+
+## Aprendizaje y crónica
+Escuchó los hadices de Abu al-Tahir ibn Awf y compiló una "historia" ordenada por años en varios volúmenes. {cite:shadharat-dhahab vol. 7 p. 138}
+
+## Muerte y sucesión en Hama
+Su muerte figura entre los acontecimientos del año 617 H. Su hijo al-Nasir Qilij Arslan tomó Hama tras él; [[person/al-malik-al-kamil|al-Kamil]] se lo arrebató y lo encarceló, luego se lo entregó a su hermano al-Malik al-Muzaffar. {cite:shadharat-dhahab vol. 7 p. 138}

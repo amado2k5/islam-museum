@@ -2,8 +2,8 @@
 id: person/al-mansur-ibn-buluggin
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-mansur-ibn-buluggin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-mansur-ibn-buluggin.md}
 ---
 ## Visión general
 Al-Mansur ibn Buluggin ibn Ziri al-Sanhaji, el segundo de los gobernantes zirídidas en Ifriqiya. Sucedió a su padre como gobernador de los fatimíes. {cite:tarikh-ibn-khaldun-ibar}

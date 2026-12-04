@@ -2,11 +2,17 @@
 id: person/al-khidr-ibn-shibl
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-khidr-ibn-shibl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-khidr-ibn-shibl.md}
 ---
 ## Visión general
-El Khatib de Damasco Abu'l-Barakat al-Khidr b. Shibl al-Harithi, jurista shafi'í de Damasco, enseñó en la Ghazzaliyya y la Mujahidiyya, y Nur al-Din le construyó la madrasa junto a Bab al-Faraj donde impartió sus clases —conocida hoy como la 'Imadiyya porque al-'Imad, el Khatib, enseñó allí después de él y se hizo famosa gracias a él—. {cite:shadharat-dhahab p. 685-686}
+Abu al-Barakat al-Khidr ibn Shibl al-Harithi al-Dimashqi, predicador (khatib) de Damasco y jurista shafi'i. Ibn al-Imad lo enumera entre las muertes del año 562 H. {cite:shadharat-dhahab vol. 6 p. 340}
 
-## Su aprendizaje
-Amplio conocimiento, firme en la transmisión, hombre de notable riqueza, versado en la escuela jurídica (madhhab), discursó sobre usul y khilaf; nació en 486, murió en Dhu'l-Qa'da 562 y fue enterrado en Bab al-Faradis. {cite:shadharat-dhahab p. 685-686}
+## Docencia
+Enseñó en la Ghazaliyya y la Mujahidiyya, y Nur al-Din le construyó la madrasa cerca de Bab al-Faraj, donde enseñó; ahora se conoce como la Imadiyya porque al-Imad al-Katib enseñó allí después de él y se hizo conocida a través de él. {cite:shadharat-dhahab vol. 6 p. 340}
+
+## Profesores y alumnos
+Estudió bajo la tutela de Abu al-Wahsh Subay', compañero de al-Ahwazi, y escuchó a Abu al-Hasan ibn al-Mawazini; Ibn Asakir tomó de él y dijo que era sólido en sus fatwas, de amplia memoria, firme en la transmisión y de virtud evidente. Conocía la ley de la escuela y hablaba sobre sus principios y sobre la disputa. {cite:shadharat-dhahab vol. 6 p. 340}
+
+## Nacimiento y muerte
+Nació en 486 H, murió en Dhu al-Qa'da y fue enterrado en Bab al-Faradis. {cite:shadharat-dhahab vol. 6 p. 340}

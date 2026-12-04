@@ -2,36 +2,29 @@
 id: person/al-lalakai
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-lalakai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-lalakai.md}
 ---
 ## Resumen
-Abu al-Qasim Hibat Allah ibn al-Hasan ibn Mansur al-Tabari al-Razi al-Lalaka'i fue un maestro de hadices y jurista shafií de Bagdad, y autor de *[[work/sharh-usul-itiqad-lalakai|Sharh Usul I'tiqad Ahl al-Sunna wa-al-Jama'a]]*. Ya en la edad avanzada fue a [[place/dinawar|Dinawar]] y murió allí en el Ramadán del año 418 H. {cite:shadharat-dhahab p. 211} {cite:sharh-usul-itiqad-basira p. 17} {cite:sharh-usul-itiqad-basira p. 26}
+Abu al-Qasim Hibatullah ibn al-Hasan ibn Mansur al-Tabari al-Razi al-Lalakai, el memorizador, Shafi'i, erudito de hadices de Bagdad, autor de "[[work/sharh-usul-itiqad-lalakai|Explicación de los Principios de Creencia de Ahl al-Sunnah wa al-Jama'ah]]»; se marchó en sus últimos días para [[place/dinawar|Dinor]] Murió allí, durante el Ramadán, en el año 418 H. {cite:shadharat-dhahab p. 211} {cite:sharh-usul-itiqad-basira p. 17} {cite:sharh-usul-itiqad-basira p. 26}
 
-## Su nombre
-El editor de su libro cita a al-Zabidi en *Taj al-'Arus* e a Ibn al-Athir por la opinión de que «al-Lalaka'i» se refiere, de forma irregular, a la venta de *lawalik*, un tipo de calzado. El editor interpreta esto como muestra de que vivió del trabajo de sus manos. {cite:sharh-usul-itiqad-basira p. 17} Al-Khatib e Ibn al-Jawzi dicen que era de origen tabari, de [[place/tabaristan|Tabaristán]]. También se le llamaba al-Razi en honor [[place/rayy|a Rayy]], donde escuchó hadices, antes de llegar a [[place/baghdad|Bagdad]] y establecerse allí. {cite:sharh-usul-itiqad-basira p. 17}
+## Su proporción
+El editor de su libro cita a Al-Zubaidi en "Taj al-Arus" y a Ibn al-Athir diciendo que "Lalakai" se refiere a la venta de "lulak" llevado en las piernas, contrariamente a la analogía. El editor cree que esto indica que vivía de sus ganancias. {cite:sharh-usul-itiqad-basira p. 17} Al-Khatib e Ibn al-Jawzi mencionaron que es originario de Tabari, atribuido a [[place/tabaristan|Tabaristan]], y también atribuyó a Razia a [[place/rayy|Riego]] De lo que se enteró y luego presentó [[place/baghdad|Bagdad]] Así que se estableció allí. {cite:sharh-usul-itiqad-basira p. 17}
 
-## Estudios y profesores
-En Rayy escuchó a Ja'far ibn Abd Allah al-Fanaki, Ali ibn Muhammad ibn Imran al-Qassar y otros. En Bagdad estudió derecho shafií con [[person/abu-hamid-al-isfarayini|Abu Hamid al-Isfarayini]] y, según al-Khatib, escuchó a Isa ibn Ali, hijo del visir, Abu Tahir al-Mukhallis, Abu al-Hasan al-Jundi y su generación. {cite:sharh-usul-itiqad-basira p. 17} {cite:sharh-usul-itiqad-basira p. 18} De las cadenas de su libro, el editor cuenta unos 180 maestros de los que narró. {cite:sharh-usul-itiqad-basira p. 18}
+## Sus alumnos y jeques
+Oyó hablar de Rayy por Ja'far ibn Abdullah al-Fanaki, Ali ibn Muhammad ibn Imran al-Qassar y otros, y luego vino a Bagdad y estudió la jurisprudencia de al-Shafi'i bajo la dirección [[person/abu-hamid-al-isfarayini|Abi Hamid al-Isfarayini]], e Isa ibn Ali, el ministro, Abu Tahir al-Mukhlis, y Abu al-Hasan al-Jundi y sus clases, como menciona al-Khatib. {cite:sharh-usul-itiqad-basira p. 17} {cite:sharh-usul-itiqad-basira p. 18} El editor cuenta de las cadenas de su libro unos ciento ochenta jeques de los que narró. {cite:sharh-usul-itiqad-basira p. 18}
 
-## Estudiantes
-Entre sus alumnos estaban [[person/al-khatib-al-baghdadi-ahmad|al-Khatib al-Baghdadi]] y Abu al-Hasan Ali ibn al-Husayn al-Ukbari, conocido como Ibn Judda. También estaban su hijo Abu Bakr Muhammad ibn Hibat Allah (409–472 H), a quien Ibn al-Salah llamó verazal y digno de confianza, y Ahmad ibn Ali ibn Zakariyya al-Turaythithi, el principal shaykh sufí de Jorasán. {cite:sharh-usul-itiqad-basira p. 17} {cite:sharh-usul-itiqad-basira p. 18} {cite:sharh-usul-itiqad-basira p. 19} Al-Turaythithi es a través de quien este libro se transmite en la cadena de su cabecera. {cite:sharh-usul-itiqad-basira p. 31}
+## Sus alumnos
+Algunos de ellos [[person/al-khatib-al-baghdadi-ahmad|Al-Khatib al-Baghdadi]], y Abu al-Hasan Ali ibn al-Husayn al-Akbari, conocido como Ibn Jadda, y su hijo Abu Bakr Muhammad ibn Hibatullah (409–472 H), sobre quien Ibn al-Salah dijo ser sincero y digno de confianza, y Ahmad ibn Ali ibn Zakariya al-Turaythithi, el jeque de los sufíes en Jorasán. {cite:sharh-usul-itiqad-basira p. 17} {cite:sharh-usul-itiqad-basira p. 18} {cite:sharh-usul-itiqad-basira p. 19} Al-Turaythithi es aquella de quien se narró este libro en su cadena de transmisión, lo cual se confirma al principio. {cite:sharh-usul-itiqad-basira p. 31}
 
-## Obras
-El editor enumera siete obras:
-- *Karamat Awliya' Alá*, añadido al libro de credo;
-- *Asma' Rijal al-Sahihayn*;
-- *Fawa'id*, celebrado en la Zahiriyya y Dar al-Kutub;
-- *Majalis*, celebrado en la Zahiriyya y Dar al-Kutub;
-- *al-Sunan*, organizado por capítulos legales, según informa al-Kattani;
-- *Sharh Usul I'tiqad Ahl al-Sunna wa-al-Jama'a*, que tiene una versión abreviada de un autor desconocido llamado *Kashif al-Ghumma*;
-- un comentario sobre la carta de Umar ibn al-Khattab a los cristianos de Siria, que Ibn al-Qayyim citó. {cite:sharh-usul-itiqad-basira p. 19} {cite:sharh-usul-itiqad-basira p. 20} {cite:sharh-usul-itiqad-basira p. 21}
+## Sus obras
+El editor menciona siete obras suyas: "Karamat Awliya' Allah" complementado con la explicación de los principios de la creencia, "Asma' Rijal al-Sahihayn", "Fawa'id" y "Majalis" en Al-Zahiriyya y Dar al-Kutub, "Sunan" sobre capítulos jurisprudenciales mencionados por Al-Kattani, "Sharh Usul I'tiqad Ahl al-Sunnah wa al-Jama'ah", y una abreviación anónima titulada "Kashif al-Ghummah" y "Sharh Kitab Umar ibn al-Khattab" dirigida a los cristianos de al-Sham, de la que se citó a Ibn al-Qayyim. {cite:sharh-usul-itiqad-basira p. 19} {cite:sharh-usul-itiqad-basira p. 20} {cite:sharh-usul-itiqad-basira p. 21}
 
-## De pie
-Al-Khatib dijo de él: "Escribimos de él; él entendió y memorizó." Al-Dhahabi lo llamó "el maestro de hadices en Bagdad en su época" y dijo que estudió Derecho con Abu Hamid y destacó en la escuela. {cite:sharh-usul-itiqad-basira p. 21} {cite:sharh-usul-itiqad-basira p. 22} El editor da ejemplos de su conocimiento de cadenas. Una vez corrigió para al-Barqani un error de Abu Mas'ud al-Dimashqi sobre la cadena del hadiz "Los signos del hipócrita son tres" en musulmán. Al-Khatib también solía mostrarle narraciones de sus propios maestros que dudaba. {cite:sharh-usul-itiqad-basira p. 22} {cite:sharh-usul-itiqad-basira p. 23} El editor también registra pequeños lapsos señalados por al-Dhahabi, Ibn Hajar y al-Khatib. Entre ellos figuran su llamado desconocido a Usama ibn Hafs y su declaración de que Muslim narró a partir de Hariz ibn Uthman. {cite:sharh-usul-itiqad-basira p. 25}
+## Su estatus
+Al-Khatib dijo sobre él: "Escribimos sobre él, y él entendió y memorizó", y Al-Dhahabi lo describió como "el Bagdad beneficioso de su tiempo", diciendo que estudió jurisprudencia con Abu Hamid y destacó en la escuela de pensamiento. {cite:sharh-usul-itiqad-basira p. 21} {cite:sharh-usul-itiqad-basira p. 22} El editor proporciona ejemplos de su conocimiento de las cadenas de transmisión, incluyendo que corrigió el error de Al-Barqani de Abu Mas'ud al-Dimashqi al atribuir el hadiz «El versículo del hipócrita es tres» según Muslim, y que Al-Khatib solía presentarle narraciones dudosas de sus maestros. {cite:sharh-usul-itiqad-basira p. 22} {cite:sharh-usul-itiqad-basira p. 23} También menciona pequeños malentendidos corregidos por Al-Dhahabi, Ibn Hajar y Al-Khatib, incluyendo su declaración sobre Usama ibn Hafs de que es desconocido, y su afirmación de que Muslim narró a partir de Hariz ibn Uthman. {cite:sharh-usul-itiqad-basira p. 25}
 
-## Credo y escuela
-El editor lo considera seguidor de los estudiosos del hadiz en su credo, citando sus elogios hacia ellos en la introducción de su libro, y Shafi'i en derecho. {cite:sharh-usul-itiqad-basira p. 26}
+## Su Credo y Escuela
+El investigador cree que sigue el método de los pueblos del hadiz en el credo, citando sus elogios por parte de los estudiosos del hadiz en la introducción de su libro, y que es Shafi'i en jurisprudencia. {cite:sharh-usul-itiqad-basira p. 26}
 
-## Muerte
-Pasó sus últimos años en Bagdad y luego se trasladó a Dinawar por negocios. Murió allí el martes 6 de Ramadán del año 418 H. {cite:sharh-usul-itiqad-basira p. 26} El editor cita a Ibn al-Jawzi diciendo que la muerte le alcanzó antes de que sus libros se hicieran ampliamente conocidos. {cite:sharh-usul-itiqad-basira p. 26}
+## Su muerte
+Pasó los últimos días de su vida en Bagdad, luego se marchó hacia Dinur por motivos necesarios, donde falleció el martes, seis meses antes del Ramadán del año cuatrocientos dieciocho. {cite:sharh-usul-itiqad-basira p. 26} El investigador citó a Ibn al-Jawzi diciendo que la muerte le cayó encima antes de que sus libros se hicieran famosos. {cite:sharh-usul-itiqad-basira p. 26}
