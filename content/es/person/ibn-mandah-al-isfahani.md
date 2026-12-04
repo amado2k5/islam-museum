@@ -2,8 +2,8 @@
 id: person/ibn-mandah-al-isfahani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibn-mandah-al-isfahani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-mandah-al-isfahani.md}
 ---
 ## Resumen
 Muhammad ibn Ishaq ibn Muhammad ibn Yahya ibn Mandah, Abu Abd Allah al-Hafiz al-Isfahani, de una familia conocida por su hádic y memorización. Murió en Isfahán, en Safar, del año 396 H. {cite:muntazam-ibn-al-jawzi j.7 p.233}
