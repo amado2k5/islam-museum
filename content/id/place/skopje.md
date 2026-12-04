@@ -2,11 +2,20 @@
 id: place/skopje
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/skopje.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/place/skopje.md}
 ---
-## Ringkasan
-Skopje adalah situs yang terdaftar oleh Institut Arkeologi Jerman sebagai situs berpenduduk, di dalam 'Skopje (Wilayah)'. {cite:idai-gazetteer 2096277}
 
-## Dalam katalog Institut Arkeologi Jerman
-Katalog Institut Arkeologi Jerman mencatat situs ini dengan nomor 2096277 sebagai 'Skopje,' mengklasifikasikannya sebagai tempat berpenghuni, dan asal-usulnya dalam urutan ini adalah 'Skopje (Wilayah).' Nama-namanya meliputi 'Scupi,' 'Üsküp,' 'Skopje,' dan mengaitkannya dengan nomor 785842 di Geumims serta angka 481987 di Pleiades. {cite:idai-gazetteer 2096277}
+## Kesimpulan
+Skopje, ibu kota Makedonia Utara; tidak ditemukan referensi tentangnya dalam teks Arab yang diperiksa.
+
+## Lokasi dan latar
+Kota di Makedonia Utara ini terdaftar dengan koordinat lokal (41.9961, 21.4317) dari entri data terbuka dan direktori geografis arkeologi.
+
+## Dalam teks-teks
+Kota ini tidak disebutkan dalam teks yang diperiksa; rancangan ini dibahas dalam Nuzhat al-Mushtaq, Mu'jam al-Buldan, Muruj al-Dhahab, Futuh al-Buldan, dan Al-Rihlah karya Ibn Battuta tentang bentuk Escopia dan Uskoub, tetapi tidak ditemukan apa-apa. Negara-negara Balkan yang tercakup oleh sumber-sumber ini sebagian besar adalah Bulgaria, Kuyaba, dan Salawa.
+
+## Catatan untuk Penyidik
+- Paket rancangan tidak menghasilkan fakta; catatan tersebut bergantung pada entri data terbuka dan direktori geografis arkeologi.
+- Nama modern Skopje sesuai dengan Oskop yang bersejarah, tetapi tidak ada kesaksian tekstual dalam teks saat ini; prosa mengikuti catatan dengan pengungkapan kosong.

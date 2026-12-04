@@ -2,20 +2,23 @@
 id: place/riha
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/riha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/place/riha.md}
 ---
-## Ringkasan
-Riha adalah salah satu bagian terindah di Lembah Yordan, dengan Amta dan Beisan, serta Sungai Nil dengan hasil panen tertinggi di wilayah Lembah Yordan, menurut Al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 356}
 
-Di Danau Zagher, kapal-kapal kecil mengangkut biji-bijian dan berbagai kurma dari Zaghar dan Al-Dara ke Riha dan daerah lain di lembah. {cite:nuzhat-al-mushtaq-2002 p. 355}
+## Kesimpulan
+Riha adalah sebuah kota di antara bagian terindah Lembah Yordan, bersama dengan Amta dan Beisan. Hasil tertinggi di Lembah Yordan adalah Sungai Nil, dan penduduknya lebih dekat ke Al-Sawd; kota ini dua hari dari Zughr dan satu langkah dari Yerusalem. Yaqut menggambarkannya sebagai kota para perkasa di Lembah Yordan, Levant.
 
-Dari Riha ke Zughr selama dua hari, dan dari sana ke [[place/jerusalem|Yerusalem]], sebuah panggung. {cite:nuzhat-al-mushtaq-2002 p. 355}
+## Lokasi dan latar
+Aroma muncul dalam perjalanan Mississive di antara deskripsi tanah Lembah Yordan dan pertanian dataran. Yaqut menyebutkannya dalam Mu'jam al-Buldan: sebuah kota di Lembah Yordan di Levant, setara dengan satu hari bagi seorang ksatria dari Yerusalem, dan sekitarnya, seperti yang disebutkan Ibn Battuta, adalah lokasi Bukit Merah yang dihuni oleh orang Yahudi.
 
-Riha berjarak tiga mil dari Lembah Yordan, dan rute dari Yerusalem ke lembah itu adalah satu hari, melewati Briha sebelum lembah tersebut. {cite:nuzhat-al-mushtaq-2002 p. 361}
+## Dalam teks-teks
+Al-Idrisi berkata: "Dan dari angin kecil menjadi angin kecil, dua hari" {cite:nuzhat-al-mushtaq-2002 p. 355}, dan "Dan dari angin ke Yerusalem adalah sebuah panggung." {cite:nuzhat-al-mushtaq-2002 p. 355}, dan "dan Rija yang disebutkan adalah salah satu tempat terindah di Lembah Yordan, Amta dan Bisan, serta hasil panen tertinggi di tanah Lembah Nil, dan penduduknya gelap, bahkan lebih dekat ke kegelapan." {cite:nuzhat-al-mushtaq-2002 p. 356}.
+Yaqut berkata: "Itu adalah kota para perkasa di lembah tanah Yordan." {cite:mujam-al-buldan-sader-1995 vol. 1 p. 164}.
+Ibn Battuta berkata: "Dekat Yerusalem dan Ariha, sebuah tempat yang dikenal sebagai Bukit Merah dikelilingi oleh orang Yahudi." {cite:rihla-ibn-battuta-1958 p. 61}.
 
-Al-Idrisi menyebutkan bahwa kota-kota terbesar di wilayah Yordania adalah Tiberias, dan di antara pusatnya adalah Samaria, Nablus, Beisan, Riha, dan Zaghar. {cite:nuzhat-al-mushtaq-2002 p. 377}
-
-Yaqut al-Hamawi menggambarkan Yerikho sebagai kota para perkasa di Lembah Yordan, Levant, dan dulunya jauh dari Yerusalem. {cite:mujam-al-buldan-yaqut p. 214}
-
-Yaqut menyebutkan bahwa Danau Zagher, yang merupakan danau yang busuk, terletak di barat Yordania dekat Yerikho, dan menggambarkannya sebagai danau yang tidak menguntungkan maupun membiakkan hewan. {cite:mujam-al-buldan-yaqut p. 485}
+## Catatan untuk Penyidik
+- Sumber literasi: Nuzhat al-Mushtaq, edisi Kairo 2002, teks OCR; Mu'jam al-Buldan, edisi terbit 1995, dengan indeks halaman internal; dan perjalanan Ibn Battuta, edisi 1958, teks hasil scan.
+- Catatan museum menunjukkan Riha dengan koordinat Yerikho di Tepi Barat (31.856, 35.463); penetapan ini sesuai dengan deskripsi Yaqut tentang Riha sebagai berada di Lembah Yordan, dan namanya secara eksplisit dalam deskripsi Ibn Battuta.
+- Dalam teks survei, "Wurija," "Nilej," dan "The Red Dune" beserta ejaan survei dipertahankan seperti yang tercantum dalam kutipan.
