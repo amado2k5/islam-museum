@@ -26,6 +26,7 @@ relations:
   - { type: child_of, target: person/muhammad-al-shaykh-al-sadi, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: opposed, target: person/hasan-ibn-khayr-al-din, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: allied_with, target: person/philip-ii-spain, sources: [source/dawlat-uthmaniyya-salabi] }
+  - {type: ruler_of, target: place/tlemcen, note: 'From text: ملك وأحمد المنصور إلى تلمسان ', sources: [source/dawlat-uthmaniyya-salabi], confidence: low}
 sources: [source/dawlat-uthmaniyya-salabi, source/al-aalam]
 provenance:
   layer: own-research

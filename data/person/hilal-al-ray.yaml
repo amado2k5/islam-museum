@@ -22,6 +22,7 @@ periods: [period/abbasid-early]
 regions: [levant-iraq]
 relations:
   - { type: lived_in, target: place/basra, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/bastam, confidence: low, note: Associated with بسطام per the record's own summary text; relation type pending review., sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]}
 died: { edtf: "859", hijri: "0245", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam] }
 provenance:
   layer: own-research

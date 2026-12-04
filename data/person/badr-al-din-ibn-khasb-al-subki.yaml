@@ -19,6 +19,7 @@ regions: [egypt-nile]
 died: { edtf: "1410-11-03~", hijri: "0813-07-05", calendar: julian, precision: day, status: tradition, derived: true, note: "Ibn al-Imad lists him among the deaths of 813 AH, on the fifth of Rajab, past fifty (vol. 9 p. 154). The earlier card gave 812 AH from another edition of the book. The Julian date is derived.", sources: [source/shadharat-dhahab] }
 relations:
   - { type: related_to, target: person/baybars, confidence: low, note: "Ibn al-Imad: he was traced to al-Zahir Baybars on the women's side (vol. 9 p. 154); the earlier edge to place/daher was a misreading of al-Zahir.", sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/daher, confidence: low, note: Associated with الظاهر per the record's own summary text; relation type pending review., sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
   source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 9 p. 154"

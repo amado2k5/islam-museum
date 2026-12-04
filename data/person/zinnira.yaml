@@ -3,6 +3,7 @@ class: person
 label: { ar: "زنيرة", en: "Zinnira", es: "Zinnira", fr: "Zinnira", ur: "زنیرہ" }
 names:
   - { kind: full, lang: ar, value: "زنيرة" }
+  - {kind: full, lang: ar, value: زنيرة الرومية، مولاة}
 gender: female
 summary:
   ar: "أمة أسلمت بمكة فعذبها المشركون، فابتاعها أبو بكر وأعتقها."
@@ -21,13 +22,26 @@ story_roles:
 died: { edtf: "630~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba (Ibn Hajar)" }
 relations:
   - { type: participated_in, target: event/persecution-of-mustadafin, sources: [source/mubarakpuri-raheeq] }
-
-  - { type: lived_in, target: place/mecca, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/mubarakpuri-raheeq] }
+  - {type: lived_in, target: place/mecca, confidence: low, note: The only place named in the record; specific residence or role there is assumed from context but not separately documented., sources: [source/mubarakpuri-raheeq, source/ibn-sad-tabaqat-bewley]}
 provenance:
   layer: own-research
   source: "الرحيق المختوم ص88–108 نقلاً عن ابن هشام 1/289–321 ومختصر سيرة الرسول للنجدي ص93–118 ورحمة للعالمين 1/57–62 وصحيح البخاري 1/540 وصحيح مسلم"
   generated_by: "Claude Code"
   model: "claude-haiku-5-5"
   run: "raheeq-prose-batch-8b"
-sources: [source/mubarakpuri-raheeq, source/rasoolona-zinnira, source/islamweb-fatwa-51843-zinnira, source/islamweb-sabirat-sadiqat-zinnira]
+sources:
+- source/mubarakpuri-raheeq
+- source/rasoolona-zinnira
+- source/islamweb-fatwa-51843-zinnira
+- source/islamweb-sabirat-sadiqat-zinnira
+- source/ibn-sad-tabaqat-bewley
 status: { review: draft, completeness: 1, generated_by: "Claude Code (claude-haiku-5-5); al-Raheeq al-Makhtum pp. 90–100" }
+
+roles: []
+traditions:
+- sunni
+faith:
+- value: sunni
+  basis: tradition
+  sources:
+  - source/ibn-sad-tabaqat-bewley

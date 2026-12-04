@@ -21,6 +21,7 @@ regions: [egypt-nile]
 died: { edtf: "1696", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Hadiyyat al-Arifin / Ismail Pasha al-Baghdadi" }
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/encyclopaedia-of-islam-2] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/encyclopaedia-of-islam-2]}
 sources: [source/encyclopaedia-of-islam-2]
 provenance:
   layer: own-research

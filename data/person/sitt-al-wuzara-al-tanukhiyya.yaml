@@ -36,6 +36,7 @@ relations:
   - { type: born_in, target: place/damascus, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high, note: "al-Zirikli, al-A'lam, vol. 3 p. 78: Damascene by birth and death" }
   - { type: died_in, target: place/damascus, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high, note: "al-Zirikli, al-A'lam, vol. 3 p. 78: Damascene by birth and death" }
   - { type: traveled_to, target: place/misr, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high, note: "al-Zirikli, al-A'lam, vol. 3 p. 78: she transmitted hadith in Egypt in 705 AH" }
+  - {type: lived_in, target: place/aleppo, sources: [source/al-aalam]}
 sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q62128520

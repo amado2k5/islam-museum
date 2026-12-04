@@ -33,6 +33,7 @@ story_roles:
 faith:
   - { value: jewish, basis: documented, note: "Of Banu Nadir through his father; his mother was of the Arab tribe of Banu Nadir's allies.", sources: [source/watt-1956-medina] }
 relations:
+  - {type: lived_in, target: place/medina, note: 'His father was of Banu Nabhan of Tayma, his mother of Banu Nadir; he lived in a fortress near Medina.', sources: [source/ibn-ishaq-guillaume]}
   - { type: died_in, target: place/medina }
   - { type: member_of, target: group/banu-nadir }
   - { type: opposed, target: group/early-muslims, start: { edtf: "0624" }, end: { edtf: "0624" }, sources: [source/ibn-ishaq-guillaume] }

@@ -30,6 +30,11 @@ relations:
   - { type: member_of, target: group/banu-aslam }
   - { type: participated_in, target: event/battle-of-hunayn, role: scout, sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa] }
+  - {type: traveled_to, target: place/awtas, start: {edtf: '0630', calendar: julian, precision: year}, end: {edtf: '0630', calendar: julian, precision: year}, note: Sent by the Prophet as a scout into the Hawazin camp at Awtas before Hunayn., sources: [source/ibn-hisham-saqqa]}
+  - {type: lived_in, target: place/medina, confidence: medium, note: Banu Aslam were settled around Medina; he is reported with the Prophet's Medinan forces., sources: [source/ibn-hisham-saqqa]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 83–84", generated_by: "Devin (SWE-2 Flash High)", model: "SWE-2 Flash High", run: "prose-fill-persons-batch51" }
 sources: [source/ibn-hisham-saqqa, source/ibn-hajar-isaba, source/shadharat-dhahab]
-status: { review: published, completeness: 3 }
+status:
+  review: published
+  completeness: 3
+  generated_by: Devin; mined from Ibn Hisham juz' 4 pp. 83–84; Devin person-place enrichment

@@ -38,6 +38,7 @@ relations:
   - { type: student_of, target: person/al-jawaliqi-abu-mansur-mawhub-ibn-ahmad, note: "{cite:wafayat-ayan vol. 2 p. 340}", sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/damascus, sources: [source/shadharat-dhahab] }
   - { type: student_of, target: person/sibt-al-khiyat, sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/mosul, note: 'From text: khatib of Mosul', sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
   source: "شذرات الذهب لابن العماد — الجزء الخامس، ممسوح مكتبة الحصاد (AAlexandrina-001518)، قراءة آبل فيجن"

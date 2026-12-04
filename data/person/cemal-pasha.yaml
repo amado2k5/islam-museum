@@ -43,6 +43,7 @@ relations:
   - { type: died_in, target: place/tiflis, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-cemal-pasha] }
   - { type: buried_in, target: place/erzurum, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-cemal-pasha] }
   - { type: ruler_of, target: place/baghdad, sources: [source/wikipedia-cemal-pasha-en, source/wikipedia-cemal-pasha-tr] }
+  - {type: died_in, target: place/tbilisi, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-cemal-pasha]}
 faith:
   - value: unknown
     basis: unknown

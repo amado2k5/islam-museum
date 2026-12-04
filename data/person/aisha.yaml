@@ -41,6 +41,9 @@ relations:
   - { type: participated_in, target: event/battle-of-uhud, role: brought-water-to-the-fighters, sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: mentioned_in, target: passage/quran-24-11, note: "The tafsir tradition associates the 'slander' verses with her vindication.", sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: member_of, target: group/sahaba, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/ibn-sad-tabaqat-bewley] }
+  - {type: lived_in, target: place/medina, start: {edtf: "0623~", calendar: julian, precision: year}, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: traveled_to, target: place/basra, start: {edtf: "0656-11", calendar: julian, precision: month}, end: {edtf: "0656-12", calendar: julian, precision: month}, note: Went out to Basra with Talha and al-Zubayr; the army was defeated at the Battle of the Camel and she was sent back to Medina with honor., sources: [source/madelung-1997]}
+  - {type: buried_in, target: place/medina, note: 'Buried in the Baqi cemetery of Medina at night, as she had asked.', sources: [source/ibn-sad-tabaqat-bewley]}
 issue: { ar: "كيف تُنظر مكانة عائشة ودورها في التقاليد المختلفة؟", en: "How are Aisha's standing and role viewed in the different traditions?" }
 perspectives:
   - tradition: sunni
@@ -66,7 +69,26 @@ provenance:
 external_ids:
   wikidata: Q4730963
   viaf: "21073782"
-sources: [source/ibn-sad-tabaqat-bewley, source/watt-1956-medina, source/mubarakpuri-raheeq, source/nisa-hawl-alrasul, source/ibn-hisham-saqqa, source/sahih-al-bukhari, source/sahih-muslim, source/nisaa-annabi-aisha-qadi, source/encyclopaedia-of-islam-2, source/assabile-omar-abdelkafy, source/assabile-yusuf-al-qaradawi, source/assabile-muhammad-metwally-al-shaarawy, source/assabile-abd-al-rahman-mansour, source/assabile-ahmed-abdussalam, source/fadail-sahaba-ahmad-wasi-allah-1999, source/assabile-tareq-al-suwaidan, source/wikidata, source/tdv-aise]
+sources:
+- source/ibn-sad-tabaqat-bewley
+- source/watt-1956-medina
+- source/mubarakpuri-raheeq
+- source/nisa-hawl-alrasul
+- source/ibn-hisham-saqqa
+- source/sahih-al-bukhari
+- source/sahih-muslim
+- source/nisaa-annabi-aisha-qadi
+- source/encyclopaedia-of-islam-2
+- source/assabile-omar-abdelkafy
+- source/assabile-yusuf-al-qaradawi
+- source/assabile-muhammad-metwally-al-shaarawy
+- source/assabile-abd-al-rahman-mansour
+- source/assabile-ahmed-abdussalam
+- source/fadail-sahaba-ahmad-wasi-allah-1999
+- source/assabile-tareq-al-suwaidan
+- source/wikidata
+- source/tdv-aise
+- source/madelung-1997
 education:
   did_you_know:
     ar: "رُوي عن عائشة أكثر من ألفي حديث، وكان الصحابة إذا أشكل عليهم الأمر سألوها عن دقائق الدين."
@@ -77,7 +99,10 @@ education:
   flagged_for_kids: true
   provenance: { generated_by: "Devin", model: "gemini-2.5-pro", run: "education-E2-batch4", note: "Leveled texts drafted from the record's own summary and prose; draft, pending the founder's review and scholar review of the child levels." }
 importance: 1
-status: { review: published, completeness: 2, generated_by: "Devin; 2026-10-11" }
+status:
+  review: published
+  completeness: 2
+  generated_by: Devin person-place enrichment; 2026-10-11
 occupations:
   - job: job/mufti
     kind: episodic

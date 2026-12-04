@@ -13,6 +13,9 @@ names:
 - kind: kunya
   lang: ar
   value: أبو خالد
+- kind: full
+  lang: ar
+  value: حكيم بن حزام بن خويلد الأسدي القرشي
 gender: male
 roles:
 - companion
@@ -45,10 +48,44 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
-born: { edtf: "560~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (born ~58 BH)" }
-died: { edtf: "0674~", hijri: "0054", calendar: julian, precision: year, status: debated, derived: true, note: "Reports give 50, 54, 58 or 60 AH; al-Bukhari gives 60 (al-Isaba p. 337); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+- value: sunni
+  basis: tradition
+  start:
+    edtf: "0630-01"
+  note: Converted at the Conquest of Mecca.
+  sources:
+  - source/sahih-al-bukhari
+- value: arabian-polytheism
+  basis: tradition
+  end:
+    edtf: "0630-01"
+born:
+  edtf: "560~"
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: Siyar A''lam al-Nubala (born ~58 BH)'
+  status: tradition
+  sources:
+  - source/tabaqat-ibn-sad
+died:
+  edtf: "0674~"
+  hijri: '0054'
+  calendar: julian
+  precision: year
+  status: debated
+  derived: true
+  note: Reports give 50, 54, 58 or 60 AH; al-Bukhari gives 60 (al-Isaba p. 337); CE year converted from the Hijri
+  sources:
+  - source/ibn-hajar-isaba
+  - source/tabaqat-ibn-sad
 relations:
-- { type: lived_in, target: place/badr, confidence: low, note: "Associated with Badr per the record's own summary text; relation type pending review.", sources: [source/wikidata] }
+- type: lived_in
+  target: place/badr
+  confidence: low
+  note: Associated with Badr per the record's own summary text; relation type pending review.
+  sources:
+  - source/wikidata
 - type: member_of
   target: group/quraysh
   sources:
@@ -65,6 +102,41 @@ relations:
   target: event/battle-of-hunayn
   sources:
   - source/ibn-hajar-isaba
+- type: born_in
+  target: place/mecca
+  note: Tradition reports he was born inside the Kaaba.
+  sources:
+  - source/tabaqat-ibn-sad
+- type: lived_in
+  target: place/mecca
+  end:
+    edtf: '0630'
+    status: tradition
+  note: A Meccan of Banu Asad ibn Abd al-Uzza until the Conquest.
+  sources:
+  - source/tabaqat-ibn-sad
+- type: lived_in
+  target: place/medina
+  start:
+    edtf: "0630~"
+    status: tradition
+  end:
+    edtf: "0674~"
+    status: tradition
+  note: Settled in Medina after the Conquest and narrated hadith there.
+  sources:
+  - source/tabaqat-ibn-sad
+  - source/sahih-al-bukhari
+- type: died_in
+  target: place/medina
+  sources:
+  - source/tabaqat-ibn-sad
+- type: converted_under
+  target: person/muhammad
+  start:
+    edtf: "0630-01"
+  sources:
+  - source/tabaqat-ibn-sad
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 1977، ص 337 ⁦(تراجم الرجال)⁩
@@ -76,6 +148,9 @@ sources:
 - source/futuh-misr-amir-1999
 - source/ibn-hajar-isaba
 - source/islamenc
+- source/tabaqat-ibn-sad
+- source/sahih-al-bukhari
+- source/mubarakpuri-raheeq
 status:
   review: published
   completeness: 2

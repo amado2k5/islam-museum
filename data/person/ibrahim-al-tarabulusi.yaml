@@ -42,6 +42,7 @@ born: { edtf: "1449", hijri: "0853", calendar: julian, precision: year, status: 
 died: { edtf: "1516", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam" }
 relations:
   - { type: born_in, target: place/tripoli-al-sham, confidence: medium, note: "Born at Tripoli of the Levant ⁦(طرابلس الشام)⁩ per al-Zirikli, al-A'lam vol. 1 p. 76; the earlier link to Tripoli in Greece was a mismatch.", sources: [source/al-aalam] }
+  - {type: lived_in, target: place/tripoli-greece, confidence: low, note: Associated with طرابلس per the record's own summary text; relation type pending review., sources: [source/wikidata]}
 provenance:
   layer: own-research
   source: الموسوعة الفقهية الكويتية، نسخة نور بوك، ملحق تراجم الفقهاء، ص 7508 من المسح

@@ -51,6 +51,7 @@ relations:
   - { type: died_in, target: place/tiflis, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-mirza-fatali-akhundov] }
   - { type: buried_in, target: place/pantheon-of-azeri-figures, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-mirza-fatali-akhundov] }
   - {confidence: low, note: Associated with الروسية per the record's own summary text; relation type pending review., sources: [source/encyclopaedia-of-islam-2], target: place/russia, type: lived_in}
+  - {type: died_in, target: place/tbilisi, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-mirza-fatali-akhundov]}
 faith:
   - value: atheist-or-sceptic
     basis: documented

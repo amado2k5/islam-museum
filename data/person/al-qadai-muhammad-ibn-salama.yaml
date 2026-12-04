@@ -27,3 +27,4 @@ status:
 relations:
   - { type: died_in, target: place/misr, note: "Died in Egypt on the night of Thursday 16 Dhu al-Qa'da 454 AH (Wafayat al-A'yan vol. 4 p. 212)", sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/misr, note: "Held the judgeship in Egypt as a deputy on behalf of the Egyptians (Wafayat al-A'yan vol. 4 p. 212)", sources: [source/wafayat-ayan] }
+  - {type: ruler_of, target: place/misr, note: 'From text: ruler of Egypt', sources: [source/wafayat-ayan, source/shadharat-dhahab]}

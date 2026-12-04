@@ -1,0 +1,27 @@
+id: person/al-mujadhdhar-ibn-ziyad
+class: person
+label: { en: "al-Mujadhdhar ibn Ziyad al-Balawi", ar: "المجذر بن زياد البلوي" }
+names:
+  - { kind: full, lang: ar, value: "المجذر بن زياد البلوي" }
+gender: male
+died: { edtf: "0625-03", hijri: "0003-10", calendar: julian, precision: month, status: tradition, note: "Killed at Uhud in Shawwal 3 AH.", sources: [source/ibn-hisham-saqqa] }
+roles: [companion]
+traditions: [sunni]
+summary:
+  en: "A companion of the Bali confederates of the Ansar, counted among the Muslim martyrs of Uhud."
+  ar: "صحابي من بالي حلفاء الأنصار، يُعد من شهداء أُحد."
+wings: [people]
+themes: [battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: martyr, status: tradition, note: "Killed at Uhud.", sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: sunni, basis: tradition, note: "Companion; recorded under the museum's Sunni frame (docs/scope.md)." }
+relations:
+  - { type: lived_in, target: place/medina, confidence: medium, note: "Of Bali, confederates of the Ansar settled at Medina.", sources: [source/ibn-hisham-saqqa] }
+  - { type: died_in, target: place/uhud, sources: [source/ibn-hisham-saqqa] }
+  - { type: member_of, target: group/ansar, confidence: medium, note: "Bali were confederates (hulafa') of the Ansar rather than by blood." }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/ibn-hisham-saqqa, source/ibn-sad-tabaqat-bewley]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

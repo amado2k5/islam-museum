@@ -1,0 +1,28 @@
+id: person/tuayma-ibn-adi
+class: person
+label: { en: "Tu'ayma ibn Adi", ar: "طعيمة بن عدي" }
+names:
+  - { kind: full, lang: ar, value: "طعيمة بن عدي بن نوفل القرشي النوفلي" }
+gender: male
+died: { edtf: "0624-03-13", hijri: "0002-09-17", calendar: julian, precision: day, status: tradition, note: "يُذكر في قتلى قريش يوم بدر.", sources: [source/ibn-hisham-saqqa] }
+roles: []
+traditions: []
+summary:
+  en: "A Qurashi of Banu Nawfal whom the sira lists among the Meccan dead of Badr; before Islam his clan's allies had sheltered the Prophet's persecuted friend."
+  ar: "قرشي من بني نوفل يعدّه ابن هشام في قتلى قريش يوم بدر."
+wings: [people]
+themes: [battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: military-opponent, toward: group/early-muslims, start: { edtf: "0624" }, end: { edtf: "0624" }, status: tradition, sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, sources: [source/ibn-hisham-saqqa] }
+relations:
+  - { type: lived_in, target: place/mecca, sources: [source/ibn-hisham-saqqa] }
+  - { type: died_in, target: place/badr, start: { edtf: "0624-03-13" }, confidence: medium, note: "في عداد قتلى قريش يوم بدر.", sources: [source/ibn-hisham-saqqa] }
+  - { type: member_of, target: group/quraysh }
+  - { type: participated_in, target: event/battle-of-badr, role: meccan-side, sources: [source/ibn-hisham-saqqa] }
+sources: [source/ibn-hisham-saqqa]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }

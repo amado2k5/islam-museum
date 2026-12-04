@@ -25,6 +25,7 @@ died: { edtf: "902", hijri: "0289", calendar: gregorian, precision: year, derive
 relations:
   - { type: ruler_of, target: place/damascus, note: "al-Safadi, al-Wafi, vol. 10 p. 58: he governed the emirate of Damascus for his master.", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000], confidence: medium }
   - { type: ruler_of, target: place/isfahan, note: "al-Safadi, al-Wafi, vol. 10 p. 58: he governed the emirate of Isbahan for his master.", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000], confidence: medium }
+  - {type: lived_in, target: place/badr, confidence: low, note: Associated with Badr per the record's own summary text; relation type pending review., sources: [source/kamil-ibn-al-athir]}
 sources: [source/kamil-ibn-al-athir, source/wafi-bi-l-wafayat-safadi-dar-ihya-2000]
 external_ids:
   wikidata: Q16206887

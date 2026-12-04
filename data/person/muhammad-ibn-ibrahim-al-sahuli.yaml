@@ -25,6 +25,9 @@ died: { edtf: "1697", hijri: "1109", calendar: gregorian, precision: year, statu
 relations:
   - { type: born_in, target: place/sanaa, sources: [source/al-aalam] }
   - { type: died_in, target: place/radaa, sources: [source/al-aalam] }
+  - {type: born_in, target: place/tarim, sources: [source/wikidata], confidence: medium, note: Wikidata P19 place of birth (Wikidata Q1014010)}
+  - {type: died_in, target: place/mecca, sources: [source/wikidata], confidence: medium, note: Wikidata P20 place of death (Wikidata Q5806)}
+  - {type: buried_in, target: place/jannat-al-mualla, sources: [source/wikidata], confidence: medium, note: Wikidata P119 place of burial (Wikidata Q42004)}
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, vol. 5 p. 304 (entry read in the OpenITI/Shamela text)"

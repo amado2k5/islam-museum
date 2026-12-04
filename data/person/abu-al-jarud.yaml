@@ -14,4 +14,4 @@ sources: [source/fihrist-ibn-al-nadim, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "767~", hijri: "0150~", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 3 p. 55: died after 150 AH, which he equates with after 767 CE; the year is a lower bound, not a recorded date. {cite:al-aalam vol. 3 p. 55}", sources: [source/al-aalam] }
 relations:
-  - { type: lived_in, target: place/kufa, note: "al-Zirikli, al-A'lam vol. 3 p. 55: head of the Jarudiyya among the Zaydis, from the people of Kufa. {cite:al-aalam vol. 3 p. 55}", sources: [source/al-aalam], confidence: medium }
+  - {type: lived_in, target: place/kufa, note: 'al-Zirikli, al-A''lam vol. 3 p. 55: head of the Jarudiyya among the Zaydis, from the people of Kufa. {cite:al-aalam vol. 3 p. 55}', sources: [source/al-aalam, source/fihrist-ibn-al-nadim], confidence: medium}

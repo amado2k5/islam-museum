@@ -47,6 +47,7 @@ relations:
   - { type: lived_in, target: place/united-states, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-hisham-kabbani] }
   - { type: born_in, target: place/bayrut, sources: [source/wikipedia-hisham-kabbani-en, source/wikidata-hisham-kabbani] }
   - { type: student_of, target: person/nazim-al-haqqani, sources: [source/wikipedia-hisham-kabbani-ar, source/wikipedia-hisham-kabbani-en] }
+  - {type: born_in, target: place/beirut, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-hisham-kabbani]}
 external_ids: { wikidata: "Q2744388" }
 sources: [source/wikipedia-hisham-kabbani-en, source/wikipedia-hisham-kabbani-ar, source/wikipedia-hisham-kabbani-ur, source/wikidata-hisham-kabbani]
 provenance:

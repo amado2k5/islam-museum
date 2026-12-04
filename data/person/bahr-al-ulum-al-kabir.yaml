@@ -22,6 +22,7 @@ periods: [period/modern-era]
 born: { edtf: "1731", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Bahr al-Ulum Lakhnawi)" }
 relations:
   - { type: died_in, target: place/chennai, note: "al-Zirikli, al-A'lam vol. 7 p. 71: he died at Madras.", sources: [source/al-aalam], confidence: medium }
+  - {type: lived_in, target: place/iraq, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/al-aalam]}
 sources: [source/al-aalam]
 names:
   - { kind: kunya, lang: ar, value: "أبو العياش" }

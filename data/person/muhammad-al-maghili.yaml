@@ -34,4 +34,4 @@ status:
   completeness: 3
 died: { edtf: "1505", calendar: gregorian, precision: year, derived: true, note: "Card date kept (date-enrichment pass; source: EI2). al-Zirikli, al-A'lam, vol. 6 p. 216, prints 909 AH = 1503 CE, two years earlier; see the GEMINI line in the packet manifest.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
 relations:
-  - { type: lived_in, target: place/tlemcen, confidence: medium, note: "al-Zirikli, al-A'lam, vol. 6 p. 216: of the people of Tlemcen; the nisba al-Tilimsani.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: lived_in, target: place/tlemcen, confidence: medium, note: 'al-Zirikli, al-A''lam, vol. 6 p. 216: of the people of Tlemcen; the nisba al-Tilimsani.', sources: [source/alam-zirikli-dar-al-ilm-2002, source/al-aalam]}

@@ -35,7 +35,7 @@ occupations:
     note: "merge-map link from role 'muhaddith', Job Browser linking wave"
     sources: [source/al-aalam, source/wikidata, source/tarikh-dimashq-ibn-asakir-fikr-1995]
 relations:
-  - { type: lived_in, target: place/cordoba, confidence: medium, note: "Ibn Asakir, vol. 56 p. 179: al-Andalusi al-Qurtubi, who heard in his own land before travelling east; the nisba is the basis, no residence is described", sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995] }
+  - {type: lived_in, target: place/cordoba, confidence: medium, note: 'Ibn Asakir, vol. 56 p. 179: al-Andalusi al-Qurtubi, who heard in his own land before travelling east; the nisba is the basis, no residence is described', sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995, source/al-aalam]}
   - { type: traveled_to, target: place/damascus, confidence: high, note: "Ibn Asakir, vol. 56 p. 179: he heard in Damascus from Muhammad ibn al-Mubarak al-Suri, Hisham ibn Ammar, Duhaym and others", sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995] }
   - { type: traveled_to, target: place/ifriqiya, confidence: high, note: "Ibn Asakir, vol. 56 p. 181: he heard in Ifriqiya from Sahnun ibn Sa'id al-Tanukhi", sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995] }
   - { type: traveled_to, target: place/iraq, confidence: medium, note: "Ibn Asakir, vol. 56 p. 181: al-Walid ibn Abi Bakr says he heard in Iraq from Yusuf ibn Adi and Ibn Abi Shayba; the Baghdadis are also named among his teachers (p. 182)", sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995] }

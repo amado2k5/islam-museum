@@ -19,6 +19,7 @@ story_roles:
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Harun, brother of Musa, among Bani Israel of Egypt per the shared narrative; precise locality pending review.", sources: [source/sahih-al-bukhari] }
   - { type: sibling_of, target: person/musa, sources: [source/sahih-al-bukhari] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: 'Harun, brother of Musa, among Bani Israel of Egypt per the shared narrative; precise locality pending review.', sources: [source/sahih-al-bukhari]}
 provenance:
   layer: "own-research"
   source: "صحيح البخاري ⁦(طبعة دار ابن كثير، ترقيم فخر الدين)⁩، تصوير Apple Vision OCR"

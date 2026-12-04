@@ -26,6 +26,7 @@ relations:
   - { type: born_in, target: place/shatiba, sources: [source/al-aalam] }
   - { type: died_in, target: place/alexandria, sources: [source/al-aalam] }
   - { type: traveled_to, target: place/hijaz, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/shatiba, confidence: low, note: Association inferred from the nisba 'الشاطبي'; specific birthplace or residence is not individually documented., sources: [source/al-aalam]}
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, vol. 6 p. 150 (entry read in the OpenITI/Shamela text)"

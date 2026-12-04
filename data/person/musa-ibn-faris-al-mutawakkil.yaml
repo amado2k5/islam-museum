@@ -35,3 +35,4 @@ status:
   completeness: 3
 relations:
   - { type: lived_in, target: place/fez, confidence: medium, note: "Entry: he went on to Fez, met no resistance and settled there (al-A'lam vol. 7 p. 326); replaces the card's Fars edge, which does not match.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: lived_in, target: place/fars, confidence: low, note: The only place named in the record; specific residence or role there is assumed from context but not separately documented., sources: [source/al-aalam]}

@@ -24,6 +24,7 @@ died: { edtf: "1350", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with Egypt per the record's own summary text; relation type pending review.", sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: related_to, target: person/urkhan-ibn-uthman, role: "عهد إليه إدارة أول مدرسة عثمانية", sources: [source/dawlat-uthmaniyya-salabi] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Associated with Egypt per the record's own summary text; relation type pending review., sources: [source/dawlat-uthmaniyya-salabi]}
 sources: [source/dawlat-uthmaniyya-salabi]
 provenance:
   layer: own-research

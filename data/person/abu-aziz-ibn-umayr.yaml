@@ -1,0 +1,26 @@
+id: person/abu-aziz-ibn-umayr
+class: person
+label: { en: "Abu Aziz ibn Umayr", ar: "أبو عزيز بن عمير" }
+names:
+  - { kind: full, lang: ar, value: "أبو عزيز بن عمير بن هاشم بن عبد مناف بن عبد الدار" }
+gender: male
+roles: [companion]
+traditions: [sunni]
+summary:
+  en: "Brother of Mus'ab ibn Umayr, captured fighting on the Meccan side at Badr; the Prophet's instruction that the captives be treated kindly is remembered through his account of the Ansar feeding him bread while they ate dates."
+  ar: "أخو مصعب بن عمير، أُسر يوم بدر مع المشركين؛ ويروي أن الأنصار كانوا يخصونه بالخبز ويأكلون التمر امتثالًا لتوصية النبي بالأسارى."
+wings: [people]
+themes: [battles, converts-and-leavers]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: companion, status: tradition, note: "Captured at Badr, later a Muslim.", sources: [source/ibn-sad-tabaqat-bewley] }
+faith:
+  - { value: sunni, basis: tradition, note: "Converted after Badr; recorded under the museum's Sunni frame (docs/scope.md)." }
+relations:
+  - { type: born_in, target: place/mecca, confidence: medium, note: "Of Banu Abd al-Dar of Quraysh in Mecca.", sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: lived_in, target: place/medina, confidence: medium, note: "Ransomed and later settled with the Muslims.", sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: member_of, target: group/quraysh }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/ibn-sad-tabaqat-bewley, source/ibn-hisham-sira]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

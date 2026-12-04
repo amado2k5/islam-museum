@@ -25,6 +25,8 @@ faith:
 died: { edtf: "625~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Sa'd (boycott of Hashim)" }
 relations:
   - { type: born_in, target: place/mecca }
+  - {type: lived_in, target: place/mecca, note: A Qurashi of Mecca; he smuggled food to the besieged Banu Hashim from the city during the boycott., sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira]}
+  - {type: died_in, target: place/medina, confidence: low, note: He is reported among the Emigrants; Medina is the presumed place of death but the record is thin., sources: [source/mubarakpuri-raheeq]}
   - { type: member_of, target: group/quraysh }
   - { type: participated_in, target: event/boycott-of-banu-hashim, role: "الساعي في نقض الصحيفة ومهدي الميرة سراً", sources: [source/mubarakpuri-raheeq] }
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira]

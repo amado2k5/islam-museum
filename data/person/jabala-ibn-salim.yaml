@@ -14,6 +14,7 @@ born: { edtf: "720~", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "750~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Fihrist / Ibn al-Nadim" }
 relations:
   - { type: lived_in, target: place/jabala, confidence: low, note: "Associated with جبلة per the record's own summary text; relation type pending review.", sources: [source/fihrist-ibn-al-nadim] }
+  - {type: lived_in, target: place/gabala, confidence: low, note: Associated with جبلة per the record's own summary text; relation type pending review., sources: [source/fihrist-ibn-al-nadim]}
 sources: [source/fihrist-ibn-al-nadim]
 status:
   review: published

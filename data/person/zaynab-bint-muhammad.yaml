@@ -16,6 +16,9 @@ names:
 - kind: full
   lang: ar
   value: زينب بنت محمد بن عبد الله بن عبد المطلب القرشية الهاشمية
+- kind: full
+  lang: ar
+  value: زينب بنت محمد بن عبد الله
 gender: female
 died:
   edtf: "0629~"
@@ -27,6 +30,7 @@ died:
   sources:
   - source/ibn-hajar-isaba
   - source/nisa-hawl-alrasul
+  - source/ibn-sad-tabaqat-bewley
 roles:
 - companion
 traditions:
@@ -56,23 +60,37 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكرت في كتب الصحابة؛ تُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
+- value: sunni
+  basis: tradition
+  note: ابنة النبي؛ يسجَّل في الإطار السني للمتحف (docs/scope.md).
 relations:
-
-- { type: lived_in, target: place/medina, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/ibn-hajar-isaba, source/nisa-hawl-alrasul, source/mubarakpuri-raheeq, source/ibn-hisham-sira] }
+- type: lived_in
+  target: place/medina
+  confidence: low
+  note: The only place named in the record; specific residence or role there is assumed from context but not separately documented.
+  sources:
+  - source/ibn-hajar-isaba
+  - source/nisa-hawl-alrasul
+  - source/mubarakpuri-raheeq
+  - source/ibn-hisham-sira
+  - source/ibn-sad-tabaqat-bewley
 - type: child_of
   target: person/muhammad
   sources:
   - source/ibn-hajar-isaba
+  - source/ibn-sad-tabaqat-bewley
 - type: child_of
   target: person/khadija
   sources:
   - source/ibn-hajar-isaba
+  - source/ibn-sad-tabaqat-bewley
 - type: spouse_of
   target: person/abu-al-as-ibn-al-rabi
   note: تزوجها أبو العاص بن الربيع قبل الوحي؛ فدتْه يوم بدر بقلادة أدخلتها بها أمها خديجة عليه، وقدّم لها أخوه كنانة بن الربيع بعيراً يوم خروجها مهاجرة ⁦(نساء حول الرسول ص444-446)⁩.
   sources:
   - source/ibn-hajar-isaba
   - source/nisa-hawl-alrasul
+  - source/ibn-sad-tabaqat-bewley
 - type: sibling_of
   target: person/fatima
   sources:
@@ -81,6 +99,28 @@ relations:
   target: event/battle-of-badr
   sources:
   - source/ibn-hajar-isaba
+- type: born_in
+  target: place/mecca
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: lived_in
+  target: place/mecca
+  end:
+    edtf: "0628~"
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: died_in
+  target: place/medina
+  end:
+    edtf: '0630'
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: buried_in
+  target: place/al-baqi
+  confidence: medium
+  note: يُروى دفنها بالبقيع.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 11302، ص 1887 ⁦(تراجم النساء)⁩
@@ -98,11 +138,23 @@ sources:
 - source/fiqh-al-sira-al-ghazali
 - source/assabile-tareq-al-suwaidan
 - source/oxford-dictionary-of-islam
+- source/ibn-sad-tabaqat-bewley
+- source/ibn-hisham-saqqa
 importance: 2
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment
 tags:
 - bayt-browser
 - bayt-ahl
 - bunuwwa-browser
+
+born:
+  edtf: "0598~"
+  calendar: julian
+  precision: year
+  status: tradition
+  note: أكبر بنات النبي على المشهور.
+  sources:
+  - source/ibn-sad-tabaqat-bewley

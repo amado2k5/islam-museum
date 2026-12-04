@@ -38,6 +38,8 @@ occupations:
 relations:
   - { type: born_in, target: place/ahmadnagar, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/ahmadnagar, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - {type: born_in, target: place/ahilyanagar, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
+  - {type: died_in, target: place/ahilyanagar, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 sources: [source/tarikh-islam-hasan-ibrahim, source/wikidata]
 external_ids:
   wikidata: Q468192

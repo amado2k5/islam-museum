@@ -24,6 +24,7 @@ died: { edtf: "1616", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: born_in, target: place/afyon, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/istanbul, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - {type: born_in, target: place/afyonkarahisar, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q136198313

@@ -10,6 +10,9 @@ names:
 - kind: full
   lang: ar
   value: جابر بن عبد الله بن رئاب بن النعمان بن سنان بن عبيد بن عدي بن غنم بن كعب بن سلمة الأنصاري السلمي
+- kind: full
+  lang: ar
+  value: جابر بن عبد الله بن رئاب الأنصاري الخزرجي
 gender: male
 roles:
 - companion
@@ -41,10 +44,18 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
+- value: sunni
+  basis: tradition
+  note: Companion; recorded under the museum's Sunni frame (docs/scope.md).
 born: { edtf: "620~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba fi Tamyiz al-Sahaba / Ibn Hajar" }
 died: { edtf: "640~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba fi Tamyiz al-Sahaba / Ibn Hajar" }
 relations:
-- { type: lived_in, target: place/al-aqaba, confidence: low, note: "Associated with العقبة per the record's own summary text; relation type pending review.", sources: [source/wikidata] }
+- type: lived_in
+  target: place/al-aqaba
+  confidence: low
+  note: Associated with العقبة per the record's own summary text; relation type pending review.
+  sources:
+  - source/wikidata
 - type: member_of
   target: group/banu-salima
   sources:
@@ -53,6 +64,29 @@ relations:
   target: event/pledges-of-aqaba
   sources:
   - source/ibn-hajar-isaba
+  - source/ibn-hisham-saqqa
+- type: born_in
+  target: place/medina
+  note: An Ansari of Yathrib.
+  sources:
+  - source/tabaqat-ibn-sad
+- type: lived_in
+  target: place/medina
+  sources:
+  - source/ibn-hisham-saqqa
+- type: traveled_to
+  target: place/mecca
+  note: Met the Prophet at al-Aqaba near Mecca in the first pledge (about 621 CE).
+  sources:
+  - source/ibn-hisham-saqqa
+- type: member_of
+  target: group/khazraj
+- type: member_of
+  target: group/ansar
+- type: participated_in
+  target: event/battle-of-badr
+  sources:
+  - source/ibn-hisham-saqqa
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 1031، ص 195
@@ -61,6 +95,9 @@ provenance:
   run: prose-fill-persons-batch46
 sources:
 - source/ibn-hajar-isaba
+- source/ibn-hisham-saqqa
+- source/tabaqat-ibn-sad
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment

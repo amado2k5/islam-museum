@@ -25,5 +25,81 @@ provenance:
   source: "umam-browser lane — non-Muslim nations and peoples of the sources"
   generated_by: "Devin (SWE-2 Medium); umam-browser lane"
   run: umam-browser-1
-sources: [source/ibn-hisham-sira, source/al-waqidi-maghazi, source/mubarakpuri-raheeq]
+sources:
+- source/ibn-hisham-sira
+- source/al-waqidi-maghazi
+- source/mubarakpuri-raheeq
+- source/ibn-hisham-saqqa
+- source/watt-1956-medina
+- source/ibn-ishaq-guillaume
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium); umam-browser lane" }
+
+names:
+- kind: full
+  lang: ar
+  value: حيي بن أخطب بن سعية النظيري
+died:
+  edtf: "0627-04~"
+  hijri: "0005-11~"
+  calendar: julian
+  precision: month
+  status: historical
+  note: Executed with the men of Banu Qurayza after their surrender, about Dhu al-Qa'da 5 AH.
+  sources:
+  - source/ibn-hisham-saqqa
+  - source/watt-1956-medina
+story_roles:
+- role: opponent
+  start:
+    edtf: "0625~"
+  end:
+    edtf: '0627'
+    status: tradition
+  note: Organized opposition to the Prophet after the exile of Banu Nadir.
+  sources:
+  - source/ibn-hisham-saqqa
+  - source/watt-1956-medina
+- role: victim
+  start:
+    edtf: '0627'
+  status: tradition
+  note: Executed with the captives of Banu Qurayza.
+  sources:
+  - source/ibn-hisham-saqqa
+faith:
+- value: jewish
+  basis: documented
+  note: A chief of the Jewish tribe Banu Nadir.
+  sources:
+  - source/ibn-hisham-saqqa
+relations:
+- type: lived_in
+  target: place/medina
+  end:
+    edtf: '0625'
+    status: tradition
+  note: Of Banu Nadir in their strongholds at Yathrib until the exile of 4 AH.
+  sources:
+  - source/ibn-hisham-saqqa
+- type: lived_in
+  target: place/khaybar
+  start:
+    edtf: '0625'
+  end:
+    edtf: '0627'
+    status: tradition
+  note: Settled at Khaybar with the exiles of Banu Nadir.
+  sources:
+  - source/ibn-hisham-saqqa
+  - source/watt-1956-medina
+- type: traveled_to
+  target: place/mecca
+  note: Journeyed to Mecca to incite Quraysh against the Prophet before al-Khandaq.
+  sources:
+  - source/ibn-hisham-saqqa
+- type: died_in
+  target: place/medina
+  sources:
+  - source/ibn-hisham-saqqa
+- type: member_of
+  target: group/banu-nadir

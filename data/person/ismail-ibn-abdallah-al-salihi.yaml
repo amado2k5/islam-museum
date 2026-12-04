@@ -21,6 +21,7 @@ summary:
 died: { edtf: "1496-06-11~", hijri: "0901-09-29", calendar: julian, precision: day, status: tradition, derived: true, note: "توفي تاسع عشري رمضان 901 ⁦(أي 29 رمضان)⁩ {cite:shadharat-dhahab vol. 10 p. 6}", sources: [source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/damascus, confidence: low, note: "The entry names the New Mosque and the mosque of al-Afram in al-Salihiyya and Ibn Tulun as his informant; al-Salihiyya here is the Damascus quarter, which the entry itself does not name as Damascus. {cite:shadharat-dhahab vol. 10 p. 6}", sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/iraq, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ط مكتبة المثنى 1351، ج8، سنة 901)⁩، قراءة آبل فيجن"

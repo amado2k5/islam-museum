@@ -25,6 +25,7 @@ relations:
   - { type: lived_in, target: place/baghdad, confidence: medium, note: "al-Zirikli, al-A'lam, vol. 5 p. 90: she was a slave girl of a man of Baghdad and became famous there.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: died_in, target: place/misr, confidence: medium, note: "Place link from Wikidata. al-Zirikli, vol. 5 p. 90, gives two reports: she died in Khurasan; and, citing al-Mustatraf min Akhbar al-Nisa', that after her emancipation she went to Egypt and died there.", sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002] }
   - { type: buried_in, target: place/iraq, confidence: low, note: "Place link from Wikidata; pending a second source. al-Zirikli, vol. 5 p. 90, records no burial place.", sources: [source/wikidata] }
+  - {type: died_in, target: place/egypt, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q11926586

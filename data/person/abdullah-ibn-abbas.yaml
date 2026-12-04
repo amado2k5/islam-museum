@@ -39,6 +39,8 @@ relations:
   - { type: member_of, target: group/quraysh }
   - { type: participated_in, target: event/hijra, sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: member_of, target: group/sahaba, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/ibn-sad-tabaqat-bewley] }
+  - {type: lived_in, target: place/basra, start: {edtf: "0656~", calendar: julian, precision: year}, end: {edtf: "0660~", calendar: julian, precision: year}, note: Governor of Basra under Ali., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: buried_in, target: place/taif, confidence: medium, note: Tradition places his grave at al-Ta'if where he died., sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids:
   wikidata: Q423600
   viaf: "91452192"
@@ -65,7 +67,10 @@ education:
   flagged_for_kids: true
   provenance: { generated_by: "Devin", model: "gemini-2.5-pro", run: "education-E2-batch4", note: "Leveled texts drafted from the record's own summary and prose; draft, pending the founder's review and scholar review of the child levels." }
 importance: 1
-status: { review: published, completeness: 2, generated_by: "Devin; 2026-10-11" }
+status:
+  review: published
+  completeness: 2
+  generated_by: Devin person-place enrichment; 2026-10-11
 occupations:
   - job: job/mufti
     kind: episodic

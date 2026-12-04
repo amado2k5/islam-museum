@@ -13,5 +13,6 @@ wings: [people]
 died: { edtf: "528", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica (Mazdak)" }
 relations:
   - { type: lived_in, target: place/al-madain, confidence: low, note: "Mazdak preached at the Sasanian court at Ctesiphon per the record's own summary.", sources: [source/fihrist-ibn-al-nadim] }
+  - {type: lived_in, target: place/ctesiphon, confidence: low, note: Mazdak preached at the Sasanian court at Ctesiphon per the record's own summary., sources: [source/fihrist-ibn-al-nadim]}
 sources: [source/fihrist-ibn-al-nadim, source/mubarakpuri-raheeq, source/muhadarat-tarikh-al-umam-al-islamiyya]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

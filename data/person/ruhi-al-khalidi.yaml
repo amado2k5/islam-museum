@@ -28,6 +28,7 @@ relations:
   - {type: traveled_to, target: place/paris, note: Studied at the School of Political Sciences and the Sorbonne., sources: [source/al-aalam]}
   - {type: traveled_to, target: place/istanbul, note: Studied in Istanbul; returned there from Paris., sources: [source/al-aalam]}
   - {type: lived_in, target: place/bordeaux, note: Consul general at Bordeaux., sources: [source/al-aalam]}
+  - {type: traveled_to, target: place/nablus, sources: [source/wikidata], confidence: low, note: 'en: ''Born in Jerusalem, where his schooling moved between Jerusalem and Nablus.'''}
 external_ids: {openiti: "1331RuhiKhalidi"}
 sources: [source/mawsuat-a3lam-ulama-adaba, source/openiti-corpus, source/al-aalam]
 status: {review: published, completeness: 3}

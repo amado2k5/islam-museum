@@ -22,5 +22,7 @@ provenance:
   run: prose-gaps-vast-52
 relations:
   - { type: ruler_of, target: place/baghdad, sources: [source/shadharat-dhahab], confidence: low, note: "Kept from the earlier card; the extracted text does not name the place he ruled." }
+  - {type: born_in, target: place/al-jund, sources: [source/shadharat-dhahab], confidence: low, note: 'ar: ''السلطان شرف الدولة، أمير بغداد البويهي، مات سنة ست عشرة وأربعمائة فنُهبت خزائنه وتسلطن جلال الدولة أبو طا'}
+  - {type: born_in, target: place/basra, sources: [source/shadharat-dhahab], confidence: low, note: 'ar: ''السلطان شرف الدولة، أمير بغداد البويهي، مات سنة ست عشرة وأربعمائة فنُهبت خزائنه وتسلطن جلال الدولة أبو طا'}
 sources: [source/shadharat-dhahab]
 status: { review: published, completeness: 3 }

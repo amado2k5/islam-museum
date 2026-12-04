@@ -40,6 +40,9 @@ relations:
   - { type: converted_under, target: person/muhammad, start: { edtf: "0629~" }, sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: participated_in, target: event/battle-of-khaybar, sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa]}
+  - {type: born_in, target: place/yemen, confidence: medium, note: Of the Daws tribe of Yemen; came to Medina in 7 AH., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: lived_in, target: place/medina, start: {edtf: "0629", calendar: julian, precision: year}, note: Lived at the Suffa in Medina as the Prophet's constant attendant., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: buried_in, target: place/medina, note: Tradition places his grave in the Baqi cemetery of Medina., confidence: medium, sources: [source/ibn-sad-tabaqat-bewley]}
 issue: { ar: "كيف يُقدَّر أبو هريرة ورواياته للحديث؟", en: "How is Abu Hurayra and his transmission of hadith assessed?" }
 perspectives:
   - tradition: sunni
@@ -67,7 +70,10 @@ education:
   flagged_for_kids: true
   provenance: { generated_by: "Devin", model: "gemini-2.5-pro", run: "education-E2-batch4", note: "Leveled texts drafted from the record's own summary and prose; draft, pending the founder's review and scholar review of the child levels." }
 importance: 1
-status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin person-place enrichment; 2026-10-11
 provenance: { layer: copyrighted-reference, source: "Earlier content of this record: provenance was not recorded when it was written (see the record's status line). Section added from Assabile, Tafsir Al Quran Al Qareem (pass5-qwen transcripts; engine Qwen3-ASR, oddadmix/qwen3-asr-1.7b-arabic-dialectal-v2)", generated_by: "Claude Code (claude-haiku-5-5)", canon: "vol. 1, article Abu Hurayra, PDF page 148, written by Claude Sonnet 5.5, run canon-cornerstones-15", model: claude-haiku-5-5, run: omar-abdelkafy-tafsir-1; lib-wave-21-isaba-1 , localization: {"generated_by":"Copilot SDK in VS Code","model":"unknown","run":"explorer-third-40-stories-2026-11-04","source":"Urdu label and concise summary restated from this existing Arabic/English museum record and its defined sources; no new facts or source-page research."}}
 occupations:
   - job: job/mufti

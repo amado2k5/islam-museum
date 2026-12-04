@@ -35,6 +35,7 @@ occupations:
 relations:
   - { type: born_in, target: place/yunin, confidence: high, note: "al-Zirikli, al-A'lam, vol. 5 p. 322: born at Yunin", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: died_in, target: place/baalbek, confidence: high, note: "al-Zirikli, al-A'lam, vol. 5 p. 322: died at Baalbek", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: lived_in, target: place/yunin, sources: [source/al-aalam]}
 sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q20422645

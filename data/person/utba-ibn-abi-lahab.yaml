@@ -1,0 +1,27 @@
+id: person/utba-ibn-abi-lahab
+class: person
+label: { en: "Utba ibn Abi Lahab", ar: "عتبة بن أبي لهب" }
+names:
+  - { kind: full, lang: ar, value: "عتبة بن عبد العزى بن عبد المطلب ⁦(أبي لهب)⁩ الهاشمي" }
+gender: male
+roles: []
+traditions: [sunni]
+summary:
+  en: "A son of Abu Lahab married to the Prophet's daughter Ruqayya and made to divorce her before the marriage was consummated; unlike his father he is remembered as having professed Islam later, and he prayed toward the Prophet's mosque."
+  ar: "ابن أبي لهب تزوج ابنة النبي رقية فطلّقها قبل الدخول بها؛ وعلى خلاف أبيه يُذكر إسلامه لاحقًا، ويُروى أنه صلى إلى مسجد النبي."
+wings: [people]
+themes: [family-marriage-kinship, converts-and-leavers]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: convert, status: tradition, note: "يُروى إسلامه بعد الفتح.", sources: [source/ibn-sad-tabaqat-bewley] }
+faith:
+  - { value: sunni, basis: tradition, note: "يُروى إسلامه بعد الفتح على خلاف أبيه.", sources: [source/ibn-sad-tabaqat-bewley] }
+relations:
+  - { type: lived_in, target: place/mecca, sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: lived_in, target: place/medina, confidence: low, note: "يُروى أنه كان يصلي إلى مسجد النبي.", sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: child_of, target: person/abu-lahab, sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: member_of, target: group/banu-hashim }
+sources: [source/ibn-sad-tabaqat-bewley]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }

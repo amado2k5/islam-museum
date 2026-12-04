@@ -11,10 +11,64 @@ summary:
   tr: "Muqatil bin Süleyman bir Zeydi, hadis alimi ve şiirciydi. Kitapları arasında El-Tefsir-El-Kabir, El-Nasikh ve El-Abrochu, Tefsir-al-Hums (Yüz Ayet), Kitab Kıra'at, Kitab Mutahabih El-Kur'an, Nevadir Tefsir, Kitab El-Vajve ve Nazair, Kitab Al-Jawabat fi al-Qur'an, Kitab Al-Radd 'ala al-Qadariyyah, Kitab al-Aqdah, Kitab al-Ta'tihawat, Kitab al-Ayat wa al-Mutahashabihat {cite:fihrist-ibn-al-nadim p. 253-254} bulunmaktadır."
   id: "Muqatil ibn Sulayman adalah seorang Zaydi, ulama hadis, dan pembaca. Di antara bukunya adalah Al-Tafsir Al-Kabir, Al-Nasikh wa Al-Abrochu, Tafsir Al-Khums (Seratus Ayat), Kitab Al-Qira'at, Kitab Mutahabih Al-Qur'an, Nawadir Al-Tafsir, Kitab Al-Wajwah wa Nazair, Kitab Al-Jawabat fi al-Qur'an, Kitab Al-Radd 'ala al-Qadariyyah, Kitab al-Aqdah, Kitab al-Taqdim wa al-Ta'tihawat, Kitab al-Ayat wa al-Mutahashabihat {cite:fihrist-ibn-al-nadim hlm. 253-254}."
 wings: [people]
-died: { edtf: "767", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Dhahabi (Siyar A'lam al-Nubala) Confirmed on 13 November 2026 against Wikidata Q14095767 (P570, a statement with a reference), item revision 2567923234.", sources: [source/wikidata] }
+died:
+  edtf: '767'
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: EI2; al-Dhahabi (Siyar A''lam al-Nubala) Confirmed on 13 November 2026 against Wikidata Q14095767 (P570, a statement with a reference), item revision 2567923234.'
+  sources:
+  - source/wikidata
+  - source/ibn-khallikan-wafayat
+  hijri: '0150'
+  status: historical
 relations:
-  - { type: born_in, target: place/balkh, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q182159)" }
-  - { type: died_in, target: place/basra, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q48195)" }
-sources: [source/fihrist-ibn-al-nadim, source/wikidata, source/wafayat-ayan]
+  - {type: born_in, target: place/balkh, sources: [source/wikidata, source/ibn-khallikan-wafayat], confidence: medium, note: Wikidata P19 place of birth (Wikidata Q182159)}
+  - {type: died_in, target: place/basra, sources: [source/wikidata, source/ibn-khallikan-wafayat], confidence: medium, note: Wikidata P20 place of death (Wikidata Q48195)}
+  - {type: lived_in, target: place/baghdad, confidence: medium, note: Taught in Baghdad during its early Abbasid decades., sources: [source/ibn-khallikan-wafayat]}
+  - {type: lived_in, target: place/basra, note: 'Settled in Basra, where he taught and died.', sources: [source/ibn-khallikan-wafayat]}
+sources:
+- source/fihrist-ibn-al-nadim
+- source/wikidata
+- source/wafayat-ayan
+- source/ibn-khallikan-wafayat
 external_ids: { wikidata: "Q14095767", viaf: "22130480" }
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+
+names:
+- kind: full
+  lang: ar
+  value: أبو الحسن مقاتل بن سليمان البلخي البصري
+gender: male
+born:
+  edtf: 074X
+  calendar: julian
+  precision: decade
+  status: tradition
+  note: Born in Khurasan (Balkh); the year is not recorded.
+  sources:
+  - source/ibn-khallikan-wafayat
+roles:
+- scholar
+- exegete
+traditions:
+- sunni
+themes:
+- scripture-and-its-sciences
+periods:
+- period/abbasid-early
+regions:
+- persia-central-asia
+- levant-iraq
+story_roles:
+- role: scholar
+  status: historical
+  note: Qur'an commentator whose tafsir became a core early source.
+  sources:
+  - source/ibn-khallikan-wafayat
+faith:
+- value: sunni
+  basis: tradition
+provenance:
+  layer: own-research
+  generated_by: Devin person-place enrichment

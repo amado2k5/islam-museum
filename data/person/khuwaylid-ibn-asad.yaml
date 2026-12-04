@@ -1,0 +1,26 @@
+id: person/khuwaylid-ibn-asad
+class: person
+label: { en: "Khuwaylid ibn Asad", ar: "خويلد بن أسد" }
+names:
+  - { kind: full, lang: ar, value: "خويلد بن أسد بن عبد العزى الأسدي القرشي" }
+gender: male
+died: { edtf: "058X", calendar: julian, precision: decade, status: tradition, note: "Died before Islam, in reports during or around the Fijar war; the year is not recorded.", sources: [source/ibn-hisham-sira, source/tabaqat-ibn-sad] }
+summary:
+  en: "Chief of Banu Asad ibn Abd al-Uzza of Quraysh and father of Khadija; he resisted his daughter's marriage in some reports, then gave her to the Prophet. He died in the Meccan wars of the Fijar era."
+  ar: "سيد بني أسد بن عبد العزى من قريش وأبو خديجة؛ أبى في بعض الروايات أن يزوجها النبي ثم زوجها منه، ومات قبل الإسلام في أيام حرب الفجار."
+wings: [people]
+themes: [family-marriage-kinship]
+periods: [period/pre-islamic-arabia]
+regions: [arabia]
+story_roles:
+  - { role: family-of-the-prophet, status: tradition, note: "Father of Khadija, the Prophet's wife.", sources: [source/ibn-hisham-sira] }
+faith:
+  - { value: arabian-polytheism, basis: tradition }
+relations:
+  - { type: born_in, target: place/mecca, sources: [source/ibn-hisham-sira] }
+  - { type: lived_in, target: place/mecca, sources: [source/ibn-hisham-sira] }
+  - { type: died_in, target: place/mecca, confidence: medium, note: "Reports connect his death with the Fijar fighting at Mecca.", sources: [source/ibn-hisham-sira, source/tabaqat-ibn-sad] }
+  - { type: member_of, target: group/quraysh }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/ibn-hisham-sira, source/tabaqat-ibn-sad]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

@@ -15,6 +15,9 @@ names:
 - kind: laqab
   lang: ar
   value: الطيب والطاهر
+- kind: alternate
+  lang: ar
+  value: الطيب والطاهر
 gender: male
 roles: [prophetic-family]
 traditions: [sunni]
@@ -34,17 +37,35 @@ faith:
 - value: sunni
   basis: tradition
   note: ابن النبي؛ لم يدرك من العمر ما يُبنى عليه تصنيف مستقل، ويُسجَّل ضمن الإطار السني للمتحف.
-died: { edtf: "615~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hisham (al-Sirah)" }
+died:
+  edtf: "615~"
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: Ibn Hisham (al-Sirah)'
+  status: tradition
+  sources:
+  - source/ibn-sad-tabaqat-bewley
 relations:
 - type: child_of
   target: person/muhammad
-  sources: [source/mubarakpuri-raheeq]
+  sources:
+  - source/mubarakpuri-raheeq
 - type: child_of
   target: person/khadija
-  sources: [source/mubarakpuri-raheeq]
+  sources:
+  - source/mubarakpuri-raheeq
 - type: died_in
   target: place/mecca
-  sources: [source/mubarakpuri-raheeq]
+  sources:
+  - source/mubarakpuri-raheeq
+  - source/ibn-sad-tabaqat-bewley
+- type: born_in
+  target: place/mecca
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: member_of
+  target: group/banu-hashim
 provenance:
   layer: own-research
   source: الرحيق المختوم، البيت النبوي، ص 473
@@ -52,5 +73,26 @@ provenance:
   model: SWE-2 High
   run: raheeq-batch-24
 external_ids: { wikidata: Q2401633 }
-sources: [source/mubarakpuri-raheeq, source/zad-al-maad, source/ibn-hisham-sira, source/fath-al-bari, source/wikidata-abdullah-ibn-muhammad]
+sources:
+- source/mubarakpuri-raheeq
+- source/zad-al-maad
+- source/ibn-hisham-sira
+- source/fath-al-bari
+- source/wikidata-abdullah-ibn-muhammad
+- source/ibn-sad-tabaqat-bewley
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High); mined from al-Raheeq al-Makhtum p. 473" }
+
+born:
+  edtf: "0604~"
+  calendar: julian
+  precision: year
+  status: tradition
+  note: Born in Mecca before the beginning of revelation.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+story_roles:
+- role: family-of-the-prophet
+  status: tradition
+  note: Son of the Prophet and Khadija; died young.
+  sources:
+  - source/ibn-sad-tabaqat-bewley

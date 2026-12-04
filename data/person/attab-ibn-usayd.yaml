@@ -3,9 +3,28 @@ class: person
 label: { en: "Attab ibn Usayd", ar: "عتّاب بن أسيد" , ur: "عتاب بن اسید", es: "Attab ibn Usayd", fr: "Attab ibn Usayd"}
 names:
   - { kind: full, lang: ar, value: "عتّاب بن أسيد بن أبي العيص بن أمية بن عبد شمس" }
+  - {kind: full, lang: ar, value: عتاب بن أسيد بن أبي العيص الأموي القرشي}
 gender: male
-died: { edtf: "0634/0644", precision: decade, calendar: julian, status: tradition, derived: true, sources: [source/encyclopaedia-of-islam-2], note: "EI2: the date of death is given variously as between 12 and 23 AH (634-644 CE); the whole range is kept {cite:encyclopaedia-of-islam-2 vol. 1 p. 800}." }
-born: { edtf: "0610~", calendar: julian, precision: decade, status: tradition, note: "وُصف بأنه حدث لم يبزغ له شارب حين استُعمل على مكة سنة 8هـ، فقُدّر مولده نحو 610م.", sources: [source/mubarakpuri-raheeq] }
+died:
+  edtf: "0634/0644"
+  precision: decade
+  calendar: julian
+  status: tradition
+  derived: true
+  sources:
+  - source/encyclopaedia-of-islam-2
+  - source/tabaqat-ibn-sad
+  note: 'EI2: the date of death is given variously as between 12 and 23 AH (634-644 CE); the whole range is kept {cite:encyclopaedia-of-islam-2 vol. 1 p. 800}.'
+  hijri: '0013'
+born:
+  edtf: "0610~"
+  calendar: julian
+  precision: decade
+  status: tradition
+  note: وُصف بأنه حدث لم يبزغ له شارب حين استُعمل على مكة سنة 8هـ، فقُدّر مولده نحو 610م.
+  sources:
+  - source/mubarakpuri-raheeq
+  - source/tabaqat-ibn-sad
 roles: [emir, companion]
 summary:
   en: "A young Umayyad Qurashi companion whom the Prophet appointed over Mecca when he marched to Hunayn in Shawwal 8 AH and confirmed as its governor on his return through al-Ji'rana; the Prophet teased his youth, and Attab administered the city and led its pilgrimage in the Prophet's lifetime."
@@ -24,13 +43,17 @@ story_roles:
   - { role: convert, start: { edtf: "0630" }, status: tradition, note: "من أهل مكة ممن أسلم حين الفتح.", sources: [source/mubarakpuri-raheeq] }
 faith:
   - { value: sunni, basis: tradition, start: { edtf: "0630" }, sources: [source/mubarakpuri-raheeq] }
+  - {value: sunni, basis: tradition, note: Companion; recorded under the museum's Sunni frame (docs/scope.md).}
 relations:
   - { type: participated_in, target: event/suhayl-ibn-amr-speech-in-mecca, role: "والي مكة يوم الوفاة، توارى ثم ظهر", sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/quraysh }
-  - { type: ruler_of, target: place/mecca, start: { edtf: "0630" }, sources: [source/mubarakpuri-raheeq] }
+  - {type: ruler_of, target: place/mecca, start: {edtf: '0630'}, sources: [source/mubarakpuri-raheeq, source/tabaqat-ibn-sad, source/ibn-hisham-saqqa]}
   - { type: participated_in, target: event/umrah-of-jirana, role: confirmed-governor-of-mecca, sources: [source/mubarakpuri-raheeq] }
-  - { type: converted_under, target: person/muhammad, start: { edtf: "0630" }, sources: [source/mubarakpuri-raheeq] }
+  - {type: converted_under, target: person/muhammad, start: {edtf: '0630'}, sources: [source/mubarakpuri-raheeq, source/tabaqat-ibn-sad]}
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa] }
+  - {type: born_in, target: place/mecca, sources: [source/tabaqat-ibn-sad]}
+  - {type: died_in, target: place/mecca, sources: [source/tabaqat-ibn-sad]}
+  - {type: member_of, target: group/banu-abd-shams}
 provenance:
   layer: own-research
   source: "al-Raheeq al-Makhtum (Mubarakpuri); Encyclopaedia of Islam, 2nd ed., vol. 1, PDF p. 800, entry UMAWI (the continuation of the ATTAB B. ASID B. ABI'L-IS B. UMAYYA AL-UMAWI heading that ends the seq 418 row; batch ei2-b013 part 56, seq 419)"
@@ -39,7 +62,13 @@ provenance:
   run: "explorer-fourth-40-stories-2026-11-04"
   model: "unknown"
 external_ids: { wikidata: Q12224314 }
-sources: [source/mubarakpuri-raheeq, source/ibn-hisham-saqqa, source/encyclopaedia-of-islam-2, source/wikidata-attab-ibn-usayd, source/islamenc]
+sources:
+- source/mubarakpuri-raheeq
+- source/ibn-hisham-saqqa
+- source/encyclopaedia-of-islam-2
+- source/wikidata-attab-ibn-usayd
+- source/islamenc
+- source/tabaqat-ibn-sad
 status: { review: published, completeness: 3, generated_by: "Devin; al-Raheeq al-Makhtum pp. 414, 422; EI2 sections added by Claude Code (claude-haiku-5-5)" }
 occupations:
   - job: job/qadi
@@ -54,3 +83,6 @@ occupations:
     status: historical
     note: "merge-map link from role 'emir', Job Browser linking wave 28"
     sources: [source/mubarakpuri-raheeq, source/ibn-hisham-saqqa, source/encyclopaedia-of-islam-2, source/wikidata-attab-ibn-usayd]
+
+traditions:
+- sunni

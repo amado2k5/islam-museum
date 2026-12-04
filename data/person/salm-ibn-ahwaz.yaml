@@ -20,6 +20,7 @@ provenance:
 died: { edtf: "748", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
   - { type: lived_in, target: place/al-ahwaz, sources: [source/muruj-al-dhahab] }
+  - {type: lived_in, target: place/ahvaz, sources: [source/muruj-al-dhahab]}
 sources: [source/muruj-al-dhahab]
 status:
   review: published

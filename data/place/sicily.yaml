@@ -1,0 +1,13 @@
+id: place/sicily
+class: place
+kind: island
+label: { ar: "صقلية", en: "Sicily" }
+summary: { ar: "جزيرة في وسط البحر المتوسط، بدأت الغارات الإسلامية عليها في عهد معاوية وفُتحت تدريجاً في القرن الثالث الهجري.", en: "Large Mediterranean island raided by Muslim fleets from Mu'awiya's reign and gradually conquered through the ninth century." }
+wings: [place]
+regions: [andalus-europe]
+coordinates: [37.6, 14.0]
+coordinate_precision: approx
+coordinate_note: "Approximate centre of Sicily."
+sources: [source/futuh-buldan-maarif-1407]
+status: { review: draft, completeness: 1 }
+provenance: { layer: own-research, generated_by: "Devin", run: "person-place-geo-a" }

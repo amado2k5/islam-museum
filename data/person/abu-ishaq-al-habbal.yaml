@@ -35,3 +35,4 @@ born: { edtf: "1001", hijri: "0391", calendar: gregorian, precision: year, deriv
 died: { edtf: "1090", hijri: "0482", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi, Siyar A'lam al-Nubala Confirmed on 13 November 2026 against Wikidata Q12177684 (P570, a statement with a reference), item revision 2556026357; al-Zirikli, al-A'lam vol. 1 p. 40: 482 AH = 1089 CE (482 AH ends in February 1090). {cite:al-aalam vol. 1 p. 40}", sources: [source/wikidata, source/al-aalam] }
 relations:
   - { type: lived_in, target: place/misr, note: "Place association from the nisba al-Misri given in al-Zirikli, al-A'lam, vol. 1 p. 40; denotes association, not proven residence", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: low }
+  - {type: lived_in, target: place/jazirat-al-arab, note: Only the record-level region (arabia) is attested; broad-region edge flagged for review., sources: [source/al-aalam], confidence: low}

@@ -3,6 +3,7 @@ class: person
 label: { ar: "زمعة بن الأسود بن المطلب بن أسد", en: "zamaa-ibn-al-aswad", es: "zamaa-ibn-al-aswad", fr: "zamaa-ibn-al-aswad", ur: "زمعہ بن الاسود" }
 names:
   - { kind: full, lang: ar, value: "زمعة بن الأسود بن المطلب بن أسد القرشي الأسدي" }
+  - {kind: full, lang: ar, value: زمعة بن الأسود الأسدي القرشي}
 gender: male
 summary:
   ar: "من رؤساء قريش؛ قام مع زهير والمطعم وأبي البختري في نقض صحيفة المقاطعة، وقال إنهم لا يرضون ما كُتب فيها."
@@ -15,16 +16,50 @@ summary:
 wings: [people]
 periods: [period/prophetic-era]
 regions: [arabia]
-died: { edtf: "624", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isti'ab (Ibn Abd al-Barr)" }
+died:
+  edtf: '624'
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: al-Isti''ab (Ibn Abd al-Barr)'
+  hijri: "0003-10"
+  status: tradition
+  sources:
+  - source/ibn-hisham-saqqa
 relations:
-  - { type: lived_in, target: place/mecca, sources: [source/mubarakpuri-raheeq, source/ibn-hajar-isaba] }
+  - {type: lived_in, target: place/mecca, sources: [source/mubarakpuri-raheeq, source/ibn-hajar-isaba, source/ibn-hisham-saqqa]}
   - { type: member_of, target: group/quraysh, sources: [source/mubarakpuri-raheeq] }
   - { type: participated_in, target: event/nullification-of-boycott-covenant, sources: [source/mubarakpuri-raheeq] }
+  - {type: died_in, target: place/uhud, start: {edtf: "0625-03"}, confidence: medium, note: يُذكر في قتلى قريش يوم أُحد., sources: [source/ibn-hisham-saqqa]}
+  - {type: participated_in, target: event/battle-of-uhud, role: meccan-side, sources: [source/ibn-hisham-saqqa]}
 provenance:
   layer: own-research
   source: "الرحيق المختوم ص110–111 نقلاً عن زاد المعاد 2/46 وصحيح البخاري 1/216، 1/548 وابن هشام 1/350–377"
   generated_by: "Claude Code"
   model: "claude-haiku-5-5"
   run: "raheeq-prose-batch-9a"
-sources: [source/mubarakpuri-raheeq, source/ibn-hajar-isaba]
+sources:
+- source/mubarakpuri-raheeq
+- source/ibn-hajar-isaba
+- source/ibn-hisham-saqqa
 status: { review: draft, completeness: 3, generated_by: "Claude Code (claude-haiku-5-5); al-Raheeq al-Makhtum pp. 110–111" }
+
+roles: []
+traditions: []
+themes:
+- battles
+story_roles:
+- role: military-opponent
+  toward: group/early-muslims
+  start:
+    edtf: '0625'
+  end:
+    edtf: '0625'
+  status: tradition
+  sources:
+  - source/ibn-hisham-saqqa
+faith:
+- value: arabian-polytheism
+  basis: tradition
+  sources:
+  - source/ibn-hisham-saqqa

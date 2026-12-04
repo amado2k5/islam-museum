@@ -51,3 +51,4 @@ occupations:
     sources: [source/wikipedia-ali-shaheed-muhammad-en, source/wikidata-ali-shaheed-muhammad, source/wikidata]
 relations:
   - { type: lived_in, target: place/united-states, note: "From text: American (nationality adjective); broad association, flagged for review.", sources: [source/wikipedia-ali-shaheed-muhammad-en, source/wikidata-ali-shaheed-muhammad], confidence: low }
+  - {type: lived_in, target: place/usa, note: 'From text: American (nationality adjective); broad association, flagged for review.', sources: [source/wikipedia-ali-shaheed-muhammad-en, source/wikidata-ali-shaheed-muhammad], confidence: low}

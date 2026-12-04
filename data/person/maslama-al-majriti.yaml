@@ -24,6 +24,8 @@ died: { edtf: "1007", hijri: "0398", calendar: gregorian, precision: year, deriv
 relations:
   - { type: born_in, target: place/majrit, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata, source/tdv-mecriti] }
   - { type: died_in, target: place/majrit, note: "Al-Zirikli, al-A'lam vol. 7 p. 223: born and died at Majrit (Madrid); the card had Cordoba.", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
+  - {type: born_in, target: place/ma-r, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
+  - {type: died_in, target: place/qur-ubah, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 sources: [source/fihrist-ibn-al-nadim, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/tdv-mecriti]
 external_ids:
   wikidata: Q783253

@@ -35,3 +35,4 @@ occupations:
 died: { edtf: "1054", hijri: "0446", calendar: julian, precision: year, status: tradition, derived: true, note: "446هـ ⁦(1054م)⁩ عند الزركلي ⁦(الأعلام ج1 ص213)⁩؛ التحويل مشتق. Date-enrichment pass: al-Qurashi (al-Jawahir).", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/rayy, note: "فقيه حنفي من أهل الري ⁦(الأعلام ج1 ص213)⁩. حُذف قيد جرجان السابق لأنه نسبة شيخه أبي عبد الله الجرجاني لا نسبته هو.", sources: [source/al-aalam], confidence: medium }
+  - {type: lived_in, target: place/jurjan, note: 'Place association from the person''s nisba/name ⁦(الجرجاني)⁩; denotes association, not proven residence.', sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low}

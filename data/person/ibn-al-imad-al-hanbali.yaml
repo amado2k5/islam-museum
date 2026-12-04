@@ -23,10 +23,11 @@ born: { edtf: "1623-05-08", hijri: "1032-07-08", calendar: gregorian, precision:
 died: { edtf: "1679-01-29", hijri: "1089-12-16", calendar: gregorian, precision: day, derived: true, note: "al-Zirikli, al-A'lam, vol. 3 p. 290, heading 1089 AH = 1679 CE, agrees with the earlier card (Khulasat al-Athar; Wikidata Q6534150). Day from the TDV İslâm Ansiklopedisi article 'İBNÜ’l-İMÂD' by Cengiz Tomar (https://islamansiklopedisi.org.tr/ibnul-imad, read 1 December 2026): 16 Dhu al-Hijja 1089 (29 January 1679), at Mecca, with burial in the Jannat al-Mu'alla. The year agrees with the earlier date. The Hijri date is the one the article prints, and the tabular conversion gives the same Gregorian day.", sources: [source/tdv-ibnul-imad, source/alam-zirikli-dar-al-ilm-2002, source/wikidata] }
 relations:
   - { type: born_in, target: place/al-salihiyya, confidence: high, note: "al-Zirikli, vol. 3 p. 290: born in the Salihiyya quarter of Damascus", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-  - { type: born_in, target: place/damascus, confidence: high, note: "al-Zirikli, vol. 3 p. 290: Salihiyya is a quarter of Damascus", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-  - { type: died_in, target: place/mecca, confidence: high, note: "al-Zirikli, vol. 3 p. 290: died in Mecca on the pilgrimage", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibnul-imad] }
-  - { type: lived_in, target: place/cairo, confidence: high, note: "al-Zirikli, vol. 3 p. 290: lived in Cairo for a long time", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibnul-imad] }
+  - {type: born_in, target: place/damascus, confidence: high, note: 'al-Zirikli, vol. 3 p. 290: Salihiyya is a quarter of Damascus', sources: [source/alam-zirikli-dar-al-ilm-2002, source/wikidata]}
+  - {type: died_in, target: place/mecca, confidence: high, note: 'al-Zirikli, vol. 3 p. 290: died in Mecca on the pilgrimage', sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibnul-imad, source/wikidata]}
+  - {type: lived_in, target: place/cairo, confidence: high, note: 'al-Zirikli, vol. 3 p. 290: lived in Cairo for a long time', sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibnul-imad, source/wikidata]}
   - { type: buried_in, target: place/jannat-al-mualla, sources: [source/tdv-ibnul-imad] }
+  - {type: born_in, target: place/al-salihiyah, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibnul-imad]
 external_ids:
   wikidata: Q6534150

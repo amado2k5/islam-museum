@@ -31,6 +31,8 @@ relations:
   - { type: participated_in, target: event/conquest-of-mecca, note: "Became Muslim at the conquest of Mecca (al-Isaba p. 356)", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/battle-of-hunayn, note: "al-Isaba p. 356", sources: [source/ibn-hajar-isaba] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa] }
+  - {type: lived_in, target: place/mecca, note: 'A Qurashi elder of Mecca, described at the spoils division as the sheikh of Quraysh.', sources: [source/ibn-hisham-saqqa]}
+  - {type: traveled_to, target: place/al-jirana, note: 'Present at al-Ji''irrana, where the Hunayn spoils were divided and he received a share.', sources: [source/ibn-hisham-saqqa]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 p. 136", generated_by: "Devin (SWE-2 Flash High)", model: "SWE-2 Flash High", run: "prose-fill-persons-batch53" }
 sources: [source/ibn-hisham-saqqa, source/ibn-hajar-isaba]
 status: { review: published, completeness: 3 }

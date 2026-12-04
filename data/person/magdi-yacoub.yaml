@@ -28,6 +28,7 @@ born:
 relations:
   - { type: born_in, target: place/bilbays, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-magdi-yacoub] }
   - { type: born_in, target: place/bilbays, sources: [source/wikipedia-magdi-yacoub-en, source/wikipedia-magdi-yacoub-ar] }
+  - {type: born_in, target: place/belbis, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-magdi-yacoub]}
 faith:
   - value: christian
     basis: documented

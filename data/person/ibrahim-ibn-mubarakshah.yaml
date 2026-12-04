@@ -33,3 +33,11 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/shadharat-dhahab]
+
+relations:
+- type: lived_in
+  target: place/al-is
+  confidence: low
+  note: Associated with al-Is per the record's own summary text; relation type pending review.
+  sources:
+  - source/shadharat-dhahab

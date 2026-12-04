@@ -29,3 +29,4 @@ relations:
   - { type: lived_in, target: place/nishapur, note: "al-Zirikli, al-A'lam vol. 4 p. 146: he settled at Nishapur and died there.", sources: [source/al-aalam], confidence: high }
   - { type: died_in, target: place/nishapur, note: "al-Zirikli, al-A'lam vol. 4 p. 146; Ibn al-Imad, Shadharat al-Dhahab vol. 5 p. 177: he died at Nishapur in Dhu al-Qa'da.", sources: [source/al-aalam, source/shadharat-dhahab], confidence: high }
   - { type: traveled_to, target: place/marw, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 5 p. 176: he travelled to Marw to study under al-Qaffal.", sources: [source/shadharat-dhahab], confidence: high }
+  - {type: lived_in, target: place/merv, note: 'Place association from the person''s nisba/name ⁦(المروزي)⁩; denotes association, not proven residence.', sources: [source/wafayat-ayan], confidence: low}

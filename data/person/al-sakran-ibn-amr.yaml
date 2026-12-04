@@ -10,6 +10,9 @@ names:
 - kind: full
   lang: ar
   value: السكران بن عمرو بن عبد شمس بن عبد ودّ بن مالك بن نصر بن حِسل بن عامر بن لؤي القرشي العامري، أخو سهيل بن عمرو
+- kind: full
+  lang: ar
+  value: السكران بن عمرو بن عبد شمس العامري
 gender: male
 roles:
 - companion
@@ -40,13 +43,26 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
-died: { edtf: "0620~", calendar: julian, precision: year, status: tradition, derived: true, note: "Returned from Abyssinia to Mecca and died there before the Prophet married his widow Sawda bint Zam'a; Abu Ubayda has him apostatize in Abyssinia and al-Baladhuri prefers the first (al-Isaba p. 591)", sources: [source/ibn-hajar-isaba] }
+- value: sunni
+  basis: tradition
+  note: Early convert; recorded under the museum's Sunni frame (docs/scope.md).
+died:
+  edtf: "0620~"
+  calendar: julian
+  precision: year
+  status: tradition
+  derived: true
+  note: Returned from Abyssinia to Mecca and died there before the Prophet married his widow Sawda bint Zam'a; Abu Ubayda has him apostatize in Abyssinia and al-Baladhuri prefers the first (al-Isaba p. 591)
+  sources:
+  - source/ibn-hajar-isaba
+  - source/ibn-sad-tabaqat-bewley
 relations:
 - type: lived_in
   target: place/mecca
-  note: "Place association from the person's nisba/name ⁦(القرشي)⁩; denotes association, not proven residence."
+  note: Place association from the person's nisba/name ⁦(القرشي)⁩; denotes association, not proven residence.
   confidence: low
-  sources: [source/ibn-hajar-isaba]
+  sources:
+  - source/ibn-hajar-isaba
 - type: spouse_of
   target: person/sawda-bint-zama
   sources:
@@ -61,13 +77,32 @@ relations:
   - source/ibn-hajar-isaba
 - type: member_of
   target: group/quraysh
-  note: "of Banu Amir ibn Lu'ayy, brother of Suhayl ibn Amr (al-Isaba p. 591)"
-  sources: [source/ibn-hajar-isaba]
+  note: of Banu Amir ibn Lu'ayy, brother of Suhayl ibn Amr (al-Isaba p. 591)
+  sources:
+  - source/ibn-hajar-isaba
 - type: member_of
   target: group/muhajirun
-  note: "emigrated to Abyssinia (Musa ibn Uqba and Ibn Ishaq, al-Isaba p. 591)"
-  sources: [source/ibn-hajar-isaba]
-
+  note: emigrated to Abyssinia (Musa ibn Uqba and Ibn Ishaq, al-Isaba p. 591)
+  sources:
+  - source/ibn-hajar-isaba
+- type: born_in
+  target: place/mecca
+  confidence: medium
+  note: Of Banu Amir ibn Lu'ayy of Quraysh in Mecca.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: traveled_to
+  target: place/aksum
+  note: Migrated to Abyssinia with his wife Sawda in the early hijras.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: died_in
+  target: place/mecca
+  note: Returned from Abyssinia and died in Mecca.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: member_of
+  target: group/early-muslims
 issue:
   ar: أين مات السكران بن عمرو وعلى أي دين؟
   en: Where, and in what faith, did al-Sakran ibn Amr die?
@@ -116,6 +151,9 @@ provenance:
   run: prose-fill-persons-batch46
 sources:
 - source/ibn-hajar-isaba
+- source/ibn-sad-tabaqat-bewley
+- source/ibn-hisham-sira
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment

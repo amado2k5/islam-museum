@@ -22,6 +22,7 @@ regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
 relations:
   - { type: lived_in, target: place/rayy, confidence: high, note: "Student of Qadi 'Abd al-Jabbar in Rayy, EI2 Supplement, art. Ibn Mattawayh (W. Madelung), p. 393, read 14 Nov 2026.", sources: [source/encyclopaedia-of-islam-2] }
+  - {type: lived_in, target: place/iraq, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/al-aalam]}
 sources: [source/encyclopaedia-of-islam-2]
 external_ids:
   wikidata: Q114440281

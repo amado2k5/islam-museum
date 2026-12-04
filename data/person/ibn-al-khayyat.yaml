@@ -25,6 +25,7 @@ died:
 relations:
   - { type: born_in, target: place/damascus, note: "Born in Damascus in 450 AH (Wafayat vol. 1 p. 147).", sources: [source/wafayat-ayan] }
   - { type: died_in, target: place/damascus, note: "Died in Damascus in Ramadan 517 AH (Wafayat vol. 1 p. 147).", sources: [source/wafayat-ayan, source/shadharat-dhahab] }
+  - {type: lived_in, target: place/baalbek, confidence: low, note: Associated with Baalbek per the record's own summary text; relation type pending review., sources: [source/wafayat-ayan]}
 provenance:
   layer: own-research
   source: "وفيات الأعيان لابن خلكان — المسح المحلي المقروء بآبل فيجن ⁦(الجزء الأول)⁩"

@@ -33,8 +33,8 @@ occupations:
     note: "merge-map link from role 'scholar', Job Browser linking wave 39"
     sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 relations:
-  - { type: born_in, target: place/cairo, note: "al-Zirikli, al-A'lam, vol. 7 p. 118: he was born, raised and died in Cairo", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
-  - { type: died_in, target: place/cairo, note: "al-Zirikli, al-A'lam, vol. 7 p. 118", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+  - {type: born_in, target: place/cairo, note: 'al-Zirikli, al-A''lam, vol. 7 p. 118: he was born, raised and died in Cairo', sources: [source/alam-zirikli-dar-al-ilm-2002, source/wikidata], confidence: high}
+  - {type: died_in, target: place/cairo, note: 'al-Zirikli, al-A''lam, vol. 7 p. 118', sources: [source/alam-zirikli-dar-al-ilm-2002, source/wikidata], confidence: high}
   - { type: lived_in, target: place/mecca, note: "al-Zirikli, al-A'lam, vol. 7 p. 118: he stayed for a time in Mecca and Medina", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/medina, note: "al-Zirikli, al-A'lam, vol. 7 p. 118: he stayed for a time in Mecca and Medina", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
 sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]

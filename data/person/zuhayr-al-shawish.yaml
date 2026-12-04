@@ -22,6 +22,7 @@ died: { edtf: "2013", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/bayrut, sources: [source/sahih-jami-saghir-maktab-islami-1988] }
   - { type: student_of, target: person/al-albani-muhammad-nasir-al-din, note: "يسميه «أستاذنا» و«شيخنا»", sources: [source/sahih-jami-saghir-maktab-islami-1988] }
+  - {type: lived_in, target: place/beirut, sources: [source/sahih-jami-saghir-maktab-islami-1988]}
 provenance:
   layer: own-research
   source: "Sahih al-Jami al-Saghir wa-Ziyadatuh, al-Maktab al-Islami 3rd ed. 1408/1988, prefaces pp. 5–10, 17, 19"

@@ -21,6 +21,7 @@ died: { edtf: "1549/..", calendar: gregorian, precision: year, derived: true, no
 relations:
   - { type: lived_in, target: place/fez, note: "Lived in Fez before taking power (al-Zirikli, vol. 1 p. 233); the earlier edge to Anatolia rested on the adjective Ottoman in a book about the Ottomans, not on any residence of his.", sources: [source/al-aalam], confidence: high }
   - { type: ruled_over, target: polity/wattasid-dynasty, sources: [source/dawlat-uthmaniyya-salabi] }
+  - {type: lived_in, target: place/anatolia, note: 'From text: Ottoman (nationality adjective); broad association, flagged for review.', sources: [source/dawlat-uthmaniyya-salabi], confidence: low}
 sources: [source/dawlat-uthmaniyya-salabi, source/al-aalam]
 provenance:
   layer: own-research

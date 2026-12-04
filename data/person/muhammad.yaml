@@ -40,6 +40,10 @@ relations:
   - { type: buried_in, target: place/medina }
   - { type: participated_in, target: event/hijra, role: protagonist }
   - { type: exemplifies, target: concept/asma-al-rahim, sources: [source/tanzil-quran] }
+  - {type: lived_in, target: place/mecca, start: {edtf: "0570~"}, end: {edtf: '0622', status: tradition}, note: His home until the Hijra., sources: [source/ibn-ishaq-guillaume]}
+  - {type: lived_in, target: place/medina, start: {edtf: '0622'}, end: {edtf: '0632', status: tradition}, sources: [source/ibn-ishaq-guillaume]}
+  - {type: traveled_to, target: place/taif, start: {edtf: "0619~", status: tradition}, note: The Ta'if journey seeking protection after Abu Talib's death., sources: [source/ibn-ishaq-guillaume, source/mubarakpuri-raheeq]}
+  - {type: traveled_to, target: place/busra, start: {edtf: "0583~", status: tradition}, confidence: medium, note: 'The journey to Syria in Abu Talib''s caravan as a boy, where tradition places the monk Bahira''s recognition.', sources: [source/ibn-ishaq-guillaume, source/mubarakpuri-raheeq]}
 external_ids: { wikidata: Q9458, viaf: "97245226" }
 sources: [source/mubarakpuri-raheeq, source/ibn-ishaq-guillaume, source/assabile-omar-abdelkafy, source/encyclopaedia-of-islam-2, source/wikidata, source/islamenc]
 education:

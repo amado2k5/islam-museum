@@ -25,6 +25,7 @@ relations:
   - { type: lived_in, target: place/al-jirana, confidence: low, note: "Associated with al-Ji'rana per the record's own summary text; relation type pending review.", sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/banu-tamim }
   - { type: participated_in, target: event/distribution-of-hunayn-spoils, role: insolent-objector, sources: [source/ibn-hisham-saqqa] }
+  - {type: traveled_to, target: place/al-jirana, note: 'Present at the distribution of the Hunayn spoils at al-Ji''irrana, where he uttered his objection to the Prophet.', sources: [source/ibn-hisham-saqqa]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 139–140", generated_by: "Devin (SWE-2 Flash High)", model: "SWE-2 Flash High", run: "prose-fill-persons-batch53" }
 sources: [source/ibn-hisham-saqqa]
 status: { review: published, completeness: 3 }

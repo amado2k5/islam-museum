@@ -1,6 +1,8 @@
 id: person/ibn-hisham
 class: person
-label: { ar: "عبد الملك بن هشام" }
+label:
+  ar: عبد الملك بن هشام
+  en: Ibn Hisham
 summary:
   ar: "الإمام عبد الملك بن هشام صاحب السيرة؛ وله أنساب حمير وملوكها {cite:kashf-zunun-furqan p. 653}."
   en: "Abd al-Malik ibn Hisham — the redactor of Ibn Ishaq's Sira and author of Ansab Himyar {cite:kashf-zunun-furqan p. 653}."
@@ -17,6 +19,10 @@ relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/kashf-zunun-furqan] }
   - { type: authored, target: work/ansab-himyar, sources: [source/kashf-zunun-furqan] }
   - { type: authored, target: work/sira-ibn-ishaq-ibn-hisham, sources: [source/kashf-zunun-furqan] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/kashf-zunun-furqan]}
+  - {type: born_in, target: place/basra, confidence: medium, note: His family and schooling were Basran; some reports give Egypt as his origin., sources: [source/ibn-khallikan-wafayat]}
+  - {type: lived_in, target: place/fustat, note: 'Settled and taught in Egypt (al-Fustat), where he produced his recension of the Sira.', sources: [source/ibn-khallikan-wafayat]}
+  - {type: died_in, target: place/fustat, confidence: medium, note: Died in Egypt; the sources name al-Fustat., sources: [source/ibn-khallikan-wafayat]}
 provenance:
   layer: own-research
   source: "كشف الظنون لحاجي خليفة ⁦(ط الفرقان)⁩ ج١ ص 653 مدخل 1879"
@@ -24,6 +30,48 @@ provenance:
   run: lib-kashf-batch-22
   oxford_captures: "t125/e942: http://www.oxfordislamicstudies.com/article/opr/t125/e942 ; https://web.archive.org/web/20170710014651/http://oxfordislamicstudies.com:80/article/opr/t125/e942"
 external_ids: { wikidata: "Q461096", viaf: "88038425" }
-sources: [source/kashf-zunun-furqan, source/wikidata, source/oxford-dictionary-of-islam, source/islamenc]
+sources:
+- source/kashf-zunun-furqan
+- source/wikidata
+- source/oxford-dictionary-of-islam
+- source/islamenc
+- source/ibn-khallikan-wafayat
+- source/ibn-hisham-saqqa
 importance: 2
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+
+names:
+- kind: full
+  lang: ar
+  value: أبو محمد عبد الملك بن هشام بن أيوب الحميري المعافري
+died:
+  edtf: "0828~"
+  hijri: "0213~"
+  calendar: julian
+  precision: year
+  status: debated
+  note: Died in Egypt; the biographical sources give 213 or 218 AH (828/833 CE).
+  sources:
+  - source/ibn-khallikan-wafayat
+roles:
+- scholar
+- historian
+traditions:
+- sunni
+themes:
+- history-writing-and-social-thought
+- scripture-and-its-sciences
+story_roles:
+- role: historian
+  status: historical
+  note: Editor and transmitter of the Sira of Ibn Ishaq.
+  sources:
+  - source/ibn-khallikan-wafayat
+- role: scholar
+  status: historical
+  note: A grammarian of the Basran school working in Egypt.
+  sources:
+  - source/ibn-khallikan-wafayat
+faith:
+- value: sunni
+  basis: tradition

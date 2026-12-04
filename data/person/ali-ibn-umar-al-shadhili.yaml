@@ -41,4 +41,5 @@ relations:
   - { type: born_in, target: place/zabid, note: "al-Zirikli, al-A'lam vol. 4 p. 316: born at al-Qurashiyya al-Sufla in Wadi Rima' in the district of Zabid.", sources: [source/al-aalam], confidence: medium }
   - { type: lived_in, target: place/jerusalem, note: "al-Zirikli, al-A'lam vol. 4 p. 316: stayed there for a time.", sources: [source/al-aalam], confidence: medium }
   - { type: lived_in, target: place/yemen, note: "al-Zirikli, al-A'lam vol. 4 p. 316: a Yemeni Sufi who settled at al-Makha.", sources: [source/al-aalam], confidence: medium }
+  - {type: lived_in, target: place/maghreb, note: Only the record-level region (maghreb) is attested; broad-region edge flagged for review., sources: [source/al-aalam], confidence: low}
 died: { edtf: "1425", hijri: "0828", calendar: julian, precision: year, status: tradition, derived: true, note: "755 - 828 AH = 1354 - 1425 CE as printed by al-Zirikli, al-A'lam vol. 4 p. 316; he died at al-Makha.", sources: [source/al-aalam] }

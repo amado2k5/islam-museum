@@ -11,11 +11,33 @@ summary:
   id: "Urwah ibn al-Zubayr ibn al-Awwam, putra al-Zubayr dan Asma bint Abi Bakr, adalah seorang ulama hadis terkemuka dan salah satu dari tujuh ahli hukum di Madinah. Ensiklopedia Islam menganggapnya sebagai pendiri studi sejarah Islam. Kemungkinan besar ia lahir di Madinah pada tahun 23 H dan kemungkinan besar meninggal di sana pada tahun 93 atau 94 H, dan ia berpihak pada saudaranya Abdullah ibn al-Zubayr selama kekhalifahan saingannya. Ia dikaitkan dengan narasi dalam biografi, kampanye militer, dan fijeri, dua pertiga di antaranya dikaitkan dengan Aisha. Dan dari al-Waqidi, dari Abd al-Hamid ibn Ja'far, dari ayahnya, yang mengatakan ia tinggal di Mesir selama tujuh tahun, sebuah laporan yang menurut artikel sangat meragukan."
 wings: [people]
 periods: [period/rashidun, period/umayyad]
-born: { edtf: "644~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; Tahdhib al-Kamal (al-Mizzi) Agrees with Wikidata Q423774 (P569, a statement without a reference), item revision 2568382464, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "713", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; Tahdhib al-Kamal (al-Mizzi) Agrees with Wikidata Q423774 (P570, a statement without a reference), item revision 2568382464, read on 13 November 2026.", sources: [source/wikidata] }
+born:
+  edtf: "644~"
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: EI2; Tahdhib al-Kamal (al-Mizzi) Agrees with Wikidata Q423774 (P569, a statement without a reference), item revision 2568382464, read on 13 November 2026.'
+  sources:
+  - source/wikidata
+  - source/ibn-sad-tabaqat-bewley
+  status: tradition
+died:
+  edtf: '713'
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: EI2; Tahdhib al-Kamal (al-Mizzi) Agrees with Wikidata Q423774 (P570, a statement without a reference), item revision 2568382464, read on 13 November 2026.'
+  sources:
+  - source/wikidata
+  - source/ibn-sad-tabaqat-bewley
+  hijri: "0094~"
+  status: tradition
 relations:
-  - { type: child_of, target: person/zubayr-ibn-al-awwam, sources: [source/futuh-buldan-maarif-1407] }
-  - { type: born_in, target: place/medina, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q35484)" }
+  - {type: child_of, target: person/zubayr-ibn-al-awwam, sources: [source/futuh-buldan-maarif-1407, source/ibn-sad-tabaqat-bewley]}
+  - {type: born_in, target: place/medina, sources: [source/wikidata, source/ibn-sad-tabaqat-bewley], confidence: medium, note: Wikidata P19 place of birth (Wikidata Q35484)}
+  - {type: lived_in, target: place/medina, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: died_in, target: place/medina, end: {edtf: "0713~"}, note: توفي في أرضه بالعقيق قرب المدينة., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: member_of, target: group/quraysh}
 provenance:
   enriched_by: "Claude Code (OCR-harvest worker E), claude-opus-5-5, run ocr-harvest-2026-11-04: added the section on al-Umari's assessment in al-Sira al-Nabawiyya al-Sahiha, source/sahih-sira-umari-ulum-hikam-1994 PDF pp. 53-54"
   layer: own-research
@@ -24,6 +46,43 @@ provenance:
   run: lib-futuh-buldan-batch-19
   canon: "EI2 vol. 10, article 'Urwa b. al-Zubayr, PDF pp. 966-967 (p. 968 truncated in OCR), written by Claude Sonnet 5.5, run canon-cornerstones-13"
 external_ids: { wikidata: "Q423774", viaf: "70324479" }
-sources: [source/encyclopaedia-of-islam-2, source/futuh-buldan-maarif-1407, source/umayyad-birth-to-fall-2006, source/salabi-umayyad-state-2020, source/sahih-sira-umari-ulum-hikam-1994, source/wikidata, source/islamenc]
+sources:
+- source/encyclopaedia-of-islam-2
+- source/futuh-buldan-maarif-1407
+- source/umayyad-birth-to-fall-2006
+- source/salabi-umayyad-state-2020
+- source/sahih-sira-umari-ulum-hikam-1994
+- source/wikidata
+- source/islamenc
+- source/ibn-sad-tabaqat-bewley
+- source/watt-1956-medina
 importance: 1
 status: { review: published, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+
+names:
+- kind: full
+  lang: ar
+  value: عروة بن الزبير بن العوام الأسدي القرشي
+- kind: kunya
+  lang: ar
+  value: أبو عبد الله
+gender: male
+roles:
+- scholar
+- jurist
+traditions:
+- sunni
+themes:
+- scripture-and-its-sciences
+regions:
+- arabia
+story_roles:
+- role: scholar
+  status: historical
+  note: يعدّ من فقهاء المدينة السبعة.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+faith:
+- value: sunni
+  basis: tradition
+  note: تابعي مدني؛ يسجَّل في الإطار السني للمتحف (docs/scope.md).

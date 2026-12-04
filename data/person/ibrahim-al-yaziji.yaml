@@ -39,6 +39,7 @@ relations:
   - { type: child_of, target: person/nasif-al-yaziji, sources: [source/wikipedia-ibrahim-al-yaziji-en, source/wikipedia-ibrahim-al-yaziji-ar] }
   - { type: lived_in, target: place/cairo, sources: [source/wikipedia-ibrahim-al-yaziji-ar] }
   - { type: died_in, target: place/cairo, sources: [source/wikipedia-ibrahim-al-yaziji-en, source/wikipedia-ibrahim-al-yaziji-ar] }
+  - {type: born_in, target: place/beirut, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-ibrahim-al-yaziji]}
 faith:
   - value: unknown
     basis: unknown

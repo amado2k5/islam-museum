@@ -25,6 +25,7 @@ relations:
   - { type: died_in, target: place/lesbos, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/paros, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: lived_in, target: place/algiers, sources: [source/tdv-mezemorta-huseyin-pasa] }
+  - {type: born_in, target: place/mallorca, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 sources: [source/sicill-i-osmani, source/tdv-mezemorta-huseyin-pasa]
 external_ids:
   wikidata: Q3133071

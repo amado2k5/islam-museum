@@ -10,8 +10,20 @@ names:
 - kind: full
   lang: ar
   value: فاطمة بنت أسد بن هاشم بن عبد مناف الهاشمية
+- kind: full
+  lang: ar
+  value: فاطمة بنت أسد بن هاشم الهاشمية
 gender: female
-died: { edtf: "063X", calendar: julian, precision: decade, status: tradition, note: "رجّح مؤلفو الكتاب أنها أسلمت وهاجرت وتوفيت بالمدينة على حياة النبي وقد بلغت من الكبر عتياً ⁦(نساء حول الرسول ص29)⁩.", sources: [source/nisa-hawl-alrasul] }
+died:
+  edtf: 063X
+  calendar: julian
+  precision: decade
+  status: tradition
+  note: رجّح مؤلفو الكتاب أنها أسلمت وهاجرت وتوفيت بالمدينة على حياة النبي وقد بلغت من الكبر عتياً ⁦(نساء حول الرسول ص29)⁩.
+  sources:
+  - source/nisa-hawl-alrasul
+  - source/tabaqat-ibn-sad
+  hijri: "0004~"
 roles:
 - companion
 traditions:
@@ -43,11 +55,15 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكرت في كتب الصحابة؛ تُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
+- value: sunni
+  basis: tradition
+  note: Early Muslim; recorded under the museum's Sunni frame (docs/scope.md). She is also venerated in Shia tradition as Ali's mother.
 relations:
 - type: spouse_of
   target: person/abu-talib
   sources:
   - source/ibn-hajar-isaba
+  - source/ibn-hisham-sira
 - type: parent_of
   target: person/ali-ibn-abi-talib
   sources:
@@ -58,7 +74,7 @@ relations:
   - source/ibn-hajar-isaba
 - type: parent_of
   target: person/umm-hani-bint-abi-talib
-  note: "يعدد الكتاب أولادها لأبي طالب: طالب وعقيل وجعفر وعلي وأم هانئ وجمانة وريطة ⁦(نساء حول الرسول ص30)⁩."
+  note: 'يعدد الكتاب أولادها لأبي طالب: طالب وعقيل وجعفر وعلي وأم هانئ وجمانة وريطة ⁦(نساء حول الرسول ص30)⁩.'
   sources:
   - source/nisa-hawl-alrasul
 - type: parent_of
@@ -81,6 +97,23 @@ relations:
   target: place/medina
   sources:
   - source/nisa-hawl-alrasul
+  - source/tabaqat-ibn-sad
+- type: lived_in
+  target: place/mecca
+  note: Of Banu Hashim; she raised the Prophet in her house in Mecca after Abd al-Muttalib's death.
+  sources:
+  - source/tabaqat-ibn-sad
+  - source/ibn-hisham-sira
+- type: lived_in
+  target: place/medina
+  start:
+    edtf: "0622~"
+    status: tradition
+  note: Emigrated to Medina.
+  sources:
+  - source/tabaqat-ibn-sad
+- type: member_of
+  target: group/banu-hashim
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 11627، ص 1934 ⁦(تراجم النساء)⁩
@@ -93,6 +126,9 @@ sources:
 - source/nisa-hawl-alrasul
 - source/assabile-abla-al-kahlawi
 - source/wikidata-fatima-bint-asad
+- source/tabaqat-ibn-sad
+- source/ibn-hisham-sira
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment

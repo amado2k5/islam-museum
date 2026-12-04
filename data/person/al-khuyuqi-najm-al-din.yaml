@@ -25,6 +25,8 @@ relations:
   - { type: died_in, target: place/khwarizm, note: "From text: was martyred at Khwarazm", sources: [source/shadharat-dhahab] }
   - { type: lived_in, target: place/buhayrat-khwarazm, sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/buhayrat-khwarazm, sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/khwarazm, note: 'From text: shaykh of Khwarazm', sources: [source/shadharat-dhahab]}
+  - {type: died_in, target: place/khwarazm, note: 'From text: was martyred at Khwarazm', sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
   source: "شذرات الذهب لابن العماد — الجزء الخامس، ممسوح مكتبة الحصاد (AAlexandrina-001518)، قراءة آبل فيجن"

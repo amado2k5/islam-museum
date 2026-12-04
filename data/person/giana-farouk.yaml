@@ -28,6 +28,7 @@ born:
   sources: [source/wikipedia-giana-farouk-en, source/wikipedia-giana-farouk-ar, source/wikidata-giana-farouk]
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/wikipedia-giana-farouk-en] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/wikipedia-giana-farouk-en]}
 faith:
   - value: unknown
     basis: unknown

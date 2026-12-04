@@ -16,5 +16,6 @@ relations:
   - { type: lived_in, target: place/tlemcen, confidence: medium, note: "Al-Zirikli, vol. 8 p. 247: of Tlemcen, of Tozeur origin", sources: [source/al-aalam] }
   - { type: lived_in, target: place/sijilmasa, confidence: medium, note: "Al-Zirikli, vol. 8 p. 247: settled in Sijilmasa", sources: [source/al-aalam] }
   - { type: died_in, target: place/qalat-bani-hammad, confidence: medium, note: "Al-Zirikli, vol. 8 p. 247: died at Qal'at Bani Hammad near Bejaia", sources: [source/al-aalam] }
+  - {type: lived_in, target: place/al-andalus, confidence: low, note: Andalusi poet and jurist of the Marinid period per the record's own summary., sources: [source/muqaddima-ibn-khaldun]}
 sources: [source/muqaddima-ibn-khaldun, source/al-aalam]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

@@ -15,6 +15,7 @@ periods: [period/pre-islamic-arabia]
 died: { edtf: "570~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab al-Aghani" }
 relations:
   - { type: lived_in, target: place/jabala, confidence: low, note: "Associated with جبلة per the record's own summary text; relation type pending review.", sources: [source/ansab-al-ashraf] }
+  - {type: lived_in, target: place/gabala, confidence: low, note: Associated with جبلة per the record's own summary text; relation type pending review., sources: [source/ansab-al-ashraf]}
 provenance:
   layer: own-research
   source: "أنساب الأشراف للبلاذري ⁦(ج١٢، ت. سهيل زكار/رياض عبد الحميد مراد)⁩"

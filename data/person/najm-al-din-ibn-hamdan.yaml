@@ -50,3 +50,4 @@ relations:
   - { type: traveled_to, target: place/damascus, confidence: high, note: "al-Zirikli, vol. 1 p. 119: travelled to Damascus", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: lived_in, target: place/cairo, confidence: high, note: "al-Zirikli, vol. 1 p. 119: deputy judge in Cairo, where he settled", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: died_in, target: place/cairo, confidence: high, note: "al-Zirikli, vol. 1 p. 119: died in Cairo", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: lived_in, target: place/humdan, confidence: low, note: The only place named in the record; specific residence or role there is assumed from context but not separately documented., sources: [source/al-aalam]}

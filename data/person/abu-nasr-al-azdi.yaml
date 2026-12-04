@@ -46,3 +46,4 @@ occupations:
     sources: [source/al-aalam]
 relations:
   - { type: lived_in, target: place/baghdad, note: "al-Zirikli, al-A'lam, vol. 8 p. 243: from the people of Baghdad, born and died there; its judge for two years.", sources: [source/al-aalam], confidence: high }
+  - {type: lived_in, target: place/iran, note: Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review., sources: [source/al-aalam], confidence: low}

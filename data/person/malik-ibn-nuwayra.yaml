@@ -9,6 +9,7 @@ label:
 names:
   - { kind: full, lang: ar, value: مالك بن نويرة بن وبرة الخميس بن يَربوع التميمي }
   - { kind: laqab, lang: ar, value: الجفول }
+  - {kind: full, lang: ar, value: مالك بن نويرة بن عمرو التميمي اليربوعي}
 gender: male
 roles: [warrior, politician]
 traditions: [sunni]
@@ -21,7 +22,18 @@ summary:
   tr: "Banu Hanzala ibn Malik'in Banu Yarbu' ibn Hanzala Tamim'den reisi, halkı hakkında büyük bilgisizliği nedeniyle El-Ceful olarak anılır; Peygamber'in Banu Hanzala için verdiği sadakaların mütevellisiydi. Vefat ettiğinde, sahip olduğu mirası bıraktı ve dedi ki, 'İşin servetinle, Banu Hanzala.' Ailesi Dhirar ibn el-Ezver el-Asadiyi'yi bir savaştan sonra yakalayıp Halid'e getirdi; Halid, başının kesilmesini emretti ve Halid'e, 'Allah'a yemin ederim, ben dinden dönmedim.' dedi. Ebu Katadah el-Ensari, Banu Hanzela'nın silahlarını bırakıp izin verdiğini, bu yüzden onu öldürmenin suçlamalar arasında olduğunu ifade etti Ömer Ebu Bekir dedi ki, \"Müslümanları öldürüp ateşle işkence etmek için bir adam gönderdim\"; kardeşi Tammum, Ömer'e sabaha kadar ateşini yakacağını, misafirin gelip nerede olduğunu bilmeyeceğinden korktuğunu söyledi. Onu şehrin gecesi devam eden iki açık artırma arasında develeri sürükleyerek at sürerken anlattı."
   id: "Kepala Banu Hanzala ibn Malik dari Banu Yarbu' ibn Hanzala dari Tamim, disebut Al-Jaful karena ketidaktahuannya yang besar terhadap rakyatnya; ia adalah wali sedekah Nabi untuk Banu Hanzala. Ketika ia wafat, ia meninggalkan warisan yang dimilikinya dan berkata, 'Urusanmu adalah dengan kekayaanmu, Banu Hanzala.' Keluarganya menangkap Dhirar ibn al-Azwar al-Asadi setelah pertempuran dan membawanya kepada Khalid, yang memerintahkan pemenggalannya dipukul dan berkata kepada Khalid, 'Demi Allah, aku tidak murtad.' Abu Qatadah al-Ansari bersaksi bahwa Banu Hanzala meletakkan senjata mereka dan memberi izin, sehingga membunuhnya termasuk tuduhan Umar Abu Bakr berkata, \"Aku mengirim seorang pria untuk membunuh Muslim dan menyiksa mereka dengan api\"; saudaranya Tammum mengatakan kepada Umar bahwa ia akan menyalakan apinya hingga pagi karena takut ada tamu datang tanpa tahu keberadaannya. Ia menggambarkan Umar menunggang kuda dengan mengenakan drag, memimpin unta di antara dua lelang yang sedang berlangsung pada malam kota."
 wings: [people]
-died: { edtf: "0632~", hijri: "0011~", calendar: julian, precision: year, status: tradition, derived: true, note: "قُتل بعد بزاخة في خلافة أبي بكر ⁦(البلاذري ص 136–137)⁩. التحويل مشتق.", sources: [source/futuh-buldan-maarif-1407] }
+died:
+  edtf: "0632~"
+  hijri: "0011~"
+  calendar: julian
+  precision: year
+  status: tradition
+  derived: true
+  note: قُتل بعد بزاخة في خلافة أبي بكر ⁦(البلاذري ص 136–137)⁩. التحويل مشتق.
+  sources:
+  - source/futuh-buldan-maarif-1407
+  - source/tabari-donner-1993
+  - source/mubarakpuri-raheeq
 periods:
 - period/prophetic-era
 - period/rashidun
@@ -31,6 +43,9 @@ relations:
   - { type: lived_in, target: place/yemen, confidence: low, note: "Chief of Banu Hanzala and the Prophet's zakah agent per the record's own summary; precise locality pending review.", sources: [source/wikidata] }
   - { type: participated_in, target: event/dispatch-of-sadaqa-collectors, role: "على صدقات بني حنظلة؛ قال ابن هشام: اليربوعي", sources: [source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/killing-of-malik-ibn-nuwayra, sources: [source/futuh-buldan-maarif-1407] }
+  - {type: lived_in, target: place/yamama, note: Chief of Banu Yarbu' at al-Butah in the Yamama region., sources: [source/tabari-donner-1993]}
+  - {type: died_in, target: place/yamama, sources: [source/tabari-donner-1993]}
+  - {type: member_of, target: group/banu-tamim}
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 136–137"
@@ -39,7 +54,31 @@ provenance:
 sources:
 - source/ibn-hisham-saqqa
 - source/futuh-buldan-maarif-1407
+- source/tabari-donner-1993
+- source/mubarakpuri-raheeq
+- source/tabaqat-ibn-sad
 status:
   review: draft
   completeness: 1
   generated_by: "Devin (SWE-2 High)"
+
+themes:
+- battles
+- civil-wars-and-revolts
+story_roles:
+- role: official
+  status: tradition
+  note: Appointed by the Prophet over the alms of his people.
+  sources:
+  - source/tabaqat-ibn-sad
+- role: victim
+  start:
+    edtf: '0632'
+  status: historical
+  note: Killed in the disputed affair at al-Butah.
+  sources:
+  - source/tabari-donner-1993
+faith:
+- value: sunni
+  basis: debated
+  note: The sources dispute whether he withheld the alms as an apostate or remained a Muslim wrongly killed; the museum presents the act and attributes the judgements.

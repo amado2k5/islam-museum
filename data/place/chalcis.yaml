@@ -1,0 +1,15 @@
+id: place/chalcis
+class: place
+kind: city
+label: { en: "Chalcis", ar: "خلكيس" }
+summary:
+  en: "City on the island of Euboea where Aristotle withdrew and died in 322 BCE."
+  ar: "مدينة على جزيرة إفوية لاذ بها أرسطو وتوفي فيها سنة 322 ق.م."
+wings: [place]
+regions: [andalus-europe]
+coordinates: [38.46, 23.60]
+coordinate_precision: site
+external_ids: { geonames: "260133" }
+sources: [source/sep-aristotle]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }

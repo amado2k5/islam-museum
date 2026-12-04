@@ -34,8 +34,8 @@ periods:
 regions:
 - arabia
 died:
-  edtf: 0630-01
-  hijri: 0008-10
+  edtf: "0630-01"
+  hijri: "0008-10"
   calendar: julian
   precision: month
   status: tradition
@@ -72,6 +72,11 @@ relations:
   target: group/ansar
   sources:
   - source/ibn-hisham-saqqa
+- type: lived_in
+  target: place/medina
+  note: أنصاري من بني سلمة من الخزرج.
+  sources:
+  - source/ibn-hisham-saqqa
 provenance:
   layer: own-research
   source: sira-ibn-hisham saqqa 1936, juz' 4 p. 129
@@ -83,3 +88,4 @@ sources:
 status:
   review: published
   completeness: 3
+  generated_by: Devin; mined from Ibn Hisham juz' 4 p. 129; Devin person-place enrichment

@@ -18,16 +18,52 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch39
-sources: [source/muruj-al-dhahab]
+sources:
+- source/muruj-al-dhahab
+- source/ibn-hisham-sira
+- source/mubarakpuri-raheeq
 status:
   review: published
   completeness: 3
-died: { edtf: "600~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Kitab al-Aghani (Abu al-Faraj)" }
+  generated_by: Devin person-place enrichment
+died:
+  edtf: "600~"
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: Kitab al-Aghani (Abu al-Faraj)'
+  status: debated
+  sources:
+  - source/ibn-hisham-sira
 relations:
   - { type: lived_in, target: place/jazirat-al-arab, confidence: low, note: "Pre-Islamic orator of Banu Iyad, of the Yamama/Najd milieu (Muruj al-dhahab); no specific town attested.", sources: [source/muruj-al-dhahab] }
+  - {type: lived_in, target: place/najran, note: 'Of Banu Iyad, whose seat was the oasis of Najran.', sources: [source/ibn-hisham-sira]}
+  - {type: traveled_to, target: place/taif, note: 'Preached at the fair of Ukaz near Ta''if, where the Prophet is reported to have heard him.', sources: [source/ibn-hisham-sira, source/mubarakpuri-raheeq]}
 occupations:
   - job: job/khatib
     kind: primary
     status: historical
     note: "The pre-Islamic bishop-orator of Iyad whose Ukaz sermon the Prophet reportedly recalled."
     sources: [source/tdv-hutbe]
+
+names:
+- kind: full
+  lang: ar
+  value: قس بن ساعدة الإيادي
+themes:
+- literature
+- creed
+regions:
+- arabia
+story_roles:
+- role: preacher
+  status: legend
+  note: His Ukaz sermon is a celebrated piece of pre-Islamic oratory; the details are partly legendary.
+  sources:
+  - source/ibn-hisham-sira
+faith:
+- value: christian
+  basis: tradition
+  note: The tradition calls him the bishop of Najran; some reports style him a monotheist seeker.
+  sources:
+  - source/ibn-hisham-sira

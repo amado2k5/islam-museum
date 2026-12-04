@@ -45,6 +45,7 @@ external_ids:
   wikidata: Q131301
   nomisma: hims
   althurayya: HIMS_367E347N_S
+  geonames: '169577'
 relations:
 - type: part_of
   target: place/damascus
@@ -63,6 +64,9 @@ sources:
 - source/wikidata
 - source/nomisma
 - source/althurayya-gazetteer
+- source/geonames-gazetteer
+- source/ibn-sad-tabaqat-bewley
+- source/tabari-donner-1993
 importance: 2
 status:
   review: draft

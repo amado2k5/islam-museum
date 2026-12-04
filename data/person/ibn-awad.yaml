@@ -29,6 +29,7 @@ relations:
   - { type: born_in, target: place/yanbu, sources: [source/al-aalam] }
   - { type: died_in, target: place/yanbu, sources: [source/al-aalam] }
   - { type: traveled_to, target: place/jaghbub, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/yanbu, confidence: low, note: Associated with ينبع per the record's own summary text; relation type pending review., sources: [source/al-aalam]}
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q105359627

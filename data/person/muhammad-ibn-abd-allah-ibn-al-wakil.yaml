@@ -32,6 +32,7 @@ relations:
   - { type: born_in, target: place/damascus, sources: [source/al-aalam] }
   - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
   - { type: traveled_to, target: place/cairo, sources: [source/al-aalam, source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - {type: lived_in, target: place/damascus, confidence: low, note: Association inferred from the nisba 'الدمشقي'; specific birthplace or residence is not individually documented., sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]}
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, vol. 6 p. 234 (entry read in the OpenITI/Shamela text); Mawsuat al-Fiqh al-Kuwaitiyya p. 8832"

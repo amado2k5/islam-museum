@@ -47,6 +47,7 @@ relations:
   - { type: born_in, target: place/shaki, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-fatali-khan-khoyski] }
   - { type: died_in, target: place/tiflis, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-fatali-khan-khoyski] }
   - { type: buried_in, target: place/pantheon-of-azeri-figures, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-fatali-khan-khoyski] }
+  - {type: died_in, target: place/tbilisi, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-fatali-khan-khoyski]}
 faith:
   - value: unknown
     basis: unknown

@@ -34,7 +34,7 @@ occupations:
     note: "merge-map link from role 'jurist', Job Browser linking wave 40"
     sources: [source/al-aalam, source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab]
 relations:
-  - { type: lived_in, target: place/misr, confidence: medium, note: "Both dictionaries call him al-Misri (of Egypt); no further place is named", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab] }
+  - {type: lived_in, target: place/misr, confidence: medium, note: Both dictionaries call him al-Misri (of Egypt); no further place is named, sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab, source/al-aalam]}
   - { type: child_of, target: person/layth-ibn-sad, confidence: high, note: "al-Safadi, al-Wafi, vol. 16 pp. 93-94: Shu'ayb ibn al-Layth ibn Sa'd; he narrated from his father", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000] }
   - { type: student_of, target: person/layth-ibn-sad, confidence: high, note: "al-Safadi, vol. 16 pp. 93-94: he narrated from his father", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000] }
 sources: [source/al-aalam, source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/shadharat-dhahab]

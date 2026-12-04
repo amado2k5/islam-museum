@@ -49,11 +49,16 @@ relations:
   - { type: member_of, target: group/quraysh }
   - { type: participated_in, target: event/year-of-the-elephant-and-birth, role: led-mecca-during-the-campaign, sources: [source/ibn-ishaq-guillaume] }
   - { type: buried_in, target: place/jannat-al-mualla, sources: [source/tdv-abdulmuttalib] }
+  - {type: lived_in, target: place/mecca, note: Brought from Yathrib to Mecca as a child and lived there as chief of Banu Hashim., sources: [source/ibn-ishaq-guillaume]}
+  - {type: buried_in, target: place/mecca, note: Tradition places his grave in the al-Hajun cemetery of Mecca., confidence: medium, sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids:
   wikidata: Q380479
 sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/watt-1953-mecca, source/muruj-al-dhahab, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/talqih-fuhum-ahl-al-athr, source/tdv-abdulmuttalib]
 importance: 2
-status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin person-place enrichment; 2026-10-11
 provenance:
   layer: own-research
   source: "source/ibn-ishaq-guillaume"

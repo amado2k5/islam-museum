@@ -1,0 +1,28 @@
+id: person/al-walid-ibn-utba
+class: person
+label: { en: "al-Walid ibn Utba", ar: "الوليد بن عتبة" }
+names:
+  - { kind: full, lang: ar, value: "الوليد بن عتبة بن ربيعة" }
+gender: male
+died: { edtf: "0624-03", hijri: "0002-09", calendar: julian, precision: month, status: tradition, note: "Killed at Badr in the opening single combats, with his father Utba and uncle Shayba.", sources: [source/ibn-hisham-saqqa] }
+roles: [notable]
+traditions: [sunni]
+summary:
+  en: "Son of the Qurashi chief Utba ibn Rabi'a; killed at Badr in the first single combats beside his father and his uncle Shayba, in the tradition's account of the battle's opening."
+  ar: "ابن سيد قريش عتبة بن ربيعة؛ قُتل ببدر في البراز الأول مع أبيه وعمه شيبة، في رواية السيرة لافتتاح المعركة."
+wings: [people]
+themes: [battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: military-opponent, toward: group/early-muslims, start: { edtf: "0624-03" }, end: { edtf: "0624-03" }, status: tradition, note: "Stepped out for single combat at Badr and was killed.", sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, sources: [source/ibn-hisham-saqqa] }
+relations:
+  - { type: born_in, target: place/mecca, confidence: medium, note: "Of Banu Abd Shams of Quraysh in Mecca.", sources: [source/ibn-hisham-saqqa] }
+  - { type: died_in, target: place/badr, sources: [source/ibn-hisham-saqqa] }
+  - { type: child_of, target: person/utba-ibn-rabia }
+  - { type: member_of, target: group/quraysh }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/ibn-hisham-saqqa, source/ibn-sad-tabaqat-bewley]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

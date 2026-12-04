@@ -34,6 +34,7 @@ born: { edtf: "1281", calendar: julian, precision: year, note: "From Wikidata Q1
 relations:
   - { type: born_in, target: place/velefique, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/almeria, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - {type: died_in, target: place/almer-a, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q108758330

@@ -10,6 +10,9 @@ names:
 - kind: full
   lang: ar
   value: عقبة بن عامر بن نابي بن زيد بن حرام بن كعب بن غنم بن كعب بن سلمة الأنصاري السلمي
+- kind: full
+  lang: ar
+  value: عقبة بن عامر بن نابي الخزرجي
 gender: male
 roles:
 - companion
@@ -42,9 +45,18 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
+- value: sunni
+  basis: tradition
+  start:
+    edtf: '0621'
+  sources:
+  - source/mubarakpuri-raheeq
 died: { edtf: "0632/0634", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba; Usd al-Ghaba" }
 relations:
-- { type: died_in, target: place/al-yamama, sources: [source/ibn-hajar-isaba] }
+- type: died_in
+  target: place/al-yamama
+  sources:
+  - source/ibn-hajar-isaba
 - type: member_of
   target: group/banu-salima
   sources:
@@ -53,6 +65,7 @@ relations:
   target: event/pledges-of-aqaba
   sources:
   - source/ibn-hajar-isaba
+  - source/mubarakpuri-raheeq
 - type: participated_in
   target: event/battle-of-badr
   sources:
@@ -65,6 +78,15 @@ relations:
   target: event/battle-of-the-trench
   sources:
   - source/ibn-hajar-isaba
+- type: lived_in
+  target: place/medina
+  note: من بني حرام من الخزرج بيثرب.
+  sources:
+  - source/mubarakpuri-raheeq
+- type: member_of
+  target: group/ansar
+- type: member_of
+  target: group/khazraj
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 6149، ص 1042
@@ -78,6 +100,9 @@ provenance:
     source: Additive metadata from the existing Arabic museum record and its defined citations. Original facts, dates, relations, statuses and attribution are preserved; no new source-page research.
 sources:
 - source/ibn-hajar-isaba
+- source/mubarakpuri-raheeq
+- source/ibn-hisham-sira
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment

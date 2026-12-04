@@ -19,11 +19,22 @@ roles: [ruler]
 traditions: [other]
 died: { edtf: "1218", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Juwayni / EI2" }
 relations:
-- { type: lived_in, target: place/khwarizm, confidence: low, note: "Associated with خوارزم per the record's own summary text; relation type pending review.", sources: [source/wikidata] }
+- type: lived_in
+  target: place/khwarizm
+  confidence: low
+  note: Associated with خوارزم per the record's own summary text; relation type pending review.
+  sources:
+  - source/wikidata
 - type: fought
   target: person/genghis-khan
   sources:
   - source/tarikh-ibn-khaldun-ibar
+- type: lived_in
+  target: place/khwarazm
+  confidence: low
+  note: Associated with خوارزم per the record's own summary text; relation type pending review.
+  sources:
+  - source/wikidata
 wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [persia-central-asia]

@@ -22,4 +22,10 @@ provenance:
   run: prose-gaps-vast-54
 sources: [source/shadharat-dhahab, source/siyar-alam-nubala-ideas-house]
 status: {review: published, completeness: 3}
-relations: []
+relations:
+- type: lived_in
+  target: place/iraq
+  confidence: low
+  note: The only place named in the record; specific residence or role there is assumed from context but not separately documented.
+  sources:
+  - source/shadharat-dhahab

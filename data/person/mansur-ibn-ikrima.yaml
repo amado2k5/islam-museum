@@ -1,0 +1,24 @@
+id: person/mansur-ibn-ikrima
+class: person
+label: { en: "Mansur ibn Ikrima", ar: "منصور بن عكرمة" }
+names:
+  - { kind: full, lang: ar, value: "منصور بن عكرمة بن عامر بن هاشم بن عبد مناف بن عبد الدار القرشي" }
+gender: male
+floruit: { edtf: "061X", calendar: julian, precision: decade, status: tradition }
+summary:
+  en: "The Qurashi of Banu Abd al-Dar who wrote the boycott document hung in the Kaaba against Banu Hashim and Banu al-Muttalib; tradition reports the Prophet prayed against him and his hand withered."
+  ar: "القرشي العبدري الذي كتب صحيفة مقاطعة بني هاشم وبني المطلب وعُلقت في جوف الكعبة؛ يُروى أن النبي دعا عليه فشُلت يده."
+wings: [people]
+themes: [converts-and-leavers]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: persecutor, status: tradition, note: "Wrote the boycott document against the Prophet's clan.", sources: [source/ibn-hisham-saqqa, source/mubarakpuri-raheeq] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, note: "Acted for Meccan Quraysh in the boycott; no conversion is recorded of him." }
+relations:
+  - { type: lived_in, target: place/mecca, note: "A Qurashi of Banu Abd al-Dar in Mecca.", sources: [source/ibn-hisham-saqqa] }
+  - { type: member_of, target: group/quraysh }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment; boycott narrative in Ibn Hisham and al-Raheeq" }
+sources: [source/ibn-hisham-saqqa, source/mubarakpuri-raheeq]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

@@ -24,3 +24,4 @@ status:
 died: { edtf: "838", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Tabari" }
 relations:
   - { type: died_in, target: place/manbij, note: "al-Zirikli, al-A'lam vol. 3 p. 262: imprisoned by al-Mu'tasim until he died at Manbij.", sources: [source/al-aalam], confidence: medium }
+  - {type: died_in, target: place/samarra, note: Al-Ma'mun's son imprisoned by al-Mu'tasim during the Amorium campaign; died within the year — location of confinement inferred as the caliphal seat., sources: [source/muruj-al-dhahab], confidence: low}

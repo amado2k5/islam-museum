@@ -18,6 +18,7 @@ died: { edtf: "1124-03", hijri: "0518-02", calendar: julian, precision: month, s
 relations:
   - { type: born_in, target: place/baghdad, sources: [source/shadharat-dhahab, source/wafayat-ayan] }
   - { type: died_in, target: place/baghdad, sources: [source/shadharat-dhahab, source/wafayat-ayan] }
+  - {type: lived_in, target: place/al-fathel, confidence: low, note: Associated with الفضل per the record's own summary text; relation type pending review., sources: [source/wafayat-ayan]}
 provenance:
   layer: own-research
   source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 6 p. 93; Ibn Khallikan, Wafayat al-A'yan, vol. 1 p. 149"

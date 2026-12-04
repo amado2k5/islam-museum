@@ -33,8 +33,17 @@ relations:
   - { type: member_of, target: group/ansar, note: "al-Isaba p. 772", sources: [source/ibn-hajar-isaba] }
   - { type: member_of, target: group/muhajirun, note: "stayed at Mecca then emigrated with the Prophet — an Ansari Muhajiri, martyred (al-Isaba p. 772)", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/pledges-of-aqaba, note: "spoke at the second Aqaba (al-Isaba p. 772)", sources: [source/ibn-hajar-isaba] }
-sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/ibn-hajar-isaba]
-status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 143, 150, 153" }
+  - {type: lived_in, target: place/medina, sources: [source/mubarakpuri-raheeq]}
+  - {type: died_in, target: place/medina, confidence: low, note: Reports place his death in the Prophet's lifetime at Medina., sources: [source/ibn-sad-tabaqat-bewley]}
+sources:
+- source/mubarakpuri-raheeq
+- source/ibn-hisham-sira
+- source/ibn-hajar-isaba
+- source/ibn-sad-tabaqat-bewley
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum pp. 143, 150, 153; Devin person-place enrichment
 provenance:
   layer: own-research
   source: "al-Raheeq al-Makhtum (source/mubarakpuri-raheeq), pp. 143, 150, 153 — as recorded in this record's status.generated_by"

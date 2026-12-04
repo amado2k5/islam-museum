@@ -1,0 +1,33 @@
+id: person/thomas-aquinas
+class: person
+label: { en: "Thomas Aquinas", ar: "توما الأكويني" }
+names:
+  - { kind: full, lang: la, value: "Thomas de Aquino" }
+  - { kind: full, lang: ar, value: "توما الأكويني" }
+gender: male
+born: { edtf: "1225~", calendar: julian, precision: year, status: historical, note: "Born at his family's castle of Roccasecca in the kingdom of Sicily.", sources: [source/sep-aquinas] }
+died: { edtf: "1274-03-07", calendar: julian, precision: day, status: historical, note: "Died at the Cistercian abbey of Fossanova on the way to the Second Council of Lyon.", sources: [source/sep-aquinas] }
+roles: [theologian, philosopher, scholar]
+traditions: [other]
+summary:
+  en: "A Dominican friar and the most influential scholastic theologian of the Latin Middle Ages; his Summa Theologiae met the Muslim philosophical tradition — above all Avicenna and Averroes — across every page, quoting it to agree, to correct and to build."
+  ar: "راهب دومينيكاني وأعظم متكلمي مدرسية الغرب اللاتيني في العصور الوسطى؛ التقت السومة اللاهوتية له بتراث الفلاسفة المسلمين — لا سيما ابن سينا وابن رشد — في كل باب، ينقل عنه موافقًا أو مصححًا أو بانيًا."
+wings: [people]
+themes: [philosophy-and-logic]
+periods: []
+regions: [andalus-europe]
+story_roles:
+  - { role: scholar, status: historical, sources: [source/sep-aquinas] }
+faith:
+  - { value: other, basis: documented, note: "Roman Catholic Dominican friar; canonised 1323.", sources: [source/sep-aquinas] }
+relations:
+  - { type: born_in, target: place/roccasecca, sources: [source/sep-aquinas] }
+  - { type: lived_in, target: place/naples, start: { edtf: "1239~" }, end: { edtf: "1244~" }, note: "درس بجامعة نابولي ثم أقام في ديرها.", sources: [source/sep-aquinas] }
+  - { type: lived_in, target: place/paris, start: { edtf: "1245~" }, end: { edtf: "1259~" }, note: "درّس بالجامعة في باريس في مناسبتين.", sources: [source/sep-aquinas] }
+  - { type: lived_in, target: place/cologne, start: { edtf: "1248~" }, end: { edtf: "1252~" }, confidence: medium, note: "تتلمذ على ألبرتوس ماغنوس بكولونيا ثم درّس فيها لاحقًا.", sources: [source/sep-aquinas] }
+  - { type: lived_in, target: place/naples, start: { edtf: "1272~" }, end: { edtf: "1274" }, note: "أسس مدرسة الدومينيكان بنابولي في آخر أعوامه.", sources: [source/sep-aquinas] }
+  - { type: died_in, target: place/fossanova, start: { edtf: "1274-03-07" }, sources: [source/sep-aquinas] }
+  - { type: buried_in, target: place/toulouse, confidence: medium, note: "نُقلت رفاته إلى دير اليعاقبة بتولوز.", sources: [source/sep-aquinas] }
+sources: [source/sep-aquinas]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }

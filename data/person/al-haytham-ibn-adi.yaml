@@ -30,3 +30,4 @@ born: { edtf: "747", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "822", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Haytham b. Adi' / S. Leder; 130–207 AH) Confirmed on 13 November 2026 against Wikidata Q27546923 (P570, a statement with a reference), item revision 2563762536.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/kufa, note: "Ibn al-Imad, Shadharat al-Dhahab, vol. 3 p. 39: al-Ta'i al-Kufi; replaces a Mosul edge made from the nisba of Ishaq al-Mawsili, another man named in al-Fihrist.", sources: [source/shadharat-dhahab], confidence: medium }
+  - {type: lived_in, target: place/mosul, note: 'Place association from the person''s nisba/name ⁦(الموصلي)⁩; denotes association, not proven residence.', sources: [source/muruj-al-dhahab, source/fihrist-ibn-al-nadim], confidence: low}

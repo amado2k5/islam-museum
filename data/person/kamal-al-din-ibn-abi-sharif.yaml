@@ -33,8 +33,8 @@ occupations:
     note: "merge-map link from role 'jurist', Job Browser linking wave 39"
     sources: [source/shadharat-dhahab, source/alam-zirikli-dar-al-ilm-2002]
 relations:
-  - { type: born_in, target: place/jerusalem, note: "al-Zirikli, al-A'lam, vol. 7 p. 53: of the people of Bayt al-Maqdis by birth and death", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-ebu-serif-kemaleddin], confidence: high }
-  - { type: died_in, target: place/jerusalem, note: "al-Zirikli, al-A'lam, vol. 7 p. 53", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-ebu-serif-kemaleddin], confidence: high }
+  - {type: born_in, target: place/jerusalem, note: 'al-Zirikli, al-A''lam, vol. 7 p. 53: of the people of Bayt al-Maqdis by birth and death', sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-ebu-serif-kemaleddin, source/wikidata], confidence: high}
+  - {type: died_in, target: place/jerusalem, note: 'al-Zirikli, al-A''lam, vol. 7 p. 53', sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-ebu-serif-kemaleddin, source/wikidata], confidence: high}
   - { type: lived_in, target: place/misr, note: "al-Zirikli, al-A'lam, vol. 7 p. 53: he taught and issued fatwas in his city and in Egypt; his Fara'id draft was finished at his house in Cairo in 889 AH", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
   - { type: lived_in, target: place/cairo, sources: [source/tdv-ibn-ebu-serif-kemaleddin] }
 sources: [source/shadharat-dhahab, source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-ebu-serif-kemaleddin]

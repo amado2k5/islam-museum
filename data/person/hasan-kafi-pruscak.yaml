@@ -50,3 +50,5 @@ relations:
   - { type: died_in, target: place/ak-hisar, note: "Place link from Wikidata; al-Zirikli, al-A'lam, vol. 2 p. 194, confirms he died in Aqhisar.", sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/bosnia, note: "al-Zirikli, al-A'lam, vol. 2 p. 194: a man of Bosnia", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/istanbul, note: "al-Zirikli, al-A'lam, vol. 2 p. 194: he was educated at the Porte (al-Asitana)", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
+  - {type: born_in, target: place/prusac, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
+  - {type: died_in, target: place/prusac, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}

@@ -43,3 +43,4 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: lived_in, target: place/bataih, note: "Lived at the village of Umm Ubayda in the Bata'ih and died there (Ibn Khallikan, vol. 1 pp. 171-172; al-Zirikli, vol. 1 p. 174); the earlier edge to the Maghreb recorded only his Maghribi origin (Ibn Qadi Shuhba), not a residence.", sources: [source/wafayat-ayan, source/al-aalam], confidence: high }
   - { type: lived_in, target: place/wasit, note: "Studied jurisprudence and literature at Wasit (al-Zirikli, vol. 1 p. 174).", sources: [source/al-aalam], confidence: medium }
+  - {type: lived_in, target: place/maghreb, note: 'Place association from the person''s nisba/name ⁦(مغربي)⁩; denotes association, not proven residence.', sources: [source/shadharat-dhahab], confidence: low}

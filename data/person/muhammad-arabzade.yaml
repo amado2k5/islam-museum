@@ -26,6 +26,7 @@ relations:
   - { type: died_in, target: place/south-aegean-region, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q173616); al-Zirikli, al-A'lam, vol. 7 p. 59, says the ship was passing Rhodes." }
   - { type: lived_in, target: place/bursa, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high, note: "al-Zirikli, al-A'lam, vol. 7 p. 59: taught in Bursa; banished there for two years." }
   - { type: lived_in, target: place/istanbul, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high, note: "al-Zirikli, al-A'lam, vol. 7 p. 59: taught in Istanbul." }
+  - {type: born_in, target: place/antakya, sources: [source/wikidata], confidence: medium, note: Wikidata P19 place of birth (Wikidata Q80561)}
 sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q57883498

@@ -1,0 +1,28 @@
+id: person/bisbas-ibn-amr
+class: person
+label: { en: "Bisbas ibn Amr", ar: "بسباس بن عمرو الجهني" }
+names:
+  - { kind: full, lang: ar, value: "بسباس بن عمرو الجهني، ويقال بسيسة بن عمرو" }
+gender: male
+roles: [companion]
+traditions: [sunni]
+summary:
+  en: "A Companion of Juhayna, client (halif) of an Ansari clan of Yathrib, whom the Prophet sent with Uday ibn Abi al-Zaghba to spy out Abu Sufyan's caravan before Badr; he witnessed Badr and Uhud and left no offspring."
+  ar: "صحابي جهني، حليف لبني ساعدة من الأنصار بيثرب؛ بعثه النبي مع عدي بن أبي الزغباء يستطلع خبر عير أبي سفيان قبل بدر، وشهد بدراً وأحداً، ولم يُعقب."
+wings: [people]
+themes: [battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: companion, status: tradition, sources: [source/sahih-muslim, source/tabaqat-ibn-sad] }
+faith:
+  - { value: sunni, basis: tradition, note: "Companion; recorded under the museum's Sunni frame (docs/scope.md)." }
+relations:
+  - { type: born_in, target: place/medina, confidence: medium, note: "A Juhayna man settled at Yathrib as client of an Ansari clan.", sources: [source/tabaqat-ibn-sad] }
+  - { type: lived_in, target: place/medina, sources: [source/sahih-muslim] }
+  - { type: traveled_to, target: place/badr, note: "Sent ahead toward Badr with Uday ibn Abi al-Zaghba to reconnoitre Abu Sufyan's caravan; then witnessed the battle.", sources: [source/sahih-muslim, source/ibn-hisham-saqqa] }
+  - { type: member_of, target: group/ansar, note: "By clientage (hilf) to an Ansari clan of Yathrib, though himself of Juhayna.", sources: [source/tabaqat-ibn-sad] }
+  - { type: participated_in, target: event/battle-of-badr, role: scout, sources: [source/ibn-hisham-saqqa, source/sahih-muslim] }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment; Sahih Muslim hadith of Anas and Ibn Ishaq's Badr account" }
+sources: [source/sahih-muslim, source/ibn-hisham-saqqa, source/tabaqat-ibn-sad]
+status: { review: draft, completeness: 2, generated_by: "Devin person-place enrichment" }

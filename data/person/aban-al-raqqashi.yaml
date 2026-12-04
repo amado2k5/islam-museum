@@ -25,3 +25,4 @@ died: { edtf: "0815", hijri: "0200", calendar: julian, precision: year, status: 
 relations:
   - { type: lived_in, target: place/basra, confidence: medium, note: "Al-Zirikli calls him a poet of the people of Basra. {cite:al-aalam vol. 1 p. 27}", sources: [source/al-aalam] }
   - { type: lived_in, target: place/baghdad, confidence: medium, note: "He moved to Baghdad and attached himself to the Barmakids. {cite:al-aalam vol. 1 p. 27}", sources: [source/al-aalam] }
+  - {type: lived_in, target: place/raqqa, note: Nisba al-Raqqashi indicates association with Raqqa; residence not separately attested., sources: [source/fihrist-ibn-al-nadim], confidence: low}

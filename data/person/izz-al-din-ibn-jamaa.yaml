@@ -25,6 +25,7 @@ relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place. al-Zirikli, vol. 4 p. 26, calls him later Egyptian.", sources: [source/shadharat-dhahab, source/alam-zirikli-dar-al-ilm-2002] }
   - { type: born_in, target: place/damascus, confidence: high, note: "al-Zirikli, al-A'lam, vol. 4 p. 26: Damascene by birth, of Hama origin.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: died_in, target: place/mecca, confidence: high, note: "al-Zirikli, vol. 4 p. 26: he lived beside the Holy Places in the Hijaz and died in Mecca.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/shadharat-dhahab]}
 sources: [source/shadharat-dhahab, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q22685882

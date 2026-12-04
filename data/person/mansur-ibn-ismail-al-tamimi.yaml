@@ -14,6 +14,7 @@ summary:
 wings: [people]
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with مصر per the record's own text; relation type pending review.", sources: [source/tabaqat-fuqaha-abbas-1981] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Associated with مصر per the record's own text; relation type pending review., sources: [source/tabaqat-fuqaha-abbas-1981]}
 sources: [source/tabaqat-fuqaha-abbas-1981]
 provenance:
   layer: "own-research"

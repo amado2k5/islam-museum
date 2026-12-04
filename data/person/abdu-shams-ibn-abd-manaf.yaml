@@ -1,0 +1,27 @@
+id: person/abdu-shams-ibn-abd-manaf
+class: person
+label: { en: "Abd Shams ibn Abd Manaf", ar: "عبد شمس بن عبد مناف" }
+names:
+  - { kind: full, lang: ar, value: "عبد شمس بن عبد مناف بن قصي" }
+gender: male
+roles: [notable, merchant]
+traditions: [sunni]
+summary:
+  en: "A son of Abd Manaf ibn Qusayy and eponymous ancestor of the Banu Abd Shams, from whom the Umayyads descend; remembered in the genealogy of Quraysh as the brother of Hashim."
+  ar: "ابن عبد مناف بن قصي، ومنه تنسب بنو عبد شمس الذين ينتسب إليهم بنو أمية، وهو أخو هاشم بن عبد مناف في نسب قريش."
+wings: [people]
+periods: [period/pre-islamic-arabia]
+regions: [arabia]
+story_roles:
+  - { role: official, status: tradition, note: "Counted among the leading sons of Abd Manaf of Quraysh.", sources: [source/ibn-ishaq-guillaume] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, note: "Pre-Islamic Meccan milieu.", sources: [source/ibn-ishaq-guillaume] }
+relations:
+  - { type: born_in, target: place/mecca, confidence: medium, note: "Of the Quraysh of Mecca.", sources: [source/ibn-ishaq-guillaume] }
+  - { type: lived_in, target: place/mecca, sources: [source/ibn-ishaq-guillaume] }
+  - { type: died_in, target: place/mecca, confidence: medium, sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: child_of, target: person/abd-manaf-ibn-qusayy }
+  - { type: member_of, target: group/quraysh }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/watt-1953-mecca]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

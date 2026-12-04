@@ -28,6 +28,7 @@ occupations:
     sources: [source/muntazam-ibn-al-jawzi]
 relations:
   - { type: traveled_to, target: place/baghdad, confidence: high, note: "Ibn al-Jawzi, al-Muntazam, vol. 13 p. 184: came to Baghdad on pilgrimage in 292 AH", sources: [source/muntazam-ibn-al-jawzi] }
+  - {type: lived_in, target: place/baghdad, confidence: low, note: Associated with بغداد per the record's own summary text; relation type pending review., sources: [source/muntazam-ibn-al-jawzi]}
 sources: [source/muntazam-ibn-al-jawzi]
 provenance:
   layer: own-research

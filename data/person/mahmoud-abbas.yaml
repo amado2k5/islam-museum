@@ -39,6 +39,8 @@ relations:
   - { type: lived_in, target: place/lebanon, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-mahmoud-abbas] }
   - { type: lived_in, target: place/tunisia, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-mahmoud-abbas] }
   - { type: successor_of, target: person/yasser-arafat, sources: [source/wikipedia-mahmoud-abbas-en, source/wikipedia-yasser-arafat-en] }
+  - {type: born_in, target: place/safed, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-mahmoud-abbas]}
+  - {type: lived_in, target: place/safed, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-mahmoud-abbas]}
 wings: [people, living]
 regions: [levant-iraq]
 external_ids: { wikidata: "Q127998", viaf: "118583035" }

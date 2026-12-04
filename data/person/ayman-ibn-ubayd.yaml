@@ -28,6 +28,14 @@ relations:
   - { type: child_of, target: person/umm-ayman }
   - { type: participated_in, target: event/battle-of-hunayn, role: martyr, sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa] }
+  - {type: born_in, target: place/aksum, confidence: medium, note: 'Born to Umm Ayman and Ubayd ibn Zayd in Abyssinia, where his parents had emigrated among the early Muslims; the biographical tradition places his birth there.', sources: [source/tabaqat-ibn-sad]}
+  - {type: lived_in, target: place/medina, note: Resident of Medina in the Prophet's community., sources: [source/ibn-hisham-saqqa]}
+  - {type: died_in, target: place/wadi-hunayn, note: 'Killed fighting around the Prophet at Hunayn, Shawwal 8 AH.', sources: [source/ibn-hisham-saqqa]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 88, 101", generated_by: "Devin (SWE-2 Flash High)", model: "SWE-2 Flash High", run: "prose-fill-persons-batch52" }
-sources: [source/ibn-hisham-saqqa]
-status: { review: published, completeness: 3 }
+sources:
+- source/ibn-hisham-saqqa
+- source/tabaqat-ibn-sad
+status:
+  review: published
+  completeness: 3
+  generated_by: Devin; mined from Ibn Hisham juz' 4 pp. 88, 101; place relations added (Devin person-place enrichment)

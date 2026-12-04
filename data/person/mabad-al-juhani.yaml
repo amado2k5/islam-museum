@@ -14,6 +14,7 @@ died: { edtf: "699", hijri: "0080", calendar: gregorian, precision: year, status
 relations:
   - { type: lived_in, target: place/basra, sources: [source/al-aalam] }
   - { type: lived_in, target: place/medina, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/balkh, confidence: low, note: Associated with بلخ per the record's own text; relation type pending review., sources: [source/fihrist-ibn-al-nadim]}
 sources: [source/fihrist-ibn-al-nadim, source/al-aalam]
 status:
   review: published

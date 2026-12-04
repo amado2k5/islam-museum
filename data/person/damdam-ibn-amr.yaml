@@ -1,0 +1,24 @@
+id: person/damdam-ibn-amr
+class: person
+label: { en: "Damdam ibn Amr", ar: "ضمضم بن عمرو الغفاري" }
+names:
+  - { kind: full, lang: ar, value: "ضمضم بن عمرو الغفاري" }
+gender: male
+floruit: { edtf: "0624", calendar: julian, precision: year, status: tradition }
+summary:
+  en: "The Ghifari rider whom Abu Sufyan hired before Badr to race ahead to Mecca and rouse Quraysh; he entered the valley crying 'the caravan, the caravan!' with his camel's nose cut and his shirt torn."
+  ar: "رجل غفاري استأجره أبو سفيان قبل بدر فسبق إلى مكة يستنفر قريشاً على عيرهم، فدخل بطن الوادي يصرخ وقد جدع بعيره وحوّل رحله وشقّ قميصه."
+wings: [people]
+themes: [battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: collaborator, status: tradition, note: "Carried Abu Sufyan's call for aid to Mecca in Ramadan 2 AH as a hired messenger.", sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, note: "No report of his conversion is recorded; he acted as a hired messenger of the Meccan caravan." }
+relations:
+  - { type: traveled_to, target: place/mecca, note: "Rode ahead to Mecca in Ramadan 2 AH to summon Quraysh to rescue Abu Sufyan's caravan.", sources: [source/ibn-hisham-saqqa, source/mubarakpuri-raheeq] }
+  - { type: member_of, target: group/banu-ghifar }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment; Ibn Ishaq's Badr account via Ibn Hisham" }
+sources: [source/ibn-hisham-saqqa, source/mubarakpuri-raheeq]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

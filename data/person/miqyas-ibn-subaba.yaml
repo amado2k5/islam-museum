@@ -23,6 +23,7 @@ story_roles:
   - { role: left-islam, status: tradition, note: "قتل الأنصاري بعد أخذ الدية وارتد إلى قريش مشركًا ⁦(ابن هشام 4/52)⁩.", sources: [source/ibn-hisham-saqqa] }
   - { role: victim, status: tradition, note: "أمر النبي بقتله وقُتل بالسوق قتله نميلة بن عبد الله ⁦(ابن هشام 4/53)⁩.", sources: [source/ibn-hisham-saqqa] }
 relations:
+  - {type: lived_in, target: place/mecca, note: A Qurashi of Mecca; he was killed in its market on the day of the Conquest., sources: [source/ibn-hisham-saqqa]}
   - { type: member_of, target: group/quraysh }
   - { type: died_in, target: place/mecca }
   - { type: participated_in, target: event/fath-mecca-proscribed-persons, role: executed-apostate, sources: [source/ibn-hisham-saqqa] }

@@ -17,5 +17,21 @@ periods: [period/buyid-seljuk-fatimid-era]
 provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 8 p. 140; Ibn Khallikan, Wafayat al-A'yan, vol. 6 pp. 243-244", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
 sources: [source/wafayat-ayan, source/al-aalam]
 status: {review: published, completeness: 3}
-relations: [{type: died_in, target: place/baghdad, sources: [source/wafayat-ayan, source/al-aalam]}, {type: buried_in, target: place/al-harbiyya, sources: [source/wafayat-ayan], note: "Buried the next day in a tomb of his own."}]
+relations:
+- type: died_in
+  target: place/baghdad
+  sources:
+  - source/wafayat-ayan
+  - source/al-aalam
+- type: buried_in
+  target: place/al-harbiyya
+  sources:
+  - source/wafayat-ayan
+  note: Buried the next day in a tomb of his own.
+- type: lived_in
+  target: place/al-harbiyya
+  confidence: low
+  note: The only place named in the record; specific residence or role there is assumed from context but not separately documented.
+  sources:
+  - source/wafayat-ayan
 names: [{kind: full, lang: ar, value: "يحيى بن أبي القاسم عبد الله بن محمد بن المعمر بن جعفر"}, {kind: kunya, lang: ar, value: "أبو الفضل"}, {kind: laqab, lang: ar, value: "زعيم الدين"}]

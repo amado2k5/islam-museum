@@ -36,3 +36,4 @@ relations:
   - { type: ruler_of, target: place/misr, confidence: high, note: "al-Zirikli, al-A'lam, vol. 7 p. 211: al-Mu'tazz gave him the command of Egypt in 253 AH; replaces the draft card's lived_in edge, whose target (place/khaqan) came from his father's name, not from a place.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: died_in, target: place/misr, confidence: high, note: "al-Zirikli, al-A'lam, vol. 7 p. 211: died in Egypt while in office", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: traveled_to, target: place/alexandria, confidence: high, note: "al-Zirikli, al-A'lam, vol. 7 p. 211: sent in 252 AH to put down a revolt at Alexandria", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: lived_in, target: place/khaqan, confidence: low, note: The only place named in the record; specific residence or role there is assumed from context but not separately documented., sources: [source/kamil-ibn-al-athir]}

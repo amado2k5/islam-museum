@@ -26,11 +26,19 @@ born: { edtf: "586~", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "0657~", hijri: "0037", calendar: julian, precision: year, status: tradition, derived: true, note: "Died at Kufa as Ali returned from Siffin, and Ali prayed over him; a report of 19 AH is weaker (al-Isaba p. 382); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
 relations:
   - { type: born_in, target: place/najd, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: died_in, target: place/kufa, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - {type: died_in, target: place/kufa, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata, source/tabaqat-ibn-sad]}
   - { type: participated_in, target: event/al-dawa-al-sirriyya, role: "من أوائل المسلمين", sources: [source/mubarakpuri-raheeq] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira]}
+  - {type: born_in, target: place/kufa, confidence: medium, note: 'An Arab of Tamim from the Sawad of Kufa, enslaved and sold in Mecca.', sources: [source/tabaqat-ibn-sad]}
+  - {type: lived_in, target: place/mecca, note: 'Enslaved in Mecca, where he was tortured for his Islam until freed.', sources: [source/mubarakpuri-raheeq, source/tabaqat-ibn-sad]}
+  - {type: lived_in, target: place/medina, note: Emigrated to Medina and attended Badr and the battles., sources: [source/tabaqat-ibn-sad]}
+  - {type: lived_in, target: place/kufa, note: Settled in Kufa among the companions of Ali., sources: [source/tabaqat-ibn-sad]}
 external_ids: { wikidata: "Q1147560" }
-sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/islamenc]
+sources:
+- source/mubarakpuri-raheeq
+- source/ibn-hisham-sira
+- source/islamenc
+- source/tabaqat-ibn-sad
 status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 75-76" }
 provenance:
   layer: own-research

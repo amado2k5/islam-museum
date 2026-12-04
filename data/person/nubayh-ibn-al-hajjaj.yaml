@@ -1,0 +1,28 @@
+id: person/nubayh-ibn-al-hajjaj
+class: person
+label: { en: "Nubayh ibn al-Hajjaj", ar: "نبيه بن الحجاج" }
+names:
+  - { kind: full, lang: ar, value: "نبيه بن الحجاج بن عامر السهمي القرشي" }
+gender: male
+died: { edtf: "0624-03", hijri: "0002-09", calendar: julian, precision: month, status: tradition, note: "Killed at Badr, Ramadan 2 AH; Ibn Hisham names Hamza and Sa'd ibn Abi Waqqas as sharing the blow.", sources: [source/ibn-hisham-saqqa] }
+summary:
+  en: "A nobleman of Banu Sahm of Quraysh who, with his brother Munabbih, was among the sharpest mockers of the Prophet; he marched to Badr with Munabbih and his nephew al-As and was killed there."
+  ar: "من أعيان بني سهم بمكة، كان هو وأخوه منبه من أشد المستهزئين بالنبي والمؤذين له؛ خرج إلى بدر فقُتل فيها."
+wings: [people]
+themes: [battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: military-opponent, status: tradition, note: "Fought with Quraysh at Badr and was killed there.", sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, note: "Died on the Meccan side at Badr." }
+relations:
+  - { type: born_in, target: place/mecca, sources: [source/ibn-hisham-saqqa] }
+  - { type: lived_in, target: place/mecca, sources: [source/ibn-hisham-saqqa] }
+  - { type: died_in, target: place/badr, sources: [source/ibn-hisham-saqqa] }
+  - { type: member_of, target: group/quraysh }
+  - { type: sibling_of, target: person/munabbih-ibn-al-hajjaj, sources: [source/ibn-hisham-saqqa] }
+  - { type: participated_in, target: event/battle-of-badr, role: meccan-combatant, sources: [source/ibn-hisham-saqqa] }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment; Ibn Ishaq's Badr lists via Ibn Hisham" }
+sources: [source/ibn-hisham-saqqa]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

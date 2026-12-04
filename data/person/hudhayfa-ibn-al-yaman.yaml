@@ -43,6 +43,7 @@ relations:
   - { type: member_of, target: group/ansar }
   - { type: participated_in, target: event/battle-of-the-trench, role: "عين الاستخبارات ليلة الريح", sources: [source/mubarakpuri-raheeq, source/sahih-muslim] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira]}
+  - {type: died_in, target: place/ctesiphon, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 external_ids: { wikidata: "Q1145300" }
 sources: [source/mubarakpuri-raheeq, source/sahih-muslim, source/ibn-hisham-sira, source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/sahih-al-bukhari, source/assabile-omar-abdelkafy, source/assabile-mosaad-anwar, source/assabile-mustafa-hosny, source/ibn-hajar-isaba, source/islamenc]
 importance: 2

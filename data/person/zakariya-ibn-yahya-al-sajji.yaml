@@ -16,9 +16,9 @@ wings: [people]
 relations:
   - { type: student_of, target: person/al-rabi-ibn-sulayman-al-muadhdhin, role: "أخذ عن الربيع ⁦(PDF ص55)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/al-muzani, role: "أخذ عن المزني ⁦(PDF ص55)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
-
   - { type: lived_in, target: place/basra, confidence: medium, note: "Ibn al-Imad calls him the hadith scholar of Basra and says he died there (vol. 4 p. 36); replaces the earlier edge to place/busra (Bosra), a misreading of the nisba al-Basri.", sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/basra, sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/busra, confidence: low, note: Association inferred from the nisba 'البصري'; specific birthplace or residence is not individually documented., sources: [source/tabaqat-fuqaha-abbas-1981]}
 sources: [source/tabaqat-fuqaha-abbas-1981, source/shadharat-dhahab]
 provenance:
   layer: own-research

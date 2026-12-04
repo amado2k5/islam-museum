@@ -15,6 +15,7 @@ wings: [people]
 periods: [period/abbasid-early]
 relations:
   - { type: lived_in, target: place/qayrawan, note: "Place association from the nisba al-Qayrawani; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - {type: lived_in, target: place/rayy, confidence: low, note: Associated with الري per the record's own text; relation type pending review., sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
   source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 4 p. 385 (year 371 AH)"

@@ -23,6 +23,7 @@ died: { edtf: "1511", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: born_in, target: place/hama, confidence: high, note: "Ibn al-Imad: born at Hama in 840 AH (Shadharat vol. 10 p. 115). The earlier link to Iraq was wrong.", sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/damascus, confidence: high, sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/iraq, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/al-aalam]}
 sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q28713184

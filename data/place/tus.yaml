@@ -13,8 +13,18 @@ summary:
 regions: [persia-central-asia]
 wings: [place]
 external_ids: { wikidata: "Q681427", idai: "2110058", althurayya: "TUS_594E364N_S" }
-sources: [source/futuh-buldan-maarif-1407, source/farghani-elements-astronomy, source/wikipedia-tus-iran-en, source/wikidata, source/idai-gazetteer, source/althurayya-gazetteer]
-status: { review: draft, completeness: 1 }
+sources:
+- source/futuh-buldan-maarif-1407
+- source/farghani-elements-astronomy
+- source/wikipedia-tus-iran-en
+- source/wikidata
+- source/idai-gazetteer
+- source/althurayya-gazetteer
+- source/hodgson-1974
+status:
+  review: draft
+  completeness: 1
+  generated_by: Devin person-place enrichment
 provenance:
   layer: own-research
   generated_by: "Devin (SWE-2 High)"
@@ -25,3 +35,5 @@ provenance:
   localization: {"generated_by":"Copilot SDK in VS Code","model":"unknown","run":"explorer-40-subjects-2026-11-04","source":"Urdu title and concise summary restated from this record’s existing Arabic and English metadata and cited sources; no new factual claims."}
 coordinates: [36.479167, 59.509722]
 coordinate_precision: site
+
+coordinate_note: Site of medieval Tus just north of modern Mashhad.

@@ -23,6 +23,7 @@ roles: [jurist, qadi]
 wings: [people]
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with Egypt per the record's own summary text; relation type pending review.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Associated with Egypt per the record's own summary text; relation type pending review., sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]}
 external_ids: { openiti: "0750IbnTurkamani" }
 sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/al-aalam, source/openiti-corpus]
 status:

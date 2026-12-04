@@ -37,3 +37,4 @@ died: { edtf: "1759", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/damascus, note: "Raised in Damascus and died there (al-Zirikli, vol. 1 p. 181); the earlier edge to Anatolia rested on a generic nationality adjective.", sources: [source/al-aalam], confidence: high }
   - { type: died_in, target: place/damascus, sources: [source/al-aalam], confidence: high }
+  - {type: lived_in, target: place/anatolia, note: 'From text: Ottoman (nationality adjective); broad association, flagged for review.', sources: [source/al-aalam], confidence: low}

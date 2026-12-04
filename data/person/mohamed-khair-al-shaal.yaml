@@ -31,6 +31,7 @@ relations:
   - { type: born_in, target: place/damascus, sources: [source/wikipedia-mohamed-khair-al-shaal-ar] }
   - { type: student_of, target: person/ahmed-kuftaro, sources: [source/wikipedia-mohamed-khair-al-shaal-ar] }
   - { type: student_of, target: person/nur-al-din-itr, sources: [source/wikipedia-mohamed-khair-al-shaal-ar] }
+  - {type: born_in, target: place/al-salihiyah, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-mohamed-khair-al-shaal]}
 faith:
   - value: unknown
     basis: unknown

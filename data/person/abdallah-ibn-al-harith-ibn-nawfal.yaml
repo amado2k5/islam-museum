@@ -54,15 +54,21 @@ died:
   sources:
     - source/wikidata
 relations:
-  - type: lived_in
-    target: place/basra
-    note: The Basran notables made him their emir (Siyar, p. 2363).
-    sources:
-      - source/siyar-alam-nubala-ideas-house
-    confidence: high
-  - type: lived_in
-    target: place/medina
-    note: Al-Dhahabi gives his nisba as al-Madani (Siyar, p. 2363); the card's earlier link to Mecca, which read "of Mecca" from a text, was replaced.
-    sources:
-      - source/siyar-alam-nubala-ideas-house
-    confidence: medium
+- type: lived_in
+  target: place/basra
+  note: The Basran notables made him their emir (Siyar, p. 2363).
+  sources:
+  - source/siyar-alam-nubala-ideas-house
+  confidence: high
+- type: lived_in
+  target: place/medina
+  note: Al-Dhahabi gives his nisba as al-Madani (Siyar, p. 2363); the card's earlier link to Mecca, which read "of Mecca" from a text, was replaced.
+  sources:
+  - source/siyar-alam-nubala-ideas-house
+  confidence: medium
+- type: lived_in
+  target: place/mecca
+  note: 'From text: of Mecca'
+  sources:
+  - source/al-aalam
+  confidence: low

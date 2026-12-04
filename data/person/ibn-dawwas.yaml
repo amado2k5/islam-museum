@@ -15,6 +15,7 @@ relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: allied_with, target: person/al-hakim-bi-amr-allah, role: "قاعد في دولته", sources: [source/muntazam-ibn-al-jawzi] }
   - { type: participated_in, target: event/hakim-disappearance-411, sources: [source/muntazam-ibn-al-jawzi] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/muntazam-ibn-al-jawzi]}
 provenance:
   layer: own-research
   source: "المنتظم في تاريخ الملوك والأمم — ابن الجوزي ⁦(ج7، أحداث سنة ٤١١)⁩، قراءة آبل فيجن، مسح AAlexandrina-224011"

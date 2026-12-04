@@ -21,6 +21,7 @@ relations:
   - { type: authored, target: work/ilam-al-sajid, sources: [source/kashf-zunun-furqan] }
   - { type: student_of, target: person/al-isnawi-abd-al-rahim, sources: [source/burhan-dar-al-hadith-2006] }
   - { type: student_of, target: person/siraj-al-din-al-bulqini, sources: [source/burhan-dar-al-hadith-2006] }
+  - {type: died_in, target: place/egypt, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 provenance:
   layer: own-research
   source: "كشف الظنون لحاجي خليفة ⁦(ط الفرقان)⁩ ج١ ص 518 مدخل 1332"

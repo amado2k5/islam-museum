@@ -15,6 +15,7 @@ born: { edtf: "882", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "904", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam (al-Zirikli) Agrees with Wikidata Q707691 (P570, a statement without a reference), item revision 2553924892, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
   - { type: died_in, target: place/al-fustat, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - {type: died_in, target: place/el-fustat, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 provenance:
   layer: own-research
   source: "مروج الذهب للمسعودي ج2 ص 620"

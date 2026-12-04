@@ -13,6 +13,9 @@ names:
 - kind: kunya
   lang: ar
   value: أبو فكيهة
+- kind: alternate
+  lang: ar
+  value: أفلح
 gender: male
 roles:
 - companion
@@ -45,13 +48,17 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
+- value: sunni
+  basis: tradition
+  note: Early convert; recorded under the museum's Sunni frame (docs/scope.md).
 died: { edtf: "625~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Sa'd, al-Tabaqat al-Kubra; Ibn Hajar, al-Isaba" }
 relations:
 - type: lived_in
   target: place/safwan
-  note: "From text: of Safwan"
+  note: 'From text: of Safwan'
   confidence: low
-  sources: [source/ibn-hajar-isaba]
+  sources:
+  - source/ibn-hajar-isaba
 - type: persecuted_by
   target: person/umayya-ibn-khalaf
   sources:
@@ -64,6 +71,25 @@ relations:
   target: person/safwan-ibn-umayya
   sources:
   - source/ibn-hajar-isaba
+- type: born_in
+  target: place/aksum
+  confidence: low
+  note: Described as an Abyssinian slave in the sources; birthplace not specified.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: lived_in
+  target: place/mecca
+  note: Lived in Mecca as a client of Banu Abd al-Dar until freed by Abu Bakr.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: lived_in
+  target: place/medina
+  confidence: medium
+  note: Migrated to Medina after his manumission.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: member_of
+  target: group/early-muslims
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 10444، ص 1745
@@ -72,6 +98,8 @@ provenance:
   run: isaba-batch-9
 sources:
 - source/ibn-hajar-isaba
+- source/ibn-sad-tabaqat-bewley
+- source/ibn-hisham-sira
 status:
   review: draft
   completeness: 2

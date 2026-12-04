@@ -36,3 +36,4 @@ status:
 relations:
   - { type: born_in, target: place/al-karkh, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/cairo, confidence: medium, note: "Place link from Wikidata; pending a second source. al-Zirikli, al-A'lam, vol. 7 p. 61, says only that he died in Egypt.", sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: born_in, target: place/karkh, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}

@@ -26,6 +26,7 @@ story_roles:
 faith:
   - { value: arabian-polytheism, basis: documented, sources: [source/watt-1953-mecca] }
 relations:
+  - {type: lived_in, target: place/mecca, sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley]}
   - { type: born_in, target: place/mecca }
   - { type: died_in, target: place/badr }
   - { type: member_of, target: group/banu-abd-shams }
@@ -35,8 +36,10 @@ relations:
 external_ids:
   wikidata: Q4120630
 sources: [source/ibn-ishaq-guillaume, source/watt-1953-mecca, source/ibn-sad-tabaqat-bewley, source/sahih-al-bukhari, source/tdv-ukbe-b-ebu-muayt]
-status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
-
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; 2026-10-11; Devin person-place enrichment
 education:
   levels: [scholars]
   provenance: { generated_by: "Devin", model: "Devin (Cognition)", run: "education-E5-leveled-b8", note: "Leveled texts restated from this record's own prose in ar, en and ur; draft, pending the founder's review and scholar review of the child levels." }

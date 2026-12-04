@@ -25,8 +25,10 @@ occupations:
 born: { edtf: "713", hijri: "0095", calendar: gregorian, precision: year, status: tradition, sources: [source/tarikh-baghdad-khatib, source/al-aalam] }
 died: { edtf: "794", hijri: "0177", calendar: gregorian, precision: year, status: tradition, sources: [source/al-aalam] }
 relations:
-  - { type: born_in, target: place/bukhara, sources: [source/tarikh-baghdad-khatib, source/al-aalam] }
+  - {type: born_in, target: place/bukhara, sources: [source/tarikh-baghdad-khatib, source/al-aalam, source/wikidata]}
   - { type: died_in, target: place/kufa, sources: [source/al-aalam] }
+  - {type: ruler_of, target: place/kufa, sources: [source/wikidata], confidence: low, note: 'ar: ''أبو عبد الله شريك بن عبد الله بن أبي شريك، وهو الحارث بن أوس بن الحوث بن ذهل بن وهيب بن سعد بن مالك بن ال'}
+  - {type: ruled_over, target: place/al-qadisiyya, sources: [source/wikidata], confidence: low, note: 'ar: ''أبو عبد الله شريك بن عبد الله بن أبي شريك، وهو الحارث بن أوس بن الحوث بن ذهل بن وهيب بن سعد بن مالك بن ال'}
 provenance:
   layer: own-research
   source: "al-Khatib al-Baghdadi, Tarikh Baghdad vol. 9 p. 280; al-Zirikli, al-A'lam, vol. 3 p. 163"

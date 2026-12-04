@@ -40,3 +40,4 @@ occupations:
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
   - { type: lived_in, target: place/basra, confidence: medium, note: "Al-Zirikli: a Maliki jurist of Basra (the nisba al-Basri). {cite:al-aalam vol. 4 p. 193}", sources: [source/al-aalam] }
+  - {type: lived_in, target: place/busra, confidence: low, note: Association inferred from the nisba 'البصري'; specific birthplace or residence is not individually documented., sources: [source/mawsuat-a3lam-ulama-adaba]}

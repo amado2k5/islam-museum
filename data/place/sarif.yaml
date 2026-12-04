@@ -1,0 +1,15 @@
+id: place/sarif
+class: place
+kind: town
+label: { en: "Sarif", ar: "صريف" }
+summary:
+  en: "A watering place on the road between Medina and Mecca, west of the city; the tradition reports Ubayy ibn Khalaf died there of his Uhud wound on the retreat to Mecca."
+  ar: "موضع ماء على الطريق بين المدينة ومكة غرب المدينة؛ تذكر الرواية أن أُبيّ بن خلف مات فيه من جرح أُحد في أثناء الانسحاب إلى مكة."
+wings: [place]
+regions: [arabia]
+coordinates: [24.6, 39.45]
+coordinate_precision: approx
+coordinate_note: "Approximate; a station west of Medina on the Mecca road."
+sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley]
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

@@ -1,0 +1,21 @@
+id: place/ma-r
+class: place
+kind: site
+label: { ar: "مجريط", en: "Maŷrīṭ" }
+summary:
+  ar: "موقع في طائفة طليطلة."
+  en: "Site in Taifa of Toledo."
+wings: [place]
+regions: [andalus-europe]
+coordinates: [40.41489590388089, -3.714537208121797]
+coordinate_precision: approx
+coordinate_note: "Coordinates from Wikidata; community-maintained, treated as approximate until checked against a gazetteer."
+external_ids: { wikidata: "Q116232341" }
+sources: [source/wikidata]
+provenance:
+  layer: own-research
+  source: "Wikidata item Q116232341 (labels, coordinates, country), read via the Wikidata API in the person-place geo-enrichment run."
+  generated_by: "Devin"
+  model: "Devin (Cognition)"
+  run: person-place-geo-b
+status: { review: draft, completeness: 1, generated_by: "Devin" }

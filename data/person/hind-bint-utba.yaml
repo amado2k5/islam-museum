@@ -42,6 +42,8 @@ relations:
   - { type: member_of, target: group/banu-abd-shams }
   - { type: participated_in, target: event/battle-of-uhud, role: inciting-the-meccan-line, sources: [source/ibn-ishaq-guillaume] }
   - { type: participated_in, target: event/conquest-of-mecca, role: convert, sources: [source/ibn-sad-tabaqat-bewley] }
+  - {type: lived_in, target: place/medina, start: {edtf: "0630~"}, confidence: medium, note: After the Conquest she is reported among the pledge-taking women in Medina and appears there in later reports., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: died_in, target: place/medina, confidence: low, note: 'Her death is placed in the caliphate of Umar; Medina is the commonly given place, but the sources are thin.', sources: [source/ibn-sad-tabaqat-bewley]}
 issue: { ar: "كيف تُروى سيرة هند بنت عتبة، وما أثر المصادر في صورتها؟", en: "How is the life of Hind bint Utba told, and how do the sources shape her portrait?" }
 perspectives:
   - tradition: sunni

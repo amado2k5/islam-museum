@@ -25,3 +25,4 @@ sources: [source/wafayat-ayan, source/taqrib-al-tahdhib, source/shadharat-dhahab
 status: { review: published, completeness: 3 }
 relations:
   - { type: lived_in, target: place/medina, note: "Ibn Khallikan, Wafayat al-A'yan vol. 1 p. 282: the seven jurists lived at Medina in one era.", sources: [source/wafayat-ayan], confidence: high }
+  - {type: lived_in, target: place/mecca, note: 'Place association from the person''s nisba/name ⁦(القرشي)⁩; denotes association, not proven residence.', sources: [source/wafayat-ayan, source/taqrib-al-tahdhib], confidence: low}

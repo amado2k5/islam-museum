@@ -47,6 +47,12 @@ relations:
   - source/alam-zirikli-dar-al-ilm-2002
   confidence: high
   note: 'al-Zirikli, al-A''lam, vol. 4 p. 129: died in al-Astana, Istanbul'
+- type: born_in
+  target: place/istanbul
+  sources:
+  - source/wikidata
+  confidence: medium
+  note: Wikidata P19 place of birth (Wikidata Q406)
 sources:
 - source/al-aalam
 - source/alam-zirikli-dar-al-ilm-2002

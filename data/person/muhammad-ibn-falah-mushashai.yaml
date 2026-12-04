@@ -29,6 +29,7 @@ occupations:
     sources: [source/al-aalam]
 relations:
   - { type: born_in, target: place/al-ahwaz, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q170366)" }
+  - {type: born_in, target: place/ahvaz, sources: [source/wikidata], confidence: medium, note: Wikidata P19 place of birth (Wikidata Q170366)}
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q6932870

@@ -25,3 +25,4 @@ sources: [source/shadharat-dhahab]
 status: { review: published, completeness: 3 }
 relations:
   - { type: lived_in, target: place/herat, note: "Place association from the nisba al-Harawi and the village Tiryaq, which Ibn al-Imad places in the villages of Herat; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - {type: lived_in, target: place/tirmidh, note: 'Place association from the person''s nisba/name ⁦(الترمذي)⁩; denotes association, not proven residence.', sources: [source/shadharat-dhahab], confidence: low}

@@ -35,3 +35,4 @@ status:
   completeness: 1
 relations:
   - { type: lived_in, target: place/annaba, note: "al-Zirikli, al-A'lam, vol. 1 p. 199: born and died in Bona (now Annaba), Algeria.", sources: [source/al-aalam], confidence: high }
+  - {type: lived_in, target: place/anatolia, note: 'From text: Ottoman (nationality adjective); broad association, flagged for review.', sources: [source/dawlat-uthmaniyya-salabi], confidence: low}

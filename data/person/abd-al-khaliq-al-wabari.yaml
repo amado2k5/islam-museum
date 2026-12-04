@@ -35,3 +35,4 @@ occupations:
 died: { edtf: "1100~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ansab al-Sam'ani (fl. late 5th c. AH)" }
 relations:
   - { type: lived_in, target: place/khwarizm, note: "Place association from the person's nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.", sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low }
+  - {type: lived_in, target: place/khwarazm, note: 'Place association from the person''s nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.', sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low}

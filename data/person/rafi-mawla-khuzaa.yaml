@@ -1,0 +1,22 @@
+id: person/rafi-mawla-khuzaa
+class: person
+label: { en: "Rafi', mawla of Khuza'a", ar: "رافع مولى خزاعة" }
+names:
+  - { kind: full, lang: ar, value: "رافع مولى خزاعة" }
+gender: male
+floruit: { edtf: "0629~", calendar: julian, precision: decade, status: tradition }
+summary:
+  en: "A client (mawla) of the tribe of Khuza'a with a house in Mecca; in the al-Watir attack that broke the Hudaybiyya truce, Khuza'a's men took refuge in his house and in Budayl ibn Warqa's."
+  ar: "مولى خزاعة، كانت له دار في مكة؛ لما وقع عليهم بنو الديل بالوتير مستخفين لجأت خزاعة إلى دار بديل بن ورقاء ودار رافع مولى خزاعة."
+wings: [people]
+themes: [laws-of-war-and-peace]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: host, status: tradition, note: "His house sheltered Khuza'a in the al-Watir attack.", sources: [source/ibn-hisham-saqqa] }
+relations:
+  - { type: lived_in, target: place/mecca, note: "His house stood in Mecca, where Khuza'a took refuge during the al-Watir clash.", sources: [source/ibn-hisham-saqqa] }
+  - { type: member_of, target: group/khuzaa, note: "A client of the tribe rather than by birth.", sources: [source/ibn-hisham-saqqa] }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment; Ibn Ishaq's al-Watir narrative via Ibn Hisham" }
+sources: [source/ibn-hisham-saqqa]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

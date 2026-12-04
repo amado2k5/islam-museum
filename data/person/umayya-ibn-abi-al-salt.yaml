@@ -18,10 +18,49 @@ provenance:
   generated_by: "Devin (SWE-2 Medium)"
   model: "SWE-2 Medium"
   run: prose-fill-persons-batch39
-sources: [source/muruj-al-dhahab, source/islamenc]
+sources:
+- source/muruj-al-dhahab
+- source/islamenc
+- source/ibn-sad-tabaqat-bewley
+- source/watt-1953-mecca
 status:
   review: published
   completeness: 3
-died: { edtf: "624~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; al-Aghani" }
+  generated_by: Devin person-place enrichment
+died:
+  edtf: "624~"
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: EI2; al-Aghani'
+  status: tradition
+  sources:
+  - source/ibn-sad-tabaqat-bewley
 relations:
   - { type: lived_in, target: place/ghumdan, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/muruj-al-dhahab] }
+  - {type: born_in, target: place/taif, confidence: medium, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: lived_in, target: place/taif, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: died_in, target: place/taif, confidence: low, end: {edtf: "0630~"}, note: يُروى أنه مات بالطائف نحو 9هـ., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: member_of, target: group/thaqif}
+names:
+- kind: full
+  lang: ar
+  value: أمية بن أبي الصلت الثقفي
+roles:
+- poet
+traditions: []
+themes:
+- literature
+regions:
+- arabia
+story_roles:
+- role: poet
+  status: tradition
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+faith:
+- value: hanif
+  basis: tradition
+  note: حنيفي ثقفي؛ إسلامه المتأخر مختلف فيه.
+  sources:
+  - source/ibn-sad-tabaqat-bewley

@@ -1,0 +1,29 @@
+id: person/ala-al-dawla-muhammad
+class: person
+label: { en: "Ala al-Dawla Muhammad", ar: "علاء الدولة محمد" }
+names:
+  - { kind: full, lang: ar, value: "علاء الدولة أبو جعفر محمد بن دشمن زيار الكاكوي" }
+  - { kind: alternate, lang: en, value: "Ibn Kakuya" }
+gender: male
+died: { edtf: "1041-09", hijri: "0433-03", calendar: julian, precision: month, status: historical, note: "Died in September 1041 CE in Isfahan.", sources: [source/hodgson-1974] }
+roles: [ruler, patron]
+traditions: [sunni]
+summary:
+  en: "The Kakuyid emir of Isfahan, a Daylamite ruler remembered as the patron of Ibn Sina, who served at his court as physician and vizier and dedicated the Danishnama-i 'Ala'i to him."
+  ar: "أمير كاكوي لأصبهان من الديلم، يُذكر راعيَ ابن سينا الذي خدم في بلاطه طبيبًا ووزيرًا وأهدى إليه «الدانشنامه علائي»."
+wings: [people]
+themes: [development-of-law-theology-institutions]
+periods: [period/buyid-seljuk-fatimid-era]
+regions: [persia-central-asia]
+story_roles:
+  - { role: ruler, toward: place/isfahan, start: { edtf: "1008", calendar: julian, precision: year }, end: { edtf: "1041", calendar: julian, precision: year }, status: historical, note: "Kakuyid emir of Isfahan under loose Buyid then Ghaznavid suzerainty.", sources: [source/hodgson-1974] }
+  - { role: patron, toward: person/ibn-sina, status: historical, note: "Hosted Ibn Sina at Isfahan; the philosopher served him as physician and vizier.", sources: [source/gohlman-1974] }
+faith:
+  - { value: sunni, basis: debated, note: "A Daylamite ruler in a Shia-leaning milieu; his personal profession is not securely recorded.", sources: [source/hodgson-1974] }
+relations:
+  - { type: ruler_of, target: place/isfahan, start: { edtf: "1008", calendar: julian, precision: year }, end: { edtf: "1041", calendar: julian, precision: year }, sources: [source/hodgson-1974] }
+  - { type: lived_in, target: place/isfahan, sources: [source/hodgson-1974] }
+  - { type: died_in, target: place/isfahan, sources: [source/hodgson-1974] }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/hodgson-1974, source/gohlman-1974]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

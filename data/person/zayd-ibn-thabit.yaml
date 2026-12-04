@@ -37,14 +37,16 @@ relations:
   - { type: member_of, target: group/sahaba, sources: [source/ibn-sad-tabaqat-bewley]}
   - { type: member_of, target: group/ansar, note: "al-Isaba p. 510", sources: [source/ibn-hajar-isaba] }
   - { type: member_of, target: group/al-khazraj, note: "of Banu al-Najjar line (al-Isaba p. 510)", sources: [source/ibn-hajar-isaba] }
-
+  - {type: lived_in, target: place/medina, sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids:
   wikidata: Q144302
   viaf: "70496365"
 sources: [source/ibn-sad-tabaqat-bewley, source/watt-1956-medina, source/fihrist-ibn-al-nadim, source/sahih-al-bukhari, source/ibn-hajar-isaba, source/encyclopaedia-of-islam-2, source/wikidata, source/tdv-zeyd-b-sabit, source/islamenc]
 importance: 1
-status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
-
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; 2026-10-11; Devin person-place enrichment
 provenance:
   canon: "vol. 11, article Zayd b. Thabit, PDF page 495, written by Claude Sonnet 5.5, run canon-cornerstones-14"
   layer: own-research

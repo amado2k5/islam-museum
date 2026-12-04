@@ -27,10 +27,15 @@ relations:
   - { type: spouse_of, target: person/sumayya-bint-khayyat }
   - { type: participated_in, target: event/persecution-of-mustadafin, role: "مات في العذاب", sources: [source/mubarakpuri-raheeq] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira]}
-  - { type: born_in, target: place/yemen, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q805)" }
+  - {type: born_in, target: place/yemen, sources: [source/wikidata, source/ibn-hisham-sira], confidence: medium, note: Wikidata P19 place of birth (Wikidata Q805)}
+  - {type: lived_in, target: place/mecca, sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira]}
+  - {type: died_in, target: place/mecca, end: {edtf: "0615~"}, note: مات في العذاب بمكة., sources: [source/mubarakpuri-raheeq]}
 external_ids: { wikidata: "Q4116090" }
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/usd-ghaba, source/isaba]
-status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum p. 90" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum p. 90; Devin person-place enrichment
 provenance:
   layer: own-research
   source: "al-Raheeq al-Makhtum (source/mubarakpuri-raheeq), p. 90 — as recorded in this record's status.generated_by"

@@ -37,8 +37,14 @@ relations:
   - { type: ruler_of, target: place/yemen, sources: [source/tabari-bosworth-1999] }
   - { type: participated_in, target: event/year-of-the-elephant-and-birth, role: invader, sources: [source/ibn-ishaq-guillaume, source/tabari-bosworth-1999] }
   - { type: built, target: building/al-qullays-sanaa, note: "Built the cathedral al-Qullays at San'a to draw the Arabs' pilgrimage away from Mecca.", sources: [source/tabari-bosworth-1999] }
+  - {type: lived_in, target: place/sanaa, note: 'Ruled Himyar from San''a, where he built al-Qullays.', sources: [source/tabari-bosworth-1999]}
+  - {type: traveled_to, target: place/aksum, confidence: low, note: An Aksumite commander; reported in Aksum before his rise in Yemen., sources: [source/tabari-bosworth-1999]}
+  - {type: died_in, target: place/yemen, confidence: medium, note: Reports place his death in Yemen after the Meccan campaign., sources: [source/tabari-bosworth-1999]}
 sources: [source/tabari-bosworth-1999, source/ibn-ishaq-guillaume, source/mubarakpuri-raheeq, source/tafhim-al-quran, source/encyclopaedia-of-islam-2, source/wikidata-abraha, source/oxford-dictionary-of-islam]
-status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin person-place enrichment; 2026-10-11
 provenance:
   layer: own-research
   source: "Encyclopaedia of Islam, 2nd ed. (Brill), vol. 1, PDF pp. 121-122 (EI2 enrichment, batch ei2-b002)"

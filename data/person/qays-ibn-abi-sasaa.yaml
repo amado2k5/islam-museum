@@ -19,15 +19,22 @@ summary:
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
-sources: [source/al-aalam, source/ibn-hajar-isaba]
+sources:
+- source/al-aalam
+- source/ibn-hajar-isaba
+- source/ibn-hisham-saqqa
+- source/tabaqat-ibn-sad
 died: { edtf: "640~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba fi Tamyiz al-Sahaba (Ibn Hajar)" }
 relations:
-  - { type: lived_in, target: place/medina, confidence: low, note: "Companion-era figure of the Medinan community (regions: arabia).", sources: [source/al-aalam] }
+  - {type: lived_in, target: place/medina, confidence: low, note: 'Companion-era figure of the Medinan community (regions: arabia).', sources: [source/al-aalam, source/ibn-hisham-saqqa]}
   - { type: member_of, target: group/sahaba, sources: [source/al-aalam]}
   - { type: member_of, target: group/banu-al-najjar, note: "al-Isaba p. 1244", sources: [source/ibn-hajar-isaba] }
   - { type: member_of, target: group/ansar, note: "al-Isaba p. 1244", sources: [source/ibn-hajar-isaba] }
-  - { type: participated_in, target: event/pledges-of-aqaba, note: "al-Isaba p. 1244", sources: [source/ibn-hajar-isaba] }
-  - { type: participated_in, target: event/battle-of-badr, note: "al-Isaba p. 1244", sources: [source/ibn-hajar-isaba] }
+  - {type: participated_in, target: event/pledges-of-aqaba, note: al-Isaba p. 1244, sources: [source/ibn-hajar-isaba, source/ibn-hisham-saqqa]}
+  - {type: participated_in, target: event/battle-of-badr, note: al-Isaba p. 1244, sources: [source/ibn-hajar-isaba, source/ibn-hisham-saqqa]}
+  - {type: born_in, target: place/medina, note: 'An Ansari of Yathrib, of Banu Mazin ibn al-Najjar.', sources: [source/tabaqat-ibn-sad]}
+  - {type: traveled_to, target: place/mecca, note: Among those who pledged to the Prophet at al-Aqaba near Mecca., sources: [source/ibn-hisham-saqqa]}
+  - {type: member_of, target: group/khazraj}
 external_ids:
   wikidata: Q12233986
 provenance:
@@ -39,3 +46,21 @@ provenance:
 status:
   review: draft
   completeness: 1
+  generated_by: Devin person-place enrichment
+names:
+- kind: full
+  lang: ar
+  value: قيس بن أبي صعصعة الأنصاري، واسم أبيه عمرو بن زيد بن عوف بن مبذول
+traditions:
+- sunni
+themes:
+- battles
+story_roles:
+- role: companion
+  status: tradition
+  sources:
+  - source/ibn-hisham-saqqa
+faith:
+- value: sunni
+  basis: tradition
+  note: Companion; recorded under the museum's Sunni frame (docs/scope.md).

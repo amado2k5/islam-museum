@@ -1,0 +1,24 @@
+id: person/umm-anmar
+class: person
+label: { en: "Umm Anmar", ar: "أم أنمار" }
+names:
+  - { kind: full, lang: ar, value: "أم أنمار، سيدة خباب بن الأرت" }
+gender: female
+roles: []
+traditions: []
+summary:
+  en: "A Meccan woman who bought the slave Khabbab ibn al-Aratt from the slave market; the tradition has her household torture him for his Islam until his back bore burn-marks."
+  ar: "امرأة مكية اشترت خباب بن الأرت من سوق الرقيق؛ تذكر الرواية أن أهلها عذبوه على إسلامه حتى تظهر على ظهره مواضع الكي."
+wings: [people]
+themes: [anti-muslim-hatred, slavery-and-freedom]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: persecutor, toward: person/habbab-ibn-al-aratt, status: tradition, note: "عُذّب خباب في بيتها.", sources: [source/ibn-sad-tabaqat-bewley] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
+relations:
+  - { type: lived_in, target: place/mecca, sources: [source/ibn-sad-tabaqat-bewley] }
+sources: [source/ibn-sad-tabaqat-bewley]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }

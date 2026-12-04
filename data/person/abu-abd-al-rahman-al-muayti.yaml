@@ -39,4 +39,7 @@ occupations:
     note: "al-Zirikli (vol. 4 p. 102): pledged allegiance as caliph in eastern al-Andalus by Mujahid of Denia, who then deposed and exiled him; the earlier muhaddith role is not supported by al-A'lam"
     sources: [source/al-aalam]
 relations:
-  - { type: died_in, target: place/ketama, note: "al-Zirikli: he travelled at the end of his life to Kutama and died there (vol. 4 p. 102). The Wikidata places of birth (Egypt) and death (Baghdad) that this record carried are not in al-A'lam and are removed.", sources: [source/al-aalam], confidence: high }
+  - {type: died_in, target: place/ketama, note: 'al-Zirikli: he travelled at the end of his life to Kutama and died there (vol. 4 p. 102). The Wikidata places of birth (Egypt) and death (Baghdad) that this record carried are not in al-A''lam and are removed.', sources: [source/al-aalam, source/wikidata], confidence: high}
+  - {type: born_in, target: place/misr, note: Wikidata Q79 (P19); corroboration recommended., sources: [source/wikidata], confidence: medium}
+  - {type: died_in, target: place/baghdad, note: Wikidata Q1530 (P20); corroboration recommended., sources: [source/wikidata], confidence: medium}
+  - {type: lived_in, target: place/abbasid-caliphate, note: Wikidata Q12536 (P27); corroboration recommended., sources: [source/wikidata], confidence: medium}

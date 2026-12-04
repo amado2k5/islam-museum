@@ -31,8 +31,13 @@ relations:
   - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/muruj-al-dhahab, source/mukhtasar-sirat-al-rasul-al-najdi], confidence: low }
   - { type: member_of, target: group/quraysh }
   - { type: participated_in, target: event/hilf-al-fudul, role: "صاحب الدار مجمع الحلف", sources: [source/mubarakpuri-raheeq] }
+  - {type: born_in, target: place/mecca, confidence: medium, note: Chief of Banu Taym ibn Murra of Quraysh in Mecca., sources: [source/ibn-hisham-sira]}
+  - {type: lived_in, target: place/mecca, note: His house in Mecca hosted the pact of Hilf al-Fudul., sources: [source/mubarakpuri-raheeq]}
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/muruj-al-dhahab, source/mukhtasar-sirat-al-rasul-al-najdi]
-status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 59-60" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum pp. 59-60; Devin person-place enrichment
 provenance:
   layer: own-research
   source: "source/ibn-hisham-sira"

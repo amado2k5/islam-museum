@@ -40,5 +40,7 @@ relations:
   - { type: member_of, target: group/quraysh }
   - { type: child_of, target: person/umayya-ibn-abd-shams }
   - { type: participated_in, target: event/harb-al-fijar, role: "قائد حلف قريش وكنانة", sources: [source/mubarakpuri-raheeq] }
+  - {type: lived_in, target: place/mecca, note: 'A chief of Banu Abd Shams in Mecca, leader of its alliance in the Fijar war.', sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira]}
+  - {type: died_in, target: place/mecca, confidence: medium, note: Died in the pre-Islamic period; the sources place his life and authority in Mecca., sources: [source/mubarakpuri-raheeq]}
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/muruj-al-dhahab, source/muhadarat-tarikh-al-umam-al-islamiyya, source/wikidata-harb-ibn-umayya]
 status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum p. 59" }

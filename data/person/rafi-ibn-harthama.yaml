@@ -21,6 +21,7 @@ died: {edtf: '896', hijri: '0283', calendar: gregorian, precision: year, status:
 relations:
   - {type: ruler_of, target: place/khurasan, note: "Governor of Khurasan from 271 AH for Muhammad ibn Tahir, dismissed by al-Mu'tadid (al-Zirikli vol. 3 p. 13).", sources: [source/al-aalam]}
   - {type: ruler_of, target: place/tabaristan, note: Seized Tabaristan in 277 AH (al-Zirikli vol. 3 p. 13)., sources: [source/al-aalam]}
+  - {type: lived_in, target: place/baghdad, sources: [source/muruj-al-dhahab], confidence: low, note: 'ar: ''قتله عمرو بن الليث الصفار وورد الخبر بذلك سنة ثلاث وثمانين ومائتين، وأدخل رأسه إلى بغداد سنة أربع وثمانين'}
 sources: [source/muruj-al-dhahab, source/al-aalam, source/shadharat-dhahab, source/muntazam-ibn-al-jawzi]
 status: {review: published, completeness: 3}
 roles: [emir]

@@ -32,6 +32,8 @@ relations:
   - { type: fought, target: polity/byzantine-empire, start: { edtf: "0602" }, end: { edtf: "0628" }, note: "The great Byzantine-Sasanian war that exhausted both empires.", sources: [source/kaegi-2003, source/tabari-bosworth-1999] }
   - { type: ruled_over, target: place/iran, confidence: low, note: "Sasanian shahanshah 590-628 ruling the Persian empire.", sources: [source/tabari-bosworth-1999] }
   - { type: died_in, target: place/al-madain, confidence: low, note: "Deposed and executed in his son Kavadh II's coup at Ctesiphon (al-Mada'in), February 628.", sources: [source/tabari-bosworth-1999, source/kaegi-2003] }
+  - {type: died_in, target: place/ctesiphon, note: 'Deposed, imprisoned and executed in his capital Ctesiphon (al-Mada''in) in the coup of Kavadh II, February 628 CE.', sources: [source/tabari-bosworth-1999, source/kaegi-2003]}
+  - {type: lived_in, target: place/ctesiphon, note: 'His seat at Ctesiphon, the Sasanian capital.', sources: [source/tabari-bosworth-1999]}
 external_ids:
   wikidata: Q212732
   viaf: "30682803"

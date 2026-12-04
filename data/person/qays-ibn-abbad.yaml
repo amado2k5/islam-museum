@@ -30,3 +30,4 @@ status:
 relations:
   - { type: lived_in, target: place/basra, confidence: medium, note: "Al-Zirikli (vol. 5 p. 207): he settled in Basra; replaces the earlier edge to Bosra, a misreading of the nisba al-Basri.", sources: [source/al-aalam] }
   - { type: traveled_to, target: place/medina, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/busra, confidence: low, note: Association inferred from the nisba 'البصري'; specific birthplace or residence is not individually documented., sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]}

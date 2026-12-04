@@ -30,12 +30,15 @@ story_roles:
 faith:
   - { value: arabian-polytheism, basis: tradition, note: "ماتت قبل البعثة؛ حالها الإيماني موضع خلاف لاهوتي لا يحسمه هذا القسم من الكتاب." }
 relations:
-  - { type: died_in, target: place/al-abwa }
+  - {type: died_in, target: place/al-abwa, sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira]}
   - { type: member_of, target: group/quraysh }
   - { type: spouse_of, target: person/abdullah-ibn-abd-al-muttalib }
   - { type: child_of, target: person/wahb-ibn-abd-manaf }
   - { type: member_of, target: group/banu-zuhra }
   - { type: participated_in, target: event/death-of-amina, role: "المتوفاة بالأبواء", sources: [source/mubarakpuri-raheeq] }
+  - {type: born_in, target: place/mecca, confidence: medium, note: Of Banu Zuhra of Quraysh in Mecca., sources: [source/ibn-hisham-sira]}
+  - {type: traveled_to, target: place/medina, note: Journeyed to Yathrib with the boy Muhammad to visit her husband's grave and her Banu Najjar kin; she died on the way back., sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira]}
+  - {type: buried_in, target: place/al-abwa, note: Her grave at al-Abwa is among the stations remembered in the sira., sources: [source/ibn-hisham-sira]}
 sources: [source/ansab-al-ashraf, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/nisa-hawl-alrasul, source/tabaqat-ibn-sad, source/talqih-fuhum-ahl-al-athr, source/encyclopaedia-of-islam-2, source/assabile-abla-al-kahlawi, source/wikidata-amina-bint-wahb]
 status: { review: published, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 54-57; Nisa' Hawl al-Rasul pp. 11-19 added by Devin (SWE-2 High), lib-nisa-hawl-rasul" }
 provenance:

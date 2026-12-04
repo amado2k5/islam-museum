@@ -33,7 +33,7 @@ occupations:
     note: "merge-map link from role 'jurist', Job Browser linking wave 41"
     sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 relations:
-  - { type: lived_in, target: place/damascus, confidence: medium, note: "Entry: of al-Salihiyya, in Damascus (al-A'lam vol. 8 pp. 225-226).", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: lived_in, target: place/damascus, confidence: medium, note: 'Entry: of al-Salihiyya, in Damascus (al-A''lam vol. 8 pp. 225-226).', sources: [source/alam-zirikli-dar-al-ilm-2002, source/al-aalam]}
 sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q60842460

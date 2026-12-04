@@ -44,3 +44,4 @@ died: {edtf: '1842', hijri: '1258', calendar: gregorian, precision: year, status
 relations:
   - {type: lived_in, target: place/fez, note: Grew up and served as judge in Fez (al-Zirikli vol. 4 pp. 299-300)., sources: [source/al-aalam]}
   - {type: died_in, target: place/fez, sources: [source/al-aalam]}
+  - {type: lived_in, target: place/maghreb, note: Only the record-level region (maghreb) is attested; broad-region edge flagged for review., sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3], confidence: low}

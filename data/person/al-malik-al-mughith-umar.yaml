@@ -30,6 +30,7 @@ relations:
   - { type: child_of, target: person/al-malik-al-salih-ayyub, sources: [source/shadharat-dhahab] }
   - { type: lived_in, target: place/damascus, note: "Deputy of Damascus (al-Zirikli).", sources: [source/al-aalam] }
   - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/misr, note: Only the record-level region (levant-iraq) is attested; broad-region edge flagged for review., sources: [source/shadharat-dhahab], confidence: low}
 sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published

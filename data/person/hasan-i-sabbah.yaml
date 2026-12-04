@@ -27,6 +27,7 @@ relations:
   - { type: lived_in, target: place/damascus, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: lived_in, target: place/armenia, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: lived_in, target: place/alamut }
+  - {type: lived_in, target: place/silvan, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ج3، سنين 350–600)⁩"

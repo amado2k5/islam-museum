@@ -43,6 +43,8 @@ relations:
   - { type: died_in, target: place/al-jizah, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-boutros-boutros-ghali] }
   - { type: born_in, target: place/cairo, sources: [source/wikipedia-boutros-boutros-ghali-en, source/wikipedia-boutros-boutros-ghali-ar] }
   - { type: died_in, target: place/cairo, sources: [source/wikipedia-boutros-boutros-ghali-en] }
+  - {type: born_in, target: place/egypt, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-boutros-boutros-ghali]}
+  - {type: died_in, target: place/giza, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-boutros-boutros-ghali]}
 wings: [people]
 regions: [egypt-nile]
 external_ids: { wikidata: "Q1257", viaf: "230800036" }

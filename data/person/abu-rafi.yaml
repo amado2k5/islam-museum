@@ -1,0 +1,26 @@
+id: person/abu-rafi
+class: person
+label: { en: "Abu Rafi, freedman of the Prophet", ar: "أبو رافع مولى رسول الله" }
+names:
+  - { kind: alternate, lang: ar, value: "أسلم" }
+gender: male
+roles: [companion]
+traditions: [sunni]
+summary:
+  en: "A freedman of the Prophet who tended his affairs in Medina and narrated hadith from him; the sources mention him in the night watch and in reports of the Prophet's household."
+  ar: "مولى رسول الله، كان يخدمه بالمدينة ويروي عنه؛ يُذكر في حرسه ليلًا وفي أخبار بيت النبوة."
+wings: [people]
+themes: [slavery-and-freedom]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: companion, status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
+faith:
+  - { value: sunni, basis: tradition, note: "Freedman companion; recorded under the museum's Sunni frame (docs/scope.md)." }
+relations:
+  - { type: born_in, target: place/mecca, confidence: low, note: "Reports describe him as a Copt or Abyssinian gifted or freed in Mecca; origin uncertain.", sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: lived_in, target: place/medina, note: "Served the Prophet's household in Medina.", sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: died_in, target: place/medina, confidence: low, note: "Tradition places his death at Medina; year not fixed.", sources: [source/ibn-sad-tabaqat-bewley] }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/ibn-sad-tabaqat-bewley]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

@@ -27,10 +27,12 @@ died: { edtf: "0630", hijri: "0008", calendar: julian, precision: year, status: 
 relations:
   - { type: participated_in, target: event/khandama-skirmish, role: fallen-fighter, sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa]}
-
   - { type: lived_in, target: place/mecca, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/conquest-of-mecca, note: "al-Isaba p. 601", sources: [source/ibn-hajar-isaba] }
-
+  - {type: died_in, target: place/mecca, start: {edtf: "0630-01"}, end: {edtf: "0630-01"}, note: قُتل في كتيبة خالد يوم الفتح عند الخندمة., sources: [source/ibn-hisham-saqqa]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 p. 50", generated_by: "Devin", run: "ibn-hisham-batch-1b" }
 sources: [source/ibn-hisham-saqqa, source/ibn-hajar-isaba]
-status: { review: draft, completeness: 1, generated_by: "Devin; mined from Ibn Hisham juz' 4 p. 50" }
+status:
+  review: draft
+  completeness: 1
+  generated_by: Devin; mined from Ibn Hisham juz' 4 p. 50; Devin person-place enrichment

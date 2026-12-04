@@ -36,6 +36,11 @@ sources:
 - source/wikidata
 - source/geonames-gazetteer
 - source/mujam-al-buldan-sader-1995
+- source/tabari-bosworth-1999
+- source/watt-1953-mecca
+- source/natural-earth
+- source/tabaqat-ibn-sad
+- source/ibn-sad-tabaqat-bewley
 periods:
 - period/pre-islamic-arabia
 education:
@@ -53,6 +58,7 @@ importance: 2
 status:
   review: draft
   completeness: 1
+  generated_by: Devin person-place enrichment
 provenance:
   layer: own-research
   generated_by: Devin
@@ -62,3 +68,7 @@ provenance:
   - explorer-place-batch-2026-11-03
   note: Semantic merge of duplicate records written by parallel enrichment runs.
   source: source/mubarakpuri-raheeq, source/tarikh-ard-al-quran, and source/tafhim-al-quran
+
+historical_names:
+- name: Himyar
+  lang: en

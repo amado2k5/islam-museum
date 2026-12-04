@@ -1,0 +1,30 @@
+id: person/shayba-ibn-rabia
+class: person
+label: { en: "Shayba ibn Rabi'a", ar: "شيبة بن ربيعة" }
+names:
+  - { kind: full, lang: ar, value: "شيبة بن ربيعة بن عبد شمس العبدري" }
+gender: male
+died: { edtf: "0624-03-13", hijri: "0002-09-17", calendar: julian, precision: day, status: historical, note: "Killed at Badr, 17 Ramadan 2 AH.", sources: [source/ibn-ishaq-guillaume] }
+roles: []
+traditions: []
+summary:
+  en: "A Qurashi of Banu Abd al-Dar, brother of Utba; one of the three Meccan duelists at Badr, where he was killed by Hamza in the opening single combats."
+  ar: "قرشي من بني عبد الدار وأخو عتبة؛ أحد المبارزين الثلاثة لقريش يوم بدر، فقتله حمزة في أول المبارزة."
+wings: [people]
+themes: [battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: military-opponent, toward: group/early-muslims, start: { edtf: "0624" }, end: { edtf: "0624" }, status: historical, sources: [source/ibn-ishaq-guillaume] }
+faith:
+  - { value: arabian-polytheism, basis: documented, sources: [source/watt-1953-mecca] }
+relations:
+  - { type: born_in, target: place/mecca, confidence: medium, sources: [source/watt-1953-mecca] }
+  - { type: lived_in, target: place/mecca, sources: [source/ibn-ishaq-guillaume] }
+  - { type: died_in, target: place/badr, start: { edtf: "0624-03-13" }, end: { edtf: "0624-03-13" }, sources: [source/ibn-ishaq-guillaume] }
+  - { type: member_of, target: group/quraysh }
+  - { type: participated_in, target: event/badr-duel, role: "بارز حمزة فقتله", sources: [source/ibn-ishaq-guillaume] }
+  - { type: participated_in, target: event/battle-of-badr, role: meccan-side, sources: [source/ibn-ishaq-guillaume] }
+sources: [source/ibn-ishaq-guillaume, source/watt-1953-mecca]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }

@@ -33,3 +33,4 @@ relations:
   - { type: born_in, target: place/damascus, confidence: high, note: "Al-Zirikli: his family came from Algeria; he was born and died in Damascus. {cite:al-aalam vol. 3 pp. 221-222}", sources: [source/al-aalam] }
   - { type: died_in, target: place/damascus, confidence: high, note: "Al-Zirikli: born and died in Damascus. {cite:al-aalam vol. 3 pp. 221-222}", sources: [source/al-aalam] }
   - { type: lived_in, target: place/cairo, confidence: medium, note: "Al-Zirikli: he moved to Cairo in 1325 AH and returned to Damascus in 1338 AH. {cite:al-aalam vol. 3 p. 222}", sources: [source/al-aalam] }
+  - {type: lived_in, target: place/algiers, confidence: low, note: Association inferred from the nisba in the name ''; specific residence not individually documented., sources: [source/al-aalam]}

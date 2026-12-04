@@ -17,6 +17,7 @@ periods: [period/abbasid-fragmentation]
 regions: [andalus-europe]
 relations:
   - {type: lived_in, target: place/almeria, note: 'Judge and scholar of al-Mariyya (Almeria), Ibn al-Imad vol. 5 p. 365.', sources: [source/shadharat-dhahab]}
+  - {type: lived_in, target: place/almer-a, confidence: low, note: Associated with المرية per the record's own summary text; relation type pending review., sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
   source: Ibn al-Imad, Shadharat al-Dhahab, vol. 5 p. 365 (the earlier card cited p. 375 of another pagination)

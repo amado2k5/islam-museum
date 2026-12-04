@@ -29,6 +29,7 @@ died: { edtf: "930~", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/khwarizm, note: "Place association from the person's nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.", sources: [source/sezgin-gas-v-mathematik, source/khwarizmi-jabr-cairo-1939, source/abu-kamil-mactutor, source/tdv-abu-kamil, source/dosay-abu-kamil-1990], confidence: low }
   - { type: influenced_by, target: person/al-khwarizmi, sources: [source/khwarizmi-jabr-cairo-1939] }
+  - {type: lived_in, target: place/khwarazm, note: 'Place association from the person''s nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.', sources: [source/sezgin-gas-v-mathematik, source/khwarizmi-jabr-cairo-1939, source/abu-kamil-mactutor, source/tdv-abu-kamil, source/dosay-abu-kamil-1990], confidence: low}
 external_ids:
   wikidata: Q335103
   viaf: "5318491"

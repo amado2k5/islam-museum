@@ -14,20 +14,51 @@ roles: [scholar]
 wings: [people]
 periods: [period/abbasid-fragmentation]
 regions: [persia-central-asia]
-born: { edtf: "0878~", precision: year, status: tradition, derived: true, note: "born c. 878 in Turkistan per Britannica", sources: [source/britannica-al-farabi] }
-died: { edtf: "0950~", hijri: "0339", calendar: julian, precision: year, status: tradition, derived: true, note: "سنة 339هـ؛ التحويل مشتق {cite:kashf-zunun-furqan p. 290}." }
+born:
+  edtf: "0878~"
+  precision: year
+  status: tradition
+  derived: true
+  note: born c. 878 in Turkistan per Britannica
+  sources:
+  - source/britannica-al-farabi
+  - source/hodgson-1974
+  calendar: julian
+died:
+  edtf: "0950~"
+  hijri: "0339"
+  calendar: julian
+  precision: year
+  status: tradition
+  derived: true
+  note: سنة 339هـ؛ التحويل مشتق {cite:kashf-zunun-furqan p. 290}.
+  sources:
+  - source/hodgson-1974
 relations:
   - { type: lived_in, target: place/medina, note: "From text: أهل المدينة الفاضلة {cite:kas", sources: [source/kashf-zunun-furqan, source/assabile-tareq-al-suwaidan, source/britannica-al-farabi], confidence: low }
   - { type: participated_in, target: event/al-farabi-moves-to-baghdad, role: "الفيلسوف", sources: [source/britannica-al-farabi] }
   - { type: participated_in, target: event/al-farabi-at-sayf-al-dawla-court, role: "الفيلسوف المقيم", sources: [source/britannica-al-farabi] }
   - { type: authored, target: work/ara-ahl-al-madina-al-fadila, sources: [source/kashf-zunun-furqan, source/assabile-tareq-al-suwaidan, source/britannica-al-farabi] }
+  - {type: born_in, target: place/farab, note: Born at Farab on the Jaxartes; his family name is formed from the city., sources: [source/hodgson-1974]}
+  - {type: lived_in, target: place/baghdad, note: Studied and taught in Baghdad for most of his career., sources: [source/hodgson-1974, source/gutas-2014]}
+  - {type: lived_in, target: place/aleppo, end: {edtf: "0950", calendar: julian, precision: year}, note: Spent his last years at the court of Sayf al-Dawla in Aleppo., sources: [source/hodgson-1974]}
+  - {type: died_in, target: place/damascus, note: Died at Damascus in 339 AH., sources: [source/hodgson-1974]}
 provenance:
   layer: own-research
   source: "kashf al-zunun; assabile al-mubdioune ep26 lecture (2026-10 transcription)"
   generated_by: "Devin (SWE-2 High) from Apple Vision OCR"
   run: lib-kashf-batch-14
   canon: "Encyclopaedia of Islam 2nd ed., vol. 2, article al-Farabi (R. Walzer), PDF pages 808-811, written by Claude Sonnet 5.5, run canon-cornerstones-15"
-sources: [source/kashf-zunun-furqan, source/assabile-tareq-al-suwaidan, source/britannica-al-farabi, source/encyclopaedia-of-islam-2, source/biblissima, source/openiti-corpus, source/wikidata]
+sources:
+- source/kashf-zunun-furqan
+- source/assabile-tareq-al-suwaidan
+- source/britannica-al-farabi
+- source/encyclopaedia-of-islam-2
+- source/biblissima
+- source/openiti-corpus
+- source/wikidata
+- source/hodgson-1974
+- source/gutas-2014
 importance: 1
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 external_ids: { wikidata: Q160460, biblissima: Q12167, openiti: "0339AbuNasrFarabi", viaf: "105133145" }
@@ -35,3 +66,29 @@ kids:
   ar: "الفارابي المعلّم الثاني بعد أرسطو، جمع الفلسفة والموسيقى والسياسة في كتب كثيرة."
   en: "Al-Farabi, called the Second Teacher after Aristotle, wrote many books joining philosophy, music and politics."
   ur: "فارابی کو ارسطو کے بعد دوسرا استاد کہا جاتا ہے — فلسفہ، موسیقی اور سیاست کو ملا کر کئی کتابیں لکھیں۔"
+
+names:
+- kind: full
+  lang: ar
+  value: أبو نصر محمد بن محمد الفارابي
+- kind: alternate
+  lang: en
+  value: Alfarabius / Avennasar
+traditions:
+- academic
+- sunni
+themes:
+- development-of-law-theology-institutions
+story_roles:
+- role: philosopher
+  status: historical
+  note: Author of works on logic, political philosophy and music; teacher of Yahya ibn Adi.
+  sources:
+  - source/hodgson-1974
+  - source/gutas-2014
+faith:
+- value: sunni
+  basis: debated
+  note: His personal creed is debated; recorded in the museum's Sunni default frame for lack of a firmer basis.
+  sources:
+  - source/hodgson-1974

@@ -25,6 +25,7 @@ relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/al-aalam] }
   - { type: born_in, target: place/cairo, confidence: high, note: "al-Zirikli, al-A'lam, vol. 4 p. 96: his birth and death were in Cairo", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: died_in, target: place/cairo, confidence: high, note: "al-Zirikli, al-A'lam, vol. 4 p. 96", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-akil-bahaeddin] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/al-aalam]}
 sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002, source/openiti-corpus, source/tdv-ibn-akil-bahaeddin]
 external_ids:
   wikidata: Q12178189

@@ -33,10 +33,14 @@ relations:
   - { type: participated_in, target: event/second-pledge-of-aqaba, role: "نقيب", note: "al-Isaba p. 47", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/first-encounter-with-the-ansar, role: "أحد النفر الستة الأول", sources: [source/mubarakpuri-raheeq] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira]}
+  - {type: died_in, target: place/medina, note: 'Died at Medina in 1 AH, the first of the naqibs to die by the common report.', sources: [source/ibn-sad-tabaqat-bewley, source/ibn-hisham-sira]}
+  - {type: buried_in, target: place/medina, confidence: medium, sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids: { wikidata: "Q4166500" }
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/ibn-sad-tabaqat-bewley, source/ibn-hajar-isaba]
-status: { review: draft, completeness: 3, generated_by: "Devin; al-Raheeq al-Makhtum p. 136" }
-
+status:
+  review: draft
+  completeness: 3
+  generated_by: Devin; al-Raheeq al-Makhtum p. 136; Devin person-place enrichment
 provenance:
   layer: own-research
   source: Existing museum record, its defined source list and original status attribution; record-level provenance restored only. No source pages newly examined and no dates or relations changed.

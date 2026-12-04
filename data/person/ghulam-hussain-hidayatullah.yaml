@@ -44,6 +44,7 @@ relations:
   - { type: died_in, target: place/karachi, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-ghulam-hussain-hidayatullah] }
   - { type: died_in, target: place/sind, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-ghulam-hussain-hidayatullah] }
   - { type: died_in, target: place/pakistan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-ghulam-hussain-hidayatullah] }
+  - {type: died_in, target: place/sindh, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-ghulam-hussain-hidayatullah]}
 faith:
   - value: unknown
     basis: unknown

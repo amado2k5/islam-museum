@@ -32,6 +32,7 @@ relations:
   - { type: ruler_of, target: place/fez, confidence: medium, note: "He took Fez from the Wattasids in 956 AH. {cite:al-aalam vol. 7 p. 58}", sources: [source/al-aalam] }
   - { type: buried_in, target: place/marrakesh, confidence: high, note: "His body was carried to Marrakesh and buried in the Saadian tombs. {cite:al-aalam vol. 7 p. 58}", sources: [source/al-aalam] }
   - { type: lived_in, target: place/tlemcen, sources: [source/wikidata], confidence: low, note: "وانتهز إبحار الأسطول العثماني فدخل تلمسان على غفلة فصمدت حاميتها بقيادة محمود صفا بك." }
+  - {type: ruler_of, target: place/algiers, sources: [source/wikidata], confidence: low, note: 'en: ''The Sa''di sharif, ruler of Fas, who ended Wattasid rule with some twenty thousand Ottoman-backed mujahidu'}
 sources: [source/dawlat-uthmaniyya-salabi, source/al-aalam, source/wikidata]
 external_ids: { wikidata: "Q386747", viaf: "158422758" }
 provenance:

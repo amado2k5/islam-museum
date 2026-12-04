@@ -31,9 +31,14 @@ relations:
   - { type: member_of, target: group/aws }
   - { type: participated_in, target: event/pledges-of-aqaba, role: "نقيب بني عبد الأشهل", sources: [source/mubarakpuri-raheeq] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira]}
+  - {type: lived_in, target: place/medina, sources: [source/mubarakpuri-raheeq]}
+  - {type: died_in, target: place/medina, end: {edtf: "0641~"}, confidence: medium, note: توفي بالمدينة نحو 20هـ في خلافة عمر., sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids: { wikidata: "Q6036774" }
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/ibn-sad-tabaqat-bewley, source/sahih-al-bukhari, source/ibn-hajar-isaba, source/assabile-omar-abdelkafy, source/islamenc]
-status: { review: draft, completeness: 3, generated_by: "Devin; al-Raheeq al-Makhtum pp. 144-146" }
+status:
+  review: draft
+  completeness: 3
+  generated_by: Devin; al-Raheeq al-Makhtum pp. 144-146; Devin person-place enrichment
 provenance:
   layer: own-research
   source: "al-Raheeq al-Makhtum (source/mubarakpuri-raheeq), pp. 144-146 — as recorded in this record's status.generated_by"

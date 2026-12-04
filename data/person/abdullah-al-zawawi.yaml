@@ -35,3 +35,4 @@ born: { edtf: "1850", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "1924", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Zirikli (al-A'lam) Agrees with Wikidata Q129756469 (P570, a statement without a reference), item revision 2551267801, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/mecca, confidence: medium, note: "Al-Zirikli, al-A'lam vol. 4 p. 132: studied and taught in Mecca and was its Shafi'i mufti.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: lived_in, target: place/malay, note: Only the record-level region (southeast-asia) is attested; broad-region edge flagged for review., sources: [source/al-aalam], confidence: low}

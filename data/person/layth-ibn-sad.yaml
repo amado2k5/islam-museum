@@ -19,6 +19,7 @@ relations:
   - { type: died_in, target: place/al-fustat, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: student_of, target: person/muhammad-ibn-shihab-al-zuhri, role: "كتب من علمه كثيراً ⁦(PDF ص42)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: participated_in, target: event/fuqaha-consulta-on-cyprus, role: "أفتى بالنبذ مع نظرة سنة", sources: [source/futuh-buldan-maarif-1407] }
+  - {type: died_in, target: place/el-fustat, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 211–212"

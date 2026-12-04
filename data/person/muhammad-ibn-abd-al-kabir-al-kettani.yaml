@@ -24,14 +24,23 @@ died:
 relations:
 - type: born_in
   target: place/fes
-  sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
+  sources:
+  - source/wikidata
+  - source/alam-zirikli-dar-al-ilm-2002
   confidence: medium
   note: 'From al-A''lam: of the people of Fez; the card''s Wikidata birth place agrees.'
 - type: died_in
   target: place/fes
   note: 'From al-A''lam: died in Bini''qa in Fes al-Jadid (the card''s earlier Sale is corrected).'
-  sources: *id001
+  sources:
+  - source/alam-zirikli-dar-al-ilm-2002
   confidence: medium
+- type: died_in
+  target: place/al-sal
+  sources:
+  - source/wikidata
+  confidence: medium
+  note: Wikidata P20 place of death (Wikidata Q466046)
 sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
 external_ids: {wikidata: Q3318597}
 provenance: {layer: own-research, source: 'al-Zirikli, al-A''lam, 15th ed. 2002, entry read in full from the local OpenITI text', generated_by: Claude Code (Lane B2 packet), model: claude-sonnet-5-5, run: web-b2-alam-2026-11-14}

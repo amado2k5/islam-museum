@@ -40,3 +40,4 @@ occupations:
 born: { edtf: "1984", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Qalam Seminary Faculty Profile" }
 relations:
   - { type: lived_in, target: place/united-states, note: "From text: American (nationality adjective); broad association, flagged for review.", sources: [source/listennotes-abdelrahman-murphy, source/dmagazine-roots-murphy], confidence: low }
+  - {type: lived_in, target: place/usa, note: 'From text: American (nationality adjective); broad association, flagged for review.', sources: [source/listennotes-abdelrahman-murphy, source/dmagazine-roots-murphy], confidence: low}

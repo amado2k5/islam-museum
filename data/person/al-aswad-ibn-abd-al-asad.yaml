@@ -1,0 +1,29 @@
+id: person/al-aswad-ibn-abd-al-asad
+class: person
+label: { en: "al-Aswad ibn Abd al-Asad", ar: "الأسود بن عبد الأسد" }
+names:
+  - { kind: full, lang: ar, value: "الأسود بن عبد الأسد المخزومي" }
+gender: male
+died: { edtf: "0624-03", hijri: "0002-09", calendar: julian, precision: month, status: tradition, note: "Killed at Badr in Ramadan 2 AH by the common report.", sources: [source/ibn-sad-tabaqat-bewley] }
+roles: [companion]
+traditions: [sunni]
+summary:
+  en: "An early convert of Banu Makhzum, one of the first men to accept Islam in Mecca; he migrated to Medina and was killed at Badr, counted among its martyrs."
+  ar: "من السابقين إلى الإسلام بمكة من بني مخزوم؛ هاجر إلى المدينة وقُتل ببدر ويُعد من شهدائها."
+wings: [people]
+themes: [battles, converts-and-leavers]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: convert, status: tradition, note: "Among the first converts of the Meccan period.", sources: [source/ibn-sad-tabaqat-bewley] }
+  - { role: martyr, status: tradition, note: "Killed at Badr.", sources: [source/ibn-sad-tabaqat-bewley] }
+faith:
+  - { value: sunni, basis: tradition, note: "Muhajir companion; recorded under the museum's Sunni frame (docs/scope.md)." }
+relations:
+  - { type: born_in, target: place/mecca, confidence: medium, note: "Of Banu Makhzum of Quraysh in Mecca.", sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: lived_in, target: place/medina, start: { edtf: "0622", calendar: julian, precision: year }, sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: died_in, target: place/badr, confidence: medium, sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: member_of, target: group/muhajirun }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/ibn-sad-tabaqat-bewley, source/ibn-hisham-sira]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

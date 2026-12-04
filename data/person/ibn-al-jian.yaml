@@ -21,6 +21,7 @@ born: { edtf: "1445~", calendar: julian, precision: year, status: tradition, der
 died: { edtf: "1484-08~", hijri: "0889-08", calendar: julian, precision: month, status: tradition, derived: true, note: "Died in Sha'ban 889 AH at forty {cite:shadharat-dhahab vol. 9 p. 522}", sources: [source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place. The Shadharat notice names no place.", sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
   source: "Ibn al-Imad, Shadharat al-Dhahab, year 889 AH, entry read in full from the local OpenITI text (Dar Ibn Kathir edition, vol. 9)"

@@ -14,8 +14,13 @@ wings: [place]
 coordinates: [43.60444444444445, 1.4433333333333334]
 coordinate_precision: locality
 coordinate_note: "Coordinates from Wikidata; community-maintained, treated as approximate until checked against a gazetteer."
-external_ids: { wikidata: "Q7880" }
-sources: [source/wikidata]
+external_ids:
+  wikidata: Q7880
+  geonames: '2972315'
+sources:
+- source/wikidata
+- source/sep-aquinas
+- source/geonames-gazetteer
 provenance:
   layer: own-research
   source: "Wikidata item Q7880 (labels, description, coordinates P625), read via the Wikidata API in the battles geo-enrichment run."
@@ -23,3 +28,6 @@ provenance:
   model: "Devin (Cognition)"
   run: battles-geo-places-2
 status: { review: draft, completeness: 1, generated_by: "Devin" }
+
+regions:
+- andalus-europe

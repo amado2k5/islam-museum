@@ -34,17 +34,22 @@ relations:
   - { type: member_of, target: group/early-muslims }
   - { type: participated_in, target: event/battle-of-badr, role: "قيادة الميمنة؛ من فريق استطلاع الغلامين", sources: [source/mubarakpuri-raheeq] }
   - { type: member_of, target: group/sahaba, sources: [source/tabaqat-ibn-sad]}
-  - { type: born_in, target: place/mecca, sources: [source/wikidata, source/tdv-zubeyr-b-avvam], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5806)" }
-  - { type: died_in, target: place/basra, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q48195)" }
+  - {type: born_in, target: place/mecca, sources: [source/wikidata, source/tdv-zubeyr-b-avvam, source/tabaqat-ibn-sad], confidence: medium, note: Wikidata P19 place of birth (Wikidata Q5806)}
+  - {type: died_in, target: place/basra, sources: [source/wikidata, source/tabaqat-ibn-sad, source/ibn-hisham-sira], confidence: medium, note: Wikidata P20 place of death (Wikidata Q48195)}
   - { type: buried_in, target: building/zubayr-ibn-al-awwam-mosque-basra, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q65082165)" }
+  - {type: traveled_to, target: place/aksum, start: {edtf: "0615~"}, end: {edtf: "0619~"}, confidence: medium, note: ممن هاجر إلى الحبشة., sources: [source/tabaqat-ibn-sad]}
+  - {type: lived_in, target: place/mecca, end: {edtf: '0622'}, sources: [source/tabaqat-ibn-sad]}
+  - {type: lived_in, target: place/medina, start: {edtf: '0622'}, end: {edtf: '0656'}, sources: [source/tabaqat-ibn-sad]}
 external_ids:
   wikidata: Q293565
   viaf: "96960699"
 sources: [source/sallabi-ali-vol2, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/tabaqat-ibn-sad, source/muruj-al-dhahab, source/assabile-abu-ishaq-alheweny, source/assabile-mosaad-anwar, source/encyclopaedia-of-islam-2, source/wikidata, source/tdv-zubeyr-b-avvam, source/islamenc]
 provenance: { canon: "Encyclopaedia of Islam 2nd ed. vol. 11, article al-Zubayr b. al-Awwam, PDF pages 578-580, written by Claude Sonnet 5.5, run canon-cornerstones-22", layer: own-research, source: "al-Sallabi's Ali (vol. 2), al-Raheeq al-Makhtum, Ibn Hisham, Ibn Sa'd's Tabaqat and al-Mas'udi's Muruj al-Dhahab (earlier record by Devin); section on Abu Ishaq al-Heweny's madrassat-al-hayat (Assabile transcripts pass5-qwen) added in run assabile-egypt-heweny-1 by Claude Code (claude-opus-5-5)", generated_by: "Devin (earlier record); Claude Code (claude-opus-5-5) for the Assabile section", model: claude-opus-5-5, run: assabile-egypt-heweny-1 , localization: {"generated_by":"Copilot SDK in VS Code","model":"unknown","run":"explorer-40-subjects-2026-11-04","source":"Urdu title and concise summary restated from this record’s existing Arabic and English metadata and cited sources; no new factual claims."}}
 importance: 1
-status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 204-233 (pp. 205, 210)" }
-
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum pp. 204-233 (pp. 205, 210); Devin person-place enrichment
 education:
   levels: [sprouts, explorers, scholars]
   flagged_for_kids: true

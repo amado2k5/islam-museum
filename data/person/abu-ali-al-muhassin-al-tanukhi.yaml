@@ -39,4 +39,4 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
-  - { type: lived_in, target: place/baghdad, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 4 p. 446: he settled in Baghdad and stayed there, narrating hadith until his death. {cite:shadharat-dhahab vol. 4 p. 446}", sources: [source/shadharat-dhahab], confidence: high }
+  - {type: lived_in, target: place/baghdad, note: 'Ibn al-Imad, Shadharat al-Dhahab vol. 4 p. 446: he settled in Baghdad and stayed there, narrating hadith until his death. {cite:shadharat-dhahab vol. 4 p. 446}', sources: [source/shadharat-dhahab, source/mawsuat-a3lam-ulama-adaba], confidence: high}
