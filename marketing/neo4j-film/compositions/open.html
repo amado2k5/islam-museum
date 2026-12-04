@@ -21,25 +21,25 @@
   </style>
   <div id="root" data-composition-id="open" data-width="1920" data-height="1080">
     <!-- 0.3 s: "Most databases store rows." -->
-    <div id="op-a" class="clip" data-start="0" data-duration="2.1">
+    <div id="op-a" class="clip" data-start="0" data-duration="2.4">
       <div id="op-a1" class="abs">Most databases</div>
       <div id="op-a2" class="abs">store</div>
       <div id="op-a3" class="abs rust">rows.</div>
     </div>
     <!-- 2.1 s: "Neo4j stores relationships." -->
-    <div id="op-b" class="clip" data-start="2.1" data-duration="2.5">
+    <div id="op-b" class="clip" data-start="2.4" data-duration="2.67">
       <div id="op-b1" class="abs gold">Neo4j</div>
       <div id="op-b2" class="abs">stores</div>
       <div id="op-b3" class="abs">relationships.</div>
       <div id="op-b4" class="abs">A graph database.</div>
     </div>
     <!-- 4.7 s: "It's how people think." -->
-    <div id="op-c" class="clip" data-start="4.6" data-duration="1.95">
+    <div id="op-c" class="clip" data-start="5.07" data-duration="1.65">
       <div id="op-c1" class="abs">How people</div>
       <div id="op-c2" class="abs gold">think.</div>
     </div>
     <!-- 6.3 s: "And it's what AI agents and robots need: facts they can trace." -->
-    <div id="op-d" class="clip" data-start="6.55" data-duration="3.65">
+    <div id="op-d" class="clip" data-start="6.72" data-duration="4.33">
       <div id="op-d1" class="abs">What AI agents</div>
       <div id="op-d2" class="abs">and robots need:</div>
       <div id="op-d3" class="abs">facts they can trace.</div>
@@ -47,15 +47,17 @@
   </div>
   <script>
     (function () {
+      // Every time below is in T, which scripts/retime.mjs writes from the recorded voice.
+      const T = /*T*/{"a1":0.29,"a2":1.11,"a3":1.44,"b0":2.4,"b1":2.52,"b2":2.94,"b3":3.39,"c0":5.07,"c1":5.48,"c2":5.98,"d0":6.72,"d1":7.25,"d2":8.23,"d3":9.4,"dur":11.05}/*T*/;
       const tl = gsap.timeline({ paused: true });
       const punch = (id, t, from = 1.5) => tl.fromTo(id, { scale: from, opacity: 0, filter: "blur(12px)", transformOrigin: "0% 60%" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "expo.out" }, t);
       const wipe = (id, t, d = 0.3) => tl.fromTo(id, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: d, ease: "power4.out" }, t);
-      // each word lands on the word that says it (word times from the transcript of the voice)
-      wipe("#op-a1", 0.34, 0.4); punch("#op-a2", 1.1); punch("#op-a3", 1.39, 1.7);
-      punch("#op-b1", 2.18, 1.8); punch("#op-b2", 2.66); wipe("#op-b3", 3.12, 0.4);
-      tl.fromTo("#op-b4", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 2.95);
-      punch("#op-c1", 4.99); punch("#op-c2", 5.52, 1.7);
-      wipe("#op-d1", 6.62, 0.35); wipe("#op-d2", 7.57, 0.35); wipe("#op-d3", 8.68, 0.4);
+      const show = (id, t, d = 0.25) => tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: d, ease: "none" }, t);
+      // each word lands on the word that says it
+      wipe("#op-a1", T.a1, 0.4); punch("#op-a2", T.a2); punch("#op-a3", T.a3, 1.7);
+      punch("#op-b1", T.b1, 1.8); punch("#op-b2", T.b2); wipe("#op-b3", T.b3, 0.4); show("#op-b4", T.b2 + 0.25, 0.2);
+      punch("#op-c1", T.c1); punch("#op-c2", T.c2, 1.7);
+      wipe("#op-d1", T.d1, 0.35); wipe("#op-d2", T.d2, 0.35); wipe("#op-d3", T.d3, 0.4);
       window.__timelines = window.__timelines || {};
       window.__timelines["open"] = tl;
     })();

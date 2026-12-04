@@ -1,6 +1,6 @@
 # Fourteen centuries in a graph: the Neo4j film
 
-A narrated film of 64.5 seconds (1920×1080, 30 fps) about the graph service: what Neo4j is and why a graph matters
+A narrated film of 65.5 seconds (1920×1080, 30 fps) about the graph service: what Neo4j is and why a graph matters
 to people and to AI agents, then the museum's own graph shown from its real pages, the 3D view first. Requested by
 the founder on 3 December 2026 in the style of `marketing/build-speed/`, and built the same way, with
 [HyperFrames](https://hyperframes.heygen.com). It shares the fonts, the mark and the sound effects with
@@ -15,25 +15,25 @@ it again from the live site before it is posted (below), and change the end card
 
 ## Storyboard
 
-The voice is the clock: each scene starts just before its line, and words on screen land on the word that says them
-(`script/en.json` has every line and its start).
+The voice is the clock: `scripts/retime.mjs` works out every cut and every word-timed picture from the recorded lines,
+so the times below move whenever the voice is recorded again (`script/timeline.json` has the current ones).
 
 | Seconds | Scene | On screen | Said |
 |---|---|---|---|
-| 0–10.2 | `open` | A table of rows lets go of its grid and becomes a graph; a road is traced through it | Most databases store rows. Neo4j stores relationships. It's how people think. And it's what AI agents and robots need: facts they can trace. |
-| 10.2–18 | `scale` | The view pulls back; the two counts run up | So we put fourteen centuries of Islamic history into one. Ninety-three thousand nodes. A hundred and thirty thousand relationships. |
-| 18–24 | `v3d` | The 3D view on al-Shafi'i: "Turn slowly" is pressed, the camera goes into the cloud as it turns | Turn a scholar's world in three dimensions. |
-| 24–30.2 | `whole` | The whole-graph view: "Baghdad" is typed into "Find on the map" and the map flies there | See the best-connected records at once, and fly to any one of them. |
-| 30.2–34 | `years` | The timeline view on Malik ibn Anas | Lay teachers and students along the Hijri centuries. |
-| 34–38.4 | `grid` | The matrix view, then the shape view (chord diagram, then the bars by century) | Read it as a grid. Or see what the whole graph is made of. |
-| 38.4–44.2 | `chain` | The workbench: the question, then the chain of evidence, each step ringed on "step by step" | Ask how two scholars are connected, and get the road, step by step, with its sources. |
-| 44.2–48.6 | `positions` | The workbench on the recorded positions of one matter, then the panel's last line | Where scholars disagreed, see each recorded position. No verdict. |
-| 48.6–50.6 | `arabic` | The workbench in Arabic | In seven languages. |
-| 50.6–55.6 | `agents` | One call to the MCP endpoint and its answer; the six tool names | And AI agents can ask the same graph, through six open tools. |
-| 55.6–64.5 | `end` | Open data, open code, free to build on; the mark; where and how it was recorded | Open data. Open code. Free to build on. islam.museum |
+| 0–11 | `open` | A table of rows lets go of its grid and becomes a graph; a road is traced through it | Most databases store rows. Neo4j stores relationships. It's how people think. And it's what AI agents and robots need: facts they can trace. |
+| 11–20 | `scale` | The view pulls back; the two counts run up | So we put fourteen centuries of Islamic history into one. Ninety-three thousand nodes. A hundred and thirty thousand relationships. |
+| 20–23.8 | `v3d` | The 3D view on al-Shafi'i: "Turn slowly" is pressed, the camera goes into the cloud as it turns | Turn a scholar's world in three dimensions. |
+| 23.8–29 | `whole` | The whole-graph view: "Baghdad" is typed into "Find on the map" and the map flies there | See the best-connected records at once, and fly to any one of them. |
+| 29–33.3 | `years` | The timeline view on Malik ibn Anas | Lay teachers and students along the Hijri centuries. |
+| 33.3–37.8 | `grid` | The matrix view, then the shape view (chord diagram, then the bars by century) | Read it as a grid. Or see what the whole graph is made of. |
+| 37.8–44 | `chain` | The workbench: the question, then the chain of evidence, each step ringed on "step by step" | Ask how two scholars are connected, and get the road, step by step, with its sources. |
+| 44–48.8 | `positions` | The workbench on the recorded positions of one matter, then the panel's last line | Where scholars disagreed, see each recorded position. No verdict. |
+| 48.8–51 | `arabic` | The workbench in Arabic | In seven languages. |
+| 51–55.8 | `agents` | One call to the MCP endpoint and its answer; the six tool names | And AI agents can ask the same graph, through six open tools. |
+| 55.8–65.5 | `end` | Open data, open code, free to build on; the mark; where and how it was recorded | Open data. Open code. Free to build on. islam.museum |
 
 The first ten seconds are drawn (`compositions/world.html`): an illustration of the sentence being spoken, not a
-picture of the museum's data. Everything from 18 s to 50.6 s is the real page, captured as the page drew it.
+picture of the museum's data. Everything from 20 s to 51 s is the real page, captured as the page drew it.
 
 ## Every claim and where it is from
 
@@ -70,9 +70,11 @@ node marketing/neo4j-film/scripts/capture.mjs --site https://islam.museum
 ```
 
 ```bash
-# 2. the voice, the music bed, the checks and the render (from this folder)
+# 2. the voice, the timing, the music, the checks and the render (from this folder)
 cd marketing/neo4j-film
 HYPERFRAMES_PYTHON="$PWD/.venv-voice/bin/python" node scripts/voice.mjs
+node scripts/retime.mjs
+node scripts/build-beat.mjs
 node scripts/build-audio.mjs
 npm run check
 npm run render -- --quality delivery --video-frame-format png -o renders/islam-museum-neo4j-film-en.mp4
@@ -85,25 +87,38 @@ npm run render -- --quality delivery --video-frame-format png -o renders/islam-m
   lines the film points at are. The framings in `compositions/*.html` are computed from those boxes by hand; if a
   page's layout changes, they must be computed again. For a local build, serve the compiled pages and the Worker as
   `marketing/graph-launch/README.md` describes and pass `--site http://localhost:4371`.
-- **`scripts/voice.mjs`** speaks each line of `script/en.json` with the local Kokoro voice of the HyperFrames CLI
-  (`af_heart`, speed 1.12), one file per line, and measures it. It needs `kokoro-onnx` and `soundfile` in a Python
-  environment (`python3 -m venv .venv-voice && .venv-voice/bin/pip install kokoro-onnx soundfile`). If a line's
-  length changes, move the `data-start` values in `index.html` and the `at` values in `script/en.json` together.
-- **`scripts/build-audio.mjs`** cuts the museum's own track "Fourteen Centuries" so that its lift falls on the first
-  product shot (18 s), lowers it under each line and raises it between them.
+- **`scripts/voice.mjs`** speaks each line of `script/en.json` with a local Kokoro voice of the HyperFrames CLI
+  (`am_michael`, speed 1.15 for every line), one file per line. A line's `pauses` lengthen its natural pauses and
+  `parts` speaks it as separate sentences; both are placed by the sound itself. It writes each line's length and when
+  each word starts. It needs `kokoro-onnx` and `soundfile` in a Python environment
+  (`python3 -m venv .venv-voice && .venv-voice/bin/pip install kokoro-onnx soundfile`).
+- **`scripts/retime.mjs`** times the film from the voice: the breath between the opening lines, the silence between
+  shots, the cuts (on the music's eighth notes), every word-timed picture and every sound effect. It writes the times
+  into `script/timeline.json`, `script/en.json`, `index.html` and the `/*T*/` block of each composition. Run it
+  after any change to the voice; nothing in the compositions is timed by hand.
+- **`scripts/build-beat.mjs`** synthesises the music, an electronic beat at 120 a minute, the way
+  `marketing/build-speed/` makes its bed: no samples. It is laid out from the timeline: soft from the word "Neo4j",
+  a build, the drop on the first product shot, a lift on the workbench, no drums under the end card, one hit on
+  "islam.museum". **`scripts/build-audio.mjs`** lowers it under each line and raises it between them. Any other track
+  can be tried with `--track <file> --from <seconds>`; the six tracks of the museum's own suite were tried first
+  (the founder chose a beat instead).
 - The sound effects are HyperFrames' bundled ones (`marketing/trailer/README.md` says how to put them in place).
-  Captured pages, voice, music bed and renders are not in git (`.gitignore`).
+  Captured pages, voice, music and renders are not in git (`.gitignore`).
 
 ## Review notes
 
-- `npm run check` passes with no errors. Warnings kept on purpose: the matrix shot's one supporting line is on screen
-  1.2 s, and the recording in `compositions/whole.html` starts 0.9 s into its scene.
-- 25 frames across the film were looked at, and the affected ones again after each change.
-- The finished file: H.264, 1920×1080, 30 frames a second, AAC stereo, 64.5 seconds, about 40 MB; −14.6 LUFS integrated,
-  peak −1.1 dBFS; 22 frames pulled from it were looked at. A smaller copy (CRF 20, about 16 MB) was made for sending.
-- **The sound was measured and transcribed, not listened to.** The voice was transcribed back by Whisper and every
-  word came back as written, "Neo4j" and "Hijri" included. Whether the voice sounds right for an advertisement is for
-  a person to judge. The founder's films are usually narrated with ElevenLabs; a recording or another voice can
-  replace the files in `assets/audio/voice/` line for line.
+- `npm run check` passes with no errors.
+- Frames across the project and from the finished file were looked at after every change.
+- The finished file: H.264, 1920×1080, 30 frames a second, AAC stereo, 65.5 seconds, about 39 MB; −14.1 LUFS
+  integrated, peak −1.0 dBFS.
+- **The sound was measured, transcribed and reviewed by a model, not listened to by the agent that built it.** The
+  founder listened and chose this voice and asked for a beat instead of the museum's own music. On his instruction
+  the audio was given to Gemini (in his browser, 3 December 2026) for its pauses and flow. What it found and what was
+  done: lines colliding at 0.2 to 0.5 s (now 0.55 to 0.65 s for the opening lines), dead air of 3.6 s and 2.7 s
+  between shots (now 1.0 to 1.7 s), the voice late for the music's drop (now 0.1 s after it), a false pause inside
+  "AI agents" and "Neo4j" (respelled for the voice), pauses too short after full stops (lengthened). Its second
+  listen confirmed those and found two pauses the first repair had put inside a phrase ("Open | code", "step | by
+  step"); both were real and came from placing pauses by a recogniser's word times, which `scripts/voice.mjs` no
+  longer does. Gemini's own timestamps drifted by up to five seconds and were not used; positions were measured.
 - Not checked: playback on LinkedIn itself, and the film on a phone.
 - No vertical cut and no Arabic cut yet.

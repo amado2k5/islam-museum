@@ -18,10 +18,10 @@
   <div id="root" data-composition-id="arabic" data-width="1920" data-height="1080">
     <!-- The real workbench in Arabic, right to left, photographed at twice the size (scripts/capture.mjs). -->
     <div id="ar-cam" data-layout-ignore>
-      <img id="ar-page" class="clip" data-start="0" data-duration="2" data-track-index="1" src="assets/footage/arabic.png" alt="" />
+      <img id="ar-page" class="clip" data-start="0" data-duration="2.25" data-track-index="1" src="assets/footage/arabic.png" alt="" />
     </div>
-    <div id="ar-shade" class="clip" data-start="0" data-duration="2" data-layout-ignore></div>
-    <div id="ar-type" class="clip" data-start="0" data-duration="2">
+    <div id="ar-shade" class="clip" data-start="0" data-duration="2.25" data-layout-ignore></div>
+    <div id="ar-type" class="clip" data-start="0" data-duration="2.25">
       <div id="ar-kick" class="abs kick">The workbench</div>
       <div id="ar-h1" class="abs gold">7</div>
       <div id="ar-h2" class="abs">languages.</div>
@@ -30,15 +30,19 @@
   </div>
   <script>
     (function () {
+      // Every time below is in T, which scripts/retime.mjs writes from the recorded voice.
+      const T = /*T*/{"h1":0.38,"h2":0.73,"dur":2.25}/*T*/;
       const tl = gsap.timeline({ paused: true });
+      const wipe = (id, t, d = 0.3) => tl.fromTo(id, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: d, ease: "power4.out" }, t);
+      const show = (id, t, d = 0.25) => tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: d, ease: "none" }, t);
       // The workbench [364, 110, 1192, 1037] from the top of the page, beside the type; the camera keeps moving in.
       const F = { scale: 1.125, x: 151, y: 0 };
       tl.fromTo("#ar-cam", { scale: F.scale * 1.05, x: F.x - 50, y: F.y - 30, transformOrigin: "0 0" }, { ...F, duration: 0.45, ease: "expo.out" }, 0);
-      tl.fromTo("#ar-cam", { ...F }, { scale: 1.18, x: 110, y: -34, duration: 1.55, ease: "none", immediateRender: false }, 0.45);
-      tl.fromTo("#ar-kick", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.22, ease: "power4.out" }, 0.08);
-      tl.fromTo("#ar-h1", { scale: 1.6, opacity: 0, filter: "blur(12px)", transformOrigin: "0% 60%" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "expo.out" }, 0.36);
-      tl.fromTo("#ar-h2", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.26, ease: "expo.out" }, 0.72);
-      tl.fromTo("#ar-fact", { opacity: 0 }, { opacity: 1, duration: 0.15, ease: "none" }, 0.5);
+      tl.fromTo("#ar-cam", { ...F }, { scale: 1.18, x: 110, y: -34, duration: T.dur - 0.45, ease: "none", immediateRender: false }, 0.45);
+      wipe("#ar-kick", 0.08, 0.22);
+      tl.fromTo("#ar-h1", { scale: 1.6, opacity: 0, filter: "blur(12px)", transformOrigin: "0% 60%" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "expo.out" }, T.h1);
+      tl.fromTo("#ar-h2", { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.26, ease: "expo.out" }, T.h2);
+      show("#ar-fact", T.h2 + 0.1, 0.15);
       window.__timelines = window.__timelines || {};
       window.__timelines["arabic"] = tl;
     })();

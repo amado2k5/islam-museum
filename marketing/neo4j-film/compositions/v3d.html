@@ -22,10 +22,10 @@
   <div id="root" data-composition-id="v3d" data-width="1920" data-height="1080">
     <!-- The real page of the 3D view, captured frame by frame (scripts/capture.mjs): "Turn slowly" is pressed at 0.8 s. -->
     <div id="v3d-cam" data-layout-ignore>
-      <video id="v3d-film" class="clip" data-start="0" data-duration="6" data-track-index="1" src="assets/footage/v3d.mp4" muted playsinline></video>
+      <video id="v3d-film" class="clip" data-start="0" data-duration="3.75" data-media-start="0.5" data-track-index="1" src="assets/footage/v3d.mp4" muted playsinline></video>
     </div>
-    <div id="v3d-shade" class="clip" data-start="0" data-duration="6" data-layout-ignore></div>
-    <div id="v3d-type" class="clip" data-start="0" data-duration="6">
+    <div id="v3d-shade" class="clip" data-start="0" data-duration="3.75" data-layout-ignore></div>
+    <div id="v3d-type" class="clip" data-start="0" data-duration="3.75">
       <div id="v3d-kick" class="abs kick">3D view</div>
       <div id="v3d-h1" class="abs hl">Turn it</div>
       <div id="v3d-h2" class="abs hl gold">in 3D.</div>
@@ -35,33 +35,37 @@
       <div id="v3d-g3" class="abs leg"><b>8</b> passages</div>
       <div id="v3d-g4" class="abs leg"><b>5</b> concepts</div>
     </div>
-    <div id="v3d-point" class="clip" data-start="0" data-duration="1.5" data-layout-ignore>
+    <div id="v3d-point" class="clip" data-start="0" data-duration="1.1" data-layout-ignore>
       <div id="v3d-ring"></div>
       <svg id="v3d-cur" width="68" height="94" viewBox="0 0 32 44"><path d="M2 2 L2 34 L10 27 L16 41 L21 39 L15 25 L26 25 Z" fill="#f9f8f6" stroke="#0a2533" stroke-width="2.4" stroke-linejoin="round" /></svg>
     </div>
   </div>
   <script>
     (function () {
+      // Every time below is in T, which scripts/retime.mjs writes from the recorded voice.
+      const T = /*T*/{"click":0.3,"push":0.75,"h1":0.1,"h2":1.26,"fact":1.56,"leg":2.06,"legStep":0.34,"dur":3.75}/*T*/;
       const tl = gsap.timeline({ paused: true });
+      const wipe = (id, t, d = 0.3) => tl.fromTo(id, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: d, ease: "power4.out" }, t);
+      const rise = (id, t) => tl.fromTo(id, { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, t);
+      const show = (id, t, d = 0.25) => tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: d, ease: "none" }, t);
+      const cursor = (id, ring, from, to, click) => {
+        tl.fromTo(id, { x: from[0], y: from[1], opacity: 1 }, { x: to[0], y: to[1], duration: Math.max(0.2, click - 0.07 - Math.max(0.02, click - 0.62)), ease: "power3.out" }, Math.max(0.02, click - 0.62));
+        tl.fromTo(id, { scale: 1, transformOrigin: "10% 10%" }, { scale: 0.82, duration: 0.05, ease: "power2.in", immediateRender: false }, click - 0.04);
+        tl.fromTo(id, { scale: 0.82 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, click + 0.02);
+        tl.fromTo(ring, { scale: 0.2, opacity: 0 }, { scale: 1, opacity: 0.95, duration: 0.14, ease: "power2.out" }, click);
+        tl.fromTo(ring, { opacity: 0.95 }, { opacity: 0, scale: 1.5, duration: 0.3, ease: "power2.out", immediateRender: false }, click + 0.14);
+        tl.fromTo(id, { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "none", immediateRender: false }, click + 0.4);
+      };
       // Framings, in page pixels of the capture (assets/footage/boxes.json, v3d): frame = page * scale + (x, y).
-      // F1 shows the controls and the drawing beside the type; F2 goes into the cloud.
+      // F1 shows the controls and the drawing beside the type; F2 goes into the cloud. The recording is shown from its
+      // half-second (data-media-start), so "Turn slowly" is pressed 0.3 s into the scene.
       const F1 = { scale: 1.345, x: 247, y: -172.2 }, F2 = { scale: 2, x: -332, y: -656 };
-      tl.fromTo("#v3d-cam", { scale: F1.scale * 1.05, x: F1.x - 60, y: F1.y - 30, transformOrigin: "0 0" }, { ...F1, duration: 0.5, ease: "expo.out" }, 0);
-      tl.fromTo("#v3d-cam", { ...F1 }, { ...F2, duration: 0.75, ease: "power3.inOut", immediateRender: false }, 1.3);
-      tl.fromTo("#v3d-cam", { ...F2 }, { scale: 2.1, x: -410, y: -716, duration: 3.95, ease: "none", immediateRender: false }, 2.05);
-      // the cursor comes in, reaches "Turn slowly" and presses it on the frame the page was pressed (0.8 s)
-      tl.fromTo("#v3d-cur", { x: 1760, y: 620, opacity: 1 }, { x: 1511, y: 60, duration: 0.6, ease: "power3.out" }, 0.14);
-      tl.fromTo("#v3d-cur", { scale: 1, transformOrigin: "10% 10%" }, { scale: 0.82, duration: 0.06, ease: "power2.in", immediateRender: false }, 0.76);
-      tl.fromTo("#v3d-cur", { scale: 0.82 }, { scale: 1, duration: 0.12, ease: "power2.out", immediateRender: false }, 0.82);
-      tl.fromTo("#v3d-ring", { scale: 0.2, opacity: 0 }, { scale: 1, opacity: 0.95, duration: 0.14, ease: "power2.out" }, 0.8);
-      tl.fromTo("#v3d-ring", { opacity: 0.95 }, { opacity: 0, scale: 1.5, duration: 0.3, ease: "power2.out", immediateRender: false }, 0.94);
-      tl.fromTo("#v3d-cur", { opacity: 1 }, { opacity: 0, duration: 0.2, ease: "none", immediateRender: false }, 1.2);
-      // the type
-      tl.fromTo("#v3d-kick", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.25, ease: "power4.out" }, 0.12);
-      tl.fromTo("#v3d-h1", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.5);
-      tl.fromTo("#v3d-h2", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 1.5);
-      tl.fromTo("#v3d-fact", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "none" }, 2.3);
-      ["#v3d-g1", "#v3d-g2", "#v3d-g3", "#v3d-g4"].forEach((id, i) => tl.fromTo(id, { x: -30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, 3.0 + i * 0.5));
+      tl.fromTo("#v3d-cam", { scale: F1.scale * 1.05, x: F1.x - 60, y: F1.y - 30, transformOrigin: "0 0" }, { ...F1, duration: 0.4, ease: "expo.out" }, 0);
+      tl.fromTo("#v3d-cam", { ...F1 }, { ...F2, duration: 0.75, ease: "power3.inOut", immediateRender: false }, T.push);
+      tl.fromTo("#v3d-cam", { ...F2 }, { scale: 2.1, x: -410, y: -716, duration: Math.max(0.3, T.dur - T.push - 0.75), ease: "none", immediateRender: false }, T.push + 0.75);
+      cursor("#v3d-cur", "#v3d-ring", [1760, 620], [1511, 60], T.click);
+      wipe("#v3d-kick", 0.08, 0.25); rise("#v3d-h1", T.h1); rise("#v3d-h2", T.h2); show("#v3d-fact", T.fact, 0.3);
+      ["#v3d-g1", "#v3d-g2", "#v3d-g3", "#v3d-g4"].forEach((id, i) => tl.fromTo(id, { x: -30, opacity: 0 }, { x: 0, opacity: 1, duration: 0.25, ease: "expo.out" }, T.leg + i * T.legStep));
       window.__timelines = window.__timelines || {};
       window.__timelines["v3d"] = tl;
     })();
