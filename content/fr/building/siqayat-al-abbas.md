@@ -2,18 +2,15 @@
 id: building/siqayat-al-abbas
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-14
-  source: content/en/building/siqayat-al-abbas.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/building/siqayat-al-abbas.md}
 ---
-## Vue d’ensemble
-La Siqaya d’al-Abbas ibn Abd al-Muttalib ouvre les sabils mecquois, entre Zamzam à l’est et Kaaba, bâtie sous [[person/al-mahdi|al-Mahdi]] (158–169 H), réparée en 200 H par Husayn ibn Hasan al-Alawi, 229 par al-Wathiq, 706 par [[person/al-nasir-muhammad-ibn-qalawun|al-Nasir Muhammad ibn Qalawun]], puis 807. [[person/muhammad-hamza-ismail-al-haddad|Al-Haddad]] y voit un type rare et unique, surtout au Hedjaz. {cite:haddad-asbila-makka-madina-2004 p.18} {cite:haddad-asbila-makka-madina-2004 p.52}
+## Résumé
+L'approvisionnement en eau d'Al-Abbas ibn Abdul Muttalib figure en tête de la liste des routes menant à La Mecque, et il se trouvait entre le puits Zamzam à l'est et la Kaaba. Il fut construit sous le califat [[person/al-mahdi|Mahdi]] l'ère abbasside (158-169 H) subit ensuite des réformes et des renouvellements : en 200 H sur ordre de Husayn ibn Hasan al-Alawi, en 229 H sur ordre d'al-Wathiq, et en 706 H sur ordre [[person/al-nasir-muhammad-ibn-qalawun|Al-Nasir Muhammad bin Qalawun]], et construit en 807 H. {cite:haddad-asbila-makka-madina-2004 p.18} Et il le compte [[person/muhammad-hamza-ismail-al-haddad|Deuil]] Un style unique et rare dans l'architecture des sabils en général et dans le Hijaz en particulier. {cite:haddad-asbila-makka-madina-2004 p.52}
 
-## Première phase
-Al-Azraqi décrit, cité par l’auteur, rectangle de 24 sur 19 coudées, colonnes et panneaux de teck, hauteur huit coudées, 46 merlons, deux portes dont une vers Kaaba, six bassins alimentés par tuyau de plomb depuis Zamzam. Aucun parallèle connu selon l’auteur. Merlons abattus en 200 H par al-Alawi, teck restauré par Mubarak al-Tabari, forme changée en 229 sous al-Wathiq selon al-Azraqi. {cite:haddad-asbila-makka-madina-2004 p.38} {cite:haddad-asbila-makka-madina-2004 p.39} {cite:haddad-asbila-makka-madina-2004 p.39} {cite:haddad-asbila-makka-madina-2004 p.39}
+## Phase Un : Le Mahdi Building
+La description la plus ancienne d'Al-Azraqi, telle que rapportée par l'auteur, est une structure rectangulaire de vingt-quatre coudées de long sur dix-neuf coudées, avec des colonnes dans ses murs entrecoupées de panneaux de teck, et ses murs de huit coudées de haut. Elle comporte quarante-six terrasses et deux portes, dont une orientée vers la Kaaba. Elle comporte six bassins dans lesquels l'eau s'écoule à travers un chenal de plomb depuis la chambre du Zamzam. {cite:haddad-asbila-makka-madina-2004 p.38} {cite:haddad-asbila-makka-madina-2004 p.39} L'auteur estime que cette planification n'a pas été répétée dans les pratiques d'arrosage connues dans les pays islamiques. {cite:haddad-asbila-makka-madina-2004 p.39} Ses sanctuaires furent démolis sur ordre d'Al-Alawi en 200 H, et Moubarak al-Tabari rendit les tablettes en teck, leur statut changeant durant le califat d'al-Wathiq en 229 H, comme le dit Al-Azraqi. {cite:haddad-asbila-makka-madina-2004 p.39}
 
-## Maison à coupole
-Al-Fasi décrit maison carrée à grande coupole de brique et chaux, grilles basses sur mosquée, deux bassins de marbre autour de porte nord ; dedans grand bassin rempli depuis Zamzam par pièce de bois en bec et canal souterrain à fontaine centrale. Reconstruction en 807 H/1404 après effondrement de la coupole de bois mangée des termites. Pour l’auteur, seul changement essentiel, brique remplaçant bois ; type rare, parallèle principal Qaytbay à Jérusalem (887 H/1482). Ibn Jubayr vit cette phase en 580 H/1184. {cite:haddad-asbila-makka-madina-2004 p.39} {cite:haddad-asbila-makka-madina-2004 p.40} {cite:haddad-asbila-makka-madina-2004 p.52}
+## Deuxième étape : La Maison Voûtée
+À son époque, Al-Fasi la décrivait comme une maison carrée surmontée d'un grand dôme en briques couvert de lumière. Au bas de ses murs se trouvaient des fenêtres en fer donnant sur la mosquée. Sur son côté nord, il y avait deux bassins en marbre avec une porte entre eux. Il contenait une grande piscine remplie de bois de Zamzam comme fontaine d'eau, ainsi qu'un canal souterrain menant à une fontaine en son centre. Le dôme fut construit en 807 H/1404 après que la terre eut érodé le dôme en bois, provoquant son effondrement. {cite:haddad-asbila-makka-madina-2004 p.39} L'auteur suggère que l'architecture de 807 H n'a pas modifié l'essence de l'agencement, à l'exception du remplacement du dôme en bois par un dôme en brique, et que le style dôme de la maison est rare dans les sabils, l'un de ses équivalents les plus célèbres étant la fontaine Qaitbay à Jérusalem (887 H / 1482 AD). {cite:haddad-asbila-makka-madina-2004 p.40} Ibn Jubayr fut témoin de cette phase et la décrivit en 580 H / 1184 AD. {cite:haddad-asbila-makka-madina-2004 p.52}

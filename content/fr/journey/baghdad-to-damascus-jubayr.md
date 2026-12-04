@@ -2,22 +2,22 @@
 id: journey/baghdad-to-damascus-jubayr
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/journey/baghdad-to-damascus-jubayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/journey/baghdad-to-damascus-jubayr.md}
 ---
 ## Vue d'ensemble
-Une étape [[person/ibn-jubayr-muhammad|du voyage d'Ibn Jubayr]] de [[place/baghdad|Bagdad]] vers le nord jusqu'à [[place/mosul|Mossoul]] puis [[place/nasibin|Nasibin]]. De là, il voyagea vers l'ouest en passant par [[place/ras-al-ayn|Ras al-Ayn]], [[place/manbij|Manbij]], [[place/aleppo|Alep]], [[place/hama|Hama]] et [[place/homs|Homs]] jusqu'à [[place/damascus|Damas]] {cite:rihla-ibn-jubayr-1907 pp.164–192}.
+Une étape de [[person/ibn-jubayr-muhammad|Le voyage d'Ibn Jubayr]] depuis [[place/baghdad|Bagdad]] vers le nord vers [[place/mosul|Mossoul]] et puis [[place/nasibin|Nasibin]]. De là, il voyagea vers l'ouest à travers [[place/ras-al-ayn|Ras al-Ayn]], [[place/manbij|Manbij]], [[place/aleppo|Alep]], [[place/hama|Hama]] et [[place/homs|Homs]] à [[place/damascus|Damas]] {cite:rihla-ibn-jubayr-1907 pp.164–192}.
 
 ## L'itinéraire
-Il quitta Bagdad après la prière de l'après-midi du lundi quinze de Safar 580, y étant resté treize jours {cite:rihla-ibn-jubayr-1907 p.192}. Il arriva à Mossoul au lever du soleil le mardi, vingt-troisième Safar {cite:rihla-ibn-jubayr-1907 p.188}.
+Il quitta Bagdad après la prière de l'après-midi du lundi quinze de Safar 580, après y être resté treize jours {cite:rihla-ibn-jubayr-1907 p.192}. Il arriva à Mossoul au lever du soleil le mardi, le vingt-troisième jour de Safar {cite:rihla-ibn-jubayr-1907 p.188}.
 
-Il resta quatre jours à Mossoul, puis partit le vendredi vingt-sixième de Safar, et passa la nuit au rubat de Yunus près de Tall al-Tawba {cite:rihla-ibn-jubayr-1907 pp.186, 184}. Il atteignit Nasibin au début de Rabi' al-Awwal {cite:rihla-ibn-jubayr-1907 p.184}. Depuis Nasibin, il atteignit Dunaysir le jeudi, le troisième jour de Rabi' al-Awwal, y resta jusqu'à la prière du vendredi, puis se rendit à Ras al-Ayn, où il entra peu avant midi, le samedi, le cinquième jour de Rabi' al-Awwal {cite:rihla-ibn-jubayr-1907 pp.181–180}.
+Il resta quatre jours à Mossoul, puis partit le vendredi, vingt-sixième de Safar, et passa la nuit au rubat de Yunus près de Tall al-Tawba {cite:rihla-ibn-jubayr-1907 pp.186, 184}. Il atteignit Nasibin au début de Rabi' al-Awwal {cite:rihla-ibn-jubayr-1907 p.184}. Depuis Nasibin, il arriva à Dunaysir jeudi, le troisième jour de Rabi' al-Awwal, y resta jusqu'à la prière du vendredi, puis se rendit à Ras al-Ayn, où il entra peu avant midi, le samedi 5 de Rabi' al-Awwal, {cite:rihla-ibn-jubayr-1907 pp.181–180}.
 
-Depuis Ras al-Ayn, il se dirigea vers Harran puis vers l'Euphrate. Il resta sur sa berge le jeudi, le dixième de Rabi' al-Awwal, passa Raqqa sur sa gauche et atteignit Manbij le matin du vendredi onzième {cite:rihla-ibn-jubayr-1907 p.176}. Puis vint Buza'a en milieu de matinée le samedi douzième, et Alep en milieu de matinée le dimanche treizième {cite:rihla-ibn-jubayr-1907 pp.175–174}.
+Depuis Ras al-Ayn, il se dirigea vers Harran puis vers l'Euphrate. Il resta sur sa rive le jeudi, le dixième de Rabi' al-Awwal, passa Raqqa sur sa gauche et atteignit Manbij le matin du vendredi onzième {cite:rihla-ibn-jubayr-1907 p.176}. Puis vint Buza'a en milieu de matinée le samedi douzième, et Alep en milieu de matinée le dimanche treizième {cite:rihla-ibn-jubayr-1907 pp.175–174}.
 
-Il quitta Alep et atteignit Qinnasrin peu avant l'après-midi du jeudi dix-septième de Rabi' al-Awwal. Il atteignit Hama tard dans la matinée du samedi dix-neuvième {cite:rihla-ibn-jubayr-1907 pp.170–169}. Il quitta Hama le soir de ce samedi-là, traversa l'Oronte par un pont de pierre près de Rastan, et atteignit Homs au lever du soleil le dimanche vingt {cite:rihla-ibn-jubayr-1907 p.167}.
+Il quitta Alep et atteignit Qinnasrin peu avant l'après-midi du jeudi dix-sept de Rabi' al-Awwal. Il arriva à Hama tard dans la matinée du samedi dix-neuvième {cite:rihla-ibn-jubayr-1907 pp.170–169}. Il quitta Hama le soir de ce samedi-là, traversa l'Oronte par un pont de pierre près de Rastan, et atteignit Homs au lever du soleil le dimanche vingt {cite:rihla-ibn-jubayr-1907 p.167}.
 
-Depuis Homs, il partit tôt le lundi vingt-et-unième matin, passant par al-Mash'ar, al-Qara et al-Nabk. Il atteignit le Khan du Sultan construit par Saladin, traversa ensuite le col d'al-Iqab et s'arrêta à al-Qusayr. Il atteignit Damas en fin de matinée de jeudi, le vingt-quatrième de Rabi' al-Awwal {cite:rihla-ibn-jubayr-1907 pp.165–164}.
+Depuis Homs, il partit tôt le lundi vingt-et-unième à midi tôt, passant par al-Mash'ar, al-Qara et al-Nabk. Il atteignit le Khan du Sultan construit par Saladin, puis traversa le col d'al-Iqab et s'arrêta à al-Qusayr. Il atteignit Damas en fin de matinée de jeudi, le vingt-quatrième jour de Rabi' al-Awwal {cite:rihla-ibn-jubayr-1907 pp.165–164}.
 
 ## Notes sur la pagination et les dates
 Les numéros de page suivent le fichier scanné de l'édition de 1907, et non les numéros imprimés. Certaines pages de cette partie apparaissent en ordre inverse, de sorte que la description d'une ville ou d'une nuit peut précéder celle qui la précède lors du voyage.

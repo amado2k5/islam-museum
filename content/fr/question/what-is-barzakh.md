@@ -2,36 +2,37 @@
 id: question/what-is-barzakh
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/question/what-is-barzakh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/question/what-is-barzakh.md}
 ---
-## Vue d'ensemble
-Le barzakh est la barrière entre ce monde et l'Au-delà : la vie des tombes après la mort. Selon Ahl al-Sunna, la personne décédée y est interrogée au sujet de son Seigneur, de son Prophète et de sa religion. {cite:wikidata}
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 3)
+## Résumé
+Le Barzakh est la barrière entre ce monde et l'Au-delà : la vie des tombes après la mort ; dans celui-ci, le défunt est interrogé sur son Seigneur, son Prophète et sa religion selon les sunnites. {cite:wikidata}
 
-Le cheikh dit que la volonté humaine se termine par la mort et qu'après celle-ci, la volonté de Dieu agit comme Il le souhaite dans le monde des barzakhs {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:01:00}. Il ajoute que Juz' 'Amma rappelle à la personne le fondement de son existence {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:01:00}.
+## D'après la leçon du cheikh Omar Abdul Kafi : Coran Tafsir (Épisode 3)
 
-Le cheikh raconte que lorsqu'une personne meurt et que son âme s'élève, les âmes des croyants se rassemblent autour de la nouvelle âme comme elles étaient autrefois attirées dans le monde, même s'ils ne connaissaient pas les noms les uns des autres, et ils posent cette question au sujet des personnes encore vivantes (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:48:00}.
+Le cheikh dit que la volonté humaine se termine par la mort, puis la volonté de Dieu dans le monde Barzakh {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:01:00}. Il ajoute qu'une partie rappelle à une personne l'origine de sa matière. {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:01:00}.
 
-Il dit qu'ils posent des questions sur cette personne et cela, et lorsque la nouvelle âme leur dit que l'un d'eux est mort, ils trouvent cela étrange, puisqu'elle n'est pas passée vers eux, et qu'une âme sáprise parmi eux dit qu'il est allé vers sa mère, l'abîme (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:48:30}.
+Le cheikh raconte que lorsque le nouvel esprit meurt et s'élève, les âmes des croyants se rassemblent autour de lui, comme elles le faisaient autrefois dans ce monde, même si certains ne connaissaient pas les noms des autres. Ils ont demandé des informations sur les personnes encore en vie (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:48:00}.
 
-Le cheikh dit que sa mère dans l'au-delà est l'abîme parce qu'il n'a laissé aucune pitié dans sa poitrine envers les créatures de Dieu et a plutôt répandu la peur parmi les gens {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:49:00}.
+Il dit qu'ils posent des questions sur untel et untel, et si le nouvel esprit leur dit que quelqu'un est mort, ils le dénoncent parce qu'il n'est pas passé à travers eux. Un esprit savant parmi eux dit qu'il est allé voir sa mère dans l'abîme. (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:48:30}.
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 8)
+Le cheikh dit que sa mère dans l'Au-delà est l'abîme parce qu'il n'a laissé aucune clémence pour la création de Dieu dans sa poitrine, mais a plutôt semé la panique parmi le peuple {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep03 00:49:00}.
 
-Le cheikh dit qu'un homme juste peut être enterré à côté d'un méchant, afin que l'âme de l'un jouisse du paradis et que l'âme de l'autre soit punie dans le feu (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:29:00}. Il raconte ensuite l'histoire d'un Compagnon qui enterra sa sœur et, quelques pas avant d'arriver chez lui, découvrit que son sac d'argent était tombé dans la tombe, alors il retourna creuser (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:29:00}.
+## Extrait de la leçon du cheikh Omar Abdul Kafi : interprétation coranique (Épisode 8)
 
-Il poursuit en disant que l'homme trouvait la tombe chaude, et plus il creusait, plus elle devenait chaude jusqu'à ce que ses mains brûlent, alors il a rebouché la tombe, est retourné auprès de sa mère et lui a demandé ce que sa sœur faisait autrefois, et elle a dit qu'elle jeûnait beaucoup et priait la nuit, mais qu'elle posait son oreille contre les murs des voisins (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:29:30}.
+Le cheikh raconte qu'un homme juste peut être enterré à côté d'un mauvais, ainsi l'âme de celui-ci jouit du paradis et l'âme de celui souffre dans le feu (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:29:00}. Puis il raconte l'histoire d'un compagnon qui a enterré sa sœur, et avant de rentrer chez lui, il a découvert que son sac d'argent était tombé dans la tombe, alors il est retourné creuser (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:29:00}.
 
-Le cheikh rapporte que l'âme est appelée par le nom qu'elle aimait le plus au monde et monte sous le trône, et que le serviteur croyant a sa tombe élargie à perte de vue, est étalée de soie, et a une porte ouverte pour qu'il puisse voir son siège au paradis (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:51:30}.
+Il poursuit en disant qu'il trouvait la tombe chaude, et plus il creusait, plus elle devenait chaude jusqu'à ce que ses mains s'enflamment. Il remplit la tombe et retourna vers sa mère pour lui demander des nouvelles du travail de sa sœur. Elle répondit qu'elle jeûnait et jeûnait, mais qu'elle posait son oreille contre les murs des voisins (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:29:30}.
 
-Le cheikh compare cela à la cérémonie de remise des diplômes d'un fils très performant, puis dit qu'un Européen ayant obtenu une licence académique d'une université islamique d'al-Andalus avait l'habitude de mettre le Coran sur sa tête lors de la remise des diplômes, et que la casquette des diplômés aujourd'hui s'est développée de cette (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:52:00}.
+Le cheikh rapporte que l'âme invoque ses noms les plus aimés de ce monde et monte sous le Trône, et que le serviteur croyant élargit sa vision dans sa tombe, lui tend de la soie et lui ouvre une porte pour qu'il voie son siège au Paradis (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:51:30}.
 
-Il complète la comparaison : les enfants attendent en coulisses que le ministre les honore en personne, et le fils souhaite cet honneur maintenant plutôt que demain, comme image du croyant dans sa tombe attendant l'honneur de son Seigneur {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:52:30}.
+Le cheikh compare cela à la cérémonie de remise des diplômes d'un fils exceptionnel, puis mentionne que l'Européen qui obtenait autrefois un diplôme scientifique dans une université islamique d'Andalousie portait le Coran sur sa tête à l'obtention de son diplôme, et il ajoute que le chapeau des diplômés d'aujourd'hui a évolué à partir de cela (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:52:00}.
 
-Le cheikh dit que le serviteur méchant a sa tombe rétrécie sur lui jusqu'à ce que ses côtes se croisent, qu'on lui jette des serpents et des scorpions et qu'on lui ouvre une porte vers le feu, et le compare à un prisonnier en attente de la peine de mort (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:53:00}.
+L'analogie continue : les enfants attendent en coulisses que le pasteur les honore personnellement, et le fils veut cet honneur maintenant, pas demain. Il est une parabole pour le croyant dans sa tombe lorsqu'il attend l'honneur de son Seigneur {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:52:30}.
 
-## Extrait des conférences Tafsir du cheikh Omar Abdelkafy (épisode 10)
+Le cheikh dit que l'esclave méchant est contraint dans sa tombe jusqu'à ce que ses côtes soient séparées, que des serpents et des mains le dominent, ouvrant une porte vers l'Enfer, et le comparant à un prisonnier en attente de la peine de mort (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep08 00:53:00}.
 
-Le cheikh raconte qu'un homme juste fut enterré à côté d'un homme méchant ; des vers rampèrent sur le corps de l'homme méchant et s'arrêtèrent à la limite de l'homme juste, car la terre et les vers sont ordonnés de ne pas manger son corps, et il explique cela en disant que le monde et ses soucis l'avaient épuisé et qu'il avait été patient avec eux (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:41:00}.
+## Extrait de la leçon du cheikh Omar Abdul Kafi : interprétation coranique (Épisode 10)
+
+Le cheikh raconte qu'un homme juste a été enterré à côté d'un homme corrompu, si bien que des vers ont rampé sur le corps de cet homme corrompu et s'ont arrêtés aux limites de l'homme juste, car la terre et les vers sont commandés de ne pas manger son corps. Il explique cela en disant que le monde et ses soucis l'ont affecté, et qu'il a fait preuve de patience avec cela (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep10 00:41:00}.

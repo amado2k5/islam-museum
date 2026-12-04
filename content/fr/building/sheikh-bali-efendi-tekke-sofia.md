@@ -2,18 +2,15 @@
 id: building/sheikh-bali-efendi-tekke-sofia
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-building-14
-  source: content/en/building/sheikh-bali-efendi-tekke-sofia.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/building/sheikh-bali-efendi-tekke-sofia.md}
 ---
-## Vue d’ensemble
-À Salihiye, Knyazhevo, route de Pernik hors Sofia, zawiya de Shaykh Bali Efendi, mosquée, couvent, *imaret* et tombe, bâtie au XVIe siècle par le cadi Alikuşçuzade Abd al-Rahman Efendi ; seule tombe restante. Evliya Çelebi le dit Bayrami, Yörük né à Sofia, soixante-dix mille disciples ; tombe sous coupole maçonnée dans son bois, inscription de 960/1553. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156}
+## Vue d'ensemble
+Elle était située à Salehiye (Knyazevu) sur la route Bernik à Sofia, la Zawiya du cheikh Bali Effendi. C'est une mosquée, un tekyeh, un bâtiment et un mausolée, construit au XVIe siècle par le juge soufi Ali Qushchizadeh Abdul Rahman Effendi, dont il ne subsiste que le mausolée. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} Uliya Çelebi décrit le cheikh comme appartenant à l'ordre Bayramid, né à Sofia issu de la tribu Yuruk, et qui comptait soixante-dix mille fidèles. Sa tombe est décrite sous un dôme de pierre dans sa forêt, en l'an 960 H/1553 ap. J.-C., dans une inscription sur sa porte. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156}
 
-## Cheikh et sultan
-Grand saint de Roumélie selon l’auteur, il accompagna Soliman en campagne comme soutien spirituel. Evliya raconte qu’à Szigetvár le sultan campa dans le bois pour le visiter ; soldats ayant endommagé le lieu, le cheikh se retira. À Ebussuud Efendi envoyé par le sultan, il prédit la chute de Szigetvár et montra des signes de sa mort prochaine. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157}
+## Le Cheikh et le Sultan
+L'auteur mentionne que Bali Efendi, l'un des saints les plus anciens de Rouméli, participa à certaines campagnes de Soliman le Magnifique pour soutenir moralement l'armée. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} Uliya Jalbi raconte que le sultan campa dans sa forêt pendant la campagne de Sigtwar avec l'intention de lui rendre visite, mais que les soldats endommagerent la forêt, ce qui obligea le cheikh à se retirer. Le sultan envoya Abu al-Saud Effendi auprès de lui, qui lui donna la bonne nouvelle de la conquête de Sigtwar et lui montra des signes de la mort imminente du sultan. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 156} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157}
 
-## Destin
-Imaret, couvent et mosquée démolis en 1879 ; Saint-Élie bâtie sur la mosquée en 1893. Tombe à coupole et inscription disparues ; actuelle simple maison de pierre sous toit, réparée en 1897 et 1901, restaurée en 1943 par Abdülkadir Efendi fils d’Abdülhamid, brûlée en 1994 puis restaurée. L’auteur la dit sacrée et visitée par chrétiens et musulmans. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157} {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157}
+## Son sort
+Le bâtiment, le tekyeh et la mosquée furent démolis en 1879, et l'église Saint-Élie fut construite en 1893. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157} Le tombeau à dôme décrit par Uliya Çelebi et son inscription n'ont pas été conservés. Le mausolée actuel est une structure simple avec des murs de pierre et un toit. Il fut restauré en 1897 et 1901, puis restauré en 1943 par Abdulkader Effendi, fils du sultan Abdulhamid, incendié en 1994 et restauré. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157} L'auteur affirme que les chrétiens la vénèrent et la visitent tout comme les musulmans. {cite:yilmaz-kiliseye-cevrilen-turk-eserleri-1-2023 p. 157}
