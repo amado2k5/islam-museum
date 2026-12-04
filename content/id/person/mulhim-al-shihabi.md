@@ -2,10 +2,14 @@
 id: person/mulhim-al-shihabi
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/mulhim-al-shihabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/person/mulhim-al-shihabi.md}
 ---
 ## Ringkasan
-Milhem bin Haidar Al-Shihabi: Seorang tokoh yang berbudi luhur, salah satu pangeran Syiah di Lebanon, lahir dan besar di Choueifat, belajar hukum dan sastra, serta menulis puisi tentang fiqh. Ia meninggal pada tahun 1296 H (1879 M). {cite:al-aalam v.7 p.287}
+Malhem bin Haidar Al-Shihabi: Seorang tokoh yang berbudi luhur, salah satu pangeran Shihabi pada [[place/mount-lebanon|Lebanon]] hidup antara tahun 1236 dan 1296 H (1820–1879 M). {cite:al-aalam vol. 7 p. 287}
 
-Ia dipenjara selama empat bulan atas tuduhan terlibat dalam insiden terkenal tahun 1860, dan pembebasannya diputuskan. Ia diangkat sebagai direktur distrik Chouf pada tahun 1280 - 1289 H, dan meninggal di Choueifat. {cite:al-aalam v.7 p.287}
+## Masa kecil dan pendidikannya
+Ia lahir dan besar di [[place/choueifat|Choueifat]], yurisprudensi dan sastra, serta menulis puisi tentang fiqh. {cite:al-aalam vol. 7 p. 287}
+
+## Penjara dan Jabatan
+Ia dipenjara selama empat bulan atas tuduhan terlibat dalam insiden terkenal tahun 1860, dan pembebasannya diputuskan, sehingga ia diangkat sebagai direktur distrik Chouf pada tahun 1280-1289 H. Ia meninggal di Choueifat. {cite:al-aalam vol. 7 p. 287}
