@@ -2,8 +2,8 @@
 id: concept/miqyas-al-nil
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/miqyas-al-nil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/miqyas-al-nil.md}
 ---
 ## Visión general
 Al-Masudi describe el calibrador del Nilo y lo que indican sus cúpulos. El auge del Nilo comienza en los meses de Baunah, Abib y Masra. Cuando alcanza los dieciséis cúbitos, el impuesto sobre la tierra está completo y la tierra es fértil, y el aumento total es de diecisiete. {cite:muruj-al-dhahab p.301-302}

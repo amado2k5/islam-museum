@@ -2,8 +2,8 @@
 id: concept/moustache-rules
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/moustache-rules.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/moustache-rules.md}
 ---
 ## Definición
 En lengua, el shaarib es el participio activo de bebida, y la palabra también designa el cabello que cae sobre la boca; su plural es shawarib. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9889}

@@ -2,8 +2,8 @@
 id: concept/prophet-biography-in-european-scholarship
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/prophet-biography-in-european-scholarship.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/prophet-biography-in-european-scholarship.md}
 ---
 ## Visión general
 En el capítulo «La biografía profética y el libro *La vida de Mahoma*», Shakib Arslan ofrece una lectura del libro de Emile Dermenghem, un erudito francés, sobre la vida del Profeta. Esta es una descripción de la lectura del autor de otro libro, no un juicio sobre la biografía del Profeta. {cite:stoddard-arslan-hadir-1923}

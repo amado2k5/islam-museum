@@ -2,18 +2,18 @@
 id: concept/mishk-taramshir
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/mishk-taramshir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/mishk-taramshir.md}
 ---
 
 ## Naturaleza y selección
-Varas que se asemejan al shahsafram; la seca tiene poco sabor o olor al principio, luego deja amargura y agudez; cuando las ovejas lo pastan, dan sangre en su leche. Representa el peniquero y es mucho más fuerte; tiene dos tipos, el verdadero y el falso, que es más débil. La nota del editor lo llama peniquero salvaje {cite:canon-ibn-sina-print-v1 p.560}.
+Varas que recuerdan al shahsafram; la seca tiene poco sabor o olor al principio, luego deja amargura y agudez; cuando las ovejas lo pastan, dan sangre en su leche. Representa al peniquero y es mucho más fuerte; tiene dos tipos, el verdadero y el falso, que es más débil. La nota del editor lo denomina peniquero salvaje {cite:canon-ibn-sina-print-v1 p.560}.
 
 ## Temperamento
 Calor y seco hacia el tercer grado {cite:canon-ibn-sina-print-v1 p.560}.
 
 ## Pecho y respiración
-Elimina la humedad pegajosa del pecho y los pulmones {cite:canon-ibn-sina-print-v1 p.560}.
+Saca humedad pegajosa del pecho y los pulmones {cite:canon-ibn-sina-print-v1 p.560}.
 
 ## Digestión y órganos de alimentación
 Su vino es útil contra el malestar y el desmayo {cite:canon-ibn-sina-print-v1 p.560}.

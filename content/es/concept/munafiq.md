@@ -2,12 +2,12 @@
 id: concept/munafiq
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/munafiq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/munafiq.md}
 ---
 
 ## Visión general
-El munafiq en uso legal-teológico es aquel que muestra exteriormente el Islam mientras oculta su incredulidad; el Corán les dedica la sura al-Munafiqun, cuyas cualidades detallan Ibn Kathir {cite:tafsir-ibn-kathir}.
+El munafiq en uso legal-teológico es aquel que muestra el Islam exteriormente mientras oculta su incredulidad; el Corán les dedica la sura al-Munafiqun, cuyas cualidades detallan Ibn Kathir {cite:tafsir-ibn-kathir}.
 
 ## En las fuentes
 Ibn Kathir detalla en su tafsir los capítulos sobre los munafiqin, sus cualidades y su relato en Medina {cite:tafsir-ibn-kathir}.

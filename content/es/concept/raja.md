@@ -2,21 +2,30 @@
 id: concept/raja
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/raja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/raja.md}
 ---
-## Visión general
-El *raj'a* (retorno) es una creencia vinculada a la creencia en el Mahdi, que según Ahmad Amin en *Duha al-Islam* muchos de los Imamiyya sostienen. Su esencia es que el Profeta, Ali, al-Hasan, al-Husayn y el resto de los imanes, y sus opositores como Abu Bakr, Umar, Uthman, Mu'awiya y Yazid, regresarán al mundo después de que aparezca el Mahdi. {cite:duha-islam p.876}
+## Resumen
+Raj'ah es una doctrina relacionada con la doctrina del Mahdi, sostenida por muchos eruditos Imami según Ahmad Amin en "Duha al-Islam". Significa que el Profeta, Ali, Hasan, Husayn y los demás imanes, junto con sus oponentes como Abu Bakr, Umar, Uthman, Muawiya y Yazid, regresan a este mundo tras la aparición del Mahdi. {cite:duha-islam p.876}
 
-## Como lo describe Ahmad Amin
-Entonces, quien atacara a los imanes, usurpara sus derechos o los matara será castigado; entonces todos morirán y serán traídos de vuelta a la vida en el Día de la Resurrección. Relata de al-Sharif al-Murtada que Abu Bakr y Umar serán crucificados en un árbol en tiempos del Mahdi. Ahmad Amin lo describe como algo más extraño que la creencia en el Mahdi; esta es la descripción del autor. {cite:duha-islam p.876}
+## Tal como lo describe Ahmed Amin
+En ese momento, quienes agredieron a los imanes, usurparon sus derechos o los mataron serían castigados, luego todos morían y vivían en el Día del Juicio. Se narra por Sharif al-Murtada que Abu Bakr y Umar fueron crucificados en un árbol durante la época del Mahdi. Ahmad Amin lo describe como más extraño en su extrañeza que la creencia en el Mahdi, y esta es la descripción del autor. {cite:duha-islam p.876}
 
-El primero en hablar del regreso en la Primera Edad fue Abd Allah ibn Saba', pues solía decir que Alí regresaría. {cite:duha-islam p.874}
+El primero en pedir el regreso en la era temprana fue Abdullah ibn Saba, quien solía decir el regreso de Ali. {cite:duha-islam p.874}
 
-Esta es una imagen de una única fuente no imami, y necesita una fuente adicional de los libros de la Imamiyya.
+Esta es una imagen de una única fuente no Imami, y necesitas una fuente adicional de los libros Imami.
+
+## Del libro de Al-Sallabi: El regreso a los Doce (Asma al-Matalib, Parte Dos)
+El autor cita a Ibn Babawayh, Al-Mufid, Al-Tabarsi y Al-Hurr Al-Amili en el que afirman que el regreso es un tema de consenso entre los chiíes imami y una necesidad de la escuela, y que es el retorno de los difuntos al mundo antes del Día del Juicio. {cite:sallabi-ali-vol2 p. 368}
+
+Se menciona que el retorno incluye tres categorías según los Imames Duodecimanos: los Doce Imames que emergen y regresan; los gobernadores musulmanes que afirman haber usurpado el califato y son enviados a buscar venganza; y el público en general, donde la fe pura pertenece a los chiíes y la incredulidad pura pertenece a los demás. {cite:sallabi-ali-vol2 p. 369}
+
+El autor menciona que Ibn Saba fue el primero en decirlo, y que Al-Alusi habló de su concepto que cambió del regreso del imán a un significado general en el siglo III. El autor cree que citar el versículo «Y está prohibido para una ciudad que destruimos que no regresarán» y otros similares niega el retorno a este mundo, y considera la afirmación de regresar a este mundo tras la muerte como una de las etapas más extremas del chiismo. {cite:sallabi-ali-vol2 p. 369} {cite:sallabi-ali-vol2 p. 370}
+
+Lo que el autor presentó aquí es una presentación de la visión chií y una crítica de la misma, y no hay ninguna decisión al respecto por parte del Museo.
 
 ## Del programa Wa Nafsin wa ma Sawwaha de Omar Abdelkafy
-El jeque sostiene que el miedo y la esperanza son las dos alas del corazón del creyente, cuya cabeza es amor, de modo que no puede volar sobre una sola ala, y que la cuestión es un equilibrio entre la esperanza que prevalece sobre el miedo o lo contrario, especialmente para quien peca con frecuencia. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:02:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:05:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:09:00} Véase: [[concept/khawf|miedo]].
+El jeque cree que el miedo y la esperanza son alas del corazón del creyente y que su cabeza es amor; no vuelan con una sola ala. La cuestión es el equilibrio entre la esperanza que prevalece sobre el miedo o viceversa, especialmente al cometer muchos pecados. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:02:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:02:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:05:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:06:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep12 00:09:00} Ver: [[concept/khawf|Miedo]].
 
 ## Del programa Bustan al-Amal de Omar Abdelkafy
-El jeque dice que el creyente no desespera de la misericordia de Dios, citando las palabras de Ya'qub a sus hijos para que busquen noticias de Yusuf y su hermano y no desesperen de la misericordia de Dios, y sostiene que quien desespera de ella es el incrédulo, el perdedor y el que está lejos de Dios, mientras que el creyente sabe que mañana es mejor que hoy y pasado pasado mejor que mañana. {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:30} Véas: [[concept/al-faraj-bad-al-shidda|alivio tras dificultad]].
+El jeque dice que un creyente no desespera del Espíritu de Dios, y cita las palabras de Jacob a sus hijos para que compadezcan por José y su hermano y no desesperen del Espíritu de Dios. Cree que quien desespera del Espíritu de Dios es el incrédulo, el perdedor y el que está alejado de Dios. En cuanto al creyente, sabe que mañana es mejor que hoy, y pasado mañana es mejor que mañana. {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:00} {cite:assabile-omar-abdelkafy bustan-el-amal/ep01 00:06:30} Ver: [[concept/al-faraj-bad-al-shidda|Alivio tras la penuria]].

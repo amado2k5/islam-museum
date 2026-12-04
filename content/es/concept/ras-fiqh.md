@@ -2,8 +2,8 @@
 id: concept/ras-fiqh
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/ras-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/ras-fiqh.md}
 ---
 ## Resumen
 En el léxico, ra's es la cima de cualquier cosa y, por metáfora, la cabeza de un pueblo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8529}
