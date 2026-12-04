@@ -2,14 +2,14 @@
 id: event/umayyad-mosque-fire-461
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/umayyad-mosque-fire-461.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/umayyad-mosque-fire-461.md}
 ---
 ## Visión general
-La [[building/umayyad-mosque|Mezquita Omeya]] de [[place/damascus|Damasco]] ardió a mediados de Sha'ban del año 461 H, según relata Ibn Fadl Allah al-Umari. {cite:umari-masalik-1924 p.198-200}
+el [[building/umayyad-mosque|Mezquita Omeya]] en [[place/damascus|Damasco]] Fue quemado a mediados de Sha'ban del año 461 H, según lo narra Ibn Fadlallah al-Omari. {cite:umari-masalik-1924 p.198-200}
 
-## La causa del incendio
-El comandante de los ejércitos, Badr al-Jamali, llegó de Egipto a Damasco, y estalló una lucha entre la gente del este y la gente del oeste después de la oración de la tarde del día de mediados del mes. Prendieron fuego a una casa junto a la mezquita, y el fuego se extendió a ella. {cite:umari-masalik-1924 p.198-200}
+## Causa del incendio
+El comandante de los ejércitos, Badr al-Jamali, vino de Egipto a Damasco, y estallaron combates entre los pueblos de Oriente y Occidente tras la oración del mediodía al mediodía. Prendieron fuego a una casa junto a la mezquita y las llamas se extendieron hasta ella. {cite:umari-masalik-1924 p.198-200}
 
-## Después de que prendió
-Los combatientes dejaron de luchar para apagar el fuego, y el asunto se volvió grave. El secretario Imad describió el incendio, y al-Safadi también lo describió. {cite:umari-masalik-1924 p.198-200}
+## Después de que estallara el incendio
+Los combatientes dejaron de luchar para apagar el fuego y la situación se volvió grave. Al-Amin Imad describió el incendio, y Safadi también lo describió. {cite:umari-masalik-1924 p.198-200}

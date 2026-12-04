@@ -2,11 +2,11 @@
 id: event/tabari-leaves-amul-rayy-236
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/tabari-leaves-amul-rayy-236.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/tabari-leaves-amul-rayy-236.md}
 ---
 ## Visión general
-[[person/al-tabari|Al-Tabari]] dejó la casa de su padre en Amul en busca de conocimiento a los doce años, hacia 236/850, y se estableció en Rayy, la metrópoli del norte de Persia, donde estudió unos cinco años; su maestro más importante allí fue Abd Allah ibn Humayd al-Razi, por medio del cual recibió el material de los Maghazi de Ibn Ishaq transmitido por Salama ibn al-Fadl {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+[[person/al-tabari|al-Tabari]] Salió de la casa de su padre en Amul en busca de conocimiento a la edad de doce años, alrededor del año 236/850, y se estableció en Ray, la capital del norte de Persia, donde estudió durante unos cinco años; su maestro más importante allí fue Abdullah ibn Hamoud al-Razi, a través de quien recibió los materiales de Ibn Ishaq al-Maghaziyyah transmitidos por Salama ibn al-Fadl {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
 
-## Un comienzo temprano
-Al-Tabari dice de sí mismo que memorizó el Corán a los siete años, dirigió la oración a los ocho y estudió hadiz a los nueve; su padre, un terrateniente moderadamente próspero, le enviaba su asignación con la caravana anual de la peregrinación desde Khurasan {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.
+## Inicio temprano
+Al-Tabari cuenta sobre sí mismo que memorizó el Corán a los siete años, comenzó a rezar a los ocho y estudió hadices a los nueve; en cuanto a su padre, un terrateniente moderadamente adinerado, le envió su mesada junto con la caravana anual de Hajj procedente de Jorasán {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.

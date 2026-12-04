@@ -2,18 +2,18 @@
 id: event/sihr-against-the-prophet
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/sihr-against-the-prophet.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/sihr-against-the-prophet.md}
 ---
 
 ## La historia
-Los Dos Sahih relatan que un judío de Medina, nombrado en la sira como Labid ibn al-Asam, hechizó al Profeta hasta que su estado se agravó {cite:sahih-al-bukhari} {cite:sahih-muslim}.
+Los Dos Sahihs relatan que un judío de Medina —nombrado en la sira como Labid ibn al-Asam— hechizó al Profeta hasta que su estado empeoró {cite:sahih-al-bukhari} {cite:sahih-muslim}.
 
-## La curación
-Gabriel dijo al Profeta que estaba hechizado; se revelaron las dos suras del Refugio [[passage/quran-113|al-Falaq]] [[passage/quran-114|al-Nas]] y fue sanado, tras sacarse la magia de un pozo situado bajo su lecho {cite:sahih-al-bukhari}.
+## La cura
+Gabriel le dijo al Profeta que había sido hechizado; se revelaron las dos Suras del Refugio [[passage/quran-113|al-Falaq]] [[passage/quran-114|al-Nas]] y fue curado, la magia extraída de un pozo bajo su ropa de cama {cite:sahih-al-bukhari}.
 
 ## Confesión y expulsión
-El hechicero fue identificado y confesó, y fue expulsado de Medina {cite:sahih-muslim}; la sira relata la historia con sus detalles {cite:sira-ibn-ishaq-zakkar}.
+El hechicero fue identificado y confesado, y expulsado de Medina {cite:sahih-muslim}; La Sira relata la historia con sus detalles {cite:sira-ibn-ishaq-zakkar}.
 
 ## Notas
-Este es el relato más famoso de magia en la sira, y muestra que la magia podía ser obrada por humanos, no solo por jinn {cite:tafsir-ibn-kathir}.
+Este es el informe más famoso sobre magia en la seerah, y muestra que la magia podía ser forjada por humanos, no solo por genios {cite:tafsir-ibn-kathir}.

@@ -2,18 +2,18 @@
 id: event/uthman-tana-raid
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/uthman-tana-raid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/uthman-tana-raid.md}
 ---
 ## Visión general
-Al-Baladhuri relata que [[person/umar-ibn-al-khattab|Umar]] nombró a [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As al-Thaqafi]] gobernador de Bahréin y Omán en 15 H, y envió un ejército a [[place/tana|Tana]]. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri relata que [[person/umar-ibn-al-khattab|Umar]] nombrado [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As al-Thaqafi]] sobre Baréin y Omán en el año 15 H, y envió un ejército a [[place/tana|Tana]]. {cite:futuh-buldan-maarif-1407}
 
-## Las incursiones
-Uthman envió a su hermano [[person/al-hakam-ibn-abi-al-as|al-Hakam]] a Bahréin y él mismo marchó a Omán. Luego, envió un ejército a Tana y, tras su regreso, escribió a Umar sobre ello. {cite:futuh-buldan-maarif-1407}
+## Las redadas
+Uthman envió a su hermano [[person/al-hakam-ibn-abi-al-as|al-Hakam]] a Baréin y continuó él mismo hacia Omán. Luego envió un ejército a Tana y escribió a Umar al respecto tras su regreso. {cite:futuh-buldan-maarif-1407}
 
-Envió a al-Hakam a Barus y a su otro hermano [[person/al-mughira-ibn-abi-al-as|al-Mughira]] al estuario de Daybul, donde se enfrentó al enemigo y obtuvo la victoria. {cite:futuh-buldan-maarif-1407}
+Envió a al-Hakam a Barus y a su otro hermano [[person/al-mughira-ibn-abi-al-as|al-Mughira]] hasta el arroyo de Daybul, donde se enfrentó al enemigo y salió victorioso. {cite:futuh-buldan-maarif-1407}
 
 ## La respuesta de Umar
-Umar escribió: “Hermano de Thaqif, has cargado un fardo de ramitas sobre un solo palo”, y juró que, si el ejército hubiera sufrido una derrota, habría tomado de su tribu una cantidad similar de hombres. {cite:futuh-buldan-maarif-1407}
+Umar escribió: "Oh, hermano de Thaqif, has llevado un manojo de palos en un palo," y juró que si el ejército hubiera sido atacado, habría tomado de su tribu a alguien como ellos. {cite:futuh-buldan-maarif-1407}
 
-Los números de página no están incluidos en los datos y requieren una fuente adicional.
+Los números de página no están en los datos y necesitan una fuente adicional.

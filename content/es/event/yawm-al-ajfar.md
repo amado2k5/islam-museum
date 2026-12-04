@@ -2,15 +2,15 @@
 id: event/yawm-al-ajfar
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/yawm-al-ajfar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/yawm-al-ajfar.md}
 ---
 ## Visión general
-Al-Mas'udi relata que en 285 H, Salih ibn Madrak al-Ta'i, junto con Nabhan, Sanbas y otros miembros de la tribu Tayy, atacó una caravana de peregrinos, cuyo comandante era Jay' al-Kabir. {cite:muruj-al-dhahab p. 622}
+Al-Mas'udi relata que en el año 285 H Salih ibn Madrak al-Ta'i, junto con Nabhan, Sanbas y otros de Tayy, se abalanzaron sobre una caravana de peregrinos, y el comandante de los peregrinos fue Jay' al-Kabir. {cite:muruj-al-dhahab p. 622}
 
-## Lo que ocurrió
-Se produjo una gran batalla entre ellos en un lugar conocido como la llanura de al-Ajfar. Al-Mas'udi afirma que los peregrinos cayeron en confusión y que muchos murieron de sed y a causa de los combates, además de que Jay' recibió numerosos golpes. Según su relato, se confisca a la gente alrededor de dos millones de dinares. {cite:muruj-al-dhahab p. 622}
+## ¿Qué pasó?
+Tuvo lugar una gran batalla entre ellos en un lugar conocido como la llanura de al-Ajfar. Al-Mas'udi cuenta que los peregrinos quedaron desconcertados y la espada los llevó, de modo que muchos murieron de sed y muerte, y Jay' recibió muchos golpes. Según su relato, según su relato, se le arrebataron unos dos millones de dinares a la gente. {cite:muruj-al-dhahab p. 622}
 
-Añade que, ese día, los árabes solían recitar versos que aludían a la gran cantidad de muertos y a la excavación de tumbas. {cite:muruj-al-dhahab p. 622}
+Añade que los árabes solían cantar versículos ese día mencionando la abundancia de los muertos y la excavación de tumbas. {cite:muruj-al-dhahab p. 622}
 
-Lo que no se aborda aquí: lo que sucedió posteriormente con la caravana y con la tribu Tayy. Se necesita una fuente adicional para ello.
+Lo que no se cubre aquí: lo que siguió para la caravana y para Tayy. Esto necesita una fuente adicional.

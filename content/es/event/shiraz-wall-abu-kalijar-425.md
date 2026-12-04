@@ -2,11 +2,11 @@
 id: event/shiraz-wall-abu-kalijar-425
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/shiraz-wall-abu-kalijar-425.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/shiraz-wall-abu-kalijar-425.md}
 ---
 ## Resumen
-El gobernante buyí [[person/abu-kalijar|Abu Kalijar]] construyó la muralla de la ciudad de [[place/shiraz|Shiraz]], que Ibn al-Athir registra entre los sucesos de 425; tenía doce mil codos de largo y ocho codos de ancho, con once puertas, y se terminó hacia 440. {cite:tarikh-islam-hasan-ibrahim p. 15}
+Gobernante de los Boyids [[person/abu-kalijar|Abu Kalijar]] Construcción de murallas de la ciudad [[place/shiraz|Shiraz]], que fue registrada por Ibn al-Athir en los acontecimientos del 425; medía doce mil codos de largo y ocho cúbitos de ancho, con once puertas, y se completó alrededor del año 440. {cite:tarikh-islam-hasan-ibrahim p. 15}
 
-## Una muralla de once puertas
-Ibn al-Athir registra entre los sucesos de 425 H que Abu Kalijar el buyí restituyó las propiedades de Mamdhan y construyó la muralla de la ciudad de Shiraz; la muralla medía doce mil codos de longitud y ocho codos de anchura, tenía once puertas, y su construcción se completó hacia 440 H. {cite:tarikh-islam-hasan-ibrahim p. 15}
+## Un muro de once puertas
+Ibn al-Athir registra en los acontecimientos del año 425 H que Abu Kalijar al-Buwi restauró las propiedades de al-Mamdan y construyó la muralla de Shiraz; la muralla medía doce mil codos de largo y ocho cúbitos de ancho, contenía once puertas, y su construcción se completó alrededor del 440 H. {cite:tarikh-islam-hasan-ibrahim p. 15}
