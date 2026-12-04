@@ -2,11 +2,21 @@
 id: place/kharpoot
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/kharpoot.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/place/kharpoot.md}
 ---
-## Ringkasan
-Kharbbut adalah sebuah kota di Anatolia timur, dan dengan nama lamanya Benteng Ziyad, Yaqut menyebutkannya dalam Kamus Negara. {cite:mujam-al-buldan-sader-1995 2 p.264}
 
-## Dalam kamus negara
-Yaqut menyebut benteng Ziyad sebagai tanah Armenia, dan mengatakan bahwa saat ini dikenal sebagai Khartabart, terletak di antara Amed dan Malatya, dan lebih dekat ke Malatya. Ia juga menyebutkan sebuah ayat oleh al-Nami yang ditujukan kepada Nasir al-Dawla ibn Hamdan dan menyebutkan benteng Ziyad. Tidak ada penyebutan lebih lanjut di sini. {cite:mujam-al-buldan-sader-1995 2 p.264}
+## Kesimpulan
+Kharbut (Kharbut/Harput) adalah sebuah kota kuno di Turki, menurut koordinat catatan museum; namanya tidak tercantum dalam teks yang diperiksa dari buku-buku negara, geografi, dan sejarah.
+
+## Lokasi dan latar
+Catatan tersebut menyebut kota ini sebagai (Kharpoot) dan terletak di Turki timur (koordinat perkiraan); penelitian di Mu'jam al-Buldan oleh Yaqut, Nuzhat al-Mushtaq, Mir'at al-Zaman, Futuh al-Buldan, dan Perjalanan Ibn Battuta tidak menemukan penyebutan tentang mereka, dan hanya atribusi al-Kharbutli yang muncul dalam Al-Madad, yang merupakan nama seseorang, bukan kota.
+
+## Dalam teks-teks
+Tidak ada teks tercatat dalam file terlampir ini; catatan tersebut didasarkan pada entri Wikidata untuk kota tersebut, dan survei tidak menemukan nama Kharbot dalam buku-buku yang diperiksa. {cite:wikidata Q8195601}.
+
+## Catatan untuk Penyidik
+- Berkas draf tidak memuat fakta yang diambil dari buku; teks di sini didasarkan pada deskripsi catatan dan tidak adanya nama dari teks yang ditinjau.
+- Penelitian Al-Kharbut dalam tinta yang lebih luas hanya menemukan atribusi Al-Kharboutli dalam biografi berikutnya, yang merupakan nama seorang sarjana dari negeri ini, bukan dari kota; oleh karena itu, nama ini tidak disebutkan untuk tempat tersebut.
+- Koordinat catatan Wikidata dan komentarnya menyatakan bahwa mereka adalah perkiraan sampai sesuai dengan kamus yang dapat diandalkan.
