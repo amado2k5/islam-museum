@@ -36,3 +36,8 @@ Lane `gh-harvest`, opened 2 December 2026 on the founder's request, worker: Clau
 ## Next step
 
 Packets 3 and 4 need a verifier who is not this worker (1 and 2 are being verified; do not touch). Then: (a) the grade sentence for the passages of packets 2 and 3 that are Sunan passages, once those land; (b) more passages from `gh-harvest/tables/he_text_matches.tsv` (about 100 of the 141 at 0.8 or more are still unwritten; skip Sahih Muslim by number, skip ruling-heavy ones unless the schools can be given); (c) the Sahih Muslim numbering question is with the orchestrator for Gemini; (d) once it is answered, link Muslim passages; (e) the `hadeethenc` external-id key is merged (PR 8893). Done 2 Dec: pro-muslim-questions clone deleted. Resume point: `gh-harvest/matches.tsv`.
+
+## State on 4 December 2026
+
+All 696 verified `gh-harvest-hadith-prose-*` packets are on `main`: 237 were already there identical (landed through the prose-gaps trains 46 to 48 and only left in `verified/`), 459 landed on 4 Dec 2026 in two trains (pull requests 9436 and 9447; validate 0 errors each), after 124 passages that had gained an islamenc section on `main` were union-merged with the packet's Arabic section. `packets/verified/` holds no gh-harvest packet; `drafting/` none. Remaining, all optional: translation of the Arabic hadith pages into the other six languages (final bulk stage); Sahih Muslim linking once the numbering question is answered; HadeethEnc packets continue in the `enc-family` lane (`docs/agents/lanes/enc-family.md`).
+
