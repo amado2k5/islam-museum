@@ -2,8 +2,8 @@
 id: person/suriya-juangroongruangkit
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/suriya-juangroongruangkit.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/suriya-juangroongruangkit.md}
 ---
 ## Resumen
 Suriya Juangroongruangkit (nacido en 1954) es un político tailandés que ha ocupado repetidamente las carteras de industria y transporte desde 1998 y ejerció como viceprimer ministro. Cuando el Tribunal Constitucional suspendió al primer ministro Paetongtarn Shinawatra el 1 de julio de 2025, asumió el cargo de primer ministro interino durante dos días, hasta que una remodelación del gabinete previamente acordada transfirió la presidencia interina a Phumtham Wechayachai. {cite:wikipedia-suriya-juangroongruangkit-en} {cite:wikidata-suriya-juangroongruangkit}

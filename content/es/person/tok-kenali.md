@@ -2,8 +2,8 @@
 id: person/tok-kenali
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/tok-kenali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/tok-kenali.md}
 ---
 ## Resumen
 Muhammad Yusuf bin Ahmad (c. 1868 – 19 de noviembre de 1933), conocido como Tok Kenali, fue un erudito de Kelantan que se convirtió en la figura principal del sistema pondok de educación islámica en la península malaya. No existe ningún artículo en inglés de la Wikipedia sobre él; este relato se basa en el artículo de la Wikipedia en malayo y en su elemento en Wikidata. {cite:wikipedia-tok-kenali-ms} {cite:wikidata-tok-kenali}
