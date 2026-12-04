@@ -2,17 +2,20 @@
 id: concept/mahram
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/mahram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/mahram.md}
 ---
 
 ## Özet
-Hukukta, yasak, akrabalık, emzirme veya evlilik nedeniyle bir kişinin evliliği kalıcı olarak yasaklanan kişidir; Kuveyt Ansiklopedisi'nin hukukçuları, 'Muharram' başlığı altında buna bağımsız bir terim ayırır ve yasaklamanın üç nedenini açıklar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13969}. Soy yasağı açıkça anneler, kızlar, kız kardeşler, teyzeler, anne tarafından teyzeler, yeğenler ve yeğenler için belirlenmiştir ve kardeş ile kız kardeşin kızları yasaktır. Çoğunluk tarafından soy soyunda emzirilme yasaktır, ölçü detayları konusunda farklı olsa bile {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13981}.
+Hukukta, yasaklı kişi, akrabalık, emzirme veya evlilik nedeniyle bir kişiyle evliliği kalıcı olarak yasaklanan kişidir; Kuveyt Ansiklopedisi'nin hukukçuları, 'Muharram' başlığı altında bu üç yasağın nedenlerini açıklayan bağımsız bir terim ayırırlar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13969}. Soy soyunun yasağı açıkça anneler, kızlar, kız kardeşler, teyzeler, anne tarafından teyzeler, yeğenler ve yeğenler için belirlenmiştir. Emzirme, çoğunluğun yasak olduğu gibi, ölçüm detayları konusunda farklı düşünseler bile. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13981}.
 
 ## Al-Muharramiya Anıtları
-Mahram, evlilik yasağının ötesine geçen hukuki çıkarımlara sahiptir: Mahram kadınları, çoğu hukukçuya göre ölenin yıkanıp gömülmesinde önceliklidir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13974}. Mahram, mahreme 'arzu olmadan' bakması için izin verilen özel bölgelere bakma bölümünde (awrah) yer alır; ancak mahramın 'arzusuz' bakması mümkündür, ancak göbek ile diz arasındaki ayrım hariçtir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13972}. Bu, mahramların satış, bakım ve vasilik arasındaki ayrımı yapma işlemleriyle ilgilidir {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13976}.
+Mahram meseleleri, evlilik yasağının ötesine geçen hukuki sonuçlara sahiptir: Mahramlar, çoğu hukukçuya göre ölülerin yıkanması ve gömülmesinde önceliklendirilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13974}. Mahramın mahreme 'arzusuz' bakması izinli olduğu için, bu bölge bakma ve özel bölgeler kategorisinde yer alır; ancak göbek ile diz arasındaki kısım hariç {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13972}. Bu, satış, nafaka ve vasilik gibi akrabalar arasındaki ayrım işlemlerini kapsar {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13976}.
 
-## Genç ziyaretçiler için
+## Daha ayrıntılı
+Hukukçular, 22–24. ayetlerdeki kadınlarla ilgili sürekli yasakları üç kategoriye ayırır: soy hattına göre (yedi — anneler ve soyları, kızlar ve onların soyları, her dereceden kız kardeşler, teyzeler, anne tarafından teyzeler, kardeşin yeğenleri ve yeğenleri); emzirme (aynı yedi, çünkü "soyun yasakladığı emzirme yasaktır" — El-Buhari 2645); ve evlilikle (dört — sadece sözleşmeyle babanın eşleri, oğulun eşleri, eşin hemen anneleri ve ancak tamamlandıktan sonra eşin kızları). Sonra geçici olan: iki kız kardeş veya bir kadın ile teyzesi ya da anne tarafından teyzesi, evli kadın ve bekleme süresindeki kadınlar; beşinci ve boşanmış kadın üç kez, bir başkası evlenip ayrılana kadar; ve kutsal yazılara uymayan kadınlar.
+
+
 Mahram, asla evlenmesine izin verilmeyen bir akrabadır—örneğin anne, kız kardeş veya teyze—ve hukuk kitapları bunun nedenlerini soy, emzirme ve kayınvalideye göre ayrıntılı olarak anlatır.
 
 ## Araştırmacılar İçin Notlar

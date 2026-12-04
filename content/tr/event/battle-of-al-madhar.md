@@ -2,8 +2,14 @@
 id: event/battle-of-al-madhar
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/event/battle-of-al-madhar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/event/battle-of-al-madhar.md}
 ---
 ## Özet
-[[person/khalifa-ibn-khayyat|Halife bin Khayyat]] altmış yedinci yılın altında şöyle der: Burada El-Medher Savaşı vardır; burada Ömer ibn Ali ibn Ebi Talib ve Muhammed ibn Eşas bin Kays öldürülmüş, [[person/al-mukhtar-ibn-abi-ubayd|el-Muhtar bin Ebi Ubeyd]] öldürülmüştür. Banu Hanife'den iki kardeş saraya girip onu öldürmüştür. [[person/musab-ibn-al-zubayr|Mus'ab]] başlarına getirilir ve onlara otuz bin verilir. {cite:tarikh-khalifa-umari-1985 p. 264} Halife bu bağlamda savaşın isimlendirmesini ve tarihini eklemez.
+Halife ibn Khayyat, tarihinde 'El-Medhar Savaşı'ndan 67. yılın haberlerinde bahseder. {cite:tarikh-khalifa-umari-1985 PDF pp. 264-265} Aynı Sünnet'te benzer yerlerde, Ömer bin Ali ibn Ebi Talib ve Muhammed ibn Eşas ibn Kays'ın öldürülmesi ve Banu Hanifa'dan iki kardeşin el-Muhtar bin Ebi Ubeyd'in öldürülmesi anılır. {cite:tarikh-khalifa-umari-1985 PDF pp. 264-265}
+
+## Al-Madhar Muharebesi
+Halife ibn Khayyat, tarihinde yılın olayları arasında 'Midhar Muharebesi'ni anmıştır. {cite:tarikh-khalifa-umari-1985 PDF pp. 264-265} Yakınlarındaki yerlerde, Ömer bin Ali ibn Ebi Talib'in öldürülmesi ve [[person/muhammad-ibn-al-ashath-al-kindi|Muhammed bin Eş'at bin Kays]]. {cite:tarikh-khalifa-umari-1985 PDF pp. 264-265}
+
+## El-Muhtar bin Ebi Ubeyd'in Öldürülmesi
+Halife ibn Xeyyet, el-Muhtar bin Ebi Ubeyd'in öldürüldüğünü, Banu Hanifa'dan iki kardeş Turayf ve Taraf'ın sarayına girip onu öldürdüğünü, ardından geldiklerini belirtir [[person/musab-ibn-al-zubayr|Musaba]] başıyla birlikte, böylece Mus'ab onlara otuz bin verdi. {cite:tarikh-khalifa-umari-1985 PDF pp. 264-265}

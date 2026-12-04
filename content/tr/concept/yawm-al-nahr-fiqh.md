@@ -2,9 +2,9 @@
 id: concept/yawm-al-nahr-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/yawm-al-nahr-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/yawm-al-nahr-fiqh.md}
 ---
 
 ## Özet
@@ -46,3 +46,6 @@ Fıkıhçılar, Kurban Günü eyleminin sırası konusunda farklı görüştedir
 Kurban gününde Umre'nin ihramı haliyle ilgili olarak: Malikiler, Şafiiler ve Hanbaliler bunun sevilmediğini savunurken, Hanafi ve Ahmed bir rivayette sevilmediğini belirtirler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18061}
 
 Kurban Günü'nde kurban kesimiyle ilgili olarak: Hukukçular, kurban günlerinde Tamattu, Kur'an, gönüllülük, yeminler, kuşatma ve suçlar için kurban hayvanının kesiminin izinliliği konusunda hemfikirdir, ancak diğer durumlarda farklılık göstermektedirler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18061}
+
+## İslami İçerik Ansiklopedisi'nde
+Kart, Kurban Günü'nü en büyük bayramın günü olan Zhuul-Hicce'nin onuncu günü olarak tanımlar. Adanın hediyelerin ve kurbanların kesildiği gün olduğu için verildiğini, festival olarak adlandırıldığını çünkü geri döndüğünü ve tekrar ettiğini ve sevinç ve mutluluk getirdiği için söylendiğini ekler. Ayrıca, bilginlerin oybirliğiyle Kurban Günü şafak öncesi kurbanların kesilmemesi konusunda hemfikir olduklarını belirtir {cite:islamenc 105/1694}.
