@@ -2,8 +2,8 @@
 id: person/ghiyath-al-din-tughluq
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ghiyath-al-din-tughluq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ghiyath-al-din-tughluq.md}
 ---
 ## Resumen
 Ghiyath al-Din Tughluq Shah, conocido antes de su ascenso al trono como Ghazi Malik (fallecido el 1 de febrero de 1325), fue el fundador de la dinastía Tughluq y sultán de Delhi desde 1320 hasta 1325. Comandante fronterizo de los sultanes Khalji, se hizo famoso defendiendo las tierras fronterizas del noroeste frente a los mongoles como gobernador de Multan y Dipalpur, luego marchó sobre Delhi en 1320, derrocó al usurpador Khusrau Khan y tomó el trono. En cinco años de gobierno fundó la ciudad-fortaleza de Tughluqabad, anexionó Warangal y realizó campaña en Bengala, antes de morir en el camino de regreso cuando un pabellón de madera construido para su recepción se derrumbó sobre él. {cite:wikipedia-ghiyath-al-din-tughluq-en} {cite:wikipedia-ghiyath-al-din-tughluq-ar}

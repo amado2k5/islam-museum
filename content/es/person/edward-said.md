@@ -2,8 +2,8 @@
 id: person/edward-said
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/edward-said.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/edward-said.md}
 ---
 ## Resumen
 Edward Said (1 de noviembre de 1935 – 25 de septiembre de 2003) fue un profesor palestino-estadounidense de literatura en la Universidad de Columbia, uno de los fundadores de los estudios poscoloniales y autor de Orientalism (1978), probablemente la obra más conocida de sus obras. {cite:wikipedia-edward-said-en}
@@ -29,7 +29,7 @@ Su primer libro, Joseph Conrad y la ficción de la autobiografía (1966), surgi�
 En 1993 pronunció las Conferencias Reith de la BBC, publicadas como Representaciones del Intelectual, argumentando que el papel del intelectual es decir la verdad al poder. {cite:wikipedia-edward-said-en}
 
 ## Orientalismo y el intelectual público
-Orientalism, publicado en 1978, sostenía que el estudio occidental del mundo árabe e islámico partía de una imagen fabricada de Oriente —un cuerpo de prejuicios eurocéntricos contra los pueblos árabe-islámicos y su cultura— y que esta investigación surgió de una agenda política al servicio de la ambición colonial; el libro fundó el campo de los estudios poscoloniales, y Britannica lo considera uno de los textos académicos más influyentes publicados tras la Segunda Guerra Mundial. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
+Orientalismo, publicado en 1978, sostenía que el estudio occidental del mundo árabe e islámico partía de una imagen fabricada de Oriente —un cuerpo de prejuicios eurocéntricos contra los pueblos árabe-islámicos y su cultura— y que esta investigación surgió de una agenda política al servicio de la ambición colonial; el libro fundó el campo de los estudios poscoloniales, y Britannica lo considera uno de los textos académicos más influyentes publicados tras la Segunda Guerra Mundial. {cite:wikipedia-edward-said-en} {cite:britannica-edward-said}
 
 El libro generó una célebre polémica con el historiador Bernard Lewis, a quien Said criticó por su sesgo orientalista; Lewis respondió cuestionando la propia erudición de Said, y el veredicto más comprensivo de Terry Eagleton —citado en el artículo en inglés— califica la obra de Said como "una de las aclaraciones más fértiles y caritativas" de un cuadro parcial. {cite:wikipedia-edward-said-en}
 

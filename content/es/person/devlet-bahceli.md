@@ -2,8 +2,8 @@
 id: person/devlet-bahceli
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/devlet-bahceli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/devlet-bahceli.md}
 ---
 ## Resumen
 Devlet Bahçeli (nacido el 1 de enero de 1948) es un político y economista turco que actualmente es presidente del Partido del Movimiento Nacionalista (MHP), de extrema derecha y ultranacionalista. Bahçeli ha sido descrito como un hacedor de reyes en la política turca. Fue elegido presidente del MHP en el primer congreso celebrado tras la muerte de Alparslan Türkeş en 1997 y ha dirigido el partido desde entonces. {cite:wikipedia-devlet-bahceli-en} {cite:wikipedia-devlet-bahceli-ar}
@@ -53,5 +53,5 @@ Bahçeli no está casado, como indica el artículo. Apoyó al equipo de fútbol 
 Bahçeli ha liderado el MHP durante más de un cuarto de siglo y ha sido descrito como un "hacedor de reyes": desde 2018, el apoyo parlamentario de su partido ha sido un pilar de la supervivencia de los gobiernos del AKP, después de haber pasado años como uno de los críticos más feroces de Erdoğan. {cite:wikipedia-devlet-bahceli-en}
 
 ## Referencias
-- Las fuentes definidas citadas anteriormente, recogidas en `data/source/`.
+- Las fuentes definidas citadas anteriormente, registradas en `data/source/`.
 - Las traducciones y ediciones posteriores de este artículo requieren revisiones periódicas con fechas de actualización claras.

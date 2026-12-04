@@ -2,11 +2,11 @@
 id: person/diya-al-din-al-muradi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/diya-al-din-al-muradi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/diya-al-din-al-muradi.md}
 ---
 ## Resumen
-Diya' al-Din al-Muradi, el imán, hafiz exigente, verificador, maestro, asceta — el shaykh de al-Nawawi; al-Nawawi lo mencionó en sus adiciones a las Tabaqat de Ibn al-Salah: «Mis ojos jamás vieron a otro igual en su tiempo; era brillante en el conocimiento del hadiz y sus ciencias, y en la verificación de su redacción, especialmente de los dos Sahihs, con sumo cuidado; asimismo, dominaba la gramática, el fiqh y la sabiduría sufí, siendo un excelente orador en estos temas». {cite:shadharat-dhahab}
+Diya al-Din al-Muradi, el imán, el meticuloso, el memorizador confirmado, el maestro, el asceta — Sheikh al-Nawawi; al-Nawawi lo mencionó en sus añadidos a la impresión de Ibn al-Salah: 'Mis ojos nunca han visto nada parecido a él en su tiempo; era hábil en comprender el hadiz y sus ciencias y en verificar su formulación, especialmente los dos Sahihs, con gran cuidado — así como en las reglas y jurisprudencia, y en los mitos de los sufíes, y era un hábil orador en ambos.» {cite:shadharat-dhahab}
 
-## La empresa de Al-Nawawi
-«Para mí, fue uno de los grandes viajeros en los caminos de la realidad, un excelente maestro; lo acompañé durante unos diez años y nunca vi en él nada que me desagradara. En gentileza se mantuvo en un alto nivel hasta donde le fue posible, y en compasión por los musulmanes y consejos sinceros para ellos, pocos lo igualaban.» {cite:shadharat-dhahab}
+## Compañía Al-Nawawi
+«Para mí, fue uno de los grandes viajeros por los caminos de la realidad, un excelente maestro; Le acompañé durante unos diez años y nunca vi nada que le detestara. Con suavidad, ocupó una posición tan alta como pudo y, bajo la misericordia y el sincero consejo de los musulmanes, tuvo pocos líderes.» {cite:shadharat-dhahab}
