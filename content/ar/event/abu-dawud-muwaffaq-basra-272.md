@@ -1,10 +1,21 @@
 ---
 id: event/abu-dawud-muwaffaq-basra-272
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/abu-dawud-muwaffaq-basra-272.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/tarikh-islam-dhahabi, ص361-362; source/encyclopaedia-of-islam-2, ج1 ص133" }
 ---
+## موجز
+أبو داود السجستاني صاحب «السنن» ولد سنة 0202هـ/817م ومات في شوال 0275هـ. {cite:encyclopaedia-of-islam-2 vol. 1 p. 133} والخبر هنا يرويه الخطابي عن عبد الله بن محمد المكي عن أبي بكر بن جابر خادم أبي داود. {cite:tarikh-islam-dhahabi p. 361}
+
+## خلال الموفق الثلاث
+قال ابن جابر إنه كان مع أبي داود ببغداد، فصلوا المغرب فجاء الأمير أبو أحمد الموفق. {cite:tarikh-islam-dhahabi p. 361} فسأله أبو داود ما جاء بالأمير في مثل هذا الوقت، فقال: خلال ثلاث. {cite:tarikh-islam-dhahabi p. 361} الأولى أن ينتقل إلى البصرة ويتخذها وطناً ليرحل إليه طلبة العلم. {cite:tarikh-islam-dhahabi p. 361} وقال الأمير إن البصرة قد خربت وانقطع عنها الناس لما جرى عليها من محنة الزنج. {cite:tarikh-islam-dhahabi p. 362} والثانية أن يروي «السنن» لأولاد الأمير. {cite:tarikh-islam-dhahabi p. 362} والثالثة أن يفرد لهم مجلساً، فإن أولاد الخلفاء لا يقعدون مع العامة. {cite:tarikh-islam-dhahabi p. 362}
+
+## المجلس الجامع
+أبى أبو داود الثالثة وقال: الناس في العلم سواء. {cite:tarikh-islam-dhahabi p. 362} فكان أولاد الأمير يحضرون ويقعدون في كم ضرب عليه ستر ويسمعون مع العامة. {cite:tarikh-islam-dhahabi p. 362} واستقر أبو داود آخر أمره بالبصرة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 133} والخبر لا يؤرخ هذه الزيارة ولا يسمي السنة التي انتقل فيها. {cite:tarikh-islam-dhahabi p. 361}
+
+## النص السابق
+
 ## نظرة عامة
 بعد صلاة الغروب في بغداد جاء الأمير أبو أحمد المفاق إلى أبو داود وقال: ثلاث أمنيات — انتقل إلى البصرة واجعلها منزلك حتى يسافر الباحثون عن المعرفة إليك وتزدهر من خلالك، لأنها مدمرة ومهجورة بعد محنة الزنج؛ انقل السنة لأبنائي؛ واعقد لهم جلسة منفصلة {cite:tarikh-islam-dhahabi pp. 361-362}.
 

@@ -1,10 +1,22 @@
 ---
 id: concept/action-by-element
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/action-by-element.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/canon-ibn-sina-print-v1, p. 132" }
 ---
+## موجز
+يقسّم ابن سينا أفعال ما يؤكل ويشرب في بدن الإنسان ثلاثة أقسام: فعل بكيفيته فقط، وفعل بعنصره، وفعل بجملة جوهره {cite:canon-ibn-sina-print-v1 p. 131}. والفاعل بالعنصر هو القسم الثاني، وهو الذي يستحيل عنصره عن جوهره استحالة توجبها قوة في البدن {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## حدّه
+فالفاعل بالعنصر هو الذي إذا استحال عنصره عن جوهره استحالة يوجبها قوة في البدن قام بدل ما يتحلّل أولاً {cite:canon-ibn-sina-print-v1 p. 132}. ثم ذكّى الحرارة الغريزية بالزيادة في الدم ثانياً {cite:canon-ibn-sina-print-v1 p. 132}. وربما فعل أيضاً بالكيفية الباقية فيه ثالثاً {cite:canon-ibn-sina-print-v1 p. 132}. فاجتمع له في الفعل ثلاثة وجوه: الخلافة لما يتحلّل، وتزكية الحرارة الغريزية، والفعل بالكيفية الباقية {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## التشبّه الباقي
+وقد يقبل عنصر الدواء صورة جزء من أعضاء الإنسان، إلا أن عنصره مع قبوله الصورة قد يبقى فيه من أول الأمر إلى أن يتمّ الانعقاد {cite:canon-ibn-sina-print-v1 p. 132}. والتشبّه بقية من كيفياته التي كانت له، وهي أشدّ في بابها من كيفيات بدن الإنسان {cite:canon-ibn-sina-print-v1 p. 132}. ومثاله الدم المتولّد من الخس، فإنه يصحبه من البرودة ما هو أبرد من مزاج الإنسان، وإن كان قد صار دماً وصلح أن يكون جزء عضو إنسان {cite:canon-ibn-sina-print-v1 p. 132}. والدم المتولّد من الثوم بالضدّ {cite:canon-ibn-sina-print-v1 p. 133}. وتطبع النسخة هنا في صفحة 132 كلمة «النوم» {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## موضعه من الأقسام
+وقد ذكر ابن سينا هذا التقسيم في الفصل الذي عقده لموجبات ما يؤكل ويشرب {cite:canon-ibn-sina-print-v1 p. 131}.
+## النص السابق
 ## موجز
 بالنسبة لابن سينا، ما يعمل بعنصره هو عنصره، الذي تغير من جوهره بقوة في الجسد، يحل أولا محل ما ذابت، وثانيا يشعل الحرارة الفطرية بإضافة إلى الدم، وأحيانا يعمل ثالثا أيضا بالصفة التي تبقى فيه {cite:canon-ibn-sina-print-v1 p.132}.
 

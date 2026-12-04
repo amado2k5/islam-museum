@@ -3,7 +3,19 @@ id: event/abu-dawud-khurasan-hearings-235
 lang: ar
 source_lang: ar
 translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/tarikh-islam-dhahabi, ص359 وص361" }
 ---
+## موجز
+أبو داود السجستاني صاحب «السنن» ولد سنة 0202هـ/817م، ورحل في طلب الحديث رحلات واسعة، واستقر آخر أمره بالبصرة، ومات في شوال 0275هـ. {cite:encyclopaedia-of-islam-2 vol. 1 p. 133} ومن شيوخه بخراسان قتيبة وابن راهويه وطائفة. {cite:tarikh-islam-dhahabi p. 359}
+
+## خراسان وقتيبة وابن راهويه
+عدّ الذهبي في شيوخ أبي داود من سمع منهم بخراسان: قتيبة وابن راهويه وطائفة. {cite:tarikh-islam-dhahabi p. 359} وذكر أنه سمع من خلق كثير بالحجاز ومصر والشام والثغر وخراسان. {cite:tarikh-islam-dhahabi p. 359} والترجمة تسمي هؤلاء الشيوخ وتذكر البلدان، ولا تؤرخ سماعه بخراسان بسنة. {cite:tarikh-islam-dhahabi p. 359}
+
+## شهادة الحاكم
+قال الحاكم أبو عبد الله: أبو داود إمام أهل الحديث في عصره بلا مدافعة. {cite:tarikh-islam-dhahabi p. 361} وقال إنه كتب بخراسان قبل خروجه إلى العراق في بلده وفي هراة. {cite:tarikh-islam-dhahabi p. 361} وكتب ببغداد عن قتيبة، وبالري عن إبراهيم بن موسى. {cite:tarikh-islam-dhahabi p. 361} وقال إنه كتب قديماً بنيسابور، ثم رحل بابنه إلى خراسان. {cite:tarikh-islam-dhahabi p. 361} والذهبي يسوق هذا كله بلفظ الحاكم لا بلفظه. {cite:tarikh-islam-dhahabi p. 361}
+
+## النص السابق
+
 ## موجز
 سمع أبو داود بخراسان من قتيبة بن سعيد وإسحاق بن راهويه وطائفة {cite:tarikh-islam-dhahabi p. 359}؛ ووقوع السماع قبل وفاة ابن راهويه سنة ٢٣٨هـ وقتيبة سنة ٢٤٠هـ يجعله في الثلاثينات الهجرية.
 

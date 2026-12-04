@@ -1,12 +1,24 @@
 ---
 id: place/dura
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/dura.md}
+source_lang: ar
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-48)", model: "Devin", run: devin-place-48, source: "يونسكو ورواق وبلدية دورا" }
 ---
-## موجز
+
+## الخلاصة
+دورا بلدة في جبل الخليل الفوقى جنوب غرب الخليل، من قرى العرش الفلسطينية ومقر مشيخة آل عمرو؛ في قلبها القديم الجامع العمري. {cite:unesco-tl-5717-throne-villages} {cite:dura-municipality}
+
+## الموضع والسياق
+تُصنف ضمن قرى العرش الفلسطينية في التقييم التمهيدي لليونسكو، وفي سجل رواق للمباني التراثية. لم ترد في النصوص الكلاسيكية المفحوصة. {cite:unesco-tl-5717-throne-villages} {cite:riwaq-register}
+
+
+## النص السابق
+النص السابق للصفحة قبل هذا الإصدار، يُحفظ دون تغيير:
+
+### موجز
 الدورا هي مدينة في محافظة الخليل بجنوب الضفة الغربية، وهي واحدة من "قرى العرش" في فلسطين، مدرجة في قائمة التراث العالمي المؤقتة لليونسكو منذ عام 2013. تحافظ بلدتها القديمة على نسيج حجري تقليدي ومنازل عملية مجتمعة حول [[building/al-omari-mosque-dura|مسجد عمري]]. {cite:unesco-tl-5717-throne-villages} {cite:dura-municipality}
 
-## التراث والسجل
+### التراث والسجل
 سجل الريفاق للمباني التاريخية في فلسطين يسجل عدة من هياكله القديمة، بما في ذلك مسجد العمري المبني فوق بقايا أقدم. تقود البلدية اليوم مبادرات وأسواق إحياء المدينة القديمة ضمن برنامج "التراث في يديك". {cite:riwaq-register} {cite:dura-municipality}

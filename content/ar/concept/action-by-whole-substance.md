@@ -1,10 +1,22 @@
 ---
 id: concept/action-by-whole-substance
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/action-by-whole-substance.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/canon-ibn-sina-print-v1, p. 132" }
 ---
+## موجز
+الفاعل بجوهره عند ابن سينا هو الفاعل بصورته النوعية التي بها هو هو، لا بكيفيته، من غير تشبّه بالبدن أو مع تشبّه به {cite:canon-ibn-sina-print-v1 p. 132}. وهو الثالث من أقسام ما يؤكل ويشرب، بعد الفاعل بالكيفية والفاعل بالعنصر {cite:canon-ibn-sina-print-v1 p. 131}. وسمّاه ابن سينا فعلاً بجملة الجواهر، أي بصورة النوع لا بالكيفيات الأربع {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## الصورة الحادثة بعد المزاج
+وهذه الصورة تحدث بعد المزاج، إذا امتزجت بسائطه وحدث منها شيء واحد استعد لقبول نوع وصورة زائدة على بسائط تلك الصورة {cite:canon-ibn-sina-print-v1 p. 132}. وليست من الكيفيات الأول التي للعنصر، ولا من المزاج الكائن عنها، بل هي كمال يحصل للعنصر بحسب استعداد حصل له من المزاج {cite:canon-ibn-sina-print-v1 p. 132}. ومثاله القوة الجاذبة في المغناطيس، وطبيعة كل نوع من أنواع الحيوان والنبات المستفادة بعد المزاج {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## ليست من المحسوسات
+وليست هذه الصورة حرارة ولا برودة ولا رطوبة ولا يبوسة، لا بسيطة ولا ممزوجة، بل هي مثل لون أو رائحة أو نفس أو صورة أخرى ليست من المحسوسات {cite:canon-ibn-sina-print-v1 p. 132}. وقد يكون كمالها الانفعال من الغير إذا كانت قوة انفعالية، وقد يكون كمالها الفعل في الغير إذا كانت قوية على الفعل فيه {cite:canon-ibn-sina-print-v1 p. 132}. فإن فعلت في بدن الإنسان فقد يكون فعلها ملائماً، وقد يكون غير ملائم {cite:canon-ibn-sina-print-v1 p. 132}.
+
+## المثالان
+فأما الملائم فمثل فعل الفاوانيا في إبطاله الصرع {cite:canon-ibn-sina-print-v1 p. 132}. وأما المنافي فمثل قوة البيش المفسدة لجوهر الإنسان {cite:canon-ibn-sina-print-v1 p. 132}. ولهذا يسمّى هذا فعلاً بجملة الجواهر، أي بصورة النوع لا بالكيفية، أي لا بالكيفيات الأربع وما هو مزاج عنها {cite:canon-ibn-sina-print-v1 p. 132}.
+## النص السابق
 ## موجز
 ما يتصرف بجوهره يعمل بالشكل المحدد الذي يجعله ما هو عليه، وليس بوصفه. هذا الشكل ينشأ بعد الطبع وليس حرارة أو برودة أو رطوبة أو جفافا، بل يشبه اللون والرائحة والروح. يسمي ابن سنة هذا الفعل بكل المواد، أي شكل النوع وليس بالصفات الأربع أو المزاج الذي ينبع منها {cite:canon-ibn-sina-print-v1 p.132}.
 

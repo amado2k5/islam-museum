@@ -2,9 +2,20 @@
 id: event/al-ashari-moves-baghdad
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/al-ashari-moves-baghdad.md}
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/encyclopaedia-of-islam-2, vol. 1 p. 743" }
 ---
+## موجز
+انتقل أبو الحسن الأشعري في أواخر حياته إلى بغداد، ومات بها سنة 0324هـ/0935-0936م. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} ويؤرَّخ تركه المعتزلة إلى أهل السنة بسنة 0300هـ/0912-0913م. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}
+
+## الانتقال إلى بغداد
+تقول دائرة المعارف إنه انتقل إلى بغداد في أواخر حياته فقط، ولا تؤرخ الانتقال بسنة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} وكان له علم دقيق مفصل بآراء المعتزلة، يشهد به كتابه الوصفي «مقالات الإسلاميين». {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}
+
+## أصحابه ومذهبه
+صار أتباعه الكثيرون يُعرفون بالأشعرية، وإن كان أكثرهم قد خالفوه في بعض المسائل. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} ولم يكن الأشعري أول من حاول تطبيق الكلام على نصرة عقيدة أهل السنة، فقد سبقه إلى محاولات مشابهة الحارث بن أسد المحاسبي. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} لكنه يظهر أنه أول من فعل ذلك على وجه قبله جمهور كبير من أهل السنة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} ويرى القارئ الأوروبي أن حجاجه لا يختلف بادي الرأي عن حجاج أتباع أحمد بن حنبل المتشددين. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} ولا تذكر المادة من أخذ عنه ببغداد ولا أسماء أصحابه هناك. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}
+
+## النص السابق
+
 ## نظرة عامة
 في أواخر حياته انتقل أبو الحسن الأشعرري إلى بغداد، حيث عاش ودرس {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}. أخذ منه مجموعة من الأئمة، من بينهم أبو الحسن البحيلي، أبو الحسن الكرماني، أبو زيد المروزي، أبو عبد الله بن مجاهد البصري، ظاهر بن أحمد السرخسي وأبو سهل السلقي؛ ومن خلال هؤلاء وما شابههم انتشر طريقه في الكلام حتى أصبح أتباعه معروفين بالأشعرية {cite:siyar-alam-nubala 15/86} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}.
 

@@ -3,7 +3,19 @@ id: event/al-hakim-rihla-iraq-341
 lang: ar
 source_lang: ar
 translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/tarikh-islam-dhahabi, ص122-130 ⁦(وفيات سنة 405هـ)⁩" }
 ---
+## موجز
+رحل الحاكم إلى العراق سنة 0341هـ بعد موت شيخه إسماعيل الصفار بأشهر. {cite:tarikh-islam-dhahabi p. 122} وحج ورحل إلى بلاد خراسان وما وراء النهر. {cite:tarikh-islam-dhahabi p. 122}
+
+## كثرة شيوخه
+كان شيوخه الذين سمع منهم بنيسابور وحدها نحو ألف شيخ. {cite:tarikh-islam-dhahabi p. 123} وسمع بالعراق وغيرها من البلدان من نحو ألف شيخ. {cite:tarikh-islam-dhahabi p. 123} وقال الخليلي إن له رحلتين إلى العراق والحجاز، والثانية سنة 0368هـ. {cite:tarikh-islam-dhahabi p. 125} ووصفه الخليلي بأنه ثقة واسع العلم. {cite:tarikh-islam-dhahabi p. 125}
+
+## تصانيفه
+وقال الخليلي إن تصانيفه بلغت قريباً من خمسمائة جزء. {cite:tarikh-islam-dhahabi p. 126} وأنه شرع في التصنيف سنة 0337هـ. {cite:tarikh-islam-dhahabi p. 128} ومن مجموعاته «معرفة علوم الحديث» و«المستدرك على الصحيحين» و«تاريخ النيسابوريين» و«مزكي الأخبار» و«المدخل إلى علم الصحيح». {cite:tarikh-islam-dhahabi p. 128} ووجد نيسابور مع كثرة علمائها لم يصنفوا فيها شيئاً، فدعاه ذلك إلى تصنيف «تاريخ النيسابوريين». {cite:tarikh-islam-dhahabi p. 126} ولا تذكر الترجمة طريق الرحلة ولا مدتها، ولا سنة عودته إلى نيسابور. {cite:tarikh-islam-dhahabi p. 122}
+
+## النص السابق
+
 ## موجز
 رحل الحاكم إلى العراق سنة إحدى وأربعين بعد موت إسماعيل الصفار بأشهر، وحج ورحل إلى بلاد خراسان وما وراء النهر {cite:tarikh-islam-dhahabi p. 122}.
 

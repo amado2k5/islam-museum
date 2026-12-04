@@ -1,10 +1,21 @@
 ---
 id: event/abu-dawud-iraq-hijaz-hearings-220
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/abu-dawud-iraq-hijaz-hearings-220.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/tarikh-islam-dhahabi, ص358-362" }
 ---
+## موجز
+أبو داود سليمان بن الأشعث الأزدي السجستاني، صاحب «السنن»، ولد سنة 0202هـ/817م. {cite:encyclopaedia-of-islam-2 vol. 1 p. 133} رحل في طلب الحديث رحلات واسعة، واستقر آخر أمره بالبصرة، ومات في شوال 0275هـ. {cite:encyclopaedia-of-islam-2 vol. 1 p. 133} والخبر الذي هنا من كلامه عن نفسه، يرويه عنه أبو عبيد الآجري. {cite:tarikh-islam-dhahabi p. 358}
+
+## بغداد والبصرة سنة 0220هـ
+قال أبو داود: «صلّيت على عفان ببغداد سنة عشرين»، وعلق الذهبي بأن عفاناً مات في ربيع الآخر من تلك السنة. {cite:tarikh-islam-dhahabi p. 358} ودخل البصرة وأهلها يقولون إن عثمان بن الهيثم المؤذن مات أمس، وعلق الذهبي بأنه مات في رجب سنة عشرين. {cite:tarikh-islam-dhahabi p. 358} وفي البصرة سمع من أبي عمر الضرير مجلساً واحداً، وتبع عمر بن حفص بن غياث إلى منزله فلم يُقضَ له السماع منه، وسمع من سعدون مجلساً واحداً ومن عاصم بن علي مجلساً واحداً. {cite:tarikh-islam-dhahabi p. 358} وسمع بها من مسلم بن إبراهيم وعبيد الله بن رجاء وأبي الوليد وأبي سلمة التبوذكي وخلق كثير. {cite:tarikh-islam-dhahabi p. 359}
+
+## مكة في أيام الحج
+وسمع بمكة أيام الحج من سنة عشرين القعني وسليمان بن حرب وجماعة. {cite:tarikh-islam-dhahabi p. 358} فكان في تلك السنة الواحدة ببغداد والبصرة ومكة. {cite:tarikh-islam-dhahabi p. 358} والترجمة تسوق هذه السنوات بلسان أبي داود، ولا تذكر من رافقه في الطريق، ولا مدة مقامه في كل بلد، ولا تاريخ عودته. {cite:tarikh-islam-dhahabi p. 358}
+
+## النص السابق
+
 ## نظرة عامة
 في عام 2000، صلى أبو داود على عفان في بغداد، ثم دخل البصرة بينما كانوا يقولون إن عثمان بن الهيثم المذذين قد توفي في اليوم السابق — فقد توفي في رجب ذلك العام — وسمع أبو عمرو الدرير في جلسة واحدة هناك {cite:tarikh-islam-dhahabi p. 358}.
 

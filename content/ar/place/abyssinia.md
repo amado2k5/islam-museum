@@ -1,17 +1,29 @@
 ---
 id: place/abyssinia
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/abyssinia.md}
+source_lang: ar
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-48)", model: "Devin", run: devin-place-48, source: "مرج الذهب والرحيق المختوم وتفسير التمهيد" }
 ---
-## نظرة عامة
+
+## الخلاصة
+الحبشة مملكة في القرن الأفريقي؛ يذكر المسعودي أن ملكها بعث أرياط بن أصحمة إلى اليمن بعد فعل ذي نواس بالنصارى، فبدأ بذلك حكم الأحباش لليمن. {cite:muruj-al-dhahab} {cite:mubarakpuri-raheeq}
+
+## الموضع والسياق
+يذكر المسعودي أن ملك الحبشة لما بلغه فعل ذي نواس بالنصارى بعث أرياط بن أصحمة، فملك اليمن عشرين سنة، ثم وثب عليه أبرهة الأشرم أبو يكسوم فقتله وملك اليمن، وهو الذي سار بالفيل إلى مكة. وفي الرحيق المختوم أن سبعين ألف جندي من الحبشة احتلوا اليمن مرة ثانية بقيادة أرياط سنة 525م. {cite:muruj-al-dhahab} {cite:mubarakpuri-raheeq}
+
+
+## النص السابق
+النص السابق للصفحة قبل هذا الإصدار، يُحفظ دون تغيير:
+
+### نظرة عامة
 الحبشة ⁦(أكسوم)⁩: المملكة خلف البحر الأحمر؛ احتلال اليمن مرتين، مؤلف حملة الفيل، ولاحقا مأوى للمهاجرين المسلمين.
 
-## المكان
+### المكان
 احتل الحبشيون اليمن لأول مرة في عام 340 ميلادي، مستغلين التنافس بين حمدان وحميار، واستمر احتلالهم حتى عام 378 ميلادي {cite:tafhim-al-quran}.
 
 ثم احتلوها مرة أخرى في عام 525 ميلادي مع سبعين ألف جندي تحت قيادة أريات وأسطول روماني؛ ومن بين حكامهم كان إبراها، مؤلف حملة الفيلة ضد مكة {cite:mubarakpuri-raheeq}.
 
-## للزوار الشباب
+### للزوار الشباب
 الحبشة هي مملكة أفريقية عظيمة تواجه اليمن؛ حكمت اليمن لفترة، ومن خلالها جاءت حملة الفيل الشهيرة.

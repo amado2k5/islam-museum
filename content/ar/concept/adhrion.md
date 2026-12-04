@@ -1,10 +1,24 @@
 ---
 id: concept/adhrion
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/adhrion.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/canon-ibn-sina-print-v1, p. 355" }
 ---
+## موجز
+الأذريون مادة من مفردات الكتاب الثاني من القانون، وردت في حرف الألف من الجملة الثانية، وهي الجملة التي بيّن فيها ابن سينا الأدوية المفردة {cite:canon-ibn-sina-print-v1 p. 355}. وذكر طبعها فقال: «الطبع: حار يابس في الثالثة» {cite:canon-ibn-sina-print-v1 p. 355}. وفي حاشية المحقق أنها الحنوة، وهو نوع من النباتات {cite:canon-ibn-sina-print-v1 p. 355}.
+
+## الزينة والانتفاع بالرأس
+وذكر في الزينة أنها تنفع من داء الثعلب إذا سحقت بالخل {cite:canon-ibn-sina-print-v1 p. 355}. وليس في المادة ذكر لغير هذا الوجه من أوجه الزينة {cite:canon-ibn-sina-print-v1 p. 355}.
+
+## آلات المفاصل والسموم
+وقال في آلات المفاصل: «رماده بالخل على عرق النسا» {cite:canon-ibn-sina-print-v1 p. 355}. وقال في السموم إنه ينفع من السموم كلها، وخصوصاً اللدوغ {cite:canon-ibn-sina-print-v1 p. 355}. فاجتمع في المادة ثلاثة مواضع: الشعر، وعرق النسا، والسموم {cite:canon-ibn-sina-print-v1 p. 355}.
+
+## ما نقله الكتاب عن ديسقوريدوس
+ونقل الكتاب عن ديسقوريدوس في أعضاء النفض أن الجبلي منه إذا مسّته المرأة واحتملته أسقطت من ساعتها {cite:canon-ibn-sina-print-v1 p. 355}. والقائل ديسقوريدوس، والكتاب ناقل عنه، لا مقرّر لحكمه {cite:canon-ibn-sina-print-v1 p. 355}.
+
+والمادة مرتبة على: الطبع، ثم الزينة، ثم آلات المفاصل، ثم أعضاء النفض، ثم السموم {cite:canon-ibn-sina-print-v1 p. 355}. فبدأت بالطبع ثم وزعت المنافع على الأعضاء والأبواب {cite:canon-ibn-sina-print-v1 p. 355}.
+## النص السابق
 ## الطبع والتأثيرات
 تصف الرسالة طبعه بأنه حاد وجاف إلى درجة ثالثة {cite:canon-ibn-sina-print-v1 p.355}. ملاحظة من الناشر تحدد الأدريون إلى الحنوة، وهو نوع من النباتات {cite:canon-ibn-sina-print-v1 p.355}.
 

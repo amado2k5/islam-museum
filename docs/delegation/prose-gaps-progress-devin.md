@@ -638,3 +638,10 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-04 packet devin-building-24: 25 entities, languages ar,en,ur,fr,es,tr,id
 - - 2026-12-05 packet devin-building-25: 25 entities, languages ar,en,ur,fr,es,tr,id
 - - 2026-12-04 packet devin-building-26: 25 entities, languages ar,en,ur,fr,es,tr,id
+- - 2026-12-04 packet devin-building-27: 25 entities, languages ar,en,ur,fr,es,tr,id
+- - 2026-12-04 packet devin-building-28: 25 entities, languages ar,en,ur,fr,es,tr,id
+- - 2026-12-04 packet devin-building-29: 25 entities, languages ar,en,ur,fr,es,tr,id
+- - 2026-12-04 packet devin-building-30: 25 entities, languages ar,en,ur,fr,es,tr,id
+- - 2026-12-04 packet devin-building-31: 25 entities, languages ar,en,ur,fr,es,tr,id
+- - 2026-12-04 packet devin-building-32: 25 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
+- - 2026-12-04 packet devin-place-48: 25 entities, languages ar,en (drafted ar/en; five-language machine translation pending).
