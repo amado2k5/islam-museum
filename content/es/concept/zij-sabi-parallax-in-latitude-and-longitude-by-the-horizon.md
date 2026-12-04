@@ -2,11 +2,11 @@
 id: concept/zij-sabi-parallax-in-latitude-and-longitude-by-the-horizon
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/zij-sabi-parallax-in-latitude-and-longitude-by-the-horizon.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/zij-sabi-parallax-in-latitude-and-longitude-by-the-horizon.md}
 ---
 ## Resumen
-Al-Battani muestra que la paralaje cae solo en altitud, y no en longitud, cuando la parte de ensayo del zodiaco está opuesta, es decir, a medio círculo de distancia. Se encuentra en la línea del cielo medio solo en los dos puntos solstiales; en otros lugares, la paralaje en latitud y longitud se inclina según el ángulo del zodiaco con el horizonte. {cite:zij-sabi-nallino-byblion p.115}.
+La manta muestra que la sección transversal disminuye solo en altura, no en longitud, cuando la parte fija del zodiaco está opuesta, es decir, a una distancia de medio círculo. Se encuentra solo en el punto medio del cielo en los puntos del solsticio militar; en otros lugares, la sección transversal se inclina en latitud y longitud según el ángulo del zodiaco con el horizonte. {cite:zij-sabi-nallino-byblion p.115}.
 
-## La proporción de los dos ángulos
-La relación de la paralaje en latitud respecto a la paralaje en longitud es la proporción de la cuerda de un ángulo respecto a la cuerda de su complemento respecto a un ángulo recto; el producto de cada una de las dos paralaxes consigo mismo es igual al producto de la paralaje entre el punto cenital y la Luna en el círculo de altitud consigo mismo. {cite:zij-sabi-nallino-byblion p.115}.
+## Porcentaje de Zueatin
+La relación entre la diferencia de visión desde la latitud y la sección transversal oblicua de longitud es la relación entre una cuerda angular única y una perfeccionada respecto a un ángulo recto; el producto tanto de la farallaxina como de sí misma es igual al producto de la vista entre el apogeo y la luna en el círculo de altitud con ella misma. {cite:zij-sabi-nallino-byblion p.115}.

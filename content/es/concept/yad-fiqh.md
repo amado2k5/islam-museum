@@ -2,9 +2,9 @@
 id: concept/yad-fiqh
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/yad-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/yad-fiqh.md}
 ---
 ## Resumen
 
@@ -40,7 +40,7 @@ Limpiar el rostro tras la súplica fuera de la oración: los hanafis (la visión
 
 Tocar las partes íntimas del difunto: el lavador debe envolver su mano con tela y cubrir las partes íntimas con tela, ya que mirar está prohibido y tocar es peor; los Malikis permiten el contacto desnudo en caso de necesidad. El lavado de niños pequeños es objeto de disputa; véase lavado de los muertos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17981}
 
-Alzar las manos ante los takbirs de la oración fúnebre: todos coinciden en el primer takbir. Los Shafi'is, los Hanbalíes, una narración Maliki y muchos shaykhs de Balkh entre los hanafis los levantan en cada takbir; los hanafis (en la aparente narración) y Malik (en su narración preferida) no lo hacen. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17981} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17982}
+Alzando la mano ante los takbirs de la oración fúnebre: todos coinciden en el primer takbir. Los Shafi'is, los Hanbalíes, una narración mali y muchos shaykhs de Balkh entre los hanafis los levantan en cada takbir; los hanafis (en la aparente narración) y Malik (en su narración preferida) no lo hacen. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17981} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17982}
 
 Al alzar la mano al avistar la Ka'ba: los Shafi'is, los Hanbalíes, una visión hanafita, Ibn Habib entre los Malikis, al-Thawri, Ibn al-Mubarak e Ishaq la sostienen recomendada, citando un hadiz que dice que las manos solo se levantan en siete lugares, que al-Zayla'i informa que Shu'ba criticó como rota. Los hanafis en la opinión de su escuela y los Malikis dicen que no; al-Tahawi lo califica de desagrado. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17982}
 

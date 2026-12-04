@@ -2,9 +2,9 @@
 id: concept/yawm-al-nahr-fiqh
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/yawm-al-nahr-fiqh.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/yawm-al-nahr-fiqh.md}
 ---
 
 ## Resumen
@@ -27,7 +27,7 @@ Sobre comer: los juristas coinciden en que a quien realiza un sacrificio se le r
 
 En cuanto al ayuno: la mayoría —Malikis, Shafi'is, Hanbalis y lo que se transmite desde Burhan en los libros hanafís— lo consideran prohibido, en el hadiz de Abu Ubayd que Umar predicó el día de la adha, que el Profeta había prohibido ayunar los dos días, uno siendo el día de romper el ayuno y el otro el día de comer los sacrificios, y en el hadiz de Nubaysha al-Hudhali que los días de tashriq son días de comer, beber y recordar a Dios; los hanafis lo consideran tan desagradable que se prohibiera apartarse de la hospitalidad de Dios y oponerse al mandato. Sobre si tal ayuno es válido: los Malikis, Shafi'is y Hanbalis según la visión sólida, y las narraciones de Abu Yusuf y Abd Allah ibn al-Mubarak de Abu Hanifa, no consideran ni obligatorio ni voluntario, según el hadiz de Ibn Abbas «no ayunes hoy, son días de comer, beber y relaciones conyugales», ya que la prohibición conlleva invalidez; la escuela hanafí y Ahmad en un informe lo consideran válido si ayuno como obligación. Quien inició el ayuno del día y luego lo rompió no debe compensación en la opinión mayoritaria, ya que el maquillaje presupone una obligación libre de la mancha de prohibición; una narración no canónica de Abu Hanifa y Abu Yusuf la requiere. Se discute si un voto de ayuno del día vincula o no, detallado bajo las palabras de encabezado sawm y nadhr. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18055} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18056} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18057}
 
-Mantener viva la noche del Eid al-Adha en el culto es recomendable, según la opinión de los juristas, cuyo detalle está en Ihya al-Layl y id. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18057}
+Mantener viva la noche del Eid al-Adha en el culto es recomendable desde la perspectiva de los juristas, su detalle bajo Ihya al-Layl y id. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18057}
 
 En el sermón del día: es sunna para quien está encargado del hajj predicar sermones enseñando al pueblo sus ritos; los hanafíes, los malikis y algunos hanbalíes sostienen que no hay sermón el día del sacrificio ya que el sermón es sunna el día anterior, los hanafis y maliki especifican tres sermones de hajj — el día antes de tarwiya, en Arafat en su día y en Mina el día once; los shafíes y la escuela hanbali sostienen que predica en Mina el día del sacrificio enseñando los ritos restantes de matanza, tawaf y lapidación, sobre el hadiz de Ibn Abbas en al-Bukhari que el Profeta predicó en Mina ese día, y porque las obras del día se multiplican y la gente necesita ser enseñada; al-Nawawi recoge la recomendación de sus colegas de que todos los peregrinos asistan y que el imán y ellos se laven y lleven el aroma para ello si se liberan total o parcialmente del ihram; su tiempo es el duha del día según la fiada visión Shafi'i y la escuela hanbalí, sobre el hadiz de Rafi' ibn Amr al-Muzani que el profeta predicó en Mina cuando el duha se levantó, montado en una mula gris con Ali transmitiendo sus palabras, mientras que algunos shafi'ís y un grupo de hanbalíes lo colocan después de la oración del mediodía. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18057} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18058}
 
@@ -45,4 +45,4 @@ Dado que el día del sacrificio es eid al-adha, se prescriben obras para los no 
 
 En el ihram para la umra ese día: los Malikis, Shafi'is y la escuela Hanbali no lo consideran antipático; los hanafis y Ahmad en una narración lo consideran desagrado. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18061}
 
-Sobre el sacrificio de los hady: los juristas coinciden en que se permite en los días de sacrificio para los hady de tamattu', qiran, ofrenda voluntaria, juramento, ihsar y delitos, y disputan el resto. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18061}
+Sobre el sacrificio de los hady: los juristas coinciden en que está permitido en los días de sacrificio para los hady de tamattu', qiran, ofrenda voluntaria, juramento, ihsar y ofensas, y disputan el resto. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.18061}

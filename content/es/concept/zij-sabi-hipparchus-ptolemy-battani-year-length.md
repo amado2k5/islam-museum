@@ -2,11 +2,11 @@
 id: concept/zij-sabi-hipparchus-ptolemy-battani-year-length
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/zij-sabi-hipparchus-ptolemy-battani-year-length.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/zij-sabi-hipparchus-ptolemy-battani-year-length.md}
 ---
-## Las correcciones al año
-El texto dice que Hiparco trabajó un año de días enteros y un cuarto, con el recuento de días distorsionado en la exploración, que Ptolomeo hizo una corrección de aproximadamente un día en aproximadamente trescientos años, y que al-Battani observó después de Ptolomeo y encontró que el año era de varios días enteros y algo menos de un cuarto, siendo el conteo distorsionado, corrigiendo a Ptolomeo a lo largo de unos setecientos cincuenta años. Las cifras exactas están parcialmente alteradas en el escaneo. {cite:zij-sabi-nallino-byblion p.195}
+## Correcciones a la Sunna
+El texto indica que Hiparco trabajó con un año completo de días y un cuarto, donde el conteo de días se confundió en el escaneo, que Ptolomeo corrigió aproximadamente un día a lo largo de trescientos años, y que Al-Batani se dio cuenta después de Ptolomeo y encontró que el año era un número completo de días y poco menos de un cuarto, y que el conteo estaba distorsionado, que Ptolomeo corrigió a lo largo de unos setecientos cincuenta años. Los números exactos están parcialmente distorsionados en el escaneo. {cite:zij-sabi-nallino-byblion p.195}
 
-## Los valores posteriores
-La fracción exacta del día de al-Battani y su movimiento solar corregido en el año egipcio están alterados, por lo que solo se mantienen las cifras claras y las demás vuelven al texto latino. {cite:zij-sabi-nallino-byblion p.195}
+## Valores posteriores
+La parte exacta del día se ve alterada por el albatani y su movimiento solar corregido en el año egipcio, por lo que solo se transfieren los números claros y los demás números vuelven al texto en latín. {cite:zij-sabi-nallino-byblion p.195}
