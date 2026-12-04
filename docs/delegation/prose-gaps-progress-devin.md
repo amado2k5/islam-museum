@@ -633,3 +633,4 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-04 packet devin-event-1: 16 events drafted ar,en (verified; 3 removed as wrong-event dossiers) from bookmine dossiers; five-language machine translation pending per docs/engineering/63.
 - Packet devin-event-2: 18 events drafted ar+en from claude dossiers (bookmine facts); five-language machine translation pending.
 - - 2026-12-04 packet devin-building-22: 9 entities, English-only enrichment of existing pages (all seven languages already on main).
+- - 2026-12-04 packet devin-object-33: 2 entities, languages ar,en (rewritten stubs from museum records; other languages already on main and unchanged).
