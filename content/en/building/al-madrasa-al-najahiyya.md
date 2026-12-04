@@ -2,18 +2,16 @@
 id: building/al-madrasa-al-najahiyya
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-16), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-16)", model: "Devin", run: devin-building-16, source: "al-A'lam (al-Zirikli), biographical entries for persons linked to the building" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-16), rewritten by verifier claude-sonnet-verifier-b16fix", model: "Devin", run: devin-building-16, source: "al-A'lam (al-Zirikli), vol. 7 p. 122, entry Ibn Najah" }
 ---
 
 ## Summary
-The al-Najahiyya Madrasa is a historic madrasa in Yemen; it was founded by Ibn Najah — Muhammad ibn Najah, who died in 681 AH — an amir of the Muzaffariyya state in Yemen rather than a scholar, making it an architectural legacy of a ruling Yemeni family.
+The Najahiyya Madrasa stood in the city of Taiz in Yemen; al-Zirikli's al-A'lam says it was built by [[person/muhammad-ibn-najah|Muhammad ibn Najah]] {cite:al-aalam vol. 7 p. 122}.
 
-## The founding amir
-Al-A'lam's entry on Ibn Najah — Muhammad ibn Najah, who died in 681 AH — records that he was "the one who built the Najahiyya Madrasa in the city of Taiz" {cite:al-aalam}. The founder is an amir of the Muzaffariyya dynasty, so his building of the madrasa at Taiz stands among the ruling family's architectural initiatives in Yemen rather than among a jurist's or Sufi's foundations.
+## Who built it
+Al-A'lam describes Ibn Najah as one of the emirs of the Muzaffariyya state in Yemen who held a good fief and went blind at the end of his life, and it gives his death as 0681 AH {cite:al-aalam vol. 7 p. 122}. He is the one who "built the Najahiyya madrasa in the city of Taiz" {cite:al-aalam vol. 7 p. 122}.
 
-## Curatorial notes
-- The only location al-A'lam gives is "the city of Taiz"; the data record says Yemen generally.
-- The founder is an amir, not a scholar; no teachers or scholarly founders appear in the read note.
-- The data record is a draft Wikidata card (Q141260543), completeness 1.
+## What the source does not say
+The entry gives no date of construction, no description of the building, and nothing on its endowments or teachers; it records only the name, the city and the builder {cite:al-aalam vol. 7 p. 122}.

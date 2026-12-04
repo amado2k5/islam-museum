@@ -2,18 +2,16 @@
 id: building/al-madrasa-al-wathiqiyya
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-16), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-16)", model: "Devin", run: devin-building-16, source: "al-A'lam (al-Zirikli), biographical entries for persons linked to the building" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-16), rewritten by verifier claude-sonnet-verifier-b16fix", model: "Devin", run: devin-building-16, source: "al-A'lam (al-Zirikli), vol. 5 p. 250, entry al-Jiha al-Karima (Ma' al-Sama')" }
 ---
 
 ## Summary
-The al-Wathiqiyya Madrasa is a historic madrasa in Zabid; it was founded by Ma' al-Sama' — daughter of Sultan al-Malik al-Muzaffar Yusuf ibn Umar ibn Ali ibn Rasul — who spent a large sum on its construction and then endowed it with valid waqfs from her own property.
+The Wathiqiyya Madrasa in [[place/zabid|Zabid]] is listed in al-A'lam's entry al-Jiha al-Karima among the works of Ma' al-Sama', a daughter of the Rasulid sultan al-Malik al-Muzaffar Yusuf ibn Umar {cite:al-aalam vol. 5 p. 250}.
 
-## The endowing princess
-Al-A'lam records that Ma' al-Sama', whose entry is filed under "al-Jiha al-Karima," spent a large sum on building "the Wathiqiyya Madrasa" at Zabid and that she "endowed it with valid waqfs from her own property" {cite:al-aalam}. She died at al-Tarbiya village in Wadi Zabid. A Rasulid princess, daughter of a king, combined building the madrasa with endowing it.
+## The patroness
+The entry describes Ma' al-Sama' as a daughter of Sultan al-Malik al-Muzaffar Yusuf ibn Umar al-Rasuli and a charitable princess, and gives her death in 0724 AH in the village of al-Tarbiya in Wadi Zabid {cite:al-aalam vol. 5 p. 250}.
 
-## Curatorial notes
-- Al-A'lam names the Wathiqiyya Madrasa at Zabid explicitly among Ma' al-Sama''s works {cite:al-aalam}; the entry is filed under "al-Jiha al-Karima" — mother of al-Malik al-Mujahid — and the data record specifies no location beyond Yemen.
-- Her name "Ma' al-Sama'" appears in the dossier note; the full name is not in the read fact text.
-- The data record is a draft Wikidata card (Q141261195), completeness 1.
+## The madrasa
+The entry says her works include the Wathiqiyya Madrasa in Zabid, that she spent a large sum on its construction and that she endowed it with sound awqaf from her own property {cite:al-aalam vol. 5 p. 250}. It gives no date of construction and no description of the building {cite:al-aalam vol. 5 p. 250}.

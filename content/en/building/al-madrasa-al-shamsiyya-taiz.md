@@ -2,18 +2,16 @@
 id: building/al-madrasa-al-shamsiyya-taiz
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-16), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-16)", model: "Devin", run: devin-building-16, source: "al-A'lam (al-Zirikli), biographical entries for persons linked to the building" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-16), rewritten by verifier claude-sonnet-verifier-b16fix", model: "Devin", run: devin-building-16, source: "al-A'lam (al-Zirikli), vol. 2 p. 328, entry al-Dar al-Shamsiyya" }
 ---
 
 ## Summary
-The al-Shamsiyya Madrasa ⁦(Taiz)⁩ is a historic madrasa in Taiz; it was founded by al-Dar al-Shamsiyya — daughter of Sultan al-Malik al-Mansur Umar ibn Ali ibn Rasul — at Dhu Adina in the city of Taiz, one of two "Shamsiyya" madrasas al-A'lam records for a Rasulid king's daughter.
+The Shamsiyya Madrasa in Taiz, at the place called Dhu Adina in the city, is listed in al-A'lam's entry on al-Dar al-Shamsiyya among the works of this Yemeni princess {cite:al-aalam vol. 2 p. 328}.
 
-## The daughter of al-Mansur
-Al-A'lam's entry on al-Dar al-Shamsiyya — daughter of Sultan al-Malik al-Mansur Umar ibn Ali ibn Rasul — records among her works "the Shamsiyya Madrasa" at Dhu Adina in the city of Taiz {cite:al-aalam}. This madrasa — and its sister Shamsiyya at Zabid — attests the role of Rasulid princesses in Yemen's educational architecture, not of kings alone.
+## The patroness
+The entry says al-Dar al-Shamsiyya was a daughter of Sultan al-Malik al-Mansur Umar ibn Ali ibn Rasul and a sister of al-Malik al-Muzaffar Yusuf ibn Umar, from a house of kingship and learning; it says she was distinguished by firmness and sense, that al-Muzaffar consulted her policy and judgment in many of his affairs, and that she died in Taiz in 0695 AH {cite:al-aalam vol. 2 p. 328}.
 
-## Curatorial notes
-- Al-A'lam's entry also records a second Shamsiyya Madrasa at Zabid; the two were split into separate records, and this record covers the Taiz branch ⁦(Dhu Adina)⁩.
-- "Al-Dar al-Shamsiyya" is the princess's laqab; her full personal name is not given in the read note.
-- The data record is a draft Wikidata card (Q141260304), completeness 1.
+## The madrasa
+Among her works the entry lists "the Shamsiyya Madrasa" at Dhu Adina in the city of Taiz {cite:al-aalam vol. 2 p. 328}. The same sentence lists a second Shamsiyya madrasa, in Zabid {cite:al-aalam vol. 2 p. 328}. The entry gives no date of construction and no description of the Taiz building {cite:al-aalam vol. 2 p. 328}.

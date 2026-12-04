@@ -2,17 +2,16 @@
 id: building/al-madrasa-al-muzaffariyya-taiz
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-16), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-16)", model: "Devin", run: devin-building-16, source: "al-A'lam (al-Zirikli), biographical entries for persons linked to the building" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-16), rewritten by verifier claude-sonnet-verifier-b16fix", model: "Devin", run: devin-building-16, source: "al-A'lam (al-Zirikli), vol. 4 p. 257, entry al-Asbahi" }
 ---
 
 ## Summary
-The al-Muzaffariyya Madrasa ⁦(Taiz)⁩ is a historic madrasa in Taiz; its name points to al-Malik al-Muzaffar Yusuf ibn Umar ibn Ali ibn Rasul of the Rasulid state, and al-A'lam attests the school's existence at Taiz through the teaching of Ali ibn Ahmad al-Asbahi — Taiz's faqih who reached the headship of religious learning in Yemen — who "taught in the Muzaffariyya Madrasa at Taiz for some days" {cite:al-aalam}.
+The Muzaffariyya Madrasa in Taiz is mentioned in al-A'lam's entry on al-Asbahi, which says the jurist Ali ibn Ahmad al-Asbahi taught there for some days and then declined to continue {cite:al-aalam vol. 4 p. 257}.
 
-## A jurist who taught there
-Al-A'lam's entry on Ali ibn Ahmad al-Asbahi, the Yemeni faqih of Taiz who reached the headship of religious learning in Yemen, records that he "taught in the Muzaffariyya Madrasa at Taiz for some days" {cite:al-aalam}. This attests that the Muzaffariyya Madrasa — named for the Rasulid al-Muzaffar — was an active fiqh institution in Yemen's scholarly centre.
+## What the source records
+Al-A'lam gives an entry to Ali ibn Ahmad ibn As'ad al-Asbahi, Abu al-Hasan, a Yemeni jurist of Taiz to whom the headship of learning in Yemen passed; it lists his works, among them al-Mu'in, Gharaib al-Sharhayn and Sirar al-Muhadhdhab, and gives his dates as 0644 to 0703 AH {cite:al-aalam vol. 4 p. 257}.
 
-## Curatorial notes
-- Al-A'lam confirms the "Muzaffariyya Madrasa at Taiz" without a foundation date; the attribution to al-Muzaffar Yusuf ibn Umar al-Rasuli is recorded in the dossier note.
-- The data record is a draft Wikidata card (Q141259888), completeness 1.
+## The madrasa
+The entry says he "taught in the Muzaffariyya madrasa at Taiz for some days, then declined" {cite:al-aalam vol. 4 p. 257}. That is all it says of the madrasa: it names no founder, gives no date of construction and no description {cite:al-aalam vol. 4 p. 257}.
