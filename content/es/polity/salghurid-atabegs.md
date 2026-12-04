@@ -2,8 +2,8 @@
 id: polity/salghurid-atabegs
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/polity/salghurid-atabegs.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/polity/salghurid-atabegs.md}
 ---
 ## Visión general
 El atabegate de Fars, conocido como el estado Salghurida, gobernó la provincia de Fars durante siglo y medio desde Shiraz. Sankar ibn Mawdud tomó Fars en 543 H (1148 d.C.), y su relación se extinguió en 686 H (1287 d.C.). {cite:tarikh-islam-hasan-ibrahim p.95-96}

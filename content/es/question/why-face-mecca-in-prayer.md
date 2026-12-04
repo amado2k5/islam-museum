@@ -2,17 +2,17 @@
 id: question/why-face-mecca-in-prayer
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/question/why-face-mecca-in-prayer.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/question/why-face-mecca-in-prayer.md}
 ---
 
-## Respuesta corta
-Los musulmanes se enfrentan a la Ka'ba en La Meca cuando rezan. La primera dirección de oración fue hacia Jerusalén, antes de que se cambiara a la Ka'ba.
+## La respuesta corta
+Los musulmanes se enfrentan a la Kaaba en La Meca durante la oración. La primera dirección de oración fue hacia Jerusalén, antes de que se dirigiera hacia la Kaaba.
 
 ## Respuesta detallada
-Los musulmanes se enfrentan a la Ka'ba en la Mezquita Sagrada de La Meca cuando rezan. Esta dirección se llama qibla, y es conocida en [[place/mecca|La]] Meca.
-La tradición cuenta que la primera qibla fue hacia Jerusalén, y que luego se cambió a la Ka'ba, tal como indica la entrada [[place/jerusalem|Jerusalén]].
-Las reglas sobre la qibla en la oración y cómo determinarla se detallan en la entrada [[practice/salah|Oración]].
+Los musulmanes se enfrentan a la Kaaba en la Gran Mezquita de La Meca durante la oración. Esta orientación se llama Qibla y es conocida en [[place/mecca|La Meca]].
+La tradición dice que la primera qibla estaba orientada hacia Jerusalén, luego se cambió a la Kaaba como entrada [[place/jerusalem|Jerusalén]] Va bien.
+Las reglas relacionadas con la Qibla en la oración y cómo determinarla se explican en la introducción [[practice/salah|Oración]].
 
-## No cubierto aquí
-Los detalles y desacuerdos se añaden en las entradas relacionadas.
+## Lo que no se menciona aquí
+Los detalles y discrepancias se añaden en las entradas correspondientes.

@@ -1,12 +1,12 @@
 ---
 id: practice/walima
 lang: es
-source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-es-2026-12-01, source: content/ar/practice/walima.md}
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/practice/walima.md}
 ---
 ## Visión general
-Un banquete es un plato preparado para ocasiones específicas, especialmente un banquete de boda. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}
+Walima es un plato preparado para una ocasión, especialmente para el banquete de bodas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}
 
-## Decisión
-La mayoría la considera una sunnah, no obligatoria — y si fuera obligatoria, sería exigida a los barrios y distritos como otros derechos; un punto de vista shafií, un punto de vista mequí y un informe de Ahmad citado por Ibn Aqil que lo hace obligatorio, basado en la narración de Abd al-Rahman ibn Awf: El Profeta vio una marca amarilla en él y dijo: "Me casé con una mujer Ansar", y le dijo: "Se celebrará un banquete aunque sea con solo una oveja." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}
+## Sentencia
+La mayoría la considera una sunna, no obligatoria — si fuera obligatoria, sería exigida a los vivos y al dominio como otros derechos; un punto de vista shafi'í, un punto de vista makiki y un informe de Ahmad citado por Ibn 'Aqil lo hacen obligatorio, basándose en el informe de Abd al-Rahman b. 'Awf: el Profeta vio un rastro amarillo en él, dijo: "Me casé con una mujer ansari," y le dijo: "Da un banquete, aunque sea con una sola oveja." {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.17946}

@@ -2,8 +2,9 @@
 id: question/who-was-jabir
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/question/who-was-jabir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/question/who-was-jabir.md}
 ---
-## Visión general
-Jabir ibn Hayyan (c. 721–815), de Kufa, conocido como el padre de la química, es reconocido por una vasta obra en química, medicina y filosofía, y por la primera descripción del equipo de laboratorio. {cite:wikidata}
+
+## Resumen
+Jabir ibn Hayyan (hacia 721–815), padre del Kufi en el campo de la química; está asociado con un gran legado en química, medicina y filosofía, y fue la primera persona en describir el equipamiento de laboratorio. {cite:wikidata}

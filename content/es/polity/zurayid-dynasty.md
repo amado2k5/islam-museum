@@ -2,8 +2,8 @@
 id: polity/zurayid-dynasty
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/polity/zurayid-dynasty.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/polity/zurayid-dynasty.md}
 ---
 ## Visión general
 Los Banu al-Zurayi' de Adén, misioneros de los fatimíes en Yemen. Eran del clan de Jusham ibn Yam de Hamdan. El primero de ellos en reunir el poder fue el misionero al-Da'i ibn Abi al-Su'ud ibn al-Zurayi', quien tomó Adén en 533 H (1138 d.C.). {cite:tarikh-ibn-khaldun-ibar p.1039-1040}

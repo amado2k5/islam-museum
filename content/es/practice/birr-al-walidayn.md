@@ -2,20 +2,20 @@
 id: practice/birr-al-walidayn
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/practice/birr-al-walidayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/practice/birr-al-walidayn.md}
 ---
 ## Resumen
 En las lecciones del jeque Omar Abdelkafy, honrar a los padres es una forma de misericordia, debida durante sus vidas y después de su muerte. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:14:30}
 
 ## Durante sus vidas
-Dice que los niños deben mostrar misericordia a sus padres y honrarlos. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:14:30} Dice que la recompensa vuelve al niño: quien honre a su padre será honrado por sus propios hijos cuando crezca. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:16:00}
+Dice que los niños deben mostrar misericordia a sus padres y honrarlos. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:14:30} Dice que la recompensa vuelve al niño: quien honre a su padre será honrado por sus propios hijos cuando envejeza. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:16:00}
 
 ## Un derecho de madre
-Dice que la diferencia entre el derecho de una madre y el de un padre es grande. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:30} Cuenta cómo Umar le dijo a un hombre que había llevado a su madre por la Kaaba que aún no le había devuelto el dinero, ni siquiera una de sus penas de parto. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:00}
+Dice que la diferencia entre el derecho de una madre y el de un padre es enorme. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:30} Cuenta cómo Umar le dijo a un hombre que había llevado a su madre por la Kaaba que aún no le había devuelto el dinero, ni siquiera una de sus dolores. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:17:00}
 
 ## Parientes y vecinos
-Dice que el honor incluye a los parientes tanto del padre como de la madre, y que uno debe temer a Dios respecto a los propios padres. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:00} Añade que no se debe dañar al vecino. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:30}
+Dice que el honor incluye a los parientes tanto del padre como de la madre, y que uno debe temer a Dios respecto a los propios padres. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:00} Añade que no se debe dañar a un vecino. {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:18:30}
 
 ## Deberes del niño
 Dice que los padres tienen derechos sobre sus hijos, y las esposas tienen derechos sobre sus maridos; trata estos derechos en su lección sobre los derechos de los padres. {cite:assabile-omar-abdelkafy aadau-al-islam/ep02 00:25:30}
@@ -32,4 +32,4 @@ Dice que la oración de un hijo justo por su padre eleva el rango del padre en e
 El jeque cita el mandato de hablar noblemente a los padres y la prohibición de reprenderles o decirles 'uff', sosteniendo que no hay palabra más pequeña que 'uff', que los padres sembraron bien en sus hijos, trabajaron por ellos y soportaron penurias, y reza por ellos, salud para los vivos y misericordia para los muertos. {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:07:30} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:00} {cite:assabile-omar-abdelkafy wa-nafsun-ma-sawaha/ep07 00:08:30}
 
 ## Del programa al-Munjiyat de Omar Abdelkafy
-En al-Munjiyat, Omar Abdelkafy relata el relato de uno de los tres encerrados en la cueva junto a la roca, que se quedó sosteniendo el cuenco de leche hasta que sus padres despertaron al amanecer y se lo dio ante su esposa e hijos, y menciona a Jurayj, cuya madre rezó contra él y que entonces fue acusado de indecencia. {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:13:00} Dice que la bondad hacia los padres tras su muerte incluye la bondad hacia sus amigos. {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:22:00}
+En al-Munjiyat, Omar Abdelkafy relata el relato de uno de los tres encerrados en la cueva junto a la roca, que permaneció sosteniendo el cuenco de leche hasta que sus padres despertaron al amanecer y se lo dieron ante su esposa e hijos, y menciona a Jurayj, cuya madre rezó contra él y que entonces fue acusado de indecencia. {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:12:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:13:00} Dice que la amabilidad hacia los padres tras su muerte incluye la amabilidad hacia sus amigos. {cite:assabile-omar-abdelkafy al-manjeyat/ep12 00:22:00}

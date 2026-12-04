@@ -2,13 +2,13 @@
 id: question/does-lan-tarani-deny-that-god-can-be-seen
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/question/does-lan-tarani-deny-that-god-can-be-seen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/question/does-lan-tarani-deny-that-god-can-be-seen.md}
 ---
 
 ## Resumen
 
-Dar al-Ma'rifa imprime [[work/al-kashshaf|al-Kashshaf]] de al-Zamakhshari con al-Intisaf de Ibn al-Munayyir en sus notas a pie de página, de modo que el debate entre ambos aparece en la misma página. {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} A petición de Moisés de ver a Dios en [[passage/quran-7-143|al-A'raf 143]], al-Zamakhshari expone su argumento en su estilo de 'si dices... Yo digo', y Ibn al-Munayyir le responde nota por nota. {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} {cite:kashshaf-dar-al-marifa-shiha-2009 p.385}
+Dar al-Ma'rifa imprime la obra de al-Zamakhshari [[work/al-kashshaf|al-Kashshaf]] con al-Intisaf de Ibn al-Munayyir en sus notas a pie de página, de modo que el debate entre ellos aparece en la misma página. {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} A petición de Moisés de ver a Dios en [[passage/quran-7-143|al-A'raf 143]], al-Zamakhshari expone su argumento en su estilo de 'si dices... Yo digo', y Ibn al-Munayyir le responde nota por nota. {cite:kashshaf-dar-al-marifa-shiha-2009 p.384} {cite:kashshaf-dar-al-marifa-shiha-2009 p.385}
 
 ## El discurso de Dios a Moisés
 

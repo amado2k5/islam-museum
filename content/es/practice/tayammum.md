@@ -2,8 +2,8 @@
 id: practice/tayammum
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/practice/tayammum.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/practice/tayammum.md}
 ---
 ## Resumen
 Tayammum — lingüísticamente "objetivo" — es, en el uso jurídico, limpiar la cara y las manos con tierra limpia de una manera especificada, como sustituto del wudu o ghusl cuando el agua no está disponible o no puede utilizarse; está establecido por el Libro, la Sunna y el consenso. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6082} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6083}
