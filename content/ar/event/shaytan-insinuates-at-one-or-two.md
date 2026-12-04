@@ -1,16 +1,23 @@
 ---
 id: event/shaytan-insinuates-at-one-or-two
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/shaytan-insinuates-at-one-or-two.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Devin subagent (prose-gaps event-2)", model: "Devin", run: devin-event-2, source: "source/tamhid-awqaf-maghrib-1967" }
 ---
+## موجز
+يورد ابن عبد البر في «التمهيد» ⁦(طبعة وزارة الأوقاف المغربية)⁩ حديث مالك المرسل عن عبد الرحمن بن حرملة عن سعيد بن المسيب أنه كان يقول: قال رسول الله: «الشيطان يهم بالواحد والاثنين، فإذا كانوا ثلاثة لم يهم بهم». {cite:tamhid-awqaf-maghrib-1967 PDF pp. 7749-7751} [[passage/muwatta-31-2802|الموطأ 2802]]
 
-## القصة
+## في الشرح
+يذكر ابن عبد البر أن رواة الموطأ لم يختلفوا في إرسال هذا الحديث، وأن ابن أبي الزناد رواه مسنداً عن أبي هريرة. {cite:tamhid-awqaf-maghrib-1967 PDF pp. 7749-7751} وأورد بعده عن عمر بن الخطاب، عن النبي، حديثاً آخر فيه: «فإن الشيطان مع الواحد، وهو من الاثنين أبعد»، وهو حديث مستقل لا شرح لهذا. {cite:tamhid-awqaf-maghrib-1967 PDF pp. 7749-7751}
+
+## النص السابق للصفحة
+
+### القصة
 يروي مالك من عبد الرحمن بن حرملا من صاعد بن المسيب الذي كان يقول: قال رسول الله: الشيطان يقصد واحدا أو اثنين؛ وعندما يبلغون ثلاثة لا يقصد ذلك {cite:muwatta-maruf-1997} [[passage/muwatta-31-2802|موواتا 2802]]. يشير المحقق إلى أن التقرير هو النموذج الرسمي باتفاق أجهزة إرسال مواتة.
 
-## المعنى
+### المعنى
 في هذا الحديث لا ينوي الشيطان تجمع ثلاثة؛ بل ينتمي إلى تقارير المساعدة المتبادلة والرفاق ضد الهمسات {cite:muwatta-maruf-1997}. سلسلته مرسلة باتفاقية المحققين.
 
-## ملاحظات
+### ملاحظات
 من بين تقارير الوسواسا في موواتا؛ يظهر هذا المتصفح الوسوسا في قسم الشياطين مع ملاحظة بأن سلسلتها هي جدارية {cite:muwatta-maruf-1997}.

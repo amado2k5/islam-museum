@@ -1,14 +1,25 @@
 ---
 id: event/marwan-caliphate
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/marwan-caliphate.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Devin subagent (prose-gaps event-2)", model: "Devin", run: devin-event-2, source: "source/akhbar-tiwal-amir" }
 ---
-## نظرة عامة
+## موجز
+في «الأخبار الطوال» ⁦(المنسوب إلى أبي حنيفة الدينوري)⁩ تحت عنوان «خلافة مروان بن الحكم» أن مروان كان قد همّ باللحاق بعبد الله بن الزبير ليبايعه، فدخل عليه عبيد الله، وقال له: «أنت سيد قومك، وأحق الناس بهذا الأمر، فدّ يدك أبايعك». {cite:akhbar-tiwal-amir PDF pp. 320-321}
+
+## البيعة
+أجاب [[person/marwan-ibn-al-hakam|مروان]]: «وما تبلغ بيعتك وحدك؟ اخرج إلى الناس وأخّرهم في ذلك». {cite:akhbar-tiwal-amir PDF pp. 320-321} فخرج عبيد الله من عنده، ولقي جماعة بني أمية فعنّفهم على تخاذلهم وحملهم على بيعة مروان، فاجتمعوا وبايعوه. {cite:akhbar-tiwal-amir PDF pp. 320-321}
+
+## زواجه ووفاته
+تزوج مروان أم خالد بنت هاشم بن عتبة التي كانت امرأة [[person/yazid-ibn-muawiya|يزيد بن معاوية]]، ثم قتلته امرأته أم خالد بعد أشهر من ملكه ⁦(والعدد في الطبعة غير واضح)⁩. {cite:akhbar-tiwal-amir PDF pp. 320-321} ويروي المؤلف أن مروان رأى ابنها خالد بن يزيد، وهو غلام في نحو السابعة، يمشي مشية أنكرها، فعيّره بها، فشكا الغلام ذلك إلى أمه، فسقته السم. {cite:akhbar-tiwal-amir PDF pp. 320-321} فلما أحس بالموت جمع بني أمية وأشراف أهل الشام فبايعوا لابنه [[person/abd-al-malik-ibn-marwan|عبد الملك بن مروان]]. {cite:akhbar-tiwal-amir PDF pp. 320-321} ويذكر أن مروان مات وله ثلاث وستون سنة، وأن عبد الملك ملك سنة ست وستين بحسب الكتاب. {cite:akhbar-tiwal-amir PDF pp. 320-321}
+
+## النص السابق للصفحة
+
+### نظرة عامة
 بعد وفاة معاوية بن يزيد [[person/marwan-ibn-al-hakam|مروان بن الحكم]] فاز على سوريا ثم مصر، وبقي حتى وفاته في عام 65 ه. عين ابنه [[person/abd-al-malik-ibn-marwan|عبد الملك]] كخليفته. {cite:tarikh-khulafa-minhaj-1434 p. 349}
 
-## حكم الظهابي
+### حكم الظهابي
 يقتبس السيوتي من الذهبي قوله إن الرأي الأكثر صحة هو أن مروان لا يعتبر من قادة المؤمنين، وأنه تمرد على ابن الزبير، وأن تسميته لابنه غير صحيحة. ويقول إن خلافة عبد الملك كانت صحيحة منذ مقتل ابن الزبير. {cite:tarikh-khulafa-minhaj-1434 p. 349}
 
 الرأي المعارض يحتاج إلى مصدر إضافي.

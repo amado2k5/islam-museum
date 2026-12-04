@@ -1,14 +1,25 @@
 ---
 id: event/yawm-al-sarara
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/yawm-al-sarara.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Devin subagent (prose-gaps event-2)", model: "Devin", run: devin-event-2, source: "source/kamil-ibn-al-athir" }
 ---
-## نظرة عامة
+## موجز
+يرد اسم «يوم السرارة» في «الكامل» لابن الأثير في أبيات، تلي خبر حرب بين بني وائل بن زيد من الأوس وبني مازن بن النجار من الخزرج، وتحمل العنوان «حرب الحصين بن الأسلت». {cite:kamil-ibn-al-athir PDF pp. 497-498} وهذا الموضع لا يصف يوم السرارة وصفاً مستقلاً، ولا يذكر الأطراف التي تذكرها بطاقة الحدث ⁦(بنو عمرو بن عوف وبنو أخرث)⁩.
+
+## الحرب التي سبقت الأبيات
+يذكر ابن الأثير أن الحصين بن الأسلت الوائلي نازع رجلاً من بني مازن فقتله، ثم انصرف إلى أهله فتبعه نفر من بني مازن فقتلوه. {cite:kamil-ibn-al-athir PDF pp. 497-498} فجمع أخوه أبو قيس بن الأسلت قومه وأعلم بني مازن بأنه على حربهم، ولم يتخلف من الأوس والخزرج أحد، وكثر القتلى في الفريقين. {cite:kamil-ibn-al-athir PDF pp. 497-498} وقتل أبو قيس قتلة أخيه، ثم انهزمت الأوس. {cite:kamil-ibn-al-athir PDF pp. 497-498}
+
+## الأبيات
+تأتي بعد ذلك أبيات فيها: «يوم السرارة سيء منه الأقرب»، و«إذ قيل جاء الموت خلفك يطلب»، و«فيك الرماح هناك شد المذهب». {cite:kamil-ibn-al-athir PDF pp. 497-498}
+
+## النص السابق للصفحة
+
+### نظرة عامة
 كان يوم السرارة حربا بين بني عمرو بن عوف وبني أخرات في يثريب قبل الإسلام. يقدم ابن الأثير تقاريره في الصفحات 491 إلى 496. {cite:kamil-ibn-al-athir p. 491-496}
 
-## الشعر
+### الشعر
 يرتبط اليوم بشعر [[person/hassan-ibn-thabit|حسن بن ثابت]]، من بينها بيت يفتخر فيه ببني النجار. يحتوي على تبادل شعري بينه و [[person/qays-ibn-al-khatim|قيس بن الخاتم]]. {cite:kamil-ibn-al-athir p. 491-496}
 
 وقعت الحرب في [[place/medina|المدينة]]، والتي كانت تسمى يثرب. التاريخ تقريبي وينتمي إلى أيام الاوس والخزرج.

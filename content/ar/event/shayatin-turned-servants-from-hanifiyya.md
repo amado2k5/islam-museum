@@ -1,16 +1,23 @@
 ---
 id: event/shayatin-turned-servants-from-hanifiyya
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/shayatin-turned-servants-from-hanifiyya.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Devin subagent (prose-gaps event-2)", model: "Devin", run: devin-event-2, source: "source/ighathat-lahfan-muntakhab; source/sira-nabawiyya-sallabi" }
 ---
+## موجز
+جاء في المنتخب من «إغاثة اللهفان» أن الحنيفية سمحة، وأن ضد الأمرين الشرك وتحريم الحلال، وهما اللذان ذكرهما النبي فيما يروي عن ربه: «إني خلقت عبادي حنفاء وإنهم أتتهم الشياطين فاجتالتهم عن دينهم، وحرمت عليهم ما أحللت لهم، وأمرتهم أن يشركوا بي ما لم أنزل به سلطاناً». {cite:ighathat-lahfan-muntakhab PDF pp. 292-294} والحديث عند مسلم ⁦(برقم 2865)⁩ عن عياض بن حمار المجاشعي. {cite:ighathat-lahfan-muntakhab PDF pp. 292-294} [[passage/muslim-2865|مسلم 2865]]
 
-## القصة
+## في السيرة النبوية
+يورد الصلابي في سيرته النبوية الخبر نفسه من خطبة للنبي: «إنهم أتتهم الشياطين فاجتالتهم عن دينهم». {cite:sira-nabawiyya-sallabi PDF pp. 18-19}
+
+## النص السابق للصفحة
+
+### القصة
 يروي المسلم من النبي أنه قال إن ربه قال في هذا اليوم: اعلموا أن ربي أمرني أن أعلمكم ما لم تعرفوه عما علمني إياه اليوم — كل مال أعطيه للعبد حلال — وأجعلت عبيدي حنيفا جميعهم؛ لكن الشيطان جاء إليهم ونفعهم من دينهم، وحرمهم ما سمحت لهم، وأمرهم بأن يشركوا بي بدون سلطة أرسلتها مني {cite:sahih-muslim} [[passage/muslim-2865|مسلم 2865]].
 
-## المعنى
+### المعنى
 في هذا الحديث خلق البشر حنيف على التوحيد، وكان الشياطين هم من أغواهم عن دينهم، واستبدل الحلال بالغير شرعي، وقدم شركاء {cite:sahih-muslim}.
 
-## ملاحظات
+### ملاحظات
 من حديث القدس للصحيح مسلم؛ يظهر متصفح الجن والشياطين ذلك في قسم الشياطين {cite:sahih-muslim}.
