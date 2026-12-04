@@ -2,19 +2,19 @@
 id: event/four-lieutenants-egypt
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/four-lieutenants-egypt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/four-lieutenants-egypt.md}
 ---
 ## Visión general
-Al-Baladhuri relata, basándose en el testimonio de un grupo de personas que presenciaron la conquista de Egipto, que [[person/amr-ibn-al-as|Amr ibn al-As]], tras conquistar Fustat, envió a cuatro hombres a diferentes pueblos de Egipto, y cada uno de ellos estableció un acuerdo de paz con los habitantes de la región que se le había asignado, según los términos establecidos en Fustat. {cite:futuh-buldan-maarif-1407 p.304-305}
+Al-Baladhuri informa de un grupo que fue testigo de la conquista de Egipto que [[person/amr-ibn-al-as|Amr ibn al-As]], cuando conquistó Fustat, envió cuatro hombres a las aldeas de Egipto, y cada uno hizo las paces con la gente a la que fue enviado, bajo las condiciones de Fustat. {cite:futuh-buldan-maarif-1407 p.304-305}
 
 ## Los enviados
-Envió a [[person/abdullah-ibn-hudhafa-al-sahmi|Abd Allah ibn Hudhafa al-Sahmi]] a [[place/ayn-shams|Ayn Shams]]. Envió a [[person/kharija-ibn-hudhafa-al-adawi|Kharija ibn Hudhafa al-Adawi]] a [[place/al-fayyum|al-Fayyum]], al-Ashmunayn, Akhmim y a los pueblos del Alto Egipto. {cite:futuh-buldan-maarif-1407 p.304-305}
+Él envió [[person/abdullah-ibn-hudhafa-al-sahmi|Abd Allah ibn Hudhafa al-Sahmi]] a [[place/ayn-shams|Ayn Shams]]. Él envió [[person/kharija-ibn-hudhafa-al-adawi|Kharija ibn Hudhafa al-Adawi]] a [[place/al-fayyum|al-Fayyum]], al-Ashmunayn, Akhmim y las aldeas del Alto Egipto. {cite:futuh-buldan-maarif-1407 p.304-305}
 
-Envió a [[person/umayr-ibn-wahb-al-jumahi|Umayr ibn Wahb al-Jumahi]] a [[place/tinnis|Tinnis]], [[place/dimyat|Damietta]], Tuna, Dumayra, Shata y Daqhaliya. Envió a [[person/utba-ibn-amir-al-juhani|Utba ibn Amir al-Juhani]] a todos los pueblos de la región baja; también se dice que fue su cliente, Wardan, quien llevó a cabo esta tarea. {cite:futuh-buldan-maarif-1407 p.304-305}
+Él envió [[person/umayr-ibn-wahb-al-jumahi|Umayr ibn Wahb al-Jumahi]] a [[place/tinnis|Tinnis]], [[place/dimyat|Damietta]], Tuna, Dumayra, Shata y Daqhaliya. Él envió [[person/utba-ibn-amir-al-juhani|Utba ibn Amir al-Juhani]] a todas las aldeas de las tierras bajas; también se dice que fue su cliente Wardan. {cite:futuh-buldan-maarif-1407 p.304-305}
 
 ## El resultado
-Amr consolidó la conquista de Egipto, y su territorio pasó a ser una tierra sometida al pago de tributos. {cite:futuh-buldan-maarif-1407 p.304-305}
+Amr unió la conquista de Egipto, y su tierra se convirtió en tierra de tributo. {cite:futuh-buldan-maarif-1407 p.304-305}
 
 ## La fecha
-Se estima que este hecho tuvo lugar alrededor del año 20 H, poco después de la conquista de Fustat; esta es la información que se ha obtenido. {cite:futuh-buldan-maarif-1407}
+La fecha es aproximadamente el año 20 H, tras la conquista de Fustat; se deriva. {cite:futuh-buldan-maarif-1407}

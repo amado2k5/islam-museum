@@ -2,18 +2,18 @@
 id: event/hijab-shobayri-debate-2017
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/hijab-shobayri-debate-2017.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/hijab-shobayri-debate-2017.md}
 ---
 ## Resumen
-El largo debate de 2017 entre Muhammad Hijab y Ali al-Shobayri: la preservación del Corán, los Compañeros y el Imamato. {cite:youtube-hijab-shobayri}
+El largo debate de 2017 entre Muhammad Hijab y Ali al-Shobayri: preservación coránica, los Compañeros y el Imamato. {cite:youtube-hijab-shobayri}
 
-## La línea argumental del debate
-Tres ejes temáticos bien definidos, con un intercambio moderado y una transcripción digital en circulación para el público de habla inglesa.
+## La línea del debate
+Tres ejes disciplinados, con intercambio moderado y una transcripción digital circular para el público anglófono.
 
-## El intercambio: lo que cada parte argumentó
-- **Hijab**: abordó las tres preguntas en orden: la preservación del Corán (transmisión masiva y el *rasm*), la integridad de los Compañeros (como regla de transmisión, no como elogio personal), y el Imamato (los textos sobre méritos no designan un cargo); y exigió un texto equivalente que designe dicho cargo.
-- **Al-Shobayri**: defendió el Imamato con textos sobre la Ahl al-Bayt, y la postura chií sobre los Compañeros a través de las reglas de acreditación y desacreditación; y planteó sus objeciones a la preservación textual del Corán a través de las diferentes lecturas.
-- **Hijab (réplica)**: reconstruyó el terreno común: lo que está establecido sobre el mérito de la Ahl al-Bayt es aceptado en el Islam suní; la disputa radica en el grado doctrinal del Imamato; y separó la cuestión de la corrupción de las lecturas canónicas.
-- **Al-Shobayri (réplica)**: sostuvo que la historia registrada elimina la integridad absoluta, y que el Imamato es una raíz designada.
-- El resultado: el encuentro más visto en inglés sobre el tema; sus transcripciones sirvieron como referencia para cada parte en las tres secciones. {cite:youtube-hijab-shobayri}
+## El intercambio — lo que dijo cada parte
+- **Hijab**: tomó las tres preguntas en orden — preservación coránica (transmisión masiva práctica y el rasm), rectitud compañera (una regla de transmisión, no alabanza personal) e imamato (los textos de mérito no designan cargo) — exigiendo el texto de designación equivalente.
+- **Al-Shobayri**: defendió al imamato con los textos de Ahl al-Bayt y la postura chií sobre los Compañeros mediante las normas de acreditación y desacreditación, y planteó sus objeciones a la preservación textual a través de las lecturas.
+- **Hijab (refutación)**: reconstruyó el terreno común: lo que se establece del mérito del Ahl al-Bayt es aceptado en el islam suní — la disputa es el grado doctrinal del imamato; y separó la cuestión de la corrupción de las lecturas canónicas.
+- **Al-Shobayri (refutación)**: sostenía que la historia registrada elimina la rectitud absoluta y que el imamato es una raíz designada.
+- **El veredicto**: el encuentro en inglés más visto del expediente — sus transcripciones recogen las referencias de cada bando en las tres secciones. {cite:youtube-hijab-shobayri}

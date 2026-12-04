@@ -2,13 +2,13 @@
 id: event/dahir-battle
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/dahir-battle.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/dahir-battle.md}
 ---
 ## Visión general
-al-Baladhuri relata que [[person/muhammad-ibn-al-qasim|Muhammad ibn al-Qasim]] ideó la manera de cruzar el Mihran por un puente que construyó, mientras Dahir estaba distraído de él. [[person/dahir|Dahir]] salió a su encuentro sobre un elefante, con elefantes a su alrededor, y combatieron con gran fiereza. {cite:futuh-buldan-maarif-1407}
+Al-Baldhouri narra que [[person/muhammad-ibn-al-qasim|Muhammad bin Al-Qasim]] Ideó una forma de cruzar a Mehran cruzando un puente que él mismo construyó, mientras Daher estaba distraído de él. [[person/dahir|Daher]] Se encontraron con él en un elefante rodeado de elefantes y lucharon ferozmente. {cite:futuh-buldan-maarif-1407}
 
-## La muerte de Dahir
-Dahir descendió y combatió, y fue muerto hacia el atardecer, y sus compañeros fueron puestos en fuga. Según el relato de al-Mada'ini, quien lo mató fue un hombre de los Banu Kilab. {cite:futuh-buldan-maarif-1407}
+## La muerte de Daher
+Dhahir desmontó de su caballo y luchó, fue asesinado cerca de la tarde y sus compañeros fueron derrotados. En el informe de los demandantes, quien lo mató fue un hombre de Banu Kalb. {cite:futuh-buldan-maarif-1407}
 
-El lugar es [[place/mihran|el Mihran]]. La fecha de la batalla no figura en la página, y se necesita una fuente adicional.
+El lugar es [[place/mihran|Al-Mahran]]. La fecha de la batalla no se menciona en la página y necesita una fuente adicional.

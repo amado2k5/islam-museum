@@ -2,8 +2,8 @@
 id: event/fall-of-valencia-636
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/event/fall-of-valencia-636.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/fall-of-valencia-636.md}
 ---
 ## Visión general
 El enemigo tomó el control de Valencia mediante un tratado el martes 17 del mes de Safar 636 H. {cite:nafh-tib-maqqari p.464}

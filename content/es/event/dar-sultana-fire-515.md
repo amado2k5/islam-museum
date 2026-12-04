@@ -2,19 +2,19 @@
 id: event/dar-sultana-fire-515
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/dar-sultana-fire-515.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/dar-sultana-fire-515.md}
 ---
 
 ## Resumen
-En el año quinientos quince (515) ardió el Dar al-Sultana en Bagdad, y se destruyeron bienes por valor de un millón de dinares {cite:shadharat-dhahab p.527}.
+En 5500 (515), la residencia del sultán en Bagdad fue incendiada y se destruyeron propiedades valoradas en un millón de dinares {cite:shadharat-dhahab p.527}.
 
-## El año en Shadharat al-Dhahab
-Ibn al-'Imad da el incendio en primer lugar entre las noticias del año 515, antes de los obituarios de ese año {cite:shadharat-dhahab p.527}.
+## La Sunnah en el Amanecer Dorado
+Ibn al-Imad da la primera vuelta entre los anuncios de 515, antes de los obituarios de ese año {cite:shadharat-dhahab p.527}.
 
 ## Para los visitantes jóvenes
-El palacio del sultán en Bagdad (Dar al-Saltana) se incendió en el año 515 y la pérdida se calculó en un millón de dinares.
+El Palacio del Sultán en Bagdad (Dar al-Sultana) se incendió en 515, con pérdidas estimadas en un millón de dinares.
 
 ## Notas de investigación
-- Fuente leída: Ibn al-'Imad, Shadharat al-Dhahab, escaneo recopilado (shadharat-dhahab/AAlexandrina-223861), p. 527, bajo «el año 515».
-- La noticia es breve y no menciona ninguna causa; aquí no se aporta ninguna.
+- La fuente se leía: Ibn al-Imad, Shadhara al-Dhahab, Survey of the Harvest (Shadhara-Dhahab/Alexandrina-223861), p. 527, bajo "Año 515".
+- El aviso es breve y no indica una razón; aquí no hay razón.
