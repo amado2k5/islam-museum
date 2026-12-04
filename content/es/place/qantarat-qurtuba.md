@@ -2,13 +2,13 @@
 id: place/qantarat-qurtuba
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/qantarat-qurtuba.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/qantarat-qurtuba.md}
 ---
 ## Visión general
-Un puente en [[place/cordoba|Córdoba]] con diecisiete arcos. Entre un arco y el siguiente hay unos cincuenta palmos (shibr), y su lomo se eleva sobre el valle unos treinta codos. {cite:nuzhat-al-mushtaq-2002 p.579}
+Un puente en [[place/cordoba|Córdoba]] con diecisiete arcos. Entre un arco y otro hay unos cincuenta tramos (shibr), y su respaldo se eleva por encima del valle unos treinta codos. {cite:nuzhat-al-mushtaq-2002 p.579}
 
-Debajo de él hay una presa hecha de piedra, según al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p.579}
+Debajo de él hay una presa de piedra, según al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p.579}
 
-## En el gazetteer Pleiades
-Pleiades, el gazetteer abierto de lugares antiguos, incluye este lugar bajo el título «Roman bridge, Córdoba» (Pleiades n.º 729234307), clasificado como puente, con actividad atestiguada desde el 30 a. C. hasta el 300 d. C. Entre sus nombres registrados figura Roman bridge, Córdoba. Describe un puente romano del siglo I sobre el río Guadalquivir. {cite:pleiades 729234307}
+## En el boletín de las Pléyades
+Pleiades, la gaceta abierta de lugares antiguos, enumera este lugar bajo el título «Puente romano de Córdoba» (Pléyades nº 729234307), clasificado como puente, con actividad atestiguada desde el 30 a.C. hasta el 300 d.C. Sus nombres registrados incluyen puente romano de Córdoba. Describe un puente romano del siglo I sobre el río Guadalquivir. {cite:pleiades 729234307}

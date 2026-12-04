@@ -2,11 +2,11 @@
 id: place/rize
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/rize.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/rize.md}
 ---
 ## Visión general
-Rize es una ciudad de la costa turca del mar Negro y sede de la provincia de Rize, registrada por el Instituto Arqueológico Alemán como lugar poblado. {cite:idai-gazetteer 2238326}
+Rizi es una ciudad situada en la costa del Mar Negro en Turquía y sede de la provincia de Rizi. Ha sido registrada como lugar habitado por el Instituto Arqueológico Alemán. {cite:idai-gazetteer 2238326}
 
 ## En el iDAI.gazetteer
-El iDAI.gazetteer del Instituto Arqueológico Alemán enumera este lugar con el n.º 2238326 y el nombre preferido «Rize», clasificado como lugar poblado; su superior en la jerarquía es la unidad administrativa provincia de Rize. Entre los nombres que registra figuran «Rizeh», «Rhizus», «Ριζούντα» (griego) y «ريزه» (árabe). Vincula el lugar con GeoNames n.º 740483 y con Pleiades n.º 857297. {cite:idai-gazetteer 2238326}
+iDAI.gazetteer del Instituto Alemán de Arqueología lista este lugar bajo el número 2238326 con el nombre preferido 'Rysi' y está clasificado como un lugar poblado; su lugar matriz en la jerarquía es la unidad administrativa del condado de Rize. Entre los nombres registrados por 'Rize' se encuentran 'Ryzès', 'Ριζούντα' (en griego) y 'Rize (en árabe'). El lugar está asociado con los nombres de Geonymus número 740483 y Pléyades número 857297. {cite:idai-gazetteer 2238326}

@@ -2,12 +2,21 @@
 id: place/qasr-al-musayyirin
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/qasr-al-musayyirin.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/qasr-al-musayyirin.md}
 ---
-## Visión general
-El Palacio de al-Musayyirin es un palacio de Basra que perteneció a Abd al-Rahman ibn Ziyad. Es un palacio dentro de un palacio. Junto a él está el palacio de [[person/ubayd-allah-ibn-ziyad|Ubayd Allah ibn Ziyad]], y a su lado un jawsaq (pabellón). {cite:futuh-buldan-maarif-1407}
 
-La fuente menciona que [[person/al-hajjaj-ibn-yusuf|al-Hajjaj]] envió allí a los familiares a cargo de quienes se habían rebelado con Abd al-Rahman ibn Muhammad ibn al-Ash'ath, y los encarceló allí. {cite:futuh-buldan-maarif-1407}
+## Resumen
+Qasr al-Musayyirin es un palacio en Basora que perteneció a 'Abd al-Rahman ibn Ziyad; al-Hajjaj envió a él a las familias de aquellos que habían salido con 'Abd al-Rahman ibn Muhammad ibn al-Kindi y los retuvo en él — un palacio dentro de otro palacio — y después de él viene el palacio de 'Ubayd Allah ibn Ziyad con un jawsaq a su lado.
 
-Hace falta una fuente adicional.
+## Ubicación y contexto
+Al-Musayyirin aparece en Futuh al-Buldan de al-Baladhuri dentro de las señales de las fortalezas y residencias de Basora en tiempos de los gobernadores de 'Ubayd Allah ibn Ziyad, en un relato de sus nombres, sus dueños y el destino de quienes habitaron en ellos.
+
+## En los textos
+Menciona su destino: "y Qasr al-Musayyirin pertenecía a 'Abd al-Rahman ibn" {cite:futuh-buldan-maarif-1407 p. 495}.
+En él, al-Hajjaj detuvo a las familias de los seguidores de Ibn al-Ash'ath, tras lo cual aparece el palacio de 'Ubayd Allah ibn Ziyad con un jawsaq junto {cite:futuh-buldan-maarif-1407 p. 495}.
+
+## Notas curatoriales
+- Fuente: Futuh al-Buldan, Mu'assasat al-Ma'arif 1407 H/1987 d. C. edición, texto OCR del escaneo; los números de página son páginas impresas.
+- El registro del museo sitúa el sitio aproximadamente en Basora (ubicación aproximada del centro de la región; sitio exacto no localizado); el texto confirma Basora dentro de sus avisos — la ubicación aproximada del registro no está fijada con precisión por el texto.
