@@ -1,12 +1,32 @@
 ---
 id: concept/najasa
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/najasa.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04d", source: "source/fiqh-mawsua-kuwaitiyya-noor-v3, pp. 15495-15523" }
 ---
 ## موجز
-النجسة في المعجم هي ما يجعل الشيء ملوثا بالقذارة. يعرفه الشافعيون بأنه شيء مقزز يمنع الصلاة من أن تكون صحيحة حيث لا يوجد استثناء؛ المالكي صفة في الحكم تجعل الصلاة غير شرعية. الطهارة هي نقيضها، والإستنجة هي وسيلة إزالتها من النصين. النجسة إما حقيقية ⁦(عينة مرئية وقابلة للإزالة)⁩ أو شرعية ⁦(حكمية، تزيلت بالتطهير)⁩. الإنسان الحي نقي في نظر الفقهاء. بالنسبة للإنسان الميت، يرى معظم الحنفيين أن الموت يجعل الجسد نجسا بالدم الجاري، بينما يرى المالكيون والشافعيون والحنبليون أنه طاهر. الخنزير نجس بالنسبة للحنفيين والشافعيين والحنبليين؛ والكلب كذلك بالنسبة للشافعيين؛ والمالكي يعتبرون الخنزير الحي طاهرا. الجيف نجس إلا السمك والجراد باتفاق كثيرين، والمالكي يعتبرون الجيف البحري نقيا. تعالج العديد من السوائل والأجزاء ⁦(البول، الروث، الدم، الصديد، القيء، السائل المنوي، اللعاب، البلغم، الحليب، المنفحة، البيض، الصوف، الشعر، العظم، القرن، الجلد)⁩ بفروق تفصيلية. يصنف النجاس على أنه ثقيل، خفيف أو متوسط، ويغفر العديد من الأشياء عمليا. التطهير واجب للجسد والملابس ومكان الصلاة؛ الطفل الذي لم يأكل يرش على بوله، وغسل بول الفتاة. الشافعيون لا يسمحون ببيع أشياء النجيس؛ يسمح الحنفييون ببعض الاستخدامات، والمالكي يسمحون باستخدامات كثيرة عدا الطعام للبشر، والحنبلاء يمنعون الكثير منها. يجب منع النجسة من المساجد، نسخ القرآن، الطرق ومصادر المياه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15495} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15496} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15497} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15500} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15503} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15507} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15511} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15515} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15520} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15523} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15527} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15531} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15535} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15538}
+يذكر المدخل أن النجاسة في اللغة القذارة، وأن الشيء إذا تنجس صار نجساً وتلطخ بالقذر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15495}
+وينسب إلى الشافعية تعريفها بأنها مستقذر يمنع صحة الصلاة حيث لا مرخص. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15495}
+وينسب إلى المالكية أنها صفة حكمية توجب لموصوفها منع استباحة الصلاة به أو فيه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15495}
+ويقرر أن الطهارة مدخل العبادات التي لا تجوز إلا بها، كالصلاة والطواف ومس المصحف. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
 
-## في موسوعة المحتوى الإسلامي
-تعرّف البطاقة النجاسة بأنها قذر مخصوص يمنع جنسه الصلاة كالبول والغائط والدم، وتكون في البدن والبقعة والثوب، وتذكر أن الأصل في الأشياء الإباحة والطهارة، وأن النخامة وعرق الإنسان طاهرة وإن كانت قذرة، وتقسم النجاسة إلى ثلاث درجات. {cite:islamenc 114/20763}
+## الاستنجاء وما يعد نجساً
+ويحدد الاستنجاء بإزالة ما يخرج من السبيلين بالغسل أو المسح بالحجارة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+ويقصره على إزالة النجاسة عن السبيلين، لا عن سائر البدن والثوب. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+ويقسم الحنفية الأعيان النجسة إلى مغلظة ومخففة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+ويعدون مغلظاً كل ما يخرج من بدن الإنسان مما يوجب خروجه الوضوء أو الغسل. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+ويعدون من المخفف بول ما يؤكل لحمه والفرس وخراء طير لا يؤكل. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+ويقررون أن أجزاء الميتة الصلبة التي لا دم فيها، كالقرن والعظم والسن والحافر والشعر والصوف والعصب، ليست بنجس لأنها ليست بميتة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+
+## الحيوان والآدمي
+ويرى المالكية أن الجمادات كلها طاهرة إلا المسكر، وأن الحيوانات كلها طاهرة، وأن الميتات كلها نجسة، وأن دود الطعام طاهر، وأن ما ليس له نفس سائلة لا ينجس بالموت. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15497}
+ويرى الشافعية أن كل حي طاهر إلا الكلب والخنزير وفرع كل منهما. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15497}
+ويقرر الفقهاء طهارة الآدمي الحي، مسلماً كان أو كافراً. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15500}
+ويرى عامة مشايخ الحنفية أن الآدمي يتنجس بالموت لما فيه من الدم المسفوح. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15500}
+ويرى المالكية في المعتمد أن ميتة الآدمي طاهرة ولو كان كافراً. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15500}
+
+## تطهير النجاسة
+ويقسم الفقهاء النجاسة إلى عينية وحكمية، ويقول الحنفية إن العينية تعني الخبث والحكمية تعني الحدث. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15497}
+ويقرر المالكية أن [[concept/khubth-impurity|الخبث]] والحدث لا يرفعان إلا بالماء المطلق. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15498}
+ولا خلاف بين الفقهاء في وجوب تطهير النجاسات من بدن المصلي وثوبه والمكان الذي يصلي عليه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15523}
