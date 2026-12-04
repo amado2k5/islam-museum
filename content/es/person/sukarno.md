@@ -2,8 +2,8 @@
 id: person/sukarno
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sukarno.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sukarno.md}
 ---
 ## Resumen
 Sukarno (6 de junio de 1901 – 21 de junio de 1970) fue un estadista y revolucionario indonesio que ejerció como primer presidente de Indonesia desde 1945 hasta 1967. Nacido como Kusno Sosrodihardjo en Surabaya, lideró el movimiento nacionalista contra el dominio colonial holandés, proclamó la independencia de Indonesia junto con Mohammad Hatta el 17 de agosto de 1945 y es recordado como el "Padre de la Proclamación". Destituido del poder tras los disturbios de 1965–1967, vivió bajo arresto domiciliario hasta su muerte en Yakarta. {cite:wikipedia-sukarno-en}

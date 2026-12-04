@@ -2,11 +2,11 @@
 id: person/sayf-al-din-ibn-qudama
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/sayf-al-din-ibn-qudama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sayf-al-din-ibn-qudama.md}
 ---
 ## Visión general
-Sayf al-Din Ibn Qudama, el hafiz hanbalí, hijo del jeque al-Islam Muwaffaq al-Din Ibn Qudama, nació en al-Jabal, escuchó mucho de su abuelo y de Abu'l-Yumn al-Kindi, viajó y escuchó en Bagdad, escribió mucho de su puño y letra y compuso. {cite:shadharat-dhahab p. 225}
+Saif al-Din ibn Qudma, Hafiz al-Hanbali — hijo del jeque al-Islam Muwaffaq al-Din ibn Qudma; nacido en las montañas, escuchó mucho de su abuelo y de Abu al-Yaman al-Kindi. Viajó y escuchó de él en Bagdad. Escribió mucho con su propia letra y escribió obras por su cuenta. {cite:shadharat-dhahab p. 225}
 
-## Elogios de Al-Dhahabi
-Al-Dhahabi dijo que era "digno de confianza, un hafiz, inteligente, atento, de buena mano, que trabajaba con el athar, que dominaba la rectitud y decía la verdad; si hubiera vivido mucho tiempo, habría liderado a sus contemporáneos en conocimiento y obras"; compuso un extenso volumen refutando el permiso de sama' otorgado por el hafiz Muhammad b. Tahir al-Maqdisi. {cite:shadharat-dhahab p. 225}
+## Alabanza a Al-Dhahabi
+Al-Dhahabi dijo que era "digno de confianza, un memorizador astuto, atento, con mano hábil, que trabajaba con influencia, que dominaba la verdad y decía la verdad — y que, si su vida hubiera sido larga, habría guiado a sus contemporáneos en conocimiento y hazañas"; escribió un gran volumen en el que refutó al memorizador Muhammad ibn Tahir al-Maqdisi, con el permiso del Todopoderoso. {cite:shadharat-dhahab p. 225}

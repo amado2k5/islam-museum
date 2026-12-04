@@ -2,8 +2,8 @@
 id: person/sufi-abu-taleb
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sufi-abu-taleb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sufi-abu-taleb.md}
 ---
 ## Resumen
 Sufi Abu Taleb (27 de enero de 1925 – 21 de febrero de 2008) fue un jurista y político egipcio, nacido en Tamiya, en la gobernación de Faiyum. Se graduó en la Facultad de Derecho de la Universidad de El Cairo en 1946 y obtuvo su doctorado en la Universidad de París en 1957 con una tesis que le valió el premio universitario; impartió clases de historia del derecho y de derecho romano en la Universidad de El Cairo y fue su rector de 1975 a 1978. {cite:wikipedia-sufi-abu-taleb-en} {cite:wikipedia-sufi-abu-taleb-ar}

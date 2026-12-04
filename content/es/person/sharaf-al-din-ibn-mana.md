@@ -2,11 +2,11 @@
 id: person/sharaf-al-din-ibn-mana
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/sharaf-al-din-ibn-mana.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sharaf-al-din-ibn-mana.md}
 ---
 ## Resumen
-Abu'l-Fadl Ahmad ibn el gran jeque Kamal al-Din Abu'l-Fath Musa ibn Shaykh Radi al-Din Abu'l-Fadl Yunus ibn Man'a — originario de Irbil — jurista shafi'í. Escribió un excelente comentario sobre el *Tanbih* en fiqh y abrevió el *Ihya' 'ulum al-din* dos veces, en un epítome extenso y otro breve. Ocupó el puesto de profesor en la madrasa de al-Malik al-Mu'azzam en Irbil desde principios de Shawwal de 610, luego se trasladó a Mosul en 617 y se le confió la madrasa Qahiriyya. {cite:wafayat-ayan}
+Abu al-Fadl Ahmad ibn al-Sheikh al-Azim Kamal al-Din Abu al-Fath Musa ibn al-Sheikh al-Radi al-Din Abu al-Fadl Yunus ibn Mina — originario de Irbil — fue un jurista shafí. Escribió un magnífico comentario sobre *Al-Tanbih* en jurisprudencia y resumió *Ihya 'Alam al-Din* dos veces, con ejemplos tanto mayores como menores en cada una. Ocupó un puesto de profesor en la escuela del rey al-Mu'azzam en Erbil desde principios de Shawwal en 610, luego se trasladó a Mosul en 617 y fue asignado a una escuela de El Cairo. {cite:wafayat-ayan}
 
-## Sobre él
-Ibn Khallikan dijo: De niño asistía a sus clases, y jamás vi a nadie impartir lecciones como él; era uno de los tesoros de la existencia. {cite:wafayat-ayan}
+## Con él
+Ibn Khallikan dijo: Solía asistir a sus clases cuando era niño, y nunca vi a nadie dando clases como él — era una decoración de la existencia. {cite:wafayat-ayan}

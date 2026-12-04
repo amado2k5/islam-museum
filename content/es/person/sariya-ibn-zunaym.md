@@ -2,8 +2,8 @@
 id: person/sariya-ibn-zunaym
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sariya-ibn-zunaym.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sariya-ibn-zunaym.md}
 ---
 ## Visión general
 Sariya ibn Zunaym fue comandante de los musulmanes en el califato de Umar ibn al-Khattab. En el año 23 H partió hacia Fasa y Darabjird, donde una gran fuerza de persas y kurdos se reunió contra él. {cite:al-bidaya-wal-nihaya p. 131}

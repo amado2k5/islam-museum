@@ -2,12 +2,12 @@
 id: person/shah-malik-oghuz-khwarazmshah
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/shah-malik-oghuz-khwarazmshah.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/shah-malik-oghuz-khwarazmshah.md}
 ---
 ## Resumen
-Abu al-Fawaris Shah Malik fue un gobernante ogio, hijo de Ali al-Jandi, señor de Jand, que poseyó Khwarazm brevemente después de los Altuntashidas. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 11} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 82} Shohruxmirzo Ismoilov dice que su nombre es relativamente nuevo en la historia de Khwarazm, y que sus dirhams tocados como Khwarazmshah entre 1041 y 1043 muestran que una casa de origen túrquico Oghuz ostentaba el título, formando cinco casas en total. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 224}
+Abu al-Fawaris Shah Malik fue un gobernante oghuz, hijo de Ali al-Jandi, señor de Jand, que poseyó Khwarazm brevemente después de los Altuntashidas. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 11} {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 82} Shohruxmirzo Ismoilov dice que su nombre es relativamente nuevo en la historia de Jorazm, y que sus dirhams golpeados como Khwarazmshah en 1041–1043 muestran que una casa de origen túrquico oghuz ostentaba el título, formando cinco casas en total. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 224}
 
 ## Sus monedas
 - Tipo 1a: un billón dirham con la profesión de la unidad de Dios y el nombre del califa al-Qa'im bi-amr Allah en el anverso, una espada arriba y en el reverso "Shah; Muhammad es el Mensajero de Dios; Husam al-Dawla wa Nizam al-Milla, Khwarazmshah, Malik". Ambos ejemplares conocidos son fragmentos. {cite:ismoilov-xorazmshohlar-tangalari-2025 p. 80}

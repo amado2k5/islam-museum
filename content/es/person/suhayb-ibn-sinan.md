@@ -2,10 +2,10 @@
 id: person/suhayb-ibn-sinan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/suhayb-ibn-sinan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/suhayb-ibn-sinan.md}
 ---
-Suhayb ibn Sinan, conocido como Suhayb al-Rumi, fue uno de los primeros musulmanes perseguidos en La Meca; se cuenta que cuando [[event/islam-of-umar|Umar aceptó el islam]], los musulmanes salieron abiertamente, se sentaron en círculos alrededor de la Cámara, la rodearon y retribuyeron parte de la dureza que habían sufrido. {cite:mubarakpuri-raheeq}
+Suhayb ibn Sinan, conocido como Suhayb al-Rumi, fue uno de los primeros musulmanes perseguidos en La Meca; se relata que cuando [[event/islam-of-umar|Umar aceptó el Islam]] los musulmanes salieron abiertamente, se sentaron en círculos alrededor de la Cámara, la rodearon y retribuyeron parte de la dureza que habían sufrido. {cite:mubarakpuri-raheeq}
 
 ## En al-Isaba
 Ibn Hajar le da su propia entrada en al-Isaba, nº 4175: "Suhayb ibn Sinan ibn Malik — también se dice Khalid ibn Abd Amr ibn Uqayl, y se dice Tufayl ibn Amir ibn Jandala ibn Sa'd ibn Khuzayma ibn Ka'b ibn Sa'd ibn Aslam ibn Aws ibn Zayd Manat ibn al-Namir ibn Qasit, al-Namiri, Abu Yahya — y su madre era de Banu Malik ibn Amr ibn Tamim; se le llamaba al-Rumi ('el bizantino') porque los bizantinos lo habían tomado cautivo cuando era un niño pequeño». {cite:ibn-hajar-isaba p.705}
@@ -23,11 +23,11 @@ Cuando Umar murió, ordenó a Suhayb que rezara por él y guiara al pueblo en or
 
 ## Del ciclo de conferencias del jeque Omar Abdelkafy Al Dinu Al Qayem
 
-El jeque Omar Abdelkafy nombra a Suhayb al-Rumi entre las figuras no árabes que promovieron el Islam {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:08:30}.
+El jeque Omar Abdelkafy nombra a Suhayb al-Rumi entre las figuras no árabes que promovieron el islam {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep09 00:08:30}.
 
-Relata que Suhayb dejó su riqueza en La Meca cuando quiso migrar, y que los mequíes le dijeron en efecto que tomara la riqueza y los dejara ir; Suhayb partió entonces hacia Medina {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:50:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:51:00}. Dice que Suhayb recorrió unos quinientos kilómetros descalzo en el viaje y llegó al Profeta tras tres días de hambre (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:51:00}.
+Relata que Suhayb dejó su riqueza en La Meca cuando quiso migrar, y que los mequíes le dijeron en efecto que se quedara con la riqueza y la dejara ir; Suhayb partió entonces hacia Medina {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:50:30} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:51:00}. Dice que Suhayb recorrió unos quinientos kilómetros descalzo en el viaje y llegó al Profeta tras tres días de hambre (needs_source) {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:51:00}.
 
 Relata que el Profeta le dijo a Suhayb, mientras comía: «Has obtenido beneficio en la venta, Abu Yahya» {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep12 00:51:30}, y presenta esto como recompensa por renunciar a la riqueza mundana.
 
 ## En Fada'il al-Sahaba de Ahmad ibn Hanbal
-El capítulo sobre Suhayb en [[person/ahmad-ibn-hanbal|Fada'il]] al-Sahaba de [[work/fadail-al-sahaba-ahmad|Ahmad ibn Hanbal]] contiene un único informe de Abu Uthman al-Nahdi: cuando Suhayb quiso emigrar, los incrédulos de Quraysh le dijeron que había venido a ellos como un vagabundo pobre y había ganado dinero entre ellos, para que no se fuera con él y su dinero; preguntó si, si les daba su dinero, le dejarían ir; respondieron que sí, así que él les entregó su dinero; la noticia llegó al Profeta, que dijo: «Suhayb se ha beneficiado, Suhayb se ha beneficiado» {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1043-1044}. El editor califica el informe como *mursal* (sin el enlace Compañero) con transmisores fiables {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1043}.
+El capítulo sobre Suhayb en [[person/ahmad-ibn-hanbal|Ahmad ibn Hanbal]]'s [[work/fadail-al-sahaba-ahmad|Fada'il al-Sahaba]] tiene un único informe de Abu Uthman al-Nahdi: cuando Suhayb quiso emigrar, los incrédulos de Quraysh le dijeron que había venido a ellos como un pobre vagabundo y había hecho dinero entre ellos, para que no se marchara con él y su dinero; preguntó si, si les daba su dinero, le dejarían ir; dijeron que sí, así que él les entregó su dinero; la noticia llegó al Profeta, que dijo: "Suhayb se ha beneficiado, Suhayb se ha beneficiado" {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1043-1044}. El editor califica el informe como *mursal* (sin el enlace Companion) con transmisores fiables {cite:fadail-sahaba-ahmad-wasi-allah-1999 p.1043}.
