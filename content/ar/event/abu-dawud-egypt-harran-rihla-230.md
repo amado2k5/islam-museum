@@ -1,10 +1,21 @@
 ---
 id: event/abu-dawud-egypt-harran-rihla-230
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/abu-dawud-egypt-harran-rihla-230.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/tarikh-islam-dhahabi, ص359 وص362" }
 ---
+## موجز
+أبو داود السجستاني ولد سنة 0202هـ/817م، واستقر آخر أمره بالبصرة، ومات في شوال 0275هـ. {cite:encyclopaedia-of-islam-2 vol. 1 p. 133} ويعدّ الذهبي في شيوخه من لقيهم في الجزيرة وحلب وحران وحمص ومصر. {cite:tarikh-islam-dhahabi p. 359}
+
+## الجزيرة وحلب وحران وحمص
+سمع من أبي جعفر النفيلي وطائفة بالجزيرة، ومن أبي توبة الربيع بن نافع بحلب. {cite:tarikh-islam-dhahabi p. 359} وسمع من أحمد بن أبي شعيب بحران، ومن حيوة ويزيد بن عبد ربه بحمص. {cite:tarikh-islam-dhahabi p. 359} وسمع من خلق كثير بالحجاز ومصر والشام والثغر وخراسان. {cite:tarikh-islam-dhahabi p. 359} والترجمة تسمي هذه البلدان والشيوخ ولا تذكر سنة للرحلة ولا ترتيبها. {cite:tarikh-islam-dhahabi p. 359}
+
+## مصر في «السنن»
+قال أبو داود في «سننه» إنه شبر قثاءة بمصر ثلاثة عشر شبراً. {cite:tarikh-islam-dhahabi p. 362} وذكر أنه رأى أترجة على بعير قطعت قطعتين وعملت مثل عدلين. {cite:tarikh-islam-dhahabi p. 362} ويقدم الذهبي هذين الخبرين بقوله: وقال أبو داود في «سننه». {cite:tarikh-islam-dhahabi p. 362} فمشاهدته بمصر مثبتة في كتابه لا في ترجمته. {cite:tarikh-islam-dhahabi p. 362}
+
+## النص السابق
+
 ## نظرة عامة
 سمع أبو داود العديد من المعلمين في الحجاز ومصر والشام والحدود، وأبو جعفر النفيلي ودائرة في الجزيرة، وأبو طوبة الربيع بن نافي في حلب، وأحمد بن أبي شعیب في حران، وحيوى ويزيد بن عبد الربي في حمص {cite:tarikh-islam-dhahabi p. 359}.
 

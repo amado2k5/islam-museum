@@ -1,10 +1,21 @@
 ---
 id: event/abu-dawud-sunan-ahmad-240
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/abu-dawud-sunan-ahmad-240.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/tarikh-islam-dhahabi, ص359-360; source/encyclopaedia-of-islam-2, ج1 ص133" }
 ---
+## موجز
+أبو داود السجستاني ولد سنة 0202هـ/817م ومات في شوال 0275هـ، و«السنن» أحد الكتب الستة المعتمدة عند أهل السنة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 133} ويقال إنه صنّف «السنن» فعرضه على الإمام أحمد فاستجاده واستحسنه. {cite:tarikh-islam-dhahabi p. 359}
+
+## عرض السنن على أحمد بن حنبل
+يورد الذهبي الخبر بصيغة «يقال»، فلا يقطعه. {cite:tarikh-islam-dhahabi p. 359} وتقول دائرة المعارف الإسلامية إنه يقال إنه عرض «السنن» على أحمد بن حنبل فأقره. {cite:encyclopaedia-of-islam-2 vol. 1 p. 133} وتذكر أن أبا داود تفقه بأحمد بن حنبل ولازمه مدة وكان من نجباء أصحابه. {cite:tarikh-islam-dhahabi p. 360} ولا يذكر الخبر سنة للعرض، ولا يسمي من حضر. {cite:tarikh-islam-dhahabi p. 359}
+
+## عدد أحاديث السنن وتعليق الذهبي
+سمع ابن داسة أبا داود يقول إنه انتخب مادة «السنن» من خمسمائة ألف حديث. {cite:tarikh-islam-dhahabi p. 360} وقال إنه جمع فيه أربعة آلاف وثمانمائة حديث. {cite:tarikh-islam-dhahabi p. 360} وقال إنه ذكر الصحيح وما يشبهه ويقاربه. {cite:tarikh-islam-dhahabi p. 360} وعلق الذهبي بأنه يبين الضعيف الظاهر ويسكت عن الضعيف المحتمل، وأن ما سكت عنه ليس حسناً عنده بالضرورة. {cite:tarikh-islam-dhahabi p. 360}
+
+## النص السابق
+
 ## نظرة عامة
 ويقال إن أبو داود ألف السنة وقدمها للإمام أحمد، الذي أعجب بها ووافق عليها {cite:tarikh-islam-dhahabi p. 359}; وبما أن أحمد توفي عام 241، فإن الرسم يقع قبل ذلك العام.
 

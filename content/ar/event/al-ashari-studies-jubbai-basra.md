@@ -2,9 +2,20 @@
 id: event/al-ashari-studies-jubbai-basra
 lang: ar
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/al-ashari-studies-jubbai-basra.md}
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/encyclopaedia-of-islam-2, vol. 1 p. 743" }
 ---
+## موجز
+أبو الحسن علي بن إسماعيل الأشعري، يقال إنه ولد سنة 0260هـ/0873-0874م بالبصرة، وهو تاسع في النسب من الصحابي أبي موسى الأشعري. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} وكان من أفضل تلاميذ الجبائي، شيخ المعتزلة بالبصرة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}
+
+## التلمذة على الجبائي
+كان الأشعري من أفضل أصحاب الجبائي، وكان قريباً من أن يخلفه لولا أنه فارق المعتزلة إلى أهل السنة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} وتضع دائرة المعارف تحوله في سنة 0300هـ/0912-0913م. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} وتقول إن خبر تحوله يُروى على وجوه كثيرة مختلفة التفاصيل. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}
+
+## خبر الرؤيا
+يقال إنه رأى محمداً في المنام ثلاث مرات في شهر رمضان، وأُمر فيها بلزوم السنة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} واعتبر الرؤيا حجة، ولما كان المحدثون ينكرون الجدل العقلي ترك الكلام أيضاً. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} لكنه أُمر في الرؤيا الثالثة بلزوم السنة مع عدم ترك الكلام. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} وترك بعد ذلك أصول المعتزلة إلى أصول مخالفيه كأحمد بن حنبل الذي أعلن اتباعه له. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743} ولا تؤرخ المادة التلمذة ولا المناظرات، ولا تذكر مناظرة الإخوة الثلاثة. {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}
+
+## النص السابق
+
 ## نظرة عامة
 تعلم أبو الحسن الأشعري الكلام من أبو علي الجبائي، شيخ المعتزلة وعالم الدين البارز في عصره في البصرة، وكان من أفضل تلاميذه، وكاد أن يخلفه {cite:wafayat-ayan} {cite:siyar-alam-nubala 15/85} {cite:encyclopaedia-of-islam-2 vol. 1 p. 743}. ومن هذه الفترة يأتي تقرير سؤاله إلى سيده عن ثلاثة إخوة، أحدهما تقى، والآخر كافر، وآخر توفي صغيرا؛ وعندما أجاب الجبائي في مقر المعتزلي، ضغط عليه الشعري بالأسئلة حتى تم إسكاته، وهو نقاش اعتبر من مقدمات انفصاله عن المعتزلة {cite:wafayat-ayan} {cite:siyar-alam-nubala 15/86}.
 

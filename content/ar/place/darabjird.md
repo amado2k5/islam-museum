@@ -1,12 +1,24 @@
 ---
 id: place/darabjird
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/place/darabjird.md}
+source_lang: ar
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-48)", model: "Devin", run: devin-place-48, source: "فتوح البلدان ومعجم البلدان" }
 ---
-## نظرة عامة
+
+## الخلاصة
+دارابجرد موضع في فارس من كورة إصطخر، فيه معدن الزئبق؛ ذكر البلاذري صلح عثمان بن أبي العاص فيها مع الهربذ. {cite:futuh-buldan-maarif-1407} {cite:mujam-al-buldan-sader-1995 2 p.419}
+
+## الموضع والسياق
+يذكر البلاذري أن عثمان بن أبي العاص أتى دارابجرد، وكانت شادروان علم الفرس ودينهم عليها الهربذ، فصالح أهلها على مثل ما صولحت عليه أرض فارس. ويصفها ياقوت قرية من كورة إصطخر بها معدن الزئبق، وينسب إليها علماء. {cite:futuh-buldan-maarif-1407} {cite:mujam-al-buldan-sader-1995}
+
+
+## النص السابق
+النص السابق للصفحة قبل هذا الإصدار، يُحفظ دون تغيير:
+
+### نظرة عامة
 داربجرد: مدينة في فارس. يذكر البلذوري أنها كانت الهيكل الناري العظيم لشعب فارس ودينهم، وأن الهرباد كان يسيطر عليه. عقد عثمان بن أبي العس السلام معها من أجل المال، وبشرط أن يكون شعبها مساويا لأولئك الذين تم غزو أراضيهم. {cite:futuh-buldan-maarif-1407}
 
-## في معجم البلدان لياقوت
+### في معجم البلدان لياقوت
 يكتب ياقوت اسم دارابجيرد ويسميها مقاطعة في فارس، وسمي العديد من العلماء باسمها؛ ويذكر كمثال الواعظ أبو علي الحسن بن محمد بن يوسف الدرابجيردي. {cite:mujam-al-buldan-sader-1995 2 p.419} وفي نفس المدخل يذكر مكانين آخرين يحملان نفس الاسم، قرية في منطقة استقلال بها منجم زئبق وربع في نيشابور، يميزها عن محافظة فارس. {cite:mujam-al-buldan-sader-1995 2 p.419}

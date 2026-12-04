@@ -1,10 +1,22 @@
 ---
 id: concept/absolute-poison-in-the-canon
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/absolute-poison-in-the-canon.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/canon-ibn-sina-print-v1, p. 133" }
 ---
+## موجز
+يعرض ابن سينا في الكتاب الأول من القانون لمراتب الأدوية، فيجعلها أربع مراتب {cite:canon-ibn-sina-print-v1 p. 133}. والسم عنده هو المهلك بجملة جوهره، لا بالكيفية وحدها، والسم المطلق هو ما لا يتغيّر عن البدن البتة ويغيّره {cite:canon-ibn-sina-print-v1 p. 133}. وقد ميّز قبل ذلك بين ما يتغيّر عن البدن ولا يغيّره، وبين ما يتغيّر عن البدن ويغيّره، وبين ما لا يتغيّر عن البدن ويغيّره {cite:canon-ibn-sina-print-v1 p. 133}.
+
+## مراتب الأدوية
+فالمرتبة الأولى أن يكون فعل المتناول في البدن بكيفيته فعلاً غير محسوس، لا يفطن له إلا إذا تكرّر أو كثر {cite:canon-ibn-sina-print-v1 p. 133}. والمرتبة الثانية أن يكون الفعل أقوى من ذلك، ولا يبلغ أن يضرّ بالأفعال ضرراً بيّناً {cite:canon-ibn-sina-print-v1 p. 133}. والمرتبة الثالثة أن يوجب فعلها ضرراً بيّناً، ولا يبلغ أن يهلك ويفسد {cite:canon-ibn-sina-print-v1 p. 133}. والمرتبة الرابعة أن يبلغ أن يهلك ويفسد، وهذه خاصية الأدوية السميّة {cite:canon-ibn-sina-print-v1 p. 133}.
+
+## السم المطلق
+وأما الذي لا يتغيّر عن البدن البتة ويغيّره فهو السم المطلق {cite:canon-ibn-sina-print-v1 p. 133}. وليس معنى أنه لا يتغيّر عن البدن أنه لا يسخن فيه بفعل الحار الغريزي، فإن أكثر السموم لا تؤثر ما لم تسخن في البدن بفعله {cite:canon-ibn-sina-print-v1 p. 133}. بل معناه أنه لا يتغيّر في صورته الطبيعية، بل لا يزال يفعل وهو ثابت القوة والصورة حتى يفسد البدن {cite:canon-ibn-sina-print-v1 p. 133}. وقد تكون طبيعة هذا حارة فتعين طبيعته خاصيته في تحليل الروح كسم الأفعى والبيش {cite:canon-ibn-sina-print-v1 p. 133}. وقد تكون باردة فتعين طبيعته خاصيته في إخماد الروح وإيهانه كسم العقرب والشوكران وجميع ما يبرد {cite:canon-ibn-sina-print-v1 p. 133}.
+
+## الفعل بالملاقاة
+وقد يفعل السم بملاقاته للبدن من غير استحالة، كسم الأفاعي {cite:canon-ibn-sina-print-v1 p. 133}. وقد يفعل بأدنى استحالة في كيفيته كالبيش {cite:canon-ibn-sina-print-v1 p. 133}. وكل ما يرد على البدن فبينه وبينه فعل وانفعال، إما أن يتغيّر عن البدن ولا يغيّره، أو يتغيّر ويغيّره، أو لا يتغيّر ويغيّره {cite:canon-ibn-sina-print-v1 p. 133}.
+## النص السابق
 ## موجز
 السم المطلق، بالنسبة لابن سينا، هو ما لا يتغير في شكله الطبيعي من قبل الجسد بل يستمر في العمل بقوته وشكله دون تغيير حتى يفسد الجسد. لا يعني أنه لا يسخن في الجسم بالحرارة الفطرية، لأن معظم السموم لا تؤثر إلا بعد دفء الجسم {cite:canon-ibn-sina-print-v1 p.133}.
 

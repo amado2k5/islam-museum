@@ -1,13 +1,24 @@
 ---
 id: place/burujird
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-01, source: content/en/place/burujird.md}
+source_lang: ar
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-48)", model: "Devin", run: devin-place-48, source: "نزهة المشتاق ومعجم البلدان" }
 ---
-## نظرة عامة
+
+## الخلاصة
+بروجرد مدينة في الجبل بين همذان والكرج، اشتهرت بفواكهها وزعفرانها؛ وصفها ياقوت مدينة خصبة تحمل فواكهها إلى الكرج وغيرها. {cite:mujam-al-buldan-sader-1995 1 p.404} {cite:nuzhat-al-mushtaq-2002 p.675}
+
+## الموضع والسياق
+يذكر الإدريسي أن بروجرد أكبر من رامن وأحسن حالاً في جميع الوجوه، وأن فواكهها تحمل إلى الكرج وهمذان والري، وأن من بروجرد إلى الكرج ثلاثون ميلاً. {cite:nuzhat-al-mushtaq-2002} {cite:mujam-al-buldan-sader-1995}
+
+## النص السابق
+النص السابق للصفحة قبل هذا الإصدار، يُحفظ دون تغيير:
+
+### نظرة عامة
 بروجيرد: مدينة أكبر من رامان وفي حالة أفضل، حسب الإدريسي. هي مبنية بكثافة، وتنقل منها البضائع إلى كرج وأماكن أخرى. تقع على بعد حوالي أربعة وعشرين ميلا من رامان. {cite:nuzhat-al-mushtaq-2002 p.675}
 
-## في معجم البلدان
+### في معجم البلدان
 
 يصف ياقوت بروجيرد بأنها مدينة بين هماذان وكراج، ثمانية عشر فرساخ من هماذان وعشرة من كرج. كانت تعتبر قرية حتى أقام حمولا، وزير بيت أبو دولف، منبرا هناك وجعلها مقر إقامته عندما نمت قوته في الجبال. إنها مدينة خصبة غنية بالمحصول، وكانت ثمارها تنقل إلى كرج وأماكن أخرى؛ وينمو هناك الزعفران. يسجل أبيات لشعراء سخروا من أهلها بسبب حقلهم، وهو ما لا يقتبس هنا. {cite:mujam-al-buldan-sader-1995 1 p.404}

@@ -1,11 +1,22 @@
 ---
 id: concept/aghlajun
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/aghlajun.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/canon-ibn-sina-print-v1, p. 356" }
 ---
+## موجز
+أغلاجون مادة من مفردات الكتاب الثاني من القانون، وردت في حرف الألف من الجملة الثانية {cite:canon-ibn-sina-print-v1 p. 356}. ووصفها الكتاب بأنها خشب يؤتى به من بلاد الهند وبلاد الغرب {cite:canon-ibn-sina-print-v1 p. 356}. وفي حاشية المحقق أنها العود من الخشب {cite:canon-ibn-sina-print-v1 p. 356}.
 
+## الماهية
+وقال في ماهيتها إن فيها صلابة، وإنها منقّطة طيبة الرائحة، ولها قشر كأنه الجلد موشّى بألوان مختلفة {cite:canon-ibn-sina-print-v1 p. 356}.
+
+## الزينة والبخور
+وذكر في الزينة أنها إذا مضغت أو تمضمض بطبيخها طيّبت النكهة {cite:canon-ibn-sina-print-v1 p. 356}. وقد تهيأ هيئة ذرور يدثر على البدن كله ليطيب رائحته {cite:canon-ibn-sina-print-v1 p. 356}. وقد تستعمل في الدخن بدل الكندر {cite:canon-ibn-sina-print-v1 p. 356}.
+
+## أعضاء الغذاء والنفض
+وقال في أعضاء الغذاء إنه إذا شرب من الأصل وزن مثقال منع من لزوجة المعدة، ونفع من وجع الكبد {cite:canon-ibn-sina-print-v1 p. 356}. وقال في أعضاء النفض إن شربه ينفع من قرحة الأمعاء والمغص، وهذا ما يشهد به ديسقوريدوس {cite:canon-ibn-sina-print-v1 p. 356}.
+## النص السابق
 ## الماهية والاختيار
 خشب جلب من الهند ومن الأراضي الغربية. صلب، مرقط وذو رائحة لطيفة، له لحاء يشبه الجلد مميز بألوان متنوعة {cite:canon-ibn-sina-print-v1 p.356}.
 

@@ -1,10 +1,22 @@
 ---
 id: concept/afyus
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/concept/afyus.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04k", source: "source/canon-ibn-sina-print-v1, p. 379" }
 ---
+## موجز
+أفيوس الحدقي مادة من مفردات الكتاب الثاني من القانون، وردت في حرف الألف من الجملة الثانية {cite:canon-ibn-sina-print-v1 p. 379}. ووصفه الكتاب بأنه «شيء يشدّ الحدقة» {cite:canon-ibn-sina-print-v1 p. 379}. وفي حاشية المحقق أنه الشلجم {cite:canon-ibn-sina-print-v1 p. 379}.
+
+## الطبع
+ونقل عن جالينوس أنه بارد في الثانية، مجفف في الأولى {cite:canon-ibn-sina-print-v1 p. 379}. وذكر في الموضع نفسه أن ثمرته حارة قابضة في أول الأولى مجففة في الثانية {cite:canon-ibn-sina-print-v1 p. 379}.
+
+## الأفعال وأعضاء الغذاء
+وذكر في الأفعال والخواص أنه يحفظ عانة الصبيان فلا ينبت عليها الشعر مدة {cite:canon-ibn-sina-print-v1 p. 379}. وقال في أعضاء الغذاء إن ثمرته تنفع من اليرقان {cite:canon-ibn-sina-print-v1 p. 379}.
+
+## ما سكتت عنه
+وليس في المادة ذكر لأعضاء الرأس ولا للعين ولا للنفض، ولا لبدل ولا لمقدار {cite:canon-ibn-sina-print-v1 p. 379}.
+## النص السابق
 ## الماهية والاختيار
 حدقة الأفيوس، وهي مادة تضيق الحدقة {cite:canon-ibn-sina-print-v1 p.379}. تشير ملاحظة المحرر إلى أنها اللفت {cite:canon-ibn-sina-print-v1 p.379}. هذا ليس هو نفسه عصير الأفين، عصير الخشخاش، الذي له مدخله الخاص في هذا الكتاب.
 

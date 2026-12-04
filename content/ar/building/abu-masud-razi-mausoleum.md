@@ -1,0 +1,18 @@
+---
+id: building/abu-masud-razi-mausoleum
+lang: ar
+source_lang: en
+translators: []
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-27)", model: "Devin", run: devin-building-27, source: "Wikidata entity facts" }
+---
+
+## الخلاصة
+بطاقة مبدئية لضريح أبي مسعود الرازي في أصفهان، ضريح في إيران {cite:wikidata}.
+
+## الموضع والسياق
+يسجله ويكيداتا بإحداثيات 32.670389 و51.668583، ويصفه بأنه ضريح في أصفهان يصنف موقعًا من مواقع التراث الوطني الإيراني {cite:wikidata}.
+
+## ملاحظات للمحققين
+- مصدر السجل الوحيد المسجل هو تاريخ حسن إبراهيم حسن «تاريخ الإسلام»؛ لم يظهر نص مقروء عن هذا المعلم في هذه الجولة، والحقائق المسجلة لا تتجاوز سجل ويكيداتا.
+- لا تاريخ تأسيس ولا اسم باني في المصادر المسجلة.
