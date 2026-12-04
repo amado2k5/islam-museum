@@ -2,9 +2,9 @@
 id: concept/miqadir
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/miqadir.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/miqadir.md}
 ---
 ## Resumen
 Miqadir son medidas: los medios por los que se conoce una cosa como contados, medidos por volumen, peso o longitud. Sus cuatro tipos son volumen (kayl), peso (wazn), longitud (dhar') y número ('adad). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.14857}

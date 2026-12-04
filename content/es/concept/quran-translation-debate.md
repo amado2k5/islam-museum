@@ -2,8 +2,8 @@
 id: concept/quran-translation-debate
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/quran-translation-debate.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/quran-translation-debate.md}
 ---
 ## Visión general
 En su comentario sobre *El estado actual del mundo islámico*, Shakib Arslan presenta el debate entre los estudiosos sobre la traducción del Corán a lenguas distintas del árabe y sobre la realización de oración en ellas. Expone las opiniones tal como se transmiten y se inclina hacia su propia postura de que el texto árabe debe preservarse. {cite:stoddard-arslan-hadir-1923}

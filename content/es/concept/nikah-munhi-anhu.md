@@ -2,8 +2,8 @@
 id: concept/nikah-munhi-anhu
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/nikah-munhi-anhu.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/nikah-munhi-anhu.md}
 ---
 ## Resumen
 Un matrimonio prohibido es aquel que el legislador ha prohibido. La enciclopedia establece sus tipos, entre ellos el matrimonio de estandartes, el matrimonio de un grupo, el matrimonio de descendencia en busca de descendencia y el matrimonio de intercambio (shighar), con cada escuela dictaminando su propio criterio sobre cada tipo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16154}
