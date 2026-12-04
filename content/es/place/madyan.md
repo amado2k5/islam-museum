@@ -2,14 +2,14 @@
 id: place/madyan
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/madyan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/madyan.md}
 ---
 ## Visión general
-Madyan es una gran ciudad a orillas del Mar Rojo (el Mar de Qulzum). Al-Idrisi dice que es la ciudad de Shu'ayb. {cite:nuzhat-al-mushtaq-2002 p.350}
+Midian es una gran ciudad situada a orillas del Mar Rojo (el Mar de Qalzum). Al-Idrisi dice que es la ciudad de Shuayb. {cite:nuzhat-al-mushtaq-2002 p.350}
 
-## Lo que informa al-Idrisi
-Tiene una casa y agua de un manantial. El sustento de sus habitantes es precario. Se encuentra a cinco etapas de [[place/ayla|Ayla]]. {cite:nuzhat-al-mushtaq-2002 p.350}
+## Lo que dice Al-Idrisi
+Cuenta con una casa y agua de un manantial corriente. Sus habitantes viven en una zona estrecha. Está situada en cinco etapas de [[place/ayla|Ayla]]. {cite:nuzhat-al-mushtaq-2002 p.350}
 
-## En el Mu'jam al-buldan de Yaqut
-Yaqut cita a Abu Zayd diciendo que Madyan está en el mar de Qulzum, frente a Tabuk, a unos seis niveles, y es más grande que Tabuk. En ella se encuentra el pozo del que Musa abrevó los rebaños de Shu'ayb. Abu Zayd vio el pozo cubierto, con un edificio levantado sobre él, y la gente saca su agua de un manantial. Madyan se encuentra en el tercer clima. Madyan es también el nombre de la tribu, y la ciudad es la ciudad del pueblo de Shu'ayb, llamada así en honor a Madyan ibn Ibrahim. {cite:mujam-al-buldan-sader-1995 5 p.77}
+## En Mu'jam al-buldan de Yaqut
+Yaqub cita a Abu Zayd diciendo que Madián está situado en el Mar del Corazón, frente a Tabuk en unas seis etapas, y es más grande que Tabuk. Contiene el pozo desde el que Moisés solía beber los rebaños de Shu'ayb. Abu Zaid vio el pozo cubierto, con una estructura alta en la parte superior, y la gente sacaba su agua de un manantial corriente. Madian se encuentra en la tercera sección. Midian es también el nombre de la tribu, y la ciudad es la ciudad de Shu'ayb, llamada así en honor a Midian, hijo de Abraham. {cite:mujam-al-buldan-sader-1995 5 p.77}
