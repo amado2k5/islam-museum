@@ -2,18 +2,18 @@
 id: concept/zarnab
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/zarnab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/zarnab.md}
 ---
 
 ## Naturaleza y selección
-Naturaleza: tallos finos y redondos, entre el grosor de una aguja y de una pluma, negros a amarillentos, con poco sabor y poco olor; el poco olor que tiene es cítrico y fragante. Su poder es el del jawzabwa, pero un poco más fino, y se dice que representa a la canela. {cite:canon-ibn-sina-print-v1 p.462}
-Temperamento: calor y seco en segundo grado. {cite:canon-ibn-sina-print-v1 p.462}
+Naturaleza: Tallos finamente redondeados, de espesor entre aguja y pluma, negros a amarillos, con poco sabor y ligero aroma; el ligero aroma recuerda a las cítricas y es fragante. Su intensidad es similar a la de un josebo, pero ligeramente más suave, y se dice que representa canela. {cite:canon-ibn-sina-print-v1 p.462}
+Temperamento: Calor y seco en segundo grado. {cite:canon-ibn-sina-print-v1 p.462}
 
-## Acciones
-Acciones: tiene astringencia y disuelve los vientos. {cite:canon-ibn-sina-print-v1 p.462}
+## Verbos y propiedades
+Verbos: Tiene un agarre y disuelve el viento. {cite:canon-ibn-sina-print-v1 p.462}
 
 ## Usos del órgano
-Órganos craneales: apagados con agua y con aceite de rosa para el dolor de cabeza frío. {cite:canon-ibn-sina-print-v1 p.462}
-Órganos digestivos: ayuda al hígado y al estómago fríos, un beneficio muy claro. {cite:canon-ibn-sina-print-v1 p.462}
-Órganos excretores: une el abdomen, como se dice. {cite:canon-ibn-sina-print-v1 p.462}
+Órganos craneales: Se apaga con agua y aceite de rosa para tratar dolores de cabeza fríos. {cite:canon-ibn-sina-print-v1 p.462}
+Órganos digestivos: El frío ayuda al hígado y al estómago, lo cual es un beneficio muy evidente. {cite:canon-ibn-sina-print-v1 p.462}
+Excremento: El abdomen está conectado, como se ha dicho. {cite:canon-ibn-sina-print-v1 p.462}

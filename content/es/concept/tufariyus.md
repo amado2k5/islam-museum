@@ -2,15 +2,15 @@
 id: concept/tufariyus
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/tufariyus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/tufariyus.md}
 ---
 
 ## Naturaleza
-Dioscórides describe una hierba con muchos tallos en forma de varilla, con forma similar a la planta llamada kamadryus, con hojas delgadas como las de garbanzo. Crece mucho en Cilicia. Tomada fresca, se bebe con vinagre y agua; cuando está seca, se bebe su decocción. La nota del editor la llama la hierba del bazo. {cite:canon-ibn-sina-print-v1 p.508}
+Dioscórides describe una hierba con muchos tallos en forma de vara, con forma de planta llamada Camadarius, con hojas delgadas que recuerdan a las de garbanzo. Crece abundantemente en Cilicia. Se toma fresca y se bebe con vinagre y agua; cuando se seca, se hierve. La nota del editor la llama la hierba esplénica. {cite:canon-ibn-sina-print-v1 p.508}
 
-## Bazo
-Su decocción disuelve fuertemente las hinchazóns del bazo. Una cataplasma con higo y vinagre, aplicada a quienes sufren el bazo, les ayuda claramente. {cite:canon-ibn-sina-print-v1 p.508}
+## bazo
+Disuelve el bazo hirviendo vigorosamente. Les ayuda como sustancia con higos y vinagre, aplicados a quienes padecen bazo, para mayor claridad. {cite:canon-ibn-sina-print-v1 p.508}
 
-## Venenos
-Un cataplasma con vinagre solo ayuda a las picaduras de criaturas venenosas. {cite:canon-ibn-sina-print-v1 p.508}
+## toxinas
+Las compresas de vinagre por sí solas ayudan con las picaduras de organismos tóxicos. {cite:canon-ibn-sina-print-v1 p.508}

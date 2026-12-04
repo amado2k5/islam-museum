@@ -2,24 +2,24 @@
 id: concept/usfur
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/usfur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/usfur.md}
 ---
 
 ## Naturaleza
-Dioscórides dijo que es una planta con hojas largas, muescas, ásperas y espinosas, y un tallo sin espinas con cabezas redondas como grandes olivos, con una flor que se asemeja al azafrán y una flor blanca, parte de ella inclinándose hacia el rojo, y su flor a veces se utiliza en alimentación {cite:canon-ibn-sina-print-v1 p.611}
+Dioscórides dijo que es una planta con hojas largas, hendidas, ásperas y espinosas, y un tallo sin husos con cabezas redondeadas como grandes olivos. Su flor se asemeja al azafrán y sus flores son blancas, algunas tendiendo hacia el rojo. Su flor se utiliza a veces en la alimentación {cite:canon-ibn-sina-print-v1 p.611}
 
 ## Temperamento
-Caliente en el primer grado y seco en el segundo {cite:canon-ibn-sina-print-v1 p.611}
+Caliente en primer grado y seco en segundo grado {cite:canon-ibn-sina-print-v1 p.611}
 
-## Acciones y propiedades
-Presenta una astringencia moderada junto con maduración {cite:canon-ibn-sina-print-v1 p.611}
+## Verbos y propiedades
+Tiene un agarre moderado con la madurez {cite:canon-ibn-sina-print-v1 p.611}
 
-## Cosméticos
+## Ornamentos
 Limpia pecas y vitiligo {cite:canon-ibn-sina-print-v1 p.611}
 
 ## Heridas y úlceras
-Se pone con vinagre sobre la tiña {cite:canon-ibn-sina-print-v1 p.611}
+Aplica con vinagre sobre la piel de la tiña {cite:canon-ibn-sina-print-v1 p.611}
 
-## Órganos de la cabeza
-El cártamo silvestre, si se hace un linimento con miel, beneficia la candidiasis de niños {cite:canon-ibn-sina-print-v1 p.611}
+## Órganos de cabeza
+La flor de jacinto silvestre es beneficiosa si se elabora con miel para las cigüeñas en niños {cite:canon-ibn-sina-print-v1 p.611}

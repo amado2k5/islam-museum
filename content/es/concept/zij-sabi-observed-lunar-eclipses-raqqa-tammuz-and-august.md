@@ -2,8 +2,8 @@
 id: concept/zij-sabi-observed-lunar-eclipses-raqqa-tammuz-and-august
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/zij-sabi-observed-lunar-eclipses-raqqa-tammuz-and-august.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/zij-sabi-observed-lunar-eclipses-raqqa-tammuz-and-august.md}
 ---
 ## Resumen
 Al-Battani registra dos eclipses lunares cercanos. El primero, el 23 de Tammuz en Raqqa, cubrió más de la mitad y un tercio del diámetro lunar; el segundo, el 2 de agosto, cubrió menos de su diámetro completo, y su centro se indica horas después del mediodía. {cite:zij-sabi-nallino-byblion p.86}.

@@ -2,8 +2,8 @@
 id: concept/zij-sabi-half-day-arc-and-hours-of-a-star
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/zij-sabi-half-day-arc-and-hours-of-a-star.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/zij-sabi-half-day-arc-and-hours-of-a-star.md}
 ---
 ## Resumen
 Una vez conocida la diferencia, se suma a noventa grados si la distancia de la estrella al ecuador es norte y se toma desde noventa si es al sur; el resultado es la mitad del arco diurno de la estrella. Una sexta parte de esa mitad corresponde a los tiempos de sus horas sobre la Tierra. {cite:zij-sabi-nallino-byblion p.53}.
