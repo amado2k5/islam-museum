@@ -403,7 +403,7 @@ const ATTEMPTS = 5;
 
 // Workers deployed before the 503 fix still report a transient R2 storage error
 // as a 400. The pattern is deliberately tight so a real "bad archive" 400 stays final.
-const TRANSIENT_WORKER_ERROR = /internal error|please try again|10001|timed? ?out|temporarily unavailable|service unavailable/i;
+export const TRANSIENT_WORKER_ERROR = /internal error|please try again|10001|timed? ?out|temporarily unavailable|service unavailable|network connection lost|connection (?:reset|closed|lost)|econnreset/i;
 
 // Runs fn up to ATTEMPTS times with a growing pause. The S3 endpoint answers a burst of
 // "internal server error" now and then; a staging upload that fails is simply repeated.
