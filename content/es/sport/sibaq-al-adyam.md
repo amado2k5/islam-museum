@@ -2,8 +2,8 @@
 id: sport/sibaq-al-adyam
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/sport/sibaq-al-adyam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/sport/sibaq-al-adyam.md}
 ---
 ## Visión general
 
@@ -11,7 +11,7 @@ Las carreras a pie — la carrera a pie — son el deporte más sencillo y famos
 
 ## Las dos razas de Aisha
 
-En el relato de Aisha: Salí con el Profeta en uno de sus viajes cuando era una joven que aún no se había puesto carne, y él dijo al pueblo: adelante; ellos fueron delante, y entonces me dijo: ven, déjame correr contigo — así que corrí con él y le vencí a pie. Ella dijo: Lo olvidé hasta que me puse carne, y en un viaje posterior dijo: ven, déjame correr contigo — así que corrí contra él y me golpeó, y se rió y dijo: esta es para esa {cite:sunan-abi-dawud} {cite:musnad-ahmad}. Un relato que llevaba amor, juego y deporte juntos, entre los más queridos para ella: dos carreras entre marido y mujer en el camino, la primera para la chica delgada y la segunda para la mujer adulta, y el Profeta lo recordó riendo.
+En el informe de Aisha: Salí con el Profeta en uno de sus viajes cuando era una joven que aún no se había puesto carne, y él dijo al pueblo: adelante; ellos fueron adelante, y entonces me dijo: ven, déjame correr contigo — así que corrí con él y le vencí a pie. Ella dijo: Lo olvidé hasta que me puse carne, y en un viaje posterior dijo: ven, déjame correr contigo — así que corrí con él y me golpeó, y se rió y dijo: este es para aquel {cite:sunan-abi-dawud} {cite:musnad-ahmad}. Un informe que llevaba amor, juego y deporte juntos, entre los más queridos para ella: dos carreras entre marido y mujer en el camino, la primera para la chica delgada y la segunda para la mujer adulta, y el Profeta lo recordó riendo.
 
 ## En fiqh e historia
 
