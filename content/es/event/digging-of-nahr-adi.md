@@ -2,14 +2,14 @@
 id: event/digging-of-nahr-adi
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/digging-of-nahr-adi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/digging-of-nahr-adi.md}
 ---
 ## Visión general
-Al-Baladhuri informa que Adi ibn Artat, el gobernador de [[place/basra|Basra]] durante el mandato de Umar ibn Abd al-Aziz, ordenó que sus habitantes participaran en la excavación de un canal para ellos. Wakî’ ibn Abi Sawd le escribió diciéndole que, si no les excavaba un canal, Basra no sería un lugar habitable para ellos. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri informa que Adi ibn Artat, gobernador de [[place/basra|Basora]] pues Umar ibn Abd al-Aziz ordenó a su pueblo que escribiera para ellos en la excavación de un canal. Wakî' ibn Abi Sawd le escribió que si no les cavaba un canal, Basora no sería un hogar para ellos. {cite:futuh-buldan-maarif-1407}
 
 ## La excavación
-Al-Baladhuri afirma que se dijo que Adi tenía la intención, con esto, de perjudicar a Bahz ibn Yazid ibn al-Muhallab, pero que, en cambio, esto resultó beneficioso para este último. Umar le escribió autorizándolo a hacerlo, y Adi excavó el canal desde la rotura de Shirin. La gente salió a observarlo, y Adi llevó a [[person/al-hasan-al-basri|al-Hasan al-Basri]] hasta una presa que allí se encontraba, y no dejaba de señalarla. {cite:futuh-buldan-maarif-1407}
+Al-Baladhuri dice que se dijo que Adi tenía la intención de perjudicar a Bahz ibn Yazid ibn al-Muhallab, y que eso le benefició a él en su lugar. Umar escribió para autorizarle, y cavó el canal de Adi para que fuera de la brecha de Shirin. La gente salió a verlo, y Adi llevó [[person/al-hasan-al-basri|al-Hasan al-Basri]] Sobre una presa que estaba ahí y que seguía señalando. {cite:futuh-buldan-maarif-1407}
 
 ## Una nota
-El archivo no proporciona una fecha para la excavación: se necesita una fuente adicional.
+El archivo no indica fecha para la excavación: se necesita una fuente adicional.

@@ -2,8 +2,8 @@
 id: event/death-al-nasai-ramla-303
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/death-al-nasai-ramla-303.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/death-al-nasai-ramla-303.md}
 ---
 ## Resumen
 Al-Nasa'i murió un lunes, trece noches antes del final del mes de Safar, en 303/915, en Palestina — más precisamente en al-Ramla, según el relato más fiable, que al-Dhahabi considera correcto — como resultado del maltrato que sufrió en Damasco {cite:tarikh-islam-dhahabi p. 109} {cite:tazkirat-al-huffaz j.2 p. 620}.

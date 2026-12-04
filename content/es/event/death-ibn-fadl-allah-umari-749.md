@@ -2,12 +2,12 @@
 id: event/death-ibn-fadl-allah-umari-749
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/death-ibn-fadl-allah-umari-749.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/death-ibn-fadl-allah-umari-749.md}
 ---
 
 ## Resumen
-Shihab al-Din Ahmad ibn Fadl Allah murió en Damasco de fiebre cuartana el Día de Arafa, 9 de Dhu al-Hijja de 749 (1 de marzo de 1349), y dejó Masalik al-Absar, al-Ta'rif bi'l-Mustalah al-Sharif, ensayos y versos; al-Dhahabi registra sus numerosas obras literarias y su largo alcance en los dos oficios y su destreza en las dos retóricas {cite:durar-kamina-jil-1993 1/333} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
+Shihab al-Din Ahmad ibn Fadlallah murió en Damasco con una fiebre de un cuarto de veinticinco años el día de Arafah, 9 de Dhu al-Hijjah de 749 (1 de marzo de 1349), dejando tras de sí los rastros de los ojos, el método conocido como al-Mustallah al-Sharif, ensayos y poesía; al-Dhahabi recoge muchas de sus obras literarias y su influencia en ambos oficios y habilidades retóricas {cite:durar-kamina-jil-1993 1/333} {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791}.
 
 ## Detalles
-Obstinado y franco, rápido en granjearse enemigos, sirvió menos tiempo en el diwan que su padre o sus hermanos, pero los superó a todos como escritor; la verdadera gloria de la familia era el enciclopedista y no el funcionario {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791} {cite:durar-kamina-jil-1993 1/332}.
+Testarudo y franco, pronto para ganarse enemigos, pasó menos tiempo en el diwan que su padre o sus hermanos — pero los superó a todos como escritor, y la verdadera gloria de la familia era más la enciclopedia que la oficial {cite:encyclopaedia-of-islam-2 vol. 3 pp. 790-791} {cite:durar-kamina-jil-1993 1/332}.

@@ -2,11 +2,11 @@
 id: event/death-al-kulayni-329
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/event/death-al-kulayni-329.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/death-al-kulayni-329.md}
 ---
 ## Resumen
-al-Kulayni murió en Bagdad en 328/939-40 o 329/940-41; IS2 se inclina hacia la segunda opción, porque [[person/shaykh-al-tusi|al-Tusi]] — tras indicar 328 en su fihrista inicial — especifica que es el mes de Sha'ban 329/mayo 941 en su posterior Rijal {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
+Al-Kulayni murió en Bagdad en 328/939-40 o 329/940-41; IS2 tiende a la segunda opción, porque [[person/shaykh-al-tusi|al-Tusi]] — Tras referirse al 328 en el primer año de Fahrist, se especifica que en su etapa posterior es Sha'ban 329/May 941 {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.
 
 ## Funeral y tumba
-La oración fúnebre fue dirigida por el Imami Hasánida [[person/abu-qirat-muhammad-ibn-jafar|Abu Qirat Muhammad ibn Ja'far]], y fue enterrado cerca de la puerta de Bab al-Kufa; el Tarikh al-Islam lo menciona bajo el año 329: «estuvo en Bagdad y murió allí, y su tumba, coronada con una placa, aún es visible». {cite:encyclopaedia-of-islam-2 vol. 5 p. 401} {cite:tarikh-islam-dhahabi p. 250}.
+La oración fúnebre fue dirigida por el imán Hassani [[person/abu-qirat-muhammad-ibn-jafar|Abu Qirat Muhammad ibn Ja'far]], y fue enterrado cerca del Bab al-Kufa; La historia islámica lo menciona en el año 329: "Estuvo en Bagdad y murió allí, y su tumba, cubierta con una placa, aún es visible." {cite:encyclopaedia-of-islam-2 vol. 5 p. 401} {cite:tarikh-islam-dhahabi p. 250}.
