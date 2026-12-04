@@ -2,8 +2,8 @@
 id: person/al-nadr-ibn-al-harith
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-nadr-ibn-al-harith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-nadr-ibn-al-harith.md}
 ---
 
 ## En breve
@@ -12,7 +12,7 @@ Al-Nadr ibn al-Harith fue un Qurashi que viajó a al-Hira y regresó con relatos
 ## Vida
 Dondequiera que el Profeta recitaba, al-Nadr relataba los ciclos persas de Rustam e Isfandiyar, para celebrar las reuniones de Quraysh. La tradición exegética vincula su nombre con los versículos coránicos sobre una persona que compra conversaciones distraídas para desviar a otros del camino de Dios. {cite:ibn-ishaq-guillaume}
 
-En Badr luchó en las filas de La Meca y fue hecho prisionero. Al igual que [[person/uqba-ibn-abi-muayt|Uqba ibn Abi Mu'ayt]], fue uno de los dos cautivos ejecutados en el viaje de regreso. El relato dice que esto fue por orden del Profeta, debido a años de burla suya. {cite:ibn-ishaq-guillaume} {cite:watt-1953-mecca}
+En Badr luchó en las filas de La Meca y fue hecho prisionero. Como [[person/uqba-ibn-abi-muayt|Uqba ibn Abi Mu'ayt]], fue uno de los dos cautivos ejecutados en el viaje de regreso. El relato dice que fue por orden del Profeta, debido a años de burla suya. {cite:ibn-ishaq-guillaume} {cite:watt-1953-mecca}
 
 ## Legado
 Es el narrador rival: dos hombres que cuentan las historias de la península en el mismo mercado, hasta que se decidió el concurso entre ellos. La exposición presenta su destino sin comentarios. La primera guerra se libró con discurso antes de que se peleara con sangre.

@@ -2,8 +2,8 @@
 id: person/al-musayyib-ibn-najaba
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-musayyib-ibn-najaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-musayyib-ibn-najaba.md}
 ---
 ## Visión general
 Al-Musayyib ibn Najaba al-Fazari, uno de los notables de los compañeros de Ali, quien tomó la bandera de los Tawwabin tras el asesinato de Sulayman ibn Sard en Ayn al-Warda. {cite:muruj-al-dhahab p.88}

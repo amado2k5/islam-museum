@@ -2,11 +2,11 @@
 id: person/al-salami-muhammad
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-salami-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-salami-muhammad.md}
 ---
 ## Visión general
-Abu'l-Hasan Muhammad b. 'Abdalá b. al-Harith b. 'Abdalá b. al-Walid b. al-Walid b. al-Mughira al-Makhzumi al-Salami — de Dar al-Salam, Bagdad — el famoso poeta, de la casa de al-Walid b. al-Mughira hermano de Khalid b. al-Walid; al-Tha'alibi dice de él: absolutamente uno de los más poéticos del pueblo iraquí. {cite:wafayat-ayan}
+Abu al-Hasan Muhammad ibn Abdullah ibn al-Harith ibn Abdullah ibn al-Walid ibn al-Mughira al-Makhzumi al-Sulami — de Dar al-Salam, Bagdad — el famoso poeta de la familia de al-Walid ibn al-Mughira, hermano de Khalid ibn al-Walid; al-Thaalibi dice sobre él: Sin duda es uno de los pueblos más poéticos de Irak. {cite:wafayat-ayan}
 
 ## Su vida
-Escribió versos a los diez años, se crió en Bagdad, partió a Mosul siendo niño y conoció a los poetas mayores: Abu 'Affan al-Khalidi, Abu'l-Faraj al-Sagha', Abu'l-Hasan al-Tal'afari; buscó la presencia de al-Sahib Ibn 'Abbad en Isfahán y alabó a 'Adud al-Dawla; cuando murió, su carácter se apagó y su estado se suavizó hasta su muerte. {cite:wafayat-ayan}
+Escribió poesía a los diez años, creció en Bagdad, fue a Mosul de niño y conoció a poetas mayores — Abu Affan al-Khalidi, Abu al-Faraj al-Saqi, Abu al-Hasan al-Talafari; solicitó la presencia de Sahib ibn Abbad en Isfahán y elogió a Udud al-Dawla — y cuando murió, su carácter se relajó y su condición se volvió más amable hasta su muerte. {cite:wafayat-ayan}
