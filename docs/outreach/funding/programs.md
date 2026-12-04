@@ -36,7 +36,7 @@ eligibility.
 |---|---|---|---|
 | 1 | GitHub Sponsors (B4) | **Pursue** — enrolment prepared; payout onboarding is founder-only | Free, unblocked, the payout rail other programs expect |
 | 2 | GitHub Secure Open Source Fund (B3) | **Submitted** 4 Dec 2026 | US$10,000 + $10,000 Azure credits; rolling; one form |
-| 3 | OpenAI Codex for Open Source (C7) | **Pursue** — package complete, submission authorized | 6 months ChatGPT Pro + API credits; one short form; long shot |
+| 3 | OpenAI Codex for Open Source (C7) | **Submitted** 4 Dec 2026 | 6 months ChatGPT Pro + API credits; one short form; long shot |
 | 4 | Claude for Open Source (C6) | **FILED 4 Dec 2026** | 6 months of Claude Ultra/Max (see discrepancy note) |
 | 5 | DPGA (A1) | **Under review** — corrections note ready to send | Binary review; licences fit exactly; day 48 of a nominal 30-day target |
 | 6 | Museums + Heritage Awards 2027 (A2) | **Submitted** — refresh package prepared | Editable until 29 Jan 2027; shortlist ~10–20% |
@@ -231,11 +231,16 @@ eligibility.
   by OSS.Fund (verified 2026-10-27) and walkthroughs — **re-check in the live form
   at filing**. Application materials are expressly **non-confidential** under the
   Terms. Submitting accepts the program Terms (covered by the founder's
-  authorization; noted here).
+  authorization; noted here). **Corrected at filing (4 Dec 2026): the live form
+  contains only six fields — first name, last name, email, GitHub username,
+  repository URL, role — with no Organization ID, benefits-selection or free-text
+  fields, so the package's prepared narrative answers could not be entered
+  anywhere; see the live-form note in `openai-codex-for-oss.md`.**
 - **Deadline/cap:** rolling, no deadline; the $1M fund is the only cap.
   **Effort:** 30–45 minutes. **Decision: PURSUE (long shot).** Full package:
   `openai-codex-for-oss.md`. **Odds: low** — the program's centre of gravity is
   widely-used ecosystem software; the invitation to apply anyway is explicit.
+- **Status: SUBMITTED 4 Dec 2026, 10:17 a.m. EST** — see the Submissions log below.
 
 ## C8 — Devin Open Source Initiative (Cognition)
 
@@ -415,18 +420,16 @@ Full analysis in `nonprofit-and-fiscal-sponsorship.md`. Headlines:
 |---|---|---|
 | Claude for Open Source (C6) | 4 Dec 2026, 09:43 EST | Form confirmation: "Thank you for applying to the Claude for Open Source program. If approved, you'll get a link to activate Claude Max on your account for the subscription period." (Terms describe the benefit as Claude Ultra — discrepancy recorded in C6.) Filed under the Ecosystem Impact Track; terms accepted as part of that filing. |
 | GitHub Secure Open Source Fund (B3) | 4 Dec 2026, 10:08 a.m. EST | Submitted via the official Microsoft Form linked from the program README. Confirmation shown: "Thank you for applying to the GitHub Secure Open Source Fund. If your project is a fit for the program, we will be sure to reach out and contact you." No reference number issued. |
+| OpenAI Codex for Open Source (C7) | 4 Dec 2026, 10:17 a.m. EST | Confirmation shown: "Thanks for your submission! We'll be reviewing entries and will reach out if you're selected. We appreciate your interest." No reference number issued; selected applicants are notified by email at ahamdy@gmail.com. |
 
 **Secure Fund — as submitted (4 Dec 2026):** general security level Intermediate (the form's scale; the package said Medium); AI security level Intermediate (founder's own answer, given 4 Dec); the underrepresented-in-tech answer is the founder-approved text composed at his direction from his three chosen drafts; GitHub Sponsors answered "No" (enrolment not yet live); the attestation covered current GitHub/Microsoft employment/contractor status only. Application stays eligible for all future sessions (rolling program).
 
-### AUTHORIZED AND PACKAGE-COMPLETE — live-browser execution handed to the parent agent
-This agent cannot operate a live browser; the remaining form is JavaScript-driven
-and does not accept submissions by any other channel. No fetch was passed off as a
-submission. The package is paste-ready; the parent agent executes it as a single
-browser task, capturing the confirmation wording, and records it here.
+**Codex — as submitted (4 Dec 2026):** the live form contained only six fields — first name Ahmed, last name Abdel Aal, email ahamdy@gmail.com, GitHub username amado2k5, repository URL https://github.com/amado2k5/islam-museum, role Primary maintainer. The live form has NO Organization ID field, no benefits-selection field and no free-text fields, so the package's prepared narrative answers could not be entered anywhere (this corrects the package's corroborated field list, which came from OSS.Fund and walkthroughs). The form's Cloudflare Turnstile rejected the cloud browser on every attempt; the submission succeeded from the founder's own Mac Chrome.
 
-| Program | Package | Notes for the executing agent |
-|---|---|---|
-| OpenAI Codex for Open Source (C7) | `openai-codex-for-oss.md` | Re-check the live form's fields first (list corroborated, not extracted). Needs the founder's OpenAI Organization ID. Submitting accepts the Codex for Open Source Program Terms — covered by the founder's authorization; application materials are non-confidential under those Terms. |
+### AUTHORIZED AND PACKAGE-COMPLETE — live-browser execution handed to the parent agent
+The one form outstanding under this heading — OpenAI Codex for Open Source (C7) —
+was executed by the parent agent in a live browser on 4 Dec 2026 and is recorded
+under SUBMITTED above. Nothing remains outstanding in this category.
 
 ### PREPARED-ONLY (not submitted, with the reason)
 | Program | Reason |
