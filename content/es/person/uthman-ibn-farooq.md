@@ -2,8 +2,8 @@
 id: person/uthman-ibn-farooq
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/uthman-ibn-farooq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/uthman-ibn-farooq.md}
 ---
 ## Resumen
 Abu Yusuf Uthman ibn Farooq Khan Yusufzai es un predicador islámico paquistaní-estadounidense y da'i, nacido como Uthman Khan Yusufzai en 1977 en la Provincia de la Frontera Noroeste (actual Khyber Pakhtunkhwa), Pakistán, que se trasladó a Estados Unidos a los ocho años. Es educador en la Mezquita Al-Ribat en San Diego, California, y fundador de la Fundación One Message (2014), conocida por la dawah callejera y por sus discusiones y debates grabados con cristianos y ateos, especialmente en Balboa Park. {cite:wikipedia-uthman-ibn-farooq-en}

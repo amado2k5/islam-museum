@@ -2,14 +2,14 @@
 id: person/yahya-ibn-muadh-al-razi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/yahya-ibn-muadh-al-razi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/yahya-ibn-muadh-al-razi.md}
 ---
 ## Visión general
 Yahya ibn Mu'adh al-Razi, entre los ascetas vigilantes, devoto adorador con discípulos; murió en 206 H y escribió el Libro de los Buscadores. {cite:fihrist-ibn-al-nadim p. 260}
 
 ## En Hilyat al-Awliya
-[[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da el aviso 463 en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]]; el aviso comienza en la página 51 con versículos sobre el pecado y la búsqueda de perdón. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/51}
+[[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da el aviso 463 en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]]; El aviso comienza en la página 51 con versículos sobre el pecado y la búsqueda de perdón. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/51}
 
 **Amor y pecado.** Dijo que cree obedientemente en el amor de su Señor, mientras que el pecado le llega a su vez de voluntad; así el odio al pecado desaparece por la obediencia del amor, porque Dios es el más misericordioso de los misericordiosos. Oró: si no me muestras la misericordia del honor contigo, muéstrame la misericordia de acercarme a ti. Dijo que si Dios imponía su justicia sobre las personas, no les quedaría ninguna buena obra, y si ponía su gracia sobre ellos, no quedaría pecado. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/52}
 
