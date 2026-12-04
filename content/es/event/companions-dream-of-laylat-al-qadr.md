@@ -2,15 +2,15 @@
 id: event/companions-dream-of-laylat-al-qadr
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/companions-dream-of-laylat-al-qadr.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/companions-dream-of-laylat-al-qadr.md}
 ---
 
-## El relato
-Le llegó a Malik que hombres de entre los Compañeros vieron Laylat al-Qadr en un sueño en las últimas diez noches, y el Mensajero de Dios dijo: Veo que vuestros sueños coinciden en el último tercio; quien la busque, que la busque en el último tercio. El editor crítico señala que Yahya lo transmitió como un relato mursal {cite:muwatta-maruf-1997} [[passage/muwatta-5-895|Muwatta 895]].
+## La historia
+Malik llegó a que los hombres de los Compañeros vieron a Laylat al-Qadr en un sueño durante las diez noches anteriores, así que el Mensajero de Alá dijo: Veo que vuestros sueños han sido acordados en el último tercio; y quien lo busque debe buscarlo en el último tercio. El investigador menciona que Yahya lo transmitió como un informe mural {cite:muwatta-maruf-1997} [[passage/muwatta-5-895|Moata 895]].
 
-## El significado
-En este relato el sueño puede ser una prueba colectiva sobre los momentos de adoración; el dicho del Profeta de que los sueños coinciden en el último tercio es un signo de que esa es la noche prometida {cite:muwatta-maruf-1997}.
+## Significado
+En este informe, el sueño puede ser una guía colectiva de los tiempos de adoración; la afirmación del Profeta de que los sueños acordados en el último tercio son una señal de que es la Noche Prometida {cite:muwatta-maruf-1997}.
 
 ## Notas
-Entre los textos sobre sueños del Muwatta; este explorador lo muestra en la sección de los sueños {cite:muwatta-maruf-1997}.
+Entre los textos oníricos en Moata, este navegador los muestra en la sección de sueños {cite:muwatta-maruf-1997}.
