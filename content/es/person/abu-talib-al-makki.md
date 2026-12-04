@@ -2,18 +2,18 @@
 id: person/abu-talib-al-makki
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-talib-al-makki.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-talib-al-makki.md}
 ---
-## Visión general
-Abu Talib Muhammad b. 'Ali b. 'Atiyya al-Harithi, el predicador de La Meca, autor de Qut al-qulub; no era del pueblo de La Meca sino de al-Jabal — se estableció en La Meca y recibió su nombre por ello. Un hombre justo y enérgico en el culto que usaba mucho riyada — se dice que abandonó la comida tanto tiempo que su piel se volvió verde. {cite:wafayat-ayan}
+## Resumen
+Abu Talib Muhammad ibn Ali ibn Atiyyah al-Harithi, el predicador mequí y autor del libro 'Quwt al-Qulub'; no era de La Meca, sino de las montañas, así que se estableció en La Meca y se le atribuyó a ella. Era un hombre justo y diligente en el culto, haciendo ejercicio extensamente hasta el punto de que se decía que abandonó la comida durante un tiempo y su piel se volvió verde. {cite:wafayat-ayan}
 
-## Su predicación
-Entró en Basora tras la muerte de Abu'l-Hasan Ibn Salim y se apegó a su doctrina; vino a Bagdad y predicó, pero confuso su discurso — fue abandonado y rechazado, y se le impidió hablar a partir de entonces. {cite:wafayat-ayan}
+## Sermón
+Entró en Basora tras la muerte de Abu al-Hasan ibn Salim, se unió a su maqla y vino a Bagdad para predicar al pueblo, pero mezcló su discurso, así que se marchó, abandonó y se abstuvo de hablar después. {cite:wafayat-ayan}
 
 ## Relato de la Enciclopedia del Islam
-La Enciclopedia del Islam (2ª ed.), firmada por L. Massignon, describe a Abu Talib al-Makki como un teólogo y místico de mentalidad mu'tazili que murió en Bagdad en 386/996-8, y como jefe de la escuela dogmática de la Salimiyya en Basora. Su obra principal es el Qut al-Qulub, cuyas páginas enteras al-Ghazali copió en su Ihya' 'Ulum al-Din. El artículo enumera como fuentes Ithaf de Murtada, Latai'f de al-Sha'rani y al-Rasa'il al-Kumra de Ibn 'Abbad al-Rundi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 172}
+El material enciclopédico (firmado por L. Massignon) describe a Abu Talib al-Makki como teólogo y sufí que murió en Bagdad en 386 H / 996-998 d.C., y líder de la escuela de pensamiento Kalami en Basora. Su libro más famoso es Qut al-Qulub, del que al-Ghazali citó páginas enteras sobre el renacimiento de las ciencias religiosas. El material incluye referencias de Al-Murtada (Al-Ithaf), Al-Sha'rani (Al-Lata'if) e Ibn Abbad Al-Rundi (Las Grandes Cartas). {cite:encyclopaedia-of-islam-2 vol. 1 p. 172}
 
-## Su episodio en Bagdad, tal como se narra en Talbis Iblis
-[[person/ibn-al-jawzi|Ibn al-Jawzi]] relata a través de al-Khatib al-Baghdadi de Abu Tahir Muhammad ibn 'Ali al-'Allaf que Abu Talib al-Makki entró en Basora tras la muerte de Abu al-Hasan ibn Salim y se aferró a su enseñanza, luego llegó a Bagdad, donde la gente se reunió a su alrededor en su círculo de predicación; se confundió en su discurso y se registró que dijo: «Nada es más dañino para la criatura que el Creador», por lo que la gente le declaró innovador y lo rechazó, y después dejó de dirigirse al público. {cite:talbis-iblis-muniriyya-1928 p. 168} Ibn al-Jawzi añade su crítica al [[work/qut-al-qulub|Qut al-Qulub]] de Abu Talib por sus falsos hadices y sus oraciones fabricadas. {cite:talbis-iblis-muniriyya-1928 p. 168}
+## Su historia en Bagdad como en 'El engaño del diablo'
+Él riega [[person/ibn-al-jawzi|Ibn al-Jawzi]] De Al-Khatib Al-Baghdadi, de Abu Tahir Muhammad ibn Ali Al-Allaf, Abu Talib Al-Makki entró en Basora tras la muerte de Abu Al-Hasan ibn Salim y se unió a su Maqla. Luego llegó a Bagdad, y la gente se reunió a su alrededor en la sesión de predicación, donde mezcló su discurso y fue memorizado de él que dijo: No hay nada más dañino para un ser creado que el Creador. La gente innovó y lo abandonó, y después de eso, se abstuvo de hablar con la gente. {cite:talbis-iblis-muniriyya-1928 p. 168} Ibn al-Jawzi añade su crítica a su libro "[[work/qut-al-qulub|Nutrición de corazones]]» presentando falsos hadices y oraciones fabricadas. {cite:talbis-iblis-muniriyya-1928 p. 168}

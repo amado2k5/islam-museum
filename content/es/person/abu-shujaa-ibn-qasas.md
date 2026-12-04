@@ -2,11 +2,11 @@
 id: person/abu-shujaa-ibn-qasas
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abu-shujaa-ibn-qasas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-shujaa-ibn-qasas.md}
 ---
 ## Visión general
-Abu Shuja' Ibn Qasas, el monje en cuyas manos aparecieron las confiscaciones del reinado de al-Amir; al comienzo de su asunto sirvió a Wali al-Dawla Abu'l-Barakat b. Yahya b. Abi'l-Layth, luego se unió a al-Amir, ofreciéndole cien mil dinares para extorsionar a un grupo de cristianos; su mano se desató contra ellos, y el asunto se extendió hasta abarcar a todos los jefes, jueces y katibs de Egipto. {cite:wafayat-ayan}
+Abu Shuja' ibn Qassas, el monje que parecía confiscado durante la era del emir; al comienzo de su relación, sirvió al gobernador del estado, Abu al-Barakat ibn Yahya ibn Abi al-Layth, luego se unió al emir y le ofreció cien mil dinares para atraer a un grupo de cristianos — pero dejó su mano en ellos, y la situación se intensificó hasta que se incluyeron a todos los líderes, jueces y caballeros de Egipto. {cite:wafayat-ayan}
 
-## Su final
-Cabalgaba con sillas de montar adornadas con oro y plata, y se sentaba en el vestíbulo de la sala de vestimentas de los predicadores en la antigua mezquita de Egipto, convocando a la gente a confiscar bienes, hasta que al-Miqdad, gobernador de Egipto, lo mató y fue crucificado en el puente. {cite:wafayat-ayan}
+## Su fin
+Fue montado con monturas decoradas con oro y plata, y se sentó en el salón del salón de los predicadores en la antigua mezquita de Egipto, llamando a la gente a confiscar — hasta que fue asesinado por al-Miqdad, el gobernante de Egipto, y fue atado al puente. {cite:wafayat-ayan}
