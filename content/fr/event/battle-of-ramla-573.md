@@ -2,19 +2,21 @@
 id: event/battle-of-ramla-573
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-event-02
-  source: content/en/event/battle-of-ramla-573.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/battle-of-ramla-573.md}
 ---
 ## Vue d'ensemble
-En Jumada al-Ula 573 H, [[person/salah-al-din-yusuf-ibn-ayyub|Salah al-Din]] marcha d'Égypte vers la côte de Syrie pour razzier les terres des Francs. Il atteignit Ascalon le vingt-quatre de ce mois, et l'armée pilla, fit des captifs et incendia. {cite:kamil-ibn-al-athir p. 85-86}
+Ibn al-Athir dit que [[person/salah-al-din-yusuf-ibn-ayyub|Saladin Yusuf ibn Ayyub]] partit à Jumada I 573 H d'Égypte vers la côte syrienne pour piller les terres franques, rassemblant ses troupes et soldats. {cite:kamil-ibn-al-athir p. 85}
+Il ajoute qu'ils ont atteint [[place/ascalon|Ascalon]] le vingt-quatre du mois, il pilla, captura des captifs, tua et brûla, puis devint audacieux, se dispersa et parcourut le pays en toute sécurité. {cite:kamil-ibn-al-athir p. 85}
 
-## La défaite
-Comme aucune armée franque ne paraissait, les musulmans se dispersèrent dans la razzia, se sentant en sécurité. Salah al-Din atteignit [[place/ramla|Ramla]], où les gens se pressèrent pour franchir une rivière, et les Francs fondirent sur eux. La défaite tomba sur les musulmans. {cite:kamil-ibn-al-athir p. 85-86}
+## La déroute au bord de la rivière
+Saladin atteignit [[place/ramla|al-Ramla]] ayant l'intention d'assiéger l'une des forteresses des Francs, ils arrivèrent à une rivière où les habitants se pressèrent pour traverser. {cite:kamil-ibn-al-athir p. 85}
+Les Francs s'abattèrent sur eux avec leurs nobles et leurs combattants, et seule une partie de l'armée était avec Saladin, la plupart s'étant dispersés à la poursuite du butin. {cite:kamil-ibn-al-athir p. 85}
+Muhammad, neveu de Saladin, combattit en personne avant que son oncle et un groupe de ses compagnons ne soient tués ; puis Ahmad ibn Taqi al-Din, dont la barbe venait de se remplir à peine de grossir, chargea une seconde fois et fut tué. {cite:kamil-ibn-al-athir p. 85}
+Les musulmans furent mis en déroute, et un Franc chargea Saladin et fut sur le point de l'atteindre ; le Franc fut tué avant lui, les Francs le pressèrent, et il s'enfuit, s'arrêtant jusqu'à la tombée de la nuit avant de prendre le désert. {cite:kamil-ibn-al-athir p. 85}
+Ils souffirent lourdement sur la route ; la nourriture et l'eau manquèrent et de nombreux montures de l'armée moururent de faim et de soif. {cite:kamil-ibn-al-athir p. 86}
 
-Ibn al-Athir relate qu'Ahmad ibn Taqi al-Din fut tué en martyr, et que le juriste Isa al-Hakkari fut le plus ardent combattant, puis fut capturé. Salah al-Din s'enfuit par le désert avec un petit groupe vers l'Égypte. {cite:kamil-ibn-al-athir p. 85-86}
-
-Quelques années plus tard, Salah al-Din racheta Isa et son frère pour soixante mille dinars, avec un groupe de captifs. Il atteignit Le Caire à la mi-Jumada al-Akhira. {cite:kamil-ibn-al-athir p. 85-86}
+## Ce qu'Ibn al-Athir dit et ne dit pas
+Ibn al-Athir affirme que la majeure partie des raideurs fut tuée ou capturée, que le juriste Isa al-Hakkari, un personnage notable des Asadiyya, faisait partie des captifs, et que Saladin le rançonna pour soixante mille dinars ainsi que de nombreux captifs. {cite:kamil-ibn-al-athir p. 86}
+Le texte appelle la bataille « la déroute de Saladin à al-Ramla » et la date de 573 H et de Jumada I ; il ne donne le numéro 1177. {cite:kamil-ibn-al-athir p. 85}
+Il ne donne ni chiffres d'armée ni pertes spécifiques, et ne précise pas que Saladin assiégea une forteresse avant la déroute, seulement qu'il atteignit al-Ramla avec l'intention de le faire. {cite:kamil-ibn-al-athir p. 85}

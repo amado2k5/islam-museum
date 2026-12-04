@@ -2,15 +2,15 @@
 id: event/shaytan-eats-and-drinks-with-the-left-hand
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/shaytan-eats-and-drinks-with-the-left-hand.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/shaytan-eats-and-drinks-with-the-left-hand.md}
 ---
 
-## Le récit
-Malik rapporte, d’après Ibn Shihab, d’après Abu Bakr ibn Ubayd Allah ibn Abdullah ibn Umar, d’après Abdullah ibn Umar, que le Messager de Dieu a dit : « Lorsque l’un d’entre vous mange, qu’il le fasse de la main droite, et qu’il boive de la main droite, car le shaytan mange avec sa main gauche et boit avec sa main gauche {cite:muwatta-maruf-1997} [[passage/muwatta-31-2671|Muwatta 2671]].
+## L'histoire
+Malik raconte d'Ibn Shihab d'Abu Bakr ibn Ubaydullah ibn Abdullah ibn Umar d'Abdullah ibn Umar que le Messager d'Allah dit : Quand l'un d'entre vous mange, qu'il mange de sa main droite et qu'il boive de sa main droite, car Satan mange de sa main gauche et boit de sa main gauche. {cite:muwatta-maruf-1997} [[passage/muwatta-31-2671|Moata 2671]].
 
-## La signification
-Dans ce hadith, l’usage de la main droite est considéré comme une règle de bienséance lors des repas et des boissons, et le shaytan se distingue du croyant à ce niveau, en mangeant et en buvant avec la main gauche {cite:muwatta-maruf-1997}.
+## Signification
+Dans ce hadith, la main droite est l'étiquette de manger et de boire, et Satan diffère du croyant en elle, puisqu'il mange et boit avec la main gauche {cite:muwatta-maruf-1997}.
 
 ## Notes
-Ce texte fait partie des textes relatifs aux règles de bienséance à table présents dans le Muwatta ; cette version le présente dans la section consacrée aux démons {cite:muwatta-maruf-1997}.
+Parmi les textes d'étiquette sur les tableaux à Moata, ce navigateur affiche cela dans la section Démons {cite:muwatta-maruf-1997}.

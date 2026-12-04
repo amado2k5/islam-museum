@@ -2,15 +2,15 @@
 id: event/shaytan-household-protections
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/shaytan-household-protections.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/shaytan-household-protections.md}
 ---
 
-## Le récit
-Al-Muwatta rapporte, d’après Jabir ibn Abdullah, que le Messager de Dieu a dit : fermez la porte, attachez l’outre à eau, retournez ou couvrez le récipient, et éteignez la lampe ; car le shaytan n’ouvre pas ce qui est fermé, ne défait pas ce qui est attaché, ni ne découvre un récipient, bien que la souris puisse mettre le feu aux maisons {cite:muwatta-maruf-1997} [[passage/muwatta-31-2686|Muwatta 31:2686]].
+## L'histoire
+Al-Muwatta raconte dans Jabir ibn Abdallah que le Messager d'Allah a dit : Fermez la porte, attachez la cruche d'eau, soulevez ou couvrez le récipient, et éteignez la lampe ; car Satan n'ouvre pas la lampe fermée, ni ne détache la lienne, ni ne révèle le récipient, même si une souris pourrait mettre le feu aux maisons des gens {cite:muwatta-maruf-1997} [[passage/muwatta-31-2686|Moata 31:2686]].
 
-## La signification
-Dans ce hadith, le shaytan a des moyens d’entrer dans les maisons, et les pratiques préventives (sunna) permettent de les bloquer : fermer la porte, attacher l’outre à eau, couvrir le récipient et éteindre la lampe {cite:muwatta-maruf-1997}.
+## Signification
+Dans ce hadith, Satan entre dans les maisons des gens, et la Sunnah précautionnelle les ferme : ferme la porte, place un pot d'eau, couvre le récipient et éteint la lampe {cite:muwatta-maruf-1997}.
 
 ## Notes
-Parmi les textes de protection contre les démons (devils) dans la Sunna ; ce navigateur (browser) le présente dans la section dédiée aux démons {cite:muwatta-maruf-1997}.
+Parmi les textes protégeant contre les démons cette année, ce navigateur l'affiche dans la section Démons {cite:muwatta-maruf-1997}.

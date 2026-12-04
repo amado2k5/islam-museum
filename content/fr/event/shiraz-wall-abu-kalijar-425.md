@@ -2,11 +2,11 @@
 id: event/shiraz-wall-abu-kalijar-425
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/shiraz-wall-abu-kalijar-425.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/shiraz-wall-abu-kalijar-425.md}
 ---
 ## Résumé
-Le souverain bouyide [[person/abu-kalijar|Abu Kalijar]] fit construire les remparts de la ville de [[place/shiraz|Shiraz]], événement relaté par Ibn al-Athir dans ses chroniques sous l’année 425 ; ils s’étendaient sur une longueur de douze mille coudées et avaient une largeur de huit coudées, avec onze portes, et leur construction fut achevée vers 440 H. {cite:tarikh-islam-hasan-ibrahim p. 15}
+Souverain des Boyids [[person/abu-kalijar|Abu Kalijar]] Construction des remparts de la ville [[place/shiraz|Shiraz]], qui fut rapportée par Ibn al-Athir lors des événements de 425 ; elle mesurait douze mille coudées de long et huit coudées de large, avec onze portes, et fut achevée vers 440. {cite:tarikh-islam-hasan-ibrahim p. 15}
 
-## Des remparts comptant onze portes
-Ibn al-Athir rapporte, dans ses chroniques relatives à l’année 425 H, qu’Abu Kalijar, souverain bouyide, fit restaurer les domaines de Mamdhan et fit construire les remparts de la ville de Shiraz ; ces remparts mesuraient douze mille coudées de long et huit coudées de large, comportaient onze portes, et leur construction fut achevée vers 440 H. {cite:tarikh-islam-hasan-ibrahim p. 15}
+## Un mur de onze portes
+Ibn al-Athir rapporte dans les événements de 425 H qu'Abu Kalijar al-Buwi restaura les propriétés d'al-Mamdan et fit construire le mur de Shiraz ; le mur mesurait douze mille coudées de long et huit coudées de large, contenant onze portes, et sa construction fut achevée vers 440 H. {cite:tarikh-islam-hasan-ibrahim p. 15}

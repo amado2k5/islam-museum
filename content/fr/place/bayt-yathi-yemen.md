@@ -2,8 +2,25 @@
 id: place/bayt-yathi-yemen
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/bayt-yathi-yemen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/bayt-yathi-yemen.md}
 ---
-## Vue d'ensemble
-Bayt Yathi' est une ville vers laquelle al-Hadi partit d' [[place/athafit|Athafit]] un matin de Jumada I 286 H ; ses notables lui avaient écrit pour lui témoigner leur affection, et elle était alors aux mains d' [[person/al-daam-ibn-ibrahim|al-Da'am]]. À son approche, les habitants vinrent à sa rencontre, il entra et ils lui prêtèrent serment. {cite:sira-hadi-ila-al-haqq p.125} Il la quitta un vendredi et atteignit Athafit le même jour. {cite:sira-hadi-ila-al-haqq p.126} Le titre du texte est « La marche d'al-Hadi ila al-Haqq vers Bayt Yathi' » {cite:sira-hadi-ila-al-haqq p.125} ; le corps du texte imprime le nom avec une ponctuation différente et reprend l'orthographe du titre ; l'éditeur ne donne aucune note de bas de page sur son site à cet endroit, de sorte qu'aucune localisation ni coordonnées ne sont indiquées. Voir [[event/al-hadi-and-the-people-of-al-asum-at-bayt-yathi-286]].
+
+## Résumé
+Bayt Yathi' est une ville du Yémen dont les habitants avaient écrit à al-Hadi pour leur montrer leur affection, et qui était entre les mains d'al-Da'am ; al-Hadi quitta Athafit le samedi de Jumada I 286 H en se dirigeant vers lui, et lorsqu'il s'en approcha, ses habitants sortirent vers lui et il y entra alors qu'ils lui prêtaient serment.
+
+## Localisation et contexte
+Le rapport figure dans le Hadiyya sira parmi les premières conquêtes d'al-Hadi au Yémen ; les notables de son district avaient écrit à al-Hadi pour lui montrer leur affection, il y entra lors de sa marche après Athafit, et il envoya un message à al-A'sum dont les hommes et les shaykhs vinrent le voir et qu'il monmonna.
+
+## Dans les textes
+La sira dit : « Il partit jusqu'à s'arrêter à Athafit et y passa la nuit, puis il partit le lendemain en direction de Bayt Yathi'. » {cite:sira-hadi-ila-al-haqq p. 125}.
+À propos de la correspondance : « Ses notables lui avaient écrit et lui avaient montré leur affection, et la ville était entre les mains d'al-Da'am » {cite:sira-hadi-ila-al-haqq p. 125}.
+À propos de l'entrée : « Ses habitants sont sortis vers lui et il est entré dans la ville alors qu'ils lui prêtaient leur promesse » {cite:sira-hadi-ila-al-haqq p. 125}.
+
+## Notes de conservation
+- Source : al-Sira al-Hadiyya ila al-Haqq, imprimé à la page 125.
+- Les citations du dossier sont coupées en milieu de phrase dans le scan ; seuls des extraits contigus sont utilisés.
+- Un marqueur de note de bas de page « (2 » précède « al-balad » dans le texte de scan de la troisième citation ; il est laissé en dehors de la citation.
+- « Wa-hum mamah wa-biaymuh » est une lecture corrompue, probablement « alors qu'ils passaient avant lui et faisaient leur engagement » ; conservé tel que scanné.
+- Le texte ne donne aucune coordonnée ; le registre ne conserve que le placement général yéménite.

@@ -2,16 +2,16 @@
 id: event/seal-of-caliphate-loss
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/seal-of-caliphate-loss.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/seal-of-caliphate-loss.md}
 ---
 ## Vue d'ensemble
-Le Messager de Dieu fit réaliser une bague en argent portant la gravure : « Muhammad, Messager de Dieu ». Les califes l’utilisèrent à tour de rôle : [[person/abu-bakr|Abu Bakr]], puis [[person/umar-ibn-al-khattab|Umar]], puis [[person/uthman-ibn-affan|Uthman]]. Selon al-Baladhuri, la bague tomba de la main d’Uthman dans un puits, au milieu de son califat. {cite:futuh-buldan-maarif-1407}
+Le Messager de Dieu fit une bague en argent portant l'inscription « Muhammad, le Messager de Dieu ». Les califes utilisèrent également ce sceau : [[person/abu-bakr|Abu Bakr]], donc [[person/umar-ibn-al-khattab|Âge]], donc [[person/uthman-ibn-affan|Osman]]. Il tomba des mains d'Uthman dans le puits au milieu de son califat, selon al-Balduri. {cite:futuh-buldan-maarif-1407}
 
-## Les recherches
-On vida le puits, mais on ne la retrouva pas. Uthman fit alors réaliser une nouvelle bague portant la gravure : « Muhammad, Messager de Dieu », en trois lignes. {cite:futuh-buldan-maarif-1407}
+## Recherche
+Le puits fut asséché et ne fut pas retrouvé. Puis Uthman fabriqua une nouvelle bague portant l'inscription « Muhammad, Messager de Dieu » en trois lignes. {cite:futuh-buldan-maarif-1407}
 
-## Récits concernant la bague
-Al-Baladhuri rapporte, d’après al-Hasan, que la bague était en argent et que son chaton était d’origine abyssinienne. Il rapporte également, d’après Anas, que le Prophète avait déclaré qu’il avait fait réaliser une bague et qu’il avait interdit à quiconque de graver sur son motif. {cite:futuh-buldan-maarif-1407}
+## Les romans de The Ring
+Al-Baldhuri raconte d'Al-Hasan que la bague était en argent, et qu'il l'a placée en Abyssinie. Anas raconte que le Prophète a dit qu'il avait fabriqué une bague et interdit à quiconque d'en graver le dessin. {cite:futuh-buldan-maarif-1407}
 
-La source ne fournit pas la date de l’événement et nécessite une source supplémentaire.
+La source ne mentionne pas l'année de l'événement dans les données et nécessite une source supplémentaire.

@@ -2,14 +2,14 @@
 id: event/siege-of-oran-1556
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/siege-of-oran-1556.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/siege-of-oran-1556.md}
 ---
 ## Résumé
-La campagne ottomane contre Oran en 963/1556 n’a pas abouti à la prise de la ville {cite:dawlat-uthmaniyya-salabi p. 243-244}.
+La campagne ottomane contre Oran en 963/1556, qui ne mena pas à la ville {cite:dawlat-uthmaniyya-salabi p. 243-244}.
 
-## Préparatifs
-Après que les services de renseignement ottomans ont révélé l’existence de négociations entre les Sa’diens et les Espagnols, Süleyman ordonna l’attaque d’Oran et de Mers el-Kebir et envoya quarante navires ; Salih Reis disposa ainsi d’environ soixante-dix navires et de quarante mille hommes {cite:dawlat-uthmaniyya-salabi p. 243}.
+## Préparation
+Après que les renseignements ottomans eurent révélé les pourparlers saadien-espagnols, Soliman ordonna à Oran et Mers al-Kabir d'attaquer et envoya quarante navires ; ainsi, Saleh Reis disposait d'environ soixante-dix navires et quarante mille hommes {cite:dawlat-uthmaniyya-salabi p. 243}.
 
-## Le voyage et le siège
-[[person/salih-rais|Salih Reis]] est décédé de la peste en Rajab 963, et le commandant Yahya a mis son plan à exécution en lançant une attaque contre Oran ; en cours de route, l’ordre sultanique nommant [[person/hasan-corso|Hasan Corso]] bey, est arrivé. Oran fut étroitement assiégée, mais n’a pas été prise, en raison des renforts continus envoyés par l’Espagne {cite:dawlat-uthmaniyya-salabi p. 243-244}.
+## Navigation et blocus
+[[person/salih-rais|Saleh Rice]] Il mourut de la peste en Rajab 963, et le commandant Yahya mit son plan à exécution et navigua vers Oran ; en chemin, il fut appelé les Chevaliers du Sultan [[person/hasan-corso|Hassan Corso]] Beilerby. Oran fut sévèrement assiégée mais non capturée, ce qui entraîna un secours continu à l'Espagne {cite:dawlat-uthmaniyya-salabi p. 243-244}.
