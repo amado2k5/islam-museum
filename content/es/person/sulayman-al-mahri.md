@@ -2,10 +2,19 @@
 id: person/sulayman-al-mahri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sulayman-al-mahri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sulayman-al-mahri.md}
 ---
-## Visión general
-Sulayman ibn Ahmad ibn Sulayman al-Mahri fue un marinero y astrónomo apodado «el maestro del mar», y su nisba fue destinada a Mahra ibn Haydan de Quda'a; residía en Suqutra y cuenta entre los discípulos de Ibn Majid. Murió hacia el año 961 H (1554 d.C.). {cite:al-aalam v.3 p.121}
+## Resumen
+Suleiman bin Ahmed Al-Mahri: Un marinero astronómico, apodado 'Maestro del Mar', atribuido a Mahrah bin Haydan de Quda'a, y residente de la ciudad [[place/socotra|Socotra]] Se le considera uno de los alumnos de Ibn Majid. Murió alrededor del año 961 H (alrededor de 1554 d.C.), ya que su biografía está impresa, y el tercer nombre de su linaje se omite del texto extraído. {cite:al-aalam vol. 3 p. 121}
 
-Escribió sobre las ciencias del mar, sus vientos, los estados de las estrellas y los vientos, y las rutas marítimas entre las tierras árabes, la India, Java y China; el orientalista Gabriel Ferrand publicó cinco de sus tratados junto con tratados de Ibn Majid — Qiladat al-Shumus wa-Istikhraj Qawa'id al-Asus, Tuhfat al-Fuhul fi Tamhid al-Usul, al-Minhaj al-Fakhir fi 'Ilm al-Bahr al-Zakhir, y un comentario sobre la Tuhfa — y escribió al-'Umda al-Mahriyya fi Dabt al-'Ulum al-Bahriyya. {cite:al-aalam v.3 p.121}
+## Sus obras
+Fue autor de obras sobre ciencias marinas, sus especies, las condiciones de las estrellas y los vientos, y describió rutas marítimas entre los países árabes, India, Java y China. Entre ellas se encuentran "Cinco cartas" publicadas por el orientalista francés Gabriel Fran, junto con cartas de Ibn Majid, que son: {cite:al-aalam vol. 3 p. 121}
+- "El Collar de los Soles y la Extracción de los Cimientos de los Cimientos."
+- "Tuhfat al-Fuhul en Tamhid al-Usul."
+- "El Currículo Distinguido en la Ciencia del Mar Rico."
+- "Explicación de Tuhfat al-Fuhul fi Tamhid al-Usul."
+
+La traducción dice 'Cinco Letras', y solo aparecen cuatro encabezados en el texto extraído después de ella.
+
+Fue autor de "Al-'Umda Al-Mahriya fi Dawb al-Ulum al-Bahri", publicada. {cite:al-aalam vol. 3 p. 121}

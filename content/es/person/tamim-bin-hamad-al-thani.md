@@ -2,8 +2,8 @@
 id: person/tamim-bin-hamad-al-thani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/tamim-bin-hamad-al-thani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/tamim-bin-hamad-al-thani.md}
 ---
 ## Resumen
 Tamim bin Hamad Al Thani (nacido el 3 de junio de 1980) es el emir de Qatar, reinando desde el 25 de junio de 2013. Es el octavo emir de Qatar y fue uno de los monarcas más jóvenes del mundo en su ascensión. {cite:wikipedia-tamim-bin-hamad-al-thani-en} {cite:wikipedia-tamim-bin-hamad-al-thani-ar}

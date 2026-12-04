@@ -2,8 +2,8 @@
 id: person/syed-amjad-ali
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/syed-amjad-ali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/syed-amjad-ali.md}
 ---
 ## Resumen
 Syed Amjad Ali (5 de julio de 1907 – 5 de marzo de 1997) fue un funcionario público y político paquistaní de la era del Raj británico. Fue embajador de Pakistán en Estados Unidos de 1953 a 1955, tercer ministro de Finanzas de 1956 a 1958, y su representante permanente ante las Naciones Unidas de 1964 a 1967. No existe ningún artículo en árabe de Wikipedia sobre él; este relato está escrito a partir de los artículos en inglés y urdu y del ítem de Wikidata. {cite:wikipedia-syed-amjad-ali-en} {cite:wikipedia-syed-amjad-ali-ur} {cite:wikidata-syed-amjad-ali}

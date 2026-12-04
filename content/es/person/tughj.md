@@ -2,13 +2,13 @@
 id: person/tughj
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/tughj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/tughj.md}
 ---
 ## Visión general
-Tughj, emir de Damasco. Al-Suyuti informa que luchó contra Ibn Zakarawayh al-Qarmati más de una vez cuando este último llegó a Damasco en el año 289 H, y luego mató al Qarmati {cite:tarikh-khulafa-minhaj-1434 p.576}.
+Tughj, amir de Damasco. al-Suyuti relata que luchó contra Ibn Zakarawayh al-Qarmati más de una vez cuando este llegó a Damasco en el año 289 H, y luego mató a los Qarmati {cite:tarikh-khulafa-minhaj-1434 p.576}.
 
-Al-Suyuti también informa que su hijo Muhammad, señor de Egipto, que ostentaba el título de al-Ikhshid, llegó a al-Muttaqi en al-Raqqa ofreciéndole Egipto {cite:tarikh-khulafa-minhaj-1434 p.610}.
+al-Suyuti también informa que su hijo Muhammad, señor de Egipto, titulado al-Ikhshid, acudió a al-Muttaqi en al-Raqqa ofreciéndole Egipto {cite:tarikh-khulafa-minhaj-1434 p.610}.
 
 ## En al-Mas'udi
-Al-Mas'udi lo llama Tughj ibn Shabib, el padre de al-Ikhshid. Relata que Tughj partió de Damasco con numerosos ejércitos, entró en Tarso como asaltante y conquistó Malwiyya. Afirma que Tughj estaba con Kharumarwayh la noche en que fue asesinado {cite:muruj-al-dhahab p.609-610}.
+al-Mas'udi le llama Tughj ibn Shabib, el padre de al-Ikhshid. Relata que Tughj partió de Damasco con muchos ejércitos, entró en Tarso como saqueador y conquistó Malwiyya. Dice que Tughj estaba con Kharumarwayh la noche en que fue masacrado {cite:muruj-al-dhahab p.609-610}.
