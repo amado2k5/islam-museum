@@ -2,14 +2,23 @@
 id: place/tha-laba
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/tha-laba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/place/tha-laba.md}
 ---
-## Ringkasan
-Al-Tha'labiyah adalah kota gurun, dengan komunitas Arab dan pasar yang berkembang, menurut al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 381} Di tempat yang sama, Zabala disebutkan, yang dulunya adalah sebuah kota, tetapi hanya gambar dan tempat berlindung bagi para pelancong yang tersisa. {cite:nuzhat-al-mushtaq-2002 p. 381} Bagi dia, al-Qadisiyyah berada di tepi gurun, terletak dalam dua tahap Kufa, dari mana ia menggunakan pakan unta dalam perjalanan menuju Hijaz. {cite:nuzhat-al-mushtaq-2002 p. 381}
 
-Yaqut menggambarkan Batan sebagai sebuah rumah di jalan menuju Kufa dari arah Mekah, setelah retakan-retakan dan sebelum mencapai Tha'labiyyah. {cite:mujam-al-buldan-yaqut p. 619}
+## Kesimpulan
+Al-Ta'labiyya, seperti yang dinyatakan dalam teks, adalah kota gurun dengan komunitas Arab dan pasar yang berkembang; diikuti oleh Zabala, di mana hanya tersisa tempat berlindung dan tempat bagi para pelancong untuk berlindung.
 
-Yaqut menyebutkan titik akhir antara Batan dan Al-Tha'labiyah di jalan menuju Mekah, dan mengatakan bahwa Masjid Al-Tha'labiyyah berjarak delapan mil dari sana. {cite:mujam-al-buldan-yaqut p. 817}
+## Lokasi dan latar
+Al-Ta'labiyyah muncul dalam Nuzhat al-Mushtaq di antara kota-kota gurun di jalan menuju Kufa dan sekitarnya, sebelum menyebut Zabala dan Al-Qadisiyyah sebagai perbatasan Irak.
 
-Yaqut menceritakan dari al-Waqidi bahwa Khalid ibn al-Walid, setelah al-Yamama dan Bahrain, melakukan perjalanan dari Madinah ke Irak melalui rute Fayd dan al-Tha'labiyya, dan al-Waqidi menyangkal telah melewati Basra. {cite:mujam-al-buldan-yaqut p. 598}
+## Dalam teks-teks
+Al-Idrisi berkata: "Di antara kota-kota gurun terdapat kota Al-Ta'labiyah, yang memiliki komunitas Arab dan pasar yang ramai, termasuk kota sampah yang dulunya adalah kota. Namun sekarang, hanya tempat berlindung dan perlindungan para pelancong yang tersisa, dan tidak ada kota atau benteng." {cite:nuzhat-al-mushtaq-2002 scan p. 381}.
+Ia menggambarkan hal berikut dari Al-Qadisiyyah: "Adapun Al-Qadisiyyah, itu adalah kota dengan 5 orang." {cite:nuzhat-al-mushtaq-2002 scan p. 381}, dan penyebutan lokasinya selesai: "di sebelah barat kota Baghdad, yang merupakan perbatasan Irak." {cite:nuzhat-al-mushtaq-2002 scan p. 381}.
+Ia menentukan jaraknya: "Dari Al-Qadisiyyah ke kota damai, Baghdad, enam puluh satu farsakh." {cite:nuzhat-al-mushtaq-2002 scan p. 381}.
+
+## Catatan untuk Penyidik
+- Teks menulis nama 'Al-Ta'alabiyah' sementara catatan tempat ditandai dengan 'Al-Tha'labiyya'; peringatan dicatat dalam file file, dan format teks tetap dalam kutipan.
+- Dalam teks survei, angka asing "5" di dalam kalimat Al-Qadisiyyah dipertahankan secara verbatim.
+- Koordinat dalam catatan (Jalur Zubaida) ditentukan dan tidak dikonfirmasi oleh teks file.

@@ -2,18 +2,23 @@
 id: place/tifash
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/place/tifash.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/place/tifash.md}
 ---
-## Ringkasan
-Tifash adalah kota kuno yang terletak di Midwest, dan sebagian besar penduduknya adalah Berber, seperti yang disebutkan oleh Al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 222}
 
-Bangunan ini dibangun dari batu dan batu kapur, memiliki tembok tua, mata air mengalir, kebun buah, dan fasilitas olahraga, serta sebagian besar tanamannya adalah jelai. {cite:nuzhat-al-mushtaq-2002 p. 295}
+## Kesimpulan
+Tifash adalah kota kuno di antara kota-kota Afrika, dengan tembok batu tua dan altar, mata air yang mengalir, kebun buah, dan fasilitas olahraga, serta tanaman utamanya adalah jelai; juga disebut Tifash yang Tidak Adil oleh Yaqut al-Hamawi.
 
-Lokasinya hanya satu tahap dari Arbes. Dari Tifach ke Istana Afrika ada tahap lain, dan Istana Afrika tidak memiliki tembok, serta memiliki lahan pertanian. {cite:nuzhat-al-mushtaq-2002 p. 295}
+## Lokasi dan latar
+Tifash muncul dalam "The Niche of the Mushtaq Between the Arbas Stage" dan panggung African Palace; Yaqut menyebutnya dalam Kamus Negara, di antara kota-kota Afrika yang menjulang tinggi yang dibangun di lereng sebuah gunung.
 
-Kota ini disebutkan dalam rute Idrisi di antara kota-kota; dari Bejaia terdapat enam tahap, dari benteng Bishr dua hari panjang, dan dari sana ke Guelma dua hari panjang. {cite:nuzhat-al-mushtaq-2002 p. 260} {cite:nuzhat-al-mushtaq-2002 p. 267}
+## Dalam teks-teks
+Al-Idrisi berkata: "Dari Arbis ke Tifash terdapat sebuah panggung, yang juga merupakan kota kuno dengan tembok kuno 15 dinding yang dihiasi batu dan al-jiyar, mata air yang mengalir, serta taman dan kebunnya, dengan jelai dan jelai sebagai tanaman utamanya." {cite:nuzhat-al-mushtaq-2002 scan p. 295}.
+Ia menjelaskan apa yang berikut: "Dari Tifach ke Ksar Africanu adalah fase tanpa tembok, dengan ladang dan infestasi sorgum pada gandum dan jelai." {cite:nuzhat-al-mushtaq-2002 scan p. 295}.
+Yaqut berkata: "Sebuah kota abadi di Ifriqiya, menjulang tinggi dan disebut Tifash yang Tidak Adil." {cite:mujam-al-buldan-sader-1995 vol. 2 p. 66}, dan dia melengkapi deskripsinya: "Dan dia berada di kaki gunung." {cite:mujam-al-buldan-sader-1995 vol. 2 p. 66}.
 
-Jarak-jarak ini menunjukkan bahwa Tifach berada di jalan yang menghubungkan Bejaia, Guelma, dan Chlaat Bishr. {cite:nuzhat-al-mushtaq-2002 p. 260}
-
-Yaqut al-Hamawi menyebut namanya dengan huruf 'sh' berlampu, menggambarkannya sebagai kota abadi di kota Afrika yang menjulang tinggi. {cite:mujam-al-buldan-yaqut p. 846}
+## Catatan untuk Penyidik
+- Dalam teks survei dari Nuzhat al-Mushtaq, angka "15" di dalam kalimat, dan "Basain" dari Basateen kemungkinan besar, serta "Ibsabat Hamma" didistorsi; mereka dihafal secara verbatim.
+- Teks Kamus Negara dalam berkas memuat tanda kutipan «~~» dan nomor halaman Latin di antara kata «farm» dan «many»; kutipan dipotong di kedua sisi tanda untuk menghindari penyisipan teks Latin ke dalam prosa Arab, dan tanda-tanda tersebut didokumentasikan di sini.
+- Log lokasi menambahkan pengenal eksternal dan sumber geografis; ringkasan hanya berbasis teks.
