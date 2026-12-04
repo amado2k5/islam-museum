@@ -1,0 +1,8 @@
+---
+id: passage/muslim-api-5299
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالحديث
+هذا المقطع هو الحديث رقم 5299 في [[work/sahih-muslim|صحيح مسلم]] بحسب ترقيم مستودع hadith-api. {cite:hadith-api-fawazahmed0 ara-muslim 5299} ويقع في «كتاب الأشربة» بحسب تقسيم المستودع، ورقمه في ذلك القسم 173. {cite:hadith-api-fawazahmed0 ara-muslim 5299} ورقمه في ترقيم محمد فؤاد عبد الباقي 2032. {cite:hadith-api-fawazahmed0 ara-muslim 5299}

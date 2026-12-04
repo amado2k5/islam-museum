@@ -1,0 +1,8 @@
+---
+id: passage/muslim-api-5042
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالحديث
+هذا المقطع هو الحديث رقم 5042 في [[work/sahih-muslim|صحيح مسلم]] بحسب ترقيم مستودع hadith-api. {cite:hadith-api-fawazahmed0 ara-muslim 5042} ورقمه في ترقيم محمد فؤاد عبد الباقي 1950. {cite:hadith-api-fawazahmed0 ara-muslim 5042}

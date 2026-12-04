@@ -1,0 +1,8 @@
+---
+id: passage/muslim-api-7038
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالحديث
+هذا المقطع هو الحديث رقم 7038 في [[work/sahih-muslim|صحيح مسلم]] بحسب ترقيم مستودع hadith-api. {cite:hadith-api-fawazahmed0 ara-muslim 7038} ويقع في «كتاب صفات المنافقين وأحكامهم» بحسب تقسيم المستودع، ورقمه في ذلك القسم 15. {cite:hadith-api-fawazahmed0 ara-muslim 7038} ورقمه في ترقيم محمد فؤاد عبد الباقي 2780. {cite:hadith-api-fawazahmed0 ara-muslim 7038}

@@ -1,0 +1,8 @@
+---
+id: passage/muslim-api-7525
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالحديث
+هذا المقطع هو الحديث رقم 7525 في [[work/sahih-muslim|صحيح مسلم]] بحسب ترقيم مستودع hadith-api. {cite:hadith-api-fawazahmed0 ara-muslim 7525} ويقع في «كتاب التفسير» بحسب تقسيم المستودع، ورقمه في ذلك القسم 3. {cite:hadith-api-fawazahmed0 ara-muslim 7525} ورقمه في ترقيم محمد فؤاد عبد الباقي 3017. {cite:hadith-api-fawazahmed0 ara-muslim 7525}

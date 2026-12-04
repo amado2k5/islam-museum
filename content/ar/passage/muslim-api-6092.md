@@ -1,0 +1,8 @@
+---
+id: passage/muslim-api-6092
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالحديث
+هذا المقطع هو الحديث رقم 6092 في [[work/sahih-muslim|صحيح مسلم]] بحسب ترقيم مستودع hadith-api. {cite:hadith-api-fawazahmed0 ara-muslim 6092} ويقع في «كتاب الفضائل» بحسب تقسيم المستودع، ورقمه في ذلك القسم 150. {cite:hadith-api-fawazahmed0 ara-muslim 6092} ورقمه في ترقيم محمد فؤاد عبد الباقي 2349. {cite:hadith-api-fawazahmed0 ara-muslim 6092}
