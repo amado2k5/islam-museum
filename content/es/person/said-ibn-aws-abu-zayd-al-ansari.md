@@ -2,11 +2,11 @@
 id: person/said-ibn-aws-abu-zayd-al-ansari
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/said-ibn-aws-abu-zayd-al-ansari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/said-ibn-aws-abu-zayd-al-ansari.md}
 ---
 ## Visión general
-Abu Zayd Sa'id ibn Aws ibn Thabit al-Ansari al-Khazraji, filólogo, gramático y transmisor. Tomó lengua, gramática, recitación y hadiz de los eruditos de su época, y escribió obras sobre lengua {cite:mawsuat-a3lam-ulama-adaba}.
+Abu Zayd Sa'id ibn Aws ibn Thabit al-Ansari al-Khazraji, filólogo, gramático y transmisor. Tomó lengua, gramática, recitación y hadiz de los eruditos de su época, y escribió obras sobre el lenguaje {cite:mawsuat-a3lam-ulama-adaba}.
 
 ## Fechas
 Nació alrededor del año 122 H (740 d.C.) y murió alrededor del 215 H (830 d.C.). La enciclopedia señala que las fuentes difieren en el año de su nacimiento. Ambas fechas necesitan una fuente adicional {cite:mawsuat-a3lam-ulama-adaba}.

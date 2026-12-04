@@ -2,8 +2,8 @@
 id: person/saleh-al-maghamsi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/saleh-al-maghamsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/saleh-al-maghamsi.md}
 ---
 ## Resumen
 Saleh bin Awad al-Maghamsi es un erudito, predicador y exegeta del Corán saudí, nacido el 17 de noviembre de 1963, correspondiente al 1 de Rajab de 1383 H. Es conocido por sus lecciones de interpretación del Corán en la mezquita Quba de Medina, publicadas en cinco álbumes bajo el título Ta'ammulat Qur'aniyya (Reflexiones coránicas), y por programas televisados de exégesis y predicación en varios canales árabes. {cite:wikipedia-saleh-al-maghamsi-en} {cite:wikipedia-saleh-al-maghamsi-ar}
