@@ -2,11 +2,11 @@
 id: concept/mabadi-ilaj-al-ikhtilaj
 lang: es
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-es-2026-11-19, source: content/en/concept/mabadi-ilaj-al-ikhtilaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/mabadi-ilaj-al-ikhtilaj.md}
 ---
-## Gradación del tratamiento
-El ikhtilaj recurrente se fomenta con compresas calentadas; si desaparece, bien; si no, se usan aceites disolventes, comenzando por el más débil hacia el más fuerte; si desaparece, bien; si no, se da el laxante, y después se mantiene la unción del órgano con fármacos calentantes ⁦(los nombres de los aceites y de los fármacos y sus propiedades consideradas no se recogen)⁩ {cite:canon-ibn-sina-print-v2 p.160}
+## Gradiente de procesamiento
+La mezcla repetida se estimula mediante compresas calientes; si se limpia, bien; si no se eliminan, se utilizan aceites disueltos, que van del más débil al más fuerte; si se filtran, bien; si no se limpian, se administran laxantes; luego el órgano se traga con medicamentos para calefacción (no menciones los nombres de aceites, medicamentos ni sus propiedades calculadas). {cite:canon-ibn-sina-print-v2 p.160}
 
-## Lo que se evita, y el cierre del fann
-No toma agua helada, ni mucho vino, ni lo que es flatulento y enfriante; su tratamiento se acerca al tratamiento de sus hermanas, y con estas palabras el libro cierra el discurso sobre los trastornos posturales: en cuanto a los tumores, las soluciones de continuidad y lo demás, se aplazan al Libro Cuarto ⁦(el cierre que el propio libro hace del Fann 2)⁩ {cite:canon-ibn-sina-print-v2 p.160}
+## Qué evitar, y el ventilador está cerca
+No bebe agua helada, ni mucho vino, ni gases ni refrigerante; su tratamiento se acerca al de sus hermanas. Con estas palabras, el libro concluye el discurso sobre trastornos posturales: En cuanto a tumores, las soluciones de continuidad y el resto, se posponen al cuarto libro (la conclusión del libro especial 2 de Van) {cite:canon-ibn-sina-print-v2 p.160}
