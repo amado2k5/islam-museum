@@ -2,13 +2,16 @@
 id: person/al-firuzabadi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-firuzabadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-firuzabadi.md}
 ---
-## Visión general
-Majd al-Din Muhammad ibn Ya'qub ibn Ibrahim ibn 'Umar al-Firuzabadi, lexicógrafo-erudito shafi, nació —según al-Sakhawi— en Rabi' 729 H en Kazerun y se crió allí; memorizó el Corán a los siete, se trasladó a los ocho a Shiraz tomando cartas y lengua de su padre y sus eruditos, luego fue a Irak, entrando en Wasit y luego en Bagdad, donde estudió bajo la tutela de su qadi al-Sharaf Abd Allah ibn Baktash, maestro en la Nizamiyya, y ocupó cátedras y cargos dotados allí. {cite:shadharat-dhahab v.9 p.185}
+## Resumen
+Majd al-Din Muhammad ibn Ya'qub ibn Ibrahim ibn Umar al-Fayruzabadi: el lingüista shafií y distinguido erudito. Al-Sakhawi dijo: Nació en Rabi' del año setecientos veintinueve en Kazeroon y creció allí. Memorizó el Corán a los siete años, se trasladó a Shiraz a los ocho, donde aprendió literatura y lengua de su padre y sus eruditos. Luego se trasladó a Irak, entró en Wasit y después en Bagdad, donde estudió bajo la tutela del juez honorario Abdullah ibn Baktash, maestro de la Nizamiyya, y ocupó el cargo de maestro y exportador. {cite:shadharat-dhahab v.9 p.185}
 
-Sus méritos se multiplicaron y sus alumnos con ellos — al-Safadi, Ibn 'Aqil, al-Isnawi e Ibn Hisham transmitieron de él; vino a El Cairo y estudió con sus eruditos, viajó por las tierras orientales y sirias, entró en Anatolia y la India, conoció a muchos eruditos y heredó mucho de ellos; su mashikha recoge los Seis Libros, el Sunan de al-Bayhaqi, el Musnad de Ahmad, el Sahih de Ibn Hibban y el Musannaf de Ibn Abi Shayba, entre innumerables shaykhs. {cite:shadharat-dhahab v.9 p.185}
+Sus virtudes y quienes aprendieron de él fueron numerosas. Entre quienes estudiaron con él estaban Al-Safadi, Al-Fahama Ibn Aqil, Al-Jamal Al-Isnawi e Ibn Hisham. Luego vino a El Cairo y estudió con sus eruditos, viajó a los países orientales y levantinos, entró en los Romanos y la India, conoció a un grupo de eruditos y aprendió mucho de ellos que sus maestros recopilaron. Entre ellos hay narraciones de los Seis Libros, Sunan Al-Bayhaqi, Musnad Ahmad, Sahih Ibn Hibban, el Musannaf de Ibn Abi Shaybah y muchas otras obras de muchos jeques. {cite:shadharat-dhahab v.9 p.185}
 
 ## En el archivo de autoridad de la Biblilissima
-El archivo de autoridad biblica francesa registra a esta persona bajo el identificador Q12187 con la forma «Muḥammad ibn Yaʿqūb al- Fīrūzābādī (1329-1415)», el formulario incluye los años de nacimiento y fallecimiento según los indica el archivo. {cite:biblissima Q12187}
+El archivo de referencia francés Biblissima registra esta bandera bajo el ID Q12187 bajo el nombre de "Muḥammad ibn Yaʿqūb al- Fīrūzābādī (1329-1415)", y el formato incluye los años de nacimiento y fallecimiento según lo proporcionado en el archivo. {cite:biblissima Q12187}
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta menciona que fue Abu Tahir Muhammad ibn Ya'qub al-Fayruzabadi nacido en 729 H, uno de los eruditos del siglo VIII AH y uno de los imanes lingüísticos que publicaron Linguistic Sciences {cite:islamenc 108/10402}.

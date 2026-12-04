@@ -2,15 +2,15 @@
 id: person/al-hajjam-al-idrisi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-hajjam-al-idrisi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-hajjam-al-idrisi.md}
 ---
-## Visión general
-Al-Hasan ibn Muhammad ibn al-Qasim ibn Idris al-Idrisi, titulado al-Hajjam. Ibn Khaldun lo describe como audaz y valiente. Se levantó en Fez en el año 313 H y mató a su gobernador Rayhan al-Kutami, y la gente se reunió para darle lealtad. {cite:tarikh-ibn-khaldun-ibar}
+## Resumen
+Al-Hasan ibn Muhammad ibn al-Qasim ibn Idris al-Idrisi, apodado al-Hajjam. Ibn Khaldun lo describe como un hombre valiente y valiente. Se rebeló en Fez en el año 313 H, matando a su gobernador, Rihana al-Kutami, y al pueblo reunido para jurarle lealtad. {cite:tarikh-ibn-khaldun-ibar}
 
 ## La batalla de Wadi al-Matahin
-Musa ibn Abi al-Afiya salió a combatirle, y avanzaron el uno contra el otro en la llanura de Adhad entre Taza y Fez, conocida ese día como el Wadi al-Matahin. La guerra se volvió feroz y el resultado fue a favor de Ibn Abi al-Afiya, por lo que al-Hasan regresó a Fez. {cite:tarikh-ibn-khaldun-ibar}
+Musa ibn Abi al-Afiyyah salió a combatirlo, y marcharon hacia Fath Adadh entre Taza y Fez, entonces conocido como el Valle de los Molinos. La guerra se intensificó y el destino recayó sobre Ibn Abi al-Afiyah, por lo que al-Hasan regresó a Fez. {cite:tarikh-ibn-khaldun-ibar}
 
-Entonces su agente sobre el banco Qarawiyyin, Hamid ibn Hamdan al-Hamdani, le traicionó y le cedió a Ibn Abi al-Afiya el control de la ciudad. Ibn Khaldun dice que fue el último de los reyes idrisidas en el Magreb. {cite:tarikh-ibn-khaldun-ibar}
+Entonces su gobernador sobre los Qarawiyyin, Hamid ibn Hamdan al-Hamdani, le traicionó, y Ibn Abi al-'Afiyya pudo abandonar la ciudad. Ibn Khaldun menciona que fue el último rey idrisida en el Magreb. {cite:tarikh-ibn-khaldun-ibar}
 
-La fecha de fallecimiento del museo es aproximada, alrededor del año 318 H (930 d.C.). Se deriva de la caída de Fez y necesita una fuente adicional.
+La fecha de su muerte en los datos es aproximada, alrededor del 318 H (930 d.C.), y se deriva de la caída de Fez y requiere una fuente adicional.
