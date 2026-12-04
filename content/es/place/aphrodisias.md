@@ -2,11 +2,11 @@
 id: place/aphrodisias
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/aphrodisias.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/aphrodisias.md}
 ---
 ## Visión general
-Pleiades registra Aphrodisias como una antigua ciudad griega en Caria, notable sobre todo por el estado de su conservación arqueológica; su entrada en el directorio la sitúa cerca de Geyre, en Turquía. {cite:pleiades 638753}
+La Pléyades Afrodisias está registrada como una antigua ciudad griega en Caria, especialmente conocida por su conservación arqueológica; la Guía de Evidencias la sitúa cerca de Gyir, en Turquía. {cite:pleiades 638753}
 
-## En el gazetario de Pleiades
-Pleiades, el gazetario abierto de lugares antiguos, enumera este lugar bajo el título «Aphrodisias» (Pleiades n.º 638753), clasificado como asentamiento, con actividad atestiguada desde 550 a. C. hasta 2099 d. C. Entre los nombres que registra figuran «Aphrodisias» (Ἀφροδισιάς), «Ninoe» y «Stauropolis». Su descripción lo llama ciudad griega de Caria, notable por el estado de su conservación arqueológica, y señala que el sitio fue inscrito en la Lista del Patrimonio Mundial de la UNESCO en julio de 2017. {cite:pleiades 638753}
+## En el boletín de las Pléyades
+Las Pléyades, el registro abierto de yacimientos antiguos, listan este lugar bajo el título de 'Aphrodicias' (Pléyades nº 638753), clasificado como asentamiento, con actividad documentada desde el 550 a.C. hasta el 2099 d.C. Entre los nombres registrados en el yacimiento se encuentran 'Afrodesias' (Ἀφροδισιάς), 'Niño' y 'Staurópolis'. Se describió como una ciudad griega llamada Caria, conocida por su conservación arqueológica, y se señaló que el sitio fue inscrito en la Lista del Patrimonio Mundial de la UNESCO en julio de 2017. {cite:pleiades 638753}

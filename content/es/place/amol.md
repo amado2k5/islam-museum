@@ -2,8 +2,24 @@
 id: place/amol
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/amol.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/amol.md}
 ---
-## En el Mu'jam al-Buldan de Yaqut
-Yaqut afirma que Amul, con una damma en la mim y lam, es el nombre de la ciudad más grande de Tabaristán en la llanura, ya que Tabaristán es a la vez llanura y montaña, y la sitúa en el cuarto clima. Indica que se encuentra a dieciocho farsakhs de Sariya, doce de al-Ruyan y veinte de Salus, en el lado de Gilan. Relata que allí se fabrican alfombras de oración y tapices finos de Tabari, que cuando sus habitantes se convirtieron al Islam, era un puesto de guarnición de dos mil hombres, y que de allí procedían muchos eruditos, generalmente llamados al-Tabari por Tabaristán, entre ellos Abu Jafar Muhammad ibn Jarir al-Tabari, autor del famoso comentario e historia, cuyo origen y nacimiento se remontan a Amul y que falleció en el año 310 de la Hégira. Añade que el sermón del viernes se pronunciaba en esta ciudad y en todo Tabaristán, y que sus ingresos se enviaban a Khwarazmshah Ala al-Din Muhammad ibn Tikish hasta que huyó de los tártaros en el año 617 de la Hégira. La distingue de Amul en el Jayhun (Oxus), una ciudad diferente. {cite:mujam-al-buldan-sader-1995 1 p.57} {cite:mujam-al-buldan-sader-1995 1 p.58}
+
+## Resumen
+Amul es el nombre de la mayor ciudad de Tabaristán en la llanura; dieciocho farsakhs a Sari, doce a al-Ruyan y veinte a Salus; Allí se fabrican alfombras y alfombras finas de Tabari; sus primeros habitantes musulmanes fueron una milicia de dos mil hombres, y de ella surgió Abu Ja'far al-Tabari, historiador del mundo.
+
+## Ubicación y contexto
+Amul aparece en el Mu'jam al-Buldan en el cuarto clima, en una descripción completa que indica sus distancias respecto a las ciudades de Tabaristán y los eruditos que produjo. Su emplazamiento se encuentra en la llanura de Tabaristán (actual Mazandaran) en el Caspio, y hoy es Amol.
+
+## En los textos
+Yaqut escribe: «con damma en el mim y el lam: el nombre de la ciudad más grande de Tabaristán en la llanura, pues Tabaristán es a la vez llanura y montaña» {cite:mujam-al-buldan-sader-1995 1 p.56}.
+Completa sus distancias: "farsakhs. Hemos mencionado la noticia de su conquista en Tabaristán — basta con ello — y en Amul se fabrican alfombras y alfombras finas de Tabari, siendo sus primeros habitantes musulmanes una milicia de dos mil hombres {cite:mujam-al-buldan-sader-1995 1 p.56}.
+Nombra a sus eruditos: "allí se fabricaron la Tabariyya y finas alfombras, sus primeros habitantes musulmanes una milicia de dos mil hombres, y de ello surgió Abu Ja'far Muhammad ibn Jarir al-Tabari, autor de la historia de los mensajeros y reyes, nacido allí, fallecido en el año 310 H" {cite:mujam-al-buldan-sader-1995 1 p.56}.
+
+## Notas curatoriales
+- Yaqut convierte a Tabaristán tanto en llanura como en montaña, Amul en "la ciudad más grande de su llanura"; su emplazamiento moderno, Amol en Mazandaran, coincide.
+- «السجادات الطبريّة» en la entrada hay alfombras tejidas al estilo tabaristán, y las finas alfombras figuran entre sus fabricantes.
+- Abu Ja'far al-Tabari nació en Amul y murió en el año 310 H, según la entrada; el registro general lo conoce como el historiador de las clases.
+- "Sus primeros habitantes musulmanes fueron una milicia de dos mil hombres" es un informe de conquista transmitido en la entrada; el texto de la conquista no se leyó en este paso.
