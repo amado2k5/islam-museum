@@ -2,8 +2,8 @@
 id: job/muhtasib
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/job/muhtasib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/job/muhtasib.md}
 ---
 ## Özet
 Muhtasib, hisbah'tan sorumlu görevlidir; yani kamu işlerinde iyiliği emreten ve kötülüğü engelleyen bir görevlidir. Pazarları, teraziyi, ölçüleri ve fiyatları denetler, kamu düzeni ve ahlakı sağlar. Hukukçular, hisbahı Müslümanlar için toplu bir görev olarak görmüştür ve muhtasibin bunu yapmak zorunda olduğu için özel bir yükümlülüktür. {cite:tdv-hisbe}
@@ -61,3 +61,6 @@ Site ve ek, araçlar ve kayıtlar, toplantılar ve konferanslar, seyahatler ve f
 
 ## Kaynaklar
 - TDV İslâm Ansiklopedisi، «HİSBE»، جنكيز كالَك، وأ. س. بازمي أنصاري، وضياء كازيجي. {cite:tdv-hisbe}
+
+## Daha ayrıntılı
+Muhtasib pazarın kendisinin efendisiydi: ölçü ve terazilerle, ekmek, et ve yağ fiyatları, bozulmuş mallar, kapalı yollar, hamamlar ve kamu ahlakı — iyiliği emretip kötülüğü engelleme ayeti altında (Al Imran 104) pazara uygulanmıştır. Sanat kitapları (İbn Teymiyye'nin 'Hisbah'ı ve al-Shizari'nin 'Nihayat al-Ratbah'ı) ona denetim, uyarma, ceza cezası verme ve yıkma yetkisi verdi — kırbaçlama veya hapis değil; bunlar hakim ve hükümdara aittir. Ömer pazarının gözetmeninden (rivayetlerde Medine pazarı üzerinde el-Şifa bint Abdullah) tanınmış bir Abbasi pozisyonuna kadar, muhtasib vatandaşların devletin ahlaki otoritesi ile günlük buluşmasıydı.
