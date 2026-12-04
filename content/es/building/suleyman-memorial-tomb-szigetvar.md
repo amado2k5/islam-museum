@@ -2,13 +2,12 @@
 id: building/suleyman-memorial-tomb-szigetvar
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-status:
-  review: published
-provenance: { generated_by: "Claude Code (spanish lane, wave 8)", model: "claude-sonnet-5-5", run: "spanish-w8-2026-11-18", source: "content/en/building/suleyman-memorial-tomb-szigetvar.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/building/suleyman-memorial-tomb-szigetvar.md}
 ---
 ## Visión general
-Süleyman el Magnífico murió en su tienda durante su decimotercera y última campaña, el asedio de Szigetvár, un día antes de que cayera la fortaleza, el 8 de septiembre de 1566; su muerte se mantuvo en secreto para mantener unido al ejército, y sus entrañas embalsamadas fueron enterradas donde había estado su tienda. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155} Tras la conquista se levantó sobre ellas una tumba conmemorativa, con una sala de oración al lado y pabellones y cuarteles alrededor, rodeada por una muralla de madera y un foso de agua como reducto. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155}
+El sultán Solimán el Magnífico murió en su tienda durante su decimotercera y última campaña, el asedio de Segetoir, un día antes de que la fortaleza fuera capturada, el 8 de septiembre de 1566. Su muerte se guardó para preservar la cohesión del ejército, y sus entrañas fueron momificadas y enterradas en el lugar de su tienda. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155} Tras la captura de la fortaleza, se construyó un mausoleo conmemorativo donde fueron enterrados los restos. Junto a ésta hay una mezquita, rodeada de tekkiyas y cuarteles, luego rodeada por un muro de madera y un foso de agua, convirtiéndose en fortaleza. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155}
 
-## Historia
-Después de 1683 los austríacos se apoderaron del lugar, usaron la mezquita como iglesia durante un tiempo y luego lo demolieron todo, y su emplazamiento quedó olvidado durante tres siglos. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155} En 2012 la Agencia Turca de Cooperación y Coordinación (TİKA) y la ciudad de Szigetvár acordaron buscarlo, y los equipos turco y húngaro que excavaron en la colina del Viñedo en 2015-17 encontraron los cimientos de una mezquita, una tumba y un pabellón y numerosos hallazgos otomanos de piedra, metal y cerámica; está previsto un museo para exponerlos. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155}
+## Su historia
+Después de 1683, los austríacos ocuparon el santuario, convirtieron la mezquita en iglesia durante un tiempo y luego la demolieron por completo, dejando su ubicación olvidada durante tres siglos. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155} En 2012, la Agencia Turca de Cooperación y Coordinación (TIKA) y el municipio de Segutwar firmaron un acuerdo para determinar su ubicación. Las excavaciones realizadas por equipos turcos y húngaros en Tell al-Krum entre 2015 y 2017 revelaron los cimientos de una mezquita, un mausoleo, un tekkiyeh y muchas piezas otomanas de piedra, metal y cerámica, y está previsto un museo para exhibirlos. {cite:yilmaz-ottoman-architecture-hungary-2024 p. 155}

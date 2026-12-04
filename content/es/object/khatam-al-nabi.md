@@ -2,18 +2,18 @@
 id: object/khatam-al-nabi
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/object/khatam-al-nabi.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/object/khatam-al-nabi.md}
 ---
 ## Visión general
-Un sello de plata grabado con «Muhammad, Mensajero de Dios» en tres líneas: «Muhammad» en una línea, «Mensajero» en otra y «Dios» en otra. [[person/muhammad|El Profeta]] lo mandó hacer cuando quiso escribir a un grupo de no árabes, y se le dijo que no aceptan ninguna carta que no esté sellada. {cite:sahih-al-bukhari 5872}
+Un sello de plata grababa "Muhammad, Messenger of God" en tres líneas: "Muhammad" en una línea, "Mensajero" en una y "Dios" en una. [[person/muhammad|El Profeta]] la hizo cuando quiso escribir a un grupo de no árabes, y le dijeron que no aceptaban ninguna carta que no estuviera sellada. {cite:sahih-al-bukhari 5872}
 
 ## Descripción
-El engaste del anillo era de plata, y miraba hacia el interior de su palma. {cite:sahih-al-bukhari 5870}
+El bisel del anillo era de ella, y miraba hacia el interior de su palma. {cite:sahih-al-bukhari 5870}
 
-Ibn Umar relata que primero hizo un anillo de oro; cuando la gente hizo lo mismo, lo arrojó y dijo: «No volveré a usarlo jamás», y luego tomó uno de plata. {cite:sahih-al-bukhari 5866}
+Ibn Umar relata que primero hizo un anillo de oro; cuando la gente hizo el mismo, lo tiró y dijo: «Nunca lo volveré a llevar», y luego tomó plata. {cite:sahih-al-bukhari 5866}
 
-## Después de su muerte
-Después de él lo llevó [[person/abu-bakr|Abu Bakr]], luego [[person/umar-ibn-al-khattab|Umar]], luego [[person/uthman-ibn-affan|Uthman]], hasta que se le cayó a Uthman en el pozo de Aris. {cite:sahih-al-bukhari 5866}
+## Tras su muerte
+Después de él, [[person/abu-bakr|Abu Bakr]] Lo llevaba puesto, entonces [[person/umar-ibn-al-khattab|Umar]], entonces [[person/uthman-ibn-affan|Uthman]], hasta que cayó de Uthman al pozo de Aris. {cite:sahih-al-bukhari 5866}
 
-Abu Bakr también selló con él una carta dirigida a Bahréin cuando accedió al califato. {cite:sahih-al-bukhari 3106}
+Abu Bakr también selló una carta a Baréin con ella cuando sucedió al califato. {cite:sahih-al-bukhari 3106}
