@@ -1,0 +1,87 @@
+{
+ "scenario": "chapter 1 — The Failing Canal",
+ "seed": 3,
+ "policy": "balanced",
+ "commands": 67,
+ "outcome": "won",
+ "seasons": 24,
+ "households": 394,
+ "welfare": 68,
+ "treasury": 127,
+ "outcomeDialogShown": true,
+ "upgradedPlots": [
+  10,
+  9,
+  6,
+  3,
+  1,
+  12,
+  2
+ ],
+ "upgradedKinds": [
+  "bath",
+  "farm",
+  "granary",
+  "house",
+  "market",
+  "school",
+  "workshop"
+ ],
+ "everyUpgradeKindUsed": true,
+ "missingUpgradeKinds": [],
+ "plots": [
+  "0:farm",
+  "1:bath*",
+  "2:workshop*",
+  "3:market*",
+  "4:house",
+  "5:farm",
+  "6:granary*",
+  "7:farm",
+  "8:house",
+  "9:farm*",
+  "10:house*",
+  "11:house",
+  "12:school*",
+  "13:school",
+  "14:house",
+  "15:farm",
+  "16:farm",
+  "17:farm",
+  "18:house",
+  "19:house",
+  "20:house",
+  "21:bath",
+  "22:house",
+  "23:house",
+  "25:bath",
+  "27:house",
+  "28:school",
+  "30:house",
+  "39:farm"
+ ],
+ "info": {
+  "drawCalls": 379,
+  "triangles": 2718622,
+  "geometries": 130,
+  "textures": 66,
+  "cpuRenderMs": 9.299999952316284,
+  "engine": "three r187 webgpu",
+  "pixels": [
+   1920,
+   1080
+  ],
+  "walkers": 178,
+  "kitFigures": 39,
+  "modelFailures": [],
+  "frames": 5602
+ },
+ "shots": [
+  "chapter1-year-3.png",
+  "chapter1-year-5.png"
+ ],
+ "consoleErrors": [],
+ "consoleWarnings": [
+  "Calling [RenderPassEncoder (unlabeled)].Draw with an index count of 0 is unusual."
+ ]
+}

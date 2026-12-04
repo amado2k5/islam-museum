@@ -1,0 +1,160 @@
+{
+ "base": "http://127.0.0.1:4420/golden-age/",
+ "measured": "2026-12-04T02:35:24.204Z",
+ "machine": "the developer's machine, CPU throttled 4x through CDP; not one of the minimum machines, and passes no gate by itself",
+ "browser": "chrome 158.0.8127.108",
+ "qualities": [
+  {
+   "quality": "low",
+   "viewport": "1280x800",
+   "cpuThrottle": 4,
+   "coldLoads": [
+    {
+     "run": 0,
+     "firstFrameMs": 18,
+     "readyMs": 793
+    },
+    {
+     "run": 1,
+     "firstFrameMs": 22,
+     "readyMs": 752
+    },
+    {
+     "run": 2,
+     "firstFrameMs": 19,
+     "readyMs": 752
+    }
+   ],
+   "steady30s": {
+    "frames": 3595,
+    "durationMs": 30007.7,
+    "meanMs": 8.347,
+    "p50Ms": 8.3,
+    "p95Ms": 9.2,
+    "p99Ms": 9.3,
+    "maxMs": 16.9,
+    "minMs": 7.3,
+    "over16_7": 1,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 119.803
+   },
+   "seasonEnd": {
+    "windowNote": "frames from just before the season's commands through ten seconds after the season turned",
+    "dispatchMs": 453,
+    "seasonWallMs": 0,
+    "season": 1,
+    "outcome": "playing",
+    "frames": {
+     "frames": 1176,
+     "durationMs": 10457.6,
+     "meanMs": 8.893,
+     "p50Ms": 8.3,
+     "p95Ms": 9.2,
+     "p99Ms": 17.4,
+     "maxMs": 192.5,
+     "minMs": 7.3,
+     "over16_7": 14,
+     "over33_3": 7,
+     "over50": 3,
+     "avgFps": 112.454
+    }
+   },
+   "heapMb": 90,
+   "listeners": 26,
+   "renderer": {
+    "drawCalls": 166,
+    "triangles": 1303661,
+    "geometries": 109,
+    "textures": 49,
+    "cpuRenderMs": 6.900000095367432,
+    "engine": "three r187 webgpu",
+    "pixels": [
+     1280,
+     800
+    ],
+    "walkers": 30,
+    "kitFigures": 34,
+    "modelFailures": [],
+    "frames": 7173
+   },
+   "pageErrors": []
+  },
+  {
+   "quality": "high",
+   "viewport": "1280x800",
+   "cpuThrottle": 4,
+   "coldLoads": [
+    {
+     "run": 0,
+     "firstFrameMs": 20,
+     "readyMs": 761
+    },
+    {
+     "run": 1,
+     "firstFrameMs": 20,
+     "readyMs": 745
+    },
+    {
+     "run": 2,
+     "firstFrameMs": 18,
+     "readyMs": 750
+    }
+   ],
+   "steady30s": {
+    "frames": 2460,
+    "durationMs": 30008.3,
+    "meanMs": 12.198,
+    "p50Ms": 9.1,
+    "p95Ms": 17.3,
+    "p99Ms": 17.6,
+    "maxMs": 25.6,
+    "minMs": 7.3,
+    "over16_7": 472,
+    "over33_3": 0,
+    "over50": 0,
+    "avgFps": 81.977
+   },
+   "seasonEnd": {
+    "windowNote": "frames from just before the season's commands through ten seconds after the season turned",
+    "dispatchMs": 363,
+    "seasonWallMs": 0,
+    "season": 1,
+    "outcome": "playing",
+    "frames": {
+     "frames": 786,
+     "durationMs": 10375.7,
+     "meanMs": 13.201,
+     "p50Ms": 15.8,
+     "p95Ms": 17.5,
+     "p99Ms": 25.7,
+     "maxMs": 108.4,
+     "minMs": 7.3,
+     "over16_7": 172,
+     "over33_3": 6,
+     "over50": 4,
+     "avgFps": 75.754
+    }
+   },
+   "heapMb": 97.1,
+   "listeners": 26,
+   "renderer": {
+    "drawCalls": 325,
+    "triangles": 2008306,
+    "geometries": 109,
+    "textures": 64,
+    "cpuRenderMs": 11.599999904632568,
+    "engine": "three r187 webgpu",
+    "pixels": [
+     1280,
+     800
+    ],
+    "walkers": 30,
+    "kitFigures": 34,
+    "modelFailures": [],
+    "frames": 4843
+   },
+   "pageErrors": []
+  }
+ ]
+}
