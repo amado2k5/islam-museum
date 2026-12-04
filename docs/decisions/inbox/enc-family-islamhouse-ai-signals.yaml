@@ -1,0 +1,15 @@
+id: enc-family-islamhouse-ai-signals
+lane: "enc-family"
+class: "licence"
+modality: "website"
+question: "IslamHouse.com's robots.txt states search=yes, ai-train=no, use=reference and names AI crawlers (ClaudeBot, anthropic-ai and others) as disallowed. May the museum read the site's documented public API v3 and drafts of facts in its own words with AI assistance, given the founder already ruled the site a trusted source on 2 Dec 2026?"
+options:
+  - "Yes, via the documented public API v3 (its public key is published for free use), facts only, no training, use as reference"
+  - "No, pointer tier only: record catalogue ids but do not read item contents"
+  - "Ask the operator (admin@islamhouse.com) first"
+evidence:
+  - "robots.txt read 4 Dec 2026: Content-Signal search=yes, ai-train=no, use=reference; the signals are an express reservation of rights under EU Directive 2019/790 article 4 (text in the file)."
+  - "The API portal (developers.islamhouse.com) states the key is free to use; the hub README on GitHub allows use for search, indexing, RAG and AI assistants provided the original text is not altered and the source is cited."
+  - "The museum uses models only in the building phase to draft facts, never to train a model on the site's content."
+proposed_action: "Proceed with option 1 for catalogue and facts (reference use, no training), reading only the API and the sitemap, never page scraping; hold if the founder prefers option 3."
+source: "enc-family coordinator, 2026-12-04"
