@@ -2,12 +2,12 @@
 id: person/mabad-ibn-kab-ibn-malik
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mabad-ibn-kab-ibn-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mabad-ibn-kab-ibn-malik.md}
 ---
 
 ## Resumen
-Ma'bad ibn Ka'b ibn Malik al-Ansari al-Salami al-Madani, un sucesor de confianza de la tercera generación de la familia, hijo del poeta compañero Ka'b ibn Malik y hermano de Abd Allah ibn Ka'b, guía de su padre; transmitió el relato de la noche de Aqaba de su hermano por parte de su padre {cite:tahdhib-tahdhib p.1050} {cite:ibn-hajar-isaba p.772}.
+Ma'bad ibn Ka'b ibn Malik al-Ansari al-Salami al-Madani, un sucesor de confianza de la tercera generación de la familia, hijo del poeta compañero Ka'b ibn Malik y hermano de Abd Allah ibn Ka'b, guía de su padre; transmitió el relato de la noche de Aqaba de su hermano a través de su padre {cite:tahdhib-tahdhib p.1050} {cite:ibn-hajar-isaba p.772}.
 
 ## Su familia
 Su padre Ka'b ibn Malik al-Ansari, el poeta, fue uno de los nuqaba' de la noche de Aqaba y protagonista de la famosa historia del arrepentimiento; su hermano Abd Allah ibn Ka'b fue uno de los más eruditos de los Ansar y guió a su padre cuando el anciano quedó ciego {cite:ibn-hajar-isaba p.772}. Ma'bad era el más joven de los hermanos {cite:tahdhib-tahdhib p.1050}.

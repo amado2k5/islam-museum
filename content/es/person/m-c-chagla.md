@@ -2,8 +2,8 @@
 id: person/m-c-chagla
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/m-c-chagla.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/m-c-chagla.md}
 ---
 ## Resumen
 Mahommedali Currim Chagla (30 de septiembre de 1900 – 9 de febrero de 1981), conocido como M. C. Chagla, fue un jurista, diplomático y ministro indio. Presidente del Tribunal Supremo de Bombay de 1947 a 1958, posteriormente representó a la India en Washington y Londres antes de incorporarse al gabinete de la Unión, y su autobiografía Roses in December (1973) le convirtió en uno de los jueces indios más conocidos de su siglo. {cite:wikipedia-m-c-chagla-en} {cite:wikidata-m-c-chagla}

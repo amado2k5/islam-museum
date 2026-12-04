@@ -2,15 +2,15 @@
 id: person/kulthum-al-attabi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/kulthum-al-attabi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/kulthum-al-attabi.md}
 ---
 
 ## Visión general
 Kulthum al-Attabi se estableció en Raqqa, y su origen está en la tierra de los Jund de Qinnasrin y los Awasim. Al-Mas'udi lo describe como erudito, culto y elocuente, y como poseedor de una habilidad para la correspondencia que pocos de sus contemporáneos poseían. {cite:muruj-al-dhahab p.408-410}
 
 ## Con al-Ma'mun
-Persuadió a Yahya ibn Aktham para que informara a al-Ma'mun de dónde estaba. Al-Mas'udi relata por sus palabras que la limosna del prestigio es gastarla en al-Musta'in. En la asamblea de al-Ma'mun se hizo una broma sobre su nombre entre él y [[person/ishaq-al-mawsili|Ishaq al-Mawsili]], y según el informe Kulthum le respondió con una respuesta que alegró a los presentes. Uno de sus dichos: «El secretario de un hombre es su lengua, su chambelán es su rostro y su compañero es todo él.» {cite:muruj-al-dhahab p.408-410}
+Persuadió a Yahya ibn Aktham para que informara a al-Ma'mun de dónde estaba. Al-Mas'udi relata por sus palabras que la limosna del prestigio es gastarla en al-Musta'in. En la asamblea de al-Ma'mun se pasó una broma sobre su nombre entre él y [[person/ishaq-al-mawsili|Ishaq al-Mawsili]], y según el informe Kulthum le respondió con una respuesta que deleitó a los presentes. Uno de sus dichos: «El secretario de un hombre es su lengua, su chambelán es su rostro y su compañero es todo él.» {cite:muruj-al-dhahab p.408-410}
 
 ## Enciclopedia del Islam: escritor de cartas, poeta y cortesano
 Abu 'Amr Kulthum ibn 'Amr ibn Ayyub al-'Attabi, cartero y poeta, murió a principios del siglo III/IX. Era descendiente del poeta preislámico 'Amr ibn Kulthum, pertenecía a los taghlib y procedía de las cercanías de Kinnasrin, en el norte de Siria. Se desconocen las fechas de su nacimiento y de su llegada a Bagdad. Ibn Tayfur relata que permaneció un tiempo en Marw y Nishapur para consultar manuscritos persas, lo que sugiere una cultura árabe e iraní dual. {cite:encyclopaedia-of-islam-2 vol. 1 p. 801}

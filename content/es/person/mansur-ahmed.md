@@ -2,8 +2,8 @@
 id: person/mansur-ahmed
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mansur-ahmed.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mansur-ahmed.md}
 ---
 ## Visión general
 Mansur Ahmed es un predicador callejero y debatiente británico, y cofundador y copresentador del canal de YouTube DawahWise junto con Hashim; la página web oficial del proyecto afirma que "DawahWise es un canal de YouTube gestionado por Mansur y Hashim, dedicado a proporcionar educación y abordar cuestiones relevantes para la comunidad musulmana" a través de debates, retransmisiones en directo y vídeos informativos. {cite:dawahwise-website} {cite:youtube-dawahwise}

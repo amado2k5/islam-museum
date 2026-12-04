@@ -2,8 +2,8 @@
 id: person/malalai-of-maiwand
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/malalai-of-maiwand.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/malalai-of-maiwand.md}
 ---
 ## Resumen
 Malalai de Maiwand (1861 – 27 de julio de 1880), también llamada Malala y Malalai Anna, es la heroína popular nacional de Afganistán, de la que se dice que reunió a los combatientes afganos en la batalla de Maiwand durante la Segunda Guerra Anglo-Afgana y que murió allí a la edad de dieciocho o diecinueve años. {cite:wikipedia-malalai-of-maiwand-en}
