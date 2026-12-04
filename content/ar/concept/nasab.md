@@ -1,9 +1,35 @@
 ---
 id: concept/nasab
 lang: ar
-source_lang: id
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-ar-2026-12-02, source: content/id/concept/nasab.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04f", source: "source/fiqh-mawsua-kuwaitiyya-noor-v3, pp. 15653-15660" }
 ---
 ## موجز
-في اللغويات، النسب هو القرابة، وفي المصطلحات، القرابة هي العلاقة بين شخصين من خلال الولادة القريبة أو البعيدة. تختلف هذه العلاقة عن القرابة، والولاء، والقرابة، والزواج، والرضاعة، والعيش معا. لا يجوز الاعتراف بنسل الطفل وأنت تعلم أنه ليس لهم، ولا إنكاره بمعرفة أنه الطفل. النسب يحدد بالزواج الشرعي إذا سمح الحمل، والزواج غير الشرعي إذا تم إتيامه من خلال العلاقات الجنسية والعلاقات مع الرأي العام، وليس بالخيانة. يتم تحديد النسب من خلال السرير والزينة حسب المالكي والشافعي والحنبلي، ومن خلال الاعتراف والأدلة من خلال شهادة رجلين، والتشاور المكثف أمام الأغلبية، وبالقرارات القضائية. أكثر مدة الحمل إثارة للجدل تتراوح بين أربع إلى سنتين، ومن خمسة إلى تسعة أشهر، مع حد أدنى ستة أشهر. يعتبر الاعتراف بالنسب مشروطا. يميز الحنفي بين الرجل الذي يعترف بخمسة أشخاص والمرأة التي تعترف بأربعة. لا يحدد النسب بالتحكيم، وهناك اختلافات في الرأي بشأن اليمين. من آثار النسب بدل النفقة، والميراث، ومنع الزواج، وإهمال الانتقام من الأب، والوصاية. لا يجوز ترك السلالة بعد إثباتها، والإهمال يثبت بواسطة ليعان. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15653} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15654} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15656} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15658} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15660} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15662} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15664} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15666} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15668} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15670} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15672} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15674} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15676} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15677}
+النسب في اللغة مصدر نسب، يقال نسبته إلى أبيه نسباً، أي عزوته إليه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15653}
+وقال ابن السكيت إن النسب يكون من قبل الأب ومن قبل الأم. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15653}
+وفي الاصطلاح هو القرابة، أي الاتصال بين إنسانين بالاشتراك في ولادة قريبة أو بعيدة، وقال المالكية هو الانتساب لأب معين. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15653}
+
+## حقوق النسب
+في النسب حقوق: للولد ليجد أباً يرعاه وينفق عليه، وللأم لأنها تعير بولد لا أب له، وللأب، ولله تعالى. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15655}
+والنسب ليس مالاً، فلا يكون محلاً للبيع ولا للهبة ولا للصدقة ولا للوصية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15656}
+وهو مبني على الاحتياط، فيحرم على الإنسان أن يقر بنسب ولد وهو يعلم أنه ليس منه، كما يحرم عليه نفي ولد وهو يعلم أنه منه، وهما من الكبائر. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15655}
+
+## أسباب النسب
+للنسب سببان: النكاح والاستيلاد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15656}
+وينقسم النكاح إلى صحيح وفاسد، ويلحق بهما الوطء بشبهة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15656}
+واتفق الفقهاء على ثبوت نسب الولد الذي تأتي به المرأة المتزوجة زواجاً صحيحاً، لحديث الولد للفراش الذي خرجه البخاري ومسلم. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15656}
+ويشترط لذلك أن يتصور الحمل من الزوج عادة، وأن تلده الزوجة خلال مدة الحمل، وأقلها ستة أشهر وأقصاها خمس سنوات كما في الموسوعة، وأن يمكن تلاقي الزوجين بعد العقد عند الجمهور. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15656}
+وفي نيل المآرب من كتب الحنابلة أن الولد لا يلحق الزوج إذا أتت به لأكثر من أربع سنين منذ فارقها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15657}
+وعند الحنفية يلحقه الولد لأن العقد الصحيح كاف في ثبوت النسب حتى لو لم يلتقيا. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15657}
+وإذا كان النكاح فاسداً واتصل به دخول حقيقي ثبت النسب باتفاق الفقهاء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15658}
+وذهب جمهور الفقهاء إلى أن الوطء بشبهة يثبت النسب، بخلاف الزنا فإنه لا ظن فيه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15658}
+وقال القاضي أبو يعلى من الحنابلة، وعزاه إلى أبي بكر منهم، إنه لا يلحق به لأنه وطء لا يستند إلى عقد، وقال أحمد إن كل من درأت عنه الحد في وطء ألحقت الولد به. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15658}
+وذهب الفقهاء إلى أنه لا يثبت النسب بالزنا مطلقاً، ويستدل له بحديث الولد للفراش وبأن الزاني ممنوع من الفعل آثم به. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15659}
+ويترتب على الاستيلاد ثبوت النسب إذا أقر السيد بالوطء عند الجمهور، واشترط الحنفية إقراره بأن الولد منه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15659}
+
+## الفراش
+اختلف الفقهاء فيما تصير به الزوجة فراشاً، فذهب جمهور الفقهاء من المالكية والشافعية والحنابلة إلى أن الزوجة تكون فراشاً بعقد الزواج مع إمكان الدخول الحقيقي بها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15660}
+فإن لم يمكن ذلك، كما لو تزوج المغربي مشرقية ولم يفارق واحد منهما وطنه، ثم أتت بولد لستة أشهر أو أكثر لم يلحقه الولد. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15660}
+وقال الشافعية إن الزوجة تكون فراشاً بمجرد الخلوة بها، فإذا ولدت للإمكان من الخلوة لحقه الولد وإن لم يعترف بالوطء. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15657}
+وعند الحنفية يكفي قيام الفراش بالعقد الصحيح بلا دخول، فلو تزوج المغربي مشرقية بينهما مسافة سنة فولدت لستة أشهر منذ تزوجها لحقه الولد، كما في حاشية ابن عابدين. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15657}
