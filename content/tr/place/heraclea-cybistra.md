@@ -2,8 +2,22 @@
 id: place/heraclea-cybistra
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/heraclea-cybistra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/heraclea-cybistra.md}
 ---
-## Yaqut'un ülkeler sözlüğünde
-Yaqut, ismi 'h' harfinde bir kasra ve r' harfinde bir fetha ile düzeltir ve bunun Bizans topraklarında bir şehir olduğunu söyler; Hergla, Romalıların kızı, Al-Rawaz'ın oğlu, Al-Rawaz'ın oğlu, Sam'in oğlu, Nuh'un oğludur. Al-Rashid'in burayı bizzat fethettiği, ardından kuşatma, şiddetli bir savaş sonrası zorla ele geçirdiği ve halkı ezilene kadar ateş ve yağla bombalandığı da anlatılır. {cite:mujam-al-buldan-sader-1995 5 p.398} Ayrıca Ramazan ayında Rakka'ya geldiği ve ne zaman geldiği anlatılır. Kutlandı, şairlerle oturdu ve bu fetih için Ashja al-Sulami'nin bir şiirini besteledi. Onun için on bin dinar sipariş etti ve kimsenin onun ardından şarkı söylememesi gerektiğini söyledi. {cite:mujam-al-buldan-sader-1995 5 p.398} Heraklia'nın esaretinde bir kız çocuğunun yolda olduğunu, bu yüzden Al-Rashid'in bir arkadaşının onu satın aldığını, Rakka'ya götürdüğünü ve Fırat kıyısında Rafka ile Pals arasında bir kale inşa ettiğini, ona Roma diyarındaki Hergla'nın bir metaforu olan Hergla adını verdiğini ekler. Kalıntıları onun zamanına kadar ayakta kalmıştır. {cite:mujam-al-buldan-sader-1995 5 p.399}
+
+## Sonuç
+Herakliya, Romalıların topraklarında yer alan bir şehirdir ve Yaqut'a göre Heraklia bint el-Rum ibn Elifaz ibn Şem ibn Nuh'un adını taşır. El-Reşid tarafından bizzat fethedilmiş ve kuşatma ile şiddetli savaşın ardından zorla fethedilmiştir.
+
+## Konum ve bağlam
+Ülkeler Sözlüğü'nden bu sayfa Heraklia'nın yaygın girişidir; Kapadokya'daki Capaestra kaydı, Yaqut'un Romalıların topraklarındaki Heraklia için genel kaydına dayanır. Giriş, Harun el-Reşid'in kuşatma, şiddetli savaş ve ateş ile yağ attıktan sonra burayı zorla ele geçirdiğini belirtir.
+
+## Metinlerde
+Yaqut şöyle der: "Romalıların topraklarında bir şehir, Romalıların kızı, Elifaz'ın oğlu ve ~~Shem'in oğlu, Nuh'un oğlu Hercula olarak adlandırılmıştır." {cite:mujam-al-buldan-sader-1995 5 p.397}, ve devam ediyor: "Al-Rashid kendisi burayı fethetti ve ~~kuşatma, şiddetli savaş ve ateş ile yağ attıktan sonra zorla ele geçirdi, ta ki halkını yenene kadar." {cite:mujam-al-buldan-sader-1995 5 p.397}.
+
+## Araştırmacılar İçin Notlar
+- Ülkeler Sözlüğü'ndeki 'Herakliya' maddesi, birkaç antik şehir için yaygın bir isimdir; Kapadokya'daki Cappastra kaydı genel kayda dayanır ve tam kaydı okunduğunda Kypistra için ayrı bir giriş ortaya çıkabilir.
+- Anket metninde, iki yere bir işaret ~~ eklenmiştir ve anlamı değiştirmez.
+- Şehrin adı, 'Heraclia bint al-Rum ibn al-Eliphaz ibn ~~Sam ibn Noah' ifadesinden gelir; bu ifade, İslam'ın İslam'ın kökenine dair anlatımıdır ve bağımsız dilsel bir bilgi yoktur.
+- Alıntı içindeki anket metninde bulunan yalvarış formülü, metinde yalvarışların yazılmaması gerektiği kuralına uygun olarak silinmiştir.

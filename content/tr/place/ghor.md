@@ -2,8 +2,20 @@
 id: place/ghor
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/ghor.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/ghor.md}
 ---
-## Yaqut'un ülkeler sözlüğünde
-Yaqut, 'Ghur'u ilk ve ikinci sukununda damma ile ve r' ile biten bir şekilde tanımlar ve bunun Herat ile Gazna arasında, ünlü bir şehri içermeyen geniş ve ıssız bir toprak ve bir eyalet olduğunu belirtir. En büyüğü, krallarının yaşadığı Fairuz Kuh adlı bir kaledir; burada Sam ve Şihabdin ailesi de vardır. Bağdat'tan Ebu el-Kasım Faris ibn Muhammed ibn Mahmud ibn İsa el-Guri ona atfedilir ve Yakut, onun Ghori kökenli olabileceğini söyler; Ahmed ibn Abd al-Khaliq al-Warraq ve Muhammed ibn Muhammed ibn Süleyman el-Bağendi'den rivayet eder, 348 Hicri yılında ölmüş ve güvenilir biriydi. Soyundan gelenler arasında, doğru ve doğru biri olarak tanımlanan İbn al-Bağdadî olarak bilinen Ebu el-Faraj Muhammed bin Faris vardı. Mehdi Camii'nde dikte etti ve 409 H yılında Şaben ayında öldü. {cite:mujam-al-buldan-sader-1995 4 p.218}
+
+## Sonuç
+Ghor, Afganistan'da dağlık bir bölgedir; toprakların kitaplarında bilinen en ünlüsü, "Herat ile Gazna arasında Gurshestan dağlarında büyük bir tahkimat kalesi" olan Firozkuh kalesidir ve bu kale, bu bölgelere ait bir krallığın evidir.
+
+## Konum ve bağlam
+Kayıtta bu topraklar Afganistan'da, Horasan'ın bir parçası olarak kaydedilir; Topraklar Sözlüğü yazılı kayıtta adıyla bağımsız bir giriş belirtmez, ancak bu kayıt, Gazni ve Horasan'ı yöneten Şihabeddin bin Sam ile ünlü Ghor krallarının başkenti Firuzkuh girişi bağlamında geçer; bu bölge Gazni ve Horasan'ı yöneten ~~ ve Hindistan topraklarını yönetmiştir.
+
+## Metinlerde
+Yaqut, Firuzkuh girişinde şöyle der: "Burası Herat ile Gazni arasında Gurashistan dağlarında büyük bir tahkimatlı kaledir. Bu bölgeleri yöneten ~~ krallığının başkentidir. Burası, Gazni ve Horasan'ı yöneten Şihabeddin bin Sam'in topraklarıdır ~~ve Hindistan topraklarını yönetmiştir. O doğru bir adamdı ve kardeşi Giyath al-Din ondan daha büyüktü." {cite:mujam-al-buldan-sader-1995 4 p.283}.
+
+## Araştırmacılar İçin Notlar
+- Taslak dosya kitaplardan alınan gerçekleri içermemektedir; buradaki metin, kayıt açıklaması ve Wikidata'nın kaynak açıklamasına dayanmakta olup, Firuzkuh bağlamı Ülkeler Sözlüğü'nden anılmıştır çünkü bölgeye en yakın metinsel konumdur.
+- Kayıt, bu bölgeyi alçak konumdaki Ürdün Vadisi'nden (Ürdün Vadisi) ayırır; burada tarihi Afgan Ürdün Vadisi'ne atıfta bulunur.
