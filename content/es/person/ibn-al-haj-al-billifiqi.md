@@ -2,10 +2,14 @@
 id: person/ibn-al-haj-al-billifiqi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibn-al-haj-al-billifiqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-haj-al-billifiqi.md}
 ---
-## Visión general
-Muhammad ibn Muhammad ibn Ibrahim ibn al-Hajj al-Sulami al-Ballifiqi, Abu al-Barakat, descendiente de 'Abbas ibn Mirdas al-Sulami, fue juez e historiador, uno de los notables de al-Ándalus en hadices y letras. De Ballafiq, en el distrito de Almería, estudió allí y en Bougie y Marrakech, y se estableció en Ceuta, luego ocupó la jueza de Málaga en 735 H, la juez y khitaba de Almería, luego de Granada y de nuevo Almería, y fue empleado como enviado entre reyes. Murió en 771 H (1370 d.C.). {cite:al-aalam v.7 p.38}
+## Resumen
+Muhammad ibn Muhammad ibn Ibrahim ibn al-Hajj al-Sulami al-Balfiqi, Abu al-Barakat, descendiente de Abbas ibn Mirdas al-Sulami, vivió entre los años 680 y 771 H (1281 - 1370 d.C.). Fue juez e historiador, una de las figuras más destacadas de al-Ándalus en hadices y literatura. {cite:al-aalam vol. 7 p. 39}
 
-Sus libros incluyen Asma' al-Kutub wa-l-Ta'rif bi-Mu'allifi, ordenado alfabéticamente; al-Afsah sobre los célebres por su piedad en al-Ándalus; Mushtabihat Mustalahat al-'Ulum; al-Mu'taman, biografías de sus contemporáneos; al-'Adhb al-Ajaj, su diwan; Tarikh al-Mariyya, que quedó inconcluso; al-'Ulan fi Anba' Abna' al-Zaman; Salwat al-Khatir; y Shi'r Man La Shi'r Lahu sobre poetas desconocidos en verso, entre otros. {cite:al-aalam v.7 p.38}
+## Su educación y mandatos
+Era originario de Belfiq en las obras de Almería, estudió allí, en Bejaia y Marrakech, y se estableció en Ceuta. Posteriormente sirvió como juez en Málaga en 735 H, donde ejerció como juez y predicador en Almería, luego en Granada, y de nuevo en Almería, y trabajó en la embajada entre los reyes. {cite:al-aalam vol. 7 p. 39}
+
+## Sus obras
+Entre sus libros figuran "Nombres de libros e introducción a sus autores" ordenados alfabéticamente, "Al-Ifsah fi man 'A'raf al-Andalus bi al-Salah", "Términos ambiguos de las ciencias", "Al-Mu'tamin fi Anba' Man Lamithu min Abna' al-Zaman", que incluye biografías y biografías, "Al-Adhab al-Ajaj", su colección de poesía "El Jawad puede caer en el error de cuarenta críticos", "La historia de Al-Meriya", que no está completada, "Al-Alam fi Anba'a Abna' al-Zaman", "La paz de la mente", "La poesía de quienes no tienen poesía", es decir, quienes no son famosos por su poesía, y otros. {cite:al-aalam vol. 7 p. 39}

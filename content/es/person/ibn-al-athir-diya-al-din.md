@@ -2,12 +2,12 @@
 id: person/ibn-al-athir-diya-al-din
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibn-al-athir-diya-al-din.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-athir-diya-al-din.md}
 ---
 
 ## Visión general
-[[person/ibn-al-athir-diya-al-din|Ibn al-Athir Diya' al-Din]], Abu al-Fath Nasr Allah ibn Muhammad ibn Abd al-Karim al-Shaybani al-Jazari, uno de los hombres de retórica, crítica y letras del siglo VII AH. Trabajó en la cancillería de Mosul y es autor de *al-Mathal al-Sa'ir fi Adab al-Katib wa al-Sha'ir* (El Proverbio actual sobre el oficio literario del escritor y del poeta). {cite:mawsuat-a3lam-ulama-adaba p.281-283}
+[[person/ibn-al-athir-diya-al-din|Ibn al-Athir Diya' al-Din]], Abu al-Fath Nasr Allah ibn Muhammad ibn Abd al-Karim al-Shaybani al-Jazari, uno de los hombres de retórica, crítica y letras en el siglo VII AH. Trabajó en la cancillería de Mosul y es autor de *al-Mathal al-Sa'ir fi Adab al-Katib wa al-Sha'ir* (El Proverbio actual sobre el oficio literario del escritor y del poeta). {cite:mawsuat-a3lam-ulama-adaba p.281-283}
 
 ## Nacimiento y muerte
 Nació en Jazirat ibn Umar, en las tierras de Mosul, el jueves veinte de Sha'ban del año 558 H, correspondiente al año 1162 d.C. Murió en Bagdad en 637 H (1239 d.C.) mientras se dirigía allí como enviado del señor de Mosul. {cite:mawsuat-a3lam-ulama-adaba p.281}
@@ -25,7 +25,7 @@ Entre sus maestros directos en Mosul estuvieron al-Imad Muhammad ibn Yunus al-Ma
 ## Su servicio y carrera
 Viajó a Siria en el año 587 H y se incorporó al servicio de Salah al-Din al-Ayyubi cuando tenía 29 años. Al-Afdal ibn Salah al-Din pidió entonces que lo adscrivieran a su servicio en Damasco. Posteriormente regresó a Mosul y se incorporó al servicio de Nur al-Din Arslan Shah I en 589 H. {cite:mawsuat-a3lam-ulama-adaba p.282}
 
-Visitó Egipto en el año 596 H y observó allí que su gente estaba dedicada por encima de todos los demás a la poesía de al-Mutanabbi. {cite:mawsuat-a3lam-ulama-adaba p.282} Luego se desplazó entre Alepo, Irbil y Sinjar, y regresó a Mosul en 618 H. Se estableció allí durante diecinueve años trabajando en la cancillería, y fue allí donde escribió su libro más conocido, *al-Mathal al-Sa'ir*. {cite:mawsuat-a3lam-ulama-adaba p.282}
+Visitó Egipto en el año 596 H y observó allí que su gente estaba dedicada por encima de todas las demás a la poesía de al-Mutanabbi. {cite:mawsuat-a3lam-ulama-adaba p.282} Luego se desplazó entre Alepo, Irbil y Sinjar, y regresó a Mosul en 618 H. Se estableció allí durante diecinueve años trabajando en la cancillería, y fue allí donde escribió su libro más conocido, *al-Mathal al-Sa'ir*. {cite:mawsuat-a3lam-ulama-adaba p.282}
 
 ## Sus obras
 - *al-Mathal al-Sa'ir fi Adab al-Katib wa al-Sha'ir*, su libro más conocido, escrito en Mosul. {cite:mawsuat-a3lam-ulama-adaba p.282}

@@ -2,8 +2,8 @@
 id: person/ibn-al-jazari
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibn-al-jazari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-jazari.md}
 ---
 ## Shams al-Din Ibn al-Jazari
 
@@ -12,4 +12,4 @@ El hafiz Shams al-Din Ibn al-Jazari, recitador de las tierras islámicas. Nació
 Murió en Shiraz en Rabiʿ I 833 H y fue enterrado en el colegio que había construido allí {cite:shadharat-dhahab p. 204-206}.
 
 ## En al-Daw' al-Lami de al-Sakhawi'
-[[person/al-sakhawi|Al-Sakhawi]] da una entrada para Muhammad ibn Muhammad ibn Muhammad ibn Ali ibn Yusuf, Shams al-Din Abu al-Khayr Ibn al-Jazari el lector del Corán: nacido en Damasco en vísperas del sábado 25 de Ramadán 751. {cite:daw-lami-jil-1992 9/256} Dirigió la enseñanza de la recitación en el Adiliyya y el Dar al-Hadiz Ashrafiyya, huyó en 798 a Bayezid, luego fue con Timur a Samarqand y más tarde se convirtió en juez de Shiraz. {cite:daw-lami-jil-1992 9/256} {cite:daw-lami-jil-1992 9/257} Sus obras incluyen al-Nashr, Tayyibat al-Nashr, al-Muqaddima, Ghayat al-Nihaya y al-Hisn al-Hasin. Murió en Shiraz el 5 de Rabi' al-Awwal de 833. {cite:daw-lami-jil-1992 9/257}
+[[person/al-sakhawi|Al-Sakhawi]] da una entrada para Muhammad ibn Muhammad ibn Muhammad ibn Ali ibn Yusuf, Shams al-Din Abu al-Khayr Ibn al-Jazari el lector del Corán: nacido en Damasco en vísperas del sábado 25 de Ramadán de 751. {cite:daw-lami-jil-1992 9/256} Dirigió la enseñanza de la recitación en el Adiliyya y el Dar al-Hadiz Ashrafiyya, huyó en 798 a Bayezid, luego fue con Timur a Samarqand y más tarde se convirtió en juez de Shiraz. {cite:daw-lami-jil-1992 9/256} {cite:daw-lami-jil-1992 9/257} Entre sus obras se encuentran al-Nashr, Tayyibat al-Nashr, al-Muqaddima, Ghayat al-Nihaya y al-Hisn al-Hasin. Murió en Shiraz el 5 de Rabi' al-Awwal de 833. {cite:daw-lami-jil-1992 9/257}

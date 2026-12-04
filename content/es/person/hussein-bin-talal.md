@@ -2,8 +2,8 @@
 id: person/hussein-bin-talal
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hussein-bin-talal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hussein-bin-talal.md}
 ---
 ## Resumen
 Hussein bin Talal (14 de noviembre de 1935 – 7 de febrero de 1999) fue rey de Jordania desde 1952 hasta su muerte en 1999, el tercer rey del Reino Hachemita de Jordania. {cite:wikipedia-hussein-bin-talal-en} {cite:wikipedia-hussein-bin-talal-ar}
@@ -11,7 +11,7 @@ Hussein bin Talal (14 de noviembre de 1935 – 7 de febrero de 1999) fue rey de 
 Miembro de la dinastía hachemita, se le considera un descendiente de 40ª generación de Mahoma a través de su hija Fatimah y su marido Ali; los hachemitas gobernaron La Meca durante más de 700 años y han gobernado Jordania desde 1921. {cite:wikipedia-hussein-bin-talal-en}
 
 ## Infancia y educación
-Hussein nació en el Palacio Raghadan de Amán el 14 de noviembre de 1935, siendo el hijo mayor del príncipe heredero Talal bin Abdullah y de Zein al-Sharaf bint Jamil. Talal era en ese momento el heredero de su propio padre, el rey Abdullah I. {cite:wikipedia-hussein-bin-talal-en} {cite:wikipedia-hussein-bin-talal-ar}
+Hussein nació en el Palacio Raghadan de Ammán el 14 de noviembre de 1935, siendo el hijo mayor del príncipe heredero Talal bin Abdullah y de Zein al-Sharaf bint Jamil. Talal era en ese momento heredero de su propio padre, el rey Abdullah I. {cite:wikipedia-hussein-bin-talal-en} {cite:wikipedia-hussein-bin-talal-ar}
 
 Comenzó sus estudios en Amán, en el Colegio Científico Islámico, y continuó sus estudios en el extranjero, incluyendo en la Real Academia Militar de Sandhurst en Gran Bretaña. {cite:wikipedia-hussein-bin-talal-ar} {cite:wikipedia-hussein-bin-talal-en}
 

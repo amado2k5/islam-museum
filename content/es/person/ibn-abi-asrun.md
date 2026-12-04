@@ -2,11 +2,11 @@
 id: person/ibn-abi-asrun
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-abi-asrun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-abi-asrun.md}
 ---
 ## Resumen
-Abu Sa'd 'Abdallah b. Abi'l-Sari Muhammad b. Hibat Allah b. Muthir b. 'Alí b. Abi 'Asrun al-Tamimi, hadathi entonces de Mosul - Sharaf al-Din Ibn Abi 'Asrun; El jurista shafi'i entre los juristas notables y los virtuosos de su época, estudió con Qadi al-Murtada al-Shahrazuri, As'ad al-Mayhani y Abu'l-Fath Ibn Burhan, y enseñó en Mosul, Alepo y la zawiya occidental de la Mezquita Omeya de Damasco. {cite:wafayat-ayan}
+Abu Saad Abdullah ibn Abi al-Sari Muhammad ibn Haybat Allah ibn Muthirhir ibn Ali ibn Abi Asrun al-Tamimi, estudioso de hadices en aquella época de Mosul — Sharaf al-Din ibn Abi Asran; jurista shafií entre los juristas más destacados de su época, estudió bajo la tutela de al-Murtada al-Shahrazuri, As'ad al-Mihani y Abu al-Fath ibn Burhan, y estudió en Mosul, Alepo y la zawiya occidental de la mezquita de Damasco. {cite:wafayat-ayan}
 
 ## Oficinas
-Ocupó cargos judiciales en Sinjar, Nisibis y Harran, y posteriormente en Damasco en 573; nombrado gobernador de Siria, se ganó el favor de Nur al-Din y le construyó madrasas en Alepo, Hama, Homs y Baalbek; fue autor de *Safwat al-madhhab*, basado en *Nihayat al-matlab*. {cite:wafayat-ayan}
+Ocupó el cargo de juez en Sinjar, Nusaybis y Harran, y luego Damasco en 573; fue nombrado gobernador de Siria, elevando la estima de Nur al-Din y construyendo escuelas para él en Alepo, Hama, Homs y Baalbek; y escribió *Safwat al-Mudhahdib* a partir de *Nahyat al-Matlab*. {cite:wafayat-ayan}
