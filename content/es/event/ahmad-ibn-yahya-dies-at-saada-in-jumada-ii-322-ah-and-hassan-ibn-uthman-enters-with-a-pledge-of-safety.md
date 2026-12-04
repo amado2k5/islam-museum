@@ -1,13 +1,13 @@
 ---
-id: "event/ahmad-ibn-yahya-dies-at-saada-in-jumada-ii-322-ah-and-hassan-ibn-uthman-enters-with-a-pledge-of-safety"
+id: event/ahmad-ibn-yahya-dies-at-saada-in-jumada-ii-322-ah-and-hassan-ibn-uthman-enters-with-a-pledge-of-safety
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/ahmad-ibn-yahya-dies-at-saada-in-jumada-ii-322-ah-and-hassan-ibn-uthman-enters-with-a-pledge-of-safety.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/ahmad-ibn-yahya-dies-at-saada-in-jumada-ii-322-ah-and-hassan-ibn-uthman-enters-with-a-pledge-of-safety.md}
 ---
 
 ## Visión general
-Ahmad ibn Yahya muere en Sa'da en Jumada II de 322 H, y Hassan ibn Uthman entra en la ciudad y concede seguridad a sus habitantes.
+Ahmad ibn Yahya murió en Sa'd en Jumada al-Thani en el año 322 H, y Hasan ibn Uthman entró en Medina y concedió seguridad a su pueblo.
 
 ## Detalle
-Ahmad regresa a Sa'da el domingo, a ocho noches de Jumada II de 322 H, permanece nueve días y muere el miércoles por la mañana, a dieciocho noches del mes. Los alauíes salen de Sa'da y se dispersan entre las subtribus de Khawlan, que los honran. Hassan ibn Uthman entra en Sa'da el jueves, a cuatro noches del final de Jumada II, concede seguridad a sus habitantes y no daña a ningún alauí ni a sus mujeres, según refiere el libro.
+Ahmad regresa a Sa'ad el domingo, ocho noches después de Jumada al-Thani 322 H, permanece nueve días y muere el miércoles antes del mediodía, dieciocho noches después del mes. Los alauitas abandonan Sa'ad y se establecen entre las tribus khalfanas que les honran. Hassan bin Uthman entra en Sa'ad el jueves, cuatro noches antes del final de Jumada al-Thani, concede seguridad a su gente y no hace daño a ningún alauita ni a sus esposas, como se menciona en el libro.

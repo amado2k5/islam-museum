@@ -2,8 +2,8 @@
 id: event/am-al-jamaa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/am-al-jamaa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/am-al-jamaa.md}
 ---
 ## Visión general
 El Año de la Unidad (Am al-Jama'a) corresponde a 41 horas, el año en el que [[person/hasan-ibn-ali|al-Hasan]] abdicó del califato en favor de [[person/muawiya-ibn-abi-sufyan|Mu'awiya]]. Mu'awiya tomó entonces el control del califato en el mes de Rabi' al-Akhir o Jumada al-Ula. {cite:tarikh-khulafa-minhaj-1434 p.325}
