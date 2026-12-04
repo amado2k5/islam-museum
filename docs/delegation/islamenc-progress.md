@@ -13,6 +13,10 @@ Lane document: [`../agents/lanes/islamenc.md`](../agents/lanes/islamenc.md). Sou
 | Match | `enc/108` done | 2026-12-02 | `matches.tsv`: 225 matched, 66 unresolved (slug lookup under way); other sets as they arrive |
 | Packets | `islamenc-108-1` to `-8` drafted (about 160 persons) | 2026-12-02 | Additive: `source/islamenc` plus one Arabic section per person; verifiers assigned by the coordinator; `-6-sensitive` holds the persons whose card judgments are attributed in the sentence |
 
+## State on 4 December 2026
+
+All 2,756 cards are on disk (REPORT.md, 3 Dec). 140 packets have landed (101, 103 to 105, 108, 109, 114, 115, hnew, fatwa, khutba); `main` cites 2,517 of the 2,756 cards. Held: 163 of enc/101 (no matching passage record), 31 of enc/102 and 39 of enc-cards/110 (anonymous answers, founder-held), 1 of enc/103, 5 of enc/109 (polemical). No packet is in drafting or verified. The older table and next-step list below are from 2 December and are superseded.
+
 ## Next step
 
 1. Resolve the 66 unresolved `enc/108` cards by slug lookup; new records get full ar, en and ur drafts with a provenance block.
