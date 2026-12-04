@@ -2,8 +2,8 @@
 id: person/anas-sarwar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/anas-sarwar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/anas-sarwar.md}
 ---
 ## Resumen
 Anas Sarwar es un político laborista y cooperativo escocés, nacido en Glasgow el 14 de marzo de 1983. Lideró el Partido Laborista Escocés desde febrero de 2021 hasta julio de 2026 y ha ejercido como Ministro de Estado de Comercio desde julio de 2026; fue nombrado Barón Sarwar. {cite:wikipedia-anas-sarwar-en} {cite:wikidata-anas-sarwar}

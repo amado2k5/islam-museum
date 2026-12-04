@@ -2,8 +2,8 @@
 id: person/alqama-ibn-qays-al-nakhai
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/alqama-ibn-qays-al-nakhai.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/alqama-ibn-qays-al-nakhai.md}
 ---
 ## Visión general
 Abu Shibl Alqama ibn Qays ibn Abd Allah ibn Alqama al-Nakhai, uno de los juristas de Kufa entre los sucesores. {cite:tabaqat-fuqaha-abbas-1981 p.42}

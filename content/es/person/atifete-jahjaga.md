@@ -2,8 +2,8 @@
 id: person/atifete-jahjaga
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/atifete-jahjaga.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/atifete-jahjaga.md}
 ---
 ## Resumen
 Atifete Jahjaga (nacido el 20 de abril de 1975) es un político kosovar albanés, exagente de policía que fue el tercer presidente de Kosovo desde el 7 de abril de 2011 hasta el 7 de abril de 2016. {cite:wikipedia-atifete-jahjaga-en} {cite:wikipedia-atifete-jahjaga-ar}

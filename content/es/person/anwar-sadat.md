@@ -2,8 +2,8 @@
 id: person/anwar-sadat
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/anwar-sadat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/anwar-sadat.md}
 ---
 ## Visión general
 Muhammad Anwar el-Sadat (25 de diciembre de 1918 – 6 de octubre de 1981) fue un político y oficial militar egipcio, el tercer presidente de Egipto desde 1970 hasta su asesinato en 1981. Su nombre llegó a todos los hogares egipcios y árabes a través de televisión y radio: su voz anunció la primera declaración de la revolución de 1952, su vida terminó ante las cámaras en el desfile militar del 6 de octubre y, entre medias, lideró la Guerra de Octubre de 1973, visitó Jerusalén en 1977 y firmó el primer tratado de paz entre un Estado árabe e Israel en 1979. {cite:wikipedia-anwar-sadat-en} {cite:wikipedia-anwar-sadat-ar}

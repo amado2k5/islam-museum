@@ -2,8 +2,8 @@
 id: person/aziz-alili
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/aziz-alili.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/aziz-alili.md}
 ---
 
 # Aziz Alili
@@ -14,7 +14,7 @@ Hafiz Aziz Alili (nacido el 29 de mayo de 1968 en Kumanovo) es un recitador, mue
 
 ## Infancia y estudios
 
-Nació en Kumanovo, entonces en la República Socialista de Macedonia, dentro de Yugoslavia. Comenzó a memorizar el Corán a los siete años y se convirtió en hafiz a los nueve años y ocho meses. Tras terminar la escuela primaria asistió a la [[building/gazi-husrev-madrasa|madrasa Gazi Husrev-beg]] en [[place/sarajevo|Sarajevo]]. {cite:wikipedia-aziz-alili-de} {cite:wikidata-aziz-alili}
+Nació en Kumanovo, entonces en la República Socialista de Macedonia, dentro de Yugoslavia. Comenzó a memorizar el Corán a los siete años y se convirtió en hafiz a los nueve años y ocho meses. Tras la escuela primaria asistió a la [[building/gazi-husrev-madrasa|Gazi Husrev-beg Madrasa]] en [[place/sarajevo|Sarajevo]]. {cite:wikipedia-aziz-alili-de} {cite:wikidata-aziz-alili}
 
 ## Muezzin e imán
 

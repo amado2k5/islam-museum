@@ -2,8 +2,8 @@
 id: person/anousheh-ansari
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/anousheh-ansari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/anousheh-ansari.md}
 ---
 ## Resumen
 Anousheh Ansari (nacida Anousheh Raissyan el 12 de septiembre de 1966 en Mashhad, Irán) es una ingeniera y emprendedora iraní-estadounidense, directora ejecutiva de la Fundación XPRIZE, que en 2006 se convirtió en la cuarta turista espacial autofinanciada y en la primera mujer autofinanciada en volar a la Estación Espacial Internacional. {cite:wikipedia-anousheh-ansari-en}

@@ -2,8 +2,8 @@
 id: person/atta-ur-rahman
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/atta-ur-rahman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/atta-ur-rahman.md}
 ---
 ## Resumen
 Atta-your-Rahman es un químico orgánico pakistaní, nacido en Delhi el 22 de septiembre de 1942. Es profesor emérito en el Centro Internacional de Ciencias Químicas y Biológicas de la Universidad de Karachi y presidente del Grupo de Trabajo del Primer Ministro sobre Ciencia y Tecnología. Fue presidente de la Academia de Ciencias de Pakistán en dos ocasiones (2003–2006 y 2011–2014), y ocupó cargos federales como ministro de ciencia y tecnología (2000–2002), ministro de educación (2002) y presidente de la Comisión de Educación Superior con estatus de ministro federal (2002–2008). {cite:wikipedia-atta-ur-rahman-en}
