@@ -121,3 +121,9 @@ Plan home: [`README.md`](README.md). One dated entry per merged batch. Flags are
   - FLAG: neither entry names a pir; the weaver record has only the ahi baba as the guild's officer, and the `akhi-associations` group is not tied to it because the entry does not say the weavers were an Akhi body.
   - Checks: `npm run validate` 0 errors; `cite-check` 2 pass, 0 fail. Build and tests not run, at the founder's instruction.
   - Next step: the goldsmith, then the TİRÂZ and HALI entries to widen the weaver.
+- **7 November 2026 — Phase 2, Crafts wave, batch 3: `job/goldsmith`.** One craft job with a `craft` block (materials, techniques, guild title, initiation, pir) and articles in Arabic, English and Urdu. Source, new and read in full from the web edition: `source/tdv-kuyumculuk` (Nebi Bozkurt, vol. 26, Ankara 2002, pp. 513–515). Written on Claude Fable 5.1 at the founder's instruction.
+  - FLAG: `craft.pir` is `person/dawud`, the guild's tradition as Evliya Çelebi gives it and as the entry reports him; it asserts nothing about David. Evliya's Prophet-era patron Nasr ibn Abdullah has no person record.
+  - FLAG: the entry does not cover hallmarks, assay, the mint, named markets, wages or decline, and names no goldsmith except Evliya's father. The EI2 articles Ma'din and Sa'igh in its bibliography were not read.
+  - People: `job/goldsmith`, episodic, `status: tradition`, on `person/selim-i-ottoman` and `person/sulayman-al-qanuni`, because the entry gives their learning of the craft as Evliya's claim. Arfaja ibn As'ad of the gold nose is not tied: he wore a prosthesis, he did not make it.
+  - Checks: `npm run validate` 0 errors; `cite-check` 1 pass, 0 fail. Build and tests not run, at the founder's instruction.
+  - Next step: paused at the founder's instruction after this batch. When resumed: the blacksmith or coppersmith, then the TİRÂZ and HALI entries to widen the weaver.

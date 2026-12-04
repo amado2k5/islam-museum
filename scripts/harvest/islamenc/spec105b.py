@@ -1,0 +1,8 @@
+CARDS = "islamenc.com encyclopedia card enc/105/1668 (visiting the Prophet's grave), read from the saved page in sources/islamenc/raw/ar/enc/105"
+CANARY = "A new page on visiting the Prophet's grave reports what the islamenc.com encyclopedia card says, in reported speech and labelled as the encyclopedia's own position; it states that other positions on the question have not yet been added from their sources, and adds no verdict."
+SENSITIVE = True
+ITEMS = []
+T = "تعرّف الموسوعة زيارة قبر النبي بأنها الإتيان إلى قبره بقصد السلام عليه، وتقول إن السفر بقصد زيارة قبره أو قبر غيره من الناس لا يجوز في أصح قولي العلماء كما تقرر، وإن من قصد بالسفر زيارة مسجد النبي دخلت زيارة قبره تبعًا لذلك استنادًا إلى الحديث المتفق عليه في أن الرحال لا تشد إلا إلى ثلاثة مساجد. وتقول كذلك إن الأحاديث الواردة في زيارة قبره خاصة ضعيفة بل قيل إنها موضوعة، وإن من أراد زيارة القبور زيارة شرعية للعبرة والاتعاظ والدعاء للأموات والصلاة على النبي من غير شد رحال أو إنشاء سفر لذلك فزيارته مشروعة ويرجى له فيها الأجر. هذا موقف الموسوعة وحدها بصوتها الفقهي والدعوي وليس قول المتحف، وهو أحد الأقوال في المسألة؛ ولم يضف المتحف بعد عرضًا للأقوال الأخرى فيها من مصادرها، ولا عرضًا أكاديميًا مستقلًا، لأن ما يلزم لذلك من كتب الفقه والحديث لم يقرأ بعد لهذه الصفحة."
+NEW = [dict(slug="ziyarat-qabr-al-nabi", ar="زيارة قبر النبي", en="Visiting the Prophet's grave", kind="legal", cites=["105/1668"],
+ summary_ar="تعرّف موسوعة المحتوى الإسلامي زيارة قبر النبي بأنها الإتيان إلى قبره بقصد السلام عليه وتعرض موقفها من حكم السفر لها، وهذا موقف الموسوعة وليس قول المتحف.",
+ text=T, themes="worship-and-the-pillars", wings="ideas", periods="")]
