@@ -2,8 +2,8 @@
 id: person/yusuf-aziz-magsi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/yusuf-aziz-magsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/yusuf-aziz-magsi.md}
 ---
 
 Nawab Mir Yusuf Aziz Magsi (1908 – 31 de mayo de 1935) fue un escritor y activista nacionalista baluchi de Jhal Magsi, jefe de la tribu Magsi, y junto con Abdul Aziz Kurd cofundador del Anjuman-e-Ittehad-e-Balochan-wa-Balochistan, el primer partido político abierto de los Baluchistán. La historia del despertar de I. A. Rehman lo describe como "poeta, escritor de cuentos, agitador y un personaje carismático en la historia de Baluchistán". {cite:wikipedia-yusuf-aziz-magsi-en} {cite:wikipedia-yusuf-aziz-magsi-ur} {cite:wikidata-yusuf-aziz-magsi} {cite:dawn-balochistans-undying-dream}

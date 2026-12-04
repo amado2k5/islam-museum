@@ -2,8 +2,8 @@
 id: concept/ada-al-shahada
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/ada-al-shahada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/ada-al-shahada.md}
 ---
 ## Fallo sobre dar testimonio
 Dar testimonio es una obligación comunitaria (fard kifaya), basada en pasajes coránicos de la sura del divorcio y la sura de la vaca que ordenan mantener el testimonio y prohíben negarse cuando se le llama. Si suficientes testigos lo dan, el llamado al resto caduca, ya que el objetivo es la preservación de los derechos, que algunos testigos aseguran. Si todos se niegan, todos son pecadores, según el versículo de la vaca sobre no ocultar el testimonio; el testimonio es un fideicomiso, por lo que debe darse cuando se le solicite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1989}

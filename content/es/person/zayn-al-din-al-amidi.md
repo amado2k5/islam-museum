@@ -2,8 +2,8 @@
 id: person/zayn-al-din-al-amidi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/zayn-al-din-al-amidi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/zayn-al-din-al-amidi.md}
 ---
 ## Visión general
 Ali ibn Ahmad ibn Yusuf ibn al-Khidr, Zayn al-Din al-Amidi, fue el primero en hacer las 'letras de marcador' (al-huruf al-tariza); de Amid (Diyarbakir) por origen, vivió en Bagdad y murió allí en 714 H (1314 d.C.), siendo uno de los principales hanbalíes en fiqh, piedad, honestidad y presencia. {cite:al-aalam v.4 p.257}

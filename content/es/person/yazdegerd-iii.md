@@ -2,8 +2,8 @@
 id: person/yazdegerd-iii
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/yazdegerd-iii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/yazdegerd-iii.md}
 ---
 ## Visión general
 El último de los reyes sasánidas. Cuando las cosas se complicaron para los persas, Rustam y al-Firuzan buscaron a los hijos de Khusraw. Se dice que quedó un niño llamado Yazdegerd, de la línea de Shahriyar ibn Khusraw, cuya madre era de Badurya, y se la llevaron con él {cite:tabari-tarikh-abu-al-fadl j.3 p.477}.

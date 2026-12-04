@@ -2,8 +2,8 @@
 id: person/yahya-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/yahya-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/yahya-khan.md}
 ---
 ## Resumen
 Agha Muhammad Yahya Khan (4 de febrero de 1917 – 10 de agosto de 1980) fue un general pakistaní de cuatro estrellas que ejerció como tercer presidente de Pakistán desde el 25 de marzo de 1969 hasta el 20 de diciembre de 1971, bajo ley marcial, y como quinto comandante en jefe del Ejército de Pakistán desde 1966 hasta 1971. Su presidencia supervisó la guerra civil en Pakistán Oriental y la secesión de Bangladesh. Se le ve negativamente en Bangladés, donde se le considera uno de los principales artífices del genocidio de 1971, y en Pakistán, donde su fracaso a la hora de impedir la división del país se considera una tragedia nacional. {cite:wikipedia-yahya-khan-en} {cite:wikipedia-yahya-khan-ar}
