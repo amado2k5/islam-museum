@@ -353,13 +353,29 @@ function describeError(err) {
   return err?.message || err?.name || String(err);
 }
 
-// Runs a command without blocking the event loop; rejects when it cannot start or exits non-zero.
-export function runCommand(cmd, cmdArgs, options = { stdio: "inherit" }) {
+// A transfer that has stalled never ends by itself, so each wait has a limit; past it the attempt is stopped and the
+// retry around it tries again (retrying is safe: every operation can be applied twice). Production deploy of
+// 4 December 2026 (run 47327736468): 28 of 29 archives were applied in 8 to 31 seconds each, the 29th never came back
+// (its staging upload or the Worker's reply; the log cannot say which, and neither wait had a limit), and the step
+// waited on it for an hour and 27 minutes, until the run was cancelled. The limits are far above what a healthy
+// transfer took in that run (a 35 MB file went straight to the bucket in under 3 seconds), and above the five minutes
+// an archive is known to need at times (see postProcess). Each can be set in the environment, in milliseconds.
+const STAGE_TIMEOUT_MS = Number(process.env.STAGE_TIMEOUT_MS ?? 10 * 60 * 1000);
+const DIRECT_TIMEOUT_MS = Number(process.env.DIRECT_TIMEOUT_MS ?? 30 * 60 * 1000);
+const REPLY_TIMEOUT_MS = Number(process.env.REPLY_TIMEOUT_MS ?? 15 * 60 * 1000);
+
+// Runs a command without blocking the event loop; rejects when it cannot start or exits non-zero. With timeoutMs, a
+// command still running after that long is killed and the promise rejects (code ECOMMAND_TIMEOUT).
+export function runCommand(cmd, cmdArgs, options = { stdio: "inherit" }, timeoutMs = 0) {
   return new Promise((resolve, reject) => {
     const child = spawn(cmd, cmdArgs, options);
-    child.on("error", reject);
+    let timedOut = false;
+    const timer = timeoutMs > 0 ? setTimeout(() => { timedOut = true; child.kill("SIGKILL"); }, timeoutMs) : null;
+    child.on("error", (err) => { clearTimeout(timer); reject(err); });
     child.on("close", (code, signal) => {
-      if (code === 0) resolve();
+      clearTimeout(timer);
+      if (timedOut) reject(Object.assign(new Error(`${cmd} ${cmdArgs.slice(0, 2).join(" ")} was still running after ${Math.round(timeoutMs / 1000)} s and was stopped`), { code: "ECOMMAND_TIMEOUT" }));
+      else if (code === 0) resolve();
       else reject(new Error(`${cmd} ${cmdArgs.slice(0, 2).join(" ")} ended with ${signal ?? `exit code ${code}`}`));
     });
   });
@@ -371,7 +387,7 @@ async function uploadDirect(op, progress) {
   const started = Date.now();
   await withRetry(op.dst, "direct upload", () =>
     runCommand("aws", ["s3", "cp", op.localPath, `s3://${bucket}/${op.dst}`, "--endpoint-url", endpoint, "--only-show-errors",
-      "--content-type", contentType(op.dst), "--cache-control", op.cacheControl]));
+      "--content-type", contentType(op.dst), "--cache-control", op.cacheControl], undefined, DIRECT_TIMEOUT_MS));
   log(`${progress} ${op.dst} (${(statSync(op.localPath).size / 1048576).toFixed(1)} MB) uploaded directly in ${Date.now() - started} ms`);
 }
 
@@ -384,7 +400,7 @@ async function applyArchive(archive, dir, workerUrl, progress) {
     // Not execFileSync: a blocking upload stops every other runner, so the archives went up one at a time (about four
     // seconds each, 1,763 archives in two hours on 10 November 2026) whatever PARALLEL said.
     await withRetry(archive.name, "staging upload", () =>
-      runCommand("aws", ["s3", "cp", file, `s3://${bucket}/${stagedKey}`, "--endpoint-url", endpoint, "--only-show-errors"]));
+      runCommand("aws", ["s3", "cp", file, `s3://${bucket}/${stagedKey}`, "--endpoint-url", endpoint, "--only-show-errors"], undefined, STAGE_TIMEOUT_MS));
   } finally {
     // The Worker reads the staged copy, so the local zip is not needed once it is uploaded.
     rmSync(file, { force: true });
@@ -457,13 +473,24 @@ const CONNECT_TIMEOUT_MS = 20000;
 
 // POST /process and wait for the reply. Node's global fetch gives up after 5 minutes
 // without response headers, but the Worker answers only when the archive is fully
-// applied, which can take longer. node:https/http has no such default timeout, so only
-// the connect phase is bounded here.
-function postProcess(workerUrl, archive) {
+// applied, which can take longer. node:https/http has no such default timeout, so the
+// connect phase is bounded here, and the whole reply by REPLY_TIMEOUT_MS: a connection
+// that goes silent after connecting is closed (code EREPLY_TIMEOUT) and postWithRetry
+// sends the archive again.
+export function postProcess(workerUrl, archive, { replyTimeoutMs = REPLY_TIMEOUT_MS } = {}) {
   const url = new URL(`${workerUrl}/process`);
   const body = JSON.stringify({ archive });
   const send = url.protocol === "http:" ? httpRequest : httpsRequest;
-  return new Promise((resolve, reject) => {
+  return new Promise((settleOk, settleErr) => {
+    let replyTimer = null;
+    const resolve = (value) => { clearTimeout(replyTimer); settleOk(value); };
+    const reject = (err) => { clearTimeout(replyTimer); settleErr(err); };
+    replyTimer = setTimeout(() => {
+      const err = new Error(`no reply from the Worker within ${Math.round(replyTimeoutMs / 1000)} s`);
+      err.code = "EREPLY_TIMEOUT";
+      req.destroy(err);
+      reject(err);
+    }, replyTimeoutMs);
     const req = send(url, {
       method: "POST",
       // agent: false opens a new connection per request and closes it after the reply,
