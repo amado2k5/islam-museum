@@ -41,7 +41,7 @@ def mirrored():
     return set(open(STATE, encoding="utf8").read().split()) if os.path.exists(STATE) else set()
 
 
-SERVERS = ["vast", "vast2", "vast3", "vast4", "vast5"]  # vast = first server (A6000), vast2 = H100 NVL, vast3, vast4 and vast5 = three more A6000 rented 4 Dec 2026 for the Assabile audio transcription
+SERVERS = ["vast", "vast2", "vast3", "vast5", "vast6"]  # vast = first server (A6000), vast2 = H100 NVL, vast3, vast5 and vast6 = more A6000 rented 4 Dec 2026 (vast4 deleted 4 Dec 2026, Cloudflare-blocked IP; vast6 = Romania) for the Assabile audio transcription
 KEEP1, FILL2 = 0, 2000      # balance(): the first server keeps at least KEEP1 waiting orders; the second is topped up to FILL2
 
 
@@ -101,13 +101,13 @@ def sync():
                     open(STATE, "a", encoding="utf8").write(f + "\n")
     git("pull", "-q", "--rebase", "--autostash", "origin", "main")
     moved = balance()
-    for extra in ("to-vast3", "to-vast4", "to-vast5"):
+    for extra in ("to-vast3", "to-vast5", "to-vast6"):
         os.makedirs(os.path.join(BR, extra, "work"), exist_ok=True)
         k = os.path.join(BR, extra, "work", ".gitkeep")
         if not os.path.exists(k):
             open(k, "w").close()
-    git("add", "-A", "to-vast", "to-vast2", "to-vast3", "to-vast4", "to-vast5")
-    git("commit", "-q", "-m", "to-vast to-vast5: orders and messages")
+    git("add", "-A", "to-vast", "to-vast2", "to-vast3", "to-vast5", "to-vast6")
+    git("commit", "-q", "-m", "to-vast to-vast6: orders and messages")
     git("pull", "-q", "--rebase", "origin", "main")
     code, out = git("push", "-q", "origin", "main")
     n = 0
