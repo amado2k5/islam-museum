@@ -2,35 +2,38 @@
 id: concept/tashmit-replying-to-sneezing
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/concept/tashmit-replying-to-sneezing.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/tashmit-replying-to-sneezing.md}
 ---
-## Vue d'ensemble
-Tashmit prie pour le bien et la bénédiction d'un éternueur après qu'il ait loué Dieu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5189}
+## Résumé
+L'euthanasie est la prière pour celui qui éternue avec bonté et bénédictions après avoir loué Dieu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5189}
 
 ## Définition
-Dans le lexique tashmit, on entend prier pour le bien et la bénédiction ; celui qui souhaite du bien à quelqu'un est un mushammit. Répondre à un éternueur revient à dire « que Dieu ait pitié de toi » à un éternueur musulman. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5189}
+Shammit est le langage de la supplication pour la bonté et la bénédiction, et toute personne qui prie pour quelqu'un est bonne est un contrebandier. L'éternuement, c'est quand quelqu'un de musulman lui dit : Qu'Allah ait pitié de vous. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5189}
 
-## Décision
-Tous s'accordent à dire que l'éternueur loue Dieu aussitôt, avec « louange soit Dieu », et peut ajouter la formulation transmise. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} Une fois qu'il loue Dieu, il incombe à chaque musulman qui l'entend et n'est pas en prière de répondre, comme dans le hadith d'Abu Hurayra dans les deux Sahihs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} S'il ne loue pas Dieu, il n'est pas répondu ; le hadith d'Abu Musa le dit. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} S'il oublie, l'un des présents doit lui rappeler de louer Dieu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
+## Sagesse
+Les chercheurs s'accordent à dire qu'il est prescrit à une personne qui éternue après avoir éternué de louer Allah en disant : « Louange soit Allah », et il est recommandé d'y ajouter les formules prescrites. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} Chaque fois qu'il loue Allah, il incombe à ses frères musulmans, qui ne prient pas pour l'entendre, de lui dire : Qu'Allah ait pitié de vous, comme dans le hadith d'Abu Huraira dans les deux Sahihs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} S'il ne loue pas Allah, ne vous vantez pas devant Lui. Dans le hadith d'Abu Musa : « Si l'on ne loue pas Allah, ne se vante pas devant Lui. » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} Si l'on oublie de Le louer, il est recommandé aux présents de le mentionner. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
 
-## Points de vue sur son statut
-Pour les Shafiis, c'est une sunna ; pour les Hanafis et une seule vision hanbali, elle est obligatoire ; pour les Malikis, et la vision hanbali connue, c'est une obligation communautaire. Al-Bayan rapporte que la vision la plus connue est une obligation individuelle. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191} An-Nawawi préférait que chacun entendant des réponses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
+## Ceux qui disent la Sunnah et son obligation
+Selon les Shafi'is, c'est la Sunnah, et selon les Hanafis, les Hanbali disent que c'est obligatoire. L'école Maliki, qui est la vision hanbalie, a affirmé qu'il s'agit d'une obligation collective ; et il a été rapporté à partir de la clarification que l'opinion la plus populaire est qu'il s'agit d'une obligation spécifique. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191} Al-Nawawi choisit de se vanter de lui à l'abri de son ouïe et non des autres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
 
-## La réponse de l'éternueur
-Il est recommandé à l'éternueur de répondre à celui qui prie pour lui, en disant « que Dieu nous pardonne ainsi qu'à vous », ou « que Dieu vous guide et remette vos affaires en ordre », ou bien de les combiner. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
+## répondit l'éternueur
+Il recommande à l'éternueur de répondre à ceux qui l'insultent en disant : Qu'Allah nous pardonne, vous et nous, ou Allah vous guidera et remettra votre condition en ordre, ou les rassemblera. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
 
-## Un éternueur non musulman
-Si un non-musulman éternue, loue Dieu et qu'un musulman entend, le musulman répond par une prière pour sa guidance et son bien-être ; le Prophète répondait aux Juifs qui éternuaient en sa présence avec le souhait que Dieu les guide et remette leurs affaires en ordre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195}
+## L'infidèle
+Si un mécréyant éternue et loue Dieu et qu'un musulman l'entend, il l'insultera en disant : Que Dieu vous guide, ou que Dieu vous accorde bien-être, tout comme les Juifs éternuaient à la présence du Prophète, et il leur disait : Que Dieu vous guide et remette votre condition en ordre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195}
 
 ## En prière
-Répondre à un éternuement pendant la prière le brise pour la plupart des juristes, car c'est un discours humain ; le hadith de Muawiya ibn al-Hakam dit que la prière ne permet aucun langage des gens. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195} Si l'on loue Dieu en silence en lui-même sans bouger la langue, la prière n'est pas gâchée, selon les hanafites, les hanbales et les Malikis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195}
+Quiconque entend un éternuement dans sa prière et le sent est invalidé devant la congrégation, car c'est le discours du peuple. Dans le hadith de Muawiyah ibn al-Hakam : « Rien de notre prière n'est adapté au discours des êtres humains. » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195} Quiconque éternue et loue Dieu dans son âme sans bouger sa langue, sa prière n'est pas invalidée, selon les Hanafistes, les Hanbales et les Malikis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195}
 
-## Plus de trois éternuements
-Un éternueur qui éternue plus de trois fois n'est pas répondu pour les heures supplémentaires, sauf s'il a un rhume, comme dans le hadith de Salama ibn al-Akwa, où le Prophète répondit deux fois à un homme puis dit qu'il avait un rhume. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5196}
+## Plus de trois
+Quiconque éternue à répétition et dépasse trois fois ne doit pas se vanter de ce qu'il ajoute, sauf s'il s'agit d'un rhume, comme dans le hadith de Salamah ibn Al-Akwa' où le Prophète a insulté l'homme deux fois puis a dit la troisième fois : « C'est un homme froid. » {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5196}
 
-## Dans les toilettes et pendant le sermon
-Il est détesté pour quelqu'un qui se soulage, répondant à un éternuement, et louant Dieu à voix haute ; dans le cœur, cela est permis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193} Répondre pendant le sermon est détesté par les Hanafis et les Malikis ; la nouvelle vision Shafii dit que parler pendant le sermon n'est pas interdit, mais que le silence est recommandé. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5192} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193}
+## Au grand jour et le sermon
+Il est détesté que ceux qui sont à l'air libre se soulagent de se vanter de leur éternuement et de louer Allah de leur langue ; il est permis de le faire avec leur cœur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193} La vantardise pendant le sermon est détestée selon les Hanafi et les Malikis, et selon les Shafi'is de la nouvelle école, parler pendant le sermon n'est pas interdit et il est recommandé d'écouter. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5192} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193}
 
-## Hommes et femmes
-Il est détesté qu'un homme réponde à une jeune femme, et qu'elle lui réponde ; cela est permis avec une vieille femme. Les Hanbalis sont d'accord sur le fond, et certains permettent à un homme de répondre à une femme découverte qui n'est pas jeune. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5194}
+## Femmes et hommes
+Il est détesté qu'un homme insulte une jeune femme, mais pas pour elle, et cela est permis à une vieille femme ; les Hanbalis disaient la même chose, et certains disaient qu'il était permis à un homme d'insulter une femme voilée. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5194}
+
+## Dans l'Encyclopédie du contenu islamique
+La carte est considérée comme la vantardise de l'éternuement comme un signe de proximité avec proximité et de haute littérature islamique, l'un des hommes de foi, et l'un des droits d'un musulman sur son compatriote. {cite:islamenc 114/22449}

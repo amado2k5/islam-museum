@@ -2,8 +2,8 @@
 id: person/mostafa-al-adwy
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/mostafa-al-adwy.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/mostafa-al-adwy.md}
 ---
 ## Résumé
 Mustafa ibn al-Adawi ibn Ahmad Shalabaya, connu sous le nom de kunya Abu Abdullah, est un érudit égyptien des hadiths et prédicateur, né en 1954 (1374 H) dans le village de Minya Samannud dans le gouvernorat de Dakahlia. Il a obtenu son diplôme en génie mécanique à la Faculté d'ingénierie de l'Université de Mansoura en 1977, puis s'est rendu au Yémen pour étudier les hadiths sous la direction du cheikh Muqbil ibn Hadi al-Wadi'i à Dammaj. De retour dans son village, il a fondé une mosquée, une école de charia et une grande bibliothèque, et il a écrit de nombreux livres sur les hadiths, l'exégèse et la jurisprudence. {cite:wikipedia-mostafa-al-adwy-ar} {cite:mostafaaladwy-official-bio}
@@ -41,7 +41,7 @@ Il a écrit des ouvrages sur la jurisprudence, les hadiths, la terminologie des 
 Ses éditions d'œuvres antérieures incluent : le « Muntakhab » d'Abd ibn Humayd ; « al-Furqan bayn Awliya' al-Rahman wa-Awliya' al-Shaytan » d'Ibn Taymiyya ; « al-Wabil al-Sayyib » d'Ibn al-Qayyim ; « Sharh al-'Aqida al-Tahawiyya » d'Ibn Abi al-Izz ; et « Tafsir al-Quran al-'Azim » d'Ibn Kathir. {cite:wikipedia-mostafa-al-adwy-ar}
 
 ## Portée
-Al-Adawi compte parmi les plus éminents spécialistes contemporains des hadiths en Égypte ; des étudiants d'Égypte et de l'étranger assistent à ses cours, et ses leçons et fatwas circulent via son site officiel, ses chaînes satellites et ses plateformes internet. Wikidata enregistre deux chaînes YouTube pour lui ainsi que des identifiants dans des bases de données internationales de bibliothèques. {cite:wikipedia-mostafa-al-adwy-ar} {cite:wikidata-mostafa-al-adwy} Sa propre chaîne de cours sur YouTube est publiée sous le pseudonyme @mostafaaladwy et est désignée comme sa chaîne officielle dans ses propres vidéos ; elle a été vérifiée dans une chaîne Harvest vérifiée le 25 octobre 2026. {cite:youtube-mostafaaladwy}
+Al-Adawi compte parmi les plus éminents spécialistes contemporains des hadiths en Égypte ; des étudiants d'Égypte et de l'étranger assistent à ses cours, et ses leçons et fatwas circulent via son site officiel, ses chaînes satellites et ses plateformes internet. Wikidata enregistre deux chaînes YouTube pour lui ainsi que des identifiants dans des bases de données internationales de bibliothèques. {cite:wikipedia-mostafa-al-adwy-ar} {cite:wikidata-mostafa-al-adwy} Sa propre chaîne de leçons sur YouTube est publiée sous le pseudonyme @mostafaaladwy et est désignée comme sa chaîne officielle dans ses propres vidéos ; elle a été vérifiée dans une chaîne Harvest vérifiée le 25 octobre 2026. {cite:youtube-mostafaaladwy}
 
 ## Sources
 - Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
