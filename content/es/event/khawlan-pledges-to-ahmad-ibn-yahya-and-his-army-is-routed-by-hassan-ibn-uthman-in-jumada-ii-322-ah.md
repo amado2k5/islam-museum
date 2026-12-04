@@ -2,12 +2,12 @@
 id: event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma:27b, run locally with Ollama), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: 'translategemma:27b', run: local-mt-es-2026-11-18, source: content/en/event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/khawlan-pledges-to-ahmad-ibn-yahya-and-his-army-is-routed-by-hassan-ibn-uthman-in-jumada-ii-322-ah.md}
 ---
 
 ## Visión general
-Khawlan se compromete con Ahmad ibn Yahya, y su ejército es derrotado por Hassan ibn Uthman en Jumada II, 322 H.
+Khawlan juró lealtad a Ahmad ibn Yahya, y su ejército fue derrotado por Hasan ibn Uthman en el segundo viernes del año 322 H.
 
 ## Detalle
-Un grupo de Khawlan que no habían ido a verlo se acercan a Ahmad ibn Yahya, le piden que se levante, y le hacen un juramento de lealtad. Reciben cartas de Hamdan y de los Ahlaf en Najran, que le instan a actuar, y el miércoles, trece noches después del inicio de Jumada I, 322 H, parte, llega a los Ahlaf, acampa en Raha y enferma gravemente. El jueves, cinco noches después del inicio de Jumada II, tiene lugar una batalla entre él y Hassan. Su ejército no tiene comandante, los hombres se dispersan y son derrotados, y al-Hasan ibn al-Hadi ila al-Haqq muere junto con varios otros, como se indica en el libro.
+Un grupo de Khawlans que no acudieron a él acudió a Ahmad ibn Yahya, le pidieron que se levantara, le juraron lealtad y juraron lealdad. Se convocaron cartas de Hamdan y del Al-Half en Najran. El miércoles, trece noches después de Jumada al-Awwal 322 H, partió, llegó al Al-Ahlaf, acampó en Rahah y cayó gravemente enfermo. El jueves, cinco noches después de Jumada al-Thani, tuvo lugar una batalla entre él y Hasan. Su ejército no tenía líder, los hombres se dispersaron y fueron derrotados, y Al-Hasan ibn al-Hadi fue asesinado excepto Al-Haqq junto con varios otros, como menciona el libro.

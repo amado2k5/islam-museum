@@ -1,13 +1,13 @@
 ---
-id: "event/ibn-al-fadls-four-agents-are-killed-in-makka-and-among-bani-hubaysh-in-300-ah"
+id: event/ibn-al-fadls-four-agents-are-killed-in-makka-and-among-bani-hubaysh-in-300-ah
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/ibn-al-fadls-four-agents-are-killed-in-makka-and-among-bani-hubaysh-in-300-ah.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/ibn-al-fadls-four-agents-are-killed-in-makka-and-among-bani-hubaysh-in-300-ah.md}
 ---
 
 ## Visión general
-Ibn al-Fadl envía a dos hombres a Makka y a dos a la tierra de los Bani Hubaysh. Los cuatro mueren; dos de ellos son azotados hasta la muerte y crucificados en Makka, en 300 H.
+Ibn al-Fadl envía a dos hombres a La Meca y dos a la tierra de Banu Habish. Los cuatro son asesinados; dos de ellos fueron azotados hasta la muerte y crucificados en La Meca en el año 300 H.
 
 ## Detalle
-Ibn al-Fadl envía a Muhammad ibn Dirham al-Jayshani y a Hasan ibn Abi al-Mutalhif al-Sanamani a Makka. Un hombre llamado Ajj ibn Hajj los captura, los azota hasta la muerte y los crucifica, y el autor da gracias por ello. También envía a Abd al-Rahman ibn Dirham y a Ibn Harun a la tierra de los Bani Hubaysh, para sembrar la corrupción entre su gente; ambos mueren. El lugar figura impreso como Makka, y el pasaje no deja claro si se trata de la ciudad santa.
+Ibn al-Fadl envía a Muhammad ibn Dirham al-Jishani y a Hasan ibn Abi al-Mutalhiyah al-Sanmani a La Meca. Un hombre llamado Aj ibn Hajj los captura, los azota hasta matarlos, los crucifica y el autor les agradece por ello. Abd al-Rahman ibn Dirham e Ibn Harun también son enviados a la tierra de Banu Habish para ahogar la corrupción entre su pueblo; ambos son asesinados. El lugar está impreso bajo el nombre de La Meca, y el clip no aclara si se refiere a la ciudad santa.

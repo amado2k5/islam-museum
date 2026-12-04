@@ -2,12 +2,12 @@
 id: event/ibn-al-fadl-enters-zabid-as-mulahiz-withdraws-and-the-qarmatian-finds-the-city-empty-in-300-ah
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/ibn-al-fadl-enters-zabid-as-mulahiz-withdraws-and-the-qarmatian-finds-the-city-empty-in-300-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/ibn-al-fadl-enters-zabid-as-mulahiz-withdraws-and-the-qarmatian-finds-the-city-empty-in-300-ah.md}
 ---
 
 ## Visión general
-Ibn al-Fadl entra en Zabid tras la partida de Mulahiz, y los qarmatian encuentran la ciudad vacía, sin dinero ni habitantes, en el año 300 H.
+Ibn al-Fadl entra en Zabid tras salir de Al-Malalhaz y encuentra la ciudad desprovista de dinero y de gente en el año 300 H.
 
-## Detalles
-Ibn al-Fadl parte hacia Zabid para enfrentarse a Mulahiz. Jarrah, quien había mantenido correspondencia con Ibn al-Fadl y, según el texto, se había unido a su incredulidad, se le pide que salga bajo promesa de seguridad, y así lo hace hasta llegar a al-Mawr, en Tihama. Ibn al-Fadl llega a Zabid; Mulahiz se retira con sus hombres y los habitantes de la ciudad, dispersándose por Tihama, y Mulahiz se dirige a al-Mahjam. El texto indica entonces que los qarmatian entraron en Zabid y no encontraron ni dinero ni personas; la frase no especifica a quién se refiere, pero el contexto sugiere que se trata de Ibn al-Fadl. La frase no indica un día específico, por lo que solo se menciona el año.
+## Detalle
+Ibn al-Fadl parte contra Malahiz en Zabad. Pide a Jarrah, que estuvo en contacto con Ibn al-Fadl y de quien según el libro se ha sumado a su incredulidad, que salga bajo la promesa de seguridad y lo haga incluso ante Mawar en Tihama. Ibn al-Fadl llega a Zabad; Malahiz se marcha con sus hombres y los habitantes de la ciudad, estos se dispersan por Tihama y Al-Milh se dirige a Al-Muhajjam. El libro dice entonces que los Qarmati entraron en Zabid y no encontraron ni dinero ni nadie; la resolución no menciona quién está implicado, y el contexto se refiere a Ibn al-Fadl. La resolución no especifica un día, por lo que solo menciona la Sunnah.

@@ -2,11 +2,11 @@
 id: event/majid-bin-said-accedes-in-zanzibar
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/majid-bin-said-accedes-in-zanzibar.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/majid-bin-said-accedes-in-zanzibar.md}
 ---
 ## Resumen
-[[person/majid-bin-said|Majid bin Said]] se convirtió en sultán del imperio omaní, con capital en [[place/zanzibar|Zanzíbar]], cuando su padre [[person/said-bin-sultan|Said bin Sultan]] murió el 19 de octubre de 1856. {cite:wikipedia-majid-bin-said-en}
+[[person/majid-bin-said|Majid bin Saeed]] El sultán del Imperio Omaní se convirtió en su capital [[place/zanzibar|Zanzíbar]], cuando su padre estaba [[person/said-bin-sultan|Saeed bin Sultan]] Murió el 19 de octubre de 1856. {cite:wikipedia-majid-bin-said-en}
 
-## La sucesión disputada
-Majid ya había sido lugarteniente de su padre en Zanzíbar. Said murió en el mar ese día, y el artículo en inglés registra el entierro en el cementerio de Makusurani en Zanzíbar. {cite:wikipedia-said-bin-sultan-en} {cite:britannica-said-ibn-sultan} La sucesión fue impugnada: el hermano mayor Thuwaini tomó Mascate y Omán y reclamó toda la herencia. {cite:wikipedia-majid-bin-said-en} Britannica dice que el testamento de Said dividía los dominios entre Majid en Zanzíbar y Thuwaini en Mascate y Omán. {cite:britannica-said-ibn-sultan}
+## El califato disputado
+Majid ya había ocupado el cargo de ayudante de su padre en Zanzíbar. Said murió en el mar ese día, y el artículo en inglés registra el entierro en el cementerio Makusorani de Zanzíbar. {cite:wikipedia-said-bin-sultan-en} {cite:britannica-said-ibn-sultan} El califato fue objeto de disputa: el hermano mayor Thuwaini se apoderó de Mascate y Omán y reclamó toda la herencia. {cite:wikipedia-majid-bin-said-en} Britannica afirma que el testamento de Said dividió los dominios entre Majid en Zanzíbar y Thuwaini en Mascate y Omán. {cite:britannica-said-ibn-sultan}

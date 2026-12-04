@@ -2,24 +2,24 @@
 id: event/kaab-offers-his-wealth-and-vows-truthfulness
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/kaab-offers-his-wealth-and-vows-truthfulness.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/kaab-offers-his-wealth-and-vows-truthfulness.md}
 ---
 ## Resumen
-Ka’b ofreció su riqueza en caridad; el Profeta le ordenó que conservara una parte de ella, por lo que conservó su parte de Khaybar y se comprometió a decir solo la verdad por el resto de su vida. {cite:ibn-hisham-saqqa 4/180-181}
+Ka'b ofreció su riqueza en caridad; el Profeta le ordenó quedarse con parte de ella, así que conservó su parte de Khaybar y juró decir solo la verdad el resto de su vida. {cite:ibn-hisham-saqqa 4/180-181}
 
 ## La oferta
-Ka’b dijo: “Mensajero de Dios, una parte de mi arrepentimiento ante Dios consiste en desprenderme de mi riqueza como una limosna para Dios y Su Mensajero”. El Profeta dijo: “conserva una parte de tu riqueza; eso es mejor para ti”. {cite:ibn-hisham-saqqa 4/180}
+Ka'b dijo: Mensajero de Dios, parte de mi arrepentimiento hacia Dios es que me despojo de mi riqueza como caridad hacia Dios y Su Mensajero. El Profeta dijo: "guarda parte de tu riqueza — es mejor para ti." {cite:ibn-hisham-saqqa 4/180}
 
-## La parte de Khaybar
-Y dijo: “entonces conservaré mi parte en Khaybar”. Y dijo que Dios lo había salvado gracias a su sinceridad, y que una parte de su arrepentimiento consistía en no decir más que la verdad mientras viviera. {cite:ibn-hisham-saqqa 4/180}
+## La acción Khaybar
+Dijo: entonces guardo mi parte en Khaybar. Y dijo que Dios le salvó mediante la veracidad, y parte de su arrepentimiento fue decir solo la verdad mientras viviera. {cite:ibn-hisham-saqqa 4/180}
 
-## La reflexión de Ka’b
-Ka’b dijo que no conocía a nadie a quien Dios hubiera puesto a prueba en cuanto a la sinceridad de su discurso de una manera tan rigurosa como lo había hecho con él, y que no había mentido deliberadamente desde entonces, y esperaba que Dios lo preservara para lo que quedara. {cite:ibn-hisham-saqqa 4/181}
+## El reflejo de Ka'b
+Ka'b dijo que sabía que nadie a Dios había intentado hablar con veracidad mejor que a él, y que no había mentido deliberadamente desde que dijo eso — y esperaba que Dios lo preservara para lo que quedara. {cite:ibn-hisham-saqqa 4/181}
 
 ## La mayor bendición
-Y dijo que, después de guiarlo al Islam, Dios no le había concedido una bendición mayor a sus ojos que su sinceridad hacia el Profeta ese día, que no lo había engañado y que no sufriría el destino de aquellos que sí lo habían hecho. {cite:ibn-hisham-saqqa 4/181}
+Dijo que Dios no le había bendecido, tras guiarle hacia el Islam, con una bendición mayor en sus ojos que su veracidad al Profeta aquel día: que no le mintió ni pereció como perecieron los que mentieron. {cite:ibn-hisham-saqqa 4/181}
 
-## Notas sobre la fuente y posibles dudas
-- En el manuscrito (a), aparece la frase “mientras yo siga existiendo”, en lugar de “mientras yo viva”, según los editores (p. 180, nota 1).
-- La frase “como aquellos que sí lo habían hecho” corresponde a las palabras de Ka’b, no a las del museo.
+## Notas de origen y marcadores de duda
+- En el manuscrito (a) aparece "mientras permanezca" en lugar de "mientras viva", según los editores (p. 180, n. 1).
+- La frase «como perecieron los que mintieron» son palabras de Ka'b, no del museo.
