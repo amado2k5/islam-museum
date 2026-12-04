@@ -344,6 +344,7 @@ open a new block on top with the new version and today's date.
 - The translation importer crashed with a NameError on any record whose numbers were compared, because the digit-script comparison added on 3 December used the unicodedata module without importing it. The import line now includes it; no page content changes.
 
 ### Data
+- 8 hadith pages now cite the islamenc.com encyclopedia card for the same hadith, with a short Arabic section giving the topics the encyclopedia files it under and the source line and grading its card states, attributed to the card; no hadith text is added; Arabic only.
 - 66 pages in Spanish (building, journey), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 pages in Spanish (building, group, place, work), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 pages in Spanish (concept, event, person, place), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
