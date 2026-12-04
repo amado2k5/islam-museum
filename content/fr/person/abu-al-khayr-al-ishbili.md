@@ -2,15 +2,11 @@
 id: person/abu-al-khayr-al-ishbili
 lang: fr
 source_lang: en
-translators: ["Devin, draft translation"]
-provenance:
-  generated_by: Devin
-  model: unknown
-  run: fr-corpus-person-02-b08
-  source: content/en/person/abu-al-khayr-al-ishbili.md
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/abu-al-khayr-al-ishbili.md}
 ---
-## Vue d'ensemble
-Abu l-Khayr al-Ishbili, surnommé al-Mushajjir, « l'arboriculteur », était natif de Séville et auteur d'un livre sur l'agriculture. L'article non signé de l'Encyclopaedia of Islam (2e éd.) dit qu'on ne connaît ni sa naissance ni sa mort. Il est cité par Ibn al-'Awwam, qui vécut dans la seconde moitié du sixième/douzième siècle ; il doit donc appartenir à une période antérieure, probablement contemporaine des botanistes-médecins du cinquième/onzième siècle. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
+## Résumé
+Abu al-Khair al-Ishbil, connu sous le nom d'al-Mushajar (signifiant l'expert en plantation), était originaire de Séville et auteur d'un livre sur l'agriculture. La date de sa naissance ou de sa mort est inconnue, et Ibn al-Awwam, qui vécut dans la seconde moitié du VIe siècle AH / XIIe siècle ap. J.-C., est cité comme appartenant à une époque antérieure et pourrait avoir été contemporain des médecins végétaraux au Ve siècle AH. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
 
-## Le Kitab al-Filaha
-Son Kitab al-Filaha survit dans des manuscrits de la Bibliothèque nationale à Paris, de la mosquée Zaytuna à Tunis et de bibliothèques privées d'Afrique du Nord. L'article en résume les parties : questions générales de plantation (les mois, la lune, le temps que mettent les arbres à porter des fruits, les dommages dus au temps, aux animaux, au feu et à l'eau, et le soin des oliviers, des vignes, des figuiers et des palmiers) ; les plantations, y compris la greffe, la taille et les conserves ; et les animaux de basse-cour, les abeilles et les animaux sauvages. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}
+## Le Livre de l'Agriculture
+Son livre « Agriculture » reste manuscrit à la Bibliothèque nationale de Paris, à la mosquée Zitouna en Tunisie et dans des bibliothèques privées en Afrique du Nord. Le matériel résume ses sections : plantations en général (mois de lune, effet de la lune, durée de fructification des arbres, nuisibles tels que la météo, animaux, feu, eau, et soins aux olives, vignobles, figues et palmiers), puis plantations telles que greffage, élagage et reproduction, enfin animaux domestiqués, abeilles et animaux sauvages. {cite:encyclopaedia-of-islam-2 vol. 1 p. 154}

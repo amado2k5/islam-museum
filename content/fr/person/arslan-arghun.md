@@ -2,11 +2,11 @@
 id: person/arslan-arghun
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/arslan-arghun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/arslan-arghun.md}
 ---
 ## Vue d'ensemble
-Arslan Arghun né Sultan Alp Arslan le Seldjoukide — seigneur de Marw, Balkh, Nishapur et Tirmith ; un homme tyrannique et têtu. {cite:shadharat-dhahab p. 394}
+Arslan Arghun b. Sultan Alp Arslan le Seldjoukide — seigneur de Marw, Balkh, Nishapur et Tirmith ; un homme tyrannique et têtu. {cite:shadharat-dhahab p. 394}
 
 ## Son meurtre
 Un de ses mamelouks le tua à Damghan en 490, et son neveu Barkiyaruq prit le Khurasan sans combattre. {cite:shadharat-dhahab p. 394}

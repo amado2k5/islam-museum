@@ -2,15 +2,15 @@
 id: person/hawwa
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/hawwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/hawwa.md}
 ---
 ## Résumé
-L'épouse d'Adam dans le rapport d'al-Thaʿlabi. Le livre dit que Dieu prit une côte d'Adam pendant qu'il dormait et créa Hawwa à partir de celle-ci, et que les anges testèrent Adam pour lui donner un nom {cite:qisas-anbiya-thaalabi-edition p.29}.
+Le mari d'Adam dans la narration d'Al-Tha'labi. Le livre mentionne que Dieu prit une côte des côtes d'Adam alors qu'il dormait et créa Ève à partir de celle-ci, et que les anges testèrent Adam pour la nommer. {cite:qisas-anbiya-thaalabi-edition p.29}
 
 ## Dans le livre
-Le livre dit que Hawwa se hâta de manger de l'arbre puis le rendit attrayant pour Adam. Au même endroit, il rapporte Saʿid ibn al-Musayyab qu'Adam ne mangea pas en étant sain d'esprit, mais que Hawwa lui donna du vin à boire {cite:qisas-anbiya-thaalabi-edition p.31}.
+Le livre mentionne qu'Ève se hâta de manger de l'arbre puis l'orna pour Adam. Au même endroit, il présente une narration de Sa'id ibn al-Musayyib selon laquelle Adam ne mangea pas alors qu'il était rationnel, mais qu'Ève lui donna du vin à boire. {cite:qisas-anbiya-thaalabi-edition p.31}
 
-Le livre indique également que certains rapports ont fait de sa dot une prière à trois reprises adressée au Prophète Muhammad. Il énumère quinze traits dont elle et ses filles furent mis à l'épreuve, parmi lesquels les menstruations, l'accouchement et une part moindre de l'héritage. Dans ce contexte, il cite un hadith attribué au Prophète concernant une carence d'intellect et de religion. Il s'agit d'un rapport sur ce que contient le livre, et non d'une décision rendue ici {cite:qisas-anbiya-thaalabi-edition p.29} {cite:qisas-anbiya-thaalabi-edition p.34}.
+Le livre mentionne que certains rapports ont établi que la dot du prophète Muhammad doit être priée trois fois, et il présente également quinze traits qui, selon lui, l'ont affligé lui et ses filles, notamment les menstruations, le divorce, la diminution de l'héritage, et d'autres. Il inclut également un hadith attribué au Prophète concernant le déficit d'intellect et de religion, qui est un résumé de ce qui figure dans le livre et n'a aucune décision ici. {cite:qisas-anbiya-thaalabi-edition p.29} {cite:qisas-anbiya-thaalabi-edition p.34}
 
-Au [[passage/quran-2-35|verset 35]], al-Tabari donne deux récits sur le moment où elle fut créée : après qu'Adam fut installé dans le Jardin (d'Ibn Abbas à al-Suddi) ou avant, depuis sa côte gauche (d'Ibn Ishaq, relatant ce qu'il avait entendu du Peuple du Livre), et qu'elle fut nommée Hawwa parce qu'elle fut faite d'un être vivant. {cite:tafsir-tabari-shakir-v01 p. 513} {cite:tafsir-tabari-shakir-v01 p. 514}
+Et en [[passage/quran-2-35|Verset 35]] Al-Tabari présente deux récits à l'époque de sa création : après qu'Adam fut installé au Paradis (d'Ibn Abbas avec la chaîne de transmission d'al-Suddi), ou avant celui-ci par sa gauche (d'Ibn Ishaq dans ce qu'il transmet du Peuple du Livre), et qu'il fut appelé Ève parce qu'il fut créé à partir d'un être vivant. {cite:tafsir-tabari-shakir-v01 p. 513} {cite:tafsir-tabari-shakir-v01 p. 514}

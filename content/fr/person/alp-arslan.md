@@ -2,8 +2,8 @@
 id: person/alp-arslan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-fr-2026-11-19, source: content/en/person/alp-arslan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/alp-arslan.md}
 ---
 ## Vue d'ensemble
 Alp Arslan, Adud al-Dawla ibn Chaghri Beg, le deuxième des sultans seldjoukides. Il fut installé sultan après son oncle Tughril Beg en 455 H, et le calife lui envoya les robes d'investiture et de nomination. {cite:tarikh-khulafa-minhaj-1434 p.644-645}

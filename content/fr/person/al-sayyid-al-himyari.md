@@ -2,17 +2,29 @@
 id: person/al-sayyid-al-himyari
 lang: fr
 source_lang: en
-translation_of: ar@0a9e7dc13eb8abeda33f8fd15aa4e94449fd1dad
-translators:
-- Devin (OPUS-MT), draft translation
-provenance:
-  generated_by: Devin
-  model: Helsinki-NLP/opus-mt-tc-big-en-fr@6e06286
-  run: fr-corpus-person-05-15
-  source: content/en/person/al-sayyid-al-himyari.md and localized fields from data/person/al-sayyid-al-himyari.yaml
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/al-sayyid-al-himyari.md}
 ---
-## Présentation
-Al-Sayyid al-Himyari, le poète de la Famille du Prophète, qui a écrit de nombreux versets sur al-Husayn ibn Ali. {cite:muruj-al-dhahab p.75-76}
+## Vue d'ensemble
+Ismail ibn Muhammad ibn Yazid ibn Rabi'a ibn Mufarrigh al-Himyari, Abu Hashim ou Abu Amir, connu sous le nom d'al-Sayyid al-Himyari, était un poète qu'al-Zirikli qualifie de poète imami (chiite) précoce. Il naquit à Nu'man près d'al-Rahba, grandit à Bassorah, vécut entre Bassorah et Koufa, et mourut à Bagdad ; al-Zirikli indique sa vie entre 105 et 173 H (723-789 ap. J.-C.). Il était fermement partisan des Banu Hashim, la plupart de ses vers les louent, et il écrivit de nombreux poèmes sur al-Husayn ibn Ali. {cite:al-aalam vol. 1 p. 322} {cite:muruj-al-dhahab p.75-76}
 
-## Des reportages sur lui
-Al-Mas'udi dit que son émetteur Isma'il al-Sahir a dit qu'il est mort seulement tenant la doctrine de la Kaysaniyya. Ali ibn Muhammad al-Nawfali a nié que le poème "Tajafarta bi-Ism Allah" était le sien. Les deux attributs sont contestés entre les émetteurs. {cite:muruj-al-dhahab p.75-76}
+## Nom et kunya
+Al-Zirikli le nomme Ismail ibn Muhammad ibn Yazid ibn Rabi'a ibn Mufarrigh al-Himyari, Abu Hashim ou Abu Amir. {cite:al-aalam vol. 1 p. 322}
+
+## Naissance et éducation
+Il est né à Nu'man, qui, selon Yaqut, est une vallée près de l'Euphrate dans les terres syriennes, près d'al-Rahba ; il a grandi à [[place/basra|Bassorah]] et vécut en allant et venant entre elle et [[place/kufa|Kufa]]. {cite:al-aalam vol. 1 p. 322}
+
+## Sa poésie
+Al-Zirikli cite l'auteur d'al-Aghani selon lequel on dit que les trois poètes les plus prolifiques de la Jahiliyya et de l'Islam furent Bashshar, Abu al-Atahiya et al-Sayyid. {cite:al-aalam vol. 1 p. 322} Abu Ubayda disait souvent que lui et Bashshar étaient les meilleurs des « modernes ». {cite:al-aalam vol. 1 p. 322} Il était farouchement partisan des Banu Hashim, la plupart de ses vers les louent et blâment ceux qu'il considérait comme leurs adversaires, et son style en vers était rarement égalé. {cite:al-aalam vol. 1 p. 322} Al-Mas'udi affirme avoir écrit de nombreux poèmes sur al-Husayn ibn Ali, parmi lesquels le vers commençant par « ya sha'b Radwa ». {cite:muruj-al-dhahab p.75-76}
+
+## Réputation et ce qui était dit de lui
+Al-Zirikli raconte que son excès en attaquant certains des Compagnons et les épouses du Prophète a terni son nom et a détourné les gens de la transmission de son verset. {cite:al-aalam vol. 1 p. 322} Il fut également mentionné pour son soufisme et sa piété, et il se plaça haut placé aux côtés des califes abbassides al-Mansur et al-Mahdi. {cite:al-aalam vol. 1 p. 322}
+
+## Points contestés
+Al-Mas'udi rapporte que son transmetteur Isma'il al-Sahir a déclaré qu'il est mort en ne tenant que la doctrine de la Kaysaniyya. {cite:muruj-al-dhahab p.75-76} Ali ibn Muhammad al-Nawfali nia que l'ode « Tajafarta bi-Ism Allah » lui appartenait. Les deux points sont contestés parmi les transmetteurs. {cite:muruj-al-dhahab p.75-76}
+
+## Décès
+Il mourut à Bagdad, bien que certains disent qu'il était à Wasit. {cite:al-aalam vol. 1 p. 322} Dans une note de bas de page, al-Zirikli note que Lisan al-Mizan situe sa mort dans le califat d'al-Rashid, ou en 178 ou 179 H, qu'al-Bidaya wa-al-Nihaya et Ibn al-Wardi le listent sous 179 H, et que pour ses dates de naissance et de décès il s'appuyait sur Fawat al-Wafayat. {cite:al-aalam vol. 1 p. 322}
+
+## Écrits à son sujet
+L'orientaliste français Barbier de Meynard rassembla plusieurs rapports à son sujet dans une centaine de pages imprimées publiées à Paris. {cite:al-aalam vol. 1 p. 322} Les livres sur ses rapports furent écrits par Abu Bakr al-Suli (m. 335 H), Ahmad ibn Muhammad al-Jawhari (m. 401 H), Ibn al-Hashir Ahmad ibn Abd al-Wahid (m. 423 H), Ahmad al-Ammi, Ishaq ibn Muhammad ibn Aban, Salih ibn Muhammad al-Sarrami et al-Juludi. {cite:al-aalam vol. 1 p. 322} Le plus récent est Shair al-Aqida (« Poète du Credo ») de Muhammad Taqi al-Hakim, publié à Bagdad, et le Diwan d'al-Sayyid al-Himyari a été rassemblé et édité par Shakir Hadi Shukr. {cite:al-aalam vol. 1 p. 322}
