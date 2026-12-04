@@ -519,3 +519,22 @@ place/zafar-yemen	sources	record cites 1958 ed p.159 vs held scan pp.165-166 sam
 place/walashjird	sources	scan كثرة العامر likely كثرة العمارة OCR garble	verbatim quote in dossiers/place/walashjird.yaml (place-47)	OCR garble flagged	record needs review	2026-12-04
 place/zafar-yakhsub	label	OCR spellings ظغار/يخصب	verbatim quote in dossiers/place/zafar-yakhsub.yaml (place-47)	OCR spelling flagged	record needs review	2026-12-04
 place/western-wall	sources	Azhar source not in corpus; dossier facts empty; thin prose no quotes	data record (place-47)	gap dossier flagged	record needs review	2026-12-04
+building/al-mujahidiyya-taiz	label/summary	dossier building/al-mujahidiyya-taiz (al-A'lam facts)	Wikidata labels for al-mujahidiyya-taiz and al-salahiyya-zabid appear swapped (each carries the other's madrasa name)	record-level fix needed; prose must not assert swapped identities	2026-12-04 devin building dossier wave
+building/al-zahiriyah-madrasa-taiz	external_ids.wikidata	Q132690282	Wikidata item labelled "Imam al-Awza'i Mosque, Beirut" — mismatched for a Taiz madrasa	record-level fix needed	2026-12-04 devin building dossier wave
+building/al-madrasa-al-umariyya-zabid	summary	place	al-A'lam places the Umariyya madrasa at Taiz, not Zabid (record says Zabid)	conflict disclosed in dossier notes; verify before prose asserts location	2026-12-04 devin building dossier wave
+building/nabi-yunus-mosque	summary.en	record text	summary says "blown up by the Islamic State in 2014" — names the blocked organisation; packet prose used the neutral "armed group"/«التنظيم» per content-safety	record-level review needed (golden-set exception or rewrite); prose already compliant	2026-12-04 devin building-15
+building/castle-of-tarifa	summary	patron	Record credits Abd al-Rahman II; TEI inscription/dossier indicates Abd al-Rahman III	conflict disclosed in packet prose + curator notes	2026-12-04 devin building-18
+building/dastur-khan-mosque	made/summary	date	TEI inscription 867 AH/1462-63 vs record summary 1486	conflict disclosed; made candidate 867 AH pending ruling	2026-12-04 devin building-18
+building/diri-baba-mausoleum	location	place	TEI places inscription context at Maragha; record says Gobustan	conflict disclosed in curator notes	2026-12-04 devin building-18
+building/binat-bibi-mosque	made/summary	date	TEI 861 AH/1456-57 vs record 1454	minor conflict disclosed	2026-12-04 devin building-18
+building/buyuk-aga-medrese	made	date	Duplicate TEI inscriptions give 894 vs 888 H.	minor conflict disclosed	2026-12-04 devin building-18
+building/aqsab-mosque-damascus	made	date	Record's 1234 foundation not epigraphically attested; 774 AH is a land-grant	no made date asserted	2026-12-04 devin building-18
+building/quwwat-ul-islam-mosque-delhi	made	date	587 AH inscription judged "obviously backdated" by epigraphers	no made date asserted	2026-12-04 devin building-18
+building/sidi-okba-mosque	location	place	Record attributes mosque to Algeria; Futuh al-Buldan + reality: Sidi Uqba mosque is in Kairouan, Tunisia	conflict disclosed in dossier notes; record-level fix needed	2026-12-04 devin building books batch
+building/marinid-madrasa-sale	coverage	source	Ibn Khaldun gives Salé conquest 649-650 AH only; no madrasa-specific text	city-level coverage only; thin dossier	2026-12-04 devin building books batch
+building/meknes-grand-mosque	coverage	source	Ibn Khaldun covers Banu Meknasa/Meknes generally; no mosque-specific text	city-level coverage only; thin dossier	2026-12-04 devin building books batch
+building/masjid-al-sahaba-massawa	coverage	source	Ibn Hisham names first hijra to Abyssinia; Massawa itself not named	context-level coverage; disclosed	2026-12-04 devin building books batch
+building/bayan-beleq-mosque	sources	coverage	Cited source tarikh-islam-najib-abadi has no book.txt on the harvest drive — unsourceable in-hand	needs research-route or alternate source	2026-12-04 devin building books batch
+building/grand-mosque-riau-sultan	sources	coverage	Same: Najibabadi Tarikh-i Islam not on drive	needs research-route or alternate source	2026-12-04 devin building books batch
+building/zawiya-ahmad-al-badawi-damascus	made/summary	date	Record summary 898 AH; TEI Mamluk decrees 899 AH/1493-94 — packet used 899 and disclosed both	conflict disclosed in curator notes	2026-12-04 devin building-21
+building/parizad-madrasa	made	date	TEI fiche 36001 describes neighbouring Madrasa Do Dār (843 AH), not Parizad itself	no made date asserted; nearest-witness caveat disclosed	2026-12-04 devin building-21

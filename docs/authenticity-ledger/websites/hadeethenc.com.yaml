@@ -1,0 +1,30 @@
+id: hadeethenc.com
+kind: website
+url: https://hadeethenc.com
+tier: T3
+status: reference-scoped
+allowed_uses:
+- pointer
+- text
+- facts
+owner: see the register entry
+decided_by: founder
+authorised_as: trusted source by the founder's decision of 2 Dec 2026 (pointer, text and facts); its texts are held under the site's own terms as third-party content, never as museum CC0
+evidence:
+- Home page checked 2 Dec 2026: the Encyclopedia of Translated Prophetic Hadiths — selected, frequently repeated authentic hadiths with simplified explanations and translations; the site states 50+ languages, 40+ thousand translated hadiths, 15+ million visits a year and 5+ million API calls a month. Same operating family as quranenc.com (Islamic Content Service Association in Languages; the IslamHouse team's letter of 2 Dec 2026 names all three sites as one team's projects).
+- API documentation checked 2 Dec 2026 (HadeethEnc.com/API/v1, Postman documenter): a public API v1 (languages, category tree with per-category hadith counts, hadith endpoints) in 17 languages (ar, en, fr, es, tr, ur, id, bs, ru, bn, zh, fa, tl, hi, vi, si, ug), and whole-content downloads in several formats from hadeethenc.com/en/home#downloads.
+- Terms stated on the API page, checked 2 Dec 2026: required — preserve the integrity of the translated text without modifications that alter its intended meaning, clearly credit HadeethEnc.com, no inappropriate ads alongside; allowed — download and store for offline use, commercial use in paid apps provided the translations stay free to access and are not paywalled; recommended — show the version number, retain version metadata, sync with the latest updates, report translation notes to HadeethEnc.com.
+checks:
+- date: '2026-12-02'
+  type: founder decision and terms compliance record (not a 30-row sample)
+  basis: the founder's ruling of 2 Dec 2026 that IslamHouse.com, QuranEnc.com and HadeethEnc.com are trusted sources for the museum, registered at T3 with pointer, text and facts uses; the site's own terms read the same day
+  result: verified by founder decision. Facts about a hadith as the encyclopedia presents it (its category, its grade and takhrij line attributed to the encyclopedia, the works its explanation rests on) are distilled into data/ in the museum's own words with citation to the source entity (source/hadeethenc); hadith wording itself comes from the registered hadith sources, never from here. Verbatim text is taken only under the site's terms as third-party content outside data/ and the graph; the museum currently republishes none of it.
+  valid: true
+history:
+- date: '2026-12-02'
+  event: 'drafted as not-verified, pointer only, in the Rabwah onboarding package; the founder ruled the Rabwah sites trusted the same day (T3, verified by founder decision, pointer, text and facts)'
+- date: '2026-12-02'
+  event: 'the gh-harvest lane registered the source family the same day (scripts/harvest/sources.yaml, data/source/hadeethenc.yaml with its reliability note, docs/attribution.md, and the harvest register entry web-hadeethenc): the Arabic edition 1.8.0 was read from an unchanged public mirror and the API called once to confirm it'
+- date: '2026-12-03'
+  event: 'registered as reference-scoped on the founder decision of 2 Dec 2026; founder override recorded for text use (founder_override.text in scripts/harvest/library/authenticity.yaml)'
+retrieved_on: '2026-12-02'

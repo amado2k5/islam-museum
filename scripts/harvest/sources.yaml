@@ -1826,4 +1826,26 @@ sources:
       note: "cite as {cite:hadeethenc <id> v<version>}; grade and takhrij are the encyclopedia's own and are attributed to it; hadith wording comes from the registered hadith sources, never from here; opinion rulings are not taken"
     status: enabled
 
+  islamhouse:
+    name: IslamHouse.com (Da'wa and Community Awareness Society, al-Rabwah, Riyadh) — multilingual da'wa library
+    url: https://islamhouse.com
+    licence: "house terms restated by the operating team 2 Dec 2026: free to use with the source credited, the text unmodified and the content kept free; per-item terms vary by publisher; the museum distils facts in its own words, and verbatim text is taken only under those terms as third-party content outside data/, never as CC0"
+    layer: copyrighted-reference
+    method: "API v3 reads (api3.islamhouse.com/v3, documented at developers.islamhouse.com; the public key is read from the portal at run time, never stored in git); catalogue first (authors, publishers, items), items only under the decisions recorded in the harvest register"
+    limits:
+      pause_seconds: 2
+      note: "cite as {cite:islamhouse <catalogue id>}; trusted by the founder's decision of 2 Dec 2026 (authenticity ledger, T3, pointer/text/facts); a fatwa is recorded as its named mufti's or office's position, never voiced as the museum's; audio and video are catalogue facts only, never republished"
+    status: enabled
+
+  quranenc-translations:
+    name: QuranEnc.com, Encyclopedia of the Noble Quran — translations of the meanings of the Qur'an
+    url: https://quranenc.com
+    licence: "re-publication under seven conditions (read on the translation pages 20 Nov 2026): no modification, credit publisher and source, state the version, keep transcript information, notify the source of notes, update to the latest version, no inappropriate advertisements; the translations are third-party content, never CC0"
+    layer: copyrighted-reference
+    method: "API v1 reads (quranenc.com/api/v1, no authentication); the four displayed translations are rebuilt whole by the procedure in docs/data/quran-translations.md when a version moves; notes go to the source through POST /api/v1/translations/note, never into the text"
+    limits:
+      pause_seconds: 2
+      note: "cite as {cite:quranenc-translations <translation key> v<version>}; trusted by the founder's decision of 2 Dec 2026 (authenticity ledger, T3, pointer/text/facts); verbatim text is confined to the four named translations in site/src/data/quran-translations/; Qur'an text comes only from the frozen Tanzil files and the API's Arabic text field is never a text source; per-aya audio is not taken"
+    status: enabled
+
 workspace: /Volumes/exmicroSD/islam-museum-harvest (symlinked from ~/islam-museum-harvest)

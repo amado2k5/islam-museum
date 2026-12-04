@@ -1,0 +1,22 @@
+id: source/islamhouse
+class: source
+kind: reference_data
+type: web
+label: { ar: "دار الإسلام IslamHouse.com — مكتبة دعوية بلغات العالم", en: "IslamHouse.com — a da'wa library in the languages of the world" }
+summary:
+  ar: "مكتبة دعوية تديرها جمعية الدعوة وتوعية الجاليات بالربوة في الرياض، وتضم كتبا ومقالات وفتاوى ومواد سمعية ومرئية في 135 لغة، لكل مادة نوعها ولغتها ومؤلفوها وناشرها وتصنيفاتها، وتتيحها عبر واجهة برمجة موثقة. قرئت صفحاتها وشروطها في 2 ديسمبر 2026، وقرر المؤسس في اليوم نفسه عدها مصدرا موثوقا للمتحف."
+  en: "A da'wa library run by the Da'wa and Community Awareness Society in al-Rabwah, Riyadh, holding books, articles, fatwas, audio and video in 135 languages, every item with its type, language, named authors, named publisher and categories, served through a documented API. Its pages and terms were read on 2 December 2026, and the founder ruled it a trusted source for the museum the same day."
+  ur: "الربوہ، ریاض کی جمعیۃ الدعوۃ و توعیۃ الجالیات کی چلائی ہوئی دعوتی لائبریری، جس میں 135 زبانوں میں کتابیں، مضامین، فتاوے اور سمعی و بصری مواد ہے؛ ہر شے کی قسم، زبان، مصنفین، ناشر اور زمرے درج ہیں اور یہ ایک دستاویزی API سے دستیاب ہے۔ اس کے صفحات اور شرائط 2 دسمبر 2026 کو پڑھی گئیں اور بانی نے اسی دن اسے عجائب گھر کا قابل اعتماد ماخذ قرار دیا۔"
+  fr: "Une bibliothèque de da'wa gérée par la Da'wa and Community Awareness Society à al-Rabwah, Riyad, qui réunit livres, articles, fatwas, audio et vidéo en 135 langues, chaque élément avec son type, sa langue, ses auteurs nommés, son éditeur nommé et ses catégories, servis par une API documentée. Ses pages et ses conditions ont été lues le 2 décembre 2026, et le fondateur l'a déclarée le même jour source de confiance pour le musée."
+  es: "Una biblioteca de da'wa gestionada por la Da'wa and Community Awareness Society en al-Rabwah, Riad, con libros, artículos, fatwas, audio y vídeo en 135 idiomas, cada elemento con su tipo, idioma, autores nombrados, editorial nombrada y categorías, servidos mediante una API documentada. Sus páginas y condiciones se leyeron el 2 de diciembre de 2026, y el fundador la declaró ese mismo día fuente de confianza para el museo."
+  tr: "Riyad'ın al-Rabwah semtindeki Da'wa and Community Awareness Society tarafından işletilen, 135 dilde kitap, makale, fetva, ses ve video barındıran bir davet kütüphanesi; her öğenin türü, dili, adlandırılmış yazarları, adlandırılmış yayıncısı ve kategorileri vardır ve belgelenmiş bir API ile sunulur. Sayfaları ve şartları 2 Aralık 2026'da okundu ve kurucu aynı gün onu müze için güvenilir bir kaynak ilan etti."
+  id: "Perpustakaan dakwah yang dikelola Da'wa and Community Awareness Society di al-Rabwah, Riyadh, berisi buku, artikel, fatwa, audio dan video dalam 135 bahasa, setiap item dengan jenis, bahasa, penulis bernama, penerbit bernama dan kategorinya, disajikan melalui API terdokumentasi. Halaman dan ketentuannya dibaca pada 2 Desember 2026, dan pendiri menetapkannya pada hari yang sama sebagai sumber tepercaya bagi museum."
+title: "IslamHouse.com: books, articles, fatwas, audio and video in 135 languages"
+author: [{ family: "IslamHouse.com", given: "" }]
+issued: { "date-parts": [[2026, 12, 2]] }
+publisher: "IslamHouse.com"
+URL: "https://islamhouse.com"
+language: en
+reliability_note: "Cite catalogue facts as {cite:islamhouse <item id>}, the id the site's API v3 (api3.islamhouse.com/v3, documented at developers.islamhouse.com) prints for the item. Trusted by the founder's decision of 2 December 2026 and registered in the authenticity ledger at tier T3 with pointer, text and facts uses. The house terms, restated by the operating team on 2 December 2026: content is free to use provided the source is credited, the text is not modified and it stays free; per-item terms vary by publisher, so an item's own publisher terms govern any verbatim use. Facts are distilled into the museum's data in its own words with this citation; verbatim text, where taken at all, is held as third-party content outside data/ and the graph, never as CC0. A fatwa is recorded as its named mufti's or office's position, labelled before it is stated. Audio and video are catalogue facts only and are never republished: the house terms are not a licence in schema/enums/licenses.yaml. The public API key published on the developer portal is never stored in git."
+open_access: true
+status: { review: published, generated_by: "Muse (Muse Spark), Rabwah source registration, 3 December 2026" }

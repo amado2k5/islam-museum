@@ -3930,12 +3930,55 @@ sources:
   kind: website
   allowed_uses:
   - pointer
+  - text
+  - facts
   retrieved_on: '2026-10-24'
   tier: T3
-  status: not-verified
-  scope: Quran translations and tafsir in many languages (Encyclopedia of the Noble Quran). Qur'an text comes only from Tanzil, so this site is a pointer for translations and tafsir.
-  checked_on: '2026-10-24'
-  evidence: 'Home page checked 24 Oct 2026: the site states its translations are based on the methodology of Ahl al-Sunna wal-Jama''a and can be downloaded and republished under its terms.'
+  status: reference-scoped
+  scope: 'Quran translations and tafsir in many languages (Encyclopedia of the Noble Quran), run by the Islamic Content Service Association in Languages, al-Rabwah, Riyadh. Trusted by the founder''s decision of 2 Dec 2026 (T3, pointer, text and facts). The text use is confined to licence-based republication: four translations (French Maach v1.0.3, Spanish García v1.0.2, Turkish Rowwad v1.0.4, Indonesian Kemenag v1.0.1) are shown verbatim beside the verses under the site''s seven conditions as third-party content in site/src/data/quran-translations/, never in data/ (CC0), the graph or the static API; versions are followed and notes go to the source. Facts are distilled in the museum''s own words with citation. Qur''an text comes only from Tanzil; the site''s Arabic text field is never a text source.'
+  checked_on: '2026-12-02'
+  evidence: 'Home page checked 24 Oct 2026: the site states its translations are based on the methodology of Ahl al-Sunna wal-Jama''a and can be downloaded and republished under its terms. Translation pages read 20 Nov 2026: re-publication under seven conditions (no modification; credit publisher and source; state the version; keep transcript information; notify the source of notes; update to the latest version; no inappropriate advertisements), full record in docs/data/quran-translations.md. API v1 documentation checked 2 Dec 2026.'
+  founder_override:
+    text: true
+    decided_by: founder
+    date: '2026-12-02'
+    reason: 'The founder ruled the Rabwah sites (IslamHouse.com, QuranEnc.com, HadeethEnc.com) trusted sources on 2 Dec 2026, at T3 with pointer, text and facts uses. For QuranEnc the text use is the licence-based republication of the four named translations under the site''s own seven conditions, held as third-party content outside data/ and the graph; no sample stands in for the site''s licence and the founder''s per-item decision of 20 Nov 2026.'
+- id: islamhouse.com
+  url: https://islamhouse.com
+  kind: website
+  allowed_uses:
+  - pointer
+  - text
+  - facts
+  retrieved_on: '2026-12-02'
+  tier: T3
+  status: reference-scoped
+  scope: 'Multilingual da''wa library (books, articles, fatwas, audio, video) in 135 languages, run by the Da''wa and Community Awareness Society in al-Rabwah, Riyadh; every catalogue item carries a type, a source language, interface languages, named authors, a named publisher and categories (API v3, developers.islamhouse.com). Trusted by the founder''s decision of 2 Dec 2026 (T3, pointer, text and facts): facts are distilled in the museum''s own words with citation; verbatim text only under the house terms (and the item publisher''s own terms) as third-party content outside data/ and the graph; media never republished.'
+  checked_on: '2026-12-02'
+  evidence: 'Home page and services page checked 2 Dec 2026: 135 languages, Arabic 13,719 titles, English 4,267. Developer portal checked 2 Dec 2026: API v3 over the whole catalogue with per-item type, languages, authors, publisher and categories; a public key is published for free use. House terms restated by the operating team 2 Dec 2026: free to use with the source credited, the text unmodified, the content kept free.'
+  founder_override:
+    text: true
+    decided_by: founder
+    date: '2026-12-02'
+    reason: 'The founder ruled the Rabwah sites (IslamHouse.com, QuranEnc.com, HadeethEnc.com) trusted sources on 2 Dec 2026, at T3 with pointer, text and facts uses, their texts held under the sites'' own terms as third-party content, never as museum CC0.'
+- id: hadeethenc.com
+  url: https://hadeethenc.com
+  kind: website
+  allowed_uses:
+  - pointer
+  - text
+  - facts
+  retrieved_on: '2026-12-02'
+  tier: T3
+  status: reference-scoped
+  scope: 'Encyclopedia of Translated Prophetic Hadiths: selected authentic hadiths with simplified explanations and translations (50+ languages), stable per-hadith ids and a category tree; same operating family as quranenc.com. Trusted by the founder''s decision of 2 Dec 2026 (T3, pointer, text and facts): facts about a hadith as the encyclopedia presents it (its category, its grade and takhrij line attributed to it) are distilled in the museum''s own words with citation; hadith wording comes from the registered hadith sources only; verbatim text only under the site''s terms as third-party content outside data/ and the graph (none is republished at present).'
+  checked_on: '2026-12-02'
+  evidence: 'Home page and API documentation checked 2 Dec 2026: API v1 in 17 languages, category tree with per-category counts, whole-content downloads; terms on the API page (preserve the text''s integrity, credit HadeethEnc.com, no inappropriate ads; version display and update sync recommended). The gh-harvest lane read the Arabic edition 1.8.0 from an unchanged public mirror the same day and confirmed it against the API once (see data/source/hadeethenc.yaml).'
+  founder_override:
+    text: true
+    decided_by: founder
+    date: '2026-12-02'
+    reason: 'The founder ruled the Rabwah sites (IslamHouse.com, QuranEnc.com, HadeethEnc.com) trusted sources on 2 Dec 2026, at T3 with pointer, text and facts uses, their texts held under the sites'' own terms as third-party content, never as museum CC0.'
 - id: turath.io
   url: https://turath.io
   kind: website
