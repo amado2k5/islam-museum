@@ -1,6 +1,6 @@
 // The four small daily games: every day's puzzle can be solved, is the same for everyone that day, and every answer is
 // a museum record that carries a source. The pack is checked against the museum's records as they are in this checkout.
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { parse } from "yaml";
 import { describe, expect, it } from "vitest";
@@ -18,10 +18,31 @@ const pack = data<PackFile>("pack.v1.json");
 const labels = Object.fromEntries(LANGS.map((l) => [l, data<PackLabels>(`labels.v1.${l}.json`)])) as Record<string, PackLabels>;
 const words = Object.fromEntries(LANGS.map((l) => [l, data<WordFile>(`words.v1.${l}.json`)])) as Record<string, WordFile>;
 const DAYS = Array.from({ length: 400 }, (_, i) => new Date(Date.UTC(2026, 10, 26) + i * 86_400_000).toISOString().slice(0, 10));
+// A record id is immutable: when a record is renamed, its old id stays in its `aliases`. The pack is pinned, so it may
+// still name an old id; the id is found through the alias of the record that took it over.
+const aliasTo = new Map<string, string>();
+const aliasOf = (id: string): string | null => {
+  if (aliasTo.size === 0) {
+    for (const cls of readdirSync(`${ROOT}data`, { withFileTypes: true })) {
+      if (!cls.isDirectory() || cls.name.startsWith("_")) continue;
+      for (const f of readdirSync(`${ROOT}data/${cls.name}`)) {
+        if (!f.endsWith(".yaml")) continue;
+        const text = readFileSync(`${ROOT}data/${cls.name}/${f}`, "utf8");
+        // `aliases:` is a block list or a flow list in the records.
+        const line = /^aliases:\s*\[(.*)\]/m.exec(text);
+        const block = /^aliases:\s*\n((?:- .*\n?)+)/m.exec(text);
+        const ids = line ? line[1]!.split(",").map((x) => x.trim()) : block ? [...block[1]!.matchAll(/^- (\S+)\s*$/gm)].map((m) => m[1]!) : [];
+        for (const id of ids) aliasTo.set(id, `${ROOT}data/${cls.name}/${f}`);
+      }
+    }
+  }
+  return aliasTo.get(id) ?? null;
+};
 const record = (id: string) => {
   const [cls, slug] = id.split("/");
   const path = `${ROOT}data/${cls}/${slug}.yaml`;
-  return existsSync(path) ? (parse(readFileSync(path, "utf8")) as { sources?: unknown[] }) : null;
+  const found = existsSync(path) ? path : aliasOf(id);
+  return found ? (parse(readFileSync(found, "utf8")) as { sources?: unknown[] }) : null;
 };
 
 describe("the pack", () => {
