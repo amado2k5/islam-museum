@@ -2,10 +2,14 @@
 id: person/ibn-awad
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-awad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-awad.md}
 ---
-## Visión general
-Abd al-Rahman ibn 'Awad fue un juez hiyazí, nacido y fallecido en Yanbu' en el año 1293 de la Hégira (1876 d. C.). Estudió en al-Azhar, obtuvo su título de fiqh en la escuela hanafí y viajó a Jaghbub, donde ejerció como juez de Yanbu' desde el año 1280 de la Hégira hasta su muerte. {cite:al-aalam v.3 p.320}
+## Resumen
+Abdul Rahman bin Awad, juez hijazí, nacido y fallecido en Yanbu, falleció en 1293 H (1876 d.C.). {cite:al-aalam vol. 3 p. 321}
 
-Al-Zirikli supo por miembros de Al 'Awad en el Hiyaz que había dejado escritos. {cite:al-aalam v.3 p.320}
+## Su educación y juicio
+Estudió en Al-Azhar, estudió jurisprudencia hanafí y viajó a Jaghbub. Fue nombrado juez de Yanbu en 1280 H y permaneció allí hasta su muerte. {cite:al-aalam vol. 3 p. 321}
+
+## Sus obras
+Al-Zarkali menciona que escuchó de algunos miembros de la familia Al-Awad en el Hijaz que tenía escritos, y no nombra ninguno de ellos. {cite:al-aalam vol. 3 p. 321}

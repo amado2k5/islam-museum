@@ -2,14 +2,14 @@
 id: person/ibrahim-al-dasuqi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibrahim-al-dasuqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibrahim-al-dasuqi.md}
 ---
 
 ## Visión general
-Ibrahim al-Dasuqi al-Hashimi al-Shafi'i al-Qurashi, shaykh de la orden Burhamiyya, y en el círculo de su pueblo autor de *al-Muhadarat al-Qudsiyya*. Murió en el año 676 H {cite:shadharat-dhahab p.359}
+Ibrahim al-Dasuqi al-Hashimi al-Shafi'i al-Qurashi, shaykh de la orden Burhamiyya, y en su círculo popular autor de *al-Muhadarat al-Qudsiyya*. Murió en 676 H. {cite:shadharat-dhahab p.359}
 
-## Lo que se dice de él
-Ibn al-Imad, en *Shadharat al-Dhahab*, afirma que le fue otorgado el don de la palabra para influir en el pensamiento de la gente. Menciona las maravillas que se le atribuyen como jeque: que hablaba todos los idiomas, conocía el lenguaje de los animales y las aves, y que ayunaba incluso en la cuna. {cite:shadharat-dhahab p.359}
+## Lo que se informa de él
+Ibn al-Imad en *Shadharat al-Dhahab* dice que el liderazgo del discurso sobre los pensamientos de las personas le llegó a él. Menciona las maravillas que se relatan de él como sheikh: que hablaba todos los idiomas, conocía los idiomas de bestias y aves, y que ayunaba mientras aún estaba en la cuna. {cite:shadharat-dhahab p.359}
 
-Estos informes se presentan con la frase "se mencionó a alguien de él", y para verificarlos se necesita una fuente adicional.
+Estos informes se dan con "se mencionó de él", y comprobarlos requiere una fuente adicional.

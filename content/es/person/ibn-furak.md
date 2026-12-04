@@ -2,11 +2,11 @@
 id: person/ibn-furak
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-furak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-furak.md}
 ---
 ## Resumen
-El maestro Abu Bakr Muhammad ibn al-Hasan ibn Furak — usuli, adib, gramático, predicador de Isfahán; enseñó en Irak y luego se estableció en Nishapur, donde se le construyeron una madrasa y una casa; sus obras sobre usul al-fiqh, usul al-din y los significados del Corán se acercaron al centenar, y fue convocado a Ghazna, donde se celebraron numerosos debates en su honor. {cite:wafayat-ayan}
+El maestro Abu Bakr Muhammad ibn al-Hasan ibn Firaq — erudito, figura literaria, gramático, predicador de Isfahán; estudió en Irak y luego se estableció en Nishapur, donde se construyó una escuela y una casa para él. Sus obras sobre la virtud jurisprudencial, los principios de la religión y los significados del Corán se acercaban a cien años, por lo que fue convocado a Ghazni, donde se celebraron numerosos debates en su honor. {cite:wafayat-ayan}
 
-## Sus refutaciones y final
-Fue feroz en su refutación de los Karramiyya; al regresar a Nishapur, fue envenenado en el camino, murió y fue llevado de vuelta y enterrado en Hanira. Se pide lluvia en su santuario fuera de Bazar. {cite:wafayat-ayan}
+## Sus rechazos y su fin
+Fue feroz en refutar a los Karamiyya; al regresar a Nishapur, fue envenenado en el camino, murió, fue llevado de nuevo y enterrado en Hanira — donde suplicó lluvia en su santuario fuera del bazar. {cite:wafayat-ayan}
