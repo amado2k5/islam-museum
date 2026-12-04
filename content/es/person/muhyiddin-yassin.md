@@ -2,8 +2,8 @@
 id: person/muhyiddin-yassin
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muhyiddin-yassin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhyiddin-yassin.md}
 ---
 ## Resumen
 Muhyiddin Yassin (nacido en 1947) es un político malasio que ejerció como octavo primer ministro del país desde marzo de 2020 hasta agosto de 2021. Nacido en Muar, Johor, como Mahiaddin bin Md. Yasin, trabajó en el servicio estatal de Johor y dirigió el gobierno estatal durante nueve años, ascendió a viceprimer ministro en 2009, fue apartado del gabinete y expulsado de la UMNO por criticar el escándalo 1MDB, y cofundó el partido BERSATU junto a Mahathir Mohamad, a través del cual regresó al poder. {cite:wikipedia-muhyiddin-yassin-en} {cite:wikidata-muhyiddin-yassin}

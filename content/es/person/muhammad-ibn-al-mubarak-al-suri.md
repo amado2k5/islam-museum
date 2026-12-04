@@ -2,12 +2,12 @@
 id: person/muhammad-ibn-al-mubarak-al-suri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muhammad-ibn-al-mubarak-al-suri.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-ibn-al-mubarak-al-suri.md}
 ---
 ## Resumen
-Abu Abd Allah Muhammad ibn al-Mubarak al-Suri es uno de los ascetas tratados por [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] en el noveno volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]] (aviso 451). Abu Nu'aym lo describe como un hombre de pleno juicio, clara piedad y elocuencia, y sus dichos están tomados de Muhammad ibn Asbagh ibn al-Faraj, quien le escuchó, mientras que el largo diálogo sobre la fe proviene de un registro escrito guardado por el abuelo de Abu Nu'aym, Muhammad ibn Yusuf, quien conoció a algunos de sus compañeros. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/298-303}
+Abu Abd Allah Muhammad ibn al-Mubarak al-Suri es uno de los ascetas tratados por [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] en el noveno volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]] (aviso 451). Abu Nu'aym lo describe como un hombre de pleno juicio, clara piedad y elocuencia, y sus dichos están tomados de Muhammad ibn Asbagh ibn al-Faraj, quien le escuchó, mientras que el largo diálogo sobre la fe proviene de un registro escrito conservado por el abuelo de Abu Nu'aym, Muhammad ibn Yusuf, quien conoció a algunos de sus compañeros. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/298-303}
 
 ## Sus dichos sobre la sinceridad y las obras del corazón
 Dijo que las obras de los verdaderos para Dios se hacen en el corazón, mientras que las de los ostentosos se hacen con las extremidades ante las personas; quien es verdadero debe estar en las obras hechas para Dios, porque Dios sabe lo que contienen los corazones. Dijo que quienes se bastan en el comercio renuncian a ello solo para sí mismos y hacen que la entrega de sus almas a otra cosa parezca aceptable. Dijo que quien no cree en Dios cuando espera en una criatura por lo que Dios ha garantizado no tiene fe completa. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 9/298-299}

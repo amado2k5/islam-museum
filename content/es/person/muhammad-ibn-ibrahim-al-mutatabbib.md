@@ -2,11 +2,11 @@
 id: person/muhammad-ibn-ibrahim-al-mutatabbib
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/muhammad-ibn-ibrahim-al-mutatabbib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-ibn-ibrahim-al-mutatabbib.md}
 ---
 
-## Visión general
-Muhammad ibn Ibrahim al-Mutatabbib, médico personal del sultán otomano Ahmed I, quien ascendió al trono en 1603 d. C. Falleció en 1029 H (1620 d. C.). {cite:mawsuat-a3lam-ulama-adaba}
+## Resumen
+Muhammad bin Ibrahim al-Muttabib fue el médico personal del sultán otomano Ahmed I, quien ascendió al trono en 1603 d.C. Murió en 1029 H (1620 d.C.). {cite:mawsuat-a3lam-ulama-adaba}
 
-Se necesita una fuente adicional para obtener información sobre su vida y su obra.
+Requiere una fuente adicional para su biografía y escritos.
