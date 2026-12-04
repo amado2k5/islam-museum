@@ -2,18 +2,16 @@
 id: building/pir-bakran-mausoleum
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-21), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-21)", model: "Devin", run: devin-building-21, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-21), rewritten by verifier claude-sonnet-verifier-b2021fix", model: "Devin", run: devin-building-21, source: "Thesaurus d'Epigraphie Islamique, fiche 8628" }
 ---
 
 ## Summary
-The Mausoleum of Pīr-i Bakrān, about thirty kilometres south of Isfahan, Iran, is the Ilkhanid tomb of the shaykh Muḥammad b. Bakrān with its stuccoed dome. The only inscription recorded on it in the Islamic Epigraphy Thesaurus is a craftsman's signature in stucco on the west wall of the īwān, dated 712 AH / 1312-1313 CE {cite:tei-epigraphie 8628}.
+The Pir Bakran mausoleum stands at Pir-i Bakran, about 30 km south of [[place/isfahan|Isfahan]] in Iran; fiche 8628 of the Thesaurus d'Epigraphie Islamique records a stucco frieze in its west iwan that combines a Qur'anic passage with a craftsman's signature, dated 0712 AH / 1312-1313 CE {cite:tei-epigraphie 8628}.
 
-## The dated signature
-The west wall of the īwān bears stucco work preserving a Qur'anic fragment (Sūrat al-Mulk, 67:1-8) followed by the signature "the work of Muḥammad Shāh, the naqshāsh (carver)" {cite:tei-epigraphie 8628}. The phrase names no founder and no explicit construction date; it records the carver's name with the date 712 AH / 1312-1313 CE, and therefore dates the īwān's stucco decoration rather than necessarily the mausoleum's construction.
+## The stucco frieze
+The frieze is a large one-line band in stucco on the west wall of the iwan, in large muhaqqaq letters intertwined with scrolling vines {cite:tei-epigraphie 8628}. As transcribed from Mehr Abady (Athar-i milli-yi Isfahan, p. 851), it contains Qur'an 67:1 to 67:8 (from [[passage/quran-67-1|Qur'an 67:1]]), followed by the words "God has spoken the truth" and the signature "the work of Muhammad Shah, the decorator" (naqqash) {cite:tei-epigraphie 8628}. The fiche records that Majeed (2008) and Grbanovic (2023) discuss the text and the signature {cite:tei-epigraphie 8628}.
 
-## Curatorial notes
-- Sources read: TEI fiche 8628 only.
-- The 712 AH date is attached to the craftsman's signature, not to a construction text; it is weak-to-moderate `made` evidence for the īwān decoration, not for the dome or the tomb's building. The Ilkhanid dating in the record summary is consistent with this date.
-- Any construction date for the mausoleum requires a source other than this fiche.
+## What the fiche does not settle
+The fiche classes the inscription as a signature, not a foundation text, and the transcription it gives contains no year; 0712 AH is the fiche's own dating of the frieze {cite:tei-epigraphie 8628}. The fiche does not say who built the mausoleum or whom it holds.

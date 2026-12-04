@@ -2,18 +2,16 @@
 id: building/tomb-of-sumbul-baba
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-21), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-21)", model: "Devin", run: devin-building-21, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-21), rewritten by verifier claude-sonnet-verifier-b2021fix", model: "Devin", run: devin-building-21, source: "Thesaurus d'Epigraphie Islamique, fiche 3667" }
 ---
 
 ## Summary
-The Sümbül (Sünbül) Baba Tekkesi — also called Darüssüleha or Hoca Sünbül Zāviyesi — on Gazi Osman Paşa Bulvarı at Tokat, Turkey, is an Ottoman tekke/zawiya named for the saint Sünbül Baba. Its construction inscription on a stone slab in the portal bay carries a building date of 691 AH / 1291-1292 CE {cite:tei-epigraphie 3667}.
+The building the museum records as the Tomb of Sümbül Baba is called in fiche 3667 of the Thesaurus d'Epigraphie Islamique the Sümbül Baba Tekkesi (or Hoca Sünbül Zaviyesi), also called the Darüssüleha, on Gazi Osman Paşa Boulevard at [[place/tokat|Tokat]]; a marble slab over its entrance records that Sunbul son of Abd Allah founded this place, called Dar al-Sulaha', in the year 0691 AH / 1291-1292 CE {cite:tei-epigraphie 3667}.
 
-## The construction inscription
-The Islamic Epigraphy Thesaurus records a construction inscription (nature: Texte de construction) on a stone slab (1.40 x 0.44 m) in the portal bay of the tekke, dated 691 AH / 1291-1292 CE {cite:tei-epigraphie 3667}. It reads: "supplicating the building of this blessed maqām called Dār al-Ṣalāḥāʾ to God — in the time of the great sultan Ghiyāth al-Dunyā wa-l-Dīn Masʿūd b. Kaykāwūs [lacuna in the inscription] the honoured queen, the great purified lady, daughter of the amīr al-Maghfūr Muʿīn al-Dīn Burwāna(?)" {cite:tei-epigraphie 3667}. The text thus ties the foundation to its patron — a Seljuk princess, daughter of the amīr Muʿīn al-Dīn "Burwāna" (the reading carries a question mark in the fiche) — in the reign of Sultan Masʿūd b. Kaykāwūs, at the Seljuk-to-early-Ilkhanid transition.
+## The portal slab
+The slab, 1.40 by 0.44 m, sits in the bay of the portal above the entrance door and has three lines of Seljuk naskh in relief in a rectangular frame, separated by a fillet {cite:tei-epigraphie 3667}. The text, from Önkal (1996, p. 296), opens with a Qur'anic verse ([[passage/quran-73-20|Qur'an 73:20]]), then says that Zayn al-Hajj wa-l-Haramayn Sunbul son of Abd Allah, the freedman of the exalted queen Safwat al-Dunya wa-l-Din, daughter of the late amir Mu'in al-Din Parwana, sought nearness to God by founding this blessed place, called Dar al-Sulaha' (the house of the righteous), in the time of the greatest sultan Ghiyath al-Dunya wa-l-Din Mas'ud son of Kaykawus, in the year one and ninety and six hundred {cite:tei-epigraphie 3667}. Uzunçarşılı's reading adds the words astaghfir wa-llah {cite:tei-epigraphie 3667}.
 
-## Curatorial notes
-- Sources read: TEI fiche 3667 only.
-- A construction text dated 691 AH / 1291-1292 CE in the reign of Sultan Masʿūd b. Kaykāwūs; the founder is a Seljuk princess, daughter of amīr Muʿīn al-Dīn "Burwāna" — the reading is marked uncertain in the fiche.
-- Tekke/zawiya/tomb are one designation in the fiche; its components should not be separated before architectural verification.
+## What the fiche does not say
+The fiche describes a convent (tekke, zawiya), not a tomb, and the text does not say that anyone is buried there; the name Tomb of Sümbül Baba comes from the museum's record, not from the inscription {cite:tei-epigraphie 3667}.

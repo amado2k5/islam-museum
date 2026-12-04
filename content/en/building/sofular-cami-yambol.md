@@ -2,17 +2,13 @@
 id: building/sofular-cami-yambol
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-21), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-21)", model: "Devin", run: devin-building-21, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-21), rewritten by verifier claude-sonnet-verifier-b2021fix", model: "Devin", run: devin-building-21, source: "Thesaurus d'Epigraphie Islamique, fiche 31894" }
 ---
 
 ## Summary
-The Sofular Câmii in Yambol, Bulgaria, on the bank of the Tundzha river, is an Ottoman congregational mosque built by the shaykh Muḥammad known as Ibn al-Naqṭājī. Its construction inscription above the entrance door carries a completion date of early Jumādā al-Ākhira 886 AH / 1481-1482 CE {cite:tei-epigraphie 31894}.
+The Sofular Mosque stands on the bank of the Tundzha river at Yambol, in Bulgaria; an Arabic line above its entrance door says that Shaykh Muhammad, known as Ibn al-Naqtaji, built it, and that it was finished at the beginning of Jumada II of the year 0886 AH / 1481-1482 CE {cite:tei-epigraphie 31894}.
 
-## The construction and completion inscription
-The Islamic Epigraphy Thesaurus records a construction inscription (nature: Texte de construction) above the entrance door of the mosque, dated 886 AH / 1481-1482 CE {cite:tei-epigraphie 31894}. It reads: "this noble congregational mosque and elevated mosque was built by the shaykh Muḥammad, famous as Ibn al-Naqṭājī, and its completion (khatama) was in the beginning of Jumādā al-Ākhira of the year six hundred and eighty-six" {cite:tei-epigraphie 31894}. The text is an explicit building and completion inscription naming the builder and recording its "khatama" — its completion.
-
-## Curatorial notes
-- Sources read: TEI fiche 31894 only.
-- A genuine dated construction/completion text (886 AH / 1481-1482 CE) naming the builder; strong `made` evidence, matching the record summary's date.
+## The inscription over the door
+The line of cursive over the entrance door is published by Keskioğlu (Vakıflar Dergisi, vol. 8, 1969, p. 310) {cite:tei-epigraphie 31894}. It says that "this building, the noble congregational mosque and the lofty masjid, was built by the shaykh Muhammad, known as Ibn al-Naqtaji, and its completion took place at the beginning of Jumada al-Akhira in the year six and eighty and eight hundred" {cite:tei-epigraphie 31894}. The fiche notes that the form of the word for eight hundred is as printed in Keskioğlu {cite:tei-epigraphie 31894}.
