@@ -30,6 +30,17 @@ const ready = (page) => page.waitForFunction(() => {
 }, null, { timeout: 90000 });
 const frameIt = async (page, sel, top = TOP) => { await page.evaluate(([s, t]) => { const el = document.querySelector(s); window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - t, behavior: "instant" }); }, [sel, top]); await page.waitForTimeout(400); };
 const measure = (page, map) => page.evaluate((m) => Object.fromEntries(Object.entries(m).map(([k, sel]) => { const el = document.querySelector(sel); if (!el) return [k, null]; const b = el.getBoundingClientRect(); return [k, [Math.round(b.left), Math.round(b.top), Math.round(b.width), Math.round(b.height)]]; })), map);
+// Frames the view's block and measures it, and does not go on until the block sits where it was put: a page that is
+// still settling its scroll gives a recording whose first frames (and whose boxes) are of another framing.
+const settle = async (page, sel, map) => {
+  for (let i = 0; i < 4; i++) {
+    await frameIt(page, sel);
+    const b = await measure(page, map);
+    if (b.root && Math.abs(b.root[1] - TOP) <= 2) return b;
+    await page.waitForTimeout(1500);
+  }
+  throw new Error(`the page did not settle with ${sel} at ${TOP} px from the top`);
+};
 const status = (page) => page.evaluate(() => (document.querySelector("[data-wb-status]") ?? document.querySelector("[data-gv-status]"))?.textContent?.trim() ?? "");
 
 async function open(browser, path, scale, view = VIEW) {
@@ -48,8 +59,8 @@ const SCENES = {
   // The 3D view: the cloud is brought nearer with the wheel, then "Turn slowly" is pressed and it turns.
   async v3d(browser) {
     const page = await open(browser, "/en/graph/views/3d/", 1.6);
-    await page.waitForTimeout(7000); await frameIt(page, "[data-graph-view]");
-    const b = await measure(page, { stage: "[data-gv-stage]", spin: "[data-gv-spin]", root: "[data-graph-view]" });
+    await page.waitForTimeout(7000);
+    const b = await settle(page, "[data-graph-view]", { stage: "[data-gv-stage]", spin: "[data-gv-spin]", root: "[data-graph-view]" });
     await page.mouse.move(b.stage[0] + b.stage[2] / 2, b.stage[1] + b.stage[3] / 2);
     for (let i = 0; i < 3; i++) { await page.mouse.wheel(0, -120); await page.waitForTimeout(250); }
     await page.waitForTimeout(1200); await page.mouse.move(40, 1040);
@@ -67,8 +78,8 @@ const SCENES = {
   // The whole graph: "Baghdad" is typed into "Find on the map" and the map flies to it.
   async whole(browser) {
     const page = await open(browser, "/en/graph/views/galaxy/", 1.6);
-    await page.waitForTimeout(9000); await frameIt(page, "[data-graph-view]");
-    const b = await measure(page, { stage: "[data-gv-stage]", find: "[data-gv-find]", root: "[data-graph-view]" });
+    await page.waitForTimeout(9000);
+    const b = await settle(page, "[data-graph-view]", { stage: "[data-gv-stage]", find: "[data-gv-find]", root: "[data-graph-view]" });
     const dir = join(OUT, "whole-frames"); rmSync(dir, { recursive: true, force: true }); mkdirSync(dir);
     await page.clock.install();
     let n = 0; const shot = async (ms = 1000 / FPS) => { await page.clock.runFor(ms); await page.screenshot({ path: join(dir, `f${String(n++).padStart(4, "0")}.jpg`), type: "jpeg", quality: 93 }); };
@@ -80,6 +91,8 @@ const SCENES = {
     for (let i = 0; i < 150; i++) await shot();
     boxes.whole = { ...b, type: typeAt, fly: flyAt, seconds: n / FPS, status: await status(page) };
     await page.close(); encode("whole", n);
+    // The scene holds the recording's first frame before the recording starts (compositions/whole.html).
+    execFileSync("ffmpeg", ["-v", "error", "-y", "-i", join(OUT, "whole.mp4"), "-frames:v", "1", join(OUT, "whole-first.png")]);
   },
   // Stills, at twice the size, each framed on the view's own block.
   async stills(browser) {
@@ -111,7 +124,8 @@ const SCENES = {
       const lines = await page.evaluate(() => {
         // the boxes of single lines the film points at: the chain's steps, and the no-verdict line
         const out = {}, box = (el) => { const b = el.getBoundingClientRect(); return [Math.round(b.left), Math.round(b.top), Math.round(b.width), Math.round(b.height)]; };
-        const walk = document.createTreeWalker(document.querySelector("[data-workbench]"), NodeFilter.SHOW_ELEMENT);
+        const bench = document.querySelector("[data-workbench]"); if (!bench) return out; // a view's page has no such lines
+        const walk = document.createTreeWalker(bench, NodeFilter.SHOW_ELEMENT);
         for (let el = walk.nextNode(); el; el = walk.nextNode()) {
           const own = [...el.childNodes].filter((n) => n.nodeType === 3).map((n) => n.textContent).join("").trim();
           if (/gives no verdict/i.test(own)) out.verdict = box(el);
