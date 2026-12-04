@@ -6,7 +6,7 @@ import { createHash } from "node:crypto";
 import { mkdtempSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
-import { splitDirect, diff, reconcile, applyToPrevious, withRetry, bootstrapPrevious, abortStagingMultipartUploads, loadBatch, rootFiles } from "../batch/publish.mjs";
+import { splitDirect, diff, reconcile, applyToPrevious, withRetry, TRANSIENT_WORKER_ERROR, bootstrapPrevious, abortStagingMultipartUploads, loadBatch, rootFiles } from "../batch/publish.mjs";
 
 const dir = mkdtempSync(join(tmpdir(), "publish-test-"));
 const file = (text) => {
@@ -360,4 +360,10 @@ test("splitDirect sends the COPY operations bigger than an archive to the bucket
   const { direct, packed } = splitDirect(ops, 20 * 1048576, (path) => sizes[path]);
   assert.deepEqual(direct.map((o) => o.dst), ["api/v1/graph/nodes.ndjson"]);
   assert.deepEqual(packed.map((o) => o.dst), ["api/v1/edge.json", "api/v1/small.json", "api/v1/gone.json"]);
+});
+
+test("TRANSIENT_WORKER_ERROR recognises dropped connections but not bad archives", () => {
+  assert.ok(TRANSIENT_WORKER_ERROR.test(JSON.stringify({ error: "Network connection lost." })));
+  assert.ok(TRANSIENT_WORKER_ERROR.test(JSON.stringify({ error: "We encountered an internal error. Please try again. (10001)" })));
+  assert.ok(!TRANSIENT_WORKER_ERROR.test(JSON.stringify({ error: "manifest.json missing" })));
 });
