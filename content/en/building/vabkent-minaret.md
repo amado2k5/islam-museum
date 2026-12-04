@@ -2,18 +2,19 @@
 id: building/vabkent-minaret
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-21), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-21)", model: "Devin", run: devin-building-21, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-21), rewritten by verifier claude-sonnet-verifier-b2021fix", model: "Devin", run: devin-building-21, source: "Thesaurus d'Epigraphie Islamique, fiches 15845 and 15846" }
 ---
 
 ## Summary
-The minaret of ʿAbd al-ʿAzīz at Vābkent, north-west of Bukhara, Uzbekistan, is the minaret of a congregational mosque once linked to the prayer hall by a bridge, like the Kalyān minaret at Bukhara. Two TEI fiches record two stages: the ordering of construction in 593 AH / 1196-1197 CE and the completion of the building in 595 AH / 1198-1199 CE {cite:tei-epigraphie 15845} {cite:tei-epigraphie 15846}.
+The Minaret of Abd al-Aziz at Vabkent, in Uzbekistan, is the minaret of a congregational mosque which, the fiches say, was probably linked to the mosque by a bridge like the one at the Kalyan minaret in [[place/bukhara|Bukhara]]; two fiches of the Thesaurus d'Epigraphie Islamique record a kufic text of 0593 AH / 1196-1197 CE that names its patron, and a turquoise-tile text of 0595 AH / 1198-1199 CE that dates its completion {cite:tei-epigraphie 15845} {cite:tei-epigraphie 15846}.
 
-## The two construction stages
-Fiche 15845 records a construction inscription on the minaret: "the ordering of the building of this minaret by the servant hoping for his Lord's mercy, ʿAbd al-ʿAzīz b. al-Ṣadr al-Imām al-Aǧall al-Shahīd al-Saʿīd Burhān al-Milla wa-l-Dīn Muḥammad b. [lacuna in the inscription] ʿAbd al-ʿAzīz b. ʿUmar — may God accept it from him — and that was in Jumādā al-Ākhira of the year three hundred and ninety-three and five hundred", i.e. Jumādā al-Ākhira 593 AH / 1196-1197 CE, ordered by "ʿAbd al-ʿAzīz" — whence the "Minaret of Abd al-Aziz" {cite:tei-epigraphie 15845}. Fiche 15846 records the completion: "the building of this minaret was completed in the months of the year five hundred and ninety-five — may God accept from whoever ordered the building", i.e. 595 AH / 1198-1199 CE {cite:tei-epigraphie 15846}. The construction ran in two stages: ordered in 593 AH, completed in 595 AH — a build of about two years.
+## The minaret
+The fiches give the minaret's height as 38.7 m, with part of the base now buried, and its original height as 40.3 m {cite:tei-epigraphie 15845}.
 
-## Curatorial notes
-- Sources read: TEI fiches 15845 and 15846.
-- Two-stage dating: ordering in 593 AH / 1196-1197 CE by "ʿAbd al-ʿAzīz" (the Minaret of Abd al-Aziz), completion in 595 AH / 1198-1199 CE; for `made` prefer the completion date 595 AH, noting the roughly two-year build.
-- The minaret was connected to the mosque by a bridge like the Kalyān minaret; the bridge's survival should not be assumed.
+## The lower band, 0593 AH
+Fiche 15845 records a fragmentary one-line band of geometric kufic in unglazed terracotta round the lower part of the minaret above the entrance door {cite:tei-epigraphie 15845}. Published by O'Kane (1994, pp. 46-47), it begins with the basmala and says that the building of this minaret was ordered by the servant hoping for the mercy of his Lord, Abd al-Aziz, son of the sadr and imam Burhan al-Milla wa-l-Din Muhammad, son of the sadr and imam Husam al-Milla wa-l-Din Umar, son of the sadr and imam (a word read tentatively as al-Mazah) Burhan al-Milla wa-l-Din Abd al-Aziz son of Umar; it asks God to accept the work and gives the month and year as Jumada al-Akhira of the year three and ninety and five hundred {cite:tei-epigraphie 15845}.
+
+## The upper band, 0595 AH
+Fiche 15846 records, above it, a band of naskh in turquoise glazed tiles all round the minaret {cite:tei-epigraphie 15846}. It quotes a Qur'anic verse about the best of speech ([[passage/quran-41-33|Qur'an 41:33]]) and a saying on the muezzins, whose necks will be the longest on the Day of Resurrection, then says that the building of the minaret was completed in the months of the year five and ninety and five hundred and asks God to accept the work of the one who ordered the building {cite:tei-epigraphie 15846}.

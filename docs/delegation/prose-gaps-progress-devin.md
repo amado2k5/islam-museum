@@ -629,3 +629,4 @@ devin-place-7 (train 12, PR 8864)
 - - 2026-12-04 packet devin-building-16-fix: 7 entities corrected ar/en, 13 withdrawn (no source passage names the building).
 - - 2026-12-04 packet devin-building-18-fix: 16 entities corrected ar/en, 9 withdrawn (no source passage names the building).
 - - 2026-12-04 packet devin-building-19-fix: 11 entities corrected ar/en, 14 withdrawn (no source passage names the building).
+- - 2026-12-04 packet devin-building-20-21-fix: 21 entities corrected ar/en, 5 withdrawn (no source passage describes the building).

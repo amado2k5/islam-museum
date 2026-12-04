@@ -2,19 +2,19 @@
 id: building/zawiya-ahmad-al-badawi-damascus
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-21), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-21)", model: "Devin", run: devin-building-21, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-21), rewritten by verifier claude-sonnet-verifier-b2021fix", model: "Devin", run: devin-building-21, source: "Thesaurus d'Epigraphie Islamique, fiches 30144 and 30145" }
 ---
 
 ## Summary
-The Zāwiya of Aḥmad al-Badawī in Damascus is a Sufi hospice named for the shaykh Aḥmad al-Badawī — distinct from the Tanta mosque of the same name. Two TEI fiches record decree inscriptions on its facade dated 899 AH / 1493-1494 CE — late Mamluk administrative texts about the zawiya's affairs, not construction texts {cite:tei-epigraphie 30144} {cite:tei-epigraphie 30145}.
+The Zawiya of Ahmad al-Badawi at [[place/damascus|Damascus]] is a hospice-convent named after [[person/ahmad-al-badawi|Ahmad al-Badawi]]; fiche 30144 of the Thesaurus d'Epigraphie Islamique records a decree on its façade dated mid-Rabi' al-Akhir of the year 0899 AH / 1493-1494 CE, and fiche 30145 two walled-in fragments of another decree, dated approximately to the same year {cite:tei-epigraphie 30144} {cite:tei-epigraphie 30145}.
 
-## The two administrative decrees: 899 AH
-Fiche 30144 records on the facade above a window a decree reading "when it was, by the date of mid-Rabīʿ al-Ākhir of the year eight hundred and ninety-nine, the high honoured amīrī al-Sayfī Qāsim Dawwādār al-Muqarr al-Ashraf al-Nāẓir ʿalā Turbat al-Muqarr al-Ashraf appeared" — a Mamluk administrative decree of mid-Rabīʿ al-Ākhir 899 AH / 1493-1494 CE concerning the zawiya's affairs {cite:tei-epigraphie 30144}. Fiche 30145 records two fragments of a companion slab immured beside inscription 30144, reading " [lacuna in the inscription] accursed is whoever renews it [lacuna in the inscription] they did for it seeking God's face" — a protective/decretal formula accompanying the 899 AH decree {cite:tei-epigraphie 30145}.
+## The decree of 0899 AH
+Fiche 30144 records two lines of naskh in relief on the façade above a window, published by Gaube (1978, p. 106, no. 189) {cite:tei-epigraphie 30144}. The text, which breaks off, begins "when, at the date of the middle of the month of Rabi' al-Akhir of the year nine and ninety and eight hundred", the exalted amir Sayf al-Din Qamih, dawadar of the Maqarr al-Ashraf Qansuh al-Yahyawi, supervisor of the tomb of the late Maqarr al-Ashraf, "came forth" {cite:tei-epigraphie 30144}. The fiche classes it as a decree {cite:tei-epigraphie 30144}.
 
-## Curatorial notes
-- Sources read: TEI fiches 30144 and 30145.
-- The two decrees are dated 899 AH / 1493-1494 CE — a late Mamluk administrative phase concerning the zawiya and its turba/endowment, not construction texts; the zawiya's foundation is earlier — Aḥmad al-Badawī d. 1276.
-- Essential distinction: this Damascus zawiya is not the Tanta mosque of the same name; the decree date must not be read as the zawiya's building date.
-- The record summary gives 898 AH while the dossier gives 899 AH / 1493-1494 CE; the dossier's 899 AH was used.
+## The two fragments
+Fiche 30145 records two fragments of slab built into the wall beside the first inscription: one line reading "cursed be whoever renews it" and two lines of which the surviving words are about acting "seeking the face of God" {cite:tei-epigraphie 30145}. Its date is approximate, by comparison with the decree of 0899, and the fiche quotes Gaube that the style rules out their being parts of the first inscription {cite:tei-epigraphie 30145}.
+
+## What the fiches do not say
+The inscriptions are decrees, not construction texts, and neither fiche gives a date for the foundation of the zawiya or links it to the saint beyond its name {cite:tei-epigraphie 30144} {cite:tei-epigraphie 30145}.

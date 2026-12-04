@@ -2,19 +2,19 @@
 id: building/turabek-khanym-mausoleum
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-21), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-21)", model: "Devin", run: devin-building-21, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-21), rewritten by verifier claude-sonnet-verifier-b2021fix", model: "Devin", run: devin-building-21, source: "Thesaurus d'Epigraphie Islamique, fiches 16951 and 16952" }
 ---
 
 ## Summary
-The mausoleum of Turabek-Ḫānym at the site of the ancient city Taš Kala near Kunya-Urgench, Turkmenistan, is a celebrated late-eighth-century AH Timurid mausoleum. Two TEI fiches record inscriptions on it dated 800 AH / 1397-1398 CE — a religious motto on the original portal and a text on the exterior drum of the dome {cite:tei-epigraphie 16951} {cite:tei-epigraphie 16952}.
+The Turabek-Khanym mausoleum stands on the site of the old town of Tash Kala at Gurganj, in Turkmenistan; two fiches of the Thesaurus d'Epigraphie Islamique record a mosaic inscription from its portal, now in the museum of the Das Mescit at Urgench, and the remains of an inscription on the drum of its dome, both dated approximately to the fourteenth century CE {cite:tei-epigraphie 16951} {cite:tei-epigraphie 16952}.
 
-## The two recorded inscriptions
-Fiche 16951 records a religious text originally on the mausoleum's portal reading "al-salām min qaraʾa l-Qurʾān fa-ḥafaẓ" — "peace to whoever reads the Qur'an and memorises it" — now in the Das Mescit Museum at Urgench; the text is undated internally and the 800 AH date is the fiche's assignment {cite:tei-epigraphie 16951}. Fiche 16952 records an unpublished text on the exterior drum of the mausoleum's dome, dated 800 AH / 1397-1398 CE — the dome's epigraphic phase {cite:tei-epigraphie 16952}. Neither is a full foundation charter: the first is a short religious motto on the portal, the second unpublished.
+## The portal inscription
+Fiche 16951 records a one-line inscription in white thuluth letters on a sky-blue mosaic ground, originally on the portal of the mausoleum and now in the museum of the Das Mescit at Urgench {cite:tei-epigraphie 16951}. The text, from Sayan (1999, p. 177), begins with the word "al-salam" and refers to the reading and preserving of the Qur'an, and is classed as a religious text {cite:tei-epigraphie 16951}. The fiche's date field reads 0800 AH / 1397-1398 CE with the qualifier A, and its commentary says that Yakubovsky (1930) proposed an approximate date in the fourteenth century CE {cite:tei-epigraphie 16951}.
 
-## Curatorial notes
-- Sources read: TEI fiches 16951 and 16952.
-- The 800 AH / 1397-1398 CE date is epigraphic and consistent with the celebrated late-eighth-century AH Timurid dating in the record summary, but construction evidence is thin: no foundation charter exists — 16951 is a religious motto and 16952 is unpublished. Treat as indicative dating, not a charter.
-- Any firm construction date requires a source other than these two fiches.
-- The "Timurid" attribution follows the record summary and dossier; verify the dynasty attribution against architectural sources before relying on it.
+## The inscription on the dome drum
+Fiche 16952 records the remains of a cursive inscription in the upper part of the drum of the dome, outside the mausoleum; the text is unpublished and the nature of the inscription is queried in the fiche, with the same approximate date {cite:tei-epigraphie 16952}.
+
+## What the fiches do not say
+Neither fiche gives a foundation text or a date of building, and neither names a patron or the person the mausoleum honours {cite:tei-epigraphie 16951} {cite:tei-epigraphie 16952}.

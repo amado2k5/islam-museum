@@ -2,18 +2,16 @@
 id: building/pervane-medrese
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-21), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-21)", model: "Devin", run: devin-building-21, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-21), rewritten by verifier claude-sonnet-verifier-b2021fix", model: "Devin", run: devin-building-21, source: "Thesaurus d'Epigraphie Islamique, fiche 2132" }
 ---
 
 ## Summary
-The Pervane Medrese (Alāüddin Medresesi, the Süleyman Pervāne Medresesi) in the centre of Sinop, Turkey, is the college founded by the Seljuk vizier Muʿīn al-Dīn Sulaymān Pervāne. Its construction inscription, recorded in the Islamic Epigraphy Thesaurus, carries a completion date of 661 AH / 1262-1263 CE {cite:tei-epigraphie 2132}.
+The Pervane Medrese at [[place/sinop|Sinop]] is the madrasa that fiche 2132 of the Thesaurus d'Epigraphie Islamique calls the Alaeddin Medresesi (Süleyman Pervane Medresesi), in the centre of the city; a construction text above its entrance door gives its completion in the year 0661 AH / 1262-1263 CE {cite:tei-epigraphie 2132}.
 
-## Foundation and completion inscription
-A rectangular marble slab above the entrance door bears a construction inscription dated 661 AH / 1262-1263 CE {cite:tei-epigraphie 2132}. It reads: "when the conquest of the city of Sinop was facilitated, protected by God from ruin at the hands of the unbelieving wicked — by the effort of the servant poor before God, the Trustful in God's aid, holding fast to the firmest rope, resorting to His firm word, Abū al-Mu‘ālī wa-l-Mafākhir Sulaymān b. ‘Alī b. Muḥammad, may God make his end good — he ordered the building of this blessed madrasa, and its completion was agreed in the months of the year six hundred and sixty-one" {cite:tei-epigraphie 2132}. The text thus ties the college explicitly to the conquest of Sinop and names its founder, Sulaymān b. ‘Alī b. Muḥammad — Abū al-Mu‘ālī wa-l-Mafākhir, known as Pervāne (Mu‘īn al-Dīn Sulaymān), the Seljuk vizier.
+## The construction text, 0661 AH
+A nearly square marble slab above the entrance door carries seven lines of cursive text in relief, in a recessed pear-shaped panel {cite:tei-epigraphie 2132}. It states that, with God's help, when the conquest of the city of Sinop was made easy (God protect it from ruin at the hands of the unbelievers), the servant Abu al-Ma'ali wa-l-Mafakhir Sulayman son of Ali son of Muhammad ordered the building of this blessed madrasa, and that its completion fell in the months of the year six hundred and sixty-one {cite:tei-epigraphie 2132}. The editors read some words differently: Ülkütaşır reads al-matin where Peacock reads al-mubin, and Peacock gives the names of the founder's father and grandfather in the other order (Muhammad son of Ali); RCEA, vol. 12, no. 4505, divides the lines differently {cite:tei-epigraphie 2132}.
 
-## Curatorial notes
-- Sources read: TEI fiche 2132 only.
-- The inscription is a genuine dated construction/completion text (661 AH / 1262-1263 CE) naming the founder — strong `made` evidence — and explicitly links the madrasa to the conquest of Sinop.
-- The inscribed name is "Sulaymān b. ‘Alī b. Muḥammad"; the identification with Muʿīn al-Dīn Sulaymān (Pervāne) comes from the monument's historical record.
+## What the fiche does not say
+The fiche gives the building two names, Alaeddin and Süleyman Pervane, and does not explain them; the inscription names its patron as Sulayman son of Ali and carries no title such as Pervane {cite:tei-epigraphie 2132}. That the patron is the Pervane of the building's name is therefore an identification carried by the building's name, not a statement of the text.

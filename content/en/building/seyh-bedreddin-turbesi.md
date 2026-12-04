@@ -2,18 +2,16 @@
 id: building/seyh-bedreddin-turbesi
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-21), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-21)", model: "Devin", run: devin-building-21, source: "Thesaurus d'Épigraphie Islamique, dated inscription fiches" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-21), rewritten by verifier claude-sonnet-verifier-b2021fix", model: "Devin", run: devin-building-21, source: "Thesaurus d'Epigraphie Islamique, fiche 32808" }
 ---
 
 ## Summary
-The Türbe of Şeyh Bedrettin (also called Emir Saadettin İsa Türbe) at Ilgın, Turkey, is an Anatolian tomb in the cemetery and quarter of the same name. Its construction inscription on the portal niche carries a building date of 685 AH / 1286-1287 CE {cite:tei-epigraphie 32808}.
+The Şeyh Bedreddin Türbesi, which fiche 32808 of the Thesaurus d'Epigraphie Islamique also calls the Emir Saadettin İsa Türbe, stands in the centre of Ilgın, in the cemetery and quarter of the same name; a stone slab above its entrance records that the amir Sa'd al-Din Isa ordered the building of the tomb in the year 0685 AH / 1286-1287 CE {cite:tei-epigraphie 32808}.
 
-## The construction inscription
-The Islamic Epigraphy Thesaurus records a construction inscription (nature: Texte de construction) on the portal niche of the tomb in Ilgın's cemetery quarter of the same name, dated 685 AH / 1286-1287 CE {cite:tei-epigraphie 32808}. It reads: "the ordering of the building of this blessed turba in the days of the reign of the great sultan Ghiyāth al-Dunyā wa-l-Dīn Abū al-Fatḥ Masʿūd b. Kaykhusraw [lacuna in the inscription] the amīr Saʿd al-Dīn ʿĪsā b. Sayf al-Dīn Balabān [lacuna in the inscription] in the year five hundred and eighty-five of six hundred" — i.e. 685 AH / 1286-1287 CE {cite:tei-epigraphie 32808}. The text is an explicit building inscription "in the days of the reign" of Sultan Masʿūd b. Kaykhusraw — Masʿūd II — and names the founder amīr Saʿd al-Dīn ʿĪsā b. Sayf al-Dīn Balabān.
+## The inscription over the door
+The slab follows the curve of the rounded arch of the portal niche and carries four lines of cursive in relief separated by a fillet {cite:tei-epigraphie 32808}. The text, from Önkal (1996, p. 158) with errors according to the fiche, begins with the basmala and says that the amir Sa'd al-Din Isa son of Sayf al-Din Balaban ordered the building of "this blessed tomb" in the days of the state of the greatest sultan Ghiyath al-Dunya wa-l-Din Abu al-Fath Mas'ud son of Kaykhusraw, in the year five and eighty and six hundred; one word after Balaban's name is queried, and the edition of Samur omits it {cite:tei-epigraphie 32808}.
 
-## Curatorial notes
-- Sources read: TEI fiche 32808 only.
-- A genuine construction text dated 685 AH / 1286-1287 CE in Masʿūd II's reign, founded by amīr Saʿd al-Dīn ʿĪsā b. Sayf al-Dīn Balabān; strong `made` evidence.
-- "Şeyh Bedreddin" is a modern name for the cemetery, not epigraphic evidence; the text names it the Türbe of amīr Saʿd al-Dīn ʿĪsā.
+## What the fiche does not say
+The fiche names the founder of the tomb, Sa'd al-Din Isa, and does not say who is buried in it or connect the building with a shaykh called Bedreddin; the name Şeyh Bedreddin comes from the building's heading {cite:tei-epigraphie 32808}.
