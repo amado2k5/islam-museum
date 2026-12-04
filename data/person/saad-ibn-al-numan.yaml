@@ -1,0 +1,27 @@
+id: person/saad-ibn-al-numan
+class: person
+label: { en: "Sa'd ibn al-Nu'man", ar: "سعد بن النعمان" }
+names:
+  - { kind: full, lang: ar, value: "سعد بن النعمان بن أكال الأنصاري الأوسي" }
+gender: male
+roles: [companion]
+traditions: [sunni]
+summary:
+  en: "An elderly companion of Banu Amr ibn Awf of the Aws who went to Mecca for the umrah after Badr trusting in the sanctuary, was seized by Abu Sufyan in reprisal for his captured son Amr, and was freed in exchange for him."
+  ar: "صحابي أوسي من بني عمرو بن عوف، خرج معتمراً بعد بدر على أن قريشاً لا تعرض له في الحرم، فقبض عليه أبو سفيان وحبسه بمكة ففُدِيَ بعمرو بن أبي سفيان أسير بدر."
+wings: [people]
+themes: [sacred-space-and-pilgrimage]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: companion, status: tradition, sources: [source/ibn-hisham-saqqa] }
+  - { role: victim, status: tradition, note: "Held in Mecca and exchanged for Amr ibn Abi Sufyan, a prisoner of Badr.", sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: sunni, basis: tradition, note: "Companion; recorded under the museum's Sunni frame (docs/scope.md)." }
+relations:
+  - { type: lived_in, target: place/medina, note: "An Ansari of Banu Amr ibn Awf in Medina.", sources: [source/ibn-hisham-saqqa] }
+  - { type: traveled_to, target: place/mecca, note: "Went to Mecca for the umrah after Badr and was detained there until exchanged.", sources: [source/ibn-hisham-saqqa, source/mubarakpuri-raheeq] }
+  - { type: member_of, target: group/ansar }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment; Ibn Ishaq's account of Sa'd's capture via Ibn Hisham" }
+sources: [source/ibn-hisham-saqqa, source/mubarakpuri-raheeq]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

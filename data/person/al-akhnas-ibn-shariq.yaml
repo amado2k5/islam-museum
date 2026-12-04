@@ -25,5 +25,9 @@ died: { edtf: "651~", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/taif, note: "Place association from the person's nisba/name ⁦(الثقفي)⁩; denotes association, not proven residence.", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira], confidence: low }
   - { type: member_of, target: group/thaqif }
+  - {type: born_in, target: place/taif, confidence: medium, note: Chief of Banu Thaqif of Ta'if., sources: [source/ibn-hisham-sira]}
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira]
-status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 204-233 (pp. 207-208)" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum pp. 204-233 (pp. 207-208); Devin person-place enrichment

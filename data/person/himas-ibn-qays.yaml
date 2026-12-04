@@ -24,6 +24,8 @@ relations:
   - { type: lived_in, target: place/al-khandama, confidence: low, note: "Associated with al-Khandama per the record's own summary text; relation type pending review.", sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/banu-bakr }
   - { type: participated_in, target: event/khandama-skirmish, role: defeated-combatant, sources: [source/ibn-hisham-saqqa] }
+  - {type: lived_in, target: place/mecca, confidence: medium, note: 'Of Banu Bakr ibn Abd Manat, who dwelt in the environs of Mecca; he fled the al-Khandama skirmish to his house.', sources: [source/ibn-hisham-saqqa]}
+  - {type: traveled_to, target: place/al-khandama, note: 'Fought beside Safwan and Ikrima at al-Khandama in upper Mecca at the entry of the Muslims, Ramadan 8 AH.', sources: [source/ibn-hisham-saqqa]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 49–50", generated_by: "Devin (SWE-2 Flash High)", model: "SWE-2 Flash High", run: "prose-fill-persons-batch51" }
 sources: [source/ibn-hisham-saqqa]
 status: { review: published, completeness: 3 }

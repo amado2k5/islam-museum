@@ -19,6 +19,7 @@ story_roles:
 relations:
   - { type: lived_in, target: place/damascus, sources: [source/al-aalam] }
   - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/morocco, confidence: low, note: Associated with المغرب per the record's own summary text; relation type pending review., sources: [source/mawsuat-a3lam-ulama-adaba]}
 tags: [tibb-browser, tibb-tibb, tibb-dawa]
 sources: [source/mawsuat-a3lam-ulama-adaba, source/al-aalam]
 status:

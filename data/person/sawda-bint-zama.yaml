@@ -45,6 +45,11 @@ relations:
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa]}
   - { type: born_in, target: place/mecca }
   - { type: lived_in, target: place/abyssinia, sources: [source/mubarakpuri-raheeq, source/ibn-sad-tabaqat-bewley, source/sahih-al-bukhari, source/ibn-hisham-saqqa, source/nisa-hawl-alrasul, source/ibn-hajar-isaba, source/assabile-mustafa-hosny] }
+  - {type: traveled_to, target: place/aksum, end: {edtf: "0616~"}, note: هاجرت إلى الحبشة مع زوجها السكران بن عمرو., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: lived_in, target: place/mecca, end: {edtf: '0622'}, sources: [source/mubarakpuri-raheeq]}
+  - {type: lived_in, target: place/medina, start: {edtf: '0622'}, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: died_in, target: place/medina, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: buried_in, target: place/al-baqi, confidence: medium, note: يُروى دفنها بالبقيع., sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids: { wikidata: "Q1943555", viaf: "90057373" }
 sources: [source/mubarakpuri-raheeq, source/ibn-sad-tabaqat-bewley, source/sahih-al-bukhari, source/ibn-hisham-saqqa, source/nisa-hawl-alrasul, source/ibn-hajar-isaba, source/assabile-mustafa-hosny, source/wikidata, source/oxford-dictionary-of-islam, source/islamenc]
 importance: 2

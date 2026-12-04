@@ -41,6 +41,7 @@ died: { edtf: "1879", hijri: "1296", calendar: gregorian, precision: year, statu
 relations:
   - { type: born_in, target: place/choueifat, sources: [source/al-aalam] }
   - { type: died_in, target: place/choueifat, sources: [source/al-aalam] }
+  - {type: born_in, target: place/mount-lebanon, sources: [source/wikidata], confidence: medium, note: Wikidata P19 place of birth (Wikidata Q333711)}
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, vol. 7 p. 287 (entry read in the OpenITI/Shamela text)"

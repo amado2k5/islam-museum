@@ -12,6 +12,8 @@ names:
   - { value: "أبو الوليد محمد بن أحمد بن رشد الأندلسي", kind: full }
   - { value: "Averroes", kind: latinized }
   - { value: "محمد بن أحمد بن محمد بن أحمد بن أحمد بن رشد القرطبي أبو الوليد", kind: full }
+  - {kind: full, lang: ar, value: أبو الوليد محمد بن أحمد بن رشد القرطبي}
+  - {kind: kunya, lang: ar-Latn, value: Averroes}
 gender: male
 summary:
   ur: "ابو الولید محمد بن احمد بن رشد قرطبی، ابن رشد الحفید، قرطبہ کے قاضی، مالکی فقیہ، طبیب اور فلسفی تھے جنہیں مغرب میں ایورویس اور ارسطو کا شارح کہا گیا۔ دائرۃ المعارف الاسلامیہ کے مطابق وہ 520ھ/1126ء میں قرطبہ میں پیدا ہوئے، موحدی خلفا کے ہاں عنایت پائی، اور 595ھ/1198ء میں مراکش میں فوت ہوئے۔ ان کی تصانیف میں «فصل المقال»، «الکشف»، «تہافت التہافت»، «الکلیات» اور «بدایۃ المجتہد» شامل ہیں۔"
@@ -25,17 +27,41 @@ roles: [philosopher, physician, jurist, qadi]
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe, maghreb]
-born: { edtf: "1126", hijri: "0520", calendar: gregorian, precision: year, status: tradition, derived: true, note: "ولد بقرطبة سنة عشرين وخمسمائة قبل وفاة جده بأشهر، وقيل بشهر واحد ⁦(بداية المجتهد ط. بيت الأفكار ص9)⁩؛ والزركلي يقول 1126م ⁦(الأعلام ص849)⁩؛ التحويل مشتق", sources: [source/bidaya-bakri-bayt-al-afkar, source/bidaya-hallaq-v1, source/al-aalam] }
-died: { edtf: "1198", hijri: "0595", calendar: gregorian, precision: year, status: tradition, derived: true, note: "توفي سنة خمس وتسعين وخمسمائة ⁦(بداية المجتهد ط. بيت الأفكار ص13)⁩؛ وبمراكش سنة 1198م ونقل جثمانه إلى قرطبة ⁦(الأعلام ص849)⁩؛ التحويل مشتق", sources: [source/bidaya-bakri-bayt-al-afkar, source/al-aalam] }
+born:
+  edtf: '1126'
+  hijri: '0520'
+  calendar: gregorian
+  precision: year
+  status: tradition
+  derived: true
+  note: ولد بقرطبة سنة عشرين وخمسمائة قبل وفاة جده بأشهر، وقيل بشهر واحد ⁦(بداية المجتهد ط. بيت الأفكار ص9)⁩؛ والزركلي يقول 1126م ⁦(الأعلام ص849)⁩؛ التحويل مشتق
+  sources:
+  - source/bidaya-bakri-bayt-al-afkar
+  - source/bidaya-hallaq-v1
+  - source/al-aalam
+  - source/fakhry-2001
+died:
+  edtf: '1198'
+  hijri: "0595"
+  calendar: gregorian
+  precision: year
+  status: tradition
+  derived: true
+  note: توفي سنة خمس وتسعين وخمسمائة ⁦(بداية المجتهد ط. بيت الأفكار ص13)⁩؛ وبمراكش سنة 1198م ونقل جثمانه إلى قرطبة ⁦(الأعلام ص849)⁩؛ التحويل مشتق
+  sources:
+  - source/bidaya-bakri-bayt-al-afkar
+  - source/al-aalam
+  - source/fakhry-2001
+  - source/hodgson-1974
 relations:
-  - { type: born_in, target: place/cordoba, sources: [source/bidaya-bakri-bayt-al-afkar, source/bidaya-hallaq-v1] }
-  - { type: lived_in, target: place/cordoba, sources: [source/al-aalam] }
-  - { type: lived_in, target: place/seville, note: "قضى مدة في إشبيلية قبل قرطبة وحدّث بها", sources: [source/bidaya-hallaq-v1] }
+  - {type: born_in, target: place/cordoba, sources: [source/bidaya-bakri-bayt-al-afkar, source/bidaya-hallaq-v1, source/fakhry-2001]}
+  - {type: lived_in, target: place/cordoba, sources: [source/al-aalam, source/fakhry-2001]}
+  - {type: lived_in, target: place/seville, note: قضى مدة في إشبيلية قبل قرطبة وحدّث بها, sources: [source/bidaya-hallaq-v1, source/fakhry-2001]}
   - { type: child_of, target: person/abu-al-abbas-ahmad-ibn-rushd, sources: [source/bidaya-hallaq-v1, source/bidaya-bakri-bayt-al-afkar] }
   - { type: student_of, target: person/abu-al-abbas-ahmad-ibn-rushd, role: "عرض عليه الموطأ واستظهره حفظاً", sources: [source/bidaya-hallaq-v1, source/bidaya-bakri-bayt-al-afkar] }
   - { type: student_of, target: person/ibn-bashkuwal-khalaf, role: "أخذ عنه الفقه", sources: [source/bidaya-hallaq-v1, source/bidaya-bakri-bayt-al-afkar] }
-  - { type: died_in, target: place/marrakesh, sources: [source/al-aalam] }
-  - { type: buried_in, target: place/cordoba, sources: [source/al-aalam] }
+  - {type: died_in, target: place/marrakesh, sources: [source/al-aalam, source/fakhry-2001, source/hodgson-1974]}
+  - {type: buried_in, target: place/cordoba, sources: [source/al-aalam, source/fakhry-2001]}
   - { type: authored, target: work/fasl-al-maqal, sources: [source/al-aalam] }
   - { type: authored, target: work/tahafut-al-tahafut, sources: [source/al-aalam] }
   - { type: authored, target: work/bidayat-al-mujtahid, sources: [source/al-aalam, source/bidaya-bakri-bayt-al-afkar, source/bidaya-hallaq-v1] }
@@ -44,7 +70,22 @@ relations:
   - { type: participated_in, target: event/ibn-rushd-caliphal-physician-1182, role: "طبيب الخليفة", sources: [source/britannica-averroes] }
   - { type: participated_in, target: event/tahafut-al-tahafut-written-575, role: "المصنف", sources: [source/britannica-averroes] }
   - { type: participated_in, target: event/ibn-rushd-exiled-to-lucena-591, role: "المنفي", sources: [source/britannica-averroes] }
-sources: [source/al-aalam, source/min-al-falsafa-al-yunaniyya-azhar, source/britannica-averroes, source/bidaya-hallaq-v1, source/bidaya-bakri-bayt-al-afkar, source/encyclopaedia-of-islam-2, source/biblissima, source/wikidata, source/openiti-corpus]
+  - {type: lived_in, target: place/marrakesh, start: {edtf: "1182~"}, end: {edtf: '1198', status: historical}, note: Attached to the Almohad court at Marrakesh; died there., sources: [source/fakhry-2001]}
+  - {type: traveled_to, target: place/marrakesh, start: {edtf: "1153~", status: historical}, note: 'First summoned to Marrakesh by Abu Ya''qub Yusuf, who commissioned his Aristotelian work.', sources: [source/fakhry-2001]}
+  - {type: influenced_by, target: person/ibn-sina}
+  - {type: influenced, target: person/thomas-aquinas}
+sources:
+- source/al-aalam
+- source/min-al-falsafa-al-yunaniyya-azhar
+- source/britannica-averroes
+- source/bidaya-hallaq-v1
+- source/bidaya-bakri-bayt-al-afkar
+- source/encyclopaedia-of-islam-2
+- source/biblissima
+- source/wikidata
+- source/openiti-corpus
+- source/fakhry-2001
+- source/hodgson-1974
 provenance:
   layer: own-research
   source: "الأعلام لخير الدين الزركلي ⁦(ط2)⁩ — باب محمد، ص849"
@@ -82,3 +123,30 @@ occupations:
     status: historical
     note: "merge-map link from role 'qadi', Job Browser linking wave 29"
     sources: [source/al-aalam, source/min-al-falsafa-al-yunaniyya-azhar, source/britannica-averroes, source/bidaya-hallaq-v1, source/bidaya-bakri-bayt-al-afkar, source/encyclopaedia-of-islam-2, source/biblissima, source/wikidata, source/openiti-corpus]
+
+traditions:
+- sunni-maliki
+themes:
+- philosophy-and-logic
+- medicine
+story_roles:
+- role: jurist
+  status: historical
+  note: Maliki jurist; qadi of Seville then chief qadi of Cordoba.
+  sources:
+  - source/fakhry-2001
+- role: philosopher
+  status: historical
+  sources:
+  - source/fakhry-2001
+  - source/hodgson-1974
+- role: physician
+  status: historical
+  note: Author of al-Kulliyyat; physician to the Almohad caliph Abu Yusuf Ya'qub al-Mansur.
+  sources:
+  - source/fakhry-2001
+faith:
+- value: sunni-maliki
+  basis: documented
+  sources:
+  - source/fakhry-2001

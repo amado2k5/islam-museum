@@ -34,3 +34,4 @@ born: { edtf: "1193", hijri: "0589", calendar: gregorian, precision: year, deriv
 died: { edtf: "1273", hijri: "0672-02-26", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala (al-Dhahabi). Ibn al-Imad: died on the twenty-sixth of Safar 672 AH. {cite:shadharat-dhahab vol. 7 p. 590}", sources: [source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/damascus, confidence: medium, note: "Ibn al-Imad calls him al-Dimashqi, a Damascene scribe. {cite:shadharat-dhahab vol. 7 p. 590}", sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/baghdad, confidence: low, note: The only place named in the record; specific residence or role there is assumed from context but not separately documented., sources: [source/shadharat-dhahab]}

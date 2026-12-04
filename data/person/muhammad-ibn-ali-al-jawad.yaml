@@ -24,6 +24,7 @@ relations:
   - { type: born_in, target: place/medina, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q35484)" }
   - { type: died_in, target: place/baghdad, sources: [source/wafayat-ayan, source/al-aalam, source/wikidata], confidence: high, note: "Died at Baghdad (Ibn Khallikan vol. 4 p. 175; al-Zirikli vol. 6 p. 272); Wikidata gives al-Kadhimiya, the district of the Quraysh cemeteries where he is buried." }
   - { type: buried_in, target: building/al-kadhimiya-mosque, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q154116)" }
+  - {type: died_in, target: place/kadhimiya, sources: [source/wikidata], confidence: medium, note: Wikidata P20 place of death (Wikidata Q311315)}
 sources: [source/muruj-al-dhahab, source/wafayat-ayan, source/al-aalam, source/wikidata]
 status:
   review: published

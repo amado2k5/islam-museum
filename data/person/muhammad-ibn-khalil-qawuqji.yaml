@@ -23,6 +23,7 @@ died: { edtf: "1888", precision: year, status: tradition, derived: true }
 born: { edtf: "1809", calendar: gregorian, precision: year, derived: true, note: "From the A'lam entry, converted from the Hijri year it gives", sources: [source/alam-zirikli-dar-al-ilm-2002] }
 relations:
   - { type: born_in, target: place/tripoli-al-sham, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q168954)" }
+  - {type: born_in, target: place/tripoli, sources: [source/wikidata], confidence: medium, note: Wikidata P19 place of birth (Wikidata Q168954)}
 sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q105344243

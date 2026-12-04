@@ -36,10 +36,12 @@ sources:
 - source/wikidata
 - source/idai-gazetteer
 - source/oxford-dictionary-of-islam
+- source/madelung-1997
 importance: 2
 status:
   review: draft
   completeness: 1
+  generated_by: Devin person-place enrichment
 provenance:
   layer: own-research
   generated_by: Devin
@@ -49,3 +51,5 @@ provenance:
   note: Semantic merge of duplicate records written by parallel enrichment runs.
   source: Provenance added by the geo-enrichment pass; the record predates the lane and its original extraction details are not recorded.
   oxford_captures: "t125/e1704: http://www.oxfordislamicstudies.com/article/opr/t125/e1704 ; https://web.archive.org/web/20180813044613/http://www.oxfordislamicstudies.com/article/opr/t125/e1704"
+
+coordinate_note: City centre of modern Najaf; the shrine quarter of the old town.

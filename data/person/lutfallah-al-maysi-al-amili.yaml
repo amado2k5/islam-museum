@@ -33,7 +33,7 @@ occupations:
     sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
 relations:
   - { type: born_in, target: place/meiss-ej-jabal, confidence: medium, note: "Place link from Wikidata; the entry says he was of the people of Mays in Jabal Amil, without a birth place as such.", sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002] }
-  - { type: died_in, target: place/isfahan, note: "al-Zirikli, al-A'lam, vol. 5 p. 242: he died in Isfahan", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+  - {type: died_in, target: place/isfahan, note: 'al-Zirikli, al-A''lam, vol. 5 p. 242: he died in Isfahan', sources: [source/alam-zirikli-dar-al-ilm-2002, source/wikidata], confidence: high}
 sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q135336833

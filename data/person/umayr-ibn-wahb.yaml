@@ -1,0 +1,30 @@
+id: person/umayr-ibn-wahb
+class: person
+label: { en: "Umayr ibn Wahb al-Jumahi", ar: "عمير بن وهب الجمحي" }
+names:
+  - { kind: full, lang: ar, value: "عمير بن وهب الجمحي" }
+gender: male
+roles: [companion]
+traditions: [sunni]
+summary:
+  en: "A Qurashi of Banu Jumah who sat grieving by the Kaaba after Badr — his son a captive — and agreed with Safwan ibn Umayya to go kill the Prophet; the Prophet told him the very words of that sitting, and he declared the faith and became one of those who taught Qur'an in Mecca."
+  ar: "قرشي من بني جُمح؛ جلس مع صفوان بن أمية يوم بدر وقد أُسر ابنه فتواعدا على قتل النبي، فأخبره النبي بحديث مجلسهما فأسلم، وصار ممن يعلم الناس القرآن بمكة."
+wings: [people]
+themes: [converts-and-leavers, battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: military-opponent, toward: person/muhammad, start: { edtf: "0624" }, end: { edtf: "0624" }, status: tradition, note: "تواعد مع صفوان بن أمية على قتل النبي ثأرًا لبدر.", sources: [source/ibn-hisham-saqqa] }
+  - { role: convert, start: { edtf: "0624~" }, status: tradition, note: "أسلم بعد أن أخبره النبي بحديث مجلسه.", sources: [source/ibn-hisham-saqqa] }
+  - { role: companion, start: { edtf: "0624~" }, status: tradition, sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: sunni, basis: tradition, start: { edtf: "0624~" }, sources: [source/ibn-hisham-saqqa] }
+relations:
+  - { type: born_in, target: place/mecca, confidence: medium, sources: [source/ibn-hisham-saqqa] }
+  - { type: lived_in, target: place/mecca, sources: [source/ibn-hisham-saqqa] }
+  - { type: lived_in, target: place/medina, start: { edtf: "0624~" }, end: { edtf: "0630~" }, confidence: medium, note: "أقام بالمدينة بعد إسلامه يتفقه في الدين.", sources: [source/ibn-hisham-saqqa] }
+  - { type: member_of, target: group/quraysh }
+  - { type: member_of, target: group/banu-jumah }
+sources: [source/ibn-hisham-saqqa, source/ibn-ishaq-guillaume]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }

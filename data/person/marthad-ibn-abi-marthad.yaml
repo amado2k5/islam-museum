@@ -1,0 +1,29 @@
+id: person/marthad-ibn-abi-marthad
+class: person
+label: { en: "Marthad ibn Abi Marthad", ar: "مرثد بن أبي مرثد الغنوي" }
+names:
+  - { kind: full, lang: ar, value: "مرثد بن أبي مرثد الغنوي حليف حمزة" }
+gender: male
+died: { edtf: "0625-07~", hijri: "0004-02~", calendar: julian, precision: month, status: tradition, note: "Killed at al-Raji' in Safar 4 AH when Hudhayl ambushed the missionary party; he refused the polytheists' safe-conduct.", sources: [source/ibn-hisham-saqqa, source/tabaqat-ibn-sad] }
+roles: [companion]
+traditions: [sunni]
+summary:
+  en: "A Ghanawi client of Hamza ibn Abd al-Muttalib who carried the weak early Muslims from Mecca to Medina; he led (or shared command of) the party of teachers ambushed by Hudhayl at al-Raji' in 4 AH, where he was killed."
+  ar: "صحابي غنوي، حليف حمزة بن عبد المطلب، كان يخفّي المستضعفين بمكة ويخرج بهم إلى المدينة؛ أُمر على سرية المعلمين فغدرت بهم هذيل عند ماء الرجيع في صفر سنة 4هـ فقُتل ومن معه."
+wings: [people]
+themes: [battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: companion, status: tradition, sources: [source/ibn-hisham-saqqa, source/tabaqat-ibn-sad] }
+  - { role: martyr, start: { edtf: "0625-07~" }, status: tradition, sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: sunni, basis: tradition, note: "Companion; recorded under the museum's Sunni frame (docs/scope.md)." }
+relations:
+  - { type: lived_in, target: place/mecca, note: "Hamza's client in Mecca; he smuggled vulnerable Muslims out of the city before the Hijra.", sources: [source/tabaqat-ibn-sad] }
+  - { type: lived_in, target: place/medina, start: { edtf: "0622~", status: tradition }, sources: [source/tabaqat-ibn-sad] }
+  - { type: died_in, target: place/al-raji, sources: [source/ibn-hisham-saqqa] }
+  - { type: member_of, target: group/early-muslims }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment; Ibn Ishaq's al-Raji' account via Ibn Hisham" }
+sources: [source/ibn-hisham-saqqa, source/tabaqat-ibn-sad]
+status: { review: draft, completeness: 2, generated_by: "Devin person-place enrichment" }

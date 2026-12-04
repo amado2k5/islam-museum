@@ -21,3 +21,4 @@ status:
 died: { edtf: "867", hijri: "0253", calendar: gregorian, precision: year, derived: true, status: tradition, note: "Date-enrichment pass; source: EI2; Tarikh al-Tabari. Ibn al-Imad lists his death among the events of 253 AH {cite:shadharat-dhahab vol. 3 p. 241}.", sources: [source/tabari-tarikh-abu-al-fadl, source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/samarra, confidence: medium, note: "Among the Turkish commanders at Samarra (Tabari, Muruj al-Dhahab).", sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab] }
+  - {type: lived_in, target: place/al-jund, confidence: low, note: The only place named in the record; specific residence or role there is assumed from context but not separately documented., sources: [source/tabari-tarikh-abu-al-fadl, source/muruj-al-dhahab]}

@@ -29,8 +29,11 @@ died: { edtf: "634~", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: participated_in, target: event/battle-of-marj-al-suffar, sources: [source/futuh-buldan-maarif-1407] }
   - { type: spouse_of, target: person/khalid-ibn-said-ibn-al-as, sources: [source/futuh-buldan-maarif-1407] }
-  - { type: spouse_of, target: person/ikrima-ibn-abi-jahl, sources: [source/futuh-buldan-maarif-1407] }
+  - {type: spouse_of, target: person/ikrima-ibn-abi-jahl, sources: [source/futuh-buldan-maarif-1407, source/ibn-hisham-saqqa]}
   - { type: born_in, target: place/mecca, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5806)" }
+  - {type: lived_in, target: place/mecca, sources: [source/ibn-hisham-saqqa]}
+  - {type: traveled_to, target: place/yemen, start: {edtf: '0630'}, confidence: medium, note: خرجت في طلب زوجها عكرمة بعد أن أمّنه النبي فردّته من اليمن., sources: [source/ibn-hisham-saqqa]}
+  - {type: member_of, target: group/banu-makhzum}
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 162"
@@ -40,7 +43,34 @@ external_ids: { wikidata: "Q7881630" }
 sources:
 - source/futuh-buldan-maarif-1407
 - source/islamenc
+- source/ibn-hisham-saqqa
+- source/ibn-sad-tabaqat-bewley
 status:
   review: draft
   completeness: 1
   generated_by: "Devin (SWE-2 High)"
+
+themes:
+- women
+- converts-and-leavers
+story_roles:
+- role: convert
+  start:
+    edtf: '0630'
+  status: tradition
+  note: أسلمت يوم الفتح.
+  sources:
+  - source/ibn-hisham-saqqa
+- role: companion
+  start:
+    edtf: '0630'
+  status: tradition
+  sources:
+  - source/ibn-hisham-saqqa
+faith:
+- value: sunni
+  basis: tradition
+  start:
+    edtf: '0630'
+  sources:
+  - source/ibn-hisham-saqqa

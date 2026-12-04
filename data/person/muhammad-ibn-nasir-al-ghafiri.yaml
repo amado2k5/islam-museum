@@ -30,7 +30,7 @@ occupations:
     note: "merge-map link from role 'imam', Job Browser linking wave 49"
     sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
 relations:
-  - { type: lived_in, target: place/oman, note: "al-Zirikli, al-A'lam, vol. 7 p. 121: one of the imams of Oman", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+  - {type: lived_in, target: place/oman, note: 'al-Zirikli, al-A''lam, vol. 7 p. 121: one of the imams of Oman', sources: [source/alam-zirikli-dar-al-ilm-2002, source/al-aalam], confidence: high}
   - { type: died_in, target: place/sohar, note: "al-Zirikli, al-A'lam, vol. 7 p. 121: a bullet struck him in one of the battles at Sohar and he died of it; the wording leaves the exact place of death slightly open", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
 provenance:
   layer: own-research

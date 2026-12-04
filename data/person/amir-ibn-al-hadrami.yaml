@@ -1,0 +1,26 @@
+id: person/amir-ibn-al-hadrami
+class: person
+label: { en: "Amir ibn al-Hadrami", ar: "عامر بن الحضرمي" }
+names:
+  - { kind: full, lang: ar, value: "عامر بن الحضرمي" }
+gender: male
+died: { edtf: "0624-03", hijri: "0002-09", calendar: julian, precision: month, status: tradition, note: "The first man killed on the Meccan side at Badr by the common report.", sources: [source/ibn-hisham-saqqa] }
+roles: [notable]
+traditions: [sunni]
+summary:
+  en: "A Hadrami ally of Quraysh whose blood feud with the Khazraj over a client-woman is retold in the sira as one of the sparks that brought the Meccan army to Badr, where he was the first man of his side to fall."
+  ar: "حليف لقريش من حضرمي، يُروى في السيرة أن ثأره مع الخزرج في مولاة كان من الشرر الذي أخرج جيش مكة إلى بدر، وكان أول قتيل من المشركين فيها."
+wings: [people]
+themes: [battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: military-opponent, toward: group/early-muslims, start: { edtf: "0624-03" }, end: { edtf: "0624-03" }, status: tradition, note: "Killed at Badr, first of the Meccan dead by tradition.", sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, sources: [source/ibn-hisham-saqqa] }
+relations:
+  - { type: lived_in, target: place/mecca, confidence: medium, note: "Resident in Mecca as an ally (halif) of Quraysh.", sources: [source/ibn-hisham-saqqa] }
+  - { type: died_in, target: place/badr, sources: [source/ibn-hisham-saqqa] }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/ibn-hisham-saqqa, source/mubarakpuri-raheeq]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

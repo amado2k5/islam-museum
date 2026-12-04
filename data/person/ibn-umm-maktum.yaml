@@ -1,0 +1,32 @@
+id: person/ibn-umm-maktum
+class: person
+label: { en: "Ibn Umm Maktum", ar: "ابن أم مكتوم" }
+names:
+  - { kind: full, lang: ar, value: "عبد الله بن أم مكتوم، وقيل اسمه عمرو بن قيس" }
+gender: male
+died: { edtf: "0636~", hijri: "0015~", calendar: julian, precision: year, status: tradition, note: "Commonly reported killed carrying the standard at al-Qadisiyya in 14 or 15 AH; some accounts have him die in Medina instead.", sources: [source/tabaqat-ibn-sad] }
+roles: [companion]
+traditions: [sunni]
+summary:
+  en: "Abdullah ibn Umm Maktum, the blind early Muslim of Mecca whose earnestness occasioned the revelation of sura Abasa in tradition; he migrated to Medina, served as its second muezzin with Bilal, and several times led the city in the Prophet's absence."
+  ar: "عبد الله بن أم مكتوم الأعمى، من السابقين إلى الإسلام بمكة، وفي سببه نزلت في التقليد سورة عبس؛ هاجر إلى المدينة فكان ثاني مؤذنيها مع بلال، واستخلفه النبي عليها مراراً يصلي بالناس."
+wings: [people]
+themes: [disability, worship-and-the-pillars]
+periods: [period/prophetic-era, period/rashidun]
+regions: [arabia]
+story_roles:
+  - { role: companion, status: tradition, sources: [source/tabaqat-ibn-sad, source/mubarakpuri-raheeq] }
+  - { role: martyr, start: { edtf: "0636~" }, status: tradition, note: "Reported killed at al-Qadisiyya holding the banner; some accounts have him die in Medina instead.", sources: [source/tabaqat-ibn-sad] }
+faith:
+  - { value: sunni, basis: tradition, note: "Early Muslim; recorded under the museum's Sunni frame (docs/scope.md)." }
+relations:
+  - { type: born_in, target: place/mecca, note: "A Qurashi of Banu Zahra by clientage, born in Mecca.", sources: [source/tabaqat-ibn-sad] }
+  - { type: lived_in, target: place/mecca, end: { edtf: "0622", status: tradition }, note: "Among the persecuted early Muslims of Mecca.", sources: [source/tabaqat-ibn-sad, source/mubarakpuri-raheeq] }
+  - { type: lived_in, target: place/medina, start: { edtf: "0622", status: tradition }, note: "Emigrated to Medina; muezzin there and several times its imam in the Prophet's absence.", sources: [source/tabaqat-ibn-sad, source/mubarakpuri-raheeq] }
+  - { type: died_in, target: place/qadisiyya, confidence: medium, sources: [source/tabaqat-ibn-sad] }
+  - { type: member_of, target: group/quraysh }
+  - { type: member_of, target: group/early-muslims }
+  - { type: participated_in, target: event/battle-of-qadisiyya, role: standard-bearer, confidence: medium, sources: [source/tabaqat-ibn-sad] }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/tabaqat-ibn-sad, source/mubarakpuri-raheeq]
+status: { review: draft, completeness: 2, generated_by: "Devin person-place enrichment" }

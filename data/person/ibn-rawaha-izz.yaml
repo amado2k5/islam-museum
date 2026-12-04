@@ -24,6 +24,7 @@ faith:
 relations:
   - { type: born_in, target: place/siqilliya, confidence: high, note: "Born in Sicily while his parents were in captivity, 560 AH (Shadharat al-Dhahab vol. 7 p. 405).", sources: [source/shadharat-dhahab] }
   - { type: student_of, target: person/al-silafi, sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/siqilliya, confidence: low, note: Associated with Sicily per the record's own summary text; relation type pending review., sources: [source/shadharat-dhahab]}
 sources: [source/shadharat-dhahab]
 status:
   review: published

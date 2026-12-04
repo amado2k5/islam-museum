@@ -57,3 +57,4 @@ relations:
   - { type: born_in, target: place/baghdad, sources: [source/al-aalam], confidence: high }
   - { type: died_in, target: place/baghdad, sources: [source/al-aalam], confidence: high }
   - { type: lived_in, target: place/mecca, note: "al-Zirikli: stayed at Mecca for a time.", sources: [source/al-aalam], confidence: high }
+  - {type: lived_in, target: place/medina, note: 'Place association from the person''s nisba/name ⁦(الأنصاري)⁩; denotes association, not proven residence.', sources: [source/shadharat-dhahab], confidence: low}

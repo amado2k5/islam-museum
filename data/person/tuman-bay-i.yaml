@@ -32,6 +32,7 @@ occupations:
 relations:
   - { type: participated_in, target: event/ghuri-accession-906, role: "السلطان بين جان بلاط والغوري", sources: [source/shadharat-dhahab] }
   - { type: ruler_of, target: place/misr, confidence: high, note: "Sultan of Egypt, given the oath at the citadel of the Mount at Cairo; his reign there lasted three months and twenty-three days. {cite:shadharat-dhahab vol. 10 p. 40}", sources: [source/shadharat-dhahab] }
+  - {type: ruler_of, target: place/ghawr, sources: [source/wikidata], confidence: low, note: '- { type: participated_in, target: event/ghuri-accession-906, role: ''السلطان بين جان بلاط والغوري'', sources: ['}
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ط مكتبة المثنى 1351، ج8، سنة 904)⁩، قراءة آبل فيجن"

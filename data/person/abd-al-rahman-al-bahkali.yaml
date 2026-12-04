@@ -22,8 +22,15 @@ relations:
 - type: lived_in
   target: place/tihama
   note: 'From al-A''lam: al-Tihami; of the Tihama of Yemen, where he lived between Sabya and Sanaa.'
-  sources: *id001
+  sources:
+  - source/alam-zirikli-dar-al-ilm-2002
   confidence: medium
+- type: lived_in
+  target: place/jazirat-al-arab
+  note: Only the record-level region (arabia) is attested; broad-region edge flagged for review.
+  sources:
+  - source/al-aalam
+  confidence: low
 born:
   edtf: '1768'
   calendar: gregorian

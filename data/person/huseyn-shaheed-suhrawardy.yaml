@@ -46,6 +46,7 @@ relations:
   - { type: died_in, target: place/bayrut, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-huseyn-shaheed-suhrawardy] }
   - { type: successor_of, target: person/khawaja-nazimuddin, sources: [source/wikipedia-huseyn-shaheed-suhrawardy-en] }
   - { type: buried_in, target: place/dhaka, sources: [source/wikipedia-huseyn-shaheed-suhrawardy-en, source/wikidata-huseyn-shaheed-suhrawardy] }
+  - {type: died_in, target: place/beirut, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-huseyn-shaheed-suhrawardy]}
 external_ids: { wikidata: "Q2046354", viaf: "182603204" }
 sources: [source/wikipedia-huseyn-shaheed-suhrawardy-en, source/wikipedia-huseyn-shaheed-suhrawardy-ur, source/wikipedia-huseyn-shaheed-suhrawardy-ar, source/wikidata-huseyn-shaheed-suhrawardy, source/wikidata]
 provenance:

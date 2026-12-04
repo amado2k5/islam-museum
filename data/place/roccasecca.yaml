@@ -1,0 +1,15 @@
+id: place/roccasecca
+class: place
+kind: town
+label: { en: "Roccasecca", ar: "روكاسيكا" }
+summary:
+  en: "A hill town of the kingdom of Sicily in central Italy; the birthplace of Thomas Aquinas around 1225."
+  ar: "بلدة جبلية في مملكة صقلية بوسط إيطاليا؛ مسقط رأس توما الأكويني نحو سنة 1225م."
+wings: [place]
+regions: [andalus-europe]
+coordinates: [41.551, 13.667]
+coordinate_precision: locality
+external_ids: { wikidata: Q67703 }
+sources: [source/sep-aquinas]
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

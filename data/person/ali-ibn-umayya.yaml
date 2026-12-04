@@ -1,0 +1,28 @@
+id: person/ali-ibn-umayya
+class: person
+label: { en: "Ali ibn Umayya ibn Khalaf", ar: "علي بن أمية بن خلف" }
+names:
+  - { kind: full, lang: ar, value: "علي بن أمية بن خلف الجمحي" }
+gender: male
+died: { edtf: "0624-03", hijri: "0002-09", calendar: julian, precision: month, status: tradition, note: "Killed at Badr; tradition names Ammar ibn Yasir among his killers.", sources: [source/ibn-hisham-saqqa] }
+roles: [notable]
+traditions: [sunni]
+summary:
+  en: "A Qurashi of Banu Jumah, son of Umayya ibn Khalaf; killed at Badr fighting beside his father, whom the tradition had counted among the Prophet's fiercest tormentors in Mecca."
+  ar: "قرشي من بني جمح ابن أمية بن خلف؛ قُتل ببدر إلى جانب أبيه الذي يذكره التقليد في أشد من آذى النبي بمكة."
+wings: [people]
+themes: [battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: military-opponent, toward: group/early-muslims, start: { edtf: "0624-03" }, end: { edtf: "0624-03" }, status: tradition, note: "Killed at Badr.", sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, sources: [source/ibn-hisham-saqqa] }
+relations:
+  - { type: born_in, target: place/mecca, confidence: medium, note: "Of Banu Jumah of Quraysh in Mecca.", sources: [source/ibn-hisham-saqqa] }
+  - { type: died_in, target: place/badr, sources: [source/ibn-hisham-saqqa] }
+  - { type: child_of, target: person/umayya-ibn-khalaf }
+  - { type: member_of, target: group/quraysh }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/ibn-hisham-saqqa, source/ibn-sad-tabaqat-bewley]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

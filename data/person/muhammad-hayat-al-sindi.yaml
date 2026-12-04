@@ -38,3 +38,4 @@ relations:
   - { type: born_in, target: place/sind, confidence: high, note: "al-Zirikli, al-A'lam, vol. 6 p. 111: born in al-Sind.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: lived_in, target: place/medina, confidence: high, note: "al-Zirikli, al-A'lam, vol. 6 p. 111: resided and died in Medina.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: died_in, target: place/medina, confidence: high, note: "al-Zirikli, al-A'lam, vol. 6 p. 111.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: lived_in, target: place/sind, confidence: low, note: Association inferred from the nisba in the name 'Muhammad Hayat al-Sindi'; specific residence not individually documented., sources: [source/al-aalam]}

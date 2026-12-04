@@ -21,6 +21,7 @@ born: { edtf: "1981-06-01", hijri: "1401", calendar: gregorian, precision: day, 
 relations:
   - { type: born_in, target: place/babil, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-hawar-mulla-mohammed] }
   - { type: born_in, target: place/mosul, sources: [source/wikipedia-hawar-mulla-mohammed-en, source/wikipedia-hawar-mulla-mohammed-ar] }
+  - {type: born_in, target: place/babylon, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-hawar-mulla-mohammed]}
 faith:
   - value: unknown
     basis: unknown

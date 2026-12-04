@@ -29,3 +29,4 @@ born: { edtf: "820", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "912~", hijri: "0300~", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli prints 'about 300 AH = about 912 CE' (al-A'lam vol. 5 p. 196); the earlier note named the Encyclopaedia of Islam, which gives the same year.", sources: [source/al-aalam] }
 relations:
   - { type: died_in, target: place/armenia, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/wadi-hunayn, confidence: low, note: The only place named in the record; specific residence or role there is assumed from context but not separately documented., sources: [source/fihrist-ibn-al-nadim]}

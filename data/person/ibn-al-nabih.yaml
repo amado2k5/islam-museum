@@ -13,7 +13,23 @@ summary:
 gender: male
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
-relations: [{type: lived_in, target: place/misr, confidence: low, note: "Nisba al-Misri; no residence in Egypt is stated in the entries read.", sources: [source/wafayat-ayan]}, {type: died_in, target: place/nasibin, sources: [source/wafayat-ayan]}]
+relations:
+- type: lived_in
+  target: place/misr
+  confidence: low
+  note: Nisba al-Misri; no residence in Egypt is stated in the entries read.
+  sources:
+  - source/wafayat-ayan
+- type: died_in
+  target: place/nasibin
+  sources:
+  - source/wafayat-ayan
+- type: lived_in
+  target: place/egypt
+  confidence: low
+  note: Associated with مصر per the record's own text; relation type pending review.
+  sources:
+  - source/wafayat-ayan
 provenance: {layer: own-research, source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 pp. 151-152; Ibn Khallikan, Wafayat al-A'yan, vol. 5 pp. 334-336", generated_by: "Claude Code subagent (prose-gaps drafter)", model: claude-sonnet-5-5, run: prose-gaps-vast-56}
 sources: [source/shadharat-dhahab, source/wafayat-ayan]
 status: {review: published, completeness: 3}

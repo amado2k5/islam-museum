@@ -33,3 +33,4 @@ provenance:
 status: { review: published, generated_by: "Muse (Muse Spark 1.3)" }
 relations:
   - { type: lived_in, target: place/united-arab-emirates, note: "From text: Emirati (nationality adjective); broad association, flagged for review.", sources: [source/wikipedia-ali-mabkhout-en, source/wikipedia-ali-mabkhout-ar, source/wikidata-ali-mabkhout], confidence: low }
+  - {type: lived_in, target: place/uae, note: 'From text: Emirati (nationality adjective); broad association, flagged for review.', sources: [source/wikipedia-ali-mabkhout-en, source/wikipedia-ali-mabkhout-ar, source/wikidata-ali-mabkhout], confidence: low}

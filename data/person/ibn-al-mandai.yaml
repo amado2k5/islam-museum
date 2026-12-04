@@ -18,6 +18,7 @@ periods: [period/crusades-ayyubid-mamluk]
 relations:
   - { type: born_in, target: place/wasit, sources: [source/wafayat-ayan] }
   - { type: died_in, target: place/wasit, sources: [source/wafayat-ayan] }
+  - {type: lived_in, target: place/wasit, confidence: low, note: Associated with Wasit per the record's own summary text; relation type pending review., sources: [source/wafayat-ayan]}
 provenance:
   layer: own-research
   source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 33; Ibn Khallikan, Wafayat al-A'yan vol. 4 pp. 64-68"

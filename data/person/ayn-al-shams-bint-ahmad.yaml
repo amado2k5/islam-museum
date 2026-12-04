@@ -24,6 +24,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 died: { edtf: "1213", hijri: "0610", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Tarikh al-Islam). Ibn al-Imad lists her among the deaths of 610 AH, in Rabi' al-Akhir {cite:shadharat-dhahab vol. 7 p. 79}, agreeing with the card.", sources: [source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/isfahan, note: "Place association from the nisba al-Isbahaniyya given by Ibn al-Imad, Shadharat al-Dhahab, vol. 7 p. 79; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - {type: lived_in, target: place/iraq, note: 'Record regions field is levant-iraq, flagged.', sources: [source/al-aalam], confidence: low}
 sources: [source/al-aalam, source/shadharat-dhahab]
 external_ids:
   wikidata: Q20395157

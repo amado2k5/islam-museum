@@ -10,6 +10,9 @@ names:
 - kind: full
   lang: ar
   value: صفية بنت عبد المطلب بن هاشم القرشية الهاشمية
+- kind: full
+  lang: ar
+  value: صفية بنت عبد المطلب بن هاشم الهاشمية
 gender: female
 roles:
 - companion
@@ -42,12 +45,54 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكرت في كتب الصحابة؛ تُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
-born: { edtf: "570~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba Agrees with Wikidata Q2740828 (P569, a statement without a reference), item revision 2561756924, read on 13 November 2026.", sources: [source/wikidata] }
-died: { edtf: "640~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba Agrees with Wikidata Q2740828 (P570, a statement without a reference), item revision 2561756924, read on 13 November 2026.", sources: [source/wikidata] }
+- value: sunni
+  basis: tradition
+  note: مهاجرة مبكرة؛ يسجَّل في الإطار السني للمتحف (docs/scope.md).
+born:
+  edtf: "570~"
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: al-Isaba Agrees with Wikidata Q2740828 (P569, a statement without a reference), item revision 2561756924, read on 13 November 2026.'
+  sources:
+  - source/wikidata
+  - source/tabaqat-ibn-sad
+  status: tradition
+died:
+  edtf: "640~"
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: al-Isaba Agrees with Wikidata Q2740828 (P570, a statement without a reference), item revision 2561756924, read on 13 November 2026.'
+  sources:
+  - source/wikidata
+  - source/tabaqat-ibn-sad
+  - source/ibn-sad-tabaqat-bewley
+  hijri: "0020~"
+  status: tradition
 relations:
-- { type: born_in, target: place/mecca, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5806)" }
-- { type: died_in, target: place/medina, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q35484)" }
-- { type: buried_in, target: place/al-baqi, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q154204)" }
+- type: born_in
+  target: place/mecca
+  sources:
+  - source/wikidata
+  - source/tabaqat-ibn-sad
+  confidence: medium
+  note: Wikidata P19 place of birth (Wikidata Q5806)
+- type: died_in
+  target: place/medina
+  sources:
+  - source/wikidata
+  - source/tabaqat-ibn-sad
+  - source/ibn-sad-tabaqat-bewley
+  confidence: medium
+  note: Wikidata P20 place of death (Wikidata Q35484)
+- type: buried_in
+  target: place/al-baqi
+  sources:
+  - source/wikidata
+  - source/tabaqat-ibn-sad
+  confidence: medium
+  note: Wikidata P119 place of burial (Wikidata Q154204)
 - type: child_of
   target: person/abd-al-muttalib
   sources:
@@ -78,9 +123,25 @@ relations:
   - source/ibn-hajar-isaba
 - type: member_of
   target: group/banu-hashim
-  note: "the Prophet's aunt who slew a besieging Jew at the Trench and mourned Hamza and the Prophet in verse (al-Isaba p. 1911)"
-  sources: [source/ibn-hajar-isaba]
-
+  note: the Prophet's aunt who slew a besieging Jew at the Trench and mourned Hamza and the Prophet in verse (al-Isaba p. 1911)
+  sources:
+  - source/ibn-hajar-isaba
+- type: lived_in
+  target: place/mecca
+  end:
+    edtf: '0622'
+  sources:
+  - source/tabaqat-ibn-sad
+- type: lived_in
+  target: place/medina
+  start:
+    edtf: '0622'
+  end:
+    edtf: "0641~"
+  sources:
+  - source/tabaqat-ibn-sad
+- type: member_of
+  target: group/muhajirun
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 11451، ص 1911 ⁦(تراجم النساء)⁩
@@ -92,8 +153,14 @@ sources:
 - source/ibn-hajar-isaba
 - source/nisa-hawl-alrasul
 - source/wikidata
+- source/tabaqat-ibn-sad
+- source/ibn-sad-tabaqat-bewley
+- source/ibn-hisham-sira
 importance: 2
 tags: [umuma-browser]
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment
+aliases:
+- person/saffiyya-bint-abd-al-muttalib

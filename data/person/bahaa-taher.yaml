@@ -38,6 +38,7 @@ died:
 relations:
   - { type: born_in, target: place/al-jizah, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-bahaa-taher] }
   - { type: died_in, target: place/cairo, sources: [source/wikidata-bahaa-taher] }
+  - {type: born_in, target: place/giza, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-bahaa-taher]}
 faith:
   - value: unknown
     basis: unknown

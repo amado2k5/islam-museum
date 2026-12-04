@@ -18,6 +18,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 relations:
   - { type: born_in, target: place/wasit, note: "Born in Wasit in 482 AH (Wafayat vol. 3 p. 482).", sources: [source/wafayat-ayan] }
   - { type: died_in, target: place/wasit, note: "Died in Wasit in 556 AH (Wafayat vol. 3 p. 482).", sources: [source/wafayat-ayan] }
+  - {type: lived_in, target: place/wasit, confidence: low, note: Associated with Wasit per the record's own summary text; relation type pending review., sources: [source/wafayat-ayan]}
 provenance:
   layer: own-research
   source: "وفيات الأعيان لابن خلكان — الجزء الثالث ⁦(ترجمة ابن السوادي)⁩، طبعة إحسان عباس، النص المقروء آلياً (djvu) من archive.org"

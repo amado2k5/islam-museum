@@ -27,7 +27,12 @@ died:
   sources: [source/shadharat-dhahab]
 traditions: [sunni]
 relations:
-- { type: born_in, target: place/hilla, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+- type: born_in
+  target: place/hilla
+  confidence: medium
+  note: Place link from Wikidata; pending a second source.
+  sources:
+  - source/wikidata
 - type: member_of
   target: group/banu-mazyad
   sources:
@@ -44,6 +49,12 @@ relations:
   target: person/al-mustarshid-billah
   sources:
   - source/tarikh-ibn-khaldun-ibar
+- type: born_in
+  target: place/hillah
+  confidence: medium
+  note: Place link from Wikidata; pending a second source.
+  sources:
+  - source/wikidata
 wings: [people]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [levant-iraq]

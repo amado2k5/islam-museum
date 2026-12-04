@@ -49,12 +49,18 @@ relations:
   - { type: participated_in, target: event/conquest-of-mecca }
   - { type: participated_in, target: event/battle-of-hunayn, sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: member_of, target: group/sahaba, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/ibn-sad-tabaqat-bewley] }
+  - {type: lived_in, target: place/mecca, end: {edtf: '0622', calendar: julian, precision: year}, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: lived_in, target: place/medina, start: {edtf: '0622', calendar: julian, precision: year}, note: 'Settled in Medina after the Hijra, though he kept property in Mecca.', sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: buried_in, target: place/medina, note: Tradition places his grave in the Baqi cemetery of Medina., confidence: medium, sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids:
   wikidata: Q293599
   viaf: "101369997"
 sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/mubarakpuri-raheeq, source/ibn-hisham-saqqa, source/sahih-al-bukhari, source/sallabi-ali-vol1, source/assabile-omar-abdelkafy, source/fadail-sahaba-ahmad-wasi-allah-1999, source/wikidata, source/tdv-abbas-sahabi, source/islamenc]
 importance: 2
-status: { review: published, completeness: 2, generated_by: "Devin; 2026-10-11" }
+status:
+  review: published
+  completeness: 2
+  generated_by: Devin person-place enrichment; 2026-10-11
 provenance:
   enriched_by: "Claude Code (OCR-harvest worker E), claude-opus-5-5, run ocr-harvest-2026-11-04: added the section on his/her chapter in Ahmad's Fada'il al-Sahaba with the editor's grades, source/fadail-sahaba-ahmad-wasi-allah-1999 pp. 1159-1162"
   layer: own-research

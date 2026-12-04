@@ -36,6 +36,8 @@ relations:
   - { type: parent_of, target: person/usama-ibn-zayd, note: "أم أسامة بن زيد ⁦(نساء حول الرسول ص26-28)⁩.", sources: [source/nisa-hawl-alrasul] }
   - { type: parent_of, target: person/ayman-ibn-ubayd, note: "أم الشهيد أيمن الذي استشهد بحُنين ⁦(نساء حول الرسول ص27-28)⁩.", sources: [source/nisa-hawl-alrasul] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira]}
+  - {type: born_in, target: place/aksum, confidence: medium, note: حبشية الأصل., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: died_in, target: place/medina, end: {edtf: 065X}, confidence: medium, note: توفيت في أوائل خلافة عثمان., sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids: { wikidata: "Q1982723" }
 sources: [source/ibn-sad-tabaqat-bewley, source/lings-1983, source/nisa-hawl-alrasul, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/mukhtasar-sirat-al-rasul-al-najdi, source/fiqh-al-sira-al-ghazali, source/assabile-omar-abdelkafy, source/assabile-abla-al-kahlawi]
 importance: 2

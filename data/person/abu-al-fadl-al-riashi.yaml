@@ -35,4 +35,4 @@ status:
 died: { edtf: "871", hijri: "0257", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Dhahabi (Siyar A'lam al-Nubala). Ibn Khallikan, vol. 3 pp. 27-28, gives Shawwal 257 AH and rejects a date of 265 AH; Ibn al-Athir, al-Kamil vol. 6 p. 234, lists him under 257 AH. The Gregorian year is the museum's conversion and agrees with the card.", sources: [source/wafayat-ayan, source/kamil-ibn-al-athir] }
 relations:
   - { type: born_in, target: place/basra, note: "Wikidata Q48195 (P19); Ibn Khallikan, vol. 3 p. 27, calls him al-Basri (a nisba that does not itself state birth).", sources: [source/wikidata, source/wafayat-ayan], confidence: medium }
-  - { type: died_in, target: place/basra, note: "Ibn Khallikan, vol. 3 pp. 27-28: killed at Basra in the days of the Zanj leader, in the mosque.", sources: [source/wafayat-ayan], confidence: high }
+  - {type: died_in, target: place/basra, note: 'Ibn Khallikan, vol. 3 pp. 27-28: killed at Basra in the days of the Zanj leader, in the mosque.', sources: [source/wafayat-ayan, source/wikidata], confidence: high}

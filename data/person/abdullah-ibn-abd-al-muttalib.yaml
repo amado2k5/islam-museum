@@ -14,6 +14,7 @@ label: { ar: "عبد الله بن عبد المطلب", en: "Abdullah ibn Abd a
 names:
   - { kind: full, lang: ar, value: "عبد الله بن عبد المطلب بن هاشم بن عبد مناف" }
   - { kind: laqab, lang: ar, value: "الذبيح" }
+  - {kind: full, lang: ar, value: عبد الله بن عبد المطلب بن هاشم}
 gender: male
 summary:
   ar: "والد النبي؛ أحسن أولاد عبد المطلب وأعفّهم وأحبّهم إليه، والذبيح الذي خرجت عليه القداح ففُدي بمائة من الإبل، تزوج آمنة بنت وهب ومات بالمدينة وله خمس وعشرون سنة، قبل مولد ابنه عند أكثر المؤرخين وبعده بشهرين في قول."
@@ -41,6 +42,10 @@ relations:
   - { type: died_in, target: place/medina, sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira] }
   - { type: participated_in, target: event/vow-and-lot-of-abd-al-muttalib, role: "الذبيح المفدى", sources: [source/mubarakpuri-raheeq] }
   - { type: participated_in, target: event/death-of-abdullah-ibn-abd-al-muttalib, role: "المتوفى", sources: [source/mubarakpuri-raheeq] }
+  - {type: born_in, target: place/mecca, confidence: medium, note: Of Banu Hashim of Quraysh in Mecca., sources: [source/ibn-hisham-sira]}
+  - {type: buried_in, target: place/medina, note: Buried in Yathrib at Dar al-Nabigha., sources: [source/ibn-hisham-sira]}
+  - {type: traveled_to, target: place/medina, note: Fell ill and died in Yathrib among his maternal uncles of Banu Adi ibn al-Najjar., sources: [source/ibn-hisham-sira]}
+  - {type: member_of, target: group/quraysh}
 provenance:
   layer: own-research
   source: "الرحيق المختوم ص52–53 نقلاً عن ابن هشام 1/151–158 ورحمة للعالمين 2/89–91 ومختصر سيرة الرسول ص12 وفقه السيرة للغزالي ص45 وطبقات ابن سعد 1/62"
@@ -53,3 +58,14 @@ external_ids:
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/rahma-lil-alamin, source/mukhtasar-sirat-al-rasul, source/fiqh-al-sira-al-ghazali, source/tabaqat-ibn-sad, source/sahih-muslim, source/wikidata, source/tdv-abdullah]
 importance: 2
 status: { review: draft, completeness: 2, generated_by: "Claude Code (claude-fable-5-1); al-Raheeq al-Makhtum pp. 52–53; first pass Devin pp. 48–53" }
+
+roles:
+- notable
+traditions:
+- sunni
+faith:
+- value: arabian-polytheism
+  basis: tradition
+  note: Pre-Islamic Meccan milieu.
+  sources:
+  - source/ibn-hisham-sira

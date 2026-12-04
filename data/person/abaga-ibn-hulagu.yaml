@@ -36,8 +36,15 @@ relations:
   - source/tarikh-ibn-khaldun-ibar
 - type: died_in
   target: place/hamadan
-  note: "From text: مات بنواحي همدان بين العيدين سنة ثم"
-  sources: [source/shadharat-dhahab]
+  note: 'From text: مات بنواحي همدان بين العيدين سنة ثم'
+  sources:
+  - source/shadharat-dhahab
+- type: lived_in
+  target: place/misr
+  note: 'From text: of Egypt'
+  confidence: low
+  sources:
+  - source/tarikh-ibn-khaldun-ibar
 wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [persia-central-asia, levant-iraq]

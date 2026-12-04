@@ -39,6 +39,7 @@ labelled:
 relations:
   - { type: born_in, target: place/medina }
   - { type: died_in, target: place/medina }
+  - {type: buried_in, target: place/medina, note: Tradition places his grave in the Baqi cemetery of Medina., confidence: medium, sources: [source/ibn-sad-tabaqat-bewley]}
   - { type: member_of, target: group/banu-qaynuqa }
   - { type: converted_under, target: person/muhammad, start: { edtf: "0622" }, sources: [source/ibn-sad-tabaqat-bewley] }
 issue: { ar: "كيف تُقدَّم قصة إسلام عبد الله بن سلام ودلالتها؟", en: "How is the story of Abdullah ibn Salam's conversion presented, and what does it signify?" }
@@ -54,7 +55,10 @@ perspectives:
 external_ids: { wikidata: "Q307686", viaf: "16653113" }
 sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume, source/watt-1956-medina, source/sahih-al-bukhari, source/assabile-omar-abdelkafy, source/assabile-abu-ishaq-alheweny, source/assabile-ahmad-farid, source/assabile-mosaad-anwar, source/ibn-hajar-isaba, source/wikidata]
 importance: 2
-status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; 2026-10-11; Devin person-place enrichment
 provenance:
   layer: own-research
   source: "source/sahih-al-bukhari"

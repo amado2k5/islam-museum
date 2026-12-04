@@ -37,6 +37,8 @@ relations:
   - { type: member_of, target: group/ahl-al-bayt, note: "As a wife of the Prophet; membership is itself contested and shown under perspectives on the group page." }
   - { type: participated_in, target: event/hijra, role: emigrant }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: lived_in, target: place/medina, start: {edtf: '0622', calendar: julian, precision: year, status: tradition}, end: {edtf: '0665', calendar: julian, precision: year, status: tradition}, note: Emigrated to Medina and lived there as a wife and then widow of the Prophet until her death in 45 AH., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: buried_in, target: place/medina, note: 'Buried in al-Baqi'' cemetery, Medina.', sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids:
   wikidata: Q263791
   viaf: "176968919"

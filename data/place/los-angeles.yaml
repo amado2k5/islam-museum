@@ -36,6 +36,7 @@ sources:
 status:
   review: draft
   completeness: 1
+  generated_by: Devin
 provenance:
   layer: own-research
   generated_by: Devin
@@ -45,3 +46,4 @@ provenance:
   - person-place-geo-c
   note: Semantic merge of duplicate records written by parallel enrichment runs. Prose read from iDAI.gazetteer record https://gazetteer.dainst.org/place/2091057, accessed 14 Nov 2026 (Lane B1 packet 4).
   source: Wikidata item Q65 (labels, coordinates), read via the Wikidata API in the person-place geo-enrichment run.; Wikidata item Q65 (labels, coordinates, description)
+  model: Devin (Cognition)

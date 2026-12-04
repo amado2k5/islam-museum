@@ -27,7 +27,21 @@ occupations:
     sources: [source/al-aalam, source/wikidata]
 born: {edtf: "1104", hijri: "0497", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam], note: "Al-Zirikli, al-A'lam vol. 6 p. 279: 497 AH = 1104 CE (Wikidata also gives 1104)."}
 died: {edtf: "1182", hijri: "0577", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam, source/wikidata], note: "Al-Zirikli, al-A'lam vol. 6 p. 279: 577 AH = 1182 CE. Wikidata Q16126369 (P570, item revision 2566473683, read 30 November 2026) gives 1181, which also falls within 577 AH."}
-relations: [{type: born_in, target: place/rahbat-malik, sources: [source/al-aalam]}, {type: died_in, target: place/rahbat-malik, sources: [source/al-aalam]}]
+relations:
+- type: born_in
+  target: place/rahbat-malik
+  sources:
+  - source/al-aalam
+- type: died_in
+  target: place/rahbat-malik
+  sources:
+  - source/al-aalam
+- type: lived_in
+  target: place/iraq
+  confidence: low
+  note: Active in this region per the record's own regions field; coarse association pending a precise place.
+  sources:
+  - source/al-aalam
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q16126369

@@ -48,3 +48,4 @@ occupations:
     sources: [source/shadharat-dhahab]
 relations:
   - { type: traveled_to, target: place/yemen, note: "Went to Yemen as an envoy, praised a number of its rulers and stayed there for a time before returning to Egypt (Wafayat al-A'yan vol. 1 p. 163); the earlier lived-in link came from a nisba (al-Yamani) that is not his own", sources: [source/wafayat-ayan, source/shadharat-dhahab] }
+  - {type: lived_in, target: place/yemen, note: 'Place association from the person''s nisba/name ⁦(اليمني)⁩; denotes association, not proven residence.', sources: [source/shadharat-dhahab], confidence: low}

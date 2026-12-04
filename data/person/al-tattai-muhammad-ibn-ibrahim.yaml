@@ -31,5 +31,16 @@ occupations:
     status: historical
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/mawsuat-a3lam-ulama-adaba]
-relations: [{type: lived_in, target: place/misr, sources: [source/al-aalam], note: "Nisba from Tatta in al-Minufiyya, Egypt, and styled chief judge in the Egyptian lands (al-Zirikli vol. 5 p. 302). The earlier card placed him in the Maghreb without a source."}]
+relations:
+- type: lived_in
+  target: place/misr
+  sources:
+  - source/al-aalam
+  note: Nisba from Tatta in al-Minufiyya, Egypt, and styled chief judge in the Egyptian lands (al-Zirikli vol. 5 p. 302). The earlier card placed him in the Maghreb without a source.
+- type: lived_in
+  target: place/maghreb
+  note: Only the record-level region (maghreb) is attested; broad-region edge flagged for review.
+  sources:
+  - source/mawsuat-a3lam-ulama-adaba
+  confidence: low
 faith: [{value: sunni-maliki, basis: tradition}]

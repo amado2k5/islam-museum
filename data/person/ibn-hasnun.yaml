@@ -30,6 +30,7 @@ occupations:
     sources: [source/al-aalam]
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with Egypt per the record's own summary text; relation type pending review.", sources: [source/al-aalam] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Associated with Egypt per the record's own summary text; relation type pending review., sources: [source/al-aalam]}
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q57316754

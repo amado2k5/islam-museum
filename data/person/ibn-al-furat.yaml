@@ -23,6 +23,7 @@ died: { edtf: "1448", hijri: "0851", calendar: julian, precision: year, status: 
 relations:
   - { type: born_in, target: place/cairo, note: "Born in Cairo (Shadharat vol. 9 p. 393; al-A'lam vol. 3 p. 348).", sources: [source/shadharat-dhahab, source/al-aalam] }
   - { type: died_in, target: place/cairo, note: "Died in Cairo at the end of Dhu al-Hijja 851 AH (Shadharat vol. 9 p. 393).", sources: [source/shadharat-dhahab, source/al-aalam] }
+  - {type: lived_in, target: place/al-furat-city, confidence: low, note: Associated with الفرات per the record's own summary text; relation type pending review., sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
   source: "شذرات الذهب — ابن العماد ⁦(ط مكتبة المثنى 1351، ج7، سنة 851)⁩، قراءة آبل فيجن"

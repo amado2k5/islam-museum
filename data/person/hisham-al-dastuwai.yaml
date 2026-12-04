@@ -15,6 +15,7 @@ relations:
   - { type: student_of, target: person/al-hasan-al-basri, role: "من أصحاب الحسن ⁦(PDF ص48)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: student_of, target: person/muhammad-ibn-sirin, role: "من أصحاب ابن سيرين ⁦(PDF ص48)⁩", sources: [source/tabaqat-fuqaha-abbas-1981] }
   - { type: lived_in, target: place/basra, note: "Al-Basri; the hafiz of Basra.", sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/shiraz, confidence: low, note: Associated with شيراز per the record's own text; relation type pending review., sources: [source/tabaqat-fuqaha-abbas-1981]}
 sources: [source/tabaqat-fuqaha-abbas-1981, source/shadharat-dhahab]
 provenance:
   layer: own-research

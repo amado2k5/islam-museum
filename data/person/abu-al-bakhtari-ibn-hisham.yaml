@@ -4,6 +4,7 @@ label: { ar: "أبو البختري بن هشام", en: "Abu al-Bakhtari ibn His
 names:
   - { kind: full, lang: ar, value: "أبو البختري بن هشام القرشي" }
   - { kind: full, lang: ar, value: "العاص بن هشام بن الحارث بن أسد بن عبد العزى، أبو البختري" }
+  - {kind: full, lang: ar, value: العاص بن هشام بن الحارث الأسدي}
 gender: male
 summary:
   ar: "من بني أسد بن عبد العزى؛ قام مع زهير في نقض صحيفة المقاطعة، ومكّن حكيم بن حزام من حمل القمح إلى خديجة."
@@ -16,16 +17,57 @@ summary:
 wings: [people]
 periods: [period/prophetic-era]
 regions: [arabia]
-died: { edtf: "624", hijri: "0002", calendar: gregorian, precision: year, derived: true, note: "al-Zirikli, al-A'lam vol. 3 p. 247: died 2 AH = 624 CE, killed at Badr by al-Mujadhdhar ibn Dhiyad al-Balawi. {cite:al-aalam vol. 3 p. 247}", sources: [source/al-aalam] }
+died:
+  edtf: '624'
+  hijri: '0002'
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'al-Zirikli, al-A''lam vol. 3 p. 247: died 2 AH = 624 CE, killed at Badr by al-Mujadhdhar ibn Dhiyad al-Balawi. {cite:al-aalam vol. 3 p. 247}'
+  sources:
+  - source/al-aalam
+  - source/ibn-hisham-saqqa
+  status: tradition
 relations:
   - { type: lived_in, target: place/mecca, note: "Place association from the person's nisba/name ⁦(القرشي)⁩; denotes association, not proven residence.", sources: [source/mubarakpuri-raheeq, source/assabile-mustafa-hosny], confidence: low }
   - { type: member_of, target: group/quraysh, sources: [source/mubarakpuri-raheeq] }
   - { type: participated_in, target: event/nullification-of-boycott-covenant, sources: [source/mubarakpuri-raheeq] }
+  - {type: born_in, target: place/mecca, confidence: medium, note: Of Quraysh in Mecca., sources: [source/ibn-hisham-saqqa]}
+  - {type: died_in, target: place/badr, note: 'Among the Qurashi dead at Badr, Ramadan 2 AH.', sources: [source/ibn-hisham-saqqa]}
 provenance:
   layer: own-research
   source: "الرحيق المختوم ص110–111 نقلاً عن زاد المعاد 2/46 وصحيح البخاري 1/216، 1/548 وابن هشام 1/350–377"
   generated_by: "Claude Code"
   model: "claude-haiku-5-5"
   run: "raheeq-prose-batch-9a"
-sources: [source/mubarakpuri-raheeq, source/assabile-mustafa-hosny, source/al-aalam]
+sources:
+- source/mubarakpuri-raheeq
+- source/assabile-mustafa-hosny
+- source/al-aalam
+- source/ibn-hisham-saqqa
+- source/ibn-sad-tabaqat-bewley
 status: { review: draft, completeness: 1, generated_by: "Claude Code (claude-haiku-5-5); al-Raheeq al-Makhtum pp. 110–111" }
+
+roles:
+- notable
+traditions:
+- sunni
+themes:
+- battles
+story_roles:
+- role: military-opponent
+  toward: group/early-muslims
+  start:
+    edtf: "0624-03"
+  end:
+    edtf: "0624-03"
+  status: tradition
+  note: Killed at Badr among the Meccan dead.
+  sources:
+  - source/ibn-hisham-saqqa
+faith:
+- value: arabian-polytheism
+  basis: tradition
+  note: Died on the Meccan side at Badr.
+  sources:
+  - source/ibn-hisham-saqqa

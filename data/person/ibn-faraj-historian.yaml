@@ -23,6 +23,7 @@ died: { edtf: "1602", hijri: "1010", calendar: gregorian, precision: year, note:
 relations:
   - { type: born_in, target: place/jeddah, confidence: high, note: "al-Zirikli: born at Jeddah, the port of the Hejaz, where he was also the preacher of its mosque (vol. 4 p. 36). The earlier Maghreb region and the link to Lamta were wrong.", sources: [source/al-aalam] }
   - { type: died_in, target: place/jeddah, confidence: high, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/lamta-maghreb, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/al-aalam]}
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q129394030

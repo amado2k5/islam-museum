@@ -22,5 +22,9 @@ provenance:
 coordinates: [21.2, 40.4]
 coordinate_precision: approx
 coordinate_note: "Bilad Banu Sad, homeland of Banu Sad ibn Bakr south of Taif, Saudi Arabia (gazetteer research pass)"
-sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/sahih-muslim]
+sources:
+- source/mubarakpuri-raheeq
+- source/ibn-hisham-sira
+- source/sahih-muslim
+- source/ibn-sad-tabaqat-bewley
 status: { review: draft, completeness: 1, generated_by: "Claude Code (claude-fable-5-1); al-Raheeq al-Makhtum pp. 55–57" }

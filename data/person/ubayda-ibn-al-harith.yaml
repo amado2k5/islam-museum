@@ -31,10 +31,16 @@ relations:
   - { type: participated_in, target: event/battle-of-badr, sources: [source/mubarakpuri-raheeq] }
   - { type: died_in, target: place/al-safra }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira]}
+  - {type: born_in, target: place/mecca, sources: [source/ibn-hisham-sira]}
+  - {type: lived_in, target: place/mecca, end: {edtf: '0622'}, sources: [source/ibn-hisham-sira]}
+  - {type: lived_in, target: place/medina, start: {edtf: '0622'}, end: {edtf: '0624'}, sources: [source/mubarakpuri-raheeq]}
+  - {type: buried_in, target: place/al-safra, confidence: medium, note: مات بالصفراء متأثرًا بجرحه في طريق العودة من بدر., sources: [source/mubarakpuri-raheeq]}
 external_ids: { wikidata: "Q662348" }
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/mishkat-al-masabih]
-status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 204-233 (pp. 216-217)" }
-
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum pp. 204-233 (pp. 216-217); Devin person-place enrichment
 provenance:
   layer: own-research
   source: "Existing museum record and defined sources: source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/mishkat-al-masabih. Attribution metadata restored only; no new source pages examined."

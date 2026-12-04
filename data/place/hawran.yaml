@@ -1,0 +1,15 @@
+id: place/hawran
+class: place
+kind: region
+label: { en: "Hawran", ar: "حوران" }
+summary:
+  en: "A basalt plateau region of southern Syria between Damascus and the Jordan; tradition places the death of Sa'd ibn Ubada, chief of the Khazraj, here in Umar's caliphate."
+  ar: "إقليم هضبي بازلتي في جنوب الشام بين دمشق والأردن؛ تذكر الرواية أن سعد بن عبادة سيد الخزرج توفي فيه في خلافة عمر."
+wings: [place]
+regions: [levant-iraq]
+coordinates: [32.9, 36.5]
+coordinate_precision: approx
+coordinate_note: "Centroid of the Hawran plateau; the sources name only al-Sham/Hawran, not a town."
+sources: [source/tabaqat-ibn-sad]
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

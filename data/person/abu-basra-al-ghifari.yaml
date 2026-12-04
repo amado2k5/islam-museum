@@ -15,9 +15,26 @@ wings: [people]
 periods: [period/prophetic-era]
 died: { edtf: "685~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Abd al-Barr, al-Isti'ab; Ibn Hajar, al-Isaba" }
 relations:
- - { type: lived_in, target: place/hijaz, note: "Ibn al-Athir: he lived in the Hijaz (Usd al-ghaba vol. 5 p. 35)", sources: [source/usd-ghaba] }
- - { type: lived_in, target: place/misr, note: "Ibn al-Athir: then he moved to Egypt (Usd al-ghaba vol. 5 p. 35)", sources: [source/usd-ghaba] }
- - { type: member_of, target: group/sahaba, sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]}
+- type: lived_in
+  target: place/hijaz
+  note: 'Ibn al-Athir: he lived in the Hijaz (Usd al-ghaba vol. 5 p. 35)'
+  sources:
+  - source/usd-ghaba
+- type: lived_in
+  target: place/misr
+  note: 'Ibn al-Athir: then he moved to Egypt (Usd al-ghaba vol. 5 p. 35)'
+  sources:
+  - source/usd-ghaba
+- type: member_of
+  target: group/sahaba
+  sources:
+  - source/fiqh-mawsua-kuwaitiyya-noor-v3
+- type: lived_in
+  target: place/bukhara
+  note: Place association from the person's nisba/name ⁦(البخاري)⁩; denotes association, not proven residence.
+  sources:
+  - source/fiqh-mawsua-kuwaitiyya-noor-v3
+  confidence: low
 sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3, source/usd-ghaba]
 status: { review: draft, completeness: 1 }
 provenance:

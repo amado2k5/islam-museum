@@ -36,6 +36,7 @@ relations:
   - { type: participated_in, target: event/ibn-khaldun-parents-die-black-death-1349, role: "الابن الذي فقد والديه", sources: [source/britannica-ibn-khaldun] }
   - { type: participated_in, target: event/ibn-khaldun-court-tunis-1352, role: "الموظف في البلاط", sources: [source/britannica-ibn-khaldun] }
   - { type: participated_in, target: event/ibn-khaldun-embassy-seville-1365, role: "المبعوث إلى إشبيلية", sources: [source/britannica-ibn-khaldun] }
+  - {type: lived_in, target: place/hebron, confidence: low, note: Associated with الخليل per the record's own summary text; relation type pending review., sources: [source/muqaddima-ibn-khaldun]}
 provenance:
   layer: own-research
   source: "مقدمة ابن خلدون — طبعة 20250305_20250305_1943"

@@ -18,6 +18,7 @@ died: { edtf: "1986", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/bayrut, note: "Contemporary author whose Suwar min Hayat al-Sahaba was published by Dar al-Nafa'is of Beirut; association inferred from the publishing milieu.", sources: [source/suwar-min-hayat-al-sahaba-nafais-1992], confidence: low }
   - { type: authored, target: work/suwar-min-hayat-al-sahaba, sources: [source/suwar-min-hayat-al-sahaba-nafais-1992] }
+  - {type: lived_in, target: place/beirut, note: Contemporary author whose Suwar min Hayat al-Sahaba was published by Dar al-Nafa'is of Beirut; association inferred from the publishing milieu., sources: [source/suwar-min-hayat-al-sahaba-nafais-1992], confidence: low}
 provenance: { layer: own-research, source: "source/suwar-min-hayat-al-sahaba-nafais-1992 PDF pp. 1–3", generated_by: "Claude Code (OCR-harvest worker E)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04 }
 sources: [source/suwar-min-hayat-al-sahaba-nafais-1992, source/adabislami-rafat-al-basha, source/wikipedia-ar-abd-al-rahman-rafat-al-basha]
 status: { review: published, completeness: 2 }

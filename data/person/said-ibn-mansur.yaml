@@ -23,6 +23,7 @@ died: { edtf: "842", hijri: "0227", calendar: gregorian, precision: year, derive
 relations:
   - { type: born_in, target: place/jawzjan, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q183036)" }
   - { type: died_in, target: place/mecca, sources: [source/wikidata, source/tdv-said-b-mansur], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q5806)" }
+  - {type: born_in, target: place/jowzjan-province, sources: [source/wikidata], confidence: medium, note: Wikidata P19 place of birth (Wikidata Q183036)}
 sources: [source/al-aalam, source/wikidata, source/tdv-said-b-mansur, source/shadharat-dhahab]
 external_ids:
   wikidata: Q16118794

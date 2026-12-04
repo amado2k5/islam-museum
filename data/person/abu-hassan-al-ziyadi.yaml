@@ -16,7 +16,7 @@ born: { edtf: "775", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "856", hijri: "0242", calendar: gregorian, precision: year, derived: true, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 3 p. 192: died at Baghdad in Rajab 242 AH. Date-enrichment pass; source: al-Khatib al-Baghdadi, Tarikh Baghdad; al-Dhahabi, Siyar", sources: [source/shadharat-dhahab] }
 relations:
   - { type: died_in, target: place/baghdad, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 3 p. 192: died at Baghdad in Rajab 242 AH.", sources: [source/shadharat-dhahab], confidence: high }
-  - { type: lived_in, target: place/baghdad, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 3 p. 192: al-Shafi'i is said to have lodged with him in Baghdad.", sources: [source/shadharat-dhahab], confidence: medium }
+  - {type: lived_in, target: place/baghdad, note: 'Ibn al-Imad, Shadharat al-Dhahab vol. 3 p. 192: al-Shafi''i is said to have lodged with him in Baghdad.', sources: [source/shadharat-dhahab, source/tarikh-khulafa-minhaj-1434], confidence: medium}
   - { type: participated_in, target: event/mihna-of-the-quran, role: "الممتحَن", sources: [source/tarikh-khulafa-minhaj-1434] }
 provenance:
   layer: own-research

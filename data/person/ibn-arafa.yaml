@@ -24,7 +24,7 @@ died: { edtf: "1401-02-09", hijri: "0803-06-24", calendar: julian, precision: da
 relations:
   - { type: born_in, target: place/tunis, note: "Al-Zirikli, al-A'lam vol. 7 p. 43: born in Tunis.", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-arafe], confidence: medium }
   - { type: died_in, target: place/tunis, note: "Al-Zirikli, al-A'lam vol. 7 p. 43: died in Tunis.", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-arafe], confidence: medium }
-  - { type: lived_in, target: place/tunis, note: "Al-Zirikli, al-A'lam vol. 7 p. 43: imam, preacher and mufti of the Great Mosque of Tunis.", sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-arafe], confidence: medium }
+  - {type: lived_in, target: place/tunis, note: 'Al-Zirikli, al-A''lam vol. 7 p. 43: imam, preacher and mufti of the Great Mosque of Tunis.', sources: [source/alam-zirikli-dar-al-ilm-2002, source/tdv-ibn-arafe, source/al-aalam], confidence: medium}
   - { type: buried_in, target: place/jellaz-cemetery, sources: [source/tdv-ibn-arafe] }
 sources: [source/al-aalam, source/al-mutun-al-ilmiyya-azhar, source/alam-zirikli-dar-al-ilm-2002, source/openiti-corpus, source/tdv-ibn-arafe]
 external_ids:

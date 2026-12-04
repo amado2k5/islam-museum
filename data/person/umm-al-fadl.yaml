@@ -1,0 +1,31 @@
+id: person/umm-al-fadl
+class: person
+label: { en: "Umm al-Fadl (Lubaba al-Kubra)", ar: "أم الفضل لبابة الكبرى" }
+names:
+  - { kind: full, lang: ar, value: "لبابة الكبرى بنت الحارث الهلالية" }
+  - { kind: kunya, lang: ar, value: "أم الفضل" }
+gender: female
+died: { edtf: "0640~", calendar: julian, precision: decade, status: tradition, note: "توفيت بالمدينة في خلافة عمر على المشهور.", sources: [source/ibn-sad-tabaqat-bewley] }
+roles: [companion]
+traditions: [sunni]
+summary:
+  en: "Wife of al-Abbas ibn Abd al-Muttalib and mother of Abdullah ibn Abbas; counted the second woman to accept Islam after Khadija in tradition, and the Prophet loved and honoured her household."
+  ar: "زوجة العباس بن عبد المطلب وأم عبد الله بن عباس؛ تعدّها الرواية ثانية امرأة أسلمت بعد خديجة، وكان النبي يحب أهل بيتها ويكرمهم."
+wings: [people]
+themes: [women, converts-and-leavers]
+periods: [period/prophetic-era, period/rashidun]
+regions: [arabia]
+story_roles:
+  - { role: convert, status: tradition, note: "تعدّ ثانية امرأة أسلمت بعد خديجة.", sources: [source/ibn-sad-tabaqat-bewley] }
+  - { role: companion, status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
+faith:
+  - { value: sunni, basis: tradition, note: "مهاجرة مبكرة؛ يسجَّل في الإطار السني للمتحف (docs/scope.md)." }
+relations:
+  - { type: lived_in, target: place/mecca, end: { edtf: "0622" }, sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: lived_in, target: place/medina, start: { edtf: "0622" }, end: { edtf: "0640~" }, sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: died_in, target: place/medina, confidence: medium, end: { edtf: "0640~" }, sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: spouse_of, target: person/abbas-ibn-abd-al-muttalib }
+  - { type: member_of, target: group/early-muslims }
+sources: [source/ibn-sad-tabaqat-bewley, source/ibn-hisham-sira]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }

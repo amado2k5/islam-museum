@@ -18,6 +18,9 @@ names:
 - kind: full
   lang: ar
   value: معاوية بن أبي سفيان صخر بن حرب بن أمية بن عبد شمس بن عبد مناف القرشي الأموي، أمير المؤمنين
+- kind: full
+  lang: ar
+  value: معاوية بن صخر بن حرب الأموي القرشي
 gender: male
 roles:
 - caliph
@@ -55,11 +58,36 @@ faith:
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
   sources:
   - source/ibn-hajar-isaba
+- value: sunni
+  basis: tradition
+  note: Companion and caliph; the Sunni sources revere him while also recording criticism of his conduct toward Ali.
+  sources:
+  - source/tabaqat-ibn-sad
 inventions:
 - { invention: invention/muawiya-seal-copy-registry, role: commissioner, sources: [source/tarikh-khulafa-minhaj-1434, source/tdv-divan-duri] }
 - { invention: invention/barid, role: commissioner, sources: [source/subh-al-asha-cairo-v14, source/tarikh-khulafa-minhaj-1434, source/tdv-berid] }
-born: { edtf: "602~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q181154 (P569, a statement with a reference), item revision 2544424397.", sources: [source/wikidata] }
-died: { edtf: "0680", hijri: "0060", calendar: julian, precision: year, status: tradition, derived: true, note: "Died in Rajab 60 AH (al-Isaba p. 1431); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+born:
+  edtf: "602~"
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: Siyar Confirmed on 13 November 2026 against Wikidata Q181154 (P569, a statement with a reference), item revision 2544424397.'
+  sources:
+  - source/wikidata
+  - source/tabaqat-ibn-sad
+  status: tradition
+died:
+  edtf: "0680"
+  hijri: '0060'
+  calendar: julian
+  precision: year
+  status: tradition
+  derived: true
+  note: Died in Rajab 60 AH (al-Isaba p. 1431); CE year converted from the Hijri
+  sources:
+  - source/ibn-hajar-isaba
+  - source/tabaqat-ibn-sad
+  - source/madelung-1997
 occupations:
   - job: job/caliph
     kind: primary
@@ -72,10 +100,29 @@ occupations:
     note: "One of the Prophet's scribes before he was governor and caliph."
     sources: [source/tdv-katip]
 relations:
-- { type: ruled_over, target: polity/umayyad-caliphate, sources: [source/tarikh-khulafa-minhaj-1434] }
-- { type: born_in, target: place/mecca, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5806)" }
-- { type: died_in, target: place/medina, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q35484)" }
-- { type: buried_in, target: place/bab-al-saghir-cemetery, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q96372940)" }
+- type: ruled_over
+  target: polity/umayyad-caliphate
+  sources:
+  - source/tarikh-khulafa-minhaj-1434
+- type: born_in
+  target: place/mecca
+  sources:
+  - source/wikidata
+  - source/tabaqat-ibn-sad
+  confidence: medium
+  note: Wikidata P19 place of birth (Wikidata Q5806)
+- type: died_in
+  target: place/medina
+  sources:
+  - source/wikidata
+  confidence: medium
+  note: Wikidata P20 place of death (Wikidata Q35484)
+- type: buried_in
+  target: place/bab-al-saghir-cemetery
+  sources:
+  - source/wikidata
+  confidence: medium
+  note: Wikidata P119 place of burial (Wikidata Q96372940)
 - type: child_of
   target: person/abu-sufyan-ibn-harb
   sources:
@@ -96,6 +143,58 @@ relations:
   target: polity/umayyad-caliphate
   sources:
   - source/ibn-hajar-isaba
+  - source/madelung-1997
+- type: lived_in
+  target: place/mecca
+  end:
+    edtf: '0630'
+    status: tradition
+  sources:
+  - source/tabaqat-ibn-sad
+- type: lived_in
+  target: place/medina
+  start:
+    edtf: '0630'
+  end:
+    edtf: "0639~"
+    status: tradition
+  note: At Medina as the Prophet's scribe and through the early conquests.
+  sources:
+  - source/tabaqat-ibn-sad
+- type: lived_in
+  target: place/damascus
+  start:
+    edtf: "0639~"
+  end:
+    edtf: "0680-04"
+    status: historical
+  note: Governor then caliph in Damascus for the rest of his life.
+  sources:
+  - source/madelung-1997
+- type: died_in
+  target: place/damascus
+  sources:
+  - source/tabaqat-ibn-sad
+  - source/madelung-1997
+- type: ruler_of
+  target: place/damascus
+  start:
+    edtf: "0639~"
+  end:
+    edtf: "0680"
+    status: historical
+  role: governor-then-caliph
+  note: His seat from his governorship of Syria through the Umayyad caliphate.
+  sources:
+  - source/madelung-1997
+- type: member_of
+  target: group/quraysh
+- type: converted_under
+  target: person/muhammad
+  start:
+    edtf: "0630-01"
+  sources:
+  - source/tabaqat-ibn-sad
 issue:
   ar: متى أسلم معاوية بن أبي سفيان؟
   en: When did Mu'awiya ibn Abi Sufyan embrace Islam?
@@ -163,6 +262,9 @@ sources:
 - source/openiti-corpus
 - source/wikidata
 - source/islamenc
+- source/tabaqat-ibn-sad
+- source/madelung-1997
+- source/momen-1985
 importance: 1
 status:
   review: published
@@ -173,3 +275,5 @@ kids:
   ar: "معاوية مؤسس دولة بني أمية وحاكم الشام، أول من نقل الخلافة إلى ابنه."
   en: "Muawiya founded the Umayyad state and ruled Syria; he was the first caliph to pass rule to his son."
   ur: "معاویہ اموی ریاست کے بانی اور شام کے حاکم تھے — پہلے خلیفہ جنہوں نے حکومت اپنے بیٹے کو دی۔"
+
+sensitivity: contested

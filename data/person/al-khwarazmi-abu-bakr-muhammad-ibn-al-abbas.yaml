@@ -36,3 +36,4 @@ provenance:
   run: prose-fill-persons-batch54
 relations:
   - { type: lived_in, target: place/khwarizm, note: "Place association from the person's nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.", sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low }
+  - {type: lived_in, target: place/khwarazm, note: 'Place association from the person''s nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.', sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low}

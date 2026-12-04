@@ -16,3 +16,4 @@ status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 died: { edtf: "922~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 ('al-Nawbakhti' / Wilferd Madelung; d. c. 310 AH) Confirmed on 13 November 2026 against Wikidata Q1585571 (P570, a statement with a reference), item revision 2554135715.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/baghdad, note: "al-Zirikli, al-A'lam, vol. 2 p. 224: he was of the people of Baghdad; replaces a Damascus edge made from the nisba of Abu Uthman al-Dimashqi, another man named in al-Fihrist.", sources: [source/al-aalam], confidence: medium }
+  - {type: lived_in, target: place/damascus, note: 'Place association from the person''s nisba/name ⁦(الدمشقي)⁩; denotes association, not proven residence.', sources: [source/fihrist-ibn-al-nadim], confidence: low}

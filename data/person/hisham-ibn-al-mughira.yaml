@@ -1,0 +1,28 @@
+id: person/hisham-ibn-al-mughira
+class: person
+label: { en: "Hisham ibn al-Mughira", ar: "هشام بن المغيرة" }
+names:
+  - { kind: full, lang: ar, value: "هشام بن المغيرة بن عبد الله المخزومي القرشي" }
+gender: male
+died: { edtf: "059X", calendar: julian, precision: decade, status: tradition, note: "Died before Islam; the year is not recorded.", sources: [source/ibn-hisham-sira] }
+summary:
+  en: "A chief of Banu Makhzum in Mecca, father of Abu Jahl (Amr ibn Hisham) and brother of al-Walid ibn al-Mughira, whose house held the Meccan judge's post in the pre-Islamic order."
+  ar: "سيد من بني مخزوم بمكة، أبو أبي جهل عمرو بن هشام وأخو الوليد بن المغيرة، وكان لبيتهم القضاء في أهل مكة قبل الإسلام."
+wings: [people]
+themes: [family-marriage-kinship]
+periods: [period/pre-islamic-arabia]
+regions: [arabia]
+story_roles:
+  - { role: legislator, status: tradition, note: "His house held the arbitration and judgement office among Meccans.", sources: [source/ibn-hisham-sira] }
+faith:
+  - { value: arabian-polytheism, basis: tradition }
+relations:
+  - { type: born_in, target: place/mecca, sources: [source/ibn-hisham-sira] }
+  - { type: lived_in, target: place/mecca, sources: [source/ibn-hisham-sira] }
+  - { type: died_in, target: place/mecca, confidence: medium, sources: [source/ibn-hisham-sira] }
+  - { type: member_of, target: group/quraysh }
+  - { type: member_of, target: group/banu-makhzum }
+  - { type: sibling_of, target: person/al-walid-ibn-al-mughira, sources: [source/ibn-hisham-sira] }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/ibn-hisham-sira]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

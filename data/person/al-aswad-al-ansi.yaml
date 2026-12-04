@@ -33,11 +33,15 @@ relations:
   - { type: died_in, target: place/sanaa }
   - { type: opposed, target: polity/rashidun-caliphate, start: { edtf: "0632" }, end: { edtf: "0632" }, sources: [source/tabari-donner-1993] }
   - { type: ruled_over, target: place/yemen, start: { edtf: "0632" }, end: { edtf: "0632" }, sources: [source/tabari-donner-1993] }
+  - {type: born_in, target: place/yemen, confidence: medium, note: Of Banu Ans of Yemen., sources: [source/tabari-donner-1993]}
+  - {type: lived_in, target: place/sanaa, note: Seized San'a and ruled Yemen from it during his brief rising., sources: [source/tabari-donner-1993]}
 external_ids:
   wikidata: Q1658041
 sources: [source/tabari-donner-1993, source/watt-1956-medina, source/ibn-sad-tabaqat-bewley, source/tdv-esved-el-ansi]
-status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
-
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin person-place enrichment; 2026-10-11
 provenance:
   layer: own-research
   source: "Existing museum record and defined sources: source/tabari-donner-1993, source/watt-1956-medina, source/ibn-sad-tabaqat-bewley. Attribution metadata restored only; no new source pages examined."

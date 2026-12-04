@@ -52,6 +52,10 @@ relations:
   - { type: successor_of, target: person/abu-bakr, start: { edtf: "0634-08" }, sources: [source/watt-1956-medina] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa] }
   - { type: exemplifies, target: concept/asma-al-adl, sources: [source/ibn-sad-tabaqat-bewley] }
+  - {type: lived_in, target: place/mecca, end: {edtf: '0622'}, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: lived_in, target: place/medina, start: {edtf: '0622'}, end: {edtf: '0644'}, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: ruler_of, target: polity/rashidun-caliphate, start: {edtf: "0634-08"}, end: {edtf: "0644-11"}, sources: [source/watt-1956-medina]}
+  - {type: buried_in, target: place/medina, note: دُفن في حجرة عائشة بجوار النبي وأبي بكر., sources: [source/ibn-sad-tabaqat-bewley, source/watt-1956-medina]}
 issue: { ar: "كيف تُقيَّم شخصية عمر بن الخطاب وخلافته في التقاليد؟", en: "How are Umar ibn al-Khattab and his caliphate assessed in the traditions?" }
 perspectives:
   - tradition: sunni

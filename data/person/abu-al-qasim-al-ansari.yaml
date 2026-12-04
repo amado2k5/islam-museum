@@ -35,3 +35,4 @@ born: { edtf: "1040~", calendar: julian, precision: year, note: "From Wikidata Q
 died: { edtf: "1118", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Subki, Tabaqat al-Shafi'iyya al-Kubra; al-Dhahabi, Siyar Confirmed on 13 November 2026 against Wikidata Q28714637 (P570, a statement with a reference), item revision 2563533360.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/nishapur, note: "al-Zirikli, al-A'lam, vol. 3 p. 137: of the people of Nishapur; installed in the library of its Nizamiyya.", sources: [source/al-aalam], confidence: medium }
+  - {type: lived_in, target: place/medina, note: 'Place association from the person''s nisba/name ⁦(الأنصاري)⁩; denotes association, not proven residence.', sources: [source/al-aalam], confidence: low}

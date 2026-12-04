@@ -63,12 +63,30 @@ relations:
   target: event/distribution-of-hunayn-spoils
   sources:
   - source/ibn-hajar-isaba
-- { type: traveled_to, target: place/mecca, sources: [source/ibn-hajar-isaba], confidence: low, note: "en: A leader of Quraysh from Banu Jumah; his father was killed at Badr as a disbeliever; he fled on the day Me" }
+- type: traveled_to
+  target: place/mecca
+  sources:
+  - source/ibn-hajar-isaba
+  confidence: low
+  note: 'en: A leader of Quraysh from Banu Jumah; his father was killed at Badr as a disbeliever; he fled on the day Me'
 - type: member_of
   target: group/quraysh
-  note: "of Banu Jumah (al-Isaba p. 695)"
-  sources: [source/ibn-hajar-isaba]
-
+  note: of Banu Jumah (al-Isaba p. 695)
+  sources:
+  - source/ibn-hajar-isaba
+- type: lived_in
+  target: place/mecca
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: traveled_to
+  target: place/jeddah
+  start:
+    edtf: "0630-01"
+  confidence: medium
+  note: فَرّ نحو جدة يوم فتح مكة ثم عاد بالأمان.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+  - source/ibn-ishaq-guillaume
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 4129، ص 695 ⁦(تراجم الرجال)⁩

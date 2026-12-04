@@ -51,6 +51,7 @@ relations:
   - { type: died_in, target: place/misr, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-mahmoud-khalil-al-hussary] }
   - { type: died_in, target: place/cairo, note: "The English infobox gives Cairo as his place of death; the Arabic article gives Egypt.", sources: [source/wikipedia-mahmoud-khalil-al-hussary-en, source/wikipedia-mahmoud-khalil-al-hussary-ar] }
   - { type: lived_in, target: place/cairo, note: "He moved to Cairo, joined Egypt Radio there, served as reciter of the al-Hussein Mosque from 1955 until his death, and studied and taught at al-Azhar (English article).", sources: [source/wikipedia-mahmoud-khalil-al-hussary-en] }
+  - {type: died_in, target: place/egypt, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-mahmoud-khalil-al-hussary]}
 faith:
   - value: unknown
     basis: unknown

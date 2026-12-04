@@ -18,6 +18,25 @@ provenance: {layer: own-research, source: "Ibn al-Imad, Shadharat al-Dhahab, vol
 external_ids: {wikidata: "Q28042259"}
 sources: [source/wafayat-ayan, source/shadharat-dhahab]
 status: {review: published, completeness: 3}
-relations: [{type: born_in, target: place/hilla, sources: [source/wafayat-ayan]}, {type: died_in, target: place/damascus, sources: [source/wafayat-ayan]}, {type: buried_in, target: place/damascus, sources: [source/wafayat-ayan], note: "Outside the city beside the Naranj mosque, east of the festival prayer ground."}]
+relations:
+- type: born_in
+  target: place/hilla
+  sources:
+  - source/wafayat-ayan
+- type: died_in
+  target: place/damascus
+  sources:
+  - source/wafayat-ayan
+- type: buried_in
+  target: place/damascus
+  sources:
+  - source/wafayat-ayan
+  note: Outside the city beside the Naranj mosque, east of the festival prayer ground.
+- type: lived_in
+  target: place/damascus
+  confidence: low
+  note: The only place named in the record; specific residence or role there is assumed from context but not separately documented.
+  sources:
+  - source/wafayat-ayan
 names: [{kind: full, lang: ar, value: "الشرف راجح بن إسماعيل بن أبي القاسم الأسدي الحلي"}, {kind: kunya, lang: ar, value: "أبو الوفاء"}, {kind: laqab, lang: ar, value: "شرف الدين"}]
 roles: [poet]

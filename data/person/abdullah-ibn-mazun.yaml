@@ -3,6 +3,7 @@ class: person
 label: { ar: "عبد الله بن مظعون", en: "Abdullah ibn Mazun", ur: "عبد الله بن مظعون", fr: "Abdullah ibn Mazun", es: "Abdullah ibn Mazun" }
 names:
   - { kind: full, lang: ar, value: "عبد الله بن مظعون الجمحي" }
+  - {kind: full, lang: ar, value: عبد الله بن مظعون بن حبيب الجمحي}
 gender: male
 roles: [companion]
 traditions: [sunni]
@@ -22,7 +23,16 @@ story_roles:
   - { role: convert, status: tradition, note: "من السابقين الأولين في عدّ الرحيق المختوم ص76.", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira] }
 faith:
   - { value: sunni, basis: tradition, note: "من أوائل المسلمين؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md)." }
-died: { edtf: "640~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Abd al-Barr (al-Isti'ab)" }
+  - {value: sunni, basis: tradition, note: Muhajir companion; recorded under the museum's Sunni frame (docs/scope.md).}
+died:
+  edtf: "640~"
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: Ibn Abd al-Barr (al-Isti''ab)'
+  status: tradition
+  sources:
+  - source/ibn-sad-tabaqat-bewley
 relations:
   - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira], confidence: low }
   - { type: sibling_of, target: person/uthman-ibn-mazun, sources: [source/mubarakpuri-raheeq] }
@@ -31,6 +41,10 @@ relations:
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira]}
   - { type: member_of, target: group/muhajirun, note: "al-Isaba p. 948", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/battle-of-badr, note: "al-Isaba p. 948", sources: [source/ibn-hajar-isaba] }
+  - {type: born_in, target: place/mecca, confidence: medium, note: Of Banu Jumah of Quraysh in Mecca., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: traveled_to, target: place/aksum, note: Migrated to Abyssinia in the early hijras., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: lived_in, target: place/medina, start: {edtf: '0622', calendar: julian, precision: year}, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: died_in, target: place/medina, confidence: medium, sources: [source/ibn-sad-tabaqat-bewley]}
 provenance:
   layer: own-research
   source: "الرحيق المختوم ص74–77 نقلاً عن ابن هشام 1/245–262 ورحمة للعالمين 1/50 ومختصر سيرة الرسول للنجدي ص88 وفقه السيرة ص76 وصحيح البخاري 1/530"
@@ -38,5 +52,9 @@ provenance:
   model: "claude-fable-5-1"
   run: "raheeq-prose-batch-7b"
 external_ids: { wikidata: "Q6814215" }
-sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/ibn-hajar-isaba]
+sources:
+- source/mubarakpuri-raheeq
+- source/ibn-hisham-sira
+- source/ibn-hajar-isaba
+- source/ibn-sad-tabaqat-bewley
 status: { review: draft, completeness: 1, generated_by: "Claude Code (claude-fable-5-1); al-Raheeq al-Makhtum p. 76" }

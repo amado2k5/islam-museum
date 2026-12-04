@@ -23,8 +23,12 @@ faith:
   - { value: arabian-polytheism, basis: tradition, note: "قرشي من بني مخزوم." }
 died: { edtf: "620~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isaba (Ibn Hajar)" }
 relations:
+  - {type: lived_in, target: place/mecca, sources: [source/mubarakpuri-raheeq]}
   - { type: born_in, target: place/mecca }
   - { type: member_of, target: group/quraysh }
   - { type: participated_in, target: event/boycott-of-banu-hashim, role: "فاتح الكلام في نقض الصحيفة", sources: [source/mubarakpuri-raheeq] }
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/usd-al-ghaba, source/kamil-ibn-al-athir]
-status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 111-112" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum pp. 111-112; Devin person-place enrichment

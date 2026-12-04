@@ -13,6 +13,9 @@ names:
 - kind: kunya
   lang: ar
   value: أبو حذيفة
+- kind: full
+  lang: ar
+  value: هشام بن عتبة بن ربيعة
 gender: male
 roles:
 - companion
@@ -45,13 +48,27 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
-died: { edtf: "0633", hijri: "0012", calendar: julian, precision: year, status: tradition, derived: true, note: "Martyred at al-Yamama, aged fifty-six (al-Isaba p. 1649); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+- value: sunni
+  basis: tradition
+  note: Muhajir companion; recorded under the museum's Sunni frame (docs/scope.md).
+died:
+  edtf: '0633'
+  hijri: '0012'
+  calendar: julian
+  precision: year
+  status: tradition
+  derived: true
+  note: Martyred at al-Yamama, aged fifty-six (al-Isaba p. 1649); CE year converted from the Hijri
+  sources:
+  - source/ibn-hajar-isaba
+  - source/ibn-sad-tabaqat-bewley
 relations:
 - type: lived_in
   target: place/mecca
-  note: "Place association from the person's nisba/name ⁦(القرشي)⁩; denotes association, not proven residence."
+  note: Place association from the person's nisba/name ⁦(القرشي)⁩; denotes association, not proven residence.
   confidence: low
-  sources: [source/ibn-hajar-isaba]
+  sources:
+  - source/ibn-hajar-isaba
 - type: member_of
   target: group/banu-abd-shams
   sources:
@@ -62,24 +79,49 @@ relations:
   - source/ibn-hajar-isaba
 - type: member_of
   target: group/quraysh
-  note: "of Banu Abd Shams ibn Abd Manaf (al-Isaba p. 1649)"
+  note: of Banu Abd Shams ibn Abd Manaf (al-Isaba p. 1649)
   sources:
   - source/ibn-hajar-isaba
 - type: member_of
   target: group/muhajirun
-  note: "al-Isaba p. 1649"
+  note: al-Isaba p. 1649
   sources:
   - source/ibn-hajar-isaba
 - type: participated_in
   target: event/battle-of-badr
-  note: "al-Isaba p. 1649"
+  note: al-Isaba p. 1649
   sources:
   - source/ibn-hajar-isaba
 - type: participated_in
   target: event/battle-of-yamama
-  note: "al-Isaba p. 1649"
+  note: al-Isaba p. 1649
   sources:
   - source/ibn-hajar-isaba
+- type: born_in
+  target: place/mecca
+  confidence: medium
+  note: Son of Utba ibn Rabi'a of Quraysh in Mecca.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: traveled_to
+  target: place/aksum
+  note: Migrated to Abyssinia among the early muhajirin.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: lived_in
+  target: place/medina
+  start:
+    edtf: '0622'
+    calendar: julian
+    precision: year
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: died_in
+  target: place/yamama
+  note: Martyred at the battle of al-Yamama against Musaylima's forces.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+  - source/tabari-donner-1993
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 9799، ص 1649
@@ -89,6 +131,9 @@ provenance:
 external_ids: { wikidata: "Q1110826" }
 sources:
 - source/ibn-hajar-isaba
+- source/ibn-sad-tabaqat-bewley
+- source/tabari-donner-1993
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment

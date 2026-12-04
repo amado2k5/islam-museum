@@ -15,11 +15,19 @@ coordinates: [35.309722222222, 24.893333333333]
 coordinate_precision: locality
 coordinate_note: "Coordinates from Wikidata; community-maintained, treated as approximate until checked against a gazetteer."
 external_ids: { wikidata: "Q34374", nomisma: "crete" }
-sources: [source/wikidata, source/nomisma, source/mujam-al-buldan-sader-1995]
+sources:
+- source/wikidata
+- source/nomisma
+- source/mujam-al-buldan-sader-1995
+- source/geonames-gazetteer
 provenance:
   layer: own-research
-  source: "Wikidata item Q34374 (labels, description, coordinates P625), read via the Wikidata API in the battles geo-enrichment run."
-  generated_by: "Devin"
-  model: "Devin (Cognition)"
+  source: Wikidata item Q34374 (labels, description, coordinates P625), read via the Wikidata API in the battles geo-enrichment run.
+  generated_by: Devin
+  model: Devin (Cognition)
   run: battles-geo-places-1
+  note: Country/region entity so persons substantiated only at country level resolve on the map.
 status: { review: draft, completeness: 1, generated_by: "Devin" }
+
+regions:
+- anatolia-balkans

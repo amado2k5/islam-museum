@@ -25,6 +25,7 @@ died: { edtf: "1708", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/bibalex-azhar-astronomy-manuscripts-2006] }
   - { type: authored, target: work/risalat-al-azazi-fi-al-mazawil, sources: [source/bibalex-azhar-astronomy-manuscripts-2006] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/bibalex-azhar-astronomy-manuscripts-2006]}
 sources: [source/bibalex-azhar-astronomy-manuscripts-2006]
 provenance:
   layer: own-research

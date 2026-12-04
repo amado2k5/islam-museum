@@ -39,4 +39,4 @@ occupations:
     note: "merge-map link from role 'jurist', Job Browser linking wave 42"
     sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]
 relations:
-  - { type: lived_in, target: place/anatolia, note: "al-Zirikli, al-A'lam, vol. 4 p. 316: one of the scholars of Rum (Anatolia)", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
+  - {type: lived_in, target: place/anatolia, note: 'al-Zirikli, al-A''lam, vol. 4 p. 316: one of the scholars of Rum (Anatolia)', sources: [source/alam-zirikli-dar-al-ilm-2002, source/al-aalam], confidence: medium}

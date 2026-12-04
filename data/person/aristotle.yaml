@@ -1,0 +1,29 @@
+id: person/aristotle
+class: person
+label: { en: "Aristotle", ar: "أرسطو ⁦(أرسطاطاليس)⁩" }
+names:
+  - { kind: full, lang: ar, value: "أرسطاطاليس" }
+  - { kind: alternate, lang: en, value: "Aristoteles of Stageira" }
+gender: male
+born: { edtf: "-0384", calendar: julian, precision: year, status: historical, sources: [source/sep-aristotle] }
+died: { edtf: "-0322", calendar: julian, precision: year, status: historical, note: "Died at Chalcis on Euboea in 322 BCE.", sources: [source/sep-aristotle] }
+roles: [philosopher, scholar]
+traditions: [academic]
+summary:
+  en: "The 'First Teacher' of the Arabic philosophers: the Macedonian thinker whose logical and scientific corpus, translated into Arabic in Abbasid Baghdad, grounded the falsafa of al-Farabi and Ibn Sina."
+  ar: "«المعلم الأول» عند فلاسفة الإسلام؛ المفكر المقدوني الذي نُقلت مؤلفاته في المنطق والعلوم إلى العربية في بغداد العباسية فقامت عليها فلسفة الفارابي وابن سينا."
+wings: [people]
+periods: [period/pre-islamic-arabia]
+regions: [andalus-europe]
+story_roles:
+  - { role: philosopher, status: historical, note: "Student of Plato at the Academy; founder of the Lyceum at Athens; tutor of Alexander.", sources: [source/sep-aristotle] }
+faith:
+  - { value: other, basis: documented, note: "Greek philosopher of the classical period.", sources: [source/sep-aristotle] }
+relations:
+  - { type: born_in, target: place/stageira, note: "Born at Stageira in Chalcidice in 384 BCE.", sources: [source/sep-aristotle] }
+  - { type: lived_in, target: place/athens, note: "Lived at Athens in two long periods: as a student in Plato's Academy and as founder of the Lyceum.", sources: [source/sep-aristotle] }
+  - { type: traveled_to, target: place/chalcis, note: "Withdrew to Chalcis on Euboea, his mother's city, in 323 BCE.", sources: [source/sep-aristotle] }
+  - { type: died_in, target: place/chalcis, sources: [source/sep-aristotle] }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/sep-aristotle, source/gutas-2014]
+status: { review: draft, completeness: 2, generated_by: "Devin person-place enrichment" }

@@ -1,0 +1,25 @@
+id: person/ibn-amir-al-hadrami
+class: person
+label: { en: "Amr ibn al-Hadrami", ar: "عمرو بن الحضرمي" }
+names:
+  - { kind: full, lang: ar, value: "عمرو بن الحضرمي حليف بني أمية" }
+gender: male
+died: { edtf: "0623-11", hijri: "0002-07", calendar: julian, precision: month, status: tradition, note: "Killed at Nakhlah in Rajab 2 AH by Waqid ibn Abdullah al-Tamimi's arrow in the first Muslim raid to shed blood.", sources: [source/ibn-hisham-saqqa, source/watt-1956-medina] }
+summary:
+  en: "A Quraysh-allied merchant and client of Uthman ibn Affan's clan who led the caravan from Ta'if when Abdullah ibn Jahsh's raiding party struck at Nakhlah; tradition counts him the first man killed in the fighting between the Muslims and Quraysh."
+  ar: "تاجر حليف لبني أمية كان في عير قادمة من الطائف حين كبسها أصحاب سرية عبد الله بن جحش بنخلة في رجب سنة 2هـ، فقتله سهم واقد بن عبد الله، ويُروى أنه أول قتيل بين المسلمين وقريش."
+wings: [people]
+themes: [battles]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: victim, start: { edtf: "0623-11" }, status: tradition, note: "Killed in the Nakhlah raid in the sacred month of Rajab.", sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, note: "A client of a Quraysh clan in the caravan; no Islam is recorded of him." }
+relations:
+  - { type: lived_in, target: place/mecca, note: "A client (halif) of Banu Umayya resident among Quraysh.", sources: [source/ibn-hisham-saqqa] }
+  - { type: traveled_to, target: place/taif, note: "Was returning from Ta'if with the Quraysh caravan when it was attacked.", sources: [source/ibn-hisham-saqqa] }
+  - { type: died_in, target: place/nakhla, sources: [source/ibn-hisham-saqqa] }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment; Ibn Ishaq's Nakhlah account via Ibn Hisham" }
+sources: [source/ibn-hisham-saqqa, source/watt-1956-medina, source/mubarakpuri-raheeq]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

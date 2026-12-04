@@ -49,3 +49,4 @@ relations:
   - { type: lived_in, target: place/cairo, note: "al-Zirikli, al-A'lam, vol. 4 p. 183: he studied in Cairo", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/damascus, note: "al-Zirikli, al-A'lam, vol. 4 p. 183: he settled in Damascus", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: died_in, target: place/damascus, note: "al-Zirikli, al-A'lam, vol. 4 p. 183: he died in Damascus in the plague", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/al-aalam]}

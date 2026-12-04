@@ -40,7 +40,7 @@ died: { edtf: "0748", hijri: "0131", calendar: gregorian, precision: year, statu
 born: { edtf: "0677", hijri: "0057", calendar: gregorian, precision: year, status: tradition, derived: false, note: "al-Zirikli, al-A'lam, 15th ed. 2002, vol. 2 p. 90, prints 57 - 131 AH = 677 - 748 CE.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
 relations:
   - { type: born_in, target: place/al-yamama, sources: [source/alam-zirikli-dar-al-ilm-2002, source/wikidata], confidence: medium, note: "al-Zirikli: born in al-Yamama and raised there (Wikidata P19 agrees, Q2551267)." }
-  - { type: lived_in, target: place/basra, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium, note: "al-Zirikli: he moved to Basra; Wikidata P551 agrees (Q48195)." }
+  - {type: lived_in, target: place/basra, sources: [source/alam-zirikli-dar-al-ilm-2002, source/wikidata], confidence: medium, note: 'al-Zirikli: he moved to Basra; Wikidata P551 agrees (Q48195).'}
   - { type: ruled_over, target: place/sabur, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: low, note: "al-Zirikli prints Sabur in brackets as the first post given by Yusuf ibn Umar; the entry does not say which Sabur, and the identification with Sabur of Fars (Bishapur) is the museum's reading, not the entry's." }
   - { type: ruled_over, target: place/al-ahwaz, sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium, note: "al-Zirikli: Yusuf ibn Umar then gave him al-Ahwaz." }
 sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002]

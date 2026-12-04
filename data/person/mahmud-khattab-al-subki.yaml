@@ -33,6 +33,7 @@ occupations:
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with مصر per the record's own text; relation type pending review.", sources: [source/fatawa-aimmat-al-muslimin-subki] }
   - { type: died_in, target: place/cairo, confidence: high, note: "al-Zirikli, al-A'lam, vol. 7 p. 186: he died in Cairo", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Associated with مصر per the record's own text; relation type pending review., sources: [source/fatawa-aimmat-al-muslimin-subki]}
 sources: [source/fatawa-aimmat-al-muslimin-subki, source/alam-zirikli-dar-al-ilm-2002]
 provenance:
   layer: own-research

@@ -39,5 +39,19 @@ status:
   completeness: 3
 died: { edtf: "785", hijri: "0169", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (Tahdhib al-Tahdhib) Confirmed on 13 November 2026 against Wikidata Q20423751 (P570, a statement with a reference), item revision 2533521813. al-Zirikli prints 169 AH = 785 CE {cite:alam-zirikli-dar-al-ilm-2002 vol. 8 p. 5}, agreeing with the card.", sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002] }
 relations:
-- { type: lived_in, target: place/mecca, confidence: high, note: "al-Zirikli, al-A'lam, vol. 8 p. 5: al-Makki, muhaddith of Mecca; replaces the draft card's place/medina edge, which the entry does not support", sources: [source/alam-zirikli-dar-al-ilm-2002] }
-- { type: died_in, target: place/mecca, confidence: high, note: "al-Zirikli, al-A'lam, vol. 8 p. 5: died there", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+- type: lived_in
+  target: place/mecca
+  confidence: high
+  note: 'al-Zirikli, al-A''lam, vol. 8 p. 5: al-Makki, muhaddith of Mecca; replaces the draft card''s place/medina edge, which the entry does not support'
+  sources:
+  - source/alam-zirikli-dar-al-ilm-2002
+- type: died_in
+  target: place/mecca
+  confidence: high
+  note: 'al-Zirikli, al-A''lam, vol. 8 p. 5: died there'
+  sources:
+  - source/alam-zirikli-dar-al-ilm-2002
+- type: lived_in
+  target: place/medina
+  sources:
+  - source/al-aalam

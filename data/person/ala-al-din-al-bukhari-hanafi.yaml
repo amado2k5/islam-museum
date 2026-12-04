@@ -41,7 +41,7 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/al-aalam]
 relations:
-  - { type: lived_in, target: place/bukhara, note: "al-Zirikli, al-A'lam, vol. 7 pp. 46-47: raised in Bukhara", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+  - {type: lived_in, target: place/bukhara, note: 'al-Zirikli, al-A''lam, vol. 7 pp. 46-47: raised in Bukhara', sources: [source/alam-zirikli-dar-al-ilm-2002, source/al-aalam], confidence: high}
   - { type: traveled_to, target: place/india, note: "al-Zirikli, al-A'lam, vol. 7 pp. 46-47: he travelled to India", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: traveled_to, target: place/mecca, note: "al-Zirikli, al-A'lam, vol. 7 pp. 46-47: then to Mecca", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/damascus, note: "al-Zirikli, al-A'lam, vol. 7 pp. 46-47: he moved to Damascus and stayed there until he died", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }

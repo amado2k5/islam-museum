@@ -1,0 +1,16 @@
+id: place/fustat
+class: place
+kind: city
+label: { en: "al-Fustat", ar: "الفسطاط" }
+summary:
+  ar: "مدينة القائد بمصر من الفتح العربي إلى عصر الفاطميين، عند رأس الدلتا وقرب القاهرة لاحقاً؛ فيها عمل ابن هشام وتوفي."
+  en: "The garrison city founded at the Arab conquest of Egypt at the head of the Nile Delta, beside later Cairo; the Egypt of Ibn Hisham's work and death."
+wings: [place]
+regions: [egypt-nile]
+coordinates: [30.005, 31.230]
+coordinate_precision: locality
+coordinate_note: "Site of al-Fustat, now within the Old Cairo district of modern Cairo."
+part_of: place/cairo
+sources: [source/geonames-gazetteer]
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

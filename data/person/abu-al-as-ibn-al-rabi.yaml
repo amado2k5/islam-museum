@@ -19,6 +19,9 @@ names:
 - kind: kunya
   lang: ar
   value: جرو البطحاء
+- kind: full
+  lang: ar
+  value: أبو العاص بن الربيع بن عبد العزى
 gender: male
 roles:
 - companion
@@ -51,13 +54,27 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
-died: { edtf: "0634", hijri: "0012", calendar: julian, precision: year, status: debated, derived: true, note: "Died in Dhu'l-Hijja 12 AH in Abu Bakr's caliphate (Ibrahim ibn al-Mundhir, Ibn Sa'd and Ibn Ishaq); Abu Ubayd gives 13 AH and Ibn Manda has him killed at al-Yamama (al-Isaba p. 1714); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+- value: sunni
+  basis: tradition
+  note: Converted in Medina; recorded under the museum's Sunni frame (docs/scope.md).
+died:
+  edtf: '0634'
+  hijri: '0012'
+  calendar: julian
+  precision: year
+  status: debated
+  derived: true
+  note: Died in Dhu'l-Hijja 12 AH in Abu Bakr's caliphate (Ibrahim ibn al-Mundhir, Ibn Sa'd and Ibn Ishaq); Abu Ubayd gives 13 AH and Ibn Manda has him killed at al-Yamama (al-Isaba p. 1714); CE year converted from the Hijri
+  sources:
+  - source/ibn-hajar-isaba
+  - source/ibn-sad-tabaqat-bewley
 relations:
 - type: lived_in
   target: place/jazirat-al-arab
-  note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review."
+  note: Only the record-level region (arabia) is attested; broad-region edge flagged for review.
   confidence: low
-  sources: [source/ibn-hajar-isaba]
+  sources:
+  - source/ibn-hajar-isaba
 - type: spouse_of
   target: person/zaynab-bint-muhammad
   sources:
@@ -72,9 +89,33 @@ relations:
   - source/ibn-hajar-isaba
 - type: member_of
   target: group/banu-zuhra
-  note: "al-Isaba p. 1714"
+  note: al-Isaba p. 1714
   sources:
   - source/ibn-hajar-isaba
+- type: born_in
+  target: place/mecca
+  confidence: medium
+  note: Of Quraysh in Mecca; nephew of Khadija.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: traveled_to
+  target: place/damascus
+  confidence: medium
+  note: A merchant of the Meccan trade to al-Sham; tradition ties his caravan journeys to Syria.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: lived_in
+  target: place/medina
+  note: Migrated to Medina and settled there with Zaynab.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: died_in
+  target: place/medina
+  confidence: medium
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: member_of
+  target: group/quraysh
 issue:
   ar: كيف أسلم أبو العاص بن الربيع وكيف عادت إليه زينب؟
   en: How did Abu al-As ibn al-Rabi' become Muslim and how did Zaynab come back to him?
@@ -115,6 +156,9 @@ sources:
 - source/ibn-hajar-isaba
 - source/wikidata-abu-al-as-ibn-al-rabi
 - source/islamenc
+- source/ibn-sad-tabaqat-bewley
+- source/ibn-hisham-sira
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment

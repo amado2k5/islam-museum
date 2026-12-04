@@ -20,5 +20,16 @@ provenance: {layer: own-research, source: "al-Zirikli, al-A'lam, vol. 5 p. 187; 
 sources: [source/al-aalam, source/shadharat-dhahab]
 status: {review: published, completeness: 3}
 died: {edtf: "1500", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Badr al-Tal'i"}
-relations: [{type: ruler_of, target: polity/mamluk-sultanate, sources: [source/al-aalam], note: "Sultan of Egypt from his oath of allegiance at Cairo in 904 AH until his deposition in 905 AH (al-Zirikli vol. 5 p. 187)."}]
+relations:
+- type: ruler_of
+  target: polity/mamluk-sultanate
+  sources:
+  - source/al-aalam
+  note: Sultan of Egypt from his oath of allegiance at Cairo in 904 AH until his deposition in 905 AH (al-Zirikli vol. 5 p. 187).
+- type: lived_in
+  target: place/damascus
+  note: 'From text: from the Damascus'
+  sources:
+  - source/shadharat-dhahab
+  confidence: low
 born: {edtf: "1471", hijri: "0876", calendar: julian, precision: year, status: tradition, sources: [source/al-aalam], note: "Al-Zirikli, al-A'lam vol. 5 p. 187: 876 AH = 1471 CE."}

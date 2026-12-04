@@ -37,6 +37,10 @@ relations:
   - { type: child_of, target: person/abu-quhafa }
   - { type: participated_in, target: event/hijra, role: companion }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa, source/ibn-hisham-sira] }
+  - {type: lived_in, target: place/mecca, end: {edtf: '0622', calendar: julian, precision: year}, sources: [source/ibn-ishaq-guillaume]}
+  - {type: lived_in, target: place/medina, start: {edtf: '0622', calendar: julian, precision: year}, sources: [source/watt-1956-medina]}
+  - {type: buried_in, target: place/medina, note: Buried beside the Prophet in Aisha's chamber in Medina., sources: [source/watt-1956-medina]}
+  - {type: ruler_of, target: polity/rashidun-caliphate, start: {edtf: '0632', calendar: julian, precision: year}, end: {edtf: '0634', calendar: julian, precision: year}, note: First caliph., sources: [source/watt-1956-medina]}
 external_ids: { wikidata: Q334923, viaf: "97606468" }
 issue: { ar: "ما موقف التقاليد من خلافة أبي بكر؟", en: "What is each tradition's position on the caliphate of Abu Bakr?" }
 perspectives:

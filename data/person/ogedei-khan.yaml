@@ -19,13 +19,20 @@ roles: [ruler]
 born: { edtf: "1186~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Ogedey); Encyclopaedia Iranica" }
 died: { edtf: "1241", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2 (Ogedey); Encyclopaedia Iranica" }
 relations:
-- { type: lived_in, target: place/turkistan, sources: [source/tarikh-ibn-khaldun-ibar] }
+- type: lived_in
+  target: place/turkistan
+  sources:
+  - source/tarikh-ibn-khaldun-ibar
 - type: child_of
   target: person/genghis-khan
   sources:
   - source/tarikh-ibn-khaldun-ibar
 - type: sibling_of
   target: person/jochi-ibn-genghis
+  sources:
+  - source/tarikh-ibn-khaldun-ibar
+- type: lived_in
+  target: place/turkestan
   sources:
   - source/tarikh-ibn-khaldun-ibar
 wings: [people]

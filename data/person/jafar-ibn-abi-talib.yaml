@@ -23,7 +23,7 @@ regions: [arabia, east-africa]
 story_roles:
   - { role: convert, start: { edtf: "0612~" }, status: tradition, note: "Among the early converts, of the Prophet's own household.", sources: [source/ibn-sad-tabaqat-bewley] }
   - { role: companion, start: { edtf: "0612~" }, status: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
-  - { role: interlocutor, toward: person/negus-of-aksum, start: { edtf: "0615~" }, end: { edtf: "0628~" }, status: tradition, note: "Spokesman of the Muslim exiles before the Negus of Aksum.", sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume] }
+  - {role: interlocutor, toward: person/negus-of-aksum, start: {edtf: "0615~"}, end: {edtf: "0628~", status: tradition}, note: Spokesman of the Muslim exiles before the Negus of Aksum., sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume]}
   - { role: martyr, start: { edtf: "0629-09" }, status: tradition, note: "Fell carrying the standard at Mu'ta; the tradition remembers him as Ja'far al-Tayyar.", sources: [source/ibn-sad-tabaqat-bewley] }
 faith:
   - { value: sunni, basis: tradition, note: "Early Muslim; recorded under the museum's Sunni frame (docs/scope.md)." }
@@ -40,6 +40,8 @@ relations:
   - { type: traveled_to, target: place/aksum, sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: participated_in, target: event/battle-of-mutah, role: second-commander, sources: [source/ibn-ishaq-guillaume] }
   - { type: member_of, target: group/sahaba, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/ibn-sad-tabaqat-bewley] }
+  - {type: lived_in, target: place/aksum, start: {edtf: "0616~"}, end: {edtf: "0628~", status: tradition}, note: Led the Muslim emigrants in Abyssinia until he returned to Medina about the year of Khaybar., sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume]}
+  - {type: lived_in, target: place/medina, start: {edtf: "0628~"}, end: {edtf: "0629-09", status: tradition}, sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids:
   wikidata: Q1147498
 sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume, source/sahih-al-bukhari, source/assabile-abu-ishaq-alheweny, source/assabile-mosaad-anwar, source/fadail-sahaba-ahmad-wasi-allah-1999, source/encyclopaedia-of-islam-2, source/tdv-cafer-b-ebu-talib]

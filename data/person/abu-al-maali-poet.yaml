@@ -30,6 +30,7 @@ relations:
   - {type: child_of, target: person/ahmad-al-mansur-al-sadi, note: "al-Zirikli: son of the sultan al-Mansur ibn Muhammad al-Shaykh; the identification with this record of Ahmad al-Mansur is the museum's reading.", sources: [source/al-aalam], confidence: medium}
   - {type: lived_in, target: place/tadla, note: "al-Zirikli: in his father's days he lived at Tadla as its emir.", sources: [source/al-aalam]}
   - {type: ruler_of, target: polity/saadi-dynasty, note: 'al-Zirikli: one of the kings of the Saadi dynasty at Marrakesh; sworn in at Fez in 1012 AH, proclaimed at Marrakesh in 1015 AH, master of Marrakesh and its outlying lands until his death.', sources: [source/al-aalam], confidence: medium}
+  - {type: lived_in, target: place/iran, note: Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review., sources: [source/al-aalam], confidence: low}
 names:
   - {value: زيدان بن أحمد، أبو المعالي, kind: full}
 died: {edtf: '1627', hijri: '1037', calendar: gregorian, precision: year, status: tradition, derived: true, note: 'al-Zirikli prints 1037 AH = 1627 CE (the entry gives no birth year). {cite:al-aalam vol. 3 p. 62}', sources: [source/al-aalam]}

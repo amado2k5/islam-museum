@@ -30,7 +30,14 @@ relations:
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/quraysh, note: "of Banu Makhzum, brother of Abu Jahl (al-Isaba p. 273)", sources: [source/ibn-hajar-isaba] }
   - { type: member_of, target: group/banu-makhzum, note: "al-Isaba p. 273", sources: [source/ibn-hajar-isaba] }
-
+  - {type: born_in, target: place/mecca, confidence: medium, note: 'Of Banu Makhzum of Quraysh in Mecca, brother of Abu Jahl.', sources: [source/ibn-hisham-saqqa]}
+  - {type: died_in, target: place/amwas, confidence: medium, note: 'Reported among the notables who died in the plague of Amwas (Emmaus), 18 AH.', sources: [source/ibn-sad-tabaqat-bewley]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 p. 136", generated_by: "Devin (SWE-2 Flash High)", model: "SWE-2 Flash High", run: "prose-fill-persons-batch53" }
-sources: [source/ibn-hisham-saqqa, source/ibn-hajar-isaba]
-status: { review: published, completeness: 3 }
+sources:
+- source/ibn-hisham-saqqa
+- source/ibn-hajar-isaba
+- source/ibn-sad-tabaqat-bewley
+status:
+  review: published
+  completeness: 3
+  generated_by: Devin; mined from Ibn Hisham juz' 4 p. 136; Devin person-place enrichment

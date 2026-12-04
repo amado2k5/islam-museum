@@ -37,6 +37,7 @@ relations:
   - { type: lived_in, target: place/isfahan, note: "al-Zirikli, al-A'lam, vol. 2 p. 256: Isfahani by upbringing and home; the vizierate was held there", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: died_in, target: place/behshahr, confidence: medium, note: "Place link from Wikidata; the entry names the town of al-Ashraf in Mazandaran, which the card identifies with Behshahr.", sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002] }
   - { type: buried_in, target: place/najaf, note: "al-Zirikli, al-A'lam, vol. 2 p. 256: his bier was carried to al-Najaf (the earlier link to the Imam Ali shrine building is not stated in the entry and was replaced)", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+  - {type: buried_in, target: building/imam-ali-shrine, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q5694666

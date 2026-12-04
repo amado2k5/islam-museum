@@ -31,9 +31,11 @@ sources:
 - source/sallabi-ali-vol2
 - source/wikidata
 - source/geonames-gazetteer
+- source/madelung-1997
 status:
   review: draft
   completeness: 1
+  generated_by: Devin person-place enrichment
 provenance:
   layer: own-research
   generated_by: Devin
@@ -42,3 +44,5 @@ provenance:
   - person-place-geo-c
   note: Semantic merge of duplicate records written by parallel enrichment runs.
   source: Provenance added by the geo-enrichment pass; the record predates the lane and its original extraction details are not recorded.
+
+coordinate_note: Traditional site of Siffin on the Euphrates west of al-Raqqa.

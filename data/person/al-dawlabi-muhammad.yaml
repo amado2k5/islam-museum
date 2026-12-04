@@ -22,3 +22,4 @@ sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
 relations:
   - { type: lived_in, target: place/rayy, note: "Ibn Khallikan, Wafayat al-A'yan vol. 4 p. 352: al-Razi, the warraq of Rayy; the nisba al-Dawlabi is to a village in the district of Rayy.", sources: [source/wafayat-ayan], confidence: low }
+  - {type: lived_in, target: place/medina, note: 'Place association from the person''s nisba/name ⁦(الأنصاري)⁩; denotes association, not proven residence.', sources: [source/wafayat-ayan], confidence: low}

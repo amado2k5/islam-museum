@@ -23,3 +23,4 @@ born: { edtf: "520~", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "570~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Shams al-Ulum" }
 relations:
   - { type: traveled_to, target: place/al-yamama, note: "Himyarite Tubba who came up from Yemen to Yamama and destroyed Tasm and Jadis at Jaww.", sources: [source/ansab-al-ashraf], confidence: medium }
+  - {type: traveled_to, target: place/yamama, note: Himyarite Tubba who came up from Yemen to Yamama and destroyed Tasm and Jadis at Jaww., sources: [source/ansab-al-ashraf], confidence: medium}

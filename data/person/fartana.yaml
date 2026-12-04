@@ -23,6 +23,7 @@ born: { edtf: "630~", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/mecca, confidence: low, note: "Associated with Mecca per the record's own summary text; relation type pending review.", sources: [source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/fath-mecca-proscribed-persons, role: proscribed-singer, sources: [source/ibn-hisham-saqqa] }
+  - {type: died_in, target: place/mecca, confidence: medium, note: 'Reports agree one of the two proscribed singers was killed at the Conquest of Mecca; the killed one is commonly named Fartana, though some reports name Sara.', sources: [source/ibn-hisham-saqqa]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 52–53", generated_by: "Devin (SWE-2 Flash High)", model: "SWE-2 Flash High", run: "prose-fill-persons-batch51" }
 sources: [source/ibn-hisham-saqqa]
 status: { review: published, completeness: 3 }

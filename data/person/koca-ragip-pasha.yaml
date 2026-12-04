@@ -29,6 +29,7 @@ relations:
   - { type: lived_in, target: place/raqqa, note: "al-Zirikli, al-A'lam, vol. 6 p. 123: then governor of al-Raqqa", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/aleppo, note: "al-Zirikli, al-A'lam, vol. 6 p. 123: governor of Aleppo in 1168 AH; building works left there", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/damascus, note: "al-Zirikli, al-A'lam, vol. 6 p. 123: governor of Syria (al-Sham) and amir of the pilgrimage in 1170 AH", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
+  - {type: lived_in, target: place/anatolia, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/dawlat-uthmaniyya-salabi]}
 sources: [source/dawlat-uthmaniyya-salabi, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:
   wikidata: Q1584321

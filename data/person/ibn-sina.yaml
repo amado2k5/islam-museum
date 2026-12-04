@@ -42,7 +42,7 @@ relations:
   - { type: died_in, target: place/hamadan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: lived_in, target: place/urgench, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: lived_in, target: place/gorgan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
-  - { type: lived_in, target: place/hamadan, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - {type: lived_in, target: place/hamadan, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata, source/gohlman-1974, source/gutas-2014]}
   - { type: born_in, target: place/afshana }
   - { type: died_in, target: place/hamadan }
   - { type: participated_in, target: event/ibn-sina-leaves-for-gurgan-1012, sources: [source/wikipedia-avicenna-en] }
@@ -62,6 +62,8 @@ relations:
   - { type: influenced, target: person/al-ghazali, note: "Through critique in Tahafut al-Falasifa." }
   - { type: influenced, target: person/ibn-rushd }
   - { type: influenced, target: person/thomas-aquinas }
+  - {type: born_in, target: place/afshona, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
+  - {type: traveled_to, target: place/rayy, confidence: medium, note: Worked for a period at the court of Rayy under Majd al-Dawla before moving to Hamadan., sources: [source/gohlman-1974]}
 issue: { ar: "ما حكم العلماء على ابن سينا، وما هويته الفكرية والمذهبية؟", en: "What did scholars judge of Ibn Sina, and what was his intellectual and confessional identity?" }
 perspectives:
   - tradition: sunni

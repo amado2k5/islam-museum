@@ -20,6 +20,7 @@ regions: [egypt-nile]
 died: { edtf: "1485-01~", hijri: "0890-01", calendar: julian, precision: month, status: tradition, derived: true, note: "Ibn al-Imad lists him among the deaths of 890 AH and says he died in Muharram aged eighty-five (vol. 9 p. 524). The Julian month is derived.", sources: [source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with Egypt per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Associated with Egypt per the record's own summary text; relation type pending review., sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
   source: "Ibn al-Imad, Shadharat al-Dhahab, vol. 9 p. 524"

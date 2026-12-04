@@ -34,3 +34,4 @@ status:
 died: { edtf: "961", hijri: "0350", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar Agrees with Wikidata Q106611784 (P570, a statement without a reference), item revision 2171457959, read on 13 November 2026. Ibn al-Imad, Shadharat al-Dhahab vol. 4 p. 261, lists his death among the events of 350 AH, in Sha'ban, aged ninety-one. {cite:shadharat-dhahab vol. 4 p. 261}", sources: [source/wikidata, source/shadharat-dhahab] }
 relations:
   - { type: lived_in, target: place/baghdad, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 4 p. 261: Ahmad ibn Muhammad ibn Abd Allah ibn Ziyad al-Baghdadi, the nisba denoting Baghdad; denotes association, not proven residence.", sources: [source/shadharat-dhahab], confidence: low }
+  - {type: lived_in, target: place/iran, note: Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review., sources: [source/al-aalam], confidence: low}

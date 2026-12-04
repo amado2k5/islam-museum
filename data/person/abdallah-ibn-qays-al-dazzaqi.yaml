@@ -15,6 +15,7 @@ died: { edtf: "890~", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: traveled_to, target: place/siqilliya, note: "Plundered Sicily in the first raid under Mu'awiya, per al-Baladhuri via al-Waqidi.", sources: [source/futuh-buldan-maarif-1407], confidence: medium }
   - { type: participated_in, target: event/first-raid-on-sicily, role: "السابي", sources: [source/futuh-buldan-maarif-1407] }
+  - {type: traveled_to, target: place/sicily, note: 'Plundered Sicily in the first raid under Mu''awiya, per al-Baladhuri via al-Waqidi.', sources: [source/futuh-buldan-maarif-1407], confidence: medium}
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 329"

@@ -16,6 +16,9 @@ names:
 - kind: full
   lang: ar
   value: رقية بنت محمد بن عبد الله بن عبد المطلب الهاشمية
+- kind: full
+  lang: ar
+  value: رقية بنت محمد بن عبد الله
 gender: female
 died:
   edtf: "0624-03"
@@ -26,6 +29,8 @@ died:
   note: 'ماتت يوم وصول زيد بن حارثة مبشراً بوقعة بدر؛ وقيل: وصل لما دُفنت.'
   sources:
   - source/ibn-hajar-isaba
+  - source/tabaqat-ibn-sad
+  - source/ibn-hisham-sira
 roles:
 - companion
 traditions:
@@ -55,9 +60,29 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكرت في كتب الصحابة؛ تُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
+- value: sunni
+  basis: tradition
+  note: Early Muslim; recorded under the museum's Sunni frame (docs/scope.md).
 relations:
-- { type: lived_in, target: place/abyssinia, sources: [source/ibn-hajar-isaba, source/ibn-hisham-saqqa, source/nisa-hawl-alrasul, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/fath-al-bari] }
-- { type: lived_in, target: place/medina, sources: [source/ibn-hajar-isaba, source/ibn-hisham-saqqa, source/nisa-hawl-alrasul, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/fath-al-bari] }
+- type: lived_in
+  target: place/abyssinia
+  sources:
+  - source/ibn-hajar-isaba
+  - source/ibn-hisham-saqqa
+  - source/nisa-hawl-alrasul
+  - source/mubarakpuri-raheeq
+  - source/ibn-hisham-sira
+  - source/fath-al-bari
+- type: lived_in
+  target: place/medina
+  sources:
+  - source/ibn-hajar-isaba
+  - source/ibn-hisham-saqqa
+  - source/nisa-hawl-alrasul
+  - source/mubarakpuri-raheeq
+  - source/ibn-hisham-sira
+  - source/fath-al-bari
+  - source/tabaqat-ibn-sad
 - type: child_of
   target: person/muhammad
   sources:
@@ -72,6 +97,7 @@ relations:
   sources:
   - source/ibn-hajar-isaba
   - source/nisa-hawl-alrasul
+  - source/tabaqat-ibn-sad
 - type: sibling_of
   target: person/fatima
   sources:
@@ -90,10 +116,48 @@ relations:
   note: أرض الحبشة
   sources:
   - source/ibn-hisham-saqqa
+  - source/tabaqat-ibn-sad
 - type: member_of
   target: group/banu-hashim
   sources:
   - source/ibn-hisham-saqqa
+- type: born_in
+  target: place/mecca
+  sources:
+  - source/tabaqat-ibn-sad
+- type: lived_in
+  target: place/mecca
+  end:
+    edtf: "0615~"
+    status: tradition
+  sources:
+  - source/tabaqat-ibn-sad
+- type: lived_in
+  target: place/aksum
+  start:
+    edtf: "0615~"
+  end:
+    edtf: 062X
+    status: tradition
+  note: Emigrated with Uthman to Abyssinia in the second migration.
+  sources:
+  - source/tabaqat-ibn-sad
+  - source/ibn-hisham-sira
+- type: died_in
+  target: place/medina
+  sources:
+  - source/tabaqat-ibn-sad
+- type: buried_in
+  target: place/medina
+  note: Buried in al-Baqi' cemetery, Medina.
+  sources:
+  - source/tabaqat-ibn-sad
+- type: member_of
+  target: group/early-muslims
+- type: participated_in
+  target: event/first-migration-to-abyssinia
+  sources:
+  - source/tabaqat-ibn-sad
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 11224، ص 1872 ⁦(تراجم النساء)⁩
@@ -108,11 +172,22 @@ sources:
 - source/mubarakpuri-raheeq
 - source/ibn-hisham-sira
 - source/fath-al-bari
+- source/tabaqat-ibn-sad
 importance: 2
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment
 tags:
 - bayt-browser
 - bayt-ahl
 - bunuwwa-browser
+
+born:
+  edtf: "0601~"
+  calendar: julian
+  precision: year
+  status: tradition
+  note: Born in Mecca before the mission; the year is approximate.
+  sources:
+  - source/tabaqat-ibn-sad

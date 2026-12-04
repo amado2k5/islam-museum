@@ -15,6 +15,7 @@ died: { edtf: "802", hijri: "0186", calendar: gregorian, precision: year, derive
 relations:
   - { type: lived_in, target: place/massisa, note: "Ibn al-Imad, Shadharat al-Dhahab vol. 2 p. 383: resident of the frontier town of al-Massisa.", sources: [source/shadharat-dhahab], confidence: high }
   - { type: participated_in, target: event/fuqaha-consulta-on-cyprus, role: "أفتى بأن عربسوس أشبه الأمثلة بها", sources: [source/futuh-buldan-maarif-1407] }
+  - {type: ruler_of, target: place/qubrus, note: 'From text: ملك بن صالح يستفتيه في أمر أهل قبرس', sources: [source/futuh-buldan-maarif-1407]}
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 214–215"

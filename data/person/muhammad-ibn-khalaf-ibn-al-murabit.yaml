@@ -33,6 +33,7 @@ occupations:
 died: { edtf: "1092", hijri: "0485", calendar: gregorian, precision: year, status: tradition, note: "The heading of the Kuwaiti Encyclopaedia gives 485 AH; al-Zirikli prints 485 AH = 1092 CE.", sources: [source/al-aalam] }
 relations:
   - { type: lived_in, target: place/almeria, sources: [source/al-aalam, source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - {type: lived_in, target: place/al-andalus, confidence: low, note: The only place named in the record; specific residence or role there is assumed from context but not separately documented., sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]}
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, vol. 6 p. 115 (entry read in the OpenITI/Shamela text); Mawsuat al-Fiqh al-Kuwaitiyya p. 15810"

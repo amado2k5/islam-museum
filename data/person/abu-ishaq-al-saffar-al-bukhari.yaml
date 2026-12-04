@@ -40,6 +40,6 @@ occupations:
     note: "bootstrap from roles, 1 Nov 2026 merge map; dates, places and kind to be read in the Phase 3 sweep"
     sources: [source/al-aalam]
 relations:
-  - { type: lived_in, target: place/bukhara, note: "al-Zirikli, al-A'lam, vol. 1 pp. 32-33: from the people of Bukhara", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+  - {type: lived_in, target: place/bukhara, note: 'al-Zirikli, al-A''lam, vol. 1 pp. 32-33: from the people of Bukhara', sources: [source/alam-zirikli-dar-al-ilm-2002, source/al-aalam], confidence: high}
   - { type: died_in, target: place/bukhara, note: "al-Zirikli, al-A'lam, vol. 1 pp. 32-33: he died there", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/marw, note: "al-Zirikli, al-A'lam, vol. 1 pp. 32-33: banished to Marw by the sultan Sanjar", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }

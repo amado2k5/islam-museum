@@ -46,3 +46,4 @@ occupations:
     sources: [source/wikipedia-ferdowsi-en, source/wikipedia-ferdowsi-fa, source/wikipedia-ferdowsi-ar, source/wikidata-ferdowsi]
 relations:
   - { type: lived_in, target: place/united-states, note: "From text: American (nationality adjective); broad association, flagged for review.", sources: [source/wikipedia-ferdowsi-en, source/wikipedia-ferdowsi-fa, source/wikipedia-ferdowsi-ar, source/wikidata-ferdowsi], confidence: low }
+  - {type: lived_in, target: place/usa, note: 'From text: American (nationality adjective); broad association, flagged for review.', sources: [source/wikipedia-ferdowsi-en, source/wikipedia-ferdowsi-fa, source/wikipedia-ferdowsi-ar, source/wikidata-ferdowsi], confidence: low}

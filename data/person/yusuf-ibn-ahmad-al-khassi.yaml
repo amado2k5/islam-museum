@@ -21,6 +21,7 @@ regions: [persia-central-asia]
 periods: [period/mongol-post-mongol]
 relations:
   - { type: lived_in, target: place/khwarizm, sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3] }
+  - {type: lived_in, target: place/khwarazm, sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]}
 sources: [source/fiqh-mawsua-kuwaitiyya-noor-v3]
 provenance:
   layer: own-research

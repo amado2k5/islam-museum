@@ -24,12 +24,18 @@ regions:
 periods:
   - period/abbasid-early
 relations:
-  - type: lived_in
-    target: place/rayy
-    note: The entry places his standing in Rayy (Abu Hatim's remark); the card's Khurasan edge was a coarse region guess.
-    sources:
-      - source/siyar-alam-nubala-ideas-house
-    confidence: high
+- type: lived_in
+  target: place/rayy
+  note: The entry places his standing in Rayy (Abu Hatim's remark); the card's Khurasan edge was a coarse region guess.
+  sources:
+  - source/siyar-alam-nubala-ideas-house
+  confidence: high
+- type: lived_in
+  target: place/khurasan
+  confidence: low
+  note: Active in this region per the record's own regions field; coarse association pending a precise place.
+  sources:
+  - source/al-aalam
 sources:
   - source/al-aalam
   - source/siyar-alam-nubala-ideas-house
@@ -45,7 +51,7 @@ status:
   review: draft
   completeness: 3
 died:
-  edtf: 0836~
+  edtf: "0836~"
   hijri: "0221"
   calendar: gregorian
   precision: year

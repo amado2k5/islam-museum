@@ -16,6 +16,7 @@ died: { edtf: "1003", hijri: "0393", calendar: gregorian, precision: year, deriv
 relations:
   - { type: born_in, target: place/tinnis, confidence: high, note: "Born at Tinnis in Egypt, of Baghdadi origin (al-A'lam vol. 2 p. 201).", sources: [source/al-aalam] }
   - { type: died_in, target: place/tinnis, confidence: high, note: "Died at Tinnis (al-A'lam vol. 2 p. 201).", sources: [source/al-aalam] }
+  - {type: lived_in, target: place/baghdad, confidence: low, note: Associated with بغداد per the record's own summary text; relation type pending review., sources: [source/wafayat-ayan]}
 provenance:
   layer: own-research
   source: "وفيات الأعيان لابن خلكان — المسح المحلي المقروء بآبل فيجن ⁦(الجزء الأول)⁩"

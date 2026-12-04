@@ -22,11 +22,11 @@ periods: [period/mongol-post-mongol]
 born: { edtf: "1275", hijri: "0674", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Durar. Confirmed on 13 November 2026 against Wikidata Q57970695 (P569, a statement with a reference), item revision 2558460593. al-A'lam vol. 7 p. 176 prints 674 AH = 1276 CE; the card year is kept, see the GEMINI line in the packet ledger.", sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002] }
 died: { edtf: "1348", hijri: "0749", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Durar. Confirmed on 13 November 2026 against Wikidata Q57970695 (P570, a statement with a reference), item revision 2558460593. al-A'lam vol. 7 p. 176 prints 749 AH = 1349 CE; the card year is kept, see the GEMINI line in the packet ledger.", sources: [source/wikidata, source/alam-zirikli-dar-al-ilm-2002] }
 relations:
-  - { type: born_in, target: place/isfahan, note: "al-Zirikli, al-A'lam, vol. 7 p. 176: born and educated in Isfahan", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+  - {type: born_in, target: place/isfahan, note: 'al-Zirikli, al-A''lam, vol. 7 p. 176: born and educated in Isfahan', sources: [source/alam-zirikli-dar-al-ilm-2002, source/wikidata], confidence: high}
   - { type: lived_in, target: place/damascus, note: "al-Zirikli, al-A'lam, vol. 7 p. 176: went to Damascus, where the people honoured him", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/cairo, note: "al-Zirikli, al-A'lam, vol. 7 p. 176: moved to Cairo and remained until he died there of the plague", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/al-qarafa, note: "al-Zirikli, al-A'lam, vol. 7 p. 176: shaykh of the khanqah built for him in al-Qarafa by the Amir Qawsun", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
-  - { type: died_in, target: place/cairo, note: "al-Zirikli, al-A'lam, vol. 7 p. 176", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+  - {type: died_in, target: place/cairo, note: 'al-Zirikli, al-A''lam, vol. 7 p. 176', sources: [source/alam-zirikli-dar-al-ilm-2002, source/wikidata], confidence: high}
   - { type: buried_in, target: place/city-of-the-dead, confidence: medium, note: "Place link from Wikidata; the entry does not name his burial place.", sources: [source/wikidata] }
 sources: [source/al-aalam, source/wikidata, source/alam-zirikli-dar-al-ilm-2002]
 external_ids:

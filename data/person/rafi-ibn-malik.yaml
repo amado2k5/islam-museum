@@ -10,6 +10,9 @@ names:
 - kind: full
   lang: ar
   value: رافع بن مالك بن العجلان بن عمرو بن عامر بن زريق الأنصاري الزرقي
+- kind: full
+  lang: ar
+  value: رافع بن مالك بن العجلان الأنصاري الخزرجي العجلاني
 gender: male
 roles:
 - companion
@@ -41,9 +44,25 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
-died: { edtf: "624", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Isti'ab (Ibn Abd al-Barr)" }
+- value: sunni
+  basis: tradition
+  note: Companion; recorded under the museum's Sunni frame (docs/scope.md).
+died:
+  edtf: '624'
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: al-Isti''ab (Ibn Abd al-Barr)'
+  hijri: "0004-02~"
+  status: tradition
+  sources:
+  - source/tabaqat-ibn-sad
 relations:
-- { type: traveled_to, target: place/mecca, sources: [source/ibn-hajar-isaba] }
+- type: traveled_to
+  target: place/mecca
+  sources:
+  - source/ibn-hajar-isaba
+  - source/ibn-hisham-saqqa
 - type: member_of
   target: group/ansar
   sources:
@@ -52,19 +71,42 @@ relations:
   target: event/pledges-of-aqaba
   sources:
   - source/ibn-hajar-isaba
+  - source/ibn-hisham-saqqa
 - type: member_of
   target: group/ansar
-  note: "al-Isaba p. 449"
-  sources: [source/ibn-hajar-isaba]
+  note: al-Isaba p. 449
+  sources:
+  - source/ibn-hajar-isaba
 - type: member_of
   target: group/al-khazraj
-  note: "of Banu Zurayq (al-Isaba p. 449)"
-  sources: [source/ibn-hajar-isaba]
+  note: of Banu Zurayq (al-Isaba p. 449)
+  sources:
+  - source/ibn-hajar-isaba
 - type: participated_in
   target: event/second-pledge-of-aqaba
-  note: "brought the revelation of the first ten years to his people, who built Medina's earliest mosque (al-Isaba p. 449)"
-  sources: [source/ibn-hajar-isaba]
-
+  note: brought the revelation of the first ten years to his people, who built Medina's earliest mosque (al-Isaba p. 449)
+  sources:
+  - source/ibn-hajar-isaba
+- type: born_in
+  target: place/medina
+  note: An Ansari of Banu al-Ajlan in Yathrib.
+  sources:
+  - source/tabaqat-ibn-sad
+- type: lived_in
+  target: place/medina
+  sources:
+  - source/ibn-hisham-saqqa
+- type: died_in
+  target: place/al-raji
+  confidence: medium
+  sources:
+  - source/tabaqat-ibn-sad
+- type: member_of
+  target: group/khazraj
+- type: participated_in
+  target: event/battle-of-badr
+  sources:
+  - source/ibn-hisham-saqqa
 issue:
   ar: هل شهد رافع بن مالك بدراً؟
   en: Was Rafi' ibn Malik at Badr?
@@ -102,6 +144,9 @@ provenance:
 external_ids: { wikidata: "Q6756025" }
 sources:
 - source/ibn-hajar-isaba
+- source/ibn-hisham-saqqa
+- source/tabaqat-ibn-sad
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment

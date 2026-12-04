@@ -35,5 +35,5 @@ status:
   completeness: 3
 relations:
   - { type: born_in, target: place/cairo, note: "Place link from Wikidata; pending a second source. al-A'lam vol. 1 p. 49 calls him one of the notables of Cairo.", sources: [source/wikidata], confidence: medium }
-  - { type: died_in, target: place/mecca, note: "al-Zirikli, al-A'lam, vol. 1 p. 49: he lived beside the sanctuary at Mecca and died there", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+  - {type: died_in, target: place/mecca, note: 'al-Zirikli, al-A''lam, vol. 1 p. 49: he lived beside the sanctuary at Mecca and died there', sources: [source/alam-zirikli-dar-al-ilm-2002, source/wikidata], confidence: high}
   - { type: lived_in, target: place/mecca, note: "al-Zirikli, al-A'lam, vol. 1 p. 49: he lived beside the sanctuary at Mecca", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }

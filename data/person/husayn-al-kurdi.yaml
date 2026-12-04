@@ -19,6 +19,7 @@ regions: [south-asia, egypt-nile]
 died: { edtf: "1517", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam" }
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Active in this region per the record's own regions field; coarse association pending a precise place.", sources: [source/dawlat-uthmaniyya-salabi] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/dawlat-uthmaniyya-salabi]}
 sources: [source/dawlat-uthmaniyya-salabi]
 provenance:
   layer: own-research

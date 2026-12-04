@@ -8,6 +8,7 @@ label:
   fr: "Fayruz al-Daylami"
 names:
   - { kind: full, lang: ar, value: فيروز بن الديلمي }
+  - {kind: full, lang: ar, value: فيروز بن أوس الديلمي}
 gender: male
 roles: [companion]
 traditions: [sunni]
@@ -26,11 +27,23 @@ periods:
 regions:
 - arabia
 born: { edtf: "632~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar A'lam al-Nubala" }
-died: { edtf: "0654~", hijri: "0034~", calendar: julian, precision: year, status: debated, derived: true, note: "Died in Uthman's caliphate (Ibn Sa'd and Abu Hatim); another report places him in Yemen in Mu'awiya's, 53 AH (al-Isaba p. 1201); CE year approximated to 34 AH", sources: [source/ibn-hajar-isaba] }
+died:
+  edtf: "0654~"
+  hijri: "0034~"
+  calendar: julian
+  precision: year
+  status: debated
+  derived: true
+  note: Died in Uthman's caliphate (Ibn Sa'd and Abu Hatim); another report places him in Yemen in Mu'awiya's, 53 AH (al-Isaba p. 1201); CE year approximated to 34 AH
+  sources:
+  - source/ibn-hajar-isaba
+  - source/tabari-donner-1993
 relations:
   - { type: lived_in, target: place/yemen, confidence: low, note: "Associated with اليمن per the record's own summary text; relation type pending review.", sources: [source/wikidata] }
   - { type: participated_in, target: event/killing-of-al-aswad-al-ansi, sources: [source/futuh-buldan-maarif-1407] }
   - { type: member_of, target: group/sahaba, sources: [source/suwar-min-hayat-al-sahaba-nafais-1992]}
+  - {type: lived_in, target: place/sanaa, note: 'Resident of San''a'' in Yemen, where the Prophet''s agents in Yemen were based.', sources: [source/tabari-donner-1993, source/mubarakpuri-raheeq]}
+  - {type: ruler_of, target: place/sanaa, confidence: medium, note: Reported among those holding authority in San'a' for the Prophet at the time of al-Aswad's rising; the arrangement of rule in Yemen is described variously., sources: [source/tabari-donner-1993]}
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 147–148"
@@ -42,7 +55,33 @@ sources:
 - source/suwar-min-hayat-al-sahaba-nafais-1992
 - source/ibn-hajar-isaba
 - source/islamenc
+- source/tabari-donner-1993
+- source/mubarakpuri-raheeq
 status:
   review: draft
   completeness: 1
   generated_by: "Devin (SWE-2 High)"
+
+themes:
+- battles
+story_roles:
+- role: official
+  start:
+    edtf: "0631~"
+  status: tradition
+  note: One of the Prophet's agents in Yemen alongside Persian-descended Muslims of San'a'.
+  sources:
+  - source/tabari-donner-1993
+  - source/mubarakpuri-raheeq
+- role: military-opponent
+  start:
+    edtf: "0632-06~"
+  status: tradition
+  note: Led the night assault that killed the claimant al-Aswad al-Ansi.
+  sources:
+  - source/tabari-donner-1993
+  - source/mubarakpuri-raheeq
+faith:
+- value: sunni
+  basis: tradition
+  note: Companion; recorded under the museum's Sunni frame (docs/scope.md).

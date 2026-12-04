@@ -36,3 +36,4 @@ born: { edtf: "857", calendar: gregorian, precision: year, derived: true, note: 
 died: { edtf: "983", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-Sulami (Tabaqat al-Sufiyya); al-Dhahabi Confirmed on 13 November 2026 against Wikidata Q2822181 (P570, a statement with a reference), item revision 2525225388.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/nishapur, note: "Ibn al-Imad: Sa'id ibn Salam al-Maghribi, the Sufi who settled in Nishapur (Shadharat vol. 4 p. 394). The earlier Andalus region and Maghreb link rested only on the nisba al-Maghribi.", sources: [source/shadharat-dhahab], confidence: medium }
+  - {type: lived_in, target: place/maghreb, note: 'Place association from the person''s nisba/name ⁦(المغربي)⁩; denotes association, not proven residence.', sources: [source/al-aalam], confidence: low}

@@ -30,6 +30,7 @@ occupations:
 relations:
   - { type: born_in, target: place/a-a-salahl, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/tiflis, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - {type: died_in, target: place/tbilisi, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q12842053

@@ -41,3 +41,4 @@ occupations:
     sources: [source/mawsuat-a3lam-ulama-adaba]
 relations:
   - { type: lived_in, target: place/khwarizm, note: "Place association from the person's nisba (al-Zirikli: Jaghmin, of the districts of Khwarazm); denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - {type: lived_in, target: place/anatolia, note: 'From text: of Anatolia', sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low}

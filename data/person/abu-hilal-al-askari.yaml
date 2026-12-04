@@ -20,3 +20,11 @@ provenance:
   model: claude-sonnet-5-5
   run: maajim-batch-5-2026-11-20
 status: { review: published, completeness: 1, generated_by: "Claude Code" }
+
+relations:
+- type: lived_in
+  target: place/askar-mukram
+  note: 'From text: عالم بالأدب وشاعر من عسكر مكرم'
+  sources:
+  - source/al-aalam
+  confidence: low

@@ -4,7 +4,17 @@ label: { en: "Mu'awwidh ibn Afra", ar: "معوذ بن عفراء", ur: "معوذ
 names:
   - { kind: full, lang: ar, value: "معوذ بن الحارث بن رفاعة، المعروف بابن عفراء" }
 gender: male
-died: { edtf: "0624-03-13", hijri: "0002-09-17", calendar: julian, precision: day, status: tradition, note: "قُتل في وقعة بدر نفسها بعد ضربه أبا جهل ⁦(الرحيق ص221)⁩.", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari] }
+died:
+  edtf: '0624-03-13'
+  hijri: '0002-09-17'
+  calendar: julian
+  precision: day
+  status: tradition
+  note: قُتل في وقعة بدر نفسها بعد ضربه أبا جهل ⁦(الرحيق ص221)⁩.
+  sources:
+  - source/mubarakpuri-raheeq
+  - source/sahih-al-bukhari
+  - source/ibn-hisham-saqqa
 roles: [companion]
 traditions: [sunni]
 summary:
@@ -27,9 +37,11 @@ faith:
 relations:
   - { type: member_of, target: group/ansar }
   - { type: member_of, target: group/early-muslims }
-  - { type: participated_in, target: event/battle-of-badr, role: "ضرب أبا جهل حتى أثبته", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari] }
   - { type: member_of, target: group/sahaba, sources: [source/mubarakpuri-raheeq]}
-  - { type: died_in, target: place/badr, sources: [source/wikidata], confidence: low, note: "Killed at the battle of Badr per the record text." }
+  - {type: died_in, target: place/badr, sources: [source/wikidata, source/mubarakpuri-raheeq, source/ibn-hisham-saqqa], confidence: low, note: Killed at the battle of Badr per the record text.}
+  - {type: born_in, target: place/medina, note: An Ansari of Banu al-Najjar in Yathrib., sources: [source/mubarakpuri-raheeq]}
+  - {type: lived_in, target: place/medina, sources: [source/mubarakpuri-raheeq]}
+  - {type: participated_in, target: event/battle-of-badr, role: ضرب أبا جهل حتى أثبته, sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/ibn-hisham-saqqa]}
 sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/mishkat-al-masabih]
 status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 204-233 (pp. 220-221)" }
 provenance:

@@ -35,5 +35,5 @@ status:
   completeness: 3
 relations:
   - { type: sibling_of, target: person/idris-ibn-abdallah, sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000], confidence: high, note: "al-Safadi, al-Wafi, vol. 15 p. 242: the sons of his brother Idris were in Tlemcen" }
-  - { type: lived_in, target: place/tlemcen, confidence: medium, note: "al-Safadi, al-Wafi, vol. 15 p. 242: he came to Tlemcen, where his brother's sons honoured him until he died", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000] }
+  - {type: lived_in, target: place/tlemcen, confidence: medium, note: 'al-Safadi, al-Wafi, vol. 15 p. 242: he came to Tlemcen, where his brother''s sons honoured him until he died', sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000, source/al-aalam]}
   - { type: traveled_to, target: place/maghreb, confidence: medium, note: "al-Safadi, al-Wafi, vol. 15 p. 242: on al-Bayhaqi's account he entered the Maghrib", sources: [source/wafi-bi-l-wafayat-safadi-dar-ihya-2000] }

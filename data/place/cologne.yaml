@@ -1,0 +1,15 @@
+id: place/cologne
+class: place
+kind: city
+label: { en: "Cologne", ar: "كولونيا" }
+summary:
+  en: "City on the Rhine in Germany; Thomas Aquinas studied there under Albertus Magnus and later taught at the Dominican studium."
+  ar: "مدينة على نهر الراين في ألمانيا؛ درس فيها توما الأكويني على ألبرتوس ماغنوس ثم درّس في دير الدومينيكان بها."
+wings: [place]
+regions: [andalus-europe]
+coordinates: [50.9375, 6.9603]
+coordinate_precision: locality
+external_ids: { wikidata: Q365, geonames: "2886242" }
+sources: [source/sep-aquinas, source/geonames-gazetteer]
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

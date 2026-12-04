@@ -14,5 +14,6 @@ born: { edtf: "-287", calendar: gregorian, precision: year, derived: true, note:
 died: { edtf: "-212", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Encyclopaedia Britannica" }
 relations:
   - { type: lived_in, target: place/siqilliya, note: "Archimedes of Syracuse in Sicily; flagged for review.", sources: [source/fihrist-ibn-al-nadim], confidence: medium }
+  - {type: lived_in, target: place/sicily, note: Archimedes of Syracuse in Sicily; flagged for review., sources: [source/fihrist-ibn-al-nadim], confidence: medium}
 sources: [source/fihrist-ibn-al-nadim]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }

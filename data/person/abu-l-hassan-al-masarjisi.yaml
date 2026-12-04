@@ -50,3 +50,4 @@ relations:
   - { type: traveled_to, target: place/misr, sources: [source/wafayat-ayan], confidence: high, note: "Ibn Khallikan, Wafayat al-A'yan, vol. 4 p. 202: he went with Abu Ishaq al-Marwazi to Egypt" }
   - { type: traveled_to, target: place/hijaz, sources: [source/wafayat-ayan], confidence: medium, note: "Ibn Khallikan, Wafayat al-A'yan, vol. 4 p. 202: he studied jurisprudence in Khurasan, Iraq and the Hijaz" }
   - { type: died_in, target: place/khurasan, sources: [source/shadharat-dhahab], confidence: medium, note: "Ibn al-Imad, Shadharat al-Dhahab, vol. 4 pp. 443-444, quoting al-Isnawi: he went back to Khurasan and died there" }
+  - {type: lived_in, target: place/maghreb, note: Only the record-level region (maghreb) is attested; broad-region edge flagged for review., sources: [source/al-aalam], confidence: low}

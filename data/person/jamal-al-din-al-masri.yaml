@@ -25,6 +25,7 @@ relations:
   - { type: born_in, target: place/misr, confidence: medium, note: "The entry says he was born in Misr (Egypt).", sources: [source/al-aalam] }
   - { type: died_in, target: place/damascus, sources: [source/al-aalam] }
   - { type: student_of, target: person/al-silafi, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/al-aalam]}
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q22933910

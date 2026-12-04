@@ -1,0 +1,28 @@
+id: person/utayba-ibn-abi-lahab
+class: person
+label: { en: "Utayba ibn Abi Lahab", ar: "عتيبة بن أبي لهب" }
+names:
+  - { kind: full, lang: ar, value: "عتيبة بن عبد العزى بن عبد المطلب ⁦(أبي لهب)⁩ الهاشمي" }
+gender: male
+died: { edtf: "0625~", calendar: julian, precision: year, status: legend, note: "تذكر الرواية أنه هلك بالزرقاء في طريق الشام وقد أكله ذئب — خبر فيه مبالغة ويُسجل بحذر.", sources: [source/ibn-sad-tabaqat-bewley] }
+roles: []
+traditions: []
+summary:
+  en: "A son of Abu Lahab married to the Prophet's daughter Umm Kulthum; he divorced her on his father's orders before the marriage was consummated, and the tradition tells of his dying on the road to Syria, mauled by a lion — a report of legendary colouring."
+  ar: "ابن أبي لهب تزوج ابنة النبي أم كلثوم فطلّقها بأمر أبيه قبل الدخول بها؛ وتذكر الرواية هلاكه بالزرقاء في طريق الشام وقد فرسه الأسد — وهو خبر فيه من مبالغة القصص."
+wings: [people]
+themes: [family-marriage-kinship]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: opponent, toward: person/muhammad, status: tradition, note: "طلّق أم كلثوم بأمر أبيه وأبلّ وأظهر ما ساء النبي.", sources: [source/ibn-sad-tabaqat-bewley] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
+relations:
+  - { type: lived_in, target: place/mecca, sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: died_in, target: place/zarqa, confidence: low, end: { edtf: "0625~" }, note: "يُروى هلاكه بالزرقاء في طريق الشام؛ خبر ذو صبغة أسطورية.", sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: child_of, target: person/abu-lahab, sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: member_of, target: group/banu-hashim }
+sources: [source/ibn-sad-tabaqat-bewley]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }

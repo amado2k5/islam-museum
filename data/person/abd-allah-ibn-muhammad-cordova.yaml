@@ -38,6 +38,7 @@ provenance:
 status: { review: published, generated_by: "Claude Code (claude-haiku-5-5)" }
 relations:
   - {sources: [source/nafh-tib-maqqari], target: place/cordoba, type: ruled_over}
+  - {type: lived_in, target: place/damascus, note: Court/dynasty seat inferred from dynastic affiliation in record; flagged for review., sources: [source/encyclopaedia-of-islam-2], confidence: low}
 external_ids: {wikidata: Q307680, viaf: "288731044" }
 names:
   - {kind: alternate, value: عبد الله بن محمد الأموي}

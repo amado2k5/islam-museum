@@ -30,8 +30,18 @@ relations:
   - { type: member_of, target: group/quraysh }
   - { type: participated_in, target: event/fath-mecca-proscribed-persons, role: pardoned-person, sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa] }
+  - {type: born_in, target: place/mecca, confidence: medium, note: Of Banu Amir ibn Lu'ayy of Quraysh in Mecca., sources: [source/ibn-hisham-saqqa]}
+  - {type: lived_in, target: place/medina, note: Lived in Medina as a scribe of revelation before his apostasy and flight., sources: [source/ibn-hisham-saqqa]}
+  - {type: ruler_of, target: place/egypt, start: {edtf: "0646~", calendar: julian, precision: year}, end: {edtf: "0656~", calendar: julian, precision: year}, note: Governor of Egypt under Umar and Uthman; commanded the fleet at the Battle of the Masts., sources: [source/tabaqat-ibn-sad]}
+  - {type: lived_in, target: place/egypt, start: {edtf: "0646~", calendar: julian, precision: year}, end: {edtf: "0656~", calendar: julian, precision: year}, sources: [source/tabaqat-ibn-sad]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 51–52", generated_by: "Devin (SWE-2 Flash High)", run: "prose-fill-persons-batch51" , localization: {"generated_by":"Copilot SDK in VS Code","model":"unknown","run":"explorer-third-40-stories-2026-11-04","source":"Urdu label and concise summary restated from this existing Arabic/English museum record and its defined sources; no new facts or source-page research."}, model: "SWE-2 Flash High"}
 external_ids: { wikidata: "Q423552" }
-sources: [source/ibn-hisham-saqqa, source/ibn-hajar-isaba]
+sources:
+- source/ibn-hisham-saqqa
+- source/ibn-hajar-isaba
+- source/tabaqat-ibn-sad
 importance: 2
-status: { review: published, completeness: 3 }
+status:
+  review: published
+  completeness: 3
+  generated_by: Devin; mined from Ibn Hisham juz' 4 pp. 51–52; Devin person-place enrichment

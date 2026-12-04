@@ -34,3 +34,4 @@ status:
   completeness: 1
 relations:
   - { type: lived_in, target: place/khwarizm, note: "Place association from the person's nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.", sources: [source/al-aalam], confidence: low }
+  - {type: lived_in, target: place/khwarazm, note: 'Place association from the person''s nisba/name ⁦(الخوارزمي)⁩; denotes association, not proven residence.', sources: [source/al-aalam], confidence: low}

@@ -1,0 +1,16 @@
+id: place/fossanova
+class: place
+kind: site
+label: { en: "Fossanova Abbey", ar: "دير فوسانوفا" }
+summary:
+  en: "Cistercian abbey near Priverno in the Lazio plain; Thomas Aquinas died there on 7 March 1274 while travelling to the Council of Lyon."
+  ar: "دير سسترسي قرب بريفرنو في سهول لاتسيو؛ توفي فيه توما الأكويني في 7 مارس 1274م وهو في طريقه إلى مجمع ليون."
+wings: [place]
+regions: [andalus-europe]
+coordinates: [41.539, 13.196]
+coordinate_precision: site
+coordinate_note: "Abbey of Fossanova, near Priverno."
+external_ids: { wikidata: Q1438364 }
+sources: [source/sep-aquinas]
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

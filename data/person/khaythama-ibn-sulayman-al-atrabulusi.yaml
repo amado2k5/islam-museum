@@ -27,6 +27,7 @@ story_roles:
 aliases: [person/khaythama-ibn-sulayman-al-atrabulsi]
 relations:
   - { type: lived_in, target: place/tripoli-al-sham, confidence: medium, note: "The nisba al-Atrabulusi and the encyclopaedia place him at Tripoli in al-Sham; Ibn al-Imad calls him the muhaddith of al-Sham (vol. 4 p. 232). The earlier link to Tripoli in Greece was a misreading.", sources: [source/mawsuat-a3lam-ulama-adaba, source/shadharat-dhahab] }
+  - {type: lived_in, target: place/tripoli-greece, confidence: low, note: Associated with Tripoli per the record's own summary text; relation type pending review., sources: [source/mawsuat-a3lam-ulama-adaba]}
 external_ids:
   wikidata: Q63930705
   openiti: "0343IbnSulaymanAtrabulusi"

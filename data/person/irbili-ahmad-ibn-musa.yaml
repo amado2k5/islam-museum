@@ -26,6 +26,7 @@ relations:
   - { type: born_in, target: place/mosul, confidence: high, note: "Born at Mosul in 575 AH (Ibn Khallikan vol. 1 p. 109).", sources: [source/wafayat-ayan] }
   - { type: died_in, target: place/mosul, confidence: high, note: "Taught at the al-Qahiriyya madrasa at Mosul from 617 AH until his death (Ibn Khallikan vol. 1 p. 108).", sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/irbil, confidence: medium, note: "Of Irbil origin; taught at the madrasa of the lord of Irbil from 610 AH (Ibn Khallikan vol. 1 p. 108).", sources: [source/wafayat-ayan] }
+  - {type: lived_in, target: place/mosul, confidence: low, note: Associated with الموصل per the record's own summary text; relation type pending review., sources: [source/mawsuat-a3lam-ulama-adaba]}
 sources: [source/mawsuat-a3lam-ulama-adaba, source/wafayat-ayan]
 status:
   review: published

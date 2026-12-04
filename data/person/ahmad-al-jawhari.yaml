@@ -36,3 +36,4 @@ died: { edtf: "1768", hijri: "1182", calendar: gregorian, precision: year, deriv
 born: { edtf: "1685", hijri: "1096", calendar: gregorian, precision: year, derived: true, sources: [source/alam-zirikli-dar-al-ilm-2002], note: "Al-Zirikli, al-A'lam vol. 1 p. 112: 1096 AH = 1685 CE." }
 relations:
   - { type: lived_in, target: place/misr, note: "Al-Zirikli, al-A'lam vol. 1 p. 112: an Egyptian scholar of al-Azhar (the card had Arabia).", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
+  - {type: lived_in, target: place/jazirat-al-arab, note: Only the record-level region (arabia) is attested; broad-region edge flagged for review., sources: [source/al-aalam], confidence: low}

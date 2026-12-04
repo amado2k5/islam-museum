@@ -42,6 +42,7 @@ died:
 relations:
   - { type: born_in, target: place/arta, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-hoca-ishak-efendi] }
   - { type: died_in, target: place/suways, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-hoca-ishak-efendi] }
+  - {type: died_in, target: place/suez, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-hoca-ishak-efendi]}
 faith:
   - value: unknown
     basis: unknown

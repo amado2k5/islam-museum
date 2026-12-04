@@ -10,6 +10,9 @@ names:
 - kind: full
   lang: ar
   value: نعيم بن عبد الله بن أسيد بن عبد بن عوف بن عويج بن عدي بن كعب القرشي العدوي، المعروف بالنحّام
+- kind: full
+  lang: ar
+  value: نعيم بن عبد الله النحام القرشي المطلبي
 gender: male
 roles:
 - companion
@@ -42,10 +45,18 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
+- value: sunni
+  basis: tradition
+  note: Early Muslim; recorded under the museum's Sunni frame (docs/scope.md).
 died: { edtf: "0629", hijri: "0008", calendar: julian, precision: year, status: tradition, derived: true, note: "Killed at Mu'ta in the Prophet's lifetime (al-Isaba p. 1519); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
 relations:
-
-- { type: lived_in, target: place/mecca, confidence: low, note: "The only place named in the record; specific residence or role there is assumed from context but not separately documented.", sources: [source/ibn-hajar-isaba] }
+- type: lived_in
+  target: place/mecca
+  confidence: low
+  note: The only place named in the record; specific residence or role there is assumed from context but not separately documented.
+  sources:
+  - source/ibn-hajar-isaba
+  - source/mubarakpuri-raheeq
 - type: member_of
   target: group/banu-adi
   sources:
@@ -56,9 +67,17 @@ relations:
   - source/ibn-hajar-isaba
 - type: participated_in
   target: event/battle-of-mutah
-  note: "al-Isaba p. 1519"
-  sources: [source/ibn-hajar-isaba]
-
+  note: al-Isaba p. 1519
+  sources:
+  - source/ibn-hajar-isaba
+- type: lived_in
+  target: place/medina
+  confidence: medium
+  note: Emigrated to Medina; the record of his later life is thin.
+  sources:
+  - source/mubarakpuri-raheeq
+- type: member_of
+  target: group/early-muslims
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 8888، ص 1519
@@ -67,6 +86,9 @@ provenance:
   run: prose-fill-persons-batch46
 sources:
 - source/ibn-hajar-isaba
+- source/mubarakpuri-raheeq
+- source/tabaqat-ibn-sad
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment

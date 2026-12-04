@@ -15,6 +15,7 @@ died: { edtf: "644~", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/jabala, confidence: low, note: "Associated with جبلة per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/first-crossing-of-darb-baghras, role: "القاطع عند طائفة", sources: [source/futuh-buldan-maarif-1407] }
+  - {type: lived_in, target: place/gabala, confidence: low, note: Associated with جبلة per the record's own summary text; relation type pending review., sources: [source/futuh-buldan-maarif-1407]}
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 224–225"

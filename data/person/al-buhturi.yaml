@@ -28,3 +28,4 @@ relations:
   - { type: born_in, target: place/manbij, note: "Ibn Khallikan, Wafayat al-A'yan vol. 6 p. 21; al-Zirikli, al-A'lam vol. 8 p. 121: born at Manbij (some say at Zardafna, a village of its district).", sources: [source/wafayat-ayan, source/al-aalam] }
   - { type: lived_in, target: place/baghdad, note: "Ibn Khallikan, Wafayat al-A'yan vol. 6 p. 21: stayed in Baghdad a long time.", sources: [source/wafayat-ayan] }
   - { type: died_in, target: place/manbij, note: "Ibn Khallikan, Wafayat al-A'yan vol. 6 p. 28 and al-Zirikli, al-A'lam vol. 8 p. 121: died at Manbij (one report says Aleppo).", sources: [source/wafayat-ayan, source/al-aalam] }
+  - {type: lived_in, target: place/basra, note: 'Place association from the person''s nisba/name ⁦(البصري)⁩; denotes association, not proven residence.', sources: [source/tarikh-khulafa-minhaj-1434, source/muruj-al-dhahab], confidence: low}

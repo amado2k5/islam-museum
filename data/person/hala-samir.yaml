@@ -18,6 +18,7 @@ wings: [people, living]
 born: { edtf: "1974", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Contemporary media profile" }
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with مصر per the record's own text; relation type pending review.", sources: [source/youtube-hala-samir] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Associated with مصر per the record's own text; relation type pending review., sources: [source/youtube-hala-samir]}
 faith:
   - value: unknown
     basis: unknown

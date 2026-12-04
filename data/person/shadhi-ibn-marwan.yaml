@@ -22,6 +22,8 @@ relations:
   - { type: lived_in, target: place/dvin, sources: [source/wafayat-ayan] }
   - { type: died_in, target: place/tikrit, sources: [source/wafayat-ayan] }
   - { type: lived_in, target: place/baghdad, sources: [source/wafayat-ayan] }
+  - {type: born_in, target: place/baghdad, sources: [source/wafayat-ayan], confidence: low, note: 'ar: ''جد صلاح الدين؛ من دوين في آخر عمل أذربيجان، أكراد روادية من بطن الهذبانية، أخذ ولديه شيركوه وأيوب إلى بغد'}
+  - {type: lived_in, target: place/baniya, sources: [source/wafayat-ayan], confidence: low, note: 'ar: ''جد صلاح الدين؛ من دوين في آخر عمل أذربيجان، أكراد روادية من بطن الهذبانية، أخذ ولديه شيركوه وأيوب إلى بغد'}
 provenance:
   layer: own-research
   source: "Ibn Khallikan, Wafayat al-A'yan, p. 140 and vol. 1 p. 255"

@@ -14,6 +14,9 @@ names:
 - kind: kunya
   lang: ar
   value: أم كلثوم
+- kind: full
+  lang: ar
+  value: أم كلثوم بنت محمد بن عبد الله
 gender: female
 died:
   edtf: "0630-11"
@@ -25,6 +28,7 @@ died:
   sources:
   - source/ibn-hajar-isaba
   - source/nisa-hawl-alrasul
+  - source/ibn-sad-tabaqat-bewley
 roles:
 - companion
 traditions:
@@ -54,22 +58,46 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكرت في كتب الصحابة؛ تُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
+- value: sunni
+  basis: tradition
+  note: ابنة النبي؛ يسجَّل في الإطار السني للمتحف (docs/scope.md).
 relations:
-- { type: born_in, target: place/mecca, sources: [source/wikidata], confidence: medium, note: "Wikidata P19 place of birth (Wikidata Q5806)" }
-- { type: died_in, target: place/medina, sources: [source/wikidata], confidence: medium, note: "Wikidata P20 place of death (Wikidata Q35484)" }
-- { type: buried_in, target: place/al-baqi, sources: [source/wikidata], confidence: medium, note: "Wikidata P119 place of burial (Wikidata Q154204)" }
+- type: born_in
+  target: place/mecca
+  sources:
+  - source/wikidata
+  - source/ibn-sad-tabaqat-bewley
+  confidence: medium
+  note: Wikidata P19 place of birth (Wikidata Q5806)
+- type: died_in
+  target: place/medina
+  sources:
+  - source/wikidata
+  - source/ibn-sad-tabaqat-bewley
+  confidence: medium
+  note: Wikidata P20 place of death (Wikidata Q35484)
+- type: buried_in
+  target: place/al-baqi
+  sources:
+  - source/wikidata
+  - source/ibn-sad-tabaqat-bewley
+  confidence: medium
+  note: Wikidata P119 place of burial (Wikidata Q154204)
 - type: child_of
   target: person/muhammad
   sources:
   - source/ibn-hajar-isaba
+  - source/ibn-sad-tabaqat-bewley
 - type: child_of
   target: person/khadija
   sources:
   - source/ibn-hajar-isaba
+  - source/ibn-sad-tabaqat-bewley
 - type: spouse_of
   target: person/uthman-ibn-affan
   sources:
   - source/ibn-hajar-isaba
+  - source/ibn-sad-tabaqat-bewley
 - type: sibling_of
   target: person/fatima
   sources:
@@ -82,6 +110,20 @@ relations:
   target: person/ruqayya-bint-muhammad
   sources:
   - source/ibn-hajar-isaba
+- type: lived_in
+  target: place/mecca
+  end:
+    edtf: "0624~"
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- type: lived_in
+  target: place/medina
+  start:
+    edtf: "0624~"
+  end:
+    edtf: '0630'
+  sources:
+  - source/ibn-sad-tabaqat-bewley
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 12269، ص 2031 ⁦(تراجم النساء)⁩
@@ -96,7 +138,16 @@ sources:
 - source/ibn-hisham-sira
 - source/fath-al-bari
 - source/islamenc
+- source/ibn-sad-tabaqat-bewley
 importance: 2
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment
+born:
+  edtf: "0603~"
+  calendar: julian
+  precision: year
+  status: tradition
+  sources:
+  - source/ibn-sad-tabaqat-bewley

@@ -15,6 +15,7 @@ died: { edtf: "735~", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with Egypt per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
   - { type: participated_in, target: event/conquest-of-egypt, role: "متلقّي كتاب العنوة", sources: [source/futuh-buldan-maarif-1407] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Associated with Egypt per the record's own summary text; relation type pending review., sources: [source/futuh-buldan-maarif-1407]}
 provenance:
   layer: own-research
   source: "فتوح البلدان ⁦(ط مؤسسة المعارف 1407هـ/1987م)⁩ ص 305"

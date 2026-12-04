@@ -1,0 +1,26 @@
+id: person/dhuayb-al-dili
+class: person
+label: { en: "Dhu'ayb al-Dili", ar: "ذؤيب الديلي" }
+names:
+  - { kind: full, lang: ar, value: "ذؤيب بن الأسود بن رزن الديلي البكري الكناني" }
+gender: male
+died: { edtf: "06XX", calendar: julian, precision: century, status: tradition, note: "Killed by Khuza'a at Arafa in the blood-feud of Banu Bakr and Khuza'a before Islam; the year is not recorded.", sources: [source/ibn-hisham-saqqa] }
+summary:
+  en: "One of the three sons of al-Aswad ibn Razn of Banu al-Dil — Salma, Kulthum and Dhu'ayb — the pride of Banu Kinana, whom Khuza'a killed at Arafa in the pre-Islamic feud that later shaped the al-Watir clash before the Conquest."
+  ar: "أحد بني الأسود بن رزن الديلي الثلاثة — سلمى وكلثوم وذؤيب — مفخر بني كنانة وأشرافهم؛ قتلتهم خزاعة بعرفة في الثأر الجاهلي الذي كان سبب ما جرى بين بكر وخزاعة بالوتير."
+wings: [people]
+themes: [wars-and-campaigns]
+periods: [period/pre-islamic-arabia]
+regions: [arabia]
+story_roles:
+  - { role: victim, status: tradition, note: "Killed with his brothers at Arafa by Khuza'a before Islam.", sources: [source/ibn-hisham-saqqa] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, note: "A pre-Islamic figure of Banu Bakr ibn Kinana." }
+relations:
+  - { type: died_in, target: place/arafa, note: "Killed with his brothers Salma and Kulthum at Arafa, outside Mecca, by Khuza'a before Islam.", sources: [source/ibn-hisham-saqqa] }
+  - { type: lived_in, target: place/mecca, confidence: medium, note: "Of Banu al-Dil ibn Bakr ibn Kinana, who dwelt in the lands around lower Mecca and the Watir.", sources: [source/ibn-hisham-saqqa] }
+  - { type: member_of, target: group/banu-al-dil }
+  - { type: member_of, target: group/banu-bakr }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment; Ibn Ishaq's causes-of-the-Conquest narrative via Ibn Hisham (juz' 4)" }
+sources: [source/ibn-hisham-saqqa]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

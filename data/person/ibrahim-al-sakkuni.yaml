@@ -22,6 +22,8 @@ periods: [period/crusades-ayyubid-mamluk]
 relations:
   - { type: born_in, target: place/al-qatif, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/al-qatif, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
+  - {type: born_in, target: place/qatif, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
+  - {type: died_in, target: place/qatif, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
 sources: [source/al-aalam]
 external_ids:
   wikidata: Q102249217

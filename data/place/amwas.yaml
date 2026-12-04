@@ -21,5 +21,17 @@ provenance:
 coordinates: [31.8392, 34.9894]
 coordinate_precision: site
 coordinate_note: "Geocoded in the residual-places pass (Gemini-assisted, founder-authorized)."
-sources: [source/futuh-buldan-maarif-1407, source/mujam-al-buldan-sader-1995]
+sources:
+- source/futuh-buldan-maarif-1407
+- source/mujam-al-buldan-sader-1995
+- source/tabari-donner-1993
+- source/ibn-sad-tabaqat-bewley
+- source/geonames-gazetteer
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 High)" }
+
+historical_names:
+- name: Emmaus Nicopolis
+  lang: en
+
+external_ids:
+  wikidata: Q2291435

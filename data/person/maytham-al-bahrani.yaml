@@ -36,6 +36,7 @@ status:
 died: { edtf: "1282~", hijri: "0681~", calendar: gregorian, precision: year, status: tradition, derived: true, note: "al-Zirikli prints 'after 681 AH = after 1282 CE'; no exact year is given.", sources: [source/al-aalam] }
 relations:
   - { type: traveled_to, target: place/iraq, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/hijaz, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/al-aalam]}
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, vol. 7 p. 336 (entry read in the OpenITI/Shamela text)"

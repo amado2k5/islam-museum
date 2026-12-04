@@ -31,5 +31,14 @@ relations:
   - { type: lived_in, target: place/zabid, note: "Place association from the person's nisba/name ⁦(الزبيدي)⁩; denotes association, not proven residence.", sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/mukhtasar-sirat-al-rasul-al-najdi], confidence: low }
   - { type: member_of, target: group/quraysh }
   - { type: participated_in, target: event/hilf-al-fudul, role: "المطلوب إلى حق الزبيدي", sources: [source/mubarakpuri-raheeq] }
-sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/mukhtasar-sirat-al-rasul-al-najdi]
-status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum p. 60" }
+  - {type: born_in, target: place/mecca, confidence: medium, note: Of Banu Sahm of Quraysh in Mecca., sources: [source/ibn-hisham-sira]}
+  - {type: died_in, target: place/mecca, confidence: medium, note: Died at Mecca shortly before Badr by the common report., sources: [source/ibn-sad-tabaqat-bewley]}
+sources:
+- source/mubarakpuri-raheeq
+- source/ibn-hisham-sira
+- source/mukhtasar-sirat-al-rasul-al-najdi
+- source/ibn-sad-tabaqat-bewley
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum p. 60; Devin person-place enrichment

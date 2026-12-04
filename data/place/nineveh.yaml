@@ -14,10 +14,23 @@ regions: [levant-iraq]
 coordinates: [36.3594, 43.1528]
 coordinate_precision: site
 wings: [place]
-external_ids: { wikidata: "Q5680", pleiades: "874621" }
-sources: [source/futuh-buldan-maarif-1407, source/geonames-gazetteer, source/pleiades, source/mujam-al-buldan-sader-1995]
-status: { review: draft, completeness: 1 }
+external_ids:
+  wikidata: Q5680
+  pleiades: '874621'
+  geonames: '90180'
+sources:
+- source/futuh-buldan-maarif-1407
+- source/geonames-gazetteer
+- source/pleiades
+- source/mujam-al-buldan-sader-1995
+- source/mubarakpuri-raheeq
+status:
+  review: draft
+  completeness: 1
+  generated_by: Devin person-place enrichment
 provenance:
   layer: own-research
   generated_by: "Devin (SWE-2 High)"
   extraction_flow: "Apple Vision OCR -> manual extraction"
+
+coordinate_note: Mound of the ruins of Nineveh opposite Mosul.

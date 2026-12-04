@@ -37,14 +37,16 @@ relations:
   - { type: signed, target: event/treaty-of-hudaybiyya, role: signatory-for-quraysh, sources: [source/ibn-ishaq-guillaume] }
   - { type: converted_under, target: person/muhammad, start: { edtf: "0630" }, sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: member_of, target: group/quraysh, note: "of Banu Abd Shams ibn Abd Wudd (al-Isaba p. 630)", sources: [source/ibn-hajar-isaba] }
-
+  - {type: lived_in, target: place/mecca, sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids:
   wikidata: Q1440361
   viaf: "90051530"
 sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/watt-1956-medina, source/ibn-hisham-saqqa, source/nihayat-al-arab-nuwayri-vol3-scan, source/ibn-hajar-isaba, source/wikidata, source/tdv-suheyl-b-amr]
 importance: 2
-status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
-
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; 2026-10-11; Devin person-place enrichment
 education:
   levels: [sprouts, explorers, scholars]
   flagged_for_kids: true

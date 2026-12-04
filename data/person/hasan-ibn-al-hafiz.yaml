@@ -29,6 +29,7 @@ relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with Egypt per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
   - { type: child_of, target: person/al-hafiz-fatimid, sources: [source/shadharat-dhahab] }
   - { type: died_in, target: place/misr, sources: [source/al-aalam] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Associated with Egypt per the record's own summary text; relation type pending review., sources: [source/shadharat-dhahab]}
 provenance:
   layer: own-research
   source: "al-Zirikli, al-A'lam, vol. 2 p. 198; Ibn al-Imad, Shadharat al-Dhahab, vol. 6 p. 148"

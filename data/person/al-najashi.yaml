@@ -35,8 +35,12 @@ provenance:
 status:
   review: draft
   completeness: 3
+  generated_by: Devin; al-Raheeq al-Makhtum pp. 92-98; Devin person-place enrichment
 relations:
   - { type: born_in, target: place/baghdad, note: "Wikidata Q1530 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: died_in, target: place/samarra, note: "Wikidata Q170047 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: lived_in, target: place/abbasid-caliphate, note: "Wikidata Q12536 (P27); corroboration recommended.", sources: [source/wikidata], confidence: medium }
   - { type: lived_in, target: place/baghdad, confidence: high, note: "al-Zirikli, al-A'lam, vol. 1 p. 172: he was from the people of Baghdad", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: ruler_of, target: place/aksum, note: The Negus — ruler of the Aksumite kingdom in the Prophet's lifetime; tradition names him Ashama ibn Abjar., sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira]}
+  - {type: lived_in, target: place/aksum, sources: [source/ibn-hisham-sira]}
+  - {type: died_in, target: place/aksum, confidence: medium, note: 'Died in Abyssinia; tradition dates his death to about 9 AH, after which the Prophet prayed for him in absentia.', sources: [source/mubarakpuri-raheeq]}

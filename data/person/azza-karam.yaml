@@ -27,6 +27,7 @@ born:
   sources: [source/wikidata-azza-karam]
 relations:
   - { type: born_in, target: place/misr, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata-azza-karam] }
+  - {type: born_in, target: place/egypt, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata-azza-karam]}
 faith:
   - value: unknown
     basis: unknown

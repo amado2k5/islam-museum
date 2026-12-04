@@ -12,6 +12,7 @@ summary:
 wings: [people]
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Maria the Copt, alchemical author named for Egypt per the record's own summary.", sources: [source/fihrist-ibn-al-nadim] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: 'Maria the Copt, alchemical author named for Egypt per the record''s own summary.', sources: [source/fihrist-ibn-al-nadim]}
 sources: [source/fihrist-ibn-al-nadim]
 status:
   review: published

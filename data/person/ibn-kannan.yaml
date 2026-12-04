@@ -23,6 +23,7 @@ born: { edtf: "1663", hijri: "1074", calendar: gregorian, precision: year, note:
 died: { edtf: "1740", hijri: "1153", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: al-A'lam Confirmed on 13 November 2026 against Wikidata Q29360046 (P570, a statement with a reference), item revision 2533308841.", sources: [source/wikidata] }
 relations:
   - { type: lived_in, target: place/damascus, confidence: medium, note: "Called one of the scholars of Damascus; the entry gives no place of birth or death (al-A'lam vol. 6 p. 323).", sources: [source/al-aalam] }
+  - {type: lived_in, target: place/iraq, confidence: low, note: Active in this region per the record's own regions field; coarse association pending a precise place., sources: [source/al-aalam]}
 sources: [source/al-aalam, source/wikidata]
 external_ids:
   wikidata: Q29360046

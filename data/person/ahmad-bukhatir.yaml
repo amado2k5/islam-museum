@@ -37,3 +37,4 @@ occupations:
     sources: [source/wikidata]
 relations:
   - { type: lived_in, target: place/united-arab-emirates, note: "From text: Emirati (nationality adjective); broad association, flagged for review.", sources: [source/wikidata], confidence: low }
+  - {type: lived_in, target: place/uae, note: 'From text: Emirati (nationality adjective); broad association, flagged for review.', sources: [source/wikidata], confidence: low}

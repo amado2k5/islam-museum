@@ -88,6 +88,17 @@ faith:
 relations:
 - type: born_in
   target: place/mecca
+- type: lived_in
+  target: place/mecca
+  note: A chief of Banu Nawfal in Mecca.
+  sources:
+  - source/ibn-ishaq-guillaume
+- type: traveled_to
+  target: place/taif
+  confidence: medium
+  note: His granting of protection to the Prophet is tied to the Prophet's return from the Ta'if journey.
+  sources:
+  - source/mubarakpuri-raheeq
 - type: died_in
   target: place/mecca
 - type: member_of

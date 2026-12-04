@@ -31,7 +31,17 @@ relations:
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/quraysh, note: "of Banu Taym, father of Abu Bakr (al-Isaba p. 1007)", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/conquest-of-mecca, note: "embraced Islam on the day of the conquest (al-Isaba p. 1007)", sources: [source/ibn-hajar-isaba] }
+  - {type: born_in, target: place/mecca, confidence: medium, note: Of Banu Taym ibn Murra of Quraysh in Mecca., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: lived_in, target: place/mecca, sources: [source/ibn-hisham-saqqa]}
+  - {type: died_in, target: place/mecca, confidence: low, note: Reports place his death about 14 AH; the place is given as Mecca in the common account., sources: [source/ibn-sad-tabaqat-bewley]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 p. 48", generated_by: "Devin (SWE-2 Flash High)", model: "SWE-2 Flash High", run: "prose-fill-persons-batch51" }
 external_ids: { wikidata: "Q7902721" }
-sources: [source/ibn-hisham-saqqa, source/assabile-ahmed-abdussalam, source/ibn-hajar-isaba]
-status: { review: published, completeness: 3 }
+sources:
+- source/ibn-hisham-saqqa
+- source/assabile-ahmed-abdussalam
+- source/ibn-hajar-isaba
+- source/ibn-sad-tabaqat-bewley
+status:
+  review: published
+  completeness: 3
+  generated_by: Devin; mined from Ibn Hisham juz' 4 p. 48; Devin person-place enrichment

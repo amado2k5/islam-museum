@@ -22,6 +22,7 @@ faith:
     basis: tradition
 relations:
   - { type: lived_in, target: place/misr, confidence: low, note: "Associated with Egypt per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
+  - {type: lived_in, target: place/egypt, confidence: low, note: Associated with Egypt per the record's own summary text; relation type pending review., sources: [source/shadharat-dhahab]}
 sources: [source/shadharat-dhahab]
 status:
   review: published

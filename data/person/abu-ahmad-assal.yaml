@@ -48,6 +48,7 @@ relations:
   - { type: traveled_to, target: place/rayy, confidence: high, note: "al-Zirikli, vol. 5 p. 310 (al-Ray).", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: traveled_to, target: place/khuzistan, confidence: high, note: "al-Zirikli, vol. 5 p. 310.", sources: [source/alam-zirikli-dar-al-ilm-2002] }
   - { type: traveled_to, target: place/hijaz, confidence: medium, note: "al-Zirikli, vol. 5 p. 310: took from the shaykhs of the two sanctuaries (al-Haramayn).", sources: [source/alam-zirikli-dar-al-ilm-2002] }
+  - {type: lived_in, target: place/misr, note: 'From text: Egyptian (nationality adjective); broad association, flagged for review.', sources: [source/al-aalam], confidence: low}
 sources: [source/al-aalam, source/alam-zirikli-dar-al-ilm-2002, source/shadharat-dhahab, source/muntazam-ibn-al-jawzi]
 external_ids:
   wikidata: Q106612159

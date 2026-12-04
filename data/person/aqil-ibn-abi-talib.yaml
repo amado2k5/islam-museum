@@ -12,15 +12,65 @@ summary:
 periods: [period/rashidun]
 wings: [people]
 external_ids: { wikidata: "Q2177228", viaf: "86325506" }
-sources: [source/futuh-buldan-maarif-1407, source/taqrib-al-tahdhib, source/wikidata]
-status: { review: draft, completeness: 3 }
+sources:
+- source/futuh-buldan-maarif-1407
+- source/taqrib-al-tahdhib
+- source/wikidata
+- source/ibn-sad-tabaqat-bewley
+- source/ibn-hisham-sira
+status:
+  review: draft
+  completeness: 3
+  generated_by: Devin person-place enrichment
 provenance:
   source: "the record's cited sources (source/futuh-buldan-maarif-1407; source/taqrib-al-tahdhib; source/wikidata); field added 13 November 2026"
   layer: own-research
   generated_by: "Devin (SWE-2 High)"
   extraction_flow: "Apple Vision OCR -> manual extraction"
-died: { edtf: "670~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tahdhib al-Kamal Agrees with Wikidata Q2177228 (P570, a statement without a reference), item revision 2560163185, read on 13 November 2026.", sources: [source/wikidata] }
+died:
+  edtf: "670~"
+  calendar: gregorian
+  precision: year
+  derived: true
+  note: 'Date-enrichment pass; source: Tahdhib al-Kamal Agrees with Wikidata Q2177228 (P570, a statement without a reference), item revision 2560163185, read on 13 November 2026.'
+  sources:
+  - source/wikidata
+  - source/ibn-sad-tabaqat-bewley
+  status: tradition
 relations:
-  - { type: born_in, target: place/mecca, note: "Wikidata Q5806 (P19); corroboration recommended.", sources: [source/wikidata], confidence: medium }
-  - { type: died_in, target: place/medina, note: "Wikidata Q35484 (P20); corroboration recommended.", sources: [source/wikidata], confidence: medium }
+  - {type: born_in, target: place/mecca, note: Wikidata Q5806 (P19); corroboration recommended., sources: [source/wikidata, source/ibn-sad-tabaqat-bewley], confidence: medium}
+  - {type: died_in, target: place/medina, note: Wikidata Q35484 (P20); corroboration recommended., sources: [source/wikidata, source/ibn-sad-tabaqat-bewley], confidence: medium}
   - { type: buried_in, target: place/al-baqi, note: "Wikidata Q154204 (P119); corroboration recommended.", sources: [source/wikidata], confidence: medium }
+  - {type: lived_in, target: place/medina, start: {edtf: "0630~", calendar: julian, precision: year}, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: child_of, target: person/abu-talib}
+  - {type: sibling_of, target: person/ali-ibn-abi-talib}
+  - {type: member_of, target: group/banu-hashim}
+names:
+- kind: full
+  lang: ar
+  value: أبو يزيد عقيل بن أبي طالب بن عبد المطلب
+gender: male
+roles:
+- companion
+traditions:
+- sunni
+- shia-twelver
+themes:
+- family-marriage-kinship
+- battles
+regions:
+- arabia
+story_roles:
+- role: convert
+  status: tradition
+  note: Accepted Islam and migrated to Medina; the timing is reported variously.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+- role: companion
+  status: tradition
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+faith:
+- value: sunni
+  basis: tradition
+  note: Of the Prophet's household; recorded under the museum's Sunni frame (docs/scope.md).

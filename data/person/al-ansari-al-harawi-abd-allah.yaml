@@ -44,3 +44,4 @@ relations:
   - { type: born_in, target: place/herat, note: "Encyclopaedia of Islam, 2nd ed., vol. 1 p. 539: born at Kuhandiz, the citadel of Harat.", sources: [source/encyclopaedia-of-islam-2], confidence: medium }
   - { type: lived_in, target: place/herat, note: "Encyclopaedia of Islam, 2nd ed., vol. 1 p. 539: settled at Harat and taught there.", sources: [source/encyclopaedia-of-islam-2], confidence: medium }
   - { type: died_in, target: place/herat, note: "Encyclopaedia of Islam, 2nd ed., vol. 1 p. 539: died in his birthplace.", sources: [source/encyclopaedia-of-islam-2], confidence: medium }
+  - {type: lived_in, target: place/medina, note: 'Place association from the person''s nisba/name ⁦(الأنصاري)⁩; denotes association, not proven residence.', sources: [source/mawsuat-a3lam-ulama-adaba], confidence: low}

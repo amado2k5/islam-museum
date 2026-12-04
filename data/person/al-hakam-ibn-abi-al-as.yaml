@@ -12,8 +12,14 @@ summary:
 periods: [period/rashidun]
 wings: [people]
 external_ids: { wikidata: "Q1169838" }
-sources: [source/futuh-buldan-maarif-1407]
-status: { review: draft, completeness: 1 }
+sources:
+- source/futuh-buldan-maarif-1407
+- source/ibn-sad-tabaqat-bewley
+- source/ibn-hisham-saqqa
+status:
+  review: draft
+  completeness: 1
+  generated_by: Devin person-place enrichment
 provenance:
   source: "the record's cited sources (source/futuh-buldan-maarif-1407); field added 13 November 2026"
   layer: own-research
@@ -21,4 +27,43 @@ provenance:
   extraction_flow: "Apple Vision OCR -> manual extraction"
 born: { edtf: "569~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Hajar (al-Isabah); al-Zirikli (al-A'lam 2/266)" }
 relations:
-  - { type: lived_in, target: place/taif, note: "Place association from the person's nisba/name ⁦(الثقفي)⁩; denotes association, not proven residence.", sources: [source/futuh-buldan-maarif-1407], confidence: low }
+  - {type: lived_in, target: place/taif, note: 'Place association from the person''s nisba/name ⁦(الثقفي)⁩; denotes association, not proven residence.', sources: [source/futuh-buldan-maarif-1407, source/ibn-sad-tabaqat-bewley], confidence: low}
+  - {type: born_in, target: place/mecca, confidence: medium, note: Of Banu Umayya of Quraysh in Mecca., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: died_in, target: place/taif, confidence: medium, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: member_of, target: group/banu-umayya}
+  - {type: member_of, target: group/quraysh}
+names:
+- kind: full
+  lang: ar
+  value: الحكم بن أبي العاص بن أمية
+gender: male
+died:
+  edtf: "0655~"
+  calendar: julian
+  precision: year
+  status: tradition
+  note: Died at al-Ta'if in the years of the first fitna by the common report.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+roles:
+- notable
+traditions:
+- sunni
+themes:
+- converts-and-leavers
+regions:
+- arabia
+story_roles:
+- role: convert
+  start:
+    edtf: '0630'
+  status: tradition
+  note: Accepted Islam on the day of the conquest of Mecca.
+  sources:
+  - source/ibn-sad-tabaqat-bewley
+faith:
+- value: sunni
+  basis: tradition
+  start:
+    edtf: '0630'
+  note: Late convert; recorded under the museum's Sunni frame (docs/scope.md).

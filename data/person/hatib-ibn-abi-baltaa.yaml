@@ -26,15 +26,27 @@ faith:
 born: { edtf: "586~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Siyar" }
 died: { edtf: "0651", hijri: "0030", calendar: julian, precision: year, status: tradition, derived: true, note: "Died 30 AH in Uthman's caliphate, aged sixty-five (al-Mada'ini per Ibn Abi Khaythama, also al-Tabarani — al-Isaba p. 281); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
 relations:
-  - { type: lived_in, target: place/mecca, confidence: low, note: "Associated with Mecca per the record's own summary text; relation type pending review.", sources: [source/ansab-al-ashraf] }
+  - {type: lived_in, target: place/mecca, confidence: low, note: Associated with Mecca per the record's own summary text; relation type pending review., sources: [source/ansab-al-ashraf, source/ibn-hisham-saqqa]}
   - { type: authored, target: work/hatib-letter-to-quraysh }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa] }
   - { type: member_of, target: group/muhajirun, note: "Badri on the Muslim side; a Lakhmite halif of Banu Asad settled in Mecca (al-Isaba p. 281)", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/battle-of-badr, note: "al-Isaba p. 281", sources: [source/ibn-hajar-isaba] }
+  - {type: lived_in, target: place/medina, note: 'Emigrated to Medina, from which he wrote his letter to Quraysh before the Conquest.', sources: [source/ibn-hisham-saqqa]}
+  - {type: died_in, target: place/medina, confidence: medium, note: The biographical tradition places his death in Medina in the caliphate period; the year is variously given about 30 AH., sources: [source/tabaqat-ibn-sad]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 40–41", generated_by: "Devin (SWE-2 Flash High)", model: "SWE-2 Flash High", run: "prose-fill-persons-batch52" }
 external_ids: { wikidata: "Q1108701" }
-sources: [source/ansab-al-ashraf, source/ibn-hisham-saqqa, source/ibn-ishaq-guillaume, source/sallabi-ali-vol1, source/ibn-hajar-isaba, source/islamenc]
-status: { review: published, completeness: 3 }
+sources:
+- source/ansab-al-ashraf
+- source/ibn-hisham-saqqa
+- source/ibn-ishaq-guillaume
+- source/sallabi-ali-vol1
+- source/ibn-hajar-isaba
+- source/islamenc
+- source/tabaqat-ibn-sad
+status:
+  review: published
+  completeness: 3
+  generated_by: Devin; mined from Ibn Hisham juz' 4 pp. 40–41; place relations added (Devin person-place enrichment)
 occupations:
   - job: job/natiq-rasmi
     kind: primary

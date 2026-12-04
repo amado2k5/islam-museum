@@ -1,0 +1,16 @@
+id: place/yamama
+class: place
+kind: region
+label: { en: "al-Yamama", ar: "اليمامة" }
+summary:
+  en: "The fertile region of central Arabia around al-Kharj, east of the modern Riyadh area; land of Banu Hanifa and site of the Ridda battle of 12 AH (632 CE)."
+  ar: "إقليم وسط الجزيرة العربية الخصيب حوالي الخرج شرق منطقة الرياض الحديثة؛ بلاد بني حنيفة وموقع معركة الردة سنة 12هـ ⁦(632م)⁩."
+wings: [place]
+regions: [arabia]
+coordinates: [24.15, 47.3]
+coordinate_precision: approx
+coordinate_note: "Approximate centre of the historical al-Yamama district (al-Kharj/al-Aflaj area)."
+external_ids: { wikidata: Q1369821 }
+sources: [source/tabari-donner-1993]
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment (person-geo-c)" }
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

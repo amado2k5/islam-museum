@@ -1,0 +1,24 @@
+id: person/jaria-banu-muammal
+class: person
+label: { en: "The slave girl of Banu Mu'ammal", ar: "جارية بني مؤمل" }
+names:
+  - { kind: full, lang: ar, value: "الجارية التي أعتقها أبو بكر من بني مؤمل" }
+gender: female
+floruit: { edtf: "0615~", calendar: julian, precision: decade, status: tradition }
+summary:
+  en: "An enslaved girl of the Meccan clan of Banu Mu'ammal who was being beaten into renouncing her Islam when Abu Bakr bought and freed her among the believing slaves he ransomed."
+  ar: "جارية لبني مؤمل بمكة كانت تُضرب لتفتن عن دينها، فابتاعها أبو بكر وأعتقها ضمن من أعتق من المستضعفين المؤمنين."
+wings: [people]
+themes: [slavery-and-freedom, women]
+periods: [period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: victim, status: tradition, note: "Tortured in Mecca for her Islam until Abu Bakr bought and freed her.", sources: [source/mubarakpuri-raheeq] }
+  - { role: convert, status: tradition, sources: [source/mubarakpuri-raheeq] }
+faith:
+  - { value: sunni, basis: tradition, note: "Early Muslim freedwoman; recorded under the museum's Sunni frame (docs/scope.md)." }
+relations:
+  - { type: lived_in, target: place/mecca, note: "Enslaved in the household of Banu Mu'ammal in Mecca.", sources: [source/mubarakpuri-raheeq] }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment; al-Raheeq's roster of the freed believing slaves" }
+sources: [source/mubarakpuri-raheeq, source/tabaqat-ibn-sad]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

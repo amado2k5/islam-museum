@@ -24,6 +24,7 @@ relations:
   - { type: lived_in, target: place/baghdad, sources: [source/al-aalam, source/muntazam-ibn-al-jawzi] }
   - { type: lived_in, target: place/basra, sources: [source/al-aalam] }
   - { type: lived_in, target: place/wasit, sources: [source/al-aalam] }
+  - {type: born_in, target: place/baghdad, sources: [source/muruj-al-dhahab], confidence: low, note: 'ar: ''ولاه المعتضد القضاء بمدينة السلام سنة ثلاث وثمانين ومائتين وخلع عليه وانتدبه للجانب الشرقي، وهو أبو حازم '}
 sources: [source/muruj-al-dhahab, source/shadharat-dhahab, source/al-aalam, source/muntazam-ibn-al-jawzi]
 status:
   review: published

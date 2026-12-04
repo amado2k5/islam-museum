@@ -26,6 +26,7 @@ relations:
   - { type: member_of, target: group/hawazin }
   - { type: participated_in, target: event/battle-of-hunayn, role: military-adviser, sources: [source/ibn-hisham-saqqa] }
   - { type: participated_in, target: event/expedition-to-awtas, role: killed-leader, sources: [source/ibn-hisham-saqqa] }
+  - {type: died_in, target: place/awtas, note: 'Killed at Awtas after the rout of Hawazin at Hunayn, Shawwal 8 AH.', sources: [source/ibn-hisham-saqqa]}
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 80–82, 93–94", generated_by: "Devin (SWE-2 Flash High)", model: "SWE-2 Flash High", run: "prose-fill-persons-batch52" }
 external_ids: { wikidata: Q4120435 }
 sources: [source/ibn-hisham-saqqa, source/wikidata-durayd-ibn-al-simma]

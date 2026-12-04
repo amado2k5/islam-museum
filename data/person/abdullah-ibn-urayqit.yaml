@@ -25,5 +25,10 @@ died: { edtf: "630~", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: lived_in, target: place/jazirat-al-arab, note: "Only the record-level region (arabia) is attested; broad-region edge flagged for review.", sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari], confidence: low }
   - { type: participated_in, target: event/hijra, role: "الدليل صاحب الراحلتين", sources: [source/mubarakpuri-raheeq] }
+  - {type: lived_in, target: place/mecca, note: 'A Meccan of Banu al-Di''il, hired as guide of the Hijra.', confidence: medium, sources: [source/mubarakpuri-raheeq]}
+  - {type: traveled_to, target: place/medina, start: {edtf: '0622', calendar: julian, precision: year}, end: {edtf: '0622', calendar: julian, precision: year}, note: Guided the Prophet and Abu Bakr on the coastal route to Medina., sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari]}
 sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari]
-status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum p. 166" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum p. 166; Devin person-place enrichment

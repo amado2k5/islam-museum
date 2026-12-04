@@ -42,9 +42,14 @@ relations:
   - { type: related_to, target: person/amr-ibn-al-jamuh, sources: [source/rijal-hawl-al-rasul-muqattam-1994], note: "صهره: زوج أخته هند بنت عمرو؛ دُفنا معاً في قبر واحد بأحد" }
   - { type: member_of, target: group/ansar, note: "al-Isaba p. 921", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/battle-of-uhud, note: "al-Isaba p. 921", sources: [source/ibn-hajar-isaba] }
+  - {type: died_in, target: place/uhud, note: First Muslim killed at Uhud in 625 CE; buried among its martyrs., sources: [source/ibn-sad-tabaqat-bewley, source/mubarakpuri-raheeq]}
+  - {type: buried_in, target: place/uhud, confidence: medium, note: 'Tradition buries the Uhud martyrs where they fell, at the foot of the mountain.', sources: [source/mubarakpuri-raheeq]}
 external_ids: { wikidata: "Q12223557" }
 sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/ibn-sad-tabaqat-bewley, source/sahih-al-bukhari, source/assabile-omar-abdelkafy, source/rijal-hawl-al-rasul-muqattam-1994, source/ibn-hajar-isaba]
-status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 148, 152" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum pp. 148, 152; Devin person-place enrichment
 provenance:
   layer: own-research
   source: "source/ibn-hisham-sira"

@@ -35,9 +35,36 @@ relations:
   - { type: participated_in, target: event/hijra, role: stayed-behind-then-followed, sources: [source/ibn-ishaq-guillaume] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-saqqa, source/ibn-hisham-sira] }
   - { type: exemplifies, target: concept/asma-al-hakam, sources: [source/ibn-sad-tabaqat-bewley] }
+  - {type: lived_in, target: place/medina, start: {edtf: '0622', calendar: julian, precision: year}, end: {edtf: '0656', calendar: julian, precision: year}, sources: [source/madelung-1997]}
+  - {type: lived_in, target: place/kufa, start: {edtf: '0656', calendar: julian, precision: year}, end: {edtf: '0661', calendar: julian, precision: year}, note: Moved the seat of his caliphate to Kufa., sources: [source/madelung-1997]}
+  - {type: ruler_of, target: polity/rashidun-caliphate, start: {edtf: '0656', calendar: julian, precision: year}, end: {edtf: '0661', calendar: julian, precision: year}, note: Fourth caliph., sources: [source/madelung-1997]}
+  - {type: died_in, target: place/kufa, note: Struck by Ibn Muljam in the mosque of Kufa and died of the wound in Ramadan 40 AH / January 661 CE., sources: [source/madelung-1997]}
+  - {type: buried_in, target: place/najaf, note: Sunni and Shia tradition places his grave at Najaf near Kufa; alternative reports place it at the palace in Kufa. Recorded as the common tradition., confidence: medium, sources: [source/madelung-1997]}
+  - {type: traveled_to, target: place/basra, start: {edtf: "0656-12", calendar: julian, precision: month}, end: {edtf: "0656-12", calendar: julian, precision: month}, note: Took Basra after the Battle of the Camel., sources: [source/madelung-1997]}
 external_ids: { wikidata: Q39619, viaf: "34436377", openiti: "0040CaliIbnAbiTalib", biblissima: Q809 }
 sensitivity: contested
-sources: [source/ibn-ishaq-guillaume, source/muruj-al-dhahab, source/fihrist-ibn-al-nadim, source/ibn-hisham-saqqa, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/rahma-lil-alamin, source/sahih-al-bukhari, source/sahih-muslim, source/sallabi-ali-vol1, source/nihayat-al-arab-nuwayri-vol3-scan, source/assabile-omar-abdelkafy, source/tarikh-khalifa-umari-1985, source/assabile-ahmed-abdussalam, source/marifat-sahaba-abu-nuaym, source/encyclopaedia-of-islam-2, source/wikidata, source/openiti-corpus, source/biblissima, source/islamenc]
+sources:
+- source/ibn-ishaq-guillaume
+- source/muruj-al-dhahab
+- source/fihrist-ibn-al-nadim
+- source/ibn-hisham-saqqa
+- source/mubarakpuri-raheeq
+- source/ibn-hisham-sira
+- source/rahma-lil-alamin
+- source/sahih-al-bukhari
+- source/sahih-muslim
+- source/sallabi-ali-vol1
+- source/nihayat-al-arab-nuwayri-vol3-scan
+- source/assabile-omar-abdelkafy
+- source/tarikh-khalifa-umari-1985
+- source/assabile-ahmed-abdussalam
+- source/marifat-sahaba-abu-nuaym
+- source/encyclopaedia-of-islam-2
+- source/wikidata
+- source/openiti-corpus
+- source/biblissima
+- source/islamenc
+- source/madelung-1997
 education:
   did_you_know:
     ar: "كان علي من أوائل من أسلم، ورابع الخلفاء الراشدين؛ بُويع في المدينة سنة ٣٥هـ، وقُتل بالكوفة سنة ٤٠هـ وله ثلاث وستون."

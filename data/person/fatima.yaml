@@ -38,6 +38,8 @@ faith:
 relations:
   - { type: born_in, target: place/mecca }
   - { type: died_in, target: place/medina }
+  - {type: lived_in, target: place/medina, start: {edtf: '0622', calendar: julian, precision: year, status: tradition}, end: {edtf: "0632~", calendar: julian, precision: year, status: tradition}, note: Emigrated to Medina with her father and lived there until her death., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: buried_in, target: place/medina, confidence: medium, note: 'Buried at night in Medina, most reports placing her grave in al-Baqi'' cemetery; its exact spot is not certain.', sources: [source/ibn-sad-tabaqat-bewley]}
   - { type: child_of, target: person/muhammad }
   - { type: child_of, target: person/khadija }
   - { type: spouse_of, target: person/ali-ibn-abi-talib, start: { edtf: "0624~" }, end: { edtf: "0632~" }, sources: [source/ibn-sad-tabaqat-bewley] }

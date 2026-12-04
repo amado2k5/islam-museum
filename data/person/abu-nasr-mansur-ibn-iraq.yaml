@@ -40,6 +40,7 @@ occupations:
 relations:
   - { type: lived_in, target: place/khwarizm, note: "Place association from the person's nisba/name ⁦(خوارزمي)⁩; denotes association, not proven residence.", sources: [source/qanun-masudi-jundi-v1], confidence: low }
   - { type: student_of, target: person/abu-al-wafa-al-buzjani, sources: [source/qanun-masudi-jundi-v1] }
+  - {type: lived_in, target: place/khwarazm, note: 'Place association from the person''s nisba/name ⁦(خوارزمي)⁩; denotes association, not proven residence.', sources: [source/qanun-masudi-jundi-v1], confidence: low}
 sources: [source/qanun-masudi-jundi-v1]
 provenance:
   layer: own-research

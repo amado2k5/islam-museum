@@ -32,7 +32,9 @@ relations:
   - { type: member_of, target: group/ansar, note: "al-Isaba p. 1427", sources: [source/ibn-hajar-isaba] }
   - { type: member_of, target: group/banu-salima, note: "al-Isaba p. 1427", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/battle-of-badr, note: "struck Abu Jahl with his brother Mu'awwaz (al-Isaba p. 1427)", sources: [source/ibn-hajar-isaba] }
-
+  - {type: born_in, target: place/medina, note: An Ansari of Banu Salama in Yathrib., sources: [source/mubarakpuri-raheeq]}
+  - {type: lived_in, target: place/medina, sources: [source/mubarakpuri-raheeq]}
+  - {type: died_in, target: place/medina, confidence: medium, note: Lived on into the caliphate of Uthman; Medina is the presumed place of death., sources: [source/mubarakpuri-raheeq]}
 external_ids: { wikidata: "Q6930662" }
 sources: [source/mubarakpuri-raheeq, source/sahih-al-bukhari, source/mishkat-al-masabih, source/ibn-hajar-isaba]
 status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 204-233 (pp. 220-221)" }

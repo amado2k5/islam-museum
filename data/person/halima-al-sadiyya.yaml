@@ -36,6 +36,8 @@ relations:
   - { type: member_of, target: group/hawazin, note: "Banu Sa'd ibn Bakr is a clan of the Hawazin confederacy.", sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: spouse_of, target: person/al-harith-ibn-abd-al-uzza, note: "يسميه الكتاب زوجها في رواية رضاع النبي ⁦(نساء حول الرسول ص15)⁩.", sources: [source/nisa-hawl-alrasul] }
   - { type: lived_in, target: place/mecca, start: { edtf: "062X" }, note: "Later reports place her in Mecca and Medina.", sources: [source/ibn-sad-tabaqat-bewley] }
+  - {type: lived_in, target: place/bilad-banu-sad, note: 'A Bedouin of Banu Sa''d ibn Bakr in the desert east of Ta''if, where she nursed the infant Muhammad.', sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume]}
+  - {type: traveled_to, target: place/mecca, note: 'Came to Mecca with the foster-mothers seeking infants to nurse, and twice returned the boy Muhammad there.', sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume]}
 external_ids: { wikidata: Q1110872 }
 sources: [source/ibn-sad-tabaqat-bewley, source/ibn-ishaq-guillaume, source/nisa-hawl-alrasul, source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/zad-al-maad, source/assabile-abla-al-kahlawi, source/wikidata-halima-al-sadiyya, source/islamenc]
 status: { review: draft, completeness: 1, generated_by: "Devin; 2026-10-11; Nisa' Hawl al-Rasul pp. 15-19 added by Devin (SWE-2 High), lib-nisa-hawl-rasul" }

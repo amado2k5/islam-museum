@@ -11,20 +11,53 @@ summary:
   fr: "Ubayy ibn Khalaf de Quraysh avait coutume de rencontrer le Prophète à La Mecque et de le menacer, prétendant vouloir le tuer avec un cheval. Le Prophète lui répondait: « Je te tuerai plutôt, si Dieu le veut. » Lorsque le Prophète fut conduit dans la vallée d'Uhud, Ubayy le rattrapa à sa recherche. Le Prophète prit alors la lance d'al-Harith ibn al-Simma et le blessa légèrement au cou. Ubayy retourna à Quraysh en criant: « Muhammad m'a tué ! » et mourut à Sarif sur le chemin du retour vers La Mecque, comme le rapporte Ibn Ishaq (voir Rawd-unuf-wakil, vol. 6, p. 7)."
   tr: "Kureyşli Übeyi bin Halaf, Mekke'de Peygamber ile buluşur ve atını yemleyip öldüreceğiyle tehdit ederdi. Peygamber şöyle cevap verir: 'Aksine, İnşallah seni öldüreceğim.' Peygamber Uhud'da vadide desteklenirken, babam onu ararken yakaladı. Peygamber, al-Haris bin el-Sammah'dan mızrağı aldı, boynuna hafifçe bıçakladı. O da Kureyş'e dönerek şöyle dedi: Muhammed beni öldürdü ve Surif'te, Mekke'ye konvoy sırasında öldü, İbn İshak'ın rivayet ettiği gibi {cite:rawd-unuf-wakil-v6 s. 7}."
   id: "Ubayy ibn Khalaf, dari Quraisy, biasa bertemu Nabi di Mekah dan mengancamnya bahwa dia akan memberi makan kudanya untuk membunuhnya. Nabi menjawab: 'Sebaliknya, aku akan membunuhmu, insya Allah.' Ketika Nabi didukung di lembah Uhud, ayahku menangkapnya sedang mencarinya. Nabi mengambil tombak dari al-Harith ibn al-Sammah, menusuk lehernya dengan ringan. Dia kembali kepada Quraisy dengan berkata: Muhammad membunuhku, dan dia meninggal di Surif saat mereka sedang dikonvoi ke Mekah, seperti yang diceritakan oleh Ibn Ishaq {cite:rawd-unuf-wakil-v6 hlm. 7}."
-died: { edtf: "0625", hijri: "0003", calendar: julian, precision: year, status: tradition, derived: true, note: "مات بسرف وهم قافلون من أحد إلى مكة {cite:rawd-unuf-wakil-v6 p. 7}؛ السنة مشتقة من تاريخ الغزوة.", sources: [source/rawd-unuf-wakil-v6] }
+died:
+  edtf: '0625'
+  hijri: '0003'
+  calendar: julian
+  precision: year
+  status: tradition
+  derived: true
+  note: مات بسرف وهم قافلون من أحد إلى مكة {cite:rawd-unuf-wakil-v6 p. 7}؛ السنة مشتقة من تاريخ الغزوة.
+  sources:
+  - source/rawd-unuf-wakil-v6
+  - source/ibn-ishaq-guillaume
+  - source/ibn-sad-tabaqat-bewley
 wings: [people]
 regions: [arabia]
 periods: [period/prophetic-era]
 story_roles:
   - { role: opponent, status: tradition, start: { edtf: "0625", hijri: "0003", calendar: julian, precision: year, status: tradition, derived: true, sources: [source/rawd-unuf-wakil-v6] }, note: "قاتل المسلمين يوم أحد وطلب النبي في الشعب {cite:rawd-unuf-wakil-v6 p. 7}", sources: [source/rawd-unuf-wakil-v6] }
 relations:
-  - { type: lived_in, target: place/mecca, sources: [source/rawd-unuf-wakil-v6] }
-  - { type: participated_in, target: event/battle-of-uhud, role: "في جيش قريش", sources: [source/rawd-unuf-wakil-v6] }
+  - {type: lived_in, target: place/mecca, sources: [source/rawd-unuf-wakil-v6, source/ibn-ishaq-guillaume]}
+  - {type: participated_in, target: event/battle-of-uhud, role: في جيش قريش, sources: [source/rawd-unuf-wakil-v6, source/ibn-ishaq-guillaume]}
+  - {type: born_in, target: place/mecca, confidence: medium, sources: [source/watt-1953-mecca]}
+  - {type: died_in, target: place/sarif, start: {edtf: "0625-03"}, confidence: medium, note: مات بالصَّرِف من جرح أُحد., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: member_of, target: group/quraysh}
+  - {type: member_of, target: group/banu-jumah}
 provenance:
   layer: own-research
   source: "al-Rawd al-Unuf ed. al-Wakil vol. 6 printed pp. 7-8 (Ibn Ishaq via Ibn Hisham, with Hassan's verses) and 32 (al-Suhayli)"
   generated_by: "Claude Code (OCR-harvest worker A)"
   model: claude-opus-5-5
   run: ocr-harvest-2026-11-04
-sources: [source/rawd-unuf-wakil-v6]
+sources:
+- source/rawd-unuf-wakil-v6
+- source/ibn-ishaq-guillaume
+- source/ibn-sad-tabaqat-bewley
+- source/watt-1953-mecca
 status: { review: published, completeness: 3, generated_by: "Claude Code (OCR-harvest worker A)" }
+
+names:
+- kind: full
+  lang: ar
+  value: أُبيّ بن خلف بن وهب الجمحي
+traditions: []
+themes:
+- anti-muslim-hatred
+- battles
+faith:
+- value: arabian-polytheism
+  basis: documented
+  sources:
+  - source/watt-1953-mecca

@@ -24,3 +24,11 @@ provenance:
   run: prose-gaps-vast-53
 sources: [source/shadharat-dhahab]
 status: { review: published, completeness: 3 }
+
+relations:
+- type: lived_in
+  target: place/sawar
+  confidence: low
+  note: Associated with سوار per the record's own summary text; relation type pending review.
+  sources:
+  - source/shadharat-dhahab

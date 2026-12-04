@@ -48,12 +48,14 @@ relations:
   target: place/suru
   sources:
   - source/alam-zirikli-dar-al-ilm-2002
+  - source/wikidata
   confidence: high
   note: 'al-Zirikli, al-A''lam, vol. 4 p. 106: born in Saruj'
 - type: died_in
   target: place/cairo
   sources:
   - source/alam-zirikli-dar-al-ilm-2002
+  - source/wikidata
   confidence: high
   note: 'al-Zirikli, al-A''lam, vol. 4 p. 106: died in Cairo'
 sources:

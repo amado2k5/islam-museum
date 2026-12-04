@@ -41,11 +41,27 @@ relations:
   - { type: participated_in, target: event/second-migration-to-abyssinia, role: "يُشك في عدّه ضمن المهاجرين", confidence: low, sources: [source/mubarakpuri-raheeq] }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira] }
   - { type: participated_in, target: event/battle-of-siffin, note: "martyred there fighting with Ali (al-Isaba p. 1068)", sources: [source/ibn-hajar-isaba] }
-
+  - {type: born_in, target: place/mecca, confidence: medium, note: Born in Mecca; his father Yasir had come to Mecca from the Ans of Yemen., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: lived_in, target: place/medina, start: {edtf: '0622', calendar: julian, precision: year}, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: died_in, target: place/siffin, note: 'Killed fighting on Ali''s side at Siffin in 37 AH / 657 CE, aged over ninety by tradition.', sources: [source/madelung-1997, source/ibn-sad-tabaqat-bewley]}
+  - {type: buried_in, target: place/siffin, confidence: medium, note: Buried at Siffin where he fell., sources: [source/madelung-1997]}
 external_ids: { wikidata: "Q1110653" }
-sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/muruj-al-dhahab, source/assabile-mosaad-anwar, source/fadail-sahaba-ahmad-wasi-allah-1999, source/usd-ghaba, source/ibn-hajar-isaba, source/islamenc]
+sources:
+- source/mubarakpuri-raheeq
+- source/ibn-hisham-sira
+- source/muruj-al-dhahab
+- source/assabile-mosaad-anwar
+- source/fadail-sahaba-ahmad-wasi-allah-1999
+- source/usd-ghaba
+- source/ibn-hajar-isaba
+- source/islamenc
+- source/ibn-sad-tabaqat-bewley
+- source/madelung-1997
 importance: 2
-status: { review: published, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 90, 94" }
+status:
+  review: published
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum pp. 90, 94; Devin person-place enrichment
 provenance:
   enriched_by: "Claude Code (OCR-harvest worker E), claude-opus-5-5, run ocr-harvest-2026-11-04: added the section on this Companion's chapter in Ahmad's Fada'il al-Sahaba from source/fadail-sahaba-ahmad-wasi-allah-1999"
   layer: own-research

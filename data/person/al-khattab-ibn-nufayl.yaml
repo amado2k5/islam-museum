@@ -1,0 +1,28 @@
+id: person/al-khattab-ibn-nufayl
+class: person
+label: { en: "al-Khattab ibn Nufayl", ar: "الخطاب بن نفيل" }
+names:
+  - { kind: full, lang: ar, value: "الخطاب بن نفيل بن عبد العزى العدوي" }
+gender: male
+died: { edtf: "0624~", calendar: julian, precision: decade, status: tradition, note: "Died in Mecca before his son Umar's caliphate; reports differ on whether he lived into the Medinan era.", sources: [source/ibn-sad-tabaqat-bewley] }
+roles: [notable]
+traditions: [sunni]
+summary:
+  en: "A Qurashi of Banu Adi, father of Umar ibn al-Khattab and of Fatima bint al-Khattab; remembered in the sira among the men of standing in pre-Islamic Mecca."
+  ar: "رجل من قريش من بني عدي، والد عمر بن الخطاب وفاطمة بنت الخطاب؛ يُذكر في السيرة في أعيان مكة قبل الإسلام."
+wings: [people]
+themes: [family-marriage-kinship]
+periods: [period/pre-islamic-arabia, period/prophetic-era]
+regions: [arabia]
+story_roles:
+  - { role: opponent, toward: group/early-muslims, status: tradition, note: "Of the Meccan establishment hostile to the first Muslims; his own household converted.", sources: [source/ibn-sad-tabaqat-bewley] }
+faith:
+  - { value: arabian-polytheism, basis: tradition, sources: [source/ibn-sad-tabaqat-bewley] }
+relations:
+  - { type: born_in, target: place/mecca, confidence: medium, note: "Of Banu Adi of Quraysh in Mecca.", sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: died_in, target: place/mecca, confidence: low, sources: [source/ibn-sad-tabaqat-bewley] }
+  - { type: member_of, target: group/banu-adi }
+  - { type: member_of, target: group/quraysh }
+provenance: { layer: own-research, generated_by: "Devin person-place enrichment" }
+sources: [source/ibn-sad-tabaqat-bewley, source/ibn-hisham-sira]
+status: { review: draft, completeness: 1, generated_by: "Devin person-place enrichment" }

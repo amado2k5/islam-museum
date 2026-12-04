@@ -36,10 +36,23 @@ relations:
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira]}
   - { type: participated_in, target: event/battle-of-badr, note: "al-Isaba p. 904", sources: [source/ibn-hajar-isaba] }
   - { type: participated_in, target: event/battle-of-uhud, note: "wounded at Uhud (al-Isaba p. 904)", sources: [source/ibn-hajar-isaba] }
+  - {type: born_in, target: place/mecca, confidence: medium, note: Of Banu Makhzum of Quraysh in Mecca., sources: [source/ibn-hisham-sira]}
+  - {type: traveled_to, target: place/aksum, note: Migrated to Abyssinia in both early hijras with his wife Umm Salama., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: lived_in, target: place/medina, start: {edtf: '0622', calendar: julian, precision: year}, sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: died_in, target: place/medina, note: Died at Medina in 4 AH of a wound received at Uhud that reopened., sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids: { wikidata: "Q335355" }
-sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira, source/talqih-fuhum-ahl-al-athr, source/mukhtasar-sirat-al-rasul-al-najdi, source/ibn-hajar-isaba]
+sources:
+- source/mubarakpuri-raheeq
+- source/ibn-hisham-sira
+- source/talqih-fuhum-ahl-al-athr
+- source/mukhtasar-sirat-al-rasul-al-najdi
+- source/ibn-hajar-isaba
+- source/ibn-sad-tabaqat-bewley
 importance: 2
-status: { review: draft, completeness: 2, generated_by: "Devin; al-Raheeq al-Makhtum pp. 75-76" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; al-Raheeq al-Makhtum pp. 75-76; Devin person-place enrichment
 provenance:
   layer: own-research
   source: "al-Mubarakpuri, al-Raheeq al-Makhtum pp. 55, 75-76 (al-Mas'udi material on Abu Salama al-Khallal moved to person/abu-salama-al-khallal, 31 Oct 2026)"

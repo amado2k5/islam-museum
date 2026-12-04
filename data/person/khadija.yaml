@@ -55,6 +55,9 @@ relations:
   - { type: participated_in, target: event/boycott-of-banu-hashim }
   - { type: participated_in, target: event/year-of-sorrow }
   - { type: member_of, target: group/sahaba, sources: [source/ibn-hisham-sira]}
+  - {type: buried_in, target: place/jannat-al-mu-alla, confidence: medium, note: Place link from Wikidata; pending a second source., sources: [source/wikidata]}
+  - {type: buried_in, target: place/mecca, note: Buried in the cemetery of al-Hajun (al-Ma'la) in Mecca., sources: [source/ibn-sad-tabaqat-bewley]}
+  - {type: lived_in, target: place/mecca, note: A Qurashi merchant widow of Mecca; she lived there all her life., sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids: { wikidata: "Q42034", viaf: "3836302" }
 sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/lings-1983, source/mubarakpuri-raheeq, source/nisa-hawl-alrasul, source/ibn-hisham-sira, source/fiqh-al-sira-al-ghazali, source/sahih-al-bukhari, source/sahih-muslim, source/assabile-omar-abdelkafy, source/assabile-abla-al-kahlawi, source/assabile-abu-ishaq-alheweny, source/assabile-mosaad-anwar, source/assabile-tareq-al-suwaidan, source/usd-ghaba, source/ibn-hajar-isaba, source/encyclopaedia-of-islam-2, source/wikidata, source/islamenc]
 importance: 1

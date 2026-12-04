@@ -27,6 +27,8 @@ relations:
   - { type: died_in, target: place/aleppo, note: "From text: توفي في سلخ رجب ببلاد حلب ثم نقل تابوت", sources: [source/shadharat-dhahab] }
   - { type: lived_in, target: place/balis, note: "انتقل إلى بالس ونشأ بها {cite:shadharat-dhahab vol. 7 p. 511}؛ al-Zirikli, al-A'lam vol. 2 p. 68: grew up at Balis.", sources: [source/shadharat-dhahab, source/al-aalam], confidence: high }
   - { type: buried_in, target: place/damascus, note: "دفن بجبل قاسيون {cite:shadharat-dhahab vol. 7 p. 511}؛ al-Zirikli, al-A'lam vol. 2 p. 68: on Mount Qasiyun below the Aqabat Dummar.", sources: [source/shadharat-dhahab, source/al-aalam] }
+  - {type: born_in, target: place/mashhad, note: 'From text: ولد بمشهد صفين ثم انتقل إلى بالس ون', sources: [source/shadharat-dhahab]}
+  - {type: traveled_to, target: place/balis, note: 'From text: انتقل إلى بالس ونشأ بها وروى عن يحيى الث', sources: [source/shadharat-dhahab]}
 sources: [source/shadharat-dhahab, source/al-aalam]
 status:
   review: published

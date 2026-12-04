@@ -40,3 +40,4 @@ relations:
   - { type: lived_in, target: place/malaga, note: "al-Zirikli, al-A'lam, vol. 1 pp. 33-34: moved to Malaga", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: lived_in, target: place/ceuta, note: "al-Zirikli, al-A'lam, vol. 1 pp. 33-34: settled in Ceuta until he died", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: died_in, target: place/ceuta, note: "al-Zirikli, al-A'lam, vol. 1 pp. 33-34: settled in Ceuta until he died; the place of death is implied, not stated", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: medium }
+  - {type: lived_in, target: place/medina, note: 'Place association from the person''s nisba/name ⁦(الأنصاري)⁩; denotes association, not proven residence.', sources: [source/al-aalam], confidence: low}

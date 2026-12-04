@@ -32,6 +32,10 @@ relations:
   - { type: ruler_of, target: polity/byzantine-empire, start: { edtf: "0610" }, end: { edtf: "0641" }, sources: [source/kaegi-2003] }
   - { type: corresponded_with, target: person/muhammad, note: "The tradition preserves the Prophet's letter summoning him to Islam.", sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: fought, target: polity/sasanian-empire, start: { edtf: "0622" }, end: { edtf: "0628" }, note: "His victorious counter-invasion ended the Byzantine-Sasanian war.", sources: [source/kaegi-2003] }
+  - {type: ruled_over, target: place/istanbul, note: Constantinople (modern Istanbul) was his capital; he died there in 641 CE., sources: [source/kaegi-2003]}
+  - {type: died_in, target: place/istanbul, note: Died in Constantinople on 11 February 641 CE., sources: [source/kaegi-2003]}
+  - {type: traveled_to, target: place/jerusalem, note: Restored the relic of the True Cross to Jerusalem in 630 CE after the Persian war., sources: [source/kaegi-2003]}
+  - {type: lived_in, target: place/aleppo, start: {edtf: "0636~"}, confidence: medium, note: Withdrew to Antioch and the north after the Yarmuk defeat; his final return to Constantinople followed., sources: [source/kaegi-2003]}
 external_ids:
   wikidata: Q41852
   nomisma: "heraclius"

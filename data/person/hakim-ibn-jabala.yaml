@@ -17,6 +17,7 @@ wings: [people]
 died: { edtf: "656", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Tarikh al-Islam (Camel,  36 AH)" }
 relations:
   - { type: lived_in, target: place/jabala, confidence: low, note: "Associated with جبلة per the record's own summary text; relation type pending review.", sources: [source/futuh-buldan-maarif-1407] }
+  - {type: lived_in, target: place/gabala, confidence: low, note: Associated with جبلة per the record's own summary text; relation type pending review., sources: [source/futuh-buldan-maarif-1407]}
 sources: [source/futuh-buldan-maarif-1407, source/muruj-al-dhahab, source/wafayat-ayan]
 status: { review: draft, completeness: 2 }
 provenance:

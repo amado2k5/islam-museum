@@ -30,5 +30,12 @@ relations:
   - { type: member_of, target: group/quraysh }
   - { type: traveled_to, target: place/taif, note: "Exiled to the hills above Mecca in the al-Ta'if direction by his own people.", sources: [source/ibn-ishaq-guillaume] }
   - { type: died_in, target: place/taif, sources: [source/ibn-ishaq-guillaume] }
+  - {type: born_in, target: place/mecca, sources: [source/ibn-ishaq-guillaume]}
+  - {type: lived_in, target: place/mecca, sources: [source/ibn-ishaq-guillaume]}
+  - {type: traveled_to, target: place/damascus, confidence: medium, note: خرج في طلب الحنيفية إلى الشام والعراق., sources: [source/ibn-ishaq-guillaume]}
+  - {type: traveled_to, target: place/mosul, confidence: medium, note: بلغ الموصل في طلب الدين., sources: [source/ibn-ishaq-guillaume]}
 sources: [source/ibn-ishaq-guillaume, source/ibn-sad-tabaqat-bewley, source/sahih-al-bukhari]
-status: { review: draft, completeness: 2, generated_by: "Devin; 2026-10-11" }
+status:
+  review: draft
+  completeness: 2
+  generated_by: Devin; 2026-10-11; Devin person-place enrichment

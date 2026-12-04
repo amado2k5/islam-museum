@@ -45,9 +45,15 @@ died:
   derived: true
   note: "Corrected to the book: توفي في شهر رمضان سنة ست ومئتين {cite:siyar-alam-nubala-ideas-house ص2539}; the card's 802 CE (186 AH) is the date al-Dhahabi says is not the sounder one {cite:siyar-alam-nubala-ideas-house ص2538}."
 relations:
-  - type: lived_in
-    target: place/medina
-    note: Medina, where the entry places his fatwa and his teaching circle (Siyar, p. 2538).
-    sources:
-      - source/siyar-alam-nubala-ideas-house
-    confidence: high
+- type: lived_in
+  target: place/medina
+  note: Medina, where the entry places his fatwa and his teaching circle (Siyar, p. 2538).
+  sources:
+  - source/siyar-alam-nubala-ideas-house
+  confidence: high
+- type: lived_in
+  target: place/jazirat-al-arab
+  note: Only the record-level region (arabia) is attested; broad-region edge flagged for review.
+  sources:
+  - source/al-aalam
+  confidence: low

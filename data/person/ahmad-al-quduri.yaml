@@ -43,3 +43,4 @@ died: { edtf: "1037", calendar: gregorian, precision: year, derived: true, note:
 relations:
   - { type: born_in, target: place/baghdad, note: "al-Zirikli, al-A'lam, vol. 1 p. 212: born and died in Baghdad (replaces the earlier broad Iran association)", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
   - { type: died_in, target: place/baghdad, note: "al-Zirikli, al-A'lam, vol. 1 p. 212", sources: [source/alam-zirikli-dar-al-ilm-2002], confidence: high }
+  - {type: lived_in, target: place/iran, note: Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review., sources: [source/al-aalam], confidence: low}

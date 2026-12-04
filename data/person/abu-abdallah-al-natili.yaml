@@ -21,7 +21,12 @@ wings: [people]
 regions: [persia-central-asia]
 periods: [period/buyid-seljuk-fatimid-era]
 tags: [tibb-browser, tibb-tibb]
-sources: [source/al-aalam, source/wafayat-ayan, source/wikipedia-al-natili-en, source/cronier-dioscoride-2019]
+sources:
+- source/al-aalam
+- source/wafayat-ayan
+- source/wikipedia-al-natili-en
+- source/cronier-dioscoride-2019
+- source/gohlman-1974
 external_ids:
   wikidata: Q25424335
 provenance:
@@ -33,6 +38,7 @@ provenance:
 status:
   review: published
   completeness: 1
+  generated_by: Devin person-place enrichment
 occupations:
   - job: job/physician
     kind: secondary
@@ -47,3 +53,16 @@ occupations:
 died: { edtf: "990~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Abi Usaybi'a (Uyun al-Anba)" }
 relations:
   - { type: lived_in, target: place/iran, note: "Only the record-level region (persia-central-asia) is attested; broad-region edge flagged for review.", sources: [source/al-aalam], confidence: low }
+  - {type: lived_in, target: place/bukhara, note: Lodged in Ibn Sina's father's house at Bukhara as the boy's tutor., sources: [source/gohlman-1974]}
+names:
+- kind: kunya
+  lang: ar
+  value: أبو عبد الله
+traditions:
+- sunni
+story_roles:
+- role: scholar
+  status: tradition
+  note: Tutor of Ibn Sina in logic at Bukhara (Avicenna's autobiography).
+  sources:
+  - source/gohlman-1974

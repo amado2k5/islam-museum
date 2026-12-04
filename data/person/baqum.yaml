@@ -10,6 +10,9 @@ names:
 - kind: full
   lang: ar
   value: باقوم، ويقال باقول، النجار مولى بني أمية
+- kind: full
+  lang: ar
+  value: باقوم الرومي النجار
 gender: male
 roles:
 - companion
@@ -42,13 +45,36 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
+- value: christian
+  basis: tradition
+  note: Described in the sources as a Christian carpenter from a Byzantine trading vessel.
 died: { edtf: "605~", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Ibn Ishaq (Sirat Rasul Allah)" }
 relations:
-- { type: lived_in, target: place/al-ghaba, confidence: low, note: "Associated with الغابة per the record's own summary text; relation type pending review.", sources: [source/wikidata] }
+- type: lived_in
+  target: place/al-ghaba
+  confidence: low
+  note: Associated with الغابة per the record's own summary text; relation type pending review.
+  sources:
+  - source/wikidata
 - type: related_to
   target: event/rebuilding-of-the-kaaba
   sources:
   - source/ibn-hajar-isaba
+- type: traveled_to
+  target: place/mecca
+  note: Came to Mecca from the wrecked ship's anchorage at al-Shu'ayba to supervise the rebuilding of the Kaaba.
+  sources:
+  - source/ibn-hisham-saqqa
+  - source/mubarakpuri-raheeq
+- type: lived_in
+  target: place/mecca
+  start:
+    edtf: "0605~"
+    status: tradition
+  confidence: medium
+  note: Resident in Mecca for the duration of the rebuilding work.
+  sources:
+  - source/ibn-hisham-saqqa
 issue:
   ar: من صنع منبر النبي؟
   en: Who made the Prophet's minbar?
@@ -99,6 +125,16 @@ sources:
 - source/ibn-hajar-isaba
 - source/mubarakpuri-raheeq
 - source/ibn-hisham-sira
+- source/ibn-hisham-saqqa
 status:
   review: published
   completeness: 3
+  generated_by: Devin person-place enrichment
+floruit:
+  edtf: "0605~"
+  calendar: julian
+  precision: decade
+  status: tradition
+  note: Active in Mecca at the rebuilding of the Kaaba about five years before the mission.
+  sources:
+  - source/ibn-hisham-saqqa

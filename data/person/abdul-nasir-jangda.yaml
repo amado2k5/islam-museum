@@ -37,3 +37,4 @@ occupations:
 born: { edtf: "1980", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Qalam Institute Vita" }
 relations:
   - { type: lived_in, target: place/united-states, note: "From text: American (nationality adjective); broad association, flagged for review.", sources: [source/qalam-abdul-nasir-jangda, source/almaghrib-abdul-nasir-jangda], confidence: low }
+  - {type: lived_in, target: place/usa, note: 'From text: American (nationality adjective); broad association, flagged for review.', sources: [source/qalam-abdul-nasir-jangda, source/almaghrib-abdul-nasir-jangda], confidence: low}

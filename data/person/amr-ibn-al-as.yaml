@@ -59,10 +59,30 @@ relations:
   - { type: participated_in, target: event/conquest-of-egypt, role: muslim-commander, sources: [source/tabari-donner-1993] }
   - { type: allied_with, target: person/muawiya-ibn-abi-sufyan, start: { edtf: "0657~" }, sources: [source/ibn-sad-tabaqat-bewley] }
   - { type: member_of, target: group/sahaba, sources: [source/fadail-sahaba-ahmad-wasi-allah-1999, source/ibn-sad-tabaqat-bewley] }
+  - {type: traveled_to, target: place/aksum, start: {edtf: "0616~", calendar: julian, precision: year}, end: {edtf: "0616~", calendar: julian, precision: year}, note: 'Quraysh''s envoy, with Abdullah ibn Abi Rabi''a, to the Negus seeking the extradition of the migrants.', sources: [source/ibn-hisham-sira]}
+  - {type: ruler_of, target: place/egypt, start: {edtf: '0641', calendar: julian, precision: year}, end: {edtf: '0645', calendar: julian, precision: year}, note: Conqueror and first governor of Egypt; restored under Mu'awiya until his death., sources: [source/tabari-donner-1993, source/kaegi-2003]}
+  - {type: lived_in, target: place/egypt, start: {edtf: '0641', calendar: julian, precision: year}, note: Founded al-Fustat and governed from it., sources: [source/tabari-donner-1993, source/kaegi-2003]}
+  - {type: buried_in, target: place/egypt, confidence: low, note: His grave is placed by tradition at the foot of the Muqattam near al-Fustat; the exact spot is not secure., sources: [source/ibn-sad-tabaqat-bewley]}
 external_ids:
   wikidata: Q314781
   viaf: "1106303"
-sources: [source/ibn-sad-tabaqat-bewley, source/tabari-donner-1993, source/ibn-ishaq-guillaume, source/muruj-al-dhahab, source/ibn-hisham-saqqa, source/nihayat-al-arab-nuwayri-vol3-scan, source/assabile-omar-abdelkafy, source/encyclopaedia-of-islam-2, source/assabile-abu-ishaq-alheweny, source/assabile-tareq-al-suwaidan, source/fadail-sahaba-ahmad-wasi-allah-1999, source/wikidata, source/tdv-amr-b-as, source/islamenc]
+sources:
+- source/ibn-sad-tabaqat-bewley
+- source/tabari-donner-1993
+- source/ibn-ishaq-guillaume
+- source/muruj-al-dhahab
+- source/ibn-hisham-saqqa
+- source/nihayat-al-arab-nuwayri-vol3-scan
+- source/assabile-omar-abdelkafy
+- source/encyclopaedia-of-islam-2
+- source/assabile-abu-ishaq-alheweny
+- source/assabile-tareq-al-suwaidan
+- source/fadail-sahaba-ahmad-wasi-allah-1999
+- source/wikidata
+- source/tdv-amr-b-as
+- source/islamenc
+- source/ibn-hisham-sira
+- source/kaegi-2003
 importance: 1
 status: { review: published, completeness: 3, generated_by: "Devin; 2026-10-11; EI2 account added 2026-10-25 (batch ei2-b012 part 2)" }
 provenance:

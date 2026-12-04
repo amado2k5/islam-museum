@@ -10,6 +10,9 @@ names:
 - kind: full
   lang: ar
   value: جبير بن مطعم بن عدي بن نوفل بن عبد مناف القرشي النوفلي
+- kind: full
+  lang: ar
+  value: جبير بن مطعم بن عدي النوفلي القرشي
 gender: male
 roles:
 - companion
@@ -42,13 +45,72 @@ faith:
 - value: sunni
   basis: tradition
   note: ذُكر في كتب الصحابة؛ يُسجَّل ضمن الإطار السني للمتحف (docs/scope.md).
-died: { edtf: "0678~", hijri: "0058", calendar: julian, precision: year, status: debated, derived: true, note: "Died in the caliphate of Mu'awiya in 57, 58 or 59 AH (al-Isaba p. 209); CE year converted from the Hijri", sources: [source/ibn-hajar-isaba] }
+- value: arabian-polytheism
+  basis: tradition
+  end:
+    edtf: "0630~"
+- value: sunni
+  basis: tradition
+  start:
+    edtf: "0630~"
+  note: Converted after the Conquest of Mecca.
+  sources:
+  - source/tabaqat-ibn-sad
+died:
+  edtf: "0678~"
+  hijri: "0058"
+  calendar: julian
+  precision: year
+  status: debated
+  derived: true
+  note: Died in the caliphate of Mu'awiya in 57, 58 or 59 AH (al-Isaba p. 209); CE year converted from the Hijri
+  sources:
+  - source/ibn-hajar-isaba
+  - source/tabaqat-ibn-sad
 relations:
-- { type: lived_in, target: place/hudaybiyya, confidence: low, note: "Associated with الحديبية per the record's own summary text; relation type pending review.", sources: [source/wikidata] }
+- type: lived_in
+  target: place/hudaybiyya
+  confidence: low
+  note: Associated with الحديبية per the record's own summary text; relation type pending review.
+  sources:
+  - source/wikidata
 - type: member_of
   target: group/quraysh
   sources:
   - source/ibn-hajar-isaba
+- type: born_in
+  target: place/mecca
+  sources:
+  - source/tabaqat-ibn-sad
+- type: lived_in
+  target: place/mecca
+  end:
+    edtf: '0630'
+    status: tradition
+  note: Chief of Banu Nawfal in Mecca.
+  sources:
+  - source/ibn-hisham-saqqa
+- type: lived_in
+  target: place/medina
+  start:
+    edtf: "0630~"
+    status: tradition
+  note: Settled in Medina after the Conquest.
+  sources:
+  - source/tabaqat-ibn-sad
+- type: died_in
+  target: place/medina
+  confidence: medium
+  sources:
+  - source/tabaqat-ibn-sad
+- type: child_of
+  target: person/mutim-ibn-adi
+- type: converted_under
+  target: person/muhammad
+  start:
+    edtf: "0630~"
+  sources:
+  - source/tabaqat-ibn-sad
 provenance:
   layer: own-research
   source: الإصابة في تمييز الصحابة، ترجمة 1117، ص 209 ⁦(تراجم الرجال)⁩
@@ -58,6 +120,8 @@ provenance:
 sources:
 - source/ibn-hajar-isaba
 - source/islamenc
+- source/tabaqat-ibn-sad
+- source/ibn-hisham-saqqa
 status:
   review: draft
   completeness: 2
