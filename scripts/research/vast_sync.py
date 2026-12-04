@@ -129,6 +129,11 @@ def sync():
         if os.path.exists(st):
             shutil.copy(st, os.path.join(COMMS, "status", srv + ".md"))
     print(f"synced: push {'ok' if code == 0 else out[:80]}; {n} new results; {moved} orders moved to vast2")
+    try:  # the Codex lane (docs/agents/lanes/codex.md) rides on the same bridge: mirror its messages, merge its pull requests, collect its answers
+        import codex_bridge
+        codex_bridge.sync()
+    except Exception as e:
+        print("codex sync skipped:", str(e)[:80])
 
 
 def body(path):
