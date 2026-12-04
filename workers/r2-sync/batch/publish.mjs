@@ -164,15 +164,34 @@ function readManifest() {
   }
 }
 
-// key -> ETag for every stored object under the given prefixes.
-function listBucket(prefixes) {
+// What a listing has to cover for the given keys: each top folder once, and the bucket's root when a key has no folder.
+// Root files (the sitemaps, llms.txt, the favicons) were once listed as if each were a folder ("sitemap-0.xml/"): one
+// request per file, which could never find it. A shared publish made about 1,300 of them in a row, and the step said
+// nothing for a quarter of an hour (15 to 19 minutes in the production deploys of 1 and 4 December 2026).
+export function listingScopes(keys) {
+  const prefixes = new Set();
+  let root = false;
+  for (const key of keys) {
+    const slash = key.indexOf("/");
+    if (slash < 0) root = true;
+    else prefixes.add(key.slice(0, slash));
+  }
+  return { prefixes: [...prefixes], root };
+}
+
+// key -> ETag for every stored object under the given prefixes and, with `root`, for the files at the bucket's root.
+// A folder is listed by its prefix. The root is listed with a delimiter, which returns the keys that have no "/" and
+// leaves every folder's contents out. run: the S3 call (injectable for tests).
+export function listBucket(prefixes, root = false, run = (args) => execFileSync("aws", args, { encoding: "utf8", maxBuffer: 512 * 1024 * 1024 })) {
   const stored = new Map();
-  for (const prefix of prefixes) {
+  const scopes = [...prefixes.map((prefix) => ["--prefix", `${prefix}/`]), ...(root ? [["--delimiter", "/"]] : [])];
+  for (const scope of scopes) {
     let token;
     do {
-      const args = ["s3api", "list-objects-v2", "--bucket", bucket, "--prefix", `${prefix}/`, "--endpoint-url", endpoint, "--output", "json"];
+      const args = ["s3api", "list-objects-v2", "--bucket", bucket, ...scope, "--endpoint-url", endpoint, "--output", "json"];
       if (token) args.push("--continuation-token", token);
-      const page = JSON.parse(execFileSync("aws", args, { encoding: "utf8", maxBuffer: 512 * 1024 * 1024 }));
+      const out = run(args);
+      const page = out.trim() ? JSON.parse(out) : {}; // nothing stored there: some versions of the tool print nothing
       for (const obj of page.Contents ?? []) stored.set(obj.Key, String(obj.ETag ?? "").replace(/"/g, ""));
       token = page.IsTruncated ? page.NextContinuationToken : undefined;
     } while (token);
@@ -585,8 +604,8 @@ async function main() {
   let ops = diff(desired, scoped());
   let copies = ops.filter((o) => o.op === "COPY").length;
   if (!dryRun && stored !== null && copies >= RECONCILE_MIN) {
-    const prefixes = [...new Set(ops.filter((o) => o.op === "COPY").map((o) => o.dst.split("/")[0]))];
-    const matched = reconcile(desired, previous, listBucket(prefixes));
+    const { prefixes, root } = listingScopes(ops.filter((o) => o.op === "COPY").map((o) => o.dst));
+    const matched = reconcile(desired, previous, listBucket(prefixes, root));
     log(`reconciled with the bucket: ${matched} of ${copies} files to copy are already there (skipped)`);
     ops = diff(desired, scoped());
     copies = ops.filter((o) => o.op === "COPY").length;

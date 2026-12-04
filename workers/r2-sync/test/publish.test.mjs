@@ -136,6 +136,54 @@ test("runCommand stops a command that outlasts its limit and leaves the others a
   await assert.rejects(runCommand(node, ["-e", "process.exit(3)"], quiet, 30000), /ended with exit code 3/);
 });
 
+// The listing a resumed publish makes before it uploads. (Imported here, beside its tests, like the two above.)
+import { listingScopes, listBucket } from "../batch/publish.mjs";
+
+test("listingScopes names each top folder once, and the root when a key has no folder", () => {
+  assert.deepEqual(
+    listingScopes(["api/v1/a.json", "api/v1/b.json", "sitemap-0.xml", "llms.txt", ".well-known/api-catalog", "podcast/feed.xml"]),
+    { prefixes: ["api", ".well-known", "podcast"], root: true },
+  );
+  assert.deepEqual(listingScopes(["es/a/index.html", "pagefind-es/pagefind.js"]), { prefixes: ["es", "pagefind-es"], root: false });
+  assert.deepEqual(listingScopes([]), { prefixes: [], root: false });
+});
+
+test("listBucket lists a folder by its prefix and all the root files in one request, not one per file", () => {
+  const calls = [];
+  const fake = (args) => {
+    calls.push(args);
+    if (args.includes("--delimiter")) return JSON.stringify({ Contents: [{ Key: "sitemap-0.xml", ETag: '"aa"' }, { Key: "llms.txt", ETag: '"bb"' }], CommonPrefixes: [{ Prefix: "api/" }] });
+    if (args.includes("--continuation-token")) return JSON.stringify({ Contents: [{ Key: "api/v1/b.json", ETag: '"dd"' }] });
+    return JSON.stringify({ Contents: [{ Key: "api/v1/a.json", ETag: '"cc"' }], IsTruncated: true, NextContinuationToken: "t1" });
+  };
+  const stored = listBucket(["api"], true, fake);
+  assert.deepEqual([...stored], [["api/v1/a.json", "cc"], ["api/v1/b.json", "dd"], ["sitemap-0.xml", "aa"], ["llms.txt", "bb"]]);
+  assert.equal(calls.length, 3, "two pages of the folder and one request for the root");
+  const flag = (args, name) => (args.includes(name) ? args[args.indexOf(name) + 1] : null);
+  assert.equal(flag(calls[0], "--prefix"), "api/");
+  assert.equal(flag(calls[1], "--continuation-token"), "t1");
+  assert.equal(flag(calls[2], "--delimiter"), "/");
+  assert.equal(flag(calls[2], "--prefix"), null, "the root is not listed as a folder");
+
+  calls.length = 0;
+  assert.equal(listBucket(["edu"], false, (args) => { calls.push(args); return ""; }).size, 0, "an empty answer means nothing is stored there");
+  assert.equal(calls.length, 1, "no request for the root when no root file is to be copied");
+});
+
+test("a root file that is already in the bucket is not sent again by a resumed publish", () => {
+  const sitemap = file("sitemap"), icon = file("icon"), api = file("api");
+  const desired = new Map([["sitemap-0.xml", sitemap], ["favicon.svg", icon], ["api/v1/a.json", api]]);
+  const previous = {}; // the manifest is behind: the run that sent these files failed before it was written
+  const { prefixes, root } = listingScopes(diff(desired, previous).map((o) => o.dst));
+  const stored = listBucket(prefixes, root, (args) => JSON.stringify({
+    Contents: args.includes("--delimiter")
+      ? [{ Key: "sitemap-0.xml", ETag: `"${sitemap.md5}"` }, { Key: "favicon.svg", ETag: '"0123456789abcdef0123456789abcdef-3"' }] // the second has other bytes
+      : [],
+  }));
+  assert.equal(reconcile(desired, previous, stored), 1);
+  assert.deepEqual(diff(desired, previous).map((o) => o.dst), ["favicon.svg", "api/v1/a.json"]);
+});
+
 test("abortStagingMultipartUploads aborts every listed upload and survives a failing call", () => {
   const calls = [];
   const fake = (args) => {
