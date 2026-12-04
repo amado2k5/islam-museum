@@ -2,21 +2,21 @@
 id: building/goaldi-mosque
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-19), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-19)", model: "Devin", run: devin-building-19, source: "TEI-Épigraphie Islamicum fiche 11910; Wikidata Q5575202" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-19), rewritten by verifier claude-sonnet-verifier-b19fix", model: "Devin", run: devin-building-19, source: "Thesaurus d'Epigraphie Islamique, fiche 11910" }
 ---
 
 ## Summary
-The Goaldi Mosque in the village of Goaldi, Sonargaon district (greater Narayanganj), Bangladesh, is the "Shahi" congregational mosque carrying on its surface a construction inscription dated 925 AH / 1519 CE; the record describes it as the Bengal sultanate mosque of 1519 CE {cite:tei-epigraphie 11910} {cite:wikidata Q5575202}.
+The Shahi Mosque in the village of Goaldi, in the Sonargaon district of Bangladesh, is known from a stone inscription in Arabic and Persian, a single continuous line, dated 0925 AH / 1519 CE; the fiche classes it as a construction text {cite:tei-epigraphie 11910}.
 
-## The dated inscription
-Carved in Arabic and Persian on a continuous line of stone on the mosque's surface is a construction text dated to 925 AH / 1519 CE {cite:tei-epigraphie 11910}. It is a single continuous line — the dated building text of the mosque — inscribed on stone {cite:tei-epigraphie 11910}. The Hijri date places the mosque in the late Bengal sultanate period, which is the date the record adopts {cite:wikidata Q5575202}.
+## The inscription
+The fiche places the mosque at [[place/sonargaon|Sonargaon]] in [[place/bangladesh|Bangladesh]] and describes the support as a stone slab carrying one continuous line in cursive script; whether the slab is still in place is marked with a query {cite:tei-epigraphie 11910}. The text is taken from Abdul Karim's Corpus of the Arabic and Persian Inscriptions of Bengal (Dhaka, 1992, no. 159), and the fiche lists earlier publications going back to H. Blochmann's notes of 1871 and 1873 {cite:tei-epigraphie 11910}.
 
-## Location and record
-The record places the mosque in Narayanganj, Bangladesh {cite:wikidata Q5575202}; the TEI thesaurus places the mosque in the village of Goaldi, Sonargaon district — which lies within greater Narayanganj, so the two locations do not conflict {cite:tei-epigraphie 11910}. Its summary describes the mosque as "the sultanate mosque of 1519 CE" {cite:wikidata Q5575202}.
+## What the text says
+As printed in the fiche, the text opens with a Qur'anic verse stating that mosques belong to God ([[passage/quran-72-18|Qur'an 72:18]]), followed by a saying that the inscription ascribes to the Prophet, without naming a collection, promising palaces in Paradise to whoever builds a mosque {cite:tei-epigraphie 11910}.
 
-## Curatorial notes
-- Sources read: TEI fiche 11910 (Goaldi mosque construction inscription); Wikidata item Q5575202.
-- The record also lists Ḥasan Ibrāhīm Ḥasan's *Tārīkh al-Islām* among its sources; its entry was not read in this pass, so no fact is taken from it.
-- The inscription is a lone construction text; the TEI record does not name the mosque's founder or patron, so the "sultanate mosque" claim rests on the Wikidata record alone.
+It then states that the mosque was built in the time of the "Sultan of Sultans", Sultan Husayn Shah son of Ashraf al-Husayni, with a prayer that his rule and sultanate be made lasting; that the builder was Mulla Hizabr Akbar Khan; and that the date was the fifteenth of the month of Sha'ban of the year nine hundred and twenty-five {cite:tei-epigraphie 11910}.
+
+## What the fiche leaves out
+The fiche gives no further identification of the sultan or of the builder and does not describe the mosque itself; this page therefore says nothing about the building beyond its inscription {cite:tei-epigraphie 11910}.

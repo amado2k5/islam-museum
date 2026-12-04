@@ -2,25 +2,19 @@
 id: building/jami-taza
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-19), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-19)", model: "Devin", run: devin-building-19, source: "Ibn Khaldun, Kitab al-Ibar; Wikidata Q1548305" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-19), rewritten by verifier claude-sonnet-verifier-b19fix", model: "Devin", run: devin-building-19, source: "Ibn Khaldun, Kitab al-Ibar (Bayt al-Afkar ed. p. 1951; Tunis 2010 ed., vol. 14, pp. 234-235)" }
 ---
 
 ## Summary
-The Great Mosque of Taza (al-Jāmiʿ al-Aʿẓam) is the mosque in whose courtyard (sahn) the Marinid Sultan Abu Sa'id was buried in late Jumada al-Akhira 711 AH after his assassination by his own entourage; Ibn Khaldun records his burial "in the courtyard of the Great Mosque of Taza" — the direct link between the mosque and Marinid Taza {cite:tarikh-ibn-khaldun-ibar} {cite:wikidata Q1548305}.
+The Great Mosque of [[place/taza|Taza]] (al-Jami' al-A'zam) is named in Ibn Khaldun's Kitab al-Ibar as the place where the Marinid sultan [[person/abu-al-rabi-sulayman-marinid|Abu al-Rabi' Sulayman]] was buried, in its courtyard (sahn), at the end of Jumada II 0710 AH, about 1310 CE by a derived conversion {cite:tarikh-ibn-khaldun-ibar p. 1951} {cite:tarikh-ibn-khaldun-ibar Tunis 2010 ed. vol. 14 p. 234}.
 
-## The burial of Sultan Abu Sa'id
-Ibn Khaldun records that the Marinid Sultan Abu Sa'id "perished nights after his assassination, late Jumada al-Akhira of the year ten" — late Jumada al-Akhira 711 AH — and "was buried in the courtyard of the Great Mosque of Taza" {cite:tarikh-ibn-khaldun-ibar}. The sultan's burial in the mosque courtyard attests the Marinid-era mosque's fabric in the very period it is named for.
+## The burial
+Ibn Khaldun writes that when the sultan settled at Taza he removed the cause of dissension, erased the traces of the split and dealt heavily with the retinue of the rebels and their kin, by killing and capture {cite:tarikh-ibn-khaldun-ibar Tunis 2010 ed. vol. 14 p. 234}. He then fell ill, died some nights after his illness began, at the end of Jumada II of the year 0710 AH, and was buried in the courtyard of the Great Mosque of Taza; Abu Sa'id then received the oath of allegiance {cite:tarikh-ibn-khaldun-ibar Tunis 2010 ed. vol. 14 p. 234}. The first notice of Abu Sa'id's reign opens: "when Sultan Abu al-Rabi' died at Taza" {cite:tarikh-ibn-khaldun-ibar Tunis 2010 ed. vol. 14 p. 234}.
 
-## Taza in the Marinid-Almohad struggle
-Ibn Khaldun relates that the Banu Marin held Taza and the Almohad caliph Abu al-Rabi' marched against them there {cite:tarikh-ibn-khaldun-ibar}. When Abu al-Rabi' died at Taza, his uncle Uthman ibn Abi Ya'qub seized power; the notables pledged allegiance to Sultan Abu Sa'id that night and letters were dispatched to the regions and quarters demanding the bay'a {cite:tarikh-ibn-khaldun-ibar}. Taza was thus the stage of the allegiance's transfer from the Almohads to the Marinids.
+## The allegiance to Abu Sa'id
+Ibn Khaldun relates that when Abu al-Rabi' died at Taza his uncle Uthman son of Abu Ya'qub aspired to the throne, but the viziers and elders, meeting at the palace after the calm of night, summoned [[person/abu-said-uthman-marinid|Abu Sa'id Uthman]]; he came, they swore allegiance to him that night, and he sent letters to the regions calling for the oath {cite:tarikh-ibn-khaldun-ibar Tunis 2010 ed. vol. 14 p. 235}. The general oath was taken the next day outside Taza {cite:tarikh-ibn-khaldun-ibar Tunis 2010 ed. vol. 14 p. 235}.
 
-## Record and location
-The record places the mosque in Taza — the Moroccan city on the Andalusian frontier — describing it as "the Marinid-era congregational mosque of the Moroccan city" with Wikidata ID Q1548305 {cite:wikidata Q1548305}.
-
-## Curatorial notes
-- Sources read: Ibn Khaldun's *Kitab al-Ibar* (Sultan Abu Sa'id events p. 234; Marinid-Almohad struggle; "Dawlat al-Sultan Abi Sa'id" pp. 234-235); the building record in the store with Wikidata ID Q1548305.
-- Ibn Khaldun records Abu Sa'id's burial "in the courtyard of the Great Mosque" — he does not describe the mosque's construction or founding date.
-- "Fourteenth century" appears only in the Arabic record summary, not in the English summary; that dating is outside *al-Ibar* and needs an architectural source.
-- The death date in the text is "late Jumada al-Akhira of the year ten" — i.e. late 711 AH; converted to 711 AH in this text.
+## What the source does not say
+Ibn Khaldun names the mosque only as the place of the burial and says nothing of when or by whom it was built or what it looked like {cite:tarikh-ibn-khaldun-ibar Tunis 2010 ed. vol. 14 p. 234}. The sultan buried there is Abu al-Rabi', not his successor Abu Sa'id {cite:tarikh-ibn-khaldun-ibar Tunis 2010 ed. vol. 14 p. 234}.

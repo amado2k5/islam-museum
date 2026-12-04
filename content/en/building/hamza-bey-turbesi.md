@@ -2,22 +2,22 @@
 id: building/hamza-bey-turbesi
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-19), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-19)", model: "Devin", run: devin-building-19, source: "TEI-Épigraphie Islamicum fiche 30437; Wikidata Q135583293" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-19), rewritten by verifier claude-sonnet-verifier-b19fix", model: "Devin", run: devin-building-19, source: "Thesaurus d'Epigraphie Islamique, fiche 30437" }
 ---
 
 ## Summary
-The Hamza Bey Türbesi in the garden of Hamza Bey Camii at Mustafa Kemal Paşa, Turkey, is a tomb carrying a foundation inscription in Arabic and Turkish dated 867 AH / 1462-1463 CE, carved on two marble slabs flanking the door; the text dates the türbe — and by extension the adjoining mosque complex — to the early Ottoman period {cite:tei-epigraphie 30437} {cite:wikidata Q135583293}.
+The Hamza Bey Türbesi is a mausoleum in the garden of the Hamza Bey Camii at [[place/mustafakemalpa-a-district|Mustafakemalpaşa]] in Turkey; two marble slabs beside its north door carry a foundation text in Arabic and Turkish dated 0867 AH / 1462-1463 CE, in which Hamza Bey son of Murad Bey is named and an endowment to his lodge is recorded {cite:tei-epigraphie 30437}.
 
-## The foundation inscription
-Carved on two marble slabs flanking the tomb's door — three lines on each separated by a listel — is a "texte de fondation" in Arabic and Turkish dated 867 AH / 1462-1463 CE {cite:tei-epigraphie 30437}. It is the founding record of the türbe, the two slabs recording one text on either side of the entrance {cite:tei-epigraphie 30437}. The türbe stands in the garden of Hamza Bey Camii at Mustafa Kemal Paşa, in the Ottoman Bursa region {cite:tei-epigraphie 30437}.
+## The slabs
+The fiche places the mausoleum in the garden of the Hamza Bey mosque and says the inscription was still in place in 1995 {cite:tei-epigraphie 30437}. On the north façade, on either side of the mausoleum door, are two marble slabs, one on the right of the door (0.60 by 0.78 metres) and one on the left (0.57 by 0.78 metres); each carries three lines separated by a moulding, in raised thuluth with points and signs {cite:tei-epigraphie 30437}. The fiche classes the text as a foundation text and the language as Arabic and Turkish {cite:tei-epigraphie 30437}.
 
-## Record and location
-The record describes the türbe as a historic monument and, per the TEI fiche, places it in the garden of Hamza Bey Camii {cite:tei-epigraphie 30437}. The TEI fiche dates the türbe by a foundation inscription of 867 AH / 1462-1463 CE — the early years of Ottoman rule in Bursa {cite:tei-epigraphie 30437}. Wikidata identifies the türbe as Q135583293 in the record's external references.
+## The Arabic text
+The slab on the right reads, in the fiche's printed text: "its owner and possessor Hamza Bey son of Murad Bey, may their earth be sweet, and may God make Paradise his abode, by the right of the community of Muhammad" {cite:tei-epigraphie 30437}. The fiche notes that Tüfekçioğlu prints "his abode" where the Vakıf Abideler publication has "their abode" {cite:tei-epigraphie 30437}. The slab does not say what the "its" refers to.
 
-## Curatorial notes
-- Sources read: TEI fiche 30437 (Hamza Bey Türbesi foundation inscription); the building record in the store with Wikidata ID Q135583293.
-- The foundation date 867 AH / 1462-1463 CE dates the türbe — and implicitly the adjoining mosque complex — but does not date the mosque's construction itself.
-- The dossier does not name the tomb's occupant explicitly; "Hamza Bey" is the building's name per the fiche.
-- Inscription texts were copied from the TEI fiche as printed; the Ottoman Turkish letterforms in the Arabic rendering need review.
+## The Turkish text
+The slab on the left is in Turkish and is an endowment notice in the first person: the donor says that he has endowed to his lodge (tekke) a group of properties, which the fiche's transcription lists as mills, an income from a person or place printed as "Burhan Ali", ten thousand cash akçe and two large oxen, in the year eight hundred and sixty-seven {cite:tei-epigraphie 30437}. Some of the Turkish words are printed in forms that the fiche does not interpret, and this page does not interpret them either.
+
+## What the date refers to
+The date 0867 AH stands in the endowment text, so it dates the endowment; the fiche does not say that it is also the date of the mausoleum's construction {cite:tei-epigraphie 30437}.

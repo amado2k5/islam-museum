@@ -2,25 +2,28 @@
 id: building/gerdkuh-fortress
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-19), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-19)", model: "Devin", run: devin-building-19, source: "Ibn al-Athir, al-Kamil; Wikidata Q2088795" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-19), rewritten by verifier claude-sonnet-verifier-b19fix", model: "Devin", run: devin-building-19, source: "Ibn al-Athir, al-Kamil fi al-Tarikh (vol. 8 p. 367; vol. 9 pp. 32, 40, 276; vol. 10 pp. 429, 472)" }
 ---
 
 ## Summary
-The Gerdkuh fortress (Kurdkuh, کردکوه) in Khurasan, Iran, was one of the most famous Ismaili (Nizari) fortresses of the east; Ibn al-Athir lists it among their celebrated strongholds, records its long siege around 512 AH, and Jalal al-Din Khwarazmshah's attack on it around 618 AH — a fortress that held out and then fell to the Mongols after the end of the al-Kamil text {cite:kamil-ibn-al-athir} {cite:wikidata Q2088795}.
+Gerdkuh, spelled Kurdkuh in Ibn al-Athir's al-Kamil, was a fortress of the Ismailis in [[place/khurasan|Khurasan]]; the chronicle lists it among their well-known strongholds, names it as a refuge, a siege target and the seat of a lord of the Ismailis, and tells of an attack on it in 0624 AH {cite:kamil-ibn-al-athir vol. 9 p. 40}.
 
-## The Ismaili stronghold
-Ibn al-Athir, in the section on Ismaili strongholds, records that Gerdkuh "is famous" — one of their best-known fortresses in Khurasan {cite:kamil-ibn-al-athir}. The fortress — near Damghan — was the Nizaris' principal stronghold until it fell to the Mongols in 656 AH, after the end of Ibn al-Athir's text around 628 AH; al-Kamil documents its Ismaili role but not its Mongol conquest {cite:kamil-ibn-al-athir}.
+## A famous stronghold
+In his survey of the strongholds held by the Ismailis, whom he also calls the Batiniyya, Ibn al-Athir writes of Kurdkuh only that it is famous, after listing other fortresses {cite:kamil-ibn-al-athir vol. 9 p. 40}. He gives no description of the fortress itself.
 
-## Siege and fall episodes
-Al-Kamil relates three episodes of the fortress: first, the defeated Qutlugh Tigin withdrew to it, "one of his strongholds and fortresses" {cite:kamil-ibn-al-athir}. Second, around 512 AH the armies of Sanjar and Arghush besieged the fortress of Kurdkuh in Khurasan — held by the Ismailis — and "pressed its people hard for a long siege" until signs of victory appeared and Arghush withdrew {cite:kamil-ibn-al-athir}. Third, enraged by the killing of an amir he had granted the city of Kanja to, Jalal al-Din Khwarazmshah marched his armies "from the borders of al-Mawt to Kurdkuh" in Khurasan, fought them all, killed their people, plundered the money and enslaved the women and children {cite:kamil-ibn-al-athir}.
+## A refuge
+In the account of 0456 AH, the defeated Qutlumush, [[person/qutlumush-ibn-arslan-israil|the Seljuk prince]] who had fought the sultan [[person/alp-arslan|Alp Arslan]], fled to the fortress of Kurdkuh, which Ibn al-Athir calls one of his strongholds and fortresses {cite:kamil-ibn-al-athir vol. 8 p. 367}. In the account of 0494 AH, when the army of Khurasan under [[person/sanjar|Sanjar]] reached [[place/damghan|Damghan]] and laid it waste, its people fled to the fortress of Kurdkuh {cite:kamil-ibn-al-athir vol. 9 p. 32}.
 
-## Record and location
-The record places the fortress at Damghan as a Nizari stronghold that resisted the Mongols for fifteen years, with Wikidata ID Q2088795 {cite:wikidata Q2088795}. Its summary describes its resistance — which lies beyond the coverage of al-Kamil, which ends before its fall to the Mongols.
+## The siege of 0528 AH
+In the year 0528 AH, Ibn al-Athir reports, a group of Sanjar's troops with the amir Arghush besieged the fortress of Kurdkuh in Khurasan, which belonged to the Ismailis; they pressed its people and the siege was long, supplies ran out and many of the defenders were too weak to stand, let alone fight {cite:kamil-ibn-al-athir vol. 9 p. 276}. When signs of victory appeared, Arghush withdrew; Ibn al-Athir adds that it was said they had sent him a great deal of money and precious things, and he left {cite:kamil-ibn-al-athir vol. 9 p. 276}.
 
-## Curatorial notes
-- Sources read: Ibn al-Athir's al-Kamil (Ismaili strongholds section, p. 40; p. 367; events of 512 AH, pp. 276-277; events of c. 618 AH, pp. 472-473); the building record in the store with Wikidata ID Q2088795.
-- Gerdkuh's fall to the Mongols in 656 AH is after the end of Ibn al-Athir's text; the record's summary about resisting the Mongols is outside the source's range.
-- The same text mentions "Qalʿat al-Mawt" (Alamut, fortress of Hasan-i Sabbah) as the Nizari headquarters — a different fortress from Gerdkuh; do not conflate them.
-- The record writes the name "Gerdkuh" while the source writes "Kurdkuh" (کردکوه); it is the same name.
+## The lord of Alamut and Kurdkuh
+Among the notices of 0618 AH, Ibn al-Athir records the death of [[person/jalal-al-din-hasan-alamut|Jalal al-Din Hasan]], whom he describes as a descendant of Hasan ibn al-Sabbah, lord of al-Mawt and Kurdkuh and head of the Ismailis, who, he says, had made the law of Islam manifest, with the call to prayer and the prayer; his son Ala' al-Din Muhammad succeeded him {cite:kamil-ibn-al-athir vol. 10 p. 429}.
+
+## The attack of 0624 AH
+In the year 0624 AH, Ibn al-Athir writes, the Ismailis killed a great amir of [[person/jalal-al-din-khwarazmshah|Jalal al-Din]], to whom Jalal al-Din had given Ganja as a fief; Jalal al-Din marched with his army into the Ismaili country, from the borders of al-Mawt to Kurdkuh in Khurasan, fought them all, killed people, plundered wealth, took the women and enslaved the children {cite:kamil-ibn-al-athir vol. 10 p. 472}. Ibn al-Athir adds his own judgement that their evil had grown great and that they had coveted power since the Tatars came into the Muslim lands, so that Jalal al-Din checked their attacks {cite:kamil-ibn-al-athir vol. 10 pp. 472-473}.
+
+## What the source does not cover
+Ibn al-Athir's chronicle gives no description of the fortress's walls or position and says nothing of its later history; the museum's record places Gerdkuh near Damghan {cite:kamil-ibn-al-athir vol. 9 p. 32}.
