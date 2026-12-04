@@ -2,16 +2,16 @@
 id: place/madinat-musa
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/madinat-musa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/madinat-musa.md}
 ---
 ## Visión general
-Madinat Musa es una ciudad construida por Musa al-Hadi en la tierra de [[place/qazwin|Qazwin]]. {cite:futuh-buldan-maarif-1407}
+La ciudad de Moisés es una ciudad construida por Moisés el Tranquilo en la tierra de [[place/qazwin|Qazvin]]. {cite:futuh-buldan-maarif-1407}
 
 ## Dotación y administración
-Al-Hadi le legó las tierras de Rustambadh, que había comprado para las necesidades de la ciudad. Fue administrada por su cliente Amr al-Rumi, y luego por el hijo de Amr, Muhammad. {cite:futuh-buldan-maarif-1407}
+Al-Hadi dotó la tierra de Rustam Bad, que compró para las necesidades de la ciudad. Fue administrada por su agente Amr al-Rumi, entonces hijo de Amr Muhammad. {cite:futuh-buldan-maarif-1407}
 
-Las fechas no aparecen en los datos del artículo. Se necesita una fuente adicional.
+Las fechas no se mencionan en los datos del ítem. Se requiere una fuente adicional.
 
-## En el Mu'jam al-Buldan de Yaqut
-Yaqut sitúa Madinat Musa en Qazwin. Relata que Musa al-Hadi viajó a Rayy en vida de su padre, al-Mahdi, y desde allí se dirigió a Qazwin, donde ordenó la construcción de una ciudad frente a Qazwin; esta se construyó y se conoce como la ciudad de Musa al-Hadi. Añade que al-Hadi compró un terreno llamado Rustamabadh y lo donó para las necesidades de la ciudad. {cite:mujam-al-buldan-sader-1995 5 p.80}
+## En Mu'jam al-Buldan de Yaqut
+Yaqut sitúa la ciudad de Musa en Qazvin. Se narra que Musa al-Hadi fue a pastar durante la vida de su padre al-Mahdi y luego llegó a Qazvin, donde ordenó la construcción de una ciudad frente a Qazvin; la ciudad fue construida y se llama ciudad de Musa al-Hadi. Añade que al-Hadi compró un terreno llamado Rostamabad y lo donó para cubrir las necesidades de la ciudad. {cite:mujam-al-buldan-sader-1995 5 p.80}
