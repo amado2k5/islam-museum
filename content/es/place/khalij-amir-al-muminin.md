@@ -2,12 +2,23 @@
 id: place/khalij-amir-al-muminin
 lang: es
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-es-2026-11-19, source: content/en/place/khalij-amir-al-muminin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/khalij-amir-al-muminin.md}
 ---
+
 ## Resumen
-Khalij Amir al-Mu'minin (Canal del Comendador de los Creyentes) es un antiguo canal que une el Nilo con el mar Rojo, cuya excavación los árabes atribuyeron a 'Umar ibn al-Khattab para el abastecimiento de La Meca y Medina, mientras que Ptolomeo lo atribuyó a Trajano. {cite:farghani-elements-astronomy p. 396}
+Khalij Amir al-Mu'minin es un antiguo canal en Fustat, Egipto, conocido en los inicios del Islam por este nombre y más tarde llamado por la gente como Hakimi o Khalij al-Lu'lu'a; el primero en excavarlo fue Tutis ibn Malya, uno de los faraones que residieron en la ciudad de Mina, y Amr ibn al-As lo renovó tras la conquista de Egipto.
 
-Golius menciona que el califa 'Umar ordenó excavar un canal desde el Nilo hasta el mar Rojo para que pudieran transportarse alimentos a La Meca y Medina, que más tarde las arenas lo sepultaron, que 'Umar murió antes de su terminación, y que nadie lo intentó después de él. {cite:farghani-elements-astronomy p. 396} {cite:farghani-elements-astronomy p. 399}
+## Ubicación y contexto
+El registro reúne nombres bajo un único epígrafe: "al-Khalij" cerca de Constantinopla, "Jabal Khalij" una de las montañas de La Meca, y "Khalij Amir al-Mu'minin" en Egipto, en el borde de Fustat; es un antiguo cauce que une el Nilo con el mar de Qulzum, y la entrada agrupa a los tres porque la palabra es compartida.
 
-Ptolomeo menciona que el río llamado "Trajano" es el mismo canal, y Golius sugiere que Adriano pudo haber sido su constructor o restaurador, pues llevó a cabo muchas obras en aquellas tierras, y señala que el libro atribuido a Ibn 'Abd al-Hakam afirma que quien lo excavó fue un césar llamado Adrianus. {cite:farghani-elements-astronomy p. 396} {cite:farghani-elements-astronomy p. 397}
+## En los textos
+Yaqut escribe: "Y Khalij Amir al-Mu'minin en Egipto — al-Quda'i relata que Umar ibn al-Khattab ordenó a Amr ibn al-As, gobernador en el año de la hambruna del Ramada, excavar el canal junto a Fustat, llevándolo desde el Nilo hasta el mar" {cite:mujam-al-buldan-sader-1995 2 p.385}.
+Y al-Maqrizi describe su curso: "Este canal de El Cairo — el canal en el lado oeste de El Cairo, entre éste y al-Maqs — era conocido al inicio del Islam como Khalij Amir al-Mu'minin, y hoy la gente lo llama Hakimi y Khalij al-Lu'lu'a. Es un canal antiguo; el primero en excavarlo fue Tutis ibn Malya, uno de los reyes de Egipto que habitó en la ciudad de Mina" {cite:khitat-maqrizi-1998 p. 248}.
+
+## Notas curatoriales
+- Las fuentes dicen: Mu'jam al-Buldan vol. 2 p. 385; edición al-Khitat Madbuli 1998 p. 248 (índice escaneado).
+- La entrada agrupa tres khalijs: el golfo cerca de Constantinopla, Jabal Khalij en La Meca y Khalij Amir al-Mu'minin en Egipto; esta prosa cubre solo el último, que es el tema del registro.
+- En el texto escaneado de Maqrizi el nombre aparece como "ibn Malya" sin punto; conservado tal como escaneado.
+- Las dos tradiciones —primero la excavación por Tutis ibn Malya, luego la renovación por Amr ibn al-As— son complementarias en al-Maqrizi.

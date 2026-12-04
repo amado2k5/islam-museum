@@ -2,11 +2,11 @@
 id: place/i-znik
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/i-znik.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/i-znik.md}
 ---
 ## Visión general
-İznik es un lugar registrado en el gazetteer alemán. No apareció en los dos primeros volúmenes del Mu'jam al-buldan de Yaqut, por lo que esta página se limita a lo que registra el iDAI.gazetteer.
+Iznik es un lugar registrado en el registro alemán. No apareció en los dos primeros volúmenes del libro de Jacob "El compilador de países", por lo que esta página conserva lo que registró iDAI.gazetteer.
 
 ## En el iDAI.gazetteer
-El iDAI.gazetteer incluye este lugar con el n.º 2284833 y el nombre preferido «Iznik», clasificado como lugar poblado; su elemento superior en la jerarquía es «Bursa (Provinz)» (una unidad administrativa). Entre sus nombres registrados figuran «Nicaea», «Nikaia» e «İznik». Vincula el lugar con GeoNames n.º 745026, GND n.º 4027895-5 y Arachne n.º 1208236. {cite:idai-gazetteer 2284833}
+El iDAI.gazetteer lista este lugar bajo el número 2284833 con el nombre preferido 'Iznik' y lo clasifica como un lugar poblado; el nombre principal en la jerarquía es 'Bursa (Provinz)' (unidad administrativa). Entre sus nombres registrados figuran 'Nicaia', 'Nikaya' e 'Iznik'. El lugar está vinculado por nombres geográficos número 745026, número GND 4027895-5 y número Arākni 1208236. {cite:idai-gazetteer 2284833}

@@ -2,8 +2,8 @@
 id: place/jazirat-al-arabiyya
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/jazirat-al-arabiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/jazirat-al-arabiyya.md}
 ---
 ## Visión general
 Jazirat al-'Arabiyya es una pequeña isla en el Golfo Pérsico, situada a unos 27 grados 46 minutos de latitud norte y 50 grados 10 minutos de longitud este. Su superficie es de menos de una milla cuadrada y se encuentra a unos 50 millas de la costa saudí y a unos 60 millas de la costa iraní. {cite:encyclopaedia-of-islam-2 vol. 1 p. 628}
