@@ -2,8 +2,8 @@
 id: person/sania-nishtar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sania-nishtar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sania-nishtar.md}
 ---
 ## Resumen
 Sania Nishtar (nacida el 16 de febrero de 1963) es una cardióloga, senadora y escritora pakistaní que se convirtió en directora ejecutiva de Gavi, la Alianza para las Vacunas, en 2024. Formada en Khyber Medical College y King's College London, fundó el centro de estudios sobre políticas sanitarias Heartfile, formó parte del gabinete interino de Pakistán en 2013, dirigió el programa de lucha contra la pobreza Ehsaas como asistente especial del primer ministro con estatus de ministra federal y fue elegida para el Senado de Pakistán en 2021. {cite:wikipedia-sania-nishtar-en} {cite:wikidata-sania-nishtar}

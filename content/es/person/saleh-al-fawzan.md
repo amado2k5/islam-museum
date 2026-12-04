@@ -2,8 +2,8 @@
 id: person/saleh-al-fawzan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/saleh-al-fawzan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/saleh-al-fawzan.md}
 ---
 ## Resumen
 Salih bin Fawzan bin Abdullah al-Fawzan es un erudito y jurista saudí, nacido en la localidad de Al-Shamasiyah, en la provincia de Al-Qassim, el 1 de Rajab de 1354 H / 28 de septiembre de 1935. {cite:wikipedia-saleh-al-fawzan-ar} {cite:wikidata-saleh-al-fawzan}
@@ -41,7 +41,7 @@ Sus partidarios sostienen que sus declaraciones reflejan la jurisprudencia tradi
 Entre sus libros figuran «Al-Tahqiqat Al-Mardiyyah fi Al-Mabahith Al-Fardiyyah» (su tesis de máster), «Ahkam Al-At'imah fi Al-Shari'ah Al-Islamiyyah» (su tesis doctoral), «Tashil al-Ilmam bi-Fiqh al-Ahadith min Bulugh al-Maram» (cuatro volúmenes), «Sharh al-Aqida al-Wasitiyya», «I'anat al-Mustafid bi-Sharh Kitab al-Tawhid», «Al-Mulakhkhas fi Sharh Kitab al-Tawhid», «Kitab al-Tawhid» (dos partes, adaptadas como texto de secundaria por el Ministerio de Educación), «Sharh Qa'ida Jalila fi'l-Tawassul wa'l-Wasila», «Al-Mulakhkhas al-Fiqhi», «Al-Irshad ila Sahih al-I'tiqad», «Aqidat al-Tawhid», «Min Usul Aqidat Ahl al-Sunna wa'l-Jama'a», «Al-Ta'liqat al-Mukhtasara 'ala Matn al-Aqida al-Tahawiyya», «Adwa' min Fatawa Shaykh al-Islam Ibn Taymiyya fi'l-Aqida», «Majmu' Fatawa fi'l-Aqida wa'l-Fiqh» (transcrito del programa «Nur 'ala al-Darb»), «Al-Bayan li-Akhta' Ba'd al-Kuttab» (tres volúmenes), «Muhadarat fi'l-Aqida wa'l-Da'wa» y «Al-Khutab al-Minbariyya fi'l-Munasabat al-Asriyya». {cite:wikipedia-saleh-al-fawzan-ar}
 
 ## Impacto y audiencia
-Wikidata registra 473.000 suscriptores para su canal de YouTube el 26 de octubre de 2025 — una cifra de plataforma que el museo registra únicamente con su fecha. Sus fatwas y lecciones llegan al público a través del canal de radio del Corán, su página web oficial y su mezquita de Riad. {cite:wikidata-saleh-al-fawzan} {cite:wikipedia-saleh-al-fawzan-en} El canal que Wikidata registra para él es el que se gestiona bajo el nombre de su página web oficial (@aforgsa22); contaba con unos 475.000 suscriptores cuando se resolvió y verificó su identidad el 25 de octubre de 2026. {cite:youtube-aforgsa22}
+Wikidata registra 473.000 suscriptores para su canal de YouTube el 26 de octubre de 2025 — una cifra anticuada de plataforma que el museo registra únicamente con su fecha. Sus fatwas y lecciones llegan al público a través del canal de radio del Corán, su página web oficial y su mezquita de Riad. {cite:wikidata-saleh-al-fawzan} {cite:wikipedia-saleh-al-fawzan-en} El canal Wikidata registra para él es el que se gestiona bajo el nombre de su página web oficial (@aforgsa22); contaba con unos 475.000 suscriptores cuando su identidad se resolvió y verificó el 25 de octubre de 2026. {cite:youtube-aforgsa22}
 
 ## Referencias
 - Las fuentes definidas citadas anteriormente, registradas en `data/source/`.
