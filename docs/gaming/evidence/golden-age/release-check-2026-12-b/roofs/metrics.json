@@ -1,0 +1,197 @@
+{
+ "method": "ROI = x 4-74%, y 16-86% of the 1920x1080 frame (district band, excludes sky/toolbar/side panel/HUD). black = luminance<10 share; dark = luminance<25 share; speckle = share of horizontally adjacent pixel pairs differing by >60 levels. Same poses, seed, camera and season state for old and new; only district.gltf/.bin differed (old = live production hashes eaff0a63/ff4809aa, new = merged #9383 b8322881/0802973d).",
+ "runs": {
+  "old-low/low-spring-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01519,
+   "mean": 108.2
+  },
+  "old-low/low-spring-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00057,
+   "speckle": 0.01212,
+   "mean": 107.4
+  },
+  "old-low/low-summer-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01371,
+   "mean": 126.7
+  },
+  "old-low/low-summer-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 9e-05,
+   "speckle": 0.01144,
+   "mean": 128.1
+  },
+  "old-low/low-autumn-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 7e-05,
+   "speckle": 0.01609,
+   "mean": 92.2
+  },
+  "old-low/low-autumn-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00058,
+   "speckle": 0.01195,
+   "mean": 94.0
+  },
+  "old-low/low-winter-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01546,
+   "mean": 96.4
+  },
+  "old-low/low-winter-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01061,
+   "mean": 109.0
+  },
+  "new-low/low-spring-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01521,
+   "mean": 108.2
+  },
+  "new-low/low-spring-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00057,
+   "speckle": 0.01188,
+   "mean": 107.4
+  },
+  "new-low/low-summer-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01401,
+   "mean": 126.8
+  },
+  "new-low/low-summer-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 7e-05,
+   "speckle": 0.0111,
+   "mean": 128.2
+  },
+  "new-low/low-autumn-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01591,
+   "mean": 91.9
+  },
+  "new-low/low-autumn-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00058,
+   "speckle": 0.01174,
+   "mean": 93.8
+  },
+  "new-low/low-winter-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01524,
+   "mean": 96.2
+  },
+  "new-low/low-winter-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01043,
+   "mean": 108.8
+  },
+  "old-high/high-spring-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01538,
+   "mean": 107.9
+  },
+  "old-high/high-spring-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00058,
+   "speckle": 0.01222,
+   "mean": 107.3
+  },
+  "old-high/high-summer-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01401,
+   "mean": 126.4
+  },
+  "old-high/high-summer-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 9e-05,
+   "speckle": 0.01169,
+   "mean": 128.0
+  },
+  "old-high/high-autumn-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 7e-05,
+   "speckle": 0.01623,
+   "mean": 92.2
+  },
+  "old-high/high-autumn-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00058,
+   "speckle": 0.01204,
+   "mean": 93.9
+  },
+  "old-high/high-winter-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01552,
+   "mean": 96.2
+  },
+  "old-high/high-winter-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.0106,
+   "mean": 108.9
+  },
+  "new-high/high-spring-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 6e-05,
+   "speckle": 0.01543,
+   "mean": 108.0
+  },
+  "new-high/high-spring-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00734,
+   "speckle": 0.01294,
+   "mean": 106.7
+  },
+  "new-high/high-summer-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00681,
+   "speckle": 0.01508,
+   "mean": 126.0
+  },
+  "new-high/high-summer-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00684,
+   "speckle": 0.01229,
+   "mean": 127.2
+  },
+  "new-high/high-autumn-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00683,
+   "speckle": 0.01709,
+   "mean": 92.2
+  },
+  "new-high/high-autumn-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00736,
+   "speckle": 0.01288,
+   "mean": 93.4
+  },
+  "new-high/high-winter-threeQuarter.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00682,
+   "speckle": 0.01632,
+   "mean": 96.2
+  },
+  "new-high/high-winter-far.png": {
+   "black_lt10": 0.0,
+   "dark_lt25": 0.00682,
+   "speckle": 0.01148,
+   "mean": 108.2
+  }
+ }
+}

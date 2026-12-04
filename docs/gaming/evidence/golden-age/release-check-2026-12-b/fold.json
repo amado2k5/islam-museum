@@ -1,0 +1,108 @@
+{
+ "en": {
+  "dir": "ltr",
+  "panelOnRight": false,
+  "initial": {
+   "sideShown": true,
+   "hideShown": true,
+   "showShown": false
+  },
+  "afterHide": {
+   "sideShown": false,
+   "hideShown": false,
+   "showShown": true,
+   "focus": "button#side-show.sidefold",
+   "focusIsShow": true,
+   "tabsFromShow": [
+    "button#tool-inspect.tool",
+    "button#tool-canal.tool",
+    "button#tool-house.tool",
+    "button#tool-farm.tool",
+    "button#tool-market.tool",
+    "button#tool-workshop.tool",
+    "button#tool-school.tool",
+    "button#tool-bath.tool"
+   ]
+  },
+  "afterShow": {
+   "sideShown": true,
+   "hideShown": true,
+   "showShown": false,
+   "focus": "button#side-hide.sidefold",
+   "focusIsHide": true,
+   "tabsFromHide": [
+    "button#attn-11.linklike",
+    "button#attn-20.linklike",
+    "button#tax-0.",
+    "button#tax-1.",
+    "button#tax-2.",
+    "button#clear-silt.",
+    "button#tool-inspect.tool",
+    "button#tool-canal.tool"
+   ]
+  },
+  "afterReload": {
+   "sideShown": false,
+   "showShown": true,
+   "focus": "body#."
+  },
+  "afterReloadShow": {
+   "sideShown": true,
+   "focus": "button#side-hide.sidefold"
+  },
+  "consoleErrors": []
+ },
+ "ar": {
+  "dir": "rtl",
+  "panelOnRight": true,
+  "initial": {
+   "sideShown": true,
+   "hideShown": true,
+   "showShown": false
+  },
+  "afterHide": {
+   "sideShown": false,
+   "hideShown": false,
+   "showShown": true,
+   "focus": "button#side-show.sidefold",
+   "focusIsShow": true,
+   "tabsFromShow": [
+    "button#tool-inspect.tool",
+    "button#tool-canal.tool",
+    "button#tool-house.tool",
+    "button#tool-farm.tool",
+    "button#tool-market.tool",
+    "button#tool-workshop.tool",
+    "button#tool-school.tool",
+    "button#tool-bath.tool"
+   ]
+  },
+  "afterShow": {
+   "sideShown": true,
+   "hideShown": true,
+   "showShown": false,
+   "focus": "button#side-hide.sidefold",
+   "focusIsHide": true,
+   "tabsFromHide": [
+    "button#attn-11.linklike",
+    "button#attn-20.linklike",
+    "button#tax-0.",
+    "button#tax-1.",
+    "button#tax-2.",
+    "button#clear-silt.",
+    "button#tool-inspect.tool",
+    "button#tool-canal.tool"
+   ]
+  },
+  "afterReload": {
+   "sideShown": false,
+   "showShown": true,
+   "focus": "body#."
+  },
+  "afterReloadShow": {
+   "sideShown": true,
+   "focus": "button#side-hide.sidefold"
+  },
+  "consoleErrors": []
+ }
+}
