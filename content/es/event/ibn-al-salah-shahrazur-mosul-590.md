@@ -2,8 +2,8 @@
 id: event/ibn-al-salah-shahrazur-mosul-590
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/ibn-al-salah-shahrazur-mosul-590.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/ibn-al-salah-shahrazur-mosul-590.md}
 ---
 ## Resumen
 Ibn al-Salah estudió fiqh con su padre, Salah, en Shahrazur, cuyo padre era el shaykh de la región; luego fue llevado a Mosul, donde estudió durante un tiempo y destacó en madhhab. {cite:tarikh-islam-dhahabi p. 185}

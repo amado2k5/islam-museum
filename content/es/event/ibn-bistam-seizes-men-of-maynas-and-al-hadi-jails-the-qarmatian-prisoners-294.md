@@ -2,12 +2,12 @@
 id: event/ibn-bistam-seizes-men-of-maynas-and-al-hadi-jails-the-qarmatian-prisoners-294
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/ibn-bistam-seizes-men-of-maynas-and-al-hadi-jails-the-qarmatian-prisoners-294.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/ibn-bistam-seizes-men-of-maynas-and-al-hadi-jails-the-qarmatian-prisoners-294.md}
 ---
 
 ## Visión general
-Un alto dirigente qarmata de al-Hijr, Ibn Ghabra, estaba entre los capturados. Ibn Bistam apresó a hombres de Maynas, parientes y clientes suyos, y los llevó ante al-Hadi, que ordenó encarcelarlos.
+Entre los detenidos estaba un destacado líder karamani del Hijr, Ibn Ghabra. Ibn Bastam arrestó a los hombres de Minas, a sus familiares y a sus clientes, y los llevó ante Al-Hadi, quien ordenó su encarcelamiento.
 
 ## Detalle
-El libro dice que Ibn Ghabra, del clan de Ashid, era un alto dirigente qarmata y misionero de la aldea de al-Hijr. Ibn Bistam apresó entonces a algunos hombres de la aldea de Maynas, parientes y clientes suyos, los llevó ante al-Hadi, y fueron puestos en prisión. El pasaje pasa luego a la decisión de al-Hadi de partir hacia Sa'da y a sus órdenes sobre el tributo y sobre los que quedaban a cargo de Najran.
+El libro dice que Ibn Ghabra, de la tribu Ashd, fue un destacado qarmata y misionero de la aldea de Al-Hajar Al-Kabir. Luego Ibn Bastam capturó a algunos de los hombres de la aldea de Minas, a sus parientes y clientes, los llevó a Al-Hadi y los encarceló. La escena pasa entonces a la decisión de Al-Hadi de ir a Sa'da y a sus órdenes de pagar tributo y a quienes seguían siendo responsables de Najrán.

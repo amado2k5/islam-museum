@@ -2,12 +2,12 @@
 id: event/khazar-armenia-raid
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 9)", model: "claude-sonnet-5-5", run: "spanish-w9-2026-11-18", source: "content/en/event/khazar-armenia-raid.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/khazar-armenia-raid.md}
 ---
 ## Visión general
-En 183 H los jázaros se alzaron contra Armenia, atacaron a los musulmanes, derramaron sangre y tomaron cautivas a más de cien mil personas. {cite:tarikh-khulafa-minhaj-1434 p.461}
+En 183 H los jázaros se levantaron contra Armenia, atacaron a los musulmanes, derramaron sangre y tomaron cautivos a más de cien mil personas. {cite:tarikh-khulafa-minhaj-1434 p.461}
 
-Al-Suyuti describe lo ocurrido como un gran suceso del que nunca antes se había oído nada igual. {cite:tarikh-khulafa-minhaj-1434 p.461}
+Al-Suyuti describe lo sucedido como un gran asunto del que no se había oído nada parecido antes. {cite:tarikh-khulafa-minhaj-1434 p.461}
 
-La fecha gregoriana (hacia 798 d. C.) es derivada.
+Se deriva la fecha gregoriana (alrededor del 798 d.C.).
