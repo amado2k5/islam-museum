@@ -1,15 +1,27 @@
 ---
 id: event/day-of-shab-jabala
 lang: ar
-source_lang: en
+source_lang: ar
 translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/day-of-shab-jabala.md}
+provenance: { generated_by: "Devin subagent (prose-gaps event-1)", model: "Devin", run: devin-event-1, source: "source/kamil-ibn-al-athir PDF pp. 439-441" }
 ---
-## نظرة عامة
+
+## موجز
+يعنون ابن الأثير في الكامل هذا الخبر «يوم شعب جبلة». {cite:kamil-ibn-al-athir PDF pp. 439-441} ويذكر أن لقيط بن زرارة عزم على غزو بني عامر بن صعصعة للأخذ بثأر أخيه معبد، فجمع أسداً وغطفان وتميماً. {cite:kamil-ibn-al-athir PDF pp. 439-441} ويذكر أن [[person/qays-ibn-zuhayr|قيس بن زهير العبسي]] أشار على [[person/al-ahwas-ibn-jafar|الأحوص بن جعفر]] أن يُدخلوا نعمهم شعب جبلة ويُظمئوها أياماً، فعملوا برأيه. {cite:kamil-ibn-al-athir PDF pp. 439-441}
+
+## الإنذار
+لقي لقيط في طريقه كرب بن صفوان السعدي فاستحلفه ألا ينذر القوم، فلما دنا كرب من عامر ألقى حيث يسقون خرقة صرّ فيها حنظلة وشوكاً وتراباً وخرقتين يمانيتين وخرقة حمراء وعشرة أحجار سود. {cite:kamil-ibn-al-athir PDF pp. 439-441} فأتى بها معاوية بن قشير الأحوص بن جعفر، فسأل الأحوص قيس بن زهير العبسي عن رأيه. {cite:kamil-ibn-al-athir PDF pp. 439-441}
+
+## الرأي والتدبير
+فسّر قيس الرموز، ومنها أن الأحجار عشر ليال يأتيهم القوم إليها. {cite:kamil-ibn-al-athir PDF pp. 439-441} فقال الأحوص إنهم آخذون برأيه، فقال قيس: «فادخلوا نعمكم شعب جبلة ثم اظمئوها هذه الأيام ولا توردوها الماء»، فإذا جاء القوم أخرجوا عليهم الإبل ونخسوها بالسيوف والرماح فتخرج مذاعير عطاشاً تشغلهم وتفرق جمعهم. {cite:kamil-ibn-al-athir PDF pp. 439-441} ففعلوا ما أشار به. {cite:kamil-ibn-al-athir PDF pp. 439-441}
+
+## النص السابق للصفحة
+
+### نظرة عامة
 يوم الشيبة جبالا هو أحد أيام العرب قبل الإسلام بقليل، بين بني تميم وبني كلاب وشعبهم. [[person/laqit-ibn-zurara|لقيت بن زورارا]] شهدته في صفوف تميم والرباب. {cite:ansab-al-ashraf p. 30-31}
 
-## الحساب
+### الحساب
 يروي البلذوري في "أنسب الأشرف" أن لقيت جاء على حصان بني مغطى بالبروكاد، وسرج مذهبا من سروج خسرو، وكان أول عربي يغطيه البروكيد. ثم دارت مبارزة بينه و [[person/shurayh-ibn-al-ahwas|شريح بن الأحواس]]. سقط حصان لكيت فوق الضفة، وطعنه الشريه حتى سقط جريحا. توفي وهو يذكر زوجته دقطنوس، ابنة النعمان، وضربته بني أبس بعد موته. {cite:ansab-al-ashraf p. 30-31}
 
-## التأريخ
+### التأريخ
 لا يوجد تاريخ موثق لهذا اليوم. يحتاج إلى مصدر إضافي. {cite:ansab-al-ashraf p. 30}
