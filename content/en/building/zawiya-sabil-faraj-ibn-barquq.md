@@ -2,8 +2,9 @@
 id: building/zawiya-sabil-faraj-ibn-barquq
 lang: en
 source_lang: ar
-translators: []
-provenance: { generated_by: "Devin subagent (prose-gaps building)", model: "Devin", run: devin-building-1, source: "Archnet site 2370 via Wayback Machine snapshot" }
+translators: ["Devin subagent (prose-gaps building-22), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-22), English enrichment", model: "Devin", run: devin-building-22, source: "Archnet site 2370 via Wayback Machine snapshot" }
 ---
 
 ## Summary
@@ -14,4 +15,4 @@ The small room on the left has a very handsome wooden muqarnas ceiling; it is li
 
 ## Curatorial notes
 - Source read: Archnet, site record 2370 (Wayback Machine snapshot).
-- Archnet's entry cites: Williams, *Islamic Monuments in Cairo* (2002) and Warner, *The Monuments of Historic Cairo* (2005).
+- Archnet's entry cites Williams, Islamic Monuments in Cairo (2002), p. 97, and Warner, The Monuments of Historic Cairo (2005), p. 102.

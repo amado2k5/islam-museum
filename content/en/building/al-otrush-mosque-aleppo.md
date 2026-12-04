@@ -2,8 +2,9 @@
 id: building/al-otrush-mosque-aleppo
 lang: en
 source_lang: ar
-translators: []
-provenance: { generated_by: "Devin subagent (prose-gaps building)", model: "Devin", run: devin-building-1, source: "Archnet site 1825 via Wayback Machine snapshot" }
+translators: ["Devin subagent (prose-gaps building-22), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps building-22), English enrichment", model: "Devin", run: devin-building-22, source: "Archnet site 1825 via Wayback Machine snapshot" }
 ---
 
 ## Summary
@@ -17,4 +18,4 @@ The mosque is well known for its facade decoration, two doors and minaret {cite:
 
 ## Curatorial notes
 - Source read: Archnet, site record 1825 (Wayback Machine snapshot).
-- Archnet's entry cites: Meinecke (1992) and Rihawi (1979).
+- Archnet's entry cites Meinecke, Die Mamlukische Architektur in Ägypten und Syrien (1992), and Rihawi, Arabic Islamic Architecture in Syria (1979).
