@@ -2,10 +2,14 @@
 id: person/ibn-zunbul
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/ibn-zunbul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/person/ibn-zunbul.md}
 ---
 ## Özet
-Ahmed ibn Ali ibn Ahmed ibn Zanbal: Mısırlı bir tarihçi. Kuma ve el-najamaya bakardı ve 'al-ral' olarak anılırdı. Daha sonra ordu direktörlüğünde görev yaptı ve 980 Hicri yılından (1572 M.S.) sonra öldü. {cite:al-aalam v.1 p.179}
+Mısırlı tarihçi Ahmed ibn Ali ibn Ahmad ibn Zanbal, 980 Hicri yılından (1572) sonra öldü. {cite:al-aalam vol. 1 p. 180}
 
-"Mısır'ın Fethi", "Sultan Selim'in Biyografisi", "Kara ve Denizin Harikalarında Kralların Armağanı", "Büyü ve Kum Üzerine Makaleler" ve "Veraset Hukuku" adlı eserlerin yazarıdır. {cite:al-aalam v.1 p.179}
+## Zanaatı
+Kum ve nejma ile ilgilenirdi, bu yüzden 'kum' olarak adlandırılırdı ve sonra ordu müfettişinin çalışanıydı. {cite:al-aalam vol. 1 p. 180}
+
+## Eserleri
+"Mısır'ın Fethi" adlı kitapların yanı sıra "Sultan Selim'in Biyografisi", "Kara ve Denizin Harikalarında Kralların Hediyesi", "Büyü ve Kum Üzerine Makaleler" (hepsi el yazması) ve "Başarı Yasası" adlı eserlerin yazarıdır. {cite:al-aalam vol. 1 p. 180}
