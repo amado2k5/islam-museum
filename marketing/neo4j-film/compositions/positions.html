@@ -20,13 +20,13 @@
          twice the size with the first position on record, the Sunni one, opened in the reading panel
          (scripts/capture.mjs). The last line of that panel is the page's own: "The museum gives no verdict." -->
     <div id="pos-cam" data-layout-ignore>
-      <img id="pos-page" class="clip" data-start="0" data-duration="4.4" data-track-index="1" src="assets/footage/positions.png" alt="" />
+      <img id="pos-page" class="clip" data-start="0" data-duration="4.75" data-track-index="1" src="assets/footage/positions.png" alt="" />
     </div>
-    <div id="pos-shade" class="clip" data-start="0" data-duration="4.4" data-layout-ignore></div>
-    <div id="pos-mark" class="clip" data-start="3.2" data-duration="1.2" data-layout-ignore>
+    <div id="pos-shade" class="clip" data-start="0" data-duration="4.75" data-layout-ignore></div>
+    <div id="pos-mark" class="clip" data-start="3.57" data-duration="1.18" data-layout-ignore>
       <div id="pos-ring"></div>
     </div>
-    <div id="pos-type" class="clip" data-start="0" data-duration="4.4">
+    <div id="pos-type" class="clip" data-start="0" data-duration="4.75">
       <div id="pos-kick" class="abs kick">Where scholars disagreed</div>
       <div id="pos-h1" class="abs hl">Each</div>
       <div id="pos-h2" class="abs hl">position.</div>
@@ -36,19 +36,20 @@
   </div>
   <script>
     (function () {
+      // Every time below is in T, which scripts/retime.mjs writes from the recorded voice.
+      const T = /*T*/{"h1":1.85,"h2":2.61,"travel":2.95,"h3":3.55,"ring":3.65,"fact":2.15,"dur":4.75}/*T*/;
       const tl = gsap.timeline({ paused: true });
+      const wipe = (id, t, d = 0.3) => tl.fromTo(id, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: d, ease: "power4.out" }, t);
+      const rise = (id, t) => tl.fromTo(id, { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, t);
+      const show = (id, t, d = 0.25) => tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: d, ease: "none" }, t);
       // F1: the positions drawn [629, 481, 592, 640] with the reading panel [1249, 452, 294, 879] beside them.
       // F2: the reading panel alone, on its last line [1249, 1060, 294, 70] (boxes.json, positions).
-      const F1 = { scale: 1.4, x: -240.6, y: -470 }, F2 = { scale: 2.4, x: -2297.6, y: -2028 };
+      const F1 = { scale: 1.4, x: -240.6, y: -470 }, F1b = { scale: 1.4, x: -240.6, y: -505 }, F2 = { scale: 2.4, x: -2297.6, y: -2028 };
       tl.fromTo("#pos-cam", { scale: F1.scale * 1.05, x: F1.x - 70, y: F1.y - 50, transformOrigin: "0 0" }, { ...F1, duration: 0.5, ease: "expo.out" }, 0);
-      tl.fromTo("#pos-cam", { ...F1 }, { scale: 1.4, x: -240.6, y: -505, duration: 2.15, ease: "none", immediateRender: false }, 0.5);
-      tl.fromTo("#pos-cam", { scale: 1.4, x: -240.6, y: -505 }, { ...F2, duration: 0.6, ease: "power3.inOut", immediateRender: false }, 2.65);
-      tl.fromTo("#pos-ring", { opacity: 0, scale: 1.05 }, { opacity: 1, scale: 1, duration: 0.18, ease: "power3.out" }, 3.28);
-      tl.fromTo("#pos-kick", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.25, ease: "power4.out" }, 0.1);
-      tl.fromTo("#pos-h1", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.45);
-      tl.fromTo("#pos-h2", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.7);
-      tl.fromTo("#pos-h3", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 3.18);
-      tl.fromTo("#pos-fact", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 1.5);
+      tl.fromTo("#pos-cam", { ...F1 }, { ...F1b, duration: Math.max(0.2, T.travel - 0.5), ease: "none", immediateRender: false }, 0.5);
+      tl.fromTo("#pos-cam", { ...F1b }, { ...F2, duration: 0.6, ease: "power3.inOut", immediateRender: false }, T.travel);
+      tl.fromTo("#pos-ring", { opacity: 0, scale: 1.05 }, { opacity: 1, scale: 1, duration: 0.18, ease: "power3.out" }, T.ring);
+      wipe("#pos-kick", 0.1, 0.25); rise("#pos-h1", T.h1); rise("#pos-h2", T.h2); rise("#pos-h3", T.h3); show("#pos-fact", T.fact, 0.2);
       window.__timelines = window.__timelines || {};
       window.__timelines["positions"] = tl;
     })();

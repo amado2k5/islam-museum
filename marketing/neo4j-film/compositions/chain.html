@@ -20,15 +20,15 @@
     <!-- The real workbench, photographed at twice the size (scripts/capture.mjs): "Trace a connection" from Malik ibn
          Anas to Ahmad ibn Hanbal, kind of road "Chain of learning", read as a chain of evidence. -->
     <div id="chain-cam" data-layout-ignore>
-      <img id="chain-page" class="clip" data-start="0" data-duration="5.8" data-track-index="1" src="assets/footage/chain.png" alt="" />
+      <img id="chain-page" class="clip" data-start="0" data-duration="6.25" data-track-index="1" src="assets/footage/chain.png" alt="" />
     </div>
-    <div id="chain-shade" class="clip" data-start="0" data-duration="5.8" data-layout-ignore></div>
-    <div id="chain-marks" class="clip" data-start="3.1" data-duration="2.7" data-layout-ignore>
+    <div id="chain-shade" class="clip" data-start="0" data-duration="6.25" data-layout-ignore></div>
+    <div id="chain-marks" class="clip" data-start="3.47" data-duration="2.78" data-layout-ignore>
       <div id="chain-s1" class="box"></div>
       <div id="chain-s2" class="box"></div>
       <div id="chain-s3" class="box"></div>
     </div>
-    <div id="chain-type" class="clip" data-start="0" data-duration="5.8">
+    <div id="chain-type" class="clip" data-start="0" data-duration="6.25">
       <div id="chain-kick" class="abs kick">Workbench</div>
       <div id="chain-h1" class="abs hl">Ask how</div>
       <div id="chain-h2" class="abs hl">they</div>
@@ -38,22 +38,21 @@
   </div>
   <script>
     (function () {
+      // Every time below is in T, which scripts/retime.mjs writes from the recorded voice.
+      const T = /*T*/{"h1":0.33,"h2":0.96,"h3":1.77,"travel":2.39,"s1":3.57,"fact":4.29,"dur":6.25,"s2":3.89,"s3":4.06}/*T*/;
       const tl = gsap.timeline({ paused: true });
+      const wipe = (id, t, d = 0.3) => tl.fromTo(id, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: d, ease: "power4.out" }, t);
+      const rise = (id, t) => tl.fromTo(id, { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, t);
+      const show = (id, t, d = 0.25) => tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: d, ease: "none" }, t);
       // F1: the question, the form [364, 280, 1192, 224] with the first of the answer under it.
       // F2: the answer, the list of steps [629, 559, 592, 520], at twice its size (boxes.json, chain).
-      const F1 = { scale: 1.42, x: 109, y: -137 }, F2 = { scale: 2, x: -619, y: -1098 };
+      const F1 = { scale: 1.42, x: 109, y: -137 }, F1b = { scale: 1.46, x: 94.6, y: -152 }, F2 = { scale: 2, x: -619, y: -1098 };
       tl.fromTo("#chain-cam", { scale: F1.scale * 1.05, x: F1.x - 60, y: F1.y - 40, transformOrigin: "0 0" }, { ...F1, duration: 0.5, ease: "expo.out" }, 0);
-      tl.fromTo("#chain-cam", { ...F1 }, { scale: 1.46, x: 94.6, y: -152, duration: 1.6, ease: "none", immediateRender: false }, 0.5);
-      tl.fromTo("#chain-cam", { scale: 1.46, x: 94.6, y: -152 }, { ...F2, duration: 0.7, ease: "power3.inOut", immediateRender: false }, 2.1);
+      tl.fromTo("#chain-cam", { ...F1 }, { ...F1b, duration: Math.max(0.2, T.travel - 0.5), ease: "none", immediateRender: false }, 0.5);
+      tl.fromTo("#chain-cam", { ...F1b }, { ...F2, duration: 0.7, ease: "power3.inOut", immediateRender: false }, T.travel);
       // "step", "by", "step": each card is ringed on its word
-      [["#chain-s1", 3.21], ["#chain-s2", 3.44], ["#chain-s3", 3.62]].forEach(([id, t]) => {
-        tl.fromTo(id, { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.16, ease: "power3.out" }, t);
-      });
-      tl.fromTo("#chain-kick", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.25, ease: "power4.out" }, 0.1);
-      tl.fromTo("#chain-h1", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.25);
-      tl.fromTo("#chain-h2", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 0.9);
-      tl.fromTo("#chain-h3", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 1.75);
-      tl.fromTo("#chain-fact", { opacity: 0 }, { opacity: 1, duration: 0.3, ease: "none" }, 2.9);
+      [["#chain-s1", T.s1], ["#chain-s2", T.s2], ["#chain-s3", T.s3]].forEach(([id, t]) => tl.fromTo(id, { opacity: 0, scale: 1.04 }, { opacity: 1, scale: 1, duration: 0.16, ease: "power3.out" }, t));
+      wipe("#chain-kick", 0.1, 0.25); rise("#chain-h1", T.h1); rise("#chain-h2", T.h2); rise("#chain-h3", T.h3); show("#chain-fact", T.fact, 0.3);
       window.__timelines = window.__timelines || {};
       window.__timelines["chain"] = tl;
     })();

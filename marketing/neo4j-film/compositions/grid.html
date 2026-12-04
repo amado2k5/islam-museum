@@ -19,19 +19,19 @@
     <!-- Two real pages, photographed at twice the size (scripts/capture.mjs): the matrix view on al-Shafi'i, then the
          shape view of the whole graph (a chord diagram of the kinds of record, and the dated records by Hijri century). -->
     <div id="grid-cama" data-layout-ignore>
-      <img id="grid-pagea" class="clip" data-start="0" data-duration="1.3" data-track-index="1" src="assets/footage/grid.png" alt="" />
+      <img id="grid-pagea" class="clip" data-start="0" data-duration="1.78" data-track-index="1" src="assets/footage/grid.png" alt="" />
     </div>
     <div id="grid-camb" data-layout-ignore>
-      <img id="grid-pageb" class="clip" data-start="1.3" data-duration="3.1" data-track-index="1" src="assets/footage/shape.png" alt="" />
+      <img id="grid-pageb" class="clip" data-start="1.78" data-duration="2.72" data-track-index="1" src="assets/footage/shape.png" alt="" />
     </div>
-    <div id="grid-shade" class="clip" data-start="0" data-duration="4.4" data-layout-ignore></div>
-    <div id="grid-ta" class="clip" data-start="0" data-duration="1.3">
+    <div id="grid-shade" class="clip" data-start="0" data-duration="4.5" data-layout-ignore></div>
+    <div id="grid-ta" class="clip" data-start="0" data-duration="1.78">
       <div id="grid-kicka" class="abs kick">Matrix</div>
       <div id="grid-a1" class="abs hl">As a</div>
       <div id="grid-a2" class="abs hl gold">grid.</div>
       <div id="grid-afact" class="abs fact">49 records, 65 relations.</div>
     </div>
-    <div id="grid-tb" class="clip" data-start="1.3" data-duration="3.1">
+    <div id="grid-tb" class="clip" data-start="1.78" data-duration="2.72">
       <div id="grid-kickb" class="abs kick">Shape</div>
       <div id="grid-b1" class="abs hl">As a</div>
       <div id="grid-b2" class="abs hl gold">whole.</div>
@@ -40,21 +40,21 @@
   </div>
   <script>
     (function () {
+      // Every time below is in T, which scripts/retime.mjs writes from the recorded voice.
+      const T = /*T*/{"cut":1.78,"a1":0.35,"a2":1.2,"b1":1.86,"b2":2.45,"bfact":2.08,"bars":3.1,"dur":4.5}/*T*/;
       const tl = gsap.timeline({ paused: true });
-      // The matrix is [364, 251, 868, 868] on its page: the camera travels down it.
-      tl.fromTo("#grid-cama", { scale: 1.5876, x: -35.9, y: -330, transformOrigin: "0 0" }, { scale: 1.5876, x: -35.9, y: -560, duration: 1.3, ease: "none" }, 0);
+      const wipe = (id, t, d = 0.3) => tl.fromTo(id, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: d, ease: "power4.out" }, t);
+      const rise = (id, t) => tl.fromTo(id, { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, t);
+      const show = (id, t, d = 0.25) => tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: d, ease: "none" }, t);
+      // The matrix is [364, 251, 868, 868] on its page: the camera travels down it until the word "or" (T.cut).
+      tl.fromTo("#grid-cama", { scale: 1.5876, x: -35.9, y: -330, transformOrigin: "0 0" }, { scale: 1.5876, x: -35.9, y: -330 - 175 * T.cut, duration: T.cut, ease: "none" }, 0);
       // The chord diagram is [488, 154, 620, 620] on its page, the bars under it [376, 823, 868, 250].
-      const C = { scale: 1.6, x: -45.8, y: -202.4 }, B = { scale: 1.5876, x: -54.9, y: -965 };
-      tl.fromTo("#grid-camb", { scale: C.scale * 1.06, x: C.x - 80, y: C.y - 50, transformOrigin: "0 0" }, { ...C, duration: 0.45, ease: "expo.out", immediateRender: false }, 1.3);
-      tl.fromTo("#grid-camb", { ...C }, { scale: 1.66, x: -85, y: -230, duration: 1.2, ease: "none", immediateRender: false }, 1.75);
-      tl.fromTo("#grid-camb", { scale: 1.66, x: -85, y: -230 }, { ...B, duration: 0.55, ease: "power3.inOut", immediateRender: false }, 2.95);
-      tl.fromTo("#grid-kicka", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.22, ease: "power4.out" }, 0.06);
-      tl.fromTo("#grid-a1", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.26, ease: "expo.out" }, 0.2);
-      tl.fromTo("#grid-a2", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.26, ease: "expo.out" }, 0.78);
-      tl.fromTo("#grid-afact", { opacity: 0 }, { opacity: 1, duration: 0.1, ease: "none" }, 0.02);
-      tl.fromTo("#grid-b1", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.26, ease: "expo.out" }, 1.38);
-      tl.fromTo("#grid-b2", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.26, ease: "expo.out" }, 1.89);
-      tl.fromTo("#grid-bfact", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 1.7);
+      const C = { scale: 1.6, x: -45.8, y: -202.4 }, C2 = { scale: 1.66, x: -85, y: -230 }, B = { scale: 1.5876, x: -54.9, y: -965 };
+      tl.fromTo("#grid-camb", { scale: C.scale * 1.06, x: C.x - 80, y: C.y - 50, transformOrigin: "0 0" }, { ...C, duration: 0.45, ease: "expo.out", immediateRender: false }, T.cut);
+      tl.fromTo("#grid-camb", { ...C }, { ...C2, duration: Math.max(0.2, T.bars - T.cut - 0.45), ease: "none", immediateRender: false }, T.cut + 0.45);
+      tl.fromTo("#grid-camb", { ...C2 }, { ...B, duration: 0.55, ease: "power3.inOut", immediateRender: false }, T.bars);
+      wipe("#grid-kicka", 0.06, 0.22); rise("#grid-a1", T.a1); rise("#grid-a2", T.a2); show("#grid-afact", 0.02, 0.1);
+      rise("#grid-b1", T.b1); rise("#grid-b2", T.b2); show("#grid-bfact", T.bfact, 0.2);
       window.__timelines = window.__timelines || {};
       window.__timelines["grid"] = tl;
     })();

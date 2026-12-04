@@ -1,117 +1,145 @@
 {
-  "voice": "af_heart",
-  "speed": 1.12,
+  "voice": "am_michael",
+  "speed": 1.15,
   "lines": [
     {
       "id": "l01",
       "scene": "open",
       "say": "Most databases store rows.",
       "tts": "Most databases store rows.",
-      "at": 0.3
+      "at": 0.25
     },
     {
       "id": "l02",
       "scene": "open",
       "say": "Neo4j stores relationships.",
-      "tts": "Neo four jay stores relationships.",
-      "at": 2.1
+      "tts": "Neo-four-jay stores relationships.",
+      "at": 2.48
     },
     {
       "id": "l03",
       "scene": "open",
       "say": "It's how people think. And it's what AI agents and robots need: facts they can trace.",
-      "tts": "It's how people think. And it's what A.I. agents and robots need: facts they can trace.",
-      "at": 4.7
+      "tts": "It's how people think. And it's what AI agents and robots need: facts they can trace.",
+      "at": 5.17,
+      "pauses": [
+        {
+          "pause": 1,
+          "seconds": 0.5
+        }
+      ]
     },
     {
       "id": "l04",
       "scene": "scale",
       "say": "So we put fourteen centuries of Islamic history into one.",
       "tts": "So we put fourteen centuries of Islamic history into one.",
-      "at": 10.4
+      "at": 11.25
     },
     {
       "id": "l05",
       "scene": "scale",
       "say": "Ninety-three thousand nodes. A hundred and thirty thousand relationships.",
       "tts": "Ninety-three thousand nodes. A hundred and thirty thousand relationships.",
-      "at": 13.7
+      "at": 15.14,
+      "pauses": [
+        {
+          "pause": 1,
+          "seconds": 0.45
+        }
+      ]
     },
     {
       "id": "l06",
       "scene": "v3d",
       "say": "Turn a scholar's world in three dimensions.",
       "tts": "Turn a scholar's world in three dimensions.",
-      "at": 18.45
+      "at": 20.1
     },
     {
       "id": "l07",
       "scene": "whole",
       "say": "See the best-connected records at once, and fly to any one of them.",
       "tts": "See the best-connected records at once, and fly to any one of them.",
-      "at": 24.25
+      "at": 24.05
     },
     {
       "id": "l08",
       "scene": "years",
       "say": "Lay teachers and students along the Hijri centuries.",
       "tts": "Lay teachers and students along the Hijri centuries.",
-      "at": 30.45
+      "at": 29.3
     },
     {
       "id": "l09",
       "scene": "grid",
       "say": "Read it as a grid. Or see what the whole graph is made of.",
       "tts": "Read it as a grid. Or see what the whole graph is made of.",
-      "at": 34.15
+      "at": 33.55,
+      "pauses": [
+        {
+          "pause": 1,
+          "seconds": 0.45
+        }
+      ]
     },
     {
       "id": "l10",
       "scene": "chain",
       "say": "Ask how two scholars are connected, and get the road, step by step, with its sources.",
       "tts": "Ask how two scholars are connected, and get the road, step by step, with its sources.",
-      "at": 38.6
+      "at": 38.05
     },
     {
       "id": "l11",
       "scene": "positions",
       "say": "Where scholars disagreed, see each recorded position. No verdict.",
       "tts": "Where scholars disagreed, see each recorded position. No verdict.",
-      "at": 44.4
+      "at": 44.3
     },
     {
       "id": "l12",
       "scene": "arabic",
       "say": "In seven languages.",
       "tts": "In seven languages.",
-      "at": 48.75
+      "at": 49.05
     },
     {
       "id": "l13",
       "scene": "agents",
       "say": "And AI agents can ask the same graph, through six open tools.",
-      "tts": "And A.I. agents can ask the same graph, through six open tools.",
-      "at": 50.75
+      "tts": "And AI agents can ask the same graph, through six open tools.",
+      "at": 51.3
     },
     {
       "id": "l14",
       "scene": "end",
       "say": "Open data. Open code. Free to build on.",
       "tts": "Open data. Open code. Free to build on.",
-      "at": 55.95
+      "at": 56.05,
+      "parts": [
+        "Open data.",
+        "Open code.",
+        "Free to build on."
+      ],
+      "gap": 0.38
     },
     {
       "id": "l15",
       "scene": "end",
       "say": "islam.museum",
       "tts": "Islam dot museum.",
-      "at": 59.2
+      "at": 60.11
     }
   ],
-  "seconds": 64.5,
+  "seconds": 65.5,
   "music": {
-    "track": "Fourteen Centuries (Restructured)",
-    "from": 69.7,
-    "why": "the track lifts at 87.7 s; the film's first product shot is at 18 s"
+    "track": "Electronic beat made for the film",
+    "file": "assets/audio/beat.wav",
+    "from": 0,
+    "lufs": -14.5,
+    "open": 0.8,
+    "under": 0.2,
+    "why": "scripts/build-beat.mjs lays it out from script/timeline.json: its drop is the first product shot"
   }
 }

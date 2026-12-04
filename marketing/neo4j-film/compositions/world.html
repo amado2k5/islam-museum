@@ -4,7 +4,7 @@
     #world-canvas { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; display: block; }
   </style>
   <div id="root" data-composition-id="world" data-width="1920" data-height="1080">
-    <canvas id="world-canvas" class="clip" data-start="0" data-duration="64.5" width="1920" height="1080" data-layout-ignore></canvas>
+    <canvas id="world-canvas" class="clip" data-start="0" data-duration="65.5" width="1920" height="1080" data-layout-ignore></canvas>
   </div>
   <script>
     (function () {
@@ -13,6 +13,8 @@
       // (10.4 s on). It is an illustration of the sentence being spoken, not a picture of the museum's data: the
       // museum's own graph is shown from 18 s on, from its real pages. From 18 s this layer is only the ground, and
       // from 55.6 s it opens to ivory for the end card.
+      // Its moments are in T, which scripts/retime.mjs writes from the recorded voice.
+      const T = /*T*/{"neo":2.52,"dim":5.02,"road":9.4,"pull":11.25,"drop":20,"end":55.75,"dur":65.5}/*T*/;
       const W = 1920, H = 1080;
       const cv = document.getElementById("world-canvas"), ctx = cv.getContext("2d");
       let seed = 1447;
@@ -48,17 +50,17 @@
       }
       function draw(t) {
         ground();
-        if (t >= 55.6) { // the end card's ivory opens from the centre
-          const k = clamp((t - 55.6) / 0.2); ctx.fillStyle = "#f9f8f6";
+        if (t >= T.end) { // the end card's ivory opens from the centre
+          const k = clamp((t - T.end) / 0.2); ctx.fillStyle = "#f9f8f6";
           if (k >= 1) ctx.fillRect(0, 0, W, H); else { ctx.beginPath(); ctx.arc(W / 2, H / 2, 1150 * k * k, 0, 6.283); ctx.fill(); }
           return;
         }
-        if (t >= 18) return;
+        if (t >= T.drop) return;
 
-        const morph = io(clamp((t - 2.1) / 0.9));           // table to graph
-        const dim = 1 - 0.62 * clamp((t - 4.55) / 0.3);     // the graph steps back behind the type
-        const down = io(clamp((t - 4.55) / 0.5));           // and moves down, clear of the lines of type
-        const pull = io(clamp((t - 10.4) / 2.6));           // the camera pulls back
+        const morph = io(clamp((t - T.neo) / 0.9));           // table to graph
+        const dim = 1 - 0.62 * clamp((t - T.dim) / 0.3);     // the graph steps back behind the type
+        const down = io(clamp((t - T.dim) / 0.5));           // and moves down, clear of the lines of type
+        const pull = io(clamp((t - T.pull) / 2.6));           // the camera pulls back
         const k = 1 - 0.64 * pull, ox = (1300 - 340 * pull), oy = 540;
         const X = (x) => (x - 1300) * k + ox + 40 * down * (1 - pull), Y = (y) => (y - 540) * k + oy + 110 * down * (1 - pull);
 
@@ -70,8 +72,8 @@
             ctx.globalAlpha = a; ctx.beginPath(); ctx.moveTo(776, 208 + r * 84); ctx.lineTo(1784, 208 + r * 84); ctx.stroke();
           }
           // one row at a time is read
-          const row = Math.floor(clamp((t - 0.6) / 1.5) * ROWS);
-          if (t > 0.6 && t < 2.1) { ctx.globalAlpha = 0.1 * (1 - morph); ctx.fillStyle = "#f9f8f6"; ctx.fillRect(776, 208 + Math.min(row, ROWS - 1) * 84, 1008, 84); }
+          const row = Math.floor(clamp((t - 0.6) / (T.neo - 0.6)) * ROWS);
+          if (t > 0.6 && t < T.neo) { ctx.globalAlpha = 0.1 * (1 - morph); ctx.fillStyle = "#f9f8f6"; ctx.fillRect(776, 208 + Math.min(row, ROWS - 1) * 84, 1008, 84); }
         }
         // the far graphs
         if (pull > 0) {
@@ -91,21 +93,21 @@
           x[i] = X(gx[i] + (wx - gx[i]) * morph); y[i] = Y(gy[i] + (wy - gy[i]) * morph);
         }
         // the relationships grow out of each dot towards its hub, then the hubs find each other
-        if (t > 2.3) {
+        if (t > T.neo + 0.2) {
           ctx.strokeStyle = "#e6d5b8"; ctx.lineWidth = 1.6 * (0.6 + 0.4 * k);
           for (let i = HUBS.length; i < N; i++) {
-            const e = out(clamp((t - 2.3 - dl[i] * 0.55) / 0.45)); if (e <= 0) continue;
+            const e = out(clamp((t - T.neo - 0.2 - dl[i] * 0.55) / 0.45)); if (e <= 0) continue;
             const h = hub[i]; ctx.globalAlpha = 0.42 * dim; ctx.beginPath(); ctx.moveTo(x[i], y[i]); ctx.lineTo(x[i] + (x[h] - x[i]) * e, y[i] + (y[h] - y[i]) * e); ctx.stroke();
           }
           ctx.lineWidth = 3 * (0.6 + 0.4 * k);
-          HUB_TIES.forEach(([a, b], n) => { const e = out(clamp((t - 2.75 - n * 0.06) / 0.4)); if (e <= 0) return; ctx.globalAlpha = 0.6 * dim; ctx.beginPath(); ctx.moveTo(x[a], y[a]); ctx.lineTo(x[a] + (x[b] - x[a]) * e, y[a] + (y[b] - y[a]) * e); ctx.stroke(); });
+          HUB_TIES.forEach(([a, b], n) => { const e = out(clamp((t - T.neo - 0.65 - n * 0.06) / 0.4)); if (e <= 0) return; ctx.globalAlpha = 0.6 * dim; ctx.beginPath(); ctx.moveTo(x[a], y[a]); ctx.lineTo(x[a] + (x[b] - x[a]) * e, y[a] + (y[b] - y[a]) * e); ctx.stroke(); });
         }
         // the road, traced hub by hub while "facts they can trace" is said
         const onRoad = new Set();
-        if (t >= 8.68 && t < 10.2) {
+        if (t >= T.road && t < T.pull) {
           ctx.strokeStyle = "#c5a059"; ctx.lineWidth = 7; ctx.globalAlpha = 0.95; ctx.lineCap = "round";
           for (let n = 0; n < ROAD.length - 1; n++) {
-            const e = out(clamp((t - 8.68 - n * 0.24) / 0.24)); if (e <= 0) break;
+            const e = out(clamp((t - T.road - n * 0.24) / 0.24)); if (e <= 0) break;
             const a = ROAD[n], b = ROAD[n + 1]; onRoad.add(a); if (e > 0.95) onRoad.add(b);
             ctx.beginPath(); ctx.moveTo(x[a], y[a]); ctx.lineTo(x[a] + (x[b] - x[a]) * e, y[a] + (y[b] - y[a]) * e); ctx.stroke();
           }
@@ -124,7 +126,7 @@
       }
       const state = { t: 0 };
       const tl = gsap.timeline({ paused: true });
-      tl.to(state, { t: 64.5, duration: 64.5, ease: "none", onUpdate: () => draw(state.t) }, 0);
+      tl.to(state, { t: T.dur, duration: T.dur, ease: "none", onUpdate: () => draw(state.t) }, 0);
       draw(0);
       window.__timelines = window.__timelines || {};
       window.__timelines["world"] = tl;

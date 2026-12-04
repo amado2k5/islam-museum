@@ -25,14 +25,14 @@
     <!-- A real call to the service's MCP endpoint and what it answered, made on 3 December 2026 against the local
          copy of the service (README, "Every claim"). The answer is written as the chain it is: each step starts where
          the one before it ended. The six names are the tools the endpoint lists. -->
-    <div id="ag-type" class="clip" data-start="0" data-duration="5">
+    <div id="ag-type" class="clip" data-start="0" data-duration="4.75">
       <div id="ag-kick" class="abs kick">For AI agents</div>
       <div id="ag-h1" class="abs hl">Agents</div>
       <div id="ag-h2" class="abs hl">ask it</div>
       <div id="ag-h3" class="abs hl gold">too.</div>
       <div id="ag-fact" class="abs fact">Six MCP tools. No key.</div>
     </div>
-    <div id="ag-term" class="clip" data-start="0.1" data-duration="4.9">
+    <div id="ag-term" class="clip" data-start="0.1" data-duration="4.65">
       <div id="ag-card"></div>
       <div id="ag-l1" class="ln"><span class="m">POST</span> /v1/graph/mcp   <span class="m">tools/call</span></div>
       <div id="ag-l2" class="ln"><span class="k">find_historical_connection</span>({</div>
@@ -55,21 +55,18 @@
   </div>
   <script>
     (function () {
+      // Every time below is in T, which scripts/retime.mjs writes from the recorded voice.
+      const T = /*T*/{"h1":0.57,"h2":1.57,"h3":2.61,"ans":1.57,"chips":2.98,"dur":4.75}/*T*/;
       const tl = gsap.timeline({ paused: true });
-      tl.fromTo("#ag-kick", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.25, ease: "power4.out" }, 0.1);
-      tl.fromTo("#ag-h1", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 1.2);
-      tl.fromTo("#ag-h2", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 1.55);
-      tl.fromTo("#ag-h3", { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, 2.1);
-      tl.fromTo("#ag-fact", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 3.17);
+      const wipe = (id, t, d = 0.3) => tl.fromTo(id, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: d, ease: "power4.out" }, t);
+      const rise = (id, t) => tl.fromTo(id, { y: 46, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: "expo.out" }, t);
+      const show = (id, t, d = 0.25) => tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: d, ease: "none" }, t);
+      wipe("#ag-kick", 0.1, 0.25); rise("#ag-h1", T.h1); rise("#ag-h2", T.h2); rise("#ag-h3", T.h3); show("#ag-fact", T.chips, 0.2);
       tl.fromTo("#ag-card", { clipPath: "inset(0% 0% 100% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.3, ease: "power4.out" }, 0.1);
-      // the request is written line by line, then the answer comes back
-      [["#ag-l1", 0.3], ["#ag-l2", 0.5], ["#ag-l3", 0.64], ["#ag-l3b", 0.78], ["#ag-l4", 0.92], ["#ag-l5", 1.64], ["#ag-l6", 1.86], ["#ag-l7", 2.02], ["#ag-l8", 2.2], ["#ag-l9", 2.38], ["#ag-l10", 2.8]].forEach(([id, t]) => {
-        tl.fromTo(id, { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.22, ease: "power2.out" }, t);
-      });
-      // "six open tools": the six names the endpoint lists, on the word "six" (3.17 s)
-      ["#ag-t1", "#ag-t2", "#ag-t3", "#ag-t4", "#ag-t5", "#ag-t6"].forEach((id, i) => {
-        tl.fromTo(id, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)" }, 3.17 + i * 0.06);
-      });
+      // the request is written line by line, then the answer comes back as "ask" is said
+      [["#ag-l1", 0.3], ["#ag-l2", 0.5], ["#ag-l3", 0.64], ["#ag-l3b", 0.78], ["#ag-l4", 0.92], ["#ag-l5", T.ans], ["#ag-l6", T.ans + 0.22], ["#ag-l7", T.ans + 0.38], ["#ag-l8", T.ans + 0.56], ["#ag-l9", T.ans + 0.74], ["#ag-l10", T.ans + 1.15]].forEach(([id, t]) => wipe(id, t, 0.22));
+      // "six open tools": the six names the endpoint lists, on the word "six"
+      ["#ag-t1", "#ag-t2", "#ag-t3", "#ag-t4", "#ag-t5", "#ag-t6"].forEach((id, i) => tl.fromTo(id, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.2, ease: "back.out(2)" }, T.chips + i * 0.06));
       window.__timelines = window.__timelines || {};
       window.__timelines["agents"] = tl;
     })();

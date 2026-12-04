@@ -22,14 +22,14 @@
   </style>
   <div id="root" data-composition-id="end" data-width="1920" data-height="1080">
     <!-- 55.95 s: "Open data. Open code. Free to build on." -->
-    <div id="en-a" class="clip" data-start="0" data-duration="3.4">
+    <div id="en-a" class="clip" data-start="0" data-duration="4.21">
       <div id="en-a1" class="abs">Open data.</div>
       <div id="en-a2" class="abs">Open code.</div>
       <div id="en-a3" class="abs">Free to build on.</div>
       <div id="en-a4" class="abs">Data CC0 · Code MIT · Articles CC BY-SA 4.0</div>
     </div>
     <!-- 59.2 s: "islam.museum", then the card is held so its notes can be read -->
-    <div id="en-b" class="clip" data-start="3.4" data-duration="5.5">
+    <div id="en-b" class="clip" data-start="4.21" data-duration="5.54">
       <div id="en-mark"><img src="assets/brand/logo-mark.svg" alt="islam.museum" /></div>
       <div id="en-name" class="abs">islam.museum</div>
       <div id="en-ar" class="abs" lang="ar">متحف الإسلام</div>
@@ -42,17 +42,19 @@
   </div>
   <script>
     (function () {
+      // Every time below is in T, which scripts/retime.mjs writes from the recorded voice.
+      const T = /*T*/{"a1":0.34,"a2":1.61,"a3":2.86,"b0":4.21,"dur":9.75}/*T*/;
       const tl = gsap.timeline({ paused: true });
       const punch = (id, t, from = 1.5) => tl.fromTo(id, { scale: from, opacity: 0, filter: "blur(12px)", transformOrigin: "0% 60%" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.24, ease: "expo.out" }, t);
-      // local time = film time - 55.6
-      punch("#en-a1", 0.41); punch("#en-a2", 1.27);
-      tl.fromTo("#en-a4", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 0.85);
-      tl.fromTo("#en-a3", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.4, ease: "power4.out" }, 2.07);
-      tl.fromTo("#en-mark", { scale: 2.4, opacity: 0, rotation: -22 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.5, ease: "expo.out" }, 3.42);
-      tl.fromTo("#en-name", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.42, ease: "power3.out" }, 3.66);
-      tl.fromTo("#en-ar", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, 3.96);
-      tl.fromTo(["#en-b1", "#en-b2"], { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, stagger: 0.15, ease: "power2.out" }, 4.12);
-      tl.fromTo(["#en-n1", "#en-n2", "#en-n3"], { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, 4.3);
+      const show = (id, t, d = 0.25) => tl.fromTo(id, { opacity: 0 }, { opacity: 1, duration: d, ease: "none" }, t);
+      punch("#en-a1", T.a1); punch("#en-a2", T.a2); show("#en-a4", T.a1 + 0.45, 0.2);
+      tl.fromTo("#en-a3", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.4, ease: "power4.out" }, T.a3);
+      // the mark lands as "islam.museum" is said, then the card is held so its notes can be read
+      tl.fromTo("#en-mark", { scale: 2.4, opacity: 0, rotation: -22 }, { scale: 1, opacity: 1, rotation: 0, duration: 0.5, ease: "expo.out" }, T.b0 + 0.02);
+      tl.fromTo("#en-name", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.42, ease: "power3.out" }, T.b0 + 0.26);
+      tl.fromTo("#en-ar", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power2.out" }, T.b0 + 0.56);
+      tl.fromTo(["#en-b1", "#en-b2"], { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, stagger: 0.15, ease: "power2.out" }, T.b0 + 0.72);
+      tl.fromTo(["#en-n1", "#en-n2", "#en-n3"], { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "none" }, T.b0 + 0.9);
       window.__timelines = window.__timelines || {};
       window.__timelines["end"] = tl;
     })();
