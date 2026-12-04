@@ -2,11 +2,11 @@
 id: event/bayat-al-hasan-ibn-ali
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/bayat-al-hasan-ibn-ali.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/bayat-al-hasan-ibn-ali.md}
 ---
 ## Visión general
-A al-Hasan ibn Ali se le prestó juramento de lealtad al califato en 40 H. {cite:tabari-tarikh-abu-al-fadl j.5 p.158}
+Al-Hasan ibn Ali recibió el juramento de lealtad al califato en el año 40 H. {cite:tabari-tarikh-abu-al-fadl j.5 p.158}
 
-## El relato de al-Tabari
-al-Tabari relata que el primero en prestarle lealtad fue Qays ibn Sa'd, que le dijo: «Extiende tu mano y te juraré fidelidad sobre el Libro de Dios y la Sunna de Su Profeta». al-Hasan estipuló que el juramento fuera sobre el Libro de Dios y la Sunna de Su Profeta, de modo que Qays le juró fidelidad, y luego lo hizo la gente. En la redacción de al-Tabari el relato se introduce con «se dijo», de modo que los detalles se atribuyen a un informe y no se presentan como ciertos. {cite:tabari-tarikh-abu-al-fadl j.5 p.158}
+## Relato de al-Tabari
+al-Tabari relata que el primero en darle lealtad fue Qays ibn Sa'd, quien le dijo: «Extiende la mano y te prometeré sobre el Libro de Dios y la Sunna de Su Profeta.» Al-Hasan estipuló que la promesa fuera sobre el Libro de Dios y la Sunna de Su Profeta, así que Qays le prometió lealdad, y luego el pueblo lo hizo. En la redacción de al-Tabari se introduce el relato con "se dijo", por lo que los detalles se atribuyen a un informe, aunque no se afirma como seguro. {cite:tabari-tarikh-abu-al-fadl j.5 p.158}
