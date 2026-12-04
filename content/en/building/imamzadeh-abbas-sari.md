@@ -2,22 +2,22 @@
 id: building/imamzadeh-abbas-sari
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-19), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-19)", model: "Devin", run: devin-building-19, source: "TEI-Épigraphie Islamicum fiches 36297, 36301; Wikidata Q5960515" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-19), rewritten by verifier claude-sonnet-verifier-b19fix", model: "Devin", run: devin-building-19, source: "Thesaurus d'Epigraphie Islamique, fiches 36297 and 36301" }
 ---
 
 ## Summary
-The Imamzadeh Abbas mausoleum at Azadegalah, four kilometres east of Sari on the northern stretch of the Gurgan road, is a tomb carrying a Persian construction inscription on wood dated 827 AH / 1423-1424 CE and an Arabic signature dated 897 AH / 1491-1492 CE {cite:tei-epigraphie 36297} {cite:tei-epigraphie 36301} {cite:wikidata Q5960515}.
+The Imamzadeh Abbas stands in the village of Azadgala, now absorbed into [[place/sari|Sari]] in Iran, about four kilometres east of the town near the northern stretch of the road to Gurgan; a wooden band under its roof records, in Persian, the "appearance" of the grave of Imamzada Abbas son of Musa Kazim in Ramadan 0827 AH / 1424 CE, and a door leaf carries a craftsman's signature {cite:tei-epigraphie 36297} {cite:tei-epigraphie 36301}.
 
-## The construction inscription and signature
-Carved on wood in a long rectangular frame of one line on a window of the mausoleum is a Persian construction inscription dated 827 AH / 1423-1424 CE {cite:tei-epigraphie 36297}. It is joined by an Arabic signature dated 897 AH / 1491-1492 CE, carved on a vertical panel at the base of the door leaf; Golombek and Wilber note a donor named Sayyid Amin (?) ibn Sayyid Sharaf al-Din Husayn, while Pope and Ackerman identify the donor Aqa Husayn and the joiner Bahran-i-Saravi of Iskandarabad {cite:tei-epigraphie 36301}. The two inscriptions document two phases: foundation in 827 AH and a later signature/restoration in 897 AH.
+## The wooden band, 0827 AH
+Fiche 36297 describes a window under the roof of the mausoleum, with a wooden one-line band in raised cursive letters in a long rectangular frame {cite:tei-epigraphie 36297}. The fiche classes it as a construction text, but the Persian text, taken from a local website on the imamzadas of Sari, speaks of the "appearance and emergence" of the grave of the Imamzada Ma'sum Abbas son of Musa Kazim on Thursday the first of the blessed month of Ramadan of the year eight hundred and twenty-seven, and says that Sayyid Amir son of Sayyid Sharaf al-Din Husayni gave permission on that night; the end of the sentence is obscure {cite:tei-epigraphie 36297}.
 
-## Location and record
-The mausoleum stands at Azadegalah, four kilometres east of Sari on the northern stretch of the Gurgan road — now absorbed into Sari {cite:tei-epigraphie 36297}. The record places the tomb in Sari with Wikidata ID Q5960515 {cite:wikidata Q5960515}.
+## The date and what it records
+The fiche gives the English rendering of Golombek and Wilber (1988), which reads the day as the twenty-first of Ramadan and gives 7 August 1424, and notes that they call the meaning unclear and name a Sayyid Amin(?) son of Sayyid Sharaf al-Din Husayn {cite:tei-epigraphie 36297}. It also gives the reading of Bivar and Yarshater (1978), who find the date 1 Ramadan 0827, or 28 July 1424, and remark that the inscription need not be exactly contemporary with the religious event it records {cite:tei-epigraphie 36297}.
 
-## Curatorial notes
-- Sources read: TEI fiches 36297 (Persian construction inscription, 827 AH) and 36301 (Arabic signature, 897 AH); the building record in the store with Wikidata ID Q5960515.
-- The question mark in the donor's name "Sayyid Amin (?)" is in the TEI source itself — the name is not resolved.
-- The building record lists no construction date; the two inscriptions are the sole evidence for the 827 AH and 897 AH phases.
-- The 897 AH signature is carved on the wooden door leaf; its role is signature/restoration by a patron or craftsman — not evidence of the mausoleum's foundation.
+## The door leaf, 0897 AH
+Fiche 36301 describes the left leaf of a door of the imamzadeh, with a vertical inscribed panel at its base, in cursive script on wood, and classes it as a signature {cite:tei-epigraphie 36301}. The fiche gives no text, only translations: Golombek and Wilber read "written by Bahram Najjar", while Pope and Ackerman name the donor Aqa Husayn and the joiner Bahram-i Saravi of Iskandarabad {cite:tei-epigraphie 36301}. The date 0897 AH / 1491-1492 CE is marked as an abjad date {cite:tei-epigraphie 36301}.
+
+## A warning in the fiche
+Fiche 36301 warns that it is manifestly confused with fiches 11197, 36295 and 37754 and that the whole group needs to be taken up again; its details should be read with that caution {cite:tei-epigraphie 36301}.

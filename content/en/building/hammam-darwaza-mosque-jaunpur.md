@@ -2,22 +2,19 @@
 id: building/hammam-darwaza-mosque-jaunpur
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-19), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-19)", model: "Devin", run: devin-building-19, source: "TEI-Épigraphie Islamicum fiches 21030, 21031" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-19), rewritten by verifier claude-sonnet-verifier-b19fix", model: "Devin", run: devin-building-19, source: "Thesaurus d'Epigraphie Islamique, fiches 21030 and 21031" }
 ---
 
 ## Summary
-The Hammam Darwaza Mosque of Jaunpur, Uttar Pradesh, India, is a local congregational mosque known by this name; it carries two construction inscriptions dated 975 AH / 1567-1568 CE — one in Arabic and Persian in the mihrab, another in three Persian verses on the wall — the date the building record adopts {cite:tei-epigraphie 21030} {cite:tei-epigraphie 21031}.
+The mosque at [[place/jaunpur|Jaunpur]] known locally as the Hammam Darwaza Mosque has, in the Thesaurus d'Epigraphie Islamique, two construction inscriptions of the time of [[person/jalal-al-din-akbar|Akbar]], which the fiches date to 0975 AH / 1567-1568 CE {cite:tei-epigraphie 21030} {cite:tei-epigraphie 21031}.
 
-## The two building inscriptions
-Carved on stone in the mihrab of Jaunpur's mosque — locally known as the Hammām Darwāza mosque — is a construction inscription in Arabic and Persian dated 975 AH / 1567-1568 CE {cite:tei-epigraphie 21030}. It is joined by a second Persian construction inscription of three lines in verse, carved on stone in the same mosque's wall and dated to the same year 975 AH {cite:tei-epigraphie 21031}. Both are "textes de construction" — two dated records of the mosque's construction {cite:tei-epigraphie 21030} {cite:tei-epigraphie 21031}.
+## The plaque on the central mihrab
+Fiche 21030 describes a stone plaque of 0.86 by 0.48 metres placed on the central mihrab, with three lines of fine nasta'liq script; it gives the language as Arabic and Arabo-Persian {cite:tei-epigraphie 21030}. The text says that "this noble building was completed in the days of the rule" of a sovereign whom it names with a long string of titles, among them lord of the kings of the Arabs and the non-Arabs, guardian of God's lands and helper of God's servants, and who is Abu al-Muzaffar Jalal al-Din Muhammad Akbar Padshah Ghazi {cite:tei-epigraphie 21030}. The plaque carries no date; the fiche says the date 0975 AH is established from the two other dated inscriptions of the same mosque, fiches 21031 and 21032 {cite:tei-epigraphie 21030}.
 
-## Dating and location
-The editors dated fiche 21030's inscription by comparison with two other dated inscriptions of the same mosque (21031 and 21032), so the date agrees with the record's dating {cite:tei-epigraphie 21030}. The record's summary places the mosque in Jaunpur, Uttar Pradesh as a local congregational mosque known by this name, and cites the two construction inscriptions of 975 AH / 1567-1568 CE in the Islamic Epigraphy Thesaurus {cite:tei-epigraphie 21030} {cite:tei-epigraphie 21031}.
+## The plaque above the right-hand mihrab
+Fiche 21031 describes a stone plaque of 1.52 by 0.60 metres set in the wall above the right-hand mihrab, with three lines of Persian verse in nasta'liq {cite:tei-epigraphie 21031}. The verses give thanks that, by the grace of the Ever-Living who does not die, the prayer niche of this place of worship came to be; they say that the generous Lord has rewarded its builder with a dwelling in Paradise; and they close with a chronogram, the phrase "the mosque of Nawwab Muhsin Khan", as the date of its building {cite:tei-epigraphie 21031}. The fiche gives the date 0975 and marks it as an abjad chronogram, and does not say who Nawwab Muhsin Khan was {cite:tei-epigraphie 21031}.
 
-## Curatorial notes
-- Sources read: TEI fiches 21030 (mihrab inscription of the Jaunpur mosque) and 21031 (three-line Persian verse inscription on the wall); the building record in the store.
-- The record lists no Wikidata ID; inscription texts were copied from the TEI fiches as printed.
-- The second inscription mentioned in the editors' notes — fiche 21032 — was used to establish the date but its text was not read in this dossier.
-- The dossier names no founder or patron; "Hammam Darwaza" is the mosque's local name and is not evidence of a documented bathhouse structure.
+## Sources of the texts
+Both texts are taken from W. H. Siddiqi and Z. A. Desai, "Inscriptions of Emperor Akbar from Uttar Pradesh", in Epigraphia Indica, Arabic and Persian Supplement for 1969 (published 1973), pp. 68-69, nos. 6 and 7 {cite:tei-epigraphie 21030} {cite:tei-epigraphie 21031}.

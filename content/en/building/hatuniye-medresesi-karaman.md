@@ -2,25 +2,21 @@
 id: building/hatuniye-medresesi-karaman
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-19), draft translation"]
+translators: ["Claude Sonnet 5.5 (verifier rewrite), draft translation"]
 status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-19)", model: "Devin", run: devin-building-19, source: "TEI-Épigraphie Islamicum fiche 1173; Wikidata Q6018254" }
+provenance: { generated_by: "Devin subagent (prose-gaps building-19), rewritten by verifier claude-sonnet-verifier-b19fix", model: "Devin", run: devin-building-19, source: "Thesaurus d'Epigraphie Islamique, fiche 1173" }
 ---
 
 ## Summary
-The Hatuniye Medresesi — the Hatuniyya madrasa also known as Melek Hatun, Hatuniye or Nefise Sultan Medresesi — in the Alishahane quarter of Karaman, Turkey, bears on its portal a long three-line construction inscription dated 783 AH / 1381-1382 CE {cite:tei-epigraphie 1173} {cite:wikidata Q6018254}.
+The Hatuniye Madrasa at [[place/karaman|Karaman]], also called the Melek Hatun or Nefise Sultan Madrasa, in the Alişahane quarter, has over its entrance an inscription frieze whose construction text the fiche dates to 0783 AH / 1381-1382 CE {cite:tei-epigraphie 1173}.
 
-## The portal inscription
-Carved on a long three-line slab on the madrasa's portal is an Arabic construction text dated 783 AH / 1381-1382 CE {cite:tei-epigraphie 1173}. Below the slab, in the right and left angles, hexagonal cartouches complement the three-line text; the inscription stands in situ as observed in 2015 {cite:tei-epigraphie 1173}.
+## The frieze
+The fiche describes, above the entrance door and in a rectangular compartment, an inscribed frieze 3.70 metres long in stone: a long slab of three lines (A) and, below it, two hexagonal cartouches in the right and left corners (B), in cursive script with flat relief; the inscription was still in place in 2015 {cite:tei-epigraphie 1173}. The text is Arabic and is taken from RCEA, vol. 17, no. 783 014, after Konyalı, with the third line of A after Soyman and Tongur (Konya, 1944, p. 188) {cite:tei-epigraphie 1173}.
 
-## The dating dispute
-The editor notes that Max van Berchem dated the text 786 AH, which the TEI thesaurus judges erroneous, fixing the date at 783 AH / 1381-1382 CE {cite:tei-epigraphie 1173}. This text adopts the TEI dating and records the discrepancy for the verifier.
+## What the text says
+The first line of A, after the basmala, carries Qur'anic verses on God's oneness, on religion, and on knowledge and the learned among His servants {cite:tei-epigraphie 1173}. The second line continues with a saying of the Prophet, that the learned of his community are like the prophets of the Children of Israel, followed by a further formula of which the printed text is incomplete {cite:tei-epigraphie 1173}.
 
-## Record and location
-The record places the madrasa in Karaman as a historic monument with Wikidata ID Q6018254 {cite:wikidata Q6018254}. Its summary describes the madrasa generically; the dated inscription of 783 AH / 1381-1382 CE places the building in the fourteenth century.
+The third line says that the building of "this blessed, noble madrasa" was ordered in the days of the state of the great amir Ala' al-Dunya wa'l-Din Khalil son of Mahmud son of Qaraman, for Sultan Khatun, daughter of Sultan Murad son of Orkhan Ghazi, in the year seven hundred and eighty-three {cite:tei-epigraphie 1173}. The cartouches ask God's mercy for whoever recites the Fatiha for its builder and for its promoter, Khwaja Ahmad son of Nu'man {cite:tei-epigraphie 1173}.
 
-## Curatorial notes
-- Sources read: TEI fiche 1173 (Hatuniye madrasa construction inscription); the building record in the store with Wikidata ID Q6018254.
-- The dating discrepancy 783 vs 786 AH is documented; TEI considers van Berchem's reading an error — an editorial decision is needed if an external quotation is used.
-- The record's summary is generic; the dossier names no founder — the "Hatuniye" name traditionally suggests a female patron, but the dossier carries no textual witness for that.
-- The hexagonal cartouches below the slab are part of the inscription itself; they are not evidence of other architectural detail.
+## Readings and the date
+The fiche notes that the name in the cartouche is read Khwaja Ahmad son of Nu'man in RCEA after Konyalı, but as Nu'man son of Khwaja Ahmad by Diez, Aslanapa and Koman, and with Muhammad in place of Ahmad by Sarre and Mayer {cite:tei-epigraphie 1173}. It also notes that van Berchem, in his 1909 publication, dated the text to 0786 AH, which the fiche says would be mistaken {cite:tei-epigraphie 1173}.
