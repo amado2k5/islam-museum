@@ -2,8 +2,8 @@
 id: polity/hammudid-state
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/polity/hammudid-state.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/polity/hammudid-state.md}
 ---
 ## Visión general
 El estado hamúdida, de los idrisidas, descendía de Hammud ibn Maymun, en Ceuta, Tánger y la tierra de Ghumara, y luego en al-Ándalus. Comenzó con Ali ibn Hammud tomando el califato en Córdoba en 407 H (1016 d.C.), y terminó con el asesinato de Sakut el Barghawati en Ceuta en 476 H (1083 d.C.). {cite:tarikh-ibn-khaldun-ibar}

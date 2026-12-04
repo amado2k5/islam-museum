@@ -2,8 +2,8 @@
 id: job/mufti
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/job/mufti.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/job/mufti.md}
 ---
 ## Resumen
 El muftí era el erudito que respondía a una cuestión de derecho religioso con su fallo. La respuesta es la fatwa. En el Islam primitivo cualquiera con conocimientos podía otorgar una, y el cargo se formalizó solo más tarde, cuando las escuelas de derecho tomaron forma y el Estado y los tribunales comenzaron a emplear juristas. En el Estado otomano, el shaykh al-Islam tenía la autoridad para emitir fatwas, y los muftis de las provincias respondían a las preguntas de la gente común. {cite:tdv-fetva p.486-496}

@@ -2,8 +2,8 @@
 id: polity/arghun-dynasty
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/polity/arghun-dynasty.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/polity/arghun-dynasty.md}
 ---
 ## Orígenes
 La dinastía Arghun era una línea mongola que afirmaba descender de Hulagu, una reclamación que Raverty se negó a aceptar. Cobró protagonismo hacia finales del siglo XV, cuando el sultán Husayn Bayqara de Herat nombró a Dhu 'l-Nun Beg Arghun gobernador de Kandahar. Pronto comenzó a actuar de forma independiente y resistió cualquier intento del gobernante de Herat de coaccionarlo. Para 884/1479 había ocupado las tierras altas de Pishin, Shal y Mastung, actualmente en Baluchistán. {cite:encyclopaedia-of-islam-2 vol. 1 p. 675}
