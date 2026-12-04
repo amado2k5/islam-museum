@@ -2,12 +2,23 @@
 id: place/jirun
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/jirun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/jirun.md}
 ---
-## Vue d'ensemble
-Un grand édifice à [[place/damascus|Damas]], connu sous le nom de Jayrun. Al-Mas'udi rapporte que Jayrun ibn Sa'd al-Adi l'a fait construire et y a fait apporter des colonnes de marbre. {cite:muruj-al-dhahab p.554-555}
 
-On dit qu'il s'agit d'Iram aux Piliers. Al-Mas'udi rapporte les propos de [[person/kab-al-ahbar|Ka'b al-Ahbar]], qui vint interroger [[person/muawiya-ibn-abi-sufyan|Muawiya ibn Abi Sufyan]] à ce sujet ; celui-ci décrivit sa construction en or, argent, musc et safran. {cite:muruj-al-dhahab p.554-555}
+## Résumé
+Jirun est un grand bâtiment de la ville de Damas connu sous le nom de Jirun ; al-Mas'udi raconte que son bâtisseur était Jirun ibn Sa'd al-Adi, que des colonnes de marbre y furent apportées, et qu'on disait qu'il s'agissait d'Iram dhat al-Imad mentionné dans le Coran — le récit raconte Ka'b al-Ahbar devant Mu'awiya ibn Abi Sufyan de son magnifique bâtiment en or, argent, musc et safran, tandis que les gens débattaient de l'emplacement de cette ville.
 
-Al-Mas'udi porte ensuite un jugement sur le rapport, affirmant que la corruption s'y infiltre par le biais de sa transmission et qu'il s'agit d'une œuvre de fiction. Il note que des controverses ont éclaté au sujet de cette ville et de son emplacement. {cite:muruj-al-dhahab p.554-555}
+## Localisation et contexte
+Jirun apparaît à Muruj al-Dhahab dans les annonces des monuments merveilleux sur les terres syriennes ; al-Mas'udi le décrit comme un grand temple à Damas connu sous le nom de Jirun, relate le nom de son bâtisseur et son identification avec Iram dhat al-Imad, puis raconte l'histoire de Ka'b al-Ahbar à la cour de Mu'awiya, soulignant la corruption de la transmission et le fait que c'est l'art des conteurs. Les archives l'identifient en termes modernes avec Bab Jayrun (la porte orientale) de la mosquée omeyyade à Damas, aux coordonnées du site.
+
+## Dans les textes
+Al-Mas'udi écrit : « un grand temple dans la ville de Damas, connu sous le nom de Jirun » {cite:muruj-al-dhahab pp. 554-555}.
+Il mentionne son bâtisseur : « nous avons déjà mentionné son rapport plus tôt dans ce livre, et que son bâtisseur était Jirun ibn Sa'd al-Adi » {cite:muruj-al-dhahab pp. 554-555}.
+
+## Notes de conservation
+- Les citations sont découpées aux limites des dossiers ; la continuation du récit de Ka'b al-Ahbar — les Bédouins, les chameaux, la description de l'or, de l'argent, du musc et du safran, et le jugement d'al-Mas'udi selon lequel le rapport est corrompu dans la transmission et appartient à l'art des conteurs — est consignée dans le résumé du compte rendu sans passage cité en détail.
+- L'expression « mentionnée dans le Coran » fait référence à un toponyme coranique, et non à un texte coranique ; elle est conservée telle que dans le registre.
+- Le document identifie le bâtiment avec Bab Jayrun de la mosquée omeyyade à Damas ; le passage lit ne mentionne pas explicitement cette porte, donc l'identification nécessite une décision de vérification.
+- Les coordonnées du document constituent un site moderne à Damas ; le texte situe le bâtiment uniquement « dans la ville de Damas ».

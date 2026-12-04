@@ -2,11 +2,21 @@
 id: place/oujda
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/oujda.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/oujda.md}
 ---
-## Vue d'ensemble
-Oujda est répertoriée par l'Institut archéologique allemand comme un lieu habité, au Maroc. {cite:idai-gazetteer 2765527}
 
-## Dans le iDAI.gazetteer
-Le répertoire iDAI de l'Institut archéologique allemand recense ce lieu sous le numéro 2765527, avec le nom privilégié « Oujda », classé comme lieu habité ; son autorité parente est le Maroc. Parmi les noms répertoriés figurent « Wadżda », « Ucda » et « وجدة », et le lieu est associé au numéro GeoNames 2540483. {cite:idai-gazetteer 2765527}
+## Résumé
+Oujda est une ville située à l'extrême ouest du Maroc, à la frontière avec l'Algérie ; ses coordonnées proviennent de Wikidata et du journal journalier de la DAI.
+
+## Localisation et contexte
+Le musée mentionne Oujda comme une ancienne ville marocaine située sur les marches occidentales ; le balayage ne lui a trouvé aucun nom dans le registre vérifié, les sources fiables sont donc Wikidata et le gazetteer de l'Institut archéologique allemand.
+
+## Dans les textes
+Aucun texte attesté dans ce dossier provenant du corpus de livres vérifié ; les entrées de wajda dans Mu'jam al-Buldan et le Nuzhat al-Mushtaq sont de Djeddah sur la côte de la mer Rouge du Hijaz, et non d'Oujda au Maroc {cite:wikidata Q193802} {cite:idai-gazetteer}.
+
+## Notes de conservation
+- Le dossier ne contient aucun fait extrait des livres ; la prose ici repose sur la description du document et ses deux sources enregistrées.
+- Le balayage des orthographes wajda et awjda dans Mu'jam al-Buldan et le Nuzhat ne trouva que la Jeddah hijazi ; les deux noms ne doivent pas être confondus.
+- Les coordonnées de l'enregistrement sont le point représentatif de l'élément Wikidata ; les coordonnées du journalier DAI sont consignées dans le registre pour examen.
