@@ -129,3 +129,4 @@ Written by Claude only. Lane document: [`../agents/lanes/prose-gaps.md`](../agen
 - claude-vast-58: 15 pages (ar, en) from the Vast bookmine dossiers of 3 December 2026; other mined records skipped, reasons in the packet notes.
 - claude-vast-59: 15 pages (ar, en) from the Vast bookmine dossiers of 3 December 2026; other mined records skipped, reasons in the packet notes.
 - claude-vast-60: 20 pages (ar, en) from the Vast bookmine dossiers of 3 December 2026; other mined records skipped, reasons in the packet notes.
+- claude-vast-61: 20 pages (ar, en) from the Vast bookmine dossiers of 3 December 2026; other mined records skipped, reasons in the packet notes.
