@@ -2,14 +2,13 @@
 id: person/abu-burayda-al-aslami
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abu-burayda-al-aslami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-burayda-al-aslami.md}
 ---
-
 ## Resumen
-Abu Burayda al-Aslami, jefe de su pueblo; partió en busca de las riquezas de Quraysh y se convirtió al Islam al encontrarse con {cite:mubarakpuri-raheeq p. 170}.
+Abu Buraidah al-Aslami, el líder de su pueblo, emprendió la búsqueda de recompensar a Quraysh y se convirtió en musulmán durante la reunión {cite:mubarakpuri-raheeq p. 170}.
 
-## En el camino de los hijras
-Salió tras el Profeta y Abu Bakr con la esperanza de ganar la gran recompensa que los Quraysh habían proclamado; cuando se encontró frente al Profeta y habló con él, se convirtió al Islam en el acto, junto con setenta hombres de su pueblo {cite:mubarakpuri-raheeq p. 170}.
+## En camino a la inmigración
+Emprendió la búsqueda del Profeta y de Abu Bakr con la esperanza de obtener la gran recompensa anunciada por el gran Quraysh; cuando se enfrentó y habló con el Profeta, se convirtió inmediatamente en musulmán, junto con setenta hombres de su pueblo. {cite:mubarakpuri-raheeq p. 170}.
 
-Luego se quitó el turbante, lo ató a su lanza y lo convirtió en un estandarte que proclamaba que el rey de la seguridad y la paz había venido a llenar el mundo de justicia y equidad {cite:mubarakpuri-raheeq p. 170}.
+Luego se quitó el turbante, lo ató a su lanza y lo convirtió en una pancarta anunciando que el Rey de la Seguridad y la Paz había venido a llenar el mundo de justicia y equidad {cite:mubarakpuri-raheeq p. 170}.

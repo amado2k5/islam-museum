@@ -2,11 +2,11 @@
 id: person/abu-bakr-al-samarqandi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abu-bakr-al-samarqandi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-bakr-al-samarqandi.md}
 ---
 ## Visión general
-Muhammad ibn al-Yaman, Abu Bakr al-Samarqandi, fue un jurista, considerado uno de los principales hanafíes. Al-Zirikli sitúa su muerte en el año 268 de la Hégira (881 d. C.), sin especificar el año de su nacimiento {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 147}. La coincidencia con esta ficha se basa en la kunya, la nisba, la escuela y el período de su fallecimiento; otros hombres podrían compartir la misma kunya y nisba, por lo que la identificación se registra como probable, no como segura.
+Muhammad ibn al-Yaman, Abu Bakr al-Samarqandi, fue un jurista contado entre los grandes hanafistas. Al-Zirikli indica su muerte en el año 268 H, 881 d.C., sin un año de nacimiento {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 147}. La correspondencia con este registro se basa en la kunya, la nisba, la escuela y la hora de la muerte; otros hombres pueden compartir la misma kunya y la misma nisba, por lo que la identificación se registra como probable y no como segura.
 
 ## Obras
-Al-Zirikli enumera a Ma'alim al-Din, al-Radd 'ala al-Karramiyya y al-I'tisam, en hadices {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 147}.
+Al-Zirikli cita a Ma'alim al-Din, al-Radd 'ala al-Karramiyya y al-I'tisam, sobre los hadices {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 147}.
