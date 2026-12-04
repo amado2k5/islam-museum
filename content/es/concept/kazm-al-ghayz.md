@@ -2,8 +2,8 @@
 id: concept/kazm-al-ghayz
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/kazm-al-ghayz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/kazm-al-ghayz.md}
 ---
 ## Resumen
 El jeque Omar Abdelkafy sostiene que contener la ira es una acción de gran rango ante Dios, y que la ira que no se contene puede arruinar hogares y romper el vínculo de un hijo con su padre. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:00:00}
@@ -20,15 +20,15 @@ Aconseja a la persona a la que alguien por debajo de él en el trabajo o en casa
 Dice que contener la ira conduce al perdón y luego a la bondad, que la modestia y la elevación del alma están entre las causas de la contención, y que quien hace el bien a alguien se protege del daño de esa persona mediante su bondad. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:16:30}
 
 ## La opinión del orador: ira y salud
-Advierte que la tensión nerviosa, la hipertensión arterial y las enfermedades cardíacas resultan de la ira, afirma que muchos pacientes en unidades de cuidados intensivos sufrieron de esta manera y sostiene que la ira que no se contene perjudica la salud (needs_source: the medical claim is unsourced). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:14:30}
+Advierte que la tensión nerviosa, la hipertensión y las enfermedades cardíacas resultan de la ira, afirma que muchos pacientes en unidades de cuidados intensivos sufrieron de esta manera, y sostiene que la ira que no se contene perjudica la salud (needs_source: the medical claim is unsourced). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:14:30}
 
 ## En el momento de la ira
 En el momento de la ira recomienda cambiar de posición, realizar abluciones y rezar. Compara esto con un estudiante que se fija una meta y sostiene que una persona es honrada por su determinación y propósito en el camino hacia Dios. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep07 00:36:30}
 
 ## La contención como paciencia
-Sostiene que contener la ira es paciencia, y señala una ocasión en la que se le pregunta a un hombre por su origen y responde que el asunto es una cuestión de paciencia (needs_source: the story is garbled in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:18:00}
+Sostiene que contener la ira es paciencia, y señala una ocasión en la que se le pregunta a un hombre por su origen y responde que el asunto es cuestión de paciencia (needs_source: the story is garbled in the recording). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:18:00}
 Relata la historia de un joven que insultó a otro hombre, y el otro hombre recibió los insultos con paciencia, diciendo que los escuchó la primera vez sin responder. Añade que la paciencia y la generosidad son signos de buenos modales, y que los momentos de crisis son el verdadero lugar de la paciencia (needs_source: the story is garbled in some of its details). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:19:30}
-Relata que el califa se quejaba de su esposa, describiéndola como alguien que lava la ropa, cocina y cría a los niños, y comenta que la paciencia con malos caracteres es una vía por la que se espera el Paraíso (needs_source: the account is garbled). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:23:00}
+Relata que el califa se quejaba de su esposa, describiéndola como alguien que lava la ropa, cocina y cría a los niños, y comenta que la paciencia con mala conducta es una forma de esperar el Paraíso (needs_source: the account is garbled). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:23:00}
 
 ## Iblis y la ira
 Da un dicho atribuido a Jesús sobre la pregunta de Iblis sobre cuándo podrá vencer al hijo de Adán. Dice que cuando el hijo de Adán se enfada está en la mano de Iblis como una bola en la mano de un niño, y que va más allá de sus límites en la ira. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep14 00:21:30}
