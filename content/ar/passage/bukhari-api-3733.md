@@ -1,0 +1,8 @@
+---
+id: passage/bukhari-api-3733
+lang: ar
+source_lang: ar
+translators: []
+---
+## التعريف بالحديث
+هذا المقطع هو الحديث رقم 3733 في [[work/sahih-al-bukhari|صحيح البخاري]] بحسب ترقيم مستودع hadith-api. {cite:hadith-api-fawazahmed0 ara-bukhari 3733} ويقع في «كتاب فضائل أصحاب النبى» بحسب تقسيم المستودع، ورقمه في ذلك القسم 80. {cite:hadith-api-fawazahmed0 ara-bukhari 3733}
