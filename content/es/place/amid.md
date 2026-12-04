@@ -2,13 +2,17 @@
 id: place/amid
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/amid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/amid.md}
 ---
-## Visión general
-Una ciudad hermosa y fértil, con una muralla de piedras negras. Dentro de su muralla hay agua corriente, molinos y jardines. Al-Idrisi la describe como una de las ciudades más altas de la Jazira. {cite:nuzhat-al-mushtaq-2002 p. 663}
+## Resumen
+Una ciudad hermosa y fértil, con una muralla hecha de piedras negras y en su interior agua corriente, molinos y huertos. Al-Idrisi la describe como una de las ciudades más altas de la isla. {cite:nuzhat-al-mushtaq-2002 p. 663}
 
-## En el Mu'jam al-buldan de Yaqut
-Yaqut sospecha que Amid es una palabra romana, aunque tiene una buena raíz árabe: amad significa límite o meta. Dice que su fuerza, junto con su frescura, enfurece a cualquiera que la desee. Es la ciudad más importante de Diyar Bakr, la más venerada y la más famosa. {cite:mujam-al-buldan-sader-1995 1 p.56}
+Julius menciona que Amed, llamado 'Diyarbakir' entre los turcos, se encuentra en el Tigris alrededor del siglo XXXV del parl, y que el sultán Selim lo tomó del Shah Ismail en 921 H. El comentarista encuentra el número en el texto con dificultad. {cite:farghani-elements-astronomy p. 484}
 
-Según informa, los astrónomos sitúan a Amid en el quinto clima, a 75 grados y 40 minutos de longitud y 35 grados y 15 minutos de latitud. {cite:mujam-al-buldan-sader-1995 1 p.56}
+Se menciona que los romanos estuvieron allí en el vigésimo noveno año de Heraclio, luego los árabes la tomaron según Sidrinio, y que su muro está hecho de piedra negra maciza. {cite:farghani-elements-astronomy p. 484}
+
+## En Mu'jam al-buldan de Yaqut
+Yaqut menciona que Amad es una palabra que él cree romana, y tiene un buen origen árabe, significando 'amd' el fin, y su protección, pese a su frescura, enfurece a quienes la buscan. Es la ciudad más grande, noble y famosa de Diyarbakir. {cite:mujam-al-buldan-sader-1995 1 p.56}
+
+Los astrólogos mencionan que se encuentra en la quinta región, su longitud es de setenta y cinco grados cuarenta minutos de longitud y su latitud es de treinta y cinco grados quince minutos. {cite:mujam-al-buldan-sader-1995 1 p.56}
