@@ -1,0 +1,36 @@
+id: group/general-iftaa-department-jordan
+class: group
+kind: institution
+label:
+  ar: دائرة الإفتاء العام الأردنية
+  en: General Iftaa Department of Jordan
+  ur: اردن کا جنرل افتاء ڈیپارٹمنٹ
+  es: Departamento General de Iftaa de Jordania
+  fr: Département général de la Fatwa de Jordanie
+  tr: Ürdün Genel Fetva Dairesi
+  id: Departemen Fatwa Umum Yordania
+summary:
+  ar: الجهة الرسمية للإفتاء في المملكة الأردنية الهاشمية. ينشر موقعها aliftaa.jo فتاواها مرقّمة ومؤرّخة، كل فتوى في صفحة مستقلة فيها السؤال والجواب.
+  en: The official state fatwa body of the Hashemite Kingdom of Jordan. Its website, aliftaa.jo, publishes its fatwas numbered and dated, each on its own page with the question and the answer.
+  ur: ہاشمی مملکتِ اردن کا سرکاری فتویٰ ادارہ۔ اس کی ویب سائٹ aliftaa.jo اپنے فتاویٰ نمبر اور تاریخ کے ساتھ شائع کرتی ہے، ہر فتویٰ الگ صفحے پر سوال اور جواب کے ساتھ۔
+  es: El organismo oficial de fatuas del Reino Hachemita de Jordania. Su sitio web, aliftaa.jo, publica sus fatuas numeradas y fechadas, cada una en su propia página con la pregunta y la respuesta.
+  fr: L'organisme officiel de fatwas du Royaume hachémite de Jordanie. Son site, aliftaa.jo, publie ses fatwas numérotées et datées, chacune sur sa propre page avec la question et la réponse.
+  tr: Haşimi Ürdün Krallığı'nın resmi fetva kuruluşu. İnternet sitesi aliftaa.jo, fetvalarını numaralı ve tarihli olarak, her biri soru ve cevabıyla ayrı bir sayfada yayımlar.
+  id: Lembaga fatwa resmi Kerajaan Hasyemit Yordania. Situsnya, aliftaa.jo, menerbitkan fatwa bernomor dan bertanggal, masing-masing di halaman terpisah berisi pertanyaan dan jawaban.
+wings:
+- today
+scope: national
+countries:
+- jo
+sources:
+- source/aliftaa-jo
+status:
+  review: published
+  completeness: 2
+  generated_by: Claude Code (claude-sonnet-5-5)
+provenance:
+  layer: own-research
+  source: The record of the source itself, data/source/aliftaa-jo.yaml (the official site of the department, aliftaa.jo), and the fatwa pages that name the department as their issuer; no date of founding or other fact is stated because none is yet cited
+  generated_by: Claude Code (claude-sonnet-5-5)
+  model: claude-sonnet-5-5
+  run: prose-gaps-group-general-iftaa-jordan-2026-12-04
