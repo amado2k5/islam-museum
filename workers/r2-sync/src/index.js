@@ -201,7 +201,7 @@ export async function processArchive({ bucket, archiveKey, allowedPrefixes, allo
 // internal error. Please try again. (10001)" (and similar). Those are retryable;
 // manifest/validation failures are not. Keep the pattern tight so a genuinely
 // bad archive can never slip through as retryable.
-const TRANSIENT_STORAGE = /internal error|please try again|10001|timed? ?out|temporarily unavailable|service unavailable/i;
+const TRANSIENT_STORAGE = /internal error|please try again|10001|timed? ?out|temporarily unavailable|service unavailable|network connection lost|connection (?:reset|closed|lost)|econnreset/i;
 const transientStorageError = (msg) => TRANSIENT_STORAGE.test(msg);
 
 const json = (body, status = 200) =>
