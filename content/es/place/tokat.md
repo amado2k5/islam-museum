@@ -2,11 +2,11 @@
 id: place/tokat
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/tokat.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/tokat.md}
 ---
 ## Visión general
-Tokat es un lugar registrado en el gazetteer alemán. No apareció en los dos primeros volúmenes del Mu'jam al-buldan de Yaqut, por lo que esta página se atiene a lo que registra el iDAI.gazetteer.
+Tukat es un lugar registrado en el registro alemán. No apareció en los dos primeros volúmenes del libro de Jacob "El Consejo de las Naciones", por lo que esta página conserva lo que registra iDAI.gazetteer.
 
 ## En el iDAI.gazetteer
-El iDAI.gazetteer registra este lugar con el n.º 2097021 y el nombre preferido «Tokat», clasificado como lugar poblado; su superior en la jerarquía es «Tokat (Provinz)» (una unidad administrativa). Entre sus nombres registrados figuran «Toqat», «Dazimon» y «Tukat» y la forma en escritura árabe «توقات». Vincula el lugar con el n.º 738743 de GeoNames, el n.º 4273162-8 de la GND y el n.º 857105 de Pleiades. {cite:idai-gazetteer 2097021}
+El iDAI.gazetteer lista este lugar bajo el número 2097021 con el nombre preferido 'Tuwkat', clasificado como lugar poblado; el nombre principal en la jerarquía es 'Tukat (Provins)' (unidad administrativa). Entre sus nombres registrados figuran 'Tuwkat', 'Dazimon', 'Tuqat' y la forma árabe 'Tuwkat'. El lugar está vinculado a nombres geográficos número 738743, número GND 4273162-8 y Pléyades número 857105. {cite:idai-gazetteer 2097021}

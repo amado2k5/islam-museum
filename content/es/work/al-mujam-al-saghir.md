@@ -2,36 +2,36 @@
 id: work/al-mujam-al-saghir
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/work/al-mujam-al-saghir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/work/al-mujam-al-saghir.md}
 ---
 
 ## Resumen
-Al-Mu'jam al-Saghir, de Abu al-Qasim Sulayman ibn Ahmad ibn Ayyub al-Lakhmi al-Tabarani (fallecido en el año 360 de la Hégira), es el tercero de sus tres mu'jams. Se trata de una recopilación de hadices con sus cadenas de transmisión ininterrumpidas, reunidos de los shaykhs que conoció durante sus largos viajes por Siria, el Hiyaz, Egipto, Irak, Persia e Isfahán. {cite:mujam-saghir-dar-kutub-v1 p.3}
+al-Mu'jam al-Saghir de Abu al-Qasim Sulayman ibn Ahmad ibn Ayyub al-Lakhmi al-Tabarani (f. 360 H) es el tercero de sus tres mu'jams. Es una colección de hadices con sus isnads ininterrumpidos, recogidos de los shaykhs que conoció en sus largos viajes entre Siria, el Hijaz, Egipto, Irak, Persia e Isfahán. {cite:mujam-saghir-dar-kutub-v1 p.3}
 
 ## Estructura y método
-El autor organizó el libro como un mu'jam: los hadices de cada jeque aparecen en fila bajo su nombre, y los capítulos siguen el orden alfabético de los nombres de los jeques. Así, hay un capítulo para la letra alif, luego uno para los llamados Ibrahim, después Isma'il, Ishaq, y así sucesivamente. Sostenía que este orden permite recopilar todo lo transmitido por cada jeque, determinar las rutas de transmisión de cada hadiz y describir la época, el lugar y las circunstancias sociales de cada uno. {cite:mujam-saghir-dar-kutub-v1 p.3}
+El autor organizó el libro como un mu'jam: los hadices de cada shaykh se agrupan bajo su nombre, y los capítulos siguen el alfabeto de los nombres de los shaykhs. Así que hay un capítulo para la letra alif, luego otro para los llamados Ibrahim, después Isma'il, Ishaq, y así sucesivamente. Sostenía que este orden permite reunir todo lo transmitido por cada shaykh, fijar las rutas por las que se transmitía cada hadiz y describir el tiempo, el lugar y las circunstancias sociales de cada shaykh. {cite:mujam-saghir-dar-kutub-v1 p.3}
 
-En el primer volumen de la edición Dar al-Kutub al-Ilmiyya (Beirut, 1403 H / 1983 d. C.), los capítulos comienzan con la letra alif en la página 7 y terminan con la letra kaf. Las primeras páginas contienen el prefacio del editor. En él se indica que la reimpresión del libro había sido durante mucho tiempo un deseo del Shaykh Muhammad Abd al-Muhsin al-Kutubi, y que el libro se transmite a través de Abu Bakr Muhammad ibn Abd Allah ibn Zayd. {cite:mujam-saghir-dar-kutub-v1 p.4}
+En el primer volumen de la edición Dar al-Kutub al-Ilmiyya (Beirut, 1403 H / 1983 d. C.), los capítulos comienzan con la carta alif en la página 7 y llegan a la letra kaf. Las páginas iniciales contienen el prólogo del editor. Dice que la reimpresión del libro había sido durante mucho tiempo un deseo del Shaykh Muhammad Abd al-Muhsin al-Kutubi, y que el libro se transmite a través de Abu Bakr Muhammad ibn Abd Allah ibn Zayd. {cite:mujam-saghir-dar-kutub-v1 p.4}
 
 ## El autor
-Al-Tabarani pertenecía a la tribu yemení de Lakhm. Creció entre Palestina y Siria, memorizando el Corán y adquiriendo conocimientos básicos. Posteriormente, dedicó su vida a viajar en busca de hadices: desde Siria hasta el Hiyaz, desde Yemen hasta Egipto, Irak, Persia, la Jazira e Isfahán. Falleció en Dhu al-Qa'da del año 360 de la Hégira, tras una vida que, según el prefacio, alcanzó los cien años. {cite:mujam-saghir-dar-kutub-v1 p.3}
+Al-Tabarani provenía de la tribu yemení de Lakhm. Creció entre Palestina y Siria, memorizando el Corán y aprendiendo lo básico del conocimiento. Luego pasó su vida viajando en busca de hadices: de Siria al Hijaz, de Yemen a Egipto, Irak, Persia, Jazira e Isfahán. Murió en Dhu al-Qa'da en el año 360 H, al final de una vida que según el prefacio alcanzó cien años. {cite:mujam-saghir-dar-kutub-v1 p.3}
 
-Escribió sobre diversos temas, incluyendo el tafsir, las pruebas de la profecía y los ritos de peregrinación. Entre sus obras se encuentran el al-Mu'jam al-Kabir (sobre los nombres de los Compañeros), el al-Mu'jam al-Awsat (sobre los relatos excepcionales de sus shaykhs) y libros sobre el hadiz de los sirios, la Compañía de Mujeres, los Primeros, la Sunna y los Relatos Excepcionales. Entre quienes transmitieron de él se encontraban Abu Ahmad al-Assal, cadí de Isfahán, Ibrahim ibn Muhammad ibn Hamza y Abu al-Shaykh. {cite:mujam-saghir-dar-kutub-v1 p.3}
+Escribió sobre muchos temas, incluyendo tafsir, las pruebas de la profecía y los ritos de peregrinación. Entre sus obras se encuentran al-Mu'jam al-Kabir (sobre los nombres de los Compañeros), el al-Mu'jam al-Awsat (sobre los raros informes de sus shaykhs) y libros sobre los hadices de los sirios, la Compañía de las mujeres, los Primeros, la Sunna y los Informes Raros. Entre quienes transmitieron de él estaban Abu Ahmad al-Assal, qadi de Isfahán, Ibrahim ibn Muhammad ibn Hamza y Abu al-Shaykh. {cite:mujam-saghir-dar-kutub-v1 p.3}
 
 ## Lo que contiene el primer volumen
-El volumen comienza con el prefacio del editor. El texto inicia con el capítulo sobre alif (los llamados Ahmad y nombres similares), seguido de los capítulos sobre los nombres que le siguen, hasta kaf (Kawshadh y Kunayz). Cada informe se presenta con su isnad y matn. {cite:mujam-saghir-dar-kutub-v1 p.7}
+El volumen comienza con el prólogo del editor. El texto comienza entonces con el capítulo sobre alif (aquellos llamados Ahmad y nombres similares), seguido por los capítulos de los nombres que vienen después, hasta kaf (Kawshadh y Kunayz). Cada informe se presenta con su isnad y matn. {cite:mujam-saghir-dar-kutub-v1 p.7}
 
-La portada indica que al volumen le sigue Ghunyat al-Alma'i de Shams al-Haqq al-Azimabadi. {cite:mujam-saghir-dar-kutub-v1 p.1}
+La portada dice que el volumen es seguido por Ghunyat al-Alma'i de Shams al-Haqq al-Azimabadi. {cite:mujam-saghir-dar-kutub-v1 p.1}
 
 ## La edición utilizada
-Dar al-Kutub al-Ilmiyya, Beirut, primera edición 1403 H (1983 d. C.). El volumen 1 abarca desde el prefacio hasta los capítulos desde alif hasta kaf. {cite:mujam-saghir-dar-kutub-v1 p.1}
+Dar al-Kutub al-Ilmiyya, Beirut, primera edición 1403 H (1983 d.C.). El volumen 1 abarca desde el prefacio hasta los capítulos desde Alif hasta Kaf. {cite:mujam-saghir-dar-kutub-v1 p.1}
 
 ## Para los visitantes jóvenes
-El Al-Mu'jam al-Saghir es un libro del maestro de hadices Al-Tabarani. Organizó sus hadices según los nombres de los shaykhs de quienes los escuchó, por lo que cada shaykh tiene su propio capítulo. En el primer volumen se encuentran sus shaykhs desde Alif hasta Kaf.
+El al-Mu'jam al-Saghir es un libro del maestro de hadices al-Tabarani. Organizó sus hadices según los nombres de los shaykhs de los que los escuchó, de modo que cada shaykh tiene su propio capítulo. En el primer volumen encuentras a sus shaykhs desde alif hasta kaf.
 
 ## Notas de investigación
-- El orden se basa en los nombres de los jeques, no en el tema, por lo que aparece un único informe bajo el nombre del jeque que lo transmitió.
-- Este artículo describe únicamente el volumen 1. Los volúmenes posteriores, a partir del lam, se describirán cuando se vayan publicando.
+- La orden se basa en los nombres de los shaykhs, no en el tema, por lo que aparece un único informe bajo el nombre del shaykh que lo transmitió.
+- Este artículo describe solo el volumen 1. Los volúmenes posteriores, a partir de la luz, se describirán cuando se cosechan.
 - Los juicios sobre los hadices corresponden a los editores y comentaristas, no al autor.
-- A modo de comparación, léase al-Mu'jam al-Kabir y al-Mu'jam al-Awsat de al-Tabarani, que el prefacio enumera entre sus obras.
+- Para comparar, lea al-Mu'jam al-Kabir y al-Mu'jam al-Awsat de al-Tabarani, que el prefacio enumera entre sus obras.

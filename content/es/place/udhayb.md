@@ -2,16 +2,21 @@
 id: place/udhayb
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/udhayb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/udhayb.md}
 ---
-## Visión general
-Udhayb es una parada al pie de una montaña en el camino de Medina a al-Jar, y tiene un pozo de agua dulce y corriente, según al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 144}
 
-El camino desde Medina se dirige primero a Dhu Khashab, una parada de tren, luego a Udhayb y finalmente a Al-Jar. Al-Jar es un pueblo populoso a orillas del mar Salado. Antiguamente era una ciudad cercana a Yeda y es el puerto de Medina, donde entran y salen barcos, aunque su actividad comercial es escasa. {cite:nuzhat-al-mushtaq-2002 p. 144}
+## Resumen
+Udhayb es una estación en la carretera de Medina a la costa, una etapa más allá de Dhu Khushub; se encuentra al pie de una montaña con un manantial de agua de sabor dulce, y desde ella hasta al-Jar, en la orilla del Mar Salado, hay una etapa.
 
-Desde al-Jar hasta Yeda hay unos diez días por tierra a lo largo de la costa. El mar a veces se retira y a veces se acerca, y la mayor parte de estas etapas transcurren por arena seca y senderos desgastados, donde los viajeros se guían por el mar y las montañas. {cite:nuzhat-al-mushtaq-2002 p. 144}
+## Ubicación y contexto
+Udhayb aparece en Nuzhat al-Mushtaq dentro de la ruta de Medina a la costa, entre Dhu Khushub y al-Jar, en la orilla del Mar Salado. El registro lo sitúa como una etapa en la carretera Ta'if desde Jeddah, mientras que el texto del dossier la sitúa en la carretera de Medina — una diferencia en el contexto de la carretera recogida en las notas.
 
-Al-Idrisi también menciona otro Udhayb, cerca de al-Qadisiyya en Irak, en el primer extremo del desierto. Ese es un lugar diferente. {cite:nuzhat-al-mushtaq-2002 p. 383}
+## En los textos
+Al-Idrisi escribe sobre la carretera: "La carretera de Medina a ésta sale de Medina hacia Dhu Khushub, una etapa, y de ella a Udhayb una etapa al pie de una montaña, donde hay un manantial cuyo agua tiene sabor dulce, y de ella a al-Jar una etapa" {cite:nuzhat-al-mushtaq-2002 p. 144}.
 
-El geógrafo Yaqut al-Hamawi menciona un pueblo llamado al-'Udhayba entre al-Jar y Yanbu'. {cite:mujam-al-buldan-yaqut p. 332}
+## Notas curatoriales
+- El texto del expediente sitúa a Udhayb en "el camino de Medina a ella", es decir, de Medina a la costa; el resumen del expediente dice "una etapa en la carretera de Ta'if desde Jeddah". Las dos direcciones no coinciden: la descripción aquí sigue al texto leído y el conflicto queda registrado.
+- En el escaneo, aparecen signos de puntuación dispersos (ء. y.); conservados tal como están impresos.
+- El «manantial designado» (biʾr muʿayyana en el texto) se describe únicamente como con agua de sabor dulce; al-Idrisi no dice nada más sobre la estación.
