@@ -2,8 +2,8 @@
 id: job/sahib-al-barid
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/job/sahib-al-barid.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/job/sahib-al-barid.md}
 ---
 ## Özet
 Postacı müdür, eyaletteki posta ve istihbarat departmanının başıdır. 'Posta' kelimesi başlangıçta gönderilen hayvan veya kurye anlamına gelirken, daha sonra posta servisi ve taşıdığı mektupları ifade etmeye başladı. Sahibi valinin emirlerini valilere iletir, raporlarını geri verir ve işçiler ile tebaalar hakkında bildiklerini valiye bildirirdi. {cite:tdv-berid p.498-501}
@@ -38,3 +38,6 @@ Bu sayfanın hazırlanması için yapılan girişteki referans listesi okunmamı
 
 ## Kaynaklar
 - TDV İslâm Ansiklopedisi, Madde "Mail," Cilt 5, İbrahim Harakat, ss. 498–501, İstanbul 1992. {cite:tdv-berid p.498-501}
+
+## Daha ayrıntılı
+İbn Hordadbeh ve Qudamah bin Ja'far mekanizmayı kaydeder: Irak ve Doğu'da her iki farsakh'ta (yaklaşık 12 km) ve Levant ile Mısır'da her dört farsakh'ta (yaklaşık 24 km) yeni katır ve katırlarla dolu tren istasyonları (isminin kaynağı) vardır; Bağdat-Şam postası (yaklaşık 850 km) 4–6 günde ulaşabilirdi. En önemlisi, bölgesel posta sahibi raporlarını valiye değil, Bağdat'taki postane ve haberler başkanına sunardı—fiyatlar, aşırılıklar ve kararlar hakkında doğrudan halifeye yazardı. Al-Mansur şöyle dedi: "Dört sütun üzerinde bir kraliyet üyesi: değişmeyen bir yargıç, kararlı bir polis şefi, güvenilir bir sadaka işçisi ve bana dürüstçe yazan bir postacı."
