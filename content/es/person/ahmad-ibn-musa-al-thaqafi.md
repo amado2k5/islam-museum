@@ -2,12 +2,12 @@
 id: person/ahmad-ibn-musa-al-thaqafi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ahmad-ibn-musa-al-thaqafi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ahmad-ibn-musa-al-thaqafi.md}
 ---
 ## Resumen
-Ahmad ibn Musa al-Thaqafi fue un poeta y hombre de letras que se volvió paciente y perspicaz. Se apartó del mundo tras haberse dedicado a él y se dirigió hacia el más allá. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da el aviso 490 en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], en la página 138. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}
+Ahmad ibn Musa al-Thaqafi fue un poeta y escritor que se volvió paciente y entusiasta, renunció a este mundo después de haber sido un mundo firme, se dirigió al más allá y se convirtió en un amante de la recuperación. Biografía de él [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] En la décima parte de "[[work/hilyat-al-awliya|El ornamento de los santos]]» (Traducción 490) en la página 138. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}
 
-## Versículos contra el mundo
-Abu al-Hasan al-Fihri recitó a Abu Bakr al-Qurashi, quien recitó a Ahmad ibn Musa al-Thaqafi, versículos contra el mundo y contra quienes son engañados por él. Describen a un necio al que ninguna prohibición restringe, que pasa el día jugando y divirtiéndose y no sabe qué viene después. El poeta pasa por delante del palacio de un rey y ve en él una advertencia: esclavas negras llorando y rompiendo los instrumentos del placer. Le dice a quien vive en una casa así que sepa en qué casa está y que no descanse en ella. Algunas palabras de los versículos no están claras en el escaneo y no se indican aquí. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}
+## Versículos en condenar al mundo
+Abu al-Hasan al-Fihri recita Abu Bakr al-Qurashi, y al-Qurashi Ahmad ibn Musa al-Thaqafi recita sus versículos condenando al mundo y a quienes son arrogantes en él. Estos versículos describen a una persona ignorante que no está sujeta a prohibiciones, pasando el día jugando y divirtiéndose, ajena a lo que le espera. El poeta pasa por el palacio del rey y ve allí una lección, y sirvientas negras lamentan y rompen diversiones, diciendo a quienes viven en la casa que deben saber en qué casa están y no sentirse tranquilos al respecto. Los versículos contienen palabras poco claras en el escaneo que no están registradas aquí. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/138}

@@ -2,23 +2,26 @@
 id: person/ahmad-ibn-abi-duad
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ahmad-ibn-abi-duad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ahmad-ibn-abi-duad.md}
 ---
-## Visión general
-Ahmad ibn Abi Du'ad, juez del califa [[person/al-mutasim-abi-ishaq|al-Mu'tasim]] y uno de los hombres de la Mihna, sobre la creación del Corán. Las fuentes difieren en su relato, y cada una se presenta aquí con sus propias palabras.
+## Resumen
+Ahmad ibn Abi Dawad, juez del califa [[person/al-mutasim-abi-ishaq|Al-Mu'tasim]], y entre los hombres de dificultades en la creación del Corán. Las fuentes varían en sus relatos, y esto es lo que cada uno narra.
 
-## En Ibn al-Nadim
-Ibn al-Nadim dice que era descendiente de Iyad ibn Nizar ibn Ma'add, que nació en Basora en el año 160 H y murió en 240 H, en el califato de [[person/al-mutawakkil|al-Mutawakkil]]. Lo considera uno de los excelentes Mu'tazilis que se dedicaron a mostrar la escuela y defender a su gente. Dice que fue cliente de Yahya ibn Khalid y que, a través de él, llegó a al-Ma'mun y luego a al-Mu'tasim. {cite:fihrist-ibn-al-nadim p. 527-528}
+## En Ibn al-Nadeem
+Ibn al-Nadim menciona que era descendiente de Iyad ibn Nizar ibn Ma'ad, que nació en Basora en el año 160 H y murió en 240 H durante el califato [[person/al-mutawakkil|Al-Mutawakkil]]. Lo considera uno de los distinguidos muazilitas que se entregaron a la doctrina y defendieron a su pueblo. Dice que fue una de las obras de Yahya ibn Khalid, a través de quien estuvo vinculado con al-Ma'mun y luego con al-Mu'tasim. {cite:fihrist-ibn-al-nadim p. 527-528}
 
-## En al-Suyuti
-Al-Suyuti relata que al-Mu'tasim extendía su brazo por él y le pedía que lo mordiera, y que ninguna punta de lanza podía afectar su brazo, y mucho menos los dientes. {cite:tarikh-khulafa-minhaj-1434 p. 521}
+## En Al-Suyuti
+Al-Suyuti narra que Al-Mu'tasim se sacaba el antebrazo y le pedía que lo mordiera, y que los dientes y los dientes no funcionaban en su antebrazo. {cite:tarikh-khulafa-minhaj-1434 p. 521}
 
-Dice que Ibn Abi Du'ad tomó el control de [[person/al-wathiq|al-Wathiq]] y lo llevó a la rigor en la Mihna, y llamó a la gente para decir que el Corán fue creado. Se dice que se retractó antes de morir. Al-Suyuti luego dice que al-Wathiq llegó a odiarle el día en que el shaykh al-Azdi presentó el argumento en su contra. {cite:tarikh-khulafa-minhaj-1434 p. 531}
+Se señala que incautó [[person/al-wathiq|Al-Wathiq]] Le instó a ser estricto durante la prueba y llamó a la gente a creer en la creación del Corán, y se dice que retractó esa afirmación antes de su muerte. Luego menciona que al-Wathiq le despreciaba el día en que Sheikh al-Azdi estableció el argumento en su contra. {cite:tarikh-khulafa-minhaj-1434 p. 531}
 
-Dice que la parálisis le afectó en el año 232 H. {cite:tarikh-khulafa-minhaj-1434 p. 538}
+Se menciona que sufrió un derrame cerebral en el año 232 H. {cite:tarikh-khulafa-minhaj-1434 p. 538}
 
-## En al-Mas'udi
-Al-Mas'udi relata un informe sobre un guiso que cocinaron los compañeros de bendición de al-Mu'tasim. Se lo comió todo y lo describió en términos que agradaban a quienes lo habían preparado, y después pidió peticiones, ninguna de las cuales fue rechazado. {cite:muruj-al-dhahab p. 484-485}
+## En Al-Masoudi
+Al-Mas'udi narra una historia sobre ollas cocinadas por los sirvientes de Al-Mu'tasim, así que se las comió todas y las describió como reservadas para su pueblo, y luego pidió cosas sin recibir respuesta. {cite:muruj-al-dhahab p. 484-485}
 
-Lo que dicen los estudiosos sobre su papel en la Mihna no se expone aquí y necesita una fuente adicional.
+Lo que no se menciona aquí: la opinión de los investigadores sobre su papel en el calvario, y necesita una fuente adicional.
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta identifica a Ahmad ibn Abi Du'ad al-Iyadi como Abu Abdullah, juez basri y luego Baghdadi, nacido en el año 160 H. Desde su perspectiva suní, lo describe como jahmi y aboga por la creación del Corán y la causa de la prueba. También menciona que fue generoso, generoso y educado. Cita de él un dicho de al-Mu'tasim de Ahmad ibn Hanbal durante la prueba: Está desorientado y desorientado, un juicio atribuido a él según la tarjeta y no adoptado por el museo. También menciona que sufrió un derrame cerebral en su vejez y fecha su muerte en el año 240. {cite:islamenc 108/10319}.
