@@ -3,9 +3,8 @@
 **Program:** Codex for Open Source — https://developers.openai.com/community/codex-for-oss
 **Form:** https://openai.com/form/codex-for-oss/ · **Terms:**
 https://developers.openai.com/codex/codex-for-oss-terms
-**Prepared 4 December 2026. Status: package complete; submission authorized by the
-founder 4 Dec 2026 (09:50 EST); live-browser execution pending (see the submissions
-log in `programs.md`).**
+**Prepared 4 December 2026. Status: SUBMITTED 4 Dec 2026, 10:17 a.m. EST (see the
+submissions log in `programs.md` and the live-form finding below).**
 
 ## What it gives (official page, read 4 Dec 2026)
 
@@ -48,6 +47,21 @@ The live form is JavaScript-driven; a text fetch on 4 Dec 2026 returned only the
 page's introductory text. The field list below is corroborated by OSS.Fund
 (verified 2026-10-27) and recorded walkthroughs of the form, and is consistent
 between them — **re-check in the live form at filing**.
+
+## Live-form finding (4 Dec 2026)
+
+The live form at filing contained only six fields — first name, last name, email,
+GitHub username, repository URL and role. It has **no Organization ID field, no
+benefits-selection field and no free-text fields**, so the corroborated field list
+above (from OSS.Fund and walkthroughs) does not describe the live form, and the
+paste-ready narrative answers in this package could not be entered anywhere. The
+application was submitted with the six fields only: Ahmed / Abdel Aal /
+ahamdy@gmail.com / amado2k5 / https://github.com/amado2k5/islam-museum / Primary
+maintainer. The form's Cloudflare Turnstile rejected the cloud browser on every
+attempt; the submission succeeded from the founder's own Mac Chrome. Confirmation
+shown: "Thanks for your submission! We'll be reviewing entries and will reach out
+if you're selected. We appreciate your interest." No reference number was issued;
+selected applicants are notified by email.
 
 ## Paste-ready answers
 
