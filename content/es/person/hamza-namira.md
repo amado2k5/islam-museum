@@ -2,19 +2,19 @@
 id: person/hamza-namira
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hamza-namira.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hamza-namira.md}
 ---
 
 # Hamza Namira
 
 ## Resumen
 
-Hamza Namira (nacido en 1980) es un cantautor, multiinstrumentista y cantante egipcio que publicó tres álbumes con [[listing/awakening-records|Awakening]] — 'Dream With Me', 'Insan' y 'Esmaani' — y luego 'Hateer Min Tany' y 'Mawlood Sanat 80' en su propio sello; también ha compuesto para otros, incluyendo [[person/maher-zain|'Ya Nabi Salam Alayka' de Maher Zain. {cite:wikipedia-hamza-namira-en} {cite:wikidata-hamza-namira}]]
+Hamza Namira (nacido en 1980) es un cantautor, compositor y multiinstrumentista egipcio que lanzó tres álbumes con [[listing/awakening-records|Despertar]] — 'Dream With Me', 'Insan' y 'Esmaani' — y luego 'Hateer Min Tany' y 'Mawlood Sanat 80' en su propio sello; también ha compuesto para otros, entre ellos [[person/maher-zain|Maher Zain]]'Oh Profeta, la paz sea contigo.' {cite:wikipedia-hamza-namira-en} {cite:wikidata-hamza-namira}
 
 ## Primeros años
 
-Nació en Diriyah, Arabia Saudí, como él mismo corrigió en una publicación de marzo de 2022, y creció y estudió en Riad. Empezó a tocar la guitarra, el teclado y el oud a los diecisiete, tocó de 1999 a 2004 en la banda del artista alejandrino Nabil Bakly, a quien considera su principal influencia, formó su propia banda 'Nomaira' y se licenció en comercio por la Universidad [[place/alexandria|de Alejandría]] en 2003. {cite:wikipedia-hamza-namira-en}
+Nació en Diriyah, Arabia Saudí, como él mismo corrigió en una publicación de marzo de 2022, y creció y estudió en Riad. Empezó a tocar la guitarra, el teclado y el oud a los diecisiete años, tocó desde 1999 hasta 2004 en la banda del artista alejandrino Nabil Bakly, a quien considera su principal influencia, formó su propia banda 'Nomaira' y se licenció en comercio en [[place/alexandria|Alejandría]] Universidad en 2003. {cite:wikipedia-hamza-namira-en}
 
 ## Trabajo
 

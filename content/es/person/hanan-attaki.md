@@ -2,8 +2,8 @@
 id: person/hanan-attaki
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hanan-attaki.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hanan-attaki.md}
 ---
 ## Resumen
 Hanan Attaki (nombre completo Tengku Hanan Attaki) es un predicador indonesio y recitador del Corán, nacido en Banda Aceh en 1981. En 2015 fundó el movimiento Pemuda Hijrah — conocido como Shift — en Bandung, una comunidad de dawah orientada a jóvenes que combina conferencias con deportes y actividades sociales, y es conocido por sus breves conferencias que circulan ampliamente en redes sociales y por un proyecto medioambiental, el RAHEELA PROJECT. {cite:wikipedia-hanan-attaki-id}

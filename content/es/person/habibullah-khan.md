@@ -2,8 +2,8 @@
 id: person/habibullah-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/habibullah-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/habibullah-khan.md}
 ---
 ## Resumen
 Habibullah Khan Barakzai (2 de julio de 1872 – 20 de febrero de 1919) fue emir de Afganistán desde 1901 hasta su asesinato en 1919. Hijo mayor del emir Abdur Rahman Khan, sucedió a su padre por derecho de primogenitura en octubre de 1901, y su abuelo fue Mohammad Afzal Khan. {cite:wikipedia-habibullah-khan-en}
@@ -20,7 +20,7 @@ En 1903 fundó el Instituto de Educación Secundaria Habibia, así como una acad
 
 En 1901 aprobó una ley que obligaba a los hombres hindúes a llevar turbantes amarillos y a las mujeres a llevar velo amarillo en público, para distinguirlos de los musulmanes. {cite:wikipedia-habibullah-khan-en}
 
-En marzo de 1909, el movimiento constitucionalista afgano, una coalición de eruditos, educadores e intelectuales islámicos, le solicitó pasar de la monarquía absoluta a una monarquía constitucional; viéndolo como una amenaza a su autoridad, acusó a los firmantes de conspirar para asesinarlo, ejecutó a siete de los líderes y encarceló al resto. {cite:wikipedia-habibullah-khan-en}
+En marzo de 1909, el movimiento constitucionalista afgano, una coalición de eruditos, educadores e intelectuales islámicos, le solicitó pasar de la monarquía absoluta a una monarquía constitucional; al considerarla una amenaza a su autoridad, acusó a los firmantes de conspirar para asesinarle, ejecutó a siete de los líderes y encarceló al resto. {cite:wikipedia-habibullah-khan-en}
 
 En mayo de 1912 se enfrentó a la única crisis de su carrera, la rebelión de Khost liderada por Jehandad Khan, un pretendiente rival al trono; terminó en agosto del mismo año cuando se concedieron concesiones a los rebeldes. {cite:wikipedia-habibullah-khan-en}
 

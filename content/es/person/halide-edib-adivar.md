@@ -2,8 +2,8 @@
 id: person/halide-edib-adivar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/halide-edib-adivar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/halide-edib-adivar.md}
 ---
 ## Visión general
 Halide Edib Adıvar (11 de junio de 1884 – 9 de enero de 1964) fue un novelista turco, profesor, intelectual nacionalista y feminista, uno de los nombres más destacados de la literatura turca moderna y del movimiento nacional turco. {cite:wikipedia-halide-edib-adivar-en} {cite:wikipedia-halide-edib-adivar-ar}
