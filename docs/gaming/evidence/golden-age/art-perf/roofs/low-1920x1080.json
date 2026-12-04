@@ -1,0 +1,73 @@
+{
+ "address": "http://127.0.0.1:4411/golden-age/?lang=en&music=off&q=low&seed=3&counters=1&music=off",
+ "seconds": 30,
+ "cpuThrottle": 1,
+ "measured": "2026-12-04T00:45:14.400Z",
+ "browser": "chrome 158.0.8127.108",
+ "machine": {
+  "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "cores": 16,
+  "deviceMemoryGb": 32,
+  "gpu": {
+   "vendor": "apple",
+   "architecture": "metal-3",
+   "description": ""
+  },
+  "devicePixelRatio": 1,
+  "inner": [
+   1920,
+   1080
+  ]
+ },
+ "snapshot": {
+  "atMs": 31819,
+  "frames": {
+   "frames": 3746,
+   "durationMs": 31683.268,
+   "meanMs": 8.458,
+   "p50Ms": 8.3,
+   "p95Ms": 9,
+   "p99Ms": 9.3,
+   "maxMs": 317,
+   "minMs": 7.3,
+   "over16_7": 4,
+   "over33_3": 2,
+   "over50": 2,
+   "avgFps": 118.233,
+   "longestUnder30FpsMs": 449.8
+  },
+  "loops": 3,
+  "heapMb": 76.2,
+  "heapNote": "performance.memory.usedJSHeapSize: the JavaScript heap only, not the graphics memory",
+  "contexts": {
+   "webgpu": 1
+  },
+  "intervals": 0,
+  "workers": 0,
+  "listeners": 30,
+  "audio": {
+   "contexts": 0,
+   "nodesMade": 0
+  },
+  "provided": {
+   "renderer": {
+    "drawCalls": 162,
+    "triangles": 1285837,
+    "geometries": 107,
+    "textures": 46,
+    "cpuRenderMs": 1.7000000476837158,
+    "engine": "three r187 webgpu",
+    "pixels": [
+     1920,
+     1080
+    ],
+    "walkers": 22,
+    "kitFigures": 34,
+    "modelFailures": [],
+    "frames": 3725
+   }
+  }
+ },
+ "consoleErrors": [],
+ "note": "Measured on the machine named here. It is not one of the minimum machines, and passes no performance gate."
+}
