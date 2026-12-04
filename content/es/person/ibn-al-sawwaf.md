@@ -2,8 +2,20 @@
 id: person/ibn-al-sawwaf
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-al-sawwaf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-sawwaf.md}
 ---
-## Resumen
-Abu Ya'la al-'Abdi Ahmad b. Muhammad, descendiente de al-Hasan al-Basri, conocido como Ibn al-Sawwaf, fue un jeque de los malikíes de Irak; estudió fiqh con Qadi 'Ali b. Harun y recibió enseñanzas de al-Barqani y otros. Fue un referente, asceta, dedicado a la adoración y versado en hadices; algunos decían que era un imán en diez ciencias. Murió en Ramadán del año 490 en Basora, a la edad de noventa años. {cite:shadharat-dhahab p. 395}
+## Visión general
+Abu Ya'la al-Abdi Ahmad ibn Muhammad, descendiente de [[person/al-hasan-al-basri|al-Hasan al-Basri]], conocido como Ibn al-Sawwaf, fue el jeque de los eruditos Maliki de Irak. Estudió fiqh bajo la tutela del juez Ali ibn Harun, narrado de al-Barqani y de otros personajes, y murió en Basora en el Ramadán del año 490 H a los noventa años. {cite:shadharat-dhahab vol. 5 p. 395}
+
+## Nombre y descendencia
+Ibn al-Imad le llama Abu Ya'la al-Abdi Ahmad ibn Muhammad y dice que era descendiente de al-Hasan al-Basri y conocido como Ibn al-Sawwaf. {cite:shadharat-dhahab vol. 5 p. 395}
+
+## Lugar en la escuela Maliki
+Ibn al-Imad le llama el shaykh de los Malikis de Irak. {cite:shadharat-dhahab vol. 5 p. 395} Estudió fiqh bajo la tutela del juez Ali ibn Harun y narró a al-Barqani y otros. {cite:shadharat-dhahab vol. 5 p. 395}
+
+## Cualidades
+Fue un gran erudito, asceta, diligente en el culto y conocedor de hadizes. Algunos decían que era imán en diez tipos de ciencias. {cite:shadharat-dhahab vol. 5 p. 395}
+
+## Muerte
+Ibn al-Imad lo enumera entre las muertes del año 490 H; murió en Basora durante el Ramadán, a los noventa años. {cite:shadharat-dhahab vol. 5 p. 395}

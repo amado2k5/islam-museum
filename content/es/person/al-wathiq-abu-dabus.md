@@ -2,8 +2,8 @@
 id: person/al-wathiq-abu-dabus
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-wathiq-abu-dabus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-wathiq-abu-dabus.md}
 ---
 ## Visión general
 Al-Wathiq Abu Dabbus, Abu al-Ala Idris ibn Abi Abd Allah Yusuf ibn Abd al-Mu'min, conocido como Abu Dabbus. Ibn Khallikan lo describe como el último de los califas almohades de los Banu Abd al-Mu'min. {cite:wafayat-ayan p.15-16}

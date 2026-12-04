@@ -2,21 +2,23 @@
 id: concept/mawla-al-itaqa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/mawla-al-itaqa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/mawla-al-itaqa.md}
 ---
-## Resumen
-El mecenas de la manumisión es quien libera a un esclavo y ostenta el derecho de patrocinio sobre él; el derecho se hereda y es una gracia a cambio de la libertad concedida. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15306}
+## Definición
+El esclavo liberado es una combinación de 'liberado' y 'liberador'. El esclavo liberado se refiere al primo, al asociado, al aliado, al liberto, al liberado y al partidario. 'Al-'aqa' proviene de la liberación de un esclavo, lo que significa que abandonó el mamelucismo. El esclavo liberado es técnicamente el liberto, es decir, aquel que posee la lealtad del manuscrito. Se refiere a aquel que libera a un esclavo o a un esclavo mediante una emancipación completada o recompensada, o por intención, por escritura, gestión, procreación o parentesco. La lealtad del hombre liberado se llama lealtad de una bendición. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15306}
 
-## Otros tipos de libertad
-El término también abarca a aquel cuyo esclavo es liberado mediante compra, pacto, escritura de manumisión, promesa de libertad tras la muerte, hijo de una madre o pariente que hereda o compra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15306} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15307}
+## Términos relacionados
+El Mawla de Al-Mawalah es una persona de linaje desconocido, un conocido hermano de linaje y su devoto. El contrato se llama Mawlaat y es distinto del Mawla del liberto. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15306} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15307}
 
-## Herencia
-El patrón hereda después de que los accionistas sean pagados y antes de cualquier retorno, y ante parentescos lejanos; si hay parientes de sangre del hombre liberado, el patrón no toma nada una vez que las acciones agotan la propiedad, según el dicho: 'entregad las acciones a sus dueños'. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15307} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15308}
+## Prueba de lealtad mediante emancipación
+No hay discusión en que quien libera a un esclavo mediante una emancipación completa, compensación u otro motivo, se establece lealtad hacia él, pero si se libera de una obligación como la expiación, se establece lealtad hacia él, debido al hadiz general "la lealtad es para quien libera". Los estudiosos coinciden unánimemente en que la lealtad de la persona liberada se establece hacia la persona liberada y se hereda por ella si muere. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15307}
 
-## Patronazgo de un incrédulo
-La mayoría de los juristas sostienen que el patrocinio pasa a un incrédulo sobre un musulmán al revés, y que no heredan unos de otros, según el dicho de que un musulmán no hereda de un incrédulo. Los Maliki sostienen que si un musulmán libera a un musulmán, ningún incrédulo tiene patrocinio. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15308} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15309}
+## La disposición del amo liberado en la herencia
+El mawla liberado tiene precedencia en herencia sobre los parientes de parentesco, y tiene prioridad sobre los derechos de quienes tienen acciones fijas según la mayoría. Si el hombre liberado tiene una herencia de su propio linaje, entonces el esclavo liberado no tiene beneficio si la herencia se adquiere de la herencia, como dijo: «Vinculad la herencia a sus legítimos dueños». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15307} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15308}
 
-## La protección liberada que quedó sin reclamar
-Un hombre que libera a su esclavo como pupilo liberado no reclamado no tiene patrocinio sobre él, según Ahmad en un informe; Ibn Mas'ud sostenía que los creyentes no dejan esclavos sin reclamar, que esta era la costumbre de la época de la ignorancia y que el patrón es la comunidad de creyentes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15309} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15310} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15311}
+## Establecer lealtad al infiel
+La mayoría de los juristas sostienen que la lealtad a un no musulmán es lo opuesto a la de un musulmán, y no heredan por diferencias religiosas, basándose en el hadiz: 'Un musulmán no hereda de un incrédulo, ni un no musulmán hereda de un musulmán.' Las escuelas Maliki sostienen que quien libera a un musulmán no tiene lealtad alguna hacia el no musulmán sobre él. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15308} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15309}
+
+## Loose
+Quien libera a su esclavo Sa'ibah no le es leal según Ahmad en una narración. El informe de Ibn Mas'ud es que el pueblo del Islam no lo abandona; más bien, el pueblo de la era preislámica sí lo abandonó, y que la lealtad de Sa'ibah va a la comunidad musulmana. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15309} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15310} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15311}

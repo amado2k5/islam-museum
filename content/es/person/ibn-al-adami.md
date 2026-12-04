@@ -2,11 +2,11 @@
 id: person/ibn-al-adami
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-al-adami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-adami.md}
 ---
 ## Resumen
-Zayn al-Din Ibn al-Adami, el predicador hamawi, se dedicó a la composición de homilías, sobresalió en ella, alcanzó renombre y prosperó. Tras la época de la Tanakiyya, se trasladó a El Cairo y se estableció allí hasta su muerte. Mientras tanto, ocupó el puesto de predicador en la Mezquita de Al-Aqsa, pero, tras ser destituido, continuó con sus homilías y discursos en las sesiones designadas. Su nombre se hizo famoso y su renombre se extendió por todas partes. {cite:shadharat-dhahab}
+Zain al-Din ibn al-Adami, el predicador de Hama, asumió el papel de compositor de sermones, destacó, se hizo famoso y prosperó; llegó a El Cairo tras la Takkiyah y se estableció allí hasta su muerte — al mismo tiempo ocupó el cargo de predicador en la mezquita de Al-Aqsa, luego fue destituido pero continuó predicando sermones y pronunciándolos en sesiones específicas. Su nombre es bien conocido y su reputación se extiende por todas partes. {cite:shadharat-dhahab}
 
 ## Predicación y muerte
-Leía principalmente de un libro, con dulce entonación y una dicción impecable, y recitaba el Sahih al-Bukhari durante el Ramadán en varios lugares, hasta que falleció repentinamente el 2 de Dhu'l-Qa'da de 848, habiendo predicado en dos lugares el día de su muerte, con más de ochenta años. {cite:shadharat-dhahab}
+A menudo leía solo de un libro, con una melodía melodiosa y una recitación correcta, y recitaba Sahih al-Bukhari durante el Ramadán en varios lugares — hasta que murió repentinamente el día 2 de Dhu al-Qa'a de 848, tras predicar en dos lugares el día de su muerte, cuando tenía más de ochenta años. {cite:shadharat-dhahab}

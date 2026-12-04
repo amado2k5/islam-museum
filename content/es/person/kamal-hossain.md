@@ -2,8 +2,8 @@
 id: person/kamal-hossain
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/kamal-hossain.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/kamal-hossain.md}
 ---
 ## Resumen
 Kamal Hossain (nacido el 20 de abril de 1937) es un jurista y político bangladesí, uno de los principales redactores de la Constitución de Bangladesh de 1972 y ampliamente considerado el padre de dicha constitución. Fue ministro de Justicia (1972–1973) y ministro de Asuntos Exteriores (1973–1975) en los primeros gobiernos de Bangladesh independiente, posteriormente fundó el partido Gano Forum y lideró la coalición opositora Jatiya Oikya Front en las elecciones de 2018. Se retiró de la política activa en octubre de 2023 y sigue siendo el presidente emérito de su partido. {cite:wikipedia-kamal-hossain-en}

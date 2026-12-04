@@ -2,8 +2,8 @@
 id: person/waheeduddin-salim
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/waheeduddin-salim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/waheeduddin-salim.md}
 ---
 ## Resumen
 Maulvi Syed Waheeduddin Salim fue un erudito, escritor y lingüista en urdu originario de Panipat, un estrecho colaborador de Sir Syed Ahmad Khan y el primer profesor de urdu en la Universidad Osmania en Hyderabad. Se le recuerda sobre todo por *Vaz-i Istalahat*, el primer libro en urdu sobre la acuñación de la terminología académica. No tiene ningún artículo en inglés en Wikipedia ni ningún elemento en Wikidata; este registro se basa en el artículo de Wikipedia en urdu y en el esbozo biográfico escrito por su contemporáneo Maulvi Abdul Haq en *Chand Hum Asr*. {cite:wikipedia-waheeduddin-salim-ur} {cite:abdul-haq-waheeduddin-salim}

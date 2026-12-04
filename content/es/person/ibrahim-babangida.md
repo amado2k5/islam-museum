@@ -2,8 +2,8 @@
 id: person/ibrahim-babangida
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibrahim-babangida.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibrahim-babangida.md}
 ---
 
 # Ibrahim Babangida
@@ -12,11 +12,11 @@ Ibrahim Badamasi Babangida (nacido el 17 de agosto de 1941) es un general y pol�
 
 ## Infancia y carrera militar
 
-Babangida nació en Minna el 17 de agosto de 1941 y recibió una educación islámica temprana antes de asistir a la escuela primaria de 1950 a 1956, según recoge el artículo en inglés. {cite:wikipedia-ibrahim-babangida-en} Se alistó en el ejército en 1962, luchó en la Guerra Civil Nigeriana y ascendió hasta convertirse en Jefe del Estado Mayor del Ejército (1984–1985). {cite:wikipedia-ibrahim-babangida-en}
+Babangida nació en Minna el 17 de agosto de 1941 y recibió una educación islámica temprana antes de asistir a la escuela primaria de 1950 a 1956, según recoge el artículo en inglés. {cite:wikipedia-ibrahim-babangida-en} Se incorporó al ejército en 1962, combatió en la Guerra Civil Nigeriana y ascendió hasta convertirse en Jefe del Estado Mayor del Ejército (1984–1985). {cite:wikipedia-ibrahim-babangida-en}
 
 ## Presidencia militar
 
-El 27 de agosto de 1985 Babangida lideró el golpe que derrocó a Buhari y se convirtió en presidente militar de Nigeria. {cite:wikipedia-ibrahim-babangida-en} En 1986, Nigeria bajo su mando se unió a la Organización de Cooperación Islámica, una medida bien recibida en el norte de mayoría musulmana y criticada por los no musulmanes como una agenda de islamización para un país laico; su vicedelegado Ebitu Ukiwe, que se opuso a la decisión, fue destituido. {cite:wikipedia-ibrahim-babangida-en}
+El 27 de agosto de 1985, Babangida lideró el golpe que derrocó a Buhari y se convirtió en presidente militar de Nigeria. {cite:wikipedia-ibrahim-babangida-en} En 1986, Nigeria bajo su mando se unió a la Organización de Cooperación Islámica, una medida bien recibida en el norte de mayoría musulmana y criticada por los no musulmanes como una agenda de islamización para un país laico; su vicedelegado Ebitu Ukiwe, que se opuso a la decisión, fue destituido. {cite:wikipedia-ibrahim-babangida-en}
 
 ## La crisis de 1993 y el apartamiento
 

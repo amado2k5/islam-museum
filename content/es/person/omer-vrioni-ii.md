@@ -2,8 +2,8 @@
 id: person/omer-vrioni-ii
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/omer-vrioni-ii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/omer-vrioni-ii.md}
 ---
 ## Visión general
 Omer Pasha Vrioni II (1839–1928) fue un político y terrateniente albanés, el último gran bey de la casa Vrioni de Fier y una figura destacada de la Albania otomana y de los primeros años independientes: participó en la Liga de Prizren en 1878, apoyó la educación albanesa, acogió la caravana de Ismail Qemali en vísperas de la Declaración de Independencia y formó parte del Alto Consejo de Regencia albanés, representando a la comunidad bektashi desde diciembre de 1921. {cite:wikipedia-omer-vrioni-ii-en} {cite:wikipedia-omer-vrioni-ii-sq}

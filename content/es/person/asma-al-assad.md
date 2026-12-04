@@ -2,8 +2,8 @@
 id: person/asma-al-assad
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/asma-al-assad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/asma-al-assad.md}
 ---
 ## Resumen
 Asma Fawaz Akhras, nacida el 11 de agosto de 1975 en Londres, es esposa del expresidente sirio Bashar al-Assad y fue primera dama de Siria desde su matrimonio en diciembre de 2000 hasta la caída del régimen el 8 de diciembre de 2024. Nacida y criada en Londres de padres sirios, trabajó en banca de inversión antes de casarse, luego dirigió el Syria Trust for Development y supervisó una red de organizaciones sociales y de desarrollo. Desde la caída del régimen, ella y su marido han estado viviendo en exilio autoimpuesto en Rusia, según el artículo. {cite:wikipedia-asma-al-assad-en} {cite:wikipedia-asma-al-assad-ar}

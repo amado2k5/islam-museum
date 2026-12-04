@@ -2,8 +2,8 @@
 id: concept/al-indimaj-wal-huwiyya
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/al-indimaj-wal-huwiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/al-indimaj-wal-huwiyya.md}
 ---
 ## Resumen
 El jeque Omar Abdelkafy ofrece el ejemplo de un huevo, una zanahoria y un grano de café para mostrar que el creyente afecta a la sociedad y no es afectado por ella. Sostiene que la integración se produce manteniendo las características y la identidad de cada uno. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:10:30}
@@ -30,7 +30,7 @@ El jeque sostiene que la integración en la sociedad se produce a través del ll
 
 :::perspectives
 - **Opinión suní: aún no referenciada**: aún no atribuida.
-- **opinión del orador (Omar Abdelkafy)**: El jeque sostiene que el creyente se integra en su sociedad sin perder su identidad ni sus características, que el camino hacia ello es aferrarse firmemente al Libro y a la Sunna y seguir la experiencia de los Compañeros, y menciona que los no musulmanes pueden verse afectados por una mujer velada {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:10:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:12:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:13:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:33:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:34:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:37:30} (needs_source: part of the question is unclear).
+- **opinión del orador (Omar Abdelkafy)**: El jeque sostiene que el creyente se integra en su sociedad sin perder su identidad ni características, que el camino hacia ello es aferrarse firmemente al Libro y a la Sunna y seguir la experiencia de los Compañeros, y menciona que los no musulmanes pueden verse afectados por una mujer velada {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:10:30} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:12:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:13:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:33:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:34:00} {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep04 00:37:30} (needs_source: part of the question is unclear).
 - **Opinión académica: aún no referenciada**: Aún no atribuida.
 - **Otra opinión: Aún no fuente**: Aún no atribuida.
 :::

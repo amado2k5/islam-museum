@@ -2,8 +2,8 @@
 id: person/ali-erbas
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ali-erbas.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ali-erbas.md}
 ---
 ## Resumen
 Ali Erbaş (nacido el 10 de septiembre de 1961) es un erudito islámico turco que fue presidente de la Dirección de Asuntos Religiosos (Diyanet) en Turquía desde 2017 hasta 2025. Desde esa oficina —la máxima autoridad religiosa del Estado en Turquía—, sus sermones, sobre todo el sermón de Santa Sofía de 2020, y sus declaraciones llegaron a un amplio público dentro y fuera de Turquía, y algunos de ellos suscitaron controversia pública más allá de las fronteras turcas. {cite:wikipedia-ali-erbas-en} {cite:wikipedia-ali-erbas-ar}
@@ -37,6 +37,6 @@ Erbaş está casado y tiene cuatro hijos; el museo no publica detalles familiare
 La presidencia de Erbaş en la Diyanet duró ocho años. La Diyanet es la institución oficial que supervisa los asuntos religiosos y las mezquitas en Turquía, con una amplia presencia entre las comunidades turcas en el extranjero, por lo que su discurso desde esa oficina llegaba regularmente a un amplio público a través de sermones los viernes, ocasiones religiosas y medios de comunicación. {cite:wikipedia-ali-erbas-en} {cite:wikipedia-ali-erbas-ar}
 
 ## Referencias
-- Las fuentes definidas citadas anteriormente, recogidas en `data/source/`.
+- Las fuentes definidas citadas anteriormente, registradas en `data/source/`.
 - El artículo en árabe sobre Erbaş es un breve esbozo; esta página se ampliará a medida que estén disponibles artículos documentados más completos.
 - Las traducciones y ediciones posteriores de este artículo requieren revisiones periódicas con fechas de actualización claras.

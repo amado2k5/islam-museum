@@ -2,8 +2,8 @@
 id: person/anwaar-ul-haq-kakar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/anwaar-ul-haq-kakar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/anwaar-ul-haq-kakar.md}
 ---
 ## Resumen
 Anwaar-ul-Haq Kakar (nacido el 15 de mayo de 1971) es un político pakistaní de Baluchistán que ejerció como octavo primer ministro interino de Pakistán, desde el 14 de agosto de 2023 hasta el 4 de marzo de 2024, el mandato más largo de cualquier primer ministro interino. Ha estado en el Senado de Pakistán por Baluchistán desde 2018, con una pausa para el cargo de primer ministro interino. {cite:wikipedia-anwaar-ul-haq-kakar-en} {cite:wikipedia-anwaar-ul-haq-kakar-ur}

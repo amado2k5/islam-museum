@@ -2,29 +2,29 @@
 id: concept/aqd
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/aqd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/aqd.md}
 ---
 ## Resumen
-En el léxico, aqd significa vinculación, vinculación, garantía y pacto. En el sentido específico utilizado aquí, es lo que surge de dos testamentos de modo que su efecto jurídico aparece en el objeto {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11705} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11706}.
+En el léxico, aqd significa vinculación, vinculación, garantía y pacto. En el sentido específico utilizado aquí, es lo que surge de dos testamentos de modo que su efecto legal aparece en el objeto {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11705} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11706}.
 
 ## Pilares del contrato
-La mayoría de los juristas cuentan con tres pilares: las partes contratantes, la fórmula (oferta y aceptación) y el objeto. Los Hanafis cuentan únicamente la fórmula {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11707}.
+La mayoría de los juristas cuentan con tres pilares: las partes contratantes, la fórmula (oferta y aceptación) y el objeto. Los hanafis solo cuentan la fórmula {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11707}.
 
 ## La fórmula
-La fórmula puede ser hablada, escrita, señalizada o dada mediante intercambio, según la escuela. Los Shafi'is y los Hanbalis requieren un contrato matrimonial para usar la palabra para matrimonio; los Hanafis y Malikis no, y algunos casos siguen el propósito sobre la redacción {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11708} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11713}.
+La fórmula puede ser hablada, escrita, señalizada o dada mediante intercambio, según la escuela. Los Shafi'is y los Hanbalis requieren un contrato matrimonial para usar la palabra para referirse al matrimonio; los Hanafis y Malikis no, y algunos casos siguen el propósito más que la redacción {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11708} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11710} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11713}.
 
 ## Oferta y aceptación
-La aceptación debe coincidir con la oferta y incorporarse a ella en una sola sesión. Según la mayoría, el ofertante puede retractarse antes de la aceptación, y no requiere aceptación inmediata {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11718} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11720} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11723} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11724}.
+La aceptación debe coincidir con la oferta y incorporarse a ella en una sola sesión. Según la mayoría, el ofertante puede retractarse antes de la aceptación y no requiere aceptación inmediata {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11718} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11720} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11723} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11724}.
 
 ## Las partes y el objeto
-Las partes necesitan capacidad, autoridad y consentimiento. El objeto debe existir o ser capaz de efectuarlo, ser conocido y ser entregable, con excepciones para los regalos {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11726} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11728} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11733}.
+Las partes necesitan capacidad, autoridad y consentimiento. El objeto debe existir o ser capaz de tener efecto, ser conocido y ser entregable, con excepciones para los regalos {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11726} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11728} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11733}.
 
 ## Tipos de contrato
-Los contratos se dividen en financieros y no financieros, vinculantes y revocables, de intercambio y gratuitos, válidos, nulos y defectuosos, efectivos y suspendidos, y de duración determinada y de duración indeterminada {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11734} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11744}.
+Los contratos se dividen en financieros y no financieros, vinculantes y revocables, de intercambio y gratuitos, válidos, nulos y defectuosos, efectivos y suspendidos, y de duración determinada y indefinida {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11734} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11744}.
 
 ## Finalización de un contrato
-Un contrato termina por rescisión, por acuerdo, al término de su plazo, por destrucción del objeto, por la muerte de una parte, por usurpación o por una reclamación exitosa de un tercero {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11746} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11750}.
+Un contrato termina por rescisión, por acuerdo, al término de su plazo, por destrucción del objeto, por fallecimiento de una parte, por usurpación o por una reclamación exitosa de un tercero {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11746} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11750}.
 
 ## Dónde buscar más
 Los contratos particulares se tratan bajo sus propios epígrafes; el contrato de protección bajo «aqd al-dhimma» y el contrato suspendido bajo «aqd mawquf» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11750}.

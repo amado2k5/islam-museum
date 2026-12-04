@@ -2,14 +2,14 @@
 id: concept/al-sidq-truthfulness
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/al-sidq-truthfulness.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/al-sidq-truthfulness.md}
 ---
 ## Resumen
 Según el relato de Ka'b, fue salvado por la veracidad cuando sabía que nada más le salvaría, y consideró su veracidad con el Profeta la mayor bendición después del Islam. {cite:ibn-hisham-saqqa 4/177, 180-181}
 
 ## En la cuenta
-[[event/kaab-tells-the-prophet-the-truth|Su veracidad]] y lo que le siguió; luego [[event/kaab-offers-his-wealth-and-vows-truthfulness|su juramento]]. {cite:ibn-hisham-saqqa 4/177, 180-181}
+[[event/kaab-tells-the-prophet-the-truth|Su veracidad]] y lo que le siguió; entonces [[event/kaab-offers-his-wealth-and-vows-truthfulness|Su Juramento]]. {cite:ibn-hisham-saqqa 4/177, 180-181}
 
 ## Notas
 - La página transmite lo que Ka'b dijo de sí mismo; el trato ético general necesita otras fuentes (needs_source).
@@ -39,7 +39,7 @@ Cuenta sobre una empresa de seguridad que entrevistó a jóvenes candidatos musu
 ## De las conferencias Tafsir del jeque Omar Abdelkafy (episodio 6)
 El jeque dice que mentir deja a una persona confundida y tensa en este mundo. Afirma que el mentiroso utiliza siete áreas de su cerebro para respaldar su mentira y debe recordarla y compararla con la siguiente mentira, mientras que la persona sincera solo enfrenta tres (needs_source) {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:00}.
 
-El jeque relata un hadiz en el sentido de que mentir conduce a la maldad y a la maldad al Fuego, y que un hombre sigue mintiendo hasta que se le registra ante Dios como mentiroso; reza para que seamos sinceros en palabra, acción y obra {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}. Explica la charla ociosa (laghw) como aquello en lo que una persona sensata elimina de su criterio y no pierde su tiempo en {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}.
+El jeque relata un hadiz en el sentido de que mentir conduce a la maldad y la maldad al Fuego, y que un hombre sigue mintiendo hasta que se le registra ante Dios como mentiroso; él reza para que seamos sinceros en palabra, acción y obra {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}. Explica la charla ociosa (laghw) como aquello en lo que una persona sensata se escapa de su criterio y en lo que no pierde el tiempo {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep06 00:43:30}.
 
 ## De la serie Al Naba Al Safi: los grados de verdad
 El jeque dice que la verdad tiene grados: verdad en el habla, luego en la intención, luego en la determinación, luego en la realización y finalmente en toda la religión: oración, zakat, ayuno, lazos de parentesco, y evitar las maldiciones, la envidia y el odio. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep20 00:27:00}
@@ -77,7 +77,7 @@ Critica a empleados y directivos que trabajan sin sinceridad, y dice que la situ
 Resume las cualidades como un marco de discurso veraz, trabajo honesto, intención sincera, confiabilidad y comer solo lo que es lícito. Señala que a los profetas se les dijo que comeran cosas buenas y pregunta si estas cualidades se convierten en un método de conducta. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:36:30}
 
 ## En el programa de Mustafa Hosny 'Ahl al-Janna'
-[[person/mustafa-hosny|Mustafa Hosny]] dedica el séptimo episodio de su programa [[work/ahl-al-jannah|'Ahl al-Janna]] ' al verdadero y al mentiroso, definiendo al verdadero como aquel que elige la verdad para alcanzar lo que quiere incluso cuando mentir le habría servido. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:02:30} Convierte [[person/kaab-ibn-malik|a Ka'b ibn Malik]] en uno de los Compañeros más famosos por su veracidad: se quedó lejos de Tabuk aunque poseía dos monturas, en una expedición bajo el calor que sitúa a unos mil kilómetros; los hipócritas pusieron excusas mentirosas, mientras que Ka'b dijo al Profeta que, como cualquiera de este mundo, podría haber escapado de la culpa con una excusa, siendo dotado para la discusión, pero que no mentiría. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:30} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:05:00} Relata que Abu Sufyan, entonces politeísta, respondió con verdad sobre el Profeta ante el gran romano, diciendo que de no ser por vergüenza al ser denunciado como mentiroso habría mentido. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:15:00} Dice que de joven hizo un curso de ventas unos diez años antes que le enseñó que el mundo busca credibilidad, y propone una 'hoja de mentiras': contar las propias mentiras cada día durante una semana y luego reducirlas hasta que la hoja se vacia. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:17:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:24:00}
+[[person/mustafa-hosny|Mustafa Hosny]] ofrece el séptimo episodio de su programa [[work/ahl-al-jannah|'Ahl al-Janna']] para el verdadero y el mentiroso, definiendo a los verdaderos como aquel que elige la verdad para alcanzar lo que quiere, incluso cuando mentir le habría servido. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:02:30} Él hace [[person/kaab-ibn-malik|K'b Ibn Malik]] uno de los Compañeros más famosos por su veracidad: se quedó lejos de Tabuk aunque poseía dos monturas, en una expedición bajo el calor que sitúa a unos mil kilómetros; los hipócritas pusieron excusas mentirosas, mientras Ka'b le dijo al Profeta que, como cualquiera de este mundo, podría haber escapado de la culpa con una excusa, siendo dotado para la discusión, pero que no mentiría. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:04:30} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:05:00} Relata que Abu Sufyan, entonces politeísta, respondió con sinceridad sobre el Profeta ante el gran de los romanos, diciendo que de no ser avergonzado por ser denunciado como mentiroso, habría mentido. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:15:00} Dice que de joven hizo un curso de ventas hace unos diez años que le enseñó que el mundo busca credibilidad, y propone una 'hoja de mentiras': contar las propias mentiras cada día durante una semana y luego reducirlas hasta que la hoja se vacia. {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:17:00} {cite:assabile-mustafa-hosny ahl-al-jannah/ep07 00:24:00}
 
 ## De las conferencias Sharh Ketab Al-Fawaed de Sheikh Omar Abdelkafy (episodio 9)
 

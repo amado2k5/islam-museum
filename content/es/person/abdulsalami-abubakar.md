@@ -2,25 +2,25 @@
 id: person/abdulsalami-abubakar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abdulsalami-abubakar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abdulsalami-abubakar.md}
 ---
 
-# Abdulsalami Abubakar
+# Abd al-Salam Abu Bakr
 
-Abdulsalami Abubakar (nacido el 13 de junio de 1942) es un general nigeriano de Minna que dirigió su país durante once meses tras la muerte de Sani Abacha, dirigiendo la rápida transición que devolvió Nigeria al gobierno civil en 1999. {cite:wikipedia-abdulsalami-abubakar-en} {cite:wikidata-abdulsalami-abubakar}
+Abdulsalam Abubakar (nacido el 13 de junio de 1942) es un general nigeriano de Mina que gobernó su país durante once meses tras la muerte de Sani Abacha, liderando una rápida transición que devolvió Nigeria al gobierno civil en 1999. {cite:wikipedia-abdulsalami-abubakar-en} {cite:wikidata-abdulsalami-abubakar}
 
 ## Infancia y carrera militar
 
-Abubakar nació en Minna el 13 de junio de 1942, se incorporó al ejército y ascendió hasta convertirse en Jefe del Estado Mayor de Defensa de Nigeria desde 1997 hasta 1998 bajo Abacha. {cite:wikipedia-abdulsalami-abubakar-en}
+Abubakar nació en Mina el 13 de junio de 1942, se alistó en el ejército y ascendió hasta convertirse en Jefe del Estado Mayor de Defensa de Nigeria de 1997 a 1998, durante la era de Abacha. {cite:wikipedia-abdulsalami-abubakar-en}
 
-## Jefe de Estado y la transición
+## Jefe de Estado y Transición
 
-Tras la repentina muerte de Abacha, Abubakar juró como jefe de Estado militar el 9 de junio de 1998, tal como indica el artículo en inglés en su inicio cuando se dice que sucedió a Abacha tras la muerte de este último. {cite:wikipedia-abdulsalami-abubakar-en} En menos de un año, Nigeria bajo su mando adoptó una versión modificada de la constitución de 1979 y celebró elecciones multipartidistas, y entregó el poder al presidente electo Olusegun Obasanjo el 29 de mayo de 1999, poniendo fin a dieciséis años de gobierno militar continuo. {cite:wikipedia-abdulsalami-abubakar-en}
+Tras la muerte repentina de Abacha, Abubakar tomó posesión como presidente militar el 9 de junio de 1998. {cite:wikipedia-abdulsalami-abubakar-en} En menos de un año, Nigeria adoptó una versión revisada de la constitución de 1979 y celebró elecciones multipartidistas, entregando el poder al presidente electo Olusegun Obasanjo el 29 de mayo de 1999, poniendo fin a dieciséis años de gobierno militar continuo. {cite:wikipedia-abdulsalami-abubakar-en}
 
-## Después del descargo y una nota sobre religión
+## Después del fallo y una nota sobre la religión
 
-Abubakar sigue siendo un veterano y veterano y preside el Comité Nacional de la Paz de Nigeria. {cite:wikipedia-abdulsalami-abubakar-en} En cuanto a su religión, las fuentes aquí utilizadas no la mencionan en ningún texto: el artículo en inglés no dice nada al respecto, el campo de religión del esbozo árabe está en blanco aunque el artículo lo sitúa bajo "Musulmanes nigerianos", y Wikidata le da un único valor: el islam; ninguna fuente menciona una escuela para él, por lo que su valor de fe queda sin clasificar (desconocido) en su expediente. {cite:wikipedia-abdulsalami-abubakar-en} {cite:wikipedia-abdulsalami-abubakar-ar} {cite:wikidata-abdulsalami-abubakar}
+Abu Bakr siguió siendo uno de los dignatarios más respetados de su país y presidió el Comité Nacional de Paz de Nigeria. {cite:wikipedia-abdulsalami-abubakar-en} En cuanto a su religión, las fuentes utilizadas aquí no lo mencionan en absoluto: el artículo en inglés no menciona nada sobre él, y el campo de religión en la plantilla del artículo árabe está vacío incluso si lo clasificas como "musulmanes nigerianos". Wikidata solo da un valor, que es "Islam"; ninguna fuente menciona su denominación, por lo que el valor de su religión en su registro permanece sin clasificar (desconocido). {cite:wikipedia-abdulsalami-abubakar-en} {cite:wikipedia-abdulsalami-abubakar-ar} {cite:wikidata-abdulsalami-abubakar}
 
-## Fuentes
+## Referencias
 - Las entidades fuente definidas citadas anteriormente, registradas en `data/source/`.

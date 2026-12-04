@@ -2,8 +2,8 @@
 id: person/bilarab-ibn-sultan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/bilarab-ibn-sultan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/bilarab-ibn-sultan.md}
 ---
 ## Visión general
 Bil'arab ibn Sultan ibn Sayf ibn Malik al-Ya'rubi fue el tercero de los imanes Ya'rubi de Omán. Al-Zirikli lo sitúa entre los Ibadis, una escuela distinta de la mayoría suní, y sitúa su muerte en 1104 H, 1693 d.C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 2 p. 73}.

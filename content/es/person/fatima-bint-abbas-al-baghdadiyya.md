@@ -2,11 +2,11 @@
 id: person/fatima-bint-abbas-al-baghdadiyya
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/fatima-bint-abbas-al-baghdadiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/fatima-bint-abbas-al-baghdadiyya.md}
 ---
 ## Visión general
-Fatima bint 'Abbas ibn Abi'l-Fath, la shaykha, muftiya, jurista, erudita, asceta y devota; Umm Zaynab al-Baghdadiyya al-Hanbaliyya, la predicadora; las mujeres de Damasco se reformaron gracias a ella, por su sincera amonestación y su contentamiento con poco. Conocía bien el fiqh y lo buscaba, y el Shaykh Taqi al-Din se maravillaba de su conocimiento e inteligencia y la elogiaba a menudo. {cite:siyar-alam-nubala-ideas-house p.3015}
+Fatimah bint Abbas ibn Abi al-Fath, la jeque, muftí, jurista, erudita, asceta y devota predicadora de um Zaynab al-Baghdadiyyah Hanbalí; gracias a ella, las mujeres de Damasco fueron reformadas, gracias a su sincero consejo y su limitada satisfacción. Conocía bien la jurisprudencia y preguntó por ello, y el jeque Taqi al-Din admiró su conocimiento e inteligencia y la elogió enormemente. {cite:siyar-alam-nubala-ideas-house p.3015}
 
 ## Años posteriores
-Se trasladó a Egipto después del año 700 de la Hégira, donde las mujeres de El Cairo se beneficiaron de su sabiduría; había estudiado fiqh con la Maqadisa y el jeque Shams al-Din, entre otros. Falleció la noche de Arafat del año 704 de la Hégira, a la edad de más de ochenta años. {cite:siyar-alam-nubala-ideas-house p.3015}
+Se trasladó a Egipto después del año 700 H, donde las mujeres de El Cairo se beneficiaron; estudió jurisprudencia bajo la tutela de Al-Muqaddasa, Sheikh Shams al-Din y otros. Murió en la noche de Arafah en 704 H a la edad de más de ochenta años. {cite:siyar-alam-nubala-ideas-house p.3015}

@@ -2,8 +2,8 @@
 id: person/ismail-sabri-yaakob
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ismail-sabri-yaakob.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ismail-sabri-yaakob.md}
 ---
 ## Resumen
 Ismail Sabri Yaakob (nacido en 1960) es un político y abogado malasio que fue el noveno primer ministro del país desde agosto de 2021 hasta noviembre de 2022. Nacido en Temerloh, Pahang, hijo de un recolector de caucho, entró en el Parlamento por Bera en 2004, ocupó una serie de cargos en el gabinete, lideró la oposición parlamentaria y se convirtió en la cara pública de la respuesta de Malasia al COVID-19 como ministro senior de seguridad y luego viceprimer ministro durante solo cuarenta días, antes de suceder a Muhyiddin Yassin bajo su concepto de "Keluarga Malaysia" (Familia Malaya). {cite:wikipedia-ismail-sabri-yaakob-en} {cite:wikidata-ismail-sabri-yaakob}

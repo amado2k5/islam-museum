@@ -2,8 +2,8 @@
 id: person/askia-dawud
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/askia-dawud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/askia-dawud.md}
 ---
 ## Resumen
 Askia Dawud (fallecido en 1582) fue el gobernante del Imperio Songhai desde 1549 hasta 1582, hijo de Askia Muhammad I. Su reinado — el más largo de todos los Askia — vio al imperio alcanzar un pico de paz y prosperidad tras una generación de disputas sucesorias. Los años 1549-1582 que a veces se indican como fechas de su vida son su reinado; su nacimiento no está atestiguado en las fuentes. {cite:wikipedia-askia-daoud-en}

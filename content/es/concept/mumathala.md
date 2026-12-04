@@ -2,9 +2,9 @@
 id: concept/mumathala
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/mumathala.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/mumathala.md}
 ---
 ## Resumen
 En el léxico mumathala es semejanza, y solo se cumple entre cosas que coinciden. La igualdad (musawat) puede darse entre cosas que difieren. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15016} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15017}
@@ -23,4 +23,4 @@ En la aritmética de las acciones, igualdad significa que uno de dos números es
 
 ## Parábolas en las lecciones del jeque Omar Abdelkafy (episodio 7)
 El jeque pone el ejemplo de un abuelo que murió hace cincuenta o cien años: si alguien le hubiera hablado de videollamadas con colegas en tierras lejanas, no lo habría creído, y dice que esto no debería impedirnos creer en lo que aún no podemos comprender del Más allá (su punto de vista). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:02:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:03:00}
-Da la imagen de una fruta con el mismo aspecto y forma pero con un sabor diferente: comido en este mundo enfermaría a una persona, del mismo modo que el cuerpo conserva lo que le beneficia y expulsa el resto (su opinión). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:04:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:05:00} Dice que comer más allá de la necesidad causa indigestión en este mundo (su opinión). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:05:30}
+Da la imagen de una fruta con el mismo aspecto y forma pero con un sabor diferente: comido en este mundo enfermaría a una persona, del mismo modo que el cuerpo conserva lo que le beneficia y expulsa el resto (según su opinión). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:04:30} {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:05:00} Dice que comer más allá de lo necesario causa indigestión en este mundo (según su opinión). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep07 00:05:30}

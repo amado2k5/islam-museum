@@ -2,12 +2,12 @@
 id: person/ahmad-al-mawsili
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ahmad-al-mawsili.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ahmad-al-mawsili.md}
 ---
 ## Resumen
-Ahmad al-Mawsili, uno de los fieles de Siria, hermano jurado de Ahmad al-Maymuni, ambos habiendo bebido la poción del anhelo. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da la notificación 480 en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], en la página 134. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/134}
+Ahmad al-Mawsili, uno de los adoradores del Levante, era hermano de Ahmad al-Maimuni, y ambos bebieron la bebida de la añoranza. Biografía de él [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] En la décima parte de "[[work/hilyat-al-awliya|El ornamento de los santos]]» (Traducción 480) en la página 134. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/134}
 
-## Al escuchar el informe
-Cuando Ahmad al-Maymuni le contó el informe de Abu al-Aliya sobre la morada del Paraíso, se volvió amarillo, luego negro y se desmayó; su compañero se levantó y lo abandonó. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/134}
+## Cuando escuchó la noticia
+Cuando Ahmad al-Maimuni le mencionó el hadiz de Abu al-'Aliyah en la morada del Paraíso, se volvió amarillo, luego negro, luego se desmayó, así que su compañero se levantó y lo dejó. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/134}

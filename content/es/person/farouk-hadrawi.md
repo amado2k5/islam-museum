@@ -2,19 +2,19 @@
 id: person/farouk-hadrawi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/farouk-hadrawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/farouk-hadrawi.md}
 ---
 
 # Farouk Hadrawi
 
 ## Resumen
 
-Farouk Abd al-Rahman Hadrawi (nacido el 10 de Ramadán de 1365 H / 7 de agosto de 1946) es un muecín de la [[building/masjid-al-haram|Mezquita al-Haram]] y de [[building/masjid-al-nimrah|la mezquita]] Namira en Arafat. {cite:wikipedia-farouk-hadrawi-ar} {cite:wikidata-farouk-hadrawi}
+Farouk Abd al-Rahman Hadrawi (nacido el 10 de Ramadán de 1365 H / 7 de agosto de 1946) es un muecín de la [[building/masjid-al-haram|Mezquita al-Haram]] y de [[building/masjid-al-nimrah|Mezquita Namira]] en Arafat. {cite:wikipedia-farouk-hadrawi-ar} {cite:wikidata-farouk-hadrawi}
 
 ## Primeros años
 
-Nació en [[place/taif|Taif]] y pasó su infancia en la parte sur del barrio Shamiyya de [[place/mecca|La Meca]], donde la casa de su padre se encontraba en la cima de la colina frente al fuerte Jabal Hindi y con vistas al Haram desde el norte; creció escuchando los muezines del Haram y estuvo especialmente influenciado por Ya'qub Shakir, Hasan Lubni, Abdullah Basnawi, Salih Fida y Abd al-Rahman Mu'adhdhin. {cite:wikipedia-farouk-hadrawi-ar}
+Nació en [[place/taif|Taif]] y pasó su infancia en la parte sur del barrio Shamiyya de [[place/mecca|La Meca]], donde la casa de su padre se alzaba en la cima de la colina frente al fuerte Jabal Hindi y con vistas al Haram desde el norte; creció escuchando los muezines del Haram y fue especialmente influenciado por Ya'qub Shakir, Hasan Lubni, Abdullah Basnawi, Salih Fida y Abd al-Rahman Mu'adhdhin. {cite:wikipedia-farouk-hadrawi-ar}
 
 En 1371 H ingresó en la escuela primaria Aziziyya, memorizando partes del Corán junto a Muhammad Amin Mirdad, luego en la escuela saudí, la escuela intermedia Rahmaniyya y la escuela secundaria Aziziyya. {cite:wikipedia-farouk-hadrawi-ar}
 

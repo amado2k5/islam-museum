@@ -2,8 +2,8 @@
 id: concept/khamalawn
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/concept/khamalawn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/khamalawn.md}
 ---
 ## Acciones y propiedades
 No se bebe en absoluto, sino que se utiliza externamente, entre medicamentos purificadores usados externamente y entre cataplasmas ablandadoras y disueltas {cite:canon-ibn-sina-print-v1 p.717}

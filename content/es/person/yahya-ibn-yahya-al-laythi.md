@@ -2,22 +2,22 @@
 id: person/yahya-ibn-yahya-al-laythi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/yahya-ibn-yahya-al-laythi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/yahya-ibn-yahya-al-laythi.md}
 ---
 ## Visión general
-Yahya ibn Yahya ibn Kathir al-Laythi al-Andalusi, de al-Ándalus. Llegó a [[person/malik-ibn-anas|Malik ibn Anas]] en Medina y le quitó el Muwatta', de modo que su transmisión se convirtió en la más conocida y la más extendida de las transmisiones del Muwatta' en el Maghrib y al-Ándalus {cite:muwatta-maruf-1997}.
+Yahya ibn Yahya ibn Kathir al-Laythi al-Andalusi, de al-Ándalus. Llegó a [[person/malik-ibn-anas|Malik ibn Anas]] en Medina y le arrebató el Muwatta', de modo que su transmisión se convirtió en la más conocida y la más extendida de las transmisiones del Muwatta' en el Maghrib y al-Ándalus {cite:muwatta-maruf-1997}.
 
 ## Su posición en al-Ándalus
-al-Maqqari transmite de Ibn Hazm que la palabra de Yahya fue aceptada por el sultán en materia de jueces, por lo que no se nombró juez en al-Ándalus salvo por consejo suyo, aunque él mismo nunca asumió el cargo de juez {cite:nafh-tib-maqqari p. 13}.
+al-Maqqari transmite de Ibn Hazm que la palabra de Yahya fue aceptada por el sultán en materia de jueces, por lo que ningún juez fue nombrado en al-Ándalus salvo por consejo suyo, aunque él mismo nunca asumió el cargo de juez {cite:nafh-tib-maqqari p. 13}.
 
-al-Maqqari transmite de Ibn al-Faradi que ninguno de los habitantes de al-Ándalus recibió el favor ni el alto rango que se otorgaron a Yahya {cite:nafh-tib-maqqari p. 13}.
+al-Maqqari transmite de Ibn al-Faradi que ninguno de los habitantes de al-Ándalus recibió el favor y el alto rango que se le otorgaron a Yahya {cite:nafh-tib-maqqari p. 13}.
 
 ## El viaje a Malik
-Se cuenta una historia sobre él en la asamblea de Malik: se dijo que "el elefante ha llegado" y todos salieron excepto Yahya. Dijo que había venido de al-Ándalus para aprender de Malik, no para ver al elefante, y Malik lo llamó "el inteligente de al-Ándalus" {cite:nafh-tib-maqqari p. 11}.
+Se cuenta una historia sobre él en la asamblea de Malik: se dijo que "ha llegado el elefante" y todos salieron excepto Yahya. Dijo que había venido de al-Ándalus para aprender de Malik, no para ver al elefante, y Malik lo llamó "el inteligente de al-Ándalus" {cite:nafh-tib-maqqari p. 11}.
 
 ## Muerte
-Las fuentes sitúan su muerte en el año 234 H, en Rajab, y su tumba se encuentra en Córdoba {cite:nafh-tib-maqqari p. 11}.
+Las fuentes sitúan su muerte en el año 234 H, en Rajab, y su tumba está en Córdoba {cite:nafh-tib-maqqari p. 11}.
 
 ## Notas
 - Su fecha de nacimiento (152 H) y su muerte necesitan una segunda fuente. La lectura del año de muerte en la edición no es segura (244 o 234). La entrada necesita una fuente adicional.

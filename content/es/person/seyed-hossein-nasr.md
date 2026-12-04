@@ -2,11 +2,11 @@
 id: person/seyed-hossein-nasr
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/seyed-hossein-nasr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/seyed-hossein-nasr.md}
 ---
 ## Resumen
-Seyyed Hossein Nasr (nacido el 7 de abril de 1933) es un filósofo, teólogo y erudito islámico iraní, profesor universitario de Estudios Islámicos en la Universidad George Washington. {cite:wikipedia-seyed-hossein-nasr-en} {cite:wikidata-seyed-hossein-nasr} El museo registra su fe como chií duodecimano en las dos atestiguaciones que figuran en su registro, una de ellas un artículo de revista que afirma que su condición de chií es una dimensión de su propia identidad. {cite:ajis-nasr-shia}
+Seyyed Hossein Nasr (nacido el 7 de abril de 1933) es un filósofo, teólogo y erudito islámico iraní, profesor universitario de Estudios Islámicos en la Universidad George Washington. {cite:wikipedia-seyed-hossein-nasr-en} {cite:wikidata-seyed-hossein-nasr} El museo registra su fe como chií dodecal en las dos atestiguaciones recogidas en su registro, una de ellas un artículo de revista que afirma que su condición de chií es una dimensión de su propia identidad. {cite:ajis-nasr-shia}
 
 ## Infancia y educación
 Nació en Teherán, hijo de Seyyed Valiollah Nasr, médico de la familia real iraní y fundador de la educación moderna en Irán. Enviado a Estados Unidos de niño, se graduó en la Escuela Peddie de Nueva Jersey en 1950, obtuvo una licenciatura en física en el MIT, luego un máster en geología y geofísica y un doctorado en historia de la ciencia en Harvard, completado en 1958. {cite:wikipedia-seyed-hossein-nasr-en}

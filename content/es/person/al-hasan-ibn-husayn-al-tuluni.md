@@ -2,10 +2,16 @@
 id: person/al-hasan-ibn-husayn-al-tuluni
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-hasan-ibn-husayn-al-tuluni.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-hasan-ibn-husayn-al-tuluni.md}
 ---
 ## Visión general
-Hasan ibn Husayn ibn Ahmad, Badr al-Din ibn al-Tuluni: historiador hanafí de El Cairo, que vivió entre 836 y 909 H (1432-1503 d. C.). Se dedicó a recitar pasajes coránicos, a la llamada a la oración y a otras prácticas similares, y escribió libros. {cite:al-aalam v.2 p.188}
+Hasan ibn Husayn ibn Ahmad, Badr al-Din, a quien el registro del museo llama Ibn al-Tuluni, fue un historiador hanafí de [[place/cairo|El Cairo]]. Vivió desde 836 hasta 909 H (1432 a 1503 d. C.). {cite:al-aalam vol. 2 p. 189}
 
-Sus obras incluyen el impreso al-Nuzha al-Sunniyya fi Akhbar al-Khulafa' wa-l-Muluk al-Misriyya, una historia resumida de los califas y reyes de Egipto; un comentario sobre la cartilla de Samarqandiyya; y Nuzhat al-Nufus wa-l-Khawatir, cartas escritas a seres queridos cercanos y lejanos. {cite:al-aalam v.2 p.188}
+## Interés por la melodía
+Al-Zirikli dice que mostró un interés especial por las melodías (anghām) en la recitación del Corán, en el llamado a la oración y en otras cosas, y que escribió libros. {cite:al-aalam vol. 2 p. 189}
+
+## Escritos
+- *al-Nuzha al-Saniyya fi Akhbar al-Khulafa' wa-al-Muluk al-Misriyya*, impreso; al-Zirikli lo describe como abreviado. {cite:al-aalam vol. 2 p. 189}
+- *Sharh al-Muqaddima al-Samarqandiyya*, un comentario. {cite:al-aalam vol. 2 p. 189}
+- *Nuzhat al-Nufus wa-al-Khawatir, fima Kutiba li-al-Muhibbin Ghaib wa-Hadir*, un manuscrito en Topkapi. {cite:al-aalam vol. 2 p. 189}

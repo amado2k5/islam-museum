@@ -2,11 +2,11 @@
 id: concept/al-qaml-fi-al-ajfan
 lang: es
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-es-2026-11-19, source: content/en/concept/al-qaml-fi-al-ajfan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/al-qaml-fi-al-ajfan.md}
 ---
-## Su materia y a quiénes aflige
-La materia de los piojos es una humedad pútrida que la naturaleza empuja hacia la piel, y la potencia que predispone a su generación, un calor no natural; los más afligidos son las personas de mucha variedad en la comida, poco ejercicio, desaseadas y que no usan el baño {cite:canon-ibn-sina-print-v2 p.193}
+## Es la sustancia y quién la afecta
+En cuanto a los piojos, son una humedad fétida empujada por la naturaleza hacia la piel y la capacidad del estómago para generar calor anormal; los más afectados son las personas que prefieren demasiada comida, son inactivas, están sucias y no usan el baño {cite:canon-ibn-sina-print-v2 p.193}
 
-## El tratamiento
-Comienza con la limpieza del cuerpo y de la cabeza hacia el ojo, como sabes, en especial con gargarismos hechos de clases astringentes; luego, lavar el ojo y rociarlo con sal marina y aguas sulfurosas; y el borde del párpado se unta con un fármaco hecho de fármacos astringentes ⁦(los nombres y las medidas de los fármacos y de los gargarismos no se recogen)⁩ {cite:canon-ibn-sina-print-v2 p.193}
+## Tratamiento
+Empieza con la limpieza del cuerpo y la cabeza hacia los ojos, como sabes, especialmente con gárgaras hechas con tipos astringentes; luego lavar el ojo y rociarlo con sal marina y agua de azufre; y aplicar el borde del párpado con un medicamento hecho de fármacos astringentes (que no lleva el nombre ni las medidas del fármaco ni del gárgara) {cite:canon-ibn-sina-print-v2 p.193}

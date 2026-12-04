@@ -2,13 +2,13 @@
 id: person/ali-mitayev
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ali-mitayev.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ali-mitayev.md}
 ---
 
 # Ali Mitayev
 
-Ali Bamat-Gireyevich Mitayev (1881 – septiembre de 1925), de Avtury en Chechenia, fue un jeque sufí checheno y líder político y militar, uno de los jeques sufíes más influyentes en Chechenia e Ingusetia durante los años de la Revolución Rusa y la Guerra Civil {cite:wikipedia-ali-mitayev-en}.
+Ali Bamat-Gireyevich Mitayev (1881 – septiembre de 1925), de Avtury en Chechenia, fue un jeque sufí checheno y líder político y militar, uno de los jeques sufíes más influyentes en Chechenia e Ingushetia durante los años de la Revolución Rusa y la Guerra Civil {cite:wikipedia-ali-mitayev-en}.
 
 ## Jeque y fundador de la escuela
 
@@ -20,7 +20,7 @@ Durante la Guerra Civil, Mitayev dirigió el Regimiento de la Sharia y defendió
 
 ## Fe
 
-Dos textos independientes atestiguan personalmente el jeque sufí de Mitayev: el artículo principal en inglés lo nombra jeque de una tariqa sufí y uno de los jeques sufíes más influyentes en Chechenia e Ingusetia {cite:wikipedia-ali-mitayev-en}, y el texto del artículo ruso recoge su proclamación como jeque tras la muerte de su padre y su liderazgo de miles de murids {cite:wikipedia-ali-mitayev-ru}. Por tanto, su segmento de fe está registrado como sufí, documentado. Ningún texto menciona el orden en que encabeza. El «islam suní» del infobox en inglés es independiente — Wikidata no tiene valor religioso {cite:wikidata-ali-mitayev} — por lo que no se registra ningún segmento suní.
+Dos textos independientes atestiguan personalmente el jeque sufí de Mitayev: el artículo principal en inglés lo nombra jeque de una tariqa sufí y uno de los jeques sufíes más influyentes en Chechenia e Ingusetia {cite:wikipedia-ali-mitayev-en}, y el texto del artículo ruso recoge su proclamación como jeque tras la muerte de su padre y su liderazgo de miles de muridos {cite:wikipedia-ali-mitayev-ru}. Por tanto, su segmento de fe está registrado como sufí, documentado. Ningún texto menciona el orden en el que encabezaba. El "islam suní" de la infobox en inglés es independiente — Wikidata no tiene valor religioso alguno {cite:wikidata-ali-mitayev} — por lo que no se registra ningún segmento suní.
 
 ## Fuentes
 

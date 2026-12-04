@@ -2,8 +2,8 @@
 id: concept/tazir-discretionary-punishment
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/tazir-discretionary-punishment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/tazir-discretionary-punishment.md}
 ---
 ## Visión general
 Ta'zir es una pena no fijada por el legislador, debida a todo injusticia que no tiene hadd y generalmente no expiación; su medida queda al juicio del gobernante. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5418}
@@ -12,7 +12,7 @@ Ta'zir es una pena no fijada por el legislador, debida a todo injusticia que no 
 En lenguaje, ta'zir significa repeler, impedir, ayudar, honrar o disciplinar, y la pena recibe ese nombre porque aparta al culpable de su delito. En la ley es una pena no fijada por el legislador, debida como derecho de Dios o de una persona. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5418}
 
 ## En qué se diferencia del hadd, la represalia y la expiación
-En el hadd y la represalia, el juez no puede elegir la pena; en ta'zir elige lo que mejor se adapta al caso. Un hadd que debe a Dios no admite perdón ni intercesión, mientras que ta'zir puede ser perdonado o intercedido cuando cumple un propósito. Los hadds se evitan por la duda, el ta'zir se establece incluso por la duda; un niño no es susceptible de un hadd pero puede ser disciplinado; y algunos juristas sostienen que un hadd caduca con el tiempo, cosa que ta'zir no. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5419} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5420}
+En el hadd y la represalia, el juez no puede elegir la pena; en ta'zir elige lo que conviene al caso. Un hadd que debe a Dios no admite perdón ni intercesión, mientras que ta'zir puede ser perdonado o intercedido cuando cumple un propósito. Los hadd se evitan por la duda, el ta'zir se establece incluso por la duda; un niño no es susceptible de un hadd pero puede ser disciplinado; y algunos juristas sostienen que un hadd caduca con el tiempo, cosa que ta'zir no. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5419} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5420}
 
 ## Si la persona sancionada muere
 Todos coinciden en que aquel a quien el imán ha castigado con hadd y muere no posee sangrienta inteligencia. En cuanto a ta'zir difieren: los hanafis, los malikis y los hanbalíes lo tratan como el hadd, mientras que los Shafiis consideran responsable al disciplinario, basándose en el caso de Umar sobre una mujer a la que asustó. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5419}
@@ -24,7 +24,7 @@ La regla básica es que ta'zir es lícito para todo injusticia sin hadd ni expia
 Una extremidad de la persona sancionada no puede ser cortada ni herida, y cualquier golpe que pueda destruir está prohibido, por lo que no se golpean la cara, las partes íntimas, el vientre ni el pecho. La mayoría de los juristas prohíben abofeteadas, afeitar la barba y ennegrecer la cara, aunque algunos permiten lo último para falso testimonio. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5421}
 
 ## Injusticias que llevan ta'zir
-Un daño es incumplir un deber o realizar un acto prohibido. Incumplir un deber incluye retener el zakat, no pagar una deuda cuando pueda y que el vendedor oculte un defecto. Cometer un acto prohibido incluye robo sin relevancia, besar a una mujer desconocida, hacer trampa en los mercados, usura y falso testimonio. Sobre actos recomendados y detestados, los juristas difieren: algunos prohíben disciplinar su negligencia por falta de obligación, otros lo permiten en el acto de Umar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5421} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5422}
+Un error es incumplir un deber o realizar un acto prohibido. Incumplir un deber incluye retener el zakat, no pagar una deuda cuando pueda y que el vendedor oculte un defecto. Cometer un acto prohibido incluye robo sin relevancia, besar a una mujer desconocida, hacer trampa en los mercados, usura y falso testimonio. Sobre actos recomendados y desaprobados, los juristas difieren: algunos prohíben disciplinar su negligencia por falta de obligación, otros lo permiten en el acto de Umar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5421} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5422}
 
 ## Combinado con hadd, represalias o expiación
 Ta'zir puede combinarse con un hadd, como el exilio de un adúltero soltero para quienes lo permiten, o la reprimenda de un bebedor mediante palabras tras sus latigazos. Se combina con la represalia por heridas antes de la muerte, y con la expiación por delitos como el coito durante el ihram o el Ramadán. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5423} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5424}

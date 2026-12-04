@@ -2,8 +2,8 @@
 id: concept/minor-sins-saghair
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/minor-sins-saghair.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/minor-sins-saghair.md}
 ---
 ## Definición y términos relacionados
 En las distintas definiciones de los eruditos, un pecado menor es aquel que no termina con una maldición, ira o fuego; uno que se sitúa entre el límite terrenal y el de otro mundo; uno sin pena en este mundo ni amenaza en el siguiente; o uno que la ley detesta con una prohibición menor. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10379}
@@ -20,13 +20,13 @@ Algunos estudiosos enumeran entre pecados menores una mirada prohibida, un beso,
 Un pecado menor se vuelve grave por persistencia y hábito, por tratar el pecado a la ligera, o por el placer en él y presumir de él, considerando la capacidad de hacerlo una bendición y olvidando que es la causa de la miseria. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10381}
 
 ## La opinión del orador: pecados mayores y menores (Sharh Ketab al-Fawaed, episodio 1)
-El jeque divide los pecados en mayores y menores, y nombra los pecados mayores de los ojos, del corazón, de las partes íntimas y del vientre (su opinión) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:21:30}.
-El jeque dice que no se debe mirar la pequeñez de un pecado, sino la grandeza de Aquel que es desobedecido (su opinión) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:30}.
-Dice que ningún pecado menor permanece menor cuando se persiste, y que ningún pecado mayor está fuera del perdón de Dios cuando va seguido de la búsqueda del perdón (su opinión) (needs_source: the wording in the transcript is garbled and needs checking against the recording) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:29:30}.
+El jeque divide los pecados en mayores y menores, y nombra los pecados mayores de los ojos, del corazón, de las partes íntimas y del vientre (según su opinión) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:21:30}.
+El jeque dice que no se debe mirar a la pequeñez de un pecado, sino a la grandeza de Aquel al que se le desobedece (su opinión) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:22:30}.
+Dice que ningún pecado menor permanece menor cuando se persiste, y que ningún pecado mayor está fuera del perdón de Dios cuando va seguido de la búsqueda del perdón (según su opinión) (needs_source: the wording in the transcript is garbled and needs checking against the recording) {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep01 01:29:30}.
 
 ## Del ciclo de conferencias del jeque Omar Abdelkafy Al Dinu Al Qayem
 
-El jeque dice que un pecado pequeño se vuelve grande cuando uno persiste en él {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:45:30}. Dice que los eruditos dividen los pecados en pecados menores y mayores, y que los defectos menores (lamam) son más leves que los pecados mayores {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:05:00}. Transmite un dicho que dice que no hay pecado menor con persistencia {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:07:00}.
+El jeque dice que un pequeño pecado se vuelve grande cuando uno persiste en él {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep01 00:45:30}. Dice que los eruditos dividen los pecados en menores y mayores, y que los faltas menores (lamam) son más leves que los pecados mayores {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:05:00}. Transmite un dicho que dice que no hay pecado menor con la persistencia {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep13 00:07:00}.
 
 ## Del programa al-Munjiyat de Omar Abdelkafy
-Omar Abdelkafy dice que un pecado menor no permanece menor cuando el siervo persiste en él, {cite:assabile-omar-abdelkafy al-manjeyat/ep01 00:07:00} y ilustra pecados menores con un símil de los de al-Ghazali: gotas de agua cayendo sobre piedra, ninguna de las cuales la marca por sí sola, pero que lo marcan por su sucesión; y dice que los pecados, una vez reunidos, velan el corazón de su Señor. {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:05:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:07:30}
+Omar Abdelkafy dice que un pecado menor no permanece menor cuando el sirviente persiste en él, {cite:assabile-omar-abdelkafy al-manjeyat/ep01 00:07:00} y ilustra pecados menores con un símil de los de al-Ghazali: gotas de agua cayendo sobre piedra, ninguna de las cuales la marca por sí sola, pero que la marca por su sucesión; y dice que los pecados, una vez reunidos, velan el corazón de su Señor. {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:05:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:06:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep02 00:07:30}

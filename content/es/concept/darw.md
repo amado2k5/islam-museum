@@ -2,20 +2,20 @@
 id: concept/darw
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/darw.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/darw.md}
 ---
 ## Naturaleza
-Al-darw es conocido, y rubb al-darw, que es su goma, se trae a La Meca y se llama con este nombre {cite:canon-ibn-sina-print-v1 p.721}
+Se conoce al-darw, y el rubb al-darw, que es su goma, fue llevado a La Meca y recibe ese nombre {cite:canon-ibn-sina-print-v1 p.721}
 
 ## Temperamento
-Caluroso en tercer grado y húmedo en primero {cite:canon-ibn-sina-print-v1 p.721}
+Calor hasta el tercer grado y húmedo hasta el primer grado {cite:canon-ibn-sina-print-v1 p.721}
 
 ## Acciones y propiedades
-Limpiador, disolvente y extractor de las profundidades del cuerpo; su goma es una goma del árbol kamkam, como al-la'dhan en fuerza, fragante, entrando en el perfume de las mujeres con halab, como la palabra está impresa y no glosada aquí {cite:canon-ibn-sina-print-v1 p.721}
+Purificando, disolviendo y extrayendo de las profundidades del cuerpo; su chicle es un chicle del árbol kamkam, como al-la'dhan en fuerza, fragante, entrando en el aroma de las mujeres con halab, tal como la palabra está impresa y no decorada aquí {cite:canon-ibn-sina-print-v1 p.721}
 
 ## Órganos de la cabeza
-Rubb al-darw es muy beneficioso para el flujo de humedad de la boca y sus úlceras {cite:canon-ibn-sina-print-v1 p.721}
+Rubb al-darw es muy beneficioso para drenar humedad de la boca y sus úlceras {cite:canon-ibn-sina-print-v1 p.721}
 
 ## Órganos excretores
-En él hay un poder que ata el vientre {cite:canon-ibn-sina-print-v1 p.721}
+Hay una fuerza en ella que une el vientre {cite:canon-ibn-sina-print-v1 p.721}

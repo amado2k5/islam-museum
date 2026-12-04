@@ -2,8 +2,8 @@
 id: person/rosli-dhoby
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/rosli-dhoby.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/rosli-dhoby.md}
 ---
 ## Resumen
 Rosli Dhoby (18 de marzo de 1932 – 2 de marzo de 1950) fue un nacionalista sarawakiano de Sibu que, como miembro destacado de la organización secreta anticesión Rukun 13, asesinó a Duncan George Stewart, el segundo gobernador de la Colonia Británica de Sarawak, en diciembre de 1949. Fue ahorcado en Kuching el 2 de marzo de 1950, dos semanas antes de cumplir dieciocho años. {cite:wikipedia-rosli-dhoby-en} {cite:wikipedia-rosli-dhoby-ms} {cite:wikidata-rosli-dhoby}

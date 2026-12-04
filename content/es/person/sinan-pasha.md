@@ -2,11 +2,11 @@
 id: person/sinan-pasha
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sinan-pasha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sinan-pasha.md}
 ---
 ## Visión general
-Sinan Pasha (Koca Sinan Pasha) fue un visir otomano y comandante por mar y tierra bajo el sultán [[person/selim-ii-uthmani|Selim II]], quien lideró las campañas que tomaron Túnez y Yemen.
+Sinan Pasha (Koca Sinan Pasha) fue un visir otomano y comandante por mar y tierra bajo el sultán [[person/selim-ii-uthmani|Selim II]], que lideró las campañas que tomaron Túnez y Yemen.
 
 ## La conquista de Túnez
 Selim II ordenó a Sinan Pasha y a su kapudán Qilij Ali prepararse para la conquista final de Túnez. La flota otomana zarpó bajo su mando el 23 de Muharram 982 H (14 de mayo de 1574 d.C.), atacó la costa calabresa y Mesina, y luego cruzó mar abierto; los otomanos tomaron La Goletta y sitiaron la ciudad de Túnez hasta que los españoles huyeron de ella. {cite:dawlat-uthmaniyya-salabi p.285}

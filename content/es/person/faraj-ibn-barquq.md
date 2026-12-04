@@ -2,8 +2,8 @@
 id: person/faraj-ibn-barquq
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/faraj-ibn-barquq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/faraj-ibn-barquq.md}
 ---
 
 ## Visión general
@@ -13,4 +13,4 @@ Al-Malik al-Nasir Faraj ibn Barquq, un sultán mameluco circasiano. Fue colocado
 Salió a luchar contra Amir Shaykh, fue derrotado y asesinado, y al califa al-Musta'in se le otorgó el sultanato junto con el califato. {cite:tarikh-khulafa-minhaj-1434 p.765}
 
 ## In Yeomans
-Faraj ascendió al trono siendo niño y de inmediato se enfrentó a la revuelta de los amires sirios; cuando la alianza mameluco-otomana se rompió, Tamerlán ocupó Alepo, Hama, Homs y Damasco, y durante esta ocupación Ibn Khaldun, en compañía de Faraj, visitó Tamerlán en Damasco en 1401. {cite:yeomans-islamic-cairo-2006 p.208} La guerra arruinó las economías de Egipto y Siria, siguieron plagas y hambrunas, y Faraj fue finalmente asesinado; Yeomans lo considera el último sultán en llegar al poder por herencia. {cite:yeomans-islamic-cairo-2006 p.208} Construyó [[building/farag-ibn-barquq-complex|su janqah]] en el Cementerio Oriental (1400-1411), el más grande de El Cairo, y trasladó allí el cuerpo de su padre. {cite:yeomans-islamic-cairo-2006 p.202} {cite:yeomans-islamic-cairo-2006 p.204}
+Faraj ascendió al trono siendo niño y de inmediato se enfrentó a la revuelta de los emires sirios; cuando la alianza mameluco-otomana se rompió, Tamerlán ocupó Alepo, Hama, Homs y Damasco, y durante esta ocupación Ibn Khaldun, en compañía de Faraj, visitó Tamerlán en Damasco en 1401. {cite:yeomans-islamic-cairo-2006 p.208} La guerra arruinó las economías de Egipto y Siria, siguieron plagas y hambrunas, y Faraj fue finalmente asesinado; Yeomans lo considera el último sultán en llegar al poder por herencia. {cite:yeomans-islamic-cairo-2006 p.208} Él construyó [[building/farag-ibn-barquq-complex|Su Khanqah]] en el Cementerio del Este (1400-1411), el más grande de El Cairo, y trasladó allí el cuerpo de su padre. {cite:yeomans-islamic-cairo-2006 p.202} {cite:yeomans-islamic-cairo-2006 p.204}

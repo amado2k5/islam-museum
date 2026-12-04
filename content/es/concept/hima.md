@@ -2,14 +2,24 @@
 id: concept/hima
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/hima.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/hima.md}
 ---
-## Visión general
-Un *hima* es una tierra que el gobernante reserva, de modo que nadie puede pastorearla excepto aquellos para quienes ha sido reservada. {cite:ibn-hisham-saqqa 4/234}
+## Resumen
+La fiebre es una tierra protegida por el dueño del asunto, así que solo quienes están protegidos por él la atienden. {cite:ibn-hisham-saqqa 4/234}
 
-## En la Sira de Ibn Hisham
-Cuando la gente de [[place/jurash|Jurash]] abrazó el Islam, el Profeta les reservó un *hima* alrededor de su aldea, marcado con señales conocidas, para el caballo, el camello de monta y el buey de arado (*muthira*). Quien pastoreara su ganado allí habría obtenido ganancias ilícitas. Véase [[event/surad-campaign-against-jurash|la campaña de Surad contra Jurash]]. {cite:ibn-hisham-saqqa 4/234} En la carta del Profeta a la delegación de [[event/delegation-of-hamdan|Hamdan]] se afirma que tienen los pastos abiertos de su tierra y sus tierras bajas y altas, es decir, sus alturas y sus depresiones; pueden comer su forraje y pastorear sus pastos siempre que mantengan la oración y paguen la limosna. {cite:ibn-hisham-saqqa 4/245}
+## En la biografía de Ibn Hisham
+Cuando el pueblo del Islam [[place/jurash|Crush]] El Profeta los protegía alrededor de su aldea con banderas conocidas, para el caballo, el montaje y el estribo, que es la vaca que ara. Quien la paste entre el pueblo, su riqueza se desperdicia; véase [[event/surad-campaign-against-jurash|La batalla de Sard a Jerash]]. {cite:ibn-hisham-saqqa 4/234} Y en el libro del Profeta a una delegación [[event/delegation-of-hamdan|Hamedán]] Que tienen las ramas de su tierra y sus tierras bajas, es decir, sus partes altas y bajas, que comen su forraje y cuidan de su bienestar siempre que establezcan oración y den zakat. {cite:ibn-hisham-saqqa 4/245}
 
-## Lo que no se registra aquí
-Las normas sobre el *hima* en la jurisprudencia, el *hima* de al-Naqi' y el dicho del Profeta "no hay *hima* excepto Dios y Su Mensajero", se añadirían de los libros de hadices y jurisprudencia.
+## Lo que no se menciona aquí
+Las sentencias sobre la fiebre en jurisprudencia, la protección del trigo y el dicho del Profeta 'No hay protección salvo para Alá y Su Mensajero', se añaden de los libros de hadiz y jurisprudencia.
+
+## Del libro Fundamentos de la economía islámica
+El autor distingue entre instalaciones públicas que benefician a todas las personas y instalaciones públicas destinadas a animales yihadistas y de caridad, y considera la fiebre como una excepción a las instalaciones públicas que no transfiere a propiedad privada o estatal {cite:usul-iqtisad-islami-0660 p. 59} {cite:usul-iqtisad-islami-0660 p. 60}.
+
+
+
+## Fiebre general y fiebre especial
+La fiebre privada está prohibida en el Islam, y en la era preislámica, un hombre noble ladraba a un perro en un lugar alto para protegerlo tan fuerte como llegaba y evitar que la gente pastara allí. El Profeta dijo: «No hay protección excepto para Alá y Su Mensajero.» {cite:usul-iqtisad-islami-0660 p. 223}.
+
+Se prohíbe la fiebre por engaño o fuerza, como evitar que el exceso de agua monopolice pastos o controlar tierras que sea permitido proteger {cite:usul-iqtisad-islami-0660 p. 223}. En cuanto a la fiebre general, estaba permitida por la ley islámica para beneficio de los musulmanes, para los caballos de la yihad, el ganado de la caridad y la jizya {cite:usul-iqtisad-islami-0660 p. 223} {cite:usul-iqtisad-islami-0660 p. 224}.

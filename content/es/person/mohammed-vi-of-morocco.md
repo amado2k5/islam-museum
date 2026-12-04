@@ -2,8 +2,8 @@
 id: person/mohammed-vi-of-morocco
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mohammed-vi-of-morocco.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mohammed-vi-of-morocco.md}
 ---
 ## Resumen
 Mohamed VI es rey de Marruecos, reinando desde el 23 de julio de 1999. Miembro de la dinastía alauí, nació en Rabat el 21 de agosto de 1963 durante el reinado de su padre, el rey Hassan II, y comenzó a participar en actos públicos en nombre de su padre desde temprana edad. Al ascender al trono tras la muerte de su padre introdujo varias reformas, entre ellas un cambio en el código familiar que otorgaba más derechos a las mujeres en Marruecos. {cite:wikipedia-mohammed-vi-of-morocco-en} {cite:wikipedia-mohammed-vi-of-morocco-ar}

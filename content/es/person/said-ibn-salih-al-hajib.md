@@ -2,8 +2,8 @@
 id: person/said-ibn-salih-al-hajib
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/said-ibn-salih-al-hajib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/said-ibn-salih-al-hajib.md}
 ---
 ## Visión general
 Sa'id ibn Salih al-Hajib, enviado por al-Mu'tazz en el Ramadán del año 252 H para encontrarse con al-Musta'in siendo llevado desde Wasit; lo recibió cerca de al-Qatul, le golpeó con un látigo, luego lo tumbó, se sentó sobre su pecho, le cortó la cabeza y se la llevó.

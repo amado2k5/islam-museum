@@ -2,11 +2,11 @@
 id: person/ibn-al-qutiyya
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ibn-al-qutiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-qutiyya.md}
 ---
 ## Resumen
-Abu Bakr Muhammad b. 'Umar b. 'Abd al-'Aziz b. Ibrahim b. 'Isa b. Muzahim, conocido como Ibn al-Qutiyya; sevillano de origen, cordobés de nacimiento y hogar, escuchó en Sevilla y Córdoba; fue uno de los más eruditos en árabe de su época, además de memorizador de hadices, fiqh, relatos y rarezas, el más divulgador de poesía y el más perspicaz en el estudio de las tradiciones. {cite:wafayat-ayan}
+Abu Bakr Muhammad ibn Umar ibn Abd al-Aziz ibn Ibrahim ibn Isa ibn Muzahm, conocido como Ibn al-Qutiyyah; originario de Sevilla, cordobán de nacimiento y de patria, escuchado en Sevilla y Córdoba, uno de sus contemporáneos más sabios en árabe. Así, fue un memorizador de hadizes, jurisprudencia, narración y rareza. Es el poeta más en prosa y el narrador más distinguido. {cite:wafayat-ayan}
 
-## Su dominio
-Maestro de las noticias y la gente de al-Ándalus, de las crónicas de sus emires y de los estados de sus juristas y poetas; fue autor de *Tasarif al-af'al*, obra que abrió esta puerta. Ibn al-Qatta' le siguió; con todos sus méritos, fue uno de los devotos y un buen poeta. {cite:wafayat-ayan}
+## Su Reino
+Maestro de las noticias de al-Andalucía y su pueblo, de las biografías de sus príncipes, de los estados de sus juristas y de sus poetas; escribió *Tasrif al-Afl*, que abrió este capítulo — luego vino Ibn al-Qatta' y le siguió; con todas sus virtudes, estuvo entre devotos adoradores y un poeta justo. {cite:wafayat-ayan}

@@ -2,8 +2,8 @@
 id: person/asim-ibn-bahdala
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/asim-ibn-bahdala.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/asim-ibn-bahdala.md}
 ---
 ## Visión general
 Asim ibn Bahdala, kunya Abu Bakr, conocido como Ibn Abi al-Najud, cliente de los Banu Judayma ibn Malik ibn Nasr ibn Qa'in. {cite:fihrist-ibn-al-nadim p.74}

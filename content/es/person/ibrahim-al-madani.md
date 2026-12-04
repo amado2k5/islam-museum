@@ -2,15 +2,15 @@
 id: person/ibrahim-al-madani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibrahim-al-madani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibrahim-al-madani.md}
 ---
 
 # Ibrahim ibn Adil al-Madani
 
 ## Resumen
 
-Ibrahim ibn Adil ibn Hamza al-Madani (1974 – 21 de septiembre de 2026) fue un muecín y maestro saudí, muecín de la [[building/masjid-al-haram|Mezquita al-Haram]] desde 2018 hasta su muerte. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
+Ibrahim ibn Adil ibn Hamza al-Madani (1974 – 21 de septiembre de 2026) fue un muecín y maestro saudí, un muecín de la [[building/masjid-al-haram|Mezquita al-Haram]] desde 2018 hasta su fallecimiento. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
 
 ## Primeros años
 
@@ -20,13 +20,13 @@ A los quince años empezó a llamar al adhan en la mezquita de su barrio en Medi
 
 ## En la Mezquita al-Haram
 
-Fue formalmente nombrado muecín de la Mezquita al-Haram el 14 de mayo de 2018 en un grupo de nuevos muezines y dio su primer adhan allí el martes 6 de Ramadán de 1439 H, convirtiéndose en uno de unos veinticuatro muezines principales, seis de los cuales comparten las cinco llamadas diarias y la llamada del primer amanecer cada día. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
+Fue nombrado formalmente muecín de la Mezquita al-Haram el 14 de mayo de 2018 en un grupo de nuevos muezzines y dio su primer adhan allí el martes 6 de Ramadán de 1439 H, convirtiéndose en uno de unos veinticuatro muezines principales, seis de los cuales comparten las cinco llamadas diarias y la llamada del primer amanecer cada día. {cite:wikipedia-ibrahim-al-madani-ar} {cite:wikipedia-list-of-muezzins-of-the-two-holy-mosques-ar}
 
-Su encargo era el madrugador adhan y el takbirat, y actuaba como relayer (muballigh), repitiendo los llamamientos y movimientos del imán a la congregación durante la oración. {cite:wikipedia-ibrahim-al-madani-ar}
+Su encargo era el madrugador adhan y el takbirat, y actuaba como relayer (muballigh), repitiendo los llamados y movimientos del imán a la congregación durante la oración. {cite:wikipedia-ibrahim-al-madani-ar}
 
 ## Muerte
 
-Murió antes del amanecer del lunes 10 de Rabi' II 1448, 21 de septiembre de 2026, a los aproximadamente 51 años; fue llamado a recados tras la oración vespertina en la Mezquita al-Haram y enterrado en el cementerio al-Ma'la de [[place/mecca|La Meca]]. {cite:wikipedia-ibrahim-al-madani-ar}
+Murió antes del amanecer del lunes 10 de Rabi' II 1448, 21 de septiembre de 2026, a los aproximadamente 51 años; fue rezado tras la oración vespertina en la Mezquita al-Haram y enterrado en el cementerio al-Ma'la en [[place/mecca|La Meca]]. {cite:wikipedia-ibrahim-al-madani-ar}
 
 ## Huella
 

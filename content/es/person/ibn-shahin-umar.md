@@ -2,8 +2,8 @@
 id: person/ibn-shahin-umar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibn-shahin-umar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-shahin-umar.md}
 ---
 ## Resumen
 Umar ibn Uthman, Abu Hafs al-Waʿiz, conocido como Ibn Shahin (297–385 H), erudito de hadices del lado oriental de Bagdad y autor de treinta y tres obras. {cite:muntazam-ibn-al-jawzi j.7 p.186-187}

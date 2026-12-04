@@ -2,8 +2,8 @@
 id: person/al-zabba-bint-amr
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-zabba-bint-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-zabba-bint-amr.md}
 ---
 ## Visión general
 Hija de al-Zăbba de Amr ibn Zarb ibn Hassan ibn Udhayna, una reina que gobernó después de su padre. El reino de su padre se extendía desde las partes orientales de Siria hasta el Éufrates en nombre de los bizantinos, y su casa estaba en el estrecho entre al-Khanuqa y Qarqisiya. {cite:muruj-al-dhahab p.409-412}

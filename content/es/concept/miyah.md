@@ -2,8 +2,8 @@
 id: concept/miyah
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/miyah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/miyah.md}
 ---
 ## Definición y términos relacionados
 El agua (ma') es, en el léxico, un cuerpo fluido y fino por el que vive todo ser vivo; la palabra es un plural de miyah. El agua está vinculada a la pureza, ya que es el medio de purificación. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15321} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15322}

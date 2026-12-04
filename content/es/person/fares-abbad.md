@@ -2,8 +2,8 @@
 id: person/fares-abbad
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/fares-abbad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/fares-abbad.md}
 ---
 
 # Fares Abbad
@@ -14,7 +14,7 @@ Fares Abd Rabbuh Muhammad Abbad (nacido el 11 de abril de 1980) es un recitador 
 
 ## Primeros años
 
-En su propio relato, citado en el artículo, memorizó el Corán de niño en las escuelas de memorización de varias mezquitas, hasta que la sociedad benéfica para la memorización del Corán abrió círculos modelo en la mezquita Bilal ibn Rabah en la calle Hail de [[place/sanaa|Saná]], enseñada por primera vez por Fadl Abdullah Murad, donde completó el Corán. {cite:wikipedia-fares-abbad-ar}
+En su propio relato, citado en el artículo, memorizó el Corán de niño en las escuelas de memorización de varias mezquitas, hasta que la sociedad benéfica para la memorización del Corán abrió círculos modelo en la mezquita Bilal ibn Rabah en Hail Street en [[place/sanaa|Saná]], primero impartido por Fadl Abdullah Murad, donde completó el Corán. {cite:wikipedia-fares-abbad-ar}
 
 ## Carrera
 

@@ -2,8 +2,8 @@
 id: person/ibn-al-anbari-abu-bakr
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibn-al-anbari-abu-bakr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-al-anbari-abu-bakr.md}
 ---
 ## Resumen
 Abu Bakr Muhammad b. al-Qasim b. Muhammad b. Bashshar al-Anbari el gramático; el referente de su época en adab y su mayor memorizador — veraz, digno de confianza, devoto. {cite:wafayat-ayan}

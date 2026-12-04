@@ -2,8 +2,8 @@
 id: person/khaleda-zia
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/khaleda-zia.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/khaleda-zia.md}
 ---
 ## Resumen
 Khaleda Zia (15 de agosto de 1946 – 30 de diciembre de 2025) fue una política bangladesí que ejerció dos veces como primera ministra de Bangladesh, de 1991 a 1996 y de 2001 a 2006 — la primera mujer en encabezar el gobierno del país y la segunda mujer primera ministra en el mundo musulmán, después de Benazir Bhutto. Viuda del presidente Ziaur Rahman, entró en política tras su asesinato en 1981 y presidió el Partido Nacionalista de Bangladesh (BNP) desde 1984 hasta su muerte, la presidencia más larga en la historia del partido. Junto con Sheikh Hasina dominó la política bangladesí durante tres décadas. Su fecha de nacimiento está documentada como disputada: sus documentos oficiales indican tres fechas diferentes, y este registro sigue la fecha actual del artículo, con las variantes indicadas en la nota de datos. {cite:wikipedia-khaleda-zia-en} {cite:wikipedia-khaleda-zia-ar}

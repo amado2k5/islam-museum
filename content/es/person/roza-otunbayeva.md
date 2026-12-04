@@ -2,8 +2,8 @@
 id: person/roza-otunbayeva
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/roza-otunbayeva.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/roza-otunbayeva.md}
 ---
 ## Resumen
 Roza Otunbayeva (nacida el 23 de agosto de 1950) es una política y diplomática kirguisa que lideró el gobierno interino de su país tras la revolución de abril de 2010 y ejerció como presidenta de Kirguistán desde el 3 de julio de 2010 hasta el 1 de diciembre de 2011, siendo la primera mujer jefa de Estado en Asia Central. {cite:wikipedia-roza-otunbayeva-en} {cite:wikipedia-roza-otunbayeva-ur}

@@ -2,8 +2,8 @@
 id: person/mahmud-tarzi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mahmud-tarzi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mahmud-tarzi.md}
 ---
 ## Resumen
 Mahmud Tarzi (23 de agosto de 1865 – 22 de noviembre de 1933) fue un político e intelectual afgano, conocido como el padre del periodismo afgano. Se convirtió en una figura clave en la historia de Afganistán, trabajando por la modernización y oponiéndose firmemente al extremismo religioso y al oscurantismo, y fue padre de la reina Soraya y suegro y ministro de Asuntos Exteriores del rey Amanullah Khan. {cite:wikipedia-mahmud-tarzi-en}

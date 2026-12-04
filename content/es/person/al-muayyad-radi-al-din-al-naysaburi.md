@@ -2,11 +2,11 @@
 id: person/al-muayyad-radi-al-din-al-naysaburi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-muayyad-radi-al-din-al-naysaburi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-muayyad-radi-al-din-al-naysaburi.md}
 ---
 ## Visión general
-Abu'l-Hasan al-Mu'ayyad b. Muhammad b. 'Ali —originario de Tus, de Nishapur— apodado Radi al-Din; un muhaddith de la más alta cadena de transmisión entre los últimos hombres, se reunió con un grupo de notables y tomó de ellos. {cite:wafayat-ayan}
+Abu al-Hasan al-Mu'ayyad ibn Muhammad ibn Ali — de Tus, de Nishapur, de la patria — apodado Baradi al-Din; Fue uno de los transmisores de hadices más elevados entre los hombres posteriores, que conocieron a un grupo de figuras prominentes y estudiaron entre ellos. {cite:wafayat-ayan}
 
-## Su audición
-Escuchó el Sahih Muslim del jurista Ibn al-Fadl al-Farawi —último superviviente de sus compañeros—, el Muwatta en el riwaya de Abu Mus'ab de Hibatallah b. Suwayd al-Sindi, y el tafsir del Corán de Abu Ishaq al-Tha'labi de 'Abbasa; transmitió mucho y la gente viajaba a él desde los cuarteles; Ibn Khallikan posee una ijaza de él de Jorasán, solicitada por su padre en 610. {cite:wafayat-ayan}
+## Reputación
+Sahih Muslim escuchó del jurista Ibn al-Fadl al-Farawi —el último compañero superviviente— el Muwatta fi Raya Abu Mus'ab de Hibat Allah ibn Suwaid al-Sindi, y el tafsir de Abu Ishaq al-Thalabi de al-Abbasa; muchos le transmitieron y llegaron hombres de Ahwam; Ibn Khallikan tenía una licencia de él de Khursan, que su padre solicitó en 610. {cite:wafayat-ayan}

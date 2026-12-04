@@ -2,8 +2,8 @@
 id: concept/tatayyub-perfuming
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/tatayyub-perfuming.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/tatayyub-perfuming.md}
 ---
 ## Visión general
 Tatayyub se perfuma; el perfume es lo que tiene un aroma agradable, como almizcle, alcanfor y rosa. La regla es una sunna. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5337}
@@ -29,7 +29,7 @@ Los hanafís, en una visión más sólida, no permiten que la vestimenta de cons
 
 
 ## Olor a perfume y plantas por parte del peregrino
-A los hanafis y shafíes no les gusta que los peregrinos huelan a perfume; a los Malikis no les gusta oler sus tipos masculinos y femeninos pero no tocarlos; los hanbalíes prohíben oler deliberadamente a almizcle, alcanfor y rosa, con redención. Las plantas son de tres tipos: aquellas que ni se cultivan para el aroma ni se convierten en perfume, que pueden olerse sin redención; las cultivadas para el aroma pero no convertidas en perfume, con dos ideas; y las que se cultivan y se transforman en perfume, como la rosa y la violeta, con redención. Tocar o manchas: lo que se adhiere al cuerpo, como almizcle molido, agua de rosas y aceites de perfume, lleva consigo una redención; lo que no, como el almizcle entero, la alcanfor y el ámbar gris, no lo hace. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5344} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5345}
+A los hanafis y shafíes no les gusta que los peregrinos huelan a perfume; a los Malikis no les gusta oler sus tipos masculino y femenino pero sin tocarlo; los hanbalíes prohíben oler deliberadamente a almizcle, alcanfor y rosa, con redención. Las plantas son de tres tipos: aquellas que ni se cultivan para el aroma ni se convierten en perfume, que pueden olerse sin redención; las cultivadas para el aroma pero no convertidas en perfume, con dos ideas; y las que se cultivan y transforman en perfume, como la rosa y la violeta, con redención. Tocar o manchas: lo que se adhiere al cuerpo, como el almizcle molido, el agua de rosas y los aceites de perfume, lleva consigo una redención; lo que no, como el almizcle entero, la alcanfor y el ámbar gris, no lo hace. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5344} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5345}
 
 ## Perfumando el olvido o la ignorancia
 Los Shafiis y la visión hanbali más conocida no ofrecen redención para los olvidadizos, en el hadiz que Dios elimina de este error y olvido comunitario. Los hanafis y los Malikis, y una segunda visión hanbali, requieren una oveja si se perfuma toda una rama, incluso por un adulto olvidadizo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5345}

@@ -2,8 +2,8 @@
 id: person/hussein-onn
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hussein-onn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hussein-onn.md}
 ---
 ## Resumen
 Hussein Onn (1922–1990) fue un estadista malasio que ejerció como tercer primer ministro del país desde 1976 hasta 1981. Nacido en Johor Bahru, hijo de Onn Jaafar, fundador de la Organización Nacional de los Malayos Unidos (UMNO), combinó un nombramiento militar en el Ejército de la India Británica con formación jurídica en Londres antes de ascender, a través del partido de su padre, hasta el puesto de viceprimer ministro y luego el cargo de primer ministro. "Tun", como suele ser llamado, es un título honorífico que no forma parte de su nombre. {cite:wikipedia-hussein-onn-en} {cite:wikidata-hussein-onn}

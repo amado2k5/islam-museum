@@ -2,16 +2,16 @@
 id: person/jayrun-ibn-sad
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/jayrun-ibn-sad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/jayrun-ibn-sad.md}
 ---
 
 ## Visión general
-Jayrun ibn Sa'd ibn Ad, de los relatos preislámicos en al-Mas'udi. {cite:muruj-al-dhahab p.449}
+Jayrun ibn Sa'd ibn Ad, según los relatos preislámicos de al-Mas'udi. {cite:muruj-al-dhahab p.449}
 
 ## En Damasco
-Al-Mas'udi dice que llegó a Damasco y la construyó como una ciudad, le añadió columnas de mármol y alabastro, erigió sus edificios y la llamó Iram de los Pilares. {cite:muruj-al-dhahab p.449}
+Al-Mas'udi relata que llegó a Damasco, la mandó construir como una ciudad, reunió allí columnas de mármol y alabastro, levantó sus edificios y la nombró Iram de los Pilares. {cite:muruj-al-dhahab p.449}
 
-En el año 332 de la Hégira, el lugar era uno de sus mercados, cerca de la puerta de la Gran Mezquita, conocido como Jayrun. Jayrun era un gran edificio que servía de palacio a este rey, con maravillosas puertas de bronce. {cite:muruj-al-dhahab p.449}
+En el año 332 H, el lugar fue uno de sus mercados cerca de la puerta de la Gran Mezquita, conocida como Jayrun. Jayrun era un gran edificio que fue el palacio de este rey, con maravillosas puertas de bronce. {cite:muruj-al-dhahab p.449}
 
-Este informe lo remite el autor y necesita una fuente adicional.
+Este informe es proporcionado por el autor y requiere una fuente adicional.

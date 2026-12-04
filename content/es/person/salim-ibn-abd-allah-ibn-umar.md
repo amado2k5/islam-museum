@@ -2,8 +2,8 @@
 id: person/salim-ibn-abd-allah-ibn-umar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/salim-ibn-abd-allah-ibn-umar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/salim-ibn-abd-allah-ibn-umar.md}
 ---
 ## En resumen
 Salim b. Abdallah b. Umar b. al-Khattab, Abu Abdallah al-Adawi al-Umari de Medina, el jurista y demostrador, alguien que combinaba erudición, práctica, ascetismo y nobleza; escuchó a su padre, A'isha, Abu Hurayra, Rafi' b. Khadij, Safina y Sa'id b. al-Musayyab, mientras que Amr b. Dinar, al-Zuhri, Ubaydallah b. Umar, Salih b. Kaysan, Musa b. Uqba, Hanzala b. Abi Sufyan y muchos otros narrados de él. {cite:tazkirat-al-huffaz j.1 p.86}

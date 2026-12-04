@@ -2,8 +2,8 @@
 id: person/badr-al-din-simawi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/badr-al-din-simawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/badr-al-din-simawi.md}
 ---
 ## Resumen
 Badr al-Din Mahmoud ibn Isra'il, conocido como Ibn Kadi de Samawna, nació durante el reinado de Murad I en el castillo de Samawna, cerca de Edirne, en territorio romano. Su padre fue gobernador, comandante militar y conquistador de la fortaleza. El autor de Al-Shaqaiq al-Numaniyyah relata que memorizó el Corán, aprendió morfología y gramática, y luego fue a Egipto para estudiar con Sayyid al-Sharif al-Jurjani y Mubarakshah al-Manqiqi. Estuvo en El Cairo durante el reinado de Akmal al-Din al-Babiri. Entre sus alumnos estaba el sultán mameluco Faraj ibn Barquq; en ese momento se interesó por el sufismo, por lo que viajó con el jeque Sa'id al-Akhlati entre Tabriz, Bitlis, Egipto, Alepo y Konya. Cuando Musa ibn Bayezid llegó al poder, lo nombró comandante de su ejército. Cuando su hermano Muhammad Musa fue asesinado, Badr al-Din Badr al-Din y su familia estaban en Aznik {cite:dawlat-uthmaniyya-salabi p. 74} fue encarcelado.

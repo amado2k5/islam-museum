@@ -2,11 +2,11 @@
 id: person/al-mughith-umar-ibn-al-adil
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-mughith-umar-ibn-al-adil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-mughith-umar-ibn-al-adil.md}
 ---
 ## Visión general
-Al-Malik al-Mughith 'Umar b. al-Malik al-'Adil Sayf al-Din Abi Bakr b. Ayyub; pequeño cuando residía en la ciudadela, descendió a la casa de su primo al-Malik al-Mu'azzam Turanshah cuando llegó a al-Mansura; Karak, Shawbak y esas partes le fueron concedidas, y ahora es su rey. {cite:wafayat-ayan}
+Al-Muqtathith Umar ibn al-Malik al-Adil Sayf al-Din Abu Bakr ibn Ayyub; era joven cuando residía en la ciudadela. Se alojó con su primo el rey Mu'azzam Turanshah cuando llegó a Mansura — y se le concedieron el Karak, el Shobak y esas partes, y ahora es su rey. {cite:wafayat-ayan}
 
-## Su ataque
-Siguió siendo su señor hasta el año 661, cuando al-Malik al-Zahir Rukn al-Din Baybars acampó en Ghawr, le escribió, le ofreció mucho por la entrega de la ciudad y le juró lealtad. Entonces, al-Malik al-Zahir Rukn al-Din Baybars bajó a su alojamiento en al-Tur desde Ghawr, y Baybars lo apresó en cuanto llegó, lo envió a la Ciudadela del Monte en Egipto y lo encarceló allí. {cite:wafayat-ayan}
+## incautación
+Permaneció como su señor hasta 661, cuando el rey al-Zahir Rukn al-Din Baybars acampó en el valle del Jordán, le escribió, le ofreció una gran suma a cambio de entregarlo a la ciudad y juró un voto—por lo que se quedó con él en su residencia en Al-Tur, en el valle del Jordán, lo capturó a su llegada, lo envió a la fortaleza montañosa de Egipto y lo encarceló allí. {cite:wafayat-ayan}

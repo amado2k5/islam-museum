@@ -2,8 +2,8 @@
 id: person/fareed-ayaz
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/fareed-ayaz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/fareed-ayaz.md}
 ---
 
 # Fareed Ayaz
@@ -24,7 +24,7 @@ Sus piezas en Coke Studio incluyen 'Kangna' (2011) en raag Malkauns, utilizada e
 
 ## Honores
 
-El Gobierno de Pakistán le otorgó el [[award/pride-of-performance|Orgullo de la Actuación]] en 2006, entre los premios del Día de Pakistán, bajo su nombre completo Farid Ayaz Al-Hussaini, según informó Dawn el 24 de marzo de 2006. {cite:wikipedia-fareed-ayaz-en}
+El Gobierno de Pakistán le otorgó la [[award/pride-of-performance|Orgullo de la Actuación]] en 2006, entre los premios del Día de Pakistán, bajo su nombre completo Farid Ayaz Al-Hussaini, según informó Dawn el 24 de marzo de 2006. {cite:wikipedia-fareed-ayaz-en}
 
 ## Huella
 

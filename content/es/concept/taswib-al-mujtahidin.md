@@ -2,12 +2,12 @@
 id: concept/taswib-al-mujtahidin
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/taswib-al-mujtahidin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/taswib-al-mujtahidin.md}
 ---
 ## Resumen
 
-La cuestión de taswib y takhti'a pertenece a [[concept/ijtihad|la ijtihad]] en la teoría jurídica: cuando dos mujtahides razolan sobre una cuestión y difieren, ¿ambos tienen razón o uno tiene razón y el otro está equivocado? Surge en la vida de [[person/ala-al-din-al-kasani|al-Kasani]] en la introducción de la edición de [[work/badai-al-sanai|Bada'i' al-Sana'i]]'. {cite:badai-sanai-ilmiyya-v1 p.74}
+La cuestión de taswib y takhti'a pertenece a [[concept/ijtihad|ijtihad]] En teoría jurídica: cuando dos mujtahidas razonan sobre una cuestión y difieren, ¿ambos tienen razón o uno tiene razón y el otro está equivocado? Esto surge en la vida de [[person/ala-al-din-al-kasani|al-Kasani]] en la introducción a la edición de [[work/badai-al-sanai|Está al-Sana'i]]. {cite:badai-sanai-ilmiyya-v1 p.74}
 
 ## El debate tal y como lo relatan los editores
 
@@ -16,7 +16,7 @@ Los editores relatan que al-Kasani debatió esta cuestión con un jurista en la 
 :::perspectives
 - **Suní, Hanafi: al-Kasani**: uno de los dos mujtahidas tiene razón y el otro está equivocado, con la verdad en un lado; para él este es el sólido informe de Abu Hanifa. {cite:badai-sanai-ilmiyya-v1 p.74}
 - **Suní, Hanafi: el jurista con el que debatió (sin nombre)**: el informe de Abu Hanifa es que toda mujtahid tiene razón. {cite:badai-sanai-ilmiyya-v1 p.74}
-- **La visión mu'tazilí de sus propios libros: aún no documentada (needs_source)**: al-Kasani atribuyó a los Mu'tazila la opinión de que todos tienen razón; su opinión ni el tratamiento detallado de los teóricos jurídicos no se detallan aquí.
+- **La visión mu'tazili a partir de sus propios libros: aún no documentada (needs_source)**: al-Kasani atribuyó a Mu'tazila la opinión de que todos tienen razón; su opinión ni el tratamiento detallado de los teóricos jurídicos no se presentan aquí.
 :::
 
 ## No cubierto aquí

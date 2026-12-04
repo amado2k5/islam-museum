@@ -2,21 +2,21 @@
 id: concept/qalb-salim
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/qalb-salim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/qalb-salim.md}
 ---
 ## Resumen
-El jeque Omar Abdelkafy presenta el corazón sano como el corazón encendido por la fe, y describe los tipos de corazón por sus estados: un corazón activo, un corazón descuidado y un corazón perezoso {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:33:00}.
+El jeque Omar Abdelkafy presenta el corazón sano como el corazón iluminado por la fe, y describe los tipos de corazón por sus estados: un corazón activo, un corazón descuidado y un corazón perezoso {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:33:00}.
 
 ## El corazón iluminado por la fe
-El hablante quiere explicar el corazón que la fe ha encendido y dice que tal corazón se conoce por la luz que contiene {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:31:30}.
+El orador quiere explicar el corazón que la fe ha encendido y dice que tal corazón se conoce por la luz que lleva dentro {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:31:30}.
 
 ## Tipos de corazón
 El hablante menciona el corazón descuidado y el corazón perezoso al describir estados del corazón {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:32:00}.
 Dice que un musulmán con un corazón sano tiene un corazón activo, o un corazón perezoso en la adoración; la afirmación es su propia división de los estados del corazón {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:33:00}.
 
 ## El corazón y la hipocresía
-El orador dice que el corazón con la luz de la fe no conoce la hipocresía, y que solo los corazones endurecidos la conocen; la redacción en este punto es poco clara (needs_source) {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:31:00}.
+El orador dice que el corazón con la luz de la fe no conoce la hipocresía, y que solo los corazones endurecidos la conocen; la redacción en este punto no es clara (needs_source) {cite:assabile-omar-abdelkafy aadau-al-islam/ep03 00:31:00}.
 
 ## Aún no está cubierto aquí
 El hablante no vincula esto a un verso o sura con nombre en la grabación, por lo que aquí no se enlaza ningún pasaje.
@@ -25,17 +25,17 @@ El hablante no vincula esto a un verso o sura con nombre en la grabación, por l
 
 Divide los corazones en enfermos, sanos y muertos, y sostiene que la enfermedad del corazón es espiritual y se trata con conocimiento religioso más que con medicina {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:01:00}. Presenta a una persona que actúa para ser vista y para ser llamada recta como ejemplo del corazón enfermo {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:02:30}.
 
-Sostiene que los corazones de Ibrahim, Hajar e Ismail estaban sanos, y que los corazones de las personas tiemblan ante la primera decepción; cita un versículo sobre la realización del sueño [[passage/quran-37-105|Corán 37:105]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:23:00}. Da ejemplos de la vida cotidiana: un hijo suspende una asignatura y la casa estalla en conflicto, o un equipo de pelota pierde y se culpa a su entrenador; pide buscar las causas del fracaso en lugar de la ira {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:23:30}. Sostiene que el corazón sano triunfa en las crisis, describiendo a los niños que se oponen a salir de excursión y a los padres que se enfadan, y compara esto con la obediencia de Ismail {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:24:00}.
+Sostiene que los corazones de Ibrahim, Hajar e Ismail estaban sanos, y que los corazones de la gente tiemblan ante la primera decepción; cita un versículo sobre la realización del sueño [[passage/quran-37-105|Corán 37:105]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:23:00}. Da ejemplos de la vida cotidiana: un hijo suspende una asignatura y la casa estalla, o un equipo de béisbol pierde y se culpa a su entrenador; pide buscar las causas del fracaso en lugar de la ira {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:23:30}. Sostiene que el corazón sano tiene éxito en las crisis, describiendo a niños que se oponen a salir de excursión y a padres que se enfadan, y compara esto con la obediencia de Ismail {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:24:00}.
 
 Plantea una pregunta al público: ¿tienen el corazón enfermo, sano o muerto? {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:30:00}.
 
-Al responder si el corazón de la madre de Moisés estaba sano desde el principio, dice que el corazón se llama corazón porque gira, que ella fue fortalecida por el mandato de Dios y que se le dijo que amatar, luego que lanzara al niño y después que estuviera en paz; afirma que la promesa de Dios de su regreso a ella es verdadera [[passage/quran-28-7|en el Corán 28:7]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:32:00}. Explica que su corazón quedó vacío de todo excepto de Moisés, que Dios estabilizó su corazón hasta que se llenó de fe, y da la imagen de un niño llorando por un juguete al que su madre abraza [[passage/quran-28-10|el Corán 28:10]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:33:30}. Dice que su corazón se recuperó por completo después de haber sido buena, comparando esto con subir escaleras, y reza por personas que están en paz en su corazón {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:35:00}.
+Al preguntar si el corazón de la madre de Moisés estaba sano desde el principio, dice que el corazón se llama corazón porque gira, que fue fortalecida por el mandato de Dios y que se le dijo que amamantar, luego que lanzara al niño y después que estuviera en paz; afirma que la promesa de Dios de su regreso a ella es verdadera [[passage/quran-28-7|Corán 28:7]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:32:00}. Explica que su corazón quedó vacío de todo excepto de Moisés, que Dios estabilizó su corazón para que se llenara de fe, y le da la imagen de una niña llorando por un juguete al que su madre abraza [[passage/quran-28-10|Corán 28:10]] {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:33:30}. Dice que su corazón se recuperó por completo después de haber sido buena, comparando esto con subir escaleras, y reza por personas que están en paz en su corazón {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:35:00}.
 
-Ofrece un análisis de la ansiedad de Hajar: las mujeres son emocionales por naturaleza, y Hajar fue madre de un bebé en un lugar desolado, por lo que su ansiedad es natural; luego pregunta si esta ansiedad es debilidad o fe {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:36:00}. Advierte que algunas madres hablan mal del padre al niño tras la separación, y que el corazón sano recuerda bien a su padre, ilustrando esto con la conducta de Ismail hacia su padre {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:39:30}.
+Ofrece un análisis de la ansiedad de Hajar: las mujeres son emocionales por naturaleza, y Hajar fue madre de un bebé en un lugar desolado, así que su ansiedad es natural; luego pregunta si esa ansiedad es debilidad o fe {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:36:00}. Advierte que algunas madres hablan mal del padre al niño tras la separación, y que el corazón sano recuerda bien a su padre, ilustrando esto con la conducta de Ismail hacia su padre {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:39:30}.
 
-Describe el corazón sano como temente a Dios, que espera en Él, que confía en Él, es sincero en la certeza, humilde ante el Corán y pronto a ir a la mezquita, y el corazón muerto marcado por enfermedades como el rencor, la envidia, la autoadmiración y el fanfarroneo {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:46:00}.
+Describe el corazón sano como temente a Dios, que tiene esperanza en Él, que confía en Él, es sincero en la certeza, humilde ante el Corán y pronto a ir a la mezquita, y el corazón muerto marcado por enfermedades como el rencor, la envidia, la autoestima y el fanfarroneo {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:46:00}.
 
-Critica la costumbre de pasar el día delante de pantallas, canciones y películas, lo que, según él, hace que la oración sea pesada y deja pasar la lección del conocimiento rápidamente {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:47:00}.
+Critica el hábito de pasar el día delante de pantallas, canciones y películas, lo que, según él, hace que la oración sea pesada y deja que la lección del conocimiento pase rápido {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:47:00}.
 
 Llama a cada persona a examinar su corazón: si está enfermo, debe tratarlo; si está sano, debe protegerlo; si está muerto, debe revivirlo recitando el Corán y asistiendo a sesiones de conocimiento {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep09 00:47:30}.
 
@@ -59,12 +59,12 @@ El jeque dice que una persona cuyo corazón está en paz planea la educación y 
 Dice que las grandes almas aspiran a las cosas más elevadas, y que la ambición mundana por sí sola no es el objetivo. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep11 00:02:00}
 Aconseja construir una barrera entre uno mismo y el duelo, y escuchar las historias de los justos. Habla de una mujer que no dejó que el dolor se extendiera a su corazón. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep24 00:18:30}
 Cita un dicho que dice que al Profeta le gustaba salir con sus compañeros con el corazón limpio. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:30:30}
-Dice que una persona debe liberar su corazón de resentimiento, porque el duelo daña al cuerpo, y que una persona equilibrada que ama a los demás y es amada encuentra satisfacción (needs_source: this statement is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:41:00}
+Dice que una persona debe liberar su corazón de resentimiento, porque el duelo daña el cuerpo, y que una persona equilibrada que ama a los demás y es amada encuentra satisfacción (needs_source: this statement is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep12 00:41:00}
 
 ## La opinión del orador: la sinceridad es el alma del acto
 El jeque dice que la sinceridad es el alma de cada acto, y que el trabajo hecho sin ella es la exhibición, el orgullo y la autoadmiración. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:21:00}
 Critica a empleados y directivos que trabajan sin sinceridad, y sostiene que la situación de la nación cambiaría si la gente fuera sincera. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:20:30}
-Relata un dicho atribuido a un hombre sabio: ojalá las personas fueran creadas para el conocimiento, que trabajaran según lo que conocían y fueran sinceras en él (needs_source: the saying is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:20:00}
+Relata un dicho atribuido a un hombre sabio: ojalá las personas fueran creadas para el conocimiento, que trabajaran según lo que conocían y fueran sinceras en ello (needs_source: the saying is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep16 00:20:00}
 Dice que la sinceridad es actuar para Dios sin esperar agradecimiento ni respuesta, y aconseja mantener lazos con los parientes incluso cuando un familiar es duro. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:33:00}
 Da formas de sinceridad como hacer el bien a todos, mantener lazos con los familiares y respetar a la pareja. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:32:30}
 Cuenta la historia de un hombre que dio a su empleado veinte años de ayuda y luego vio que no dejaba rastro. Dice que el bien no se hizo sinceramente. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep17 00:37:00}

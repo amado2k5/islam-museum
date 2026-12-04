@@ -2,12 +2,12 @@
 id: person/muslim-ibn-quraysh
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muslim-ibn-quraysh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muslim-ibn-quraysh.md}
 ---
 
 ## Visión general
-Abu al-Makarim Muslim ibn Quraysh ibn Badran al-Uqayli, cuyo título fue Sharaf al-Dawla, el último de los fuertes [[group/banu-uqayl|emires Banu Uqayl]]. Es hijo de [[person/quraysh-ibn-badran|Quraysh ibn Badran]]. {cite:muntazam-ibn-al-jawzi}
+Abu al-Makarim Muslim ibn Quraysh ibn Badran al-Uqayli, cuyo título era Sharaf al-Dawla, el último de los fuertes [[group/banu-uqayl|Banu Uqayl]] Emires. Es hijo de [[person/quraysh-ibn-badran|Quraysh ibn Badran]]. {cite:muntazam-ibn-al-jawzi}
 
 ## Alepo
 Tomó Alepo en 472 H y escribió al sultán Malikshah un documento en el que declaró contra sí mismo que pagaría trescientos mil dinares cada año al tesoro del sultán, y el sultán aceptó. {cite:muntazam-ibn-al-jawzi j.8 p.323}

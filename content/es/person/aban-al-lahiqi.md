@@ -2,36 +2,36 @@
 id: person/aban-al-lahiqi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/aban-al-lahiqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/aban-al-lahiqi.md}
 ---
 
-## Visión general
-[[person/aban-al-lahiqi|Aban al-Lahiqi]], Aban ibn Abd al-Hamid ibn Lahiq, poeta y hombre de letras de Basora en el periodo abasí temprano. Se apegó a los Barmakidas y fue su poeta, y versificó el libro «Kalila wa-Dimna» {cite:mawsuat-a3lam-ulama-adaba p. 141}.
+## Resumen
+[[person/aban-al-lahiqi|Aban al-Laqi]], Aban ibn Abd al-Hamid ibn Laheq, poeta y escritor de Basora durante la temprana era abasí, vinculado a los Barmakides, fue su poeta y compuso poesía en el libro 'Kalila wa Dimna' {cite:mawsuat-a3lam-ulama-adaba ص141}.
 
-## Crianza y vínculos con los Barmakids
-Mawla de Banu Raqqash, nació y creció en Basora, y luego llegó a Bagdad después de que su talento poético madurara {cite:mawsuat-a3lam-ulama-adaba p. 141-142}. Se unió a los Barmakides, y al-Fadl ibn Yahya lo presentó a al-Rashid, y a través de él obtuvo premios y regalos {cite:mawsuat-a3lam-ulama-adaba p. 141}, {cite:mawsuat-a3lam-ulama-adaba p. 142}.
+## Su crianza y conexión con los Baramkeh
+Fue liberado de los Banu Ruqash, nació y creció en Basora, y luego vino a Bagdad una vez que sus talentos poéticos estuvieron plenamente desarrollados {cite:mawsuat-a3lam-ulama-adaba ص141-142}. Se conectó con los Barmakidas y Al-Fadl ibn Yahya lo entregó a Al-Rashid, a través de quien recibió sus premios y dones {cite:mawsuat-a3lam-ulama-adaba ص141}، {cite:mawsuat-a3lam-ulama-adaba ص142}.
 
-La enciclopedia informa, citando a al-Suli en «Akhbar al-shu'ara», que Aban permaneció en la puerta de al-Fadl ibn Yahya durante mucho tiempo antes de llegar hasta él. Sus circunstancias mejoraron entonces gracias a una qasida que le dirigió, y al-Fadl le dio regalos y lo acercó a él; gracias a ello sus lazos con los Barmakidas se fortalecieron {cite:mawsuat-a3lam-ulama-adaba p. 142}.
+La enciclopedia narra, citando a Al-Suli en 'Akhbar Al-Shu'ara', que Aban permaneció mucho tiempo en su puerta antes de llegar a él, luego su condición mejoró con un poema que le dirigió, que le otorgó virtud y cercanía, y a través de él se fortaleció su vínculo con los Barmakidos {cite:mawsuat-a3lam-ulama-adaba ص142}.
 
-## Kalila wa-Dimna
-Yahya ibn Khalid al-Barmaki le exigió quedarse en una habitación hasta que transformó el libro «Kalila wa-Dimna» de prosa a verso. Se dice que permaneció en su casa durante tres meses sin salir hasta terminarla, y Yahya le dio diez mil dinares. Lo versificó en una mazdawija (forma de pareado rimado) de unos catorce mil versos {cite:mawsuat-a3lam-ulama-adaba p. 142}.
+## Kalila y Dimna
+Yahya ibn Khalid al-Barmaki le ató una casa de la que nunca salió hasta que transfirió el libro "Kalila wa Dimna" de la prosa a la poesía. Se dice que permaneció tres meses sin salir de casa hasta que lo terminó, así que Yahya le regaló diez mil dinares. Lo compuso en doble con unos catorce mil versos {cite:mawsuat-a3lam-ulama-adaba ص142}.
 
 ## Su poesía
-Entre sus poemas está «Dhat al-hulal», una qasida en la que menciona el inicio de la creación, los asuntos de este mundo y algunos puntos de lógica {cite:mawsuat-a3lam-ulama-adaba p. 142}. Escribió panegíricos a al-Rashid y al-Fadl ibn Yahya, versos de sátira con sus contemporáneos, poemas de fiesta de copas, descripciones de jóvenes y esclavas, y versos sobre ascetismo y sabiduría {cite:mawsuat-a3lam-ulama-adaba p. 143}, {cite:mawsuat-a3lam-ulama-adaba p. 144}.
+Entre sus poemas está 'La sabiduría de las soluciones', un poema en el que mencionaba el comienzo de la creación, la materia del mundo y cuestiones de lógica {cite:mawsuat-a3lam-ulama-adaba ص142}. También escribió elogios sobre Al-Rashid y Al-Fadl ibn Yahya, poemas sobre sátira con sus compañeros, reuniones de copas, descripciones de niños y concubinas, y poemas sobre ascetismo y sabiduría {cite:mawsuat-a3lam-ulama-adaba ص143}، {cite:mawsuat-a3lam-ulama-adaba ص144}.
 
-Mantuvo intercambios de poemas con Abu Nuwas, tanto en sátira como en verso erótico sobre mujeres. Entre sus amigos entre los poetas de su época se encontraban Hammad Ajrad, Walaba ibn al-Hubab y Muti', que se reunían y se reunían alrededor del vino {cite:mawsuat-a3lam-ulama-adaba p. 142}, {cite:mawsuat-a3lam-ulama-adaba p. 143}.
+Había intercambiado poemas con Abu Nuwas en sátira y alabanza a las mujeres, y sus amigos eran poetas de su época, entre ellos Hammad Ajrad, Walibah ibn al-Habbab y Muti', que se comunicaban y se reunían tomando unas copas {cite:mawsuat-a3lam-ulama-adaba ص142}، {cite:mawsuat-a3lam-ulama-adaba ص143}.
 
-## Religión y conducta
-La enciclopedia informa que los transmisores dijeron que algunas personas criticaban su religión, y que alguien que lo conocía les respondió que nunca se le había reprochado nada en su fe, dado cuánto recitaba el Corán y lo sincero que era. Se dice que un vecino dijo que su yo interior era mejor que su apariencia exterior y que solía rezar por la noche. La enciclopedia también señala que varios de sus contemporáneos testificaron su piedad, devoción y actos justos, mientras que poemas licenciosos y descripciones de jóvenes y esclavas también se le atribuyen {cite:mawsuat-a3lam-ulama-adaba p. 143}, {cite:mawsuat-a3lam-ulama-adaba p. 144}.
+## Su religión y moral
+La enciclopedia menciona que los narradores mencionaron que algunas personas cuestionaron su religión, y que quienes lo conocieron respondieron que nunca le arrebataron nada de su religión a pesar de su lectura frecuente y su sinceridad. Citó a un vecino suyo diciendo que su yo interior era mejor que su apariencia exterior, y que solía rezar por la noche. La enciclopedia mencionaba que un grupo de sus contemporáneos testificaba su piedad, piedad y actos justos, y que al mismo tiempo se le atribuye poesía sobre la depravación, la depravación y descripciones de niños y concubinas {cite:mawsuat-a3lam-ulama-adaba ص143}، {cite:mawsuat-a3lam-ulama-adaba ص144}.
 
-Al-Jahiz relata el dicho de Abu Nuwas de que Aban, cuando estaba borracho, tenía la mente más clara que los poetas de su época cuando estaban sobrios {cite:mawsuat-a3lam-ulama-adaba p. 141}.
+Al-Jahiz también menciona la afirmación de Abu Nuwas de que Aban Kan, aunque borracho, era más racional que los poetas de su época y que ellos estaban despiertos. {cite:mawsuat-a3lam-ulama-adaba ص141}.
 
 ## Para los visitantes jóvenes
-Aban al-Lahiqi fue un poeta de Basora que vivió en la época de al-Rashid. Convirtió en verso el libro «Kalila wa-Dimna», una colección de fábulas animales indias, y fue el poeta de los Barmakides.
+Aban al-Lataqi fue un poeta de Basora que vivió en la época de al-Rashid. Compuso el libro 'Kalila wa Dimna', una colección de relatos animales indios, como poesía, y fue poeta de los Barmakides.
 
 ## Notas para investigadores
-- Esta entrada se basa en la enciclopedia «A'lam al-ulama' wa-l-udaba» (volumen 1, pp. 141–144). Es una referencia secundaria que se basa en al-Suli, al-Aghani, Tarikh Bagdad, al-Jahiz y otros; aún no hemos vuelto a esas fuentes originales.
-- Su año de muerte no es claramente legible en la primera página de la entrada. La enciclopedia indica el año 815 d.C., y no hemos confirmado el año de la Hégira.
-- Se dice que versificó «Kalila wa-Dimna» en unas catorce mil líneas. La cifra se recoge de la enciclopedia, y no la hemos comparado con un manuscrito de la mazdawija.
-- La discusión sobre su religión se transmite desde los transmisores, y no hemos emitido juicio al respecto. Se incluye para registrar lo que se informó sobre él, no para establecer su estado.
+- El material se basa en la Enciclopedia de Notables de Eruditos y Literatos (Volumen Uno, pp. 141–144), que es una referencia secundaria citada de Al-Suli, Al-Aghani, Tarikh Bagdad, Al-Jahiz y otros; aún no hemos hecho referencia a esas fuentes originales.
+- El año de su muerte no se lee claramente en la primera página de la entrada; la enciclopedia menciona el año 815 d.C., y no proporcionamos el año de la Hijra.
+- Se dice que compuso "Kalila wa Dimna" en unos catorce mil versos; el número está tomado de la novela de la enciclopedia, y no lo hemos verificado en la doble edición.
+- El discurso en su religión se transmite por los narradores, y no hemos juzgado sobre él; se ha incluido aquí para aclarar lo que se transmitió de él, no para establecer su condición.

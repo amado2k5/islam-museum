@@ -2,8 +2,8 @@
 id: person/hayati-inanc
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hayati-inanc.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hayati-inanc.md}
 ---
 ## Resumen
 Hayati İnanç es un escritor, conferenciante y presentador de televisión turco, nacido el 10 de febrero de 1961 en el distrito de Çameli, en Denizli. Formado como abogado, se convirtió en uno de los popularizadores más conocidos de la literatura clásica turca (diván) en Turquía, presentando su poesía y sabiduría en un estilo accesible y anecdótico en televisión, en conferencias y en libros superventas. {cite:kure-hayati-inanc} {cite:kitapsec-hayati-inanc}
@@ -18,5 +18,5 @@ Paralelamente a su carrera jurídica, İnanç se forjó una reputación como con
 Entre sus libros figuran la serie The Can Veren Pervaneler, Factory Settings, Looking at Life through Poetry, Hayati Deyişler, Love Comes from Above y Eski Şiir Elbisesi. {cite:kure-hayati-inanc} {cite:kitapsec-hayati-inanc} {cite:kitapsec-hayati-inanc}
 
 ## Referencias
-- Enciclopedia KÜRE, "Vital Faith", tal como fue leída el 4 de noviembre de 2026. {cite:kure-hayati-inanc}
-- Biografía del autor de la Autoridad Editorial Cultural, Babıali vía Kitapsec, "Can Veren Pervaneler 3", según leído el 4 de noviembre de 2026. {cite:kitapsec-hayati-inanc}
+- Enciclopedia KÜRE, "Fe Vital", tal como se leyó el 4 de noviembre de 2026. {cite:kure-hayati-inanc}
+- Biografía del autor de Babıali Culture Publishing, vía Kitapsec, "Can Veren Pervaneler 3", según leído el 4 de noviembre de 2026. {cite:kitapsec-hayati-inanc}

@@ -2,10 +2,10 @@
 id: person/sulayman-pasha-ibn-orhan
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/sulayman-pasha-ibn-orhan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sulayman-pasha-ibn-orhan.md}
 ---
 ## Resumen
-El príncipe Suleiman Pasha, hijo y heredero de Orhan, lideró la primera travesía otomana hacia Europa: según el relato de al-Sallabi, cruzó los Dardanelos de noche con cuarenta jinetes, se apoderó de barcos romanos y aseguró puntos de apoyo en la costa occidental, incluyendo Gallipoli, la base desde la cual las incursiones otomanas se extendieron a los Balcanes {cite:dawlat-uthmaniyya-salabi p. 52}.
+El príncipe Suleiman Pasha bin Orhan, príncipe heredero de su padre y líder del primer cruce otomano hacia Europa. Al-Sallabi menciona que Orhan ideó un plan estratégico para sitiar Constantinopla desde el oeste y el este, por lo que envió a su hijo Suleiman a cruzar los Dardanelos de noche con cuarenta jinetes. Capturó los barcos romanos y abrió varias posiciones para ellos en el lado occidental, incluyendo Gallípoli, que se convirtió en una base en el continente europeo desde donde podían saquear las tierras balcánicas {cite:dawlat-uthmaniyya-salabi p. 52}.
 
-Murió antes que su padre, y la sucesión pasó entonces a su hermano Murad I {cite:dawlat-uthmaniyya-salabi p. 57-58}.
+Suleimán murió antes que su padre, por lo que el emirato pasó después de Orhan a su hermano Murad I. {cite:dawlat-uthmaniyya-salabi p. 57-58}.

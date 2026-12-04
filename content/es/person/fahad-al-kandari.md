@@ -2,8 +2,8 @@
 id: person/fahad-al-kandari
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/fahad-al-kandari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/fahad-al-kandari.md}
 ---
 ## Resumen
 Fahad bin Salem bin Ali Al-Kandari (nacido en Kuwait el 28 de junio de 1982) es un recitador del Corán kuwaití, imán de la Gran Mezquita de la Ciudad de Kuwait — la mezquita más grande de Kuwait — y presentador de programas de televisión coránicos conocidos por el público árabe desde hace más de una década. {cite:wikipedia-fahad-al-kandari-ar}

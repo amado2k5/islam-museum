@@ -2,8 +2,8 @@
 id: concept/testimony-shahada
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/testimony-shahada.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/testimony-shahada.md}
 ---
 ## Definición
 En el lenguaje, shahada significa un determinado informe, presencia y vista, un juramento, una admisión y la muerte en la causa de Dios. En el sentido legal, es una declaración del derecho de una persona frente a otra, hecha ante el juez, en la palabra «Yo testifiqueo» (ashhadu). También se llama bayyina (evidencia), ya que aclara lo que está confuso y revela el derecho. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10186} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10187} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10188}

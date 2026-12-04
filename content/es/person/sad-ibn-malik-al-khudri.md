@@ -2,14 +2,17 @@
 id: person/sad-ibn-malik-al-khudri
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/sad-ibn-malik-al-khudri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sad-ibn-malik-al-khudri.md}
 ---
-## Visión general
-Un compañero del Profeta, de los Banu Khudra de los Ansar, que narró hadices. Su nombre completo en la enciclopedia es Sa'd ibn Malik ibn Sinan al-Khazraji al-Ansari al-Khudri {cite:mawsuat-a3lam-ulama-adaba}.
+## Resumen
+Fue compañero del Profeta, de Banu Khudra de los Ansar, y narró hadices. Su nombre completo en la enciclopedia es: Sa'd ibn Malik ibn Sinan al-Khazraji al-Ansari al-Khudri. {cite:mawsuat-a3lam-ulama-adaba}
 
-## Fechas
-La enciclopedia indica que nació alrededor del año 612 d. C. y murió en el año 74 H (693 d. C.). Estas fechas se basan en relatos transmitidos y requieren una segunda fuente {cite:mawsuat-a3lam-ulama-adaba}.
+## Su historia
+La enciclopedia menciona su nacimiento alrededor del año 612 d.C. y su muerte en el año 74 de la Hez. (693 d.C.). Estas son fechas narradas y requieren una fuente secundaria. {cite:mawsuat-a3lam-ulama-adaba}
 
 ## Notas para investigadores
-- La entrada se basa únicamente en la enciclopedia Mawsu'at A'lam al-Ulama' wa al-Udaba', sin números de página en los datos. Necesita una fuente adicional.
+- El material procede únicamente de la "Enciclopedia de Académicos y Escritores Destacados", sin números de página en los datos. Necesita una fuente adicional.
+
+## La narración de Ali (Al-Sallabi)
+Al-Sallabi menciona a Abu Sa'id Al-Khudri entre los Compañeros que narraron desde Ali, y menciona que salió con el Profeta cuando tenía quince años y murió en el 74 H {cite:sallabi-ali-vol1 p. 70}. La puntuación de esta página está confusa, así que por favor revisa antes de aprobarla.

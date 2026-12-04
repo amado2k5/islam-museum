@@ -2,12 +2,12 @@
 id: person/abbas-ibn-al-muammal
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abbas-ibn-al-muammal.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abbas-ibn-al-muammal.md}
 ---
 ## Resumen
-Abu al-Walid al-Abbas ibn al-Mu'ammal al-Sufi soportó su juicio y se le concedió el reconocimiento; su descanso fue en llanto y dolor, y refugio en las tumbas. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le hace una nota en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], impreso número 528, secuencia 529, en la página 159. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159}
+Abu al-Walid al-Abbas ibn al-Mu'ammal al-Sufi fue puesto a prueba, así que fue paciente en su calvario y cumplió con su consuelo, su consuelo en el llanto y la tristeza, y su terror hasta las tumbas y los cobardes. Biografía de él [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] En la décima parte de "[[work/hilyat-al-awliya|El ornamento de los santos]]» (Biografía impresa 528) en la página 159, secuencia 529. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159}
 
-## Encarcelamiento y sueño
-Zayd al-Khabari relata a Abu al-Walid al-Abbas ibn al-Mu'ammal al-Sufi, quien había mandado hacer el bien a Harun y estuvo encarcelado durante mucho tiempo. Dijo: un llegado vino a mí en un sueño y dijo: ¿cuántas alegrías tendrán mañana los afligidos en la Resurrección, para llenar la primera de su pena en el mundo? Desperté asustado, y pronto Dios me alivió y me sacó de esa prisión, y mis compañeros y mi familia se alegraron. En el sueño el mismo llegado vino a mí y dijo: alégrate, afligido, con un deleite eterno mañana ante su rey. Le dije: por Dios, el dolor es por el bien del más allá, no por el mundo. Después de eso siempre estaba llorando, tras un funeral, visitando a los enfermos o quedándose en el cementerio, y estaba muy afligido. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/160}
+## Encarcelamiento y visión
+Zayd al-Khabari narra de Abu al-Walid al-Abbas ibn al-Mu'ammal al-Sufi, quien había ordenado a Aarón hacer el bien y lo había encarcelado durante mucho tiempo. Dijo: Un hombre vino a mí en mi sueño y dijo: ¿Cuánta alegría tendrán mañana los afligidos mañana, en el Día de la Resurrección, para abarcar su primer dolor en este mundo? Dijo: Me desperté temeroso, y pronto Dios me liberó y me liberó de lo que estaba viviendo de aquel encarcelamiento, y nuestros compañeros y familia se alegraron por ello. Vi en un sueño que el que iba a venir se acercó a mí y dijo: Regocijaos, oh tristes, por la larga alegría de mañana ante su Rey. Le dije: Por Dios, la tristeza es sólo para el bien del Más Allá, no para este mundo. Después de eso, lloraba entre lágrimas, solo seguía un funeral, volvía enfermo o estaba cerca de un cobarde, y estaba muy triste. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/159} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/160}

@@ -2,8 +2,8 @@
 id: concept/sarf-fiqh-rulings
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/sarf-fiqh-rulings.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/sarf-fiqh-rulings.md}
 ---
 ## Definición y términos relacionados
 En el lenguaje sarf puede significar devolver algo, gastar, vender o exceder; de ahí el cambista (sayrafi). Como término, para la mayoría de los juristas es la venta de un precio por otro, el intercambio de dinero por dinero del mismo tipo o de diferentes tipos; para los Hanbalis es el intercambio de propiedad por propiedad mediante transferencia de propiedad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10320} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10321}

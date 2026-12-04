@@ -2,8 +2,8 @@
 id: person/fateh-ali-khan-qizilbash
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/fateh-ali-khan-qizilbash.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/fateh-ali-khan-qizilbash.md}
 ---
 ## Resumen
 Nawab Sir Fateh Ali Khan Qizilbash (1862 – 28 de octubre de 1923) fue un terrateniente de Lahore, Punjab, durante el Raj británico. Sucedió a su tío en 1898 como jefe del clan Qizilbash, formó parte del Consejo Legislativo de Punjab y del Consejo de la India, fue uno de los fundadores del Colegio Chií de Lucknow, fue nombrado Caballero Comendador del Imperio Indio en 1921 y fue enterrado en Karbala. No existe ningún artículo en árabe en Wikipedia sobre él; este relato está escrito a partir de los artículos en inglés y urdu y del elemento de Wikidata. {cite:wikipedia-fateh-ali-khan-qizilbash-en} {cite:wikipedia-fateh-ali-khan-qizilbash-ur} {cite:wikidata-fateh-ali-khan-qizilbash}

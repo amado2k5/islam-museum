@@ -2,15 +2,15 @@
 id: person/yazid-ibn-al-harith
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/yazid-ibn-al-harith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/yazid-ibn-al-harith.md}
 ---
 
 ## Resumen
 Yazid ibn al-Harith ibn Qays ibn Malik ibn Ahmar ibn Haritha ibn Tha'laba ibn Ka'b ibn al-Harith ibn al-Khazraj, conocido como Ibn Fashm, al-Ansari al-Khazraji, contado por las autoridades sira entre los que presenciaron Badr {cite:ibn-hajar-isaba p.1586}.
 
 ## Su entrada en al-Isaba
-Ibn Hajar escribe en al-Isaba: Yazid ibn al-Harith ibn Qays ibn Malik ibn Ahmar ibn Haritha ibn Tha'laba ibn Ka'b ibn al-Harith ibn al-Khazraj — conocido como Ibn Fashm — al-Ansari al-Khazraji: Musa ibn Uqba, citando a Ibn Shihab, lo contó entre los que presenciaron Badr, y también Ibn Ishaq {cite:ibn-hajar-isaba p.1586}.
+Ibn Hajar escribe en al-Isaba: Yazid ibn al-Harith ibn Qays ibn Malik ibn Ahmar ibn Haritha ibn Tha'laba ibn Ka'b ibn al-Harith ibn al-Khazraj — conocido como Ibn Fashm — al-Ansari al-Khazraji: Musa ibn Uqba, citando a Ibn Shihab, lo contó entre los que presenciaron a Badr, y también Ibn Ishaq {cite:ibn-hajar-isaba p.1586}.
 
 ## Su madre Fashm y su pareja
 Ibn Hisham e Ibn al-Kalbi dijeron que Fashm era el nombre de su madre, una mujer de Banu Qayn; Ibn Abd al-Barr relató que era su propio apodo, y se dice que el Profeta lo emparejó en hermandad con Dhu'l-Shimalayn {cite:ibn-hajar-isaba p.1586}.

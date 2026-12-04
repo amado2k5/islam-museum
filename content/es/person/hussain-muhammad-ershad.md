@@ -2,8 +2,8 @@
 id: person/hussain-muhammad-ershad
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hussain-muhammad-ershad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hussain-muhammad-ershad.md}
 ---
 ## Resumen
 Hussain Muhammad Ershad (1 de febrero de 1930 – 14 de julio de 2019) fue un oficial militar y político bangladesí que ejerció como presidente de Bangladés desde 1983 hasta 1990. Tomó el poder mediante un golpe de Estado sin derramamiento de sangre el 24 de marzo de 1982, fundó el Partido Jatiya en 1986 y, tras un levantamiento masivo que le obligó a dimitir en diciembre de 1990, regresó al parlamento, ganando su escaño de Rangpur-3 en todas las elecciones generales desde 1991 hasta su muerte. {cite:wikipedia-hussain-muhammad-ershad-en} {cite:wikipedia-hussain-muhammad-ershad-ar}

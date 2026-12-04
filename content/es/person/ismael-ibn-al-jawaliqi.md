@@ -2,11 +2,11 @@
 id: person/ismael-ibn-al-jawaliqi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ismael-ibn-al-jawaliqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ismael-ibn-al-jawaliqi.md}
 ---
 ## Visión general
-Isma'il Ibn al-Jawaliqi, hombre de letras e hijo de otro hombre de letras — Abu'l-Qasim b. Abi Mansur el Hanbali; nacido en Sha'ban 512, escuchó a Abu'l-Husayn, leyó el Corán y aprendió modales con su padre, era versado en lengua árabe y letras, con porte refinado, y ocupó el lugar de su padre en el palacio califal. {cite:shadharat-dhahab p. 729-730}
+Ismail ibn al-Jawaali, hombre de literatura e hijo de un hombre de literatura — Abu al-Qasim ibn Abi Mansur al-Hanbali; nacido en Sha'ban en el año 512 H, escuchó a Abu al-Husayn, estudió el Corán y la literatura bajo la supervisión de su padre, dominó el idioma, el árabe y la literatura, y sucedió a su padre en el palacio del califato. {cite:shadharat-dhahab p. 729-730}
 
-## Los elogios de sus contemporáneos
-Ibn al-Jawzi dijo: «Nunca vimos un hijo tan parecido a su padre, incluso en su andar y gestos». Ibn al-Najjar lo llamó «uno de los notables eruditos en letras: de transmisión fluida, de gran memoria, una prueba fehaciente, digno de confianza, noble, de excelente caligrafía». Falleció el viernes de mediados de Shawwal de 575 y fue enterrado en el cementerio del Imam Ahmad. {cite:shadharat-dhahab p. 729-730}
+## Elogios a su contemporaneidad
+Ibn al-Jawzi dijo: "No hemos visto a un hijo que se parezca a su padre ni siquiera en su caminar y moverse"; Ibn al-Najjar lo describió como "uno de los eruditos más destacados de la literatura — una voz de transmisión, un hombre memorizado, un guía fiable, noble de buena manera." Murió el viernes de mediados de Shawwal 575 H y fue enterrado en el cementerio del imam Ahmad. {cite:shadharat-dhahab p. 729-730}

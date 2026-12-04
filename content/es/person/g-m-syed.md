@@ -2,8 +2,8 @@
 id: person/g-m-syed
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/g-m-syed.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/g-m-syed.md}
 ---
 
 G. M. Syed — Ghulam Murtaza Syed (17 de enero de 1904 – 25 de abril de 1995), conocido por sus seguidores como "Saeen", fue el fundador del nacionalismo sindhi moderno: un político que comenzó dentro del movimiento pakistaní, rompió con él y pasó sus últimas décadas exigiendo una patria sindhi separada, Sindhudesh, para las celdas y el arresto domiciliario. Nació en Sann, en lo que entonces era el distrito de Karachi de la Presidencia de Bombay, en una familia de sayyids; su padre, Syed Mohammed Shah Kazmi, murió en una disputa familiar el 1 de noviembre de 1905, y el niño fue criado como pupilo del Tribunal de Distritos. Tras cinco años de educación primaria en sindhi, recibió educación en casa, en persa e inglés. {cite:wikipedia-g-m-syed-en} {cite:wikipedia-g-m-syed-ar} {cite:wikidata-g-m-syed}

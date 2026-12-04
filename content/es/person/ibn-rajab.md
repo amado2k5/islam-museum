@@ -2,24 +2,26 @@
 id: person/ibn-rajab
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/person/ibn-rajab.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-rajab.md}
 ---
+## Resumen
+Zain al-Din Abu al-Faraj Abd al-Rahman ibn Ahmad, el hafiz hanbali conocido como Ibn Rajab, nombrado así por el título de su abuelo Rajab. {cite:ibn-rajab-jami-ulum-hikam p.7}
 
-## Visión general
-Zayn al-Din Abu al-Faraj Abd al-Rahman ibn Ahmad, el hafiz hanbalí conocido como Ibn Rajab por el sobrenombre de su abuelo Rajab. {cite:ibn-rajab-jami-ulum-hikam p.7}
+## Origen
+Nacido en [[place/baghdad|Bagdad]] En Rabi' al-Awwal 736 H, según las fuentes que revisó el editor. Ibn Hajar lo fechaba en 706 H, y el editor cree que fue escrito antes. {cite:ibn-rajab-jami-ulum-hikam p.7} Pie [[place/damascus|Damasco]] Con su padre en el año 744 H. {cite:ibn-rajab-jami-ulum-hikam p.8}
 
-## Primeros años
-Nació en [[place/baghdad|Bagdad]] en Rabi' al-Awwal de 736 H, según las fuentes que consultó el editor. Ibn Hajar fechó su nacimiento en 706 H, y el editor lo considera un desliz de pluma. {cite:ibn-rajab-jami-ulum-hikam p.7} Llegó a [[place/damascus|Damasco]] con su padre en 744 H. {cite:ibn-rajab-jami-ulum-hikam p.8}
-
-## Viajes y maestros
-Viajó en busca de conocimiento a Egipto, Nablus, el Hiyaz, Jerusalén, La Meca y Medina. {cite:ibn-rajab-jami-ulum-hikam p.9} El editor cuenta a [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jawziyya]] entre sus maestros más destacados. {cite:ibn-rajab-jami-ulum-hikam p.11}
+## El viaje y los jeques
+Viajó en busca de conocimiento a Egipto, Nablus, Hejaz, Jerusalén, La Meca y Medina. {cite:ibn-rajab-jami-ulum-hikam p.9} El investigador menciona [[person/ibn-qayyim-al-jawziyya|Ibn Qayyim al-Jawziyyah]] Fue uno de sus profesores más destacados. {cite:ibn-rajab-jami-ulum-hikam p.11}
 
 ## Muerte
-Murió en Damasco en 795 H, sin desacuerdo sobre el año. Las fuentes difieren sobre el mes: Ramadán según al-Sakhawi e Ibn al-Imad, y Rajab según Ibn Hajar y al-Suyuti. Fue enterrado en el cementerio de Bab al-Saghir. {cite:ibn-rajab-jami-ulum-hikam p.9} Estas fechas proceden de una sola fuente y necesitan una fuente adicional.
+Murió en Damasco en 795 H sin ninguna disputa sobre el año. Ambos diferían en el mes: Ramadán según Al-Sakhawi e Ibn Al-Imad, Rajab según Ibn Hajar y Al-Suyuti. Fue enterrado en el cementerio de Bab Al-Saghir. {cite:ibn-rajab-jami-ulum-hikam p.9} Fecha de una única fuente y necesita una fuente adicional.
 
-## Su obra
-Uno de sus libros es [[work/jami-ulum-hikam|Jami' al-Ulum wa al-Hikam]] (El compendio del conocimiento y la sabiduría). {cite:ibn-rajab-jami-ulum-hikam}
+## Autor
+De sus libros [[work/jami-ulum-hikam|La Mezquita de las Ciencias y la Sabiduría]]. {cite:ibn-rajab-jami-ulum-hikam}
 
 ## En al-Durar al-Kamina de Ibn Hajar
-[[person/ibn-hajar-al-asqalani|Ibn Hajar]] dedica una entrada a Abd al-Rahman ibn Ahmad Ibn Rajab de Bagdad y Damasco, el hafiz hanbalí Zayn al-Din; el escaneo da su nacimiento en Bagdad, Rabi' al-Awwal de 706, lo cual difiere de 736, la fecha dada en otras fuentes, y necesita cotejarse con la edición impresa. {cite:durar-kamina-jil-1993 2/321} Entre sus obras figuran un comentario a al-Tirmidhi, parte de un comentario a al-Bukhari, Dhayl Tabaqat al-Hanabila y al-Qawa'id al-Fiqhiyya. {cite:durar-kamina-jil-1993 2/322} Murió en Rajab de 795. {cite:durar-kamina-jil-1993 2/322}
+él traduce [[person/ibn-hajar-al-asqalani|Ibn Hajar]] Por Abd al-Rahman ibn Ahmad ibn Rajab al-Baghdadi al-Dimashqi al-Hanbali, el erudito de hadices Zain al-Din, y su nacimiento en la encuesta fue en Bagdad, en Rabi' al-Awwal, en el año 706, lo cual contradice lo que otros mencionan (736), por lo que requiere revisar la edición impresa. {cite:durar-kamina-jil-1993 2/321} Entre sus libros figuran Sharh al-Tirmidhi, una sección de Sharh al-Bukhari, 'Dhayl Tabaqat al-Hanabila' y 'Al-Qawaid al-Fiqhiyya'. {cite:durar-kamina-jil-1993 2/322} Murió en el mes de Rajab en el año 795. {cite:durar-kamina-jil-1993 2/322}
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta menciona que fue Abu al-Faraj Abd al-Rahman ibn Ahmad ibn Rajab al-Salami al-Baghdadi, entonces al-Dimashqi, un erudito de hadices y jurista hanbali nacido en 736, versado en los dichos de las primeras generaciones. Entre sus obras se encuentran 'Taqriq al-Qawa'id', 'Dhayl Tabaqat al-Hanabili', 'Fath al-Bari fi Sharh Sahih al-Bukhari', 'Jami' al-Ulum wa al-Hikam' {cite:islamenc 108/10206}.

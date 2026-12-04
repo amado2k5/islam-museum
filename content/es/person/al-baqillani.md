@@ -2,24 +2,24 @@
 id: person/al-baqillani
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/person/al-baqillani.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-baqillani.md}
 ---
 
 ## Resumen
-El cadí Abu Bakr Muhammad ibn al-Tayyib ibn Muhammad ibn Ja'far al-Baqillani al-Basri, uno de los teólogos más conocidos de la escuela asharí y uno de sus grandes sistematizadores; se estableció en Bagdad y murió allí el 23 de Dhu'l-Qa'da de 403 H (5 de junio de 1013) {cite:wafayat-ayan}.
+El juez Abu Bakr Muhammad ibn al-Tayyib ibn Muhammad ibn Ja'far al-Baqillani al-Basri, uno de los teólogos y registradores más famosos de la escuela de Abu al-Hasan al-Ash'ari; vivió en Bagdad y murió allí durante los siete días restantes de Dhu al-Qi'dah en el año 403 H — es decir, el 23 de Dhu al-Qi'dah, correspondiente al 5 de junio de 1013 d.C. {cite:wafayat-ayan}.
 
-## La noticia de Ibn Khallikan
-Ibn Khallikan describe a al-Baqillani como un defensor de la doctrina y el camino asharíes que se estableció en Bagdad y escribió muchas obras famosas sobre kalam y otras materias; era inigualable en su época, la jefatura de la escuela recayó en él, destacaba por su aguda inferencia y su rápida réplica, transmitió hadices y era famoso por la extensión de sus disputas {cite:wafayat-ayan}.
+## Su biografía es según Ibn Khallikan
+Ibn Khallikan menciona que al-Baqillani seguía la escuela de pensamiento ash'ari, apoyando sus creencias y manteniendo su método. Vivió en Bagdad y fue autor de muchas obras célebres en teología y otros temas. Fue el erudito más singular de su época y ejerció liderazgo en su escuela. Se le describía como hábil en la deducción y la rápida respuesta, escuchaba los hadices y era famoso por sus largos debates {cite:wafayat-ayan}.
 
-## Muerte
-Murió un sábado por la noche y fue enterrado el domingo, siete días antes de que terminara Dhu'l-Qa'da de 403 H en Bagdad, primero en su casa de Darb al-Majus y más tarde reenterrado en el cementerio de Bab Harb {cite:wafayat-ayan}.
+## Su muerte
+El juez Abu Bakr murió el último sábado y fue enterrado el domingo, séptimo día de Dhu al-Qi'dah del año cuatrocientos tres AH, en Bagdad. Fue enterrado en su casa en Darb al-Majus, y posteriormente trasladado y enterrado en el cementerio de Bab Harb. {cite:wafayat-ayan}.
 
-## El teólogo y diplomático
-La entrada de McCarthy en la Encyclopaedia of Islam registra que se desconoce la fecha de nacimiento de al-Baqillani, que nació en Basora y pasó la mayor parte de su vida adulta en Bagdad, que se mencionan visitas a Shiraz y a la corte bizantina —en 369/980 llevó en persona la respuesta de Adud al-Dawla a una embajada bizantina— y que durante un tiempo ejerció el cargo de cadí fuera de la capital {cite:encyclopaedia-of-islam-2 vol. 1 p. 233, 1018}. El cadí Iyad enumeró cincuenta y dos de sus obras, de las cuales seis se conservan: el I'jaz al-Qur'an, un clásico sobre su materia; el Tamhid, el primer manual completo de polémica teológica; al-Insaf; el Manaqib sobre el Imamato; el Intisar sobre la integridad textual del Corán; y al-Bayan sobre el milagro apologético {cite:encyclopaedia-of-islam-2 vol. 1 p. 1018}.
+## Presidente y Embajador
+En el artículo sobre Al-Macarthy en la "Enciclopedia del Islam", se desconoce la fecha de nacimiento de al-Baqillani, que nació en Basora, pasó la mayor parte de su vida en Bagdad, y menciona sus visitas a Shiraz y a la corte romana — en 369 H/980 d.C. llevó la carta de 'Adud al-Dawla a la embajada bizantina con la mano— y que sirvió como juez durante un tiempo fuera de la capital {cite:encyclopaedia-of-islam-2 vol. 1 p. 233, 1018}. El juez Iyad enumeró cincuenta y dos obras, de las cuales quedan seis: 'La milagrosidad del Corán', una referencia clásica en su campo; 'Al-Tamhid', el libro dialéctico completo más antiguo que hemos recibido; 'Al-Insaf', 'Al-Manaqib' sobre Imamate; 'Al-Intisar' sobre la solidez del texto coránico; y 'Al-Bayan' sobre milagros que indican la veracidad de la profecía {cite:encyclopaedia-of-islam-2 vol. 1 p. 1018}. Ibn Taymiyyah dijo: «Los mejores teólogos atribuidos a al-Ash'ari no tienen ninguno como él, ni antes ni después de él.» {cite:shadharat-dhahab p. 169-170}.
 
 ## Para los visitantes jóvenes
-Al-Baqillani fue un gran teólogo del siglo IV de la escuela asharí que escribió muchos libros y murió en Bagdad en 403 H.
+Al-Baqillani fue uno de los grandes teólogos de la teología en el siglo IV AH. Escribió muchos libros sobre la escuela Ash'ari y murió en Bagdad en el año 403 H.
 
-## Notas de investigación
-- El volumen 4 del Wafayat al-A'yan recopilado (edición de Ihsan Abbas) no lleva marcas de página en el texto extraído, por lo que la cita remite a la obra sin página; la página se añadirá cuando se compruebe el volumen impreso.
+## Notas para investigadores
+- La copia de Al-Hasad de "Wafayat al-A'yan" (editada por Ihsan Abbas) carece de marcadores de página en el cuarto volumen, por lo que se demuestra que la referencia al libro no tiene página; la página se completa al revisar la imagen del libro.

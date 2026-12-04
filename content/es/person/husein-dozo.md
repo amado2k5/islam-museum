@@ -2,8 +2,8 @@
 id: person/husein-dozo
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/husein-dozo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/husein-dozo.md}
 ---
 ## Resumen
 Husein Đozo (1912–1982) fue un teólogo islámico bosnio y uno de los principales reformadores musulmanes de la Yugoslavia socialista. Formado en Sarajevo y en al-Azhar, fue encarcelado tras la Segunda Guerra Mundial por su servicio durante la guerra, y luego se convirtió en una figura central de la Comunidad Islámica en Yugoslavia: presidente de la Asociación Ulema, fundador del periódico Preporod, profesor de interpretación coránica en la Facultad de Teología Islámica de Sarajevo y autor de la ampliamente leída columna «Las fatwas de Đozo». {cite:wikipedia-husein-dozo-en}

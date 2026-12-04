@@ -2,8 +2,8 @@
 id: person/raja-chulan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/raja-chulan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/raja-chulan.md}
 ---
 ## Resumen
 Raja Chulan ibni Almarhum Sultan Abdullah Muhammad Shah II Habibullah (1 de julio de 1869 – 10 de abril de 1933) fue miembro de la familia real de Perak y administrador en la Malasia británica. Segundo hijo del sultán Abdullah Muhammad Shah II, sirvió en la administración estatal de Perak, participó en la formación de los Estados Malayos Federados en 1896 y fue instalado como Raja Di-Hilir Perak en 1920. {cite:wikipedia-raja-chulan-en} {cite:wikipedia-raja-chulan-ms} {cite:wikidata-raja-chulan}

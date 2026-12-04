@@ -2,8 +2,8 @@
 id: person/prabowo-subianto
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/prabowo-subianto.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/prabowo-subianto.md}
 ---
 ## Resumen
 Prabowo Subianto Djojohadikusumo (nacido en 1951) es un político, empresario y general retirado indonesio que se convirtió en el octavo presidente de Indonesia el 20 de octubre de 2024. Hijo del economista Sumitro Djojohadikusumo y nieto del fundador del Banco Negara Indonesia, ascendió en las Fuerzas Especiales hasta comandar las Reservas Estratégicas del Ejército, fue dado de baja del ejército en la crisis de 1998, desarrolló una carrera empresarial y del Partido Gerindra, fue ministro de Defensa de 2019 a 2024 y ganó la presidencia en su tercer intento. {cite:wikipedia-prabowo-subianto-en} {cite:wikidata-prabowo-subianto}

@@ -2,23 +2,22 @@
 id: person/al-husayn-ibn-al-dahhak-al-khali
 lang: es
 source_lang: en
-translators: ["Claude Haiku 5.5 translator subagent (claude-haiku-5-5), machine translation, not read by a human"]
-provenance: { generated_by: "translator subagent", model: claude-haiku-5-5, run: claude-vast-4-translate, source: "translated from content/en/person/al-husayn-ibn-al-dahhak-al-khali.md" }
-status: { review: published }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-husayn-ibn-al-dahhak-al-khali.md}
 ---
-## Resumen
-Al-Husayn ibn al-Dahhak ibn Yasir al-Bahili, poeta de Basora por nacimiento y crianza, de origen jurasaní, apodado al-Khali' al-Ashqar. {cite:mawsuat-a3lam-ulama-adaba p.164}
+## Visión general
+Al-Husayn ibn al-Dahhak ibn Yasir al-Bahili, poeta de Basora de nacimiento y crianza, de origen jorasani, titulado al-Khali' al-Ashqar. {cite:mawsuat-a3lam-ulama-adaba p.164}
 
 ## Su vida
-La enciclopedia estima su nacimiento hacia 773 EC, y su muerte en 251 AH (864 EC). {cite:mawsuat-a3lam-ulama-adaba p.164}
+La enciclopedia estima su nacimiento alrededor del año 773 d.C. y su muerte en el año 251 d.C. (864 d.C.). {cite:mawsuat-a3lam-ulama-adaba p.164} Ibn Khallikan y al-Zirikli señalan en cambio su muerte en el año 250 H con casi cien años y su nacimiento en el año 162 H (alrededor del 778-779 d.C.) {cite:wafayat-ayan vol. 2 p. 168}; El museo registra esas dos fechas.
 
 ## En Ibn Khallikan: el Wafayat al-A'yan
-Ibn Khallikan registra a Abu Ali al-Husayn ibn al-Dahhak ibn Yasir, el poeta de Basora conocido como al-Khali' («el libertino»), dice que era cliente de los descendientes del compañero Salman ibn Rabi'a al-Bahili y que su origen era Jorasán. Lo describe como un poeta ingenioso y natural, hábil en muchas clases de versos, que frecuentó las asambleas de los califas en un grado alcanzado solo por Ishaq ibn Ibrahim al-Mawsili, quien se le acercó o lo igualó. {cite:wafayat-ayan vol. 2 p. 162}
+Entradas de Ibn Khallikan Abu Ali al-Husayn ibn al-Dahhak ibn Yasir, el poeta de Basora conocido como al-Khali' ("el libertino"), dice que fue cliente de los descendientes del Compañero Salman ibn Rabi'a al-Bahili y que su origen era Jorasán. Lo describe como un poeta ingenioso y natural, hábil en muchos tipos de versos, que se mezclaba en las reuniones de los califas hasta un grado que solo alcanzaba Ishaq ibn Ibrahim al-Mawsili, quien se acercaba a él o le igualaba. {cite:wafayat-ayan vol. 2 p. 162}
 
-Dice que el primero de los califas con quien estuvo fue al-Amin ibn Harun al-Rashid, en 198 AH, año en que al-Amin fue asesinado; y que permaneció con los califas después de él hasta los días de al-Musta'in. En un pasaje entre corchetes relata que al-Ma'mun no lo admitió ni lo frecuentó, porque había llorado a al-Amin en verso; cuando al-Ma'mun llegó a Bagdad y ordenó redactar la lista de letrados aptos para ser sus compañeros de mesa, se mencionó el nombre de al-Husayn ibn al-Dahhak, y al-Ma'mun citó un verso de su elegía y juró que no vería su rostro, de modo que no obtuvo nada en su tiempo. {cite:wafayat-ayan vol. 2 p. 162-163}
+Dice que el primero de los califas con los que estuvo en compañía fue al-Amin ibn Harun al-Rashid, en 198 H, el año en que al-Amin fue asesinado, y que permaneció con los califas después de él hasta los días de al-Musta'in. En un pasaje entre corchetes relata que al-Ma'mun no lo admitió ni se mezcló con él porque había llorado a al-Amin en verso; cuando al-Ma'mun llegó a Bagdad y ordenó una lista de hombres de letras aptos para ser sus compañeros, al-Husayn ibn al-Dahhak fue nombrado entre ellos, y al-Ma'mun citó una línea de esa elegía y juró que no vería su rostro, así que no obtuvo nada en sus días. {cite:wafayat-ayan vol. 2 p. 162-163}
 
-Lo sitúa en la primera clase de los buenos poetas, dice que él y Abu Nuwas tuvieron intercambios amenos y lances agradables, que fue llamado al-Khali' por su gran licencia y disolución, y que Ibn al-Munajjim en al-Bari' y Abu al-Faray al-Isfahani en al-Aghani dieron cada uno muestras de sus mejores versos. {cite:wafayat-ayan vol. 2 p. 163}
+Lo sitúa en la primera clase de los excelentes poetas, dice que él y Abu Nuwas tuvieron intercambios divertidos, que fue nombrado al-Khali' por su abundante licencia y disolución, y que Ibn al-Munajjim en al-Bari' y Abu al-Faraj al-Isfahani en al-Aghani dieron cada uno muestras de sus mejores versos. {cite:wafayat-ayan vol. 2 p. 163}
 
-En otro pasaje entre corchetes relata que al-Husayn, debilitado por la edad al servicio de al-Mutawakkil, le escribió versos pidiendo ser dispensado de ese servicio; al-Suli, según Ahmad ibn Hamdun, cuenta que al-Mutawakkil ordenó que fuera su compañero de mesa y permaneciera a su lado, que no pudo por su edad, que Ibn Hamdun llevó sus versos a al-Mutawakkil e intercedió por él, y que al-Mutawakkil dijo «tienes razón» y ordenó diez mil dirhames para él. {cite:wafayat-ayan vol. 2 p. 163, 166-167}
+En otro pasaje entre paréntesis relata que, debilitado por la edad al servicio de al-Mutawakkil, al-Husayn le escribió versículos pidiendo que le eximieran de ello; al-Suli, de Ahmad ibn Hamdun, relata que al-Mutawakkil le ordenó ser su compañero de copas y mantenerse cerca de él, que no podía por su edad, que Ibn Hamdun llevó sus versículos a al-Mutawakkil y puso su excusa, y que al-Mutawakkil dijo "tienes razón" y ordenó diez mil dirhams para él. {cite:wafayat-ayan vol. 2 p. 163, 166-167}
 
-Al final de la noticia, Ibn Khallikan da su muerte en 250 AH, cuando tenía casi cien años, y cita a al-Khatib en la Historia de Bagdad según el cual se dice que nació en 162 AH. {cite:wafayat-ayan vol. 2 p. 168}
+Al final de la entrada Ibn Khallikan menciona su muerte en el año 250 H, cuando tenía casi cien años, y cita a al-Khatib en la Historia de Bagdad que dice que nació en 162 H. {cite:wafayat-ayan vol. 2 p. 168}

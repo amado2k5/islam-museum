@@ -2,8 +2,8 @@
 id: person/oki-setiana-dewi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/oki-setiana-dewi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/oki-setiana-dewi.md}
 ---
 ## Resumen
 Oki Setiana Dewi es una actriz, escritora y predicadora indonesia, nacida en Batam el 13 de enero de 1989. Se hizo conocida por el papel principal de Anna en la película Ketika Cinta Bertasbih (2009) y llegó a convertirse en una de las predicadoras más visibles de Indonesia en televisión y redes sociales; su canal de YouTube tiene más de tres millones de suscriptores, y su fundación Maskanul Huffadz gestiona sucursales por toda Indonesia. {cite:wikipedia-oki-setiana-dewi-id}

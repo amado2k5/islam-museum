@@ -2,23 +2,23 @@
 id: concept/ittihad-al-sabab
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/ittihad-al-sabab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/ittihad-al-sabab.md}
 ---
 ## Resumen
-El sabab, en términos de juristas y usulis, es un atributo aparente y regular al que el Legislador atribuye una sentencia; su presencia implica la resolución y su ausencia no implica ninguna. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1472} La unidad de la causa significa que varias causas son iguales, pertenecen a una misma clase o son una sola. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1473}
+En terminología, la causa es la descripción aparente y disciplinada a la que el Legislador ha añadido la decisión, y su existencia implica existencia, y su no existencia es inherentemente inexistente. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1472} La unión de causa equivale a causas de más de una decisión, o similares, o a una sola causa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1473}
 
-## Sabab y illa
-Los estudiosos discrepan de si sabab e illa son sinónimos, distintos o relacionados como generales y particulares. En la primera opinión, la misma definición sirve a ambas y ninguna necesita conexión con la regla; en la segunda, el sabab transmite una resolución sin influencia mientras que la illa la transmite con influencia. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1473}
+## Causa y causa
+Los estudiosos han discrepado respecto a la relación entre causa y causa según tres opiniones: que son sinónimas, o que son diferentes, o que son generalmente y específicamente absolutas. Según la primera opinión, la ocasión no es necesaria en ninguna de las dos; según la segunda, la causa es lo que conduce a la resolución sin efecto; y la causa es lo que conduce al efecto. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1473}
 
-## Superposición de efectos
-La superposición (tadakhul) es un efecto derivado de dos causas diferentes. La unidad de causas y la superposición se cruzan: el robo repetido, que requiere amputación, es un caso de varias causas similares cuyos efectos se superponen. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1473}
+## Superposición
+La interferencia produce un efecto en dos cosas diferentes, como las expiaciones superpuestas y los castigos hudud. Entre la unidad de causas y el solapamiento es general y específico; el robo repetido que requiere cortes es un ejemplo de causas similares cuyos efectos se superponen. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1473}
 
-## El texto sin restricciones y el texto restringido
-Cuando un texto sin restricciones y un texto restringido dan sentencias diferentes, el texto no restringido no se interpreta como restringido. Los Shafi'is y quienes están de acuerdo con ellos leen el texto sin restricciones a la luz del texto restringido cuando causa y resolución son la misma, para unir ambos textos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1473} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1474}
+## Lo absoluto y lo restringido en la unión de causa
+Si se mencionan lo absoluto y lo restringido y sus sentencias difieren, el absoluto no se interpreta como restringido. Por ejemplo, el dicho: 'Alimenta a los pobres, y los pobres son tammiyyah.' Al-Ghazali, citando a la mayoría de los Shafi, el término 'absoluto' es cuando la causa está unida, como en la redacción de la mano en los versículos de tayammum y ablución. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1473} Si la resolución y la razón se unen y se establecen, la interpretación de lo absoluto sobre lo restringido según los shafi'is y quienes están de acuerdo con ellos combina ambas evidencias, y si se sabe que la restricción se retrasa, anula parcialmente el absoluto. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1474}
 
-## Una causa, dos fallos
-La postura preferida permite que una causa genere dos fallos, ya sea confirmados o denegados, siempre que los fallos no se contradigan entre sí. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1474}
+## La ocurrencia de dos sentencias por la misma razón
+Al-Mukhtar sostiene que es permisible que dos sentencias se apliquen por la misma razón como prueba, como el robo que requiere cortar y pagar una multa para quienes combinan ambas, o en negación, como el asesinato que impide la herencia y el legado. Se dice que esto es inadmisible porque la ocasión cumple su propósito mediante una sola sentencia, y se respondió para prohibirla. Un tercer grupo afirmó que es permisible salvo que las dos sentencias se contradigan, como la validez de la venta y la invalidez del arrendamiento. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1474}
 
-## Donde se discute
-Los juristas lo tratan bajo pureza, ayuno, ihram, confesión, hudud, juramentos y ofensas contra las personas; los usulis lo tratan bajo los textos sin restricciones y restringidos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1474}
+## Buscar ubicaciones
+Los juristas mencionan la unidad de la causa en pureza como la ablución y el ghusl; en ayuno cuando se expia; en el Ihram cuando está prohibido; en la confesión cuando se repite; en casos de hudud como calumnias repetidas, adulterio, consumo de alcohol y robo; en juramentos cuando se expia; y en crímenes contra el alma y menos. Entre los estudiosos de principios, se menciona en el capítulo sobre lo absoluto y lo restringido. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.1474}

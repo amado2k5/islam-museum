@@ -2,10 +2,13 @@
 id: person/utban-ibn-malik
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/utban-ibn-malik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/utban-ibn-malik.md}
 ---
-## Visión general
-Utban ibn Malik, un ansarí de los Banu Salim ibn Awf de Khazraj, de los [[group/banu-salim-ibn-awf|Banu Salim ibn Awf]]. Construyó la fortaleza de "al-Muzdalif", y posteriormente la fortaleza pasó a Malik ibn al-Mujalan al-Salami {cite:samhudi-wafa-al-wafa p.211}.
+## Resumen
+Utban ibn Malik al-Ansari de Banu Salim ibn Awf de la Khazraj, de [[group/banu-salim-ibn-awf|Bani Salem bin Awf]]. Construyó Atam 'Al-Muzdalif', luego Al-Atam se convirtió en Malik ibn Al-Majlan Al-Sulami {cite:samhudi-wafa-al-wafa p.211}.
 
-Malik dijo al respecto: "Construí al-Muzdalif para las guerras" {cite:samhudi-wafa-al-wafa p.211}.
+Malik dijo al respecto: "Fui creado para las guerras de Muzdalif." {cite:samhudi-wafa-al-wafa p.211}.
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta menciona que fue un Ansari Khazraji Salmi, hermano entre el Profeta y Umar ibn al-Khattab, presenció Badr, Uhud y la Fosa, y perdió la vista durante la época del Profeta {cite:islamenc 108/10280}.

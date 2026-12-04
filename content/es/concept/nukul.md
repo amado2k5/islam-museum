@@ -2,15 +2,15 @@
 id: concept/nukul
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/nukul.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/nukul.md}
 ---
 ## Resumen
 Nukul (rechazo) es, en el léxico, contenerse de algo por cobardía; en el término, negarse a prestar un juramento que ha sido requerido. Los juristas difieren en su naturaleza (una rendición, una admisión o como la presentación de pruebas) y en si un caso puede decidirse por ella. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16188}
 
 ## Definición y términos relacionados
 Nukul es el sustantivo verbal de nakala, que significa encogerse o contenerse; es negarse a jurar. Ibn 'Arafa lo definió como la negativa de quien debe jurarle juramento. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16188}
-**Juramento (yamin).** El fortalecimiento de una parte de una afirmación nombrando a Dios, o haciendo que una consecuencia dependa de una condición. El juramento pone fin a la disputa de inmediato; la negativa no. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16188}
+**Juramento (yamin).** El fortalecimiento de una parte de una afirmación al nombrar a Dios, o hacer que una consecuencia dependa de una condición. El juramento pone fin a la disputa de inmediato; la negativa no. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16188}
 **Admisión (iqrar).** Informar de un derecho que se debe a otro por quien informa. La denegación es, para algunos juristas, un sustituto de la admisión. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16188}
 
 ## Su naturaleza

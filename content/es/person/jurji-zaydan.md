@@ -2,8 +2,8 @@
 id: person/jurji-zaydan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/jurji-zaydan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/jurji-zaydan.md}
 ---
 # Jurji Zaydan
 
@@ -11,7 +11,7 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word fo
 Jurji Zaydan (14 de diciembre de 1861 – 21 de julio de 1914) fue un prolífico novelista, periodista, editor y profesor libanés, conocido principalmente por crear la revista Al-Hilal, en la que serializó sus veintitrés novelas históricas. Su objetivo principal durante la Nahda era hacer que la población árabe común conociera su propia historia a través del medio entretenido de la novela, y fue uno de los primeros pensadores en ayudar a formular la teoría del nacionalismo árabe. {cite:wikipedia-jurji-zaydan-en} {cite:wikipedia-jurji-zaydan-ar}
 
 ## Primeros años
-Nació en Beirut en una familia cristiana ortodoxa oriental de recursos limitados que probablemente se originó en la región de Haurán; el artículo árabe añade que la familia provenía del pueblo de Ain Aanoub en el Monte Líbano, y que su padre Habib era propietario de un restaurante. {cite:wikipedia-jurji-zaydan-en} {cite:wikipedia-jurji-zaydan-ar} Abandonó la escuela temprano para ayudar en el negocio, se educó en clases nocturnas y en 1881 fue admitido como estudiante de medicina en el Colegio Protestante Sirio. Tras la crisis de 1882 en el colegio, cuando el profesor Lewis fue destituido por elogiar a Darwin, estuvo entre los estudiantes que abandonaron Siria rumbo a El Cairo. {cite:wikipedia-jurji-zaydan-en}
+Nació en Beirut en una familia cristiana ortodoxa oriental de recursos limitados que probablemente se originó en la región de Haurán; el artículo árabe añade que la familia procedía del pueblo de Ain Aanoub en el Monte Líbano, y que su padre Habib era propietario de un restaurante. {cite:wikipedia-jurji-zaydan-en} {cite:wikipedia-jurji-zaydan-ar} Abandonó la escuela temprano para ayudar en el negocio, se formó por sí mismo en clases nocturnas y en 1881 fue admitido en el Colegio Protestante Sirio como estudiante de medicina. Tras la crisis de 1882 en el colegio, cuando el profesor Lewis fue despedido por elogiar a Darwin, estuvo entre los estudiantes que abandonaron Siria rumbo a El Cairo. {cite:wikipedia-jurji-zaydan-en}
 
 ## Carrera en El Cairo
 Tras un breve periodo como asistente en al-Muqtataf, produjo obras académicas sobre historia: Ta'rikh al-Masuniya al-'Amm (1889), sobre los masones —de cuya logia "Le Liban" era miembro— y en 1890 al-Ta'rikh al-'Amm, una de las primeras historias no islámicas escritas en árabe. Enseñó árabe, abrió la editorial Dar al-Hilal y en 1891 publicó su primera novela histórica, al-Mamluk al-Shariid (El mameluco fugitivo). {cite:wikipedia-jurji-zaydan-en} {cite:wikipedia-jurji-zaydan-ar}

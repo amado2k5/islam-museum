@@ -2,8 +2,8 @@
 id: person/joko-widodo
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/joko-widodo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/joko-widodo.md}
 ---
 ## Resumen
 Joko Widodo (nacido en 1961), conocido monónimomente como Jokowi, es un político indonesio que fue el séptimo presidente de Indonesia desde 2014 hasta 2024. Empresario de muebles de Surakarta que llegó a ser alcalde de la ciudad y luego gobernador de Yakarta, fue el primer presidente indonesio en venir de fuera de la élite política y militar, y su estilo informal y de paseo — la visita de blusukan — transformó la campaña política indonesia. {cite:wikipedia-joko-widodo-en} {cite:wikidata-joko-widodo}

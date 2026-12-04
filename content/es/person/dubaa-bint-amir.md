@@ -2,12 +2,12 @@
 id: person/dubaa-bint-amir
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/dubaa-bint-amir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/dubaa-bint-amir.md}
 ---
 
 ## Visión general
-[[person/dubaa-bint-amir|Dubaa bint Amir al-Qushayriyya]] de los Banu Qushayr. Se hizo musulmana tras casarse con Hisham ibn al-Mughira y darle a luz a su hijo Salama, y estuvo entre las mujeres que abrazaron el islam junto al Profeta en La Meca. {cite:nisa-hawl-alrasul p.300}.
+[[person/dubaa-bint-amir|Dubaa bint Amir al-Qushayriyya]] de los Banu Qushayr. Se hizo musulmana tras casarse con Hisham ibn al-Mughira y darle a luz a su hijo Salama, y estuvo entre las mujeres que abrazaron el Islam junto al Profeta en La Meca. {cite:nisa-hawl-alrasul p.300}.
 
 ## Su primer matrimonio
 Abd Allah ibn Jud'an le puso condiciones estrictas si deseaba casarse con Hisham ibn al-Mughira. Pidió tiempo para pensar, luego aceptó, y su primer matrimonio terminó en divorcio. {cite:nisa-hawl-alrasul p.298}

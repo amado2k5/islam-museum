@@ -2,16 +2,18 @@
 id: person/masmala-ibn-hubayra
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/masmala-ibn-hubayra.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/masmala-ibn-hubayra.md}
 ---
+## Resumen
+Musqalah ibn Hubayrah ibn Shibl de Banu Thalabah ibn Shayban ibn Tha'labah ibn Thalabah ibn Thalabah ibn Thalabah ibn Akbah. {cite:futuh-buldan-maarif-1407}
 
-## Visión general
-Masmala ibn Hubayra ibn Shibl, de los Banu Tha'laba ibn Shayban ibn Tha'laba ibn Akaba. {cite:futuh-buldan-maarif-1407}
+## Provincia de Tabaristán
+Muawiya de Tabaristán lo nombró y reunió a diez mil personas bajo su mando. El enemigo lo atrajo hasta que avanzó, tomó el estrecho y destrozó las rocas. Él y su ejército perecieron. {cite:futuh-buldan-maarif-1407} Y en eso [[event/masmala-tabaristan-disaster|Un desastre pulido en Tabaristán]].
 
-## Gobernar Tabaristán
-Mu'awiya lo nombró jefe de Tabaristán y le asignó diez mil hombres. El enemigo lo atrajo hasta que se adentró en el territorio, luego le arrebataron los pasos y derribaron rocas. Él y su ejército perecieron. {cite:futuh-buldan-maarif-1407} En esto, véase [[event/masmala-tabaristan-disaster|el desastre de Masmala en Tabaristán]].
+Su informe se convirtió, por ejemplo: «Hasta que regrese a Misqalah desde Tabaristán». {cite:futuh-buldan-maarif-1407}
 
-Su relato se convirtió en un proverbio: "hasta que Masmala regrese de Tabaristán". {cite:futuh-buldan-maarif-1407}
+Se necesita una fuente adicional: número de página, fecha del incidente.
 
-El número de página y la fecha del evento necesitan una fuente adicional.
+## Ahwaz (del libro de Al-Sallabi)
+El libro menciona que Musaqalah ibn Hubayrah al-Shaybani era uno de los comandantes de Alí en Ahvaz, así que compró prisioneros a algunos soldados de Alí y los liberó sin pagar el precio completo, para luego huir a Muawiyah {cite:sallabi-ali-vol1 p. 350}. El libro presenta esto como parte de lo que Alí sufrió por disputas entre algunos gobernadores, como en Hamadán y Ahvaz {cite:sallabi-ali-vol1 p. 350}{cite:sallabi-ali-vol1 p. 351}.

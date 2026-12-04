@@ -2,15 +2,18 @@
 id: concept/asma-al-shakur
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/asma-al-shakur.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/asma-al-shakur.md}
 ---
 
-## Visión general
-ash-Shakur — El Agradecido. Es el nombre número 35 en la enumeración de los nombres más hermosos de Dios en el hadiz de Abu Hurayra en al-Tirmidhi {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyya dedicó un capítulo de Jala' al-Afham a explicar estos nombres {cite:jala-afham-ibn-qayyim}.
+## Resumen
+Al-Shakur: aquel que poco recompensa con mucho. Es el nombre número 35 en la lista de los Nombres Más Bellos de Alá, mencionado en el hadiz de Abu Huraira por Al-Tirmidhi. {cite:jami-al-tirmidhi}; Ibn Qayyim al-Jawziyyah dedicó un capítulo para explicar estos nombres en la clarificación de los entendimientos {cite:jala-afham-ibn-qayyim}.
 
 ## En el Corán
-El nombre aparece en el Corán, entre ellos: [[passage/quran-34-13|34:13]].
+El nombre aparece en versos, entre ellos: [[passage/quran-34-13|34:13]].
 
-## En la Sunna
-Abu Hurayra informa: 'Dios tiene noventa y nueve nombres, cien menos uno; quien los enumere entrará en el Paraíso' {cite:sahih-muslim}.
+## Por año
+Se menciona en el hadiz de Abu Huraira: "En efecto, Alá tiene noventa y nueve nombres, cien excepto uno; quien los enumere entrará en el Paraíso." {cite:sahih-muslim}.
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta define el nombre "Al-Shakur" como aquel que agradece una pequeña obra, recompensándole con abundante recompensa multiplicada y perdonando muchos errores. Cita a Al-Khattabi, Ibn Taymiyyah e Ibn Al-Qayyim, afirmando que está entre los nombres establecidos de Alá Todopoderoso, aunque la mayoría de quienes escribieron sobre los Nombres Hermosos lo mencionaron {cite:islamenc 104/1595}.

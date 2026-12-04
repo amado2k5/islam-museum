@@ -2,8 +2,8 @@
 id: person/al-maziri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/al-maziri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-maziri.md}
 ---
 ## Resumen
 El filósofo y erudito de hadices Malikli Abu Abdullah Muhammad ibn Ali ibn Umar ibn Muhammad al-Tamimi al-Mazari es una de las figuras importantes mencionadas; él explicó el Sahih Muslim. Escribió el libro 'Idah al-Mahsul fi Burhan al-Usul' y escribió varios libros sobre literatura. Era una persona culta y talentosa; su linaje procede de la ciudad de Mazer, en la isla de Sicilia. {cite:wafayat-ayan}

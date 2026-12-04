@@ -2,20 +2,25 @@
 id: concept/naqd-annulment
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/naqd-annulment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/naqd-annulment.md}
 ---
 ## Resumen
-Naqd, en el léxico, es deshacer lo que estaba atado; en el sentido de Usul es un defecto en una causa cuando la resolución no la sigue. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15978}
+En el lenguaje, la revocación es la invalidación de lo concluido, y en los principios es una disparidad en la causa por no describirla. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15978}
 
-## Romper treguas y salvaconductos
-Una tregua puede ser rotada por el gobernante cuando su continuación se someta a su voluntad, o por traición de la otra parte, o por incumplimiento de sus términos. Según la mayoría de los juristas, un salvoconducto solo puede romperse por temor a la traición; los hanafis permiten que el gobernante lo rompa cuando él lo desee. Un contrato de dhimma se rompe uniéndose al enemigo o espiando. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15980} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15981}
+## Rompiendo la Pureza y los Pactos
+Los anulantes de la ablución, la ablución seca y el limpiar los calcetines se mencionan en sus introducciones, incluyendo la descarga de parte del 'sabilin' (los dos caminos), la pérdida de la mente, el sueño, el contacto físico y el contacto de las partes íntimas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15979} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15980}
+El imán anula la tregua si condiciona su continuación por su voluntad, o si es traición por parte de los incrédulos, o si rompe un contrato con ellos. Romper la confianza solo es para la mayoría si existe temor a traición, y el imán está autorizado por los hanafis siempre que lo desee. Anulación del contrato de pacto al unirse al campo de batalla o al inspeccionar los defectos de los musulmanes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15980} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15981}
 
-## Anulación de una sentencia
-Una sentencia solo se anula si contradice un texto del Corán, una conocida sunna o un consenso; los Malikis añaden una sentencia cuya base es aislada o contraria a los principios, y los Shafi'is añaden una analogía clara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15982} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15983}
-Se mantiene una sentencia que se aplica sobre una cuestión controvertida del ijtihad; los Maliki sostienen que una resolución resuelve la disputa para ese caso. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15984} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15985} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15986}
-Un juez que encuentra su propio error anula su fallo; un juez que falle en contra de su propia escuela puede tener que se anule; un juez que no conocía un desacuerdo es tratado de forma diferente por los Hanbali y los Hanafi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15988} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15991}
-Un juez inadecuado o tiránico: sus fallos son anulados íntegramente por los Shafi'is y los Hanbalis, y total o parcialmente por otros; Asbagh conservaría lo justo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15991} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15993}
-Testigos falsos, testimonios retirados y testigos vinculados a las partes: el testimonio que luego se demuestra falso se trata de forma diferente; una retractación tras la ejecución no anula una sentencia sobre el dinero; la parentesco de un testigo no es aceptada por la mayoría de los juristas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15994} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15996} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15997}
-Quién puede anular: el propio juez o su sucesor; el gobernante puede reunir a juristas para revisar la resolución de un juez; el demandante debe exigir la anulación de un derecho de una persona, y el juez debe exponer la causa y consignarla. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15998} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16000}
+## Anulación del Ijtihad
+Si un juez o jurista emite una sentencia que justifica el ijtihad, esta no es revocada por la mayoría, salvo que contradiga un texto o consenso, y los Shafi'is añaden que contradice una analogía clara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15981}
+
+## Anulación judicial: Qué falla y qué no
+Lo que es inválido: contradecir el texto del Corán, la conocida Sunnah, o consenso, y el aumento de Maliki es lo que se desvía de su comprensión, contradice las reglas o la analogía clara. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15982} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15983}
+Lo que no puede ser revocado: Lo que se acuerda explícitamente o lo que está sujeto al ijtihad. En el caso disputado, la escuela hanafí distingue entre el jurista y la resolución del jurista. La escuela Maliki sostiene que la sentencia elimina la disputa en el caso. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15984} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15985} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15986} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15987}
+Error, olvido y desviación de la escuela: El propio juez la revoca si se demuestra su error, y el seguidor revoca su fallo si contradice su escuela, y su fallo no se revoca debido a la falta de conocimiento del desacuerdo según los Hanbalíes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15988} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15989} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15990} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15991}
+Un juez injusto o injusto: según los Shafi'is y los Hanbalíes, anula todas sus sentencias o en lo que otros se equivocaron, y la sentencia de los injustos es revocada por los Malikis y los Hanbalíes, y permite la firma de lo que se enmienda. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15991} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15992} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15993}
+Testigos: Según los hanafis, una sentencia basada en testigos falsos no se anula a menos que el juez conozca su falsedad. Los Malikis mencionan la posibilidad, y los hanbali consideran anular la sentencia si se demuestra falsedad. Al retractarse del testimonio tras recoger la propiedad, no hay anulación. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15994} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15995} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15996}
+El testimonio original de la rama y del enemigo contra su enemigo: no es aceptado por la mayoría, y los Hanbalis se basan en la opinión del juez. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15996} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15997}
+Quién tiene autoridad para casar: el propio juez o su sucesor. Los juristas pueden convocarse por orden del imán para examinar la resolución del juez, y la persona con derecho a los derechos del pueblo solicita la casación, obligando al juez a especificar el motivo de la casación y a registrarla. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15998} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15999} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16000} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16001}
 

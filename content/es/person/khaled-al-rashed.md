@@ -2,8 +2,8 @@
 id: person/khaled-al-rashed
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/khaled-al-rashed.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/khaled-al-rashed.md}
 ---
 ## Resumen
 Khalid bin Muhammad bin Hamad al-Rashed es un predicador saudí que fue imán y jatí de la mezquita Fahd bin Muflih al-Subaie en al-Khobar y supervisor general del sitio web Qawafil al-A'ideen wa'l-A'idat. {cite:wikipedia-khaled-al-rashed-ar} {cite:wikipedia-khaled-al-rashed-en}

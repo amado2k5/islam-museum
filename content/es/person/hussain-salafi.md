@@ -2,8 +2,8 @@
 id: person/hussain-salafi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hussain-salafi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hussain-salafi.md}
 ---
 ## Visión general
 Hussain Salafista es un predicador que imparte sus sermones y conferencias en idioma malayalam a través de su canal oficial de YouTube, cuya descripción presenta su contenido como "contenido islámico auténtico en lengua malayalam" por "Sheikh Hussain Salafi, un renombrado erudito y educador islámico". {cite:youtube-hussain-salafi}

@@ -2,11 +2,11 @@
 id: person/barjawan
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/barjawan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/barjawan.md}
 ---
 ## Resumen
-El ustadh Abu'l-Futuh Barjawan, de quien toma su nombre el barrio Barjawan de El Cairo, fue uno de los funcionarios y administradores estatales de al-'Aziz de Egipto, eficaz y obediente. Tomó las riendas de los asuntos del reino en Ramadán del año 387 y fue nombrado por al-Hakim para gobernar Egipto, el Hiyaz, Siria, el Magreb y las provincias orientales. Era de tez oscura. {cite:wafayat-ayan}
+El ustadh Abu'l-Futuh Barjawan, de quien toma su nombre el distrito Barjawan de El Cairo, fue uno de los funcionarios y administradores estatales de al-'Aziz de Egipto, eficiente y obediente. Se hizo cargo de los asuntos del reino durante el Ramadán en el año 387 y fue designado por al-Hakim para gobernar Egipto, Hejaz, Siria, el Magreb y las provincias orientales. Tenía una tez oscura. {cite:wafayat-ayan}
 
-## Su patrimonio
-Cuando fue asesinado, dejó mil pantalones dubayqi forrados de seda e innumerables prendas de vestir, muebles, instrumentos y libros. {cite:wafayat-ayan}
+## Su herencia
+Cuando fue asesinado, dejó tras de sí mil pantalones dubayqi forrados de seda e innumerables prendas, muebles, instrumentos y libros. {cite:wafayat-ayan}

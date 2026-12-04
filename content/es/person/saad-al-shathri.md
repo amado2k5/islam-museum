@@ -2,8 +2,8 @@
 id: person/saad-al-shathri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/saad-al-shathri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/saad-al-shathri.md}
 ---
 ## Resumen
 Saad ibn Nasir ibn Abd al-Aziz Abu Habib al-Shathri es un erudito saudí de usul al-fiqh, nacido en Riad en 1387 H, hijo del consejero real Nasir al-Shathri. {cite:wikipedia-saad-al-shathri-ar} {cite:saudipedia-saad-al-shathri}
@@ -37,4 +37,4 @@ Fue relevado del Consejo de Eruditos Seniores en 1431 H, años después de su pr
 
 ## Referencias
 - los artículos de Wikipedia en árabe e inglés sobre él (revisiones consultadas el 25 de octubre de 2026); la entrada de Saudipedia; y su canal oficial de YouTube (@DrSuadTV).
-- Las fuentes están definidas en `data/source/`.
+- Las fuentes se definen en `data/source/`.

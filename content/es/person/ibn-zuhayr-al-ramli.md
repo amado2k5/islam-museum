@@ -2,8 +2,8 @@
 id: person/ibn-zuhayr-al-ramli
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibn-zuhayr-al-ramli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibn-zuhayr-al-ramli.md}
 ---
 
 ## Resumen
@@ -12,6 +12,6 @@ Shams al-Din Ahmad ibn Ahmad ibn Muhammad ibn Abd Allah ibn Zuhayr ibn Khalil al
 
 ## Publicaciones
 
-Actuó como juez adjunto en Damasco, y su conducta allí fue buena. Fue nombrado jefe de la recitación coránica en la mezquita omeya, en la casa de hadiz Ashrafiyya, en la tumba de Ashrafiyya y en la tumba de um al-Salih después de al-Biqai. La dirección de la recitación coránica en Damasco pasó a su favor {cite:shadharat-dhahab p. 520}.
+Actuó como juez adjunto en Damasco, y su conducta allí fue buena. Fue nombrado jefe de la recitación coránica en la mezquita omeya, en la casa de hadiz Ashrafiyya, en la tumba de Ashrafiyya y en la tumba de um al-Salih tras al-Biqai. El liderazgo de la recitación coránica en Damasco pasó a su manos {cite:shadharat-dhahab p. 520}.
 
 Murió el sábado día décimo de Dhu al-Hijja en el año 923 y fue enterrado en el cementerio de Bab al-Saghir {cite:shadharat-dhahab p. 520}.

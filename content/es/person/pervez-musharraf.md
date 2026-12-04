@@ -2,8 +2,8 @@
 id: person/pervez-musharraf
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/pervez-musharraf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/pervez-musharraf.md}
 ---
 ## Visión general
 Pervez Musharraf (11 de agosto de 1943 – 5 de febrero de 2023) fue un general y político paquistaní que gobernó Pakistán desde el golpe de octubre de 1999 hasta su dimisión en agosto de 2008, primero como jefe ejecutivo y luego como presidente. Bajo su liderazgo, el rostro de Pakistán apareció diariamente en las pantallas mundiales: un gobernante militar fluido en inglés que alió su país con Washington tras los atentados del 11 de septiembre, lo abrió a decenas de canales de televisión privados y vio su reinado terminar en medio de un movimiento de abogados que sacudió al país y un juicio por traición que le siguió hasta su muerte. {cite:wikipedia-pervez-musharraf-en} {cite:wikipedia-pervez-musharraf-ar}

@@ -2,14 +2,14 @@
 id: person/qays-ibn-abi-hazim
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/qays-ibn-abi-hazim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/qays-ibn-abi-hazim.md}
 ---
-## En resumen
-Qays ibn Abi Hazim, el imán Abu Abdallah al-Ahmasi al-Bajali de Kufa, maestro de hadices de Kufa, partió en busca del Profeta, quien falleció mientras Qays aún se encontraba en el camino. Allí escuchó a Abu Bakr, Umar, Uthman, Ali, Abu Ubayda, Ibn Mas'ud y a muchos de los ancianos, y luchó en Yamama. {cite:tazkirat-al-huffaz j.1 p.61}
+## Resumen
+Qays ibn Abi Hazim, imán Abu Abdullah al-Ahmsi al-Bajali de Kufa, hablante de hadiz de Kufa; partió para alcanzar al Profeta, que murió mientras Qays aún estaba en camino. Abu Bakr, Umar, Uthman, Ali, Abu Ubaidah, Ibn Mas'ud y muchos jeques escucharon esto y lucharon en Yamama. {cite:tazkirat-al-huffaz j.1 p.61}
 
-## Transmisión
-Bayan b. Bishr, al-A'mash, Isma'il b. Abi Khalid y otros narraron de él; Yahya b. Ma'in y otros lo consideraron fiable, y aunque Ibn al-Madini le dijo a Yahya b. Sa'id que el relato de Kalab al-Hawa'ib era objetable, al-Dhahabi dictaminó que su hadiz se utiliza como prueba en todas las colecciones del Islam. {cite:tazkirat-al-huffaz j.1 p.61-62}
+## Transporte
+Bayan ibn Bishr, Al-'Amish, Isma'il ibn Abi Khalid y otros narraron de él; Yahya ibn Ma'in y otros lo declararon fiable. Aunque Ibn al-Madini dijo a Yahya ibn Sa'id que la narración de 'Kalb al-Huwayf' fue rechazada, al-Dhahabi dictaminó que su hadiz se utiliza como evidencia en todos los grupos islámicos. {cite:tazkirat-al-huffaz j.1 p.61-62}
 
 ## Su muerte
-Murió en el año 97 H, según otros informes. {cite:tazkirat-al-huffaz j.1 p.62}
+Murió en 97 H, junto con otros informes también. {cite:tazkirat-al-huffaz j.1 p.62}

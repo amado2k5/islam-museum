@@ -2,8 +2,8 @@
 id: person/mustafa-akyol
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mustafa-akyol.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mustafa-akyol.md}
 ---
 ## Resumen
 Mustafa Akyol (nacido el 20 de febrero de 1972) es un escritor, intelectual y periodista turco, conocido por su defensa de la reforma sobre la blasfemia, la apostasía y las relaciones de género en el mundo musulmán, y descrito como un destacado modernista y reformista musulmán. {cite:wikipedia-mustafa-akyol-en} {cite:wikidata-mustafa-akyol}

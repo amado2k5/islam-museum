@@ -2,8 +2,8 @@
 id: person/munawwar-qari-abdurashidkhanov
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/munawwar-qari-abdurashidkhanov.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/munawwar-qari-abdurashidkhanov.md}
 ---
 
 # Munawwar Qari Abdurashidkhanov
@@ -12,7 +12,7 @@ Munawwar Qari Abdurashidkhanov (1878–1931) fue un maestro, escritor y líder j
 
 ## Vida y educación
 
-Nació en Taskent en 1878, siendo el hijo más joven de una familia de eruditos islámicos; solo la caja informativa del artículo uzbeko indica un día, 4 de noviembre de 1878, publicado en ninguna otra edición {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-uz}. Estudió en la madrasa Yunuskhan en Taskent y en la madrasa Mir-i-Arab en Bujará (1885–1890), memorizó el Corán con tajwid bajo la tutela de Osman Domla y trabajó como imán y profesor {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-ru}.
+Nació en Taskent en 1878, siendo el hijo más joven de una familia de eruditos islámicos; la caja informativa del artículo uzbeko por sí sola indica un día, 4 de noviembre de 1878, publicado en ninguna otra edición {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-uz}. Estudió en la madrasa Yunuskhan en Taskent y en la madrasa Mir-i-Arab en Bujará (1885–1890), memorizó el Corán con tajwid bajo la tutela de Osman Domla y trabajó como imán y maestro {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-ru}.
 
 ## Las escuelas del nuevo método
 
@@ -20,11 +20,11 @@ En 1901, siguiendo el ejemplo de Ismail Gasprinsky, convirtió su casa en la pri
 
 ## Prensa y política
 
-Editó los periódicos Khurshid (1906) y Shuhrat (1907–1908) y trabajó en Tujjor, Sadoyi Turkiston y Najot; en febrero de 1917 presidió el congreso musulmán de Turkestán que fundó Shuroi Islomiya, que dirigió en Taskent {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-ru}. Bajo el dominio soviético trabajó en el centro académico del comisariado de educación y, desde 1924, en el museo de Samarcanda {cite:wikipedia-munawwar-qari-en}.
+Editó los periódicos Khurshid (1906) y Shuhrat (1907–1908) y trabajó en Tujjor, Sadoyi Turkiston y Najot; en febrero de 1917 presidió el congreso musulmán de Turkestán que fundó Shuroi Islomiya, que él mismo dirigió en Taskent {cite:wikipedia-munawwar-qari-en} {cite:wikipedia-munawwar-qari-ru}. Bajo el dominio soviético trabajó en el centro académico del comisariado de educación y, desde 1924, en el museo de Samarcanda {cite:wikipedia-munawwar-qari-en}.
 
 ## Represión y muerte
 
-Arrestado en 1925 como presunto líder de una organización panturquista, fue deportado durante tres años, amnistiado en 1927, detenido de nuevo en noviembre de 1929 y fusilado en Moscú — el artículo ruso y Wikidata indican el 23 de mayo de 1931, el artículo uzbeko el 23 de abril de 1931, un conflicto directo recogido en el registro {cite:wikipedia-munawwar-qari-ru} {cite:wikipedia-munawwar-qari-uz} {cite:wikidata-munawwar-qari}. Fue enterrado en el cementerio de Vagankovo y rehabilitado en 1965 {cite:wikipedia-munawwar-qari-ru}.
+Detenido en 1925 como presunto líder de una organización panturquista, fue deportado durante tres años, amnistiado en 1927, detenido de nuevo en noviembre de 1929 y fusilado en Moscú — el artículo ruso y Wikidata indican el 23 de mayo de 1931, el artículo uzbeko el 23 de abril de 1931, un conflicto directo recogido en el registro {cite:wikipedia-munawwar-qari-ru} {cite:wikipedia-munawwar-qari-uz} {cite:wikidata-munawwar-qari}. Fue enterrado en el cementerio de Vagankovo y rehabilitado en 1965 {cite:wikipedia-munawwar-qari-ru}.
 
 ## Fe
 

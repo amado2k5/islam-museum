@@ -2,11 +2,11 @@
 id: person/umm-ibrahim-al-abida
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/umm-ibrahim-al-abida.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/umm-ibrahim-al-abida.md}
 ---
 ## Resumen
-Um Ibrahim al-Abida figura entre las ascetas femeninas de [[place/basra|Basora]] en [[work/sifat-al-safwa|Sifat al-Safwa]] (nº 600). {cite:sifat-al-safwa-tartusi-2012 p.714}
+Um Ibrahim al-Abida figura entre las mujeres ascetas de [[place/basra|Basora]] en [[work/sifat-al-safwa|Sifat al-Safwa]] (nº 600). {cite:sifat-al-safwa-tartusi-2012 p.714}
 
 ## Las aflicciones de este mundo
 De Abd al-Mu'min ibn Abd Allah al-Qaysi: un animal a caballo la golpeó y le rompió la pierna, y cuando la gente vino a consolarla dijo: «Si no fuera por las aflicciones de este mundo, llegaríamos al siguiente en bancarrota.» {cite:sifat-al-safwa-tartusi-2012 p.714}

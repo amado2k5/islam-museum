@@ -2,11 +2,17 @@
 id: person/al-khuyi-ahmad
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-khuyi-ahmad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-khuyi-ahmad.md}
 ---
 ## Visión general
-El cadí principal Shams al-Din al-Khuyi, de la escuela shafi'í, originario de Khuy, una ciudad de Azerbaiyán, ingresó en Jorasán, estudió usul con al-Qutb al-Misri, fue discípulo del imán Fakhr al-Din al-Razi, estudió fiqh con al-Rafi'i y la ciencia dialéctica con 'Ala' al-Din al-Tusi, y ocupó el cargo de juez principal de Siria. {cite:shadharat-dhahab p. 183}
+El juez principal (qadi al-qudat) Shams al-Din Ahmad ibn Khalil ibn Sa'ada ibn Ja'far ibn Isa al-Muhallabi al-Shafi'i al-Khuyi, Abu al-Abbas. Su nisba es para Khoy, una ciudad de Azerbaiyán, en la provincia de Tabriz. Ibn al-Imad lo enumera entre las muertes del año 637 H. {cite:shadharat-dhahab vol. 7 p. 320}
 
-## Sus obras y alabanzas
-Entre sus libros se incluyen uno sobre usul, uno sobre símbolos filosóficos, uno sobre gramática y uno sobre prosodia; al-Dhahabi lo describió como "un jurista, imán, orador, experto en kalam, maestro en medicina y sabiduría, devoto, que rezaba y ayunaba mucho". {cite:shadharat-dhahab p. 183}
+## Sus estudios
+Nació en Shawwal 583 H, ingresó en Jorasán y allí estudió los principios de jurisprudencia junto a al-Qutb al-Misri, compañero del imán Fakhr al-Din al-Razi. {cite:shadharat-dhahab vol. 7 p. 320} Ibn al-Imad añade, citando el Tabaqat al-Kubra de Ibn al-Subki, que estudió jurisprudencia bajo al-Rafi'i y la ciencia de la dialéctica bajo Ala al-Din al-Tawusi, escuchó hadiz de varios maestros y ocupó el cargo de juez principal en Siria. {cite:shadharat-dhahab vol. 7 p. 321}
+
+## Sus obras
+Escribió un libro sobre los principios de la jurisprudencia, un libro con símbolos de sabiduría, un libro sobre gramática y un libro sobre prosodia. Abu Shama compuso versos sobre él que unen su nombre con el de al-Khalil ibn Ahmad, quien derivó la prosodia. {cite:shadharat-dhahab vol. 7 p. 321}
+
+## Descripción y fallecimiento
+Al-Dhahabi dijo que era jurista, imán y debatiente, experto en teología (kalam), maestro de medicina y sabiduría, devoto y muy dedicado a la oración y el ayuno. Ibn al-Imad añade que murió en Sha'ban y fue enterrado a los pies de Qasiyun. {cite:shadharat-dhahab vol. 7 p. 321}

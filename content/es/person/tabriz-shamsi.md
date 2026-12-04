@@ -2,8 +2,8 @@
 id: person/tabriz-shamsi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/tabriz-shamsi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/tabriz-shamsi.md}
 ---
 ## Resumen
 Tabraiz Shamsi es un jugador profesional sudafricano nacido el 18 de febrero de 1990 en Johannesburgo. Debutó internacionalmente en junio de 2016 en el Caribe y es ampliamente considerado como uno de los mejores lanzadores del cricket T20, siendo el máximo tomador de wickets en los partidos internacionales de T20 para Sudáfrica. Bateador diestro conocido por su lanzamiento de spin poco ortodoxo con el brazo izquierdo, también es conocido por sus apasionadas celebraciones al tomar wickets, y juega cricket franquicia para los Karachi Kings en la Pakistan Super League, los Joburg Super Kings en la SA20 y los Adelaide Strikers en la Big Bash League australiana. {cite:wikipedia-tabraiz-shamsi-en} {cite:wikipedia-tabraiz-shamsi-ur} {cite:wikidata-tabraiz-shamsi}

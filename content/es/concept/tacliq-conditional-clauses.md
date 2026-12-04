@@ -2,15 +2,15 @@
 id: concept/tacliq-conditional-clauses
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/tacliq-conditional-clauses.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/tacliq-conditional-clauses.md}
 ---
 
 ## Definición
 Ta'liq es, en lenguaje, atribuir una cosa a otra. En derecho vincula la ocurrencia de una cláusula con la aparición de otra, y se denomina juramento por metáfora, ya que contiene una condición, su consecuencia y un sentido de causa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5463} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5464}
 
 ## Distinciones
-Idafa, en el uso de los juristas, es atribuir una sentencia a una persona o cualidad, o especificarla por tiempo. Ta'liq se diferencia de ella en que es un juramento destinado a mover a una persona a actuar o abstenerse, y en tener una condición incierta, mientras que idafa no tiene incertidumbre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5463} Una condición legal es aquella cuya ausencia implica la ausencia de la sentencia; una condición en la que las partes acuerdan es la que estipulan las partes contratantes. Ta'liq pone la partícula sobre el acto en sí, mientras que shart hace que el acto sea cierto y añade otra condición. Ta'liq y juramento se parecen entre sí en mover el yo hacia o lejos de un acto. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5463} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5464}
+Idafa, en el uso de los juristas, es atribuir una resolución a una persona o cualidad, o especificarla por tiempo. Ta'liq se diferencia de ella en que es un juramento destinado a mover a una persona a actuar o abstenerse, y en tener una condición incierta, mientras que idafa no tiene incertidumbre. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5463} Una condición legal es aquella cuya ausencia implica la ausencia de la resolución; una condición en la que las partes acuerdan es la que estipulan las partes contratantes. Ta'liq coloca la partícula sobre el acto en sí, mientras que shart hace que el acto sea cierto y añade otra condición. Ta'liq y juramento se parecen entre sí en mover el yo hacia o lejos de un acto. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5463} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5464}
 
 ## Formas
 El ta'liq puede hacerse con cualquier partícula, o sin una, cuando el contexto muestre el vínculo. Un ejemplo con una partícula: si entras en la casa, estás divorciado; sin una: el beneficio que me regresa este año se entrega a los pobres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5464}
@@ -25,7 +25,7 @@ In es la partícula condicional básica, ya que su único sentido es condición 
 Idha es ocurrencia súbita cuando toma una cláusula nominal y tiene el sentido de ahora; de lo contrario, es un adverbio temporal para el futuro con el sentido de la condición. Para Abu Hanifa, cuando es una condición, pierde su sentido temporal y se convierte en algo similar a en; Abu Yusuf y Muhammad mantienen el sentido temporal. El efecto aparece cuando un hombre dice: idha lam uttalliqik, estás divorciado; si se refería al tiempo, surtienerá efecto inmediato; si condición no hasta que uno muere, y sin intención no hasta que uno muera según Abu Hanifa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5466} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5467}
 
 ## Mata
-Mata es un sustantivo para tiempo, dado entonces el sentido de condición. Se diferencia de idha en que idha se usa para lo que debe ocurrir, mientras que mata se usa para lo que puede o puede no ocurrir. Se utiliza como condición manteniendo su sentido temporal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5467} Cuando el acto está vinculado a una negación con mata, y transcurre un periodo de tiempo en el que el acto podría haber ocurrido sin que ocurriera, el divorcio cae. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5467}
+Mata es un sustantivo para el tiempo, dado entonces el sentido de condición. Se diferencia de idha en que idha se usa para lo que debe ocurrir, mientras que mata se usa para lo que puede o puede no ocurrir. Se usa como condición manteniendo su sentido temporal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5467} Cuando el acto está vinculado a una negación con mata y pasa un periodo de tiempo en el que el acto podría haber ocurrido sin que ocurriera, el divorcio se cancela. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5467}
 
 ## Oyeos, mamá, tío, mamá, mahma
 Mata ma sigue a mata en la regla y es más fuerte, ya que ma lo convierte en una condición pura. Man y ma son sustantivos para seres racionales y no racionales y toman forma general por su redacción, y sustituyen en cuando se refiere a generalidad, como en: a quien venga, le honro; hagas lo que hagas, yo hago. El ma que es verbal (masdariyya) en fiqh da atribución, no enlace: si dice que estás divorciado mientras yo no te divorcie y guarde silencio, el divorcio cae por acuerdo. Mahma es para lo que no es racional y luego toma el sentido de la condición. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5468} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5469}

@@ -2,8 +2,8 @@
 id: person/pir-ilahi-bux
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/pir-ilahi-bux.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/pir-ilahi-bux.md}
 ---
 
 Pir Ilahi Bux (9 de julio de 1890 – 8 de octubre de 1975) fue un político y educador sindhi que ejerció como Ministro Principal de Sindh de 1948 a 1949 y, durante una década antes, como ministro de Educación de la provincia — el hombre detrás de la Universidad de Sindh y de una generación de colegios sindhis, recordado en urdu como el "Sir Syed de Sindh". Su año de nacimiento no está del todo establecido: el artículo en inglés y Wikidata indican el 9 de julio de 1890, mientras que el artículo en urdu indica el mismo día y mes en 1897, y sus propias categorías incluyen ambos años. Nació en Pir Jo Goth, cerca de Bhan Syedabad, en el distrito de Dadu, en una familia que el artículo en inglés denomina una familia espiritual, descendiente de Makhdoom Sarwar Nooh; su padre, Pir Nawaz Ali Shah, murió cuando tenía nueve años, y fue criado por su tío materno, Pir Lal Muhammad. {cite:wikipedia-pir-ilahi-bux-en} {cite:wikipedia-pir-ilahi-bux-ur} {cite:wikidata-pir-ilahi-bux}

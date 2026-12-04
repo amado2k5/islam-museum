@@ -2,15 +2,15 @@
 id: concept/iznik-pottery
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/iznik-pottery.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/iznik-pottery.md}
 ---
 ## Resumen
 R. L. Hobson describe un estilo nuevo y llamativo de decoración cerámica que se desarrolló en las tierras otomanas hacia mediados del siglo XVI, caracterizado por diseños audaces de flores naturalistas, a raíz de una cerámica turca anterior dominada por arabescos y flores estilizadas influenciadas por la porcelana china. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130}
 
 ## Tres grupos
-- **Grupo I**: un rojo tomate brillante con contornos azules, verde hoja, turquesa y negro, y flores naturalistas en las que se pueden reconocer la rosa, el clavel, el tulipán, el jacinto y otros, junto a cipreses fuera de escala y hojas plumosas. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130} El rojo se elabora a partir de una arcilla llamada bole armenio y se aplica como un grueso glutino. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 136} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 137}
+- **Grupo I**: un rojo tomate brillante con contornos azules, verde hoja, turquesa y negro, y flores naturalistas en las que se pueden reconocer la rosa, el clavel, el tulipán, el jacinto y otros, junto a cipreses fuera de escala y hojas plumosas. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130} El tinto se elabora a partir de una arcilla llamada bolita armenia y se aplica como engobe grueso. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 136} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 137}
 - **Grupo II**: conocido durante mucho tiempo como "cerámica de Damasco", con morado manganeso en lugar del rojo y un verde salvia o verde. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 130} {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
 - **Grupo III**: diseños similares en dos tonos de azul. {cite:hobson-guide-islamic-pottery-near-east-1932 p. 131}
 

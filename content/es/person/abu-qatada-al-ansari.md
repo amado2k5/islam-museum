@@ -2,17 +2,20 @@
 id: person/abu-qatada-al-ansari
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-qatada-al-ansari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-qatada-al-ansari.md}
 ---
-## Visión general
-Abu Qatada ibn Rib'i al-Ansari — es bien sabido que su nombre era al-Harith. Iyas ibn Salama informó de su padre que el Mensajero de Dios dijo: el mejor de nuestros jinetes es Abu Qatada; y Abu Nudra informó de Abu Sa'id que era mejor que él. {cite:ibn-hajar-isaba p.1747}
+## Resumen
+Abu Qatada ibn Rabi'i al-Ansari, cuyo famoso nombre es Al-Harith. Iyas ibn Salamah dijo de su padre que el Mensajero de Alá dijo: El mejor de nuestros jinetes es Abu Qatadah. Abu Nadhra dijo de Abu Sa'id que él es mejor que él. {cite:ibn-hajar-isaba p.1747}
 
-## Sus campañas
-Ibn Sa'd dijo que fue testigo de Uhud y de lo que vino después; Abu Ahmad al-Hakim dice que se afirma que era un veterano de Badr. Un informe lo menciona custodiando al Profeta en la noche de Badr, y el Profeta orando por él; otro dice que cuando los politeístas se apartaron hacia los camellos lecheros del Profeta, los alcanzó y mató a Mas'ada, y el Profeta dijo al verlo: el rostro ha prosperado. {cite:ibn-hajar-isaba p.1747}
+## Observación
+Ibn Sa'd dijo que presenció a Uhud y lo que vino después, y Abu Ahmad al-Hakim dijo que se dice que era Badr. Hay un relato de que protegió al Profeta la noche de Badr y oró por él, y que se encontró con los politeístas cuando estos se aliaron con el Mensajero de la vacuna de Alá y mataron a Mas'ada. Cuando lo vio, le dijo: 'Que tu rostro tenga éxito.' {cite:ibn-hajar-isaba p.1747}
 
-## Su vejez y muerte
-Abd al-Razzaq transmitió desde Ma'mar desde Abdallah ibn Muhammad ibn Aqil que cuando Mu'awiya llegó a Medina le dijo a Abu Qatada: todos salieron a recibirme excepto tú, Ansar. Al-Bukhari lo contó en al-Awsat entre los que murieron entre los cincuenta y sesenta AH, y relató que Marwan, como gobernador de Mu'awiya en Medina, le llamó para mostrarle los lugares donde el Profeta y sus Compañeros habían estado, y él fue con él y se lo mostró. {cite:ibn-hajar-isaba p.1747}
+## Su edad y muerte
+Abd al-Razzaq narró de Mu'ammar de Abdullah ibn Muhammad ibn Aqil que cuando Muawiyah llegó a Medina, le dijo a Abu Qatadah: Todo el pueblo me recibirá excepto tú, oh Ansar. Al-Bukhari mencionó en Al-Wasat que estuvo entre los que murieron entre los cincuenta y sesenta, y mencionó que Marwan, cuando era gobernador de Medina antes de Muawiyah, le llamó para mostrarle las posiciones del Profeta y sus compañeros, así que fue con él y lo vio. {cite:ibn-hajar-isaba p.1747}
 
-## En el programa de Ahmed Abdussalam 'Osalli Alayh'
-En el duodécimo episodio de su programa [[work/ossali-alayh|'Osalli Alayh']], [[person/ahmed-abdussalam|Ahmed Abdussalam]] relata desde Abu Qatada que viajaban con el Profeta y la gente se fue en busca de agua mientras él se mantenía cerca del Profeta; el Profeta dormitó en su montura y se apoyó, y lo apoyó hasta que se sentó recto, luego se apoyó una segunda vez y lo apoyó, luego una tercera vez hasta que casi cayó, y lo apoyó y el Profeta despertó. {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:01:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:02:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:03:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:03:30} El Profeta preguntó quién era y cuánto tiempo llevaba cabalgando a su lado; dijo desde el inicio de la noche, y el Profeta oró para que Dios le protegiera como protegió a su Profeta. {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:03:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:04:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:04:30} Su lección es que quien protege la religión del Profeta, Dios protege. {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:04:30}
+## Su despido de La Meca (del libro de Al-Sallabi)
+El libro menciona que Ali destituyó a Abu Qatadah al-Ansari de La Meca cuando Qutham ibn al-Abbas la tomó en cuenta {cite:sallabi-ali-vol1 p. 324}. Algunas líneas de la página están difuminadas en la imagen, por lo que la imagen debe revisarse antes de basarse en el nombre del gobernador anterior.
+
+## Sobre el programa de Ahmed Abdel Salam 'I Pray for Him'
+Él riega [[person/ahmed-abdussalam|Ahmed Abd El Salam]] En el duodécimo episodio de su programa [[work/ossali-alayh|"Rezo por él"]] Abu Qatadah informó que viajaban con el Profeta cuando la gente salió a buscar agua. Siguió al Profeta. El Profeta se quedó dormido sobre su montura, se apoyó y le apoyó hasta que se volvió moderado, luego se inclinó de nuevo y le apoyó, luego se inclinó una tercera vez hasta que casi cayó, así que lo apoyó y se puso alerta. {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:01:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:02:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:03:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:03:30} El Profeta le preguntó quién era y cuánto tiempo llevaba viajando con él. Dijo desde el principio de la noche, y rezó para que Dios le protegiera como protegió a su Profeta. {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:03:30} {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:04:00} {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:04:30} Se concluye que quien preserve la religión del Profeta, que Alá le proteja. {cite:assabile-ahmed-abdussalam ossali-alayh/ep12 00:04:30}
