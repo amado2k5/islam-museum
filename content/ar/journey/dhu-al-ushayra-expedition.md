@@ -1,17 +1,26 @@
 ---
 id: journey/dhu-al-ushayra-expedition
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/journey/dhu-al-ushayra-expedition.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-59, source: "al-Mubarakpuri, al-Raheeq al-Makhtum (PDF pp. 192-193); Ibn Hisham, Sira, Wustenfeld ed. 1858 (PDF pp. 433-434)" }
 ---
-## نظرة عامة
-في جمعة العلا من السنة الثانية ه، [[person/muhammad|النبي]] انطلق مع مئة وخمسين من المهاجرين، أو يقال مئتين، لاعتراض قافلة قريش العائدة من سوريا. وصل إلى ذو العشيرة ووجد أن القافلة قد مرت بها عدة أيام {cite:mubarakpuri-raheeq pp.199-200}.
+## موجز
+في جمادى الأولى وجمادى الآخرة من السنة الثانية للهجرة، وهو ما يوافق نوفمبر وديسمبر سنة 623م بحسب المباركفوري، خرج [[person/muhammad|النبي]] في مائة وخمسين من المهاجرين ويقال في مائتين، يعترض عيراً لقريش ذاهبة إلى الشام. بلغ ذا العشيرة فوجد العير قد فاتته بأيام. {cite:mubarakpuri-raheeq PDF pp. 192-193} وفي مصدر ثانٍ أن الغزوة بدأت في جمادى الأولى وانتهت في جمادى الآخرة. {cite:ibn-hisham-wustenfeld-1858 PDF pp. 433-434}
 
-## المسار
-كانوا على ثلاثة وثلاثين جملا يركبونها بالتناوب. تقع ذو العشيرة في منطقة ينبع {cite:mubarakpuri-raheeq pp.199-200}.
+## الخروج والمسير
+لم يُكره أحداً على الخروج، وخرجوا على ثلاثين بعيراً يتعاقبون على ركوبها. {cite:mubarakpuri-raheeq PDF pp. 192-193} وجاء الخبر بفصول العير من مكة، وفيها أموال لقريش. {cite:mubarakpuri-raheeq PDF pp. 192-193} وذو العشيرة في ناحية [[place/yanbu|ينبع]]. وفي رواية ابن إسحاق عند ابن هشام أن الطريق مرّ بنقب بني دينار ثم فيفاء الخبار حيث صلى عند شجرة تسمى ذات الساق وصُنع له طعام، ثم سلك شعبة عبد الله، ونزل بالضبوعة، ثم نزل العشيرة من بطن ينبع وأقام بها جمادى الأولى وليالي من جمادى الآخرة. وقد تلف النص تلفاً في بعض أسماء المواضع، فلا تُعتمد هنا إلا الأسماء الواضحة. {cite:ibn-hisham-wustenfeld-1858 PDF pp. 433-434}
 
-## النتيجة
-في هذه الحملة أبرم معاهدة عدم اعتداء مع بني مدلج ودمرا. هذه القافلة هي السبب في معركة بدر الكبير {cite:mubarakpuri-raheeq pp.199-200}.
+## التاريخ
+يذكر المباركفوري أن خروجه كان في أواخر جمادى الأولى ورجوعه في أوائل جمادى الآخرة، على ما قال ابن إسحاق، ويرى أن هذا لعله سبب اختلاف أهل السير في تعيين شهر الغزوة. {cite:mubarakpuri-raheeq PDF pp. 192-193}
 
-يوصف نفس الحدث بأنه [[event/expedition-of-dhu-al-ushayra|حملة ذو العشيرة]].
+## الحلف مع بني مدلج
+عقد النبي في هذه الغزوة معاهدة عدم اعتداء مع بني مدلج وحلفائهم من بني ضمرة. {cite:mubarakpuri-raheeq PDF pp. 192-193} ويذكر ابن إسحاق كذلك أنه وادعهم هناك ثم رجع إلى المدينة ولم يلقَ كيداً. {cite:ibn-hisham-wustenfeld-1858 PDF pp. 433-434}
+
+## اللواء ومن استخلفه
+استخلف على المدينة أبا سلمة بن عبد الأسد المخزومي، وكان اللواء أبيض وحامله حمزة بن عبد المطلب. {cite:mubarakpuri-raheeq PDF pp. 192-193} وكلام ابن هشام أنه استعمل على المدينة أبا سلمة بن عبد الأسد موافق لذلك. {cite:ibn-hisham-wustenfeld-1858 PDF pp. 433-434} أما سطر اللواء الأبيض الذي حمله علي بن أبي طالب فهو في الصفحة نفسها خاتمة الخبر عن غزوة سابقة، ولا يخص هذه الغزوة.
+
+## ما بعدها
+يقول المباركفوري إن هذه هي العير التي خرج في طلبها حين رجعت من الشام، فصارت سبباً لغزوة بدر الكبرى. {cite:mubarakpuri-raheeq PDF pp. 192-193}
+
+الحدث نفسه في [[event/expedition-of-dhu-al-ushayra|غزوة ذي العشيرة]].
