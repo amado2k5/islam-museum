@@ -2,33 +2,33 @@
 id: person/abdul-bari-firangi-mahali
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abdul-bari-firangi-mahali.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/person/abdul-bari-firangi-mahali.md}
 ---
 
-# Abdul Bari Firangi Mahali
+# Abd El Bari, sucursal local
 
-Abdul Bari Firangi Mahali (12 de abril de 1878 – 19 de enero de 1926) fue un erudito musulmán indio y escritor de Firangi Mahal en Lucknow, autor de 111 libros {cite:wikipedia-abdul-bari-firangi-mahali-en}. La biografía en urdu empareja su fecha de nacimiento propiamente dita: 10 Rabi' al-thani de 1295 H, un viernes correspondiente al 12 de abril de 1878, nacido en Firangi Mahal {cite:wikipedia-abdul-bari-firangi-mahali-ur}. Los antepasados de su familia se trasladaron de Sihali, en el distrito de Barabanki, a Firangi Mahal alrededor de 1692 {cite:wikipedia-abdul-bari-firangi-mahali-en}.
+Abdul Bari Al-Franji Mahli (12 de abril de 1878 – 19 de enero de 1926) fue un erudito y escritor musulmán indio del Franji Mahal de Lucknow, autor de 111 libros. {cite:wikipedia-abdul-bari-firangi-mahali-en}. La biografía en urdu vincula la fecha exacta de su nacimiento: 10 de Rabi' al-Thani 1295 H, el viernes 12 de abril de 1878, nacido en Franji Mahal {cite:wikipedia-abdul-bari-firangi-mahali-ur}. Los antepasados de su familia se trasladaron desde Sahali, en el distrito de Parabanki, a Franji Mahal alrededor del año 1692 {cite:wikipedia-abdul-bari-firangi-mahali-en}.
 
-## Formación y el camino sufí
+## Su formación y el método sufí
 
-La biografía árabe recoge que estudió con el Shaykh Abd al-Baqi al-Firangi Mahali, viajó al Haramayn y a Bagdad, donde estudió hadices y jurisprudencia, y trabajó como profesor asistente en Pune en 1916 {cite:wikipedia-abdul-bari-firangi-mahali-ar}. La biografía en urdu afirma que ingresó en la orden Qadiriyya como discípulo de Shah Abdul Razzaq Hansvi y recibió autorización y sucesión en todas las órdenes, y que fue uno de los amigos íntimos de Haji Waris Ali Shah {cite:wikipedia-abdul-bari-firangi-mahali-ur}.
+La biografía árabe menciona que estudió con el jeque Abdul Baqi Al-Franji Mahli, viajó a las Dos Mezquitas Sagradas y a Bagdad, donde estudió hadices y jurisprudencia, y trabajó como profesor asistente en la ciudad de Pune en 1916 {cite:wikipedia-abdul-bari-firangi-mahali-ar}. La biografía en urdu menciona que ingresó en la orden Qadiriyya como discípulo del Shah Abdul Razzaq Al-Hansawi, obtuvo autorización y califato en todas las órdenes, y que fue un amigo cercano de Haji Warith Ali Shah {cite:wikipedia-abdul-bari-firangi-mahali-ur}.
 
-## Política
+## Su actividad política
 
-Durante la Primera Guerra Mundial pidió al sultán de Turquía que apoyara a Gran Bretaña o que permaneciera fuera de la guerra; el 26 de enero de 1919 presidió una reunión de protesta en Lucknow contra la actitud británica hacia los musulmanes, y estuvo muy activo en el movimiento Khilafat {cite:wikipedia-abdul-bari-firangi-mahali-en}. La biografía en urdu recoge que emitió una fatwa yihadista contra el gobierno británico y que alzó la voz contra la demolición de las tumbas de los Compañeros y de los ancianos de la fe {cite:wikipedia-abdul-bari-firangi-mahali-ur}. Predicó la unidad hindú-musulmana, especialmente durante la agitación del Khilafat, fue colaborador de Mahatma Gandhi y en otras ocasiones instó a los musulmanes a no sacrificar vacas por respeto a los hindúes {cite:wikipedia-abdul-bari-firangi-mahali-en}.
+Durante la Primera Guerra Mundial, pidió al sultán de Turquía que apoyara a Gran Bretaña o se mantuviera al margen de la guerra; el 26 de enero de 1919 presidió una reunión de protesta en Lucknow contra la postura británica hacia los musulmanes y estuvo muy activo en el movimiento Khilafa {cite:wikipedia-abdul-bari-firangi-mahali-en}. La biografía en urdu menciona que emitió una fatwa declarando la yihad contra el gobierno británico y alzó la voz en protesta contra la demolición de las tumbas de los Compañeros y de destacadas figuras religiosas {cite:wikipedia-abdul-bari-firangi-mahali-ur}. Llamó a la unidad entre hindúes y musulmanes, especialmente durante el movimiento del Khilafat, estuvo cercano a Mahatma Gandhi y, en otras ocasiones, instó a los musulmanes a no sacrificar vacas por respeto a los hindúes {cite:wikipedia-abdul-bari-firangi-mahali-en}.
 
-## Instituciones y libros
+## Sus instituciones y libros
 
-En su oposición a la educación occidental fundó la Madarsa-i-Nizamia en Lucknow; fundó el Anjuman-i-Khuddam-i-Kabba en 1914 para impedir la profanación de lugares sagrados musulmanes; y fue miembro fundador de Darul Musannefin, de la Academia Shibli (1915–1916), y de Jamia Millia Islamia en 1920 {cite:wikipedia-abdul-bari-firangi-mahali-en}{cite:wikipedia-abdul-bari-firangi-mahali-ar}. Sus 111 libros abarcaron hadices, exégesis, jurisprudencia, teoría jurídica, derecho de sucesiones, lógica, filosofía, gramática, biografía y el camino sufí {cite:wikipedia-abdul-bari-firangi-mahali-ur}.
+Oponiéndose a la educación occidental, fundó una escuela formal en Lakhno; fundó la Asociación de Servidores de la Kaaba en 1914 para impedir la profanación de lugares sagrados islámicos; y fue miembro fundador de la Casa de Eruditos de la Academia Shibli (1915–1916) y de la Universidad Islámica Millia en 1920. {cite:wikipedia-abdul-bari-firangi-mahali-en}{cite:wikipedia-abdul-bari-firangi-mahali-ar}. Sus 111 libros abarcaban hadices, exégesis, jurisprudencia, principios de jurisprudencia, herencia, lógica, filosofía, gramática, biografía y sufismo {cite:wikipedia-abdul-bari-firangi-mahali-ur}.
 
-## La fe, como lo atestiguan las fuentes
+## La escuela según lo atestiguado por las fuentes
 
-Ningún artículo leído menciona una escuela jurídica para el propio Abdul Bari: el cuadro informativo del artículo en inglés indica que su religión es solo islam {cite:wikipedia-abdul-bari-firangi-mahali-en}, el artículo árabe lo llama erudito musulmán {cite:wikipedia-abdul-bari-firangi-mahali-ar}, y Wikidata también indica igualmente solo el islam {cite:wikidata-abdul-bari-firangi-mahali}. Su discipulado sufí bajo el Shah Abdul Razzaq Hansvi está atestiguado en el texto del artículo en urdu, como se expone arriba {cite:wikipedia-abdul-bari-firangi-mahali-ur}. El museo registra su fe como no acreditada en la barra de las dos fuentes y conserva la certificación de discipulado en el registro de datos.
+No llames a ningún artículo leído una escuela jurisprudencial del propio Abdul Bari: el cuadro de información del artículo en inglés solo da a su religión el islam {cite:wikipedia-abdul-bari-firangi-mahali-en}, y el artículo árabe lo describe como un erudito musulmán {cite:wikipedia-abdul-bari-firangi-mahali-ar}, y Wikidata solo menciona también el Islam {cite:wikidata-abdul-bari-firangi-mahali}. En cuanto a su discipulado sufí bajo el Shah Abdul Razzaq Al-Hansawi, esto queda atestiguado por el artículo en urdu en su contenido, como se mencionó anteriormente {cite:wikipedia-abdul-bari-firangi-mahali-ur}. El museo registra su doctrina como no reconocida a nivel exportador y conserva el certificado de aprendizaje en el registro de datos.
 
-Murió el 19 de enero de 1926, fecha que la biografía en urdu asocia con el 4 de Rajab 1344 H {cite:wikipedia-abdul-bari-firangi-mahali-ur}; el artículo en inglés y Wikidata sólo indican el año {cite:wikipedia-abdul-bari-firangi-mahali-en}.
+Murió el 19 de enero de 1926, fecha asociada con la biografía en urdu del 4 de Rajab de 1344 H {cite:wikipedia-abdul-bari-firangi-mahali-ur}; en cuanto al artículo en inglés y Wikidata, solo indican el año {cite:wikipedia-abdul-bari-firangi-mahali-en}.
 
 ## Fuentes
 
-- Las entidades fuente definidas citadas anteriormente, registradas en `data/source/`.
-- Las revisiones de este artículo deben estar fechadas y deben indicar la fuente que modificó cada hecho.
+- Las entidades de recursos definidas mencionadas anteriormente, registradas en `data/source/`.
+- Las revisiones a este artículo deben estar fechadas y indicar la fuente que modificó cada hecho.

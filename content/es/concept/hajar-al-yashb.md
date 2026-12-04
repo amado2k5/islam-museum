@@ -2,9 +2,11 @@
 id: concept/hajar-al-yashb
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/hajar-al-yashb.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/concept/hajar-al-yashb.md}
 ---
+## Órganos de digestión
+Es muy beneficioso para el estómago. {cite:canon-ibn-sina-print-v1 p.497} {cite:canon-ibn-sina-print PDF pp. 355-356}
 
-## Órganos de la digestión
-Es muy beneficioso para el estómago. {cite:canon-ibn-sina-print-v1 p.497}
+## Lo que informó Galen
+Ibn Sina dice que [[person/galen|Galen]] Se mencionó que si se toma y lleva puesto un collar con este collar, que coincida con el estómago en su posición, beneficia tanto la garganta como el estómago. {cite:canon-ibn-sina-print PDF pp. 355-356}
