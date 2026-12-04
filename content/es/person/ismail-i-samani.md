@@ -2,11 +2,11 @@
 id: person/ismail-i-samani
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ismail-i-samani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ismail-i-samani.md}
 ---
 ## Visión general
-Abu Ibrahim Isma'il b. Ahmad b. Asad b. Saman, emir del estado samaní; derrotó a 'Amr b. al-Layth al-Saffar y lo envió a al-Mu'tadid, quien le otorgó el título de Jorasán y le envió vestiduras de honor. {cite:muntazam-ibn-al-jawzi p. 201}
+Abu Ibrahim Ismail ibn Ahmad ibn Asad ibn Saman, príncipe del estado samaní, derrotó a Amr ibn al-Layth al-Saffar y lo envió a al-Mu'tadid, quien declaró su repudiación de Jorasán y le envió el manto de honor. {cite:muntazam-ibn-al-jawzi p. 201}
 
-## Su reino
-Cuando el califato pasó a manos de al-Muktafi, su patente fue renovada, nombrándolo desde Rayy hasta Transoxiana y las tierras turcas. Isma'il construyó ribats en las marcas del desierto, guarneció cada uno con mil jinetes y los dotó de recursos, y un gran ejército de los principales turcos llegó a su territorio. En el año 280, llegaron noticias de su incursión en tierras turcas: mató a muchos, tomó la ciudad del rey y unos diez mil cautivos, correspondiendo mil dirhams a cada jinete musulmán. {cite:muntazam-ibn-al-jawzi p. 142-143, 294}
+## Su Reino
+Cuando el califato pasó a manos de al-Muqtafi, este renovó su inocencia y lo nombró desde Rai más allá del río y los territorios turcos; Ismail construyó costadas en las marcas desérticas, reunió mil jinetes cada uno y los concedió, y un gran ejército de turcos prominentes llegó a sus tierras. En 280 llegó la noticia de su incursión en tierras turcas — matando a muchos, capturando la ciudad de su rey y unos diez mil cautivos, y perdiendo mil dirhams por cada caballero musulmán. {cite:muntazam-ibn-al-jawzi p. 142-143, 294}

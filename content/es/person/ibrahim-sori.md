@@ -2,8 +2,8 @@
 id: person/ibrahim-sori
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ibrahim-sori.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ibrahim-sori.md}
 ---
 ## Resumen
 Ibrahim Sori (fallecido en 1784 según las fechas de las fuentes, 1791–1792 según sus relatos) fue el líder militar fula del imamado de Futa Jallon en Guinea y primo de su fundador Karamokho Alfa. Donde Alfa era el erudito, Sori era la espada: líder de facto desde 1748, sucesor formal en 1751 y, tras la victoria de 1776, almami por derecho propio como Sori Mawdo, Sori el Grande. Organizó el estado teocrático en nueve provincias, rompió el consejo que intentaba frenarle y fundó la línea militar de almamis que a partir de entonces alternó con la línea clerical de Alfa. {cite:wikipedia-ibrahim-sori-en} {cite:wikipedia-ibrahim-sori-fr}

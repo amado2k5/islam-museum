@@ -2,8 +2,8 @@
 id: person/imam-shamil
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/imam-shamil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/imam-shamil.md}
 ---
 ## Visión general
 El imam Shamil (26 de junio de 1797 – 1871) fue el tercer imán del Imamato del Cáucaso, líder político, militar y espiritual de la resistencia del Cáucaso Norte contra el Imperio Ruso durante la Guerra del Cáucaso, y jeque de la orden sufí Naqshbandi; fue apodado el "Águila del Cáucaso". {cite:wikipedia-imam-shamil-en} {cite:britannica-shamil}

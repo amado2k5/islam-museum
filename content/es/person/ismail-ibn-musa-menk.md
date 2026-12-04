@@ -2,8 +2,8 @@
 id: person/ismail-ibn-musa-menk
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ismail-ibn-musa-menk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ismail-ibn-musa-menk.md}
 ---
 ## Resumen
 Ismail ibn Musa Menk es un predicador y erudito musulmán zimbabuense, conocido como Mufti Menk, nacido el 27 de junio de 1975 en Salisbury, Rodesia — actualmente Harare, Zimbabue. Es el Gran Muftí de Zimbabue y jefe del departamento de fatwas del Consejo de Eruditos Islámicos de Zimbabue. Es conocido mundialmente por sus breves conferencias motivacionales en un estilo directo que se difundieron a través de plataformas digitales, y el Centro Real de Estudios Estratégicos Islámicos de Jordania lo ha incluido en su publicación anual Los 500 musulmanes más influyentes cada año desde 2010, incluida la edición de 2026. {cite:wikipedia-ismail-ibn-musa-menk-en} {cite:wikidata-ismail-ibn-musa-menk}
