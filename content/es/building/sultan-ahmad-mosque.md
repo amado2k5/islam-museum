@@ -2,11 +2,11 @@
 id: building/sultan-ahmad-mosque
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/building/sultan-ahmad-mosque.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/building/sultan-ahmad-mosque.md}
 ---
-## Visión general
-La Mezquita Azul de [[place/istanbul|Estambul]] (1616), con seis minaretes y veinte mil azulejos de İznik que cubren sus muros de azul; Sedefkar Mehmed Agha la construyó para el sultán Ahmed I frente a Santa Sofía. {cite:wikidata}
+## Resumen
+La Mezquita Azul en [[place/istanbul|Estambul]] (1616 d.C.) con seis minaretes y veinte mil tejas pedestales cubriendo sus paredes en azul; fue construido por Sadafkar Muhammad Agha para el sultán Ahmed I frente a Santa Sofía. {cite:wikidata}
 
-## Legado
-Cuando se construyó era la única mezquita otomana con seis minaretes, lo que provocó polémica por rivalizar con el Haram de La Meca; hoy es el monumento islámico más famoso para el turismo en Turquía. {cite:wikidata}
+## Impacto
+Era una mezquita otomana con seis minaretes cuando se construyó, lo que generó controversia sobre su igualdad con el santuario; hoy se ha convertido en el punto turístico islámico más famoso de Turquía. {cite:wikidata}

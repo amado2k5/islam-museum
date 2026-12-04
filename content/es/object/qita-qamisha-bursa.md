@@ -2,8 +2,19 @@
 id: object/qita-qamisha-bursa
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 7)", model: "claude-sonnet-5-5", run: "spanish-w7-2026-11-18", source: "content/en/object/qita-qamisha-bursa.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/object/qita-qamisha-bursa.md}
 ---
 ## Visión general
-Un fragmento de terciopelo temprano de Bursa; hacia 1450–1550. En el Victoria and Albert Museum, Londres. {cite:vam-collection}
+Un fragmento de terciopelo con motivos de bola y rayas, procedente de Turquía (probablemente Bursa), fechado entre 1450 y 1550, y conservado en el Museo Victoria y Alberto bajo la anexión 356-1897 {cite:vam-collection}.
+
+## Descripción
+El registro del museo tipifica la pieza "Fragmento de terciopelo" y ofrece la breve descripción "Fragmento de terciopelo con motivos de bola y rayas, Turquía (probablemente Bursa), 1450-1550" {cite:vam-collection}. Sus materiales y técnicas dicen "Seda terciopelo e hilo envuelto en oro"; las dimensiones son "Longitud 42 cm; Anchura 32 cm"; y la línea de crédito dice "No registrado" {cite:vam-collection}.
+
+## Antecedentes
+El museo fecha el objeto "ca. 1450-1550" y señala su lugar de origen como "Bursa" {cite:vam-collection}. Bursa, en Anatolia, fue un centro de la producción textil otomana temprana; el sello discográfico árabe "Burusiyya" sigue esta atribución.
+
+## Notas curatoriales
+- La fuente leía: el registro de acceso abierto del museo para O109193 objetos a través de su API.
+- El propio seto del museo está preservado: su breve descripción dice "Turkey (probablemente Bursa)", por lo que la atribución de Bursa es la lectura probable del museo.
