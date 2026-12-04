@@ -2,11 +2,14 @@
 id: person/majd-al-din-ibn-taymiyya
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/majd-al-din-ibn-taymiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/majd-al-din-ibn-taymiyya.md}
 ---
-## Visión general
-Majd al-Din Ibn Taymiyya, el shaykh hanbali al-Islam, abuelo del Shaykh al-Islam Taqi al-Din Ibn Taymiyya; nacido en Harran, donde memorizó el Corán, escuchó a su tío el khatib Fakhr al-Din y el hafiz 'Abd al-Qadir al-Ruhawi, viajó a Bagdad en 603 con su primo Sayf al-Din 'Abd al-Ghani y permaneció seis años, estudió fiqh con Abu Bakr ibn Ghunayma y al-Fakhr Isma'il, y dominó árabe, aritmética y álgebra. {cite:shadharat-dhahab}
+## Resumen
+Majd al-Din Ibn Taymiyyah, Shaykh al-Islam al-Hanbali y abuelo del Shaykh al-Islam Taqi al-Din Ibn Taymiyyah; nació en Bahran y allí memorizó el Corán. Aprendió de su tío al-Khatib Fakhr al-Din y del hafiz Abd al-Qadir al-Rahhawi. Viajó a Bagdad en el año 603 H con su primo Saif al-Din Abd al-Ghani, donde permaneció seis años, estudió jurisprudencia con Abu Bakr ibn Ghanimah y Fakhr Ismail, y dominó árabe, aritmética, álgebra y contraanálisis. {cite:shadharat-dhahab}
 
-## Testimonios y obras
-Al-Dhahabi relata sobre su nieto que «su abuelo crió huérfanos»; Jamal al-Din ibn Malik le dijo: «el fiqh se hizo dócil para ti como el hierro se hizo dócil para Dawud»; Ibn Rajab señala que a veces emitió la fatwa de que un triple divorcio pronunciado de inmediato cuenta como uno solo; sus obras incluyen al-Muntaqa de los hadices legales, al-Muharrar en fiqh, Muntaha'l-ghaya, un sharh del Hidaya y el atraf de los hadices de tafsir y ahkam. {cite:shadharat-dhahab}
+## Sus certificados y clasificaciones
+Al-Dhahabi dijo de nuestro jeque Taqi al-Din que su abuelo crió huérfanos; y Jamal al-Din ibn Malik dijo a Al-Majd: 'La jurisprudencia es tan amable para ti como el hierro lo es para David.' Ibn Rajab dijo que a veces emitía fatwas que tres divorcios combinados solo se aplicaban a uno; entre sus obras se encuentran Al-Muntaṣāḥ min Ahadith al-Ahkam, al-Muharrar fi al-Fiqh, Muntaha al-Ghaya fi Sharh al-Hidayah y 'Rafāt Ahdith al-Tafsir wa al-Ahkam.' {cite:shadharat-dhahab}
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta identifica a Majd al-Din Abu al-Barakat Abd al-Salam ibn Abdullah al-Harrani ibn Taymiyyah como un jurista hanbali nacido en 590 H y que ostentaba el liderazgo en jurisprudencia. Indica que conocía las lecturas y compuso un poema en ellas. También cita a su nieto, Shaykh al-Islam Ibn Taymiyyah, que Jamal al-Din Ibn Malik solía decir que ahora estaba a favor de Majd en jurisprudencia igual que lo era para Dawud al-Hadid. Su muerte se fecha en 652 {cite:islamenc 108/10311}.
