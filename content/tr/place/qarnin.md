@@ -2,8 +2,22 @@
 id: place/qarnin
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/qarnin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/qarnin.md}
 ---
-## Yaqut'un ülkeler sözlüğünde
-Yaqut, kaf'ta bir fetha, rahibede sukoon, rahibede kasra ve sonunda rahibe ile biten bir isim ile düzeltir ve bunun Sijistan yakınlarındaki Rustaq Nishak'tan bir köy olduğunu söyler. {cite:mujam-al-buldan-sader-1995 4 p.333} Ahmed ibn Sahl al-Balkhi'den Qarnayn'ın köyleri ve rasatiqları olan küçük bir şehir olduğu, Bast'a giden yolun solunda Sijistan sahnesinde yer aldığı ve Surur'dan iki farsakh olduğunu belirtir. {cite:mujam-al-buldan-sader-1995 4 p.333} Bunlar arasında şunlar olduğunu söyler Saferinler, Pers, Horasan, Sijistan ve Kirman'da hakim olup, Banu al-Layth'tan dört kardeştir: Ya'qub, Amr, Tahir ve Ali; her birinin akıbeti anılır. {cite:mujam-al-buldan-sader-1995 4 p.333} Yaqub'un Safar'in hizmetkârı olduğu ve Safar'daki çalışmalarında ona hizmet eden bir hizmetkar olduğu, kardeşlerin Duraym ibn Nasr'a katılıp Muqatşir olarak Şeraat'a karşı savaştığı, Ya'qub'un statüsünü yükselttikleri ve mesele onun haline geldiği anlatılır. {cite:mujam-al-buldan-sader-1995 4 p.333} Benzer hikayelerden kaçındığını söyler çünkü bu hikaye nadiren bir kitapta geçer. {cite:mujam-al-buldan-sader-1995 4 p.334}
+
+## Sonuç
+Qarnin, Sijistan yakınlarındaki Rustaq Nishak'ta bir köydür; Yaqut, Ahmed bin Sahl al-Balkhi'den anlatır; burası, Bast'a giden şehrin solunda, Sijistan'ın bir sahnesinde köyler ve köyler ile Surur'dan iki farsakh bulunan, buradan Pers, Horasan, Sijistan ve Kirman'ı fetheden Safranonların çıktığı bir şehirdir.
+
+## Konum ve bağlam
+Yaqut, ülkeler sözlüğüne Qarnayn adını ilk kısmında fetha, ikincisinde sukun, rahibede kasra ve sonunda rahibe olarak yer alır; burayı Sijistan yakınlarındaki Rustaq Nishak'ta bir köy olarak tanımlar. Daha sonra Ahmed ibn Sahl al-Balkhi'den alıntı yapar; Qarnayn, Sijistan'ın bir sahnesinde, Surur'dan iki farsakh uzaklıktaki Bast'a giden şehrin solunda köyler ve köyler bulunan küçük bir şehir olduğunu ve Pers, Horasan, Sijistan ve Kirman'ı fetheden Banu al-Layth'ın dört kardeşi olan Safarinleri de içerdiğini belirtir. Konumunu, yaklaşık koordinatlarla Afganistan'daki Wakida Q56357026 girişine bağlayan konumu kaydetmiştir.
+
+## Metinlerde
+Yaqut şöyle der: "Rustaq Nishk'ten bir köy" {cite:mujam-al-buldan-sader-1995 4 p. 332}, ardından şöyle dedi: "Sijistan bölgelerinden Ahmed ibn Sahl al-Balkhi şöyle dedi: Karnayn, köyleri ~~ ve Ursatiq köyleri olan küçük bir şehirdir; Sijistan'ın bir sahnesinde, Bast'a giden yolun solunda, ~~Surur'dan yaklaşık iki farsakh uzaklıkta, bunlar arasında Pers, Horasan, Sijistan ve Kirman'ı fetheden Safaronlar da vardır ~~ve dört kardeştiler: Ya'qub, Amr, Tahir ve Ali, ve onlar al-Layth'ın oğullarıydı." {cite:mujam-al-buldan-sader-1995 4 p. 332}.
+
+## Araştırmacılar İçin Notlar
+- ~~ Mekanik olarak çıkarılan ülkeler sözlüğünden tırnak içindeki işaretler — satır veya paragraf sınırları, kelimesi kelimesine kaydedilmiştir.
+- Coğrafi varyasyon: Metin, iki yüzyılı Sijistan yakınlarındaki Rustaq-Nishk'te (güneydoğu Pers/güney Afganistan) konumlandırırken, Wickeda'dan kayıt koordinatları yaklaşık 30,9° kuzey ve 62,2° doğu konumunda — sergilenmeden önce kartografik doğrulama gerektirir.
+- "El-Saffarun", bahsi geçen krallıkları fetheden dört Banu el-Leyt'tir; El-Dusiye, haberi "Tahir'e gelince, gerçekten" diyerek kesiyor — kardeşlerin hikayesinin geri kalanı bir sonraki sayfada.
+- Yaqut'un girişin başında bahsettiği noktalama işareti ("başında bir fetha, rahibede ikinci bir sukun, rahibede bir kasra ve sonunda bir rahibe") burada tam olarak alıntılanmamış, ancak yer ve bağlam içinde alıntılanmıştır.

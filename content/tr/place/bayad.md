@@ -2,11 +2,21 @@
 id: place/bayad
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/place/bayad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/bayad.md}
 ---
-## Özet
-[[place/al-fayyum|Fayoum'un]] bir köyüdür. {cite:khitat-maqrizi-1998 p.731}
 
-## Su ve göletler
-Fayoum Büyük Kanalı Bayad'da son bulur ve buradaki ve diğer göletleri doldurur. Her göletin kendi dağıtım sistemi vardır ve bu sistemlerden içme suyu ihtiyacını karşılayacak kadar su ulaşır. {cite:khitat-maqrizi-1998 p.731}
+## Sonuç
+Bayad, Fayoum'da bir çiftliktir; su Büyük Körfez'den buraya ulaşır ve göletlerini ve diğer havuzlarını doldurur. Göletleri için—kayıt özetinde—her gölete ihtiyaçlarına göre su bölücüleri dağıtılır.
+
+## Konum ve bağlam
+Fayoum su dağıtımı tartışmasında El-Maqrizi için planlarda yer almaktadır; kayıtlar ona şu şekilde atfedilmiştir [[place/al-fayyum|Al, Fayyum]].
+
+## Metinlerde
+Al-Maqrizi, Fayoum Su Akışı'nda şöyle der: "Çay, Bayad olarak bilinen köyde sona erer, burada göllerini ve diğer göletleri doldurur." {cite:khitat-maqrizi-1998 p. 731}.
+
+## Araştırmacılar İçin Notlar
+- Okunabilir kaynak: Al-Khuthams, Al-Maqrizi, Madbouly baskısı 1998, OCR metni anket için; sayfa numarası, anket dizini.
+- Günlük özetinde bahsedilen göletlerin dağıtım ekibi okuma alıntısında yer almamıştır; aynı sayfada alıntılanan veri günlüğünde kalmaya devam etmektedir.
+- Peygamberlik döneminde kayıt defterinde sınıflandırılmıştır; alıntı tamamen coğrafidir ve ismin ilk ortaya çıktığı zamanı tarihlendirmemektedir.

@@ -2,8 +2,8 @@
 id: person/al-nawawi
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/person/al-nawawi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/person/al-nawawi.md}
 ---
 ## Özet
 İmam Ebu Zekeriye Yahya el-Nawawi, Sünni bir ve hadis âlimidi. İbn Receb onu bir hukukçu, münzevi ve örnek bir lider olarak tanımlamıştır. {cite:ibn-rajab-jami-ulum-hikam p. 26}
@@ -58,3 +58,6 @@ Ayrıca unutmayın [[work/rawdat-al-talibin|Anaokulu]], bu eserini 669 Hicri'de 
 Biyografi ve dil üzerine yaptığı çalışmalar bir kitapla sonuçlandı [[work/tahdhib-al-asma-wal-lughat|İsimlerin ve dillerin iyileştirilmesi]]. İsimler üzerine ilk cildi yayımlandı ve yayımlandı, ikinci cilt ise sadece Leiden'de bir el yazmasıdır; İbn el-Attar bunu tamamlanmamış eserlerinden biri olarak görmüştür ve makale kesinlikle eksik olduğunu belirtmektedir. Aynı sayfalarda 671 Hicri'nde tamamladığı "Tahrir Alfaz al-Tanbih"den bahsedilmektedir. {cite:encyclopaedia-of-islam-2 vol. 7 p. 1096}
 
 Makale, onun Sufi eğilimlerini derslere katılımıyla ilişkilendiriyor [[work/al-risala-al-qushayriyya|Mektup]] El-Kuşayri ve onun anlatı. Dualar kitabı ona atfedilir ve 667 H yılında tamamlamıştır ve [[work/riyad-al-salihin|Riyad el-Salihin]] 670 Hicri'de tamamladı ve [[work/bustan-al-arifin|Bilenlerin Bahçesi]] Çilecilik ve Sufizm açısından kusurlu. {cite:encyclopaedia-of-islam-2 vol. 7 p. 1097}
+
+## İslami İçerik Ansiklopedisi'nde
+Nawawi kartı, 631 Hicri doğumlu imam, ezberci, hukukçu ve münzevi olarak Ebu Zekeriye Yahya ibn Şeraf'ı tanımlar. Kartta, birçok bilimde ustalaştığı, çok sayıda eser yazdığı ve son derece dindar ve münzevi olduğu belirtilir. İbn Kathir onu okulun inceleyicisi, zarif, titiz ve saygıdeğer biri olarak övmüştür {cite:islamenc 108/10410}.

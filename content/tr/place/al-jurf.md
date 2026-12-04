@@ -2,8 +2,8 @@
 id: place/al-jurf
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/al-jurf.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/al-jurf.md}
 ---
 
 ## Genel Bakış
@@ -16,8 +16,8 @@ Müzedeki alanın konumu hakkında henüz bir bilgi kaydedilmemiştir.
 Müzenin bu yerle ilgili materyalleri şunları içermektedir: burada gerçekleşen etkinlikler: 2.
 
 ### Orada gerçekleşen olaylar
-- [[event/ali-left-with-the-prophets-family|Ali, Peygamber'in ailesinin ve Peygamber'in ona bildirdiği sözü]] (630 AD) halefi olarak atandı
-- [[event/expedition-of-usama|Usama ibn Zayd'in Gönderilişi]] (M.S. 632)
+- [[event/ali-left-with-the-prophets-family|Ali, peygamberin kaminin halefi olarak atandı ve peygamber ona şöyle dedi:]] ⁦(630م)⁩
+- [[event/expedition-of-usama|Usama bin Zaid'i gönderdi]] ⁦(632م)⁩
 
 ## Bu sayfa neleri kapsıyor
 Bu sayfa, müzenin mekâna bağlandığı olaylar, kişiler ve binalar için kapsamlı bir açıklamadır; tam bir tarihsel açıklama değildir; yerin ve tarihinin orijinal kaynaklardan bir açıklaması gelecekteki bölümlerde eklenecektir.
@@ -27,3 +27,6 @@ Yaqut 'uçurum'dan bahseder ve ismin diliyle başlar (Tufanların yerden süpür
 
 ## Müzenin Tanımı
 Müze kartındaki aynı uçurum, şehirden yaklaşık üç mil uzaklıkta; müzenin uçurum noktası şehir noktasından yaklaşık 5,8 km uzaklıkta ve Yaqut'un bahsettiği 'üç mil'e yakındır. Yaqut kartta, buranın 'Rad' olarak bilindiğini, Jashm ve Deve kuyularının bulunduğu ve Umar ibn al-Khattab'ın ve Medine halkının zenginliğini barındırdığını ekler.
+
+## İslami İçerik Ansiklopedisi'nde
+Al-Jurf kartı, Medine'nin kuzeybatısında, meyve bahçeleri ve kuyuları bulunan bir yer olarak tanımlanır; bunların en ünlüsü Ruma kuyusudur. Usama bin Zaid'in Peygamber onu Levant'a gönderdiğinde ordusuyla orada kamp kurduğu ve bugün buranın Tabük yolunda, Peygamber Camii'ne yaklaşık 7 km uzaklıktaki bir mahalle olduğu belirtilir. Yemen'de de bu isim birkaç köyü olan bir yere verilmiştir {cite:islamenc 103/5339}.

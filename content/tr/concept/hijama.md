@@ -2,8 +2,29 @@
 id: concept/hijama
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-tr-2026-12-02, source: content/ar/concept/hijama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/hijama.md}
 ---
 ## Özet
-Diyafram, ciltte bir vantuzlama aleti kullanılarak yapılan bir kesiden sonra emiş yoluyla kan toplanmasıdır. FASD'den farklıdır; FASD damarın açılmasını içerir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6827} Hukukçular, başörtüsü iki özgün grubun (iki özgün grubun) hadislerine dayanarak önerilen bir tedavi olarak görürler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6827} Abdest almanın geçersiz kılıp kaldırılmadığına gelince, Hanafiler bunu geçersiz sayar; Hanbaliler ağır kanama durumunda ritüel gerektirir; Malikiler ve Şafiiler ise bunu zorunlu kılmaz. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6828} Oruç konusunda ise, Hanafiler zayıflar için oruç tutmamayı tavsiye eder; Malikiler kişinin gücü ve yaralanma riskine göre yargılar; Şafiiler bunun orucu geçersiz kılmadığına inanır; Hanefiler ise bunun başörtüsü uygulayanlar ve alanlar için orucu geçersiz kıldığını düşünür. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6829} Hacı için İhram durumuna karşı çıkmaz; Malikiler tüy alma gerektiriyorsa zorunlu olmadan yasaklar; Şafiiler ise saç kesimi gerektirmediğinde izin verir; Hanbalılar zorunluluğu diğer durumlardan ayırır ve tüy alma tazminat gerektirir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6830} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6831} Çoğu hukuk uzmanı, kupa tutmayı ücretli bir faaliyet olarak kabul ederken, Ahmed'e atfedilen görüş tazminatı reddeder; uygulayıcı mesleğini ustalıkla ve geleneklere uygun şekilde icra ederse sorumlu değildir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6831}
+Kupa kullanma, 'boyut' kelimesinden türemiştir ve emmek anlamına gelir. Bir erkeğin emdiğinde annesinin göğsü büyüklüğünde olduğu, kupalama emme ve kupalama onun zanaatıdır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6827}
+El-Buhari'nin rivayet ettiği İbn Abbas hadislerinde, şifanın üç aşamada gerçekleştiği belirtilir: bir yudum bal, ölçülü bir parlatma ve bir ateş kalır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6827}
+Kupa terapisi önerilir ve bununla ilgili en iyi tedavinin kupa terapisi olduğuna dair hadisler vardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6827}
+Hukukçular bunu flebitomdan ayırt etmiştir: flebit, damarın ayrılmasıdır, kupa sıçması ise bu durumdan sonra kanın emilmesidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6827}
+
+## Arınma ve oruç
+Hanefi okulu, kaba ile kan akıntısının abdestimi geçersiz kıldığını ve tıkanan yerin yıkanması gerektiğini savunur. Eğer bir kişi abdest alır ama yıkamazsa ve kan dirhem büyüklüğünden büyükse, namaz geçersiz sayılmaz. Daha az ise namaz yeterlidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6828}
+Maliki ve Şafii okulları, kupa açma, balgam veya pırasa emmenin destim almaya gerek olmadığını savunmuştur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6828}
+Hanbaliler, kanından çıkan şeyin abdest alınması için uygunsa gerekli olduğunu savunuyor ve müstehcen maddelerin sınırı konusunda farklı görüşler paylaşıyorlardı. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6828}
+Hanefi okulu, oruç tutan kişinin zayıflatmadığı sürece kupa içmenin izin verildiğini, zayıflatıyorsa da sevmediğini savunuyordu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6828}
+Maliki bölümü şöyle der: Eğer bundan zarar görmeyeceğine güçlü bir şekilde inanırsa, kupa (ijameh) yapabilir, ancak orucuna devam edemeyeceğine güçlü bir şekilde inanırsa, oruç onun için yasaktır; ancak ölüm veya ağır zarardan korktuğunda icamet etmeli ve telafi etmelidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6829}
+Şafi'ler, orucun kupa ile orucu bozmadığını, Hanbalilerin ise hem hacı hem de kupa ile örtülü olan için orucu bozduğunu savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6829}
+
+## İhram
+Hanefi okulu ise kupa içmenin İhrama aykırı olmadığını ve ihramda saç çekmezse sevilmediğini savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6829}
+Malikiler, bunun bir mazeret olarak kabul edilebilir olduğunu, geçerli bir mazeret olmadan saç çekme gerektiriyorsa yasak, gereksiz ise sevilmediğini belirtti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6830}
+Şafiiler, ehramda olmanın gereklilik olmadan saç kesimi içeriyorsa yasak olduğunu, kesilmediği takdirde ise caiz olduğunu savunmuşlardır ve Peygamber'in ihram sırasında başörtüsü yaptığını savunmuşlardır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6830}
+Hanbaliler, bir kişinin saçını çıkarmaması halinde Muharremin bir şekilde dua etmenin caiz olduğunu; geçerli bir mazeret olmadan saç kestirirse yasak olduğunu, mazeret için ise fidya ile izin verildiğini savunurdu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6831}
+
+## Nakliye ve Garanti
+Hukukçuların çoğunluğu kupa takarlığını meslek olarak kabul eder ve bunun için ödeme almaya izin verirken, Hanbaliler hakimin bunu Ahmad'a atfettiğini ve berber ücretinin reddedildiğini belirtti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6831}
+Bir cuppist, kendisine verilen talimatları yaparsa, zanaatının becerisine ulaşırsa ve aynı şekilde yapması gerekeni aşmazsa sorumlu değildir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 6831}

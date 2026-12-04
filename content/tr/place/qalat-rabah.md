@@ -2,18 +2,23 @@
 id: place/qalat-rabah
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/qalat-rabah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/qalat-rabah.md}
 ---
-## Özet
-Al-Idrisi'ye göre, Rabah Kalesi, Yana Nehri'nin kıyısında yer alan bir kaledir; bu nehir, üzerindeki çayırlardan akarak Yana köyünden geçerek kaleye ulaşır. {cite:nuzhat-al-mushtaq-2002 p. 550} Al-Idrisi, Sirte ve Fatta ile birlikte Walaja bölgesinde bu nehirden bahsetmiştir. {cite:nuzhat-al-mushtaq-2002 p. 538}
 
-Marda'dan Karkawa kalesine üç aşama vardır ve Karkawa'dan Yana Nehri kıyısındaki Rabah Kalesi'ne kadar uzanır. {cite:nuzhat-al-mushtaq-2002 p. 550}
+## Sonuç
+Rabah Kalesi, Endülüs'ün Walaja bölgesinde Yana Nehri kıyısında yer alan bir kaledir. Bağlam, burayı Sirte ve Fattah ile birlikte Walaja bölgesinin topraklarından biri olarak tanımlar. Güzergahı boyunca Aranda ve Marda kalelerine, Arlia Kalesi, Toledo ve Al-Balat Kalesi'ne giden yollar vardır. Ayrıca Ghafiq Kalesi'nden Afour Dağı ve Dar Al-Baqar üzerinden başka bir güzergah ile gelir.
 
-Nehir, kaleden Aranda Kalesi'ne, oradan Marda'ya akar, ardından Badajoz'dan geçer ve Martella Kalesi yakınlarında Al-Idrisi'nin dediği gibi karanlık denize dökülür. {cite:nuzhat-al-mushtaq-2002 p. 550}
+## Konum ve bağlam
+Rabah Kalesi, Mushtaq bölümünde Endülüs'ü anlatan iki yerde görünür: Walaja bölgesi nüfus sayımında ve Yana Nehri'nin güzergahı ile çevresindeki kale yollarının tanımında.
 
-Rabah Kalesi'nden Arlia Kalesi'ne iki gün boyunca Arlia'nın güçlü bir kalesi vardır ve Arlia'dan Toledo'ya kadar bir etap vardır. {cite:nuzhat-al-mushtaq-2002 p. 550}
+## Metinlerde
+Walaja bölgesinin bir parçası olarak kabul edilir: "ve topraklar arasında Sirta, Fattah ve Qalaat Rabah bulunmaktadır." {cite:nuzhat-al-mushtaq-2002 p. 538}.
+Nehrin sonraki güzergahı hakkında: "Rabah Kalesi'ne ulaşır, sonra Aranda Kalesi'ne ulaşır, sonra Marda'ya geçer, ardından Badajoz'dan geçer." {cite:nuzhat-al-mushtaq-2002 p. 550}.
+Ve oradan Toledo'ya: "Rabah kalesinden Arlia kalesine kadar iki günlüğüne tahkimatlı bir kale, oradan da Toledo'ya." {cite:nuzhat-al-mushtaq-2002 p. 550}.
+Diğer yolda: 'Ghafiq Kalesi'nden Jabal Afour'a, Dar al-Baqar'a, oradan Rabah Kalesi'ne giden bir etap.' {cite:nuzhat-al-mushtaq-2002 p. 580}.
 
-Kuzeydeki Rabah Kalesi'nden Al-Balat Kalesi'ne iki aşama ve Al-Balat Kalesi'nden Talabira'ya iki gün boyunca uzanıyor. {cite:nuzhat-al-mushtaq-2002 p. 550}
-
-Başka bir güzergâhtan Ghafiq Kalesi'nden Jabal Afour'a etapta, oradan Dar Al-Baqar'a ve son olarak güzel bir şehir olarak gördüğü Rabah Kalesi'ne ulaştı. {cite:nuzhat-al-mushtaq-2002 p. 580}
+## Araştırmacılar İçin Notlar
+- Okunabilir kaynak: Nuzhat Al-Mushtaq, Kahire baskısı 2002, tarama için OCR metni; sayfa numaraları tarama dizinleri.
+- Müze kaydı, kaleyi (Qal'at Rabah) koordinatlarıyla (39.0743, -3.8325) günümüz doğu İspanya'sında belirtir. Kayıttaki coğrafi adlandırma, kelimesi kelimesine değil, önerilen tarihsel bir tanımlamadır; metin, kaleyi Yana Nehri üzerindeki Walaja eyaletinde gösterir ve Merda ile Toledo'ya giden yolları tanımlar.

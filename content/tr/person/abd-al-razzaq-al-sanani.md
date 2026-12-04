@@ -2,18 +2,18 @@
 id: person/abd-al-razzaq-al-sanani
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/abd-al-razzaq-al-sanani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/person/abd-al-razzaq-al-sanani.md}
 ---
 
 ## Özet
-Abd al-Razzaq ibn Hammam ibn Nafi' al-Himyari, onların özgür bırakılmış adamı Ebu Bekir el-San'ani, Yemen'i ezberleyen ve 'Al-Musannaf'ın yazarı, güvenilir ve eleştiri ile doğrulama alimleri arasında tanınmış bir hafiz, dokuzuncu sınıftan. İki yüz on bir yılda {cite:taqrib-al-tahdhib p.327} hayatını kaybetti.
+Abdul Razzaq bin Hammam bin Nafi' al-Himyari, onların özgür bırakılmış adamı Ebu Bekir el-San'ani, Yemen'in ezbercisi ve 'Al-Musannaf' kitabının yazarı, eleştiri ve doğruluk halkı arasında güvenilir ve ünlü hafiz, dokuzuncu sınıftan olup iki yüz on bir yılda vefat etti. {cite:taqrib-al-tahdhib p.327}.
 
 ## Disiplinin yaklaşık olarak tanımlanmasında
-İbn Hajar şöyle dedi: "Abdülrezzak bin Hammam ibn Nafi' al-Himyari, onların özgür Ebu Bekir el-San'ani: güvenilir, ezberci ve ünlü yazar, amcam ilerleyen yaşlarında değişti ve dokuzuncu yılından itibaren Şii oldu, 211 Hicri'de vefat etti" {cite:taqrib-al-tahdhib p.327}. Eleştiri ve övgü kitaplarının editörleri onu döneminin önde gelen alimleri arasında sayıyor; insanlar hakkında şu sözleri duyulur: "İmam Abd al-Razzaq ibn Hammam ibn Nafi' al-Himyari onların özgür kedarisidir, Musannaf'ın yazarı Ebu Bekir el-San'ani." El-Dhahabi onun hakkında şöyle demiştir: O, önde gelen şahsiyetlerden biridir, eserlerin yazarıdır {cite:thiqat-ibn-hibban p.25}.
+İbn Hajar şöyle dedi: "Abdülrezzak bin Hammam ibn Nafi' al-Himyari, onların özgür bırakılmış adamı Ebu Bekir el-San'ani: güvenilir, ezberleyen ve ünlü bir yazar. İlerleyen yıllarında kördü ve sonra din değiştirmeye başladı. Dokuzuncu yılından itibaren Şii oldu. 211 Hicri yılında öldü." {cite:taqrib-al-tahdhib p.327}. Eleştiri ve övgü kitaplarının editörleri onu zamanının önde gelen alimleri arasında sayıyor; rivayetçiler hakkında şu sözleri duyulur: "İmam Abdülrazzak bin Hammam ibn Nafi' al-Himyari, onların özgür Ebu Bekir el-San'ani, Musannaf'ın yazarı," ve el-Dhahabi onun hakkında şöyle demiştir: O, önde gelen şahsiyetlerden biridir, eserler yazmıştır {cite:thiqat-ibn-hibban p.25}.
 
 ## Sindh'teki Statüsü
-Abdülrazzak, Muammer ibn Reşid, İbn Jureyc ve Hicaz ile Yemen'in önde gelen şeyhlerinden eğitim almış, Tabi'in Tabiyi'si ile kayıtlı imamlar arasında bir bağ görevi görmüştür; Tarih el-Kabir'de, Mu'ammar'dan al-Zuhri'den, İbn Jurayj'dan Ata'dan ve İbn Abbas'tan gelen aktarım zincirleri birçok yerde bulunur {cite:tahdhib-al-kamal-mizzi}. El-Dhahabi, Siyar A'lam al-Nubala'da erdemini uzun bir biyografisinde belirtmiş ve onu Yemen'in bir âlimi olarak tanımlamıştır {cite:siyar-alam-nubala-abyari}.
+Abdülrezzak, Muammer ibn Raşid, İbn Jureyc ve Hicaz ile Yemen'in önde gelen şeyhlerinden eğitim aldı; Tabiyin Tabileri ile kayıtlı imamlar arasında bir bağ görevi gördü; El-Tarih el-Kabir'de, bu aktarım zincirleri birçok yerde Muammer'den el-Zuhri'den, İbn Jureyc'den Ata'dan ve İbn Abbas'tan geçmektedir {cite:tahdhib-al-kamal-mizzi}. El-Dhahabi, soyluların biyografisinde onun erdeminden bahsetmiş ve uzun bir biyografisinde onu Yemenli bir bilgin olarak tanımlamıştır {cite:siyar-alam-nubala-abyari}.
 
 ## Genç ziyaretçiler için
 Abdul Razzak Al-San'ani, Yemenli bir hadis imamı, hadisi derleyen ve büyük 'Musannaf'ı derlemiş ve önde gelen hadis âlimlerinin onu aldığı bir hadistir. Bu, ikinci yüzyılın en önemli aktarım zincirlerinden biridir.
@@ -22,3 +22,6 @@ Abdul Razzak Al-San'ani, Yemenli bir hadis imamı, hadisi derleyen ve büyük 'M
 - Taqrib al-Tahdhib, no. 4554 (İskenderiye Haritası, s. 327; "hayatının sonunda körlüğüm değişti" ifadesi, zayıf gösterimle birlikte incelemede korunmuştur.
 - Doğum yılı incelemede net okunmamıştır (çoğu yayın 126 Hicri yılında); burada kendisinden belirlenmemiştir.
 - "O Şiiydi" ifadesi, yaklaştırma metninin kendisiyle ilgili bir suçlamadır; eleştiri ve değişiklik literatürüyle sınırlıdır, ansiklopedi için bir yargı olarak değil.
+
+## İslami İçerik Ansiklopedisi'nde
+Kartta onu, 126 Hicri doğumlu Yemen'in büyük hafız ve alimi olan özgür adamları el-San'ani Ebu Bekir el-Himyari olarak tanımlar. Hicaz, Şam ve Irak'a seyahat etti ve yaklaşık on yedi bin hadisi ezberleyerek güvenilir hadis ezbercileri arasında yer aldı {cite:islamenc 108/10309}.

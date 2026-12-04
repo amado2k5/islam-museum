@@ -2,10 +2,14 @@
 id: person/al-banani-abd-al-rahman
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/al-banani-abd-al-rahman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/person/al-banani-abd-al-rahman.md}
 ---
 ## Özet
-Abd al-Rahman ibn Jad Allah al-Banani, Levant'tan bir alimdi ve Levant'taki 'Banan' köyüne atfedilir. 1198 Hicri (1783 M.S.) yılında öldü. {cite:mawsuat-a3lam-ulama-adaba}
+Abdul Rahman bin Jad Allah Al-Banani Al-Maghribi, bir hukukçu ve ilke âlimi olarak Mısır'a gelmiş ve Al-Azhar yakınlarında yaşamıştır. Nisbesi, Ifriqiya'daki Monastir köylerinden biri olan Banana'dandır. {cite:al-aalam vol. 3 p. 302}
 
-Müzenin biyografisiyle ilgili bilgileri başka bir şey belirtmemektedir ve ek bir kaynağa ihtiyaç vardır. Ölüm tarihi bir kaynaktan kaydedilmiştir, bu yüzden ikinci bir kaynak gereklidir.
+## Eserleri
+Al-Muhalla'nın fıkıh ilkeleriyle açıklanması üzerine iki cilt halinde bir yorum yazdı ve bu eser yayımlandı. {cite:al-aalam vol. 3 p. 302}
+
+## Ölümü
+El-Zerkali, doğumundan bahsetmeden 1198 Hicri (1784) yılında ölümünü kaydetmiştir. {cite:al-aalam vol. 3 p. 302}

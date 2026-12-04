@@ -2,8 +2,8 @@
 id: concept/diwan-fiqh
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/concept/diwan-fiqh.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/diwan-fiqh.md}
 ---
 ## Özet
 Ofis, isimlerin veya belgelerin kaydedildiği ve devletin işler, fonlar ve işçiler açısından haklarını korumak için oluşturulan belgelerin bulunduğu bir defterdir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8364}
@@ -22,3 +22,6 @@ Diwan katibi adalet ve yetkinlik ister, yasaları uygular, hakları yerine getir
 ## Yargıç'ın Diwanı ve diğerleri
 Hakimin diwanı, tutanaklar ve kayıtlar gibi kişilerin belgelerini içerir ve göreve başladığında ilk talep ettiği şey, halefi olan yargıca teslim edilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8371}
 Mektuplar Diwanı, diller yozlaştığında oluşturuldu; otoritedekiler hakkında etkileyici terimlerle yazmak için. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8371}
+
+## Daha ayrıntılı
+Vakfın doğuşu tam olarak tarihlendirilmiştir: Ömer ilk divanı 15 Hicri yılında (tamamlanmasının 20 Hicri olduğu söylenir) sipariş etti; o dönemde Ebu Hureyre Bahreyn'den beş yüz bin dirhem ile gelmiş ve bir sistem kurmak için Kadisiye ile Yarmuk'a ihtiyaç duymuştur. El-Velid bin Hişam ibn el-Muhira — Halid bin el-Velid veya Ahvaz'ın esir satrapı el-Harmazan'a göre — şöyle not etmişti: "Suriye'ye geldim ve krallarının bir divan kaydedip ona karşı asker topladığını gördüm." Ömer nüfus sayımının mucidi olarak soybilimciler Akil, Muhramah ve Cabir'i atadı ve bağışları İran soyundan değil, İslam'daki önceliklere göre düzenledi: Aişe ve İnananların Anneleri 12,000 dirhem ve Badriyyun 5.000 (Al-Baladhuri Futu; Al-Tabari 4/209).
