@@ -18,7 +18,7 @@ summary:
   id: "Sebuah hadits dalam Sahih Muslim, nomor 125, menyebutkan tentang perhitungan amal. Hadits ini menggabungkan daftar amal baik dan buruk dengan teks-teks yang menghitung, mencatat, menghapus, atau menimbang perbuatan tersebut."
 relations:
   - { type: part_of, target: passage/muslim-kitab-01 }
-  - { type: mentions, target: concept/hisab-al-hasanat-wal-sayyiat, sources: [source/sahih-muslim, source/hadith-api-fawazahmed0] }
+  - { type: mentions, target: concept/hisab-al-hasanat-wal-sayyiat, sources: [source/sahih-muslim, source/hadith-api-fawazahmed0, source/islamenc] }
 provenance: { layer: own-research, source: "fawazahmed0/hadith-api (Unlicense), edition ara-muslim, hadith 329 (book 1 hadith 236); matn excerpt of at most 55 words, honorific formulas left out", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "hisab-hadithapi-1" }
 sources: [source/sahih-muslim, source/hadith-api-fawazahmed0]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the hadith-api Arabic edition; label and summary are the museum's own words" }
