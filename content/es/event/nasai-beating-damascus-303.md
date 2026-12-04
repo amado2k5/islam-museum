@@ -2,11 +2,11 @@
 id: event/nasai-beating-damascus-303
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/nasai-beating-damascus-303.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/nasai-beating-damascus-303.md}
 ---
 ## Resumen
-Al-Nasa'i entró en Damasco habiendo compuesto sus Khasa'is sobre las virtudes de Ali ibn Abi Talib, esperando que Dios guiara con ello a quienes estaban alejados de él, pues los disidentes de Ali eran muchos allí {cite:tazkirat-al-huffaz j.2 p. 618}.
+Al-Nasa'i entró en Damasco habiendo compuesto sus Khasa'is sobre las virtudes de Alí ibn Abi Talib, esperando que Dios guiara por ello a quienes estaban distanciados de él, pues muchos eran los disidentes de Alí allí {cite:tazkirat-al-huffaz j.2 p. 618}.
 
-## Lo que sucedió
-Preguntado por Mu'awiya y los relatos sobre sus virtudes, respondió: «¿No le basta con salir cabeza con cabeza, sin ser preferido?»; y en otro relato: «No conozco ninguna virtud suya salvo "que Dios nunca le llene el vientre"»; tras lo cual siguieron pateándolo en la ingle hasta que lo sacaron de la mezquita, y luego fue llevado a al-Ramla {cite:tarikh-islam-dhahabi p. 109} {cite:wafayat-ayan i p. 26}.
+## ¿Qué pasó?
+Preguntado por Mu'awiya y los informes sobre sus virtudes, respondió: «¿No se conforma con enfrentarse cara a cara, sin ser preferido?» — y en otro informe: «No conozco ninguna virtud suya salvo «que Dios nunca llene su vientre»»; a lo que siguieron pateándole en la ingle hasta que fue sacado de la mezquita y luego llevado a al-Ramla {cite:tarikh-islam-dhahabi p. 109} {cite:wafayat-ayan i p. 26}.

@@ -2,14 +2,14 @@
 id: event/salah-al-din-mosul-581
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/salah-al-din-mosul-581.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/salah-al-din-mosul-581.md}
 ---
 ## Resumen
-En 581 H, Salah al-Din sitió Mosul. La hija del rey Nur al-Din, quien estaba casada con el gobernante de la ciudad, se ofreció a servirle y se sometió a su voluntad, pero él la devolvió sin obtener nada a cambio. Continuó el asedio a Mosul, y sus habitantes lucharon con valentía y se sacrificaron, por lo que él se retiró debido a la fortaleza de la ciudad {cite:shadharat-dhahab p. 748}.
+En 581 H Salah al-Din sitió Mosul. La hija del rey Nur al-Din, casada con el gobernante de la ciudad, vino a servirle y se sometió a él, pero él la envió de vuelta con las manos vacías. Sitió Mosul, y su gente dio su vida y luchó ferozmente, por lo que se retiró de ellos debido a la fortaleza de la ciudad {cite:shadharat-dhahab p. 748}.
 
 ## Mayyafariqin y la paz de Shahrazur
-Luego, marchó sobre Mayyafariqin y la tomó bajo un acuerdo de seguridad. Regresó a Mosul y la sitió nuevamente, hasta que se llegó a un acuerdo de paz: sus habitantes aceptarían que se mencionara su nombre en los sermones, su gobernante quedaría bajo su mando y Salah al-Din recibiría Shahrazur y sus fortalezas {cite:shadharat-dhahab p. 748}.
+Luego descendió sobre Mayyafariqin y la tomó por salvoconducto. Regresó a Mosul y la sitió de nuevo hasta que se acordó la paz: su pueblo haría leer la khutba por él, su gobernante estaría bajo su mando, y Salah al-Din recibiría Shahrazur y sus fortalezas {cite:shadharat-dhahab p. 748}.
 
 ## Enfermedad en Harran
-Después, continuó su marcha y enfermó; su enfermedad se agravó en Harran. Se difundieron rumores sobre su muerte, y perdió el cabello y la barba {cite:shadharat-dhahab p. 748}.
+Luego se marchó y cayó enfermo, y su enfermedad se agravó en Harran. Se difundieron rumores sobre su muerte, y se le cayeron la barba y el pelo {cite:shadharat-dhahab p. 748}.

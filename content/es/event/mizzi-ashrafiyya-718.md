@@ -2,11 +2,11 @@
 id: event/mizzi-ashrafiyya-718
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/mizzi-ashrafiyya-718.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/mizzi-ashrafiyya-718.md}
 ---
 ## Resumen
-Al-Mizzi asumió el cargo de shaykh de la Dar al-Hadith al-Ashrafiyya en Damasco en 718/1318, tras Ibn al-Shirishi {cite:tarikh-islam-dhahabi p. 491}, y fue Ibn Taymiyya quien había promovido su nombramiento {cite:tarikh-islam-dhahabi p. 492}.
+Al-Mizzi tomó el shaykhhood del Dar al-Hadith al-Ashrafiyya en Damasco en 718/1318 tras Ibn al-Shirishi {cite:tarikh-islam-dhahabi p. 491}, y fue Ibn Taymiyya quien trabajó para su nombramiento {cite:tarikh-islam-dhahabi p. 492}.
 
-## La condición establecida por el fundador
-La Ashrafiyya es un waqf cuyo fundador estipuló que su shaykh profesara la doctrina ash’ari; al-Mizzi escribió de su propia mano que él era un ash’ari, pero muchos adversarios dudaron de su sinceridad y sospecharon que había sido influenciado por Ibn Taymiyya {cite:encyclopaedia-of-islam-2 vol. 7 p. 240} {cite:tabaqat-shafiiyya-subki j.10 p. 398}. Cuando la escuela enfrentó dificultades, Ibn Taymiyya dijo: “Desde su fundación, nadie la ha dirigido con mayor apego a la condición establecida por el fundador que él” {cite:durar-kamina-jil-1993 4/458}; al-Mizzi continuó enseñando allí hasta su muerte {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
+## La condición del fundador
+El Ashrafiyya es un waqf cuyo fundador estipuló que su shaykh fuera Ash'ari en su credo; al-Mizzi escribió de su propio puño y letra que era un Ash'ari, pero muchos adversarios dudaban de su sinceridad y sospechaban que estaba siendo corrompido por Ibn Taymiyya {cite:encyclopaedia-of-islam-2 vol. 7 p. 240} {cite:tabaqat-shafiiyya-subki j.10 p. 398}. Cuando la escuela sufrió algo, Ibn Taymiyya dijo: 'Nadie la ha presidido desde que fue edificada más digna de la condición del fundador que él' {cite:durar-kamina-jil-1993 4/458}; al-Mizzi enseñó allí hasta su muerte {cite:encyclopaedia-of-islam-2 vol. 7 p. 240}.
