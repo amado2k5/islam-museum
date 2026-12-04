@@ -2,8 +2,8 @@
 id: person/ziaur-rahman
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ziaur-rahman.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ziaur-rahman.md}
 ---
 ## Resumen
 Ziaur Rahman (19 de enero de 1936 – 30 de mayo de 1981) fue un líder militar y político bangladesí que ejerció como sexto presidente de Bangladés desde 1977 hasta su asesinato en 1981. Oficial condecorado del Ejército de Pakistán, transmitió la declaración de independencia de Bangladés de Chittagong en marzo de 1971 y comandó un sector y la Fuerza Z en la Guerra de Liberación. Tras los tumultos de 1975 emergió como el hombre fuerte del país, asumió la presidencia en 1977, fundó el Partido Nacionalista de Bangladés (BNP) en 1978, restauró la política multipartidista y promovió la liberalización económica; su presidencia también alejó la constitución de Bangladés del laicismo hacia una visión islámica, una política estatal que el museo recoge como tal. Fue asesinado en un intento de golpe de Estado en Chittagong. Su viuda, Khaleda Zia, llegó a liderar el BNP y a desempeñar tres mandatos como primera ministra. {cite:wikipedia-ziaur-rahman-en} {cite:wikipedia-ziaur-rahman-ar}

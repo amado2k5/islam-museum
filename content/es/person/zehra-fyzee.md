@@ -2,8 +2,8 @@
 id: person/zehra-fyzee
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/zehra-fyzee.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/zehra-fyzee.md}
 ---
 ## Resumen
 Zehra Fyzee (1866 – 23 de diciembre de 1940) fue una escritora, dramaturga y editora india, la mayor de las tres hermanas Fyzee de Bombay. Destacada colaboradora de las revistas femeninas en urdu de principios del siglo XX, publicó sus artículos recopilatorios titulados Mazamin y una obra de teatro en 1921 y un libro sobre la salud de las mujeres en 1934, y como editora preparó los escritos tanto de sus hermanas como de su madre para la imprenta. {cite:wikipedia-zehra-fyzee-en} {cite:wikidata-zehra-fyzee}

@@ -2,12 +2,12 @@
 id: person/zuhayr-ibn-numayr-al-babi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/zuhayr-ibn-numayr-al-babi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/zuhayr-ibn-numayr-al-babi.md}
 ---
 ## Resumen
-Abu Abd al-Rahman Zuhayr ibn Numayr al-Babi fue un predicador cuya vida estuvo dedicada a la paciencia y la certeza, y que fue ayudado por la victoria y una firme posición. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le menciona en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], impreso número 513, secuencia 514, en las páginas 147 a 150. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/150}
+Abu Abd al-Rahman Zuhayr ibn Numayr al-Babi fue un predicador cuya vida estuvo dedicada a la paciencia y la certeza, y que fue ayudado por la victoria y una firme posición. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da un aviso en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], número impreso 513, secuencia 514, en las páginas 147 a 150. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/150}
 
 ## Paciencia y certeza
 Ahmad ibn Asim relata que Zuhayr dijo que este asunto no se completa salvo por dos cosas: paciencia y certeza: certeza sin paciencia no es completa, y paciencia sin certeza no es completa. Abu al-Darda les dio el ejemplo de dos labradores cavando la tierra, de modo que cuando uno se sienta el otro se sienta. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/147}
