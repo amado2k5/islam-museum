@@ -2,11 +2,11 @@
 id: place/mainz
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/mainz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/mainz.md}
 ---
 ## Vue d'ensemble
-Mayence est une ville d'Allemagne, et cette page se conforme aux informations du répertoire géographique allemand.
+Mayence est une ville d'Allemagne, et cette page conserve ce que le classement allemand a enregistré.
 
 ## Dans le iDAI.gazetteer
-L'iDAI.gazetteer de l'Institut archéologique allemand (n° 2052457) répertorie ce lieu sous le nom privilégié de « Mainz » [allemand], comme une localité ; son autorité de rattachement est « Mainz und Mainz-Bingen (Kreisfreie Stadt und Landkreis) », une unité administrative. On le trouve également sous les noms de « Mayence » [français], « Moguntiacum » [latin] et « ماينتس » [arabe]. Ses identifiants sont GeoNames 2874225, Pleiades 109169 et GND 4037124-4. {cite:idai-gazetteer 2052457}
+L'Institut archéologique allemand iDAI.gazetteer (numéro 2052457) recense ce lieu sous le nom préféré « Mayence » [en allemand], classé comme lieu habité ; le nom parent dans la hiérarchie est « Mayence et Mayence-Bingen (Kreisfreie Stadt und Landkreis) », qui est une unité administrative. D'autres noms incluent « Mayence » [français] ; « Moguntiacum » [latin] ; « Mayence » [arabe]. Les identifiants sont GeoNames 2874225, Pleiades 109169, GND 4037124-4. {cite:idai-gazetteer 2052457}

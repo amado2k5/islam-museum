@@ -2,8 +2,20 @@
 id: place/nahr-al-maymun
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/nahr-al-maymun.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/nahr-al-maymun.md}
 ---
-## Vue d'ensemble
-La rivière al-Maymun est une rivière située dans la région d'al-Sawad. Al-Baladhuri rapporte que le premier à la creuser fut un agent d'Umm Ja'far Zubayda bint Ja'far ibn al-Mansur, nommé Sa'id ibn Zayd, et que son embouchure se trouvait au village de Qaryat Maymun. Elle fut ensuite déviée sous le règne d'al-Wathiq, par Umar ibn Faraj al-Rakhkhaji. Elle fut nommée al-Maymun afin que la notion de bénédiction (al-yumn) ne se perde pas de son nom. {cite:futuh-buldan-maarif-1407 p.409}
+
+## Résumé
+Nahr al-Maymun est une rivière Sawad ; à al-Baladhuri, le premier à la creuser fut Sa'id ibn Zayd, agent d'um Ja'far Zubayda bint Ja'far ibn al-Mansur, son embouchure se trouvant dans un village appelé Qaryat Maymun ; elle fut redirigée à l'époque d'al-Wathiq par Umar ibn Faraj al-Rukhji, et nommée al-Maymun de peur que la mention de la félicité ne tombe de celle-ci.
+
+## Localisation et contexte
+Le musée enregistre la rivière parmi les cours d'eau Sawad du début de la période abbasside avec des coordonnées approximatives ; elle est attribuée dans le document à Futuh al-Buldan p. 409.
+
+## Dans les textes
+Aucun texte attesté dans ce dossier ; le dossier ne contient aucun fait extrait de livres, si bien que la rivière est décrite à partir du résumé du compte rendu tiré de Futuh al-Buldan {cite:futuh-buldan-maarif-1407}.
+
+## Notes de conservation
+- Le dossier ne contient ni faits ni citations ; la description ici repose sur le résumé du dossier et sa source enregistrée, à compléter lorsqu'un texte lu est disponible.
+- Les coordonnées de l'enregistrement sont approximatives, issues d'un passage d'enrichissement géographique automatisé.

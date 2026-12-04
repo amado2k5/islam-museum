@@ -2,11 +2,11 @@
 id: place/lawkand
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/lawkand.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/lawkand.md}
 ---
 ## Résumé
-Lawkand est une ville de Transoxiane de taille, de marchés et de commerce comparable à Halaward ; une ville peuplée et agréable. {cite:nuzhat-al-mushtaq-2002 p.488}
+Laukind est une ville au-delà de la rivière. Les expériences de Halaward en matière de grandeur, de marchés et de commerce sont une ville prospère et prospère. {cite:nuzhat-al-mushtaq-2002 p.488}
 
 ## Détails
-Al-Idrisi décrit Halaward comme une belle ville peuplée, animée par des marchés, le commerce et un va-et-vient incessant, et compare Lawkand à une ville similaire en termes de taille, de marchés et de commerce {cite:nuzhat-al-mushtaq-2002 p.488}. Le trajet de la petite ville de Ma'bar Arhan à Halaward se fait en deux étapes, de même qu'à Halbak. Halbak est une ville au sol fertile et à l'étendue agréable, parsemée de nombreux jardins et promenades, construite en terre et en gypse, avec de nombreux marchés et une population aisée ; c'est là que réside le sultan {cite:nuzhat-al-mushtaq-2002 p.488}. Lawkand se situe ainsi dans le voisinage de Halaward, sur la route de Mink.
+Al-Idrisi affirme que Halavard est une ville prospère et belle, avec des marchés et des commerces, à l'intérieur comme à l'extérieur, ainsi que la ville de Laukand par sa taille, ses marchés et ses commerces {cite:nuzhat-al-mushtaq-2002 p.488}. Du passage d'Arhan, qui est une petite ville, jusqu'à Halavard se trouvent deux étapes, et du passage jusqu'à Helbek, il y a deux étapes. Helbek est une belle ville, une région magnifique avec de nombreux vergers et parcs, construite de boue et de plâtre, de nombreux marchés et des habitants de Mayaseer, où réside le sultan. {cite:nuzhat-al-mushtaq-2002 p.488}. Lakand est situé dans le quartier de Halavard, sur la route de Mink et ses environs. La ville de Mink est un centre de la ville, avec un mur de pierre et de plâtre, et elle compte de nombreux bâtiments, marchés et beaucoup de monde. Elle est plus grande que Halbak, Khan et Karan, qui abritent de nombreux marchés, industries et bâtiments {cite:nuzhat-al-mushtaq-2002 p.488}.
