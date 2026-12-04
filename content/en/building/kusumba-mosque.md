@@ -17,3 +17,6 @@ The text opens with the saying that whoever builds a mosque for God, seeking God
 
 ## The slab's history
 In 1901 the slab was lying on the ground near the central portal of the mosque; the next year it was kept at the house of Khudī Munshī, and the fiche gives its present place as a private collection at Manda {cite:tei-epigraphie 24635}. The text is given after Abdul Karim, *Corpus of the Arabic and Persian Inscriptions of Bengal*, Dhaka 1992, p. 393, no. 209 {cite:tei-epigraphie 24635}.
+
+## Curatorial notes
+- The building record places the mosque at Naogaon (Wikidata Q13057540), while fiche 24635 and the slab's present location are at Manda; the prose follows the fiche's attested location, and the conflict is logged in the data-differences register.

@@ -13,7 +13,7 @@ Imamzadeh Jafar at Damghan, Iran, is listed in the Islamic Epigraphy Thesaurus a
 ## The cenotaph and its inscription
 Fiche 828 describes a wooden cenotaph measuring 3.20 × 1.78 × 1.60 m inside the mausoleum. It carries a cursive inscription in Arabic and Persian in two parts: one running around the cenotaph (A) and one on the other side of the door (B) {cite:tei-epigraphie 828}.
 
-Text A is religious. It strings together Qur'anic citations, among them the Throne Verse, and the call to ʿAlī; the fiche summarises in brackets, without transcribing, the names of fourteen chosen ones and their attributes. It ends with the cry that there is no youth but ʿAlī and no sword but Dhū l-Fiqār {cite:tei-epigraphie 828}.
+Text A is religious. It strings together Qur'anic citations, among them the Throne Verse, and the call to ʿAlī; the fiche summarises in brackets, without transcribing, the names of the chosen ones and their attributes. It ends with the cry that there is no youth but ʿAlī and no sword but Dhū l-Fiqār {cite:tei-epigraphie 828}.
 
 Text B is the maker's formula. It names master Niẓām al-Dīn, son of master ʿAlī, son of ʿAlī al-Najjār, as the maker of the work. It names master Muḥammad, son of a name that is lost, Ṣaffār Dāmaghānī, as the owner of and the one who strove for "this good work". It gives a month that is lost and the year as "four and sixty", with the hundreds restored in brackets as seven hundred {cite:tei-epigraphie 828}.
 
