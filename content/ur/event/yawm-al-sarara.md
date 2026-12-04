@@ -2,13 +2,24 @@
 id: event/yawm-al-sarara
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/yawm-al-sarara.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/event/yawm-al-sarara.md}
 ---
-## جائزہ
+## خلاصہ
+نام "یوم السراہ" ابن الاثیر کی کتاب "الکامل" میں آتا ہے، جو بنی وائل ابن زید ⁦(عوس)⁩ اور بنی مازن بن النجار ⁦(خزرج)⁩ کے درمیان جنگ کی خبر کے بعد آتا ہے، جس کا عنوان ہے "الحسین بن الاسلات کی جنگ۔" {cite:kamil-ibn-al-athir PDF pp. 497-498} یہ جگہ دن راز کو آزادانہ طور پر بیان نہیں کرتی، اور نہ ہی واقعہ کے کارڈ میں مذکور فریقین ⁦(بنو عمرو ابن عوف اور بنی اخرات)⁩ کا ذکر کرتی ہے۔
+
+## وہ جنگ جو آیات سے پہلے آئی تھی
+ابن الاثیر کا ذکر ہے کہ الحسین بن السلطان الوعلی نے بنی مازن کے ایک شخص سے لڑائی کی اور اسے قتل کر دیا، پھر اپنے خاندان کے پاس واپس چلا گیا، جہاں بنی مازن کے ایک گروہ نے اس کا پیچھا کیا اور اسے قتل کر دیا۔ {cite:kamil-ibn-al-athir PDF pp. 497-498} اس کے بھائی ابو قیس ابن السلت نے اپنے لوگوں کو جمع کیا اور بنو مازن کو بتایا کہ وہ لڑنے کے لیے تیار ہے۔ اوس اور خزراج میں سے کوئی پیچھے نہ رہ سکا، اور دونوں طرف کے جانی نقصان میں اضافہ ہوا۔ {cite:kamil-ibn-al-athir PDF pp. 497-498} ابو قیس نے اپنے بھائی کے قاتلوں کو قتل کر دیا، اور پھر اوس کو شکست ہوئی۔ {cite:kamil-ibn-al-athir PDF pp. 497-498}
+
+## آیات
+اس کے بعد آیات آتی ہیں: "راز کا دن اس کے قریب ترین سے بدتر ہے،" "جب کہا گیا تو موت تمہارے پیچھے آئی اور اسے تلاش کیا،" اور "تم میں نیزے ہیں، عقیدہ مضبوط ہے۔" {cite:kamil-ibn-al-athir PDF pp. 497-498}
+
+## پچھلا صفحہ متن
+
+### جائزہ
 السرارہ کا دن یثرب میں اسلام سے پہلے بنی عمرو ابن عوف اور بنی اخرات کے درمیان ایک جنگ تھی۔ ابن الاثیر اپنی رپورٹس صفحات 491 سے 496 پر پیش کرتے ہیں۔ {cite:kamil-ibn-al-athir p. 491-496}
 
-## بال
+### بال
 آج کل یہ بالوں سے متعلق ہے [[person/hassan-ibn-thabit|حسن بن ثابت]] ان میں ایک نظم ہے جو فخر کے ساتھ بنی النجار کی عزت افزائی کرتی ہے۔ اس میں ان کے اور [[person/qays-ibn-al-khatim|قیس ابن الخاتم]]. {cite:kamil-ibn-al-athir p. 491-496}
 
 یہ جنگ [[place/medina|شہر]]، جسے یثرب کہا جاتا تھا۔ یہ تاریخ تقریبا ہے اور الاوس اور خزراج کے زمانے کی ہے۔
