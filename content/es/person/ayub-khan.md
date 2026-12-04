@@ -2,8 +2,8 @@
 id: person/ayub-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ayub-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ayub-khan.md}
 ---
 ## Resumen
 El mariscal de campo Mohammad Ayub Khan (14 de mayo de 1907 – 19 de abril de 1974) fue un oficial y político paquistaní que ejerció como segundo presidente de Pakistán desde 1958 hasta su dimisión en 1969, siendo el presidente con más años en el cargo del país. Primer comandante en jefe nativo del Ejército de Pakistán (1951–1958), tomó la presidencia en el golpe militar de octubre de 1958, y su década en el poder es recordada como la "Década del Desarrollo" y criticada por concentrar riqueza y poder. No es el comandante afgano del mismo nombre que ganó la Batalla de Maiwand en 1880, sino que tiene su propia entrada en este museo. {cite:wikipedia-ayub-khan-en}

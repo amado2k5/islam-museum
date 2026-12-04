@@ -2,8 +2,8 @@
 id: person/asad-pasha-al-azm
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/asad-pasha-al-azm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/asad-pasha-al-azm.md}
 ---
 ## Visión general
 As'ad Pasha al-Azm (c. 1706 – marzo de 1758) fue el gobernador otomano de Damasco desde 1743 hasta su deposición en 1757, y la figura más destacada de la familia al-Azm, que ejerció el dominio sobre las provincias de la Siria otomana en la primera mitad del siglo XVIII. Se le recuerda por aplastar a los jenízaros de Damasco en 1746, por proteger la caravana del Hajj sirio año tras año y por construir el Palacio Azm en Damasco y el Kan As'ad Pasha, hitos de la arquitectura árabe del siglo XVIII. {cite:wikipedia-asad-pasha-al-azm-en} {cite:wikipedia-asad-pasha-al-azm-ar}

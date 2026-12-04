@@ -2,8 +2,8 @@
 id: person/atsiz-ibn-uwaq
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/atsiz-ibn-uwaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/atsiz-ibn-uwaq.md}
 ---
 ## Visión general
 Atsiz ibn Uwaq al-Khwarazmi, un comandante turco en el ejército del sultán Alp Arslan. Al-Salabi dice que el sultán lo envió al sur de Siria, donde tomó al-Ramla y Jerusalén de los fatimías, pero no pudo tomar Ascalón, la puerta de Egipto. {cite:dawlat-uthmaniyya-salabi p.30}

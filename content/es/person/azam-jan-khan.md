@@ -2,8 +2,8 @@
 id: person/azam-jan-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/azam-jan-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/azam-jan-khan.md}
 ---
 
 Mir Azam Jan Khan (alrededor de 1870 – 10 de septiembre de 1933) fue Kan de Kalat desde diciembre de 1931 hasta su muerte. Nació de Khudadad Khan — su madre era una Gichki — y sirvió durante el reinado de su padre como comandante del regimiento de artillería de Kalat. Cuando los británicos depusieron a su padre en 1893 y le ofrecieron el trono vacante, él lo rechazó en palabras que las fuentes han mantenido así: "¿Un padre en prisión y en el exilio, y su hijo en el trono vacante?" Compartió en cambio el exilio de su padre, estuvo retenido durante un tiempo en Loralái y, tras su liberación, sirvió como asistente del agente político en Zhob. En 1922 su hermano Mahmud Khan II lo envió a gobernar Makran como nazim, y cuando Mahmud cayó gravemente enfermo en 1920 ya había sido incorporado, con la aprobación británica, para administrar el Estado, cargo que desempeñó durante unos diecisiete meses. {cite:wikipedia-azam-jan-khan-en} {cite:wikipedia-azam-jan-khan-ur} {cite:wikidata-azam-jan-khan}
