@@ -1,12 +1,20 @@
 ---
 id: building/dayr-marsarjis
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/building/dayr-marsarjis.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-60, source: "al-Umari, Masalik al-Absar, the entry on Dayr Marsarjis with the editor's note (PDF pp. 341-343; printed p. 304 as cited on the earlier page)" }
 ---
-## نظرة عامة
-يقع دير مارسرجس فوق مدينة تبعد ثلاثة فرساخ، على قمة جبل مرتفع يمكن رؤيته من عدة فرساخ. {cite:umari-masalik-1924 p. 304}
+## موجز
+يقع دير مرسرجس فوق بلدة تبعد ثلاثة فراسخ، على قلة جبل عالٍ يظهر للناظر من عدة فراسخ. {cite:umari-masalik-1924 p. 304} {cite:umari-masalik-1924 PDF pp. 341-343} والمسح يطبع اسم البلدة «بل»، وفي الخبر اللاحق في الإدخال نفسه يُنسب الراوي إلى «البلد»، فلعلها بلد، لكن النص لا يقول ذلك صراحة.
 
 ## وصف العمري
-عند بوابتها شجرة لا يعرف أحد نوعها. أوراقها لا تتساقط أبدا، وتثمر كالثمار كاللوز. يقترح العمري أن هذه هي الشجرة التي قال ابن وحشية إنها الوحيدة من نوعها في العالم. على جبلها توجد زرزور لا تغادر منها ولا يصطاد، وفي أودياتها العديد من الثعابين التي تمنع الناس من صيدها ليلا. {cite:umari-masalik-1924 p. 304}
+يروي العمري عن الخالدي أن على باب الدير شجرة لا يعرف أحد ما هي، لا يسقط ورقها عند سقوط ورق الشجر، ولها ثمرة تشبه اللوز. {cite:umari-masalik-1924 p. 304} {cite:umari-masalik-1924 PDF pp. 341-343} وفي جبله من الزرازير شيء عظيم لا تفارقه صيفاً ولا شتاء ولا يُقدر على صيد شيء منها، وفي شعاب الجبل أفاع كثيرة تمنع من صيد طيره ليلاً. {cite:umari-masalik-1924 PDF pp. 341-343} ويضيف الخالدي أن في أوديته حصى على شكل اللوز لا تغادره. {cite:umari-masalik-1924 PDF pp. 341-343}
+
+ويقول العمري من عنده إنه لعل هذه الشجرة هي التي ذكرها ابن وحشية، وقال إنها في الدنيا واحدة لا ثانية لها. {cite:umari-masalik-1924 p. 304} {cite:umari-masalik-1924 PDF pp. 341-343}
+
+## حكاية الرجل من آل الفرات
+ينقل الخالدي عن الخبّاز البلدي أن رجلاً من آل الفرات، أديباً شاعراً، تولى بلدهم واصطفاه، فرأى الدير يوماً وسأله عنه فوصفه له، فأحب أن يراه. فخرجا إليه في شتاء متصل المطر، فوجدا في الجبل غدراناً ملأت الحُفر، فلما صعدا سطح الهيكل فكّر ساعة ثم أنشده شعراً قاله في الدير، وفي الشعر وصف لهيكل مشرف على السهل والجبل. {cite:umari-masalik-1924 PDF pp. 341-343} ولا تُنقل الأبيات هنا.
+
+## تنبيه
+يقول المحقق في حاشيته إن هذا الدير غير الذي سمّاه ياقوت «دير ماسرجيس»، وكذلك البكري. {cite:umari-masalik-1924 PDF pp. 341-343}
