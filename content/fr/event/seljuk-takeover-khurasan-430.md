@@ -2,15 +2,15 @@
 id: event/seljuk-takeover-khurasan-430
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/seljuk-takeover-khurasan-430.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/seljuk-takeover-khurasan-430.md}
 ---
 ## Vue d'ensemble
-En Jumada al-Akhira 430 H, les Seldjoukides prirent le Khurasan et le Jibal, ainsi que le texte l’indique, selon Ibn al-Jawzi, et [[person/masud-ibn-mahmud|Mas’ud ibn Mahmud Subuktakin]] s’enfuit. [[person/tughril-beg|Tughrulbeg]], son frère Dawud et d’autres des fils de Mikail prirent possession des terres et divisèrent leurs régions périphériques. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
+Le dernier vendredi de 430 H, les Seldjoukides prirent le Khorasan et les montagnes, comme mentionné dans le texte, selon Ibn al-Jawzi, et [[person/masud-ibn-mahmud|Masoud bin Mahmoud Subtakin]] Évadez-vous. [[person/tughril-beg|Tughrlebek]], son frère David et d'autres issus des fils de Michael s'emparèrent des terres et divisèrent leurs régions périphériques. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
 
-## Par la suite
-En 432 H, Mas’ud retourna à Ghazna, et Tughrulbeg retourna à Nishapur. Les Ghuzz prirent le contrôle de l’ensemble du Khurasan. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
+## Après ça
+En 432 H, Mas'ud retourna à Ghazni, et Tughril Beg retourna à Nishapur. Les Ghuz capturèrent tout le Khorasan. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
 
-Ibn al-Jawzi décrit les excès des Ghuzz, qui dépassèrent toutes les limites, et mentionne leurs meurtres et leurs attaques contre de nombreux scribes et autres. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
+Ibn al-Jawzi décrit ce qui semblait à propos d'al-Ghawz comme franchissant toutes les frontières, mentionnant leurs meurtres de personnes et leurs attaques contre de nombreux scribes et autres. {cite:muntazam-ibn-al-jawzi j.8 p.400, 413}
 
-Un point d’interrogation figure à côté d’un des noms dans le texte cité, ce qui indique que l’information n’est pas certaine et nécessite une source supplémentaire.
+Il y a un point d'interrogation à côté de l'un des noms dans le texte cité, donc cela n'est pas confirmé ; la période nécessite une source supplémentaire.

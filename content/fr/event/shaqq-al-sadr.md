@@ -2,25 +2,25 @@
 id: event/shaqq-al-sadr
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/event/shaqq-al-sadr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/shaqq-al-sadr.md}
 ---
 
 ## Résumé
-Un épisode rapporté par Muslim d'après Anas : Gabriel apparut au [[person/muhammad|Prophète]] alors qu'il était enfant et jouait avec d'autres garçons au pays des [[place/bilad-banu-sad|Banu Sa'd]]. Il lui ouvrit la poitrine, en retira un caillot et lava son cœur dans un bassin d'or rempli d'eau de Zamzam avant de le remettre à sa place {cite:mubarakpuri-raheeq p.57} {cite:sahih-muslim 1/92}. *Le Nectar Scellé* situe cet événement durant sa quatrième ou cinquième année. Suite à cela, [[person/halima-al-sadiyya|Halima]], inquiète pour lui, le ramena à sa mère {cite:mubarakpuri-raheeq p.56} {cite:mubarakpuri-raheeq p.57}.
+Un incident raconté par Muslim depuis Anas : que Gabriel est venu [[person/muhammad|Le Prophète]] Et c'est un garçon qui joue avec les garçons dans [[place/bilad-banu-sad|La terre de Bani Saad]], alors il se brisa le cœur et extraisit une sangsue, puis la lava dans un récipient doré avec de l'eau de Zamzam et la remit à sa place {cite:mubarakpuri-raheeq p.57} {cite:sahih-muslim 1/92}. Le nectar scellé le place dans la quatrième ou cinquième année après la naissance, et après cela, j'ai eu peur pour lui [[person/halima-al-sadiyya|Halima]] Je l'ai rendu à sa mère {cite:mubarakpuri-raheeq p.56} {cite:mubarakpuri-raheeq p.57}.
 
-## Le compte
-L'auteur rapporte le récit de Muslim, d'après Anas ibn Malik. Gabriel vint à lui alors qu'il jouait avec les garçons, le saisit, le jeta à terre, lui ouvrit la poitrine, en retira le cœur et en enleva un caillot, déclarant que c'était la part de Satan. Puis il le lava dans un bassin d'or rempli d'eau de Zamzam, le referma et le ramena à sa place {cite:mubarakpuri-raheeq p.57} {cite:sahih-muslim 1/92}. Les garçons coururent vers sa mère nourricière, annonçant la mort de Muhammad, et ils le trouvèrent livide {cite:mubarakpuri-raheeq p.57} {cite:sahih-muslim 1/92}.
+## Le roman
+L'auteur présente la narration de Muslim d'Anas ibn Malik : Gabriel est venu vers lui alors qu'il jouait avec les garçons, l'a saisi et l'a frappé, provoquant la fende de son cœur. Il a extrait le cœur et en extreurt un caillot, disant que c'était la part du diable de lui. Puis il le lava dans un bòl doré avec de l'eau de Zamzam, puis le rendit à sa mère et le remit à sa place {cite:mubarakpuri-raheeq p.57} {cite:sahih-muslim 1/92}. Les garçons vinrent chercher sa place, disant que Muhammad avait été tué, alors ils l'accueillirent avec un teint pâle. {cite:mubarakpuri-raheeq p.57} {cite:sahih-muslim 1/92}.
 
-## Quand c'est arrivé
-L'auteur situe l'événement durant sa quatrième ou cinquième année de vie, ce qui concorde avec l'avis de la plupart des biographes. En note de bas de page, il précise que le récit d'Ibn Ishaq suggère plutôt que l'événement eut lieu durant sa troisième année {cite:mubarakpuri-raheeq p.56} {cite:ibn-hisham-sira 1/164-165}.
+## Quand es-tu tombé ?
+L'auteur affirme que cela s'est produit la quatrième ou cinquième année suivant sa naissance, ce que la majorité des biographes estiment, et il note dans la note de bas de page que le contexte du récit d'Ibn Ishaq exige que cela se soit produit la troisième année {cite:mubarakpuri-raheeq p.56} {cite:ibn-hisham-sira 1/164-165}.
 
-## Son effet
-Après cet incident, Halima craignit pour le garçon jusqu'à ce qu'elle le ramène à sa mère. Il resta avec sa mère jusqu'à ce qu'il atteigne l'âge de six ans {cite:mubarakpuri-raheeq p.57} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:ibn-hisham-sira 1/168}.
+## Son impact
+Halima craignit pour le garçon après cet incident jusqu'à ce qu'elle le ramène à sa mère, où il resta avec lui jusqu'à l'âge de six ans {cite:mubarakpuri-raheeq p.57} {cite:talqih-fuhum-ahl-al-athr p.7} {cite:ibn-hisham-sira 1/168}.
 
 ## Notes pour les chercheurs
-- Cet incident fait partie des récits d'événements survenus dans l'invisible que les biographes rapportent sous forme de narration. Le musée le relaie d'après le livre et sa source hadithique, sans en vérifier le sens.
-- Il existe une divergence d'opinions quant à l'année où cela s'est produit, comme indiqué ci-dessus : la troisième année selon le récit d'Ibn Ishaq, et la quatrième ou la cinquième année selon la plupart des biographes.
+- L'incident fait partie des rapports invisibles présentés par les biographes sous forme de récit ; le musée le cite tiré du livre et de sa source hadith, sans en vérifier la signification.
+- L'année où le désaccord confirmé ci-dessus s'est produit (la troisième selon le contexte d'Ibn Ishaq, la quatrième ou cinquième selon les chercheurs généraux des biographies).
 
 ## Pour les jeunes visiteurs
-Les biographies du Prophète racontent que, lorsqu'il était enfant et qu'il était nourri par Halima, un ange lui apparut et lava son cœur avec l'eau de Zamzam. Halima, inquiète pour lui, le ramena ensuite à sa mère à La Mecque.
+La biographie raconte que le Prophète, alors qu'il était enfant, était allaité par sa nourrice Halimah ; un roi vint le voir et lui lava le cœur avec de l'eau de Zamzam. Halima craignit ensuite pour lui et le ramena auprès de sa mère à La Mecque.

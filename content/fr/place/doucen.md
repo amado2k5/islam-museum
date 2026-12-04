@@ -2,11 +2,20 @@
 id: place/doucen
 lang: fr
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-fr-2026-11-19, source: content/en/place/doucen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/place/doucen.md}
 ---
-## Vue d'ensemble
-Pléiades indique seulement qu'il s'agit d'un lieu ancien cité dans l'Atlas de Barrington, carte 34, carré D3, sous le nom de «Doucen». {cite:pleiades 334540}
 
-## Dans le répertoire des Pléiades
-Pléiades, le répertoire géographique ouvert des lieux antiques, mentionne ce lieu sous le titre de « Doucen » (Pléiades n° 334540), classé comme fort, avec une activité attestée de 30 av. J.-C. à 640 apr. J.-C. Il n'y est fait mention d'aucun autre nom. {cite:pleiades 334540}
+## Résumé
+Doucen est une ville d'Algérie ; elle ne figure d'aucune attestation dans les sources arabes médiévales vérifiées pour ce paquet, si bien que la page repose sur les archives de la gazette conservées dans les archives du musée.
+
+## Cadre et contexte
+Le registre du musée indique le lieu comme une ville en Algérie avec des coordonnées approximatives (34.5975, 5.1031) selon Wikidata ; le fichier est vide — la recherche par paquets n'a trouvé « al-Dusan » qu'une seule fois, à l'intérieur du verbe « tadwsunu » signifiant passer par-dessus, et non la ville.
+
+## Dans les textes
+Aucun texte arabe médiéval dans le fichier d'information. Le journal des Pléiades indique le lieu sous le numéro 334540 {cite:pleiades 334540}, et le registre du musée l'identifie avec l'élément Wikidata Q3037852 {cite:wikidata Q3037852}.
+
+## Notes de conservation
+- Le dossier est entièrement vide ; aucun nom arabe ni translittération n'est documenté dans les sources vérifiées.
+- Les coordonnées sont un point représentatif provenant de Wikidata nécessitant une vérification humaine.

@@ -2,11 +2,11 @@
 id: event/daraqutni-ilal-dictation-360
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/daraqutni-ilal-dictation-360.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/daraqutni-ilal-dictation-360.md}
 ---
 ## Résumé
-Abu Mansur Ibrahim ibn al-Hasan ibn Hamdan al-Sayrafi, un érudit dont les enseignements étaient très répandus et qui souhaitait compiler un *mu’allal musnad*, avait établi une séance hebdomadaire à laquelle al-Daraqutni assistait ; al-Daraqutni y exposait les défauts des *hadiths* en se basant sur ses propres notes, tandis qu’Abu Bakr al-Barqani les transcrivait et qu’al-Daraqutni lui dictait les *’ilal*, jusqu’à ce qu’un grand nombre d’entre elles soient ainsi consignées {cite:muntazam-ibn-al-jawzi j.7 p.183}.
+Abu Mansur Ibrahim ibn al-Hasan ibn Hamdan al-Sirafi, un érudit renommé qui souhaitait composer le Maqil de Musaida, passait une semaine à assister à al-Daraqatni ; al-Daraqatni écrivait les erreurs des hadiths dans ses carnets, tandis qu'Abu Bakr al-Barqani les transmettait, et al-Daraqatni lui dictait la lamentation, jusqu'à ce que beaucoup en ressortent {cite:muntazam-ibn-al-jawzi j.7 p.183}.
 
-## Comment le *Kitab al-’Ilal* a vu le jour
-Abu Mansur est décédé avant que le projet ne soit achevé, et c’est ainsi qu’al-Barqani a transmis les propos d’al-Daraqutni – c’est le *Kitab al-’Ilal* que l’on attribue à al-Daraqutni et dont les gens font le récit {cite:muntazam-ibn-al-jawzi j.7 p.183}. Al-Barqani a déclaré : al-Daraqutni m’a dicté les *’ilal* de mémoire ; quiconque souhaiterait comprendre ce que cela signifie, qu’il consulte le *Kitab al-’Ilal* afin de découvrir ce que savaient les *huffaz* {cite:tarikh-islam-dhahabi p.103}.
+## Comment est sorti le livre des Ilal
+Abu Mansur mourut avant d'être achevé, alors Al-Barqani transmit les paroles d'Al-Daraqutani — c'est-à-dire le livre d'ilal raconté par des habitants d'Al-Daraqutani {cite:muntazam-ibn-al-jawzi j.7 p.183}. Al-Barqani a dit : Al-Piraqni est mon espoir pour l'Ilal de mémoire ; et quiconque veut savoir ce que cela signifie, qu'il lise le livre de l'Ilal pour savoir quel est le catalyseur {cite:tarikh-islam-dhahabi p.103}.

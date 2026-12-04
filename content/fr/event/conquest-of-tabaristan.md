@@ -2,11 +2,11 @@
 id: event/conquest-of-tabaristan
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/conquest-of-tabaristan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/conquest-of-tabaristan.md}
 ---
 ## Vue d'ensemble
-al-Baladhuri rapporte qu’Uthman nomma [[person/said-ibn-al-as|Sa’id ibn al-As]] gouverneur de Kufa en 29 H. Le noble de Tus lui adressa une lettre, ainsi qu’à [[person/abd-allah-ibn-amir|Abd Allah ibn Amir]], gouverneur de Basra, les invitant à se rendre au Khorasan, à la condition qu’il ferait de l’un des deux le roi de cette région, selon qui l’emporterait. Ibn Amir y arriva le premier, et Sa’id mena une expédition contre [[place/tabaristan|Tabaristan]]. {cite:futuh-buldan-maarif-1407}
+Al-Baldhuri raconte qu'Othman a nommé [[person/said-ibn-al-as|Saeed bin Al-As]] à Koufa en l'an 29 H. Le patriarcat lui écrivit à Tus et à [[person/abd-allah-ibn-amir|Abdullah bin Amir]], gouverneur de Bassorah, et les invita au Khorasan à condition qu'il nomme un roi victorieux. Le fils d'Amir arriva le premier, et Sa'id lança un raid [[place/tabaristan|Tabaristan]]. {cite:futuh-buldan-maarif-1407}
 
 ## La campagne
-On raconte qu’[[person/hasan-ibn-ali|al-Hasan]] et [[person/husayn-ibn-ali|al-Husayn]], fils d’Ali, l’accompagnèrent lors de cette campagne. On dit également qu’il mena cette expédition sans qu’aucune lettre ne lui parvienne. Il prit les villes de Tumaysa et Namana, et conclut la paix avec le roi de Jurjan, moyennant deux cent mille dirhams. {cite:futuh-buldan-maarif-1407}
+On dit que [[person/hasan-ibn-ali|Al-Hassan]] و [[person/husayn-ibn-ali|Al-Hussein]] Les fils d'Ali étaient avec lui pendant la campagne. On dit aussi qu'il l'attaqua sans recevoir de message. Il prit Tomisa et Manmana et fit la paix avec le roi de Gorjan en échange de deux cent mille dirhams. {cite:futuh-buldan-maarif-1407}

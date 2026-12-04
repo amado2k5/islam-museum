@@ -2,11 +2,11 @@
 id: event/dahhak-takes-kufa-127
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/dahhak-takes-kufa-127.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/dahhak-takes-kufa-127.md}
 ---
 ## Vue d'ensemble
-Selon le récit d’al-Khayyat, lorsque la Syrie fut pacifiée pour [[person/marwan-ibn-muhammad|Marwan ibn Muhammad]], celui-ci envoya Ibn Hubayra comme gouverneur de l’Irak. [[person/abdallah-ibn-umar-ibn-abd-al-aziz|Abd Allah ibn Umar ibn Abd al-Aziz]], le gouverneur de Kufa, conclut la paix avec [[person/al-dahhak-ibn-qays-al-shaybani|al-Dahhak ibn Qays al-Shaybani]], le chef des Kharijites, selon laquelle al-Dahhak conserverait ce qu’il avait conquis à Kufa et dans ses environs, tandis qu’Ibn Umar aurait le contrôle de Wasit, Maysan, Tustar, al-Ahwaz et Fars. {cite:tabari-khayyat-part2 p.641}
+Dans le roman « Les Sœurs », lorsque la Syrie s'est installée [[person/marwan-ibn-muhammad|Marwan bin Mohammed]], envoya Ibn Hubayrah pour devenir gouverneur de l'Irak. [[person/abdallah-ibn-umar-ibn-abd-al-aziz|Abdullah bin Omar bin Abdulaziz]], le gouverneur de Koufa, fit la paix avec [[person/al-dahhak-ibn-qays-al-shaybani|Al-Dhahk ben Qais Al-Shaybani]], l'émir des Kharijites, à condition que Dahhak reçoive ce qu'il avait saisi de Kufa et de ses terres environnantes, et qu'Ibn Umar reçoive Wasit, Maysan, Sattar, Ahvaz et Fars. {cite:tabari-khayyat-part2 p.641}
 
-## Les combats
-Al-Dahhak prit le contrôle de Mossoul en Dhu al-Qa’da. Ensuite, il affronta Ibn Hubayra à Ghazza pendant plusieurs jours; certains de ses chefs furent tués et les Kharijites furent mis en déroute. Mansur ibn Jumhur rassembla les habitants de Kufa et les affronta, puis Ibn Hubayra les vainquit et revint à Kufa, chassant les Kharijites de la ville. {cite:tabari-khayyat-part2 p.642} {cite:tabari-khayyat-part2 p.643}
+## Combat
+Al-Khukk prit le contrôle de Mossoul à Dhu al-Qaïda. Puis Ibn Hubayrah combattit à Gaza pendant plusieurs jours, tua certains de ses chefs et vainquit les Kharijites. Mansur ibn Jumhar rassembla les habitants de Koufa, les combattit, et Ibn Hubayrah les vainquit, puis se rendit à Koufa et expulsa les Kharijites. {cite:tabari-khayyat-part2 p.642} {cite:tabari-khayyat-part2 p.643}

@@ -2,15 +2,15 @@
 id: event/sariyya-of-qutba-to-khatham
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/sariyya-of-qutba-to-khatham.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/sariyya-of-qutba-to-khatham.md}
 ---
 
 ## Résumé
-Une expédition que le Prophète envoya en Safar de l’an 9 H, sous le commandement de [[person/qutba-ibn-amir|Qutba ibn Amir ibn Hadida]] al-Ansari, contre un clan des [[group/khathum|Khath’am]] dans la région de Tabala, près de Turbah {cite:mubarakpuri-raheeq p. 426}.
+Un raid envoyé par le Prophète à Safar en l'an 9 H [[person/qutba-ibn-amir|Qutbah bin Amir bin Hudaydah]] Al-Ansari, à une tribu de [[group/khathum|Khatham]] Dans la région de Tabala, près de Torbah {cite:mubarakpuri-raheeq p. 426}.
 
-## Cette expédition
-Qutba partit avec vingt hommes montés sur dix chameaux qu’ils chevauchaient à tour de rôle ; il lança l’attaque et ils combattirent avec acharnement jusqu’à ce que le nombre de blessés devienne important des deux côtés — Qutba tua ceux qu’il tua — et les musulmans ramenèrent à Médine le bétail, les femmes et les moutons {cite:mubarakpuri-raheeq p. 426}.
+## Le raid
+Qutba partit avec vingt hommes sur dix chameaux, chevauchant alternativement ; ils lancèrent le raid et combattirent férocement jusqu'à ce que le nombre de blessés des deux côtés augmente — Qutba fut tué — et que les musulmans chassèrent le bétail, les femmes et les moutons dans la ville {cite:mubarakpuri-raheeq p. 426}.
 
 ## Pour les jeunes visiteurs
-Qutba — l’un des premiers Ansar — mena un petit détachement, dont la moitié se déplaçait à dos de chameau et l’autre à pied, à tour de rôle ; ils combattirent avec acharnement dans le sud de la péninsule et retournèrent à Médine.
+Qutbah — l'un des premiers partisans — dirigea une petite bande à cheval, à moitié à cheval sur des chameaux et à tour à tour à pied ; ils combattirent férocement dans la partie sud de la péninsule puis retournèrent en ville.

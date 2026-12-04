@@ -2,14 +2,26 @@
 id: event/conquest-of-amorium
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/conquest-of-amorium.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/conquest-of-amorium.md}
 ---
+
 ## Vue d'ensemble
-En 223 H, al-Mu’tasim partit à la tête d’une campagne contre le territoire des Byzantins, après avoir éliminé Babak. Certaines sources indiquent également 224 H ou 222 H. {cite:tabari-tarikh-abu-al-fadl j.9 p.57} Toutes les sources s’accordent toutefois à dire qu’il prit Amorium.
+Amorium est une ville des terres byzantines. Le rédacteur en chef de l'édition d'al-Bayan wa'l-Tabyin indique dans une note de bas de page que [[person/al-mutasim|al-Mu'tasim]] le raidèrent en 223 en raison de la captivité des Alides et de leur appel à l'aide, et que sa conquête fut l'une des plus grandes conquêtes de l'islam. {cite:bayan-tabyin-harun-khanji-1998 PDF pp. 694-695} Ibn Khurdadhbih, dans al-Masalik wa'l-Mamalik, désigne la conquête d'Amorium comme « le célèbre conte ». {cite:masalik-mamalik-ibn-khurdadhbih PDF pp. 261-262}
 
-## Le récit d’al-Suyuti
-Selon al-Suyuti, al-Mu’tasim prit la ville par la force des armes, y fit périr trente mille personnes et en captura le même nombre. Il ajoute que les astrologues avaient prédit un mauvais présage, mais que la victoire s’est produite malgré leurs prédictions. Abu Tammam aurait alors déclaré à ce sujet : « L’épée est plus fiable que les livres. » {cite:tarikh-khulafa-minhaj-1434 p. 522-523}
+## Note de la rédaction
+La note de bas de page de l'édition d'al-Bayan wa'l-Tabyin dit : « Amorium : une ville des terres byzantines, pillée par al-Mu'tasim en 223 à cause de la captivité des Alides et de leur appel à l'aide ; la conquête d'Amorium fut l'une des plus grandes conquêtes de l'islam. » {cite:bayan-tabyin-harun-khanji-1998 PDF pp. 694-695} C'est le commentaire de l'éditeur, pas celui d'al-Jahiz.
 
-## Le récit d’al-Mas’udi
-Selon al-Mas’udi, al-Mu’tasim établit son camp sur la rive ouest du Tigre, le lundi, deux jours après le début du mois de Jumada al-Ula 223 H. Ashnas était à l’avant-garde, Itakh commandait l’aile droite et Ja’far ibn Dinar, le tailleur, l’aile gauche. L’armée entra par la Route de la Sécurité, tandis qu’al-Afshin emprunta la Route d’al-Hadath. Les troupes vainquirent le roi. Le patricien Lawi se rendit auprès d’al-Mu’tasim et lui remit Amorium. Al-Mu’tasim y resta quatre jours, pendant lesquels il fit démolir et incendier la ville. {cite:muruj-al-dhahab p. 449-450}
+## In Ibn Khurdadhbih
+Ibn Khurdadhbih, décrivant les forteresses frontalières de la Syrie et de la Jazira, affirme que Zibatra fut ruinée à l'époque d'al-Mu'tasim, qu'elle servait à partir vers le territoire ennemi « jusqu'à la conquête d'Amorium, le célèbre récit », et que lorsque al-Mu'tasim atteignit son site, il y fit construire des forteresses à sa place et à proximité. {cite:masalik-mamalik-ibn-khurdadhbih PDF pp. 261-262}
+
+## Texte antérieur de cette page
+
+### Vue d'ensemble
+al-Mu'tasim entreprit une campagne vers le pays des Byzantins en 223 H, après avoir tué Babak. On dit aussi 224 H ou 222 H. {cite:tabari-tarikh-abu-al-fadl j.9 p.57} Les récits suivants s'accordent à dire qu'il prit Amorium.
+
+### Le récit d'al-Suyuti
+al-Mu'tasim l'a pris par l'épée, en tua trente mille personnes et en fit prisonnier le même nombre. al-Suyuti dit que les astrologues jugèrent ce présage malchanceux, donc la victoire allait à l'encontre de ce qu'ils avaient dit, et qu'Abu Tammam répondit à ceci : « L'épée est plus véridique que les livres. » {cite:tarikh-khulafa-minhaj-1434 p. 522-523}
+
+### Le récit d'al-Mas'udi
+al-Mas'udi raconte qu'al-Mu'tasim campa sur la rive ouest du Tigre lundi, deux nuits après le début de Jumada al-Ula en 223 H, avec Ashnas à l'avant-garde, Itakh à l'aile droite et Ja'far ibn Dinar le tailleur à gauche. Il entra par la Route de la Sécurité, et al-Afshin par la Route d'al-Hadath, et il vainquit le roi. Le patricien Lawi vint lui voir et lui remit Amorium, et al-Mu'tasim resta quatre jours, démolissant et brûlant. {cite:muruj-al-dhahab p. 449-450}

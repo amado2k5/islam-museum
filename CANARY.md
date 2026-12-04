@@ -333,6 +333,7 @@ open a new block on top with the new version and today's date.
 - The translation importer crashed with a NameError on any record whose numbers were compared, because the digit-script comparison added on 3 December used the unicodedata module without importing it. The import line now includes it; no page content changes.
 
 ### Data
+- 150 pages in French (event, place), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 pages in French (concept, event, person), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 pages in French (person), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - The gh-harvest hadith pages are now all published: 696 packets of Arabic passage pages for the hadith collections are on the site, the last 459 of them landed today; each page states the collection and number, the book, the named graders' grades and, where it agrees, HadeethEnc's own grade, with no hadith wording copied.

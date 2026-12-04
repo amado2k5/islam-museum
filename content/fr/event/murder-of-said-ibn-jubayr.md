@@ -2,13 +2,23 @@
 id: event/murder-of-said-ibn-jubayr
 lang: fr
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/murder-of-said-ibn-jubayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/murder-of-said-ibn-jubayr.md}
 ---
 ## Vue d'ensemble
-En 94 H, al-Hajjaj fit exécuter Sa’id ibn Jubayr, qui avait rejoint la révolte d’Abd al-Rahman ibn Muhammad ibn al-Ash’ath. {cite:tabari-tarikh-abu-al-fadl j.6 p.487} {cite:tabari-tarikh-abu-al-fadl j.6 p.488}
+En 94 H, al-Hajjaj a été tué [[person/said-ibn-jubayr|Sa'id ibn Jubayr]], qui avait rejoint la révolte de [[person/abd-al-rahman-ibn-muhammad-ibn-al-ashath|Abd al-Rahman ibn Muhammad ibn al-Ash'ath]]. {cite:tabari-tarikh-abu-al-fadl j.6 p.487} {cite:tabari-tarikh-abu-al-fadl j.6 p.488}
 
-Les données ne vont pas plus loin. Les détails de ce récit nécessitent une source supplémentaire.
+## Dans Khalifa ibn Khayyat
+[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] place l'assassinat de Sa'id ibn Jubayr dans l'an 95 : dans ce pays, al-Hajjaj ibn Yusuf tua Sa'id ibn Jubayr, et al-Hajjaj lui-même mourut la même année. {cite:tarikh-khalifa-umari-1985 p. 307} L'année est donc contestée entre les deux comptes, et cette page ne fait pas de choix entre eux.
 
-## Selon Khalifa ibn Khayyat,
-[[person/khalifa-ibn-khayyat|Khalifa ibn Khayyat]] situe l’exécution de Sa’id ibn Jubayr en 95 H : cette année-là, al-Hajjaj ibn Yusuf fit exécuter Sa’id ibn Jubayr, et al-Hajjaj lui-même mourut la même année. {cite:tarikh-khalifa-umari-1985 p. 307}
+## De la révolte à l'arrestation, à Ibn al-Jawzi
+Ibn al-Jawzi dit dans Sifat al-Safwa que Sa'id ibn Jubayr faisait partie des récitateurs du Coran qui se sont soulevés contre al-Hajjaj, et qu'il était présent à Dayr al-Jamajim. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552} Lorsque les hommes d'Ibn al-Ash'ath furent battus, il s'enfuit et atteignit La Mecque. Après longtemps, Khalid ibn Abd Allah al-Qasri, qui était gouverneur d'al-Walid ibn Abd al-Malik à La Mecque, le captura et l'envoya à al-Hajjaj. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552}
+
+Il raconte d'Abu Husayn qu'il était venu voir Sa'id à La Mecque et lui avait dit que Khalid arrivait et qu'il craignait pour lui, donc qu'il devait partir. Sa'id répondit qu'il avait fui jusqu'à ce qu'il ait honte devant Dieu. Abu Husayn répondit qu'il pensait que Sa'id était, comme sa mère l'avait nommé, heureux. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552} Khalid vint, fit appel à lui et le prit avec lui. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552}
+
+Yazid ibn Abd Allah raconte qu'ils se rendirent voir Sa'id lorsqu'il fut amené et le trouvèrent à l'aise avec une petite fille sur ses genoux, qui regarda ses chaînes et pleura. Ils le raccompagnèrent jusqu'à la porte du pont, où les gardes demandèrent des garants par crainte qu'il ne se noie, et Yazid fut l'un de ceux qui garantirent sa défense. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552}
+
+## Des rumeurs rapportées à son sujet
+Dawud ibn Abi Hind raconte que lorsque al-Hajjaj le s'empara, Sa'id dit qu'il pensait qu'il serait tué. Il dit que lui et deux compagnons avaient prié lorsqu'ils avaient trouvé la douceur de la prière, puis avaient demandé le martyre ; ses deux compagnons l'avaient accordée, et il attendait la sienne. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552} Umar ibn Sa'id raconte qu'il pria lorsqu'il fut appelé à être tué, et que son fils pleura. Il demanda pourquoi le garçon pleurait et répondit : quelle est la survie de ton père après cinquante-sept ans. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552}
+
+Al-Hasan relate son échange avec al-Hajjaj. Al-Hajjaj dit : tu es le misérable, fils de Kusayr. Il répondit : non, je suis Sa'id ibn Jubayr, et ma mère connaissait mon nom mieux que toi. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552} Interrogé au sujet du Prophète, il a dit qu'il était le maître des enfants d'Adam, l'élu, le meilleur de ceux qui restent et de ceux qui sont partis. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552} Interrogé au sujet d'Abu Bakr, il a dit qu'il était le Siddiq, calife du Messager de Dieu, qui est mort loué, a vécu heureux et a suivi le chemin de son Prophète sans changement. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552} Interrogé sur Umar, il répondit qu'il était le Faruq, choisi par Dieu et Son Messager, qui suivait le chemin de ses deux compagnons. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552} Interrogé au sujet d'Uthman, il répondit que c'était lui qui avait été tué injustement, qui avait équipé l'armée de la misère et creusé le puits de la Roumah, ainsi que le Messager du gendre de Dieu par l'intermédiaire de deux filles. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552} Interrogé au sujet d'Ali, il a dit qu'il était le Messager du cousin de Dieu, le premier à embrasser l'islam, le mari de Fatima et le père d'al-Hasan et d'al-Husayn. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552} Al-Hajjaj lui demanda alors ce qu'il avait dit de lui, et Sa'id répondit qu'il se connaissait mieux. Il le pressa de s'exprimer, et Sa'id répondit que dans ce cas, ils le pleureraient plutôt que ne lui plairaient pas. Interrogé de nouveau, il demanda à être excusé, mais on lui refusa. Il déclara alors qu'il savait qu'al-Hajjaj s'opposait au Livre de Dieu. Ici, les pages qui se disent se rompent. {cite:sifat-al-safwa-tartusi-2012 PDF pp. 551-552}
