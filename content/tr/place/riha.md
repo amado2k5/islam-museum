@@ -2,20 +2,23 @@
 id: place/riha
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/riha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/riha.md}
 ---
-## Özet
-Al-Idrisi'ye göre, Riha, Ürdün Vadisi'nin en güzel bölgelerinden biridir; Amta ve Beisan ile Ürdün Vadisi bölgesinde en yüksek verim veren Nil Nehri bulunur. {cite:nuzhat-al-mushtaq-2002 p. 356}
 
-Zagher Gölü'nde, küçük gemiler Zaghar ve Al-Dara'dan Riha ve vadinin diğer bölgelerine tahıl ve çeşitli hurma taşır. {cite:nuzhat-al-mushtaq-2002 p. 355}
+## Sonuç
+Riha, Amta ve Beisan ile birlikte Ürdün Vadisi'nin en güzel bölgelerinden biri olan bir kasabadır. Ürdün Vadisi'nin en yüksek verimleri Nil Nehri'dir ve halkı Al-Sawd'a daha yakındır; Zughr'a iki gün, Kudüs'e ise bir adım uzaklıktadır. Yaqut, burayı Levant'taki Ürdün Vadisi'ndeki güçlülerin şehri olarak tanımlar.
 
-Riha'dan Zughr'a iki günlüğüne, oradan [[place/jerusalem|Kudüs]] 'e bir etap. {cite:nuzhat-al-mushtaq-2002 p. 355}
+## Konum ve bağlam
+Mississive gezisinde, Ürdün Vadisi toprakları ve ovaların tarımı betimlemeleri arasında bir koku görülür. Yaqut, Mu'jam al-Buldan'da bahseder: Levant'taki Ürdün Vadisi'nde bir şehir, Kudüs'ten bir şövalye için bir güne eşdeğerdir ve İbn Battuta'nın da belirttiği gibi, çevresi Yahudilerin yaşadığı Kızıl Kum Tepesi'nin bulunduğu yerdir.
 
-Riha, Ürdün Vadisi'nden üç mil uzaklıktadır ve Kudüs'ten vadiye giden güzergah bir gündür; vadiden önce Briha'dan geçer. {cite:nuzhat-al-mushtaq-2002 p. 361}
+## Metinlerde
+El-İdrisi şöyle der: "Ve bir rüzgardan küçük bir rüzgara, iki gün" {cite:nuzhat-al-mushtaq-2002 p. 355}, ve "Ve rüzgardan Kudüs'e bir sahne vardır." {cite:nuzhat-al-mushtaq-2002 p. 355}, ve "bahsedilen Rija, Ürdün Vadisi, Amta ve Bisan'ın en güzel yerlerinden biri, Nil Vadisi topraklarındaki en yüksek verim veren yerdir ve halkı koyu tenli, hatta karanlığa daha yakınlar." {cite:nuzhat-al-mushtaq-2002 p. 356}.
+Yaqut şöyle der: "Burası Ürdün topraklarının vadisindeki güçlülerin şehri." {cite:mujam-al-buldan-sader-1995 vol. 1 p. 164}.
+İbn Battuta şöyle der: "Kudüs ve Ariha yakınlarında, Kızıl Kum Tepesi olarak bilinen bir yer Yahudiler tarafından çevrilidir." {cite:rihla-ibn-battuta-1958 p. 61}.
 
-El-İdrisi, Ürdün bölgesindeki en büyük şehirlerin Tiberias olduğunu ve merkezleri arasında Samiriye, Nablus, Beisan, Riha ve Zaghar'ın yer aldığını belirtir. {cite:nuzhat-al-mushtaq-2002 p. 377}
-
-Yaqut al-Hamawi, Eriha'yı Levant'taki Ürdün Vadisi'nde güçlülerin şehri olarak tanımlar ve bir zamanlar Kudüs'ten uzaktı. {cite:mujam-al-buldan-yaqut p. 214}
-
-Yaqut, Zagher Gölü'nün kötü bir göl olduğunu, batı Ürdün'de Yeriko yakınlarında bulunduğunu ve onu ne hayvan sağlayacak ne de hayvan ürettiği bir göl olarak tanımlar. {cite:mujam-al-buldan-yaqut p. 485}
+## Araştırmacılar İçin Notlar
+- Yazılı kaynaklar: Nuzhat al-Mushtaq, Kahire baskısı 2002, OCR metni; Mu'jam al-Buldan, 1995 baskısı, iç sayfa dizinleriyle; ve İbn Battuta'nın yolculuğu, 1958 baskısı, taranmış metin.
+- Müze kayıtlarında Riha, Batı Şeria'daki Eriha koordinatlarıyla (31.856, 35.463) belirtilmiştir; bu tanımlama, Yaqut'un burayı Ürdün Vadisi'nde olarak tanımlamasıyla uyumludur ve adı İbn Battuta'nın tanımında açıkça belirtilmiştir.
+- Anket metninde, "Wurija", "Nilej" ve "Kızıl Kum Tepesi" ve ölçümün yazımları alıntıda göründüğü şekilde korunmuştur.

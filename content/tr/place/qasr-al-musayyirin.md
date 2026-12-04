@@ -2,12 +2,21 @@
 id: place/qasr-al-musayyirin
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/place/qasr-al-musayyirin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/place/qasr-al-musayyirin.md}
 ---
-## Özet
-Liderler Sarayı, Basra'da bulunan ve Abdülrahman bin Ziyad'a ait bir saraydır. Saray içinde bir saraydır, ardından [[person/ubayd-allah-ibn-ziyad|Ubeyd Allah ibn Ziyad'ın sarayı]] ve yanında bir 'Jawsq' bulunmaktadır. {cite:futuh-buldan-maarif-1407}
 
-Kaynak, [[person/al-hajjaj-ibn-yusuf|Abdulrahman ibn Muhammed ibn el-Eşat ile dışarı çıkan el-Hacac'ın çocuklarının ona gittiklerini ve onların orada hapsedildiğini belirtir. {cite:futuh-buldan-maarif-1407}]]
+## Sonuç
+Yolcular Sarayı, Basra'da Abd al-Rahman ibn Ziyad'a ait bir saraydı; Hacılar, Abd al-Rahman ibn Muhammed bin Ash'ath al-Kindi ile birlikte dışarı çıkanların soyundan gelerek onları orada hapsetmişlerdir. Burası bir sarayın içinde yer alan bir saraydır, ardından yanında bir jusq bulunan Ubayd Allah ibn Ziyad'ın sarayı vardır.
 
-Ek bir kaynağa ihtiyacı var.
+## Konum ve bağlam
+Qasr al-Masirin fi Futuh al-Buldan, Abdullah ibn Ziyad valileri döneminde Basra'nın kaleleri ve konutları hakkında haberlerde yer almaktadır; isimleri, yoldaşları ve oraya yerleşenlerin akıbetleri listelenmiştir.
+
+## Metinlerde
+Kaderinden bahseder: "Liderlerin sarayı Abd al-Rahman bin'e aitti" {cite:futuh-buldan-maarif-1407 p. 495}.
+Bu dönemde, İbn el-Eş'at'ın takipçileri olan el-Haccac, ardından Ubeydullah ibn Ziyad'ın sarayı ve yanında bir grup hapsedildi {cite:futuh-buldan-maarif-1407 p. 495}.
+
+## Araştırmacılar İçin Notlar
+- Yayınlanmış kaynak: Futuh al-Buldan, Al-Ma'arif Vakfı baskısı 1407 Hicri / 1987 M.S., tarama için OCR metin; basılı sayfa numaraları.
+- Müze kaydı konumu yaklaşık olarak Basra'ya yerleştirir (yaklaşık bölge-merkez yerleşimi; tam yer bulunmamıştır) ve metin hesaplarında Basra'yı doğrulamaktadır; kayıttaki yaklaşık konum metinle kesin olarak doğrulanmamıştır.
