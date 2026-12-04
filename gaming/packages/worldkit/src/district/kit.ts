@@ -3,7 +3,7 @@
 // courtyard houses, pointed arches, brick and plaster, glazed domes). They are a visual vocabulary, not a
 // reconstruction of any named building.
 import type { Rng } from "@im/kernel/prng";
-import { BOX_NO_BOTTOM, BOX_SIDES, MeshBuilder, frame, subFrame, toWorld, type Frame, type MeshData, type Rgb, type Vec3 } from "../mesh";
+import { BOX_ALL, BOX_NO_BOTTOM, BOX_SIDES, MeshBuilder, frame, subFrame, toWorld, type Frame, type MeshData, type Rgb, type Vec3 } from "../mesh";
 
 export type MaterialId = "plaster" | "brick" | "ashlar" | "roof" | "glaze" | "startile" | "wood" | "lattice" | "litwindow" | "fabric" | "paving" | "earth" | "field" | "grass" | "canalwater";
 
@@ -139,30 +139,127 @@ export function arcade(b: MeshBuilder, f: Frame, x0: number, y0: number, length:
   for (let i = 0; i < n; i++) archPanel(b, f, x0 + i * w, y0, w, height, w * 0.72, spring, depth, color, revealColor, 8, riseScale);
 }
 
-/** A flat roof with a parapet: outer walls rise `ph` above the roof, with inner faces and a rim. Local box footprint. */
+/** A deterministic per-roof value in [0, 1): neighbouring wings dress differently without threading an rng through. */
+const roofHash = (cx: number, cz: number, w: number, d: number, y: number, salt: number): number => {
+  const s = Math.sin(cx * 12.9898 + cz * 78.233 + w * 37.719 + d * 11.135 + y * 5.553 + salt * 0.6180339) * 43758.5453;
+  return s - Math.floor(s);
+};
+
+/** The solid runs of [-half, half] once scupper gaps are cut every `period` from `phase`. */
+const scupperRuns = (half: number, gap: number, period: number, phase: number): Array<[number, number]> => {
+  const out: Array<[number, number]> = [];
+  let cur = -half;
+  for (let k = -128; k <= 128; k++) {
+    const c = phase + k * period;
+    const a = c - gap / 2;
+    const b = c + gap / 2;
+    if (a > half) break;
+    if (b < -half) continue;
+    if (a > cur) out.push([cur, Math.min(a, half)]);
+    cur = Math.max(cur, b);
+  }
+  if (cur < half) out.push([cur, half]);
+  return out.filter(([a, b]) => b - a > 0.15);
+};
+
+/** A flat roof with a parapet: a thicker wall with a rounded coping and scupper gaps, a deck with a slight
+ * fall and straw patches, palm beam ends under the coping, and a fixture or two chosen by the roof's hash. */
 export function parapetRoof(set: MeshSet, f: Frame, cx: number, cz: number, w: number, d: number, y: number, ph: number, wall: Rgb, roofTint: Rgb): void {
-  const t = 0.32;
+  const t = 0.45;
+  const cap = 0.15;
   const roof = set.of("roof", f);
   const pl = set.of("plaster", f);
+  const wd = set.of("wood", f);
   const hx = w / 2 - t;
   const hz = d / 2 - t;
   const P = (x: number, yy: number, z: number): Vec3 => toWorld(f, cx + x, yy, cz + z);
-  roof.quad(P(-hx, y, hz), P(hx, y, hz), P(hx, y, -hz), P(-hx, y, -hz), roofTint, cx - hx, cz - hz);
+  // The deck: three strips with a shallow fall toward the front (+z), so the roof is never one flat plane.
+  const fall = 0.14;
+  const dy = (z: number): number => y + 0.04 - (fall * (z + d / 2)) / d;
+  const strips = 3;
+  for (let s = 0; s < strips; s++) {
+    const z0 = -d / 2 + (d * s) / strips;
+    const z1 = -d / 2 + (d * (s + 1)) / strips;
+    roof.quad(P(-w / 2, dy(z1), z1), P(w / 2, dy(z1), z1), P(w / 2, dy(z0), z0), P(-w / 2, dy(z0), z0), roofTint, cx - w / 2, cz - z1);
+  }
+  // Straw and worn patches, a hand's breadth above the deck and following its fall.
+  for (let k = 0; k < 3; k++) {
+    const h1 = roofHash(cx, cz, w, d, y, 11 + k);
+    const px = (h1 - 0.5) * (w - 3.4);
+    const pz = (roofHash(cx, cz, w, d, y, 31 + k) - 0.5) * (d - 3.0);
+    const pw = 1.3 + roofHash(cx, cz, w, d, y, 51 + k) * 1.6;
+    const pd = 1.0 + roofHash(cx, cz, w, d, y, 71 + k) * 1.1;
+    const pc = scale(roofTint, h1 > 0.5 ? 0.86 : 1.12);
+    const y1 = dy(pz + pd / 2) + 0.03;
+    const y0 = dy(pz - pd / 2) + 0.03;
+    roof.quad(P(px - pw / 2, y1, pz + pd / 2), P(px + pw / 2, y1, pz + pd / 2), P(px + pw / 2, y0, pz - pd / 2), P(px - pw / 2, y0, pz - pd / 2), pc);
+  }
   const inner = scale(wall, 0.82);
-  // Inner parapet faces (they look inward).
-  pl.quad(P(hx, y, hz), P(-hx, y, hz), P(-hx, y + ph, hz), P(hx, y + ph, hz), inner, 0, y);
-  pl.quad(P(hx, y, -hz), P(hx, y, hz), P(hx, y + ph, hz), P(hx, y + ph, -hz), inner, 0, y);
-  pl.quad(P(-hx, y, -hz), P(hx, y, -hz), P(hx, y + ph, -hz), P(-hx, y + ph, -hz), inner, 0, y);
-  pl.quad(P(-hx, y, hz), P(-hx, y, -hz), P(-hx, y + ph, -hz), P(-hx, y + ph, hz), inner, 0, y);
-  // Rim.
+  const rim = scale(wall, 1.04);
+  const top = y + ph;
   const ox = w / 2;
   const oz = d / 2;
-  const top = y + ph;
-  const rim = scale(wall, 1.04);
-  pl.quad(P(-ox, top, oz), P(ox, top, oz), P(hx, top, hz), P(-hx, top, hz), rim);
+  const ox2 = w / 2 + 0.07;
+  // Scuppers: gaps cut every few metres along the front and back parapet faces.
+  const period = 3.3 + Math.floor(roofHash(cx, cz, w, d, y, 7) * 3) * 0.45;
+  const phase = -hx + roofHash(cx, cz, w, d, y, 5) * period * 2;
+  const runs = scupperRuns(hx, 0.55, period, phase);
+  // Inner parapet faces (they look inward); the short sides stay whole.
+  for (const [a, b] of runs) {
+    pl.quad(P(b, y, hz), P(a, y, hz), P(a, y + ph, hz), P(b, y + ph, hz), inner, 0, y);
+    pl.quad(P(a, y, -hz), P(b, y, -hz), P(b, y + ph, -hz), P(a, y + ph, -hz), inner, 0, y);
+  }
+  pl.quad(P(hx, y, -hz), P(hx, y, hz), P(hx, y + ph, hz), P(hx, y + ph, -hz), inner, 0, y);
+  pl.quad(P(-hx, y, hz), P(-hx, y, -hz), P(-hx, y + ph, -hz), P(-hx, y + ph, hz), inner, 0, y);
+  // Rim, with the same scupper gaps on the front and back.
+  for (const [a, b] of runs) {
+    pl.quad(P(a, top, oz), P(b, top, oz), P(b, top, hz), P(a, top, hz), rim);
+    pl.quad(P(b, top, -oz), P(a, top, -oz), P(a, top, -hz), P(b, top, -hz), rim);
+  }
   pl.quad(P(ox, top, oz), P(ox, top, -oz), P(hx, top, -hz), P(hx, top, hz), rim);
-  pl.quad(P(ox, top, -oz), P(-ox, top, -oz), P(-hx, top, -hz), P(hx, top, -hz), rim);
   pl.quad(P(-ox, top, -oz), P(-ox, top, oz), P(-hx, top, hz), P(-hx, top, -hz), rim);
+  // The coping: a low cap overhanging the rim, its front and back pieces keeping the scupper gaps open and
+  // running on into the corners; the short sides fill between them.
+  const copeC = scale(wall, 1.1);
+  for (const [i, [a, b]] of runs.entries()) {
+    const a2 = i === 0 ? -ox2 : a - 0.06;
+    const b2 = i === runs.length - 1 ? ox2 : b + 0.06;
+    const mx = (a2 + b2) / 2;
+    const len = b2 - a2;
+    pl.box(f, cx + mx, top, cz + (d / 2 - 0.2), len, cap, 0.6, copeC, BOX_ALL, 1);
+    pl.box(f, cx + mx, top, cz - (d / 2 - 0.2), len, cap, 0.6, copeC, BOX_ALL, 1);
+  }
+  for (const sx of [1, -1]) {
+    pl.box(f, cx + sx * (w / 2 - 0.2), top, cz, 0.6, cap, d - 1.0, copeC, BOX_ALL, 1);
+  }
+  // Palm beam ends under the coping on the two walls the beams bear on, on the larger roofs only.
+  if (Math.min(w, d) >= 7) {
+    const beamY = y + ph - 0.14;
+    const beamC = scale(roofTint, 0.55);
+    const alongZ = w >= d;
+    const span = alongZ ? w : d;
+    const n = Math.max(1, Math.floor((span - 2 * t - 1) / 2.3));
+    for (let i = 0; i <= n; i++) {
+      const u = -span / 2 + t + 0.8 + ((span - 2 * t - 1.6) * i) / Math.max(1, n);
+      for (const s of [1, -1]) {
+        if (alongZ) wd.box(f, cx + u, beamY, cz + s * (hz - 0.15), 0.34, 0.18, 0.5, beamC, BOX_SIDES, 1);
+        else wd.box(f, cx + s * (hx - 0.15), beamY, cz + u, 0.5, 0.18, 0.34, beamC, BOX_SIDES, 1);
+      }
+    }
+  }
+  // A fixture or two, chosen by the roof's hash: a vent pot or a stair-house bulkhead on the larger roofs.
+  if (Math.min(w, d) >= 6) {
+    const pick = roofHash(cx, cz, w, d, y, 17);
+    const ix = (roofHash(cx, cz, w, d, y, 19) - 0.5) * (w - 3.6);
+    const iz = (roofHash(cx, cz, w, d, y, 23) - 0.5) * (d - 3.6);
+    const base = dy(iz);
+    if (pick < 0.4) {
+      pl.cylinder(f, cx + ix, base, cz + iz, 0.22, 0.26, 0.7, 8, scale(wall, 0.9), true, scale(wall, 0.7));
+    } else if (pick < 0.62) {
+      pl.box(f, cx + ix, base - 0.05, cz + iz, 1.5, 1.9, 1.5, scale(wall, 0.95), BOX_SIDES, 1);
+      roof.quad(P(ix - 0.85, base + 1.9, iz + 0.85), P(ix + 0.85, base + 1.9, iz + 0.85), P(ix + 0.85, base + 1.9, iz - 0.85), P(ix - 0.85, base + 1.9, iz - 0.85), roofTint);
+    }
+  }
 }
 
 /** One rectangular wing: walls from below ground to parapet top, plus its flat roof. */

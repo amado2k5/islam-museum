@@ -14,7 +14,7 @@ use, so a piece stands exactly where its procedural shape stood. An original, ge
 palette as golden_age_buildings.py and golden_age_mosque.py — not reconstructions; prototype only, historical
 review pending.
 """
-import math, os, sys
+import math, os, random, sys
 import bpy
 
 argv = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
@@ -38,6 +38,10 @@ M = {k: mat(k, v) for k, v in {
     'lattice': (.45, .34, .24), 'gold': (.85, .66, .26), 'water': (.05, .3, .32), 'earth': (.72, .62, .48),
     'paving': (.9, .84, .72), 'field': (.7, .8, .45), 'grass': (.6, .7, .5), 'canalwater': (.05, .3, .32),
     'litwindow': (.95, .75, .35), 'prop': (.6, .5, .4), 'foliage': (.4, .6, .3),
+    # Roof dressing: names ending in a digit collapse onto the game's own material on reading (roof1 -> roof),
+    # so the straw patches and the darker beam ends keep their own baked colours inside the roof and wood kinds.
+    'roof1': (.8, .7, .5), 'roof2': (.62, .55, .42), 'brick2': (.62, .42, .3),
+    'fabric70': (.88, .78, .55), 'plaster2': (.78, .73, .63),
 }.items()}
 
 def clear():
@@ -145,19 +149,216 @@ def doorw(parts, x, z, w=1.15, h=2.15, wallmat='ashlar'):
     box(parts, x, z - 0.02, 0, w + 0.5, h + 0.4, 0.16, M[wallmat])
     box(parts, x, z - 0.12, 0, w, h, 0.08, M['darkwood'])
 
-def parapet(parts, cx, cz, w, d, y, wall='plaster', roof='roof'):
-    """The flat roof's parapet and cap, as wing()/parapetRoof draw it: a low wall round the edge, roof tint on top."""
-    t = 0.4
-    box(parts, cx, cz + d / 2 - t / 2, y, w, 0.85, t, M[wall])
-    box(parts, cx, cz - d / 2 + t / 2, y, w, 0.85, t, M[wall])
-    box(parts, cx + w / 2 - t / 2, cz, y, t, 0.85, d - 2 * t, M[wall])
-    box(parts, cx - w / 2 + t / 2, cz, y, t, 0.85, d - 2 * t, M[wall])
-    box(parts, cx, cz, y + 0.85, w - 2 * t, 0.12, d - 2 * t, M[roof])
+# ---- Roof dressing -----------------------------------------------------------------------------------------------
+# The roofs the district's houses wear: a thicker parapet with a rounded coping and scupper gaps, a deck with a
+# slight fall and plaster-and-straw patches, palm beam ends under the coping, and a few fixtures — a stair-house,
+# a skylight, a vent pot, a reed shade, a drying rack, jars, a pigeon coop, a ladder to the roof. Original and
+# generic, in the kit's palette; the footprint, the anchors and the doors do not move.
 
-def wingg(parts, cx, cz, w, d, h, wall='plaster', roof='roof', door_front=True, windows=True):
-    """A plain wing like kit.ts wing(): plaster block from y=-1.2 to h+0.85, parapet and roof cap, front door."""
-    box(parts, cx, cz, -1.2, w, h + 0.85 + 1.2, d, M[wall])
-    parapet(parts, cx, cz, w, d, h, wall, roof)
+_RV = [0]  # wingg's deterministic variant counter: the pieces are built in a fixed order, so roofs vary by place.
+
+def _runs(lo, hi, gap, period, phase):
+    """The sub-intervals of [lo, hi] left when drainage gaps of `gap` width are cut every `period` from `phase`."""
+    out, cur = [], lo
+    k = math.floor((lo - phase) / period)
+    while True:
+        c = phase + k * period
+        a, b = c - gap / 2, c + gap / 2
+        if a > hi:
+            break
+        if b >= lo:
+            if a > cur:
+                out.append((cur, min(a, hi)))
+            cur = max(cur, b)
+        k += 1
+    if cur < hi:
+        out.append((cur, hi))
+    return [(a, b) for a, b in out if b - a > 0.15]
+
+def parapet(parts, cx, cz, w, d, y, wall='plaster', roof='roof', rv=0):
+    """The flat roof's parapet: a thicker wall with a rounded coping, scupper gaps on the front and back
+    faces, and the roof tint along the coping's top — as the district's roofs carry them."""
+    t, ph = 0.5, 0.95
+    # The front (+z) and back (-z) walls carry the scuppers; the short sides stay whole.
+    period = 3.3 + (rv % 3) * 0.45
+    phase = cx - w / 2 + 1.6 + (rv % 5) * 0.35
+    runs = _runs(cx - w / 2 + t, cx + w / 2 - t, 0.55, period, phase)
+    for sz in (1, -1):
+        zc = cz + sz * (d / 2 - t / 2)
+        zcop = cz + sz * (d / 2 - 0.24)
+        for a, b in runs:
+            box(parts, (a + b) / 2, zc, y, b - a, ph, t, M[wall])
+            # The coping: a low rounded cap along the parapet's top, overhanging a hand's width, with
+            # the same scupper gaps (narrowed by the overhang) so the drains still run through it.
+            box(parts, (a + b) / 2, zcop, y + ph, b - a + 0.12, 0.16, 0.6, M[roof], bevel=0.05)
+    for sx in (1, -1):
+        box(parts, cx + sx * (w / 2 - t / 2), cz, y, t, ph, d - 2 * t, M[wall])
+        box(parts, cx + sx * (w / 2 - 0.24), cz, y + ph, 0.6, 0.16, d - 1.15, M[roof], bevel=0.05)
+
+def _deck_y(cx, cz, x, z, y, fall, d):
+    """The roof deck's height at a point: it falls `fall` toward the front (+z) and is never flat."""
+    return y + 0.86 - fall * ((z - (cz - d / 2)) / d) + 0.012 * math.sin(x * 1.7 + z * 2.3)
+
+def roof_deck(parts, cx, cz, w, d, y, rv):
+    """The roof's walked surface: a shallow fall toward the front, in baked vertex colour, with a few
+    plaster-and-straw patches and the odd worn darker bay."""
+    fall = 0.14
+    nx, nz = 4, 3
+    me = bpy.data.meshes.new('roof-deck')
+    verts, faces = [], []
+    for j in range(nz + 1):
+        z = cz - d / 2 + d * j / nz
+        for i in range(nx + 1):
+            x = cx - w / 2 + w * i / nx
+            verts.append((x, -z, _deck_y(cx, cz, x, z, y, fall, d)))
+    S = nx + 1
+    for j in range(nz):
+        for i in range(nx):
+            a = j * S + i
+            faces.append((a, (j + 1) * S + i, (j + 1) * S + i + 1, j * S + i + 1))
+    me.from_pydata(verts, [], faces)
+    me.materials.append(M['roof'])
+    o = bpy.data.objects.new('roof-deck', me)
+    bpy.context.collection.objects.link(o)
+    parts.append(o)
+    # Straw and worn patches: thin quads a hand's breadth above the deck, following its fall.
+    rng = random.Random(rv * 7919 + 13)
+    for k in range(rng.randint(2, 4)):
+        px = cx + rng.uniform(-w / 2 + 1.8, w / 2 - 1.8)
+        pz = cz + rng.uniform(-d / 2 + 1.8, d / 2 - 1.8)
+        pw, pd = rng.uniform(1.4, 3.0), rng.uniform(1.0, 2.2)
+        mat = M['roof1'] if rng.random() < 0.6 else M['roof2']
+        v = []
+        for dz, dx in ((-pd / 2, -pw / 2), (-pd / 2, pw / 2), (pd / 2, pw / 2), (pd / 2, -pw / 2)):
+            x, z = px + dx, pz + dz
+            v.append((x, -z, _deck_y(cx, cz, x, z, y, fall, d) + 0.03))
+        me2 = bpy.data.meshes.new('roof-patch')
+        me2.from_pydata(v, [], [(0, 3, 2, 1)])
+        me2.materials.append(mat)
+        o2 = bpy.data.objects.new('roof-patch', me2)
+        bpy.context.collection.objects.link(o2)
+        parts.append(o2)
+
+def beam_ends(parts, cx, cz, w, d, y, rv):
+    """The palm-trunk beam ends under the coping: short stubs on the two walls the beams bear on."""
+    t = 0.5
+    along_z = w >= d  # the beams span the shorter way, so their ends show on the long walls
+    rng = random.Random(rv * 104729 + 7)
+    step = 1.7 + rng.random() * 0.5
+    off = y + 0.9
+    if along_z:
+        xs = [cx - w / 2 + t + 1.0 + i * step for i in range(int((w - 2 * t - 2.0) / step) + 1)]
+        for x in xs:
+            for sz in (1, -1):
+                z = cz + sz * (d / 2 - t - 0.12)
+                parts.append(cyl((x, -z, off), 0.09, 0.5, M['roof2'], rot=(math.pi / 2, 0, 0), verts=6))
+    else:
+        zs = [cz - d / 2 + t + 1.0 + i * step for i in range(int((d - 2 * t - 2.0) / step) + 1)]
+        for z in zs:
+            for sx in (1, -1):
+                x = cx + sx * (w / 2 - t - 0.12)
+                parts.append(cyl((x, -z, off), 0.09, 0.5, M['roof2'], rot=(0, math.pi / 2, 0), verts=6))
+
+def _roof_spot(rng, taken, cx, cz, w, d, need=1.4, inset=1.7):
+    """A free spot inside the parapet, kept clear of the others so fixtures do not collide."""
+    for _ in range(24):
+        x = cx + rng.uniform(-w / 2 + inset, w / 2 - inset)
+        z = cz + rng.uniform(-d / 2 + inset, d / 2 - inset)
+        if all((x - a) ** 2 + (z - b) ** 2 > need * need for a, b in taken):
+            taken.append((x, z))
+            return x, z
+    return None
+
+def roof_items(parts, cx, cz, w, d, h, rv):
+    """The fixtures a roof carries, chosen by the wing's variant: never the same two neighbours."""
+    if min(w, d) < 5.0:
+        return
+    rng = random.Random(rv * 31 + 101)
+    fall = 0.14
+    def dy(z):
+        return h + 0.86 - fall * ((z - (cz - d / 2)) / d)
+    taken = []
+    picks = []
+    for name, chance in (('stairhouse', .3), ('skylight', .42), ('vent', .55), ('shade', .34),
+                         ('rack', .3), ('jars', .3), ('coop', .16), ('ladder', .3)):
+        if rng.random() < chance:
+            picks.append(name)
+    rng.shuffle(picks)
+    for name in picks[:2]:
+        spot = _roof_spot(rng, taken, cx, cz, w, d)
+        if spot is None:
+            continue
+        x, z = spot
+        deck = dy(z)
+        if name == 'stairhouse':
+            box(parts, x, z, deck - 0.05, 1.5, 2.0, 1.5, M['plaster2'])
+            box(parts, x, z, deck + 1.95, 1.7, 0.14, 1.7, M['roof'])
+            box(parts, x, z + 0.76, deck - 0.05, 0.7, 1.5, 0.06, M['darkwood'])
+        elif name == 'skylight':
+            box(parts, x, z, deck - 0.02, 1.5, 0.22, 1.5, M['plaster'])
+            domeg(parts, x, z, 0.62, deck + 0.2, M['plaster'], seg=10, rings=4)
+        elif name == 'vent':
+            cylg(parts, x, z, 0.24, 0.75, M['brick'], y0=deck - 0.02, verts=8)
+            cylg(parts, x, z, 0.3, 0.1, M['brick2'], y0=deck + 0.7, verts=8)
+            if rng.random() < 0.5:
+                spot2 = _roof_spot(rng, taken, cx, cz, w, d, 0.8)
+                if spot2:
+                    cylg(parts, spot2[0], spot2[1], 0.18, 0.55, M['brick2'], y0=dy(spot2[1]) - 0.02, verts=8)
+        elif name == 'shade':
+            sw, sd = rng.uniform(1.8, 2.4), rng.uniform(1.5, 2.0)
+            for sx in (-1, 1):
+                for sz in (-1, 1):
+                    cylg(parts, x + sx * sw / 2, z + sz * sd / 2, 0.06, 2.1, M['darkwood'], y0=deck - 0.02, verts=6)
+            box(parts, x, z, deck + 2.05, sw + 0.3, 0.06, sd + 0.3, M['fabric70'])
+            box(parts, x, z + sd / 2 + 0.1, deck + 1.7, sw + 0.3, 0.05, 0.3, M['fabric70'])
+        elif name == 'rack':
+            rw = rng.uniform(1.6, 2.4)
+            for sx in (-1, 1):
+                cylg(parts, x + sx * rw / 2, z, 0.05, 1.5, M['darkwood'], y0=deck - 0.02, verts=6)
+            box(parts, x, z, deck + 1.45, rw + 0.2, 0.06, 0.06, M['darkwood'])
+            for i in range(3):
+                box(parts, x - rw / 3 + i * rw / 3, z, deck + 0.75, 0.5, 0.7, 0.03, M['fabric70'])
+        elif name == 'jars':
+            for i in range(rng.randint(2, 4)):
+                jx = x + rng.uniform(-0.5, 0.5)
+                jz = z + rng.uniform(-0.5, 0.5)
+                r = rng.uniform(0.2, 0.34)
+                cylg(parts, jx, jz, r, rng.uniform(0.4, 0.65), M['brick'] if i % 2 else M['brick2'], y0=dy(jz) - 0.02, verts=8)
+            cylg(parts, x + 0.7, z - 0.5, 0.42, 0.8, M['brick'], y0=dy(z - 0.5) - 0.02, verts=10)
+        elif name == 'coop':
+            box(parts, x, z, deck - 0.02, 1.1, 1.5, 1.0, M['plaster'])
+            box(parts, x, z, deck + 1.45, 1.3, 0.12, 1.2, M['roof1'])
+            box(parts, x, z + 0.51, deck + 0.35, 0.34, 0.4, 0.05, M['darkwood'])
+            for sx in (-1, 1):
+                box(parts, x + sx * 0.25, z + 0.51, deck + 0.95, 0.14, 0.14, 0.05, M['darkwood'])
+        elif name == 'ladder':
+            # A ladder to the roof, leaning on the front parapet from the lane; foot on the ground,
+            # top just inside the parapet's inner face.
+            lx = cx + rng.uniform(-w / 4, w / 4)
+            lzf, lzt = cz + d / 2 + 1.2, cz + d / 2 - 0.4
+            y0, y1 = 0.05, deck + 1.7
+            dz, rise = lzf - lzt, y1 - y0
+            length = math.hypot(dz, rise)
+            tilt = -math.atan2(dz, rise)  # about Blender X: the rail's top tips toward -z (inland)
+            for sx in (-1, 1):
+                parts.append(cube((lx + sx * 0.28, -(lzf + lzt) / 2, (y0 + y1) / 2),
+                                  (0.035, 0.035, length / 2), M['darkwood'], rot=(tilt, 0, 0)))
+            for i in range(7):
+                t = i / 6
+                parts.append(cube((lx, -(lzf - dz * t), y0 + rise * t),
+                                  (0.28, 0.03, 0.03), M['wood']))
+
+def wingg(parts, cx, cz, w, d, h, wall='plaster', roof='roof', door_front=True, windows=True, rv=None, items=True):
+    """A plain wing like kit.ts wing(): plaster block, the dressed roof, front door and windows."""
+    if rv is None:
+        rv = _RV[0]
+        _RV[0] += 1
+    box(parts, cx, cz, -1.2, w, h + 0.78 + 1.2, d, M[wall])
+    parapet(parts, cx, cz, w, d, h, wall, roof, rv)
+    roof_deck(parts, cx, cz, w, d, h, rv)
+    beam_ends(parts, cx, cz, w, d, h, rv)
+    if items:
+        roof_items(parts, cx, cz, w, d, h, rv)
     if door_front:
         doorw(parts, cx, cz + d / 2, 1.15, 2.15)
     if windows:
@@ -362,8 +563,8 @@ def p_mill_house():
 def p_fountain_kiosk():
     """The fountain house: a small domed kiosk with its basin at the window."""
     P = []
-    wingg(P, 0, 0, 6, 6, 3.6, door_front=False, windows=False)
-    domeg(P, 0, 0, 2.6, 3.6, M['glaze'], seg=14, rings=5, pointed=1.0)
+    wingg(P, 0, 0, 6, 6, 3.6, door_front=False, windows=False, items=False)
+    domeg(P, 0, 0, 2.6, 3.6 + 0.85, M['glaze'], seg=14, rings=5, pointed=1.0)
     cylg(P, 0, 4.2, 1.4, 0.6, M['ashlar'], y0=0, verts=14)
     cylg(P, 0, 4.2, 1.15, 0.04, M['canalwater'], y0=0.44, verts=14)
     return join_named(P, 'fountain-kiosk')
@@ -409,8 +610,8 @@ def p_dyehouse_vats():
 def p_observatory_tower():
     """The tower with its dome and the great quadrant beside it."""
     P = []
-    wingg(P, 0, 0, 8, 8, 7.5, door_front=False, windows=False)
-    domeg(P, 0, 0, 3.6, 7.5, M['glaze'], seg=16, rings=6, pointed=0.9)
+    wingg(P, 0, 0, 8, 8, 7.5, door_front=False, windows=False, items=False)
+    domeg(P, 0, 0, 3.6, 7.5 + 0.85, M['glaze'], seg=16, rings=6, pointed=0.9)
     box(P, H - 2.4, 0, 0, 0.8, 6.5, 6.0, M['ashlar'])
     return join_named(P, 'observatory-tower')
 

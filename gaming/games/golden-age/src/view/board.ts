@@ -838,15 +838,33 @@ function canopyRoof(b: MeshBuilder, f: Frame, cx: number, cz: number, w: number,
   }
 }
 
-/** The upgraded market: a covered market — an open-sided barrel canopy on posts over the yard's stalls. */
+/** The upgraded market: a covered market — a brick barrel vault on posts over the yard's stalls, its ends closed. */
 function upgradeMarketCanopy(set: MeshSet, f: Frame): void {
   const wallH = 3.3;
   const w = 9.0;
   const len = 15.6;
   const zc = -2.4;
   const vf = subFrame(f, 0, 0, zc, Math.PI / 2);
-  const c = scale(WALL_TINTS[1]!, 0.95);
-  canopyRoof(set.of("plaster", vf), vf, 0, 0, w, len, wallH, c);
+  const c = scale([0.95, 0.68, 0.5], 0.95);
+  const bb = set.of("brick", vf);
+  canopyRoof(bb, vf, 0, 0, w, len, wallH, c);
+  // The vault's two ends: a half-disc of brick from the spring line to the crown, as vault() closes its own.
+  const r = w / 2;
+  const n = 10;
+  const P = (x: number, y: number, z: number): Vec3 => toWorld(vf, x, y, z);
+  for (const ze of [-len / 2, len / 2]) {
+    const centre = P(0, wallH, ze);
+    for (let i = 0; i < n; i++) {
+      const a0 = (Math.PI * i) / n;
+      const a1 = (Math.PI * (i + 1)) / n;
+      const xa = r * Math.cos(a0);
+      const ya = wallH + r * 0.9 * Math.sin(a0);
+      const xb = r * Math.cos(a1);
+      const yb = wallH + r * 0.9 * Math.sin(a1);
+      if (ze < 0) bb.quad(centre, P(xb, yb, ze), P(xa, ya, ze), P(xa, ya, ze), scale(c, 0.85));
+      else bb.quad(centre, P(xa, ya, ze), P(xb, yb, ze), P(xb, yb, ze), c);
+    }
+  }
   const wd = set.of("wood", vf);
   const wood: Rgb = [0.52, 0.4, 0.3];
   for (const s of [-1, 1]) {
@@ -876,11 +894,11 @@ function upgradeBathDome(set: MeshSet, f: Frame, rng: Rng): void {
   door(set, f, 0, -QUARTER_HALF + 1.6 + 1.95, 0, wall);
 }
 
-/** The upgraded granary: barrel vaults — two more stores behind the threshing floor. */
+/** The upgraded granary: a vaulted granary — three barrel-vaulted stores behind the threshing floor. */
 function upgradeGranaryVaults(set: MeshSet, f: Frame): void {
   const b = set.of("plaster", f);
   const wall = scale(WALL_TINTS[3]!, 0.96);
-  for (const sx of [-1, 1]) vault(b, f, sx * 3.4, -6.2, 4.4, 5.2, 2.7, wall);
+  for (const sx of [-4.4, 0, 4.4]) vault(b, f, sx, -6.2, 4.0, 5.2, 2.7, wall);
 }
 
 /** The upgraded workshop: a guild workshop — a third kiln and a hanging sign on a post. */
@@ -892,14 +910,14 @@ function upgradeWorkshopGuild(set: MeshSet, f: Frame): void {
   br.cylinder(f, x, 0, z, r, r, 1.15, 12, [0.9, 0.62, 0.44], false);
   br.revolve(f, x, 1.15, z, (t) => [r * Math.cos((t * Math.PI) / 2) * (1 - 0.18 * t), r * 1.05 * Math.sin((t * Math.PI) / 2)], 12, 5, [0.92, 0.64, 0.45], [0.5, 0.36, 0.28]);
   br.cylinder(f, x, 1.15 + r * 0.98, z, 0.4, 0.32, 0.85, 8, [0.4, 0.3, 0.24], true, [0.08, 0.07, 0.06]);
-  // The guild's sign: a post with a bracket and a hanging cloth, by the new kiln.
+  // A second, smaller chimney pot on the dome's shoulder.
+  br.cylinder(f, x + 1.05, 2.2, z - 0.55, 0.26, 0.2, 0.7, 8, [0.4, 0.3, 0.24], true, [0.08, 0.07, 0.06]);
+  // The guild's sign: a post with a bracket and a blank wooden board, by the new kiln.
   const wd = set.of("wood", f);
   const wood: Rgb = [0.5, 0.4, 0.3];
   wd.box(f, x + 2.6, 0, z - 1.9, 0.18, 3.4, 0.18, wood, BOX_SIDES);
   wd.box(f, x + 1.9, 3.2, z - 1.9, 1.6, 0.16, 0.16, wood, 63);
-  const cloth = set.of("fabric", f);
-  face(cloth, f, x + 1.5, z - 1.9, x + 2.3, z - 1.9, 1.9, 3.15, scale(TURQUOISE, 1.3));
-  face(cloth, f, x + 2.3, z - 1.9, x + 1.5, z - 1.9, 1.9, 3.15, scale(TURQUOISE, 0.95));
+  wd.box(f, x + 1.9, 1.85, z - 1.9, 0.95, 1.3, 0.07, [0.74, 0.6, 0.42], BOX_NO_BOTTOM, 0.9);
 }
 
 const QUARTERS: Record<BuildingType, QuarterBuilder> = {
