@@ -1,15 +1,23 @@
 ---
 id: event/sieges-of-oran-mers-el-kebir-1563
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/sieges-of-oran-mers-el-kebir-1563.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04c", source: "source/dawlat-uthmaniyya-salabi, pp. 250-251" }
 ---
 ## موجز
-حصار وهران ومرس الكبير على يد حسن بن خير الدين، 971/1563 {cite:dawlat-uthmaniyya-salabi p. 250-251}.
+يذكر الصلابي أن السلطان [[person/sulayman-al-qanuni|سليمان القانوني]] أعاد [[person/hasan-ibn-khayr-al-din|حسن بن خير الدين]] إلى بيلربكية الجزائر للمرة الثالثة في أواخر سنة 970هـ/1562م، ومعه عشر سفن حربية. {cite:dawlat-uthmaniyya-salabi p. 250}
+ويضيف أن حسن بن خير الدين قضى خمسة أشهر يهيئ العدة والعتاد لمهاجمة [[place/wahran|وهران]] والمرسى الكبير، وهما كل ما بقي لإسبانيا في بلاد الجزائر. {cite:dawlat-uthmaniyya-salabi p. 250}
+ثم خرج سنة 971هـ/1563م من [[place/algiers|الجزائر]] نحو الغرب بجيش كبير فيه خمسة عشر ألف رجل من رماة البندقية وألف فارس من الصباحية تحت أمرة [[person/ahmad-muqran-al-zawawi|أحمد مقران الزواوي]]، واثنا عشر ألف رجل من زواوة وبني عباس. {cite:dawlat-uthmaniyya-salabi p. 250}
 
-## الجيش والقاعدة
-حسن [[person/hasan-ibn-khayr-al-din|حسن]] غادرت الجزائر مع خمسة عشر ألف فارس من البنادق، وألف فارس من السيباهي تحت قيادة [[person/ahmad-muqran-al-zawawi|أحمد مقران]]، واثنا عشر ألفا من الزواوة وبني عباس؛ كان الأسطول ينقل المؤن إلى قاعدة مستغانم؛ بدأ حصار المدن في 13 أبريل {cite:dawlat-uthmaniyya-salabi p. 250}.
+## الحصار
+حمل الأسطول العثماني مؤن الجيش وذخيرته إلى مدينة مستغانم التي اتخذها حسن قاعدة للعمليات، وفي 13 أبريل وصل بكامل قوته أمام وهران وضرب حولها حصارا. {cite:dawlat-uthmaniyya-salabi p. 250}
+وكان الأسبان مستعدين وراء حصونهم وقلاعهم، وتوالت النجدات الأسبانية والبرتغالية على وهران استجابة لنداء حاكمها. {cite:dawlat-uthmaniyya-salabi p. 250}
+وكانت القوات العثمانية على مسافة مرحلتين، والبيلربك نفسه على بعد ست مراحل، فرفع حسن الحصار قبل وصول المزيد من هذه النجدات التي اتخذت من [[place/malta|مالطة]] مركزا لتجمعها. {cite:dawlat-uthmaniyya-salabi p. 250-251}
+ويقول الصلابي إن حسن لم يستطع تحقيق هدفه لأن [[person/philip-ii-spain|فيليب الثاني]] كان قد وضع برنامجا طموحا للأسطول الأسباني، وكانت ثمرة تلك الجهود إعادة تنظيم هيكل أسبانيا وهزيمة العثمانيين في وهران سنة 971هـ/1563م. {cite:dawlat-uthmaniyya-salabi p. 251}
+ويصف النص النتيجة بأنها هزيمة العثمانيين في وهران، مع أنه يذكر أن حسن رفع الحصار قبل وصول النجدات. {cite:dawlat-uthmaniyya-salabi p. 250-251}
 
-## رفع الحصار
-استمرت التعزيزات الإسبانية والبرتغالية في التدفق إلى مالطا استجابة لنداء الحاكم، بينما كان بايلربي على بعد ستة ملاعب؛ رفع حسن الحصار قبل وصول بقية القوات {cite:dawlat-uthmaniyya-salabi p. 250-251}.
+## باديس
+ويذكر أن فيليب الثاني بدأ يستعد لاحتلال جزيرة باديس وتشجع بالنصر الذي حققه في وهران، فوجه إليها أسطولا في السنة نفسها، فقاومه المقاومون مقاومة عنيفة اضطرت الأسطول إلى التراجع. {cite:dawlat-uthmaniyya-salabi p. 251}
+وكانت باديس أقرب نقطة مغربية إلى جبل طارق وميناء مهما للمجاهدين، وكانت كذلك مثار خوف للسلطان السعدي الغالب بالله، إذ خاف أن يخرج الأسطول العثماني منها إلى المغرب. {cite:dawlat-uthmaniyya-salabi p. 251}
+ولا يذكر النص أعدادا للخسائر ولا مدة للحصار، ولا يسمي قائدا أسبانيا في وهران، ولا يذكر صلحا بين العثمانيين وإسبانيا بعد رفع الحصار. {cite:dawlat-uthmaniyya-salabi p. 250-251}
