@@ -2,11 +2,11 @@
 id: concept/tajassus-wa-tahassus
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/tajassus-wa-tahassus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/tajassus-wa-tahassus.md}
 ---
 ## Resumen
-El jeque Omar Abdelkafy distingue el tahassus, que es comprobar un asunto con los sentidos, del tajassus, que se mete en los asuntos de la gente, lo cual él dice está prohibido. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00} Narra cómo Umar oyó una voz extraña, trepó un muro y encontró a hombres bebiendo vino, y su respuesta a él, aunque la narración está parcialmente distorsionada en la grabación (needs_source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:30}
+El jeque Omar Abdelkafy distingue el tahassus, que es comprobar un asunto con los sentidos, del tajassus, que se mete en los asuntos de la gente, lo cual dice que está prohibido. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00} Narra cómo Umar escuchó una voz extraña, trepó un muro y encontró hombres bebiendo vino, y cómo respondieron a él, aunque la narración está parcialmente distorsionada en la grabación (needs_source). {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:47:30}
 
 ## Tahassus y Tajassus
 El jeque dice que el tahassus es comprobar un asunto con los sentidos, y da el ejemplo de revisar puertas. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep03 00:49:00}

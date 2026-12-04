@@ -2,35 +2,38 @@
 id: concept/tashmit-replying-to-sneezing
 lang: es
 source_lang: en
-translators: ['Claude (claude-fable-5-2), draft translation']
-provenance: {generated_by: 'Claude Code subagent (spanish lane, records the document services could not return intact)', model: claude-fable-5-2, run: claude-es-2026-11-19, source: content/en/concept/tashmit-replying-to-sneezing.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/tashmit-replying-to-sneezing.md}
 ---
-## Visión general
-El tashmit es rogar por el bien y la bendición de quien estornuda después de que este haya alabado a Dios. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5189}
+## Resumen
+La eutanasia es la oración para quien estornuda con bondad y bendiciones después de alabar a Dios. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5189}
 
 ## Definición
-En el léxico, tashmit es rogar por el bien y la bendición; quien desea el bien a alguien es un mushammit. Responder a quien estornuda es decir «que Dios se apiade de ti» a alguien que estornuda y es musulmán. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5189}
+Shammit es el lenguaje de la súplica por la bondad y la bendición, y todo aquel que reza por alguien es bueno es un contrabandista. El estornudo es cuando alguien musulmán le dice: Que Alá tenga misericordia de ti. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5189}
 
-## Norma
-Todos coinciden en que quien estornuda alaba a Dios de inmediato, con «alabado sea Dios», y puede añadir la fórmula transmitida. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} Una vez que alaba a Dios, es un deber de cada musulmán que lo oye y no está en oración responder, como en el hadiz de Abu Hurayra en los dos Sahih. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} Si no alaba a Dios, no se le responde; así lo dice el hadiz de Abu Musa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} Si se olvida, alguien presente debe recordarle que alabe a Dios. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
+## Sabiduría
+Los estudiosos coinciden en que se prescribe a una persona que estornuda tras estornudar alabar a Alá diciendo: 'Alabado sea Alá', y se recomienda añadir las fórmulas prescritas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} Cada vez que alaba a Alá, corresponde a sus hermanos musulmanes, que no rezan para oírle, decirle: Que Alá tenga misericordia de ti, como en el hadiz de Abu Huraira en los dos Sahihs. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} Si no alaba a Alá, no te jactes ante Él. En el hadiz de Abu Musa: «Si uno no alaba a Alá, no se jacte de Él.» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5190} Si uno olvida alabarle, se recomienda que los presentes lo mencionen. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
 
-## Opiniones sobre su estatus
-Para los shafiíes es una sunna; para los hanafíes y una opinión hanbalí es obligatorio; para los malikíes, y la opinión hanbalí conocida, es una obligación comunitaria. Al-Bayan refiere que la opinión más conocida es que es una obligación individual. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191} An-Nawawi prefirió que responda cada uno de los que oyen. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
+## Aquellos que dicen la Sunna y su obligación
+Según los Shafi'is, es Sunnah, y según los hanafis, los hanbalíes dicen que es obligatorio. La escuela Maliki, que es la postura hanbalí, dijo que es una obligación colectiva; y se informó de la aclaración que la opinión más popular es que es una obligación específica. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191} Al-Nawawi eligió presumir de él desde su oído y no de los demás. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
 
-## La respuesta de quien estornuda
-Se recomienda a quien estornuda que responda a quien ruega por él, diciendo «que Dios nos perdone a nosotros y a vosotros», o «que Dios os guíe y enderece vuestros asuntos», o que combine ambas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
+## Respondió el estornudo
+Recomienda al estornudado que responda a quienes le insultan diciendo: Que Alá nos perdone a nosotros y a ti, o Alá te guiará y corregirá tu condición, o los reúne. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5191}
 
-## Un no musulmán que estornuda
-Si un no musulmán estornuda, alaba a Dios y un musulmán lo oye, el musulmán responde con una súplica por su guía y su bienestar; el Profeta solía responder a los judíos que estornudaban en su presencia con el deseo de que Dios los guiara y enderezara sus asuntos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195}
+## El infiel
+Si un incrédulo estornuda y alaba a Dios y un musulmán le oye, le insultará diciendo: Que Dios te guíe, o que Dios te conceda bienestar, tal como solían estornudar los judíos ante la presencia del Profeta, y él les decía: Que Dios os guíe y corrija vuestra condición. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195}
 
-## En la oración
-Responder a quien estornuda durante la oración la invalida para la mayoría de los juristas, pues es habla humana; el hadiz de Muawiya ibn al-Hakam dice que la oración no admite ninguna palabra de la gente. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195} Si uno alaba a Dios en silencio en su interior sin mover la lengua, la oración no se estropea, según los hanafíes, los hanbalíes y los malikíes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195}
+## En oración
+Quien oye un estornudo en su oración y lo huele es invalidado ante la congregación, porque ese es el discurso del pueblo. En el hadiz de Muawiyah ibn al-Hakam: «Nada de nuestra oración es adecuado para el habla de los seres humanos.» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195} Quien estornuda y alaba a Dios en su alma sin mover la lengua, su oración no queda invalidada, según los hanafi, hanbalíes y malíkis. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195}
 
-## Más de tres estornudos
-A quien estornuda más de tres veces no se le responde por los estornudos de más, a menos que tenga un resfriado, como en el hadiz de Salama ibn al-Akwa, en el que el Profeta respondió a un hombre dos veces y luego dijo que tenía un resfriado. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5196}
+## Más de tres
+Quien estornude repetidamente y supere las tres veces no debe presumir de lo que añade, salvo que sea un resfriado, como en el hadiz de Salamah ibn Al-Akwa, cuando el Profeta insultó al hombre dos veces y luego dijo la tercera vez: «Este es un hombre frío». {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5195} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5196}
 
-## En el retrete y durante el sermón
-Es reprobable que quien está haciendo sus necesidades responda a quien estornuda, y que alabe a Dios en voz alta; en el corazón está permitido. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193} Responder durante el sermón es reprobable para los hanafíes y los malikíes; la nueva opinión shafií dice que hablar durante el sermón no está prohibido, pero se recomienda el silencio. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5192} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193}
+## A la vista y el sermón
+No es de gusto que quienes están a la vista de su aire se alivien para regodearse del estornudo y alabar a Alá con su lengua, y es permisible hacerlo con el corazón. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193} Según los hanafis y los malítis, presumir durante el sermón es desagradable, y según los shafís de la nueva escuela, hablar durante el sermón no está prohibido y se recomienda escuchar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5192} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193}
 
-## Hombres y mujeres
-Es reprobable que un hombre responda a una mujer joven, y que ella le responda a él; está permitido con una mujer anciana. Los hanbalíes coinciden en lo sustancial, y algunos permiten que un hombre responda a una mujer descubierta que no sea joven. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5194}
+## Mujeres y hombres
+No es de gusto que un hombre insulte a una mujer joven, pero no a ella, y es permisible con una mujer mayor; los Hanbalis decían lo mismo, y algunos decían que es permisible que un hombre insulte a una mujer que es una mujer velada. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5193} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5194}
+
+## En la Enciclopedia del Contenido Islámico
+La tarjeta se considera el fanfarroneo del estornudo como un signo de cercanía a cercanía y de la alta literatura islámica, de una persona de fe y de los derechos de un musulmán sobre su compatriota musulmana. {cite:islamenc 114/22449}

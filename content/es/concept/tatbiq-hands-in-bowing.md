@@ -2,8 +2,8 @@
 id: concept/tatbiq-hands-in-bowing
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/tatbiq-hands-in-bowing.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/tatbiq-hands-in-bowing.md}
 ---
 ## Visión general
 Tatbiq es el adorador, colocando la parte interna de una palma sobre la parte interna de la otra y colocándola entre sus rodillas y muslos en una reverencia. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5305}
