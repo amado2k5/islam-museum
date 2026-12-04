@@ -335,6 +335,7 @@ open a new block on top with the new version and today's date.
 - The translation importer crashed with a NameError on any record whose numbers were compared, because the digit-script comparison added on 3 December used the unicodedata module without importing it. The import line now includes it; no page content changes.
 
 ### Data
+- 150 pages in Spanish (building, group, place, work), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 150 pages in Spanish (concept, event, person, place), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - The enc-family harvest of HadeethEnc has started: its public pages in the museum's seven languages are being read onto the microSD, politely, with no API use; the founder's ruling on IslamHouse's AI signals is recorded.
 - 117 pages in French (award, building, course, invention, job, journey, object, polity, question, source), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.

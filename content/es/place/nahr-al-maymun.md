@@ -2,8 +2,20 @@
 id: place/nahr-al-maymun
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/nahr-al-maymun.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/place/nahr-al-maymun.md}
 ---
-## Visión general
-El río de al-Maymun es un río de al-Sawad. Al-Baladhuri relata que el primero en excavarlo fue un agente de Umm Ja'far Zubayda bint Ja'far ibn al-Mansur, llamado Sa'id ibn Zayd, y su boca estaba en una aldea llamada Qaryat Maymun. Más tarde fue desviado en los días de al-Wathiq, por mano de Umar ibn Faraj al-Rakhkhaji. Fue llamado al-Maymun para que no se perdiera de él la noción de bendición (al-yumn). {cite:futuh-buldan-maarif-1407 p.409}
+
+## Resumen
+Nahr al-Maymun es un río Sawad; en al-Baladhuri el primero en excavarlo fue Sa'id ibn Zayd, agente de um Ja'far Zubayda bint Ja'far ibn al-Mansur, cuya desembocadura estaba en una aldea llamada Qaryat Maymun; fue redirigido en tiempos de al-Wathiq por Umar ibn Faraj al-Rukhji, y nombrado al-Maymun para que no cayera la mención de la felicidad.
+
+## Ubicación y contexto
+El museo registra el río entre las vías fluviales Sawad del periodo abasí temprano con coordenadas aproximadas; en el registro se atribuye a Futuh al-Buldan p. 409.
+
+## En los textos
+No hay texto testiguado en este expediente; el expediente no contiene datos extraídos de libros, por lo que el río se describe a partir del resumen de las actas tomado de Futuh al-Buldan {cite:futuh-buldan-maarif-1407}.
+
+## Notas curatoriales
+- El expediente no contiene hechos ni citas; la descripción aquí se basa en el resumen del acta y su fuente registrada, que deberá completarse cuando haya un texto leído disponible.
+- Las coordenadas del registro son aproximadas, procedentes de un paso automatizado de enriquecimiento geográfico.

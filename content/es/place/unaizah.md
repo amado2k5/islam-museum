@@ -2,11 +2,20 @@
 id: place/unaizah
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 9)", model: "claude-sonnet-5-5", run: "spanish-w9-2026-11-18", source: "content/en/place/unaizah.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/place/unaizah.md}
 ---
-## Visión general
-El Instituto Arqueológico Alemán registra Unaizah como unidad administrativa y como núcleo de población. {cite:idai-gazetteer 2770740}
 
-## En el iDAI.gazetteer
-El iDAI.gazetteer del Instituto Arqueológico Alemán incluye este lugar con el n.º 2770740 y el nombre preferido «Unaiza», clasificado a la vez como unidad administrativa y como núcleo de población; el registro no da elemento superior. Entre los nombres que registra figuran «Unaizah» y «عنيزة». {cite:idai-gazetteer 2770740}
+## Resumen
+Unaizah es una ciudad de la región de al-Qassim en Arabia Saudí; no hay ninguna referencia textual de la ciudad moderna en los textos verificados, y el nombre aparece allí solo como punto de abastecimiento en la antigua poesía najdí.
+
+## Contexto y ambientación
+La ciudad está registrada en la región de al-Qassim con coordenadas de localidad (26.084, 43.994) a partir de un dato abierto y un boletín arqueológico.
+
+## En los textos
+Su nombre no aparece como ciudad en las geografías verificadas; el expediente encontró "Unaizah" en Mu'jam al-Buldan y Muruj al-Dhahab solo como topónimo en la antigua poesía najdí, alabada por los poetas entre al-Luwa y Busyan — no la ciudad moderna de Unaizah en al-Qassim.
+
+## Notas curatoriales
+- El expediente no aportó datos; el registro se basa en un dato abierto y en un boletín arqueológico oficial.
+- Una diferencia que debe revelarse: la aparición de «Unaizah» en los textos se indexa a un lugar de agua en la antigua poesía najdí, no a la ciudad moderna; la identidad o distinción no puede determinarse a partir del texto actual.
