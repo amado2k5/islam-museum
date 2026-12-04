@@ -10,21 +10,28 @@ must be read again on the day a text goes out.
 
 ## 1. The gate: what must be true before anything goes out
 
-The graph service is built and tested but **not live**. On 3 December 2026
-`https://api.islam.museum/v1/graph/health` and `https://islam.museum/en/graph/workbench/` answer 404. No outreach
+On 3 December 2026, when this file was written, the graph service was built and tested but **not live**:
+`https://api.islam.museum/v1/graph/health` and `https://islam.museum/en/graph/workbench/` answered 404. **State on
+4 December 2026, 20:00 UTC:** the graph service answers in production (released that day, 13:14 UTC), and the
+workbench and the views answer on the live site in Arabic and English; the pages of the other five languages were
+still uploading in the same deploy. Two lines below are ticked with their evidence; the rest are open. No outreach
 below is sent until every line here is ticked, by the founder or with evidence he can check:
 
 - [ ] Both instance passwords rotated (they appeared in screenshots on 3 December) and the four `NEO4J_*` values set
       in the `uat` and `production` GitHub Environments.
 - [ ] The Worker deployed to UAT, then to production; the site deployed with the workbench page.
-- [ ] `GET /v1/graph/health` answers 200 on the production address, with the node and relationship counts expected.
+- [x] `GET /v1/graph/health` answers 200 on the production address, with the node and relationship counts expected.
+      (4 December 2026, 20:04 UTC: status ok, 93,517 nodes and 130,565 relationships, graph commit `84d77a90f5b`,
+      synced 3 December. The production database has not been synced since; a sync will raise both counts.)
 - [ ] The five benchmark requests timed at the edge, cached and uncached, and written into the runbook with the date.
 - [ ] The keep-alive seen to run for seven days (the `Heartbeat` time in `/health` moves every day).
 - [ ] The workbench and the views opened in all seven languages on the live site, on a phone and on a desktop.
 - [ ] The views' strings translated into Urdu, French, Spanish, Turkish and Indonesian (they show English until then),
       or the texts below say "in Arabic and English" for the views.
-- [ ] The film re-captured from the live site (section 6), or its end card left saying it was recorded from a local
-      build.
+- [x] The film re-captured from the live site (section 6), or its end card left saying it was recorded from a local
+      build. (4 December 2026: the narrated film, `marketing/neo4j-film/`, was captured again from the live site and
+      its end card says so. The first film, `marketing/graph-launch/`, was not, and its end card still says it was
+      recorded from a local build.)
 - [ ] Figures re-read: `https://api.islam.museum/api/v1/meta/counts.json`, `/v1/graph/health`,
       `python3 scripts/report/claims_audit.py`.
 - [ ] `llms.txt` and the OpenAPI file updated to list the service (held until it is live, so they never list an
@@ -168,9 +175,12 @@ it from the live site before posting (`README.md` there gives the command).
 
 A second film, `marketing/neo4j-film/` (64.5 seconds, narrated, made with HyperFrames in the manner of the
 build-speed film), was added the same day at the founder's request: it opens on what Neo4j is and why a graph matters
-to people and to AI agents, then shows the views from their real pages, the 3D view first. It too was recorded from a
-local build and says so on its end card; its README lists every claim with its source. Its voice is a local synthetic
-one that was transcribed back, not listened to.
+to people and to AI agents, then shows the views from their real pages, the 3D view first. It too was first recorded
+from a local build. On 4 December 2026, once the service and the English and Arabic pages answered on the live site,
+every page in it was captured again from `https://islam.museum` and its end card now says "Recorded from the live
+site, 4 December 2026"; its figures are those of the live service that day, whose database still held the load of
+3 December. Its README lists every claim with its source and the day it was read again. Its voice is a local
+synthetic one; the founder listened to it and chose it on 3 December.
 
 ## 7. Drafts
 
