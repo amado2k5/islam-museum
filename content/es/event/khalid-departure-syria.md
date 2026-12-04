@@ -2,8 +2,8 @@
 id: event/khalid-departure-syria
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/khalid-departure-syria.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/khalid-departure-syria.md}
 ---
 ## Visión general
 Al-Baladhuri informa que [[person/khalid-ibn-al-walid|Khalid]] Partido de [[place/ayn-al-tamr|Ayn al-Tamr]] para Siria, y acusado [[person/al-muthanna-ibn-haritha|al-Muthanna ibn Haritha]] volver a su mando sin flaquear ni mostrar el más mínimo signo de debilidad. {cite:futuh-buldan-maarif-1407 p.349-350}

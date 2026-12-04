@@ -2,8 +2,8 @@
 id: job/katib
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/job/katib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/job/katib.md}
 ---
 ## Resumen
 El katib era el funcionario de cancillería que redactaba, copiaba y llevaba cartas, decretos, registros y cuentas. Los tipos se multiplicaban con las cancillerías: el escriba de cartas (inshâ), el escriba de ingresos, el escriba del ejército y el escriba del juez. En el estado otomano, un katib ascendía de aprendiz (shakird) a halife. {cite:tdv-katip}
@@ -45,4 +45,4 @@ Se repetían órdenes para detener el retraso. En 1777 se dijo a los escribas qu
 Las secciones sobre el lugar, herramientas, registros, reuniones y la imagen aún no están escritas. Necesitan fuentes no leídas para este registro. Los escribas Los nombres de las entradas más allá de los cinco aquí registrados aún no están registrados, porque el museo aún no dispone de sus registros personales.
 
 ## Referencias
-- Enciclopedia islámica TDV, "KÂTIP", vol. 25: primera parte (Mustafa Sabri Küçükaşcı), pp. 49–52; Parte otomana (Erhan Afyoncu y Recep Ahıshalı), pp. 53–55. {cite:tdv-katip p.49-52}
+- Enciclopedia Islámica TDV, "KÂTIP", vol. 25: primera parte (Mustafa Sabri Küçükaşcı), pp. 49–52; Parte otomana (Erhan Afyoncu y Recep Ahıshalı), pp. 53–55. {cite:tdv-katip p.49-52}

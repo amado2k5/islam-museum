@@ -2,8 +2,8 @@
 id: person/pir-ali-muhammad-rashidi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/pir-ali-muhammad-rashidi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/pir-ali-muhammad-rashidi.md}
 ---
 
 Pir Ali Muhammad Rashidi (5 de agosto de 1905 – 14 de marzo de 1987) fue un periodista, político, diplomático y escritor sindhi, durante medio siglo uno de los hombres más conectados en la vida pública de Sindh: organizador de la Liga Musulmana antes de la Partición, ministro provincial y federal después de ella, embajador y autor de las clásicas memorias sindhi *Uhee Denhin Uhee Shenih*. Nació como Syed Ali Muhammad Shah Rashidi en la aldea de Bahman, en el taluka de Ratodero, distrito de Larkana, en la familia Rashidi de pirs sindhis, que remontan su linaje a Pir Muhammad Rashid Rozay Dhani; su padre fue Syed Muhammad Hamid Shah Rashidi, y el historiador Pir Hassam-ud-Din Rashidi fue su hermano menor. Nunca asistió a una escuela ni a un colegio: fue educado en casa, en árabe, persa e inglés. {cite:wikipedia-pir-ali-muhammad-rashidi-en} {cite:wikipedia-pir-ali-muhammad-rashidi-sd} {cite:wikipedia-pir-ali-muhammad-rashidi-ur}

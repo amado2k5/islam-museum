@@ -2,8 +2,8 @@
 id: person/ayn-al-shams-bint-ahmad
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/person/ayn-al-shams-bint-ahmad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ayn-al-shams-bint-ahmad.md}
 ---
 ## Visión general
 Ain al-Shams bint Ahmad ibn Abi al-Faraj, un jurista isfahaní, fue mencionado por Ibn al-Imad en el año 610 H, alrededor del 1213 d.C., con una transformación hereditaria, y dijo que murió en Rabi' al-Thani {cite:shadharat-dhahab vol. 7 p. 79}.

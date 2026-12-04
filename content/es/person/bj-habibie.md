@@ -2,8 +2,8 @@
 id: person/bj-habibie
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/bj-habibie.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/bj-habibie.md}
 ---
 ## Resumen
 Bacharuddin Jusuf Habibie (25 de junio de 1936 – 11 de septiembre de 2019) fue un ingeniero aeronáutico y estadista indonesio que ejerció como tercer presidente de Indonesia desde 1998 hasta 1999. Su breve presidencia marcó la puerta de entrada desde la era Suharto hasta la era democrática de la Reforma. {cite:wikipedia-bj-habibie-en} {cite:wikidata-bj-habibie}

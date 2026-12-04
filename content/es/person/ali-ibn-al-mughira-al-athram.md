@@ -2,8 +2,8 @@
 id: person/ali-ibn-al-mughira-al-athram
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ali-ibn-al-mughira-al-athram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ali-ibn-al-mughira-al-athram.md}
 ---
 ## Resumen
 Ali ibn al-Mughira, Abu al-Hasan al-Athram (m. 232 H), fue un maestro de gramática, palabras raras y lexicografía, y trabajó como librero y copista. Escuchó de Abu Ubayda Ma'mar ibn al-Muthanna y Abu Sa'id al-Asma'i, así como de al-Zubayr ibn Bakkar, al-Hasan ibn Mukarram, Ahmad ibn Abi Khaythama, Abu al-Abbas Tha'lab y otros transmitidos desde él. En Bagdad, entre los transmisores de la lexicografía estaban al-Lihyani, al-Asma'i y Ali ibn al-Mughira al-Athram. {cite:tarikh-baghdad-khatib j.10 p.107-108}

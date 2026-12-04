@@ -1,13 +1,13 @@
 ---
-id: "event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada"
+id: event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/ibn-kayyala-rises-against-al-hadi-in-sanaa-on-ashura-294-ah-and-al-hadi-leaves-for-saada.md}
 ---
 
 ## Visión general
-En Ashura del año 294 H, Ibn Kayyala se mueve contra al-Hadi en Sanaa. Al-Hadi no lo combate y deja la ciudad rumbo a Sa'da, e Ibn Kayyala permanece en Sanaa.
+El día de Ashura, 294 H, Ibn Kayyala se movilizó contra al-Hadi en Saná. Al-Hadi no se enfrentó a él y abandonó la ciudad rumbo a Sa'da, y Ibn Kayyala permaneció en Saná.
 
 ## Detalle
-El libro sitúa a Asad ibn Abi Ya'fur lejos, en el país de Hamdan, alojado en Warwar, cuando en Ashura del año 294 H Ibn Kayyala se mueve contra al-Hadi en Sanaa. Al-Hadi no lo combate; deja la ciudad rumbo a Sa'da e Ibn Kayyala permanece en Sanaa. El año es el 294 H, tal como lee la página. Las fechas son las fechas hijríes del propio libro.
+El libro sitúa a Asad ibn Abi Ya'fur muy lejos, en la región de Hamdan, donde se alojó en Warwar, en el momento en que, el día de Ashura, 294 H, Ibn Kayyala se movilizó contra al-Hadi en Saná. Al-Hadi no se enfrentó a él; abandonó la ciudad rumbo a Sa'da e Ibn Kayyala se quedó allí. El año es 294 H, como se indica en la página. Las fechas utilizadas en el libro son fechas hijri.

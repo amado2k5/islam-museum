@@ -2,8 +2,8 @@
 id: job/hajib
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/job/hajib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/job/hajib.md}
 ---
 ## Resumen
 El hajib era el funcionario de la corte que controlaba el acceso al gobernante. Traía ante sí a funcionarios, delegaciones y peticionarios y organizaba las ceremonias. En muchos estados, el cargo convirtió a su titular en uno de los hombres más poderosos del gobierno. Su rango cambiaba de estado en estado: por debajo del visir bajo los abasíes, más fuerte que el visir en la España omeya, comandante superior bajo los samaníes y los gaznávidas, y en el estado mameluco el jefe de ceremonias que también conocía algunos casos. {cite:tdv-hacib p.508-511}
@@ -62,4 +62,4 @@ En algunos estados túrquicos de la India el hajib mantuvo su importancia. Los h
 La entrada no cubre el hajib otomano, los sucesores modernos del cargo, ni la fecha del fundador bajo los omeyas. Poseedores Los nombres de la entrada más allá de los dos aquí enlazados aún no cuentan con registros personales en el museo, por lo que no están escritos. La bibliografía de la entrada no fue leída para este registro.
 
 ## Referencias
-- Enciclopedia TDV del Islam, "HÂCİB", vol. 14, Aydın Taneri, pp. 508–511, Estambul 1996. {cite:tdv-hacib p.508-511}
+- Enciclopedia Islámica TDV, "HÂCİB", vol. 14, Aydın Taneri, pp. 508–511, Estambul 1996. {cite:tdv-hacib p.508-511}

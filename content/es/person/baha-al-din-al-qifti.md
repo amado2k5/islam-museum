@@ -2,11 +2,11 @@
 id: person/baha-al-din-al-qifti
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/baha-al-din-al-qifti.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/baha-al-din-al-qifti.md}
 ---
 ## Resumen
-Baha' al-Din al-Qifti el cadí; Estudió fiqh con al-Majd al-Qushayri y usul con al-Shams al-Isfahani en Qus, y conoció a 'Izz al-Din Ibn 'Abd al-Salam y al-Zaki al-Mundhiri en El Cairo. {cite:shadharat-dhahab p. 768-769}
+Bahá' al-Din al-Qadi al-Qadir; estudió jurisprudencia con al-Majd al-Qushayri y al-'Usl con al-Shams al-Isfahani en al-Qas, y conoció a Izz al-Din ibn Abd al-Salam y al-Zaki al-Mandari en El Cairo. {cite:shadharat-dhahab p. 768-769}
 
-## Su cargo de juez
-Ostentó el cargo de juez de Isna y la enseñanza de sus Mu'izziyya —Isna, según la fuente, estaba plagada de Rafida— y defendió la Sunna hasta que los Rafida decidieron matarlo; Dios lo protegió. Taqi al-Din Ibn Daqiq al-'Id fue uno de los que se beneficiaron de él; escribió numerosos libros, dedicando su tiempo a la recitación, la enseñanza y la composición. {cite:shadharat-dhahab p. 768-769}
+## Sabiduría
+Practicó la sabiduría de al-Isna y las enseñanzas de Mu'izziyah — al-Isna, según la fuente, está lleno de al-Rafidah — y se mantuvo al lado de la Sunna hasta que al-Rafidah decidió matarlo; Dios lo protegió. Taqi al-Din ibn Duqqaq al-'Id fue uno de los que se beneficiaron de él; escribió muchos libros y su tiempo se dividió entre la recitación, la enseñanza y la escritura. {cite:shadharat-dhahab p. 768-769}

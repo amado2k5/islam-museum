@@ -2,11 +2,11 @@
 id: person/artuq-ibn-aksak
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/artuq-ibn-aksak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/artuq-ibn-aksak.md}
 ---
 ## Visión general
-Artuq ibn Aksak, un mameluco del sultán [[person/malikshah|Malik Shah]] ibn Alp Arslan. Ibn Khaldun le otorga una "posición alabada" en su estado. {cite:tarikh-ibn-khaldun-ibar}
+Artuq ibn Aksak, un mameluco del sultán [[person/malikshah|Malik Shah]] Ibn Alp Arslan. Ibn Khaldun le otorga una "posición alabada" en su estado. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Su carrera
 Estaba sobre Hulwan y sus tierras vecinas en Irak. Malik Shah lo envió con un ejército para sitiar Mosul junto con Fakhr al-Dawla ibn Jahir en 477 H, y Muslim ibn Qurayshi lo derrotó y lo sitió en Amid. {cite:tarikh-ibn-khaldun-ibar}

@@ -2,14 +2,14 @@
 id: event/sulh-of-fadak
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/sulh-of-fadak.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/sulh-of-fadak.md}
 ---
 ## Visión general
-A su regreso de Jáybar, el Profeta envió a [[person/muhayyisa-ibn-masud|Muhayyisa ibn Mas’ud al-Ansari]] a los habitantes de [[place/fadak|Fadak]] para invitarlos al Islam. Su jefe era Yusha’ ibn Nun, de origen judío, y llegaron a un acuerdo con él, cediéndole la mitad de la tierra con sus recursos, lo cual este aceptó. {cite:futuh-buldan-maarif-1407 p.41-42}
+A su regreso de Khaybar, el Profeta envió [[person/muhayyisa-ibn-masud|Muhayyisa ibn Mas'ud al-Ansari]] a la gente de [[place/fadak|Fadak]] llamarlos al Islam. Su jefe fue Yusha' ibn Nun el judío, y hicieron las paces con él en la mitad de la tierra con su tierra, y él aceptó. {cite:futuh-buldan-maarif-1407 p.41-42}
 
-## Otra versión
-Según otra versión, un grupo reducido de los habitantes de Jáybar se atrincheró y solicitó que se les perdonara la vida y se les permitiera partir. Al enterarse de esto, los habitantes de Fadak aceptaron las mismas condiciones. {cite:futuh-buldan-maarif-1407 p.41-42}
+## Otra cuenta
+En otro relato, un remanente del pueblo de Khaybar se fortificó y pidió que se les perdonara la sangre y que fueran expulsados. Cuando la gente de Fadak escuchó eso, aceptó las mismas condiciones. {cite:futuh-buldan-maarif-1407 p.41-42}
 
 ## El destino de la tierra
-La mitad de Fadak pasó a ser propiedad exclusiva del Profeta, ya que no fue conquistada a caballo ni con camellos de guerra, y él destinó lo que recibía de ella a los viajeros. Este acontecimiento está relacionado con el capítulo sobre [[concept/fay|los botines]]. La fecha aproximada es el 7 H, y la conversión se deriva de ello. {cite:futuh-buldan-maarif-1407 p.41-42}
+La mitad de Fadak pasó a ser propiedad exclusiva del Profeta, porque no fue tomada a caballo ni a caballo, y gastó lo que le llegó en los caminantes. El evento está relacionado con el capítulo sobre [[concept/fay|Los botíns]]. La fecha es aproximada, en el año 7 H, y se deriva la conversión. {cite:futuh-buldan-maarif-1407 p.41-42}

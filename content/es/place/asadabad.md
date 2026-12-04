@@ -2,15 +2,15 @@
 id: place/asadabad
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/asadabad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/asadabad.md}
 ---
 
 ## Visión general
-Asadabadh es una ciudad en al-Jibal, a unos siete farsakhs o 54 km al suroeste de Hamadhan, en la ladera occidental del Alwand Kuh, a la entrada de una llanura fértil y bien cultivada a unos 5659 pies de altitud. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}
+Asadabadh es una localidad en al-Jibal, a unos siete farsakhs o 54 km al suroeste de Hamadhan, en la ladera occidental del Alwand Kuh, en la entrada de una llanura fértil y bien cultivada, a unos 5.659 pies. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}
 
-## Identidad y el viejo camino
-Como estación de caravanas permanente en la famosa ruta antigua que unía Hamadán (Ecbatana) con Bagdad (o Babilonia), se trata de un asentamiento que se remonta a la antigüedad. Tomaschek lo identifica probablemente con la Alpardva de Isidoro de Carax y la Beltra de la Tabula Peutingeriana. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}
+## Identidad y el camino antiguo
+Como estación permanente de caravanas en la famosa antigua carretera de Hamadhan (Ecbatana) a Bagdad (o Babilonia), es un asentamiento que se remonta a la antigüedad. Tomaschek lo identifica probablemente con la Alpardva de Isidoro de Charax y con los Beltra de la Tabula Peutingeriana. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}
 
 ## Prosperidad medieval y notas posteriores
-En la Edad Media árabe, e incluso durante el período mongol, Asadabadh era un lugar próspero y densamente poblado con excelentes mercados; sus habitantes gozaban de una buena posición económica gracias a la abundante cosecha de huertos regados por canales. En 1872, Bellew la encontró como un hermoso pueblo de unas 200 casas, algunas ocupadas por familias judías. En los relatos de viajeros europeos, sus nombres incluyen Absadabadh, Sa'idabadh y Sahadabadh. En el año 514 de la Hégira (1120 d. C.), los dos sultanes selyúcidas, Mas'ud de Mosul y Mahmud de Isfahán, libraron una batalla en Asadabadh, que ganó Mahmud. A unos tres farsakhs de distancia se encontraban ruinas sasánidas que los árabes llamaban Matbakh o Matabikh Kisra, las Cocinas de Cosroes. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}
+En la Edad Media árabe, e incluso en el periodo mongol, Asadabadh era un lugar próspero, densamente poblado con excelentes mercados; sus habitantes estaban bien afortunados gracias a la abundante cosecha de jardines regados por canales. En 1872 Bellew lo encontró un buen pueblo de unas 200 casas, algunas ocupadas por familias judías. Sus nombres en los relatos de viajeros europeos incluyen Absadabadh, Sa'idabadh y Sahadabadh. En el año 514 H (1120) los dos sultanes saljuquis, Mas'ud de Mosul y Mahmud de Isfahán, libraron una batalla en Asadabadh, que Mahmud ganó. A unos tres farsakhs de distancia se alzaban ruinas sasánidas que los árabes llamaban Matbakh o Matabikh Kisra, las Cocinas de Chosroes. {cite:encyclopaedia-of-islam-2 vol. 1 p. 734-735}

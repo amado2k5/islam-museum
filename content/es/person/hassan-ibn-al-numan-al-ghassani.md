@@ -2,12 +2,12 @@
 id: person/hassan-ibn-al-numan-al-ghassani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hassan-ibn-al-numan-al-ghassani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hassan-ibn-al-numan-al-ghassani.md}
 ---
 
 ## Visión general
-Hassan ibn al-Numan al-Ghassani, gobernador de Ifriqiya en el periodo omeya. Hizo campaña contra al-Kahina, reina de los bereberes, y fue derrotado por ella. Luego se estableció en palacios del distrito de Barqa, que fueron llamados los Palacios de Hassan. Más tarde hizo campaña contra ella por segunda vez y la mató, tomó prisioneros de los bereberes y los envió a Abd al-Aziz ibn Marwan ([[event/hassan-vs-kahina|Hassan y al-Kahina]]). {cite:futuh-buldan-maarif-1407}
+Hassan ibn al-Numan al-Ghassani, gobernador de Ifriqiya en el periodo omeya. Hizo campaña contra al-Kahina, reina de los bereberes, y fue derrotado por ella. Luego se estableció en palacios del distrito de Barqa, que se llamaron los Palacios de Hassan. Más tarde hizo campaña contra ella por segunda vez y la mató, tomó prisioneros de los bereberes y los envió a Abd al-Aziz ibn Marwan ([[event/hassan-vs-kahina|Hassan y al-Kahina]]). {cite:futuh-buldan-maarif-1407}
 
 Al-Salabi informa que fundó la ciudad de Túnez en el año 82 H como base militar naval, por orden de Abd al-Malik ibn Marwan. {cite:salabi-umayyad-state-2020 p.20}
 

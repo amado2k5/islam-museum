@@ -2,8 +2,8 @@
 id: person/khursheed-ahmad
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/khursheed-ahmad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/khursheed-ahmad.md}
 ---
 
 # Khursheed Ahmad
@@ -24,11 +24,11 @@ Sus naats más conocidos incluyen 'Zameen-o-Zaman Tumhare Liye', que le dio fama
 
 ## Honores
 
-Recibió el Premio Nigar y, en 1996, el [[award/pride-of-performance|Orgullo de Actuación]] otorgado por el Gobierno de Pakistán. {cite:wikipedia-khursheed-ahmad-en}
+Recibió el Premio Nigar y, en 1996, el [[award/pride-of-performance|Orgullo de la Actuación]] del Gobierno de Pakistán. {cite:wikipedia-khursheed-ahmad-en}
 
 ## Muerte
 
-De vuelta en Karachi tras un mehfil-e-milad en Faisalabad, desarrolló problemas de presión arterial y fue trasladado al hospital; tras una semana de tratamiento y una operación, falleció de una hemorragia cerebral el 30 de agosto de 2007, según informó Dawn. Fue rezado en la mezquita Rahmania en Tariq Road después de la oración del viernes y enterrado junto al santuario de Abdullah Shah Ghazi; asistieron muchos naat khawans, entre ellos [[person/waheed-zafar-qasmi|Qari Waheed Zafar Qasmi]]. Su hijo Hasan Khursheed y su hermano Shafiq Ahmad también son naat khawans. {cite:wikipedia-khursheed-ahmad-en} {cite:wikidata-khursheed-ahmad}
+De vuelta en Karachi tras un mehfil-e-milad en Faisalabad, desarrolló problemas de tensión arterial y fue trasladado al hospital; tras una semana de tratamiento y una operación, falleció de una hemorragia cerebral el 30 de agosto de 2007, según informó Dawn. Fue rezado en la mezquita Rahmania en Tariq Road tras la oración del viernes y enterrado junto al santuario de Abdullah Shah Ghazi; muchos naat khawans, entre ellos [[person/waheed-zafar-qasmi|Qari Waheed Zafar Qasmi]], asistió. Su hijo Hasan Khursheed y su hermano Shafiq Ahmad también son naat khawans. {cite:wikipedia-khursheed-ahmad-en} {cite:wikidata-khursheed-ahmad}
 
 ## Huella
 

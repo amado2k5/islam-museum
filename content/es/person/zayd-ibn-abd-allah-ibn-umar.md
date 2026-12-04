@@ -2,15 +2,15 @@
 id: person/zayd-ibn-abd-allah-ibn-umar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/zayd-ibn-abd-allah-ibn-umar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/zayd-ibn-abd-allah-ibn-umar.md}
 ---
 
 ## Resumen
-Zayd ibn Abdallah ibn Umar ibn al-Khattab, sucesor mediano de la familia de Umar ibn al-Khattab, nacido durante el califato de su abuelo; al-Taqrib lo califica como "digno de confianza, de segunda estratificación" {cite:taqrib-al-tahdhib p.212}.
+Zayd ibn Abdallah ibn Umar ibn al-Khattab, sucesor mediano de la familia de Umar ibn al-Khattab, nacido durante el califato de su abuelo; al-Taqrib lo califica como "digno de confianza, de segunda capa" {cite:taqrib-al-tahdhib p.212}.
 
 ## Su entrada en Taqrib al-Tahdhib
-Ibn Hajar escribe en al-Taqrib: Zayd ibn Abdallah ibn Umar ibn al-Khattab — digno de confianza, de segunda estratificación, nacido durante el califato de su abuelo; al-Bukhari, musulmán, al-Nasa'i e Ibn Maja narran de él {cite:taqrib-al-tahdhib p.212}. El material kashif al-Dhahabi incorporado en esta edición añade: transmitió de su padre, y Nafi' el cliente de Ibn Umar y su nieto Umar ibn Muhammad transmitió de él {cite:taqrib-al-tahdhib p.212}.
+Ibn Hajar escribe en al-Taqrib: Zayd ibn Abdallah ibn Umar ibn al-Khattab — digno de confianza, de segunda estratificación, nacido durante el califato de su abuelo; al-Bukhari, musulmán, al-Nasa'i e Ibn Maja narran de él {cite:taqrib-al-tahdhib p.212}. El material kashif al-Dhahabi incorporado en esta edición añade: transmitió de su padre, y Nafi' el cliente de Ibn Umar y su nieto Umar ibn Muhammad transmitieron de él {cite:taqrib-al-tahdhib p.212}.
 
 ## Su lugar en la casa de Umar
 Creció en una casa de eruditos en Quraysh: su padre Abdallah ibn Umar fue uno de los transmisores de hadices más prolíficos de los Compañeros, y su abuelo fue Umar ibn al-Khattab; haber nacido durante el califato de su abuelo le convierte en uno de los hijos mayores de Abdallah ibn Umar {cite:taqrib-al-tahdhib p.212}.

@@ -2,8 +2,8 @@
 id: person/saliha-erdim
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/saliha-erdim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/saliha-erdim.md}
 ---
 ## Resumen
 Saliha Erdim es una consejera familiar y autora turca, nacida en Havza, Samsun, en 1956. Trabaja en temas de matrimonio, crianza y comunicación familiar, cofundó la consultoría Yeryüzü Eğitim Danışmanlık y presenta programas de educación familiar en la radio turca desde 1997. Sus libros sobre la vida familiar son ampliamente leídos y sus charlas alcanzan una amplia audiencia online — alrededor de 1,4 millones de seguidores en Instagram según el recuento de Heepy para la cosecha de noviembre de 2026, y unos 336.000 suscriptores en su canal de YouTube según el recuento de ThoughtLeaders (cifras desactualizadas de la plataforma, no datos verificados en museos). {cite:kitapyurdu-saliha-erdim}

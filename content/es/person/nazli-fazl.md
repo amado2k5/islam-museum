@@ -2,8 +2,8 @@
 id: person/nazli-fazl
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/nazli-fazl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/nazli-fazl.md}
 ---
 ## Visión general
 Nazli Zainab Hanim (1853–1913) fue una princesa egipcia de la dinastía Muhammad Ali y hija del príncipe Mustafa Fazl Pasha, y una de las primeras mujeres en revivir la tradición del salón literario en el mundo árabe, celebrando el suyo en su palacio de El Cairo desde la década de 1880 hasta su muerte. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
@@ -42,7 +42,7 @@ Nazli viajó por primera vez a Túnez en 1896 para visitar a su hermana, la prin
 
 En Túnez se relacionó con reformistas tunecinos y se unió a sus actividades, fue nombrada presidenta honoraria de la asociación cultural Khalduniyya y, añade el artículo francés, ocupó la presidencia honoraria de la Sociedad Deportiva Musulmana de Túnez desde 1906 hasta 1913. {cite:wikipedia-nazli-fazl-ar} {cite:wikipedia-nazli-fazl-fr}
 
-En su segundo viaje a Tuneces conoció al joven funcionario Khelil Bouhageb, hijo del juez y reformador Salem Bouhageb y futuro primer ministro de Túnez, veinte años menor que ella, y decidió casarse con él: el artículo inglés fecha el matrimonio el 22 de abril de 1900, registrado en el consulado francés en El Cairo, mientras que el artículo francés indica 1898; con permiso francés la pareja se estableció en Túnez. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
+En su segundo viaje a Tuneces conoció al joven funcionario Khelil Bouhageb, hijo del juez y reformador Salem Bouhageb y futuro primer ministro de Túnez, veinte años menor que ella, y decidió casarse con él: el artículo inglés fecha el matrimonio el 22 de abril de 1900, registrado en el consulado francés en El Cairo, mientras que el artículo francés indica 1898; con permiso francés, la pareja se estableció en Túnez. {cite:wikipedia-nazli-fazl-en} {cite:wikipedia-nazli-fazl-fr}
 
 Estableció su casa en La Marsa, la Villa Ramsés, un centro cultural para la intelectualidad tunecina y el eje de las relaciones entre Túnez y El Cairo: allí Muhammad Abduh conoció a la élite tunecina y, a través de ella, los principales egipcios establecieron contacto con los Jóvenes Tunecinos. {cite:wikipedia-nazli-fazl-en}
 

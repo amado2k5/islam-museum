@@ -2,8 +2,8 @@
 id: place/nekour
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/nekour.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/nekour.md}
 ---
 ## Visión general
 Nekour es una antigua ciudad situada en la costa de al-Rif, en el Lejano Magrib, entre dos ríos, uno de los cuales también se llama Nekour y cuyo nacimiento está en la tierra de Kazanaya, según Ibn Khaldun. Fue la sede del reino de los Banu Salih ibn Mansur de Ghumara. {cite:tarikh-ibn-khaldun-ibar p.1662-1663}

@@ -2,12 +2,12 @@
 id: person/hujr-ibn-al-harith-al-kindi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hujr-ibn-al-harith-al-kindi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hujr-ibn-al-harith-al-kindi.md}
 ---
 
 ## Visión general
-Hujr ibn al-Harith ibn Amr al-Kindi, Abu Imru al-Qays, hijo mayor de [[person/al-harith-ibn-amr-al-kindi|al-Harith ibn Amr al-Kindi]] y padre del poeta Imru al-Qays. Era de [[group/kinda|Kinda]]. {cite:kamil-ibn-al-athir p.382-383}
+Hujr ibn al-Harith ibn Amr al-Kindi, Abu Imru al-Qays, el hijo mayor de [[person/al-harith-ibn-amr-al-kindi|al-Harith ibn Amr al-Kindi]] y padre del poeta Imru al-Qays. Era de [[group/kinda|Más o menos]]. {cite:kamil-ibn-al-athir p.382-383}
 
 ## Su reinado
 Ibn al-Athir relata que su padre lo nombró gobernante de los Banu Asad ibn Khuzayma, Ghatafan y Kinana, y le asignó una recompensa y un tributo de ellos. {cite:kamil-ibn-al-athir p.382-383}

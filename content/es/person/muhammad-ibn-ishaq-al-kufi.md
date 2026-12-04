@@ -2,12 +2,12 @@
 id: person/muhammad-ibn-ishaq-al-kufi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muhammad-ibn-ishaq-al-kufi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-ibn-ishaq-al-kufi.md}
 ---
 ## Resumen
-Abu Abd Allah Muhammad ibn Ishaq al-Kufi se preparó para el encuentro con Dios y se mantuvo a salvo de separarse. Estaba tacaño con las horas y lamentaba su pérdida. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da una nota en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], impreso número 514, secuencia 515, en las páginas 150 y 151. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/150} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/151}
+Abu Abd Allah Muhammad ibn Ishaq al-Kufi se preparó para el encuentro con Dios y se mantuvo a salvo de la separación. Avaró las horas y lamentó su pérdida. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da un aviso en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], número impreso 514, secuencia 515, en las páginas 150 y 151. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/150} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/151}
 
 ## Los días son flechas
 Abd Allah ibn Ali al-Umawi relata de Muhammad ibn Ishaq que un hombre sabio dijo: los días son flechas y las personas son objetivos, y el tiempo te dispara cada día con sus flechas y te usa con sus noches y días hasta que ocupa todas tus partes. ¿Cuánto tiempo permanecerás entero mientras los días caen sobre ti y las noches se apresuran por tu cuerpo? Si se descubriera el daño que han causado los días, estarías solo en cada día que te llega. El aviso describe entonces el mundo: este mundo es el momento en que tu mirada vuelve a ti, porque lo que ha pasado se te ha escapado y lo que no ha llegado no puedes conocerlo; la esperanza es larga y la vida corta, y todo vuelve a Dios. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/150} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/151}

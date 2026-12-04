@@ -2,12 +2,12 @@
 id: work/matn-abi-shuja
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/work/matn-abi-shuja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/work/matn-abi-shuja.md}
 ---
 
 ## Resumen
-Ghayat al-Ikhtisar, conocido como Matn Abi Shuja', en Shafi'i fiqh de Ahmad ibn al-Husayn al-Asfahani Abu Shuja' (m. ca. 593 H): un manual en prosa que reúne los capítulos de fiqh desde tahara hasta jinayat; la cartilla Shafi'i más conocida para principiantes {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+Ghayat al-Ikhtisar, conocido como Matn Abi Shuja', en el fiqh Shafi'i de Ahmad ibn al-Husayn al-Asfahani Abu Shuja' (m. ca. 593 H) — un manual de prosa que reúne los capítulos del fiqh desde tahara hasta jinayat; el manual shafií más conocido para principiantes {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
 ## El autor
 المؤلف: أبو شجاع الأصفهاني شافعي المذهب من أهل أصفهان واستقر بالبصرة قاضياً.
@@ -15,6 +15,6 @@ Ghayat al-Ikhtisar, conocido como Matn Abi Shuja', en Shafi'i fiqh de Ahmad ibn 
 ## Comentarios y enseñanza
 عليه شروح كثيرة منها فتح القريب لابن قاسم الغزي وكنز الراغبين للجلوي وإعانة الطالبين {cite:al-mutun-al-ilmiyya-azhar}.
 
-## Para los visitantes más jóvenes
+## Para visitantes más jóvenes
 Matn Abi Shuja' es el primer libro de fiqh shafi'i para principiantes, con numerosos comentarios.
 

@@ -2,11 +2,11 @@
 id: place/moscow
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/moscow.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/moscow.md}
 ---
 ## Visión general
-Moscú es la capital de Rusia, registrada por el Instituto Arqueológico Alemán como lugar poblado con su nombre alemán Moskau. {cite:idai-gazetteer 2091741}
+Moscú es la capital de Rusia, y el Instituto Alemán de Arqueología la ha registrado como lugar poblado bajo su nombre alemán, Moscú. {cite:idai-gazetteer 2091741}
 
 ## En el iDAI.gazetteer
-El iDAI.gazetteer del Instituto Arqueológico Alemán registra este lugar con el n.º 2091741 y el nombre preferido «Moskau», clasificado como lugar poblado; su superior en la jerarquía es la unidad administrativa Rusia. Entre los nombres que registra figuran «Moscow» (inglés), «Moskva», «Moscou» (francés), «Moscú» (español), «Mosca» (italiano), «Москва» (ucraniano) y «موسكو» (árabe). Vincula el lugar con el n.º 524901 de GeoNames, con un registro GND y con identificadores de los tesauros Arachne y Zenon. {cite:idai-gazetteer 2091741}
+iDAI.gazetteer del Instituto Alemán de Arqueología lista este lugar bajo el número 2091741 con el nombre preferido 'Moskau', clasificado como lugar habitado; su lugar matriz en la jerarquía es la unidad administrativa Rusia. Entre los nombres que registra se encuentran 'Moscow' (en inglés), 'Moskva', 'Moscow' (en francés), 'Moscow' (en español), 'Moska' (en italiano), 'Москва' (en ucraniano) y 'Moscow' (en árabe). El lugar está vinculado a los nombres geográficos 524901, al registro GND y a los identificadores de los códigos Arakne y Xenón. {cite:idai-gazetteer 2091741}

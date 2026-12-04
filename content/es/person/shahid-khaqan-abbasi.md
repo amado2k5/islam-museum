@@ -2,8 +2,8 @@
 id: person/shahid-khaqan-abbasi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/shahid-khaqan-abbasi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/shahid-khaqan-abbasi.md}
 ---
 ## Resumen
 Shahid Khaqan Abbasi (nacido el 27 de diciembre de 1958) es un político y empresario pakistaní que ejerció como primer ministro de Pakistán desde agosto de 2017 hasta mayo de 2018. Formado como ingeniero eléctrico, entró en política en 1988 tras la muerte de su padre, ocupó el escaño de Rawalpindi en la Asamblea Nacional durante varios mandatos, presidió Pakistan International Airlines, fundó la aerolínea Airblue y fue ministro de Petróleo y Recursos Naturales de 2013 a 2017 antes de suceder a Nawaz Sharif como primer ministro. Dejó la Liga Musulmana de Pakistán (N) en diciembre de 2023 y en 2024 fundó un nuevo partido, Awaam Pakistan, que preside. {cite:wikipedia-shahid-khaqan-abbasi-en} {cite:wikidata-shahid-khaqan-abbasi}

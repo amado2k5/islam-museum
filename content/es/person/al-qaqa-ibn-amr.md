@@ -2,8 +2,8 @@
 id: person/al-qaqa-ibn-amr
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-qaqa-ibn-amr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-qaqa-ibn-amr.md}
 ---
 ## Visión general
 Al-Qa'qa' ibn Amr, comandante de los héroes de al-Qadisiyya según al-Mas'udi. Vino con Hashim ibn Utba como refuerzos desde Siria, con cinco mil jinetes de Rabi'a y Mudar y mil de Yemen, un mes después de la conquista de Damasco. {cite:muruj-al-dhahab p. 609-610}

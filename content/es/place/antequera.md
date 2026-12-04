@@ -2,11 +2,21 @@
 id: place/antequera
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 9)", model: "claude-sonnet-5-5", run: "spanish-w9-2026-11-18", source: "content/en/place/antequera.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/antequera.md}
 ---
-## Visión general
-Antequera: una ciudad cerca de Archidona, con treinta y cinco millas entre ella y Málaga. al-Idrisi refiere que los rebeldes de al-Ándalus la evacuaron después del gobierno de Ibn Abi Amir. {cite:nuzhat-al-mushtaq-2002 p.570}
 
-## En el gazetteer de Pleiades
-Pleiades, el gazetteer abierto de lugares antiguos, enumera este lugar bajo el título «Antequera» (Pleiades n.º 265798), clasificado como cantera, con actividad atestiguada desde 330 a. C. hasta 300 d. C. {cite:pleiades 265798}
+## Resumen
+Antequera es una ciudad entre las pobladas fortalezas de los distritos entre Málaga y Córdoba; junto con su hermana Archidona se encuentra a treinta y cinco millas de Málaga, y ambas ciudades fueron vaciadas por los rebeldes de al-Ándalus tras el gobierno de Ibn Abi Amir, quien defendió el estado omeya.
+
+## Ubicación y contexto
+Aparece en Nuzhat al-Mushtaq dentro de la descripción de los distritos de al-Ándalus entre Málaga y Córdoba; Antequera y Archidona son localidades vecinas a treinta y cinco millas de Málaga, y los rebeldes de al-Ándalus las vaciaron tras el gobierno de Ibn Abi Amir.
+
+## En los textos
+Al-Idrisi escribe: "De los distritos: la ciudad de Archidona y Antequera, entre ellas y Málaga treinta y cinco millas; Archidona y Antequera fueron dos ciudades vaciadas por los rebeldes de al-Ándalus tras el gobierno de Ibn Abi Amir, quien defendió el estado omeya" {cite:nuzhat-al-mushtaq-2002 p.570}.
+
+## Notas curatoriales
+- Fuente leía: Nuzhat al-Mushtaq, edición de El Cairo 2002, texto OCR del escaneo; los números de página son índices de escaneo.
+- El escaneo dice "أخلتهما متن الثوار"; la intención es que los rebeldes de al-Ándalus las vaciaron — la idea se presenta sin fidelidad letra por letra.
+- Las coordenadas del registro son las de la actual Antequera; al-Idrisi la sitúa solo en relación con Málaga y Archidona.

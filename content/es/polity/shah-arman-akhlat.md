@@ -2,8 +2,8 @@
 id: polity/shah-arman-akhlat
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/polity/shah-arman-akhlat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/polity/shah-arman-akhlat.md}
 ---
 ## Visión general
 Los shahs armenios de Akhlat, un estado fundado por Sukman al-Qutbi en el año 493 H (alrededor del 1100 d.C.). Fue el principado armenio más fuerte de la era selyúcida, y cayó en 642 H a manos de Hulagu. {cite:tarikh-islam-hasan-ibrahim p.83} {cite:tarikh-islam-hasan-ibrahim p.88-89}

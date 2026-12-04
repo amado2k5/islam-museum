@@ -2,15 +2,15 @@
 id: event/angel-blows-spirit-into-fetus
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/angel-blows-spirit-into-fetus.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/angel-blows-spirit-into-fetus.md}
 ---
 
 ## La historia
-Según el hadiz de Abdullah ibn Masud, recogido en *Al-Arba’in* de al-Nawawi, con el comentario de Ibn Rajab: cada uno de ustedes se forma en el vientre de su madre durante cuarenta días como una gota, luego se convierte en un coágulo similar, después en una masa semejante; entonces Alá envía al ángel que insufla el espíritu en él y ordena que se registren cuatro cosas: su sustento, su plazo de vida, sus acciones y si será una persona desgraciada o bendecida {cite:ibn-rajab-jami-ulum-hikam} [[passage/arbaun-04|Cuarenta 4]].
+Del hadiz de Abdullah ibn Masud en los Cuarenta de al-Nawawi con el comentario de Ibn Rajab: cada uno de vosotros está reunido en el vientre de su madre cuarenta días como una gota, luego se convierte en un coágulo así, luego en un bulto masticado como aquel; entonces Alá envía al ángel que sopla el espíritu dentro de él y manda cuatro cosas: que se escriba su provisión, su mandato, su obra y si es miserable o bendecido {cite:ibn-rajab-jami-ulum-hikam} [[passage/arbaun-04|Cuarenta y 4]].
 
 ## El significado
-En este hadiz, el ángel es quien, por mandato de Alá, insufla el espíritu en el feto, y en ese mismo momento se registra el decreto: el sustento, las acciones, el plazo de vida y si será una persona bendecida o desgraciada {cite:ibn-rajab-jami-ulum-hikam}.
+En este hadiz el ángel es quien sopla el espíritu en el feto por mandato de Alá, y el decreto — provisión, acto, término y benaventura o miseria — se escribe en el momento del soplamiento {cite:ibn-rajab-jami-ulum-hikam}.
 
 ## Notas
-Según los hadices sobre el *qadar* que se encuentran en el comentario de Ibn Rajab sobre *Al-Arba’in*; el “Navegador de Yinn y Demonios” lo muestra en la sección de los ángeles {cite:ibn-rajab-jami-ulum-hikam}.
+De los hadices de qadar en el comentario de Ibn Rajab sobre los Cuarenta; el Explorador de Jinn y Diablos lo muestra en la sección de ángeles {cite:ibn-rajab-jami-ulum-hikam}.

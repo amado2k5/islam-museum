@@ -2,17 +2,17 @@
 id: question/what-is-dhikr
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/question/what-is-dhikr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/question/what-is-dhikr.md}
 ---
 
-## Respuesta corta
-Dhikr es el recuerdo de Dios con el corazón y la lengua. Es uno de los actos de adoración en los que un musulmán participa con frecuencia, y los estudiosos han escrito numerosos libros sobre ello.
+## La respuesta corta
+Dhikr es el recuerdo de Alá en el corazón y en la lengua. Es uno de los actos de adoración que los musulmanes realizan con frecuencia, y los estudiosos han escrito numerosos libros sobre ello.
 
 ## Respuesta detallada
-En el islam, dhikr es el recuerdo de Dios con el corazón y la lengua. Es uno de los actos de adoración. La entrada sobre [[concept/dhikr|dhikr]] presenta su significado y sus formas.
-El Dhikr está vinculado a la oración e incluye lo que se dice en ella y después de ella. La entrada sobre [[practice/salah|la oración]] presenta sus tiempos y sus pilares.
-Los métodos y letanías del dhikr varían entre personas, escuelas y órdenes, por lo que esta entrada presenta el principio general sin detallar las letanías.
+En el Islam, el recuerdo es el recuerdo de Dios con el corazón y la lengua. Es uno de los actos de adoración. Introducción a [[concept/dhikr|Al-Dhikr]] Presenta su significado y sus formas.
+El Dhikr está vinculado a la oración e incluye lo que se dice durante y después de ella. Introducción a [[practice/salah|Oración]] Presenta su época y su enfoque.
+Los métodos y tradiciones de recuerdo varían entre personas, escuelas y monjes, por lo que esta introducción presenta el principio general sin detallar las liturgias.
 
-## No cubierto aquí
-Los detalles y los desacuerdos se añaden en sus entradas relacionadas.
+## Lo que no se menciona aquí
+Los detalles y discrepancias se añaden en las entradas correspondientes.

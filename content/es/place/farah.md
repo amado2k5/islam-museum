@@ -2,8 +2,8 @@
 id: place/farah
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/place/farah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/farah.md}
 ---
 ## Visión general
 Farah es una ciudad más grande que Qarnayn, con unas sesenta aldeas y mucha palma y fruta abundante. Se encuentra a tres etapas de Jazza, y un río la atraviesa que rega la mayoría de sus distritos. {cite:nuzhat-al-mushtaq-2002 p.457}

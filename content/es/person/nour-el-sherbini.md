@@ -2,8 +2,8 @@
 id: person/nour-el-sherbini
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/nour-el-sherbini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/nour-el-sherbini.md}
 ---
 ## Resumen
 Nour Atef Ahmed Zaki El Sherbini es una jugadora profesional egipcia de squash, nacida en Alejandría el 1 de noviembre de 1995. Ostenta el récord, junto con Nicol David de Malasia, de más títulos mundiales individuales femeninos, con ocho: 2015, 2016, 2018-19, 2019-20, 2020-21, 2022, 2023 y 2025. Ha sido clasificada número 1 del mundo en individual femenino por la Women's Squash Association en varias ocasiones, ha ganado el British Open en cuatro ocasiones y, hasta mayo de 2025, ostentaba 45 títulos PSA. {cite:wikipedia-nour-el-sherbini-en} {cite:wikidata-nour-el-sherbini}

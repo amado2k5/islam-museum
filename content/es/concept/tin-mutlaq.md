@@ -2,24 +2,24 @@
 id: concept/tin-mutlaq
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/tin-mutlaq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/tin-mutlaq.md}
 ---
 
 ## Naturaleza
-Esta es la Tierra, de todos los lugares. {cite:canon-ibn-sina-print-v1 p.503}
+Esta es la tierra entre todos los lugares. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Temperamento
-Todo eso es refrescante. {cite:canon-ibn-sina-print-v1 p.503}
+Todo eso se enfría. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Propiedades
-Seca y limpia. La tierra caliente del suelo soleado seca cuerpos sueltos sin quemarlos, cuando no se mezcla con el quemado, como en fragmentos de cerámica y paredes horneados al sol; tiene un poder disolutivo. Al lavarse de nuevo, se vuelve moderadamente más seco, suave tanto en calor como en frío. {cite:canon-ibn-sina-print-v1 p.503}
+Seca y purifica. La molienda caliente seca los objetos dispersos sin quemarlos, cuando no se mezclan con el tipo quemado, como en fragmentos de cerámica y paredes horneadas bajo el sol; tiene poder de fusión. Cuando se lava de nuevo, se vuelve más moderadamente seca, moderada en calor y frío. {cite:canon-ibn-sina-print-v1 p.503}
 
-## Adorno
-Endurece la carne suelta. {cite:canon-ibn-sina-print-v1 p.503}
+## Decoración
+Aprieta la carne suelta. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Hinchazóns y pústulas
-Con una tirita, para hinchazóns duras y de aspecto porcino. {cite:canon-ibn-sina-print-v1 p.503}
+Con yeso, para hinchazóns duras y cerdos. {cite:canon-ibn-sina-print-v1 p.503}
 
-## Órganos de digestión
-Quienes tienen hidropesía y problemas de bazo que están untados con la tierra del suelo soleado se benefician claramente, y sana enormemente los crecimientos carnosos. {cite:canon-ibn-sina-print-v1 p.503}
+## órganos digestivos
+Benefician a quienes sufren prolapso, a quienes tienen problemas de bazo y a quienes están claramente manchados con suelo soleado, y curan enormemente los crecimientos carnosos. {cite:canon-ibn-sina-print-v1 p.503}

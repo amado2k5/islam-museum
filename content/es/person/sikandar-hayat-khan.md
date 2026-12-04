@@ -2,8 +2,8 @@
 id: person/sikandar-hayat-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sikandar-hayat-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sikandar-hayat-khan.md}
 ---
 ## Resumen
 Khan Bahadur Sir Sikandar Hayat Khan (5 de junio de 1892 – 26 de diciembre de 1942) fue un político y estadista británico-indio del Punjab que ejerció como primer primer ministro del Punjab (1937–1942) al frente del Partido Unionista, el partido de la nobleza terrateniente de la provincia en todas sus comunidades musulmana, sij e hindú. Firmó el Pacto Jinnah–Sikandar en octubre de 1937 y fue un principal defensor y arquitecto de la Resolución de Lahore de marzo de 1940, mientras se opuso a la partición de la propia India. Ejerció dos veces como gobernador interino del Punjab, murió en el cargo y fue enterrado a los pies de la mezquita Badshahi en Lahore. {cite:wikipedia-sikandar-hayat-khan-en} {cite:wikipedia-sikandar-hayat-khan-ar}

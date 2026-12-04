@@ -2,11 +2,12 @@
 id: person/al-hawfi-abu-al-qasim-ahmad-ibn-muhammad
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-hawfi-abu-al-qasim-ahmad-ibn-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-hawfi-abu-al-qasim-ahmad-ibn-muhammad.md}
 ---
-## Visión general
-Abu al-Qasim Ahmad ibn Muhammad ibn Khalaf al-Qal'i al-Hawfi al-Ishbili, uno de los mayores especialistas en la ciencia de la herencia y la redacción de contratos en al-Ándalus. {cite:mawsuat-a3lam-ulama-adaba p.368}
+## Resumen
+Abu al-Qasim Ahmad ibn Muhammad ibn Khalaf al-Qala'i al-Hufi al-Ishbili fue uno de los mayores especialistas en la ciencia de la herencia y en el establecimiento de condiciones en al-Ándalus. {cite:mawsuat-a3lam-ulama-adaba p.368}
 
-## Muerte
-Murió en el año 588 H (1192 d. C.), según la enciclopedia. {cite:mawsuat-a3lam-ulama-adaba p.368}
+## Su muerte
+Murió en 588 H (1192 d.C.) según la enciclopedia. {cite:mawsuat-a3lam-ulama-adaba p.368}
+

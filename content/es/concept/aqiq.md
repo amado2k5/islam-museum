@@ -2,17 +2,17 @@
 id: concept/aqiq
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/aqiq.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/aqiq.md}
 ---
 ## Resumen
-En el léxico, al-aqiq es un valle cortado por un torrente, y una piedra roja utilizada para la incrustación de anillos {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11780}.
+En el léxico, al-aqiq es un valle cortado por un torrente y una piedra roja utilizada para la encasta de los anillos {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11780}.
 
 ## El valle como estación de ihram
-Los Shafi'is prefieren que la gente del este comience el ihram desde al-Aqiq; los Malikis y Hanbalis sostienen que la estación para el pueblo iraquí es Dhat 'Irq {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11781}.
+Los Shafi'is prefieren que la gente del este empiece el ihram desde al-Aqiq; los Malikis y Hanbalis sostienen que la estación para el pueblo de Irak es Dhat 'Irq {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11781}.
 
 ## La piedra
-La mayoría no permite tayammum con él, mientras que los hanafis lo permiten por ser de ese tipo de tierra. La mayoría sostiene que no lleva zakat salvo que se conserve para comercio; los hanbalíes exigen zakat en él {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11781}. No está sujeto a riba; las escuelas difieren en la venta anticipada de este servicio, y la mayoría de los juristas permiten que los hombres lo lleven como adorno {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11782}.
+La mayoría no permite tayammum con él, mientras que los hanafis lo permiten como si fuera del tipo de tierra. La mayoría sostiene que no lleva zakat a menos que se tenga para comercio; los hanbalíes requieren zakat {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11781}. No está sujeto a riba; las escuelas difieren en cuanto a la venta anticipada de él, y la mayoría de los juristas permiten que los hombres lo lleven como adorno {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11782}.
 
 ## Dónde buscar más
 Las estaciones de ihram se tratan bajo «mawaqit», tayammum bajo «tayammum» y zakat bajo «zakat» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11781}.

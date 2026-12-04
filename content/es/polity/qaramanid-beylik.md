@@ -2,8 +2,8 @@
 id: polity/qaramanid-beylik
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/polity/qaramanid-beylik.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/polity/qaramanid-beylik.md}
 ---
 ## Visión general
 Los Qaramanidas, emires turcomanos en la tierra de Rum. Tomaron una parte de la tierra de Rum entre Sivas y la tierra de los Banu Uthman, desde Antioquía y al-Alaya en las montañas marinas hasta Konya. {cite:tarikh-ibn-khaldun-ibar p.1553-1554}

@@ -2,12 +2,12 @@
 id: event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/factions-in-saada-turn-on-ahmad-ibn-yahya-and-hassan-ibn-uthman-is-invited-from-gharq-in-322-ah.md}
 ---
 
 ## Visión general
-Un conflicto en Sa’da aleja a la gente de Ahmad ibn Yahya, e invitan a Hassan ibn Uthman desde Gharq en 322 H.
+Una disputa en Sa'da alejó a la gente de Ahmad ibn Yahya, y Hasan ibn Uthman recibió su nombre tras ahogarse en el año 322 H.
 
-## Detalles
-A principios del 322 H, se desata un conflicto en Sa’da entre varias facciones; los habitantes de Saná se alían con una de ellas. Ahmad ibn Yahya se recluye en su casa, y otros se le oponen. Le escriben a Hassan ibn Uthman ibn Ahmad ibn Ya’fur, que residía en Gharq, y lo invitan. Se dirige a la montaña de Barat, distribuye el dinero que tenía consigo y llega a los Bani al-Harith en Najran, en Rabi’ II de ese mismo año. El texto original presenta una laguna en este punto, según lo indica el editor. Los nombres de las facciones se mencionan en árabe, tal como aparecen en el texto original; no se repiten en las versiones en inglés ni en urdu.
+## Detalle
+A principios del año 322 H, estalló un conflicto en Sa'ad entre varias facciones; el pueblo de Sana'a se puso del lado de una de ellas. Ahmad ibn Yahya permaneció en su hogar, mientras otros se volvieron contra él. Escribieron a Hasan ibn Uthman ibn Ahmad ibn Yafur, que vivía ahogado, y lo invitaron. Fue a Jabal Barat, repartió el dinero que tenía y llegó a Banu al-Harith en Najran en Rabi' al-Thani de ese año. El texto original contiene un vacío en este punto, como indicó el editor. Las facciones fueron mencionadas en árabe tal como estaban impresas; no se repiten en inglés ni en urdu.

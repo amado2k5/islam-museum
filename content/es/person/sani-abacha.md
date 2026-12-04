@@ -2,8 +2,8 @@
 id: person/sani-abacha
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sani-abacha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sani-abacha.md}
 ---
 
 # Y ahora son jóvenes
@@ -12,7 +12,7 @@ Sani Abacha (20 de septiembre de 1943 – 8 de junio de 1998) fue un oficial nig
 
 ## Infancia y carrera militar
 
-Abacha nació en la ciudad de Kano, en el norte de Nigeria, el 20 de septiembre de 1943, hijo de padres kanuri, y estudió en las escuelas de Kano antes de ingresar en el Colegio de Entrenamiento Militar Nigeriano en Kaduna en 1962 y formarse en el Reino Unido. {cite:wikipedia-sani-abacha-ar} {cite:wikipedia-sani-abacha-en} Ascendió a los rangos superiores del ejército, ocupando cargos como Jefe del Estado Mayor de Defensa y Ministro de Defensa bajo Ibrahim Babangida. {cite:wikipedia-sani-abacha-en}
+Abacha nació en la ciudad de Kano, en el norte de Nigeria, el 20 de septiembre de 1943, hijo de padres kanuri, y estudió en las escuelas de Kano antes de ingresar en la Escuela Superior de Entrenamiento Militar Nigeriano en Kaduna en 1962 y formarse en el Reino Unido. {cite:wikipedia-sani-abacha-ar} {cite:wikipedia-sani-abacha-en} Ascendió a los rangos superiores del ejército, ocupando cargos como jefe del Estado Mayor de la Defensa y ministro de Defensa bajo Ibrahim Babangida. {cite:wikipedia-sani-abacha-en}
 
 ## Gobierno
 
@@ -20,7 +20,7 @@ En noviembre de 1993, Abacha tomó el poder mediante un golpe palaciego que desp
 
 ## Religión en las fuentes y muerte
 
-El texto del artículo en inglés califica a Abacha como "musulmán profeso", citando un capítulo erudito de 2005, y el cuadro informativo del artículo en árabe indica su religión como islam; ninguna fuente utilizada nombra una escuela para él, por lo que su valor de fe no está clasificado (desconocido) en su expediente. {cite:wikipedia-sani-abacha-en} {cite:wikipedia-sani-abacha-ar} Abacha murió repentinamente en la residencia presidencial de Abuja el 8 de junio de 1998 y fue enterrado ese mismo día en Kano, según la tradición musulmana y sin autopsia; El general Abdulsalami Abubakar le sucedió y lideró el regreso al gobierno civil. {cite:wikipedia-sani-abacha-en} {cite:wikidata-sani-abacha}
+El texto del artículo en inglés califica a Abacha como "musulmán declarado", citando un capítulo académico de 2005, y el recuadro informativo del artículo árabe indica su religión como islam; ninguna fuente utilizada nombra una escuela para él, por lo que su valor de fe queda sin clasificar (desconocido) en su expediente. {cite:wikipedia-sani-abacha-en} {cite:wikipedia-sani-abacha-ar} Abacha murió repentinamente en la residencia presidencial de Abuja el 8 de junio de 1998 y fue enterrado ese mismo día en Kano, según la tradición musulmana y sin autopsia; El general Abdulsalami Abubakar le sucedió y lideró el regreso al gobierno civil. {cite:wikipedia-sani-abacha-en} {cite:wikidata-sani-abacha}
 
 ## Fuentes
 - Las entidades fuente definidas citadas anteriormente, registradas en `data/source/`.

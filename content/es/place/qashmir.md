@@ -2,18 +2,25 @@
 id: place/qashmir
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/qashmir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/qashmir.md}
 ---
-## Visión general
-Qashmir es una ciudad famosa entre las tierras de la India, que estuvo bajo el reinado del rey Qanuj, según al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 193}
 
-Él distingue entre Qashmir Interior (al-Dakhila), que se encuentra al norte de Samandar a siete etapas, y Qashmir Exterior (al-Kharija), que está a cuatro etapas de Asnand. {cite:nuzhat-al-mushtaq-2002 p. 193}
+## Resumen
+Qashmir es una ciudad famosa entre las tierras de la India bajo la obediencia del rey de Qanuj; al-Idrisi distingue la Qashmir Interior de la Qashmir Exterior y calcula cuatro etapas entre Qashmir y Qarmut.
 
-Desde el interior de Qashmir hasta Qanuj hay aproximadamente siete etapas; Qanuj la describe como una ciudad grande y hermosa con mucho comercio. {cite:nuzhat-al-mushtaq-2002 p. 193} Desde Qashmir hasta [[place/qarmut|Karmut]] hay cuatro etapas. {cite:nuzhat-al-mushtaq-2002 p. 193}
+## Ubicación y contexto
+Qashmir aparece en Nuzhat al-Mushtaq dentro de la descripción de las tierras indias y sus ciudades y etapas, en un pasaje que reúne pueblos sindhis e indios. Al-Idrisi sitúa Qashmir Interior siete etapas al norte de la ciudad de Samandar y Qashmir Exterior cuatro etapas de Asnanda; también la lista entre las ciudades de la octava parte del segundo clima, por lo que el nombre aparece dos veces como una de las ciudades más famosas de la India.
 
-Samandar es una ciudad con un importante comercio, situada a treinta millas de Kanja y perteneciente a las tierras de Qanuj. {cite:nuzhat-al-mushtaq-2002 p. 192}
+## En los textos
+Al-Idrisi escribe: "Al norte de la ciudad de Samandar está la ciudad de Qashmir Interior, con siete etapas entre ambas" {cite:nuzhat-al-mushtaq-2002 p. 193}, y lo describe: «La ciudad de Qashmir es una ciudad famosa entre las tierras de la India bajo la obediencia del rey de Qanuj» {cite:nuzhat-al-mushtaq-2002 p. 193}.
+Sobre los escenarios que la rodean: «Desde la ciudad de Qashmir Interior hasta Qanuj hay unas siete etapas; es una ciudad grande y de gran calidad, rica en comercio» {cite:nuzhat-al-mushtaq-2002 p. 193}.
+En la región de Asmir Exterior lo sitúa así: «Desde la ciudad de Asnanda hasta la ciudad de Asmir Exterior hay cuatro etapas, y Asmir es una de las ciudades más famosas de la India» {cite:nuzhat-al-mushtaq-2002 p. 193}.
+De Qashmir a [[place/qarmut|Qarmut]] El resumen del registro indica cuatro etapas en el mismo lugar.
 
-En una lista de lugares de la India, menciona el Bajo Qashmir y el Alto Qashmir junto a Midara, Karmut, Qanuj y Asnand, sin describirlos en ese lugar. {cite:nuzhat-al-mushtaq-2002 p. 186}
-
-Dice que la gente de Qashmir luchó contra los turcos, a quienes llama infieles, y que el daño causado por los turcos a veces los alcanzó. {cite:nuzhat-al-mushtaq-2002 p. 193}
+## Notas curatoriales
+- Al-Idrisi distingue expresamente "Qashmir Interior" y "Qashmir Exterior" como dos nombres, mientras que el registro lleva un solo nombre; este pasaje por sí solo no determina si son dos ciudades o dos nombres.
+- Las coordenadas del registro son una aproximación moderna del valle de Cachemira centrado en Srinagar, no un dato que al-Idrisi proporcione; el texto que se lee sitúa ambos nombres en el contexto de las tierras indias y la obediencia de Qanuj.
+- El dígito 15 dentro de la última cita árabe es un marcador de página de escaneo conservado tal como está impreso; todos los números de página son índices de escaneo.
+- La segunda mención de Casimira entre las ciudades de la octava parte climática (p. 208) no se cita aquí porque no figuraba un pasaje completo en el dossier.

@@ -2,30 +2,30 @@
 id: person/abu-muslim-al-khurasani
 lang: es
 source_lang: en
-translators: ["Claude Code (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 5)", model: "claude-sonnet-5-5", run: "spanish-w5-2026-11-18", source: "content/en/person/abu-muslim-al-khurasani.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-muslim-al-khurasani.md}
 ---
-## Visión general
-Abu Muslim al-Khurasani, el líder de la llamada abasí en Jorasán. Entró en Merv en Jumada al-Akhira del 130 H y allí se le prestó juramento de lealtad, y fue asesinado en el 137 H. {cite:tabari-tarikh-abu-al-fadl j.7 p.377} {cite:tabari-tarikh-abu-al-fadl j.7 p.479}
+## Resumen
+Abu Muslim al-Khurasani fue el líder del movimiento abasí en Jorasán. Entró en Marw en Jumada al-Akhirah en 130 H, juró lealtad allí y fue asesinado en 137 H. {cite:tabari-tarikh-abu-al-fadl j.7 p.377} {cite:tabari-tarikh-abu-al-fadl j.7 p.479}
 
-## El relato de Taqqush
-Según el relato de Taqqush, Ibrahim ibn Muhammad lo eligió después de que Sulayman ibn Kathir al-Khuza'i e Ibrahim ibn Salama se excusaran de asumir la dirección de la llamada. Lo hizo su representante en Jorasán. {cite:tarikh-dawla-abbasiyya-taqqush p. 23-26}
+## Novela de Taqoush
+En Taqoush, el imam Ibrahim ibn Muhammad lo eligió después de que Sulayman ibn Kathir al-Khuza'i e Ibrahim ibn Salamah se excusaran de liderar la misión. Lo nombró su representante en Jorasán. {cite:tarikh-dawla-abbasiyya-taqqush p. 23-26}
 
-El libro describe su política como una mezcla de política y fuerza militar. Mantuvo la enemistad entre Nasr ibn Sayyar y sus oponentes, cooperó con Jadi al-Kirmani y Shayban al-Harruri, luego se deshizo de ellos y gobernó Jorasán en solitario. Adoptó el título de «Comandante de la Familia de Muhammad». {cite:tarikh-dawla-abbasiyya-taqqush p. 23-26}
+El libro describe su política como una mezcla de política y poder militar. Mantuvo la hostilidad entre Nasr ibn Sayyar y sus oponentes, cooperó con Jadi' al-Kermani y Shayban al-Haruri, luego se deshizo de ellos y gobernó Jorasán en solitario. Asumió el título de emir de la familia de Mahoma para sí mismo. {cite:tarikh-dawla-abbasiyya-taqqush p. 23-26}
 
-## Relatos en al-Mas'udi
-Al-Mas'udi relata que mató a Salm ibn Ahwaz, el asesino de Yahya ibn Zayd, y que bajó de la cruz el cuerpo de Yahya y rezó por él. La gente de Jorasán mostró duelo por él durante siete días. {cite:muruj-al-dhahab p. 200}
+## Noticias de Al-Masoudi
+Al-Mas'udi relata que mató a Salm ibn Ahwaz, el asesino de Yahya ibn Zayd, bajó el cuerpo de Yahya de la cruz, rezó por ella y el pueblo de Jorasán lo lloró durante siete días. {cite:muruj-al-dhahab p. 200}
 
-También relata que, cuando negó a Yaqtin el acceso a los tesoros, dijo que se le podía confiar la sangre pero no el dinero. {cite:muruj-al-dhahab p. 279-280}
+También se informa que cuando Yaqtina regresó de las tesorerías, dijo que le confiaron sangre pero no dinero. {cite:muruj-al-dhahab p. 279-280}
 
-## El relato de la Encyclopaedia of Islam: la revolución
-La entrada sin firma de la Encyclopaedia of Islam (2.ª ed.) describe a Abu Muslim como el líder del movimiento revolucionario abasí en Jorasán. Tenía antecedentes oscuros, probablemente un esclavo de origen persa al servicio de los Banu 'Ijl en Kufa, donde entró en contacto con los chiíes. Estuvo en el séquito del extremista al-Mughira b. Sa'id en 119/737. Enviado por el Imam Ibrahim b. Muhammad a Jorasán en 128/745-6, se hizo cargo allí de la insurrección. El 1 de Shawwal de 129/15 de junio de 747 se alzaron los estandartes negros, y Abu Muslim se ganó a los yemeníes, tomó Marw en 130/747-8, y sus generales llevaron la revuelta hacia el oeste. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
+## Enciclopedia Islámica: La Revolución
+El artículo (sin firmar) describe a Abu Muslim como el líder del movimiento revolucionario abasí en Jorasán. Era de origen desconocido, y se cree que fue esclavo de origen persa entre los Banu Ajl en Kufa, donde se vinculó con los chiíes. En 119 H/737 d.C., fue seguidor de al-Mughira ibn Sa'id al-Ghali. El imam Ibrahim ibn Muhammad lo envió a Jorasán en 128 H/745-746 d.C. para liderar una rebelión allí. El 1 Shawwal 129 H / 15 de junio 747 d.C., se izaron las banderas negras, Abu Muslim conquistó el Imperio Yemení, conquistó Merv en 130 H/747-748 d.C., y sus comandantes avanzaron hacia el oeste con la revuelta. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
 
-## Gobernador y luego muerte
-Tras la proclamación de al-Saffah como califa, Abu Muslim permaneció como gobernador en Jorasán. Sofocó la revuelta chií en Bujará en 133/750-1 y extendió la conquista hacia el este. Sus relaciones con la nueva dinastía, que le debía gran parte de su éxito, se tensaron. El artículo no cree que planeara una revuelta y duda de que predicara una doctrina religiosa extrema, aunque su prestigio alarmaba a los abasíes. La subida al trono de al-Mansur en 136/753-4 marcó la crisis. Tras servirse de Abu Muslim contra su tío 'Abd Allah b. 'Ali, al-Mansur lo invitó a la corte; Abu Muslim, tras largas dudas, fue y fue muerto a traición. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
+## El gobernador y luego su asesinato
+Tras la declaración del asesino califa, Abu Muslim siguió siendo gobernador de Jorasán, reprimiendo la revuelta chií en Bujará en 133 H / 750-751 d.C. y expandiendo la conquista hacia el este. Su relación con el nuevo estado, que le debía gran parte de su éxito, se volvió tensa. El artículo afirma que no rechazó la revolución y duda que difundiera una doctrina extremista, pero su prestigio preocupaba a los abasíes. La toma de posesión de al-Mansur en 136 H / 753-754 d.C. marcó el inicio de la crisis; tras buscar su ayuda contra su tío Abdullah ibn Ali, le invitó a la corte, pero tras mucha vacilación, se marchó y fue asesinado traicioneramente. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
 
-## Memoria
-Su recuerdo se mantuvo vivo en las provincias orientales, y durante muchos años dio lugar a agitación política y religiosa, como en el movimiento de al-Muqanna'. La bibliografía del artículo incluye a al-Dinawari, al-Ya'qubi, al-Tabari, van Vloten, Wellhausen, R. N. Frye y S. Moscati. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
+## Aniversario
+Su memoria permaneció viva en Oriente y despertó durante mucho tiempo movimientos políticos y religiosos, como el movimiento Muqni'. Entre las fuentes del material se encuentran Al-Dinori, Al-Ya'qubi, Al-Tabari, Van Fluten, Velhausen, Frei y Moscati. {cite:encyclopaedia-of-islam-2 vol. 1 p. 160}
 
 ## En al-Dinawari
-[[person/abu-hanifa-al-dinawari|Al-Dinawari]] refiere, introduciéndolo con «dicen», que Abu Muslim fue esclavo de Isa y Ma'qil, hijos de Idris al-Ijli, quienes lo criaron en su casa y se inclinaban hacia los hachemíes; cuando Yusuf ibn Umar los encarceló en Wasit, él los sirvió en la prisión, donde Sulayman ibn Kathir, Lahiz ibn Qurayz y Qahtaba ibn Shabib lo conocieron y quedaron impresionados. {cite:akhbar-tiwal-amir p. 337} {cite:akhbar-tiwal-amir p. 338} Da, con palabras del propio Abu Muslim, la historia de su madre y de su nacimiento. {cite:akhbar-tiwal-amir p. 338} Se convirtió luego en el correo entre el imam y sus seguidores, e Ibrahim ibn Muhammad lo eligió para dirigir la da'wa en Jorasán. {cite:akhbar-tiwal-amir p. 338} {cite:akhbar-tiwal-amir p. 342} {cite:akhbar-tiwal-amir p. 343}
+Él riega [[person/abu-hanifa-al-dinawari|Al-Dinawari]] En forma de 'decían', Abu Muslim era propiedad de Isa y era el bastión de los hijos de Idris al-'Ajliyyin. Creció en su hogar, y ambos se inclinaban hacia Banu Hashim. Cuando Yusuf ibn Umar los encarceló en Wasit, los sirvió en prisión. Sulayman ibn Kathir, Lahaz ibn Qurayz y Qahtaba ibn Shabib lo conocieron allí y lo admiraron. {cite:akhbar-tiwal-amir p. 337} {cite:akhbar-tiwal-amir p. 338} También menciona la noticia de su madre y de su nacimiento. {cite:akhbar-tiwal-amir p. 338} Luego se convirtió en mensajero entre el imán y sus compañeros, e Ibrahim ibn Muhammad lo eligió para hacerse cargo de la misión en Jorasán. {cite:akhbar-tiwal-amir p. 338} {cite:akhbar-tiwal-amir p. 342} {cite:akhbar-tiwal-amir p. 343}

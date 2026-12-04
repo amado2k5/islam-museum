@@ -2,14 +2,14 @@
 id: concept/al-ilam-wal-mas-uliyya
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/al-ilam-wal-mas-uliyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/al-ilam-wal-mas-uliyya.md}
 ---
 ## Resumen
-El jeque Omar Abdelkafy critica los programas y canales que presentan superstición, adivinación y frivolidad. Sostiene que quienes crean, presentan y patrocinan tales programas rinden cuentas ante Dios y ante el pueblo, y llama a los espectadores a abandonarlos. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:11:00} {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:36:30}
+El jeque Omar Abdelkafy critica los programas y canales que presentan superstición, adivinación y frivolidad. Sostiene que quienes crean, presentan y patrocinan tales programas rinden cuentas ante Dios y ante el pueblo, y llama a los espectadores a abandonarlos. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:11:00}{cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:36:30}
 
 ## Publicidad de los adivinos en pantalla
-El orador dice que ahora los adivinos y practicantes de astrología compran publicidad con sumas que se supone ascienden a millones, con el fin de engañar a la gente (needs_source: the figure is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30}
+El orador dice que los adivinos y practicantes de astrología ahora compran publicidad con sumas que se dice ascienden a millones, con el fin de engañar a la gente (needs_source: the figure is not sourced in the recording). {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30}
 Dice que la palabra es una confianza ante Dios y ante las personas, y critica a quienes gastan su dinero en lo prohibido sin asumir su responsabilidad. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:03:30}
 Afirma que estos canales deberían cerrarse porque su presencia es perjudicial, que los musulmanes no deberían interactuar con ellos y que el mundo avanza en investigación mientras la nación se queda atrás. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep01 00:05:30}
 

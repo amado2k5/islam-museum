@@ -2,8 +2,8 @@
 id: person/shamail-nadwi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/shamail-nadwi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/shamail-nadwi.md}
 ---
 ## Visión general
 Shamail Ahmad Abdullah Nadwi es un erudito islámico, muftí y autor indio, nacido el 7 de junio de 1998 en Srinagar, Jammu y Cachemira, India, y criado en Calcuta, donde aún reside. Se graduó en Darul Uloom Nadwatul Ulama en Lucknow, fundó la fundación online Markaz al-Wahyain en 2021 y la Fundación Wahyain en 2024, y se hizo ampliamente conocido en diciembre de 2025 por su debate académico público "¿Existe Dios?" con el poeta y letrista Javed Akhtar en el Constitution Club of India en Nueva Delhi, que se emitió en YouTube y rápidamente se hizo viral. {cite:wikipedia-shamail-nadwi-en} {cite:wikipedia-shamail-nadwi-ar} {cite:muftishamail-official}

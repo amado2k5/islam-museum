@@ -2,8 +2,8 @@
 id: person/mutaz-essa-barshim
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mutaz-essa-barshim.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mutaz-essa-barshim.md}
 ---
 ## Resumen
 Mutaz Essa Barshim es un saltador de altura qatarí de origen sudanés, nacido en Doha el 24 de junio de 1991. Es el segundo saltador más alto de todos los tiempos con una marca personal de 2,43 metros, y tres veces campeón del mundo, en Londres en 2017, Doha en 2019 y Eugene en 2022. {cite:wikipedia-mutaz-essa-barshim-en} {cite:wikipedia-mutaz-essa-barshim-ar}
@@ -25,7 +25,7 @@ En 2013 consiguió la plata en los Campeonatos del Mundo en Moscú y superó 2,4
 
 En 2014 ganó el título mundial en pista cubierta en Sopot con 2,38 m, un récord asiático en pista cubierta, saltó 2,41 m en Roma y 2,42 m en Nueva York, luego elevó su mejor marca personal a 2,43 m en Bruselas para convertirse en el segundo saltador más alto de la historia, solo por detrás de Javier Sotomayor, y ganó el oro en los Juegos Asiáticos en Incheon. {cite:wikipedia-mutaz-essa-barshim-en}
 
-Ganó la plata en Río 2016, el título mundial en Londres en 2017, y en octubre de 2019 se convirtió en el primer hombre en defender el título mundial de salto de altura, ganando en su ciudad natal de Doha con 2,37 m {cite:wikipedia-mutaz-essa-barshim-en}
+Ganó la plata en Río 2016, el título mundial en Londres en 2017, y en octubre de 2019 se convirtió en el primer hombre en defender el título mundial de salto de altura, ganando en su ciudad natal de Doha con 2,37 m. {cite:wikipedia-mutaz-essa-barshim-en}
 
 En Tokio 2020, él y Tamberi superaron ambos los 2,37 m en el primer intento y fallaron en los 2,39 m; Barshim preguntó al oficial: "¿Podemos tener dos oros?", y al enterarse de que podían, ambos acordaron compartir el título. {cite:wikipedia-mutaz-essa-barshim-en}
 

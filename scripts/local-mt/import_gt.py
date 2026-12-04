@@ -188,6 +188,8 @@ def main():
             ident = rec["id"]; target = os.path.join(a.out, "content", lang, ident + ".md")
             if os.path.exists(target): note("skipped", ident, reason="already translated"); continue
             if ident in taken: note("skipped", ident, reason="taken by another lane"); continue
+            if not os.path.exists(os.path.join(ROOT, "data", ident + ".yaml")):  # merged as an alias or removed since the file was built:
+                note("skipped", ident, reason="no data record"); continue      # writing it would bring back a page the merge removed (#9228)
             raw = open(os.path.join(ROOT, "content", a.src, ident + ".md"), encoding="utf-8").read()
             m = re.match(r"^---\n(.*?)\n---\n?(.*)$", raw, re.S)
             todo = [l for l in rec["lines"] if "en" in l]

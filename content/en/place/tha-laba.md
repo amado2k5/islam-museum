@@ -2,13 +2,23 @@
 id: place/tha-laba
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ["Devin subagent (prose-gaps place-46), draft translation"]
+status: { review: draft }
+provenance: { generated_by: "Devin subagent (prose-gaps place-46)", model: "Devin", run: devin-place-46, source: "al-Idrisi, Nuzhat al-Mushtaq (Cairo 2002 ed.), scan p. 381" }
 ---
-## Overview
-Al-Tha'labiyya is a town of the desert lands, where Arabs gather and where there is a busy market, according to al-Idrisi. {cite:nuzhat-al-mushtaq-2002 p. 381} In the same passage he names Zubala, once a town, of which only a trace and a place where travellers stop now remain. {cite:nuzhat-al-mushtaq-2002 p. 381} Al-Qadisiyya, he notes, lies on the edge of the desert two stages from Kufa, and fodder for camels is gathered there on the road to the Hijaz. {cite:nuzhat-al-mushtaq-2002 p. 381}
 
-Yaqut describes Batan as a station on the road to Kufa from the Mecca side, after al-Shuqq and before al-Tha'labiyya. {cite:mujam-al-buldan-yaqut p. 619}
+## Summary
+Al-Taʿlabiyya, as the text spells it, is a town of the desert towns where the Arabs gather, with a prosperous market; it is followed by Zubala, of which only a guiding mark and a shelter for travellers remain.
 
-Yaqut places al-Tanahi between Batan and al-Tha'labiyya on the Mecca road, and gives a mosque of al-Tha'labiyya eight miles beyond it. {cite:mujam-al-buldan-yaqut p. 817}
+## Setting and context
+Al-Taʿlabiyya appears in Nuzhat al-Mushtaq among the desert towns on the road of Kufa and its surroundings, before Zubala and al-Qadisiyya, the frontier of Iraq.
 
-Yaqut also reports al-Waqidi's account that Khalid ibn al-Walid, after Yamama and Bahrain, went from Medina to Iraq by the road of Fayd and al-Tha'labiyya, and that al-Waqidi denied he passed through Basra. {cite:mujam-al-buldan-yaqut p. 598}
+## In the texts
+Al-Idrisi writes: "and of the desert towns is the city of al-Taʿlabiyya, where the Arabs gather, and it has a prosperous market, and after it the city of Zubala, which was once a city but now only a mark that guides and a place where travellers take shelter, neither city nor fortress" {cite:nuzhat-al-mushtaq-2002 scan p. 381}.
+He describes what follows it, al-Qadisiyya: "and as for al-Qadisiyya, it is a city on 5" {cite:nuzhat-al-mushtaq-2002 scan p. 381}, and continues with its position: "west of the city of Baghdad, a frontier of the frontiers of Iraq" {cite:nuzhat-al-mushtaq-2002 scan p. 381}.
+And its distances: "and from al-Qadisiyya to the city of al-Salam, Baghdad, sixty-one farsakhs." {cite:nuzhat-al-mushtaq-2002 scan p. 381}.
+
+## Curatorial notes
+- The text spells the name "al-Taʿlabiyya" (al-taʿlabiyya) while the place record labels it "al-Thaʿlabiyya"; the dossier note records the variant and the quotations keep the text's spelling.
+- The scan carries a stray figure "5" inside the sentence on al-Qadisiyya, preserved verbatim.
+- The record's coordinates (Darb Zubayda) are a geocoding assignment not attested by the dossier text.

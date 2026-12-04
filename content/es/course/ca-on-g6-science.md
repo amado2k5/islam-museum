@@ -2,12 +2,12 @@
 id: course/ca-on-g6-science
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/course/ca-on-g6-science.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/course/ca-on-g6-science.md}
 ---
 
-## En breve
-El curso de Ciencia y Tecnología de 6º de primaria de Ontario consta de cinco vertientes: Habilidades y Conexiones STEM, Sistemas Vitales, Materia y Energía, Estructuras y Mecanismos, y Sistemas Tierra y Espacio {cite:ontario-science-tech-2022}. El museo mapea partes de cuatro de ellas y ninguna de Materia y Energía.
+## Resumen
+El curso de ciencias y tecnología de sexto curso en Ontario consta de cinco ramas: habilidades y vínculos STEM, sistemas vitales, materia y energía, estructuras y mecanismos, y sistemas terrestres y espaciales {cite:ontario-science-tech-2022}. El museo mapea partes de cuatro de ellas, pero no representa ninguna parte de materia o energía.
 
-## Cómo funciona este temario
-Cada unidad a continuación sigue las expectativas del Ministerio; códigos como C2.1 hacen referencia al documento curricular. Una lección muestra tarjetas que vinculan los registros del museo, cada una reiterando lo que dice su registro. Una lección para la que el museo no conserva registro lo indica en su Informe y no muestra fichas.
+## Cómo funciona este enfoque
+Cada unidad a continuación sigue las expectativas del ministerio; símbolos como C2.1 indican el documento curricular. La lección muestra tarjetas que enlazan los registros del museo, cada una reproduciendo lo que dice su registro. Una lección que el museo no conserva ningún registro que indique en el informe del museo y no aparece ninguna ficha.

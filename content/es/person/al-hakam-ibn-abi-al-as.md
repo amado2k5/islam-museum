@@ -2,17 +2,20 @@
 id: person/al-hakam-ibn-abi-al-as
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-hakam-ibn-abi-al-as.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-hakam-ibn-abi-al-as.md}
 ---
-## Visión general
-[[person/al-hakam-ibn-abi-al-as|Al-Hakam ibn Abi al-As]] ibn Umayya ibn Abd Shams al-Qurashi al-Umawi, tío paterno de [[person/uthman-ibn-affan|Uthman ibn Affan]] y padre de Marwan. {cite:ibn-hajar-isaba p.333} Ibn Sa'd dice que abrazó el islam el día de la Conquista y se estableció en Medina, luego el Profeta lo desterró a [[place/taif|al-Ta'if]], y fue llevado de vuelta a Medina en el califato de Uthman y murió allí. {cite:ibn-hajar-isaba p.333}
 
-## Los informes sobre el motivo de su destierro
-Ibn Hajar relata tres relatos de distinta fuerza sobre la razón de su destierro, algunos con cadenas débiles. Están enumerados en la lista de vistas en la parte superior de la página, con su detalle en la Isaba (pp. 333–334).
+## Resumen
+[[person/al-hakam-ibn-abi-al-as|Al-Hakam bin Abi Al-As]] Ibn Umayyah ibn Abd Shams al-Qurashi al-Umayyad, tío [[person/uthman-ibn-affan|Othman bin Affan]] Y el padre de Marwan {cite:ibn-hajar-isaba p.333}. Ibn Sa'd dijo: Abrazó el Islam el día de la conquista y se estableció en Medina, luego el Profeta lo exilió a [[place/taif|Taif]], luego fue devuelto a Medina durante el califato de Uthman y murió allí {cite:ibn-hajar-isaba p.333}.
+
+## Lo que se ha narrado en la razón de su negación
+Ibn Hajar enumera narraciones de distintas fortalezas, y este es uno de los temas más importantes que requieren investigación, ya que según él mencionamos cada narración en su propio estado:
+
+Se han reportado tres narraciones sobre el motivo de su negación, algunas de las cuales presentan cadenas de transmisión débiles; las presentamos en la sección de opiniones en la parte superior de la página, y sus detalles se encuentran en Al-Isabah (pp. 333-334).
 
 ## Su regreso
-Al-Tabarani relata, a partir de un hadiz de Hudhayfa, que cuando [[person/abu-bakr|Abu Bakr]] se convirtió en califa se le pidió que lo llevara de vuelta a Medina, y dijo: «No desataría un nudo que el Mensajero de Dios atara.» {cite:ibn-hajar-isaba p.333} Fue traído de vuelta al califato de Uthman. {cite:ibn-hajar-isaba p.333}
+Al-Tabarani narró a partir del hadiz de Hudhayfah que [[person/abu-bakr|Aba Bakr]] Cuando se convirtió en presidente, habló de devolverlo a Medina y dijo: «Nunca habría desatado un nudo hecho por el Mensajero de Dios». {cite:ibn-hajar-isaba p.333}. Luego fue restaurado durante el califato de Uthman {cite:ibn-hajar-isaba p.333}.
 
-## Informes de maldiciones y culpas
-Ibn Hajar ofrece informes del Profeta sobre al-Hakam y su descendencia, entre ellos uno que, según él, tiene una cadena dudosa, y otro cuya cadena incluye a un hombre atribuido a rafd. {cite:ibn-hajar-isaba p.333} Otro es reportado por al-Haytham ibn Adi de al-Ahnaf y Mu'awiya sobre la razón de la sumisión de Mu'awiya a Marwan. {cite:ibn-hajar-isaba p.334} Ibn Hajar dice que el núcleo de la historia de Aisha y Marwan en al-Bukhari está "sin esta adición". {cite:ibn-hajar-isaba p.334} Siguiendo el método del museo, no juzgamos al hombre, sino que atribuimos cada informe a su narrador y al estado de su cadena, tal como lo establece Ibn Hajar, y dejamos la evaluación de las cadenas a los estudiosos del hadic.
+## Novelas de advertencia y culpa
+Ibn Hajar citó narraciones del Profeta sobre la sabiduría y sus descendientes, incluyendo la afirmación de que «hay una disputa en su cadena de transmisión». {cite:ibn-hajar-isaba p.333}, y algunas de las atribuciones en su cadena de transmisión al rechazo {cite:ibn-hajar-isaba p.333}, y entre ellos está lo que Al-Haytham ibn Adi narró de Al-Ahnaf y Muawiya sobre la razón de la sumisión de Muawiya a Marwan {cite:ibn-hajar-isaba p.334}. Se menciona que el origen de la historia de Aisha y Marwan es, según Al-Bukhari, 'sin esta adición'. {cite:ibn-hajar-isaba p.334}. Según la metodología del museo, no juzgamos al hombre; más bien, atribuimos cada narración a su narrador y al estado de su cadena como explicó Ibn Hajar, y remitimos la evaluación de la cadena al pueblo del hadic.

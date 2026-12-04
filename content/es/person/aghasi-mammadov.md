@@ -2,22 +2,22 @@
 id: person/aghasi-mammadov
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/aghasi-mammadov.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/aghasi-mammadov.md}
 ---
 
-# Aghasi Mammadov
+# Agassi Mammadov
 
 ## Resumen
-Aghasi Aghagul oghlu Mammadov (nacido en 1980) es un boxeador azerbaiyano de peso gallo que representó a dos países en los Juegos Olímpicos, Turquía y luego Azerbaiyán. Nació en Bakú el 1 de junio de 1980. {cite:wikipedia-aghasi-mammadov-en} {cite:wikipedia-aghasi-mammadov-ar} {cite:wikidata-aghasi-mammadov}
+Agassi Agagoglu Mammadov (nacido en 1980) es un boxeador azerbaiyano en la categoría de peso gallo, uno de los pocos que representó a dos países en los Juegos Olímpicos: Turquía y luego Azerbaiyán. Nació en Bakú el 1 de junio de 1980. {cite:wikipedia-aghasi-mammadov-en} {cite:wikipedia-aghasi-mammadov-ar} {cite:wikidata-aghasi-mammadov}
 
 ## Carrera
-Compitió por Turquía durante varios años bajo el nombre de Aghasi Aghaguloghlu, ganando el título europeo en Tampere en 2000 y el oro en los Juegos Mediterráneos en 2001, consiguiendo la plata mundial en Belfast en 2001, y boxeando en los Juegos Olímpicos de Sídney 2000, donde perdió ante Guillermo Rigondeaux, de Cuba. Regresó a Azerbaiyán antes del Campeonato de Europa de 2002. {cite:wikipedia-aghasi-mammadov-en}
+Representó a Turquía durante años bajo el nombre de Agassi Agagoglu, ganando el Campeonato de Europa en Tampere en 2000, la medalla de oro en los Juegos Mediterráneos de 2001, la medalla de plata en el Campeonato Mundial de Belfast en 2001 y participando en los Juegos Olímpicos de Sídney 2000, donde perdió ante el cubano Guillermo Regundo. Luego regresó a Azerbaiyán antes del Campeonato de Europa de 2002. {cite:wikipedia-aghasi-mammadov-en}
 
-En el Campeonato Mundial de 2003 en Bangkok ganó el título mundial de peso gallo, venciendo al propio Rigondeaux en segunda ronda y al ruso Gennady Kovalev en la final. Se clasificó para los Juegos Olímpicos de Atenas 2004, derrotó a Joel Brunker, Detelin Dalakliev y Maksym Tretyak, y perdió la semifinal ante el tailandés Worapoj Petchkoom para llevarse la medalla de bronce. {cite:wikipedia-aghasi-mammadov-en}
+En el Campeonato Mundial de 2003 en Bangkok, ganó el título mundial de peso gallo, derrotando al propio Rigondo en segunda ronda y luego al ruso Gennady Kovalev en la final. Se clasificó para los Juegos Olímpicos de Atenas 2004, derrotando al australiano Joel Pronker, al búlgaro Detlin Dalakliev y al ucraniano Maksym Tretyak, y perdiendo en semifinales ante el tailandés Warabuj Bechkom, obteniendo el bronce. {cite:wikipedia-aghasi-mammadov-en}
 
 ## Una nota sobre la religión
-Ninguna fuente consultada menciona una religión o escuela para Aghasi Mammadov: ni el artículo en inglés, ni el esbozo en árabe; el esbozo en urdu es una traducción del artículo en inglés y, por tanto, pertenece a la misma familia de fuentes; y Wikidata no tiene ningún valor religioso en absoluto. Su origen azerbaiyano es de origen nacional, que nunca cuenta, y no existe ninguna afirmación "chií" en ninguna fuente para que la regla de mapeo se aplique. Por tanto, su religión figura como desconocida en este registro, por completo ausencia de pruebas. {cite:wikipedia-aghasi-mammadov-en} {cite:wikipedia-aghasi-mammadov-ar} {cite:wikidata-aghasi-mammadov}
+Ninguna fuente revisada menciona la religión o doctrina de Agassi Mammadov: ni el artículo en inglés ni el esbozo en árabe, el esbozo en urdu es una traducción del inglés y constituye una sola familia de fuentes, y Wikidata no tiene valor religioso. Su origen azerbaiyano tiene un trasfondo nacional que no prueba nada, y no hay ninguna afirmación de "chií" en ninguna fuente que cumpla con la regla de designación. Por tanto, su religión sigue siendo desconocida en este registro debido a la completa ausencia de pruebas. {cite:wikipedia-aghasi-mammadov-en} {cite:wikipedia-aghasi-mammadov-ar} {cite:wikidata-aghasi-mammadov}
 
-## Fuentes
-- Las entidades fuente definidas citadas anteriormente, registradas en `data/source/`.
+## Referencias
+- Las entidades fuente identificadas citadas anteriormente, registradas en `data/source/`.

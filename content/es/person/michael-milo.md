@@ -2,8 +2,8 @@
 id: person/michael-milo
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/michael-milo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/michael-milo.md}
 ---
 ## Resumen
 Michael Milo es un productor canadiense de medios infantiles afincado en Edmonton, Alberta. Es el fundador y CEO de Muslim Kids TV, una plataforma de streaming de dibujos animados islámicos y contenido educativo para niños, que fundó junto con su esposa Flordeliza Dayrit, cofundadora y directora de operaciones. {cite:salaamgateway-muslim-kids-tv-2021} {cite:hartley-muslim-kids-2026}

@@ -2,11 +2,11 @@
 id: place/bato-ina
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/bato-ina.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/bato-ina.md}
 ---
 ## Visión general
-Batočina es un asentamiento antiguo en Serbia, atestiguado en Pleiades desde los períodos romano y de la Antigüedad tardía y citado allí a partir del Barrington Atlas. {cite:pleiades 206961}
+Patushina es un asentamiento antiguo en Serbia, documentado en las Pléyades desde los periodos romano y tardío, y mencionado allí en el Atlas de Barrington. {cite:pleiades 206961}
 
-## En el gazetteer de Pleiades
-Pleiades, el gazetteer abierto de lugares antiguos, registra este lugar con el título «Batočina» (n.º 206961 de Pleiades), clasificado como asentamiento, con un intervalo temporal de 30 a. C. a 640 d. C., que abarca los períodos romano y de la Antigüedad tardía. No registra nombres distintos para él. Lo describe como un lugar antiguo, citando el Barrington Atlas of the Greek and Roman World, mapa 21, cuadrícula D5. {cite:pleiades 206961}
+## En el boletín de las Pléyades
+Las Pléyades, el registro abierto de yacimientos antiguos, listan este lugar bajo el título de 'Pattuchina' (número 206961 de las Pléyades), clasificado como asentamiento, con un periodo desde el 30 a.C. hasta el 640 d.C., que abarca tanto el periodo romano como la Antigüedad tardía. No se registran nombres separados para él. El lugar se describe como un lugar antiguo, citando el Atlas de Barrington de los mundos griego y romano, mapa 21, cuadrícula D5. {cite:pleiades 206961}

@@ -2,12 +2,22 @@
 id: place/lakz
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/lakz.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/lakz.md}
 ---
-## Visión general
-Lakz es una tierra y una fortaleza en el alto Cáucaso. [[person/marwan-ibn-muhammad|Marwan ibn Muhammad]] asentó a un grupo de jázaros en su llanura, entre al-Samur y al-Shabran. {cite:futuh-buldan-maarif-1407}
 
-El señor de la fortaleza se había negado a pagar el tributo, y salió con la intención de llegar al rey de los jázaros, pero un pastor lo mató con una flecha sin saber quién era. Marwan pactó la paz con la gente de Lakz por veinte mil medimnos, que debían llevarse al granero de la puerta, y puso al frente de ellos a Khashram al-Sulami. {cite:futuh-buldan-maarif-1407}
+## Resumen
+Al-Lakz es una tierra y fortaleza del alto Cáucaso; en su llanura Marwan ibn Muhammad asentó un grupo de jázaros entre al-Samur y al-Shabiran; su señor fortaleza retuvo el contingente y salió en busca del rey jázaro, tras lo cual un pastor lo mató con una flecha sin darse cuenta — por lo que el pueblo de Lakz asumió veinte mil barros llevados a los graneros de Bab, y Khashrama al-Sulami fue colocado sobre ellos.
 
-Está vinculada a [[event/marwan-caucasus-expedition|la campaña de Marwan en el Cáucaso]].
+## Ubicación y contexto
+Al-Lakz aparece en Futuh al-Buldan en el relato de la expedición de Marwan ibn Muhammad contra las tierras jázaras y las fortalezas montañosas; es el último lugar de esa campaña antes de su marcha hacia la fortaleza del señor de Shirvan.
+
+## En los textos
+Al-Baladhuri escribe: "Los asentó entre al-Samur y al-Shabiran en la llanura de la tierra de al-Lakz" {cite:futuh-buldan-maarif-1407 p. 292}.
+Continúa en la página 293: "Entonces Marwan descendió sobre la fortaleza de al-Lakz, que se había negado a pagar nada del impuesto; su señor salió a buscar al rey jázaro y un pastor lo mató con una flecha que disparó contra él sin que se enterase; la gente de al-Lakz se concentró por veinte mil barros llevados a los graneros, y Khashrama al-Sulami fue puesto sobre ellos" {cite:futuh-buldan-maarif-1407 p. 293}.
+
+## Notas curatoriales
+- El dossier de redacción no contiene hechos extraídos; la prosa se basa en las páginas leídas 292–293 y en el resumen del registro.
+- El escaneo imprime "al-mada"/"al-mudi" en variantes ortográficas; el sentido es una medida, y la redacción se conserva tal como se escanea.
+- Al-Samur y al-Shabiran son lugares/ríos en las tierras jázaras; su identificación moderna no aparece en el texto.

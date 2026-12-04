@@ -2,8 +2,8 @@
 id: person/mohamed-ould-abdel-aziz
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/mohamed-ould-abdel-aziz.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/mohamed-ould-abdel-aziz.md}
 ---
 
 # Mohamed Ould Abdel Aziz
@@ -12,11 +12,11 @@ Mohamed Ould Abdel Aziz (nacido el 20 de diciembre de 1956) es un militar y pol�
 
 ## Los dos golpes de Estado
 
-Aziz nació en Akjoujt y ingresó en la Real Academia Militar de Meknes en 1977. {cite:wikipedia-mohamed-ould-abdel-aziz-en} Militar de carrera y oficial de alto rango, fue una figura destacada en el golpe de Estado de agosto de 2005 que derrocó al presidente Maaouya Ould Sid'Ahmed Taya, y el 6 de agosto de 2008 lideró otro golpe de Estado que derrocó al presidente Sidi Ould Cheikh Abdallahi; luego presidió el Alto Consejo de Estado como gobernante de Mauritania hasta abril de 2009. {cite:wikipedia-mohamed-ould-abdel-aziz-en}
+Aziz nació en Akjoujt y se incorporó a la Real Academia Militar de Meknes de Marruecos en 1977. {cite:wikipedia-mohamed-ould-abdel-aziz-en} Militar de carrera y alto oficial, fue una figura destacada en el golpe de Estado de agosto de 2005 que derrocó al presidente Maaouya Ould Sid'Ahmed Taya, y el 6 de agosto de 2008 lideró otro golpe de Estado que derrocó al presidente Sidi Ould Cheikh Abdallahi; posteriormente encabezó el Alto Consejo de Estado como gobernante de Mauritania hasta abril de 2009. {cite:wikipedia-mohamed-ould-abdel-aziz-en}
 
 ## Presidencia
 
-Aziz ganó las elecciones presidenciales de 2009 y tomó posesión el 5 de agosto de 2009. {cite:wikipedia-mohamed-ould-abdel-aziz-en} Presidió la Unión Africana desde enero de 2014 hasta enero de 2015. {cite:wikipedia-mohamed-ould-abdel-aziz-en} Cuando Mohamed Ould Ghazouani prestó juramento el 1 de agosto de 2019, fue la primera transferencia pacífica de poder en Mauritania. {cite:wikipedia-mohamed-ould-abdel-aziz-en}
+Aziz ganó las elecciones presidenciales de 2009 y asumió el cargo el 5 de agosto de 2009. {cite:wikipedia-mohamed-ould-abdel-aziz-en} Presidió la Unión Africana desde enero de 2014 hasta enero de 2015. {cite:wikipedia-mohamed-ould-abdel-aziz-en} Cuando Mohamed Ould Ghazouani prestó juramento el 1 de agosto de 2019, fue la primera transferencia pacífica de poder en Mauritania. {cite:wikipedia-mohamed-ould-abdel-aziz-en}
 
 ## Juicio y sentencia
 

@@ -2,13 +2,13 @@
 id: work/bulugh-al-maram
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/work/bulugh-al-maram.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/work/bulugh-al-maram.md}
 ---
 ## Resumen
-Bulugh al-Maram min Adillat al-Ahkam es la recopilación de hadices de Ibn Hajar al-Asqalani en la que se basan las resoluciones legales, organizada por capítulos de jurisprudencia como punto de partida para que el estudiante comprenda las pruebas que sustentan las cuestiones jurídicas. {cite:bulugh-al-maram}
+Bulugh al-Maram min Adillat al-Ahkam es la colección de los hadices sobre los que se basan las sentencias legales de Ibn Hajar al-Asqalani, organizada por capítulos de jurisprudencia como punto de entrada para el aprendiz a las pruebas que sustentan las cuestiones de derecho. {cite:bulugh-al-maram}
 
 ## Detalles
-Ibn Hajar al-Asqalani (m. 852 H) reunió en este libro los hadices en los que se basan los juristas para derivar dictámenes, ordenados según los capítulos del fiqh, desde la pureza hasta la herencia, con indicaciones de la transmisión de cada hadiz, su grado y cuál de las colecciones canónicas lo registró. {cite:bulugh-al-maram}
+Ibn Hajar al-Asqalani (f. 852 H) recopiló en este libro los hadices en los que se basan los juristas para derivar sentencias, ordenados por capítulos de fiqh desde la pureza hasta la herencia, con indicaciones de la transmisión, clasificación y cuál de las colecciones canónicas de cada hadiz lo registraba. {cite:bulugh-al-maram}
 
-Se convirtió en uno de los manuales de hadices legales más utilizados: leído con maestros y con comentarios y glosas, ha servido a generaciones de estudiantes como puente hacia las compilaciones de hadices más extensas, reuniendo cada texto, su cadena de transmisión y su dictamen en un solo lugar. Una de las primeras ediciones impresas es la del Matba' Qayyumi en Kanpur, India, en el año 1323 de la Hégira. {cite:bulugh-al-maram}
+Se convirtió en uno de los manuales de hadiz legal más enseñados: leído con maestros y cubierto de comentarios y glosas, ha servido a generaciones de estudiantes como puente hacia las compilaciones de hadices más amplios, reuniendo cada texto, su cadena y su dictaminación en un solo lugar. Una edición impresa temprana es la del Matba' Qayyumi en Kanpur, India, en 1323 H. {cite:bulugh-al-maram}

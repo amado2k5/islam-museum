@@ -2,36 +2,36 @@
 id: person/abu-sulayman-al-khattabi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-sulayman-al-khattabi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-sulayman-al-khattabi.md}
 ---
 ## Resumen
-Abu Sulayman Hamd ibn Muhammad ibn Ibrahim ibn al-Khattab al-Khattabi de Busto (319–388 H) fue un erudito de hadices, jurista, hombre de letras, filólogo y poeta, y autor de [[work/maalim-al-sunan|Ma'alim al-Sunan]], el primer comentario conocido sobre el [[work/sunan-abi-dawud|Sunan de Abu Dawud]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 1} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13}
+Abu Sulayman Hamad ibn Muhammad ibn Ibrahim ibn al-Khattabi al-Busti (319–388 H), erudito de hadices, jurista, figura literaria, lingüista, poeta y autor [[work/maalim-al-sunan|"Lugares emblemáticos del Sunán"]] La primera explicación conocida sobre [[work/sunan-abi-dawud|"Me llamo Dawood.]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 1} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13}
 
-## Linaje y origen
-Su nombre era Hamd, y descendía de [[person/zayd-ibn-al-khattab|Zayd ibn al-Khattab]]; "al-Khattabi", con *a* y una *t* doble, se refiere a su antepasado al-Khattab. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13} "Al-Busti" se refiere a [[place/bust|Bust]], una ciudad en la tierra de [[place/kabul|Kabul]], en palabras de su biógrafo. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13} Nació allí en Rajab 319 H y murió allí en 388 H. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 14}
+## Linaje y país
+Se llama Hamad y nació [[person/zayd-ibn-al-khattab|Zaid ibn al-Khattab]]; y 'Al-Khattabi' con una fatha sobre el kha' y un shadda sobre el ta, nombrado en honor a su antepasado al-Khattab. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13} Y 'Al-Basti' recibe su nombre [[place/bust|Sellé]], que es una ciudad del campo [[place/kabul|Cable]] Como dice su traductor. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13} Nació allí en Rajab en el año 319 H y murió allí en el año 388 H. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 14}
 
 ## Profesores y estudiantes
-- Aprendió lengua y letras de [[person/ghulam-thalab|Abu 'Umar al-Zahid]], Abu 'Ali Isma'il al-Saffar, Abu Ja'far al-Razzaz y otros estudiosos de Irak. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13}
-- Aprendió derecho de [[person/al-qaffal-al-shashi|al-Qaffal al-Shashi]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13}
-- Escuchó el Sunan de Abu Dawud de Abu Sa [[person/ibn-al-arabi-ahmad|'id ibn al-A'rabi]], y relata su relato en su comentario. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 10} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 84}
-- [[person/al-hakim-al-nisaburi|Al-Hakim Abu 'Abd Allah Ibn al-Bayyi' al-Nisaburi]] y otros transmitieron de él. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13}
+- Tomar Lengua y Literatura de [[person/ghulam-thalab|Abu Omar al-Zahid]] Abu Ali Ismail al-Saffar, Abu Ja'far al-Razzaz y otros estudiosos de Irak. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13}
+- Y tomó jurisprudencia de [[person/al-qaffal-al-shashi|Candado Shashi]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13}
+- Y escuchó la Sunna de Abu Dawood de [[person/ibn-al-arabi-ahmad|Abu Saeed ibn al-A'rabi]], y narra desde él en su comentario. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 10} {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 84}
+- Narró desde él [[person/al-hakim-al-nisaburi|Al-Hakim Abu Abdullah Ibn Al-Bay' Al-Nisaburi]] etc. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13}
 
-## Viajes y posición
-Su biógrafo cita [[person/al-samani|a al-Sam'ani]]: era una autoridad y una persona veraz; llegó a [[place/iraq|Irak]] y [[place/hijaz|al Hijaz]], viajó por [[place/khurasan|Jorasán]] y se dirigió a [[place/transoxiana|Transoxiana]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13}
+## Su trayectoria y estatus
+Cita a un traductor de [[person/al-samani|Al-Samani]] que era un argumento sincero, que llegaba a la alcanza [[place/iraq|Irak]] و [[place/hijaz|Hejaz]], y realizó una gira [[place/khurasan|Jorasán]], y salió a [[place/transoxiana|Transoxiana]]. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13}
 
-## Obras
-El aviso enumera entre sus libros: {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13-14}
-- Gharib al-Hadith (Palabras raras de Hadiz), que el biógrafo califica como sumamente finas y elocuentes.
-- A'lam al-Sunan, un comentario sobre Sahih de al-Bukhari.
-- [[work/maalim-al-sunan|Ma'alim al-Sunan]], un comentario sobre Suna de Abu Dawud.
-- Islah Ghalat al-Muhaddithin (Corrección de los errores de los transmisores de hadices).
-- Sha'n al-Du'a (Sobre la súplica).
-- Al-'Uzla (Sobre la soledad).
+## Sus obras
+Menciona la traducción de sus libros: {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 13-14}
+- "Extraño Hadiz", descrito por su traductor como extremadamente hermoso y elocuente.
+- "A'lam al-Sunan" en la explicación de Sahih al-Bukhari.
+- [[work/maalim-al-sunan|"Lugares emblemáticos del Sunán"]] En la explicación de Sunan Abi Dawood.
+- "Corregiendo el error de los eruditos del Hadiz."
+- "La cuestión de la súplica."
+- "Aislamiento."
 
-## Su visión de Sunan de Abu Dawud
-Se le cita diciendo que ningún libro como este se había escrito sobre las sentencias religiosas, que ganó la aceptación de todos y se convirtió en árbitro entre los grupos de eruditos y las filas de juristas de cada escuela, y que el pueblo de Irak, Egipto y el Maghrib confía en él. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 11}
+## Su opinión sobre el Sunan de Abu Dawood
+Se narra por él que dijo en el Sunan que no se ha escrito ningún libro sobre fallos religiosos como él, y que fue aceptado por todos, convirtiéndose así en juez entre eruditos y juristas de distintas corrientes de pensamiento, y de él dependía de él el pueblo de Irak, Egipto y Marruecos. {cite:sunan-abi-dawud-ibn-hazm-1997-v1 p. 11}
 
-## No cubierto aquí
-Esta nota se basa únicamente en la breve biografía de la introducción de la edición de Dar Ibn Hazm. Otros detalles —si su nombre era Hamd o Ahmad y cómo difieren los biógrafos al respecto, sus entradas en los diccionarios biográficos y la lista completa de sus obras— aún no se han leído en sus fuentes.
+## Lo que no se menciona aquí
+Esta biografía se toma únicamente de la breve biografía en la introducción de la edición de Dar Ibn Hazm. Otros detalles —como su nombre 'Hamad' o 'Ahmad' y las diferencias entre traductores al respecto, sus biografías en los libros de Tabaqat y su lista completa de libros — aún no se han leído en sus fuentes.

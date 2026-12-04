@@ -2,11 +2,11 @@
 id: event/ibn-al-tiqtaqa-fakhri-mosul-701
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/ibn-al-tiqtaqa-fakhri-mosul-701.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/ibn-al-tiqtaqa-fakhri-mosul-701.md}
 ---
 ## Resumen
-Entre Jumada II y Shawwal de 701 (de febrero a principios de junio de 1302), durante una estancia en Mosul de camino a Tabriz, Ibn al-Tiqtaqa escribió su historia al-Fakhri para Fakhr al-Din Isa ibn Ibrahim de Mosul {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}.
+Entre Jumada al-Thani y Shawwal 701 (febrero a principios de junio de 1302), durante su estancia en Mosul de camino a Tabriz, Ibn al-Taqtaq escribió su historia honorífica de Fakhr al-Din Isa ibn Ibrahim desde Mosul {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}.
 
-## La forma del libro
-La obra consta de un breve Furstenspiegel seguido de biografías de los califas hasta al-Musta'sim, cada una seguida de las biografías de los visires de ese califa; sus anécdotas hábilmente escogidas y su enfoque reflexivo la hacen amena e instructiva en un grado poco común en la historiografía erudita medieval {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}.
+## Formato del libro
+La obra consiste en un breve libro sobre Fürstenspiegel seguido de biografías de califas hasta el final de los muertos, cada una seguida de biografías de los ministros de dicho califa; sus relatos hábilmente seleccionados y su enfoque contemplativo la convierten en una obra rara, agradable y útil en la historiografía científica de la Edad Media {cite:encyclopaedia-of-islam-2 vol. 3 p. 988}.

@@ -2,11 +2,11 @@
 id: concept/tul-al-amal
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/tul-al-amal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/tul-al-amal.md}
 ---
 ## Resumen
-El jeque Omar Abdelkafy dice que perder el tiempo viene de una esperanza larga, porque una persona asume que mañana llegará. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:20:00} Sostiene que el deseo que sigue aleja a uno de la verdad, y que la esperanza larga hace que uno olvide el Más Allá. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:20:30}
+El jeque Omar Abdelkafy dice que perder el tiempo viene de una esperanza prolongada, porque una persona asume que mañana llegará. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:20:00} Sostiene que el deseo posterior aleja a uno de la verdad, y que la larga esperanza hace que uno olvide el Más Allá. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:20:30}
 
 ## Perder tiempo y largas esperanzas
 El jeque dice que perder el tiempo viene de una esperanza larga, porque una persona asume que mañana llegará. {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:20:00} {cite:assabile-omar-abdelkafy sharh-ketab-al-fawaed/ep05 01:20:30}

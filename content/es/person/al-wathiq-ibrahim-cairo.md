@@ -2,8 +2,8 @@
 id: person/al-wathiq-ibrahim-cairo
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-wathiq-ibrahim-cairo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-wathiq-ibrahim-cairo.md}
 ---
 ## Visión general
 Al-Wathiq Billah Ibrahim ibn al-Mustamsik, quien reclamó el califato en El Cairo alrededor de los años 740 y 741 H. Era hijo del heredero aparente al-Mustamsik Muhammad ibn al-Hakim. {cite:tarikh-khulafa-minhaj-1434 p.739-741}

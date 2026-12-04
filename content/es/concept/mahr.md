@@ -2,9 +2,9 @@
 id: concept/mahr
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: draft
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/mahr.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/mahr.md}
 ---
 ## Resumen
 El mahr es lo que el marido le da a su esposa en el matrimonio, llamado sadaq, nihla y faridha; se debe en todo matrimonio, y los juristas difieren sobre si forma parte del contrato. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15120}

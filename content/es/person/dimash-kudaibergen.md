@@ -2,46 +2,58 @@
 id: person/dimash-kudaibergen
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/dimash-kudaibergen.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/dimash-kudaibergen.md}
 ---
-## Resumen
-Dimash Qudaibergen — nombre artístico de Dinmukhammed Kanatuly Kudaibergen — es un cantante y multiinstrumentista kazajo nacido en Aktobe en 1994, reconocido mundialmente por su rango vocal inusualmente amplio; El Muslim 500 lo sitúa entre los artistas musulmanes influyentes. {cite:muslim500-dimash-kudaibergen} {cite:wikipedia-dimash-kudaibergen}
+## Visión general
+Dimash Gudaibergen — nombre artístico de Din Muhammad Kanat Gudaibergen — es un cantante y músico kazajo nacido en octubre de 1994, reconocido internacionalmente por su inusualmente amplio rango vocal; Los musulmanes lo consideran uno de los quinientos artistas musulmanes influyentes. {cite:muslim500-dimash-kudaibergen} {cite:wikipedia-dimash-kudaibergen}
 
-## Educación
-Nacido en una familia musical, se formó desde niño en canto folclórico kazajo y técnica vocal clásica, estudió en la Universidad Nacional de Artes de Kazajistán y ganó concursos internacionales en su adolescencia antes de su aparición en 2017 en el concurso televisivo chino Singer que le hizo famoso en toda Asia. {cite:wikipedia-dimash-kudaibergen}
+## Composición
+Nació en una familia musical, se formó desde niño en el canto folclórico kazajo y en técnicas clásicas de canto clásico, estudió en la Universidad Nacional de Artes de Kazajistán y ganó concursos internacionales siendo adolescente, antes de que su aparición en 2017 en el programa chino "The Singer" le hiciera famoso en Asia. {cite:wikipedia-dimash-kudaibergen}
 
 ## Música
-Interpreta repertorio pop, ópera, folclórico y crossover en kazajo, ruso, chino, inglés, italiano y otros idiomas, alternando entre registros de barítono y soprano en actuaciones individuales; canciones como SOS d'un terrien en détresse y sus propias composiciones son los pilares de giras con entradas agotadas en arenas. {cite:wikipedia-dimash-kudaibergen}
+Interpreta pop, ópera, folclore y crossover en kazajo, ruso, chino, inglés, italiano y otros, alternando entre barítono y soprano en una sola actuación; canciones como SOS d'un terrien en détresse y sus composiciones encabezan las giras con un gran público. {cite:wikipedia-dimash-kudaibergen}
 
-## Rol público
-He serves as a cultural ambassador for Kazakhstan at state occasions, sings on Kazakh and international television galas, and draws a fan base ⁦(self-named 'Dears')⁩ across China, Russia, the Turkic world and beyond. [eos]{cite:wikipedia-dimash-kudaibergen}
+## Rol general
+Ejerce como embajador cultural de Kazajistán en eventos oficiales, canta en conciertos de televisión kazajos e internacionales, y atrae una base de seguidores (que se autodenominan "los queridos") en China, Rusia, el mundo turco y más allá. {cite:wikipedia-dimash-kudaibergen}
 
-## Evaluación
-Los críticos admiran su técnica —una de las gamas más amplias documentadas en el canto popular— mientras que el museo se atribuye debate sobre su papel cultural cercano al Estado en Kazajistán, sin veredicto. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
+## Apreciación
+Los críticos elogian su técnica —una de las más ampliamente documentadas en el canto folclórico— mientras que él presenta el debate sobre su estrecho papel cultural en Kazajistán, atribuyéndolo a sus fuentes sin juicio museístico. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
 
 
-## El rango vocal
-Documentado con más de seis octavas en interpretación, su rango pasa de barítono profundo a tenor y registro de silbato soprano; los profesores vocales citan sus actuaciones como Singer — 'SOS', 'El amor de los cisnes cansados', 'Adagio' — como estudios de caso técnicos. {cite:wikipedia-dimash-kudaibergen}
+## Rango de audio
+Su registro interpretativo documentado se extiende a más de seis octavas, pasando de barítono profundo a tenor y hasta el registro de silbato soprano; los profesores vocales citan sus interpretaciones en "The Singer" — SOS, The Love of Tired Swans y Adagio — como estudios de caso técnicos. {cite:wikipedia-dimash-kudaibergen}
 
-## Conciertos y reconocimientos
-Encabeza arenas desde Astana hasta Pekín, Londres y Dubái, actúa en galas estatales kazajas, incluido el concierto de investidura presidencial, y ostenta el título de Artista del Pueblo de Kazajistán — el máximo galardón artístico del país. {cite:wikipedia-dimash-kudaibergen}
+## Fiestas y honores
+Dirige conciertos desde Astana hasta Pekín, Londres y Dubái, canta en eventos estatales kazajos, incluida la ceremonia de investidura presidencial, y ostenta el título de Artista del Pueblo de Kazajistán — el máximo honor artístico del país. {cite:wikipedia-dimash-kudaibergen}
 
 ## Identidad kazaja
-Interpreta canciones folclóricas kazajas y repertorio de dombra junto al pop internacional, y se presenta explícitamente como un portador de la cultura kazaja al mundo — un papel de poder blando que el Estado kazajo abraza y que los medios extranjeros señalan. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
+Interpreta canciones folclóricas kazajas y el repertorio de dombra junto al pop internacional, presentándose abiertamente como portador de la cultura kazaja ante el mundo — un papel de poder blando abrazado por el Estado kazajo y reconocido por los medios extranjeros. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
 
-## Desde Aktobe
-Nacido como Dinmukhamed Qudaibergen en 1994 en Aktobe, en el seno de una familia de célebres músicos kazajos, se formó tanto en la tradición del canto folclórico kazajo como en el bel canto clásico — una formación dual que se escucha en todo su catálogo. {cite:wikipedia-dimash-kudaibergen}
+## Desde octubre
+Dinmohammad Kudebergin nació en octubre de 1994 en una familia de famosos músicos kazajos, y se formó en imitar canciones populares kazajas y el balcanto clásico juntos—instrucción dual a través de su disco. {cite:wikipedia-dimash-kudaibergen}
 
-## El salto de The Singer en 2017
-Su etapa en Singer de Hunan Television en 2017 — quedando segundo mientras cantaba en una docena de estilos y idiomas — le presentó a un público chino masivo y convirtió sus imágenes de conciertos en algunas de las actuaciones vocales más vistas en internet. {cite:wikipedia-dimash-kudaibergen}
+## El hackeo de 'The Singer' 2017
+Presentó su carrera en el programa de televisión de Hunan Singer en 2017 — quedando segundo cantando en más de una docena de estilos e idiomas — ante una enorme audiencia china y convirtió sus imágenes de conciertos en la actuación vocal más vista en internet. {cite:wikipedia-dimash-kudaibergen}
 
-## Fandom global
-Su comunidad de fans — organizada como 'Dears' — abarca más de cien países y sostiene una de las mayores giras de conciertos de cualquier artista de Asia Central, con arenas agotadas desde Dubái hasta Los Ángeles. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
+## Fans globales
+Su comunidad de fans — la 'querida' organizadora — abarca más de cien países y apoya las giras de conciertos más grandes de cualquier artista de Asia Central, con salas abarrotadas desde Dubái hasta Los Ángeles. {cite:wikipedia-dimash-kudaibergen} {cite:muslim500-dimash-kudaibergen}
 
-## El portador global de la cultura kazaja
-La carrera de Dimash Kudaibergen es inseparable de su papel como portador de la cultura kazaja ante públicos globales. Interpreta canciones populares kazajas y repertorio de dombra junto al pop internacional, se presenta explícitamente como un embajador de la tradición musical kazaja y ostenta el título de Artista del Pueblo de Kazajistán — el máximo honor artístico del país. Su fandom global — la comunidad organizada 'Dears' que abarca más de cien países — sostiene una de las mayores operaciones de gira de conciertos de cualquier artista de Asia Central, convirtiéndole en una figura de poder blando que el Estado kazajo abraza y que los medios extranjeros reconocen. {cite:wikipedia-dimash-kudaibergen}
+## Portador global de la cultura kazaja
+La carrera de Dimash Kodbergin es inseparable de su papel como portador de la cultura kazaja ante públicos globales. Interpreta canciones folclóricas kazajas y el repertorio de dombra junto al pop internacional, se presenta abiertamente como embajador de la tradición musical kazaja y ostenta el título de Artista del Pueblo de Kazajistán — el máximo honor artístico del país. Su comunidad global de fans — la organización organizada de los "Dear Ones" que abarca más de cien países — alberga las mayores giras de conciertos de cualquier artista de Asia Central, convirtiéndole en una figura de poder blando abrazada por el Estado kazajo y notada por los medios extranjeros. {cite:wikipedia-dimash-kudaibergen}
 
-## La lista de los Muslim 500
-El Muslim 500 lo sitúa entre los musulmanes más influyentes en las artes, destacando su extraordinario rango vocal, su papel como principal cantante contemporáneo de Kazajistán y su posición como portador de la cultura musical kazaja ante audiencias globales de festivales y streaming. {cite:muslim500-dimash-kudaibergen}
+## Listado de Muslim 500
+Muslim 500 le sitúa entre los musulmanes más influyentes en las artes, destacando su excepcional rango vocal, su papel como destacado cantante kazajo contemporáneo y su posición como portador de la cultura musical kazaja para audiencias de festivales y radiodifusión globales. {cite:muslim500-dimash-kudaibergen}
 
+
+
+## Estado en el campo
+
+Dimash Quidbergin se sitúa entre las interpretaciones vocales de un cantante kazajo cuyo rango documentado de seis octavas se ha convertido en un fenómeno global—una posición que explica el nivel de atención pública que ha atraído la carrera. La inclusión de Muslims 500 sitúa a Dimash Qudybergin entre los musulmanes más influyentes de la generación actual en este campo, reflejando el tamaño del público al que llega la obra y hasta qué punto el personaje se ha convertido en una representación fuera de los círculos especializados. {cite:muslim500-dimash-kudaibergen}
+
+
+
+
+## Echo en un público más amplio
+
+Lo llamativo del camino de Dimash Quidbergin es que su impacto se extendió más allá del público especializado en interpretación vocal hasta círculos más amplios; su nombre empezó a aparecer en la cobertura mediática pública a medida que el campo se desarrollaba y se expandía. Esto convierte a Muslim 500 entre las figuras más influyentes en coherencia con los números y los registros posteriores. {cite:muslim500-dimash-kudaibergen}

@@ -2,8 +2,8 @@
 id: person/azlan-shah
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/azlan-shah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/azlan-shah.md}
 ---
 ## Resumen
 Sultan Azlan Shah (1928–2014) fue sultán de Perak desde 1984 hasta su muerte y el noveno Yang di-Pertuan Agong de Malasia desde 1989 hasta 1994. Antes del trono fue juez: el hombre más joven nombrado para el Tribunal Superior de Malasia en 1965 y el presidente más joven del Tribunal Federal en 1982. Su negativa, en 2009, a disolver la asamblea estatal de Perak durante un cambio de gobierno fue impugnada en un tribunal y confirmada, y su labor de toda una vida en el hockey sobre césped le valió el apodo de Padre del hockey malayo. {cite:wikipedia-azlan-shah-en} {cite:wikidata-azlan-shah}

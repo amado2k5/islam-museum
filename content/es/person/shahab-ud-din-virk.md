@@ -2,8 +2,8 @@
 id: person/shahab-ud-din-virk
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/shahab-ud-din-virk.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/shahab-ud-din-virk.md}
 ---
 ## Resumen
 Chaudhry Sir Shahab-ud-Din Virk (fallecido en 1946) fue un abogado y político punjabí de la India británica. Presidió el Consejo Legislativo de Punjab durante tres mandatos consecutivos entre 1925 y 1936, y cuando ese consejo fue reemplazado por la Asamblea Legislativa de Punjab, se convirtió en su primer presidente, sirviendo desde abril de 1937 hasta marzo de 1945. No existe ningún artículo en árabe o urdu en Wikipedia sobre él; este relato está escrito a partir del artículo en inglés y del elemento de Wikidata, y ninguna fuente consultada registra su fecha de nacimiento. {cite:wikipedia-shahab-ud-din-virk-en} {cite:wikidata-shahab-ud-din-virk}

@@ -2,8 +2,8 @@
 id: person/islam-sobhi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/islam-sobhi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/islam-sobhi.md}
 ---
 ## Resumen
 Islam Sobhi es un recitador egipcio del Corán nacido en 1998, conocido por el público gracias a recitaciones publicadas en su canal oficial de YouTube, lo que le convirtió en uno de los jóvenes recitadores más escuchados en plataformas digitales. Recita en la narración de Hafs 'an Asim, y la biografía sindicada de su canal de podcast lo describe como estudiante de medicina. {cite:tunein-islam-sobhi-podcast} {cite:youtube-islam-sobhi}

@@ -2,8 +2,8 @@
 id: event/mansur-jawhur-musa-kab
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/mansur-jawhur-musa-kab.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/mansur-jawhur-musa-kab.md}
 ---
 ## Resumen
 Al-Baladhuri narró que [[person/mughallis-al-abdi|Mughlis al-Abdi]] ir a [[person/mansur-ibn-jawhur|Mansur ibn Jumhur al-Kalbi]] mientras está en la cadena de transmisión, la encuentra, la mata y derrota a sus tropas. {cite:futuh-buldan-maarif-1407}

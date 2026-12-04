@@ -2,8 +2,8 @@
 id: person/sheikh-muszaphar-shukor
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sheikh-muszaphar-shukor.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sheikh-muszaphar-shukor.md}
 ---
 ## Resumen
 Sheikh Muszaphar Shukor Al Masrie bin Sheikh Mustapha (nacido el 27 de julio de 1972 en Kuala Lumpur) es un médico malasio y el primer malasio en volar en el espacio; en octubre de 2007 voló bajo el programa Angkasawan hasta la Estación Espacial Internacional, donde realizó experimentos científicos, ayunó los últimos días del Ramadán y celebró el Eid al-Fitr a bordo de la estación. {cite:wikipedia-sheikh-muszaphar-shukor-en} {cite:wikipedia-sheikh-muszaphar-shukor-ms}

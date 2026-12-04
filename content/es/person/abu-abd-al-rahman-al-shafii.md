@@ -2,8 +2,8 @@
 id: person/abu-abd-al-rahman-al-shafii
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abu-abd-al-rahman-al-shafii.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-abd-al-rahman-al-shafii.md}
 ---
 ## Resumen
-Ahmad ibn Muhammad ibn Abd Allah, Abu Abd al-Rahman al-Shafi'i. Abu al-Hasan al-Razi lo describió como un hombre erudito y excelente. Debatió con al-Muzani, se casó con Zaynab, hija de al-Shafi'i, estudió con su padre y transmitió gran parte de sus enseñanzas. Falleció en el año 295 de la Hégira (según consta en la edición impresa). El hijo nacido de ese matrimonio se menciona en una entrada aparte. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13346}
+Ahmad ibn Muhammad ibn Abdullah ibn Muhammad ibn al-Abbas ibn Uthman, Abu Abd al-Rahman al-Shafi'i. Abu al-Hasan al-Razi dijo que era ampliamente conocido, venerable y virtuoso. Su padre estaba entre los juristas de los compañeros de al-Shafi'i, tuvo debates con al-Muzani, se casó con Zaynab, hija de al-Shafi'i, a quien Ahmad tuvo a luz, y estudió jurisprudencia a través de su padre y narró mucho de él desde al-Shafi'i. (? - 295 H). {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13346}

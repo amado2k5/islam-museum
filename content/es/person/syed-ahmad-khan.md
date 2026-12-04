@@ -2,8 +2,8 @@
 id: person/syed-ahmad-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/syed-ahmad-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/syed-ahmad-khan.md}
 ---
 ## Resumen
 Syed Ahmad Khan (17 de octubre de 1817 – 27 de marzo de 1898) fue un reformador, educador y juez musulmán indio, fundador del movimiento educativo de Aligarh que remodeló el rumbo del islam moderno indio. {cite:wikipedia-syed-ahmad-khan-en}

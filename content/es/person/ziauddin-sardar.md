@@ -2,8 +2,8 @@
 id: person/ziauddin-sardar
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ziauddin-sardar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ziauddin-sardar.md}
 ---
 ## Resumen
 Ziauddin Sardar (nacido el 31 de octubre de 1951) es un académico, escritor, crítico cultural e intelectual público británico-pakistaní especializado en el pensamiento musulmán. La revista Prospect le nombró uno de los 100 principales intelectuales públicos británicos, y The Independent lo calificó como 'el propio polímata musulmán británico'. {cite:wikipedia-ziauddin-sardar-en} {cite:wikidata-ziauddin-sardar}

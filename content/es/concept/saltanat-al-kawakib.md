@@ -2,8 +2,8 @@
 id: concept/saltanat-al-kawakib
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/saltanat-al-kawakib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/saltanat-al-kawakib.md}
 ---
 ## Visión general
 Según al-Masudi, los astrónomos hablaron del fin del mundo, su declive y su regreso de nuevo. Dijeron que el sultán de esta época pertenece a Virgo (*al-sunbula*), que dura siete mil años, la edad de este mundo humano, y que Júpiter le ayudó en su gobierno. {cite:muruj-al-dhahab p.522}

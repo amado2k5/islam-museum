@@ -2,8 +2,8 @@
 id: person/haitham-talaat
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/haitham-talaat.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/haitham-talaat.md}
 ---
 ## Resumen
 Haitham ibn Talaat ibn Ali Srour es un médico, investigador y predicador egipcio conocido por su crítica al ateísmo y sus respuestas a las dudas religiosas, nacido en 1981 en el Alto Egipto. Obtuvo su licenciatura en medicina y cirugía en 2004, luego se dedicó por completo al expediente del ateísmo en investigación, libros y debates, escribiendo decenas de libros, fundando cursos y una academia para formar debatientes, y creando un canal de YouTube en árabe que se ha convertido en uno de los mayores archivos árabes especializados en responder a dudas. {cite:alsiyars-haitham-talaat} {cite:samarra-journal-haitham-talaat} {cite:youtube-haitham-talaat}

@@ -2,8 +2,8 @@
 id: person/muhammad-mustafa-al-maraghi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muhammad-mustafa-al-maraghi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-mustafa-al-maraghi.md}
 ---
 ## Visión general
 Muhammad Mustafa al-Maraghi (1881–1945) fue un erudito egipcio azharí y juez de la sharia que ejerció dos veces como Gran Imán (Sheikh) de al-Azhar: desde 1928 hasta su dimisión en octubre de 1929, y de nuevo desde abril de 1935 hasta su muerte. Antes de eso fue Gran Qadi de Sudán (1908–1919) y luego presidente del Tribunal Supremo de la Sharía de El Cairo; fue uno de los alumnos más destacados de Muhammad Abduh y un portador de su proyecto de reforma. {cite:wikipedia-muhammad-mustafa-al-maraghi-ar} {cite:tdv-muhammad-mustafa-al-maraghi}

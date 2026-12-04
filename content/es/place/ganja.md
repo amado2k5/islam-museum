@@ -2,8 +2,8 @@
 id: place/ganja
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/place/ganja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/ganja.md}
 ---
 ## Visión general
 Yaqut describe a Kanja como una gran ciudad y la capital de la tierra de Arran; los hombres de letras la llamaron Janza. {cite:mujam-al-buldan-sader-1995 4 p.482}

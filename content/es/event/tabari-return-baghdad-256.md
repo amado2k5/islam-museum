@@ -2,8 +2,8 @@
 id: event/tabari-return-baghdad-256
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/tabari-return-baghdad-256.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/tabari-return-baghdad-256.md}
 ---
 ## Visión general
 Al-Tabari regresó de Egipto a Bagdad hacia 256/870, poniendo fin así a su periodo de viajes y estudios; se estableció allí durante los cincuenta años restantes para vivir, dedicando su tiempo a la enseñanza y la escritura {cite:encyclopaedia-of-islam-2 vol. 10 p. 21}.

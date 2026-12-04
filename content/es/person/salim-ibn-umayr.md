@@ -2,8 +2,8 @@
 id: person/salim-ibn-umayr
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/salim-ibn-umayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/salim-ibn-umayr.md}
 ---
 
 ## Resumen
@@ -19,4 +19,4 @@ Ibn Ishaq indica su linaje como el Banu Amr ibn Awf, según el relato de Ibn Ish
 - Los editores señalan un desacuerdo sobre el nombre de algunos de los Weeper (nota a pie de página, p.161).
 
 ## El asesinato de Abu Afak
-Ibn Ishaq enumera entre las expediciones "la incursión de Salim ibn Umayr para matar a Abu Afak." Cuando el Profeta dijo: «¿Quién se ocupará de este hombre malvado por mí?», Salim, miembro de los Banu Amr ibn Awf y uno de los Llorones, salió y lo mató. [[event/killing-of-abu-afak|Véase el informe y sus paralelismos]]. {cite:ibn-hisham-saqqa 4/285}
+Ibn Ishaq enumera entre las expediciones "la incursión de Salim ibn Umayr para matar a Abu Afak." Cuando el Profeta dijo: «¿Quién se ocupará de este hombre malvado por mí?», Salim, miembro de los Banu Amr ibn Awf y uno de los Llorones, salió y lo mató. Véase [[event/killing-of-abu-afak|El informe y sus paralelismos]]. {cite:ibn-hisham-saqqa 4/285}

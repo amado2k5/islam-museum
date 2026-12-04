@@ -2,8 +2,8 @@
 id: person/yasser-al-dosari
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/yasser-al-dosari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/yasser-al-dosari.md}
 ---
 ## Resumen
 Yasir ibn Rashid al-Dawsari es un recitador y erudito del Corán saudí, imán y khatib de la Mezquita al-Haram en La Meca, nacido en la gobernación de al-Kharj el 6 de agosto de 1980, correspondiente al 24 de Ramadán de 1400 H. Memorizó el Corán a los quince años, sirvió como imán de las mezquitas de Riad desde 1995, fue nombrado imán participante de Taraweeh y Tahajjud en la Mezquita al-Haram en 2015, luego imán permanente en 2019 y khatib en 2022. Es profesor asociado de fiqh comparado en la Universidad Um Al-Qura y autor de más de treinta y tres libros y estudios. {cite:wikipedia-yasser-al-dosari-en} {cite:wikipedia-yasser-al-dosari-ar}

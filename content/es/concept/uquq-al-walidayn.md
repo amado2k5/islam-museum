@@ -2,8 +2,8 @@
 id: concept/uquq-al-walidayn
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/uquq-al-walidayn.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/uquq-al-walidayn.md}
 ---
 ## Resumen
 El jeque Omar Abdelkafy presenta la desobediencia a los padres como lo contrario de honrarlos, y dice que el Paraíso está prohibido para quien desobedece a sus padres. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:00}
@@ -17,7 +17,7 @@ Relata un hijo cuya esposa se negó a vivir bajo un mismo techo con su madre, y 
 
 ## Sus consecuencias
 El jeque dice que el Paraíso está prohibido para quien desobedece a sus padres. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:00}
-Cita un dicho sobre tres personas que no entran en el Paraíso, el niño desobediente entre ellas (needs_source: the list of three is not clear in the transcript). {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:30}
+Cita un dicho sobre tres personas que no entran en el Paraíso, entre ellas el niño desobediente (needs_source: the list of three is not clear in the transcript). {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:07:30}
 Dice que Dios creó causas para entrar en el Paraíso y para entrar en el Fuego, y que la desobediencia está entre las causas del Fuego (needs_source: the second half of this passage is not clear). {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:08:00}
 Dice que quien desobedece a sus padres tiene dos puertas del Fuego abiertas para él. {cite:assabile-omar-abdelkafy al-hoquq/ep04 00:05:00}
 

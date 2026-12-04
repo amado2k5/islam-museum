@@ -2,17 +2,17 @@
 id: person/irbad-ibn-sariya-al-fazari
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/irbad-ibn-sariya-al-fazari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/irbad-ibn-sariya-al-fazari.md}
 ---
 ## Resumen
-El séptimo de los Llorones, de Fazara; Ibn Ishaq lo menciona entre aquellos que pidieron monturas al Profeta en la expedición de Tabuk cuando no encontró nada para transportarlos. {cite:ibn-hisham-saqqa 4/161}
+La séptima de los llantos, de Fazara; Ibn Ishaq lo menciona entre quienes pidieron caballos al Profeta durante la campaña de Tabuk cuando no encontró nada que llevar. {cite:ibn-hisham-saqqa 4/161}
 
-## En la expedición de Tabuk
-Ibn Ishaq lo nombra séptimo de los Llorones, de Fazara, entre los siete hombres que vinieron a pedirle al Profeta monturas; él dijo que no encontró nada para transportarlos, y ellos regresaron con los ojos llenos de lágrimas. {cite:ibn-hisham-saqqa 4/161}
+## En la expedición a Tabuk
+Ibn Ishaq es nombrado por el séptimo hombre llorón, de Al-Fazara, entre los siete hombres que vinieron a pedir caballos al Profeta — dijo que no encontró nada para llevarlos, así que se giraron y sus ojos se llenaron de lágrimas. {cite:ibn-hisham-saqqa 4/161}
 
 ## Tribu
-Ibn Ishaq da su linaje: de Fazara. {cite:ibn-hisham-saqqa 4/161}
+Ibn Ishaq menciona su linaje: desde Fazara. {cite:ibn-hisham-saqqa 4/161}
 
-## Notas de la fuente y marcadores de duda
-- Los editores señalan un desacuerdo sobre algunos de los nombres de los Weepers (véase la página 161).
+## Notas de origen y marcadores de duda
+- Los editores señalan una disputa sobre los nombres de algunos llorones (nota p. 161).

@@ -2,11 +2,11 @@
 id: person/ala-al-din-husayn-ghuri
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/ala-al-din-husayn-ghuri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ala-al-din-husayn-ghuri.md}
 ---
 ## Visión general
-Ala al-Din al-Husayn ibn Husayn, rey de Ghur, titulado "Jihan-suz", uno de los gobernantes del [[polity/ghurid-dynasty|estado gúrida]]. Tomó el reino de Ghur tras la muerte de su hermano [[person/suri-ibn-husayn-ghuri|Shuri]]. {cite:tarikh-ibn-khaldun-ibar}
+Ala al-Din al-Husayn ibn Husayn, rey de Ghur, titulado "Jihan-suz", uno de los gobernantes de la [[polity/ghurid-dynasty|Estado Ghurid]]. Tomó el reino de Ghur tras su hermano [[person/suri-ibn-husayn-ghuri|Shuri]] fue asesinado. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Sus conquistas
 Se apoderó de las montañas de Ghur y de la ciudad de Biruzkuh, y entregó la khutba allí a Sultan Sanjar. Luego marchó sobre Ghazna en 547 H, la tomó y la quemó, para vengar a sus dos hermanos a quienes Bahram Shah había matado. {cite:tarikh-ibn-khaldun-ibar}

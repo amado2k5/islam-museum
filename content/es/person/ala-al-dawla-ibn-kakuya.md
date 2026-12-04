@@ -2,14 +2,14 @@
 id: person/ala-al-dawla-ibn-kakuya
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ala-al-dawla-ibn-kakuya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ala-al-dawla-ibn-kakuya.md}
 ---
 ## Visión general
-Ala al-Dawla ibn Kakuya, gobernante daylami de Isfahán, uno de los gobernantes del [[polity/kakuyid-dynasty|estado Kakuyid]]. {cite:tarikh-ibn-khaldun-ibar}
+Ala al-Dawla ibn Kakuya, un líder daylami en Isfahán, uno de los líderes de [[polity/kakuyid-dynasty|Estado Kakuyid]]. {cite:tarikh-ibn-khaldun-ibar}
 
-## Su gobierno
-Obedeció al sultán Mahmud ibn Sabuktakin, y el sermón se pronunció en su honor en el año 420 de la Hégira. Entonces Mas'ud ibn Mahmud atacó Isfahán y se la arrebató, dejando a algunos de sus compañeros a cargo de su gobierno. Su pueblo se sublevó contra su representante y lo mató. {cite:tarikh-ibn-khaldun-ibar}
+## Su reinado
+Obedeció al sultán Mahmud ibn Sabuktakin, y la khutba le fue concedida en 420 de la Hégira. Entonces Mas'ud ibn Mahmud vino contra Isfahán y la tomó, dejando a algunos de sus compañeros para gobernarla, y su pueblo se levantó contra su agente y lo mató. {cite:tarikh-ibn-khaldun-ibar}
 
-## En al-Rayy
-Era emir de al-Rayy en el año 429 de la Hégira cuando los Ghuzz la asaltaron, y cometieron excesos en el saqueo y la matanza, según Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}
+## En Al-Rayy
+Fue emir de al-Rayy en el año 429 de la Hégira cuando los Ghuzz lo asaltaron, y estos cometieron excesos en saqueos y asesinatos, según Ibn Khaldun. {cite:tarikh-ibn-khaldun-ibar}

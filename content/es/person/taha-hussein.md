@@ -2,8 +2,8 @@
 id: person/taha-hussein
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/taha-hussein.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/taha-hussein.md}
 ---
 ## Resumen
 Taha Hussein (14 de noviembre de 1889 – 28 de octubre de 1973) fue uno de los escritores e intelectuales egipcios más influyentes del siglo XX, una figura destacada del Renacimiento Árabe (Nahda) y del movimiento modernista en el mundo árabe, conocido por el apodo de «el Decano de la Literatura Árabe». {cite:wikipedia-taha-hussein-en} {cite:britannica-taha-hussein}

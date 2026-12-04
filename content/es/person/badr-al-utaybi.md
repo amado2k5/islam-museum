@@ -2,8 +2,8 @@
 id: person/badr-al-utaybi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/badr-al-utaybi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/badr-al-utaybi.md}
 ---
 ## Resumen
 Badr ibn Ali ibn Tami ibn al-Humaydi al-Muqati al-Utaybi, kunya Abu Abd al-Rahman, es un erudito saudí y especialista en hadices nacido en Taif, a mediados de Jumada al-Akhirah, 1392 H, natural y residente de la ciudad. {cite:mosannefat-badr-al-utaybi}
@@ -31,10 +31,10 @@ Sus lecciones, charlas, reflexiones y poemas se publican en su canal personal de
 ## Posiciones y críticas
 Esta sección expone lo que informan las fuentes; no es un veredicto del museo.
 
-Su biografía en su sitio de obras describe su actitud como severa hacia los innovadores y advirtiendo a la gente contra ellos, junto con una fuerte disuasión contra las críticas y la defensa del honor del pueblo, sobre lo cual escribió Al-Risala al-Ayniyya. {cite:mosannefat-badr-al-utaybi} En su entrevista con Al-Jazirah se negó a asociar 'Salafiyya' a ningún individuo, negó que un predicador o estudiante asociara su propio nombre con la descripción 'salafista', y criticó el giro de algunos que afirman el salafismo erudito en algunos países hacia el takfir. {cite:aljazirah-badr-al-utaybi}
+Su biografía en su sitio de obras describe su actitud como severa hacia los innovadores y advirtiendo a la gente contra ellos, junto con una fuerte disuasión contra las críticas y el discurso sobre el honor del pueblo, sobre lo que escribió Al-Risala al-Ayniyya. {cite:mosannefat-badr-al-utaybi} En su entrevista con Al-Jazirah se negó a asociar 'Salafiyya' a ningún individuo, negó que un predicador o estudiante asociara su propio nombre con la descripción 'salafista', y criticó el giro de algunos que afirman el salafismo erudito en algunos países hacia el takfir. {cite:aljazirah-badr-al-utaybi}
 
 La misma biografía lo describe como 'al-Hanbali al-Athari en credo y fiqh'. Es la única prueba encontrada que nombra una escuela en su honor; ninguna fuente independiente lo repite, por lo que no hay ninguna escuela registrada para él en los datos del museo. {cite:mosannefat-badr-al-utaybi}
 
 ## Referencias
 - Su biografía en su sitio de obras (mosannefat.net); la entrevista del periódico Al-Jazirah con él como director de la Dawah y Centro de Orientación de Taif (16 de mayo de 2014); y su canal personal de YouTube; todo comprobado el 25 de octubre de 2026.
-- Las fuentes están definidas en `data/source/`.
+- Las fuentes se definen en `data/source/`.

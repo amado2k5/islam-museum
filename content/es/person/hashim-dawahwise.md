@@ -2,8 +2,8 @@
 id: person/hashim-dawahwise
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hashim-dawahwise.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hashim-dawahwise.md}
 ---
 ## Visión general
 Hashim es un predicador callejero y debatiente británico, y copresentador del canal de YouTube DawahWise junto con Mansur; la página web oficial del proyecto afirma que "DawahWise es un canal de YouTube gestionado por Mansur y Hashim, dedicado a proporcionar educación y abordar cuestiones relevantes para la comunidad musulmana" a través de debates, retransmisiones en directo y vídeos informativos. Todas las fuentes que el museo pudo consultar le facturan únicamente por su nombre de pila, "Hashim", sin apellido documentado, así que este registro lleva el nombre exactamente tal y como lo usan las fuentes y no adivina que no apellido. {cite:dawahwise-website} {cite:youtube-dawahwise}

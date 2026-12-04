@@ -2,8 +2,8 @@
 id: person/suharto
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/suharto.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/suharto.md}
 ---
 ## Resumen
 Suharto (8 de junio de 1921 – 27 de enero de 2008) fue un oficial militar y político indonesio que ejerció como el segundo y presidente con más años de mandato de Indonesia, desde 1967 hasta 1998. Nacido en Kemusuk, cerca de Yogyakarta, de padres musulmanes javaneses, ascendió en el ejército, tomó el poder tras los acontecimientos de 1965 y gobernó bajo su "Nuevo Orden" hasta que la crisis financiera asiática le obligó a dimitir en mayo de 1998. {cite:wikipedia-suharto-en}

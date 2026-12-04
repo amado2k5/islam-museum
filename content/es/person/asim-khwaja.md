@@ -2,8 +2,8 @@
 id: person/asim-khwaja
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/asim-khwaja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/asim-khwaja.md}
 ---
 ## Resumen
 Asim Ijaz Khwaja es un economista pakistaní-estadounidense de origen británico que ejerce como profesor Sumitomo-FASID de Finanzas Internacionales y Desarrollo en la Harvard Kennedy School, y como director del Centro para el Desarrollo Internacional (CID) en la Universidad de Harvard. Su investigación abarca economía del desarrollo, finanzas corporativas, educación, economía política, instituciones, diseño de mecanismos y teoría de contratos, y organización industrial. {cite:wikipedia-asim-khwaja-en} {cite:wikidata-asim-khwaja}

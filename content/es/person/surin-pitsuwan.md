@@ -2,8 +2,8 @@
 id: person/surin-pitsuwan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/surin-pitsuwan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/surin-pitsuwan.md}
 ---
 ## Resumen
 Surin Pitsuwan (28 de octubre de 1949 – 30 de noviembre de 2017), nombre completo Surin Abdul Halim bin Ismail Pitsuwan, fue un diplomático y político tailandés de ascendencia malaya. Fue ministro de Asuntos Exteriores de Tailandia de 1997 a 2001 y duodécimo secretario general de la ASEAN de 2008 a 2012, siendo el primer ocupante de ese cargo con experiencia política significativa. {cite:wikipedia-surin-pitsuwan-en} {cite:wikidata-surin-pitsuwan}

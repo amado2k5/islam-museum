@@ -2,8 +2,8 @@
 id: event/killing-of-ibn-aisha
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/killing-of-ibn-aisha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/killing-of-ibn-aisha.md}
 ---
 ## Visión general
 En el año 210 H, el califa al-Ma'mun capturó a Ibn Aisha y a sus compañeros, y luego Ibn Aisha fue asesinado y crucificado. {cite:tabari-tarikh-abu-al-fadl j.8 p.602} {cite:tabari-tarikh-abu-al-fadl j.8 p.603}

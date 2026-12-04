@@ -2,11 +2,11 @@
 id: place/bastam
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/place/bastam.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/bastam.md}
 ---
 ## Visión general
-Bastam: una hermosa ciudad amurallada, con mercados y tributos establecidos, según al-Idrisi. Se encuentra a una etapa de Jurjan, en el camino a Damghan. {cite:nuzhat-al-mushtaq-2002 p.689}
+Bastam: una ciudad elegante con muralla, con mercados y tasas establecidas, según al-Idrisi. Se encuentra a una etapa de Jurjan, en la carretera hacia Damghan. {cite:nuzhat-al-mushtaq-2002 p.689}
 
-## En el Mu'jam al-buldan de Yaqut
-Yaqut describe Bastam como una ciudad grande en Qumis, en la carretera principal a Nishapur, dos etapas más allá de Damghan. Cita a Mas'ar ibn Muhalhal, quien la llamó una aldea grande que parecía una ciudad pequeña. Abu Yazid al-Bistami, el asceta, era originario de allí, y allí se cultivaban manzanas de un color exquisito que se llevaban a Irak. Mas'ar menciona dos características del lugar: que nunca se vio a ningún enamorado entre sus habitantes, y que quien entraba enamorado y bebía de su agua perdía la pasión; y que nunca se vio ningún caso de inflamación ocular. {cite:mujam-al-buldan-sader-1995 1 p.421}
+## En Mu'jam al-buldan de Yaqut
+Yaqut describe Bastam como una gran localidad en Qumis, en la carretera principal hacia Nishapur, dos etapas más allá de Damghan. Cita a Mas'ar ibn Muhalhal, quien la llamó una gran aldea que se asemeja a una pequeña ciudad. Abu Yazid al-Bistami, el asceta, procedía de allí, y cultiva manzanas de color fino que fueron llevadas a Irak. Mas'ar relata dos características del lugar: que nunca se vio a ningún amante entre su gente, y que quien entró en él enamorado y bebió su agua perdió la pasión; y que allí nunca se vio ningún caso de inflamación ocular. {cite:mujam-al-buldan-sader-1995 1 p.421}

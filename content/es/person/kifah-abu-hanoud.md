@@ -2,8 +2,8 @@
 id: person/kifah-abu-hanoud
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/kifah-abu-hanoud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/kifah-abu-hanoud.md}
 ---
 ## Resumen
 Kifah Kamil Abu Hanoud es un académico e investigador jordano en estudios islámicos, especializado en tafsir (exégesis del Corán). {cite:m3aarf-kifah-abu-hanoud}
@@ -20,7 +20,7 @@ Desde 2020 es profesora adjunta en la Facultad de Sharia de la Universidad de Ci
 ## Obras
 Sus libros, publicados por عصير الكتب, incluyen Fiqh Bina' al-Insan fi'l-Qur'an (La jurisprudencia de construir al ser humano en el Corán), Fi Suhbat al-Asma' al-Husna (En compañía de los nombres más bellos), Ala Khuta Ibrahim (En las huellas de Ibrahim) y Manhajiyyat al-Sayr ila Allah. {cite:m3aarf-kifah-abu-hanoud}
 
-En 2019 fundó la iniciativa Mishkah, que trabaja para construir una conciencia equilibrada de la Sharia y conectar el conocimiento religioso con la realidad vivida. {cite:m3aarf-kifah-abu-hanoud} Su programa Riwaa dura cinco años para mujeres inscritas, con sus conferencias semanales en audio, un plan de lectura estructurado, artículos y círculos de debate organizados en grupos cerrados para las miembros. {cite:mishkah-kifah-abu-hanoud}
+En 2019 fundó la iniciativa Mishkah, que trabaja para construir una conciencia equilibrada de la Sharia y conectar el conocimiento religioso con la realidad vivida. {cite:m3aarf-kifah-abu-hanoud} Su programa Riwaa dura cinco años para mujeres matriculadas, con sus conferencias semanales en audio, un plan de lectura estructurado, artículos y círculos de debate organizados en grupos cerrados para las miembros. {cite:mishkah-kifah-abu-hanoud}
 
 Su propio canal de Telegram (@drkefah) retransmite sus escritos y lecciones de audio firmadas con su nombre, incluyendo su serie de Ramadán sobre los nombres divinos extraídos de Fi Suhbat al-Asma' al-Husna. {cite:telegram-drkefah}
 

@@ -2,13 +2,13 @@
 id: person/sabbatai-zevi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/sabbatai-zevi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sabbatai-zevi.md}
 ---
 
 ## Visión general
-Sabbatai Zevi (1626-1676 d. C.) fue un pretendiente mesiánico judío cuyo movimiento se extendió por el mundo otomano y terminó con su conversión nominal al Islam ante el sultán; sus restos persistieron en el Dönmeh {cite:scholem-sabbatai-1973}.
+Sabbatai Zevi (1626-1676 d.C.) fue un pretendiente mesiánico judío cuyo movimiento barrió el mundo otomano y terminó con su conversión nominal al islam ante el sultán; sus restos persistieron en el Dönmeh {cite:scholem-sabbatai-1973}.
 
 ## Perspectivas
-- **Establecimiento otomano:** el movimiento fue contenido y cerrado por la conversión del reclamante antes de Mehmed IV {cite:scholem-sabbatai-1973}.
-- **Académico:** el mayor movimiento mesiánico judío de principios de la Edad Moderna, como lo describe Scholem {cite:scholem-sabbatai-1973}.
+- **Establecimiento otomano:** el movimiento fue contenido y cerrado con la conversión del reclamante ante Mehmed IV {cite:scholem-sabbatai-1973}.
+- **Académico:** el mayor movimiento mesiánico judío de la época moderna temprana, como describe Scholem {cite:scholem-sabbatai-1973}.

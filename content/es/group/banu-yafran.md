@@ -2,8 +2,8 @@
 id: group/banu-yafran
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/group/banu-yafran.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/group/banu-yafran.md}
 ---
 ## Visión general
 Los Banu Yafran pertenecen a los Zanata, e Ibn Khaldun los describe como una de las mayores tribus bereberes del Magreb. Tienen muchas ramas dispersas por sus tierras natales. {cite:tarikh-ibn-khaldun-ibar}

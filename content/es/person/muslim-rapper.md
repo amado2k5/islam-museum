@@ -2,8 +2,8 @@
 id: person/muslim-rapper
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muslim-rapper.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muslim-rapper.md}
 ---
 ## Resumen
 Mohamed El Hadi Al-Mazouri, conocido por su nombre artístico Muslim, es un rapero marroquí nacido el 10 de diciembre de 1981 en Tánger. Comenzó a cantar como amateur en 1998 y fundó el grupo Zanka Flow ese mismo año; lanzó su primer álbum en solitario, "Al-Tamarrud" (Rebelión), en 2010, ganó el premio al mejor rapero de Marruecos en 2014 y fue condecorado con la Orden de la Recompensa Nacional, grado de caballero, en 2015. {cite:wikipedia-muslim-rapper-ar}

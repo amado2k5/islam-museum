@@ -2,8 +2,8 @@
 id: practice/sujud-tilawa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/practice/sujud-tilawa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/practice/sujud-tilawa.md}
 ---
 ## Visión general
 Sujud es humildad, agacharse, colocar la frente en el suelo; la ley la reservaba para la integral conocida de la oración y lo que se asemeja a ella: la postración del Corán y la postración de gratitud. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9405}

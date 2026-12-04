@@ -2,11 +2,11 @@
 id: event/conquest-of-tawwaj
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/conquest-of-tawwaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/conquest-of-tawwaj.md}
 ---
 ## Visión general
-al-Baladhuri relata que, cuando Umar nombró a [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] gobernador de Baréin y Omán, envió a su hermano [[person/al-hakam-ibn-abi-al-as|al-Hakam ibn Abi al-As]] por mar a Fars, al mando de un ejército compuesto por miembros de las tribus Abd al-Qays, al-Azd, Tamim y Banu Najiya. Tomó la isla de Abr Kawan y, posteriormente, se dirigió a [[place/tawwaj|Tawwaj]], en el territorio de Ardashir Khurra. {cite:futuh-buldan-maarif-1407}
+Al-Baldhouri narra que cuando Omar fue nombrado [[person/uthman-ibn-abi-al-as|Uthman ibn Abi al-As]] Envió a su hermano a través de Bahréin y Omán [[person/al-hakam-ibn-abi-al-as|Al-Hakam bin Abi Al-As]] Cruzó el mar hacia Persia con un ejército formado por Abd al-Qais, Al-Azd, Tamim y Banu Najiyyah. Capturó la isla de Abr Kawan y luego se dirigió hacia [[place/tawwaj|Coronación]] En la tierra de Ardeshir Khurra. {cite:futuh-buldan-maarif-1407}
 
-## Otra versión del relato
-Según el informe de Abu Mikhnaf, fue el propio Uthman ibn Abi al-As quien cruzó el mar hacia Fars, tomó Tawwaj, construyó mezquitas allí y asentó a miembros de las tribus Abd al-Qays y otras allí, desde donde solía lanzar incursiones contra Arjan. Otros, además de Abu Mikhnaf, afirmaron que fue al-Hakam quien conquistó la región y asentó a los musulmanes allí, en 19 H. {cite:futuh-buldan-maarif-1407}
+## Otra cuenta
+Según la narración de Abu Mikhnaf, Uthman ibn Abi al-As cruzó el mar hacia Persia, tomó el Tawaj, construyó mezquitas allí, y Abd al-Qays y otros se asentaron allí, y él fue refugio de ello. Otros, junto con Abu Mikhnaf, dijeron que al-Hakam fue quien la conquistó y se estableció allí en el año 19 H. {cite:futuh-buldan-maarif-1407}

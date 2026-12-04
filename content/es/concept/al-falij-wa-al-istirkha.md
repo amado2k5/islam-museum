@@ -2,15 +2,15 @@
 id: concept/al-falij-wa-al-istirkha
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/al-falij-wa-al-istirkha.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/al-falij-wa-al-istirkha.md}
 ---
 
-## La palabra absolutamente y específicamente
-Falij puede decirse absolutamente y puede decirse en el sentido específico y verificado: la palabra falij en el uso absoluto puede significar lo que significa relajación, mientras que falij en el sentido específico es la relajación general a un lado del cuerpo en lo largo {cite:canon-ibn-sina-print-v2 p.136}
+## La Palabra es absoluta y específica
+La palabra 'fleej' puede decirse en un sentido absoluto y específico: la palabra 'fleej' en el uso absoluto puede significar relajación, mientras que su significado específico es relajación general en un lado del cuerpo longitudinalmente {cite:canon-ibn-sina-print-v2 p.136}
 
-## Los dos tipos de lo específico
-De ella es el tipo en el lateral que empieza en el cuello, donde la cara y la cabeza que lo acompañan permanecen sanos, y el tipo que recorre todo el lado de la cabeza al pie; la lengua árabe señala este significado con falij, pues falj en su lengua puede significar una mitad, una mitad {cite:canon-ibn-sina-print-v2 p.136}
+## Más bien dos tipos de tipo
+El tipo que comienza en el lado en el cuello, donde la cara y la cabeza permanecen intactas, y el tipo que se extiende por todo el lado desde la cabeza hasta el pie; la lengua árabe se refiere a este significado como 'al-falij', porque 'al-falaj' en su idioma puede significar la mitad, es decir, la mitad {cite:canon-ibn-sina-print-v2 p.136}
 
-## Su límite con la apoplexía y su pequeñez
-Si falij toma los órganos de la cabeza, si fuera general para ellos sería apoplexía; y de ello es lo que queda confinado a un solo dedo {cite:canon-ibn-sina-print-v2 p.136}
+## Sus limitaciones con el derrame y su pequeñez
+Si el flema atrapa los órganos de la cabeza, si fuera algo general para ellos, sería un ictus; algunos de ellos están confinados a un solo dedo {cite:canon-ibn-sina-print-v2 p.136}

@@ -2,11 +2,11 @@
 id: person/muhammad-mahdi-al-naraqi
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/muhammad-mahdi-al-naraqi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-mahdi-al-naraqi.md}
 ---
 ## Visión general
-Mahdi ibn Abi Dharr al-Naraqi al-Kashani era, en palabras de al-Zirikli, un jurista imamí, es decir, de la escuela chií duodecimana, distinta del islam suní; la entrada indica que falleció en el año 1209 de la Hégira, 1794 d. C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 311}. No se menciona el año de su nacimiento.
+Mahdi ibn Abi Dharr al-Naraqi al-Kashani, según al-Zarkali, fue un jurista inami, es decir, de la escuela chií duodecimológica que difiere del islam suní; Al-Madkhal menciona su muerte en 1209 H, 1794 d.C. {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 311}. No menciona el año de nacimiento.
 
-## Sus libros
-Entre sus libros se incluyen "Anis al-Mujtahidin" sobre teoría jurídica, en manuscrito; "Jami' al-Afkar" sobre la prueba del Ser necesario, en manuscrito; "Jami' al-Sa'adat fi Mujibat al-Naja" sobre ética, en manuscrito, que su hijo Ahmad (fallecido en 1245 H) tradujo al persa con el título "Mi'raj al-Sa'ada"; y "al-Tajrid", impreso, sobre teoría jurídica {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 311}.
+## Libros
+Entre sus libros se encuentran "El compañero de los Mujtahidin" sobre la teoría del derecho, manuscrito; "Jami' al-Afar" sobre afirmar la existencia necesaria, en un manuscrito; "Jami' al-Sa'da fi Mujiba al-Naja" sobre ética, en un manuscrito que su hijo Ahmad (fallecido en 1245 H) tradujo al persa bajo el título 'Mi'raj al-Sa'dah'; y 'Abstracción', impreso, sobre teoría jurídica {cite:alam-zirikli-dar-al-ilm-2002 vol. 7 p. 311}.

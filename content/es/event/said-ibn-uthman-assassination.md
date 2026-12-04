@@ -2,8 +2,8 @@
 id: event/said-ibn-uthman-assassination
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/said-ibn-uthman-assassination.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/said-ibn-uthman-assassination.md}
 ---
 ## Visión general
 Al-Baladhuri informa que [[person/said-ibn-uthman|Sa'id ibn Uthman]] llevó a Medina a los rehenes que había capturado entre los sogdianos. Repartió sus ropas y cinturones a sus clientes, los vestió con túnicas de lana y les ordenó que se encargaran del agua y trabajaran. {cite:futuh-buldan-maarif-1407}

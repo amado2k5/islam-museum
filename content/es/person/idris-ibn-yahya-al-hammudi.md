@@ -2,14 +2,17 @@
 id: person/idris-ibn-yahya-al-hammudi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/person/idris-ibn-yahya-al-hammudi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/idris-ibn-yahya-al-hammudi.md}
 ---
+## Resumen
+Idris ibn Yahya ibn Ali ibn Hamoud al-Hasani, Abu al-Alaa, fue uno de los reyes de la dinastía hamúdí en al-Ándalus en sus últimos días en Málaga. {cite:al-aalam vol. 1 p. 281} Murió en 447 H (1055 d.C.) tras debilitarse su influencia. {cite:al-aalam vol. 1 p. 281}
 
-## Visión general
-Idris ibn Yahya al-Hammudi, califa hamúda en Málaga, de la línea de Idris al-Alawi. Al-Maqqari lo menciona en *Nafh al-Tib* en un relato que involucra al poeta Ibn Muqana al-Ishbuni. {cite:nafh-tib-maqqari p.250}
+## Su primer califato
+Él estaba en [[place/malaga|Málaga]] Durante el gobierno de su hermano al-Hasan ibn Ali, cuando al-Hasan murió en 434 H, Idris fue arrestado por orden de un conquistador llamado Naja al-Saqlabi. Naja llegó a Málaga y endureció su detención. Naja fue asesinado ese mismo año, así que Idris partió y fue jurado lealtad al califato, llamándose a sí mismo 'el Altísimo de Dios'. Se le juró lealtad [[place/granada|Granada]] y Qarmuna y las tierras entre ellas. Al-Zarkali lo describe como justo y bueno. {cite:al-aalam vol. 1 p. 281}
 
-## El poema
-Ibn Muqana se presentó ante su chambelán y le recitó su conocida oda *nuniyya*. Cuando llegó a la descripción de su rostro, el califa levantó él mismo el telón y dijo: «Mira como quieras.» Se relajó con el poeta y lo trató bien. {cite:nafh-tib-maqqari p.250}
+## Abandono del Califato y su traslado
+Un primo llamado Muhammad ibn Idris se rebeló contra él, así que Al-Aali descendió del califato en 438 H, fue arrestado por un breve tiempo y luego liberado. Se dirigió a la fortaleza de Bashtar, seguido por sus sirvientes y algunos de sus soldados, y luego se estableció con el propietario [[place/ronda|Randa]] durante meses, y se mudó a [[place/ceuta|Ceuta]] Su gobernante fue uno de sus seguidores y continuó predicando el califato por él, luego se dirigió a Banu Yafrak en Takarna. Cuando se enteró de la muerte de su primo Muhammad ibn Idris en 444 H, regresó a Málaga y la tomó, pero su influencia se debilitó y murió allí. {cite:al-aalam vol. 1 p. 281}
 
-Los datos no registran la duración de su mandato. Necesita una fuente adicional.
+## Un poeta delante de su ceja
+Al-Maqri narra en 'Nafh al-Tib' que el poeta [[person/ibn-muqana-al-ishbuni|Ibn Maqana al-Ashboni]] Recitó su famoso poema Nuniyya ante la ceja de Idris, hasta alcanzar el nivel de expresión facial. Idris levantó el velo él mismo y dijo: "Mira como quieras, sé amable con el poeta y sé amable con él." {cite:nafh-tib-maqqari p.250}

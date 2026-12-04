@@ -2,8 +2,8 @@
 id: person/fazle-hasan-abed
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/fazle-hasan-abed.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/fazle-hasan-abed.md}
 ---
 ## Resumen
 Fazle Hasan Abed (27 de abril de 1936 – 20 de diciembre de 2019) fue el fundador de BRAC, una de las mayores organizaciones no gubernamentales del mundo. Nacido en Baniachong en una familia zamindar musulmana bengalí, estudió arquitectura naval en la Universidad de Glasgow y luego contabilidad de gestión en Londres, y trabajó como ejecutivo financiero en Shell Oil en Pakistán Oriental. Tras el ciclón de 1970 y la Guerra de Liberación de 1971 vendió su piso en Londres, regresó al recién independizado Bangladés y fundó BRAC en 1972, convirtiéndolo en las décadas siguientes en una organización dedicada a la educación, la salud, las microfinanzas y los derechos humanos en los 64 distritos bangladesíes y luego en diez países de Asia y África. Fue nombrado caballero en 2010, y sus premios incluyen el Premio Ramon Magsaysay (1980), el Premio Mundial de la Alimentación (2015) y el Premio Yidan (2019). {cite:wikipedia-fazle-hasan-abed-en} {cite:wikidata-fazle-hasan-abed}

@@ -2,8 +2,8 @@
 id: person/al-rushati
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/al-rushati.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-rushati.md}
 ---
 ## Visión general
 Abu Muhammad Abd Allah ibn Ali al-Rushati al-Mari, un erudito de al-Ándalus. Se ocupó del hadic, los transmisores, narradores e historias, y escribió "Iqtibas al-Anwar" sobre las genealogías de los Compañeros y los transmisores de informes, al estilo del "Ansab" de al-Samani. {cite:nafh-tib-maqqari p.466}

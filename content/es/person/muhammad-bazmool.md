@@ -2,8 +2,8 @@
 id: person/muhammad-bazmool
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muhammad-bazmool.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-bazmool.md}
 ---
 ## Resumen
 Muhammad ibn Umar ibn Salim Bazmool es un erudito saudí nacido en La Meca. Es profesor en el Departamento de Libro y Sunna en el Colegio de Da'wa y Usul al-Din, Universidad Um al-Qura, y su especialización son las ciencias del Corán y del Hadic. {cite:shamela-muhammad-bazmool} {cite:almrj3-muhammad-bazmool}
@@ -27,8 +27,8 @@ Sus lecciones y conferencias circulan en audio y vídeo en canales y plataformas
 ## Posiciones y críticas
 Esta sección expone lo que informan las fuentes; no es un veredicto del museo.
 
-Las fuentes árabes lo presentan como un erudito del Corán y las ciencias del Hadiz ocupado con la enseñanza universitaria, ifta y dawah, y sus libros y artículos se centran en la Sunna y sus sentencias, teoría jurídica y ética profesional. {cite:aldaleelonline-muhammad-bazmool} {cite:almrj3-muhammad-bazmool} No se encontró ninguna cobertura crítica independiente sobre él en las fuentes consultadas, y el museo registra únicamente lo que las fuentes registradas establecen. {cite:almrj3-muhammad-bazmool}
+Las fuentes árabes lo presentan como un erudito de las ciencias del Corán y del Hadiz dedicado a la enseñanza universitaria, ifta y dawah, y sus libros y artículos giran en torno a la Sunna y sus sentencias, teoría jurídica y ética profesional. {cite:aldaleelonline-muhammad-bazmool} {cite:almrj3-muhammad-bazmool} No se encontró ninguna cobertura crítica independiente sobre él en las fuentes consultadas, y el museo registra únicamente lo que las fuentes registradas establecen. {cite:almrj3-muhammad-bazmool}
 
 ## Referencias
 - Su CV en su página de autor en Al-Maktaba al-Shamela; su biografía en Al-Mrj3 (enero de 2025); su página de autor en Al-Daleel Online; y el reportaje de Saudi News sobre las comisiones de ifta del Hajj 1443 H (30 de junio de 2022); todos verificados el 25 de octubre de 2026.
-- Las fuentes están definidas en `data/source/`.
+- Las fuentes se definen en `data/source/`.

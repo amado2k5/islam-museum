@@ -2,8 +2,8 @@
 id: person/muhammad-ibn-ismail-al-sanani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/muhammad-ibn-ismail-al-sanani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/muhammad-ibn-ismail-al-sanani.md}
 ---
 ## Visión general
 Muhammad ibn Ismail ibn Salah al-Kahlani, luego al-San'ani, Abu Ibrahim, conocido como al-Amir, un mujtahid titulado al-Mu'ayyad billah. Estudió con Zayd ibn Muhammad ibn al-Hasan, Salah ibn al-Husayn al-Akhfash, Abd Allah ibn Ali al-Wazir y otros, y escribió Subul al-Salam, un comentario sobre Bulugh al-Maram. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3134}
@@ -14,7 +14,7 @@ El encabezado de entrada indica 1182 H como año de fallecimiento y 1099 H como 
 ## De la biografía del editor de Subul al-Salam
 Muhammad Subhi Hallaq ofrece una vida de al-San'ani en su introducción a [[work/subul-al-salam|Subul al-Salam]]: {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 21}
 - **Linaje y nacimiento:** rastrea su descendencia hasta al-Hasan b. 'Ali b. Abi Talib y dice que la familia es conocida como la familia Amir. Nació en Kahlan — de ahí "al-Kahlani" — en vísperas del viernes a mediados de Jumada al-Akhira 1099 H. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 21-22}
-- **Crianza:** cita a al-Shawkani que dijo que su padre trasladó a la familia a [[place/sanaa|San'a]] en 1107 H, cuando tenía ocho años, y que creció allí. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 22}
+- **Crianza:** cita a al-Shawkani a quien su padre trasladó a la familia [[place/sanaa|San'a]] en 1107 H, cuando tenía ocho años, y creció allí. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 22}
 - **Profesores:** al-Shawkani nombra a cuatro en San'a — Zayd b. Muhammad b. al-Hasan, Salah b. al-Husayn al-Akhfash, 'Abd Allah b. 'Ali al-Wazir y el juez 'Ali b. Muhammad al-'Ansi; otros añaden a Hashim b. Yahya al-Shami y 'Abd al-Khaliq b. al-Zayn al-Zajaji, el hanafi de Zabid; viajó a La Meca y Medina y conoció a 'Abd al-Rahman b. Abi al-Ghayth, predicador de la Mezquita del Profeta, Tahir b. Ibrahim al-Kurdi y Muhammad b. 'Abd al-Hadi al-Sindi, y entre sus maestros en los dos santuarios estaba Salim b. 'Abd Allah al-Basri. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 22-23}
 - **Estudiantes:** entre ellos 'Abd al-Qadir b. Ahmad, el juez Ahmad b. Muhammad Qatin, Ahmad b. Salih b. Abi al-Rijal, y sus hijos Ibrahim, 'Abd Allah y al-Qasim. {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 23-25}
 - **Elogio de Al-Shawkani:** "el gran imán, el absoluto mujtahid, autor de las obras"; sobresalió en todas las ciencias, ejerció el liderazgo exclusivo en el aprendizaje en San'a, practicó abiertamente el ijtihad, actuó en función de las pruebas y apartó a la gente de Taqlid — "uno de los imanes que renovaron los hitos de la religión". {cite:subul-salam-hallaq-ibn-al-jawzi-v1 p. 25-26}

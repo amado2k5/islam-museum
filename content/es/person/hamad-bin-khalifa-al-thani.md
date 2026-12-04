@@ -2,13 +2,13 @@
 id: person/hamad-bin-khalifa-al-thani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hamad-bin-khalifa-al-thani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hamad-bin-khalifa-al-thani.md}
 ---
 ## Resumen
 Hamad bin Khalifa Al Thani (1 de enero de 1952 – 12 de julio de 2026) fue emir de Qatar desde 1995 hasta su abdicación en 2013, tras lo cual fue nombrado Padre Emir. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
-Durante sus dieciocho años de gobierno desarrolló el gas natural de Qatar, en particular el gas natural licuado, que alcanzó una producción anual de 77 millones de toneladas y convirtió a Qatar en el país más rico del mundo per cápita. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} Fundó la Fundación de Qatar, Al Jazeera y la Autoridad de Museos de Qatar, y Qatar obtuvo el derecho a acoger la Copa Mundial de la FIFA 2022 durante su mandato. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} A menudo se le llama el padre fundador del Qatar moderno. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
+Durante sus dieciocho años de gobierno desarrolló el gas natural de Qatar, en particular el gas natural licuado, que alcanzó una producción anual de 77 millones de toneladas y convirtió a Qatar en el país más rico del mundo per cápita. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} Fundó la Fundación Qatar, Al Jazeera y la Autoridad de Museos de Qatar, y Qatar obtuvo el derecho a organizar la Copa Mundial de la FIFA 2022 durante su mandato. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} A menudo se le llama el padre fundador del Qatar moderno. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
 ## Infancia, educación y carrera
 Hamad nació en Doha, Catar, el 1 de enero de 1952. Su madre murió poco después de su nacimiento y fue criado por su tío. Recibió su educación inicial en Catar. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} {cite:wikipedia-hamad-bin-khalifa-al-thani-ar}
@@ -39,7 +39,7 @@ Desempeñó un papel activo en la promoción del deporte en Qatar. El logro depo
 También destacó por fundar Al Jazeera, el canal de noticias por satélite con sede en Doha. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 
 ## Abdicación
-El 25 de junio de 2013, Hamad entregó el poder a su hijo Tamim bin Hamad Al Thani en un discurso televisado, diciendo que había llegado el momento de abrir una nueva página en el viaje del país. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} {cite:wikipedia-hamad-bin-khalifa-al-thani-ar} La entrega voluntaria al hijo, en lugar de un golpe de Estado, no fue precedente entre los gobernantes del Golfo de su generación. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
+El 25 de junio de 2013, Hamad entregó el poder a su hijo Tamim bin Hamad Al Thani en un discurso televisado, diciendo que había llegado el momento de abrir una nueva página en el viaje del país. {cite:wikipedia-hamad-bin-khalifa-al-thani-en} {cite:wikipedia-hamad-bin-khalifa-al-thani-ar} La entrega voluntaria a un hijo, en lugar de un golpe de Estado, no tuvo precedentes entre los gobernantes del Golfo de su generación. {cite:wikipedia-tamim-bin-hamad-al-thani-en}
 
 Tras su abdicación pasó a ser conocido como el Padre Emir. {cite:wikipedia-hamad-bin-khalifa-al-thani-en}
 

@@ -2,8 +2,8 @@
 id: job/mutawalli
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/job/mutawalli.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/job/mutawalli.md}
 ---
 ## Resumen
 El mutawalli era la persona designada para gestionar un waqf, una dotación benéfica, según la escritura del fundador, la ley y las regulaciones. El nombramiento se realiza por voluntad del fundador; cuando el fundador no nombra a nadie, el juez lo nombra. El fiduciario mantiene en estado de conservación los bienes y edificios de la dotación, los alquila al valor de mercado, paga al personal y lleva las cuentas. Recibe un salario fijo y puede ser destituido por malversación o negligencia. {cite:tdv-mutevelli p.217-220}

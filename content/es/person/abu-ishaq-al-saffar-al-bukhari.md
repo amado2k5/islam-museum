@@ -2,14 +2,14 @@
 id: person/abu-ishaq-al-saffar-al-bukhari
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/abu-ishaq-al-saffar-al-bukhari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-ishaq-al-saffar-al-bukhari.md}
 ---
 ## Visión general
-Ibrahim ibn Ismail ibn Ahmad, Abu Ishaq, Rukn al-Islam al-Bukhari al-Saffar, fue un jurista y asceta hanafí llamado al-Zahid al-Saffar. Al-Zirikli sitúa su muerte en el año 534 de la Hégira (1139 d. C.) y deja el año de su nacimiento como cero {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}.
+Ibrahim ibn Ismail ibn Ahmad, Abu Ishaq, pilar del Islam al-Bukhari al-Saffar, un jurista hanafí y asceta llamado 'al-Zahid'. Al-Zarkali menciona su muerte en el año 534 H, correspondiente al 1139 d.C., pero no menciona su año de nacimiento. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}
 
-## Carrera
-Era de Bujará y murió allí; era severo al reprimir a los sultanes, y el sultán Sanjar lo desterró a Marw {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}.
+## Su biografía
+Era de Bujará y murió allí. Fue severo en la represión de los sultanes, y el sultán Sanjar lo exilió a Marw. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}
 
-## Obras
-Entre sus escritos se incluyen Kitab al-Sunna wa-l-jama'a y Talkhis al-adilla li-qawa'id al-tawhid, este último en manuscrito en la colección Awqaf de Bagdad, número 5233, y en al-Azhar, número 3316 {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}.
+## Sus obras
+Entre sus obras se encuentran 'Kitab al-Sunnah wa al-Jama'ah' y 'Talkhis al-Adilah lil-Qawa'id al-Tawhid', el segundo manuscrito en la Awqaf de Bagdad bajo el número 5233 y en Al-Azhar número 3316. {cite:alam-zirikli-dar-al-ilm-2002 vol. 1 pp. 32–33}

@@ -2,8 +2,8 @@
 id: person/hala-samir
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/hala-samir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/hala-samir.md}
 ---
 ## Visión general
 Hala Samir es una presentadora y predicadora de medios musulmanes egipcias, orientadora familiar y educativa y formadora en desarrollo humano, conocida por el público árabe por programas de televisión en varios canales satelitales y por su fuerte presencia en plataformas de vídeo. En sus conferencias y episodios aborda cuestiones de mujeres, familia y sociales desde una perspectiva educativa y religiosa. {cite:aelmalnjah-hala-samir-bio} {cite:youtube-hala-samir}

@@ -2,12 +2,12 @@
 id: person/said-ibn-al-abbas-al-razi
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/said-ibn-al-abbas-al-razi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/said-ibn-al-abbas-al-razi.md}
 ---
 ## Resumen
-Abu Uthman Sa'id ibn al-Abbas al-Razi. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da la nota 464 en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], justo después de Yahya ibn Mu'adh, describiéndolo como alguien firmemente seguro de su llegada, elocuente en sus principios y reacio a asuntos inútiles, con suficiente elocuencia. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/70}
+Abu Uthman Sa'id ibn al-Abbas al-Razi. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] le da el aviso 464 en el décimo volumen de [[work/hilyat-al-awliya|Hilyat al-Awliya]], justo después de Yahya ibn Mu'adh, describiéndolo como alguien firmemente seguro de su llegada, elocuente en principios y averso a asuntos ociosos, con una elocuencia suficiente. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/70}
 
 ## Su advertencia
 Le dice a su hermano que le advierte contra los demonios de la humanidad y contra los genios, como advirtió el Profeta a Abu Dharr; su líder es Iblis; una persona debe saber en su corazón quién le llama a la ruina y quién le llama a la salvación, y buscar ayuda en Dios. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/70}

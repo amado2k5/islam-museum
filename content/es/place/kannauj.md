@@ -2,8 +2,21 @@
 id: place/kannauj
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 9)", model: "claude-sonnet-5-5", run: "spanish-w9-2026-11-18", source: "content/en/place/kannauj.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/kannauj.md}
 ---
-## En el Mu'jam al-Buldan de Yaqut
-Yaqut da Qannuj, con una fatha en la primera letra, la segunda letra duplicada y una jim final, y dice, a partir de al-Azhari, que es un lugar en la tierra de la India; algunos dijeron que es un matorral. No dice más. {cite:mujam-al-buldan-sader-1995 4 p.409}
+
+## Resumen
+Kannauj es una gran y elegante ciudad de muchos oficios en las tierras de la India, a unas siete etapas del centro de Qashmir, situada sobre un gran río que alimenta el río Mulla en Hind; su rey es llamado «el rey llamado al-Qanawj».
+
+## Ubicación y contexto
+Kannauj aparece en Nuzhat al-Mushtaq en la ruta a través de las tierras de la India después de Asmir; fue una de las grandes ciudades conocidas de la antigua India, junto a un río que alimenta el río Mulla.
+
+## En los textos
+Al-Idrisi escribe: "Desde el centro de Qashmir hasta Kannauj hay unas siete etapas, y es una ciudad grande y elegante de muchos oficios; por ello el rey es llamado el rey llamado al-Qanawj" {cite:nuzhat-al-mushtaq-2002 p. 193}; se encuentra sobre un gran río que alimenta al río Mulla en la tierra de Hind.
+
+## Notas curatoriales
+- Fuente: Nuzhat al-Mushtaq, Cairo edición 2002, texto OCR escaneado; los números de página son índices de escaneo.
+- El registro también menciona a Mu'jam al-Buldan como fuente, pero este borrador no contiene una cita directa de ella; debe verificarse en el momento del desembarco.
+- "Qashmir al-Dakhila" es la expresión de al-Idrisi para el centro de Qashmir; las siete etapas son aproximadas.

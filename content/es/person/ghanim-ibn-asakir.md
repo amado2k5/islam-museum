@@ -2,11 +2,11 @@
 id: person/ghanim-ibn-asakir
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/ghanim-ibn-asakir.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/ghanim-ibn-asakir.md}
 ---
 ## Resumen
-Ghanim b. 'Asakir el asceta, uno de los siervos ocultos y temerosos de Dios; nacido en Burin, cerca de Nablus, se estableció en Jerusalén el año en que el sultán Saladino la liberó de los francos en 583, recorrió Siria, conoció a los justos y prefirió la oscuridad: un hombre de estados espirituales. {cite:shadharat-dhahab p. 155}
+Ghanem ibn Asakir el asceta, uno de los siervos religiosos ocultos de Dios; nació en Burin, cerca de Nablus, y se estableció en Jerusalén el año en que el sultán Salah al-Din el Santo fue entregado de los francos en 583. Viajó por Siria, vio a los justos y prefirió el misterio — un hombre de estado espiritual. {cite:shadharat-dhahab p. 155}
 
 ## Aislamiento y muerte
-Su hijo 'Abdallah dijo: se recluyó bajo la Roca en las bóvedas de Salomón durante siete años, luego permaneció junto al jeque 'Abdallah al-Irmawi el resto de su vida; vivieron juntos. Murió el primero de Sha'ban y fue enterrado al pie de Qasyun. {cite:shadharat-dhahab p. 155}
+Su hijo Abdullah dijo: Se aisló bajo la roca en las tribus de Salomón durante siete años, luego pasó el resto de su vida con el jeque Abdullah Al-Irmawi—vivieron juntos; murió el primero de Sha'ban y fue enterrado al pie del Qasisyoun. {cite:shadharat-dhahab p. 155}

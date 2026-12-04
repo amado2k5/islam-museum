@@ -2,8 +2,8 @@
 id: concept/qarunism
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/qarunism.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/qarunism.md}
 ---
 ## Resumen
 El jeque Omar Abdelkafy sostiene que el qarunismo es una doctrina de vida: el hombre rico que acapara su riqueza, a quien sus riquezas mantienen del Donador, de modo que olvida a su Señor y no ve el derecho de los pobres en su dinero. Sostiene que este caso se repite a lo largo de la historia. {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:08:00} {cite:assabile-omar-abdelkafy al-dinu-al-qayem/ep06 00:15:00}

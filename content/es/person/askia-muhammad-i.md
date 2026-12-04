@@ -2,8 +2,8 @@
 id: person/askia-muhammad-i
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/askia-muhammad-i.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/askia-muhammad-i.md}
 ---
 ## Resumen
 Askia Muhammad I (c. 1443 - 1538), nacido Muhammad ibn Abi Bakr al-Turi y también conocido como Askia el Grande, fue el primer gobernante de la dinastía Askia del Imperio Songhai, reinando desde 1493 hasta 1528. General bajo el mando suní de Ali, derrocó al hijo de Ali, Sunni Baru, y construyó el mayor imperio de la historia de África Occidental, haciendo del islam una parte integral del estado. {cite:wikipedia-askia-muhammad-i-en} {cite:britannica-muhammad-i-askia}

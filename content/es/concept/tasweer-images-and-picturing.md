@@ -2,8 +2,8 @@
 id: concept/tasweer-images-and-picturing
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/tasweer-images-and-picturing.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/tasweer-images-and-picturing.md}
 ---
 ## Visión general
 Tasweer es crear una imagen, y una semejanza es lo que coincide con algo y reproduce su forma, ya sea tridimensional o plana, y puede ser fugaz, como un reflejo o una sombra. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5257}
@@ -21,13 +21,13 @@ La entrada trata la imagen humana, la creación de imágenes, su conservación y
 Es bueno embellecer la forma exterior e interior, y no es lícito mutilar el cuerpo ni alterar su forma creada; el Profeta prohibía el saqueo y la mutilación. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5259} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5260}
 
 ## Objetos manufacturados, naturaleza inanimada y plantas
-Representar cosas creadas por el hombre, como una casa, un coche o un barco, es lícito por acuerdo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5261} Representar cosas inanimadas creadas, como montañas, el sol y la luna, es lícito sin disputa salvo desde una perspectiva marginal, pero hacer una para alguien que la adora, como los adoradores del sol, no es lícito. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5261} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5262} Representar plantas y árboles es lícito para la mayoría; la opinión atribuida a Muyahid contra los árboles frutales fue adoptada por ninguno, y la escuela de Ahmad se centra en la legalidad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5262} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5263}
+Representar objetos hechos por el hombre, como una casa, un coche o un barco, es legal por acuerdo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5261} Representar cosas inanimadas creadas, como montañas, el sol y la luna, es lícito sin disputa salvo desde una perspectiva marginal, pero hacer una para alguien que la adora, como los adoradores del sol, no es lícito. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5261} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5262} Representar plantas y árboles es lícito para la mayoría; la opinión atribuida a Muyahid contra los árboles fructales fue adoptada por ninguno, y la escuela de Ahmad se centra en la legalidad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5262} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5263}
 
 ## Imágenes de humanos y animales
 Este es el tipo al que se refiere la prohibición general. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5263} Se cita el hadiz de la iglesia en Abisinia, en el que el Profeta culpaba a quienes construyeron lugares de culto en tumbas y hicieron imágenes en ellas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5263} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5264}
 
 ## Tres puntos de vista
-Los juristas difieren sobre las imágenes de los seres vivos en tres puntos de vista. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5264} La primera sostiene que no está prohibido a menos que se haga adorar un ídolo junto a Dios, citando el versículo sobre la talla y el hadiz sobre la venta de ídolos, las palabras «que compiten con la creación de Dios», y la interpretación de que el hadiz de los creadores más severamente castigados se refiere a quienes crean imágenes para ser adoradas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5264} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5265} La segunda, la de los Malikis, algunos primeros eruditos e Ibn Hamdan, prohíbe únicamente imágenes que tengan una sombra, que sea tridimensional y que sean completas en sus extremidades; una imagen plana es desagradable, no prohibida, y una figura sin una extremidad cuya pérdida mataría al animal no está prohibida. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5265} Ibn al-Arabi informó de consenso en que una imagen tridimensional está prohibida. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5265}
+Los juristas difieren en las imágenes de los seres vivos en tres puntos de vista. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5264} La primera sostiene que no está prohibido a menos que se haga un ídolo adorado junto a Dios, citando el versículo sobre la talla y el hadiz sobre la venta de ídolos, las palabras «quienes compiten con la creación de Dios» y la interpretación de que el hadiz de los creadores más severamente castigados se refiere a quienes hacen imágenes para ser adoradas. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5264} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5265} La segunda, la de los Malikis, algunos primeros estudiosos e Ibn Hamdan, prohíbe únicamente imágenes que tengan una sombra, que sea tridimensional y estén completas en sus extremidades; una imagen plana es desagradable, no prohibida, y no está prohibida una figura que careza de una extremidad cuya pérdida mataría al animal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5265} Ibn al-Arabi informó de un consenso en que una imagen tridimensional está prohibida. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5265}
 
 ## Motivos de la prohibición
 Quienes prohíben las imágenes en general citan los hadices de Aisha sobre la cortina y el cojín, el telón que el Profeta derribou, el hadiz de Gabriel que dice que los ángeles no entran en una casa con un perro o una imagen, el hadiz de Abu Hurayra sobre quien crea como Dios crea, el hadiz de Ibn Abbas de que todo creador de imágenes está en el Fuego, y la orden de Alí de borrar las imágenes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5266} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5267} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5268} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.5269}
@@ -134,7 +134,7 @@ El jeque informa que algunos muftis dicen que la imagen televisiva es imaginaci�
 
 :::perspectives
 - **Opinión suní: aún no referenciada**: aún no fuente.
-- **opinión del orador (Omar Abdelkafy)**: Informa que algunos muftis dicen que la imagen de la televisión es mera imaginación; su propia opinión no es clara en la grabación (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:15:30}
+- **opinión del orador (Omar Abdelkafy)**: Informa que algunos muftis dicen que la imagen televisiva es mera imaginación; su propia opinión no es clara en la grabación (needs_source). {cite:assabile-omar-abdelkafy tafsir-al-quran-al-qareem/ep02 00:15:30}
 - **Opinión académica: Aún no referenciada**: Aún no fuente.
 - **Otra opinión: Aún no referenciada**: Aún no fuente.
 :::

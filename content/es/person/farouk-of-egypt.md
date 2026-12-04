@@ -2,8 +2,8 @@
 id: person/farouk-of-egypt
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/farouk-of-egypt.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/farouk-of-egypt.md}
 ---
 ## Visión general
 Farouk I (11 de febrero de 1920 – 18 de marzo de 1965) fue el décimo gobernante de Egipto de la dinastía Muhammad Ali y rey de Egipto y Sudán desde 1936 hasta su derrocamiento en un golpe militar en 1952. Entró en los hogares de los egipcios por voz e imagen: fue el primer soberano egipcio en dirigirse a la nación por radio, y las noticias de sus palacios, fiestas y viajes llenaron la prensa y las ondas hasta que su nombre quedó fijado en la memoria pública tanto con el esplendor como la corrupción de la monarquía. {cite:wikipedia-farouk-of-egypt-en} {cite:wikipedia-farouk-of-egypt-ar}

@@ -2,8 +2,8 @@
 id: group/sanhaja
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-02, source: content/en/group/sanhaja.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/group/sanhaja.md}
 ---
 ## Visión general
 Sanhaja es, según Ibn Khaldun, uno de los tres mayores pueblos bereberes, junto con Lamta y Hawwara. Está entre los [[group/berbers|Berberes]]. Su tierra natal es el desierto y sus montañas. {cite:tarikh-ibn-khaldun-ibar p.1645}

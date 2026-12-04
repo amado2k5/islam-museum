@@ -2,15 +2,15 @@
 id: event/shaytan-confuses-the-prayer-count
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/shaytan-confuses-the-prayer-count.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/shaytan-confuses-the-prayer-count.md}
 ---
 
-## El relato
-Al-Muwatta relata de Abu Hurayra que el Profeta informó de que el shaytan se acerca al que reza y lo confunde hasta que no sabe cuánto ha rezado; quien se encuentre así debe postrarse dos veces estando sentado {cite:muwatta-maruf-1997} [[passage/muwatta-1-263|Muwatta 263]].
+## La historia
+Al-Muwawada narra de Abu Huraira que el Profeta dijo que Satanás se acerca al que reza y le engaña para que no sepa cuántas oraciones ha rezado; y quien encuentre esto debe postrarse dos veces mientras está sentado. {cite:muwatta-maruf-1997} [[passage/muwatta-1-263|Moata 263]].
 
-## El significado
-Este hadiz muestra que el shaytan asedia la oración con el olvido del número de rak'as, y que Dios legisló las dos postraciones del olvido para dar certeza sobre la oración; pertenece a los capítulos sobre el olvido en los Sunan y el Muwatta {cite:muwatta-maruf-1997}.
+## Significado
+Este hadiz muestra que Satanás aflige la oración con el olvido del pacto, y que Alá prescribió las dos postraciones del olvido por el bien de la certeza en la oración; pertenece a los capítulos del olvido en la Sunna y de la mutua {cite:muwatta-maruf-1997}.
 
 ## Notas
-Entre los relatos de demonios que tratan directamente con el que reza; este navegador lo muestra en la sección de los demonios {cite:muwatta-maruf-1997}.
+Entre los informes de demonios que trataban directamente con el adorador, este navegador lo muestra en la sección de demonios. {cite:muwatta-maruf-1997}.

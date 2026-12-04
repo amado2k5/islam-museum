@@ -2,10 +2,10 @@
 id: person/al-aqaybil-al-qayni
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-aqaybil-al-qayni.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-aqaybil-al-qayni.md}
 ---
-## Visión general
-Al-Aqaybil ibn Nabhan ibn Khanaf al-Qayni, de Banu al-Qayn ibn Jasr de Quda'a: poeta de la era islámica que murió alrededor del año 85 de la Hégira (704 d. C.). Se dio a conocer en tiempos de Yazid ibn Mu'awiya, y luego acompañó a al-Hajjaj ibn Yusuf cuando este marchó contra Ibn al-Zubayr. Se burló de al-Hajjaj, quien lo buscó, por lo que huyó hasta llegar a la tumba de Marwan ibn al-Hakam y se refugió allí. Abd al-Malik ibn Marwan le concedió protección, le escribió a al-Hajjaj pidiéndole que no lo tocara y lo tomó bajo su amparo. {cite:al-aalam v.2 p.5}
+## Resumen
+Al-Aqibil ibn Nabhan ibn Khanf al-Qini, de Banu al-Qayyin ibn Jisr de Quda'a: Un poeta islámico, que murió alrededor del año 85 H (704 d.C.). Se hizo famoso durante los días de Yazid ibn Muawiyah, y luego estuvo con al-Hajjaj ibn Yusuf cuando fue a Ibn al-Zubayr. Al-Hajjaj lo satirizó, lo buscó y huyó hasta llegar a la tumba de Marwan ibn al-Hakam, quien buscó refugio con él. Abd al-Malik ibn Marwan lo protegió y escribió a al-Hajjaj para que no se expusiera a él, poniéndolo bajo su responsabilidad. {cite:al-aalam v.2 p.5}
 
-Al-Amidi afirma que dejó bellas qasidas y breves piezas que se cuentan entre los poemas de Banu al-Qayn. Su camella lo tiró al suelo en uno de sus viajes y murió; era de piel oscura. {cite:al-aalam v.2 p.5}
+Al-Amidi dijo: Tiene poemas de caballos y fragmentos en la poesía de Banu al-Qayn. Su camello le golpeó durante algunos de sus viajes, murió y tenía la piel negra. {cite:al-aalam v.2 p.5}

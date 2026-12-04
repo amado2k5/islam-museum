@@ -2,17 +2,17 @@
 id: person/abu-shajara-amr-ibn-abd-al-uzza
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-shajara-amr-ibn-abd-al-uzza.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-shajara-amr-ibn-abd-al-uzza.md}
 ---
 ## Visión general
-Abu Shajara Amr ibn Abd al-Uzza al-Sulami, poeta y jinete de los Banu Sulaym, e hijo de [[person/al-khansa|al-Khansa]]. {cite:futuh-buldan-maarif-1407 p.136}
+Abu Shajara Amr ibn Abd al-Azza al-Sulami, poeta y caballero de Banu Sulaym, e hijo de [[person/al-khansa|Al-Khansa]]. {cite:futuh-buldan-maarif-1407 p.136}
 
-## En las guerras Ridda
-Al-Baladhuri dice que comandó una fuerza de los Banu Sulaym en Jaw Qaraqir, o se dice en al-Nuqra, y luchó contra [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] en el [[event/ridda-wars|Ridda]]. Un musulmán fue asesinado y luego su fuerza se dispersó. {cite:futuh-buldan-maarif-1407 p.136}
+## En las guerras del contento
+Al-Baldhuri dice que lideró una fuerza desde Banu Sulaym en Jaw Qarqar, o como se dice en Al-Naqra, y luchó [[person/khalid-ibn-al-walid|Khalid ibn al-Walid]] en [[event/ridda-wars|Reza]]. Un musulmán fue asesinado y luego sus fuerzas se dispersaron. {cite:futuh-buldan-maarif-1407 p.136}
 
 ## Tras su conversión
-Entonces abrazó el Islam y acudió a [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] mientras daba a los pobres, pidiéndole un regalo. Umar le dijo: «¿No dijiste: 'Fui golpeado por el viento de la hostia de Khalid y espero vivir después de él?'» y le golpeó con el látigo. Él respondió: "El Islam ha borrado eso, Comandante de los Fieles." {cite:futuh-buldan-maarif-1407 p.136}
+Luego se convirtió al islam y volvió a [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]] Mientras daba a los pobres, le pidió un regalo. Umar le dijo: "¿No dijiste: 'El viento del ejército de Khalid me golpeó y deseo vivir después de él'?" Le golpeó con un látigo. Él respondió: "El Islam ha borrado eso, oh líder de los creyentes." {cite:futuh-buldan-maarif-1407 p.136}
 
 ## Notas para investigadores
-- Los datos no registran su año de muerte; se necesita una segunda fuente.
+- Los datos no registran el año de su muerte; se necesita una segunda fuente.

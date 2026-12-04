@@ -2,12 +2,12 @@
 id: event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/al-hadi-releases-the-qarmatian-prisoners-at-ibn-bistams-request-294.md}
 ---
 
 ## Visión general
-Después de que al-Hadi no concediera la petición de Ibn Bistam de liberar a Ali ibn al-Rabi', Ibn Bistam pidió los prisioneros cármatas que al-Hadi había capturado. Al-Hadi los liberó y devolvió con ellos al enviado de Ibn Bistam.
+Después de que al-Hadi rechazara la petición de Ibn Bastam de liberar a Ali ibn al-Rabi', Ibn Bastam convocó a los prisioneros qarmatas que al-Hadi había capturado. al-Hadi los liberó y envió con ellos al enviado de Ibn Bastam.
 
 ## Detalle
-El libro dice que, cuando al-Hadi no concedió la petición de Ibn Bistam de liberar a Ali ibn al-Rabi', Ibn Bistam se volvió hacia los prisioneros cármatas que al-Hadi había capturado. Al-Hadi los liberó y devolvió con ellos al enviado de Ibn Bistam. El libro no indica el día de este episodio; cae en el año 294 H, antes de los sucesos de Dhu al-Hijja que siguen.
+El libro afirma que cuando al-Hadi no aceptó la petición de Ibn Bastam de liberar a Ali ibn al-Rabi', Ibn al-Bastam acudió a los prisioneros qarmatas que al-Hadi había capturado. Al-Hadi los liberó y envió con ellos al enviado de Ibn Bastam. El libro no menciona un solo día de este evento; tuvo lugar en el año 294 H, antes de los acontecimientos del siguiente Dhu al-Hijjah.

@@ -2,11 +2,11 @@
 id: event/ashraf-khalil-murder-693
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/ashraf-khalil-murder-693.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/ashraf-khalil-murder-693.md}
 ---
 ## Visión general
-Según Ibn al-Imad, en 693 H, al-Malik al-Ashraf Salah al-Din Khalil ibn al-Mansur fue asesinado por el emir Baydara. {cite:shadharat-dhahab p. 422}
+En 693 H, al-Malik al-Ashraf Salah al-Din Khalil ibn al-Mansur fue asesinado por Amir Baydara, según Ibn al-Imad. {cite:shadharat-dhahab p. 422}
 
-## El relato
-relata que al-Ashraf envió al ejército, acompañado de su visir, hacia El Cairo, y él salió a cazar con sus compañeros más cercanos. Por la tarde, el emir Bindar llegó con un grupo de emires y asesinaron al sultán, proclamando a Bindar como sultán, con el título de al-Malik al-Qahir. Posteriormente, la Khassakiyya, liderada por Katbugha, se enfrentó a ellos, y Bindar fue derrotado y muerto, tras lo cual se instaló a al-Malik al-Nasir en el trono. Al-Shujai fue confirmado como visir. Entonces, al-Shujai decidió asesinar a Katbugha, y lo sitió en la ciudadela, pero algunos de los mamelucos del sultán lo mataron, y la gente se alegró de su muerte. {cite:shadharat-dhahab p. 422}
+## La cuenta
+al-Ashraf envió el ejército con su visir a El Cairo y salió a cazar con sus cercanos compañeros. Por la tarde, Amir Bindar llegó con un grupo de emires y mataron al sultán, y nombraron a Bindar sultán, con el título de al-Malik al-Qahir. Entonces la Khassakiyya, liderada por Katbugha, se enfrentó a ellos, y Bindar fue derrotado y asesinado, y al-Malik al-Nasir fue instalado. Al-Shujai fue confirmado como visir. Entonces al-Shujai decidió matar a Katbugha, y lo sitió en la ciudadela, pero algunos mamelucos del sultán lo mataron, y la gente se alegró por su muerte. {cite:shadharat-dhahab p. 422}

@@ -2,17 +2,17 @@
 id: concept/zina
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/concept/zina.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/zina.md}
 ---
 ## Resumen
-Zina —la fornicación— es, para los juristas, la relación sexual fuera de la propiedad y de su semejanza, en la forma que acarrea el hadd una vez cumplidas sus condiciones; las escuelas difieren sobre si el término abarca lo que no acarrea el hadd o solo lo que sí lo acarrea. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222}
+Zina — fornicación — es, para los juristas, el contacto sexual fuera de la propiedad y su parecido, en la forma que incurre en el hadd una vez cumplidas sus condiciones; las escuelas difieren en si el término cubre lo que no implica el hadd o solo lo que lo hace. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222}
 
-## Definiciones según las escuelas
-La definición hanafí, más amplia: la relación de un hombre con una mujer por delante fuera de la propiedad y de su semejanza; la más restringida es solo lo que acarrea el hadd. Para los malikíes: la relación de un musulmán responsable con un órgano humano sobre el que no tiene propiedad, a sabiendas y sin semejanza. Para los shafi'íes: la introducción del glande o de su equivalente en un órgano permanentemente prohibido, naturalmente deseado, sin semejanza. Para los hanbalíes: el acto obsceno por delante o por detrás. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222}
+## Definiciones en las escuelas
+La definición más amplia de los hanafis: la relación de un hombre con una mujer en la parte frontal de la propiedad exterior y su parecido; la más estrecha es solo lo que genera el hadd. Para los Malikis: el contacto de un musulmán responsable con un órgano humano sobre el que no posee, conscientemente y sin parecido. Para los Shafi'is: inserción del glande o de su similar en un órgano permanentemente prohibida, naturalmente deseada, sin parecido. Para los Hanbalis: el acto obsceno delante o trasero. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222}
 
 ## Términos relacionados
-Wat' y jima' son más amplios: pueden constituir un matrimonio lícito. Liwat es la introducción en la parte posterior de un varón y recibe el dictamen de la zina según la mayoría. Sihaq —lo que hacen las mujeres entre sí— no implica penetración y queda por debajo de la zina. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9223}
+Wat' y jima' son más amplios: pueden constituir matrimonio legal. Liwat es inserción en el trasero de un hombre y toma la decisión de zina para la mayoría. Sihaq — lo que las mujeres hacen entre sí — no implica penetración y está por debajo de la zina. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9222} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9223}
 
-## Su dictamen y su gravedad
-La zina está prohibida y figura entre los pecados más graves, después del shirk y el homicidio: «los que no invocan a otro dios junto con Dios, ni matan al alma que Dios ha prohibido salvo con derecho, ni cometen zina», y «no os acerquéis a la zina; es una obscenidad y un mal camino». Todas las comunidades religiosas coincidieron en su prohibición —no fue lícita en ninguna— y su hadd es de los más severos, pues es un ataque al honor y al linaje, dentro de los cinco universales: la religión, la vida, la razón, el linaje y los bienes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9223} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9224}
+## Su dominio y gravedad
+La zina está prohibida y está entre los pecados más graves tras el shirk y el asesinato — «aquellos que no invocan a otro dios con Dios, ni matan el alma que Dios ha prohibido salvo por derecho, ni cometen zina», y «no se acerquen a la zina; es una obscenidad y un camino malvado». Todas las comunidades religiosas estuvieron de acuerdo en su prohibición — no fue lícita en ninguna — y su hadd es uno de los más severos, siendo un ataque al honor y linaje dentro de los cinco universales: religión, vida, razón, linaje y propiedad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9223} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.9224}

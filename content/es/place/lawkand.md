@@ -2,11 +2,11 @@
 id: place/lawkand
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/place/lawkand.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/place/lawkand.md}
 ---
 ## Resumen
-Lawkand es una ciudad de Transoxiana igual a Halaward en tamaño, mercados y comercio, una población populosa y bella. {cite:nuzhat-al-mushtaq-2002 p.488}
+Laukind es una ciudad más allá del río. Las experiencias de Halaward en grandeza, mercados y comercio son una ciudad próspera y próspera. {cite:nuzhat-al-mushtaq-2002 p.488}
 
 ## Detalles
-Al-Idrisi dice que Halaward es una bella ciudad populosa con mercados, comercio y movimiento de entrada y salida, y que Lawkand es su semejante en tamaño, mercados y comercio {cite:nuzhat-al-mushtaq-2002 p.488}. Desde la pequeña ciudad de Ma'bar Arhan hasta Halaward hay dos etapas, y hasta Halbak igualmente; Halbak es una ciudad de buen terreno y hermosa extensión con muchos jardines y paseos, construida de arcilla y yeso, con numerosos mercados y gente acomodada, donde reside el sultán {cite:nuzhat-al-mushtaq-2002 p.488}. Lawkand se halla así en la vecindad de Halaward, en el camino hacia Mink.
+Al-Idrisi afirma que Halavard es una ciudad próspera y hermosa, con mercados y comercios, tanto dentro como fuera, así como la ciudad de Laukand en su tamaño, mercados y comercios {cite:nuzhat-al-mushtaq-2002 p.488}. Desde el cruce de Arhan, que es una ciudad pequeña, hasta Halavard hay dos etapas, y desde el cruce hasta Helbek hay dos etapas. Helbek es una ciudad hermosa, una zona magnífica con muchos huertos y parques, construida con barro y yeso, muchos mercados y la gente de Mayaseer, donde reside el sultán. {cite:nuzhat-al-mushtaq-2002 p.488}. Lakand está situada en la zona de Halavard, en la carretera Mink y sus alrededores. La ciudad de Mink es un centro de la ciudad, con un muro de piedra y yeso, y cuenta con muchos edificios, mercados y mucha gente. Es más grande que Halbak, Khan y Karan, que cuentan con numerosos mercados, industrias y edificios {cite:nuzhat-al-mushtaq-2002 p.488}.

@@ -2,8 +2,8 @@
 id: person/al-hasan-al-zaydi-naqib
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/person/al-hasan-al-zaydi-naqib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/al-hasan-al-zaydi-naqib.md}
 ---
-## Visión general
-Abu Tammam al-Hasan b. 'Ali b. 'Abd al-Wahhab b. Sulayman al-Zaydi (fallecido en 384), naqib de los abasíes y sahib al-salat; el primero en combinar el oficio de salat y el niqaba en 380. Su hijo Abu'l-Hasan, apodado Nizam al-hadratayn, fue nombrado responsable del salat e investido en su nombre. {cite:muntazam-ibn-al-jawzi j.7 p.179}
+## Resumen
+Abu Tammam al-Hasan ibn Ali ibn Abd al-Wahhab ibn Sulayman al-Zaydi (fallecido alrededor del año 384 H), líder de los abasíes y maestro de la oración; fue el primero en combinar oración y sindicación en el año 380 H, y su hijo Abu al-Hasan, apodado Nizam al-Hadratain, le sucedió en la oración y retiró el puesto de jefe de oración. {cite:muntazam-ibn-al-jawzi j.7 p.179}

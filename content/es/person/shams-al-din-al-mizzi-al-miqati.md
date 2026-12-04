@@ -2,9 +2,9 @@
 id: person/shams-al-din-al-mizzi-al-miqati
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
 status: {review: published}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/shams-al-din-al-mizzi-al-miqati.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/shams-al-din-al-mizzi-al-miqati.md}
 ---
 ## Resumen
 Shams al-Din Abu Abd Allah Muhammad ibn Ahmad ibn Abd al-Rahim al-Mizzi, el cronómetro (690–750/1291–1349), estudió lecturas del Corán y árabe, y luego destacó en astronomía y matemáticas; fue famoso por sus tipos inusuales de astrolabio, y se dice que sus astrolabios se vendieron en su época por diez dinares o más y sus cuadrantes por dos. {cite:bibalex-azhar-astronomy-manuscripts-2006 p. 20}

@@ -2,8 +2,8 @@
 id: person/salih-ibn-kaysan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/salih-ibn-kaysan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/salih-ibn-kaysan.md}
 ---
 ## Visión general
 Salih ibn Kaysan, el imán y hafiz de confianza Abu Muhammad — también llamado Abu al-Harith — el tutor de Medina; tutor de los hijos de Umar ibn Abd al-Aziz. Se dice que fue cliente de Banu Ghifar, y también se dice que fue de Banu Amir. Vio a Abd Allah ibn al-Zubayr y a Abd Allah ibn Umar, y Yahya ibn Ma'in sostuvo que había tenido noticias de ellos. Murió después del año 140 H. {cite:siyar-alam-nubala-ideas-house p.2016}

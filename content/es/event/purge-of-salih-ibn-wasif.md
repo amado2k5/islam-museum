@@ -2,13 +2,13 @@
 id: event/purge-of-salih-ibn-wasif
 lang: es
 source_lang: en
-translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally on the founder''s Mac), draft translation']
-provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-es-2026-11-18, source: content/en/event/purge-of-salih-ibn-wasif.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/purge-of-salih-ibn-wasif.md}
 ---
 ## Resumen
-En 256 H, la gente se despertó y descubrió que Salih ibn Wasif se había escondido. al-Tabari menciona a los altos mandos y secretarios que se buscaban en ese momento de conflicto, e informa que al-Hasan ibn Makhlad fue liberado de la prisión en la casa de Salih. {cite:tabari-tarikh-abu-al-fadl j.9 p.440}
+En el año 256 H, la gente despertó y descubrió que Salih ibn Wasif se había escondido. al-Tabari menciona a los comandantes y secretarios superiores que fueron buscados en ese conflicto, y informa que al-Hasan ibn Makhlad fue liberado de la prisión de la casa de Salih. {cite:tabari-tarikh-abu-al-fadl j.9 p.440}
 
-## El final de Salih según al-Mas'udi
-al-Mas'udi informa que Musa ibn Bugha temía que Salih, estando escondido, tramara algo contra ellos, por lo que envió espías a buscarlo hasta que lo encontraron. Salih luchó y se resistió, y luego fue asesinado y le cortaron la cabeza. Según otro relato, se le preparó un baño caliente y allí murió. {cite:muruj-al-dhahab p. 559}
+## El final de Salih en al-Mas'udi
+al-Mas'udi relata que Musa ibn Bugha temía que Salih conspirara contra ellos mientras estaba escondido, por lo que envió espías en su búsqueda hasta que lo encontraron. Salih luchó y resistió, y luego fue asesinado y le cortaron la cabeza. En otro informe, se calentó un baño para él y murió en él. {cite:muruj-al-dhahab p. 559}
 
-Los dos relatos provienen de fuentes diferentes, y la autoridad citada aquí no los combina en un único relato. Se necesita una fuente adicional para establecer el orden cronológico.
+Los dos informes proceden de fuentes diferentes, y la autoridad citada aquí no los combina en un solo relato. El orden cronológico necesita una fuente adicional.

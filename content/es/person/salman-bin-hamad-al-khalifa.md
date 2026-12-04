@@ -2,8 +2,8 @@
 id: person/salman-bin-hamad-al-khalifa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/salman-bin-hamad-al-khalifa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/salman-bin-hamad-al-khalifa.md}
 ---
 ## Resumen
 Salman bin Hamad Al Khalifa (1894–1961) fue Hakim (gobernante) de Bahréin desde la muerte de su padre, Hamad bin Isa, el 20 de febrero de 1942 hasta su propia muerte el 2 de noviembre de 1961. Criado como heredero bajo su padre, dedicó sus dos décadas de gobierno a la salud y la educación — clínicas ocupacionales para buceadores de perlas, hospitales ampliados y atención sanitaria gratuita para ciudadanos y visitantes en su último año — mientras auditaba personalmente los presupuestos del Estado y los ingresos petroleros. No es el actual príncipe heredero del mismo nombre (nacido en 1969). {cite:wikipedia-salman-bin-hamad-al-khalifa-en} {cite:wikidata-salman-bin-hamad-al-khalifa}

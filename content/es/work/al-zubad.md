@@ -2,12 +2,12 @@
 id: work/al-zubad
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/work/al-zubad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/work/al-zubad.md}
 ---
 
 ## Resumen
-Al-Zubad de Ibn Ruslan en fiqh shafi'i por Ahmad ibn Ruslan al-Ja'di (m. 844 H) — un poema didáctico de aproximadamente ciento cuarenta versos rajaz que resumen los capítulos de fiqh de la escuela; un matn de verso shafi'i en las lecciones {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
+Al-Zubad de Ibn Ruslan en fiqh Shafi'i de Ahmad ibn Ruslan al-Ja'di (f. 844 H) — un poema didáctico de unas ciento cuarenta líneas rajaz que ejemplifica los capítulos de fiqh de la escuela; un poema en versos shafi'i en las lecciones {cite:al-mutun-al-ilmiyya-azhar} {cite:al-aalam}.
 
 ## El autor
 المؤلف: ابن رسلان الجعدي شافعي من أهل الشام.
@@ -15,6 +15,6 @@ Al-Zubad de Ibn Ruslan en fiqh shafi'i por Ahmad ibn Ruslan al-Ja'di (m. 844 H) 
 ## Comentarios y enseñanza
 عليها شرح الشوبري «توفيق الرحمن» وشرح الشقيري وشرح ابن عوض {cite:al-mutun-al-ilmiyya-azhar}.
 
-## Para los visitantes más jóvenes
-Al-Zubad es el poema breve que mejor representa la jurisprudencia shafi'í.
+## Para visitantes más jóvenes
+Al-Zubad es el poema corto que epitomiza el fiqh Shafi'i.
 

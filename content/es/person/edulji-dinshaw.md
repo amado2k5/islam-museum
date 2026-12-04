@@ -2,8 +2,8 @@
 id: person/edulji-dinshaw
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/edulji-dinshaw.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/edulji-dinshaw.md}
 ---
 ## Visión general
 Seth Edulji Dinshaw (18 de mayo de 1842 – 8 de mayo de 1914) fue un filántropo parsi afincado en Karachi de la época colonial británica. Ascendió de la pobreza a convertirse en el mayor terrateniente de la ciudad, y sus donaciones —a hospitales, dispensarios y escuelas utilizadas por todas las comunidades de Karachi— le convirtieron en el benefactor cívico definitorio del puerto colonial. El museo lo tiene, a él, como zoroastrista, bajo su precedente para benefactores no musulmanes cuyas obras públicas moldearon una ciudad mayoritariamente musulmana. {cite:wikipedia-edulji-dinshaw-en} {cite:dawn-dinshaws-of-karachi-2015}

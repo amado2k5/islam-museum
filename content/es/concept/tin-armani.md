@@ -2,12 +2,12 @@
 id: concept/tin-armani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/tin-armani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/tin-armani.md}
 ---
 
 ## Naturaleza
-Una tierra grisácea, conocida, que los orfebres utilizan para teñir de dorado; la tierra llamada alani está cerca de ella en acción. {cite:canon-ibn-sina-print-v1 p.503}
+Una tierra rojizo-grisácea, conocida, que los orfebres utilizan para teñir de dorado; la tierra llamada alani está cerca de ella en acción. {cite:canon-ibn-sina-print-v1 p.503}
 
 ## Temperamento
 Frío en primer grado y seco en segundo. {cite:canon-ibn-sina-print-v1 p.503}

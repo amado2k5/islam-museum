@@ -2,23 +2,23 @@
 id: person/abu-nuaym-al-asbahani-ahmad
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 4)", model: "claude-sonnet-5-5", run: "spanish-w4-2026-11-18", source: "content/en/person/abu-nuaym-al-asbahani-ahmad.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-nuaym-al-asbahani-ahmad.md}
 ---
-## Visión general
-Abu Nu'aym al-Isbahani, Ahmad ibn Abd Allah ibn Ahmad ibn Ishaq ibn Musa ibn Mihran, erudito del hadiz, memorizador e historiador de Isfahán. {cite:mawsuat-a3lam-ulama-adaba}
+## Resumen
+Abu Nu'aym al-Isfahani, Ahmad ibn Abdullah ibn Ahmad ibn Ishaq ibn Musa ibn Mihran, erudito del hadiz del hadic, estudioso del hadiz e historiador de Isfahán. {cite:mawsuat-a3lam-ulama-adaba}
 
-La fuente lo describe como un gran recopilador de narraciones que alcanzó él solo una cadena de transmisión elevada en la última parte de su vida. {cite:mawsuat-a3lam-ulama-adaba}
+La fuente lo describe como un gran Musnad, distinguido por la altura de la narración en sus últimos años. {cite:mawsuat-a3lam-ulama-adaba}
 
-Nació en 336 H y murió en 430 H; las fechas gregorianas se derivan como 948 d. C. y 1038 d. C. Ambas fechas necesitan una segunda fuente. {cite:mawsuat-a3lam-ulama-adaba}
+Nació en el año 336 H y murió en 430 H, con los años gregorianos estimados en el 948 y el 1038 d.C. Ambas fechas requieren una segunda fuente. {cite:mawsuat-a3lam-ulama-adaba}
 
-Entre sus obras figura [[work/marifat-al-sahaba-abi-nuaym|El conocimiento de los Compañeros]]. {cite:kashf-zunun-furqan}
+Sus obras [[work/marifat-al-sahaba-abi-nuaym|Conocer a los Compañeros]]. {cite:kashf-zunun-furqan}
 
-## Relato de la Encyclopaedia of Islam
-La Encyclopaedia of Islam (2.ª ed.), firmada por Fr. Rosenthal, presenta a Abu Nu'aym al-Isfahani como Ahmad b. 'Abd Allah b. Ishaq b. Musa b. Mihran al-Shafi'i, nacido en Isfahán en Rajab 336/enero-febrero de 948 (algunas fuentes dan 334) y fallecido un lunes de Muharram 430/23 de octubre de 1038, autoridad en fiqh y tasawwuf. Su abuelo Muhammad b. Yusuf fue un asceta muy conocido y el primero de su familia en aceptar el islam. Abu Nu'aym recibió enseñanza desde los seis años de maestros importantes, entre ellos Ja'far al-Khuldi y al-Asamm. Desde 356/967 viajó y estudió en Irak, el Hiyaz y Jorasán, y durante catorce años fue considerado una de las mejores autoridades del hadiz, juicio que citan al-Khatib al-Baghdadi y al-Dhahabi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}
+## Relato de la Enciclopedia del Islam
+El material de la enciclopedia (segunda edición, firmada por F. Rosenthal) menciona que Abu Nu'aym al-Isfahani es Ahmad ibn Abdullah ibn Ishaq ibn Musa ibn Mehran al-Shafi'i, nacido en Isfahán en Rajab 336 H / enero-febrero 948 d.C. (narrado 334 H), y fallecido en Muharram 430 H / 23 de octubre de 1038 d.C. Fue una autoridad destacada en jurisprudencia y sufismo. Su abuelo Muhammad ibn Yusuf fue un asceta conocido y el primero de su familia en abrazar el islam. Estudió bajo la tutela de grandes jeques desde los seis años, entre ellos Ja'far al-Khaldi y al-Asam. Desde 356 H / 967 d.C., viajó por Irak, el Hijaz y Jorasán, contando catorce años entre los mejores estudiosos de hadices, según informaron al-Khatib al-Baghdadi y al-Dhahabi. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}
 
-## Obras y conflictos
-Su Hilyat al-Awliya' wa-Tabaqat al-Asfiya', terminada en 422/1031, es un diccionario biográfico de 649 personas piadosas consideradas sufíes, que comienza con los cuatro califas rectamente guiados, lo cual el artículo toma como prueba de la interpenetración del sufismo y la ortodoxia. Su segunda gran obra, Dhikr Akhbar Isbahan, ofrece biografías de personas con vínculos con Isfahán tras una historia y topografía de la ciudad. La disputa entre hanbalíes y shafi'íes le valió críticas de su conciudadano Ibn Manda y ataques contra él, y fue expulsado de la mezquita de Isfahán, lo que, según la tradición, le salvó la vida cuando Subuktigin masacró a la gente en la mezquita durante el oficio del viernes. Murió en Isfahán. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}
+## Sus obras y disputas
+Su libro Hilyat al-Awliya wa Tabaqat al-Asfiya, completado en 422 H / 1031 d.C., es un diccionario de biografías de 649 ascetas a quienes consideraba sufíes. Comenzó con los cuatro califas bien guiados, y el material ve esto como evidencia de la superposición del sufismo con la ortodoxia. Su segundo libro mencionaba las noticias de Isfahán, que incluye biografías de quienes estaban vinculados a Isfahán tras la historia y geografía de la ciudad. El conflicto entre los hanbalíes y los shafís provocó críticas hacia él por parte de Ibn Mandah, un ataque contra él, y fue expulsado de la mezquita de Isfahán, sobreviviendo, según se dice, cuando Sebuktkin mató a fieles en la mezquita del vennes. Murió en Isfahán. {cite:encyclopaedia-of-islam-2 vol. 1 p. 161}
 
-## Hilyat al-Awliya'
-Su libro más conocido es [[work/hilyat-al-awliya|Hilyat al-Awliya' wa-Tabaqat al-Asfiya']], en diez partes en la edición de Dar al-Kutub al-'Ilmiyya (1409 H/1988 d. C.), cuya portada da su muerte en 430 H. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 1/1-2} En su introducción dice que lo compiló a petición de un interlocutor. Reúne noticias de «los principales sufíes genuinos y sus imanes» desde los Compañeros en adelante, con algunos de sus hadices y dichos, y pretendía distinguirlos de quienes los imitan. El libro da su linaje como Ahmad ibn 'Abd Allah ibn Ahmad ibn Ishaq ibn Musa ibn Mihran al-Isfahani. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 1/3-4}
+## "El Ornamento de los Santos"
+Sus libros más famosos [[work/hilyat-al-awliya|"El Ornamento de los Santos y las Clases de los Elegidos"]], y en el boletín Dar al-Kutub al-Ilmiyya (1409 H / 1988 d.C.), diez volúmenes, con una página titulada que indica que murió en el año 430 H. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 1/1-2} En su introducción dice que lo compiló en respuesta a una pregunta: Biografías de los 'Eruditos Notables de los Sufíes Auténticos y sus Imanes' de los Compañeros y después de ellos, junto con algunos de sus hadices y palabras, y que tenía la intención de desvincularse de quienes los imitan. Su linaje se menciona allí: Ahmad ibn Abdullah ibn Ahmad ibn Ishaq ibn Musa ibn Mihran al-Asbahani. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 1/3-4}

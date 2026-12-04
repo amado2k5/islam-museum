@@ -2,8 +2,8 @@
 id: event/kulayni-completes-kafi-328
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-es-2026-12-01, source: content/en/event/kulayni-completes-kafi-328.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/kulayni-completes-kafi-328.md}
 ---
 ## Resumen
 En Bagdad, [[person/al-kulayni|al-Kulayni]] completó su voluminosa obra, [[work/al-kafi|al-Kafi]], en el que se dice que trabajó durante veinte años {cite:encyclopaedia-of-islam-2 vol. 5 p. 401}.

@@ -2,17 +2,17 @@
 id: person/abu-righal
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/abu-righal.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/abu-righal.md}
 ---
-## Visión general
-Abu Righal es una persona mítica sobre la que se pueden distinguir dos tradiciones completamente diferentes. La entrada de la Enciclopedia del Islam (2ª ed.) está firmada por S. A. Bonebakker en el texto impreso (la cola lista a E. Littmann). {cite:encyclopaedia-of-islam-2 vol. 1 p. 163}
+## Resumen
+Abu Righal es una figura legendaria en el patrimonio, con dos narrativas completamente diferentes. La entrada fue firmada por S. A. Bonebaker en el texto impreso. {cite:encyclopaedia-of-islam-2 vol. 1 p. 163}
 
-## La primera tradición: la guía de Abraha
-Según la primera tradición, fue un taqafita de Ta'if que guió a Abraham en su camino hacia La Meca. Murió en al-Mughammas y fue enterrado allí, y era costumbre lapidar su tumba; el artículo compara una costumbre similar en al-Jamra. A veces se cuenta la historia para calumniar al Thaqif. La mención más antigua es un verso de Hassan b. Thabit, si no es una falsificación anti-Thaqafita, y la fecha temprana de la costumbre se muestra en un versículo de Jarir: «Si muere al-Farazdaq, apedreáralo como apedreas la tumba de Abu Righal.» {cite:encyclopaedia-of-islam-2 vol. 1 p. 163}
+## La primera narrativa: La guía de Abraham
+La primera dice que era un hombre taqafi de Taif que fue enviado a Abraham de camino a La Meca, murió en un lavabo y fue enterrado allí. Era costumbre que la gente apedreara su tumba, y el material lo compara con una costumbre similar en la Jamarah. La historia también fue narrada para atacar a Thaqif. La mención más antigua de ello es un verso de Hassan ibn Thabit, si no está oculto, e indica la antigua costumbre de apedrear su tumba, un verso de Jarir: «Cuando muera al-Farazdaq, apedreadlo como describirías la tumba de Abu Righal». {cite:encyclopaedia-of-islam-2 vol. 1 p. 163}
 
-## La segunda tradición: el superviviente de Thamud
-En la segunda tradición, encontrada en su forma más simple en al-Tabari y Ahmad b. Hanbal, Abu Righal fue el único superviviente de Thamud. Se encontraba en La Meca cuando ocurrió el desastre y fue salvado por la santidad del lugar, pero murió tan pronto como salió de La Meca, y el Profeta contó la historia mientras pasaba por al-Hijr con su ejército. El artículo señala que esta versión no lo vincula con Thaqif, que fue añadido más tarde, quizá bajo la influencia de la primera historia. {cite:encyclopaedia-of-islam-2 vol. 1 p. 163}
+## La segunda narración: El superviviente de Thamud
+En la segunda narración, que aparece en su forma más simple junto con al-Tabari y Ahmad ibn Hanbal, Abu Righal fue el único superviviente de Thamud. Estaba en La Meca cuando descendió el castigo y escapó de la santidad del santuario, pero murió al abandonarlo. El Profeta la narró mientras atravesaba el Hijr con su ejército. El material señala que esta narración no lo vincula con Thaqif, y que esta conexión se añadió más tarde, quizá influenciada por la primera. {cite:encyclopaedia-of-islam-2 vol. 1 p. 163}
 
-## Confusiones posteriores y fuentes
-La última parte del artículo señala que los Thaqafitas también figuran en la segunda tradición: en una versión fueron ellos quienes mataron a Abu Righal, un hombre cruel e injusto. Autores posteriores confunden aún más las dos tradiciones, y al-Diyarbakri cita el nombre de Abu Righal como Zayd b. Mukhallif. La bibliografía cita el Tabaqat de al-Jumahi, Ibn Ishaq, Ma'arif de Ibn Qutayba, al-Tabari, al-Mas'udi, al-Azraqi, los Aghani y al-Yaqut. La firma impresa de la entrada es S. A. Bonebakker. {cite:encyclopaedia-of-islam-2 vol. 1 p. 164}
+## Narrativas y fuentes posteriores
+El material señala que los Thaqafi también aparecen en la segunda narración; en una versión, son ellos quienes mataron a Abu Righal, quien fue un opresor cruel. Autores posteriores confunden las dos narraciones, y Al-Diyarbakri da al nombre Abu Righal como Zayd ibn Mukhlaf. La lista de referencias menciona a al-Jumahi (Tabaqat), Ibn Ishaq, Ibn Qutaybah (al-Ma'arif), al-Tabari, al-Mas'udi, al-Azraqi, al-Aghani y Yaqut. La entrada fue firmada por S. A. Bunibakir. {cite:encyclopaedia-of-islam-2 vol. 1 p. 164}

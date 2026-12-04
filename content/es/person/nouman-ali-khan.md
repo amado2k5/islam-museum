@@ -2,8 +2,8 @@
 id: person/nouman-ali-khan
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/nouman-ali-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/nouman-ali-khan.md}
 ---
 ## Resumen
 Nouman Ali Khan es un estadounidense de habla musulmana de ascendencia punjabi pakistaní, nacido en Berlín Este en 1978, y fundador del Instituto Bayyinah para Árabe y Estudios Coránicos en Irving, Texas. Se hizo conocido por las conferencias sobre el Corán y el árabe clásico que se difundieron ampliamente en internet, y por hablar sobre los desafíos a los que se enfrentan las comunidades musulmanas en Estados Unidos. El Centro Real de Estudios Estratégicos Islámicos de Jordania lo incluyó en The Muslim 500, su lista de los musulmanes más influyentes del mundo. {cite:wikipedia-nouman-ali-khan-en} {cite:wikipedia-nouman-ali-khan-ar}

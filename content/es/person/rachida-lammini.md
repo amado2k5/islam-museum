@@ -2,8 +2,8 @@
 id: person/rachida-lammini
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/rachida-lammini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/rachida-lammini.md}
 ---
 ## Visión general
 Rachida Lammini es una maestra y predicadora marroquí conocida como Ustadha Rachida Lammini, que imparte breves lecciones religiosas grabadas, muchas de ellas dirigidas a mujeres, en darija marroquí y en árabe, sobre la reflexión del Corán y temas relacionados con la vida cotidiana: paz interior y tranquilidad, la palabra amable, la autorreforma y los asuntos familiares. Fragmentos de sus lecciones circulan ampliamente bajo la etiqueta "palabras de oro" (kalam min dhahab). {cite:tiktok-rachida-lammini} {cite:youtube-rachida-lammini}

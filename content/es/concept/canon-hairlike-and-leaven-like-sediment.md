@@ -2,14 +2,14 @@
 id: concept/canon-hairlike-and-leaven-like-sediment
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/concept/canon-hairlike-and-leaven-like-sediment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/canon-hairlike-and-leaven-like-sediment.md}
 ---
 ## Resumen
-Ibn Sina dice que el sedimento parecido a un cabello se forma en el riñón debido a una humedad prolongada que actúa sobre el calor, y que el sedimento parecido a trozos de levadura remojada muestra debilidad del estómago y los intestinos y mala digestión, tal vez por el consumo de leche y queso. {cite:canon-ibn-sina-print-v1 p.195}.
+Ibn Sina afirma que depósitos parecidos a pelos se acumulan en los riñones debido a la humedad prolongada aplicada por el calor, y que los depósitos que se asemejan a trozos de levadura húmeda muestran debilidad en el estómago y los intestinos e indigestión, posiblemente debido al consumo de leche y queso. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Como un cabello
-El sedimento filamentoso se forma por la acción del calor sobre la humedad; puede ser blanco o rojo y se deposita en el riñón, y se dice que puede tener longitudes de varios centímetros. {cite:canon-ibn-sina-print-v1 p.195}.
+## se parece al pelo
+Los depósitos parecidos a pelos resultan de la humedad prolongada formada por el calor que los afecta; pueden ser blancos o rojos y depositarse en los riñones, y se dice que se extienden a lo largo de una larga distancia. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Como trocitos de levadura
-Los sedimentos como trozos de levadura remojada muestran debilidad del estómago y los intestinos y mala digestión en ellos, y pueden ser causados por el consumo de leche y queso. {cite:canon-ibn-sina-print-v1 p.195}.
+## Como trozos de levadura
+Residuos como trozos de levadura empapados muestran debilidad en el estómago y los intestinos y una mala digestión, que puede deberse al consumo de leche y queso. {cite:canon-ibn-sina-print-v1 p.195}.

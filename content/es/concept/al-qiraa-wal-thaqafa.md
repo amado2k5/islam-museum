@@ -2,21 +2,21 @@
 id: concept/al-qiraa-wal-thaqafa
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/concept/al-qiraa-wal-thaqafa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/al-qiraa-wal-thaqafa.md}
 ---
 ## Resumen
 El jeque Omar Abdelkafy expone cifras sobre la lectura y la publicación entre naciones. Sostiene que la lectura no se ha convertido en un hábito en el hogar ni en la sociedad, y propone hábitos diarios de lectura para la familia y el individuo. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:03:00}
 
 ## Cifras sobre lectura y publicación
 El jeque da cifras que indican que un europeo lee unos treinta y cinco libros al año, que un israelí lee más que eso, y que un árabe lee aproximadamente un libro por cada ochenta personas al año. Las cifras se atribuyen a una fuente sin detalles precisos (needs_source: the figures are not sourced). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:03:00}
-Señala que el número de personas analfabetas en el mundo árabe es de unos sesenta y nueve millones, y luego amplía el significado de analfabetismo para incluir a quienes no pueden usar un ordenador, lo que eleva la cifra en esa definición (needs_source: the figure is stated once without a source). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:05:00}
+Señala el número de personas analfabetas en el mundo árabe en unos sesenta y nueve millones, y luego amplía el significado de analfabetismo para incluir a quienes no pueden usar un ordenador, lo que eleva la cifra en esa definición (needs_source: the figure is stated once without a source). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:05:00}
 Estima la necesidad de seis mil millones de dólares para reformar la educación básica, que no se proporcionó, y la compara con lo que el mundo árabe gasta en publicidad, videoclips y otros asuntos que no quedan claros en la grabación (needs_source: the figure is stated once, and the amount is garbled). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:06:00}
 
 ## Traducción y producción
 El jeque dice que los ricos que comparten su abundancia con los pobres elimina la envidia. Luego dice que Japón traduce unas ochenta millones de páginas al año, que al-Ma'mun traduce muchos libros y que España traduce diez mil libros al año, según su relato (needs_source: the figures are not sourced). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:20:00}
-Afirma que los estados árabes produjeron alrededor de seis mil libros el año pasado, y que la producción árabe no supera los siete mil, mientras que Estados Unidos produjo cifras mucho mayores (needs_source: the figure is stated once, and the year is garbled). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:21:00}
-Dice que alrededor del sesenta y cinco por ciento de las compras en ferias árabes son libros religiosos, seguidos por libros de cocina (needs_source: the percentage has no stated source, and the order is given once as cookery and once as medicine). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:22:00}
+Dice que los estados árabes produjeron alrededor de seis mil libros el año pasado, y que la producción árabe no supera los siete mil, mientras que Estados Unidos produjo números mucho mayores (needs_source: the figure is stated once, and the year is garbled). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:21:00}
+Dice que alrededor del sesenta y cinco por ciento de las compras en ferias del libro árabes son libros religiosos, seguidos de libros de cocina (needs_source: the percentage has no stated source, and the order is given once as cookery and once as medicine). {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:22:00}
 
 ## La opinión del orador: libros religiosos comprados y no practicados
 El jeque sostiene que comprar libros religiosos es algo bueno, pero que actuar sobre ellos es mejor, y considera que conformarse con comprar sin practicar es una plaga. Dice que los libros médicos ocupan el segundo lugar entre las compras. {cite:assabile-omar-abdelkafy al-fawzu-al-moubeen/ep03 00:22:30}
@@ -49,10 +49,10 @@ Aconseja escribir notas en el margen del libro o en una hoja aparte, anotar lo q
 :::
 
 ## El episodio 'Al-Wasatiyya' — la crisis de la lectura juvenil
-Un episodio de 'Al-Wasatiyya' se dedicó a la crisis de la lectura juvenil — 'los árabes no leen', tanto que se burla de que podrías publicar tu plan de guerra con seguridad {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:01:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:02:00}.
+Un episodio de 'Al-Wasatiyya' se dedicó a la crisis de la lectura juvenil — 'los árabes no leen', tanto que se dice una broma que podrías publicar tu plan de guerra con seguridad {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:01:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:02:00}.
 
 ### La escala en números
-Los árabes representan el 5% de la población mundial y aun así producen el 1% de sus libros; un recuento de títulos lo sitúa en 29 frente a 726; y veinte alemanes leen 140 libros al año {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:32:00}. La velocidad media de lectura árabe es de 150 palabras por minuto frente a un mundo de 200, con un 75% de comprensión {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:52:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:53:00}. La norma del panel: menos de dos libros al mes te deja 'al margen de la vida', no a una persona culta {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:15:00}.
+Los árabes representan el 5% de la población mundial y aun así producen el 1% de sus libros; un recuento de títulos lo sitúa en 29 frente a 726; y veinte alemanes leen 140 libros al año {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:32:00}. La velocidad media de lectura árabe es de 150 palabras por minuto frente a un mundo de 200, con un 75% de comprensión {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:52:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:53:00}. La norma del panel: menos de dos libros al mes te deja 'al margen de la vida', no una persona culta {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:15:00}.
 
 ### Las causas: mala escritura, no ajetreo
-Los jóvenes votaron por la ocupación y la falta de tiempo como excusa más débil (12%), siendo la principal causa la mala escritura árabe; {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:36:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:37:00} y de la economía del libro: un autor distinguido se lleva el 14% de los ingresos de su libro mientras que el 86% va a la editorial, distribuidora y impresión {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:41:30} — con el 60% de las ventas de una casa solo en Arabia Saudí {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:41:00}.
+Los jóvenes votaron la ocupación y la falta de tiempo como excusa más débil (12%), siendo la principal causa la mala escritura árabe; {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:36:30} {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:37:00} Y de la economía del libro: un autor distinguido se lleva el 14% de los ingresos de su libro, mientras que el 86% va a la editorial, distribuidor y impresión {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:41:30} — con el 60% de las ventas de una vivienda solo en Arabia Saudí {cite:assabile-tareq-al-suwaidan al-wassitiya/ep19 00:41:00}.

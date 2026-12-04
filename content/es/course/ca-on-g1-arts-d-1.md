@@ -2,8 +2,8 @@
 id: course/ca-on-g1-arts-d-1
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/course/ca-on-g1-arts-d-1.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/course/ca-on-g1-arts-d-1.md}
 ---
 
 ## En breve
@@ -16,14 +16,14 @@ Nombra los tipos de líneas (rectas, curvas, onduladas) y las formas que puedes 
 Mira un patrón y di qué te hace pensar. Pregunta qué cambiaría si hicieras las formas más grandes, más pequeñas o más juntas.
 
 ## Ve más hondo
-Busca un patrón de hojas que crezcan sobre un tallo. Se llama arabesco. Un gran libro de referencia, la Enciclopedia del Islam, dice que en un arabesco el tallo a veces casi desaparece bajo abundantes hojas y en otras ocasiones domina el patrón. Eso hace que una parte del patrón parezca diferente a otra. {cite:encyclopaedia-of-islam-2 vol. 1 p. 585} El libro dice que las hojas crecen a partir de tallos. {cite:encyclopaedia-of-islam-2 vol. 1 p. 583}
+Busca un patrón de hojas que crezcan sobre un tallo. Se llama arabesco. Un gran libro de referencia, la Enciclopedia del Islam, dice que en un arabesco el tallo a veces casi desaparece bajo abundantes hojas y en otras ocasiones domina el patrón. Eso hace que una parte del patrón parezca diferente a otra. {cite:encyclopaedia-of-islam-2 vol. 1 p. 585} El libro dice que las hojas crecen de los tallos. {cite:encyclopaedia-of-islam-2 vol. 1 p. 583}
 
 ## Piénsalo
 Fíjate en un patrón donde las hojas ocultan el tallo y en otro donde el tallo sobresale. ¿Cuál miras más largo y por qué?
 
 ## Hacia el museo
-- [[concept/arabesque|Arabesco]]: hojas que crecen a partir de tallos y donde se encuentra el patrón.
-- [[concept/islamic-geometric-patterns|Patrones geométricos islámicos]]: un breve registro sobre estrellas, polígonos y cuadrículas que se repiten en edificios.
+- [[concept/arabesque|Arabesco]]: hojas que crecen de los tallos y donde se encuentra el patrón.
+- [[concept/islamic-geometric-patterns|Patrones geométricos islámicos]]: un breve registro sobre estrellas, polígonos y cuadrículas que se repiten en los edificios.
 
 ## Prueba esto
-Lee la carta sobre [[concept/islamic-geometric-patterns|patrones geométricos islámicos]] y la carta sobre el [[concept/arabesque|arabesco]]. Dibuja un patrón con una forma repetida, luego añade un segundo tipo de línea y explica tus elecciones a un compañero.
+Sigue leyendo la tarjeta [[concept/islamic-geometric-patterns|Patrones geométricos islámicos]] y la tarjeta en el [[concept/arabesque|arabesco]]. Dibuja un patrón con una forma repetida, luego añade un segundo tipo de línea y explica tus elecciones a un compañero.

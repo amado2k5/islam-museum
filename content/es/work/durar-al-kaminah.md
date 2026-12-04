@@ -2,11 +2,11 @@
 id: work/durar-al-kaminah
 lang: es
 source_lang: en
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/work/durar-al-kaminah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/work/durar-al-kaminah.md}
 ---
 ## Visión general
-Al-Durar al-Kamina es el diccionario de [[person/ibn-hajar-al-asqalani|Ibn Hajar al-Asqalani]] sobre las personas notables del siglo VIII islámico. Lo ordenó alfabéticamente y comenzó, como una bendición, con aquellos llamados Ibrahim, aunque estrictamente hablando, la hamza larga debería haber ido primero. {cite:durar-kamina-jil-1993 1/6} En su introducción menciona entre sus fuentes la continuación de Siyar A'lam al-Nubala' de al-Dhahabi, la historia de Egipto de Qutb al-Din al-Halabi y la obra de Ibn Fadl Allah sobre sus contemporáneos. {cite:durar-kamina-jil-1993 1/5}
+Al-Durar al-Kamina es [[person/ibn-hajar-al-asqalani|Ibn Hajar al-Asqalani]] del diccionario de las personas notables del siglo VIII Islámico. Lo organizó alfabéticamente y comenzó, como bendición, con aquellos llamados Ibrahim, aunque estrictamente la hamza larga debería haber sido la prioridad. {cite:durar-kamina-jil-1993 1/6} En su introducción menciona entre sus fuentes la continuación de Siyar A'lam al-Nubala' por al-Dhahabi, la historia de Egipto de Qutb al-Din al-Halabi y la obra de Ibn Fadl Allah sobre sus contemporáneos. {cite:durar-kamina-jil-1993 1/5}
 
 ## La edición
-Salim al-Krenkow lo corrigió cotejándolo con tres manuscritos, entre ellos una copia antigua escrita por el alumno del autor, al-Sakhawi; Dar al-Jil en Beirut lo imprimió en 1414/1993. {cite:durar-kamina-jil-1993 1/3}
+Salim al-Krenkow lo corrigió en tres manuscritos, entre ellos una copia antigua en manos del alumno del autor, al-Sakhawi; Dar al-Jil en Beirut lo imprimió en 1414/1993. {cite:durar-kamina-jil-1993 1/3}

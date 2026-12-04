@@ -2,8 +2,8 @@
 id: person/omer-nishani
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/omer-nishani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/omer-nishani.md}
 ---
 ## Visión general
 Omer Nishani (5 de febrero de 1887 – 26 de mayo de 1954) fue un médico y figura política albanesa: ministro de Asuntos Exteriores de la República Popular de Albania desde octubre de 1944 hasta marzo de 1946 y primer presidente del Presídium de la Asamblea Popular — por lo que fue el primer jefe de Estado del país — desde el 16 de marzo de 1946 hasta el 1 de agosto de 1953, cargo que ocupó sin pertenecer al gobernante Partido del Trabajo. {cite:wikipedia-omer-nishani-ar} {cite:wikipedia-omer-nishani-en}

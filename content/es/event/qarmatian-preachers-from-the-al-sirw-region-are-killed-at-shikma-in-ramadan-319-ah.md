@@ -1,13 +1,13 @@
 ---
-id: "event/qarmatian-preachers-from-the-al-sirw-region-are-killed-at-shikma-in-ramadan-319-ah"
+id: event/qarmatian-preachers-from-the-al-sirw-region-are-killed-at-shikma-in-ramadan-319-ah
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/qarmatian-preachers-from-the-al-sirw-region-are-killed-at-shikma-in-ramadan-319-ah.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/qarmatian-preachers-from-the-al-sirw-region-are-killed-at-shikma-in-ramadan-319-ah.md}
 ---
 
 ## Visión general
-Dos predicadores cármatas de la región de al-Sirw son muertos en la fortaleza de Shikma' en Ramadán de 319 H.
+Khatban Qarmatian de la zona de Siru fue asesinado en la Ciudadela de la Sabiduría en el Ramadán del año 319 H.
 
 ## Detalle
-En tiempos de Asad, tras la muerte de Ibn al-Fadl, dos hombres de la región de al-Sirw aparecieron como predicadores cármatas y una multitud los siguió. Fueron a una fortaleza llamada Shikma'. Asad envió contra ellos comandantes y fuerzas; el libro dice que Dios dio la victoria, que el predicador de la incredulidad fue muerto y que sus cabezas fueron llevadas a Kahlan. Los musulmanes, dice el libro, se afligieron por lo que les había ocurrido. La fecha es el viernes, dos días antes del fin de Ramadán de 319 H.
+Durante la época de Asad, tras la muerte de Ibn al-Fadl, aparecieron dos hombres de la región de Siru como predicadores de los Qáratias, seguidos por una multitud. Fueron a una fortaleza llamada Shekma. Al-Assad envió comandantes y fuerzas contra ellos, y el libro dice que Dios fue quien concedió la victoria, mató al predicador infiel y llevó sus cabezas a Kahlan. El libro dice que los musulmanes se entristecieron por lo que les sucedió. La fecha es viernes, dos días antes del final del Ramadán 319 H.

@@ -2,8 +2,8 @@
 id: person/atif-mian
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/atif-mian.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/atif-mian.md}
 ---
 ## Resumen
 Atif Rehman Mian es un economista paquistaní-estadounidense, nacido el 28 de junio de 1975, que ejerce como profesor John H. Laporte Jr. de Economía, Política Pública y Finanzas de la promoción de 1967 en la Universidad de Princeton y como director del Centro Julis-Rabinowitz de Política Pública y Finanzas en la Princeton School of Public and International Affairs. Su trabajo estudia las conexiones entre finanzas y macroeconomía. El Fondo Monetario Internacional lo nombró en 2014 entre veinticinco jóvenes economistas que se espera que moldeen el pensamiento económico global, y recibió una beca Guggenheim y fue elegido miembro de la Econometric Society en 2021. {cite:wikipedia-atif-mian-en} {cite:wikidata-atif-mian}
@@ -17,7 +17,7 @@ Mian nació en Pakistán, hijo de padres ahmadíes que eran médicos del gobiern
 Antes de Princeton, Mian enseñó en la Booth School of Business de la Universidad de Chicago y en la Universidad de California, Berkeley. Su investigación examina cómo las finanzas y la deuda moldean la economía real, y es una voz destacada sobre el papel de la deuda familiar en las recesiones. {cite:wikipedia-atif-mian-en}
 
 ## Escritura
-Junto a Amir Sufi escribió House of Debt (University of Chicago Press, 2014), donde argumentaba que la Gran Recesión fue causada por la deuda de los hogares y no por bancos en quiebra, como habían diagnosticado las administraciones Bush y Obama. El libro fue finalista del Financial Times Business Book of the Year y ganó el Premio Gordon J. Laing de la University of Chicago Press. {cite:wikipedia-atif-mian-en}
+Junto con Amir Sufi escribió House of Debt (University of Chicago Press, 2014), donde sostenía que la Gran Recesión fue causada por la deuda de los hogares y no por bancos en quiebra, como habían diagnosticado las administraciones Bush y Obama. El libro fue finalista del Financial Times Business Book of the Year y ganó el Premio Gordon J. Laing de la University of Chicago Press. {cite:wikipedia-atif-mian-en}
 
 ## Vida personal
 Mian se casó con su esposa Ayesha, a quien conocía desde la infancia, alrededor de 1999; tienen tres hijos. {cite:wikipedia-atif-mian-en}

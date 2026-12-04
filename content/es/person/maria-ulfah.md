@@ -2,8 +2,8 @@
 id: person/maria-ulfah
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/maria-ulfah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/maria-ulfah.md}
 ---
 
 # Maria Ulfah
@@ -18,7 +18,7 @@ Nació en el distrito de Lamongan, Java Oriental, siendo la novena de doce hijos
 
 ## Carrera
 
-Desde la década de 1980 ha sido una figura internacionalmente conocida y respetada en el ámbito de la recitación. Es estudiosa de la historia de la recitación en el archipiélago indonesio y imparte clases en el Instituto de Estudios Coránicos de [[place/jakarta|Yakarta]] y en la Universidad Islámica Estatal. {cite:wikipedia-maria-ulfah-en}
+Desde la década de 1980 ha sido una figura internacionalmente conocida y respetada en el ámbito de la recitación. Es estudiosa de la historia de la recitación en el archipiélago indonesio y da clases en el Instituto de Estudios Coránicos en [[place/jakarta|Yakarta]] y en la Universidad Estatal Islámica. {cite:wikipedia-maria-ulfah-en}
 
 Su recitación aparece en el CD que acompaña 'Approaching the Qur'an' de Michael Sells (1999), y ha realizado giras por Malasia, Egipto, Australia, Estados Unidos, Canadá y varios países europeos; en su gira estadounidense de 1999 estuvo acompañada por la académica Anne Rasmussen y fue recibida por la Asociación de Estudios del Medio Oriente de Norteamérica. {cite:wikipedia-maria-ulfah-en}
 

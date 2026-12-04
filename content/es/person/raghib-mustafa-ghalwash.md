@@ -2,8 +2,8 @@
 id: person/raghib-mustafa-ghalwash
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/raghib-mustafa-ghalwash.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/raghib-mustafa-ghalwash.md}
 ---
 
 # Raghib Mustafa Ghalwash
@@ -16,13 +16,13 @@ Raghib Mustafa Ghalwash (5 de julio de 1938 – 4 de febrero de 2016) fue un rec
 
 Nació en Birma, en el distrito de Tanta, en Gharbia. Su padre quería que le escolara para un puesto superior, así que fue al kuttab después de la escuela; había memorizado el Corán antes de los diez años y aprendió tajwid de Abd al-Ghani al-Sharqawi de su propia aldea. {cite:wikipedia-raghib-mustafa-ghalwash-ar}
 
-A los catorce ya era conocido en las aldeas cercanas y, en el Ramadán de 1953, con quince años, recitó en la Mahallat al-Qasab en Kafr El Sheikh — en la región que había producido [[person/mustafa-ismail|a Mustafa Ismail]] y [[person/mahmoud-khalil-al-hussary|Mahmoud Khalil al-Husary]]. Luego ingresó en el instituto qira'at de la [[building/ahmad-al-badawi-mosque|mezquita Ahmadi]] en Tanta, leyó la transmisión Warsh con Ibrahim al-Tablihi y recitó allí la recitación diaria entre la llamada vespertina y la oración. {cite:wikipedia-raghib-mustafa-ghalwash-ar}
+A los catorce años ya era conocido en las aldeas cercanas, y en el Ramadán de 1953, con quince años, recitó en la Mahallat al-Qasab en Kafr El Sheikh — en la región que había producido [[person/mustafa-ismail|Mustafa Ismail]] y [[person/mahmoud-khalil-al-hussary|Mahmoud Khalil al-Husary]]. Luego se incorporó al instituto qira'at del [[building/ahmad-al-badawi-mosque|Mezquita Ahmadi]] en Tanta, leía la transmisión de Warsh con Ibrahim al-Tablihi, y se le daba la recitación diaria allí entre la llamada vespertina y la oración. {cite:wikipedia-raghib-mustafa-ghalwash-ar}
 
 ## La mezquita Al-Hussein y la radio
 
-Reclutado en 1958 para las fuerzas de seguridad centrales en al-Darasa, frecuentó la mezquita al-Hussein y llegó a conocer a su sheikh, Hilmi Arafa. El artículo, citando su propio relato en al-Masry al-Youm, cuenta cómo una tarde de Ramadán el muezzín Taha al-Fashni llegó tarde, y Ghalwash dio el adhan y recitó la parte inicial, un día en que [[person/muhammad-al-ghazali-modern|Muhammad al-Ghazali]] enseñaba allí; la mezquita se convirtió en su puerta de entrada a altos funcionarios y a las grandes reuniones de luto de El Cairo. {cite:wikipedia-raghib-mustafa-ghalwash-ar}
+Reclutado en 1958 para las fuerzas de seguridad centrales en al-Darasa, frecuentó la mezquita al-Hussein y llegó a conocer a su shaykh, Hilmi Arafa. El artículo, que cita su propio relato en al-Masry al-Youm, cuenta cómo una tarde de Ramadán el muezzín Taha al-Fashni llegó tarde, y Ghalwash dio el adhan y recitó la parte inicial, en un día en que [[person/muhammad-al-ghazali-modern|Muhammad al-Ghazali]] enseñaba allí; la mezquita se convirtió en su puerta de entrada a altos funcionarios y a las grandes reuniones de luto de El Cairo. {cite:wikipedia-raghib-mustafa-ghalwash-ar}
 
-Animado por el director de la radio, Muhammad Amin Hammad, solicitó su candidatura y fue examinado por un panel coránico que incluía [[person/muhammad-abu-zahra|a Muhammad Abu Zahra]] y un panel de voz que incluía al poeta Mahmud Hasan Ismail; fue uno de los siete que aprobaron entre unos 160 solicitantes. El resultado llegó cuando terminó su servicio militar en 1962, y los periódicos publicaron la historia del 'sargento que se convirtió en recitador'. {cite:wikipedia-raghib-mustafa-ghalwash-ar}
+Animado por el director de la radio, Muhammad Amin Hammad, solicitó y fue examinado por un panel del Corán que incluía [[person/muhammad-abu-zahra|Muhammad Abu Zahra]] y un panel de voces que incluía al poeta Mahmud Hasan Ismail; fue uno de siete que aprobaron entre unos 160 solicitantes. El resultado llegó cuando terminó su servicio militar en 1962, y los periódicos publicaron la historia del 'sargento que se convirtió en recitador'. {cite:wikipedia-raghib-mustafa-ghalwash-ar}
 
 ## Viajes y grabaciones
 

@@ -2,8 +2,8 @@
 id: polity/idrisid-dynasty
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/polity/idrisid-dynasty.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/polity/idrisid-dynasty.md}
 ---
 ## Visión general
 El estado idrisita en el lejano Magrib, que Ibn Khaldun considera el primer estado fundado por los alauitas en el Magrib. Comenzó en el año 172 H (789 d.C.), cuando Idris ibn Abd Allah ibn al-Hasan recibió el juramento de lealtad en Walila. Los datos datan su final aproximadamente en el año 375 H (985 d.C.). {cite:tarikh-ibn-khaldun-ibar}

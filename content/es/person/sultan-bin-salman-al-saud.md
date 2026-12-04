@@ -2,8 +2,8 @@
 id: person/sultan-bin-salman-al-saud
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-19), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Mac Translate Document, managed by Claude Code)', model: microsoft-translator, run: word-docs-es-2026-11-19, source: content/en/person/sultan-bin-salman-al-saud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/person/sultan-bin-salman-al-saud.md}
 ---
 ## Resumen
 El príncipe Sultan bin Salman Al Saud (nacido el 27 de junio de 1956 en Riad) es un príncipe saudí y ex piloto de la Real Fuerza Aérea Saudí que voló en 1985 como especialista en carga útil a bordo del transbordador espacial estadounidense Discovery, convirtiéndose en el primer miembro de una familia real, el primer árabe y el primer musulmán en volar en el espacio, y la persona más joven en volar jamás en un transbordador espacial. {cite:wikipedia-sultan-bin-salman-al-saud-en} {cite:wikipedia-sultan-bin-salman-al-saud-ar}

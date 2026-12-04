@@ -2,11 +2,11 @@
 id: event/astrologers-scare-582
 lang: es
 source_lang: en
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code (spanish lane, wave 10)", model: "claude-sonnet-5-5", run: "spanish-w10-2026-11-18", source: "content/en/event/astrologers-scare-582.md" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/event/astrologers-scare-582.md}
 ---
 ## Resumen
-Al-Imad al-Katib, que entonces estaba al servicio del sultán Salah al-Din, relata que los astrólogos de todas las tierras coincidieron en que el mundo sería destruido en Sha'ban de aquel año, cuando seis planetas se reunieran en el signo de Libra, con una ráfaga de viento. Asustaron a los persas y a los bizantinos, que cavaron cuevas y las abastecieron de agua y comida {cite:shadharat-dhahab p. 753}.
+Imad al-Katib, que entonces servía al sultán Salah al-Din, informa que astrónomos de todo el país acordaron que el mundo sería destruido en Sha'ban ese año, cuando seis planetas se encontraron en Libra con una poderosa tormenta. Asustaron a los persas y bizantinos, que cavaron cuevas y les suministraron agua y comida {cite:shadharat-dhahab p. 753}.
 
-## Una noche sin viento
-Cuando llegó la noche que los astrólogos habían señalado, no ocurrió nada. Al-Imad dijo: «Estábamos sentados con el sultán, y las velas ardían sin moverse. Nunca habíamos visto una noche tan quieta» {cite:shadharat-dhahab p. 753}.
+## Una noche sin vientos
+Cuando llegó la noche que mencionaron los astrólogos, no ocurrió nada. El decano dijo: "Estábamos sentados con el Sultán, y las velas ardían inmóviles. Nunca habíamos visto una noche tan quieta." {cite:shadharat-dhahab p. 753}.
