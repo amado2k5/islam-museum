@@ -2,10 +2,15 @@
 id: passage/muwatta-1-098
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-098.md}
 ---
-## موجز
-باب الرخصۃ فی ترک الوضوء من المذی کا پہلا اثر۔ یحییٰ مالک سے، وہ یحییٰ بن سعید سے، وہ سعید بن المسیب سے روایت کرتے ہیں: ایک شخص نے ان سے پوچھا کہ وہ نماز میں تری محسوس کرتا ہے، کیا وہ نماز چھوڑ دے؟ تو سعید نے کہا: اگر وہ اس کی ران پر بہہ بھی جائے تو وہ اپنی نماز پوری کیے بغیر نہ پھرے۔ محقق ذکر کرتے ہیں کہ عبدالرزاق نے اسے ابن عیینہ اور ثوری سے، وہ یحییٰ بن سعید سے، وہ سعید سے ہم معنیٰ روایت کیا۔ {cite:muwatta-maruf-1997 p.83} {cite:muwatta-maruf-1997 p.84}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]۔ ویُبنی علیه فی ابواب [[practice/wudu|الوضوء]]۔
+## خلاصہ
+پہلی روایت پانی کے بہاؤ سے وضو ترک کرنے کی رعایت کے بارے میں۔ یحییٰ نے ملک سے یحییٰ بن سعید سے سعید بن المسیب سے روایت کی ہے: ایک آدمی نے اس سے پوچھا کہ اگر نماز کے دوران نمی محسوس ہو تو کیا اسے جانا چاہیے؟ سعید نے جواب دیا: اگر وہ اپنی ران پر پوچھے تو نماز ختم ہونے تک نہیں جائے گا۔ محقق کا ذکر ہے کہ عبدالرزاق نے یہ روایت ابن عینہ سے اور یحییٰ بن سعید سے الثوری نے سعید سے اسی معنی میں بیان کی۔ {cite:muwatta-maruf-1997 p.83} {cite:muwatta-maruf-1997 p.84}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/wudu|wudu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.98 ہے۔ {cite:muwatta-maruf-1997 1.98} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.98}

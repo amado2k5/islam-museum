@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2170
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2170.md}
 ---
-## موجز
-مالک، ابو الرجال محمد بن عبدالرحمن سے، وہ اپنی والدہ عمرہ بنت عبدالرحمن سے روایت کرتے ہیں کہ انہوں نے بتایا کہ رسول اللہ نے فرمایا: کنویں کی مٹی روکی نہ جائے۔ محقق ذکر کرتے ہیں کہ یہ حدیث موطا کے تمام رواۃ کے ہاں مرسل ہے، اور ابن عبدالبر نے ابو قرہ کے طریق سے مالک سے اس کی موصول سند نقل کی اور اسے ضعیف کہا۔ {cite:muwatta-maruf-1997 p.289}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/abu-al-rijal-muhammad-ibn-abd-al-rahman-ibn-harithah|ابو الرجال محمد بن عبدالرحمن بن الحارثہ]]، و[[person/amra-bint-abd-al-rahman|عمرہ بنت عبدالرحمن]]۔ ویُبنی علیه فی ابواب [[concept/qada|قضاء]]۔
+## خلاصہ
+مالک ابو الرجل محمد بن عبدالرحمن سے اپنی والدہ عمرہ بنت عبدالرحمن سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: کنویں کو بھگونا حرام نہیں۔ تصدیق کنندہ کا ذکر ہے کہ حدیث تمام روایوں کے مطابق مرسیل ہے، اور ابن عبد البر نے اس کی غیر منسلک زنجیر ابو قراء سے ملک سے منتقل کی اور اسے کمزور کیا۔ {cite:muwatta-maruf-1997 p.289}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abu-al-rijal-muhammad-ibn-abd-al-rahman-ibn-harithah|abu al rijal muhammad ibn abd al rahman ibn harithah]]، و [[person/amra-bint-abd-al-rahman|amra bint abd al rahman]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qada|qada]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2170 میں موجود ہے۔ {cite:muwatta-maruf-1997 2170} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2170}

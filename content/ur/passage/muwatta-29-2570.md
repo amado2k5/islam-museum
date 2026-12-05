@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2570
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-29-2570.md}
 ---
-## موجز
-مالک کا قول: اگر کوئی آدمی جان بوجھ کر اپنی بیوی کی آنکھ پھوڑ دے، یا اس کا ہاتھ توڑ دے، یا اس کی انگلی کاٹ دے، یا اس جیسی کوئی چیز جان بوجھ کر کرے، تو اس سے بیوی کا قصاص لیا جائے گا۔ رہا وہ شخص جو اپنی بیوی کو رسی یا کوڑے سے مارے اور اس کی مار سے اسے ایسا زخم لگ جائے جو اس نے نہ چاہا ہو اور نہ جان بوجھ کر کیا ہو، تو وہ اس طرح لگے ہوئے زخم کی دیت دے گا، اور اس سے قصاص نہیں لیا جائے گا۔ {cite:muwatta-maruf-1997 p.448} {cite:muwatta-maruf-1997 p.449}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-29-uqul|الموطأ، كتاب العقول]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/qawad|قصاص]]، و[[concept/diya|دیت]]۔
+## خلاصہ
+مالک نے فرمایا: اگر کوئی مرد جان بوجھ کر اپنی بیوی کے قریب جائے اور اس کی آنکھ نکال دے، اس کا ہاتھ توڑ دے، اس کی انگلی کاٹ دے یا اسی طرح جان بوجھ کر ایسا کرے، تو وہ اس کی قیادت کرے گا۔ جہاں تک مرد اپنی بیوی کو رسی یا کوڑے سے مارے اور اسے مارے جب تک کہ وہ ارادہ نہ رکھتا ہو، تو وہ سمجھتا ہے کہ اس نے اس طرح کیا مارا اور اسے اس کی قیادت نہیں کرنی چاہیے۔ {cite:muwatta-maruf-1997 p.448} {cite:muwatta-maruf-1997 p.449}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-29-uqul|المواطہ، ذہنوں کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qawad|qawad]]، و [[concept/diya|diya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2570 میں موجود ہے۔ {cite:muwatta-maruf-1997 2570} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2570}

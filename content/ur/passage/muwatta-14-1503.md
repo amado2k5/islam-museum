@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1503
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1503.md}
 ---
-## موجز
-مالک کہتے ہیں: اس شخص کے بارے میں جو اپنے کم سن بیٹے کا نکاح کرے جس کے پاس کوئی مال نہ ہو، تو اگر لڑکا نکاح کے دن مال سے خالی ہو تو مہر باپ پر ہوگا، اور اگر لڑکے کے پاس مال ہو تو مہر اس کے مال میں سے ہوگا، سوائے اس کے کہ باپ یہ نام لے کر کہے کہ مہر اس پر ہے؛ اور یہ نکاح بیٹے پر ثابت ہے جب وہ کم سن ہو اور باپ کی ولایت میں ہو۔ {cite:muwatta-maruf-1997 p.32}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک اس شخص کے بارے میں کہتے ہیں جو اپنے بیٹے کی شادی کسی نابالغ سے کر دیتا ہے اور اس کے پاس کوئی دولت نہیں ہے۔ جہیز اس کے والد کو واجب الادا ہوتا ہے اگر لڑکا شادی شدہ ہو اور اس کے پاس دولت نہ ہو۔ اگر لڑکے کے پاس دولت ہو تو جہیز اس کی دولت میں ہے، جب تک کہ والد یہ اعلان نہ کرے کہ جہیز اس پر ہے۔ یہ شادی بیٹے کے لیے قائم ہوتی ہے اگر وہ نابالغ ہو اور والد کی سرپرستی میں ہو۔ {cite:muwatta-maruf-1997 p.32}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1503 میں موجود ہے۔ {cite:muwatta-maruf-1997 1503} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1503}

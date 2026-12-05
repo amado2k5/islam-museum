@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2309
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2309.md}
 ---
-## موجز
-مالک کا قول: مکاتب کے بارے میں سب سے اچھی بات جو سنی گئی وہ یہ ہے: اگر مکاتب کسی شخص کو ایسا زخم لگائے جس میں دیت ہو، تو اگر مکاتب کتابت کے ساتھ زخم کی دیت ادا کرنے کی طاقت رکھتا ہو تو وہ اسے ادا کرے اور اپنی کتابت پر رہے۔ اور اگر وہ طاقت نہ رکھتا ہو تو وہ عاجز ہو گیا، پس اس کے آقا کو اختیار ہے: اگر چاہے تو زخم کی دیت ادا کرے اور اپنا غلام روک لے تاکہ وہ غلام ہی رہے، اور اگر چاہے تو غلام زخمی کو حوالے کر دے، اور آقا پر اپنے غلام کو حوالے کرنے سے زیادہ کچھ لازم نہیں۔ {cite:muwatta-maruf-1997 p.352} {cite:muwatta-maruf-1997 p.353}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]۔
+## خلاصہ
+مالک نے کہا: دفاتر میں سب سے اچھی بات یہ سنی کہ وہ زخمی آدمی کو عقل سے زخمی کرتا ہے: جو اپنے ذہن سے زخم لکھنے میں مضبوط ہوتا ہے وہ اسے انجام دیتا ہے اور اپنی تحریر پر رہتا ہے۔ اگر وہ مضبوط نہ ہو تو وہ نااہل ہے، اس لیے اس کا مالک انتخاب کرتا ہے: اگر چاہے تو وہ زخم کر سکتا ہے اور اپنے خادم کو قابو میں رکھ سکتا ہے تاکہ وہ قابو میں ہو جائے، اور اگر چاہے تو غلام کو زخمیوں کے حوالے کر دیتا ہے، اور مالک کے پاس صرف اپنے خادم کو سپرد کرنا ہوتا ہے۔ {cite:muwatta-maruf-1997 p.352} {cite:muwatta-maruf-1997 p.353}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2309 میں موجود ہے۔ {cite:muwatta-maruf-1997 2309} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2309}

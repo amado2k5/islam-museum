@@ -2,10 +2,15 @@
 id: passage/muwatta-24-2273
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-24-2273.md}
 ---
-## موجز
-مالک کا قول: اسی طرح عرب کی لعان کرنے والی عورت کی اولاد کا معاملہ ہے، جب اس کا شوہر اس کی اولاد کا اقرار کر لے تو وہ اسی درجے کو پہنچ جاتی ہے، سوائے اس کے کہ اس کی میراث میں ماں اور ماں کے بہن بھائیوں کے بعد باقی حصہ عام مسلمانوں کے لیے ہے، جب تک وہ باپ سے ملحق نہ ہو۔ اور اس کی ماں کے موالی کو اس کی میراث اس لیے ملی کہ اس کے باپ کے اقرار سے پہلے اس کا کوئی نسب اور کوئی عصبہ نہ تھا۔ {cite:muwatta-maruf-1997 p.337} {cite:muwatta-maruf-1997 p.338}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-24-itq|الموطأ، كتاب العتق والولاء]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/lian|لعان]]، و[[concept/wala|ولاء]]۔
+## خلاصہ
+مالک نے کہا: اسی طرح، عربوں میں عورت، اگر اس کا شوہر اس کے بیٹے کو تسلیم کرے تو وہ یہ مرتبہ حاصل کرتا ہے۔ تاہم، اس کی ماں اور بہن بھائیوں کے بعد جو وراثت اس کی ماں سے عام مسلم جماعت کو ملی ہے، وہ اس کے والد کو نہیں ملتی۔ اس نے اپنی والدہ کی موال اس سے پہلے وراثت میں پائی کیونکہ اس کا کوئی نسب یا رشتہ داری نہیں تھی۔ {cite:muwatta-maruf-1997 p.337} {cite:muwatta-maruf-1997 p.338}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-24-itq|المواطہ، آزادی اور وفاداری کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/lian|lian]]، و [[concept/wala|wala]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 24.2273 ہے۔ {cite:muwatta-maruf-1997 24.2273} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 24.2273}

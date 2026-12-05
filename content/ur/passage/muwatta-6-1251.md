@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1251
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1251.md}
 ---
-## موجز
-مالک حمید بن قیس سے، وہ مجاہد ابو الحجاج سے، وہ ابن ابی لیلیٰ سے، وہ کعب بن عجرہ سے روایت کرتے ہیں کہ رسول اللہ نے ان سے فرمایا: شاید تمہیں تمہاری جوؤں نے تکلیف دی؟ انہوں نے کہا: ہاں۔ آپ نے فرمایا: سر منڈوا دو، اور تین دن کے روزے رکھو، یا چھ مسکینوں کو کھانا کھلاؤ، یا ایک بکری کی قربانی دو۔ {cite:muwatta-maruf-1997 p.557}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/humayd-ibn-qays-al-makki|حمید بن قیس المکی]]، و[[person/mujahid-ibn-jabr|مجاہد بن جبر]]، و[[person/abd-al-rahman-ibn-abi-layla|عبدالرحمن بن ابی لیلیٰ]]، و[[person/kab-ibn-ujra|کعب بن عجرہ]]۔ ویُبنی علیه فی ابواب [[practice/halq|حلق]]، و[[concept/kaffara|کفارہ]]۔
+## خلاصہ
+مالک حمید ابن قیس سے مجاہد ابو الحجاج سے ابن ابی لیلہ سے کعب بن عمرہ سے روایت کرتے ہیں کہ رسول اللہ سے فرمایا، 'شاید تمہاری پریشانیوں نے تمہیں تکلیف دی ہے۔' انہوں نے ہاں کہا۔ انہوں نے کہا، 'اپنا سر منڈوا لو، تین دن روزہ رکھو، یا چھ غریبوں کو کھلاؤ، یا اپنے لیے بھیڑ بنا لو۔' {cite:muwatta-maruf-1997 p.557}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/humayd-ibn-qays-al-makki|humayd ibn qays al makki]]، و [[person/mujahid-ibn-jabr|مجاہد بن جابر]]، و [[person/abd-al-rahman-ibn-abi-layla|abd al rahman ibn abi layla]]، و [[person/kab-ibn-ujra|کعب ابن عجرہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/halq|halq]]، و [[concept/kaffara|kaffara]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1251 میں موجود ہے۔ {cite:muwatta-maruf-1997 1251} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1251}

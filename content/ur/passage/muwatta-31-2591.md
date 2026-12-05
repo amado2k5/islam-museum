@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2591
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2591.md}
 ---
-## موجز
-مالک، سہیل بن ابی صالح سے، وہ اپنے والد سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ لوگ جب پہلا پھل دیکھتے تو اسے نبی کے پاس لاتے؛ آپ اسے لیتے تو پھل، مدینہ، صاع اور مد میں برکت کی دعا فرماتے، پھر وہ سب سے چھوٹے بچے کو بلاتے جو آپ کو نظر آتا اور وہ پھل اسے دے دیتے۔ اس حدیث میں نبی کا مدینہ کے لیے وہی دعا ہے جو ابراہیم نے مکہ کے لیے کی۔ {cite:muwatta-maruf-1997 p.462}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[place/al-madina|المدینہ]]، و[[person/suhayl-ibn-abi-salih|سہیل بن ابی صالح]]، و[[person/abu-hurayra|ابو ہریرہ]]۔
+## خلاصہ
+مالک نے سہیل ابن ابی صالح سے اپنے والد ابو ہریرہ سے روایت کی ہے کہ جب لوگ پہلا پھل دیکھتے تو اسے نبی کے پاس لے آتے۔ جب وہ اسے لیتا تو اس پھل، مدینہ، صاع، اور مد کے لیے دعا کرتے، پھر سب سے چھوٹے بچے کو بلاتے اور وہ پھل دیتے۔ حدیث میں نبی کی مدینہ کے لیے دعا شامل ہے جیسا کہ انہوں نے مکہ کے لیے دعا کی۔ {cite:muwatta-maruf-1997 p.462}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[place/al-madina|al madina]]، و [[person/suhayl-ibn-abi-salih|suhayl ibn abi salih]]، و [[person/abu-hurayra|ابو ہریرہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2591 میں موجود ہے۔ {cite:muwatta-maruf-1997 2591} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2591}

@@ -2,10 +2,15 @@
 id: passage/muwatta-4-859
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-4-859.md}
 ---
-## موجز
-باب جامع الصیام کی پہلی حدیث۔ مالک، ابو النضر مولیٰ عمر بن عبیداللہ سے، وہ ابو سلمہ بن عبدالرحمن سے، وہ نبی کی زوجہ عائشہ سے روایت کرتے ہیں کہ انہوں نے کہا: رسول اللہ روزے رکھتے یہاں تک کہ ہم کہتے کہ اب افطار نہیں کریں گے، اور افطار کرتے یہاں تک کہ ہم کہتے کہ اب روزہ نہیں رکھیں گے۔ اور میں نے رسول اللہ کو رمضان کے سوا کسی مہینے کا پورا روزہ رکھتے نہیں دیکھا، اور شعبان سے زیادہ کسی مہینے میں آپ کو روزے رکھتے نہیں دیکھا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (852)، ترمذی نے الشمائل (307) میں، اور ابن حبان نے روایت کیا، اور بخاری و مسلم نے مالک کے طریق کے سوا سے اس کے مثل روایت کیا۔ {cite:muwatta-maruf-1997 p.415}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/aisha|عائشہ بنت ابی بکر]]، و[[person/abu-salama-ibn-abd-al-rahman|ابو سلمہ بن عبدالرحمن]]، و[[person/al-tirmidhi-muhammad-ibn-isa|ترمذی محمد بن عیسیٰ]]۔ ویُبنی علیه فی ابواب [[practice/sawm-tatawwu|صوم التطوع]]، و[[practice/sawm-ramadan|صیام رمضان]]۔
+## خلاصہ
+جامع روزے کے باب کی پہلی حدیث ہے۔ مالک نے یہ ابو النادر سے روایت کی ہے، جو عمر بن عبید اللہ کے آزاد کردہ تھے، ابو سلمہ بن عبدالرحمن سے عائشہ سے جو نبی کی بیوی تھیں، جنہوں نے فرمایا: رسول اللہ اس وقت تک روزہ رکھتے تھے جب تک ہم نے نہ کہا کہ وہ روزہ نہیں توڑیں گے، اور وہ روزہ تب تک توڑتے جب تک ہم نہ کہیں کہ وہ روزہ نہیں رکھیں گے۔ میں نے رسول اللہ کو رمضان کے علاوہ ایک مہینے میں روزہ مکمل کرتے نہیں دیکھا، اور میں نے انہیں شعبان سے زیادہ ایک مہینے میں روزہ رکھتے نہیں دیکھا۔ تصدیق کنندہ میں ذکر ہے کہ انہوں نے یہ روایت ملک ابو مصعب (852)، الترمذی ⁦(الشمائیل)⁩ (307)، اور ابن حبان سے سنائی ہے، اور یہ کہ بخاری اور مسلم نے اسی طرح کی روایات مالک کی زنجیر کے بغیر بیان کیں۔ {cite:muwatta-maruf-1997 p.415}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-04-siyam|الموطا، کتاب روزہ]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/aisha|عائشہ بنت ابی بکر]]، و [[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و [[person/al-tirmidhi-muhammad-ibn-isa|الترمذی محمد ابن عیسیٰ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sawm-tatawwu|sawm tatawwu]]، و [[practice/sawm-ramadan|رمضان کا روزہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 859 میں موجود ہے۔ {cite:muwatta-maruf-1997 859} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 859}

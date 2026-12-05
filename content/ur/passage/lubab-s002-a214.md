@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a214
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/lubab-s002-a214.md}
 ---
 
-## Summary
-al-Baqara 2:214 کے سببِ نزول پر سیوطی کی روایت — «لباب النقول» ⁦(شاملة 2247)⁩۔
+## خلاصہ
+ان کا کہاوت: "یا تم نے سوچا تھا کہ تم جنت میں داخل ہو جاؤ گے؟" — اس جگہ کے بارے میں السیوتی کی کتاب "لباب النقول فی اسماع النزول" میں ذکر آتا ہے:
 
-The verse, in al-Suyuti's heading: «أم حسبتم أن تدخلوا الجنة».
+یا تم نے سوچا تھا کہ تم جنت میں داخل ہو جاؤ گے؟ آیت عبدالرزاق نے فرمائی: معمر نے ہمیں قتادہ سے بتایا، جس نے فرمایا: یہ آیت کنفیڈریٹس کے دن نازل ہوئی، اور اس دن نبی کو مصیبت اور قید کا سامنا کرنا پڑا۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/lubab-al-nuqul-suyuti|"لباب النقول فی اسماع النزول" از السیوتی]]، سورۃ البقرة، آیت 214۔ آیت [[passage/quran-2-214|2-214]].
 
-أم حسبتم أن تدخلوا الجنة الآية قال عبد الرزاق أنبانا معمر عن قتاده قال نزلت هذه الآية في يوم الأحزاب أصاب النبي يومئذ بلاء وحصر
-
-## Place in the museum
-ماخذ: [[work/lubab-al-nuqul-suyuti|سیوطی کی «لباب النقول فی اسباب النزول»]]۔ آیت: [[passage/quran-2-214|قرآن 2-214]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/lubab-al-nuqul-suyuti|مکاشفہ کی وجوہات پر باب]]، اور اس کا حوالہ ان کے ریکارڈز 2:214 میں موجود ہے۔ {cite:lubab-nuqul-shamela-2247 2:214} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:lubab-nuqul-shamela-2247 2:214}

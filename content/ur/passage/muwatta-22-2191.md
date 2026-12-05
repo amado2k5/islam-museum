@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2191
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2191.md}
 ---
-## موجز
-یحییٰ کہتے ہیں: میں نے مالک کو کہتے سنا: ہمارے ہاں اس شخص کے بارے میں حکم یہ ہے جو کسی کو ایسا عطیہ دے جس سے ثواب کا ارادہ نہ ہو، اور اس پر گواہ بنا لے، تو وہ عطیہ اس شخص کے لیے ثابت ہو جاتا ہے جسے دیا گیا، الا یہ کہ دینے والا مر جائے قبل اس کے کہ جسے دیا گیا وہ اس پر قبضہ کرے۔ {cite:muwatta-maruf-1997 p.299}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/hiba|ہبہ]]۔
+## خلاصہ
+یحییٰ نے فرمایا: میں نے مالک کو کہتے سنا: ہمارا معاملہ اس شخص کے بارے میں ہے جو تحفہ بغیر اس کے اجر کے دیتا ہے، اس لیے میں اس کی گواہی دیتا ہوں، کیونکہ یہ اس کے لیے مقرر ہے جو اسے دیتا ہے، جب تک کہ دینے والا اس سے پہلے فوت نہ ہو جائے کہ دینے والا اسے لے لے۔ {cite:muwatta-maruf-1997 p.299}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/hiba|hiba]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 2191 ہے۔ {cite:muwatta-maruf-1997 2191} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2191}

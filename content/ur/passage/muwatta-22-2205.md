@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2205
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2205.md}
 ---
-## موجز
-مالک، ایوب بن موسیٰ سے، وہ معاویہ بن عبداللہ بن بدر الجہنی سے روایت کرتے ہیں کہ ان کے والد نے انہیں بتایا کہ وہ شام کے راستے میں ایک قوم کے پڑاؤ پر اترے تو انہیں ایک تھیلی ملی جس میں اسی دینار تھے۔ انہوں نے اس کا ذکر عمر بن الخطاب سے کیا، تو عمر نے کہا: اسے مسجدوں کے دروازوں پر اعلان کرو، اور ہر اس شخص سے ذکر کرو جو شام سے آئے، ایک سال تک۔ پس جب سال گزر جائے تو وہ تمہاری ہے۔ {cite:muwatta-maruf-1997 p.304}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/ayyub-ibn-musa|ایوب بن موسیٰ]]، و[[person/muawiyah-ibn-abdallah-ibn-badr|معاویہ بن عبداللہ بن بدر]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/luqata|لقطہ]]۔
+## خلاصہ
+مالک ایوب بن موسیٰ سے معاویہ بن عبداللہ بن بدر الجہانی سے روایت کرتے ہیں کہ ان کے والد نے انہیں بتایا کہ وہ شام جانے والے راستے پر ایک لوگوں کے گھر میں ٹھہرے اور وہاں ایک گٹھری ملی جس میں اسی دینار تھے۔ انہوں نے یہ بات عمر بن خطاب سے بتائی، جنہوں نے کہا: اسے مسجد کے دروازوں پر متعارف کرواؤ، اور ہر اس شخص سے جو ایک سال کے لیے شام سے آئے گا، اس کا ذکر کرو۔ جب سال گزرے گا تو تم اس سے متاثر ہو جاؤ گے۔ {cite:muwatta-maruf-1997 p.304}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/ayyub-ibn-musa|ayyub ibn musa]]، و [[person/muawiyah-ibn-abdallah-ibn-badr|muawiyah ibn abdallah ibn badr]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/luqata|luqata]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2205 میں موجود ہے۔ {cite:muwatta-maruf-1997 2205} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2205}

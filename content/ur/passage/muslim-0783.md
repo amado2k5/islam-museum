@@ -2,10 +2,15 @@
 id: passage/muslim-0783
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-0783.md}
 ---
-## موجز
-صحیح مسلم کے کتاب صلاۃ المسافرین میں عائشہ کی روایت: سب سے محبوب عمل وہ ہے جو سب سے زیادہ پابندی سے کیا جائے، اگرچہ وہ تھوڑا ہو — تھوڑے مگر دائمی عمل پر ہمیشگی کا نص۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/aisha|عائشہ بنت ابی بکر]]۔
+## خلاصہ
+صحیح مسلم کی کتاب مسافروں کی نماز میں عائشہ کی روایت: سب سے محبوب اعمال وہ ہیں جو سب سے زیادہ مستقل ہوں، چاہے کم ہی کیوں نہ ہوں — محنت کا متن مسلسل اور محدود کام کی فراہمی ہے۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/aisha|عائشہ بنت ابی بکر]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-muslim|صحیح مسلم]]، اور اس کا حوالہ ان کے ریکارڈز 783 میں موجود ہے۔ {cite:sahih-muslim 783} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-muslim 783} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-muslim 783}

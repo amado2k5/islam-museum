@@ -2,10 +2,15 @@
 id: passage/bukhari-4418
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/bukhari-4418.md}
 ---
-## موجز
-کتاب المغازی، باب حدیث کعب بن مالک: صحیح میں اپنے باب کی سب سے طویل حدیث، جسے کعب خود اپنی زبان سے بیان کرتے ہیں۔ تبوک سے بغیر عذر پیچھے رہ جانا، نبی سے سچ کہنا، ان کے اور ان کے دو ساتھیوں کا پچاس راتوں تک بائیکاٹ، غسان کے بادشاہ کا خط، یہاں تک کہ فجر کی نماز کے بعد ان کی توبہ کا اعلان ہوا۔ قصے کے نصوص میں حدیث کی کتابوں میں اولین۔ {cite:sahih-al-bukhari}
 
-## موضعه في المتحف
-مصدره [[work/sahih-al-bukhari|صحیح البخاری]]۔ یذکر [[person/kaab-ibn-malik|کعب بن مالک انصاری]]، و[[event/the-three-left-behind|وہ تین جو تبوک کے بعد پیچھے چھوڑے گئے]]، و[[event/expedition-to-tabuk|غزوۂ تبوک]]، و[[person/abdullah-ibn-kaab-ibn-malik|عبداللہ بن کعب بن مالک]]۔
+## خلاصہ
+کتاب المغازی میں، کعب ابن ملک کی حدیث پر باب؛ صحیح کی سب سے طویل حدیث اس کے باب میں، جسے کعب نے اپنے الفاظ میں بیان کیا: تبوک سے بغیر کسی عذر کی غیر حاضری، نبی الحق کے ساتھ ان کی کھل جائی، لوگوں کا ان اور ان کے صحابہ کو پچاس راتوں کے لیے ترک کرنا، اور بادشاہ غسان کا خط ان کو، یہاں تک کہ نماز صبح کے بعد ان کی توبہ کا اعلان کیا گیا۔ حدیث کی کتابوں میں پہلی کہانی کا متن۔ {cite:sahih-al-bukhari}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-al-bukhari|صحیح بخاری]]. ذکر [[person/kaab-ibn-malik|کعب ابن ملک الانصاری]]، و [[event/the-three-left-behind|وہ تینوں جو تابوک کے بعد چلے گئے]]، و [[event/expedition-to-tabuk|تابوک کی جنگ]]، و [[person/abdullah-ibn-kaab-ibn-malik|عبداللہ بن کعب بن ملک]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-al-bukhari|صحیح بخاری]]، اور اس کا حوالہ اس کے ریکارڈز 4418 میں موجود ہے۔ {cite:sahih-al-bukhari 4418} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-al-bukhari 4418} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-al-bukhari 4418}

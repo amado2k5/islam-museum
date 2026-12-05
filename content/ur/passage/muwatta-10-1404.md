@@ -2,10 +2,15 @@
 id: passage/muwatta-10-1404
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-10-1404.md}
 ---
-## موجز
-مالک، یحییٰ بن سعید سے روایت کرتے ہیں کہ عبداللہ بن عیاش بن ابی ربیعہ المخزومی نے اپنے ایک غلام کو حکم دیا کہ ایک جانور ذبح کرے؛ جب وہ ذبح کرنے لگا تو انہوں نے کہا: اللہ کا نام لو، تو غلام نے کہا: میں نے اللہ کا نام لے لیا ہے؛ تو فرمایا: اللہ کا نام لو، تیرا برا ہو، غلام نے کہا: میں نے اللہ کا نام لے لیا ہے؛ تو عبداللہ بن عیاش نے کہا: اللہ کی قسم میں اسے کبھی نہیں کھاؤں گا۔ {cite:muwatta-maruf-1997 p.630}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-10-dhaba-ih|الموطأ، کتاب الذبائح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdallah-ibn-ayyash|عبداللہ بن عیاش]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]۔ ویُبنی علیه فی ابواب [[practice/dhabh|الذبح]]۔
+## خلاصہ
+مالک یحییٰ ابن سعید سے روایت کرتے ہیں کہ عبداللہ بن عیاش بن ابی ربیعۃ المخزومی نے ایک خادم کو قربانی ذبح کرنے کا حکم دیا۔ جب وہ اسے ذبح کرنا چاہتا تھا تو اس سے کہا، 'خدا کے نام پر۔' لڑکے نے کہا، 'مجھے نام دیا گیا ہے۔' اس نے کہا، 'خدا کے نام پر، تم پر افسوس ہے۔' اس نے کہا، 'میں نے خدا کا نام رکھا ہے۔' عبداللہ بن ایاش نے کہا، 'خدا کی قسم، میں اسے کبھی کھلاؤں گا نہیں۔' {cite:muwatta-maruf-1997 p.630}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-10-dhaba-ih|المواطہ، کتاب قربانیاں]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdallah-ibn-ayyash|abdallah ibn ayyash]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dhabh|dhabh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1404 میں موجود ہے۔ {cite:muwatta-maruf-1997 1404} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1404}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s031-a015
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/wahidi-s031-a015.md}
 ---
 
-## Summary
-Luqman 31:15 کے سببِ نزول پر الواحدی کی روایت — «اسباب نزول القرآن» ⁦(دار الاصلاح 1992، شاملة 11314)⁩ — صحابہ کی نسل سے۔
+## خلاصہ
+ان کا قول اعلیٰ ہے: "اور اگر وہ تمہارے ساتھ دوسروں کو میرے ساتھ جوڑنے کی کوشش کریں" — یہ الوحیدی کی کتاب "اسماع نزول القرآن" میں اس موضوع پر ملتا ہے:
 
-The verse, in al-Wahidi's heading: «وإن جاهداك على أن تشرك بي».
+سعد ابن ابی وقاص کے بارے میں سورۃ العنکبوت میں بیان کیا گیا ہے۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/asbab-nuzul-wahidi|"قرآن کے نزول کی وجوہات" از الوحیدی]]، سورۃ لقمان، آیت 15۔ آیت [[passage/quran-31-15|31-15]].
 
-نزلت في سعد بن أبي وقاص على ما ذكرناه في سورة العنكبوت.
-
-## Place in the museum
-ماخذ: [[work/asbab-nuzul-wahidi|الواحدی کی اسباب نزول القرآن]]۔ آیت: [[passage/quran-31-15|قرآن 31-15]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/asbab-al-nuzul-wahidi|قرآن کے نزول کی وجوہات ⁦(وحی کی وجوہات)⁩]]، اور اس کا حوالہ اس کے ریکارڈز 31:15 میں موجود ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 31:15} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 31:15}

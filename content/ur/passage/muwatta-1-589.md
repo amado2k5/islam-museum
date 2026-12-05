@@ -2,10 +2,15 @@
 id: passage/muwatta-1-589
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-589.md}
 ---
-## موجز
-مالک، عبداللہ بن دینار سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ عمر بن الخطاب فرمایا کرتے تھے: اپنی نماز سے سورج طلوع ہونے یا غروب ہونے کا قصد نہ کرو، کیونکہ شیطان کے سینگ سورج کے طلوع کے ساتھ نکلتے ہیں اور غروب کے ساتھ ڈوبتے ہیں، اور وہ اس نماز پر لوگوں کو مارتے تھے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید، عبدالرزاق (3952) اور محمد بن الحسن الشیبانی (182) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.303}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-01-salat|الموطأ، کتاب الصلاۃ]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/abdallah-ibn-dinar|عبداللہ بن دینار]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک نے عبداللہ ابن دینار سے عبداللہ بن عمر سے روایت کی ہے کہ عمر بن خطاب کہا کرتے تھے: اپنی نمازوں میں طلوع یا غروب آفتاب کی تلاش نہ کرو، کیونکہ شیطان طلوع آفتاب کے وقت اپنے سینگ اٹھاتا ہے اور غروب آفتاب پر غروب ہوتا ہے، اور وہ اس نماز کے لیے لوگوں کو مارتا تھا۔ تصدیق کنندہ میں ذکر ہے کہ اس نے یہ روایت ملک ابو مضرب، سوید، عبدالرزاق (3952)، اور محمد بن الحسن الشیبانی (182) سے کی ہے۔ {cite:muwatta-maruf-1997 p.303}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,589 ہے۔ {cite:muwatta-maruf-1997 1.589} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.589}

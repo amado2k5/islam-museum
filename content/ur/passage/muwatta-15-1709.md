@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1709
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1709.md}
 ---
-## موجز
-یحییٰ، مالک سے روایت کرتے ہیں کہ انہیں پہنچا کہ علی بن ابی طالب نے ان دو حکموں کے بارے میں فرمایا جن کا ذکر اللہ تبارک و تعالیٰ نے اپنی کتاب میں کیا: اگر ان دونوں کے درمیان جھگڑا ہو تو ایک حکم اس کے گھر والوں میں سے اور ایک حکم اس کے گھر والوں میں سے بھیجو، ان دونوں کے پاس جدائی اور ملاپ کا اختیار ہے۔ {cite:muwatta-maruf-1997 p.97}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/ali-ibn-abi-talib|علی بن ابی طالب]]، و[[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/talaq|الطلاق]]۔
+## خلاصہ
+یحییٰ مالک سے روایت کرتے ہیں کہ انہوں نے سنا کہ علی ابن ابی طالب نے ان دو احکاموں کے بارے میں کہا جو اللہ نے اپنی کتاب میں فرمایا: 'اگر ان کے درمیان اختلاف ہو تو اس کے خاندان میں سے ثالث اور اس کے لوگوں میں سے ثالث بھیجو۔ یقینا ان کے لیے تقسیم اور مصالحت ہے۔' {cite:muwatta-maruf-1997 p.97}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/ali-ibn-abi-talib|علی ابن ابی طالب]]، و [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talaq|talaq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1709 میں موجود ہے۔ {cite:muwatta-maruf-1997 1709} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1709}

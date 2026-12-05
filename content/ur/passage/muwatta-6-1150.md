@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1150
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1150.md}
 ---
-## موجز
-ابو اسماء، جو عبداللہ بن جعفر کے مولیٰ تھے، بیان کرتے ہیں کہ وہ عبداللہ بن جعفر کے ساتھ تھے، وہ مدینہ سے نکلے تو حسین بن علی کے پاس سے گزرے جو السقیا میں بیمار تھے، تو عبداللہ وہیں ٹھہرے یہاں تک کہ حج فوت ہونے کا خوف ہوا۔ انہوں نے علی بن ابی طالب اور اسماء بنت عمیس کو مدینہ میں پیغام بھیجا تو وہ ان کے پاس آ گئے، علی نے حکم دیا کہ ان کا سر منڈوایا جائے اور السقیا میں ان کی طرف سے ایک اونٹ ذبح کیا جائے۔ {cite:muwatta-maruf-1997 p.520}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/husayn-ibn-ali|حسین بن علی]]، و[[person/abdullah-ibn-jafar|عبداللہ بن جعفر]]، و[[person/ali-ibn-abi-talib|علی بن ابی طالب]]، و[[person/asma-bint-umays|اسماء بنت عمیس]]، و[[place/al-suqya|السقیا]]۔ ویُبنی علیه فی ابواب [[practice/hady|ہدی]]، و[[practice/halq|حلق]]۔
+## خلاصہ
+ابو اسمی، عبداللہ بن جعفر کے آزاد کردہ آدمی، روایت کرتا ہے کہ وہ عبداللہ بن جعفر کے ساتھ تھا۔ وہ مدینہ سے نکلے اور حسین ابن علی کے پاس سے گزرے جو پانی کی بیماری میں مبتلا تھا۔ عبداللہ اس کے ساتھ رہا جب تک کہ اسے ڈر نہ لگا کہ وہ پانی سے محروم ہو جائے گا۔ اس نے علی ابن ابی طالب اور اسماء بنت امیس کو مدینہ سے بلایا، اور وہ اس کے پاس آئے۔ علی نے اس کا سر ذبح کرنے اور ایک اونٹ قربان کرنے کا حکم دیا تاکہ اسے پانی دیا جا سکے۔ {cite:muwatta-maruf-1997 p.520}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/husayn-ibn-ali|الحسین بن علی]]، و [[person/abdullah-ibn-jafar|عبداللہ بن جعفر]]، و [[person/ali-ibn-abi-talib|علی ابن ابی طالب]]، و [[person/asma-bint-umays|اسما بنت اومس]]، و [[place/al-suqya|آبپاشی]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hady|hady]]، و [[practice/halq|halq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1150 میں موجود ہے۔ {cite:muwatta-maruf-1997 1150} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1150}

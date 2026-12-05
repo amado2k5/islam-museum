@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2395
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2395.md}
 ---
-## موجز
-مالک، ابو الزناد سے روایت کرتے ہیں کہ عمر بن عبدالعزیز نے ایک غلام کو بہتان کے جرم میں اسی کوڑے لگائے۔ ابو الزناد کہتے ہیں: میں نے عبداللہ بن عامر بن ربیعہ سے اس کے بارے میں پوچھا تو انہوں نے کہا: میں نے عمر بن الخطاب، عثمان اور ان کے بعد کے خلفاء کا زمانہ پایا، میں نے کسی کو بہتان میں غلام کو چالیس سے زیادہ کوڑے لگاتے نہیں دیکھا۔ {cite:muwatta-maruf-1997 p.390} {cite:muwatta-maruf-1997 p.391}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/abu-al-zinad|عبداللہ بن ذکوان ابو الزناد]]، و[[person/abdallah-ibn-amir-ibn-rabia|عبداللہ بن عامر بن ربیعہ]]، و[[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]]۔ ویُبنی علیه فی ابواب [[concept/qadhf|قذف]]۔
+## خلاصہ
+مالک ابو الزیناد سے روایت کرتے ہیں کہ عمر بن عبدالعزیز نے غلام کو اسی کی ہمت میں کوڑے مارے۔ ابو الزیناد نے کہا: میں نے عبداللہ بن امیر بن ربیعہ سے اس بارے میں پوچھا، تو انہوں نے کہا: میں عمر بن الخطاب، عثمان اور ان کے بعد کے خلیفوں سے ملا، اور میں نے چالیس سے زیادہ کسی غلام کو کوڑے مارتے نہیں دیکھا۔ {cite:muwatta-maruf-1997 p.390} {cite:muwatta-maruf-1997 p.391}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abu-al-zinad|عبداللہ بن دھکوان ابو الزناد]]، و [[person/abdallah-ibn-amir-ibn-rabia|abdallah ibn amir ibn rabia]]، و [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qadhf|qadhf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2395 میں موجود ہے۔ {cite:muwatta-maruf-1997 2395} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2395}

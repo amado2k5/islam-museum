@@ -2,10 +2,15 @@
 id: passage/muwatta-1-350
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-350.md}
 ---
-## موجز
-ایک اثر جو مالک نافع سے روایت کرتے ہیں، باب إعادۃ الصلاۃ مع الإمام میں: ایک شخص نے عبداللہ بن عمر سے پوچھا کہ وہ اپنے گھر میں نماز پڑھتا ہے پھر امام کے ساتھ نماز پا لیتا ہے تو کیا وہ امام کے ساتھ پڑھے؟ انہوں نے کہا: ہاں؛ پھر پوچھا کہ ان میں سے کون سی نماز اس کی شمار ہوگی؟ ابن عمر نے جواب دیا: کیا یہ تمہارے اختیار میں ہے؟ یہ تو اللہ کے اختیار میں ہے، جسے چاہے وہ شمار کر دے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور یحییٰ بن بکیر نے بیہقی کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.193} {cite:muwatta-maruf-1997 p.194}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک نے نفع سے روایت کی ہے، امام کے ساتھ نماز دوبارہ شروع کرنے کے باب میں: ایک شخص نے عبداللہ ابن عمر سے پوچھا کہ کیا وہ اپنے گھر میں نماز پڑھتا ہے اور پھر امام کے ساتھ نماز پڑھتا ہے اور اس کے ساتھ نماز میں شامل ہو جاتا ہے۔ اس نے کہا: ہاں۔ اس نے پوچھا کہ کس کے لیے نماز پڑھے، ابن عمر نے جواب دیا: یا یہ تمہارا اختیار ہے؟ یہ صرف اللہ کے لیے ہے؛ وہ جو چاہے کرے گا۔ مصدق کا ذکر ہے کہ اس نے یہ روایت مالک، ابو مضرب، سوید، اور یحییٰ بن بقییر سے کی ہے جیسا کہ البیحقی نے کہا۔ {cite:muwatta-maruf-1997 p.193} {cite:muwatta-maruf-1997 p.194}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کے ریکارڈز میں اس کا حوالہ 1,350 ہے۔ {cite:muwatta-maruf-1997 1.350} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.350}

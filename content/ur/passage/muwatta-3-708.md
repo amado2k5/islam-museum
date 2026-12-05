@@ -2,10 +2,15 @@
 id: passage/muwatta-3-708
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-708.md}
 ---
-## موجز
-مالک کا قول اونٹوں کے ناضح ⁦(پانی کھینچنے والے)⁩ اور گایوں کے سوانی ⁦(کنویں سے پانی کھینچنے والی)⁩ اور کھیتی کی گایوں کے بارے میں: ان کی رائے ہے کہ ان سب میں سے صدقہ لیا جائے جب ان میں صدقہ واجب ہو۔ محقق وضاحت کرتے ہیں کہ ناضح وہ ہے جو کھیتی کو سیراب کرنے کے لیے کنویں یا نہر سے پانی اٹھائے، اور سوانی وہ ہے جس پر کنویں سے پانی کھینچا جائے، اور اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.354}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[practice/zakat|زکات]]۔
+## خلاصہ
+مالک کا ایک بیان ہے جو اونٹوں کے بارے میں ہے جنہیں 'النواح'، 'البقار السوانی' اور 'الهارث کی گائے' کہا جاتا ہے: وہ یقین رکھتے ہیں کہ اگر ان پر صدقہ واجب ہو جائے تو یہ سب کچھ لیا جانا چاہیے۔ محقق کا ذکر ہے کہ 'الند' وہ ہے جو کنویں یا دریا سے پانی لے کر فصلوں کی سیراب کرتا ہے، اور 'الساونی' وہ ہے جو کنویں سے پانی نکالتا ہے، اور انہوں نے یہ ملک ابو مصعب سے روایت کیا ہے۔ {cite:muwatta-maruf-1997 p.354}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat|زکات]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز میں 708 ہے۔ {cite:muwatta-maruf-1997 708} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 708}

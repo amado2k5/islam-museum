@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1086
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1086.md}
 ---
-## موجز
-بلاغ جو مالک روایت کرتے ہیں کہ انہیں پہنچا کہ سعد بن ابی وقاص جب مکہ میں مراہق ⁦(بچہ جو بلوغ کے قریب ہو)⁩ داخل ہوتے تو بیت اللہ کا طواف اور صفا و مروہ کی سعی کیے بغیر عرفات کی طرف نکل جاتے، پھر واپس آ کر طواف کرتے۔ مالک نے کہا: اور یہ گنجائش ہے، ان شاء اللہ۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1306) اور سوید (549) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.499}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/saad-ibn-abi-waqqas|سعد بن ابی وقاص]]، و[[person/malik-ibn-anas|مالک بن أنس]]، و[[place/arafat|عرفات]]۔ ویُبنی علیه فی ابواب [[practice/tawaf|طواف]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+ملک کی روایت میں کہا گیا ہے کہ جب سعد بن ابی وقاص نوجوانی میں مکہ میں داخل ہوئے تو وہ عرفہ جاتے اور پھر صفا اور مراہ کے درمیان گھر کا چکر لگاتے اور پھر واپس آ کر طواف پڑھتے۔ مالک نے کہا: یہ وسیع ہے، ان شاء اللہ۔ مصدق کا ذکر ہے کہ انہوں نے یہ مالک، ابو مصعب (1306) اور سوید (549) سے روایت کی۔ {cite:muwatta-maruf-1997 p.499}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/saad-ibn-abi-waqqas|سعد بن ابی وقاص]]، و [[person/malik-ibn-anas|مالک ابن انس]]، و [[place/arafat|عرفات]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/tawaf|tawaf]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1086 میں موجود ہے۔ {cite:muwatta-maruf-1997 1086} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1086}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1063
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1063.md}
 ---
-## موجز
-یحییٰ، مالک سے روایت کرتے ہیں کہ انہیں پہنچا کہ رسول اللہ جب بیت اللہ کا طواف مکمل کر کے دو رکعت پڑھ لیتے اور صفا و مروہ کی طرف نکلنا چاہتے تو نکلنے سے پہلے حجرِ اسود کا استلام کرتے۔ محقق ذکر کرتے ہیں کہ یہ جابر کی طویل حدیث کا ایک ٹکڑا ہے جسے مسلم اور دیگر نے مالک اور دوسروں کے طریق سے روایت کیا۔ {cite:muwatta-maruf-1997 p.491}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/malik-ibn-anas|مالک بن انس]]، و[[person/muslim-ibn-al-hajjaj|مسلم بن الحجاج]]۔ ویُبنی علیه فی ابواب [[practice/tawaf|طواف]]۔
+## خلاصہ
+یحییٰ مالک سے روایت کرتا ہے کہ اس نے سنا کہ جب رسول اللہ نے گھر میں طواف مکمل کیا اور دو رکعہ ادا کیے، اور صفا اور مروہ جانے کا ارادہ کیا تو وہ جانے سے پہلے سیاہ کونے کو چھوتا تھا۔ تصدیق کنندہ کا ذکر ہے کہ یہ جابر الطول کی حدیث کا ایک ٹکڑا ہے، جو مسلم اور دیگر نے ملک اور دیگر کے ذریعے روایت کی۔ {cite:muwatta-maruf-1997 p.491}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/muslim-ibn-al-hajjaj|مسلم ابن الحجاج]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/tawaf|tawaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1063 میں موجود ہے۔ {cite:muwatta-maruf-1997 1063} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1063}

@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2721
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2721.md}
 ---
-## موجز
-مالک، ہشام بن عروہ سے، وہ فاطمہ بنت المنذر سے روایت کرتے ہیں کہ اسماء بنت ابی بکر جب کسی بخار والی عورت کے پاس لائی جاتیں تو اس کے لیے دعا کرتیں، پانی لے کر اس کے اور اپنے گریبان کے درمیان چھڑکتیں، اور کہتیں: رسول اللہ ہمیں حکم دیتے تھے کہ بخار کو پانی سے ٹھنڈا کریں۔ {cite:muwatta-maruf-1997 p.533}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/hisham-ibn-urwa|ہشام بن عروہ]]، و[[person/fatima-bint-al-mundhir|فاطمہ بنت المنذر]]، و[[person/asma-bint-abi-bakr|اسماء بنت ابی بکر]]۔ ویُبنی علیه فی ابواب [[concept/tibb|طب]]۔
+## خلاصہ
+مالک ہشام بن اروہ سے فاطمہ بنت المنذر سے روایت کرتے ہیں کہ جب اسماء بنت ابی بکر کسی عورت کو لاتی اور گرمی میں ہوتی تو وہ اس کے لیے دعا کرتی۔ وہ پانی لے کر اپنی جیب اور جیب کے درمیان ڈال دیتی، کہتی: رسول اللہ ہمیں حکم دیتے تھے کہ اسے پانی سے ٹھنڈا کریں۔ {cite:muwatta-maruf-1997 p.533}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/fatima-bint-al-mundhir|fatima bint al mundhir]]، و [[person/asma-bint-abi-bakr|اسماء بنت ابی بکر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tibb|tibb]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2721 میں موجود ہے۔ {cite:muwatta-maruf-1997 2721} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2721}

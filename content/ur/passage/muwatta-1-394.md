@@ -2,10 +2,15 @@
 id: passage/muwatta-1-394
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-394.md}
 ---
-## موجز
-ایک اثر جو مالک نافع سے، وہ سالم بن عبداللہ سے روایت کرتے ہیں کہ عبداللہ بن عمر «ذات النصب» کی طرف سوار ہوئے تو اس سفر میں نماز قصر کی؛ اور مالک کہتے ہیں کہ ذات النصب اور مدینہ کے درمیان چار برد ہیں؛ یہ باب ما یجب فیہ قصر الصلاۃ میں ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید، شافعی اور یحییٰ بن بکیر نے روایت کیا، اور ابن ابی شیبہ نے ایوب کے طریق سے نافع سے نکالا جس میں «وهي ستة عشر فرسخاً» ہے۔ {cite:muwatta-maruf-1997 p.210} {cite:muwatta-maruf-1997 p.211}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/salim-ibn-abd-allah-ibn-umar|سالم بن عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]، و[[place/dhat-al-nusub|ذات النصب]]، و[[place/medina|مدینہ منورہ]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک نے نافع سے سلیم بن عبداللہ کی روایت کی کہ عبداللہ ابن عمر نے دات النسب کی طرف سفر کیا اور نماز کو مختصر کیا؛ مالک کہتے ہیں کہ ذت النسب اور مدینہ کے درمیان چار بارد ہیں۔ یہ اس باب میں ہے کہ نماز کو مختصر کرنے کی ضرورت کیا ہے۔ مصدق کا ذکر ہے کہ اس نے یہ ملک ابو مسعب، سوید، الشافعی اور یحییٰ بن بقییر سے روایت کی، اور ابن ابی شیبہ نے اسے ایوب کے ذریعے نافع سے روایت کیا، جس میں لکھا ہے: "یہ سولہ فرسخ ہے۔" {cite:muwatta-maruf-1997 p.210} {cite:muwatta-maruf-1997 p.211}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/salim-ibn-abd-allah-ibn-umar|سلیم بن عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[place/dhat-al-nusub|dhat al nusub]]، و [[place/medina|مدینہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,394 ہے۔ {cite:muwatta-maruf-1997 1.394} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.394}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-922
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-922.md}
 ---
-## موجز
-مالک نافع سے، وہ عمر بن الخطاب کے آزاد کردہ غلام اسلم سے روایت کرتے ہیں کہ عمر بن الخطاب نے شجرہ میں خوشبو کی مہک محسوس کی، تو پوچھا: یہ کس کی خوشبو ہے؟ معاویہ بن ابی سفیان نے کہا: میری، اے امیر المؤمنین! عمر نے کہا: تمہاری؟ اللہ کی قسم! معاویہ نے کہا: امِ حبیبہ نے مجھے خوشبو لگائی تھی، اے امیر المؤمنین۔ عمر نے کہا: میں تم پر لازم کرتا ہوں کہ تم لوٹ کر اسے دھو ڈالو۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1057)، سوید (492)، طحاوی، ابن وہب اور شیبانی (402) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.443}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/muawiya-ibn-abi-sufyan|معاویہ بن ابی سفیان]]، و[[person/umm-habiba|ام حبیبہ]]، و[[person/aslam-mawla-umar|اسلم، آزاد کردہ غلام عمر]]، و[[place/al-shajara|الشجرہ]]۔ ویُبنی علیه فی ابواب [[practice/ihram|احرام]]۔
+## خلاصہ
+مالک نے نفیع سے اسلم، عمر بن خطاب کے آزاد کردہ آدمی سے روایت کی ہے کہ عمر بن خطاب نے درخت پر ہوتے ہوئے خوشگوار ہوا دیکھی، تو انہوں نے پوچھا: یہ ہوا کس نے سونگھی؟ معاویہ بن ابی سفیان نے فرمایا: مجھ سے، اے مومنین کے حکم۔ عمر نے کہا: تم کون ہو؟ عمر کی قسم، خدا کی قسم۔ معاویہ نے کہا: ام حبیبہ نے مجھے خوشبو دی ہے، اے فرماندار مومنین۔ عمر نے کہا: میں نے تمہیں واپس آنے کا فیصلہ کیا ہے، تو اسے دھو دو۔ مصدق نے ذکر کیا ہے کہ اس نے یہ روایت مالک، ابو مصعب (1057)، سوید (492)، الطہوی، ابن وہب، اور الشیبانی (402) سے سنائی ہے۔ {cite:muwatta-maruf-1997 p.443}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/muawiya-ibn-abi-sufyan|معاویہ ابن ابی سفیان]]، و [[person/umm-habiba|umm habiba]]، و [[person/aslam-mawla-umar|aslam mawla umar]]، و [[place/al-shajara|درخت]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 922 میں موجود ہے۔ {cite:muwatta-maruf-1997 922} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 922}

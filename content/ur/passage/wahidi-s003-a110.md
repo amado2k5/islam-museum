@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a110
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/wahidi-s003-a110.md}
 ---
 
-## Summary
-Al 'Imran 3:110 کے سببِ نزول پر الواحدی کی روایت — «اسباب نزول القرآن» ⁦(دار الاصلاح 1992، شاملة 11314)⁩ — تابعین کی نسل سے۔
+## خلاصہ
+ان کا قول، عظمت: "تم بہترین قوموں میں تھے" — اس جگہ کے بارے میں الوحیدی کی کتاب "اسماع نزل القرآن" میں ذکر ملتا ہے:
 
-The verse, in al-Wahidi's heading: «كنتم خير أمة».
+اکرمہ اور مقاتل نے فرمایا: ابن مسعود، عبئی بن کعب، معاذ ابن جبل، اور سلیم، ابو ہدیفہ کے آزاد کردہ شخص کے بارے میں نازل ہوا، کیونکہ ملک ابن الدائم اور وهب ابن یہوداہ نے انہیں کہا: ہمارا مذہب اس سے بہتر ہے جس کی طرف تم ہمیں بلاتے ہو، اور ہم تم سے بہتر اور بہتر ہیں۔ تو اللہ نے یہ آیت نازل کی۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/asbab-nuzul-wahidi|"قرآن کے نزول کی وجوہات" از الوحیدی]]، سورۃ عمران، آیت 110۔ آیت [[passage/quran-3-110|3-110]].
 
-قال عكرمة ومقاتل: نزلت في ابن مسعود وأبي بن كعب ومعاذ بن جبل وسالم مولى أبي حذيفة، وذلك أن مالك بن الضيف، ووهب بن يهوذا اليهوديين قالا لهم: إن ديننا خير مما تدعونا إليه، ونحن خير وأفضل منكم، فأنزل الله هذه الآية.
-
-## Place in the museum
-ماخذ: [[work/asbab-nuzul-wahidi|الواحدی کی اسباب نزول القرآن]]۔ آیت: [[passage/quran-3-110|قرآن 3-110]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/asbab-al-nuzul-wahidi|قرآن کے نزول کی وجوہات ⁦(وحی کی وجوہات)⁩]]، اور اس کا حوالہ ان کے ریکارڈز 3:110 میں موجود ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 3:110} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 3:110}

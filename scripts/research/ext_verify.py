@@ -31,7 +31,7 @@ PREAMBLE = (
     "{\"item\": <id>, \"supported\": true|false, \"unsupported_claims\": [...], \"wrong_names_dates_numbers\": [...], "
     "\"rules_in_the_museum_voice\": true|false (does the sentence itself state an obligation, prohibition, grading or ruling as the "
     "museum's own judgment rather than attributing it to the source), \"fix\": \"<suggested corrected sentence or empty>\"}. "
-    "Do not add facts that are not in the source text I gave you. If you cannot tell, say supported:false. No text outside the JSON. "
+    "Do not add facts that are not in the source text I gave you. Where an item gives a source reference (work, author, volume, page), the museum sentence may attribute the statement to that work and author, and you should treat that attribution as given. If you cannot tell, say supported:false. No text outside the JSON. "
 )
 VERIFIERS = ("gemini", "chatgpt")
 
@@ -53,13 +53,14 @@ def read_items(packet):
             sys.exit("bad row in items.tsv: " + line[:80])
         if len(c[2].split()) > 150:
             sys.exit("source_text over 150 words for item " + c[0])
-        items.append({"item": c[0], "museum": c[1], "source": c[2]})
+        items.append({"item": c[0], "museum": c[1], "source": c[2], "ref": c[3] if len(c) > 3 else ""})
     return items
 
 
 def block(i, it):
     one = lambda t: " ".join(str(t).split())  # single line: a newline typed into a chat box would send the message early
-    return "%d. [id %s] Museum sentence: %s Source text: %s " % (i, it["item"], one(it["museum"]), one(it["source"]))
+    ref = ("Source reference (the work, author, volume and page the source text is taken from; the museum may attribute a statement to this work and author): %s " % one(it["ref"])) if it.get("ref") else ""
+    return "%d. [id %s] Museum sentence: %s %sSource text: %s " % (i, it["item"], one(it["museum"]), ref, one(it["source"]))
 
 
 def build(packet, max_chars=6000):
@@ -112,7 +113,7 @@ def answers(packet):
     d = vdir(packet)
     out = {v: {} for v in VERIFIERS}
     for f in sorted(os.listdir(d)):
-        m = re.match(r"(gemini|chatgpt)-(\w+)\.json$", f)
+        m = re.match(r"(gemini|chatgpt)-([\w-]+)\.json$", f)
         if not m:
             continue
         try:
@@ -164,14 +165,22 @@ def reask(packet, verifier):
     if not flagged:
         print("nothing flagged by", verifier)
         return
-    text, k = PREAMBLE, 1
-    for n, i in enumerate(flagged, 1):
+    k = len([f for f in os.listdir(d) if re.match(r"reask-%s-\d+-1\.txt$" % verifier, f)]) + 1
+    parts, cur, ids = [], PREAMBLE, []
+    for i in flagged:
         it = dict(items[i])
         it["museum"] = fixes.get(i, it["museum"])
-        text += block(n, it)
-    k = len([f for f in os.listdir(d) if f.startswith("reask-%s-" % verifier)]) + 1
-    open(os.path.join(d, "reask-%s-%d.txt" % (verifier, k)), "w", encoding="utf-8").write(text)
-    print("re-ask %d for %s: %d items" % (k, verifier, len(flagged)))
+        b = block(len(ids) + 1, it)
+        if ids and len(cur) + len(b) > 6000:
+            parts.append((cur, ids))
+            cur, ids = PREAMBLE, []
+            b = block(1, it)
+        cur += b
+        ids.append(i)
+    parts.append((cur, ids))
+    for n, (text, pid) in enumerate(parts, 1):
+        open(os.path.join(d, "reask-%s-%d-%d.txt" % (verifier, k, n)), "w", encoding="utf-8").write(text)
+    print("re-ask %d for %s: %d items in %d requests (reask-%s-%d-<n>.txt; record each answer as name reask%d-<n>)" % (k, verifier, len(flagged), len(parts), verifier, k, k))
 
 
 if __name__ == "__main__":

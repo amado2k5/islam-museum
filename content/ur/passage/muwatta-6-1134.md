@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1134
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1134.md}
 ---
-## موجز
-مالک، نافع سے، وہ سلیمان بن یسار سے روایت کرتے ہیں کہ ہبار بن الاسود یوم النحر کو آئے جب عمر بن الخطاب اپنی ہدی ذبح کر رہے تھے، اور کہا: اے امیر المؤمنین، ہم سے گنتی میں غلطی ہوئی، ہم سمجھتے رہے کہ یہ دن عرفہ کا ہے۔ عمر نے کہا: مکہ جاؤ، تم اور جو تمہارے ساتھ ہیں طواف کرو، اور اگر تمہارے پاس ہدی ہو تو اسے ذبح کرو، پھر سر منڈواؤ یا بال کترواؤ اور واپس جاؤ، اور اگلے سال حج کرو اور ہدی دو، اور جو نہ پائے اس پر حج میں تین دن اور واپسی پر سات دن کے روزے ہیں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1430)، سوید (532) اور شیبانی (431) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.516}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/habbar-ibn-al-aswad|ہبار بن الاسود]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]، و[[person/sulayman-ibn-yasar|سلیمان بن یسار]]، و[[place/arafat|عرفات]]۔ ویُبنی علیه فی ابواب [[practice/hajj|حج]]، و[[practice/hady|ہدی]]، و[[practice/sawm-ramadan|صیام رمضان]]۔
+## خلاصہ
+مالک نے سلیمان ابن یاسر سے نفیع سے روایت کی ہے کہ ہبار بن الاسود قربانی کے دن آئے جب عمر بن خطاب اپنی قربانی ذبح کر رہے تھے۔ انہوں نے کہا: اے مومنین کے حکمر، ہم نے انتظار کا وقت گنوا دیا؛ ہم نے سمجھا کہ یہ دن عرفات ہے۔ عمر نے کہا: مکہ جاؤ، اپنے اور اپنے ساتھیوں کے ساتھ طواف کرو، اور اگر ہو تو قربانی ذبح کرو، پھر سر منڈوا یا چھوٹا کرو اور واپس لو۔ اگر سال مخالف ہے تو حج کرو اور تحفے دو۔ اگر تمہیں کوئی نہ ملے تو حج میں تین دن اور واپس آنے پر سات دن روزہ رکھو۔ مصدق نے ذکر کیا ہے کہ اس نے یہ روایت ملک ابو مصعب (1430)، سوید (532)، اور الشیبانی (431) سے کی ہے۔ {cite:muwatta-maruf-1997 p.516}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/habbar-ibn-al-aswad|habbar ibn al aswad]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/sulayman-ibn-yasar|سلیمان بن یاسر]]، و [[place/arafat|عرفات]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hajj|حج]]، و [[practice/hady|hady]]، و [[practice/sawm-ramadan|رمضان کا روزہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1134 میں موجود ہے۔ {cite:muwatta-maruf-1997 1134} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1134}

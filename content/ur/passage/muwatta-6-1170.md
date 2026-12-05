@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1170
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1170.md}
 ---
-## موجز
-عبداللہ بن عمر کہتے ہیں کہ جو شخص بدنہ کی نذر مانے تو اسے دو جوتوں کا قلادہ پہنائے اور اشعار کرے، پھر اسے بیت اللہ کے پاس یا منیٰ میں یوم النحر کو ذبح کرے، اس کے لیے اس کے سوا کوئی جگہ نہیں۔ اور جو اونٹ یا گائے کا جزور ⁦(ذبیحہ)⁩ نذر کرے تو جہاں چاہے ذبح کرے۔ {cite:muwatta-maruf-1997 p.529}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[place/mina|منیٰ]]۔ ویُبنی علیه فی ابواب [[practice/hady|ہدی]]، و[[practice/dhabh|ذبح]]۔
+## خلاصہ
+عبداللہ ابن عمر فرماتے ہیں: جو کوئی لباس کا قسم کھائے، اسے سینڈل پہن کر بال پہنے، پھر قربانی کے دن گھر یا مینا میں ذبح کرے، اور اس کے علاوہ کوئی جگہ نہیں۔ جو بھی اونٹ یا گائے کا وعدہ کرے وہ جہاں چاہے ذبح کر سکتا ہے۔ {cite:muwatta-maruf-1997 p.529}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[place/mina|مونا]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hady|hady]]، و [[practice/dhabh|dhabh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1170 میں موجود ہے۔ {cite:muwatta-maruf-1997 1170} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1170}

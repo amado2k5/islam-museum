@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1181
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1181.md}
 ---
-## موجز
-مالک کہتے ہیں کہ اس جیسی صورت میں مستحب یہ ہے کہ دم بہایا جائے، اور وہ عبداللہ بن عباس کے اس قول سے استدلال کرتے ہیں کہ جو شخص اپنے نسک ⁦(حج کے ارکان)⁩ میں سے کچھ بھول جائے وہ دم بہائے۔ {cite:muwatta-maruf-1997 p.532}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]۔ ویُبنی علیه فی ابواب [[practice/dhabh|ذبح]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+مالک کہتے ہیں کہ ایسے حالات میں خون بہانا مشورہ دیا جاتا ہے، اور وہ عبداللہ ابن عباس کے اس بیان پر انحصار کرتے ہیں کہ جو کوئی اپنی رسومات سے کچھ بھول جائے اسے خون بہانا چاہیے۔ {cite:muwatta-maruf-1997 p.532}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dhabh|dhabh]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1181 میں موجود ہے۔ {cite:muwatta-maruf-1997 1181} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1181}

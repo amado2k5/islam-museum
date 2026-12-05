@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1688
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1688.md}
 ---
-## موجز
-مالک، نافع سے، وہ عبداللہ بن عمر سے روایت کرتے تھے کہ جب آدمی اپنی بیوی کو طلاق دے اور وہ تیسرے حیض کے خون میں داخل ہو جائے تو وہ اس سے اور وہ اس سے جدا ہو گئے۔ مالک نے کہا: ہمارے ہاں یہی معمول ہے۔ {cite:muwatta-maruf-1997 p.91}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/nafi-al-madani|نافع المدنی]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/talaq|الطلاق]]۔
+## خلاصہ
+مالک نے عبداللہ ابن عمر سے نفیع سے روایت کی کہ وہ کہا کرتے تھے کہ اگر مرد اپنی بیوی کو طلاق دے اور وہ تیسری حیض کے بعد خون میں داخل ہو جائے تو وہ اس سے خارج ہو جاتی ہے اور اس سے الگ ہو جاتی ہے۔ مالک نے فرمایا: یہ ہمارے خیال میں ہے۔ {cite:muwatta-maruf-1997 p.91}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talaq|talaq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1688 میں موجود ہے۔ {cite:muwatta-maruf-1997 1688} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1688}

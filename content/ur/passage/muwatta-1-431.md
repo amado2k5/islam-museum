@@ -2,10 +2,15 @@
 id: passage/muwatta-1-431
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-431.md}
 ---
-## موجز
-ایک اثر جو مالک ہشام بن عروہ سے روایت کرتے ہیں کہ ان کے والد عروہ صحرا میں بغیر آڑ کے نماز پڑھتے تھے؛ یہ باب سترۃ المصلی فی السفر میں ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.223}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/urwa-ibn-al-zubayr|عروہ بن الزبیر]]، و[[person/hisham-ibn-urwa|ہشام بن عروہ]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+ملک کی روایت میں ہشام بن اروہ سے ایک روایت ہے کہ ان کے والد عرووہ صحرا میں بغیر سترا کے نماز پڑھتے تھے؛ یہ سفر کے دوران نماز پڑھنے والے کے لیے ایک ستارہ کے باب میں ہے۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ روایت مالک، ابو مصعب اور سوید سے سنائی ہے۔ {cite:muwatta-maruf-1997 p.223}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/urwa-ibn-al-zubayr|اروہ ابن الزبیر]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,431 ہے۔ {cite:muwatta-maruf-1997 1.431} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.431}

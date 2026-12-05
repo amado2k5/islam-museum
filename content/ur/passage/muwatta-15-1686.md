@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1686
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1686.md}
 ---
-## موجز
-مالک، نافع اور زید بن اسلم سے، وہ سلیمان بن یسار سے روایت کرتے ہیں کہ احوص شام میں فوت ہوا جب اس کی بیوی تیسرے حیض کے خون میں داخل ہوئی، جبکہ اس نے اسے طلاق دی تھی۔ تو معاویہ بن ابی سفیان نے زید بن ثابت کو خط لکھ کر اس بارے میں پوچھا، تو زید نے انہیں لکھا: جب وہ تیسرے حیض کے خون میں داخل ہو جائے تو وہ اس سے جدا ہو گئی اور وہ اس سے، نہ وہ اس کی میراث پائے گا اور نہ وہ اس کی۔ {cite:muwatta-maruf-1997 p.90}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/nafi-al-madani|نافع المدنی]]، و[[person/zayd-ibn-aslam|زید بن اسلم]]، و[[person/sulayman-ibn-yasar|سلیمان بن یسار]]، و[[person/muawiya-ibn-abi-sufyan|معاویہ بن ابی سفیان]]، و[[person/zayd-ibn-thabit|زید بن ثابت]]۔ ویُبنی علیه فی ابواب [[concept/talaq|الطلاق]]۔
+## خلاصہ
+مالک نے نفیع اور زید بن اسلم سے سلیمان بن یسار سے روایت کی کہ الاحواس شام میں اس وقت فوت ہوا جب اس کی بیوی تیسری حیض سے خون میں داخل ہوئی، اور اس نے اس سے طلاق لے لی تھی۔ معاویہ بن ابی سفیان نے زید بن ثابت کو اس بارے میں پوچھا، زید نے لکھا کہ اگر وہ تیسری حیض سے خون میں داخل ہو جائے تو اسے انکار کر دیا جائے گا، اور وہ اس سے نہ وراثت پائے گی نہ وراثت میں۔ {cite:muwatta-maruf-1997 p.90}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/sulayman-ibn-yasar|سلیمان بن یاسر]]، و [[person/muawiya-ibn-abi-sufyan|معاویہ ابن ابی سفیان]]، و [[person/zayd-ibn-thabit|زید بن ثابت]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talaq|talaq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1686 میں موجود ہے۔ {cite:muwatta-maruf-1997 1686} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1686}

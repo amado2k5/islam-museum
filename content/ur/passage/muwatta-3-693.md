@@ -2,10 +2,15 @@
 id: passage/muwatta-3-693
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-693.md}
 ---
-## موجز
-مالک کا قول: جو مال کسی شخص کے پاس تجارت کے لیے ہو اور اس میں سے اس کے مالک کو کچھ نقد نہ ملے جس میں زکات واجب ہو، تو وہ سال کا ایک مہینہ اس کے لیے مقرر کرے جس میں وہ اپنے پاس موجود تجارتی سامان کی قیمت لگائے اور اپنے پاس موجود نقد یا سونا چاندی گن لے، پھر جب یہ سب اس مقدار کو پہنچ جائے جس میں زکات واجب ہوتی ہے تو زکات دے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.347} {cite:muwatta-maruf-1997 p.348}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/zakat|زکات]]۔
+## خلاصہ
+مالک کے لیے ایک بیان: جو بھی دولت کسی کے پاس تجارت کے لیے ہے اور جو اس کے مالک کو زکات نہیں دیتا، وہ سال کا ایک مہینہ مخصوص کرتا ہے جس میں وہ اپنے تجارتی اخراجات خرچ کر سکتا ہے اور اپنی نقدی یا غیر نقدی گنی سکتا ہے۔ جب یہ سب اس رقم تک پہنچ جائے جس پر زکات واجب الادا ہے تو زکات واجب ہے۔ محقق نے ذکر کیا کہ اس نے یہ ملک ابو مصعب سے روایت کی۔ {cite:muwatta-maruf-1997 p.347} {cite:muwatta-maruf-1997 p.348}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat|زکات]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 693 میں موجود ہے۔ {cite:muwatta-maruf-1997 693} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 693}

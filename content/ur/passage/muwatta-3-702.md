@@ -2,10 +2,15 @@
 id: passage/muwatta-3-702
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-702.md}
 ---
-## موجز
-مالک کا قول: اسی طرح عربی اونٹ اور بختی اونٹ صدقے میں ان کے مالک پر اکٹھے کیے جائیں گے، کیونکہ وہ سب اونٹ ہیں؛ اگر عربی اونٹ زیادہ ہوں اور صرف ایک اونٹ واجب ہو تو عربی اونٹوں میں سے لیا جائے گا، اور اگر بختی زیادہ ہوں تو ان میں سے لیا جائے گا، اور اگر دونوں برابر ہوں تو جس سے چاہے۔ محقق ذکر کرتے ہیں کہ ابو مصعب نے اسے مالک سے «في الصدقة» کے قول تک روایت کیا۔ {cite:muwatta-maruf-1997 p.352}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[practice/zakat|زکات]]۔
+## خلاصہ
+مالک کا بیان: اسی طرح، اونٹ، خدا باپ اور خوش نصیب اونٹ، خیرات میں متحد ہیں کیونکہ وہ سب اونٹ ہیں۔ اگر خدا باپ زیادہ ہو اور صرف ایک اونٹ واجب ہو، تو وہ خدا والد سے لیتا ہے؛ اگر اونٹ زیادہ خوش نصیب ہوں تو وہ ان سے لیتا ہے۔ اگر وہ برابر ہوں تو جو چاہے۔ تصدیق کرنے والا ذکر کرتا ہے کہ ابو مصعب نے یہ کہانی مالک سے لے کر "صدقے" کے فقرے تک بیان کی۔ {cite:muwatta-maruf-1997 p.352}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat|زکات]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 702 میں موجود ہے۔ {cite:muwatta-maruf-1997 702} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 702}

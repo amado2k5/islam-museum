@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1287
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1287.md}
 ---
-## موجز
-مالک یحییٰ بن سعید سے روایت کرتے ہیں کہ انہیں عبادہ بن الولید بن عبادہ بن الصامت نے اپنے والد سے، انہوں نے اپنے دادا سے خبر دی کہ انہوں نے رسول اللہ سے سننے اور ماننے پر بیعت کی، تنگی اور آسانی میں، خوشی اور ناپسندیدگی میں، اور اس بات پر کہ وہ امر کے اہل سے جھگڑا نہ کریں، اور جہاں بھی ہوں حق بات کہیں یا اس پر قائم رہیں۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر کے نزدیک یہ سند موطأ کے جمہور راویوں کے ہاں صحیح ہے، اور قعنبی نے اسے عبادہ بن الصامت سے، باپ کے ذکر کے بغیر، روایت کیا ہے۔ {cite:muwatta-maruf-1997 p.573}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/ubada-ibn-al-walid-ibn-ubada|عبادہ بن الولید بن عبادہ]]، و[[person/ubada-ibn-al-samit|عبادہ بن الصامت]]۔ ویُبنی علیه فی ابواب [[practice/jihad|جہاد]]۔
+## خلاصہ
+مالک یحییٰ ابن سعید سے روایت کرتے ہیں کہ عبادہ بن ولید بن عبادة بن السامت نے اپنے والد سے دادا سے کہا کہ انہوں نے رسول اللہ سے بیعت کی ہے کہ وہ آسانی اور مصیبت میں، مشکلات اور مشکلات میں سنیں گے اور اطاعت کریں گے، اور اس معاملے میں لوگوں سے بحث نہیں کریں گے، اور جہاں بھی ہوں سچ بولیں یا قائم رہیں گے۔ تصدیق کنندہ کا ذکر ہے کہ ابن عبد البر نے اس زنجیر کو المواتہ کے زیادہ تر روایوں کے مطابق درست سمجھا، اور القنبی نے یہ سلسلہ عبادہ ابن السامت سے بیان کیا بغیر والد کا ذکر کیے۔ {cite:muwatta-maruf-1997 p.573}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/ubada-ibn-al-walid-ibn-ubada|ubada ibn al walid ibn ubada]]، و [[person/ubada-ibn-al-samit|عبادة ابن السامت]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/jihad|jihad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1287 میں موجود ہے۔ {cite:muwatta-maruf-1997 1287} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1287}

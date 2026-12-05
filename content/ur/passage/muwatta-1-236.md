@@ -2,10 +2,15 @@
 id: passage/muwatta-1-236
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-236.md}
 ---
-## موجز
-ایک اثر جو مالک عبداللہ بن دینار سے روایت کرتے ہیں، باب العمل فی الجلوس فی الصلاۃ میں: ایک شخص عبداللہ بن عمر کے پہلو میں نماز پڑھ رہا تھا، جب وہ چوتھی رکعت میں بیٹھا تو اس نے پالتی مار کر بیٹھا اور پاؤں موڑ لیے، تو نماز کے بعد ابن عمر نے اس پر اعتراض کیا، تو اس شخص نے کہا کہ وہ ایسا کرتا ہے، تو ابن عمر نے جواب دیا کہ وہ ایسا اس لیے کرتا ہے کیونکہ اسے تکلیف ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور محمد بن الحسن نے روایت کیا۔ {cite:muwatta-maruf-1997 p.142} {cite:muwatta-maruf-1997 p.143}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/abdallah-ibn-dinar|عبداللہ بن دینار]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+ملک کی روایت عبداللہ ابن دینار سے، نماز میں بیٹھنے کے عمل کے باب میں: ایک شخص عبداللہ بن عمر کے ساتھ نماز پڑھتا تھا، اور جب وہ چوتھی بجے بیٹھا تو اس نے ٹانگیں کراس کر لیں۔ ابن عمر نے نماز کے بعد اس پر تنقید کی، تو اس نے کہا کہ اس نے کیا، جس پر ابن عمر نے جواب دیا کہ وہ شکایت کر رہا تھا۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ قصہ مالک، ابو مضرب، سوید، اور محمد بن الحسن سے روایت کی۔ {cite:muwatta-maruf-1997 p.142} {cite:muwatta-maruf-1997 p.143}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,236 ہے۔ {cite:muwatta-maruf-1997 1.236} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.236}

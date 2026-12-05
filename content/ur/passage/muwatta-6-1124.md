@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1124
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1124.md}
 ---
-## موجز
-مالک، نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ انہوں نے کہا: جس نے بدنہ ہدیہ کیا پھر وہ گم ہو گیا یا مر گیا، تو اگر وہ نذر کا تھا تو اس کا بدل دے، اور اگر نفلی تھا تو اگر چاہے بدل دے اور اگر چاہے تو چھوڑ دے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1218)، سوید ⁦(527م)⁩ اور یحییٰ بن بکیر نے بیہقی کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.513}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]۔ ویُبنی علیه فی ابواب [[practice/hady|ہدی]]، و[[concept/nadhr|نذر]]۔
+## خلاصہ
+مالک نے یہ لفظ نافع سے عبداللہ ابن عمر سے بیان کیا ہے، جنہوں نے فرمایا: جو کوئی جسم عطا کرے اور پھر وہ گم ہو جائے یا مر جائے، اگر وہ عہد ہو تو اسے بدل سکتا ہے؛ اگر مرضی ہو تو اسے بدل سکتا ہے؛ اگر چاہے تو چھوڑ سکتا ہے۔ مصدق میں ذکر ہے کہ اس نے یہ روایت مالک، ابو مصعب (1218)، سوید ⁦(527 عیسوی)⁩ اور یحییٰ ابن بقییر سے بیان کی ہے، جیسا کہ البیحقی میں بیان کیا گیا ہے۔ {cite:muwatta-maruf-1997 p.513}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hady|hady]]، و [[concept/nadhr|nadhr]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1124 میں موجود ہے۔ {cite:muwatta-maruf-1997 1124} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1124}

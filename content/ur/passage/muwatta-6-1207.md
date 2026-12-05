@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1207
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1207.md}
 ---
-## موجز
-نافع کہتے ہیں کہ لوگ گمان کرتے ہیں کہ عمر بن الخطاب کچھ آدمی بھیجتے جو لوگوں کو عقبہ کے پیچھے سے منیٰ میں داخل کرتے۔ {cite:muwatta-maruf-1997 p.542}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/nafi-al-madani|نافع المدنی]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[place/mina|منیٰ]]۔
+## خلاصہ
+نفعی کہتے ہیں کہ وہ دعویٰ کرتے ہیں کہ عمر بن خطاب عقبہ کے پیچھے سے لوگوں کو لانے کے لیے آدمی بھیجتے تھے۔ {cite:muwatta-maruf-1997 p.542}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[place/mina|مونا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1207 میں موجود ہے۔ {cite:muwatta-maruf-1997 1207} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1207}

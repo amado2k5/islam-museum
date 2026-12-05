@@ -2,10 +2,15 @@
 id: passage/muwatta-8-1378
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-8-1378.md}
 ---
-## موجز
-مالک نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ وہ کہتے تھے: جس نے قسم کھائی اور اسے پختہ کیا، پھر قسم توڑ دی، تو اس پر ایک غلام آزاد کرنا یا دس مسکینوں کو لباس دینا لازم ہے۔ اور جس نے قسم کھائی اور اسے پختہ نہ کیا، پھر قسم توڑ دی، تو اس پر دس مسکینوں کو کھانا کھلانا لازم ہے، ہر مسکین کو ایک مد گندم۔ اور جو نہ پائے تو اس پر تین دن کے روزے ہیں۔ {cite:muwatta-maruf-1997 p.615}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-08-nudhur|الموطأ، كتاب النذور والأيمان]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/nafi-al-madani|نافع المدنی]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/kaffara|کفارہ]]۔
+## خلاصہ
+مالک نے عبداللہ ابن عمر سے نفیع سے روایت کی ہے کہ وہ کہتے تھے: جو کوئی قسم کھائے اور اس کی تصدیق کرے اور پھر اسے توڑے، اسے غلام کو آزاد کرنا ہوگا یا دس محتاجوں کو کپڑے پہنانا ہوں گے۔ جو قسم کھائے لیکن اس کی تصدیق نہ کرے اور اسے توڑے، اسے دس غریبوں کو کھلانا ہوگا، ہر محتاج کو گندم کا مٹی کھلانا ہوگا۔ جو اسے نہ ڈھونڈ سکے اسے تین دن روزہ رکھنا ہوگا۔ {cite:muwatta-maruf-1997 p.615}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-08-nudhur|المواطہ، عہد و عہد کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/kaffara|kaffara]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1378 میں موجود ہے۔ {cite:muwatta-maruf-1997 1378} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1378}

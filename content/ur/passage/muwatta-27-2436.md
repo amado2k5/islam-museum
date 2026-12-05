@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2436
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2436.md}
 ---
-## موجز
-مالک کا قول: ہمارے ہاں غلاموں کے اعتراف کے بارے میں متفقہ معاملہ یہ ہے کہ ان میں سے جو کسی ایسی چیز کا اعتراف کرے جس میں حد یا جسمانی سزا ہو، تو اس کا اعتراف اس پر جائز ہے، اور اس پر یہ تہمت نہیں لگائی جائے گی کہ وہ اپنے آپ پر یہ کام کرے۔ اور رہا وہ جو ایسی بات کا اعتراف کرے جو اس کے آقا پر قرض بنے، تو اس کا اعتراف اس کے آقا پر جائز نہیں۔ {cite:muwatta-maruf-1997 p.405} {cite:muwatta-maruf-1997 p.406}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/sariqa|سرقہ]]۔
+## خلاصہ
+مالک نے فرمایا: ہم نے غلاموں کے اعتراف کے بارے میں اتفاق کیا ہے کہ جو شخص اپنے جسم پر سزا اور سزا کے تابع کسی چیز کا اعتراف کرتا ہے، اس کا اعتراف جائز ہے اور اس پر یہ الزام نہیں لگایا جاتا۔ جہاں تک ان میں سے جو اپنے مالک پر جرمانہ ہونے والی چیز کا اعتراف کرتا ہے، اس کا اعتراف مالک کے لیے جائز نہیں۔ {cite:muwatta-maruf-1997 p.405} {cite:muwatta-maruf-1997 p.406}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/sariqa|sariqa]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2436 میں موجود ہے۔ {cite:muwatta-maruf-1997 2436} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2436}

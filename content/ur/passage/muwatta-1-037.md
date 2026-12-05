@@ -2,10 +2,15 @@
 id: passage/muwatta-1-037
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-037.md}
 ---
-## موجز
-یحییٰ بن محمد بن طحلاء سے مالک کا روایت کردہ اثر، عثمان بن عبدالرحمن سے کہ ان کے والد عبدالرحمن بن عثمان التیمی نے انہیں بتایا کہ انہوں نے عمر بن الخطاب کو دیکھا کہ وہ اپنی ازار کے نیچے کی جگہ پانی سے دھو رہے تھے، یعنی پانی سے استنجا کر رہے تھے؛ یہ باب العمل فی الوضوء میں ہے۔ محقق ذکر کرتے ہیں کہ یحییٰ اور محمد بن الحسن کی روایت «أنه سمع» ہے، اور ابو مصعب کی روایت «أنه رأى» ہے جو زیادہ صحیح اور واضح ہے۔ {cite:muwatta-maruf-1997 p.53}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/yahya-ibn-muhammad-ibn-tahla|یحییٰ بن محمد بن طحلاء]]۔ ویُبنی علیه فی ابواب [[concept/tahara|الطہارۃ]]۔
+## خلاصہ
+ملک نے یحییٰ ابن محمد بن طہلہ سے عثمان بن عبدالرحمن سے روایت کی ہے کہ ان کے والد عبدالرحمن بن عثمان التیمی نے انہیں بتایا کہ انہوں نے عمر بن خطاب کو اپنے لباس کے نیچے پانی سے دھوتے دیکھا، یعنی انہوں نے خود کو پانی سے پاک کیا؛ یہ وضو کے باب میں ہے۔ تصدیق کنندہ کا ذکر ہے کہ یحییٰ اور محمد بن الحسن کی روایت 'کہ انہوں نے سنا' ہے اور ابو مصعب کی روایت 'جو اس نے دیکھی' سب سے مستند اور واضح ہے۔ {cite:muwatta-maruf-1997 p.53}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/yahya-ibn-muhammad-ibn-tahla|yahya ibn muhammad ibn tahla]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tahara|پاکیزگی]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.37 ہے۔ {cite:muwatta-maruf-1997 1.37} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.37}

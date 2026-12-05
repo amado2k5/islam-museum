@@ -2,10 +2,15 @@
 id: passage/muwatta-26-2357
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-26-2357.md}
 ---
-## موجز
-مالک کا قول: آزادی کی وصیت تدبیر سے مختلف ہے، اور سنت نے ان دونوں کے درمیان فرق کیا ہے۔ اور اگر وصیت تدبیر کی مانند ہوتی تو ہر وصیت کرنے والا اپنی وصیت بدلنے کی قدرت نہ رکھتا، اور وہ اپنے مال میں سے وہ چیز روک لیتا جس سے وہ فائدہ نہ اٹھا سکتا۔ {cite:muwatta-maruf-1997 p.372}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-26-mudabbar|الموطأ، كتاب المدبر]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/tadbir|تدبیر]]، و[[concept/wasiyya|وصیت]]۔
+## خلاصہ
+انہوں نے فرمایا: آزادی کی وصیت انتظامیہ کے خلاف ہے، اور سنت اس میں فرق کرتی ہے۔ اگر وصیت انتظامیہ کی طرح ہو، تو ہر وصیت کنندہ اپنی وصیت کو تبدیل نہیں کر سکتا اور اپنی دولت سے وہ چیز روک لیتا جس سے اسے فائدہ نہ ہوتا۔ {cite:muwatta-maruf-1997 p.372}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-26-mudabbar|الموطا، کتاب المدبر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tadbir|tadbir]]، و [[concept/wasiyya|wasiyya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 2357 ہے۔ {cite:muwatta-maruf-1997 2357} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2357}

@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2294
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2294.md}
 ---
-## موجز
-مالک نے اس مکاتب کے بارے میں کہا جو اپنے غلام کو مکاتب بنائے: اس میں غور کیا جائے گا؛ اگر اس کا ارادہ اپنے غلام کے ساتھ رعایت کرنا تھا، جو اس کی تخفیف کے لیے معروف ہو، تو یہ جائز نہیں، اور اگر اس نے مال کے لیے اور اپنی کتابت میں مدد کے لیے مکاتب بنایا تو یہ جائز ہے۔ {cite:muwatta-maruf-1997 p.345} {cite:muwatta-maruf-1997 p.346}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]۔
+## خلاصہ
+مالک نے 'مکتاب' میں کہا کہ وہ اپنے خادم کو لکھتا ہے: وہ اس پر غور کرتا ہے؛ اگر وہ اپنے خادم کے لیے جانبداری کا ارادہ رکھتا ہے تو یہ جائز نہیں۔ لیکن اگر وہ اسے خط لکھتا ہے اور اسے خط لکھنے کے لیے پیسہ اور مدد مانگتا ہے تو یہ اس کے لیے جائز ہے۔ {cite:muwatta-maruf-1997 p.345} {cite:muwatta-maruf-1997 p.346}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2294 میں موجود ہے۔ {cite:muwatta-maruf-1997 2294} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2294}

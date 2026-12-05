@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2376
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2376.md}
 ---
-## موجز
-مالک، یحییٰ بن سعید سے، وہ سعید بن المسیب سے روایت کرتے ہیں کہ انہیں پہنچا کہ نبی نے قبیلہ اسلم کے ایک شخص سے، جسے ہزال کہا جاتا تھا، فرمایا: اگر تم اسے اپنی چادر میں چھپا لیتے تو تمہارے لیے بہتر ہوتا۔ محقق ذکر کرتے ہیں کہ مالک کی روایت میں یہ حدیث مرسل ہے، جیسا کہ ان کے اکثر راویوں کے ہاں ہے، اور اس کے موصول طرق صحیحین میں ابو ہریرہ اور جابر کی حدیث سے ہیں، اور ہزال کے قصے کے دوسرے طرق ان کے نزدیک صحیح نہیں۔ {cite:muwatta-maruf-1997 p.381} {cite:muwatta-maruf-1997 p.382}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/hazzal-al-aslami|ہزال الاسلمی]]۔ ویُبنی علیه فی ابواب [[concept/rajm|رجم]]۔
+## خلاصہ
+مالک نے یحییٰ ابن سعید سے سعید بن المسیب سے روایت کی کہ انہوں نے سنا کہ نبی نے اسلام کے ایک شخص حزال سے فرمایا: اگر تم نے اسے اپنی چادر سے ڈھانپ لیا ہوتا تو تمہارے لیے بہتر ہوتا۔ مصدق کا ذکر ہے کہ مالک کی روایت میں حدیث ایک گروہ راویوں نے اس سے منتقل کی ہے، اور دونوں صحیحوں میں اس کی جڑی ہوئی زنجیریں ابو ہریرہ اور جابر کی ہیں، اور ہزل کی کہانی کی دیگر زنجیریں ان کے مطابق مستند نہیں ہیں۔ {cite:muwatta-maruf-1997 p.381} {cite:muwatta-maruf-1997 p.382}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/hazzal-al-aslami|hazzal al aslami]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/rajm|rajm]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ اس کے ریکارڈز 2376 میں موجود ہے۔ {cite:muwatta-maruf-1997 2376} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2376}

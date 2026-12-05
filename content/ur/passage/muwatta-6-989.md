@@ -2,10 +2,15 @@
 id: passage/muwatta-6-989
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-989.md}
 ---
-## موجز
-مالک نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ عمر بن الخطاب نے فرمایا: اپنے حج اور عمرے کے درمیان فرق رکھو، کیونکہ یہ تمہارے کسی ایک کے حج کے لیے زیادہ کامل ہے اور اس کے عمرے کے لیے بھی زیادہ کامل، کہ وہ حج کے مہینوں کے سوا عمرہ کرے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1127)، سوید، اور طحاوی کے ہاں ابن وہب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.465} {cite:muwatta-maruf-1997 p.466}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع، آزاد کردہ غلام ابن عمر]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[practice/umrah|عمرہ]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+مالک نے عبداللہ بن عمر کی نافع سے روایت کی ہے کہ عمر بن خطاب نے فرمایا: اپنی حج اور عمرہ کو الگ کرو، کیونکہ اس سے تم میں سے کسی کا حج مکمل ہو جاتا ہے اور اس کی عمرہ مکمل ہوتی ہے، یعنی وہ عمرہ دوسرے مہینوں میں کرے۔ مصدق نے ذکر کیا ہے کہ اس نے یہ کہانی ملک ابو مصعب (1127)، سوید، اور ابن وہب کے مطابق الطہاوی سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.465} {cite:muwatta-maruf-1997 p.466}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/umrah|umrah]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز میں 989 ہے۔ {cite:muwatta-maruf-1997 989} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 989}

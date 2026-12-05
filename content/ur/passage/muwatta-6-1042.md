@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1042
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1042.md}
 ---
-## موجز
-مالک، نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ انہوں نے فتنے کے زمانے میں عمرہ کے لیے مکہ کی طرف نکلتے ہوئے کہا: اگر مجھے بیت اللہ سے روک دیا گیا تو ہم وہی کریں گے جو ہم نے رسول اللہ کے ساتھ کیا تھا، تو انہوں نے عمرہ کا احرام باندھا، پھر اپنے معاملے پر غور کیا اور کہا: ان دونوں کا حکم ایک ہی ہے۔ پھر اپنے ساتھیوں کو گواہ بنا کر کہا کہ انہوں نے عمرے کے ساتھ حج بھی واجب کر لیا ہے، پھر آگے بڑھے یہاں تک کہ بیت اللہ پہنچ گئے، ایک ہی طواف کیا اور اسے کافی سمجھا، اور قربانی کا جانور بھیجا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1173) اور اسماعیل بن ابی اویس نے بخاری (1813) کے ہاں اور دیگر نے روایت کیا۔ {cite:muwatta-maruf-1997 p.484}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]، و[[person/muhammad|محمد]]، و[[person/al-bukhari|محمد بن إسماعيل البخاری]]۔ ویُبنی علیه فی ابواب [[practice/qiran|قِران]]، و[[practice/tawaf|طواف]]، و[[practice/hady|ہدی]]۔
+## خلاصہ
+مالک نے عبداللہ بن عمر سے نفع کی روایت کی ہے کہ جب وہ مکہ گئے اور آزمائش کے دوران عمرہ کے لیے نکلے: اگر تم گھر سے منہ موڑ لو گے تو ہم وہی کریں گے جیسا ہم نے رسول اللہ کے ساتھ کیا۔ انہوں نے عمرہ کیا، پھر اپنے معاملے میں غور کیا اور کہا: صرف ایک نے ان کا حکم دیا۔ پھر انہوں نے اپنے صحابہ کو گواہی دی کہ انہوں نے عمرہ کے ساتھ حج واجب کیا، پھر وہ گھر پہنچے، ایک طواف کیا، اور اسے فائدہ مند اور تحفہ دار پایا۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ کہانی ملک ابو مصعب (1173)، اسماعیل ابن ابی عویس (البخاری (1813)، اور دیگر سے روایت کی۔ {cite:muwatta-maruf-1997 p.484}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/muhammad|محمد]]، و [[person/al-bukhari|محمد بن اسماعیل البخاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/qiran|qiran]]، و [[practice/tawaf|tawaf]]، و [[practice/hady|hady]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1042 میں موجود ہے۔ {cite:muwatta-maruf-1997 1042} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1042}

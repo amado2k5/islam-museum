@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1885
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1885.md}
 ---
-## موجز
-مالک نے کہا: غذائی اجناس اور سالن میں سے جو چیزیں مختلف ہوں اور ان کا اختلاف ظاہر ہو، تو ان میں سے بعض کو بعض کے بدلے اندازے سے ہاتھوں ہاتھ خریدنے میں کوئی حرج نہیں۔ اگر مدت آ جائے تو اس میں کوئی بھلائی نہیں۔ اور اندازے سے ایسا خریدنا ویسا ہی ہے جیسے ان میں سے بعض کو سونے یا چاندی کے بدلے اندازے سے خریدا جائے، کیونکہ تم گندم چاندی کے بدلے اندازے سے خریدتے ہو اور کھجور سونے کے بدلے اندازے سے۔ یہ حلال ہے اور اس میں کوئی حرج نہیں۔ {cite:muwatta-maruf-1997 p.175}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/bay|البیع]]، و[[concept/riba|الربا]]۔
+## خلاصہ
+مالک نے فرمایا: اور چاہے خوراک اور انسانوں کے بارے میں اختلاف ہو، اور اس میں واضح فرق ہو، اس میں سے کچھ چیز بڑی مقدار میں ہاتھ ہاتھ میں خریدنے میں کوئی حرج نہیں۔ اگر یہ پختہ ہو جائے تو اس میں کوئی بھلائی نہیں۔ بڑی مقدار میں خریدنا ایسے ہے جیسے سونے اور کاغذ سے کچھ حصہ بڑی مقدار میں خریدنا، کیونکہ آپ گندم کاغذ سے بڑی مقدار میں اور کھجور سونے سے بڑی مقدار میں خریدتے ہیں۔ یہ جائز اور جائز ہے۔ {cite:muwatta-maruf-1997 p.175}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/bay|bay]]، و [[concept/riba|riba]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 1885 میں موجود ہے۔ {cite:muwatta-maruf-1997 1885} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1885}

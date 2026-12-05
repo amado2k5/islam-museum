@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1494
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1494.md}
 ---
-## موجز
-مالک کو پہنچا کہ سعید بن المسیب نے کہا: عمر بن الخطاب نے فرمایا: عورت کا نکاح اس کے ولی کی اجازت کے بغیر نہ ہو، یا اس کے گھر والوں میں سے صاحبِ رائے کی اجازت کے بغیر، یا حاکم کی اجازت کے بغیر۔ {cite:muwatta-maruf-1997 p.29}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک روایت کرتے ہیں کہ انہوں نے سعید بن المسیب سے سنا کہ انہوں نے کہا: عمر بن خطاب نے فرمایا: عورت صرف اپنے سرپرست، اپنے خاندان کے کسی رائے رکھنے والے شخص یا حکمران کی اجازت سے شادی کی جاتی ہے۔ {cite:muwatta-maruf-1997 p.29}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1494 میں موجود ہے۔ {cite:muwatta-maruf-1997 1494} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1494}

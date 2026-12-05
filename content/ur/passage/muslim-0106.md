@@ -2,10 +2,15 @@
 id: passage/muslim-0106
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-0106.md}
 ---
-## موجز
-کتاب الایمان میں ابو ذر کی روایت: نبی نے یہ بات تین بار پڑھی، تو ابو ذر نے کہا: «خائب و خاسر ہوئے، یا رسول اللہ، وہ کون ہیں؟» آپ نے ان کے نام لیے: جو تکبر سے اپنا ازار لٹکائے، جو احسان جتا کر ہی دیتا ہے، اور جو جھوٹی قسم کھا کر اپنا مال بیچتا ہے۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-dharr-al-ghifari|ابو ذر غفاری]]۔
+## خلاصہ
+صحیح مسلم کی کتاب ایمان میں ابو ذر کی روایت؛ انہوں نے اسے تین بار پڑھا، اور ابو ذر نے فرمایا: وہ مایوس اور گمراہ ہو گئے، اے رسول اللہ کون ہیں؟ انہوں نے ان کا نام رکھا: وہ جو اپنے لباس میں غرور کرتے ہیں، جو صرف ہم سے دیتے ہیں، اور جو جھوٹے قسم کھا کر اپنی مال کی فروخت کرتے ہیں۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-dharr-al-ghifari|ابو ذر الغفاری]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-muslim|صحیح مسلم]]، اور اس کا حوالہ ان کے ریکارڈز 106 میں موجود ہے۔ {cite:sahih-muslim 106} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-muslim 106} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-muslim 106}

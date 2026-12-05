@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1918
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1918.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ ابن شہاب سے، وہ ابو بکر بن عبدالرحمن بن الحارث بن ہشام سے، اور ابو مسعود انصاری سے روایت کرتے ہیں کہ رسول اللہ نے کتے کی قیمت، بدکار عورت کی اجرت، اور کاہن کی حلوان ⁦(رشوت)⁩ سے منع فرمایا۔ بدکار عورت کی اجرت وہ ہے جو عورت زنا پر لیتی ہے، اور کاہن کی حلوان اس کی رشوت ہے جو اس لیے دی جائے کہ وہ کہانت کرے۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر نے یحییٰ کے نسخے میں «وعن أبی مسعود» کو وہم قرار دیا، اور حدیث ابو بکر عن ابی مسعود کے طریق سے محفوظ ہے۔ {cite:muwatta-maruf-1997 p.185} {cite:muwatta-maruf-1997 p.186}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و[[person/abu-bakr-ibn-abd-al-rahman-ibn-al-harith-ibn-hisham|ابو بکر بن عبدالرحمن بن الحارث بن ہشام]]، و[[person/abu-masud-al-badri|ابو مسعود البدری]]۔ ویُبنی علیه فی ابواب [[concept/bay|البیع]]۔
+## خلاصہ
+یحییٰ مالک سے ابن شہاب سے ابو بکر بن عبدالرحمن ابن الحارث ابن ہشام اور ابو مسعود الانصاری سے روایت کرتے ہیں کہ رسول اللہ نے کتے کی قیمت، طوائف کی جہیز، اور فال گیر کی مٹھاس کو حرام قرار دیا۔ طوائف کی جہیز وہ ہے جو عورت اسے کے بدلے دیتی ہے، فال گیر کی مٹھاس اس کی رشوت ہے، اور جو قیاس آرائی کی بنیاد پر دی جاتی ہے۔ تصدیق کنندہ میں ذکر ہے کہ ابن عبدالبار نے یحییٰ کے ورژن میں "اور ابو مسعود سے" کے جملے کو ایک فریب سمجھا، اور یہ حدیث ابو بکر سے ابو مسعود سے محفوظ ہے۔ {cite:muwatta-maruf-1997 p.185} {cite:muwatta-maruf-1997 p.186}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و [[person/abu-bakr-ibn-abd-al-rahman-ibn-al-harith-ibn-hisham|abu bakr ibn abd al rahman ibn al harith ibn hisham]]، و [[person/abu-masud-al-badri|ابو مسعود البدری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1918 میں موجود ہے۔ {cite:muwatta-maruf-1997 1918} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1918}

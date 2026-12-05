@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1255
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1255.md}
 ---
-## موجز
-مالک کہتے ہیں کہ جو محرم ناک یا بغل کے بال نوچے، یا جسم پر نورہ ⁦(دوا)⁩ لگائے، یا ضرورت کے تحت سر کے زخم کی جگہ سے بال منڈوائے، یا پچھنے لگوانے کی جگہ کی گدی کے بال منڈوائے، نادانستہ یا لاعلمی میں، تو ان سب میں اس پر فدیہ ہے، اور اس کے لیے مناسب نہیں کہ پچھنے لگوانے کی جگہ کے بال منڈوائے۔ {cite:muwatta-maruf-1997 p.559}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ ویُبنی علیه فی ابواب [[concept/kaffara|کفارہ]]، و[[practice/halq|حلق]]، و[[practice/hijama|پچھنے]]، و[[practice/ihram|احرام]]۔
+## خلاصہ
+مالک فرماتے ہیں کہ جو بھی ناک یا بغلوں سے بال نکالے، جسم کو روشنی سے رنگے، بغیر شال کے سر منڈوائے، یا احرام میں بھول یا جہالت میں پردے کی جگہ پر پیٹھ منڈوائے، اسے اس سب کے لیے فدیہ ادا کرنا چاہیے، اور اس کے لیے پردے کی جگہ منڈوانے مناسب نہیں۔ {cite:muwatta-maruf-1997 p.559}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/kaffara|kaffara]]، و [[practice/halq|halq]]، و [[practice/hijama|hijama]]، و [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1255 میں موجود ہے۔ {cite:muwatta-maruf-1997 1255} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1255}

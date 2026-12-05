@@ -2,10 +2,15 @@
 id: passage/muwatta-1-114
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-114.md}
 ---
-## موجز
-ابو النضر مولیٰ عمر بن عبیداللہ سے، وہ ابو سلمہ بن عبدالرحمن بن عوف سے مالک کا روایت کردہ اثر، باب واجب الغسل اذا التقى الختانان میں: ابو سلمہ نے عائشہ سے پوچھا کہ کیا چیز غسل واجب کرتی ہے؟ تو انہوں نے اسے اس شرمگاہ سے تشبیہ دی جو مرغوں کی بانگ سنتی ہے تو اس کے ساتھ بولنے لگتی ہے، پھر بتایا کہ غسل اس وقت واجب ہے جب ختنہ گاہ ختنہ گاہ سے گزر جائے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے، ابن وہب نے طحاوی کے ہاں مختصراً، اور عبدالرزاق، محمد بن الحسن اور یحییٰ بن بکیر نے بیہقی کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.90} {cite:muwatta-maruf-1997 p.91}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/aisha|عائشہ بنت ابی بکر]]، و[[person/abu-salama-ibn-abd-al-rahman|ابو سلمہ بن عبدالرحمن]]، و[[person/abu-al-nadr-salim-ibn-abi-umayya|ابو النضر سالم بن ابی امیہ]]۔ ویُبنی علیه فی ابواب [[concept/tahara|الطہارۃ]]۔
+## خلاصہ
+ملک کی روایت ابو الندر، عمر بن عبیداللہ کے آزاد کردہ آدمی، ابو سلمہ بن عبدالرحمن بن عوف سے روایت کی گئی ہے، جس میں اس وقت غزل کی ذمہ داری کے بارے میں ہے جب ختنہ دو ختنہ سے ملے: ابو سلمہ نے عائشہ سے پوچھا کہ غزل کی ضرورت کیا ہے، تو اس نے اسے اس چوزے سے تشبیہ دی جو مرغوں کی بانگ اور چیخنے کی آواز سنتا ہے۔ پھر انہوں نے جواب دیا کہ اگر ختنہ ختنہ سے زیادہ ہو تو غصل واجب ہے۔ تصدیق کنندہ نے ذکر کیا کہ اس نے یہ مختصر طور پر مالک، ابو مضرب، ابن وہب کے مطابق الطہاوی، اور عبدالرزاق، محمد بن الحسن، اور یحییٰ بن بقییر سے کہا، جیسا کہ البیحقی نے بیان کیا۔ {cite:muwatta-maruf-1997 p.90} {cite:muwatta-maruf-1997 p.91}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/aisha|عائشہ بنت ابی بکر]]، و [[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و [[person/abu-al-nadr-salim-ibn-abi-umayya|abu al nadr salim ibn abi umayya]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tahara|پاکیزگی]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1,114 میں موجود ہے۔ {cite:muwatta-maruf-1997 1.114} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.114}

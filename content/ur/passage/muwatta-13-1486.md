@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1486
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-13-1486.md}
 ---
-## موجز
-مالک کہتے ہیں: اسی میں سے یہ بھی ہے کہ پھوپھی اور اس کا بھتیجا، یا بھتیجی اور اس کا چچا، فوت ہو جائیں اور معلوم نہ ہو کہ ان میں سے کون پہلے مرا، تو اگر معلوم نہ ہو کہ کون پہلے مرا تو چچا کو بھتیجی سے کچھ وراثت نہیں ملے گی، اور نہ بھتیجے کو اپنی پھوپھی سے کچھ ملے گا۔ {cite:muwatta-maruf-1997 p.25}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-13-faraid|الموطأ، کتاب الفرائض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/faraid|الفرائض]]۔
+## خلاصہ
+مالک یہ بھی کہتا ہے کہ والدہ کی خالہ اور اس کا بھتیجا، یا بھانجی اور اس کا چچا فوت ہو جاتے ہیں، اور یہ معلوم نہیں کہ ان میں سے کون پہلے فوت ہوا۔ اگر وہ نہیں جانتا کہ ان میں سے کون پہلے فوت ہوا، تو چچا کو اپنی بھانجی سے کچھ نہیں ملتا، اور بھتیجا اپنی والد کی خالہ سے کچھ نہیں وراثت میں پاتا۔ {cite:muwatta-maruf-1997 p.25}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-13-faraid|الموطع، کتاب وراثتی قوانین]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/faraid|faraid]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1486 میں موجود ہے۔ {cite:muwatta-maruf-1997 1486} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1486}

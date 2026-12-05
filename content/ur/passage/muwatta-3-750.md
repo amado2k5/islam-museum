@@ -2,10 +2,15 @@
 id: passage/muwatta-3-750
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-750.md}
 ---
-## موجز
-مالک کا قول: ترکاریوں اور سبزیوں میں سے کسی میں بھی صدقہ نہیں، اور ان کی قیمتوں میں بھی جب انہیں بیچا جائے صدقہ نہیں، یہاں تک کہ ان قیمتوں پر بیچنے کے دن سے سال گزر جائے اور مالک اس کی قیمت وصول کر لے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.372}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/zakat|زکاۃ]]، و[[concept/hawl|حول]]۔
+## خلاصہ
+مالک کے لیے ایک بیان: تمام اناج صدقہ نہیں ہوتے، اور نہ ہی ان کی قیمتوں میں، جب تک کہ سال ان کی قیمت سے تجاوز نہ کر لے اور مالک قیمت وصول نہ کرے۔ تصدیق کنندہ نے کہا کہ اس نے یہ ملک ابو مصعب سے روایت کی۔ {cite:muwatta-maruf-1997 p.372}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat|زکات]]، و [[concept/hawl|hawl]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز میں 750 ہے۔ {cite:muwatta-maruf-1997 750} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 750}

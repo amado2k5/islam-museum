@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2136
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2136.md}
 ---
-## موجز
-مالک کا قول: ہمارے ہاں اس بات میں کوئی اختلاف نہیں کہ جو شخص لونڈی یا کوئی جانور بیچے جس کے پیٹ میں بچہ ہو، تو وہ بچہ خریدار کا ہے، خواہ خریدار نے شرط لگائی ہو یا نہ لگائی ہو۔ پس کھجور جانور کی مانند نہیں، اور پھل ماں کے پیٹ کے بچے کی مانند نہیں۔ مالک کہتے ہیں: اور اس کی ایک دلیل یہ ہے کہ لوگوں میں یہ رواج ہے کہ آدمی کھجور کا پھل رہن رکھتا ہے، کھجور کا درخت نہیں، اور لوگوں میں سے کوئی غلام یا جانور کے پیٹ کا بچہ رہن نہیں رکھتا۔ {cite:muwatta-maruf-1997 p.272} {cite:muwatta-maruf-1997 p.273}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/rahn|رہن]]، و[[concept/bay|بیع]]۔
+## خلاصہ
+مالک نے فرمایا: جس بات پر ہمارا کوئی اختلاف نہیں ہے وہ یہ ہے کہ جو کوئی بچہ یا کوئی چیز ایسے جانور سے بیچتا ہے جس کے پیٹ میں جنین ہو، وہ جنین خریدار کا ہے، چاہے خریدار شرط رکھے یا نہ کرے۔ لہٰذا کھجور کے درخت جانوروں کی طرح نہیں ہوتے، اور نہ ہی پھل ماں کے رحم میں جنین کی طرح ہوتے ہیں۔ مالک نے کہا: یہ بھی واضح کرتا ہے کہ یہ لوگوں کے حکم کا معاملہ ہے کہ آدمی کھجور کے پھل کو گروی رکھے، نہ کہ کھجور کے درختوں کا، اور کوئی بھی اپنی ماں کے پیٹ میں غلاموں یا جانوروں کے بچے کو گروی نہیں رکھتا۔ {cite:muwatta-maruf-1997 p.272} {cite:muwatta-maruf-1997 p.273}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/rahn|rahn]]، و [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2136 میں موجود ہے۔ {cite:muwatta-maruf-1997 2136} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2136}

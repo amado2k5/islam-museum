@@ -2,17 +2,17 @@
 id: passage/wahidi-s060-a013-r3
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/wahidi-s060-a013-r3.md}
 ---
 
-## Summary
-al-Mumtahina 60:13 کے سببِ نزول پر الواحدی کی روایت — «اسباب نزول القرآن» ⁦(دار الاصلاح 1992، شاملة 11314)⁩۔
+## خلاصہ
+ان کا قول بلند ہے: "اے ایمان والوں، ایسے لوگوں کو دوست نہ بناؤ جن پر اللہ نے غصہ کیا ہو" — اور یہ اس معاملے پر الوحیدی کی کتاب "اسماع نزل القرآن" میں ظاہر ہوتا ہے:
 
-The verse, in al-Wahidi's heading: «يا أيها الذين آمنوا لا تتولوا قوما غضب الله عليهم».
+{13}۔ غریب مسلمانوں کے بارے میں نازل ہوا جو یہودیوں کو مسلمانوں کی خبر دیتے تھے اور ان کے ساتھ رہتے تھے تاکہ وہ ان کے پھلوں سے فائدہ اٹھائیں، لیکن اللہ نے انہیں اس سے منع کر دیا۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/asbab-nuzul-wahidi|"قرآن کے نزول کی وجوہات" از الوحیدی]]، سورۃ الممتازینہ، آیت 13۔ آیت [[passage/quran-60-13|60-13]].
 
-{13}. نزلت في ناس من فقراء المسلمين كانوا يخبرون اليهود بأخبار المسلمين ويواصلونهم فيصيبون بذلك من ثمارهم، فنهاهم الله عن ذلك.
-
-## Place in the museum
-ماخذ: [[work/asbab-nuzul-wahidi|الواحدی کی اسباب نزول القرآن]]۔ آیت: [[passage/quran-60-13|قرآن 60-13]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/asbab-al-nuzul-wahidi|قرآن کے نزول کی وجوہات ⁦(وحی کی وجوہات)⁩]]، اور اس کا حوالہ ان کے ریکارڈز 60:13 میں موجود ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 60:13} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 60:13}

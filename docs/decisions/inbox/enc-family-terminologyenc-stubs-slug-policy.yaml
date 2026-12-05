@@ -1,0 +1,15 @@
+id: enc-family-terminologyenc-stubs-slug-policy
+lane: "enc-family"
+class: "process"
+modality: "website"
+question: "How are ids minted for the stub records of TerminologyEnc terms that matched no museum record?"
+options:
+  - "Ids from the standard Latin transliteration of the Arabic term, collisions and homonyms resolved against existing ids and aliases, reserved names through safe_slug"
+  - "Ids from the English gloss"
+evidence:
+  - "Existing concept, person and place ids in the repo are transliterations (riba, ijtihad, salat-al-janaza, ahl-al-bayt); English glosses such as reward or horizon collide with other Arabic terms and ids are immutable."
+  - "A rule-based transliterator was tried first (scripts/harvest/enc-family/translit.py): the site's vowel marks are inconsistent and it produced unusable slugs (thawb, anm, burhn); the slugs were therefore made from the Arabic term by Sonnet subagents in 10 batches of at most 200, checked for format, reserved names and collisions."
+verdict: "Founder, in chat, 5 December 2026 (relayed by the orchestrator session): proceed with ids from the standard Latin transliteration of the Arabic term, never an English gloss; collisions and homonyms resolved against existing ids and aliases; reserved names through safe_slug; the stubs packet is made checkable and verified by a different agent."
+rationale: "Stable, recognisable ids that match the repo's convention; stubs are leads, records are written later from sources."
+reversibility: "Not reversible once records exist (ids are immutable; renames go through aliases); the stub file itself is append-only and each line can be removed before a record is written."
+source: "enc-family coordinator, 2026-12-05"

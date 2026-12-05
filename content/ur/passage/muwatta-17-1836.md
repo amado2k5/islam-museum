@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1836
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1836.md}
 ---
-## موجز
-مالک سے پوچھا گیا کہ آدمی باغ کے مالک سے تازہ کھجور خریدتا ہے اور اسے ایک دینار پیشگی دیتا ہے، تو اگر باغ کی کھجوریں ختم ہو جائیں تو اس کا کیا حق ہے؟ مالک نے کہا: باغ کے مالک سے حساب کیا جائے گا، پھر وہ اس سے دینار کا جو باقی ہے وہ لے لے۔ اگر اس نے دو تہائی دینار کی تازہ کھجوریں لیں تو اس کے لیے باقی ایک تہائی دینار ہوگا۔ اور اگر اس نے تین چوتھائی دینار کی کھجوریں لیں تو باقی چوتھائی لے لے، یا وہ دونوں آپس میں راضی ہو جائیں۔ {cite:muwatta-maruf-1997 p.154}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/salaf|السلف]]۔
+## خلاصہ
+مالک سے اس شخص کے بارے میں پوچھا گیا جو دیوار کے مالک سے کھجور خریدتا ہے اور اسے دینار دیتا ہے۔ اگر تاریخ ختم ہو جائے تو اس کے پاس کیا ہوگا؟ مالک نے فرمایا: دیوار کا مالک جوابدہ ہے، پھر وہ اس سے باقی دینار لے لیتا ہے۔ اگر اس نے تازہ دینار کا دو تہائی لیا تو اس نے باقی ماندہ دینار کا ایک تہائی لیا۔ اگر اس نے تازہ دینار کا تین چوتھائی لیا تو وہ باقی چوتھائی دینار لے لیتا، یا وہ آپس میں طے کر لیتے۔ {cite:muwatta-maruf-1997 p.154}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/salaf|salaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1836 میں موجود ہے۔ {cite:muwatta-maruf-1997 1836} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1836}

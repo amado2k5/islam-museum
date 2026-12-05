@@ -2,10 +2,15 @@
 id: passage/muwatta-6-982
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-982.md}
 ---
-## موجز
-مالک سے پوچھا گیا کہ مکہ کے علاوہ کسی اور کا شخص حج کے مہینوں میں عمرے کے لیے مکہ میں داخل ہوا، اور اس کا ارادہ تھا کہ حج کا احرام باندھنے تک مکہ میں ٹھہرے: کیا وہ متمتع ہے؟ انہوں نے کہا: ہاں، وہ متمتع ہے اور اہل مکہ کی مانند نہیں، اگرچہ وہ قیام کا ارادہ رکھتا ہو، کیونکہ وہ مکہ میں داخل ہوا اور مکہ والوں میں سے نہیں، اور ہدی یا روزہ انہی پر ہے جو مکہ کے باشندے نہ ہوں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1112) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.463}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[place/mecca|مکہ المکرمہ]]۔ ویُبنی علیه فی ابواب [[practice/umrah|عمرہ]]، و[[practice/hady|ہدی]]۔
+## خلاصہ
+مالک سے ایک ایسے شخص کے بارے میں پوچھا گیا جو مکہ سے نہیں تھا اور حج کے مہینوں میں عمرہ کے لیے مکہ آیا تھا، اور حج کے قیام تک مکہ میں رہنے کا ارادہ رکھتا تھا: کیا وہ حج کے رہائشی ہیں؟ انہوں نے کہا: ہاں، وہ مکتوٹو ⁦(عارضی نماز)⁩ ہیں، مکہ کے لوگوں کی طرح نہیں، چاہے وہ رہنا چاہتے ہوں کیونکہ وہ مکہ میں داخل ہوئے ہیں اور وہاں کے لوگوں میں نہیں ہیں۔ قربانی یا روزہ صرف ان لوگوں کے لیے ہے جو مکہ سے نہیں ہیں۔ تصدیق کنندہ نے ذکر کیا ہے کہ انہوں نے یہ ملک ابو مصعب (1112) سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.463}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[place/mecca|مکہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/umrah|umrah]]، و [[practice/hady|hady]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 982 میں موجود ہے۔ {cite:muwatta-maruf-1997 982} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 982}

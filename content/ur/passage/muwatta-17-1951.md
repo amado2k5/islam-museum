@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1951
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1951.md}
 ---
-## موجز
-یحییٰ نے کہا: مالک نے کہا: ہمارے ہاں اس پر اتفاق ہے کہ جو شخص کسی شہر سے کپڑا ⁦(بز)⁩ خریدے، پھر اسے کسی اور شہر لے جا کر مرابحہ ⁦(معلوم نفع)⁩ پر بیچے، تو اس میں دلالوں کی اجرت، تہ کرنے یا باندھنے کی اجرت، اور خرچ شمار نہیں کیے جائیں گے، نہ گھر کا کرایہ۔ رہا کپڑے کا اس کی ڈھلائی ⁦(ترسیل)⁩ کا کرایہ، تو وہ اصل قیمت میں شمار ہوگا، لیکن اس پر نفع شمار نہیں ہوگا، إلا یہ کہ بیچنے والا اس سے وہ سب جان لے جو اس سے سودا کر رہا ہے، پھر جب وہ اسے جان کر اس پر نفع لیں تو اس میں کوئی حرج نہیں۔ {cite:muwatta-maruf-1997 p.198}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/murabaha|المرابحہ]]۔
+## خلاصہ
+یحییٰ روایت کرتے ہیں کہ مالک نے فرمایا: ہمارے الباز کے معاملے میں جو بات طے ہوئی ہے وہ یہ ہے کہ ایک شخص اسے ایک شہر میں خریدتا ہے، پھر دوسرے شہر کو پیش کرتا ہے اور مرابحہ کے لیے بیچ دیتا ہے۔ وہ اس میں دلالوں کی اجرت، تہہ کرنے کی اجرت، کھینچنے، اخراجات اور گھر کے کرایہ کو شمار نہیں کرتا۔ جہاں تک الباز کے کرایہ کا تعلق ہے، وہ اصل قیمت شمار ہوتا ہے، اور کوئی فائدہ اس وقت تک نہیں گنتا جب تک کہ بیچنے والا اس سب کی اطلاع نہ دے۔ اگر وہ اس سب سے فائدہ اٹھا کر جان لیں تو اس میں کوئی حرج نہیں۔ {cite:muwatta-maruf-1997 p.198}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/murabaha|murabaha]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1951 میں موجود ہے۔ {cite:muwatta-maruf-1997 1951} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1951}

@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2536
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-29-2536.md}
 ---
-## موجز
-مالک، یحییٰ بن سعید سے، وہ عمرو بن شعیب سے روایت کرتے ہیں کہ بنو مدلج کے ایک شخص قتادہ نے اپنے بیٹے کو تلوار سے مارا تو اس کی پنڈلی پر لگی، اس کے زخم سے خون بہہ گیا اور وہ مر گیا۔ سراقہ بن جعشم عمر بن الخطاب کے پاس آئے اور ان سے یہ ذکر کیا، تو عمر نے کہا: قدید کے پانی پر ایک سو بیس اونٹ گن لو، یہاں تک کہ میں تمہارے پاس آؤں۔ جب وہ آئے تو عمر نے ان میں سے تیس حقہ، تیس جذعہ اور چالیس خلفہ لیے، پھر کہا: مقتول کا بھائی کہاں ہے؟ اس نے کہا: میں حاضر ہوں۔ عمر نے کہا: یہ لے لو، کیونکہ رسول اللہ نے فرمایا: قاتل کے لیے کچھ نہیں۔ {cite:muwatta-maruf-1997 p.438} {cite:muwatta-maruf-1997 p.439}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-29-uqul|الموطأ، كتاب العقول]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/amr-ibn-shuayb|عمرو بن شعیب]]، و[[person/qatada-al-mudlaji|قتادہ المدلجی]]، و[[person/suraqa-ibn-jushum|سراقہ بن جعشم]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/diya|دیت]]۔
+## خلاصہ
+مالک نے یحییٰ ابن سعید سے عمرو بن شعیب سے روایت کی کہ بنی مدلج کے ایک شخص جس کا نام قتادہ تھا، نے اپنے بیٹے کو تلوار سے کاٹا، اس کی ٹانگ پر وار کی، اور وہ زخم سے خون بہا کر فوت ہو گیا۔ سراقا بن جعتم عمر بن خطاب کے پاس آئے اور ان سے یہ بات سنائی۔ عمر نے کہا: قادید کے پانی پر ایک سو بیس اونٹ گنو جب تک میں تمہارے پاس نہ آؤں۔ جب وہ پہنچے تو انہوں نے تیس کھر، تیس زین اور چالیس گھڑ سوار لیے، پھر کہا: مقتول کا بھائی کہاں ہے؟ انہوں نے کہا: میں یہاں ہوں۔ انہوں نے کہا: انہیں لے لو، کیونکہ رسول اللہ نے فرمایا: قاتل کے لیے کچھ نہیں۔ {cite:muwatta-maruf-1997 p.438} {cite:muwatta-maruf-1997 p.439}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-29-uqul|المواطہ، ذہنوں کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/amr-ibn-shuayb|amr ibn shuayb]]، و [[person/qatada-al-mudlaji|qatada al mudlaji]]، و [[person/suraqa-ibn-jushum|suraqa ibn jushum]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/diya|diya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2536 میں موجود ہے۔ {cite:muwatta-maruf-1997 2536} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2536}

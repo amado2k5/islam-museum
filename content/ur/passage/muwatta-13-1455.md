@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1455
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-13-1455.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ یحییٰ بن سعید سے روایت کرتے ہیں کہ انہیں پہنچا کہ معاویہ بن ابی سفیان نے زید بن ثابت کو خط لکھ کر دادا کے بارے میں پوچھا؛ تو زید بن ثابت نے انہیں لکھا: تم نے مجھے لکھ کر دادا کے بارے میں پوچھا ہے، واللہ اعلم، اور یہ وہ معاملہ ہے جس کا فیصلہ صرف امراء یعنی خلفاء کرتے تھے، اور تم سے پہلے کے دو خلفاء کے پاس میں موجود رہا ہوں، وہ ایک بھائی کے ساتھ دادا کو نصف دیتے تھے، اور دو بھائیوں کے ساتھ تہائی۔ اور اگر بھائی زیادہ ہوں تو وہ تہائی میں کمی نہ کرتے۔ {cite:muwatta-maruf-1997 p.11}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-13-faraid|الموطأ، کتاب الفرائض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/muawiya-ibn-abi-sufyan|معاویہ بن ابی سفیان]]، و[[person/zayd-ibn-thabit|زید بن ثابت]]۔ ویُبنی علیه فی ابواب [[concept/faraid|الفرائض]]۔
+## خلاصہ
+یحییٰ نے مالک سے یحییٰ ابن سعید سے روایت کی کہ اس نے سنا کہ معاویہ بن ابی سفیان نے زید بن ثابت کو دادا کے بارے میں پوچھا۔ زید بن ثابت نے اسے لکھا، کہا، 'تم نے مجھے دادا کے بارے میں پوچھا۔' اور اللہ بہتر جانتا ہے۔ یہ وہ بات تھی جس پر صرف شہزادے، یعنی خلیفہ، فیصلہ کرتے تھے۔ تم سے پہلے دو خلیفہ موجود تھے، انہوں نے اسے آدھا حصہ ایک بھائی کے ساتھ اور ایک تہائی دونوں کو دیا۔ اگر بہت سے بھائی تھے تو وہ تیسرے سے کٹوتی نہیں کرتے تھے۔ {cite:muwatta-maruf-1997 p.11}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-13-faraid|الموطع، کتاب وراثتی قوانین]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/muawiya-ibn-abi-sufyan|معاویہ ابن ابی سفیان]]، و [[person/zayd-ibn-thabit|زید بن ثابت]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/faraid|faraid]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1455 میں موجود ہے۔ {cite:muwatta-maruf-1997 1455} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1455}

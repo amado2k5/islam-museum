@@ -2,10 +2,15 @@
 id: passage/muwatta-3-694
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-694.md}
 ---
-## موجز
-مالک کا قول جس پر سامان کی زکات کا باب ختم ہوتا ہے: مسلمانوں میں جو تجارت کرے اور جو تجارت نہ کرے، دونوں برابر ہیں؛ ان پر ہر سال صرف ایک ہی صدقہ ہے، خواہ انہوں نے تجارت کی ہو یا نہ کی ہو۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.348}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[practice/zakat|زکات]]۔
+## خلاصہ
+مالک کو زکات کے باب کے اختتام پر ایک کہاوت: چاہے مسلمان تجارت کرے یا نہ کرے، اس کا حق برابر ہے، وہ ہر سال صرف ایک صدقہ کا مقروض ہے، چاہے وہ تجارت کرے یا نہ کرے۔ تصدیق کنندہ نے ذکر کیا کہ اس نے یہ ملک ابو مصعب سے روایت کی۔ {cite:muwatta-maruf-1997 p.348}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat|زکات]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 694 میں موجود ہے۔ {cite:muwatta-maruf-1997 694} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 694}

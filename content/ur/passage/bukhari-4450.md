@@ -2,10 +2,15 @@
 id: passage/bukhari-4450
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/bukhari-4450.md}
 ---
-## موجز
-کتاب المغازی میں عائشہ کی روایت: مرض میں نبی کا اپنی ازواج کے درمیان گردش کرنا، ان کا عائشہ کے ہاں ٹھہرنے کی اجازت دینا، اور آپ کی وفات ان کی گود اور سینے کے درمیان ہوئی۔ اور عبدالرحمن بن ابی بکر کا مسواک، جو نرم کی گئی اور وہ آپ کے منہ میں داخل ہونے والی آخری چیز تھی۔ وفات کے تفصیلی نصوص میں سب سے نفیس۔ {cite:sahih-al-bukhari}
 
-## موضعه في المتحف
-مصدره [[work/sahih-al-bukhari|صحیح البخاری]]۔ یذکر [[person/aisha|عائشہ بنت ابی بکر]]، و[[person/abd-al-rahman-ibn-abi-bakr|عبدالرحمن بن ابی بکر]]، و[[event/death-of-the-prophet|وفاتِ نبی]]۔
+## خلاصہ
+کتاب المغازی میں؛ عائشہ کی روایت ہے جس میں نبی کی بیماری میں کردار اور ان کے ساتھ رہنے کی اجازت دی، اور ان کی موت کے درمیان جادو اور قتل کے درمیان، اور 'ساواک، عبدالرحمن ابن ابی بکر، جو ان کے منہ میں آخری تھے' کے بارے میں ہیں۔ موت کے سب سے تفصیلی متون میں سے ایک۔ {cite:sahih-al-bukhari}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-al-bukhari|صحیح بخاری]]. ذکر [[person/aisha|عائشہ بنت ابی بکر]]، و [[person/abd-al-rahman-ibn-abi-bakr|عبدالرحمن ابن ابی بکر]]، و [[event/death-of-the-prophet|پیغمبر کی موت]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-al-bukhari|صحیح بخاری]]، اور اس کا حوالہ اس کے ریکارڈز 4450 میں موجود ہے۔ {cite:sahih-al-bukhari 4450} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-al-bukhari 4450} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-al-bukhari 4450}

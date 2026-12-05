@@ -2,10 +2,15 @@
 id: passage/muwatta-26-2351
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-26-2351.md}
 ---
-## موجز
-مالک کا قول: اسی طرح اگر کوئی شخص حاملہ لونڈی خریدے تو لونڈی اور اس کے پیٹ کا بچہ اسی کا ہے جس نے اسے خریدا، خواہ اس نے شرط لگائی ہو یا نہ لگائی ہو۔ اور بیچنے والے کے لیے جائز نہیں کہ پیٹ کے بچے کو مستثنیٰ کرے، کیونکہ یہ دھوکا ہے جو اس کی قیمت کم کرتا ہے، اور وہ نہیں جانتا کہ وہ اسے ملے گا یا نہیں۔ پس یہ اس شخص کی مانند ہے جو ماں کے پیٹ میں بچہ بیچے، اور یہ جائز نہیں۔ {cite:muwatta-maruf-1997 p.370}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-26-mudabbar|الموطأ، كتاب المدبر]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔
+## خلاصہ
+مالک نے فرمایا: اسی طرح، اگر مرد کسی غلام کو حاملہ ہونے کے دوران خرید لے تو نوزائیدہ اور اس کے پیٹ میں جو کچھ ہے وہ خریدار کا ہوگا، چاہے وہ شرط رکھے یا نہ کرے۔ بیچنے والے کے لیے یہ جائز نہیں کہ وہ اس کے پیٹ میں موجود چیز کو خارج کرے، کیونکہ یہ ایک ایسا گھر ہے جو اپنی قیمت سے ادائیگی کرتا ہے اور نہیں جانتا کہ قیمت اس تک پہنچے گی یا نہیں؛ وہ ایسے ہے جیسے اس نے اپنی ماں کے پیٹ میں بچہ بیچا ہو، اور یہ جائز نہیں۔ {cite:muwatta-maruf-1997 p.370}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-26-mudabbar|الموطا، کتاب المدبر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ اس کے ریکارڈز 2351 میں موجود ہے۔ {cite:muwatta-maruf-1997 2351} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2351}

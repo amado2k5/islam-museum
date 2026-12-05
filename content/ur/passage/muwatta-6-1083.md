@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1083
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1083.md}
 ---
-## موجز
-مالک کا قول: اگر کوئی شخص نہ جانتا ہو کہ اس کا آخری عمل بیت اللہ کا طواف ہونا چاہیے، یہاں تک کہ وہ روانہ ہو جائے، تو میں اس پر کچھ لازم نہیں سمجھتا، الا یہ کہ وہ قریب ہو تو واپس آ کر بیت اللہ کا طواف کرے، پھر جب اس نے افاضہ کر لیا ہو تو روانہ ہو۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1446) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.497}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[practice/tawaf|طواف]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+مالک کے لیے ایک کہاوت: اگر کوئی شخص نہ جانتا کہ اس کا آخری عمل گھر کے گرد چکر لگا کر اسے روکتا ہے، تو میں نے اس پر کچھ نہیں دیکھا سوائے اس کے کہ وہ قریب ہے، اس لیے وہ واپس آ کر گھر کا چکر لگاتا اور اگر پہلے ہی چلا چکا ہوتا تو چلا جاتا۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ ملک ابو مصعب (1446) سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.497}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/tawaf|tawaf]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1083 میں موجود ہے۔ {cite:muwatta-maruf-1997 1083} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1083}

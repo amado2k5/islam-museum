@@ -2,10 +2,15 @@
 id: passage/muslim-2587
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-2587.md}
 ---
-## موجز
-صحیح مسلم کے کتاب البر کے باب تحریم الکلام میں ابو ہریرہ کی روایت: ایک چھوٹا سا عدل کا اصول جو گالی کا گناہ اس کی ابتدا کرنے والے پر ڈالتا ہے، جب تک دوسرا حد سے تجاوز نہ کرے۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]۔
+## خلاصہ
+ابو ہریرہ کی روایت جو صحیح مسلم سے کتاب راستبازی میں تقریر کی ممانعت کے باب میں ہے؛ انصاف کا ایک چھوٹا سا اصول ہے جو توہین کرنے کے گناہ کو شروع کرنے والے پر تقسیم کرتا ہے جب تک کہ دوسرا شخص اس سے زیادہ نہ ہو جو اسے مرتکب کرتا ہو۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-muslim|صحیح مسلم]]، اور اس کا حوالہ ان کے ریکارڈز میں 2587 ہے۔ {cite:sahih-muslim 2587} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-muslim 2587} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-muslim 2587}

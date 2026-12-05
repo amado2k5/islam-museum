@@ -2,10 +2,15 @@
 id: passage/bukhari-1343
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/bukhari-1343.md}
 ---
-## موجز
-کتاب الجنائز میں جابر بن عبداللہ کی روایت: احد کے شہداء کو ایک ایک کپڑے میں دو دو کرکے دفن کیا گیا، اور جو قرآن زیادہ جانتا تھا اسے لحد میں آگے رکھا گیا، اور انہیں ان کے خون سمیت بغیر غسل اور بغیر نماز کے دفن کیا گیا۔ یہ شہدائے احد کی فضیلت اور ان کے احکام کے سب سے ثابت نصوص میں سے ہے۔ {cite:sahih-al-bukhari}
 
-## موضعه في المتحف
-مصدره [[work/sahih-al-bukhari|صحیح البخاری]]۔ یذکر [[event/battle-of-uhud|غزوۂ احد]]، و[[person/jabir-ibn-abdullah|جابر بن عبداللہ]]، و[[place/uhud|جبلِ احد]]۔
+## خلاصہ
+کتاب جنازوں میں؛ جابر ابن عبداللہ کی روایت ہے کہ احود کے دو شہداء کو ایک ہی لباس میں دفن کیا گیا، جن میں سے اکثر قرآن کو قبر میں لے کر بغیر نہائے یا نماز کے اپنے خون میں دفن کرتے ہیں۔ وہی ہیں جنہوں نے احود کے شہداء کی فضیلت اور احکامات پر متون مرتب کیے۔ {cite:sahih-al-bukhari}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-al-bukhari|صحیح بخاری]]. ذکر [[event/battle-of-uhud|معرکہ احد]]، و [[person/jabir-ibn-abdullah|جابر بن عبداللہ]]، و [[place/uhud|ماؤنٹ احد]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-al-bukhari|صحیح بخاری]]، اور اس کا حوالہ ان کے ریکارڈز 1343 میں موجود ہے۔ {cite:sahih-al-bukhari 1343} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-al-bukhari 1343} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-al-bukhari 1343}

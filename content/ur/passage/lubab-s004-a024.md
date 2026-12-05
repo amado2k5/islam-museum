@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a024
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/lubab-s004-a024.md}
 ---
 
-## Summary
-an-Nisa 4:24 کے سببِ نزول پر سیوطی کی روایت — «لباب النقول» ⁦(شاملة 2247)⁩۔
+## خلاصہ
+ان کا قول، "نہ پر" — اس ماخذ سے السیوتی کی "لباب النقول فی اسماع النزول" میں ذکر ہے:
 
-The verse, in al-Suyuti's heading: «ولا جناح».
+اور آیت میں کوئی الزام نہیں۔ ابن جریر نے معمر بن سلیمان سے اپنے والد سے روایت کی، جنہوں نے فرمایا: ایک حضرمی نے دعویٰ کیا کہ کینن کے کچھ مرد جہیز عائد کرتے ہیں، پھر شاید ان میں سے کسی کو مشکل پیش آئے، جیسا کہ نازل ہوا۔ تم پر کوئی الزام نہیں کہ تم نے فرض کے بعد جو کچھ طے کیا اس پر کوئی قصور نہیں۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/lubab-al-nuqul-suyuti|"لباب النقول فی اسماع النزول" از السیوتی]]، سورۃ النصٰ، آیت 24۔ آیت [[passage/quran-4-24|4-24]].
 
-ولا جناح الآية أخرج ابن جرير عن معمر بن سليمان عن أبيه قال زعم حضرمي أن رجالا كانون يفرضون المهر ثم عسى أن تدرك أحدهم العسرة فنزلت ولا جناح عليكم فيما تراضيتم به من بعد الفريضة
-
-## Place in the museum
-ماخذ: [[work/lubab-al-nuqul-suyuti|سیوطی کی «لباب النقول فی اسباب النزول»]]۔ آیت: [[passage/quran-4-24|قرآن 4-24]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/lubab-al-nuqul-suyuti|مکاشفہ کی وجوہات پر باب]]، اور اس کا حوالہ ان کی تواریخ 4:24 میں ملتا ہے۔ {cite:lubab-nuqul-shamela-2247 4:24} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:lubab-nuqul-shamela-2247 4:24}

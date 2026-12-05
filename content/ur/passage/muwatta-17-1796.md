@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1796
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1796.md}
 ---
-## موجز
-مالک نے کہا: ہمارے ہاں اس پر اتفاق ہے کہ جو شخص لونڈی کو اس عیب کی وجہ سے واپس کرے جو اس نے اس میں پایا، اور اس نے اس سے ہم بستری کی ہو: اگر وہ کنواری تھی تو اس پر اس کی قیمت میں جو کمی ہوئی وہ لازم ہے، اور اگر وہ ثیبہ تھی تو اس کے ہم بستری کرنے پر اس پر کچھ لازم نہیں، کیونکہ وہ اس کا ضامن تھا۔ {cite:muwatta-maruf-1997 p.136}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/ayb|العیب]]۔
+## خلاصہ
+مالک نے فرمایا: ہمارا معاہدہ یہ ہے کہ جو کوئی نوزائیدہ کو اس میں کوئی نقص پاتا ہے اور اس نے اسے نقصان پہنچایا ہے، اگر وہ کنواری ہے تو اسے اس کی قیمت کم کرنی ہوگی، لیکن اگر وہ کنواری ہے تو اس پر پہنچنے والے نقصان کی ذمہ داری نہیں کیونکہ وہ اس کا ذمہ دار ہے۔ {cite:muwatta-maruf-1997 p.136}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/ayb|ayb]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1796 میں موجود ہے۔ {cite:muwatta-maruf-1997 1796} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1796}

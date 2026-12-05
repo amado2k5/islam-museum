@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1269
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1269.md}
 ---
-## موجز
-مالک ابراہیم بن ابی عبلہ سے، وہ طلحہ بن عبید اللہ بن کریز سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: شیطان کو کسی دن میں اتنا چھوٹا، اتنا ذلیل، اتنا حقیر اور اتنا غصے والا نہیں دیکھا گیا جتنا وہ عرفہ کے دن ہوتا ہے، اور یہ اس لیے ہے کہ وہ رحمت کے نزول اور بڑے گناہوں سے درگزر دیکھتا ہے، سوائے اس کے جو بدر کے دن دیکھا گیا۔ پوچھا گیا: بدر کے دن اس نے کیا دیکھا؟ فرمایا: اس نے جبریل کو فرشتوں کو صف بندی کرتے دیکھا۔ محقق ذکر کرتے ہیں کہ یہ مرسل ہے۔ {cite:muwatta-maruf-1997 p.564}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/ibrahim-ibn-abi-ablah|ابراہیم بن ابی عبلہ]]، و[[person/talha-ibn-ubaydallah-ibn-kariz|طلحہ بن عبید اللہ بن کریز]]، و[[place/arafat|عرفات]]۔ ویُبنی علیه فی ابواب [[practice/hajj|حج]]۔
+## خلاصہ
+مالک نے ابراہیم بن ابی ابلہ سے طلحہ بن عبید اللہ ابن قریز سے روایت کی ہے کہ رسول اللہ نے فرمایا: شیطان کو کبھی اس دن نہیں دیکھا گیا جب وہ اس سے چھوٹا، زیادہ شکست خوردہ، کم اہم، یا زیادہ غصے میں ہو، دن عرفہ پر۔ یہ صرف اس لیے تھا کہ اس نے رحمت کو نازل ہوتے دیکھا اور اللہ نے بڑے گناہوں کو معاف کیا، سوائے اس کے جو دن بدر کو دیکھا گیا۔ پوچھا گیا: اور اس نے بدر کے دن کیا دیکھا؟ اس نے کہا: کیا اس نے جبرائیل کو فرشتوں کو منتشر کرتے نہیں دیکھا؟ اور تصدیق کرنے والے کا ذکر ہے کہ وہ بھیجا گیا تھا۔ {cite:muwatta-maruf-1997 p.564}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/ibrahim-ibn-abi-ablah|ibrahim ibn abi ablah]]، و [[person/talha-ibn-ubaydallah-ibn-kariz|talha ibn ubaydallah ibn kariz]]، و [[place/arafat|عرفات]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1269 میں موجود ہے۔ {cite:muwatta-maruf-1997 1269} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1269}

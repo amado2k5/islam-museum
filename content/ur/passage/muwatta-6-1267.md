@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1267
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1267.md}
 ---
-## موجز
-مالک نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ رسول اللہ جب کسی غزوہ، حج یا عمرے سے لوٹتے تو زمین کی ہر بلندی پر تین بار تکبیر کہتے، پھر فرماتے: اللہ کے سوا کوئی معبود نہیں، وہ اکیلا ہے، اس کا کوئی شریک نہیں، بادشاہی اسی کی ہے اور تعریف بھی اسی کی ہے، وہ ہر چیز پر قادر ہے۔ ہم لوٹنے والے، توبہ کرنے والے، عبادت کرنے والے، سجدہ کرنے والے اور اپنے رب کی حمد کرنے والے ہیں۔ اللہ نے اپنا وعدہ سچ کیا، اپنے بندے کی مدد کی، اور اکیلے ہی لشکروں کو شکست دی۔ {cite:muwatta-maruf-1997 p.562}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/nafi-al-madani|نافع المدنی]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[practice/hajj|حج]]، و[[practice/umrah|عمرہ]]، و[[practice/dua|دعا]]۔
+## خلاصہ
+مالک عبداللہ ابن عمر سے نافع سے روایت کرتے ہیں کہ رسول اللہ جب بھی جنگ، حج یا عمرہ سے دور ہوتے، زمین پر ہر عزت کے لیے تین تکبر پڑھتے، پھر کہتے، 'اللہ کے سوا کوئی معبود نہیں، بغیر شریک کے۔ بادشاہی اور تمام حمد اس کے پاس ہیں، اور وہ ہر چیز پر قادر ہے۔ وہ توبہ کرتے ہیں، عبادت کرتے ہیں، ہمارے رب کے سامنے سجدہ کرتے ہیں اور حمد کرتے ہیں۔ اللہ نے اپنا وعدہ پورا کیا، اپنے بندے کی حمایت کی، اور صرف اتحادیوں کو شکست دی۔' {cite:muwatta-maruf-1997 p.562}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hajj|حج]]، و [[practice/umrah|umrah]]، و [[practice/dua|dua]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1267 میں موجود ہے۔ {cite:muwatta-maruf-1997 1267} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1267}

@@ -2,10 +2,15 @@
 id: passage/muwatta-1-243
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-243.md}
 ---
-## موجز
-ایک اثر جو مالک یحییٰ بن سعید الانصاری سے، وہ قاسم بن محمد سے روایت کرتے ہیں کہ عائشہ اسی صیغے سے تشہد پڑھتیں جو پچھلے اثر میں ہے، مگر شہادت سے پہلے «وأشهد» کا اضافہ تھا، محمد کی رسالت کی گواہی کے لیے؛ یہ باب التشہد فی الصلاۃ میں ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور یحییٰ بن بکیر نے بیہقی کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.145}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/aisha|عائشہ بنت ابی بکر]]، و[[person/al-qasim-ibn-muhammad|قاسم بن محمد]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک نے یحییٰ بن سعید الانصاری سے القاسم بن محمد کی روایت کی ہے کہ عائشہ وہی صورت تلاوت کرتی تھیں جو پچھلی روایت میں تھی، جس میں محمد کی گواہی سے پہلے 'اور گواہی دینا' کا اضافہ ہوتا تھا؛ یہ تشاہد کے باب میں ہے۔ تصدیق کنندہ ذکر کرتا ہے کہ انہوں نے یہ روایت ملک ابو مصعب اور یحییٰ بن بقیر سے کی ہے جیسا کہ البیحقی نے روایت کی۔ {cite:muwatta-maruf-1997 p.145}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/aisha|عائشہ بنت ابی بکر]]، و [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,243 ہے۔ {cite:muwatta-maruf-1997 1.243} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.243}

@@ -2,10 +2,15 @@
 id: passage/muwatta-1-372
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-372.md}
 ---
-## موجز
-مالک ابن شہاب سے، وہ سعید بن المسیب سے، وہ ابو ہریرہ سے روایت کرتے ہیں، باب الرخصۃ فی الصلاۃ فی الثوب الواحد میں: ایک سائل نے نبی سے ایک کپڑے میں نماز کے بارے میں پوچھا تو آپ نے استفہام کے انداز میں جواب دیا: کیا تم سب کے پاس دو کپڑے ہیں؟ محقق اسے بخاری (358)، مسلم (2/61)، ابو داؤد (625)، نسائی (2/69)، طحاوی اور بیہقی کے ہاں مالک کے شاگردوں کے طرق سے تخریج کرتے ہیں، اور تمہید (6/363) کا حوالہ دیتے ہیں۔ {cite:muwatta-maruf-1997 p.202} {cite:muwatta-maruf-1997 p.203}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]، و[[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک نے ابن شہاب سے سعید بن المسیب سے ابو ہریرہ سے ایک ہی لباس میں نماز کی رعایت کے باب میں بیان کیا ہے: انہوں نے نبی سے ایک لباس میں نماز کے بارے میں پوچھا، تو انہوں نے سوالیہ انداز میں جواب دیا: یا کیا تم میں سے ہر ایک کے پاس دو لباس ہیں؟ یہ کتاب محقق میں بھی البخاری (358)، مسلم (2/61)، ابو داود (625)، النسائی (2/69)، الطحاوی اور البیحقی کے ساتھ ملک کے صحابہ کی زنجیروں سے روایت کی گئی ہے، اور وہ الطمثید (6/363) کا حوالہ دیتے ہیں۔ {cite:muwatta-maruf-1997 p.202} {cite:muwatta-maruf-1997 p.203}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]]، و [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,372 ہے۔ {cite:muwatta-maruf-1997 1.372} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.372}

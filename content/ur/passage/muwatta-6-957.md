@@ -2,10 +2,15 @@
 id: passage/muwatta-6-957
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-957.md}
 ---
-## موجز
-مالک یحییٰ بن سعید سے روایت کرتے ہیں کہ عمر بن عبدالعزیز عرفہ کے دن منیٰ سے نکلے تو انہوں نے بلند تکبیر سنی، تو انہوں نے پہرہ داروں کو بھیجا کہ وہ لوگوں میں پکاریں: اے لوگو! یہ تلبیہ ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1095) اور سوید (504) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.456}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[place/mina|منیٰ]]، و[[place/arafat|عرفات]]۔ ویُبنی علیه فی ابواب [[concept/talbiya|تلبیہ]]۔
+## خلاصہ
+مالک یحییٰ بن سعید سے روایت کرتے ہیں کہ عمر بن عبدالعزیز عرفات کے دن مینا گئے اور بلند تکبر سنی، تو انہوں نے محافظوں کو لوگوں میں چیخ کر بھیجا: اے لوگو، یہ تلبیہ ہے۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ مالک، ابو مصعب (1095) اور سوید (504) سے روایت کی۔ {cite:muwatta-maruf-1997 p.456}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[place/mina|مونا]]، و [[place/arafat|عرفات]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talbiya|talbiya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 957 میں موجود ہے۔ {cite:muwatta-maruf-1997 957} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 957}

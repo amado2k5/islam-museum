@@ -2,10 +2,15 @@
 id: passage/muwatta-1-054
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-054.md}
 ---
-## موجز
-باب ترک الوضوء مما مست النار کی پہلی حدیث۔ یحییٰ مالک سے، وہ زید بن اسلم سے، وہ عطاء بن یسار سے، وہ عبداللہ بن عباس سے روایت کرتے ہیں: نبی نے بکری کی ران کھائی پھر نماز کے لیے کھڑے ہوئے اور وضو نہیں کیا۔ محقق اسے مالک کے شاگردوں کے طرق سے بخاری (207)، مسلم (1/188)، ابو داؤد (187)، نسائی اور ابن حبان کے ہاں تخریج کرتے ہیں، اور تمہید (3/329) کا حوالہ دیتے ہیں۔ {cite:muwatta-maruf-1997 p.60} {cite:muwatta-maruf-1997 p.61}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abdullah-ibn-abbas|عبداللہ بن عباس]]، و[[person/zayd-ibn-aslam|زید بن اسلم]]، و[[person/ata-ibn-yasar|عطاء بن یسار]]۔ ویُبنی علیه فی ابواب [[practice/wudu|الوضوء]]۔
+## خلاصہ
+باب کی پہلی حدیث ہے جو آگ کو چھونے والی چیزوں سے وضو کی غفلت کے بارے میں ہے۔ یحییٰ نے اسے مالک سے زید بن اسلم سے اور عطا ابن یاسر سے عبداللہ ابن عباس سے بیان کیا ہے: نبی نے بھیڑ کا کندھا کھایا، پھر وضو کیے بغیر نماز کے لیے کھڑے ہو گئے۔ محقق نے یہ حدیث مالک کے صحابہ کی زنجیروں سے بھی بیان کیا ہے جو البخاری (207)، مسلم (1/188)، ابو داؤد (187)، النسائی اور ابن حبان میں ہیں، اور الطمثید (3/329) کا حوالہ دیتے ہیں۔ {cite:muwatta-maruf-1997 p.60} {cite:muwatta-maruf-1997 p.61}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/ata-ibn-yasar|عطا بن یاسر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/wudu|wudu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.54 ہے۔ {cite:muwatta-maruf-1997 1.54} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.54}

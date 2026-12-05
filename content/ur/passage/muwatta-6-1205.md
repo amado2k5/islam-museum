@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1205
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1205.md}
 ---
-## موجز
-مالک کہتے ہیں کہ کسی کے لیے مناسب نہیں کہ جب وہ واپس ہو تو معرس سے گزر جائے یہاں تک کہ اس میں نماز پڑھ لے، اور اگر وہ نماز کے وقت کے سوا وہاں سے گزرے تو ٹھہرے یہاں تک کہ نماز کا وقت ہو، پھر جو چاہے پڑھ لے، کیونکہ انہیں پہنچا کہ رسول اللہ نے اس جگہ پڑاؤ کیا تھا۔ {cite:muwatta-maruf-1997 p.541}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[place/dhu-al-hulayfa|ذو الحلیفہ]]۔ ویُبنی علیه فی ابواب [[practice/salah|نماز]]۔
+## خلاصہ
+مالک فرماتے ہیں کہ اگر شادی کی جگہ بند ہو تو کوئی وہاں سے نہیں گزرے گا، اور اگر وہ نماز کے وقت کے باہر گزرے تو نماز کے جائز ہونے تک کھڑے رہیں اور پھر جو چاہیں پڑھیں، کیونکہ انہیں اطلاع ملی ہے کہ رسول اللہ نے ان کی شادی کر لی ہے۔ {cite:muwatta-maruf-1997 p.541}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[place/dhu-al-hulayfa|ذو الحلیفہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1205 میں موجود ہے۔ {cite:muwatta-maruf-1997 1205} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1205}

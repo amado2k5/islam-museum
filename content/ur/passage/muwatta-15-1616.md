@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1616
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1616.md}
 ---
-## موجز
-مالک کہتے ہیں: ظہار محرم عورتوں سے، رضاعت کی طرف سے ہو یا نسب کی طرف سے، سب برابر ہے۔ {cite:muwatta-maruf-1997 p.69}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/zihar|الظہار]]۔
+## خلاصہ
+مالک اور الزہار کہتے ہیں کہ وہ دونوں محرم ہیں، چاہے دودھ پلانے کی وجہ سے ہوں یا رشتہ داری، برابر سے۔ {cite:muwatta-maruf-1997 p.69}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/zihar|zihar]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]], اور اس کا حوالہ ان کے ریکارڈز 1616 میں موجود ہے۔ {cite:muwatta-maruf-1997 1616} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1616}

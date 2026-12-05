@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2339
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2339.md}
 ---
-## موجز
-مالک نے اس مکاتب کے بارے میں کہا جو اپنا غلام آزاد کرے یا اپنے مال کا کچھ صدقہ کرے، اور اس کے آقا کو مکاتب کے آزاد ہونے تک اس کا علم نہ ہو: یہ اس پر نافذ ہوگا، اور اسے اس سے رجوع کا حق نہیں۔ اور اگر آقا کو مکاتب کے آزاد ہونے سے پہلے علم ہو جائے اور وہ اسے رد کر دے، اور اسے جائز نہ قرار دے، تو اگر مکاتب آزاد ہو جائے اور مال اس کے قبضے میں ہو تو اس پر لازم نہیں کہ وہ اس غلام کو آزاد کرے اور نہ وہ صدقہ نکالے، الا یہ کہ وہ اپنی طرف سے خوشی سے ایسا کرے۔ {cite:muwatta-maruf-1997 p.364}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]۔
+## خلاصہ
+مالک نے 'مکاتب' میں کہا کہ وہ غلام کو آزاد کرتا ہے یا اس کا کچھ پیسہ صدقہ کے طور پر دیتا ہے، اور اس کے مالک کو اس وقت تک معلوم نہیں تھا جب تک اس نے مکاتیب کو آزاد نہیں کیا: یہ اس پر مسلط ہے اور اسے واپس لینے کا حق نہیں۔ اگر مالک مکاتیب کو آزاد کرنے سے پہلے جانتا تھا اور اس نے اجازت نہیں دی، تو اگر اس نے مکاتیب اور اس کے ہاتھ میں موجود رقم کو آزاد کیا تو وہ غلام کو آزاد کرنے یا صدقہ دینے کا پابند نہیں، جب تک کہ وہ خود اپنی مرضی سے نہ کرے۔ {cite:muwatta-maruf-1997 p.364}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2339 میں موجود ہے۔ {cite:muwatta-maruf-1997 2339} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2339}

@@ -2,10 +2,15 @@
 id: passage/muwatta-26-2371
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-26-2371.md}
 ---
-## موجز
-مالک نے اس مدبر کے بارے میں کہا جو کسی شخص کو زخمی کرے، پھر اس کا آقا اسے زخمی کے حوالے کر دے، پھر آقا مر جائے اور اس پر قرض ہو اور اس کے سوا کوئی مال نہ چھوڑے: ورثہ کہیں: ہم اسے زخمی کے حوالے کریں گے، اور قرض والا کہے: میں اس پر اضافہ کرتا ہوں؛ کیونکہ قرض خواہ اگر کچھ زیادہ دے تو وہ اس کا زیادہ حقدار ہے، اور قرض والے سے زخم کی دیت سے زائد مقدار کم کی جائے گی۔ اور اگر وہ کچھ زیادہ نہ دے تو غلام نہیں لیا جائے گا۔ {cite:muwatta-maruf-1997 p.377}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-26-mudabbar|الموطأ، كتاب المدبر]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/tadbir|تدبیر]]۔
+## خلاصہ
+مالک نے المدبر میں فرمایا: اگر وہ کسی کو نقصان پہنچائے اور اس کا مالک اسے زخمی شخص کے حوالے کر دے، تو اس کا مالک اس وقت مر جاتا ہے جب وہ اس کا مقروض ہوتا ہے اور کوئی اور جائیداد نہیں چھوڑتا: وارثوں نے کہا کہ اس نے اسے زخمی شخص کے حوالے کر دیا، اور مقروض نے کہا: میں اس میں اضافہ کرتا ہوں؛ کیونکہ اگر مقروض کچھ جمع کرے تو اس کا زیادہ حق دار ہے، اور مقروض مقروض سے اس حد تک کٹوتی کرتا ہے جتنا کہ وہ زخم کے لیے خون کے پیسے میں اضافہ کرتا ہے۔ اگر وہ کچھ نہ بڑھائے تو غلام نہیں لیا جاتا۔ {cite:muwatta-maruf-1997 p.377}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-26-mudabbar|الموطا، کتاب المدبر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tadbir|tadbir]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2371 میں موجود ہے۔ {cite:muwatta-maruf-1997 2371} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2371}

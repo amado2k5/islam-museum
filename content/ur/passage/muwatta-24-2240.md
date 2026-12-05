@@ -2,10 +2,15 @@
 id: passage/muwatta-24-2240
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-24-2240.md}
 ---
-## موجز
-مالک، نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: جس نے کسی غلام میں اپنا شریک آزاد کیا، اور اس کے پاس اتنا مال ہو جو غلام کی قیمت کو پہنچے، تو اس غلام کی منصفانہ قیمت لگائی جائے، پھر وہ اس کے شریکوں کو ان کا حصہ دے، اور غلام اس پر آزاد ہو جائے گا، ورنہ جتنا اس نے آزاد کیا اتنا ہی آزاد ہوگا۔ {cite:muwatta-maruf-1997 p.323}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-24-itq|الموطأ، كتاب العتق والولاء]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/nafi-al-madani|نافع المدنی]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/itq|عتق]]۔
+## خلاصہ
+مالک نے عبداللہ ابن عمر سے نافع سے روایت کی ہے کہ رسول اللہ نے فرمایا: جو شخص غلام کے ساتھ شریک کو آزاد کرے اور اس کے پاس غلام کے برابر مال ہو، اس کا فیصلہ انصاف کی قیمت سے ہوگا، اس لیے وہ اپنے شریک حیات کو ان کے حصے دیتا ہے اور غلام کو آزاد کرتا ہے؛ ورنہ وہ اس چیز سے آزاد ہو جاتا ہے جو اس نے آزاد کیا ہے۔ {cite:muwatta-maruf-1997 p.323}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-24-itq|المواطہ، آزادی اور وفاداری کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/itq|itq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 2240 ہے۔ {cite:muwatta-maruf-1997 2240} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2240}

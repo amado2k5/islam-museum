@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1966
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1966.md}
 ---
-## موجز
-مالک نے کہا: ہمارے ہاں وہ مکروہ بات جس میں کوئی اختلاف نہیں، یہ ہے کہ کسی شخص کا دوسرے پر مدت کے ادھار پر دین ہو، پھر مطالبہ کرنے والا اس میں سے کچھ معاف کر دے اور مقروض جلدی ادا کر دے۔ ہمارے نزدیک یہ اس شخص کی مانند ہے جو اپنا دین، اس کی مدت پوری ہونے کے بعد، اپنے قرض خواہ پر مؤخر کرے اور قرض خواہ اس کے حق میں اضافہ کر دے۔ مالک نے کہا: یہی خالص سود ہے، اس میں کوئی شک نہیں۔ {cite:muwatta-maruf-1997 p.204} {cite:muwatta-maruf-1997 p.205}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/riba|الربا]]۔
+## خلاصہ
+مالک نے فرمایا: وہ ناپسندیدہ معاملہ جس پر ہمارے درمیان اختلاف نہیں ہے وہ یہ ہے کہ ایک شخص دوسرے شخص کا قرض ایک مقررہ مدت کے لیے دیتا ہے، تو طلبگار اسے ادا کرتا ہے اور مطلوبہ چیز کو جلدی کرتا ہے۔ یہ ایسے ہے جیسے وہ اپنے مخالف سے قرض ادا کرنے میں تاخیر کرے، اور مقروض اپنے حق میں اسے بڑھا دے۔ انہوں نے فرمایا: یہ سود بالکل بے شک ہے۔ {cite:muwatta-maruf-1997 p.204} {cite:muwatta-maruf-1997 p.205}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/riba|riba]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1966 میں موجود ہے۔ {cite:muwatta-maruf-1997 1966} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1966}

@@ -2,10 +2,15 @@
 id: passage/muwatta-2-604
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-2-604.md}
 ---
-## موجز
-باب النہی أن تتبع الجنازة بنار کی پہلی حدیث۔ مالک، ہشام بن عروہ سے، وہ اسماء بنت ابی بکر سے روایت کرتے ہیں کہ انہوں نے وصیت کی کہ جب وہ فوت ہوں تو ان کے کپڑوں کو دھونی دی جائے، پھر انہیں حنوط کیا جائے، اور ان کے کفن پر حنوط نہ چھڑکا جائے، اور ان کے جنازے کے ساتھ آگ نہ لے جائی جائے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.310}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، کتاب الجنائز]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/asma-bint-abi-bakr|اسماء بنت ابی بکر]]، و[[person/hisham-ibn-urwa|ہشام بن عروہ]]۔ ویُبنی علیه فی ابواب [[practice/takfin|التکفین]]، و[[practice/dafn|الدفن]]۔
+## خلاصہ
+حرام کے باب کی پہلی حدیث یہ ہے کہ جنازے کے بعد آگ جلانی چاہیے۔ مالک نے ہشام بن اروہ سے اسماء بنت ابی بکر سے روایت کی ہے کہ انہوں نے اپنے خاندان کو نصیحت کی کہ وہ مرنے کے بعد اس کے کپڑے جلا دیں، پھر انہیں ممی کریں، کفن پر گندم نہ چھوڑیں، اور آگ نہ لائیں۔ تصدیق کنندہ میں ذکر ہے کہ انہوں نے یہ کہانی مالک، ابو مصعب اور سوید سے سنائی ہے۔ {cite:muwatta-maruf-1997 p.310}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-02-janaza|المواطہ، کتاب جنازے]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/asma-bint-abi-bakr|اسماء بنت ابی بکر]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/takfin|takfin]]، و [[practice/dafn|dafn]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 604 میں موجود ہے۔ {cite:muwatta-maruf-1997 604} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 604}

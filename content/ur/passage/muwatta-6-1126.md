@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1126
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1126.md}
 ---
-## موجز
-مالک کو پہنچا کہ عمر بن الخطاب، علی بن ابی طالب اور ابو ہریرہ سے اس شخص کے بارے میں پوچھا گیا جو حج کے احرام میں اپنی بیوی سے صحبت کر بیٹھا، تو انہوں نے کہا: وہ دونوں اپنے رخ پر چلتے رہیں یہاں تک کہ اپنا حج پورا کریں، پھر ان پر اگلے سال کا حج اور ہدی ہے۔ اور علی نے کہا: جب وہ اگلے سال حج کا احرام باندھیں تو وہ اپنا حج پورا کرنے تک جدا رہیں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1230)، سوید (529) اور یحییٰ بن بکیر نے بیہقی کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.513} {cite:muwatta-maruf-1997 p.514}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/ali-ibn-abi-talib|علی بن ابی طالب]]، و[[person/abu-hurayra|ابو ہریرہ]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/hajj|حج]]، و[[practice/hady|ہدی]]۔
+## خلاصہ
+مالک روایت کرتے ہیں کہ انہوں نے سنا کہ عمر بن الخطاب، علی بن ابی طالب، اور ابو ہریرہ سے ایک ایسے شخص کے بارے میں پوچھا گیا جو اپنے خاندان کے ساتھ حج کے لیے احرام میں تھا، اور انہوں نے کہا: انہیں اپنی خاطر حج کرنا چاہیے جب تک کہ وہ اپنا حج مکمل نہ کر لیں، پھر انہیں حج قیبل اور ہدی کرنا چاہیے۔ علی نے فرمایا: اگر وہ سال قبل سے حج کے اہل ہوں تو وہ الگ ہو جاتے ہیں جب تک کہ وہ حج مکمل نہ کر لیں۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ روایت مالک، ابو مصعب (1230)، سوید (529)، اور یحییٰ بن بقییر سے بیان کی ہے، جیسا کہ البیحقی نے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.513} {cite:muwatta-maruf-1997 p.514}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/ali-ibn-abi-talib|علی ابن ابی طالب]]، و [[person/abu-hurayra|ابو ہریرہ]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hajj|حج]]، و [[practice/hady|hady]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1126 میں موجود ہے۔ {cite:muwatta-maruf-1997 1126} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1126}

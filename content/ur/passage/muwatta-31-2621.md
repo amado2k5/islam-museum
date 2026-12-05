@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2621
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2621.md}
 ---
-## موجز
-مالک، اپنے چچا ابو سہیل بن مالک سے روایت کرتے ہیں کہ میں عمر بن عبدالعزیز کے ساتھ سفر میں تھا، تو انہوں نے کہا: ان قدریہ کے بارے میں تمہاری کیا رائے ہے؟ میں نے کہا: میری رائے یہ ہے کہ انہیں توبہ کرائی جائے، اگر قبول کریں ⁦(تو ٹھیک)⁩ ورنہ انہیں تلوار کے سامنے پیش کیا جائے۔ عمر بن عبدالعزیز نے کہا: یہی میری رائے ہے۔ مالک نے کہا: یہی میری رائے ہے۔ {cite:muwatta-maruf-1997 p.481}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/abu-suhayl-ibn-malik|ابو سہیل بن مالک]]، و[[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]]۔ ویُبنی علیه فی ابواب [[concept/qadar|قدر]]۔
+## خلاصہ
+مالک اپنے چچا ابو سہیل ابن مالک سے روایت کرتے ہیں جنہوں نے کہا: میں عمر بن عبدالعزیز کے ساتھ سفر کر رہا تھا، اور انہوں نے کہا: آپ ان قادریہ کے بارے میں کیا سوچتے ہیں؟ میں نے کہا: میری رائے ہے کہ اگر وہ قبول کریں تو انہیں واپس لے لو، ورنہ میں انہیں تلوار سے پیش کر دوں گا۔ عمر بن عبدالعزیز نے کہا: یہ میری رائے ہے۔ مالک نے کہا: یہ میری رائے ہے۔ {cite:muwatta-maruf-1997 p.481}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abu-suhayl-ibn-malik|abu suhayl ibn malik]]، و [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qadar|تقدیر]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2621 میں موجود ہے۔ {cite:muwatta-maruf-1997 2621} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2621}

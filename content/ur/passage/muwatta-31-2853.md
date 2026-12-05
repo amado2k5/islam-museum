@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2853
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2853.md}
 ---
-## موجز
-مالک، ابو الزناد سے، وہ اعرج سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: اس ذات کی قسم جس کے ہاتھ میں میری جان ہے، تم میں سے کوئی اپنی رسی لے کر لکڑیاں کاٹے اور اپنی پیٹھ پر اٹھائے، یہ اس سے بہتر ہے کہ کسی ایسے شخص کے پاس جائے جسے اللہ نے اپنے فضل سے کچھ دیا ہو اور وہ اس سے سوال کرے، وہ دے یا نہ دے۔ محقق واضح کرتے ہیں کہ موطا میں «ليأخذ» کی روایت معتمد ہے، اور «لأن يأخذ» ابن نافع کی روایت ہے۔ {cite:muwatta-maruf-1997 p.598}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/abu-al-zinad|عبداللہ بن ذکوان ابو الزناد]]، و[[person/abd-al-rahman-ibn-hormoz-al-araj|عبدالرحمن بن ہرمز الاعرج]]، و[[person/abu-hurayra|ابو ہریرہ]]۔
+## خلاصہ
+مالک ابو الزناد، الارج اور ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: جس کے ہاتھ میں میری جان ہے، تم میں سے کوئی اپنی رسی لے کر لکڑی اپنی پیٹھ پر اٹھائے، اس کے لیے بہتر ہے کہ وہ اس شخص کے پاس جائے جسے اللہ نے اپنی نعمتوں سے دیا ہے اور پوچھو کہ وہ دیتا ہے یا روکتا ہے۔ محقق وضاحت کرتا ہے کہ 'لینے' کی روایت موطہ میں قبول شدہ روایت ہے، اور 'لینے' کی روایت ابن نفی کی روایت ہے۔ {cite:muwatta-maruf-1997 p.598}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abu-al-zinad|عبداللہ بن دھکوان ابو الزناد]]، و [[person/abd-al-rahman-ibn-hormoz-al-araj|عبدالرحمن بن ہرمز العراج]]، و [[person/abu-hurayra|ابو ہریرہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2853 میں موجود ہے۔ {cite:muwatta-maruf-1997 2853} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2853}

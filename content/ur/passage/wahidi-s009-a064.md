@@ -2,17 +2,17 @@
 id: passage/wahidi-s009-a064
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/wahidi-s009-a064.md}
 ---
 
-## Summary
-Bara'a (at-Tawba) 9:64 کے سببِ نزول پر الواحدی کی روایت — «اسباب نزول القرآن» ⁦(دار الاصلاح 1992، شاملة 11314)⁩ — تابعین کی نسل سے۔
+## خلاصہ
+ان کا قول، اعظمت: "منافقین خبردار کرتے ہیں کہ ان پر ایک سورہ نازل کی جائے جو انہیں آگاہ کرے" — اس معاملے پر الوحیدی کی کتاب "قرآن کے نزول کے اسباب" میں ذکر ہے:
 
-The verse, in al-Wahidi's heading: «يحذر المنافقون أن تنزل عليهم سورة تنبئهم».
+السدی نے کہا: کچھ منافقوں نے کہا: اللہ کی قسم، کاش میں آ کر سو بار کوڑے کھا جاتا، اور ہمارے پاس کوئی ایسی چیز نہیں آئے گی جو ہمیں شرمندہ کرے۔ تو اللہ نے یہ آیت نازل کی۔ مجاہد نے کہا: وہ آپس میں باتیں کرتے اور پھر کہتے تھے: شاید اللہ ہمارا راز ہمیں ظاہر نہ کرے۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/asbab-nuzul-wahidi|"قرآن کے نزول کی وجوہات" از الوحیدی]]، سورۃ براعت، آیت 64۔ آیت [[passage/quran-9-64|9-64]].
 
-قال السدي: قال بعض المنافقين: والله لوددت أني قدمت فجلدت مائة ولا ينزل فينا شيء يفضحنا، فأنزل الله هذه الآية. وقال مجاهد: كانوا يقولون القول بينهم ثم يقولون: عسى الله أن لا يفشي علينا سرنا.
-
-## Place in the museum
-ماخذ: [[work/asbab-nuzul-wahidi|الواحدی کی اسباب نزول القرآن]]۔ آیت: [[passage/quran-9-64|قرآن 9-64]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/asbab-al-nuzul-wahidi|قرآن کے نزول کی وجوہات ⁦(وحی کی وجوہات)⁩]]، اور اس کا حوالہ ان کے ریکارڈز 9:64 میں موجود ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 9:64} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 9:64}

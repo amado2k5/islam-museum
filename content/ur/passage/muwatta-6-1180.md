@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1180
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1180.md}
 ---
-## موجز
-مالک، ربیعہ بن ابی عبدالرحمن سے روایت کرتے ہیں کہ ایک شخص قاسم بن محمد کے پاس آیا اور کہا کہ اس نے طواف افاضہ کر لیا اور اس کے ساتھ اس کی اہلیہ نے بھی، پھر وہ ایک گھاٹی کی طرف مڑا، تو اپنی اہلیہ کے قریب ہونا چاہا تو اس نے کہا کہ اس نے ابھی اپنے بال نہیں کترے، تو اس نے اس کے بالوں سے دانتوں سے کچھ لیا اور پھر اس سے صحبت کی۔ قاسم ہنسے اور کہا: اسے حکم دو کہ وہ اپنے بالوں سے قینچی سے لے۔ {cite:muwatta-maruf-1997 p.532}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/rabia-ibn-abi-abd-al-rahman|ربیعہ بن ابی عبدالرحمن]]، و[[person/al-qasim-ibn-muhammad|قاسم بن محمد]]۔ ویُبنی علیه فی ابواب [[practice/taqsir|تقصیر]]، و[[practice/tawaf|طواف]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+مالک ربیع ابن ابی عبدالرحمن سے روایت کرتے ہیں کہ ایک شخص قاسم بن محمد کے پاس آیا اور کہا کہ وہ بھر گیا ہے، اور اس کا خاندان بھی اس کے ساتھ گیا ہے۔ پھر وہ شعب کے پاس گیا، اور اپنے خاندان کے قریب گیا، اور مالک نے کہا کہ اس نے ابھی تک اپنے بال نہیں تراشے۔ اس نے اپنے دانتوں سے اس کے بال پکڑے اور پھر اس پر گر پڑا۔ القاسم ہنس پڑا اور کہا، 'دو جلمہ سے اس کے بال نکال دے۔' {cite:muwatta-maruf-1997 p.532}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/rabia-ibn-abi-abd-al-rahman|rabia ibn abi abd al rahman]]، و [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/taqsir|taqsir]]، و [[practice/tawaf|tawaf]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1180 میں موجود ہے۔ {cite:muwatta-maruf-1997 1180} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1180}

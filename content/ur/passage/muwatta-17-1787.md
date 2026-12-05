@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1787
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1787.md}
 ---
-## موجز
-مالک نے اس شخص کے بارے میں کہا جو کسی شخص کو ایک لونڈی سو دینار کے ادھار پر بیچے، پھر اسے اس سے زیادہ قیمت پر، اس سے دور مدت کے ادھار پر خریدے: تو یہ درست نہیں۔ اور جو ناپسند ہے اس کی تفسیر یہ ہے کہ آدمی لونڈی کو ادھار پر بیچے، پھر اسے اس سے دور مدت کے ادھار پر خرید لے: تیس دینار پر ایک ماہ کے ادھار پر بیچے، پھر ساٹھ دینار پر ایک سال یا آدھے سال کے ادھار پر خرید لے۔ یہ مناسب نہیں۔ {cite:muwatta-maruf-1997 p.131}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/bay|البیع]]۔
+## خلاصہ
+مالک نے کہا کہ ایک آدمی نے ایک غلام لڑکی کو ایک مقررہ تاریخ پر سو دینار میں بیچ دیا، پھر اس سے زیادہ قیمت پر خرید لیا: یہ مناسب نہیں ہے۔ ناپسندیدگی کی وضاحت یہ ہے کہ مرد ایک غلام لڑکی کو مقررہ تاریخ پر بیچتا ہے، پھر اسے زیادہ عرصے کے لیے خریدتا ہے، پھر ایک مہینے کے لیے تیس دینار میں بیچتا ہے، پھر ایک سال یا آدھے سال تک ساٹھ دینار میں بیچ دیتا ہے۔ یہ مناسب نہیں ہے۔ {cite:muwatta-maruf-1997 p.131}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1787 میں موجود ہے۔ {cite:muwatta-maruf-1997 1787} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1787}
