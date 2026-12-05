@@ -2,10 +2,15 @@
 id: passage/muwatta-1-267
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-267.md}
 ---
-## Summary
-A report that Malik transmits from Sa'id ibn Abi Sa'id al-Maqburi from Abu Hurayra, who used to say, in the chapter on the ritual washing on Friday: washing on Friday is obligatory on every adult male, like the bath from sexual impurity. The editor notes that Abu Mus'ab, Suwayd, Abd al-Razzaq and Muhammad ibn al-Hasan transmitted it. {cite:muwatta-maruf-1997 p.157}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abu-hurayra|Abu Hurayra]] and [[person/said-ibn-abi-said-al-maqburi|Sa'id ibn Abi Sa'id al-Maqburi]]. Built on in the chapters on [[practice/salah|prayer]] and [[concept/tahara|purity]].
+## Summary
+A report narrated by Malik from Sa'id ibn Abi Sa'id al-Maqbari from Abu Huraira that he used to say, in the chapter on performing the ghusl on Friday: 'Ghusl on Friday is obligatory for every person in a state of impurity, just like the ghusl for janabah.' The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, Abd al-Razzaq, and Muhammad ibn al-Hasan. {cite:muwatta-maruf-1997 p.157}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abu-hurayra|Abu Huraira]]، و [[person/said-ibn-abi-said-al-maqburi|said ibn abi said al maqburi]]. And it is built on it in doors [[practice/salah|Prayer]]، و [[concept/tahara|Purity]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,267. {cite:muwatta-maruf-1997 1.267} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.267}

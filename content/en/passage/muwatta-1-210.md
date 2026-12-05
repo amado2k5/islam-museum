@@ -2,10 +2,15 @@
 id: passage/muwatta-1-210
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-210.md}
 ---
-## Summary
-A report that Malik transmits from Nafi', in the chapter on recitation in the sunset and night prayers: when Abdullah ibn Umar prayed alone he recited the Opening chapter and a surah in each of the four rak'as, sometimes two or three surahs in one rak'a of an obligatory prayer, and in the first two rak'as of the sunset prayer the Opening chapter and a surah. The editor notes that Abu Mus'ab, Suwayd and Muhammad ibn al-Hasan transmitted it, and that Abd al-Razzaq, Ibn Abi Shayba and al-Tahawi transmitted briefer versions from Nafi' by other channels. {cite:muwatta-maruf-1997 p.129}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]] and [[person/nafi-mawla-ibn-umar|Nafi', client of Ibn Umar]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Nafi', in the chapter on recitation in Maghrib and Isha: When Abdullah ibn Umar prayed alone, he would recite in all four rak'ahs each with Al-Fatiha and a surah, and sometimes he would recite two or three surahs in a single rak'ah of the obligatory prayer, and in the first two rak'ahs of Maghrib, he would recite Al-Fatiha and a surah. The verifier mentions that he narrated it from Malik Abu Mus'ab, Suwayd, and Muhammad ibn al-Hasan, and that Abd al-Razzaq, Ibn Abi Shaybah, and al-Tahawi narrated it from other chains briefly from Nafi'. {cite:muwatta-maruf-1997 p.129}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,210. {cite:muwatta-maruf-1997 1.210} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.210}

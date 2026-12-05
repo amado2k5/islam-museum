@@ -2,10 +2,15 @@
 id: passage/muwatta-1-391
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-391.md}
 ---
-## Summary
-A report that Malik transmits from Yahya ibn Sa'id, in the chapter on shortening the prayer on a journey: Yahya asked Salim ibn Abdullah about the hardest thing he saw his father do with the sunset prayer on a journey. He said the sun set while they were at Dhat al-Jaysh, and his father prayed the sunset prayer at al-Aqiq. The editor notes that Abu Mus'ab and Suwayd transmitted it, and that Abd al-Razzaq transmitted a similar report from al-Thawri from Yahya ibn Sa'id. {cite:muwatta-maruf-1997 p.210}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/salim-ibn-abd-allah-ibn-umar|Salim ibn Abdullah ibn Umar ibn al-Khattab]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]], [[place/dhat-al-jaysh|Dhat al-Jaysh]] and [[place/al-aqiq-medina|al-Aqiq, near Medina]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Yahya ibn Sa'id, in the chapter on shortening prayers during travel: Yahya Salim ibn Abdullah asked about the worst thing he saw his father saw at the end of Maghrib during travel, and he said: The sun set while we were in the same army, so he prayed Maghrib at Al-'Aqiq. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd, and that Abd al-Razzaq narrated it from al-Thawri from Yahya ibn Sa'id in a similar manner. {cite:muwatta-maruf-1997 p.210}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/salim-ibn-abd-allah-ibn-umar|Salim bin Abdullah bin Omar bin Al-Khattab]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[place/dhat-al-jaysh|dhat al jaysh]]، و [[place/al-aqiq-medina|al aqiq medina]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,391. {cite:muwatta-maruf-1997 1.391} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.391}

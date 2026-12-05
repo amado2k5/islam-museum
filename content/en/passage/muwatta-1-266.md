@@ -2,10 +2,15 @@
 id: passage/muwatta-1-266
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-266.md}
 ---
-## Summary
-The first hadith in the chapter on the ritual washing on Friday. Yahya transmits from Malik from Sumayy, client of Abu Bakr ibn Abd al-Rahman, from Abu Salih al-Samman from Abu Hurayra: the Prophet likened one who bathes on Friday as he bathes from sexual impurity and then comes early at the first hour to one who brings a camel, the second to a cow, the third to a horned ram, the fourth to a hen, and the fifth to an egg. When the imam comes out, the angels attend to hear the remembrance. The editor cites al-Bukhari, Muslim, Abu Dawud, al-Tirmidhi, al-Nasa'i, Ibn Hibban, Ahmad and al-Shafi'i, and refers to al-Tamhid. {cite:muwatta-maruf-1997 p.156} {cite:muwatta-maruf-1997 p.157}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]], [[person/sumayy-mawla-abi-bakr|Sumayy, client of Abu Bakr]] and [[person/abu-salih-al-samman|Abu Salih al-Samman]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The first hadith in the chapter on performing ghusl on Friday. Yahya narrates it from Malik from Suma, the freedman of Abu Bakr ibn Abd al-Rahman, from Abu Salih al-Samman from Abu Huraira: The Prophet likened one who bathed on Friday to the one who washed after major ritual impurity and then went early to it in the first hour to one who brought a body close to him, and in the second time to a cow, in the third a ram that was horned, in the fourth a chicken, and in the fifth an egg. When the imam left, the angels would listen to the remembrance. It is also narrated by the verified scholars in al-Bukhari (881), Muslim (3/4), Abu Dawood (351), al-Tirmidhi (499), al-Nasa'i (3/99), Ibn Hibban, Ahmad, and al-Shafi'i from the chains of Malik's companions, and he refers to the introduction (22/21). {cite:muwatta-maruf-1997 p.156} {cite:muwatta-maruf-1997 p.157}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/sumayy-mawla-abi-bakr|sumayy mawla abi bakr]]، و [[person/abu-salih-al-samman|abu salih al samman]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,266. {cite:muwatta-maruf-1997 1.266} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.266}

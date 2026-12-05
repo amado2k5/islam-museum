@@ -2,10 +2,15 @@
 id: passage/muwatta-1-219
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-219.md}
 ---
-## Summary
-A report that Malik transmits from Hisham ibn Urwa that his father heard Abdullah ibn Amir ibn Rabi'a say, in the chapter on recitation at dawn: "Pray behind Umar ibn al-Khattab the dawn prayer, and he recited in it the surah of Yusuf and the surah of al-Hajj slowly". Urwa said to him that Umar must have stood when dawn broke. He said yes. The editor notes that Abu Mus'ab, Ibn Wahb in al-Tahawi, al-Shafi'i and Yahya ibn Bukayr in al-Bayhaqi transmitted it, and that Abd al-Razzaq reported from Ma'mar from Hisham that Ibn Amir said he had only memorised the two surahs of Yusuf and al-Hajj from hearing Umar recite them so often at dawn. {cite:muwatta-maruf-1997 p.133}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/abdallah-ibn-amir-ibn-rabia|Abdallah ibn Amir ibn Rabi'a]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]] and [[person/hisham-ibn-urwa|Hisham ibn Urwa]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Hisham ibn Urwah from his father that he heard Abdullah ibn Amir ibn Rabi'ah say, in the chapter on recitation in the morning: Pray behind Umar ibn Al-Khattab in the morning, and he recited Surah Yusuf and Surah Al-Hajj slowly. Urwah said to him, 'Then he used to stand at dawn.' He said: Yes. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Ibn Wahb according to Al-Tahawi, Al-Shafi'i, and Yahya ibn Bukayr according to Al-Bayhaqi, and that Abd al-Razzaq narrated from Muammar from Hisham the statement of Ibn 'Amir, who memorized the chapters Yusuf and Al-Hajj except from Umar because of how much he recited them at dawn. {cite:muwatta-maruf-1997 p.133}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/abdallah-ibn-amir-ibn-rabia|abdallah ibn amir ibn rabia]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,219. {cite:muwatta-maruf-1997 1.219} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.219}

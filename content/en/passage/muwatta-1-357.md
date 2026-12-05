@@ -2,10 +2,15 @@
 id: passage/muwatta-1-357
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-357.md}
 ---
-## Summary
-A report that Malik transmits from Yahya ibn Sa'id, in the chapter on practice in congregational prayer: a man led people in prayer at al-Aqiq, and Umar ibn Abd al-Aziz sent for him and forbade him. Malik gives the reason for the prohibition: his father was not known. The editor notes that Abu Mus'ab transmitted it from Malik. {cite:muwatta-maruf-1997 p.195} {cite:muwatta-maruf-1997 p.196}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]], [[person/malik-ibn-anas|Malik ibn Anas]] and [[place/al-aqiq-medina|al-Aqiq, near Medina]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Yahya ibn Sa'id, in the chapter on performing congregational prayer: There was a man leading people in prayer at 'Aqiq, so Umar ibn Abd al-Aziz sent to him and forbade him; Malik justifies the prohibition by saying he did not know his father. The verifier mentions that Abu Mus'ab narrated it from Malik. {cite:muwatta-maruf-1997 p.195} {cite:muwatta-maruf-1997 p.196}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/malik-ibn-anas|Malik ibn Anas]]، و [[place/al-aqiq-medina|al aqiq medina]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,357. {cite:muwatta-maruf-1997 1.357} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.357}

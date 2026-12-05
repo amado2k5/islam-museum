@@ -2,10 +2,15 @@
 id: passage/muwatta-1-502
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-502.md}
 ---
-## Summary
-A question in the chapter on the imam going out on the festival day and waiting for the sermon: Malik was asked whether a man who prayed with the imam on the day of breaking the fast may leave before he hears the sermon. He said he should not leave until the imam leaves. The editor notes that Abu Mus'ab and Suwayd transmitted it. {cite:muwatta-maruf-1997 p.256}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/salat-al-id|the festival prayer]].
+## Summary
+A question in the chapter on the imam going to tomorrow on Eid and waiting for the sermon: Malik was asked about a man who prayed with the imam on the day of Eid prayer; is he allowed to leave before hearing the sermon? He said: He should not leave until the imam has left. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd. {cite:muwatta-maruf-1997 p.256}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/salat-al-id|salat al id]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,502. {cite:muwatta-maruf-1997 1.502} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.502}

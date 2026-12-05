@@ -2,10 +2,15 @@
 id: passage/muwatta-1-153
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-153.md}
 ---
-## Summary
-The first report in the chapter on the summary of menstruation, a transmitted statement. Yahya transmits from Malik that he was told Aisha said of a pregnant woman who sees blood that she should leave off prayer. The editor notes that Abu Mus'ab and Suwayd transmitted it, and that Abd al-Razzaq and al-Daraqutni transmitted a contrary report from Aisha through Ata: the pregnant woman does not menstruate, she bathes and prays. What is transmitted from her is therefore disputed. {cite:muwatta-maruf-1997 p.105}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/aisha|Aisha bint Abi Bakr]]. Built on in the chapters on [[concept/hayd|menstruation]].
+## Summary
+The first narration in the chapter on the collection of menstruation, which is a conveyance: Yahya narrates from Malik that he heard that Aisha said about a pregnant woman who sees the blood and she abandons prayer. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd, and that Abd al-Razzaq and al-Daraqutni narrated from Ata' from Aisha a different opinion: A pregnant woman does not menstruate; she should perform ghusl and pray; the transmitted narration from her is disputed. {cite:muwatta-maruf-1997 p.105}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/aisha|Aisha bint Abi Bakr]]. And it is built on it in doors [[concept/hayd|hayd]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,153. {cite:muwatta-maruf-1997 1.153} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.153}

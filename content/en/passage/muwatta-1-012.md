@@ -2,10 +2,15 @@
 id: passage/muwatta-1-012
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-012.md}
 ---
-## Summary
-A report that Malik transmits from Rabi'a ibn Abi Abd al-Rahman from al-Qasim ibn Muhammad, closing the chapter on the times of prayer: al-Qasim found the people of Medina praying noon only after the decline, when the day leaned towards evening; that is, they cooled it. The editor notes that Abu Mus'ab al-Zuhri and Suwayd ibn Sa'id transmitted it from Malik. {cite:muwatta-maruf-1997 p.40}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/al-qasim-ibn-muhammad|al-Qasim ibn Muhammad]] and [[person/rabia-ibn-abi-abd-al-rahman|Rabi'a ibn Abi Abd al-Rahman]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Rabi'ah ibn Abi Abd al-Rahman from al-Qasim ibn Muhammad, with which he concludes the chapter on prayer: Al-Qasim did not meet the people of Medina except while they were praying the noon prayer after noon when the day tended toward evening, meaning they used to cool down there. The verifier mentions that he narrated it from Malik Abu Mus'ab al-Zuhri and Suwayd ibn Sa'id. {cite:muwatta-maruf-1997 p.40}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/al-qasim-ibn-muhammad|Al-Qasim bin Muhammad]]، و [[person/rabia-ibn-abi-abd-al-rahman|rabia ibn abi abd al rahman]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1.12. {cite:muwatta-maruf-1997 1.12} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.12}

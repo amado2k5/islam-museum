@@ -2,10 +2,15 @@
 id: passage/muwatta-1-056
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-056.md}
 ---
-## Summary
-A report that Malik transmits from Muhammad ibn al-Munkadir and Safwan ibn Sulaym, both from Muhammad ibn Ibrahim al-Taymi, from Rabi'a ibn Abdullah ibn al-Hudayr, in the chapter on leaving ablution for food touched by fire: Rabi'a had supper with Umar ibn al-Khattab, then Umar prayed without performing ablution. The editor notes that Abu Mus'ab, Suwayd and Ibn Wahb transmitted it from Malik, in al-Tahawi, and Muhammad ibn al-Hasan too. {cite:muwatta-maruf-1997 p.62}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/rabia-ibn-abdallah-ibn-al-hudayr|Rabi'a ibn Abdullah ibn al-Hudayr]], [[person/muhammad-ibn-al-munkadir|Muhammad ibn al-Munkadir]], [[person/safwan-ibn-sulaym|Safwan ibn Sulaym]] and [[person/muhammad-ibn-ibrahim-al-taymi|Muhammad ibn Ibrahim al-Taymi]]. Built on in the chapters on [[practice/wudu|ablution]].
+## Summary
+A report narrated by Malik from Muhammad ibn al-Munkadir and Safwan ibn Sulaym, both from Muhammad ibn Ibrahim al-Taymi from Rabi'ah ibn Abdullah ibn al-Hudayr, in the chapter on neglecting ablution from what touched the fire: Rabi'ah had dinner with Umar ibn al-Khattab, then Umar prayed but did not perform ablution. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, Ibn Wahb according to al-Tahawi, and Muhammad ibn al-Hasan. {cite:muwatta-maruf-1997 p.62}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/rabia-ibn-abdallah-ibn-al-hudayr|rabia ibn abdallah ibn al hudayr]]، و [[person/muhammad-ibn-al-munkadir|muhammad ibn al munkadir]]، و [[person/safwan-ibn-sulaym|safwan ibn sulaym]]، و [[person/muhammad-ibn-ibrahim-al-taymi|muhammad ibn ibrahim al taymi]]. And it is built on it in doors [[practice/wudu|wudu]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1.56. {cite:muwatta-maruf-1997 1.56} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.56}

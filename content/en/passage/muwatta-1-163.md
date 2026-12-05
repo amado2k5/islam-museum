@@ -2,10 +2,15 @@
 id: passage/muwatta-1-163
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-163.md}
 ---
-## Summary
-A saying of Malik transmitted by Yahya in the chapter on the woman with irregular bleeding: the practice of the people of Medina concerning the irregularly bleeding woman follows the report of Hisham ibn Urwa from his father, that is, one bath and then ablution for each prayer, and this is what he most liked of what he heard on the matter. The editor notes that Abu Mus'ab and Suwayd transmitted it from Malik. {cite:muwatta-maruf-1997 p.109}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]] and [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]]. Built on in the chapters on [[concept/hayd|menstruation]].
+## Summary
+A saying from Malik narrated by Yahya in the chapter on istihada: The command among the people of Medina regarding istihada is based on the hadith of Hisham ibn Urwah from his father, meaning one ghusl followed by ablution for each prayer, and this is the most beloved thing he heard from him in that regard. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd. {cite:muwatta-maruf-1997 p.109}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]. And it is built on it in doors [[concept/hayd|hayd]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1,163. {cite:muwatta-maruf-1997 1.163} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.163}

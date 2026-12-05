@@ -2,10 +2,12 @@
 id: passage/muwatta-1-513
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-513.md}
 ---
-## Summary
-The first hadith in the chapter on asking for rain. Yahya transmits from Malik from Yahya ibn Sa'id from Amr ibn Shu'ayb as a mursal: when the Prophet asked for rain he said, "O God, give rain to Your servants and Your animals, spread Your mercy, and revive Your dead land". The editor notes Ibn Abd al-Barr's view that Malik transmitted it as a mursal, followed by al-Mu'tamir ibn Sulayman and Abd al-Aziz ibn Muslim al-Qasmali, while a group from Yahya ibn Sa'id from Amr ibn Shu'ayb from his father from his grandfather transmitted it connected, including Hafs ibn Ghiyath, al-Thawri, Abd al-Rahim ibn Sulayman and Salam Abu al-Mundhir. Abu Dawud (1176) gave al-Thawri's connected version and al-Bayhaqi Abd al-Rahim's, and Abu Hatim al-Razi preferred the mursal report, which the editor agrees with. {cite:muwatta-maruf-1997 p.265}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/amr-ibn-shuayb|Amr ibn Shu'ayb]] and [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]]. Built on in the chapters on [[practice/salat-al-istisqa|the rain prayer]] and [[practice/dua|supplication]].
+## Summary
+The first hadith is in the chapter on what has been reported regarding seeking rain. It is narrated by Yahya from Malik from Yahya ibn Sa'id from Amr ibn Shu'ayb as a mursal reporter: When the Prophet asked for rain, he would say: O Allah, give water to Your servants and livestock, spread Your mercy, and revive Your dead town. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd, and from Ibn Abd al-Barr that Malik narrated it as a mursal reporter, followed by al-Mu'tamir ibn Sulayman and Abdul Aziz ibn Muslim al-Qasmali. A group narrated it from Yahya ibn Sa'id from Amr ibn Shu'ayb from his father from his grandfather, with a chain of transmission including Hafs ibn Ghayath, al-Thawri, Abd al-Rahim ibn Sulayman, and Salam Abu al-Mundhir (Al-Tamhid 23/432). It is also mentioned that Abu Dawud (1176) narrated the connected narration of al-Thawri and al-Bayhaqi narrated the narration of Abd al-Rahim, and that Abu Hatim al-Razi preferred the mursal narration, and the verifier believes that this is as he said. {cite:muwatta-maruf-1997 p.265}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/amr-ibn-shuayb|amr ibn shuayb]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. And it is built on it in doors [[practice/salat-al-istisqa|salat al istisqa]]، و [[practice/dua|dua]].

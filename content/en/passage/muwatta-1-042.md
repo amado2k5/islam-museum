@@ -2,10 +2,15 @@
 id: passage/muwatta-1-042
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-042.md}
 ---
-## Summary
-A report of Malik through Zayd ibn Aslam giving the interpretation of the ablution verse in Surat al-Ma'ida, which orders washing the faces and hands, wiping the heads and feet when one rises for prayer: the "rising" means rising from bed, that is, from sleep. The editor notes that Abu Mus'ab, Suwayd and Ibn Wahb transmitted it from Malik, in al-Tabari's commentary, and that Muhammad ibn al-Hasan did too. {cite:muwatta-maruf-1997 p.55}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/zayd-ibn-aslam|Zayd ibn Aslam]]. Built on in the chapters on [[practice/wudu|ablution]].
+## Summary
+Malik narrates from Zayd ibn Aslam his interpretation of the verse about ablution in Surah Al-Ma'idah, which commands washing the faces and hands and wiping the heads and feet when standing for prayer: meaning standing from bed, i.e., from sleep; it is in the chapter of the sleeping person's ablution when he stands for prayer. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, and Ibn Wahb in his Tafsir and Muhammad ibn al-Hasan. {cite:muwatta-maruf-1997 p.55}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/zayd-ibn-aslam|zayd ibn aslam]]. And it is built on it in doors [[practice/wudu|wudu]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1.42. {cite:muwatta-maruf-1997 1.42} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.42}

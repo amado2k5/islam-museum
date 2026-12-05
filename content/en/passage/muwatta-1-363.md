@@ -2,10 +2,12 @@
 id: passage/muwatta-1-363
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-363.md}
 ---
-## Summary
-The first hadith in the chapter on seated voluntary prayer. Yahya transmits from Malik from Ibn Shihab from al-Sa'ib ibn Yazid from al-Muttalib ibn Abi Wada'a al-Sahmi from Hafsa, the Prophet's wife: she never saw him pray a voluntary prayer seated until the year before his death, when he prayed seated and recited a surah, slowing it so that it became longer than a longer surah. The editor cites Muslim, al-Tirmidhi, al-Nasa'i, Ibn Hibban, Ibn Khuzayma and Ahmad, and notes Ibn Abd al-Barr's view that all Muwatta transmitters gave it this chain, and that Abu Hamma Muhammad ibn Yusuf erred in it through Musa ibn Tariq from Malik. {cite:muwatta-maruf-1997 p.199}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/hafsa|Hafsa bint Umar]], [[person/al-muttalib-ibn-abi-wadaa|al-Muttalib ibn Abi Wada'a]], [[person/al-saib-ibn-yazid|al-Sa'ib ibn Yazid]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The first hadith is in the chapter on what has been reported about sitting in voluntary prayers. Yahya narrates it from Malik from Ibn Shihab from al-Sa'ib ibn Yazid from al-Muttalib ibn Abi Wada'ah al-Sahmi from Hafsa, the Prophet's wife: I never saw the Prophet pray his voluntary prayer sitting until a year before his death. He would pray his voluntary prayers sitting and recite the surah until it became longer than the longest one. It is narrated by the researcher in Muslim (2/164), al-Tirmidhi (373), in al-Shama'il and al-Nasa'i (3/223), and Ibn Hibban, Ibn Khuzaymah, and Ahmad among the chains of Malik's companions. It is reported from Ibn Abd al-Barr that a group of narrators of al-Muwatta' narrated it with this chain and that Abu Hammah Muhammad ibn Yusuf erred in it from Musa ibn Tariq from Malik (al-Tamhid 6/220–221). {cite:muwatta-maruf-1997 p.199}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/hafsa|Hafsa bint Omar]]، و [[person/al-muttalib-ibn-abi-wadaa|al muttalib ibn abi wadaa]]، و [[person/al-saib-ibn-yazid|Al-Saeb bin Yazid]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/salah|Prayer]].

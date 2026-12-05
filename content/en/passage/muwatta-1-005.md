@@ -2,10 +2,12 @@
 id: passage/muwatta-1-005
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-005.md}
 ---
-## Summary
-A report that Malik transmits from Zayd ibn Aslam, Ata ibn Yasar, Busr ibn Sa'id and al-A'raj Abd al-Rahman ibn Hormuz, all from Abu Hurayra, in the chapter on the times of prayer: the Prophet made whoever reaches one rak'a of the dawn prayer before sunrise to have caught the dawn prayer, and whoever reaches one rak'a of the afternoon prayer before sunset to have caught the afternoon prayer. The editor notes that scholars consider this catching refers to the time, not that one rak'a is all that is required, and calls it an agreed matter. {cite:muwatta-maruf-1997 p.36} {cite:muwatta-maruf-1997 p.37}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]], [[person/zayd-ibn-aslam|Zayd ibn Aslam]], [[person/ata-ibn-yasar|Ata ibn Yasar]], [[person/busr-ibn-said|Busr ibn Sa'id]] and [[person/abd-al-rahman-ibn-hormoz-al-araj|Abd al-Rahman ibn Hormuz al-A'raj]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+Malik narrates it from Zayd ibn Aslam from Ata ibn Yasar, Basr ibn Sa'id, and Al-A'raj Abd al-Rahman ibn Hurmuz, all three from Abu Huraira, that the Prophet made whoever catches a rak'ah of Fajr before sunrise catch the dawn, and whoever catches a rak'ah of Asr before sunset catches Asr; this is in the chapter on the strength and sustenance of prayer. The Muhaqqiq narrates it from the chains of Malik's companions in al-Bukhari (579), Muslim (2/102), Al-Tirmidhi (186), An-Nasa'i, Ibn Khuzaymah, and Ibn Hibban. He reports from Ibn Abd al-Barr that perception here is perception of the time, not that one rak'ah suffices for completing the prayer, and that this is a "consensus of the Muslims" (Al-Tamhid 3/273). {cite:muwatta-maruf-1997 p.36} {cite:muwatta-maruf-1997 p.37}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/ata-ibn-yasar|Ata bin Yasar]]، و [[person/busr-ibn-said|busr ibn said]]، و [[person/abd-al-rahman-ibn-hormoz-al-araj|Abdulrahman bin Hormoz Al-Araj]]. And it is built on it in doors [[practice/salah|Prayer]].

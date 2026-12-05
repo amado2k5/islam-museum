@@ -2,10 +2,15 @@
 id: passage/muwatta-1-059
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-059.md}
 ---
-## Summary
-A report that Malik transmits from Yahya ibn Sa'id, in the chapter on leaving ablution for food touched by fire: Yahya asked Abdullah ibn Amir ibn Rabi'a whether a man who has performed ablution for prayer must do it again after eating food touched by fire. He answered that he saw his father Amir ibn Rabi'a do so and did not repeat the ablution. The editor notes that Abu Mus'ab, Muhammad ibn al-Hasan and Yahya ibn Bukayr transmitted it, in al-Bayhaqi. {cite:muwatta-maruf-1997 p.62}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdallah-ibn-amir-ibn-rabia|Abdallah ibn Amir ibn Rabi'a]] and [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]]. Built on in the chapters on [[practice/wudu|ablution]].
+## Summary
+A report narrated by Malik from Yahya ibn Sa'id, in the chapter on neglecting ablution when it touches the Fire: Yahya asked Abdullah ibn Amir ibn Rabi'ah about a man who performs ablution for prayer and then eats food touched by the Fire—should he perform ablution? He replied that he saw his father Amir ibn Rabi'ah doing that but not performing ablution. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Muhammad ibn al-Hasan, and Yahya ibn Bukayr according to Al-Bayhaqi. {cite:muwatta-maruf-1997 p.62}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdallah-ibn-amir-ibn-rabia|abdallah ibn amir ibn rabia]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. And it is built on it in doors [[practice/wudu|wudu]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1.59. {cite:muwatta-maruf-1997 1.59} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.59}

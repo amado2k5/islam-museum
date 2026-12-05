@@ -2,10 +2,15 @@
 id: passage/muwatta-1-263
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-263.md}
 ---
-## Summary
-The first hadith in the chapter on what to do about forgetting. Yahya transmits from Malik from Ibn Shihab from Abu Salama ibn Abd al-Rahman from Abu Hurayra: the Prophet told that Satan comes to the one who prays and confuses him until he does not know how many rak'as he prayed. Whoever finds this should make two prostrations while seated. The editor cites al-Bukhari, Muslim, Abu Dawud, al-Nasa'i and Ibn Hibban, and refers to al-Tamhid. {cite:muwatta-maruf-1997 p.155}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]], [[person/abu-salama-ibn-abd-al-rahman|Abu Salama ibn Abd al-Rahman]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The first hadith is in the chapter on acting on forgetfulness. It is narrated by Yahya from Malik from Ibn Shihab from Abu Salamah ibn Abd al-Rahman from Abu Huraira: The Prophet informed that Satan comes to the one praying and dresses him so that he does not know how many prayers he has performed. Whoever finds this should prostrate twice while sitting. It is also narrated by the verified scholars in Al-Bukhari (1232), Muslim (2/82), Abu Dawood (1030), Al-Nasa'i (3/30), and Ibn Hibban from the chains of Malik's companions, and he refers to Al-Tamhid (7/89). {cite:muwatta-maruf-1997 p.155}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,263. {cite:muwatta-maruf-1997 1.263} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.263}

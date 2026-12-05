@@ -2,10 +2,15 @@
 id: passage/muwatta-1-113
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-113.md}
 ---
-## Summary
-The first report in the chapter on what makes the bath obligatory when the two circumcised parts meet. Yahya transmits from Malik from Ibn Shihab from Sa'id ibn al-Musayyab that Umar ibn al-Khattab, Uthman ibn Affan and Aisha, the Prophet's wife, used to say that the bath becomes obligatory when the two circumcised parts meet, even without ejaculation. The editor notes that Abd al-Razzaq, Ibn Abi Shayba and al-Tahawi transmitted it by other channels from Sa'id from Aisha, Ibn Abi Shayba from Masruq from Aisha, al-Daraqutni raised it from al-Qasim from Aisha, and Ibn Abi Shayba transmitted a similar report from Umar. {cite:muwatta-maruf-1997 p.90}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/uthman-ibn-affan|Uthman ibn Affan]], [[person/aisha|Aisha bint Abi Bakr]], [[person/said-ibn-al-musayyab|Sa'id ibn al-Musayyab]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[concept/tahara|purity]].
+## Summary
+The first narration regarding the obligation of ghusl (ritual bath) when the two circumcisions meet. Yahya narrates it from Malik from Ibn Shihab from Sa'id ibn al-Musayyib that Umar ibn al-Khattab, Uthman ibn Affan, and Aisha, the Prophet's wife, used to say that ghusl is obligatory when the two circumcisions meet even if it is not ejaculation. The verifier mentions that Abd al-Razzaq, Ibn Abi Shaybah, and al-Tahawi narrated it from Malik other than through Sa'id from Aisha, Ibn Abi Shaybah from Masruq from Aisha, al-Daraqutni from al-Qasim from Aisha, and Ibn Abi Shaybah from Umar in a similar way. {cite:muwatta-maruf-1997 p.90}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/uthman-ibn-affan|Othman bin Affan]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[concept/tahara|Purity]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1,113. {cite:muwatta-maruf-1997 1.113} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.113}

@@ -2,10 +2,12 @@
 id: passage/muwatta-1-314
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-314.md}
 ---
-## Summary
-The first hadith in the chapter on the Prophet's witr prayer. Yahya transmits from Malik from Ibn Shihab from Urwa ibn al-Zubayr from Aisha: the Prophet prayed eleven rak'as at night, ending with one as the witr, and when he finished he lay down on his right side. The editor cites Muslim, Abu Dawud, al-Tirmidhi, al-Nasa'i, Ahmad and al-Shafi'i from Malik's transmitters. Ibn Abd al-Barr says Ibn Shihab's students placed the lying down after the two rak'as of dawn, not after the witr, and that Malik's words cannot be disputed for their place in memory. The editor holds that the agreement of Zuhri's students that the lying down is after dawn is the preserved version, as Ibn Hajar stated, so Malik's version of this word is odd. {cite:muwatta-maruf-1997 p.176} {cite:muwatta-maruf-1997 p.177}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/aisha|Aisha bint Abi Bakr]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]], [[person/ibn-abd-al-barr|Ibn Abd al-Barr]] and [[person/ibn-hajar-al-asqalani|Ibn Hajar al-Asqalani]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The first hadith in the chapter on the Prophet's prayer in Witr. It is narrated by Yahya from Malik from Ibn Shihab from Urwah ibn al-Zubayr from Aisha: The Prophet used to pray eleven rak'ahs at night and would recite one of them as Witr, and when he finished, he would lie down on his right side. It is narrated by the Muhaqqiq (2/165), Abu Dawood (1335), Al-Tirmidhi (440–441), Al-Nasa'i (3/234), Ahmad, and Al-Shafi'i from the chains of Malik's companions. It is reported from Ibn Abd al-Barr that the companions of Ibn Shihab made lying down after the two rak'ahs of Fajr, not after Witr, and that what Malik said does not apply to its proper place of memorization (Al-Tamhid 8/121–122). The verifier believes that the consensus of the scholars of Al-Zuhri is that lying down after Fajr is the correct narration as stated by Ibn Hajar, so Malik's narration in this letter is anomalous. {cite:muwatta-maruf-1997 p.176} {cite:muwatta-maruf-1997 p.177}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/ibn-abd-al-barr|Ibn Abd al-Barr]]، و [[person/ibn-hajar-al-asqalani|Sheikh al-Islam Ibn Hajar al-Asqalani]]. And it is built on it in doors [[practice/salah|Prayer]].

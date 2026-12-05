@@ -2,10 +2,15 @@
 id: passage/muwatta-1-136
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-136.md}
 ---
-## Summary
-A ruling of Malik in the chapter on dry ablution: he was asked about a man who performed dry ablution, whether he may lead his companions who are in ablution. He said it is more beloved to him that someone else lead them, though if he led them he would not see any harm in it. The editor notes that Abu Mus'ab and Suwayd transmitted it from Malik. {cite:muwatta-maruf-1997 p.100}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/tayammum|dry ablution (tayammum)]].
+## Summary
+Fatwa for Malik regarding tayammum: He was asked about a man who leads his companions in tayammum while they are in a state of ablution? He said: It is more beloved to him if someone else leads them, and even if he were their mother, he would not see any harm in that. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd. {cite:muwatta-maruf-1997 p.100}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/tayammum|tayammum]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,136. {cite:muwatta-maruf-1997 1.136} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.136}

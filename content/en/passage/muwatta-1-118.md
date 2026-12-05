@@ -2,10 +2,12 @@
 id: passage/muwatta-1-118
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-118.md}
 ---
-## Summary
-The first hadith in the chapter on the ablution of one in sexual impurity who wants to sleep or eat before bathing. Yahya transmits from Malik from Abdullah ibn Dinar from Abdullah ibn Umar: Umar ibn al-Khattab told the Prophet that he becomes sexually impure at night, and he ordered him to perform ablution, wash his private parts, and then sleep. The editor notes that this chain is the one most narrators preserve, that some transmitted it with Umar saying "O Messenger of God", and that Ishaq al-Tabba' and others transmitted it from Malik from Nafi' from Ibn Umar, and scholars treat the report from Nafi' as unusual. He cites al-Bukhari, Muslim, Abu Dawud, al-Nasa'i and Ahmad, and refers to al-Tamhid. {cite:muwatta-maruf-1997 p.92} {cite:muwatta-maruf-1997 p.93}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]] and [[person/abdallah-ibn-dinar|Abdallah ibn Dinar]]. Built on in the chapters on [[concept/tahara|purity]] and [[practice/wudu|ablution]].
+## Summary
+The first hadith is about the ablution of a major impurity if one wants to sleep or feed before performing ghusl. It is narrated by Yahya from Malik from Abdullah ibn Dinar from Abdullah ibn Umar: Umar ibn Al-Khattab mentioned to the Prophet that he experiences janabah at night, so he ordered him to perform ablution, wash his remembrance, and then sleep. It is narrated by the Muhaqqiq with Al-Bukhari (290), Muslim (1/171), Abu Dawood (221), Al-Nasa'i (1/140), and Ahmad from the chains of Malik's companions. It is reported from Ibn Abd al-Barr that this chain is the preserved with most narrators, and that a group narrated it with the wording that Umar said: O Messenger of Allah, and that Ishaq al-Taba'a and a group narrated it from Malik from Nafi' from Ibn Umar, and a hadith of Nafi' according to scholars such as Al-Mustaghorim (Al-Tamhid 17/32–33). {cite:muwatta-maruf-1997 p.92} {cite:muwatta-maruf-1997 p.93}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]. And it is built on it in doors [[concept/tahara|Purity]]، و [[practice/wudu|wudu]].

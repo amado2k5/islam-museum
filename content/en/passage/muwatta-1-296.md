@@ -2,10 +2,15 @@
 id: passage/muwatta-1-296
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-296.md}
 ---
-## Summary
-The first hadith in the chapter on the recitation in the Friday prayer, sitting with arms around the knees, and whoever leaves it without excuse. Yahya transmits from Malik from Damra ibn Sa'id al-Mazini from Ubayd Allah ibn Abdullah ibn Utba: al-Dahhak ibn Qays asked al-Nu'man ibn Bashir what the Prophet used to recite on Friday after the surah of al-Jumu'a, and he said he recited the surah of al-Ghashiya. The editor cites Abu Dawud, al-Nasa'i, Ibn Hibban, al-Darimi, Ahmad and al-Bayhaqi, and refers to al-Tamhid. {cite:muwatta-maruf-1997 p.168}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/al-numan-ibn-bashir|al-Nu'man ibn Bashir al-Ansari]], [[person/al-dahhak-ibn-qays-al-fihri|al-Dahhak ibn Qays al-Fihri]], [[person/ubaydallah-ibn-abdallah-ibn-utba|Ubayd Allah ibn Abdullah ibn Utba]] and [[person/damra-ibn-said-al-mazini|Damra ibn Sa'id al-Mazini]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The first hadith is about the chapter on recitation in Friday prayer, Ihtib, and those who abandon it without excuse. It is narrated by Yahya from Malik from Damrah ibn Sa'id al-Mazini from Ubaydullah ibn Abdullah ibn Utbah: Al-Dahhak ibn Qays asked al-Nu'man ibn Bashir about what the Prophet used to recite on Friday after Surah al-Jumu'ah, and he told him that he used to recite in Surah Al-Ghashiyyah. It is also narrated by the verifier with Abu Dawood (1123), al-Nasa'i (3/112), Ibn Hibban, al-Darimi, Ahmad, and al-Bayhaqi from the chains of Malik's companions, and it refers to the introduction (16/321). {cite:muwatta-maruf-1997 p.168}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/al-numan-ibn-bashir|Al-Nu'man bin Bashir Al-Ansari]]، و [[person/al-dahhak-ibn-qays-al-fihri|Al-Dhahhak ibn Qais al-Fihri]]، و [[person/ubaydallah-ibn-abdallah-ibn-utba|Ubaydullah bin Abdullah bin Utbah]]، و [[person/damra-ibn-said-al-mazini|damra ibn said al mazini]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,296. {cite:muwatta-maruf-1997 1.296} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.296}

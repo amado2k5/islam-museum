@@ -2,10 +2,12 @@
 id: passage/muwatta-1-273
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-273.md}
 ---
-## Summary
-The first hadith in the chapter on listening quietly on Friday while the imam preaches. Yahya transmits from Malik from Abu al-Zinad from al-A'raj from Abu Hurayra: the Prophet told that whoever says "be quiet" to his companion while the imam preaches on Friday has spoken in vain. The editor cites Ahmad, al-Darimi, Abd al-Razzaq, al-Shafi'i, al-Bayhaqi and al-Baghawi, and notes Ibn Abd al-Barr's view that Malik had two chains for it: this one, and Ibn Shihab from Sa'id ibn al-Musayyab from Abu Hurayra. Yahya transmitted from Malik only the chain of Abu al-Zinad; al-Qa'nabi, Ibn al-Qasim and Ibn Wahb combined the two (al-Tamhid). {cite:muwatta-maruf-1997 p.159} {cite:muwatta-maruf-1997 p.160}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]], [[person/abu-al-zinad|Abdullah ibn Dhakwan Abu al-Zinad]] and [[person/abd-al-rahman-ibn-hormoz-al-araj|Abd al-Rahman ibn Hormuz al-A'raj]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The first hadith in the chapter on listening is on Friday while the Imam is delivering the sermon. It is narrated by Yahya from Malik from Abu Al-Zinad from Al-Araj from Abu Huraira: The Prophet informed that whoever says to his companion, 'Listen' while the Imam is delivering the Friday sermon, has been lying. It is narrated by the Muhaqqiq with Ahmad (2/485), Al-Darimi, Abd al-Razzaq, Al-Shafi'i, Al-Bayhaqi, and Al-Baghawi from the chains of Malik's companions. It is also reported from Ibn Abd al-Barr that Malik has two chains of narration: this one, and the chain of Ibn Shihab from Sa'id ibn Al-Musayyib from Abu Huraira, and that Yahya only narrated from Malik except the chain of Abu al-Zinad, compiled by Al-Qa'nabi, Ibn al-Qasim, and Ibn Wahb (Al-Tamhid 19/29). {cite:muwatta-maruf-1997 p.159} {cite:muwatta-maruf-1997 p.160}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/abd-al-rahman-ibn-hormoz-al-araj|Abdulrahman bin Hormoz Al-Araj]]. And it is built on it in doors [[practice/salah|Prayer]].

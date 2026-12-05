@@ -2,10 +2,15 @@
 id: passage/muwatta-1-517
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-517.md}
 ---
-## Summary
-A report from Malik that he was told the Prophet used to say: when a sea cloud rises and then moves toward the north, that is a copious spring. The editor explains that a cloud "rising from the sea" appears from the sea side and climbs, and "moving northward" means taking the direction of Syria, which lies to the north of Medina. The editor notes that Abu Mus'ab and Suwayd transmitted it, and that Ibn Abd al-Barr knows of no other source for it outside the Muwatta, except what al-Shafi'i mentions in his Book of Rain from Ibrahim ibn Muhammad ibn Abi Yahya from Ishaq ibn Abdullah in similar words. Ibn Abi Yahya is disparaged and abandoned, and Malik's report is better than his narration (al-Tamhid). {cite:muwatta-maruf-1997 p.267}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[place/al-sham|Syria]] and [[person/ibn-abd-al-barr|Ibn Abd al-Barr]]. Built on in the chapters on [[concept/anwa|the rising of stars]].
+## Summary
+A report on the topic of starry rain: Malik narrates that he heard that the Prophet used to say: If you create freely and then become pessimistic, that is a spring of Ghadiqah. The researcher explains "I established freely" as a cloud appearing from the sea side and rising, and "I became pessimistic" as taking towards the Levant, and the Levant from Medina in the north; he mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd, and he reports from Ibn Abd al-Barr that he does not know it in any way except in the Muwatta' except what Al-Shafi'i mentioned in the Book of Istisqa from Ibrahim ibn Muhammad ibn Abi Yahya from Ishaq ibn Abdullah in a similar manner, and Ibn Abi Yahya is criticized and abandoned, and Malik's report is better than his hadith (Al-Tamhid 24/377). {cite:muwatta-maruf-1997 p.267}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[place/al-sham|Levant]]، و [[person/ibn-abd-al-barr|Ibn Abd al-Barr]]. And it is built on it in doors [[concept/anwa|Al-Anwaa]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,517. {cite:muwatta-maruf-1997 1.517} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.517}

@@ -2,10 +2,15 @@
 id: passage/muwatta-1-193
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-193.md}
 ---
-## Summary
-A report that Malik transmits from Yahya ibn Sa'id from Sa'id ibn al-Musayyab, who used to say, in the chapter on the call while travelling: whoever prays in a desert wilderness has an angel on his right and an angel on his left, and when he calls and sets the iqama, behind him are angels like mountains. The editor notes that Abu Mus'ab and Suwayd transmitted it from Malik, and that Abd al-Razzaq transmitted it from Ibn Uyayna from Yahya ibn Sa'id. {cite:muwatta-maruf-1997 p.122}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/said-ibn-al-musayyab|Sa'id ibn al-Musayyab]] and [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Yahya ibn Sa'id from Sa'id ibn al-Musayyib that he used to say, in the chapter on calling during travel and without ablution: Whoever prays in a barren land prays an angel on his right and a king on his left. When he calls the adhan and stands, angels like mountains pray behind him. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd, and that Abd al-Razzaq narrated it from Ibn Uyaynah from Yahya ibn Sa'id. {cite:muwatta-maruf-1997 p.122}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,193. {cite:muwatta-maruf-1997 1.193} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.193}

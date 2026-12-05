@@ -2,10 +2,15 @@
 id: passage/muwatta-1-087
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-087.md}
 ---
-## Summary
-A report that Malik says he asked Ibn Shihab al-Zuhri how to wipe over socks. Ibn Shihab put one hand under the sock and the other over it and drew them across. Yahya transmits from Malik that Ibn Shihab's answer was the one he liked best of what he heard on the matter. The editor notes that Ibn Abi Shayba transmitted a similar description from Sa'id ibn Abd al-Aziz, who asked al-Zuhri. {cite:muwatta-maruf-1997 p.79}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]] and [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/wudu|ablution]].
+## Summary
+Malik narrates that he asked Ibn Shihab al-Zuhri about the description of wiping over the leather socks, so Ibn Shihab put one hand under the leather and the other above it, then commanded them; Yahya narrates from Malik that Ibn Shihab's statement is the most beloved he heard about it. It is in the chapter on wiping over the leather socks. The researcher mentions the narration of Ibn Abi Shaybah from Sa'id ibn Abd al-Aziz that he asked al-Zuhri and he described the same. {cite:muwatta-maruf-1997 p.79}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/wudu|wudu]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1.87. {cite:muwatta-maruf-1997 1.87} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.87}

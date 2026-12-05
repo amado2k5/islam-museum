@@ -2,10 +2,15 @@
 id: passage/muwatta-1-524
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-524.md}
 ---
-## Summary
-The first hadith in the chapter on the qibla. Yahya transmits from Malik from Abdullah ibn Dinar from Abdullah ibn Umar: while people at Quba were praying the dawn prayer, a messenger came and said that the Prophet had received a Qur'anic revelation that night and had been ordered to face the Ka'ba, so they faced it, for their faces had been toward Syria, and they turned to the Ka'ba. The editor cites al-Bukhari, Muslim, al-Nasa'i, Ahmad, Ibn Hibban, Ibn Khuzayma, Abu Awana, al-Shafi'i, Muhammad ibn al-Hasan and al-Bayhaqi, and refers to al-Tamhid. {cite:muwatta-maruf-1997 p.271}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/abdallah-ibn-dinar|Abdallah ibn Dinar]], [[place/quba|Quba]], [[building/masjid-quba|the Quba Mosque]], [[building/kaaba|the Ka'ba]] and [[event/change-of-qibla|the change of the qibla]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The first hadith is in the chapter on what was reported about the qiblah. Yahya narrates it from Malik from Abdullah ibn Dinar from Abdullah ibn Umar: While the people were in Qibba, during the dawn prayer, a coming came to them and said, 'The Prophet had sent down the Qur'an to him tonight and commanded him to face the Kaaba,' so they faced it, and their faces were facing al-Sham, so they turned toward the Kaaba. It is also narrated by the verified scholars in al-Bukhari (403, 4491, 4494, 7251), Muslim (2/66), al-Nasa'i, Ahmad, Ibn Hibban, Ibn Khuzaymah, Abu 'Awana, al-Shafi'i, Muhammad ibn al-Hasan, and al-Bayhaqi from the chains of Malik's companions, and he refers to the introduction (17/45). {cite:muwatta-maruf-1997 p.271}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]، و [[place/quba|Domes]]، و [[building/masjid-quba|Quba Mosque]]، و [[building/kaaba|The Kaaba]]، و [[event/change-of-qibla|Qibla Conversion]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,524. {cite:muwatta-maruf-1997 1.524} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.524}

@@ -2,10 +2,15 @@
 id: passage/muwatta-1-531
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-531.md}
 ---
-## Summary
-A report from Malik that he was told Busr ibn Sa'id reported that the Prophet said to women: whoever of you attends the night prayer, let her not touch perfume. The editor notes that Abu Mus'ab and Suwayd transmitted it, that it is connected in Ahmad, Muslim, al-Nasa'i and Ibn Khuzayma through Busr ibn Sa'id from Zaynab, the wife of Abdullah ibn Mas'ud, and that Muslim transmitted from Busr from Abu Hurayra the prohibition on a woman who has perfumed herself attending the night prayer. {cite:muwatta-maruf-1997 p.274}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/busr-ibn-said|Busr ibn Sa'id]], [[person/abdullah-ibn-masud|Abdullah ibn Mas'ud]] and [[person/abu-hurayra|Abu Hurayra]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik that he heard from Basr ibn Sa'id that the Prophet said to the women: Whoever among you witnesses the Isha prayer, do not touch any perfume. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd, and that it is connected with Ahmad (6/363), Muslim (2/33), An-Nasa'i, and Ibn Khuzaymah through Basr ibn Sa'id from Zaynab, the wife of Abdullah ibn Mas'ud, and that Muslim narrated from the hadith of Basr from Abu Huraira that anyone who is exposed to incense should attend Isha. {cite:muwatta-maruf-1997 p.274}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/busr-ibn-said|busr ibn said]]، و [[person/abdullah-ibn-masud|Abdullah bin Masoud]]، و [[person/abu-hurayra|Abu Huraira]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,531. {cite:muwatta-maruf-1997 1.531} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.531}

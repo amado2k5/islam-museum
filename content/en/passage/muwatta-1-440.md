@@ -2,10 +2,15 @@
 id: passage/muwatta-1-440
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-440.md}
 ---
-## Summary
-A report that Malik transmits from Zayd ibn Aslam that Umar ibn al-Khattab said: none of you should pray while pressing his thighs together, that is, while he holds back the need to relieve himself. The editor notes that Abu Mus'ab and Suwayd transmitted it. {cite:muwatta-maruf-1997 p.227}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]] and [[person/zayd-ibn-aslam|Zayd ibn Aslam]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Zayd ibn Aslam that Umar ibn Al-Khattab said: None of you should pray while he is tucked between his hips, meaning he is defending his needs; this is in the chapter on the prohibition of prayer and a person seeking his need. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd. {cite:muwatta-maruf-1997 p.227}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,440. {cite:muwatta-maruf-1997 1.440} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.440}

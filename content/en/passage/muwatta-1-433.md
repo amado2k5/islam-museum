@@ -2,10 +2,12 @@
 id: passage/muwatta-1-433
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-433.md}
 ---
-## Summary
-A report from Malik that Yahya ibn Sa'id transmitted to him that he was told Abu Dharr used to say that wiping the pebbles in prayer is a single wipe, and leaving it is better than red camels, in the chapter on wiping the pebbles during prayer. The editor notes that Abu Mus'ab and Suwayd transmitted it, and that Ibn Abd al-Barr said Abu Dharr's hadith on wiping pebbles is raised and sound, transmitted from al-Zuhri from Abu al-Ahwas from Abu Dharr (al-Tamhid). The editor finds its chain weak because Abu al-Ahwas al-Laythi is unknown, Ibn Ma'in weakened him, and al-Tirmidhi judged it good through the hadiths on the subject; al-Albani weakened it, and the established hadith is that of Mu'ayqib in the Sahihayn: if you must do it, do it once. {cite:muwatta-maruf-1997 p.223} {cite:muwatta-maruf-1997 p.224}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abu-dharr-al-ghifari|Abu Dharr al-Ghifari]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]], [[person/muayqib-ibn-abi-fatima|Mu'ayqib ibn Abi Fatima]] and [[person/al-albani-muhammad-nasir-al-din|al-Albani, Muhammad Nasir al-Din]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Yahya ibn Sa'id, in the chapter on wiping pebbles in prayer: He heard that Abu Dharr used to say that wiping pebbles in prayer is a single wiping and leaving it is better than red camels. The verifier mentions that he narrated it from Malik Abu Mus'ab and Suwayd, and he quotes Ibn Abd al-Barr that Abu Dharr's hadith about wiping pebbles is a marfu' authentic and preserved authentic and transmitted through Abu al-Ahwas from Abu Dharr (Al-Tamhid 24/116). The verifier considers its chain weak due to the ignorance of Abu al-Ahwas al-Laythi, from whom al-Zuhri narrated alone, and Ibn Ma'in weakened it. Al-Tirmidhi graded it good for the hadiths of the chapter, and Al-Albani weakened it. The authentic hadith is Mu'iqib in the two Sahihs: 'If you must do it, then once.' {cite:muwatta-maruf-1997 p.223} {cite:muwatta-maruf-1997 p.224}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abu-dharr-al-ghifari|Abu Dhar Al-Ghafari]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/muayqib-ibn-abi-fatima|Mu'ayqib ibn Abi Fatimah]]، و [[person/al-albani-muhammad-nasir-al-din|Albanian Muhammad Nasir al-Din]]. And it is built on it in doors [[practice/salah|Prayer]].
