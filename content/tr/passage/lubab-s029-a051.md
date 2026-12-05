@@ -2,17 +2,17 @@
 id: passage/lubab-s029-a051
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s029-a051.md}
 ---
 
-## Summary
-al-'Ankabut 29:51 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Yüce Tanrı'nın "Onlar için yeterli değil miydi" sözü, Al-Suyuti'nin bu yer hakkında yazdığı "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde şöyle geçer:
 
-The verse, in al-Suyuti's heading: «أولم يكفهم».
+Ayet onlara yetmiyor mu? İbn Cerir, İbn Ebu Hatim ve El-Derimi, Müsnedlerinde Amr ibn Dinar zincirinden Yahya ibn Ca'dah'dan rivayet ettiler; Müslümanlar Yahudilerden duyduklarını kaydettikleri kitaplarla geldiler. Peygamber dedi ki, 'Yoldan sapmış bir kalle Peygamberlerinin getirdiğini başkalarının getirdiği şeylere dilemesi yeterlidir. Böylece vahyedildi. Onlar için yeterli değil mi? Biz size Kitabı onlara okunmanız için indirdik.'
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Ankabut suresi, 51. ayet. Ayet [[passage/quran-29-51|29-51]].
 
-أولم يكفهم الآية أخرج ابن جرير وابن أبي حاتم والدارمي في مسنده من طريق عمرو بن دينار عن يحيى بن جعده قال جاء أناس من المسلمين بكتب قد كتبوا فيها بعض ما سمعوه من اليهود فقال النبي كفى بقوم ضلاله أن يرغبوا عما جاء به نبيهم إليهم إلى ما جاء به غيره إلى غيرهم فنزلت أولم يكفهم أنا أنزلنا عليك الكتاب يتلى عليهم
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-29-51|Kur'an 29-51]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı Kayıtlar 29:51'de yer alır. {cite:lubab-nuqul-shamela-2247 29:51} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 29:51}

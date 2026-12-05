@@ -2,17 +2,17 @@
 id: passage/lubab-s022-a025
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s022-a025.md}
 ---
 
-## Summary
-al-Hijr 15 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Yüce Adam'ın sözü: "Ve kim ateizmle oraya dönerse" — bu yer hakkında Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde şöyle belirtilir:
 
-The verse, in al-Suyuti's heading: «ومن يرد فيه بإلحاد».
+Ve kim bunu ateizmle reddederse, İbn Abi Hatim İbn Abbas'tan rivayet etti: Peygamber, Abdullah ibn Anis'i iki adamla gönderdi; biri göçmen, diğeri Ensar'dan, ve onlar soylarıyla övündüler. Abdullah ibn Anis öfkelendi, el-Ensari'yi öldürdü, sonra İslam'dan döndü ve Mekke'ye kaçtı. Hakkında vahyedildi ve onu ateizmle reddeden haksızdır.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Hac suresi, 25. ayet. Ayet [[passage/quran-22-25|22-25]].
 
-ومن يرد فيه بإلحاد الآية أخرج ابن أبي حاتم عن ابن عباس قال بعث النبي عبد الله بن أنيس مع رجلين أحدهما مهاجر والآخر من الأنصار فافتخروا في الأنساب فغضب عبد الله بن أنيس فقتل الأنصاري ثم ارتد عن الإسلام وهرب إلى مكة فنزلت فيه ومن يرد فيه بإلحاد بظلم الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-22-25|Kur'an 22-25]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtlar 22:25'te yer alır. {cite:lubab-nuqul-shamela-2247 22:25} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 22:25}

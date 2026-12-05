@@ -2,17 +2,17 @@
 id: passage/lubab-s024-a031
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s024-a031.md}
 ---
 
-## Summary
-an-Nur 24:31 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Yüce: "Ve inanan kadınlara söyle" — Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında geçer:
 
-The verse, in al-Suyuti's heading: «وقل للمؤمنات».
+Ve inanan kadınlara ayeti söyle. İbn Ebi Hatim Mukatil'den rivayet etti, o şöyle dedi: Jabir ibn Abdullah'ın Asmaa bint Marthad'ın onun için bir palmiye ağacında olduğunu ve kadınları tutulmadan üzerine soktuğunu, böylece bacaklarındaki bilekler, göğüsleri ve tüyleri göründüğünü anlattı. Asma' dedi ki, "Bu ne kadar çirkin." Allah bunu vahyetti: "Ve iman eden kadınlara ayeti söyle." İbn Cerir Hadrami'den bir kadının iki gümüş çuval alıp bir kayış aldığını, bir grubun yanından geçip bacağını vurduğunu ve bileziğin beline düştüğünü anlattı. Bir ses çıkardı ve Allah vahyetti: "Ayaklarına çarpmayacaklar."
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], En-Nur suresi, 31. ayet. Ayet [[passage/quran-24-31|24-31]].
 
-وقل للمؤمنات الآية أخرج ابن أبي حاتم عن مقاتل قال بلغنا أن جابر بن عبد الله حدث أن أسماء بنت مرثد كانت في نخل لها فجعل النساء يدخلن عليها غير متأزرات فيبدو ما في أرجلهن يعني الخلاخل وتبدو صدورهن وذوائبهن فقالت أسماء ما أقبح هذا فأنزل الله في ذلك وقل للمؤمنات الآية وأخرج ابن جرير عن حضرمي أن إمرأة اتخذت صرتين من فضة واتخذت جزعا فمرت على قوم فضربت برجلها فوقع الخلخال على الجزع فصوت فأنزل الله ولا يضربن بأرجلهن
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-24-31|Kur'an 24-31]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtları 24:31'de geçer. {cite:lubab-nuqul-shamela-2247 24:31} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 24:31}

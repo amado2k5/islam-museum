@@ -2,17 +2,17 @@
 id: passage/lubab-s008-a058
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s008-a058.md}
 ---
 
-## Summary
-al-Anfal 8:58 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ya da korkarsın" — bu kaynak Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «وإما تخافن».
+Yoksa ayetten mi korkuyorsun? Ebu Şeyh İbn Şihab'dan rivayet etti ki, Cebrail Allah'ın Elçi'ne yaklaştı ve şöyle dedi: 'Silahlarını bıraktın ve hala insanları arıyorsun, çık dışarı, çünkü Allah sana Kurayza izin verdi ve onlara indirdi. Yoksa ayeti ihanet eden bir konut mu korkuyorsun?'
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Enfal Suresi, 58. ayet. Ayet [[passage/quran-8-58|8-58]].
 
-وإما تخافن الآية روى أبو الشيخ عن ابن شهاب قال دخل جبريل على رسول الله فقال قد وضعت السلاح وما زلت في طلب القوم فاخرج فان الله قد أذن لك في قريظة وأنزل فيهم وإما تخافن من قوم خيانة الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-8-58|Kur'an 8-58]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 8:58'de geçer. {cite:lubab-nuqul-shamela-2247 8:58} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 8:58}
