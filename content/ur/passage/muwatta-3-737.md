@@ -2,10 +2,15 @@
 id: passage/muwatta-3-737
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-737.md}
 ---
-## موجز
-یحییٰ کہتے ہیں: مالک نے کہا: کھیتی کی بیع جائز نہیں یہاں تک کہ وہ اپنے غلاف میں خشک ہو جائے اور پانی سے بے نیاز ہو جائے۔ محقق ذکر کرتے ہیں کہ «قال يحيى: قال مالك» کا قول نسخہ م میں نہیں۔ {cite:muwatta-maruf-1997 p.368}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/zakat|زکاۃ]]۔
+## خلاصہ
+یحییٰ فرماتے ہیں: مالک نے فرمایا: فصلوں کی فروخت اس وقت تک درست نہیں جب تک وہ اپنی آستین میں خشک نہ ہو جائے اور پانی سے آزاد نہ ہو جائے۔ تصدیق کنندہ میں ذکر ہے کہ جملہ "یحییٰ نے کہا: مالک نے کہا" مسودہ م میں نہیں ملتا۔ {cite:muwatta-maruf-1997 p.368}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat|زکات]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 737 میں موجود ہے۔ {cite:muwatta-maruf-1997 737} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 737}

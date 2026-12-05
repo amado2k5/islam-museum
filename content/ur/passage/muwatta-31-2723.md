@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2723
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2723.md}
 ---
-## موجز
-مالک کو جابر بن عبداللہ سے پہنچا کہ رسول اللہ نے فرمایا: جب آدمی بیمار کی عیادت کرتا ہے تو رحمت میں گھس جاتا ہے، یہاں تک کہ جب بیٹھ جاتا ہے تو وہ رحمت اس میں ٹھہر جاتی ہے، یا اسی جیسی بات فرمائی۔ محقق ذکر کرتے ہیں کہ موطا میں یہ حدیث مرسل ہے، اور معن بن عیسیٰ نے اسے عائشہ سے متصل روایت کیا، اور ابن وہب نے موطا کے سوا متصل روایت کیا۔ {cite:muwatta-maruf-1997 p.534}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/jabir-ibn-abdallah|جابر بن عبداللہ]]۔ ویُبنی علیه فی ابواب [[concept/maradh|مرض]]۔
+## خلاصہ
+مالک نے جابر ابن عبداللہ سے روایت کی کہ رسول اللہ نے فرمایا: جب کوئی بیمار واپس آتا ہے تو اسے رحم ملتا ہے، یہاں تک کہ جب وہ اس کے ساتھ بیٹھتا ہے تو میں اس میں اسے تلاوت کرتا ہوں، یا کچھ ایسا ہی۔ مصدق کا ذکر ہے کہ یہ حدیث موطہ میں مرسیل کے طور پر ہے، اور معین بن عیسیٰ نے اسے عائشہ سے منسلک روایت کیا ہے، اور ابن وہب نے اسے غیر موطہ روایت میں بھی بیان کیا ہے۔ {cite:muwatta-maruf-1997 p.534}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/jabir-ibn-abdallah|jabir ibn abdallah]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/maradh|maradh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2723 میں موجود ہے۔ {cite:muwatta-maruf-1997 2723} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2723}

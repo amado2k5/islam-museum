@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2675
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2675.md}
 ---
-## موجز
-مالک، سہیل بن ابی صالح سے، وہ اپنے والد سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ کے پاس ایک کافر مہمان آیا، تو آپ نے اس کے لیے ایک بکری کا دودھ دوہنے کا حکم دیا تو اس نے اس کا دودھ پی لیا، پھر ایک اور بکری کا دودھ پیا، پھر ایک اور کا، یہاں تک کہ اس نے سات بکریوں کا دودھ پی لیا۔ پھر صبح وہ مسلمان ہو گیا، تو آپ نے اس کے لیے ایک بکری کا دودھ دوہنے کا حکم دیا تو اس نے اس کا دودھ پی لیا، پھر دوسری بکری کا حکم دیا تو اس نے اسے پورا نہ پیا۔ رسول اللہ نے فرمایا: مومن ایک آنت میں پیتا ہے، اور کافر سات آنتوں میں پیتا ہے۔ {cite:muwatta-maruf-1997 p.512}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/suhayl-ibn-abi-salih|سہیل بن ابی صالح]]، و[[person/abu-hurayra|ابو ہریرہ]]۔ ویُبنی علیه فی ابواب [[concept/adab|الأدب النبوی]]۔
+## خلاصہ
+مالک نے سہیل ابن ابی صالح سے اپنے والد ابو ہریرہ سے روایت کی کہ رسول اللہ نے انہیں ایک کافر کے مہمان کے طور پر مدعو کیا، تو انہوں نے ایک بھیڑ کا دودھ نکالا اور اس کا دودھ پیا، پھر ایک اور پی، پھر ایک اور پی، یہاں تک کہ سات گچھے دودھ پیے۔ پھر صبح اور اسلام قبول کیا، تو انہوں نے ایک بھیڑ منگوائی جو دودھ دی گئی اور اس کا دودھ پیا، پھر ایک اور بھیڑ منگوائی جو مکمل نہ کر سکی۔ رسول اللہ نے فرمایا: مومن ایک آنت میں پیتا ہے، اور کافر سات آنتوں میں۔ {cite:muwatta-maruf-1997 p.512}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/suhayl-ibn-abi-salih|suhayl ibn abi salih]]، و [[person/abu-hurayra|ابو ہریرہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/adab|نبوی ادب]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2675 میں موجود ہے۔ {cite:muwatta-maruf-1997 2675} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2675}

@@ -2,10 +2,15 @@
 id: passage/muwatta-26-2352
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-26-2352.md}
 ---
-## موجز
-مالک نے اس مکاتب یا مدبر کے بارے میں کہا جو دونوں میں سے کسی ایک نے ایک لونڈی خریدی، پھر اس سے صحبت کی، تو وہ حاملہ ہو گئی اور بچہ جنا: ہر ایک کا بچہ اپنی لونڈی کے درجے میں ہے، وہ اس کی آزادی سے آزاد ہوں گے اور اس کی غلامی سے غلام۔ پس جب وہ خود آزاد ہو جائے تو اس کی ام ولد اس کے مال میں سے ایک مال ہے جو آزادی کے وقت اسے سپرد کیا جائے گا۔ {cite:muwatta-maruf-1997 p.370}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-26-mudabbar|الموطأ، كتاب المدبر]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/tadbir|تدبیر]]، و[[concept/umm-walad|ام ولد]]۔
+## خلاصہ
+مالک نے 'مکتب یا مدبیر' میں فرمایا: ان میں سے ایک نے ایک غلام لڑکی خریدی، اس کے ساتھ جنسی تعلق قائم کیا، اور وہ حاملہ ہوئی اور بچے کو جنم دیا۔ ہر ایک اپنی غلام لڑکی سے اپنی اپنی حالت میں پیدا ہوا؛ وہ اس کی آزادی سے آزاد ہوئے اور اس کا غلام آزاد ہوا۔ اگر وہ خود کو آزاد کرے تو اس کے بچے کی ماں صرف اس کی اپنی جائیداد سے ایک جائیداد ہے جو اسے آزاد ہونے پر دی جاتی ہے۔ {cite:muwatta-maruf-1997 p.370}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-26-mudabbar|الموطا، کتاب المدبر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tadbir|tadbir]]، و [[concept/umm-walad|umm walad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2352 میں موجود ہے۔ {cite:muwatta-maruf-1997 2352} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2352}

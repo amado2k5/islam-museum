@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2796
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2796.md}
 ---
-## موجز
-مالک، نافع سے، وہ ابو لبابہ سے روایت کرتے ہیں کہ رسول اللہ نے گھروں میں موجود سانپوں کو قتل کرنے سے منع فرمایا۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر کے قول کے مطابق مالک سے درست یحییٰ اور دوسروں کی روایت ہے: نافع، ابو لبابہ سے، کیونکہ نافع نے اسے ابن عمر کے ساتھ ابو لبابہ سے سنا۔ اور وہ ذکر کرتے ہیں کہ قعنبی نے ابن عمر کی حدیث میں ذو الطفیتین اور ابتر کا استثناء بڑھایا، اور ابن عبدالبر نے جزم کیا کہ یہ قعنبی کے اوہام میں سے ہے۔ {cite:muwatta-maruf-1997 p.570}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/nafi-al-madani|نافع المدنی]]، و[[person/abu-lubaba-ibn-abd-al-mundhir|ابو لبابہ بن عبدالمنذر]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔
+## خلاصہ
+مالک نے نفع، ابو لبابا سے روایت کی ہے کہ رسول اللہ نے گھروں میں سانپوں کو مارنے سے منع کیا تھا۔ محقق ابن عبدالبار کے بیان کا ذکر کرتا ہے کہ مستند روایت مالک، یحییٰ اور دیگر سے: نافعی سے ابو لبابا سے، کیونکہ نافعی نے اسے ابن عمر کے ساتھ ابو لبابا سے سنا۔ ذکر ہے کہ القنبی نے ابن عمر کی حدیث سے ذو الطیتین اور العبطار کی استثناء شامل کی، اور ابن عبد البار نے کہا کہ یہ القنبی کے وہم سے ہے۔ {cite:muwatta-maruf-1997 p.570}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/abu-lubaba-ibn-abd-al-mundhir|ابو لبابہ ابن عبد المنذر]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2796 میں موجود ہے۔ {cite:muwatta-maruf-1997 2796} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2796}

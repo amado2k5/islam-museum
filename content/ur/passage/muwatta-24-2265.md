@@ -2,10 +2,15 @@
 id: passage/muwatta-24-2265
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-24-2265.md}
 ---
-## موجز
-مالک، ہشام بن عروہ سے، وہ اپنے والد سے، وہ عائشہ سے بریرہ کا قصہ روایت کرتے ہیں: وہ عائشہ سے اپنی کتابت کے مال میں مدد مانگنے آئی، تو اس کے مالکوں نے ولاء اپنے لیے شرط رکھا۔ نبی نے عائشہ کو حکم دیا کہ اسے خرید کر آزاد کریں اور ان کے لیے ولاء کی شرط لگائیں، کیونکہ ولاء اسی کا ہے جو آزاد کرے۔ پھر نبی نے ان شرطوں کا انکار کیا جو اللہ کی کتاب میں نہیں، اور واضح کیا کہ ہر وہ شرط جو اللہ کی کتاب کے خلاف ہو باطل ہے، خواہ کتنی ہی ہو۔ {cite:muwatta-maruf-1997 p.334} {cite:muwatta-maruf-1997 p.335}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-24-itq|الموطأ، كتاب العتق والولاء]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/hisham-ibn-urwa|ہشام بن عروہ]]، و[[person/urwa-ibn-al-zubayr|عروہ بن الزبیر]]، و[[person/aisha|عائشہ بنت ابی بکر]]۔ ویُبنی علیه فی ابواب [[concept/kitaba|کتابت]]، و[[concept/wala|ولاء]]۔
+## خلاصہ
+مالک نے ہشام بن اروہ سے اپنے والد سے بریرہ کی کہانی سنائی ہے جس نے عائشہ سے اپنی تحریر کے لیے مالی معاونت طلب کی، اس لیے اس کے خاندان نے ان کے ساتھ وفاداری مقرر کی۔ نبی نے عائشہ کو حکم دیا کہ وہ اسے خریدے، آزاد کرے، اور ان کے لیے وفاداری کی شرط رکھے، کیونکہ وفاداری اس کے لیے ہے جو اسے آزاد کرے۔ پھر نبی نے ان شرائط کو رد کیا جو کتاب اللہ میں نہیں پائی گئیں اور وضاحت کی کہ کوئی بھی شرط جو کتاب اللہ سے متصادم ہو وہ باطل ہے، چاہے وہ کئی ہی کیوں نہ ہوں۔ {cite:muwatta-maruf-1997 p.334} {cite:muwatta-maruf-1997 p.335}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-24-itq|المواطہ، آزادی اور وفاداری کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/urwa-ibn-al-zubayr|اروہ ابن الزبیر]]، و [[person/aisha|عائشہ بنت ابی بکر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/kitaba|kitaba]]، و [[concept/wala|wala]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2265 میں موجود ہے۔ {cite:muwatta-maruf-1997 2265} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2265}

@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2542
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-29-2542.md}
 ---
-## موجز
-مالک کا قول: لگام پکڑنے والا، ہانکنے والا اور سوار، سب اس کے ضامن ہیں جو جانور نے پہنچایا، الا یہ کہ جانور بدک جائے بغیر اس کے کہ اس کے ساتھ کچھ کیا جائے جس سے وہ بدکا ہو۔ اور عمر بن الخطاب نے اس شخص کے بارے میں فیصلہ دیا جس نے اپنا گھوڑا دوڑایا تھا کہ اس پر عقل ⁦(دیت)⁩ ہے۔ مالک نے کہا: لگام پکڑنے والا، سوار اور ہانکنے والا اس سے زیادہ مستحق ہیں کہ تاوان دیں جس نے اپنا گھوڑا دوڑایا تھا۔ {cite:muwatta-maruf-1997 p.441}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-29-uqul|الموطأ، كتاب العقول]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/diya|دیت]]۔
+## خلاصہ
+مالک نے فرمایا: رہنما، ڈرائیور اور سوار سب جانور کے وار کے ذمہ دار ہیں، سوائے اس کے کہ جانور بغیر کچھ کیے نیزہ مارے۔ عمر بن خطاب نے حکم دیا کہ جس نے اپنا گھوڑا چلایا وہ عقل سے ہوگا۔ مالک نے فرمایا: رہنما، سوار اور ڈرائیور کو اس کے گھوڑے چلانے والے کی طرف سے جرمانہ زیادہ ہو سکتا ہے۔ {cite:muwatta-maruf-1997 p.441}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-29-uqul|المواطہ، ذہنوں کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/diya|diya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2542 میں موجود ہے۔ {cite:muwatta-maruf-1997 2542} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2542}

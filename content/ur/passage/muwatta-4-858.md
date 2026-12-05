@@ -2,10 +2,15 @@
 id: passage/muwatta-4-858
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-4-858.md}
 ---
-## موجز
-مالک روایت کرتے ہیں کہ انہوں نے اہل علم کو منع کرتے سنا کہ شعبان کے اس دن کا روزہ رکھا جائے جس میں شک ہو، جب اس کی نیت رمضان کی ہو۔ اور وہ کہتے ہیں کہ جس نے بغیر رویت کے روزہ رکھا، پھر ثبوت آیا کہ وہ رمضان کا دن تھا، تو اس پر اس کی قضا ہے، اور نفلی نیت سے اس کے روزے کو وہ کچھ برا نہیں سمجھتے۔ مالک کہتے ہیں: یہی ہمارے ہاں کا معاملہ ہے، اور جس پر میں نے اپنے شہر کے اہل علم کو پایا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (836) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.414} {cite:muwatta-maruf-1997 p.415}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/ruyat-al-hilal|رؤیت ہلال]]، و[[concept/qada-al-sawm|قضاء الصوم]]، و[[practice/sawm-tatawwu|صوم التطوع]]۔
+## خلاصہ
+مالک روایت کرتے ہیں کہ انہوں نے علماء کو شبان سے سنا ہے کہ اگر وہ رمضان کا ارادہ رکھتے ہیں تو روزہ رکھنے سے منع کرتے ہیں۔ وہ یقین رکھتے ہیں کہ جو شخص بغیر دیکھے روزہ رکھے، اور پھر یہ ثابت ہو جائے کہ رمضان ہے، اسے خود بنانا ہوگا، اور وہ روزہ کو جان بوجھ کر نقصان دہ نہیں سمجھتے۔ مالک فرماتا ہے: یہ ہمارے ساتھ ہے، اور ہمارے ملک کے علماء اسے سمجھ چکے ہیں۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ بات مالک ابو مصعب (836) سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.414} {cite:muwatta-maruf-1997 p.415}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-04-siyam|الموطا، کتاب روزہ]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ruyat-al-hilal|ruyat al hilal]]، و [[concept/qada-al-sawm|qada al sawm]]، و [[practice/sawm-tatawwu|sawm tatawwu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 858 میں موجود ہے۔ {cite:muwatta-maruf-1997 858} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 858}

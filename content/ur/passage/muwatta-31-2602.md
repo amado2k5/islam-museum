@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2602
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2602.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ ایک شخص سے روایت کرتے ہیں کہ انہوں نے کہا: زید بن ثابت میرے پاس آئے جب میں اسواف میں تھا اور میں نے النہس نامی پرندے کا شکار کیا تھا، تو انہوں نے اسے میرے ہاتھ سے لے کر چھوڑ دیا۔ {cite:muwatta-maruf-1997 p.468}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[place/al-madina|المدینہ]]، و[[person/zayd-ibn-thabit|زید بن ثابت]]۔ ویُبنی علیه فی ابواب [[concept/haram|حرم]]۔
+## خلاصہ
+یحییٰ نے مجھے مالک سے ایک آدمی سے روایت کی جس نے کہا: زید بن ثابت میرے پاس آیا جب میں اسواف میں تھا، اور میں نے ایک قسم کا پرندہ پکڑ لیا تھا جسے نس کہتے ہیں، تو اس نے اسے میرے ہاتھ سے لے کر بھیج دیا۔ {cite:muwatta-maruf-1997 p.468}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[place/al-madina|al madina]]، و [[person/zayd-ibn-thabit|زید بن ثابت]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/haram|haram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2602 میں موجود ہے۔ {cite:muwatta-maruf-1997 2602} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2602}

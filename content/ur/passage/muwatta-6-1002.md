@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1002
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1002.md}
 ---
-## موجز
-محرم کے پچھنے لگوانے کے باب کی پہلی حدیث۔ مالک، یحییٰ بن سعید سے، وہ سلیمان بن یسار سے روایت کرتے ہیں کہ رسول اللہ نے احرام کی حالت میں سر کے اوپر پچھنے لگوائے، اور وہ اس وقت مکہ کے راستے میں لحی جمل نامی جگہ پر تھے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1182)، سوید اور دیگر نے روایت کیا۔ {cite:muwatta-maruf-1997 p.469} {cite:muwatta-maruf-1997 p.470}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/sulayman-ibn-yasar|سلیمان بن یسار]]، و[[place/mecca|مکہ المکرمہ]]۔ ویُبنی علیه فی ابواب [[practice/ihram|احرام]]۔
+## خلاصہ
+محرم کے دوران کپنگ کے باب کی پہلی حدیث ہے۔ مالک نے یحییٰ ابن سعید سے سلیمان بن یاسر سے روایت کی ہے کہ رسول اللہ نے احرام میں سر کے اوپر کپنگ کی، اور اس وقت وہ اونٹ کے مزار پہنے ہوئے تھے، جو مکہ جانے کے راستے پر واقع ہے۔ تصدیق کنندہ میں ذکر ہے کہ انہوں نے یہ روایت مالک، ابو مصعب (1182)، سوید اور دیگر سے کی۔ {cite:muwatta-maruf-1997 p.469} {cite:muwatta-maruf-1997 p.470}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/sulayman-ibn-yasar|سلیمان بن یاسر]]، و [[place/mecca|مکہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1002 میں موجود ہے۔ {cite:muwatta-maruf-1997 1002} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1002}

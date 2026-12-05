@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2417
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2417.md}
 ---
-## موجز
-مالک، ربیعہ بن ابی عبدالرحمن سے روایت کرتے ہیں کہ زبیر بن العوام کو ایک شخص ملا جس نے ایک چور پکڑا تھا اور وہ اسے حاکم کے پاس لے جانا چاہتا تھا، تو زبیر نے اس کے لیے سفارش کی کہ اسے چھوڑ دے۔ اس شخص نے کہا: نہیں، یہاں تک کہ میں اسے حاکم تک لے جاؤں۔ زبیر نے کہا: جب تم اسے حاکم تک لے جاؤ تو اللہ سفارش کرنے والے اور جس کی سفارش کی جائے دونوں پر لعنت کرے۔ {cite:muwatta-maruf-1997 p.398}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]، و[[person/rabiah-ibn-abi-abd-al-rahman|ربیعہ بن ابی عبدالرحمن]]، و[[person/zubayr-ibn-al-awwam|زبیر بن العوام]]۔
+## خلاصہ
+مالک ربیع ابن ابی عبدالرحمن سے روایت کرتے ہیں کہ الزبیر بن العوام نے ایک آدمی سے ملاقات کی جو ایک چور کو لے گیا تھا جب وہ اسے سلطان کے پاس لے جانے والا تھا، تو زبیر نے اسے بھیجنے کے لیے سفارش کی۔ اس شخص نے کہا: نہیں، جب تک کہ اس نے سلطان کو اطلاع نہ دی۔ الزبیر نے فرمایا: اگر تم سلطان کو اس کے بارے میں اطلاع دو تو اللہ شفاعت کرنے والے اور سفارش کرنے والے دونوں پر لعنت کرے۔ {cite:muwatta-maruf-1997 p.398}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/rabiah-ibn-abi-abd-al-rahman|rabiah ibn abi abd al rahman]]، و [[person/zubayr-ibn-al-awwam|الزبیر بن العوام]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2417 میں موجود ہے۔ {cite:muwatta-maruf-1997 2417} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2417}

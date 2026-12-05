@@ -2,10 +2,15 @@
 id: passage/muwatta-4-818
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-4-818.md}
 ---
-## موجز
-باب: روزے دار کے پچھنے لگوانے کا بیان، اس کا پہلا حدیث۔ مالک، نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ وہ روزے کی حالت میں پچھنے لگواتے تھے، پھر بعد میں اسے چھوڑ دیا، پس جب روزہ رکھتے تو افطار تک پچھنے نہ لگواتے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور محمد بن الحسن الشیبانی (355) نے روایت کیا، اور شافعی نے اسے «ثم ترك ذلك» کے بغیر روایت کیا۔ {cite:muwatta-maruf-1997 p.401}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]۔ ویُبنی علیه فی ابواب [[practice/hijama|حجامہ]]، و[[practice/sawm-tatawwu|صوم التطوع]]۔
+## خلاصہ
+پہلی حدیث روزہ رکھنے والے کے لیے کپنگ تھراپی کے بارے میں ہے۔ مالک نے عبداللہ ابن عمر سے نافع سے روایت کی ہے کہ وہ روزے کے دوران کپنگ کرتے تھے، پھر رک جاتے تھے۔ جب وہ روزہ رکھتے تھے تو کپنگ نہیں کرتے تھے جب تک کہ روزہ نہ توڑتے۔ تصدیق کنندہ میں ذکر ہے کہ انہوں نے یہ روایت ملک ابو مصعب سوید اور محمد بن الحسن الشیبانی (355) سے سنائی، اور شافعی نے یہ روایت بغیر کہے کہ 'پھر چھوڑ دیا'۔ {cite:muwatta-maruf-1997 p.401}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-04-siyam|الموطا، کتاب روزہ]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hijama|hijama]]، و [[practice/sawm-tatawwu|sawm tatawwu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 818 میں موجود ہے۔ {cite:muwatta-maruf-1997 818} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 818}

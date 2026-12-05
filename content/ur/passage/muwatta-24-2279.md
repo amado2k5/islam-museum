@@ -2,10 +2,15 @@
 id: passage/muwatta-24-2279
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-24-2279.md}
 ---
-## موجز
-مالک کو پہنچا کہ سعید بن المسیب نے ایک شخص کے بارے میں کہا جو تین بیٹے اور آزاد کیے ہوئے موالی چھوڑ کر مر گیا، پھر اس کے دو بیٹے مر گئے اور ان کی اولاد چھوڑی: تو تین میں سے جو باقی رہا وہ موالی کا ولاء وراثت میں لے گا، اور جب وہ مر جائے تو اس کی اولاد اور اس کے بھائیوں کی اولاد موالی کے ولاء میں برابر ہوں گے۔ {cite:muwatta-maruf-1997 p.340}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-24-itq|الموطأ، كتاب العتق والولاء]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/said-ibn-al-musayyab|سعید بن المسیب]]۔ ویُبنی علیه فی ابواب [[concept/wala|ولاء]]۔
+## خلاصہ
+مالک نے سنا کہ سعید ابن المسیب نے ایک ایسے شخص کے بارے میں کہا جو تین بیٹے اور آزاد غلام چھوڑ کر مر گیا، پھر اس کے دو بیٹے بچے چھوڑ کر مر گئے: باقی تین آزاد شدگان کی وفاداری کے وارث بنتے ہیں۔ اگر وہ مر جائے تو اس کے بچے اور اس کے بھائیوں کے بچے آزاد شدہ غلاموں کی وفاداری میں برابر ہیں۔ {cite:muwatta-maruf-1997 p.340}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-24-itq|المواطہ، آزادی اور وفاداری کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/said-ibn-al-musayyab|سعید بن المصیب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/wala|wala]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2279 میں موجود ہے۔ {cite:muwatta-maruf-1997 2279} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2279}

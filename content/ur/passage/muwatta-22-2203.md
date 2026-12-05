@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2203
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2203.md}
 ---
-## موجز
-مالک، نافع سے روایت کرتے ہیں کہ عبداللہ بن عمر کو حفصہ بنت عمر کا گھر وراثت میں ملا۔ انہوں نے کہا: حفصہ نے زید بن الخطاب کی بیٹی کو جب تک وہ زندہ رہے اس میں رہنے کا حق دیا تھا۔ جب زید بن الخطاب کی بیٹی فوت ہو گئیں تو عبداللہ بن عمر نے رہائش کا وہ حصہ اپنے قبضے میں لے لیا، کیونکہ وہ اسے اپنا سمجھتے تھے۔ {cite:muwatta-maruf-1997 p.303}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/nafi-al-madani|نافع المدنی]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/hafsa|حفصہ بنت عمر]]۔ ویُبنی علیه فی ابواب [[concept/hiba|ہبہ]]۔
+## خلاصہ
+مالک نے نافع سے روایت کی کہ عبداللہ بن عمر نے حفصہ بنت عمر کا گھر وراثت میں پایا، کہتے ہوئے: حفصہ نے زید ابن خطاب کی بیٹی کو زندہ رہنے تک اپنے پاس رکھا۔ جب زید بن خطاب کی بیٹی فوت ہوئی، تو عبداللہ بن عمر نے یہ رہائش وراثت میں پائی اور اسے اپنا سمجھا۔ {cite:muwatta-maruf-1997 p.303}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/hafsa|حفصہ بنت عمر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/hiba|hiba]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2203 میں موجود ہے۔ {cite:muwatta-maruf-1997 2203} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2203}

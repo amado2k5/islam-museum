@@ -2,10 +2,15 @@
 id: passage/muwatta-4-804
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-4-804.md}
 ---
-## موجز
-مالک، زید بن اسلم سے، وہ عطاء بن یسار سے روایت کرتے ہیں کہ عبداللہ بن عباس سے روزے دار کے بوسے کے بارے میں پوچھا گیا تو انہوں نے بوڑھے کے لیے اس کی رخصت دی اور نوجوان کے لیے اسے ناپسند کیا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور ابن وہب نے طحاوی اور شافعی کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.395}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]، و[[person/ata-ibn-yasar|عطاء بن یسار]]، و[[person/zayd-ibn-aslam|زید بن اسلم]]۔ ویُبنی علیه فی ابواب [[practice/sawm-ramadan|صیام رمضان]]۔
+## خلاصہ
+مالک نے زید بن اسلم سے عطا ابن یسار سے روایت کی ہے کہ عبداللہ ابن عباس سے روزے رکھنے والے کے لیے قبلہ کے بارے میں پوچھا گیا، اس لیے اس نے بزرگوں کے لیے قبله کی اجازت دی اور نوجوان کو ناپسند کیا۔ مصدق میں ذکر ہے کہ اس نے یہ واقعہ مالک، ابو مسعب، سوید، اور ابن وہب سے الطحاوی اور الشافعی کے مطابق بیان کیا۔ {cite:muwatta-maruf-1997 p.395}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-04-siyam|الموطا، کتاب روزہ]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]، و [[person/ata-ibn-yasar|عطا بن یاسر]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sawm-ramadan|رمضان کا روزہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 804 میں موجود ہے۔ {cite:muwatta-maruf-1997 804} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 804}

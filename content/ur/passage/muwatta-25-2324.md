@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2324
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2324.md}
 ---
-## موجز
-مالک کا قول: ہمارے ہاں حکم یہ ہے کہ جب مکاتب اپنی تمام قسطیں ان کی مقررہ مدت سے پہلے ادا کر دے تو اسے یہ حق ہے، اور آقا کے لیے انکار جائز نہیں، کیونکہ اس سے اس پر خدمت اور سفر کی ساری شرطیں ساقط ہو جاتی ہیں۔ اور آدمی کی آزادی پوری نہیں ہوتی جب اس پر غلامی کا کچھ باقی ہو، اور نہ اس کی حرمت مکمل ہوتی ہے، نہ اس کی گواہی جائز ہوتی ہے، اور نہ اس کی میراث واجب ہوتی ہے۔ اور آقا کے لیے مناسب نہیں کہ آزادی کے بعد اس پر خدمت کی شرط لگائے۔ {cite:muwatta-maruf-1997 p.358}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]۔
+## خلاصہ
+مالک نے فرمایا: مسئلہ یہ ہے کہ اگر عہدے اپنی جگہ کے سامنے تمام ستارے رکھ لیں تو یہ اس کے لیے جائز ہے، اور اس کا مالک انکار نہیں کرے گا، کیونکہ اس سے خدمت اور سفر کی تمام شرائط ختم ہو جاتی ہیں، اس شخص کے باقی غلام آزاد نہیں ہوتے، اس کی حرمت مکمل نہیں ہوتی، اس کی گواہی جائز نہیں، اور اس کی وراثت واجب نہیں۔ مالک کو آزادی کے بعد اس سے خدمت کا تقاضا نہیں کرنا چاہیے۔ {cite:muwatta-maruf-1997 p.358}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2324 میں موجود ہے۔ {cite:muwatta-maruf-1997 2324} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2324}
