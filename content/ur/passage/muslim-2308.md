@@ -2,10 +2,15 @@
 id: passage/muslim-2308
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-2308.md}
 ---
-## موجز
-صحیح مسلم کے کتاب الفضائل میں ابن عباس کی روایت: رمضان میں جبریل کے ساتھ قرآن کی مدارست کے ساتھ آپ کی خیر کی سخاوت بڑھ جاتی تھی — رمضان کی پہلی مدارست کی تصویر۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abdullah-ibn-abbas|عبداللہ بن عباس]]، و[[person/jibril|جبریل]]، و[[concept/al-shamail-al-muhammadiyya|الشمائل المحمدیۃ]]۔
+## خلاصہ
+ابن عباس کی کتاب فضائل صحیح مسلم میں روایت: رمضان میں جبرائیل کے قرآن کے مطالعے کے ساتھ ان کی نیکی میں سخاوت بڑھ جاتی ہے — جو رمضان کی پہلی قسم ہے۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]، و [[person/jibril|گیبریل]]، و [[concept/al-shamail-al-muhammadiyya|محمدی خصوصیات]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-muslim|صحیح مسلم]]، اور اس کا حوالہ اس کے ریکارڈز 2308 میں موجود ہے۔ {cite:sahih-muslim 2308} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-muslim 2308} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-muslim 2308}

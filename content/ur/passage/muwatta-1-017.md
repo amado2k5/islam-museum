@@ -2,10 +2,15 @@
 id: passage/muwatta-1-017
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-017.md}
 ---
-## موجز
-بلاغ، باب «من أدرك رکعۃ من الصلاۃ» میں: مالک روایت کرتے ہیں کہ انہیں پہنچا کہ عبداللہ بن عمر اور زید بن ثابت کہتے تھے کہ جس نے رکعت پالی اس نے سجدہ بھی پا لیا، یعنی امام کے ساتھ رکوع پانا پوری رکعت پانا ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور یحییٰ بن بکیر نے بیہقی کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.42}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/zayd-ibn-thabit|زید بن ثابت]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+اس باب میں ایک پیغام ہے کہ کون رکعت پکڑتا ہے: مالک نے سنا کہ عبداللہ بن عمر اور زید بن ثابت کہتے تھے کہ جو رکعہ پکڑتا ہے وہ سجدہ کر چکا ہے، یعنی امام کے ساتھ سجدہ سمجھنا پوری رکعت کو سمجھنا ہے۔ تصدیق کنندہ کے مطابق اس نے یہ روایت مالک، ابو مسیعب، سوید، اور یحییٰ بن بقییر سے کی ہے جیسا کہ البیحقی کے مطابق ہے۔ {cite:muwatta-maruf-1997 p.42}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/zayd-ibn-thabit|زید بن ثابت]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1.17 میں موجود ہے۔ {cite:muwatta-maruf-1997 1.17} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.17}

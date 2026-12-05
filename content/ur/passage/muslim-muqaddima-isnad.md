@@ -2,10 +2,15 @@
 id: passage/muslim-muqaddima-isnad
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-muqaddima-isnad.md}
 ---
-## موجز
-صحیح مسلم کے مقدمے میں عبداللہ بن المبارک کا قول نقل میں اعتماد کے واجب ہونے کے بارے میں: علم حدیث کی پوری بنیاد کا تأسیسی جملہ — اگر سند نہ ہوتی تو جو چاہتا کہہ دیتا۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/abd-allah-ibn-al-mubarak|عبداللہ بن المبارک]]، و[[concept/isnad|الإسناد]]، و[[work/sahih-muslim|صحیح مسلم]]۔
+## خلاصہ
+صحیح مسلم کے تعارف میں عبداللہ ابن مبارک کا بیان کہ نقل و حمل میں اعتبار کی ذمہ داری ہے؛ حدیث کے پورے علم کے لیے ایک بنیادی بیان — اگر یہ سلسلہ نہ ہوتا تو جو چاہے وہ جو چاہے کہتا۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/abd-allah-ibn-al-mubarak|عبداللہ بن المبارک]]، و [[concept/isnad|انتساب]]، و [[work/sahih-muslim|صحیح مسلم]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-muslim|صحیح مسلم]]. {cite:sahih-muslim muqaddima} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-muslim muqaddima} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-muslim muqaddima}

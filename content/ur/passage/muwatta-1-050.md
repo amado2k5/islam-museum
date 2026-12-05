@@ -2,10 +2,15 @@
 id: passage/muwatta-1-050
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-050.md}
 ---
-## موجز
-مالک روایت کرتے ہیں کہ انہوں نے اپنے استاد ربیعہ بن ابی عبدالرحمن کو دیکھا کہ وہ مسجد میں کئی بار قے کرتے ⁦(قلس کرتے)⁩ لیکن نہ جاتے اور نہ وضو کرتے یہاں تک کہ نماز پڑھ لیتے؛ یہ باب ما لا یجب منہ الوضوء میں ہے۔ محقق «القلس» کی تفسیر اس چیز سے کرتے ہیں جو پیٹ سے منہ بھر یا اس سے کم نکلے اور وہ قے نہ ہو، اور ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.59} {cite:muwatta-maruf-1997 p.60}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/rabia-ibn-abi-abd-al-rahman|ربیعہ بن ابی عبدالرحمن]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/wudu|الوضوء]]۔
+## خلاصہ
+مالک روایت کرتے ہیں کہ انہوں نے اپنے استاد ربیعہ بن ابی عبدالرحمن کو مسجد میں بار بار بیٹھے دیکھا، اس لیے وہ نماز کے بغیر باہر نہیں جاتے یا وضو نہیں کرتے تھے؛ یہ اس سیکشن کے تحت ہے کہ کیا وضو ضروری نہیں۔ المحقق قلس کی تشریح کرتے ہیں کہ وہ خلا سے منہ کے ساتھ یا منہ کے نیچے سے نکلتی ہے اور وہ باقی نہیں رہتی، اور ذکر کرتے ہیں کہ انہوں نے یہ بات مالک، ابو مصعب اور سوید سے سنائی ہے۔ {cite:muwatta-maruf-1997 p.59} {cite:muwatta-maruf-1997 p.60}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/rabia-ibn-abi-abd-al-rahman|rabia ibn abi abd al rahman]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/wudu|wudu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.50 ہے۔ {cite:muwatta-maruf-1997 1.50} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.50}

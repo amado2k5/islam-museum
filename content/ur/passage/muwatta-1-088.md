@@ -2,10 +2,15 @@
 id: passage/muwatta-1-088
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-088.md}
 ---
-## موجز
-باب ما جاء فی الرعاف کا پہلا اثر۔ یحییٰ مالک سے، وہ نافع سے روایت کرتے ہیں کہ عبداللہ بن عمر کو نماز میں نکسیر آتی تو وہ پھر جاتے، وضو کرتے، پھر واپس آ کر جو نماز پڑھ چکے تھے اس پر بنا کرتے اور کلام نہ کرتے۔ محقق بیہقی سے نقل کرتے ہیں کہ شافعی نے کہا کہ ابن عمر اور ابن المسیب خون سے وضو لازم نہیں سمجھتے تھے، بلکہ ان کے وضو سے مراد خون اور جسم کے اس حصے کا دھونا تھا جس پر وہ لگا، نہ کہ نماز کا وضو؛ اور عرب بعض اعضاء کے دھونے کو بھی وضو کہتے ہیں ⁦(السنن 1/143)⁩۔ {cite:muwatta-maruf-1997 p.80}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]، و[[person/al-shafii|محمد بن ادریس الشافعی]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]، و[[practice/wudu|الوضوء]]۔
+## خلاصہ
+پہلی روایت اس باب میں ہے جو ناک سے خون بہنے کے بارے میں بیان کی گئی ہے۔ یحییٰ نے مالک سے نفیع سے روایت کی ہے کہ جب عبداللہ ابن عمر نماز میں ہوتا تو وہ منہ موڑ کر وضو کرتا اور پھر واپس آ کر اس پر انحصار کرتا جو اس نے دعا کی اور جو نہیں کہا۔ المحقق البیحقی سے بیان کرتا ہے کہ ابن عمر اور ابن المسیب نے وضو کو خون میں نہیں دیکھا بلکہ وضو کا مطلب خون اور جسم پر پڑنے والے اثرات کو دھونا تھا، نہ کہ نماز کے وضو کو، اور عرب کچھ اعضا دھونے کو ودو کہتے ہیں ⁦(السنان 1/143)⁩۔ {cite:muwatta-maruf-1997 p.80}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/al-shafii|محمد بن ادریس الشافعی]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]]، و [[practice/wudu|wudu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.88 ہے۔ {cite:muwatta-maruf-1997 1.88} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.88}

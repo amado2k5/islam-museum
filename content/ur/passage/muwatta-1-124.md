@@ -2,10 +2,15 @@
 id: passage/muwatta-1-124
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-124.md}
 ---
-## موجز
-یحییٰ بن سعید سے، وہ سلیمان بن یسار سے مالک کا روایت کردہ، باب اعادۃ الجنب الصلاۃ میں: عمر بن الخطاب نے لوگوں کو فجر کی نماز پڑھائی، پھر اپنی زمین الجرف کی طرف گئے تو اپنے کپڑے میں احتلام کا نشان پایا، تو اس کی علت یہ بتائی کہ جب لوگوں کو «ودک» ⁦(گوشت اور چربی کی چکناہٹ)⁩ لگی تو رگیں نرم ہو گئیں؛ پھر انہوں نے غسل کیا، کپڑے سے احتلام کا نشان دھویا اور اپنی نماز دوبارہ پڑھی۔ محقق «الودک» کی تفسیر گوشت اور چربی کی چکناہٹ سے کرتے ہیں، اور ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا، اور عبدالرزاق کی مصنف کا حوالہ دیتے ہیں۔ {cite:muwatta-maruf-1997 p.94} {cite:muwatta-maruf-1997 p.95}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/sulayman-ibn-yasar|سلیمان بن یسار]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[place/al-jurf|الجُرف]]۔ ویُبنی علیه فی ابواب [[concept/tahara|الطہارۃ]]، و[[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک کی روایت یحییٰ ابن سعید سے سلیمان ابن یاسر سے، جس میں نماز کے دوبارہ واپسی کے بارے میں بڑی ناپاکی کی حالت میں ہے: عمر بن خطاب نے لوگوں کی نماز صبح کی قیادت کی، پھر اپنے زمین الجرف گئے اور اپنے لباس میں نمی کی ایک شکل دیکھی۔ انہوں نے وضاحت کی کہ جب وہ بدبو دار ہو گئے، یعنی چربی والا گوشت اور چربی تو رگیں پتلی ہو گئیں، اس لیے انہوں نے اپنے لباس سے گیلا خواب دھویا اور اپنی نماز دوبارہ شروع کی۔ محقق ودک کو گوشت اور چربی کے ساتھ چکنائی کے طور پر بیان کرتے ہیں، ذکر کرتے ہیں کہ انہوں نے یہ ملک ابو مصعب اور سوید سے روایت کی، اور عبد الرزاق کے مصنف کی طرف اشارہ کرتے ہیں۔ {cite:muwatta-maruf-1997 p.94} {cite:muwatta-maruf-1997 p.95}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/sulayman-ibn-yasar|سلیمان بن یاسر]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[place/al-jurf|چٹان]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tahara|پاکیزگی]]، و [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,124 ہے۔ {cite:muwatta-maruf-1997 1.124} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.124}

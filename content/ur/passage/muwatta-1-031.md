@@ -2,10 +2,15 @@
 id: passage/muwatta-1-031
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-031.md}
 ---
-## موجز
-عبدالرحمن بن المجبر سے مالک کا روایت کردہ اثر، باب النہی عن دخول المسجد بریح الثوم وتغطیۃ الفم میں: سالم بن عبداللہ بن عمر جب کسی شخص کو نماز میں منہ ڈھانپے ہوئے دیکھتے تو اس کا کپڑا اس کے منہ سے زور سے کھینچتے یہاں تک کہ وہ اسے ہٹا دیتا۔ محقق عبدالرحمن بن المجبر کا تعارف کراتے ہیں کہ وہ عبدالرحمن بن عبدالرحمن بن عمر بن الخطاب ہیں، جنہیں «المجبر» اس لیے کہا گیا کہ وہ گرے اور ان کی ہڈی ٹوٹ گئی تو جوڑ دی گئی؛ اور ابن ماکولا سے نقل کرتے ہیں کہ رواۃ میں اس نام کے تین لگاتار افراد اس کے سوا معروف نہیں۔ {cite:muwatta-maruf-1997 p.49}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/salim-ibn-abd-allah-ibn-umar|سالم بن عبداللہ بن عمر بن الخطاب]]، و[[person/abd-al-rahman-ibn-al-mujabbar|عبدالرحمن بن المجبر]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+عبدالرحمن ابن المجبر کی مالک کی روایت میں، جو مسجد میں لہسن کی بو کے ساتھ داخل ہونے اور منہ ڈھانپنے کی ممانعت کے باب میں بیان کی گئی ہے: جب سلیم ابن عبداللہ بن عمر نے نماز پڑھتے ہوئے ایک آدمی کو منہ ڈھانپتے دیکھا، تو وہ لباس کو اندر سے سختی سے کھینچ کر اتار دیتا۔ محقق عبدالرحمن بن المجار کو عبدالرحمن بن عمر بن خطاب کے طور پر شناخت کرتا ہے۔ انہیں المجار اس لیے کہا جاتا تھا کہ وہ گر کر ٹوٹ گیا، اس لیے انہیں مجبور کیا گیا۔ ابن مکولا سے روایت ملتی ہے کہ اس روایت میں تین راوی اس نام سے جانے جاتے ہیں سوائے ان کے۔ {cite:muwatta-maruf-1997 p.49}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/salim-ibn-abd-allah-ibn-umar|سلیم بن عبداللہ بن عمر بن الخطاب]]، و [[person/abd-al-rahman-ibn-al-mujabbar|abd al rahman ibn al mujabbar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.31 ہے۔ {cite:muwatta-maruf-1997 1.31} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.31}

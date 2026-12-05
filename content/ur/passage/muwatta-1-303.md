@@ -2,10 +2,15 @@
 id: passage/muwatta-1-303
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-303.md}
 ---
-## موجز
-ایک اثر جو مالک یزید بن رومان سے روایت کرتے ہیں، باب ما جاء فی قیام رمضان میں: عمر بن الخطاب کے زمانے میں لوگ رمضان میں تیئیس رکعت پڑھتے تھے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور یحییٰ بن بکیر نے بیہقی کے ہاں روایت کیا، اور بغوی نے معلقاً نکالا۔ {cite:muwatta-maruf-1997 p.172}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/yazid-ibn-ruman|یزید بن رومان]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]، و[[practice/sawm-ramadan|صیامِ رمضان]]۔
+## خلاصہ
+ملک کی روایت میں یزید ابن رومن نے رمضان کے مقام کے باب میں کہا: عمر بن خطاب کے زمانے میں رمضان میں لوگ تئیس رکعہ کے ساتھ کھڑے ہوتے تھے۔ تصدیق کنندہ کے مطابق اس نے یہ روایت ملک ابو مصعب اور یحییٰ ابن بقییر سے بیحقی کے مطابق سنائی ہے، اور البغاوی نے اس پر تبصرہ کیا ہے۔ {cite:muwatta-maruf-1997 p.172}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/yazid-ibn-ruman|yazid ibn ruman]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]]، و [[practice/sawm-ramadan|رمضان کا روزہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,303 ہے۔ {cite:muwatta-maruf-1997 1.303} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.303}

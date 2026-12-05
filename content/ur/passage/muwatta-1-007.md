@@ -2,10 +2,15 @@
 id: passage/muwatta-1-007
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-007.md}
 ---
-## موجز
-ایک اثر جو مالک اپنے چچا ابو سہیل نافع بن مالک سے، وہ اپنے والد مالک بن ابی عامر سے روایت کرتے ہیں، باب وقوت الصلاۃ میں: عمر بن الخطاب نے ابو موسیٰ اشعری کو لکھا کہ وہ ظہر اس وقت پڑھیں جب سورج ڈھل جائے، اور عصر اس وقت جب سورج سفید اور صاف ہو اس سے پہلے کہ اس میں زردی آئے، اور مغرب غروب کے وقت، اور عشاء کو اس وقت تک مؤخر کریں جب تک نیند غالب نہ آئے، اور فجر ستاروں کے نمایاں اور گھنے ہونے کی حالت میں پڑھیں اور اس میں مفصل کی دو طویل سورتیں پڑھیں۔ محقق ذکر کرتے ہیں کہ یہ مالک سے ابو مصعب الزہری، سوید بن سعید اور عبدالرزاق نے روایت کیا۔ {cite:muwatta-maruf-1997 p.37} {cite:muwatta-maruf-1997 p.38}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، کتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/abu-musa-al-ashari|ابو موسیٰ اشعری]]، و[[person/abu-suhayl-nafi-ibn-malik|ابو سہیل نافع بن مالک]]، و[[person/malik-ibn-abi-amir-al-asbahi|مالک بن ابی عامر الاصبحی]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک نے اپنے چچا ابو سہیل نفع ابن ملک کی طرف سے اپنے والد ملک ابن ابی امیر کی روایت میں نماز کی خوراک اور خوراک کے بارے میں روایت کی: عمر بن الخطاب نے ابو موسیٰ العشعرری کو خط لکھا کہ جب سورج غروب ہو جائے تو ظهر کی نماز پڑھیں، اور عصر اور سورج پیلے ہونے سے پہلے خالص سفید ہوں، اور مغرب غروب ہونے پر، اور عشاء کو اس وقت تک مؤخر کریں جب تک نیند اس پر حاوی نہ ہو، اور فجر کی نماز ستاروں کے آپس میں جڑے ہوئے دو لمبی سورات المفسال کی تلاوت کریں۔ مصدق میں ذکر ہے کہ انہوں نے یہ قصہ ملک ابو مصعب الزهری، سوید ابن سعید، اور عبد الرزاق سے روایت کی۔ {cite:muwatta-maruf-1997 p.37} {cite:muwatta-maruf-1997 p.38}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/abu-musa-al-ashari|ابو موسیٰ العشعرری]]، و [[person/abu-suhayl-nafi-ibn-malik|abu suhayl nafi ibn malik]]، و [[person/malik-ibn-abi-amir-al-asbahi|malik ibn abi amir al asbahi]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.7 ہے۔ {cite:muwatta-maruf-1997 1.7} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.7}
