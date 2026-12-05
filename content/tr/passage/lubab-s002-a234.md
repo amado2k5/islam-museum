@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a234
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a234.md}
 ---
 
-## Summary
-al-Baqara 2:240 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Yüce: "Ve ölen ve geride eş bırakanlar" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «والذين يتوفون منكم ويذرون أزواجا».
+Ve ölen ve geride eş bırakanlar, İshaq ibn Rahveyh'in Muqatil ibn Hibban'dan Tafsir'inde rivayet ettiği gibi, Taif halkından bir adam çocukları, erkek ve kadınları, yanında anne babası ve karısıyla Medine'ye gelmiştir. Medine'de ölmüştür ve bu Peygamber'e bildirilmiştir; Peygamber, anne babasına ve çocuklarına iyilik göstermiştir. Eşine sadece kocasının malını yılın yılına kadar harcamaları emredilmiştir ve bu yazıda vahyedilmiştir. Ve ölen ve geride eş bırakanlar, ayet
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bakkara Suresi, 240. ayet. Ayet [[passage/quran-2-240|2-240]].
 
-والذين يتوفون منكم ويذرون أزواجا الآية أخرج إسحق ابن راهويه في تفسيره عن مقاتل بن حبان أن رجلا من أهل الطائف قدم المدينة وله أولاد رجال ونساء ومعه أبواه وامرأته فمات بالمدينة فرفع ذلك إلى النبي فأعطى الوالدين وأعطى أولاده بالمعروف ولم يعط امرأته شيئا غير أنهم أمروا أن ينفقوا عليها تركة زوجها إلى الحول وفيه نزلت والذين يتوفون منكم ويذرون أزواجا الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-240|Kur'an 2-240]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtları 2:240'ta yer alır. {cite:lubab-nuqul-shamela-2247 2:240} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:240}

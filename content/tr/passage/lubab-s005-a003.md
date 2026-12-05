@@ -2,17 +2,17 @@
 id: passage/lubab-s005-a003
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s005-a003.md}
 ---
 
-## Summary
-al-Ma'ida 5:3 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Onun sözü, Yüce Olan: "Leş sana yasak edilmiştir" — Al-Suyuti tarafından bu yerle ilgili olarak "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde şöyle belirtilir:
 
-The verse, in al-Suyuti's heading: «حرمت عليكم الميتة».
+Size yasaktır ceset ayeti, İbn Mandah Sahabeler Kitabı'nda Abdullah ibn Ciblah ibn Hibban ibn Hajar'ın yolundan anlatılır, babasından büyükbabası Hibban'dan gelen o da şöyle dedi: Biz Allah'ın Resulüyle birlikteydik, ben ölü et olan bir tencerenin altına yakıyordum ve leş yasaklarını vahametti, ben de tenceri dengeledim.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Mezide suresi, 3. ayet. Ayet [[passage/quran-5-3|5-3]].
 
-حرمت عليكم الميتة الآية أخرج ابن منده في كتاب الصحابة من طريق عبد الله بن جبلة بن حبان بن حجر عن أبيه عن جده حبان قال كنا مع رسول الله وأنا أوقد تحت قدر فيها لحم ميتة فأنزل تحريم الميتة فأكفأت القدر
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-5-3|Kur'an 5-3]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kronikler 5:3'te geçer. {cite:lubab-nuqul-shamela-2247 5:3} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 5:3}

@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a159-r2
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a159-r2.md}
 ---
 
-## Summary
-al-Baqara 2:174 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Yüce Adam'ın sözü: "Gerçekten de gizleyenler" — bu yer al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «إن الذين يكتمون».
+Gerçekten de, İbn Cerir'in ayetini gizleyenler, İkrime'den O'nun sözünü şöyle anlattılar: "Gerçekten Allah'ın Kitap'tan ve İmran ailesinden indirdiği şeyleri gizleyenler, Allah'ın ahdıyla satın alanlar Yahudiler arasında indirilmiştir." El-Tehalabi, İbn Abbas'tan Ebu Salih tarafından Al-Kalbi aracılığıyla rivayet edilmiştir; Ebu Salih şöyle demiştir: Bu ayet Yahudilerin liderleri ve alimleri hakkında indirilmiştir. Onlar en alt tabakalarından hediyeler ve nimetler alır, Peygamber'in onlardan gönderilmesini umarlardı. Muhammed başkalarından gönderildiğinde, yiyeceklerinin ve liderliklerinin kaybolacağından korkarlardı. Bu yüzden Muhammed'in tanımını benimsediler, değiştirdiler ve kendilerine getirdiler: "Bu, zamanın kıyreti ortaya çıkacak Peygamber'in tanımıdır, bu Peygamber'in tanımından farklı." Böylece Allah vahiy etti: Gerçekten Allah'ın Kitap'tan (ayet) indirdiği şeyi gizleyenler
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bakara suresi, 174. ayet. Ayet [[passage/quran-2-174|2-174]].
 
-إن الذين يكتمون الآية أخرج ابن جرير عن عكرمة في قوله إن الذين يكتمون ما أنزل الله من الكتاب والتي في آل عمران إن الذين يشترون بعهد الله نزلتا جميعا في يهود وأخرج الثعلبي من طريق الكلبي عن أبي صالح عن ابن عباس قال نزلت هذه الآية في رؤساء اليهود وعلمائهم كانو يصيبون من سفلتهم الهدايا والفضل وكانوا يرجون أن يكون النبي المبعوث منهم فلما بعث محمد من غيرهم خافوا ذهاب مأكلتهم وزوال رياستهم فعمدوا إلى صفة محمد فغيروها ثم أخرجوها إليهم وقالوا هذا نعت النبي الذي يخرج في آخر الزمان لا يشبه نعت هذا النبي فانزل الله إن الذين يكتمون ما أنزل الله من الكتاب الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-174|Kur'an 2-174]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 2:174'te geçer. {cite:lubab-nuqul-shamela-2247 2:174} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:174}

@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a102
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a102.md}
 ---
 
-## Summary
-al-Baqara 2:102 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Onun sözü, Yüce Olan: "Ve okuduklarınıza uyun" — Bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «واتبعوا ما تتلو».
+Ve ayetin okunduğunu takip edin. İbn Cerir, Şehr bin Hawshab'tan rivayet etmiştir: Yahudiler şöyle demiştir: "Muhammed'in hakikatle yalanı karıştırdığına bakın, Süleyman'ı peygamberlerle anıyor. O, rüzgarda süren bir büyücü değil miydi?" Sonra Yüce Allah vahiy etti ve şeytanların söylediklerini takip ettiler. Bu ayeti Ebu el-Aliya'dan İbn Ebi Hatim okuduğudur; Yahudiler bir keresinde Peygamber'e Tevrat'tan konular hakkında sorular sormuşlardır, ancak Allah ona sorduklarını söylemiş, o da onlara karşı çıkmıştır. Bunu görünce, "Bu, bize indirileni bizden daha bilicidir" dediler, ona sihir hakkında sorular sordular ve onunla tartıştılar. Sonra Allah vahiy etti ve şeytanların söylediklerini takip ettiler.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bakaraya suresi, 102. ayet. Ayet [[passage/quran-2-102|2-102]].
 
-واتبعوا ما تتلو الآية ك أخرج ابن جرير عن شهر بن حوشب قال قالت اليهود انظروا إلى محمد يخلط الحق بالباطل يذكر سليمان مع الأنبياء أفما كان ساحرا يركب الريح فأنزل الله تعالى واتبعوا ما تتلو الشياطين الآية وأخرج ابن أبي حاتم عن أبي العالية أن اليهود سألوا النبي زمانا عن أمور من التوراة لا يسألونه عن شئ من ذلك إلا أنزل الله عليه ما سألوا عنه فيخصمهم فلما رأوا ذلك قالوا هذا أعلم بما أنزل الينا منا وأنهم سألوه عن السحر وخاصموه به فأنزل الله واتبعوا ما تتلو الشياطين
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-102|Kur'an 2-102]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtları 2:102'de geçer. {cite:lubab-nuqul-shamela-2247 2:102} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:102}

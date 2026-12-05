@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a221
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a221.md}
 ---
 
-## Summary
-al-Baqara 2:221 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Yüce Yüce Adam'ın sözü: "Ve inanana kadar müşrikləri kadınlarla evlenme" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «ولا تنكحوا المشركات حتى يؤمن».
+Ve onlar inanana kadar müşrikləri olan kadınlarla evlenmeyin. İbn al-Mundhir, İbn Ebi Hatim ve El-Vahidi Mukatil'den rivayet ettiler; Mukatil şöyle dedi: Bu ayet, İbn Ebi Murtad el-Ghanavi hakkında indirilmiştir; Peygamber, onunla bir sarılma ile evlenmek için izin istedi, o ise çok tanrılıydı ve bu yüzden vahy edildi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bakaraya Suresi, 221. ayet. Ayet [[passage/quran-2-221|2-221]].
 
-ولا تنكحوا المشركات حتى يؤمن أخرج ابن المنذر وابن أبي حاتم والواحدي عن مقاتل قال نزلت هذه الآية في ابن أبي مرثد الغنوي إستأذن النبي في عناق أن يتزوجها وهي مشركة وكانت ذات حظ وجمال فنزلت
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-221|Kur'an 2-221]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 2:221'de geçer. {cite:lubab-nuqul-shamela-2247 2:221} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:221}

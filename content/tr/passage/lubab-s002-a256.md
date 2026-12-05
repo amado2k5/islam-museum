@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a256
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a256.md}
 ---
 
-## Summary
-al-Baqara 2:256 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Yüce Adam'ın sözü: "Dinde zorlama yoktur," Ebu Davud ve En-Nasa'i tarafından anlatılan—bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde şöyle belirtilir:
 
-The verse, in al-Suyuti's heading: «لا إكراه في الدين روى أبو داود والنسائي».
+Dinde zorlama yoktur. Ebu Davud, El-Nasai ve İbn Hibban, İbn Abbas'tan rivayet etmişlerdir: Bir kadın eskiden tava gibiydi ve çocuğu olursa onu Yahudileştirmek için kendini yapardı. Banu Nadir sürgün edildiğinde, bazıları Ensar'ın oğullarından idi ve 'Oğullarımızı terk etmeyeceğiz.' dediler. Böylece Allah 'Dinde zorlama yoktur' diye vahyetti. İbn Cerrah, Said veya İkrimeden İkrimeden şöyle rivayet etti: 'Dinde zorlama olmadığı vahyedildi: Banu Salim ibn Awf'tan Ensar'dan Al-Husayn adında bir adam vardı. İki Hristiyan oğlu vardı ve Müslümandı. Peygamber'e dedi ki, 'Onları tutmamalı mıyım, çünkü Hristiyanlıkla evlenmeyi reddettiler?' Allah ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bakara suresi, 256. ayet. Ayet [[passage/quran-2-256|2-256]].
 
-لا إكراه في الدين روى أبو داود والنسائي وابن حبان عن ابن عباس قال كانت المرأة تكون مقلاة فتجعل على نفسها إن عاش لها ولد أن تهوده فلما أجليت بنو النضير كان فيهم من أبناء الأنصار فقالوا لا ندع أبناءنا فأنزل الله لا إكراه في الدين أخرج ابن جرير من طريق سعيد أو عكرمة عن ابن عباس قال نزلت لا إكراه في الدين في رجل من الأنصار من بني سالم بن عوف يقال له الحصين كان له إبنان نصرانيان وكان هو مسلما فقال للنبي ألا أستكرههما فإنهما قد أبيا إلا النصرانية فأنزل الله الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-256|Kur'an 2-256]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 2:256'da geçer. {cite:lubab-nuqul-shamela-2247 2:256} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:256}

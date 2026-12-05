@@ -2,17 +2,17 @@
 id: passage/lubab-s007-a184
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s007-a184.md}
 ---
 
-## Summary
-al-A'raf 7 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce: "Ya da düşünmediler" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «أو لم يفتكروا».
+Yoksa ayeti hatırlamadılar mı? İbn Ebu Hatim ve Ebu Şeyh Qatada'dan rivayet ettiler; Katadah şöyle dedi: Bize Peygamber'in Safa üzerinde durduğu ve Kureyş'i çağırdığı ve onlara sürekli 'Uyluk' diye seslendiği anladım: Ey falancanın oğulları, falancanın oğulları, Allah'ın kudretleri ve olayları hakkında onları uyararak. Onlara söyleyen, bu yoldaşınızın deli olduğunu ve sabaha kadar uyuduğunu söyledi, Allah böyle vahyetti. Yoksa onlar sahabelerinin herhangi bir cenneti olacağını düşünmediler mi? Gerçekten o sadece açık bir uyarıcıdır.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Suresi Al-A'raf, ayet 184. Ayet [[passage/quran-7-184|7-184]].
 
-أو لم يفتكروا الآية أخرج ابن أبي حاتم وأبو الشيخ عن قتادة قال ذكر لنا أن النبي قام على الصفا فدعا قريشا فجعل يدعوهم فخذا فخذا يا بني فلان يا بني فلان يحذرهم بأس الله ووقائعه فقال قائلهم إن صاحبكم هذا لمجنون بات يهوت إلى الصباح فأنزل الله أو لم يفتكروا ما بصاحبهم من جنة إن هو إلا نذير مبين
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-7-184|Kur'an 7-184]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı kayıtlarında 7:184'te yer alır. {cite:lubab-nuqul-shamela-2247 7:184} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 7:184}

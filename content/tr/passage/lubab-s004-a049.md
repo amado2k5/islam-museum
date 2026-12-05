@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a049
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s004-a049.md}
 ---
 
-## Summary
-an-Nisa 4:49 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Zekat verenleri görmedin mi?" — El-Süyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul al-Nuzul" adlı eserinde bu kaynaktan yer alır:
 
-The verse, in al-Suyuti's heading: «ألم تر إلى الذين يزكون».
+Kendini arındıranları görmedin mi? Bu ayeti İbn Abbas'tan İbn Ebi Hatim anlatmıştır; şöyle der: Yahudiler çocuklarını öne çıkarır, onlarla dua eder ve onları kurbana yaklaştırırlardı, günahları ve kusurları olmadığını iddia ederlerdi. Allah kendini arındıranlara vahyetmedi. İbn Cerrah da benzer bir şeyi İkrimah, Mücahid, Ebu Malik ve diğerlerinden rivayet etti.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An-Nisa suresi, 49. ayet. Ayet [[passage/quran-4-49|4-49]].
 
-ألم تر إلى الذين يزكون الآية أخرج ابن أبي حاتم عن ابن عباس قال كانت اليهود يقدمون صبيانهم يصلون بهم ويقربون قربانهم يزعمون أنهم لا خطايا لهم ولا ذنوب فأنزل الله ألم تر إلى الذين يزكون أنفسهم وأخرح ابن جرير نحوه عن عكرمة ومجاهد وأبي مالك وغيرهم
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-4-49|Kur'an 4-49]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 4:49'da geçer. {cite:lubab-nuqul-shamela-2247 4:49} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 4:49}

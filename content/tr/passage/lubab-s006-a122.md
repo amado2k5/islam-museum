@@ -2,17 +2,17 @@
 id: passage/lubab-s006-a122
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s006-a122.md}
 ---
 
-## Summary
-al-An'am 6:65 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ya da ölü olan" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «أو من كان ميتا».
+Ya da kim öldüyse, Ebu Şeyh'in İbn Abbas'tan rivayet ettiği ayet, "Ya da kim öldüyse ve biz onu dirilttik," diye şöyle dedi: Ömer ve Ebu Cell'de vahyedildi, İbn Cerir de benzer şekilde el-Dahhak'tan rivayet etti.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An'Suresi, 122. ayet. Ayet [[passage/quran-6-122|6-122]].
 
-أو من كان ميتا الآية أخرج أبو الشيخ عن ابن عباس في قوله أو من كان ميتا فأحييناه قال نزلت في عمر وأبي جهل وأخرج ابن جرير عن الضحاك مثله
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-6-122|Kur'an 6-122]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 6:122'de geçer. {cite:lubab-nuqul-shamela-2247 6:122} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 6:122}

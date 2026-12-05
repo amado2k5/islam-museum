@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a170
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a170.md}
 ---
 
-## Summary
-al-Baqara 2:170 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ve onlara 'Takip edin' denildiğinde" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «وإذا قيل لهم اتبعوا».
+Ve onlara (K) ayetini takip etmeleri söylendiğinde, İbn Ebi Hatim, İbn Abbas'tan Said veya İkrime aracılığıyla rivayet etti; Abbas, Allah'ın Resulü Yahudileri İslam'a çağırdı, onları cesaretlendirdi ve Allah'ın cezası ve cezası konusunda uyardı. Rafi' ibn Huraymala şöyle dedi: Malik ibn Awf şöyle dedi: "Aksine, ey Muhammed, biz oğullarımızı bulduğumuz şeyi, bizden daha bilgili ve daha iyi olan aklı yoluyla takip ederiz. Allah bunu vahyetti. Ve onlara 'Allah'ın vahyettiğini takip edin' dendiğinde de.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Sure-El-Bakarah, 170. ayet. Ayet [[passage/quran-2-170|2-170]].
 
-وإذا قيل لهم اتبعوا الآية ⁦(ك)⁩ أخرج ابن أبى حاتم من طريق سعيد أو عكرمة عن ابن عباس قال دعا رسول الله اليهود إلى الإسلام ورغبهم فيه وحذرهم عذاب الله ونقمته فقال رافع بن حريملة قال ومالك ابن عوف بل نتبع يا محمد ما وجدنا عليه آبناءنا عن فهم كانوا أعلم وخيرا منا فأنزل الله في ذلك وإذا قيل لهم اتبعوا ما أنزل الله الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-170|Kur'an 2-170]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtlarında 2:170'te yer alır. {cite:lubab-nuqul-shamela-2247 2:170} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:170}

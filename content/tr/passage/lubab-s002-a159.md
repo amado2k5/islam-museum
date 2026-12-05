@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a159
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a159.md}
 ---
 
-## Summary
-al-Baqara 2:159 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Yüce Adam'ın sözü: "Gerçekten de gizleyenler" — bu yer al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «إن الذين يكتمون».
+İbn Cerir ve İbn Ebi Hatim ayetini gizleyenler, İbn Abbas'tan Seyid veya İkrime aracılığıyla rivayet ettiler; Abbas şöyle dedi: Muad ibn Cebel, Said ibn Muadh ve onun dışında ibn Zayd, bir grup Yahudi hahama Tevrat'ta bazı şeyler hakkında sorular sordular, ancak onlar sakladılar ve anlatmayı reddettiler. Allah onlara vahyetti: Gerçekten de, bizim indirdiğimiz açık kanıtlar ve rehberlikleri (ayet) saklayanlardır
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bakkara suresi, 159. ayet. Ayet [[passage/quran-2-159|2-159]].
 
-إن الذين يكتمون الآية ⁦(ك)⁩ أخرج ابن جرير وابن أبي حاتم من طريق سعيد أو عكرمة عن ابن عباس قال سأل معاذ بن جبل وسعد بن معاذ وخارجه بن زيد نفرا من أحبار يهود عن بعض ما في التوراة فكتموهم إياه وأبوا أن يخبروهم فانزل الله فيهم إن الذين يكتمون ما أنزلنا من البينات والهدى الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-159|Kur'an 2-159]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtları 2:159'da geçer. {cite:lubab-nuqul-shamela-2247 2:159} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:159}

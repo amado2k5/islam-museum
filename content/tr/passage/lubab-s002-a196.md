@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a196
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a196.md}
 ---
 
-## Summary
-al-Baqara 2:196 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Yüce Olan'ın sözü: "Allah için Hac ve Umre'yi tamamlayın" — El-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında şöyle anılır:
 
-The verse, in al-Suyuti's heading: «وأتموا الحج والعمرة لله».
+Allah için Hac ve Umre'yi tamamla. İbn Ebi Hatim, Safvan bin Umeyye'den rivayet etti: Bir adam Peygamber'e safran ve cübbe giymiş halde geldi ve dedi ki, 'Ey Allah'ın Elçisi, Umre'm hakkında bana nasıl emrediyorsun?' Allah vahyetti ve Allah için hac ve umreyi tamamladılar. O dedi ki, 'Umre dileyen nerede?' O da 'İşte buradayım.' dedi. Ona dedi ki, 'Kıyafetlerini çıkar, sonra mümkün olduğunca yıka ve nefes al. Sonra Hacında ne yapıyorsan, onu umretinde yap.'
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Sure-El-Bakarah, 196. ayet. Ayet [[passage/quran-2-196|2-196]].
 
-وأتموا الحج والعمرة لله أخرج ابن أبي حاتم عن صفوان ابن أمية قال جاء رجل إلى النبي متضخما بالزعفران عليه جبة فقال كيف تأمرني يا رسول الله في عمرتي فأنزل الله وأتموا الحج والعمرة لله فقال أين السائل عن العمرة قال ها أنذا فقال له ألق عنك ثيابك ثم اغتسل واستنشق ما استطعت ثم ما كنت صانعا في حجك فاصنعه في عمرتك
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-196|Kur'an 2-196]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 2:196'da geçer. {cite:lubab-nuqul-shamela-2247 2:196} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:196}
