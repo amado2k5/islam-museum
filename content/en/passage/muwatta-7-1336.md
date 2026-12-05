@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1336
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-7-1336.md}
 ---
-## Summary
-Malik transmits from Ishaq ibn Abdallah ibn Abi Talha, from Anas ibn Malik, that the Messenger of God, when he went to Quba, entered upon Umm Haram bint Milhan, and she fed him; she was married to Ubada ibn al-Samit. He entered upon her one day and she fed him; she sat delousing his head; he slept, then woke up laughing. She asked him, and he said: some people of my community were shown to me, undertaking a raid in God's path, riding the back of this sea, kings on thrones or like kings on thrones. She prayed to be among them; he said: you are among the first. She sailed the sea in the time of Muawiya, and was thrown from her mount when she came out of the sea, and died. {cite:muwatta-maruf-1997 p.597}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-07-jihad|the Muwatta, Book of Jihad]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/anas-ibn-malik|Anas ibn Malik]], [[person/umm-haram-bint-milhan|Umm Haram bint Milhan]], [[person/ubada-ibn-al-samit|Ubada ibn al-Samit]], [[person/muawiya-ibn-abi-sufyan|Muawiya ibn Abi Sufyan]], [[place/quba|Quba]]. Built on in the chapters on [[practice/jihad|jihad]].
+## Summary
+Malik narrates from Ishaq ibn Abdullah ibn Abi Talhah from Anas ibn Malik that when the Messenger of Allah went to Quba, he would enter upon Umm Haram bint Milhan and feed him. Umm Haram was under Ubadah ibn al-Samit. One day, he entered upon her, fed him, and she sat and sat on his head. He slept and then woke up laughing. I asked him, and he said: Some of my nation have offered me warriors in the cause of Allah to ride the Thabaj of this sea, kings over the family or like kings over the family. She prayed to be among them, and he said, 'You are among the first.' She sailed the sea during the time of Muawiyah and was struck by her mount when she left the sea, and she perished. {cite:muwatta-maruf-1997 p.597}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-07-jihad|Al-Muwatta, the Book of Jihad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/anas-ibn-malik|Anas bin Malik]]، و [[person/umm-haram-bint-milhan|Umm Haram Bint Malhan]]، و [[person/ubada-ibn-al-samit|Ubadah ibn al-Samit]]، و [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]]، و [[place/quba|Domes]]. And it is built on it in doors [[practice/jihad|jihad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1336. {cite:muwatta-maruf-1997 1336} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1336}

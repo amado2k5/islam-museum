@@ -2,10 +2,15 @@
 id: passage/muwatta-5-866
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-5-866.md}
 ---
-## Summary
-The first hadith in the Book of Seclusion, in the chapter on mentioning seclusion. Malik transmits from Ibn Shihab, from Urwa ibn al-Zubayr, from Amra bint Abd al-Rahman, from Aisha, wife of the Prophet, that she said: when the Messenger of God was in seclusion he would bring his head close to me and I would comb it, and he would not enter the house except for a human need. The editor notes that Abu Musab (860), Ishaq al-Tabba, Suwayd, Amir ibn Salih and Yahya ibn Yahya al-Nisaburi (in Muslim) transmitted it, and refers to his commentary on al-Tirmidhi (2/157). {cite:muwatta-maruf-1997 p.419}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-05-itikaf|the Muwatta, Book of Seclusion (itikaf)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/aisha|Aisha bint Abi Bakr]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/amra-bint-abd-al-rahman|Amra bint Abd al-Rahman]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/al-tirmidhi-muhammad-ibn-isa|al-Tirmidhi]]. Built on in the chapters on [[concept/itikaf|seclusion (itikaf)]].
+## Summary
+The first hadith in the Book of I'tikaf and in the chapter mentioning I'tikaf. Malik narrates it from Ibn Shihab from Urwah ibn al-Zubayr from 'Umrah bint Abdurrahman from Aisha, the Prophet's wife, who said: When the Messenger of Allah performed I'tikaf, he would bring his head to me and cross his legs, and he would not enter the House except for human needs. The verifier mentions that he narrated it from Malik Abu Mus'ab (860), Ishaq al-Tabba', Suwayd, Amir ibn Salih, and Yahya ibn Yahya al-Naysaburi according to Muslim, and he refers to his commentary on al-Tirmidhi (2/157). {cite:muwatta-maruf-1997 p.419}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-05-itikaf|Al-Muwatta', The Book of I'tikaf]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/amra-bint-abd-al-rahman|amra bint abd al rahman]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/al-tirmidhi-muhammad-ibn-isa|Al-Tirmidhi Muhammad ibn Isa]]. And it is built on it in doors [[concept/itikaf|itikaf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 866. {cite:muwatta-maruf-1997 866} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 866}

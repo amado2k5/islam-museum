@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1153
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1153.md}
 ---
-## Summary
-Malik explains that obscenity in the pilgrimage is intercourse with women, wickedness is the slaughter at the idols, and wrangling is what Quraysh did at the sacred monument at Muzdalifa, opposing the Arabs who stood at Arafat; God forbade that. He says this wrangling is, in his view, what he heard from people of knowledge. {cite:muwatta-maruf-1997 p.522}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[group/quraysh|Quraysh]], [[place/muzdalifa|Muzdalifa]]. Built on in the chapters on [[practice/hajj|the pilgrimage (hajj)]] and [[practice/ihram|the state of ihram]].
+## Summary
+Malik explains sexual relations during Hajj as injuring women, immorality by slaughtering animals, and arguing about what Quraysh used to do at the sacred site in Muzdalifah, which differs from the Arabs who stand at Arafat, and Allah has forbidden that. He says this argument is in his view, and he has heard this from scholars. {cite:muwatta-maruf-1997 p.522}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[group/quraysh|Quraysh]]، و [[place/muzdalifa|Muzdalifah]]. And it is built on it in doors [[practice/hajj|Hajj]]، و [[practice/ihram|ihram]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1153. {cite:muwatta-maruf-1997 1153} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1153}

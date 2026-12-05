@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1142
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1142.md}
 ---
-## Summary
-Malik says that the ruling for the penalty of an offering is a sheep, because God called it an offering in His Book, and that is without dispute in his view. Whatever does not reach the point of being judged by a camel or a cow, its ruling is a sheep; and what does not reach a sheep, there is an expiation of fasting or feeding the needy. {cite:muwatta-maruf-1997 p.518}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/hady|the offering (hady)]] and [[concept/kaffara|expiation (kaffara)]].
+## Summary
+Malik says that the ruling on reward for sacrificial animals is a sheep, because Allah named it a sacrifice in His Book, and there is no disagreement about this. Anything that does not reach the age of a camel or cow is ruled as a sheep, and whatever does not reach the age of a sheep requires expiation such as fasting or feeding the poor. {cite:muwatta-maruf-1997 p.518}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/hady|hady]]، و [[concept/kaffara|kaffara]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1142. {cite:muwatta-maruf-1997 1142} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1142}

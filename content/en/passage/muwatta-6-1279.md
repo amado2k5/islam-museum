@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1279
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1279.md}
 ---
-## Summary
-Malik was asked whether a man may cut grass for his mount from the sanctuary; he said no. The editor notes that he probably said this because of the saying of the Prophet that the trees of the sanctuary may not be cut and its grass may not be mown. {cite:muwatta-maruf-1997 p.568}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[place/mecca|Mecca]].
+## Summary
+Malik was asked if a man would gather his animal from the Haram, and he said no. The researcher mentions that perhaps he said this because the Prophet said that the trees of the Haram do not support him, nor can his leaves be left alone. {cite:muwatta-maruf-1997 p.568}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[place/mecca|Mecca]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1279. {cite:muwatta-maruf-1997 1279} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1279}

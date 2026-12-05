@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1283
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-7-1283.md}
 ---
-## Summary
-Malik transmits from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of God said: the likeness of the one who strives in God's path is like one who fasts, stands in prayer and never slackens from prayer or fasting, until he returns. {cite:muwatta-maruf-1997 p.571}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-07-jihad|the Muwatta, Book of Jihad]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abu-hurayra|Abu Hurayra]], [[person/abu-al-zinad|Abd Allah ibn Dhakwan, Abu al-Zinad]], [[person/abd-al-rahman-ibn-hurmuz-al-araj|Abd al-Rahman ibn Hormoz, al-A'raj]]. Built on in the chapters on [[practice/jihad|jihad]].
+## Summary
+Malik narrates from Abu Al-Zinad from Al-Araj from Abu Huraira that the Messenger of Allah said: The example of one who strives in the way of Allah is like the one who fasts continuously and does not stop praying or fasting until he returns. {cite:muwatta-maruf-1997 p.571}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-07-jihad|Al-Muwatta, the Book of Jihad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abu-hurayra|Abu Huraira]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/abd-al-rahman-ibn-hurmuz-al-araj|abd al rahman ibn hurmuz al araj]]. And it is built on it in doors [[practice/jihad|jihad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1283. {cite:muwatta-maruf-1997 1283} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1283}

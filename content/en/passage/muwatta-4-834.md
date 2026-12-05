@@ -2,10 +2,15 @@
 id: passage/muwatta-4-834
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-834.md}
 ---
-## Summary
-A saying of Malik: it reached me from Sulayman ibn Yasar something similar, namely like Said ibn al-Musayyab's view of putting the vow before the voluntary fast. The editor notes that Suwayd ibn Said transmitted it from Malik (472). {cite:muwatta-maruf-1997 p.407}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/nadhr|vows (nadhr)]].
+## Summary
+A statement from Malik: I heard from Sulayman ibn Yasar something similar, similar to the statement of Sa'id ibn al-Musayyib regarding prioritizing vows over voluntary vows. The verifier mentions that he narrated it from Malik Suwayd ibn Sa'id (472). {cite:muwatta-maruf-1997 p.407}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/nadhr|nadhr]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 834. {cite:muwatta-maruf-1997 834} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 834}

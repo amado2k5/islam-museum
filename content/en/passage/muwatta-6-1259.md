@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1259
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1259.md}
 ---
-## Summary
-Malik says about one who wishes to wear some of the garments not proper for one in ihram, or to shorten his hair, or to touch perfume without necessity, because the cost of the ransom is light for him: it is not proper for anyone to do that, and it was permitted only out of necessity, and whoever does it owes the ransom. {cite:muwatta-maruf-1997 p.560}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Built on in the chapters on [[concept/kaffara|expiation (kaffara)]], [[practice/ihram|the state of ihram]] and [[practice/taqsir|shortening (taqsir)]].
+## Summary
+Malik says regarding someone who wants to wear clothes that a person in ihram should not wear, cut their hair, or touch perfume unnecessarily, due to the cost of paying the ransom, that no one should do that; rather, it is more lenient, out of necessity, and the one who does that must pay the fidya. {cite:muwatta-maruf-1997 p.560}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. And it is built on it in doors [[concept/kaffara|kaffara]]، و [[practice/ihram|ihram]]، و [[practice/taqsir|taqsir]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1259. {cite:muwatta-maruf-1997 1259} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1259}

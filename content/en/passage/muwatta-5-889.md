@@ -2,10 +2,15 @@
 id: passage/muwatta-5-889
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-5-889.md}
 ---
-## Summary
-A saying transmitted by Yahya from Ziyad from Malik: it is not lawful for a man to touch his wife while he is in seclusion, nor to take pleasure from her in anything, by a kiss or otherwise. He did not hear anyone dislike for the one in seclusion, male or female, to marry during their seclusion as long as there is no intercourse; so it is disliked, while it is not disliked for the fasting person to marry during his fast. Malik distinguishes between the marriage of one in seclusion and that of one in the state of pilgrim consecration (ihram): the pilgrim eats, drinks, visits the sick and attends funerals but does not perfume himself, while the one in seclusion anoints himself, perfumes himself and takes from his hair, but does not attend funerals or visit the sick. The editor notes that Abu Musab (886 and 887) transmitted it from Malik. {cite:muwatta-maruf-1997 p.426}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-05-itikaf|the Muwatta, Book of Seclusion (itikaf)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/itikaf|seclusion (itikaf)]] and [[practice/hajj|the pilgrimage (hajj)]].
+## Summary
+A view narrated by Yahya from Ziyad from Malik: It is not permissible for a man to touch his wife while he is in i'tikaf, nor to derive any pleasure from her, whether with a qibla or anything else. He has never heard anyone dislike the one observing i'tikaf to marry during their i'tikaf unless it is a politicized person, which dislikes that, and it is not disliked for the fasting person to marry during his fast. Malik distinguishes between the marriage of the one in i'tikaf and the marriage of the one in ihram: the person in ihram eats, drinks, and returns to the sick, witnesses funerals but does not perfume, while the one in i'tikaf oils, perfumes, and takes from his hair, and does not witness funerals nor the sick. The verifier mentions that he narrated it from Malik Abu Mus'ab (886 and 887). {cite:muwatta-maruf-1997 p.426} {cite:muwatta-maruf-1997 p.427}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-05-itikaf|Al-Muwatta', The Book of I'tikaf]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/itikaf|itikaf]]، و [[practice/hajj|Hajj]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 889. {cite:muwatta-maruf-1997 889} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 889}

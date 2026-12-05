@@ -2,10 +2,15 @@
 id: passage/muwatta-6-972
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-972.md}
 ---
-## Summary
-Malik transmits from Hisham ibn Urwa, from his father, that the Messenger of God made the lesser pilgrimage only three times, one of them in Shawwal and two in Dhu al-Qadda. The editor notes that Abu Musab (1104), Suwayd (517) and al-Shaybani (449) transmitted it from Malik, and refers to al-Tamhid (22/289). {cite:muwatta-maruf-1997 p.460}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/hisham-ibn-urwa|Hisham ibn Urwa]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]]. Built on in the chapters on [[practice/umrah|the lesser pilgrimage (umrah)]].
+## Summary
+Malik narrates it from Hisham ibn Urwah from his father, that the Messenger of Allah performed 'Umrah only three times: one in Shawwal and two in Dhu al-Qi'dah. The verifier mentions that he narrated it from Malik Abu Mus'ab (1104), Suwayd (517), Al-Shaybani (449), and he refers to Al-Tamhid (22/289). {cite:muwatta-maruf-1997 p.460}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]. And it is built on it in doors [[practice/umrah|umrah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 972. {cite:muwatta-maruf-1997 972} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 972}

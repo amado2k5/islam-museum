@@ -2,10 +2,15 @@
 id: passage/muwatta-6-954
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-954.md}
 ---
-## Summary
-Malik transmits from Nafi that Abdullah ibn Umar used to stop the talbiya in the pilgrimage when he reached the Sacred Area, until he had circumambulated the House and run between al-Safa and al-Marwa, then he called the talbiya until he set out from Mina to Arafat; when he set out he stopped the talbiya. In the lesser pilgrimage he would stop the talbiya when he entered the Sacred Area. The editor notes that al-Bayhaqi (5/104) transmitted from Ata from Ibn Umar the wording 'when he entered the Sacred Area'. {cite:muwatta-maruf-1997 p.455}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-mawla-ibn-umar|Nafi, client of Ibn Umar]], [[place/mecca|Mecca]], [[place/arafat|Arafat]]. Built on in the chapters on [[concept/talbiya|the talbiya]], [[practice/tawaf|circumambulation (tawaf)]] and [[practice/umrah|the lesser pilgrimage (umrah)]].
+## Summary
+Malik narrates it from Nafi' that Abdullah ibn Umar would stop the talbiyah during Hajj when he reached the Haram, until he circumambulated the House between Safa and Marwah, then recited the Talbiyah until morning from Mina to Arafah. When he woke up, he would leave the Talbiyah. He would leave the talbiyah during Umrah when entering the Haram. The verifier mentions that Al-Bayhaqi (5/104) narrated it from Ata from Ibn Umar with the wording: "when he enters the Haram." {cite:muwatta-maruf-1997 p.455}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[place/mecca|Mecca]]، و [[place/arafat|Arafat]]. And it is built on it in doors [[concept/talbiya|talbiya]]، و [[practice/tawaf|tawaf]]، و [[practice/umrah|umrah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 954. {cite:muwatta-maruf-1997 954} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 954}

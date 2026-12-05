@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1197
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1197.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab, from Said ibn al-Musayyab, that when Umar ibn al-Khattab came to Mecca he prayed two rak'as with them; then he turned and said: people of Mecca, complete your prayer, for we are a people on a journey. Then Umar prayed two rak'as at Mina, and it did not reach us that he said anything to them. The editor notes that this is a connected sound report from Ibn Umar, Ibn Masud and Muawiya. {cite:muwatta-maruf-1997 p.538}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/said-ibn-al-musayyab|Said ibn al-Musayyab]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[place/mecca|Mecca]], [[place/mina|Mina]]. Built on in the chapters on [[practice/salah|prayer (salah)]].
+## Summary
+Malik narrates from Ibn Shihab from Sa'id ibn al-Musayyib that when Umar ibn al-Khattab arrived in Mecca, he prayed two rak'ahs with them, then left, saying, 'O people of Mecca, complete your prayer, for we are a people of travel.' Then Umar prayed two rak'ahs in Mina, and we are not informed that he said anything to them. The verifier mentions that this is an authentic Musnad from the hadiths of Ibn Umar, Ibn Mas'ud, and Muawiyah. {cite:muwatta-maruf-1997 p.538}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[place/mecca|Mecca]]، و [[place/mina|Mona]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1197. {cite:muwatta-maruf-1997 1197} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1197}

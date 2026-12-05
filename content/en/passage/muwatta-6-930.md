@@ -2,10 +2,15 @@
 id: passage/muwatta-6-930
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-930.md}
 ---
-## Summary
-Malik transmits from a trustworthy man with him, that Abdullah ibn Umar entered ihram from Iliya. The editor notes that Abu Musab (1062), Suwayd, Abd al-Razzaq (5073), al-Shaybani (386) and Yahya ibn Bukayr (in al-Bayhaqi) transmitted it from Malik. {cite:muwatta-maruf-1997 p.445}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[place/iliya|Iliya]]. Built on in the chapters on [[practice/ihlal|the call to pilgrimage (ihlal)]].
+## Summary
+Malik narrates it from the trustworthy narrator that Abdullah ibn Umar was from Ilya. The verifier mentions that he narrated it from Malik, Abu Mus'ab (1062), Suwayd, Abd al-Razzaq (5073), al-Shaybani (386), and Yahya ibn Bukayr according to al-Bayhaqi. {cite:muwatta-maruf-1997 p.445}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[place/iliya|iliya]]. And it is built on it in doors [[practice/ihlal|ihlal]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 930. {cite:muwatta-maruf-1997 930} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 930}

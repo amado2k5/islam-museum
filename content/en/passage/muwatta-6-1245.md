@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1245
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1245.md}
 ---
-## Summary
-Malik thinks that in an ostrich egg there is a tenth of the price of a camel, as in the foetus of a free woman there is a slave's indemnity, male or female; the value of the indemnity is fifty dinars, which is a tenth of its mother's blood-money. {cite:muwatta-maruf-1997 p.555}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Built on in the chapters on [[concept/kaffara|expiation (kaffara)]] and [[practice/hady|the offering (hady)]].
+## Summary
+Malik believes that an ostrich egg costs one-tenth of the price of a fat, just as in a free fetus, a slave's or newborn's first, and the value of an ostrich is fifty dinars, which is one-tenth of the mother's blood money. {cite:muwatta-maruf-1997 p.555}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. And it is built on it in doors [[concept/kaffara|kaffara]]، و [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1245. {cite:muwatta-maruf-1997 1245} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1245}

@@ -2,10 +2,15 @@
 id: passage/muwatta-5-871
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-5-871.md}
 ---
-## Summary
-A saying of Malik: the matter among us on which there is no dispute is that seclusion is not disliked in any mosque where the congregational prayer is held; and it has been seen as disliked in mosques where the congregational prayer is not held, lest the one in seclusion leave his mosque for the Friday prayer or abandon it. But if a mosque does not hold the Friday prayer and its keeper is not obliged to attend the Friday prayer in another mosque, there is no harm in seclusion there, because of God's words: while you are in seclusion in the mosques (Al-Baqara [[passage/quran-2-187|Al-Baqara 187]]); God made all mosques general. The editor notes that Abu Musab (862), Suwayd and al-Shaybani (379) transmitted it from Malik. {cite:muwatta-maruf-1997 p.420}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-05-itikaf|the Muwatta, Book of Seclusion (itikaf)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/itikaf|seclusion (itikaf)]].
+## Summary
+A statement to Malik: The matter we have that is undisputed is that he does not dislike I'tikaf in every mosque where he congregates, nor does he see it as disliked to perform I'tikaf in mosques where people gather only out of dislike for the person performing I'tikaf to leave his mosque for Friday prayer or leave it. If the mosque does not hold Friday prayers and the person is not obligated to attend Friday prayer in another mosque, then there is no harm in performing I'tikaf there, based on the saying of Allah Almighty: 'And you are devoted in the mosque.' [[passage/quran-2-187|Al-Baqarah 187]], so Allah spread all the mosques. The verifier mentions that he narrated it from Malik Abu Mus'ab (862), Suwayd, and Al-Shaybani (379). {cite:muwatta-maruf-1997 p.420} {cite:muwatta-maruf-1997 p.421}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-05-itikaf|Al-Muwatta', The Book of I'tikaf]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/itikaf|itikaf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 871. {cite:muwatta-maruf-1997 871} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 871}

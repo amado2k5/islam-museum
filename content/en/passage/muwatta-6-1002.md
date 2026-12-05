@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1002
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1002.md}
 ---
-## Summary
-The first hadith in the chapter on cupping in the state of ihram. Malik transmits from Yahya ibn Said, from Sulayman ibn Yasar, that the Messenger of God was cupped while in ihram, on the top of his head, at a place called Luhy Jamal on the road to Mecca. The editor notes that Abu Musab (1182), Suwayd and others transmitted it from Malik. {cite:muwatta-maruf-1997 p.469}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said ibn Qays al-Ansari]], [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]], [[place/mecca|Mecca]]. Built on in the chapters on [[practice/ihram|the state of ihram]].
+## Summary
+The first hadith on the chapter of cupping during Muharram. Malik narrates it from Yahya ibn Sa'id from Sulayman ibn Yasar, that the Messenger of Allah performed cupping while in ihram, over his head, and at that time he was wearing a camel's shrine, a place on the road to Mecca. The verifier mentions that he narrated it from Malik, Abu Mus'ab (1182), Suwayd, and others. {cite:muwatta-maruf-1997 p.469} {cite:muwatta-maruf-1997 p.470}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]، و [[place/mecca|Mecca]]. And it is built on it in doors [[practice/ihram|ihram]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1002. {cite:muwatta-maruf-1997 1002} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1002}

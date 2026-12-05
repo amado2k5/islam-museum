@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1228
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1228.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab, from Urwa ibn al-Zubayr, from Aisha, the same. {cite:muwatta-maruf-1997 p.548}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/aisha|Aisha bint Abi Bakr]]. Built on in the chapters on [[practice/qiran|combined pilgrimage (qiran)]] and [[practice/tawaf|circumambulation (tawaf)]].
+## Summary
+Malik narrates from Ibn Shihab from Urwah ibn al-Zubayr from Aisha with the same report. {cite:muwatta-maruf-1997 p.548}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/aisha|Aisha bint Abi Bakr]]. And it is built on it in doors [[practice/qiran|qiran]]، و [[practice/tawaf|tawaf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1228. {cite:muwatta-maruf-1997 1228} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1228}

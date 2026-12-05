@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1221
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1221.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said, from Ata ibn Abi Rabah, that he heard him mention that the herdsmen of camels were permitted to stone at night, in the early times. {cite:muwatta-maruf-1997 p.545}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/ata-ibn-abi-rabah|Ata ibn Abi Rabah]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said ibn Qays al-Ansari]]. Built on in the chapters on [[practice/ramy-al-jamarat|stoning the pillars (ramy al-jamarat)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from Ata ibn Abi Rabah that he heard him mention that it is cheaper for camel herders to throw at night, saying in the early days. {cite:muwatta-maruf-1997 p.545}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/ata-ibn-abi-rabah|Ata ibn Abi Rabah]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. And it is built on it in doors [[practice/ramy-al-jamarat|ramy al jamarat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1221. {cite:muwatta-maruf-1997 1221} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1221}

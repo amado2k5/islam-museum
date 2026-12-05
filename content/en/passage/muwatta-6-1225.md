@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1225
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1225.md}
 ---
-## Summary
-Malik transmits from Nafi and Abdallah ibn Dinar, from Abdullah ibn Umar, that Umar ibn al-Khattab preached to the people at Arafat and taught them the rites of the pilgrimage; among what he said was: when you come to Mina, whoever has stoned the pillar, it is lawful for him what was forbidden to the pilgrim, except women and perfume, until he circumambulates the House. {cite:muwatta-maruf-1997 p.547}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/nafi-al-madani|Nafi al-Madani]], [[person/abdullah-ibn-dinar|Abdullah ibn Dinar]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[place/arafat|Arafat]], [[place/mina|Mina]]. Built on in the chapters on [[practice/ramy-al-jamarat|stoning the pillars (ramy al-jamarat)]] and [[practice/tawaf|circumambulation (tawaf)]].
+## Summary
+Malik narrates from Nafi' and Abdullah ibn Dinar from Abdullah ibn Umar that Umar ibn Al-Khattab addressed the people at Arafah and taught them the matter of Hajj, saying: When you come to Mina, whoever throws the Jamrah is permitted to do so, except for women and perfume, until he circumambulates the House. {cite:muwatta-maruf-1997 p.547}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-dinar|abdullah ibn dinar]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[place/arafat|Arafat]]، و [[place/mina|Mona]]. And it is built on it in doors [[practice/ramy-al-jamarat|ramy al jamarat]]، و [[practice/tawaf|tawaf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1225. {cite:muwatta-maruf-1997 1225} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1225}

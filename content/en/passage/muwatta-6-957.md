@@ -2,10 +2,15 @@
 id: passage/muwatta-6-957
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-957.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said that Umar ibn Abd al-Aziz set out from Mina on the day of Arafat, and heard the takbir loudly; he sent the guards to shout among the people: people, it is the talbiya. The editor notes that Abu Musab (1095) and Suwayd (504) transmitted it from Malik. {cite:muwatta-maruf-1997 p.456}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-abd-al-aziz|Umar ibn Abd al-Aziz]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said ibn Qays al-Ansari]], [[place/mina|Mina]], [[place/arafat|Arafat]]. Built on in the chapters on [[concept/talbiya|the talbiya]].
+## Summary
+Malik narrates from Yahya ibn Sa'id that Umar ibn Abd al-Aziz went to Mina on the Day of Arafah and heard the loud takbir, so he sent the guards shouting among the people: O people, it is the Talbiyah. The verifier mentions that he narrated it from Malik, Abu Mus'ab (1095) and Suwayd (504). {cite:muwatta-maruf-1997 p.456}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-abd-al-aziz|Omar bin Abdulaziz]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[place/mina|Mona]]، و [[place/arafat|Arafat]]. And it is built on it in doors [[concept/talbiya|talbiya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 957. {cite:muwatta-maruf-1997 957} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 957}

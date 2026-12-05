@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1303
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-7-1303.md}
 ---
-## Summary
-Malik says he sees no harm in Muslims, on entering enemy land, eating from their food whatever they find of it before the shares are distributed. {cite:muwatta-maruf-1997 p.582}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-07-jihad|the Muwatta, Book of Jihad]]. Source: [[work/muwatta-malik|the Muwatta]]. Built on in the chapters on [[concept/ghanima|booty (ghanima)]].
+## Summary
+Malik says he sees no harm in Muslims eating whatever food they found before the divisions took place. {cite:muwatta-maruf-1997 p.582}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-07-jihad|Al-Muwatta, the Book of Jihad]]. Source [[work/muwatta-malik|Al-Muwatta]]. And it is built on it in doors [[concept/ghanima|ghanima]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1303. {cite:muwatta-maruf-1997 1303} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1303}

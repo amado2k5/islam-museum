@@ -2,10 +2,15 @@
 id: passage/muwatta-6-963
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-963.md}
 ---
-## Summary
-Malik was asked whether a man from Mecca may call out for the lesser pilgrimage from the heart of Mecca; he said: rather he goes out to the lawful territory and enters ihram from there. The editor notes that Abu Musab (1088) transmitted it from Malik. {cite:muwatta-maruf-1997 p.457}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[place/mecca|Mecca]]. Built on in the chapters on [[practice/umrah|the lesser pilgrimage (umrah)]] and [[practice/ihram|the state of ihram]].
+## Summary
+Malik was asked: Does a man from Mecca perform Umrah from inside Mecca? He said: Rather, he should go out to enter ihram from it. The verifier mentions that he narrated it from Malik Abu Mus'ab (1088). {cite:muwatta-maruf-1997 p.457}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[place/mecca|Mecca]]. And it is built on it in doors [[practice/umrah|umrah]]، و [[practice/ihram|ihram]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 963. {cite:muwatta-maruf-1997 963} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 963}

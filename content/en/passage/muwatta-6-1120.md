@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1120
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1120.md}
 ---
-## Summary
-The first hadith in the chapter on what is done with an offering that is harmed or lost. Malik transmits from Hisham ibn Urwa, from his father, that the one in charge of the Messenger of God's offerings said: Messenger of God, what should I do with an offering that has been harmed? He said: whatever camel of the offerings is harmed, slaughter it, then throw its garland in its blood, then leave it to the people to eat. The editor notes that the hadith is relayed (mursal) in Malik's transmission, and that a group of memorisers traced it connected from Hisham from Urwa from Najiya al-Aslami, the one in charge of the Prophet's camels; al-Tirmidhi (910) said the hadith of Najiya is good and sound. {cite:muwatta-maruf-1997 p.512}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/hisham-ibn-urwa|Hisham ibn Urwa]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/al-tirmidhi-muhammad-ibn-isa|al-Tirmidhi]]. Built on in the chapters on [[practice/hady|the offering (hady)]].
+## Summary
+The first hadith in the chapter on acting on sacrificial animals if they become damaged or lost. Malik narrates it from Hisham ibn Urwah from his father, that the owner of the sacrificial offering of the Messenger of Allah said: O Messenger of Allah, how can I do with a damaged sacrificial animal? He said: Every sacrificial animal that is damaged is slaughtered, then throws its necklaces into its blood, then leaves it between it and the people who eat it. The researcher mentions that the hadith is transmitted by Malik, and that a group of hadith narrated it from Hisham from Urwah from Najiyyah al-Aslami, the companion of the body of the Messenger of Allah, and that Al-Tirmidhi (910) said: The hadith of the sacrificial one is good and authentic. {cite:muwatta-maruf-1997 p.512}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/al-tirmidhi-muhammad-ibn-isa|Al-Tirmidhi Muhammad ibn Isa]]. And it is built on it in doors [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1120. {cite:muwatta-maruf-1997 1120} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1120}

@@ -2,10 +2,15 @@
 id: passage/muwatta-4-836
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-836.md}
 ---
-## Summary
-It reached Malik that Abdullah ibn Umar was asked: does anyone fast for anyone, or pray for anyone? He said: no one fasts for anyone, and no one prays for anyone. The editor notes that Abu Musab transmitted it from Malik (835). {cite:muwatta-maruf-1997 p.407}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/nadhr|vows (nadhr)]].
+## Summary
+Malik narrates that he heard that Abdullah ibn Umar used to ask: Should anyone fast for anyone or should anyone pray for anyone? He would say: No one should fast for anyone nor should anyone pray for anyone. The verifier mentions that he narrated it from Malik Abu Mus'ab (835). {cite:muwatta-maruf-1997 p.407}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/nadhr|nadhr]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 836. {cite:muwatta-maruf-1997 836} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 836}

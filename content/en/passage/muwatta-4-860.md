@@ -2,10 +2,15 @@
 id: passage/muwatta-4-860
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-860.md}
 ---
-## Summary
-Malik transmits from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of God said: fasting is a shield; so when one of you is fasting, let him not speak obscenely or act foolishly; if someone fights him or abuses him, let him say: I am fasting, I am fasting. The editor notes that Abu Musab and al-Baghawi, Ishaq al-Tabba in Ahmad, Rawh ibn Ubada, Suwayd, al-Qa'nabi in al-Bukhari (1894), Abd al-Rahman ibn al-Qasim and others transmitted it. {cite:muwatta-maruf-1997 p.415}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]], [[person/abd-al-rahman-ibn-hormoz-al-araj|Abd al-Rahman ibn Hormoz, al-A'raj]], [[person/abu-al-zinad|Abd Allah ibn Dhakwan, Abu al-Zinad]], [[person/al-bukhari|al-Bukhari]]. Built on in the chapters on [[practice/sawm-ramadan|fasting in Ramadan]].
+## Summary
+Malik narrates it from Abu al-Zinad from al-Araj from Abu Huraira that the Messenger of Allah said: Fasting is a paradise. So if one of you is fasting, he should neither engage in obscenity nor ignorance. If someone fights or insults him, let him say: I am fasting, I am fasting. The verifier mentions that he narrated it from Malik Abu Mus'ab and through his chain al-Baghawi, Ishaq al-Taba'a according to Ahmad, Ruh ibn Ubadah, Suwayd, al-Qa'nabi according to al-Bukhari (1894), Abd al-Rahman ibn al-Qasim, and others. {cite:muwatta-maruf-1997 p.415} {cite:muwatta-maruf-1997 p.416}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/abd-al-rahman-ibn-hormoz-al-araj|Abdulrahman bin Hormoz Al-Araj]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/al-bukhari|Muhammad bin Ismail al-Bukhari]]. And it is built on it in doors [[practice/sawm-ramadan|Fasting Ramadan]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 860. {cite:muwatta-maruf-1997 860} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 860}

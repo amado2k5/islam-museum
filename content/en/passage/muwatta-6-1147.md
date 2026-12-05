@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1147
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1147.md}
 ---
-## Summary
-Malik says he heard some people of knowledge say that a man and his wife do not share one camel as an offering, but each of them offers a camel. {cite:muwatta-maruf-1997 p.520}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Built on in the chapters on [[practice/hady|the offering (hady)]].
+## Summary
+Malik mentions that he heard some scholars say that a man and his wife do not share the same body; rather, each of them gifts a one. {cite:muwatta-maruf-1997 p.520}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. And it is built on it in doors [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1147. {cite:muwatta-maruf-1997 1147} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1147}

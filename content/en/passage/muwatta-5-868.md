@@ -2,10 +2,15 @@
 id: passage/muwatta-5-868
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-5-868.md}
 ---
-## Summary
-A saying of Malik: the one in seclusion does not go to fulfil his need or leave for it, nor help anyone, except that he may go out for a human need. If he went out for someone's need, the most deserving thing he may go out for is visiting the sick, praying over the dead and following funerals. The editor notes that Abu Musab (863) transmitted it from Malik. {cite:muwatta-maruf-1997 p.419}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-05-itikaf|the Muwatta, Book of Seclusion (itikaf)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/itikaf|seclusion (itikaf)]] and [[practice/salat-al-janaza|the funeral prayer]].
+## Summary
+A saying to Malik: The one performing I'tikaf does not come to his need, nor does he go out for it, nor does he assist anyone except when he goes out for a person's need. And if he goes out to someone's need, then the most deserving thing he can do is to visit the sick, pray over funerals, and follow them. The verifier mentions that he narrated it from Malik Abu Mus'ab (863). {cite:muwatta-maruf-1997 p.419} {cite:muwatta-maruf-1997 p.420}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-05-itikaf|Al-Muwatta', The Book of I'tikaf]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/itikaf|itikaf]]، و [[practice/salat-al-janaza|salat al janaza]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 868. {cite:muwatta-maruf-1997 868} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 868}

@@ -2,10 +2,12 @@
 id: passage/muwatta-6-946
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-946.md}
 ---
-## Summary
-The first hadith in the chapter on combining the pilgrimage. Malik transmits from Jafar ibn Muhammad, from his father, that al-Miqdad ibn al-Aswad came in to Ali ibn Abi Talib at al-Suqya, while he was watering his camels with flour and fodder; he said: Uthman ibn Affan forbids combining the pilgrimage and the lesser pilgrimage. Ali went out with the marks of flour and fodder on his hands until he went in to Uthman and said: do you forbid combining the pilgrimage and the lesser pilgrimage? Uthman said: that is my opinion. Ali went out angry, saying: at Your call, O God, at Your call, for pilgrimage and lesser pilgrimage together. The editor notes that al-Bayhaqi transmitted from a route of Marwan ibn al-Hakam that Ali entered ihram for both when he saw Uthman forbid the enjoyment (tamattu). {cite:muwatta-maruf-1997 p.452}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/al-miqdad-ibn-amr|al-Miqdad ibn Amr]], [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]], [[person/uthman-ibn-affan|Uthman ibn Affan]], [[person/jafar-al-sadiq|Jafar ibn Muhammad al-Sadiq]], [[person/muhammad-al-baqir|Muhammad al-Baqir]], [[place/al-suqya|al-Suqya]]. Built on in the chapters on [[practice/qiran|combined pilgrimage (qiran)]] and [[practice/umrah|the lesser pilgrimage (umrah)]].
+## Summary
+The first hadith on the chapter of the Qur'an in Hajj. Malik narrates it from Ja'far ibn Muhammad from his father, that Al-Miqdad ibn Al-Aswad entered upon Ali ibn Abi Talib with water while he was grinding his maiden with flour and flour. He said: This is Uthman ibn Affan who forbids combining Hajj and Umrah. Ali came out with traces of flour and flour on his hands until he entered upon Uthman and said: Do you forbid combining Hajj and Umrah? Uthman said: That is my opinion. Ali left angrily saying: Here I am, O Allah, here I am with both Hajj and Umrah. The verifier mentions that Al-Bayhaqi narrated from the hadith of Marwan ibn al-Hakam that Ali was all his family when he saw Uthman forbidding temporary marriage. {cite:muwatta-maruf-1997 p.452}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/al-miqdad-ibn-amr|Al-Miqdad bin Amr]]، و [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]، و [[person/uthman-ibn-affan|Othman bin Affan]]، و [[person/jafar-al-sadiq|Jaafar bin Muhammad Al-Sadiq]]، و [[person/muhammad-al-baqir|Muhammad ibn Ali ibn al-Husayn ibn Ali ibn Abi Talib (al-Baqir)]]، و [[place/al-suqya|Irrigation]]. And it is built on it in doors [[practice/qiran|qiran]]، و [[practice/umrah|umrah]].

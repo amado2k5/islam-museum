@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1216
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1216.md}
 ---
-## Summary
-Malik asked Abd al-Rahman ibn al-Qasim where al-Qasim ibn Muhammad stoned the pillar of the pass; he said: from wherever was easy. {cite:muwatta-maruf-1997 p.544}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abd-al-rahman-ibn-al-qasim|Abd al-Rahman ibn al-Qasim]], [[person/al-qasim-ibn-muhammad|al-Qasim ibn Muhammad]]. Built on in the chapters on [[practice/ramy-al-jamarat|stoning the pillars (ramy al-jamarat)]].
+## Summary
+Malik narrates that he asked Abd al-Rahman ibn al-Qasim where al-Qasim ibn Muhammad used to throw the Jamrah al-'Aqabah, and he said wherever possible. {cite:muwatta-maruf-1997 p.544}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abd-al-rahman-ibn-al-qasim|Abd al-Rahman ibn al-Qasim]]، و [[person/al-qasim-ibn-muhammad|Al-Qasim bin Muhammad]]. And it is built on it in doors [[practice/ramy-al-jamarat|ramy al jamarat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1216. {cite:muwatta-maruf-1997 1216} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1216}

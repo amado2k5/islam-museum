@@ -2,10 +2,15 @@
 id: passage/muwatta-6-976
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-976.md}
 ---
-## Summary
-A saying of Malik about one who makes the lesser pilgrimage from al-Tanim: he stops the talbiya when he sees the House. The editor notes that in copy M 'entered ihram' appears instead of 'made the lesser pilgrimage', and that Abu Musab (1123) transmitted it from Malik. {cite:muwatta-maruf-1997 p.461}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[place/tanim|al-Tanim]]. Built on in the chapters on [[concept/talbiya|the talbiya]] and [[practice/umrah|the lesser pilgrimage (umrah)]].
+## Summary
+Malik's statement regarding 'Umrah from Al-Tane'im': He cuts the talbiyah when he sees the House. The researcher mentions that in the manuscript M 'ihram' instead of 'Atamar,' and he narrated it from Malik Abu Mus'ab (1123). {cite:muwatta-maruf-1997 p.461}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[place/tanim|tanim]]. And it is built on it in doors [[concept/talbiya|talbiya]]، و [[practice/umrah|umrah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 976. {cite:muwatta-maruf-1997 976} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 976}

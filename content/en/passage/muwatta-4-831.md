@@ -2,10 +2,15 @@
 id: passage/muwatta-4-831
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-831.md}
 ---
-## Summary
-A saying of Malik closing the question: no one who owes two consecutive months of fasting by the Book of God may break his fast except because of an illness or menstruation; and he may not travel and break his fast. The editor notes that Abu Musab transmitted it from Malik (815). {cite:muwatta-maruf-1997 p.405}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/kaffara|expiation (kaffara)]] and [[concept/qada-al-sawm|making up fasts (qada al-sawm)]].
+## Summary
+A statement from Malik concluding the matter: No one is obligated to fast two consecutive months in the Book of Allah to break the fast except due to illness, illness, or menstruation, and he is not allowed to travel and break his fast. The verifier mentions that he narrated it from Malik Abu Mus'ab (815). {cite:muwatta-maruf-1997 p.405}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/kaffara|kaffara]]، و [[concept/qada-al-sawm|qada al sawm]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 831. {cite:muwatta-maruf-1997 831} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 831}

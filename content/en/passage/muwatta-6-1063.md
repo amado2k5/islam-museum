@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1063
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1063.md}
 ---
-## Summary
-A report transmitted by Yahya from Malik that it reached him that the Messenger of God, when he finished his circumambulation of the House and prayed the two rak'as, and wanted to go out to al-Safa and al-Marwa, touched the Black Corner before he went out. The editor notes that this is part of the long hadith of Jabir that Muslim and others transmitted from Malik and others. {cite:muwatta-maruf-1997 p.491}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muslim-ibn-al-hajjaj|Muslim ibn al-Hajjaj]]. Built on in the chapters on [[practice/tawaf|circumambulation (tawaf)]].
+## Summary
+Yahya narrates from Malik that he heard that when the Messenger of Allah completed his Tawaf in the House and performed the two rak'ahs, and intended to go out to Safa and Marwah, he would touch the black corner before leaving. The verifier mentions that this is a fragment from the hadith of Jabir al-Tawil, which was narrated by Muslim and others through Malik and others. {cite:muwatta-maruf-1997 p.491}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muslim-ibn-al-hajjaj|Muslim ibn al-Hajjaj]]. And it is built on it in doors [[practice/tawaf|tawaf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1063. {cite:muwatta-maruf-1997 1063} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1063}

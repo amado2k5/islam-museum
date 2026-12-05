@@ -2,10 +2,15 @@
 id: passage/muwatta-6-940
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-940.md}
 ---
-## Summary
-A saying of Malik: one in ihram does not raise his voice in calling out in the congregational mosques so that he hears himself and those next to him, except in the Sacred Mosque and the mosque of Mina, where he raises his voice in both. The editor notes that Abu Musab (1073) transmitted it from Malik. {cite:muwatta-maruf-1997 p.450}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[building/masjid-al-haram|the Sacred Mosque]], [[place/mina|Mina]]. Built on in the chapters on [[concept/talbiya|the talbiya]].
+## Summary
+A statement from Malik: The pilgrim in Ihram should not raise his voice during the crescent moon in congregational mosques to hear himself and those around him, except in the Sacred Mosque and the Mosque of Mina, where he should raise his voice there. The verifier mentions that he narrated it from Malik Abu Mus'ab (1073). {cite:muwatta-maruf-1997 p.450}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[building/masjid-al-haram|The Grand Mosque]]، و [[place/mina|Mona]]. And it is built on it in doors [[concept/talbiya|talbiya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 940. {cite:muwatta-maruf-1997 940} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 940}

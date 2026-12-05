@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1113
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1113.md}
 ---
-## Summary
-Malik transmits from Nafi that Abdullah ibn Umar, when he marked the hump of his offering, said: in the name of God, God is greatest. The editor notes that Abu Musab (1207) and Suwayd (524) transmitted it from Malik. {cite:muwatta-maruf-1997 p.510}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-mawla-ibn-umar|Nafi, client of Ibn Umar]]. Built on in the chapters on [[practice/hady|the offering (hady)]].
+## Summary
+Malik narrates from Nafi' that when Abdullah ibn Umar stabbed his Hadi's hump while he was making it stab, he would say: In the name of Allah, and Allah is the Greatest. The verifier mentions that he narrated it from Malik, Abu Mus'ab (1207), and Suwayd (524). {cite:muwatta-maruf-1997 p.510}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. And it is built on it in doors [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1113. {cite:muwatta-maruf-1997 1113} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1113}
