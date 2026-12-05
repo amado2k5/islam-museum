@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1346
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1346.md}
 ---
-## موجز
-مالک ابن شہاب سے، وہ حمید بن عبدالرحمن بن عوف سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: جو شخص اللہ کی راہ میں دو جوڑے خرچ کرے، اسے جنت میں پکارا جائے گا: اے اللہ کے بندے! یہ بھلائی ہے۔ پس جو نماز والوں میں سے ہوگا اسے نماز کے دروازے سے بلایا جائے گا، جو جہاد والوں میں سے ہوگا اسے جہاد کے دروازے سے، جو صدقہ والوں میں سے ہوگا اسے صدقہ کے دروازے سے، اور جو روزے والوں میں سے ہوگا اسے ریان کے دروازے سے۔ ابو بکر نے کہا: جو ان دروازوں میں سے کسی سے بلایا جائے اس پر کوئی حرج نہیں، کیا کوئی ایسا بھی ہے جسے ان سب دروازوں سے بلایا جائے گا؟ آپ نے فرمایا: ہاں، اور مجھے امید ہے کہ تم انہی میں سے ہو۔ {cite:muwatta-maruf-1997 p.602}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abu-hurayra|ابو ہریرہ]]، و[[person/abu-bakr|ابو بکر صدیق]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و[[person/humayd-ibn-abd-al-rahman-ibn-awf|حمید بن عبدالرحمن بن عوف]]۔ ویُبنی علیه فی ابواب [[practice/jihad|جہاد]]، و[[practice/salah|نماز]]، و[[practice/zakat|زکوٰۃ]]، و[[practice/sawm-ramadan|صیام رمضان]]۔
+## خلاصہ
+مالک ابن شہاب سے حمید بن عبدالرحمن بن عوف سے ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: جو اللہ کی راہ میں دو بیوی خرچ کرے وہ جنت میں بلایا جائے گا۔ اے بندہ اللہ یہ بہترین ہے۔ جو نماز کے لوگوں میں سے ہے اسے دروازہ نماز سے بلایا جاتا ہے، جو جہاد کے لوگوں میں سے ہے اسے دروازہ جہاد سے بلایا جاتا ہے، جو صدقہ کرنے والوں میں سے ہے اسے خیرات کے دروازے سے بلایا جاتا ہے، اور جو روزہ رکھنے والوں میں سے ہے وہ ریان کے دروازے سے بلایا جاتا ہے۔ ابو بکر نے کہا: جو لوگ ان دروازوں سے بلیے گئے ہیں ان کے لیے کوئی ضروری نہیں، تو کیا ان میں سے کوئی ان سب سے بلایا گیا ہے؟ انہوں نے کہا: ہاں، اور امید ہے کہ تم بھی ان میں سے ہو۔ {cite:muwatta-maruf-1997 p.602}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abu-hurayra|ابو ہریرہ]]، و [[person/abu-bakr|ابو بکر الصدیق]]، و [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و [[person/humayd-ibn-abd-al-rahman-ibn-awf|humayd ibn abd al rahman ibn awf]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/jihad|jihad]]، و [[practice/salah|دعا]]، و [[practice/zakat|زکات]]، و [[practice/sawm-ramadan|رمضان کا روزہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1346 میں موجود ہے۔ {cite:muwatta-maruf-1997 1346} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1346}

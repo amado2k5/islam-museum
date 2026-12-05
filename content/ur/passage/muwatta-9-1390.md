@@ -2,10 +2,15 @@
 id: passage/muwatta-9-1390
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-9-1390.md}
 ---
-## موجز
-مالک یحییٰ بن سعید سے، وہ بشیر بن یسار سے روایت کرتے ہیں کہ ابو بردہ بن نیار نے عید الاضحیٰ کے دن رسول اللہ کے ذبح کرنے سے پہلے اپنی قربانی ذبح کر دی، تو انہوں نے کہا کہ رسول اللہ نے انہیں حکم دیا کہ دوسری قربانی لائیں۔ ابو بردہ نے کہا: یا رسول اللہ! مجھے سوائے ایک جذعہ کے کچھ نہیں مل رہا۔ آپ نے فرمایا: اگر تمہیں سوائے جذعہ کے کچھ نہ ملے تو اسی کو ذبح کر لو۔ {cite:muwatta-maruf-1997 p.621}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-09-dahaya|الموطأ، كتاب الضحايا]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/abu-burda-ibn-niyar|ابو بردہ بن نیار]]، و[[person/bushayr-ibn-yasar|بشیر بن یسار]]۔ ویُبنی علیه فی ابواب [[practice/dhabh|ذبح]]، و[[practice/salat-al-id|نمازِ عید]]۔
+## خلاصہ
+مالک نے یحییٰ ابن سعید سے بشیر ابن یاسر سے روایت کی کہ ابو بردا بن نیار نے قربانی کو رسول اللہ کے ذبح کرنے سے پہلے ذبح کر دیا۔ انہوں نے کہا کہ رسول اللہ نے انہیں ایک اور قربانی کے ساتھ واپس آنے کا حکم دیا۔ ابو بردا نے کہا، 'اے رسول اللہ، مجھے صرف ایک صندوق ملا ہے۔' انہوں نے کہا، 'اگر تمہیں صرف ایک صندوق ملے تو ذبح کر دو۔' {cite:muwatta-maruf-1997 p.621}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-09-dahaya|الموطا، کتاب متاثرین]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/abu-burda-ibn-niyar|abu burda ibn niyar]]، و [[person/bushayr-ibn-yasar|bushayr ibn yasar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dhabh|dhabh]]، و [[practice/salat-al-id|salat al id]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1390 میں موجود ہے۔ {cite:muwatta-maruf-1997 1390} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1390}

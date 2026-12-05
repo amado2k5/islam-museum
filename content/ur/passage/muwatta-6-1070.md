@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1070
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1070.md}
 ---
-## موجز
-مالک کا قول اس شخص کے بارے میں جو طواف میں داخل ہو اور بھول جائے یہاں تک کہ آٹھ یا نو چکر لگا لے: جب اسے یقین ہو کہ زیادہ ہوا تو وہ رک جائے، پھر دو رکعت پڑھے اور زائد چکروں کا شمار نہ کرے، اور اس کے لیے مناسب نہیں کہ نو پر بنا کرے یہاں تک کہ ستر سب پڑھ لے، کیونکہ طواف میں سنت یہ ہے کہ ہر سات کے بعد دو رکعت پڑھی جائے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1293) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.494}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[practice/tawaf|طواف]]۔
+## خلاصہ
+مالک کا بیان کہ ایک شخص طواف میں داخل ہوتا ہے اور آٹھ یا نو طوافات مکمل کرنے تک بھول جاتا ہے: انہوں نے فرمایا: اگر اسے معلوم ہو کہ اس نے اضافہ کیا ہے تو اسے کاٹ دینا چاہیے، پھر دو رکعت پڑھے بغیر اس کے کہ اس نے کیا شامل کیا ہے۔ نو رکعہ پر تعمیر کرنا مناسب نہیں جب تک کہ وہ کل ستر رکعہ نہ پڑھ لے، کیونکہ طواف میں سنت ہر سات رکعہ کے بعد آتی ہے۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ روایت مالک ابو مصعب (1293) سے کی ہے۔ {cite:muwatta-maruf-1997 p.494}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/tawaf|tawaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1070 میں موجود ہے۔ {cite:muwatta-maruf-1997 1070} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1070}

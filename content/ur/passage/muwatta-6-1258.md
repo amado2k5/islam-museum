@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1258
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1258.md}
 ---
-## موجز
-مالک کہتے ہیں کہ جو قربانی ہدی ہو وہ صرف مکہ میں ہی ہو سکتی ہے، اور جو نسک ہو وہ جہاں نسک والا چاہے ہو سکتی ہے، کیونکہ اسے ہدی کا نام نہیں دیا گیا۔ {cite:muwatta-maruf-1997 p.560}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[place/mecca|مکہ المکرمہ]]۔ ویُبنی علیه فی ابواب [[practice/hady|ہدی]]، و[[concept/kaffara|کفارہ]]۔
+## خلاصہ
+مالک کہتے ہیں کہ جو بھی قربانی ہے وہ صرف مکہ میں ہونی چاہیے، اور جو کچھ بھی رسم ہے وہ وہ جگہ ہے جہاں رسم کا مالک محبت کرتا ہے، کیونکہ اس نے اسے قربانی نہیں کہا۔ {cite:muwatta-maruf-1997 p.560}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[place/mecca|مکہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hady|hady]]، و [[concept/kaffara|kaffara]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1258 میں موجود ہے۔ {cite:muwatta-maruf-1997 1258} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1258}

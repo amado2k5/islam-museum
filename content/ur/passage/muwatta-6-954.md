@@ -2,10 +2,15 @@
 id: passage/muwatta-6-954
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-954.md}
 ---
-## موجز
-مالک نافع سے روایت کرتے ہیں کہ عبداللہ بن عمر حج میں تلبیہ ختم کر دیتے جب وہ حرم پہنچتے، یہاں تک کہ بیت اللہ کا طواف اور صفا و مروہ کی سعی کر لیتے، پھر منیٰ سے عرفات کی طرف صبح جانے تک تلبیہ کہتے، اور جب صبح جاتے تو تلبیہ چھوڑ دیتے۔ اور عمرے میں جب حرم میں داخل ہوتے تو تلبیہ چھوڑ دیتے۔ محقق ذکر کرتے ہیں کہ بیہقی (5/104) نے اسے عطاء سے، انہوں نے ابن عمر سے «إذا دخل الحرم» کے لفظ سے روایت کیا۔ {cite:muwatta-maruf-1997 p.455}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع، آزاد کردہ غلام ابن عمر]]، و[[place/mecca|مکہ المکرمہ]]، و[[place/arafat|عرفات]]۔ ویُبنی علیه فی ابواب [[concept/talbiya|تلبیہ]]، و[[practice/tawaf|طواف]]، و[[practice/umrah|عمرہ]]۔
+## خلاصہ
+مالک نے نفع سے روایت کی ہے کہ عبداللہ ابن عمر حج کے دوران جب وہ حرام پہنچتا تو تلبیہ روک دیتا، یہاں تک کہ وہ صفا اور مروہ کے درمیان گھر کا چکر لگاتا، پھر مینا سے عرفہ تک صبح تک طلبیہ پڑھتا۔ جب وہ جاگتا تو وہ طلبیہ چھوڑ دیتا۔ وہ عمرہ کے دوران حرم میں داخل ہوتے وقت تلبیہ چھوڑ دیتا۔ تصدیق کنندہ میں ذکر ہے کہ البیحقی (5/104) نے اسے عطا سے ابن عمر سے اس طرح بیان کیا: "جب وہ حرام میں داخل ہوتا ہے۔" {cite:muwatta-maruf-1997 p.455}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[place/mecca|مکہ]]، و [[place/arafat|عرفات]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talbiya|talbiya]]، و [[practice/tawaf|tawaf]]، و [[practice/umrah|umrah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 954 میں موجود ہے۔ {cite:muwatta-maruf-1997 954} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 954}

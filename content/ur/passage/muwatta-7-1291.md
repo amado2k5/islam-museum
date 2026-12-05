@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1291
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1291.md}
 ---
-## موجز
-مالک نافع سے روایت کرتے ہیں کہ رسول اللہ نے اپنی کسی غزوہ میں ایک عورت کو مقتول دیکھا، تو اس پر ناگواری ظاہر کی، اور عورتوں اور بچوں کو قتل کرنے سے منع فرمایا۔ محقق ذکر کرتے ہیں کہ موطأ کے اکثر راویوں نے اسے نافع سے مرسل روایت کیا، اور ابو مصعب نے اسے ابن عمر سے مسند کیا ہے۔ {cite:muwatta-maruf-1997 p.576}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/nafi-al-madani|نافع المدنی]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[practice/jihad|جہاد]]۔
+## خلاصہ
+مالک نے نفع سے روایت کی کہ رسول اللہ نے اپنی ایک مہم میں ایک عورت کو قتل ہوتے دیکھا، تو انہوں نے اس سے انکار کیا اور عورتوں اور بچوں کو قتل کرنے سے منع کیا۔ محقق کا ذکر ہے کہ موطہ کے زیادہ تر راویوں نے اسے نافع کی مرسی روایت کے طور پر بیان کیا، اور ابو مصعب نے ابن عمر سے روایت کی۔ {cite:muwatta-maruf-1997 p.576}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/jihad|jihad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1291 میں موجود ہے۔ {cite:muwatta-maruf-1997 1291} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1291}

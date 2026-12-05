@@ -2,10 +2,15 @@
 id: passage/muwatta-6-987
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-987.md}
 ---
-## موجز
-عمرے کے باب کی جامع حدیثوں میں پہلی حدیث۔ مالک سمی سے، جو ابو بکر بن عبدالرحمن کے آزاد کردہ غلام تھے، وہ ابو صالح السمان سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: ایک عمرہ دوسرے عمرے تک ان کے درمیان کا کفارہ ہے، اور حج مبرور کی جزا جنت کے سوا کچھ نہیں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1125)، بغوی، سوید (521)، اور جوہری کے ہاں عبداللہ بن مسلمہ القعنبی، بخاری (1773) کے ہاں تنیسی، اور مسلم (4/107) کے ہاں یحییٰ بن یحییٰ النیسابوری نے روایت کیا۔ {cite:muwatta-maruf-1997 p.464} {cite:muwatta-maruf-1997 p.465}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]، و[[person/sumayy-mawla-abi-bakr|سمی، آزاد کردہ غلام ابو بکر]]، و[[person/abu-salih-al-samman|ابو صالح السمان]]، و[[person/al-bukhari|محمد بن اسماعیل البخاری]]، و[[person/muslim-ibn-al-hajjaj|مسلم بن الحجاج]]۔ ویُبنی علیه فی ابواب [[practice/umrah|عمرہ]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+جامع باب کی پہلی حدیث عمرہ کے بارے میں بیان کی گئی ہے۔ مالک نے یہ حدیث ابو بکر ابن عبدالرحمن کے آزاد کردہ سامی، ابو صالح السمان سے ابو ہریرہ سے روایت کی ہے کہ رسول اللہ نے فرمایا: عمرہ ان کے درمیان جو کچھ ہے اس کا کفارہ ہے، اور قبول شدہ حج کا کوئی اجر نہیں سوائے جنت کے۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ روایت ملک ابو مصعب (1125)، البقاوی اور سوید (521)، عبداللہ بن مسلمہ القانابی ⁦(الجہری)⁩، التونسی (البخاری (1773)، اور یحییٰ بن یحییٰ النصابوری ⁦(مسلم)⁩ (4/107) سے روایت کی۔ {cite:muwatta-maruf-1997 p.464} {cite:muwatta-maruf-1997 p.465}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]]، و [[person/sumayy-mawla-abi-bakr|sumayy mawla abi bakr]]، و [[person/abu-salih-al-samman|abu salih al samman]]، و [[person/al-bukhari|محمد بن اسماعیل البخاری]]، و [[person/muslim-ibn-al-hajjaj|مسلم ابن الحجاج]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/umrah|umrah]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 987 میں موجود ہے۔ {cite:muwatta-maruf-1997 987} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 987}

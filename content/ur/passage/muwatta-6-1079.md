@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1079
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1079.md}
 ---
-## موجز
-رخصت کے طواف ⁦(وداع)⁩ کے باب کی پہلی حدیث۔ مالک، نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ عمر بن الخطاب نے کہا: حاجیوں میں سے کوئی بیت اللہ کا طواف کیے بغیر واپس نہ جائے، کیونکہ آخری عبادت بیت اللہ کا طواف ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1442)، شافعی (131)، شیبانی (517) اور یحییٰ بن بکیر نے بیہقی (5/161) کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.496}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[practice/tawaf|طواف]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+ایوان سے الوداع کے باب کی پہلی حدیث ہے۔ مالک نے عبداللہ ابن عمر سے نافع سے روایت کی ہے کہ عمر بن خطاب نے فرمایا: کوئی حاجی گھر کے گرد چکر لگانے تک نہیں جائے، کیونکہ آخری رسومات گھر کا چکر لگانا ہے۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ حدیث ملک ابو مصعب (1442)، الشافعی (131)، الشیبانی (517)، اور یحییٰ بن بکیر سے بیان کی جیسا کہ البیحقی (5/161) میں بیان کیا گیا ہے۔ {cite:muwatta-maruf-1997 p.496}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/tawaf|tawaf]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1079 میں موجود ہے۔ {cite:muwatta-maruf-1997 1079} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1079}

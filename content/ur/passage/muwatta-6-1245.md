@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1245
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1245.md}
 ---
-## موجز
-مالک کی رائے ہے کہ شتر مرغ کے انڈے میں اونٹ کی قیمت کا دسواں حصہ ہے، جیسے آزاد عورت کے حمل میں غرہ ⁦(ایک غلام یا لونڈی)⁩ ہوتا ہے، اور غرہ کی قیمت پچاس دینار ہے، اور وہ اس کی ماں کی دیت کا دسواں حصہ ہے۔ {cite:muwatta-maruf-1997 p.555}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ ویُبنی علیه فی ابواب [[concept/kaffara|کفارہ]]، و[[practice/hady|ہدی]]۔
+## خلاصہ
+مالک کا ماننا ہے کہ شترمرغ کا انڈے چربی کی قیمت کا دسویں حصہ ہوتا ہے، بالکل اسی طرح جیسے آزاد جنین میں، غلام یا نوزائیدہ کے پہلے بچے میں، اور شترمرغ کی قیمت پچاس دینار ہے، جو ماں کے خون کے پیسے کا ایک دسواں حصہ ہے۔ {cite:muwatta-maruf-1997 p.555}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/kaffara|kaffara]]، و [[practice/hady|hady]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 1245 میں موجود ہے۔ {cite:muwatta-maruf-1997 1245} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1245}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1153
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1153.md}
 ---
-## موجز
-مالک حج میں «الرفث» کی تفسیر عورتوں سے صحبت کرنے سے، «الفسوق» کی تفسیر بتوں کو ذبح کرنے سے، اور «الجدال» کی تفسیر اس سے کرتے ہیں جو قریش مزدلفہ میں مشعر حرام کے پاس کیا کرتے تھے، یعنی ان عربوں کی مخالفت جو عرفات میں ٹھہرتے تھے، اور اللہ نے اس سے منع فرمایا۔ وہ کہتے ہیں کہ ان کی رائے میں یہ جدال ہے، اور یہ انہوں نے اہلِ علم سے سنا ہے۔ {cite:muwatta-maruf-1997 p.522}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[group/quraysh|قریش]]، و[[place/muzdalifa|مزدلفہ]]۔ ویُبنی علیه فی ابواب [[practice/hajj|حج]]، و[[practice/ihram|احرام]]۔
+## خلاصہ
+ملک حج کے دوران جنسی تعلقات کو عورتوں کو نقصان پہنچانا، جانوروں کے ذبح میں بے حیائی، اور اس بات پر بحث کرنا کہ قریش مزدلیفہ کے مقدس مقام پر کیا کرتا تھا، جو عربوں سے مختلف ہے جو عرفات میں کھڑے ہیں، اور اللہ نے اس پر حرام کیا ہے۔ وہ کہتے ہیں کہ یہ دلیل ان کے نقطہ نظر میں ہے، اور انہوں نے یہ بات علماء سے سنی ہے۔ {cite:muwatta-maruf-1997 p.522}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[group/quraysh|قریش]]، و [[place/muzdalifa|مزدلیفہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hajj|حج]]، و [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1153 میں موجود ہے۔ {cite:muwatta-maruf-1997 1153} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1153}

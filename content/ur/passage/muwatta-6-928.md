@@ -2,10 +2,15 @@
 id: passage/muwatta-6-928
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-928.md}
 ---
-## موجز
-مالک عبداللہ بن دینار سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ انہوں نے کہا: رسول اللہ نے اہل مدینہ کو حکم دیا کہ وہ ذو الحلیفہ سے احرام باندھیں، اہل شام جحفہ سے، اور اہل نجد قرن سے۔ ابن عمر نے کہا: ان تین کو میں نے رسول اللہ سے سنا ہے، اور مجھے خبر دی گئی کہ رسول اللہ نے فرمایا: اہل یمن یلملم سے احرام باندھیں۔ محقق ذکر کرتے ہیں کہ موطأ کے راویوں کی جماعت نے اسے اسی طرح روایت کیا، اور نافع کے شاگردوں نے سب نے اسے ابن عمر سے روایت کیا ہے۔ {cite:muwatta-maruf-1997 p.445}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abdallah-ibn-dinar|عبداللہ بن دینار]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[place/dhu-al-hulayfa|ذو الحلیفہ]]، و[[place/al-juhfa|الجحفہ]]، و[[place/qarn-al-manazil|قرن المنازل]]، و[[place/yalamlam|یلملم]]۔ ویُبنی علیه فی ابواب [[practice/hajj|حج]]۔
+## خلاصہ
+مالک نے عبداللہ ابن دینار سے یہ روایت عبداللہ ابن عمر سے کی ہے، جنہوں نے فرمایا: رسول اللہ نے مدینہ کے لوگوں کو ذو الحلیفہ سے، شام کے لوگوں کو الجحفہ سے، اور نجد کے لوگوں کو قرن سے پہنچنے کا حکم دیا۔ ابن عمر نے فرمایا: ان تینوں کے بارے میں، میں نے انہیں رسول اللہ سے سنا، اور مجھے بتایا گیا کہ رسول اللہ نے فرمایا: یمن کے لوگ اپنے چاند جمع کرتے ہیں۔ محقق کا ذکر ہے کہ مواطہ کے راویوں کے گروہ نے اسے یوں بیان کیا، اور نافع کے صحابہ نے ابن عمر سے روایت کی۔ {cite:muwatta-maruf-1997 p.445}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[place/dhu-al-hulayfa|ذو الحلیفہ]]، و [[place/al-juhfa|الجحفہ]]، و [[place/qarn-al-manazil|ہارن آف ہاؤسز]]، و [[place/yalamlam|yalamlam]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 928 میں موجود ہے۔ {cite:muwatta-maruf-1997 928} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 928}

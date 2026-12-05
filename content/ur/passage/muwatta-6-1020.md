@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1020
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1020.md}
 ---
-## موجز
-مالک کا قول: جو شکار محرم نے مار دیا یا ذبح کیا، اس کا کھانا نہ حلال کے لیے حلال ہے نہ محرم کے لیے، کیونکہ وہ ذبیحہ نہیں، خواہ خطا سے ہو یا جان بوجھ کر، اس کا کھانا حلال نہیں؛ اور مالک نے یہ کئی لوگوں سے سنا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1151) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.477}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[practice/ihram|احرام]]، و[[practice/dhabh|ذبح]]۔
+## خلاصہ
+مالک کا بیان: جو چیز حاجی کے ہاتھوں ماری جاتی ہے یا شکار کے دوران ذبح کی جاتی ہے، حلال یا ممنوع لوگوں کے لیے کھانا جائز نہیں کیونکہ یہ عقلمندی سے نہیں، چاہے حادثاتی ہو یا عمدی، اس لیے اسے کھانا جائز نہیں۔ مالک نے یہ بات دوسروں سے سنی ہے۔ مصدق نے ذکر کیا ہے کہ اس نے یہ ملک ابو مصعب (1151) سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.477}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ihram|ihram]]، و [[practice/dhabh|dhabh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1020 میں موجود ہے۔ {cite:muwatta-maruf-1997 1020} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1020}

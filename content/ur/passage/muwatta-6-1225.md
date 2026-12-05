@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1225
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1225.md}
 ---
-## موجز
-مالک نافع اور عبداللہ بن دینار سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ عمر بن الخطاب نے عرفات میں لوگوں کو خطبہ دیا اور انہیں حج کے احکام سکھائے، اور فرمایا: جب تم منیٰ آؤ تو جو جمرہ کو کنکری مار لے اس کے لیے وہ سب حلال ہو جاتا ہے جو حاجی پر حرام تھا، سوائے عورتوں اور خوشبو کے، یہاں تک کہ وہ بیت اللہ کا طواف کرے۔ {cite:muwatta-maruf-1997 p.547}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/nafi-al-madani|نافع المدنی]]، و[[person/abdullah-ibn-dinar|عبداللہ بن دینار]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[place/arafat|عرفات]]، و[[place/mina|منیٰ]]۔ ویُبنی علیه فی ابواب [[practice/ramy-al-jamarat|ramy al jamarat]]، و[[practice/tawaf|طواف]]۔
+## خلاصہ
+مالک نافع اور عبداللہ بن دینار سے عبداللہ بن عمر سے روایت کرتے ہیں کہ عمر بن خطاب نے عرفہ میں لوگوں سے خطاب کیا اور انہیں حج کا سبق سکھایا، کہا: جب تم مینا آؤ تو جو بھی جمرہ پھینکتا ہے اسے اجازت ہے، سوائے عورتوں اور عطر کے، جب تک کہ وہ گھر کا چکر نہ لگاتا۔ {cite:muwatta-maruf-1997 p.547}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/abdullah-ibn-dinar|abdullah ibn dinar]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[place/arafat|عرفات]]، و [[place/mina|مونا]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ramy-al-jamarat|ramy al jamarat]]، و [[practice/tawaf|tawaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1225 میں موجود ہے۔ {cite:muwatta-maruf-1997 1225} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1225}

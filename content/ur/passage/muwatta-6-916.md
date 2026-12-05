@@ -2,10 +2,15 @@
 id: passage/muwatta-6-916
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-916.md}
 ---
-## موجز
-مالک نافع سے روایت کرتے ہیں کہ عبداللہ بن عمر نے اپنے بیٹے واقد بن عبداللہ کو کفن دیا، جو جحفہ میں احرام کی حالت میں فوت ہوئے تھے۔ انہوں نے ان کا سر اور چہرہ ڈھانپ دیا اور کہا: اگر ہم احرام میں نہ ہوتے تو ہم انہیں خوشبو لگاتے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1048) اور سوید (495) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.440}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/waqid-ibn-abdallah|واقد بن عبداللہ]]، و[[place/al-juhfa|الجحفہ]]، و[[person/nafi-mawla-ibn-umar|نافع، آزاد کردہ غلام ابن عمر]]۔ ویُبنی علیه فی ابواب [[practice/ihram|احرام]]۔
+## خلاصہ
+مالک نے نافع سے روایت کی کہ عبداللہ ابن عمر نے اپنے بیٹے وقید ابن عبداللہ کو کفن میں ڈھانپ لیا اور وہ الجحفہ میں احرام کی حالت میں وفات پا گیا۔ انہوں نے اپنا سر اور چہرہ پردے سے ڈھانپ لیا اور کہا: اگر میں احرام میں نہ ہوتا تو ہم پاک ہوتے۔ تصدیق کنندہ میں ذکر ہے کہ انہوں نے یہ روایت مالک، ابو مصعب (1048) اور سوید (495) سے کی ہے۔ {cite:muwatta-maruf-1997 p.440}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/waqid-ibn-abdallah|waqid ibn abdallah]]، و [[place/al-juhfa|الجحفہ]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 916 میں موجود ہے۔ {cite:muwatta-maruf-1997 916} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 916}

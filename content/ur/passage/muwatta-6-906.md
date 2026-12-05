@@ -2,10 +2,15 @@
 id: passage/muwatta-6-906
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-906.md}
 ---
-## موجز
-احرام میں ممنوع کپڑوں کے باب میں پہلی حدیث۔ مالک نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ ایک شخص نے نبی سے پوچھا کہ محرم کون سے کپڑے پہن سکتا ہے؟ آپ نے فرمایا: قمیص، عمامے، شلوار، برنس اور موزے نہ پہنو، سوائے اس کے جسے جوتے نہ ملیں، وہ دو موزے پہن لے اور انہیں ٹخنوں سے نیچے سے کاٹ لے، اور وہ کپڑا نہ پہنو جسے زعفران یا ورس لگا ہو۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا، اور ان کی سند سے ابن ماجہ، ابن حبان اور بغوی نے، اور اسماعیل بن ابی اویس کے ہاں بخاری (5803) میں، اور دوسرے بہت سے۔ {cite:muwatta-maruf-1997 p.436} {cite:muwatta-maruf-1997 p.437}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع، آزاد کردہ غلام ابن عمر]]، و[[person/al-bukhari|محمد بن اسماعیل البخاری]]۔ ویُبنی علیه فی ابواب [[practice/ihram|احرام]]۔
+## خلاصہ
+پہلا حدیث احرام کے دوران کپڑے پہننے کے بارے میں ہے جو حرام ہے۔ مالک نے عبداللہ ابن عمر کے نفعی سے روایت کی ہے کہ ایک شخص نے نبی سے محرم کے لباس کے بارے میں پوچھا تو انہوں نے فرمایا: قمیض، پگڑی، پتلون، چغہ یا چپل نہ پہنیں، سوائے اس کے جو سینڈل نہ ڈھونڈ سکے۔ جرابیں پہنیں اور ٹخنوں سے نیچے کاٹیں، اور زعفران یا اون کے کپڑے نہ پہنیں۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ کہانی ملک ابو مصعب سے اور اپنی زنجیروں کے ذریعے ابن ماجہ، ابن حبان، البغاوی، اسماعیل ابن ابی عویس (البخاری (5803) اور کئی دیگر سے روایت کی۔ {cite:muwatta-maruf-1997 p.436} {cite:muwatta-maruf-1997 p.437}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/al-bukhari|محمد بن اسماعیل البخاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 906 میں موجود ہے۔ {cite:muwatta-maruf-1997 906} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 906}

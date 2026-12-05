@@ -2,10 +2,15 @@
 id: passage/muwatta-6-951
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-951.md}
 ---
-## موجز
-تلبیہ ختم کرنے کے باب میں پہلی حدیث۔ مالک محمد بن ابی بکر الثقفی سے روایت کرتے ہیں کہ انہوں نے انس بن مالک سے پوچھا جب وہ دونوں منیٰ سے عرفات کی طرف صبح کو جا رہے تھے: تم اس دن رسول اللہ کے ساتھ کیا کرتے تھے؟ انہوں نے کہا: ہم میں سے جو اہلال کرتا تو اس پر کوئی انکار نہ کرتا، اور جو تکبیر کہتا تو اس پر کوئی انکار نہ کرتا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا، اور ان کی سند سے ابن حبان، بغوی اور مزی نے، اور سوید، قعنبی، بخاری کے ہاں تنیسی (1659)، ابن القاسم، منصور، اور مسلم کے ہاں یحییٰ بن یحییٰ نیشاپوری (4/72) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.454}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/muhammad-ibn-abi-bakr-al-thaqafi|محمد بن ابی بکر الثقفی]]، و[[person/anas-ibn-malik|انس بن مالک]]، و[[place/mina|منیٰ]]، و[[place/arafat|عرفات]]، و[[person/al-bukhari|محمد بن اسماعیل البخاری]]، و[[person/muslim-ibn-al-hajjaj|مسلم بن الحجاج]]۔ ویُبنی علیه فی ابواب [[concept/talbiya|تلبیہ]]۔
+## خلاصہ
+تلبیہ کاٹنے والے باب کی پہلی حدیث ہے۔ مالک نے محمد ابن ابی بکر الثرافی سے روایت کی ہے کہ انہوں نے انس ابن ملک سے منا سے عرفات جاتے ہوئے پوچھا: اس دن تم رسول اللہ کے ساتھ کیسا تھے؟ انہوں نے کہا: محلال ہم سے آتا تھا اور اس پر تنقید نہیں کی جاتی تھی، اور تکبیر تکبیر کہتا تھا لیکن الزام نہیں دیا جاتا تھا۔ مصدق کا ذکر ہے کہ اس نے یہ روایت ملک ابو مصعب سے کی ہے، اور اپنی زنجیر کے ذریعے ابن حبان، البغاوی، المزّی، سوید، القنابی، اور التنسی سے البخاری (1659) کے مطابق، اور ابن القاسم، منصور اور یحییٰ بن یحییٰ النصابوری (4/72) میں روایت کی۔ {cite:muwatta-maruf-1997 p.454}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/muhammad-ibn-abi-bakr-al-thaqafi|muhammad ibn abi bakr al thaqafi]]، و [[person/anas-ibn-malik|انس بن ملک]]، و [[place/mina|مونا]]، و [[place/arafat|عرفات]]، و [[person/al-bukhari|محمد بن اسماعیل البخاری]]، و [[person/muslim-ibn-al-hajjaj|مسلم ابن الحجاج]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talbiya|talbiya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 951 میں موجود ہے۔ {cite:muwatta-maruf-1997 951} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 951}

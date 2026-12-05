@@ -2,10 +2,15 @@
 id: passage/muwatta-6-899
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-899.md}
 ---
-## موجز
-مالک یحییٰ بن سعید سے، وہ سعید بن المسیب سے روایت کرتے ہیں کہ اسماء بنت عمیس نے محمد بن ابی بکر کو ذو الحلیفہ میں جنا، تو ابو بکر نے انہیں حکم دیا کہ غسل کریں پھر احرام باندھیں۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر نے کہا کہ یہ حدیث کئی صحیح وجوہ سے مرسل ہے، اور ان میں سے بعض اسے ابو بکر کا قول بتاتے ہیں۔ {cite:muwatta-maruf-1997 p.433}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/asma-bint-umays|اسماء بنت عمیس]]، و[[person/abu-bakr|ابو بکر صدیق]]، و[[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[place/dhu-al-hulayfa|ذو الحلیفہ]]، و[[person/ibn-abd-al-barr|ابن عبدالبر]]۔ ویُبنی علیه فی ابواب [[practice/ghusl|غسل]]، و[[practice/ihram|احرام]]۔
+## خلاصہ
+مالک نے یحییٰ بن سعید سے سعید بن المسیب سے روایت کی ہے کہ اسماء بنت امیس محمد بن ابی بکر کے ہاں ذو الحلیفہ میں پیدا ہوئیں، تو ابو بکر نے انہیں غسل کرنے اور پھر اصلاحہ میں داخل ہونے کا حکم دیا۔ تصدیق کنندہ میں ذکر ہے کہ ابن عبد البر نے کہا کہ حدیث مستند زنجیروں سے مرسل ہے، اور بعض اسے ابو بکر کے بیان سے مانتے ہیں۔ {cite:muwatta-maruf-1997 p.433}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/asma-bint-umays|اسما بنت اومس]]، و [[person/abu-bakr|ابو بکر الصدیق]]، و [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[place/dhu-al-hulayfa|ذو الحلیفہ]]، و [[person/ibn-abd-al-barr|ابن عبد البار]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ghusl|ghusl]]، و [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز میں 899 ہے۔ {cite:muwatta-maruf-1997 899} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 899}

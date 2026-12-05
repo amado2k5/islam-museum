@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1203
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1203.md}
 ---
-## موجز
-مالک کہتے ہیں کہ ایامِ تشریق میں تکبیر مردوں اور عورتوں پر واجب ہے، خواہ جماعت میں ہوں یا اکیلے، منیٰ میں ہوں یا دوسرے شہروں میں۔ لوگ اس میں حاجیوں کے امام اور منیٰ میں لوگوں کی اقتدا کریں، کیونکہ جب وہ لوٹ جائیں اور احرام ختم ہو جائے تو وہ انہی کی اقتدا کریں گے۔ رہا وہ شخص جو حاجی نہ ہو تو وہ ایامِ تشریق کی تکبیر میں ہی ان کی اقتدا کرے۔ {cite:muwatta-maruf-1997 p.540}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[place/mina|منیٰ]]۔ ویُبنی علیه فی ابواب [[practice/salah|نماز]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+مالک کہتے ہیں کہ تشریق کے دنوں میں تکبیر پڑھنا مردوں اور عورتوں کے لیے واجب ہے، چاہے وہ گروپ میں ہوں یا اکیلے، مینا میں ہوں یا علاقوں میں۔ لوگ صرف حاجی کے امام کے ساتھ نماز پڑھتے ہیں اور مینا میں لوگ ہیں، کیونکہ جب وہ واپس آتے ہیں اور احرام ختم ہوتا ہے تو وہ ان کے ساتھ تکبیر ادا کرتے ہیں۔ جو حج نہیں کرتے، وہ صرف تکبیر کے دوران تشریق کے دنوں میں لائے جاتے ہیں۔ {cite:muwatta-maruf-1997 p.540}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[place/mina|مونا]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1203 میں موجود ہے۔ {cite:muwatta-maruf-1997 1203} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1203}

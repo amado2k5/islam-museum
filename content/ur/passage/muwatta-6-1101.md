@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1101
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1101.md}
 ---
-## موجز
-منیٰ کے ایام کے روزے کے باب کی پہلی حدیث۔ مالک، ابو النضر مولیٰ عمر بن عبیداللہ سے، وہ سلیمان بن یسار سے روایت کرتے ہیں کہ رسول اللہ نے منیٰ کے ایام کے روزے سے منع فرمایا۔ محقق ذکر کرتے ہیں کہ موطا میں مرسل ہی مالک سے محفوظ ہے، اور سفیان ثوری نے اسے سالم ابو النضر اور عبداللہ بن ابی بکر کے واسطے سے سلیمان بن یسار سے، عبداللہ بن حذافہ السہمی سے موصولاً روایت کیا، اور ابن معین نے کہا کہ یہ مرسل ہے، اور ابن عبدالبر کی رائے ہے کہ یہ حدیث دوسرے وجوہ سے متصل ہے۔ {cite:muwatta-maruf-1997 p.504}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/sulayman-ibn-yasar|سلیمان بن یسار]]، و[[place/mina|منیٰ]]، و[[person/ibn-abd-al-barr|ابن عبدالبر]]۔ ویُبنی علیه فی ابواب [[practice/sawm-tatawwu|صوم التطوع]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+پہلا حدیث مینا کے روزے کے بارے میں ہے۔ مالک نے ابو الندر سے روایت کی ہے، جو عمر بن عبید اللہ کے آزاد کردہ تھے، اور سلیمان بن یاسر سے، کہ رسول اللہ نے مینا کے دنوں میں روزہ رکھنے سے منع کیا تھا۔ تصدیق کنندہ میں ذکر ہے کہ موطہ میں مرسال مالک سے محفوظ ہے، اور سفیان الثوری نے اسے سلیم ابو النادر اور عبداللہ ابن ابی بکر سلیمان بن یاسر سے عبداللہ بن حذافہ السہمی سے منتقل کیا، اور ابن معین نے کہا کہ یہ مرسل ہے، اور ابن عبد البر نے دیکھا کہ حدیث دیگر پہلوؤں سے جڑی ہوئی ہے۔ {cite:muwatta-maruf-1997 p.504}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/sulayman-ibn-yasar|سلیمان بن یاسر]]، و [[place/mina|مونا]]، و [[person/ibn-abd-al-barr|ابن عبد البار]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sawm-tatawwu|sawm tatawwu]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1101 میں موجود ہے۔ {cite:muwatta-maruf-1997 1101} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1101}

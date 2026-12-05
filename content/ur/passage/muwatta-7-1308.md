@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1308
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1308.md}
 ---
-## موجز
-مالک سے اس شخص کے بارے میں پوچھا گیا جس کا غلام مشرکوں نے قبضے میں لے لیا، پھر مسلمانوں نے اسے غنیمت میں لے لیا۔ انہوں نے کہا: اس کا مالک بغیر قیمت اور بغیر بدل کے اس کا زیادہ حقدار ہے، جب تک وہ تقسیم میں نہ آیا ہو۔ اگر وہ تقسیم میں آ چکا ہو تو ان کی رائے ہے کہ غلام اپنے آقا کا ہو گا، اگر وہ چاہے تو اس کی قیمت دے کر۔ {cite:muwatta-maruf-1997 p.583}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ ویُبنی علیه فی ابواب [[concept/ghanima|غنیمت]]۔
+## خلاصہ
+مالک سے اس شخص کے بارے میں پوچھا گیا جس کا غلام مشرکوں کے قبضے میں آیا اور پھر مسلمانوں نے اس کا مال غنیمت لے لیا۔ اس کے ساتھی نے کہا: اس کے پاس بغیر قیمت یا قیمت کے زیادہ حق ہے جب تک کہ اسے حصص میں تقسیم نہ کیا جائے۔ اگر حصص قبول کیے جائیں تو وہ مانتا ہے کہ غلام اس کے مالک کا ہے اگر وہ چاہے تو قیمت کے بدلے اس کا مالک ہے۔ {cite:muwatta-maruf-1997 p.583}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/ghanima|ghanima]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1308 میں موجود ہے۔ {cite:muwatta-maruf-1997 1308} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1308}
