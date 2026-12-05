@@ -88,6 +88,7 @@ export function checkPacket(packetDir: string, repo: string = ROOT): PacketResul
   const filesDir = join(dir, "files");
   if (!existsSync(filesDir) || !statSync(filesDir).isDirectory()) { err("files/", "missing"); return result(declared, 0); }
   type Item = { rel: string; abs: string };
+  let stubFiles = 0;
   const dataFiles = new Map<string, Item>(); // id -> file
   const proseFiles = new Map<string, Map<string, Item>>(); // id -> lang -> file
   let fileCount = 0;
@@ -112,7 +113,23 @@ export function checkPacket(packetDir: string, repo: string = ROOT): PacketResul
     }
     if (rel.startsWith("content/") && !rel.endsWith(".md")) err(rel, "content/ holds .md prose only (data belongs in data/<class>/<slug>.yaml)");
     else if (rel.startsWith("data/") && rel.endsWith(".md")) err(rel, "data/ holds .yaml only (prose belongs in content/<lang>/<class>/<slug>.md)");
-    else if (/^data\/_stubs\.d\/[a-z0-9-]+\.yaml$/.test(rel)) { try { parse(readFileSync(abs, "utf8")); } catch (e: any) { err(rel, `YAML does not parse: ${String(e.message).split("\n")[0]}`); } }
+    else if (/^data\/_stubs\.d\/[a-z0-9-]+\.yaml$/.test(rel)) {
+      stubFiles++;
+      try {
+        const sd = parse(readFileSync(abs, "utf8"));
+        if (!Array.isArray(sd)) err(rel, "a stub file is a YAML list of { id, label } entries");
+        else {
+          const seen = new Set<string>();
+          for (const s of sd) {
+            if (!s || typeof s.id !== "string" || !/^[a-z_]+\/[a-z0-9-]+$/.test(s.id)) { err(rel, `stub id "${s?.id}" must be class/slug (lowercase, digits, hyphens)`); continue; }
+            if (seen.has(s.id)) err(rel, `stub ${s.id} appears twice`);
+            seen.add(s.id);
+            if (!s.label || typeof s.label !== "object" || !s.label.ar) err(rel, `stub ${s.id} needs a label with at least the Arabic form`);
+            if (existsSync(join(repo, "data", `${s.id}.yaml`))) err(rel, `stub ${s.id} already is a record in data/`);
+          }
+        }
+      } catch (e: any) { err(rel, `YAML does not parse: ${String(e.message).split("\n")[0]}`); }
+    }
     else err(rel, "unexpected path: a packet carries only data/<class>/<slug>.yaml, content/<lang>/<class>/<slug>.md and data/_stubs.d/<lane>.yaml");
   }
 
@@ -121,7 +138,7 @@ export function checkPacket(packetDir: string, repo: string = ROOT): PacketResul
   if (declared.length > MAX_ENTITIES) err("manifest.yaml", `entities lists ${declared.length}; the limit is ${MAX_ENTITIES} per packet`);
   for (const id of ids) if (!declared.includes(id)) err("manifest.yaml", `${id} has files in the packet but is not listed in entities`);
   for (const id of declared) if (!ids.has(id)) err("manifest.yaml", `${id} is listed in entities but the packet has no file for it`);
-  if (!ids.size && !errors.length) err("files/", "no data or prose files found");
+  if (!ids.size && !stubFiles && !errors.length) err("files/", "no data or prose files found");
 
   const inRepoData = (id: string) => existsSync(join(repo, "data", `${id}.yaml`));
   const inRepoProse = (id: string, lang: string) => existsSync(join(repo, "content", lang, `${id}.md`));
