@@ -617,7 +617,7 @@ def regate(pdir, repo="."):
             rel_dropped["predicate_domain_range"] += 1
             continue
         tc, ts = tgt.split("/", 1)
-        if not os.path.exists(os.path.join(repo, "data", tc, ts + ".yaml")):
+        if not os.path.exists(os.path.join(repo, "data", tc, ts + ".yaml")) and tgt not in new_ids:
             rel_dropped["target_not_on_main"] += 1
             continue
         cls, slug = rid.split("/", 1)

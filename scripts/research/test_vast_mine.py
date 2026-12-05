@@ -1001,6 +1001,21 @@ class TestRelations(unittest.TestCase):
         self.assertEqual(out, [])                                                            # that entry belongs to "آخر", not to the subject
         self.assertEqual(drops[0]["reason"], "relation_subject_not_identified")
 
+    def test_an_authored_title_that_is_not_in_the_museum_becomes_a_work_stub(self):
+        import collections
+        text = "## حمد الخطابي\nمن أهل بست: له (معالم السنن - ط) مجلدان، في شرح\nسنن أبي داود."
+        rel = {"predicate": "authored", "object": "معالم السنن", "object_class": "work", "quote": "له (معالم السنن - ط) مجلدان، في شرح سنن أبي داود"}
+        fun, drops = collections.Counter(), []
+        order = {"page_starts": [[0, 1]], "loc_style": "p. {p}", "window": 5, "source_id": "al-aalam", "source_ref": "al-Zirikli, al-A'lam", "_taken": set()}
+        out = M.gate_relations(order, text, M.norm(text), "حمد الخطابي", "person", [rel], {"rows": {}, "names": {}}, fun, drops)
+        self.assertEqual(out[0]["stub"], {"class": "work", "label": "معالم السنن"})          # the quote spans a line break and still finds its heading
+        res = {"entities": [], "drops": []}
+        M.add_relation_result(order, res, fun, "person/khattabi", out[0], {"name": "حمد الخطابي"}, False)
+        self.assertEqual(res["entities"][0]["class"], "work")
+        self.assertTrue(res["entities"][0]["new"])
+        self.assertEqual(res["relations"][0]["object"], res["entities"][0]["record"])
+        self.assertEqual(M.work_title("(التعجيز في اختصار الوجيز - خ)"), "التعجيز في اختصار الوجيز")
+
 
 class TestAddRelation(unittest.TestCase):
     def test_new_block_new_line_and_enriching_an_existing_edge(self):
