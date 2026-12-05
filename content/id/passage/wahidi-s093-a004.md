@@ -2,17 +2,17 @@
 id: passage/wahidi-s093-a004
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s093-a004.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya ad-Duha 93:4, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan akhirat lebih baik bagimu daripada yang pertama" — Tertulis dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi dari sumber ini:
 
-The verse, in al-Wahidi's heading: «وللآخرة خير لك من الأولى».
+Abu Bakr ibn Abi al-Hasan al-Musaybi berkata kepada kita, Muhammad ibn Abdullah ibn Muhammad al-Dhabi berkata: Abu Amr Ahmad ibn Muhammad ibn Muhammad ibn Ishaq berkata kepada kita, Muhammad ibn al-Hasan al-Asqalani berkata kepada kita, 'Isam ibn Dawud berkata kepada kita: Ayahku memberitahuku, al-Awza'i memberitahu kita, dari Isma'il ibn Ubayd Allah yang berkata: Ali ibn Abdullah ibn Abbas memberitahuku, dari ayahnya, yang berkata: Rasulullah melihat apa yang akan dibuka untuk bangsanya setelahnya, maka dia senang dengan itu, maka Allah mewahyukan: {Dan akhirat lebih baik untukmu daripada yang pertama, dan Tuhanmu akan memberimu dan kamu akan senang}, dia berkata: Dia memberinya seribu istana di surga yang terbuat dari mutiara dan debunya, dan di setiap istana ada musk sesuai dengan apa yang layak baginya dari istri dan pelayan.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Ad-Duha, ayat 4. Ayat [[passage/quran-93-4|93-4]].
 
-أخبرنا أبو بكر بن أبي الحسن المسيبي، أخبرنا محمد بن عبد الله بن محمد الضبي قال: حدثني أبو عمرو أحمد بن محمد بن إسحاق، أخبرنا محمد بن الحسن العسقلاني، أخبرنا عصام بن داود قال: حدثني أبي، أخبرنا الأوزاعي، عن إسماعيل بن عبيد الله قال: حدثني علي بن عبد الله بن عباس، عن أبيه قال: رأى رسول الله - ما يفتح على أمته من بعده، فسر بذلك، فأنزل الله- {وللآخرة خير لك من الأولى ولسوف يعطيك ربك فترضى} قال: فأعطاه ألف قصر في الجنة من لؤلؤ وترابه مسك في كل قصر منها ما ينبغي له من الأزواج والخدم.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-93-4|Al-Qur'an 93-4]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 93:4. {cite:asbab-nuzul-wahidi-shamela-11314 93:4} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 93:4}

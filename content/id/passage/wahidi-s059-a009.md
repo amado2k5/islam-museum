@@ -2,17 +2,17 @@
 id: passage/wahidi-s059-a009
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s059-a009.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Hashr 59:9, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan mereka yang telah meneguhkan di rumah dan iman sebelum mereka" — tercantum dalam "Asbab Nuzul al-Qur'an" karya Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «والذين تبوءوا الدار والإيمان من قبلهم».
+Ja'far ibn Barqan menceritakan dari Yazid ibn al-Asam: Ansar berkata: Wahai Rasulullah, bagilah tanah ini antara kami dan saudara-saudara kami dari para pendatang menjadi dua. Ia berkata: "Tidak, tetapi mereka akan cukup untukmu dengan persediaan dan membagi buah serta tanah sebagai tanahmu." Mereka berkata: Kami senang. Kemudian Allah mewahyukan: {Dan mereka yang telah mendirikan rumah dan iman di hadapan mereka}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Hashr, ayat 9. Ayat [[passage/quran-59-9|59-9]].
 
-روى جعفر بن برقان عن يزيد بن الأصم: أن الأنصار قالوا: يا رسول الله، اقسم بيننا وبين إخواننا من المهاجرين الأرض نصفين، قال: "لا، ولكنهم يكفونكم المؤونة وتقاسمونهم الثمرة والأرض أرضكم"، قالوا: رضينا، فأنزل الله: {والذين تبوءوا الدار والإيمان من قبلهم}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-59-9|Al-Qur'an 59-9]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 59:9. {cite:asbab-nuzul-wahidi-shamela-11314 59:9} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 59:9}

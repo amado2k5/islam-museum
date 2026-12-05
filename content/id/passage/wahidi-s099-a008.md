@@ -2,17 +2,17 @@
 id: passage/wahidi-s099-a008
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s099-a008.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya az-Zalzala 99:8, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Jadi siapa pun melakukan kebaikan atom akan melihatnya, dan siapa pun melakukan berat atom yang jahat akan melihatnya" — Hal ini muncul dalam "Assabab Nuzul al-Qur'an" oleh Al-Wahidi tentang hal ini:
 
-The verse, in al-Wahidi's heading: «فمن يعمل مثقال ذرة خيرا يره ومن يعمل مثقال ذرة شرا يره».
+{7 - 8}. Muqatil berkata: Terungkap tentang dua pria, salah satunya datang kepadanya dengan seorang penanya dan memintanya memberinya buah, kasra, dan kenari, dengan berkata: Ini tidak ada apa-apanya; kita diberi ganjaran atas apa yang kita berikan selama kita mencintainya. Yang lain bersikap lunak terhadap dosa kecil seperti berbohong, menghina, dan menatap tajam, berkata: Aku tidak punya masalah dengan ini. Allah hanya menjanjikan Api untuk dosa-dosa besar. Maka Allah mewahyukan—menginginkan mereka sedikit kebaikan, karena itu akan segera bertambah, dan Dia memperingatkan mereka bahkan tentang dosa kecil karena akan bertambah: {Jadi siapa pun melakukan kebaikan sebesar berat atom akan melihatnya}, dan seterusnya.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah 'Ketika Gempa Terjadi', ayat 8. Ayat [[passage/quran-99-8|99-8]].
 
-{7 - 8}. قال مقاتل: نزلت في رجلين كان أحدهما يأتيه السائل فيستقل أن يعطيه الثمرة والكسرة والجوزة، ويقول: ما هذا بشيء، وإنما نؤجر على ما نعطي ونحن نحبه، وكان الآخر يتهاون بالذنب اليسير الكذبة والغيبة والنظرة ويقول: ليس علي من هذا شيء، إنما أوعد الله بالنار على الكبائر، فأنزل الله- يرغبهم في القليل من الخير فإنه يوشك أن يكثر، ويحذرهم اليسير من الذنب فإنه يوشك أن يكثر: {فمن يعمل مثقال ذرة خيرا يره} إلى آخرها.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-99-8|Al-Qur'an 99-8]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 99:8. {cite:asbab-nuzul-wahidi-shamela-11314 99:8} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 99:8}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a069
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s003-a069.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Al 'Imran 3:69, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Tertinggi: "Sekelompok Umat Kitab berharap mereka menyesatkanmu" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «ودت طائفة من أهل الكتاب لو يضلونكم».
+Terungkap tentang Mu'adh ibn Jabal, Hudhayfah, dan Ammar ibn Yasir ketika orang Yahudi memanggil mereka ke agama mereka. Kisah ini disebutkan dalam Surah Al-Baqarah.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Imran, ayat 69. Ayat [[passage/quran-3-69|3-69]].
 
-نزلت في معاذ بن جبل وحذيفة وعمار بن ياسر حين دعاهم اليهود إلى دينهم، وقد مضت القصة في سورة البقرة.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-3-69|Al-Qur'an 3-69]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 3:69. {cite:asbab-nuzul-wahidi-shamela-11314 3:69} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 3:69}

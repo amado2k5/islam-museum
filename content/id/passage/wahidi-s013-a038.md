@@ -2,17 +2,17 @@
 id: passage/wahidi-s013-a038
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s013-a038.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya ar-Ra'd 13:38, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan Kami pasti mengirim utusan di hadapan-Mu dan membuat mereka pasangan" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «ولقد أرسلنا رسلا من قبلك وجعلنا لهم أزواجا».
+Al-Kalbi berkata: Orang Yahudi mengejek Rasulullah—dan berkata: Kami tidak melihat ada ambisi bagi pria ini kecuali wanita dan pernikahan. Jika dia seorang nabi seperti yang diklaim, dia akan sibuk dengan urusan kenabian atas wanita. Maka Allah mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Ar-Ra'd, ayat 38. Ayat [[passage/quran-13-38|13-38]].
 
-قال الكلبي: عيرت اليهود رسول الله- وقالت: ما نرى لهذا الرجل همة إلا النساء والنكاح، ولو كان نبيا كما زعم لشغله أمر النبوة عن النساء، فأنزل الله هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-13-38|Al-Qur'an 13-38]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-catatannya 13:38. {cite:asbab-nuzul-wahidi-shamela-11314 13:38} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 13:38}

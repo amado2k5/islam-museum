@@ -2,17 +2,17 @@
 id: passage/wahidi-s006-a007
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s006-a007.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-An'am 6:7, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, yang Maha Agung: "Dan jika Kami telah mengirimkan sebuah kitab di selembar kertas" — itu tertulis dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang hal ini:
 
-The verse, in al-Wahidi's heading: «ولو نزلنا عليك كتابا في قرطاس».
+Al-Kalbi berkata bahwa para politeis di Mekah berkata: Wahai Muhammad, demi Allah, kami tidak akan percaya padamu sampai kamu membawa kami sebuah Kitab dari Allah ditemani oleh empat malaikat yang bersaksi bahwa itu dari Allah dan kamu adalah Rasul-Nya. Maka ayat ini diwahyukan.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-An'am, ayat 7. Ayat [[passage/quran-6-7|6-7]].
 
-قال الكلبي إن مشركي مكة قالوا: يا محمد والله لا نؤمن لك حتى تأتينا بكتاب من عند الله ومعه أربعة من الملائكة يشهدون أنه من عند الله وأنك رسوله فنزلت هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-6-7|Al-Qur'an 6-7]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 6:7. {cite:asbab-nuzul-wahidi-shamela-11314 6:7} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 6:7}

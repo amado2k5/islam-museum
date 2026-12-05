@@ -2,17 +2,17 @@
 id: passage/wahidi-s028-a057
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s028-a057.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Qasas 28:57, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan mereka berkata, 'Jika kami mengikuti petunjukmu, kami akan dirampas dari tanah kami'" — Disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «وقالوا إن نتبع الهدى معك نتخطف من أرضنا».
+Wahyukan tentang Al-Harith ibn Uthman ibn Nawfal ibn Abd Manaf, karena dia berkata kepada Nabi—Kami tahu apa yang kamu katakan itu benar, tetapi yang menghalangi kami mengikuti adalah bahwa orang Arab merebut kami dari tanah kami karena mereka setuju dengan perselisihan kami dan kami tidak punya kekuatan melawan mereka. Jadi Allah mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Qasas, ayat 57. Ayat [[passage/quran-28-57|28-57]].
 
-نزلت في الحارث بن عثمان بن نوفل بن عبد مناف، وذلك أنه قال للنبي - إنا لنعلم أن الذي تقول حق، لكن يمنعنا من اتباعك أن العرب تخطفنا من أرضنا لإجماعهم على خلافنا ولا طاقة لنا بهم، فأنزل الله هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-28-57|Al-Qur'an 28-57]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 28:57. {cite:asbab-nuzul-wahidi-shamela-11314 28:57} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 28:57}

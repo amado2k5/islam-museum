@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a194
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a194.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:194, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, yang Mulia: "Bulan suci adalah bulan suci" — tercantum dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «الشهر الحرام بالشهر الحرام».
+Qatadah bersabda: Nabi Allah—dan para sahabatnya—datang dalam Dhu al-Qi'dah, dan ketika mereka berada di Hudaybiyyah, para musyrik mengusir mereka. Tahun berikutnya, mereka masuk ke Mekah, melakukan Umrah dalam Dhu al-Qi'dah, dan tinggal di sana selama tiga malam. Para musyrik membanggakan dirinya ketika ia kembali pada hari Hudaybiyyah, tetapi Allah mengeluarkannya dari mereka, dan Allah mewahyukan: {Bulan suci adalah bulan suci} (ayat).
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 194. Ayat [[passage/quran-2-194|2-194]].
 
-قال قتادة: أقبل نبي الله- وأصحابه في ذي القعدة، حتى إذا كانوا بالحديبية صدهم المشركون، فلما كان العام المقبل دخلوا مكة، فاعتمروا في ذي القعدة، وأقاموا بها ثلاث ليال، وكان المشركون قد فخروا عليه حين ردوه يوم الحديبية، فأقصه الله منهم، فأنزل الله: {الشهر الحرام بالشهر الحرام} الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-194|Al-Qur'an 2-194]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 2:194. {cite:asbab-nuzul-wahidi-shamela-11314 2:194} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:194}

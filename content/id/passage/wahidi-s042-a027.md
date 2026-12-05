@@ -2,17 +2,17 @@
 id: passage/wahidi-s042-a027
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s042-a027.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya ash-Shura 42:27, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, yang Maha Agung: "Dan jika Allah telah menyediakan makanan untuk hamba-Nya, mereka akan berbuat salah di tanah ini" — Tertulis dalam "Asbab Nuzul al-Qur'an" karya Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «ولو بسط الله الرزق لعباده لبغوا في الأرض».
+Ia diwahyukan tentang sebuah bangsa dari umat Suffah yang menginginkan luasnya dunia dan kekayaan. Khabbab ibn al-Artt berkata: Ayat ini diwahyukan tentang kita, dan saat itulah kita melihat kekayaan Quray dan Nadir dan menginginkannya, maka Allah mewahyukan ayat ini. Ia berkata: Abu Uthman al-Mu'adhdhin memberitahu kita: Abu Ali al-Faqih memberitahu kita: Abu Muhammad ibn Mu'adh memberitahu kita: al-Husayn ibn al-Hasan ibn Harb memberitahu kita: Ibn al-Mubarak memberitahu kita: Haywah berkata: Abu Hani al-Khawlani berkata bahwa dia mendengar Amr ibn Harith berkata: Ayat ini hanya diwahyukan tentang orang-orang yang beratribut: {Dan jika Allah memberikan ketentuan untuk hamba-hamba-Nya, mereka akan melanggar di bumi, tetapi Dia menurunkannya sesuai dengan kehendak-Nya} karena mereka berkata: Andai kita memiliki dunia, maka mereka akan menginginkan dunia.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Ash-Shura, ayat 27. Ayat [[passage/quran-42-27|42-27]].
 
-نزلت في قوم من أهل الصفة تمنوا سعة الدنيا والغنى. قال خباب بن الأرت: فينا نزلت هذه الآية، وذلك أنا نظرنا إلى أموال قريظة والنضير فتمنيناها، فأنزل الله هذه الآية. قال: أخبرنا أبو عثمان المؤذن قال: أخبرنا أبو علي الفقيه قال: أخبرنا أبو محمد بن معاذ قال: أخبرنا الحسين بن الحسن بن حرب قال: أخبرنا ابن المبارك قال: أخبرنا حيوة قال: أخبرني أبو هانئ الخولاني أنه سمع عمرو بن حريث يقول: إنما نزلت هذه الآية في أصحاب الصفة: {ولو بسط الله الرزق لعباده لبغوا في الأرض ولكن ينزل بقدر ما يشاء} وذلك أنهم قالوا: لو أن لنا الدنيا، فتمنوا الدنيا.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-42-27|Al-Qur'an 42-27]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 42:27. {cite:asbab-nuzul-wahidi-shamela-11314 42:27} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 42:27}

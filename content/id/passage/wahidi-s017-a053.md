@@ -2,17 +2,17 @@
 id: passage/wahidi-s017-a053
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s017-a053.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Bani Isra'il 17:53, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, yang Maha Agung: "53" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «53».
+Wahyukan tentang Umar ibn al-Khattab—bahwa seorang pria dari Arab menghina dia, dan Allah memerintahkan dia untuk mengampuni. Al-Kalbi berkata: Para musyrik biasa menyakiti sahabat Rasulullah dengan kata-kata dan perbuatan, sehingga mereka mengeluhkan hal itu kepada Rasulullah, dan Allah mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Bani Isra'il, ayat 53. Ayat [[passage/quran-17-53|17-53]].
 
-نزلت في عمر بن الخطاب- وذلك أن رجلا من العرب شتمه، فأمره الله بالعفو. وقال الكلبي: كان المشركون يؤذون أصحاب رسول الله - بالقول والفعل، فشكوا ذلك إلى رسول الله- فأنزل الله هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-17-53|Al-Qur'an 17-53]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 17:53. {cite:asbab-nuzul-wahidi-shamela-11314 17:53} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 17:53}

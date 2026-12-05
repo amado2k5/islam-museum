@@ -2,17 +2,17 @@
 id: passage/wahidi-s016-a038
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s016-a038.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nahl 16:38, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan mereka bersumpah demi Allah dengan sekuat tenaga sumpah mereka bahwa Allah tidak akan membangkitkan orang yang mati" — Disebutkan dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «وأقسموا بالله جهد أيمانهم لا يبعث الله من يموت».
+{38}. Al-Rabi' ibn Anas berkata, dari Abu Al-'Aliyah: Seorang pria dari kalangan Muslim berhutang kepada seorang musyrik, maka dia datang untuk menagihnya. Dia berkata, 'Apa yang aku harapkan setelah mati.' Penganut musyrik berkata: 'Dan kamu mengaku bahwa kamu akan bangkit setelah kematian.' Jadi dia bersumpah demi Allah, 'Allah tidak akan membangkitkan orang yang mati.' Maka Allah mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nahl, ayat 38. Ayat [[passage/quran-16-38|16-38]].
 
-{38}. قال الربيع بن أنس، عن أبي العالية: كان لرجل من المسلمين على رجل من المشركين دين، فأتاه يتقاضاه، فكان فيما تكلم به: والذي أرجوه بعد الموت، فقال المشرك: وإنك لتزعم أنك لتبعث بعد الموت، فأقسم بالله لا يبعث الله من يموت، فأنزل الله هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-16-38|Al-Qur'an 16-38]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 16:38. {cite:asbab-nuzul-wahidi-shamela-11314 16:38} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 16:38}

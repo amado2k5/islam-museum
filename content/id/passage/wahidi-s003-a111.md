@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a111
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s003-a111.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Al 'Imran 3:111, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Mereka tidak akan menyakitimu kecuali menyakiti" — Tertulis dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «لن يضروكم إلا أذى».
+Muqatil berkata: Kepala-kepala orang Yahudi—Ka'b, Bahri, Al-Nu'man, Abu Rafi', Abu Yasir, dan Ibn Surya—berbalik melawan umat mereka Abdullah ibn Salam dan para sahabatnya, merugikan mereka karena Islam mereka. Maka Allah mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Imran, ayat 111. Ayat [[passage/quran-3-111|3-111]].
 
-قال مقاتل: إن رؤوس اليهود كعب وبحرى والنعمان وأبو رافع وأبو ياسر وابن صوريا عمدوا إلى مؤمنهم عبد الله بن سلام وأصحابه فآذوهم لإسلامهم، فأنزل الله هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-3-111|Al-Qur'an 3-111]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 3:111. {cite:asbab-nuzul-wahidi-shamela-11314 3:111} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 3:111}

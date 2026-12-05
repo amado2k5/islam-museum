@@ -2,17 +2,17 @@
 id: passage/wahidi-s008-a035
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s008-a035.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Anfal 8:35, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan doa mereka tidak ada di Rumah..." — Disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «وما كان صلاتهم عند البيت ... .».
+Abu Isma'il ibn Abi Amr al-Naysaburi berkata kepada kita: Hamza ibn Shabib al-Ma'mari berkata kepada kita, dia berkata: Ubayd Allah ibn Ibrahim ibn Balubah memberitahu kita: Abu al-Muthanna Mu'adh ibn al-Muthanna memberitahu kita: Amr memberitahu kita: Ayahku memberitahu kita: Al-Qurra dari Atiyah, dari Ibn Umar yang berkata: Mereka biasa mengelilingi rumah dan bertepuk tangan, dan deskripsi tepuk tangan diberikan, bersiul, dan siulan mereka digambarkan, serta meletakkan pipi mereka di tanah. Jadi ayat ini diungkapkan.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Anfal, ayat 35. Ayat [[passage/quran-8-35|8-35]].
 
-أخبرنا أبو إسماعيل بن أبي عمرو النيسابوري قال: أخبرنا حمزة بن شبيب المعمري قال: أخبرنا عبيد الله بن إبراهيم بن بالوبه قال: حدثنا أبو المثنى معاذ بن المثنى قال: حدثنا عمرو قال: حدثنا أبي قال: حدثنا قرة عن عطية، عن ابن عمر قال: كانوا يطوفون بالبيت ويصفقون، ووصف الصفق بيده، ويصفرون، ووصف صفيرهم، ويضعون خدودهم بالأرض، فنزلت هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-8-35|Al-Qur'an 8-35]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 8:35. {cite:asbab-nuzul-wahidi-shamela-11314 8:35} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 8:35}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a003
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s015-a003.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Hujurat 49:3, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Ucapannya, Yang Maha Tinggi: "Sesungguhnya, mereka yang menurunkan suara di hadapan Rasulullah Allah" — tercantum dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «إن الذين يغضون أصواتهم عند رسول الله».
+Ata berkata dari Ibn Abbas: Ketika ayat {Jangan angkat suaramu} diungkapkan, Abu Bakr menyimpulkan bahwa dia tidak boleh berbicara kepada Rasulullah kecuali seperti saudara rahasia. Allah mewahyukan tentang Abu Bakr: {Memang, mereka yang menurunkan suara di hadapan Rasulullah} Abu Bakr al-Qadi berkata kepada kita: Muhammad ibn Ya'qub berkata kepada kita: Muhammad ibn Ishaq al-Saghani berkata kepada kita: Yahya ibn Abd al-Hamid berkata: Husayn ibn Umar al-Ahmasi berkata kepada kita: Mukhariq diceritakan kepada kita, dari Tariq, dari Abu Bakr, yang berkata: Ketika ia diturunkan kepada Nabi—{Memang, mereka yang menurunkan suara di hadapan Rasulullah adalah mereka yang hatinya telah diuji Allah untuk kesalehan} Abu Bakr berkata: Maka aku telah bertekad untuk berbicara kepada Rasulullah kecuali seperti saudaraku yang diam-diam.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Hujurat, ayat 3. Ayat [[passage/quran-49-3|49-3]].
 
-قال عطاء عن ابن عباس: لما نزل قوله: {لا ترفعوا أصواتكم} تألى أبو بكر أن لا يكلم رسول الله- إلا كأخي السرار، فأنزل الله في أبي بكر: {إن الذين يغضون أصواتهم عند رسول الله} أخبرنا أبو بكر القاضي قال: حدثنا محمد بن يعقوب قال: حدثنا محمد بن إسحاق الصغاني قال: حدثنا يحيى بن عبد الحميد قال: حدثنا حصين بن عمر الأحمسي قال: حدثنا مخارق، عن طارق، عن أبي بكر قال: لما نزلت على النبي- {إن الذين يغضون أصواتكم عند رسول الله أولئك الذين امتحن الله قلوبهم للتقوى} قال أبو بكر: فآليت على نفسي أن لا أكلم رسول الله إلا كأخي السرار.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-49-3|Al-Qur'an 49-3]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 49:3. {cite:asbab-nuzul-wahidi-shamela-11314 49:3} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 49:3}

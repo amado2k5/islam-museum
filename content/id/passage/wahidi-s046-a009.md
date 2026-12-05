@@ -2,17 +2,17 @@
 id: passage/wahidi-s046-a009
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s046-a009.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Ahqaf 46:9, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan aku tidak tahu apa yang akan terjadi padaku atau kepadamu" — tercantum dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «وما أدري ما يفعل بي ولا بكم».
+Al-Kalbi berkata, dari Abu Salih, dari Ibn Abbas: Ketika penderitaan para sahabat Rasulullah menjadi berat, ia melihat dalam mimpi bahwa ia sedang bermigrasi ke tanah yang penuh dengan pohon palem, pohon, dan air, lalu ia menceritakan kepada para sahabatnya. Mereka bersukacita dan melihat kelegaan dari kerugian yang mereka alami dari para musyrik. Kemudian mereka tinggal sebentar tanpa melihatnya, lalu mereka berkata: Wahai Rasulullah, kapan kami akan berpindah ke tanah yang telah kulihat? Rasulullah terdiam, dan Allah mewahyukan: {Dan aku tidak tahu apa yang akan terjadi padaku atau kamu}, artinya aku tidak tahu apakah aku harus pergi ke tempat yang kulihat dalam mimpiku atau tidak. Lalu ia berkata: "Itu hanya sesuatu yang kulihat dalam mimpiku; aku hanya mengikuti apa yang telah diwahyukan kepadaku."
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Ahqaf, ayat 9. Ayat [[passage/quran-46-9|46-9]].
 
-قال الكلبي، عن أبي صالح، عن ابن عباس: لما اشتد البلاء بأصحاب رسول الله- رأى في المنام أنه يهاجر إلى أرض ذات نخل وشجر وماء، فقصها على أصحابه، فاستبشروا بذلك ورأوا فيها فرجا مما هم فيه من أذى المشركين، ثم إنهم مكثوا برهة لا يرون ذلك، فقالوا: يا رسول الله متى نهاجر إلى الأرض التي رأيت؟ فسكت رسول الله- فأنزل الله: {وما أدري ما يفعل بي ولا بكم} يعني لا أدري أخرج إلى الموضع الذي رأيته في منامي أو لا؟ ثم قال: "إنما هو شيء رأيته في منامي ما أتبع إلا ما يوحى إلي".
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-46-9|Al-Qur'an 46-9]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 46:9. {cite:asbab-nuzul-wahidi-shamela-11314 46:9} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 46:9}

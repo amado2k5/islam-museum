@@ -2,17 +2,17 @@
 id: passage/wahidi-s020-a001
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s020-a001.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Ta Ha 20:1, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "1, 2" — Disebutkan dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «1، 2».
+Muqatil berkata: Abu Jahl dan Al-Nadr ibn Al-Harith berkata kepada Nabi: "Kamu sengsara karena meninggalkan agama kami. Ini karena mereka melihatnya sebagai hamba yang panjang dan ketekunan kesungguhannya, maka Allah mewahyukan ayat ini. Abu Bakr al-Harithi berkata kepada kami: Abu al-Sheikh al-Hafiz berkata kepada kami, dia berkata: Abu Yahya berkata kepada kami: al-Askari berkata kepada kami, dia berkata: Abu Malik memberitahu kami, dari Juwaybir, dari al-Dahhak, yang berkata: Ketika Al-Qur'an diturunkan kepada Nabi, dia dan para sahabatnya berdiri dan berdoa, tetapi orang-orang kafir Quraisy berkata: Allah tidak mewahyukan Al-Qur'an ini kepada Muhammad kecuali untuk menderitanya. Jadi Allah mewahyukan: {Taha}, berarti: Wahai manusia, {Kami tidak menurunkan Al-Qur'an kepada kamu untuk menderita}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Taha, ayat 1. Ayat [[passage/quran-20-1|20-1]].
 
-قال مقاتل: قال أبو جهل، والنضر بن الحارث للنبي- "إنك لشقي بترك ديننا. وذلك لما رأياه من طول عبادته وشدة اجتهاده، فأنزل الله هذه الآية. أخبرنا أبو بكر الحارثي قال: أخبرنا أبو الشيخ الحافظ قال: أخبرنا أبو يحيى قال: حدثنا العسكري قال: حدثنا أبو مالك، عن جويبر، عن الضحاك قال: لما نزل القرآن على النبي- قام هو وأصحابه فصلوا، فقال كفار قريش: ما أنزل الله هذا القرآن على محمد - إلا ليشقى به، فأنزل الله: {طه} يقول: يا رجل {ما أنزلنا عليك القرآن لتشقى}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-20-1|Al-Qur'an 20-1]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 20:1. {cite:asbab-nuzul-wahidi-shamela-11314 20:1} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 20:1}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s102-a002
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s102-a002.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya at-Takathur 102:2, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Kamu terganggu oleh perkalian sampai kamu mengunjungi makam" — disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «ألهاكم التكاثر حتى زرتم المقابر».
+Muqatil dan Al-Kalbi berkata: Wahyu itu terungkap di dua lingkungan Quraisy: Banu Abd Manaf dan Banu Sahm, yang bertengkar di antara mereka, sehingga para kepala dan bangsawan bertengkar siapa yang lebih besar. Banu Abd Manaf berkata: Kami lebih mulia, lebih terhormat, dan lebih banyak jumlahnya. Banu Sahm berkata demikian, tetapi Banu Abd Manaf bertambah jumlahnya. Kemudian mereka berkata: Kami menghitung mayat kami sampai mereka mengunjungi kubur. Mereka menghitung mayat mereka, dan Banu Sahm bertambah karena mereka lebih banyak pada era pra-Islam. Qatadah berkata: Wahyu tentang orang Yahudi, yang berkata: Kami lebih dari anak si anu, dan putra si anu lebih banyak dari anak si anu. Itu mengalihkan perhatian mereka sampai mereka mati karena kesalahan.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah At-Takathur, ayat 2. Ayat [[passage/quran-102-2|102-2]].
 
-قال مقاتل والكلبي: نزلت في حيين من قريش: بني عبد مناف وبني سهم كان بينهم لحاء فتعاند السادة والأشراف أيهم أكثر، فقال بنو عبد مناف: نحن أكثر سيدا وأعز عزيزا وأعظم نفرا، وقال بنو سهم مثل ذلك، فكثرهم بنو عبد مناف، ثم قالوا: نعد موتانا حتى زاروا القبور، فعدوا موتاهم فكثرهم بنو سهم، لأنهم كانوا أكثر عددا في الجاهلية. وقال قتادة: نزلت في اليهود، قالوا: نحن أكثر من بني فلان وبنو فلان أكثر من بني فلان، ألهاهم ذلك حتى ماتوا ضلالا.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-102-2|Al-Qur'an 102-2]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 102:2. {cite:asbab-nuzul-wahidi-shamela-11314 102:2} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 102:2}

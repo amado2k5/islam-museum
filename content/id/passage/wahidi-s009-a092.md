@@ -2,17 +2,17 @@
 id: passage/wahidi-s009-a092
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s009-a092.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Bara'a (at-Tawba) 9:92, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Bukan juga tugas mereka yang, ketika mereka datang kepadamu, untuk memikulnya" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «ولا على الذين إذا ما أتوك لتحملهم».
+Terungkap tentang orang-orang yang menangis, dan mereka berjumlah tujuh orang: Ma'qil ibn Yasar, Sakhr ibn Khunais, Abdullah ibn Ka'b al-Ansari, 'Alaba ibn Zayd al-Ansari, Salim ibn Umair, Tha'laba ibn Ghanimah, dan Abdullah ibn Mughfal. Mereka datang kepada Rasulullah dan berkata: Wahai Nabi Allah, Allah telah mengutus kami untuk pergi bersamamu. Maka bawalah kami dengan sandal dan sandal yang dipatch untuk ikut denganmu. Dia berkata: 'Aku tidak sanggup menanggung apa yang harus dibawamu.' Maka mereka berpaling sambil menangis. Mujahid berkata: Wahyu tentang Banu Muqrin: Ma'qil, Suwayd, dan al-Nu'man
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Bara'ah, ayat 92. Ayat [[passage/quran-9-92|9-92]].
 
-نزلت في البكائين وكانوا سبعة: معقل بن يسار وصخر بن خنيس وعبد الله بن كعب الأنصاري وعلبة بن زيد الأنصاري وسالم بن عمير وثعلبة بن غنمة وعبد الله بن مغفل، أتوا رسول الله- فقالوا: يا نبي الله إن الله- قد ندبنا للخروج معك، فاحملنا على الخفاف المرقوعة والنعال المخصوفة نغزو معك، فقال: "لا أجد ما أحملكم عليه"، فتولوا وهم يبكون. وقال مجاهد: نزلت في بني مقرن: معقل وسويد والنعمان
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-9-92|Al-Qur'an 9-92]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 9:92. {cite:asbab-nuzul-wahidi-shamela-11314 9:92} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 9:92}

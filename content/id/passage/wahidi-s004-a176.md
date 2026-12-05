@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a176
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s004-a176.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nisa 4:176, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Ucapannya, Yang Maha Agung: "Mereka meminta fatwa kepadamu. Katakanlah, 'Allah akan mengeluarkan putusan kepadamu mengenai perkara Al-Qur'an'" — Disebutkan dalam 'Asbab Nuzul al-Qur'an' oleh Al-Wahidi tentang hal ini:
 
-The verse, in al-Wahidi's heading: «يستفتونك قل الله يفتيكم في الكلالة».
+Abu Abd al-Rahman ibn Abi Hamid berkata kepada kami, dia berkata: Zahir ibn Ahmad memberitahu kami: al-Husayn ibn Muhammad ibn Mus'ab memberitahu kami: Yahya ibn Hakim memberitahu kami: Ibn Abi 'Adi memberitahu kami, dari Hisham ibn Abi Abdullah, dari Abu al-Zubayr, dari Jabir yang berkata: Saya mengeluh, dan Rasulullah—yang memiliki tujuh saudari—datang kepada saya, dan dia meniup ke wajah saya, dan saya terbangun. Saya berkata: Wahai Rasulullah, aku mewariskan dua pertiga kepada saudariku. Dia berkata: "Tahan." Aku berkata setengah jalan, dia berkata: "Tahan," lalu dia pergi dan meninggalkanku. Dia berkata: Lalu dia datang padaku dan berkata: "Wahai Jabir, aku tidak melihat kau mati karena penderitaanmu ini. Allah telah mewahyukan, maka Dia menjadikan urusan saudarimu dua pertiga." Jabir biasa berkata: Ayat ini diwahyukan dalam {Mereka meminta fatulk, katakan: Allah memberi kamu putusan tentang kemiskinanmu}.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nisa, ayat 176. Ayat [[passage/quran-4-176|4-176]].
 
-أخبرنا أبو عبد الرحمن بن أبي حامد قال: حدثنا زاهر بن أحمد قال: حدثنا الحسين بن محمد بن مصعب قال: حدثنا يحيى بن حكيم قال: حدثنا ابن أبي عدي، عن هشام بن أبي عبد الله، عن أبي الزبير، عن جابر قال: اشتكيت فدخل علي رسول الله- وعندي سبع أخوات، فنفخ في وجهي فأفقت، فقلت: يا رسول الله أوصي لأخواتي بالثلثين، قال: "احبس"، فقلت الشطر، قال: "احبس"، ثم خرج فتركني. قال: ثم دخل علي وقال: "يا جابر إني لا أراك تموت في وجعك هذا، إن الله قد أنزل، فبين الذي لأخواتك، جعل لأخواتك الثلثين"، وكان جابر يقول: نزلت هذه الآية في {يستفتونك قل الله يفتيكم في الكلالة}.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-4-176|Al-Qur'an 4-176]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 4:176. {cite:asbab-nuzul-wahidi-shamela-11314 4:176} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 4:176}

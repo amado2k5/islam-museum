@@ -2,17 +2,17 @@
 id: passage/wahidi-s009-a097
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s009-a097.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Bara'a (at-Tawba) 9:97, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, yang Mulia: "Orang Badui lebih keras dalam ketidakpercayaan dan kemunafikan" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «الأعراب أشد كفرا ونفاقا».
+Kota ini menetap di antara bangsa Arab Asad dan Ghatafan, serta di antara suku Badui di kota saat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Bara'ah, ayat 97. Ayat [[passage/quran-9-97|9-97]].
 
-نزلت في أعاريب من أسد وغطفان، وأعاريب من أعراب حاضري المدينة.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-9-97|Al-Qur'an 9-97]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 9:97. {cite:asbab-nuzul-wahidi-shamela-11314 9:97} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 9:97}

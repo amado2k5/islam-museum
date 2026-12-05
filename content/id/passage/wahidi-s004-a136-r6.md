@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a136-r6
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s004-a136-r6.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nisa 4:135, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Ucapannya, Yang Maha Agung: "Wahai kalian yang telah percaya, tegaklah dalam keadilan" — tercantumlah dalam "Asbab Nuzul al-Qur'an" karya Al-Wahidi pada kesempatan ini:
 
-The verse, in al-Wahidi's heading: «يا أيها الذين آمنوا كونوا قوامين بالقسط».
+Asbat menceritakan dari Al-Suddi yang berkata: Wahyu tentang Nabi - dia berdebat antara kaya dan miskin, dan pihaknya berpihak pada orang miskin. Dia melihat bahwa orang miskin tidak menyakiti orang kaya, maka Allah hanya bersikeras untuk menegakkan keadilan antara kaya dan miskin. Dia berkata: {Wahai kamu yang beriman, teguhlah dalam keadilan} sampai dia mencapai {apakah kaya atau miskin, maka Allah lebih pantas untuk keduanya}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nisa, ayat 135. Ayat [[passage/quran-4-135|4-135]].
 
-روى أسباط عن السدي قال: نزلت في النبي- اختصم إليه غني وفقير، وكان ضلعه مع الفقير، رأى أن الفقير لا يظلم الغني فأبى الله إلا أن يقوم بالقسط في الغني والفقير، فقال: {يا أيها الذين آمنوا كونوا قوامين بالقسط} حتى بلغ {إن يكن غنيا أو فقيرا فالله أولى بهما}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-4-135|Al-Qur'an 4-135]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 4:135. {cite:asbab-nuzul-wahidi-shamela-11314 4:135} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 4:135}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a174
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a174.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:174, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Sesungguhnya, mereka yang menyembunyikan apa yang Allah wahyukan dari Kitab" — Itu tercantum dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «إن الذين يكتمون ما أنزل الله من الكتاب».
+Al-Kalbi menceritakan dari Abu Salih dari Ibn Abbas: Wahyukan tentang para pemimpin dan ulama orang Yahudi. Mereka biasa memperoleh hadiah dan surplus dari orang-orang rendahan mereka, berharap Nabi akan diutus dari antara mereka. Ketika Nabi dikirim dari orang lain, mereka takut kehilangan makanan dan kepemimpinan mereka, sehingga mereka menggunakan deskripsi Muhammad—maka mereka mengubahnya dan kemudian membawanya kepada diri mereka sendiri, berkata: Ini adalah sifat Nabi yang akan muncul di akhir zaman. Ini tidak mirip dengan deskripsi Nabi ini di Mekah. Jika orang rendah melihat perubahan sifat, mereka menganggapnya bertentangan dengan sifat Muhammad—sehingga mereka tidak mengikutinya.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 174. Ayat [[passage/quran-2-174|2-174]].
 
-قال الكلبي عن أبي صالح عن ابن عباس: نزلت في رؤساء اليهود وعلمائهم، كانوا يصيبون من سفلتهم الهدايا والفضول، وكانوا يرجون أن يكون النبي المبعوث منهم، فلما بعث من غيرهم خافوا ذهاب مأكلتهم وزوال رياستهم، فعمدوا إلى صفة محمد- فغيروها ثم أخرجوها إليهم، وقالوا: هذا نعت النبي الذي يخرج في آخر الزمان، لا يشبه نعت هذا النبي الذي بمكة فإذا نظرت السفلة إلى النعت المتغير وجدوه مخالفا لصفة محمد- فلا يتبعونه.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-174|Al-Qur'an 2-174]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 2:174. {cite:asbab-nuzul-wahidi-shamela-11314 2:174} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:174}

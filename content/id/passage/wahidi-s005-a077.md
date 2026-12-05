@@ -2,17 +2,17 @@
 id: passage/wahidi-s005-a077
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s005-a077.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Ma'ida 5:59, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Katakanlah, wahai umat Kitab Suci, apakah kalian membenci kami kecuali kami percaya kepada Allah?" — Disebutkan dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «قل يا أهل الكتاب هل تنقمون منا إلا أن آمنا بالله».
+Ayat {59}. Ibn Abbas berkata: Sekelompok orang Yahudi datang kepada Rasulullah—dan mereka bertanya siapa di antara para rasul yang percaya kepada-Nya. Dia berkata: Dia percaya kepada Allah dan apa yang telah diwahyukan kepada kita dan apa yang diwahyukan kepada Abraham dan Ismael} hingga Dia berkata: {Dan kami menyerahkan kepada-Nya} [Al-Baqarah: 136]. Ketika Yesus disebut, mereka menyangkal kenabiannya dan berkata: Demi Allah, kami tidak mengetahui ada umat beragama yang kurang beruntung di dunia ini dan akhirat daripada kamu, maupun agama yang lebih buruk dari kamu. Maka Allah mewahyukan: {Katakanlah, wahai umat Kitab Suci, apakah kalian membenci kami kecuali kami percaya kepada Allah} sampai kata-Nya: {Mereka dengan tegas tidak taat}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Ma'idah, ayat 59. Ayat [[passage/quran-5-59|5-59]].
 
-الآية {59}. قال ابن عباس: أتى نفر من اليهود إلى رسول الله- فسألوه عمن يؤمن به من الرسل، فقال: أومن {بالله وما أنزل إلينا وما أنزل إلى إبراهيم وإسماعيل} إلى قوله: {ونحن له مسلمون} [البقرة: 136] فلما ذكر عيسى جحدوا نبوته وقالوا: والله ما نعلم أهل دين أقل حظا في الدنيا والآخرة منكم، ولا دينا شرا من دينكم، فأنزل الله: {قل يا أهل الكتاب هل تنقمون منا إلا أن آمنا بالله} إلى قوله: {فاسقون}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-5-59|Al-Qur'an 5-59]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 5:59. {cite:asbab-nuzul-wahidi-shamela-11314 5:59} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 5:59}

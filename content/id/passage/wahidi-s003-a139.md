@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a139
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s003-a139.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Al 'Imran 3:139, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan janganlah melemahkan atau bersedih" — disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «ولا تهنوا ولا تحزنوا».
+Ibn Abbas berkata: Para sahabat Rasulullah dikalahkan pada hari Uhud. Saat mereka dalam keadaan ini, Khalid ibn al-Walid, pelit para musyrik, mendekat dengan niat mendirikan gunung di atas mereka. Nabi berfirman: "Ya Allah, janganlah kamu bangkit di atas kami. Ya Allah, kami tidak punya kekuatan kecuali dengan Engkau. Ya Allah, tidak ada yang menyembah-Mu di kota ini kecuali orang-orang ini." Allah mewahyukan ayat-ayat ini, dan sekelompok Muslim melompat sebagai pemanah, lalu mereka mendaki gunung dan melempar kuda para musyrik hingga mereka mengalahkan mereka. Itulah firman-Nya: {Dan kamu adalah yang tertinggi}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Imran, ayat 139. Ayat [[passage/quran-3-139|3-139]].
 
-قال ابن عباس: انهزم أصحاب رسول الله- يوم أحد، فبينما هم كذلك إذ أقبل خالد بن الوليد بخيل المشركين يريد أن يعلو عليهم الجبل، فقال النبي- "اللهم لا يعلون علينا، اللهم لا قوة لنا إلا بك، اللهم ليس يعبدك بهذه البلدة غير هؤلاء النفر"، فأنزل الله هذه الآيات، وثاب نفر من المسلمين رماة، فصعدوا الجبل ورموا خيل المشركين حتى هزموهم، فذلك قوله: {وأنتم الأعلون}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-3-139|Al-Qur'an 3-139]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 3:139. {cite:asbab-nuzul-wahidi-shamela-11314 3:139} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 3:139}

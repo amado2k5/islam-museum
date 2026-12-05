@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a039
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s015-a039.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Hajj 22:39, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Izin telah diberikan kepada mereka yang berjuang karena telah dirugikan" — Disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «أذن للذين يقاتلون بأنهم ظلموا».
+Para komentator berkata: Para musyrik di Mekah biasa menyakiti sahabat Rasulullah—mereka tetap akan menghalangi yang terluka dan yang terbunuh. Dia mengeluh kepada Rasulullah, yang berkata kepada mereka: "Bersabarlah, karena aku belum diperintahkan untuk berperang" sampai Rasulullah pergi. Kemudian Allah mewahyukan ayat ini. Ibn Abbas berkata: Ketika Rasulullah meninggalkan Mekah, Abu Bakr berkata: Sesungguhnya, kita milik Allah dan kepada-Nya kita akan kembali, maka kita akan binasa. Kemudian Allah mewahyukan: {Izin telah diberikan kepada mereka yang berperang} (ayat itu). Abu Bakr berkata: Kemudian aku sadar bahwa itu akan menjadi pertempuran.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Haji, ayat 39. Ayat [[passage/quran-22-39|22-39]].
 
-قال المفسرون: كان مشركو أهل مكة يؤذون أصحاب رسول الله - فلا يزالون يجيئون من بين مضروب ومجشوج، فشكوهم إلى رسول الله - فيقول لهم: "اصبروا فإني لم أؤمر بالقتال" حتى هاجر رسول الله- فأنزل الله هذه الآية. وقال ابن عباس: لما أخرج رسول الله- من مكة قال أبو بكر- إنا لله وإنا إليه راجعون، لنهلكن، فأنزل الله: {أذن للذين يقاتلون} الآية. قال أبو بكر: فعرفت أنه سيكون قتال.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-22-39|Al-Qur'an 22-39]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 22:39. {cite:asbab-nuzul-wahidi-shamela-11314 22:39} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 22:39}

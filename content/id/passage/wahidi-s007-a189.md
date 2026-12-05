@@ -2,17 +2,17 @@
 id: passage/wahidi-s007-a189
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s007-a189.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-A'raf 7:189, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dialah yang menciptakanmu dari satu jiwa" — Disebutkan dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «هو الذي خلقكم من نفس واحدة».
+Sampai kata-Nya: {Dan mereka diciptakan} Mujahid berkata: Adam dan seorang wanita tidak memiliki anak, maka Setan berkata kepada mereka: Jika seorang anak lahir dari kalian, dia akan memiliki anak. Dia menamainya Abd al-Harith. Nama iblis sebelumnya adalah al-Harith, maka dia melakukannya. Itulah perkataan-Nya: {Dan ketika Dia memberikan mereka orang benar, mereka menjadikan Dia sahabat} (ayat itu).
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-A'raf, ayat 189. Ayat [[passage/quran-7-189|7-189]].
 
-إلى قوله: {وهم يخلقون} قال مجاهد: كان لا يعيش لآدم وامرأة ولد، فقال لهما الشيطان: إذا ولد لكما ولد، فسمياه عبد الحارث، وكان اسم الشيطان قبل ذلك: الحارث، ففعلا، فذلك قوله: {فلما آتاهما صالحا جعلا له شركاء} الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-7-189|Al-Qur'an 7-189]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 7:189. {cite:asbab-nuzul-wahidi-shamela-11314 7:189} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 7:189}

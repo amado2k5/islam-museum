@@ -2,17 +2,17 @@
 id: passage/wahidi-s018-a028-r3
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s018-a028-r3.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Kahf 18:28, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan janganlah mereka yang hatinya Kami abaikan kenangan Kami" — Tertulis dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi dari tempat ini:
 
-The verse, in al-Wahidi's heading: «ولا تطع من أغفلنا قلبه عن ذكرنا».
+Abu Bakr al-Harthi berkata kepada kita, ia berkata: Abu al-Sheikh al-Hafiz berkata kepada kita: Abu Yahya al-Razi berkata kepada kita: Sahl ibn Uthman berkata kepada kita, ia berkata: Abu Malik memberitahu kita, dari Juwaybir, dari al-Dahhak, dari Ibn Abbas mengenai ayat ini: {Dan janganlah taat kepada orang yang hatinya telah Kami abaikan kenangan Kami}, ia berkata: Wahyukan tentang Umayyah ibn Khalaf al-Jumahi, karena dia memanggil Nabi untuk sesuatu yang tidak disukainya, seperti mengusir orang miskin darinya dan mendekatkan keberanian rakyat Mekah. Maka Allah mewahyukan: {Dan janganlah taat padanya yang hatinya Kami abaikan kenangan Kami}, maksudnya siapa pun yang Kami serahkan hatinya dari momodeisme, {dan mengikuti keinginannya}, yang berarti politeisme.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Kahf, ayat 28. Ayat [[passage/quran-18-28|18-28]].
 
-أخبرنا أبو بكر الحارثي قال: أخبرنا أبو الشيخ الحافظ قال: حدثنا أبو يحيى الرازي قال: حدثنا سهل بن عثمان قال: حدثنا أبو مالك، عن جويبر، عن الضحاك، عن ابن عباس في قوله: {ولا تطع من أغفلنا قلبه عن ذكرنا} قال: نزلت في أمية بن خلف الجمحي، وذلك أنه دعا النبي- إلى أمر كرهه من طرد الفقراء عنه وتقريب صناديد أهل مكة، فأنزل الله: {ولا تطع من أغفلنا قلبه عن ذكرنا} يعني من ختمنا على قلبه عن التوحيد {واتبع هواه} يعني الشرك.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-18-28|Al-Qur'an 18-28]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 18:28. {cite:asbab-nuzul-wahidi-shamela-11314 18:28} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 18:28}

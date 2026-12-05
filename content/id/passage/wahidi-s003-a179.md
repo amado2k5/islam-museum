@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a179
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s003-a179.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Al 'Imran 3:179, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Allah tidak akan membiarkan orang beriman melakukan apa yang kalian jalani" — Disebutkan dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «ما كان الله ليذر المؤمنين على ما أنتم عليه».
+Al-Suddi berkata: Rasulullah berkata, "Bangsa-Ku dipersembahkan kepadaku dalam bentuknya seperti yang dipersembahkan kepada Adam, dan aku tahu siapa yang akan percaya ke-Ku dan siapa yang tidak percaya." Ketika para munafik mendengar ini, mereka mengejeknya dan berkata: Muhammad mengaku dia tahu siapa yang percaya kepada-Nya dan siapa yang tidak percaya, dan kita bersama-Nya tetapi dia tidak mengenali kita. Jadi Allah mewahyukan ayat ini. Al-Kalbi berkata: Quraisy berkata: Engkau mengklaim, wahai Muhammad, bahwa siapa pun yang menentangmu akan berada dalam Api, dan Allah marah kepadanya, dan bahwa siapa pun yang mengikuti agamamu adalah di antara umat Surga, dan Allah berkenan kepadanya. Jadi katakanlah siapa yang percaya kepadamu dan siapa yang tidak? Maka Allah mewahyukan ayat ini. Abu Al-'Aliya berkata: Para mukmin meminta agar diberikan tanda untuk membedakan antara orang beriman dan munafik, maka Allah mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Imran, ayat 179. Ayat [[passage/quran-3-179|3-179]].
 
-قال السدي: قال رسول الله- "عرضت علي أمتي في صورها كما عرضت على آدم، وأعلمت من يؤمن لي ومن يكفر"، فبلغ ذلك المنافقين فاستهزأوا وقالوا: يزعم محمد أنه يعلم من يؤمن به ومن يكفر، ونحن معه ولا يعرفنا، فأنزل الله هذه الآية. وقال الكلبي: قالت قريش: تزعم يا محمد أن من خالفك فهو في النار والله عليه غضبان، وأن من اتبعك على دينك فهو من أهل الجنة والله عنه راض، فأخبرنا بمن يؤمن بك ومن لا يؤمن بك؟ فأنزل الله هذه الآية. وقال أبو العالية: سأل المؤمنون أن يعطوا علامة يفرق بها بين المؤمن والمنافق، فأنزل الله هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-3-179|Al-Qur'an 3-179]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 3:179. {cite:asbab-nuzul-wahidi-shamela-11314 3:179} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 3:179}

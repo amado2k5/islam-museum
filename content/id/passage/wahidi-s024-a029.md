@@ -2,17 +2,17 @@
 id: passage/wahidi-s024-a029
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s024-a029.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nur 24:61, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Tidak ada kesalahan atas kalian karena makan bersama-sama atau yang tersebar" — Hal ini disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «ليس عليكم جناح أن تأكلوا جميعا أو أشتاتا».
+Qatadah dan Al-Dahhak berkata: Wahyukan itu diwahyukan di sebuah lingkungan Kinana bernama Banu Layth ibn Amr, dan mereka malu jika seseorang makan sendirian. Kadang-kadang seorang pria duduk dengan makanan di depannya dari pagi hingga fajar. Shuwal adalah pertemuan dan kondisinya teratur, sehingga mereka malu makan sendirian. Ketika malam tiba, dia makan sendiri, maka Allah mewahyukan ayat ini. Ikrimah berkata: Wahyukan tentang sekelompok Ansar yang tidak makan ketika tamu datang kecuali bersama tamu mereka. Maka Allah mengizinkan mereka makan sesuka hati, baik bersama-sama maupun tercerai.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nur, ayat 61. Ayat [[passage/quran-24-61|24-61]].
 
-قال قتادة والضحاك: نزلت في حي من كنانة يقال لهم بنو ليث بن عمرو، وكانوا يتحرجون أن يأكل الرجل الطعام وحده، فربما قعد الرجل والطعام بين يديه من الصباح إلى الرواح، والشول حفل والأحوال منتظمة تحرجا من أن يأكل وحده، فإذا أمسى ولم يجد أحدا أكل، فأنزل الله هذه الآية. وقال عكرمة: نزلت في قوم من الأنصار كانوا لا يأكلون إذا نزل بهم ضيف إلا مع ضيفهم، فرخص الله لهم أن يأكلوا كيف شاءوا جميعا متحلقين أو أشتاتا متفرقين.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-24-61|Al-Qur'an 24-61]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 24:61. {cite:asbab-nuzul-wahidi-shamela-11314 24:61} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 24:61}

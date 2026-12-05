@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a138
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a138.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:138, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Pewarna Allah, dan siapa yang lebih baik dari Allah dalam mewarnai" — Tercantum dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «صبغة الله ومن أحسن من الله صبغة».
+Ibn Abbas berkata: Orang Kristen biasa mewarnainya dalam air yang mereka sebut 'yang dibaptis' agar dia tampak seperti itu, dan mereka berkata: Ini adalah penyucian tempat sunat. Ketika mereka melakukan ini, mereka berkata: Sekarang dia benar-benar telah menjadi seorang Kristen. Maka Allah mewahyukan ayat ini. Ayat ini diwahyukan mengenai perubahan Kiblah.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 138. Ayat [[passage/quran-2-138|2-138]].
 
-قال ابن عباس: إن النصارى كان إذا ولد لأحدهم ولد فأتى عليه سبعة أيام، صبغوه في ماء لهم يقال له: المعمودي ليظهروه بذلك، ويقولون: هذا طهور مكان الختان، فإذا فعلوا ذلك قالوا: الآن صار نصرانيا حقا، فأنزل الله هذه الآية. نزلت في تحويل القبلة.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-138|Al-Qur'an 2-138]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 2:138. {cite:asbab-nuzul-wahidi-shamela-11314 2:138} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:138}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s033-a004
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s033-a004.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Ahzab 33:4, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Allah tidak menempatkan dua hati untuk seseorang dalam tubuhnya" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «ما جعل الله لرجل من قلبين في جوفه».
+Terungkap tentang Jamil ibn Mu'ammar al-Fihri, seorang orang bijak yang menghafal apa yang didengarnya. Quraisy berkata: Dia menghafal hal-hal ini kecuali bahwa dia memiliki dua hati, dan dia biasa berkata: Aku memiliki dua hati dengan pemahaman yang lebih besar, masing-masing lebih baik daripada Muhammad. Ketika hari Badr tiba dan para musyrik dikalahkan, termasuk Jamil ibn Mu'ammar, Abu Sufyan bertemu dengannya sambil menggantung satu sandal di tangannya dan satu lagi di kakinya. Dia berkata kepadanya: Wahai Abu Mu'ammar, bagaimana keadaan orang-orang? Dia berkata: Mereka telah melarikan diri. Dia berkata: Bagaimana dengan satu sandal di tanganmu dan yang lain di kakimu? Dia berkata: Aku hanya merasakan sandal itu di kakiku, dan mereka tahu bahwa jika dia memiliki dua hati, dia tidak akan lupa sandal di tangannya. "
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Ahzab, ayat 4. Ayat [[passage/quran-33-4|33-4]].
 
-نزلت في جميل بن معمر الفهري، وكان رجلا لبيبا حافظا لما سمع، فقالت قريش: ما حفظ هذه الأشياء إلا وله قلبان، وكان يقول: إن لي قلبين أعقل بكل واحد منهما أفضل من عقل محمد. فلما كان يوم بدر وهزم المشركون وفيهم يومئذ جميل بن معمر، تلقاه أبو سفيان وهو معلق إحدى نعليه بيده والأخرى في رجله، فقال له: يا أبا معمر ما حال الناس؟ قال: قد انهزموا، قال: فما بالك إحدى نعليك في يدك والأخرى في رجلك؟ قال: ما شعرت إلا أنهما في رجلي، وعرفوا يومئذ أنه لو كان له قلبان لما نسي نعله في يده. "
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-33-4|Al-Qur'an 33-4]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 33:4. {cite:asbab-nuzul-wahidi-shamela-11314 33:4} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 33:4}

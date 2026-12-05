@@ -2,17 +2,17 @@
 id: passage/wahidi-s068-a004
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s068-a004.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Qalam 68:4, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "4" — Disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «4».
+Abu Bakr al-Harithi memberitahu kita, Abdullah ibn Muhammad ibn Muhammad ibn Hayyan memberitahu kita, Ahmad ibn Ja'far ibn Nasr al-Jamal memberitahu kita, Jarir ibn Yahya memberitahu kita, Husayn ibn Alwan al-Kufi memberitahu kita, Hisham ibn Urwah memberitahu kita, dari ayahnya, dari Aisha yang berkata: Tidak ada yang lebih baik dari Rasulullah—tidak ada sahabat atau keluarga yang memanggilnya kecuali dia berkata: "Siap melayani." Karena itulah, Allah mewahyukan: {Dan memang, kamu memiliki watak yang mulia}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Qalam, ayat 4. Ayat [[passage/quran-68-4|68-4]].
 
-أخبرنا أبو بكر الحارثي، أخبرنا عبد الله بن محمد بن محمد بن حيان، أخبرنا أحمد بن جعفر بن نصر الجمال، أخبرنا جرير بن يحيى، أخبرنا حسين بن علوان الكوفي، أخبرنا هشام بن عروة، عن أبيه، عن عائشة قالت: ما كان أحد أحسن خلقا من رسول الله- ما دعاه أحد من الصحابة ولا من أهل بيته إلا قال: "لبيك" ولذلك أنزل الله- {وإنك لعلى خلق عظيم}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-68-4|Al-Qur'an 68-4]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 68:4. {cite:asbab-nuzul-wahidi-shamela-11314 68:4} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 68:4}

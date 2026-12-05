@@ -2,17 +2,17 @@
 id: passage/wahidi-s043-a057
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s043-a057.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya az-Zukhruf 43:57, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan ketika putra Maria memberikan contoh" — itu tercantum dalam "Asbab Nuzul al-Qur'an" karya Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «ولما ضرب ابن مريم مثلا».
+Isma'il ibn Ibrahim al-Nasrabadhi berkata kepada kita: Isma'il ibn Nujad berkata kepada kita: Muhammad ibn al-Hasan ibn al-Khalil berkata kepada kita: Hisham ibn Ammar berkata kepada kita: al-Walid ibn Muslim berkata kepada kita: Shayban ibn Abd al-Rahman memberitahu kita, dari Asim ibn Abi al-Najud, dari Abu Razeen, dari Abu Yahya, mantan Ibn Afra, dari Ibn Abbas, bahwa Nabi—berkata kepada Quraish: "wahai umat Quraisy, tidak ada kebaikan dalam siapa pun yang disembah selain Allah." Mereka berkata: Bukankah kamu mengklaim bahwa Yesus adalah hamba, nabi, dan hamba yang saleh? Jika dia seperti yang kamu klaim, maka dia seperti dewa mereka. Kemudian Allah mewahyukan: {Dan ketika putra Maria memberikan teladan} ayat itu. Kami menyebutkan kisah ini dan perdebatan antara Ibn al-Zub'ari dan Rasulullah di akhir Surah Al-Anbiya ketika dia berkata: {Memang, apa yang kamu sembah selain Allah adalah cengkeraman neraka}.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Az-Zukhruf, ayat 57. Ayat [[passage/quran-43-57|43-57]].
 
-أخبرنا إسماعيل بن إبراهيم النصراباذي قال: أخبرنا إسماعيل بن نجيد قال: أخبرنا محمد بن الحسن بن الخليل قال: حدثنا هشام بن عمار قال: حدثنا الوليد بن مسلم قال: حدثنا شيبان بن عبد الرحمن، عن عاصم بن أبي النجود، عن أبي رزين، عن أبي يحيى مولى ابن عفراء، عن ابن عباس أن النبي - قال لقريش: "يا معشر قريش لا خير في أحد يعبد من دون الله"، قالوا: أليس تزعم أن عيسى كان عبدا نبيا وعبدا صالحا، فإن كان كما تزعم فهو كآلهتهم، فأنزل الله: {ولما ضرب ابن مريم مثلا} الآية. وذكرنا هذه القصة ومناظرة ابن الزبعرى مع رسول الله- في آخر سورة الأنبياء عند قوله: {إنكم وما تعبدون من دون الله حصب جهنم}.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-43-57|Al-Qur'an 43-57]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 43:57. {cite:asbab-nuzul-wahidi-shamela-11314 43:57} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 43:57}

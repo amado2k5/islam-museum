@@ -2,17 +2,17 @@
 id: passage/wahidi-s024-a058-r3
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s024-a058-r3.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Nur 24:58, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Wahai kamu yang telah beriman, biarlah mereka yang memiliki tangan kanan meminta izin kalian" — hal ini tercantum dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «يا أيها الذين آمنوا ليستأذنكم الذين ملكت أيمانكم».
+Ayat {58}. Ibn Abbas berkata: Rasulullah mengutus seorang pemuda dari Ansar bernama Mudlij ibn Amr kepada Umar ibn al-Khattab pada siang hari untuk mengundangnya. Dia masuk, dan Umar melihat bahwa Umar tidak suka melihatnya dan berkata: Wahai Rasulullah, aku berharap Allah memerintahkan dan melarang kami saat memohon izin. Maka Allah mewahyukan ayat ini. Muqatil berkata: Wahyu itu tentang Asma bint Marthad yang memiliki seorang anak laki-laki, dan dia datang padanya pada saat dia tidak menyukainya. Dia datang kepada Rasulullah yang berkata: Para hamba dan hamba kami akan masuk kepada kami sementara kami tidak menyukainya. Maka Allah mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Nur, ayat 58. Ayat [[passage/quran-24-58|24-58]].
 
-الآية {58}. قال ابن عباس: وجه رسول الله- غلاما من الأنصار يقال له مدلج بن عمرو إلى عمر بن الخطاب- وقت الظهيرة ليدعوه، فدخل فرأى عمر بحالة كره عمر رؤيته ذلك، فقال: يا رسول الله وددت لو أن الله أمرنا ونهانا في حال الاستئذان، فأنزل الله هذه الآية. وقال مقاتل: نزلت في أسماء بنت مرثد كان لها غلام كبير، فدخل عليها في وقت كرهته، فأتت رسول الله- فقال: إن خدمنا وغلماننا يدخلون علينا في حال نكرهها، فأنزل الله هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-24-58|Al-Qur'an 24-58]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 24:58. {cite:asbab-nuzul-wahidi-shamela-11314 24:58} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 24:58}

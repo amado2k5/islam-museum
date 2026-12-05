@@ -2,17 +2,17 @@
 id: passage/wahidi-s031-a015-r3
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s031-a015-r3.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Luqman 31:15, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan ikutlah jalan orang yang berbalik kepada-Ku" — tercantum dalam "Asbab Nuzul al-Qur'an" karya Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «واتبع سبيل من أناب إلي».
+Terungkap tentang Abu Bakr—Ata berkata dari Ibn Abbas: Maksudnya Abu Bakr, karena ketika dia memeluk Islam, Abdur Rahman ibn Awf, Sa'd ibn Abi Waqqas, Sa'id ibn Zayd, Uthman, Talhah, dan Al-Zubayr datang kepadanya. Mereka berkata kepada Abu Bakr—Apakah engkau percaya dan percaya kepada Muhammad? Abu Bakr berkata: Ya. Jadi mereka datang kepada Rasulullah—mereka percaya dan percaya kebenaran. Kemudian Allah mewahyukan kepada Sa'd: {Dan ikutlah jalan orang yang berbalik kepada-Ku} yang berarti Abu Bakr.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Luqman, ayat 15. Ayat [[passage/quran-31-15|31-15]].
 
-نزلت في أبي بكر- قال عطاء عن ابن عباس: يريد أبا بكر، وذلك أنه حين أسلم أتاه عبد الرحمن بن عوف وسعد بن أبي وقاص وسعيد بن زيد وعثمان وطلحة والزبير فقالوا لأبي بكر- آمنت وصدقت محمدا؟ فقال أبو بكر: نعم، فأتوا رسول الله - فآمنوا وصدقوا، فأنزل الله يقول لسعد: {واتبع سبيل من أناب إلي} يعني أبا بكر-.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-31-15|Al-Qur'an 31-15]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 31:15. {cite:asbab-nuzul-wahidi-shamela-11314 31:15} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 31:15}

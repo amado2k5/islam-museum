@@ -2,17 +2,17 @@
 id: passage/wahidi-s056-a013
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s056-a013.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Waqi'a 56:13, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, yang Mulia: "Sekelompok dari para leluhur dan beberapa dari yang terakhir" — Tercantum dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «ثلة من الأولين وقليل من الآخرين».
+Urwah ibn Ruwaym berkata: Allah mewahyukan: {Sekelompok dari orang pertama dan beberapa dari yang terakhir}. Umar menangis dan berkata: Wahai Rasulullah, kami percaya kepada-Mu dan kami percaya, namun meskipun demikian, hanya sedikit di antara kami yang akan selamat. Maka Allah mewahyukan: {Sekelompok dari yang pertama dan beberapa dari yang terakhir} Rasulullah memanggil Umar dan berkata: "Wahai Umar ibn Al-Khattab, Allah telah mewahyukan apa yang kamu katakan, maka Dia membentuk kelompok dari dua yang pertama dan satu kelompok dari yang terakhir." Umar berkata: Kami senang dengan Tuhan kami dan percaya kepada Nabi kami. Rasulullah berkata: "Dari Adam kepada kami adalah kelompok, dan dari aku hingga Hari Kebangkitan sebuah kelompok, dan hanya seorang penggembala unta Sudan yang berkata 'Tidak ada tuhan selain Allah' yang akan melengkapinya."
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Waqi'ah, ayat 13. Ayat [[passage/quran-56-13|56-13]].
 
-قال عروة بن رويم: أنزل الله: {ثلة من الأولين وقليل من الآخرين} بكى عمر وقال: يا رسول الله آمنا بك وصدقناك ومع هذا كله من ينجو منا قليل، فأنزل الله: {ثلة من الأولين وقليل من الآخرين} فدعا رسول الله - عمر فقال: "يا عمر بن الخطاب قد أنزل الله فيما قلت، فجعل ثلة من الأولين وثلة من الآخرين" فقال عمر: رضينا عن ربنا ونصدق نبينا، فقال رسول الله- "من آدم إلينا ثلة، ومني إلى يوم القيامة ثلة، ولا يستتمها إلا سودان من رعاة الإبل ممن قال لا إله إلا الله".
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-56-13|Al-Qur'an 56-13]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 56:13. {cite:asbab-nuzul-wahidi-shamela-11314 56:13} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 56:13}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a183
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s003-a183.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Al 'Imran 3:183, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Mereka yang berkata, 'Sesungguhnya, Allah telah mempercayakan kita sebuah perjanjian'" — Disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «الذين قالوا إن الله عهد إلينا».
+Al-Kalbi berkata: Wahyu tentang Ka'b ibn al-Ashraf, Malik ibn al-Daif, Wahb ibn Judah, Zayd ibn Tabuwah, dan dalam Fannhas ibn Azura dan Huhyay ibn Akhtab, yang datang kepada Rasulullah dan berkata: Kamu mengaku bahwa Allah mengutus kamu kepada kami sebagai rasul dan mewahyukan sebuah kitab kepadamu, dan Allah telah mempercayakan kami dalam Taurat untuk tidak percaya kepada seorang rasul yang mengaku berasal dari Allah sampai dia membawa korban yang akan dibakar oleh Api. Jika kamu membawanya kepada kami, kami akan percaya. Jadi Allah mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Imran, ayat 183. Ayat [[passage/quran-3-183|3-183]].
 
-قال الكلبي: نزلت في كعب بن الأشرف ومالك بن الضيف ووهب بن يهوذا وزيد بن تابوة وفي فنحاص بن عازوراء وحيي بن أخطب، أتوا رسول الله فقالوا: تزعم أن الله بعثك إلينا رسولا، وأنزل عليك كتابا، وأن الله قد عهد إلينا في التوراة أن لا نؤمن لرسول يزعم أنه من عند الله حتى يأتينا بقربان تأكله النار، فإن جئتنا به صدقناك، فأنزل الله تعالى هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-3-183|Al-Qur'an 3-183]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 3:183. {cite:asbab-nuzul-wahidi-shamela-11314 3:183} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 3:183}
