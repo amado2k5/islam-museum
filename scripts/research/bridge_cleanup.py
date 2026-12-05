@@ -31,6 +31,15 @@ def kind(name):
     return p if p in ("ocr", "ocrclean", "mine", "research", "transcribe", "assabile", "harvest") else "draft/extract"
 
 
+def protected(path, received):
+    """Progress files (from-<box>/progress/ocr__<book>.json) are never deleted while the book is unfinished (not received on the Mac): a box handover
+    and the board read them. A finished book's file is the only one that may go."""
+    parts = path.replace("\\", "/").split("/")
+    if len(parts) >= 3 and parts[0].startswith("from-") and parts[1] == "progress":
+        return parts[2][len("ocr__"):-5] not in received
+    return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--apply", action="store_true")
@@ -74,7 +83,7 @@ def main():
                     keep.setdefault((box, "not ingested"), []).append(f)
                     continue
             for p in (os.path.join("to-" + box, "work", f), os.path.join("from-" + box, "results", f)):
-                if os.path.exists(os.path.join(BR, p)):
+                if os.path.exists(os.path.join(BR, p)) and not protected(p, received):
                     delete.append((box, k, p))
     by = {}
     for box, k, p in delete:

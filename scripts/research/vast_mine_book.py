@@ -60,7 +60,7 @@ PACKETS = os.environ.get("MINE_PACKETS", os.path.join(PG, "vast", "packets"))
 FEEDER_STATE = os.environ.get("OCR_FEEDER_STATE", os.path.join(PG, "vast-bridge", "ocr_feeder_state.json"))
 BOOKS_ROOT = "/workspace/books"            # where the box keeps a book's OCR output (ocr_job.py ROOT)
 MIN_RATE, LAST_N = 0.90, 5
-INDEX_COLS = ["id", "class", "label_ar", "label_en", "aliases", "born_ah", "died_ah", "died_ce", "ar_bytes", "en_bytes", "summary"]
+INDEX_COLS = ["id", "class", "label_ar", "label_en", "aliases", "born_ah", "died_ah", "died_ce", "ar_bytes", "en_bytes", "summary", "alias_ids"]
 THIN = 1500
 CRAWLED = ("shamela-", "dorar-")          # books fetched and mined on a crawl box (vast_crawl.py): the Mac holds no copy of their text
 
@@ -229,7 +229,8 @@ def build_index(repo, classes, out_dir):
             size = lambda lang: os.path.getsize(os.path.join(repo, "content", lang, cls, slug + ".md")) if os.path.exists(os.path.join(repo, "content", lang, cls, slug + ".md")) else 0
             row = ["%s/%s" % (cls, slug), cls, lab.get("ar", ""), lab.get("en", ""), "|".join(dict.fromkeys(n for n in names if n))[:400],
                    (died_ah({"died": d.get("born")}) or ""), died_ah(d) or "", year_ce(d.get("died")) or "", size("ar"), size("en"),
-                   str(summ.get("en") or summ.get("ar") or "")[:120]]
+                   str(summ.get("en") or summ.get("ar") or "")[:120],
+                   "|".join(a for a in (str(x) for x in d.get("aliases") or []) if re.fullmatch(r"[a-z_]+/[a-z0-9-]+", a))]
             rows.append([str(c).replace("\t", " ").replace("\n", " ") for c in row])
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "museum-index.tsv.gz")
@@ -288,10 +289,16 @@ def bridge_commit(paths, message):
 # ------------------------------------------------------------------ prepare (shipped texts)
 def prepare(book, text_file, cfg, offset, vol, preset):
     M = mj()
-    pages = M.parse_book_txt(open(text_file, encoding="utf8", errors="ignore").read())
-    for p in pages:
-        p["vol"] = vol
-    offs = M.measure_offset(pages) if offset is None else {vol: offset}
+    raw = open(text_file, encoding="utf8", errors="ignore").read()
+    if M.is_openiti(raw):         # OpenITI mARkdown (### | headwords, PageV markers = printed pages): windows break at the headwords, the offset is 0
+        pages = M.parse_openiti(raw)
+        offs = {p["vol"]: 0 for p in pages}
+        preset = "openiti" if preset == "auto" else preset
+    else:
+        pages = M.parse_book_txt(raw)
+        for p in pages:
+            p["vol"] = vol
+        offs = M.measure_offset(pages) if offset is None else {vol: offset}
     wins = M.cut_windows(pages, offs, preset)
     wd = os.path.join(MINE, "windows", book)
     shutil.rmtree(wd, ignore_errors=True)
@@ -445,6 +452,17 @@ def append_sections(existing, new):
     return existing.rstrip("\n") + "\n\n" + body + "\n"
 
 
+def index_alias_ids():
+    p = os.path.join(MINE, "museum-index.tsv.gz")
+    out = set()
+    if os.path.exists(p):
+        for line in gzip.open(p, "rt", encoding="utf8"):
+            c = line.rstrip("\n").split("\t")
+            if len(c) > 11:
+                out.update(a for a in c[11].split("|") if a)
+    return out
+
+
 def regate(pdir, repo="."):
     """Re-gate a packet on the Mac. Returns {record: reason} of the entities removed; rewrites manifest entities, items.tsv, files/."""
     vdir = os.path.join(pdir, "verification")
@@ -486,9 +504,16 @@ def regate(pdir, repo="."):
         if rid not in bad and os.path.exists(ar) and os.path.getsize(ar) >= THIN and os.path.exists(os.path.join(repo, "content", "en", cls, slug + ".md")) \
                 and os.path.getsize(os.path.join(repo, "content", "en", cls, slug + ".md")) >= THIN:
             bad[rid] = "record no longer thin on origin/main"
-    # prose files: scan the produced text as well (one scan for all files)
+    # a NEW record must still be new on origin/main: its id may not exist, nor be an alias of another record
+    man0 = open(man_path, encoding="utf8").read()
+    new_ids = set(json.loads(re.search(r"^new_entities: (\[.*\])", man0, re.M).group(1))) if re.search(r"^new_entities: (\[.*\])", man0, re.M) else set()
+    idx_alias = index_alias_ids()
+    for rid in new_ids:
+        if os.path.exists(os.path.join(repo, "data", rid.split("/", 1)[0], rid.split("/", 1)[1] + ".yaml")) or rid in idx_alias:
+            bad[rid] = "new id exists on origin/main (or is an alias)"
+    # prose files and data records: scan the produced text as well (one scan for all files)
     ptexts = {}
-    for f in glob.glob(os.path.join(pdir, "files", "content", "*", "*", "*.md")):
+    for f in glob.glob(os.path.join(pdir, "files", "content", "*", "*", "*.md")) + glob.glob(os.path.join(pdir, "files", "data", "*", "*.yaml")):
         ptexts[f] = open(f, encoding="utf8").read()
     ph = blocked({"%s/%s" % (f.split(os.sep)[-2], os.path.basename(f)[:-3]) + "@" + f: t for f, t in ptexts.items()}) if ptexts else {}
     for f, t in ptexts.items():
@@ -496,10 +521,10 @@ def regate(pdir, repo="."):
         if ph.get(rid + "@" + f):
             bad[rid] = "blocked organisation in prose: " + "; ".join(ph[rid + "@" + f])[:60]
         if X.HONORIFIC.search(t):
-            bad[rid] = "honorific in prose"
+            bad[rid] = "honorific in prose or data"
     for rid in bad:
         cls, slug = rid.split("/", 1)
-        for lang in glob.glob(os.path.join(pdir, "files", "content", "*", cls, slug + ".md")):
+        for lang in glob.glob(os.path.join(pdir, "files", "content", "*", cls, slug + ".md")) + glob.glob(os.path.join(pdir, "files", "data", cls, slug + ".yaml")):
             os.remove(lang)
     items = [l for l in open(os.path.join(vdir, "items.tsv"), encoding="utf8").read().splitlines() if l and l.split("#")[0] not in bad]
     open(os.path.join(vdir, "items.tsv"), "w", encoding="utf8").write("\n".join(items) + "\n")
@@ -525,6 +550,7 @@ def regate(pdir, repo="."):
                 open(out, "w", encoding="utf8").write(new_yaml)
     # manifest: entities, exclusions
     man = re.sub(r"^entities: .*$", "entities: " + json.dumps(ents), man, flags=re.M)
+    man = re.sub(r"^new_entities: .*$", "new_entities: " + json.dumps([r for r in ents if r in new_ids]), man, flags=re.M)
     man = re.sub(r"^exclusions: .*$", "exclusions: " + json.dumps([{"what": r, "reason": "mac ingest re-gate: " + w} for r, w in sorted(bad.items())], ensure_ascii=False), man, flags=re.M)
     open(man_path, "w", encoding="utf8").write(man)
     funnel["funnel"]["entities_packed_after_mac_regate"] = len(ents)
@@ -537,6 +563,8 @@ def regate(pdir, repo="."):
 
 # ------------------------------------------------------------------ translation queue (founder rule, 5 Dec 2026: ALL translation is done in Word on the Windows laptop)
 QUEUE_DIR = lambda: os.path.join(BR, "comms", "translate-queue")
+# Row parts: A-prose = a page (content/<lang>/<class>/<slug>.md from content/ar or content/en); B-data (new here, 5 Dec 2026) = the label and summary
+# blocks of a data record (source_path = target_path = data/<class>/<slug>.yaml: the file gains the language block; scripts/local-mt/data_strings.py).
 QUEUE_HEAD = "seq\tpart\tclass\tslug\treason\tsource_path\ttarget_path\tsource_bytes"
 FROM_AR = ("ur", "tr", "id", "en")           # Arabic is the source (doc 63: tr and id always; the laptop queue README: ur and en too)
 FROM_EN = ("fr", "es")                       # French and Spanish are translated from English, so queued only once the English page exists
@@ -552,15 +580,15 @@ def queue_rows(path, rows):
         for l in open(path, encoding="utf8").read().splitlines()[1:]:
             c = l.split("\t")
             if len(c) >= 4:
-                have.add((c[2], c[3]))
+                have.add((c[1], c[2], c[3]))
                 seq = max(seq, int(c[0]) if c[0].isdigit() else 0)
-    new = [r for r in rows if (r[0], r[1]) not in have]
+    new = [r for r in rows if ((r[6] if len(r) > 6 else "A-prose"), r[0], r[1]) not in have]
     with open(path, "a", encoding="utf8") as f:
         if not os.path.getsize(path) if os.path.exists(path) else True:
             f.write(QUEUE_HEAD + "\n")
         for r in new:
             seq += 1
-            f.write("\t".join([str(seq), "A-prose", r[0], r[1], r[2], r[3], r[4], str(r[5])]) + "\n")
+            f.write("\t".join([str(seq), r[6] if len(r) > 6 else "A-prose", r[0], r[1], r[2], r[3], r[4], str(r[5])]) + "\n")
     return len(new)
 
 
@@ -570,8 +598,11 @@ def pending_path():
 
 def queue_translation(pdir, repo="."):
     """One row per page per language for every entity of an ingested packet. ur, tr, id and en (from Arabic) go to the laptop queue at once;
-    fr and es (from English) wait in <mine>/translation-pending.tsv until the English page is on origin/main. Nothing is translated here."""
-    ents = json.loads(re.search(r"^entities: (\[.*\])", open(os.path.join(pdir, "manifest.yaml"), encoding="utf8").read(), re.M).group(1))
+    fr and es (from English) wait in <mine>/translation-pending.tsv until the English page (or, for data rows, the English label) is on origin/main.
+    A NEW record also gets B-data rows (its label and summary) for all six languages. Nothing is translated here."""
+    man = open(os.path.join(pdir, "manifest.yaml"), encoding="utf8").read()
+    ents = json.loads(re.search(r"^entities: (\[.*\])", man, re.M).group(1))
+    new = set(json.loads(re.search(r"^new_entities: (\[.*\])", man, re.M).group(1)))
     out = {l: [] for l in LANGS_DEBT}
     pend = []
     for rid in ents:
@@ -579,15 +610,21 @@ def queue_translation(pdir, repo="."):
         src = "content/ar/%s/%s.md" % (cls, slug)
         f = os.path.join(pdir, "files", src)
         size = os.path.getsize(f) if os.path.exists(f) else 0
-        for lang in FROM_AR:
-            tgt = "content/%s/%s/%s.md" % (lang, cls, slug)
-            out[lang].append((cls, slug, "stale" if os.path.exists(os.path.join(repo, tgt)) else "missing", src, tgt, size))
-        for lang in FROM_EN:
-            tgt = "content/%s/%s/%s.md" % (lang, cls, slug)
-            if cls in SACRED:
-                out[lang].append((cls, slug, "stale" if os.path.exists(os.path.join(repo, tgt)) else "missing", src, tgt, size))
-            else:
-                pend.append((lang, cls, slug, size))
+        dsrc = "data/%s/%s.yaml" % (cls, slug)
+        dsize = os.path.getsize(os.path.join(pdir, "files", dsrc)) if os.path.exists(os.path.join(pdir, "files", dsrc)) else 0
+        for lang in LANGS_DEBT:
+            from_en = lang in FROM_EN and cls not in SACRED
+            if size:
+                tgt = "content/%s/%s/%s.md" % (lang, cls, slug)
+                if from_en:
+                    pend.append((lang, cls, slug, size, "prose"))
+                else:
+                    out[lang].append((cls, slug, "stale" if os.path.exists(os.path.join(repo, tgt)) else "missing", src, tgt, size, "A-prose"))
+            if rid in new:
+                if from_en:
+                    pend.append((lang, cls, slug, dsize, "data"))
+                else:
+                    out[lang].append((cls, slug, "missing", dsrc, dsrc, dsize, "B-data"))
     n = {l: queue_rows(os.path.join(QUEUE_DIR(), l + ".tsv"), r) for l, r in out.items() if r}
     if pend:
         os.makedirs(MINE, exist_ok=True)
@@ -600,17 +637,34 @@ def queue_translation(pdir, repo="."):
     return n
 
 
+def has_en_label(path):
+    try:
+        import yaml
+        return bool(((yaml.safe_load(open(path, encoding="utf8")) or {}).get("label") or {}).get("en"))
+    except Exception:
+        return False
+
+
 def release_fr_es(repo="."):
-    """Queue fr and es rows for pages whose English page now exists (the checkout is origin/main); returns {lang: rows appended}."""
+    """Queue fr and es rows for pages whose English page (data rows: English label) now exists (the checkout is origin/main); returns {lang: rows appended}."""
     if not os.path.exists(pending_path()):
         return {}
     keep, rows = [], {l: [] for l in FROM_EN}
     for line in open(pending_path(), encoding="utf8").read().splitlines():
-        lang, cls, slug, size = line.split("\t")
+        c = line.split("\t")
+        lang, cls, slug, size = c[:4]
+        kind = c[4] if len(c) > 4 else "prose"
+        if kind == "data":
+            d = os.path.join(repo, "data", cls, slug + ".yaml")
+            if has_en_label(d):
+                rows[lang].append((cls, slug, "missing", "data/%s/%s.yaml" % (cls, slug), "data/%s/%s.yaml" % (cls, slug), os.path.getsize(d), "B-data"))
+            else:
+                keep.append(line)
+            continue
         en = os.path.join(repo, "content", "en", cls, slug + ".md")
         if os.path.exists(en):
             tgt = "content/%s/%s/%s.md" % (lang, cls, slug)
-            rows[lang].append((cls, slug, "stale" if os.path.exists(os.path.join(repo, tgt)) else "missing", "content/en/%s/%s.md" % (cls, slug), tgt, os.path.getsize(en)))
+            rows[lang].append((cls, slug, "stale" if os.path.exists(os.path.join(repo, tgt)) else "missing", "content/en/%s/%s.md" % (cls, slug), tgt, os.path.getsize(en), "A-prose"))
         else:
             keep.append(line)
     open(pending_path(), "w", encoding="utf8").write("".join(l + "\n" for l in keep))
@@ -652,7 +706,7 @@ def report(book=None):
             drops["%s: %s" % (d["stage"], d["reason"].split(":")[0])] += 1
     order = ["windows", "windows_ocr_unreadable", "windows_blocked", "entities_extracted", "facts_extracted", "facts_gate_pass", "entities_gate_pass", "link_match",
              "link_new", "link_ambiguous", "entities_not_thin", "entities_to_draft", "sentences_drafted_ar", "sentences_gate_pass_ar", "sentences_xcheck_pass_ar",
-             "entities_ready"]
+             "new_drafted", "new_card_only", "entities_ready"]
     packed = len({os.path.basename(x) for x in packet_dirs() + glob.glob(os.path.join(BR, "from-*", "packets", "vastminer-*"))})
     lines = ["funnel (%d window results%s):" % (len(res), " of " + book if book else "")]
     lines += ["  %-28s %d" % (k, fun[k]) for k in order if k in fun]
@@ -690,6 +744,12 @@ def questions(book, repo="."):
 
 
 def status():
+    try:
+        import vast_sync
+        for line in vast_sync.ocr_progress():
+            print("BOARD:", line)
+    except Exception as e:
+        print("ocr progress not read:", str(e)[:80])
     stop, why = auto_stop()
     print("STOP-MINER: %s; auto-stop: %s" % ("YES" if stop_requested() else "no", why if stop else "no"))
     print("packets:", len(packet_dirs()), "| orders log:", os.path.join(MINE, "orders.tsv"))
