@@ -2,17 +2,17 @@
 id: passage/lubab-s008-a047
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/lubab-s008-a047.md}
 ---
 
-## Summary
-al-Anfal 8:47 کے سببِ نزول پر سیوطی کی روایت — «لباب النقول» ⁦(شاملة 2247)⁩۔
+## خلاصہ
+ان کا قول، عظیم: "اور نہ ہو" — یہ السیوطی کی کتاب "لباب النقول فی اسماع النزول" میں اس جگہ کے بارے میں ملتا ہے:
 
-The verse, in al-Suyuti's heading: «ولا تكونوا».
+اور آیت نہ بنیں۔ ابن جریر نے محمد بن کعب القرضی سے روایت کی: جب قریش مکہ سے بدر گئے تو وہ منتر اور تمبور لے کر نکلے، جیسا کہ اللہ نے نازل کیا، اور ان لوگوں کی طرح نہ بنو جو تکبر سے اپنے گھروں سے نکلے۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/lubab-al-nuqul-suyuti|"لباب النقول فی اسماع النزول" از السیوتی]]، سورۃ الانفال، آیت 47۔ آیت [[passage/quran-8-47|8-47]].
 
-ولا تكونوا الآية أخرج ابن جرير عن محمد ابن كعب القرظي قال لما خرجت قريش من مكة إلى بدر خرجوا بالقيان والدفوف فأنزل الله ولا تكونوا كالذين خرجوا من ديارهم بطرا الآية
-
-## Place in the museum
-ماخذ: [[work/lubab-al-nuqul-suyuti|سیوطی کی «لباب النقول فی اسباب النزول»]]۔ آیت: [[passage/quran-8-47|قرآن 8-47]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/lubab-al-nuqul-suyuti|مکاشفہ کی وجوہات پر باب]]، اور اس کا حوالہ ان کے ریکارڈز 8:47 میں موجود ہے۔ {cite:lubab-nuqul-shamela-2247 8:47} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:lubab-nuqul-shamela-2247 8:47}

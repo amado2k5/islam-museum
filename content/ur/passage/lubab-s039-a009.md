@@ -2,17 +2,17 @@
 id: passage/lubab-s039-a009
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/lubab-s039-a009.md}
 ---
 
-## Summary
-az-Zumar 39:9 کے سببِ نزول پر سیوطی کی روایت — «لباب النقول» ⁦(شاملة 2247)⁩ — صحابہ کی نسل سے۔
+## خلاصہ
+ان کا قول اعلیٰ: "کیا وہ وہ ہے جو راتوں میں فرمانبردار ہے" — جو السیوطی کی کتاب "لباب النقول فی اسماع النزول" میں اس جگہ کے بارے میں ملتا ہے:
 
-The verse, in al-Suyuti's heading: «أمن هو قانت آناء الليل».
+وہ کون ہے جس نے رات کے برتنوں کی اطاعت کی؟ ابن ابی حاتم نے ابن عمر کی آیت میں
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/lubab-al-nuqul-suyuti|"لباب النقول فی اسماع النزول" از السیوتی]]، سورۃ الزمر، آیت 9۔ آیت [[passage/quran-39-9|39-9]].
 
-أمن هو قانت آناء الليل الآية أخرج ابن أبي حاتم عن ابن عمر في
-
-## Place in the museum
-ماخذ: [[work/lubab-al-nuqul-suyuti|سیوطی کی «لباب النقول فی اسباب النزول»]]۔ آیت: [[passage/quran-39-9|قرآن 39-9]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/lubab-al-nuqul-suyuti|مکاشفہ کی وجوہات پر باب]]، اور اس کا حوالہ اس کے ریکارڈز 39:9 میں موجود ہے۔ {cite:lubab-nuqul-shamela-2247 39:9} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:lubab-nuqul-shamela-2247 39:9}
