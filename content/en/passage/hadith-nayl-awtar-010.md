@@ -1,0 +1,9 @@
+---
+id: passage/hadith-nayl-awtar-010
+lang: en
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/hadith-nayl-awtar-010.md}
+---
+## Introduction to the section
+This clip is recorded in the museum from [[work/nayl-al-awtar-shawkani|Obtaining the Strings from the Secrets of the News Selector]], and its reference is in his records 655. {cite:nayl-awtar-awn-bari-hamish 655} The museum record classifies it as a fragment from a book. {cite:nayl-awtar-awn-bari-hamish 655}
