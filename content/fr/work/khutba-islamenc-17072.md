@@ -2,12 +2,12 @@
 id: work/khutba-islamenc-17072
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/khutba-islamenc-17072.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/work/khutba-islamenc-17072.md}
 ---
 
 ## Résumé
-Le sermon du vendredi dans l'encyclopédie du contenu islamique intitulée Islam, La Religion des Prophètes, se compose de deux sermons, chacun s'ouvrant par une introduction d'environ 1160 mots. La carte ne mentionne pas le locuteur, la date ou le lieu mentionné, et le musée ne transfère pas non plus le texte du sermon mais relie le sujet à l'encyclopédie. L'encyclopédie, avec la voix de son sermon, affirme qu'il s'agit d'un sermon sur ce sujet.
+Un sermon du vendredi dans l'encyclopédie de contenu islamique intitulé l'Islam, la religion des prophètes, composé de deux sermons, chacun s'ouvrant par une introduction contenant environ 1160 mots. La carte ne mentionne ni orateur nommé, ni date, ni lieu, ni ne transfère le texte du sermon, attribuant son sujet à l'encyclopédie. L'encyclopédie, dans sa voix de prédication, indique qu'il s'agit d'un sermon sur ce sujet.
 
 ## Dans l'Encyclopédie du contenu islamique
-Le sermon du vendredi dans l'encyclopédie du contenu islamique intitulée Islam, La Religion des Prophètes, se compose de deux sermons, chacun s'ouvrant par une introduction d'environ 1160 mots. La carte ne mentionne pas le locuteur, la date ou le lieu mentionné, et le musée ne transfère pas non plus le texte du sermon mais relie le sujet à l'encyclopédie. L'encyclopédie, avec la voix de son sermon, affirme qu'il s'agit d'un sermon sur ce sujet. {cite:islamenc 116/17072}
+Un sermon du vendredi dans l'encyclopédie de contenu islamique intitulé l'Islam, la religion des prophètes, composé de deux sermons, chacun s'ouvrant par une introduction contenant environ 1160 mots. La carte ne mentionne ni orateur nommé, ni date, ni lieu, ni ne transfère le texte du sermon, attribuant son sujet à l'encyclopédie. L'encyclopédie, dans sa voix de prédication, indique qu'il s'agit d'un sermon sur ce sujet. {cite:islamenc 116/17072}

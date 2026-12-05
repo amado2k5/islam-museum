@@ -2,12 +2,12 @@
 id: work/khutba-islamenc-17112
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/khutba-islamenc-17112.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/work/khutba-islamenc-17112.md}
 ---
 
 ## Résumé
-Le sermon du vendredi dans l'Encyclopédie du contenu islamique s'intitule « La Jurisprudence de Ghusl », composé de deux sermons, chacun s'ouvrant par une introduction, avec un texte d'environ 1120 mots. La carte ne mentionne ni le nom du prédicateur, ni la date, ni le lieu, ni le musée n'envoie le texte du sermon, qui relie son sujet à l'encyclopédie. Cette encyclopédie, avec la voix de son sermon, affirme qu'il s'agit d'un sermon sur ce sujet.
+Un sermon du vendredi dans l'Encyclopédie du contenu islamique intitulé « La jurisprudence de Ghusl », composé de deux sermons, chacun s'ouvrant par une introduction, avec un texte d'environ 1120 mots. La carte ne mentionne ni prédicateur nommé, ni date, ni lieu, ni le musée ne transmet le texte du sermon, attribuant son sujet à l'encyclopédie. L'encyclopédie, d'une voix prêchante, indique qu'il s'agit d'un sermon sur ce sujet.
 
 ## Dans l'Encyclopédie du contenu islamique
-Le sermon du vendredi dans l'Encyclopédie du contenu islamique s'intitule « La Jurisprudence de Ghusl », composé de deux sermons, chacun s'ouvrant par une introduction, avec un texte d'environ 1120 mots. La carte ne mentionne ni le nom du prédicateur, ni la date, ni le lieu, ni le musée n'envoie le texte du sermon, qui relie son sujet à l'encyclopédie. Cette encyclopédie, avec la voix de son sermon, affirme qu'il s'agit d'un sermon sur ce sujet. {cite:islamenc 116/17112}
+Un sermon du vendredi dans l'Encyclopédie du contenu islamique intitulé « La jurisprudence de Ghusl », composé de deux sermons, chacun s'ouvrant par une introduction, avec un texte d'environ 1120 mots. La carte ne mentionne ni prédicateur nommé, ni date, ni lieu, ni le musée ne transmet le texte du sermon, attribuant son sujet à l'encyclopédie. L'encyclopédie, d'une voix prêchante, indique qu'il s'agit d'un sermon sur ce sujet. {cite:islamenc 116/17112}

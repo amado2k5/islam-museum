@@ -2,19 +2,19 @@
 id: group/hururiyya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/group/hururiyya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/group/hururiyya.md}
 ---
 ## Vue d'ensemble
-Le premier camp retiré par les Kharijites fut nommé d'après Haru'ah, un village de Kufa où ils se rassemblaient. {cite:muruj-al-dhahab p.685}
+Le premier camp retiré des Kharijites fut nommé d'après Haru'ah, un village de Kufa où ils se rassemblaient. {cite:muruj-al-dhahab p.685}
 
-## Rassemblement à Harura'
-Douze mille personnes se sont séparées d'Ali après les documents d'arbitrage, des lecteurs et d'autres. Ils ont placé Shibin bin Ra'i al-Tamimi au-dessus d'eux, et au-dessus de leurs prières Abdullah bin al-Kuwa al-Yashquri. {cite:muruj-al-dhahab p.685}
+## Le rassemblement à Harura'
+Douze mille se séparèrent d'Ali après le document d'arbitrage, du récitateur et des autres. Ils plaçarent Shibin bin Ra'i al-Tamimi au-dessus d'eux, et au-dessus de leurs prières Abdullah bin al-Kuwa al-Yashquri. {cite:muruj-al-dhahab p.685}
 
 ## Débat sur
-Ali alla les rejoindre et se disputa avec eux, alors ils entrèrent à Koufa. Quand ils l'appelèrent depuis la chaire : « Vous êtes attristés par le jugement et l'arbitrage reçus ; il n'y a pas de jugement autre que le jugement de Dieu », répondit-il, « j'attends le jugement de Dieu sur vous. » {cite:muruj-al-dhahab p.685}
+Ali sortit vers eux et se disputa avec eux, alors ils entrèrent à Koufa. Alors qu'ils l'appelaient depuis la chaire : « Tu es attristé par le procès et tu as accepté l'arbitrage ; il n'y a de jugement autre que celui de Dieu », répondit-il, « J'attends le jugement de Dieu sur toi. » {cite:muruj-al-dhahab p.685}
 
-Voir aussi [[group/khawarij|Kharijit]].
+Voir aussi [[group/khawarij|Kharijites]].
 
 ## Dans l'Encyclopédie du contenu islamique
-La carte Haruri est définie comme le groupe kharijite qui s'opposa à Ali ibn Abi Talib et se rebella lorsqu'il accepta l'arbitrage entre lui et Muawiya. Il est mentionné qu'ils furent nommés ainsi parce qu'ils se rencontrèrent après le retour d'Ali de Siffin dans un lieu près de Kufa appelé Harura, et ils étaient aussi appelés le peuple de Nahrawan parce qu'Ali s'y opposa, et le palais était leur slogan : « Il n'y a de punition que de la part d'Allah. » Il est également mentionné qu'ils étaient appelés Al-Wa'idiyah parce qu'ils disaient que les grands pécheurs seraient immortalisés dans le Feu. {cite:islamenc 109/10468}. Cette carte organise ce groupe en fonction de décisions prises d'un point de vue sunnite salafiste critique ; la carte est associée à la carte et n'a pas été adoptée par le musée, ni rapportée ici. {cite:islamenc 109/10468}
+La carte Haruri est définie comme un groupe de Kharijites qui s'opposèrent à Ali ibn Abi Talib et se rebellèrent contre lui lorsqu'il accepta l'arbitrage entre lui et Muawiya. Il est mentionné qu'ils furent ainsi nommés parce qu'ils se sont rencontrés après son retour de Siffin dans un lieu près de Kufa appelé Harura, et ils étaient aussi appelés le peuple de Nahrawan parce qu'Ali les combattait là-bas, et que le tribunal était leur slogan : « Il n'y a de jugement qu'avec Allah. » Il est également mentionné qu'ils étaient appelés Al-Wa'idiyah parce qu'ils disaient que le coupable d'un péché grave serait immortalisé dans le Feu. {cite:islamenc 109/10468}. La carte gouverne ce groupe sur la base de décisions émises d'un point de vue critique salafiste sunnite ; elle est attribuée à la carte et non adoptée par le musée, et n'est pas rapportée ici. {cite:islamenc 109/10468}

@@ -2,13 +2,13 @@
 id: work/islamenc-dawa-leaflet-36051
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/islamenc-dawa-leaflet-36051.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/work/islamenc-dawa-leaflet-36051.md}
 ---
 
 
 ## Résumé
-Un article de da'wah dans l'Encyclopédie du contenu islamique intitulé « Un bref traité sur l'islam tel que présenté dans le Coran et la Sunna du Prophète » définit l'islam comme le message d'Allah à tous les peuples et complète les messages des prophètes précédents. L'écrit affirme que les religions des prophètes ne font qu'une et que leurs lois sont différentes, et qu'elles appellent à croire en Allah, le Créateur, le Fournisseur, et dignes d'adoration seul. Cela vient du discours de da'wah de l'encyclopédie avec sa propre voix, et non des paroles du musée. {cite:islamenc 113/36051}
+Un billet de da'wah dans l'Encyclopédie du contenu islamique intitulé « Un bref traité sur l'islam tel que présenté dans le Saint Coran et la Sunnah prophétique » définit l'islam comme le message de Dieu à tous et comme complément aux messages des prophètes précédents. Il affirme que la religion des prophètes est une seule et que leurs lois diffèrent, et qu'ils ont appelé à croire en Allah, le Créateur, le Fournisseur, et digne d'adoration seul. Cela provient du discours de la Da'wah de l'encyclopédie dans sa propre voix, et non des mots du musée. {cite:islamenc 113/36051}
 
 ## Dans l'Encyclopédie du contenu islamique
-Une publication de da'wah dans l'Encyclopédie du contenu islamique intitulée « Un bref traité sur l'islam tel que présenté dans le Coran et la Sunna des Prophètes » définit l'islam comme le message de Dieu à tous les peuples et complète les messages des prophètes précédents. Elle affirme que les religions des prophètes ne font qu'une, que leurs lois sont différentes, et qu'elles appellent à la croyance en Allah, le Créateur, le Fournisseur, qui est digne d'adoration seul. Cela provient du discours prêchant par la voix propre de l'encyclopédie, et non d'une déclaration muséale, et le musée n'a pas ajouté de présentation académique indépendante sur ce sujet. {cite:islamenc 113/36051}
+Une publication de da'wah dans l'Encyclopédie du contenu islamique intitulée « Un bref traité sur l'islam tel que présenté dans le Saint Coran et la Sunnah prophétique » définit l'islam comme le message de Dieu à tous les peuples et un complément aux messages des prophètes précédents. Elle affirme que la religion des prophètes est unique, que leurs lois diffèrent, et qu'ils ont appelé à croire en Allah, le Créateur, le Fournisseur, digne d'adoration seul. Cela provient du discours de Da'wah de l'encyclopédie à sa propre voix, et non de la déclaration du musée, et le musée n'a pas encore ajouté de présentation académique indépendante sur le sujet. {cite:islamenc 113/36051}
