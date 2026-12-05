@@ -2,12 +2,15 @@
 id: passage/muwatta-7-1324
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-7-1324.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-7-1324.md}
 ---
 
 ## Özet
 Malik, Ebu Huraira'dan Ebu Zinad'dan Al-Araj'dan rivayet eder ki, Allah'ın Resulü şöyle demiştir: Ruhumun elinde olan Allah aracılığıyla Allah yolunda savaşmak ve öldürülmek isterdim, sonra yaşarım ve öldürülürüm. Ebu Huraira derdi ki, 'Allah'a üç kez şahit olurum.' {cite:muwatta-maruf-1997 p.592}
 
 ## Müzedeki konumu
-Al-Muwatta, yani Cihad Kitabı [[passage/muwatta-kitab-07-jihad|kapsamındadır]]. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/abu-hurayra|Ebu Hureyre]], [[person/abu-al-zinad|Abdullah ibn Dhakwan Ebu]] Zinad ve [[person/abd-al-rahman-ibn-hurmuz-al-araj|Abdülrahman ibn Hurmuz Al Araj'dan bahseder. Ayrıca]] cihat [[practice/jihad|ve]] iki tanıklık [[concept/shahada|bölümlerine dayanır]].
+içine girer [[passage/muwatta-kitab-07-jihad|El-Muwatta, Cihad Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abu-hurayra|Abu Huraira]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/abd-al-rahman-ibn-hurmuz-al-araj|abd al rahman ibn hurmuz al araj]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/jihad|jihad]]، و [[concept/shahada|İki sertifika]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1324 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1324} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1324}

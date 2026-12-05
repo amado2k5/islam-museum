@@ -2,12 +2,15 @@
 id: passage/muwatta-6-1157
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-6-1157.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-6-1157.md}
 ---
 
 ## Özet
-Malik, Hişam ibn Urve'den, babasından rivayetle, Muzdalifa gecesinde şafak sökmeden Arafat'ta bulunmayan kimsenin Hac ibadetini yerine getirmediğini, o gece şafak sökmeden Arafat'ta bulunan kimsenin ise Hac ibadetini yerine getirmiş sayıldığını nakletmiştir. {cite:muwatta-maruf-1997 p.523}
+Malik, babasından Hisham ibn Urve'den rivayet eder ki, Muzdalifah gecesi Fajr'u yakalayan ve Arafa'da durmayan Hacı kaçırmıştır ve o gece şafak öncesi Erafah'ta duran kişi Hac'a ulaşmıştır. {cite:muwatta-maruf-1997 p.523}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-06-hajj|Hac Kitabı El-Muvatta]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/hisham-ibn-urwa|Hişam ibn Urve]], [[person/urwa-ibn-al-zubayr|Urve ibn el-Zübeyr]] ve [[place/arafat|Arafat]]'tan bahsediliyor. [[practice/hajj|Hac]] ile ilgili bölümler için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-06-hajj|El-Muvatta, Hac Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/urwa-ibn-al-zubayr|Urva bin el-Zubeyr]]، و [[place/arafat|Arafat]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/hajj|Hac]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1157 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1157} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1157}

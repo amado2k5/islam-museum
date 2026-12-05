@@ -2,12 +2,15 @@
 id: passage/muwatta-6-1205
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-6-1205.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-6-1205.md}
 ---
 
 ## Özet
-Malik şöyle diyor: Kimse, namaz kılmadan önce dinlenme yerini kapatmışsa oradan geçmemelidir; namaz vakti dışında oradan geçerse, namaz vakti gelinceye kadar orada durmalı, sonra da dilediği gibi namaz kılmalıdır; çünkü Allah'ın Resulü'nün orada dinlendiğini işitmiştir. {cite:muwatta-maruf-1997 p.541}
+Malik, düğün mekanı kapalıysa kimsenin oradan geçmemesi gerektiğini, namaz zamanı dışında geçiyorsa namaz geçerli olana kadar ayakta durması ve ardından istediği gibi namaz kılması gerektiğini söyler; çünkü Allah'ın Elçisi onunla evlendiği bildirilmiştir. {cite:muwatta-maruf-1997 p.541}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-06-hajj|Hac Kitabı El-Muvatta]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[place/dhu-al-hulayfa|Zilhuleyfah]]'tan bahsediliyor. [[practice/salah|Dua]] ile ilgili bölümler için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-06-hajj|El-Muvatta, Hac Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[place/dhu-al-hulayfa|Dhu al-Hulayfah]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1205 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1205} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1205}

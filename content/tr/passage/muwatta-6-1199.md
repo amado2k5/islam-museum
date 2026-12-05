@@ -2,12 +2,15 @@
 id: passage/muwatta-6-1199
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-6-1199.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-6-1199.md}
 ---
 
 ## Özet
-Malik'e Mekke halkının Arafat ve Mina'daki namazı ve Hac liderinin Mekke'li olması durumunda namazı hakkında soru soruldu. Şöyle dedi: Mekke halkı Arafat ve Mina'da kaldıkları süre boyunca ikişer rekat namaz kılarlar, Mekke'ye dönene kadar namazı kısaltırlar. Hac lideri Mekke'li ise Arafat'ta ve Mina günlerinde namazı kısaltır. Mina veya Arafat'ta daimi ikamet edenler ise ikamet ettikleri yerde tam namaz kılarlar. {cite:muwatta-maruf-1997 p.539}
+Malik'e, Mekke halkının Arafat ve Mina'daki duaları ve hacının komutanı olup olmadığı soruldu. Şöyle dedi: Mekke halkı, her biri iki rekat tuttukları sürece Arafah ve Mina'da namaz kılar; namazı kısaltarak Mekke'ye dönerler. Ve eğer hacı Mekke'den ise, Arafah'ta ve Mina'nın günlerinde namazı kısaltır. Mina veya Arafat'ta sakin olarak yaşayanlar ise namazını yaşadıkları yerde tamamlarlar. {cite:muwatta-maruf-1997 p.539}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-06-hajj|, Hac Kitabı olan El-Muvatta'da]] yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta'dır]]. [[place/arafat|Arafat]], [[place/mina|Mina]] ve [[place/mecca|Mekke'den]] bahseder. [[practice/salah|Namazla]] ilgili bölümlerin temelini oluşturur.
+içine girer [[passage/muwatta-kitab-06-hajj|El-Muvatta, Hac Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[place/arafat|Arafat]]، و [[place/mina|Mona]]، و [[place/mecca|Mekke]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1199 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1199} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1199}
