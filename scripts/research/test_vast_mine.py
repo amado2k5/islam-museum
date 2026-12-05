@@ -1061,6 +1061,16 @@ class TestRelations(unittest.TestCase):
         with patch.object(M, "xcheck_sentences", return_value=None):
             self.assertEqual(M.check_relation_support({"text": self.TEXT}, "حمد الخطابي", [r], fun, drops), [])
 
+    def test_same_work_title_on_independent_workers_keeps_authors_distinct(self):
+        first = M.authored_work_slug("ديوان شعر", "person/poet-one", set())
+        second = M.authored_work_slug("ديوان شعر", "person/poet-two", set())
+        self.assertNotEqual(first, second)
+        self.assertEqual(first, M.authored_work_slug("ديوان شعر", "person/poet-one", set()))
+        long_title = "شرح " * 30
+        self.assertNotEqual(M.authored_work_slug(long_title, "person/one", set()),
+                            M.authored_work_slug(long_title, "person/two", set()))
+        self.assertNotEqual(first, M.authored_work_slug("ديوان شعر", "person/poet-one", {"work/" + first}))
+
     def test_an_authored_title_that_is_not_in_the_museum_becomes_a_work_stub(self):
         import collections
         text = "## حمد الخطابي\nمن أهل بست: له (معالم السنن - ط) مجلدان، في شرح\nسنن أبي داود."

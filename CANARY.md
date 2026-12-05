@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- New mined work identifiers include their author’s identity, preventing different poets’ identically titled collections from receiving the same ID across workers.
 - The relation audit now distinguishes supported candidates from emitted edges in saved worker output and records the oversized-window assembly limitation.
 - Engineering notes specify future Archnet and EAMENA adapters: evidence fields, access restrictions, proposed request limits and stop rules. No crawler or harvesting is enabled.
 - The packet checker now accepts Arabic-first prose and reports missing translations as debt, matching the founder’s 2 December rule; citation and content-safety errors still block a packet.
