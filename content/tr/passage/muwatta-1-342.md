@@ -2,12 +2,15 @@
 id: passage/muwatta-1-342
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-342.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-342.md}
 ---
 
 ## Özet
-Malik, İbn Şihab'dan, o da Sa'id ibn el-Musayyab'dan, o da Ebu Hurayra'dan rivayetle, cemaat namazının tek başına namazdan üstünlüğü bölümünde şöyle nakletmiştir: Peygamberimiz bize cemaat namazının tek başına namazdan yirmi beş kat daha üstün olduğunu bildirmiştir. Araştırmacı, bu hadisi Malik'in sahabelerinin rivayet zincirleriyle Müslim (2/121), Tirmizi (216), Nesai (2/103), İbn Hibban, Ahmed ve Şafiî'nin hadis külliyatlarına dahil etmiştir. İbn Abdülberr'in, tüm ravilere göre bu rivayet zinciriyle el-Muvatta'da bulunduğunu ve bazılarının bunu Malik'ten, el-Zuhri'den, Ebu Seleme'den, el-Şafii ve Rav'dan, Malik'ten, Ebu el-Zinad'dan ve el-A'raj'dan rivayet ettiğini söylediğini aktarıyor (el-Tamhid 6/316). {cite:muwatta-maruf-1997 p.188} {cite:muwatta-maruf-1997 p.189}
+Malik, bunu Ebu Hureyre'den Seyid bin Musayyib'den İbn Şihab'dan, cemaat namazının benzersiz namaza üstün erdemi üzerine olan bölümde anlatır: Peygamber, cemaat namazının yirmi beş parçadan oluşan tek namazdan daha iyi olduğunu bildirmiştir. Ayrıca el-Muhaqqiq tarafından Müslüman (2/121), el-Tirmidi (216), el-Nasa'i (2/103), İbn Hibben, Ahmed ve el-Şafi'i tarafından Malik'in sahabelerinin zincirleri arasında aktarılır. İbn Abdülbarr'dan bildirilir ki, bu zincir Muwatta'da tüm rivayetçiler arasında bulunur ve bazıları bunu Ebu Selama'dan el-Zürhi'den Malik'ten, el-Şafii ve Ruh ise Malik'ten Ebu el-Zinad'dan (Al-Tamhid 6/316) anlatmıştır. {cite:muwatta-maruf-1997 p.188} {cite:muwatta-maruf-1997 p.189}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/muhammad|Muhammed]], [[person/abu-hurayra|Ebu Hurayra]], [[person/said-ibn-al-musayyab|Sa'id ibn el-Musayyab]] ve [[person/muhammad-ibn-shihab-al-zuhri|Muhammed ibn Şihab el-Zuhri]]'den bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.342'dir. {cite:muwatta-maruf-1997 1.342} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.342}

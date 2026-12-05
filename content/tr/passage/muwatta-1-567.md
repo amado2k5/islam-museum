@@ -2,12 +2,15 @@
 id: passage/muwatta-1-567
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-1-567.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-567.md}
 ---
 
 ## Özet
-Malik'in Yahya ibn Sa'id'den rivayet ettiği bir mesajda, Peygamber'in Allah'a övgüyle başlayan ve En'[[passage/quran-6-96|Suresi 96'da bulunan açıklamalara yakın bir dua]] ettiğini duymuştur; sonra borcunu ödemesini, yoksulluktan kurtarmasını ve işitmesi, görüşü ve gücüyle ona zevk vermesini istediğini söylemiştir. Doğrulayıcı, 'Waquni' el yazmasında bunu Malik Ebu Musab ve Suveyd'den rivayet ettiğini, İbn Ebi Şeybah'ın (10/209) ise Ebu Halid el-Ahmar'dan, Yahya ibn Sa'id'den Müslim ibn Yesar'dan rivayet ettiğini belirtir; Müslüman ibn Yasar şöyle demiştir: Peygamber'in duaları arasındaydı, o ise mursaldı, yani Müslüman ibn Yasar bir Tabiydi. {cite:muwatta-maruf-1997 p.292}
+Malik'in Yahya bin Saeed'den aktardığı bir haberde, Peygamber'in Tanrı'ya övgüyle başlayan ve An'Suresindekilere yakın betimlemelerle başlayan bir dua ettiğini duymuştur. [[passage/quran-6-96|Al-An'96]] Sonra borcunu ödemesini, yoksulluktan kurtarmasını ve işitme, görme ve davasında güç kazandırmasını ister. Doğrulayıcı, 'Waquni' el yazmasında bunu Malik Abu Mus'ab ve Suwayd'den anlattığını, İbn Ebi Şeybe'nin (10/209) ise Ebu Halid el-Ahmar'dan, Müslim ibn Yesar'dan Yahya ibn Sa'id'den rivayet ettiğini belirtir; Müslim ibn Yasar şöyle demiştir: Peygamber'in duaları arasındaydı ve o bir mursaldı, dolayısıyla Müslüman ibn Yasar bir Tabidir. {cite:muwatta-maruf-1997 p.292}
 
 ## Müzedeki konumu
-Muwatta, yani Namaz Kitabı [[passage/muwatta-kitab-01-salat|'nda yer]] almaktadır. Kaynağı [[work/muwatta-malik|Muwatta]]'dır. [[person/muhammad|Muhammed]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]] ve [[person/muslim-ibn-yasar|Muslim ibn Yasar]]'dan bahseder. Ayrıca dua [[practice/dua|bölümlerinde de üzerine inşa]] edilmiştir.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/muslim-ibn-yasar|Müslüman bin Yasar]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/dua|dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.567'dir. {cite:muwatta-maruf-1997 1.567} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.567}

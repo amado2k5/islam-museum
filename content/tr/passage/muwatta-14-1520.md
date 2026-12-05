@@ -2,12 +2,15 @@
 id: passage/muwatta-14-1520
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/passage/muwatta-14-1520.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-14-1520.md}
 ---
 
 ## Özet
 Malik, Ebu Huraira'dan Al-Araj'dan Ebu el-Zinad'dan Allah'ın Elçisi şöyle demiştir: Bir kadını babasının teyzesiyle ya da bir kadın ile annesinin teyzesi arasında birleştirmemelidir. {cite:muwatta-maruf-1997 p.38}
 
 ## Müzedeki konumu
-Muwatta, yani Evlilik Kitabı [[passage/muwatta-kitab-14-nikah|kapsamındadır. Kaynağı]] Al-Muwatta [[work/muwatta-malik|'dır]]. Abdullah ibn Dhakwan Abu al-Zinad [[person/abu-al-zinad|, Abd]] al Rahman ibn Hurmuz Al Arac [[person/abd-al-rahman-ibn-hurmuz-al-araj|ve]] Abu Huraira [[person/abu-hurayra|'dan bahseder. Ayrıca Nikah]] bölümlerinde de üzerine inşa [[concept/nikah|edilmiştir]].
+içine girer [[passage/muwatta-kitab-14-nikah|Al-Muwatta, Evlilik Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/abd-al-rahman-ibn-hurmuz-al-araj|abd al rahman ibn hurmuz al araj]]، و [[person/abu-hurayra|Abu Huraira]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/nikah|nikah]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1520 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1520} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1520}

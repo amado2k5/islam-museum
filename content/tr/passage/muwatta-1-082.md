@@ -2,12 +2,15 @@
 id: passage/muwatta-1-082
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-082.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-082.md}
 ---
 
 ## Özet
-Malik'in, Sa'id ibn 'Abd al-Rahman ibn Ruqaysh'tan rivayet ettiği, çorapların üzerinden silme ile ilgili rivayetler bölümündeki bir rivayette şöyle denmektedir: Enes ibn Malik Kuba'ya gitti ve idrarını yaptı, sonra kendisine su getirildi ve abdest aldı, yüzünü ve dirseklerine kadar ellerini yıkadı, başını sildi ve çoraplarının üzerinden sildi, sonra mescide gitti ve namaz kıldı. Araştırmacı, 'Abd al-Razzaq ve İbn Abi Şeybe'nin bunu Enes'ten 'Asim al-Ahwal'ın rivayet zinciriyle naklettiğini belirtmektedir. {cite:muwatta-maruf-1997 p.78}
+Malik'in Sa'id ibn Abd al-Rahman ibn Ruqaysh'tan aktardığı bir haber, çorapların silinmesiyle ilgili bölümde: Anas ibn Malik, Quba'nın Kuba'ya gelip ayaklarını ıslattığını gördü, sonra su getirdi ve destmem yaptı. Yüzünü ve ellerini dirseklerine kadar yıkadı, başını sildi ve çorapların üzerine sildi, sonra camiye gelip namaz kaldı. Doğrulayıcı, Abd al-Razzaq ve İbn Abi Şeybe'nin bunu Anas'tan Asim al-Ahwal zinciri aracılığıyla anlattığını belirtir. {cite:muwatta-maruf-1997 p.78}
 
 ## Müzedeki konumu
-Bu metin [[passage/muwatta-kitab-01-salat|El-Muvatta, Dua Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/anas-ibn-malik|Enes ibn Malik]], [[person/said-ibn-abd-al-rahman-ibn-ruqaysh|Sa'id ibn Abdül-Rahman ibn Rukayş]], [[place/quba|Kuba]] ve [[building/masjid-quba|Kuba Camii]]'den bahsetmektedir. [[practice/wudu|Abdest]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/anas-ibn-malik|Anas bin Malik]]، و [[person/said-ibn-abd-al-rahman-ibn-ruqaysh|said ibn abd al rahman ibn ruqaysh]]، و [[place/quba|Kubbeler]]، و [[building/masjid-quba|Quba Camii]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/wudu|wudu]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.82'dir. {cite:muwatta-maruf-1997 1.82} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.82}

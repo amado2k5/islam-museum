@@ -2,12 +2,15 @@
 id: passage/muwatta-1-207
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-207.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-207.md}
 ---
 
 ## Özet
-Akşam ve yatsı namazlarında okuma bölümündeki ilk hadis. Yahya, Malik'ten, o da İbn Şihab'dan, o da Muhammed ibn Cübeyr ibn Mut'im'den, o da babası Cübeyr ibn Mut'im'den rivayetle, Peygamber'in akşam namazında Tur Suresi'ni okuduğunu işittiğini nakletmiştir. Araştırmacı, bu hadisi Buhari (765), Müslim (2/41), Ebu Davud (811), Nesai (2/169), İbn Huzeyme ve Ahmed'in hadis külliyatlarına, Malik'in sahabelerinin rivayet zincirleri aracılığıyla dahil etmiş ve Temhid'e (9/145) atıfta bulunmuştur. {cite:muwatta-maruf-1997 p.128}
+Magrib ve İşa'daki ayet ayeti üzerine ilk hadis. Yahya, Malik'ten İbn Şihab'dan, babası Cubeyr ibn Mut'im'den ve Peygamber'in Mağrip namazı sırasında At-Tur suresini dinlediğini anlatır. Ayrıca Muhakkiq tarafından El-Buhari'de (765), Müslüman (2/41), Ebu Davud (811), Nasa'i (2/169), İbn Huzeyme ve Ahmad'da Malik'in sahabelerinin zincirlerinden ve El-Temhid'den (9/145) anılır. {cite:muwatta-maruf-1997 p.128}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/muhammad|Muhammed]], [[person/jubayr-ibn-mutim|Cübeyr ibn Mutim]], [[person/muhammad-ibn-jubayr-ibn-mutim|Muhammed ibn Cübeyr ibn Mutim]] ve [[person/muhammad-ibn-shihab-al-zuhri|Muhammed ibn Şihab el-Zuhri]]'den bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/jubayr-ibn-mutim|Jubeir bin Mut'im]]، و [[person/muhammad-ibn-jubayr-ibn-mutim|muhammad ibn jubayr ibn mutim]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.207'dir. {cite:muwatta-maruf-1997 1.207} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.207}

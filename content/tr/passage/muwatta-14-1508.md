@@ -2,12 +2,15 @@
 id: passage/muwatta-14-1508
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-14-1508.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-14-1508.md}
 ---
 
 ## Özet
 Malik, İbn Şihab'dan Zeyd ibn Tebit'in şöyle dediğini anlatır: Eğer bir adam karısıyla birlikte içeri girer ve perdeler üzerlerine çekilirse, çeyiz zorunlu olur. {cite:muwatta-maruf-1997 p.33}
 
 ## Müzedeki konumu
-Muwatta, yani Evlilik Kitabı [[passage/muwatta-kitab-14-nikah|'nda yer]] almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]] ve [[person/zayd-ibn-thabit|Zayd ibn Thabit]]'ten bahseder. Ayrıca nikah [[concept/nikah|bölümlerinde de buna dayanmaktadır]].
+içine girer [[passage/muwatta-kitab-14-nikah|Al-Muwatta, Evlilik Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]]، و [[person/zayd-ibn-thabit|Zaid bin Thabit]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/nikah|nikah]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1508 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1508} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1508}

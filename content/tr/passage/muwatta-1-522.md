@@ -2,12 +2,15 @@
 id: passage/muwatta-1-522
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-522.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-522.md}
 ---
 
 ## Özet
-Kıbleye tükürmenin yasaklanması bölümündeki ilk hadis. Yahya, Malik'ten, o da Nafi'den, o da Abdullah ibn Umar'dan rivayet etmiştir: Peygamber, kıble duvarında tükürük gördü ve onu kazıdı. Sonra insanlara dönerek şöyle buyurdu: "Sizden biri namaz kılarken önüne tükürmesin, çünkü namaz kılarken Allah onun önündedir." Araştırmacı, bu hadisi Buhari (406), Müslim (2/75), Nesai (2/51), Ahmed, Ebu Evane, Bağavi ve Beyhaki'nin derlemelerine, Malik'in sahabelerinin rivayet zincirleriyle dahil etmiş ve Temhid'e (14/154) atıfta bulunmuştur. {cite:muwatta-maruf-1997 p.270}
+Kıblede tükürmenin yasaklanmasıyla ilgili bölümdeki ilk hadis. Yahya, bunu Abdullah ibn Ömer'den Nafi'den Malik'ten rivayet eder: Peygamber, kıblenin duvarında tükürük gördü, ovuşturdu, sonra halka döndü ve şöyle dedi: Eğer biriniz namaz kılıyorsa, yüzüne tükürmemeli, çünkü Allah namaz kılırken yüzünü öper. Ayrıca el-Muhakkiq tarafından el-Buhari (406), Muslim (2/75), el-Nasa'i (2/51), Ahmed, Ebu Awanah, al-Baghawi ve el-Bayhaki tarafından Malik'in sahabelerinin zincirlerinden ve el-Tamhid'den (14/154) bahseder. {cite:muwatta-maruf-1997 p.270}
 
 ## Müzedeki konumu
-Bu metin [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/muhammad|Muhammed]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]] ve [[person/nafi-mawla-ibn-umar|Nafi Mawla ibn Umar]]'dan bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.522'dir. {cite:muwatta-maruf-1997 1.522} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.522}

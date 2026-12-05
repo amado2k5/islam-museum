@@ -2,12 +2,15 @@
 id: passage/muwatta-1-428
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-428.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-428.md}
 ---
 
 ## Özet
-Namaz kılan bir kişinin önünden geçmenin caiz olup olmadığına dair bir rivayet: Malik, Ali ibn Abi Talib'in, namaz kılan bir kişinin önünden geçen hiçbir şeyin namazı geçersiz kılmadığını söylediğini işittiğini rivayet eder. Araştırmacı, bunu Malik'ten Ebu Mus'ab ve Suveyd'in rivayet ettiğini ve Abdül-Razzak ve el-Tahavi'nin de benzer bir ifadeyle, Ebu İshak el-Subey'i'den, el-Harith'ten, Ali'den ve İbn Abi Şeybe'den Katade aracılığıyla, Sa'id ibn el-Musayyab'dan, Ali ve Osman'dan çeşitli rivayet zincirleriyle naklettiğini belirtir. {cite:muwatta-maruf-1997 p.222}
+İbadetçinin önüne geçmesi için verilen bir rapor: Malik, Ali ibn Ebi Talib'in, ibadet edenin önünden geçen hiçbir şeyin duayı bölmediğini söylediğini duyduğunu anlatır. Doğrulayıcı, bunu Malik, Ebu Mus'ab ve Suveyd'den anlattığını, Abdülrezzak ve el-Tahavi'nin de aynı zincirlerle Ebu İshaq el-Suba'i'den el-Harit'ten, İbn Ebi Şeybe'nin ise Seyid bin el-Musayyib'den Ali ve Osman'dan aynı şekilde Katadah zinciri aracılığıyla dua ettiğini belirtir. {cite:muwatta-maruf-1997 p.222}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Dua Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]'ten bahsetmektedir. Ve [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.428'dir. {cite:muwatta-maruf-1997 1.428} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.428}
