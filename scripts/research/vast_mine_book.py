@@ -21,7 +21,10 @@ Two routes, one `mine` job (tools/mine_job.py in the private bridge), the same g
   python3 scripts/research/vast_mine_book.py ingest [--box name,...]
         copy packets from from-<box>/packets/ to prose-gaps/vast/packets/drafting/ (never to main); re-gate every sentence (quote still in the
         window text on the Mac, Qur'an text, honorifics, blocked organisation); an entity that fails is removed from the packet and listed in
-        exclusions; a record whose page is no longer thin is removed; existing prose is kept and the new sections appended; data/ gets the source
+        exclusions; a record whose page is no longer thin is removed; existing prose is kept and the new sections appended; data/ gets the source;
+        translation rows are appended to comms/translate-queue/{ur,tr,id,en}.tsv (one row per page per language, from Arabic; the Windows laptop
+        translates in Word, nothing here translates) and fr/es rows are held in <mine>/translation-pending.tsv until the English page exists
+  python3 scripts/research/vast_mine_book.py translation-release [--repo .]   queue the fr/es rows whose English page is now on origin/main
   python3 scripts/research/vast_mine_book.py report [--book b]      the funnel (windows -> entities -> linked -> drafted -> cross-checked -> packed) and the drop reasons
   python3 scripts/research/vast_mine_book.py questions <book>        identity questions of ambiguous entities as an ext_verify items.tsv for Gemini and ChatGPT
   python3 scripts/research/vast_mine_book.py firstpass <packet>      freeze the first-pass pass rate after the FIRST `ext_verify.py decide` (the auto-stop rule reads it)
@@ -503,7 +506,7 @@ def regate(pdir, repo="."):
     adds = {a["record"]: a["source"] for a in json.loads(src.group(1))} if src else {}
     for rid in ents:
         cls, slug = rid.split("/", 1)
-        for lang in ("ar", "en"):
+        for lang in ("ar",):
             nf = os.path.join(pdir, "files", "content", lang, cls, slug + ".md")
             ex = os.path.join(repo, "content", lang, cls, slug + ".md")
             if os.path.exists(nf) and os.path.exists(ex) and os.path.getsize(ex) > 0:
@@ -527,7 +530,89 @@ def regate(pdir, repo="."):
     return bad
 
 
-def ingest(boxes=None, repo="."):
+# ------------------------------------------------------------------ translation queue (founder rule, 5 Dec 2026: ALL translation is done in Word on the Windows laptop)
+QUEUE_DIR = lambda: os.path.join(BR, "comms", "translate-queue")
+QUEUE_HEAD = "seq\tpart\tclass\tslug\treason\tsource_path\ttarget_path\tsource_bytes"
+FROM_AR = ("ur", "tr", "id", "en")           # Arabic is the source (doc 63: tr and id always; the laptop queue README: ur and en too)
+FROM_EN = ("fr", "es")                       # French and Spanish are translated from English, so queued only once the English page exists
+SACRED = ("passage", "practice", "question")  # doc 63: fr and es come from Arabic for these classes
+LANGS_DEBT = FROM_AR + FROM_EN
+
+
+def queue_rows(path, rows):
+    """Append rows (class, slug, reason, source_path, target_path, bytes) to comms/translate-queue/<lang>.tsv; a page already in the file is skipped."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    have, seq = set(), 0
+    if os.path.exists(path):
+        for l in open(path, encoding="utf8").read().splitlines()[1:]:
+            c = l.split("\t")
+            if len(c) >= 4:
+                have.add((c[2], c[3]))
+                seq = max(seq, int(c[0]) if c[0].isdigit() else 0)
+    new = [r for r in rows if (r[0], r[1]) not in have]
+    with open(path, "a", encoding="utf8") as f:
+        if not os.path.getsize(path) if os.path.exists(path) else True:
+            f.write(QUEUE_HEAD + "\n")
+        for r in new:
+            seq += 1
+            f.write("\t".join([str(seq), "A-prose", r[0], r[1], r[2], r[3], r[4], str(r[5])]) + "\n")
+    return len(new)
+
+
+def pending_path():
+    return os.path.join(MINE, "translation-pending.tsv")
+
+
+def queue_translation(pdir, repo="."):
+    """One row per page per language for every entity of an ingested packet. ur, tr, id and en (from Arabic) go to the laptop queue at once;
+    fr and es (from English) wait in <mine>/translation-pending.tsv until the English page is on origin/main. Nothing is translated here."""
+    ents = json.loads(re.search(r"^entities: (\[.*\])", open(os.path.join(pdir, "manifest.yaml"), encoding="utf8").read(), re.M).group(1))
+    out = {l: [] for l in LANGS_DEBT}
+    pend = []
+    for rid in ents:
+        cls, slug = rid.split("/", 1)
+        src = "content/ar/%s/%s.md" % (cls, slug)
+        f = os.path.join(pdir, "files", src)
+        size = os.path.getsize(f) if os.path.exists(f) else 0
+        for lang in FROM_AR:
+            tgt = "content/%s/%s/%s.md" % (lang, cls, slug)
+            out[lang].append((cls, slug, "stale" if os.path.exists(os.path.join(repo, tgt)) else "missing", src, tgt, size))
+        for lang in FROM_EN:
+            tgt = "content/%s/%s/%s.md" % (lang, cls, slug)
+            if cls in SACRED:
+                out[lang].append((cls, slug, "stale" if os.path.exists(os.path.join(repo, tgt)) else "missing", src, tgt, size))
+            else:
+                pend.append((lang, cls, slug, size))
+    n = {l: queue_rows(os.path.join(QUEUE_DIR(), l + ".tsv"), r) for l, r in out.items() if r}
+    if pend:
+        os.makedirs(MINE, exist_ok=True)
+        have = set(open(pending_path(), encoding="utf8").read().splitlines()) if os.path.exists(pending_path()) else set()
+        with open(pending_path(), "a", encoding="utf8") as g:
+            for r in pend:
+                line = "\t".join(map(str, r))
+                if line not in have:
+                    g.write(line + "\n")
+    return n
+
+
+def release_fr_es(repo="."):
+    """Queue fr and es rows for pages whose English page now exists (the checkout is origin/main); returns {lang: rows appended}."""
+    if not os.path.exists(pending_path()):
+        return {}
+    keep, rows = [], {l: [] for l in FROM_EN}
+    for line in open(pending_path(), encoding="utf8").read().splitlines():
+        lang, cls, slug, size = line.split("\t")
+        en = os.path.join(repo, "content", "en", cls, slug + ".md")
+        if os.path.exists(en):
+            tgt = "content/%s/%s/%s.md" % (lang, cls, slug)
+            rows[lang].append((cls, slug, "stale" if os.path.exists(os.path.join(repo, tgt)) else "missing", "content/en/%s/%s.md" % (cls, slug), tgt, os.path.getsize(en)))
+        else:
+            keep.append(line)
+    open(pending_path(), "w", encoding="utf8").write("".join(l + "\n" for l in keep))
+    return {l: queue_rows(os.path.join(QUEUE_DIR(), l + ".tsv"), r) for l, r in rows.items() if r}
+
+
+def ingest(boxes=None, repo=".", push=False):
     dest = os.path.join(PACKETS, "drafting")
     os.makedirs(dest, exist_ok=True)
     n = 0
@@ -541,7 +626,13 @@ def ingest(boxes=None, repo="."):
         shutil.copytree(pdir, target)
         bad = regate(target, repo)
         n += 1
-        print("ingested %s (from %s): %d entities removed by the Mac re-gate %s" % (os.path.basename(pdir), box, len(bad), bad or ""))
+        q = queue_translation(target, repo)
+        print("ingested %s (from %s): %d entities removed by the Mac re-gate %s; translation rows queued %s" % (os.path.basename(pdir), box, len(bad), bad or "", q))
+    rel = release_fr_es(repo)
+    if rel:
+        print("fr/es rows released (English page now exists):", rel)
+    if push and os.path.isdir(QUEUE_DIR()):
+        bridge_commit(["comms/translate-queue"], "translate-queue: rows for %d mined packets" % n)
     print("%d packets copied to %s (never to main)" % (n, dest))
     return n
 
@@ -556,7 +647,7 @@ def report(book=None):
             drops["%s: %s" % (d["stage"], d["reason"].split(":")[0])] += 1
     order = ["windows", "windows_ocr_unreadable", "windows_blocked", "entities_extracted", "facts_extracted", "facts_gate_pass", "entities_gate_pass", "link_match",
              "link_new", "link_ambiguous", "entities_not_thin", "entities_to_draft", "sentences_drafted_ar", "sentences_gate_pass_ar", "sentences_xcheck_pass_ar",
-             "sentences_drafted_en", "sentences_gate_pass_en", "sentences_xcheck_pass_en", "entities_ready"]
+             "entities_ready"]
     packed = len({os.path.basename(x) for x in packet_dirs() + glob.glob(os.path.join(BR, "from-*", "packets", "vastminer-*"))})
     lines = ["funnel (%d window results%s):" % (len(res), " of " + book if book else "")]
     lines += ["  %-28s %d" % (k, fun[k]) for k in order if k in fun]
@@ -625,6 +716,8 @@ def main(argv=None):
     g = sub.add_parser("ingest")
     g.add_argument("--box", default="")
     g.add_argument("--repo", default=".")
+    g.add_argument("--push", action="store_true")
+    sub.add_parser("translation-release").add_argument("--repo", default=".")
     r = sub.add_parser("report")
     r.add_argument("--book")
     qs = sub.add_parser("questions")
@@ -642,7 +735,9 @@ def main(argv=None):
     elif a.cmd == "queue":
         queue_cmd(a.book, a.box, a.source, a.ref, a.limit_windows, a.max_windows, a.push)
     elif a.cmd == "ingest":
-        ingest([b for b in a.box.split(",") if b], a.repo)
+        ingest([b for b in a.box.split(",") if b], a.repo, a.push)
+    elif a.cmd == "translation-release":
+        print(release_fr_es(a.repo))
     elif a.cmd == "report":
         report(a.book)
     elif a.cmd == "questions":
