@@ -2,44 +2,47 @@
 id: person/al-tirmidhi-muhammad-ibn-isa
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/person/al-tirmidhi-muhammad-ibn-isa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/person/al-tirmidhi-muhammad-ibn-isa.md}
 ---
 ## Özet
-Muhammed ibn İsa ibn Surah el-Sulami el-Bughi, Oxus Nehri kıyısındaki Tirmizi'den bir hadis âlimiydi. "El-Cami' el-Sahih" olarak bilinen Sunan el-Tirmizi adlı eseri derlemiştir. Hicri 209 yılında (Miladi 824) doğmuş ve Hicri 279 yılında (Miladi 892) vefat etmiştir. {cite:mawsuat-a3lam-ulama-adaba p.450}
+Muhammed bin İsa ibn Sure'si el-Sulami el-Bughi, Cihun Nehri üzerindeki Termezh'den bir hadis âlimidir. 'El-Cemi' el-Sahih' adlı eserin yazarıdır, yani Sunan el-Tirmidhi. 209 Hicri (824 M) yılında doğmuş ve 279 Hicri (892 M.S.) yılında vefat etmiştir. {cite:mawsuat-a3lam-ulama-adaba p.450}
 
 
-## Yaşam ve Seyahat
-İslam Ansiklopedisi, ikinci baskısında Ebu İsa Muhammed ibn Surah el-Tirmizi'yi büyük hadis derleyicilerinden biri ve altı şeriat hadis külliyatından birinin yazarı olarak sunmaktadır [[concept/kutub-al-sitta|. Ansiklopedide]], [[place/tirmidh|Tirmizi]] kasabası yakınlarında 210 Hicri/825 Miladi yılında doğduğu belirtilmektedir ; ancak yukarıdaki önceki biyografide doğum yılı 209 Hicri olarak verilmiştir, dolayısıyla doğum yılı iki kaynakta farklı kaydedilmiştir. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
+## Hayatı ve Yolculukları
+İslami Ansiklopedi, ikinci baskısında Ebu İsa Muhammed bin Tirmidi'yi büyük hadis âlimlerinden biri ve altı kitaptan birinin yazarı olarak sunar. [[concept/kutub-al-sitta|Altı Kitap]]. 210 Hicri / 825 yılında kasaba yakınlarında doğduğu belirtilir. [[place/tirmidh|Termez]]; ve yukarıdaki eski biyografide, 209 Hicri yılında doğduğu belirtildiği için, doğum yılı iki kaynak arasındaki farklılıklarla kaydedilmiştir. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
 
-Makalede, onun [[place/khurasan|Horasan]], [[place/iraq|Irak]] ve [[place/hijaz|Hicaz'da hadis arayışı içinde seyahat ettiği ve]] [[person/al-bukhari|Buhari'nin]] yanında eğitim görenler arasında olduğu belirtiliyor. Son yıllarında, aşırı ağlama nedeniyle kör olduğu ve 279 Hicri/892 Miladi yılında Tirmizi'de öldüğü rivayet ediliyor. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
+Makalede, hadisleri aramak için etrafta dolaştığı belirtiliyor [[place/khurasan|Horasan]] و [[place/iraq|Irak]] و [[place/hijaz|Hicaz]], ve onun da yanında eğitim aldığı kişiler arasındaydı [[person/al-bukhari|El-Buhari]]. İlerleyen yıllarında, aşırı ağlamaktan dolayı kör oldu ve 279 Hicri / 892 yılında Tirmidh'te öldü. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
 
-## Sahih Koleksiyonu
-[[work/jami-al-tirmidhi|El-Cami' el-Sahih"]] adlı eseriyle tanınır. Makalede, bu kitabın genellikle Buhari, [[person/muslim-ibn-al-hajjaj|Müslim]] ve [[person/abu-dawud-al-sijistani|Ebu Davud'un]] kitaplarından sonra dördüncü önemde kabul edildiği belirtiliyor. [[person/ahmad-muhammad-shakir|Ahmed Muhammed Şakir ve meslektaşlarının]] gözetiminde 1937 ile 1965 yılları arasında yayımlanan Kahire baskısında 3956 hadis bulunmaktadır. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
+## El-Cemi'l-Sahih
+Özellikle kitabıyla ünlendi [[work/jami-al-tirmidhi|El-Cemi'l-Sahih]]. Makale, bu kitabın genellikle El-Buhari ve [[person/muslim-ibn-al-hajjaj|Müslüman]] و [[person/abu-dawud-al-sijistani|Abu Davud]]. Ve denetlediği Kahire baskısında [[person/ahmad-muhammad-shakir|Ahmed Mohamed Shaker]] ve 1937 ile 1965 yılları arasında yayımlanan ve 3.956 yeni eser içeren meslektaşları da vardı. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
 
-Makalede, Tirmizi'nin, selefleri gibi, tek bir [[concept/isnad|rivayet yolunu paylaşan onlarca hadis içerdiği ve bunların yalnızca kendisine ait olduğu belirtiliyor. Bunlar]] [[person/jamal-al-din-al-mizzi|, Mizzi'nin]] Tuhfat [[work/tuhfat-al-ashraf|el-Eşref adlı eserinde]], yalnızca "ta" harfiyle işaretlenmiş olarak tespit edilebilir. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
+Makale, el-Tirmidi'nin de selefleri gibi onlarca hadise atıfta bulunduğunu ekliyor.[[concept/isnad|İletim Zincirleri]] Sadece bir yolu vardır ve bundan yalnızca O sorumludur. Ayırt edilebilir [[work/tuhfat-al-ashraf|Ashraf'ın Başyapıtı]] Ki [[person/jamal-al-din-al-mizzi|El-Mizzi]], ve sadece 'ta' harfini yerleştirir. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
 
-## Metodoloji ve Sebepler Kitabı
-Cami'nin sonuna eklenen ve makalede son derece önemli olarak nitelendirilen erken dönem teorik bir eser olan hadislerin gizli kusurları üzerine yazılmış olan [[work/kitab-al-ilal|Kusurlar Kitabı'nda]], Tirmizi hadisleri sınıflandırma yöntemini üç teknik terim kullanarak açıklamaktadır: [[concept/al-hadith-al-sahih|sağlam]], [[concept/al-hadith-al-hasan|iyi]] ve [[concept/al-hadith-al-gharib|nadir]] ; bu terimleri çoğu zaman çelişkili görünen bir şekilde bir araya getirmektedir. Yöntemi bazı eleştirilerle karşılanmış ve hadis âlimleri arasında şaşkınlığa yol açmıştır. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
+## Metodoloji ve Kötülükler Kitabı
+Koleksiyonun sonuna eklenmiş, makalede hadislerin gizli kusurları hakkında son derece önemli olarak tanımlanan erken dönem bir teorik çalışma bulunmaktadır; bu çalışma [[work/kitab-al-ilal|Kötülükler Kitabı]]. Eserde El-Tirmidi, hadisi üç teknik terimle sınıflandırma yöntemini açıklar: [[concept/al-hadith-al-sahih|doğru]] و [[concept/al-hadith-al-hasan|El-Hassan]] و [[concept/al-hadith-al-gharib|Yabancı]], ve sık sık bunları çelişkili görünen şekillerde birleştiriyordu. Yöntemi bazı eleştirilere maruz kaldı ve çağdaş hadis âlimleri arasında da kafa karışıklığına yol açtı. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
 
-Bu yanıtların ayrıntılı bir sunumu için makale, [[person/ibn-rajab|İbn Receb el-Hanbeli'nin]] [[work/sharh-ilal-al-tirmidhi|Tirmizi'nin İlal'ine ilişkin açıklamasına atıfta]] bulunmaktadır. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
+Bu yanıtların ayrıntılı bir görünümü için makale bir açıklamaya atıfta bulunuyor [[person/ibn-rajab|İbn Recep el-Hanbali]], yani [[work/sharh-ilal-al-tirmidhi|El-Tirmidi'nin Nedenlerinin Açıklaması]]. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
 
-## Erdemler
-Tirmizi ayrıca, Peygamberin sıfatlarıyla ilgili hadislerden oluşan ve [[work/al-shamail-al-muhammadiyya|Nitelikler Kitabı (el-Şemail) olarak bilinen bir derleme de yapmıştır. Makale, bunun]] [[person/muhammad-ibn-sad|İbn Sa'd'ın]] [[work/al-tabaqat-al-kubra-ibn-sad|Büyük Dersler (el-Tabakat el-Kübra) adlı eserindeki]] Muhammed biyografisinin son bölümünden esinlenilmiş olabileceğini öne sürmektedir. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
+## Özellikler
+El-Tirmidi ayrıca sadece Peygamber'in sıfatlarını ele alan bir hadis koleksiyonu derledi; bunlar şunlardır [[work/al-shamail-al-muhammadiyya|Özellikler Kitabı]]. Makale, muhtemelen Muhammed'in biyografisinin son bölümünün tarzında formüle edildiğini belirtiyor [[person/muhammad-ibn-sad|İbn Saad]] içinde [[work/al-tabaqat-al-kubra-ibn-sad|Büyük Katmanlar]]. {cite:encyclopaedia-of-islam-2 vol. 10 p. 579}
 
-## Takrib et-Tahzib'deki tercümesi
-İbn Hacer şöyle dedi: “El-Cami’”nin yazarı Muhammed ibn İsa ibn Sawrah ibn Musa ibn el-Dahhak el-Sulami el-Tirmizi, Ebu İsa, on ikinci kuşaktan imamlardan biriydi. Yetmiş dokuzuncu yılda vefat etti {cite:taqrib-al-tahdhib p.558}. El-Habubi, el-Haytham ibn Kulayb ve daha birçokları ondan rivayet etmiştir {cite:taqrib-al-tahdhib p.558}.
+## Taqrib-el-Tahdhib'deki biyografisi
+İbn Hacar şöyle dedi: Muhammed ibn İsa ibn Suresi ibn Musa ibn al-Dahhak el-Sulami el-Tirmidhi Ebu İsa, 'El-Cami'nin yazarı: on ikinci yıldan bir imam, yetmiş dokuzuncu yılda vefat etti. {cite:taqrib-al-tahdhib p.558}. Al-Haboubi, Al-Haytham bin Kulayb ve diğerleri ondan anlattı. {cite:taqrib-al-tahdhib p.558}.
 
 ## Genç ziyaretçiler için
-“Sünen el-Tirmizi” olarak da bilinen “El-Cami’” kitabının yazarı Ebu İsa el-Tirmizi, Müslümanlar arasında en ünlü hadis kitaplarından biridir. Hicri üçüncü yüzyılda yaşamış ve 279 Hicri yılında {cite:taqrib-al-tahdhib p.558} vefat etmiştir.
+'El-Cami' kitabının yazarı Ebu İsa el-Tirmidi, Sünan el-Tirmizhi olarak bilinir, Müslümanlar arasında en ünlü hadis kitaplarından biridir; üçüncü yüzyılda yaşamış ve 279 Hicri'de vefat etmiştir. {cite:taqrib-al-tahdhib p.558}.
 
 ## Araştırmacılar İçin Notlar
-- İncelik Yaklaşımı, Çeviri 6206 (Kitap Koleksiyonunun İncelenmesi, s. 558).
-- Yaklaşık olarak on ikinci sınıftan, yani üçüncü yüzyılın sonlarındaki imamlardan.
-- Yaklaşımda kullanılan isim "Bin Sawrah" ve sonunda nokta bulunan "Ra" harfidir; müze ve diğer kaynakların özetinde ise "Bin Surah" olarak geçmektedir.
+- Taqrib al-Tahdhib, biyografi 6206 (Kitaplar Koleksiyonu Özeti, s. 558).
+- "On ikinciden" yaklaşık kategoridir, yani üçüncü yüzyılın sonraki imamlarını ifade eder.
+- Soy bağlaması, müze özetinde 'bin Surah' ile rā' olarak rā' olarak adlandırılır; ayrıca başka yerlerde ān sūrah'tır.
 
 ## Biblissima referans dosyasında
-Fransız biblissima belgesi, bu bayrağı Q12215 tanımlayıcısı altında “Muhammed ibn İsa ibn Sawraẗ el-Tirmizi (0825-0892)” adıyla kaydetmiş ve belgede belirtildiği gibi doğum ve ölüm yıllarını içermektedir. {cite:biblissima Q12215}
+Fransızca referans dosyası Biblissima, bu bayrağı Q12215 kimliği altında "Muḥammad ibn ʿIsá ibn Sawraẗ al-Tirmiḏī (0825-0892)" adıyla kaydeder ve format, dosyada belirtilen doğum ve ölüm yıllarını içerir. {cite:biblissima Q12215}
 
 ## Oxford İslam Sözlüğü'nde
-Oxford İslam Sözlüğü, Sünni Müslümanların altı temel hadis külliyatından biri olan Sahih el-Tirmizi'nin derleyicisi el-Tirmizi'yi (ö. 892) tanıtıyor. Hadis külliyatı arayışı onu Horasan, Irak ve Hicaz'a götürdü. Hocaları arasında Ahmed ibn Hanbel, el-Buhari ve Ebu Davud el-Sijistani vardı. Giriş bölümünde, fıkıh, teoloji, ibadet, genel inançlar, edep, eğitim ve salih kişilerin öykülerini kapsayan, ancak hepsinin günümüze ulaşmadığı birçok eserin ona atfedildiği belirtiliyor. Kitabı, Sahih Müslim ve Sahih el-Buhari'ye göre daha az hadis içeriyor, ancak daha az tekrar ve daha geniş bir ravi yelpazesi sunuyor. Ayrıca, rivayet zincirleri, düşünce ekolleri arasındaki ayrışma noktaları ve çağının entelektüel ve pratik akımları hakkındaki notlarını da içeriyor. {cite:oxford-dictionary-of-islam e2387}
+Oxford İslam Sözlüğü, Ehl-sünnet tarafından benimsenen altı hadis derlemesinden biri olan Sahih al-Tirmidhi'nin derleyicisi el-Tirmidhi'yi (ö. 892) sunar. Horasan, Irak ve Hicaz için rivayet koleksiyonuna öncülük etti; hocaları arasında Ahmed ibn Hanbal, el-Buhari ve Ebu Davud el-Sicîstani vardı. Girişte, kendisine atfedilen birçok eserin kaldığı, bunların hepsi kalmadığı, fikıh, teoloji, ibadet, ortak inançlar, görgü kuralları, eğitim ve doğru haberlerle ilgili olduğu belirtilir. Kitabı, Sahih Muslim ve el-Buhari'ye göre daha az rivayet içerir, ancak daha az tekrar ve daha geniş bir çeşitliliğe sahiptir. Ayrıca aktarım zincirleri, mezhep ayrışma yerleri ve dönemindeki düşünce ve uygulama akımları hakkında kenar notları da içerir. {cite:oxford-dictionary-of-islam e2387}
+
+## İslami İçerik Ansiklopedisi'nde
+El-Tirmizi kartı, Ebu İsa Muhammed bin İsa el-Sulami'yi ezberci, imam ve el-Buhari'nin öğrencisi olarak tanımlar; kendisiyle bazı öğretmenlerini paylaşmıştır. Sünen üzerine bir kitap ve eleştiri ile doğrulama üzerine bir söylem yazmıştır. Ölümü 275 yılına tarihlenmektedir {cite:islamenc 108/10396}.

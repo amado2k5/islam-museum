@@ -2,11 +2,31 @@
 id: concept/najasa
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-03, source: content/ar/concept/najasa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/concept/najasa.md}
 ---
 ## Özet
-Sözlükte, kirlilik bir şeyi pislikle kirleten şeydir. Şafiiler, bunu duanın istisna olmadığı yerlerde geçerli olmasını engelleyen iğrenç bir şey olarak tanımlar; Maliki, duayı yasak kılan bir hüküm niteliğidir. Saflık ise bunun tam tersidir ve 'isnijah' her iki metinden de onu kaldırmanın yoludur. Kirlilik ya gerçek (görünür ve çıkarılabilir bir örnek) ya da meşrudur (yasal bir hüküm, arınma yoluyla ortadan kaldırılır). Yaşayan bir kişi, hukukçuların gözünde saf sayılır. Ölü bir kişi hakkında, çoğu Hanafi ölümün bedeni akan kanla kirli hale getirdiğine inanırken, Malikiler, Şafiiler ve Hanbaliler onu saf sayar. Domuz Hanefi, Şafii ve Hanelilere göre kirlidir; köpek de Şafiiler tarafından kabul edilir; Maliki ise yaşayan domuzu saf sayar. Leş, balık ve çekirge dışında kirlidir, birçok kişi tarafından kabul edilir ve Maliki deniz leşini saf sayar. Birçok sıvı ve parça (idrar, dışkı, kan, irin, kusmuk, meni, tükürük, balgam, süt, maya, yumurta, yün, saç, kemik, boynuz, deri) ayrıntılı ayrımlarla ele alınır. Kirlilik ağır, hafif veya orta olarak sınıflandırılır ve pratikte birçok şey affedilir. Arınma beden, giysi ve namaz yeri için zorunludur; yemek yememiş çocuğun idrarına serpilir ve kızın idrarı yıkanır. Şafiiler kirli eşyaların satışına izin vermez; Hanafiler bazı kullanımlara izin verirken, Malikiler insanlar için yiyecek dışında birçok kullanıma izin verir, Haneliler ise çoğunu yasaklar. Saf olmayan kadınların camilerden, Kur'an iptali, yollardan ve su kaynaklarından engellenmelidir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15495} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15496} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15497} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15500} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15503} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15507} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15511} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15515} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15520} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15523} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15527} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15531} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15535} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15538}
+Girişte, dildeki kirliliğin pislik anlamına geldiği ve bir şey kirli hale gelirse kirli ve kirli hale geldiği belirtilir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15495}
+Şafi'lere atfedilen şey, izin verilmediğinde namazın geçerliliğini engelleyen 'kirli' bir şey olarak tanımlanır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15495}
+Malikis'e atfedilen bu nitelik, tanımlayıcısını dua sırasında veya sırasında dua etmenin izinliliğini engellemekle yükümlü kılan yasal bir özelliktir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15495}
+Saflığın yalnızca izin verilen ibadet eylemleri için giriş noktası olduğu kabul edilmiştir; örneğin namaz, çevre dolaşımı ve Kur'an'a dokunmak gibi. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
 
-## İslami İçerik Ansiklopedisi'nde
-Tabah, kirliliği, cinsiyeti dua etmeyi engelleyen belirli bir kirlilik olarak tanımlar; örneğin idrar, dışkı ve kan gibi; bu kirlilik vücutta, leke ve giysiye görünür. Ayrıca, bir şeylerin varsayılan olarak kabul edilebilirlik ve saflık olduğunu, burnun ve insan terinin ise kirli olsalar bile saf olduğunu belirtir. Temizlik üç dereceye ayrılır. {cite:islamenc 114/20763}
+## Istinja (Ritüel Arınma ile Temizlik) ve Ne Saf Olduğu
+Istinja, iki yoldan çıkan parçaları yıkanarak veya taşla silerek çıkarmakla tanımlanır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+Bunu, iki yoldan kirleri çıkarmakla sınırlar, vücudun geri kalanından veya giysilerden değil. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+Hafiyyah, kirli maddeleri kalın ve açık renklere ayırır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+Bir kişinin vücudundan çıkan her şeyi kalın olarak kabul ederler ve bu da abdest alma veya ghusl gerektirir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+Seyreltilmiş idrarı yenilebilir olan, at eti ve yenilebilir olmayan kuş dışkısı olarak kabul ederler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+Kan içermeyen katı ölü beden parçalarının, örneğin boynuz, kemik, diş, toynak, saç, yün ve sinirin, ölü olmadıkları için saf olmadığına karar verdiler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+
+## Hayvanlar ve insanlar
+Malikiler, sarhoş edici hariç tüm cansız nesnelerin saf olduğunu, tüm hayvanların saf olduğunu, tüm ölü bedenlerin saf olduğunu, yiyecek solucanlarının saf olduğunu ve sıvı ruhu olmayanın ölümle kirli olmadığını savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15497}
+Şafiiler, köpek, domuz ve dalları hariç her canlı yerin saf olduğuna inanırlar. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15497}
+Hukukçular, Müslüman ya da Müslüman olmayan bir kişinin saflığını belirler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15500}
+Hanefi alimlerinin çoğu, bir kişinin içinde dökülen kan nedeniyle ölümle kirli hale geldiğine inanır. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15500}
+Al-Mu'tamid'deki Malikiler, bir kişinin ölüsünün inkâr olmasa bile saf sayıldığını savunur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15500}
+
+## safsızlıkların arıtılması
+Hukukçular kirliliği 'ayniya' ve 'hakmiyyah' olarak ayırır; Hanafiler ise 'ainiya'nın kirlilik, 'hakmiyyah'ın ise kirlilik anlamına geldiğini söyler. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15497}
+Maliki ailesi şöyle karar verir [[concept/khubth-impurity|kötülük]] Ve 'hadas' sadece mutlak su ile yükselir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15498}
+Hukukçular arasında, namaz kılan kişinin bedeninden, kıyafetlerinden ve namaz kıldığı yerden kirlerin arındırılması zorunluluğu konusunda bir anlaşmazlık yoktur. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15523}

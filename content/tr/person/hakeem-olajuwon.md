@@ -2,8 +2,8 @@
 id: person/hakeem-olajuwon
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/person/hakeem-olajuwon.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-04, source: content/ar/person/hakeem-olajuwon.md}
 ---
 ## Özet
 Nijerya kökenli Amerikalı basketbolcu Hakeem Abdul Olajiwan, 21 Ocak 1963'te Lagos'ta doğdu. NBA'de 18 sezon oynadı, çoğunlukla Houston Rockets ile, takımı 1994 ve 1995 yıllarında üst üste şampiyonluğa taşıdı, 1994'te lig MVP ödülünü, iki kez Final MVP ödülünü ve iki kez MVP ödülünü kazandı. Lig tarihinde tek sezonda Finallerde MVP, MVP ve MVP kazanan tek oyuncudur, 3.830 blok ile tüm zamanların rekorunu elinde tutuyor ve 2008'de Basketbol Onur Listesi'ne alındı. {cite:wikipedia-hakeem-olajuwon-en} {cite:hoophall-hakeem-olajuwon}
@@ -33,7 +33,7 @@ Kariyerini, Houston'da üst üste yirmi sezon geçirdikten sonra Toronto Raptors
 ## İnancı ve Tutumları
 Bu bölüm, kaynakların bahsettiklerinin bir sunumu olarak okunmalı, müzeden bir yargı olarak değil.
 
-İngilizce makale, Müslüman inancına bir bölüm ayırıyor: üniversite yıllarında ve ligdeki ilk yıllarında genellikle disiplinsizdi, hakemlerle tartışıyor ve teknik hatalar topluyor, sonra maneviyata odaklanıp daha dindar bir Müslüman oldu. 9 Mart 1991'de adını 'Akim'den 'Hakim'e değiştirdi ve şöyle dedi: 'Adımın yazılışını değiştirmem, düzeltirim.' Makalede şu sözler aktarıldı: 'Her gün Kur'an çalışırdım; evde, camide... Uçaklarda, maçlardan önce ve sonra okurdum. İnancı özümsedim ve her sayfa çevirdiğimde yeni anlamlar öğrendim. İnancı tatmadım; aksine, ona teslim oldum.' Meslektaşı Drexler 1995'te şöyle demişti: 'Dini hayatına hakimdir.' {cite:wikipedia-hakeem-olajuwon-en}
+İngilizce makale, Müslüman inancına bir bölüm ayırıyor: üniversite yıllarında ve ligdeki ilk yıllarında genellikle disiplinsizdi, hakemlerle tartışıyor ve teknik hatalar topluyor, sonra maneviyata daha çok ilgi duymaya ve daha dindar bir Müslüman haline gelmişti. 9 Mart 1991'de adını 'Akim'den 'Hakim'e değiştirdi ve şöyle dedi: 'İsmimin yazılışını değiştirmem, düzeltirim.' Makalede şöyle aktarıldı: 'Her gün Kur'an'ı çalışırdım; evde ve camide.' 'Uçaklarda, maçlardan önce ve sonra okurdum. Her sayfa çevirdiğimde inancı özümsedim ve yeni anlamlar öğrendim. İnancı tatmadım; aksine, ona teslim oldum.' Meslektaşı Drexler 1995'te şöyle demişti: 'Dini hayatına hakimdir.' {cite:wikipedia-hakeem-olajuwon-en}
 
 Ramazan boyunca, kariyeri boyunca oynadığı sezonla aynı döneme denk gelen oruç tutarak oynadı. Ramazan döneminde bazen daha iyi performans gösterdiği belirtildi; 1995'te, Ramazan 1 Şubat'ta başlamasına rağmen Şubat ayının lig oyuncusu seçildi. {cite:wikipedia-hakeem-olajuwon-en}
 
@@ -48,5 +48,5 @@ Aliwan, Houston'un bir simgesi ve en sevilen vatandaşlarından biri olarak kabu
 10 Nisan 2008'de Rockets, Houston'daki Toyota Center'ın önünde onun heykelini açtı ve aynı yıl Onur Listesi'ne alındı. Ekim 2021'de lig, onu en büyük oyuncularının 75. yıl dönümü takımına seçerek onurlandırdı. Lig tarihinde "çift dörtlü" yapan sadece dört oyuncudan biridir ve altı maçta 5×5 maç rekorunu elinde bulundurur. {cite:wikipedia-hakeem-olajuwon-en} {cite:hoophall-hakeem-olajuwon}
 
 ## Kaynaklar
-- Yukarıda belirtilen kaynaklar `data/source/`.
+- Yukarıda atıfta bulunulan ve kaydedilen kaynaklar `data/source/`.
 - İngilizce ve Arapça makaleler kardeş sayısı açısından farklılık gösterir: İngilizce onu üçüncü sekizinci çocuk olarak, Arapça ise üçüncü altı çocuk olarak belirtir; bu sayı bu makalede kullanılmaz ve kaynak notlarında fark edilir.
