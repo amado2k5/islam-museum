@@ -1,0 +1,9 @@
+---
+id: passage/zad-maad-tibb-2-703
+lang: id
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/zad-maad-tibb-2-703.md}
+---
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/zad-al-maad|Waktu semakin bertambah dalam bimbingan para pelayan terbaik]], dan referensinya ada dalam catatannya 2:703. {cite:zad-al-maad 2:703} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:zad-al-maad 2:703} Teksnya dalam catatan museum adalah kutipan singkat yang dapat dibaca mesin dari halaman 703 fotokopi buku dan belum dikoreksi. {cite:zad-al-maad 2:703}

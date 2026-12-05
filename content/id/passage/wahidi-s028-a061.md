@@ -2,17 +2,17 @@
 id: passage/wahidi-s028-a061
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s028-a061.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Qasas 28:61, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Apakah Dia yang Kami janjikan janji baik agar Dia akan menunainya?" — Disebutkan dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi dari tempat ini:
 
-The verse, in al-Wahidi's heading: «أفمن وعدناه وعدا حسنا فهو لاقيه».
+Abu Bakr al-Harithi berkata kepada kita, dia berkata: Abu al-Sheikh al-Hafiz memberitahu kita, dia berkata: Muhammad ibn Sulayman memberitahu kita, dia berkata: Abdullah ibn Hazim al-I'ili memberitahu kita, dia berkata: Badal ibn al-Muhabbar memberitahu kita, dia berkata: Shu'bah memberitahu kita, dari Aban, dari Mujahid mengenai ayat ini, dia berkata: Telah diwahyukan tentang Ali, Hamza, dan Abu Jahl, dan Al-Suddi berkata: Telah diwahyukan tentang Ammar dan al-Walid ibn al-Mughira, dan dikatakan: Telah diwahyukan tentang Nabi—dan Abu Jahl.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Qasas, ayat 61. Ayat [[passage/quran-28-61|28-61]].
 
-أخبرنا أبو بكر الحارثي قال: أخبرنا أبو الشيخ الحافظ قال: أخبرنا محمد بن سليمان قال: أخبرنا عبد الله بن حازم الإيلي قال: أخبرنا بدل بن المحبر قال: أخبرنا شعبة، عن أبان، عن مجاهد في هذه الآية قال: نزلت في علي وحمزة وأبي جهل، وقال السدي: نزلت في عمار والوليد بن المغيرة، وقيل: نزلت في النبي- وأبي جهل.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-28-61|Al-Qur'an 28-61]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 28:61. {cite:asbab-nuzul-wahidi-shamela-11314 28:61} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 28:61}

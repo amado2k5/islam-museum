@@ -2,17 +2,17 @@
 id: passage/wahidi-s041-a030
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s041-a030.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Fussilat 41:30, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Sesungguhnya, mereka yang berkata, 'Tuhan kami adalah Allah' dan kemudian tetap teguh" — Tertulis dalam 'Penyebab Wahyu Al-Quran' oleh Al-Wahidi dari tempat ini:
 
-The verse, in al-Wahidi's heading: «إن الذين قالوا ربنا الله ثم استقاموا».
+Ata berkata dari Ibn Abbas: Ayat ini diwahyukan tentang Abu Bakr al-Siddiq—karena para musyrik berkata: Tuhan kita adalah Allah, dan malaikat-malaikat adalah putri-Nya, dan mereka adalah perantara kita kepada Allah, tetapi mereka tidak tetap tegak. Orang Yahudi berkata: Tuhan kita adalah Allah, dan Uzair adalah putra-Nya, dan Muhammad bukan nabi, tetapi mereka tetap teguh. Abu Bakr berkata: Tuhan kita adalah Allah sendiri, tanpa mitra, dan Muhammad adalah hamba-Nya, Rasul-Nya, dan Dia teguh.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Fussilat, ayat 30. Ayat [[passage/quran-41-30|41-30]].
 
-قال عطاء عن ابن عباس: نزلت هذه الآية في أبي بكر الصديق- وذلك أن المشركين قالوا: ربنا الله والملائكة بناته وهؤلاء شفعاؤنا عند الله فلم يستقيموا، وقالت اليهود: ربنا الله وعزير ابنه ومحمد - ليس بنبي فلم يستقيموا، وقال أبو بكر- ربنا الله وحده لا شريك له، ومحمد- عبده ورسوله واستقام.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-41-30|Al-Qur'an 41-30]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 41:30. {cite:asbab-nuzul-wahidi-shamela-11314 41:30} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 41:30}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s053-a043
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s053-a043.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya an-Najm 53:43, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan memang, dialah yang tertawa dan menangis" — disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «وأنه هو أضحك وأبكى».
+Ahmad ibn Muhammad ibn Ibrahim al-Wa'iz berkata kepada kita: Abu Abdullah al-Husayn ibn Muhammad al-Thaqafi berkata kepada kita, Abdullah ibn al-Fadl berkata kepada kita: Muhammad ibn Abi Bakr al-Muqaddami berkata kepada kita: Dalal bint Abi al-Mandal berkata kepada kita, al-Sahba berkata kepada kita dari Aisha yang berkata: Rasulullah melewati orang-orang sambil tertawa dan berkata: "Jika kamu tahu apa yang aku tahu, kamu pasti akan menangis banyak dan tertawa sedikit." Jibril turun kepadanya sambil berkata: {Dan bahwa dialah yang tertawa dan menangis} lalu kembali kepada mereka dan berkata: "Aku tidak melangkah empat puluh sampai Jibril datang kepadaku dan berkata: Datanglah kepada orang-orang ini dan katakan kepada mereka: Allah berfirman: {Dan bahwa dialah yang tertawa dan menangis}."
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah An-Najm, ayat 43. Ayat [[passage/quran-53-43|53-43]].
 
-أخبرنا أحمد بن محمد بن إبراهيم الواعظ قال: أخبرنا أبو عبد الله الحسين بن محمد الثقفي حدثنا عبد الله بن الفضل قال: أخبرنا محمد بن أبي بكر المقدمي قال: أخبرتنا دلال بنت أبي المندل قال حدثتنا الصهباء عن عائشة قالت: مر رسول الله- بقوم يضحكون، فقال: "لو تعلمون ما أعلم لبكيتم كثيرا ولضحكتم قليلا"، فنزل عليه جبريل بقوله: {وأنه هو أضحك وأبكى} فرجع إليهم فقال: "ما تلقاني خطوت أربعين خطوة حتى أتاني جبريل فقال: ائت هؤلاء وقل لهم: إن الله- يقول: {وأنه هو أضحك وأبكى}.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-53-43|Al-Qur'an 53-43]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 53:43. {cite:asbab-nuzul-wahidi-shamela-11314 53:43} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 53:43}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s081-a029
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s081-a029.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya at-Takwir 81:29, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan engkau tidak akan kecuali Allah, Tuhan segala alam, menghendaki" — hal ini tercantum dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi mengenai tempat ini:
 
-The verse, in al-Wahidi's heading: «وما تشاءون إلا أن يشاء الله رب العالمين».
+Ahmad ibn Muhammad ibn Ibrahim al-Thalabi memberitahu kita, Abu Bakr ibn Abdus memberitahu kita, Abu Hamid ibn Hilal memberitahu kita, Ahmad ibn Yusuf al-Sulami memberitahu kita, Abu Mushir memberitahu kita, Sa'id ibn Abd al-Aziz memberitahu kita, dari Sulayman ibn Musa yang berkata: Ketika Allah mewahyukan—{Siapa pun di antara kalian yang mau bersikap adil} Abu Jahl berkata: Itu untuk kita; jika kita mau, kita akan beradab, dan jika tidak, kita tidak akan benar. Maka Allah mewahyukan: {Dan kamu tidak akan kecuali Allah menghendaki, Tuhan segala jagad}.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah At-Takwir, ayat 29. Ayat [[passage/quran-81-29|81-29]].
 
-أخبرنا أحمد بن محمد بن إبراهيم الثعلبي، أخبرنا أبو بكر بن عبدوس، أخبرنا أبو حامد بن هلال، حدثنا أحمد بن يوسف السلمي، حدثنا أبو مسهر حدثنا سعيد بن عبد العزيز، عن سليمان بن موسى قال: لما أنزل الله- {لمن شاء منكم أن يستقيم} قال أبو جهل: ذلك إلينا إن شئنا استقمنا وإن لم نشأ لم نستقم، فأنزل الله: {وما تشاءون إلا أن يشاء الله رب العالمين}.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-81-29|Al-Qur'an 81-29]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 81:29. {cite:asbab-nuzul-wahidi-shamela-11314 81:29} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 81:29}

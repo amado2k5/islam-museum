@@ -2,17 +2,17 @@
 id: passage/wahidi-s061-a002
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s061-a002.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya as-Saff 61:2, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Wahai kamu yang telah beriman, mengapa kamu mengatakan apa yang tidak kamu lakukan?" — Tertulis dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «يا أيها الذين آمنوا لم تقولون ما لا تفعلون».
+Para komentator berkata: Orang Muslim biasa berkata: Jika kita mengetahui perbuatan yang paling dikasihi Allah, kita akan menghabiskan harta dan hidup kita di dalamnya. Allah membimbing mereka kepada perbuatan yang paling dikasihi kepada-Nya, berkata: {Sesungguhnya, Allah mengasihi mereka yang berjuang dalam perkara-Nya dengan barisan} (ayat itu). Jadi mereka diuji pada hari Uhud dengan itu dan berpaling, maka Allah mengungkapkan: {Mengapa kamu berkata apa yang tidak kamu lakukan}.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah As-Saff, ayat 2. Ayat [[passage/quran-61-2|61-2]].
 
-قال المفسرون: كان المسلمون يقولون: لو نعلم أحب الأعمال إلى الله لبذلنا فيه أموالنا وأنفسنا، فدلهم الله على أحب الأعمال إليه فقال: {إن الله يحب الذين يقاتلون في سبيله صفا} الآية. فابتلوا يوم أحد بذلك فولوا مدبرين، فأنزل الله: {لم تقولون ما لا تفعلون}.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-61-2|Al-Qur'an 61-2]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 61:2. {cite:asbab-nuzul-wahidi-shamela-11314 61:2} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 61:2}

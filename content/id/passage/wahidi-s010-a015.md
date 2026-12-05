@@ -2,17 +2,17 @@
 id: passage/wahidi-s010-a015
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s010-a015.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Yunus 10:15, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan ketika ayat-ayat jelas Kami dibacakan kepada mereka, mereka yang tidak berharap bertemu Kami berkata" — Hal ini disebutkan dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi mengenai hal ini:
 
-The verse, in al-Wahidi's heading: «وإذا تتلى عليهم آياتنا بينات قال الذين لا يرجون لقاءنا».
+Ayat {15}. Mujahid berkata: Wahyukan tentang para musyrik di Mekah. Muqatil berkata: Mereka lima orang: Abdullah ibn Abi Umayyah al-Makhzumi, al-Walid ibn al-Mughira, Makraz ibn Hafs, Amr ibn Abdullah ibn Abi Qays al-Amiri, dan al-As ibn 'Amir. Mereka berkata kepada Nabi—Bawalah Al-Qur'an yang tidak meninggalkan ibadah al-Lat dan al-Uzza. Al-Kalbi berkata: Wahai para penghina; mereka berkata: Wahai Muhammad, bawalah Al-Qur'an selain ini yang kami mohon kepadamu.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Yunus, ayat 15. Ayat [[passage/quran-10-15|10-15]].
 
-الآية {15}. قال مجاهد: نزلت في مشركي مكة. قال مقاتل: وهم خمسة نفر: عبد الله بن أبي أمية المخزومي والوليد بن المغيرة ومكرز بن حفص وعمرو بن عبد الله بن أبي قيس العامري والعاص بن عامر قالوا للنبي- ائت بقرآن ليس فيه ترك عبادة اللات والعزى. وقال الكلبي: نزلت في المستهزئين، قالوا: يا محمد ائت بقرآن غير هذا فيه ما نسألك.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-10-15|Al-Qur'an 10-15]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 10:15. {cite:asbab-nuzul-wahidi-shamela-11314 10:15} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 10:15}

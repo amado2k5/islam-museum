@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a226
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a226.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:226, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Bagi mereka yang meninggalkan istri mereka" — Disebutkan dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «للذين يؤلون من نسائهم».
+Muhammad ibn Musa ibn al-Fadl berkata kepada kita: Muhammad ibn Ya'qub berkata kepada kita: Ibrahim ibn Marzuq berkata kepada kita: Muslim ibn Ibrahim berkata kepada kita: al-Harith ibn Ubayd berkata kepada kita: Amir al-Ahwal menceritakan dari 'Ata dari Ibn Abbas yang berkata: Ila' bagi umat pra-Islam adalah satu tahun dua tahun atau lebih, jadi waktu Allah adalah empat bulan. Siapa pun yang memiliki kurang dari empat bulan tidak dianggap Ila. Sa'id ibn Al-Musayyib berkata: Ilaa adalah salah satu kerugian bagi orang-orang yang tidak tahu. Seorang pria tidak menginginkan wanita dan tidak ingin menikah dengan wanita lain, maka dia bersumpah tidak akan mendekatinya, dan dia meninggalkannya sebagai ibu, bukan sebagai suami. Maka Allah menetapkan jangka waktu di mana Dia mengetahui apa yang dimiliki seorang pria terhadap seorang wanita adalah empat bulan, dan Allah mewahyukan: {Bagi mereka yang mempercayakan istrinya} (ayat itu).
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 226. Ayat [[passage/quran-2-226|2-226]].
 
-أخبرنا محمد بن موسى بن الفضل قال: حدثنا محمد بن يعقوب قال: حدثنا إبراهيم بن مرزوق قال: حدثنا مسلم بن إبراهيم قال: حدثنا الحارث بن عبيد قال: حدثنا عامر الأحول عن عطاء عن ابن عباس قال: كان إيلاء أهل الجاهلية السنة والسنتين وأكثر من ذلك، فوقت الله أربعة أشهر، فمن كان إيلاؤه أقل من أربعة أشهر فليس بإيلاء، وقال سعيد بن المسيب: كان الإيلاء من ضرار أهل الجاهلية، كان الرجل لا يريد المرأة ولا يحب أن يتزوجها غيره فيحلف أن لا يقربها أبدا، وكان يتركها كذلك لا أيما ولا ذات بعل، فجعل الله الأجل الذي يعلم به ما عند الرجل في المرأة أربعة أشهر وأنزل الله: {للذين يؤلون من نسائهم} الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-226|Al-Qur'an 2-226]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 2:226. {cite:asbab-nuzul-wahidi-shamela-11314 2:226} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:226}

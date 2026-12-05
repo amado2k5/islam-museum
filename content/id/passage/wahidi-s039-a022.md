@@ -2,17 +2,17 @@
 id: passage/wahidi-s039-a022
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s039-a022.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya az-Zumar 39:22, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Apakah dia yang Allah telah membuka dadanya kepada Islam sehingga dia berada di atas cahaya dari Tuhan-Nya?" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «أفمن شرح الله صدره للإسلام فهو على نور من ربه».
+. Terungkap tentang Hamza, Ali, Abu Lahab, dan anak-anaknya. Ali dan Hamza termasuk di antara mereka yang dada Allah telah membuka hati mereka, dan Abu Lahab serta anak-anaknya yang hatinya telah mengeras dari ingatan Allah, yang merupakan firman-Nya: {Celakalah mereka yang hatinya mengeras karena ingatan Allah}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Az-Zumar, ayat 22. Ayat [[passage/quran-39-22|39-22]].
 
-. نزلت في حمزة وعلي وأبي لهب وولده، فعلي وحمزة ممن شرح الله صدره، وأبو لهب وأولاده الذين قست قلوبهم عن ذكر الله، وهو قوله: {فويل للقاسية قلوبهم من ذكر الله}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-39-22|Al-Qur'an 39-22]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 39:22. {cite:asbab-nuzul-wahidi-shamela-11314 39:22} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 39:22}

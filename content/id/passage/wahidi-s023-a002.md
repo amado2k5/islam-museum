@@ -2,17 +2,17 @@
 id: passage/wahidi-s023-a002
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s023-a002.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Mu'minun 23:2, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "2" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang hal ini:
 
-The verse, in al-Wahidi's heading: «2».
+Abd al-Rahman ibn al-Attar berkata kepada kita: Muhammad ibn Abdullah ibn Nu'aym berkata kepada kita: Ahmad ibn Ya'qub al-Thaqafi berkata kepada kita: Abu Shu'ayb al-Harrani berkata kepada kita, ayah saya berkata kepada saya: Isma'il ibn 'Ulayyah memberitahu kita, dari Ayyub, dari Muhammad ibn Sirin, dari Abu Huraira: bahwa Rasulullah—ketika berdoa, akan mengangkat pandangannya ke langit dan berkata: {Mereka yang rendah hati dalam doa}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Mu'minun, ayat 2. Ayat [[passage/quran-23-2|23-2]].
 
-أخبرنا عبد الرحمن بن العطار قال: أخبرنا محمد بن عبد الله بن نعيم قال: حدثني أحمد بن يعقوب الثقفي قال: أخبرنا أبو شعيب الحراني قال حدثني أبي: أخبرنا إسماعيل بن علية، عن أيوب، عن محمد بن سيرين، عن أبي هريرة: أن رسول الله- كان إذا صلى رفع بصره إلى السماء، فنزل: {الذين هم في صلاتهم خاشعون}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-23-2|Al-Qur'an 23-2]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Tawarikh 23:2. {cite:asbab-nuzul-wahidi-shamela-11314 23:2} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 23:2}

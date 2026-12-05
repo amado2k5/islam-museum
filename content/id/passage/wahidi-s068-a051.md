@@ -2,17 +2,17 @@
 id: passage/wahidi-s068-a051
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s068-a051.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Qalam 68:51, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "51" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang tempat ini:
 
-The verse, in al-Wahidi's heading: «51».
+Wahyu itu diwahyukan ketika orang-orang kafir ingin membantu Rasulullah untuk memukulnya dengan mata jahat. Beberapa orang dari Quraisy menatapnya dan berkata: Kami belum pernah melihat sesuatu seperti itu atau bukti-buktinya. Mata jahat itu ada di antara Banu Asad, meskipun itu unta betina gemuk atau sapi gemuk, salah satu dari mereka akan lewat dan memeriksa dan berkata: Wahai gadis budak, ambillah gumuk dan dirham, dan kami akan membawa daging dari daging makhluk ini, dan ia tidak akan pergi sampai mati dan disembelih. Al-Kalbi berkata: Ada seorang pria dari bangsa Arab yang tidak makan selama dua atau tiga hari, lalu dia mengangkat sisi tempat persembunyiannya dan unta akan lewat di sampingnya dan berkata: Tidak ada unta atau domba yang merumput lebih baik dari yang ini hari ini. Jadi tidak akan berlalu sampai sekelompok dan beberapa dari mereka gugur. Orang kafir meminta pria ini untuk menyiksa Rasul Allah dengan mata jahat dan melakukan hal yang sama kepadanya. Allah melindungi Nabi-Nya dan mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Qalam, ayat 51. Ayat [[passage/quran-68-51|68-51]].
 
-نزلت حين أراد الكفار أن يعينوا رسول الله- فيصيبوه بالعين، فنظر إليه قوم من قريش، فقالوا: ما رأينا مثله ولا مثل حججه، وكانت العين في بني أسد حتى إن كانت الناقة السمينة والبقرة السمينة، تمر بأحدهم فيعاينها ثم يقول: يا جارية خذي المكتل والدرهم فأتينا بلحم من لحم هذه، فما تبرح حتى تقع بالموت فتنحر. وقال الكلبي: كان رجل من العرب يمكث لا يأكل يومين أو ثلاثة، ثم يرفع جانب خبائه فتمر به النعم فيقول: ما رعي اليوم إبل ولا غنم أحسن من هذه. فما تذهب إلا قريبا حتى يسقط منها طائفة وعدة، فسأل الكفار هذا الرجل أن يصيب رسول الله- بالعين ويفعل به مثل ذلك، فعصم الله نبيه وأنزل هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-68-51|Al-Qur'an 68-51]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 68:51. {cite:asbab-nuzul-wahidi-shamela-11314 68:51} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 68:51}

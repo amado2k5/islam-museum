@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a049
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s015-a049.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Hijr 15:49, diriwayatkan dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Beritahu hamba-Ku bahwa Akulah Yang Pemaaf, Yang Maha Penyayang" — Tercantum dalam "Asbab Nuzul al-Qur'an" karya Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «نبئ عبادي أني أنا الغفور الرحيم».
+Ibn al-Mubarak menceritakan dengan rantainya dari seorang sahabat Nabi bahwa ia berkata: Rasulullah muncul kepada kami melalui pintu tempat Banu Shaybah masuk, tertawa, dan berkata: "Bukankah aku melihat kalian tertawa!" Lalu ia berbalik hingga, ketika ia dekat dengan batu itu, ia kembali kepada kami dan berkata: "Ketika aku pergi, Jibril datang dan berkata: Wahai Muhammad, Allah berfirman—mengapa Engkau putus asa pada hamba-Ku? {Beritahu para hamba-Ku bahwa Aku adalah Yang Maha Ampun, Yang Maha Penyayang}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Hijr, ayat 49. Ayat [[passage/quran-15-49|15-49]].
 
-روى ابن المبارك بإسناده عن رجل من أصحاب النبي- أنه قال: طلع علينا رسول الله- من الباب الذي دخل منه بنو شيبة ونحن نضحك فقال: "ألا أراكم تضحكون! " ثم أدبر حتى إذا كان عند الحجر رجع إلينا القهقرى، فقال: "إني لما خرجت جاء جبريل فقال: يا محمد يقول الله- لم تقنط عبادي؟ {نبئ عبادي أني أنا الغفور الرحيم}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-15-49|Al-Qur'an 15-49]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan 15:49. {cite:asbab-nuzul-wahidi-shamela-11314 15:49} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 15:49}

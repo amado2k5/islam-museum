@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a120
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a120.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:120, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, yang Maha Agung: "Dan baik orang Yahudi maupun orang Kristen tidak akan senang dengan kamu" — hal ini muncul dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «ولن ترضى عنك اليهود ولا النصارى».
+Para komentator berkata: Mereka biasa memohon gencatan senjata kepada Nabi dan berharap jika Nabi memberi mereka damai dan diberi kelegaan, mereka akan mengikuti dan setuju dengannya, maka Allah mewahyukan ayat ini. Ibn Abbas berkata: Ini berkaitan dengan qibla, karena orang Yahudi di Madinah dan umat Kristen Najran berharap Nabi akan shalat qibla, tetapi ketika Allah mengubah kibla menjadi Ka'bah, hal itu menjadi sulit bagi mereka, dan mereka putus asa agar Nabi setuju dengan agama mereka, maka Allah mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 120. Ayat [[passage/quran-2-120|2-120]].
 
-قال المفسرون: إنهم كانوا يسألون النبي- الهدنة ويطمعون أنهم إذا هادنهم وأمهلهم اتبعوه ووافقوه فأنزل الله هذه الآية. وقال ابن عباس: هذا في القبلة وذلك أن يهود المدينة ونصارى نجران كانوا يرجون أن يصلي النبي- إلى قبلتهم فلما صرف الله القبلة إلى الكعبة شق ذلك عليهم، فيئسوا منه أن يوافقهم على دينهم، فأنزل الله هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-120|Al-Qur'an 2-120]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 2:120. {cite:asbab-nuzul-wahidi-shamela-11314 2:120} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:120}

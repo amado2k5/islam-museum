@@ -2,17 +2,17 @@
 id: passage/wahidi-s006-a100
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s006-a100.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-An'am 6:100, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan mereka telah menjadi mitra Allah jin" — dan disebutkan dalam "Alasan Wahyu Al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «وجعلوا لله شركاء الجن».
+Al-Kalbi berkata: Ayat ini diwahyukan tentang para bidat. Mereka berkata: Allah Yang Maha Kuasa dan Iblis adalah saudara, dan Allah adalah Pencipta manusia, binatang, dan ternak, dan Iblis adalah Pencipta ular, binatang, dan kalajengking. Inilah makna firman Allah: {Dan mereka telah menjadi sekutu Allah jin}
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-An'am, ayat 100. Ayat [[passage/quran-6-100|6-100]].
 
-قال الكلبي: نزلت هذه الآية في الزنادقة، قالوا: إن الله تعالى وإبليس أخوان، والله خالق الناس والدواب والأنعام وإبليس خالق الحيات والسباع والعقارب، فذلك قوله تعالى: {وجعلوا لله شركاء الجن}
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-6-100|Al-Qur'an 6-100]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 6:100. {cite:asbab-nuzul-wahidi-shamela-11314 6:100} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 6:100}

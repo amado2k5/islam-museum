@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a214
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s002-a214.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Baqara 2:214, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Atau apakah engkau pikir akan masuk ke Surga?" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «أم حسبتم أن تدخلوا الجنة».
+Qatadah dan Al-Suddi berkata: Ayat ini diwahyukan selama Pertempuran Parit ketika umat Muslim menderita kesulitan, kesulitan, panas, ketakutan, dingin, hidup miskin, dan berbagai bahaya. Seperti yang Allah katakan: {Dan hati mencapai tenggorokan}. Ata bersabda: Ketika Rasulullah dan para sahabatnya memasuki Madinah, kerugian besar bagi mereka, karena mereka pergi tanpa uang, meninggalkan rumah dan harta mereka di tangan para musyrik, lebih memilih kehendak Allah dan Rasul-Nya. Orang Yahudi menunjukkan permusuhan kepada Rasulullah, dan menangkap sekelompok munafik kaya. Allah mewahyukan untuk menyucikan hati mereka: {Apakah kamu berpikir}?
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Baqarah, ayat 214. Ayat [[passage/quran-2-214|2-214]].
 
-قال قتادة والسدي: نزلت هذه الآية في غزوة الخندق حين أصاب المسلمين ما أصابهم من الجهد والشدة والحر والخوف والبرد وسوء العيش وأنواع الأذى، وكان كما قال الله: {وبلغت القلوب الحناجر} وقال عطاء: لما دخل رسول الله- وأصحابه المدينة اشتد الضر عليهم، بأنهم خرجوا بلا مال وتركوا ديارهم وأموالهم بأيدي المشركين، وآثروا رضا الله ورسوله، وأظهرت اليهود العداوة لرسول الله- وأسر قوم من الأغنياء النفاق، فأنزل الله تطييبا لقلوبهم {أم حسبتم} الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-2-214|Al-Qur'an 2-214]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 2:214. {cite:asbab-nuzul-wahidi-shamela-11314 2:214} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 2:214}

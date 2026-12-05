@@ -2,17 +2,17 @@
 id: passage/wahidi-s008-a032
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s008-a032.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-Anfal 8:32, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan [menyebutkan] [menyebutkan] 'Ya Allah, jika ini memang kebenaran'" — disebutkan dalam "Penyebab Wahyu Al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «وإذ قالوا اللهم إن كان هذا هو الحق».
+Para ulama penafsiran berkata: Terungkap tentang Al-Nadr ibn Al-Harith, yang berkata: Jika apa yang dikatakan Muhammad benar, maka hujanlah batu dari langit kepada kami. Muhammad ibn Ahmad ibn Ja'far berkata kepada kami: Muhammad ibn Abdullah ibn Muhammad ibn Al-Hakam berkata kepada kami: Muhammad ibn Ya'qub Al-Shaybani berkata kepada kami: Ahmad ibn Al-Nadr ibn Abd al-Wahhab berkata kepada kami: Ubayd Allah ibn Mu'adh berkata kepada kami: Ayah saya berkata: Shu'bah memberitahu kami, dari Abdul Hamid, sahabat Al-Ziyadi, yang mendengar Anas ibn Malik berkata: Abu Jahl berkata: Ya Allah, jika ini benar dari-Mu, hujanlah batu dari langit ke atas kami atau bawa kami hukuman yang menyakitkan. Maka terungkap: {Dan Allah tidak akan menghukum mereka selama Engkau masih di antara mereka} ayat {33}. Cerita oleh Al-Bukhari dari Ahmad ibn Al-Nadr. Dan diceritakan oleh Muslim dari Abdullah ibn Mu'adh.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-Anfal, ayat 32. Ayat [[passage/quran-8-32|8-32]].
 
-قال أهل التفسير: نزلت في النضر بن الحارث، وهو الذي قال: إن كان ما يقوله محمد حقا فأمطر علينا حجارة من السماء. أخبرنا محمد بن أحمد بن جعفر قال: أخبرنا محمد بن عبد الله بن محمد بن الحكم قال: حدثنا محمد بن يعقوب الشيباني قال: حدثنا أحمد بن النضر بن عبد الوهاب قال: حدثنا عبيد الله بن معاذ قال: حدثنا أبي قال: حدثنا شعبة، عن عبد الحميد صاحب الزيادي سمع أنس بن مالك يقول: قال أبو جهل: اللهم إن كان هذا هو الحق من عندك فأمطر علينا حجارة من السماء أو ائتنا بعذاب أليم، فنزل: {وما كان الله ليعذبهم وأنت فيهم} الآية {33}. رواه البخاري عن أحمد بن النضر. ورواه مسلم عن عبد الله بن معاذ.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-8-32|Al-Qur'an 8-32]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatan-nya 8:32. {cite:asbab-nuzul-wahidi-shamela-11314 8:32} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 8:32}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s036-a012
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s036-a012.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya Ya Sin 36:12, diriwayatkan dari generasi Sahabat dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Sesungguhnya, Kami yang memberi kehidupan kepada orang mati dan mencatat apa yang telah mereka lewati dan jejak mereka" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi tentang topik ini:
 
-The verse, in al-Wahidi's heading: «إنا نحن نحيي الموتى ونكتب ما قدموا وآثارهم».
+Abu Sa'id al-Khudri berkata: Banu Salamah berada di suatu bagian Madinah, dan mereka ingin pindah dekat masjid. Ayat ini diwahyukan: {Sungguh, Kami yang memberi kehidupan kepada orang mati dan mencatat apa yang mereka tinggalkan dan jejak kaki mereka}. Nabi berkata kepada mereka, "Jejakmu sedang dicatat, tetapi kamu belum pergi?" Al-Sharif Isma'il ibn al-Hasan ibn Muhammad ibn al-Hasan al-Tabari berkata kepada kami: Kakekku berkata, dia berkata: Abdullah ibn Muhammad ibn al-Sharqi berkata kepada kami: Abd al-Rahman ibn Bishr berkata kepada kami, beliau berkata: Abdul Razzaq memberitahu kami, beliau berkata: Al-Thawri menceritakan kepada kami dari Sa'id ibn Tarif, dari Abu Nadra, dari Abu Sa'id, yang berkata: Banu Salamah mengadu kepada Rasulullah setelah rumah-rumah mereka di masjid, maka Allah mewahyukan: {Dan Kami akan mencatat apa yang telah mereka lakukan sebelumnya dan jejak kaki mereka}. Nabi berfirman: "Di atasmu adalah tempat tinggal kalian, karena jejakmu hanya akan dicatat."
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Ya-Sin, ayat 12. Ayat [[passage/quran-36-12|36-12]].
 
-قال أبو سعيد الخدري: كان بنو سلمة في ناحية من المدينة، فأرادوا أن ينتقلوا إلى قرب المسجد، فنزلت هذه الآية: {إنا نحن نحيي الموتى ونكتب ما قدموا وآثارهم} فقال لهم النبي- "إن آثاركم تكتب فلم تنتقلون؟ ". أخبرنا الشريف إسماعيل بن الحسن بن محمد بن الحسن الطبري قال: حدثني جدي قال: أخبرنا عبد الله بن محمد بن الشرقي قال: حدثنا عبد الرحمن بن بشر قال: حدثنا عبد الرزاق قال: أخبرنا الثوري عن سعيد بن طريف، عن أبي نضرة، عن أبي سعيد قال: شكت بنو سلمة إلى رسول الله- بعد منازلهم من المسجد، فأنزل الله: {ونكتب ما قدموا وآثارهم} فقال النبي- "عليكم منازلكم فإنما تكتب آثاركم".
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-36-12|Al-Qur'an 36-12]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam Catatan 36:12. {cite:asbab-nuzul-wahidi-shamela-11314 36:12} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 36:12}

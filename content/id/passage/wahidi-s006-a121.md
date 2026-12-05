@@ -2,17 +2,17 @@
 id: passage/wahidi-s006-a121
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/wahidi-s006-a121.md}
 ---
 
-## Summary
-Riwayat al-Wahidi tentang sebab turunnya al-An'am 6:121, diriwayatkan dari generasi Tabi'in dalam Asbab nuzul al-Qur'an (ed. Dar al-Islah 1992, Shamela 11314).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan janganlah makan dari yang tidak disebut nama Allah" — Disebutkan dalam "Asbab Nuzul al-Qur'an" oleh Al-Wahidi dari tempat ini:
 
-The verse, in al-Wahidi's heading: «ولا تأكلوا مما لم يذكر اسم الله عليه».
+Para musyrik berkata: Wahai Muhammad, ceritakan kepada kami tentang seekor domba ketika ia mati karena dibunuh. Dia berkata: "Allah membunuhnya." Mereka berkata: Maka kamu mengklaim bahwa apa yang kamu dan sahabatmu bunuh adalah sah, dan apa yang kamu bunuh anjing dan elang itu sah, dan apa yang Allah bunuh itu dilarang. Jadi Allah memahayukan ayat ini. Ikrimah berkata: Ketika orang Majus Persia mengungkapkan larangan bangkai, mereka menulis kepada para musyrik Quraisy, yang merupakan sekutu mereka pada masa pra-Islam. Ada korespondensi di antara mereka bahwa Muhammad dan sahabatnya mengklaim mengikuti perintah Allah dan kemudian mengklaim bahwa apa yang mereka sembelih adalah sah, dan apa yang Allah sembelih itu dilarang. Sesuatu dari ini terjadi dalam jiwa beberapa Muslim, maka Allah mewahyukan ayat ini.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/asbab-nuzul-wahidi|"Alasan Wahyu Al-Qur'an" oleh Al-Wahidi]], Surah Al-An'am, ayat 121. Ayat [[passage/quran-6-121|6-121]].
 
-قال المشركون: يا محمد أخبرنا عن الشاة إذا ماتت من قتلها، قال: "الله قتلها"، قالوا: فتزعم أن ما قتلت أنت وأصحابك حلال، وما قتل الكلاب والصقر حلال، وما قتله الله حرام، فأنزل الله هذه الآية. قال عكرمة: إن المجوس من أهل فارس لما أنزل الله تحريم الميتة كتبوا إلى مشركي قريش، وكانوا أولياءهم في الجاهلية، وكانت بينهم مكاتبة: أن محمدا وأصحابه يزعمون أنهم يتبعون أمر الله ثم يزعمون أن ما ذبحوا فهو حلال، وما ذبح الله فهو حرام، فوقع في أنفس ناس من المسلمين من ذلك شيء، فأنزل الله هذه الآية.
-
-## Place in the museum
-Sumber: [[work/asbab-nuzul-wahidi|Asbab nuzul al-Qur'an al-Wahidi]]. Ayatnya: [[passage/quran-6-121|Al-Qur'an 6-121]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/asbab-al-nuzul-wahidi|Alasan Wahyu Al-Qur'an (Alasan Wahyu)]], dan referensinya ada dalam catatannya 6:121. {cite:asbab-nuzul-wahidi-shamela-11314 6:121} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:asbab-nuzul-wahidi-shamela-11314 6:121}
