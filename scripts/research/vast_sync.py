@@ -88,6 +88,38 @@ def balance():
     return moved
 
 
+def ocr_progress():
+    """OCR progress of the boxes (founder, 5 Dec 2026): read the new or changed from-<box>/progress/ocr__<book>.json files (written by tools/ocr_job.py on every
+    yield, resume, finish and failure), append ONE line per event to BOARD.md and keep the table prose-gaps/vast/ocr-progress.tsv. Returns the lines added."""
+    state_path = os.path.join(PG, "vast", "ocr-progress-state.json")
+    seen = json.load(open(state_path)) if os.path.exists(state_path) else {}
+    rows, added = {}, []
+    for f in sorted(glob.glob(os.path.join(BR, "from-*", "progress", "ocr__*.json"))):
+        try:
+            d = json.load(open(f, encoding="utf8"))
+        except ValueError:
+            continue
+        key = "%s/%s" % (d["box"], d["book"])
+        rows[key] = d
+        sig = "%s|%s|%s" % (d["last_event"], d["pages_done"], d["time"])
+        if seen.get(key) != sig:
+            seen[key] = sig
+            added.append("- [%s] %s OCR %s: %s, %d/%d pages (%s%%)" % (d["time"].replace("T", " ")[:16], d["box"], d["book"], d["last_event"], d["pages_done"], d["pages_total"], d["percent"]))
+    table = os.path.join(PG, "vast", "ocr-progress.tsv")
+    if rows:
+        os.makedirs(os.path.dirname(table), exist_ok=True)
+        with open(table, "w", encoding="utf8") as t:
+            t.write("book\tbox\tdone\ttotal\tlast_event\ttime\n")
+            for k in sorted(rows):
+                d = rows[k]
+                t.write("\t".join(str(x) for x in (d["book"], d["box"], d["pages_done"], d["pages_total"], d["last_event"], d["time"])) + "\n")
+    if added:
+        with open(os.path.join(PG, "BOARD.md"), "a", encoding="utf8") as b:
+            b.write("\n" + "\n".join(added) + "\n")
+        json.dump(seen, open(state_path, "w"))
+    return added
+
+
 def sync():
     os.makedirs(RES, exist_ok=True)
     seen = mirrored()
@@ -128,6 +160,8 @@ def sync():
         st = os.path.join(BR, "status", srv + ".md")
         if os.path.exists(st):
             shutil.copy(st, os.path.join(COMMS, "status", srv + ".md"))
+    for line in ocr_progress():
+        print("BOARD:", line)
     print(f"synced: push {'ok' if code == 0 else out[:80]}; {n} new results; {moved} orders moved to vast2")
     try:  # the Codex lane (docs/agents/lanes/codex.md) rides on the same bridge: mirror its messages, merge its pull requests, collect its answers
         import codex_bridge

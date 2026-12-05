@@ -16,6 +16,8 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- The Vast miner now creates NEW thin records instead of only listing them: for a person, place, group or event that a mined book treats and the museum lacks, it drafts an Arabic label, an Arabic summary and (from two facts) a cited Arabic page, every sentence checked by two models; a single identifying fact becomes a card; ambiguous identities are never created and go to Gemini and ChatGPT. The packet records the Arabic-only relaxation and the translation debt, and `ingest` queues the label and summary translation (a new `B-data` row type) for the Windows laptop. OpenITI dictionary text is cut at its entry headwords. `docs/engineering/96-autonomous-vast-miner.md` section 9.
+- An OCR box now gives way to other work: after every batch of about 16 pages the OCR job checks for any pending order that is not OCR (mining, crawling, drafting, extraction, research, harvest, transcription), frees the GPU, lets it run, and resumes at the right page; the wait is capped and a stuck order is marked failed. Each pause, resume, finish and failure writes a progress file, pushes it and posts a line on the board (`prose-gaps/vast/ocr-progress.tsv`). `docs/engineering/96-autonomous-vast-miner.md` section 7.
 - Doc 98 rule R16 (founder, 5 December 2026): any idle Vast box is given a book to OCR until it gets more work, and the OCR yields to real work at the next page batch.
 - `scripts/research/vast_sync.py` now syncs `vast11`, the harvest-and-mine box (instance 64254978, RTX A6000, rented 5 December 2026).
 - `scripts/research/vast_sync.py` now syncs `vast10`, the A100 80GB miner test box (instance 64253303, rented 5 December 2026).
