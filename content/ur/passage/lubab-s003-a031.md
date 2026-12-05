@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a031
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/lubab-s003-a031.md}
 ---
 
-## Summary
-Al 'Imran 3:31 کے سببِ نزول پر سیوطی کی روایت — «لباب النقول» ⁦(شاملة 2247)⁩ — تابعین کی نسل سے۔
+## خلاصہ
+ان کا قول اعلیٰ: "کہو، اگر تم اللہ سے محبت کرتے ہو" — جو اس جگہ کے بارے میں "لباب النقول فی اسماع النزول النزول" میں ملتا ہے:
 
-The verse, in al-Suyuti's heading: «قل إن كنتم تحبون الله».
+کہو، 'اگر تم اللہ سے محبت کرتے ہو۔' ابن المنذر نے الحسن سے روایت کی، جنہوں نے فرمایا: 'کچھ لوگ ہمارے نبی کے عہد کے تحت ہیں۔ اللہ کی قسم، اے محمد، ہم واقعی اپنے رب سے محبت کرتے ہیں، تو اللہ نے نازل کیا: کہو، 'اگر تم اللہ سے محبت کرتے ہو تو میری پیروی کرو۔' آیت
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/lubab-al-nuqul-suyuti|"لباب النقول فی اسماع النزول" از السیوتی]]، سورۃ عمران، آیت 31۔ آیت [[passage/quran-3-31|3-31]].
 
-قل إن كنتم تحبون الله أخرج ابن المنذر عن الحسن قال قال أقوام على عهد نبينا والله يا محمد إنا لنحب ربنا فأنزل الله قل إن كنتم تحبون الله فاتبعوني الآية
-
-## Place in the museum
-ماخذ: [[work/lubab-al-nuqul-suyuti|سیوطی کی «لباب النقول فی اسباب النزول»]]۔ آیت: [[passage/quran-3-31|قرآن 3-31]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/lubab-al-nuqul-suyuti|مکاشفہ کی وجوہات پر باب]] اور اس کا حوالہ ان کے ریکارڈز 3:31 میں موجود ہے۔ {cite:lubab-nuqul-shamela-2247 3:31} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:lubab-nuqul-shamela-2247 3:31}

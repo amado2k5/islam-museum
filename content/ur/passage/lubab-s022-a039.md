@@ -2,17 +2,17 @@
 id: passage/lubab-s022-a039
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/lubab-s022-a039.md}
 ---
 
-## Summary
-al-Hijr 15 کے سببِ نزول پر سیوطی کی روایت — «لباب النقول» ⁦(شاملة 2247)⁩ — صحابہ کی نسل سے۔
+## خلاصہ
+ان کا قول، "جو لڑتے ہیں ان کو اجازت دی جاتی ہے" — جو السیوتی کے "لباب النقول فی اسماع النزول" میں اس جگہ کے بارے میں ملتا ہے:
 
-The verse, in al-Suyuti's heading: «أذن للذين يقاتلون».
+لڑنے والوں کو اجازت دی گئی۔ یہ آیت احمد، ترمذی، حسن اور حکیم نے روایت کی، اور یہ ابن عباس سے تصدیق شدہ ہے، جنہوں نے فرمایا: نبی مکہ سے روانہ ہو گئے، اور ابو بکر نے فرمایا: 'ان کے نبی کو بھیجو تاکہ تم ہلاکت ہو جاؤ۔' تو اللہ نے ان لوگوں کے لیے اجازت نازل کی جو لڑ رہے ہیں، کہا کہ ان کے ساتھ ظلم ہوا ہے اور اللہ ان کی فتح کے قابل ہے۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/lubab-al-nuqul-suyuti|"لباب النقول فی اسماع النزول" از السیوتی]]، سورۃ الحج، آیت 39۔ آیت [[passage/quran-22-39|22-39]].
 
-أذن للذين يقاتلون الآية أخرج أحمد والترمذي وحسنة والحاكم وصححه عن ابن عباس قال خرج النبي من مكة فقال أبو بكر أخرجوا نبيهم ليهلكن فأنزل الله أذن للذين يقاتلون بأنهم ظلموا وإن الله على نصرهم لقدير
-
-## Place in the museum
-ماخذ: [[work/lubab-al-nuqul-suyuti|سیوطی کی «لباب النقول فی اسباب النزول»]]۔ آیت: [[passage/quran-22-39|قرآن 22-39]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/lubab-al-nuqul-suyuti|مکاشفہ کی وجوہات پر باب]]، اور اس کا حوالہ اس کے ریکارڈز 22:39 میں موجود ہے۔ {cite:lubab-nuqul-shamela-2247 22:39} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:lubab-nuqul-shamela-2247 22:39}
