@@ -1,11 +1,29 @@
 ---
 id: concept/nafkhat-as-sur
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/nafkhat-as-sur.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/tafsir-tantawi-wasit, PDF pp. 4384-4385" }
 ---
+## موجز
+تناول الطنطاوي في التفسير الوسيط «النفخ في الصور» في سورة المؤمنون، فبيّن المراد به وما يترتب عليه. {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
 
+## المراد بالنفخ
+قال إن المراد بالنفخ في الصور النفخة الثانية التي يقع عندها البعث والنشور. {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+وقيل إنها النفخة الأولى التي عندها يحيى الله الموتى. {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+وقال إن الصور آلة تُفوّض هيئتها إلى الله تعالى. {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+
+## ما بعد النفخ
+وقال إنه إذا نفخ إسرافيل في الصور فلا أنساب ولا أحساب بين الناس نافعة لهم في هذا الوقت، إذ النافع فيه هو الإيمان والعمل الصالح. {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+وذكر أنهم لا يتساءلون فيما بينهم لشدة الهول واستيلاء الفزع على النفوس، ثم يتساءلون في موقف آخر عندما يأذن الله لهم بذلك. {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+
+## الحساب بعد النفخ
+وقال إن وقت الحساب جاء بعد النفخ في الصور، فمن ثقلت موازين أعماله الصالحة فأولئك هم المفلحون، ومن خفت موازينه خسر نفسه. {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+
+## خلاصة
+فالنفخ في الصور عند الطنطاوي نفخة البعث، لا تنفع عندها الأنساب، وينفع الإيمان والعمل الصالح، ثم يجيء الحساب وتوزن الأعمال. {cite:tafsir-tantawi-wasit PDF pp. 4384-4385}
+
+## النص السابق
 ## نظرة عامة
 نفخ البوق يفتح يوم القيامة في المصادر السنية: أول نفخ للإعجاب ونفخ ثان للنهضة {cite:sahih-muslim}.
 

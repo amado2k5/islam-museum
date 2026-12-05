@@ -1,10 +1,26 @@
 ---
 id: concept/al-faza-al-akbar
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/concept/al-faza-al-akbar.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/muharrar-wajiz-dar-ibn-hazm, PDF pp. 3502-3503" }
 ---
+## موجز
+فسّر ابن عطية «الفزع الأكبر» في سورة الأنبياء بأنه عام في كل هول يكون في يوم القيامة، فكأن يوم القيامة بجملته هو الفزع الأكبر. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+
+## الأقوال
+قالت فرقة إنه ذبح الموت، وقالت فرقة إنه وقوع طبق جهنم على جهنم، وقالت فرقة إنه الأمر بأهل النار إلى النار، وقالت فرقة إنه وقت النفخة الآخرة. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+
+## ترجيح ابن عطية
+ورجّح أن يكون الفزع في الأوقات التي تُرجم فيها الظنون وتتعرض الحوادث. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+وحجته أن وقت ذبح الموت ووقوع الطبق قد حصل فيه أهل الجنة في الجنة، فذلك فزع بيّن أنه لا يصيب أحداً من أهل الجنة. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+وردّ الحديث المروي في ثلاثة على كثيب من المسك الأذفر بأنه لا أصل له. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+وقال إن الآية مع نزولها في خصوص مقصود تتناول كل من سعد في الآخرة، وروي عن علي أن عثمان منهم. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+
+## خلاصة
+فالفزع الأكبر عند ابن عطية عام في أهوال يوم القيامة، وأشبه أوقاته ما فيه رجم ظنون وتعرض حوادث، ولا يصيب أهل الجنة. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 3502-3503}
+
+## النص السابق
 ## نظرة عامة
 "أعظم رعب" هو تعبير قرآني من سورة الأنبية. تقول الآية إنها لن تصيبهم وأن الملائكة سيستقبلونهم بإعلان اليوم الذي وعد لهم ⁦([[passage/quran-21-103|آية أعظم رعب]])⁩ {cite:tafsir-ibn-kathir}.
 

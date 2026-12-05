@@ -2,9 +2,28 @@
 id: concept/bayt-al-mamur
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-58, source: "Sayyid Qutb, Fi Zilal al-Quran, commentary on Surat al-Tur (PDF pp. 4005-4006); al-Qurtubi, al-Jami li-Ahkam al-Quran, Risala ed., commentary on Surat al-Tur verse 4 (PDF pp. 6487-6488)" }
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/fi-zilal-al-quran, PDF pp. 4005-4006; source/jami-ahkam-quran-resala-v1, PDF pp. 6487-6488" }
 ---
+## Overview
+[[person/sayyid-qutb|Sayyid Qutb]] treats the frequented house in Surat al-Tur, among the things by which God swears. {cite:fi-zilal-al-quran PDF pp. 4005-4006}
+
+## What it is
+He says it may be the Kaaba, but the more likely view is that it is the house of the angels' worship in heaven, because of what is in the two Sahihs in the hadith of the Night Journey. {cite:fi-zilal-al-quran PDF pp. 4005-4006}
+He says seventy thousand enter it every day and do not return to it, worshipping in it and circumambulating it as the people of earth circumambulate their Kaaba. {cite:fi-zilal-al-quran PDF pp. 4005-4006}
+He says the raised roof is the sky, as Sufyan al-Thawri, Shu'ba and Abu al-Ahwas said from Simak. {cite:fi-zilal-al-quran PDF pp. 4005-4006}
+
+## In al-Qurtubi
+[[person/al-qurtubi|Al-Qurtubi]] reports the hadith of Malik ibn Sa'sa'a that the Prophet was brought to the fourth heaven and the frequented house was raised for him, opposite the Kaaba, so that if it fell it would fall on it; seventy thousand angels enter it every day, and when they leave they do not return to it. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
+He reports al-Qushayri from Ibn Abbas that it is in the lowest heaven. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
+He reports Abu Bakr al-Anbari that Ibn al-Kawwa asked Ali about it and he said: a house above seven heavens under the Throne called al-Durah. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
+He reports al-Hasan saying it is the Kaaba. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
+He reports al-Rabi ibn Anas saying it was on earth at the site of the Kaaba in Adam's time, and when the water rose it was raised opposite it in the lowest heaven. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
+
+## Summary
+So for Qutb the frequented house is the angels' house of worship in heaven, while in al-Qurtubi the reports differ between the lowest and the fourth heaven, and between it and the Kaaba. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488} {cite:fi-zilal-al-quran PDF pp. 4005-4006}
+
+## Earlier text
 ## Overview
 Al-Bayt al-Ma'mur, "the Frequented House", is named in [[passage/quran-52-4|al-Tur 4]] among the things sworn by at the opening of Surat al-Tur. The hadiths and commentators explain it as a house in heaven which the angels enter to worship, with differences over where it is, what it is called and some of what is reported about it. This page gathers what [[person/sayyid-qutb|Sayyid Qutb]] says in [[work/fi-zilal-al-quran|Fi Zilal al-Quran]] and what [[person/al-qurtubi|al-Qurtubi]] collects in his commentary. {cite:fi-zilal-al-quran PDF pp. 4005-4006} {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
 

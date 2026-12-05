@@ -3,8 +3,25 @@ id: concept/hisab-al-hajj-wal-umra
 lang: ar
 source_lang: ar
 translators: []
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-57, source: "Ibn Abd al-Barr, al-Tamhid (Awqaf Morocco ed. 1967), comment on a hadith of Abu Hurayra (PDF pp. 8447-8448)" }
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/tamhid-awqaf-maghrib-1967, PDF pp. 8447-8448" }
 ---
+## موجز
+أورد [[person/ibn-abd-al-barr|ابن عبد البر]] في التمهيد حديث أبي هريرة: «الحج المبرور ليس له جزاء إلا الجنة، والعمرة إلى العمرة تكفر ما بينهما». {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+
+## انفراد سمي
+قال إن هذا حديث انفرد به سمي، ليس يرويه غيره، وإن الناس احتاجوا إليه فيه. {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+وذكر أن سمياً رواه عن أبيه أبي صالح. {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+
+## معنى التكفير
+وقال إن قوله «العمرة إلى العمرة تكفر ما بينهما» مثل قوله: «الجمعة إلى الجمعة كفارة لما بينهما ما اجتنبت الكبائر». {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+
+## الحج المبرور
+وقال إن الحج المبرور هو الذي لا رياء فيه ولا سمعة ولا رفث فيه ولا فسوق، ويكون بمال حلال. {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+
+## خلاصة
+فحديث الحج والعمرة عند ابن عبد البر من انفراد سمي، ومعنى تكفير العمرة كمعنى تكفير الجمعة، والحج المبرور ما سلم من الرياء والفسوق وكان بمال حلال. {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
+
+## النص السابق
 ## موجز
 يورد [[person/ibn-abd-al-barr|ابن عبد البر]] في [[work/al-tamhid-ibn-abd-al-barr|التمهيد]] حديثاً عن [[person/abu-hurayra|أبي هريرة]] فيه أن الحج المبرور ليس له جزاء إلا الجنة، وأن العمرة إلى العمرة تكفر ما بينهما، ويعلق عليه. {cite:tamhid-awqaf-maghrib-1967 PDF pp. 8447-8448}
 

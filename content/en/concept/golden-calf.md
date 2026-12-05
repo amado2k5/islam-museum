@@ -2,9 +2,27 @@
 id: concept/golden-calf
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-57, source: "Rashid Rida, Tafsir al-Manar, vol. 9, commentary on Surat al-A'raf (PDF pp. 93-94)" }
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/tafsir-manar-v09, PDF pp. 93-94" }
 ---
+## Overview
+Tafsir al-Manar treats the Samiri's calf in its commentary on Surat al-A'raf: it reports what was said of the people's idols, then explains why they were ready to worship the calf. {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## Ibn Jurayj's report
+Ibn Jurayj said their idols were statues of cows made of bronze, and when the Samiri's calf appeared it was made to seem to them one of those cows. {cite:tafsir-manar-v09 PDF pp. 93-94}
+He said that was the first affair of the calf, so that God would have a proof against them and then take revenge on them. {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## The author of al-Manar's comment
+The author of al-Manar says Ibn Jurayj did not know that the ancient Egyptians worshipped a calf named Apis, and that the Children of Israel worshipped it with them and saw its statues erected in their temples. {cite:tafsir-manar-v09 PDF pp. 93-94}
+So the Samiri made the calf for them only after their familiarity with worshipping it, and their nerves were affected by what they inherited of its awe. {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## The verse
+He explains their drinking it into their hearts by their earlier disbelief, that is, by the inheritance ingrained in the soul over long time and succeeding generations. {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## Summary
+So for the author of al-Manar the calf is the fruit of an old familiarity inherited by the Children of Israel from Egypt, not a sudden invention of the Samiri. {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## Earlier text
 ## Overview
 The calf of the Samiri is discussed by [[person/rashid-rida|Rashid Rida]] in [[work/tafsir-al-manar|Tafsir al-Manar]] in his commentary on Surat al-A'raf; he first passes on a report from [[person/ibn-jurayj|Ibn Jurayj]] and then comments on it. {cite:tafsir-manar-v09 PDF pp. 93-94}
 

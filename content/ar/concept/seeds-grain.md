@@ -3,8 +3,26 @@ id: concept/seeds-grain
 lang: ar
 source_lang: ar
 translators: []
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-58, source: "al-Tabari, Jami al-Bayan, Shakir ed. vol. 11, commentary on Surat al-Anam verse 95 (PDF pp. 551-552); al-Zamakhshari, al-Kashshaf, Dar al-Marifa ed. 2009 (PDF pp. 465-466)" }
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/tafsir-tabari-shakir-v11, PDF pp. 551-552; source/kashshaf-dar-al-marifa-shiha-2009, PDF pp. 465-466" }
 ---
+## موجز
+تناول [[person/al-tabari|الطبري]] «فالق الحب والنوى» في سورة الأنعام، فبيّن معنى الفلق ثم رجّح بين الأقوال. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+
+## معنى الفلق
+قال إنه فالق الحب عن السنبلة، وفالق النواة عن النخلة، وإن الله فالق ذلك، فلقه فأنبت منه ما أنبت. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+وقال آخرون إن معنى «فالق» خالق، وقال غيرهم إنه الشق الذي يكون في النواة وفي الحنطة. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+ورجّح الطبري أنه إنما عنى أنه فالق الحب عن النبات، والنوى عن الغروس والأشجار. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+وقال إن تفسير «فلق الله الشيء» بمعنى خلق لا يعرف في كلام العرب. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+
+## عند الزمخشري
+وقال [[person/al-zamakhshari|الزمخشري]] إن معناه فالق الحب والنوى بالنبات والشجر. {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+وعن مجاهد أنه أراد الشقين اللذين في النواة والحنطة. {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+وقال إن «مخرج الحي من الميت» إرادة الحيوان والنامي من النطف والبيض والحب والنوى. {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+
+## خلاصة
+فالحب والنوى عند الطبري يُفلقان عن النبات والشجر، لا بمعنى الخلق، وهو معنى اختاره الزمخشري أيضاً، وجعله من جنس إخراج الحي من الميت. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552} {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+
+## النص السابق
 ## موجز
 الحب والنوى من الألفاظ التي تجمعها آية الأنعام [[passage/quran-6-95|الأنعام 95]]، حيث يصف القرآن فعل الله في الحب والنوى بأنه فلق. وفي تفسيرها يعرض [[person/al-tabari|الطبري]] في [[work/jami-al-bayan|جامع البيان]] ثلاثة أقوال في معنى «فالق»، ويرجّح أحدها، ويعرض [[person/al-zamakhshari|الزمخشري]] في [[work/al-kashshaf|الكشاف]] معنى الفلق وصلته بإخراج الحي من الميت. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552} {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
 

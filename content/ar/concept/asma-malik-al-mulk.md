@@ -1,11 +1,30 @@
 ---
 id: concept/asma-malik-al-mulk
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/asma-malik-al-mulk.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/fi-zilal-al-quran, PDF pp. 505-506; source/muharrar-wajiz-dar-ibn-hazm, PDF pp. 679-680" }
 ---
+## موجز
+تناول [[person/sayyid-qutb|سيد قطب]] في ظلال القرآن النداء «قل اللهم مالك الملك» في سورة آل عمران، فبيّن ما فيه من إثبات الألوهية والحاكمية. {cite:fi-zilal-al-quran PDF pp. 505-506}
 
+## الملك كله لله
+قال إن الآية مظهر للألوهية وللحاكمية التي لا شريك لله فيها ولا شبيه. {cite:fi-zilal-al-quran PDF pp. 505-506}
+وقال إنه «مالك الملك بلا شريك»، وإنه يملك من يشاء ما يشاء تمليك العارية. {cite:fi-zilal-al-quran PDF pp. 505-506}
+فليس لأحد ملكية أصيلة يتصرف فيها على هواه، بل هي ملكية معارة خاضعة لشروط المملك الأصلي. {cite:fi-zilal-al-quran PDF pp. 505-506}
+
+## في تدبيره
+وقال إن في قوامة الله الخير كله، فهو يؤتي الملك وينزعه ويعز ويذل بالقسط والعدل، فهو الخير الحقيقي في جميع الحالات. {cite:fi-zilal-al-quran PDF pp. 505-506}
+وهذا التدبير لأمر البشر ليس إلا طرفاً من القوامة الكبرى على شؤون الكون والحياة. {cite:fi-zilal-al-quran PDF pp. 505-506}
+
+## عند ابن عطية
+وقال ابن عطية في آية طالوت إن الملك ملك الله والمال مال الله، يوسع على من يشاء ويضيق على من يشاء. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 679-680}
+وفسّر «واسع عليم» بأن قدرته وعلمه وسعا كل شيء. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 679-680}
+
+## خلاصة
+فمالك الملك عند قطب هو المالك الواحد بلا شريك، يملك من يشاء تمليك عارية، وتدبيره كله خير وعدل، وهو عند ابن عطية مالك الملك والمال جميعاً. {cite:fi-zilal-al-quran PDF pp. 505-506} {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 679-680}
+
+## النص السابق
 ## موجز
 مالك المملكة: يمنح السيادة لمن يشاء ويأخذها من يشاء. هذا هو الاسم رقم 84 في قائمة أجمل أسماء الله المذكورة في حديث أبو هريرة عن الترمذي {cite:jami-al-tirmidhi}; يكرس ابن قيم الجوزية فصلا لشرح هذه الأسماء في جلال الأفهام {cite:jala-afham-ibn-qayyim}.
 

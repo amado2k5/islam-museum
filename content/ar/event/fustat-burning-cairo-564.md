@@ -1,10 +1,24 @@
 ---
 id: event/fustat-burning-cairo-564
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/fustat-burning-cairo-564.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/kamil-ibn-al-athir, vol. 10 p. 12" }
 ---
+## موجز
+في سنة 0564هـ قصد الفرنج ديار مصر، فنازلوا بلبيس وملكوها قهراً في مستهل صفر ونهبوها وقتلوا فيها وأسروا. {cite:kamil-ibn-al-athir vol. 10 p. 12}
+
+## إحراق مصر
+ثم ساروا من بلبيس إلى مصر فنزلوا على القاهرة عاشر صفر وحصروها. {cite:kamil-ibn-al-athir vol. 10 p. 12} وأمر شاور بإحراق مدينة مصر تاسع صفر، وأمر أهلها بالانتقال منها إلى القاهرة، وأن يُنهب البلد. {cite:kamil-ibn-al-athir vol. 10 p. 12} فانتقل الناس وبقوا على الطرق، ونهبت المدينة وافتقر أهلها وذهبت أموالهم ونعمتهم. {cite:kamil-ibn-al-athir vol. 10 p. 13}
+
+## مدة الحريق
+فبقيت النار تحرقها أربعة وخمسين يوماً. {cite:kamil-ibn-al-athir vol. 10 p. 13}
+
+## استغاثة العاضد
+وأرسل الخليفة العاضد إلى نور الدين يستغيث به، وأرسل في الكتب شعور النساء، فشرع نور الدين في تسيير الجيوش. {cite:kamil-ibn-al-athir vol. 10 p. 13} وكان ملك الفرنج قد أبى أول الأمر قصدها وقال إنه لا طمع له فيها. {cite:kamil-ibn-al-athir vol. 10 p. 12}
+
+## النص السابق
+
 ## نظرة عامة
 يقول السويوطي في "تاريخ الخلفاء" إن الفرنجة جاءوا نحو أرض مصر عام 564 ه مع جيش عظيم، واستولوا على بلباي وحاصروا القاهرة. أحرق حاكمها [[place/al-fustat|فوسات]] خوفا منهم. {cite:tarikh-khulafa-minhaj-1434 p.680}
 
