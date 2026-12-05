@@ -2,17 +2,17 @@
 id: passage/lubab-s006-a082
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s006-a082.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-An'am 6:82, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, yang Maha Agung: "Mereka yang percaya" — disebutkan dalam "Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «الذين آمنوا».
+Mereka yang percaya pada ayat itu, Ibn Abi Hatim menceritakan dari Ubaydullah ibn Zuhr dari Bakr ibn Suwaddah: Seorang pria dari musuh menyerang Muslim dan membunuh orang lain, lalu membawa dan membunuh orang lain, lalu dia membawa dan membunuh yang lain, lalu berkata, "Apakah Islam akan menguntungkan aku setelah ini?" Rasulullah berkata, "Ya." Dia memukul kudanya dan masuk di antara mereka, lalu menyerang bersama para sahabatnya dan membunuh seorang lagi, lalu seorang lagi, lalu satu lagi, kemudian satu lagi, kemudian satu lagi, kemudian membunuh. Dia berkata, "Maka mereka melihat bahwa ayat ini telah diwahyukan kepada mereka yang percaya dan tidak mencampuradukkan iman mereka dengan ketidakadilan ayat itu."
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-An'am, ayat 82. Ayat [[passage/quran-6-82|6-82]].
 
-الذين آمنوا الآية أخرج ابن أبي حاتم عن عبيد الله بن زحر عن بكر بن سوادة قال حمل رجل من العدو على المسلمين فقتل رجلا ثم حمل فقتل آخر ثم حمل فقتل آخر ثم قال أينفعني الإسلام بعد هذا فقال رسول الله نعم فضرب فرسه فدخل فيهم ثم حمل على أصحابه فقتل رجلا ثم آخر ثم آخر ثم قتل قال فيرون أن هذه الآية نزلت فيه الذين آمنوا ولم يلبسوا إيمانهم بظلم الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-6-82|Al-Qur'an 6-82]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan-nya 6:82. {cite:lubab-nuqul-shamela-2247 6:82} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 6:82}

@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a041
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s009-a041.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya Bara'a (at-Tawba) 9:41, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, Yang Tertinggi: "Keluarkan dengan ringan dan berat" — muncul dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «انفروا خفافا وثقالا».
+Bergeraklah dengan ringan dan berat. Ayat yang diceritakan Ibn Jarir dari Hadrami bahwa dia menyebutkan kepadanya orang-orang yang mungkin sakit atau tua, dan dia akan berkata, "Aku berdosa." Jadi Allah mengungkapkan, "Keluarkan, ringan dan berat."
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Bara'ah, ayat 41. Ayat [[passage/quran-9-41|9-41]].
 
-انفروا خفافا وثقالا الآية أخرج ابن جرير عن حضرمي أنه ذكر له أناسا كانوا عسى أن يكون أحدهم عليلا أو كبيرا فيقول إني آثم فأنزل الله انفروا خفافا وثقالا
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-9-41|Al-Qur'an 9-41]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan 9:41. {cite:lubab-nuqul-shamela-2247 9:41} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 9:41}

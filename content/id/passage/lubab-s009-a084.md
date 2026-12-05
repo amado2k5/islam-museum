@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a084
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s009-a084.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya Bara'a (at-Tawba) 9:84, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan jangan kirimkan berkah kepada siapa pun dari mereka" — Tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti mengenai tempat ini:
 
-The verse, in al-Suyuti's heading: «ولا تصل على أحد منهم».
+Dan janganlah berdoa atas salah satu dari mereka. Ayat itu diceritakan oleh dua Syekh dari Ibn Umar, yang berkata: Ketika Abdullah ibn Ubayy wafat, putranya datang kepada Rasulullah Allah dan meminta agar ia memberikan bajunya untuk menutupi ayahnya. Ia memberikannya, lalu meminta agar ia berdoa atas ayahnya. Ia berdiri untuk berdoa atas dirinya. Umar ibn al-Khattab berdiri, mengambil jubahnya, dan berkata: Wahai Rasulullah, doakan dia, karena Tuhanmu melarang suruh kamu berdoa atas orang munafik. Dia berkata: Allah hanya memberiku pilihan shalat. Dia berkata, 'Mohon ampun untuk mereka atau jangan minta ampun untuk mereka. Jika kamu minta ampun untuk mereka tujuh puluh kali dan aku akan tingkatkan menjadi tujuh puluh.' Dia berkata, 'Dia munafik.' Jadi doakan untuknya, dan Allah mewahyukan. Jangan berdoa atas siapa pun dari mereka, dan jangan berdiri di kubur-Nya. Jadi dia meninggalkan shalat atas mereka. Ini dilaporkan dari hadis Umar, Anas, Yabir, dan lainnya (K)
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Bara'ah, ayat 84. Ayat [[passage/quran-9-84|9-84]].
 
-ولا تصل على أحد منهم الآية روى الشيخان عن ابن عمر قال لما توفي عبد الله ابن أبي جاء ابنه إلى رسول الله فسأله أن يعطيه قميصه يكفن فيه أباه فأعطاه ثم سأله أن يصلي عليه فقام ليصلي عليه فقام عمر بن الخطاب فأخذ بثوبه وقال يا رسول الله أتصلي عليه وقد نهاك ربك أن تصلي على المنافقين قال إنما خيرني الله فقال استغفر لهم أو لا تستغفر لهم إن تستغفر لهم سبعين مرة وسأزيده على السبعين فقال إنه منافق فصلي عليه فأنزل الله ولا تصل على أحد منهم مات أبدا ولا تقم على قبره فترك الصلاة عليهم وورد ذلك من حديث عمر وأنس وجابر وغيرهم ⁦(ك)⁩
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-9-84|Al-Qur'an 9-84]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 9:84. {cite:lubab-nuqul-shamela-2247 9:84} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 9:84}

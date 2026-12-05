@@ -2,17 +2,17 @@
 id: passage/lubab-s006-a065
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s006-a065.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-An'am 6:65, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Katakanlah, Dia Mampu Menunjukkan Tanda-tanda" — Tertulis dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «قل هو القادر الآيات».
+Katakanlah, Dia adalah Yang Maha Kuasa. Ibn Abi Hatim menceritakan dari Zayd ibn Aslam yang berkata: Ketika terungkap, katakanlah, 'Dia mampu menjatuhkan hukuman ke atas kamu.' Ayat itu berkata: Rasulullah berkata: "Jangan kembali kepadaku sebagai orang kafir, saling memukul leher dengan pedang. Mereka berkata, 'Dan kami bersaksi bahwa tidak ada tuhan selain Allah dan engkau adalah Rasulullah.' Beberapa orang berkata, 'Ini tidak akan terjadi jika kita saling membunuh saat kita masih Muslim.' Maka terungkaplah. Lihatlah bagaimana kami membalikkan ayat-ayat agar mereka mengerti, tetapi kaummu menyangkalnya, dan itulah kebenaran. Katakanlah, 'Aku bukan penjaga atas setiap berita yang dikonfirmasi, maka kamu akan tahu.' (K)
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-An'am, ayat 65. Ayat [[passage/quran-6-65|6-65]].
 
-قل هو القادر الآيات أخرج ابن أبي حاتم عن زيد ابن أسلم قال لما نزلت قل هو القادر على أن يبعث عليكم عذابا من فوقكم الآية قال رسول الله لا ترجعوا بعدي كفارا يضرب بعضكم رقاب بعض بالسيوف قالوا ونحن نشهد أن لا إله إلا الله وأنك رسول الله فقال بعض الناس لا يكون هذا أبدا أن يقتل بعضنا بعضا ونحن مسلمون فنزلت انظر كيف نصرف الآيات لعلهم يفقهون وكذب به قومك وهو الحق قل لست عليكم بوكيل لكل نبإ مستقر وسوف تعلمون ⁦(ك)⁩
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-6-65|Al-Qur'an 6-65]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 6:65. {cite:lubab-nuqul-shamela-2247 6:65} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 6:65}

@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a039
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s009-a039.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya Bara'a (at-Tawba) 9:39, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Kecuali jika kamu berpaling" — Tertulis dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «إلا تنفروا».
+Jangan menolak ayat itu. Ibn Abi Hatim menceritakan dari Najdah ibn Nafi' yang berkata: Aku bertanya kepada Ibn Abbas tentang ayat ini, dan dia berkata: Rasulullah menggerakkan orang Arab yang hidup dan mereka menjadi lebih berat darinya. Maka Allah berfirman: Janganlah mengusirnya; Dia akan menghukum kamu dengan hukuman yang menyakitkan, maka Dia menahan hujan dari mereka, dan hukuman mereka adalah
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Bara'ah, ayat 39. Ayat [[passage/quran-9-39|9-39]].
 
-إلا تنفروا الآية أخرج ابن أبي حاتم عن نجدة بن نفيع قال سألت ابن عباس عن هذه الآية فقال استنفر رسول الله أحياء من العرب فتثاقلوا عنه فأنزل الله إلا تنفروا يعذبكم عذابا أليما فامسك عنهم المطر فكان عذابهم
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-9-39|Al-Qur'an 9-39]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan 9:39. {cite:lubab-nuqul-shamela-2247 9:39} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 9:39}
