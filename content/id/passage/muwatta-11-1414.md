@@ -2,12 +2,15 @@
 id: passage/muwatta-11-1414
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/passage/muwatta-11-1414.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/muwatta-11-1414.md}
 ---
 
 ## Ringkasan
-Malik meriwayatkan dari Nafi’ bahwa ia berkata: Aku melempar batu ke arah dua ekor burung ketika aku berada di tepi sungai, dan batu itu mengenai keduanya. Salah satu burung mati, lalu Abdullah bin Umar membuangnya. Adapun burung yang satunya lagi, Abdullah bin Umar hendak menyembelihnya dengan kapak, tetapi burung itu mati sebelum sempat disembelih, lalu Abdullah juga membuangnya. {cite:muwatta-maruf-1997 p.635}
+Malik menceritakan dari Nafi' bahwa ia berkata: Saya melempar dua burung dengan batu saat saya berada di tebing, mengenai mereka. Salah satunya meninggal, dan Abdullah ibn Umar membakarnya, sementara yang lain pergi membakarnya dengan datang dan meninggal sebelum sempat menikamnya, dan Abdullah juga melukainya. {cite:muwatta-maruf-1997 p.635}
 
 ## Lokasinya di museum
-Kitab ini termasuk dalam [[passage/muwatta-kitab-11-sayd|Al-Muwatta, Kitab Perburuan]]. Sumbernya adalah [[work/muwatta-malik|Al-Muwatta]]. Kitab ini menyebutkan [[person/nafi-al-madani|Nafi’ al-Madani]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], dan [[place/al-jurf|al-Juruf]]. Kitab ini digunakan sebagai dasar untuk bab-bab tentang [[practice/sayd|sayd]].
+jatuh ke dalam [[passage/muwatta-kitab-11-sayd|Al-Muwatta, Buku Berburu]]. Sumber [[work/muwatta-malik|Al-Muwatta]]. Sebutan [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[place/al-jurf|Tebing]]. Dan dibangun di atasnya di dalam pintu [[practice/sayd|sayd]].
+
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/muwatta-malik|Al-Muwatta]], dan referensinya terdapat dalam catatannya tahun 1414. {cite:muwatta-maruf-1997 1414} Catatan museum mengklasifikasikannya sebagai novel di Muwatta. {cite:muwatta-maruf-1997 1414}
