@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Doc 98 rule R16 (founder, 5 December 2026): any idle Vast box is given a book to OCR until it gets more work, and the OCR yields to real work at the next page batch.
 - `scripts/research/vast_sync.py` now syncs `vast11`, the harvest-and-mine box (instance 64254978, RTX A6000, rented 5 December 2026).
 - `scripts/research/vast_sync.py` now syncs `vast10`, the A100 80GB miner test box (instance 64253303, rented 5 December 2026).
 - `scripts/research/vast_sync.py` now syncs the new miner box `vast9` (instance 64248619, rented 5 December 2026).
