@@ -2,12 +2,15 @@
 id: passage/muwatta-1-455
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-455.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-455.md}
 ---
 
 ## Özet
-İmam rükû halindeyken gelenin ne yapması gerektiğine dair bir rivayet: Malik, Abdullah ibn Mes'ud'un rükûya ulaşana kadar sürünerek rükû ettiğini duyduğunu rivayet eder. Araştırmacı, bunu Ebu Mus'ab ve Suveyd'in Malik'ten rivayet ettiğini ve Abdülrazzak'ın Katade'den İbn Mes'ud'un rükûdan önce rükû etmenin sakıncası olmadığını söylediğini ve Zeyd ibn Vahb'tan da imam rükû halindeyken İbn Mes'ud ile birlikte camiye girdiklerini, ikisinin de rükû ettikten sonra rükûya ulaşana kadar ilerlediklerini aktarır. {cite:muwatta-maruf-1997 p.233}
+İmam eğilirken ne yapılması gerektiğine dair bölüme dair bir mesaj: Malik, Abdullah bin Mas'ud'un sıraya ulaşana kadar eğildiğini duyduğunu anlatır. Araştırmacı, bunu Malik, Ebu Mus'ab ve Suveyd'den, Abd al-Razzaq'ın ise Katadah'tan İbn Mas'ud'un sıranın altında eğilmenin caiz olduğunu anlattığını ve Zayd bin Wahb'dan İmam eğilirken İbn Mas'ud ile birlikte camiye girdiğini, ardından sıraya geçene kadar devam ettiğini anlatır. {cite:muwatta-maruf-1997 p.233}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/abdullah-ibn-masud|Abdullah ibn Mes'ud]]'dan bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-masud|Abdullah bin Masoud]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.455'tir. {cite:muwatta-maruf-1997 1.455} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.455}

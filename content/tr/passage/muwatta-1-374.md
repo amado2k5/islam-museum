@@ -2,12 +2,15 @@
 id: passage/muwatta-1-374
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-374.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-374.md}
 ---
 
 ## Özet
-Tek elbise ile namaz kılmanın caizliğine dair bir rivayet: Malik, Cabir ibn Abdullah'ın tek elbise ile namaz kıldığını duyduğunu bildirmiştir. Araştırmacı, bunu Ebu Mus'ab'ın Malik'ten rivayet ettiğini belirtmektedir. {cite:muwatta-maruf-1997 p.203}
+Tek giysiyle namaz kılma imtiyazı ile ilgili bir mesaj: Malik, Cabir ibn Abdullah'ın tek bir giysiyle namaz kıldığını duyduğunu anlatır. Doğrulayıcı, Ebu Musab'ın bunu Malik'ten anlattığını belirtir. {cite:muwatta-maruf-1997 p.203}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Dua Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/jabir-ibn-abdullah|Cabir ibn Abdullah]]'dan bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/jabir-ibn-abdullah|Cabir bin Abdullah]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.374'tür. {cite:muwatta-maruf-1997 1.374} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.374}

@@ -2,12 +2,15 @@
 id: passage/muwatta-1-432
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-432.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-432.md}
 ---
 
 ## Özet
-Namaz sırasında çakıl taşları üzerinde silme ile ilgili ilk rivayet. Yahya'nın Malik'ten, o da Ebu Cafer el-Kari'den rivayet ettiğine göre: Abdullah ibn Ömer, secdeye eğildiğinde alnının değdiği çakıl taşlarının üzerinde hafifçe sildiğini görmüştür. Araştırmacı, bunun Malik'ten Ebu Musab, Suveyd ve Yahya ibn Bukayr'dan rivayet edildiğini ve el-Beyhaki tarafından kaydedildiğini belirtmektedir. {cite:muwatta-maruf-1997 p.223}
+Bölümdeki ilk anlatım, namazda çakıl silme hakkındadır. Yahya, bunu Ebu Ca'far'dan Malik'ten anlatır: Abdullah ibn Ömer, eğilip eğilip çakılları alnının yerine hafifçe sildiğini görmüştür. Doğrulayıcı, bunu Malik, Ebu Musab, Suveyd ve Yahya ibn Bukayr'dan anlattığını belirtir, El-Bayhaki'ye göre. {cite:muwatta-maruf-1997 p.223}
 
 ## Müzedeki konumu
-Bu metin [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]] ve [[person/abu-jafar-al-qari|Ebu Cafer al-Kari]]'den bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/abu-jafar-al-qari|abu jafar al qari]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.432'dir. {cite:muwatta-maruf-1997 1.432} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.432}

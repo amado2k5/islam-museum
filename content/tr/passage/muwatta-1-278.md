@@ -2,12 +2,15 @@
 id: passage/muwatta-1-278
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-278.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-278.md}
 ---
 
 ## Özet
-Malik, İbn Şihab'a, imamın tekbir getirmeden önce minberden inmesi durumunda Cuma günü konuşmanın sakıncası olup olmadığını sorduğunu ve İbn Şihab'ın şöyle dediğini aktarır: "Bunda bir sakınca yoktur." Bu, imamın Cuma günü hutbe okurken dikkatle dinlemek hakkında rivayet edilenler bölümünde yer almaktadır. Araştırmacı, bunu Ebu Musab ve Suveyd'in Malik'ten rivayet ettiğini belirtmektedir. {cite:muwatta-maruf-1997 p.161}
+Malik, imam kürsüden inerken Cuma günü konuşmayı İbn Şihab'a sorduğunu anlatır. İbn Şihab şöyle der: Bunda zarar yoktur; bu, imam vaazı verirken Cuma günü dikkatle dinlemekle ilgili bölümde yer alır. Doğrulayıcı, bunu Malik Ebu Mus'ab ve Suveyd'den rivayet ettiğini belirtir. {cite:muwatta-maruf-1997 p.161}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/muhammad-ibn-shihab-al-zuhri|Muhammed ibn Şihab el-Zuhri]] ve [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahseder. [[practice/salah|Namaz]] bölümlerinin temelini oluşturur.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.278'dir. {cite:muwatta-maruf-1997 1.278} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.278}

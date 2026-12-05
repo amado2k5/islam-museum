@@ -2,12 +2,15 @@
 id: passage/muwatta-1-409
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-409.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-409.md}
 ---
 
 ## Özet
-Yolculuk halindeyken yapılan gönüllü namazlara ilişkin bir rivayet: Malik, el-Kâsim ibn Muhammed, Urve ibn el-Zübeyr ve Ebu Bekr ibn Abd el-Rahman'ın yolculuk halindeyken gönüllü namazlar kıldıklarını duyduğunu bildirmiştir. Editör, bunu Ebu Mus'ab ve Suveyd'in Malik'ten rivayet ettiğini belirtmektedir. {cite:muwatta-maruf-1997 p.214}
+Seyahat sırasında gönüllü namazlar hakkındaki bölümdeki bir mesaj: Malik, Al-Kasım ibn Muhammed, Urwah ibn Al-Zubayr ve Ebu Bekir bin Abdülrahman'ın seyahat ederken gönüllü namaz kıldığını duyduğunu anlatır. Doğrulayıcı, bunu Malik, Ebu Mus'ab ve Suveyd'den rivayet ettiğini belirtir. {cite:muwatta-maruf-1997 p.214}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/al-qasim-ibn-muhammad|El-Kâsım ibn Muhammed]], [[person/urwa-ibn-al-zubayr|Urve ibn El-Zübeyr]] ve [[person/abu-bakr-ibn-abd-al-rahman-ibn-al-harith|Ebu Bekir ibn Abdül-Rahman ibn El-Harith]]'ten bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/al-qasim-ibn-muhammad|El-Kasım bin Muhammed]]، و [[person/urwa-ibn-al-zubayr|Urva bin el-Zubeyr]]، و [[person/abu-bakr-ibn-abd-al-rahman-ibn-al-harith|abu bakr ibn abd al rahman ibn al harith]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarında 1.409 referansı bulunmaktadır. {cite:muwatta-maruf-1997 1.409} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.409}

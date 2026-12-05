@@ -2,12 +2,15 @@
 id: passage/muwatta-1-434
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-434.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-434.md}
 ---
 
 ## Özet
-Safların düzeltilmesi bölümündeki ilk hadis. Yahya'nın Malik'ten, o da Nafi'den rivayet ettiğine göre, Ömer ibn el-Hattab safların düzeltilmesini emrederdi ve saflar düzeltildiğini kendisine bildirdikleri zaman tekbir getirirdi (Allahu Ekber). Araştırmacı, bunun Ebu Mus'ab ve Suveyd'den, o da Malik'ten rivayet edildiğini ve Abdül-Razzak'ın bunu Nafi'den, o da İbn Ömer'den rivayetle eklediğini ve Tirmizi'nin bunu hadis (227)'den sonra zikrettiğini belirtiyor. {cite:muwatta-maruf-1997 p.224}
+İlk rapor, sıraların düzleştirilmesiyle ilgili bölümdedir. Yahya, Nafi'den Malik'ten Ömer bin El-Hattab'ın sıraların düzleştirilmesini emrettiğini ve ona geldiklerinde kibirli olduğunu söylediğini anlatır. Doğrulayıcı, bunu Malik, Ebu Mus'ab ve Suveyd'den anlattığını, Abdülrezzak'ın ise İbn Ömer'den Nafi' aracılığıyla anlattığını ve Tirmidi'nin hadisten sonra yorum yaptığını (227) belirtir. {cite:muwatta-maruf-1997 p.224}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Dua Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/umar-ibn-al-khattab|Ömer ibn el-Hattab]] ve [[person/nafi-mawla-ibn-umar|Nafi Mevla ibn Ömer]]'dan bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/umar-ibn-al-khattab|Ömer bin el-Hattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.434'tür. {cite:muwatta-maruf-1997 1.434} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.434}

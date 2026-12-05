@@ -2,12 +2,15 @@
 id: passage/muwatta-1-454
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-454.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-454.md}
 ---
 
 ## Özet
-İmamın rükû halindeyken gelenin ne yapması gerektiğine dair ilk rivayet, Yahya'nın Malik'ten, onun da İbn Şihab'tan, onun da Ebu Umame ibn Sahl ibn Huneyf'ten rivayet ettiğine göre şöyledir: Zeyd ibn Sabit mescide girdi ve insanların rükû halinde olduğunu gördü, bu yüzden o da rükû etti ve sonra safa ulaşana kadar sürünerek ilerledi. Araştırmacı, Ebu Mus'ab ve Suveyd'in bunu Malik'ten rivayet ettiğini, el-Beyhak'ın ise Malik'inkinden farklı bir rivayet zinciriyle bunu dahil ettiğini ve Abd el-Razzaq'ın Sa'd ibn İbrahim'den rivayet ederek Zeyd'in rükû ettikten sonra rükû halinde yürüdüğünü belirttiğini aktarmaktadır. {cite:muwatta-maruf-1997 p.233}
+İlk rivayet, imam eğilirken ne yapılması gerektiğiyle ilgili bölümdedir. Yahya, Malik'ten İbn Şihab'dan, Ebu Umamah ibn Sahl ibn Hunayf'ten rivayet eder: Zayd ibn Tebit camiye girdi, eğilen insanları gördü, sonra eğildi ve sıraya ulaşana kadar döndü. Doğrulayıcı, bunu Malik, Ebu Mus'ab ve Suveyd'den anlattığını, El-Bayhaqi'nin Malik'in yolu olmadan anlattığını ve Abdülrazzaq'ın Sa'd ibn İbrahim'den Zeyd'in eğilip sonra eğilirken yürüdüğünü anlattığını belirtir. {cite:muwatta-maruf-1997 p.233}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/zayd-ibn-thabit|Zayd ibn Sabit]], [[person/abu-umama-ibn-sahl-ibn-hunayf|Ebu Umama ibn Sahl ibn Huneyf]] ve [[person/muhammad-ibn-shihab-al-zuhri|Muhammed ibn Şihab el-Zuhri]]'den bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/zayd-ibn-thabit|Zaid bin Thabit]]، و [[person/abu-umama-ibn-sahl-ibn-hunayf|abu umama ibn sahl ibn hunayf]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.454'tür. {cite:muwatta-maruf-1997 1.454} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.454}

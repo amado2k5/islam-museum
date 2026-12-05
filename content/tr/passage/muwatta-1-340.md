@@ -2,12 +2,15 @@
 id: passage/muwatta-1-340
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-340.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-340.md}
 ---
 
 ## Özet
-Malik'in Abdülrahman ibn el-Kâsım'dan, o da el-Kâsım ibn Muhammed'den rivayet ettiği bir hadiste, İbn Ömer'in yaptığı gibi, yani güneş doğduktan sonra iki rekâtlık sabah namazını kıldığı belirtilmektedir. Bu, iki rekâtlık sabah namazı hakkında rivayet edilenler bölümünde yer almaktadır. Editör, bunun Malik'ten Ebu Mus'ab, Suveyd ve Yahya ibn Bukayr tarafından rivayet edildiğini ve el-Beyhaki tarafından kaydedildiğini belirtmektedir. {cite:muwatta-maruf-1997 p.187} {cite:muwatta-maruf-1997 p.188}
+Malik'in Abd al-Rahman ibn al-Kasim tarafından al-Kasim ibn Muhammed'den aktardığı, İbn Ömer ile aynı şeyi yaptığını, yani gün doğumundan sonra iki rek'etini kıldığı anlatılır; bu, Fecr'in iki rekâtı hakkında bahsedilen bölümde yer alır. Doğrulayıcı, bunu el-Bayhaki'ye göre Malik, Ebu Mus'ab, Suveyd ve Yahya ibn Bukayr'dan anlattığını belirtir. {cite:muwatta-maruf-1997 p.187} {cite:muwatta-maruf-1997 p.188}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Dua Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/al-qasim-ibn-muhammad|El-Kâsım ibn Muhammed]] ve [[person/abd-al-rahman-ibn-al-qasim|Abdül-Rahman ibn el-Kâsım]]'dan bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/al-qasim-ibn-muhammad|El-Kasım bin Muhammed]]، و [[person/abd-al-rahman-ibn-al-qasim|Abdurrahman bin el-Kasım]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.340'tır. {cite:muwatta-maruf-1997 1.340} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.340}
