@@ -122,6 +122,11 @@ def auto_stop(results=None):
     if len(last) == LAST_N and sum(x[1] for x in last) / LAST_N < MIN_RATE:
         return True, "the last %d packets average %.0f%% first-pass (< %.0f%%)" % (LAST_N, 100 * sum(x[1] for x in last) / LAST_N, 100 * MIN_RATE)
     res = results if results is not None else load_results()[-200:]
+    if results is None:       # a gate change resets the drop-reason window: <mine>/DROPS-RESET holds the epoch seconds of the change (founder, 5 Dec 2026)
+        rp = os.path.join(MINE, "DROPS-RESET")
+        if os.path.exists(rp):
+            t0 = float(open(rp).read().strip() or 0)
+            res = [r for r in res if float(r.get("_mtime", 0) or 0) >= t0]
     drops = collections.Counter(d["reason"].split(":")[0] for r in res for d in r.get("drops", []) if d["reason"] != "new_record_not_drafted")
     n = sum(drops.values())
     if n >= 50 and drops.most_common(1)[0][1] >= 0.7 * n:
@@ -134,7 +139,11 @@ def load_results(book=None):
     out = []
     for f in glob.glob(os.path.join(BR, "from-*", "mine", book or "*", "w*.json")):
         try:
-            out.append((os.path.getmtime(f), json.load(open(f, encoding="utf8"))))
+            mt = os.path.getmtime(f)
+            d = json.load(open(f, encoding="utf8"))
+            if isinstance(d, dict):
+                d["_mtime"] = mt
+            out.append((mt, d))
         except ValueError:
             continue
     return [r for _, r in sorted(out, key=lambda x: x[0])]
