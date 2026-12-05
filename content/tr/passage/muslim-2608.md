@@ -2,12 +2,15 @@
 id: passage/muslim-2608
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muslim-2608.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muslim-2608.md}
 ---
 
 ## Özet
 Sahih Müslüman'da Doğruluk Kitabı'ndan öfkenin yasaklanması konusundaki Abdullah ibn Mas'ud'un rivayeti — Peygamberlik standartlarına bağlılığı ve sertliği yeniden tanımlayan bir soru-cevap. {cite:sahih-muslim}
 
 ## Müzedeki konumu
-Kaynağı [[work/sahih-muslim|Sahih Muslim]]'dir. [[person/muhammad|Muhammed]] ve [[person/abdullah-ibn-masud|Abdullah bin Mesud'dan]] bahseder.
+Kaynak [[work/sahih-muslim|Sahih Muslim]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/abdullah-ibn-masud|Abdullah bin Masoud]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/sahih-muslim|Sahih Muslim]], ve bu referans 2608 numaralı kayıtlarında yer almaktadır. {cite:sahih-muslim 2608} Müze kayıtları onu modern veya kalıntı olarak sınıflandırmaktadır. {cite:sahih-muslim 2608} Müze kayıtlarındaki metni, kitabın fotokopisinden makine tarafından okunabilir. {cite:sahih-muslim 2608}
