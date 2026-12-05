@@ -2,30 +2,30 @@
 id: person/bibi-khanoom-astarabadi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/bibi-khanoom-astarabadi.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/bibi-khanoom-astarabadi.md}
 ---
 
-# Bibi Khanum Astarabadi
+# Bibi Khanoom Astarabadi
 
-Bibi Khanum Astrabadi (vers 1858/1859–1921) était une écrivaine iranienne et une pionnière de l'éducation des femmes, célèbre pour sa satire « Les défauts des hommes » et pour avoir fondé l'une des premières écoles pour filles d'Iran, Téhéran. {cite:wikipedia-bibi-khanoom-astarabadi-fa}
+Bibi Khanoom Astarabadi (vers 1858/59–1921) était une écrivaine iranienne et une pionnière de l'éducation des femmes, surtout connue pour la satire Ma'ayib al-Rijal et pour avoir fondé l'une des premières écoles pour filles d'Iran à Téhéran. {cite:wikipedia-bibi-khanoom-astarabadi-en}
 
 ## Vie
 
-Il est né à Astrabad (aujourd'hui Gorgan) dans une famille au service de la cour : son père, Muhammad Baqir Khan, était Ishik Aghasi Bashi, et sa mère, Khadija Khanum, fille de Mujtahid Mazandarani Mulla Kazim, dirigeait l'école royale Andron. Elle fut éduquée par des élèves scolarisés à la maison et, vers treize ans, épousa Musa Khan Vaziri, un officier du Caucase, et eut sept enfants. {cite:wikipedia-bibi-khanoom-astarabadi-fa}{cite:wikipedia-bibi-khanoom-astarabadi-en}
+Elle naquit à Astarabad (aujourd'hui Gorgan) dans une famille au service royal : son père, Mohammad Baqer Khan, occupait la charge de cour d'ishik aqasi bashi, et sa mère Khadijeh Khanom, fille du mojtahed mazandarani Molla Kazem, dirigeait l'école de l'andarun royal. Instruite par des précepteurs à la maison, elle épousa Musa Khan Vaziri, officier militaire du Caucase, vers treize ans, et eut sept enfants. {cite:wikipedia-bibi-khanoom-astarabadi-en}{cite:wikipedia-bibi-khanoom-astarabadi-fa}
 
-## « Défauts masculins »
+## Les échecs des hommes
 
-En 1894/1895, elle a écrit son livre « Les défauts des hommes », une réponse sarcastique paragraphe par paragraphe au livre de l'auteure anonyme « Discipliner les femmes » qui enseignait aux femmes l'obéissance aveugle. Ses réponses attaquaient la polygamie, la violence domestique et le manque d'éducation des femmes, et son travail est considéré comme l'un des plus anciens ouvrages féministes en Iran. {cite:wikipedia-bibi-khanoom-astarabadi-en}
+En 1894/95, elle écrivit Ma'ayib al-Rijal (Les Échecs des Hommes), une réponse satirique point par point à l'anonyme Ta'dib al-Nisvan (La Chastiment des femmes), qui avait instruit les femmes à l'obéissance sans question. Sa réponse attaquait la polygamie, la violence domestique et le refus d'éducation aux femmes, et cette œuvre est considérée parmi les plus anciennes écritures féministes en Iran. {cite:wikipedia-bibi-khanoom-astarabadi-en}
 
-## École des filles
+## L'École pour Filles
 
-En 1907, elle ouvrit l'« École des filles » chez elle à Téhéran, où elle enseignait la littérature persane et arabe, l'arithmétique, l'histoire et la géographie aux filles. Des érudits religieux attaquèrent l'école — y compris une fatwa qu'elle déclara apostate — mais elle la défendit elle-même devant le ministre de l'Éducation, et l'école continua à fonctionner. Elle mourut à Téhéran en 1921. {cite:wikipedia-bibi-khanoom-astarabadi-fa}{cite:wikipedia-bibi-khanoom-astarabadi-en}
+En 1907, elle ouvrit l'École des filles (Madreseh-ye Dokhtaran) dans sa propre maison de Téhéran, enseignant aux filles un programme comprenant littérature persane, arabe, arithmétique, histoire et géographie. Des érudits religieux attaquèrent l'école — une fatwa la déclara apostée — mais elle la défendit en personne devant le ministre de l'éducation, et la situation continua. Elle mourut à Téhéran en 1921. {cite:wikipedia-bibi-khanoom-astarabadi-en}{cite:wikipedia-bibi-khanoom-astarabadi-fa}
 
-## A
+## Affiliation
 
-Aucune source citée ne mentionne sa doctrine personnelle : l'article anglais ne mentionne pas sa religion, Wikidata n'a aucune valeur pour sa religion, et l'article persan ne mentionne que le statut de son grand-père en tant que mujtahid ainsi que les fatwas émises contre son école. Par conséquent, ses registres d'affiliation sont inconnus. {cite:wikipedia-bibi-khanoom-astarabadi-en}{cite:wikidata-bibi-khanoom-astarabadi}
+Aucune source citée ne nomme personnellement une école pour elle : l'article anglais ne parle pas de sa religion, Wikidata n'a aucune valeur religieuse pour elle, et l'article persan ne mentionne que la position de son grand-père en tant que mojtahed ainsi que les fatwas émises contre son école. Son affiliation est donc enregistrée comme inconnue. {cite:wikipedia-bibi-khanoom-astarabadi-en}{cite:wikidata-bibi-khanoom-astarabadi}
 
 ## Sources
 
-Cet article est basé sur les notes de sources citées dans les notes de source du musée (données/source/). Les faits ne sont cités que comme sources ; si les sources ne sont pas citées, l'article reste muet.
+Cette entrée est construite à partir des archives de sources citées du registre des sources du musée (données/source/). Les faits ne sont énoncés que tels que les sources citées les donnent ; lorsqu'une source est muette, l'entrée est muette.

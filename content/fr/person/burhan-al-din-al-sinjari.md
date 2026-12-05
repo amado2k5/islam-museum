@@ -2,11 +2,11 @@
 id: person/burhan-al-din-al-sinjari
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/burhan-al-din-al-sinjari.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/burhan-al-din-al-sinjari.md}
 ---
 ## Résumé
-Burhan al-Din al-Sinjari, juge d'al-Qudat, servit comme seul juge d'Égypte durant le règne de Salih, puis fut blessé par le vizir Baha' al-Din et placé sur le destructeur. {cite:shadharat-dhahab p. 690}
+Burhan al-Din al-Sinjari, qadi al-Qudat ; il occupa un temps le poste de juge d'Égypte seul dans l'État d'al-Salih, puis le vizir Bahá' al-Din le nuisit et le ruina. {cite:shadharat-dhahab p. 690}
 
 ## Ses revers
-À la mort de ce ministre, il prit le poste de vizir, remplaçant le roi Al-Saeed, et resta en fonction un certain temps, puis fut démis et battu par al-Shuja'i ; puis il retourna à son poste de ministre, fut renversé et attaqué, devint ensuite juge en chef du gouvernorat, et mourut vingt jours plus tard. On raconte qu'il fut empoisonné et remplacé par Taqi al-Din ibn bint al-Azz. {cite:shadharat-dhahab p. 690}
+À la mort du vizir, il prit la fonction de vizir remplaçant al-Malik al-Sa'id, resta en poste un temps, fut démis et battu par al-Shuja'i ; il devint de nouveau vizir, puis fut démis et agressé, puis chef de qadi de la province, mourant vingt jours plus tard. On raconte qu'il fut empoisonné, et Taqi al-Din Ibn Bint al-A'azz lui succéda. {cite:shadharat-dhahab p. 690}

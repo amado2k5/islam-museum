@@ -2,32 +2,32 @@
 id: concept/al-rishwa
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-rishwa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/al-rishwa.md}
 ---
 ## Vue d'ensemble
-Zidane considère la collecte de pots-de-vin comme une forme de tentation financière, c'est-à-dire donner ou recevoir de l'argent de manière injuste, surtout dans ses relations avec les dirigeants et les fonctionnaires {cite:qadan-manhaj-iqtisad-quran p. 141}.
+Zidane considère les rassemblements de pots-de-vin comme une forme de tentation de l'argent, c'est-à-dire donner ou prendre de l'argent injustement, notamment dans les relations avec les dirigeants et les fonctionnaires {cite:qadan-manhaj-iqtisad-quran p. 141}.
 
-## L'origine du Coran pour lui
-L'auteur cite l'interdiction du Coran de consommer injustement la richesse des gens, et l'interdiction de donner aux ignorants la richesse que Dieu a créée pour les humains afin de rester ferme. [[passage/quran-2-188|Al-Baqarah 188]] و [[passage/quran-4-5|Femme 5]] {cite:qadan-manhaj-iqtisad-quran p. 141}.
+## L'origine coranique pour lui
+L'auteur cite l'interdiction du Coran de consommer injustement la richesse des gens, et de donner aux imprudents la richesse que Dieu a créée pour les gens comme moyen de se positionner. [[passage/quran-2-188|Al-Baqarah 188]] و [[passage/quran-4-5|Femmes 5]] {cite:qadan-manhaj-iqtisad-quran p. 141}.
 
 ## Son impact sur l'économie
-L'auteur estime que cette image de la tentation de l'argent gaspille des ressources, un luxe injustifié, provoque des hausses de prix et de l'inflation financière, et crée des classes concurrentes, en particulier les riches {cite:qadan-manhaj-iqtisad-quran p. 141}.
+L'auteur estime que ces images de la tentation de gaspiller l'argent : gaspillent les ressources, l'extravagance sans justification, conduisent à la hausse des prix et à l'inflation financière, et créent des classes qui se font concurrence entre elles, surtout la classe aisée {cite:qadan-manhaj-iqtisad-quran p. 141}.
 
-## Connexions
+## Connexion
 voir [[concept/fitnat-al-mal|La tentation de l'argent]] و [[concept/ghulul|Al-Ghalool]].
 
 ## Extrait du livre Fondamentaux de l'économie islamique : Partie deux (pp. 101–200 tiré du fichier PDF)
-L'islam interdit la corruption, qui est l'argent ou les avantages accordés pour mensonger, annuler des droits ou s'abstenir d'obligations. Si cela se propage, le pouvoir de la société disparaît, et au lieu de chercher la production et l'avantage, il faut chercher des pots-de-vin. {cite:usul-iqtisad-islami-0660 p. 129}.
+L'islam interdit la corruption, qui est de l'argent ou un bénéfice offert pour créer du faux, annuler un droit ou s'abstenir d'un devoir. Si cela se propage, les forces de la société se dissoudent et, au lieu de chercher la production et l'excellence, il faut chercher le pot-de-vin. {cite:usul-iqtisad-islami-0660 p. 129}.
 
-## Tiré de la série Clear Spring : nommer les pots-de-vin différemment
-Le cheikh a dit que la corruption est l'un des grands péchés, et que les soudoyés comme les soudoyés sont tous deux maudits. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep11 00:20:00}. Il s'est demandé si les pots-de-vin avaient disparu, a critiqué ceux qui qualifiaient les pots-de-vin de cadeaux ou de pourboires, et a déclaré que les voisins dangereux sont un signe d'échec {cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:32:00}. Il a dit que les gens appellent les pèlerins par d'autres noms puis attendent que les prières soient exaucées, et il appelle à un examen de la repentance {cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:32:30}. Il a déclaré que les cadeaux offerts aux fonctionnaires étaient des pots-de-vin et a critiqué ceux qui justifient la corruption pour diverses raisons {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:30:30}.
+## Extrait de la série Clear Spring : nommer la corruption différemment
+Le cheikh affirme que la corruption est l'un des grands péchés, et que les soudoyés comme les soudoyés sont tous deux maudits. {cite:assabile-omar-abdelkafy al-naba-al-safi/ep11 00:20:00}. Il se demande si la corruption a disparu, critique ceux qui qualifient la corruption de cadeau ou de pourboire, et affirme qu'un voisin dangereux est un signe d'échec {cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:32:00}. Il dit que les gens appellent le pèlerin par d'autres noms puis attendent que la prière soit exaucée, et il appelle à revenir sur la repentance {cite:assabile-omar-abdelkafy al-naba-al-safi/ep19 00:32:30}. Il affirme que les cadeaux offerts aux fonctionnaires sont des pots-de-vin et critique ceux qui justifient la corruption sous divers prétextes {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:30:30}.
 
 ## L'impact de la corruption sur la famille et l'argent
-Cheikh a déclaré que leurs familles qui recevaient des pots-de-vin souffraient et que l'argent obtenu sans droit n'avait aucune bénédiction {cite:assabile-omar-abdelkafy al-naba-al-safi/ep11 00:20:30}. Il a critiqué les fonctionnaires qui oppriment les faibles et les privent de leurs droits en exploitant leurs positions, affirmant que les faibles n'ont personne d'autre que Dieu {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:24:00}.
+Le cheikh dit que la famille de ceux qui acceptent des pots-de-vin souffre, et que l'argent gagné sans droit n'a aucune bénédiction {cite:assabile-omar-abdelkafy al-naba-al-safi/ep11 00:20:30}. Il critique les fonctionnaires qui oppriment les faibles et leur nient leurs droits en exploitant leurs positions, affirmant que les faibles n'ont personne d'autre que Dieu {cite:assabile-omar-abdelkafy al-naba-al-safi/ep15 00:24:00}.
 
-## Récompenses liées au poste
-Il cita un hadith affirmant que les cadeaux offerts aux fonctionnaires constituaient une forme de trahison, et il est mentionné qu'Umar bin Abdulaziz rendit ces cadeaux ⁦(needs_source: الواقعة غير مسندة في التسجيل)⁩ {cite:assabile-omar-abdelkafy al-naba-al-safi/ep11 00:21:00}. Il mentionna un hadith concernant un serviteur envoyé par le Prophète qui revint avec un cadeau, ce qui mit en colère le Prophète, et il rencontra Umar ibn Abd al-Aziz, qui rejeta le cadeau {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:31:00}. Il a demandé pourquoi quelqu'un avait offert un cadeau, disant que les cadeaux au sein de la famille étaient acceptables, mais que les cadeaux liés à ce poste n'étaient pas autorisés {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:31:30}.
+## Dons liés au poste
+Il cite un hadith affirmant que les cadeaux offerts aux fonctionnaires constituent une forme de trahison, et il est mentionné qu'Umar bin Abdulaziz a rendu un cadeau ⁦(needs_source: الواقعة غير مسندة في التسجيل)⁩ {cite:assabile-omar-abdelkafy al-naba-al-safi/ep11 00:21:00}. Il mentionne un hadith concernant un serviteur envoyé par le Prophète qui revint avec des cadeaux, ce qui irrita le Prophète, et il rencontre Umar ibn Abd al-Aziz, qui refusa le cadeau {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:31:00}. Il demande pourquoi quelqu'un offre un cadeau, affirmant que les cadeaux au sein de la famille sont acceptables, mais que les cadeaux liés au poste ne sont pas permis {cite:assabile-omar-abdelkafy al-naba-al-safi/ep21 00:31:30}.
 
 ## Dans l'Encyclopédie du contenu islamique
-Les cartes de corruption sont considérées comme l'un des plus grands crimes menacés par la charia par des malédictions et des formes de consommation illégale de richesse. Cette carte la définit comme tout ce qui vise à annuler des droits ou à établir des droits invalides, en versant de l'argent à quelqu'un occupant un poste ou agissant comme intermédiaire afin qu'il reçoive une aide qui ne lui appartient pas réellement. {cite:islamenc 114/22528}
+La carte de corruption est considérée comme l'un des plus grands crimes que la charia menace de maldite et d'une forme de consommation illégale de la richesse des personnes. Elle la définit comme tout ce qui est donné pour annuler un droit ou établir un droit illégal, en versant de l'argent à quelqu'un qui occupe une fonction ou intercédant pour obtenir une faveur à laquelle il n'a aucun droit. {cite:islamenc 114/22528}

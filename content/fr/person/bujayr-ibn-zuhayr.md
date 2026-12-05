@@ -2,11 +2,11 @@
 id: person/bujayr-ibn-zuhayr
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/bujayr-ibn-zuhayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/bujayr-ibn-zuhayr.md}
 ---
 ## Vue d'ensemble
-[[person/bujayr-ibn-zuhayr|Boujir bin Zuhair]] Ibn Abi Sulma al-Muzzani, poète et frère du célèbre poète [[person/kab-ibn-zuhayr|K'b bin Zuhair]]. Ibn Hajar déclara qu'il « avait embrassé l'islam avant son frère » ; les détails furent trouvés à l'entrée de Ka'b. {cite:ibn-hajar-isaba p.132}
+[[person/bujayr-ibn-zuhayr|Bujayr ibn Zuhayr]] ibn Abi Sulma al-Muzani, le poète, frère du célèbre poète [[person/kab-ibn-zuhayr|Ka'b ibn Zuhayr]]. Ibn Hajar dit qu'il « a embrassé l'islam avant son frère » ; les détails se trouvent dans l'entrée de Ka'b. {cite:ibn-hajar-isaba p.132}
 
-## Jour de la Victoire
-Ibn Ishaq lui a raconté des vers à propos de [[event/conquest-of-mecca|Conquête de La Mecque]], où il est mentionné que son peuple combattit et fit une promesse sincère au Prophète, et qu'ils vinrent à La Mecque avec mille Salim et mille venus de Banu Uthman. {cite:ibn-hajar-isaba p.132} (Nous ne reproduisons pas ici le texte des versets ; voir texte imprimé.)
+## Le jour de la conquête
+Ibn Ishaq lui récite des versets sur [[event/conquest-of-mecca|la conquête de La Mecque]], dans lequel il mentionne les combats de son peuple et qu'ils ont donné au Prophète des alliances de sincère bonne volonté, et qu'ils sont venus à La Mecque avec mille Sulaym et mille Banu Uthman. {cite:ibn-hajar-isaba p.132} (Nous ne reproduisons pas ici le texte des versets ; voir le texte imprimé.)

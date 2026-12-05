@@ -2,17 +2,17 @@
 id: person/bahriyya-al-abida
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/bahriyya-al-abida.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/bahriyya-al-abida.md}
 ---
 ## Résumé
-Liberté des fidèles vis-à-vis des fidèles [[place/basra|Bassorah]] dans [[work/sifat-al-safwa|Caractéristique d'élite]] (Traduction 601), et il était assidu, tenant des réunions où on se souvenait de lui, et chaque fois qu'il parlait, il devenait agité et tremblait. {cite:sifat-al-safwa-tartusi-2012 p.714}
+Bahriyya al-Abida fait partie des ascètes féminines de [[place/basra|Bassorah]] dans [[work/sifat-al-safwa|Sifat al-Safwa]] (n° 601) ; elle était dévouée et organisa un rassemblement où elle admonestait, et lorsqu'elle parlait, elle tremblait et frissonnait. {cite:sifat-al-safwa-tartusi-2012 p.714}
 
-## Sa supplique et sa faim
-Rabah ibn Abi al-Jarrah raconte qu'il a vu Anna pleurer et a dit à Dieu qu'il l'avait laissée mouillée et est venu vers elle alors qu'elle était encore dans ses pensées, lui demandant d'embrasser la tête du pénis tel quel. Elle sentait l'odeur des chameaux, et la faim l'avait troublée. Elle resta quarante jours, ne mangeant que quelques haricots arabes. {cite:sifat-al-safwa-tartusi-2012 p.714}
+## Sa prière et sa faim
+De Rabah ibn Abi al-Jarrah : il la vit pleurer et dire à son Seigneur qu'elle l'avait quitté alors qu'elle était une datte fraîchement retrouvée et était venue à Lui une date sèche, lui demandant d'accepter la datte sèche telle qu'elle était. Elle avait de la beauté, la faim l'avait épuisée, et elle passa une fois quarante jours à ne manger qu'un peu de pois chiche. {cite:sifat-al-safwa-tartusi-2012 p.714}
 
-## D'après ses mots
-Ils racontèrent [[person/ahmad-ibn-abi-al-hawari|Ahmad ibn Abi al-Hawari]] D'une vieille femme de Bassorah, elle entendit librement ses paroles : Si le cœur abandonne le désir, il acquiert la connaissance et le suit, et porte tout ce qui est rejeté. {cite:sifat-al-safwa-tartusi-2012 p.714}
+## D'après ses paroles
+[[person/ahmad-ibn-abi-al-hawari|Ahmad ibn Abi al-Hawari]] rapporte une vieille femme de Bassorah qu'elle a entendu Bahriyya dire : « Quand le cœur quitte ses désirs, il se familiarise avec la connaissance et la suit, et porte tout ce qui lui tombe dessus. » {cite:sifat-al-safwa-tartusi-2012 p.714}
 
 ## Pour les jeunes visiteurs
-Bahriya, une femme de Bassorah, prêchait aux gens lors de ses rassemblements, disant qu'un cœur qui abandonne son désir aime la connaissance.
+Bahriyya était une femme de Bassorah qui enseignait aux gens lors de son propre rassemblement, et disait qu'un cœur qui quitte ses désirs finit par aimer la connaissance.

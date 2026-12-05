@@ -2,27 +2,27 @@
 id: person/bundu-khan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/bundu-khan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/bundu-khan.md}
 ---
 
-# Khan Band
+# Bundu Khan
 
-**Pandu Khan** (1880 – 13 janvier 1955) était un joueur de sarangi né à Delhi, a servi le palais d'Indore pendant 27 ans et s'est produit pour toute la radio indienne depuis sa première émission à Delhi. Il a écrit un livre sur la théorie musicale publié en ourdou et en hindi en 1934. Après la partition de l'Inde, il s'est installé à Karachi et a joué sur des stations de radio pakistanaises jusqu'à sa mort. Il n'a aucun article sur Wikipédia arabe ; il a écrit ce texte à partir d'articles en anglais et en ourdou ainsi que de sources Wikidata.{cite:wikipedia-bundu-khan-en}{cite:wikipedia-bundu-khan-ur}
+**Bundu Khan** (1880 – 13 janvier 1955) était un joueur de sarangi né à Delhi qui a servi la cour d'Indore pendant 27 ans, a joué à All India Radio depuis ses premières diffusions à Delhi, a écrit un livre sur la théorie musicale publié en ourdou et en hindi en 1934, et après la Partition, il s'est installé à Karachi, jouant sur les stations de radio pakistanaises jusqu'à sa mort.{cite:wikipedia-bundu-khan-en}
 
-## Jeunesse et éducation
+## Jeunesse et formation
 
-Il est né à Delhi avant la séparation au sein d'une famille musicale ; il a reçu sa première formation en sarangi de son père Ali Jan Khan à l'âge de huit ans, puis de son oncle Menn Khan, un joueur vétéran de sarangi et de sursagar originaire de Grana Patiala.{cite:wikipedia-bundu-khan-en} Le récit ourdou ajoute qu'il devint plus tard l'élève de Malang Mian Ahmad Shah, à qui il partagea affectueusement son savoir.{cite:wikipedia-bundu-khan-ur}
+Il est né à Delhi, avant la Partition, dans une famille de musiciens ; il a reçu sa formation initiale en sarangi de son père, Ali Jan Khan, dès l'âge de huit ans, puis de son oncle Mamman Khan, un joueur vétéran de sarangi et de sursagar de la gharana de Patiala.{cite:wikipedia-bundu-khan-en} Le récit en ourdou ajoute qu'il devint ensuite disciple du malang Mian Ahmad Shah, qui lui transmit son savoir avec beaucoup d'affection.{cite:wikipedia-bundu-khan-ur}
 
 ## Carrière
 
-Khan jouait du sarangi sur la station All India Radio Delhi lorsqu'elle commença à émettre en 1935, et servit le palais Amiri d'Indore pendant 27 ans en tant que musicien du palais.{cite:wikipedia-bundu-khan-en} Il apprit le sanskrit pour comprendre la musique indienne ancienne, maîtrisa plus de cinq cents ragas et créa un style connu sous le nom de « Minda Sot Ki Sargam » ; il jouait un sarangi plus petit que d'habitude, avec des cordes métalliques remplaçant les cordes pour différents sons.{cite:wikipedia-bundu-khan-en} Son livre sur la musique, « L'Essence de la musique », fut publié en ourdou et connu en hindi sous le titre « Sangeet Vivek Dharban », dans les deux langues en juin 1934.{cite:wikipedia-bundu-khan-en}
+Khan jouait du sarangi sur la station de Delhi de All India Radio lors du début de la diffusion en 1935, et servit la cour princière d'Indore pendant 27 ans en tant que musicien de cour.{cite:wikipedia-bundu-khan-en} Il étudia le sanskrit pour accéder à la musique classique de l'Inde antique, maîtrisa plus de 500 ragas et introduisit la technique connue sous le nom de Meendh Soot Ki Sargam ; il joua un sarangi plus petit que la taille standard, avec quelques cordes métalliques à la place de l'intestin, pour un son différent.{cite:wikipedia-bundu-khan-en} Son livre sur la musique, *Jauhar-i-Mausiqi* en ourdou, également connu sous le nom de *Sangeet Vivek Darpan* en hindi, fut publié simultanément dans les deux langues en juin 1934.{cite:wikipedia-bundu-khan-en}
 
-## Décès et distinctions
+## Décès et reconnaissance
 
-Après la partition de l'Inde en 1947, Khan déménagea au Pakistan et s'installa à Karachi, où il continua à jouer du sarangi sur toutes les stations de radio pakistanaises jusqu'à sa mort le 13 janvier 1955, avant d'être enterré à Karachi.{cite:wikipedia-bundu-khan-en}{cite:wikipedia-bundu-khan-ur} Il eut deux fils, Amrao Pando Khan et Boland Iqbal Khan, et poursuivit sa tradition musicale.{cite:wikipedia-bundu-khan-en} Il a reçu à titre posthume la Médaille du Service Distingué ; l'article anglais fixe l'année de la médaille en 1985 et l'année en ourdou 1959 — et le record prouve cette distinction sans poids évident.{cite:wikipedia-bundu-khan-en}{cite:wikipedia-bundu-khan-ur}
+Après la partition de l'Inde en 1947, Khan émigra au Pakistan et vécut à Karachi, continuant à jouer le sarangi sur toutes les stations de radio pakistanaises jusqu'à sa mort le 13 janvier 1955 ; il est enterré à Karachi.{cite:wikipedia-bundu-khan-en}{cite:wikipedia-bundu-khan-ur} Il eut deux fils, Umrao Bundu Khan et Bulund Iqbal Khan, qui poursuivirent sa tradition musicale.{cite:wikipedia-bundu-khan-en} Il fut honoré à titre posthume de la Fierté de la Performance ; l'article anglais date le prix de 1985, celui en ourdou de 1959 — le dossier indique la division plutôt que le choix entre les deux.{cite:wikipedia-bundu-khan-en}{cite:wikipedia-bundu-khan-ur}
 
-## Références
+## Sources
 
 - {cite:wikipedia-bundu-khan-en}
 - {cite:wikipedia-bundu-khan-ur}
