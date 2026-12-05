@@ -415,6 +415,7 @@ open a new block on top with the new version and today's date.
 ### Data
 - 800 pages in Indonesian (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 800 pages in Indonesian (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
+- 800 pages in Indonesian (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 770 pages in Turkish (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 800 pages in Turkish (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 800 pages in Turkish (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
