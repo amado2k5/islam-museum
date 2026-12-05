@@ -1257,6 +1257,9 @@ open a new block on top with the new version and today's date.
 ### Data
 - **The Rabwah sites are registered as trusted sources.** IslamHouse.com, QuranEnc.com and HadeethEnc.com — the three sites of the Islamic Content Service Association in al-Rabwah, Riyadh — are now in the authenticity ledger at tier T3, verified by the founder's decision of 2 December 2026, with pointer, text and facts uses, and registered beside it in the harvest register and the source-family register (a new `source/islamhouse` record, and the reliability note the QuranEnc translations record was missing). Their facts can now enter the museum in its own words with citation; their texts stay third-party content under each site's own terms — credit the source, the text unmodified, everything free — never CC0: the footing the four QuranEnc translations shown beside the verses have stood on since November, now written down for the whole family. HadeethEnc's harvest registration, landed by its own lane on 2 December, stands as it was.
 
+### Fixed
+- The Arabic page on the Fiqh Council of North America's paper on transgenderism now attributes its rulings to the paper (a tentative draft by Dr. Yasir Qadhi) rather than to a council resolution, matching the page's own heading and its "tentative draft" label.
+
 ## v3.1.0 — 2026-11-30
 ### Fixed
 - **Machine-translation import treats Eastern and Western digits as the same number (3 December 2026).** A translator that writes a year in Urdu or Arabic-Indic digits no longer makes the importer reject a page whose numbers are otherwise unchanged. Lost or altered numbers are still rejected.
