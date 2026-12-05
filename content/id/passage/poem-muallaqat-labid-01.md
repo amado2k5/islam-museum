@@ -1,0 +1,9 @@
+---
+id: passage/poem-muallaqat-labid-01
+lang: id
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/poem-muallaqat-labid-01.md}
+---
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/muallaqat-labid|The Mulaqa of Labid ibn Rabi'ah]], dan referensinya terdapat dalam catatannya 1. {cite:sharh-muallaqat-sab-zawzani-1921 1} Catatan museum mengklasifikasikannya sebagai bait atau bait-bait dari sebuah puisi. {cite:sharh-muallaqat-sab-zawzani-1921 1}
