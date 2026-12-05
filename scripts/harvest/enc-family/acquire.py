@@ -26,6 +26,14 @@ def get(url):
     except urllib.error.HTTPError as e: return e.code, ""
     except Exception as e: return 0, str(e)
 
+OTHER_LANG_BLOCK = re.compile(r'<div class="softhide trans-([a-z]{2,3})"[^>]*>.*?</div>\s*</div>', re.S)
+
+def keep_museum_languages(html):
+    """TerminologyEnc pages carry every translation of a term in one page whatever the interface language (the Arabic page
+    alone is enough, the other language pages are redundant); blocks of any language outside the museum's seven are cut
+    before a page is saved (founder: never save other languages)."""
+    return OTHER_LANG_BLOCK.sub(lambda m: m.group(0) if m.group(1) in LANGS else "", html)
+
 def pause(): time.sleep(random.uniform(2.5, 3.5))
 
 def stop(msg, log):
@@ -46,7 +54,11 @@ def run(site, langs, maxn):
                 if st in (403, 429): stop(f"{st} on sitemap {lang}", log)
                 urls = [u for u in re.findall(r"<loc>([^<]+)", t) if "/browse/hadith/" in u or "/browse/category/" in u]
             elif site == "terminologyenc":
-                urls = terminology_urls(host, lang, log)
+                ar_list = os.path.join(out, "urls-ar.txt")
+                if lang != "ar" and os.path.exists(ar_list):  # term ids are shared by every language: reuse the Arabic list
+                    urls = [u.replace(f"{host}/ar/", f"{host}/{lang}/") for u in open(ar_list).read().split()]
+                else:
+                    urls = terminology_urls(host, lang, log)
             open(listf, "w").write("\n".join(urls)); log(f"{lang}: {len(urls)} urls listed")
         urls = open(listf).read().split()
         for u in urls:
@@ -56,7 +68,7 @@ def run(site, langs, maxn):
             if os.path.exists(fp): continue
             st, t = get(u); n += 1
             if st in (403, 429) or (st == 200 and re.search(r"cf-challenge|Just a moment|captcha", t[:4000], re.I)): stop(f"{st} or challenge at {u}", log)
-            if st == 200: open(fp, "w", encoding="utf-8").write(t)
+            if st == 200: open(fp, "w", encoding="utf-8").write(keep_museum_languages(t) if site == "terminologyenc" else t)
             else: log(f"{st} {u}")
             if n % 100 == 0: log(f"{lang}: {len(os.listdir(d))} on disk")
             if maxn and n >= maxn: log("max reached"); return

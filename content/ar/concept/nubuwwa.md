@@ -9,3 +9,6 @@ translators: []
 
 ## في دروس يوسف القرضاوي «تأملات قرآنية»
 يقول [[person/yusuf-al-qaradawi|يوسف القرضاوي]] إن العلماء قالوا إن النبوة اصطفاء لا اكتساب، فلا يبلغها الإنسان بالجهد والتعبّد وفعل الخيرات، ويذكر أنهم جعلوا من صفات الأنبياء الصدق والأمانة والتبليغ والفطانة. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep01 00:11:30} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep01 00:12:00} {cite:assabile-yusuf-al-qaradawi taamolat-qurania-1/ep01 00:12:30} ويقول إن رؤيا الأنبياء حق ووحي، وإن كانت أدنى درجات الوحي. {cite:assabile-yusuf-al-qaradawi taamolat-qurania-2/ep15 00:20:00}
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «نبوة»، وتصنفه تحت «العقيدة، ثم الإيمان بالرسل، ثم النبوة». وتترجم عنوانه إلى الإنجليزية «Prophethood»، وإلى الأردية «نبوت»، وإلى الإندونيسية «Kenabian». {cite:terminologyenc 7365}

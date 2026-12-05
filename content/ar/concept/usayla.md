@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## معارضة سعيد بن المسيب
 اختلف سعيد بن المسييب مع شرط الإتمام، ووفقا لابن عبدين، عاد لاحقا إلى الرأي الغالب {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11606}.
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «عسيلة»، وتصنفه تحت «أخرى». وتترجم عنوانه إلى الإنجليزية «Pleasure of sexual intercourse»، وإلى الأردية «جماع کی لذت»، وإلى الفرنسية «Orgasme»، وإلى الإسبانية «Al-‘usaila (goce, dulzura, gusto)». {cite:terminologyenc 7436}

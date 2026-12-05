@@ -41,3 +41,5 @@ translators: []
 العلاج: يجوز بشروط، منها الحاجة الماسة وأن يكون النظر بقدرها وعدم الخلوة، وأن يتعذر المعالج من جنس المريض. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15788} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15789} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15790} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15791}
 القضاء والشهادة والمعاملة والتعليم: يباح النظر بقدر الحاجة، وللشافعية تفصيل في تحمل الشهادة، وللحنابلة قول في النظر إلى وجه المشهود عليها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15791} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15792} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15793} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15794}
 
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «نظر»، وتصنفه تحت «أخرى». وتترجم عنوانه إلى الإندونيسية «Pandangan». {cite:terminologyenc 6725}

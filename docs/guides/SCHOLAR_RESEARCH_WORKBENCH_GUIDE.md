@@ -3,8 +3,9 @@
 For researchers in Islamic studies and the digital humanities. Written 3 December 2026. Arabic:
 `SCHOLAR_RESEARCH_WORKBENCH_GUIDE.ar.md`. The API behind it: `docs/developers/MULTI_HOP_API_AND_MCP_GUIDE.md`.
 
-**Status.** Built and tested against a local copy of the graph; not on the live site until the founder deploys the
-graph service and the site.
+**Status.** On the live site since 4 December 2026, when the founder deployed the graph service and the site. It was
+built and tested against a local copy of the graph. The live service holds the graph as loaded on 3 December 2026
+until it is synced again; every answer names the commit it was loaded from.
 
 ## 1. What this is, and what it is not
 

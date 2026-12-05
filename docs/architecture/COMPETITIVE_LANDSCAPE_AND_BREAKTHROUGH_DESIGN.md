@@ -11,7 +11,9 @@ this brief was asked to support and does not, with the reason. Section 5 is what
 **Status of the thing described.** On 3 December 2026 the graph service is built, tested against a local mirror and
 loaded into two AuraDB Free instances, but it is **not deployed**: `https://api.islam.museum/v1/graph/health` and
 `https://islam.museum/en/graph/workbench/` both answer 404. Deployment is the founder's step. Nothing below should be
-repeated in public as live until it is.
+repeated in public as live until it is. **Update, 4 December 2026:** the founder released the service to production
+that day and deployed the pages, and both addresses answer; it is not on UAT. The figures below are still those of
+3 December.
 
 ## 1. What exists
 

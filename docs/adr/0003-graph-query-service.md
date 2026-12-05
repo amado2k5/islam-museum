@@ -1,6 +1,6 @@
 # ADR 0003 · A graph query service beside the static site
 
-**Status:** accepted · 2026-12-03 (founder decision in chat, labelled `submission-impacting`; proposal `docs/delegation/neo4j-graph-api-proposal.md`). **Merged, not deployed:** nothing described here is live until the founder deploys it. Amends ADR 0002 for one host path; ADR 0002 stands for everything else.
+**Status:** accepted · 2026-12-03 (founder decision in chat, labelled `submission-impacting`; proposal `docs/delegation/neo4j-graph-api-proposal.md`). **Live in production since 4 December 2026:** the founder released the Worker that day (13:14 UTC) and deployed the pages that read it; it is not released to UAT. Amends ADR 0002 for one host path; ADR 0002 stands for everything else.
 
 ## Context
 

@@ -23,3 +23,6 @@ translators: []
 تؤثر النية في الكناية في الطلاق والظهار والوقف والنكاح والعتق والقصاص، والطلاق الصريح يقع بلا نية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16755} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16759} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16760}
 وفي اليمين تُراعى نية المستحلف إن كان ظالماً ونية الحالف إن كان مظلوماً عند الحنفية. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16757}
 وتؤثر النية في الجهاد والذكاة والصيد واللقطة. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16761} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16762} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.16763}
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «نية»، وتصنفه تحت «العقيدة، ثم الإيمان بالله عز وجل، ثم توحيد الألوهية». وتترجم عنوانه إلى الإنجليزية «Intention»، وإلى الأردية «نیت»، وإلى الفرنسية «Intention (Niyyah)»، وإلى التركية «Niyet»، وإلى الإندونيسية «Niat». {cite:terminologyenc 6880}

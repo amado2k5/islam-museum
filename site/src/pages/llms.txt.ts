@@ -1,5 +1,6 @@
 import type { APIRoute } from "astro";
 import { href, labelOf, realNodes, SITE, summaryOf } from "../lib/graph";
+import { API as GRAPH } from "../lib/graph-views";
 
 export const GET: APIRoute = () => {
   const lines = [
@@ -111,6 +112,23 @@ export const GET: APIRoute = () => {
     `- [Entering Islam Browser dataset](${SITE}/api/v1/dukhul.json) — the converts and their conversion events, modern reverts, those who left and the apostate-prophets, and the rulings of shahada, kufr and ridda, with computed section and edges`,
     `- [Metals, Money and the Wealthy Browser dataset](${SITE}/api/v1/maadin.json) — gold, silver and minerals; money and the sakk; jewellery; the rich and the a'yan, Qarun and the morality stories; rulings, fatwas and sunnah, with computed section and edges`,
     `- [Human Development Browser dataset](${SITE}/api/v1/tanmiya.json) — neuro-linguistic programming in the Arab and Muslim world: the method, its founders and trainers, the critics and fatwa bodies, the non-Muslim roots, the books and the institutions, with computed section and edges`,
+    "",
+    "## Graph query service",
+    "A read-only service beside the static files, for questions that cross the whole graph: how two records are connected, what lies a few steps from a record, a scholar's teachers and students, the recorded positions on a contested matter. It is a read projection of the same graph, loaded from git into a graph database; it runs fixed, parameterised queries and no AI model. Every answer names the git commit it was loaded from (graph.commit), which can be older than the static files above; a record's full fields and prose stay in the static API and on its page. Ids are class/slug, as everywhere here. Every endpoint takes lang (ar, en, ur, tr, id, fr, es; default ar). One caller (counted by IP address) may make 60 requests a minute; answers served from cache are not counted. Facts, relations and summaries are CC0 1.0.",
+    `- [Service index](${GRAPH}/) — every endpoint with an example call, and the MCP tools`,
+    `- [Health](${GRAPH}/health) — how many records and relations are loaded, and the commit and time of the last load`,
+    `- [OpenAPI description](${SITE}/openapi/v1.json) — the parameters, ranges and errors of every endpoint (the paths tagged graph-service)`,
+    `- [search](${GRAPH}/search?q=al-Shafii&lang=en) — records by name, in any of the seven languages; use it to find an id`,
+    `- [neighborhood](${GRAPH}/neighborhood?slug=person/al-shafii&depth=1&lang=en) — the records within 1 to 3 steps of a record, with typed relations and a count by Hijri century; filters relTypes, nodeTypes, minYearAH, maxYearAH`,
+    `- [path](${GRAPH}/path?from=person/al-shafii&to=person/ahmad-ibn-hanbal&lang=en) — the shortest recorded connection between two records, as ordered steps; mode shortest, all_shortest or scholarly_chain`,
+    `- [lineage](${GRAPH}/lineage?scholar=person/al-shafii&direction=students&lang=en) — a scholar's teachers and students, level by level`,
+    `- [lexicon-bridge](${GRAPH}/lexicon-bridge?termSlug=concept/ijma&depth=2&lang=en) — a term and the texts, schools and scholars around it (termSlug, or root=: letters looked for in record names, not a morphological analysis of a root)`,
+    `- [viewpoints](${GRAPH}/viewpoints?topicSlug=concept/adalat-al-sahaba&lang=en) — every recorded position on a contested matter, labelled, attributed and cited, with its holders; no verdict`,
+    `- [shape](${GRAPH}/shape?lang=en) — what the graph is made of: records by class, relations by type, dated records by Hijri century`,
+    `- [backbone](${GRAPH}/backbone?limit=500&lang=en) — the records with the most relations to one another, and those relations: what the museum has recorded most about, not a ranking of importance`,
+    `- [export](${GRAPH}/export?slugs=person/al-shafii,person/ahmad-ibn-hanbal&format=json-ld) — a selection as json-ld, graphml, csv or bibtex`,
+    `- MCP server (POST, Streamable HTTP): ${GRAPH}/mcp — six read-only tools: find_entity, get_entity_neighborhood, find_historical_connection, trace_intellectual_lineage, explore_arabic_root_history, compare_scholarly_viewpoints`,
+    `- [Workbench](${SITE}/en/graph/workbench/) — the same questions asked from a page, in seven languages`,
     "",
     "## Entries",
     ...realNodes.filter((n) => !["source", "media"].includes(n.class) && !(n.class === "passage" && n.data.unit === "ayah")).map((n) => `- [${labelOf(n, "en")} (${labelOf(n, "ar")})](${SITE}${href("en", n.id)}) — [ar](${SITE}${href("ar", n.id)}): ${summaryOf(n, "en") || summaryOf(n, "ar")}`),

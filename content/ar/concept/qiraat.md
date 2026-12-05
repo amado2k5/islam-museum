@@ -29,3 +29,6 @@ translators: []
 
 ## سجلات ذات صلة في متصفح القراءات
 تتفرع عن هذه المادة سجلات تفصّل ما أُجمل هنا: [[concept/shurut-al-qiraa-al-sahiha|شروط القراءة الصحيحة]] و[[concept/al-qiraat-al-ashr|القراءات العشر]] و[[concept/al-qiraat-al-shadhdha|القراءات الشاذة]] و[[concept/tawatur-al-qiraat|تواتر القراءات]] و[[concept/riwaya-wa-tariq|الرواية والطريق]] و[[concept/usul-wa-farsh-al-qiraat|الأصول والفرش]] و[[concept/tasbi-al-qiraat-ibn-mujahid|تسبيع ابن مجاهد]] و[[concept/qurra-al-amsar|قراء الأمصار]] و[[concept/qiraat-al-sahaba-fi-al-hadith|قراءات الصحابة في الحديث]]، وفي الجمع والرسم والنقط: [[concept/masahif-al-amsar|المصاحف العثمانية]] و[[concept/ahkam-al-rasm-al-uthmani|قواعد الرسم]] و[[concept/naqt-al-irab|نقط الإعراب]] و[[concept/naqt-al-ijam|نقط الإعجام]].
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «قراءات»، وتصنفه تحت «القرآن الكريم وعلومه، ثم القراءات والتجويد، ثم القراءات». وتترجم عنوانه إلى الإنجليزية «Modes of Qur’an recitation»، وإلى الفرنسية «Lectures / Récitations»، وإلى الإندونيسية «Qiraah». {cite:terminologyenc 8238}

@@ -44,6 +44,8 @@ Not touched in stage 1: `site/`, `data/`, `content/`, `schema/`, `i18n/`, the va
 - The "Trace lineage and connections" chip on record pages and the "See the scholars behind these positions" link on records with a perspectives block. Both can be added in the plain file `site/public/shell/entity.js` (one upload, not a rewrite of every page); the words are already in `i18n/` (`workbench.trace_bar`, `workbench.viewpoints_network`).
 - **For the founder's timing:** an entry in the header menu, which rewrites every page of the site (a `rewrites-all-pages` deploy).
 
+**Update, 4 December 2026:** the founder released the Worker to production that day and, asked whether to add them, answered "Yes, add them". `llms.txt`, the OpenAPI description and the two links on record pages were added in one pull request (`docs/engineering/93-neo4j-graph-api.md` section 12 says how each works); they reach the live site at his next build and deploy. Still held: the developers page and the header menu entry.
+
 ## 4a. Stage 3: the views of the graph, the documents and the guides (built 3 December 2026)
 
 **Asked by the founder in chat on 3 December 2026**, in two messages: a wider specification (a competitive brief, developer documents, visitor and scholar guides, an outreach brief, a launch film), and then: "check also what are the most recent open source neo4js visualization tools that we can utilize and offer those options on new separate pages on islam museum that we can link to from islam museum landing page". Risk label: `submission-impacting`, as the rest of this lane (it adds pages that call the service of ADR 0003; no record, class, licence or count changes).

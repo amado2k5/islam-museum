@@ -66,7 +66,7 @@ Every browser or explorer is a front door over the one graph, never a dataset of
 | Design tokens, global type, cards, header menu, disclosure (inlined into every page) | `site/src/styles/global.css` |
 | Header, footer and head markup | `site/src/layouts/BaseLayout.astro` |
 | Menu, theme and font toggles, accessibility preferences, wing counts, footer version (plain script, one file) | `site/public/shell/shell.js` |
-| Entity page reading progress and "more opinions" disclosure (plain script) | `site/public/shell/entity.js` |
+| Entity page reading progress, "more opinions" disclosure and the two links to the graph workbench (plain script; `scripts/entity-links.test.ts`) | `site/public/shell/entity.js` |
 | Files baked into every page, the churn report and the pull-request label | `tools/deploy/shell-paths.list`, `tools/deploy/shell-impact.mjs`, `workers/r2-sync/batch/publish.mjs` |
 | Entity page (hero, at a glance, identifiers, timeline and map panel) | `site/src/layouts/EntityLayout.astro` |
 | Wing pages (time wing sort and its assertion) | `site/src/pages/[lang]/[hall]/index.astro` |
