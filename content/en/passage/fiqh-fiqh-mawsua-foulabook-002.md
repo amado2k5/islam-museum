@@ -1,0 +1,9 @@
+---
+id: passage/fiqh-fiqh-mawsua-foulabook-002
+lang: en
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/fiqh-fiqh-mawsua-foulabook-002.md}
+---
+## Introduction to the section
+This clip is recorded in the museum from [[work/al-mawsua-al-fiqhiyya-al-kuwaitiyya|The Kuwaiti Jurisprudential Encyclopedia]], and its reference is in his records 35. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 35} The museum record classifies it as a fragment from a book. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 35}
