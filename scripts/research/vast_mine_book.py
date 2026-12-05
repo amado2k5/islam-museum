@@ -309,6 +309,11 @@ def prepare(book, text_file, cfg, offset, vol, preset):
             p["vol"] = vol
         offs = M.measure_offset(pages) if offset is None else {vol: offset}
     wins = M.cut_windows(pages, offs, preset)
+    if cfg.get("loc_style"):          # a crawled book cites its own unit ("reader page {p}"), not "p. {p}" (docs/engineering/101)
+        for w in wins:
+            st = w["page_starts"]
+            w["loc_style"] = cfg["loc_style"]
+            w["pages"] = cfg["loc_style"].format(p="%s-%s" % (st[0][1], st[-1][1]) if len(st) > 1 and st[0][1] != st[-1][1] else st[0][1])
     wd = os.path.join(MINE, "windows", book)
     shutil.rmtree(wd, ignore_errors=True)
     os.makedirs(wd)
@@ -865,6 +870,7 @@ def main(argv=None):
     p.add_argument("--offset", type=int)
     p.add_argument("--vol", type=int, default=1)
     p.add_argument("--preset", default="auto")
+    p.add_argument("--loc-style")
     q = sub.add_parser("queue")
     q.add_argument("book")
     q.add_argument("--box")
@@ -893,7 +899,10 @@ def main(argv=None):
     if a.cmd == "index":
         index_cmd(a.repo, a.classes.split(","), a.push)
     elif a.cmd == "prepare":
-        prepare(a.book, a.text_file, book_config(a.book, a.source, a.ref), a.offset, a.vol, a.preset)
+        cfg = book_config(a.book, a.source, a.ref)
+        if a.loc_style:
+            cfg["loc_style"] = a.loc_style
+        prepare(a.book, a.text_file, cfg, a.offset, a.vol, a.preset)
     elif a.cmd == "queue":
         st, lim = a.start_window, a.limit_windows
         if a.windows:

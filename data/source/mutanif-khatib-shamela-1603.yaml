@@ -1,0 +1,21 @@
+id: source/mutanif-khatib-shamela-1603
+class: source
+kind: primary
+type: book
+label: { ar: "المؤتنف تكملة المؤتلف والمختلف ⁦(نص المكتبة الشاملة 1603)⁩", en: "al-Khatib al-Baghdadi, al-Mu'tanif takmilat al-mu'talif wa-l-mukhtalif (Shamela text 1603)" }
+summary:
+  ar: "النص الرقمي لكتاب «المؤتنف تكملة المؤتلف والمختلف» لـالخطيب البغدادي، كما نشرته المكتبة الشاملة ⁦(رقم الكتاب 1603)⁩."
+  en: "The digitised text of Al-Khatib al-Baghdadi (d. 463 AH), al-Mu'tanif takmilat al-mu'talif wa-l-mukhtalif (Shamela book 1603), as published on shamela.ws."
+title: "المؤتنف تكملة المؤتلف والمختلف"
+author: [{ family: "الخطيب البغدادي", given: "" }]
+language: ar
+URL: "https://shamela.ws/book/1603"
+reliability_note: "Text read page by page from the public Shamela reader (shamela.ws/book/1603) by a headless browser on 2026-12-05; the edition details are those printed in the Shamela record and were not checked against a paper copy. Pages are cited by Shamela reader page number."
+open_access: true
+sources: [source/mutanif-khatib-shamela-1603]
+status: { review: draft, completeness: 1, generated_by: "claude-code orchestrator (vast11 crawl)" }
+provenance:
+  layer: own-research
+  source: "shamela.ws book 1603, crawled 2026-12-05"
+  generated_by: "claude-code orchestrator"
+  run: crawl-shamela-1603

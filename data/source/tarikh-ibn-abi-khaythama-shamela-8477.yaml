@@ -1,0 +1,21 @@
+id: source/tarikh-ibn-abi-khaythama-shamela-8477
+class: source
+kind: primary
+type: book
+label: { ar: "التاريخ الكبير لابن أبي خيثمة - السفر الثالث ⁦(نص المكتبة الشاملة 8477)⁩", en: "Ibn Abi Khaythama, al-Tarikh al-kabir, third part (Shamela text 8477)" }
+summary:
+  ar: "النص الرقمي لكتاب «التاريخ الكبير لابن أبي خيثمة - السفر الثالث» لـابن أبي خيثمة، كما نشرته المكتبة الشاملة ⁦(رقم الكتاب 8477)⁩."
+  en: "The digitised text of Ibn Abi Khaythama (d. 279 AH), al-Tarikh al-kabir, third part, Al-Faruq edition (Shamela book 8477), as published on shamela.ws."
+title: "التاريخ الكبير لابن أبي خيثمة - السفر الثالث"
+author: [{ family: "ابن أبي خيثمة", given: "" }]
+language: ar
+URL: "https://shamela.ws/book/8477"
+reliability_note: "Text read page by page from the public Shamela reader (shamela.ws/book/8477) by a headless browser on 2026-12-05; the edition details are those printed in the Shamela record and were not checked against a paper copy. Pages are cited by Shamela reader page number."
+open_access: true
+sources: [source/tarikh-ibn-abi-khaythama-shamela-8477]
+status: { review: draft, completeness: 1, generated_by: "claude-code orchestrator (vast11 crawl)" }
+provenance:
+  layer: own-research
+  source: "shamela.ws book 8477, crawled 2026-12-05"
+  generated_by: "claude-code orchestrator"
+  run: crawl-shamela-8477
