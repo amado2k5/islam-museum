@@ -2,17 +2,17 @@
 id: passage/lubab-s039-a009-r2
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s039-a009-r2.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya az-Zumar 39:9, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Apakah dia seorang yang taat?" — Tertulis dalam "Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti tentang sumber ini:
 
-The verse, in al-Suyuti's heading: «أمن هو قانت».
+Siapakah yang menerima ayat itu? Ia berkata: Telah diwahyukan tentang Uthman ibn Affan, dan Ibn Sa'd telah menceritakan melalui Al-Kalbi dari Abu Salih dari Ibn Abbas, yang berkata: Telah diwahyukan tentang Ammar ibn Yasir, dan Juwaybir diceritakan dari Ibn Abbas, yang berkata: Telah diwahyukan tentang Ibn Mas'ud, Ammar ibn Yasir, dan Salim, mantan Abu Hudhayfah, dan Juwaybir menceritakan dari Ikrimah, yang berkata: Telah diwahyukan tentang Ammar ibn Yasir.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Az-Zumar, ayat 9. Ayat [[passage/quran-39-9|39-9]].
 
-أمن هو قانت الآية قال نزلت في عثمان ابن عفان وأخرج ابن سعد من طريق الكلبي عن أبي صالح عن ابن عباس قال نزلت في عمار بن ياسر وأخرج جويبر عن ابن عباس قال نزلت في ابن مسعود وعمار بن ياسر وسالم مولى أبي حذيفة وأخرج جويبر عن عكرمة قال نزلت في عمار بن ياسر
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-39-9|Al-Qur'an 39-9]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam Catatan 39:9. {cite:lubab-nuqul-shamela-2247 39:9} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 39:9}

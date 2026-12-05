@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a117
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s009-a117.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya Bara'a (at-Tawba) 9:117, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Ucapannya, Yang Maha Tinggi: "Sesungguhnya, Allah telah menerima pertobatan Nabi." Cerita oleh Al-Bukhari—disebutkan dalam "Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «لقد تاب الله على النبي الآيات روى البخاري».
+Allah telah menerima pertobatan Nabi. Ayat-ayat yang diceritakan oleh Al-Bukhari dan lainnya dari Ka'b ibn Malik, yang berkata: Aku tidak tertinggal dari Nabi dalam kampanye yang ditaklukkannya kecuali Badr, hingga Pertempuran Tabuk, yang merupakan pertempuran terakhir yang dia jalani. Dia memerintahkan umat untuk pergi, dan dia menyebutkan hadis secara panjang lebar dan di dalamnya, sehingga Allah mewahyukan pertobatan kita. Allah telah menerima pertobatan Nabi dan para pendatang hingga Dia berkata, 'Sesungguhnya, Allah Maha Menerima Taubat, Yang Maha Penyayang.' Dia berkata, 'Dan dalam diri kita juga Dia mewahyukan: Takutlah Allah dan bersamalah orang yang benar.'
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Bara'ah, ayat 117. Ayat [[passage/quran-9-117|9-117]].
 
-لقد تاب الله على النبي الآيات روى البخاري وغيره عن كعب بن مالك قال لم أتخلف عن النبي في غزوة غزاها إلا بدرا حتى كانت غزوة تبوك وهي آخر غزوة غزاها وآذن الناس بالرحيل فذكر الحديث بطوله وفيه فأنزل الله توبتنا لقد تاب الله على النبي والمهاجرين إلى قوله إن الله هو التواب الرحيم قال وفينا أنزل أيضا اتقوا الله وكونوا مع الصادقين
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-9-117|Al-Qur'an 9-117]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya terdapat dalam catatannya 9:117. {cite:lubab-nuqul-shamela-2247 9:117} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 9:117}

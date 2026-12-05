@@ -2,17 +2,17 @@
 id: passage/lubab-s005-a038
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s005-a038.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Ma'ida 5:38, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, yang Maha Agung: "Oleh pencuri dan pencuri" — tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «والسارق والسارقة».
+Dan pencuri dan wanita itu mencuri ayat (K). Ahmad dan yang lain menceritakan dari Abdullah ibn Amr bahwa seorang wanita mencuri pada zaman Rasulullah, dan tangan kanannya dipotong, sambil berkata, 'Adakah seseorang yang dapat bertobat, wahai Rasulullah?' Allah wahyu dalam Surah Al-Ma'idah: 'Jadi siapa yang bertobat setelah berbuat salah dan mengubah ayat itu'
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Ma'idah, ayat 38. Ayat [[passage/quran-5-38|5-38]].
 
-والسارق والسارقة الآية ⁦(ك)⁩ أخرج أحمد وغيره عن عبد الله بن عمرو أن امرأة سرقت على عهد رسول الله فقطعت يدها اليمنى فقالت هل لي من توبة يا رسول الله فأنزل الله في سورة المائدة فمن تاب من بعد ظلمه وأصلح الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-5-38|Al-Qur'an 5-38]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan 5:38. {cite:lubab-nuqul-shamela-2247 5:38} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 5:38}

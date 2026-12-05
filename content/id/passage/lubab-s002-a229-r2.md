@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a229-r2
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s002-a229-r2.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Baqara 2:229, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, yang Maha Tinggi: "Dan tidak sah bagimu" — Itu muncul dalam "Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti mengenai tempat ini:
 
-The verse, in al-Suyuti's heading: «ولا يحل لكم».
+Itu tidak sah bagimu. Abu Dawood menceritakan dalam Al-Nasikh wa Abrochu dari Ibn Abbas bahwa seorang pria biasa memakan harta istrinya dari lebah yang telah disembelihnya dan lainnya, tanpa melihat bahwa dia memiliki sayap. Maka Allah mewahyukan, dan tidak sah bagimu untuk mengambil apa pun dari apa yang telah kamu berikan kepada mereka. Ibn Jarir menceritakan dari Ibn Jurayj yang berkata: Ayat ini diwahyukan kepada Thabit ibn Qays dan dalam Habibah, dan dia mengeluh kepada Rasulullah, yang berkata: Apakah engkau ingin mengembalikan kebunnya kepadanya? Dia berkata: Ya. Jadi dia mengundangnya, dan dia menyebutkan hal itu kepadanya. Dia berkata, 'Dan engkau akan senang dengan itu.' Dia berkata, 'Ya.' Dia berkata, 'Aku telah melakukannya, maka terungkap, dan tidak sah bagimu untuk mengambil apa pun dari apa yang telah kamu berikan kepada mereka, kecuali jika mereka takut pada ayat itu.'
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Baqarah, ayat 229. Ayat [[passage/quran-2-229|2-229]].
 
-ولا يحل لكم أخرج أبو داود في الناسخ والمنسوخ عن ابن عباس قال كان الرجل يأكل مال امرأته من نحلة الذي نحلها وغيره لا يرى أن عليه جناحا فانزل الله ولا يحل لكم أن تأخدوا مما آتيتموهن شيئا أخرج ابن جرير عن ابن جريج قال نزلت هذه الآية فثابت بن قيس وفي حبيبة وكانت اشتكته إلى رسول الله فقال أتردين عليه حديقته قالت نعم فدعاه فذكر ذلك له قال وتطيب لي بذلك قال نعم قال قد فعلت فنزلت ولا يحل لكم أن تأخذوا مما آتيتموهن شيئا إلا أن يخافا الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-2-229|Al-Qur'an 2-229]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 2:229. {cite:lubab-nuqul-shamela-2247 2:229} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 2:229}

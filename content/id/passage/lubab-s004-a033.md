@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a033
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s004-a033.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya an-Nisa 4, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Tabi'in.
+## Ringkasan
+Perkataannya, yang Tertinggi: "Dan mereka yang telah bersumpah darimu" — tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «والذين عاقدت أيمانكم».
+Dan mereka yang telah mengucapkan sumpahmu. Ayat ini diceritakan oleh Abu Dawood dalam Sunan melalui Ibn Ishaq dari Dawood ibn al-Husayn: Aku biasa membaca kepada um Sa'd, putri Al-Rabi', yang tinggal di rumah Abu Bakar. Dia mengucapkan: 'Dan mereka yang telah mengucapkan sumpahmu,' katanya, 'Tidak, tetapi mereka yang bersumpah.' Sebaliknya, terungkap tentang Abu Bakr dan putranya ketika dia menolak menerima Islam. Abu Bakr bersumpah tidak mewarisinya, tetapi ketika dia menerima Islam, dia akan memberinya bagiannya.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah An-Nisa, ayat 33. Ayat [[passage/quran-4-33|4-33]].
 
-والذين عاقدت أيمانكم الآية أخرج أبو داود في سننه من طريق ابن أسحق عن داود بن الحصين قال كنت اقرأ على أم سعد ابنة الربيع وكانت مقيمة في حجر أبي بكر فقرأت والذين عاقدت أيمانكم فقالت لا ولكن والذين عقدت وإنما نزلت في أبي بكر وابنه حين أبى الإسلام فحلف أبو بكر أن لا يورثه فلما أسلم أمره أن يؤتيه نصيبه
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-4-33|Al-Qur'an 4-33]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan-nya 4:33. {cite:lubab-nuqul-shamela-2247 4:33} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 4:33}

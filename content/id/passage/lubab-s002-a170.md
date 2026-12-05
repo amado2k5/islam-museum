@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a170
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s002-a170.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Baqara 2:170, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Tabi'in.
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan ketika dikatakan kepada mereka, 'Ikutilah'" — itu muncul dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «وإذا قيل لهم اتبعوا».
+Dan ketika mereka disuruh mengikuti ayat (K), Ibn Abi Hatim menceritakan melalui Saeed atau Ikrimah dari Ibn Abbas yang berkata: Rasulullah memanggil orang Yahudi kepada Islam, mendorong mereka, dan memperingatkan mereka tentang hukuman dan hukuman Allah. Rafi' ibn Huraymala berkata: Malik ibn Awf berkata: Sebaliknya, wahai Muhammad, kami mengikuti apa yang kami temukan kepada anak-anak kami dari pemahaman yang lebih berpengetahuan dan lebih baik dari kami. Maka Allah mewahyukan tentang hal itu. Dan ketika mereka diberitahu, 'Ikuti apa yang Allah wahyukan.'
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Baqarah, ayat 170. Ayat [[passage/quran-2-170|2-170]].
 
-وإذا قيل لهم اتبعوا الآية ⁦(ك)⁩ أخرج ابن أبى حاتم من طريق سعيد أو عكرمة عن ابن عباس قال دعا رسول الله اليهود إلى الإسلام ورغبهم فيه وحذرهم عذاب الله ونقمته فقال رافع بن حريملة قال ومالك ابن عوف بل نتبع يا محمد ما وجدنا عليه آبناءنا عن فهم كانوا أعلم وخيرا منا فأنزل الله في ذلك وإذا قيل لهم اتبعوا ما أنزل الله الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-2-170|Al-Qur'an 2-170]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 2:170. {cite:lubab-nuqul-shamela-2247 2:170} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 2:170}

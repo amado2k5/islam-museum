@@ -358,7 +358,8 @@ class TestLocalBook(unittest.TestCase):
 
     def test_summary_gate_and_one_fact_rule(self):
         f = [{"claim": "ولد سنة 200", "quote": "ولد في بغداد سنة 200 وتوفي بها"}]
-        self.assertEqual(M.gate_summary("يذكر المصدر أنه ولد سنة 200 في العراق", f), "")
+        self.assertEqual(M.gate_summary("يذكر المصدر أنه ولد سنة 200", f), "")
+        self.assertEqual(M.gate_summary("يذكر المصدر أنه ولد سنة 200 في العراق", f), "lexical_overlap_low")
         self.assertEqual(M.gate_summary("يذكر المصدر أنه ولد سنة 300 في العراق", f), "number_not_in_fact_summary")
         self.assertEqual(M.gate_summary(" ".join(["كلمة"] * 60), f), "summary_length")
         self.assertTrue(M.full_identification({"quote": "توفي سنة 270 للهجرة"}))
@@ -366,11 +367,11 @@ class TestLocalBook(unittest.TestCase):
         self.assertFalse(M.full_identification({"quote": "من أهل مصر ذكره الناس"}))
 
     def test_openiti_headwords_become_window_breaks(self):
-        txt = "######OpenITI#\n#META# x\n\n### | AUT المقدمات NOTMATCH\n# مقدمة طويلة " + "كلمة " * 5 + "\n~~PageV01P0001\n### ||| AUT التغلبي\n# التغلبي (000 - 100 هـ) نص " + "حدث " * 300 + "\n~~PageV01P0002\n### ||| AUT أبو ثور الكلبي\n# أبو ثور نص " + "حدث " * 300 + "\n__________\n~~حاشية\n~~PageV01P0003\n"
+        txt = "######OpenITI#\n#META# x\n\n### | AUT المقدمات NOTMATCH\n# مقدمة طويلة " + "كلمة " * 5 + "\n~~PageV01P0001\n### ||| AUT التغلبي\n# التغلبي (000 - 100 هـ) نص " + "حدث " * 300 + "\n~~PageV01P0002\n### ||| AUT أبو ثور الكلبي\n# أبو ثور نص " + "حدث " * 300 + "\n__________\n~~حاشية\n~~PageV01P0003\n### ||| AUT الثالث\n# الثالث " + "حدث " * 300 + "\n~~PageV01P0004\n"
         pg = M.parse_openiti(txt)
-        self.assertEqual([(p["vol"], p["pdf"]) for p in pg], [(1, 1), (1, 2), (1, 3)])
-        self.assertTrue(pg[0]["text"].startswith("## المقدمات"))
-        self.assertNotIn("حاشية", pg[2]["text"])                        # footnotes dropped
+        self.assertEqual([(p["vol"], p["pdf"]) for p in pg], [(1, 2), (1, 3), (1, 4)])       # the front matter (page 1: a level-1 heading) is skipped
+        self.assertTrue(pg[0]["text"].startswith("## التغلبي"))
+        self.assertNotIn("حاشية", pg[1]["text"])                        # footnotes dropped
         w = M.cut_windows(pg, {1: 0})
         self.assertEqual(w[0]["mode"], "entry")
         self.assertTrue(any(x["text"].startswith("## أبو ثور الكلبي") for x in w))     # a window starts at a headword
@@ -850,6 +851,112 @@ class TestProgressOnTheMac(unittest.TestCase):
         self.assertTrue(bridge_cleanup.protected("from-vast7/progress/ocr__itqan.json", set()))
         self.assertFalse(bridge_cleanup.protected("from-vast7/progress/ocr__itqan.json", {"itqan"}))   # book received: the file may go
         self.assertFalse(bridge_cleanup.protected("from-vast7/results/mine__itqan-1.json", set()))
+
+
+@unittest.skipUnless(HAVE_BOX, "bridge tools not found")
+class TestFidelity(unittest.TestCase):
+    """The pilot of 5 Dec 2026 (3 packets, first-pass 56 percent): paraphrase drift, quotes that do not identify the entity, front matter as windows."""
+
+    def test_prompts(self):
+        self.assertNotIn("NEVER copy the ORIGINAL WORDING", M.DRAFT)
+        self.assertIn("STAY AS CLOSE AS POSSIBLE", M.DRAFT)
+        self.assertIn("NEVER add a verb, adverb, adjective, qualifier, motive, cause, duration, number or relation", M.DRAFT)
+        self.assertIn("write NOTHING for it", M.DRAFT)                       # a pronoun-only fact
+        self.assertIn("makes supported false", M.XCHECK)
+        self.assertIn("antecedent", M.XCHECK)
+        self.assertIn('"item": <id>, \"supported\"' if False else '\"supported\": true|false', M.XCHECK)   # the outside verifiers' schema is kept
+        fam = lambda m: m.split(":")[0].rstrip("0123456789.")
+        self.assertNotEqual(fam(M.MODEL1)[:4], fam(M.MODEL2)[:4])             # model 2 is a different family from model 1
+
+    def test_lexical_gate(self):
+        claim, quote, label = "استقرت في مدينة حلب", "ثم استقرت بحلب وتوفيت فيها", "فاطمة بنت أحمد"
+        faithful = "استقرت فاطمة بنت أحمد في مدينة حلب"
+        self.assertGreaterEqual(M.lexical_overlap(faithful, claim, quote, label), 0.8)
+        for embellished in ("اختارت فاطمة بنت أحمد حلب مكانا لإقامتها النهائية", "استقرت فاطمة في حلب سنوات طويلة", "استقرت فاطمة في حلب وكتبت كتابا فنيا وتقنيا"):
+            self.assertLess(M.lexical_overlap(embellished, claim, quote, label), 0.8, embellished)
+        self.assertEqual(M.stem("والتبسط"), M.stem("التبسط"))
+        self.assertEqual(M.stem(M.norm("كتابها")), M.stem(M.norm("كتاب")))
+
+    def test_embellished_sentence_is_dropped_faithful_kept_never_rewritten(self):
+        text = "1 - فاطمة بنت أحمد: استقرت في مدينة حلب وتوفيت فيها سنة 300 للهجرة.\n"
+        order = {"id": "mine__t-w1", "window": 1, "book": "t", "text": text, "page_starts": [[0, 1]], "loc_style": "p. {p}", "source": "source/t", "source_id": "t",
+                 "source_ref": "T", "candidates": [{"id": "person/fatima", "label_ar": "فاطمة بنت أحمد", "label_en": "", "died_ah": "300", "ar_bytes": "0", "en_bytes": "0", "summary": ""}],
+                 "_index": {"rows": {}, "names": {}}}
+        ext = {"entities": [{"name": "فاطمة بنت أحمد", "class": "person", "died_ah": 300, "facts": [
+            {"claim": "استقرت في مدينة حلب", "quote": "استقرت في مدينة حلب وتوفيت فيها", "topic": "life"},
+            {"claim": "توفيت سنة 300 للهجرة", "quote": "وتوفيت فيها سنة 300 للهجرة", "topic": "death"},
+            {"claim": "حدثت في حلب", "quote": "استقرت في مدينة حلب", "topic": "events"}]}]}
+        link = {"فاطمة بنت أحمد": {"decision": "match", "id": "person/fatima", "feature": "death_year", "feature_quote": "توفيت فيها سنة 300 للهجرة"}}
+        c = Canned(extract=ext, links=link)
+        base = c.__call__
+
+        def drift(model, prompt, fmt=None):
+            if "You write sentences for a museum" in prompt:
+                sents = [{"fact": 1, "text": "اختارت فاطمة بنت أحمد حلب مكانا لإقامتها النهائية"},          # drift: motive and finality added
+                         {"fact": 2, "text": "توفيت فاطمة بنت أحمد سنة 300 للهجرة في المدينة"},
+                         {"fact": 3, "text": "حدثت فاطمة بنت أحمد في حلب"}]
+                return json.dumps({"sentences": sents}, ensure_ascii=False), 1.0, 5
+            return base(model, prompt, fmt)
+        M.ask = drift
+        res = {"eval_tokens": 0, "drops": [], "questions": [], "new_candidates": [], "entities": [], "funnel": {}}
+        M.process_window(order, res)
+        reasons = [(d["stage"], d["reason"]) for d in res["drops"]]
+        self.assertIn(("draft_gate_ar", "lexical_overlap_low"), reasons)
+        e = res["entities"][0]
+        self.assertEqual([x["n"] for x in e["ar"]], [2, 3])                                  # the faithful sentences stay, word for word as the model wrote them
+        self.assertEqual(e["ar"][0]["text"], "توفيت فاطمة بنت أحمد سنة 300 للهجرة في المدينة")
+        self.assertEqual(res["funnel"]["sentences_gate_pass_ar"] - res["funnel"]["sentences_lexical_pass_ar"], 1)
+
+    def test_pronoun_only_fact_is_dropped_and_the_excerpt_is_the_whole_sentence(self):
+        text = "1 - أحمد بن علي: كان فقيها ببغداد وتوفي سنة 270 للهجرة.\nوكلاهما حدث بها وروى عنها كثيرا.\n2 - علي بن زيد: تفقه بحلب."
+        s, prev = M.sentence_around(text, "كان فقيها ببغداد وتوفي سنة 270")
+        self.assertEqual(s, "1 - أحمد بن علي: كان فقيها ببغداد وتوفي سنة 270 للهجرة.")      # the quote's full sentence, never a fragment
+        self.assertEqual(M.identifies("أحمد بن علي", s, prev), s)
+        s2, prev2 = M.sentence_around(text, "حدث بها وروى عنها")
+        self.assertEqual(M.identifies("أحمد بن علي", s2, prev2), "")                          # "both of them": the sentence alone names nobody
+        self.assertEqual(M.identifies("أحمد بن علي", s2, "قال أحمد بن علي الشيخ."), "")            # no antecedent is borrowed from the sentence before
+        order = {"id": "mine__t-w1", "window": 1, "book": "t", "text": text, "page_starts": [[0, 1]], "loc_style": "p. {p}", "source": "source/t", "source_id": "t",
+                 "source_ref": "T", "candidates": [], "_index": {"rows": {}, "names": {}}}
+        ext = {"entities": [{"name": "أحمد بن علي", "class": "person", "facts": [
+            {"claim": "كان فقيها", "quote": "كان فقيها ببغداد وتوفي سنة 270 للهجرة", "topic": "life"},
+            {"claim": "حدث وروى", "quote": "حدث بها وروى عنها كثيرا", "topic": "other"}]}]}
+        M.ask = Canned(extract=ext)
+        res = {"eval_tokens": 0, "drops": [], "questions": [], "new_candidates": [], "entities": [], "funnel": {}}
+        M.process_window(order, res)
+        self.assertIn(("extract_gate", "quote_does_not_identify_entity"), [(d["stage"], d["reason"]) for d in res["drops"]])
+        self.assertEqual(res["funnel"]["facts_not_identifying"], 1)
+        self.assertEqual(res["funnel"]["facts_gate_pass"], 2)                                  # it passed the quote gates, then failed identification
+        self.assertEqual(res["funnel"].get("entities_gate_pass", 0), 1)                        # one identified fact remains: a one-fact card candidate
+
+    def test_excerpt_goes_to_the_checker_and_to_items(self):
+        sent, prev = M.sentence_around(BOOK, Q2)
+        exc = M.trim_words(M.identifies("أحمد بن علي البغدادي", sent, prev), Q2)
+        self.assertIn("أحمد بن علي البغدادي", exc)                                           # the entry's own sentence with its headword, not the bare quote
+        self.assertGreater(len(exc.split()), len(Q2.split()))
+        self.assertLessEqual(len(exc.split()), 60)
+        long_sentence = "أحمد بن علي: " + " ".join(["حدث"] * 100) + " وسمع من سفيان بن عيينة " + " ".join(["حدث"] * 100) + "."
+        self.assertLessEqual(len(M.trim_words(long_sentence, "وسمع من سفيان بن عيينة").split()), 60)
+        self.assertIn("وسمع من سفيان بن عيينة", M.trim_words(long_sentence, "وسمع من سفيان بن عيينة"))   # a long sentence is cut around the quote, never inside it
+
+    def test_openiti_front_matter_skipped_and_headings_of_other_levels_are_not_entries(self):
+        txt = ("######OpenITI#\n### | AUT مقدمة المحقق\n# نص المقدمة " + "كلمة " * 30 + "\n~~PageV01P0001\n### || AUT باب\n# نص " + "كلمة " * 30 + "\n~~PageV01P0002\n"
+               "### ||| AUT الأول\n# الأول (1 - 100 هـ) " + "حدث " * 40 + "\n~~PageV01P0003\n### ||| AUT الثاني\n# الثاني " + "حدث " * 40 + "\n~~PageV01P0004\n")
+        pg = M.parse_openiti(txt)
+        self.assertEqual([p["pdf"] for p in pg], [3, 4])
+        self.assertTrue(pg[0]["text"].startswith("## الأول"))
+        self.assertEqual(len(M.parse_openiti(txt, skip_front=False)), 4)
+
+    def test_queue_a_range_of_windows(self):
+        repo, bdir = make_world(os.path.join(ROOT, "range"))
+        cwd = os.getcwd()
+        os.chdir(repo)
+        V.MINE = os.path.join(ROOT, "range", "mine")
+        try:
+            o = V.queue_cmd("fakebook", start=800, limit_windows=811)
+            self.assertEqual((o["id"], o["start"], o["book_limit"]), ("mine__fakebook-w800", 800, 811))
+            os.remove(os.path.join(os.environ["BRIDGE"], "to-%s/work/mine__fakebook-w800.json" % BOX))
+        finally:
+            os.chdir(cwd)
 
 if __name__ == "__main__":
     unittest.main()
