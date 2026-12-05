@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Orchestrator bootstrap: Gemini and ChatGPT now mainly answer the orchestrator's and the Vast boxes' questions and help decide; reviewing mined content with them is optional and never a blocker (`docs/engineering/100-orchestrator-bootstrap.md`, founder, 5 December 2026).
 - Orchestrator bootstrap: the end-of-OCR step (register, PR, merge, destroy the A6000 boxes, then mine only on the A100s) is written down in `docs/engineering/100-orchestrator-bootstrap.md` section 6.
 - The Vast miner now accepts a fact whose quote does not name its subject when the entry's own head sentence or the sentence just before does (the excerpt shown to the checkers is head plus sentence). The first gate dropped three quarters of the candidates in a dictionary and stopped the queue; the founder accepted a first-pass rate under 90 percent and asked to loosen it (5 December 2026).
 - Eleven more Arabic event pages from Hasan Ibrahim Hasan's history: the conquest of Damascus and the surrender of Jerusalem, the siege of Baghdad in 813, the Zanj taking of Basra, the Byzantine capture and sack of Aleppo in the fourth century, Manjutakin before Aleppo, Zengi and the Crusader danger to Aleppo, the Second Crusade before Damascus, Saladin taking Aleppo, and the battle of Mansurah in 1250.
