@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1814
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1814.md}
 ---
-## موجز
-مالک، داود بن الحصین سے، وہ ابو سفیان مولیٰ ابن ابی احمد سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے بیع العرایا میں اس کے اندازے کے ساتھ رخصت دی، پانچ وسق سے کم میں یا پانچ وسق میں، داود کو شک ہے کہ انہوں نے کہا: پانچ یا پانچ سے کم۔ {cite:muwatta-maruf-1997 p.142} {cite:muwatta-maruf-1997 p.143}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/dawud-ibn-al-husayn|داود بن الحصین]]، و[[person/abu-hurayra|ابو ہریرہ]]۔ ویُبنی علیه فی ابواب [[concept/ariyya|العریہ]]۔
+## خلاصہ
+مالک نے داؤد ابن حسین سے ابو سفیان، ابن ابی احمد کے آزاد کردہ ابو ہریرہ سے روایت کی کہ رسول اللہ نے پانچ اساق یا پانچ اساق سے کم میں برہنہ مال کی فروخت کی اجازت دی۔ داؤد نے شک کیا: پانچ یا پانچ سے کم۔ {cite:muwatta-maruf-1997 p.142} {cite:muwatta-maruf-1997 p.143}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/dawud-ibn-al-husayn|dawud ibn al husayn]]، و [[person/abu-hurayra|ابو ہریرہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/ariyya|ariyya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1814 میں موجود ہے۔ {cite:muwatta-maruf-1997 1814} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1814}

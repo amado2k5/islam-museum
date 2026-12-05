@@ -2,10 +2,15 @@
 id: passage/muwatta-16-1768
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-16-1768.md}
 ---
-## موجز
-مالک، نافع سے روایت کرتے ہیں کہ سالم بن عبداللہ بن عمر نے انہیں خبر دی کہ ام المومنین عائشہ نے انہیں، جب وہ دودھ پیتے تھے، اپنی بہن ام کلثوم بنت ابی بکر کے پاس بھیجا، اور کہا: انہیں دس بار دودھ پلاؤ تاکہ یہ میرے پاس آ سکے۔ سالم نے کہا: ام کلثوم نے مجھے تین بار دودھ پلایا، پھر وہ بیمار ہو گئیں، تو تین بار سے زیادہ نہ پلایا۔ پس میں اس وجہ سے عائشہ کے پاس نہیں جاتا تھا کہ ام کلثوم نے مجھے دس بار دودھ پورا نہیں پلایا تھا۔ {cite:muwatta-maruf-1997 p.121}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-16-radaa|الموطأ، کتاب الرضاع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/nafi-al-madani|نافع المدنی]]، و[[person/salim-ibn-abdallah|سالم بن عبداللہ]]، و[[person/aisha|عائشہ بنت ابی بکر]]، و[[person/umm-kulthum-bint-abi-bakr|ام کلثوم بنت ابی بکر]]۔ ویُبنی علیه فی ابواب [[concept/radaa|الرضاع]]۔
+## خلاصہ
+مالک نافع سے روایت کرتے ہیں کہ سلیم بن عبداللہ بن عمر نے انہیں بتایا کہ عائشہ، والدہ مومنین، نے انہیں اس وقت بھیجا جب وہ اپنی بہن ام کلثوم بنت ابی بکر کے پاس دودھ پلا رہے تھے، جنہوں نے کہا: اسے دس بار دودھ پلاؤ، جب تک وہ مجھ پر نہ آ جائے۔ سلیم نے کہا: ام کلثوم نے مجھے تین بار دودھ پلایا، پھر وہ بیمار ہو گئی، اور صرف تین بار دودھ پلایا۔ میں عائشہ کے پاس اس لیے نہیں گیا کیونکہ ام کلثوم نے دس بار دودھ نہیں پلایا تھا۔ {cite:muwatta-maruf-1997 p.121}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-16-radaa|الموطا، کتاب دودھ پلانے]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/salim-ibn-abdallah|salim ibn abdallah]]، و [[person/aisha|عائشہ بنت ابی بکر]]، و [[person/umm-kulthum-bint-abi-bakr|umm kulthum bint abi bakr]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/radaa|radaa]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1768 میں موجود ہے۔ {cite:muwatta-maruf-1997 1768} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1768}

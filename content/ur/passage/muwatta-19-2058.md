@@ -2,10 +2,15 @@
 id: passage/muwatta-19-2058
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-19-2058.md}
 ---
-## موجز
-مالک نے کہا: ہمارے ہاں مساقات کی سنت یہ ہے کہ وہ ہر کھجور، انگور، زیتون، انجیر، انار، فرسک یا اس جیسے درختوں کی جڑ میں ہو سکتی ہے، جائز ہے اور اس میں کوئی حرج نہیں، اس شرط پر کہ باغ کے مالک کو اس کے پھل کا آدھا، یا تہائی، یا چوتھائی، یا اس سے زیادہ یا کم حصہ ملے۔ {cite:muwatta-maruf-1997 p.243}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-19-musaqat|الموطأ، کتاب المساقاۃ]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/musaqat|المساقاۃ]]۔
+## خلاصہ
+مالک نے فرمایا: ہمارے مطابق مشقہ کے بارے میں سنت یہ ہے کہ یہ ہر کھجور کے درخت، انگور، زیتون، انجیر، انار، گھوڑے یا اسی طرح کی شاخوں کی جڑ میں ہو۔ یہ جائز ہے اور کوئی مسئلہ نہیں، بشرطیکہ دولت کے مالک کے پاس اس کا آدھا یا ایک تہائی، یا ایک چوتھائی یا اس سے زیادہ، یا اس سے کم ہو۔ {cite:muwatta-maruf-1997 p.243}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-19-musaqat|الموطع، کتاب مسقا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/musaqat|musaqat]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کے ریکارڈز میں اس کا حوالہ 2058 ہے۔ {cite:muwatta-maruf-1997 2058} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2058}

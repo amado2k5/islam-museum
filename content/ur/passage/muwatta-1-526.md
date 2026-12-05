@@ -2,10 +2,15 @@
 id: passage/muwatta-1-526
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-526.md}
 ---
-## موجز
-ایک موقوف اثر، جو مالک نافع سے، وہ عمر بن الخطاب سے روایت کرتے ہیں، باب ما جاء فی القبلۃ میں: مشرق اور مغرب کے درمیان قبلہ ہے، جب نمازی بیت اللہ کی طرف رخ کرے۔ محقق ذکر کرتے ہیں کہ اسی طرح علی بن ابی طالب اور ابن عباس سے بھی مروی ہے، اور ابو ہریرہ کی حدیث سے مرفوعاً ترمذی (344) کے ہاں روایت ہوئی ہے، جس میں ترمذی نے کہا: حسن صحیح۔ {cite:muwatta-maruf-1997 p.272}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-01-salat|الموطأ، کتاب الصلاۃ]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]، و[[person/ali-ibn-abi-talib|علی بن ابی طالب]]، و[[person/abdullah-ibn-abbas|عبداللہ بن عباس]]، و[[person/abu-hurayra|ابو ہریرہ]]، و[[building/kaaba|الکعبہ]]، و[[person/al-tirmidhi-muhammad-ibn-isa|ترمذی محمد بن عیسیٰ]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک کی طرف سے نفعی سے عمر بن خطاب کی طرف سے ایک معلق روایت ہے، جو قبلہ کے بارے میں باب میں بیان کی گئی ہے: مشرق اور مغرب کے درمیان قبلہ قبلہ ہے جب عبادت گزار کعبہ کی طرف رخ کرتا ہے۔ تصدیق کنندہ کا ذکر ہے کہ اس نے اسے مالک، ابو مصعب اور سوید سے روایت کی، اور اسی طرح کی روایت علی ابن ابی طالب اور ابن عباس سے بھی سنائی گئی ہے، اور یہ مرفوع ⁦(مرفوع ابو ہریرہ کی حدیث الترمذی 344 میں)⁩ کے طور پر روایت کی گئی ہے، جنہوں نے کہا: حسن صحیح۔ {cite:muwatta-maruf-1997 p.272}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/ali-ibn-abi-talib|علی ابن ابی طالب]]، و [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]، و [[person/abu-hurayra|ابو ہریرہ]]، و [[building/kaaba|کعبہ]]، و [[person/al-tirmidhi-muhammad-ibn-isa|الترمذی محمد ابن عیسیٰ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,526 ہے۔ {cite:muwatta-maruf-1997 1.526} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.526}

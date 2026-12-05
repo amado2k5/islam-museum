@@ -2,10 +2,15 @@
 id: passage/muwatta-10-1407
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-10-1407.md}
 ---
-## موجز
-مالک، ثور بن زید الدیلی سے، وہ عبداللہ بن عباس سے روایت کرتے ہیں کہ ان سے عرب کے نصرانیوں کے ذبیحوں کے بارے میں پوچھا گیا تو انہوں نے فرمایا: اس میں کوئی حرج نہیں، اور اہل کتاب سے دوستی کے بارے میں سورۂ المائدہ کی ایک آیت تلاوت کی۔ {cite:muwatta-maruf-1997 p.631}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-10-dhaba-ih|الموطأ، کتاب الذبائح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/thawr-ibn-zayd-al-dili|ثور بن زید الدیلی]]، و[[person/abdullah-ibn-abbas|عبداللہ بن عباس]]۔ ویُبنی علیه فی ابواب [[practice/dhabh|الذبح]]۔
+## خلاصہ
+مالک نے عبداللہ ابن عباس سے ثاور بن زید الدیلی سے روایت کی کہ ان سے عرب عیسائیوں کی قربانیوں کے بارے میں پوچھا گیا، تو انہوں نے کہا کہ کوئی نقصان نہیں، اور انہوں نے سورۃ المعیدہ کی ایک آیت کتاب والوں کے لیے وفاداری میں تلاوت کی۔ {cite:muwatta-maruf-1997 p.631}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-10-dhaba-ih|المواطہ، کتاب قربانیاں]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/thawr-ibn-zayd-al-dili|thawr ibn zayd al dili]]، و [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dhabh|dhabh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1407 میں موجود ہے۔ {cite:muwatta-maruf-1997 1407} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1407}

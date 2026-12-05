@@ -2,10 +2,15 @@
 id: passage/muwatta-1-531
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-531.md}
 ---
-## موجز
-بلاغ جو مالک روایت کرتے ہیں کہ انہیں بسر بن سعید سے بلاغاً پہنچا کہ نبی نے عورتوں سے فرمایا: تم میں سے جو عشاء کی نماز میں حاضر ہو وہ خوشبو نہ لگائے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا، اور یہ احمد (6/363)، مسلم (2/33)، نسائی اور ابن خزیمہ کے ہاں بسر بن سعید کے طریق سے زینب، عبداللہ بن مسعود کی بیوی، سے موصول ہے؛ اور مسلم نے بسر کی ابو ہریرہ سے روایت میں اس عورت کی ممانعت نکالی ہے جس نے خوشبو لگائی ہو کہ وہ عشاء میں حاضر ہو۔ {cite:muwatta-maruf-1997 p.274}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-01-salat|الموطأ، کتاب الصلاۃ]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/busr-ibn-said|بسر بن سعید]]، و[[person/abdullah-ibn-masud|عبداللہ بن مسعود]]، و[[person/abu-hurayra|ابو ہریرہ]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+ملک کی روایت میں کہا گیا ہے کہ انہوں نے بصر بن سعید سے سنا کہ نبی نے عورتوں سے فرمایا: جو بھی آپ میں سے عشاء کی نماز گواہ ہو، وہ کسی خوشبو کو ہاتھ نہ لگائے۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ کتاب مالک، ابو مصعب اور سوید سے روایت کی، اور یہ احمد (6/363)، مسلم (2/33)، النسائی اور ابن خزیمہ سے بصر بن سعید کے ذریعے زینب، جو عبداللہ بن مسعود کی بیوی تھے، سے منسلک ہے، اور کہ مسلم نے ابو ہریرہ کی حدیث سے بیان کیا کہ جو کوئی خوشبو کے سامنے آئے اسے عشاء میں جانا چاہیے۔ {cite:muwatta-maruf-1997 p.274}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/busr-ibn-said|busr ibn said]]، و [[person/abdullah-ibn-masud|عبداللہ بن مسعود]]، و [[person/abu-hurayra|ابو ہریرہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,531 ہے۔ {cite:muwatta-maruf-1997 1.531} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.531}

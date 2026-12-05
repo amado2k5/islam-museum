@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1840
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1840.md}
 ---
-## موجز
-مالک نے کہا: اور اس قبض کی وجہ سے فرق ہے: جس نے اجرت یا کرائے کی چیز پر قبضہ کر لیا تو وہ غرر اور اس ناپسندیدہ پیشگی سے نکل گیا، اور ایک معلوم چیز لے لی۔ اس کی مثال یہ ہے کہ آدمی غلام یا لونڈی خریدے، اور ان پر قبضہ کر لے اور ان کی قیمت نقد دے دے، پھر ان میں سال بھر کی ضمانت کے اندر کوئی حادثہ پیش آ جائے، تو وہ اپنا سونا اس سے لے لے جس سے اس نے خریدا تھا۔ اس میں کوئی حرج نہیں، اور غلاموں کی بیع میں اسی پر سنت جاری رہی ہے۔ {cite:muwatta-maruf-1997 p.155}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/salaf|السلف]]، و[[concept/uhda|العہدہ]]۔
+## خلاصہ
+مالک نے فرمایا: اس ملکیت میں صرف ایک فرق ہوتا ہے۔ جو بھی اس چیز پر قبضہ کرتا ہے جو اس نے کرایہ پر لیا یا کرایہ پر لیا ہے، اسے غیر یقینی اور قرضوں سے مستثنیٰ قرار دیا جاتا ہے، جو اسے پسند نہیں، اور اس نے کوئی معلوم چیز لی ہوتی ہے۔ یہی بات اس وقت بھی لاگو ہوتی ہے جب کوئی شخص غلام یا نوزائیدہ کو خریدتا ہے، اس پر قبضہ کرتا ہے اور اس کی قیمت واپس کرتا ہے۔ اگر وہ انہیں سنت کی تحویل سے لے لے تو وہ اس مالک سے سونا لیتا ہے جس سے اس نے خریدا تھا۔ یہ جائز ہے، اس لیے سنت غلاموں کی فروخت پر لاگو ہوتی ہے۔ {cite:muwatta-maruf-1997 p.155}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/salaf|salaf]]، و [[concept/uhda|uhda]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور ان کا حوالہ ان کے ریکارڈز 1840 میں موجود ہے۔ {cite:muwatta-maruf-1997 1840} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1840}

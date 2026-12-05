@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1707
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1707.md}
 ---
-## موجز
-مالک کہتے ہیں: ہمارے ہاں سنت یہ ہے کہ جب آدمی اپنی بیوی کو طلاق دے اور اس پر رجوع کا حق ہو، پھر وہ اس کی عدت کا کچھ حصہ گزار چکی ہو، پھر وہ اس سے رجوع کر لے، پھر اس سے ہم بستری سے پہلے جدا ہو جائے، تو وہ گزری ہوئی عدت پر بنا نہیں کرے گی، بلکہ اسے طلاق کے دن سے نئی عدت شروع کرنی ہوگی۔ اور شوہر نے اپنے آپ پر ظلم کیا اور غلطی کی اگر اس نے رجوع کیا جبکہ اسے اس کی ضرورت نہ تھی۔ {cite:muwatta-maruf-1997 p.97}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/talaq|الطلاق]]۔
+## خلاصہ
+ملک السنہ کہتے ہیں کہ اگر مرد اپنی بیوی سے طلاق لے لے اور اس پر سہارا لے لے، اور وہ اپنی عدہ کا کچھ حصہ گزار لے، تو وہ اس کے پاس واپس آ جاتا ہے، پھر اسے چھونے سے پہلے چھوڑ دیتا ہے، تو وہ اپنی مدت انتظار سے آگے نہیں بڑھتی، اور وہ طلاق کے دن سے انتظار کا عرصہ دوبارہ شروع کر دیتی ہے۔ اس کے شوہر نے خود کو نقصان پہنچایا اور غلطی کی اگر وہ اسے واپس لے جائے اور اس کی ضرورت نہ ہو۔ {cite:muwatta-maruf-1997 p.97}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talaq|talaq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1707 میں موجود ہے۔ {cite:muwatta-maruf-1997 1707} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1707}

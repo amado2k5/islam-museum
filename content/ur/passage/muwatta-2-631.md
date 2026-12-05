@@ -2,10 +2,15 @@
 id: passage/muwatta-2-631
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-2-631.md}
 ---
-## موجز
-باب الحسبۃ فی المصیبۃ کی پہلی حدیث۔ مالک، ابن شہاب سے، وہ سعید بن المسیب سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ نبی نے خبر دی کہ مسلمانوں میں سے کسی کے تین بچے نہیں مرتے جنہیں وہ اجر کی نیت سے سہے، اور اسے آگ چھوئے، مگر قسم پوری کرنے کے برابر۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، ان کے طریق سے ابن حبان اور بغوی، اسماعیل بن ابی اویس نے الادب المفرد (143) کے ہاں، سوید، قعنبی، ابن وہب، ابن القاسم، اور معن نے ترمذی (1060) کے ہاں، یحییٰ بن سعید القطان نے احمد کے ہاں، اور یحییٰ بن یحییٰ النیسابوری نے مسلم (8/39) کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.322}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، کتاب الجنائز]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]، و[[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و[[person/muslim-ibn-al-hajjaj|مسلم بن الحجاج]]۔ ویُبنی علیه فی ابواب [[concept/ihtisab|الاحتساب]]، و[[concept/sabr|الصبر]]۔
+## خلاصہ
+حسبہ کے باب کی پہلی حدیث مصیبت میں۔ مالک نے ابن شہاب سے سعید بن المسیب سے ابو ہریرہ سے روایت کی ہے کہ نبی نے بتایا کہ کوئی مسلمان تین بچوں کے ساتھ نہیں مرتا اور آگ اس پر لگتی ہے سوائے اس کے جب قسم پوری ہو۔ تصدیق کنندہ میں ذکر ہے کہ اس نے یہ حدیث مالک ابو مصعب سے اور ان کے ذریعے ابن حبان، الباغاوی، اسماعیل ابن ابی عویس سے روایت کی ہے جیسا کہ البخاری نے الادب المفرد (143)، سوید، القانبی، ابن وہب، ابن القاسم، معون (الترمذی (1060)، یحییٰ بن سعید القطان احمد کے مطابق، اور یحییٰ بن یحییٰ النصابوری مسلم (8/39) میں روایت کی۔ {cite:muwatta-maruf-1997 p.322}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-02-janaza|المواطہ، کتاب جنازے]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]]، و [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و [[person/muslim-ibn-al-hajjaj|مسلم ابن الحجاج]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/ihtisab|ihtisab]]، و [[concept/sabr|صبر]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 631 میں موجود ہے۔ {cite:muwatta-maruf-1997 631} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 631}

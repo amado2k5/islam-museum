@@ -2,10 +2,15 @@
 id: passage/muwatta-18-2037
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-18-2037.md}
 ---
-## موجز
-یحییٰ نے کہا: مالک نے اس شخص کے بارے میں کہا جس نے کسی کو سلف ⁦(پیشگی قرض)⁩ دیا، پھر جس نے سلف لیا اس نے قرض دینے والے سے کہا کہ وہ اسے قراض کے طور پر اپنے پاس رہنے دے: مالک نے کہا: میں یہ پسند نہیں کرتا، یہاں تک کہ وہ اپنا مال وصول کر لے، پھر اگر چاہے تو اسے قراض کے طور پر دے دے، یا روک لے۔ {cite:muwatta-maruf-1997 p.233}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-18-qiraad|الموطأ، کتاب القراض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/qiradh|القراض]]، و[[concept/salaf|السلف]]۔
+## خلاصہ
+یحییٰ نے کہا: مالک نے کہا کہ ایک شخص نے دوسرے کو قرض دیا، پھر جس نے پیسے دیے اس نے اسے قرض کے طور پر قبول کرنے کو کہا۔ مالک نے فرمایا: مجھے یہ پسند نہیں جب تک وہ اس سے اپنا پیسہ نہ لے لے اور اگر چاہے قرض کی صورت میں واپس کر دے یا روک نہ دے۔ {cite:muwatta-maruf-1997 p.233}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-18-qiraad|الموطا، کتاب القرد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qiradh|qiradh]]، و [[concept/salaf|salaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2037 میں موجود ہے۔ {cite:muwatta-maruf-1997 2037} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2037}

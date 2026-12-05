@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1516
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1516.md}
 ---
-## موجز
-یحییٰ، مالک سے روایت کرتے ہیں، وہ مسور بن رفاعہ القرظی سے، وہ زبیر بن عبدالرحمن بن الزبیر سے روایت کرتے ہیں کہ رفاعہ بن سموأل نے رسول اللہ کے زمانے میں اپنی بیوی تمیمہ بنت وہب کو تین طلاقیں دیں، پھر اس نے عبدالرحمن بن الزبیر سے نکاح کر لیا، مگر وہ اس سے ہم بستری نہ کر سکا اور اس کی طرف مائل نہ ہوا، تو اس نے اسے چھوڑ دیا؛ پھر رفاعہ نے، جو اس کا پہلا شوہر تھا، اس سے دوبارہ نکاح کا ارادہ کیا، تو یہ بات رسول اللہ سے ذکر کی گئی، آپ نے اسے اس سے نکاح کرنے سے منع فرمایا اور کہا: وہ تمہارے لیے حلال نہیں جب تک وہ ⁦(دوسرے شوہر کی)⁩ لذت نہ چکھ لے۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر نے کہا کہ یحییٰ کی روایت میں یہ مرسل ہے، اور موطا کے اکثر رواۃ نے اس کی متابعت کی، سوائے ابن وہب کے۔ {cite:muwatta-maruf-1997 p.36}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/al-miswar-ibn-rifaa-al-qurazi|مسور بن رفاعہ القرظی]]، و[[person/al-zubayr-ibn-abd-al-rahman-ibn-al-zubayr|زبیر بن عبدالرحمن بن الزبیر]]، و[[person/rifaa-ibn-simwal|رفاعہ بن سموأل]]، و[[person/tamima-bint-wahb|تمیمہ بنت وہب]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+یحییٰ مالک سے المسور بن رفعہ القرزی سے الزبیر بن عبدالرحمن بن الزبیر سے روایت کرتے ہیں کہ رفعہ بن سموال نے رسول اللہ کے زمانے میں اپنی بیوی تمیمہ بنت وہب سے تین بار طلاق دی۔ عبدالرحمن بن الزبیر نے ان سے اعتراض کیا اور انہیں چھو نہ سکے، اس لیے انہوں نے طلاق دے دی۔ رفعت نے ان سے شادی کرنا چاہی، جو ان کے پہلے شوہر تھے، لیکن انہوں نے یہ بات رسول اللہ سے بتائی، جنہوں نے انہیں شادی سے منع کیا اور کہا: جب تک تم 'اسیلہ' کا ذائقہ نہ چکھو، تمہارے لیے جائز نہیں۔ محقق ذکر کرتا ہے کہ ابن عبدالبار نے کہا کہ وہ یحییٰ کی روایت میں ایک مرسی روایت ہے، اور مواطہ کے زیادہ تر راویوں نے ان کی پیروی کی، سوائے ابن وہب کے۔ {cite:muwatta-maruf-1997 p.36}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/al-miswar-ibn-rifaa-al-qurazi|al miswar ibn rifaa al qurazi]]، و [[person/al-zubayr-ibn-abd-al-rahman-ibn-al-zubayr|al zubayr ibn abd al rahman ibn al zubayr]]، و [[person/rifaa-ibn-simwal|rifaa ibn simwal]]، و [[person/tamima-bint-wahb|tamima bint wahb]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1516 میں موجود ہے۔ {cite:muwatta-maruf-1997 1516} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1516}

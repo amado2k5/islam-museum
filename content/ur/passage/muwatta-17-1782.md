@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1782
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1782.md}
 ---
-## موجز
-مالک نے کہا: ہمارے خیال میں، واللہ اعلم، یہ ہے کہ آدمی غلام یا لونڈی خریدے، یا سواری کرایے پر لے، پھر اس شخص سے جس سے خریدا یا کرایہ پر لیا کہے: میں تمہیں ایک دینار یا ایک درہم، یا زیادہ یا کم دوں گا، اس شرط پر کہ اگر میں سامان لے لوں، یا تمہاری کرایہ پر لی ہوئی سواری پر سوار ہو جاؤں تو جو میں نے تمہیں دیا وہ سامان کی قیمت یا سواری کے کرائے میں شمار ہوگا، اور اگر میں سامان کی خریداری یا سواری کا کرایہ چھوڑ دوں تو جو میں نے تمہیں دیا وہ بغیر کسی چیز کے باطل ہے۔ {cite:muwatta-maruf-1997 p.129} {cite:muwatta-maruf-1997 p.130}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/bay-al-urban|بیع العربان]]، و[[concept/ijara|الاجارہ]]۔
+## خلاصہ
+مالک نے فرمایا: یہی ہم دیکھتے ہیں، اور اللہ بہتر جانتا ہے کہ ایک آدمی غلام یا نوزائیدہ خریدتا ہے، یا مویشی کرایہ پر لیتا ہے، پھر اس سے کہتا ہے جس نے اس سے خریدا یا کرایہ پر لیا: میں تمہیں دینار یا درہم دوں گا، یا اس سے زیادہ، یا کم، شرط یہ ہے کہ اگر میں وہ چیز لے لوں یا جو تم سے کرایہ پر لیا ہے اس پر سوار ہو تو جو میں نے تمہیں دیا ہے وہ مال کی قیمت یا جانور کرایہ پر دینے سے ہوگا۔ اور اگر تم جانور کی خریداری یا کرایہ چھوڑ دو تو جو میں نے تمہیں دیا وہ باطل ہے، سوائے کسی اور چیز کے۔ {cite:muwatta-maruf-1997 p.129} {cite:muwatta-maruf-1997 p.130}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/bay-al-urban|bay al urban]]، و [[concept/ijara|ijara]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1782 میں موجود ہے۔ {cite:muwatta-maruf-1997 1782} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1782}

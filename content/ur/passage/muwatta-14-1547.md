@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1547
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1547.md}
 ---
-## موجز
-مالک، عبدالرحمن بن المجبر سے روایت کرتے ہیں کہ انہوں نے کہا: سالم بن عبداللہ نے اپنے بیٹے کو اپنی ایک لونڈی ہبہ کی، تو فرمایا: اس کے قریب نہ جانا، کیونکہ میں نے اس کی طرف رغبت کی تھی مگر اس سے بے تکلف نہ ہو سکا۔ {cite:muwatta-maruf-1997 p.47}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abd-al-rahman-ibn-al-mujabbar|عبدالرحمن بن المجبر]]، و[[person/salim-ibn-abd-allah-ibn-umar|سالم بن عبداللہ بن عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک عبدالرحمن بن مججار سے روایت کرتے ہیں کہ انہوں نے کہا کہ سلیم بن عبداللہ نے اپنے بیٹے کو ایک غلام لڑکی تحفے میں دی، اور انہوں نے کہا، 'اس کے قریب مت جاؤ، کیونکہ میں نے اسے چاہا تھا، لیکن میں نے اس تک نہیں بڑھایا۔' {cite:muwatta-maruf-1997 p.47}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abd-al-rahman-ibn-al-mujabbar|abd al rahman ibn al mujabbar]]، و [[person/salim-ibn-abd-allah-ibn-umar|سلیم بن عبداللہ بن عمر بن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1547 میں موجود ہے۔ {cite:muwatta-maruf-1997 1547} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1547}

@@ -2,10 +2,15 @@
 id: passage/muwatta-1-568
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-568.md}
 ---
-## موجز
-مالک، ابو الزناد سے، وہ اعرج سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ نبی نے دعا کرنے والے کو منع فرمایا کہ وہ اپنے سوال کو اللہ کی مشیت سے معلق کرے اور کہے: اے اللہ، اگر تو چاہے تو مجھے بخش دے، اے اللہ، اگر تو چاہے تو مجھ پر رحم کر؛ اور اسے حکم دیا کہ سوال پختگی سے کرے، کیونکہ اللہ پر کوئی جبر کرنے والا نہیں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور اسحاق الطباع نے احمد کے ہاں، سوید نے، قعنبی نے، جن کے طریق سے بخاری (6339) اور ابو داود (1483) نے، اور معن نے ترمذی (3497) کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.292}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-01-salat|الموطأ، کتاب الصلاۃ]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]، و[[person/abd-al-rahman-ibn-hormoz-al-araj|عبدالرحمن بن ہرمز الاعرج]]، و[[person/abu-al-zinad|عبداللہ بن ذکوان ابو الزناد]]، و[[person/al-bukhari|محمد بن اسماعیل البخاری]]۔ ویُبنی علیه فی ابواب [[practice/dua|الدعاء]]۔
+## خلاصہ
+مالک ابو الزناد سے الارج سے ابو ہریرہ سے روایت کرتے ہیں کہ نبی نے دعوت دہندہ کو اللہ کی مرضی سے اپنا سوال لٹکانے سے منع کیا اور فرمایا: اے اللہ، اگر تم چاہو تو مجھے معاف کر دو، اے اللہ، اگر تم چاہو تو مجھ پر رحم کرو، اور انہوں نے حکم دیا کہ وہ درخواست حل کرے، کیونکہ اللہ کی طرف سے کوئی جبر نہیں۔ تصدیق کنندہ میں ذکر ہے کہ انہوں نے یہ روایت مالک، ابو مضرب، اسحاق الطباعہ سے احمد، سوید، القنبی اور اپنی زنجیر البخاری (6339)، ابو داود (1483)، اور معین ود ترمذی (3497) سے روایت کی۔ {cite:muwatta-maruf-1997 p.292}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]]، و [[person/abd-al-rahman-ibn-hormoz-al-araj|عبدالرحمن بن ہرمز العراج]]، و [[person/abu-al-zinad|عبداللہ بن دھکوان ابو الزناد]]، و [[person/al-bukhari|محمد بن اسماعیل البخاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dua|dua]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,568 ہے۔ {cite:muwatta-maruf-1997 1.568} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.568}

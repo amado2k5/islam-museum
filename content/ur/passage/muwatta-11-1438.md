@@ -2,10 +2,15 @@
 id: passage/muwatta-11-1438
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-11-1438.md}
 ---
-## موجز
-مالک، یزید بن عبداللہ بن قسیط سے، وہ محمد بن عبدالرحمن بن ثوبان سے، وہ ان کی والدہ سے، وہ عائشہ سے روایت کرتے ہیں کہ رسول اللہ نے حکم دیا کہ مردار کی کھالوں سے، جب وہ دباغت دی جائیں، فائدہ اٹھایا جائے۔ محقق ذکر کرتے ہیں کہ ابو مصعب، نسائی اور التمہید کی روایت میں یہ «عن محمد بن عبدالرحمن بن ثوبان عن أبيه عن عائشة» ہے۔ {cite:muwatta-maruf-1997 p.643}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-11-sayd|الموطأ، کتاب الصید]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yazid-ibn-abdallah-ibn-qusayt|یزید بن عبداللہ بن قسیط]]، و[[person/muhammad-ibn-abd-al-rahman-ibn-thawban|محمد بن عبدالرحمن بن ثوبان]]، و[[person/aisha|عائشہ بنت ابی بکر]]۔ ویُبنی علیه فی ابواب [[practice/dhabh|الذبح]]۔
+## خلاصہ
+مالک نے یزید بن عبداللہ بن قصیط سے محمد بن عبدالرحمن بن ثوبان سے اپنی والدہ سے عائشہ سے روایت کی ہے کہ رسول اللہ نے حکم دیا ہے کہ مردہ جانور کی کھال سے لطف اندوز ہو اگر وہ دبولا ہوا ہو۔ تصدیق کنندہ نے ابو مصعب کی روایات میں ذکر کیا ہے اور تعارف میں: محمد بن عبدالرحمن بن ثوبان سے ان کے والد عائشہ سے۔ {cite:muwatta-maruf-1997 p.643}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-11-sayd|المواطہ، کتاب شکار]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yazid-ibn-abdallah-ibn-qusayt|yazid ibn abdallah ibn qusayt]]، و [[person/muhammad-ibn-abd-al-rahman-ibn-thawban|muhammad ibn abd al rahman ibn thawban]]، و [[person/aisha|عائشہ بنت ابی بکر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dhabh|dhabh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1438 میں موجود ہے۔ {cite:muwatta-maruf-1997 1438} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1438}

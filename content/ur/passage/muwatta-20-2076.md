@@ -2,10 +2,15 @@
 id: passage/muwatta-20-2076
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-20-2076.md}
 ---
-## موجز
-مالک: اور انہیں پہنچا کہ عبدالرحمن بن عوف نے ایک زمین کرایہ پر لی، وہ ان کے قبضے میں کرایہ پر رہی یہاں تک کہ وہ فوت ہو گئے۔ ان کے بیٹے نے کہا: میں اسے اپنا ہی سمجھتا تھا، اتنی مدت تک ان کے قبضے میں رہنے کی وجہ سے، یہاں تک کہ وفات کے وقت انہوں نے اس کا ذکر کیا، تو ہمیں حکم دیا کہ اس کے کرایہ میں ان پر جو کچھ واجب تھا، سونا یا چاندی، ادا کر دیا جائے۔ {cite:muwatta-maruf-1997 p.250}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-20-kira-al-ard|الموطأ، كتاب كراء الأرض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/abd-al-rahman-ibn-awf|عبدالرحمن بن عوف]]۔ ویُبنی علیه فی ابواب [[concept/ijara|اجارہ]]۔
+## خلاصہ
+مالک نے کہا: انہوں نے سنا کہ عبدالرحمن بن عوف زمین کرایہ پر لے رہے تھے، اور وہ زمین ان کے ہاتھ میں کرایہ پر رہی جب تک وہ فوت نہ ہو گئے۔ ان کے بیٹے نے کہا: میں نے یہ صرف ہمارے لیے دیکھی، کیونکہ وہ ان کے ہاتھ میں بہت دیر رہی، یہاں تک کہ انہوں نے اپنی موت پر ہمیں ذکر کیا، تو ہم نے انہیں حکم دیا کہ وہ اس کا کچھ کرایہ سونا یا کاغذ دے۔ {cite:muwatta-maruf-1997 p.250}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-20-kira-al-ard|الموطا، زمین کے کرایہ کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abd-al-rahman-ibn-awf|عبدالرحمن ابن عوف]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/ijara|ijara]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2076 میں موجود ہے۔ {cite:muwatta-maruf-1997 2076} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2076}

@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1568
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1568.md}
 ---
-## موجز
-مالک، ابن شہاب سے روایت کرتے ہیں کہ ام حکیم بنت الحارث بن ہشام، جو عکرمہ بن ابی جہل کے نکاح میں تھیں، فتح کے دن مسلمان ہو گئیں، اور ان کا شوہر عکرمہ اسلام سے بھاگ گیا یہاں تک کہ یمن پہنچ گیا؛ تو ام حکیم سفر کرکے یمن میں اس کے پاس پہنچیں اور اسے اسلام کی دعوت دی، تو وہ مسلمان ہو گیا، اور فتح کے سال رسول اللہ کے پاس آیا؛ جب رسول اللہ نے اسے دیکھا تو خوشی سے اس کا استقبال کیا یہاں تک کہ اس سے بیعت لی، پس وہ دونوں اسی نکاح پر قائم رہے۔ {cite:muwatta-maruf-1997 p.53}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و[[person/umm-hakim-bint-al-harith-ibn-hisham|ام حکیم بنت الحارث بن ہشام]]، و[[person/ikrima-ibn-abi-jahl|عکرمہ بن ابی جہل]]، و[[place/yemen|یمن]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک ابن شہاب سے روایت کرتے ہیں کہ ام حکیم بنت الحارث ابن ہشام، جو اکرمہ ابن ابی جہل کے زیر انتظام تھے، فتح کے دن اسلام قبول کر گئے۔ ان کے شوہر اکرمہ نے اسلام چھوڑ دیا یہاں تک کہ وہ یمن پہنچے۔ ام حکیم یمن گئے اور انہیں اسلام میں مدعو کیا، تو وہ اسلام قبول کر گئے اور فتح کے سال میں رسول اللہ کے پاس آئے۔ جب رسول نے انہیں دیکھا تو انہوں نے خوشی سے خوش آمدید کہا یہاں تک کہ انہوں نے ان سے بیعت کی، اور وہ اپنی شادی میں ثابت قدم رہے۔ {cite:muwatta-maruf-1997 p.53}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و [[person/umm-hakim-bint-al-harith-ibn-hisham|umm hakim bint al harith ibn hisham]]، و [[person/ikrima-ibn-abi-jahl|اکرمہ ابن ابی جہل]]، و [[place/yemen|يمن]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1568 میں موجود ہے۔ {cite:muwatta-maruf-1997 1568} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1568}

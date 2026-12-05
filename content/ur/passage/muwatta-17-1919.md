@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1919
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1919.md}
 ---
-## موجز
-مالک نے کہا: میں کتے کی قیمت کو مکروہ سمجھتا ہوں، خواہ وہ شکاری ہو یا غیر شکاری، کیونکہ رسول اللہ نے کتے کی قیمت سے منع فرمایا۔ {cite:muwatta-maruf-1997 p.186}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/bay|البیع]]۔
+## خلاصہ
+مالک نے فرمایا: مجھے ایک سخت اور غیر درندہ کتے کی قیمت پسند نہیں، کیونکہ رسول اللہ نے کتے کی قیمت منع کی ہے۔ {cite:muwatta-maruf-1997 p.186}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 1919 میں موجود ہے۔ {cite:muwatta-maruf-1997 1919} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1919}

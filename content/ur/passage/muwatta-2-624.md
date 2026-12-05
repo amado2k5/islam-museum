@@ -2,10 +2,15 @@
 id: passage/muwatta-2-624
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-2-624.md}
 ---
-## موجز
-مالک نے کئی ایسے لوگوں سے روایت کیا جن پر وہ بھروسا کرتے تھے کہ سعد بن ابی وقاص اور سعید بن زید بن عمرو بن نفیل عقیق میں فوت ہوئے، اور انہیں مدینہ لا کر وہیں دفن کیا گیا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور معن بن عیسیٰ نے ابن سعد کی طبقات ⁦(3/147 و384)⁩ کے ہاں روایت کیا۔ {cite:muwatta-maruf-1997 p.318}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-02-janaza|الموطأ، کتاب الجنائز]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/saad-ibn-abi-waqqas|سعد بن ابی وقاص]]، و[[person/said-ibn-zayd|سعید بن زید]]، و[[place/al-aqiq-medina|عقیق مدینہ]]، و[[place/medina|مدینہ منورہ]]۔ ویُبنی علیه فی ابواب [[practice/dafn|الدفن]]۔
+## خلاصہ
+مالک نے ایک سے زیادہ قابل اعتماد افراد سے روایت کی ہے کہ سعد بن ابی وقاص اور سعید بن زید بن عمرو بن نوفیل عقیق میں وفات پا گئے، انہیں مدینہ لے جایا گیا اور وہاں دفن کیا گیا۔ تصدیق کنندہ میں ذکر ہے کہ اس نے یہ روایت مالک، ابو مسعب، سوید، اور معین بن عیسیٰ سے ابن سعید کے ساتھ الطبقات ⁦(3/147 اور 384)⁩ میں بیان کی۔ {cite:muwatta-maruf-1997 p.318}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-02-janaza|المواطہ، کتاب جنازے]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/saad-ibn-abi-waqqas|سعد بن ابی وقاص]]، و [[person/said-ibn-zayd|سعید بن زید]]، و [[place/al-aqiq-medina|al aqiq medina]]، و [[place/medina|مدینہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dafn|dafn]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 624 میں موجود ہے۔ {cite:muwatta-maruf-1997 624} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 624}

@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2129
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2129.md}
 ---
-## موجز
-مالک، علاء بن عبدالرحمن سے، وہ معبد بن کعب السلمی سے، وہ اپنے بھائی عبداللہ بن کعب بن مالک الانصاری سے، وہ ابو امامہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: جو کسی مسلمان کا حق اپنی قسم سے چھینے، اللہ اس پر جنت حرام کر دیتا ہے اور اس کے لیے آگ واجب کر دیتا ہے۔ صحابہ نے پوچھا: اگرچہ وہ معمولی چیز ہو اے اللہ کے رسول؟ آپ نے فرمایا: اگرچہ پیلو کی ایک شاخ ہی ہو، تین بار۔ {cite:muwatta-maruf-1997 p.270}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/al-ala-ibn-abd-al-rahman|العلاء بن عبدالرحمن]]، و[[person/ma-bad-ibn-kab|معبد بن کعب]]، و[[person/abdallah-ibn-kab-ibn-malik|عبداللہ بن کعب بن مالک]]، و[[person/abu-umama-al-sudayy|ابو امامہ الصدی بن عجلان الباہلی]]۔ ویُبنی علیه فی ابواب [[concept/qada|قضاء]]۔
+## خلاصہ
+مالک عبداللہ ابن عبدالرحمن سے ماباد بن کعب السلیمی سے اپنے بھائی عبداللہ بن کعب بن مالک انصاری سے ابو امامہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: جو شخص اپنی قسم کے ساتھ مسلمان کا حق لے گا، اللہ اس کے لیے جنت حرام کرے گا اور اس کے لیے جہنم کی آگ واجب کرے گا۔ انہوں نے کہا: اور اگر یہ چھوٹی بات ہو، اے رسول اللہ؟ انہوں نے کہا: اگر یہ تمہاری آنکھوں سے نکلنے والی چھڑی بھی ہو، تین بار۔ {cite:muwatta-maruf-1997 p.270}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/al-ala-ibn-abd-al-rahman|al ala ibn abd al rahman]]، و [[person/ma-bad-ibn-kab|ma bad ibn kab]]، و [[person/abdallah-ibn-kab-ibn-malik|abdallah ibn kab ibn malik]]، و [[person/abu-umama-al-sudayy|ابو امامہ السادہ بن اجلان البهلی]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qada|qada]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کے ریکارڈز میں اس کا حوالہ 2129 ہے۔ {cite:muwatta-maruf-1997 2129} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2129}

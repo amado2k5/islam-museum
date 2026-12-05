@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1527
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1527.md}
 ---
-## موجز
-مالک کہتے ہیں: اس شخص کے بارے میں جو کسی عورت سے زنا کرے اور اس پر حد جاری کی جائے، کہ وہ اس کی بیٹی سے نکاح کر سکتا ہے، اور اگر چاہے تو اس کا بیٹا اس سے نکاح کر سکتا ہے؛ کیونکہ اس نے اس سے حرام طور پر ہم بستری کی، اور اللہ نے صرف وہ چیزیں حرام کی ہیں جن سے حلال طریقے سے یا شبہہ کی صورت میں نکاح کے ذریعے ہم بستری کی گئی ہو؛ اور انہوں نے سورۂ النساء کی اس آیت سے استدلال کیا جو آباء کی نکاح کردہ عورتوں کے بارے میں ہے۔ {cite:muwatta-maruf-1997 p.40}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک اس مرد کے بارے میں فرماتا ہے جو عورت کے ساتھ کرتا ہے، اور اس کے لیے سزا دی جاتی ہے۔ وہ اپنی بیٹی اور بیٹے کی شادی کر لیتا ہے اگر چاہے، کیونکہ اس نے اسے حرام طریقے سے اذیت دی ہے۔ اللہ نے جو حرام کیا ہے وہ شادی میں جائز یا مشکوک ہے، اور انہوں نے عورتوں کے بارے میں آیت کا حوالہ دیا کہ شادی کو والد کی شادی سمجھا جائے۔ {cite:muwatta-maruf-1997 p.40}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1527 میں موجود ہے۔ {cite:muwatta-maruf-1997 1527} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1527}

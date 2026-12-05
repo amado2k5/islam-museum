@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1450
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-13-1450.md}
 ---
-## موجز
-مالک کہتے ہیں کہ مرد کی میراث اپنی بیوی سے، اگر وہ کوئی اولاد یا پوتے کی اولاد نہ چھوڑے، تو نصف ہے۔ اگر وہ اولاد یا پوتے کی اولاد چھوڑے، خواہ بیٹا ہو یا بیٹی، تو شوہر کے لیے چوتھائی ہے، وصیت یا قرض کے بعد۔ اور عورت کی میراث اپنے شوہر سے، اگر وہ اولاد نہ چھوڑے تو چوتھائی ہے، اور اگر وہ اولاد یا پوتے کی اولاد چھوڑے تو اس کی بیوی کے لیے آٹھواں حصہ ہے، اور اس میں سورۂ النساء کی آیت ہے۔ {cite:muwatta-maruf-1997 p.6}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-13-faraid|الموطأ، کتاب الفرائض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/faraid|الفرائض]]۔
+## خلاصہ
+مالک فرماتے ہیں کہ اگر مرد بیٹا یا بیٹا نہ چھوڑے تو اس کی اپنی بیوی سے وراثت آدھی ہے۔ اگر وہ بیٹا یا بیٹا چھوڑ جائے، مرد ہو یا عورت، تو شوہر کے پاس وصیت یا قرض کے بعد ایک چوتھائی ہے۔ عورت کی وراثت، اگر وہ بچہ نہ چھوڑے، تو ایک چوتھائی ہے؛ اگر وہ بچہ یا بیٹا چھوڑے تو بیوی آٹھویں ہے۔ یہ عورتوں کی آیت ہے۔ {cite:muwatta-maruf-1997 p.6}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-13-faraid|الموطع، کتاب وراثتی قوانین]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/faraid|faraid]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1450 میں موجود ہے۔ {cite:muwatta-maruf-1997 1450} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1450}

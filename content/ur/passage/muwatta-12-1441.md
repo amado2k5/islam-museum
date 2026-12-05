@@ -2,10 +2,15 @@
 id: passage/muwatta-12-1441
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-12-1441.md}
 ---
-## موجز
-مالک، زید بن اسلم سے، وہ بنی ضمرہ کے ایک شخص سے، وہ اپنے والد سے روایت کرتے ہیں کہ انہوں نے کہا: رسول اللہ سے عقیقہ کے بارے میں پوچھا گیا تو آپ نے فرمایا: میں عقوق کو پسند نہیں کرتا، گویا آپ نے اس نام کو ناپسند کیا؛ اور فرمایا: جس کے ہاں بچہ پیدا ہو اور وہ اس کی طرف سے قربانی کرنا چاہے تو کر لے۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر اس حدیث کو نبی سے اس وجہ کے سوا نہیں جانتے، اور عمرو بن شعیب کی اپنے والد سے، انہوں نے اپنے دادا سے حدیث کے سوا۔ {cite:muwatta-maruf-1997 p.645}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-12-aqiqa|الموطأ، کتاب العقیقہ]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/zayd-ibn-aslam|زید بن اسلم]]، و[[person/ibn-abd-al-barr|ابن عبدالبر]]۔ ویُبنی علیه فی ابواب [[practice/aqiqa|العقیقہ]]۔
+## خلاصہ
+مالک نے زید بن اسلم سے بنی دمراہ کے ایک شخص سے اپنے والد سے روایت کی کہ انہوں نے فرمایا: رسول اللہ سے عقیق کے بارے میں پوچھا گیا، تو انہوں نے کہا: مجھے نافرمانی پسند نہیں، گویا انہیں یہ نام پسند نہیں۔ انہوں نے فرمایا: جو کوئی بچہ پیدا کرتا ہے اور اپنے بچے کے لیے ریاضت کرنا چاہتا ہے، وہ ایسا کرے۔' تصدیق کنندہ میں ذکر ہے کہ ابن عبدالبار کو اس حدیث کا مطلب صرف اسی نقطہ نظر سے معلوم ہے، اور عمر ابن شعیب کی حدیث اپنے والد سے اپنے دادا سے حاصل کی گئی ہے۔ {cite:muwatta-maruf-1997 p.645}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-12-aqiqa|المواطة، کتاب عقیق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/ibn-abd-al-barr|ابن عبد البار]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/aqiqa|aqiqa]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1441 میں موجود ہے۔ {cite:muwatta-maruf-1997 1441} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1441}

@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2105
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2105.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ عبداللہ بن ابی بکر بن محمد بن عمرو بن حزم سے، وہ اپنے والد سے، وہ عبداللہ بن عمرو بن عثمان سے، وہ ابو عمرہ انصاری سے، وہ زید بن خالد الجہنی سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: کیا میں تمہیں بہترین گواہ کے بارے میں نہ بتاؤں؟ وہ جو اپنی گواہی سوال کیے جانے سے پہلے لے آئے، یا اپنی گواہی کی خبر سوال سے پہلے دے۔ محقق ذکر کرتے ہیں کہ درست یہ ہے کہ وہ عبدالرحمن بن ابی عمرہ انصاری ہیں، ترمذی کے نقل کے مطابق۔ {cite:muwatta-maruf-1997 p.260} {cite:muwatta-maruf-1997 p.261}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]، و[[person/abdallah-ibn-abi-bakr-hazm|عبداللہ بن ابی بکر بن حزم]]، و[[person/abu-bakr-ibn-hazm|ابو بکر بن حزم]]، و[[person/zayd-ibn-khalid-al-juhani|زید بن خالد الجہنی]]۔ ویُبنی علیه فی ابواب [[concept/shahada|شہادت]]۔
+## خلاصہ
+یحییٰ مالک سے عبداللہ ابن ابی بکر ابن محمد بن عمرو ابن حازم سے اپنے والد سے عبداللہ بن عمرو بن عثمان سے ابو عمرہ الانصاری سے زید بن خالد الجہانی سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: کیا میں آپ کو بہترین شہداء کے بارے میں نہ بتاؤں؟ وہ شخص جو اس سے پوچھنے سے پہلے اپنی گواہی پیش کرتا ہے یا اپنی گواہی اس سے پوچھنے سے پہلے دیتا ہے۔ تصدیق کنندہ کا ذکر ہے کہ درست رائے یہ ہے کہ وہ عبدالرحمن بن ابی عمرہ الانصاری ہیں، جیسا کہ ترمذی نے بیان کیا ہے۔ {cite:muwatta-maruf-1997 p.260} {cite:muwatta-maruf-1997 p.261}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abdallah-ibn-abi-bakr-hazm|عبداللہ بن ابی بکر بن حازم]]، و [[person/abu-bakr-ibn-hazm|ابو بکر ابن حزم]]، و [[person/zayd-ibn-khalid-al-juhani|zayd ibn khalid al juhani]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/shahada|دونوں سرٹیفیکیٹس]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2105 میں موجود ہے۔ {cite:muwatta-maruf-1997 2105} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2105}

@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1731
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1731.md}
 ---
-## موجز
-یحییٰ، مالک سے روایت کرتے ہیں کہ انہیں یحییٰ بن سعید سے پہنچا کہ سائب بن خباب فوت ہو گئے، اور ان کی بیوی عبداللہ بن عمر کے پاس آئی اور شوہر کی وفات کا ذکر کیا، اور قناۃ کے پاس اپنی زمین کا ذکر کیا، اور پوچھا کہ کیا اس کے لیے وہاں رات گزارنا درست ہے؟ تو انہوں نے اسے منع کیا۔ پس وہ سحر کے وقت مدینہ سے نکلتی، صبح اپنی زمین پر پہنچتی اور دن بھر وہیں رہتی، پھر شام ہونے پر مدینہ میں داخل ہو کر اپنے گھر رات گزارتی۔ {cite:muwatta-maruf-1997 p.107}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/sayib-ibn-khabbab|سائب بن خباب]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[place/qana-medina|قناۃ]]۔ ویُبنی علیه فی ابواب [[concept/iddah|العدۃ]]۔
+## خلاصہ
+یحییٰ نے یحییٰ ابن سعید سے ملک سے روایت کی کہ اس نے سنا کہ السیب بن خباب فوت ہو چکا ہے، اور اس کی بیوی عبداللہ ابن عمر کے پاس آئی اور اپنے شوہر کی موت کی خبر دی، اور ایک نہر میں ایک کھیت کا ذکر کیا، اور پوچھا کہ کیا اس کے لیے وہاں رات گزارنا مناسب ہے، تو اس نے اسے منع کر دیا۔ وہ صبح سویرے مدینہ چھوڑ کر ان کے کھیتوں میں دن گزارتی، پھر شام کو مدینہ میں داخل ہوتی اور رات اپنے گھر میں گزارتی۔ {cite:muwatta-maruf-1997 p.107}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/sayib-ibn-khabbab|sayib ibn khabbab]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[place/qana-medina|qana medina]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/iddah|iddah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1731 میں موجود ہے۔ {cite:muwatta-maruf-1997 1731} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1731}

@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1552
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1552.md}
 ---
-## موجز
-مالک کہتے ہیں: یہودی اور نصرانی لونڈی اپنے آقا کے لیے ملکِ یمین کے ذریعے حلال ہے، اور مجوسی لونڈی سے ملکِ یمین کے ذریعے ہم بستری حلال نہیں۔ {cite:muwatta-maruf-1997 p.48}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[group/majus|المجوس]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک فرماتے ہیں: یہودی اور عیسائی قوموں کو حق کے بادشاہ نے اپنے آقا تک رسائی کی اجازت دی، اور ایک جادوی قوم کے لیے حق کے بادشاہ سے تعلق قائم کرنا جائز نہیں ہے۔ {cite:muwatta-maruf-1997 p.48}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[group/majus|majus]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور ان کا حوالہ ان کے ریکارڈز 1552 میں موجود ہے۔ {cite:muwatta-maruf-1997 1552} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1552}

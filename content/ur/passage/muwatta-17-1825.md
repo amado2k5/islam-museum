@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1825
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1825.md}
 ---
-## موجز
-مالک، عبدالمجید بن سہیل سے روایت کرتے ہیں ⁦(محقق کے نزدیک درست «عبدالمجید» ہے)⁩، وہ سعید بن المسیب سے، وہ ابو سعید خدری اور ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے خیبر پر ایک شخص کو عامل مقرر کیا، تو وہ عامل آپ کے پاس جنیب کھجور لے کر آیا۔ آپ نے فرمایا: کیا خیبر کی کھجور ایسی ہوتی ہے؟ اس نے کہا: نہیں، اللہ کی قسم یا رسول اللہ، ہم اس میں سے ایک صاع دو صاع کے بدلے، اور دو صاع تین کے بدلے لیتے ہیں۔ رسول اللہ نے فرمایا: ایسا نہ کرو، جمع کو درہموں کے بدلے بیچو، پھر درہموں کے بدلے جنیب خریدو۔ {cite:muwatta-maruf-1997 p.146} {cite:muwatta-maruf-1997 p.147}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/abd-al-majid-ibn-suhayl|عبدالمجید بن سہیل]]، و[[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/abu-said-al-khudri|ابو سعید خدری]]، و[[person/abu-hurayra|ابو ہریرہ]]۔ ویُبنی علیه فی ابواب [[concept/bay|البیع]]۔
+## خلاصہ
+مالک عبد الحمید سے روایت کرتے ہیں، اور درست رائے محقق عبدالماجد، ابن سہیل سعید بن المسیب سے ابو سعید الخدری اور ابو ہریرہ کے مطابق ہے کہ رسول اللہ نے ایک آدمی کو خیبر پر مقرر کیا، تو انہوں نے اسے جنیب کھجور دیا اور کہا: کیا تم نے خیبر کھجور ایسے کھائے؟ انہوں نے فرمایا: نہیں، اللہ کی قسم، اے رسول اللہ، ہم اس میں سے ایک سعا دو صعع میں لیں گے، اور دو صاعف تین کے لیے۔ رسول اللہ نے فرمایا: ایسا مت کرو؛ مجموعہ درہم میں بیچ دو، پھر جنیب درہم میں خرید لو۔ {cite:muwatta-maruf-1997 p.146} {cite:muwatta-maruf-1997 p.147}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abd-al-majid-ibn-suhayl|abd al majid ibn suhayl]]، و [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/abu-said-al-khudri|ابو سعید الخدری]]، و [[person/abu-hurayra|ابو ہریرہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور ان کا حوالہ ان کے ریکارڈز 1825 میں موجود ہے۔ {cite:muwatta-maruf-1997 1825} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1825}
