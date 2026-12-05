@@ -913,8 +913,9 @@ class TestFidelity(unittest.TestCase):
         self.assertEqual(s, "1 - أحمد بن علي: كان فقيها ببغداد وتوفي سنة 270 للهجرة.")      # the quote's full sentence, never a fragment
         self.assertEqual(M.identifies("أحمد بن علي", s, prev), s)
         s2, prev2 = M.sentence_around(text, "حدث بها وروى عنها")
-        self.assertEqual(M.identifies("أحمد بن علي", s2, prev2), "")                          # "both of them": the sentence alone names nobody
-        self.assertEqual(M.identifies("أحمد بن علي", s2, "قال أحمد بن علي الشيخ."), "")            # no antecedent is borrowed from the sentence before
+        self.assertEqual(M.identifies("أحمد بن علي", s2, prev2), (prev2 + " " + s2).strip())  # founder, 5 Dec 2026: the sentence before names him: head + sentence
+        self.assertEqual(M.identifies("أحمد بن علي", s2, "قال أحمد بن علي الشيخ."), "قال أحمد بن علي الشيخ. " + s2)
+        self.assertEqual(M.identifies("أحمد بن علي", s2, "ثم ذهب إلى مصر."), "")                   # no antecedent at all: still dropped
         order = {"id": "mine__t-w1", "window": 1, "book": "t", "text": text, "page_starts": [[0, 1]], "loc_style": "p. {p}", "source": "source/t", "source_id": "t",
                  "source_ref": "T", "candidates": [], "_index": {"rows": {}, "names": {}}}
         ext = {"entities": [{"name": "أحمد بن علي", "class": "person", "facts": [
@@ -923,10 +924,8 @@ class TestFidelity(unittest.TestCase):
         M.ask = Canned(extract=ext)
         res = {"eval_tokens": 0, "drops": [], "questions": [], "new_candidates": [], "entities": [], "funnel": {}}
         M.process_window(order, res)
-        self.assertIn(("extract_gate", "quote_does_not_identify_entity"), [(d["stage"], d["reason"]) for d in res["drops"]])
-        self.assertEqual(res["funnel"]["facts_not_identifying"], 1)
-        self.assertEqual(res["funnel"]["facts_gate_pass"], 2)                                  # it passed the quote gates, then failed identification
-        self.assertEqual(res["funnel"].get("entities_gate_pass", 0), 1)                        # one identified fact remains: a one-fact card candidate
+        self.assertEqual(res["funnel"].get("facts_not_identifying", 0), 0)                            # the head sentence before names him, so both facts identify
+        self.assertEqual(res["funnel"]["facts_gate_pass"], 2)
 
     def test_excerpt_goes_to_the_checker_and_to_items(self):
         sent, prev = M.sentence_around(BOOK, Q2)
