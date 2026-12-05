@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a178
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a178.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:178, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "O you who have believed, prescribed for you is legal retribution" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «يا أيها الذين آمنوا كتب عليكم القصاص».
+O you who have believed, retribution has been prescribed for you. Verse (K) Ibn Abi Hatim narrated from Sa'id ibn Jubayr that two Arab tribes fought in the pre-Islamic era shortly before Islam, and among them were killings and wounds until they killed slaves and women. They did not take each other from one until they embraced Islam. One of the two tribes would insult the other in numbers and wealth, so they swore not to accept it until the free among us were killed by the slave among us and the man among them by the woman. So the free man among them was killed, the free man was killed by the free, the slave by the slave, and the female by the female.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 178. The verse [[passage/quran-2-178|2-178]].
 
-يا أيها الذين آمنوا كتب عليكم القصاص الآية ⁦(ك)⁩ أخرج ابن أبي حاتم عن سعيد بن جبير قال إن حيين من العرب اقتتلوا في الجاهلية قبل الإسلام بقليل وكان بينهم قتل وجراحات حتى قتلوا العبيد والنساء فلم يأخذ بعضهم عن بعض حتى أسلموا فكان أحد الحيين يتطاول على الآخر في العدد والأموال فحلفوا أن لا يرضوا حتى يقتل بالعبد منا الحر منهم وبالمرأة منا الرجل منهم فنزل فيهم الحر بالحر والعبد بالعبد والأنثى بالأنثى
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-178|Qur'an 2-178]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:178. {cite:lubab-nuqul-shamela-2247 2:178} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:178}

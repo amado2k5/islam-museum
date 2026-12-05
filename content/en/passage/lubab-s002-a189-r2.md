@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a189-r2
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a189-r2.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:189, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "They ask you about the crescent moons (K)" — It is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «يسألونك عن الأهلة (ك)».
+They ask you about the crescents. (K) Ibn Abi Hatim narrated through Al-Aufi from Ibn Abbas who said: People asked the Messenger of Allah about the crescents, and this verse was revealed. Ibn Abi Hatim narrated from Abu Al-'Aliyah who said: We heard that they said, O Messenger of Allah, why did you create the crescents? So Allah revealed that they ask you about the crescents. Abu Nu'aym and Ibn Asakir narrated in the History of Damascus from the route of Al-Suddi Al-Saghir, from Al-Kalbi, from Abu Salih, from Ibn Abbas, that Muadh bin Jabal and Thalaba bin Ghanimah said: O Messenger of Allah, what is wrong with the crescent that appears or appears as fine as a thread, then increases until it grows, flatens, and turns, then continues to decrease and strike until it returns as it was, not in the same state. So you revealed that they ask you about the crescents.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 189. The verse [[passage/quran-2-189|2-189]].
 
-يسألونك عن الأهلة ⁦(ك)⁩ أخرج ابن أبى حاتم من طريق العوفي عن ابن عباس قال سأل الناس رسول الله عن الأهلة فنزلت هذه الآية وأخرج ابن أبي حاتم عن أبي العالية قال بلغنا أنهم قالوا يا رسول الله لم خلقت الأهلة فأنزل الله يسألونك عن الأهلة وأخرج أبو نعيم وابن عساكر في تاريخ دمشق من طريق السدي الصغير عن الكلبي عن أبي صالح عن ابن عباس أن معاذ بن جبل وثعلبة بن غنمة قالا يا رسول الله ما بال إلهلال من يبدو أو يطلع دقيقا مثل الخيط ثم يزيد حتى يعظم ويستوي ويستدير ثم لا يزال ينقص ويدق حتى يعود كما كان لا يكون على حال واحد فنزلت يسألونك عن الأهلة
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-189|Qur'an 2-189]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:189. {cite:lubab-nuqul-shamela-2247 2:189} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:189}

@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a224
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a224.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:224, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "And do not make Allah an excuse for your oaths" — It is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti on this topic:
 
-The verse, in al-Suyuti's heading: «ولا تجعلوا الله عرضة لأيمانكم».
+And do not make Allah an excuse for your oaths. The verse was narrated by Ibn Jarir through Ibn Jarir who said that His saying 'And do not make Allah an excuse for your oaths' The verse was revealed about Abu Bakr in a flat matter
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 224. The verse [[passage/quran-2-224|2-224]].
 
-ولا تجعلوا الله عرضة لأيمانكم الآية أخرج ابن جرير من طريق ابن جرير قال حدثت أن قوله ولا تجعلوا الله عرضة لأيمانكم الآية نزلت في أبي بكر في شأن مسطح
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-224|Qur'an 2-224]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:224. {cite:lubab-nuqul-shamela-2247 2:224} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:224}

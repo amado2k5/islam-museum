@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a196
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a196.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:196, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "And complete the Hajj and Umrah for Allah" — It is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «وأتموا الحج والعمرة لله».
+And complete Hajj and Umrah for Allah. Ibn Abi Hatim narrated from Safwan ibn Umayyah: A man came to the Prophet wearing saffron and a robe and said, 'How do you command me, O Messenger of Allah, regarding my Umrah?' Allah revealed, and they completed Hajj and Umrah for Allah. He said, 'Where is the one asking for Umrah?' He said, 'Here I am.' He said to him, 'Take off your clothes, then wash and inhale as much as you can. Then whatever you were doing in your Hajj, then do it in your Umrah.'
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 196. The verse [[passage/quran-2-196|2-196]].
 
-وأتموا الحج والعمرة لله أخرج ابن أبي حاتم عن صفوان ابن أمية قال جاء رجل إلى النبي متضخما بالزعفران عليه جبة فقال كيف تأمرني يا رسول الله في عمرتي فأنزل الله وأتموا الحج والعمرة لله فقال أين السائل عن العمرة قال ها أنذا فقال له ألق عنك ثيابك ثم اغتسل واستنشق ما استطعت ثم ما كنت صانعا في حجك فاصنعه في عمرتك
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-196|Qur'an 2-196]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:196. {cite:lubab-nuqul-shamela-2247 2:196} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:196}
