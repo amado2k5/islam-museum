@@ -115,6 +115,9 @@ def strip_ur_honorifics(t):
     return re.sub(r" +([،۔.,;:!؟?)])", r"\1", re.sub(r" {2,}", " ", t)).strip()
 
 
+LATIN_FREE = ("ur", "ar")  # languages not written in the Latin script
+
+
 def heading_map(src, lang):
     """Section headings the target language already uses for a source heading, learnt from the records that exist
     in both languages (same number of headings, pair seen 20 times or more and nine times in ten)."""
@@ -128,7 +131,35 @@ def heading_map(src, lang):
             b = re.findall(r"^#{1,6} (.+)$", open(t, encoding="utf-8").read(), re.M)
             if len(a) != len(b): continue
             for x, y in zip(a, b): pairs[x.strip(), y.strip()] += 1; total[x.strip()] += 1
-    return {x: y for (x, y), n in pairs.items() if n >= 20 and n >= 0.9 * total[x]}
+    learnt = {x: y for (x, y), n in pairs.items() if n >= 20 and n >= 0.9 * total[x] and x != y}  # a copied source heading is never a translation
+    # An English heading left inside a page of another language (775 existing Urdu passage pages carry "Place in the museum") is a
+    # fault, not a convention: never learn it (laptop question of 5 Dec 2026, decided by the orchestrator). In a language that is not
+    # written in the Latin script a Latin-script heading is never learnt; in a Latin-script language a target equal to the English
+    # heading is not learnt either (Word's own translation is kept, which for words alike in both languages gives the same text).
+    if lang in LATIN_FREE:
+        return {x: y for x, y in learnt.items() if not re.fullmatch(r"[A-Za-z][A-Za-z0-9 ,.'’:/&()-]*", y)}
+    en = {}
+    if src != "en":
+        en = {x: y for (x, y), n in _pairs(src, "en").items()}
+    return {x: y for x, y in learnt.items() if y != (en.get(x) or (x if src == "en" else None))}
+
+
+def _pairs(src, lang):
+    """The most frequent target heading for each source heading in the records that exist in both languages."""
+    pairs = collections.Counter()
+    root = os.path.join(ROOT, "content", src)
+    for d, _, fs in os.walk(root):
+        for f in fs:
+            t = os.path.join(ROOT, "content", lang, os.path.relpath(os.path.join(d, f), root))
+            if not f.endswith(".md") or not os.path.exists(t): continue
+            a = re.findall(r"^#{1,6} (.+)$", open(os.path.join(d, f), encoding="utf-8").read(), re.M)
+            b = re.findall(r"^#{1,6} (.+)$", open(t, encoding="utf-8").read(), re.M)
+            if len(a) != len(b): continue
+            for x, y in zip(a, b): pairs[x.strip(), y.strip()] += 1
+    best = {}
+    for (x, y), n in pairs.items():
+        if x not in best or n > best[x][1]: best[x] = (y, n)
+    return {(x, v[0]): v[1] for x, v in best.items()}
 
 
 def check_any(src_body, tr_body, src, lang):
