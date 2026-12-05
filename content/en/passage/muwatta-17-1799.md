@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1799
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1799.md}
 ---
-## Summary
-Malik says of a man who buys a slave and hires him out for a large hire or a small return, and then finds a defect in him for which he may return him: he returns him for that defect, and the hire and the return are his. This is the agreed practice in our city. If a man buys a slave and builds a house for him, whose building is worth many times the price of the slave, and then finds a defect for which he may return him, he returns him, and the slave's labour for him is not counted against him. Likewise, the hire belongs to him when he hires him out to someone else, because he is the guarantor of him. {cite:muwatta-maruf-1997 p.137}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/ayb|defects]] and [[concept/ijara|hire]].
+## Summary
+Malik said about a man who buys a slave and rents him out with a large lease or a small yield, then finds a defect in him that can be remedied: he returns it to him by that defect, and he will have his rent and yield. This is what the community in our town used to do. This is if a man buys a slave and builds a house whose construction value is many times the slave's price, and then finds a defect that can be returned from him, he returns it, and the slave is not credited with a lease for what he did for him. Likewise, his rent is valid if he rents it from someone else, because he is liable for it. {cite:muwatta-maruf-1997 p.137}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/ayb|ayb]]، و [[concept/ijara|ijara]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1799. {cite:muwatta-maruf-1997 1799} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1799}

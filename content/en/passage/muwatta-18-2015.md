@@ -2,10 +2,15 @@
 id: passage/muwatta-18-2015
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-18-2015.md}
 ---
-## Summary
-Malik says: profit-sharing is only valid in gold or silver coin, and is not valid in goods. Among sales there are those that are not permitted when their matter is uncertain and their risk is great. As for riba, there is only the return of it, always, and nothing of it is permitted, neither little nor much, and what is permitted in other things is not permitted in it. Malik cites the verse in al-Baqara that the capital owner is due his capital only, without excess. {cite:muwatta-maruf-1997 p.223}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-18-qiraad|the Muwatta, Book of Profit-Sharing (qiradh)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qiradh|profit-sharing (qiradh)]] and [[concept/riba|riba]].
+## Summary
+Malik said: Loans are only valid for the right of gold or paper, nor are they in any of the auctions. Among the sales is what is not permissible if its matter varies and its rejection is widespread. As for usury, it is only a repayment at all, and it is not permissible to do so in small or large amounts, nor is it permissible to do so in other cases. Malik cites the verse in Surah Al-Baqarah that the owner of wealth has his capital without any increase. {cite:muwatta-maruf-1997 p.223} {cite:muwatta-maruf-1997 p.224}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-18-qiraad|Al-Muwatta, Kitab al-Qarad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qiradh|qiradh]]، و [[concept/riba|riba]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2015. {cite:muwatta-maruf-1997 2015} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2015}

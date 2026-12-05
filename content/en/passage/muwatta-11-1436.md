@@ -2,10 +2,15 @@
 id: passage/muwatta-11-1436
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-11-1436.md}
 ---
-## Summary
-A report that Malik transmits from Ibn Shihab from Ubayd Allah ibn Abdullah ibn Utba ibn Mas'ud from Abdullah ibn Abbas: the Messenger of God passed by a dead sheep which he had given to a client of Maymuna, the Prophet's wife. He said: why did you not benefit from its hide? They said: Messenger of God, it is dead. He said: only its eating is forbidden. The editor notes Ibn Abd al-Barr's view that the connected form is the sound one. {cite:muwatta-maruf-1997 p.642}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-11-sayd|the Muwatta, Book of Hunting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]], [[person/ubaydallah-ibn-abdallah-ibn-utba|Ubayd Allah ibn Abdullah ibn Utba]], [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]] and [[person/maymuna-bint-al-harith|Maymuna bint al-Harith]]. Built on in the chapters on [[practice/dhabh|slaughtering]].
+## Summary
+Malik narrates from Ibn Shihab from Ubaydullah ibn Abdullah ibn Utbah ibn Mas'ud from Abdullah ibn Abbas that the Messenger of Allah passed by a dead sheep that he had given to a slave to Maimunah, the Prophet's wife, and asked: Did you not benefit from its skin? They said, O Messenger of Allah, it is dead. He said: It is only forbidden to eat it. The verifier mentions that Ibn Abd al-Barr said the correct chain of transmission is connection. {cite:muwatta-maruf-1997 p.642}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-11-sayd|Al-Muwatta, Book of Hunting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/ubaydallah-ibn-abdallah-ibn-utba|Ubaydullah bin Abdullah bin Utbah]]، و [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]، و [[person/maymuna-bint-al-harith|Maimouna bint al-Harith]]. And it is built on it in doors [[practice/dhabh|dhabh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1436. {cite:muwatta-maruf-1997 1436} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1436}

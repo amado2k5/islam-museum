@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1655
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1655.md}
 ---
-## Summary
-Malik transmits that it reached him that Urwa ibn al-Zubayr used to say of the child of a mutual curse and of the child of adultery: when such a child dies, his mother inherits her share under God's book, and his maternal brothers receive their shares. The rest goes to the mother's clients if she was a freed woman. If she was Arab, she inherits her share, and his maternal brothers inherit theirs, and what remains goes to the Muslims. {cite:muwatta-maruf-1997 p.81}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]]. Built on in the chapters on [[concept/faraid|inheritance shares]].
+## Summary
+Malik narrates that he heard that Urwah ibn al-Zubayr used to say regarding the child of the cursed and the child of adultery that when he dies, his mother inherits her right in the Book of Allah, and his brothers inherit their rights from his mother, and the rest inherits his mother's mawwali if she is a mawla, and if she is Arab, she inherits her right. His brothers inherit their rights from his mother, and what remains belongs to the Muslims. {cite:muwatta-maruf-1997 p.81}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]. And it is built on it in doors [[concept/faraid|faraid]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1655. {cite:muwatta-maruf-1997 1655} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1655}

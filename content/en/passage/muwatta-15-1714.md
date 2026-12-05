@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1714
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1714.md}
 ---
-## Summary
-Yahya transmits from Malik, from Ibn Shihab, from Said ibn al-Musayyab, that he used to say: whoever marries a woman and cannot consummate the marriage with her is given a term of one year. If he consummates it, well; otherwise they are separated. {cite:muwatta-maruf-1997 p.99}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/said-ibn-al-musayyab|Said ibn al-Musayyab]]. Built on in the chapters on [[concept/talaq|divorce]].
+## Summary
+Yahya narrates from Malik from Ibn Shihab from Sa'id ibn Al-Musayyib that he used to say: Whoever marries a woman and cannot touch her, he is given a one-year period; if he touches her, otherwise he separates them. {cite:muwatta-maruf-1997 p.99}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]. And it is built on it in doors [[concept/talaq|talaq]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1714. {cite:muwatta-maruf-1997 1714} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1714}

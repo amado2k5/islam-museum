@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1738
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1738.md}
 ---
-## Summary
-Yahya transmits from Malik that he also transmits the same from Ibn Shihab: the waiting period of a slave-woman whose husband dies is two months and five nights. {cite:muwatta-maruf-1997 p.109}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]]. Built on in the chapters on [[concept/iddah|waiting period]].
+## Summary
+Malik narrates something similar from Ibn Shihab, meaning that the waiting period for a woman whose husband has died is two months and five nights. {cite:muwatta-maruf-1997 p.109}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[concept/iddah|iddah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1738. {cite:muwatta-maruf-1997 1738} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1738}

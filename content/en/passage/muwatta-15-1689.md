@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1689
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1689.md}
 ---
-## Summary
-Malik transmits from Fudayl ibn Abi Abdallah, a client of al-Mahri, that al-Qasim ibn Muhammad and Salim ibn Abdallah used to say that when a woman is divorced and enters blood in the third menstrual period, she has separated from him and is free. {cite:muwatta-maruf-1997 p.91}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/fudayl-ibn-abi-abdallah-mawla-al-mahri|Fudayl ibn Abi Abdallah, client of al-Mahri]], [[person/al-qasim-ibn-muhammad|al-Qasim ibn Muhammad]], [[person/salim-ibn-abd-allah-ibn-umar|Salim ibn Abdallah ibn Umar ibn al-Khattab]]. Built on in the chapters on [[concept/talaq|divorce]].
+## Summary
+Malik narrates from Al-Fudayl ibn Abi Abdullah, the freedman of Al-Mahri, that Al-Qasim ibn Muhammad and Salim ibn Abdullah used to say that if a woman divorces and enters the blood from the third menstrual period, she becomes divorced and becomes lawful. {cite:muwatta-maruf-1997 p.91}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/fudayl-ibn-abi-abdallah-mawla-al-mahri|fudayl ibn abi abdallah mawla al mahri]]، و [[person/al-qasim-ibn-muhammad|Al-Qasim bin Muhammad]]، و [[person/salim-ibn-abd-allah-ibn-umar|Salim bin Abdullah bin Omar bin Al-Khattab]]. And it is built on it in doors [[concept/talaq|talaq]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1689. {cite:muwatta-maruf-1997 1689} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1689}

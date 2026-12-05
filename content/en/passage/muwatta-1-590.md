@@ -2,10 +2,15 @@
 id: passage/muwatta-1-590
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-590.md}
 ---
-## Summary
-The last hadith in the book of prayer in Yahya's transmission. Yahya's line from Malik from Ibn Shihab from al-Sa'ib ibn Yazid, that he saw Umar ibn al-Khattab strike al-Munkadir in prayer after the afternoon prayer. The editor notes that Abu Mus'ab, Suwayd and Ibn Wahb in al-Tahawi's Sharh al-Ma'ani (1/304) transmitted it, and that Abd al-Razzaq (3964) transmitted it from al-Thawri from Ma'mar from al-Zuhri in similar words. {cite:muwatta-maruf-1997 p.303}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/al-saib-ibn-yazid|al-Sa'ib ibn Yazid]], [[person/al-munkadir-ibn-abdallah-al-taymi|al-Munkadir ibn Abdullah al-Taymi]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+The last hadith in the Book of Prayer is narrated by Yahya. Malik narrates it from Ibn Shihab from Al-Sa'ib ibn Yazid, that he saw Umar ibn Al-Khattab striking the 'mandkar' in prayer after Asr. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, and Ibn Wahb in Al-Tahawi in Sharh Al-Ma'ani (1/304), and that Abd al-Razzaq (3964) narrated it from Al-Thawri from Mu'ammar from Al-Zuhri in a similar manner. {cite:muwatta-maruf-1997 p.303}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/al-saib-ibn-yazid|Al-Saeb bin Yazid]]، و [[person/al-munkadir-ibn-abdallah-al-taymi|al munkadir ibn abdallah al taymi]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,590. {cite:muwatta-maruf-1997 1.590} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.590}

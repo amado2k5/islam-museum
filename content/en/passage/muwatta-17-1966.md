@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1966
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1966.md}
 ---
-## Summary
-Malik says: the disliked practice, about which there is no dispute among us, is that a man has a debt on another for a term, and the creditor remits part of it, and the debtor pays it at once. This is among us like one who postpones his debt after its due date to his creditor, and the debtor increases what is owed. He said: this is exactly riba, without doubt. {cite:muwatta-maruf-1997 p.204}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/riba|riba]].
+## Summary
+Malik said: The disliked matter on which there is no disagreement among us is that a man owes the debt to another man for a fixed period, so the seeker pays him and hastens what is required. This is like the one who delays his debt after its due from his adversary, and the debtor increases it in his right. He said: This usury is precisely unquestionable. {cite:muwatta-maruf-1997 p.204} {cite:muwatta-maruf-1997 p.205}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/riba|riba]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1966. {cite:muwatta-maruf-1997 1966} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1966}

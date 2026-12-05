@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1517
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-14-1517.md}
 ---
-## Summary
-A report that Yahya transmits from Malik from Yahya ibn Sa'id from al-Qasim ibn Muhammad from Aisha, the Prophet's wife, who was asked about a man who divorced his wife irrevocably, then another man married her and divorced her before consummation, and whether her former husband may marry her. Aisha said no, until he tastes her honey. The editor notes that Ibn Wahb connected it through al-Miswar from al-Zubayr from his father; that al-Nasa'i preferred the mursal form; that al-Zubayr is unknown; and that the story is in the Sahihayn from Urwa from Aisha. {cite:muwatta-maruf-1997 p.37}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-14-nikah|the Muwatta, Book of Marriage]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]], [[person/al-qasim-ibn-muhammad|al-Qasim ibn Muhammad]] and [[person/aisha|Aisha bint Abi Bakr]]. Built on in the chapters on [[concept/nikah|marriage]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from al-Qasim ibn Muhammad from Aisha, the Prophet's wife, that she was asked about a man who divorced his wife altogether, and another man married her, and he divorced her before he could touch her. Is it permissible for her first husband to marry her? Aisha replied, no, until he tastes her marriage. The verifier mentions that Ibn Wahb transmitted it from al-Maswar from al-Zubayr from his father, that al-Nasa'i preferred the mursal, that al-Zubayr is unknown, and that the story in the two Sahihs is from the hadith of Urwah from Aisha. {cite:muwatta-maruf-1997 p.37}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-14-nikah|Al-Muwatta, Book of Marriage]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/al-qasim-ibn-muhammad|Al-Qasim bin Muhammad]]، و [[person/aisha|Aisha bint Abi Bakr]]. And it is built on it in doors [[concept/nikah|nikah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1517. {cite:muwatta-maruf-1997 1517} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1517}

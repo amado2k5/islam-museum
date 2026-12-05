@@ -2,10 +2,15 @@
 id: passage/muwatta-12-1448
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-12-1448.md}
 ---
-## Summary
-A saying of Malik: the practice among us about the aqiqa is that whoever performs it sacrifices one sheep for his child, males and females. The aqiqa is not obligatory, but it is recommended to practise it, and it is among the matters people have always held. Whoever performs it for his child does so as he would a sacrifice of the pilgrimage, so no one-eyed, emaciated, broken or sick animal is lawful, nothing of its meat or hide is sold, its bones are broken, the household eats from its meat and gives charity from it, and nothing of its blood touches the child. {cite:muwatta-maruf-1997 p.647}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-12-aqiqa|the Muwatta, Book of the Aqiqa]]. Source: [[work/muwatta-malik|the Muwatta]]. Built on in the chapters on [[practice/aqiqa|the aqiqa]] and [[practice/dhabh|slaughtering]].
+## Summary
+The owner of the matter says in our view regarding 'aqiqah: whoever performs 'aqiqah' is only required to perform 'aqiqah on behalf of his offspring, whether male or female. Aqiqah is not obligatory, but it is recommended to perform it, and it is a matter that people have consistently adhered to. Whoever performs 'aqiqah' on behalf of his child is only like a ritual and a sacrifice; it is not permissible to perform 'awrah, the emaciated, the emaciated, the broken, or the sick; none of its flesh or skin should be sold, its bones should be broken, and its family may eat from its meat and give charity from it, and no child should touch any of its blood. {cite:muwatta-maruf-1997 p.647}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-12-aqiqa|Al-Muwatta, Book of Aqiqah]]. Source [[work/muwatta-malik|Al-Muwatta]]. And it is built on it in doors [[practice/aqiqa|aqiqa]]، و [[practice/dhabh|dhabh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1448. {cite:muwatta-maruf-1997 1448} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1448}

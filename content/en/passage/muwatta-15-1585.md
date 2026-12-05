@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1585
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1585.md}
 ---
-## Summary
-It reached Malik that a man wrote from Iraq to Umar ibn al-Khattab that he had told his wife: your reins are on your back, a formula of divorce. Umar wrote to his governor to send the man to him in Mecca in the season. As Umar was circling the House, the man met him and greeted him. Umar asked who he was; he said he was the one Umar had ordered brought. Umar asked him, by the Lord of this House, what he meant by his words; he said that if Umar had appointed him anywhere else he would not have believed him, and that he meant separation. Umar said: then it is what you meant. {cite:muwatta-maruf-1997 p.60}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[place/mecca|Mecca]]. Built on in the chapters on [[concept/talaq|divorce]].
+## Summary
+Malik heard that he wrote to Umar ibn Al-Khattab from Iraq that a man told his wife to arrange your rope for your Gharbik. Umar wrote to his governor that his visit would meet him in Mecca during the season. While Umar was circumambulating the House, the man met him and greeted him. Umar said, "Who are you?" He said, "I am the one who ordered me to bring upon you." Umar said, "I ask you by the Lord of this household, what did you mean by saying 'your rope over your Gharib'?" He said, "If you had appointed me as your deputy in another place, I would not have believed you; I intended separation by that." Umar replied, "That is what I wanted." {cite:muwatta-maruf-1997 p.60}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[place/mecca|Mecca]]. And it is built on it in doors [[concept/talaq|talaq]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1585. {cite:muwatta-maruf-1997 1585} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1585}

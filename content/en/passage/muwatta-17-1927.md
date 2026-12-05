@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1927
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1927.md}
 ---
-## Summary
-Malik says: whoever advances gold or silver on animals or goods, described and for a stated term, and the term falls due, there is no harm in the buyer selling those goods back to the seller, before or after the term falls due, for some other goods which he takes immediately and does not delay, whatever their value, except food, which is not permitted to be sold until it is received. The buyer may sell those goods to someone other than the one who sold them to him, for gold, silver or goods, which he receives and does not delay, because delay makes it ugly and brings in what is disliked: debt for debt. {cite:muwatta-maruf-1997 p.189}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/salaf|advance purchase (salaf)]] and [[concept/riba|riba]].
+## Summary
+Malik said: Whoever lends gold or paper in the case of an animal or a commodity, if it is described until a specified term and then the due date arrives, then there is no harm in the buyer selling that commodity from the seller before the due date and after it is lawful, with an offer that he hastens but does not delay, until the amount reaches that offer, except for food, in which case it is not permissible to sell it until he has taken possession of it. The buyer may sell that commodity from someone other than the owner from whom he bought it, for gold, paper, or a gift from the offer, he may take it and not delay it, because if he delays it, it is ugly and he enters what he dislikes from the buyer for the buyer, and the buyer with the buyer may sell a debt to one man for a debt to another man. {cite:muwatta-maruf-1997 p.189}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/salaf|salaf]]، و [[concept/riba|riba]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1927. {cite:muwatta-maruf-1997 1927} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1927}

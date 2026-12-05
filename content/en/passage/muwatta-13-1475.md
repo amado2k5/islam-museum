@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1475
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-13-1475.md}
 ---
-## Summary
-A report that Malik transmits from Ibn Shihab from Ali ibn Husayn ibn Ali ibn Abi Talib, from Umar ibn Uthman ibn Affan, from Usama ibn Zayd, that the Messenger of God said: a Muslim does not inherit from an unbeliever. The editor notes that al-Tirmidhi thought the correct name was Amr ibn Uthman, and Ibn Abd al-Barr said the established name from Malik is Umar ibn Uthman, as Yahya narrated, and that agreement is more deserving of acceptance. {cite:muwatta-maruf-1997 p.21}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-13-faraid|the Muwatta, Book of Inheritance Shares]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/ali-zayn-al-abidin|Ali ibn al-Husayn al-Sajjad]], [[person/umar-ibn-uthman-ibn-affan|Umar ibn Uthman ibn Affan]], [[person/usama-ibn-zayd|Usama ibn Zayd]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[concept/faraid|inheritance shares]].
+## Summary
+Malik narrates from Ibn Shihab from Ali ibn Husayn ibn Ali ibn Abi Talib from Umar ibn Uthman ibn Affan from Usama ibn Zayd that the Messenger of Allah said: A Muslim does not inherit from a disbeliever. The verifier mentions that al-Tirmidhi considered Amr ibn Uthman to be the correct view, and that Ibn Abd al-Barr said that the established narration from Malik is Umar ibn Uthman as narrated by Yahya, and that the group should be greeted by them. {cite:muwatta-maruf-1997 p.21}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-13-faraid|Al-Muwatta', Book of Inheritance Laws]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/ali-zayn-al-abidin|Ali bin Al-Hussein Al-Sajjad]]، و [[person/umar-ibn-uthman-ibn-affan|umar ibn uthman ibn affan]]، و [[person/usama-ibn-zayd|Osama bin Zaid]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[concept/faraid|faraid]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1475. {cite:muwatta-maruf-1997 1475} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1475}

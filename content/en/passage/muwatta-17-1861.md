@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1861
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1861.md}
 ---
-## Summary
-Malik says of a man who weighs with another, gives him fine gold coins, adds gold dust in a poor form, and takes from his partner Kufic dinars, which people dislike; they sell it equal for equal: that is not proper. The explanation of the disliked: the owner of the fine gold took the surplus of the fine gold coins in the dust he added to his gold, and if it were not for the excess of his gold over his partner's, the partner would not have weighed his dust against his Kufic gold. {cite:muwatta-maruf-1997 p.165}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/muratala|weighing exchange (muratala)]] and [[concept/riba|riba]].
+## Summary
+Malik said about a man who takes the man's gold and gives him the gold of the free horses, and makes gold coins that are not good with them, and takes from his owner a piece of Kufiyya gold, and that Kufiyya is disliked by people, so they sell for example by saying: 'That is not suitable.' The explanation for what is disliked is that the owner of the gold and the horses took the surplus of his gold in the gold that was thrown along with his gold, and if it were not for the surplus of his gold over the gold of his owner, the owner would not have offered him a gift of his gold to his Kufiyah. {cite:muwatta-maruf-1997 p.165}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/muratala|muratala]]، و [[concept/riba|riba]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1861. {cite:muwatta-maruf-1997 1861} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1861}

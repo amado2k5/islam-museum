@@ -2,10 +2,15 @@
 id: passage/muwatta-10-1407
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-10-1407.md}
 ---
-## Summary
-A report that Malik transmits from Thawr ibn Zayd al-Dili from Abdullah ibn Abbas: he was asked about the slaughter of the Christian Arabs and said there is no harm in it, and recited a verse of Surat al-Ma'ida about allying with the People of the Book. The editor notes that the chapter here is about the slaughter. {cite:muwatta-maruf-1997 p.631}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-10-dhaba-ih|the Muwatta, Book of Slaughtering]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/thawr-ibn-zayd-al-dili|Thawr ibn Zayd al-Dili]] and [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]]. Built on in the chapters on [[practice/dhabh|slaughtering]].
+## Summary
+Malik narrates from Thawr ibn Zayd al-Dayli from Abdullah ibn Abbas that he was asked about the sacrifices of the Arab Christians, and he said there is no harm, and he recited a verse from Surah Al-Ma'idah in loyalty to the People of the Book. {cite:muwatta-maruf-1997 p.631}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-10-dhaba-ih|Al-Muwatta, Book of Sacrifices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/thawr-ibn-zayd-al-dili|thawr ibn zayd al dili]]، و [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]. And it is built on it in doors [[practice/dhabh|dhabh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1407. {cite:muwatta-maruf-1997 1407} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1407}

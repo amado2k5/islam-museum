@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1999
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1999.md}
 ---
-## Summary
-Yahya transmits from Malik, from Abdallah ibn Dinar, from Abdullah ibn Umar, that a man mentioned to the Messenger that he is cheated in sales. The Messenger said: when you sell, say: no deception. So whenever the man sold, he would say: no deception. {cite:muwatta-maruf-1997 p.218}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abdallah-ibn-dinar|Abdallah ibn Dinar]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]]. Built on in the chapters on [[concept/bay|sale]].
+## Summary
+Yahya narrates from Malik from Abdullah ibn Dinar from Abdullah ibn Umar that a man told the Messenger of Allah that he was deceived in sales, so the Messenger of Allah said: When you pledge, say: No, Khalaba. When the man pledged allegiance, he would say: No, Khalaba. {cite:muwatta-maruf-1997 p.218}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]. And it is built on it in doors [[concept/bay|bay]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1999. {cite:muwatta-maruf-1997 1999} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1999}

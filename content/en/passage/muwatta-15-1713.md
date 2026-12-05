@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1713
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1713.md}
 ---
-## Summary
-Malik says of a man who says to his wife: you are divorced, and every woman I marry is divorced, and my property is charity if I do not do such and such, and then breaks the oath: as for his wives, it is divorce as he said. As for his words that every woman he marries is divorced, if he does not name a particular woman, tribe, or land, or the like, this does not bind him, and he may marry whom he wishes. As for his property, he gives away a third of it in charity. {cite:muwatta-maruf-1997 p.98}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/talaq|divorce]].
+## Summary
+Malik says about a man: He says to his wife: You are divorced, and every woman he marries is divorced. My wealth is charity if he does not do such and such, so he is disobedient. He said: As for his women, it is divorce as he said. As for his saying, every woman he marries is divorced. If he does not name a specific woman, tribe, land, or the like, he is not obligated to do so, and he may marry as he wishes. As for his wealth, he should give one-third of it as charity. {cite:muwatta-maruf-1997 p.98}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/talaq|talaq]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1713. {cite:muwatta-maruf-1997 1713} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1713}

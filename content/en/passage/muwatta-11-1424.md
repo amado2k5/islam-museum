@@ -2,10 +2,15 @@
 id: passage/muwatta-11-1424
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-11-1424.md}
 ---
-## Summary
-A saying of Malik: the best of what he heard about an animal that escapes from the claws of a falcon, or from a dog's mouth, and then dies while waiting, is that it is not lawful to eat. Likewise, anything the owner could have slaughtered while it was in the claws of a falcon or the mouth of a dog, but he left it while able to slaughter it, until the falcon or the dog killed it, is not lawful to eat. {cite:muwatta-maruf-1997 p.637}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-11-sayd|the Muwatta, Book of Hunting]]. Source: [[work/muwatta-malik|the Muwatta]]. Built on in the chapters on [[practice/sayd|hunting]] and [[practice/dhabh|slaughtering]].
+## Summary
+Malik says the best thing he heard about someone who frees the game from the claws of a buzzard or from the dog's mouth, then lurks with it and dies, is that it is not permissible to eat. Similarly, anything that can be slaughtered while in the claws of the buzzard or in the dog's mouth, and its owner leaves it while able to slaughter it until the buzzard or dog kills it, then its consumption is not permissible. {cite:muwatta-maruf-1997 p.637}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-11-sayd|Al-Muwatta, Book of Hunting]]. Source [[work/muwatta-malik|Al-Muwatta]]. And it is built on it in doors [[practice/sayd|sayd]]، و [[practice/dhabh|dhabh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1424. {cite:muwatta-maruf-1997 1424} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1424}

@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1593
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1593.md}
 ---
-## Summary
-Malik transmits from Said ibn Sulayman ibn Zayd ibn Thabit, from Kharija ibn Zayd ibn Thabit, that he was sitting with Zayd ibn Thabit when Muhammad ibn Abi Atiq came with tearful eyes. Zayd asked what was wrong. He said he had given his wife authority over herself and she had left him. Zayd asked what had made him do that, and he said fate. Zayd said: take her back if you wish, for it is only one divorce, and you have the stronger claim to her. {cite:muwatta-maruf-1997 p.63}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/zayd-ibn-thabit|Zayd ibn Thabit]], [[person/kharija-ibn-zayd-ibn-thabit|Kharija ibn Zayd ibn Thabit]], [[person/muhammad-ibn-abi-atiq|Muhammad ibn Abi Atiq]], [[person/said-ibn-sulayman-ibn-zayd-ibn-thabit|Said ibn Sulayman ibn Zayd ibn Thabit]]. Built on in the chapters on [[concept/talaq|divorce]].
+## Summary
+Malik narrates from Sa'id ibn Sulayman ibn Zayd ibn Thabit from Kharijah ibn Zayd ibn Thabit that he was sitting with Zayd ibn Thabit when Muhammad ibn Abi Atiq came to him with tears in his eyes. Zayd said to him, 'What is your matter?' He said: My wife took control of her affairs and left me. Zayd asked him, 'What made you do that?' He said: 'Fate.' Zayd said, 'Take her back if you wish, for she is one, and you own her.' {cite:muwatta-maruf-1997 p.63}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/zayd-ibn-thabit|Zaid bin Thabit]]، و [[person/kharija-ibn-zayd-ibn-thabit|Kharija bin Zaid bin Thabit]]، و [[person/muhammad-ibn-abi-atiq|muhammad ibn abi atiq]]، و [[person/said-ibn-sulayman-ibn-zayd-ibn-thabit|said ibn sulayman ibn zayd ibn thabit]]. And it is built on it in doors [[concept/talaq|talaq]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 15.1593. {cite:muwatta-maruf-1997 15.1593} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 15.1593}

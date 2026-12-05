@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1502
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-14-1502.md}
 ---
-## Summary
-A saying of Malik about a father who marries off his daughter and stipulates as her dowry a gift to be given: whatever condition by which the marriage is concluded belongs to his daughter if she seeks it. If her husband separates from her before consummating, he has half of the gift by which the marriage was concluded. {cite:muwatta-maruf-1997 p.32}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-14-nikah|the Muwatta, Book of Marriage]]. Source: [[work/muwatta-malik|the Muwatta]]. Built on in the chapters on [[concept/nikah|marriage]].
+## Summary
+Malik says regarding a woman whose father marries her and stipulates that the dowry is a marriage that is accepted by him. If there is a condition that causes marriage, it belongs to his daughter if she wishes for him, and if her husband divorces her before consummation with her, then her husband has the share of the marriage contract that took place. {cite:muwatta-maruf-1997 p.32}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-14-nikah|Al-Muwatta, Book of Marriage]]. Source [[work/muwatta-malik|Al-Muwatta]]. And it is built on it in doors [[concept/nikah|nikah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1502. {cite:muwatta-maruf-1997 1502} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1502}

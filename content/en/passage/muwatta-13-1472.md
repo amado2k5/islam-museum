@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1472
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-13-1472.md}
 ---
-## Summary
-A saying of Malik: all that you are asked about the inheritance of residuaries is of this kind. Trace the deceased and those among his residuaries who dispute his right of inheritance. If you find one of them reaches the deceased through a father whom none of the others reaches, give the inheritance to the one who reaches him through the nearer father, not to the one who reaches him through a more distant one. If you find them all reaching one common father, look at which is nearer in lineage. The editor notes that Malik cites the verse on the kin in Surat al-Anfal. {cite:muwatta-maruf-1997 p.20}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-13-faraid|the Muwatta, Book of Inheritance Shares]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/faraid|inheritance shares]]. Qur'anic reference: the verse on kinship in Surat al-Anfal.
+## Summary
+Malik says: Everything I have been asked about regarding the inheritance of the kinship is as follows: the deceased is attributed to the one who disputes his guardianship from his own kinship. If you find one of them who passes the deceased to a father whom none of them inherits from a father other than him, then make his inheritance go to the lower father, not to the one who receives him above that. And if you find that they are inherited from a single father who unites them, then look at the most numerous in lineage, and cited the verse about those who have relatives in Surah Al-Anfal. {cite:muwatta-maruf-1997 p.20}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-13-faraid|Al-Muwatta', Book of Inheritance Laws]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/faraid|faraid]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1472. {cite:muwatta-maruf-1997 1472} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1472}

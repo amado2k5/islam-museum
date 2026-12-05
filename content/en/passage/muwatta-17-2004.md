@@ -2,10 +2,15 @@
 id: passage/muwatta-17-2004
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-2004.md}
 ---
-## Summary
-Malik says: similarly, a man says to another: if you find my runaway slave, or bring my strayed camel, you have so-and-so. This is a matter of reward (ju'l), not of hire, but as hire it would not be proper. {cite:muwatta-maruf-1997 p.220}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/juala|reward (juala)]] and [[concept/ijara|hire]].
+## Summary
+Malik said: Similarly, a man says to a man: If you can take over my best servant, or bring a stray camel, then you have such and such. This is from the category of creation, not from the category of rental. But from the category of rent, it is not valid. {cite:muwatta-maruf-1997 p.220}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/juala|juala]]، و [[concept/ijara|ijara]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2004. {cite:muwatta-maruf-1997 2004} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2004}

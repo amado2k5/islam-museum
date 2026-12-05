@@ -2,10 +2,15 @@
 id: passage/muwatta-10-1404
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-10-1404.md}
 ---
-## Summary
-A report that Malik transmits from Yahya ibn Sa'id, that Abdullah ibn Ayyash ibn Abi Rabi'a al-Makhzumi told a slave of his to slaughter an animal. When he was about to slaughter it, he said: mention God. The slave said: I have mentioned Him. He said: mention God, woe to you. The slave said: I have mentioned God. Abdullah ibn Ayyash said: by God, I will never eat it. {cite:muwatta-maruf-1997 p.630}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-10-dhaba-ih|the Muwatta, Book of Slaughtering]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdallah-ibn-ayyash|Abdallah ibn Ayyash]] and [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]]. Built on in the chapters on [[practice/dhabh|slaughtering]].
+## Summary
+Malik narrates from Yahya ibn Sa'id that Abdullah ibn Ayyash ibn Abi Rabi'ah al-Makhzumi ordered a servant to slaughter a sacrifice. When he wanted to slaughter it, he said to him, 'In the name of God.' The boy said, 'I have been named.' He said, 'In the name of God, woe to you.' He said, 'I have named God.' Abdullah ibn 'Ayyash said, 'By God, I will never feed her.' {cite:muwatta-maruf-1997 p.630}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-10-dhaba-ih|Al-Muwatta, Book of Sacrifices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdallah-ibn-ayyash|abdallah ibn ayyash]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. And it is built on it in doors [[practice/dhabh|dhabh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1404. {cite:muwatta-maruf-1997 1404} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1404}

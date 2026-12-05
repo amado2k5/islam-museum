@@ -2,10 +2,15 @@
 id: passage/muwatta-18-2014
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-18-2014.md}
 ---
-## Summary
-Malik says of someone who gives money to a man for profit-sharing, part of which is lost before he works with it, then he works with it and makes a profit, and wants to make the capital the remainder of the money after the loss, before he worked with it: Malik said: his statement is not accepted; the capital is made whole from the profit. Then they divide what remains after the capital according to their agreed profit-sharing condition. {cite:muwatta-maruf-1997 p.223}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-18-qiraad|the Muwatta, Book of Profit-Sharing (qiradh)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qiradh|profit-sharing (qiradh)]].
+## Summary
+Malik said: Regarding someone who gave a man a loan and part of it perished before he could use it, then worked on it and made a profit, he wanted to make the remaining capital after it was lost before working on it. Malik said: His statement is not accepted, and the capital is compensated from its profit. Then they divide what remains after the capital according to their condition of the loan. {cite:muwatta-maruf-1997 p.223}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-18-qiraad|Al-Muwatta, Kitab al-Qarad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qiradh|qiradh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2014. {cite:muwatta-maruf-1997 2014} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2014}

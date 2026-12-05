@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2129
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2129.md}
 ---
-## Summary
-Malik transmits from Al-Ala ibn Abd al-Rahman, from Mabad ibn Kab al-Sulami, from his brother Abdullah ibn Kab ibn Malik al-Ansari, from Abu Umama, that the Messenger said: whoever takes the right of a Muslim man by his oath, God forbids him Paradise and makes the Fire his due. They said: even if it is a small thing, Messenger of God? He said: even if it is a twig of a palm (arak), three times. {cite:muwatta-maruf-1997 p.270}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/al-ala-ibn-abd-al-rahman|Al-Ala ibn Abd al-Rahman]], [[person/ma-bad-ibn-kab|Mabad ibn Kab]], [[person/abdallah-ibn-kab-ibn-malik|Abdallah ibn Kab ibn Malik]], [[person/abu-umama-al-sudayy|Abu Umama al-Sudayy ibn Ajlan al-Bahili]]. Built on in the chapters on [[concept/qada|judgment (qada)]].
+## Summary
+Malik narrates from Al-Ala' ibn Abd al-Rahman from Ma'bad ibn Ka'b al-Sulami from his brother Abdullah ibn Ka'b ibn Malik al-Ansari from Abu Umamah that the Messenger of Allah said: Whoever takes the right of a Muslim with his oath, Allah will forbid Paradise for him and make Hellfire obligatory for him. They said: And if it is a small thing, O Messenger of Allah? He said: Even if it is a rod from your eyes, three times. {cite:muwatta-maruf-1997 p.270}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/al-ala-ibn-abd-al-rahman|al ala ibn abd al rahman]]، و [[person/ma-bad-ibn-kab|ma bad ibn kab]]، و [[person/abdallah-ibn-kab-ibn-malik|abdallah ibn kab ibn malik]]، و [[person/abu-umama-al-sudayy|Abu Umamah Al-Sada bin Ajlan Al-Bahli]]. And it is built on it in doors [[concept/qada|qada]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 2129. {cite:muwatta-maruf-1997 2129} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2129}

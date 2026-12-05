@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1843
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1843.md}
 ---
-## Summary
-Yahya transmits from Malik, from Yahya ibn Said, that he said: the Messenger ordered the two Saads to sell vessels of gold or silver from the spoils. They sold each three for four in coin, or each four for three in coin. The Messenger said to them: you have dealt in riba; return them. The editor notes that the two Saads are Saad ibn Abi Waqqas and Saad ibn Ubada, and that the reports differ on whether the event was at Khaybar or Hunayn. {cite:muwatta-maruf-1997 p.156}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said al-Ansari]], [[person/saad-ibn-abi-waqqas|Saad ibn Abi Waqqas]], [[person/sad-ibn-ubada|Saad ibn Ubada]]. Built on in the chapters on [[concept/riba|riba]] and [[concept/sarf|currency exchange (sarf)]].
+## Summary
+Yahya narrates from Malik from Yahya ibn Sa'id that he said: The Messenger of Allah ordered the two Sa'dain to sell vessels of spoils of gold or silver, and they sold each three for four 'aynaim, or each four for three 'aynaim. The Messenger of Allah said to them: 'Arbitha al-Arabit' individually. The verifier mentions that the two Sa'dain are Sa'd ibn Abi Waqqas and Sa'd ibn 'Ubadah, and that the narration differs between the day of Khaybar and the day of Hunayn. {cite:muwatta-maruf-1997 p.156} {cite:muwatta-maruf-1997 p.157}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/saad-ibn-abi-waqqas|Saad bin Abi Waqqas]]، و [[person/sad-ibn-ubada|Saad bin Obada]]. And it is built on it in doors [[concept/riba|riba]]، و [[concept/sarf|sarf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 17.1843. {cite:muwatta-maruf-1997 17.1843} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 17.1843}
