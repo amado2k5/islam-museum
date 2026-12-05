@@ -1,0 +1,14 @@
+---
+id: passage/bukhari-api-3455
+lang: tr
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/bukhari-api-3455.md}
+---
+## Hadise Giriş
+Bu pasaj, 3455 numaralı Hadis'tir [[work/sahih-al-bukhari|Sahih al-Buhari]] Hadis-api'nin depo numaralandırmasına göre. {cite:hadith-api-fawazahmed0 ara-bukhari 3455} Depo bölümüne göre 'Peygamberler Kitabı'nda yer almakta olup, o bölümdeki sayısı 122'dir. {cite:hadith-api-fawazahmed0 ara-bukhari 3455}
+
+## Peygamberlik Hadisleri Ansiklopedisi'nin Çevrilmiş Ansiklopedisi'nde
+Çevrilmiş Peygamberlik Hadisleri Ansiklopedisi, bu hadisi özgün olarak tanımlar, doğruluğunu 'üzerinde anlaşılmış' olarak belirtir ve Sahih al-Buhari hadisi 3455 ile Sahih Muslim hadis numarası 1842'den bahseder; bu ansiklopedinin kendisidir, müzenin kararı değildir. {cite:hadeethenc 4936 v1.8.0} Bölümün ansiklopedideki 4936 numaralı hadis ile bağlantısı, numaranın referanslarındaki uyumu ve pasajın metindeki ayırt edici kelimelerin ansiklopedi metni ile uyumuna dayanır. {cite:hadeethenc 4936 v1.8.0} Ansiklopedi bu hadisi 'Biyografi ve Tarih, sonra Tarih, ardından Önceki Ulusların Hikayeleri ve Koşulları' altında sınıflandırır. {cite:hadeethenc 4936 v1.8.0}
+## İslami İçerik Ansiklopedisi'nde
+İslami İçerik Ansiklopedisi bu hadisi şu bölümlere ayırır: Önceki Ulusların Tarihi, Hikayeleri ve Koşulları. Kart doğrulamasında şöyle der: Üzerinde Anlaşıldı. Onu şöyle tanımlar: sağlam bir hadis. {cite:islamenc 101/8395}
