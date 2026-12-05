@@ -1,0 +1,9 @@
+---
+id: passage/sharh-tashrih-qanun-tibb-155
+lang: ur
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/sharh-tashrih-qanun-tibb-155.md}
+---
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sharh-tashrih-al-qanun|قانون کی تشریح]]، اور اس کا حوالہ ان کے ریکارڈز 155 میں موجود ہے۔ {cite:sharh-tashrih-qanun-print 155} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:sharh-tashrih-qanun-print 155} اس کا متن میوزیم کے ریکارڈ میں ایک مختصر اقتباس ہے جو کتاب کی مصور شدہ نقل کے صفحہ 155 سے مشین سے پڑھا جا سکتا ہے، جسے درست نہیں کیا گیا۔ {cite:sharh-tashrih-qanun-print 155}
