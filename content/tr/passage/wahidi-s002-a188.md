@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a188
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a188.md}
 ---
 
-## Summary
-al-Baqara 2:188 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve birbirinizin servetini haksızca tüketmeyin" — Bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «ولا تأكلوا أموالكم بينكم بالباطل».
+Muqatil ibn Hayyan şöyle dedi: Bu ayet, İmru' el-Kays bin Abis el-Kindi ve 'Abdan ibn Ashwa' el-Hadrami hakkında indirilmiştir; çünkü onlar Peygamber ile İmru' al-Kais'in arandığı ve Abdan'ın öğrenci olduğu bir toprak üzerinde tartışmışlardır. Allah bu ayeti indirdi, böylece Abdu'nun yöneticileri onun topraklarını yönetti ve onunla tartışmadılar.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakara suresi, 188. ayet. Ayet [[passage/quran-2-188|2-188]].
 
-قال مقاتل بن حيان: نزلت هذه الآية في امرئ القيس بن عابس الكندي، وفي عبدان بن أشوع الحضرمي، وذلك أنهما اختصما إلى النبي- في أرض وكان امرؤ القيس المطلوب وعبدان الطالب، فأنزل الله هذه الآية، فحكم عبدان في أرضه، ولم يخاصمه.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-188|Kur'an 2-188]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlar 2:188'de yer almaktadır. {cite:asbab-nuzul-wahidi-shamela-11314 2:188} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:188}

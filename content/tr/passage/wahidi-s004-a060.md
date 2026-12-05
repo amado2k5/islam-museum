@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a060
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s004-a060.md}
 ---
 
-## Summary
-an-Nisa 4:49 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Kendini arındıranları görmedin mi?" — Bu yer Al-Wahidi'nin "Asbab Nuzul al-Qur'an"ında geçer:
 
-The verse, in al-Wahidi's heading: «ألم تر إلى الذين يزكون أنفسهم».
+El-Kalbi şöyle dedi: Yahudi adamların, çocuklarıyla birlikte Allah'ın Resul'una gelip 'Ey Muhammed' dedikleri hakkında indirilmiştir. Bu çocuklarımızın üzerinde bir günah mı var? O dedi ki: Hayır. Onlar da dedi: Yemin ettiğimiz şeyle biz de onlar gibiyiz. Gündüz işleyen günahımız yoktur, gece ise gündüz kefaret etmesinden başka bir günah yoktur. İşte bu onların kendilerini arındırdığı şeydir.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], An-Nisa suresi, 49. ayet. Ayet [[passage/quran-4-49|4-49]].
 
-قال الكلبي: نزلت في رجال من اليهود أتوا رسول الله بأطفالهم وقالوا: يا محمد. هل على أولادنا هؤلاء من ذنب؟ قال: لا، فقالوا: والذي نحلف به ما نحن إلا كهيئتهم، ما من ذنب نعمله بالنهار إلا كفر عنا بالليل، وما من ذنب نعمله بالليل إلا كفر عنا بالنهار، فهذا الذين زكوا به أنفسهم.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-4-49|Kur'an 4-49]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 4:49'da geçer. {cite:asbab-nuzul-wahidi-shamela-11314 4:49} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 4:49}

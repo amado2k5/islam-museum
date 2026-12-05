@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a037
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s004-a037.md}
 ---
 
-## Summary
-an-Nisa 4:37 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Cimri olanlar ve insanlara cimrilik emreden" — Bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «الذين يبخلون ويأمرون الناس بالبخل».
+Çoğu yorumcu, Yahudiler hakkında Muhammed'in tanımını gizlediklerinde ve halka açıklamadıklarında vahyedildi, kitaplarında yazılı olarak bulundu. El-Kalbi şöyle dedi: Onlar, Muhammed sıfatını onlara getirenlere inanmakta cimri olan Yahudilerdir—ve Mucahid kitaplarında anlatılmıştır: Mücahid şöyle dedi: O'nun sözüne kadar olan üç ayet Yahudiler hakkındadır. İbn Abbas ve İbn Zeyd şöyle demiştir: Ensar'dan insanlara gelip onlarla karışan, öğüt veren ve onlara şöyle derlerdi: Malınızı harcamayın, çünkü sizin için yoksulluktan korkuyoruz. Sonra Allah vahyetti: {Cimri olup insanlara cimri olmalarını emreden}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], An-Nisa Suresi, 37. ayet. Ayet [[passage/quran-4-37|4-37]].
 
-قال أكثر المفسرين: نزلت في اليهود حين كتموا صفة محمد - ولم يبينوها للناس، وهم يجدونها مكتوبة عندهم في كتبهم، وقال الكلبي: هم اليهود بخلوا أن يصدقوا من أتاهم صفة محمد- ونعته في كتابهم: وقال مجاهد: الآيات الثلاث إلى قوله: {عليما} نزلت في اليهود. وقال ابن عباس وابن زيد: نزلت في جماعة من اليهود كانوا يأتون رجالا من الأنصار يخالطونهم وينصحونهم ويقولون لهم: لا تنفقوا أموالكم فإنا نخشى عليكم الفقر، فأنزل الله: {الذين يبخلون ويأمرون الناس بالبخل}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-4-37|Kur'an 4-37]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlar 4:37'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 4:37} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 4:37}

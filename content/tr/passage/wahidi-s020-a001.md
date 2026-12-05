@@ -2,17 +2,17 @@
 id: passage/wahidi-s020-a001
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s020-a001.md}
 ---
 
-## Summary
-Ta Ha 20:1 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "1, 2" — El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde bu yer hakkında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «1، 2».
+Mukatil şöyle dedi: Ebu Cehil ve El-Nedr bin el-Haris Peygamber'e şöyle dedi: "Dinimizi terk ederek sefilsin. Bunun nedeni, onu uzun bir hizmetkar ve gayretinin yoğunluğu olarak görmeleridir, bu yüzden Allah bu ayeti indirdi. Ebu Bekir el-Hariti bize şöyle dedi: Ebu Şeyh el-Hafız bize şöyle dedi: Ebu Yahya bize şöyle dedi: Ebu Eskeri bize şöyle dedi: Ebu Malik bize Cuveybir'den, el-Dahhak'tan söyledi: Kur'an Peygamber'e indirildiğinde o ve arkadaşları ayağa kalkıp namaz kıldılar, ancak Kureyşi inananlar şöyle dediler ki: Allah bu Kur'an'ı Muhammed'e sadece ona acı çekmek için indirdi. Allah şunu indirdi: Ey insan, {Kur'an'ı sana acı çekmek için indirmedik}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Taha suresi, 1. ayet. Ayet [[passage/quran-20-1|20-1]].
 
-قال مقاتل: قال أبو جهل، والنضر بن الحارث للنبي- "إنك لشقي بترك ديننا. وذلك لما رأياه من طول عبادته وشدة اجتهاده، فأنزل الله هذه الآية. أخبرنا أبو بكر الحارثي قال: أخبرنا أبو الشيخ الحافظ قال: أخبرنا أبو يحيى قال: حدثنا العسكري قال: حدثنا أبو مالك، عن جويبر، عن الضحاك قال: لما نزل القرآن على النبي- قام هو وأصحابه فصلوا، فقال كفار قريش: ما أنزل الله هذا القرآن على محمد - إلا ليشقى به، فأنزل الله: {طه} يقول: يا رجل {ما أنزلنا عليك القرآن لتشقى}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-20-1|Kur'an 20-1]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtlar 20:1'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 20:1} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 20:1}

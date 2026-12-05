@@ -2,17 +2,17 @@
 id: passage/wahidi-s006-a121
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s006-a121.md}
 ---
 
-## Summary
-al-An'am 6:121 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve Allah'ın adı geçilmemiş olanı yemeyin" — El-Vahidi tarafından bu yerden "Esbab Nuzul al-Qur'an"da şöyle anılır:
 
-The verse, in al-Wahidi's heading: «ولا تأكلوا مما لم يذكر اسم الله عليه».
+Yolcular şöyle dediler: Ey Muhammed, bize bir koyunun öldürülmesinden öldüğünü anlat. O dedi ki: "Allah onu öldürdü." Dediler ki: Sonra sen ve yoldaşlarının öldürdüğün şeyin yasal, köpekler ve şahinler öldürdüğün şey yasaktır, Allah'ın öldürdüğü şey yasaktır. Böylece Allah bu ayeti indirdi. İkrime dedi ki: Persli Magiler leş yasaklarını vazettiğinde, İslam öncesi dönemde müttefikleri olan Kureyşli müşriklərine yazdılar. Aralarında Muhammed ve sahabelerinin Allah'ın emrini takip ettiklerini iddia ettikleri, sonra katlediklerinin yasal olduğunu, Allah'ın katlediği şeyin yasak olduğunu iddia ettiklerine dair yazışmalar vardı. Bunun bir kısmı bazı Müslümanların ruhlarında oldu, bu yüzden Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], An'suresi, 121. ayet. Ayet [[passage/quran-6-121|6-121]].
 
-قال المشركون: يا محمد أخبرنا عن الشاة إذا ماتت من قتلها، قال: "الله قتلها"، قالوا: فتزعم أن ما قتلت أنت وأصحابك حلال، وما قتل الكلاب والصقر حلال، وما قتله الله حرام، فأنزل الله هذه الآية. قال عكرمة: إن المجوس من أهل فارس لما أنزل الله تحريم الميتة كتبوا إلى مشركي قريش، وكانوا أولياءهم في الجاهلية، وكانت بينهم مكاتبة: أن محمدا وأصحابه يزعمون أنهم يتبعون أمر الله ثم يزعمون أن ما ذبحوا فهو حلال، وما ذبح الله فهو حرام، فوقع في أنفس ناس من المسلمين من ذلك شيء، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-6-121|Kur'an 6-121]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 6:121'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 6:121} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 6:121}

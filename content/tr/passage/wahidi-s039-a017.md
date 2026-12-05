@@ -2,17 +2,17 @@
 id: passage/wahidi-s039-a017
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s039-a017.md}
 ---
 
-## Summary
-az-Zumar 39:17 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Taghut'tan (sahte tanrı) kaçınanlar ona taparlar" — El-Vahidi'nin "Kur'an'ın Vahiy Nedenleri" adlı eserinde bu yer hakkında şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «والذين اجتنبوا الطاغوت أن يعبدوها».
+İbn Zayd şöyle dedi: İslam öncesi dönemde yaşamış üç kişi hakkında vahyedilmiştir: Allah'tan başka tanrı yoktur: Zeyd bin Amr, Ebu Zerr el-Giferi ve Salman el-Farsi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Suresi Az-Zumar, ayet 17. Ayet [[passage/quran-39-17|39-17]].
 
-قال ابن زيد: نزلت في ثلاثة أنفار كانوا في الجاهلية يقولون: لا إله إلا الله وهم زيد بن عمرو وأبو ذر الغفاري وسلمان الفارسي.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-39-17|Kur'an 39-17]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 39:17'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 39:17} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 39:17}

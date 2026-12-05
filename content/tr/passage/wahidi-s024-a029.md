@@ -2,17 +2,17 @@
 id: passage/wahidi-s024-a029
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s024-a029.md}
 ---
 
-## Summary
-an-Nur 24:61 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Hepsini birlikte ya da dağınık halde yemeniz size suç değildir" — Bu konuda Al-Wahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «ليس عليكم جناح أن تأكلوا جميعا أو أشتاتا».
+Katadah ve Al-Dahhak şöyle demiştir: Kinana'nın Banu Layth ibn Amr adlı bir mahallesinde vahyedilmiştir ve bir adam yalnız yediğinde utanırlardı. Bazen bir adam sabahtan sabaha kadar önünde yemek ile otururdu. Süwal bir toplanmaydı ve koşullar düzenliydi, bu yüzden yalnız yemek yemekten utanırlardı. Akşam olduğunda yalnız yerdi, Allah bu ayeti indirdi. İkrime şöyle dedi: Bir grup Ensar hakkında vahyedildi; misafir onlara sadece misafirleriyle birlikte gelirdi. Allah onlara istedikleri gibi yemelerine, hep birlikte ya da dağılmış olarak izin verdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], En-Nur Suresi, 61. ayet. Ayet [[passage/quran-24-61|24-61]].
 
-قال قتادة والضحاك: نزلت في حي من كنانة يقال لهم بنو ليث بن عمرو، وكانوا يتحرجون أن يأكل الرجل الطعام وحده، فربما قعد الرجل والطعام بين يديه من الصباح إلى الرواح، والشول حفل والأحوال منتظمة تحرجا من أن يأكل وحده، فإذا أمسى ولم يجد أحدا أكل، فأنزل الله هذه الآية. وقال عكرمة: نزلت في قوم من الأنصار كانوا لا يأكلون إذا نزل بهم ضيف إلا مع ضيفهم، فرخص الله لهم أن يأكلوا كيف شاءوا جميعا متحلقين أو أشتاتا متفرقين.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-24-61|Kur'an 24-61]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 24:61'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 24:61} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 24:61}

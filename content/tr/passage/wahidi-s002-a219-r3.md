@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a219-r3
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a219-r3.md}
 ---
 
-## Summary
-al-Baqara 2:219 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Sana şarap ve kumar hakkında soruyorlar" — bu Al-Wahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde bu konuda yer alır:
 
-The verse, in al-Wahidi's heading: «يسألونك عن الخمر والميسر».
+Ömer ibn el-Hattab, Mu'ad ibn Jabal ve Ensar'dan bir grup hakkında indirilmiştir; onlar Allah'ın Elçi'ne gelip şöyle dediler: Şarap ve kumar hakkında bir hüküm verdik, çünkü bunlar akli sağdır ve servetten yoksundur. İşte Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakaraya suresi, 219. ayet. Ayet [[passage/quran-2-219|2-219]].
 
-نزلت في عمر بن الخطاب ومعاذ بن جبل ونفر من الأنصار أتوا رسول الله- فقالوا: أفتنا في الخمر والميسر فإنهما مذهبة للعقل مسلبة للمال، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-219|Kur'an 2-219]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:219'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 2:219} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:219}

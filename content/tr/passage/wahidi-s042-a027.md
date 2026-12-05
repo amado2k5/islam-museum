@@ -2,17 +2,17 @@
 id: passage/wahidi-s042-a027
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s042-a027.md}
 ---
 
-## Summary
-ash-Shura 42:27 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve Allah hizmetkarlarına erzak yaysaydı, onlar topraklarda günah işlerdi" — Bu konuda El-Vahidi'nin "Esbab Nuzul el-Kur'an" adlı eserinde şöyle yer alır:
 
-The verse, in al-Wahidi's heading: «ولو بسط الله الرزق لعباده لبغوا في الأرض».
+Bu, Sufe halkından dünyanın genişliği ve zenginliği isteyen bir halk hakkında vahyedilmiştir. Khabbab ibn al-Artt şöyle dedi: Bu ayet bizim hakkımızda indirildi ve biz Kurayza ile Nadir'in zenginliğine baktık ve onu arzuladık, Allah da bu ayeti indirdi. Dedi ki: Ebu Osman el-Muadhdin bize şöyle dedi: Ebu Muhammed bin Muadh bize şöyle dedi: El-Hüseyin bin Hasan ibn Harb bize şöyle dedi: İbn el-Mubarek bize şöyle dedi: Hayvah bize şöyle dedi: Ebu Hani el-Khawlani bana Amr bin Haris'in şöyle dediğini söyledi: Bu ayet sadece sifatlar hakkındadır: {Eğer Allah hizmetkarlarına erzak verseydi, onlar yeryüzünde günah işlerdi, ama O bunu istediği oranında gönderir} çünkü onlar dediler: Keşke dünyamız olsaydı, dünyayı dilerlerdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Ash-Şura Suresi, 27. ayet. Ayet [[passage/quran-42-27|42-27]].
 
-نزلت في قوم من أهل الصفة تمنوا سعة الدنيا والغنى. قال خباب بن الأرت: فينا نزلت هذه الآية، وذلك أنا نظرنا إلى أموال قريظة والنضير فتمنيناها، فأنزل الله هذه الآية. قال: أخبرنا أبو عثمان المؤذن قال: أخبرنا أبو علي الفقيه قال: أخبرنا أبو محمد بن معاذ قال: أخبرنا الحسين بن الحسن بن حرب قال: أخبرنا ابن المبارك قال: أخبرنا حيوة قال: أخبرني أبو هانئ الخولاني أنه سمع عمرو بن حريث يقول: إنما نزلت هذه الآية في أصحاب الصفة: {ولو بسط الله الرزق لعباده لبغوا في الأرض ولكن ينزل بقدر ما يشاء} وذلك أنهم قالوا: لو أن لنا الدنيا، فتمنوا الدنيا.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-42-27|Kur'an 42-27]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtlarında 42:27'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 42:27} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 42:27}

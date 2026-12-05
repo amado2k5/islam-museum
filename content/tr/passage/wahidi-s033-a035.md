@@ -2,17 +2,17 @@
 id: passage/wahidi-s033-a035
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s033-a035.md}
 ---
 
-## Summary
-al-Ahzab 33:35 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Gerçekten de, Müslüman erkekler ve kadınlar" — Bu konuda Al-Wahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde yer almaktadır:
 
-The verse, in al-Wahidi's heading: «إن المسلمين والمسلمات».
+Muqatil ibn Hayyan şöyle dedi: Duydum ki Asma bint Umays, kocası Ja'far ibn Ebi Talib ile Habeşistan'dan döndüğünde, Peygamber'in eşlerine girip sormuş: Kur'an'dan bize bir şey indirildi mi? Onlar hayır dediler. Bunun üzerine Peygamber'e geldi ve dedi ki: Ey Allah'ın Resulü, kadınlar hayal kırıklığı ve kayıp içindedir. O dedi ki: "Peki ya bu?" Kadın dedi ki: Çünkü onlar erkekler gibi iyi bir şekilde anılmazlar. Sonra Allah vahyetti: {Gerçekten Müslüman erkekler ve kadınlar} ve benzeri. Qatadah dedi ki: Allah Peygamber'in eşlerinden bahsettiğinde, Müslüman kadınlar onların üstüne girdi ve dediler ki: Sen bahsettin ama bahsetmediniz, aramızda iyi bir şey olsaydı, biz de bizi anardık. Sonra Allah vahyetti: {Gerçekten Müslüman erkekler ve kadınlar}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Ahzab Suresi, 35. ayet. Ayet [[passage/quran-33-35|33-35]].
 
-قال مقاتل بن حيان: بلغني أن أسماء بنت عميس لما رجعت من الحبشة معها زوجها جعفر بن أبي طالب دخلت على نساء النبي- فقالت: هل نزل فينا شيء من القرآن؟ قلن لا، فأتت النبي- فقالت: يا رسول الله إن النساء لفي خيبة وخسار، قال: "ومم ذلك؟ " قالت: لأنهن لا يذكرن بالخير كما يذكر الرجال، فأنزل الله: {إن المسلمين والمسلمات} إلى آخرها. وقال قتادة لما ذكر الله أزواج النبي- دخل نساء من المسلمات عليهن فقلن: ذكرتن ولم نذكر، ولو كان فينا خير لذكرنا، فأنزل الله: {إن المسلمين والمسلمات}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-33-35|Kur'an 33-35]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 33:35'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 33:35} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 33:35}

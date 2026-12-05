@@ -2,17 +2,17 @@
 id: passage/wahidi-s033-a050
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s033-a050.md}
 ---
 
-## Summary
-al-Ahzab 33:1 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ey Peygamber, Allah'tan kork ve kâfirlere ve münafıklara itaat etme" — Bu konuda El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde yer alır:
 
-The verse, in al-Wahidi's heading: «يا أيها النبي اتق الله ولا تطع الكافرين والمنافقين».
+{1}. Ebu Sufyan, İkrime ibn Ebi Cahl ve Ebu el-A'war hakkında vahyedildi. Amr bin Sufyan el-Sulemi, Uhud savaşından sonra Medine'ye geldi. Abdullah ibn Ubeyy'nin yanında kaldılar ve Peygamber onlara kendisiyle konuşmaları şartıyla güvenlik sağladı. Abdullah ibn Sa'd ibn Ebi Sarh ve Tu'mah ibn Abeirak onlarla birlikte Peygamber'e—Ömer ibn el-Hattab ile birlikte—şöyle dediler: Tanrılarımız Al-Lat, Al-Uzza ve Manat'tan bahsetmeyi reddedin; ve şöyle dersiniz: Onlar kendilerine ibadet edenlere aracılık ve fayda sağlar. Size ve Rabbinize sesleniyoruz. Onların sözleri Peygamber için zordu, bu yüzden Ömer bin Hattab dedi ki: Ey Allah'ın Elçisi, onları öldürmemize izin verin. Ömer dedi ki: Onlara güvenlik sağladım. Ömer dedi ki: Allah'ın laneti ve öfkesiyle çıkın. Allah'ın Elçisi Ömer'e onları Medine'den kovmasını emretti ve Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Ahzab Suresi, 1. ayet. Ayet [[passage/quran-33-1|33-1]].
 
-{1}. نزلت في أبي سفيان وعكرمة بن أبي جهل وأبي الأعور عمرو بن سفيان السلمي قدموا المدينة بعد قتال أحد، فنزلوا على عبد الله بن أبي، وقد أعطاهم النبي الله- الأمان على أن يكلموه، فقام معهم عبد الله بن سعد بن أبي سرح وطعمة بن أبيرق، فقالوا للنبي- وعنده عمر بن الخطاب: ارفض ذكر آلهتنا اللات والعزى ومناة، وقل إن لها شفاعة ومنفعة لمن عبدها وندعك وربك، فشق على النبي- قولهم، فقال عمر بن الخطاب- إئذن لنا يا رسول الله في قتلهم، فقال: إني قد أعطيتهم الأمان، فقال عمر: اخرجوا في لعنة الله وغضبه، فأمر رسول الله- عمر أن يخرجهم من المدينة، فأنزل الله- هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-33-1|Kur'an 33-1]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 33:1'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 33:1} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 33:1}

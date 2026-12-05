@@ -2,17 +2,17 @@
 id: passage/wahidi-s007-a188
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s007-a188.md}
 ---
 
-## Summary
-al-A'raf 7:188 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Deyin, kendime ne fayda ne zarar verecek gücüm var" — El-Vahidi'nin "Kur'an'ın Vahiy Nedenleri" adlı eserinde bu yer hakkında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «قل لا أملك لنفسي نفعا ولا ضرا».
+El-Kalbi dedi ki: Mekke halkı dedi ki: Ey Muhammed, Rabbin ucuz fiyatı sana söylemez mi, fiyat çok pahalı olmadan önce satın alıp kazanç elde edersin? Ve toprak hakkında kuruyup sonra verimli olana bırakmak istiyor? Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Suresi Al-A'raf, ayet 188. Ayet [[passage/quran-7-188|7-188]].
 
-قال الكلبي: إن أهل مكة قالوا: يا محمد ألا يخبرك ربك بالسعر الرخيص قبل أن يغلو فتشري فتربح؟ وبالأرض التي يريد أن تجدب فترحل عنها إلى ما قد أخصب؟ فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-7-188|Kur'an 7-188]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 7:188'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 7:188} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 7:188}

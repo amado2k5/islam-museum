@@ -2,17 +2,17 @@
 id: passage/wahidi-s039-a018
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s039-a018.md}
 ---
 
-## Summary
-az-Zumar 39:18 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Sözü dinleyen ve en iyisini takip eden kullarıma müjde ver" — bu söz El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde yer alır:
 
-The verse, in al-Wahidi's heading: «فبشر عبادي الذين يستمعون القول فيتبعون أحسنه».
+Ata, İbn Abbas'tan şöyle dedi: Ebu Bekir el-Siddik Peygamber'e inandı ve ona iman etti. Osman, Abdurrahman ibn Awf, Talha, Al-Zubayr, Sa'id ibn Zayd ve Sa'd ibn Ebi Wakkas gelip ona sordular. Onlara inancını bildirdi ve onlar da inandı. Onlar hakkında şu şey vahyedildi: {O halde sözü dinleyenlerin hizmetkarlarına müjdeler verin}. Dedi ki: Ebu Bekir'den demek istedi: {Böylece en iyisini takip ederler}.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Suresi Az-Zumar, 18. ayet. Ayet [[passage/quran-39-18|39-18]].
 
-قال عطاء، عن ابن عباس: إن أبا بكر الصديق- آمن بالنبي - وصدقه، فجاء عثمان وعبد الرحمن بن عوف وطلحة والزبير وسعيد بن زيد وسعد بن أبي وقاص فسألوه، فأخبرهم بإيمانه فآمنوا، ونزلت فيهم: {فبشر عباد الذين يستمعون القول} قال: يريد من أبي بكر {فيتبعون أحسنه}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-39-18|Kur'an 39-18]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 39:18'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 39:18} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 39:18}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a006
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s004-a006.md}
 ---
 
-## Summary
-an-Nisa 4:6 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ve yetimleri sına" — bu yer Al-Wahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde yer alır:
 
-The verse, in al-Wahidi's heading: «وابتلوا اليتامى».
+Tebit ibn Rifa'ah ve amcası hakkında vahyedilmiştir, çünkü Rifa'ah gençken oğlunu Tebit'i bırakarak ölmüştür. Tebit'in amcası Peygamber'e gelip dedi ki: Yeğenim kucağımda yetimdir, onun servetinden bana ne halal ve parasını ne zaman ödeyeceğim? Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], An-Nisa Suresi, 6. ayet. Ayet [[passage/quran-4-6|4-6]].
 
-نزلت في ثابت بن رفاعة وفي عمه، وذلك أن رفاعة توفي وترك ابنه ثابتا وهو صغير، فأتى عم ثابت إلى النبي- فقال: إن ابن أخي يتيم في حجري، فما يحل لي من ماله، ومتى أدفع إليه ماله؟ فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-4-6|Kur'an 4-6]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kronikler 4:6'da geçer. {cite:asbab-nuzul-wahidi-shamela-11314 4:6} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 4:6}

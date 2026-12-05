@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a195
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s003-a195.md}
 ---
 
-## Summary
-Al 'Imran 3:195 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Böylece Rableri onlara karşılık verdi" — Bu, Al-Wahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde buradan yer alır:
 
-The verse, in al-Wahidi's heading: «فاستجاب لهم ربهم».
+İsmayıl ibn İbrahim el-Nasrabadhi bize şöyle dedi: Ebu Emr İsmail ibn Nucayd bize şöyle dedi: Cefer ibn Muhammed ibn Suwar bize şöyle dedi: Qutaybah ibn Sa'id, Sufyan'dan, Amr ibn Dinar'dan, Üm Salamah'ın soyundan bir adam olan Salamah ibn Ömer bin Ebi Salamah'tan şöyle dedi: Ey Allah'ın Elçisi, Allah'ın Hicret'te kadınlardan hiç bahsettiğini duymuyorum. Allah vahyetti: {Ve Rableri onlara şöyle cevap verdi: 'Aranızdaki hiçbir işçinin, kadın ya da erkek olsun, kaybolmasına izin vermeyeceğim.'} Ayet. El-Hakim Ebu Abdullah tarafından Sahih'inde, Ebu Av Muhammed bin Ahmed ibn Mahan, Muhammed bin Ali ibn Zayd, Sufyan'dan Ya'qub bin Humayd'den rivayet edilmiştir.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Suresi İmran Suresi, 195. ayet. Ayet [[passage/quran-3-195|3-195]].
 
-أخبرنا إسماعيل بن إبراهيم النصراباذي قال: أخبرنا أبو عمرو إسماعيل بن نجيد قال: حدثنا جعفر بن محمد بن سوار قال: أخبرنا قتيبة بن سعيد، عن سفيان، عن عمرو بن دينار، عن سلمة بن عمر ابن أبي سلمة، رجل من ولد أم سلمة قال: قالت أم سلمة: يا رسول الله لا أسمع الله ذكر النساء في الهجرة بشيء، فأنزل الله: {فاستجاب لهم ربهم أني لا أضيع عمل عامل منكم من ذكر أو أنثى} الآية. رواه الحاكم أبو عبد الله في صحيحه، عن أبي عون محمد بن أحمد بن ماهان، عن محمد بن علي بن زيد، عن يعقوب بن حميد عن سفيان.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-3-195|Kur'an 3-195]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 3:195'te yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 3:195} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 3:195}

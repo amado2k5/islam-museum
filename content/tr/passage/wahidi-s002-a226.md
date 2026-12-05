@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a226
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a226.md}
 ---
 
-## Summary
-al-Baqara 2:226 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Eşlerinden ayrılanlar için" — Bu konuda El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «للذين يؤلون من نسائهم».
+Muhammed ibn Musa ibn el-Fadl bize şöyle dedi: İbrahim ibn Marzuq bize şöyle dedi: Müslüman ibn İbrahim bize şöyle dedi: Müslüman ibn İbrahim bize şöyle dedi: El-Harit ibn Ubeyd bize şöyle dedi: Emir el-Ahval, İbn Abbas'tan 'Ata'dan rivayet etmiştir: İslam öncesi dönemde insanların ila'sı bir yıl iki yıl veya daha fazlaydı, bu yüzden Allah'ın zamanı dört aydı. Dört aydan az olan ila' sayılmaz. Seyid ibn Musayyib şöyle dedi: Ilaa cahil halkının zararlarından biriydi. Bir adam ne kadını istemez ne de başka bir kadınla evlenmeyi sevmez, bu yüzden ona asla yaklaşmayacağına yemin eder ve onu ne anne ne de koca olarak bırakır. Allah bir erkeğin bir kadına olan değerini dört ay olarak belirledi ve Allah vahyetti: {Eşlerine emanet edenler için} (ayet).
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakarah suresi, 226. ayet. Ayet [[passage/quran-2-226|2-226]].
 
-أخبرنا محمد بن موسى بن الفضل قال: حدثنا محمد بن يعقوب قال: حدثنا إبراهيم بن مرزوق قال: حدثنا مسلم بن إبراهيم قال: حدثنا الحارث بن عبيد قال: حدثنا عامر الأحول عن عطاء عن ابن عباس قال: كان إيلاء أهل الجاهلية السنة والسنتين وأكثر من ذلك، فوقت الله أربعة أشهر، فمن كان إيلاؤه أقل من أربعة أشهر فليس بإيلاء، وقال سعيد بن المسيب: كان الإيلاء من ضرار أهل الجاهلية، كان الرجل لا يريد المرأة ولا يحب أن يتزوجها غيره فيحلف أن لا يقربها أبدا، وكان يتركها كذلك لا أيما ولا ذات بعل، فجعل الله الأجل الذي يعلم به ما عند الرجل في المرأة أربعة أشهر وأنزل الله: {للذين يؤلون من نسائهم} الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-226|Kur'an 2-226]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:226'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 2:226} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:226}

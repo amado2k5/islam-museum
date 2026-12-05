@@ -2,17 +2,17 @@
 id: passage/wahidi-s029-a010
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s029-a010.md}
 ---
 
-## Summary
-al-'Ankabut 29:10 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ve halkın arasında, 'Allah'a inanıyoruz' diyen vardır" — bu konuda Al-Wahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde yer alır:
 
-The verse, in al-Wahidi's heading: «ومن الناس من يقول آمنا بالله».
+Mücahid şöyle dedi: Dilleriyle iman edenler hakkında indirilmiştir, ancak Allah'tan bir sınav ve felaket geldiğinde sınanırlar. El-Dahhak şöyle dedi: Mekke'de iman eden bazı münafıklar hakkında vahyedildi ve zarar gördüklerinde çürgeden döndüler. İkrime İbn Abbas'tan şöyle der: Müminler hakkında vahyedildi; onlar Badr'a götürdü ve onlar dinden döndü, onlar hakkında vahyedildi: {Gerçekten de meleklerin aldığı kişiler kendilerine kötü davrananlardır} (ayet).
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Ankabut Suresi, 10. ayet. Ayet [[passage/quran-29-10|29-10]].
 
-قال مجاهد: نزلت في أناس كانوا يؤمنون بألسنتهم، فإذا أصابهم بلاء من الله ومصيبة في أنفسهم افتتنوا. وقال الضحاك: نزلت في أناس من المنافقين بمكة كانوا يؤمنون، فإذا أوذوا رجعوا إلى الشرك. وقال عكرمة عن ابن عباس: نزلت في المؤمنين الذين أخرجهم المشركون إلى بدر فارتدوا وهم الذين نزلت فيهم: {إن الذين توفاهم الملائكة ظالمي أنفسهم} الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-29-10|Kur'an 29-10]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı Kayıtlar 29:10'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 29:10} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 29:10}

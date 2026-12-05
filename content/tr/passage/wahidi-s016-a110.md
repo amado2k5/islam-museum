@@ -2,17 +2,17 @@
 id: passage/wahidi-s016-a110
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s016-a110.md}
 ---
 
-## Summary
-an-Nahl 16:110 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "O zaman Rabbiniz, sınandıktan sonra göç edenler içindir" — ve bu konuda Al-Wahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «ثم إن ربك للذين هاجروا من بعد ما فتنوا».
+. Katada şöyle dedi: Bize şöyle denildi: Allah bu ayetten önce Mekke halkının İslam'larını kabul etmeyeceklerini vahyettiğinde, Medine halkı bunu Mekke'den gelen yoldaşlarına yazdı. O ayet onlara geldiğinde ayrıldılar, fakat müşrikler peşlerinden gelip onları geri çevirdiler. Vahiy edildi: {Halk 'İnanın' diye terk edilip test etmeyeceklerini düşünmemiş miydim?? Onlara bunu yazdılar ve birbirleriyle bağlılık yemini ettiler. Mekke'den gelen müşrikləri onlara yetiştiyse, kurtulunca ve Allah'a katılana kadar onlarla savaştılar. Yola çıkanlar onlara yetişti ve savaştılar. Bazıları öldürüldü, bazıları kurtuldu. Sonra Allah vahyetti: {Sonra Rabbin, sınavdan sonra göç edenler, mücadele eden ve sabırlı olanlar içindir}.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], En-Nahl suresi, 110. ayet. Ayet [[passage/quran-16-110|16-110]].
 
-. قال قتادة: ذكر لنا أنه لما أنزل الله قبل هذه الآية أن أهل مكة لا يقبل منهم إسلامهم حتى يهاجروا كتب بها أهل المدينة إلى أصحابهم من أهل مكة، فلما جاءهم ذلك خرجوا فلحقهم المشركون فردوهم، فنزلت: {الم أحسب الناس أن يتركوا أن يقولوا آمنا وهم لا يفتنون} كتبوا بها إليهم فتبايعوا بينهم على أن يخرجوا، فإن لحقهم المشركون من أهل مكة قاتلوهم حتى ينجوا ويلحقوا بالله، فأدركهم المشركون فقاتلوهم، فمنهم من قتل ومنهم من نجا، فأنزل الله- {ثم إن ربك للذين هاجروا من بعد ما فتنوا ثم جاهدوا وصبروا}.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-16-110|Kur'an 16-110]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlarında 16:110'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 16:110} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 16:110}

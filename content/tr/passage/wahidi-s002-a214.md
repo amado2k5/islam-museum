@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a214
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a214.md}
 ---
 
-## Summary
-al-Baqara 2:214 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Yoksa cennete gireceğini mi sandınız?" — Bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde şöyle belirtilir:
 
-The verse, in al-Wahidi's heading: «أم حسبتم أن تدخلوا الجنة».
+Katadah ve El-Suddi şöyle demiştir: Bu ayet, Müslümanların zorluk, sıkıntı, sıcaklık, korku, soğuk, fakir yaşam ve çeşitli zararlarla uğraştığı Siper Savaşı sırasında indirilmiştir. Allah'ın dediği gibi: {Ve kalpler boğaza kadar ulaştı}. Ata şöyle dedi: Allah'ın Resulu ve sahabeleri Medine'ye girdiğinde, parasız ayrıldılar, evlerini ve mallarını Allah'ın ve O'nun Resami'nin rizasını tercih ederek müşriklerin eline bıraktılar. Yahudiler Allah'ın Elçisine düşmanlık gösterdiler ve zengin münafıklardan oluşan bir grup yakaladılar. Allah kalplerini temizlemek için vahyetti: {Düşündün mü}?
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakkara suresi, 214. ayet. Ayet [[passage/quran-2-214|2-214]].
 
-قال قتادة والسدي: نزلت هذه الآية في غزوة الخندق حين أصاب المسلمين ما أصابهم من الجهد والشدة والحر والخوف والبرد وسوء العيش وأنواع الأذى، وكان كما قال الله: {وبلغت القلوب الحناجر} وقال عطاء: لما دخل رسول الله- وأصحابه المدينة اشتد الضر عليهم، بأنهم خرجوا بلا مال وتركوا ديارهم وأموالهم بأيدي المشركين، وآثروا رضا الله ورسوله، وأظهرت اليهود العداوة لرسول الله- وأسر قوم من الأغنياء النفاق، فأنزل الله تطييبا لقلوبهم {أم حسبتم} الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-214|Kur'an 2-214]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:214'te yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 2:214} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:214}

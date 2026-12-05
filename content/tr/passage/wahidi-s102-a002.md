@@ -2,17 +2,17 @@
 id: passage/wahidi-s102-a002
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s102-a002.md}
 ---
 
-## Summary
-at-Takathur 102:2 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Mezarları ziyaret edene kadar çoğalmaya daldınız" — bu konuda El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «ألهاكم التكاثر حتى زرتم المقابر».
+Muqatil ve El-Kalbi şöyle dediler: Kureyş'in iki mahallesinde vahyedildi: Banu Abd Manaf ve Banu Sahm, aralarında bir tartışma vardı, bu yüzden reisler ve soylular kimin daha büyük olduğu için kavga ettiler. Banu Abd Manaf dedi ki: Biz daha asil, onurlu ve sayıca daha fazlayız. Banu Sahm de aynı şeyi söyledi, ama Banu Abd Manaf sayısı arttı. Sonra dediler ki: Ölülerimizi mezarları ziyaret edene kadar sayıyoruz. Ölülerini saydılar ve Banu Sahm arttı çünkü İslam öncesi çağda sayıca daha fazlaydılar. Katadah şöyle dedi: Yahudiler hakkında vahyedildi, onlar şöyle dediler: Biz falancının oğullarından daha fazlayız, falancının oğulları falancının oğullarından daha fazlayız. Bu onları yanlışlıkla ölene kadar oyaladı.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Tekathur Suresi, 2. ayet. Ayet [[passage/quran-102-2|102-2]].
 
-قال مقاتل والكلبي: نزلت في حيين من قريش: بني عبد مناف وبني سهم كان بينهم لحاء فتعاند السادة والأشراف أيهم أكثر، فقال بنو عبد مناف: نحن أكثر سيدا وأعز عزيزا وأعظم نفرا، وقال بنو سهم مثل ذلك، فكثرهم بنو عبد مناف، ثم قالوا: نعد موتانا حتى زاروا القبور، فعدوا موتاهم فكثرهم بنو سهم، لأنهم كانوا أكثر عددا في الجاهلية. وقال قتادة: نزلت في اليهود، قالوا: نحن أكثر من بني فلان وبنو فلان أكثر من بني فلان، ألهاهم ذلك حتى ماتوا ضلالا.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-102-2|Kur'an 102-2]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans onun kayıtları 102:2'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 102:2} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 102:2}
