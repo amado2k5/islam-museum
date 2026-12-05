@@ -100,12 +100,10 @@ class Canned:
             name = re.search(r"Name as printed: (.*)", prompt).group(1).strip()
             return json.dumps(self.links.get(name, {"decision": "new", "reason": "no candidate fits"}), ensure_ascii=False), 1.0, 5
         if "You write sentences for a museum" in prompt:
-            ar = "museum of Islam in Arabic" in prompt
+            if "museum of Islam in Arabic" not in prompt:
+                raise AssertionError("a box drafted in a language other than Arabic: " + prompt[:90])
             claims = re.findall(r"F(\d+)\. CLAIM: (.*)", prompt)
-            if ar:
-                sents = [{"fact": int(i), "text": "يذكر المصدر أن %s وفق ما ورد في الكتاب" % c} for i, c in claims]
-            else:
-                sents = [{"fact": int(i), "text": "The source reports the %s fact about this person" % ["first", "second", "third", "fourth"][int(i) - 1]} for i, c in claims]
+            sents = [{"fact": int(i), "text": "يذكر المصدر أن %s وفق ما ورد في الكتاب" % c} for i, c in claims]
             return json.dumps({"sentences": sents}), 1.0, 20
         if "You are checking sentences" in prompt:
             out = []
@@ -186,9 +184,8 @@ class TestGates(unittest.TestCase):
         for t, lang, why in [("قصير", "ar", "sentence_length"), ("يذكر المصدر أنه ولد سنة 201 في العراق", "ar", "number_not_in_fact"),
                              ("يجب على الناس أن يعرفوا أنه ولد سنة 200", "ar", "ruling_in_museum_voice"),
                              ("يذكر المصدر Baghdad أنه ولد سنة 200", "ar", "latin_in_arabic"),
-                             ("The source says he was born in 200 and he must be remembered", "en", "ruling_in_museum_voice"),
-                             ("I read that he was born in 200 in Iraq today", "en", "first_person"),
-                             ("The source says he was born in 200 ... in Iraq", "en", "ellipsis_or_todo"),
+                             ("يذكر المصدر أنه ولد سنة 200 ... في العراق", "ar", "ellipsis_or_todo"),
+                             ("سمعت أنه ولد سنة 200 في العراق وتوفي فيها", "ar", "first_person"),
                              ("ولد في بغداد سنة 200 وتوفي بها ودفن فيها وسمع من الشيوخ كثيرا وروى عنهم الحديث", "ar", "copies_the_quote")]:
             self.assertEqual(M.gate_sentence(t, lang, c, "ولد في بغداد سنة 200 وتوفي بها ودفن فيها وسمع من الشيوخ كثيرا وروى عنهم الحديث" if why == "copies_the_quote" else q), why, t)
 
@@ -281,7 +278,8 @@ class TestLocalBook(unittest.TestCase):
         self.assertEqual((f["windows"], f["entities_extracted"], f["facts_extracted"], f["facts_gate_pass"]), (1, 4, 9, 9))
         self.assertEqual((f["link_match"], f["link_ambiguous"], f["link_new"]), (2, 1, 1))
         self.assertEqual((f["entities_not_thin"], f["entities_to_draft"], f["entities_ready"]), (1, 1, 1))
-        self.assertEqual((f["sentences_drafted_ar"], f["sentences_xcheck_pass_ar"], f["sentences_xcheck_pass_en"]), (3, 2, 3))
+        self.assertEqual((f["sentences_drafted_ar"], f["sentences_gate_pass_ar"], f["sentences_xcheck_pass_ar"]), (3, 3, 2))
+        self.assertFalse([k for k in f if k.endswith("_en")])        # nothing is drafted or cross-checked in English
 
     def test_crosscheck_drops_never_rewrites(self):
         w = json.load(open(os.path.join(os.environ["BRIDGE"], "from-%s" % BOX, "mine", "fakebook", "w00001.json"), encoding="utf8"))
@@ -292,25 +290,26 @@ class TestLocalBook(unittest.TestCase):
         e = w["entities"][0]
         self.assertEqual([s["n"] for s in e["ar"]], [1, 2])          # sentence 3 is gone; the survivors are untouched model text
         self.assertTrue(all(s["text"].startswith("يذكر المصدر أن") for s in e["ar"]))
-        self.assertEqual(len(e["en"]), 3)
+        self.assertNotIn("en", e)
         self.assertEqual(len(w["questions"]), 1)
         self.assertEqual(w["questions"][0]["entity"], "خالد بن سعيد")
 
     def test_packet_layout(self):
         pkt = os.path.join(os.environ["BRIDGE"], "from-%s" % BOX, "packets", "vastminer-fakebook-1")
         man = open(os.path.join(pkt, "manifest.yaml"), encoding="utf8").read()
-        for k in ("id: vastminer-fakebook-1", "stage: drafting", "entities: [\"person/ahmad-ibn-ali\"]", "new_entities: []", "base_commit: \"abc123\"", "canary:"):
+        for k in ("id: vastminer-fakebook-1", "stage: drafting", "entities: [\"person/ahmad-ibn-ali\"]", "new_entities: []", "languages: [ar]", "translation_debt:", "\"fr\": \"queued\"", "base_commit: \"abc123\"", "canary:"):
             self.assertIn(k, man)
         rows = [l.split("\t") for l in open(os.path.join(pkt, "verification/items.tsv"), encoding="utf8").read().splitlines()]
-        self.assertEqual(len(rows), 5)                                # 2 Arabic + 3 English sentences
+        self.assertEqual(len(rows), 2)                                # Arabic sentences only
         self.assertTrue(all(len(r) == 4 and "Fake Author, Fake Book, p. 1" in r[3] for r in rows))
         fun = json.load(open(os.path.join(pkt, "verification/funnel.json")))
         self.assertEqual(fun["funnel"]["entities_packed"], 1)
-        self.assertEqual(fun["funnel"]["sentences_packed"], 5)
+        self.assertEqual(fun["funnel"]["sentences_packed"], 2)
+        self.assertFalse(os.path.exists(os.path.join(pkt, "files/content/en")))
         self.assertIn("xcheck_ar: xcheck_unsupported", fun["drops"])
 
     def test_packet_size_limit(self):
-        recs = {"person/p%d" % i: [{"record": "person/p%d" % i, "ar": [], "en": []}] for i in range(30)}
+        recs = {"person/p%d" % i: [{"record": "person/p%d" % i, "ar": []}] for i in range(30)}
         results = [{"id": "w%d" % i, "window": i, "entities": [{"record": "person/p%d" % i}]} for i in range(30)]
         self.assertEqual(M.PACKET_MAX, 25)
         self.assertGreater(len(recs), M.PACKET_MAX)
@@ -489,6 +488,36 @@ class TestShippedWindowAndMacSide(unittest.TestCase):
         self.assertTrue(ar.startswith("---\nid: person/ahmad-ibn-ali\nlang: ar\n---\nفقيه بغدادي."))   # the thin page is kept, new sections after it
         self.assertIn("## التعريف", ar)
         self.assertIn("sources: [source/old, source/fakebook]", open(os.path.join(p, "files/data/person/ahmad-ibn-ali.yaml"), encoding="utf8").read())
+        self.assertFalse(os.path.exists(os.path.join(p, "files/content/en")))      # no English text is produced by the miner
+        self.assertFalse([f for f in os.listdir(os.path.join(p, "files/content")) if f != "ar"])
+
+    def test_ingest_writes_translation_queue_rows(self):
+        self.test_ingest_regate_appends_prose_and_source()
+        q = V.QUEUE_DIR()
+        for lang in ("ur", "tr", "id", "en"):
+            rows = [l.split("\t") for l in open(os.path.join(q, lang + ".tsv"), encoding="utf8").read().splitlines()]
+            self.assertEqual(rows[0], V.QUEUE_HEAD.split("\t"))
+            r = [x for x in rows if x[3] == "ahmad-ibn-ali"]
+            self.assertEqual(len(r), 1)                       # one row per page per language, no duplicate on a second ingest
+            self.assertEqual(r[0][1:3], ["A-prose", "person"])
+            self.assertEqual((r[0][5], r[0][6]), ("content/ar/person/ahmad-ibn-ali.md", "content/%s/person/ahmad-ibn-ali.md" % lang))   # Arabic pivot
+            self.assertEqual(r[0][4], "missing")
+            self.assertGreater(int(r[0][7]), 0)
+        for lang in ("fr", "es"):
+            self.assertFalse(os.path.exists(os.path.join(q, lang + ".tsv")) and "ahmad-ibn-ali" in open(os.path.join(q, lang + ".tsv"), encoding="utf8").read())
+        pend = open(V.pending_path(), encoding="utf8").read().splitlines()
+        self.assertEqual(sorted(l.split("\t")[0] for l in pend if "ahmad-ibn-ali" in l), ["es", "fr"])
+        V.ingest([BOX], self.repo)                            # idempotent
+        self.assertEqual(sum(1 for l in open(os.path.join(q, "ur.tsv"), encoding="utf8") if "\tahmad-ibn-ali\t" in l), 1)
+        # French and Spanish only after the English page exists
+        self.assertEqual(V.release_fr_es(self.repo), {})
+        en = os.path.join(self.repo, "content", "en", "person", "ahmad-ibn-ali.md")
+        os.makedirs(os.path.dirname(en), exist_ok=True)
+        open(en, "w", encoding="utf8").write("---\nid: person/ahmad-ibn-ali\n---\nEnglish page.\n")
+        self.assertEqual(V.release_fr_es(self.repo), {"fr": 1, "es": 1})
+        row = [l.split("\t") for l in open(os.path.join(q, "fr.tsv"), encoding="utf8").read().splitlines() if "ahmad-ibn-ali" in l][0]
+        self.assertEqual((row[5], row[6]), ("content/en/person/ahmad-ibn-ali.md", "content/fr/person/ahmad-ibn-ali.md"))   # English pivot
+        self.assertEqual(V.release_fr_es(self.repo), {})
 
     def test_regate_removes_an_entity_whose_quote_is_not_in_the_book(self):
         p = os.path.join(ROOT, "mac", "bad", "vastminer-fakebook-9")
