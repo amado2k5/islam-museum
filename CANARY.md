@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- The founder's Mac joins the mining fleet as a sixth miner, `mac1`: the fleet sync now carries its orders and results, so the same autonomous miner runs on local models beside the five rented machines.
 - The mining design records the containment for oversized windows: preserve them for splitting, keep other windows moving and refuse packets above 25 entities.
 - New mined work identifiers include their author’s identity, preventing different poets’ identically titled collections from receiving the same ID across workers.
 - The relation audit now distinguishes supported candidates from emitted edges in saved worker output and records the oversized-window assembly limitation.
