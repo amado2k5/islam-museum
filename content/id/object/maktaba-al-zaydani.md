@@ -2,9 +2,15 @@
 id: object/maktaba-al-zaydani
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/object/maktaba-al-zaydani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/object/maktaba-al-zaydani.md}
 ---
+## Ikhtisar
+'Perpustakaan Zaydan' (Perpustakaan Zaydan) adalah kumpulan manuskrip yang awalnya milik Sultan Saadi Zaydan bin Ahmad al-Maghribi, dan diambil oleh bajak laut Spanyol di perairan Atlantik lepas pantai Maroko pada tahun 1612, dan hingga kini masih disimpan di Perpustakaan Kerajaan Biara San Lorenzo de Escorial {cite:enwiki-zaydani-library}. Perpustakaan Kerajaan mencatat bahwa koleksi tersebut — "perpustakaan manuskrip Arab yang melimpah milik Sultan Maroko Moulay Zaydan" — disita oleh kapal-kapal Louis Fajardo di dekat Agadir pada tahun 1612 dan disimpan di Escorial pada tahun 1614, dengan volume mendekati 4.000 {cite:rbme-historia}.
 
-## Ringkasan
-Perpustakaan Sultan Maroko, Moulay Zidane, yang disita oleh bajak laut dan disimpan di Escorial; ribuan manuskrip Maroko di Spanyol. {cite:wikidata}
+## Deskripsi
+Perpustakaan ini terdiri dari karya-karya dari perpustakaan pribadi Sultan Zidan bin Ahmad, ayahnya Sultan Ahmed al-Mansur, saudaranya Sheikh al-Ma'sum, dan Abu Faris, dalam bidang yang meliputi surat-surat dalam bahasa Turki, Persia, Latin, dan bahasa lainnya {cite:enwiki-zaydani-library}. Selama pemberontakan Ahmad ibn Abi Mahli, Sultan Zaydan melarikan diri dari Marrakech ke Agadir dan menyewa kapal konsul Prancis Jean-Philippe de Castellan 'Notre-Dame de la Garde' untuk mengangkut barang-barangnya, termasuk sekitar 4.000 manuskrip; ketika tidak dibayar, ia berlayar ke Marseille, di mana kapalnya dicegat oleh skuadron empat kapal Spanyol dari armada Laksamana Luis Fajardo {cite:enwiki-zaydani-library}.
+
+## Latar Belakang
+Pada tahun 1671, kebakaran Escorial membakar dan membakar sebagian besar manuskrip; hanya sekitar 2.000 yang masih bertahan, yang hingga kini masih ada di perpustakaan Zaydanid. Saat tiba pada tahun 1612, katalog yang tepat disiapkan oleh Francisco de Gourmendi dan dilanjutkan oleh orientalis Skotlandia David Colville, namun kedua katalog tersebut tampaknya hilang dalam kebakaran {cite:enwiki-zaydani-library}. Setelah kebakaran, pemerintah Spanyol menunjuk Miguel Casceri sebagai penerjemah bahasa Timur di Perpustakaan Kerajaan; laporannya meletakkan dasar bagi studi Oriental di Spanyol dan menerbitkan Bibliotheca Arabico-Hispana Escurialensis (Volume I 1760, II 1770) {cite:enwiki-zaydani-library}. Sebuah makalah penelitian yang diterbitkan pada tahun 2025 di 'Anaquil de Estudios Arabis' meneliti manuskrip Al-Qur'an yang disimpan di Perpustakaan Kerajaan Escorial, meneliti kemungkinan hubungannya dengan Perpustakaan Kerajaan Saadia milik Moulay Zidane {cite:csic-arias-torres}. Buku-buku warisan Philip II masuk ke koleksi Escorial antara tahun 1602-1614, termasuk Perpustakaan Zaydan; penelitian Arias Torres (CSIC) tahun 2025 membagi manuskrip Al-Qur'an yang disimpan di Escorial menjadi lima kelompok dan meneliti kemungkinan hubungannya dengan Perpustakaan Kerajaan Saadi, termasuk dua manuskrip yang sebelumnya belum dikonfirmasi dengan asal-usul yang tidak diketahui {cite:csic-arias-torres}.

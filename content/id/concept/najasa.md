@@ -2,11 +2,31 @@
 id: concept/najasa
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-03, source: content/ar/concept/najasa.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/concept/najasa.md}
 ---
 ## Ringkasan
-Dalam kamus, ketidakmurnian adalah yang membuat sesuatu terkontaminasi kotoran. Syafi'i mendefinisikannya sebagai sesuatu yang menjijikkan yang mencegah doa berlaku jika tidak ada pengecualian; Maliki adalah atribut utama yang membuat doa menjadi tidak sah. Kemurnian adalah kebalikannya, dan 'isnijah' adalah cara untuk menghilangkannya dari kedua teks. Ketidakmurnian adalah nyata (contoh yang terlihat dan dapat dilepas) atau sah (keputusan hukum, dihilangkan melalui penyucian). Orang yang hidup dianggap murni di mata para ahli hukum. Mengenai orang yang telah meninggal, sebagian besar Hanafi percaya bahwa kematian membuat tubuh menjadi tidak murni dengan darah yang mengalir, sementara Maliki, Shafi'i, dan Hanbalis menganggapnya murni. Babi dianggap tidak murni menurut Hanafi, Shafi'i, dan Hanbali; anjing juga dianggap oleh Shafi'i; dan Maliki menganggap babi hidup sebagai suci. Bangkai tidak murni kecuali ikan dan belalang, disetujui banyak pihak, dan Maliki menganggap bangkai laut murni. Banyak cairan dan bagian (urin, kotoran, darah, nanah, muntah, sperma, air liur, dahak, susu, rennet, telur, wol, rambut, tulang, tanduk, kulit) diperlakukan dengan perbedaan rinci. Ketidakmurnian diklasifikasikan sebagai berat, ringan, atau sedang, dan banyak hal dimaafkan dalam praktiknya. Pemurnian wajib untuk tubuh, pakaian, dan tempat shalat; anak yang belum makan ditaburkan ke atas urinnya, dan urin seorang gadis dicuci. Syafi'i tidak mengizinkan penjualan barang najis; Hanafi mengizinkan beberapa penggunaan, sementara Maliki mengizinkan banyak penggunaan kecuali makanan untuk manusia, dan Hanbalis melarang banyak dari mereka. Perempuan yang tidak murni harus dicegah dari masjid, pembatalan Al-Qur'an, jalan, dan sumber air. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15495} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15496} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15497} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15500} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15503} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15507} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15511} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15515} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15520} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15523} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15527} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15531} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15535} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15538}
+Pendahuluan menyebutkan bahwa ketidakmurnian dalam bahasa berarti kotoran, dan jika sesuatu menjadi tidak murni, maka menjadi tidak murni dan ternoda oleh kotoran. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15495}
+Diatributkan kepada Shafi'i bahwa shalat didefinisikan sebagai 'kotor' yang menghalangi keabsahan shalat di mana tidak ada izin. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15495}
+Dikaitkan dengan Malikis bahwa ini adalah atribut hukum yang mewajibkan penjelasnya untuk mencegah izin berdoa di dalam atau selama doa tersebut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15495}
+Telah ditetapkan bahwa kesucian adalah titik masuk untuk ibadah yang hanya diperbolehkan, seperti shalat, mengelilingi jalan, dan menyentuh Al-Qur'an. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
 
-## Dalam Ensiklopedia Konten Islam
-Tabah mendefinisikan ketidakmurnian sebagai kotoran spesifik yang gendernya menghalangi doa, seperti urine, kotoran, dan darah, dan muncul pada tubuh, titik, dan pakaian. Tabah juga menyatakan bahwa standar dalam sesuatu adalah diperbolehkan dan murni, dan hidung serta keringat manusia murni, meskipun kotor. Ketidakmurnian dibagi menjadi tiga tingkatan. {cite:islamenc 114/20763}
+## Istinja (Pembersihan dengan Pemurnian Ritual) dan Apa yang Kotor
+Istinja didefinisikan dengan menghilangkan apa yang keluar dari kedua jalur dengan cara mencuci atau mengelap menggunakan batu. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+Dia membatasinya hanya untuk menghilangkan kotoran dari kedua jalur tersebut, bukan dari tubuh atau pakaian lainnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+Hafiyyah membagi benda-benda yang tidak murni menjadi tebal dan terang. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+Mereka menganggap apa pun yang keluar dari tubuh seseorang sebagai kental yang memerlukan wudhu atau ghusl. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+Mereka menganggap urin yang diencerkan adalah yang bisa dimakan, daging kuda, dan kotoran burung yang tidak bisa dimakan. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+Mereka memutuskan bahwa bagian dari tubuh mati yang padat yang tidak memiliki darah, seperti tanduk, tulang, gigi, kuku, rambut, wol, dan saraf, tidak murni karena mereka tidak mati. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15496}
+
+## Hewan dan manusia
+Mali berpendapat bahwa semua benda mati itu murni kecuali zat memabukkan, bahwa semua hewan itu murni, bahwa semua mayat itu tidak murni, bahwa cacing makanan itu murni, dan bahwa apa yang tidak memiliki jiwa cair tidak menjadi najis oleh kematian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15497}
+Syafi'i percaya bahwa setiap tempat hidup itu murni kecuali anjing, babi, dan cabangnya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15497}
+Para ahli hukum menentukan kemurnian seseorang yang masih hidup, baik Muslim maupun non-Muslim. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15500}
+Mayoritas sarjana Hanafi percaya bahwa seseorang menjadi tidak murni karena kematian karena darah yang tumpah di dalam dirinya. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15500}
+Para Malik dalam Al-Mu'tamid berpendapat bahwa orang yang meninggal dianggap suci meskipun ia adalah kafir. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15500}
+
+## pemurnian kotoran
+Para ahli hukum membagi ketidakmurnian menjadi 'ayniya' dan 'hakmiyyah', dan Hanafi mengatakan bahwa 'ainiya' berarti ketidakmurnian dan 'hakmiyyah' berarti ketidakmurnian. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15497}
+Keluarga Maliki memutuskan bahwa [[concept/khubth-impurity|kebencian]] Dan 'hadath' hanya diangkat oleh air absolut. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15498}
+Tidak ada perbedaan pendapat di antara para ahli hukum mengenai kewajiban untuk memurnikan kotoran dari tubuh orang yang berdoa, pakaiannya, dan tempat dia berdoa. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 15523}
