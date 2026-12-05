@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a140
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s002-a140.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Baqara 2:114, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And who is more unjust than one who prevents the mosques of Allah?" — It is mentioned in "Asbab Nuzul al-Qur'an" by Al-Wahidi about this place:
 
-The verse, in al-Wahidi's heading: «ومن أظلم ممن منع مساجد الله».
+It was revealed about Tutus al-Rumi and his Christian companions, because they invaded the Children of Israel, killing their fighters, capturing their children, burning the Torah, destroying Jerusalem, and throwing carrions into it. This is the view of Ibn Abbas in the narration of Al-Kalbi. Qatadah and Al-Suddi said: He is Bakhtaneser and his companions who invaded the Jews and destroyed Jerusalem, and the Christians from the Romans helped them in this. Ibn Abbas said in the narration of Ata. It was revealed about the polytheists of the people of Mecca and their prevention by Muslims from remembering God in the Sacred Mosque.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Baqarah, verse 114. The verse [[passage/quran-2-114|2-114]].
 
-نزلت في ططوس الرومي وأصحابه من النصارى، وذلك أنهم غزوا بني إسرائيل، فقتلوا مقاتلتهم، وسبوا ذراريهم، وحرقوا التوراة، وخربوا بيت المقدس، وقذفوا فيه الجيف. وهذا قول ابن عباس في رواية الكلبي. وقال قتادة والسدي: هو بختنصر وأصحابه غزوا اليهود وخربوا بيت المقدس، وأعانتهم على ذلك النصارى من أهل الروم. وقال ابن عباس في رواية عطاء. نزلت في مشركي أهل مكة ومنعهم المسلمين من ذكر الله في المسجد الحرام.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-2-114|Qur'an 2-114]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 2:114. {cite:asbab-nuzul-wahidi-shamela-11314 2:114} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 2:114}

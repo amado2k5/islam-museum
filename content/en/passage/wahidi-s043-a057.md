@@ -2,17 +2,17 @@
 id: passage/wahidi-s043-a057
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s043-a057.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of az-Zukhruf 43:57, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And when the son of Mary gave an example" — it appears in "Asbab Nuzul al-Qur'an" by Al-Wahidi about this place:
 
-The verse, in al-Wahidi's heading: «ولما ضرب ابن مريم مثلا».
+Isma'il ibn Ibrahim al-Nasrabadhi told us: Isma'il ibn Nujad told us: Muhammad ibn al-Hasan ibn al-Khalil told us: Hisham ibn Ammar told us: al-Walid ibn Muslim told us: Shayban ibn Abd al-Rahman told us, from Asim ibn Abi al-Najud, from Abu Razeen, from Abu Yahya, the freedman of Ibn Afra, from Ibn Abbas, that the Prophet—said to Quraysh: "O people of Quraysh, there is no good in anyone worshipped besides Allah." They said: Do you not claim that Jesus was a servant, a prophet, and a righteous servant? If he is as you claim, then he is like their gods. Then Allah revealed: {And when the son of Mary set forth an example} the verse. We mentioned this story and the debate between Ibn al-Zub'ari and the Messenger of Allah at the end of Surah Al-Anbiya when he said: {Indeed, what you worship besides Allah is the grip of Hell}.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Az-Zukhruf, verse 57. The verse [[passage/quran-43-57|43-57]].
 
-أخبرنا إسماعيل بن إبراهيم النصراباذي قال: أخبرنا إسماعيل بن نجيد قال: أخبرنا محمد بن الحسن بن الخليل قال: حدثنا هشام بن عمار قال: حدثنا الوليد بن مسلم قال: حدثنا شيبان بن عبد الرحمن، عن عاصم بن أبي النجود، عن أبي رزين، عن أبي يحيى مولى ابن عفراء، عن ابن عباس أن النبي - قال لقريش: "يا معشر قريش لا خير في أحد يعبد من دون الله"، قالوا: أليس تزعم أن عيسى كان عبدا نبيا وعبدا صالحا، فإن كان كما تزعم فهو كآلهتهم، فأنزل الله: {ولما ضرب ابن مريم مثلا} الآية. وذكرنا هذه القصة ومناظرة ابن الزبعرى مع رسول الله- في آخر سورة الأنبياء عند قوله: {إنكم وما تعبدون من دون الله حصب جهنم}.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-43-57|Qur'an 43-57]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in its records 43:57. {cite:asbab-nuzul-wahidi-shamela-11314 43:57} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 43:57}

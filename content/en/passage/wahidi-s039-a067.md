@@ -2,17 +2,17 @@
 id: passage/wahidi-s039-a067
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s039-a067.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of az-Zumar 39:67, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And they did not appraise Allah as He deserves" — It appears in "Causes of the Revelation of the Qur'an" by Al-Wahidi on this matter:
 
-The verse, in al-Wahidi's heading: «وما قدروا الله حق قدره».
+Abu al-Sheikh al-Hafiz told me, he said: Ibn Abi Asim told us, he said: Ibn Numayr told us: Abu Mu'awiyah told us from Al-A'mash, from Alqamah, from Abdullah who said: The Prophet—a man from the People of the Book—came to you and said: O Abu al-Qasim, it has reached you that Allah carries the creatures on one finger, the two earths on one finger, the trees on the finger, and the earth on the finger, and he says: Am I the King? The Messenger of Allah laughed until his flocks appeared, so Allah revealed: {And they did not appraise Allah as He deemed it} (the verse). This means that Allah is capable of grasping the earth and all that is in it of creatures and trees, the ability of each of us to carry it with his finger. So we addressed what we are addressing each other to understand: Do you not see that Allah said: {And the earth will be His grip on the Day of Resurrection}, meaning He will grasp it by His power.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Az-Zumar, verse 67. The verse [[passage/quran-39-67|39-67]].
 
-أخبرني أبو الشيخ الحافظ قال: أخبرنا ابن أبي عاصم قال: أخبرنا ابن نمير قال: أخبرنا أبو معاوية عن الأعمش، عن علقمة، عن عبد الله قال: أتى النبي- رجل من أهل الكتاب فقال: يا أبا القاسم بلغك أن الله يحمل الخلائق على إصبع والأرضين على إصبع والشجر على إصبع والثرى على إصبع ثم يقول: أنا الملك؟ فضحك رسول الله- حتى بدت نواجذه، فأنزل الله: {وما قدروا الله حق قدره} الآية. ومعنى ذلك أن الله يقدر على قبض الأرض وجميع ما فيها من الخلائق والشجر قدرة أحدنا على ما يحمله بإصبعه، فخوطبنا بما نتخاطب فيما بيننا لنفهم، ألا ترى أن الله قال: {والأرض جميعا قبضته يوم القيامة} أي إنه يقبضها بقدرته.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-39-67|Qur'an 39-67]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in its records 39:67. {cite:asbab-nuzul-wahidi-shamela-11314 39:67} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 39:67}

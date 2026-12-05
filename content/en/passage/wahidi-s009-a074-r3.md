@@ -2,17 +2,17 @@
 id: passage/wahidi-s009-a074-r3
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s009-a074-r3.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of Bara'a (at-Tawba) 9:74, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "They were deluded by what they could not attain" — it appears in "Asbab Nuzul al-Qur'an" by Al-Wahidi on this matter:
 
-The verse, in al-Wahidi's heading: «وهموا بما لم ينالوا».
+Al-Dahhak said: They intended to repel the Prophet—on the night of Aqabah, and they were a people who had agreed to kill the Messenger of Allah—while they were with him, seeking his deceit until he was captured at Uqbah. Some of them advanced and others lagged behind. This was at night. They said: When we capture Aqabah, we will push him off his mount in the valley. His leader that night was Ammar ibn Yasir, and his driver was Hudhayfah. When Hudhayfah heard the sound of camel hooves clattering, he turned and saw a group of masked men and said: 'Here we come to you, enemies of Allah.' So they stopped. The Prophet continued until he reached his desired destination, and Allah revealed His saying: {They were deluded by what they had not attained}
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Bara'ah, verse 74. The verse [[passage/quran-9-74|9-74]].
 
-قال الضحاك: هموا أن يدفعوا النبي- ليلة العقبة وكانوا قوما قد أجمعوا على أن يقتلوا رسول الله- وهم معه، يلتمسون غرته حتى أخذ في عقبة، فتقدم بعضهم وتأخر بعضهم وذلك كان ليلا قالوا: إذا أخذ في العقبة دفعناه عن راحلته في الوادي، وكان قائده في تلك الليلة عمار بن ياسر وسائقه حذيفة فسمع حذيفة وقع أخفاف الإبل، فالتفت فإذا هو بقوم متلثمين، فقال: إليكم إليكم يا أعداء الله؛ فأمسكوا، ومضى النبي حتى نزل منزله الذي أراد، فأنزل الله قوله: {وهموا بما لم ينالوا}
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-9-74|Qur'an 9-74]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 9:74. {cite:asbab-nuzul-wahidi-shamela-11314 9:74} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 9:74}

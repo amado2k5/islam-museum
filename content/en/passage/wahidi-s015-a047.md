@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a047
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s015-a047.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Hijr 15:47, narrated in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And We removed what was in their breasts" — it appears in "Asbab Nuzul al-Qur'an" by Al-Wahidi about this place:
 
-The verse, in al-Wahidi's heading: «ونزعنا ما في صدورهم».
+Abd al-Rahman ibn Hamdan al-Adl told us: Ahmad ibn Ja'far ibn Malik told us: Abdullah ibn Ahmad ibn Hanbal told us: Muhammad ibn Sulayman ibn Khalid al-Fahham told me: Ali ibn Hashim narrated from Kathir al-Nawa, who said: I said to Abu Ja'far, that so-and-so told me from Ali ibn al-Husayn that this verse was revealed about Abu Bakr, Umar, and Ali: {And We removed what was in their breasts of grudge, brothers on opposite beds}. He said: By God, it was revealed to them, and to whom is it revealed except about them? I said: And what kind of grudge is it? He said: The grudge of the pre-Islamic era. Banu Taym, Uday, and Banu Hashim had grudges between them in the pre-Islamic era. When these people embraced Islam, they became united, and Abu Bakr took the flank, and Ali warmed his hand and clamped Abu Bakr's waist. This verse was revealed.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Hijr, verse 47. The verse [[passage/quran-15-47|15-47]].
 
-أخبرنا عبد الرحمن بن حمدان العدل قال: أخبرنا أحمد بن جعفر بن مالك قال: أخبرنا عبد الله بن أحمد بن حنبل قال: حدثني محمد بن سليمان بن خالد الفحام قال: حدثنا علي بن هاشم عن كثير النواء قال: قلت لأبي جعفر إن فلانا حدثني عن علي بن الحسين أن هذه الآية نزلت في أبي بكر وعمر وعلي : {ونزعنا ما في صدورهم من غل إخوانا على سرر متقابلين} قال: والله إنها لفيهم نزلت وفيمن تنزل إلا فيهم؟، قلت: وأي غل هو؟ قال: غل الجاهلية، إن بني تيم وعدي وبني هاشم كان بينهم في الجاهلية غل، فلما أسلم هؤلاء القوم تحابوا فأخذت أبا بكر الخاصرة، فجعل علي- يسخن يده فيكمد بها خاصرة أبي بكر، فنزلت هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-15-47|Qur'an 15-47]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 15:47. {cite:asbab-nuzul-wahidi-shamela-11314 15:47} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 15:47}

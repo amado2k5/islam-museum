@@ -2,17 +2,17 @@
 id: passage/wahidi-s009-a097
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s009-a097.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of Bara'a (at-Tawba) 9:97, narrated in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "The Bedouins are more severe in disbelief and hypocrisy" — It is mentioned in "Asbab Nuzul al-Qur'an" by Al-Wahidi about this place:
 
-The verse, in al-Wahidi's heading: «الأعراب أشد كفرا ونفاقا».
+It settled among the Arabs of Asad and Ghatafan, and among the Bedouins of the city's present.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Bara'ah, verse 97. The verse [[passage/quran-9-97|9-97]].
 
-نزلت في أعاريب من أسد وغطفان، وأعاريب من أعراب حاضري المدينة.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-9-97|Qur'an 9-97]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in its records 9:97. {cite:asbab-nuzul-wahidi-shamela-11314 9:97} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 9:97}

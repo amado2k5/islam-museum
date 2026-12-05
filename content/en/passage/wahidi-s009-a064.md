@@ -2,17 +2,17 @@
 id: passage/wahidi-s009-a064
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s009-a064.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of Bara'a (at-Tawba) 9:64, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "The hypocrites warn that a surah should be revealed to them that informs them" — It is mentioned in "The Causes of the Revelation of the Quran" by Al-Wahidi on this matter:
 
-The verse, in al-Wahidi's heading: «يحذر المنافقون أن تنزل عليهم سورة تنبئهم».
+Al-Suddi said: Some hypocrites said: By Allah, I wish I had come and been flogged a hundred times, and nothing will come down to us that would disgrace us. So Allah revealed this verse. Mujahid said: They used to talk among themselves and then say: Perhaps Allah will not reveal our secret to us.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Bara'ah, verse 64. The verse [[passage/quran-9-64|9-64]].
 
-قال السدي: قال بعض المنافقين: والله لوددت أني قدمت فجلدت مائة ولا ينزل فينا شيء يفضحنا، فأنزل الله هذه الآية. وقال مجاهد: كانوا يقولون القول بينهم ثم يقولون: عسى الله أن لا يفشي علينا سرنا.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-9-64|Qur'an 9-64]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 9:64. {cite:asbab-nuzul-wahidi-shamela-11314 9:64} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 9:64}

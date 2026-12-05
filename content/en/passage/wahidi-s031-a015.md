@@ -2,17 +2,17 @@
 id: passage/wahidi-s031-a015
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s031-a015.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of Luqman 31:15, narrated from the Companion generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And if they strive with you to associate others with Me" — it appears in "Asbab Nuzul al-Qur'an" by Al-Wahidi on this topic:
 
-The verse, in al-Wahidi's heading: «وإن جاهداك على أن تشرك بي».
+It was revealed about Sa'd ibn Abi Waqqas as mentioned in Surah Al-Ankabut.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Luqman, verse 15. The verse [[passage/quran-31-15|31-15]].
 
-نزلت في سعد بن أبي وقاص على ما ذكرناه في سورة العنكبوت.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-31-15|Qur'an 31-15]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in its records 31:15. {cite:asbab-nuzul-wahidi-shamela-11314 31:15} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 31:15}

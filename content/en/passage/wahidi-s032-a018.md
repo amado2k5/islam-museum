@@ -2,17 +2,17 @@
 id: passage/wahidi-s032-a018
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s032-a018.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of as-Sajda 32:18, narrated from the Companion generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "Is he who is a believer like one who is a defiantly disobedient?" — It is mentioned in "The Causes of the Revelation of the Qur'an" by Al-Wahidi on this topic:
 
-The verse, in al-Wahidi's heading: «أفمن كان مؤمنا كمن كان فاسقا».
+It was revealed about Ali ibn Abi Talib and Al-Walid ibn Uqbah. Abu Bakr Ahmad ibn Muhammad al-Isfahani told us, he said: Abdullah ibn Muhammad al-Hafiz told us: Ishaq ibn Banan al-Anmati told us: Hubaysh ibn Mubashir al-Faqih told us: Ubayd Allah ibn Musa told us, he said: Ibn Abi Layla told us, from al-Hakam, from Sa'id ibn Jubayr, from Ibn Abbas who said: Al-Walid ibn Uqbah ibn Abi Mu'ayt said to Ali ibn Abi Talib—I am one of you with a sharp tongue, a simpler tongue, and more generous to the army than you; Ali said to him: Be quiet, for you are only a sinner. So it was revealed: {Is he a believer like one who is a defiant, not equal?} He said: By the believer Ali, and by the sinner, by Al-Walid ibn Uqbah.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah As-Sajda, verse 18. The verse [[passage/quran-32-18|32-18]].
 
-نزلت في علي بن أبي طالب والوليد بن عقبة. أخبرنا أبو بكر أحمد بن محمد الأصفهاني قال: أخبرنا عبد الله بن محمد الحافظ قال: أخبرنا إسحاق بن بنان الأنماطي قال: أخبرنا حبيش بن مبشر الفقيه قال: أخبرنا عبيد الله بن موسى قال: أخبرنا ابن أبي ليلى، عن الحكم، عن سعيد بن جبير، عن ابن عباس قال: قال الوليد بن عقبة بن أبي معيط لعلي بن أبي طالب- أنا أحد منك سنانا، وأبسط منك لسانا، وأملأ للكتيبة منك؛ فقال له علي: اسكت فإنما أنت فاسق، فنزل: {أفمن كان مؤمنا كمن كان فاسقا لا يستوون} قال: يعني بالمؤمن عليا، وبالفاسق الوليد بن عقبة.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-32-18|Qur'an 32-18]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 32:18. {cite:asbab-nuzul-wahidi-shamela-11314 32:18} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 32:18}

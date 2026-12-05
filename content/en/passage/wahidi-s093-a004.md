@@ -2,17 +2,17 @@
 id: passage/wahidi-s093-a004
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s093-a004.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of ad-Duha 93:4, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And for the Hereafter is better for you than the first" — It appears in "Asbab Nuzul al-Qur'an" by Al-Wahidi from this source:
 
-The verse, in al-Wahidi's heading: «وللآخرة خير لك من الأولى».
+Abu Bakr ibn Abi al-Hasan al-Musaybi told us, Muhammad ibn Abdullah ibn Muhammad al-Dhabi told us: Abu Amr Ahmad ibn Muhammad ibn Ishaq told us, Muhammad ibn al-Hasan al-Asqalani told us, 'Isam ibn Dawud told us: My father told me, al-Awza'i told us, from Isma'il ibn Ubayd Allah who said: Ali ibn Abdullah ibn Abbas told me, from his father, who said: The Messenger of Allah saw what would be opened for his nation after him, so he was pleased with that, so Allah revealed: {And the Hereafter is better for you than the first, and your Lord will give you and you will be pleased}, he said: He gave him a thousand palaces in Paradise made of pearls and its dust, and in each palace was musk according to what was appropriate for him from wives and servants.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Ad-Duha, verse 4. The verse [[passage/quran-93-4|93-4]].
 
-أخبرنا أبو بكر بن أبي الحسن المسيبي، أخبرنا محمد بن عبد الله بن محمد الضبي قال: حدثني أبو عمرو أحمد بن محمد بن إسحاق، أخبرنا محمد بن الحسن العسقلاني، أخبرنا عصام بن داود قال: حدثني أبي، أخبرنا الأوزاعي، عن إسماعيل بن عبيد الله قال: حدثني علي بن عبد الله بن عباس، عن أبيه قال: رأى رسول الله - ما يفتح على أمته من بعده، فسر بذلك، فأنزل الله- {وللآخرة خير لك من الأولى ولسوف يعطيك ربك فترضى} قال: فأعطاه ألف قصر في الجنة من لؤلؤ وترابه مسك في كل قصر منها ما ينبغي له من الأزواج والخدم.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-93-4|Qur'an 93-4]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 93:4. {cite:asbab-nuzul-wahidi-shamela-11314 93:4} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 93:4}

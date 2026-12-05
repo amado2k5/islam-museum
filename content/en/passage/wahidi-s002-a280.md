@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a280
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s002-a280.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Baqara 2:280, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "Even if he is in hardship" — it appears in "The Causes of the Revelation of the Qur'an" by Al-Wahidi from this place:
 
-The verse, in al-Wahidi's heading: «وإن كان ذو عسرة».
+Al-Kalbi said: Banu Amr ibn Umair said to Banu al-Mughira: Bring our capital, but we leave usury to you. Banu al-Mughira said: Today we are people of hardship, so delay us until the fruit is ripe. But they refused to delay them, so Allah revealed: {And if he is in hardship} (the verse).
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Baqarah, verse 280. The verse [[passage/quran-2-280|2-280]].
 
-قال الكلبي: قالت بنو عمرو بن عمير لبني المغيرة: هاتوا رؤوس أموالنا ولكن الربا ندعه لكم، فقالت بنو المغيرة: نحن اليوم أهل عسرة فأخرونا إلى أن تدرك الثمرة، فأبوا أن يؤخروهم فأنزل الله: {وإن كان ذو عسرة} الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-2-280|Qur'an 2-280]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 2:280. {cite:asbab-nuzul-wahidi-shamela-11314 2:280} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 2:280}

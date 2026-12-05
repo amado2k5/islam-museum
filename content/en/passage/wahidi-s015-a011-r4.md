@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a011-r4
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s015-a011-r4.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Hujurat 49:11, narrated from the Companion generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And no women among women; perhaps there is better than them" — It is mentioned in "Asbab Nuzul al-Qur'an" by Al-Wahidi about this matter:
 
-The verse, in al-Wahidi's heading: «ولا نساء من نساء عسى أن يكن خيرا منهن».
+It was revealed about two women from the wives of the Prophet—mocking Umm Salamah, because she tied her waists with a white garment—a white garment—and pulled the end behind her, dragging it. Aisha said to Hafsa, 'Look at what is being dragged behind her as if it were a dog's tongue.' That was her mockery. Anas said: It was revealed about the Prophet's women—they mocked Umm Salamah in the palace. Ikrimah narrated from Ibn Abbas that Safiyyah bint Huhyyy ibn Akhtab came to the Messenger of Allah and said: O Messenger of Allah, women mock me and say: O Judiyyah daughter of Jews. The Messenger of Allah said: 'Why don't you say: My father is Aaron, my uncle is Moses, and my husband is Muhammad?' So Allah revealed this verse.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Hujurat, verse 11. The verse [[passage/quran-49-11|49-11]].
 
-نزلت في امرأتين من أزواج النبي- سخرتا من أم سلمة، وذلك أنها ربطت حقويها بسبنية - وهي ثوب أبيض - وسدلت طرفها خلفها فكانت تجره، فقالت عائشة لحفصة انظري إلى ما تجر خلفها كأنه لسان كلب، فهذا كان سخريتها. وقال أنس: نزلت في نساء النبي- عيرن أم سلمة بالقصر. وقال عكرمة عن ابن عباس إن صفية بنت حيي بن أخطب أتت رسول الله- فقالت: يا رسول الله إن النساء يعيرنني ويقلن: يا يهودية بنت يهوديين، فقال رسول الله- "هلا قلت: إن أبي هارون وإن عمي موسى وإن زوجي محمد"، فأنزل الله هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-49-11|Qur'an 49-11]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 49:11. {cite:asbab-nuzul-wahidi-shamela-11314 49:11} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 49:11}

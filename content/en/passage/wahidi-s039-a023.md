@@ -2,17 +2,17 @@
 id: passage/wahidi-s039-a023
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s039-a023.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of az-Zumar 39:23, narrated from the Companion generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "Allah has sent down the best of hadith" — It is mentioned in "Asbab Nuzul al-Qur'an" by Al-Wahidi about this topic:
 
-The verse, in al-Wahidi's heading: «الله نزل أحسن الحديث».
+Abd al-Qahir ibn Tahir al-Baghdadi told us, saying: Abu Amr ibn Matar told us: Ja'far ibn Muhammad al-Faryabi told us: Ishaq ibn Rahwayh told us: Amr ibn Muhammad al-Qurashi told us: Khallad al-Saffar told us from Amr ibn Qays al-Mullaei, from Amr ibn Murrah, from Mus'ab ibn Sa'd, from Sa'd, they said: O Messenger of Allah, if you had told us and Allah Almighty revealed: {Allah has revealed the best of hadith}
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Az-Zumar, verse 23. The verse [[passage/quran-39-23|39-23]].
 
-أخبرنا عبد القاهر بن طاهر البغدادي قال: أخبرنا أبو عمرو بن مطر قال: أخبرنا جعفر بن محمد الفريابي قال: أخبرنا إسحاق بن راهويه قال: أخبرنا عمرو بن محمد القرشي قال: أخبرنا خلاد الصفار عن عمرو بن قيس الملائي، عن عمرو بن مرة، عن مصعب بن سعد، عن سعد قالوا: يا رسول الله لو حدثتنا فأنزل الله تعالى: {الله نزل أحسن الحديث}
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-39-23|Qur'an 39-23]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 39:23. {cite:asbab-nuzul-wahidi-shamela-11314 39:23} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 39:23}

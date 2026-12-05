@@ -2,17 +2,17 @@
 id: passage/wahidi-s008-a032
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s008-a032.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Anfal 8:32, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And [mention] [mention] 'O Allah, if this is indeed the truth'" — it is mentioned in "The Causes of the Revelation of the Qur'an" by Al-Wahidi on this topic:
 
-The verse, in al-Wahidi's heading: «وإذ قالوا اللهم إن كان هذا هو الحق».
+The scholars of interpretation said: It was revealed about Al-Nadr ibn Al-Harith, who said: If what Muhammad says is true, then rain stones from the sky upon us. Muhammad ibn Ahmad ibn Ja'far told us: Muhammad ibn Abdullah ibn Muhammad ibn Al-Hakam told us: Muhammad ibn Ya'qub Al-Shaybani told us: Ahmad ibn Al-Nadr ibn Abd al-Wahhab told us: Ubayd Allah ibn Mu'adh told us: My father told us: Shu'bah told us, from Abdul Hamid, the companion of Al-Ziyadi, who heard Anas ibn Malik say: Abu Jahl said: O Allah, if this is the truth from You, rain stones from the sky upon us or bring us a painful punishment. Then it was revealed: {And Allah would not punish them while You are among them} verse {33}. Narrated by Al-Bukhari from Ahmad ibn Al-Nadr. And it was narrated by Muslim from Abdullah ibn Mu'adh.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Anfal, verse 32. The verse [[passage/quran-8-32|8-32]].
 
-قال أهل التفسير: نزلت في النضر بن الحارث، وهو الذي قال: إن كان ما يقوله محمد حقا فأمطر علينا حجارة من السماء. أخبرنا محمد بن أحمد بن جعفر قال: أخبرنا محمد بن عبد الله بن محمد بن الحكم قال: حدثنا محمد بن يعقوب الشيباني قال: حدثنا أحمد بن النضر بن عبد الوهاب قال: حدثنا عبيد الله بن معاذ قال: حدثنا أبي قال: حدثنا شعبة، عن عبد الحميد صاحب الزيادي سمع أنس بن مالك يقول: قال أبو جهل: اللهم إن كان هذا هو الحق من عندك فأمطر علينا حجارة من السماء أو ائتنا بعذاب أليم، فنزل: {وما كان الله ليعذبهم وأنت فيهم} الآية {33}. رواه البخاري عن أحمد بن النضر. ورواه مسلم عن عبد الله بن معاذ.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-8-32|Qur'an 8-32]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 8:32. {cite:asbab-nuzul-wahidi-shamela-11314 8:32} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 8:32}
