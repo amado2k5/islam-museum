@@ -15,7 +15,7 @@ Two routes, one `mine` job (tools/mine_job.py in the private bridge), the same g
         and refreshed; the box builds a shortlist of candidates per window from it)
   python3 scripts/research/vast_mine_book.py prepare <book> --text-file <book.txt> --source source/<id> --ref "<author, title>" [--offset N] [--vol 1] [--preset auto]
         shipped texts: windows/<book>/<n>.txt + windows.tsv + book.json (printed-page offsets, content hash per window, OCR-unreadable flag)
-  python3 scripts/research/vast_mine_book.py queue <book> [--box <name>] [--source source/<id> --ref "..."] [--limit-windows N] [--max-windows 40] [--push]
+  python3 scripts/research/vast_mine_book.py queue <book> [--box <name>] [--source source/<id> --ref "..."] [--start-window N] [--limit-windows LAST] [--windows a-b] [--max-windows 40] [--push]
         local book (default; box from ocr_feeder_state.json) or shipped windows (--box). Refuses: STOP-MINER, the auto-stop rule, a book with no
         harvest-register entry or no source record, a text that is mostly about a blocked organisation (window hits are dropped on the box too).
   python3 scripts/research/vast_mine_book.py ingest [--box name,...]
@@ -328,12 +328,12 @@ def work_dir(box):
     return os.path.join(BR, "to-" + box, "work")
 
 
-def queue_local(book, box, cfg, limit_windows=0, max_windows=40, push=False):
+def queue_local(book, box, cfg, limit_windows=0, max_windows=40, push=False, start=1):
     od = work_dir(box)
     os.makedirs(od, exist_ok=True)
-    oid = "mine__%s-w1" % book
+    oid = "mine__%s-w%d" % (book, start)
     order = {"id": oid, "job": "mine", "book": book, "book_dir": "%s/%s" % (BOOKS_ROOT, book), "source": cfg["source"], "source_id": cfg["source_id"],
-             "source_ref": cfg["source_ref"], "start": 1, "max_windows": max_windows, "book_limit": limit_windows, "preset": "auto", "lang": "ar",
+             "source_ref": cfg["source_ref"], "start": start, "max_windows": max_windows, "book_limit": limit_windows, "preset": "auto", "lang": "ar",
              "base_commit": git_head()}
     p = os.path.join(od, oid + ".json")
     if os.path.exists(p) or glob.glob(os.path.join(od, "mine__%s-w*.json" % book)):
@@ -347,13 +347,14 @@ def queue_local(book, box, cfg, limit_windows=0, max_windows=40, push=False):
     return order
 
 
-def queue_windows(book, box, cfg, limit=0, push=False):
+def queue_windows(book, box, cfg, limit=0, push=False, start=1):
     wd = os.path.join(MINE, "windows", book)
     if not os.path.exists(os.path.join(wd, "book.json")):
         sys.exit("no windows: run prepare %s first" % book)
     meta = json.load(open(os.path.join(wd, "book.json")))
     ns = sorted(int(f[:-4]) for f in os.listdir(wd) if re.fullmatch(r"\d+\.txt", f))
     ns = [n for n in ns if not json.load(open(os.path.join(wd, "%d.json" % n)))["flag"]]
+    ns = [n for n in ns if n >= start]
     if limit:
         ns = ns[:limit]
     texts = {str(n): open(os.path.join(wd, "%d.txt" % n), encoding="utf8").read() for n in ns}
@@ -393,19 +394,19 @@ def log_order(book, box, oid, kind):
         f.write("%s\t%s\t%s\t%s\t%s\n" % (datetime.date.today().isoformat(), book, box, oid, kind))
 
 
-def queue_cmd(book, box=None, source=None, ref=None, limit_windows=0, max_windows=40, push=False):
+def queue_cmd(book, box=None, source=None, ref=None, limit_windows=0, max_windows=40, push=False, start=1):
     cfg = book_config(book, source, ref)
     why = preflight(book, cfg)
     if why:
         print("NOT QUEUED %s: %s" % (book, why))
         return None
     if box:
-        return queue_windows(book, box, cfg, limit_windows, push)
+        return queue_windows(book, box, cfg, (limit_windows - start + 1) if limit_windows else 0, push, start)
     box = feeder_box(book)
     if not box:
         print("NOT QUEUED %s: not in ocr_feeder_state.json sent[]; give --box for a shipped text" % book)
         return None
-    return queue_local(book, box, cfg, limit_windows, max_windows, push)
+    return queue_local(book, box, cfg, limit_windows, max_windows, push, start)
 
 
 def queue_after_ocr(book, push=True, limit_windows=0):
@@ -705,7 +706,7 @@ def report(book=None):
         for d in r.get("drops") or []:
             drops["%s: %s" % (d["stage"], d["reason"].split(":")[0])] += 1
     order = ["windows", "windows_ocr_unreadable", "windows_blocked", "entities_extracted", "facts_extracted", "facts_gate_pass", "entities_gate_pass", "link_match",
-             "link_new", "link_ambiguous", "entities_not_thin", "entities_to_draft", "sentences_drafted_ar", "sentences_gate_pass_ar", "sentences_xcheck_pass_ar",
+             "link_new", "link_ambiguous", "entities_not_thin", "entities_to_draft", "facts_not_identifying", "facts_identified", "sentences_drafted_ar", "sentences_gate_pass_ar", "sentences_lexical_pass_ar", "sentences_xcheck_pass_ar",
              "new_drafted", "new_card_only", "entities_ready"]
     packed = len({os.path.basename(x) for x in packet_dirs() + glob.glob(os.path.join(BR, "from-*", "packets", "vastminer-*"))})
     lines = ["funnel (%d window results%s):" % (len(res), " of " + book if book else "")]
@@ -775,7 +776,9 @@ def main(argv=None):
     q.add_argument("--box")
     q.add_argument("--source")
     q.add_argument("--ref")
-    q.add_argument("--limit-windows", type=int, default=0)
+    q.add_argument("--limit-windows", type=int, default=0, help="the LAST window to mine (with --start-window: the range ends here)")
+    q.add_argument("--start-window", type=int, default=1, help="first window to mine, for example 800 to test on the body of a dictionary")
+    q.add_argument("--windows", help="a-b: the same as --start-window a --limit-windows b")
     q.add_argument("--max-windows", type=int, default=40)
     q.add_argument("--push", action="store_true")
     g = sub.add_parser("ingest")
@@ -798,7 +801,10 @@ def main(argv=None):
     elif a.cmd == "prepare":
         prepare(a.book, a.text_file, book_config(a.book, a.source, a.ref), a.offset, a.vol, a.preset)
     elif a.cmd == "queue":
-        queue_cmd(a.book, a.box, a.source, a.ref, a.limit_windows, a.max_windows, a.push)
+        st, lim = a.start_window, a.limit_windows
+        if a.windows:
+            st, lim = (int(x) for x in a.windows.split("-"))
+        queue_cmd(a.book, a.box, a.source, a.ref, lim, a.max_windows, a.push, st)
     elif a.cmd == "ingest":
         ingest([b for b in a.box.split(",") if b], a.repo, a.push)
     elif a.cmd == "translation-release":
