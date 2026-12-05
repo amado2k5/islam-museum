@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2134
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2134.md}
 ---
-## موجز
-یحییٰ کہتے ہیں: میں نے مالک کو اس شخص کے بارے میں کہتے سنا جو اپنا باغ ایک مقررہ مدت تک رہن رکھے، اور اس مدت سے پہلے اس باغ کا پھل ہو: پھل اصل کے ساتھ رہن نہیں، الا یہ کہ مرتہن نے اپنے رہن میں یہ شرط رکھی ہو۔ اور اگر آدمی کوئی لونڈی رہن لے جو حاملہ ہو، یا رہن کے بعد حاملہ ہو جائے، تو اس کا بچہ اس کے ساتھ ہے۔ {cite:muwatta-maruf-1997 p.272}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/rahn|رہن]]۔
+## خلاصہ
+یحییٰ نے کہا: میں نے مالک کو کہتے سنا کہ کوئی شخص اس کے لیے دیوار گروی رکھتا ہے اور اس دیوار کا پھل اس مدت سے پہلے ہوتا ہے: پھل اصل کے ساتھ ثابت نہیں ہوتا جب تک کہ رہن رکھنے والا اپنی مورگیج میں شرط نہ لے۔ اور اگر کوئی مرد غلام لڑکی کو حاملہ ہونے کے دوران گروی رکھے، یا وہ اس کے گروی کے بعد حاملہ ہو جائے، اگر اس کے ساتھ اس کا بچہ ہو۔ {cite:muwatta-maruf-1997 p.272}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/rahn|rahn]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2134 میں موجود ہے۔ {cite:muwatta-maruf-1997 2134} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2134}

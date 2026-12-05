@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1484
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-13-1484.md}
 ---
-## موجز
-مالک کہتے ہیں: کسی کو شک کی بنا پر دوسرے کا وارث نہیں بنایا جانا چاہیے، اور کوئی کسی کا وارث نہیں ہوتا مگر یقینی علم اور گواہوں کی بنیاد پر۔ اور اس کی مثال یہ ہے کہ ایک شخص اور اس کا آزاد کردہ غلام، جسے اس کے باپ نے آزاد کیا تھا، دونوں ہلاک ہو جائیں، تو عرب شخص کے بیٹے کہیں کہ ہمارے باپ نے اسے وارث بنایا، تو ان کے لیے یہ جائز نہیں کہ بغیر علم اور گواہی کے اس کی میراث لیں کہ وہ اس سے پہلے مرا تھا؛ بلکہ اس کا وارث اس کے زندہ لوگوں میں سے وہ ہوگا جو اس کے سب سے زیادہ حق دار ہیں۔ {cite:muwatta-maruf-1997 p.25}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-13-faraid|الموطأ، کتاب الفرائض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/faraid|الفرائض]]۔
+## خلاصہ
+مالک فرماتا ہے: کوئی شک کے بغیر کسی کو وراثت میں نہیں لے سکتا، اور نہ ہی کسی کو علم اور شہداء سے یقین کے ساتھ وراثت میں ملنا چاہیے۔ یہ اس لیے ہے کہ ایک شخص اپنے مالک کے ساتھ مر جاتا ہے جسے اس کے والد نے آزاد کیا تھا۔ عرب مرد کے بیٹے کہتے ہیں: وہ اپنے والد سے وراثت میں ملا، اس لیے بغیر علم یا گواہی کے ان کے لیے یہ نہیں کہ وہ اس سے پہلے فوت ہو چکا ہو، بلکہ سب سے زیادہ مستحق زندہ اس سے وراثت میں ملے۔ {cite:muwatta-maruf-1997 p.25}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-13-faraid|الموطع، کتاب وراثتی قوانین]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/faraid|faraid]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1484 میں موجود ہے۔ {cite:muwatta-maruf-1997 1484} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1484}

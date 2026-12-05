@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1649
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1649.md}
 ---
-## موجز
-مالک کہتے ہیں: مسلمان لونڈی اور آزاد نصرانی یا یہودی عورت، جب مسلمان آزاد مرد ان میں سے کسی سے نکاح کرے اور اس سے ہم بستری کرے، تو ان سے بھی لعان ہوگا، کیونکہ اللہ اپنی کتاب میں فرماتا ہے: وَالَّذِينَ يَرْمُونَ أَزْوَاجَهُمْ ⁦(اور جو اپنی بیویوں پر تہمت لگائیں)⁩، اور یہ عورتیں بیویوں میں سے ہیں۔ ہمارے ہاں اسی پر عمل ہے۔ {cite:muwatta-maruf-1997 p.80}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/lian|اللعان]]۔
+## خلاصہ
+مسلم قوم، آزاد عیسائی اور یہودی قوم کا مالک، کہتا ہے کہ آزاد مسلمان لعنت زدہ ہے اگر وہ ان میں سے کسی سے شادی کرے اور اسے نقصان پہنچائے، کیونکہ اللہ اپنی کتاب میں فرماتا ہے: 'جو اپنی بیویوں پر الزام لگاتے ہیں، وہ بیویوں میں شامل ہیں۔' اور یہ ہماری رائے ہے۔ {cite:muwatta-maruf-1997 p.80}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/lian|lian]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 1649 میں موجود ہے۔ {cite:muwatta-maruf-1997 1649} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1649}

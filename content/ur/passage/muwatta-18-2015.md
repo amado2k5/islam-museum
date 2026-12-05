@@ -2,10 +2,15 @@
 id: passage/muwatta-18-2015
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-18-2015.md}
 ---
-## موجز
-مالک نے کہا: قراض صرف سونے یا چاندی کے سکے میں درست ہے، اور سامان میں نہیں ہوتا؛ اور بیعوں میں سے وہ بھی ہیں جو جائز نہیں جب ان کا معاملہ بگڑ جائے اور اس کا عیب سخت ہو۔ رہا ربا، تو اس میں ہمیشہ صرف واپسی ہی ہوتی ہے، اس میں نہ تھوڑا جائز ہے نہ زیادہ، اور اس میں وہ بھی جائز نہیں جو دوسری چیزوں میں جائز ہے۔ اور مالک سورۂ البقرہ کی اس آیت سے استشہاد کرتے ہیں کہ مال کے مالک کے لیے اس کا اصل سرمایہ ہے، اس سے زیادہ نہیں۔ {cite:muwatta-maruf-1997 p.223} {cite:muwatta-maruf-1997 p.224}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-18-qiraad|الموطأ، کتاب القراض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/qiradh|القراض]]، و[[concept/riba|الربا]]۔
+## خلاصہ
+مالک نے فرمایا: قرضے صرف سونے یا کاغذ کے حق کے لیے جائز ہیں، اور وہ کسی نیلامی میں نہیں ہوتے۔ فروخت میں وہ چیز ہے جو جائز نہیں اگر اس کا معاملہ مختلف ہو اور اس کا رد عام ہو۔ جہاں تک سود کا تعلق ہے، یہ صرف واپسی ہے، اور چھوٹے یا بڑے پیمانے پر ادائیگی جائز نہیں، اور دیگر صورتوں میں بھی جائز نہیں۔ مالک سورۃ البقرہ کی آیت کا حوالہ دیتے ہیں کہ دولت کے مالک کے پاس اس کا سرمایہ بغیر کسی اضافے کے ہوتا ہے۔ {cite:muwatta-maruf-1997 p.223} {cite:muwatta-maruf-1997 p.224}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-18-qiraad|الموطا، کتاب القرد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qiradh|qiradh]]، و [[concept/riba|riba]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2015 میں موجود ہے۔ {cite:muwatta-maruf-1997 2015} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2015}

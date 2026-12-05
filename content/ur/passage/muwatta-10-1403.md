@@ -2,10 +2,15 @@
 id: passage/muwatta-10-1403
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-10-1403.md}
 ---
-## موجز
-مالک، ہشام بن عروہ سے، وہ اپنے والد سے روایت کرتے ہیں کہ رسول اللہ سے پوچھا گیا کہ دیہات کے کچھ لوگ ہمارے پاس گوشت لاتے ہیں مگر ہمیں معلوم نہیں کہ انہوں نے اس پر اللہ کا نام لیا یا نہیں؛ تو آپ نے فرمایا: تم اس پر اللہ کا نام لو اور پھر کھاؤ۔ محقق ذکر کرتے ہیں کہ یہ حدیث موطا کے تمام رواۃ کے نزدیک مرسل ہے، اور اکثر رواۃ نے اسے عائشہ سے موصولاً روایت کیا، اور ابو زرعہ رازی نے مرسل روایت کو ترجیح دی۔ {cite:muwatta-maruf-1997 p.629}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-10-dhaba-ih|الموطأ، کتاب الذبائح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/hisham-ibn-urwa|ہشام بن عروہ]]، و[[person/urwa-ibn-al-zubayr|عروہ بن الزبیر]]۔ ویُبنی علیه فی ابواب [[practice/dhabh|الذبح]]۔
+## خلاصہ
+مالک اپنے والد سے ہشام بن اروہ سے روایت کرتے ہیں کہ رسول اللہ سے پوچھا گیا اور کہا گیا کہ صحرا سے کچھ لوگ ہمیں گوشت لائیں گے اور ہمیں معلوم نہیں کہ انہوں نے اس کا نام اللہ کے نام پر رکھا یا نہیں۔ انہوں نے کہا، 'اس پر اللہ کا نام رکھو'، پھر انہوں نے کھایا۔ مصدق نے ذکر کیا ہے کہ حدیث کو تمام روایوں کے مطابق مرسل سمجھا جاتا ہے، اور زیادہ تر راوی اسے عائشہ کی طرف سے ایک مسلم روایت کے طور پر بیان کرتے ہیں، اور ابو زورہ الرازی کو غیر متعصب روایت پسند تھی۔ {cite:muwatta-maruf-1997 p.629}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-10-dhaba-ih|المواطہ، کتاب قربانیاں]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/urwa-ibn-al-zubayr|اروہ ابن الزبیر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dhabh|dhabh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1403 میں موجود ہے۔ {cite:muwatta-maruf-1997 1403} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1403}

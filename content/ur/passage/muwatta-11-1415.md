@@ -2,10 +2,15 @@
 id: passage/muwatta-11-1415
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-11-1415.md}
 ---
-## موجز
-مالک کو پہنچا کہ قاسم بن محمد اس شکار کو ناپسند کرتے تھے جو معراض ⁦(نوک کے بغیر لکڑی)⁩ یا بندقہ ⁦(مٹی کی گولی)⁩ سے مارا جائے۔ {cite:muwatta-maruf-1997 p.635}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-11-sayd|الموطأ، کتاب الصید]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/al-qasim-ibn-muhammad|قاسم بن محمد]]۔ ویُبنی علیه فی ابواب [[practice/sayd|الصید]]۔
+## خلاصہ
+ملک کو اطلاع دی گئی کہ القاسم ابن محمد کو المعراد اور البندقہ کے قتل سے نفرت تھی۔ {cite:muwatta-maruf-1997 p.635}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-11-sayd|المواطہ، کتاب شکار]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sayd|sayd]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1415 میں موجود ہے۔ {cite:muwatta-maruf-1997 1415} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1415}

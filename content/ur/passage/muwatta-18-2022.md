@@ -2,10 +2,15 @@
 id: passage/muwatta-18-2022
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-18-2022.md}
 ---
-## موجز
-مالک نے اس شخص کے بارے میں کہا جس نے کسی کو مال قراض کے طور پر دیا اور اس پر شرط رکھی کہ وہ اس سے صرف کھجور کے درخت یا جانور خریدے، اس لیے کہ وہ کھجور کا پھل یا جانوروں کی نسل چاہتا ہے اور ان کی ذات کو روکے رکھتا ہے: مالک نے کہا: یہ جائز نہیں، اور یہ قراض میں مسلمانوں کی سنت میں سے نہیں، إلا یہ کہ وہ اسے خرید لے، پھر اسے دوسرے سامان کی طرح بیچ دے۔ {cite:muwatta-maruf-1997 p.227}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-18-qiraad|الموطأ، کتاب القراض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/qiradh|القراض]]۔
+## خلاصہ
+مالک نے اس شخص کے بارے میں کہا جس نے دوسرے شخص کو قرض پر دیا اور شرط رکھی کہ وہ صرف کھجور کے درخت یا مویشی خریدے گا، کیونکہ وہ کھجور کے پھل یا جانوروں کی اولاد کے پھل تلاش کرے گا اور ان کی گردنیں بند کرے گا: مالک نے فرمایا: یہ جائز نہیں، اور یہ مسلمانوں کی سنت نہیں ہے قرض دینے کے بارے میں، سوائے اس کے کہ وہ اسے خریدے اور پھر بیچتا ہے جیسے دیگر اشیاء فروخت ہوتی ہیں۔ {cite:muwatta-maruf-1997 p.227}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-18-qiraad|الموطا، کتاب القرد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qiradh|qiradh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2022 میں موجود ہے۔ {cite:muwatta-maruf-1997 2022} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2022}

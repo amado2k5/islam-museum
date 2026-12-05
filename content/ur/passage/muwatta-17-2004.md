@@ -2,10 +2,15 @@
 id: passage/muwatta-17-2004
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-2004.md}
 ---
-## موجز
-مالک نے کہا: اسی طرح یہ ہے کہ آدمی دوسرے سے کہے: اگر تم میرے بھگوڑے غلام پر قابو پا لو، یا میرا بھٹکا ہوا اونٹ لے آؤ تو تمہارے لیے اتنا اتنا ہے۔ یہ جعالہ کے باب سے ہے، اجارے کے باب سے نہیں۔ لیکن اجارے کے باب سے یہ درست نہیں۔ {cite:muwatta-maruf-1997 p.220}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/juala|الجعالہ]]، و[[concept/ijara|الاجارہ]]۔
+## خلاصہ
+مالک نے کہا: اسی طرح، ایک آدمی آدمی سے کہتا ہے: اگر تم میرے بہترین خادم کو سنبھال سکتے ہو، یا کوئی بھٹکا ہوا اونٹ لا سکتے ہو، تو تمہارے پاس فلاں چیز ہے۔ یہ تخلیق کی قسم سے ہے، کرایہ کی قسم سے نہیں۔ لیکن کرایہ کی قسم سے یہ درست نہیں ہے۔ {cite:muwatta-maruf-1997 p.220}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/juala|juala]]، و [[concept/ijara|ijara]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2004 میں موجود ہے۔ {cite:muwatta-maruf-1997 2004} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2004}

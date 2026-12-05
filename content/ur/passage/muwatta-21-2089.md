@@ -2,10 +2,15 @@
 id: passage/muwatta-21-2089
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-21-2089.md}
 ---
-## موجز
-مالک: رہی یہ صورت کہ ایک شخص اپنے کسی شریک سے اس کا حق خریدے، اور ایک شریک کہے: میں شفعہ اپنے حصے کے مطابق لیتا ہوں، اور خریدار کہے: اگر تم پورا شفعہ لینا چاہو تو میں تمہیں سونپ دیتا ہوں، اور اگر چھوڑنا چاہو تو چھوڑ دو۔ جب خریدار اسے یہ اختیار دے کر سونپ دے تو شفیع کے لیے بس یہی ہے کہ پورا شفعہ لے لے یا اسے سونپ دے۔ اگر اس نے لے لیا تو وہ اس کا زیادہ حقدار ہے، ورنہ اس میں اس کا کچھ نہیں۔ {cite:muwatta-maruf-1997 p.254} {cite:muwatta-maruf-1997 p.255}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-21-shufa|الموطأ، كتاب الشفعة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/shufa|شفعہ]]۔
+## خلاصہ
+مالک نے فرمایا: جہاں تک کسی شخص کا حق دوسرے شریک سے خریدنے کا تعلق ہے، ان میں سے ایک شریک کہتا ہے: میں حق سے اپنے حصے کے مطابق لیتا ہوں۔ خریدار کہتا ہے: اگر تم پورا حق حق لینا چاہتے ہو تو میں تمہیں دے دوں گا۔ اگر تم اسے چھوڑنا چاہتے ہو تو دے دو۔ اگر خریدار اسے انتخاب دے اور دے دے تو شفاعت کرنے والے کے پاس کوئی چارہ نہیں کہ وہ پورا حق لے لے یا اسے دے دے۔ اگر وہ لے لے تو اس کا حق زیادہ ہے؛ ورنہ اس کے پاس کچھ نہیں ہے۔ {cite:muwatta-maruf-1997 p.254} {cite:muwatta-maruf-1997 p.255}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-21-shufa|المواطہ، کتاب پیشگی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/shufa|shufa]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ اس کے ریکارڈز 2089 میں موجود ہے۔ {cite:muwatta-maruf-1997 2089} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2089}

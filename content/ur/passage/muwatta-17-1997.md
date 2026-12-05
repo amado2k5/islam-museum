@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1997
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1997.md}
 ---
-## موجز
-مالک نے کہا: اس سامان کا بھاؤ لگانے میں کوئی حرج نہیں جو فروخت کے لیے رکا ہو، اور اس پر ایک سے زیادہ لوگ بھاؤ لگائیں۔ انہوں نے کہا: اگر لوگ پہلے بھاؤ لگانے والے کے پاس بھاؤ لگانا چھوڑ دیں تو قیمت میں باطل کی ایک شکل پکڑ لی جائے گی، اور بیچنے والوں پر ان کے سامان میں ناپسندیدہ بات داخل ہو جائے گی۔ ہمارے ہاں معاملہ اسی پر رہا ہے۔ {cite:muwatta-maruf-1997 p.217}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/bay|البیع]]۔
+## خلاصہ
+مالک نے فرمایا: ایسی چیز کے ساتھ سودے بازی میں کوئی حرج نہیں جو فروخت کے لیے بند ہو چکی ہو اور اس کے لیے ایک سے زیادہ لوگ سودے بازی کر رہے ہوں۔ انہوں نے فرمایا: اگر لوگ پہلے شخص پر بولی چھوڑ دیں تو وہ قیمت سے جھوٹا شک لے لیں گے، اور یہ بیچنے والوں پر ان کی ناپسندیدہ اشیاء کے لیے لاگو ہوگا۔ یہ معاملہ ہمارے ساتھ رہا۔ {cite:muwatta-maruf-1997 p.217}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1997 میں موجود ہے۔ {cite:muwatta-maruf-1997 1997} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1997}

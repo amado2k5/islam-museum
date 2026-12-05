@@ -2,10 +2,15 @@
 id: passage/muwatta-1-423
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-423.md}
 ---
-## موجز
-ایک اثر جو مالک زید بن اسلم سے، وہ عطاء بن یسار سے روایت کرتے ہیں کہ کعب الاحبار نے کہا، باب التشدید فی أن یمر أحد بین یدی المصلی میں: اگر نمازی کے سامنے سے گزرنے والا جان لیتا کہ اس پر کیا ہے تو اس کے لیے زمین میں دھنس جانا اس سے بہتر ہوتا کہ وہ نمازی کے سامنے سے گزرے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید، عبدالرزاق اور محمد بن الحسن نے روایت کیا۔ {cite:muwatta-maruf-1997 p.221}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/kab-al-ahbar|کعب الاحبار]]، و[[person/ata-ibn-yasar|عطاء بن یسار]]، و[[person/zayd-ibn-aslam|زید بن اسلم]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک کی روایت زید بن اسلم سے عطا ابن یسار سے کہی گئی کہ کعب الاحبر نے اس باب میں کہا ہے کہ کسی کے عبادت گزار کے سامنے سے گزرنے پر زور دیا گیا ہے: اگر سامنے والا جانتا ہو کہ اسے کیا کرنا ہے تو اسے نگلنا بہتر ہوگا بجائے اس کے کہ وہ اس کے پاس سے گزرے۔ تصدیق کنندہ میں ذکر ہے کہ اس نے یہ روایت مالک، ابو مسعب، سوید، عبد الرزاق اور محمد بن الحسن سے سنائی۔ {cite:muwatta-maruf-1997 p.221}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/kab-al-ahbar|سیاہی کی ایڑی]]، و [[person/ata-ibn-yasar|عطا بن یاسر]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,423 ہے۔ {cite:muwatta-maruf-1997 1.423} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.423}

@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1792
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1792.md}
 ---
-## موجز
-مالک نے کہا: جو شخص غلام یا لونڈی وارثوں سے یا دوسروں سے براءت کی شرط پر بیچے، تو وہ ہر عیب سے بری ہے، اور اس پر کوئی ضمانت نہیں، سوائے اس کے کہ وہ کوئی عیب جانتا ہو اور اسے چھپا لے۔ اگر اس نے کوئی عیب جان کر چھپایا تو براءت اسے فائدہ نہیں دے گی، اور وہ بیع رد کی جائے گی۔ ہمارے ہاں ضمانت صرف غلاموں میں ہے۔ {cite:muwatta-maruf-1997 p.134}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/uhda|العہدہ]]، و[[concept/ayb|العیب]]۔
+## خلاصہ
+مالک نے فرمایا: جو کوئی وارثوں یا معصوم لوگوں سے غلام یا بچے کو بیچتا ہے، وہ کسی عیب سے پاک ہے اور اس پر کوئی فرض نہیں، سوائے اس کے کہ وہ عیب کو جانتا اور چھپاتا۔ اگر وہ جان لے کہ عیب ہے اور اسے چھپایا تو اس کی چھوٹ کا کوئی فائدہ نہیں ہوگا، اور یہ فروخت مسترد ہو جائے گی، اور ہمارے پاس صرف غلاموں کے لیے کوئی سرپرستی ہے۔ {cite:muwatta-maruf-1997 p.134}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/uhda|uhda]]، و [[concept/ayb|ayb]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1792 میں موجود ہے۔ {cite:muwatta-maruf-1997 1792} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1792}

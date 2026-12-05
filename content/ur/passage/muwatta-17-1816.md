@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1816
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1816.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ ابو الرجال محمد بن عبدالرحمن سے، وہ اپنی والدہ عمرہ بنت عبدالرحمن سے روایت کرتے ہیں کہ انہوں نے سنا کہ ایک شخص نے رسول اللہ کے زمانے میں ایک باغ کا پھل خریدا، اس نے اس پر محنت کی اور اس میں کھڑا رہا یہاں تک کہ اس پر کمی ظاہر ہو گئی، تو اس نے باغ کے مالک سے کہا کہ کچھ کم کر دے یا اقالہ کر لے، لیکن مالک نے قسم کھا لی کہ ایسا نہیں کرے گا۔ خریدار کی والدہ رسول اللہ کے پاس گئیں اور آپ سے ذکر کیا، تو آپ نے فرمایا: اس نے قسم کھائی کہ وہ کوئی بھلائی نہیں کرے گا۔ باغ کے مالک نے یہ سنا تو اپنے ولی ⁦(نگران)⁩ کے پاس آیا اور کہا: یا رسول اللہ، وہ ⁦(پھل)⁩ اسی کا ہے۔ {cite:muwatta-maruf-1997 p.143} {cite:muwatta-maruf-1997 p.144}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/abu-al-rijal-muhammad-ibn-abd-al-rahman-ibn-harithah|ابو الرجال محمد بن عبدالرحمن بن حارثہ]]، و[[person/amra-bint-abd-al-rahman|عمرہ بنت عبدالرحمن]]۔ ویُبنی علیه فی ابواب [[concept/jaiha|الجائحہ]]۔
+## خلاصہ
+یحییٰ مالک سے ابو الرجل محمد بن عبدالرحمن سے اپنی والدہ عمرہ بنت عبدالرحمن سے روایت کرتے ہیں کہ انہوں نے سنا کہ رسول اللہ کے زمانے میں ایک آدمی نے دیوار کا پھل خریدا تھا، اس نے اس کا معائنہ کیا اور مضبوطی سے کھڑا رہا یہاں تک کہ اس کی کمی واضح ہو گئی۔ اس نے دیوار کے رب سے کہا کہ وہ اسے ہٹا دے یا ہٹا دے، اور اس نے قسم کھائی کہ ایسا نہیں کرے گا۔ خریدار کی والدہ رسول اللہ کے پاس گئیں اور ان سے یہ بات بتائی، اور انہوں نے کہا: انہوں نے کوئی بھلائی نہیں کی۔ دیوار کے رب نے یہ سنا، تو وہ اپنے سرپرست کے پاس گئے اور کہا: اے رسول اللہ، یہ ان کا ہے۔ {cite:muwatta-maruf-1997 p.143} {cite:muwatta-maruf-1997 p.144}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/abu-al-rijal-muhammad-ibn-abd-al-rahman-ibn-harithah|abu al rijal muhammad ibn abd al rahman ibn harithah]]، و [[person/amra-bint-abd-al-rahman|amra bint abd al rahman]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/jaiha|jaiha]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1816 میں موجود ہے۔ {cite:muwatta-maruf-1997 1816} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1816}

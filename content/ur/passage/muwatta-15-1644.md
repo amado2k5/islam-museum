@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1644
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1644.md}
 ---
-## موجز
-مالک کہتے ہیں: اللہ تبارک و تعالیٰ نے ان لوگوں کے بارے میں فرمایا جو اپنی بیویوں پر تہمت لگائیں اور ان کے پاس خود اپنے سوا گواہ نہ ہوں، تو ان میں سے ایک کی گواہی یہ ہے کہ وہ اللہ کی قسم کھا کر چار گواہیاں دے، پھر پانچویں میں کہے کہ اگر وہ جھوٹوں میں سے ہے تو اس پر اللہ کی لعنت ہو؛ اور عورت سے عذاب اس طرح دور ہوتا ہے کہ وہ چار گواہیاں دے، پھر پانچویں میں کہے کہ اگر وہ سچوں میں سے ہے تو اس پر اللہ کا غضب ہو۔ اور وہ سورۂ النور کی آیات سے استشہاد کرتے ہیں۔ {cite:muwatta-maruf-1997 p.78}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/lian|اللعان]]۔
+## خلاصہ
+مالک فرماتے ہیں: اللہ نے فرمایا: جو اپنی بیویوں پر الزام لگاتے ہیں اور ان کے سوا کوئی گواہ نہیں، ان میں سے ایک اللہ کی چار گواہی دیتا ہے، پھر پانچواں اگر جھوٹا ہے تو لعنت دیتا ہے، اور سزا چار شہادتوں سے ٹل جاتی ہے، اور پانچویں غصے میں اگر سچے ہو۔ وہ سورۃ نور کی آیات نقل کرتے ہیں۔ {cite:muwatta-maruf-1997 p.78}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/lian|lian]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1644 میں موجود ہے۔ {cite:muwatta-maruf-1997 1644} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1644}

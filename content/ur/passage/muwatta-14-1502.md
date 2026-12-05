@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1502
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1502.md}
 ---
-## موجز
-مالک کہتے ہیں: اس عورت کے بارے میں جس کا باپ اس کا نکاح کرے اور اس کے مہر میں وہ تحفہ شرط کرے جو اسے دیا جائے، تو جو بھی شرط ایسی ہو جس سے نکاح منعقد ہو، وہ اس کی بیٹی کا حق ہے اگر وہ اسے طلب کرے؛ اور اگر اس کا شوہر ہم بستری سے پہلے اسے طلاق دے دے تو شوہر پر اس تحفے کا آدھا حصہ لازم ہے جس سے نکاح منعقد ہوا تھا۔ {cite:muwatta-maruf-1997 p.32}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک اس عورت کے بارے میں کہتے ہیں جس کے والد اس سے شادی کرتے ہیں اور شرط رکھتے ہیں کہ جہیز وہ شادی ہے جو اس کے والد قبول کرے۔ اگر شادی کی کوئی شرط ہو تو وہ اس کی بیٹی کی ہوگی اگر وہ اس کی خواہش کرے، اور اگر اس کا شوہر اس سے طلاق لے لے تو اس کے شوہر کو شادی کے معاہدے میں حصہ ملے گا۔ {cite:muwatta-maruf-1997 p.32}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1502 میں موجود ہے۔ {cite:muwatta-maruf-1997 1502} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1502}

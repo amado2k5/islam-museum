@@ -2,10 +2,15 @@
 id: passage/muwatta-10-1412
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-10-1412.md}
 ---
-## موجز
-مالک، نافع سے روایت کرتے ہیں کہ عبداللہ بن عمر فرمایا کرتے تھے: جب اونٹنی ذبح کی جائے تو اس کے پیٹ میں جو بچہ ہو اس کا ذبح اس کی ماں کا ذبح ہے، جب اس کی پیدائش مکمل ہو چکی ہو اور اس کے بال اگ آئے ہوں؛ اور اگر وہ ماں کے پیٹ سے زندہ نکلے تو اسے ذبح کیا جائے یہاں تک کہ اس کے پیٹ سے خون بہہ جائے۔ محقق ذکر کرتے ہیں کہ اس میں وقف ⁦(یعنی موقوف ہونا)⁩ ابو حاتم رازی، ابن عدی اور بیہقی کے نزدیک درست ہے۔ {cite:muwatta-maruf-1997 p.633}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-10-dhaba-ih|الموطأ، کتاب الذبائح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/nafi-al-madani|نافع المدنی]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[practice/dhabh|الذبح]]۔
+## خلاصہ
+مالک نافع سے روایت کرتے ہیں کہ عبداللہ ابن عمر کہا کرتے تھے: جب اونٹ ذبح کی جاتی ہے تو اس کے پیٹ میں موجود حکمت اس کی حکمت کی طرح ہوتی ہے، جب وہ پیدا ہو چکی ہو اور اس کے بال اگ جائیں۔ جب وہ اپنی ماں کے پیٹ سے نکلتی ہے تو اسے ذبح کیا جاتا ہے جب تک کہ اس کے جسم سے خون نکل نہ آ جائے۔ تصدیق کنندہ کے مطابق اس معاملے میں وقفہ ابو حاتم الرازی، ابن عدی، اور البیحقی کے مطابق درست نظر ہے۔ {cite:muwatta-maruf-1997 p.633}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-10-dhaba-ih|المواطہ، کتاب قربانیاں]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dhabh|dhabh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1412 میں موجود ہے۔ {cite:muwatta-maruf-1997 1412} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1412}

@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1899
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1899.md}
 ---
-## موجز
-مالک، یونس بن یوسف سے روایت کرتے ہیں، وہ سعید بن المسیب سے روایت کرتے ہیں کہ عمر بن الخطاب حاطب بن ابی بلتعہ کے پاس سے گزرے، وہ بازار میں اپنی کشمش بیچ رہے تھے، تو عمر نے ان سے کہا: یا تو بھاؤ بڑھاؤ، یا ہمارے بازار سے اٹھا لو۔ {cite:muwatta-maruf-1997 p.180}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/yunus-ibn-yusuf|یونس بن یوسف]]، و[[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/hatib-ibn-abi-baltaa|حاطب بن ابی بلتعہ]]۔ ویُبنی علیه فی ابواب [[concept/ihtikar|الاحتکار]]۔
+## خلاصہ
+مالک نے یونس بن یوسف سے سعید بن المسیب سے روایت کی ہے کہ عمر بن خطاب حاطب بن ابی بلطاہ کے پاس سے گزرا جب وہ بازار میں کشمش بیچ رہے تھے۔ عمر نے کہا: یا تو قیمت بڑھاؤ یا ہماری مارکیٹ سے بڑھاؤ۔ {cite:muwatta-maruf-1997 p.180}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yunus-ibn-yusuf|yunus ibn yusuf]]، و [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/hatib-ibn-abi-baltaa|حاتب بن ابی بلطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/ihtikar|ihtikar]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1899 میں موجود ہے۔ {cite:muwatta-maruf-1997 1899} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1899}

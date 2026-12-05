@@ -2,10 +2,15 @@
 id: passage/muwatta-18-2044
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-18-2044.md}
 ---
-## موجز
-یحییٰ نے کہا: مالک نے اس شخص کے بارے میں کہا جسے کسی نے قراض کا مال دیا، اس نے اس سے سامان خریدا، تو مال کے مالک نے اس سے کہا: اسے بیچ دو، اور مال لینے والے نے کہا: میں بیچنے کی کوئی وجہ نہیں دیکھتا، تو ان دونوں میں اس پر اختلاف ہو گیا۔ کہا: ان دونوں میں سے کسی کی بات کی طرف نہ دیکھا جائے، بلکہ اس سامان کو پہچاننے اور اس کی سمجھ رکھنے والوں سے پوچھا جائے۔ اگر وہ بیچنے کی کوئی وجہ دیکھیں تو ان دونوں پر وہ بیچا جائے، اور اگر وہ انتظار کی وجہ دیکھیں تو انتظار کیا جائے۔ {cite:muwatta-maruf-1997 p.235}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-18-qiraad|الموطأ، کتاب القراض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/qiradh|القراض]]۔
+## خلاصہ
+یحییٰ نے فرمایا: مالک نے کہا کہ ایک شخص نے کسی اور کو قرض دیا اور اس سے ایک چیز خریدی۔ پیسے کے مالک نے کہا: اسے بیچ دو۔ جس نے پیسے لیے اس نے کہا: میں فروخت کی کوئی وجہ نہیں دیکھتا۔ اس پر وہ مختلف تھے۔ انہوں نے کہا: ان دونوں کی رائے پر غور نہیں کرنا چاہیے اور ان سے پوچھنا چاہیے جنہیں اس چیز کے بارے میں علم اور بصیرت ہو۔ اگر وہ فروخت کی وجہ دیکھیں تو وہ انہیں بیچ دیا جاتا ہے، اور اگر وہ انتظار کرنے کی وجہ دیکھیں تو انتظار کریں۔ {cite:muwatta-maruf-1997 p.235}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-18-qiraad|الموطا، کتاب القرد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qiradh|qiradh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2044 میں موجود ہے۔ {cite:muwatta-maruf-1997 2044} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2044}

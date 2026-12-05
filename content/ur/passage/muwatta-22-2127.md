@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2127
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2127.md}
 ---
-## موجز
-مالک کا قول: ہمارے ہاں متفقہ معاملہ یہ ہے کہ بچوں کی گواہی ان کے آپس کے زخموں میں قبول ہوتی ہے، اور دوسروں پر قبول نہیں ہوتی۔ ان کی گواہی صرف ان کے آپس کے زخموں میں ہے اور اس کے سوا کسی چیز میں نہیں، جب یہ اس سے پہلے ہو کہ وہ جدا ہو جائیں، یا بہک جائیں، یا انہیں معلوم ہو جائے۔ اور اگر وہ جدا ہو جائیں تو ان کی گواہی نہیں، الا یہ کہ انہوں نے عادل لوگوں کو جدا ہونے سے پہلے اپنی گواہی پر گواہ بنا لیا ہو۔ {cite:muwatta-maruf-1997 p.269}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/shahada|الشهادتان]]۔
+## خلاصہ
+مالک نے فرمایا: ہمارا معاملہ یہ ہے کہ ان میں سے لڑکوں کی گواہی زخموں کے لیے جائز ہے، دوسروں کے لیے نہیں۔ ان کے درمیان گواہی صرف زخموں کے لیے جائز ہے، دیگر صورتوں میں نہیں، اگر یہ علیحدگی، چھپنے یا جاننے سے پہلے ہوئی ہو۔ اگر وہ جدا ہوئے ہوں تو ان کے پاس کوئی گواہی نہیں، جب تک کہ وہ اپنی گواہی واپس لینے کا گواہ نہ ہوں۔ {cite:muwatta-maruf-1997 p.269}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/shahada|دونوں سرٹیفیکیٹس]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2127 میں موجود ہے۔ {cite:muwatta-maruf-1997 2127} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2127}

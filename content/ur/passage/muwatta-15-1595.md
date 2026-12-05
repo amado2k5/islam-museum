@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1595
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-15-1595.md}
 ---
-## موجز
-مالک، عبدالرحمن بن القاسم سے، وہ اپنے والد سے، وہ ام المومنین عائشہ سے روایت کرتے ہیں کہ انہوں نے عبدالرحمن بن ابی بکر کے لیے قریبہ بنت ابی امیہ کو پیغام دیا تو انہوں نے ان کا نکاح کر دیا۔ پھر وہ لوگ عبدالرحمن سے ناراض ہوئے اور کہا: ہمارا نکاح عائشہ کے سوا کسی نے نہیں کیا تھا؛ تو عائشہ نے عبدالرحمن کو بلوایا اور ان سے یہ بات ذکر کی، تو انہوں نے قریبہ کا معاملہ اس کے ہاتھ میں دے دیا، تو اس نے اپنے شوہر کو پسند کیا، اور یہ طلاق نہ ہوئی۔ {cite:muwatta-maruf-1997 p.63}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-15-talaq|الموطأ، کتاب الطلاق]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/aisha|عائشہ بنت ابی بکر]]، و[[person/abd-al-rahman-ibn-abi-bakr|عبدالرحمن بن ابی بکر]]، و[[person/qurayba-bint-abi-umayya|قریبہ بنت ابی امیہ]]، و[[person/abd-al-rahman-ibn-al-qasim|عبدالرحمن بن القاسم]]۔ ویُبنی علیه فی ابواب [[concept/talaq|الطلاق]]۔
+## خلاصہ
+مالک نے عبد الرحمن ابن قاسم سے اپنے والد عائشہ ⁦(والدہ مومنین)⁩ سے روایت کی کہ اس نے عبدالرحمن بن ابی بکر، جو ابی امیہ کے رشتہ دار تھے، کو شادی کی اور انہوں نے شادی کر لی۔ پھر انہوں نے عبدالرحمن کو ملامت کی اور کہا، 'ہم نے صرف عائشہ سے شادی کی۔' تو عائشہ نے عبدالرحمن کو بلایا، جس نے اسے یہ بات بتائی۔ اس نے ایک رشتہ دار کا معاملہ اس کے حوالے کر دیا، اس لیے عائشہ نے اپنا شوہر چنا، لیکن یہ طلاق نہیں تھی۔ {cite:muwatta-maruf-1997 p.63}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-15-talaq|المواطہ، کتاب طلاق]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/aisha|عائشہ بنت ابی بکر]]، و [[person/abd-al-rahman-ibn-abi-bakr|عبدالرحمن ابن ابی بکر]]، و [[person/qurayba-bint-abi-umayya|qurayba bint abi umayya]]، و [[person/abd-al-rahman-ibn-al-qasim|عبدالرحمن ابن القاسم]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talaq|talaq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1595 میں موجود ہے۔ {cite:muwatta-maruf-1997 1595} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1595}

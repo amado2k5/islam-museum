@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1905
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1905.md}
 ---
-## موجز
-مالک نے کہا: نجیب ⁦(عمدہ)⁩ اونٹ کو دو اونٹوں یا سامان ڈھونے والے کئی اونٹوں کے بدلے، اونٹوں کے گلے کے حاشیے سے، خریدنے میں کوئی حرج نہیں، اگرچہ وہ ایک ہی قسم کے ہوں۔ اس میں سے دو کو ایک کے بدلے ادھار خریدنے میں کوئی حرج نہیں، جب وہ مختلف ہوں اور ان کا اختلاف ظاہر ہو، اور اگر ایک دوسرے سے ملتے جلتے ہوں، تو اگر ان کی جنسیں مختلف ہوں یا نہ ہوں، ان میں سے دو کو ایک کے بدلے ادھار نہ لیا جائے۔ {cite:muwatta-maruf-1997 p.181}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/riba|الربا]]، و[[concept/bay|البیع]]۔
+## خلاصہ
+مالک نے فرمایا: دو اونٹوں یا اونٹوں کے مال سے ایک معزز اونٹ خریدنے میں کوئی حرج نہیں، چاہے وہ ایک ہی نعمت کے حامل ہوں۔ دو اونٹ ایک کے لیے مقررہ تاریخ پر خریدنے میں کوئی حرج نہیں؛ اگر وہ مختلف ہوں تو ان کے فرق واضح ہو جاتے ہیں، چاہے وہ ایک جیسے ہوں، اور ان کی نسل مختلف ہو یا نہ ہو، تو دو کے بدلے ایک اونٹ کو مقررہ مدت کے لیے نہیں لیا جا سکتا۔ {cite:muwatta-maruf-1997 p.181}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/riba|riba]]، و [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1905 میں موجود ہے۔ {cite:muwatta-maruf-1997 1905} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1905}

@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1549
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1549.md}
 ---
-## موجز
-مالک، ابراہیم بن ابی عبلہ سے، وہ عبدالملک بن مروان سے روایت کرتے ہیں کہ انہوں نے اپنے ایک ساتھی کو ایک لونڈی ہبہ کی، پھر اس سے اس کے بارے میں پوچھا، تو اس نے کہا: میں نے ارادہ کیا تھا کہ اسے اپنے بیٹے کو ہبہ کر دوں تو وہ اس کے ساتھ ایسا ویسا کرے گا۔ تو عبدالملک بن مروان نے کہا: وہ تجھ سے زیادہ پرہیزگار تھا، اس نے اپنے بیٹے کو لونڈی ہبہ کی، پھر کہا: اس کے قریب نہ جانا، کیونکہ میں نے اس کی پنڈلی بے پردہ دیکھی ہے۔ {cite:muwatta-maruf-1997 p.47}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/ibrahim-ibn-abi-ablah|ابراہیم بن ابی عبلہ]]، و[[person/abd-al-malik-ibn-marwan|عبدالملک بن مروان]]، و[[person/marwan-ibn-al-hakam|مروان بن الحکم]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک نے ابراہیم ابن ابی ابلہ سے عبد الملك بن مروان سے روایت کی کہ اس نے اپنی ایک ساتھی کو ایک غلام لڑکی تحفے میں دی اور پھر اس سے اس بارے میں پوچھا۔ اس نے کہا، 'میں نے اسے اپنے بیٹے کو دینے کا ارادہ کیا ہے، اور وہ اس کے ساتھ فلاں کرے گا۔' عبدالملک نے کہا، 'مروان تم سے زیادہ نیک تھا، اور اس نے اپنے بیٹے کو ایک کنیچی دی۔' پھر اس نے کہا، 'اس کے قریب مت جانا، کیونکہ میں نے اس کی ٹانگ کو بے نقاب دیکھا ہے۔' {cite:muwatta-maruf-1997 p.47}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/ibrahim-ibn-abi-ablah|ibrahim ibn abi ablah]]، و [[person/abd-al-malik-ibn-marwan|عبد الملک ابن مروان]]، و [[person/marwan-ibn-al-hakam|مروان بن الحکم]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1549 میں موجود ہے۔ {cite:muwatta-maruf-1997 1549} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1549}

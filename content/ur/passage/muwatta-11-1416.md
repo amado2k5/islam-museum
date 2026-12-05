@@ -2,10 +2,15 @@
 id: passage/muwatta-11-1416
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-11-1416.md}
 ---
-## موجز
-مالک کو پہنچا کہ سعید بن المسیب اس بات کو ناپسند کرتے تھے کہ پالتو جانور کو اس چیز سے مارا جائے جس سے شکار مارا جاتا ہے، جیسے تیر اندازی اور اس جیسی چیزیں۔ {cite:muwatta-maruf-1997 p.635}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-11-sayd|الموطأ، کتاب الصید]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/said-ibn-al-musayyab|سعید بن المسیب]]۔ ویُبنی علیه فی ابواب [[practice/sayd|الصید]]۔
+## خلاصہ
+مالک نے سنا کہ سعید ابن المسیب کو یہ پسند نہیں تھا کہ انسان کو اسی طریقے سے قتل کیا جائے جو شکار کے لیے استعمال ہوتا ہے، پھینکنے اور اسی طرح کی چیزیں۔ {cite:muwatta-maruf-1997 p.635}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-11-sayd|المواطہ، کتاب شکار]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/said-ibn-al-musayyab|سعید بن المصیب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sayd|sayd]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1416 میں موجود ہے۔ {cite:muwatta-maruf-1997 1416} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1416}

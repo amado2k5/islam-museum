@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1932
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1932.md}
 ---
-## موجز
-مالک نے کہا: ان تمام اقسام میں سے جو تم نے خریدیں، اسے قبضہ کرنے سے پہلے اس کے بیچنے والے کے سوا کسی اور کو بیچنے میں کوئی حرج نہیں، جب تم اس کی قیمت وصول کر چکے ہو، بشرطیکہ تم نے اسے پیمانے یا وزن سے خریدا ہو۔ اور اگر تم نے اسے اندازے سے خریدا ہو تو اسے اس کے بیچنے والے کے سوا کسی اور کو نقد یا ادھار پر بیچ دو۔ اس لیے کہ اندازے سے خریدنے کی صورت میں اس کی ضمانت تم پر ہے، اور پیمانے یا وزن سے خریدنے کی صورت میں اس کی ضمانت تم پر نہیں جب تک تم اسے تول کر پورا وصول نہ کر لو۔ {cite:muwatta-maruf-1997 p.191}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/bay|البیع]]۔
+## خلاصہ
+مالک نے فرمایا: اگر آپ یہ سب اشیاء خریدتے ہیں تو اسے کسی اور سے ملنے سے پہلے بیچنے میں کوئی حرج نہیں، اگر آپ کو اس کی قیمت ماپ یا وزن کے حساب سے مل جائے۔ اگر آپ اسے نقد میں خریدتے ہیں تو اسے نقد یا قرض پر بیچیں۔ کیونکہ اگر آپ نقد خریدیں تو اس کی ذمہ داری آپ کی ہے، اور اگر آپ اسے بڑی مقدار میں خریدیں تو اس کی ذمہ داری آپ کی نہیں ہے جب تک کہ آپ اسے تول کر جمع نہ کریں۔ {cite:muwatta-maruf-1997 p.191}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1932 میں موجود ہے۔ {cite:muwatta-maruf-1997 1932} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1932}

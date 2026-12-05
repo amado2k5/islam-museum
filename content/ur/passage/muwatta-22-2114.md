@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2114
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2114.md}
 ---
-## موجز
-مالک کا قول: ہمارے ہاں سنت یہ ہے کہ فیصلہ ایک گواہ کے ساتھ قسم پر ہوتا ہے: حق والا اپنے گواہ کے ساتھ قسم کھائے اور اپنا حق پائے۔ اگر وہ قسم سے انکار کر دے تو مدعا علیہ سے قسم لی جائے، پس اگر وہ قسم کھا لے تو اس سے وہ حق ساقط ہو جاتا ہے، اور اگر وہ قسم سے انکار کرے تو حق اس کے خلاف ثابت ہو جاتا ہے۔ {cite:muwatta-maruf-1997 p.264}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/shahada|الشهادتان]]۔
+## خلاصہ
+مالک نے فرمایا: سنت نے واحد گواہ کے ساتھ حلف سے فیصلہ کیا ہے؛ حق کا مالک اپنے گواہ کے ساتھ قسم کھاتا ہے اور اس کا حق ہے۔ اگر وہ قسم کھانے سے انکار کرے اور قسم کھانے سے انکار کرے تو وہ ضروری قسم کھاتا ہے؛ اگر وہ قسم کھاتا ہے تو وہ حق اس سے چھین لیا جاتا ہے۔ اور اگر وہ قسم کھانے سے انکار کرتا ہے تو حق مالک کے لیے قائم ہو جاتا ہے۔ {cite:muwatta-maruf-1997 p.264}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/shahada|دونوں سرٹیفیکیٹس]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2114 میں موجود ہے۔ {cite:muwatta-maruf-1997 2114} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2114}

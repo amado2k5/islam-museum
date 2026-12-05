@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1933
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1933.md}
 ---
-## موجز
-مالک نے کہا: ہمارے ہاں اس چیز کے بارے میں معاملہ جو پیمانے یا وزن سے بیچی جاتی ہو اور نہ کھائی جاتی ہو نہ پی جاتی ہو، جیسے عصفر، گٹھلی، خبط، کتم اور اس جیسی چیزیں: ہر قسم میں سے دو کو ایک کے بدلے ہاتھوں ہاتھ لینے میں کوئی حرج نہیں، لیکن ایک ہی قسم میں سے دو کو ایک کے بدلے ادھار لینا جائز نہیں۔ اور اگر دونوں قسمیں مختلف ہوں اور ان کا اختلاف ظاہر ہو تو ان میں سے دو کو ایک کے بدلے ادھار لینے میں کوئی حرج نہیں۔ {cite:muwatta-maruf-1997 p.191}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/riba|الربا]]۔
+## خلاصہ
+مالک نے فرمایا: ہمارا حکم ہے کہ جو چیز ناپی یا تولی جائے، جیسے زعفران، گڑھے، مارنا، چھپانا وغیرہ: ہر قسم کے دو کو ایک کے لیے ہاتھ سے ہاتھ میں لینے میں کوئی حرج نہیں، اور ایک قسم سے دو کو ایک کے لیے ہمیشہ کے لیے نہ لینا۔ اگر دونوں اقسام مختلف ہوں اور ان کے اختلافات واضح ہو جائیں تو دو اقسام کو ایک کے لیے ایک کے لیے مقرر مدت کے لیے لینے میں کوئی حرج نہیں۔ {cite:muwatta-maruf-1997 p.191}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/riba|riba]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1933 میں موجود ہے۔ {cite:muwatta-maruf-1997 1933} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1933}

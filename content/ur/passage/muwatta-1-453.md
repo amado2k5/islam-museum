@@ -2,10 +2,15 @@
 id: passage/muwatta-1-453
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-453.md}
 ---
-## موجز
-ایک اثر جو مالک ابو جعفر القاری سے روایت کرتے ہیں، باب الالتفات والتصفیق عند الحاجۃ فی الصلاۃ میں: وہ نماز پڑھا رہے تھے اور عبداللہ بن عمر ان کے پیچھے تھے، انہیں احساس نہ ہوا؛ وہ مڑ کر دیکھنے لگے تو ابن عمر نے انکار کے طور پر انہیں اشارہ کیا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور عبدالرزاق نے روایت کیا۔ {cite:muwatta-maruf-1997 p.232} {cite:muwatta-maruf-1997 p.233}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/abu-jafar-al-qari|ابو جعفر القاری]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+ملک نے ابو جعفر قاری کی روایت میں نماز کے دوران ضرورت کے وقت مڑنے اور تالی بجانے کے باب میں کہا: وہ بغیر ہچکچاہٹ کے عبداللہ بن عمر کے ساتھ نماز پڑھ رہے تھے، تو وہ مڑے اور ابن عمر نے ناپسندیدگی سے آنکھ مار دی۔ تصدیق کرنے والے میں ذکر ہے کہ انہوں نے یہ قصہ مالک، ابو مسعب، سوید، اور عبد الرزاق سے روایت کی۔ {cite:muwatta-maruf-1997 p.232} {cite:muwatta-maruf-1997 p.233}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/abu-jafar-al-qari|abu jafar al qari]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,453 ہے۔ {cite:muwatta-maruf-1997 1.453} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.453}

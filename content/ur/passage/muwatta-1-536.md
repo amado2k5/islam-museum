@@ -2,10 +2,15 @@
 id: passage/muwatta-1-536
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-536.md}
 ---
-## موجز
-مالک کا قول: سورۂ الواقعہ کی انجاسیویں آیت میں، کہ اسے صرف پاک لوگ چھوتے ہیں [[passage/quran-56-79|الواقعہ 79]]، سب سے عمدہ بات یہ سنی گئی کہ یہ سورۂ عبس کی ان آیات کی مانند ہے جو صحیفوں کے بارے میں ہیں جو بلند قدر اور پاکیزہ ہیں، جنہیں معزز و نیک کاتبوں کے ہاتھوں میں رکھا گیا [[passage/quran-80-11|عبس 11–16]]، یعنی مراد فرشتے ہیں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.275} {cite:muwatta-maruf-1997 p.276}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-01-salat|الموطأ، کتاب الصلاۃ]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/tahara|الطہارۃ]]۔
+## خلاصہ
+مالک کے لیے ایک کہاوت: سورۃ الوقیۃ کی 70 ویں آیت میں سب سے بہترین بات جو انہوں نے سنی وہ یہ ہے کہ صرف پاک لوگ ہی اسے چھوتے ہیں [[passage/quran-56-79|واقعہ 79]]، یہ سورۃ عباس کی آیات کی طرح ہے جو معزز اخبارات میں یاد دہانی کے بارے میں ہے جو معزز اور نیک میزوں کے ہاتھوں پائی جاتی ہے۔ [[passage/quran-80-11|ایبز 11–16]]، یعنی اصل معنی فرشتے ہیں۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ ملک ابو مصعب سے روایت کی۔ {cite:muwatta-maruf-1997 p.275} {cite:muwatta-maruf-1997 p.276}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tahara|پاکیزگی]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,536 ہے۔ {cite:muwatta-maruf-1997 1.536} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.536}

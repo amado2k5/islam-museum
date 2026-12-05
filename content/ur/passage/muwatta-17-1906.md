@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1906
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-17-1906.md}
 ---
-## موجز
-مالک نے کہا: اور جو مکروہ ہے اس کی تفسیر یہ ہے کہ ایک اونٹ دو اونٹوں کے بدلے لیا جائے، جبکہ ان دونوں کے درمیان عمدگی اور سواری کی صلاحیت میں کوئی فرق نہ ہو۔ جب معاملہ ایسا ہو جیسا میں نے بیان کیا تو ان میں سے دو کو ایک کے بدلے ادھار نہ خریدا جائے۔ اور اس میں کوئی حرج نہیں کہ تم جو اونٹ خریدو اسے پورا وصول کرنے سے پہلے اسی شخص کے سوا کسی اور کو بیچ دو جس سے تم نے خریدا، جب تم اس کی قیمت نقد دے چکے ہو۔ {cite:muwatta-maruf-1997 p.181} {cite:muwatta-maruf-1997 p.182}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-17-buyu|الموطأ، کتاب البیوع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/riba|الربا]]، و[[concept/bay|البیع]]۔
+## خلاصہ
+مالک نے فرمایا: ناپسندیدگی کی وضاحت یہ ہے کہ اونٹ کو دو اونٹوں کے لیے لیا جاتا ہے، اور ان میں اشرافیہ یا سفر کے لحاظ سے کوئی فرق نہیں۔ اگر یہ ویسا ہی ہے جیسا میں نے آپ کو بیان کیا ہے، تو دو اونٹ ایک کے لیے مقررہ تاریخ پر نہیں خریدے جاتے۔ جو کچھ آپ نے اس سے خریدا ہے اسے مکمل قیمت ادا کرنے سے پہلے بیچنے میں کوئی حرج نہیں، سوائے اس کے جو آپ نے اس سے خریدا ہے، اگر آپ اس کی قیمت ادا کریں۔ {cite:muwatta-maruf-1997 p.181} {cite:muwatta-maruf-1997 p.182}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-17-buyu|الموطع، کتاب فروخت]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/riba|riba]]، و [[concept/bay|bay]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1906 میں موجود ہے۔ {cite:muwatta-maruf-1997 1906} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1906}

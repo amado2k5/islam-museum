@@ -2,10 +2,15 @@
 id: passage/muwatta-1-522
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-522.md}
 ---
-## موجز
-باب النہی عن البصاق فی القبلۃ میں پہلی حدیث۔ یحییٰ، مالک سے، وہ نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں: نبی نے قبلہ کی دیوار پر تھوک دیکھا تو اسے کھرچ دیا، پھر لوگوں کی طرف متوجہ ہو کر فرمایا: جب تم میں سے کوئی نماز پڑھ رہا ہو تو اپنے سامنے نہ تھوکے، کیونکہ جب وہ نماز پڑھتا ہے تو اللہ اس کے چہرے کے سامنے ہوتا ہے۔ محقق اسے بخاری (406)، مسلم (2/75)، نسائی (2/51)، احمد، ابو عوانہ، بغوی اور بیہقی کے ہاں مالک کے شاگردوں کے طرق سے تخریج کرتے ہیں، اور التمہید (14/154) کا حوالہ دیتے ہیں۔ {cite:muwatta-maruf-1997 p.270}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-01-salat|الموطأ، کتاب الصلاۃ]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع مولیٰ ابن عمر]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+قبلہ میں تھوکنے کی ممانعت کے باب کی پہلی حدیث ہے۔ یحییٰ نے مالک سے نبی سے عبداللہ ابن عمر کی روایت کی ہے: نبی نے قبلہ کی دیوار پر تھوک دیکھا، رگڑا، پھر لوگوں کی طرف مڑ کر کہا: اگر تم میں سے کوئی نماز پڑھ رہا ہے تو اس کے چہرے کے سامنے تھوک نہ دے، کیونکہ اللہ اس کے چہرے کو چومتا ہے جب وہ نماز پڑھتا ہے۔ یہ روایت المحقق نے بھی البخاری (406)، مسلم (2/75)، النسائی (2/51)، احمد، ابو عوانہ، البقاوی اور البیحقی میں مالک کے صحابہ کی زنجیروں سے روایت کی ہے، اور وہ الطمهید (14/154) کا حوالہ دیتے ہیں۔ {cite:muwatta-maruf-1997 p.270}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,522 ہے۔ {cite:muwatta-maruf-1997 1.522} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.522}

@@ -2,10 +2,15 @@
 id: passage/muwatta-20-2073
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-20-2073.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ ربیعہ بن ابی عبدالرحمن سے، وہ حنظلہ بن قیس الزرقی سے، وہ رافع بن خدیج سے روایت کرتے ہیں کہ رسول اللہ نے کھیتوں کو کرایہ پر دینے سے منع فرمایا۔ حنظلہ کہتے ہیں: میں نے رافع بن خدیج سے پوچھا: سونے اور چاندی کے بدلے؟ تو انہوں نے کہا: سونے اور چاندی کے بدلے تو اس میں کوئی حرج نہیں۔ {cite:muwatta-maruf-1997 p.249}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-20-kira-al-ard|الموطأ، كتاب كراء الأرض]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]، و[[person/rabiah-ibn-abi-abd-al-rahman|ربیعہ بن ابی عبدالرحمن]]، و[[person/handhala-ibn-qays|حنظلہ بن قیس]]، و[[person/rafi-ibn-khadij|رافع بن خدیج]]۔ ویُبنی علیه فی ابواب [[concept/ijara|اجارہ]]۔
+## خلاصہ
+یحییٰ مالک سے ربیعہ بن ابی عبدالرحمن سے حنزلہ بن قیس الزرقی سے رافیع بن خدیج سے روایت کرتے ہیں کہ رسول اللہ نے کھیت کرایہ پر دینے سے منع کیا۔ حنزلہ نے فرمایا: میں نے رفیع ابن خدیج سے پوچھا: سونے اور کاغذ کے ساتھ؟ انہوں نے کہا: سونے اور کاغذ میں کوئی حرج نہیں۔ {cite:muwatta-maruf-1997 p.249}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-20-kira-al-ard|الموطا، زمین کے کرایہ کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/rabiah-ibn-abi-abd-al-rahman|rabiah ibn abi abd al rahman]]، و [[person/handhala-ibn-qays|handhala ibn qays]]، و [[person/rafi-ibn-khadij|رفیع بن خدیج]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/ijara|ijara]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2073 میں موجود ہے۔ {cite:muwatta-maruf-1997 2073} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2073}

@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1538
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-14-1538.md}
 ---
-## موجز
-مالک کو پہنچا کہ سعید بن المسیب اور سلیمان بن یسار سے ایک ایسے شخص کے بارے میں پوچھا گیا جس نے اپنے غلام کا نکاح اپنی لونڈی سے کیا، پھر غلام نے اسے البتہ طلاق دے دی، پھر اس کے آقا نے وہ لونڈی اسے ہبہ کر دی، کیا وہ ملکِ یمین کے ذریعے اس کے لیے حلال ہے؟ تو ان دونوں نے کہا: وہ اس کے لیے حلال نہیں یہاں تک کہ وہ کسی اور شوہر سے نکاح کرے۔ {cite:muwatta-maruf-1997 p.44}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-14-nikah|الموطأ، کتاب النکاح]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/sulayman-ibn-yasar|سلیمان بن یسار]]۔ ویُبنی علیه فی ابواب [[concept/nikah|النکاح]]۔
+## خلاصہ
+مالک روایت کرتے ہیں کہ انہوں نے سنا کہ سعید بن المسیب اور سلیمان بن یاسر سے پوچھا گیا کہ ایک شخص نے غلام کی شادی اپنے غلام سے کی، غلام نے اسے مکمل طور پر طلاق دے دی، پھر مالک نے اسے تحفے میں دے دیا۔ کیا اس کے لیے حلف کی ملکیت لینا جائز ہے؟ انہوں نے کہا: یہ اس کے لیے جائز نہیں جب تک وہ کسی دوسرے شوہر سے شادی نہ کرے۔ {cite:muwatta-maruf-1997 p.44}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-14-nikah|المواطہ، کتاب شادی]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/sulayman-ibn-yasar|سلیمان بن یاسر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nikah|nikah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1538 میں موجود ہے۔ {cite:muwatta-maruf-1997 1538} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1538}

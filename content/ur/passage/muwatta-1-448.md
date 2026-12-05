@@ -2,10 +2,15 @@
 id: passage/muwatta-1-448
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-448.md}
 ---
-## موجز
-مالک ابو النضر مولیٰ عمر بن عبیداللہ سے، وہ ابو سلمہ بن عبدالرحمن سے روایت کرتے ہیں کہ انہوں نے ابو النضر سے کہا: کیا میں نے تمہارے ساتھی، یعنی عمر بن عبیداللہ کو نہیں دیکھا کہ جب وہ مسجد میں داخل ہوتے ہیں تو رکوع سے پہلے بیٹھ جاتے ہیں؟ وہ اس پر اعتراض کر رہے تھے۔ یحییٰ مالک سے روایت کرتے ہیں کہ داخلے کی دو رکعتیں اچھی بات ہے اور واجب نہیں؛ یہ باب انتظار الصلاۃ والمشی إلیہا میں ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا، اور اس پر فقہاء کی ایک جماعت ہے۔ {cite:muwatta-maruf-1997 p.230} {cite:muwatta-maruf-1997 p.231}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abu-salama-ibn-abd-al-rahman|ابو سلمہ بن عبدالرحمن]]، و[[person/abu-al-nadr-salim-ibn-abi-umayya|ابو النضر سالم بن ابی امیہ]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک نے ابو النادر سے روایت کی ہے، جو عمر بن عبید اللہ کے آزاد کردہ تھے، ابو سلمہ بن عبدالرحمن سے، جنہوں نے ابو النادر سے کہا: کیا میں نے تمہارے ساتھی، یعنی عمر بن عبید اللہ کو نہیں دیکھا، جب وہ مسجد میں داخل ہوتے ہیں تو وہ سجدہ کرنے سے پہلے بیٹھ جاتے ہیں؟ اس پر اس پر تنقید کی جاتی ہے۔ یحییٰ مالک سے روایت کرتے ہیں کہ دو رکعہ نماز اچھی ہیں اور واجب نہیں، اور یہ نماز کے انتظار اور اس کی طرف چلنے کے باب میں ہے۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ کہانی مالک، ابو مصعب اور سوید سے سنائی ہے، اور اس بات پر فقہاء کا ایک گروہ متفق ہے۔ {cite:muwatta-maruf-1997 p.230} {cite:muwatta-maruf-1997 p.231}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و [[person/abu-al-nadr-salim-ibn-abi-umayya|abu al nadr salim ibn abi umayya]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,448 ہے۔ {cite:muwatta-maruf-1997 1.448} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.448}
