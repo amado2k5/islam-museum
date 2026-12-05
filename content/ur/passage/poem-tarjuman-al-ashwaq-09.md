@@ -1,0 +1,9 @@
+---
+id: passage/poem-tarjuman-al-ashwaq-09
+lang: ur
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/poem-tarjuman-al-ashwaq-09.md}
+---
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/tarjuman-al-ashwaq|خواہشات کے مترجم]]، اور اس کا حوالہ اس کے ریکارڈز 9 میں موجود ہے۔ {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 9} میوزیم کے ریکارڈ میں اسے نظم کی ایک یا اشعار کے طور پر درجہ بند کیا گیا ہے۔ {cite:diwan-tarjuman-al-ashwaq-dar-marefah-2005 9}
