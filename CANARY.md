@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- `scripts/research/vast_sync.py` now syncs `vast11`, the harvest-and-mine box (instance 64254978, RTX A6000, rented 5 December 2026).
 - `scripts/research/vast_sync.py` now syncs `vast10`, the A100 80GB miner test box (instance 64253303, rented 5 December 2026).
 - `scripts/research/vast_sync.py` now syncs the new miner box `vast9` (instance 64248619, rented 5 December 2026).
 - `scripts/research/bridge_cleanup.py` (founder rule, 5 December 2026): removes finished orders and results from the private Vast bridge once they are mirrored on the Mac (OCR: once the book is received; mining: once the packet is ingested). Dry run by default. The first run deleted about 22,600 files. Doc 98 rule R15.
