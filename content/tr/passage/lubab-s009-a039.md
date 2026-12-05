@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a039
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s009-a039.md}
 ---
 
-## Summary
-Bara'a (at-Tawba) 9:39 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce: "Yüz çevirmediğiniz sürece" — Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında geçer:
 
-The verse, in al-Suyuti's heading: «إلا تنفروا».
+Ayeti geri çevirme. İbn Ebi Hatim, Necde ibn Nafi'den rivayet etti; Nafi'den şöyle der: İbn Abbas'a bu ayeti sordum, o da dedi ki: Allah'ın Elçisi yaşayan Arapları seferber etti ve onlar ondan daha ağır oldu. Böylece Allah vahyetti: O'nu geri püskürtme, seni acı bir cezayla cezalandıracak, bu yüzden yağmuru onlardan kesti ve onların cezası
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bara'ah suresi, 39. ayet. Ayet [[passage/quran-9-39|9-39]].
 
-إلا تنفروا الآية أخرج ابن أبي حاتم عن نجدة بن نفيع قال سألت ابن عباس عن هذه الآية فقال استنفر رسول الله أحياء من العرب فتثاقلوا عنه فأنزل الله إلا تنفروا يعذبكم عذابا أليما فامسك عنهم المطر فكان عذابهم
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-9-39|Kur'an 9-39]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı kayıtlarında 9:39'da yer alır. {cite:lubab-nuqul-shamela-2247 9:39} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 9:39}

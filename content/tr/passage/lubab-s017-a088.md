@@ -2,17 +2,17 @@
 id: passage/lubab-s017-a088
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s017-a088.md}
 ---
 
-## Summary
-al-Isra 17:88 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Diyelim ki, insanlık ve cinler gelecek şekilde buluşsa" — bu yer hakkında Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde şöyle bahsedilir:
 
-The verse, in al-Suyuti's heading: «قل لئن اجتمعت الإنس والجن على أن يأتوا».
+De ki, "İnsanlar ve cinler bir araya gelirse." De ki, "Eğer insanlar ve cinler bir araya gelse." İbn İshaq ve İbn Cerrah, Said ya da İkrime yolundan İbn Abbas'tan rivayet ettiler; Abbas şöyle dedi: Peygamber, adını verdiği genel Yahudiler arasından İbn Mişkam'a geldi ve dedi ki, "Siz bizim kıblemizi ve getirdiklerinizi terk ettiniz, biz bunu Tevrat gibi tutarlı görmüyoruz? Bu yüzden bize bildiğimiz bir kitap indirdi, yoksa size getirdiğinizin benzerini getirirdik." Sonra Allah vahyetti: "İnsanlar ve cinler böyle bir Kur'an yapmak için bir araya gelseler, onun benzerini üretmezler."
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], İsra suresi, 88. ayet. Ayet [[passage/quran-17-88|17-88]].
 
-قل لئن اجتمعت الإنس والجن على أن يأتوا الآية أخرج ابن إسحق وابن جرير من طريق سعيد أو عكرمة عن ابن عباس قال أتى النبي ابن مشكم في عامة من يهود سماهم فقالوا كيف نتبعك قد تركت قبلتنا وإن هذا الذي جئت به لا نراه متناسقا كما تناسق التوراة فأنزل علينا كتابا نعرفه وإلا جئناك بمثل ما تأتي به فأنزل الله قل لئن اجتمعت الإنس والجن على أن يأتوا بمثل هذا القرآن لا يأتون بمثله الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-17-88|Kur'an 17-88]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı kayıtlarda 17:88'de yer alır. {cite:lubab-nuqul-shamela-2247 17:88} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 17:88}

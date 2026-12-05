@@ -2,17 +2,17 @@
 id: passage/lubab-s017-a110
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s017-a110.md}
 ---
 
-## Summary
-al-Isra 17:56 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Söyle, yalvar" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «قل ادعوا».
+De ki, "Ayeti çağır." El-Buhari ve diğerleri İbn Mes'den rivayet ettiler; o şöyle dedi: İnsanlardan bazıları cinlerden insanlara ibadet ederdi, fakat cinler teslim oldu, diğerleri ise onların ibadetine sıkı sıkıya bağlıydı. Sonra Allah vahyetti: "De ki, O'ndan başka iddia ettiğinizi çağırın." ayet
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], El-İsra suresi, 56. ayet. Ayet [[passage/quran-17-56|17-56]].
 
-قل ادعوا الآية أخرج البخاري وغيره عن ابن مسعود قال كان ناس من الأنس يعبدون ناسا من الجن فأسلم الجنيون واستمسك الآخرون بعبادتهم فأنزل الله قل ادعوا الذين زعمتم من دونه الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-17-56|Kur'an 17-56]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı kayıtlarında 17:56'da yer alır. {cite:lubab-nuqul-shamela-2247 17:56} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 17:56}

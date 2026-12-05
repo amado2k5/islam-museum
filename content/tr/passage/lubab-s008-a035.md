@@ -2,17 +2,17 @@
 id: passage/lubab-s008-a035
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s008-a035.md}
 ---
 
-## Summary
-al-Anfal 8:35 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve duaları yoktu" — Bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «وما كان صلاتهم».
+Ve onların namazı bir ayet değildi. El-Vahidi, İbn Ömer'den rivayet etti; o şöyle dedi: Evi dolaşıp alkışlayıp ıslık çalardı, böylece bu ayet vahyedildi. İbn Cerir Seyid'den rivayet etti; Seyid, Peygamber'e karşı çıkardı, Tevef sırasında ona alay eder, ıslık çalar ve alkışlar diye vahy edildi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Enfal Suresi, 35. ayet. Ayet [[passage/quran-8-35|8-35]].
 
-وما كان صلاتهم الآية اخرج الواحدي عن ابن عمر قال كانوا يطوفون بالبيت ويصفقون ويصفرون فنزلت هذه الآية وأخرج ابن جرير عن سعيد قال كانت قريش يعارضون النبي في الطواف يستهزئون به يصفرون ويصفقون فنزلت
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-8-35|Kur'an 8-35]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtları 8:35'te geçer. {cite:lubab-nuqul-shamela-2247 8:35} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 8:35}
