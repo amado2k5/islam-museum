@@ -1,0 +1,9 @@
+---
+id: passage/sahaba-safwat-safwa-tibb-4-215
+lang: en
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/sahaba-safwat-safwa-tibb-4-215.md}
+---
+## Introduction to the section
+This clip is recorded in the museum from [[work/sifat-al-safwa|Characteristic of the elite]], and its reference is in his records 4:215. {cite:sifat-al-safwa-tartusi-2012 4:215} The museum record classifies it as a fragment from a book. {cite:sifat-al-safwa-tartusi-2012 4:215} Its text in the museum record is a short excerpt machine-readable from page 215 of a photocopy of the book, which has not been corrected. {cite:sifat-al-safwa-tartusi-2012 4:215}
