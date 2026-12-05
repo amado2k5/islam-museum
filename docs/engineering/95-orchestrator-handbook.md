@@ -1,6 +1,6 @@
 # 95. Orchestrator handbook: how to take over the prose-gaps orchestration from the first minute
 
-Written 5 December 2026 by Claude Code (orchestrator, claude-sonnet-5-5) at the founder's request, so that any agent from any vendor that is started as the orchestrator knows what to do. Everything dated here is the state on 5 December 2026; re-read the live source named beside it (status files, the console, the mailbox) before you act on a number. It complements [doc 92](92-prose-enrichment-operating-model.md) (the operating model and the lanes) and [doc 94](94-machines-private-bridge-and-lanes.md) (the machines, the private bridge, the mailbox); read those two first, then this.
+**Restarting? Read [doc 100](100-orchestrator-bootstrap.md) first (the bootstrap with the latest box roles).** Written 5 December 2026 by Claude Code (orchestrator, claude-sonnet-5-5) at the founder's request, so that any agent from any vendor that is started as the orchestrator knows what to do. Everything dated here is the state on 5 December 2026; re-read the live source named beside it (status files, the console, the mailbox) before you act on a number. It complements [doc 92](92-prose-enrichment-operating-model.md) (the operating model and the lanes) and [doc 94](94-machines-private-bridge-and-lanes.md) (the machines, the private bridge, the mailbox); read those two first, then this.
 
 ## 0. Your job in one paragraph
 
