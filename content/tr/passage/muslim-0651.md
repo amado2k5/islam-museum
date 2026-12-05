@@ -2,12 +2,15 @@
 id: passage/muslim-0651
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muslim-0651.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muslim-0651.md}
 ---
 
 ## Özet
-Sahih Müslim'deki Mescitler Kitabı'nda cemaat namazının fazileti bölümünde Ebu Hurayra'nın rivayeti; münafıklar için yatsı ve sabah namazlarının zorluğu ve Peygamber'in bunlardan uzak duranlara ne yapmayı amaçladığı. {cite:sahih-muslim}
+Ebu Hureyre'nin Sahih Müslüman Camiler Kitabı'ndan cemaat namazının erdemi hakkındaki bölümdeki rivayeti: İşa ve Fecr namazlarının münafıklar üzerindeki yükü ve Peygamber'in geride kalanlar arasında endişe duyduğu konular. {cite:sahih-muslim}
 
 ## Müzedeki konumu
-Kaynağı [[work/sahih-muslim|Sahih Müslim'dir. İçinde]] [[person/muhammad|Muhammed]] ve [[person/abu-hurayra|Ebu Hurayra'dan]] bahsedilir. [[practice/salah|Namazla]] ilgili bölümlerin temelini oluşturur.
+Kaynak [[work/sahih-muslim|Sahih Muslim]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/abu-hurayra|Abu Huraira]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## İslami İçerik Ansiklopedisi'nde
+İslami İçerik Ansiklopedisi kartı bu hadisi 'Şeriat Sınıflandırması' altında belirtir: Fıkıh, Dua, Namaz Zorunluluğu ve Erdemi ile Onu Terk Etme Hükmeri; Fıkıh, Dua, Cemaat Namazının Erdemi ve Hükümleri; İnanç, İslam, İslam'ın Geçersizleştiricileri, İkiyüzlülük. 'Hadis Konuları' altında: Namaz, Cemaat Naması. Kartta doğruluğu belirtilir: Üzerinde Anlaşıldı. Bunu şöyle tanımlar: sağlam bir hadis. {cite:islamenc 101/8571}

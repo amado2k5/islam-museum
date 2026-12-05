@@ -2,12 +2,15 @@
 id: passage/muslim-1742
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muslim-1742.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muslim-1742.md}
 ---
 
 ## Özet
-Abdullah ibn Abi Awfa'nın, Haricilere karşı sefere çıktığı sırada Ömer ibn Ubayd Allah'a yazdığı mektuptan, düşmanla karşılaşmayı arzu etmenin sakıncalı olduğu ve sabırlı olunması gerektiği bölümünden, Sahih Muslim'deki Cihad ve Seferler Kitabı'ndan rivayet edilmiştir. {cite:sahih-muslim}
+Abdullah ibn Ebi Avfa'nın rivayeti, Haruriye'ye giderken Ömer bin Ubeyd Allah'a yazılan ve düşmanla karşılaşmayı istememe ve Sahih Müslim'de Cihad ve Seyir Kitabı'ndan sabır emretme konusundaki bölümde yer almaktadır. {cite:sahih-muslim}
 
 ## Müzedeki konumu
-Kaynağı [[work/sahih-muslim|Sahih Müslim'dir]]. [[person/muhammad|Muhammed'den]] bahsedilir.
+Kaynak [[work/sahih-muslim|Sahih Muslim]]. Bahsetme [[person/muhammad|Muhammed]].
+
+## İslami İçerik Ansiklopedisi'nde
+İslami İçerik Ansiklopedisi bu hadisi kartlarından birinde yer almaktadır. {cite:islamenc 101/22579}

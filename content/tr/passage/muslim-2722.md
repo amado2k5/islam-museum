@@ -2,12 +2,15 @@
 id: passage/muslim-2722
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muslim-2722.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muslim-2722.md}
 ---
 
 ## Özet
-Sahih Müslim'in Dua ve Anma Kitabı'nda, çaresizlikten, tembellikten ve diğer şeylerden sığınma bölümünde Zeyd ibn Arkam'ın rivayeti; nefsi arındırmak ve takvayı sağlamak için kapsamlı dua - Zeyd tarafından, hiçbir şey eklemeden, tam olarak duyduğu gibi rivayet edilmiştir. {cite:sahih-muslim}
+Zayd bin Arqam'ın beceriksizlikten ve tembellikten sığınma hakkındaki bölümdeki rivayeti ve Sahih Müslüman'da Anma ve Yalvarış Kitabı'ndan diğerleri; ruhun arındırılması ve dindarlığını araması için kapsamlı bir dua — Zeyd tarafından duyulduğu anda aktarılmıştır, ancak ona ek bir şey yapmadan. {cite:sahih-muslim}
 
 ## Müzedeki konumu
-Kaynağı [[work/sahih-muslim|Sahih Müslim'dir]]. [[person/muhammad|Muhammed]] ve [[person/zayd-ibn-arqam|Zeyd ibn Arkam'dan]] bahsedilir. [[practice/dua|Dua]] bölümlerine temel olarak kullanılır.
+Kaynak [[work/sahih-muslim|Sahih Muslim]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/zayd-ibn-arqam|Zaid bin Arqam]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/dua|dua]].
+
+## İslami İçerik Ansiklopedisi'nde
+İslami İçerik Ansiklopedisi bu hadisi şu bölümlere ayırır: dualar, anmalar, ezmetler ve iletilen dualar. Kart, doğruluğunda şunu belirtir: Müslüman tarafından anlatılmıştır. Kart, onu şöyle tanımlar: özgün bir hadis. {cite:islamenc 101/8539}
