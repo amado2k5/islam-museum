@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2799
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2799.md}
 ---
-## Summary
-It reached Malik that when the Prophet put his foot in the stirrup wanting to travel, he would say a supplication asking God to fold the earth for him and ease his journey, and seeking refuge in Him from the hardship of travel, the sadness of return, and bad sights in property and family; and he said that God is the companion on the journey and the successor in the family. The editor notes Ibn Abd al-Barr's view that the hadith rests on sound routes, including the hadith of Abdallah ibn Sarjis in Muslim, and of Abu Hurayra and Ibn Umar. {cite:muwatta-maruf-1997 p.572}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]].
+## Summary
+Malik heard that whenever the Prophet placed his foot in the trenches while about to travel, he would make a supplication, asking Allah to fold the earth for him and make travel easier for him, seeking refuge from the hardships of travel, the gloom of the upset, and the bad appearance of wealth and family, and he would say that Allah is the companion in travel and the successor among the family. The researcher mentions the statement of Ibn Abd al-Barr that the hadith is based on authentic sources, including the hadith of Abdullah ibn Sarjis in Sahih Muslim, and the hadith of Abu Huraira and Ibn Umar. {cite:muwatta-maruf-1997 p.572} {cite:muwatta-maruf-1997 p.573}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2799. {cite:muwatta-maruf-1997 2799} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2799}

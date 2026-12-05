@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2462
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2462.md}
 ---
-## Summary
-Yahya transmits from Malik that Ibn Shihab used to say: for the blood-money of deliberate killing when accepted: twenty-five she-camels in their fifth year, twenty-five in their sixth year, twenty-five in their fourth year, and twenty-five in their fourth year (jadhaa). {cite:muwatta-maruf-1997 p.418}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]]. Built on in the chapters on [[concept/diya|blood-money (diya)]].
+## Summary
+Yahya narrated from Malik that Ibn Shihab used to say: In the blood money of intentional acts, if twenty-five are given to a pregnant woman, twenty-five daughters of a libun, twenty-five to a liquor, and twenty-five to a trunk. {cite:muwatta-maruf-1997 p.418} {cite:muwatta-maruf-1997 p.419}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[concept/diya|diya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2462. {cite:muwatta-maruf-1997 2462} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2462}

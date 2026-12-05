@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2827
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2827.md}
 ---
-## Summary
-Malik transmits from Nafi, from Abdullah ibn Umar, that the Prophet said: if there are three, two may not confide in each other excluding the third. The editor notes Ibn Abd al-Barr's view that Nafi, Ibn Dinar, Abu Salih, al-Qasim ibn Muhammad and others transmitted the hadith from Ibn Umar; that Ibn Dinar's version explains it; and that the two hadiths are in effect one. {cite:muwatta-maruf-1997 p.587}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/nafi-al-madani|Nafi al-Madani]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/abdallah-ibn-dinar|Abdallah ibn Dinar]].
+## Summary
+Malik narrates from Nafi', from Abdullah ibn Umar, that the Messenger of Allah said: If there are three, then two should not be confused with one without one. The researcher mentions the statement of Ibn Abd al-Barr that the hadith was narrated from Ibn Umar Nafi', Ibn Dinar, Abu Salih, al-Qasim ibn Muhammad, and others, and that Ibn Dinar's narration is interpreted, and that the two hadiths are actually the same. {cite:muwatta-maruf-1997 p.587}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2827. {cite:muwatta-maruf-1997 2827} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2827}

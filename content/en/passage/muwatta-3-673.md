@@ -2,10 +2,15 @@
 id: passage/muwatta-3-673
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-673.md}
 ---
-## Summary
-The first report in the chapter on what has no zakat among jewellery, gold ingots and ambergris. Malik transmits from Abd al-Rahman ibn al-Qasim, from his father, that Aisha, wife of the Prophet, took charge of her orphaned nieces in her care, who had jewellery, and she did not pay zakat from their jewellery. The editor notes that Abu Musab, Suwayd, al-Shafii, al-Bayhaqi, al-Shaybani and Yahya ibn Bukayr transmitted it. {cite:muwatta-maruf-1997 p.341}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/aisha|Aisha bint Abi Bakr]], [[person/al-qasim-ibn-muhammad|al-Qasim ibn Muhammad]], [[person/abd-al-rahman-ibn-al-qasim-ibn-muhammad|Abd al-Rahman ibn al-Qasim ibn Muhammad]]. Built on in the chapters on [[practice/zakat|zakat]].
+## Summary
+The first hadith is about what is not zakat-related jewelry, gold coins, and amber. Malik narrates it from Abd al-Rahman ibn al-Qasim from his father, that Aisha, the wife of the Prophet, used to give her nieces orphans in her lap for whom she had jewelry, so zakat was not paid from their jewelry. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, and al-Shafi'i in his Musnad, and through him al-Bayhaqi, Muhammad ibn al-Hasan al-Shaybani (329), and Yahya ibn Bukayr in al-Bayhaqi (4/138). {cite:muwatta-maruf-1997 p.341}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/aisha|Aisha bint Abi Bakr]]، و [[person/al-qasim-ibn-muhammad|Al-Qasim bin Muhammad]]، و [[person/abd-al-rahman-ibn-al-qasim-ibn-muhammad|abd al rahman ibn al qasim ibn muhammad]]. And it is built on it in doors [[practice/zakat|Zakat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 673. {cite:muwatta-maruf-1997 673} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 673}

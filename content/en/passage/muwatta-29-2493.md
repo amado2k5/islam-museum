@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2493
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2493.md}
 ---
-## Summary
-Yahya transmits from Malik, from Yahya ibn Said, from Sulayman ibn Yasar, that Zayd ibn Thabit used to say: for a standing eye when it is extinguished, a hundred dinars. {cite:muwatta-maruf-1997 p.427}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said al-Ansari]], [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]], [[person/zayd-ibn-thabit|Zayd ibn Thabit]]. Built on in the chapters on [[concept/diya|blood-money (diya)]].
+## Summary
+Yahya narrates from Malik from Yahya ibn Sa'id from Sulayman ibn Yasar that Zayd ibn Thabit used to say: In the standing spring, if you turn off one hundred dinars. {cite:muwatta-maruf-1997 p.427}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]، و [[person/zayd-ibn-thabit|Zaid bin Thabit]]. And it is built on it in doors [[concept/diya|diya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2493. {cite:muwatta-maruf-1997 2493} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2493}

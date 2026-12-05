@@ -2,10 +2,15 @@
 id: passage/muwatta-30-2582
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-30-2582.md}
 ---
-## Summary
-Yahya said: Malik said about a man killed deliberately: if the agnates or clients of the victim stand and say: we swear and claim the blood of our companion, that is theirs. Malik said: if the women wish to pardon him, that is not theirs; the agnates and clients have more right to it than the women, because they are the ones who claimed the blood and swore to it. If the agnates or clients pardon after claiming the blood, and the women refuse and say: we will not leave the killer of our companion, then they have more right to it; for whoever takes retaliation has more right than whoever leaves it, once the blood is established and the killing is due. {cite:muwatta-maruf-1997 p.456}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-30-qasama|the Muwatta, Book of Qasama]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qawad|qawad]].
+## Summary
+Yahya said: Malik said about a man who kills deliberately: If the kinsman or his followers stand up and say: We swear and deserve the blood of our companion, that is theirs. Malik said: If the women want to pardon him, that is not theirs; the kinship and the mawli are more entitled to that than them, because they are the ones who deserved the blood and swore to it. And if the kinship or mawli pardon after they deserve the blood, and the women refuse and say: 'Let us not leave our friend's killer,' they are more entitled and more deserving of that; because the one who takes the lead is more deserving than the one who leaves it, if the blood is established and killing is obligatory. {cite:muwatta-maruf-1997 p.456}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-30-qasama|Al-Muwatta', Book of Divisions]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qawad|qawad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2582. {cite:muwatta-maruf-1997 2582} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2582}

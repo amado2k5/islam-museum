@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2511
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2511.md}
 ---
-## Summary
-Yahya transmits from Malik, from Yahya ibn Said, that he heard Said ibn al-Musayyab say: Umar ruled a camel for each molar, and Muawiya ruled five camels for each molar. Said said: the blood-money decreases in Umar's ruling and increases in Muawiya's; if it were up to me, I would make two camels for each molar, and then the blood-money would be the same. {cite:muwatta-maruf-1997 p.431}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said al-Ansari]], [[person/said-ibn-al-musayyab|Said ibn al-Musayyab]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/muawiya-ibn-abi-sufyan|Muawiya ibn Abi Sufyan]]. Built on in the chapters on [[concept/diya|blood-money (diya)]].
+## Summary
+Yahya narrates from Malik from Yahya ibn Sa'id that he heard Sa'id ibn al-Musayyib say: Umar spent on the molars with a camel camel and Muawiyah with five camels for the molars. Sa'id said: The blood money decreases in Umar's judgment and increases in Muawiyah's judgment. If I were the one, I would have placed two camels in the teeth, and that blood money is equal. {cite:muwatta-maruf-1997 p.431}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]]. And it is built on it in doors [[concept/diya|diya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2511. {cite:muwatta-maruf-1997 2511} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2511}

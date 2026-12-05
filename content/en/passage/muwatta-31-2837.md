@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2837
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2837.md}
 ---
-## Summary
-Malik transmits from Ishaq ibn Abdallah ibn Abi Talha, from Anas ibn Malik, who said: I heard Umar ibn al-Khattab, and I went out with him until he entered an orchard; I heard him, while a wall was between us and he was inside the orchard, saying: Umar ibn al-Khattab, Commander of the Faithful, well done, well done! By God, son of al-Khattab, you will fear God, or He will punish you. {cite:muwatta-maruf-1997 p.591}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/ishaq-ibn-abdallah-ibn-abi-talha|Ishaq ibn Abdallah ibn Abi Talha]], [[person/anas-ibn-malik|Anas ibn Malik]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]].
+## Summary
+Malik narrates from Ishaq ibn Abdullah ibn Abi Talhah, from Anas ibn Malik, who said: I heard Umar ibn al-Khattab and went out with him until he entered a wall, and I heard him say, 'There is a wall between me and him,' and he was inside the wall: 'Umar ibn al-Khattab, Commander of the Faithful, Bakh Bakh! By Allah, O Ibn al-Khattab, to fear Allah or to punish you.' {cite:muwatta-maruf-1997 p.591}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/ishaq-ibn-abdallah-ibn-abi-talha|ishaq ibn abdallah ibn abi talha]]، و [[person/anas-ibn-malik|Anas bin Malik]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2837. {cite:muwatta-maruf-1997 2837} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2837}

@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2572
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2572.md}
 ---
-## Summary
-Yahya transmits from Malik, from Abu al-Zinad, from Sulayman ibn Yasar, that a freed slave (sa'iba) was freed by some pilgrims, and he killed the son of a man from Banu Aidh. The father of the dead man came to Umar ibn al-Khattab asking for his son's blood-money. Umar said: he has no blood-money. The Aidhi said: what if my son had killed him? Umar said: then you would pay his blood-money. The Aidhi said: he is then like the viper: if he is left alone he bites, and if he is killed he bites back. {cite:muwatta-maruf-1997 p.449}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-al-zinad|Abd Allah ibn Dhakwan Abu al-Zinad]], [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]]. Built on in the chapters on [[concept/sayiba|freed slave with no patron (sayiba)]] and [[concept/diya|blood-money (diya)]].
+## Summary
+Yahya narrates from Malik from Abu al-Zinad from Sulayman ibn Yasar that Sa'ibah was freed by some of the pilgrims, and the son of a man from Banu A'idh was killed. The father of the killed came to Umar ibn al-Khattab to ask for the blood money of his son, and Umar said: There is no blood money for him. Al-'A'idhi said: What if my son killed him? Umar said: Then you pay his blood money. Al-'A'idhi said: Then he is like Al-Arqam; if he is left alone, he is devoured, and if killed, he takes revenge. {cite:muwatta-maruf-1997 p.449}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]. And it is built on it in doors [[concept/sayiba|sayiba]]، و [[concept/diya|diya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2572. {cite:muwatta-maruf-1997 2572} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2572}

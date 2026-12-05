@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2426
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2426.md}
 ---
-## Summary
-Malik said of a slave who is not one of the servants and is not trusted with the house, who enters secretly and steals from his master's wife's goods what requires cutting: his hand is cut off. {cite:muwatta-maruf-1997 p.402}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qat-al-yad|amputation of the hand (qat al-yad)]].
+## Summary
+Malik said about a servant who should not be among his servants or those who trust his house. So he entered secretly and stole from his master's wife's belongings that require cutting off: his hand is cut off. {cite:muwatta-maruf-1997 p.402}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qat-al-yad|qat al yad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2426. {cite:muwatta-maruf-1997 2426} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2426}

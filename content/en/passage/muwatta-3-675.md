@@ -2,10 +2,15 @@
 id: passage/muwatta-3-675
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-675.md}
 ---
-## Summary
-A saying of Malik: whoever has gold ingots or gold or silver jewellery not used for wear owes zakat on it every year, weighed, taking a quarter of a tenth, unless it falls below the weight of twenty dinars in coin or two hundred dirhams, in which case there is no zakat on it. Zakat applies only when he keeps it for purposes other than wear; as for broken ingots or jewellery which its owners want to repair and wear, it is like goods kept by their owners, on which there is no zakat. The editor notes that Abu Musab transmitted it from Malik. {cite:muwatta-maruf-1997 p.341}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/zakat|zakat]] and [[concept/nisab|minimum threshold (nisab)]].
+## Summary
+A statement from Malik: Whoever has gold or silver jewelry that is not useful for wearing, he must pay zakat on it every year. He should weigh it and take a quarter of it, unless it is less than twenty dinars in kind or two hundred dirhams, in which case zakat is not due; zakat is only due if he holds it for other reasons. As for broken gold and jewelry that their owners want to repair and wear, they are like goods that are with their families, so there is no zakat on them. The verifier mentions that he narrated it from Malik Abu Mus'ab. {cite:muwatta-maruf-1997 p.341}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/zakat|Zakat]]، و [[concept/nisab|nisab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 675. {cite:muwatta-maruf-1997 675} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 675}

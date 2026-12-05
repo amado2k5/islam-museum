@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2423
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2423.md}
 ---
-## Summary
-Malik said of people who come to a house and steal from it together, carrying out a sack, a chest, a plank, a basket, or anything else that the group carry together: if they take it out of its protected place while carrying it together, and the value of what they carried out reaches what requires cutting, which is three dirhams or more, then all of them owe the cutting. If each one carried out goods separately, then whoever carried out goods worth three dirhams owes the cutting, and whoever did not carry out that amount owes no cutting. {cite:muwatta-maruf-1997 p.401}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qat-al-yad|amputation of the hand (qat al-yad)]].
+## Summary
+Malik said: Among the people, they come to the house and steal from it all, and they leave with a pack, a box, a wooden plank, a bundle, or something similar that all the people carry: when they take it out of its possession and they carry it all together, and the price of what they took out reaches what is required to be cut off, which is three dirhams and above, then they must cut them all. If each of them leaves with goods separately, whoever leaves with a value of three dirhams must pay the piece, and whoever does not leave with that is not to be cut off. {cite:muwatta-maruf-1997 p.401}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qat-al-yad|qat al yad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2423. {cite:muwatta-maruf-1997 2423} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2423}

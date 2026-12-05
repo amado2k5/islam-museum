@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2512
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2512.md}
 ---
-## Summary
-Yahya transmits from Malik, from Yahya ibn Said, from Said ibn al-Musayyab, that he used to say: if a tooth is struck and turns black, its full blood-money is due; if it is removed after it has turned black, its full blood-money is also due. {cite:muwatta-maruf-1997 p.432}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said al-Ansari]], [[person/said-ibn-al-musayyab|Said ibn al-Musayyab]]. Built on in the chapters on [[concept/diya|blood-money (diya)]].
+## Summary
+Yahya narrates from Malik from Yahya ibn Sa'id from Sa'id ibn Al-Musayyib that he used to say: If a tooth is affected and blackened, then its mind is complete; but if it is removed after it becomes blackened, then its mind is also complete. {cite:muwatta-maruf-1997 p.432}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]. And it is built on it in doors [[concept/diya|diya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2512. {cite:muwatta-maruf-1997 2512} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2512}

@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2339
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-25-2339.md}
 ---
-## Summary
-Malik said of a contract slave who frees a slave of his, or gives charity of some of his property, and his master did not know until the contract slave was freed: it stands against him and he cannot retract it. If the master knew before the contract slave was freed and rejected it without permitting it, then if the contract slave is freed while the property is in his hand, the master is not obliged to free that slave or to give that charity, unless he does it willingly of his own accord. {cite:muwatta-maruf-1997 p.364}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-25-mukatab|the Muwatta, Book of the Contract of Manumission (mukatab)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/mukatab|contract of manumission (mukatab)]].
+## Summary
+Malik said in 'Makatib' that he frees a slave or gives some of his money as charity, and his master did not know until he freed the makatib: that is enforced upon him, and he has no right to retract it. If the master knew before freeing the makatib and did not allow him, then if he freed the makatib and the money in his hand, he is not obligated to free that slave or to give that charity, unless he does so voluntarily on his own. {cite:muwatta-maruf-1997 p.364}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-25-mukatab|Al-Muwatta, Book of Offices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/mukatab|mukatab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2339. {cite:muwatta-maruf-1997 2339} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2339}

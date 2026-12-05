@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2425
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2425.md}
 ---
-## Summary
-Malik said: the matter among us regarding a slave who steals from his master's goods: if he is not one of the servants and is not trusted with his house, then he enters secretly and steals from his master's goods what requires cutting, the cutting is not due on him. Likewise a slave-girl who steals from her master's goods owes no cutting. {cite:muwatta-maruf-1997 p.401}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qat-al-yad|amputation of the hand (qat al-yad)]].
+## Summary
+Malik said: Our ruling is regarding a servant stealing from his master's property if he is neither one of his servants nor one who trusts his household, and then he secretly enters and steals from his master's property that requires cutting off, so there is no theft on him. Similarly, if a slave steals from his master's property, there is no theft upon her. {cite:muwatta-maruf-1997 p.401} {cite:muwatta-maruf-1997 p.402}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qat-al-yad|qat al yad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2425. {cite:muwatta-maruf-1997 2425} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2425}

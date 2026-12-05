@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2783
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2783.md}
 ---
-## Summary
-It reached Malik that the Prophet said: there is no prophet who did not tend sheep; they asked: and you, Messenger of God? He said: and I. The editor notes that the hadith is in the two Sahihs, from Abu Salama from Jabir, and from Amr ibn Yahya ibn Said from his grandfather from Abu Hurayra. {cite:muwatta-maruf-1997 p.564}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/jabir-ibn-abdallah|Jabir ibn Abdallah]].
+## Summary
+Malik heard that the Prophet said: There is no prophet who has not grazed sheep. He was asked: And you, O Messenger of Allah? He said: And me. The verifier mentions that the hadith in the two Sahihs is from Abu Salamah from Jabir, and from the hadith of Amr ibn Yahya ibn Sa'id from his grandfather from Abu Huraira. {cite:muwatta-maruf-1997 p.564}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/jabir-ibn-abdallah|jabir ibn abdallah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2783. {cite:muwatta-maruf-1997 2783} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2783}

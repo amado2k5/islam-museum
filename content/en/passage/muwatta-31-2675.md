@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2675
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2675.md}
 ---
-## Summary
-Malik transmits from Suhayl ibn Abi Salih, from his father, from Abu Hurayra, that a disbelieving guest was hosted by the Messenger of God, who ordered a sheep to be milked for him; he drank its milk, then another, and drank, until he had drunk the milk of seven sheep. In the morning he became Muslim, and the Prophet ordered a sheep milked for him; he drank its milk, and then he ordered another for him, but he did not finish it. The Messenger of God said: the believer drinks in one intestine, and the unbeliever drinks in seven intestines. {cite:muwatta-maruf-1997 p.512}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/suhayl-ibn-abi-salih|Suhayl ibn Abi Salih]], [[person/abu-hurayra|Abu Hurayra]]. Built on in the chapters on [[concept/adab|prophetic manners (adab)]].
+## Summary
+Malik narrates from Suhail ibn Abi Salih from his father from Abu Huraira that the Messenger of Allah hosted him as a guest of a disbeliever, so he ordered a sheep that was milked and he drank its milk, then another he drank, then another he drank, until he drank seven sheaves of milk. Then morning and he embraced Islam, so he ordered a sheep that was milked and he drank its milk, then he ordered another one which he did not complete. The Messenger of Allah said: The believer drinks in one intestine, and the disbeliever drinks in seven intestines. {cite:muwatta-maruf-1997 p.512}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/suhayl-ibn-abi-salih|suhayl ibn abi salih]]، و [[person/abu-hurayra|Abu Huraira]]. And it is built on it in doors [[concept/adab|Prophetic Literature]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2675. {cite:muwatta-maruf-1997 2675} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2675}

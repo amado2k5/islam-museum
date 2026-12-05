@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2203
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2203.md}
 ---
-## Summary
-Malik transmits from Nafi that Abdullah ibn Umar inherited the house of Hafsa bint Umar. He said: Hafsa had let the daughter of Zayd ibn al-Khattab live in it as long as she lived. When Zayd ibn al-Khattab's daughter died, Abdullah ibn Umar took possession of the dwelling, believing it was his. {cite:muwatta-maruf-1997 p.303}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/nafi-al-madani|Nafi al-Madani]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/hafsa|Hafsa bint Umar]]. Built on in the chapters on [[concept/hiba|gift (hiba)]].
+## Summary
+Malik narrates from Nafi' that Abdullah ibn Umar inherited Hafsa bint Umar's house, saying: Hafsa had kept the daughter of Zayd ibn al-Khattab as long as she lived. When the daughter of Zayd ibn al-Khattab died, Abdullah ibn Umar inherited the residence and saw it as his. {cite:muwatta-maruf-1997 p.303}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/hafsa|Hafsa bint Omar]]. And it is built on it in doors [[concept/hiba|hiba]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2203. {cite:muwatta-maruf-1997 2203} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2203}

@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2207
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2207.md}
 ---
-## Summary
-Yahya said: I heard Malik say: the practice among us regarding a slave who finds lost property and consumes it before the term set for lost property has passed, which is the Sunna: it is a debt on his neck. Either his master pays the price of what his slave consumed, or he hands over his slave to them. If he holds it until the term set for lost property comes, and then consumes it, it is a debt owed by him, which he is pursued for; it is not on his neck, and his master owes nothing about it. {cite:muwatta-maruf-1997 p.305}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/luqata|lost property (luqata)]].
+## Summary
+Yahya said: I heard Malik say: Our matter is that a servant finds the harvest and consumes it before it reaches the due date for the harvest, and that is a Sunnah: it is in his debt, either he gives his master the price of what his servant consumed, or he delivers it to them. And if he holds it until the appointed term for the harvest arrives, and then consumes it, it becomes a debt upon him to be followed, and it is not in his debt, and his master has nothing in it. {cite:muwatta-maruf-1997 p.305}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/luqata|luqata]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2207. {cite:muwatta-maruf-1997 2207} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2207}

@@ -2,10 +2,15 @@
 id: passage/muwatta-3-780
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-780.md}
 ---
-## Summary
-The last text in the Book of Zakat, and the only one in the chapter on who is not obliged to pay fast-breaking zakat. Yahya said: Malik said: a man owes no zakat for the slaves of his slaves, his hired worker, or the slaves of his wife, except those among them whom he needs for service and cannot do without, for which he owes it. And he owes no zakat on any of his non-Muslim slaves until they convert, whether they were held for trade or not. The editor notes that Abu Musab transmitted it from Malik. {cite:muwatta-maruf-1997 p.384}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/zakat-al-fitr|zakat al fitr]].
+## Summary
+The last text is in the Book of Zakat, and the only one in the chapter on those on whom Zakat al-Fitr is not obligatory. Yahya says: Malik said: A man does not owe zakat on the slaves of his slaves, his hired servants, or his wife's slaves, except for those who serve him and must have it, so it becomes obligatory upon him. He is not obligated to pay zakat on any of his non-Muslim slaves unless he has accepted Islam, whether for trade or otherwise. The verifier mentions that he narrated it from Malik Abu Mus'ab (754). {cite:muwatta-maruf-1997 p.384}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/zakat-al-fitr|zakat al fitr]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in his records is 780. {cite:muwatta-maruf-1997 780} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 780}

@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2431
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2431.md}
 ---
-## Summary
-Malik said: the matter among us regarding one who digs up graves: if what is taken out of the grave reaches the value at which cutting is due, he owes the cutting, because the grave is a protected place for what is in it, as houses are a protected place for what is in them. He owes no cutting until he has taken it out of the grave. {cite:muwatta-maruf-1997 p.403}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qat-al-yad|amputation of the hand (qat al-yad)]].
+## Summary
+Malik said: Our ruling regarding those who dig graves is that if he reaches what is taken out of the grave, he must cut it out; because the grave is a shield for what is inside it, just as houses are a shield for what is inside it, and he is not obligated to cut it until he is taken out of the grave. {cite:muwatta-maruf-1997 p.403}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qat-al-yad|qat al yad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2431. {cite:muwatta-maruf-1997 2431} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2431}

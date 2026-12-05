@@ -2,10 +2,15 @@
 id: passage/muwatta-3-656
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-656.md}
 ---
-## Summary
-Malik transmits from Umar ibn Husayn, from Aisha bint Qudama, from her father Qudama ibn Mazun, that he said: whenever I came to Uthman ibn Affan to collect my stipend, he asked me: do you have property on which zakat is due? If I said yes, he took the zakat on that property from my stipend; if I said no, he gave me my stipend. {cite:muwatta-maruf-1997 p.336}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/uthman-ibn-affan|Uthman ibn Affan]], [[person/qudama-ibn-mazun|Qudama ibn Mazun]], [[person/aisha-bint-qudama|Aisha bint Qudama]], [[person/umar-ibn-husayn-al-makhzumi|Umar ibn Husayn al-Makhzumi]]. Built on in the chapters on [[practice/zakat|zakat]].
+## Summary
+Malik narrates it from Umar ibn Husayn from Aisha bint Qudamah from her father Qudamah ibn Maz'un, who said: When I came to Uthman ibn Affan to collect my gift, he would ask me: Do you have any money on which zakat is obligatory upon you? If I said yes, he took zakat from my gift, but if I said, he did not pay me my gift. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Abd al-Razzaq (7029), al-Shafi'i in his Musnad, and Muhammad ibn al-Hasan al-Shaybani (328). {cite:muwatta-maruf-1997 p.336}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/uthman-ibn-affan|Othman bin Affan]]، و [[person/qudama-ibn-mazun|Qudamah bin Maz'oon]]، و [[person/aisha-bint-qudama|aisha bint qudama]]، و [[person/umar-ibn-husayn-al-makhzumi|umar ibn husayn al makhzumi]]. And it is built on it in doors [[practice/zakat|Zakat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 656. {cite:muwatta-maruf-1997 656} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 656}

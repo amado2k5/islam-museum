@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2841
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2841.md}
 ---
-## Summary
-Malik transmits from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Prophet said: my heirs shall not divide a single dinar; what I leave after the maintenance of my wives and the wages of my workers is charity. {cite:muwatta-maruf-1997 p.593}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-al-zinad|Abd Allah ibn Dhakwan, Abu al-Zinad]], [[person/abd-al-rahman-ibn-hormoz-al-araj|Abd al-Rahman ibn Hormoz, al-A'raj]], [[person/abu-hurayra|Abu Hurayra]].
+## Summary
+Malik narrates from Abu al-Zinad, from al-Araj, from Abu Huraira, that the Messenger of Allah said: Do not divide a dinar; whatever you leave after the maintenance of my wives and the livelihood of my worker is considered charity. {cite:muwatta-maruf-1997 p.593}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/abd-al-rahman-ibn-hormoz-al-araj|Abdulrahman bin Hormoz Al-Araj]]، و [[person/abu-hurayra|Abu Huraira]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2841. {cite:muwatta-maruf-1997 2841} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2841}

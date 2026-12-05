@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2386
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2386.md}
 ---
-## Summary
-Malik transmits from Zayd ibn Aslam that a man confessed to adultery against himself in the time of the Prophet; he asked for a whip. A broken whip was brought, and he said: above this. A new whip was brought whose tip was not cut, and he said: below this. A whip was brought that had been used and was soft, and he ordered him flogged with it. Then he said: it is time for you to cease the prescribed punishments of God; whoever has touched anything of these filthy acts should conceal it with God's covering, for whoever reveals his face to us, we will take the prescribed punishment against him. The editor notes that Ibn Abd al-Barr said the group of Muwatta narrators transmitted it as mursal. {cite:muwatta-maruf-1997 p.387}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/zayd-ibn-aslam|Zayd ibn Aslam]]. Built on in the chapters on [[concept/zina|unlawful intercourse (zina)]].
+## Summary
+Malik narrates from Zayd ibn Aslam that a man confessed to adultery during the Prophet's time, so he prayed for a whip; a broken whip was brought and said: Above this. A new whip was brought whose fruit was not harvested. He said: Less than this. So a whip that had been worn and worn was brought, so he ordered it to be flogged. Then he said: It is time for you to refrain from the limits set by Allah. Whoever encounters any of this filth should conceal himself with Allah's covering, for whoever reveals his page to us will be punished with the punishment. The researcher mentions the statement of Ibn Abd al-Barr that the group of narrators of the Muwatta narrated it as a mursal (mursal) narration. {cite:muwatta-maruf-1997 p.387} {cite:muwatta-maruf-1997 p.388}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]. And it is built on it in doors [[concept/zina|zina]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2386. {cite:muwatta-maruf-1997 2386} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2386}

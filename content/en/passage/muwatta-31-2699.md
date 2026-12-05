@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2699
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2699.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said, that he heard al-Qasim ibn Muhammad say: a man came to Ibn Abbas and said: I have an orphan who has camels; may I drink from the milk of his camels? Ibn Abbas said: if you seek the lost of his camels, and tend their mange, and clean their trough, and water them on the day they come to water, then drink, without harming the offspring and without overmilking. {cite:muwatta-maruf-1997 p.523}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said ibn Qays al-Ansari]], [[person/al-qasim-ibn-muhammad|al-Qasim ibn Muhammad]], [[person/abdallah-ibn-abbas|Abdallah ibn Abbas]]. Built on in the chapters on [[concept/taam|food (taam)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id that he heard al-Qasim ibn Muhammad say: A man came to Ibn Abbas and said: I have an orphan and he has camels; should I drink from the milk of his camels? Ibn Abbas said: If you desire the lost camels, enjoy their scabs, sit in their pond, and water them on the day they return, then drink without harming offspring, nor forbidden you from milking. {cite:muwatta-maruf-1997 p.523} {cite:muwatta-maruf-1997 p.524}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/al-qasim-ibn-muhammad|Al-Qasim bin Muhammad]]، و [[person/abdallah-ibn-abbas|abdallah ibn abbas]]. And it is built on it in doors [[concept/taam|taam]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2699. {cite:muwatta-maruf-1997 2699} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2699}

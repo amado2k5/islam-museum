@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2164
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2164.md}
 ---
-## Summary
-Malik transmits from Nafi, from Safiyya bint Abi Ubayd, that she told him that Umar ibn al-Khattab said: why do men have intercourse with their slave-girls and then leave them to go out? No slave-girl comes to me whose master acknowledges he has been with her, except that I attach her child to him. Either send them away after this, or keep them. {cite:muwatta-maruf-1997 p.286}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/nafi-al-madani|Nafi al-Madani]], [[person/safiyya-bint-abi-ubayd|Safiyya bint Abi Ubayd]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[concept/azl|coitus interruptus (azl)]].
+## Summary
+Malik narrates from Nafi' from Safiyyah bint Abi Ubayd that she told him that Umar ibn Al-Khattab said: What about men who step on their newborns and then call them out? No child comes to me whose master admits he has suffered it, except that she has joined her child, so send them away or catch them. {cite:muwatta-maruf-1997 p.286} {cite:muwatta-maruf-1997 p.287}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/safiyya-bint-abi-ubayd|safiyya bint abi ubayd]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[concept/azl|azl]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2164. {cite:muwatta-maruf-1997 2164} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2164}

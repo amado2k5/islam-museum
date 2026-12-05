@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2616
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2616.md}
 ---
-## Summary
-Malik transmits from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of God said: Adam and Moses argued, and Adam prevailed over Moses. Moses said to him: are you Adam, who led people astray and drove them out of Paradise? Adam said: are you Moses, whom God gave the knowledge of all things and chose above people with His message? He said: yes. Adam said: do you blame me for a matter decreed upon me before I was created? The editor notes that one copy made this the first chapter of the Book of Qadar, and that this chapter heading has no basis in the manuscripts. {cite:muwatta-maruf-1997 p.477}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-al-zinad|Abd Allah ibn Dhakwan, Abu al-Zinad]], [[person/al-araj|al-A'raj]], [[person/abu-hurayra|Abu Hurayra]], [[person/adam|Adam]], [[person/musa|Moses]]. Built on in the chapters on [[concept/qadar|qadar]].
+## Summary
+Malik narrates from Abu al-Zinad from al-A'raj from Abu Huraira that the Messenger of Allah said: Adam and Moses argued, so Adam performed the pilgrimage to Moses. Moses said to him: Are you Adam who led people astray and expelled them from Paradise? Adam said to him: Are you Moses to whom Allah gave knowledge of everything and chose him over the people with His message? He said: Yes. He said: Do you blame me for something that was decreed upon me before I was created? The verifier mentions that one of the copies made this chapter the first book of destiny, and that this classification has no basis in manuscripts. {cite:muwatta-maruf-1997 p.477}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/al-araj|al araj]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/adam|Adam]]، و [[person/musa|Moses]]. And it is built on it in doors [[concept/qadar|Destiny]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2616. {cite:muwatta-maruf-1997 2616} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2616}

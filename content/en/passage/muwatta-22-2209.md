@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2209
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2209.md}
 ---
-## Summary
-Yahya transmits from Malik, from Yahya ibn Said, from Said ibn al-Musayyab, that Umar ibn al-Khattab said, with his back against the Kaaba: whoever takes a stray has gone astray. {cite:muwatta-maruf-1997 p.305}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said al-Ansari]], [[person/said-ibn-al-musayyab|Said ibn al-Musayyab]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[concept/luqata|lost property (luqata)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from Sa'id ibn al-Musayyib that Umar ibn Al-Khattab, with his back to the Kaaba, said: Whoever takes something that is lost is misguided. {cite:muwatta-maruf-1997 p.305}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[concept/luqata|luqata]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2209. {cite:muwatta-maruf-1997 2209} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2209}

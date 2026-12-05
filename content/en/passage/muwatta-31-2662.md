@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2662
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2662.md}
 ---
-## Summary
-Malik transmits from Abu al-Zinad, from al-A'raj, from Abu Hurayra, who said: the Messenger of God forbade two kinds of clothing and two kinds of sale: the touching garment and the throwing garment; and that a man should sit with his knees raised, wrapped in one garment with nothing covering his private parts; and that a man should wrap himself in one garment covering only one of his shoulders. {cite:muwatta-maruf-1997 p.503}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-al-zinad|Abd Allah ibn Dhakwan, Abu al-Zinad]], [[person/al-araj|al-A'raj]], [[person/abu-hurayra|Abu Hurayra]]. Built on in the chapters on [[concept/libas|clothing (libas)]].
+## Summary
+Malik narrates from Abu al-Zinad from Al-A'raj from Abu Huraira that he said: The Messenger of Allah forbade two garments and two pledges: touching and forbidding, and from a man wearing a single garment with nothing on his private parts, and from a man covering one part of the same garment. {cite:muwatta-maruf-1997 p.503} {cite:muwatta-maruf-1997 p.504}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/al-araj|al araj]]، و [[person/abu-hurayra|Abu Huraira]]. And it is built on it in doors [[concept/libas|libas]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2662. {cite:muwatta-maruf-1997 2662} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2662}

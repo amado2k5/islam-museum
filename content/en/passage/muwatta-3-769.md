@@ -2,10 +2,15 @@
 id: passage/muwatta-3-769
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-769.md}
 ---
-## Summary
-The first hadith in the chapter on who owes the zakat of fast-breaking (zakat al-fitr). Malik transmits from Nafi that Abdullah ibn Umar gave the zakat of fast-breaking on behalf of his slaves who were in Wadi al-Qura and Khaybar. The editor notes that Abu Musab, Suwayd and al-Shafii, in al-Bayhaqi, transmitted it from Malik. {cite:muwatta-maruf-1997 p.380}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-mawla-ibn-umar|Nafi, client of Ibn Umar]], [[place/wadi-al-qura|Wadi al-Qura]], [[place/khaybar|Khaybar]]. Built on in the chapters on [[practice/zakat-al-fitr|zakat al fitr]].
+## Summary
+The first hadith is about who is obligated to pay Zakat al-Fitr. Malik narrates it from Nafi', that Abdullah ibn Umar used to pay Zakat al-Fitr from his servants who were in Wadi al-Qura and Khaybar. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, and al-Shafi'i according to al-Bayhaqi (4/161). {cite:muwatta-maruf-1997 p.380}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[place/wadi-al-qura|Wadi Al-Qura]]، و [[place/khaybar|Khyber]]. And it is built on it in doors [[practice/zakat-al-fitr|zakat al fitr]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 769. {cite:muwatta-maruf-1997 769} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 769}

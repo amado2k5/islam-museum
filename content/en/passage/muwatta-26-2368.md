@@ -2,10 +2,15 @@
 id: passage/muwatta-26-2368
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-26-2368.md}
 ---
-## Summary
-Malik said of a Christian man who conditionally freed a Christian slave, and the slave became Muslim: he is kept from the slave, and the slave is taken away from his Christian master; he may not be sold until his case is clarified. If the Christian dies with debt on him, it is paid from the price of the conditionally freed slave, unless his property is enough to bear the debt, in which case the conditionally freed slave is freed. {cite:muwatta-maruf-1997 p.375}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-26-mudabbar|the Muwatta, Book of the Conditionally Freed Slave (mudabbar)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/tadbir|conditional freedom (tadbir)]].
+## Summary
+Malik said about a Christian man who arranged for a Christian slave and the slave embraced Islam: He is transferred from the slave, and he is given a waiver from his Christian master, and he is not sold until his situation is clarified. If the Christian dies with a debt on him, the price of the master is settled, unless there is something in his wealth that bears the debt, in which case the master is freed. {cite:muwatta-maruf-1997 p.375}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-26-mudabbar|Al-Muwatta, Kitab al-Mudabber]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/tadbir|tadbir]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2368. {cite:muwatta-maruf-1997 2368} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2368}

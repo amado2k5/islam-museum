@@ -2,10 +2,15 @@
 id: passage/muwatta-3-749
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-749.md}
 ---
-## Summary
-The first text in the chapter on what carries no zakat from fruit, fresh herbs and vegetables. Malik says: the matter on which there is no dispute among us, and what he heard from people of knowledge, is that there is no charity on any fruit at all: pomegranates, apricots, figs and the like, and anything else that counts as fruit. The editor notes that Abu Musab transmitted it from Malik. {cite:muwatta-maruf-1997 p.372}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/zakat|zakat]].
+## Summary
+The first text is about what is not zakat-related fruits, bars, and legumes. Malik says: The Sunnah that we have no disagreement about, and what we have heard from scholars is that none of the fruits are charity: pomegranate, horse pork, figs, and similar items, and those not similar if they are fruits. The verifier mentions that he narrated it from Malik Abu Mus'ab. {cite:muwatta-maruf-1997 p.372}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/zakat|Zakat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 749. {cite:muwatta-maruf-1997 749} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 749}

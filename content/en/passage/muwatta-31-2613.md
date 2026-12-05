@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2613
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2613.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab, from Abdallah ibn Amir ibn Rabia, that Umar ibn al-Khattab set out for Syria. When he reached Sargh he was told that the plague had broken out in Syria. Abd al-Rahman ibn Awf told him that the Messenger of God said: if you hear of it in a land, do not enter it; if it breaks out in a land where you are, do not leave it to flee from it. Umar turned back from Sargh. {cite:muwatta-maruf-1997 p.476}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/abdallah-ibn-amir-ibn-rabia|Abdallah ibn Amir ibn Rabia]], [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[place/sargh|Sargh]]. Built on in the chapters on [[concept/taun|taun]].
+## Summary
+Malik narrates from Ibn Shihab from Abdullah ibn Amir ibn Rabi'ah that Umar ibn al-Khattab went to Syria. When Sargh arrived, he heard that the plague had struck Syria. Abdur Rahman ibn Awf told him that the Messenger of Allah said: If you hear of it in a land, do not go ahead of it, and if it happens in a land while you are there, do not leave it to escape. So Umar returned from Sargh. {cite:muwatta-maruf-1997 p.476}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/abdallah-ibn-amir-ibn-rabia|abdallah ibn amir ibn rabia]]، و [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[place/sargh|sargh]]. And it is built on it in doors [[concept/taun|taun]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2613. {cite:muwatta-maruf-1997 2613} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2613}

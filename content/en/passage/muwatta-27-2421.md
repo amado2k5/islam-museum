@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2421
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2421.md}
 ---
-## Summary
-Yahya said: I heard Malik say: the matter among us regarding one who steals goods of people that are placed in the markets, safely stored, which their owners have secured in their containers and gathered together: if he steals from the protected place an item whose value reaches what requires cutting, he owes the cutting, whether the owner of the goods was at his goods or not, by night or by day. {cite:muwatta-maruf-1997 p.400}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qat-al-yad|amputation of the hand (qat al-yad)]].
+## Summary
+Yahya said: I heard Malik say: Our ruling is regarding someone who steals people's belongings placed in the markets as treasured, which their owners have stored in their containers and joined together: whoever steals some of his treasure and its value reaches a value that requires cutting, he must cut it. Whether the owner of the goods is with his goods or not, day or night. {cite:muwatta-maruf-1997 p.400}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qat-al-yad|qat al yad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2421. {cite:muwatta-maruf-1997 2421} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2421}

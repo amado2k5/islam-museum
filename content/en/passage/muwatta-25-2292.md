@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2292
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-25-2292.md}
 ---
-## Summary
-Yahya said: I heard Malik say of a contract of manumission slave whose master contracted him while he had a slave-girl pregnant by him, which neither he nor his master knew on the day of the contract: the child does not follow him because it did not enter into the contract, and it belongs to his master. As for the slave-girl, she belongs to the contract of manumission slave, because she is part of his property. {cite:muwatta-maruf-1997 p.345}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-25-mukatab|the Muwatta, Book of the Contract of Manumission (mukatab)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/mukatab|contract of manumission (mukatab)]].
+## Summary
+Yahya said: I heard Malik say in the offices that his master wrote to him and he had a slave girl carrying a burden from him that neither he nor his master knew about on the day of writing: the child does not follow him because he did not enter the writing, and he belongs to his master. As for the slave girl, she is for the offices because it is from his wealth. {cite:muwatta-maruf-1997 p.345}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-25-mukatab|Al-Muwatta, Book of Offices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/mukatab|mukatab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2292. {cite:muwatta-maruf-1997 2292} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2292}

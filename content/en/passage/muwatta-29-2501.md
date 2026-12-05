@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2501
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2501.md}
 ---
-## Summary
-Malik said: the practice among us is that there is no blood-money for wounds smaller than the wound that exposes the bone, until it reaches the wound that exposes the bone; blood-money is due for the exposing wound and above, because the Prophet, in his letter to Amr ibn Hazm, reached the exposing wound and set five camels for it; and the imams did not rule blood-money for anything smaller. {cite:muwatta-maruf-1997 p.429}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/shajja|head and face wounds (shajja)]] and [[concept/diya|blood-money (diya)]].
+## Summary
+Malik said: Our view is that there is no reason in what is below the clarified form of al-shajaj until it reaches the clarified one; rather, the intellect is in the clarification and above it; because the Prophet reached the clarification in his book by Amr ibn Hazm and included five camels in it, and the imams did not judge the lower part with reason. {cite:muwatta-maruf-1997 p.429}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/shajja|shajja]]، و [[concept/diya|diya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2501. {cite:muwatta-maruf-1997 2501} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2501}

@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2199
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2199.md}
 ---
-## Summary
-Malik said: or a man gives his son or daughter money, and a woman marries a man only for his wealth and for the money his father gave him, and the father wants to take that back; or a man marries a woman to whom her father gave a gift, and marries her for her wealth and what her father gave her, and raises her dower because of it; then the father says: I take it back. He may not take back from his son or daughter any of that, if it is as I have described to you. {cite:muwatta-maruf-1997 p.301}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/hiba|gift (hiba)]].
+## Summary
+Malik said: Or a man gives his son or daughter money, and the woman marries the man, but she marries him because of his wealth and the wealth his father gave him. He wants that father to squeeze the woman, or the man marries the woman. Her father has married her, but he marries her and raises her dowry with her wealth and wealth, and what her father gave her. Then the father says: I will squeeze that. He has no right to squeeze anything from his son or daughter if it is as I described to you. {cite:muwatta-maruf-1997 p.301} {cite:muwatta-maruf-1997 p.302}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/hiba|hiba]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 2199. {cite:muwatta-maruf-1997 2199} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2199}

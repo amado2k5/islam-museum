@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2852
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2852.md}
 ---
-## Summary
-Malik transmits from Zayd ibn Aslam, from Ata ibn Yasar, that the Messenger of God sent a gift to Umar ibn al-Khattab, and Umar refused it. The Prophet asked him: why did you refuse it? Umar said: did you not tell us that it is better for one of us not to take anything from anyone? The Prophet said: that applies to asking; but what comes without asking is a provision God gives you. Umar said: by Him in whose hand my soul is, I will not ask anyone for anything, and nothing will come to me without asking that I will not take. The editor notes Ibn Abd al-Barr's view that there is no disagreement among the Muwatta transmitters that the hadith is relayed, and that it is connected through sound routes from Umar. {cite:muwatta-maruf-1997 p.598}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/zayd-ibn-aslam|Zayd ibn Aslam]], [[person/ata-ibn-yasar|Ata ibn Yasar]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]].
+## Summary
+Malik narrates from Zayd ibn Aslam, from Ata ibn Yasar, that the Messenger of Allah sent a gift to Umar ibn Al-Khattab, which Umar returned. The Prophet asked him: Why did you return it? Umar said: Did you not tell us that it is better for one of us not to take anything from anyone? The Prophet said: That is only about asking, but what is not asked is provision provided by Allah. Umar said: As for the One in Whose Hand is my soul, I do not ask anyone for anything, and nothing comes to me without asking except that I take it. The researcher mentions the statement of Ibn Abd al-Barr that there is no disagreement among the narrators of the Muwatta regarding the transmission of the hadith, and that it is connected from established sources from Umar. {cite:muwatta-maruf-1997 p.598}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/ata-ibn-yasar|Ata bin Yasar]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2852. {cite:muwatta-maruf-1997 2852} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2852}

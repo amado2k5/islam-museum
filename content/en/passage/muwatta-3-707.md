@@ -2,10 +2,15 @@
 id: passage/muwatta-3-707
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-707.md}
 ---
-## Summary
-A saying of Malik regarding a required animal that the owner does not have: if it is a daughter of a she-camel in its second year and it is not available, a male camel of its third year is taken in its place; if it is a daughter of a she-camel in its third year, or a four-year-old, or a five-year-old, and he does not have it, the owner of the camels must buy it for him until he brings it. Malik says he does not like the owner to pay its value instead. {cite:muwatta-maruf-1997 p.354}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/zakat|zakat]].
+## Summary
+A statement from Malik regarding the obligation (Farida) that is obligatory upon the man and does not exist with him: If she is a laboring daughter and not found, Ibn Labun takes her place, a male son; but if she is a daughter of Labun, Haqqa, or Jadh'ah and not with him, the camel owner must buy her for him until he brings her; Malik says: I do not like to give him its value. The verifier mentions that the phrase 'Malik said' was omitted from copy M, and that he narrated it from Malik Abu Mus'ab. {cite:muwatta-maruf-1997 p.354}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/zakat|Zakat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 707. {cite:muwatta-maruf-1997 707} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 707}
