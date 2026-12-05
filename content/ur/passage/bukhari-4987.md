@@ -2,10 +2,15 @@
 id: passage/bukhari-4987
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/bukhari-4987.md}
 ---
-## موجز
-کتاب فضائل القرآن میں: حذیفہ کا آذربائیجان سے خبردار کرنا، حفصہ کے صحیفے عاریتاً لینا، چار افراد کی کمیٹی، قریش کو ان کی زبان میں لکھنے کا حکم، مصاحف کو شہروں میں بھیجنا اور اس کے سوا ⁦(دوسرے نسخوں)⁩ کو جلانا۔ مصحف کی یکجائی کا مکمل نص۔ {cite:sahih-al-bukhari}
 
-## موضعه في المتحف
-مصدره [[work/sahih-al-bukhari|صحیح البخاری]]۔ یذکر [[person/uthman-ibn-affan|عثمان بن عفان]]، و[[person/hudhayfa-ibn-al-yaman|حذیفہ بن الیمان]]، و[[person/hafsa|حفصہ بنت عمر]]، و[[person/zayd-ibn-thabit|زید بن ثابت]]۔ ویُبنی علیه فی ابواب [[event/uthman-standardizes-mushaf|توحیدِ مصحف در خلافتِ عثمان]]۔
+## خلاصہ
+قرآن کی فضائل کی کتاب میں؛ آذربائیجان سے حذیفہ کی وارننگ، حفصہ اور کمیٹی آف فور کے اخبارات کا ادھار لینا، قریش کا ان کی زبان بولنے کا حکم، قرآن کو صوبوں میں بھیجنا اور باقی کو جلا دینا — قرآن کی مکمل توحید کا متن۔ {cite:sahih-al-bukhari}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-al-bukhari|صحیح بخاری]]. ذکر [[person/uthman-ibn-affan|عثمان بن عفان]]، و [[person/hudhayfa-ibn-al-yaman|حذیفہ ابن الیمن]]، و [[person/hafsa|حفصہ بنت عمر]]، و [[person/zayd-ibn-thabit|زید بن ثابت]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[event/uthman-standardizes-mushaf|خلافت عثمان کے دوران قرآن کا اتحاد]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-al-bukhari|صحیح بخاری]]، اور اس کا حوالہ اس کے ریکارڈز 4987 میں موجود ہے۔ {cite:sahih-al-bukhari 4987} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-al-bukhari 4987} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-al-bukhari 4987}
