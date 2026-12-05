@@ -17,7 +17,7 @@ The founder's headline goal is **zero empty Arabic prose pages** (about 14,600 w
 
 ## 2. The two recurring prompts the founder sends
 
-- **VAST IDLE MONITOR** (about every 10 minutes). Reply with ONE line: time, orders waiting per box, any start or stop done. Procedure: read the Vast console in the Mac browser (see 3.2), run `vast_monitor.py`, follow its advice (`STOP` only if a box truly has no work and nothing assigned; read the box's real job first, a harvest or OCR can show low GPU), restart a worker if its heartbeat is older than 10 minutes while it has work. Never rent an instance. Never delete one. The H100 (`vast2`) was destroyed on 4 December on the founder's instruction.
+- **VAST IDLE MONITOR** (about every 10 minutes). Reply with ONE line: time, orders waiting per box, any start or stop done. Procedure: read the Vast console in the Mac browser (see 3.2), run `vast_monitor.py`, follow its advice (`STOP` only if a box truly has no work and nothing assigned; read the box's real job first, a harvest or OCR can show low GPU), restart a worker if its heartbeat is older than 20 minutes while it has work (founder, 5 December 2026: 20, not 10). Never rent an instance. Never delete one. The H100 (`vast2`) was destroyed on 4 December on the founder's instruction.
 - **15-MINUTE STATUS REPORT** (prose-gaps + vast), under 170 words: (1) Vast: state, GPU use, orders waiting, results, check pass rate, seconds per order, cost; (2) what Claude, Devin, DeepSeek and localmodel each do now; (3) PRs merged or open and what landed; (4) decisions needed from the founder. Say plainly what you could not check. Report only what a command or the console showed you.
 
 ## 3. The Vast boxes (state of 5 December 2026)
