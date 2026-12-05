@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Engineering notes specify future Archnet and EAMENA adapters: evidence fields, access restrictions, proposed request limits and stop rules. No crawler or harvesting is enabled.
 - The packet checker now accepts Arabic-first prose and reports missing translations as debt, matching the founder’s 2 December rule; citation and content-safety errors still block a packet.
 - The typed-relations audit records the supported predicates, evidence gates and limits of historical yield measurements in engineering note 102.
 - Typed-relation mining now resolves short place names, checks relation meaning independently, and retains printed-page evidence. Source-ID matching no longer mistakes a longer ID for an existing citation; unsupported inline relation lists are refused without duplicating YAML keys. Offline regression tests cover these cases.
