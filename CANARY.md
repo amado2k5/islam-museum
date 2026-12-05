@@ -1264,6 +1264,9 @@ open a new block on top with the new version and today's date.
 ### Added
 - Four more Arabic event pages from Hasan Ibrahim Hasan: the Mongol taking of Bukhara and Samarkand in 616-617 AH, the siege of Baghdad in 529 AH and the deposition of al-Rashid, and the battle of al-Buhayra between the Almohads and the Almoravids.
 
+### Added
+- One more Arabic event page from Hasan Ibrahim Hasan: the battle of Ascalon in 492 AH, al-Afdal's sortie with twenty thousand Egyptians, his defeat and return to Egypt, and the death of Sa'd al-Dawla al-Nuwasi.
+
 ## v3.1.0 — 2026-11-30
 ### Fixed
 - **Machine-translation import treats Eastern and Western digits as the same number (3 December 2026).** A translator that writes a year in Urdu or Arabic-Indic digits no longer makes the importer reject a page whose numbers are otherwise unchanged. Lost or altered numbers are still rejected.
