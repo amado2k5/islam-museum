@@ -1259,6 +1259,7 @@ open a new block on top with the new version and today's date.
 
 ### Fixed
 - Volume numbers corrected on eight Arabic event pages drafted from Hasan Ibrahim Hasan: the Aleppo pages of 351 and 384 AH and the Baghdad page of 320 AH are in vol. 3 (BBib-Alex-05592), and Edessa 539 AH, Aleppo 532 and 579 AH and Damascus 548 AH are in vol. 4 (BBib-Alex-05593).
+- The Arabic page on the Fiqh Council of North America's paper on transgenderism now attributes its rulings to the paper (a tentative draft by Dr. Yasir Qadhi) rather than to a council resolution, matching the page's own heading and its "tentative draft" label.
 
 ## v3.1.0 — 2026-11-30
 ### Fixed
