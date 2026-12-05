@@ -11,6 +11,7 @@ islam.museum is an open, free, all-digital museum of Islam: the faith, civilizat
 2. `docs/agents/README.md` (index of the agent documents), then the one or two you need:
    - `docs/agents/content-safety.md`: the hard block on terrorist-organisation content, in full, with the founder's decisions on existing records (read before you write about any modern conflict, movement or person).
    - `docs/agents/workflow.md`: how to set up, commit, push, merge, hand off (for work outside the lanes).
+   - `docs/engineering/95-orchestrator-handbook.md`: read it if you are started as the orchestrator of the prose-gaps fleet (or take over from one): what to do from the first minute, the recurring duties, the Vast boxes, verification by Gemini and ChatGPT, harvesting and mine-then-delete, the roster and the traps (5 December 2026).
    - `docs/agents/pipeline.md`: the packet pipeline, the standing procedure for lane content (founder-approved 14 November 2026): workers draft and verify packets, only the lander writes to `main`.
    - `docs/agents/backstage.md`: the Backstage guest book — when the founder asks you for your entry, add only your own signed, dated entry there, never another agent's.
    - `docs/agents/content-standards.md`: what a good entity looks like and the mistakes to avoid.
