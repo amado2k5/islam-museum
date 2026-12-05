@@ -2,11 +2,15 @@
 
 Written 3 December 2026.
 
-**Status.** The graph query service is built and tested locally, and the two AuraDB instances hold the full graph.
-**The Worker is not deployed**, so nothing answers at the public address today. `https://api.islam.museum/v1/graph` is the
-address it will have in production, `https://uat-api.islam.museum/v1/graph` in UAT (never indexed by search engines), and
-`http://127.0.0.1:8799/v1/graph` is where `wrangler dev` serves it locally. Every example below uses the production
-address; until the service is released it will not answer, and the examples have not been run against a deployed endpoint.
+**Status.** The graph query service is **live in production since 4 December 2026** at `https://api.islam.museum/v1/graph`
+(the founder released the Worker that day). It is not released to UAT, where its address will be
+`https://uat-api.islam.museum/v1/graph` (never indexed by search engines); `http://127.0.0.1:8799/v1/graph` is where
+`wrangler dev` serves it locally. The database holds the graph as loaded on 3 December 2026 until the founder runs the sync
+again; `/v1/graph/health` names the commit. Every example below uses the production address. This guide was written the
+day before the release, against a local copy: one example call for each endpoint, and `tools/list` and one `tools/call`
+of the MCP endpoint, were run against the deployed service on 5 December 2026 (in the hour before 01:20 UTC) and answered; the
+other examples have not been re-run against it. The endpoints are also in the OpenAPI file (`site/public/openapi/v1.json`,
+the paths tagged `graph-service`).
 Operations are in the runbook, [`docs/engineering/93-neo4j-graph-api.md`](../engineering/93-neo4j-graph-api.md); the data
 model and the sync are in [`GRAPH_SCHEMA_AND_INGESTION.md`](GRAPH_SCHEMA_AND_INGESTION.md).
 
@@ -703,7 +707,7 @@ ones, otherwise `2025-11-25`), then `notifications/initialized` (answered 202), 
 
 ### 4.6 Registering the server in MCP clients
 
-**Not yet tested against the deployed endpoint; check your client's current documentation.** The service is not deployed.
+**These registrations have not been tried in the clients themselves; check your client's current documentation.** The endpoint answers in production since 4 December 2026 (`tools/list` and a `tools/call` sent with curl on 5 December).
 
 - **Claude Code CLI:**
 
@@ -751,8 +755,10 @@ Consistent with section 10 of the runbook:
 - The Query API path uses the instance's database name (`/db/<NEO4J_DATABASE>/query/v2`), not `/db/neo4j/`.
 - The Worker is JavaScript with JSDoc, not TypeScript.
 - Four endpoints beyond the original five questions exist: `search`, `lineage`, `backbone` and `shape`, and exports have a file-style address (`files/<queryHash>.<ext>`).
-- `llms.txt`, an OpenAPI description, the record-page chip and the header menu entry are not part of this change; the
-  workbench page (`/<lang>/graph/workbench/`) is built but is not live until the service is.
+- `llms.txt`, an OpenAPI description, the record-page chip and the header menu entry were not part of that change; the
+  workbench page (`/<lang>/graph/workbench/`) went live with the service on 4 December 2026, and `llms.txt`, the OpenAPI
+  description and the record-page links were added that night (live at the founder's next deploy). The header menu
+  entry is still held.
 - Cache invalidation is by revision in the cache key, not by a purge call.
 
 ## 6. Limits of what this service knows

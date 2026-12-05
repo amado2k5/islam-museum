@@ -41,7 +41,9 @@ below is sent until every line here is ticked, by the founder or with evidence h
 - [ ] Figures re-read: `https://api.islam.museum/api/v1/meta/counts.json`, `/v1/graph/health`,
       `python3 scripts/report/claims_audit.py`.
 - [ ] `llms.txt` and the OpenAPI file updated to list the service (held until it is live, so they never list an
-      address that does not answer).
+      address that does not answer). (Night of 4 December 2026: both are updated on `main`, each example call checked against
+      the live service in the hour before 01:20 UTC on 5 December; the live files change at the founder's next build and deploy, and this line is
+      ticked when `https://islam.museum/llms.txt` and `https://api.islam.museum/api/v1/openapi.json` show it.)
 
 ## 2. The description to work from
 
