@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1344
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1344.md}
 ---
-## موجز
-مالک یحییٰ بن سعید سے روایت کرتے ہیں کہ رسول اللہ کو دیکھا گیا کہ آپ اپنی گھوڑی کے چہرے کو اپنی چادر سے پونچھ رہے تھے، تو آپ سے اس کے بارے میں پوچھا گیا۔ آپ نے فرمایا: آج رات گھوڑوں کے بارے میں مجھ پر ملامت کی گئی۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر نے کہا کہ یہ خبر مالک سے یحییٰ بن سعید، انہوں نے انس سے سند کے ساتھ مروی ہے، اور یہ صحیح نہیں۔ {cite:muwatta-maruf-1997 p.601}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]۔ ویُبنی علیه فی ابواب [[practice/jihad|جہاد]]۔
+## خلاصہ
+مالک یحییٰ ابن سعید سے روایت کرتے ہیں کہ رسول اللہ کو اپنے گھوڑے کا چہرہ اپنے چادر سے صاف کرتے دیکھا گیا، تو اس سے اس بارے میں پوچھا گیا، تو انہوں نے کہا، 'آج رات مجھے گھوڑوں کے ساتھ ملامت کی گئی۔' تصدیق کنندہ میں ذکر ہے کہ ابن عبد البر نے کہا کہ یہ روایت ملک کی طرف سے یحییٰ بن سعید کی نقل کے سلسلے سے روایت کی گئی ہے، جو انس سے آئی ہے، لیکن یہ مستند نہیں ہے۔ {cite:muwatta-maruf-1997 p.601}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/jihad|jihad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1344 میں موجود ہے۔ {cite:muwatta-maruf-1997 1344} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1344}

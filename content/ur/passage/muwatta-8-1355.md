@@ -2,10 +2,15 @@
 id: passage/muwatta-8-1355
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-8-1355.md}
 ---
-## موجز
-مالک عروہ بن اذینہ اللیثی سے روایت کرتے ہیں کہ وہ اپنی ایک دادی کے ساتھ نکلے، جن پر بیت اللہ کی طرف پیدل جانے کی نذر تھی، یہاں تک کہ جب وہ راستے کے کچھ حصے تک پہنچے تو وہ تھک گئیں، تو انہوں نے اپنے ایک غلام کو عبداللہ بن عمر سے پوچھنے بھیجا۔ عروہ بھی اس کے ساتھ گئے اور اس سے پوچھا، تو ابن عمر نے اس سے کہا: اسے کہو کہ وہ سوار ہو جائے، پھر جہاں تھک گئی تھی وہاں سے پیدل چلے۔ {cite:muwatta-maruf-1997 p.607}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-08-nudhur|الموطأ، كتاب النذور والأيمان]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/urwa-ibn-udhayna-al-laythi|عروہ بن اذینہ اللیثی]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/nadhr|نذر]]۔
+## خلاصہ
+مالک اروہ بن الحینہ اللیثی سے روایت کرتے ہیں کہ وہ اپنی دادی کے ساتھ پیدل اللہ کے گھر گئے، یہاں تک کہ وہ کچھ راستوں پر پہنچے اور نااہل ہو گئے۔ انہوں نے ایک آزاد خادم کو عبداللہ ابن عمر سے پوچھنے بھیجا۔ وہ ان کے ساتھ گئے اور انہوں نے پوچھا۔ ابن عمر نے کہا، 'اسے سوار ہونے دو، پھر وہاں چلو جہاں وہ نہ کر سکے۔' {cite:muwatta-maruf-1997 p.607}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-08-nudhur|المواطہ، عہد و عہد کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/urwa-ibn-udhayna-al-laythi|urwa ibn udhayna al laythi]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/nadhr|nadhr]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1355 میں موجود ہے۔ {cite:muwatta-maruf-1997 1355} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1355}

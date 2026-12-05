@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1285
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1285.md}
 ---
-## موجز
-مالک زید بن اسلم سے، وہ ابو صالح السمان سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: گھوڑا ایک شخص کے لیے اجر ہے، ایک کے لیے پردہ ہے، اور ایک شخص پر بوجھ ہے۔ جو شخص اجر والا ہے وہ وہ ہے جس نے اسے اللہ کی راہ میں باندھا، پھر اسے کسی چراگاہ یا چمن میں لمبی رسی سے چھوڑا، تو جو کچھ اس نے اپنی رسی کی لمبائی میں اس چراگاہ یا چمن سے کھایا وہ اس کے لیے نیکیاں ہیں۔ اور جس نے اسے بے نیازی اور پاکدامنی کے لیے باندھا اور اس کی گردن اور پیٹھ میں اللہ کا حق نہ بھولا، تو وہ اس کے لیے پردہ ہے۔ اور جس نے اسے فخر، دکھاوے اور اہل اسلام سے دشمنی کے لیے باندھا، تو وہ اس پر بوجھ ہے۔ {cite:muwatta-maruf-1997 p.571}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abu-hurayra|ابو ہریرہ]]، و[[person/zayd-ibn-aslam|زید بن اسلم]]، و[[person/abu-salih-al-sammam|ابو صالح السمان]]۔ ویُبنی علیه فی ابواب [[practice/jihad|جہاد]]۔
+## خلاصہ
+مالک زید بن اسلم سے ابو صالح السمن سے ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: گھوڑے انسان کے لیے اجر ہیں، انسان کے لیے ڈھال، اور انسان کے لیے بوجھ۔ جس کو انعام ملے، اس نے اسے اللہ کے راستے میں باندھ کر چراگاہ یا میدان میں پھیلایا۔ جو کچھ بھی اس چراگاہ سے اپنی لمبائی میں باندھتا تھا، اس کا اجر ملتا تھا۔ جو بھی انہیں دولت اور پاکدامنی سے باندھا اور اللہ کے حق کو اپنی گردن اور پیٹھ میں نہ بھولا، وہ اس کے لیے ڈھال ہے۔ جو بھی غرور، دکھاوا اور اسلام کے لیے ارادے کے لیے انہیں باندھتا ہے، وہ بوجھ اٹھاتا ہے۔ {cite:muwatta-maruf-1997 p.571}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abu-hurayra|ابو ہریرہ]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/abu-salih-al-sammam|abu salih al sammam]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/jihad|jihad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1285 میں موجود ہے۔ {cite:muwatta-maruf-1997 1285} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1285}

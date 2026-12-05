@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1154
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1154.md}
 ---
-## موجز
-مالک سے پوچھا گیا: کیا آدمی عرفات یا مزدلفہ میں ٹھہرے، یا جمرات کو کنکریاں مارے، یا صفا و مروہ کے درمیان سعی کرے، جبکہ وہ طاہر نہ ہو؟ انہوں نے کہا: حیض والی عورت حج کا جو کام کرتی ہے وہی کام مرد بھی بغیر طہارت کے کر سکتا ہے، اور اس پر کچھ نہیں، لیکن افضل یہ ہے کہ ان سب میں طاہر ہو، اور اسے جان بوجھ کر ایسا نہیں کرنا چاہیے۔ {cite:muwatta-maruf-1997 p.523}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[place/arafat|عرفات]]، و[[place/muzdalifa|مزدلفہ]]۔ ویُبنی علیه فی ابواب [[practice/sai|سعی]]، و[[practice/ramy-al-jamarat|رمی جمرات]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+مالک سے پوچھا گیا کہ کیا مرد کو عرفات یا مزدلیفہ پر کھڑا ہونا چاہیے، یا جمرات پھینکنا چاہیے، یا صفا اور مروہ کے درمیان سائع کرنا چاہیے جبکہ ناپاک نہ ہو۔ انہوں نے فرمایا: ہر کام جو حیض والی عورت حج سے کرتی ہے وہ مرد کرتا ہے جبکہ وہ پاک نہیں ہوتا، اور اس پر پاک ہونا لازم نہیں۔ فضیلت یہ ہے کہ وہ اس سب میں پاک ہے اور جان بوجھ کر ایسا نہیں کرے۔ {cite:muwatta-maruf-1997 p.523}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[place/arafat|عرفات]]، و [[place/muzdalifa|مزدلیفہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sai|sai]]، و [[practice/ramy-al-jamarat|ramy al jamarat]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 1154 میں موجود ہے۔ {cite:muwatta-maruf-1997 1154} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1154}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1174
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1174.md}
 ---
-## موجز
-مالک، عبدالرحمن بن القاسم سے، وہ اپنے والد سے روایت کرتے ہیں کہ وہ عمرہ کرتے ہوئے رات کو مکہ میں داخل ہوتے، بیت اللہ کا طواف اور صفا و مروہ کی سعی کرتے، اور حلق کو صبح تک مؤخر کرتے، اور بیت اللہ کے طواف کے لیے دوبارہ نہ آتے یہاں تک کہ سر منڈوا لیں۔ {cite:muwatta-maruf-1997 p.530}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abd-al-rahman-ibn-al-qasim|عبدالرحمن بن القاسم]]، و[[person/al-qasim-ibn-muhammad|قاسم بن محمد]]، و[[place/mecca|مکہ المکرمہ]]۔ ویُبنی علیه فی ابواب [[practice/umrah|عمرہ]]، و[[practice/tawaf|طواف]]، و[[practice/halq|حلق]]۔
+## خلاصہ
+مالک اپنے والد سے عبدالرحمن بن قاسم سے روایت کرتے ہیں کہ وہ رات کو مکہ میں عمرہ کرتے ہوئے داخل ہوتے، گھر کے گرد اور صفا اور مراہ کے درمیان چکر لگاتے، حجام کو صبح تک تاخیر کرتے، اور پھر گھر واپس آ کر طواف کرتے جب تک کہ سر منڈوا نہ جاتے۔ {cite:muwatta-maruf-1997 p.530}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abd-al-rahman-ibn-al-qasim|عبدالرحمن ابن القاسم]]، و [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و [[place/mecca|مکہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/umrah|umrah]]، و [[practice/tawaf|tawaf]]، و [[practice/halq|halq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1174 میں موجود ہے۔ {cite:muwatta-maruf-1997 1174} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1174}

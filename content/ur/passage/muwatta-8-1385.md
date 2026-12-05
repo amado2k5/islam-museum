@@ -2,10 +2,15 @@
 id: passage/muwatta-8-1385
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-8-1385.md}
 ---
-## موجز
-مالک ایوب بن موسیٰ سے، وہ منصور بن عبدالرحمن الحجبی سے، وہ اپنی والدہ سے، وہ عائشہ سے روایت کرتے ہیں کہ ان سے اس شخص کے بارے میں پوچھا گیا جس نے کہا: میرا مال کعبہ کے دروازے کے پردے میں ہے۔ تو انہوں نے کہا: اس کا کفارہ وہی ہے جو قسم کا کفارہ ہے۔ {cite:muwatta-maruf-1997 p.617}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-08-nudhur|الموطأ، كتاب النذور والأيمان]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/aisha|عائشہ بنت ابی بکر]]، و[[person/ayyub-ibn-musa|ایوب بن موسیٰ]]، و[[person/mansur-ibn-abd-al-rahman-al-hajabi|منصور بن عبدالرحمن الحجبی]]، و[[place/mecca|مکہ المکرمہ]]۔ ویُبنی علیه فی ابواب [[concept/kaffara|کفارہ]]۔
+## خلاصہ
+مالک ایوب بن موسیٰ سے منصور بن عبدالرحمن الجبری سے اپنی والدہ عائشہ سے بیان کرتے ہیں کہ ان سے ایک ایسے شخص کے بارے میں پوچھا گیا جس نے کہا کہ 'مالی' کعبہ کے ڈھکن پر ہے، اور انہوں نے کہا کہ جو قسم کا کفارہ دیتا ہے وہ کفارہ نہیں ہوتا۔ {cite:muwatta-maruf-1997 p.617}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-08-nudhur|المواطہ، عہد و عہد کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/aisha|عائشہ بنت ابی بکر]]، و [[person/ayyub-ibn-musa|ayyub ibn musa]]، و [[person/mansur-ibn-abd-al-rahman-al-hajabi|mansur ibn abd al rahman al hajabi]]، و [[place/mecca|مکہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/kaffara|kaffara]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1385 میں موجود ہے۔ {cite:muwatta-maruf-1997 1385} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1385}

@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1331
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1331.md}
 ---
-## موجز
-مالک زید بن اسلم سے روایت کرتے ہیں کہ عمر بن الخطاب کہتے تھے: اے اللہ! میں تجھ سے تیری راہ میں شہادت اور تیرے رسول کے شہر میں وفات مانگتا ہوں۔ محقق ذکر کرتے ہیں کہ اس کی سند منقطع ہے، کیونکہ زید بن اسلم نے عمر کا زمانہ نہیں پایا، اور بخاری نے اسے موصول کیا ہے۔ {cite:muwatta-maruf-1997 p.595}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/zayd-ibn-aslam|زید بن اسلم]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[place/medina|مدینہ المنورہ]]۔ ویُبنی علیه فی ابواب [[concept/shahada|شہادت]]۔
+## خلاصہ
+مالک زید بن اسلم سے روایت کرتے ہیں کہ عمر بن خطاب کہا کرتے تھے: اے اللہ، میں تم سے گواہی مانگتا ہوں اور تمہارے رسول کے ملک میں موت مانگتا ہوں۔ تصدیق کنندہ میں ذکر ہے کہ اس کی منتقلی کا سلسلہ اس لیے منقطع ہو گیا کیونکہ زید بن اسلم نے عمر سے ملاقات نہیں کی، اور بخاری نے اسے جوڑا۔ {cite:muwatta-maruf-1997 p.595}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[place/medina|مدینہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/shahada|دونوں سرٹیفیکیٹس]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1331 میں موجود ہے۔ {cite:muwatta-maruf-1997 1331} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1331}

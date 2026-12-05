@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1172
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1172.md}
 ---
-## موجز
-مالک کہتے ہیں کہ کسی کے لیے جائز نہیں کہ اپنا سر منڈوائے یہاں تک کہ اپنی ہدی ذبح کرے، اور کسی کے لیے مناسب نہیں کہ یوم النحر کی فجر سے پہلے ذبح کرے۔ اور سارا کام یوم النحر ہی کو ہے: ذبح کرنا، کپڑے بدلنا، میل کچیل دور کرنا اور حلق کرنا، اور ان میں سے کچھ بھی یوم النحر سے پہلے نہیں ہوگا۔ {cite:muwatta-maruf-1997 p.529}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ ویُبنی علیه فی ابواب [[practice/halq|حلق]]، و[[practice/dhabh|ذبح]]، و[[practice/hady|ہدی]]۔
+## خلاصہ
+مالک فرماتا ہے کہ کوئی بھی اپنے سر منڈوانے کی اجازت نہیں جب تک کہ اس کا قربانی کا جانور ذبح نہ ہو جائے، اور نہ ہی قربانی کے دن طلوع آفتاب سے پہلے کوئی ذبح کرے۔ تمام کام قربانی کے دن کیا جاتا ہے، جس میں ذبح کرنا، کپڑے پہننا، ذبح کرنا اور بال منڈوانا شامل ہے، اور یہ سب قربانی کے دن سے پہلے نہیں ہوتا۔ {cite:muwatta-maruf-1997 p.529}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/halq|halq]]، و [[practice/dhabh|dhabh]]، و [[practice/hady|hady]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1172 میں موجود ہے۔ {cite:muwatta-maruf-1997 1172} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1172}

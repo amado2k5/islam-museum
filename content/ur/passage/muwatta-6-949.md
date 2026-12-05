@@ -2,10 +2,15 @@
 id: passage/muwatta-6-949
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-949.md}
 ---
-## موجز
-مالک اہل علم میں سے بعض سے روایت کرتے ہیں کہ جس نے عمرے کا اہلال کیا پھر اس کے ساتھ حج کا اہلال کرنا اس کے لیے ظاہر ہو تو یہ اس کے لیے جائز ہے، جب تک وہ بیت اللہ کا طواف اور صفا و مروہ کی سعی نہ کر لے۔ عبداللہ بن عمر نے بھی ایسا کیا، جب انہوں نے کہا: اگر مجھے بیت اللہ سے روکا گیا تو ہم ویسا ہی کریں گے جیسا ہم نے رسول اللہ کے ساتھ کیا تھا، پھر اپنے ساتھیوں کی طرف متوجہ ہو کر کہا: ان دونوں کا حکم ایک ہی ہے، میں تمہیں گواہ بناتا ہوں کہ میں نے حج کو عمرے کے ساتھ واجب کر لیا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1081) اور سوید (509) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.453}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[practice/qiran|قِران]]، و[[practice/umrah|عمرہ]]، و[[practice/tawaf|طواف]]۔
+## خلاصہ
+مالک کچھ علماء سے روایت کرتے ہیں کہ جو بھی عمرہ کرے اور پھر اس کے ساتھ حج کرے، وہ اس کے لیے ہے، جب تک کہ وہ صفا اور مروہ کے درمیان گھر کا چکر نہ لگائے۔ عبداللہ ابن عمر نے یہ کہا جب انہوں نے کہا: اگر میں گھر سے منہ موڑ لوں تو ہم وہی کریں گے جو ہم نے رسول اللہ کے ساتھ کیا۔ پھر انہوں نے اپنے صحابہ کی طرف رخ کیا اور کہا: میں نے صرف ایک حکم دیا تھا۔ میں گواہی دیتا ہوں کہ میں نے عمرہ کے ساتھ حج کو واجب قرار دیا ہے۔ مصدق کا ذکر ہے کہ انہوں نے یہ روایت ملک ابو مصعب (1081) اور سوید (509) سے کی ہے۔ {cite:muwatta-maruf-1997 p.453}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/qiran|qiran]]، و [[practice/umrah|umrah]]، و [[practice/tawaf|tawaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]], اور اس کا حوالہ ان کے ریکارڈز 949 میں موجود ہے۔ {cite:muwatta-maruf-1997 949} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 949}

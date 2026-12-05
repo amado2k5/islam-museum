@@ -2,10 +2,15 @@
 id: passage/muwatta-6-970
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-970.md}
 ---
-## موجز
-حائضہ کے حج میں کیا کرنے کے باب میں پہلی حدیث۔ مالک نافع سے روایت کرتے ہیں کہ عبداللہ بن عمر کہتے تھے: وہ حائضہ عورت جو حج یا عمرے کا اہلال کرے، اگر وہ چاہے تو اپنے حج یا عمرے کا اہلال کرے، لیکن وہ بیت اللہ کا طواف اور صفا و مروہ کی سعی نہ کرے، وہ سب مناسک لوگوں کے ساتھ دیکھے، اور پاک ہونے تک مسجد کے قریب نہ جائے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1102) اور محمد بن الحسن الشیبانی (464) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.460}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-mawla-ibn-umar|نافع، آزاد کردہ غلام ابن عمر]]، و[[person/muhammad|محمد]]۔ ویُبنی علیه فی ابواب [[concept/hayd|حیض]]، و[[practice/tawaf|طواف]]، و[[practice/umrah|عمرہ]]۔
+## خلاصہ
+پہلا حدیث اس باب میں ہے جس میں بتایا گیا ہے کہ حیض والی عورت حج کے دوران کیا کرتی ہے۔ مالک نے نفع سے روایت کی ہے کہ عبداللہ ابن عمر کہا کرتے تھے: حیض والی عورت جو حج یا عمرہ کرتی ہے، اگر چاہے حج یا عمرہ میں داخل ہو سکتی ہے، لیکن اسے گھر کے گرد یا صفا اور مروہ کے درمیان چکر نہیں لگا، اور اسے تمام رسومات لوگوں کے ساتھ دیکھنی چاہئیں، اور نہ ہی مسجد کے قریب جائے جب تک کہ وہ پاک نہ ہو جائے۔ مصدق کا ذکر ہے کہ انہوں نے یہ روایت ملک ابو مصعب (1102) اور محمد بن الحسن الشیبانی (464) سے سنائی ہے۔ {cite:muwatta-maruf-1997 p.460}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/muhammad|محمد]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/hayd|hayd]]، و [[practice/tawaf|tawaf]]، و [[practice/umrah|umrah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 970 میں موجود ہے۔ {cite:muwatta-maruf-1997 970} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 970}

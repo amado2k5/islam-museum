@@ -2,10 +2,15 @@
 id: passage/muwatta-9-1393
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-9-1393.md}
 ---
-## موجز
-مالک عبداللہ بن ابی بکر سے، وہ عبداللہ بن واقد سے روایت کرتے ہیں کہ انہوں نے کہا: رسول اللہ نے قربانیوں کا گوشت تین دن کے بعد کھانے سے منع فرمایا۔ عبداللہ بن ابی بکر نے یہ بات عمرہ بنت عبدالرحمن سے ذکر کی تو انہوں نے کہا: اس نے سچ کہا، میں نے عائشہ کو کہتے سنا کہ رسول اللہ کے زمانے میں دیہات کے کچھ لوگ عید الاضحیٰ کے موقع پر آئے، تو آپ نے فرمایا: تین دن کے لیے ذخیرہ کرو اور باقی صدقہ کر دو۔ پھر جب بعد میں کہا گیا کہ لوگ اپنی قربانیوں سے فائدہ اٹھاتے تھے، تو آپ نے فرمایا: وہ کیا؟ انہوں نے کہا: آپ نے قربانیوں کا گوشت تین دن کے بعد کھانے سے منع کیا ہے۔ آپ نے فرمایا: میں نے تمہیں اس دافّہ ⁦(ہجوم)⁩ کی وجہ سے منع کیا تھا جو تم پر آیا تھا، پس کھاؤ، صدقہ کرو اور ذخیرہ کرو۔ {cite:muwatta-maruf-1997 p.623}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-09-dahaya|الموطأ، كتاب الضحايا]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-abi-bakr-ibn-hazm|عبداللہ بن ابی بکر بن حزم]]، و[[person/abdallah-ibn-waqid|عبداللہ بن واقد]]، و[[person/amra-bint-abd-al-rahman|عمرہ بنت عبدالرحمن]]، و[[person/aisha|عائشہ بنت ابی بکر]]۔ ویُبنی علیه فی ابواب [[practice/dhabh|ذبح]]۔
+## خلاصہ
+مالک عبداللہ ابن ابی بکر سے عبداللہ بن واقد سے روایت کرتے ہیں کہ رسول اللہ نے تین دن بعد قربانی کے گوشت کھانے سے منع کیا۔ عبداللہ ابن ابی بکر نے یہ بات عمرہ بنت عبدالرحمن سے کہی، جنہوں نے فرمایا: یہ سچ ہے۔ میں نے عائشہ کو کہتے سنا کہ کچھ بدوؤں کے لوگ رسول اللہ کے زمانے میں دفن ہوئے، اور انہوں نے کہا، تین کو بچایا اور جو باقی ہے اس سے صدقہ کرو۔' اس کے بعد انہیں کہا گیا، 'لوگوں نے اپنی قربانیوں سے فائدہ اٹھایا۔' انہوں نے کہا، 'یہ کیا ہے؟' انہوں نے کہا، 'میں نے تین دن بعد قربانی کے گوشت کو منع کر دیا۔' انہوں نے کہا، 'میں نے تمہیں صرف اس لیے منع کیا کہ تم پر قربانی کا گوشت ڈالا گیا۔ تو کھاؤ، صدقہ دو اور بچاؤ۔' {cite:muwatta-maruf-1997 p.623}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-09-dahaya|الموطا، کتاب متاثرین]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-abi-bakr-ibn-hazm|abdullah ibn abi bakr ibn hazm]]، و [[person/abdallah-ibn-waqid|abdallah ibn waqid]]، و [[person/amra-bint-abd-al-rahman|amra bint abd al rahman]]، و [[person/aisha|عائشہ بنت ابی بکر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dhabh|dhabh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ اس کے ریکارڈز 1393 میں موجود ہے۔ {cite:muwatta-maruf-1997 1393} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1393}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-967
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-967.md}
 ---
-## موجز
-یحییٰ کہتے ہیں: مالک سے اس شخص کے بارے میں پوچھا گیا جو اپنے لیے ہدی لے کر نکلا، ذو الحلیفہ میں اس کا اشعار اور تقلید کی، اور خود احرام نہ باندھا یہاں تک کہ الجحفہ پہنچ گیا۔ انہوں نے کہا: میں یہ اس کے لیے پسند نہیں کرتا، اور اس نے ٹھیک نہیں کیا۔ ہدی کی تقلید اور اشعار صرف اہلال کے وقت ہونا چاہیے، سوائے اس شخص کے جو حج کا ارادہ نہ رکھتا ہو اور ہدی بھیج کر اپنے گھر میں رہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1099) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.459}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[place/dhu-al-hulayfa|ذو الحلیفہ]]، و[[place/al-juhfa|الجحفہ]]۔ ویُبنی علیه فی ابواب [[practice/hady|ہدی]]، و[[practice/ihram|احرام]]۔
+## خلاصہ
+یحییٰ فرماتے ہیں: مالک سے پوچھا گیا کہ کوئی شخص اپنے لیے قربانی لے کر باہر گیا، تو اس نے اسے محسوس کروایا اور ذو الحلیفہ کے ساتھ اس کی نقل کی، لیکن وہ احرام میں داخل نہیں ہوا جب تک کہ وہ الجہفا نہ پہنچا۔ انہوں نے کہا: مجھے اس کے لیے یہ پسند نہیں، اور یہ اس کے لیے اچھا نہیں تھا، اور اس کے لیے یہ مناسب نہیں کہ وہ قربانی کے جانور کو یہ احساس دلائے سوائے ہلال کے وقت کے، سوائے اس شخص کے جو حج نہ کرنا چاہے اور حج بھیجے اور اپنے خاندان میں رہے۔ مصدق کا ذکر ہے کہ اس نے یہ واقعہ مالک ابو مصعب (1099) سے روایت کیا ہے۔ {cite:muwatta-maruf-1997 p.459}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[place/dhu-al-hulayfa|ذو الحلیفہ]]، و [[place/al-juhfa|الجحفہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hady|hady]]، و [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 967 میں موجود ہے۔ {cite:muwatta-maruf-1997 967} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 967}

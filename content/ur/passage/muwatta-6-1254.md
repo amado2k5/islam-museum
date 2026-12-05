@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1254
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1254.md}
 ---
-## موجز
-مالک کہتے ہیں کہ محرم کے لیے جائز نہیں کہ وہ اپنے بالوں میں سے کچھ نوچے، نہ انہیں منڈوائے، نہ کتروائے، یہاں تک کہ حلال ہو جائے، سوائے اس کے کہ سر میں کوئی تکلیف ہو، تو اس پر فدیہ ہے۔ {cite:muwatta-maruf-1997 p.558}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ ویُبنی علیه فی ابواب [[practice/halq|حلق]]، و[[practice/taqsir|تقصیر]]، و[[concept/kaffara|کفارہ]]، و[[practice/ihram|احرام]]۔
+## خلاصہ
+مالک کہتے ہیں کہ احرام میں کسی شخص کے لیے یہ مناسب نہیں کہ وہ اپنے بالوں سے کچھ نکالے، نہ شیو کرے، یا تراشے جب تک کہ وہ حلال نہ ہو جائے، جب تک کہ اسے سر پر چوٹ نہ لگے، جس صورت میں اسے فدیہ ادا کرنا ضروری ہے۔ {cite:muwatta-maruf-1997 p.558}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/halq|halq]]، و [[practice/taqsir|taqsir]]، و [[concept/kaffara|kaffara]]، و [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1254 میں موجود ہے۔ {cite:muwatta-maruf-1997 1254} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1254}

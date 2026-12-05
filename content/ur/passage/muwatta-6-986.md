@@ -2,10 +2,15 @@
 id: passage/muwatta-6-986
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-986.md}
 ---
-## موجز
-مالک سے پوچھا گیا کہ مکہ کا ایک شخص سرحد کی حفاظت ⁦(رباط)⁩ یا کسی اور سفر کے لیے نکلا، پھر مکہ واپس آیا اور وہاں رہنے کا ارادہ کیا، پھر حج کے مہینوں میں عمرہ کر کے داخل ہوا اور وہیں سے حج کا اہلال کیا، اور اس کا عمرہ نبی کے میقات یا اس سے کم کی جگہ سے تھا: کیا وہ متمتع ہے؟ مالک نے کہا: اس پر وہ ہدی یا روزہ لازم نہیں جو متمتع پر ہوتا ہے، اس بنا پر کہ اس کا حکم [[passage/quran-2-196|البقرة 196]] کی بنیاد پر ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.464}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[place/mecca|مکہ المکرمہ]]۔ ویُبنی علیه فی ابواب [[practice/hady|ہدی]]، و[[practice/umrah|عمرہ]]۔
+## خلاصہ
+مالک سے مکہ کے ایک شخص کے بارے میں پوچھا گیا جو رباط گیا یا سفر کے لیے گیا، پھر مکہ واپس آ کر وہاں قیام کا ارادہ کیا۔ اس نے حج کے مہینوں میں عمرہ کیا، پھر حج قائم کیا۔ اس کی عمرہ نبی کے میقات سے تھی یا اس سے نیچے: کیا وہ تماطو ہے؟ مالک نے فرمایا: اللہ تعالیٰ کے الفاظ کے مطابق وہ حدیث یا روزہ رکھنے کا پابند نہیں ہے: یہ ان لوگوں کے لیے ہے جن کے خاندان مسجد الحرام میں موجود نہیں ہیں۔ [[passage/quran-2-196|البقارہ 196]]. تصدیق کرنے والے میں ذکر ہے کہ انہوں نے یہ کہانی ملک ابو مصعب سے بیان کی۔ {cite:muwatta-maruf-1997 p.464}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[place/mecca|مکہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hady|hady]]، و [[practice/umrah|umrah]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 986 میں موجود ہے۔ {cite:muwatta-maruf-1997 986} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 986}

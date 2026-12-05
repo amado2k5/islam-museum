@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1081
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1081.md}
 ---
-## موجز
-یحییٰ، مالک سے روایت کرتے ہیں کہ یحییٰ بن سعید نے بیان کیا کہ عمر بن الخطاب نے مر الظہران کے ایک شخص کو واپس بھیجا جس نے وداع کا طواف نہ کیا تھا یہاں تک کہ اس نے وداع کر لیا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1444)، شافعی، بیہقی اور یحییٰ بن بکیر نے روایت کیا۔ {cite:muwatta-maruf-1997 p.497}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]۔ ویُبنی علیه فی ابواب [[practice/tawaf|طواف]]۔
+## خلاصہ
+مالک نے یحییٰ ابن سعید سے روایت کی ہے کہ عمر بن خطاب نے مار الظهران سے ایک شخص کو واپس بھیج دیا جو گھر سے الوداع نہیں کہہ رہا تھا جب تک کہ اسے الوداع نہ کہا گیا۔ تصدیق کنندہ میں ذکر ہے کہ اس نے یہ واقعہ مالک، ابو مصعب (1444)، الشافعی، البیحقی، اور یحییٰ ابن بکیر سے روایت کی۔ {cite:muwatta-maruf-1997 p.497}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/tawaf|tawaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1081 میں موجود ہے۔ {cite:muwatta-maruf-1997 1081} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1081}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-973
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-973.md}
 ---
-## موجز
-مالک عبدالرحمن بن حرملہ الاسلمی سے روایت کرتے ہیں کہ ایک شخص نے سعید بن المسیب سے پوچھا: کیا میں حج سے پہلے عمرہ کر لوں؟ محقق ذکر کرتے ہیں کہ جواب صفحہ 461 میں ہے جو اس دفعے میں شامل نہیں کیا گیا، اور اسے مالک سے ابو مصعب (1105) اور سوید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.460} {cite:muwatta-maruf-1997 p.461}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/abd-al-rahman-ibn-harmala-al-aslami|عبدالرحمن بن حرملہ الاسلمی]]۔ ویُبنی علیه فی ابواب [[practice/umrah|عمرہ]]، و[[practice/hajj|حج]]۔
+## خلاصہ
+مالک عبدالرحمن بن حرملہٰٰی اسلمی سے روایت کرتے ہیں کہ ایک شخص سعید بن المصیب سے پوچھا: کیا مجھے حج سے پہلے عمرہ کرنا چاہیے؟ تصدیق کنندہ میں ذکر ہے کہ جواب صفحہ 461 پر ہے، جو اس زمرے میں شامل نہیں ہے، اور انہوں نے یہ ملک ابو مصعب (1105) اور سوید سے روایت کیا ہے۔ {cite:muwatta-maruf-1997 p.460} {cite:muwatta-maruf-1997 p.461}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/abd-al-rahman-ibn-harmala-al-aslami|abd al rahman ibn harmala al aslami]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/umrah|umrah]]، و [[practice/hajj|حج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 973 میں موجود ہے۔ {cite:muwatta-maruf-1997 973} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 973}

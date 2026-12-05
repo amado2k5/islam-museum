@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1186
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1186.md}
 ---
-## موجز
-مالک، نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ رسول اللہ اسامہ بن زید، بلال بن رباح اور عثمان بن طلحہ الحجبی کے ساتھ کعبہ میں داخل ہوئے، تو انہوں نے دروازہ بند کر لیا اور اندر ٹھہرے رہے۔ ابن عمر کہتے ہیں کہ میں نے نکلنے کے بعد بلال سے پوچھا کہ رسول اللہ نے اندر کیا کیا؟ بلال نے کہا: آپ نے ایک ستون اپنی دائیں جانب، دو ستون بائیں جانب، اور تین ستون پیچھے کیے، اور اس وقت کعبہ چھ ستونوں پر تھا، پھر آپ نے نماز پڑھی۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر نے موطا کے رواۃ کا ستونوں کی تعداد میں اختلاف ذکر کیا۔ {cite:muwatta-maruf-1997 p.533}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/usama-ibn-zayd|اسامہ بن زید]]، و[[person/bilal-ibn-rabah|بلال بن رباح]]، و[[person/uthman-ibn-talha|عثمان بن طلحہ]]، و[[place/mecca|مکہ المکرمہ]]۔ ویُبنی علیه فی ابواب [[practice/salah|نماز]]۔
+## خلاصہ
+مالک نے عبداللہ ابن عمر سے نفیع سے روایت کی ہے کہ رسول اللہ اسامہ بن زید، بلال بن رباح اور عثمان بن طلحہ الحجبی کے ساتھ کعبہ میں داخل ہوئے، تو وہ کعبہ بند کر کے وہیں رہے۔ ابن عمر کہتے ہیں کہ انہوں نے بلال سے پوچھا جب وہ روانہ ہوئے تو رسول اللہ نے کیا کیا، تو انہوں نے کہا: انہوں نے دائیں طرف ایک ستون، بائیں طرف دو اور پیٹھ پر تین ستون رکھے۔ اس وقت گھر میں چھ ستون تھے، پھر انہوں نے نماز پڑھی۔ محقق کا ذکر ہے کہ ابن عبد البر نے المواتہ کے راویوں میں ستونوں کی تعداد کے بارے میں اختلاف ذکر کیا تھا۔ {cite:muwatta-maruf-1997 p.533}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/usama-ibn-zayd|اسامہ بن زید]]، و [[person/bilal-ibn-rabah|بلال بن رباح]]، و [[person/uthman-ibn-talha|عثمان بن طلحہ]]، و [[place/mecca|مکہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1186 میں موجود ہے۔ {cite:muwatta-maruf-1997 1186} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1186}

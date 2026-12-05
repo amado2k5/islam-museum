@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1198
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1198.md}
 ---
-## موجز
-مالک، زید بن اسلم سے، وہ اپنے والد سے روایت کرتے ہیں کہ عمر بن الخطاب نے مکہ میں لوگوں کو دو رکعت پڑھائیں، پھر جب پھرے تو کہا: اے اہلِ مکہ، اپنی نماز پوری کرو، کیونکہ ہم مسافر قوم ہیں۔ پھر انہوں نے منیٰ میں دو رکعت پڑھیں، اور یہ نہیں پہنچا کہ انہوں نے ان سے کچھ کہا۔ {cite:muwatta-maruf-1997 p.539}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/zayd-ibn-aslam|زید بن اسلم]]، و[[place/mecca|مکہ المکرمہ]]، و[[place/mina|منیٰ]]۔ ویُبنی علیه فی ابواب [[practice/salah|نماز]]۔
+## خلاصہ
+مالک زید بن اسلم سے اپنے والد سے روایت کرتے ہیں کہ عمر بن خطاب نے مکہ کے لوگوں کے لیے دو رکعہ نماز پڑھی۔ جب وہ روانہ ہوئے تو انہوں نے کہا، 'اے مکہ کے لوگو، اپنی نماز مکمل کرو، کیونکہ ہم سفر کرنے والے لوگ ہیں۔' پھر انہوں نے مینا میں دو رکعہ نماز پڑھیں، اور انہوں نے یہ نہیں بتایا کہ انہوں نے ان سے کچھ کہا۔ {cite:muwatta-maruf-1997 p.539}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[place/mecca|مکہ]]، و [[place/mina|مونا]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1198 میں موجود ہے۔ {cite:muwatta-maruf-1997 1198} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1198}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1137
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1137.md}
 ---
-## موجز
-مالک، ثور بن زید الدیلی سے، وہ ابن عباس کے مولیٰ عکرمہ سے روایت کرتے ہیں، اور عکرمہ کہتے ہیں کہ وہ اسے عبداللہ بن عباس ہی سے سمجھتے ہیں کہ جس نے طواف افاضہ سے پہلے اپنی اہلیہ سے صحبت کی وہ عمرہ کرے اور ہدی دے۔ {cite:muwatta-maruf-1997 p.517}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/ikrima-mawla-ibn-abbas|عکرمہ مولیٰ ابن عباس]]، و[[person/abdullah-ibn-abbas|عبداللہ بن عباس]]۔ ویُبنی علیه فی ابواب [[practice/umrah|عمرہ]]، و[[practice/hady|ہدی]]۔
+## خلاصہ
+مالک نے ثاور بن زید الدلی سے اکرمہ سے روایت کی ہے، جو ابن عباس کے آزاد کردہ غلام تھے، اور اکرمہ کہتے ہیں کہ وہ صرف عبداللہ ابن عباس سے یہ سوچتے ہیں کہ جو شخص اس کے خاندان تک پہنچ جاتا ہے اس سے پہلے کہ وہ بھر جائے، وہ عمرہ کرتا ہے اور تحائف دیتا ہے۔ {cite:muwatta-maruf-1997 p.517}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/ikrima-mawla-ibn-abbas|اکرمہ، ابن عباس کا آزاد غلام]]، و [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/umrah|umrah]]، و [[practice/hady|hady]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1137 میں موجود ہے۔ {cite:muwatta-maruf-1997 1137} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1137}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1064
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1064.md}
 ---
-## موجز
-مالک، ہشام بن عروہ سے، وہ اپنے والد سے روایت کرتے ہیں کہ رسول اللہ نے عبدالرحمن بن عوف سے فرمایا: اے ابو محمد، تم نے رکن ⁦(حجرِ اسود)⁩ کے استلام میں کیسا کیا؟ عبدالرحمن نے کہا: میں نے استلام کیا اور چھوڑ دیا۔ رسول اللہ نے فرمایا: تم نے درست کیا۔ محقق ذکر کرتے ہیں کہ ابن وضاح نے گمان کیا کہ یحییٰ کی روایت سے لفظ «الأسود» گر گیا ہے، اور ابو مصعب وغیرہ نے یحییٰ کی روایت کی مانند روایت کیا، اور یہ حدیث مالک کے ہاں مرسل ہے، اور ثوری نے بشر بن السری اور ابو نعیم کے واسطے سے سفیان سے، ہشام سے، ان کے والد سے، عبدالرحمن بن عوف سے موصولاً روایت کیا۔ {cite:muwatta-maruf-1997 p.491}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abd-al-rahman-ibn-awf|عبدالرحمن بن عوف]]، و[[person/hisham-ibn-urwa|ہشام بن عروہ]]، و[[person/urwa-ibn-al-zubayr|عروہ بن الزبیر]]، و[[person/ibn-abd-al-barr|ابن عبدالبر]]۔ ویُبنی علیه فی ابواب [[practice/tawaf|طواف]]۔
+## خلاصہ
+مالک نے ہشام بن اروہ سے اپنے والد سے روایت کی ہے، جنہوں نے فرمایا: رسول اللہ نے عبدالرحمن بن عوف سے کہا: اے ابو محمد، تم نے کونا کیسے سنبھالا؟ عبدالرحمن نے کہا: میں نے اسے وصول کیا اور چھوڑ دیا، تو رسول اللہ نے کہا: تم ٹھیک کہہ رہے ہو۔ محقق ذکر کرتا ہے کہ ابن ودہ نے دعویٰ کیا کہ یحییٰ کی روایت سے لفظ "الاسود" نکال دیا گیا تھا، کہ ابو مصعب اور دیگر نے اسے یحییٰ کی روایت کے طور پر بیان کیا، کہ حدیث مالک پر منتقل ہوئی ہے، اور الثوری نے اسے بشر ابن ساری اور ابو نعیم کو صوفیان سے ہشام سے اپنے والد سے عبدالرحمن بن عوف سے منتقل کیا۔ {cite:muwatta-maruf-1997 p.491}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad|محمد]]، و [[person/abd-al-rahman-ibn-awf|عبدالرحمن ابن عوف]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/urwa-ibn-al-zubayr|اروہ ابن الزبیر]]، و [[person/ibn-abd-al-barr|ابن عبد البار]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/tawaf|tawaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ اس کے ریکارڈز 1064 میں موجود ہے۔ {cite:muwatta-maruf-1997 1064} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1064}

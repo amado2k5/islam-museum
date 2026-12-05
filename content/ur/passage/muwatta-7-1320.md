@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1320
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1320.md}
 ---
-## موجز
-مالک یحییٰ بن سعید سے، وہ محمد بن یحییٰ بن حبان سے روایت کرتے ہیں کہ زید بن خالد الجہنی نے کہا: حنین کے دن ایک شخص فوت ہو گیا، لوگوں نے اس کا ذکر رسول اللہ سے کیا، تو آپ نے فرمایا: اپنے ساتھی پر نماز پڑھو۔ اس پر لوگوں کے چہرے بدل گئے، تو آپ نے فرمایا: تمہارے ساتھی نے اللہ کی راہ میں خیانت کی ہے۔ پھر ہم نے اس کا سامان کھولا تو اس میں یہودیوں کے موتیوں میں سے کچھ دانے ملے جو دو درہم کے بھی نہ تھے۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر کے نزدیک زید سے روایت کرنے والے کے نام میں اختلاف ہے، اور درست ابو عمرہ سے ہے۔ {cite:muwatta-maruf-1997 p.589}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/zayd-ibn-khalid-al-juhani|زید بن خالد الجہنی]]، و[[person/muhammad-ibn-yahya-ibn-hibban|محمد بن یحییٰ بن حبان]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[place/hunayn|حنین]]۔ ویُبنی علیه فی ابواب [[concept/ghanima|غنیمت]]۔
+## خلاصہ
+مالک نے یحییٰ ابن سعید سے محمد بن یحییٰ ابن حبان سے روایت کی کہ زید بن خالد الجہانی نے فرمایا: ایک شخص حنین کے دن فوت ہوا، تو انہوں نے رسول اللہ سے اس کا ذکر کیا، جس نے کہا: 'اپنے ساتھی کے لیے دعا کرو۔' اس وجہ سے لوگوں کے چہرے بدل گئے، اور انہوں نے کہا، 'تمہارا ساتھی اللہ کی راہ میں گمراہ ہو گیا ہے۔' ہم نے اس کا سامان کھولا اور یہودی موتی کے موتی ملے جو دو درہم کے بھی نہیں تھے۔ تصدیق کنندہ میں ذکر ہے کہ ابن عبد البر نے راوی کے نام میں زید سے فرق دیکھا، اور مستند روایت ابو عمرہ سے ہے۔ {cite:muwatta-maruf-1997 p.589}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/zayd-ibn-khalid-al-juhani|zayd ibn khalid al juhani]]، و [[person/muhammad-ibn-yahya-ibn-hibban|muhammad ibn yahya ibn hibban]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[place/hunayn|hunayn]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/ghanima|ghanima]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1320 میں موجود ہے۔ {cite:muwatta-maruf-1997 1320} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1320}

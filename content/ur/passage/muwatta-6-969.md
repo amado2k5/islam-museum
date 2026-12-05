@@ -2,10 +2,15 @@
 id: passage/muwatta-6-969
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-969.md}
 ---
-## موجز
-مالک سے اس اختلاف کے بارے میں پوچھا گیا جو لوگوں میں ہے کہ ہدی کی تقلید کے لیے احرام اس شخص کے لیے ہے جو نہ حج کا ارادہ رکھے نہ عمرے کا؟ انہوں نے کہا: ہمارے ہاں جس پر عمل کیا جاتا ہے وہ ام المؤمنین عائشہ کا قول ہے: رسول اللہ نے اپنی ہدی بھیجی پھر خود مقیم رہے، تو ان پر کوئی چیز حرام نہ ہوئی جو اللہ نے ان کے لیے حلال کی تھی یہاں تک کہ ہدی ذبح ہو گئی۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1101) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.459}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/aisha|عائشہ بنت ابی بکر]]۔ ویُبنی علیه فی ابواب [[practice/hady|ہدی]]، و[[practice/ihram|احرام]]۔
+## خلاصہ
+مالک سے ان لوگوں کے درمیان احرام کی حالت کے بارے میں اختلافات کے بارے میں پوچھا گیا جو حج یا عمرہ ادا کرنے کا ارادہ نہیں رکھتے۔ انہوں نے فرمایا: ہم جو بات قبول کرتے ہیں وہ عائشہ کی ماں کا بیان ہے: رسول اللہ نے اپنی ہدی بھیجی اور اسے قائم کیا، اور اللہ کی اجازت سے کوئی چیز اس پر حرام نہیں تھی جب تک کہ اس نے قربانی کا ذبح نہ کیا۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ ملک ابو مصعب (1101) سے روایت کی۔ {cite:muwatta-maruf-1997 p.459}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/aisha|عائشہ بنت ابی بکر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/hady|hady]]، و [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 969 میں موجود ہے۔ {cite:muwatta-maruf-1997 969} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 969}
