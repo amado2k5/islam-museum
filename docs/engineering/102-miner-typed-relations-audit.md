@@ -29,3 +29,9 @@ The available bridge snapshot contains 40 results for windows 900–939, and non
 ### Merge and regression outcome
 
 Merged upstream PR 9633 before publishing this audit, retaining new work nodes and whitespace-aware quote positions. The relation predicate cross-check applies before either an existing target or a new work target is emitted. A missing judge verdict drops that edge. This adds one batched model-2 call per entity with surviving relations; production latency and relation yield remain unmeasured. Existing fact gates, lexical threshold and auto-stop thresholds are unchanged.
+
+### Subsequent saved output, 5 December 2026
+
+A later read-only bridge snapshot (`e49bdb1cf`) contains 14 saved windows whose funnels include `relations_supported`: 74 extracted candidates, 53 deterministic-gate passes, 48 supported candidates and 22 emitted relations. Emitted predicates are authored (16), student_of (1), born_in (2) and lived_in (3). Drops include three unsupported verdicts and two missing verdicts, confirming those paths occur in saved worker output. Candidate support is not packet yield: subject drafting and other gates can still remove edges. This is a selected subset requiring the support counter, not an unbiased sample of every processed window; no per-100-window production rate is claimed. Worker commit hashes are not in these results, so the snapshot does not prove a particular deployed revision. No worker was started, restarted or deployed by this audit.
+
+One upstream assembly limitation remains: `maybe_assemble` admits an oversized first window when its new work stubs push the distinct entity count above 25. Splitting must preserve authored-target dependencies; this finding is sent to the orchestrator rather than silently dropping works. The seven recovery biographies prepared separately in this session are in packets of 2, 2 and 3 entities and each passes the scoped checker.
