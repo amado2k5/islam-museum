@@ -1,0 +1,9 @@
+---
+id: passage/tareekh-durar-kamina-002
+lang: en
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/tareekh-durar-kamina-002.md}
+---
+## Introduction to the section
+This clip is recorded in the museum from [[work/durar-al-kaminah|The hidden pearls in the notables of the eighth century]], and its reference is in his records 11. {cite:durar-kamina-jil-1993 11} The museum record classifies it as a fragment from a book. {cite:durar-kamina-jil-1993 11}
