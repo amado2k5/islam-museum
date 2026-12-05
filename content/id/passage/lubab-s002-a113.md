@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a113
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s002-a113.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Baqara 2:113, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Tabi'in.
+## Ringkasan
+Perkataannya, yang Maha Agung: "Dan orang Yahudi berkata" — Tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti dari sumber ini:
 
-The verse, in al-Suyuti's heading: «وقالت اليهود».
+Dan orang Yahudi berkata: Ayat itu diceritakan oleh Ibn Abi Hatim dari jalur Saeed atau Ikrimah dari Ibn Abbas yang berkata: Ketika umat Najran dari orang Kristen datang kepada Rasulullah, para rabbi Yahudi datang kepada mereka dan mereka berdebat. Rafi' ibn Khuzaymah berkata, 'Kamu tidak menikah apa-apa, dan dia tidak percaya kepada Yesus dan Injil.' Seorang pria dari Najran berkata kepada orang Yahudi, 'Kamu tidak melawan apa pun.' Dia menyangkal kenabian Musa dan tidak percaya pada Taurat. Kemudian Allah menyatakan tentang itu, dan orang Yahudi berkata: Orang Kristen tidak menentang apa pun. [113] Ayat itu
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Baqarah, ayat 113. Ayat [[passage/quran-2-113|2-113]].
 
-وقالت اليهود الآية أخرج ابن أبي حاتم من طريق سعيد أو عكرمة عن ابن عباس قال لما قدم أهل نجران من النصارى على رسول الله أتتهم أحبار يهود فتنازعوا فقال رافع ابن خزيمة ما أنتم على شئ وكفر بعيسى والإنجيل فقال رجل من أهل نجران لليهود ما أنتم على شئ وجحد نبوة موسى وكفر بالتوراة فأنزل الله في ذلك وقالت اليهود ليست النصارى على شئ [113] الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-2-113|Al-Qur'an 2-113]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan-nya 2:113. {cite:lubab-nuqul-shamela-2247 2:113} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 2:113}

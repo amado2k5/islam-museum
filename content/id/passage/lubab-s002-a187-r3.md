@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a187-r3
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s002-a187-r3.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Baqara 2:187, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Tabi'in.
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan jangan berurusan dengan mereka" — Tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang topik ini:
 
-The verse, in al-Suyuti's heading: «ولا تباشروهن».
+Dan janganlah berurusan dengan mereka. Ayat ini diceritakan oleh Ibn Jarir dari Qatadah: Ketika seseorang merayakan i'tikaf dan meninggalkan masjid, ia boleh berdoa jika ia mau, dan maka ayat itu telah diwahyukan. Jangan berurusan dengan mereka saat tinggal di masjid. Ayatnya berkata: 'Dan jangan makan.' Ibn Abi Hatim menceritakan dari Sa'id ibn Jubayr yang berkata: Imru' al-Qais ibn 'Abis dan Abdan ibn Ashwa al-Hadrami berselisih soal tanah, dan Imru' al-Qais ingin bersumpah, maka terungkap: 'Jangan menghabiskan harta satu sama lain secara tidak adil.'
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Baqarah, ayat 187. Ayat [[passage/quran-2-187|2-187]].
 
-ولا تباشروهن الآية أخرج ابن جرير عن قتادة قال كان الرجل اذا اعتكف فخرج من المسجد جامع إن شاء فنزلت ولا تباشروهن وأنتم عاكفون في المساجد قوله تعالي ولا تأكلوا الآية أخرج ابن أبي حاتم عن سعيد بن جبير قال إن امرأ القيس بن عابس وعبدان بن أشوع الحضرمي اختصما في أرض وأراد امرأ القيس أن يحلف ففيه نزلت ولا تأكلوا أموالكم بينكم بالباطل
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-2-187|Al-Qur'an 2-187]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan 2:187. {cite:lubab-nuqul-shamela-2247 2:187} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 2:187}

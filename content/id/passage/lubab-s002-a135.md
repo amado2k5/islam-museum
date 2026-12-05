@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a135
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s002-a135.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Baqara 2:135, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Tabi'in.
+## Ringkasan
+Yang Maha Kuasa berkata: "Dan mereka berkata, 'Jadilah Huds'" — Tempat ini muncul dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «وقالوا كونوا هودا».
+Dan mereka berkata, 'Jadilah Huds.' Ayat itu diceritakan oleh Ibn Abi Hatim dari jalan Saeed atau Ikrimah dari Ibn Abbas, yang berkata: Ibn Surya berkata kepada Nabi: Apa satu-satunya petunjuk selain apa yang kami jalani? Maka ikutlah kami, wahai Muhammad, dan engkau akan dituntun. Orang Kristen berkata demikian, maka Allah mewahyukan kepada mereka dan berkata, 'Jadilah Yahudi atau orang Kristen yang akan dituntun.'
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Baqarah, ayat 135. Ayat [[passage/quran-2-135|2-135]].
 
-وقالوا كونوا هودا الآية أخرج ابن ابي حاتم من طريق سعيد أو عكرمة عن ابن عباس قال قال ابن صوريا للنبي ما الهدي إلا ما نحن عليه فاتبعنا يا محمد تهتد وقالت النصارى مثل ذلك فأنزل الله فيهم وقالوا كونوا هودا أو نصارى تهتدوا
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-2-135|Al-Qur'an 2-135]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 2:135. {cite:lubab-nuqul-shamela-2247 2:135} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 2:135}

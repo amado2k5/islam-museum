@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a234
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s002-a234.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Baqara 2:240, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Tabi'in.
+## Ringkasan
+Perkataannya, yang Mulia: "Dan kalian yang meninggal dan meninggalkan istri" — tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «والذين يتوفون منكم ويذرون أزواجا».
+Dan bagi kalian yang meninggal dan meninggalkan istri, ayat yang diceritakan oleh Ishaq ibn Rahwayh dalam tafsir dari Muqatil ibn Hibban bahwa seorang pria dari masyarakat Taif datang ke Madinah dengan anak-anak, pria dan wanita, serta orang tua dan istrinya. Dia wafat di Madinah, dan ini dilaporkan kepada Nabi, yang memberikan kepada orang tua dan anak-anaknya dengan kebaikan. Dia tidak memberikan apa pun kepada istrinya kecuali bahwa mereka diperintahkan untuk menghabiskan harta suaminya sampai tahun itu, dan dalam tahun itu diwahyukan. Dan bagi kalian yang meninggal dan meninggalkan istri, ayat itu
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Baqarah, ayat 240. Ayat [[passage/quran-2-240|2-240]].
 
-والذين يتوفون منكم ويذرون أزواجا الآية أخرج إسحق ابن راهويه في تفسيره عن مقاتل بن حبان أن رجلا من أهل الطائف قدم المدينة وله أولاد رجال ونساء ومعه أبواه وامرأته فمات بالمدينة فرفع ذلك إلى النبي فأعطى الوالدين وأعطى أولاده بالمعروف ولم يعط امرأته شيئا غير أنهم أمروا أن ينفقوا عليها تركة زوجها إلى الحول وفيه نزلت والذين يتوفون منكم ويذرون أزواجا الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-2-240|Al-Qur'an 2-240]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 2:240. {cite:lubab-nuqul-shamela-2247 2:240} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 2:240}
