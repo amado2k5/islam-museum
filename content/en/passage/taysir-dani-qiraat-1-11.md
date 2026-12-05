@@ -1,0 +1,9 @@
+---
+id: passage/taysir-dani-qiraat-1-11
+lang: en
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/taysir-dani-qiraat-1-11.md}
+---
+## Introduction to the section
+This clip is recorded in the museum from [[work/al-taysir-fi-al-qiraat-al-sab|Facilitation in the Seven Readings]], and its reference is in his records 1:11. {cite:taysir-pretzl-istanbul-1930 1:11} The museum record classifies it as a fragment from a book. {cite:taysir-pretzl-istanbul-1930 1:11} Its text in the museum record is a short excerpt machine-readable from page 11 of a facsimile copy of the book, which has not been corrected. {cite:taysir-pretzl-istanbul-1930 1:11}

@@ -1,0 +1,9 @@
+---
+id: passage/uloom-al-quran-nasikh-mansukh-009
+lang: en
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/uloom-al-quran-nasikh-mansukh-009.md}
+---
+## Introduction to the section
+This clip is recorded in the museum from [[work/al-nasikh-wa-al-mansukh|Consideration in Clarifying the Abrogating and Abrogated Reports]], and its reference is in his records 458. {cite:itibar-hazimi-1359 458} The museum record classifies it as a fragment from a book. {cite:itibar-hazimi-1359 458}
