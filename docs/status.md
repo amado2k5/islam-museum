@@ -1,6 +1,6 @@
 # Project status and how to resume
 
-_Last updated 4 December 2026._ Read this first in a new session, then `docs/plan/00-README.md` (the plan) and `CLAUDE.md` (the rules)._
+_Last updated 5 December 2026._ Read this first in a new session, then `docs/plan/00-README.md` (the plan) and `CLAUDE.md` (the rules)._
 
 ## Reach — the Tranco ranking log
 
@@ -35,13 +35,15 @@ Tranco (tranco-list.eu) is a research ranking of popular domains, recomputed dai
 | 2026-12-02 | 449,957 |
 | 2026-12-03 | 426,365 |
 | 2026-12-04 | 408,553 |
+| 2026-12-05 | 390,870 |
 
-Latest, checked 4 December 2026: **#408,553** on the list dated 4 December 2026 — up 17,812 places in a day from #426,365 (list of 3 December), and well inside the top 1,000,000 this log watches. The museum opened on 11 October 2026; 54 days later it stands 4,201,414 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The 4 December rank was read from the published list file itself (list Q2Z24) before the API carried it.
+Latest, checked 5 December 2026: **#390,870** on the list dated 5 December 2026 — up 17,683 places in a day from #408,553 (list of 4 December), and well inside the top 1,000,000 this log watches. The museum opened on 11 October 2026; 55 days later it stands 4,219,097 places above its first Tranco reading (#4,609,967 on the list of 23 October 2026). The 5 December rank was read from the published list file itself (list Y82ZG) before the API carried it.
 Also recorded 30 November 2026: Cisco Umbrella's Top 1M places islam.museum at #787,553 (verified in the published list file); SimilarWeb has a profile for the domain but publishes no rank for it yet (its October 2026 estimate is the only figure it shows); Cloudflare Radar places the domain in its Top 200K bucket.
 Also recorded 1 December 2026: Cisco Umbrella's Top 1M places islam.museum at #633,088 (verified in the published list file; up from #787,553 on 30 November); Cloudflare Radar places the domain in its Top 100K bucket (read on the Radar domain page, 1 December 2026; up from the Top 200K bucket recorded in November).
 Also recorded 2 December 2026: Cisco Umbrella's Top 1M list of 2 December does not include islam.museum (verified in the published list file; it stood at #633,088 on 1 December — Umbrella's daily DNS-query list is volatile). Cloudflare Radar's bucket could not be re-read on 2 December — the ranking section of its domain page is script-rendered and did not appear in the fetched page; it was Top 100K when last read, on 1 December. SimilarWeb still publishes no rank for the domain.
 Also recorded 3 December 2026: Cisco Umbrella's Top 1M places islam.museum at #747,228 (verified in the published list file) — the domain is back in the list after its absence on 2 December (it stood at #633,088 on 1 December; Umbrella's daily DNS-query list is volatile). Cloudflare Radar's bucket could not be re-read on 3 December — the ranking section of its domain page is script-rendered and did not appear in the fetched page; it was Top 100K when last read, on 1 December. SimilarWeb still publishes no rank for the domain.
 Also recorded 4 December 2026: Cisco Umbrella's Top 1M places islam.museum at #716,787 (verified in the published list file; up from #747,228 on 3 December). Cloudflare Radar places the domain in its Top 100K bucket (read on the Radar domain page, 4 December 2026; Radar publishes buckets, not an exact rank). Majestic's Majestic Million does not list the domain yet (checked against the full published Majestic Million file, 4 December 2026). SimilarWeb returns no data for the domain.
+Also recorded 5 December 2026: Cisco Umbrella's Top 1M places islam.museum at #853,891 (verified in the published list file; down from #716,787 on 4 December — Umbrella's daily DNS-query list is volatile). Cloudflare Radar places the domain in its Top 100K bucket (read on the Radar domain page, 5 December 2026; Radar publishes buckets, not an exact rank). Majestic's Majestic Million does not list the domain yet (checked against the full published Majestic Million file, 5 December 2026). SimilarWeb has a profile for the domain but shows no rank (its global, country and category ranks all read "-"; the only figure it publishes is a panel estimate of 479 visits for October 2026). Semrush tracks the domain: Semrush Rank 5,159,070 (read 5 December 2026, dated 4 December), Authority Score 10, 12,624 organic keywords, 143 referring domains and 560 backlinks, and a Traffic Analytics estimate of 3.4K visits for October 2026. HypeStat does not have the domain in its database yet.
 
 The wider reach evidence — Cloudflare visitor and request analytics, AI Crawl Control
 operator figures, referrals and the Singapore cloud-network investigation — lives in
