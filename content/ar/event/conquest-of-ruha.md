@@ -3,8 +3,24 @@ id: event/conquest-of-ruha
 lang: ar
 source_lang: ar
 translators: []
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-60, source: "al-Baladhuri as cited on the earlier page; Khalifa ibn Khayyat, Tarikh (PDF pp. 138-139)" }
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/kamil-ibn-al-athir, vol. 2 pp. 356-358 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
+## موجز
+في سنة 0018هـ فتحت الجزيرة. {cite:kamil-ibn-al-athir vol. 2 p. 356}
+وسرّح عياض بن غنم سهيلاً وعبد الله إلى الرها، فأجابوهما إلى الجزية، وأجرى كل ما أخذوه من الجزيرة عنوة مجرى الذمة، فكانت الجزيرة أسهل البلدان فتحاً. {cite:kamil-ibn-al-athir vol. 2 p. 356}
+
+## الخلاف في السنة والقائد
+وقال ابن إسحاق إن فتح الجزيرة كان سنة 0019هـ، وإن عمر كتب إلى سعد بن أبي وقاص: إذا فتح الله الشام والعراق فابعث جنداً إلى الجزيرة وأمّر عليه خالد بن عرفطة أو هاشم بن عتبة أو عياض بن غنم. {cite:kamil-ibn-al-athir vol. 2 p. 357}
+فبعثه سعد وبعث معه جيشاً فيه أبو موسى الأشعري، فسار عياض ونزل بجنده على الرها، فصالحه أهله مصالحة حران. {cite:kamil-ibn-al-athir vol. 2 p. 357}
+وقيل إن عياضاً سار إلى الجزيرة سنة 0018هـ للنصف من شعبان في خمسة آلاف. {cite:kamil-ibn-al-athir vol. 2 p. 357}
+
+## الحصار والصلح
+وسار عياض إلى حران فجعل عليها عسكراً يحصرها، وسار هو إلى الرها، فقاتله أهلها، ثم انهزموا وحصرهم المسلمون في مدينتهم، فطلب أهلها الصلح فصالحهم. {cite:kamil-ibn-al-athir vol. 2 p. 358}
+وكان عياض يغزو ويعود إلى الرها، وفتح سميساط وسروج ورأس كيف والأرض البيضاء، فصالحه أهلها على صلح الرها. {cite:kamil-ibn-al-athir vol. 2 p. 358}
+ومات عياض سنة 0020هـ. {cite:kamil-ibn-al-athir vol. 2 p. 358}
+
+## النص السابق
+
 ## موجز
 يروي البلاذري عن سليمان بن عطاء أن [[person/iyyad-ibn-ghanm|إياد بن غنم]] لما فتح الرها، وكان أبو عبيدة وجّهه، وقف على بابها. فصالحوه على أن لهم هيكلهم وما حوله، وألا يحدثوا كنيسة إلا ما كان لهم، وأن يعينوا المسلمين على عدوهم. {cite:futuh-buldan-maarif-1407 p.236}
 

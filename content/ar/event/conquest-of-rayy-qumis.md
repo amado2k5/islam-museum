@@ -1,10 +1,30 @@
 ---
 id: event/conquest-of-rayy-qumis
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/conquest-of-rayy-qumis.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/kamil-ibn-al-athir, vol. 2 pp. 407-408 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
+## موجز
+انصرف نعيم بن مقرن من واج روذ حتى قدم الري، وخرج الزينبي أبو الفرخان من الري فلقيه طالباً الصلح ومخالفاً لملك الري سياوخش بن مهران. {cite:kamil-ibn-al-athir vol. 2 p. 407}
+فاستمد سياوخش أهل دنباوند وطبرستان وقومس وجرجان فأمدوه خوفاً من المسلمين، فالتقوا مع المسلمين في سفح جبل الري إلى جنب مدينتها. {cite:kamil-ibn-al-athir vol. 2 p. 407}
+
+## الحيلة ودخول المدينة
+فقال الزينبي لنعيم: إن القوم كثير وأنت في قلة، فابعث معي خيلاً أدخل بهم مدينتهم من مدخل لا يشعرون به، وناهدهم أنت. {cite:kamil-ibn-al-athir vol. 2 p. 407}
+فبعث معه نعيم خيلاً من الليل عليهم ابن أخيه المنذر بن عمرو، فأدخلهم الزينبي المدينة، وبيتهم نعيم بياتاً، فاقتتلوا حتى سمعوا التكبير من ورائهم فانهزموا. {cite:kamil-ibn-al-athir vol. 2 p. 407}
+
+## الصلح وبناء المدينة
+وصالحه الزينبي على الري، ومرزبه عليهم نعيم، وأخرب نعيم مدينتهم العتيقة، وأمر الزينبي فبنى مدينة الري الحديثى. {cite:kamil-ibn-al-athir vol. 2 p. 407}
+وكتب نعيم إلى عمر بالفتح وأنفذ الأخماس، وكان البشير المضارب العجلي. {cite:kamil-ibn-al-athir vol. 2 p. 407}
+وقيل إن فتح الري كان على يد قرظة بن كعب، وقيل كان سنة 0021هـ. {cite:kamil-ibn-al-athir vol. 2 p. 407}
+
+## قومس وجرجان
+فلما أرسل نعيم إلى عمر بالبشارة كتب إليه عمر يأمره بإرسال أخيه سويد بن مقرن إلى قومس، فسار سويد نحو قومس فلم يقم له أحد، فأخذها سلماً وعسكر بها. {cite:kamil-ibn-al-athir vol. 2 p. 408}
+وكاتبه الذين لجأوا إلى طبرستان، فأجابهم إلى الصلح والجزية وكتب لهم بذلك. {cite:kamil-ibn-al-athir vol. 2 p. 408}
+ثم سار سويد إلى جرجان فكاتبه زرنان صول وصالحه على الجزية وكفاية حرب جرجان. {cite:kamil-ibn-al-athir vol. 2 p. 408}
+
+## النص السابق
+
 ## نظرة عامة
 يروي البلضوري، بناء على سلطة أبو مخنف، أن [[person/umar-ibn-al-khattab|عمر]] كتب إلى [[person/ammar-ibn-yasir|عمار بن ياسر]]، واليه على الكوفة، بعد شهرين من معركة نهاوند. أمره بإرسال [[person/urwa-ibn-zayd-al-khayl|عروة بن زيد الخيال الطائي]] إلى [[place/rayy|الراي]] وداستابا مع ثمانية آلاف رجل. {cite:futuh-buldan-maarif-1407 p.443}
 

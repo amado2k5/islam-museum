@@ -2,8 +2,24 @@
 id: event/ghazan-islam-694
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/tarikh-islam-dhahabi, vol. 52 (691-700 AH) pp. 37-38" }
 ---
+## Overview
+In the year 0694 Islam entered through Qazan ibn Arghun ibn Abagha ibn Hulagu, king of the Tatars, through the mediation of Nuruz the Turk, his vizier and the manager of his kingdom and the husband of his paternal aunt, and his name in Arabic was Mahmud. {cite:tarikh-islam-dhahabi vol. 691-700 p. 37}
+
+## His Islam
+He became Muslim in Sha'ban in Khurasan at the hand of the great shaykh and hadith scholar Sadr al-Din Ibrahim ibn al-Shaykh Sa'd al-Din ibn Hammuwayh al-Juwayni, near Rayy after coming out of the bath. {cite:tarikh-islam-dhahabi vol. 691-700 p. 37}
+He sat in a public assembly and pronounced the shahada smiling, his face shining and joyful, and he was a young man, blond and handsome, about twenty-odd years old then. {cite:tarikh-islam-dhahabi vol. 691-700 p. 38}
+
+## The joy of the Muslims
+The Muslims around him raised a great clamour when he became Muslim, and gold and pearls were scattered over the people, and it was a witnessed day. {cite:tarikh-islam-dhahabi vol. 691-700 p. 38}
+Islam spread through his army through the zeal of Nuruz, for he was a good Muslim, sound in Islam, memorising much of the Qur'an and the raqa'iq and the dhikr. {cite:tarikh-islam-dhahabi vol. 691-700 p. 38}
+
+## The fast
+Then Nuruz began to teach Ghazan some of the Qur'an and to strive with him, and he entered Ramadan and fasted it. {cite:tarikh-islam-dhahabi vol. 691-700 p. 37}
+
+## Earlier text
 
 ## Summary
 Al-Suyuti mentions that [[person/ghazan-khan|Ghazan ibn Arghun ibn Abagha ibn Hulagu]], king of the Tatars, embraced Islam in 694 AH. The people rejoiced at this, and Islam spread in his army. {cite:tarikh-khulafa-minhaj-1434 p.731}

@@ -1,10 +1,22 @@
 ---
 id: event/funeral-prayer-for-the-negus
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/funeral-prayer-for-the-negus.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/tarikh-islam-dhahabi, vol. of the Maghazi pp. 624-625; source/kamil-ibn-al-athir, vol. 2 p. 93" }
 ---
+## موجز
+في رجب قبل مسير النبي إلى تبوك صلى على أصحمة النجاشي. {cite:tarikh-islam-dhahabi Maghazi vol. p. 624}
+وكان النجاشي صاحب الحبشة، وأصحمة بالعربي عطية، وكان قد آمن بالله ورسوله. {cite:tarikh-islam-dhahabi Maghazi vol. p. 625}
+## الصلاة عليه
+قال النبي: «قد مات أخ لكم بالحبشة»، فخرج بهم إلى المصلى وصفهم وصلى عليه. {cite:tarikh-islam-dhahabi Maghazi vol. p. 625}
+وقالت عائشة: لما مات النجاشي كان يتحدث أنه لا يزال يرى على قبره نور. {cite:tarikh-islam-dhahabi Maghazi vol. p. 625}
+## إسلامه وزواجه أم حبيبة
+وأما النجاشي فإنه لما جاءه كتاب النبي آمن به واتبعه، وأسلم على يد جعفر بن أبي طالب. {cite:kamil-ibn-al-athir vol. 2 p. 93}
+وأرسل إليه ابنه في ستين من الحبشة فغرقوا في البحر. {cite:kamil-ibn-al-athir vol. 2 p. 93}
+وأرسل إليه النبي ليزوجه أم حبيبة بنت أبي سفيان، وكانت مهاجرة بالحبشة مع زوجها عبيد الله بن جحش، فتنصر وتوفي بالحبشة، فخطبها النجاشي إلى النبي فأجابت، وأصدقها النجاشي أربعمائة دينار. {cite:kamil-ibn-al-athir vol. 2 p. 93}
+
+## النص السابق
 
 ## موجز
 [[person/negus-of-aksum|نيغوس أشاما]]، ملك الحبشة، توفي في عام 9 ه، وقدم النبي الصلاة للغائبين عليه. {cite:mubarakpuri-raheeq p.439}

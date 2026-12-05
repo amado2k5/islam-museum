@@ -1,10 +1,23 @@
 ---
 id: event/islam-of-al-mundhir-ibn-sawa
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/islam-of-al-mundhir-ibn-sawa.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/kamil-ibn-al-athir, vol. 2 pp. 91, 95, 108, 162 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
+## موجز
+أرسل النبي العلاء بن الحضرمي إلى المنذر بن ساوي، وقيل إن إرساله كان سنة 0008هـ. {cite:kamil-ibn-al-athir vol. 2 p. 91}
+فلما أتاه العلاء يدعوه ومن معه بالبحرين إلى الإسلام أو الجزية، وكانت ولاية البحرين للفرس، أسلم المنذر بن ساوي وأسلم جميع العرب بالبحرين. {cite:kamil-ibn-al-athir vol. 2 p. 95}
+
+## أهل البلاد
+فأما أهل البلاد من اليهود والنصارى والمجوس فإنهم صالحوا العلاء والمنذر على الجزية من كل حالم دينار، ولم يكن بالبحرين قتال، إنما بعضهم أسلم وبعضهم صالح. {cite:kamil-ibn-al-athir vol. 2 p. 95}
+ويذكر المصدر في أحداث السنة أن النبي بعث العلاء إلى البحرين وبها المنذر، فصالح المنذر على أن على المجوس الجزية، ولا تؤكل ذبائحهم ولا تنكح نساؤهم. {cite:kamil-ibn-al-athir vol. 2 p. 108}
+
+## بعد النبي
+وقد كان النبي بعث العلاء إلى المنذر قبل الفتح، فأسلم وحسن إسلامه، ثم هلك بعد وفاة النبي وقبل ردة أهل البحرين، والعلاء أمير النبي على البحرين. {cite:kamil-ibn-al-athir vol. 2 p. 162}
+
+## النص السابق
+
 ## نظرة عامة
 قبل فتح مكة، أرسل النبي [[person/al-ala-ibn-al-hadrami|العلاء بن الحضرمي]] إلى [[person/al-mundhir-ibn-sawa|المنذر بن سوى العبدي]]، سيد [[place/bahrayn|البحرين]]. أصبح مسلما وكان إسلامه جيدا. {cite:ibn-hisham-saqqa 4/222}
 

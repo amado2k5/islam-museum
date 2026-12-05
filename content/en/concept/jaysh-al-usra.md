@@ -2,9 +2,27 @@
 id: concept/jaysh-al-usra
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-58, source: "Ibn Hisham, al-Sira (existing page, kept); Muhammad Husayn Haykal, Hayat Muhammad, Hindawi ed. (PDF pp. 468-469); Ibn Atiyya, al-Muharrar al-Wajiz, Dar Ibn Hazm ed., commentary on Surat al-Tawba 117-119 (PDF pp. 2392-2393)" }
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/hayat-muhammad-haykal-hindawi, PDF pp. 468-469" }
 ---
+## Overview
+Muhammad Husayn Haykal, in his Life of Muhammad, presents the fitting out of the army called the army of hardship, naming those who spent on it and those who stayed behind. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## Why it was named
+It was called the army of hardship because of the severity it met from the day it was formed. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## Its fitting out
+The wealthy and the well-off came forward and spent greatly to equip the army, and Uthman ibn Affan alone spent a thousand dinars. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+Every man able to spend on himself came with his gear and his provision. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+Many of the poor came wanting the Prophet to carry them, and he carried whom he could and excused himself to the rest, and they turned away with their eyes overflowing with tears. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+Because of their weeping they were named the weepers. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## Its number and its march
+Thirty thousand Muslims gathered in this army. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+The Prophet appointed Muhammad ibn Maslama over Medina, and left Ali ibn Abi Talib over his family, ordering him to stay among them. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+The army moved with ten thousand horsemen before it, and the women of Medina climbed the roofs to witness that host. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## Earlier text
 ## Overview
 The Army of Hardship (jaysh al-usra) is the name given to the army of the [[event/expedition-to-tabuk|Tabuk expedition]]; in Ibn Hisham it appears in a report of [[person/uthman-ibn-affan|Uthman ibn Affan]] spending a thousand dinars on it. {cite:ibn-hisham-saqqa 4/161} Ibn Atiyya's [[work/al-muharrar|al-Muharrar al-Wajiz]] explains the name: usra is hardship, narrow circumstances and want, and the word occurs in [[passage/quran-9-117|al-Tawba 117]]. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 2392-2393} [[person/muhammad-husayn-haykal|Muhammad Husayn Haykal]] describes its equipping and departure in Hayat Muhammad. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
 

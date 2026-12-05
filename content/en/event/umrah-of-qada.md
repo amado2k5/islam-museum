@@ -1,10 +1,26 @@
 ---
 id: event/umrah-of-qada
 lang: en
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-en-2026-12-02, source: content/fr/event/umrah-of-qada.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/kamil-ibn-al-athir, vol. 2 pp. 105-106 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
+## Overview
+When the Prophet returned from Khaybar he stayed at Medina through Jumada, Rajab, Sha'ban, Ramadan and Shawwal sending out raiding parties, then went out in Dhu al-Hijja for the fulfilled umra, driving seventy sacrificial camels, and the Muslims who had been with him on his first umra went out with him. {cite:kamil-ibn-al-athir vol. 2 p. 105}
+
+## The entry and the hastening
+When the people of Mecca heard of him, the Quraysh spoke among themselves that the Prophet and his companions were in hardship, and they lined up for him at Dar al-Nadwa. {cite:kamil-ibn-al-athir vol. 2 p. 105}
+When he entered he bared his right shoulder, said: may God have mercy on a man who shows them strength today, then touched the corner and went out hastening, and his companions hastened with him. {cite:kamil-ibn-al-athir vol. 2 p. 105}
+Abd Allah ibn Rawaha walked before him holding the halter of his she-camel and reciting verses on that. {cite:kamil-ibn-al-athir vol. 2 p. 105}
+
+## Maymuna and the return
+The Prophet married Maymuna bint al-Harith on this journey and stayed at Mecca three days, and the polytheists sent to him with Ali ibn Abi Talib to ask him to leave them. {cite:kamil-ibn-al-athir vol. 2 p. 105}
+He said: what would it harm them if I celebrated my wedding among them and we made them food and they attended it with us? They said: we have no need of his food. {cite:kamil-ibn-al-athir vol. 2 p. 106}
+He left them and consummated with Maymuna at Sarif, then returned to Medina and stayed there the rest of Dhu al-Hijja, Muharram, Safar and Rabi, and sent the army that was struck at Mutah. {cite:kamil-ibn-al-athir vol. 2 p. 106}
+The polytheists held that year's pilgrimage. {cite:kamil-ibn-al-athir vol. 2 p. 106}
+
+## Earlier text
+
 ## Summary
 In the month of Dhu al-Qa'da in the seventh year after the Hijra, the Prophet set out with two thousand of his Companions — those who had witnessed the peace of Hudaybiyya — carrying the weapons of a horseman and sixty sacrificial camels, heading to Mecca to perform their umra according to the terms prescribed by Hudaybiyya. {cite:mubarakpuri-raheeq}
 

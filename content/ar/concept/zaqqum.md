@@ -3,8 +3,20 @@ id: concept/zaqqum
 lang: ar
 source_lang: ar
 translators: []
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-58, source: "Sayyid Qutb, Fi Zilal al-Quran, commentary on Surat al-Saffat (PDF pp. 3535-3536); al-Zamakhshari, al-Kashshaf, Dar al-Marifa ed. 2009 (PDF pp. 906-907)" }
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/fi-zilal-al-quran, PDF pp. 3535-3536" }
 ---
+## موجز
+يتناول سيد قطب شجرة الزقوم في ظلال القرآن عند قوله إنها فتنة للظالمين، فيقف عند وصفها وموضعها. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+
+## فتنة للظالمين
+يقول إن الله جعل هذه الشجرة فتنة للظالمين. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+ويذكر أنها شجرة في قرار النار، ويحيل على [[passage/quran-37-64|الصافات 64]] و[[passage/quran-37-65|الصافات 65]]. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+
+## وصفها
+ويلاحظ أن الناس لا يعرفون رؤوس الشياطين، وأن الصورة مع ذلك مفزعة ولا شك، وأن مجرد تصورها يثير الفزع. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+ويصور أكلهم منها وامتلاء بطونهم، وأنها تحرق بطونهم وهي تنبت في أصل الجحيم. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+
+## النص السابق
 ## موجز
 شجرة الزقوم شجرة يصفها القرآن في سورة الصافات بأنها تنبت في قعر الجحيم ويشبه ثمرها برؤوس الشياطين، وتكون ابتلاء للظالمين، وهي مذكورة في [[passage/quran-37-62|الصافات 62]] إلى [[passage/quran-37-68|الصافات 68]]. وتتناول هذه الصفحة شرح [[person/sayyid-qutb|سيد قطب]] لها في [[work/fi-zilal-al-quran|في ظلال القرآن]] وشرح [[person/al-zamakhshari|الزمخشري]] لها في [[work/al-kashshaf|الكشاف]]. {cite:fi-zilal-al-quran PDF pp. 3535-3536} {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 906-907}
 

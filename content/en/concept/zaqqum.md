@@ -2,9 +2,21 @@
 id: concept/zaqqum
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-58, source: "Sayyid Qutb, Fi Zilal al-Quran, commentary on Surat al-Saffat (PDF pp. 3535-3536); al-Zamakhshari, al-Kashshaf, Dar al-Marifa ed. 2009 (PDF pp. 906-907)" }
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/fi-zilal-al-quran, PDF pp. 3535-3536" }
 ---
+## Overview
+Sayyid Qutb treats the zaqqum tree in In the Shade of the Qur'an at the verse that makes it a trial for the unjust, stopping over its description and its place. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+
+## A trial for the unjust
+He says that God made this tree a trial for the unjust. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+He notes that it is a tree in the depth of the Fire, and refers to [[passage/quran-37-64|al-Saffat 64]] and [[passage/quran-37-65|al-Saffat 65]]. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+
+## Its description
+He observes that people do not know the heads of devils, and that the image is frightening nonetheless, and that merely picturing it brings terror. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+He pictures their eating of it and the filling of their bellies, and that it burns their bellies while growing at the bottom of the Fire. {cite:fi-zilal-al-quran PDF pp. 3535-3536}
+
+## Earlier text
 ## Overview
 The zaqqum tree is described in Surat al-Saffat as growing in the root of Hell, its spathes like the heads of devils, and as a trial for the wrongdoers; the passage is [[passage/quran-37-62|al-Saffat 62]] to [[passage/quran-37-68|al-Saffat 68]]. This page follows two commentaries on it: [[person/sayyid-qutb|Sayyid Qutb]] in [[work/fi-zilal-al-quran|Fi Zilal al-Quran]] and [[person/al-zamakhshari|al-Zamakhshari]] in [[work/al-kashshaf|al-Kashshaf]]. {cite:fi-zilal-al-quran PDF pp. 3535-3536} {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 906-907}
 

@@ -1,10 +1,24 @@
 ---
 id: event/earthquake-tsunami-425
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/earthquake-tsunami-425.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/tarikh-islam-dhahabi, vol. 29 (421-440 AH) pp. 29-30" }
 ---
+## موجز
+في سنة 0425هـ ورد كتاب من نصيبين أن ريحاً سوداء هبت فقلعت من بساتينها أكثر من مائتي ألف شجرة. {cite:tarikh-islam-dhahabi vol. 421-440 p. 29}
+وأن البحر جزر في تلك الناحية نحو ثلاثة فراسخ، وخرج الناس يتبعون السمك والصدف، فرد البحر ففرق بعضهم. {cite:tarikh-islam-dhahabi vol. 421-440 p. 29}
+
+## الزلازل بفلسطين
+وكان بالرملة زلازل خرج الناس منها إلى البر فأقاموا ثمانية أشهر. {cite:tarikh-islam-dhahabi vol. 421-440 p. 29}
+وهدمت الزلازل ذلك البلد، وتعدت إلى نابلس فسقط بعض بنيانها وهلك ثلاثمائة نفس. {cite:tarikh-islam-dhahabi vol. 421-440 p. 29}
+وخسف بقرية، وسقط بعض حائط بيت المقدس، وسقطت منارة عسقلان ومنارة غزة. {cite:tarikh-islam-dhahabi vol. 421-440 p. 29}
+
+## الخوانيق
+وكثر الموت بالخوانيق ببغداد والموصل، وكان أكثره في النساء. {cite:tarikh-islam-dhahabi vol. 421-440 p. 30}
+
+## النص السابق
+
 ## موجز
 في عام 425 ه هبت رياح سوداء فوق نسيبين، مقتت العديد من بساتينها ودمرت قصرا مبنيا من الطوب والحجر والجير المشبوذ. سقط البرد على شكل أيدي وأعمدة وأصابع {cite:shadharat-dhahab p. 228}.
 

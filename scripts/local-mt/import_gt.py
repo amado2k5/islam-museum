@@ -19,6 +19,7 @@ import yaml
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from translate import BROKEN, FIXED_HEADINGS, HONORIFIC, LEVELED, ROOT, check, protect, restore  # noqa: E402
 import blocked  # noqa: E402
+from digit_strings import digit_strings  # noqa: E402
 
 REC = re.compile(r"^\s*#{3,4}\s*(\d+)\s*#{3,4}\s*$")
 ERA = {"es": [(r"(\d) (?:AH|d\. ?H\.|A\.H\.)(?!\w)", r"\1 H"), (r"(\d) (?:BCE|a\. ?e\. ?c\.|AEC)(?!\w)", r"\1 a. C."), (r"(\d) (?:CE|e\. ?c\.|EC)(?!\w)", r"\1 d. C.")],
@@ -256,7 +257,7 @@ def main():
                 tr_body = "\n".join(out)
                 problem = check(body, tr_body, lang) if plain_pair else check_any(body, tr_body, a.src, lang)
                 if not problem:  # numbers must come through unchanged (Google once turned "1429" into "149" and swapped the calendar)
-                    dg = lambda x: sorted(str(int("".join(str(unicodedata.digit(c)) for c in d))) for d in re.findall(r"\d+", re.sub(r"\{cite:[^}]*\}|\[\[[^\]|]+", "", x)))  # Arabic-Indic and Urdu digits count as the same number as Western digits
+                    dg = digit_strings  # joins thousands-separated groups (1,500 = 1.500 = 1 500 = 1500); Arabic-Indic and Urdu digits count as Western ones (scripts/local-mt/digit_strings.py)
                     # a number a translator writes in digits for a number the source spells in WORDS (the nineties -> 1990, twenty -> 20) is
                     # accepted when no digit of the source is lost or changed and the extra digit strings are no more than the source's number words
                     cs, ct = collections.Counter(dg(body)), collections.Counter(dg(tr_body))

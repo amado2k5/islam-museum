@@ -1,10 +1,26 @@
 ---
 id: event/umrah-of-qada
 lang: ar
-source_lang: fr
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-fr-ar-2026-12-02, source: content/fr/event/umrah-of-qada.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/kamil-ibn-al-athir, vol. 2 pp. 105-106 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
+## موجز
+لما عاد النبي من خيبر أقام بالمدينة جماديين ورجباً وشعبان ورمضان وشوالاً يبعث السرايا، ثم خرج في ذي الحجة معتمراً عمرة القضاء، وساق معه سبعين بدنة، وخرج معه المسلمون ممن كان معه في عمرته الأولى. {cite:kamil-ibn-al-athir vol. 2 p. 105}
+
+## الدخول والهرولة
+فلما سمع به أهل مكة تحدثت قريش أن النبي وأصحابه في عسر وجهد، فاصطفوا له عند دار الندوة. {cite:kamil-ibn-al-athir vol. 2 p. 105}
+فلما دخلها اضطبع بردائه فأخرج عضده اليمنى، ثم قال: «رحم الله امرأً أراهم اليوم من نفسه قوة»، ثم استلم الركن وخرج يهرول ويهرول أصحابه معه. {cite:kamil-ibn-al-athir vol. 2 p. 105}
+وكان بين يديه عبد الله بن رواحة آخذاً بخطام ناقته وهو يقول شعراً في ذلك. {cite:kamil-ibn-al-athir vol. 2 p. 105}
+
+## ميمونة والعودة
+وتزوج النبي في سفره هذا ميمونة بنت الحارث، وأقام بمكة ثلاثاً، فأرسل المشركون إليه مع علي بن أبي طالب ليخرج عنهم. {cite:kamil-ibn-al-athir vol. 2 p. 105}
+فقال: «ما عليهم لو أعرست بين أظهرهم، وصنعنا لهم طعاماً فحضروه معنا؟» فقالوا: لا حاجة لنا في طعامه. {cite:kamil-ibn-al-athir vol. 2 p. 106}
+فخرج عنهم وبنى بميمونة بسرف، ثم انصرف إلى المدينة فأقام بها بقية ذي الحجة والمحرم وصفر وربيع، وبعث جيشه الذي أصيب بمؤتة. {cite:kamil-ibn-al-athir vol. 2 p. 106}
+وولي تلك الحجة المشركون. {cite:kamil-ibn-al-athir vol. 2 p. 106}
+
+## النص السابق
+
 ## موجز
 في شهر ذو القاعدة في السنة السابعة بعد الهجرة، خرج النبي مع ألفي من صحابه — الذين شهدوا سلام الحديبية — حاملين أسلحة فارس وستين جملة ذبيحة، متجهين إلى مكة لأداء عمرتهم وفقا للشروط التي حددتها الحديبية. {cite:mubarakpuri-raheeq}
 
