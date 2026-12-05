@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a116
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a116.md}
 ---
 
-## Summary
-al-Baqara 2:116 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314).
+## Özet
+Yüce Olan'ın sözü: "Ve dediler ki, 'Allah bir oğul aldı'" — Bu konuda El-Vahidi'nin "Kur'an'ın İnkitörlüğünün Nedenleri" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «وقالوا اتخذ الله ولدا».
+Yahudiler hakkında vahyedildi; onlar şöyle dediler: Uzair Allah'ın oğludur, Necran'daki Hristiyanlar hakkında ise: Mesih Allah'ın oğludur, Arap müşrikler hakkında: Melekler Allah'ın kızlarıdır.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakaraya Suresi, 116. ayet. Ayet [[passage/quran-2-116|2-116]].
 
-نزلت في اليهود حيث قالوا: عزير ابن الله، وفي نصارى نجران حيث قالوا: المسيح ابن الله، وفي مشركي العرب حيث قالوا: الملائكة بنات الله.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-116|Kur'an 2-116]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:116'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 2:116} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:116}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a008
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a008.md}
 ---
 
-## Summary
-al-Baqara 2:204 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve halk arasında, bu dünyevi hayatta sözlerini memnun eden vardır" — El-Vahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde bu konuda yer alır:
 
-The verse, in al-Wahidi's heading: «ومن الناس من يعجبك قوله في الحياة الدنيا».
+{204}. Al-Suddi şöyle dedi: Banu Zuhra'nın müttefiki El-Akhnas ibn Şurayk Al-Thaqafi hakkında vahyedildi; o Peygamber'e—Medine'ye geldi ve İslam ona anlaşıldı, Peygamber buna şaşırdı. Dedi ki: Ben sadece İslam niyetiyle geldim ve Allah benim doğru olduğumu bilir. Bu O'nun sözü: {Allah kalbindekilere şahit olur} Sonra Allah'ın Elçi'ni bırakıp bir grup Müslüman ve eşek grubuna ait ürünlerin yanından geçti, ekinleri yaktı ve eşekleri kökünden söktü. Allah onun hakkında vahyetti: {Ve yüzünü döndüğünde, topraklarda çürütme ve ekinleri ve soyunları yok etmek için çabalayacak}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakaraya Suresi, 204. ayet. Ayet [[passage/quran-2-204|2-204]].
 
-{204}. قال السدي نزلت في الأخنس بن شريق الثقفي، وهو حليف بني زهرة أقبل إلى النبي- إلى المدينة، فأظهر له الإسلام وأعجب النبي- ذلك منه، وقال: إنما جئت أريد الإسلام، والله يعلم إني صادق، وذلك قوله: {ويشهد الله على ما في قلبه} ثم خرج من عند رسول الله- فمر بزرع لقوم من المسلمين وحمر فأحرق الزرع وعقر الحمر فأنزل الله فيه: {وإذا تولى سعى في الأرض ليفسد فيها ويهلك الحرث والنسل}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-204|Kur'an 2-204]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtları 2:204'te yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 2:204} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:204}
