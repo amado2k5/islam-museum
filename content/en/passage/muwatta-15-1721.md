@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1721
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1721.md}
 ---
-## Summary
-Malik transmits from Hisham ibn Urwa, from his father, that a man would divorce his wife and then take her back before her waiting period ended, and that was his right, even if he divorced her a thousand times. A man then set about divorcing his wife until she was close to the end of her waiting period, then took her back, divorced her again, and said: by God, I will never shelter you with me, and you will never be lawful to me. God then revealed the verse in the Surat al-Baqara that divorce is twice, and from that day people started divorce afresh, whether they had divorced or not. {cite:muwatta-maruf-1997 p.103}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/hisham-ibn-urwa|Hisham ibn Urwa]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]]. Built on in the chapters on [[concept/talaq|divorce]].
+## Summary
+Malik narrates from Hisham ibn Urwah from his father that he said: If a man divorces his wife and then takes her back before her waiting period ends, that is his responsibility, even if he divorces her a thousand times. So a man went to his wife and divorced her, so when her waiting period was about to end, he would take her back and then divorce her, then he would say, 'No, by Allah, I will not seek you to Me and you will never be divorced.' So Allah, the Exalted, revealed the verse of Al-Baqarah about divorce twice, and people welcomed divorce anew from that day, whether one of them was divorced or not. {cite:muwatta-maruf-1997 p.103}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]. And it is built on it in doors [[concept/talaq|talaq]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1721. {cite:muwatta-maruf-1997 1721} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1721}

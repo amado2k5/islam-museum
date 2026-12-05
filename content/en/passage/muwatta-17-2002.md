@@ -2,10 +2,15 @@
 id: passage/muwatta-17-2002
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-2002.md}
 ---
-## Summary
-Malik says of a man who buys camels, sheep, cloth, slaves, or any goods by estimate: there is no estimate in anything that is counted by number. {cite:muwatta-maruf-1997 p.219}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/gharar|uncertainty (gharar)]] and [[concept/bay|sale]].
+## Summary
+Malik said about a man who buys camels, sheep, goats, slaves, or any of the items in vain: it is not considered a lump in anything considered a different matter. {cite:muwatta-maruf-1997 p.219}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/gharar|gharar]]، و [[concept/bay|bay]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2002. {cite:muwatta-maruf-1997 2002} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2002}

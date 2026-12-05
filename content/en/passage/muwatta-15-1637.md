@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1637
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1637.md}
 ---
-## Summary
-Malik says there is no harm in a woman redeeming herself from her husband for more than he gave her. {cite:muwatta-maruf-1997 p.76}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/khul|khul]].
+## Summary
+Malik says it is permissible for a woman to ransom herself from her husband for more than he gave her. {cite:muwatta-maruf-1997 p.76}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/khul|khul]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1637. {cite:muwatta-maruf-1997 1637} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1637}

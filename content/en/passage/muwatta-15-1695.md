@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1695
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1695.md}
 ---
-## Summary
-Malik transmits from Nafi that Abdullah ibn Umar divorced a wife of his who lived in a house of Hafsa, wife of the Prophet. His route to the mosque was past it, so he took another road behind the houses, disliking to ask permission to enter, until he took her back. {cite:muwatta-maruf-1997 p.93}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/nafi-al-madani|Nafi al-Madani]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/hafsa|Hafsa bint Umar]]. Built on in the chapters on [[concept/talaq|divorce]].
+## Summary
+Malik narrates from Nafi' that Abdullah ibn Umar divorced a woman in the residence of Hafsa, the Prophet's wife. His route was to the mosque, so he took the other route from the backyards of the houses, disliking to seek permission from her, until he reconciled with her. {cite:muwatta-maruf-1997 p.93}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/hafsa|Hafsa bint Omar]]. And it is built on it in doors [[concept/talaq|talaq]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1695. {cite:muwatta-maruf-1997 1695} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1695}

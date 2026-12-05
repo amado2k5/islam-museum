@@ -2,10 +2,12 @@
 id: passage/muwatta-1-570
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-570.md}
 ---
-## Summary
-A report that Malik transmits from Ibn Shihab from Abu Abdallah al-Aghar and from Abu Salama, both from Abu Hurayra: the Prophet told that God descends each night to the lowest heaven when the last third of the night remains, and says: who calls on Me, that I may answer him? Who asks Me, that I may give him? Who seeks My forgiveness, that I may forgive him? The editor notes that some copies have "Abu Salama ibn Abd al-Rahman", and that Abu Mus'ab, Ibn Hibban, al-Baghawi, al-Qa'nabi and Abd al-Aziz ibn Abdallah in al-Bukhari (6321), Ma'n in al-Tirmidhi (3498), and Yahya ibn Yahya al-Naysaburi in Muslim (2/175) transmitted it. Isma'il ibn Abi Uways transmitted it from Malik from the route of al-Aghar alone in al-Bukhari (7494). {cite:muwatta-maruf-1997 p.293} {cite:muwatta-maruf-1997 p.294}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]], [[person/abu-abdallah-al-aghar|Abu Abdallah al-Aghar]], [[person/abu-salama-ibn-abd-al-rahman|Abu Salama ibn Abd al-Rahman]], [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]] and [[person/al-bukhari|Muhammad ibn Isma'il al-Bukhari]]. Built on in the chapters on [[practice/dua|supplication]] and [[practice/qiyam-al-layl|the night prayer]].
+## Summary
+Malik narrates it from Ibn Shihab from Abu Abdullah al-Aghar and from Abu Salamah, both from Abu Huraira, that the Prophet informed that Allah descends every night to the lowest heaven when the other third of the night remains, and says: Who calls upon Me so that I may answer him? Who will ask Me so that I may give him? Who will ask Me for forgiveness so that I may forgive him? The verifier mentions that in some copies there is 'Abu Salamah ibn Abd al-Rahman,' and that he narrated it from Malik Abu Mus'ab and through his chain Ibn Hibban and al-Baghawi, al-Qa'nabi in al-Bukhari (1145), Abu Dawood (1315 and 4733), Abd al-Aziz ibn Abdullah in al-Bukhari (6321), Ma'n in al-Tirmidhi (3498), Yahya ibn Yahya al-Nisaburi in Muslim (2/175), and that Isma'il ibn Abi Uways narrated it from Malik through al-Aghar alone in al-Bukhari (7494). {cite:muwatta-maruf-1997 p.293} {cite:muwatta-maruf-1997 p.294}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/abu-abdallah-al-aghar|abu abdallah al aghar]]، و [[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/al-bukhari|Muhammad bin Ismail al-Bukhari]]. And it is built on it in doors [[practice/dua|dua]]، و [[practice/qiyam-al-layl|qiyam al layl]].

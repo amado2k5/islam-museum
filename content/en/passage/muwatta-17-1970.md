@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1970
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1970.md}
 ---
-## Summary
-Malik says of a man who buys goods from another on the basis that the seller will deliver them on a stated term, either because of a market where he hopes they will sell or because of a need in that period: if the seller fails to deliver them on that term and the buyer wants to return the goods to the seller, that is not for the buyer; the sale binds him. If the seller brings the goods before the term falls due, the buyer cannot be compelled to refuse them. {cite:muwatta-maruf-1997 p.206}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/bay|sale]].
+## Summary
+Malik said regarding the one who buys the commodity from a man on the condition that he delivers it to him for a specified period, either for a market hoping for its hypocrisy, or for a need at the time stipulated for it, then the seller delays him beyond that deadline, and the buyer wants to return the item to the seller: that is not the buyer's responsibility, and the sale is obligatory for him. If the seller brings the item before the due date, the buyer is not compelled to take it. {cite:muwatta-maruf-1997 p.206}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/bay|bay]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1970. {cite:muwatta-maruf-1997 1970} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1970}

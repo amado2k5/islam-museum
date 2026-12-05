@@ -2,10 +2,15 @@
 id: passage/muwatta-15-1669
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-15-1669.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab that he said every divorced woman is entitled to a consolation payment. {cite:muwatta-maruf-1997 p.85}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-15-talaq|the Muwatta, Book of Divorce]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]]. Built on in the chapters on [[concept/talaq|divorce]].
+## Summary
+Malik narrates from Ibn Shihab that he said to every divorced woman, 'Mut'ah' (mutual benefit). {cite:muwatta-maruf-1997 p.85}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Book of Divorce]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[concept/talaq|talaq]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1669. {cite:muwatta-maruf-1997 1669} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1669}

@@ -2,10 +2,15 @@
 id: passage/muwatta-10-1408
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-10-1408.md}
 ---
-## Summary
-A report that reached Malik that Abdullah ibn Abbas used to say: whatever cuts the jugular veins, eat it. The editor notes that this is from the book's chapter on slaughtering. {cite:muwatta-maruf-1997 p.632}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-10-dhaba-ih|the Muwatta, Book of Slaughtering]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]]. Built on in the chapters on [[practice/dhabh|slaughtering]].
+## Summary
+Malik heard that Abdullah ibn Abbas used to say that when the young ones were ripe, they ate them. {cite:muwatta-maruf-1997 p.632}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-10-dhaba-ih|Al-Muwatta, Book of Sacrifices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]. And it is built on it in doors [[practice/dhabh|dhabh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1408. {cite:muwatta-maruf-1997 1408} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1408}

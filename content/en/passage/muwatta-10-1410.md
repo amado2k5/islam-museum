@@ -2,10 +2,15 @@
 id: passage/muwatta-10-1410
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-10-1410.md}
 ---
-## Summary
-A report that Malik transmits from Yahya ibn Sa'id from Abu Murra, client of Aqil ibn Abi Talib, that he asked Abu Hurayra about a sheep that was slaughtered and some of it moved. He told him to eat it. Then he asked Zayd ibn Thabit, who said that even a dead animal moves, and forbade him to eat it. {cite:muwatta-maruf-1997 p.632}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-10-dhaba-ih|the Muwatta, Book of Slaughtering]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]], [[person/abu-murra-mawla-aqil|Abu Murra, client of Aqil]], [[person/abu-hurayra|Abu Hurayra]] and [[person/zayd-ibn-thabit|Zayd ibn Thabit]]. Built on in the chapters on [[practice/dhabh|slaughtering]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from Abu Murrah, the freedman of Aqil ibn Abi Talib, that he asked Abu Huraira about a sheep that was slaughtered, and some of it moved, so he ordered him to eat it. Then he asked Zayd ibn Thabit, who said that carrion can move, and he forbade him from doing so. {cite:muwatta-maruf-1997 p.632}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-10-dhaba-ih|Al-Muwatta, Book of Sacrifices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/abu-murra-mawla-aqil|abu murra mawla aqil]]، و [[person/abu-hurayra|Abu Huraira]]، و [[person/zayd-ibn-thabit|Zaid bin Thabit]]. And it is built on it in doors [[practice/dhabh|dhabh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1410. {cite:muwatta-maruf-1997 1410} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1410}

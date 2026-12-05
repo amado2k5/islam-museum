@@ -2,10 +2,15 @@
 id: passage/muwatta-2-634
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-2-634.md}
 ---
-## Summary
-The first report in the comprehensive chapter on seeking reward in misfortune. Malik transmits, as a mursal report, from Abd al-Rahman ibn al-Qasim ibn Muhammad ibn Abi Bakr al-Siddiq, that the Prophet said: may the Muslims be consoled in their calamities by the calamity of me. The editor notes that Abu Musab and Suwayd transmitted it from Malik, citing al-Tamhid (19/322). {cite:muwatta-maruf-1997 p.323}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-02-janaza|the Muwatta, Book of Funerals]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abd-al-rahman-ibn-al-qasim-ibn-muhammad|Abd al-Rahman ibn al-Qasim ibn Muhammad]], [[event/death-of-the-prophet|the death of the Prophet]]. Built on in the chapters on [[concept/ihtisab|reckoning with God (ihtisab)]].
+## Summary
+The first hadith in the chapter on the comprehensive of hisbah in calamities. Malik narrates it from Abd al-Rahman ibn al-Qasim ibn Muhammad ibn Abi Bakr al-Siddiq, a mursal narrator, that the Prophet said: 'May the Muslims be strengthened in their calamities by me.' The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd, and refers to the introduction (19/322). {cite:muwatta-maruf-1997 p.323}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-02-janaza|Al-Muwatta, Book of Funerals]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abd-al-rahman-ibn-al-qasim-ibn-muhammad|abd al rahman ibn al qasim ibn muhammad]]، و [[event/death-of-the-prophet|The Death of the Prophet]]. And it is built on it in doors [[concept/ihtisab|ihtisab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 634. {cite:muwatta-maruf-1997 634} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 634}

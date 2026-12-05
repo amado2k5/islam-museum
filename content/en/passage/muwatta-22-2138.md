@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2138
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2138.md}
 ---
-## Summary
-Yahya said: I heard Malik say about two men with a pledge between them, one of whom wants to sell his pledge while the other had given him a year's respite for his right. Malik said: if the pledge can be divided and the other's right is not reduced, half of the pledge held between them is sold for him and he receives his right. If his right is feared to be reduced, the whole pledge is sold and the one who wanted to sell receives his right from it. If the one who gave the respite is willing to pay half the price to the pledgor, well; otherwise the pledgee swears that he only gave respite so that his pledge would stand as it is, and then he receives his right immediately. {cite:muwatta-maruf-1997 p.273}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/rahn|pledge (rahn)]].
+## Summary
+Yahya said: I heard an owner say that two men have a pledge between them, so one sells his pledge, and the other has been under his control for a year. He said: If he is able to divide the mortgage and does not reduce the right of the one I see is his right, he should sell him half of the mortgage that was between them, and he fulfills his right. And if he fears his right will be reduced, he sells the entire mortgage, and the one who sold his pledge is given his right from that. If the person I see is pleased with his right, he must pay half the price to the mortgagor, otherwise the mortgagee swears that he will only see him to endorse his pledge in its form, then give him his right immediately. {cite:muwatta-maruf-1997 p.273} {cite:muwatta-maruf-1997 p.274}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/rahn|rahn]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2138. {cite:muwatta-maruf-1997 2138} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2138}

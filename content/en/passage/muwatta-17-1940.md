@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1940
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1940.md}
 ---
-## Summary
-Malik says of a man who said to another: I will buy from you these fifteen sa's of Ajwa dates, or ten a'sa' of Sayhani dates, or fifteen sa's of carried wheat, or ten a'sa' of Syrian wheat, for a dinar, one of them being due to me. This is disliked and not permitted. He had made due for him ten a'sa' of Sayhani dates, and he leaves them and takes fifteen sa's of Ajwa, or fifteen sa's of carried wheat fall due on him, and he leaves them and takes ten a'sa' of Syrian wheat. This is also disliked and not permitted. It resembles what was forbidden as two sales in one sale, and is also what was forbidden, that one food of one kind be sold two for one. {cite:muwatta-maruf-1997 p.193}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/bay|sale]] and [[concept/riba|riba]].
+## Summary
+Malik said about a man who said to a man: I buy this Ajwa from you for fifteen sa'a, or al-Saihani for ten sa'a', or carried wheat for fifteen sa'a, or al-Shamiyah for fifteen sa'a', or for one dinar. One of them is obligatory for me: that is disliked and not permissible. This is because he has been obligated to pay ten sa's of sa'ihani, so he leaves it and takes fifteen sa's of the 'ajwa' (a piece of fresh date), or fifteen sa' of carried wheat is obligatory on him, so he leaves it and takes ten sa's of the shamiya, so this too is disliked and not permissible. This is similar to what is forbidden about two sales of one type of food, and it is also forbidden to sell two sa's of the same type of food for one. {cite:muwatta-maruf-1997 p.193}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/bay|bay]]، و [[concept/riba|riba]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1940. {cite:muwatta-maruf-1997 1940} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1940}

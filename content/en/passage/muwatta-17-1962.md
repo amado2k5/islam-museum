@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1962
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1962.md}
 ---
-## Summary
-Malik says: the practice among us about a man who buys goods from another, and they differ over the price: the seller says: I sold it to you for ten dinars, and the buyer says: I bought it from you for five dinars. It is said to the seller: if you wish, give it to the buyer at what he says, and if you wish, swear by God that you sold your goods only for what you said. If he swears, it is said to the buyer: either take the goods at the seller's price, or swear by God that you bought it only for what you said. If he swears, he is discharged from it, because each of them is a claimant against the other. {cite:muwatta-maruf-1997 p.203}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/bay|sale]].
+## Summary
+Malik said: Our matter is that a man buys the commodity from another man, and they differ in price. The seller says: I sold it to you for ten dinars, and the buyer says: I bought it from you for five dinars. It is said to the seller: If you wish, give it to the buyer as he said, and if you wish, swear by Allah that I will not sell your goods except for what you said. If he swears, the buyer is told: Either you take the goods according to what the seller said, or you swear by Allah that you only bought it by what you said. If he swore by it, he is disavowed, because each of them is a claimant against the other. {cite:muwatta-maruf-1997 p.203}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/bay|bay]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1962. {cite:muwatta-maruf-1997 1962} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1962}

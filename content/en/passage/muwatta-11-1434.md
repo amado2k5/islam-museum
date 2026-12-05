@@ -2,10 +2,15 @@
 id: passage/muwatta-11-1434
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-11-1434.md}
 ---
-## Summary
-A report that Malik transmits from Isma'il ibn Abi Hakim from Ubayda ibn Sufyan al-Hadrami from Abu Hurayra, that the Messenger of God said: eating any animal with fangs from the beasts of prey is unlawful. Malik said: this is the practice among us. {cite:muwatta-maruf-1997 p.641}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-11-sayd|the Muwatta, Book of Hunting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/ismail-ibn-abi-hakim|Isma'il ibn Abi Hakim]], [[person/ubayda-ibn-sufyan-al-hadrami|Ubayda ibn Sufyan al-Hadrami]] and [[person/abu-hurayra|Abu Hurayra]]. Built on in the chapters on [[practice/sayd|hunting]].
+## Summary
+Malik narrates from Ismail ibn Abi Hakim from Ubayda ibn Sufyan al-Hadrami from Abu Huraira that the Messenger of Allah said: Eating any fanged animal is forbidden, and Malik said this is the view according to us. {cite:muwatta-maruf-1997 p.641}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-11-sayd|Al-Muwatta, Book of Hunting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/ismail-ibn-abi-hakim|ismail ibn abi hakim]]، و [[person/ubayda-ibn-sufyan-al-hadrami|ubayda ibn sufyan al hadrami]]، و [[person/abu-hurayra|Abu Huraira]]. And it is built on it in doors [[practice/sayd|sayd]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1434. {cite:muwatta-maruf-1997 1434} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1434}

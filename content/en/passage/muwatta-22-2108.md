@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2108
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2108.md}
 ---
-## Summary
-Yahya said Malik said: it reached him that Sulayman ibn Yasar and others were asked about a man who had received the prescribed punishment for slander: is his testimony admissible? They said yes, if repentance is evident in him. {cite:muwatta-maruf-1997 p.262}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]], [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]]. Built on in the chapters on [[concept/shahada|testimony (shahada)]].
+## Summary
+Yahya said: Malik said: He heard from Sulayman ibn Yasar and others that they were asked about a man who was subjected to the punishment; is his testimony permissible? They said: Yes, if repentance appears from him. {cite:muwatta-maruf-1997 p.262}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]. And it is built on it in doors [[concept/shahada|The two certificates]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2108. {cite:muwatta-maruf-1997 2108} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2108}

@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1476
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-13-1476.md}
 ---
-## Summary
-A report that Malik transmits from Ibn Shihab from Ali ibn Husayn, who told him that Aqil and Talib inherited from Abu Talib, but Ali did not inherit from him. He said: that is why we gave up our share of the valley. {cite:muwatta-maruf-1997 p.23}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-13-faraid|the Muwatta, Book of Inheritance Shares]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/ali-zayn-al-abidin|Ali ibn al-Husayn al-Sajjad]], [[person/aqil-ibn-abi-talib|Aqil ibn Abi Talib]], [[person/talib-ibn-abi-talib|Talib ibn Abi Talib]] and [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]. Built on in the chapters on [[concept/faraid|inheritance shares]].
+## Summary
+Malik narrates from Ibn Shihab from Ali ibn Husayn that he told him that Abu Talib inherited Aqil and Talib, but Ali did not inherit from him. He said: Therefore, we left our share of the people. {cite:muwatta-maruf-1997 p.23}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-13-faraid|Al-Muwatta', Book of Inheritance Laws]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/ali-zayn-al-abidin|Ali bin Al-Hussein Al-Sajjad]]، و [[person/aqil-ibn-abi-talib|Aqil ibn Abi Talib]]، و [[person/talib-ibn-abi-talib|talib ibn abi talib]]، و [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]. And it is built on it in doors [[concept/faraid|faraid]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1476. {cite:muwatta-maruf-1997 1476} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1476}

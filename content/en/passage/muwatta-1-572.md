@@ -2,10 +2,12 @@
 id: passage/muwatta-1-572
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-572.md}
 ---
-## Summary
-A report that Malik transmits as a mursal from Ziyad ibn Abi Ziyad from Talha ibn Ubayd Allah ibn Kurayz, that the Prophet said the best supplication is the supplication on the day of Arafat, and the best thing he and the prophets before him said is: there is no god but God alone, with no partner. The editor notes Ibn Abd al-Barr's view that there is no disagreement about its mursal form through Malik, and that it was connected from Ali ibn Abi Talib through Dinar Abu Amr, who is not one whose report is relied on, and from Abdullah ibn Amr ibn al-As through Amr ibn Shu'ayb. The editor adds that Abdullah ibn Amr's hadith is in Ahmad (2/210) and al-Tirmidhi (3585), who said it is strange in this route, and that the hadith will come later in the Book of Pilgrimage. {cite:muwatta-maruf-1997 p.295}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/talha-ibn-ubaydallah-ibn-kariz|Talha ibn Ubayd Allah ibn Kariz]], [[person/ziyad-ibn-abi-ziyad|Ziyad ibn Abi Ziyad]], [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]], [[person/abdullah-ibn-amr-ibn-al-as|Abdullah ibn Amr ibn al-As]], [[person/amr-ibn-shuayb|Amr ibn Shu'ayb]], [[place/arafat|Arafat]] and [[person/ibn-abd-al-barr|Ibn Abd al-Barr]]. Built on in the chapters on [[practice/dua|supplication]] and [[practice/hajj|the pilgrimage]].
+## Summary
+Malik narrates it from Ziyad ibn Abi Ziyad from Talha ibn Ubayd Allah ibn Kurayz as a mursal (mursal) that the Prophet said the best supplication is the supplication of the Day of Arafah, and the best thing he and the prophets before him said: There is no god but Allah alone without partner. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd, and from Ibn Abd al-Barr (Al-Tamhid 6/39) that there is no disagreement with Malik regarding sending it, and that it came as a musnad from the hadith of Ali ibn Abi Talib through the dinars of Abu Amr and is not among those who use it as evidence, and from the hadith of Abdullah ibn Amr ibn al-As from the hadith of Amr ibn Shu'ayb. He adds that the hadith of Abdullah ibn Amr is with Ahmad (2/210) and al-Tirmidhi (3585), who said: This is a strange abode, and that the hadith will be included in the Book of Hajj. {cite:muwatta-maruf-1997 p.295}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/talha-ibn-ubaydallah-ibn-kariz|talha ibn ubaydallah ibn kariz]]، و [[person/ziyad-ibn-abi-ziyad|ziyad ibn abi ziyad]]، و [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]، و [[person/abdullah-ibn-amr-ibn-al-as|Abdullah bin Amr bin Al-As]]، و [[person/amr-ibn-shuayb|amr ibn shuayb]]، و [[place/arafat|Arafat]]، و [[person/ibn-abd-al-barr|Ibn Abd al-Barr]]. And it is built on it in doors [[practice/dua|dua]]، و [[practice/hajj|Hajj]].

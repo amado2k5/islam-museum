@@ -2,10 +2,15 @@
 id: passage/muwatta-21-2094
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-21-2094.md}
 ---
-## Summary
-Malik says of several partners in one house, one of whom sold his share while his partners were all absent except one man. The present one was offered pre-emption or to leave it. He said: I take my share and leave the shares of my partners until they come. Malik said: he has no right except to take it all or leave it. When the partners return they may take from him or leave it, as they wish. If it is offered to him and he does not accept it, I do not see that he has pre-emption. {cite:muwatta-maruf-1997 p.256}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-21-shufa|the Muwatta, Book of Pre-emption (shufa)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/shufa|pre-emption (shufa)]].
+## Summary
+Malik said: There is a group of partners in one house, and one of them sold his share, and his partners were all absent except for one man. He offered the present one to take the preemption or leave it, and he said: I will take my share and leave my partners' shares until they come forward. Malik said: He has no choice but to take all of that or leave it. If his partners come, they take from him or leave it if they wish. If this is offered to him and he does not accept it, I see no preemption for him. {cite:muwatta-maruf-1997 p.256}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-21-shufa|Al-Muwatta, Book of Preemption]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/shufa|shufa]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2094. {cite:muwatta-maruf-1997 2094} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2094}

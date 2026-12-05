@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1807
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1807.md}
 ---
-## Summary
-Yahya transmits from Malik, from Nafi, from Abdullah ibn Umar, that the Messenger forbade selling fruit until it shows ripeness, and forbade both seller and buyer. {cite:muwatta-maruf-1997 p.140}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]], [[person/nafi-al-madani|Nafi al-Madani]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]]. Built on in the chapters on [[concept/bay|sale]].
+## Summary
+Yahya narrates from Malik from Nafi' from Abdullah ibn Umar that the Messenger of Allah forbade selling fruits so that their goodness would become visible, and he forbade both the seller and the buyer. {cite:muwatta-maruf-1997 p.140}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]. And it is built on it in doors [[concept/bay|bay]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1807. {cite:muwatta-maruf-1997 1807} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1807}

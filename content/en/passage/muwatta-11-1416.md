@@ -2,10 +2,15 @@
 id: passage/muwatta-11-1416
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-11-1416.md}
 ---
-## Summary
-A report from Malik that he was told Sa'id ibn al-Musayyab disliked that a domestic animal be killed by the means by which game is killed, such as shooting and the like. {cite:muwatta-maruf-1997 p.635}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-11-sayd|the Muwatta, Book of Hunting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/said-ibn-al-musayyab|Sa'id ibn al-Musayyab]]. Built on in the chapters on [[practice/sayd|hunting]].
+## Summary
+Malik heard that Sa'id ibn al-Musayyib disliked that the human being was killed with the same method used to kill hunting by throwing and similar things. {cite:muwatta-maruf-1997 p.635}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-11-sayd|Al-Muwatta, Book of Hunting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]. And it is built on it in doors [[practice/sayd|sayd]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1416. {cite:muwatta-maruf-1997 1416} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1416}

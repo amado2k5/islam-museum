@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2114
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2114.md}
 ---
-## Summary
-Malik says: the sunna has been established for judging with an oath alongside one witness: the claimant swears with his witness and receives his right. If he refuses to swear, the defendant is made to swear; if he swears, that right falls from him; if he refuses to swear, the right is established against him for its claimant. {cite:muwatta-maruf-1997 p.264}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/shahada|testimony (shahada)]].
+## Summary
+Malik said: The Sunnah has passed in judging by oath with the single witness; the owner of the right swears with his witness and is entitled to his right. If he refuses to swear and refuses to swear, he swears what is required; if he swears, that right is forfeited from him. And if he refuses to swear, the right is established for the owner. {cite:muwatta-maruf-1997 p.264}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/shahada|The two certificates]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2114. {cite:muwatta-maruf-1997 2114} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2114}

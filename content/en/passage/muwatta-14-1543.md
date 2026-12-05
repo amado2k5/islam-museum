@@ -2,10 +2,15 @@
 id: passage/muwatta-14-1543
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-14-1543.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab, from Qabisa ibn Dhuayb, that a man asked Uthman ibn Affan about two sisters held in ownership, and whether they may be combined. Uthman said one verse makes them lawful and another forbids them, and that he did not like to do it. The man met one of the Companions of the Messenger and asked him; he said that if he had any authority and found someone doing it, he would make an example of him. Ibn Shihab thinks this was Ali ibn Abi Talib. {cite:muwatta-maruf-1997 p.45}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-14-nikah|the Muwatta, Book of Marriage]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/qabisa-ibn-dhuayb|Qabisa ibn Dhuayb al-Khuzai]], [[person/uthman-ibn-affan|Uthman ibn Affan]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]. Built on in the chapters on [[concept/nikah|marriage]].
+## Summary
+Malik narrates from Ibn Shihab from Qubaysa ibn Dhu'ayb that a man asked Uthman ibn Affan about the two sisters from the right owner, whether he should reconcile them. Uthman said: I permitted them by a verse and forbidden by a verse. As for me, I do not like to do that. The man went out and met a man from the companions of the Messenger of Allah and asked him, and he said, If I had any involvement in the matter, and then found someone who did, I would consider it a punishment. Ibn Shihab said: I see it as Ali ibn Abi Talib. {cite:muwatta-maruf-1997 p.45}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-14-nikah|Al-Muwatta, Book of Marriage]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/qabisa-ibn-dhuayb|Qubaysa bin Dhu'ayb bin Amr Al-Khuza'i]]، و [[person/uthman-ibn-affan|Othman bin Affan]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]. And it is built on it in doors [[concept/nikah|nikah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1543. {cite:muwatta-maruf-1997 1543} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1543}

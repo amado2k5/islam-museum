@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1794
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1794.md}
 ---
-## Summary
-Malik says: the agreed practice among us is that whoever buys a slave-girl who then becomes pregnant, or a slave whom he frees, or any matter that has passed beyond return, and a witness establishes that there was a defect in the slave at the time of sale, by confession or otherwise, then the slave or slave-girl is valued as she was on the day of purchase with that defect, and the difference between her value sound and her value with the defect is returned from the price. {cite:muwatta-maruf-1997 p.135}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/ayb|defects]].
+## Summary
+Malik said: The matter agreed upon in our view is that whoever buys a child and she becomes pregnant, or a slave and frees him, and every matter he entered into is missed so that he cannot return it. Thus, the evidence is established that the seller had a defect in it, or knew about it by admission or otherwise, then the slave or newborn is retained with the defect that was present on the day it was purchased. He must return from the price an amount between its correct value and its value, and that defect is there. {cite:muwatta-maruf-1997 p.135}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/ayb|ayb]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1794. {cite:muwatta-maruf-1997 1794} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1794}

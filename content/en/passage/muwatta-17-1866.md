@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1866
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1866.md}
 ---
-## Summary
-Malik transmits from Nafi that Hakim ibn Hizam bought food that Umar ibn al-Khattab had ordered for the people. Hakim sold the food before taking possession of it. When Umar heard of it, he returned it to him and said: do not sell food you have bought until you have taken possession of it. {cite:muwatta-maruf-1997 p.168}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/nafi-al-madani|Nafi al-Madani]], [[person/hakim-ibn-hizam|Hakim ibn Hizam]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[concept/bay|sale]].
+## Summary
+Malik narrates from Nafi' that Hakim ibn Hizam bought food that Umar ibn al-Khattab ordered for the people. Hakim sold the food before he could get enough of it. When Umar ibn al-Khattab heard this, he replied, saying: 'Do not sell food you bought until you have enough of it.' {cite:muwatta-maruf-1997 p.168}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/hakim-ibn-hizam|Hakim bin Hizam]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[concept/bay|bay]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1866. {cite:muwatta-maruf-1997 1866} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1866}

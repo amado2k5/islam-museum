@@ -2,10 +2,15 @@
 id: passage/muwatta-13-1479
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-13-1479.md}
 ---
-## Summary
-A report that Malik transmits from a trustworthy person he had, who heard Sa'id ibn al-Musayyab say: Umar ibn al-Khattab refused to let any of the non-Arabs inherit, except one born among the Arabs. {cite:muwatta-maruf-1997 p.23}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-13-faraid|the Muwatta, Book of Inheritance Shares]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/said-ibn-al-musayyab|Sa'id ibn al-Musayyab]] and [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[concept/faraid|inheritance shares]].
+## Summary
+Malik narrates from a trustworthy narrator that he heard Sa'id ibn al-Musayyib say that Abu Umar ibn al-Khattab should inherit from non-Arabs, except for someone born among the Arabs. {cite:muwatta-maruf-1997 p.23}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-13-faraid|Al-Muwatta', Book of Inheritance Laws]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[concept/faraid|faraid]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1479. {cite:muwatta-maruf-1997 1479} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1479}

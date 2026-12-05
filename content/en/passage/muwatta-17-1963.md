@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1963
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1963.md}
 ---
-## Summary
-Yahya transmits from Malik, from Abu al-Zinad, from Busr ibn Said, from Ubayd Abu Salih, client of al-Saffah, that he said: I sold cloth of mine to people of the house of Nakhla on a term, then I wanted to go to Kufa. They offered me to reduce some of the price for them, and to pay me in cash. I asked Zayd ibn Thabit about it, and he said: I do not order you to eat this or to make it your agent. {cite:muwatta-maruf-1997 p.204}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-al-zinad|Abd Allah ibn Dhakwan Abu al-Zinad]], [[person/busr-ibn-said|Busr ibn Said]], [[person/ubayd-abu-salih|Ubayd Abu Salih]], [[person/zayd-ibn-thabit|Zayd ibn Thabit]]. Built on in the chapters on [[concept/riba|riba]].
+## Summary
+Yahya narrates from Malik from Abu al-Zinad from Basr ibn Sa'id from Ubayd Abu Salih, the freedman of al-Saffah, that he said: I sold a ransom from the people of Dar Nakhlah for a while, then I wanted to go to Kufa, but they offered me to pay some of their price and to pay me back. I asked Zayd ibn Thabit about this, and he said: I do not order you to eat this nor entrust it to you. {cite:muwatta-maruf-1997 p.204}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/busr-ibn-said|busr ibn said]]، و [[person/ubayd-abu-salih|ubayd abu salih]]، و [[person/zayd-ibn-thabit|Zaid bin Thabit]]. And it is built on it in doors [[concept/riba|riba]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1963. {cite:muwatta-maruf-1997 1963} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1963}

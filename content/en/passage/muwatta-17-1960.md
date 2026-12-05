@@ -2,10 +2,15 @@
 id: passage/muwatta-17-1960
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-17-1960.md}
 ---
-## Summary
-Malik says it reached him that Abdullah ibn Masud used to narrate that the Messenger said: whenever two sales are concluded, the word is that of the seller, or they both return. The editor notes that Ibn Abd al-Barr said the report is preserved from Ibn Masud, and that it is, among the majority of scholars, a principle they have accepted; al-Tirmidhi called it mursal, and the editor knows of no sound chain for it. {cite:muwatta-maruf-1997 p.201}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-17-buyu|the Muwatta, Book of Sales]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abdullah-ibn-masud|Abdullah ibn Masud]]. Built on in the chapters on [[concept/bay|sale]].
+## Summary
+Malik said: It reached him that Abdullah ibn Mas'ud used to narrate that the Messenger of Allah said: Whatever they sell, they pledge, so the statement is what the seller said, or they are contradictory. The verifier mentions that Ibn Abd al-Barr said the hadith is preserved from Ibn Mas'ud, and that among the scholars there is an original accepted by him, and that al-Tirmidhi said it is mursal (mursal), and that as far as the verifier knows, there is no authentic chain of transmission for it. {cite:muwatta-maruf-1997 p.201} {cite:muwatta-maruf-1997 p.202}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Book of Sales]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abdullah-ibn-masud|Abdullah bin Masoud]]. And it is built on it in doors [[concept/bay|bay]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1960. {cite:muwatta-maruf-1997 1960} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1960}

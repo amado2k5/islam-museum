@@ -2,10 +2,15 @@
 id: passage/muwatta-10-1406
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-10-1406.md}
 ---
-## Summary
-A report that Malik transmits from Nafi' from a man of the Ansar, from Mu'adh ibn Sa'd or Sa'd ibn Mu'adh: a slave-girl of Ka'b ibn Malik was herding her sheep at Sal', and one sheep was struck. She reached it and slaughtered it with a stone. The Messenger of God was asked about it, and said there is no harm in it, eat it. {cite:muwatta-maruf-1997 p.631}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-10-dhaba-ih|the Muwatta, Book of Slaughtering]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/nafi-al-madani|Nafi' al-Madani]], [[person/kaab-ibn-malik|Ka'b ibn Malik al-Ansari]] and [[person/sad-ibn-muadh|Sa'd ibn Mu'adh]]. Built on in the chapters on [[practice/dhabh|slaughtering]].
+## Summary
+Malik narrates from Nafi' from a man from the Ansar from Mu'adh ibn Sa'd, or Sa'd ibn Mu'adh, that a slave girl of Ka'b ibn Malik was herding sheep with goods, and a sheep was struck by one of them. She caught up with it and fed it with a stone. The Messenger of Allah was asked about it, and he said there is no harm in her, so eat it. {cite:muwatta-maruf-1997 p.631}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-10-dhaba-ih|Al-Muwatta, Book of Sacrifices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/kaab-ibn-malik|Ka'b ibn Malik al-Ansari]]، و [[person/sad-ibn-muadh|Saad bin Muadh]]. And it is built on it in doors [[practice/dhabh|dhabh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1406. {cite:muwatta-maruf-1997 1406} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1406}
