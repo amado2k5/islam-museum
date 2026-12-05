@@ -2,23 +2,23 @@
 id: person/ali-shaheed-muhammad
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-shaheed-muhammad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/ali-shaheed-muhammad.md}
 ---
 ## Résumé
-Ali Shahid Mohammed est un arrangeur, producteur et bassiste américain de musique hip-hop, né à Brooklyn, New York, le 11 août 1970, et connu comme membre du groupe 'A Tribe Cold Quest'. {cite:wikipedia-ali-shaheed-muhammad-en} Il est également membre du groupe R&B Lucy Pearl et s'est fait connaître ces dernières années pour ses collaborations jazz avec le producteur Adrian Young. {cite:wikipedia-ali-shaheed-muhammad-en} Son article en anglais indique qu'il est musulman ; il n'existe aucun article en arabe ou ourdou pour lui. {cite:wikipedia-ali-shaheed-muhammad-en}
+Ali Shaheed Muhammad, né à Brooklyn, New York, le 11 août 1970, est un DJ hip-hop, producteur de disques, rappeur et bassiste américain, surtout connu comme membre de A Tribe Called Quest. {cite:wikipedia-ali-shaheed-muhammad-en} Il a également été membre du supergroupe R&B Lucy Pearl et, ces dernières années, s'est fait connaître pour ses collaborations jazz avec le producteur Adrian Younge. {cite:wikipedia-ali-shaheed-muhammad-en} L'article indique qu'il est musulman. {cite:wikipedia-ali-shaheed-muhammad-en}
 
 ## Carrière
-Mohammed est né à Brooklyn et a grandi dans le quartier de Bedford-Stuyvesant ; il a commencé à composer de la musique à l'âge de huit ans et à programmer de la musique à treize ans. {cite:wikipedia-ali-shaheed-muhammad-en} Q-Tip s'est inscrit au lycée Maury Bergtrom à Manhattan, et en 1985 ils ont commencé à enregistrer ensemble des spectacles expérimentaux et ont formé le groupe « A Tribe Cold Quest », qui a sorti cinq albums studio de 1990 à 1998, puis enfin un album en 2016. {cite:wikipedia-ali-shaheed-muhammad-en} Après la séparation du groupe, Lucy Pearl a formé un groupe avec Dawn Robinson et Rafael Siddique, a sorti un album ensemble en 2000, puis a sorti son premier album solo, « Martyr of God and Stereotypes », le 12 octobre 2004. {cite:wikipedia-ali-shaheed-muhammad-en} En 2013, il a déménagé à Los Angeles pour travailler avec Adrian Young ; ensemble, ils ont produit la musique pour les saisons de la série « Luke Cage » et la tournée « Midnight Hour ». En 2020, ils ont sorti la série d'albums « Jazz Is Dead » avec des partenaires tels que Roy Ayers, Marcus Valle, Gary Bartz et Mohammed, le bassiste principal du projet. {cite:wikipedia-ali-shaheed-muhammad-en}
+Muhammad est né à Brooklyn et a grandi dans le quartier de Bedford-Stuyvesant ; il a commencé à faire du DJ à l'âge de huit ans et à programmer de la musique à treize ans. {cite:wikipedia-ali-shaheed-muhammad-en} Il s'est lié d'amitié avec Q-Tip au lycée Murry Bergtraum à Manhattan, et en 1985 ils ont commencé à enregistrer des démos ensemble et ont formé A Tribe Called Quest, qui a sorti cinq albums studio de 1990 à 1998 et un dernier album en 2016. {cite:wikipedia-ali-shaheed-muhammad-en} Après la dissolution du groupe, il a formé Lucy Pearl avec Dawn Robinson et Raphael Saadiq, sortant un album en 2000, puis son premier album solo, Shaheedullah and Stereotypes, le 12 octobre 2004. {cite:wikipedia-ali-shaheed-muhammad-en} En 2013, il a déménagé à Los Angeles pour travailler avec Adrian Younge ; ensemble, ils ont coproduit les bandes originales des deux saisons de la série télévisée Luke Cage, ont tourné sous le nom de Midnight Hour, et en 2020 ont lancé la série d'albums Jazz Is Dead avec des partenaires tels que Roy Ayers, Marcos Valle et Gary Bartz, avec Muhammad comme bassiste principal du projet. {cite:wikipedia-ali-shaheed-muhammad-en}
 
 ## Œuvres
-Parmi ses œuvres figurent l'album 'A Tribe Cold Quest' (1990–1998 ; dernier album 2016), l'album 'Lucy Pearl' (2000) avec son groupe, l'album solo 'Martyr of God and Stereotypes' (2004), la musique pour la série 'Luke Cage' avec Adrian Young, et la série 'Jazz Dead' depuis 2020. {cite:wikipedia-ali-shaheed-muhammad-en}
+Parmi ses œuvres figurent les albums A Tribe Called Quest (1990–1998 ; dernier album en 2016), Lucy Pearl (2000) avec Lucy Pearl, son album solo Shaheedullah and Stereotypes (2004), les bandes originales de Luke Cage avec Adrian Younge, et la série Jazz Is Dead de 2020. {cite:wikipedia-ali-shaheed-muhammad-en}
 
-## Position et critiques
-Cette section doit être lue comme une présentation de diverses positions citées dans des sources, et non comme un jugement du musée.
+## Positions et critiques
+Cette section expose différentes positions telles qu'elles sont rapportées dans les sources. Ce n'est pas un verdict du musée.
 
-**Sa foi évoquée par des sources.** L'article en anglais affirme dans une phrase, à la fin de la section sur son éducation, que « Muhammad Muslim », citant une page de forum dont le lien est morte, le classe comme « une personne convertie à l'islam » et « un musulman afro-américain ». {cite:wikipedia-ali-shaheed-muhammad-en} Wikidata est suffisante avec la valeur générale de « l'islam ». {cite:wikidata-ali-shaheed-muhammad} Aucune source ne mentionne sa faculté de droit ; par conséquent, son credo est mentionné dans ses archives comme « inconnu », avec un témoignage attesté tel qu'indiqué. {cite:wikipedia-ali-shaheed-muhammad-en}
+**Sa foi, comme le disent les sources.** L'article affirme en une seule phrase, à la fin de sa section sur la jeunesse, que « Muhammad est musulman », citant une page de forum désormais un lien morte, et le classe dans les catégories Convertis à l'islam et Musulmans afro-américains. {cite:wikipedia-ali-shaheed-muhammad-en} Wikidata ne donne l'islam que de manière générique. {cite:wikidata-ali-shaheed-muhammad} Aucune source ne mentionne une école juridique pour lui, et il n'existe aucun article en arabe ou en ourdou ; son récit laisse donc sa foi inconnue, l'attestation étant consignée mot pour mot. {cite:wikipedia-ali-shaheed-muhammad-en}
 
-## Références
-- Les entités sources mentionnées ci-dessus sont listées dans `data/source/`.
-- Cette révision de l'article doit être datée et citer la source qui a modifié chaque incident.
+## Sources
+- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
+- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.

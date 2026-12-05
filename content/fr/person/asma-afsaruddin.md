@@ -2,17 +2,17 @@
 id: person/asma-afsaruddin
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/asma-afsaruddin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/asma-afsaruddin.md}
 ---
 ## Résumé
-Asma Afsaruddin (née en 1958) est une chercheuse américaine en études islamiques et professeure de langues et cultures du Moyen-Orient à l'Université de l'Indiana à Bloomington. {cite:wikipedia-asma-afsaruddin-en} {cite:wikidata-asma-afsaruddin}
+Asma Afsaruddin (née en 1958) est une érudite américaine en études islamiques et professeure au département des langues et cultures du Proche-Orient — aujourd'hui Langues et cultures du Moyen-Orient — à l'Université de l'Indiana à Bloomington. {cite:wikipedia-asma-afsaruddin-en} {cite:wikidata-asma-afsaruddin}
 
 ## Éducation et carrière
-Elle a obtenu son doctorat à l'Université Johns Hopkins en 1993, a enseigné à Harvard et Johns Hopkins, puis est devenue professeure associée d'arabes et d'études islamiques à l'Université de Notre Dame avant de s'installer dans l'Indiana. Ses spécialisations : pensée religieuse et politique dans l'islam, textes islamiques anciens (le Coran et les Hadiths) et études de genre. Elle dirige le conseil d'administration du Centre d'études sur l'islam et la démocratie et a été nommée boursière Carnegie en 2005. {cite:wikipedia-asma-afsaruddin-en}
+Elle a obtenu son doctorat à l'Université Johns Hopkins en 1993. Elle a auparavant enseigné à l'Université Harvard et à Johns Hopkins, et a été professeure associée d'études arabes et islamiques à l'Université de Notre Dame avant de s'installer dans l'Indiana. Ses spécialisations portent sur la pensée religieuse et politique de l'islam, les textes islamiques principaux (Coran et hadith) et les études de genre. Elle a siégé au comité de rédaction du Bulletin of the Middle East Studies Association, édité pour la Routledge Encyclopedia of Medieval Islamic Civilization, a été consultante pour The Oxford Dictionary of Islam (2002), présidé le conseil d'administration du Center for the Study of Islam and Democracy, et a été nommée boursière Carnegie en 2005. {cite:wikipedia-asma-afsaruddin-en}
 
-## Œuvres et récompenses
-Di antara bukunya adalah : « The Early Muslims : History and Memory » (2008), « Striving in the Way of God : Jihad and Martyrdom in Islamic Thought » (2013), « Contemporary Issues in Islam » (2015), et « Jihad : What Everyone Needs to Know » (2022). Pada tahun 2015, Président Iran Hassan Rouhani menganugerahinya International Book Award untuk buku « Striving in the Way of God. » {cite:wikipedia-asma-afsaruddin-en}
+## Œuvres et distinctions
+Parmi ses livres figurent Excellence and Precedence, The First Muslims : History and Memory (2008), Striving in the Path of God : Jihad and Martyrdom in Islamic Thought (2013), Contemporary Issues in Islam (2015) et Jihad : What Everyone Needs to Know (2022). En 2015, le président iranien Hassan Rouhani lui a décerné le Jayezeh Jahani (Prix mondial du livre) pour Strive in the Path of God ; le livre a également été finaliste du British-Kuwait Friendship Society Book Prize en 2014. {cite:wikipedia-asma-afsaruddin-en}
 
-## Références
-- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
+## Sources
+- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.

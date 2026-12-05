@@ -2,14 +2,14 @@
 id: person/al-muqallad-ibn-al-musayyib
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-muqallad-ibn-al-musayyib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/al-muqallad-ibn-al-musayyib.md}
 ---
 ## Vue d'ensemble
-Al-Muqallad bin Al-Musayyib Al-Aqili, surnommé Hussam al-Dawla, était un prince originaire de [[group/banu-uqayl|Bani Aqil]] qui gouverne Mossoul à l'intérieur [[polity/uqaylid-dynasty|État d'Al-Aqiliyya]]. Et il y parvint [[person/muhammad-ibn-al-musayyib|Mohammed bin Al-Musayyib]] Et son père [[person/qarwash-ibn-al-muqallad|Qirouach]]. {cite:tarikh-ibn-khaldun-ibar}
+Al-Muqallad ibn al-Musayyib al-Uqayli, titré Husam al-Dawla, un émir originaire de la [[group/banu-uqayl|Banu Uqayl]] qui gouverna Mossoul au sein de la [[polity/uqaylid-dynasty|État d'Uqaylid]]. Il a réussi [[person/muhammad-ibn-al-musayyib|Muhammad ibn al-Musayyib]] et fut le père de [[person/qarwash-ibn-al-muqallad|Qirwash]]. {cite:tarikh-ibn-khaldun-ibar}
 
 ## Mossoul
-Ibn Khaldun raconta qu'il captura Al-Daylam à Mossoul et écrivit une lettre à Baha al-Dawla promettant de garantir la ville par un paiement de deux millions de dirhams par an, et il prit la ville. Puis le calife al-Qadir Billah s'assit avec lui, lui donna le titre de Hussam al-Dawla, et lui donna Mossoul, al-Kufa, le palais et deux mosquées. {cite:tarikh-ibn-khaldun-ibar}
+Ibn Khaldun raconte qu'il conquit le Daylam à Mossoul, et écrivit à Baha al-Dawla s'engageant à garantir la ville pour deux millions de dirhams par an, et il en prit possession. Puis le calife al-Qadir billah s'assit pour lui, lui donna le titre de Husam al-Dawla, lui attribuant Mossoul, Koufa, al-Qasr et les deux mosquées. {cite:tarikh-ibn-khaldun-ibar}
 
-## Daqouqa et son frère Ali
-Il s'empara de Duqouqa alors qu'elle avait auparavant appartenu aux chrétiens. Il captura et emprisonna son frère Ali, et une réconciliation eut lieu entre eux. {cite:tarikh-ibn-khaldun-ibar}
+## Daquqa et son frère Ali
+Il prit Daquqa après qu'elle ait appartenu aux chrétiens. Il captura son frère Ali et l'emprisonna, puis une réconciliation eut lieu entre eux. {cite:tarikh-ibn-khaldun-ibar}

@@ -2,22 +2,22 @@
 id: person/ata-ibn-yasar
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ata-ibn-yasar.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/ata-ibn-yasar.md}
 ---
-## Résumé
-Ata ibn Yasar al-Madani, qui était imam, juriste et prédicateur, une autorité digne de confiance et d'autorité ; il a raconté des témoignages d'Abu Ayyub, Zayd, Aisha, Abu Huraira, Usama ibn Zayd et d'autres. Zayd ibn Aslam, Safwan ibn Sulaym, Amr ibn Dinar et un groupe de personnes ont raconté son histoire. Il mourut en 103 H. {cite:siyar-alam-nubala-ideas-house p.2692}
+## Vue d'ensemble
+'Ata' ibn Yasar de Médine, imam, juriste, prédicateur et admonestateur, précis et autoritaire, de grande réputation ; il a raconté Abu Ayyub, Zayd, 'A'isha, Abu Hurayra, Usama ibn Zayd et d'autres, tandis que Zayd ibn Aslam, Safwan ibn Sulaym, 'Amr ibn Dinar et d'autres en ont raconté des histoires. Il mourut en 103 H. {cite:siyar-alam-nubala-ideas-house p.2692}
 
-## Sa biographie dans Taqrib al-Tahdhib
-Ibn Hajar dit : Ata ibn Yasar al-Hilali, Abu Muhammad al-Madani, ancien Maymunah : digne de confiance et vertueux, prédicateur et adorateur dès son plus jeune âge, mourut en l'an quatre-vingt-quatorze, et on raconte plus tard {cite:taqrib-al-tahdhib p.431}. Dans Kashif al-Dhahabi, il est inclus dans l'édition : Il raconta à partir de ses anciennes épouses, Abu ibn Ka'b, Abu Dharr et Zayd ibn Thabit. Zayd ibn Aslam, Sharik ibn Abi Nimr et Khalq ont raconté à partir de lui. Il fut parmi leurs grands disciples et érudits, et mourut en 103 H. {cite:taqrib-al-tahdhib p.431}.
+## Son entrée à Taqrib al-Tahdhib
+Ibn Hajar écrit : « Ata » ibn Yasar al-Hilali, Abu Muhammad de Médine, mawla de Maymuna — digne de confiance et d'excellent, homme d'exhortations et de culte, de la jeune seconde couche ; il mourut en 94 H, bien que certains disent plus tard {cite:taqrib-al-tahdhib p.431}. Le matériel kashif al-Dhahabi intégré dans cette édition ajoute : il a raconté sa mécène Maymuna, Ubayy ibn Ka'b, Abu Dharr et Zayd ibn Thabit ; Zayd ibn Aslam, Sharik ibn Abi Namir et d'autres ont raconté de lui ; il fut l'un des successeurs les plus anciens et les plus érudits, et il mourut en 103 H {cite:taqrib-al-tahdhib p.431}.
 
-## Différends concernant son audition
-Ibn Hajar rapporta dans son commentaire qu'Abu Zur'ah déclara ne rien avoir entendu d'Umar, et qu'Abu Hatim déclara ne pas avoir eu de nouvelles d'Abu Mas'ud al-Badri ni d'Abdullah ibn Mas'ud, et qu'al-Bukhari n'était pas d'accord et confirma l'existence d'un procès émanant d'Ibn Mas'ud {cite:taqrib-al-tahdhib p.431}.
+## Un différend concernant son audience
+Dans ce commentaire, Ibn Hajar rapporte qu'Abu Zur'a a déclaré n'avoir rien entendu d'Umar, qu'Abu Hatim a dit ne rien avoir entendu d'Abu Mas'ud al-Badri ni d'Abd Allah ibn Mas'ud, et qu'al-Bukhari n'était pas d'accord, affirmant qu'il avait entendu Ibn Mas'ud {cite:taqrib-al-tahdhib p.431}.
 
-## Pour les jeunes visiteurs
-Ata ibn Yasar fut l'un des érudits de Médine issus de la génération des Tabi'in. Il était l'ancienne Maymunah, l'épouse du Prophète, connue pour son culte et sa prédication fréquente, ainsi que pour narrer des hadiths d'un groupe de compagnons. Il mourut vers l'an cent AH {cite:taqrib-al-tahdhib p.431}.
+## Pour les visiteurs plus jeunes
+'Ata' ibn Yasar fut l'un des érudits de Medina dans la génération qui suivit les Compagnons. Il était la mawla de Maymuna, l'épouse du Prophète, connue pour son culte et ses exhortations ; il narra les hadiths d'un groupe de Compagnons et mourut vers l'an 100 de l'ère Hijra {cite:taqrib-al-tahdhib p.431}.
 
-## Note aux chercheurs
-- Taqrib al-Tahdhib, biographie 4605 (Book Collection Survey, p. 431).
-- Au moment de sa mort : « Il mourut en l'an quatre-vingt-quatorze, et certains disent après cela » dans les textes d'Al-Taqrib, Kashif al-Dhahabi et Siyar A'lam al-Nubala à la p. 103. Dans le résumé du musée sur Muruj al-Dhahab, il est indiqué qu'il mourut à l'âge de quatre-vingt-quatre ans ; le différend est enregistré et non résolu.
-- « Parmi les plus jeunes que les seconds » est une catégorie approximative, désignant les jeunes adeptes des partisans ou les anciens vétérans.
+## Notes pour les chercheurs
+- Taqrib al-Tahdhib, entrée 4605 (Majmu'at al-kutub scan, p. 431).
+- À sa mort : « 94 H, bien que certains disent plus tard » dans le texte de Taqrib ; Kashif al-Dhahabi et Siyar A'lam al-Nubala' donnent 103 ; le résumé du musée, de Muruj al-Dhahab, indique qu'il est mort à quatre-vingt-quatre ans — la divergence est enregistrée et non résolue.
+- « De la seconde couche plus jeune » est la notation qu'al-Taqrib fait pour sa génération.

@@ -2,14 +2,14 @@
 id: person/atika-bint-abd-al-muttalib
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/atika-bint-abd-al-muttalib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/atika-bint-abd-al-muttalib.md}
 ---
 
 ## Résumé
-[[person/atika-bint-abd-al-muttalib|Attique]] Criminel [[person/abd-al-muttalib|Abd El, Muttalib]], tante [[person/muhammad|Le Prophète]]; Elle était l'épouse d'Abu Umayyah ibn al-Mughira, le père de [[person/umm-salama|A Salama]] l'épouse du Prophète, et elle donna naissance à Abdallah, un parent, et d'autres {cite:ibn-hajar-isaba p. 1921}.
+[[person/atika-bint-abd-al-muttalib|Atika]] bint [[person/abd-al-muttalib|Abd al-Muttalib]], tante de [[person/muhammad|le Prophète]]; elle était l'épouse d'Abu Umayya ibn al-Mughira, père de [[person/umm-salama|« Oh mon dieu.]] l'épouse du Prophète, et lui donna Abdallah et Qurayba, entre autres {cite:ibn-hajar-isaba p. 1921}.
 
-## Rêves avant Badr
-Ibn Ishaq raconta dans sa biographie qu'Atiqa, trois nuits avant l'arrivée de Damdam ibn Amr, rapporta d'Abu Sufyan qu'un homme sur le dos d'un chameau se tenait à côté du chameau en criant : « Sors, ô maison des traîtres, à ta mort au combat en trois parties ! » Dans son rêve, il prit une pierre et la lança du sommet de la montagne, qui fut brisée — il ne restait ni maison ni demeure Quraysh, mais certains y entrèrent {cite:ibn-hajar-isaba p. 1921}. Dans l'histoire, Abu Jahl réprimande Abbas ; puis Damdam arrive avec l'esprit de Quraysh et ils partent vers [[event/battle-of-badr|Badr]] {cite:ibn-hajar-isaba p. 1921}.
+## Le rêve avant Badr
+Ibn Ishaq raconte dans la Sira qu'Atika a vu, trois nuits avant l'arrivée de Damdam ibn Amr avec la nouvelle d'Abu Sufyan, un homme sur un chameau qui se tenait à al-Abtah en criant : « Avance, maison de la trahison, à vos morts au combat dans trois ! » Et dans son rêve, il prit une pierre, la lança du sommet de la montagne et elle se brisa — il ne resta ni maison ni demeure de Quraysh, mais une partie y entra {cite:ibn-hajar-isaba p. 1921}. Dans l'histoire, il y a la réprimande d'Abu Jahl envers al-Abbas ; puis Damdam est venu réveiller Quraysh, et ils sont sortis pour [[event/battle-of-badr|Badr]] {cite:ibn-hajar-isaba p. 1921}.
 
-## Es-tu devenu musulman ?
+## Est-elle devenue musulmane ?

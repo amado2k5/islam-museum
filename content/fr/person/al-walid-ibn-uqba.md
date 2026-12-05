@@ -2,27 +2,27 @@
 id: person/al-walid-ibn-uqba
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-walid-ibn-uqba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/al-walid-ibn-uqba.md}
 ---
 
 ## Résumé
-[[person/al-walid-ibn-uqba|Al-Walid ibn Uqbah]] ibn Abi Mu'ayt al-Umayyad, surnommé Abu Wahb, et il était le « frère de [[person/uthman-ibn-affan|Othman bin Affan]] à sa mère », leur mère Arwa bint Kariz {cite:ibn-hajar-isaba p.1570}. et sa sœur [[person/umm-kulthum-bint-uqba|um Kulthum bint Uqba]] {cite:ibn-hajar-isaba p.1571}.
+[[person/al-walid-ibn-uqba|Al-Walid ibn Uqba]] ibn Abi Mu'ayt al-Umawi, kunya Abu Wahb ; « frère de [[person/uthman-ibn-affan|Uthman ibn Affan]] par sa mère », leur mère Arwa bint Kurayz {cite:ibn-hajar-isaba p. 1570}. Sa sœur était [[person/umm-kulthum-bint-uqba|um Kulthum bint Uqba]] {cite:ibn-hajar-isaba p. 1571}.
 
-## Son père et l'islam
-Ibn Hajar mentionna que son père Uqbah mourut en patience après la bataille de Badr après avoir été capturé là-bas, et que le Prophète ordonna son assassinat, et il dit : Ô Muhammad, qui soutiens les filles ? Il répondit : « Feu. » {cite:ibn-hajar-isaba p.1570}. Alwaleed et son frère Amara se convertirent à l'islam le jour de la conquête. {cite:ibn-hajar-isaba p.1570}.
+## Son père et son islam
+Ibn Hajar mentionne que son père Uqba fut tué en captivité après la bataille de Badr, ayant été capturé là-bas, le Prophète ordonnant son assassinat ; il avait dit « Muhammad, qui sera pour les petits ? » et il reçut la réponse : « le Feu » {cite:ibn-hajar-isaba p. 1570}. Al-Walid et son frère Umara devinrent musulmans le jour de la conquête {cite:ibn-hajar-isaba p. 1570}.
 
-## Versets qui lui sont associés
-On dit que j'y suis descendu. [[passage/quran-49-6|Chambre 6]] {cite:ibn-hajar-isaba p.1570}.
+## Le verset qui lui est attribué
+On dit [[passage/quran-49-6|al-Hujurat 6]] descendit autour de lui {cite:ibn-hajar-isaba p. 1570}.
 
-## Kufa Province
-Al-Walid a grandi sous la direction d'Uthman jusqu'à ce qu'il nomme son gouverneur [[place/kufa|Kufa]] Après le renvoi de Sa'd ibn Abi Waqqas, « le peuple accordait une grande valeur à cela. » Il était courageux, poétique et noble. Mus'ab al-Zubayri déclara : Il était parmi les Quraysh et leurs secrets {cite:ibn-hajar-isaba p.1571}. Khalifa déclara : Son mandat à Koufa fut la vingt-cinquième année, il envahit l'Azerbaïdjan en vingt-huitième année, il était le chef du peuple, et il fut limogé en vingt-neuvième année {cite:ibn-hajar-isaba p.1571}.
+## Le gouvernorat de Kufa
+Al-Walid grandit sous la garde d'Uthman jusqu'à ce que, nommé calife, Uthman le nomme à la tête [[place/kufa|Kufa]] après avoir limogé Sa'd ibn Abi Waqqas — « et le peuple trouva cette tombe ». Il était courageux, poète, généreux ; Mus'ab al-Zubayri déclara qu'il faisait partie des hommes et chefs de Quraysh {cite:ibn-hajar-isaba p. 1571}. Khalifa a déclaré que son mandat de gouverneur de Koufa est arrivé en vingt-cinquième an ; il a mené un raid en Azerbaïdjan en vingt-huit ans en tant que commandant du peuple et a été démis de ses fonctions en vingt-neuvième an {cite:ibn-hajar-isaba p. 1571}.
 
-## L'histoire de son isolement
-Ibn Hajar a dit que l'histoire de lui priant avec les gens à l'aube pendant quatre jours en état d'ivresse est « célèbre et racontée », et que l'histoire de son renvoi après qu'il a été prouvé qu'il avait consommé de l'alcool est également largement connue et racontée dans deux Sahihs, et qu'Uthman l'a limogé après qu'il eut été fouetté et nommé gouverneur de Koufa par Sa'id ibn al-As {cite:ibn-hajar-isaba p.1571}. On raconte que certains habitants de Koufa devinrent fanatiques à son sujet et témoignèrent injustement contre lui. Cela fut raconté par al-Tabari et critiqué par Ibn Abd al-Barr {cite:ibn-hajar-isaba p.1571}.
+## Son renvoi
+Ibn Hajar dit que l'histoire de son conduite de la prière de l'aube, quatre rak'as, alors qu'il était ivre, est « bien connue et consignée », et l'histoire de son renvoi une fois que la consommation de vin fut établie sur lui est également bien connue et consignée dans les deux Sahihs ; Uthman le congédia après sa flagellation et nomma Sa'id ibn al-As au commandement de Kufa {cite:ibn-hajar-isaba p. 1571}. On dit que certains membres de Koufa ont porté de faux témoignages contre lui par partisanat — raconté par al-Tabari et rejeté par Ibn Abd al-Barr {cite:ibn-hajar-isaba p. 1571}.
 
-## La sédition et son dernier commerce
-Lorsque Uthman fut tué, Al-Walid se retira de l'incitation et ne témoigna ni auprès d'Ali ni d'autres, mais incita Muawiya à combattre Ali avec ses livres et ses poèmes, et il resta à Raqqa jusqu'à sa mort {cite:ibn-hajar-isaba p.1571}. Abu 'Uruba al-Harrani déclara : Il mourut pendant le califat de Muawiyah {cite:ibn-hajar-isaba p.1571}. Il narra le Prophète, l'Uthman et d'autres, ainsi que le Prophète de Haritha ibn Mudhrib, al-Sha'bi, Abu Musa al-Hamdani et d'autres {cite:ibn-hajar-isaba p.1571}.
+## Le conflit et sa fin
+Lorsque Uthman fut tué, al-Walid resta à l'écart des conflits, ne voyant ni le camp d'Ali ni celui d'un autre — bien qu'il ait incité Mu'awiya à combattre Ali par ses lettres et sa poésie — et demeura à al-Raqqa jusqu'à sa mort {cite:ibn-hajar-isaba p. 1571}. Abu Uruba al-Harrani a déclaré qu'il était mort dans le califat de Mu'awiya {cite:ibn-hajar-isaba p. 1571}. Il rapporta à partir du Prophète, d'Uthman et d'autres ; de lui rapportent Haritha ibn Mudarrib, al-Sha'bi, Abu Musa al-Hamdani et d'autres {cite:ibn-hajar-isaba p. 1571}.
 
 ## Pour la vérification
-C'est une entrée controversée (la révélation du vers de la pièce, l'histoire de la consommation d'alcool et de son isolement), et nécessite une seconde révision des références dans l'exégèse ainsi que des références à l'histoire d'Uthman avant sa promotion ; le musée n'exprime pas de jugement sur cet homme.
+Cette entrée est contestée (la descente des vers d'al-Hujurat, l'histoire du vin et son rejet) et nécessite une seconde critique à l'encontre d'une référence à un tafsir et à une référence à l'histoire d'Uthman avant toute promotion ; le musée ne rend aucun verdict sur l'homme avec sa propre voix.

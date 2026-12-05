@@ -2,24 +2,23 @@
 id: person/al-nadr-ibn-al-harith
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-nadr-ibn-al-harith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/al-nadr-ibn-al-harith.md}
 ---
 
-## Aperçu
-Al-Nadr ibn al-Harith Qurashi se rendit à al-Hirah et revint avec des nouvelles concernant les Perses parmi les rois — racontant son histoire en échange de la lecture par le Prophète. Il fut capturé à Badr et exécuté sur le chemin du retour.
+## En bref
+Al-Nadr ibn al-Harith était un Qurashi qui se rendit à al-Hira et revint avec des récits sur les rois perses. Il proposa son récit en guise de récitation du Prophète. Il fut capturé à Badr et exécuté sur le chemin du retour.
 
 ## Vie
-Là où le Prophète parlait autrefois, Al-Nadr racontait que la secte perse — Rostam et Isfandiyar — tenait un concile quraysh. L'héritage de l'interprétation relie son nom à des versets sur ceux qui achètent des « absurdités » pour induire en erreur {cite:ibn-ishaq-guillaume}.
+Partout où le Prophète récitait, al-Nadr racontait les cycles perses de Rustam et Isfandiyar, pour organiser les rassemblements de Quraysh. La tradition exégégique relie son nom aux versets coraniques sur une personne qui achète des discours divertissants afin d'écarter les autres du chemin de Dieu. {cite:ibn-ishaq-guillaume}
 
-À Badr, il combattit aux côtés de La Mecque et fut capturé ; et [[person/uqba-ibn-abi-muayt|Uqbah ibn Abi Mu'ayt]] Il fut l'un des deux prisonniers exécutés à son retour — le récit mentionne la moquerie sunnite à son encontre par ordre du Prophète {cite:ibn-ishaq-guillaume} {cite:watt-1953-mecca}.
+À Badr, il combattit dans les rangs de La Mecque et fut fait prisonnier. Comme [[person/uqba-ibn-abi-muayt|Uqba ibn Abi Mu'ayt]], il fut l'un des deux captifs exécutés lors du voyage de retour. Le récit dit que cela fut sur ordre du Prophète, en raison de ses années de moqueries. {cite:ibn-ishaq-guillaume} {cite:watt-1953-mecca}
 
-## Impact
-Il est un conteur rival : deux hommes racontent des histoires d'îles sur le même marché, jusqu'à ce qu'un combat soit décidé entre eux. Cette exposition présente son sort sans commentaire — la première guerre se déroule avec des mots avant un effusion de sang entre eux.
+## Héritage
+Il est le conteur rival : deux hommes racontant les récits de la péninsule sur le même marché, jusqu'à ce que le concours entre eux soit décidé. L'exposition présente son sort sans commentaire. La première guerre fut menée par la parole avant d'être menée par le sang.
+
+## Le défi des récits persans (The Sealed Nectar p.84)
+Le livre indique qu'al-Nadr ibn al-Harith tenta de contredire le Coran par des légendes perses. Chaque fois que le Prophète s'asseyait pour rappeler Dieu aux gens, al-Nadr s'asseyait derrière lui et leur parlait des rois de Perse, Rustam et Isfandiyar. Il aurait dit que le discours de Muhammad n'était pas meilleur que le sien. {cite:mubarakpuri-raheeq p.83} {cite:mubarakpuri-raheeq p.84} {cite:ibn-hisham-sira 1/299-300}
 
 ## Pour les jeunes visiteurs
-Al-Nadr raconta les aventures des Perses, en concurrence avec les lectures du Prophète. Après la bataille, il devint l'un des deux seuls captifs à ne pas être sauvés.
-
-
-## Dans le défi du Coran avec l'histoire du cheval (Al-Raheeq Al-Khamtum, p. 84)
-Le livre mentionne qu'Al-Nadr ibn Al-Harith tenta de s'opposer au Coran avec des légendes perses. Lorsque le Prophète s'asseyait, il rappelait au peuple Dieu derrière lui, Al-Nadr parlait des rois perses, Rustam et Isfandiyar, en disant : Par Allah, Muhammad n'a pas de meilleurs mots que moi. {cite:mubarakpuri-raheeq p.83} {cite:mubarakpuri-raheeq p.84} {cite:ibn-hisham-sira 1/299-300}.
+Al-Nadr raconta des histoires d'aventures perses, en concurrence avec la récitation du Prophète. Après la bataille, il fut l'un des deux prisonniers qui ne furent pas épargnés.
