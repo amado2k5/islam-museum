@@ -19,3 +19,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مواطن البحث
 الممتلكات التي تم العثور عليها تعالج تحت تصنيف «لقطة» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11670}.
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «عفاص»، وتصنفه تحت «أخرى». وتترجم عنوانه إلى الإندونيسية «Kantong». {cite:terminologyenc 5109}

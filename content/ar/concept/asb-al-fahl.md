@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مواطن البحث
 يتم التعامل مع التوظيف تحت «الاجرة» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11602}.
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «عسب الفحل»، وتصنفه تحت «الفقه وأصوله، ثم فقه المعاملات، ثم الإجارة». وتترجم عنوانه إلى الإنجليزية «Male animal rented for mating»، وإلى الأردية «سانڈ کو اس کی مادہ پر چڑھانا، سانڈ کا مادہ منویہ۔»، وإلى الفرنسية «Animal reproducteur / Étalon»، وإلى الإسبانية «Animal semental»، وإلى الإندونيسية «Mengawinkan pejantan». {cite:terminologyenc 64585}

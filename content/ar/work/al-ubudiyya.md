@@ -28,3 +28,6 @@ provenance: { generated_by: "Claude Code (OCR-harvest worker C)", model: claude-
 
 ## مكانه
 يجمع الجواب بين باب التوحيد وباب السلوك: فالعبادة عنده تشمل الشرائع الظاهرة وأعمال القلوب معاً، والعبودية لا يرتفع عنها أحد من الخلق. {cite:majmu-fatawa-qasim-v10 p. 149} {cite:majmu-fatawa-qasim-v10 p. 176}
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «عبودية»، وتصنفه تحت «العقيدة، ثم الإيمان بالله عز وجل، ثم توحيد الألوهية». وتترجم عنوانه إلى الإنجليزية «Servitude»، وإلى الأردية «عبودیت»، وإلى الفرنسية «Servitude»، وإلى الإسبانية «Al-‘ubudiah (adoración, veneración, devoción, culto, servilismo)»، وإلى الإندونيسية «Penghambaan». {cite:terminologyenc 15009}

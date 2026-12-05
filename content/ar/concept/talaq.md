@@ -27,3 +27,6 @@ translators: []
 
 ## في برنامج الشعراوي «لقاء الإيمان»
 في الحلقة الثالثة عشرة من [[work/likaa-al-iman|لقاء الإيمان]] يُسأل [[person/muhammad-mutawalli-al-shaarawi|الشعراوي]] عن زوج يهدد زوجته دائماً بأن يذهب بها إلى بيت أبيها. {cite:assabile-muhammad-metwally-al-shaarawy likaa-al-iman/ep13 00:06:00} فيقول إنه لا طلاق في هذا الكلام لأنه ليس فيه لفظ الطلاق: فإن أراد به التهديد لم يقع طلاق، وإن أراد به البينونة كان طلاقاً بائناً لا تحل له بعده إلا بعقد جديد. {cite:assabile-muhammad-metwally-al-shaarawy likaa-al-iman/ep13 00:07:00} ويقسم الطلاق قسمين: صريح يأتي بمادة الطاء واللام والقاف، كقوله «أنتِ طالق» و«مطلقة»، وكناية تُفهم منها رغبته عنها كالمثال المذكور. {cite:assabile-muhammad-metwally-al-shaarawy likaa-al-iman/ep13 00:07:00} {cite:assabile-muhammad-metwally-al-shaarawy likaa-al-iman/ep13 00:07:30}
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «طلاق»، وتصنفه تحت «الفقه وأصوله، ثم فقه الأسرة، ثم الطلاق». وتترجم عنوانه إلى الإنجليزية «Divorce»، وإلى الأردية «طلاق»، وإلى الفرنسية «Divorce (At-Talâq)»، وإلى الإسبانية «At-Talaq (El divorcio)»، وإلى التركية «Boşanma»، وإلى الإندونيسية «Talak». {cite:terminologyenc 1164}

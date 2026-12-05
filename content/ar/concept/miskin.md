@@ -16,3 +16,6 @@ provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gap
 
 ## أيّهما أشدّ حاجة
 وقد اختلف الفقهاء في أيّهما أشدّ حاجة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9158}. فذهب الشافعية والحنابلة إلى أن الفقير أشدّ حاجة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9158}. وذهب الحنفية والمالكية إلى أن المسكين أشدّ حاجة {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9159}. ونقل الدسوقي قولاً أن الفقير والمسكين صنف واحد، وهو من لا يملك قوت عامه {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 9159}.
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «مسكين»، وتصنفه تحت «أخرى». وتترجم عنوانه إلى الإنجليزية «Needy/Poor»، وإلى الأردية «مسکین»، وإلى الفرنسية «Pauvre, indigent, nécessiteux, malheureux, humble»، وإلى الإسبانية «Miskin (necesitado)»، وإلى الإندونيسية «Orang Miskin». {cite:terminologyenc 8986}
