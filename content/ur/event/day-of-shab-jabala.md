@@ -2,14 +2,26 @@
 id: event/day-of-shab-jabala
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/day-of-shab-jabala.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/event/day-of-shab-jabala.md}
 ---
-## جائزہ
+
+## خلاصہ
+ابن الاثیر نے الکامل میں اس رپورٹ کو 'جبلہ کے لوگوں کا دن' قرار دیا ہے۔ {cite:kamil-ibn-al-athir PDF pp. 439-441} ذکر ہے کہ لقیت ابن زورارا نے اپنے بھائی معبد کا بدلہ لینے کے لیے بنی امیر ابن صععہ پر حملہ کرنے کا ارادہ کیا، اس لیے اس نے اسد، غطافان، اور تمیم کو جمع کر لیا۔ {cite:kamil-ibn-al-athir PDF pp. 439-441} یہ بات قابل ذکر ہے کہ [[person/qays-ibn-zuhayr|قیس بن زہیر العبسی]] اشارہ کیا گیا [[person/al-ahwas-ibn-jafar|الاحواس بن جعفر]] تاکہ جبلہ کے لوگوں میں ان کی برکتیں پہنچائیں اور انہیں کئی دنوں تک پیاس میں مبتلا کریں، اس لیے انہوں نے اس کی رائے کے مطابق عمل کیا۔ {cite:kamil-ibn-al-athir PDF pp. 439-441}
+
+## خبردار
+راستے میں، اس کی ملاقات ایک یتیم بچی کرب ابن صفوان السعدی سے ہوئی اور اس سے لوگوں کو خبردار نہ کرنے کی التجا کی۔ جب کارب امیر سے قریب آیا تو اس نے ایک کپڑا پھینکا جہاں وہ پانی دے رہے تھے جس میں ایک بھنبھنا، کانٹے، مٹی، دو یمنی کپڑے، ایک سرخ کپڑا، اور دس سیاہ پتھر تھے۔ {cite:kamil-ibn-al-athir PDF pp. 439-441} معاویہ بن قشیر نے اسے الاحواس بن جعفر کے پاس پیش کیا، اور الاحواس نے قیس بن زہیر العبسی سے رائے طلب کی۔ {cite:kamil-ibn-al-athir PDF pp. 439-441}
+
+## رائے اور انتظام
+قیس نے علامات کی وضاحت کی، جن میں یہ بھی شامل تھا کہ پتھر دس راتوں کے لیے ہوتے ہیں جب لوگ ان کے پاس آتے ہیں۔ {cite:kamil-ibn-al-athir PDF pp. 439-441} الاحواس نے کہا کہ وہ اس کی رائے لیں گے۔ قیس نے کہا: "اپنے اونٹوں کو جبلہ کی وادی میں داخل کرو، پھر ان دنوں پانی سے محروم رکھو۔" جب لوگ پہنچتے تو وہ اونٹوں کو نکالتے اور تلواروں اور نیزوں سے کچل دیتے، اور پیاسی چنگاریاں نکلتی تاکہ ان کی توجہ ہٹائی جائے اور ان کے اجتماع کو منتشر کر دیں۔ {cite:kamil-ibn-al-athir PDF pp. 439-441} تو انہوں نے وہی کیا جو اس نے کہا تھا۔ {cite:kamil-ibn-al-athir PDF pp. 439-441}
+
+## پچھلا صفحہ متن
+
+### جائزہ
 پہاڑوں میں شبہ کا دن اسلام سے کچھ عرصہ پہلے عرب دنوں میں سے ایک ہے، جو بنی تمیم، بنو کلاب اور ان کے لوگوں کے درمیان ہوتا ہے۔ [[person/laqit-ibn-zurara|میں نے بین زورارا کو ڈھونڈ لیا]] میں نے یہ تمیم اور الرباب کی صفوں میں دیکھا۔ {cite:ansab-al-ashraf p. 30-31}
 
-## اکاؤنٹ
+### اکاؤنٹ
 البلاغی نے "العساب الاشرف" میں روایت کی ہے کہ لقیت ایک بھورے گھوڑے پر سوار ہوا جو بروکیڈ سے ڈھکا ہوا تھا، اور اس نے خسرو کے زینوں سے بنی سونے کی زین پہنی، اور وہ پہلا عرب تھا جسے بروکیڈ سے ڈھانپا گیا۔ پھر اس کے اور کے درمیان ایک دوئل ہوا [[person/shurayh-ibn-al-ahwas|شریح ابن الأحواس]]. لکیت کا ایک گھوڑا کنارے سے گر گیا، اور ایک شارک نے اسے چھرا گھونپ کر زخمی کر دیا۔ وہ اپنی بیوی دقتنوس، النعمان کی بیٹی، کو یاد کرتے ہوئے فوت ہوا اور اپنی موت کے بعد بنو عباس نے اسے مار دیا۔ {cite:ansab-al-ashraf p. 30-31}
 
-## تاریخ
+### تاریخ
 اس دن کی کوئی دستاویزی تاریخ موجود نہیں ہے۔ ایک اضافی ماخذ کی ضرورت ہے۔ {cite:ansab-al-ashraf p. 30}

@@ -2,8 +2,8 @@
 id: concept/urud
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/concept/urud.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/concept/urud.md}
 ---
 ## خلاصہ
 العرود عربوں کا جمع ہے، اور اس کے ایک معنی اشیاء ہیں۔ ابو عبید نے العرود کو ایسی اشیاء کے طور پر بیان کیا جو نہ سائز یا وزن سے، نہ جانوروں سے، اور نہ ہی جائیداد سے ناپی جاتی ہیں {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11573}.
