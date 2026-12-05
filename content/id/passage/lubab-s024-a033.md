@@ -2,17 +2,17 @@
 id: passage/lubab-s024-a033
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s024-a033.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya an-Nur 24:33, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, yang Mulia: "Dan mereka yang mencari Kitab Suci" — disebutkan dalam "Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti tentang topik ini:
 
-The verse, in al-Suyuti's heading: «والذين يبتغون الكتاب».
+Dan mereka yang mencari Kitab itu, ayat yang diceritakan Ibn al-Sakan dalam Ma'rifat al-Sahabah dari Abdullah ibn Subaih dari ayahnya: Aku adalah budak Huwaytb ibn Abd al-Uzza dan meminta tulisan, dan ayat itu terungkap. Dan mereka yang mencari Kitab itu, ayat itu
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah An-Nur, ayat 33. Ayat [[passage/quran-24-33|24-33]].
 
-والذين يبتغون الكتاب الآية أخرج ابن السكن في معرفة الصحابة عن عبد الله بن صبيح عن أبيه قال كنت مملوكا لحويطب ابن عبد العزى فسألته الكتابة فنزلت والذين يبتغون الكتاب الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-24-33|Al-Qur'an 24-33]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 24:33. {cite:lubab-nuqul-shamela-2247 24:33} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 24:33}

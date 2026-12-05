@@ -2,17 +2,17 @@
 id: passage/lubab-s005-a003
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s005-a003.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Ma'ida 5:3, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, yang Mulia: "Bangkai telah dilarang bagimu" — Disebutkan dalam "Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti mengenai tempat ini:
 
-The verse, in al-Suyuti's heading: «حرمت عليكم الميتة».
+Ayat itu dilarang bagimu untuk melahirkan Ibn Mandah yang diceritakan dalam Kitab Para Sahabat dari jalan Abdullah ibn Jiblah ibn Hibban ibn Hajar dari ayahnya dari kakeknya Hibban yang berkata: Kami bersama Rasulullah saat aku menyalakan di bawah panci berisi daging mati, dan dia mengungkapkan larangan bangkai, maka aku menyeimbangkan panci itu.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Ma'idah, ayat 3. Ayat [[passage/quran-5-3|5-3]].
 
-حرمت عليكم الميتة الآية أخرج ابن منده في كتاب الصحابة من طريق عبد الله بن جبلة بن حبان بن حجر عن أبيه عن جده حبان قال كنا مع رسول الله وأنا أوقد تحت قدر فيها لحم ميتة فأنزل تحريم الميتة فأكفأت القدر
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-5-3|Al-Qur'an 5-3]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam Tawarikh 5:3. {cite:lubab-nuqul-shamela-2247 5:3} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 5:3}

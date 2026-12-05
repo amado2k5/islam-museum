@@ -2,17 +2,17 @@
 id: passage/lubab-s022-a037
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s022-a037.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Hijr 15, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Allah tidak akan pernah memperoleh daging-Nya" — Tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti mengenai hal ini:
 
-The verse, in al-Suyuti's heading: «لن ينال الله لحومها».
+Allah tidak akan menekankan dagingnya. Ayat yang diceritakan Ibn Abi Hatim dari Ibn Jurayj: Orang-orang sebelum Islam biasa menyuntikkan daging dan darah unta di rumah. Para sahabat Nabi berkata, 'Kami berhak untuk dihancurkan.' Maka Allah mewahyukan: 'Allah tidak akan menularkan dagingnya.' Ayat tersebut
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Haji, ayat 37. Ayat [[passage/quran-22-37|22-37]].
 
-لن ينال الله لحومها الآية أخرج ابن أبي حاتم عن ابن جريج قال كان أهل الجاهلية يضمخون البيت بلحوم الإبل ودمائها فقال أصحاب النبي فنحن أحق أن نضمخ فانزل الله لن ينال الله لحومها الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-22-37|Al-Qur'an 22-37]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan 22:37. {cite:lubab-nuqul-shamela-2247 22:37} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 22:37}

@@ -2,17 +2,17 @@
 id: passage/lubab-s008-a065
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s008-a065.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Anfal 8:65, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Jika ada dua puluh dari kalian yang sabar" — hal ini muncul dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «إن يكن منكم عشرون صابرون».
+Jika ada dua puluh orang yang sabar di antara kalian, ayat yang diceritakan Ishaq ibn Rahwayh dalam Musnad-nya dari Ibn Abbas yang berkata: Ketika Allah memerintahkan salah satu dari kalian bertarung sepuluh orang, beban itu berat dan menjadi penderitaan, maka Allah meninggalkan mereka sampai satu bertarung dengan dua orang. Maka Allah mewahyukan bahwa jika ada dua puluh dari kalian yang sabar, maka mereka akan mengalahkan dua ratus, dan seterusnya
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Anfal, ayat 65. Ayat [[passage/quran-8-65|8-65]].
 
-إن يكن منكم عشرون صابرون الآية أخرج إسحق بن راهوية في مسنده عن ابن عباس قال لما افترض الله عليهم أن يقاتل الواحد عشرة ثقل ذلك عليهم وشق فوضع الله عنهم إلى أن يقاتل الواحد الرجلين فأنزل الله إن يكن منكم عشرون صابرون يغلبوا مائتين إلى آخر الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-8-65|Al-Qur'an 8-65]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 8:65. {cite:lubab-nuqul-shamela-2247 8:65} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 8:65}

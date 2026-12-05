@@ -2,17 +2,17 @@
 id: passage/lubab-s029-a010
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s029-a010.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-'Ankabut 29:10, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan di antara umat adalah dia yang berkata, 'Kami percaya kepada Allah'" — ini muncul dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «ومن الناس من يقول آمنا بالله».
+Dan di antara umat adalah dia yang berkata, "Kami percaya kepada Allah." Ayat tersebut disajikan dengan alasan wahyunya dalam Surah An-Nisa.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Ankabut, ayat 10. Ayat [[passage/quran-29-10|29-10]].
 
-ومن الناس من يقول آمنا بالله الآية تقدم سبب نزولها في سورة النساء
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-29-10|Al-Qur'an 29-10]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam Catatan 29:10. {cite:lubab-nuqul-shamela-2247 29:10} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 29:10}
