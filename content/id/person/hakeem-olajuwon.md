@@ -2,8 +2,8 @@
 id: person/hakeem-olajuwon
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/person/hakeem-olajuwon.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-04, source: content/ar/person/hakeem-olajuwon.md}
 ---
 ## Ringkasan
 Hakeem Abdul Olajiwan, seorang pemain bola basket Amerika keturunan Nigeria, lahir di Lagos pada 21 Januari 1963. Ia bermain selama 18 musim di NBA, sebagian besar bersama Houston Rockets, memimpin tim meraih gelar juara berturut-turut pada tahun 1994 dan 1995, memenangkan penghargaan MVP liga pada tahun 1994, dua kali penghargaan MVP Final, dan penghargaan MVP dua kali. Ia adalah satu-satunya pemain dalam sejarah liga yang memenangkan MVP, MVP, dan MVP di Final dalam satu musim, memegang rekor sepanjang masa untuk blok tembakan dengan 3.830, dan dimasukkan ke dalam Basketball Hall of Fame pada tahun 2008. {cite:wikipedia-hakeem-olajuwon-en} {cite:hoophall-hakeem-olajuwon}
@@ -33,7 +33,7 @@ Ia mengakhiri kariernya dengan musim terakhirnya bersama Toronto Raptors (2001-2
 ## Iman dan Sikapnya
 Bagian ini sebaiknya dibaca sebagai presentasi dari apa yang disebutkan sumber, bukan sebagai penilaian dari museum.
 
-Artikel berbahasa Inggris mendedikasikan bagian untuk agama Muslimnya: selama masa kuliah dan tahun-tahun awal liga, ia sering tidak disiplin, berdebat dengan wasit dan mengumpulkan kesalahan teknis, lalu ia fokus pada spiritualitas dan menjadi Muslim yang lebih taat. Pada 9 Maret 1991, ia mengubah namanya dari 'Akim' menjadi 'Hakim,' dengan mengatakan: 'Saya tidak mengubah ejaan nama saya, saya mengoreksinya.' Artikel itu mengutip ia berkata: 'Saya dulu mempelajari Al-Quran setiap hari; di rumah, di masjid... Saya membacanya di pesawat, sebelum dan sesudah pertandingan. Saya menyerap iman dan mempelajari makna baru setiap kali saya membalik halaman. Saya tidak merasakan iman; sebaliknya, saya menyerahkan diri padanya.' Rekannya Drexler berkata pada tahun 1995: 'Agamanya mendominasi hidupnya.' {cite:wikipedia-hakeem-olajuwon-en}
+Artikel berbahasa Inggris ini mendedikasikan bagian untuk agama Muslimnya: selama masa kuliah dan tahun-tahun awal liga, ia sering tidak disiplin, berdebat dengan wasit dan mengumpulkan kesalahan teknis, lalu ia semakin tertarik pada spiritualitas dan menjadi Muslim yang lebih taat. Pada 9 Maret 1991, ia mengubah namanya dari 'Akim' menjadi 'Hakim,' dengan mengatakan: 'Saya tidak mengubah ejaan nama saya, saya mengoreksinya.' Artikel itu mengutip ia mengatakan: 'Saya biasa mempelajari Al-Qur'an setiap hari; di rumah dan di masjid.' 'Saya membacanya di pesawat, sebelum dan sesudah pertandingan. Saya menyerap iman dan mempelajari makna baru setiap kali saya membalik halaman. Saya tidak merasakan iman; sebaliknya, saya menyerahkan diri padanya.' Rekannya Drexler berkata pada tahun 1995: 'Agamanya mendominasi hidupnya.' {cite:wikipedia-hakeem-olajuwon-en}
 
 Ia bermain puasa selama Ramadan, yang bertepatan dengan musim bermain sepanjang kariernya. Diketahui bahwa kadang-kadang ia tampil lebih baik selama Ramadan; pada tahun 1995, ia terpilih sebagai pemain terbaik liga untuk bulan Februari, meskipun Ramadan dimulai pada 1 Februari tahun itu. {cite:wikipedia-hakeem-olajuwon-en}
 
@@ -48,5 +48,5 @@ Pada tahun 2006, ia membuka 'Big Men's Camp' pertama untuk mengajarkan pemain ce
 Pada 10 April 2008, Rockets meresmikan patungnya di luar Toyota Center di Houston, dan ia dilantik ke Hall of Fame pada tahun yang sama. Pada Oktober 2021, liga menghormatinya dengan memilihnya sebagai bagian dari tim ulang tahun ke-75 pemain terbaiknya. Ia adalah salah satu dari hanya empat pemain yang mencatat "double quadruple" dalam sejarah liga dan memegang rekor 5×5 pertandingan dalam enam pertandingan. {cite:wikipedia-hakeem-olajuwon-en} {cite:hoophall-hakeem-olajuwon}
 
 ## Referensi
-- Sumber-sumber yang disebutkan di atas, tercatat dalam `data/source/`.
+- Sumber-sumber yang disebutkan di atas, yang tercatat dalam `data/source/`.
 - Artikel dalam bahasa Inggris dan Arab berbeda dalam jumlah saudara kandung: bahasa Inggris menyebutnya sebagai anak ketiga kedelapan, dan bahasa Arab sebagai anak ketiga enam; angka tersebut tidak digunakan dalam artikel ini, dan perbedaan tersebut dicatat dalam catatan sumber mereka.
