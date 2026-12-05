@@ -2,13 +2,16 @@
 id: person/al-husayn-ibn-numayr
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-husayn-ibn-numayr.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/al-husayn-ibn-numayr.md}
 ---
-## جائزہ
-الحسین بن نمیر ایک شامی کمانڈر تھے جنہیں مشفف بن عقبا نے قدید میں اپنی موت کے بعد شامی عوامی فوج کا کمانڈر مقرر کیا۔ {cite:muruj-al-dhahab p.69}
+## خلاصہ
+الحسین ابن نمیر ایک لیوانٹین کمانڈر تھے جنہیں مصیرف ابن عقبہ نے قدید میں اپنی وفات کے بعد لیونٹ کے عوام کی فوج کا جانشین مقرر کیا۔ {cite:muruj-al-dhahab p.69}
 
 ## محاصرہ مکہ
-المسعودی روایت کرتے ہیں کہ وہ مکہ کی طرف بڑھے، اسے محاصرہ کیا، اور پہاڑوں اور راستوں سے اس پر اور مسجد الحرام پر منجنیق اور توپیں نصب کیں۔ کعبہ کو تباہ کر دیا گیا اور اس کی عمارت ربیع الاول 64 ہجری کو جلا دی گئی، یزید کی موت سے گیارہ دن پہلے۔ {cite:muruj-al-dhahab p.69}
+المسعودی روایت کرتے ہیں کہ وہ مکہ گئے، اسے گھیر لیا اور پہاڑوں اور الفجاج سے اس پر اور مسجد پر منجنیق اور منجنیق نصب کیے۔ کعبہ گر گئی اور عمارت ربیع الاول کے تین دن بعد 64 ہجری میں جل گئی، یعنی یزید کی موت سے گیارہ دن پہلے۔ {cite:muruj-al-dhahab p.69}
 
-اس صفحے پر موجود ذرائع کی فہرست میں اموی ریاست کے بارے میں ایک کتاب بھی شامل ہے، لیکن ڈیٹا واضح نہیں کرتا کہ اس سے کیا لیا گیا۔ اس کے لیے ایک اضافی ماخذ درکار ہے۔
+اس ریکارڈ میں ماخذوں کی فہرست میں اموی ریاست کے بارے میں ایک کتاب شامل ہے، لیکن ڈیٹا یہ نہیں دکھاتا کہ اس سے کیا لیا گیا، جس کے لیے اضافی ماخذ کی ضرورت ہے۔
+
+## الزرکلی کے ہاں
+الزرکالی نے الحسین ابن نمیر بن نائل، ابو عبدالرحمن الکندی اور پھر السکونی کا ذکر کیا ہے، اور ان کی وفات 67 ہجری ⁦(686 عیسوی)⁩ میں درج کی ہے، اور انہیں حمص کے لوگوں میں اموی دور کے سب سے سخت اور سخت رہنماؤں میں شمار کیا گیا ہے۔ وہ کہتے ہیں کہ وہی تھے جنہوں نے مکہ میں عبداللہ ابن الزبیر کا محاصرہ کیا اور کعبہ کو منجنیق سے پھینکا، اور اپنی آخری حکومت میں وہ عبیداللہ ابن زیاد کے ساتھ دائیں طرف تھے جب وہ ابراہیم بن الأشتر کے ساتھ جنگ میں تھے، اور ابن زیاد کے ساتھ موصل کے قریب مارے گئے۔ {cite:al-aalam vol. 2 p. 262}

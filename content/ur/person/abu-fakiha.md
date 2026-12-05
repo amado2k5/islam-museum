@@ -2,17 +2,17 @@
 id: person/abu-fakiha
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/abu-fakiha.md}
 ---
-
-## خلاصہ
-[[person/abu-fakiha|ابو فکیہہ]] الجہمی، [[person/safwan-ibn-umayya|صفوان بن امیہ]] کے آزاد کردہ غلام تھے {cite:ibn-hajar-isaba p.1745}. کہا گیا ہے کہ وہ بنی عبدالدار کے آزاد کردہ غلام تھے، اور کہا جاتا ہے کہ ان کی اصل ازد سے تھی {cite:ibn-hajar-isaba p.1745}.
+## جائزہ
+[[person/abu-fakiha|ابو فقیہ الجہمی]], ایک کلائنٹ [[person/safwan-ibn-umayya|صفوان ابن امیہ]]. {cite:ibn-hajar-isaba p.1745} کہا جاتا ہے کہ وہ بنو عبد الدار کا ایجنٹ تھا، اور کہا جاتا ہے کہ اس کی اصل الازد سے ہے۔ {cite:ibn-hajar-isaba p.1745}
 
 ## تشدد اور آزادی
-وہ شروع میں اسلام لائے تو [[person/umayya-ibn-khalaf|امیہ بن خلف]] نے ان کے پاؤں میں رسی باندھی اور انہیں گھسیٹ کر تپتی ریت پر پھینک دیا اور ان کا گلا گھونٹنے لگا۔ ان کا بھائی [[person/ubayy-ibn-khalaf|ابی بن خلف]] آیا اور کہا: اور مارو، تو وہ اسی حال میں رہے یہاں تک کہ گمان ہوا کہ وہ مر گئے۔ پھر [[person/abu-bakr|ابو بکر الصدیق]] وہاں سے گزرے تو انہوں نے انہیں خرید کر آزاد کر دیا {cite:ibn-hajar-isaba p.1745}.
+اسلام سے پہلے شروع میں۔ [[person/umayya-ibn-khalaf|امیہ ابن خلف]] اس نے اپنے پاؤں سے رسی باندھی اور اسے کھینچا یہاں تک کہ اسے گرم ریت پر پھینک دیا اور اسے گلا گھونٹنا شروع کر دیا۔ اس کا بھائی [[person/ubayy-ibn-khalaf|ابی بن خلف]] وہ آیا اور کہا: "بڑی تعداد بڑھاؤ۔" وہ تب تک جاری رہا جب تک کہ اسے لگا کہ وہ مر چکا ہے، پھر [[person/abu-bakr|ابو بکر الصدیق]] پاس کریں، خریدیں، اور آزاد کریں۔ {cite:ibn-hajar-isaba p.1745}
 
-## نام اور نسبت
-الاصابہ میں اس مسئلے میں مختلف اقوال ہیں؛ ہم انہیں اوپر «اقوال» کے حصے میں ترتیب سے پیش کرتے ہیں۔
+## نام اور نسب
+اس معاملے پر رائے ISABA میں مختلف ہے؛ وہ صفحے کے اوپر رائے کے سیکشن میں تفصیل سے بیان کی گئی ہیں۔
 
-## مکہ میں تشدد ⁦(الرحیق المختوم ص90)⁩
-ابو فکیہہ، جن کا نام افلح تھا، بنی عبدالدار کے آزاد کردہ غلام تھے۔ مشرکین ان کے پاؤں میں رسی باندھ کر انہیں زمین پر گھسیٹتے تھے {cite:mubarakpuri-raheeq p.90} {cite:rahma-lil-alamin 1/57}، اور وہ ان [[event/persecution-of-mustadafin|کمزور مسلمانوں میں سے ہیں جنہیں مکہ میں اذیت دی گئی]]۔
+## مکہ میں تشدد ⁦(الرحیق المختم، صفحہ 90)⁩
+ابو فقیہ، جس کا نام افلہ تھا، بنی عبد الدار کا ایجنٹ تھا۔ مشرکین نے اس کے پاؤں میں رسی باندھی اور اسے زمین پر گھسیٹا۔ {cite:mubarakpuri-raheeq p.90} {cite:rahma-lil-alamin 1/57} یہ ان میں سے تھا [[event/persecution-of-mustadafin|وہ کمزور جو مکہ میں اذیت دیے گئے]].

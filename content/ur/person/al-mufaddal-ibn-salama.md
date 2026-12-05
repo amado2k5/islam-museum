@@ -2,8 +2,33 @@
 id: person/al-mufaddal-ibn-salama
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/al-mufaddal-ibn-salama.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/al-mufaddal-ibn-salama.md}
 ---
 ## خلاصہ
-المفضل ابن سلمہ ابن عاصم، ابو طالب الظہبی، ایک ماہر لسانیات اور ادبی فنون اور قرآن کے معانی کے مشہور کاموں کے مصنف تھے۔ انہوں نے ابن العرابی اور دیگر معروف علماء، نیز السلی اور دیگر کے تحت تعلیم حاصل کی۔ ان کے کاموں میں 'الباری' فی علم اللغہ' اور کتاب 'دیہ القلوب' شامل ہیں جو قرآن کے معانی پر ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13763}. ان کی وفات کی تاریخ کتاب میں درج ہے ⁦(؟-290 ہجری)⁩۔
+المفضل ابن سلمہ ابن عاصم، ابو طالب الظہبی، ایک ماہر لسانیات اور ادب کے عالم تھے، اور فتح ابن خاقان کے نمایاں شخصیت تھے، جو کہ المتوکل کے وزیر تھے۔ ان کی کتابوں میں 'الباری' زبان میں، 'الفخر' امثال پر، اور 'دیہ القلوب' قرآن کے معانی پر شامل ہیں۔ الزرکلی اپنی وفات کو تقریبا 290 ہجری ⁦(تقریبا 903 عیسوی)⁩ قرار دیتے ہیں۔ {cite:al-aalam vol. 7 p. 279}
+
+## ان کا نام اور نسب
+الزرکلی انہیں المفضل بن سلمہ ابن عاصم، ابو طالب کہتے ہیں۔ {cite:al-aalam vol. 7 p. 279} کویتی فقہی انسائیکلوپیڈیا انہیں المفضل بن سلامہ بن عاصم، ابو طالب الظہبی کہتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13763}
+
+## ان کا الفتح ابن خاقان سے تعلق
+الزرکالی کہتے ہیں کہ وہ پرائیویٹ سے تھے [[person/al-fath-ibn-khaqan|الفتح ابن خاقان]], وزیر [[person/al-mutawakkil|المتوکل]]. {cite:al-aalam vol. 7 p. 279}
+
+## ان کے اساتذہ اور طلبہ
+کویتی فقہ انسائیکلوپیڈیا میں ذکر ہے کہ انہوں نے ابن العربی اور دیگر معروف علماء کے ساتھ ساتھ السولی اور دیگر کے تحت تعلیم حاصل کی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13763}
+
+## تصانیف
+الزرکلی اپنی کتابوں سے ذکر کرتے ہیں:
+- "الباری" زبان میں ہے، اور یہ ایک مسودہ ہے۔
+- "الفخر"، امثال میں، اور یہ شائع ہوتا ہے۔
+- "مصنف کی ضرورت کیا ہے" اور "قبائل کے عوام۔"
+- "الاستدراق علا العین"، الخلیل ابن احمد کی کتاب العین کا ضمیمہ ہے۔
+- "الملحی"، جو چھپی ہوئی ہے، اور "الطائف"۔
+- "دیہ القلب"، قرآن کے معانی پر۔
+- "پودا لگانا اور پودا لگانا۔"
+- "غیاطۃ العرب فی معانی معلی العالم من العالم من العرب کلام"، ایک مطبوعہ رسالہ جو 'الفخر' کا ایک حصہ ہے۔ {cite:al-aalam vol. 7 p. 279}
+
+کویتی فقہی انسائیکلوپیڈیا میں "الباری فی علم اللغہ" اور "دیہ القلوب" کا ذکر ہے، اور انہیں ادبی فنون اور قرآن کے معانی کے مشہور مصنف کے طور پر بیان کیا گیا ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13763}
+
+## وفات
+الزرکالی کہتے ہیں کہ وہ تقریبا 290 ہجری ⁦(تقریبا 903 عیسوی)⁩ میں وفات پا گئے، اور کویتی فقہی انسائیکلوپیڈیا میں بھی 290 ہجری کا ذکر ہے، جس میں کتاب میں ان کی وفات کی تاریخ درج ہے۔ {cite:al-aalam vol. 7 p. 279} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13763}

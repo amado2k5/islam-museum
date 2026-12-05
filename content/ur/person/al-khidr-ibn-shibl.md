@@ -2,11 +2,17 @@
 id: person/al-khidr-ibn-shibl
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-khidr-ibn-shibl.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/al-khidr-ibn-shibl.md}
 ---
-## جائزہ
-دمشق کے مبلغ، ابو البرکہ الخضر ابن شبل الحارثی، جو دمشق کے شافعی فقیہ تھے، نے غزالیہ اور مجاہدین میں تعلیم حاصل کی، اور نور الدین نے ان کے لیے باب الفراج کی تعمیر کردہ اسکول تعمیر کیا جہاں وہ پڑھاتے تھے — جو اب عمادیہ کے نام سے جانا جاتا ہے کیونکہ عماد الکاتب نے ان کے بعد تعلیم دی اور ان کے ذریعے مشہور ہوئے۔ {cite:shadharat-dhahab p. 685-686}
+## خلاصہ
+دمشق کے واعظ ابو البرکات الخضر ابن شبل الحارثی الدمشقی، شافعی فقہہ۔ ابن العماد نے ان کا ذکر سال 562 ہجری میں کیا۔ {cite:shadharat-dhahab vol. 6 p. 340}
 
-## اسے سکھاؤ
-وسیع النظر، تبلیغ میں مضبوط، ایک امیر شخص جو بظاہر مختلف فرقوں میں ماہر تھا، سلطان اور خلافت دونوں بولتا تھا؛ 486 میں پیدا ہوا، 562 میں ذو الاضحی میں وفات پا گیا، اور باب الفارضیس میں دفن ہوا۔ {cite:shadharat-dhahab p. 685-686}
+## تدریس
+انہوں نے غزالیہ اور مجاہدیہ میں تعلیم حاصل کی، اور نورالدین نے باب الفراج کے قریب اپنا اسکول تعمیر کیا، جہاں وہ پڑھاتے تھے۔ اب اسے العمادیہ کہا جاتا ہے کیونکہ عماد الکاتب نے ان کے بعد وہاں تعلیم حاصل کی، جس کی وجہ سے یہ مشہور ہوا۔ {cite:shadharat-dhahab vol. 6 p. 340}
+
+## ان کے اساتذہ اور طلبہ
+انہوں نے ابو الوحش سبعی کے تحت تعلیم حاصل کی، جو الاهواسی کے مصنف تھے، اور ابو الحسن ابن الموزینی سے سنا، جن سے ابن عساکر نے تعلیم حاصل کی۔ انہوں نے کہا: وہ فتوے جاری کرنے میں مضبوط تھے، وسیع یادداشت رکھتے تھے، روایت میں ثابت قدم تھے، اور واضح شرافت رکھتے تھے۔ وہ مکتب فکر میں ماہر تھے اور اصولوں اور اختلافات پر بات کرتے تھے۔ {cite:shadharat-dhahab vol. 6 p. 340}
+
+## ان کی پیدائش اور وفات
+وہ 486 ہجری میں پیدا ہوئے، ذو القعدہ میں وفات پا گئے، اور باب الفادیس میں دفن ہوئے۔ {cite:shadharat-dhahab vol. 6 p. 340}

@@ -2,8 +2,20 @@
 id: person/muhammad-ibn-abd-allah-ibn-al-wakil
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/muhammad-ibn-abd-allah-ibn-al-wakil.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/muhammad-ibn-abd-allah-ibn-al-wakil.md}
 ---
 ## خلاصہ
 محمد بن عبداللہ بن عمر بن مکی ابن عبدالصمد، ابو عبداللہ العماوی الدمشقی، جنہیں ابن الوکیل کے نام سے جانا جاتا ہے، ایک شافعی فقیہ اور علم علم تھے، جو فقہ اور اس کے اصولوں میں ماہر تھے۔ انہوں نے قاہرہ میں ابن دقاق العید سے تعلیم حاصل کی، اور دمشق میں شرف الدین الفزری، اسحاق النحاس اور ان کے چچا صدر الدین سے تعلیم حاصل کی۔ انہوں نے مشهد الحسین میں تعلیم حاصل کی، دمشق میں نائب گورنر مقرر ہوئے، اور الناصر نے انہیں الشمیہ البرانیہ پڑھانے کے لیے مقرر کیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8832} سوانح حیات کے عنوان کے مطابق وہ 738 ہجری میں وفات پا گئے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8832}
+
+## میڈیا میں الزرکالی کی جانب سے
+الزرکلی نے سوانح حیات کو محمد ابن عبداللہ بن عمر بن مکی، ابو عبداللہ، زین الدین العثمانی الدمشقی ⁦(جنہیں ابن المرحال بھی کہا جاتا ہے)⁩ کے طور پر درج کیا ہے، جو ایک شافعی فقیہ تھے اور 738 ہجری ⁦(1338 عیسوی)⁩ میں وفات پا گئے۔ وہ عثمانی کہتے ہیں جہاں اموی فقہی انسائیکلوپیڈیا میں لکھا ہے، اور عنوان ابن المرحال کا ذکر ہے، لیکن ابن الوکیل کا ذکر نہیں کرتے۔ نام عمر بن مکی تک ایک ہی ہے، سال وفات، مدینہ اور مکتب ایک ہی ہیں، اس لیے دونوں سوانح عمریاں ایک ہی شخص کی سمجھی جاتی ہیں۔ {cite:al-aalam vol. 6 p. 234}
+
+## ان کی پیدائش اور پرورش
+ان کی پیدائش اور وفات دمشق میں ہوئی، اور انہوں نے وہاں اور قاہرہ میں تعلیم حاصل کی۔ وہ سال 690 ہجری کے بعد پیدا ہوئے۔ {cite:al-aalam vol. 6 p. 234}
+
+## ان کی حیثیت اور تدریس
+الزرکالی کہتے ہیں کہ وہ سب سے خوبصورت اور فقہ و اصولوں میں ماہر تھے، اور فصاحت اور فصاحت کے ساتھ سبق دیتے تھے۔ {cite:al-aalam vol. 6 p. 234}
+
+## تصانیف
+"خلصۃ الاصل" اور "الناظیر و الشبیح" دونوں مخطوطات ہیں، اور الزرکلی میں "شسترابتی (3228)" شامل ہے۔ {cite:al-aalam vol. 6 p. 234}

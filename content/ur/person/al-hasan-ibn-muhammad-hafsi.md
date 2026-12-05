@@ -2,13 +2,14 @@
 id: person/al-hasan-ibn-muhammad-hafsi
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/al-hasan-ibn-muhammad-hafsi.md}
 ---
 ## خلاصہ
-[[person/khayr-al-din-barbarossa|خیر الدین بربروسہ]] کے عہد میں تونس کا حفصی سلطان {cite:dawlat-uthmaniyya-salabi p. 215}۔
+حفصید سلطان تیونس میں [[person/khayr-al-din-barbarossa|خیرالدین باربروسا]] دن {cite:dawlat-uthmaniyya-salabi p. 215}.
 
-## بدانتظامی
-صلابی کے مطابق اس نے ملک میں بدانتظامی کی اور اپنے کئی بھائیوں کو قتل کرایا، حالات بگڑے اور کچھ لوگ اس کی اطاعت سے نکل گئے؛ اس کا بھائی [[person/al-rashid-ibn-muhammad-hafsi|امیر رشید]] اس سے بھاگ کر خیر الدین کی پناہ میں آیا {cite:dawlat-uthmaniyya-salabi p. 215}۔
+## غلط فہمی
+نیگیٹو میں اسے برا حکمران دکھایا گیا ہے اور اس نے اپنے کئی بھائیوں کو قتل کیا یہاں تک کہ ملک پھٹ پڑا اور لوگ اطاعت سے الگ ہو گئے؛ اس کا بھائی [[person/al-rashid-ibn-muhammad-hafsi|شہزادہ الرشید]] وہ خیرالدین کی حفاظت کے لیے اس سے فرار ہو گئے۔ {cite:dawlat-uthmaniyya-salabi p. 215}.
 
-## فرار اور واپسی
-جب 1534ء میں خیر الدین تونس داخل ہوا تو وہ اسپین بھاگا اور چارلس پنجم سے مدد مانگی، جس نے 942ھ/1535ء میں اسے دوبارہ حاکم نصب کیا — بونہ اور مہدیہ سونپنے، عثمانیوں کی مخالفت اور حلق الواد کے قلعے میں دو ہزار ہسپانوی حاموں کا خرچ اٹھانے پر مجبور؛ مہدیہ وہ دے نہ سکا کیونکہ وہ عثمانیوں کے پاس رہی {cite:dawlat-uthmaniyya-salabi p. 218-220}۔
+## ہوا بازی اور بحالی
+جب خیرالدین 1534 میں تیونس میں داخل ہوئے، تو وہ اسپین فرار ہو گئے اور چارلس پنجم سے اپیل کی، جنہوں نے 942/1535 میں انہیں دوبارہ بحال کیا، اور عثمانیوں کے خلاف مزاحمت کے لیے بون اور مہدیہ کو ہتھیار ڈالنے پر مجبور کیا اور لا گولیٹ میں 2,000 فوجیوں کے ہسپانوی گارزن کی مالی معاونت کی—مہدیہ یہ حاصل نہ کر سکا کیونکہ عثمانی موجود رہے {cite:dawlat-uthmaniyya-salabi p. 218-220}.

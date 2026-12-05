@@ -2,8 +2,16 @@
 id: person/fadl-ibn-salama-al-jahani
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/fadl-ibn-salama-al-jahani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/fadl-ibn-salama-al-jahani.md}
 ---
 ## خلاصہ
 فضل بن سلمہ ابن جریر بن منخال، ابو سلمہ، الجہانی، البجائی، اصل میں البرہ سے تھے، جو مالکی فقیہ تھے۔ انہوں نے اپنے شہر اور افریقیہ کے شیوخ سے سنا، فقہ کے شوقین اور سنجیدہ تھے، اور مالکی مکتب فکر کے یاد رکھنے والے تھے، جو وسیع پیمانے پر مشہور تھا۔ کتاب کے مطابق وہ سال 319 ہجری میں وفات پا گئے۔ ان کے کاموں میں "الودیحہ"، "المپرازیہ"، اور "المستخرجہ" شامل ہیں، اور انہوں نے "المداوانہ" کا مختصر حصہ لیا۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15415}
+
+## ال عالم، الزرکالی کی کتاب
+الزرکلی فضل ابن سلمہ ابن جریر الجہانی کو وفاداری کے ساتھ ترجمہ کرتے ہیں، ابو سلمہ ⁦(000–319 ہجری = 000–931 عیسوی)⁩، اور انہیں مالکی علماء میں ایک یادداشت کنندہ کے طور پر بیان کرتے ہیں، جو بیجنا سے تعلق رکھنے والے اندلسی تھے اور اصل میں البیرہ سے تھے۔ وہ دو بار مشرق گئے، وہاں دس سال رہے، اور بیجانہ میں وفات پا گئے۔ {cite:al-aalam vol. 5 p. 149}
+
+الزرکلی کے مطابق ان کی کتابوں میں "مختصر فی المداوانہ" اور "مختصر للوضحہ" شامل ہیں، جن میں انہوں نے اپنی فقہ شامل کی۔ قاضی ایاد نے فرمایا: یہ مالکی کی بہترین کتابوں میں سے ایک ہے۔ ان کے پاس "الواثق" ⁦(دستاویزات)⁩ پر ایک حصہ ہے جو اچھا ہے، جیسا کہ ابن قاضی شبحہ کہتے ہیں، اور ایک کتاب ہے جس میں انہوں نے المداوانہ، المستخرجہ، اور المجمجۃ کے شمارے جمع کیے۔ {cite:al-aalam vol. 5 p. 149}
+
+## محققین کے لیے نوٹس
+- اوپر والا صفحہ انہیں بجاعی کہلاتا ہے، اور ان کی کتابیں 'الوذیہ'، 'الموازیہ' اور 'المستخرجہ' کہلاتی ہیں؛ الزرکلی کے مطابق وہ اندلس کے بجانا سے ہیں، اور ان کی کتابیں 'المداوانہ' اور 'الودیحہ' میں مختصر ہیں، اور انہوں نے المداوانہ، المستخرجہ، اور المجماعة کے شمارے مرتب کیے؛ وہ دونوں آراء کا ذکر کرتے ہیں جیسا کہ وہ ظاہر ہوتی ہیں۔

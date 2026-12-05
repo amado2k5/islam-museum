@@ -2,8 +2,15 @@
 id: person/abd-al-rahman-al-ajhuri
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/abd-al-rahman-al-ajhuri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/abd-al-rahman-al-ajhuri.md}
 ---
 ## خلاصہ
 عبدالرحمن ابن حسن بن عمر الاجوری المالکی، جو ایک ادبی شخصیت، مورخ اور قرآنی قاری تھے، انہوں نے الشبراوی، الشهاب النفراوی، الشمس الخفی اور دیگر کے تحت تعلیم حاصل کی۔ انہوں نے ایک گروپ سے حدیث سنی، مصطفیٰ الخلیجی کے تحت قرائت کی تعلیم حاصل کی، الازہر میں مختلف فنون سیکھے، عربی، بنیادی اور قرآنی قرائتوں میں مہارت حاصل کی، اور بولک کے سنانیہ میں تدریس کے لیے مقرر ہوئے۔ ان کے کاموں میں 'الملتذ فی الاربعہ الشواد' اور 'تشنف السما' پر تفسیر جس میں وعد کی کچھ باریکیاں شامل ہیں، اور 'مشرق الانوار فی اهل بیت الآخر' شامل ہیں۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13758}. ان کی وفات کی تاریخ کتاب میں درج ہے ⁦(؟-1198 ہجری)⁩۔
+
+## ال عالم، الزرکالی کی کتاب
+الزرکلی عبدالرحمن ابن حسن ابن عمر الأخوری کی سوانح عمری لکھتے ہیں، انہیں مصر کے مالکی فقیہ کے طور پر بیان کرتے ہیں، اور بیان کرتے ہیں کہ وہ 1198 ہجری ⁦(1784 عیسوی)⁩ میں وفات پا گئے تھے بغیر ان کے سال پیدائش کا ذکر کیے۔ {cite:al-aalam vol. 3 p. 304} وہ کہتے ہیں کہ وہ لیونٹ گئے اور حلب گئے، پھر مصر واپس آئے اور الازہر میں تعلیم حاصل کی یہاں تک کہ ان کا انتقال ہوا۔ {cite:al-aalam vol. 3 p. 304}
+
+ان کی کتابوں میں 'مشرق الانوار فی اہل بیت الاخیار' مخطوطہ میں اور 'تنشیف السام پر تفسیر' از العیدروس شامل ہیں، جیسا کہ طباعت شدہ متن میں ذکر ہے۔ اوپر والے میوزیم صفحے پر اسے 'تشنیف السما'، 'الملتاث فی العربہ الشواد' کہا گیا ہے، اور مزید لکھا ہے: 'اور دیگر'۔ {cite:al-aalam vol. 3 p. 304}
+
+یہ سوانح عمری اس سے مطابقت رکھتی ہے جو انہوں نے الازہر میں پہلے پڑھائی اور اپنی تین تصانیف میں پڑھائی تھی، اور یہ ان کے لیونٹ اور حلب کے سفر اور مصر واپسی کو وسعت دیتی ہے۔

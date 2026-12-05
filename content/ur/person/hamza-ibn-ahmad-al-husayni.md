@@ -2,11 +2,17 @@
 id: person/hamza-ibn-ahmad-al-husayni
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/person/hamza-ibn-ahmad-al-husayni.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/hamza-ibn-ahmad-al-husayni.md}
 ---
-## تعریف
-حمزہ ابن احمد بن علی بن محمد بن العباس، الحسینی، الدمشقی، الشافعی، فقہاء، مورخین اور تحفظ پسند۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
+## خلاصہ
+حمزہ بن احمد ابن علی، عز الدین، شافعی فقہاء کے مورخ تھے، جو دمشق سے تعلق رکھتے تھے اور 818 سے 874 ہجری ⁦(1415 - 1469 عیسوی)⁩ کے درمیان زندہ رہے۔ {cite:al-aalam vol. 2 p. 276} کویتی فقہ انسائیکلوپیڈیا میں ان کا پورا نام ذکر ہے: حمزہ بن احمد بن علی بن محمد بن العباس الحسینی الدمشقی الشافعی۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
 
-## درجہ بندی اور درجہ بندی
-انہوں نے قرآن اور طبیہہ التنبیہ حفظ کیا، اور ابن قاضی الشہبہ کی نگرانی میں فقہ کی تعلیم حاصل کی۔ وہ ایک عاجز عالم تھے۔ ان کے کاموں میں شامل ہیں: "العزہ اعلیٰ تحریر التنبیہ" از النواوی، اور "بقیہ الخبیہ"، جو الزرکاشی کے الزاویہ کے پوشیدہ پہلوؤں کو شافعی فقدیہ کی شاخوں میں اور بیت المقدس کی فضائل میں مکمل کرتی ہے۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
+## ان کی زندگی اور وفات
+وہ دمشق میں پیدا ہوئے اور بار بار مصر کا دورہ کیا، یروشلم میں وفات پائی، اور مملہ میں شیخ بولاد اور الشہاب ابن الحائیم کے درمیان دفن ہوئے۔ {cite:al-aalam vol. 2 p. 276}
+
+## تصانیف
+ان کے کاموں میں شامل ہیں: "ذائل المستحب النساء"، "بقایا الخبایہ" جس میں انہوں نے الزرکاشی کی "خبایت الزاویہ" کی تکمیل کی، "المنطاحة فی وفایت اولی النهحاء" جو مختصر سوانحی خلاصہ ہے، "المعادہ" النواوی کی تحریر التنبیہ، "طبقہ النحاۃ و الغاويين"، "فدائل بیت المقدس"، "العوال"، اور "الظائل على الطبقات ابن قاضی شهبة" شامل ہیں۔ {cite:al-aalam vol. 2 p. 276}
+
+## کویتی عدالتی انسائیکلوپیڈیا میں
+انسائیکلوپیڈیا انہیں ایک فقہ، مورخ اور حفظ کرنے والے کے طور پر بیان کرتی ہے جنہوں نے قرآن اور التنبیہ حفظ کیے اور فقہ ابن قاضی شبہ سے سیکھا۔ وہ ایک نیک اور عاجز انسان تھے۔ ان کے کاموں میں 'الاضاح التحریر التنبیہ' از النواوی، 'بقایا الخبایہ' شامل ہیں، جو الزرکاشی کی 'خبیہ الظوایہ' کا ضمیمہ ہے شافعی فقہ کی شاخوں میں، اور 'فضائل بیت المقدس'۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.10354}
