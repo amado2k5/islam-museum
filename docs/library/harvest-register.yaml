@@ -31975,7 +31975,7 @@ websites:
     licence: reuse allowed under seven conditions (no modification; name HadeethEnc.com; keep the version number and version information; send notes to the source; follow updates; no unsuitable advertisements), read on the English home page 2 Dec 2026; the museum republishes nothing, facts and own words only
     lane: gh-harvest
     completion: downloaded
-    state: Arabic edition 1.8.0 (updated 14 Oct 2026, 3,582 hadith, ids 1751 to 66541) read from the unchanged mirror github.com/Younes12345698/hadeethenc-mirror, not from the site; the site's API was called once (hadith 4801) and the home page once, 2 Dec 2026, to confirm the terms and that the mirror matches; matching to museum hadith passages in gh-harvest/tables/ on the harvest root
+    state: 'Arabic edition 1.8.0 read from the unchanged mirror (72 languages) and, on 4-5 Dec 2026, from the site''s own pages in the museum''s seven languages (hadith pages on disk: ar 3,581 of 3,582, en 2,328, ur 2,220, fr 1,790, es 1,955, tr 2,150, id 2,260, all equal to the mirror''s counts; hadith 66363 answers 404); site text equals the mirror for 3,529 of 3,581 Arabic pages, 52 differ (list on the microSD); matched to museum passages by gh-harvest (696 packets landed) and enc-family (9 packets landed: topic classification of 221 pages); held: explanation, benefits and word meanings restated (pilot invented claims), 691 number-matched hadith that fail the 0.6 matn-overlap gate'
     pages:
     - {url: 'https://hadeethenc.com/en/home', taken: 'Terms and Policies dialog and the download list', date: '2026-12-02', lane: gh-harvest, state: read}
     - {url: 'https://hadeethenc.com/api/v1/hadeeths/one/?language=ar&id=4801', taken: 'one API object, to compare with the mirror', date: '2026-12-02', lane: gh-harvest, state: read}
@@ -31989,8 +31989,8 @@ websites:
     site_url: https://terminologyenc.com/en/home
     licence: no licence or terms page, no sitemap and no API found (read 4 Dec 2026); a sister of HadeethEnc.com and QuranEnc.com — facts only in the museum's own words, nothing republished
     lane: enc-family
-    completion: claimed
-    state: recon done 4 Dec 2026 (robots.txt, home page, one category page); counts on the home page, 2,795 terms in eight main categories and 486 entries in four dictionaries; acquisition of the seven museum languages only (ar, en, ur, fr, es, tr, id) not started; second in the lane order after HadeethEnc
+    completion: downloaded
+    state: 'all 3,318 term pages (Arabic interface, which carries every translation; blocks in languages outside the museum''s seven cut at save time) on the microSD, 5 Dec 2026; parsed to terms.jsonl; 1,331 terms match a museum record by title; 33 packets landed (636 records: title, classification, title translations; PRs 9485 and 9487); held: 1,987 unmatched terms (stub packet drafted, slug policy needed), 193 ambiguous, 188 doubted by the judge, definitions not restated'
     registered: '2026-12-04'
     pages:
     - {url: 'https://terminologyenc.com/robots.txt', taken: 'Disallow /assets/ and /*ajax; no crawl delay', date: '2026-12-04', lane: enc-family, state: read}

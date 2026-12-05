@@ -1,0 +1,14 @@
+id: enc-family-hadeethenc-restatement
+lane: "enc-family"
+class: "editorial"
+modality: "website"
+question: "May the museum restate HadeethEnc's explanations, benefits and word meanings (and TerminologyEnc's definitions) in its own words with a local model, or must it wait for a stronger model or a human read?"
+options:
+  - "Hold until a stronger drafting model or a human reader is available"
+  - "Allow the local model (qwen3.5:27b) with a second model checking each restatement against the source"
+  - "Cite only: facts (grade, takhrij, classification) and no restated explanation"
+evidence:
+  - "Pilot on hadith 1751 (4 Dec 2026): the restatement added an unsupported statement about garments of the Prophet and misread a ranking of the washing rules; the source text is a ruling-heavy explanation (obligation, recommendation), which the museum describes and attributes rather than states."
+  - "HadeethEnc's terms forbid modifying its content: only a faithful restatement in the museum's own words is possible, and a wrong one misattributes to the Encyclopedia."
+proposed_action: "Hold (option 3 in effect): enrichment stays at facts the pages state exactly."
+source: "enc-family coordinator, 2026-12-05"

@@ -8,9 +8,24 @@ Lane document: [`../agents/lanes/enc-family.md`](../agents/lanes/enc-family.md).
 |---|---|---|
 | 1 Recon, four sites | done 4 Dec 2026 (reports below) | |
 | 2 Recon reports | done (this file) | |
-| 3 Registration pull request | this pull request: lane document, `source/terminologyenc`, harvest-register entry `web-terminologyenc`, `sources.yaml` entry, source-families and attribution rows, lanes and status rows, two decision-inbox items | merge it |
-| 4 Acquire | HadeethEnc running since 4 Dec 2026 (site pages, seven languages, about 16,300 pages at 2.5 to 3.5 s a page, about 14 hours): `python3 scripts/harvest/enc-family/acquire.py hadeethenc`, resumable, log `<harvest-root>/sources/enc-family/hadeethenc/harvest.log`; then terminologyenc, islamhouse, quranenc | rerun the same command after an interruption; it skips pages on disk |
-| 5 Match, draft, verify | not started | after step 4, in the lane order |
+| 3 Registration | done (PR 9431) | |
+| 4 Acquire, HadeethEnc and TerminologyEnc | done 5 Dec 2026: HadeethEnc 3,581 Arabic hadith pages and the other six languages (counts per language below); TerminologyEnc 3,318 term pages (Arabic interface carries every translation) | rerun `acquire.py` only if the sites change |
+| 5 Match, draft, verify, land | done for the two sites: 42 packets landed (9 HadeethEnc, 33 TerminologyEnc; PRs 9485 and 9487); held items below | see Final accounting |
+| IslamHouse, QuranEnc | moved to the Vast machines (other orchestrator session) | not this lane |
+
+## Final accounting for HadeethEnc and TerminologyEnc (5 Dec 2026)
+
+Pages on disk against the sites' counts (HadeethEnc counts from the unchanged mirror's index; page counts include 7 category pages): ar 3,581 hadith of 3,582 (hadith 66363 is in the sitemap and answers 404), en 2,328 of 2,328, ur 2,220 of 2,220, fr 1,790 of 1,790, es 1,955 of 1,955, tr 2,150 of 2,150, id 2,260 of 2,260. TerminologyEnc: 3,318 term pages of 3,318 listed from the category pages (the home page counts 2,795 terms and 486 dictionary entries, 3,281); each page holds the museum-language translations of the term, blocks in other languages were cut at save time.
+
+Enriched: 221 HadeethEnc-cited passage pages (topic classification) and 636 TerminologyEnc-matched records (title, classification, title translations). New records: 0. Landed: 42 packets.
+
+Held, with reasons:
+- HadeethEnc explanation, benefits and word meanings restated: a pilot with the local model (qwen3.5:27b) on hadith 1751 added claims the source does not make (an unsupported rule about relics, a wrong ranking), and the content is rulings (obligation, recommendation), which the museum voice describes and attributes; without a stronger model or a human read this would publish invented text. Held (`docs/decisions/inbox/enc-family-hadeethenc-restatement.yaml`).
+- 52 HadeethEnc Arabic pages whose text differs from the mirror (37 differ in title and text, 15 in text only): list in `<harvest-root>/sources/enc-family/hadeethenc/differs-from-mirror.tsv`; the site is newer than the mirror (1.8.0, 14 Oct 2026); nothing was written from them.
+- 1,987 TerminologyEnc terms with no matching record: 661 fiqh, 399 other, 313 creed, 269 persons (الأعلام), 109 virtues and manners, 93 Qur'anic sciences, 62 hadith sciences, 40 places, 18 da'wa, 15 sects and religions. A stub packet (`enc-family-terminologyenc-stubs-1`, 1,311 stubs) is drafted but held in `packets/drafting/`: `check:packet` cannot check a stubs-only packet, and ids made from English glosses ("reward", "horizon") are generic and ids are immutable, so a slug policy is needed first (`docs/decisions/inbox/enc-family-terminologyenc-stubs.yaml`). 623 of the terms have no English title.
+- 193 terms matching more than one museum record (concept and practice twins) and 188 pairs the local judge doubted (homonyms such as ahkam and ihkam): not enriched.
+- TerminologyEnc definitions (short and long, in six languages): not restated, same reason as the HadeethEnc explanations.
+- Translations into other languages: not written here (laptop-only rule); HadeethEnc titles in other languages were not used.
 
 ## Report 1 — HadeethEnc.com
 
@@ -67,3 +82,5 @@ Lane document: [`../agents/lanes/enc-family.md`](../agents/lanes/enc-family.md).
 - 2026-12-04 night | Claude (claude-sonnet-5-5), coordinator `enc-family` | founder's change relayed by the orchestrator: this lane now handles only HadeethEnc and TerminologyEnc. IslamHouse and QuranEnc moved to the Vast machines (other orchestrator session); nothing of them is acquired or prepared here, and their recon, register entries and decision-inbox items stay as they are.
 
 - 2026-12-05 | Claude (claude-sonnet-5-5), coordinator `enc-family` | mining. HadeethEnc: packets `enc-family-hadeethenc-1` to `-9` verified (221 passage pages that cite a HadeethEnc hadith gain the Encyclopedia's topic classification; every sentence re-found on the saved site page). gh-harvest had already matched all 3,582 hadith (871 number-matched, 691 of them fail its 0.6 matn-overlap gate and stay unlinked); the site's Arabic text and title equal the mirror's for 3,529 of 3,581 pages. TerminologyEnc: each term page carries all translations whatever the interface language, so only the Arabic pages were kept (3,318, other-language blocks cut at save time, the redundant en and ur copies deleted) and the other-language reads stopped; parsed to `terms.jsonl`; 1,331 terms match a museum record by title; packets `enc-family-terminologyenc-1` to `-33` verified: 636 records gain the entry's title, classification and title translations (the local judge qwen3.5:27b dropped 188 pairs it doubted; 1,987 terms unmatched, definitions not yet restated). Scripts: `scripts/harvest/enc-family/`. HadeethEnc ur/fr/es/tr/id page reads continue; no packet needs them.
+
+- 2026-12-05 | Claude (claude-sonnet-5-5), coordinator `enc-family` | final pass for HadeethEnc and TerminologyEnc: accounting above; nothing more can honestly be mined from these two sites without a stronger drafting model or a human read, except the stub packet once a slug policy exists.

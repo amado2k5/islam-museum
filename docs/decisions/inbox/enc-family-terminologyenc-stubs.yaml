@@ -1,0 +1,14 @@
+id: enc-family-terminologyenc-stubs
+lane: "enc-family"
+class: "process"
+modality: "website"
+question: "Should the 1,311 stub candidates for TerminologyEnc terms with no museum record be added to data/_stubs.d, and with what id rule?"
+options:
+  - "Add them with ids from the English gloss (generic ids such as concept/reward)"
+  - "Add them with ids that carry a qualifier (the Arabic transliteration), after a slug policy is agreed"
+  - "Do not add stubs; write full records term by term from sources"
+evidence:
+  - "1,987 of 3,318 terms match no record; 1,311 have a usable English title; the packet is drafted in packets/drafting/enc-family-terminologyenc-stubs-1 and held."
+  - "Ids are immutable; English glosses such as reward, horizon or supper collide in meaning with other Arabic terms."
+proposed_action: "Option 2: agree a transliteration-based slug rule, regenerate, then land."
+source: "enc-family coordinator, 2026-12-05"
