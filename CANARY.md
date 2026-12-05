@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- `scripts/research/vast_sync.py` now syncs `vast13` and `vast14`, two more A100 miners (instances 64276048 and 64276089, rented 5 December 2026).
 - Orchestrator bootstrap: Gemini and ChatGPT now mainly answer the orchestrator's and the Vast boxes' questions and help decide; reviewing mined content with them is optional and never a blocker (`docs/engineering/100-orchestrator-bootstrap.md`, founder, 5 December 2026).
 - Orchestrator bootstrap: the end-of-OCR step (register, PR, merge, destroy the A6000 boxes, then mine only on the A100s) is written down in `docs/engineering/100-orchestrator-bootstrap.md` section 6.
 - The Vast miner now accepts a fact whose quote does not name its subject when the entry's own head sentence or the sentence just before does (the excerpt shown to the checkers is head plus sentence). The first gate dropped three quarters of the candidates in a dictionary and stopped the queue; the founder accepted a first-pass rate under 90 percent and asked to loosen it (5 December 2026).
