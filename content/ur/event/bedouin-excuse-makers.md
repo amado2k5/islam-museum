@@ -2,16 +2,28 @@
 id: event/bedouin-excuse-makers
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/event/bedouin-excuse-makers.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/event/bedouin-excuse-makers.md}
 ---
 ## خلاصہ
-بدو آئے اور نبی کے سامنے معذرت پیش کی، لیکن ابن اسحاق کے الفاظ کے مطابق اللہ نے انہیں قبول نہیں کیا؛ انہوں نے ذکر کیا کہ وہ بنو غفار گروہ سے تھے۔ {cite:ibn-hisham-saqqa 4/162}
+معذرت یافتہ بدو آئے اور نبی سے معافی مانگی، لیکن اللہ نے انہیں معاف نہیں کیا، ابن اسحاق کے مطابق۔ ابن اسحاق نے کہا کہ انہوں نے انہیں بتایا کہ وہ بنو غفار کے گروہ ہیں۔ {cite:ibn-hisham-saqqa 4/162}
 
-## اکاؤنٹ
-دعویدار بدویوں سے آئے اور انہیں بہانے پیش کیے، لیکن اللہ نے انہیں قبول نہیں کیا — ابن اسحاق کے بیان کے مطابق۔ {cite:ibn-hisham-saqqa 4/162}
+## خبر ابن اسحاق کے ساتھ ہے
+معاف کیے گئے بدو آئے اور ان سے معافی مانگی، لیکن ابن اسحاق کے اظہار کے مطابق اللہ نے انہیں معاف نہیں کیا۔ {cite:ibn-hisham-saqqa 4/162} ابن اسحاق نے کہا کہ انہوں نے انہیں بتایا کہ وہ ایک گروہ تھے [[group/banu-ghifar|بنی غفار]]. {cite:ibn-hisham-saqqa 4/162}
 
-ابن اسحاق نے کہا: مجھے بتایا گیا کہ وہ بنو غفار گروہ سے تھے۔ {cite:ibn-hisham-saqqa 4/162}
+## تفسیر السعدی
+عبدالرحمن السعدی نے "تیسر الکریم الرحمٰن" کی آیات پر بحث کی ⁦([[passage/quran-9-90|توبہ 90]] کے لیے [[passage/quran-9-93|93]])⁩ اسی موضوع پر، اور اس کے پاس 'معاف شدہ' کے معنی کی دو تشریحات ہو سکتی ہیں۔ {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398}
+
+سب سے پہلے، جو لوگ باہر جانے میں لاپرواہ اور قلیل النظر تھے، انہیں جہاد چھوڑنے کی اجازت دی گئی، بغیر اپنی سختی اور شرم کی کمی پر معذرت کرنے کی پرواہ کیے بغیر۔ ان کی آمد ان کے کمزور ایمان کی بنیاد پر ہوئی۔ جو لوگ اللہ اور اس کے رسول سے انکار کرتے تھے، وہ بیٹھ گئے اور معافی کو مکمل طور پر ترک کر دیا۔ {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398}
+
+دوسرا، جس کا ذکر السعدی نے کیا ہے، یہ ہے کہ جن کے پاس حقیقی بہانہ ہوتا ہے وہ رسول کے پاس آتے ہیں تاکہ انہیں معاف کیا جا سکے، اور یہ رواج ہے کہ جن کے پاس بہانہ ہو انہیں معاف کیا جائے۔ {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398}
+
+## کس نے معذرت کی اور کس نے نہیں معاف کیا
+السعدی کہتے ہیں کہ جب اللہ نے معذرت کا ذکر کیا، جو دو گروہوں میں تقسیم تھے: ایک جسے شریعت نے معاف کیا اور دوسرا نہیں، تو انہوں نے معذرت کا ذکر کیا، کہا: کمزوروں پر جسم اور نظر میں کوئی عیب نہیں، جن کے پاس لڑنے کی طاقت نہیں، اور نہ ہی بیماروں پر۔ {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398} وہ کہتا ہے کہ اس نے الزام ان پر ڈال دیا۔ {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398}
 
 ## دودھ پلانے کی علامات اور شک
-- ابن اسحاق نے کہا: "انہوں نے مجھے بتایا کہ وہ بنو غفر گروہ سے تھے" — جو کمزور منتقلی کی علامت ہے ⁦(صفحہ 162)⁩۔
+- ابن اسحاق کا بیان 'اس نے مجھے ذکر کیا' جو بنی غفار کے منسوب میں ہے، بالواسطہ روایت ہے، اس لیے یہ منسوب ان سے ذکر شدہ چیز کے طور پر درج ہے، نہ کہ کسی ثابت شدہ چیز کے طور پر۔ {cite:ibn-hisham-saqqa 4/162}
+- السعدی خود "بہانے" کا مطلب امکان کے معنی میں پیش کرتے ہیں۔ {cite:taysir-karim-rahman-obeikan-2001 PDF pp. 397-398}
+
+## یہاں کیا بات نہیں کی گئی
+پڑھے گئے صفحات میں کسی مخصوص مہم کی شناخت یا ان بدو باشندوں کی تعداد کا ذکر نہیں کیا گیا۔

@@ -2,14 +2,22 @@
 id: event/sieges-of-oran-mers-el-kebir-1563
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/sieges-of-oran-mers-el-kebir-1563.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/event/sieges-of-oran-mers-el-kebir-1563.md}
 ---
 ## خلاصہ
-اوران اور مرس الکبیر کا محاصرہ از حسن ابن خیر الدین، 971/1563 {cite:dawlat-uthmaniyya-salabi p. 250-251}.
+السلبی ذکر کرتے ہیں کہ سلطان [[person/sulayman-al-qanuni|سلیمان دی میگنیفیسنٹ]] واپس کیا گیا [[person/hasan-ibn-khayr-al-din|حسن بن خیر الدین]] 970 ہجری / 1562 عیسوی کے آخر میں تیسری بار الجزائر کے شہر بیلاربکیا گیا، جس کے ساتھ دس جنگی جہاز بھی تھے۔ {cite:dawlat-uthmaniyya-salabi p. 250}
+وہ مزید کہتے ہیں کہ حسن بن خیر الدین نے پانچ ماہ تک حملے کے لیے سازوسامان اور ساز و سامان تیار کرنے میں صرف کیے [[place/wahran|اوران]] اور گرینڈ پورٹ، جو اسپین کے لیے الجزائر میں باقی رہ گئے۔ {cite:dawlat-uthmaniyya-salabi p. 250}
+پھر وہ 971 ہجری / 1563 عیسوی میں روانہ ہوئے [[place/algiers|الجزائر]] مغرب کی طرف ایک بڑی فوج کے ساتھ جس میں پندرہ ہزار رائفل تیر انداز اور الصباح کے ہزار نائٹس شامل تھے [[person/ahmad-muqran-al-zawawi|احمد مكران الظواوی]] اور بارہ ہزار مرد زواوہ اور بنو عباس سے۔ {cite:dawlat-uthmaniyya-salabi p. 250}
 
-## فوج اور القاعدہ
-حسن [[person/hasan-ibn-khayr-al-din|حسن]] الجزائر سے پندرہ ہزار رائفل سواروں اور ایک ہزار سبہی سوار کے ساتھ روانہ ہوئے، جن کی کمان میں [[person/ahmad-muqran-al-zawawi|احمد مکران]]، اور بارہ ہزار زواوا اور بنی عباس سے؛ بیڑا مستغانم کے مرکز تک سامان پہنچا رہا تھا؛ شہروں کا محاصرہ 13 اپریل کو شروع ہوا {cite:dawlat-uthmaniyya-salabi p. 250}.
+## محاصرہ
+عثمانی بیڑے نے فوج کے سامان اور گولہ بارود کو مستغانم شہر تک پہنچایا، جسے حسن نے کارروائیوں کے لیے اڈے کے طور پر استعمال کیا تھا۔ 13 اپریل کو، وہ پوری طاقت کے ساتھ اوران کے سامنے پہنچے اور اس کے گرد محاصرہ کر لیا۔ {cite:dawlat-uthmaniyya-salabi p. 250}
+ہسپانوی اپنے قلعوں اور قلعوں کے پیچھے تیار تھے، اور ہسپانوی اور پرتگالی کمک اس کے حکمران کی پکار پر ان کے پیچھے آئیں۔ {cite:dawlat-uthmaniyya-salabi p. 250}
+عثمانی افواج دو مرحلوں کی دوری پر تھیں، اور بایلر بیک خود چھ قدم دور تھا، لہٰذا حسن نے مزید کمک کے پہنچنے سے پہلے محاصرہ ختم کر دیا [[place/malta|مالٹا]] انہیں جمع کرنے کا مرکز۔ {cite:dawlat-uthmaniyya-salabi p. 250-251}
+السلبی کہتے ہیں کہ حسن اپنا مقصد اس لیے حاصل نہ کر سکے کیونکہ [[person/philip-ii-spain|فلپ دوم]] انہوں نے ہسپانوی بیڑے کے لیے ایک بلند پرواز منصوبہ بنایا تھا، اور ان کوششوں کا نتیجہ اسپین کے ڈھانچے کی تنظیم نو اور 971 ہجری/1563 عیسوی میں اوران میں عثمانیوں کی شکست تھی۔ {cite:dawlat-uthmaniyya-salabi p. 251}
+متن میں اس نتیجے کو عثمانیوں کی اوران میں شکست کے طور پر بیان کیا گیا ہے، اگرچہ ذکر ہے کہ حسن نے نجدات کے آنے سے پہلے محاصرہ ختم کر دیا تھا۔ {cite:dawlat-uthmaniyya-salabi p. 250-251}
 
-## محاصرہ ختم کرنا
-ہسپانوی اور پرتگالی کمک گورنر کی کال کے جواب میں مالٹا میں آتی رہی، جبکہ بیلربی چھ لیگ دور تھا؛ حسن نے باقی فوجوں کے پہنچنے سے پہلے محاصرہ ختم کر دیا {cite:dawlat-uthmaniyya-salabi p. 250-251}.
+## بادیس
+یہ نوٹ کیا گیا ہے کہ فلپ دوم نے بادیس جزیرے پر قبضہ کرنے کی تیاری شروع کی اور اوران میں اپنی فتح سے حوصلہ پایا۔ اسی سال اس نے وہاں ایک بیڑا بھیجا، لیکن مزاحمت نے اس کی سخت مزاحمت کی، جس کی وجہ سے بیڑا پیچھے ہٹنے پر مجبور ہو گیا۔ {cite:dawlat-uthmaniyya-salabi p. 251}
+بادیس مراکش کا جبل الطارق کے قریب ترین مقام تھا اور مجاہدین کے لیے ایک اہم بندرگاہ تھا، اور یہ سعدی سلطان غالب باللہ کے لیے بھی خوف کا باعث تھا، جو اس بات سے خوفزدہ تھا کہ عثمانی بیڑا مراکش روانہ ہو سکتا ہے۔ {cite:dawlat-uthmaniyya-salabi p. 251}
+متن میں نقصانات کی تعداد یا محاصرے کی مدت کا ذکر نہیں ہے، نہ ہی اوران میں کسی ہسپانوی کمانڈر کا ذکر ہے، اور نہ ہی محاصرہ ختم ہونے کے بعد عثمانیوں اور اسپین کے درمیان امن کا ذکر ہے۔ {cite:dawlat-uthmaniyya-salabi p. 250-251}

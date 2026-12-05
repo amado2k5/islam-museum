@@ -2,14 +2,22 @@
 id: event/battle-bir-uqba-943
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-02, source: content/ar/event/battle-bir-uqba-943.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/event/battle-bir-uqba-943.md}
 ---
 ## خلاصہ
-بادشاہ الواطسی کی شکست [[person/ahmad-al-wattasi|احمد]] سعد کے سامنے وادی العبید کے قریب 943 ہجری / 1536 عیسوی میں {cite:dawlat-uthmaniyya-salabi p. 221}.
+السلبی ذکر کرتا ہے کہ بادشاہ [[person/ahmad-al-wattasi|احمد الواتاسی]] انہیں 943 ہجری / 1536 عیسوی میں وادی العبید کے قریب بیر عقبا کی جنگ میں سعدیوں نے شکست دی۔ {cite:dawlat-uthmaniyya-salabi p. 221}
+وہ شکست کا سبب خلوت قبائل کے ترک کیے جانے سے ہوتا ہے، جو تقریبا واٹاسی فوج کی پیش رو فوج بن چکے تھے، اور فوج میں انتشار پھیلانے کی وجہ سے۔ {cite:dawlat-uthmaniyya-salabi p. 221}
 
-## جنگ
-خلوت قبائل، جو اس کی اگلی صف تھے، نے واٹسید فوج کو چھوڑ دیا، جس سے فوج میں افراتفری پھیل گئی {cite:dawlat-uthmaniyya-salabi p. 221}.
+## خبریں
+کتاب کہتی ہے کہ اس شکست نے احمد الوتاسی کو قریب کر دیا [[place/portugal|پرتگال]], کیونکہ انہیں محسوس ہوا کہ عثمانی ہسپانویوں کے خلاف اپنی جنگوں میں مصروف ہیں، اور انہوں نے ان کے ساتھ گیارہ سالہ معاہدہ کیا۔ {cite:dawlat-uthmaniyya-salabi p. 221}
+یہ بات قابل ذکر ہے کہ معاہدہ مضافات میں مقیم مراکشی شہریوں کی حیثیت کا تعین کرتا ہے [[place/asilah|مستند]] طنجہ اور کسار الصغیر بادشاہ کے عدالتی اختیار میں ہیں [[place/fez|فیض]] اور یہ کہ یہ واتاسی بادشاہ کے رعایا کو ان علاقوں میں آزادانہ تجارت کی اجازت دیتا ہے سوائے ہتھیاروں اور ممنوعہ اشیاء کی تجارت کے۔ {cite:dawlat-uthmaniyya-salabi p. 221}
+اگلے صفحے پر ذکر ہے کہ پرتگالیوں نے مراکش میں مذاکرات کے لیے ایک وفد بھیجا [[person/ahmad-al-araj-al-sadi|احمد الارج السعدی]] انہوں نے اس لیے جواب دیا کیونکہ انہیں اپنے ابھرتے ہوئے ریاست کے معاملات منظم کرنے کی ضرورت تھی، خاص طور پر ان فتوحات کے بعد جو انہوں نے اپنے وٹاسیدی حریفوں کے خلاف بیر عقبہ کی جنگ میں حاصل کیں۔ {cite:dawlat-uthmaniyya-salabi p. 222}
+وہ مزید کہتے ہیں کہ پرتگالیوں نے 25 ذو القعدہ 944 ہجری / 25 اپریل 1537 عیسوی کو تین سال تک سعدیوں کے ساتھ جنگ بندی پر اتفاق کیا، اور ان کا مقصد وطاشینوں اور سعدیوں کے قریب ہونا عثمانیوں، وطاسی اور سعدیوں کے درمیان حقیقی تعاون کو روکنا تھا۔ {cite:dawlat-uthmaniyya-salabi p. 222}
 
-## اثر
-اس شکست نے احمد الوتاسی کو پرتگالیوں کے قریب کر دیا، جس کے نتیجے میں گیارہ سالہ معاہدہ ہوا جس کے تحت اسلحہ، طنجہ اور کسار عساکر کے مضافات میں رہنے والے مراکشیوں کو فاس کے بادشاہ کے اختیار میں رکھا گیا، اور عثمانی اور فرانسیسی جہازوں کے ذریعے مراکشیوں سے حاصل شدہ مال کی خریداری پر پابندی عائد کی گئی {cite:dawlat-uthmaniyya-salabi p. 221-222}.
+## السلابی کیا کہتا ہے اور کیا نہیں کہتا
+متن میں اعداد، فیلڈ کمانڈر، یا بیر عقبہ میں لڑائی کے واقعات کی تفصیلات کا ذکر نہیں ہے۔ {cite:dawlat-uthmaniyya-salabi p. 221}
+وہ اس جنگ میں عثمانیوں کے کسی کردار کا ذکر نہیں کرتا؛ بلکہ وہ عثمانیوں کا ذکر کرتا ہے جو ہسپانویوں کے خلاف اپنی جنگوں میں مصروف تھے، بلکہ احمد الوتاسی کی پرتگال سے قربت کی وجہ بیان کرتا ہے۔ {cite:dawlat-uthmaniyya-salabi p. 221}
+کارڈ میں لکھا ہے کہ مخلوط قبائل پیش رو تھے، اور متن میں کہا گیا ہے کہ وہ تقریبا وینگارڈ بن گئے تھے۔ {cite:dawlat-uthmaniyya-salabi p. 221}
+کارڈ میں اس جنگ کو سلیمان اعظم کے دور حکومت سے منسوب کیا گیا ہے، اور متن میں اس رپورٹ میں عثمانی سلطان کا ذکر نہیں کیا گیا۔ {cite:dawlat-uthmaniyya-salabi p. 221}
+متن میں دستخط کنندہ کا نام 'بیر عقبة' 'یا' لکھا گیا ہے، اور کارڈ پر 'بیر عقبة' لکھا گیا ہے۔ {cite:dawlat-uthmaniyya-salabi p. 221}
