@@ -34,8 +34,8 @@ const endpoints: { url: string; desc: string }[] = [
 const nodeFields: { f: string; t: string; m: string }[] = [
   { f: "id", t: "string", m: D.f_id },
   { f: "class", t: "string", m: D.f_class },
-  { f: "label", t: "{ ar, en, ur }", m: D.f_label },
-  { f: "summary", t: "{ ar, en, ur }", m: D.f_summary },
+  { f: "label", t: "{ ar, en, ur, fr, es, tr, id }", m: D.f_label },
+  { f: "summary", t: "{ ar, en, ur, fr, es, tr, id }", m: D.f_summary },
   { f: "wings", t: "string[]", m: D.f_wings },
   { f: "regions", t: "string[]", m: D.f_regions },
   { f: "status", t: "string", m: D.f_status },
@@ -93,7 +93,7 @@ const rec = await res.json();
 console.log(rec.id);          // "person/ibn-khaldun"
 console.log(rec.label.en);    // "Ibn Khaldun"
 console.log(rec.label.ar);    // "ابن خلدون"
-console.log(rec.summary.en);  // short sourced biography (also .ar / .ur)`;
+console.log(rec.summary.en);  // short sourced biography (also .ar, .ur, .fr, .es, .tr, .id)`;
 const codePy = `import gzip, json, urllib.request
 
 REL = "${REL}"   # the whole graph, on every dataset release (CC0)
@@ -115,7 +115,7 @@ for e in edges:
         other = nodes.get(e["to"], {})
         name = other.get("label", {}).get("en", e["to"])
         print(e["type"], "->", name, "| sources:", len(e["sources"]))`;
-const codeEmbed = `<!-- "Fact" card, Arabic (use /en/ or /ur/ for the other editions) -->
+const codeEmbed = `<!-- "Fact" card, Arabic (use /en/, /ur/, /fr/, /es/, /tr/ or /id/ for the other editions) -->
 <iframe src="https://islam.museum/ar/embed/fact/"
         width="360" height="220" style="border:0" loading="lazy"
         title="islam.museum — fact"></iframe>
@@ -140,7 +140,7 @@ The museum offers two embeddable widgets, no API key needed:
   https://islam.museum/ar/embed/fact/              (a daily fact card)
   https://islam.museum/ar/embed/trail-of-the-week/ (a guided trail)
 Task: create a self-contained HTML page section that embeds both widgets
-in iframes (Arabic by default, with a small ar/en/ur switcher that swaps
+in iframes (Arabic by default, with a small ar/en/ur/fr/es/tr/id switcher that swaps
 the iframe language), keeps our existing layout intact on phone, tablet
 and desktop, adds no cookies or tracking, and shows a plain link to
 https://islam.museum if an iframe fails to load. Data licence: CC0.`;
@@ -148,10 +148,10 @@ const prompt2 = `Prompt 2 — Build catalogue entries from the open data
 
 You are a library systems developer. islam.museum publishes every record
 as JSON, no key needed: ${API}/{class}/{slug}.json for one
-record, ${API}/{class}/index.json for a whole class (22 classes).
+record, ${API}/{class}/index.json for a whole class (26 classes).
 Task: write a script that downloads the person index and produces a CSV
-for our catalogue with one row per published person: id, label (ar, en,
-ur), one-line summary (en), canonical page URL
+for our catalogue with one row per published person: id, label (ar, en, ur,
+fr, es, tr, id), one-line summary (en), canonical page URL
 https://islam.museum/en/person/{slug}/, and the Wikidata QID where the
 record has one. Skip records whose status is not "published". Data is
 CC0 1.0; add the credit line "Data: islam.museum (CC0)" to the output.`;
@@ -228,6 +228,12 @@ the data file is downloaded, use no tracking, and credit
             </tbody>
           </table>
         </div>
+      </section>
+
+      <section aria-labelledby="graph-h" class="p-sec">
+        <h2 id="graph-h">{D.livegraph_title}</h2>
+        <p>{D.livegraph_1}</p>
+        <p>{D.livegraph_2}</p>
       </section>
 
       <section aria-labelledby="examples-h" class="p-sec">

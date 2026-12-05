@@ -9319,8 +9319,8 @@ why:
     lisansı altında, metinler CC BY-SA 4.0 altında, kod MIT lisansı altında ve kamuya
     açık bir yazılım arayüzü altında yayımlanıyor — herkes müzeyi yeniden kullanma,
     dallanma, çevirme veya üzerine inşa etme hakkına sahip.
-  diff_language: Önce Arapça. Müze, diğer dillerden önce Arapça yazıyor ve İngilizce
-    ile Urduca iki tam baskı yapmaktadır — bu, Arap dünyasıyla ilgili bu tarihin diğer
+  diff_language: Önce Arapça. Müze, diğer dillerden önce Arapça yazıyor ve İngilizce, Urduca, Fransızca, İspanyolca, Türkçe ve
+    Endonezyaca tam baskılar yapmaktadır — bu, Arap dünyasıyla ilgili bu tarihin diğer
     dillerde yazıldığı sıranın aksine.
   diff_structure: Bir sayfa yığını değil, kaynaklarla belgelenmiş bir grafik. Her
     giriş, çevresindeki insanlara, yerlere ve olaylara bağlı bir düğümdür ve her iddia
@@ -9435,7 +9435,7 @@ developers:
     *), böylece tarayıcılar arayüzü doğrudan çağırabilir.'
   col_endpoint: Erişim noktası
   col_returns: Geri verme.
-  ep1: 'Arayüz indeksi: sürüm, yirmi iki tür kayıt ve makine tarafından okunabilir
+  ep1: 'Arayüz indeksi: sürüm, yirmi altı tür kayıt ve makine tarafından okunabilir
     formatta lisanslar.'
   ep2: 'Canlı sayılar: kaç plak var ve her kategoride kaç tane var.'
   ep3: 'Bir sınıfın manifesti: kaç kaydı olduğu ve sınırlı parçaları. Sınıfın tam dizini veri kümesinin her sürümünde bulunur.'
@@ -9450,6 +9450,20 @@ developers:
   ep9: 'Bir sınıf dizininin sınırlı parçaları: bir manifest her parçayı adlandırır; parçalar slug''ın ilk harflerine göre ayrılır. Tam dizin olduğu gibi kalır.'
   ep10: 'Bir özellik dosyasının, örneğin ansab''ın, sınırlı parçaları: bir manifest her parçayı adlandırır; parçalar önce bölüme, sonra slug''ın ilk harflerine göre ayrılır. Tam dosya olduğu gibi kalır.'
   ep8: 'Veriler, Zenodo''da kalıcı bir DOI tanımlayıcısı ile arşivlenmiştir: 10.5281/zenodo.23692511.'
+  livegraph_title: 'Çizim canlı: Neo4j içinde sorgulayın'
+  livegraph_1: 'Aynı çizim canlı olarak da çalışır; sorgulayabileceğiniz bir Neo4j
+    veritabanı olarak: bu depodan eşitlenen, 78 ilişki türünde 93.517 düğüm ve
+    130.565 ilişki. Şekli — sınıflar, bağlantı türleri ve sayıları —
+    https://api.islam.museum/v1/graph/shape adresinde yayımlanır; sağlığı
+    https://api.islam.museum/v1/graph/health adresindedir. Bu sitede Bağlantılar
+    gezgini (/tr/graph/, çalışma tezgâhı ve kayıtlı görünümleriyle) aynı soruları
+    bir sayfadan sorar.'
+  livegraph_2: 'Yapay zekâ asistanları onu doğrudan sorgulayabilir: müzenin MCP sunucusu
+    https://api.islam.museum/v1/graph/mcp adresinde canlıdır ve altı aracı vardır —
+    find_entity, get_entity_neighborhood, find_historical_connection,
+    trace_intellectual_lineage, explore_arabic_root_history ve
+    compare_scholarly_viewpoints. Anahtar gerekmez. Çizim verileri buradaki her
+    şeyle aynı lisansları taşır: veri CC0, düzyazı CC BY-SA 4.0.'
   examples_title: Gerçek sonuçlarla canlı örnekler
   examples_intro: Aşağıdakilerin tamamı Kasım 2026'daki Live arayüzü tarafından atfedildi
     ve sadece uzunluk için kısalttık.
@@ -9481,7 +9495,7 @@ developers:
   col_type: Tür
   col_meaning: Anlamı
   f_id: 'Kalıcı Kayıt Kimliği: Öğe/Anahtar.'
-  f_class: 'Yirmi dört kategoriden biri: kişi, mekan, bina, etki, etkinlik, metin,
+  f_class: 'Yirmi altı kategoriden biri: kişi, mekan, bina, etki, etkinlik, metin,
     kaynak, buluş, ödül...'
   f_label: İsim kaydı Arapça, İngilizce, Urduca, Fransızca, İspanyolca, Türkçe ve
     Endonezce olarak kullanılabilir şekilde alın.
@@ -9552,13 +9566,13 @@ developers:
     bulunur: ilişkiler dayandıkları kaynakları taşır, özetler atıfları taşır ve tartışmalı
     noktalar okumalarını düz değil, etiketlenmiş olarak korur. Müzenin ne dediğini
     değil, aynı zamanda neye dayandığını da sorabilirsiniz.'
-  u3_title: Önce Arapça, her şeyde üç baskı
+  u3_title: Önce Arapça, her şeyde yedi baskı
   u3_body: Çizim önce Arapça yazılmış — Arapça başlıklar ve özetler orijinal olanıdır,
-    çeviri değil — her şey, kayıtlar ve arayüz için İngilizce ve Urduca iki tam baskı
+    çeviri değil — her şey, kayıtlar ve arayüz için İngilizce, Urduca, Fransızca, İspanyolca, Türkçe ve Endonezyaca tam baskılar
     vardır. Bu alandaki çoğu koleksiyon İngilizce çevirilerle veya sadece Arapça olarak
     hazırlanır.
   u4_title: Tek bir bağlı ağda on dört yüzyıl
-  u4_body: Yirmi iki kategori — insanlar, yerler, binalar, antikalar, kitaplar, Kur'an
+  u4_body: Yirmi altı kategori — insanlar, yerler, binalar, antikalar, kitaplar, Kur'an
     ve hadis metinleri, kavramlar, olaylar ve yolculuklar — tek bir çizimi paylaşır;
     bu da sorgulayan kişinin bir dünyadan bir kitaba, el yazmalarına, şehre, bir yüzyıla
     seyahat etmesini sağlar. Ansiklopediler tüm bunları disiplinlere ve ciltlere ayırır;
@@ -9648,8 +9662,7 @@ changelog:
   coming_3: 'Resmi OpenAPI dokümantasyonu ve kütüphane standardı dışa aktarımları:
     OAI-PMH, MARC ve Dublincore bağlantısı.'
   coming_4: 'Hasat edilmemiş bloglar — Türk TDV ansiklopedisi, 57 ciltlik Nadoy Modern
-    kadınlar Sözlüğü, anlatıcıların (erkeklerin) çizimi — ve yeni dilbilimsel baskılar:
-    Endonezce, Türkçe ve Fransızca.'
+    kadınlar Sözlüğü, anlatıcıların (erkeklerin) çizimi.'
   history_line: Tam tarihçe, zorunlu olarak, kamu deposunda (github.com/amado2k5/islam-museum)
     yer almaktadır; bu sayfa okuyucular için özetidir.
 support:

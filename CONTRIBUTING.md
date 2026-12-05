@@ -18,10 +18,10 @@ documents it points to. Where this file and `AGENTS.md` ever disagree,
   error, request a translation, propose an exhibit. No code required.
 - **Author content** — add or enrich an entity: a person, place, event,
   manuscript, building, object, concept. This is most of the museum.
-- **Write or fix prose** — the narrative pages, in Arabic, English or Urdu.
+- **Write or fix prose** — the narrative pages, in Arabic, English, Urdu, French, Spanish, Turkish or Indonesian.
 - **Code** — the site (`site/`), the pipeline (`scripts/`), tools and tests.
-- **Translate** — every page ships in Arabic, English and Urdu (see the
-  trilingual rule below).
+- **Translate** — every page ships in Arabic, English, Urdu, French, Spanish,
+  Turkish and Indonesian (see the seven-language rule below).
 
 ## The rules that never bend
 
@@ -73,14 +73,17 @@ npm run dev        # compile the graph, then run the site locally
 2. **Write the rich first pass.** Full, detailed prose and as many
    well-sourced details as the sources allow, the first time. Enrichment is
    not left for "later"; later work is revision.
-3. **Ship all three languages in the same commit.** Arabic is written first —
+3. **Ship all seven languages in the same commit.** Arabic is written first —
    `label.ar` and `summary.ar` are required, new prose starts in
    `content/ar/` — and the same change includes the English
-   (`content/en/`, `i18n/en.yaml`) and Urdu (`content/ur/`, `i18n/ur.yaml`)
-   versions, each marked `status.review: published` with a `provenance` block.
+   (`content/en/`, `i18n/en.yaml`), Urdu (`content/ur/`, `i18n/ur.yaml`),
+   French (`content/fr/`, `i18n/fr.yaml`), Spanish (`content/es/`,
+   `i18n/es.yaml`), Turkish (`content/tr/`, `i18n/tr.yaml`) and Indonesian
+   (`content/id/`, `i18n/id.yaml`) versions, each marked `status.review: published` with a `provenance` block.
    If a change genuinely cannot include its translations, say so in the commit
    message. (UI strings follow the same rule: a new key goes into
-   `i18n/ar.yaml`, `i18n/en.yaml` and `i18n/ur.yaml` together — the test suite
+   `i18n/ar.yaml`, `i18n/en.yaml`, `i18n/ur.yaml`, `i18n/fr.yaml`,
+   `i18n/es.yaml`, `i18n/tr.yaml` and `i18n/id.yaml` together — the test suite
    requires identical key sets.)
 4. **Relations use only the predicates in `schema/predicates.yaml`**, written
    once, on one side (inverses are computed). Reuse existing entities before

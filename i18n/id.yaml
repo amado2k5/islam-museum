@@ -9732,7 +9732,7 @@ why:
     bawah lisensi MIT, dan antarmuka perangkat lunak publik — setiap orang berhak
     menggunakan kembali, mengembangkan, menerjemahkan, atau membangun museum.
   diff_language: Arab terlebih dahulu. Museum menulis dalam bahasa Arab sebelum bahasa
-    lain, bersama dua edisi penuh dalam bahasa Inggris dan Urdu — bertentangan dengan
+    lain, bersama edisi penuh dalam bahasa Inggris, Urdu, Prancis, Spanyol, Turki dan Indonesia — bertentangan dengan
     urutan sejarah dunia Arab yang biasanya ditulis dalam bahasa lain.
   diff_structure: Sebuah grafik yang didokumentasikan oleh sumber, bukan tumpukan
     halaman. Setiap entri adalah simpul yang terhubung dengan orang, tempat, dan peristiwa
@@ -9854,7 +9854,7 @@ developers:
     *), sehingga browser dapat memanggil antarmuka secara langsung.'
   col_endpoint: Titik akses
   col_returns: Jangan kembalikan.
-  ep1: 'Indeks antarmuka: versi, dua puluh dua jenis catatan, dan lisensi dalam format
+  ep1: 'Indeks antarmuka: versi, dua puluh enam jenis catatan, dan lisensi dalam format
     yang dapat dibaca mesin.'
   ep2: 'Angka live: berapa banyak rekor yang ada, dan berapa banyak di setiap kategori.'
   ep3: 'Manifes untuk satu kelas: berapa banyak catatannya dan pecahan terbatasnya. Indeks lengkap kelas ada di setiap rilis dataset.'
@@ -9869,6 +9869,20 @@ developers:
   ep9: 'Bagian terbatas dari indeks satu kelas: sebuah manifes menyebut setiap pecahan, dibagi menurut huruf awal slug. Indeks lengkap tetap seperti semula.'
   ep10: 'Bagian terbatas dari satu berkas fitur, misalnya ansab: sebuah manifes menyebut setiap pecahan, dibagi menurut bagian lalu menurut huruf awal slug. Berkas lengkap tetap seperti semula.'
   ep8: 'Data diarsipkan di Zenodo dengan pengenal DOI permanen untuk kutipan: 10.5281/zenodo.23692511.'
+  livegraph_title: 'Graf secara langsung: tanyakan di Neo4j'
+  livegraph_1: 'Graf yang sama juga berjalan secara langsung, sebagai basis data Neo4j
+    yang dapat Anda tanyakan: 93.517 simpul dan 130.565 hubungan, dalam 78 jenis
+    hubungan, disinkronkan dari repositori ini. Bentuknya — kelas-kelas, jenis
+    koneksi dan jumlahnya — diterbitkan di https://api.islam.museum/v1/graph/shape,
+    dan kesehatannya di https://api.islam.museum/v1/graph/health. Di situs ini,
+    penjelajah Koneksi (/id/graph/, dengan meja kerja dan tampilan tersimpannya)
+    mengajukan pertanyaan yang sama dari sebuah halaman.'
+  livegraph_2: 'Asisten AI dapat menanyakannya secara langsung: server MCP museum aktif
+    di https://api.islam.museum/v1/graph/mcp, dengan enam alat — find_entity,
+    get_entity_neighborhood, find_historical_connection, trace_intellectual_lineage,
+    explore_arabic_root_history dan compare_scholarly_viewpoints. Tidak perlu kunci.
+    Data graf membawa lisensi yang sama seperti semua hal di sini: data CC0, prosa
+    CC BY-SA 4.0.'
   examples_title: Contoh langsung dengan hasil nyata
   examples_intro: Semua berikut ini diatribusikan oleh antarmuka Live pada November
     2026, dan kami mempersingkatnya hanya untuk durasi.
@@ -9901,7 +9915,7 @@ developers:
   col_type: Tipe
   col_meaning: Makna
   f_id: 'ID Catatan Permanen: Item/Kunci.'
-  f_class: 'Salah satu dari dua puluh empat kategori: orang, tempat, bangunan, efek,
+  f_class: 'Salah satu dari dua puluh enam kategori: orang, tempat, bangunan, efek,
     peristiwa, teks, sumber, penemuan, penghargaan...'
   f_label: Daftarkan nama dalam bahasa Arab, Inggris, Urdu, Prancis, Spanyol, Turki,
     dan Indonesia, sesuai ketersediaan.
@@ -9976,14 +9990,14 @@ developers:
     kutipan, dan poin-poin yang diperdebatkan mempertahankan pembacaan mereka yang
     diberi label bukan datar. Anda dapat menanyakan tidak hanya tentang apa yang dikatakan
     museum tetapi juga tentang apa yang menjadi dasarnya.'
-  u3_title: Arab pertama, dan tiga edisi di semua
+  u3_title: Arab pertama, dan tujuh edisi di semua
   u3_body: Gambar ini ditulis dalam bahasa Arab terlebih dahulu — judul dan ringkasan
-    bahasa Arab adalah asli, bukan terjemahan — dengan dua edisi lengkap dalam bahasa
-    Inggris dan Urdu untuk semuanya, catatan dan antarmuka. Sebagian besar koleksi
+    bahasa Arab adalah asli, bukan terjemahan — dengan edisi lengkap dalam bahasa Inggris,
+    Urdu, Prancis, Spanyol, Turki dan Indonesia untuk semuanya, catatan dan antarmuka. Sebagian besar koleksi
     di bidang ini dalam bahasa Inggris dengan terjemahan, atau hanya dalam bahasa
     Arab.
   u4_title: Empat belas abad dalam satu jaringan yang terhubung
-  u4_body: Dua puluh dua kategori — orang, tempat, bangunan, barang kuno, buku, teks
+  u4_body: Dua puluh enam kategori — orang, tempat, bangunan, barang kuno, buku, teks
     Al-Qur'an dan hadis, konsep, peristiwa, dan perjalanan — berbagi satu gambar,
     memungkinkan penanya melakukan perjalanan dari satu dunia ke buku, ke manuskripnya,
     ke kota, ke satu abad. Ensiklopedia membagi semua ini ke dalam disiplin dan volume;
@@ -10080,8 +10094,7 @@ changelog:
   coming_3: 'Dokumentasi resmi OpenAPI dan ekspor standar perpustakaan: OAI-PMH, MARC,
     dan tautan Dublincore.'
   coming_4: 'Blog-blog yang belum dipanen — ensiklopedia TDV Turki, Kamus Nadoy 57
-    volume tentang perempuan modern, gambar narator (pria) — dan edisi linguistik
-    baru: Indonesia, Turki, dan Prancis.'
+    volume tentang perempuan modern, gambar narator (pria).'
   history_line: Sejarah lengkap, secara wajib, ada di repositori publik (github.com/amado2k5/islam-museum);
     halaman ini adalah ringkasannya untuk pembaca.
 support:
