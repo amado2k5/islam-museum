@@ -2,17 +2,17 @@
 id: passage/lubab-s028-a085
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s028-a085.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Qasas 28:85, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "Indeed, He who has enjoined upon you is the Qur'an" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti on this matter:
 
-The verse, in al-Suyuti's heading: «إن الذي فرض عليك القرآن».
+Indeed, the Quran was imposed on you. The verse was narrated by Ibn Abi Hatim from Al-Dahhak: When the Prophet left Mecca and reached Al-Juhfa, he longed for Mecca, so Allah revealed: "Indeed, He who imposed the Qur'an upon you will return you to the Hereafter."
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Qasas, verse 85. The verse [[passage/quran-28-85|28-85]].
 
-إن الذي فرض عليك القرآن الآية أخرج ابن أبي حاتم عن الضحاك قال لما خرج النبي من مكة فبلغ الجحفة اشتاق إلى مكة فأنزل الله إن الذي فرض عليك القرآن لرادك إلى معاد
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-28-85|Qur'an 28-85]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 28:85. {cite:lubab-nuqul-shamela-2247 28:85} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 28:85}

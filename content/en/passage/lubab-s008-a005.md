@@ -2,17 +2,17 @@
 id: passage/lubab-s008-a005
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s008-a005.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Anfal 8:5, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "As He has brought you out" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «كما أخرجك».
+As the verse narrated to you, Ibn Abi Hatim and Ibn Mardawayh narrated from Abu Ayyub al-Ansari who said: The Messenger of Allah said to us while we were in Medina, and he heard that the carcass of Abu Sufyan has approached what you see there, hoping that Allah will spoil it and deliver us. So we went out and traveled for a day or two, and he said, 'What do you see about them?' We said, 'O Messenger of Allah, we have no strength to fight the people; we have only been brought out for the carcass.' Al-Miqdad said, 'Do not say as the people of Moses said, Go, you and your Lord, and fight; we are here sitting.' So Allah revealed as your Lord expelled you from your house in truth, and indeed, a group of believers hated it. Ibn Jarir narrated from Ibn Abbas something similar (K)
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Anfal, verse 5. The verse [[passage/quran-8-5|8-5]].
 
-كما أخرجك الآية أخرج ابن ابي حاتم وابن مردويه عن أبي أيوب الأنصاري قال قال لنا رسول الله ونحن بالمدينة وبلغه أن عير أبى سفيان قد أقبلت ما ترون فيها لعل الله يغنمناها ويسلمنا فخرجنا فسرنا يوما أو يومين فقال ما ترون فيهم فقلنا يا رسول الله ما لنا من طاقة بقتال القوم إنما أخرجنا للعير فقال المقداد لا تقولوا كما قال قوم موسى اذهب أنت وربك فقاتلا أنا ههنا قاعدون فانزل الله كما أخرجك ربك من بيتك بالحق وإن فريقا من المؤمنين لكارهون وأخرج ابن جرير عن ابن عباس نحوه ⁦(ك)⁩
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-8-5|Qur'an 8-5]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 8:5. {cite:lubab-nuqul-shamela-2247 8:5} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 8:5}

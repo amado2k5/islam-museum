@@ -2,17 +2,17 @@
 id: passage/lubab-s029-a051
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s029-a051.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-'Ankabut 29:51, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "Was it not sufficient for them" — is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «أولم يكفهم».
+Isn't the verse sufficient for them? Ibn Jarir, Ibn Abi Hatim, and Al-Darimi narrated in their Musnad from the chain of Amr ibn Dinar from Yahya ibn Ja'dah, who said: Some Muslims came with books in which they recorded some of what they heard from the Jews. The Prophet said, 'It is enough for a misguided people to desire what their Prophet brought to them to what others brought. So it was revealed. Is it not enough for them? We have sent down to you the Book to be recited to them.'
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Ankabut, verse 51. The verse [[passage/quran-29-51|29-51]].
 
-أولم يكفهم الآية أخرج ابن جرير وابن أبي حاتم والدارمي في مسنده من طريق عمرو بن دينار عن يحيى بن جعده قال جاء أناس من المسلمين بكتب قد كتبوا فيها بعض ما سمعوه من اليهود فقال النبي كفى بقوم ضلاله أن يرغبوا عما جاء به نبيهم إليهم إلى ما جاء به غيره إلى غيرهم فنزلت أولم يكفهم أنا أنزلنا عليك الكتاب يتلى عليهم
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-29-51|Qur'an 29-51]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in its Records 29:51. {cite:lubab-nuqul-shamela-2247 29:51} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 29:51}

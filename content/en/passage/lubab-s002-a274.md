@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a274
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a274.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:274, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "Those who spend their wealth day and night" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti on this matter:
 
-The verse, in al-Suyuti's heading: «الذين ينفقون أموالهم بالليل والنهار».
+Those who spend their wealth day and night. The verse was narrated by Al-Tabarani and Ibn Abi Hatim from Yazid ibn Abdullah ibn Gharib from his father from his grandfather from the Prophet who said: This verse was revealed that those who spend their wealth day and night, secretly and publicly, they will have their reward in the owners of horses. Yazid and his father are unknown. Abd al-Raziq, Ibn Jarir, Ibn Abi Hatim, and Al-Tabarani narrated with a weak chain from Ibn Abbas who said: This verse was revealed about Ali ibn Abi Talib who had four dirhams with him, so he spent one dirham at night, one dirham during the day, one dirham secretly, and one dirham in public. Ibn al-Mundhir narrated from Ibn al-Musayyib who said the verse was revealed about Abdul Rahman ibn Awf and Uthman ibn Affan in their spending in the army of hardship
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 274. The verse [[passage/quran-2-274|2-274]].
 
-الذين ينفقون أموالهم بالليل والنهار الآية أخرج الطبراني وابن أبي حاتم عن يزيد بن عبد الله بن غريب عن أبيه عن جده عن النبي قال نزلت هذه الآية الذين ينفقون أموالهم بالليل والنهار سرا وعلانية فلهم أجرهم في أصحاب الخيل يزيد وأبوه مجهولان واخرج عبد الرازق وابن جرير وابن أبي حاتم والطبراني بسند ضعيف عن ابن عباس قال نزلت هذه الآية في علي بن أبي طالب كانت معه أربعة دراهم فأنفق بالليل درهما وبالنهار درهما وسرا درهما وعلانية درهما وأخرج ابن المنذر عن ابن المسيب قال الآية نزلت في عبد الرحمن بن عوف وعثمان بن عفان في نفقتهما في جيش العسرة
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-274|Qur'an 2-274]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:274. {cite:lubab-nuqul-shamela-2247 2:274} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:274}

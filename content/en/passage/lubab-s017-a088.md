@@ -2,17 +2,17 @@
 id: passage/lubab-s017-a088
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s017-a088.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Isra 17:88, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "Say, if mankind and jinn were to meet to come" — it is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «قل لئن اجتمعت الإنس والجن على أن يأتوا».
+Say, "If mankind and jinn gather to come." Say, "If mankind and jinn were to come together." Ibn Ishaq and Ibn Jarir narrated from the path of Sa'id or Ikrimah from Ibn Abbas, who said: The Prophet came to Ibn Mishkam among the general Jews whom he named and said, "How can we follow you when you have left our qibla and what you have brought, we do not see it consistent as the Torah is? So He revealed to us a book we know, otherwise We would bring you the like of what you brought." Then Allah revealed: Say, "If mankind and jinn were to come together to produce a Qur'an like this, they would not produce the like of it."
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Isra, verse 88. The verse [[passage/quran-17-88|17-88]].
 
-قل لئن اجتمعت الإنس والجن على أن يأتوا الآية أخرج ابن إسحق وابن جرير من طريق سعيد أو عكرمة عن ابن عباس قال أتى النبي ابن مشكم في عامة من يهود سماهم فقالوا كيف نتبعك قد تركت قبلتنا وإن هذا الذي جئت به لا نراه متناسقا كما تناسق التوراة فأنزل علينا كتابا نعرفه وإلا جئناك بمثل ما تأتي به فأنزل الله قل لئن اجتمعت الإنس والجن على أن يأتوا بمثل هذا القرآن لا يأتون بمثله الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-17-88|Qur'an 17-88]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in its records 17:88. {cite:lubab-nuqul-shamela-2247 17:88} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 17:88}

@@ -2,17 +2,17 @@
 id: passage/lubab-s022-a060
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s022-a060.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Hijr 15, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And whoever is punished with the like of what he was punished" — It is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ومن عاقب بمثل ما عوقب به».
+And whoever is punished in the same way as the verse is punished, Ibn Abi Hatim narrated from Muqatil that it was revealed during a expedition sent by the Prophet, and they met the polytheists for the two nights remaining in Muharram. The polytheists said to one another, "Fight the companions of Muhammad, for they forbid fighting in the sacred month." The companions appealed to them and reminded them by God not to fight them, for fighting in the sacred month is not permissible. The polytheists refused that, fought them, and transgressed against them. The Muslims fought them and supported them, so this verse was revealed.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Hajj, verse 60. The verse [[passage/quran-22-60|22-60]].
 
-ومن عاقب بمثل ما عوقب به الآية أخرج ابن أبي حاتم عن مقاتل أنها نزلت في سرية بعثها النبي فلقوا المشركين لليلتين بقيتا من المحرم فقال المشركون بعضهم لبعض قاتلوا أصحاب محمد فإنهم يحرمون القتال في الشهر الحرام فناشدهم الصحابة وذكروهم بالله أن لا يتعرضوا لقتالهم فإنهم لا يستحلون القتال في الشهر الحرام فأبى المشركون ذلك وقاتلوهم وبغوا عليهم فقاتلهم المسلمون ونصروا عليهم فنزلت هذه الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-22-60|Qur'an 22-60]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 22:60. {cite:lubab-nuqul-shamela-2247 22:60} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 22:60}

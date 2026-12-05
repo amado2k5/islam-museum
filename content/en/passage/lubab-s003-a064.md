@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a064
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s003-a064.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of Al 'Imran 3:28, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "It is not taken" — is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «لا يتخذ».
+The verse is not taken as adherent. Ibn Jarir narrated through Saeed or Ikrimah from Ibn Abbas who said: Al-Hajjaj ibn Amr was an ally of Ka'b ibn al-Ashraf, Ibn Abi al-Haqiq, and Qays ibn Zayd who had formed a group of the Ansar to dissuade them from their religion. Rifa'ah ibn al-Mundhir, Abdullah ibn Jubayr, and Sa'd ibn Hathmah said to those troops: 'Avoid these Jews and beware of their inner self, lest they lead you away from your religion.' But they refused, so Allah revealed about them: 'The believers do not follow His saying: And Allah is over all things competent.' [29]
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Imran, verse 28. The verse [[passage/quran-3-28|3-28]].
 
-لا يتخذ الآية أخرج ابن جرير من طريق سعيد أو عكرمة عن ابن عباس قال كان الحجاج بن عمرو حليف كعب بن الأشرف وابن أبي الحقيق وقيس بن زيد قد بطنوا بنفر من الأنصار ليفتنوهم عن دينهم فقال رفاعة بن المنذر وعبد الله بن جبير وسعد بن حثمة لأولئك النفر اجتنبوا هؤلاء النفر من يهود واحذروا مباطنتهم لا يفتنوكم عن دينكم فأبوا فأنزل الله فيهم لا يتخذ المؤمنون إلى قوله والله على كل شئ قدير [29]
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-3-28|Qur'an 3-28]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his Records 3:28. {cite:lubab-nuqul-shamela-2247 3:28} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 3:28}

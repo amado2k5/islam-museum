@@ -2,17 +2,17 @@
 id: passage/lubab-s015-a047
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s015-a047.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Hijr 15:47, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "And We removed that which is in their breasts of malice" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ونزعنا ما في صدورهم من غل».
+And We removed what was in their hearts of malice. Ibn Abi Hatim narrated from Ali ibn al-Husayn that this verse was revealed about Abu Bakr and Umar, and We removed what was in their hearts of malice. It was said, and what grudge was the grudge of the pre-Islamic era? He said that Banu Tamim, Banu Adi, and Banu Hashim had enmity among them in the pre-Islamic period. When these people embraced Islam, they fell in love. Abu Bakr grabbed the side, and Ali warmed his hand and pressed Abu Bakr's waist with it. So this verse was revealed.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Hijr, verse 47. The verse [[passage/quran-15-47|15-47]].
 
-ونزعنا ما في صدورهم من غل الآية أخرج ابن أبي حاتم عن علي بن الحسين أن هذه الآية نزلت في أبي بكر وعمر ونزعنا ما في صدورهم من غل قيل وأي غل قال غل الجاهلية إن بني تميم وبني عدي وبني هاشم كان بينهم في الجاهلية عداوة فلما أسلم هؤلاء القوم تحابوا فأخذت أبا بكر الخاصرة فجعل علي يسخن يده فيكمد بها خاصرة أبي بكر فنزلت هذه الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-15-47|Qur'an 15-47]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 15:47. {cite:lubab-nuqul-shamela-2247 15:47} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 15:47}

@@ -2,17 +2,17 @@
 id: passage/lubab-s024-a055
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s024-a055.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of an-Nur 24:55, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "Allah has promised those who believe" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «وعد الله الذين آمنوا».
+Allah promised those who believed. The verse was narrated by Al-Hakim and authenticated it, and Al-Tabarani narrated from Abu ibn Ka'b who said: When the Messenger of Allah and his companions arrived in Medina and the Ansar gave them shelter, the Arabs threw them from a single bow, and they would not spend the night except armed and would not sleep except in it. They said, "You see, we will live until we sleep safely and securely, fearing none but Allah." So the promise of Allah was revealed: Those of you who believed were revealed. The verse was revealed. Ibn Abi Hatim narrated from Al-Bara', who said: This verse was revealed about us while we were in great fear.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah An-Nur, verse 55. The verse [[passage/quran-24-55|24-55]].
 
-وعد الله الذين آمنوا الآية أخرج الحاكم وصححه والطبراني عن أبي بن كعب قال لما قدم رسول الله وأصحابه المدينة وآوتهم الأنصار رمتهم العرب عن قوس واحدة وكانوا لا يبيتون الا بالسلاح ولا يصبحون إلا فيه فقالوا ترون أنا نعيش حتى نبيت آمنين مطمئنين لا نخاف إلا الله فنزلت وعد الله الذين آمنوا منكم الآية وأخرج ابن أبي حاتم عن البراء قال فينا نزلت هذه الآية ونحن في خوف شديد
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-24-55|Qur'an 24-55]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in its records 24:55. {cite:lubab-nuqul-shamela-2247 24:55} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 24:55}

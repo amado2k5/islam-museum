@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a143
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s003-a143.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of Al 'Imran 3:143, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "And indeed, you were" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ولقد كنتم».
+And you were indeed the verse. Ibn Abi Hatim narrated through Al-Aufi from Ibn Abbas that some of the Companions used to say, "If only we could be killed as the companions of Badr were killed, or if only we could have a day like the day of Badr in which we fight the polytheists and do good therein, or seek martyrdom and Paradise or life and provision." But Allah made them witness no one. They did not stay long except for those of them whom Allah willed, then Allah revealed. And indeed, you used to wish for death. The verse
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Imran, verse 143. The verse [[passage/quran-3-143|3-143]].
 
-ولقد كنتم الآية أخرج ابن أبي حاتم من طريق العوفي عن ابن عباس أن رجالا من الصحابة كانوا يقولون ليتنا نقتل كما قتل اصحاب بدر أو ليت لنا يوما كيوم بدر نقاتل فيه المشركين ونبلى فيه خيرا أو نلتمس الشهادة والجنة أو الحياة والرزق فأشهدهم الله أحدا فلم يلبثوا إلا من شاء الله منهم فأنزل الله ولقد كنتم تمنون الموت الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-3-143|Qur'an 3-143]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 3:143. {cite:lubab-nuqul-shamela-2247 3:143} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 3:143}

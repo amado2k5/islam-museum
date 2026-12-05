@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a084
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s009-a084.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of Bara'a (at-Tawba) 9:84, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "And do not send blessings upon any of them" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti regarding this place:
 
-The verse, in al-Suyuti's heading: «ولا تصل على أحد منهم».
+And do not pray over any of them. The verse was narrated by the two Shaykhs from Ibn Umar, who said: When Abdullah ibn Ubayy died, his son came to the Messenger of Allah and asked him to give him his shirt to shroud his father. He gave it to him, then asked him to pray over him. He stood up to pray over him. Umar ibn al-Khattab stood up, took his garment, and said: O Messenger of Allah, pray over him, for your Lord has forbidden you to pray over the hypocrites. He said: Allah has only given me the choice of prayer. He said, 'Ask forgiveness for them or not ask forgiveness for them. If you ask forgiveness for them seventy times and I will increase it to seventy.' He said, 'He is a hypocrite.' So pray over him, and Allah revealed. Do not pray over any of them, and do not stand at his grave. So he abandoned the prayer over them. This is reported from the hadith of Umar, Anas, Jabir, and others (K)
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Bara'ah, verse 84. The verse [[passage/quran-9-84|9-84]].
 
-ولا تصل على أحد منهم الآية روى الشيخان عن ابن عمر قال لما توفي عبد الله ابن أبي جاء ابنه إلى رسول الله فسأله أن يعطيه قميصه يكفن فيه أباه فأعطاه ثم سأله أن يصلي عليه فقام ليصلي عليه فقام عمر بن الخطاب فأخذ بثوبه وقال يا رسول الله أتصلي عليه وقد نهاك ربك أن تصلي على المنافقين قال إنما خيرني الله فقال استغفر لهم أو لا تستغفر لهم إن تستغفر لهم سبعين مرة وسأزيده على السبعين فقال إنه منافق فصلي عليه فأنزل الله ولا تصل على أحد منهم مات أبدا ولا تقم على قبره فترك الصلاة عليهم وورد ذلك من حديث عمر وأنس وجابر وغيرهم ⁦(ك)⁩
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-9-84|Qur'an 9-84]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 9:84. {cite:lubab-nuqul-shamela-2247 9:84} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 9:84}

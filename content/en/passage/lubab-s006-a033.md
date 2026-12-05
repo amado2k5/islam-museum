@@ -2,17 +2,17 @@
 id: passage/lubab-s006-a033
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s006-a033.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-An'am 6:33, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "We may know that he will grieve you" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «قد نعلم إنه ليحزنك».
+We may know that the verse saddens you. Al-Tirmidhi and Al-Hakim narrated from Ali that Abu Jahl said to the Prophet, "We do not deny you, but we deny what you have brought. So Allah revealed, for they do not deny you, but the wrongdoers deny the signs of Allah."
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-An'am, verse 33. The verse [[passage/quran-6-33|6-33]].
 
-قد نعلم إنه ليحزنك الآية روى الترمذي والحاكم عن علي أن أبا جهل قال للنبي إنا لا نكذبك ولكن نكذب بما جئت به فأنزل الله فإنهم لا يكذبوك ولكن الظالمين بآيات الله يجحدون
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-6-33|Qur'an 6-33]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 6:33. {cite:lubab-nuqul-shamela-2247 6:33} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 6:33}

@@ -2,17 +2,17 @@
 id: passage/lubab-s008-a047
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s008-a047.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Anfal 8:47, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "And do not be" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ولا تكونوا».
+And do not be the verse. Ibn Jarir narrated from Muhammad ibn Ka'b al-Quradhi: When Quraysh went out from Mecca to Badr, they came out with chanting and tambourines, so Allah revealed, and do not be like those who left their homes arrogantly.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Anfal, verse 47. The verse [[passage/quran-8-47|8-47]].
 
-ولا تكونوا الآية أخرج ابن جرير عن محمد ابن كعب القرظي قال لما خرجت قريش من مكة إلى بدر خرجوا بالقيان والدفوف فأنزل الله ولا تكونوا كالذين خرجوا من ديارهم بطرا الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-8-47|Qur'an 8-47]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 8:47. {cite:lubab-nuqul-shamela-2247 8:47} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 8:47}
