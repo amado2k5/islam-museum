@@ -2,10 +2,15 @@
 id: passage/muslim-2785
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-2785.md}
 ---
-## موجز
-صحیح مسلم کے کتاب صفۃ القیامۃ والجنۃ والنار میں ابو ہریرہ کی روایت: انسان کا حقیقی وزن اللہ کے نزدیک اس کے جسم میں نہیں، اور اس کے ساتھ سورۃ الکہف کی ایک آیت ⁦(سورۃ الکہف: 105)⁩ کا حوالہ ہے۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]۔
+## خلاصہ
+صحیح مسلم میں کتاب 'قیامت، جنت اور جہنم کی تفصیل' میں ابو ہریرہ کی روایت: انسان کا اصل بوجھ اللہ کے ساتھ ہے، جسم میں نہیں، اور اس کے قول کے ساتھ، 'ہم قیامت کے دن ان کے لیے وزن نہیں دیں گے' ⁦(الکحل 105)⁩۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]].
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+اسلامی مواد کی انسائیکلوپیڈیا میں یہ حدیث اپنے ایک کارڈ پر شامل ہے۔ {cite:islamenc 101/22891}
