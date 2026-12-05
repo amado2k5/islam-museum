@@ -2,9 +2,10 @@
 
 For students, teachers and anyone curious. Written 3 December 2026. Arabic: `PUBLIC_EXPLORER_GUIDE.ar.md`.
 
-**Status.** The pages described here are built and are not on the live site yet; they appear when the founder
-deploys the graph service and the site. Until then the Connections explorer (`/en/graph/`), which needs no service,
-is the way to see a record's neighbours.
+**Status.** The pages described here have been on the live site since 4 December 2026, when the founder deployed the
+graph service and the site. The workbench has its text in all seven languages; the views' labels are written in Arabic
+and English and are still English in the other five. When the service does not answer, each page shows its own words,
+and the Connections explorer (`/en/graph/`), which needs no service, is the way to see a record's neighbours.
 
 **What to keep in mind.** The museum's records were drafted by AI agents from sources each record names, and most
 have not been read by a human editor yet; each page says so. The pictures here show what those records state. A

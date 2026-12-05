@@ -1,9 +1,9 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "islam.museum static JSON API",
+    "title": "islam.museum API: the static JSON files and the graph query service",
     "version": "v1",
-    "description": "Read-only JSON files generated from the museum's knowledge graph at build time. There is no runtime server: every response is a static file. Prose is CC BY-SA 4.0; structured data is CC0 1.0. See https://github.com/amado2k5/islam-museum/blob/main/docs/data/README.md.",
+    "description": "Two read-only parts. (1) The static API: JSON files generated from the museum's knowledge graph at build time, under https://api.islam.museum/api/v1; for these there is no runtime server, every response is a static file, and they hold every record in full. (2) The graph query service, in production since 4 December 2026: the paths tagged graph-service, served under https://api.islam.museum/v1/graph (each of those paths names that server). It answers questions that cross the whole graph from a read projection of the same records and relations, loaded from git into a graph database; it runs fixed, parameterised queries and no AI model, accepts no query language, and every answer names the git commit it was loaded from, which can be older than the static files. Prose is CC BY-SA 4.0; structured data is CC0 1.0. See https://github.com/amado2k5/islam-museum/blob/main/docs/data/README.md.",
     "license": {
       "name": "CC0 1.0 (data); CC BY-SA 4.0 (prose)",
       "url": "https://creativecommons.org/publicdomain/zero/1.0/"
@@ -963,8 +963,8 @@
     },
     "/ghayb.json": {
       "get": {
-        "operationId": "getQudsi",
-        "summary": "Hadith Qudsi Browser dataset",
+        "operationId": "getGhayb",
+        "summary": "Ghayb Browser dataset",
         "description": "Since v3.0.0 this path returns a manifest, not the whole collection: {class|feature|graph, generated, source, total, shard_by, cap_bytes, shards: [{key, href, count}], parts?, dataset: {notice, release, doi, asset, download}}. Read the shards it lists (each at most about 5 MB), or download the whole file from the dataset release. Before: The Ghayb Browser dataset: every record tagged ghayb-browser (unseen topics — jinn, angels, the soul, time measures, the Ascent, unseen creations, the barzakh, signs of the Hour) with kind, wings, themes, tags and edges.",
         "responses": {
           "200": {
@@ -1780,6 +1780,1023 @@
           }
         }
       ]
+    },
+    "/": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphIndex",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "The graph query service: its endpoints and MCP tools",
+        "description": "What the service is, the languages it answers in, one example call for each endpoint, the MCP transport and tools, where its documentation is, and the licences. Cached for an hour; does not ask the database.",
+        "responses": {
+          "200": {
+            "description": "{api, version, environment, about, languages, endpoints, mcp {transport, protocolVersions, tools}, documentation, license}",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    },
+    "/health": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphHealth",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "What is loaded: counts, the commit and time of the last load",
+        "description": "How many records and relations the database holds, how much of the database tier that uses, the git commit and time of the last load from git and its mode, and the time of the last keep-alive write. Cached for a minute.",
+        "responses": {
+          "200": {
+            "description": "{api, version, endpoint, status, environment, counts {nodes, relationships}, tier {name, limit_nodes, limit_relationships, nodes_used_percent, relationships_used_percent}, graph {commit, synced_at, mode, projection_version, environment}, heartbeat {last_write, schedule}}",
+            "content": {
+              "application/json": {}
+            }
+          },
+          "503": {
+            "$ref": "#/components/responses/GraphUnavailable"
+          }
+        }
+      }
+    },
+    "/search": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphSearch",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "Records by name, in any of the seven languages",
+        "description": "Looks a name up in the name index and returns the best matches with their ids. Use it first when you have a name and not an id.",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": true,
+            "description": "A name or part of one, in any script (الشافعي, al-Shafii, Ibn Sina). Punctuation is dropped; at most 80 characters are read; at least one letter is needed.",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphNodeTypes"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Most results to return.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 25,
+              "default": 10
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphLang"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Every answer carries api, version, endpoint, lang, dir (rtl or ltr), query (the parameters as read), queryHash (a token the export endpoint accepts), graph {commit, synced_at} and license. Then counts {results} and results: [{id, class, label, label_lang, label_ar, label_en, summary, review, degree, url, record}], best match first.",
+            "headers": {
+              "x-graph-cache": {
+                "description": "hit when the answer came from the edge cache, miss when the database was asked. Answers are cached for a day and the cache is retired by the next load of the graph.",
+                "schema": {
+                  "type": "string",
+                  "enum": [
+                    "hit",
+                    "miss"
+                  ]
+                }
+              }
+            },
+            "content": {
+              "application/json": {}
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/GraphBadRequest"
+          },
+          "429": {
+            "$ref": "#/components/responses/GraphTooManyRequests"
+          },
+          "503": {
+            "$ref": "#/components/responses/GraphUnavailable"
+          }
+        }
+      }
+    },
+    "/neighborhood": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphNeighborhood",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "The records within 1 to 3 steps of a record",
+        "description": "The records connected to one record, best-connected first, with the typed relations among them and a count by Hijri century. The static file /graph/{class}/{slug}.json holds a fixed two-step neighbourhood of at most 40 records; this endpoint goes to three steps and 300 records and takes filters.",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "query",
+            "required": true,
+            "description": "The record at the centre, as class/slug (person/al-shafii).",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z]+/[a-z0-9][a-z0-9-]{0,199}$"
+            }
+          },
+          {
+            "name": "depth",
+            "in": "query",
+            "required": false,
+            "description": "How many steps out.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3,
+              "default": 2
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphRelTypes"
+          },
+          {
+            "$ref": "#/components/parameters/graphNodeTypes"
+          },
+          {
+            "name": "minYearAH",
+            "in": "query",
+            "required": false,
+            "description": "Keep only records dated in or after this Hijri year.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1600
+            }
+          },
+          {
+            "name": "maxYearAH",
+            "in": "query",
+            "required": false,
+            "description": "Keep only records dated in or before this Hijri year. Must not be before minYearAH.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 1600
+            }
+          },
+          {
+            "name": "includeUndated",
+            "in": "query",
+            "required": false,
+            "description": "With a span of years: keep the records that carry no date as well.",
+            "schema": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Most records to return; truncated says when more exist.",
+            "schema": {
+              "type": "integer",
+              "minimum": 10,
+              "maximum": 300,
+              "default": 120
+            }
+          },
+          {
+            "name": "detail",
+            "in": "query",
+            "required": false,
+            "description": "compact leaves the summary out of each record, for drawing.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "full",
+                "compact"
+              ],
+              "default": "full"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphLang"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Every answer carries api, version, endpoint, lang, dir (rtl or ltr), query (the parameters as read), queryHash (a token the export endpoint accepts), graph {commit, synced_at} and license. Then centre, counts {nodes, edges}, truncated, nodes (each with hop, its distance from the centre), edges, histogram {buckets, undated} by Hijri century, and citations. nodes are records {id, class, label, label_lang, label_ar, label_en, summary, dates, review, degree, sources, url (the page), record (the static JSON file), …}; edges are relations {from, to, type, label, inverse, inverse_label, verified, sources}; citations resolves every source id named. ",
+            "headers": {
+              "x-graph-cache": {
+                "description": "hit when the answer came from the edge cache, miss when the database was asked. Answers are cached for a day and the cache is retired by the next load of the graph.",
+                "schema": {
+                  "type": "string",
+                  "enum": [
+                    "hit",
+                    "miss"
+                  ]
+                }
+              }
+            },
+            "content": {
+              "application/json": {}
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/GraphBadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/GraphNotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/GraphTooManyRequests"
+          },
+          "503": {
+            "$ref": "#/components/responses/GraphUnavailable"
+          }
+        }
+      }
+    },
+    "/path": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphPath",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "How two records are connected",
+        "description": "The shortest recorded connection between two records, as ordered steps, each step a typed relation with its sources. mode shortest returns one path, all_shortest every path of that length, scholarly_chain only chains of teaching, authorship, commentary and response. When no connection is recorded within maxHops the answer is a 200 with found false: the graph holds what its sources state so far, so that is not evidence that none existed.",
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": true,
+            "description": "The first record, as class/slug.",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z]+/[a-z0-9][a-z0-9-]{0,199}$"
+            }
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": true,
+            "description": "The second record, as class/slug. Must differ from `from`.",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-z]+/[a-z0-9][a-z0-9-]{0,199}$"
+            }
+          },
+          {
+            "name": "maxHops",
+            "in": "query",
+            "required": false,
+            "description": "The longest chain to look for.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 6,
+              "default": 5
+            }
+          },
+          {
+            "name": "mode",
+            "in": "query",
+            "required": false,
+            "description": "Which paths to return.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "shortest",
+                "all_shortest",
+                "scholarly_chain"
+              ],
+              "default": "shortest"
+            }
+          },
+          {
+            "name": "excludeUnverified",
+            "in": "query",
+            "required": false,
+            "description": "Keep only relations that carry their own source, and pass through no wanted record (an id that has no page yet).",
+            "schema": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphRelTypes"
+          },
+          {
+            "$ref": "#/components/parameters/graphLang"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Every answer carries api, version, endpoint, lang, dir (rtl or ltr), query (the parameters as read), queryHash (a token the export endpoint accepts), graph {commit, synced_at} and license. Then found; when a path was found without narrowing the relations, strength (direct, or mention when at least one step is a work or passage that mentions or is about both ends) and strength_note; when none was, note; paths: [{hops, nodes, steps}], counts {paths, nodes, edges}, nodes, edges and citations. nodes are records {id, class, label, label_lang, label_ar, label_en, summary, dates, review, degree, sources, url (the page), record (the static JSON file), …}; edges are relations {from, to, type, label, inverse, inverse_label, verified, sources}; citations resolves every source id named. ",
+            "headers": {
+              "x-graph-cache": {
+                "description": "hit when the answer came from the edge cache, miss when the database was asked. Answers are cached for a day and the cache is retired by the next load of the graph.",
+                "schema": {
+                  "type": "string",
+                  "enum": [
+                    "hit",
+                    "miss"
+                  ]
+                }
+              }
+            },
+            "content": {
+              "application/json": {}
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/GraphBadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/GraphNotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/GraphTooManyRequests"
+          },
+          "503": {
+            "$ref": "#/components/responses/GraphUnavailable"
+          }
+        }
+      }
+    },
+    "/lineage": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphLineage",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "A scholar's teachers and students, level by level",
+        "description": "A scholar's chain of teachers and of students, up to three levels, from the recorded student_of relations, each with its sources. The graph records the teacher-student ties its sources state so far, so a chain here is a floor, not the whole of a scholar's teachers or students.",
+        "parameters": [
+          {
+            "name": "scholar",
+            "in": "query",
+            "required": true,
+            "description": "The scholar, as class/slug (person/al-shafii); a bare slug is read as a person.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "direction",
+            "in": "query",
+            "required": false,
+            "description": "Whose chain to return.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "teachers",
+                "students",
+                "both"
+              ],
+              "default": "both"
+            }
+          },
+          {
+            "name": "depth",
+            "in": "query",
+            "required": false,
+            "description": "How many levels.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3,
+              "default": 2
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Most records to return; truncated says when more exist.",
+            "schema": {
+              "type": "integer",
+              "minimum": 10,
+              "maximum": 300,
+              "default": 80
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphLang"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Every answer carries api, version, endpoint, lang, dir (rtl or ltr), query (the parameters as read), queryHash (a token the export endpoint accepts), graph {commit, synced_at} and license. Then scholar, teachers and students (each a list of levels, each level a list of record ids), counts {nodes, edges}, truncated, note, nodes, edges and citations. nodes are records {id, class, label, label_lang, label_ar, label_en, summary, dates, review, degree, sources, url (the page), record (the static JSON file), …}; edges are relations {from, to, type, label, inverse, inverse_label, verified, sources}; citations resolves every source id named. ",
+            "headers": {
+              "x-graph-cache": {
+                "description": "hit when the answer came from the edge cache, miss when the database was asked. Answers are cached for a day and the cache is retired by the next load of the graph.",
+                "schema": {
+                  "type": "string",
+                  "enum": [
+                    "hit",
+                    "miss"
+                  ]
+                }
+              }
+            },
+            "content": {
+              "application/json": {}
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/GraphBadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/GraphNotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/GraphTooManyRequests"
+          },
+          "503": {
+            "$ref": "#/components/responses/GraphUnavailable"
+          }
+        }
+      }
+    },
+    "/lexicon-bridge": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphLexiconBridge",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "A term, and the texts, schools and scholars around it",
+        "description": "From a term to the texts that speak of it, the schools that hold positions on it and the scholars tied to it. Give termSlug (a concept record) or root. root is a search for letters in record names; it is not a morphological analysis of an Arabic root.",
+        "parameters": [
+          {
+            "name": "termSlug",
+            "in": "query",
+            "required": false,
+            "description": "A concept record: its id (concept/ijma) or its slug (ijma). Required unless root is given.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "root",
+            "in": "query",
+            "required": false,
+            "description": "Letters or a word to look for in the names of concepts and works (إجماع, qiyas). Used only when termSlug is absent; at most 80 characters.",
+            "schema": {
+              "type": "string",
+              "maxLength": 80
+            }
+          },
+          {
+            "name": "depth",
+            "in": "query",
+            "required": false,
+            "description": "How many steps out from the term.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 4,
+              "default": 2
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Most records to return; truncated says when more exist.",
+            "schema": {
+              "type": "integer",
+              "minimum": 10,
+              "maximum": 300,
+              "default": 120
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphLang"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Every answer carries api, version, endpoint, lang, dir (rtl or ltr), query (the parameters as read), queryHash (a token the export endpoint accepts), graph {commit, synced_at} and license. Then term, method (how the term was found), matches, groups {texts, schools, scholars, concepts, passages, practices, questions} (record ids), counts {nodes, edges}, truncated, nodes, edges and citations. nodes are records {id, class, label, label_lang, label_ar, label_en, summary, dates, review, degree, sources, url (the page), record (the static JSON file), …}; edges are relations {from, to, type, label, inverse, inverse_label, verified, sources}; citations resolves every source id named. ",
+            "headers": {
+              "x-graph-cache": {
+                "description": "hit when the answer came from the edge cache, miss when the database was asked. Answers are cached for a day and the cache is retired by the next load of the graph.",
+                "schema": {
+                  "type": "string",
+                  "enum": [
+                    "hit",
+                    "miss"
+                  ]
+                }
+              }
+            },
+            "content": {
+              "application/json": {}
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/GraphBadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/GraphNotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/GraphTooManyRequests"
+          },
+          "503": {
+            "$ref": "#/components/responses/GraphUnavailable"
+          }
+        }
+      }
+    },
+    "/viewpoints": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphViewpoints",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "The recorded positions on a contested matter",
+        "description": "Every position a record's perspectives block states, in the record's own order (Sunni positions first, then the academic view, then others), each attributed, labelled by tradition and cited, with the people named as holding it and, for each, the schools, places, works and teachers on record. The museum records the positions and gives no verdict. A record without a perspectives block answers with an empty list and a note that says so.",
+        "parameters": [
+          {
+            "name": "topicSlug",
+            "in": "query",
+            "required": true,
+            "description": "A record with a perspectives block: its id (concept/adalat-al-sahaba), or its slug when only one such record has it.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphLang"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Every answer carries api, version, endpoint, lang, dir (rtl or ltr), query (the parameters as read), queryHash (a token the export endpoint accepts), graph {commit, synced_at} and license. Then topic (the record), note, counts {perspectives, holders}, perspectives: [{id, position, tradition, standing, stance, summary, sources, holders: [{person, schools, places, works, teachers}]}] and citations.",
+            "headers": {
+              "x-graph-cache": {
+                "description": "hit when the answer came from the edge cache, miss when the database was asked. Answers are cached for a day and the cache is retired by the next load of the graph.",
+                "schema": {
+                  "type": "string",
+                  "enum": [
+                    "hit",
+                    "miss"
+                  ]
+                }
+              }
+            },
+            "content": {
+              "application/json": {}
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/GraphBadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/GraphNotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/GraphTooManyRequests"
+          },
+          "503": {
+            "$ref": "#/components/responses/GraphUnavailable"
+          }
+        }
+      }
+    },
+    "/backbone": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphBackbone",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "The records with the most relations to one another",
+        "description": "The records of the asked classes with the most relations of the asked types to one another, and those relations: the graph at a glance. It is a picture of what the museum has recorded most about, not a ranking of importance. Mentions (a passage naming a record) are left out unless asked for.",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "How many records.",
+            "schema": {
+              "type": "integer",
+              "minimum": 100,
+              "maximum": 3000,
+              "default": 1000
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphNodeTypes"
+          },
+          {
+            "$ref": "#/components/parameters/graphRelTypes"
+          },
+          {
+            "name": "includeMentions",
+            "in": "query",
+            "required": false,
+            "description": "Count and return the mentions relations as well.",
+            "schema": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphLang"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Every answer carries api, version, endpoint, lang, dir (rtl or ltr), query (the parameters as read), queryHash (a token the export endpoint accepts), graph {commit, synced_at} and license. Then counts {nodes, edges}, truncated, note, relations (the relation types present), nodes: [{id, class, kind, label, label_ar, label_en, dates, coordinates, degree, ties, url, record}], edges: [{from, to, type, verified}] and histogram {buckets, undated}.",
+            "headers": {
+              "x-graph-cache": {
+                "description": "hit when the answer came from the edge cache, miss when the database was asked. Answers are cached for a day and the cache is retired by the next load of the graph.",
+                "schema": {
+                  "type": "string",
+                  "enum": [
+                    "hit",
+                    "miss"
+                  ]
+                }
+              }
+            },
+            "content": {
+              "application/json": {}
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/GraphBadRequest"
+          },
+          "429": {
+            "$ref": "#/components/responses/GraphTooManyRequests"
+          },
+          "503": {
+            "$ref": "#/components/responses/GraphUnavailable"
+          }
+        }
+      }
+    },
+    "/shape": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphShape",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "What the graph is made of",
+        "description": "Counts of what is on record on the day of the load: records by class, relations by type and from class to class, dated records by Hijri century. Stubs are wanted records: an id other records point to that has no page yet.",
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/graphLang"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Every answer carries api, version, endpoint, lang, dir (rtl or ltr), query (the parameters as read), queryHash (a token the export endpoint accepts), graph {commit, synced_at} and license. Then counts {classes, records, stubs, relation_types, relations}, note, classes: [{class, label, records, stubs}], types: [{type, label, count}], relations: [{from, type, label, to, count}] and centuries: [{century_ah, class, records}].",
+            "headers": {
+              "x-graph-cache": {
+                "description": "hit when the answer came from the edge cache, miss when the database was asked. Answers are cached for a day and the cache is retired by the next load of the graph.",
+                "schema": {
+                  "type": "string",
+                  "enum": [
+                    "hit",
+                    "miss"
+                  ]
+                }
+              }
+            },
+            "content": {
+              "application/json": {}
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/GraphBadRequest"
+          },
+          "429": {
+            "$ref": "#/components/responses/GraphTooManyRequests"
+          },
+          "503": {
+            "$ref": "#/components/responses/GraphUnavailable"
+          }
+        }
+      }
+    },
+    "/export": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphExport",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "A selection of the graph as JSON-LD, GraphML, CSV or BibTeX",
+        "description": "The records named, or the records of an earlier answer, with the relations among them, in a format other tools read. BibTeX lists the sources cited. Give slugs or queryHash.",
+        "parameters": [
+          {
+            "name": "slugs",
+            "in": "query",
+            "required": false,
+            "description": "Record ids, comma-separated (at most 200). Required unless queryHash is given.",
+            "schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z]+/[a-z0-9][a-z0-9-]{0,199}$"
+              },
+              "maxItems": 200
+            }
+          },
+          {
+            "name": "queryHash",
+            "in": "query",
+            "required": false,
+            "description": "The queryHash of an earlier answer of neighborhood, path, lineage, lexicon-bridge or backbone: exports what that answer held.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "required": false,
+            "description": "The format of the file.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "json-ld",
+                "graphml",
+                "csv",
+                "bibtex"
+              ],
+              "default": "json-ld"
+            }
+          },
+          {
+            "name": "part",
+            "in": "query",
+            "required": false,
+            "description": "For csv, which table: the relations or the records.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "edges",
+                "nodes"
+              ],
+              "default": "edges"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphLang"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The file, with content-disposition inline and a name that ends in the format's extension (jsonld, graphml, csv, bib).",
+            "headers": {
+              "x-graph-cache": {
+                "description": "hit when the answer came from the edge cache, miss when the database was asked. Answers are cached for a day and the cache is retired by the next load of the graph.",
+                "schema": {
+                  "type": "string",
+                  "enum": [
+                    "hit",
+                    "miss"
+                  ]
+                }
+              }
+            },
+            "content": {
+              "application/ld+json": {},
+              "application/graphml+xml": {},
+              "text/csv": {},
+              "application/x-bibtex": {}
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/GraphBadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/GraphNotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/GraphTooManyRequests"
+          },
+          "503": {
+            "$ref": "#/components/responses/GraphUnavailable"
+          }
+        }
+      }
+    },
+    "/files/{queryHash}.{ext}": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "get": {
+        "operationId": "graphExportFile",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "The same export at an address that ends in its format",
+        "description": "For programs that open a graph by its address and read the format from the end of it. queryHash is the token an earlier answer returned; the extension chooses the format.",
+        "parameters": [
+          {
+            "name": "queryHash",
+            "in": "path",
+            "required": true,
+            "description": "The queryHash of an earlier answer of neighborhood, path, lineage, lexicon-bridge or backbone.",
+            "schema": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9_-]{8,3000}$"
+            }
+          },
+          {
+            "name": "ext",
+            "in": "path",
+            "required": true,
+            "description": "graphml, jsonld (JSON-LD), csv or bib (BibTeX).",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "graphml",
+                "jsonld",
+                "csv",
+                "bib"
+              ]
+            }
+          },
+          {
+            "name": "part",
+            "in": "query",
+            "required": false,
+            "description": "For csv, which table: the relations or the records.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "edges",
+                "nodes"
+              ],
+              "default": "edges"
+            }
+          },
+          {
+            "$ref": "#/components/parameters/graphLang"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The file, as from /export.",
+            "headers": {
+              "x-graph-cache": {
+                "description": "hit when the answer came from the edge cache, miss when the database was asked. Answers are cached for a day and the cache is retired by the next load of the graph.",
+                "schema": {
+                  "type": "string",
+                  "enum": [
+                    "hit",
+                    "miss"
+                  ]
+                }
+              }
+            },
+            "content": {
+              "application/ld+json": {},
+              "application/graphml+xml": {},
+              "text/csv": {},
+              "application/x-bibtex": {}
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/GraphBadRequest"
+          },
+          "404": {
+            "$ref": "#/components/responses/GraphNotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/GraphTooManyRequests"
+          },
+          "503": {
+            "$ref": "#/components/responses/GraphUnavailable"
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "servers": [
+        {
+          "url": "https://api.islam.museum/v1/graph",
+          "description": "The graph query service (a read-only Cloudflare Worker over a Neo4j read projection of the graph in git)"
+        }
+      ],
+      "post": {
+        "operationId": "graphMcp",
+        "tags": [
+          "graph-service"
+        ],
+        "summary": "The same questions as Model Context Protocol tools",
+        "description": "A Model Context Protocol server over Streamable HTTP (protocol 2026-07-28, and the handshake revisions 2025-11-25, 2025-06-18 and 2025-03-26). Six read-only tools: find_entity, get_entity_neighborhood, find_historical_connection, trace_intellectual_lineage, explore_arabic_root_history, compare_scholarly_viewpoints. Each stands for one of the endpoints above and returns its answer; tools/list gives each tool its own parameters. One JSON-RPC 2.0 request per POST; the server keeps no session and opens no stream. No sign-in. Every POST counts toward the limit of 60 a minute.",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "description": "A JSON-RPC 2.0 message of the Model Context Protocol (initialize, tools/list, tools/call, …)."
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "The JSON-RPC answer.",
+            "content": {
+              "application/json": {}
+            }
+          },
+          "202": {
+            "description": "A notification was accepted; there is no body."
+          },
+          "400": {
+            "description": "The body is not one JSON-RPC 2.0 request, or its protocol version or headers do not match it. The body is a JSON-RPC error.",
+            "content": {
+              "application/json": {}
+            }
+          },
+          "429": {
+            "$ref": "#/components/responses/GraphTooManyRequests"
+          }
+        }
+      }
     }
   },
   "components": {
@@ -1825,7 +2842,155 @@
           "type": "string",
           "pattern": "^[a-z0-9-]+$"
         }
+      },
+      "graphLang": {
+        "name": "lang",
+        "in": "query",
+        "required": false,
+        "description": "Language of names, summaries and relation labels. A record with no name or summary in that language answers in English, else in Arabic, and says which (label_lang, summary_lang).",
+        "schema": {
+          "type": "string",
+          "enum": [
+            "ar",
+            "en",
+            "ur",
+            "tr",
+            "id",
+            "fr",
+            "es"
+          ],
+          "default": "ar"
+        }
+      },
+      "graphRelTypes": {
+        "name": "relTypes",
+        "in": "query",
+        "required": false,
+        "style": "form",
+        "explode": false,
+        "description": "Relations to follow, comma-separated (at most 60): predicates of schema/predicates.yaml by their forward or inverse name (student_of, authored, born_in, …), or a group (teacher_student, authored_commented, refuted_debated, influence, cited_in, located_in, family, affiliation). A name the graph does not have is a 400 that names it. Default: all.",
+        "schema": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 60
+        }
+      },
+      "graphNodeTypes": {
+        "name": "nodeTypes",
+        "in": "query",
+        "required": false,
+        "style": "form",
+        "explode": false,
+        "description": "Classes to keep, comma-separated (person, work, group, concept, place, event, …; scholar, text, sect and era are read as person, work, group and period). A name that is not a class of the graph is a 400 that lists the classes. Default: all.",
+        "schema": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 60
+        }
+      }
+    },
+    "schemas": {
+      "GraphError": {
+        "type": "object",
+        "required": [
+          "error"
+        ],
+        "properties": {
+          "error": {
+            "type": "object",
+            "required": [
+              "status",
+              "message"
+            ],
+            "properties": {
+              "status": {
+                "type": "integer",
+                "description": "The HTTP status again."
+              },
+              "message": {
+                "type": "string",
+                "description": "What was wrong, in a sentence a person can act on."
+              },
+              "param": {
+                "type": "string",
+                "description": "On a 400: the parameter that failed its check."
+              },
+              "fallback": {
+                "type": "string",
+                "description": "On a 500 or 503: where the static API holds a record's two-hop neighbourhood, which does not depend on this service."
+              }
+            }
+          }
+        }
+      }
+    },
+    "responses": {
+      "GraphBadRequest": {
+        "description": "A parameter is missing or fails its check; error.param names it and error.message says what it accepts. Never cached.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/GraphError"
+            }
+          }
+        }
+      },
+      "GraphNotFound": {
+        "description": "The record named is not in the graph (or the endpoint does not exist). Never cached.",
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/GraphError"
+            }
+          }
+        }
+      },
+      "GraphTooManyRequests": {
+        "description": "More than 60 requests in a minute from one address. Answers served from the cache (x-graph-cache: hit) are not counted.",
+        "headers": {
+          "retry-after": {
+            "description": "Seconds to wait: 60.",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        },
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/GraphError"
+            }
+          }
+        }
+      },
+      "GraphUnavailable": {
+        "description": "The graph database cannot be reached or has not been loaded. The static API does not depend on it; error.fallback says where a record's two-hop neighbourhood is.",
+        "headers": {
+          "retry-after": {
+            "description": "Seconds to wait: 120.",
+            "schema": {
+              "type": "integer"
+            }
+          }
+        },
+        "content": {
+          "application/json": {
+            "schema": {
+              "$ref": "#/components/schemas/GraphError"
+            }
+          }
+        }
       }
     }
-  }
+  },
+  "tags": [
+    {
+      "name": "graph-service",
+      "description": "The graph query service at https://api.islam.museum/v1/graph: questions across the whole graph, answered from a read projection of the graph in git. GET, HEAD and OPTIONS (POST for /mcp); open to any origin; no sign-in, no cookies. Reference: https://github.com/amado2k5/islam-museum/blob/main/docs/engineering/93-neo4j-graph-api.md"
+    }
+  ]
 }

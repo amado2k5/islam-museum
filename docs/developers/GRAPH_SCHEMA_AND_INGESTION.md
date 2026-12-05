@@ -2,9 +2,11 @@
 
 Written 3 December 2026.
 
-**Status.** The graph query service is built and tested locally, and both AuraDB Free instances (production and UAT) hold
-the full graph. **The Worker is not deployed**, so nothing answers at the public address today. `https://api.islam.museum/v1/graph`
-is the address the service will have in production, `https://uat-api.islam.museum/v1/graph` in UAT, and
+**Status.** The graph query service is **live in production since 4 December 2026** at `https://api.islam.museum/v1/graph`
+(the founder released the Worker that day). It is not released to UAT, where its address will be
+`https://uat-api.islam.museum/v1/graph`. Both AuraDB Free instances hold the graph as loaded on 3 December 2026 until the
+founder runs the sync again; `/v1/graph/health` names the commit and the time. On the day this was written, 3 December,
+nothing answered at the public address.
 `http://127.0.0.1:8799/v1/graph` is where `wrangler dev` serves it locally. Operations (going live, secrets, rotation,
 recovery) are in the runbook, [`docs/engineering/93-neo4j-graph-api.md`](../engineering/93-neo4j-graph-api.md); the decision is
 [`docs/adr/0003-graph-query-service.md`](../adr/0003-graph-query-service.md). The HTTP and MCP reference is

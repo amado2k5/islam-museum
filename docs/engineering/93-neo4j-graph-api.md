@@ -4,6 +4,8 @@ Runbook for the graph query service (decision: `docs/adr/0003-graph-query-servic
 
 **State on that day:** the code is in the repository; both AuraDB instances exist and hold the full graph; **no Worker is deployed and nothing is live.** Sections 5 and 6 are the founder's steps to make it live.
 
+**State on 4 December 2026:** the founder released the Worker to production (13:14 UTC, run 47341492785) and deployed the site (finished 22:07 UTC), so `https://api.islam.museum/v1/graph/` answers and the workbench and the views are on the live site in seven languages. Not done: the UAT release, and a sync of production since the load of 3 December. The current state is kept in `docs/status.md`.
+
 ## 1. What it is
 
 ```
@@ -189,7 +191,7 @@ All `GET`, all with `lang` (`ar` default, `en`, `ur`, `tr`, `id`, `fr`, `es`); a
 
 ## 12. The workbench: The Living Archive
 
-`/[lang]/graph/workbench/` (`site/src/pages/[lang]/graph/workbench/index.astro`), in seven languages, linked from the Connections explorer (`/[lang]/graph/`). Built 3 December 2026; like the service it calls, **not live until deployed**.
+`/[lang]/graph/workbench/` (`site/src/pages/[lang]/graph/workbench/index.astro`), in seven languages, linked from the Connections explorer (`/[lang]/graph/`). Built 3 December 2026; live since 4 December 2026, with the service it calls.
 
 - **Static part** (read without JavaScript, indexed by search): what the workbench is for, and the five curated exhibits of `site/src/data/workbench-presets.json`, each with links to its records' own pages.
 - **The workbench** (`site/public/shell/workbench.js`, `workbench.css`; plain files, not bundled, loaded by this page only): hidden until `GET /v1/graph/health` answers `ok`. If it does not, the page says so and points at the Connections explorer, which works from static files. So the site can be deployed before the Worker.
@@ -210,11 +212,17 @@ All `GET`, all with `lang` (`ar` default, `en`, `ur`, `tr`, `id`, `fr`, `es`); a
 
 **To run it locally** (three terminals, or the two temporary entries described in the pull request): the mirror (section 8), the Worker (`cd workers/graph-api && npx wrangler dev -c wrangler.toml --local --port 8799`), the site (`cd site && NODE_OPTIONS=--max-old-space-size=12288 npx astro dev --port 4323`), then `http://localhost:4323/en/graph/workbench/?api=http://127.0.0.1:8799/v1/graph`. The `?api=` override is honoured only on a page served from `localhost` and only for a local `/v1/graph` address.
 
-**Held until the service is live** (`docs/delegation/neo4j-graph-api-proposal.md` section 4): the chip on record pages, the link from perspectives blocks, `llms.txt` and the OpenAPI description, and a header menu entry.
+**Switched on once the service was live** (4 December 2026, on the founder's word; `docs/delegation/neo4j-graph-api-proposal.md` section 4). They reach the live site at the founder's next build and deploy.
+
+- **Two links on record pages**, written by the plain file `site/public/shell/entity.js` (one upload; no record page is rebuilt for them, and the layout does not hold their words). "Trace lineage and connections" stands beside the chip that opens the graph explorer and opens `/<lang>/graph/workbench/?mode=explore&root=<id>`. "See the scholars behind these positions" stands under the opinions and opens `?mode=viewpoints&topic=<id>`; it appears only where the page shows the record's own positions (a panel carries the position's id; the graph does not hold positions that only a prose file states) and at least one of them names a person. The script takes the record's id from the page and the words from a table of the seven languages copied from `i18n/<lang>.yaml` (`workbench.trace_bar`, `workbench.viewpoints_network`). Counted on 4 December 2026: 563 records have a perspectives block and 339 of them name a person; on 195 of those the page shows the record's own positions and gets the link, and on the other 144 an article states its own positions, the page shows those without holders, and the link is absent (the script cannot tell from such a page that the record has positions of its own; a marker in the layout would let it, at the cost of rebuilding those pages). It asks the graph service nothing, so it cannot know whether the service is up or whether a record added since the last sync is in the database yet: the workbench says so itself in either case. `scripts/entity-links.test.ts` runs the script on a stand-in page and holds the words, the addresses and the conditions.
+- **`llms.txt`** has a section "Graph query service" (`site/src/pages/llms.txt.ts`), with one example call for each endpoint and no figure that a sync would make untrue.
+- **The OpenAPI file** (`site/public/openapi/v1.json`, copied to `/api/v1/openapi.json` by the API export) describes the thirteen addresses of the service as paths tagged `graph-service`, each naming `https://api.islam.museum/v1/graph` as its server, so the static API's paths keep theirs. `scripts/graph-service-listed.test.ts` reads the Worker's code (`PARAMS`, the checks in `handlers.js`, `FORMATS`, the MCP tools) and fails when the file or `llms.txt` says something else. A change to an endpoint's parameters is a change to the OpenAPI file in the same commit.
+
+**Still held:** the developers page (`/[lang]/developers/`), which the service's own index names as its guide and which does not describe the service yet (new text there needs all seven languages); and a header menu entry (a `rewrites-all-pages` change, the founder's timing).
 
 ## 13. Views of the graph
 
-`/[lang]/graph/views/` (hub) and one page per view under it (`site/src/pages/[lang]/graph/views/`), in the museum's seven languages, linked from the landing page's Explore cards, the Connections explorer and the workbench. Built 3 December 2026 at the founder's request for the open-source visualisation tools that fit the graph service; like the service, **not live until deployed**.
+`/[lang]/graph/views/` (hub) and one page per view under it (`site/src/pages/[lang]/graph/views/`), in the museum's seven languages, linked from the landing page's Explore cards, the Connections explorer and the workbench. Built 3 December 2026 at the founder's request for the open-source visualisation tools that fit the graph service; live since 4 December 2026, with the service.
 
 | Page | What it draws | Asks | Drawn with |
 |---|---|---|---|
