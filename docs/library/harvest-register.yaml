@@ -18659,6 +18659,57 @@ books:
     completion: downloaded
     unverified: [title, author, edition]
   # END books:ia-gemini-20261205
+  # BEGIN books:shamela-crawl-20261205
+  # Books fetched page by page from shamela.ws with the vast11 browser crawl (docs/engineering/99, 101); the text is on the drive under raw/shamela/crawl-<id>/.
+  - id: mutanif-khatib
+    title: "المؤتنف تكملة المؤتلف والمختلف"
+    author: "الخطيب البغدادي"
+    language: ar
+    category: tareekh
+    volumes: 1 file(s)
+    files:
+    - {name: book.txt, bytes: 2873661, pages: 1409, ocr_pages: 1409, sha256: 6071ca4192bfb0fc9eb2b89184c2a23858e2d615475391c5eb1437bd764dfcc7}
+    acquisition: {source: 'shamela.ws book 1603 crawled with the vast11 headless browser', date: '2026-12-05', by: claude-code orchestrator, bytes: 2873661, sha256_status: computed}
+    physical: {pages: 1409}
+    ocr: {state: complete}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: ocr_done
+    unverified: [title, author, edition]
+  - id: tarikh-fallas
+    title: "التاريخ للفلاس"
+    author: "أبو حفص الفلاس"
+    language: ar
+    category: tareekh
+    volumes: 1 file(s)
+    files:
+    - {name: book.txt, bytes: 1474177, pages: 711, ocr_pages: 711, sha256: e71843e2ae3b459102c38825ff081dbed960cb96550a6f28073f62aa2024cb44}
+    acquisition: {source: 'shamela.ws book 30111 crawled with the vast11 headless browser', date: '2026-12-05', by: claude-code orchestrator, bytes: 1474177, sha256_status: computed}
+    physical: {pages: 711}
+    ocr: {state: complete}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: ocr_done
+    unverified: [title, author, edition]
+  - id: tarikh-ibn-abi-khaythama
+    title: "التاريخ الكبير لابن أبي خيثمة - السفر الثالث"
+    author: "ابن أبي خيثمة"
+    language: ar
+    category: tareekh
+    volumes: 1 file(s)
+    files:
+    - {name: book.txt, bytes: 1962115, pages: 963, ocr_pages: 963, sha256: 42684ccd5f2b3a7462595aa0f6afbdc005811695eefa42b02173e2c5f1798064}
+    acquisition: {source: 'shamela.ws book 8477 crawled with the vast11 headless browser', date: '2026-12-05', by: claude-code orchestrator, bytes: 1962115, sha256_status: computed}
+    physical: {pages: 963}
+    ocr: {state: complete}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: ocr_done
+    unverified: [title, author, edition]
+  # END books:shamela-crawl-20261205
   # END books
 
 # audio_series and video_series share one shape (media_type: audio | video | audio_video).

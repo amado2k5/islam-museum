@@ -1,0 +1,21 @@
+id: source/tarikh-fallas-shamela-30111
+class: source
+kind: primary
+type: book
+label: { ar: "التاريخ للفلاس ⁦(نص المكتبة الشاملة 30111)⁩", en: "Abu Hafs al-Fallas, al-Tarikh (Shamela text 30111)" }
+summary:
+  ar: "النص الرقمي لكتاب «التاريخ للفلاس» لـأبو حفص الفلاس، كما نشرته المكتبة الشاملة (رقم الكتاب 30111)."
+  en: "The digitised text of Abu Hafs al-Fallas (d. 249 AH), al-Tarikh (Shamela book 30111), as published on shamela.ws."
+title: "التاريخ للفلاس"
+author: [{ family: "أبو حفص الفلاس", given: "" }]
+language: ar
+URL: "https://shamela.ws/book/30111"
+reliability_note: "Text read page by page from the public Shamela reader (shamela.ws/book/30111) by a headless browser on 2026-12-05; the edition details are those printed in the Shamela record and were not checked against a paper copy. Pages are cited by Shamela reader page number."
+open_access: true
+sources: [source/tarikh-fallas-shamela-30111]
+status: { review: draft, completeness: 1, generated_by: "claude-code orchestrator (vast11 crawl)" }
+provenance:
+  layer: own-research
+  source: "shamela.ws book 30111, crawled 2026-12-05"
+  generated_by: "claude-code orchestrator"
+  run: crawl-shamela-30111

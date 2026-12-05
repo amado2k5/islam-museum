@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- Crawled books can now be mined on the A100 miners: the three Shamela books fetched by vast11 (al-Mu'tanif of al-Khatib, al-Tarikh of al-Fallas, al-Tarikh al-kabir of Ibn Abi Khaythama, 3,083 pages) are registered, have source records, and 1,413 windows are queued to five miners; `vast_mine_book.py prepare` takes `--loc-style` so facts cite "reader page N"; vocalised Arabic is no longer flagged as unreadable. Source records carry Arabic and English summaries; the other languages are translation debt (`docs/engineering/101-crawl-harvest-mining.md` section 7).
 - Harvest register: ten more books chosen with Gemini and downloaded from archive.org (Uyun al-Anba, Mu'jam al-Udaba, Kitab al-I'tibar, Kitab al-Amwal, Tarikh al-Hukama, al-Khasa'is, al-Dhakhira, Hayat al-Hayawan, Miftah al-Sa'ada, Tarikh al-Turath al-Arabi), about 16,500 pages, now being OCRed on the idle A6000 boxes; 41 partly OCRed books were also queued for their missing pages.
 - The founder's Mac joins the mining fleet as a sixth miner, `mac1`: the fleet sync now carries its orders and results, so the same autonomous miner runs on local models beside the five rented machines.
 - The mining design records the containment for oversized windows: preserve them for splitting, keep other windows moving and refuse packets above 25 entities.
