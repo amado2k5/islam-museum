@@ -3,8 +3,26 @@ id: concept/golden-calf
 lang: ar
 source_lang: ar
 translators: []
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-57, source: "Rashid Rida, Tafsir al-Manar, vol. 9, commentary on Surat al-A'raf (PDF pp. 93-94)" }
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/tafsir-manar-v09, PDF pp. 93-94" }
 ---
+## موجز
+تناول تفسير المنار عجل السامري في تفسير سورة الأعراف، فذكر ما روي في أصنام القوم، ثم بيّن سبب استعدادهم لعبادة العجل. {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## رواية ابن جريج
+روى ابن جريج أن أصنامهم كانت تماثيل بقر من نحاس، فلما كان عجل السامري شبه لهم أنه من تلك البقر. {cite:tafsir-manar-v09 PDF pp. 93-94}
+وقال إن ذلك كان أول شأن العجل، لتكون لله عليهم حجة فينتقم منهم بعد ذلك. {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## تعليق صاحب المنار
+وقال صاحب المنار إن ابن جريج لم يكن يعلم أن قدماء المصريين كانوا يعبدون عجلاً اسمه أبيس، وإن بني إسرائيل كانوا يعبدونه معهم ويرون تماثيله منصوبة في معابدهم. {cite:tafsir-manar-v09 PDF pp. 93-94}
+فلم يصنع السامري لهم العجل إلا لما كان من إلفهم لعبادته، وتأثر أعصابهم بما ورثوا من مظاهر روعته. {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## في معنى الآية
+وعلل إشرابهم إياه في قلوبهم بكفرهم السابق، أي بالوراثة المتغلغلة في النفس بطول الزمان وتعاقب الأجيال. {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## خلاصة
+فالعجل عند صاحب المنار ثمرة إلف قديم ورثه بنو إسرائيل من مصر، لا ابتداعاً مفاجئاً من السامري. {cite:tafsir-manar-v09 PDF pp. 93-94}
+
+## النص السابق
 ## موجز
 عجل السامري موضوع يتناوله [[person/rashid-rida|رشيد رضا]] في [[work/tafsir-al-manar|تفسير المنار]] عند تفسير سورة الأعراف، فينقل عن [[person/ibn-jurayj|ابن جريج]] خبراً ثم يعلق عليه. {cite:tafsir-manar-v09 PDF pp. 93-94}
 

@@ -3,8 +3,28 @@ id: concept/jannat-adn
 lang: ar
 source_lang: ar
 translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/jami-ahkam-quran-resala-v1, PDF pp. 3723-3724; source/tafsir-tabari-shakir-v14, PDF pp. 353-354" }
 ---
+## موجز
+تناول [[person/al-qurtubi|القرطبي]] في تفسير سورة الرعد قوله في جنات عدن، فبيّن موقعها من الإعراب ثم جمع ما روي في معناها وموقعها. {cite:jami-ahkam-quran-resala-v1 PDF pp. 3723-3724}
 
+## معناها
+قال إن «جنات عدن» بدل من «عقبى الدار» أو تفسير لها. {cite:jami-ahkam-quran-resala-v1 PDF pp. 3723-3724}
+ونقل عن القشيري أبي نصر عبد الرحيم أنها «وسط الجنة وقصبتها، وسقفها عرش الرحمن». {cite:jami-ahkam-quran-resala-v1 PDF pp. 3723-3724}
+وذكر حديثاً في صحيح البخاري: «إذا سألتم اللّٰه فاسألوه الفردوس فإنه أوسط الجنة وأعلى الجنة وفوقه عرش الرحمن ومنه تُفَجّر أنهار الجنة». {cite:jami-ahkam-quran-resala-v1 PDF pp. 3723-3724}
+
+## في الأخبار
+وعن عبد الله بن عمرو أن في الجنة قصراً يقال له عدن، حوله البروج والمروج، فيه ألف باب، على كل باب خمسة آلاف حبرة، لا يدخله إلا نبي أو صديق أو شهيد. {cite:jami-ahkam-quran-resala-v1 PDF pp. 3723-3724}
+وذكر أن «عدن» مأخوذ من عدن بالمكان إذا أقام فيه. {cite:jami-ahkam-quran-resala-v1 PDF pp. 3723-3724}
+
+## عند الطبري
+وروى [[person/al-tabari|الطبري]] عن ابن مسعود في «جنات عدن» أنه قال: بطنان الجنة، وفسّر الأعمش ذلك بأنه وسطها. {cite:tafsir-tabari-shakir-v14 PDF pp. 353-354}
+وقال آخرون إن عدن اسم لقصر، وروي عن الحسن أنه قصر من ذهب، لا يدخله إلا نبي أو صديق أو شهيد أو حكم عدل. {cite:tafsir-tabari-shakir-v14 PDF pp. 353-354}
+
+## خلاصة
+فجنات عدن عند القرطبي بدل من عقبى الدار أو تفسير لها، وهي وسط الجنة وقصبتها، وقيل هي قصر فيها، وسميت بذلك من الإقامة. {cite:jami-ahkam-quran-resala-v1 PDF pp. 3723-3724}
+
+## النص السابق
 ## موجز
 جنات عدن في النص القرآني من أسماء الجنة؛ يروي ابن كثير أن الله خلق جنة عدن بيده ودلّى فيها ثمارها {cite:tafsir-ibn-kathir}.
 

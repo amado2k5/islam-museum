@@ -3,8 +3,24 @@ id: concept/hisab-al-nafaqa-fi-sabil-allah
 lang: ar
 source_lang: ar
 translators: []
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-57, source: "Ibn Kathir, Tafsir al-Qur'an al-Azim (edition with graded hadith), commentary on Surat Maryam (PDF pp. 2969-2970)" }
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/tafsir-ibn-kathir-harvest-0012994, PDF pp. 2969-2970" }
 ---
+## موجز
+أورد [[person/ibn-kathir|ابن كثير]] في تفسير سورة مريم حديثاً مرفوعاً أن الصلاة والصيام والذكر تضاعف على النفقة في سبيل الله بسبعمائة ضعف، ثم حكم المحققون على إسناده. {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+
+## الحديث
+رواه ابن كثير من طريق زبان، عن سهل، عن أبيه، عن رسول الله أنه قال: «إن الصلاة والصيام والذكر تضاعف على النفقة في سبيل الله بسبعمائة ضعف». {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+
+## حكم المحققين
+قال المحقق في الحاشية إنه ضعيف، وذكر أن أحمد وأبا يعلى والحاكم رووه، وأن الحاكم صححه ووافقه الذهبي. {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+وعلل الضعف بأن في إسناده ابن لهيعة وقد اختلط، يروي عن زبان بن فائد، وقال الحافظ فيه: ضعيف الحديث مع صلاحه وعبادته. {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+ونقل عن ابن حبان أنه منكر الحديث جداً، ينفرد عن سهل بن معاذ بنسخة كأنها موضوعة لا يحتج به، ثم قال: «فالإسناد لا يصح». {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+وفي حاشية أخرى: ضعيف، رواه أبو داود، وفيه زبان بن فائد وهو ضعيف. {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+
+## خلاصة
+فالحديث في مضاعفة الصلاة والصيام والذكر على النفقة بسبعمائة ضعف حديث ضعيف الإسناد عند محققي الطبعة، وإن صححه الحاكم ووافقه الذهبي. {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
+
+## النص السابق
 ## موجز
 يورد [[person/ibn-kathir|ابن كثير]] في تفسيره حديثاً عن سهل بن معاذ عن أبيه فيه أن الصلاة والصيام والذكر تضاعف على النفقة في سبيل الله بسبعمائة ضعف، ويحكم محقق الطبعة بضعفه. {cite:tafsir-ibn-kathir-harvest-0012994 PDF pp. 2969-2970}
 

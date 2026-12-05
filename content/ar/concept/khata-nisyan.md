@@ -1,10 +1,33 @@
 ---
 id: concept/khata-nisyan
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/khata-nisyan.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/bulugh-al-maram, PDF pp. 577-579; source/mustasfa-tijariyya-1356-v1, PDF pp. 154-155" }
 ---
+## موجز
+عقد شرح بلوغ المرام باباً في الخطأ والنسيان والإكراه، وأورده في حديث ابن عباس أن الله وضع عن هذه الأمة الخطأ والنسيان وما استكرهوا عليه. {cite:bulugh-al-maram PDF pp. 577-579}
+
+## ألفاظ الحديث
+قال إن الخطأ هو ما يصدر عن الإنسان من تصرفات لا يقصدها. {cite:bulugh-al-maram PDF pp. 577-579}
+وإن النسيان هو زوال المعلومة عن الفكر مع العجز عن تذكرها في الحال. {cite:bulugh-al-maram PDF pp. 577-579}
+وإن الإكراه هو حمل الغير على تصرف أو امتناع عن تصرف بغير رضاه. {cite:bulugh-al-maram PDF pp. 577-579}
+
+## فقه الحديث
+ذكر أن البخاري عنون بذلك في باب الخطأ والنسيان في العتاقة والطلاق. {cite:bulugh-al-maram PDF pp. 577-579}
+ونقل عن ابن حجر أن هذه الأحكام يجمعها أن الحكم إنما يتجه على العاقل المختار العامد الذاكر. {cite:bulugh-al-maram PDF pp. 577-579}
+وقال الجمهور إنه لا يقع طلاق الناسي ولا طلاق الخاطئ، وقال الحنفية يقع طلاق الخاطئ. {cite:bulugh-al-maram PDF pp. 577-579}
+وقال الجماهير إنه لا يقع طلاق المكره، وقال الحنفية يقع. {cite:bulugh-al-maram PDF pp. 577-579}
+
+## عند الغزالي
+وقال [[person/al-ghazali-abu-hamid|الغزالي]] في المستصفى إن ظاهر اللفظ يقتضي نفي نفس الخطأ والنسيان، وليس كذلك، فالمراد به رفع حكمه لا رفع الفعل. {cite:mustasfa-tijariyya-1356-v1 PDF pp. 154-155}
+وقال إنه ليس عاماً في جميع الأحكام من الضمان ولزوم القضاء وغيره. {cite:mustasfa-tijariyya-1356-v1 PDF pp. 154-155}
+وقال إنه مجمل يحتمل نفي الأثر مطلقاً ونفي آحاد الآثار. {cite:mustasfa-tijariyya-1356-v1 PDF pp. 154-155}
+
+## خلاصة
+فالخطأ والنسيان والإكراه عذر في المؤاخذة الأخروية عند الجمهور، وأما آثارها الشرعية ففيها تفصيل بين المدارس، ويرى الغزالي أن الحديث يرفع الحكم لا الفعل. {cite:bulugh-al-maram PDF pp. 577-579} {cite:mustasfa-tijariyya-1356-v1 PDF pp. 154-155}
+
+## النص السابق
 ## نظرة عامة
 الخطأ والنسيان من الأمور التي غفر الله منها هذه الجماعة، كما في حديث ابن عباس، التاسع والثلاثون في تفسير ابن رجب. {cite:ibn-rajab-jami-ulum-hikam p. 796-797}
 

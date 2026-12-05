@@ -2,9 +2,27 @@
 id: concept/seeds-grain
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-58, source: "al-Tabari, Jami al-Bayan, Shakir ed. vol. 11, commentary on Surat al-Anam verse 95 (PDF pp. 551-552); al-Zamakhshari, al-Kashshaf, Dar al-Marifa ed. 2009 (PDF pp. 465-466)" }
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/tafsir-tabari-shakir-v11, PDF pp. 551-552; source/kashshaf-dar-al-marifa-shiha-2009, PDF pp. 465-466" }
 ---
+## Overview
+[[person/al-tabari|Al-Tabari]] treats "the splitter of the grain and the date-stone" in Surat al-An'am, explaining the meaning of splitting and then preferring among the views. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+
+## The meaning of splitting
+He says it is the splitter of the grain from the ear and the splitter of the date-stone from the palm, and that God is the splitter of that, splitting it and growing from it what He grew. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+Some said the meaning of "splitter" is "creator", and others said it is the cleft that is in the date-stone and in the wheat. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+Al-Tabari prefers that He means splitting the grain from the plant and the date-stone from the plantings and trees. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+He says "God split the thing" in the sense of "created" is not known in the speech of the Arabs. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552}
+
+## In al-Zamakhshari
+[[person/al-zamakhshari|Al-Zamakhshari]] says its meaning is the splitting of the grain and the date-stone by vegetation and trees. {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+He reports Mujahid saying He meant the two clefts in the date-stone and the wheat. {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+He says "bringing the living from the dead" means animals and plants from sperm, eggs, seeds and date-stones. {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+
+## Summary
+So for al-Tabari the grain and the date-stone are split open into plants and trees, not "created", a meaning al-Zamakhshari also chooses and joins to the bringing of the living from the dead. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552} {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
+
+## Earlier text
 ## Overview
 Grain (al-habb) and date stone (al-nawa) come together in the verse [[passage/quran-6-95|al-An'am 95]], where God is described as the one who "splits" them (faliq). [[person/al-tabari|al-Tabari]] in [[work/jami-al-bayan|Jami al-Bayan]] gives three readings of faliq and prefers one; [[person/al-zamakhshari|al-Zamakhshari]] in [[work/al-kashshaf|al-Kashshaf]] explains the splitting and its link to bringing the living from the dead. {cite:tafsir-tabari-shakir-v11 PDF pp. 551-552} {cite:kashshaf-dar-al-marifa-shiha-2009 PDF pp. 465-466}
 

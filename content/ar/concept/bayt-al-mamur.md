@@ -3,8 +3,27 @@ id: concept/bayt-al-mamur
 lang: ar
 source_lang: ar
 translators: []
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-58, source: "Sayyid Qutb, Fi Zilal al-Quran, commentary on Surat al-Tur (PDF pp. 4005-4006); al-Qurtubi, al-Jami li-Ahkam al-Quran, Risala ed., commentary on Surat al-Tur verse 4 (PDF pp. 6487-6488)" }
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/fi-zilal-al-quran, PDF pp. 4005-4006; source/jami-ahkam-quran-resala-v1, PDF pp. 6487-6488" }
 ---
+## موجز
+تناول [[person/sayyid-qutb|سيد قطب]] «البيت المعمور» في سورة الطور، فذكره في جملة ما أقسم الله به. {cite:fi-zilal-al-quran PDF pp. 4005-4006}
+
+## ما هو
+قال إنه قد يكون الكعبة، ولكن الأرجح أن يكون بيت عبادة الملائكة في السماء، لما ورد في الصحيحين في حديث الإسراء. {cite:fi-zilal-al-quran PDF pp. 4005-4006}
+وذكر أن سبعين ألفاً يدخلونه كل يوم لا يعودون إليه، يتعبدون فيه ويطوفون به كما يطوف أهل الأرض بكعبتهم. {cite:fi-zilal-al-quran PDF pp. 4005-4006}
+وقال إن السقف المرفوع هو السماء، قاله سفيان الثوري وشعبة وأبو الأحوص عن سماك. {cite:fi-zilal-al-quran PDF pp. 4005-4006}
+
+## عند القرطبي
+وروى [[person/al-qurtubi|القرطبي]] حديث مالك بن صعصعة أن النبي أوتي به إلى السماء الرابعة فرفع له البيت المعمور، فإذا هو حيال الكعبة لو خر خر عليها، يدخله كل يوم سبعون ألف ملك، إذا خرجوا منه لم يعودوا إليه. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
+وحكى القشيري عن ابن عباس أنه في السماء الدنيا. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
+وقال أبو بكر الأنباري إن ابن الكواء سأل علياً عنه فقال: بيت فوق سبع سموات تحت العرش يقال له الضراح. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
+وقال الحسن إنه الكعبة. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
+وقال الربيع بن أنس إنه كان في الأرض موضع الكعبة في زمان آدم، فلما طغى الماء رفع فجعل بحذائه في السماء الدنيا. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
+
+## خلاصة
+فالبيت المعمور عند قطب بيت عبادة الملائكة في السماء، وعند القرطبي تختلف فيه الآثار بين السماء الدنيا والرابعة، وبين أنه الكعبة. {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488} {cite:fi-zilal-al-quran PDF pp. 4005-4006}
+
+## النص السابق
 ## موجز
 البيت المعمور بيت ذُكر في [[passage/quran-52-4|الطور 4]] ضمن ما يُقسم به في أول سورة الطور، وفسّرته الأحاديث والمفسرون بأنه بيت في السماء تدخله الملائكة للعبادة، مع اختلاف في موضعه وفي اسمه وفي بعض ما يُنقل عنه. وتجمع هذه الصفحة ما في [[work/fi-zilal-al-quran|في ظلال القرآن]] لـ[[person/sayyid-qutb|سيد قطب]] وما في تفسير [[person/al-qurtubi|القرطبي]]. {cite:fi-zilal-al-quran PDF pp. 4005-4006} {cite:jami-ahkam-quran-resala-v1 PDF pp. 6487-6488}
 

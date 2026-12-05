@@ -1,10 +1,25 @@
 ---
 id: concept/istiraq-al-sam
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/concept/istiraq-al-sam.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/hayawan-jahiz-ilmiyya-2003-v3, PDF pp. 436-437; source/al-mawahib-al-laduniyya, PDF pp. 632-634" }
 ---
+## موجز
+ذكر [[person/al-jahiz|الجاحظ]] في الحيوان بيتاً لشاعر في العفر الذي يسرق السمع، ففسّر العفر بالعفريت. {cite:hayawan-jahiz-ilmiyya-2003-v3 PDF pp. 436-437}
+
+## في بيت الشاعر
+قال إن الشاعر جعله لا يسرق السمع إلا جهاراً في أضوأ ما يكون البدر، من شدة معاندته وفرط قوته، والبيت: «ونفوا عن حريمها كل عفر / يسرق السمع كل ليلة بدر». {cite:hayawan-jahiz-ilmiyya-2003-v3 PDF pp. 436-437}
+
+## حراسة السماء
+وعدّ القسطلاني في المواهب اللدنية من خصائص النبي حراسة السماء من استراق السمع. {cite:al-mawahib-al-laduniyya PDF pp. 632-634}
+وروى عن ابن عباس أن الشياطين كانت لا تحجب عن السماوات، وكانوا يدخلونها ويأتون بأخبارها فيلقونها على الكهنة، فلما ولد عيسى منعوا من ثلاث سماوات، فلما ولد محمد منعوا من السماوات كلها. {cite:al-mawahib-al-laduniyya PDF pp. 632-634}
+فما منهم أحد يريد استراق السمع إلا رمي بشهاب، وهو الشعلة من النار، لا يخطئ أبداً، فمنهم من يقتله ومنهم من يحرق وجهه. {cite:al-mawahib-al-laduniyya PDF pp. 632-634}
+
+## خلاصة
+فاستراق السمع عند الجاحظ وصف لسرقة العفريت السمع في ليلة البدر، وعند القسطلاني من الأمور التي حُرست منها السماء عند البعثة، فمن أراده رمي بشهاب. {cite:al-mawahib-al-laduniyya PDF pp. 632-634} {cite:hayawan-jahiz-ilmiyya-2003-v3 PDF pp. 436-437}
+
+## النص السابق
 ## نظرة عامة
 يروي المسعودي أن الكثيرين قالوا إن العباء يأتي من شيطان يرافق العراف ويخبره بما يخفي عنه. {cite:muruj-al-dhahab p. 483-484}
 

@@ -1,10 +1,27 @@
 ---
 id: event/salah-al-din-damascus-570
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/salah-al-din-damascus-570.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04l", source: "source/kamil-ibn-al-athir, vol. 10 p. 65" }
 ---
+## موجز
+في سنة 0570هـ ملك صلاح الدين يوسف بن أيوب مدينة دمشق في سلخ ربيع الأول. {cite:kamil-ibn-al-athir vol. 10 p. 65}
+
+## سبب الملك
+وكان سبب ذلك أن نور الدين لما مات وملك ابنه الملك الصالح بعده، اضطرب أمر الأمراء بدمشق، فكاتبوا صلاح الدين صاحب مصر واستدعوه ليملكوه عليهم، وكان كبيرهم في ذلك شمس الدين بن المقدم. {cite:kamil-ibn-al-athir vol. 10 p. 66}
+
+## دخوله دمشق
+فلما وصلت الرسل إليه لم يلبث، وسار جريدة في سبعمائة فارس، والفرنج في طريقه فلم يبال بهم، حتى وطئ أرض الشام فقصد بصرى. {cite:kamil-ibn-al-athir vol. 10 p. 66} وكان معهم من المال عشرة آلاف دينار، فخاف صاحب بصرى على نفسه. {cite:kamil-ibn-al-athir vol. 10 p. 66} ثم سار إلى دمشق فخرج إليه من بها من العسكر فلقوه وخدموه، ودخل البلد ونزل في دار والده المعروفة بدار العقيقي. {cite:kamil-ibn-al-athir vol. 10 p. 66}
+
+## القلعة
+وكانت القلعة بيد خادم اسمه ريحان، فأرسل إليه صلاح الدين كمال الدين بن الشهرزوري، وهو قاضي البلد والحاكم في جميع أموره، فلم يزل به حتى سلّم القلعة، فصعد صلاح الدين إليها وأخذ ما فيها من الأموال. {cite:kamil-ibn-al-athir vol. 10 p. 66} وكان مع هذا يظهر طاعة الملك الصالح، والخطبة والسكة باسمه. {cite:kamil-ibn-al-athir vol. 10 p. 66}
+
+## حمص وحماة
+ولما استقر ملكه بدمشق استخلف بها أخاه سيف الإسلام طغدكين، وسار إلى حمص مستهل جمادى الأولى. {cite:kamil-ibn-al-athir vol. 10 p. 66}
+
+## النص السابق
+
 ## موجز
 في عام 570 ه جاء صلاح الدين واستولى على دمشق دون ضربة أو طعنة. ذهب الصالح إسماعيل بن نور الدين، الشهيد، إلى حلب مع مرافقيه {cite:shadharat-dhahab p. 716}.
 
