@@ -2,17 +2,29 @@
 id: concept/ramadan-month
 lang: es
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-03, source: content/en/concept/ramadan-month.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-es-2026-12-04, source: content/en/concept/ramadan-month.md}
 ---
-## Definición
-El Ramadán es el noveno mes, nombrado así por la ceniza, el mes que quema el calor, porque solía caer en la atmósfera veraniega cuando se nombraban los meses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Visión general
+La entrada dice que Ramadán es el nombre del mes conocido, y se dice que se nombró cuando los nombres de los meses se transfirieron de la lengua antigua tras las estaciones en las que caían, y que este mes coincidió con los días de calor del Ramad. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8986}
+El mes se establece avistando su media luna, o completando los treinta días de Sha'ban si el avistamiento falla. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8986}
+Los hanafíes, shafi'is y hanbalíes sostienen que se establece mediante el avistamiento de un hombre erguido. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8986}
+Los hanafis lo limitan a un cielo que no está despejado, con nubes o polvo en él. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8986}
+Los Malikis, y una opinión entre los Shafi'is, sostienen que solo queda establecido por el avistamiento de dos hombres erguidos. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8987}
+La mayoría, hanafis, malikis y shafi'is con un informe en la escuela hanbali, se obligan a completar el Sha'ban treinta días cuando es imposible avistarlo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8987}
+Los hanafíes, malikis y hanbalíes, con una visión entre los shafíes, no consideran la diferencia de horizontes: un avistamiento en una sola tierra obliga a todos los musulmanes en todas las tierras. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8988}
 
-## El ayuno obligatorio
-Alá hizo obligatorio el ayuno en Sha'ban, el segundo año de la Hégira, en el versículo: Quien presencie el mes debe ayunar; el Profeta ayunó el noveno de Ramadán. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Horizontes y Shawwal
+La visión más sólida entre los Shafi'is considera la diferencia de horizontes a la hora de establecer el mes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8988}
+Los juristas acuerdan aceptar a dos testigos íntegros para la media luna de Shawwal. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8988}
+Solo Abu Thawr disintió, aceptando la palabra de un testigo. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8988}
 
-## El Corán y la Noche del Poder
-En el Ramadán se reveló el Corán, y en él está la Noche del Poder, más de mil meses, que se solicita en las últimas diez noches según la narración vigente. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
-
-## Las Puertas de la Bonidad
-Cuando comienza el Ramadán, se abren las puertas del Paraíso, se cierran las puertas del fuego infernal y los demonios quedan encadenados; durante este tiempo, las oraciones de Taraweeh, la retirada de los últimos diez días y la Umrah equivalente al Hajj. {cite:fiqh-mawsua-kuwaitiyya-noor-v3}
+## Las características del mes
+La entrada menciona como la primera característica del mes que el Corán fue enviado de una sola vez desde la Tableta Preservada a la Casa de la Gloria en el cielo más bajo ese mes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8989}
+La entrada cuenta el ayuno del Ramadán entre los cinco pilares del Islam. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8989}
+La entrada dice que la Sunna indica que la caridad en Ramadán es mejor que en otros meses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8989}
+Lo cuenta entre las características del mes con las que Dios le concedió [[concept/laylat-al-qadr|Laylat al-Qadr y los mil meses]]. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8990}
+La entrada dice que los musulmanes coinciden en el estatus sunnal de la oración nocturna en Ramadán, y al-Nawawi afirma que el qiyam previsto es la oración tarawih. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8990}
+La entrada dice que los juristas celebran un retiro en los últimos diez días del Ramadán para ser una Sunna confirmada, porque el Profeta la celebró. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8990}
+La entrada dice que estudiar el Corán y recitarlo mucho se recomienda encarecidamente en el Ramadán. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8991}
+La entrada dice que la Umra en Ramadán es mejor que en otros meses. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8991}
