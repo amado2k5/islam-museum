@@ -1,10 +1,28 @@
 ---
 id: event/conquest-of-ubulla
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/conquest-of-ubulla.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/kamil-ibn-al-athir, vol. 2 pp. 316-318 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
+## موجز
+في سنة 0014هـ بعث عمر عتبة بن غزوان إلى البصرة، وكان بها قطبة بن قتادة السدوسي يغير بتلك الناحية. {cite:kamil-ibn-al-athir vol. 2 p. 316}
+وكتب قطبة إلى عمر يعلمه مكانه، فكتب إليه عمر يأمره بالمقام والحذر، ووجه إليه شريح بن عامر، فأقبل إلى البصرة وترك بها قطبة ومضى إلى الأهواز حتى انتهى إلى دارس وفيها مسلحة الأعاجم فقتلوه. {cite:kamil-ibn-al-athir vol. 2 p. 316}
+
+## ولاية عتبة
+فبعث عمر عتبة بن غزوان وقال له: «يا عتبة إني قد استعملتك على أرض الهند، وهي حومة من حومة العدو»، وكتب إلى العلاء بن الحضرمي أن يمدك بعرفجة بن هرثمة. {cite:kamil-ibn-al-athir vol. 2 p. 316}
+وأمره أن يدعو إلى الله، فمن أجاب فاقبل منه، ومن أبى فالجزية وإلا فالسيف. {cite:kamil-ibn-al-athir vol. 2 p. 317}
+
+## الفرات والأبلة
+فسار عتبة حتى كانوا بالمربد، ثم تقدموا حتى بلغوا حيال الجسر الصغير فنزلوا، فبلغ صاحب الفرات خبرهم فأقبل في أربعة آلاف، فقاتلهم عتبة بعد الزوال وكان في خمسمائة، فقتلهم أجمعين إلا صاحب الفرات فأخذه أسيراً. {cite:kamil-ibn-al-athir vol. 2 p. 317}
+ثم نزل البصرة فأقام نحو شهر، فخرج إليه أهل الأبلة، وكان بها خمسمائة أسوار يحمونها، وكانت مرفأ السفن من الصين. {cite:kamil-ibn-al-athir vol. 2 p. 318}
+فقاتلهم عتبة فهزمهم حتى دخلوا المدينة، وألقى الله الرعب في قلوب الفرس، فخرجوا عن المدينة وحملوا ما خف وعبروا الماء، ودخلها المسلمون فأصابوا متاعاً وسلاحاً وسبياً. {cite:kamil-ibn-al-athir vol. 2 p. 318}
+
+## المسجد والمولود
+ثم نزل موضع مدينة الرزق، وخط موضع المسجد وبناه بالقصب، وكان أول مولود بها عبد الرحمن بن أبي بكرة. {cite:kamil-ibn-al-athir vol. 2 p. 318}
+
+## النص السابق
+
 ## نظرة عامة
 يروي البلذوري أن [[person/utba-ibn-ghazwan|عتبة بن غزوان]] غار [[place/ubulla|العبولا]] واستولى عليها بالقوة. كتب إلى عمر أنها ميناء البحرين وعمان والهند والصين، وأرسل الرسالة مع نافي بن الحارث الثقفي. {cite:futuh-buldan-maarif-1407}
 

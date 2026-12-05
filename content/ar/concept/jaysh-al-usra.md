@@ -3,8 +3,26 @@ id: concept/jaysh-al-usra
 lang: ar
 source_lang: ar
 translators: []
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-58, source: "Ibn Hisham, al-Sira (existing page, kept); Muhammad Husayn Haykal, Hayat Muhammad, Hindawi ed. (PDF pp. 468-469); Ibn Atiyya, al-Muharrar al-Wajiz, Dar Ibn Hazm ed., commentary on Surat al-Tawba 117-119 (PDF pp. 2392-2393)" }
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/hayat-muhammad-haykal-hindawi, PDF pp. 468-469" }
 ---
+## موجز
+يعرض محمد حسين هيكل في «حياة محمد» تجهيز الجيش الذي سمي جيش العسرة، فيذكر من أنفق فيه ومن تخلف عنه. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## سبب التسمية
+سمي جيش العسرة لشدة ما لاقى منذ يوم تكوينه. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## تجهيزه
+أقبل الأغنياء وذوو اليسار فأنفقوا نفقة عظيمة لتجهيز الجيش، وأنفق عثمان بن عفان وحده ألف دينار. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+وتقدم كل قادر على نفقة نفسه بعدته ونفقته. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+وأقبل كثيرون من الفقراء يريدون أن يحملهم النبي معه، فحمل منهم من استطاع واعتذر إلى الباقين، فتولوا وأعينهم تفيض من الدمع. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+ولبكائهم أطلق عليهم اسم البكائين. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## عدده ومسيره
+اجتمع في هذا الجيش ثلاثون ألفاً من المسلمين. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+واستخلف النبي على المدينة محمد بن مسلمة، وخلّف علي بن أبي طالب على أهله وأمره بالإقامة فيهم. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+وتحرك الجيش يتقدمه عشرة آلاف فارس، وارتقت نساء المدينة سطوحها يشهدن هذا الجحفل. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
+
+## النص السابق
 ## موجز
 جيش العسرة هو الاسم الذي ورد لجيش [[event/expedition-to-tabuk|غزوة تبوك]]، ومنه خبر عن إنفاق [[person/uthman-ibn-affan|عثمان بن عفان]] فيه ألف دينار. {cite:ibn-hisham-saqqa 4/161} وتشرح [[work/al-muharrar|المحرر الوجيز]] لابن عطية الاسم بأن العسرة هي الشدة وضيق الحال والعدم، وهي المذكورة في [[passage/quran-9-117|التوبة 117]]. {cite:muharrar-wajiz-dar-ibn-hazm PDF pp. 2392-2393} ويصف [[person/muhammad-husayn-haykal|محمد حسين هيكل]] في «حياة محمد» تجهيزه وخروجه. {cite:hayat-muhammad-haykal-hindawi PDF pp. 468-469}
 

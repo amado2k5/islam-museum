@@ -1,10 +1,24 @@
 ---
 id: event/mutah-martyrdom-of-ibn-rawaha
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/mutah-martyrdom-of-ibn-rawaha.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/kamil-ibn-al-athir, vol. 2 pp. 113-114 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
+## موجز
+فلما قتل جعفر أخذ الراية عبد الله بن رواحة، ثم تقدم، فتردد بعض التردد. {cite:kamil-ibn-al-athir vol. 2 p. 113}
+ثم قال يخاطب نفسه بشعر: أفسمت يا نفس لتنزلنه طائعة أو لا لتكرهنه. {cite:kamil-ibn-al-athir vol. 2 p. 113}
+
+## اللحم والعزم
+ثم نزل عن فرسه، وأتاه ابن عم له بعرق من لحم فقال له: شد بهذا صلبك فقد لقيت ما لقيت، فأخذه فانتهش منه نهشة. {cite:kamil-ibn-al-athir vol. 2 p. 113}
+ثم سمع الحطمة في ناحية العسكر فقال لنفسه: وأنت في الدنيا! ثم ألقاه وأخذ سيفه وتقدم فقاتل حتى قتل. {cite:kamil-ibn-al-athir vol. 2 p. 113}
+
+## خبر النبي
+وكان النبي أخذ في خبر الجيش على المنبر، فأخذ اللواء عبد الله بن رواحة وصمت حتى تغيرت وجوه الأنصار، وظنوا أن قد كان من عبد الله ما يكرهون، ثم قال: فقاتل القوم حتى قتل شهيداً. {cite:kamil-ibn-al-athir vol. 2 p. 114}
+ثم قال: لقد رفعوا إلى الجنة على سرر من ذهب، فرأيت في سرير ابن رواحة ازوراراً عن سريري صاحبيه، فقلت: عمّ هذا؟ فقيل: مضيا وتردد بعض التردد ثم مضى. {cite:kamil-ibn-al-athir vol. 2 p. 114}
+
+## النص السابق
+
 ## موجز
 جاب جعفر [[event/battle-of-mutah|الوفاة]] عندما استشهدت، [[person/abd-allah-ibn-rawaha|عبد الله بن رواحة]] حمل العلم لكنه شعر بالتردد في الدخول في القتال. وبخ نفسه في بيت شعري ثم نزل. {cite:ibn-hisham-saqqa}
 

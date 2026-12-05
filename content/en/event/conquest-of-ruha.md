@@ -2,9 +2,25 @@
 id: event/conquest-of-ruha
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
-provenance: { generated_by: "Claude Code subagent (prose-gaps assembler)", model: claude-sonnet-5-5, run: prose-gaps-vast-60, source: "al-Baladhuri as cited on the earlier page; Khalifa ibn Khayyat, Tarikh (PDF pp. 138-139)" }
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/kamil-ibn-al-athir, vol. 2 pp. 356-358 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
+## Overview
+In the year 0018 al-Jazira was conquered. {cite:kamil-ibn-al-athir vol. 2 p. 356}
+Iyad ibn Ghanm sent Suhayl and Abd Allah to al-Ruha, and its people answered them with the jizya, and everything they took from al-Jazira by force was treated as dhimma, and al-Jazira was the easiest of the lands to conquer. {cite:kamil-ibn-al-athir vol. 2 p. 356}
+
+## The disagreement over the year and the commander
+Ibn Ishaq said that the conquest of al-Jazira was in the year 0019, and that Umar wrote to Sa'd ibn Abi Waqqas: when God opens al-Sham and Iraq, send an army to al-Jazira and appoint over it Khalid ibn Urfuta or Hashim ibn Utba or Iyad ibn Ghanm. {cite:kamil-ibn-al-athir vol. 2 p. 357}
+Sa'd sent him and sent with him an army that included Abu Musa al-Ashari, and Iyad marched and camped with his army at al-Ruha, and its people made peace with him with the peace of Harran. {cite:kamil-ibn-al-athir vol. 2 p. 357}
+It was also said that Iyad went to al-Jazira in the year 0018 in the middle of Sha'ban with five thousand men. {cite:kamil-ibn-al-athir vol. 2 p. 357}
+
+## The siege and the peace
+Iyad went to Harran and left an army besieging it, and went on to al-Ruha, and its people fought him, then were defeated and the Muslims besieged them in their city, so they asked for peace and he made peace with them. {cite:kamil-ibn-al-athir vol. 2 p. 358}
+Iyad kept raiding and returning to al-Ruha, and he took Sumaysat, Saruj, Ra's Kayf and al-Ard al-Bayda, and their people made peace on the peace of al-Ruha. {cite:kamil-ibn-al-athir vol. 2 p. 358}
+Iyad died in the year 0020. {cite:kamil-ibn-al-athir vol. 2 p. 358}
+
+## Earlier text
+
 ## Overview
 Al-Baladhuri relates on the authority of Sulayman ibn Ata that when [[person/iyyad-ibn-ghanm|Iyad ibn Ghanm]] conquered Edessa, which Abu Ubayda had sent him to, he stood at its gate. They made peace with him: that they keep their sanctuary and what was around it, that they not build any church beyond what they already had, and that they help the Muslims against their enemy. {cite:futuh-buldan-maarif-1407 p.236}
 

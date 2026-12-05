@@ -1,10 +1,25 @@
 ---
 id: event/sulh-of-fadak
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/sulh-of-fadak.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/kamil-ibn-al-athir, vol. 2 pp. 103-104 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
+## موجز
+لما انصرف النبي من خيبر بعث محيصة بن مسعود إلى أهل فدك يدعوهم إلى الإسلام، ورئيسهم يومئذ يوشع بن نون اليهودي. {cite:kamil-ibn-al-athir vol. 2 p. 103}
+فصالحوا النبي على نصف الأرض، فقبل منهم ذلك، وكان نصف فدك خالصاً له لأنه لم يوجف المسلمون عليه بخيل ولا ركاب، يصرف ما يأتيه منها على أبناء السبيل. {cite:kamil-ibn-al-athir vol. 2 p. 103}
+
+## في عهد الخلفاء
+ولم يزل أهلها بها حتى استخلف عمر بن الخطاب وأجلى يهود الحجاز، فبعث أبا الهيثم بن التيهان وسهلاً بن أبي حثمة وزيد بن ثابت، فقوّموا نصف تربتها بقيمة عدل، فدفعوها إلى يهود وأجلوهم إلى الشام. {cite:kamil-ibn-al-athir vol. 2 p. 103}
+ولم يزل النبي وأبو بكر وعمر وعثمان وعلي يصنعون صنيع النبي بعد وفاته. {cite:kamil-ibn-al-athir vol. 2 p. 103}
+
+## انتقالها بين الأمويين والعباسيين
+فلما ولي معاوية الخلافة أقطعها مروان بن الحكم، فوهبها مروان ابنيه عبد الملك وعبد العزيز، ثم صارت لعمر بن عبد العزيز وللوليد وسليمان. {cite:kamil-ibn-al-athir vol. 2 p. 103}
+فلما ولي عمر بن عبد العزيز الخلافة خطب الناس وأعلمهم أمر فدك، وأنه قد ردها إلى ما كانت عليه مع النبي وأبي بكر وعمر وعثمان وعلي، فوليها أولاد فاطمة بنت النبي، ثم أخذت منهم. {cite:kamil-ibn-al-athir vol. 2 p. 103}
+فلما كانت سنة 0210هـ ردها المأمون إليهم. {cite:kamil-ibn-al-athir vol. 2 p. 103}
+
+## النص السابق
+
 ## نظرة عامة
 عند عودته من خيبار أرسل النبي [[person/muhayyisa-ibn-masud|المحيذة بن مسعود الأنصاري]] لشعب [[place/fadak|فاداك]] لدعوتهم إلى الإسلام. كان رئيسهم يوشع بن نون اليهودي، وعقدوا معه السلام على نصف الأرض وتربتها، فقبل. {cite:futuh-buldan-maarif-1407 p.41-42}
 

@@ -3,8 +3,22 @@ id: concept/al-dukhan
 lang: ar
 source_lang: ar
 translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/fiqh-mawsua-kuwaitiyya-noor-v3, p. 8086" }
 ---
+## موجز
+يفرد كتاب الموسوعة الفقهية الكويتية مادة للدخان، يعرفها ثم يذكر أحكام ما يتعلق بها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8086}
 
+## تعريفه
+دخان النار معروف، وجمعه أدخنة ودواخن ودواخين، يقال دخنت النار إذا ارتفع دخانها. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8086}
+وقد يضع العرب الدخان موضع الشر إذا علا، فيقولون كان بيننا أمر ارتفع له دخان. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8086}
+
+## من إطلاقاته
+ومن إطلاقاته أيضاً التبغ والبخار، وقد مر تفصيل أحكامهما في مصطلحي بخار وتبغ. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8086}
+
+## الدخان الذي قيل إنه مضى
+وينقل في المادة قولاً بأن الدخان قد مضى. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.8086}
+
+## النص السابق
 ## موجز
 دخان مبين يغشى الناس؛ ذكره النبي في العلامات العشر. فسّره ابن مسعود بجوع مكة أيام القحط، والجمهور على أنه آية منتظرة لم تقع بعد.
 

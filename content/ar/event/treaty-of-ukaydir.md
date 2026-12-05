@@ -1,10 +1,24 @@
 ---
 id: event/treaty-of-ukaydir
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/treaty-of-ukaydir.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/kamil-ibn-al-athir, vol. 2 pp. 148-149 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
+## موجز
+أرسل النبي خالد بن الوليد إلى أكيدر بن عبد الملك صاحب دومة الجندل، وكان نصرانياً من كندة. {cite:kamil-ibn-al-athir vol. 2 p. 148}
+وقيل لخالد إنك تجده يصيد البقر، فخرج حتى إذا كان من حصنه على منظر العين وأكيدر على سطح داره. {cite:kamil-ibn-al-athir vol. 2 p. 149}
+
+## الأسر
+فباتت البقر تحك بقرونها باب الحصن، فقالت امرأته: هل رأيت مثل هذا قط؟ قال: لا والله، ثم نزل وركب فرسه ومعه نفر من أهل بيته وخرج يطلب البقر، فتلقته خيل النبي فأخذته وقتلوا أخاه حساناً. {cite:kamil-ibn-al-athir vol. 2 p. 149}
+وأخذ خالد من أكيدر قباء ديباج مخوصاً بالذهب فأرسله إلى النبي، فجعل المسلمون يلمسونه ويتعجبون منه. {cite:kamil-ibn-al-athir vol. 2 p. 149}
+
+## الصلح
+فقال النبي: «أتعجبون من هذا؟ لمناديل سعد بن معاذ في الجنة أحسن من هذا». {cite:kamil-ibn-al-athir vol. 2 p. 149}
+وقدم خالد بأكيدر على النبي، فحقن دمه وصالحه على الجزية وخلى سبيله. {cite:kamil-ibn-al-athir vol. 2 p. 149}
+
+## النص السابق
+
 ## موجز
 أحضر خالد العكادير إلى النبي، الذي عفا عن حياته، وأبرم معه معاهدة سلام مقابل دفع الجزية، ثم أطلق سراحه وعاد إلى قريته. {cite:ibn-hisham-saqqa 4/170}
 

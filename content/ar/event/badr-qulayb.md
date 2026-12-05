@@ -1,10 +1,25 @@
 ---
 id: event/badr-qulayb
 lang: ar
-source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-02), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-en-ar-2026-12-02, source: content/en/event/badr-qulayb.md}
+source_lang: ar
+translators: []
+provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gaps-2026-12-04n", source: "source/kamil-ibn-al-athir, vol. 2 pp. 23-24 (Dar al-Kitab al-Arabi 2012 scan)" }
 ---
+## موجز
+لما هُزم المشركون ببدر وقُتل من قُتل وأُسر من أُسر، أمر النبي أن تُطرح القتلى في القليب، فطُرحوا فيه إلا أمية بن خلف. {cite:kamil-ibn-al-athir vol. 2 p. 23}
+وكان أمية قد انتفخ في درعه فملأها، فذهبوا به ليخرجوه فتقطع، فطرحوا عليه من التراب والحجارة ما غيّبه. {cite:kamil-ibn-al-athir vol. 2 p. 23}
+
+## أهل القليب
+ووقف النبي على القليب فقال: «يا أهل القليب، بئس عشيرة النبي كنتم لنبيكم، كذبتموني وصدقني الناس». {cite:kamil-ibn-al-athir vol. 2 p. 23}
+ثم ناداهم بأسمائهم: «يا عتبة، يا شيبة، يا أمية بن خلف، يا أبا جهل بن هشام»، وعدّد من كان في القليب. {cite:kamil-ibn-al-athir vol. 2 p. 23}
+وقال: «هل وجدتم ما وعدكم ربكم حقاً؟ فإني وجدت ما وعدني ربي حقاً». {cite:kamil-ibn-al-athir vol. 2 p. 23}
+
+## مسألة الأحياء والأموات
+فقال له أصحابه: أتكلم قوماً موتى؟ فقال: «ما أنتم بأسمع لما أقول منهم، ولكنهم لا يستطيعون أن يجيبوني». {cite:kamil-ibn-al-athir vol. 2 p. 23}
+ورأى في وجه أبي حذيفة بن عتبة كراهية وتغيّراً، فقال: «لعلك قد دخلك من شأن أبيك شيء؟» قال: لا والله يا رسول الله ما شككت في أبي، ولكنه كان له عقل وحلم وفضل، فكنت أرجو إسلامه، فلما رأيت ما مات عليه من الكفر أحزنني ذلك. {cite:kamil-ibn-al-athir vol. 2 p. 24}
+فدعا له النبي بخير. {cite:kamil-ibn-al-athir vol. 2 p. 24}
+
+## النص السابق
 
 ## موجز
 القلب: بئر مغطى في أرض بدر حيث ألقت جثث المشركين القتلى [[event/battle-of-badr|المعركة]]، وكان النبي يقف فوقها يناديهم {cite:mubarakpuri-raheeq p. 225}.
