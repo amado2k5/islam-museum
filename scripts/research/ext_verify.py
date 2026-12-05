@@ -113,7 +113,7 @@ def answers(packet):
     d = vdir(packet)
     out = {v: {} for v in VERIFIERS}
     for f in sorted(os.listdir(d)):
-        m = re.match(r"(gemini|chatgpt)-(\w+)\.json$", f)
+        m = re.match(r"(gemini|chatgpt)-([\w-]+)\.json$", f)
         if not m:
             continue
         try:
