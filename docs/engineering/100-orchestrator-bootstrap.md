@@ -60,3 +60,7 @@ Bridge (private repo clone): `/Volumes/exmicroSD/islam-museum-harvest/prose-gaps
 ## 5. Hard limits that never change
 
 No agent deploys. Terrorist-organisation hard block (a window mentioning a blocked organisation is not sent). Qur'an text only from Tanzil. No honorifics typed. Translations only through Word on the Windows 11 session. No account creation, no CAPTCHA bypass, no file download beyond the harvest rules without the founder. Ask before destroying any instance or reserving anything.
+
+## 6. End of the OCR run (founder, 5 December 2026)
+
+When OCR completely finishes (the feeder queue is empty, every sent book is received and checked on the Mac, failures retried or reported): (1) update the harvest register for every received book, commit, push, raise the pull request with its CANARY entry, merge it; (2) **destroy all the A6000 boxes** (the founder's explicit standing authorization for this one step; check first that nothing on a box is unreceived: `from-<box>/progress`, unmerged bridge commits, and the harvest box `vast11` crawl output, which the founder confirms if the crawl is still running); (3) the next step is mining the OCRed books **on the A100s only** (`vast10`, `vast12`): the Mac ships the OCR text as windows with `vast_mine_book.py prepare` / `queue --box vast10|vast12`, the order of 5 December ("mine on the same box that OCRed" no longer applies once the A6000s are gone). Gate to keep in mind: the miner's drop-reason auto-stop window resets with `<mine>/DROPS-RESET`.
