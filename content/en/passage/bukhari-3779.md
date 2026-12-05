@@ -2,10 +2,15 @@
 id: passage/bukhari-3779
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/bukhari-3779.md}
 ---
-## Summary
-In the Book of the Ansar: Abu Hurayra's report of the Prophet's love for the Ansar and their loyalty to him. Abu Hurayra follows it with, "No one has wronged them; may my father and mother be sacrificed for them: they gave him shelter and helped him". It is among the best-known texts on the virtue of the Ansar. {cite:sahih-al-bukhari}
 
-## Place in the museum
-Source: [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mentions [[group/ansar|the Ansar]] and [[person/abu-hurayra|Abu Hurayra]].
+## Summary
+In the book Manaqib al-Ansar; Abu Huraira's narration about the Prophet's love for the Ansar and his loyalty to them, followed by Abu Huraira saying, "No one was wronged against my father and mother; shelter him and support him." One of the most famous texts on the virtue of the Ansar. {cite:sahih-al-bukhari}
+
+## Its location in the museum
+Source [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mention [[group/ansar|Al-Ansar]]، و [[person/abu-hurayra|Abu Huraira]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-al-bukhari|Sahih al-Bukhari]], and its reference is in its records 3779. {cite:sahih-al-bukhari 3779} The museum record classifies it as modern or relic. {cite:sahih-al-bukhari 3779} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-al-bukhari 3779}

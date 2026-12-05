@@ -2,16 +2,20 @@
 id: passage/bukhari-api-1166
 lang: en
 source_lang: ar
-translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/bukhari-api-1166.md}
 ---
 ## Summary
-Jabir ibn Abd Allah reports that the Prophet used to teach his Companions the istikhara prayer, the request that God choose what is best, as he taught them a sura of the Qur'an: a person who intends something prays two voluntary rak'as and then makes a supplication. {cite:hadeethenc 3293 v1.8.0}
+Jabir ibn Abdullah narrates that the Prophet used to teach his companions the prayer of Istikhara in matters just as he taught them a surah from the Quran; for those who were obligated to pray two rak'ahs outside the obligatory prayer and then pray to Allah to choose what is best for him. {cite:hadeethenc 3293 v1.8.0}
 
 ## What the encyclopedia explains
-The encyclopedia explains that the prayer is prescribed when a Muslim wants to do something and does not know where the good lies, and that the words of the supplication acknowledge that all-encompassing knowledge and power belong to God alone and that the servant has neither except through His help. {cite:hadeethenc 3293 v1.8.0} Among the benefits it lists are the Prophet's eagerness to teach this prayer, that istikhara is for permissible matters in which one hesitates and not for what is obligatory or recommended, and that the supplication follows the prayer. {cite:hadeethenc 3293 v1.8.0}
+The encyclopedia explains that if a Muslim intends something for which he does not know the right direction, this prayer is prescribed for him, and that the wording of the supplication is an acknowledgment that the encompassing knowledge and power belong only to Allah, and that the servant has no knowledge or ability except with His help. {cite:hadeethenc 3293 v1.8.0} One of the benefits of the hadith is the Prophet's keenness to teach this supplication, and that Istikhara is to be done in permissible matters where hesitation occurs, not in obligatory or recommended acts, and that the supplication is made after the prayer. {cite:hadeethenc 3293 v1.8.0}
 
-## Grade and takhrij as the encyclopedia gives them
-The Encyclopedia of Translated Prophetic Hadiths describes this hadith as sahih, gives its takhrij as narrated by al-Bukhari, and lists Sahih al-Bukhari no. 6382 among its references; this is the encyclopedia's own wording and not a ruling of the museum. {cite:hadeethenc 3293 v1.8.0}
+## Grade and graduation at the encyclopedia
+The translated Encyclopedia of Prophetic Hadiths describes this hadith as authentic, citing its authentication as "narrated by al-Bukhari," and mentions in its references Sahih al-Bukhari under number 6382; this is the encyclopedia itself, not the mathafah's ruling. {cite:hadeethenc 3293 v1.8.0}
 
-## Place in the museum
-Source: [[work/sahih-al-bukhari|Sahih al-Bukhari]]; narrator: Jabir ibn Abd Allah. The wording of this excerpt matches hadith 3293 of the Encyclopedia of Translated Prophetic Hadiths, from which the explanation above is taken. {cite:hadeethenc 3293 v1.8.0}
+## Its location in the museum
+Source [[work/sahih-al-bukhari|Sahih al-Bukhari]], and the narrator Jabir ibn Abdullah. The wording of this passage matches the wording of hadith number 3293 in the Encyclopedia of Prophetic Hadiths, from which the above explanation is taken. {cite:hadeethenc 3293 v1.8.0}
+
+## In the Encyclopedia of Islamic Content
+The Islamic Content Encyclopedia classifies this hadith into the following sections: jurisprudence, prayer, and Istikhara prayer. The card mentions its authentication: narrated by al-Bukhari. It describes it as: an authentic hadith. {cite:islamenc 101/8398}
