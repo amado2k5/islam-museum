@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a221-r2
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a221-r2.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:221, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And a believing nation" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ولأمة مؤمنة».
+And for a believing nation, the verse was narrated by Al-Wahidi through Al-Suddi from Abu Malik from Ibn Abbas who said: This verse was revealed about Abdullah bin Rawaha who had a black slave woman, and he was angry with her and slapped her. Then he became alarmed. He came to the Prophet and told him, "I will adopt her before and marry her." He did, and people attacked him and said he would marry a slave. So Allah revealed this verse, and Ibn Jarir narrated it from Al-Suddi in a broken manner.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 221. The verse [[passage/quran-2-221|2-221]].
 
-ولأمة مؤمنة الآية أخرج الواحدي من طريق السدي عن أبي مالك عن ابن عباس قال نزلت هذه الآية في عبد الله بن رواحة كانت له أمة سوداء وأنه غضب عليها فلطمها ثم أنه فزع فأتى النبي فأخبره وقال لأعتنقها قبل ولأتزوجنها ففعل فطعن عليه ناس وقالوا ينكح أمة فأنزل الله هذه الآية وأخرجه ابن جرير عن السدي منقطعا
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-221|Qur'an 2-221]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:221. {cite:lubab-nuqul-shamela-2247 2:221} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:221}

@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a222
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a222.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:222, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And they ask you about menstruation" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ويسألونك عن المحيض».
+And they ask you about menstruation. Muslim and Al-Tirmidhi narrated from Anas that the Jews, when a woman menstruated among them, did not eat her or have intercourse with her in their homes. So ask the companions of the Prophet, and they will come down and ask you about menstruation. The verse says, "Do everything except marriage." Al-Baroudi narrated about the Companions through Ibn Ishaq from Muhammad ibn Abi Muhammad from Ikrimah, or Saeed from Ibn Abbas, that Thabit ibn al-Dahdah asked the Prophet, and it was revealed, and they ask you about menstruation. Ibn Jarir narrated from Al-Suddi similar to
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 222. The verse [[passage/quran-2-222|2-222]].
 
-ويسألونك عن المحيض الآية روى مسلم والترمذي عن أنس أن اليهود كانوا إذا حاضت المرأة منهم لم يؤاكلوها ولم يجامعوها في البيوت فسأل أصحاب النبي فأنزل ويسألونك عن المحيض الآية إصنعوا كل شئ إلا النكاح وأخرج البارودي في الصحابة من طريق ابن اسحق عن محمد بن أبي محمد عن عكرمة أو سعيد عن ابن عباس أن ثابت بن الدحداح سأل النبي فنزلت ويسألونك عن المحيض الآية وأخرج ابن جرير عن السدي نحوه
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-222|Qur'an 2-222]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:222. {cite:lubab-nuqul-shamela-2247 2:222} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:222}

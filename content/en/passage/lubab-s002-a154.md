@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a154
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a154.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:154, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And do not say to one who is killed" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ولا تقولوا لمن يقتل».
+And do not say to whom he kills. The verse was narrated by Ibn Mandah regarding the Companions through Al-Suddi Al-Saghir, from Al-Kalbi, from Abu Salih, from Ibn Abbas, who said: Tamim ibn al-Hamam was killed at Badr, and in it and elsewhere it was revealed. And do not say about those who are killed in the way of Allah the dead. The verse Abu Nu'aym said: They agreed that it is Umair ibn al-Hammam and that al-Suddi's scriptures
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 154. The verse [[passage/quran-2-154|2-154]].
 
-ولا تقولوا لمن يقتل الآية أخرج ابن منده في الصحابة من طريق السدي الصغير عن الكلبي عن أبي صالح عن ابن عباس قال قتل تميم بن الحمام ببدر وفيه وفي غيره نزلت ولا تقولوا لمن يقتل في سبيل الله أموات الآية قال أبو نعيم اتفقوا على أنه عمير بن الحمام وأن السدي صحفه
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-154|Qur'an 2-154]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:154. {cite:lubab-nuqul-shamela-2247 2:154} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:154}

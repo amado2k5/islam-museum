@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a170
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a170.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:170, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And when it is said to them, 'Follow'" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «وإذا قيل لهم اتبعوا».
+And when they are told to follow the verse (K), Ibn Abi Hatim narrated through Saeed or Ikrimah from Ibn Abbas who said: The Messenger of Allah called the Jews to Islam, encouraged them to it, and warned them of Allah's punishment and punishment. Rafi' ibn Huraymala said: Malik ibn Awf said: Rather, O Muhammad, we follow what we found our sons upon from understanding who were more knowledgeable and better than us. So Allah revealed about that. And when they are told, 'Follow what Allah has revealed.'
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 170. The verse [[passage/quran-2-170|2-170]].
 
-وإذا قيل لهم اتبعوا الآية ⁦(ك)⁩ أخرج ابن أبى حاتم من طريق سعيد أو عكرمة عن ابن عباس قال دعا رسول الله اليهود إلى الإسلام ورغبهم فيه وحذرهم عذاب الله ونقمته فقال رافع بن حريملة قال ومالك ابن عوف بل نتبع يا محمد ما وجدنا عليه آبناءنا عن فهم كانوا أعلم وخيرا منا فأنزل الله في ذلك وإذا قيل لهم اتبعوا ما أنزل الله الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-170|Qur'an 2-170]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:170. {cite:lubab-nuqul-shamela-2247 2:170} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:170}
