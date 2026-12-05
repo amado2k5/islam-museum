@@ -62,6 +62,7 @@ BOOKS_ROOT = "/workspace/books"            # where the box keeps a book's OCR ou
 MIN_RATE, LAST_N = 0.90, 5
 INDEX_COLS = ["id", "class", "label_ar", "label_en", "aliases", "born_ah", "died_ah", "died_ce", "ar_bytes", "en_bytes", "summary", "alias_ids"]
 THIN = 1500
+CRAWLED = ("shamela-", "dorar-")          # books fetched and mined on a crawl box (vast_crawl.py): the Mac holds no copy of their text
 
 
 def mj():
@@ -486,7 +487,9 @@ def regate(pdir, repo="."):
                 wt = window_text(bookid, f["window"])
                 win_n[f["window"]] = quote_check.norm(wt) if wt else local_n
             t = win_n[f["window"]]
-            if not t:
+            if not t and bookid.startswith(CRAWLED):
+                pass                    # a crawled book (docs/engineering/99): its raw text stays on the box (R3), so the box's own quote gate stands; every other check below still runs
+            elif not t:
                 bad[rid] = "no copy of the book text on the Mac to re-check the quote"
             elif not quote_check.found(q, t):
                 bad[rid] = "quote not in the book text on the Mac"
@@ -551,6 +554,8 @@ def regate(pdir, repo="."):
     man = re.sub(r"^exclusions: .*$", "exclusions: " + json.dumps([{"what": r, "reason": "mac ingest re-gate: " + w} for r, w in sorted(bad.items())], ensure_ascii=False), man, flags=re.M)
     open(man_path, "w", encoding="utf8").write(man)
     funnel["funnel"]["entities_packed_after_mac_regate"] = len(ents)
+    if bookid.startswith(CRAWLED):
+        funnel["mac_regate_quote_check"] = "box only: raw text of a crawled book stays on the box"
     funnel["mac_regate_removed"] = bad
     json.dump(funnel, open(os.path.join(vdir, "funnel.json"), "w", encoding="utf8"), ensure_ascii=False, indent=1)
     return bad
