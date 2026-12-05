@@ -2,23 +2,23 @@
 id: person/ba-lobbo
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ba-lobbo.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/ba-lobbo.md}
 ---
 ## Résumé
-Ba Labu était le neveu de Sheikh Ahmadu, fondateur et commandant militaire éminent de l'Empire Masina, et il n'existe aucune source fiable mentionnant ses dates de naissance ou de décès. {cite:wikipedia-ba-lobbo-en} Il fut désigné pour succéder à son oncle après sa mort en 1845, si bien que le conseil choisit le fils du fondateur, Ahmadu Sekou (Ahmadu II), et fut de nouveau nommé après la mort d'Ahmadu II en 1853, soutenant son neveu Ahmadu (Ahmadu III). {cite:wikipedia-ba-lobbo-en} Après la chute de Hamdallah en 1862, il dirigea les restes des forces de Masina et expulsa Umar Tal en 1864. Il figure sur la liste des souverains sous le nom d'Imam Masina de 1863 à 1867. {cite:wikipedia-ba-lobbo-en} {cite:wikipedia-massina-empire-en}
+Ba Lobbo était neveu de Seku Amadu, fondateur de l'Empire de Massina, et général compétent de l'empire ; aucune source lue ne donne sa date de naissance ou de décès. {cite:wikipedia-ba-lobbo-en} Considéré comme le successeur de son oncle en 1845, il fut écarté par le conseil au profit du fils du fondateur, Amadu Seku (Amadu II) ; de nouveau considéré à la mort d'Amadu II en 1853, il soutint son neveu Amadu Amadu (Amadu III). {cite:wikipedia-ba-lobbo-en} Après la chute de Hamdullahi en 1862, il commanda les forces restantes de Massina et chassa Umar Tall de la ville en 1864, et les listes des dirigeants le mentionnent comme l'almami de Massina en 1863–1867. {cite:wikipedia-ba-lobbo-en} {cite:wikipedia-massina-empire-en}
 
 ## Carrière
-Un bref essai en anglais — le seul essai biographique trouvé à son sujet, entièrement basé sur le livre de Ba et Dagie « L'Empire Volpe de Massena » (1975) — le dépeint comme un commandant militaire compétent dans le royaume de son oncle. {cite:wikipedia-ba-lobbo-en} Sa relation de parenté avec le fondateur est également confirmée dans un article français sur le cheikh Ahmedu, où il est désigné comme son neveu. {cite:wikipedia-seku-amadu-fr} Lorsque son oncle mourut en 1845, son nom fut désigné pour le califat, si bien que le conseil préféra le fils du fondateur, Ahmadu Siko, à lui-même. Après la mort d'Ahmadu II en 1853, son nom fut réintroduit pour soutenir son neveu Ahmadu Ahmadu, et il devint un commandant militaire de premier plan durant son règne. {cite:wikipedia-ba-lobbo-en}
+Son court article biographique en anglais — le seul que l'on trouve à son sujet, reposant entièrement sur L'empire peul du Macina (1975) de Bâ et Daget — le présente comme un général compétent de l'empire de son oncle. {cite:wikipedia-ba-lobbo-en} L'article français sur Seku Amadu le qualifie également de neveu du fondateur. {cite:wikipedia-seku-amadu-fr} À la mort de son oncle en 1845, son nom fut proposé pour la succession et le conseil choisit à la place le fils du fondateur, Amadu Seku ; à la mort d'Amadu II en 1853, il fut de nouveau envisagé, soutint son neveu Amadu Amadu et servit comme le principal général de l'armée sous ses ordres. {cite:wikipedia-ba-lobbo-en}
 
-## Résistance après chute
-Lorsque Hamdallah tomba entre les mains d'Umar Tal en 1862 et qu'Ahmed III fut exécuté, Ba Labbou commanda les forces Masina restantes. {cite:wikipedia-ba-lobbo-en} Il rassembla des troupes peules et comtes et chassa Umar Tal de Hamdallah en 1864 jusqu'aux falaises dogon près de Bandiagara, où Umar mourut, et où la nièce d'Umar, Tidiani Tal, écrasa la résistance à Ba Labu. {cite:wikipedia-ba-lobbo-en} La liste des prêtres dans l'article sur l'Empire britannique Massina le place comme le dernier prêtre de la série de 1863 à 1867, après Ahmad III (1852-1862). {cite:wikipedia-massina-empire-en}
+## Résistance après la chute
+Lorsque Hamdullahi tomba aux mains d'Umar Tall en 1862 et qu'Amadu III fut exécuté, Ba Lobbo dirigea ce qui restait des forces de Massina. {cite:wikipedia-ba-lobbo-en} Il rassembla une force de Fulas et de Kountas et, en 1864, chassa Umar Tall de Hamdullahi vers les falaises du pays dogon près de Bandiagara, où Umar mourut ; Le neveu d'Umar, Tidiani Tall, réprima alors la résistance de Ba Lobbo. {cite:wikipedia-ba-lobbo-en} La liste des almamis dans l'article anglais Massina Empire le place dernier dans sa séquence, datée de 1863–1867, après Amadu III (1852–1862). {cite:wikipedia-massina-empire-en}
 
-## Position et critiques
-Cette section est lue comme une présentation de la situation citée par des sources, et non comme une évaluation muséale.
+## Positions et critiques
+Cette section expose différentes positions telles qu'elles sont rapportées dans les sources. Ce n'est pas un verdict du musée.
 
-Des articles sur l'Empire britannique relatant le déclin du pays le décrivent parfois comme le frère d'Ahmadu III, une description vague qui contredit les articles biographiques faisant de lui le neveu du fondateur sur la base de Ba et Dajieh. Le musée suit l'article biographique et mentionne des disputes ici. {cite:wikipedia-massina-empire-en} {cite:wikipedia-ba-lobbo-en} Il n'existe aucune source liant sa personnalité à une école ou à une méthode quelconque, si bien que ses croyances restent non classifiées dans la fiche de données ; donc, le fait que l'État de Masina, qu'il servait sous le nom d'État de Qadriya, n'est pas un témoignage de l'homme lui-même. {cite:wikipedia-ba-lobbo-en} {cite:wikipedia-massina-empire-en}
+Le récit du déclin de l'article sur l'Empire anglais désigne vaguement Ba Lobbo comme le frère de Amadu III, contrairement à la déclaration source de l'article biographique selon laquelle il était le neveu de Seku Amadu (Bâ et Daget) ; le document suit l'article biographique et précise ici la formulation vague. {cite:wikipedia-massina-empire-en} {cite:wikipedia-ba-lobbo-en} Aucune source ne cite personnellement une école, un ordre ou une affiliation pour Ba Lobbo, si bien que sa foi n'est pas classifiée dans les données : le fait que l'État de Massina qu'il servait était un État qadiriyya est le caractère et le milieu de l'État, et non une attestation de cet homme. {cite:wikipedia-ba-lobbo-en} {cite:wikipedia-massina-empire-en}
 
-## Références
-- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
-- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.
+## Sources
+- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
+- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.

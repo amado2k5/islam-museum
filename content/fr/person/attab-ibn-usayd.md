@@ -2,23 +2,20 @@
 id: person/attab-ibn-usayd
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/attab-ibn-usayd.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/attab-ibn-usayd.md}
 ---
 
 ## Résumé
-Atab ibn Asid ibn Abi al-'Ays ibn Umayyah ibn Abd Shams, un jeune compagnon des Quraysh omeyyades ; Le Prophète le nomma gouverneur adjoint de La Mecque lorsqu'il partit [[event/battle-of-hunayn|Nostalgie]] à Shawwal en l'an 8 H, puis il le nomma agent après son retour de [[place/al-jirana|Al-Ja'rana]] {cite:mubarakpuri-raheeq ص414، ص422}.
+Attab ibn Usayd ibn Abi al-Is ibn Umayya ibn Abd Shams, un jeune compagnon Qurashi omeyyade ; le Prophète le nomma son adjoint sur La Mecque lorsqu'il la quitta pour la ville [[event/battle-of-hunayn|Hunayn]] à Shawwal, an 8 H, le confirma ensuite gouverneur à son retour de [[place/al-jirana|al-Ji'rana]] {cite:mubarakpuri-raheeq pp. 414, 422}.
 
-## Sa succession à La Mecque
-Le Prophète quitta La Mecque pour Hunayn le six de Shawwal dans la 8e année de l'État de l'Ah, et nomma Atab ibn Asid gouverneur de La Mecque, qui était encore jeune {cite:mubarakpuri-raheeq ص414}. Le Prophète a dit à ce sujet : « Pourquoi les gens utilisent-ils de tels phénomènes ? » On dit : Ô Messager d'Allah, il avait l'habitude de le réciter et de le reconnaître. Il menait la communauté mecquoise dans la prière et accomplissait le Hajj avec eux de son vivant {cite:mubarakpuri-raheeq ص422}.
+## Sa nomination au déclic de La Mecque
+Le Prophète quitta La Mecque pour Hunayn le six de Shawwal, an 8 H, nommant Attab ibn Usayd au commandement de La Mecque bien qu'il était un jeune homme d'un jeune âge {cite:mubarakpuri-raheeq p. 414}. Le Prophète a dit de lui : « Que fait un peuple en nommant un jeune comme celui-ci ? » — ils disaient : Messager de Dieu, récite-t-il — alors il l'a confirmé. Il a conduit le peuple de La Mecque dans la prière et a conduit leur hajj de l'vivant du Prophète {cite:mubarakpuri-raheeq p. 422}.
 
-Et quand le Prophète eut fini de partager le butin et d'agir [[event/umrah-of-jirana|Il a vécu sa vie depuis Al-Ja'ranah]] Il retourna à Médine et nomma Attab ibn Asid gouverneur de La Mecque {cite:mubarakpuri-raheeq ص422}.
+Lorsque le Prophète eut fini de partager le butin et joué [[event/umrah-of-jirana|son umra d'al-Ji'rana]], il partit pour Médine après avoir nommé Attab ibn Usayd au commandement de La Mecque {cite:mubarakpuri-raheeq p. 422}.
 
 ## Pour les jeunes visiteurs
-Le Prophète a choisi un jeune homme pour être responsable de la grande ville de La Mecque parce qu'il a mémorisé et maîtrisé le Coran, prouvant que la connaissance et la foi sont plus importantes que la vieillesse.
+Le Prophète a choisi un jeune homme pour être responsable de la grande ville de La Mecque parce qu'il connaissait et avait mémorisé le Coran — prouvant que la connaissance et la fiabilité comptent plus que l'âge.
 
-## Encyclopédie islamique : Compagnons omeyyades
-Atab ibn Asid ibn Abi al-'Ays ibn Umayyah al-Umayyah embrassa l'islam le jour de la conquête de La Mecque. Puis le Prophète le nomma gouverneur de La Mecque lors de la bataille de Hunayn en l'an 8 H (629 AD), et il resta en fonction durant le califat d'Abu Bakr. Il accepta d'épouser Juwayriyah bint Abi Jahl afin qu'Ali ibn Abi Talib ne marie pas sa seconde épouse aux côtés de Fatimah. La date de sa mort varie entre 12 H et 23 H (634-644 AD), et toutes les périodes restent identiques. {cite:encyclopaedia-of-islam-2 vol. 1 p. 800}
-
-## Dans l'Encyclopédie du contenu islamique
-La carte le reliait au Quraysh omeyyade et mentionnait qu'il avait embrassé l'islam le jour de la conquête et qu'il avait été sévère envers ceux qui étaient méfiants et doux envers le peuple. {cite:islamenc 108/10253}.
+## Encyclopédie de l'islam : le compagnon al-Umawi
+'Attab ibn Usayd ibn Abi'l-'Is ibn Umayya, al-Umawi, fut converti le jour même de la prise de La Mecque. Peu après, lors de la bataille de Hunayn en 8 H (629), Muhammad le nomma gouverneur de La Mecque, et il continua à ce poste sous Abu Bakr. Il accepta d'épouser Juwayriya bint Abi Jahl afin d'empêcher 'Ali ibn Abi Talib de prendre une seconde épouse en plus de Fatima. La date de sa mort est donnée tour à tour entre 12 et 23 H (634-644) ; l'entrée conserve toute la plage. {cite:encyclopaedia-of-islam-2 vol. 1 p. 800}

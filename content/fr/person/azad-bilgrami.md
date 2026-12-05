@@ -2,15 +2,15 @@
 id: person/azad-bilgrami
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/azad-bilgrami.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/azad-bilgrami.md}
 ---
 
 ## Vie et études
-Ghulam Ali bin Nuh al-Husayni al-Wasiti Azad al-Balkrami naquit à Balkram le 25 Safar 1116 H (29 juin 1704 ap. J.-C.). Il reçut son éducation initiale auprès de Mir Tufail Muhammad al-Balkrami, puis étudia auprès de Mir Abdul Jalil al-Balkarami. Il accomplit le Hajj en 1151 H (1738 AD) et écouta des hadiths à Médine et à La Mecque auprès de Sheikh Muhammad Hayat al-Sindi et Abdul Wahhab al-Tantawi. Il retourna en Inde en 1152 H (1739 AD) et s'installa à Aurangabad, où il mourut en 1200 H (1786 AD). Il fut enterré à Kaldabad dans le Deccan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
+Mir Ghulam 'Ali b. Nuh al-Husayni al-Wasiti Azad Bilgrami naquit à Bilgram le 25 Safar 1116 H (29 juin 1704). Il reçut sa première éducation auprès de Mir Tufayl Muhammad Bilgrami et étudia ensuite avec Mir 'Abd al-Jalil Bilgrami. En 1151 H (1738), il effectua le pèlerinage à La Mecque et à Médine et apprit les hadiths auprès du cheikh Muhammad Hayat al-Sindi et d'Abd al-Wahhab al-Tantawi. Il retourna en Inde en 1152 H (1739) et s'installa à Awrangabad, où il mourut en 1200 H (1786) ; il fut enterré à Kuldabad dans le Deccan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
 
-## Le manuscrit a été trouvé et intitulé Hassan de l'Inde
-Lorsque son ami Samsam al-Dawla Shah Nawaz Khan de Diwan Hyderabad fut assassiné et que sa maison fut pillée en 1171 h (1758 ap. J.-C.), Azad découvrit la plupart des pages manuscrites incomplètes de « Ma'athir al-Umara », les arrangea et les édita. Ses poèmes arabes louant le Prophète lui valurent le titre de « Hassan al-Hind », nommé d'après le poète du prophète Hassan ibn Thabit. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
+## Manuscrit récupéré et titre Hassan al-Hind
+Lorsque son ami Samsam al-Dawla Shah Nawaz Khan, diwan d'Hyderabad, fut assassiné et que sa maison pillée en 1171 H (1758), Azad récupéra la plupart des fragments éparpillés du manuscrit inachevé du Ma'athir al-Umara' de ce dernier, qu'il réarrangea et édita. Ses qasidas arabes en l'honneur du Prophète lui valurent le titre de Hassan al-Hind, d'après le panégyriste du Prophète Hassan b. Thabit. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857}
 
-## Ses œuvres
-Il écrivit en arabe « Le Rosaire corallien dans les monuments de l'Inde », imprimé à Bombay en 1303 h (1886 ap. J.-C.), et comprenait deux ouvrages indépendants : « Amber Candle » et « Tasliyat al-Fuad » ; une collection de trois volumes dépassant trois mille vers ; et des commentaires incomplets sur al-Bukhari. Il écrivit en persan « Khazanat Amira », qui est une biographie d'environ 135 poètes persans en Inde et dans le Deccan, avec une brève histoire des Marathas ; « Ma'athir al-Kiram » sur les justes et érudits de Balkaram ; « Sarw Azad », qui comprend les biographies de 143 poètes perses et ourdous en Inde ; « White Hand », qui contient des biographies de saints recueillies au Siwistan en 1145 H (1732 AD) ; et « Rawdat al-Awliya » dans l'Awliya Deccan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857-858}
+## Œuvres
+En arabe, il écrivit Subhat al-Marjan fi Athar Hindustan, imprimé à Bombay en 1303 H (1886), qui combine deux de ses œuvres, le Shammamat al-'anbar et le Tasliyat al-fu'ad (le premier sur les références à l'Inde dans les commentaires et hadiths du Coran, le second sur les érudits indiens) ; un diwan en trois volumes de plus de 3000 vers ; et un commentaire incomplet sur al-Boukhari. En persan, il écrivit le Khizana-i 'Amira, des notices d'environ 135 poètes persans d'Inde et du Deccan (avec une brève histoire des Marathes) ; Ma'athir al-Kiram, sur les hommes pieux et érudits de Bilgram ; Sarw-i Azad, biographies de 143 poètes perses et ourdous de l'Inde ; Yad-i Bayda', les vies des saints compilées à Siwistan en 1145 H (1732) ; et Rawdat al-Awliya', sur les saints du Deccan. {cite:encyclopaedia-of-islam-2 vol. 1 p. 857-858}

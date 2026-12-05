@@ -2,15 +2,15 @@
 id: person/ali-ibn-abd-al-hamid-al-ghadairi
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
 status: {review: draft}
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-ibn-abd-al-hamid-al-ghadairi.md}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/ali-ibn-abd-al-hamid-al-ghadairi.md}
 ---
 ## Résumé
-Ali bin Abdul Hamid Al-Ghada'iri dari Abbad [[place/aleppo|Alep]]. traduis-le pour lui [[person/abu-nuaym-al-asbahani-ahmad|Abu Naeem]] Dans "[[work/hilyat-al-awliya|Ornement pour saint]]» (Biographie 644), le décrit comme diligent dans son culte et dans sa condition noble et ses actes, et mentionne qu'il est considéré comme l'un des successeurs. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/366}
+Ali ibn Abd al-Hamid al-Ghada'iri fut l'un des adorateurs de [[place/aleppo|Alep]]. [[person/abu-nuaym-al-asbahani-ahmad|Abu Nu'aym]] lui donne un préavis 644 de [[work/hilyat-al-awliya|Hilyat al-Awliya]], le décrit comme infatigable dans son culte et homme de haut niveau et de grandes œuvres, et dit qu'il fut compté parmi les Abdal (les saints cachés). {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/366}
 
-## Avec un secret tombant
-Il a dit qu'il avait frappé à la porte [[person/sari-al-saqati|Fracture ombilicale]] Il entendit Saraka prier pour que Dieu détourne son attention de ceux qui détournaient son attention de lui. Il a dit qu'une des bénédictions de cette prière figurait le fait qu'il accomplissait le Hajj à pied depuis Alep pendant quarante pèlerinages. Le même rapport est mentionné dans la biographie du livre par Al-Sari. Il raconte également l'affirmation d'Al-Sari selon laquelle quiconque affirme que le sens intérieur de la connaissance contredit cette décision apparente se trompe. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/366} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/117} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/121}
+## Avec al-Sari al-Saqati
+Il raconte qu'il a frappé à la porte de [[person/sari-al-saqati|al-Sari al-Saqati]] et l'entendit prier pour que Dieu occupe avec Lui quiconque le distrait de Dieu. Il dit que, par la bénédiction de cette prière, il fit quarante pèlerinages à pied depuis Alep. Le même rapport apparaît dans l'avis d'al-Sari lui-même dans le livre. Il est aussi le transmetteur des propos d'al-Sari selon lequel quiconque affirme une connaissance intérieure qui renverse une décision extérieure se trompe. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/366} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/117} {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/121}
 
-## Le récit
-Abu Nu'aym narra à travers sa chaîne un hadith sur la vertu de comprendre la religion, qui fut raconté par Ali par Suwar ibn Abdallah avec sa chaîne à Muawiyah. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/366}
+## Transmission
+Abu Nu'aym transmet par son intermédiaire un hadith sur le mérite de la compréhension religieuse, qu'Ali relate de Sawwar ibn Abd Allah avec sa chaîne à Mu'awiya. {cite:hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988 10/366}

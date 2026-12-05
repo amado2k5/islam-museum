@@ -2,15 +2,15 @@
 id: person/asir-isfahani
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/asir-isfahani.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/asir-isfahani.md}
 ---
 
-## Sa vie et ses louanges
-Muhammad ibn Mirza Mu'min, qui écrivait sous le pseudonyme « Asir », était un poète persan né à Ispahan et élève du poète Fasihi al-Harawi. Il n'émigra pas, comme ses camarades, à la cour moghole en Inde ; il resta plutôt en Perse et devint ami du Shah Abbas Ier et de ses proches parents, et un récit le désigne comme son gendre. {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}
+## Vie et mécènes
+Muhammad ibn Mirza Mu'min, qui écrivit sous le takhallus Asir, était un poète persan né à Ispahan. Il fut l'élève du poète Fasihi Harawi. Contrairement à beaucoup de ses contemporains, qui se rendirent à la cour moghole en Inde, il resta en Perse et devint un compagnon de bienfaits et un proche parent du Shah Abbas Ier ; un récit le fait gendre du shah. {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}
 
-## L'alcool et sa mort
-La plupart de sa poésie fut écrite sous l'influence de l'alcool, et il mourut d'une consommation excessive. La date probable de sa mort est 1049 H (1639-1640 ap. J.-C.), bien que certaines sources mentionnent une date plus récente. {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}
+## Vin et mort
+La plupart de sa poésie fut composée sous l'influence de l'alcool, et il mourut d'un excès d'alcool. La date probable de sa mort est 1049 H (1639-40), bien que certaines sources donnent des dates plus récentes. {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}
 
-## C'est fou
-Son diwan comprend de la poésie, du mathnavis, des rétrospectives et des poèmes d'amour, et fut imprimé sous forme de lithographie à Lucknow en 1880 apr. J.-C. Des copies de son manuscrit se trouvent dans les catalogues du British Museum et de Berlin, et le matériel fait référence au ticket « Khaqani Stories ». {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}
+## Son divan
+Son divan contient des qasidas, mathnawis, tarji'-bands et ghazals. Il fut lithographié à Lucknow en 1880. Les manuscrits de l'œuvre sont catalogués dans les collections du British Museum et de Berlin, et l'entrée renvoie également au dictionnaire biographique de Kisas al-Khaqani. {cite:encyclopaedia-of-islam-2 vol. 1 p. 756}

@@ -2,10 +2,10 @@
 id: person/al-zujaji
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-zujaji.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/al-zujaji.md}
 ---
 ## Résumé
-Al-Hasan ibn Muhammad ibn al-Abbas, le juge, le noble imam Abu Ali al-Zajjaji, l'un des érudits éminents des Compagnons. Al-Subki déclara : Je n'ai trouvé aucune biographie à son sujet qui puisse apaiser cette amertume, et il fut l'un des élèves les plus éminents d'Abu al-Abbas ibn al-Qas, ainsi que l'un des plus éminents maîtres du juge Abu al-Tayyib al-Tabari.
+Al-Hasan ibn Muhammad ibn al-Abbas, le juge, le noble imam Abu Ali al-Zajjaji, l'un des principaux érudits des Compagnons. Al-Subki déclara : Je n'ai pas trouvé de biographie de lui qui satisfasse l'amertume, et il fut parmi les élèves les plus distingués d'Abu al-Abbas ibn al-Qas, ainsi que parmi les maîtres les plus éminents du juge Abu al-Tayyib al-Tabari.
 
-Le cheikh Abu Ishaq déclara : Il avait un livre intitulé « Ziyad al-Fattah », et c'est de là que les juristes d'Amal l'emportèrent. Il avait aussi un livre sur les maisons qu'il commentait d'Ibn al-Qas, et il raconta, de son maître, une partie d'un sermon sur le hadith d'Abu Huraira. Il mourut vers 400 H, et selon al-Subki, il est plus probable que cela se soit produit avant cela.
+Le cheikh Abu Ishaq déclara : Il possède le livre « Ziyad al-Fattah », et de lui sont sortis les juristes d'Amal. Il possède aussi un livre sur les maisons qu'il a commenté d'Ibn al-Qas, et il a raconté par son maître une partie du discours sur le hadith d'Abu Huraira. Il mourut vers l'an 400 H, et selon al-Subki, il est plus probable que ce soit avant cela.

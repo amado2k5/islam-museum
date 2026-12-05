@@ -2,25 +2,25 @@
 id: person/ali-khademhosseini
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/ali-khademhosseini.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/ali-khademhosseini.md}
 ---
-# Ali Khadem Hosseini
+# Ali Khademhosseini
 
-Ali Khadem Hosseini (né le 30 octobre 1975) est un ingénieur biomédical né en Iran, citoyen canado-américain. Son travail en biomatériaux et en génie tissulaire fait de lui l'un des chercheurs les plus cités dans son domaine. Il n'existe aucune édition arabe ou ourdou de son article ; ni ce texte ni le texte ourdou n'ont été écrits à partir de la même source. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa} {cite:wikidata-khademhosseini}
+Ali Khademhosseini (né le 30 octobre 1975) est un ingénieur biomédical canado-américain d'origine iranienne dont les travaux en biomatériaux et en génie tissulaire ont fait de lui l'un des chercheurs les plus cités dans son domaine. Ni une édition arabe ni une édition ourdoue de son article n'existe ; les textes complémentaires en arabe et en ourdou de ce dossier sont rédigés à partir des mêmes sources. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa} {cite:wikidata-khademhosseini}
 
-## Enfance et éducation
+## Jeunesse et formation
 
-Il est né à Téhéran et a déménagé avec sa famille au Canada en 1987, grandissant à Toronto. Il a obtenu sa licence (1999) et sa maîtrise (2001) en génie chimique à l'Université de Toronto, a travaillé dans les laboratoires de Michael Sefton et Peter Zandstra, puis a obtenu un doctorat en bioingénierie au Massachusetts Institute of Technology en 2005 sous la direction de Robert Langer. {cite:wikipedia-khademhosseini-en}
+Né à Téhéran, il a déménagé avec sa famille au Canada en 1987 et a grandi à Toronto. Il a obtenu sa licence (1999) et sa maîtrise (2001) en génie chimique à l'Université de Toronto, travaillant dans les laboratoires de Michael Sefton et Peter Zandstra, ainsi que son doctorat en bioingénierie au MIT en 2005 sous la direction de Robert Langer. {cite:wikipedia-khademhosseini-en}
 
 ## Carrière
 
-Il a été membre du corps professoral à la Harvard Medical School et au Weiss Institute de 2005 à 2017, puis est devenu professeur à l'Université de Californie à Los Angeles où il a dirigé le Centre des thérapies mini-invasives, puis PDG de l'Institut Terrasaki pour l'innovation biomédicale à Los Angeles ; depuis, il a cofondé des entreprises en intelligence artificielle et en sciences. Ses recherches comprennent environ mille articles sur les bases des gels GelMA, des plateformes organiques sur puces avec capteurs intégrés, des caches chirurgicaux et des patchs intelligents pour plaies. Il a cofondé Obsidio, acquise par Boston Scientific pour sa technologie de blocage en 2022, et a fondé Umit Cultured Meats. Le fonds d'essais en anglais inclut parmi ses récompenses le Mustafa Award. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa}
+Il a été membre du corps professoral de la Harvard Medical School et du Wyss Institute de 2005 à 2017, puis professeur à UCLA, où il a dirigé le Center for Minimally Invasive Therapeutics, puis directeur général de l'Institut Terasaki pour l'innovation biomédicale à Los Angeles ; il a depuis cofondé une entreprise dans l'IA et la science. Ses quelque mille articles incluent des travaux fondamentaux sur les hydrogels GelMA, les plateformes organe-sur-puce avec capteurs intégrés, les scellants chirurgicaux et les patchs intelligents pour plaies. Il a cofondé Obsidio, dont la technologie embolique a été acquise par Boston Scientific en 2022, et a fondé l'entreprise de viande cultivée Omeat. La boîte d'information en anglais mentionne le prix Mustafa parmi ses distinctions. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa}
 
 ## Religion
 
-Il indique sa religion comme inconnue, sans certificat : il n'y a ni texte d'article, ni catégorie, ni valeur dans Wikidata qui le qualifie de religion, et inclure le prix Mustafa dans le prix — qui est un prix sans déclaration d'affiliation — est ce qui se rapproche le plus de ses sources. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa} {cite:wikidata-khademhosseini}
+Sa foi est enregistrée comme inconnue, en l'absence d'attestation : aucun texte d'article, classement de catégorie ou valeur Wikidata ne nomme une religion pour lui, et la liste du prix Mustafa dans ses récompenses — une liste de prix, pas une déclaration d'affiliation — est la source la plus proche. {cite:wikipedia-khademhosseini-en} {cite:wikipedia-khademhosseini-fa} {cite:wikidata-khademhosseini}
 
-## Références
-- Les sources mentionnées ci-dessus, qui sont enregistrées dans `data/source/`.
-- Les traductions et corrections ultérieures des articles nécessitent une révision périodique avec des dates de mise à jour claires.
+## Sources
+- Les entités sources définies citées ci-dessus, enregistrées dans `data/source/`.
+- Les révisions de cet article doivent être datées et doivent indiquer la source qui a modifié chaque fait.

@@ -2,14 +2,14 @@
 id: person/al-samawal-ibn-adiya
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/al-samawal-ibn-adiya.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/al-samawal-ibn-adiya.md}
 ---
 ## Vue d'ensemble
-Al-Samawil ibn al-Adliya est un proverbe parmi les sociétés préislamiques qui met l'accent sur la foi. « Al-Sadiq al-Khammum » a dit à Mubarakfouri que l'alliance était la religion qu'ils suivaient, alors ils se moquaient de la mort de leurs fils et de la destruction de leurs maisons. Histoire [[person/hani-ibn-masud|Hani bin Masoud Al-Shaibani]], Samawel bin Al-Adiya dan [[person/hajib-ibn-zurara|Hajib bin Zurara al-Tamimi]] Assez pour savoir cela. {cite:mubarakpuri-raheeq p.47} voir [[concept/jahili-virtues|La vertu de ceux qui ne savent pas]].
+Al-Samawal ibn Adiya est un proverbe parmi les habitants de la Jahiliyya pour dire que la foi est donnée. « Al-Rahiq al-Makhtum » d'al-Mubarakfuri affirme que cette alliance était pour eux une dette à laquelle ils tenaient fermement, et pour cela ils se sont moqués de tuer leurs enfants et de ruiner leurs maisons. L'histoire de [[person/hani-ibn-masud|Hani ibn Mas'ud al-Shaybani]], al-Samawal ibn Adiya et [[person/hajib-ibn-zurara|Hajib ibn Zurara al-Tamimi]] il suffit de le savoir. {cite:mubarakpuri-raheeq p.47} Voir [[concept/jahili-virtues|les vertus du peuple de Jahiliyya]].
 
-## Ce qui n'est pas montré ici
-Al-Rahiq ne mentionne que brièvement l'histoire d'Al-Samoul, le bouclier d'Amru al-Qais et le meurtre de son fils sous ses yeux. Ses récits dans Al-Mas'udi sont inclus dans ces données d'archives.
+## Ce qui n'est pas exposé ici
+Al-Rahiq ne mentionne que brièvement l'histoire d'al-Samawal et de l'armure d'Imru' al-Qays et le meurtre de son fils sous ses yeux. Ses récits dans al-Mas'udi figurent dans les données de cette entrée.
 
 ## Pour les jeunes visiteurs
-Samawel est un homme métaphoriquement loué pour avoir conservé sa foi. L'histoire dit qu'il a choisi de tuer son fils plutôt que de trahir la confiance qu'il avait.
+Al-Samawal est un homme proverbialement loué pour avoir gardé la foi. L'histoire raconte qu'il préférait que son fils soit tué plutôt que de trahir une confiance qu'il détenait.
