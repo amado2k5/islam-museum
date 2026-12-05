@@ -2,10 +2,15 @@
 id: passage/muslim-2405
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-2405.md}
 ---
-## Summary
-A report of Sahl ibn Sa'd and Salama ibn al-Akwa' in the virtues of Ali, in the Book of the Virtues of the Companions. On the morning of the conquest, the Prophet called people for the banner and chose Ali while he had sore eyes; Ali was healed and the Prophet said, "that God guides one man through you is better for you than red camels". He then ordered him to call them to Islam peacefully before fighting. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]], [[person/sahl-ibn-sad-al-saidi|Sahl ibn Sa'd al-Sa'idi]], [[person/salama-ibn-al-akwa|Salama ibn al-Akwa']], and [[event/battle-of-khaybar|the Battle of Khaybar]]. Built on in the chapters on [[event/battle-of-khaybar|the Battle of Khaybar]].
+## Summary
+The narration of Sahl ibn Sa'd and Salma ibn al-Akwa' in the virtues of Ali from the book 'The Virtues of the Companions': He called all the people to raise the banner on the morning of the conquest, so he chose Ali while complaining about his eyes. He was disavowed, saying, 'If Allah guides you to one man, it is better for you than red camels.' Then he ordered them to pray for Islam through messengers before the battle. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]، و [[person/sahl-ibn-sad-al-saidi|Sahl bin Saad Al-Saadi]]، و [[person/salama-ibn-al-akwa|Salama bin Al-Akwa']]، و [[event/battle-of-khaybar|Battle of Khaybar]]. And it is built on it in doors [[event/battle-of-khaybar|Battle of Khaybar]].
+
+## In the Encyclopedia of Islamic Content
+The Encyclopedia of Islamic Content classifies this hadith into chapters including: creed, the Companions and their virtues; jurisprudence, medicine, treatment, and legal ruqyah; Da'wah and Hisbah, calling to Allah, the virtue and rulings of calling to Allah; the Prophetic biography, his battles and expeditions. The card mentions its authentication: Agreed upon. It describes it as: a sound hadith. {cite:islamenc 101/8666}

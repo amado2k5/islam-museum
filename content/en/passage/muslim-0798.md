@@ -2,10 +2,15 @@
 id: passage/muslim-0798
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-0798.md}
 ---
-## Summary
-A report of Aisha through Sa'd ibn Hisham in the chapter on the merit of the skilled Qur'an reciter and the one who stumbles in it, in the Book of the Prayer of Travellers in Sahih Muslim. The skilled reciter is placed with the angels, and the one who strains in recitation has his reward doubled. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]] and [[person/aisha|Aisha bint Abi Bakr]].
+## Summary
+A narration from Sa'd ibn Hisham in the chapter on the virtue of the skilled in the Quran, in which he enjoys the Book of Travelers' Prayer in Sahih Muslim; the skilled person is arranged in the company of the angels and the reward is doubled for those who exert themselves in recitation. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/aisha|Aisha bint Abi Bakr]].
+
+## In the Encyclopedia of Islamic Content
+The Islamic Content Encyclopedia includes this hadith on one of its cards. {cite:islamenc 101/8226}

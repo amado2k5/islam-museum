@@ -2,10 +2,15 @@
 id: passage/muslim-2458
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-2458.md}
 ---
-## Summary
-A report of Abu Hurayra in the chapter on the virtues of Bilal in Sahih Muslim: the Prophet heard the sound of Bilal's sandals ahead of him in Paradise, and Bilal said his work was keeping up prayer with every ablution. It is among the best-known texts announcing Paradise. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]], [[person/bilal-ibn-rabah|Bilal ibn Rabah]] and [[person/abu-hurayra|Abu Hurayra]].
+## Summary
+The narration of Abu Huraira in the chapter on the virtues of Bilal from Sahih Muslim; hearing the Prophet wear Bilal's sandals before him in Paradise, and Bilal's response to his deeds: maintaining prayer with complete purity — is one of the most famous texts of glad tidings of Paradise. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/bilal-ibn-rabah|Bilal bin Rabah]]، و [[person/abu-hurayra|Abu Huraira]].
+
+## In the Encyclopedia of Islamic Content
+The Encyclopedia of Islamic Content classifies this hadith into the following sections: jurisprudence, prayer, voluntary prayer; creed, belief in the Last Day, and the Hereafter. The card mentions its authentication: Agreed upon. It describes it as: an authentic hadith. {cite:islamenc 101/7933}

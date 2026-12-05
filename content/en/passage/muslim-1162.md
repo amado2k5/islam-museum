@@ -2,10 +2,15 @@
 id: passage/muslim-1162
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-1162.md}
 ---
-## Summary
-A report of Abu Qatada al-Ansari in the chapter on the merit of fasting three days each month, the day of Arafat, Ashura and Monday, in the Book of Fasting of Sahih Muslim. In Shu'ba's wording, the answer about fasting on Monday is "that is the day on which I was born, and on which I was sent or on which it was revealed to me". {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]] and [[person/abu-qatada-al-ansari|Abu Qatada al-Ansari]].
+## Summary
+The narration of Abu Qatadah Al-Ansari in the chapter on the virtue of fasting three days of every month, the day of Arafah, Ashura, and Monday from the Book of Fasting in Sahih Muslim; in the wording of Shu'bah, the answer to fasting on Monday is "that was the day I was born and was sent or sent down to me." {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-qatada-al-ansari|abu qatada al ansari]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in his records 1162. {cite:sahih-muslim 1162} The museum record classifies it as modern or relic. {cite:sahih-muslim 1162} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 1162}

@@ -2,10 +2,15 @@
 id: passage/muslim-0008
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-0008.md}
 ---
-## Summary
-The first book of Faith in Sahih Muslim: Gabriel came in the form of a man with very white clothes and very black hair. He asked the Prophet about Islam, faith, excellence and the Hour, and explained excellence as "that you worship God as if you see Him, and if you do not see Him, He sees you". It appears as Umar's report within the hadith of destiny (Muslim 1) and as a separate report from Abu Hurayra. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/jibril|Gabriel]], [[person/muhammad|Muhammad]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/abu-hurayra|Abu Hurayra]], [[concept/islam-din|Islam (religion)]], [[concept/iman|faith]] and [[concept/ihsan|excellence]]. Built on in the chapter on [[concept/ihsan|excellence]].
+## Summary
+The first book of faith in Sahih Muslim; Gabriel appeared in the form of a man with very white clothes and very black hair. He asked the Prophet about Islam, faith, benevolence, and the Hour, and he defined that benevolence is "to worship Allah as if you see Him; if you do not see Him, He sees you." It is narrated by Umar within the Hadith of Predestination (Muslim 1) and by an independent narration by Abu Huraira. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/jibril|Gabriel]]، و [[person/muhammad|Mohammed]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/abu-hurayra|Abu Huraira]]، و [[concept/islam-din|Islam (religion)]]، و [[concept/iman|Faith]]، و [[concept/ihsan|Benevolence]]. And it is built on it in doors [[concept/ihsan|Benevolence]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in his records 8. {cite:sahih-muslim 8} The museum record classifies it as modern or relic. {cite:sahih-muslim 8} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 8}

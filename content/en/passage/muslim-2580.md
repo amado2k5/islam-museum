@@ -2,10 +2,15 @@
 id: passage/muslim-2580
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-2580.md}
 ---
-## Summary
-A report of Ibn Umar in the Book of Righteousness of Sahih Muslim: meeting a brother's need, relieving his distress and covering a Muslim. It is among the best-known texts on mutual support. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]] and [[concept/ukhuwwa|Islamic brotherhood]].
+## Summary
+Ibn Umar's narration in the Book of Righteousness from Sahih Muslim; fulfilling the brother's needs, relieving distress, and covering the Muslim — among the most famous texts of solidarity. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[concept/ukhuwwa|Islamic Brotherhood]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference in its records is 2580. {cite:sahih-muslim 2580} The museum record classifies it as modern or relic. {cite:sahih-muslim 2580} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 2580}

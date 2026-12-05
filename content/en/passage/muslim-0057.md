@@ -2,10 +2,15 @@
 id: passage/muslim-0057
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-0057.md}
 ---
-## Summary
-A report of Abu Hurayra from al-Zuhri in the chapter showing that major sins negate the completeness of faith, in the Book of Faith of Sahih Muslim. It is a central text in the disputes with the Kharijites and the Murji'a and in creed books. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]] and [[concept/iman|faith]].
+## Summary
+The narration of Abu Huraira from Al-Zuhri in the chapter explaining that major sins negate the perfection of faith from the Book of Faith in Sahih Muslim; a major article on the dispute between the Khawarij, the Murji'ah, and the books of creed. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[concept/iman|Faith]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in its records 57. {cite:sahih-muslim 57} The museum record classifies it as modern or relic. {cite:sahih-muslim 57} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 57}

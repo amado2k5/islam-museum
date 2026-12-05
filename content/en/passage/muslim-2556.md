@@ -2,10 +2,15 @@
 id: passage/muslim-2556
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-2556.md}
 ---
-## Summary
-A report of Jubayr ibn Mut'im in the chapter on keeping ties of kinship in Sahih Muslim: a general report that the narrator from al-Zuhri interprets as referring to one who cuts kinship. It is among the strongest texts forbidding severing ties. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]] and [[person/jubayr-ibn-mutim|Jubayr ibn Mut'im]].
+## Summary
+The narration of Jubayr ibn Mut'im in the chapter on maintaining kinship ties from Sahih Muslim; a summary report explained by the narrator about al-Zuhri as one who severs family ties — one of the strongest texts prohibiting severing family ties. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/jubayr-ibn-mutim|Jubeir bin Mut'im]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in its records 2556. {cite:sahih-muslim 2556} The museum record classifies it as modern or relic. {cite:sahih-muslim 2556} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 2556}
