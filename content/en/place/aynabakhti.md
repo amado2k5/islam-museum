@@ -1,20 +1,21 @@
 ---
 id: place/aynabakhti
 lang: en
-source_lang: en
-translators: ["Claude Code (claude-haiku-5-5)"]
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-04, source: content/ar/place/aynabakhti.md}
 ---
 
-## Name and setting
-Aynabakhti is the Turkish name for Lepanto, or Naupaktos, in Greece. The town lies on the Gulf of Corinth and has a picturesque position, but it is an impoverished small town. Its people call it Epaktos and the Italians Lepanto. It is surrounded by crumbling walls from the period of Venetian rule and dominated by a fortress. {cite:encyclopaedia-of-islam-2 vol. 1 p. 839}
+## Name and Location
+Aynaphti is the Turkish name for the city of Lepanto, or Naupaktos, in Greece. The town is located on the Gulf of Corinth and has a picturesque location, but today it is a small poor town. Its locals call it Ipactos, and Italians call it Lepanto. It is surrounded by a dilapidated wall from the Venetian era and is commanded by a castle. {cite:encyclopaedia-of-islam-2 vol. 1 p. 839}
 
-## Rule over the Gulf
-In the Middle Ages Aynabakhti ruled over the Gulf of Corinth. It came under Venetian rule in 1407. The Ottomans besieged it unsuccessfully in 1483 and took it in 1499, as the separate article [[event/siege-of-lepanto-1499|on the siege of 1499]] records. {cite:encyclopaedia-of-islam-2 vol. 1 p. 839}
+## Control of the Gulf
+In the Middle Ages, Aynabakhti controlled the Gulf of Corinth and came under Venetian rule in 1407 AD. The Ottomans besieged it without success in 1483 AD, then captured it in 1499 AD, as mentioned in the independent article [[event/siege-of-lepanto-1499|About the siege of 1499]]. {cite:encyclopaedia-of-islam-2 vol. 1 p. 839}
 
-## The battle of 1571
-Don Juan of Austria, at the age of 26, won a bloody sea battle near the Oxia islands on 7 October 1571. He commanded 250 ships, partly Venetian and partly Spanish, supported by the Pope, and met a Turkish fleet of equal strength, of which the article says he sank 200 vessels. This is the [[event/battle-lepanto-978|battle of Lepanto]]. {cite:encyclopaedia-of-islam-2 vol. 1 p. 839}
+## The Battle of 1571
+Don Juan of Austria, at the age of twenty-six, won a bloody naval battle near the Oxia Islands on October 7, 1571. He commanded 250 ships, some rifles and some Spanish, supported by the Pope, and faced a Turkish fleet with the same force. The article mentions that he sank 200 of them. And these are [[event/battle-lepanto-978|Battle of Lepanto]]. {cite:encyclopaedia-of-islam-2 vol. 1 p. 839}
 
-## Later history
-The town remained the seat of a Turkish sanjak-bey until the Venetians retook it in 1687, and they kept it until the Peace of Karlowitz (26 January 1699). It then became Turkish again, and on 12 March 1829 it became Greek. Opposite the bay of Aynabakhti the Gulf of Corinth narrows to about two kilometres. The Venetian fortifications there, called Kastro Moreas in the south and Kastro Roumelias in the north, were known as the Small Dardanelles. Today the town has about 2,000 inhabitants and is the seat of a bishop. {cite:encyclopaedia-of-islam-2 vol. 1 p. 839}
+## Later History
+The town remained the seat of Beyk a Turkish sanjak until it was recaptured by Venice in 1687, and they held it until the Treaty of Karlovtsa (January 26, 1699). It then returned to Turkish rule and became Greek on March 12, 1829. At the Gulf of Aynabakhti, Corinth Bay narrows to about two kilometers. The Venetian fortifications there, called Castro Moria in the south and Castro Romelia in the north, are known as the Little Dardanelles. Today, the town's population is about 2,000 people, and it is the seat of a bishopric. {cite:encyclopaedia-of-islam-2 vol. 1 p. 839}
 
-The article's bibliography cites Evliya Çelebi's Seyahatname, Hammer's history of the Ottomans, and modern studies of the battle by Kretschmayr, Manfroni, Hartlaub and Anderson. {cite:encyclopaedia-of-islam-2 vol. 1 p. 839}
+The article's reference list mentions Evliya Çelebi's journey (a travel chronicle), the history of Hamer of the Ottoman Empire, and recent battle studies by Kretschmeier, Manfroni, Hartlaub, and Anderson. {cite:encyclopaedia-of-islam-2 vol. 1 p. 839}

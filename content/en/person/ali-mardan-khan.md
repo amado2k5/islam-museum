@@ -2,21 +2,22 @@
 id: person/ali-mardan-khan
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-04, source: content/ar/person/ali-mardan-khan.md}
 ---
 
 ## Summary
 
-Ali Mardan Khan (died 1657) was a Kurdish military leader and administrator of the Zig tribe, son of the Safavid official Ganj Ali Khan {cite:wikipedia-ali-mardan-khan-en} {cite:iranica-ali-mardan-khan}. He governed Kandahar for the Safavid shahs before surrendering the city to the Mughal emperor Shah Jahan in 1638, and rose to the highest rank of the Mughal nobility {cite:wikipedia-ali-mardan-khan-en}. The sources divide on the day of his death — 2 April 1657 in the English and Arabic articles, 26 April 1657 in the Urdu article — and the record preserves both {cite:wikipedia-ali-mardan-khan-en} {cite:wikipedia-ali-mardan-khan-ur}.
+Ali Mardan Khan (died 1657) was a Kurdish military and administrative commander from the Zigh tribe, son of the Safavid official King Ali Khan {cite:wikipedia-ali-mardan-khan-ar} {cite:iranica-ali-mardan-khan}. He ruled Kandahar under the name of the Safavid Shahs, then handed the city over to the Mongol Emperor Shah Jahan in 1638, rising to the highest ranks of the Mongol nobility {cite:wikipedia-ali-mardan-khan-ar}. Sources differ on the date of his death—April 2, 1657, in both English and Arabic articles, and April 26, 1657 in the Urdu article—and the record preserves both narratives {cite:wikipedia-ali-mardan-khan-ar} {cite:wikipedia-ali-mardan-khan-ur}.
 
-## From Kandahar to the Mughal court
+## From Kandahar to the Mongol Court
 
-In 1624 Ali Mardan inherited his father's posts as governor of Kerman, Sistan and Kandahar under Shah Abbas I, ruling from Kandahar {cite:wikipedia-ali-mardan-khan-en} {cite:iranica-ali-mardan-khan}. From 1632 he corresponded with the Mughal court, fearing assassination by Shah Safi, and in March 1638 he surrendered his territories, including Kandahar, to Shah Jahan {cite:wikipedia-ali-mardan-khan-en}. The handover was applauded in Mughal chronicles and condemned in Safavid ones {cite:iranica-ali-mardan-khan}. In Mughal service his rise was rapid: by 1643 he held a rank of 7000 zat and 7000 sowar and the title Amir al-Umara, and he governed in turn Kashmir, the Punjab and finally Kabul, which he held until his death {cite:wikipedia-ali-mardan-khan-en}.
+In 1624, Ali Mardan Khan inherited his father's positions as governor of Kerman, Sistan, and Kandahar during the reign of Shah Abbas I, and ruled from the city of Kandahar {cite:wikipedia-ali-mardan-khan-ar} {cite:iranica-ali-mardan-khan}. Since 1632, he corresponded with the Mughal court fearing that Shah Safi would kill him, and in March 1638 he handed over his territories, including Kandahar, to Shah Jahan {cite:wikipedia-ali-mardan-khan-ar}. The Mongol annals celebrated the submission, while the Safavid annals condemned it {cite:iranica-ali-mardan-khan}. His rise in Mughal service was swift: in 1643, he reached the rank of 7,000 with 7,000 knights and the title 'Prince of Princes.' He ruled Kashmir, then Punjab, and then Kabul, which he held until his death {cite:wikipedia-ali-mardan-khan-en}.
 
-## The builder
+## Construction
 
-Ali Mardan Khan was a notable architectural patron. As a Safavid official he built the cistern of the Ganj Ali Khan complex at Kerman and gardens at Kandahar {cite:wikipedia-ali-mardan-khan-en}. His most famous Mughal work was the canal that brought water from the Ravi to the suburbs of Lahore over a distance of more than a hundred miles, which made possible the Shalimar Bagh; he also built the Chashma Shahi garden at Srinagar, an Iranian-style covered bazaar at Peshawar that Shah Jahan admired enough to copy in his new capital, and works at Kabul {cite:wikipedia-ali-mardan-khan-en} {cite:iranica-ali-mardan-khan}. He died in the pandemic of 1657, and his son Ibrahim brought his body to Lahore, where he was buried in the tomb of his mother {cite:iranica-ali-mardan-khan}.
+Ali Mardan Khan was a major patron of architecture. During the Safavid era, he built the tank of the Kanj Ali Khan complex in Kerman and gardens in Kandahar {cite:wikipedia-ali-mardan-khan-en}. His most famous Mughal works is the canal that brought the water of the Ravi River to the outskirts of Lahore from over a hundred miles, enabling the establishment of Shalimar Bagh; he also built Jashma Shahi Park in Srinagar and a roofed bazaar in the Iranian style in Peshawar, which Shah Jahan admired and copied in his new capital, and works in Kabul {cite:wikipedia-ali-mardan-khan-en} {cite:iranica-ali-mardan-khan}. He died in a plague in 1657, so his son Ibrahim carried his body to Lahore, where he was buried in his mother's grave {cite:iranica-ali-mardan-khan}.
 
-## Faith
+## sect
 
-One scholarly characterization names Ali Mardan Khan a Shia: the survey of Shia Islam in South Asia, citing S. A. A. Rizvi's history of the Twelver Shi'is of India, calls him the most influential Shia of Shah Jahan's era and records his caravanserai in Kashmir named for the twelve Shia Imams {cite:wikipedia-shia-islam-in-south-asia-en}. Because that naming rests on a single source family, his faith is recorded as unknown and flagged for a founder ruling, as his record sets out {cite:wikipedia-ali-mardan-khan-en}.
+There is only one scientific term describing Ali Mardan Khan as a Shia: he surveyed 'Shia Islam in South Asia,' quoting S. A. A. Rizvi's book on the History of the Twelver Shiites of India, calling him the most prominent Shia of Shah Jahan's era and mentioning his khana in Kashmir, which he built in the name of the Twelve Imams. {cite:wikipedia-shia-islam-in-south-asia-en}. Because this name is based on a single source family, his doctrine was recorded as 'unknown' and submitted to the founder for a decision, as indicated in his record {cite:wikipedia-ali-mardan-khan-ar}.

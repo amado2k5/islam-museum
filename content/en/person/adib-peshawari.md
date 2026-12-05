@@ -2,32 +2,33 @@
 id: person/adib-peshawari
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-04, source: content/ar/person/adib-peshawari.md}
 ---
 
-# Adib Peshawari
+# Adeeb Al-Bishawari
 
-Seyyed Ahmad Adib Pishavari (1844 – 30 June 1930), known as Adib Peshawari after his birthplace Peshawar, was a Persian poet and Sufi scholar whose divan runs to some 20,000 couplets {cite:wikipedia-adib-peshawari-en}. The Persian article dates his birth to 1260 AH at Peshawar and his death to 3 Safar 1349 AH at Tehran, and describes him as a follower of the Suhrawardi Sufi order {cite:wikipedia-adib-peshawari-fa}.
+Sayyid Ahmad Adib Al-Bishawari (1844 – June 30, 1930), known as Al-Adib Al-Bishawari after his hometown Peshawar, was a Persian poet and Sufi scholar who left behind a collection of about twenty thousand verses {cite:wikipedia-adib-peshawari-en}. The Persian article dates his birth in 1260 AH in Peshawar and his death on 3 Safar 1349 AH in Tehran, describing him as a follower of the Suhrawardi Sufi order {cite:wikipedia-adib-peshawari-fa}.
 
-## Early life and education
+## His Upbringing and Education
 
-He was born in or near Peshawar, into a family of Sufi nobility descended, the articles say, from Umar Suhrawardi {cite:wikipedia-adib-peshawari-en}. His father and several relatives were killed fighting in the Anglo-Persian War, and the orphaned boy left for Kabul and then Ghazni to study {cite:wikipedia-adib-peshawari-en}. The Persian article fills out the itinerary: Herat, Turbat-i Jam, then Mashhad, where he studied philosophy and the rational sciences, and finally Sabzevar, where he attended the lectures of Molla Hadi Sabzevari {cite:wikipedia-adib-peshawari-fa}.
+He was born in Peshawar or nearby, into a family of Sufi nobles whose lineage, as mentioned in the two articles, traces back to Umar al-Suhrawardi {cite:wikipedia-adib-peshawari-en}. His father and several relatives were killed in the Anglo-Persian War, so the orphan traveled to Kabul and then Ghazni to study {cite:wikipedia-adib-peshawari-en}. The Persian article details the course of his journey: Herat, Torbat Jam, then Mashhad, where he studied philosophy and rational sciences, and finally Sabzwar, where he attended the lessons of Mulla Hadi Sabzawari {cite:wikipedia-adib-peshawari-fa}.
 
 ## In Iran
 
-He moved to Iran in 1877 and, in 1921, settled in Tehran at the suggestion of the foreign minister Saeed Khan Garmroudi {cite:wikipedia-adib-peshawari-en}. He never married, remained in Tehran until his death on 30 June 1930, and was buried at Ray {cite:wikipedia-adib-peshawari-en}.
+He moved to Iran in 1877, and in 1921 settled in Tehran upon the proposal of Foreign Minister Saeed Khan Karamaroudi {cite:wikipedia-adib-peshawari-en}. He never married and remained in Tehran until his death on June 30, 1930, and was buried in Rayy. {cite:wikipedia-adib-peshawari-en}.
 
-## Works and views
+## His Works and Positions
 
-His poetic collection, published three years after his death, consists mainly of ghazals and qasidas, with 370 Arabic and 4,200 Persian verses counted by the English article within a corpus of about 20,000 couplets {cite:wikipedia-adib-peshawari-en}. His long mathnavi Qaysarnama honoured Kaiser Wilhelm II and praised Germany's part in the First World War; the Persian article calls him one of the most important pro-German Iranian thinkers of that war {cite:wikipedia-adib-peshawari-fa} {cite:wikipedia-adib-peshawari-en}.
+His collection, published three years after his death, mostly consists of love poems and poems, and the English article contains 370 Arabic verses and 4,200 Persian verses within a total of nearly twenty thousand verses {cite:wikipedia-adib-peshawari-en}. His long masnavi "Caesarnameh" praised Tsar Wilhelm II and commended Germany's role in World War I; the Persian article describes him as one of the most important Iranian thinkers supporting Germany in that war {cite:wikipedia-adib-peshawari-fa} {cite:wikipedia-adib-peshawari-en}.
 
-His father's death at British hands left him with an intense hostility to British policy, and in his verse he likened the United Kingdom to an "old fox", an "ominous raven" and a "venomous viper" — the "old fox" epithet is still used in Iran {cite:wikipedia-adib-peshawari-en}. Though of an older generation of poets, he supported fresh social and political perspectives and so contributed to the nationalistic turn in Persian poetry {cite:wikipedia-adib-peshawari-en}.
+The killing of his father by the British left him with intense hostility toward British politics, and he likened the United Kingdom in his poetry to the 'old fox,' the 'ominous crow,' and the 'venomous snake'—and the term 'old fox' is still used in Iran {cite:wikipedia-adib-peshawari-en}. Although he was from an earlier generation of poets, he supported new social and political visions and thus contributed to the national turning point in Persian poetry {cite:wikipedia-adib-peshawari-en}.
 
-## Faith, as the sources attest it
+## His religion as attested by sources
 
-The Persian article states that he was a follower of the Suhrawardi Sufi order {cite:wikipedia-adib-peshawari-fa}, and the English article independently calls him a Sufi scholar {cite:wikipedia-adib-peshawari-en}; the museum's data record therefore records him as Sufi on those two texts. Wikidata's structured religion statement gives Twelver Shiism {cite:wikidata-adib-peshawari}, but structured data is not a text and no fetched text attests a Shia identity for the man himself, so no Shia segment is recorded.
+The Persian article states that he was a follower of the Suhrawardi Sufi order. {cite:wikipedia-adib-peshawari-fa}, and the English article independently describes him as a Sufi scholar {cite:wikipedia-adib-peshawari-en}; therefore, the museum records it in Sofia based on these two texts. As for the religious statement in Wikidata, it gives Twelver Shiites {cite:wikidata-adib-peshawari} However, the structured data is not text, and no verified text bears witness to the man's Shia identity, so no Shiite branch is registered for him.
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- Identified source entities cited above, registered in `data/source/`.
+- Revisions to this article must be dated and name the source that changed each incident.

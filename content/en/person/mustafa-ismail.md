@@ -2,48 +2,49 @@
 id: person/mustafa-ismail
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-04, source: content/ar/person/mustafa-ismail.md}
 ---
 
 # Mustafa Ismail
 
 ## Summary
 
-Mustafa Muhammad Mursi Ismail (17 June 1905 – 26 December 1978) was an Egyptian Qur'an reciter, grouped with Abdul Basit Abd us-Samad, Muhammad Siddiq Al-Minshawi and Mahmoud Khalil Al-Hussary among the four prominent Egyptian reciters of the twentieth century. His recitations were broadcast on Egyptian radio and performed at religious ceremonies and public events across Egypt and abroad; he was chosen by King Farouk as reciter of the royal palace and received recognition under President Gamal Abdel Nasser.{cite:wikipedia-mustafa-ismail-en}{cite:wikipedia-mustafa-ismail-ar}
+Mostafa Mohamed Morsi Ismail (June 17, 1905 – December 26, 1978) was an Egyptian Quran reciter, considered, along with Abdel Basit Abdel Samad, Mohamed Siddiq Al-Minshawi, and Mahmoud Khalil Al-Hasary, the four most prominent Egyptian reciters of the twentieth century. Egyptian radio broadcast his recitations and he was recited at religious and official occasions in Egypt and abroad. King Farouk chose him as the reciter of the Royal Palace, and President Gamal Abdel Nasser honored him.{cite:wikipedia-mustafa-ismail-ar}{cite:wikipedia-mustafa-ismail-en}
 
-## Early life and training
+## His Birth and Upbringing
 
-He was born on 17 June 1905 in Mit Gazal, a village near Tanta in Gharbia, and was raised by his grandfather. He memorised the entire Qur'an during childhood — the Arabic article says before the age of twelve, in the village kuttab — and then joined the Ahmadi Institute in Tanta to study the recitation modes and the rules of tajwid. He studied first under Abdul Rahman Abu al-Aynayn and Abdullah Shahata, and completed the recitation and its revision thirty times under Idris Fakhir while still in his teens.{cite:wikipedia-mustafa-ismail-en}{cite:wikipedia-mustafa-ismail-ar}
+He was born in the village of Mit Ghazal, Santa Center, Gharbia Governorate, on June 17, 1905, corresponding to Rabi' al-Thani 1323 AH, and grew up under the care of his grandfather. He memorized the Holy Quran and did not exceed twelve years old in the village kuttab, then joined the Ahmadi Institute in Tanta to study Quranic readings and the rules of recitation. He completed the recitation and Tajweed of the Qur'an and reviewed it thirty times under Sheikh Idris Fakher, and did not exceed sixteen. On one night of Ramadan in 1917, his Sheikh Idris Fakher introduced him to Sheikh Mustafa's house, where he recited Surah Sad, which impressed the Ahl al-Bayt.{cite:wikipedia-mustafa-ismail-ar}{cite:wikipedia-mustafa-ismail-en}
 
-In 1925 he recited at the mourning ceremony of Husayn al-Qasabi, a wealthy resident of Tanta — the Arabic article dates the breakthrough to a Ramadan night in 1917, when he was sixteen and his teacher Idris Fakhir presented him to the household — and two years later he recited at a ceremony associated with the nationalist leader Saad Zaghloul in Damietta. His recitation began to attract attention well beyond his local community.{cite:wikipedia-mustafa-ismail-en}{cite:wikipedia-mustafa-ismail-ar}
+He then settled in Tanta, and his real breakthrough came when he recited at the funeral of Sayyid Hussein Bey Al-Qasabi before the notables of Egypt and the royal family, astonishing the audience. In 1927, he recited at an event associated with the leader Saad Zaghloul in Damietta, and his fame spread throughout Gharbia and neighboring governorates.{cite:wikipedia-mustafa-ismail-ar}{cite:wikipedia-mustafa-ismail-en}
 
-## Royal palace and radio
+## Palace and radio reader
 
-Ismail was reportedly invited to substitute for an ill reciter on Egyptian radio, and his recitation attracted the attention of King Farouk, who requested that he recite during Ramadan at the palace and appointed him reciter of the royal palace — the Arabic article stresses that this came before he had been formally accredited by the radio, and that he was the first reciter recorded by Egyptian Radio without examination. In 1947 he became a reciter associated with Al-Azhar Mosque, and he continued to perform at religious occasions, including Mawlid celebrations, and at official events.{cite:wikipedia-mustafa-ismail-en}{cite:wikipedia-mustafa-ismail-ar}
+Sheikh Muhammad Rifaat listened to him, admired his voice, and predicted a bright future for him. He himself was a fan of Rifaat and Abdel Fattah Al-Sha'sha'i's voices. A close associate advised him to go to Cairo, where he recited at a ceremony during which Sheikh Abdel Fattah Al-Sha'sha'i was absent due to an emergency. King Farouk listened to him on the radio and ordered his appointment as a reciter for the royal palace, even though he had not yet been accredited by the radio. He was the first reciter to register with Egyptian radio without taking an exam there. In 1947, he became a reciter at Al-Azhar Mosque and continued reciting at religious and official occasions.{cite:wikipedia-mustafa-ismail-ar}{cite:wikipedia-mustafa-ismail-en}
 
-His son Wahid Mustafa recalled that the young Ismail was once scheduled to recite for ten minutes alongside Shaykh Muhammad Rifat, but that Rifat enjoyed the recitation so much that Ismail recited for an hour and a half. The Arabic article likewise records that Rifat heard him, admired his voice and predicted a bright future for him.{cite:wikipedia-mustafa-ismail-en}{cite:wikipedia-mustafa-ismail-ar}
+His son Waheed recounts that his father was supposed to recite for ten minutes alongside Sheikh Muhammad Rifaat, so Rifaat enjoyed reciting it for an hour and a half.{cite:wikipedia-mustafa-ismail-en}
 
-## Travels
+## His travels
 
-Ismail visited twenty-five Arab and Islamic countries and spent the nights of Ramadan reciting in them, and also travelled to Ceylon, Turkey, Malaysia and Tanzania, and to Germany and the United States. In Turkey in 1969 his performances at Istanbul's Süleymaniye Mosque drew large crowds, and President Cevdet Sunay presented him with a gold-lettered Qur'an. He visited Jerusalem in 1960 and recited at Al-Aqsa Mosque on one of the nights of the Isra and Mi'raj, and returned in 1977 in President Anwar Sadat's delegation, reciting at Al-Aqsa again.{cite:wikipedia-mustafa-ismail-en}{cite:wikipedia-mustafa-ismail-ar}
+The Sheikh visited twenty-five Arab and Islamic countries and spent the nights of Ramadan reciting there, traveling to Ceylon, Turkey, Malaysia, Tanzania, Germany, and the United States of America. In Turkey, in 1969, he recited after Taraweeh prayers at the Suleymaniye Mosque in Istanbul before large crowds, and President Cevdet Sunay gifted him a shrine Quran. He visited Jerusalem in 1960 and recited at Al-Aqsa Mosque on one of the nights of Isra and Mi'raj, then returned there in 1977 as part of President Anwar Sadat's delegation and recited at Al-Aqsa again.{cite:wikipedia-mustafa-ismail-ar}{cite:wikipedia-mustafa-ismail-en}
 
-## Style
+## His Style
 
-Ismail was known for his command of the Arabic maqamat, the melodic frameworks of traditional Arabic vocal performance: he recited in more than nineteen maqams with their branches, combining variation in pitch, ornamentation, phrasing and vocal intensity with the rules of tajwid, and was famous for his long breath in measured recitation. The composer Mohammed Abdel Wahab called him "the only reciter who surprised listeners with unexpected maqam routes", and the reciter Ahmad Nuaina described him as "several methods and sheikhs in one". He recorded the whole Qur'an in tartil and left more than 1,300 recitations that are still broadcast on Qur'an radio stations.{cite:wikipedia-mustafa-ismail-en}{cite:wikipedia-mustafa-ismail-ar}
+He was known for mastering the maqamat; he recited the Quran in more than nineteen maqams in its branches, blending the science of readings, the rules of recitation, and the science of exegesis. He was known for his keen spirit in tajweed recitation and his smooth transition from one melody to another. The musician Mohamed Abdel Wahab said about him that he is the only reciter who surprises listeners with unexpected maqamat paths, and the reciter Ahmed Naina'a described him as "several paths and sheikhs in one." He recorded the entire Quran recited in one and left behind more than 1,300 recitations that are still broadcast on Quran radio stations.{cite:wikipedia-mustafa-ismail-ar}{cite:wikipedia-mustafa-ismail-en}
 
-## Honours
+## Honoring him
 
-In 1965 he received a distinction from President Nasser — the Arabic article specifies the Order of Merit — together with, the English article reports, the singers Umm Kulthum and Mohammed Abdel Wahab on the same occasion. He also received the Lebanese Order of the Cedar at the rank of Commander (the Arabic article dates the Lebanese honour to 1958), an Order of Arts in 1965, a Syrian Order of Merit, high honours from Malaysia and Tanzania, and, posthumously in 1985, an Order of Excellence from President Mubarak.{cite:wikipedia-mustafa-ismail-en}{cite:wikipedia-mustafa-ismail-ar}
+He received the Order of Merit from President Gamal Abdel Nasser, the Order of Cedar from Lebanon in 1958, the Order of Arts in 1965, the Order of Merit from Syria, the highest decoration from Malaysia, the Order of Arts from Tanzania, and the Order of Excellence named after him posthumously in 1985 from President Mubarak.{cite:wikipedia-mustafa-ismail-ar}
 
-## Death
+## His Death
 
-On 22 December 1978 he travelled to Damietta to recite at the opening of a mosque in President Sadat's presence — his last recitation. Returning to his villa in Alexandria's Rushdi district, he suffered a cerebral haemorrhage, fell into a coma, and died at the university hospital in Alexandria on the morning of Tuesday 26 December 1978, aged seventy-three. A state funeral was held on 28 December, and by his will, and on President Sadat's order, he was buried at his house in Mit Gazal.{cite:wikipedia-mustafa-ismail-en}{cite:wikipedia-mustafa-ismail-ar}
+On the morning of Friday, December 22, 1978, he left his estate in Meit Ghazal heading to Damietta to read at the opening of Al-Bahr Mosque in the presence of President Sadat, which was his final recitation. He returned to his villa in the Roshdy district of Alexandria, suffered a brain explosion, was transferred to the hospital in a coma, and died on the morning of Tuesday, December 26, 1978. An official funeral was held for him on December 28, and he was buried according to his will and by order of President Sadat at his home in the village of Mit Ghazal.{cite:wikipedia-mustafa-ismail-ar}{cite:wikipedia-mustafa-ismail-en}
 
-## Faith record
+## Faith Register
 
-The museum records his faith as unknown. The English article's embedded infobox gives his sect as Sunni and the Arabic article's reciter infobox gives his sect as Ahl al-Sunna wa-l-Jama'a, but no article text names a school for him, no madhhab is given anywhere, and Wikidata gives only Islam. Two infoboxes and a structured value are one structured tradition, not two independent attestations.{cite:wikipedia-mustafa-ismail-en}{cite:wikipedia-mustafa-ismail-ar}{cite:wikidata-mustafa-ismail}
+The museum records its sect as unknown. The English article infobox gives its sect Sunni, and the Quran reciter box in the Arabic article gives its sect Ahl al-Sunnah wal-Jama'ah, but it does not name any text as its school, nor does it mention any sect anywhere, and only provides the Islamic wikidata. And two infoboxes and one structured value are one structured tradition, not two independent testimonies.{cite:wikipedia-mustafa-ismail-ar}{cite:wikipedia-mustafa-ismail-en}{cite:wikidata-mustafa-ismail}
 
 ## Sources
 
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+- The above-mentioned defined resource entities, registered in `data/source/`.
+- Revisions to this article must be dated and name the source that changed each incident.
