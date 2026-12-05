@@ -957,5 +957,64 @@ class TestFidelity(unittest.TestCase):
         finally:
             os.chdir(cwd)
 
+
+@unittest.skipUnless(HAVE_BOX, "tools/mine_job.py not available")
+class TestRelations(unittest.TestCase):
+    TEXT = "## حمد الخطابي\n(319 - 388 ه) حمد بن محمد البستي، أبو سليمان: فقيه محدث، ولد في بست وتوفي في بلخ سنة 388 ه.\n## آخر\nكان آخر في دمشق."
+    IDX = {"rows": {"place/bust": {"id": "place/bust", "class": "place", "label_ar": "بست", "label_en": "Bust"},
+                    "place/balkh": {"id": "place/balkh", "class": "place", "label_ar": "بلخ", "label_en": "Balkh"},
+                    "person/bust": {"id": "person/bust", "class": "person", "label_ar": "بست", "label_en": "x"}},
+           "names": {"بست": ["place/bust", "person/bust"], "بلخ": ["place/balkh"]}}
+
+    def run_gate(self, rels):
+        import collections
+        fun, drops = collections.Counter(), []
+        order = {"page_starts": [[0, 1]], "loc_style": "p. {p}"}
+        out = M.gate_relations(order, self.TEXT, M.norm(self.TEXT), "حمد الخطابي", "person", rels, self.IDX, fun, drops)
+        return out, fun, drops
+
+    def test_resolves_by_class_and_never_guesses(self):
+        self.assertEqual(M.resolve_object(self.IDX, "بلخ", "place"), "place/balkh")
+        self.assertEqual(M.resolve_object(self.IDX, "بست", "place"), "place/bust")      # two records share the name, one is a person
+        self.assertEqual(M.resolve_object(self.IDX, "بست", "group"), "")
+
+    def test_a_good_relation_passes_and_the_bad_ones_are_counted(self):
+        good = {"predicate": "died_in", "object": "بلخ", "object_class": "place", "quote": "ولد في بست وتوفي في بلخ سنة 388 ه"}
+        out, fun, drops = self.run_gate([good,
+            dict(good, predicate="ruled_over"),                                              # not an allowed predicate
+            dict(good, quote="كان فقيها في بلخ"),                                             # quote not in the window
+            dict(good, object="حلب"),                                                        # quote lacks the object
+            dict(good, object="بغداد", quote=good["quote"].replace("بلخ", "بغداد"))])
+        self.assertEqual([(r["type"], r["object"]) for r in out], [("died_in", "place/balkh")])
+        reasons = sorted(d["reason"] for d in drops)
+        self.assertIn("predicate_or_class_not_allowed", reasons)
+        self.assertIn("relation_quote_not_in_window", reasons)
+        self.assertEqual(fun["relations_extracted"], 5)
+        self.assertEqual(fun["relations_gate_pass"], 1)
+
+    def test_subject_must_be_identified(self):
+        rel = {"predicate": "lived_in", "object": "دمشق", "object_class": "place", "quote": "كان آخر في دمشق"}
+        idx = {"rows": {"place/dimashq": {"id": "place/dimashq", "class": "place"}}, "names": {"دمشق": ["place/dimashq"]}}
+        import collections
+        fun, drops = collections.Counter(), []
+        out = M.gate_relations({"page_starts": [[0, 1]]}, self.TEXT, M.norm(self.TEXT), "حمد الخطابي", "person", [rel], idx, fun, drops)
+        self.assertEqual(out, [])                                                            # that entry belongs to "آخر", not to the subject
+        self.assertEqual(drops[0]["reason"], "relation_subject_not_identified")
+
+
+class TestAddRelation(unittest.TestCase):
+    def test_new_block_new_line_and_enriching_an_existing_edge(self):
+        y = "id: person/x\nclass: person\nsources: [source/a]\n"
+        a = V.add_relation(y, "born_in", "place/bust", "source/al-aalam", "From the text: ولد في بست")
+        self.assertIn("relations:\n  - { type: born_in, target: place/bust", a)
+        b = V.add_relation(a, "died_in", "place/balkh", "source/al-aalam", "n")
+        self.assertEqual(b.count("  - { type:"), 2)
+        c = V.add_relation(b, "born_in", "place/bust", "source/other", "n")                  # same edge, a new source: enriched, not duplicated
+        self.assertEqual(c.count("  - { type:"), 2)
+        self.assertIn("sources: [source/al-aalam, source/other]", c)
+        self.assertEqual(V.add_relation(c, "born_in", "place/bust", "source/other", "n"), c)  # idempotent
+        self.assertIsNone(V.add_relation("relations:\n  - type: born_in\n    target: place/x\n", "died_in", "place/y", "s", "n"))
+
+
 if __name__ == "__main__":
     unittest.main()

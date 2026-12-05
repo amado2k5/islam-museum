@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- The Vast miner now also extracts typed relations between records (born in, died in, buried in, lived in, student of, child of, member of, authored), gated for the exact quote, the predicate and its classes, and a target that resolves to one existing museum record. They are packed as `relation_additions`; ingest on the Mac validates them against `schema/predicates.yaml`, adds each edge once with its source and quote, and adds a source to an edge that already exists. Relations now enrich matched records whether or not their page is thin, so mining grows the graph's relationships as well as its nodes (`scripts/research/vast_mine_book.py`, 4 new tests).
 - `scripts/research/vast_sync.py` now syncs `vast15`, the fifth A100 miner (instance 64276639, rented 5 December 2026); the five A100 miners are vast10, vast12, vast13, vast14 and vast15.
 - `scripts/research/vast_sync.py` now syncs `vast13` and `vast14`, two more A100 miners (instances 64276048 and 64276089, rented 5 December 2026).
 - Orchestrator bootstrap: Gemini and ChatGPT now mainly answer the orchestrator's and the Vast boxes' questions and help decide; reviewing mined content with them is optional and never a blocker (`docs/engineering/100-orchestrator-bootstrap.md`, founder, 5 December 2026).

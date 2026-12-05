@@ -456,6 +456,46 @@ def add_source(yaml_text, source):
     return yaml_text[:m.start()] + "sources: [%s]" % inner + yaml_text[m.end():]
 
 
+def M_isolate(text):
+    """Arabic parentheses are isolated (AGENTS.md): the same rule as mine_job.isolate_ar_parens."""
+    return re.sub("(?<!\u2066)\\(([^()]*[\u0600-\u06ff][^()]*)\\)", "\u2066(\\1)\u2069", text)
+
+
+def add_relation(yaml_text, rtype, target, source, note):
+    """Add the relation {type, target} to the record's flow-style `relations:` list, or, when the same relation is already there, add `source` to its
+    `sources: [...]` (enriching an existing edge). Returns the new text, or None when the shape is not the usual one (then the lander adds it)."""
+    import json as _j
+    lines = yaml_text.split("\n")
+    entry = '  - { type: %s, target: %s, note: %s, sources: [%s] }' % (rtype, target, _j.dumps(note, ensure_ascii=False), source)
+    for i, l in enumerate(lines):
+        if re.match(r"^relations:\s*\[\s*\]\s*$", l):
+            lines[i:i + 1] = ["relations:", entry]
+            return "\n".join(lines)
+        if re.match(r"^relations:\s*$", l):
+            j = i + 1
+            last = i
+            while j < len(lines) and (lines[j].startswith("  - ") or lines[j].startswith("    ")):
+                if not lines[j].startswith("  - {"):
+                    if lines[j].startswith("  - "):
+                        return None             # block-style entries: the lander adds it
+                else:
+                    m1, m2 = re.search(r"type:\s*([\w-]+)", lines[j]), re.search(r"target:\s*([\w/.-]+)", lines[j])
+                    if m1 and m2 and m1.group(1) == rtype and m2.group(1) == target:
+                        if source in lines[j]:
+                            return yaml_text
+                        m3 = re.search(r"sources:\s*\[(.*?)\]", lines[j])
+                        if m3:
+                            lines[j] = lines[j][:m3.start()] + "sources: [%s]" % ((m3.group(1).strip() + ", " if m3.group(1).strip() else "") + source) + lines[j][m3.end():]
+                        else:
+                            lines[j] = lines[j].rstrip(" }") + ", sources: [%s] }" % source
+                        return "\n".join(lines)
+                last = j
+                j += 1
+            lines.insert(last + 1, entry)
+            return "\n".join(lines)
+    return yaml_text.rstrip("\n") + "\nrelations:\n" + entry + "\n"
+
+
 def append_sections(existing, new):
     """Keep the existing prose; add the new sections (the new file's body without its front matter) after it."""
     body = re.sub(r"^---\n.*?\n---\n", "", new, count=1, flags=re.S).strip()
@@ -558,6 +598,44 @@ def regate(pdir, repo="."):
                 out = os.path.join(pdir, "files", "data", cls, slug + ".yaml")
                 os.makedirs(os.path.dirname(out), exist_ok=True)
                 open(out, "w", encoding="utf8").write(new_yaml)
+    # relations: typed edges for the records, every one validated against schema/predicates.yaml (domain and range), the target record must exist
+    rsrc = re.search(r"^relation_additions: (\[.*\])", man, re.M)
+    rels_in = json.loads(rsrc.group(1)) if rsrc else []
+    applied, rel_dropped = 0, collections.Counter()
+    try:
+        import yaml as _y
+        preds = _y.safe_load(open(os.path.join(repo, "schema", "predicates.yaml"), encoding="utf8")) or {}
+    except Exception:
+        preds = {}
+    for ra in rels_in:
+        rid, rtype, tgt = ra["record"], ra["type"], ra["target"]
+        pdef = preds.get(rtype) or {}
+        if rid in bad or rid not in set(ents):
+            rel_dropped["record_not_packed"] += 1
+            continue
+        if not pdef or rid.split("/")[0] not in (pdef.get("domain") or []) or tgt.split("/")[0] not in (pdef.get("range") or []):
+            rel_dropped["predicate_domain_range"] += 1
+            continue
+        tc, ts = tgt.split("/", 1)
+        if not os.path.exists(os.path.join(repo, "data", tc, ts + ".yaml")):
+            rel_dropped["target_not_on_main"] += 1
+            continue
+        cls, slug = rid.split("/", 1)
+        outp = os.path.join(pdir, "files", "data", cls, slug + ".yaml")
+        basep = outp if os.path.exists(outp) else os.path.join(repo, "data", cls, slug + ".yaml")
+        if not os.path.exists(basep):
+            rel_dropped["record_file_missing"] += 1
+            continue
+        note = M_isolate("From the text: " + ra.get("quote", "")[:140])
+        ny = add_relation(open(basep, encoding="utf8").read(), rtype, tgt, ra["source"], note)
+        if ny is None:
+            rel_dropped["relations_block_style"] += 1
+            continue
+        os.makedirs(os.path.dirname(outp), exist_ok=True)
+        open(outp, "w", encoding="utf8").write(ny)
+        applied += 1
+    funnel["funnel"]["relations_applied_on_mac"] = applied
+    funnel["funnel"]["relations_dropped_on_mac"] = dict(rel_dropped)
     # manifest: entities, exclusions
     man = re.sub(r"^entities: .*$", "entities: " + json.dumps(ents), man, flags=re.M)
     man = re.sub(r"^new_entities: .*$", "new_entities: " + json.dumps([r for r in ents if r in new_ids]), man, flags=re.M)
