@@ -2,12 +2,15 @@
 id: passage/muwatta-31-2681
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/passage/muwatta-31-2681.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/muwatta-31-2681.md}
 ---
 
 ## Ringkasan
 Malik menceritakan dari Amir ibn Abdullah ibn al-Zubayr dari ayahnya bahwa ia biasa minum sambil berdiri. {cite:muwatta-maruf-1997 p.514}
 
 ## Lokasinya di museum
-[[passage/muwatta-kitab-31-jami|Buku ini termasuk dalam]] Al-Muwatta, kitab Al-Jami'[[work/muwatta-malik|. Sumbernya]] adalah Al-Muwatta [[person/malik-ibn-anas|. Buku ini menyebutkan]] Malik ibn Anas [[person/amir-ibn-abdallah-ibn-al-zubayr|]], Amir ibn Abdallah ibn Al Zubayr [[person/abdallah-ibn-al-zubayr|, dan]] Abdullah ibn Al Zubayr [[concept/adab|. Buku ini juga digunakan dalam bab-bab]] sastra nabi.
+jatuh ke dalam [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Sumber [[work/muwatta-malik|Al-Muwatta]]. Sebutan [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/amir-ibn-abdallah-ibn-al-zubayr|amir ibn abdallah ibn al zubayr]]، و [[person/abdallah-ibn-al-zubayr|abdallah ibn al zubayr]]. Dan dibangun di atasnya di dalam pintu [[concept/adab|Sastra Ramalan]].
+
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/muwatta-malik|Al-Muwatta]], dan referensinya terdapat dalam catatannya 2681. {cite:muwatta-maruf-1997 2681} Catatan museum mengklasifikasikannya sebagai novel di Muwatta. {cite:muwatta-maruf-1997 2681}
