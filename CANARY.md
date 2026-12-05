@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- The typed-relations audit records the supported predicates, evidence gates and limits of historical yield measurements in engineering note 102.
 - Typed-relation mining now resolves short place names, checks relation meaning independently, and retains printed-page evidence. Source-ID matching no longer mistakes a longer ID for an existing citation; unsupported inline relation lists are refused without duplicating YAML keys. Offline regression tests cover these cases.
 - Mining now grows nodes together with relationships: an authored title that is not in the museum becomes a new thin work record (label as printed, a template summary citing the source) and the person's `authored` edge points to it in the same packet; quote positions are found across page line breaks, so far fewer relations and facts are dropped for a heading the quote does not repeat. Ingest accepts a relation target created in the same packet (`scripts/research/vast_mine_book.py`).
 - `docs/engineering/101-crawl-harvest-mining.md`: the design for mining crawled books (Shamela, Dorar, later sites) on the five A100 miners: the harvest box fetches and cuts windows, the Mac mirrors, re-checks and ships them, the A100s mine, then raw files are deleted. Design only, not built.
