@@ -1,0 +1,9 @@
+---
+id: passage/bukhari-4727
+lang: ur
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/bukhari-4727.md}
+---
+## حدیث کا تعارف
+یہ اقتباس حدیث نمبر 4727 ہے [[work/sahih-al-bukhari|صحیح بخاری]] حدیث-api کے ذخیرے کی نمبرنگ کے مطابق۔ {cite:hadith-api-fawazahmed0 ara-bukhari 4727} یہ "کتاب تفسیر" میں ریپوزیٹری ڈویژن کے مطابق واقع ہے، جس کا نمبر سیکشن 249 میں ہے۔ {cite:hadith-api-fawazahmed0 ara-bukhari 4727}
