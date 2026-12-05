@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a165
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s003-a165.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya Al 'Imran 3, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, yang Mulia: "Atau ketika bencana menimpa kamu" — tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «أو لما أصابتكم مصيبة».
+Atau ketika malapetaka ayat menimpa kamu, Ibn Abi Hatim menceritakan dari Umar Ibn Al-Khattab: Mereka dihukum pada hari Uhud atas apa yang mereka lakukan pada hari Badr, yang mengambil mereka sebagai tebusan, dan tujuh puluh dari mereka dibunuh, dan para sahabat Nabi melarikan diri, segitiga bagiannya pecah, telur di kepalanya hancur, dan darah mengalir di wajahnya, demikian wahyukan Tuhan, atau ketika malapetaka ayat menimpa kamu
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Imran, ayat 165. Ayat [[passage/quran-3-165|3-165]].
 
-أو لما أصابتكم مصيبة الآية أخرج ابن أبي حاتم عن عمر ابن الخطاب قال عوقبوا يوم أحد بما صنعوا يوم بدر من أخذهم الفداء فقتل منهم سبعون وفر أصحاب النبي وكسرت رباعيته وهشمت البيضة على رأسه وسال الدم على وجهه فأنزل الله أو لما أصابتكم مصيبة الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-3-165|Al-Qur'an 3-165]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 3:165. {cite:lubab-nuqul-shamela-2247 3:165} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 3:165}

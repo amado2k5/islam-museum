@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a230
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s002-a230.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Baqara 2:230, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Tabi'in.
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Jika dia menceraikannya" — itu muncul dalam "Lubab al-Nuqul fi Asbab al-Nuzul" oleh al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «فإن طلقها».
+Jika dia menceraikannya, Ibn al-Mundhir menceritakan dari Muqatil ibn Hibban yang berkata: Ayat ini diwahyukan tentang Aisha bint Abd al-Rahman ibn Atik yang bersama Rifa'ah ibn Wahb ibn Atik yang merupakan sepupunya, dan dia menceraikannya secara permanen. Dia menikah dengan Abd al-Rahman ibn al-Zubayr al-Qurazi setelahnya, dan dia menceraikannya. Dia datang kepada Nabi dan berkata, 'Dia menceraikan aku sebelum berhubungan seks denganku. Haruskah aku kembali ke yang pertama?' Dia berkata, 'Tidak, sampai dia menyentuhnya dan tinggal bersamanya.' Jika dia menceraikannya, maka dia tidak sah baginya setelah menikah sampai dia menikah dengan suami lain, dan dia berhubungan seks dengannya. Jika dia menceraikannya setelah berhubungan seks, tidak ada salahnya mereka untuk menarik kembali
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Baqarah, ayat 230. Ayat [[passage/quran-2-230|2-230]].
 
-فإن طلقها الآية اخرج ابن المنذر عن مقاتل بن حبان قال نزلت هذه الآية في عائشة بنت عبد الرحمن بن عتيك كانت عند رفاعة بن وهب بن عتيك وهو ابن عمها فطلقها طلاقا بائنا فتزوجت بعده عبد الرحمن بن الزبير القرظي فطلقها فأتت النبي فقالت إنه طلقني قبل أن يمسني أفأرجع إلى الأول قال لا حتى يمس ونزل فيها فإن طلقها فلا تحل له من بعد حتى تنكح زوجا غيره فيجامعها فإن طلقها بعد ما جامعها فلا جناح عليهما أن يتراجعا
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-2-230|Al-Qur'an 2-230]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 2:230. {cite:lubab-nuqul-shamela-2247 2:230} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 2:230}

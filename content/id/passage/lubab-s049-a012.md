@@ -2,17 +2,17 @@
 id: passage/lubab-s049-a012
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s049-a012.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Hijr 15, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, Yang Tertinggi: "Dan jangan ada yang saling menghina satu sama lain" — hal ini muncul dalam "Lubab al-Nuqul fi Asbab al-Nuzul al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «ولا يغتب بعضكم بعضا».
+Dan jangan saling mengumpat buruk. Ayat yang diceritakan dari Ibn al-Mundhir dari Ibn Jurayj yang mengatakan bahwa terungkap tentang Salman al-Farisi, yang makan lalu tidur dan meniup bait itu, lalu seorang pria menyebutkan bahwa dia makan dan tidur, maka terungkap
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Hujurat, ayat 12. Ayat [[passage/quran-49-12|49-12]].
 
-ولا يغتب بعضكم بعضا الآية أخرج ابن المنذر عن ابن جريج قال زعموا أنها نزلت في سلمان الفارسي أكل ثم رقد فنفخ فذكر رجل أكله ورقاده فنزلت
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-49-12|Al-Qur'an 49-12]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam Tawarikh 49:12. {cite:lubab-nuqul-shamela-2247 49:12} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 49:12}

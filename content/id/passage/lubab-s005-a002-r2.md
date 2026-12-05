@@ -2,17 +2,17 @@
 id: passage/lubab-s005-a002-r2
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s005-a002-r2.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Ma'ida 5:2, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Dan Dia tidak akan melarangmu" — Tertulis dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti dari tempat ini:
 
-The verse, in al-Suyuti's heading: «ولا يجرمنكم».
+Dan ayat itu tidak menghalangi kalian. Ibn Abi Hatim menceritakan dari Zayd bin Aslam: Rasulullah berada di Hudaybiyyah dan para sahabatnya ketika para musyrik mengusir mereka dari Rumah, dan suasana menjadi sengit bagi mereka. Kemudian beberapa musyrik dari orang-orang Timur melewati mereka yang ingin melakukan Umrah. Para sahabat Nabi berkata, 'Kami akan mengusir mereka seperti mereka mengusir sahabat kami.' Maka Allah bersampaikan, 'Dan semoga Dia tidak menghukum kalian.'
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Ma'idah, ayat 2. Ayat [[passage/quran-5-2|5-2]].
 
-ولا يجرمنكم الآية أخرج ابن أبي حاتم عن زيد بن أسلم قال كان رسول الله بالحديبية وأصحابه حين صدهم المشركون عن البيت وقد اشتد ذلك عليهم فمر بهم أناس من المشركين من أهل المشرق يريدون العمرة فقال أصحاب النبي نصد هؤلاء كما صدوا أصحابنا فأنزل الله ولا يجرمنكم الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-5-2|Al-Qur'an 5-2]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam Catatan 5:2. {cite:lubab-nuqul-shamela-2247 5:2} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 5:2}

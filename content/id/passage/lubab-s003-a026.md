@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a026
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s003-a026.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya Al 'Imran 3:26, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247).
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Katakanlah, ya Allah, Pemilik kekuasaan" — disebutkan dalam "Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti dari tempat ini:
 
-The verse, in al-Suyuti's heading: «قل اللهم مالك الملك».
+Katakanlah, ya Allah, Tuan Raja. Ayat itu beritahu bahwa Ibn Abi Hatim menceritakan dari Qatadah, yang mengatakan kepada kita bahwa Rasulullah meminta Tuhan untuk menjadikan Raja bangsa Romawi dan Persia di bangsanya, maka Allah mewahyukan: Katakanlah, Ya Allah, Tuan Raja, ayat ini
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Imran, ayat 26. Ayat [[passage/quran-3-26|3-26]].
 
-قل اللهم مالك الملك الآية أخرج ابن أبي حاتم عن قتاده قال ذكر لنا أن رسول الله سأل ربه أن يجعل ملك الروم وفارس في أمته فأنزل الله قل اللهم مالك الملك الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-3-26|Al-Qur'an 3-26]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam Tawarikh 3:26. {cite:lubab-nuqul-shamela-2247 3:26} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 3:26}

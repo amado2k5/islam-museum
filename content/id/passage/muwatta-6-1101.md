@@ -2,12 +2,15 @@
 id: passage/muwatta-6-1101
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/passage/muwatta-6-1101.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/muwatta-6-1101.md}
 ---
 
 ## Ringkasan
-Hadits pertama dalam surah ini membahas puasa pada hari-hari Mina. Diriwayatkan oleh Malik dari Abu al-Nadr, budak yang dibebaskan oleh Umar ibn Ubayd Allah, dari Sulayman ibn Yasar, bahwa Rasulullah shalla Allahu alaihi wa sallam melarang puasa pada hari-hari Mina. Peneliti menyebutkan bahwa hadits mursal dalam al-Muwatta adalah hadits yang terpelihara dari Malik, dan bahwa Sufyan al-Thawri menghubungkannya dari Salim Abu al-Nadr dan Abdullah ibn Abi Bakr, dari Sulayman ibn Yasar, dari Abdullah ibn Hudhafa al-Sahmi. Ibn Ma'in mengatakan bahwa hadits ini mursal, dan Ibn Abd al-Barr melihat bahwa hadits ini terhubung melalui rantai periwayatan lainnya. {cite:muwatta-maruf-1997 p.504}
+Hadis pertama adalah tentang puasa hari-hari Mina. Malik menceritakan dari Abu al-Nadr, mantan Umar ibn Ubayd Allah, dari Sulayman ibn Yasar, bahwa Rasulullah melarang berpuasa pada hari-hari Mina. Pemberi menyebutkan bahwa mursal dalam Muwatta' adalah yang disimpan dari Malik, dan bahwa Sufyan al-Thawri menerimakannya dari Salim Abu al-Nadr dan Abdullah ibn Abi Bakr dari Sulayman ibn Yasar dari Abdullah ibn Hudhafah al-Sahmi, dan bahwa Ibn Ma'in mengatakan itu mursal, dan bahwa Ibn Abd al-Barr melihat bahwa hadis tersebut terkait dari aspek lain. {cite:muwatta-maruf-1997 p.504}
 
 ## Lokasinya di museum
-Itu termasuk dalam [[passage/muwatta-kitab-06-hajj|Al-Muwatta`, Kitab Haji]]. Sumbernya adalah [[work/muwatta-malik|Al-Muwatta`]]. Disebutkan [[person/muhammad|Muhammad]], [[person/sulayman-ibn-yasar|Sulaiman ibn Yasar]], [[place/mina|Muna]], dan [[person/ibn-abd-al-barr|Ibn Abd al-Barr]]. Ini digunakan sebagai dasar dalam bab [[practice/sawm-tatawwu|sawm tatawwu]] dan [[practice/hajj|Haji]].
+jatuh ke dalam [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Kitab Haji]]. Sumber [[work/muwatta-malik|Al-Muwatta]]. Sebutan [[person/muhammad|Muhammad]]، و [[person/sulayman-ibn-yasar|Suleiman bin Yasar]]، و [[place/mina|Mona]]، و [[person/ibn-abd-al-barr|Ibn Abd al-Barr]]. Dan dibangun di atasnya di dalam pintu [[practice/sawm-tatawwu|sawm tatawwu]]، و [[practice/hajj|Haji]].
+
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/muwatta-malik|Al-Muwatta]], dan referensinya terdapat dalam catatannya tahun 1101. {cite:muwatta-maruf-1997 1101} Catatan museum mengklasifikasikannya sebagai novel di Muwatta. {cite:muwatta-maruf-1997 1101}

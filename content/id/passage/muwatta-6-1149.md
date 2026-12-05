@@ -2,12 +2,15 @@
 id: passage/muwatta-6-1149
 lang: id
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-id-2026-11-23, source: content/ar/passage/muwatta-6-1149.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/muwatta-6-1149.md}
 ---
 
 ## Ringkasan
-Malik mengatakan bahwa siapa pun yang wajib mempersembahkan kurban untuk membunuh hewan buruan atau karena alasan lain, kurbannya harus dilakukan di Mekah. Adapun hal yang setara dengan kurban, seperti berpuasa atau memberi sedekah, dapat dilakukan di luar Mekah, di mana pun pemiliknya ingin melakukannya. {cite:muwatta-maruf-1997 p.520}
+Malik mengatakan bahwa siapa pun yang wajib mempersembahkan korban karena membunuh hewan buruan atau lainnya, korbannya hanya ada di Mekah. Adapun apa yang setara dengan pengorbanan seperti puasa atau amal, itu di luar Mekah, sesuai keinginan pemiliknya. {cite:muwatta-maruf-1997 p.520}
 
 ## Lokasinya di museum
-Itu termasuk dalam [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Kitab Haji]]. Sumbernya adalah [[work/muwatta-malik|Al-Muwatta]]. Disebutkan [[place/mecca|Mekah]]. Ini digunakan sebagai dasar untuk bab tentang [[concept/kaffara|kaffara]] dan [[practice/hady|hady]].
+jatuh ke dalam [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Kitab Haji]]. Sumber [[work/muwatta-malik|Al-Muwatta]]. Sebutan [[place/mecca|Mekah]]. Dan dibangun di atasnya di dalam pintu [[concept/kaffara|kaffara]]، و [[practice/hady|hady]].
+
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/muwatta-malik|Al-Muwatta]], dan referensinya terdapat dalam catatannya tahun 1149. {cite:muwatta-maruf-1997 1149} Catatan museum mengklasifikasikannya sebagai novel di Muwatta. {cite:muwatta-maruf-1997 1149}

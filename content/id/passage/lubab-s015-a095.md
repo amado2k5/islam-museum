@@ -2,17 +2,17 @@
 id: passage/lubab-s015-a095
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s015-a095.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Hijr 15:95, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, Yang Tertinggi: "Memang, Kami telah cukup untukmu untuk para pengejek" — tertulis dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «إنا كفيناك المستهزئين».
+Memang, Kami telah cukup dengan para penghina. Ayat (K) Al-Bazzar dan Al-Tabarani diceritakan dari Anas ibn Malik: Nabi melewati orang-orang di Mekah, dan mereka mulai mengedipkan mata di punggungnya dan berkata, 'Inilah yang mengaku sebagai nabi bersama Gabriel.' Jibril menjentikkan jarinya, dan jari itu jatuh seperti paku di tubuh mereka, menjadi luka hingga berbau, dan tak seorang pun bisa mendekati. Maka Allah mewahyukan: 'Sesungguhnya, Kami telah mencukupi kalian dengan para penghina.'
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Hijr, ayat 95. Ayat [[passage/quran-15-95|15-95]].
 
-إنا كفيناك المستهزئين الآية ⁦(ك)⁩ أخرج البزار والطبراني عن أنس بن مالك قال مر النبي على أناس بمكة فجعلوا يغمزون في قفاه ويقولون هذا الذي يزعم أنه نبي ومعه جبريل فغمز جبريل بإصبعه فوقع مثل الظفر في أجسادهم فصارت قروحا حتى نتنوا فلم يستطع أحد أن يدنو منهم فأنزل الله إنا كفيناك المستهزئين
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-15-95|Al-Qur'an 15-95]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan 15:95. {cite:lubab-nuqul-shamela-2247 15:95} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 15:95}

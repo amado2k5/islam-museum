@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a231-r2
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s002-a231-r2.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Baqara 2:231, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, Yang Maha Tinggi: "Dan janganlah menganggap tanda-tanda Allah sebagai ejekan" — Tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «ولا تتخذوا آيات الله هزوا».
+Dan jangan anggap ayat-ayat Allah sebagai ejekan. Ibn Abi Umar menceritakan dalam Musnad-nya, dan Ibn Mardawayh menceritakan dari Abu Al-Darda, yang berkata: Pria itu dulu bercerai, lalu berkata 'Aku bermain' dan 'membebaskan,' lalu berkata, 'Aku bermain.' Maka Allah mewahyukan 'Dan jangan anggap ayat-ayat Allah sebagai olok-olok. Ibn al-Mundhir menceritakan dari Ubadah ibn al-Samit dengan cara yang sama, dan Ibn Mardawayh menceritakan hal yang sama dari Ibn Abbas, dan Ibn Jarir juga menceritakan serupa dari Mursal al-Hasan.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Baqarah, ayat 231. Ayat [[passage/quran-2-231|2-231]].
 
-ولا تتخذوا آيات الله هزوا أخرج ابن أبي عمر في مسنده وابن مردويه عن أبي الدرداء قال كان الرجل يطلق ثم يقول لعبت ويعتق ثم يقول لعبت فأنزل الله ولا تتخذوا آيات الله هزوا وأخرج ابن المنذر عن عبادة بن الصامت نحوه وأخرج ابن مردويه نحوه عن ابن عباس وأخرج ابن جرير نحوه من مرسل الحسن
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-2-231|Al-Qur'an 2-231]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 2:231. {cite:lubab-nuqul-shamela-2247 2:231} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 2:231}

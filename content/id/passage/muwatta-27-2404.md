@@ -2,12 +2,15 @@
 id: passage/muwatta-27-2404
 lang: id
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/passage/muwatta-27-2404.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/muwatta-27-2404.md}
 ---
 
 ## Ringkasan
 Malik berkata tentang seorang pria yang membayar budak perempuan dari anak laki-lakinya atau putrinya: dia dilindungi dari hukuman, dan budak perempuan, baik yang hamil maupun tidak, harus dirawat. {cite:muwatta-maruf-1997 p.393}
 
 ## Lokasinya di museum
-Buku ini termasuk dalam [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Kitab Batas]]. Sumbernya [[work/muwatta-malik|adalah Al-Muwatta]]. Buku ini menyebutkan [[person/malik-ibn-anas|Malik ibn Anas]]. Buku ini dikembangkan dalam [[concept/hadd|bab-bab Hadad]].
+jatuh ke dalam [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Kitab Hudud]]. Sumber [[work/muwatta-malik|Al-Muwatta]]. Sebutan [[person/malik-ibn-anas|Malik ibn Anas]]. Dan dibangun di atasnya di dalam pintu [[concept/hadd|hadd]].
+
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/muwatta-malik|Al-Muwatta]], dan referensinya terdapat dalam catatan 2404. {cite:muwatta-maruf-1997 2404} Catatan museum mengklasifikasikannya sebagai novel di Muwatta. {cite:muwatta-maruf-1997 2404}

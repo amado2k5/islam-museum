@@ -2,17 +2,17 @@
 id: passage/lubab-s022-a039
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s022-a039.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Hijr 15, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Sahabat.
+## Ringkasan
+Perkataannya, Yang Maha Agung: "Izin diberikan kepada mereka yang berperang" — tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya Al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «أذن للذين يقاتلون».
+Izin diberikan kepada mereka yang berperang. Ayat ini diceritakan oleh Ahmad, al-Tirmidhi, Hasan, dan al-Hakim, dan disahkan oleh Ibn Abbas, yang berkata: Nabi meninggalkan Mekah, dan Abu Bakr berkata, 'Kirimlah Nabi mereka agar kamu binasa.' Maka Allah mewariskan izin bagi mereka yang berperang, mengatakan bahwa mereka telah dirugikan, dan Allah mampu menang.
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Haji, ayat 39. Ayat [[passage/quran-22-39|22-39]].
 
-أذن للذين يقاتلون الآية أخرج أحمد والترمذي وحسنة والحاكم وصححه عن ابن عباس قال خرج النبي من مكة فقال أبو بكر أخرجوا نبيهم ليهلكن فأنزل الله أذن للذين يقاتلون بأنهم ظلموا وإن الله على نصرهم لقدير
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-22-39|Al-Qur'an 22-39]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatan 22:39. {cite:lubab-nuqul-shamela-2247 22:39} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 22:39}

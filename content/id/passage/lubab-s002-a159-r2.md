@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a159-r2
 lang: id
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-id-2026-12-05, source: content/ar/passage/lubab-s002-a159-r2.md}
 ---
 
-## Summary
-Riwayat as-Suyuti tentang sebab turunnya al-Baqara 2:174, dalam Lubab al-Nuqul fi Asbab an-Nuzul (Shamela 2247) — generasi Tabi'in.
+## Ringkasan
+Perkataannya, yang Tertinggi: "Memang, mereka yang menyembunyikan" — tercantum dalam "Lubab al-Nuqul fi Asbab al-Nuzul" karya al-Suyuti tentang tempat ini:
 
-The verse, in al-Suyuti's heading: «إن الذين يكتمون».
+Memang, mereka yang menyembunyikan ayat Ibn Jarir menceritakan dari Ikrimah tentang ucapan-Nya: "Sesungguhnya, mereka yang menyembunyikan apa yang Allah wahyukan dari Kitab dan apa yang ada dalam keluarga Imran, bahkan mereka yang membeli melalui perjanjian Allah semuanya telah diwahyukan di antara orang Yahudi." Al-Tha'labi menceritakan melalui Al-Kalbi dari Abu Salih dari Ibn Abbas yang berkata: Ayat ini diwahyukan tentang para pemimpin orang Yahudi dan para ulama mereka. Mereka biasa menerima hadiah dan anugerah dari golongan terendah, berharap Nabi akan diutus dari mereka. Ketika Muhammad dikirim dari orang lain, mereka takut makanan mereka akan hilang dan kepemimpinan mereka akan hilang. Jadi mereka mengadopsi gambaran Muhammad dan mengubahnya, lalu membawanya kepada diri mereka sendiri, berkata, "Inilah gambaran Nabi yang akan muncul pada akhir zaman, berbeda dengan gambaran Nabi ini." Jadi Allah mewahyukan: Memang, mereka yang menyembunyikan apa yang Allah wahyukan dari Kitab (ayat)
 
-## Laporan lengkap (teks sumber Arab)
+## Lokasinya di museum
+Sumber [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" oleh Al-Suyuti]], Surah Al-Baqarah, ayat 174. Ayat [[passage/quran-2-174|2-174]].
 
-إن الذين يكتمون الآية أخرج ابن جرير عن عكرمة في قوله إن الذين يكتمون ما أنزل الله من الكتاب والتي في آل عمران إن الذين يشترون بعهد الله نزلتا جميعا في يهود وأخرج الثعلبي من طريق الكلبي عن أبي صالح عن ابن عباس قال نزلت هذه الآية في رؤساء اليهود وعلمائهم كانو يصيبون من سفلتهم الهدايا والفضل وكانوا يرجون أن يكون النبي المبعوث منهم فلما بعث محمد من غيرهم خافوا ذهاب مأكلتهم وزوال رياستهم فعمدوا إلى صفة محمد فغيروها ثم أخرجوها إليهم وقالوا هذا نعت النبي الذي يخرج في آخر الزمان لا يشبه نعت هذا النبي فانزل الله إن الذين يكتمون ما أنزل الله من الكتاب الآية
-
-## Place in the museum
-Sumber: [[work/lubab-al-nuqul-suyuti|as-Suyuti Lubab al-Nuqul]]. Ayatnya: [[passage/quran-2-174|Al-Qur'an 2-174]].
+## Pengantar bagian
+Klip ini direkam di museum dari [[work/lubab-al-nuqul-suyuti|Bab Wahyu tentang Penyebab Wahyu]], dan referensinya ada dalam catatannya 2:174. {cite:lubab-nuqul-shamela-2247 2:174} Catatan museum mengklasifikasikannya sebagai fragmen dari sebuah buku. {cite:lubab-nuqul-shamela-2247 2:174}
