@@ -17,6 +17,9 @@ relations:
   - { type: traveled_to, target: place/medina, sources: [source/samhudi-wafa-al-wafa], confidence: low, note: "In Ibn Ishaq's account preserved by al-Samhudi he was of Banu 'Amr ibn 'Awf of the Aws, called 'al-Kamil' for " }
   - {target: place/medina, type: born_in}
   - {target: group/aws, type: member_of}
+  # carried 5 Dec 2026 from the duplicate re-created on 4 Dec 2026 under this record's alias (person/suwayd-ibn-samit, Devin person-place enrichment)
+  - { type: lived_in, target: place/medina, sources: [source/mubarakpuri-raheeq, source/ibn-hisham-sira] }
+  - { type: died_in, target: place/medina, end: { edtf: "0620~" }, confidence: medium, note: "قُتل بالمدينة قبل الهجرة.", sources: [source/ibn-hisham-sira] }
 sources: [source/futuh-buldan-maarif-1407, source/samhudi-wafa-al-wafa, source/mubarakpuri-raheeq, source/ibn-hisham-sira]
 status: { review: draft, completeness: 1 }
 provenance:
