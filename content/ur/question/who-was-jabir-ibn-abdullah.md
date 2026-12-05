@@ -2,7 +2,9 @@
 id: question/who-was-jabir-ibn-abdullah
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/question/who-was-jabir-ibn-abdullah.md}
 ---
+
 ## خلاصہ
-جابر بن عبداللہ انصاری مدینہ میں آخری صحابی تھے جنہوں نے وفات پائی؛ وہ بیعتِ عقبہ میں شریک ہوئے، سترہ غزوات میں شامل ہوئے، اور 1540 حدیثیں روایت کیں۔ {cite:wikidata}
+جابر ابن عبداللہ الانصاری ⁦(وفات 697 عیسوی)⁩ صحابہ میں آخری شخص تھے جو مدینہ میں وفات پا گئے؛ انہوں نے عقبہ کے عہد اور سترہ جنگوں کا مشاہدہ کیا، جن میں 1,540 حدیث بیان کی گئی ہیں۔ {cite:wikidata}
