@@ -2,12 +2,15 @@
 id: passage/muwatta-6-1118
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-6-1118.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-6-1118.md}
 ---
 
 ## Özet
-Malik, Nafi’den rivayet ettiğine göre Abdullah ibn Umar, Mina’dan Arafat’a gidene kadar kurbanlık hayvanının örtüsünü yırtmaz, örtmezdi. Araştırmacı, Buhari’nin bunu Kutsal Kitabına dahil ettiğini ve Beyhaki’nin de buna “hörgüç bölgesi hariç” diye eklediğini, sonrasında örtüyü çıkarıp sadaka olarak dağıttığını belirtiyor. {cite:muwatta-maruf-1997 p.511}
+Malik, Nafi'den Abdullah ibn Umar'ın bedeninin görkemini delip onurlandırmayacağını ve Mina'dan Arafat'a seyahat edene kadar ona saygı göstermeyeceğini anlatır. Araştırmacı, el-Buhari'nin bedeni astığını ve el-Bayhaki'nin ona "hörgü yeri hariç" eklemek yaptığını, sonra görkemini kaldırıp sadaka olarak vereceğini belirtir. {cite:muwatta-maruf-1997 p.511}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-06-hajj|Hac Kitabı El-Muvatta]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/abdullah-ibn-umar|Abdullah ibn Ömer ibn el-Hattab]], [[person/nafi-mawla-ibn-umar|Nafi Mawla ibn Umar]], [[place/mina|Mina]], [[place/arafat|Arafat]] ve [[person/al-bukhari|Muhammed ibn İsmail el-Buhari]]'den bahsediliyor. [[practice/hady|Hady]] ile ilgili bölümler için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-06-hajj|El-Muvatta, Hac Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[place/mina|Mona]]، و [[place/arafat|Arafat]]، و [[person/al-bukhari|Muhammed bin İsmail el-Buhari]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/hady|hady]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1118 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1118} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1118}

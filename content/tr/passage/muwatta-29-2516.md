@@ -2,12 +2,15 @@
 id: passage/muwatta-29-2516
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-29-2516.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-29-2516.md}
 ---
 
 ## Özet
 Yahya, Malik'ten Seyid ibn Musayyib ve Süleyman bin Yasar'ın şöyle dediğini duyduğunu anlattı: Hizmetkârın açıklamasında, fiyatının onda biri olur. {cite:muwatta-maruf-1997 p.433}
 
 ## Müzedeki konumu
-Muwatta, yani Zihinler Kitabı [[passage/muwatta-kitab-29-uqul|'nda yer]] almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn]] Anas, [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]], [[person/said-ibn-al-musayyab|Sa'id ibn al-Musayyib]] ve [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]]'dan bahseder. Ayrıca diya'nın [[concept/diya|bölümlerinde de üzerine inşa]] edilmiştir.
+içine girer [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Zihinler Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/sulayman-ibn-yasar|Süleyman bin Yaşar]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/diya|diya]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı 2516 numaralı kayıtlarda yer almaktadır. {cite:muwatta-maruf-1997 2516} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2516}

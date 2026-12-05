@@ -2,8 +2,8 @@
 id: passage/muwatta-5-895
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/passage/muwatta-5-895.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-5-895.md}
 ---
 
 ## Özet
@@ -11,3 +11,6 @@ Ziyad'ın Malik'ten rivayet ettiği bir rivayet, Allah'ın Resulefinin sahabeler
 
 ## Müzedeki konumu
 içine girer [[passage/muwatta-kitab-05-itikaf|Al-Muwatta', İ'tikaf Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/ibn-abd-al-barr|İbn Abdülbarr]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/laylat-al-qadr|Güç gecesi ve bin ay]].
+
+## İslami İçerik Ansiklopedisi'nde
+İslami İçerik Ansiklopedisi bu hadisi sınıflandırır ve konularını şu bölümlerde listeler: fıkıh, oruç ve Ramazan'ın son on gecesi. Kartta bunun doğruluğu belirtilir: Üzerinde anlaşıldı. Onu şöyle tanımlar: sağlam bir hadis. {cite:islamenc 101/7997}

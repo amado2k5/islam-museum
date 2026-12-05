@@ -2,12 +2,15 @@
 id: passage/muwatta-3-744
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-3-744.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-3-744.md}
 ---
 
 ## Özet
-Malik şöyle demiştir: “Miras, isimleri ve renkleri farklı olsa bile, buğday, hurma ve kuru üzüm gibi tek bir kategoridir. Baklagiller arasında nohut, mercimek, bezelye ve insanlar arasında baklagil olarak bilinen her şey bulunur. Bir kimse, Peygamberimizin sa’ (kuru ölçü birimi) ile beş vask hasat ederse, bu hasat tüm baklagil türlerinden olsa bile, zekât sayılır ve zekât verilir.” Araştırmacı, Ebu Mus’ab ve Yahya ibn Bukayr’ın bunu Ebu Ubeyd’in servet üzerine kitabında (1395) Malik’ten rivayet ettiğini belirtmektedir. {cite:muwatta-maruf-1997 p.370}
+Malik'in sözü: Aynı şekilde, pamuk da buğday, hurma ve kuru üzüm gibi bir türdür, isimleri ve renkleri farklı olsa bile. Pamuk, nohut, mercimek, inek nohut, jalban ve halk arasında pamuk olarak bilinen her şeydir. Bir adam bundan hasat ederse, beş kese daha Peygamber'in sa'sıdır; tüm pamuk çeşitlerinden olsa bile, tek bir çeşitten değil, bazılarını birleştirip zekat verir. Doğrulayıcı, bunu Malik Abu Mus'ab ve Yahya ibn Bukayr'dan Abu Ubayd'de (1395) anlattığını belirtir. {cite:muwatta-maruf-1997 p.370}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[practice/zakat|Zekat]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/zakat|Zekat]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 744 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 744} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 744}

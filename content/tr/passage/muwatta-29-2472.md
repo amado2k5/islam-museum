@@ -2,12 +2,15 @@
 id: passage/muwatta-29-2472
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-29-2472.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-29-2472.md}
 ---
 
 ## Özet
-Malik şöyle dedi: Aramızdaki görüş birliği şudur ki, bir doktor sünnet yaparken penis başını keserse, kan parasına tabidir ve bu, klanın sorumluluğunu taşıdığı bir hatadır ve bir doktorun yaptığı her hata veya ihlalden, bunu kasten yapmamış olsa bile, kan parasına tabidir. {cite:muwatta-maruf-1997 p.422}
+Malik şöyle dedi: Bizim üzerinde anlaştığımız şey, bir doktor sünnet edilip başını keserse sebebinin olması gerektiği ve bunun mantıklı kadının yaptığı bir hata olduğudur. Doktorun yaptığı ya da ihlal ettiği her şey kasıtlıdır, eğer bunu amaçlamıyorsa zihin işin içindedir. {cite:muwatta-maruf-1997 p.422}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-29-uqul|Al-Muwatta, Akıl Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[concept/diya|diya]] bölümlerindeki esaslara dayanmaktadır.
+içine girer [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Zihinler Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/diya|diya]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı kayıtlarında 2472'dir. {cite:muwatta-maruf-1997 2472} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2472}

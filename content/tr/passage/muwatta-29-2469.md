@@ -2,12 +2,15 @@
 id: passage/muwatta-29-2469
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-29-2469.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-29-2469.md}
 ---
 
 ## Özet
-Malik şöyle dedi: Bir kimse kasıtsız öldürülürse, kan parası misillemeye tabi değildir. Aksine, borçlarının ödendiği diğer malları gibi muamele görür ve vasiyeti geçerlidir. Eğer malı varsa, kan parası bunun üçte biridir ve sonra kan parası için affedilir, bu onun için caizdir. Kan parasından başka malı yoksa, affedilirse ve vasiyet ederse, bunun üçte birini almasına izin verilir. {cite:muwatta-maruf-1997 p.420} {cite:muwatta-maruf-1997 p.421}
+Malik şöyle dedi: Yanlışlıkla öldüren, aklı yakıtsız sadece paradır; borcunun ödendiği diğer servetler gibidir ve iradesi kabul edilebilir. Eğer serveti varsa, kan parası üçte birine eşittir ve kan parasından feragat ederse, bu onun için caizdir. Eğer kan parasından başka bir serveti yoksa, affedip miras bırakırsa o üçte birinden ödemesi caizdir. {cite:muwatta-maruf-1997 p.420} {cite:muwatta-maruf-1997 p.421}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-29-uqul|Al-Muwatta, Akıl Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[concept/diya|diya]] bölümlerindeki esaslara dayanmaktadır.
+içine girer [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Zihinler Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/diya|diya]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı kayıtlarında 2469'dur. {cite:muwatta-maruf-1997 2469} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2469}
