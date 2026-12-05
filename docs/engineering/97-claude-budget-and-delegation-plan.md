@@ -7,7 +7,7 @@ Plan written 5 December 2026 by Claude Code (orchestrator, claude-sonnet-5-5) at
 | Claude does | Nothing else uses Claude tokens |
 |---|---|
 | **1. Orchestrating** (the Mac session): the monitor and status duties, the mailbox, routing work, deciding, landing, reporting. Short commands and small reads only. | Drafting, mining, harvesting, fetching, verifying, OCR, landing mechanics, reconnaissance |
-| **2. Translating** (the Windows 11 laptop session): Word document translation of the seven-language backlog, import and checks by script. | |
+| **2. Translating** (the Windows 11 laptop session): Word document translation of the seven-language backlog, import and checks by script, including the translation debt of everything the Vast miners produce (the miners write Arabic only; `vast_mine_book.py ingest` queues the rows in `comms/translate-queue/`; no Vast box translates). | |
 
 Claude subagents (Sonnet, Haiku) are no longer started for routine work. They stay available only for a one-off that no cheaper route can do, announced to the founder first.
 
