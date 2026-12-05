@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a161
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s003-a161.md}
 ---
 
-## Summary
-Al 'Imran 3:161 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Yüce Adam'ın sözü: "Ve bir peygamberin kibirli olması doğru değildir" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde şöyle belirtilir:
 
-The verse, in al-Suyuti's heading: «وما كان لنبي أن يغل».
+Bir peygamberin ayeti aldatması gerekmezdi. Son ayet Ebu Davud ve Tirmidiy'dir ve İbn Abbas'tan iyi bir rivayet edilmiştir; İbn Abbas şöyle demiştir: Bu ayet, Bedr gününde kaybolan kırmızı kadife hakkında indirilmiştir. Bazıları, 'Belki Allah'ın Resulü' aldı.' dedi. Allah vahiy etti ve bir peygamberin aldanması ayetin sonuna kadar değildir. El-Teberni, El-Kâbir'de İbn Abbas'tan güvenilir rivayetçiler zinciriyle rivayet etti: Peygamber bir ordu gönderdi, sancağı geri gönderildi, sonra geri gönderdi, sonra geri gönderdi, sonra geri gönderdi ve ben altın bir ceylan başıyla döndüm. Bu vahyedildi ve bir peygamberin yanlış olması doğru değildi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], İmran Suresi, 161. ayet. Ayet [[passage/quran-3-161|3-161]].
 
-وما كان لنبي أن يغل الآية أخر ابو داود والترمذي وحسنه عن ابن عباس قال نزلت هذه الآية في قطيفة حمراء فقدت يوم بدر فقال بعض الناس لعل رسول الله أخذها فأنزل الله وما كان لنبي أن يغل إلى آخر الآية وأخرج الطبراني في الكبير بسند رجال ثقات عن ابن عباس قال بعث النبي جيشا فردت رايته ثم بعث فردت ثم بعث فردت بغلول رأس غزال من ذهب فنزلت وما كان لنبي أن يغل
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-3-161|Kur'an 3-161]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 3:161'de geçer. {cite:lubab-nuqul-shamela-2247 3:161} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 3:161}

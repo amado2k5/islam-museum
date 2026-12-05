@@ -2,17 +2,17 @@
 id: passage/lubab-s006-a065
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s006-a065.md}
 ---
 
-## Summary
-al-An'am 6:65 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Onun sözü, Yüce Olan: "O işaretlere Yeteneklidir" — Bu yer hakkında Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «قل هو القادر الآيات».
+Şöyle de: O Güçtür. İbn Ebu Hatim, Zeyd bin Aslam'dan rivayet etmiştir; Aslam şöyle demiştir: 'Vahiy edildiğinde, 'Üzerinize yukarıdan bir ceza indirebilir.' ayet şöyle der: Allah'ın Ressupeli şöyle dedi: 'Benden sonra kâfir olarak geri dönmeyin, birbirinizin boynuna kılıçla vurmayın. Onlar şöyle dediler: 'Ve şahitlik ederiz ki, Allah'tan başka bir ilah yoktur ve sen Allah'ın Elçisi'sin.' Bazı kişiler, 'Müslümanken birbirimizi öldürdüğümüzde bu asla olmaz.' Böylece vahyedildi. Bakın, ayetleri nasıl çeviriyoruz ki anlasınlar, ama sizin kominuz bunu inkâr etti, bu doğrudur. De ki, 'Ben her onaylı haberin koruyucusu değilim, sen bilirsin.' (K)
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An'suresi, 65. ayet. Ayet [[passage/quran-6-65|6-65]].
 
-قل هو القادر الآيات أخرج ابن أبي حاتم عن زيد ابن أسلم قال لما نزلت قل هو القادر على أن يبعث عليكم عذابا من فوقكم الآية قال رسول الله لا ترجعوا بعدي كفارا يضرب بعضكم رقاب بعض بالسيوف قالوا ونحن نشهد أن لا إله إلا الله وأنك رسول الله فقال بعض الناس لا يكون هذا أبدا أن يقتل بعضنا بعضا ونحن مسلمون فنزلت انظر كيف نصرف الآيات لعلهم يفقهون وكذب به قومك وهو الحق قل لست عليكم بوكيل لكل نبإ مستقر وسوف تعلمون ⁦(ك)⁩
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-6-65|Kur'an 6-65]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 6:65'te geçer. {cite:lubab-nuqul-shamela-2247 6:65} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 6:65}

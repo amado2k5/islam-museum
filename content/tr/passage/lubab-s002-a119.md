@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a119
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a119.md}
 ---
 
-## Summary
-al-Baqara 2:119 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Yüce Yüce Adam'ın sözü: "Gerçekten seni gönderdik" — bu yerden Al-Suyuti tarafından yazılmış "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «إنا أرسلناك».
+Gerçekten de sana ayeti gönderdik. Abdul Razzak dedi ki, El-Tevri bize Muhammed bin Kab el-Kurazi'den Musa ibn Ubeyde'den haber verdi, o da şöyle dedi: Allah'ın Resulu, keşke saçım atalarımın yaptığı gibi olmasaydı, böylece vahy oldu. Gerçekten de seni hakikatla iyi müjdelerin getiricisi ve uyarıcısı olarak gönderdik. Ve Majim halkı hakkında soru sorma, çünkü Allah Mursal'ı öldürene kadar o bahsetmedi. İbn Cerrah, İbn Jurayj'in yolundan gönderildi, o da şöyle dedi: Davud ibn Ebi Asim bana Peygamber'in bir keresinde, 'Anne babam nerede?' dediğini söyledi. Bu yüzden o da indirildi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bakkara suresi, 119. ayet. Ayet [[passage/quran-2-119|2-119]].
 
-إنا أرسلناك الآية قال عبد الرزاق أنبأنا الثوري عن موسى بن عبيدة عن محمد بن كعب القرظي قال قال رسول الله ليت شعري ما فعل أبواي فنزلت إنا أرسلناك بالحق بشيرا ونذيرا ولا تسأل عن أصحاب الحجيم فما ذكرها حتى توفاه الله مرسل واخرج ابن جرير من طريق ابن جريج قال أخبرني داود بن أبي عاصم ان النبي قال ذات يوم اين أبواي فنزلت مرسل أيضا
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-119|Kur'an 2-119]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 2:119'da geçmektedir. {cite:lubab-nuqul-shamela-2247 2:119} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:119}

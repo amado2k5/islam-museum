@@ -2,17 +2,17 @@
 id: passage/lubab-s006-a093
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s006-a093.md}
 ---
 
-## Summary
-al-An'am 6:93 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ve kim daha adaletsizdir?" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «ومن أظلم».
+Ve ayetin en adaletsiz hangisi? İkrimah'dan ayet eden İbn Jarir ayet hakkında şöyle dedi: Allah'a yalan uyduran ya da 'Bana indirildi ama ona hiçbir şey vakar edilmedi' diyen kişiden daha adaletsiz kim vardır? Dedi ki, 'Musaylimah vahyedildi.' Ve kim 'Allah'ın vahyettiği gibi vahiy edeceğim' dedi, 'Abdullah ibn Sa'd ibn Ebi Sarh hakkında indirildi.' Peygamber'e yazardı, ona kudretli ve bilge bir adam dikte ederdi, o da 'Bağışlayan ve Merhametli' derdi, sonra ona okur ve 'Evet, eşittir.' derdi. Sonra İslam'dan uzaklaştı, Kureyş'i ve kendisine benzeyen El-Suddi'yi takip etti ve ekledi: Eğer Muhammed ona indirildiyse, o da bana indirildi, Allah onu indirdiyse, ben de Allah'ın vahyettiği şeyi indirdim. O dedi ki, 'Muhammed her şeyi işiten, her şeyi bilendir.' Ben de dedim ki, 'Ben her şeyi bilen, bilgeyim.'
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An'suresi, 93. ayet. Ayet [[passage/quran-6-93|6-93]].
 
-ومن أظلم الآية أخرج ابن جرير عن عكرمة في قوله ومن أظلم ممن افترى على الله كذبا أو قال أوحي إلي ولم يوح إليه شئ قال نزلت مسيلمة ومن قال سأنزل مثل ما أنزل الله قال نزلت في عبد الله بن سعد بي أبي سرح كان يكتب للنبي فيملي عليه عزيز حكيم فيكتب غفور رحيم ثم يقرأ عليه فيقول نعم سواء فرجع عن الإسلام ولحق بقريش وأخرج عن السدي نحوه وزاد قال إن كان محمد يوحى إليه فقد أوحي إلي وإن كان الله ينزله فقد أنزلت مثل ما أنزل الله قال محمد سميعا عليما فقلت أنا عليما حكيما
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-6-93|Kur'an 6-93]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 6:93'te geçer. {cite:lubab-nuqul-shamela-2247 6:93} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 6:93}

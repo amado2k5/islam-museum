@@ -2,17 +2,17 @@
 id: passage/lubab-s006-a026
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s006-a026.md}
 ---
 
-## Summary
-al-An'am 6 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve onu küçümsüyorlar ve ondan uzak duruyorlar" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alıyor:
 
-The verse, in al-Suyuti's heading: «وهم يهنون عنه وينأون عنه».
+Ve onu küçümser, ondan uzaklaşırlar. Bu ayet, El-Hakim ve İbn Abbas'tan başkaları tarafından aktarılmıştır; şöyle demiştir: Bu ayet, Allah'ın Resulü'ne zarar vermelerini yasaklayan ve getirdiği şeyden uzak duran Ebu Talib hakkındadır. (K) İbn Ebu Hatim, Seyid bin Ebu Hilal'den rivayet etmiştir: Peygamber'in generalliği hakkında vahyedilmiştir, onlar on kişiydi ve kamuoyunda ona karşı en sert olanlardı, gizlice en sert olanlardı.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An'Suresi, 26. ayet. Ayet [[passage/quran-6-26|6-26]].
 
-وهم يهنون عنه وينأون عنه الآية روى الحاكم وغيره عن ابن عباس قال نزلت هذه الآية في أبي طالب كان ينهى المشركين أن يؤذوا رسول الله ويتباعد عما جاء به ⁦(ك)⁩ وأخرج ابن ابي حاتم عن سعيد بن أبي هلال قال نزلت في عمومة النبي وكانوا عشرة فكانوا أشد الناس معه في العلانية وأشد الناس عليه في السر
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-6-26|Kur'an 6-26]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 6:26'da geçer. {cite:lubab-nuqul-shamela-2247 6:26} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 6:26}
