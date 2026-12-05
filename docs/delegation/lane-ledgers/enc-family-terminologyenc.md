@@ -1,0 +1,35 @@
+# Ledger enc-family-terminologyenc.md
+
+2026-12-05 | enc-family-terminologyenc-1 | 20 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-10 | 23 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-11 | 14 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-12 | 16 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-13 | 19 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-14 | 14 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-15 | 17 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-16 | 23 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-17 | 22 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-18 | 24 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-19 | 20 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-2 | 23 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-20 | 15 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-21 | 15 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-22 | 16 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-23 | 19 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-24 | 11 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-25 | 20 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-26 | 19 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-27 | 20 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-28 | 21 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-29 | 24 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-3 | 20 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-30 | 23 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-31 | 17 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-32 | 23 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-33 | 17 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-4 | 25 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-5 | 20 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-6 | 22 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-7 | 18 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-8 | 15 records given the title, classification and title translations of their TerminologyEnc entry
+2026-12-05 | enc-family-terminologyenc-9 | 21 records given the title, classification and title translations of their TerminologyEnc entry
