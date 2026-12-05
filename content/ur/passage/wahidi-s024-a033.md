@@ -2,17 +2,17 @@
 id: passage/wahidi-s024-a033
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/wahidi-s024-a033.md}
 ---
 
-## Summary
-an-Nur 24:33 کے سببِ نزول پر الواحدی کی روایت — «اسباب نزول القرآن» ⁦(دار الاصلاح 1992، شاملة 11314)⁩۔
+## خلاصہ
+ان کا قول اعلیٰ ہے: "اور جو لوگ اپنے ہاتھوں سے کتاب طلب کرتے ہیں، انہیں لکھیں" — یہ موضوع پر الوحیدی کی کتاب "اسماع نزل القرآن" میں ملتا ہے:
 
-The verse, in al-Wahidi's heading: «والذين يبتغون الكتاب مما ملكت أيمانكم فكاتبوهم».
+{33}۔ حویطب ابن عبدالعزا کے ایک لڑکے 'سبیہ' کے بارے میں نازل ہوا۔ اس نے اپنے مالک سے درخواست کی کہ اسے خط لکھے، لیکن اس نے انکار کر دیا۔ اللہ نے یہ آیت نازل کی، اور حویطب نے اسے سو دینار میں لکھا اور بیس دینار دیے، جو اس نے ادا کیے۔ وہ حنین کے دن جنگ میں مارے گئے۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/asbab-nuzul-wahidi|"قرآن کے نزول کی وجوہات" از الوحیدی]]، سورۃ النور، آیت 33۔ آیت [[passage/quran-24-33|24-33]].
 
-{33}. نزلت في غلام لحويطب بن عبد العزى يقال له "صبيح" سأل مولاه أن يكاتبه فأبى عليه، فأنزل الله هذه الآية، وكاتبه حويطب على مائة دينار ووهب له منها عشرين دينارا فأداها، وقتل يوم حنين في الحرب.
-
-## Place in the museum
-ماخذ: [[work/asbab-nuzul-wahidi|الواحدی کی اسباب نزول القرآن]]۔ آیت: [[passage/quran-24-33|قرآن 24-33]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/asbab-al-nuzul-wahidi|قرآن کے نزول کی وجوہات ⁦(وحی کی وجوہات)⁩]]، اور اس کا حوالہ ان کے ریکارڈز 24:33 میں موجود ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 24:33} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 24:33}
