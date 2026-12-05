@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a140
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s003-a140.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of Al 'Imran 3:140, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And He will take from among you witnesses" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti regarding this place:
 
-The verse, in al-Suyuti's heading: «ويتخذ منكم شهداء».
+And He will take martyrs from among you. Ibn Abi Hatim narrated from Ikrimah: When the news was delayed for the women, they went out to inquire about the situation. Then two men approached a camel. A woman said, "What did the Messenger of Allah do?" They said, "Alive." She said, "I do not care. Allah takes martyrs from among His servants." And the Qur'an was revealed based on what she said, and He will take martyrs from among you.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Imran, verse 140. The verse [[passage/quran-3-140|3-140]].
 
-ويتخذ منكم شهداء أخرج ابن أبي حاتم عن عكرمة قال لما أبطأ على النساء الخبر خرجن ليستخبرن بين فإذا رجلان مقبلان على بعير فقالت امرأة ما فعل رسول الله قالا حي قالت فلا أبالي يتخذ الله من عباده الشهداء ونزل القرآن على ما قالت ويتخذ منكم شهداء
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-3-140|Qur'an 3-140]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 3:140. {cite:lubab-nuqul-shamela-2247 3:140} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 3:140}

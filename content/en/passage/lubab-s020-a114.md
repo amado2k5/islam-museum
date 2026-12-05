@@ -2,17 +2,17 @@
 id: passage/lubab-s020-a114
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s020-a114.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of Ta Ha 20:114, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "And do not hasten the Qur'an before" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ولا تعجل بالقرآن من قبل».
+And do not hasten the Qur'an before the verse. Ibn Abi Hatim narrated from Al-Suddi: The Prophet, when Gabriel revealed the Qur'an, would exhaust himself in memorizing it until it would become difficult for himself, fearing that Gabriel would ascend and he would not memorize it, so Allah revealed 'Do not hasten the Quran.' Another reason was mentioned in Surah An-Nisa, and this is the most authentic.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Taha, verse 114. The verse [[passage/quran-20-114|20-114]].
 
-ولا تعجل بالقرآن من قبل الآية أخرج ابن أبي حاتم عن السدي قال كان النبي إذا نزل عليه جبريل بالقرآن أتعب نفسه في حفظه حتى يشق على نفسه فيخاف أن يصعد جبريل ولم يحفظه فأنزل الله ولا تعجل بالقرآن الآيه وتقدم في سورة النساء سبب أخر وهذا أصح
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-20-114|Qur'an 20-114]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in its records 20:114. {cite:lubab-nuqul-shamela-2247 20:114} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 20:114}

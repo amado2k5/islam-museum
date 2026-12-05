@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a072
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s003-a072.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of Al 'Imran 3:72, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "And a group said" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «وقالت طائفة».
+The group of the verse said: Ibn Ishaq narrated from Ibn Abbas who said: Abdullah ibn al-Saif, Uday ibn Zayd, and al-Harith ibn Awf said: 'Come, let us believe in what Allah has revealed to Muhammad and his companions tomorrow and disbelieve in it in the evening until We clothe them with their religion, so that they may do as We do and then turn away from their religion.' Then Allah revealed to them: O People of the Scripture, you did not mix the truth with falsehood, up to His saying: 'All-Encompassing and Knowing' [73] (K) Ibn Abi Hatim narrated from Al-Suddi from Abu Malik: The Jews used to say, 'Their rabbis are to those besides them, you only believe except those who follow your religion.' So Allah revealed: Say, 'Indeed, guidance is the guidance of Allah.' Narrated
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Imran, verse 72. The verse [[passage/quran-3-72|3-72]].
 
-وقالت طائفة الآية روى ابن أسحق عن ابن عباس قال قال عبد الله بن الصيف وعدي بن زيد والحرث بن عوف بعضهم لبعض تعالوا نؤمن بما أنزل الله على محمد وأصحابه غدوة ونكفر به عشية حتى نلبس عليهم دينهم لعلهم يصنعون كما نصنع فيرجعون عن دينهم فأنزل الله فيهم يا أهل الكتاب لم تلبسون الحق بالباطل إلى قوله واسع عليم [73] ⁦(ك)⁩ وأخرج ابن أبي حاتم عن السدي عن أبي مالك قال كانت اليهود تقول أحبارهم للذين من دونهم لا تؤمنوا إلا من تبع دينكم فأنزل الله قل إن الهدى هدى الله روى
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-3-72|Qur'an 3-72]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 3:72. {cite:lubab-nuqul-shamela-2247 3:72} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 3:72}

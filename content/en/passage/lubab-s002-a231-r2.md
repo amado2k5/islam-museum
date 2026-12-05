@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a231-r2
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a231-r2.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:231, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "And do not take the signs of Allah as mockery" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ولا تتخذوا آيات الله هزوا».
+And do not take the verses of Allah as mockery. Ibn Abi Umar narrated in his Musnad, and Ibn Mardawayh narrated from Abu Al-Darda, who said: The man used to divorce, then say 'I played' and 'freed,' then he said, 'I played.' So Allah revealed 'And do not take the verses of God as mockery. Ibn al-Mundhir narrated from Ubadah ibn al-Samit similarly, and Ibn Mardawayh narrated similarly from Ibn Abbas, and Ibn Jarir narrated similarly from the Mursal of al-Hasan.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 231. The verse [[passage/quran-2-231|2-231]].
 
-ولا تتخذوا آيات الله هزوا أخرج ابن أبي عمر في مسنده وابن مردويه عن أبي الدرداء قال كان الرجل يطلق ثم يقول لعبت ويعتق ثم يقول لعبت فأنزل الله ولا تتخذوا آيات الله هزوا وأخرج ابن المنذر عن عبادة بن الصامت نحوه وأخرج ابن مردويه نحوه عن ابن عباس وأخرج ابن جرير نحوه من مرسل الحسن
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-231|Qur'an 2-231]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:231. {cite:lubab-nuqul-shamela-2247 2:231} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:231}

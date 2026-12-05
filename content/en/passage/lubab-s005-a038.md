@@ -2,17 +2,17 @@
 id: passage/lubab-s005-a038
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s005-a038.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Ma'ida 5:38, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "By the thief and the thief" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «والسارق والسارقة».
+And the thief and the female thief, verse (K). Ahmad and others narrated from Abdullah ibn Amr that a woman stole during the time of the Messenger of Allah, and her right hand was cut off, saying, 'Is there anyone who can repent, O Messenger of Allah?' Allah revealed in Surah Al-Ma'idah: 'So whoever repents after wronging him and reforms the verse'
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Ma'idah, verse 38. The verse [[passage/quran-5-38|5-38]].
 
-والسارق والسارقة الآية ⁦(ك)⁩ أخرج أحمد وغيره عن عبد الله بن عمرو أن امرأة سرقت على عهد رسول الله فقطعت يدها اليمنى فقالت هل لي من توبة يا رسول الله فأنزل الله في سورة المائدة فمن تاب من بعد ظلمه وأصلح الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-5-38|Qur'an 5-38]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in its records 5:38. {cite:lubab-nuqul-shamela-2247 5:38} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 5:38}

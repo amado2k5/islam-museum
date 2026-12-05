@@ -2,17 +2,17 @@
 id: passage/lubab-s022-a039
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s022-a039.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Hijr 15, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "Permission is given to those who fight" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «أذن للذين يقاتلون».
+Permission was given to those who fight. The verse was narrated by Ahmad, al-Tirmidhi, Hasan, and al-Hakim, and it was authenticated from Ibn Abbas, who said: The Prophet left Mecca, and Abu Bakr said, 'Send out their Prophet so that you may perish.' So Allah revealed permission for those who are fighting, saying that they have been wronged, and that Allah is capable of their victory.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Hajj, verse 39. The verse [[passage/quran-22-39|22-39]].
 
-أذن للذين يقاتلون الآية أخرج أحمد والترمذي وحسنة والحاكم وصححه عن ابن عباس قال خرج النبي من مكة فقال أبو بكر أخرجوا نبيهم ليهلكن فأنزل الله أذن للذين يقاتلون بأنهم ظلموا وإن الله على نصرهم لقدير
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-22-39|Qur'an 22-39]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in its records 22:39. {cite:lubab-nuqul-shamela-2247 22:39} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 22:39}

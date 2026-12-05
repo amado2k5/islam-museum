@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a032
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s004-a032.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of an-Nisa 4:32, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "And do not wish for the narration of Al-Hakim from Umm Salamah that she was" — It is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti on this matter:
 
-The verse, in al-Suyuti's heading: «ولا تتمنوا روى الحاكم عن أم سلمة أنها».
+And do not wish for the narration of Al-Hakim from Umm Salama that she said: Men should be invaded but not women; rather, we have half of the inheritance, so Allah has revealed. And do not wish for that by which Allah has favored some of you over others, and He revealed about it. Indeed, the Muslims and Muslim women [are] Muslims and Muslim women. [Al-Ahzab: 35] Ibn Abi Hatim narrated from Ibn Abbas that the wife of the Prophet came and said, O Prophet of Allah, for a male the share of two females and the testimony of two women to a man. Is this how we are to be in the work? If a woman does a good deed, half of the good deed is recorded for her. So Allah revealed and do not wish the verse
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah An-Nisa, verse 32. The verse [[passage/quran-4-32|4-32]].
 
-ولا تتمنوا روى الحاكم عن أم سلمة أنها قالت يغزو الرجال ولا يغزو النساء وإنما لنا نصف الميراث فأنزل الله ولا تتمنوا ما فضل الله به بعضكم على بعض وأنزل فيها إن المسلمين والمسلمات [الاحزاب: 35] وأخرج ابن أبي حاتم عن ابن عباس قال أتت امرأة النبي فقالت يا نبي الله للذكر مثل حظ الأنثيين وشهادة امرأتين برجل أفنحن في العمل هكذا إن عملت المرأة حسنة كتبت لها نصف حسنة فأنزل الله ولا تتمنوا الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-4-32|Qur'an 4-32]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 4:32. {cite:lubab-nuqul-shamela-2247 4:32} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 4:32}

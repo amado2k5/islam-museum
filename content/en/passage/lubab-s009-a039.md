@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a039
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s009-a039.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of Bara'a (at-Tawba) 9:39, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "Except that you turn away" — It appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «إلا تنفروا».
+Do not repel the verse. Ibn Abi Hatim narrated from Najdah ibn Nafi' who said: I asked Ibn Abbas about this verse, and he said: The Messenger of Allah mobilized living Arabs and they became heavier than him. So Allah revealed: Do not repel Him; He will punish you with a painful punishment, so He withheld the rain from them, and their punishment was
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Bara'ah, verse 39. The verse [[passage/quran-9-39|9-39]].
 
-إلا تنفروا الآية أخرج ابن أبي حاتم عن نجدة بن نفيع قال سألت ابن عباس عن هذه الآية فقال استنفر رسول الله أحياء من العرب فتثاقلوا عنه فأنزل الله إلا تنفروا يعذبكم عذابا أليما فامسك عنهم المطر فكان عذابهم
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-9-39|Qur'an 9-39]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in its records 9:39. {cite:lubab-nuqul-shamela-2247 9:39} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 9:39}

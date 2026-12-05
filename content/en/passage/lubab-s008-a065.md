@@ -2,17 +2,17 @@
 id: passage/lubab-s008-a065
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s008-a065.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Anfal 8:65, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "If there are twenty of you who are patient" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «إن يكن منكم عشرون صابرون».
+If there are twenty patient among you, the verse Ishaq ibn Rahwayh narrated in his Musnad from Ibn Abbas who said: When Allah prescribed that one of you fight ten, the weight of that was heavy on them and a hardship, so Allah left them until one fought two men. So Allah revealed that if there are twenty of you patient who will overcome two hundred, and so on
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Anfal, verse 65. The verse [[passage/quran-8-65|8-65]].
 
-إن يكن منكم عشرون صابرون الآية أخرج إسحق بن راهوية في مسنده عن ابن عباس قال لما افترض الله عليهم أن يقاتل الواحد عشرة ثقل ذلك عليهم وشق فوضع الله عنهم إلى أن يقاتل الواحد الرجلين فأنزل الله إن يكن منكم عشرون صابرون يغلبوا مائتين إلى آخر الآية
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-8-65|Qur'an 8-65]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 8:65. {cite:lubab-nuqul-shamela-2247 8:65} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 8:65}

@@ -2,17 +2,17 @@
 id: passage/lubab-s005-a019
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s005-a019.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Ma'ida 5:19, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Tabi'i generation.
+His saying, the Exalted: "O People of the Book, Our Messenger has come to you" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «يا أهل الكتاب قد جاءكم رسولنا».
+O People of the Book, our Messenger has come to you. The verse Ibn Jarir narrated from Ikrimah that the Prophet of Allah came to him the Jews asking him about stoning. He said, "Which of you is most knowledgeable?" They pointed to Ibn Surya, who called him to the One who revealed the Torah to Moses, who raised the Mount, and the covenants that were taken upon them until he took it. He said, "When we were flogged a hundred times and shaven our heads, he sentenced them to stoning." So Allah revealed, O People of the Book, to His saying: a straight path.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Ma'idah, verse 19. The verse [[passage/quran-5-19|5-19]].
 
-يا أهل الكتاب قد جاءكم رسولنا الآية أخرج ابن جرير عن عكرمة قال إن نبي الله أتاه اليهود يسألونه عن الرجم فقال أيكم اعلم فأشاروا إلى ابن صوريا فناشده بالذي أنزل التوارة على موسى والذي رفع الطور والمواثيق التي أخذت عليهم حتى أخذه أفكل فقال أنه لما كثر فينا جلدنا مائة وحلقنا الرؤوس فحكم عليهم بالرجم فأنزل الله يا أهل الكتاب إلى قوله صراط مستقيم
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-5-19|Qur'an 5-19]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 5:19. {cite:lubab-nuqul-shamela-2247 5:19} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 5:19}

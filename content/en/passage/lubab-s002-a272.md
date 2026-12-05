@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a272
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s002-a272.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Baqara 2:272, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "You are not to guide them." Narrated by Al-Nasa'i, Al-Hakim, Al-Bazzar, and Al-Tabarani' — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti about this source:
 
-The verse, in al-Suyuti's heading: «ليس عليك هداهم روى النسائي والحاكم والبزار والطبراني».
+You are not required to guide them. Al-Nasa'i, Al-Hakim, Al-Bazzar, Al-Tabarani, and others narrated from Ibn Abbas, who said: They disliked submitting to their lineage among the polytheists, so they asked, and permission was granted to them. This verse was revealed: 'You are not required to guide them,' up to His saying, 'And you are not wronged.' [272] Ibn Abi Hatim narrated from Ibn Abbas that the Prophet used to command that charity should only be given to the people of Islam, so the verse 'You are not required to guide them' was revealed, commanding charity on everyone who asked from every religion.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Baqarah, verse 272. The verse [[passage/quran-2-272|2-272]].
 
-ليس عليك هداهم روى النسائي والحاكم والبزار والطبراني وغيرهم عن ابن عباس قال كانوا يكرهون أن يرضخوا لأنسابهم من المشركين فسألوا فرخص لهم فنزلت هذه الآية ليس عليك هداهم إلى قوله وأنتم لا تظلمون [272] وأخرج ابن أبي حاتم عن ابن عباس أن النبي كان يأمر أن لا يتصدق إلا على أهل الإسلام فنزلت ليس عليك هداهم الآية فأمر بالتصدق على كل من سأل من كل دين
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-2-272|Qur'an 2-272]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 2:272. {cite:lubab-nuqul-shamela-2247 2:272} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 2:272}

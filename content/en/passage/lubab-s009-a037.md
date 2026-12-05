@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a037
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s009-a037.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of Bara'a (at-Tawba) 9:37, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247).
+His saying, the Exalted: "Only the omissions" — is mentioned in "Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti from this source:
 
-The verse, in al-Suyuti's heading: «إنما النسئ».
+The verse is only 'Nas'a' (Nas') Ibn Jarir narrated from Abu Malik who said: They used to make the year thirteen months, then make the Muharram a yellow one, and record the forbidden things in it. So Allah revealed: 'Nas' is only an increase in disbelief.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Bara'ah, verse 37. The verse [[passage/quran-9-37|9-37]].
 
-إنما النسئ الآية أخرج ابن جرير عن أبي مالك قال كانوا يجعلون السنة ثلاثة عشر شهرا فيجعلون المحرم صفرا فيسجلون فيه المحرمات فأنزل الله إنما النسئ زيادة في الكفر
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-9-37|Qur'an 9-37]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his records 9:37. {cite:lubab-nuqul-shamela-2247 9:37} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 9:37}

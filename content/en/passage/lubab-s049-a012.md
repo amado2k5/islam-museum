@@ -2,17 +2,17 @@
 id: passage/lubab-s049-a012
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/lubab-s049-a012.md}
 ---
 
 ## Summary
-Al-Suyuti's report on the occasion of revelation of al-Hijr 15, in Lubab al-Nuqul fi Asbab al-Nuzul (Shamela 2247) — Companion generation.
+His saying, the Exalted: "And let not one of you backbite one another" — it appears in "Lubab al-Nuqul fi Asbab al-Nuzul al-Nuzul" by Al-Suyuti about this place:
 
-The verse, in al-Suyuti's heading: «ولا يغتب بعضكم بعضا».
+And do not backbite one another. The verse narrated from Ibn al-Mundhir from Ibn Jurayj who said it was revealed about Salman al-Farisi, who ate then slept and blew on it, and then a man mentioned his eating and sleeping, so it was revealed
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" by Al-Suyuti]], Surah Al-Hujurat, verse 12. The verse [[passage/quran-49-12|49-12]].
 
-ولا يغتب بعضكم بعضا الآية أخرج ابن المنذر عن ابن جريج قال زعموا أنها نزلت في سلمان الفارسي أكل ثم رقد فنفخ فذكر رجل أكله ورقاده فنزلت
-
-## Place in the museum
-Source: [[work/lubab-al-nuqul-suyuti|al-Suyuti's Lubab al-Nuqul]]. The verse: [[passage/quran-49-12|Qur'an 49-12]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/lubab-al-nuqul-suyuti|The Chapter of Revelations on the Causes of Revelation]], and its reference is in his Chronicles 49:12. {cite:lubab-nuqul-shamela-2247 49:12} The museum record classifies it as a fragment from a book. {cite:lubab-nuqul-shamela-2247 49:12}
