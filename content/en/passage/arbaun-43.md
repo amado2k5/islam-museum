@@ -2,10 +2,12 @@
 id: passage/arbaun-43
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/arbaun-43.md}
 ---
-## Summary
-Hadith of Ibn Abbas: "Give the shares of inheritance to their owners; what remains goes to the nearest male man". It is the first of the eight hadiths Ibn Rajab added to the Forty Hadith. Scholars disagree on whether the sister with a daughter takes the residue. {cite:ibn-rajab-jami-ulum-hikam}
 
-## Place in the museum
-Source: [[work/jami-ulum-hikam|Jami al-Ulum wal-Hikam]]. Mentions [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]]. Built on in the chapter on [[concept/ilm-al-faraid|the science of inheritance]].
+## Summary
+The hadith of Ibn Abbas said: The Messenger of Allah said: "Attach the inheritance to their rightful owners, and whatever inheritance remains, the more deserving man is to be mentioned." — The first of the eight hadiths that Ibn Rajab added to the forty Nawawi hadiths, mentioning that some commentators claimed that Al-Nawawi overlooked him, and he contains the rules of inheritance and comprehensiveness for them; they were narrated by Al-Bukhari (6732, 6746) and Muslim (1615) from the narrations of Wahib and Ruh ibn al-Qasim from Ibn Tawus from his father from Ibn Abbas, and Muslim also narrated it from Muammar and Yahya ibn Ayyub from Ibn Tawus, and it was narrated by al-Thawri Ibn Uyaynah, Ibn Jurayj, and others narrated from Ibn Tawus from his father as a mursal (mursal) without mentioning Ibn Abbas, and An-Nasa'i preferred to send it. Scholars differed on the meaning of 'attach the obligatory obligations to their rightful owners.' A group including Imam Ahmad and Ishaq ibn Rahwayh held that the obligatory obligations are those prescribed in the Book of Allah, and what remains belongs to the closest associates. Accordingly, Ibn Abbas held that a sister with a daughter takes the remainder by agnation, and he acknowledged that all people are against him, and the Zahiri followers followed. The majority of scholars held the view — Umar, Ali, Aisha, and Zayd Ibn Mas'ud and Mu'adh — that the sister and the daughter are an associate who has some superiority. Ibn al-Zubayr and Masruq followed Ibn Abbas's view, then retracted; some used the phrase "what remains for the male man" as evidence to deny the inheritance of relatives by kinship. The heirs responded that the hadith indicates the inheritance of the kinship, not the negation of others. Ibn Rajab responded to the issue of "male man" that a man can be used to refer to a person, so the restriction by mention is to be sincere to the intended meaning. Al-Suhaili also responded to statements in the hadith that were excessive and arbitrary (Jami' al-Ulum wa al-Hikam, pp. 846–863). {cite:ibn-rajab-jami-ulum-hikam}
+
+## Its location in the museum
+Source [[work/jami-ulum-hikam|The Mosque of Sciences and Wisdom]]. Mention [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]. And it is built on it in doors [[concept/ilm-al-faraid|The Science of Inheritance]].

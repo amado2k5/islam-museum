@@ -2,10 +2,12 @@
 id: passage/arbaun-07
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/arbaun-07.md}
 ---
-## Summary
-Hadith of Tamim al-Dari, the seventh in the Forty Hadith: the religion is sincere advice. Ibn Rajab notes that Abu Dawud called it one of the hadiths on which jurisprudence turns, and gathers definitions of sincere advice to God, His book, His Messenger and the rulers of the Muslims. {cite:ibn-rajab-jami-ulum-hikam}
 
-## Place in the museum
-Source: [[work/arbaun-nawawi|the Forty Hadith of al-Nawawi]]. Mentions [[person/tamim-al-dari|Tamim al-Dari]]. Built on in the chapters on [[concept/nasiha|sincere advice]].
+## Summary
+The hadith of Tamim al-Dari, which is the seventh hadith in the Arba'een al-Nawawiyyah and in the commentary of Ibn Rajab, was narrated by Muslim (55) from Suhail ibn Abi Salih from Ata ibn Yazid al-Laythi from Tamim al-Dari, and also from Abu Huraira, Ibn Umar, Thawban, and Ibn Abbas. Al-Bukhari said that the entire hadith revolves around Tamim; Ibn Rajab mentioned from Abu Dawood that it is one of the hadiths on which jurisprudence revolves, and from Muhammad ibn Aslam al-Tusi that it is one of the quarters of the religion. In his commentary, he collected the definitions of al-Khattabi and Ibn al-Salah for advice and texts of advice for Muslims and those in authority (Jami' al-Ulum wal-Hikam, pp. 193–204). {cite:ibn-rajab-jami-ulum-hikam}
+
+## Its location in the museum
+Source [[work/arbaun-nawawi|Forty nuclear]]. Mention [[person/tamim-al-dari|Tamim Al-Dari]]. And it is built on it in doors [[concept/nasiha|Advice]].

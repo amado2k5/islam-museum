@@ -2,10 +2,12 @@
 id: passage/arbaun-23
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/arbaun-23.md}
 ---
-## Summary
-Hadith of Abu Malik al-Ash'ari: "Purity is half of faith; praise of God fills the scale; prayer is light; charity is proof; patience is brightness; the Qur'an is a proof for you or against you". Ibn Rajab notes the variant wordings and the disputed transmission between Yahya ibn Abi Kathir and Zayd ibn Sallam. {cite:ibn-rajab-jami-ulum-hikam}
 
-## Place in the museum
-Source: [[work/arbaun-nawawi|the Forty Hadith of al-Nawawi]]. Mentions [[person/abu-malik-al-ashari|Abu Malik al-Ash'ari]]. Built on in the chapters on [[concept/tahara|purity]] and [[concept/sabr|patience]].
+## Summary
+The hadith of Abu Malik al-Ash'ari said: The Messenger of Allah said: "Purification is half of faith, and praise be to Allah fills the scale. Glory be to Allah and praise be to Allah, they fill — or fill — the distance between the heavens and the earth. Prayer is light, charity is proof, patience is light, and the Quran is proof for you or against you. Everyone goes out in the morning and sells their soul and frees it or removes it." This is the twenty-third hadith in the Forty An-Nawawiyyah and in the commentary of Ibn Rajab; it was narrated by Muslim (223) from the narration of Yahya ibn Abi Kathir from Zayd ibn Salam from Abu Salam from him, and there is disagreement regarding Yahya ibn Abi Kathir heard from Zayd ibn Salam, but Yahya ibn Ma'in denied it, and Imam Ahmad confirmed it. In Muslim's narration, it is explicitly stated that he heard from him; and al-Nasa'i and Ibn Majah narrated it from the narration of Muawiyah ibn Salam from his brother Zayd ibn Salam from his grandfather Abu Salam from Abd al-Rahman ibn Ghanam from Abu Malik, so Abdul Rahman ibn Ghanm added to its chain of narration. Some hadith scholars preferred this narration, saying that Muawiyah ibn Salam is more knowledgeable about the hadith of his brother Zayd than Yahya ibn Abi Kathir, so it is Muslim's chain is disconnected. Al-Nawawi responded in his commentary on Muslim that it appears that Abu Salam heard it from Abu Malik and also from Abdur Rahman ibn Ghanam from Abu Malik, who narrated it once from him and once from him. In the wording of Muawiyah's hadith according to Ibn Majah: "Performing ablution is half of faith, praise be to Allah is the fullness of the scale, glorification and takbir are the fullness of the heavens and the earth, prayer is light, and zakat is proof," and in the wording of Al-Tirmidhi (3517) "Ablution is half of faith," and in most copies of Sahih Muslim it is "patience is light," and in some of them "fasting is light" (Jami' al-Ulum wal-Hikam pp. 489–490). {cite:ibn-rajab-jami-ulum-hikam}
+
+## Its location in the museum
+Source [[work/arbaun-nawawi|Forty nuclear]]. Mention [[person/abu-malik-al-ashari|Abu Malik al-Ash'ari]]. And it is built on it in doors [[concept/tahara|Purity]]، و [[concept/sabr|Patience]].

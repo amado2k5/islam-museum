@@ -2,10 +2,12 @@
 id: passage/arbaun-32
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/arbaun-32.md}
 ---
-## Summary
-Hadith of Abu Sa'id al-Khudri: "There should be no harm and no reciprocal harm". An-Nawawi calls it good; Ibn Rajab shows that the chain is disputed between the connected and the broken forms, and that scholars read it as forbidding harm to oneself and others and answering harm with harm. {cite:ibn-rajab-jami-ulum-hikam}
 
-## Place in the museum
-Source: [[work/arbaun-nawawi|the Forty Hadith of al-Nawawi]]. Mentions [[person/abu-said-al-khudri|Abu Sa'id al-Khudri]]. Built on in the chapter on [[concept/la-darar|the principle of no harm and no reciprocal harm]].
+## Summary
+The hadith of Abu Sa'id al-Khudri that the Prophet said: 'There is neither harm nor reciprocating harm' — which is the thirty-second hadith in the forty al-Nawawiyyah traditions and in the commentary of Ibn Rajab; al-Nawawi said a good hadith narrated by Ibn Majah, al-Daraqutni, and others with a Musnad, and Malik narrated it in al-Muwatta from Amr ibn Yahya from his father as a mursal narration and he rejected Abu Sa'id, and it has chains that strengthen some with others; Ibn Rajab clarified that Ibn Majah did not narrate the hadith of Abu Sa'id, but rather it was narrated by al-Daraqutni, al-Hakim, and al-Bayhaqi from the narration of Uthman ibn Muhammad ibn Uthman ibn Rabi'ah narrated to us from Amr ibn Yahya al-Mazini from his father from Abu Sa'id, in a marfu' (marfu' murfu' (marfu' (marfu') 'No harm or reciprocating harm from Allah harms him, and whoever suffers hard, Allah will make it difficult for him.' Al-Hakim said the chain is authentic according to Muslim's condition. Al-Bayhaqi said that Uthman uniquely narrated it from al-Darawardi; as for Malik, there was no disagreement with him regarding its transmission to Ibn Abd al-Barr, who said it is not transmitted from a sound chain, then he took it from the narration of Abd al-Malik ibn Mu'adh al-Nasibi from al-Darawardi as a connected narration, and al-Darawardi was Ahmad who weakened what He narrated it from the memorizer and does not pay attention to it, and there is no doubt that Malik's view is given precedence over his. Khalid ibn Sa'd al-Andalusi, the memorizer, said the hadith 'There is neither harm nor reciprocating' as a Musnad; the meaning of the hadith according to the commentators is to deny harm initially and to repay it—so that neither harm harms himself nor others nor does harm be reciprocated for harm—which is a major jurisprudential principle from which Ibn Rajab extracts in his long commentary the waiver of harm from what the Shariah obligates (Jami' al-Ulum wa al-Hikam, pp. 667–683). {cite:ibn-rajab-jami-ulum-hikam}
+
+## Its location in the museum
+Source [[work/arbaun-nawawi|Forty nuclear]]. Mention [[person/abu-said-al-khudri|Abu Saeed Al-Khudri]]. And it is built on it in doors [[concept/la-darar|The rule of no harm and no reciprocating]].
