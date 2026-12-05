@@ -2,10 +2,15 @@
 id: passage/muwatta-26-2349
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-26-2349.md}
 ---
-## موجز
-مالک کا قول: ہر وہ عورت جو رحم رکھتی ہے، اس کی اولاد اسی کے درجے میں ہے۔ اگر وہ آزاد ہو اور آزادی کے بعد جنے تو اس کی اولاد آزاد ہوگی، اور اگر وہ مدبرہ، مکاتبہ، کسی مدت پر آزاد کی گئی، یا خدمت پر رکھی گئی، یا جس کا کچھ حصہ آزاد ہو، یا رہن رکھی گئی، یا ام ولد ہو، تو ہر ایک کی اولاد اس کی حالت کے مطابق ہوگی، وہ اس کی آزادی سے آزاد ہوں گے اور اس کی غلامی سے غلام ہوں گے۔ {cite:muwatta-maruf-1997 p.369}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-26-mudabbar|الموطأ، كتاب المدبر]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/tadbir|تدبیر]]، و[[concept/umm-walad|ام ولد]]۔
+## خلاصہ
+مالک نے فرمایا: ہر عورت جس کا رحم ہو، اسے اس کی صحیح جگہ پر جنم دیا جاتا ہے۔ اگر وہ آزاد ہو اور آزادی کے بعد بچے پیدا کرے تو اس کے بچے آزاد ہیں؛ اگر وہ نرس ہو، خط و کتابت کرنے والی ہو، سالوں سے آزاد عورت ہو، نوکرہ ہو، ان میں سے کچھ آزاد ہیں، رہن رکھی ہوئی ہیں، یا بچے کی ماں ہیں، اور ہر ایک اپنی حالت کے مطابق پیدا ہوتا ہے، وہ اس کی آزادی سے آزاد ہوتے ہیں اور اس کا بچہ اس کی بجلی سے پالا جاتا ہے۔ {cite:muwatta-maruf-1997 p.369}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-26-mudabbar|الموطا، کتاب المدبر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tadbir|tadbir]]، و [[concept/umm-walad|umm walad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2349 میں موجود ہے۔ {cite:muwatta-maruf-1997 2349} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2349}

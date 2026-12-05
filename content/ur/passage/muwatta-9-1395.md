@@ -2,10 +2,15 @@
 id: passage/muwatta-9-1395
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-9-1395.md}
 ---
-## موجز
-مالک ابو الزبیر المکی سے، وہ جابر بن عبداللہ سے روایت کرتے ہیں کہ انہوں نے کہا: ہم نے حدیبیہ کے سال رسول اللہ کے ساتھ ایک اونٹ سات کی طرف سے اور ایک گائے سات کی طرف سے ذبح کی۔ {cite:muwatta-maruf-1997 p.624}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-09-dahaya|الموطأ، كتاب الضحايا]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abu-al-zubayr-al-makki|ابو الزبیر المکی]]، و[[person/jabir-ibn-abdullah|جابر بن عبداللہ]]، و[[place/hudaybiyya|الحدیبیہ]]۔ ویُبنی علیه فی ابواب [[practice/dhabh|ذبح]]۔
+## خلاصہ
+مالک ابو الزبیر المکی سے جابر ابن عبداللہ سے روایت کرتے ہیں کہ انہوں نے فرمایا: ہم نے رسول اللہ کے ساتھ سال حدیبیہ البدہ میں سات اور بقرہ کو سات کے لیے ذبح کیا۔ {cite:muwatta-maruf-1997 p.624}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-09-dahaya|الموطا، کتاب متاثرین]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abu-al-zubayr-al-makki|abu al zubayr al makki]]، و [[person/jabir-ibn-abdullah|جابر بن عبداللہ]]، و [[place/hudaybiyya|حدیبیہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/dhabh|dhabh]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1395 میں موجود ہے۔ {cite:muwatta-maruf-1997 1395} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1395}

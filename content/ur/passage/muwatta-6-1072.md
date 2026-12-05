@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1072
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1072.md}
 ---
-## موجز
-مالک کا قول: جس کا وضو ٹوٹ جائے جب وہ بیت اللہ کا طواف یا صفا و مروہ کی سعی کر رہا ہو، تو اگر اس نے طواف کا کچھ حصہ یا پورا کیا ہو اور طواف کی دو رکعت نہ پڑھی ہو تو وہ وضو کرے اور طواف اور دو رکعت نئے سرے سے شروع کرے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1295) اور سوید (550) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.494} {cite:muwatta-maruf-1997 p.495}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[practice/tawaf|طواف]]، و[[practice/wudu|وضو]]۔
+## خلاصہ
+مالک کا بیان: جو شخص صفا اور مراہ کے درمیان طواف یا سائی کے دوران وضو کو باطل کر دیتا ہے، اگر اس نے کچھ یا تمام طواف کیا ہو اور دو رکعہ طواف نہ کیے ہوں، تو اسے وضو کرنا چاہیے اور طواف اور دو رکعہ دوبارہ شروع کرنے چاہئیں۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ بات مالک، ابو مصعب (1295) اور سوید (550) سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.494} {cite:muwatta-maruf-1997 p.495}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/tawaf|tawaf]]، و [[practice/wudu|wudu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1072 میں موجود ہے۔ {cite:muwatta-maruf-1997 1072} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1072}

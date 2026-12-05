@@ -2,10 +2,15 @@
 id: passage/muwatta-6-952
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-952.md}
 ---
-## موجز
-مالک جعفر بن محمد سے، وہ اپنے والد سے روایت کرتے ہیں کہ علی بن ابی طالب حج میں تلبیہ کہتے رہتے، یہاں تک کہ عرفہ کے دن سورج ڈھل جاتا تو تلبیہ ختم کر دیتے۔ یحییٰ کہتے ہیں: مالک نے کہا: یہی وہ بات ہے جس پر ہمارے شہر کے اہل علم ہمیشہ رہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1090) اور سوید (502) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.454}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/ali-ibn-abi-talib|علی بن ابی طالب]]، و[[person/jafar-al-sadiq|جعفر بن محمد الصادق]]، و[[person/muhammad-al-baqir|محمد بن علی بن الحسین بن علی بن ابی طالب ⁦(الباقر)⁩]]، و[[place/arafat|عرفات]]۔ ویُبنی علیه فی ابواب [[concept/talbiya|تلبیہ]]۔
+## خلاصہ
+مالک نے جعفر ابن محمد سے اپنے والد سے روایت کی ہے کہ علی بن ابی طالب حج کے دوران تلبیہ پڑھتے تھے، یہاں تک کہ جب سورج عرفہ کے دن غروب ہوتا تو وہ تلبیہ روک دیتے تھے۔ یحییٰ فرماتے ہیں: مالک نے فرمایا: یہ وہ معاملہ ہے جس پر ہمارے شہر کے علماء مسلسل عمل کرتے آئے ہیں۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ بات مالک، ابو مصعب (1090) اور سوید (502) سے روایت کی۔ {cite:muwatta-maruf-1997 p.454}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/ali-ibn-abi-talib|علی ابن ابی طالب]]، و [[person/jafar-al-sadiq|جعفر بن محمد الصادق]]، و [[person/muhammad-al-baqir|محمد بن علی ابن حسین ابن علی ابن ابی طالب ⁦(الباقر)⁩]]، و [[place/arafat|عرفات]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talbiya|talbiya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ ان کے ریکارڈز 952 میں موجود ہے۔ {cite:muwatta-maruf-1997 952} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 952}

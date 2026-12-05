@@ -2,17 +2,17 @@
 id: passage/wahidi-s039-a017
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/wahidi-s039-a017.md}
 ---
 
-## Summary
-az-Zumar 39:17 کے سببِ نزول پر الواحدی کی روایت — «اسباب نزول القرآن» ⁦(دار الاصلاح 1992، شاملة 11314)⁩ — صحابہ کی نسل سے۔
+## خلاصہ
+ان کا کہاوت: "اور جو طغوط سے پرہیز کرتے ہیں وہ اس کی عبادت کرتے ہیں" — یہ بات الوحیدی کی کتاب "قرآن کی نزول کی وجوہات" میں اس جگہ کے بارے میں ذکر ہے:
 
-The verse, in al-Wahidi's heading: «والذين اجتنبوا الطاغوت أن يعبدوها».
+ابن زید نے فرمایا: تین لوگوں کے بارے میں نازل ہوا جو قبل از اسلام کے دور میں کہتے تھے: اللہ کے سوا کوئی معبود نہیں: زید بن عمرو، ابو ذر الغفاری، اور سلمان الفارسی۔
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/asbab-nuzul-wahidi|"قرآن کے نزول کی وجوہات" از الوحیدی]]، سورۃ الزمر، آیت 17۔ آیت [[passage/quran-39-17|39-17]].
 
-قال ابن زيد: نزلت في ثلاثة أنفار كانوا في الجاهلية يقولون: لا إله إلا الله وهم زيد بن عمرو وأبو ذر الغفاري وسلمان الفارسي.
-
-## Place in the museum
-ماخذ: [[work/asbab-nuzul-wahidi|الواحدی کی اسباب نزول القرآن]]۔ آیت: [[passage/quran-39-17|قرآن 39-17]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/asbab-al-nuzul-wahidi|قرآن کے نزول کی وجوہات ⁦(وحی کی وجوہات)⁩]]، اور اس کا حوالہ ان کے ریکارڈز 39:17 میں موجود ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 39:17} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:asbab-nuzul-wahidi-shamela-11314 39:17}

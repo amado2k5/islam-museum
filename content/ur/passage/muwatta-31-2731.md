@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2731
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2731.md}
 ---
-## موجز
-مالک، یحییٰ بن سعید سے روایت کرتے ہیں کہ ابو قتادہ الانصاری نے رسول اللہ سے کہا: میرے پاس لمبے بال ہیں، کیا میں ان میں کنگھی کروں؟ رسول اللہ نے فرمایا: ہاں، اور اس کی تعظیم کرو۔ تو ابو قتادہ کبھی ایک دن میں دو بار تیل لگاتے، اس بات کی وجہ سے جو رسول اللہ نے ان سے کہی تھی۔ محقق ذکر کرتے ہیں کہ موطا میں یہ حدیث تمام رواۃ کے ہاں مرسل منقطع ہے، اور بزار نے اسے ابن المنکدر کے طریق سے ابو قتادہ سے مسند کیا۔ {cite:muwatta-maruf-1997 p.537} {cite:muwatta-maruf-1997 p.538}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/abu-qatada-al-ansari|ابو قتادہ الانصاری]]۔ ویُبنی علیه فی ابواب [[concept/shaar|شعر]]۔
+## خلاصہ
+مالک یحییٰ ابن سعید سے روایت کرتے ہیں کہ ابو قتادہ انصاری نے رسول اللہ سے کہا: میرے پاس بہت زیادہ ہے؛ کیا میں بھاگ جاؤں؟ رسول اللہ نے فرمایا: ہاں، اور میں اس کی عزت کرتا ہوں۔ ابو قتادہ کبھی کبھار دن میں دو بار استعمال کرتے تھے جب رسول اللہ انہیں بتاتا تھا۔ تصدیق کنندہ میں ذکر ہے کہ الموطہ میں حدیث ایک منقطع اور تمام راویوں کے درمیان منقطع ہے، اور البازار نے اس کی زنجیر ابن المنقادر کے ذریعے ابو قتادہ سے منتقل کی۔ {cite:muwatta-maruf-1997 p.537} {cite:muwatta-maruf-1997 p.538}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/abu-qatada-al-ansari|abu qatada al ansari]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/shaar|shaar]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2731 میں موجود ہے۔ {cite:muwatta-maruf-1997 2731} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2731}

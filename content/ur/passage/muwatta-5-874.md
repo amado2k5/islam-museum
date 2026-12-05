@@ -2,10 +2,15 @@
 id: passage/muwatta-5-874
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-5-874.md}
 ---
-## موجز
-مالک کا قول: معتکف اپنے اعتکاف میں مشغول رہتا ہے، وہ تجارت یا دیگر کاموں میں سے کسی کام کی طرف نہ جائے۔ اور معتکف کے لیے کوئی حرج نہیں کہ وہ اپنی زمین کے کام اور گھر والوں کی ضرورت میں سے کچھ کے بارے میں حکم دے، اور اپنے مال کی فروخت کا حکم دے، یا ایسی چیز کا جو اسے خود مشغول نہ کرے، اگر وہ ہلکی ہو، تو کسی کو حکم دے جو اس کے لیے یہ کام کر دے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (867–869) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.421} {cite:muwatta-maruf-1997 p.422}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-05-itikaf|الموطأ، كتاب الاعتكاف]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/itikaf|اعتکاف]]۔
+## خلاصہ
+مالک کے لیے ایک بیان: اعتکاف کی پابندی کرنے والا اپنی اعتکاف میں مصروف ہے اور دوسروں کو اپنی کسی تجارت یا دیگر سرگرمیوں سے روشناس نہیں کراتا۔ اعتکاف والے شخص کو حکم دینا کہ وہ اپنی جائیداد اور خاندان کی فلاح و بہبود کی کچھ ضروریات پوری کرے، اور اپنی دولت کی فروخت کا حکم دے، یا ایسی چیز جو اس سے متعلق نہ ہو اگر وہ کم ہو، اور کسی کو حکم دے کہ وہ اسے کافی کرے۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ روایت مالک ابو مصعب (867–869) سے کی ہے۔ {cite:muwatta-maruf-1997 p.421} {cite:muwatta-maruf-1997 p.422}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-05-itikaf|الموطہ، کتاب اعتکاف]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/itikaf|itikaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 874 میں موجود ہے۔ {cite:muwatta-maruf-1997 874} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 874}

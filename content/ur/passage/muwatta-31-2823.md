@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2823
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2823.md}
 ---
-## موجز
-مالک، الولید بن عبداللہ بن صیاد سے روایت کرتے ہیں کہ المطلب بن عبداللہ بن حنطب المخزومی نے انہیں خبر دی کہ ایک شخص نے نبی سے پوچھا: غیبت کیا ہے؟ آپ نے فرمایا: یہ کہ تم کسی شخص کے بارے میں وہ ذکر کرو جسے وہ سننا ناپسند کرے۔ اس نے کہا: اے اللہ کے رسول، اگر وہ بات سچ ہو؟ آپ نے فرمایا: جب تم جھوٹ کہو تو وہ بہتان ہے۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر کے قول کے مطابق راوی کے نام میں درست «حنطب» ہے نہ کہ «حویطب» جیسا یحییٰ کی روایت میں ہے، اور یہ حدیث العلاء بن عبدالرحمن کی اپنے والد سے، ابو ہریرہ سے روایت میں مسلم وغیرہ کے ہاں موصول ہے۔ {cite:muwatta-maruf-1997 p.585}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/walid-ibn-abdallah-ibn-sayyad|الولید بن عبداللہ بن صیاد]]، و[[person/al-muttalib-ibn-abdallah-ibn-hanatib|المطلب بن عبداللہ بن حنطب]]۔
+## خلاصہ
+مالک نے ولید بن عبداللہ بن سید سے روایت کی ہے کہ المتطالب بن عبداللہ بن حنتاب المخزومی نے انہیں بتایا کہ ایک شخص نے نبی سے پوچھا: غیبت کیا ہے؟ انہوں نے کہا: وہ بات بیان کرنا جو انسان سننا پسند نہیں کرتا۔ انہوں نے کہا: اے رسول اللہ، چاہے وہ سچ ہی کیوں نہ ہو؟ انہوں نے کہا: اگر تم جھوٹ کہو تو یہ بہتان ہے۔ مصدق ابن عبد البر کے بیان کا ذکر کرتا ہے کہ صحیح روایت 'حنب' ہے، نہ کہ 'حویطب' جیسا کہ یحییٰ کی روایت میں ہے، اور حدیث العلاء بن عبدالرحمن کی حدیث سے منسلک ہے جو ان کے والد سے ابو ہریرہ سے آئی ہے، مسلم اور دیگر کے مطابق۔ {cite:muwatta-maruf-1997 p.585}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/walid-ibn-abdallah-ibn-sayyad|walid ibn abdallah ibn sayyad]]، و [[person/al-muttalib-ibn-abdallah-ibn-hanatib|al muttalib ibn abdallah ibn hanatib]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2823 میں موجود ہے۔ {cite:muwatta-maruf-1997 2823} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2823}

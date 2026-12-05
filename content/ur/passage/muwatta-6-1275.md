@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1275
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1275.md}
 ---
-## موجز
-مالک عبداللہ بن ابی بکر بن حزم سے، وہ ابن ابی ملیکہ سے روایت کرتے ہیں کہ عمر بن الخطاب ایک جذامی عورت کے پاس سے گزرے جو بیت اللہ کا طواف کر رہی تھی، تو فرمایا: اے اللہ کی بندی! لوگوں کو تکلیف نہ دو، کاش تم اپنے گھر میں بیٹھ جاتیں، تو وہ بیٹھ گئی۔ اس کے بعد ایک اور شخص اس کے پاس سے گزرا اور کہا: جس نے تمہیں منع کیا تھا وہ مر چکا ہے، اب نکل آؤ۔ اس نے کہا: میں زندگی میں اس کی اطاعت نہ کرتی اور مرنے کے بعد اس کی نافرمانی کروں؟ {cite:muwatta-maruf-1997 p.567}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/abdullah-ibn-ubayd-allah-ibn-abi-mulayka|عبداللہ بن عبید اللہ بن ابی ملیکہ]]، و[[place/mecca|مکہ المکرمہ]]۔ ویُبنی علیه فی ابواب [[practice/tawaf|طواف]]۔
+## خلاصہ
+مالک عبداللہ ابن ابی بکر ابن حزم سے ابن ابی ملیکہ سے روایت کرتے ہیں کہ عمر بن خطاب ایک کوڑھی عورت کے پاس سے گزرا جب وہ گھر کے گرد چکر لگا رہی تھی، اور اس نے کہا، اے اللہ کی بندہ، لوگوں کو نقصان نہ پہنچاؤ۔ کاش تم اپنے گھر میں بیٹھ جاؤ، اور وہ بیٹھ گئی۔ پھر ایک آدمی اس کے پاس سے گزرا اور کہا، 'جس نے تمہیں منع کیا وہ مر چکا ہے، میرے پاس چلی جاؤ۔' اس نے کہا، 'میں زندہ اس کی اطاعت نہیں کروں گی اور نہ ہی مردہ اس کی نافرمانی کروں گی۔' {cite:muwatta-maruf-1997 p.567}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/abdullah-ibn-ubayd-allah-ibn-abi-mulayka|abdullah ibn ubayd allah ibn abi mulayka]]، و [[place/mecca|مکہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/tawaf|tawaf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1275 میں موجود ہے۔ {cite:muwatta-maruf-1997 1275} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1275}

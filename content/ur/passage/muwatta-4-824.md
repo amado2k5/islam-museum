@@ -2,10 +2,15 @@
 id: passage/muwatta-4-824
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-4-824.md}
 ---
-## موجز
-بلاغ جو مالک روایت کرتے ہیں کہ انہیں پہنچا کہ عمر بن الخطاب نے حارث بن ہشام کو پیغام بھیجا: کل عاشورہ کا دن ہے، پس روزہ رکھو اور اپنے گھر والوں کو بھی روزہ رکھنے کا حکم دو۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا، اور عبدالرزاق (7838) اور ابن ابی شیبہ نے مالک کے طریق کے سوا روایت کیا کہ عمر نے عاشورہ کی رات عبدالرحمن بن الحارث کو پیغام بھیجا کہ سحری کرو اور روزے کی حالت میں صبح کرو، تو اس نے روزے کی حالت میں صبح کی۔ {cite:muwatta-maruf-1997 p.403}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-04-siyam|الموطأ، كتاب الصيام]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[person/al-harith-ibn-hisham|الحارث بن ہشام المخزومی]]، و[[person/abd-al-rahman-ibn-al-harith-ibn-hisham|عبدالرحمن بن الحارث بن ہشام]]۔ ویُبنی علیه فی ابواب [[practice/sawm-ashura|صوم عاشورہ]]۔
+## خلاصہ
+ملک کی روایت میں ایک پیغام ہے کہ اس نے سنا کہ عمر بن خطاب نے الحارث بن ہشام کو بھیجا کہ کل عاشورا کا دن ہوگا، اس لیے اس نے روزہ رکھا اور اپنے خاندان کو روزہ رکھنے کا حکم دیا۔ تصدیق کنندہ میں ذکر ہے کہ اس نے یہ روایت مالک، ابو مصعب اور سوید سے کی ہے، اور عبد الرزاق (7838) اور ابن ابی شیبہ نے مالک سے روایت کی، مالک کے علاوہ، کہ عمر نے عاشورا کی رات عبد الرحمن ابن الحارث کے پاس سحری کے لیے بھیجا تھا، اور وہ روزہ رکھنے والا بن گیا، اس لیے وہ روزہ دار بن گیا۔ {cite:muwatta-maruf-1997 p.403}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-04-siyam|الموطا، کتاب روزہ]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[person/al-harith-ibn-hisham|الحارث بن ہشام المخزومی]]، و [[person/abd-al-rahman-ibn-al-harith-ibn-hisham|abd al rahman ibn al harith ibn hisham]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sawm-ashura|sawm ashura]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 824 میں موجود ہے۔ {cite:muwatta-maruf-1997 824} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 824}

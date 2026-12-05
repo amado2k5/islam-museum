@@ -2,10 +2,15 @@
 id: passage/muwatta-23-2221
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-23-2221.md}
 ---
-## موجز
-کہا: اور میں نے مالک کو اس شخص کے بارے میں کہتے سنا جو اپنے تہائی مال میں وصیت کرے، کہے: فلاں کے لیے اتنا، اور فلاں کے لیے اتنا، اپنے مال میں سے مال کا نام لے کر، تو اس کے ورثہ کہیں: یہ تہائی سے زیادہ ہو گیا۔ تو ورثہ کو اختیار ہے: یا تو وصیت والوں کو ان کی وصیتیں دیں اور میت کا سارا مال لے لیں، یا وصیت والوں کے لیے میت کے مال کا ایک تہائی تقسیم کریں اور وہ تہائی ان کے حوالے کر دیں، پس ان کے حقوق اس میں ہوں گے، اگرچہ وہ جتنا بھی پہنچے۔ {cite:muwatta-maruf-1997 p.313}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-23-wasiyya|الموطأ، كتاب الوصية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/wasiyya|وصیت]]۔
+## خلاصہ
+انہوں نے کہا: میں نے مالک کو یہ کہتے سنا کہ کوئی اپنی وصیت کا ایک تہائی حصہ وصیت میں دیتا ہے، کہتا ہے: فلاں اور فلاں کو اور فلاں کو اپنی دولت سے دولت کا نام دیتا ہے، اور اس کے وارث کہتے ہیں: وہ ایک تہائی سے زیادہ ہو گیا ہے۔ وارثوں کو انتخاب دیا جاتا ہے کہ وہ اپنی وصیت وارثوں کو دیں اور مرحوم کی ساری دولت لے لیں، یا مرحوم کی دولت کا ایک تہائی حصہ وارثوں میں تقسیم کریں، اور وہ اسے انہیں دے دیں، اس لیے ان کے حقوق جتنے چاہیں ہوں گے۔ {cite:muwatta-maruf-1997 p.313}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-23-wasiyya|المواطہ، وصیت نامے کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/wasiyya|wasiyya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2221 میں موجود ہے۔ {cite:muwatta-maruf-1997 2221} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2221}

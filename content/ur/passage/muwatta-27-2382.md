@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2382
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2382.md}
 ---
-## موجز
-مالک، یحییٰ بن سعید سے، وہ سلیمان بن یسار سے، وہ ابو واقد اللیثی سے روایت کرتے ہیں کہ ایک شخص شام میں عمر کے پاس آیا اور ذکر کیا کہ اس نے ایک مرد کو اپنی بیوی کے ساتھ پایا ہے، تو عمر نے ابو واقد اللیثی کو اس عورت کے پاس بھیجا کہ اس سے پوچھیں۔ انہوں نے اسے اس کے شوہر کی بات بتائی، اور بتایا کہ اسے اس کے قول پر نہیں پکڑا جائے گا، اور اسے اس طرح کی باتیں سکھانے لگے تاکہ وہ انکار کر دے۔ مگر اس نے انکار کرنے سے انکار کیا اور اعتراف پر قائم رہی، تو عمر نے اس کے بارے میں حکم دیا اور اسے سنگسار کیا گیا۔ {cite:muwatta-maruf-1997 p.385}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/sulayman-ibn-yasar|سلیمان بن یسار]]، و[[person/abu-waqid-al-laythi|ابو واقد اللیثی]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/rajm|رجم]]۔
+## خلاصہ
+مالک نے یحییٰ ابن سعید سے سلیمان ابن یاسر سے ابو وقید اللیثی سے روایت کی کہ ایک آدمی شام کے عمر کے پاس آیا اور بتایا کہ اس نے اپنی بیوی کے ساتھ ایک مرد پایا۔ عمر نے ابو وقید اللیثی کو عورت کے پاس بھیجا تاکہ اس سے پوچھے۔ اس نے اسے اس کے شوہر کا بیان بتایا اور کہا کہ وہ اس کی باتوں پر یقین نہیں کرے گی، اور اسے اسی طرح کی باتیں ہٹانے کی تعلیم دیتا رہا۔ اس نے ہٹانے سے انکار کیا اور اعتراف پر اصرار کیا، تو عمر نے اسے سنگسار کرنے کا حکم دیا۔ {cite:muwatta-maruf-1997 p.385}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/sulayman-ibn-yasar|سلیمان بن یاسر]]، و [[person/abu-waqid-al-laythi|abu waqid al laythi]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/rajm|rajm]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2382 میں موجود ہے۔ {cite:muwatta-maruf-1997 2382} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2382}

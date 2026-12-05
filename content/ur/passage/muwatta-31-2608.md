@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2608
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2608.md}
 ---
-## موجز
-مالک کا قول: عمر بن الخطاب نے نجران اور فدک کے یہودیوں کو جلاوطن کیا۔ رہے خیبر کے یہودی، تو وہ اس حال میں نکلے کہ ان کا پھل اور زمین میں سے کچھ بھی ان کے پاس نہ رہا۔ اور فدک کے یہودیوں کے لیے آدھا پھل اور آدھی زمین تھی، کیونکہ رسول اللہ نے ان سے اسی پر صلح کی تھی؛ پس عمر نے ان کے لیے آدھے پھل اور آدھی زمین کی قیمت سونے، چاندی، اونٹوں، رسیوں اور پالانوں کی صورت میں مقرر کی، پھر وہ قیمت انہیں دی اور انہیں وہاں سے جلاوطن کر دیا۔ {cite:muwatta-maruf-1997 p.471}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]، و[[place/najran|نجران]]، و[[place/fadak|فدک]]، و[[place/khaybar|خیبر]]۔
+## خلاصہ
+مالک نے کہا: عمر ابن خطاب نے نجران اور فدک کے یہودیوں کو نکال دیا۔ جہاں تک خیبر کے یہودیوں کا تعلق ہے، انہوں نے اسے نہ پھل دیا نہ زمین چھوڑی۔ جہاں تک فدک کے یہودیوں کا تعلق ہے، ان کے پاس آدھا پھل اور آدھا زمین تھی، کیونکہ اس میں رسول اللہ ان کے جائز مالک تھے۔ عمر نے انہیں آدھا پھل اور آدھی زمین سونے، کاغذ، اونٹ، رسیوں اور نیزوں کی قیمت کے طور پر دی، پھر انہیں قیمت دے کر وہاں سے نکال دیا۔ {cite:muwatta-maruf-1997 p.471}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]، و [[place/najran|نجران]]، و [[place/fadak|فادک]]، و [[place/khaybar|خیبر]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2608 میں موجود ہے۔ {cite:muwatta-maruf-1997 2608} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2608}

@@ -2,10 +2,15 @@
 id: passage/muwatta-28-2442
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-28-2442.md}
 ---
-## موجز
-مالک، ثور بن زید الدیلی سے روایت کرتے ہیں کہ عمر بن الخطاب نے اس شخص کے بارے میں مشورہ کیا جو شراب پیے، تو علی بن ابی طالب نے ان سے کہا: ہماری رائے ہے کہ اسے اسی کوڑے لگائے جائیں، کیونکہ جب وہ پیتا ہے تو نشہ کرتا ہے، اور جب نشہ کرتا ہے تو بکواس کرتا ہے، اور جب بکواس کرتا ہے تو تہمت لگاتا ہے۔ پس عمر نے شراب میں اسی کوڑے لگائے۔ {cite:muwatta-maruf-1997 p.409}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-28-ashriba|الموطأ، كتاب الأشربة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/thawr-ibn-zayd-al-daili|ثور بن زید الدیلی]]، و[[person/ali-ibn-abi-talib|علی بن ابی طالب]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/hadd|حد]]، و[[concept/khamr|شراب]]۔
+## خلاصہ
+مالک ثاور بن زید الدلی سے روایت کرتے ہیں کہ عمر بن خطاب نے شراب کے بارے میں مشورہ کیا جو انسان کو پینا چاہیے، اور علی ابن ابی طالب نے ان سے کہا: ہم سمجھتے ہیں کہ تم اسے اسی کوڑے مارو، کیونکہ اگر وہ نشے میں پیتا ہے، اگر شراب پیتا ہے تو جھوٹا ہے، اور اگر وہ بدنام کرتا ہے۔ عمر کو شراب میں اسی کوڑے مارے گئے۔ {cite:muwatta-maruf-1997 p.409}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-28-ashriba|المواطہ، کتاب مشروبات]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/thawr-ibn-zayd-al-daili|thawr ibn zayd al daili]]، و [[person/ali-ibn-abi-talib|علی ابن ابی طالب]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/hadd|hadd]]، و [[concept/khamr|الکحل]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ اس کے ریکارڈز 2442 میں موجود ہے۔ {cite:muwatta-maruf-1997 2442} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2442}

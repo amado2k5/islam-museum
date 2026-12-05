@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1294
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1294.md}
 ---
-## موجز
-مالک کوفہ کے ایک شخص سے روایت کرتے ہیں کہ عمر بن الخطاب نے اس لشکر کے عامل کو لکھا جو انہوں نے بھیجا تھا، کہ ان میں سے کچھ لوگ ایک کافر کا پیچھا کر رہے ہیں، یہاں تک کہ وہ پہاڑ میں چھپ گیا اور رک گیا، تو ایک شخص نے اس سے کہا: ڈرو نہیں، پھر جب اس نے اسے پا لیا تو قتل کر دیا۔ عمر نے قسم کھائی کہ وہ اس طرح کرنے والے کسی بھی شخص کی جگہ نہیں جانتے مگر یہ کہ اس کی گردن اڑا دیں۔ یحییٰ کہتے ہیں: میں نے مالک کو کہتے سنا: یہ حدیث متفق علیہ نہیں، اور اس پر عمل بھی نہیں۔ {cite:muwatta-maruf-1997 p.578}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/aman|امان]]، و[[practice/jihad|جہاد]]۔
+## خلاصہ
+مالک نے کوفہ کے ایک شخص سے روایت کی کہ عمر بن خطاب نے ایک فوجی کمانڈر کو خط لکھا جو اس نے بھیجا تھا کہ ان میں سے کچھ علاج کی تلاش میں ہیں۔ جب وہ پہاڑ سے ٹیک لگا کر انکار کر گیا تو اس نے کہا، 'انسان نہیں ڈرتا۔' اگر وہ اسے دیکھ لے تو اسے مار ڈالے گا۔ عمر نے قسم کھائی کہ اسے کسی جگہ کا علم نہیں تھا سوائے اس کے کہ اس کی گردن پر وار کیا جائے۔ یحییٰ نے کہا: میں نے مالک کو یہ کہتے سنا کہ یہ حدیث متفق نہیں ہے اور اس پر عمل نہیں کیا جاتا۔ {cite:muwatta-maruf-1997 p.578}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/aman|aman]]، و [[practice/jihad|jihad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1294 میں موجود ہے۔ {cite:muwatta-maruf-1997 1294} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1294}

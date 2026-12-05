@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1167
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1167.md}
 ---
-## موجز
-عمرہ بنت عبدالرحمن روایت کرتی ہیں کہ انہوں نے عائشہ کو کہتے سنا کہ وہ رسول اللہ کے ساتھ ذی القعدہ کی پانچ راتیں باقی رہتے نکلے، اور وہ حج ہی سمجھتے تھے۔ جب وہ مکہ کے قریب پہنچے تو آپ نے حکم دیا کہ جس کے ساتھ ہدی نہ ہو وہ طواف و سعی کے بعد حلال ہو جائے، تو یوم النحر کو ان کے پاس گائے کا گوشت آیا۔ یحییٰ بن سعید کہتے ہیں کہ انہوں نے یہ بات قاسم بن محمد سے ذکر کی تو انہوں نے کہا: وہ حدیث کو اس کی صحیح صورت میں لائی ہیں۔ {cite:muwatta-maruf-1997 p.527}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/aisha|عائشہ بنت ابی بکر]]، و[[person/amra-bint-abd-al-rahman|عمرہ بنت عبدالرحمن]]، و[[person/al-qasim-ibn-muhammad|قاسم بن محمد]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]۔ ویُبنی علیه فی ابواب [[practice/ihram|احرام]]، و[[practice/tawaf|طواف]]، و[[practice/sai|سعی]]، و[[practice/hady|ہدی]]۔
+## خلاصہ
+عمرہ بنت عبدالرحمن روایت کرتی ہیں کہ انہوں نے عائشہ کو کہتے سنا کہ وہ رسول اللہ کے ساتھ ذو القعدہ میں پانچ راتیں باہر گئے تھے، اور انہوں نے صرف یہ دیکھا کہ یہ حج تھا۔ جب وہ مکہ کے قریب پہنچے تو انہوں نے جن کے پاس قربانی کا جانور نہیں تھا کہ اگر وہ طواف اور صاعی کریں تو حج کریں، اور قربانی کے دن وہ گوشت لے کر ان کے پاس داخل ہوئے۔ یحییٰ ابن سعید کہتے ہیں کہ انہوں نے یہ بات قاسم بن محمد سے بتائی، جس نے کہا کہ وہ حدیث اس کے اپنے طریقے سے لائی تھی۔ {cite:muwatta-maruf-1997 p.527}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/aisha|عائشہ بنت ابی بکر]]، و [[person/amra-bint-abd-al-rahman|amra bint abd al rahman]]، و [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/ihram|ihram]]، و [[practice/tawaf|tawaf]]، و [[practice/sai|sai]]، و [[practice/hady|hady]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1167 میں موجود ہے۔ {cite:muwatta-maruf-1997 1167} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1167}

@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2399
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2399.md}
 ---
-## موجز
-مالک، ابو الرجال محمد بن عبدالرحمن سے، وہ اپنی والدہ عمرہ بنت عبدالرحمن سے روایت کرتے ہیں کہ عمر بن الخطاب کے زمانے میں دو آدمی آپس میں گالی گلوچ کر رہے تھے، تو ایک نے کہا: خدا کی قسم، میرا باپ زانی نہیں اور میری ماں زانیہ نہیں۔ عمر نے مشورہ کیا، تو ایک کہنے والے نے کہا: اس نے اس کے باپ اور ماں کی تعریف کی، اور دوسروں نے کہا: اس کے باپ اور ماں کی تعریف کچھ اور تھی، ہماری رائے ہے کہ اسے حد لگائی جائے۔ پس عمر نے اسے اسی کوڑے لگائے۔ {cite:muwatta-maruf-1997 p.392}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/muhammad-ibn-abd-al-rahman-ibn-haritha|محمد بن عبدالرحمن بن حارثہ]]، و[[person/amra-bint-abd-al-rahman|عمرہ بنت عبدالرحمن]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/qadhf|قذف]]۔
+## خلاصہ
+مالک ابو الرجل محمد بن عبدالرحمن سے اپنی والدہ عمرہ بنت عبدالرحمن سے روایت کرتے ہیں کہ عمر بن خطاب کے زمانے میں دو مرد فرمانبردار ہو گئے۔ ان میں سے ایک نے کہا: اللہ کی قسم، نہ میرے والد اور نہ میری والدہ ہیں۔ عمر نے مشورہ کیا، اور کچھ نے کہا: انہوں نے اپنے والد اور والدہ کی تعریف کی، جبکہ دوسروں نے کہا: اس کے والد اور والدہ کی تعریف اس کے علاوہ بھی تھی۔ ہم دیکھتے ہیں کہ اسے سزا دی جانی چاہیے، اس لیے عمر نے اسے اسی دن تک کوڑے مارے۔ {cite:muwatta-maruf-1997 p.392}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/muhammad-ibn-abd-al-rahman-ibn-haritha|muhammad ibn abd al rahman ibn haritha]]، و [[person/amra-bint-abd-al-rahman|amra bint abd al rahman]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qadhf|qadhf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2399 میں موجود ہے۔ {cite:muwatta-maruf-1997 2399} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2399}

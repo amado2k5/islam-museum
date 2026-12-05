@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2329
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2329.md}
 ---
-## موجز
-مالک کا قول: کتابت میں بھائی اولاد کی مانند ہیں، جب وہ سب ایک ہی کتابت پر مکاتب بنائے گئے ہوں، اور ان میں سے کسی کی کوئی اولاد نہ ہو جو ان پر مکاتب بنائی گئی ہو یا کتابت میں پیدا ہوئی ہو؛ تو بھائی ایک دوسرے کے وارث ہوں گے۔ اور اگر ان میں سے کسی کی اولاد ہو جو کتابت میں پیدا ہوئی یا ان پر مکاتب بنائی گئی، پھر ان میں سے ایک مر جائے اور مال چھوڑے، تو ان کی تمام کتابت ادا کی جائے گی اور وہ آزاد ہو جائیں گے، اور اس کے بعد بچ جانے والا مال اس کی اولاد کا ہوگا، اس کے بھائیوں کا نہیں۔ {cite:muwatta-maruf-1997 p.359} {cite:muwatta-maruf-1997 p.360}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]۔
+## خلاصہ
+مالک نے فرمایا: لکھنے والے بھائی بچوں کی طرح ہیں؛ اگر سب ایک ہاتھ لکھیں، اور ان میں سے کسی کے پاس کوئی بچہ نہ ہو جسے لکھنا ہو یا اس میں کوئی بچہ لکھا ہو، تو بھائی وارث بنتے ہیں۔ اگر ان میں سے کسی کے پاس اپنی تحریر میں یا کوئی بچہ لکھا ہو، تو ان میں سے ایک مرتا ہے اور پیسے چھوڑ جاتا ہے، ان کی تمام تحریری ذمہ داریاں ادا ہو جاتی ہیں اور وہ آزاد ہو جاتے ہیں، اور اس کے بعد اضافی دولت بچے کو جاتی ہے نہ کہ اس کے بھائیوں کو۔ {cite:muwatta-maruf-1997 p.359} {cite:muwatta-maruf-1997 p.360}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2329 میں موجود ہے۔ {cite:muwatta-maruf-1997 2329} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2329}

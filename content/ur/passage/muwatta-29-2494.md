@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2494
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-29-2494.md}
 ---
-## موجز
-یحییٰ کہتے ہیں: مالک سے آنکھ کے شتر ⁦(کجی)⁩ اور حجاج ⁦(ناک اور آنکھ کے درمیان کی ہڈی کی چوٹ)⁩ کے بارے میں پوچھا گیا؟ تو انہوں نے کہا: اس میں اجتہاد کے سوا کچھ نہیں، الا یہ کہ آنکھ کی بینائی کم ہو جائے تو اس کی بینائی کی کمی کے حساب سے دیت ہوگی۔ {cite:muwatta-maruf-1997 p.427}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-29-uqul|الموطأ، كتاب العقول]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/diya|دیت]]۔
+## خلاصہ
+یحییٰ نے فرمایا: مالک سے آنکھوں پر پٹی اور آنکھ کے زائرین کے بارے میں پوچھا گیا؟ انہوں نے فرمایا: اس میں صرف اجتهاد ⁦(آزاد دلیل)⁩ ہے، جب تک کہ بینائی کمزور نہ ہو تاکہ وہ آنکھ کی بینائی کی کمی کے تناسب میں ہو۔ {cite:muwatta-maruf-1997 p.427}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-29-uqul|المواطہ، ذہنوں کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/diya|diya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2494 میں موجود ہے۔ {cite:muwatta-maruf-1997 2494} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2494}

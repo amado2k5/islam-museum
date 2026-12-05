@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2699
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2699.md}
 ---
-## موجز
-مالک، یحییٰ بن سعید سے روایت کرتے ہیں کہ انہوں نے قاسم بن محمد کو کہتے سنا: ایک شخص ابن عباس کے پاس آیا اور کہا: میرا ایک یتیم ہے اور اس کے اونٹ ہیں، کیا میں اس کے اونٹوں کا دودھ پی سکتا ہوں؟ ابن عباس نے کہا: اگر تم اس کے اونٹوں کی گمشدہ چیز کی تلاش میں ہو، اور ان کے خارش زدہ اونٹوں کو تیل ملو، ان کے حوض کی صفائی کرو، اور جس دن وہ پانی پر آئیں انہیں پانی پلاؤ، تو پھر دودھ پیو، لیکن ان کی نسل کو نقصان نہ پہنچاؤ اور دودھ دوہنے میں حد سے زیادہ نہ کرو۔ {cite:muwatta-maruf-1997 p.523} {cite:muwatta-maruf-1997 p.524}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/al-qasim-ibn-muhammad|قاسم بن محمد]]، و[[person/abdallah-ibn-abbas|عبداللہ بن عباس]]۔ ویُبنی علیه فی ابواب [[concept/taam|طعام]]۔
+## خلاصہ
+مالک یحییٰ ابن سعید سے روایت کرتے ہیں کہ انہوں نے قاسم بن محمد کو کہتے سنا: ایک شخص ابن عباس کے پاس آیا اور کہا: میرے پاس یتیم ہے اور اس کے پاس اونٹ ہیں؛ کیا میں اس کے اونٹوں کے دودھ سے پیوں؟ ابن عباس نے فرمایا: اگر تم گمشدہ اونٹوں کی خواہش رکھتے ہو تو ان کے زخموں کا لطف اٹھاؤ، ان کے تالاب میں بیٹھو، اور واپس آنے والے دن پانی دو، پھر بغیر اولاد کو نقصان پہنچائے پیو، اور نہ ہی دودھ دینے سے منع کرو۔ {cite:muwatta-maruf-1997 p.523} {cite:muwatta-maruf-1997 p.524}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و [[person/abdallah-ibn-abbas|abdallah ibn abbas]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/taam|taam]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2699 میں موجود ہے۔ {cite:muwatta-maruf-1997 2699} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2699}

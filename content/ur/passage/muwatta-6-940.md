@@ -2,10 +2,15 @@
 id: passage/muwatta-6-940
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-940.md}
 ---
-## موجز
-مالک کا قول: محرم جماعت کی مسجدوں میں اہلال میں اپنی آواز بلند نہ کرے، تاکہ وہ خود اور اس کے پاس والے سنیں، سوائے مسجد حرام اور مسجد منیٰ کے، کیونکہ ان دونوں میں وہ آواز بلند کرے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1073) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.450}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[building/masjid-al-haram|المسجد الحرام]]، و[[place/mina|منیٰ]]۔ ویُبنی علیه فی ابواب [[concept/talbiya|تلبیہ]]۔
+## خلاصہ
+مالک کا بیان: احرام میں حاجی کو ہلال کے دوران اپنی آواز بلند نہیں کرنی چاہیے تاکہ وہ خود کو اور اپنے آس پاس کے لوگوں کو سن سکے، سوائے مسجد مقدس اور مسجد مینا کے، جہاں اسے اپنی آواز بلند کرنی چاہیے۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ روایت ملک ابو مصعب (1073) سے سنائی ہے۔ {cite:muwatta-maruf-1997 p.450}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[building/masjid-al-haram|گرینڈ مسجد]]، و [[place/mina|مونا]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/talbiya|talbiya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 940 میں موجود ہے۔ {cite:muwatta-maruf-1997 940} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 940}

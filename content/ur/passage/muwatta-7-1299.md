@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1299
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-7-1299.md}
 ---
-## موجز
-مالک نافع سے، وہ عبداللہ بن عمر سے روایت کرتے ہیں کہ رسول اللہ نے نجد کی طرف ایک سریہ بھیجا جس میں عبداللہ بن عمر بھی تھے، تو انہوں نے بہت سے اونٹ غنیمت میں لیے، پس ان کا حصہ بارہ اونٹ یا گیارہ اونٹ ہوا، اور انہیں ہر ایک کو ایک اونٹ بطور نفل دیا گیا۔ محقق ذکر کرتے ہیں کہ یحییٰ کو دونوں عددوں میں شک ہوا، اور ابن عبدالبر کے نزدیک درست بارہ ہے بغیر شک کے، اور مالک اس شک میں منفرد ہیں۔ {cite:muwatta-maruf-1997 p.580}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-07-jihad|الموطأ، كتاب الجهاد]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و[[person/nafi-al-madani|نافع المدنی]]، و[[place/najd|نجد]]۔ ویُبنی علیه فی ابواب [[concept/ghanima|غنیمت]]، و[[practice/jihad|جہاد]]۔
+## خلاصہ
+مالک نے عبداللہ ابن عمر سے نافع سے روایت کی ہے کہ رسول اللہ نے عبداللہ ابن عمر کے ساتھ نجد کے سامنے ایک دستہ بھیجا، اور انہوں نے بہت سے اونٹ پکڑے، تو ان کا حصہ بارہ اونٹ یا گیارہ اونٹ تھا، اور وہ ایک اونٹ کو بھاگ گئے۔ محقق ذکر کرتا ہے کہ یحییٰ کو دونوں نمبروں پر شک تھا، اور ابن عبد البار نے صحیح تعداد کو بارہ سمجھا، اور مالک ہی واحد شخص تھا جسے شک تھا۔ {cite:muwatta-maruf-1997 p.580}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-07-jihad|الموطا، کتاب جہاد]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-umar|عبداللہ بن عمر بن الخطاب]]، و [[person/nafi-al-madani|نفعہ المدانی]]، و [[place/najd|najd]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/ghanima|ghanima]]، و [[practice/jihad|jihad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1299 میں موجود ہے۔ {cite:muwatta-maruf-1997 1299} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1299}

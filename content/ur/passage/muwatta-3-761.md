@@ -2,10 +2,15 @@
 id: passage/muwatta-3-761
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-761.md}
 ---
-## موجز
-مالک کا قول: سنت یہ گزری ہے کہ اہلِ کتاب کی عورتوں اور ان کے بچوں پر جزیہ نہیں، اور جزیہ صرف ان مردوں سے لیا جائے گا جو بالغ ہو چکے ہوں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.376}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[group/ahl-al-kitab|اہلِ کتاب]]۔ ویُبنی علیه فی ابواب [[concept/jizya|جزیہ]]۔
+## خلاصہ
+مالک کو ایک بیان: سنت منظور ہو چکی ہے جس میں کہا گیا ہے کہ کتاب کی عورتوں یا ان کے بچوں کے لیے جزیہ نہیں دی جاتی، اور جزیہ صرف ان مردوں سے لی جاتی ہے جو بلوغت کو پہنچ چکے ہوں۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ ملک ابو مصعب سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.376}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[group/ahl-al-kitab|ahl al kitab]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/jizya|جزیہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 761 میں موجود ہے۔ {cite:muwatta-maruf-1997 761} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 761}

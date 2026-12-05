@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1024
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1024.md}
 ---
-## موجز
-یحییٰ، مالک سے روایت کرتے ہیں: اس شخص کے بارے میں جو شکار کو مارے اور اس پر فیصلہ کیا جائے، سب سے بہتر بات جو سنی گئی یہ ہے کہ جو شکار اس نے مارا اس کی قیمت کھانے کے حساب سے لگائی جائے، پھر ہر مسکین کو ایک مد کھلایا جائے، یا ہر مد کے بدلے ایک دن روزہ رکھا جائے، اور دیکھا جائے کہ مساکین کتنے ہیں: اگر دس ہوں تو دس دن روزے رکھے، اور اگر بیس ہوں تو بیس دن، جتنے بھی ہوں، اور اگر وہ ساٹھ مسکین سے زیادہ ہوں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب (1158) نے روایت کیا۔ {cite:muwatta-maruf-1997 p.478}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/kaffara|کفارہ]]، و[[practice/ihram|احرام]]۔
+## خلاصہ
+یحییٰ نے مالک سے ایک کہاوت سنائی: جو شکار شکار کرتا ہے اور اس کا فیصلہ کرتا ہے اس کے بارے میں سب سے اچھی بات یہ ہے کہ وہ کھڑا ہو کر اس کی قیمت پر غور کرے، ہر غریب کو ایک مید کھلائے یا ہر مید کی جگہ ایک دن کے لیے روزہ رکھے، اور غریبوں کی تعداد چیک کرے۔ اگر دس ہوں تو دس دن روزہ رکھتا ہے؛ اگر بیس دن روزہ رکھتا ہے تو ان کی تعداد کافی نہیں؛ اور اگر وہ ساٹھ سے زیادہ غریب ہوں۔ مصدق نے ذکر کیا ہے کہ اس نے یہ واقعہ مالک ابو مصعب (1158) سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.478}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/kaffara|kaffara]]، و [[practice/ihram|ihram]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1024 میں موجود ہے۔ {cite:muwatta-maruf-1997 1024} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1024}

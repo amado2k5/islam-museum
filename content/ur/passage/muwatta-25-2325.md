@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2325
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2325.md}
 ---
-## موجز
-مالک کا قول: اس مکاتب کے بارے میں جو شدید بیمار ہو گیا اور اپنی ساری قسطیں اپنے آقا کو دینا چاہے تاکہ اس کے آزاد ورثہ اس سے وراثت پائیں، اور اس کی کتابت میں کوئی بیٹا نہ ہو: یہ اس کے لیے جائز ہے، کیونکہ اس سے اس کی حرمت مکمل ہو جاتی ہے، اور اس کی گواہی، اور لوگوں کے قرضوں کا اقرار، اور اس کی وصیت جائز ہو جاتی ہے۔ اور اس کے آقا کو یہ حق نہیں کہ انکار کرے یہ کہہ کر کہ وہ اپنا مال لے کر بھاگ گیا۔ {cite:muwatta-maruf-1997 p.358} {cite:muwatta-maruf-1997 p.359}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]۔
+## خلاصہ
+مالک نے مکتب میں کہا کہ وہ شدید بیمار ہو گیا اور اپنے تمام ستارے اپنے مالک کو دینا چاہتا تھا تاکہ وہ اس سے آزاد وارث بن سکے، اور اس کی تحریر میں کوئی اولاد نہیں تھی: یہ اس کے لیے جائز ہے کیونکہ اس سے اس کی حرمت مکمل ہوگی، اور اس کی گواہی اور لوگوں کے قرضوں اور وصیت کا اعتراف جائز ہوگا۔ اس کے مالک یہ انکار نہیں کر سکتے کہ وہ اپنی دولت لے کر مجھ سے بھاگ گیا۔ {cite:muwatta-maruf-1997 p.358} {cite:muwatta-maruf-1997 p.359}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2325 میں موجود ہے۔ {cite:muwatta-maruf-1997 2325} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2325}

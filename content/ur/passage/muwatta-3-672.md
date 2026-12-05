@@ -2,10 +2,15 @@
 id: passage/muwatta-3-672
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-672.md}
 ---
-## موجز
-مالک کا قول: وہ بات جس میں ہمارے ہاں اختلاف نہیں اور جو اہل علم کو کہتے سنا کہ رکاز وہ دفینہ ہے جو زمانہ جاہلیت کے دفن میں سے ملے، جب تک وہ مال خرچ کر کے اور بڑی محنت اور مشقت کر کے نہ نکالا گیا ہو؛ رہا وہ جو مال خرچ کر کے اور بڑی محنت کر کے ڈھونڈا گیا، کبھی پایا گیا کبھی نہ پایا گیا، تو وہ رکاز نہیں۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.340}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/rikaz|رکاز]]، و[[concept/khums|خمس]]۔
+## خلاصہ
+مالک کا بیان: وہ معاملہ جس پر ہمارے درمیان کوئی اختلاف نہیں، اور جو علماء نے سنا ہے وہ یہ ہے کہ 'رکاز' صرف وہ تدفین ہے جو قبل از اسلام دفن سے موجود ہو، سوائے اس کے کہ اس سے پیسے کے لیے درخواست کی گئی ہو اور اس کے لیے نہ اخراجات درکار ہوں، نہ بڑے کام کے لیے، نہ رسد کی ضرورت ہو۔ جہاں تک پیسے سے طلب کیا گیا اور ایک بڑا کام ایک بار کیا گیا، اور ایک بار غلطی کی، اسے 'رکاز' نہیں سمجھا جاتا۔ محقق کا ذکر ہے کہ اس نے یہ ملک ابو مصعب سے روایت کی ہے۔ {cite:muwatta-maruf-1997 p.340}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/rikaz|rikaz]]، و [[concept/khums|khums]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 672 میں موجود ہے۔ {cite:muwatta-maruf-1997 672} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 672}

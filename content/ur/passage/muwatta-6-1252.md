@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1252
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-6-1252.md}
 ---
-## موجز
-مالک عطاء بن عبداللہ الخراسانی سے روایت کرتے ہیں کہ کوفہ کے بازار البرم میں ایک شیخ نے ان سے بیان کیا، وہ کعب بن عجرہ سے روایت کرتے ہیں کہ انہوں نے کہا: رسول اللہ میرے پاس آئے جب میں اپنے ساتھیوں کی ہانڈی کے نیچے پھونک مار رہا تھا، اور میرا سر اور داڑھی جوؤں سے بھر گئے تھے۔ آپ نے میری پیشانی پکڑی اور فرمایا: یہ بال منڈوا دو، اور تین دن کے روزے رکھو، یا چھ مسکینوں کو کھانا کھلاؤ، آپ کو معلوم تھا کہ میرے پاس قربانی کے لیے کچھ نہیں۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر کے نزدیک یہ قول کہ شیخ عبدالرحمن بن ابی لیلیٰ ہیں، بعید ہے۔ {cite:muwatta-maruf-1997 p.557}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-06-hajj|الموطأ، كتاب الحج]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/ata-al-khurasani|عطاء الخراسانی]]، و[[person/kab-ibn-ujra|کعب بن عجرہ]]، و[[person/abd-al-rahman-ibn-abi-layla|عبدالرحمن بن ابی لیلیٰ]]۔ ویُبنی علیه فی ابواب [[practice/halq|حلق]]، و[[concept/kaffara|کفارہ]]۔
+## خلاصہ
+مالک عطای ابن عبداللہ الخراسانی سے روایت کرتے ہیں کہ کوفہ کے سوق البرم کے ایک شیخ نے انہیں کعب ابن عمرہ سے روایت کی کہ انہوں نے کہا: رسول اللہ میرے پاس آئے اور میرے ساتھیوں کے لیے برتن کے نیچے پھونک پھونک مارے، میرا سر اور داڑھی جوؤں سے بھری ہوئی تھی۔ انہوں نے میرا ماتھا پکڑ کر کہا، 'یہ بال منڈوا لو، تین دن روزہ رکھو، یا چھ غریبوں کو کھلا دو'، جانتے ہوئے کہ اس کے پاس چڑھنے کے لیے کچھ نہیں۔ تصدیق کنندہ میں ذکر ہے کہ ابن عبد البر نے ان لوگوں کے دعوے کو غیر حقیقی سمجھا جو کہتے تھے کہ شیخ عبد الرحمن بن ابی لیلیٰ ہے۔ {cite:muwatta-maruf-1997 p.557}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-06-hajj|الموطا، کتاب حج]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/ata-al-khurasani|عطاۃ الخراسانی]]، و [[person/kab-ibn-ujra|کعب ابن عجرہ]]، و [[person/abd-al-rahman-ibn-abi-layla|abd al rahman ibn abi layla]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/halq|halq]]، و [[concept/kaffara|kaffara]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 1252 میں موجود ہے۔ {cite:muwatta-maruf-1997 1252} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1252}

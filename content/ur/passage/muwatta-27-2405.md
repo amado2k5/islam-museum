@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2405
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2405.md}
 ---
-## موجز
-مالک، ربیعہ بن ابی عبدالرحمن سے روایت کرتے ہیں کہ عمر بن الخطاب نے ایک شخص سے کہا جو سفر میں اپنی بیوی کی لونڈی اپنے ساتھ لے گیا تھا اور اس سے صحبت کی، تو اس کی بیوی کو غیرت آئی اور اس نے یہ بات عمر سے ذکر کی۔ آدمی نے کہا: اس نے یہ لونڈی مجھے ہبہ کی تھی۔ عمر نے کہا: یا تو گواہ لاؤ یا میں تمہیں پتھروں سے مار دوں گا۔ پس اس کی بیوی نے اعتراف کیا کہ اس نے وہ لونڈی اسے ہبہ کی تھی۔ {cite:muwatta-maruf-1997 p.393}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/rabiah-ibn-abi-abd-al-rahman|ربیعہ بن ابی عبدالرحمن]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/hadd|حد]]۔
+## خلاصہ
+مالک نے ربیع ابن ابی عبدالرحمن سے روایت کی ہے کہ عمر بن خطاب نے ایک آدمی سے کہا جس نے اپنی بیوی کے ساتھ ایک غلام لڑکی کو سفر پر لے جا کر مارا۔ اس کی بیوی کو حسد ہوا اور اس نے عمر سے یہ بات بتائی۔ اس آدمی نے کہا: تم نے یہ مجھے تحفے میں دیا۔ عمر نے کہا: کیا تم مجھے ثبوت دو گے یا تم پر پتھر پھینکیں گے؟ اس کی بیوی نے اعتراف کیا کہ اس نے اسے تحفے میں دیا تھا۔ {cite:muwatta-maruf-1997 p.393}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/rabiah-ibn-abi-abd-al-rahman|rabiah ibn abi abd al rahman]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/hadd|hadd]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2405 میں موجود ہے۔ {cite:muwatta-maruf-1997 2405} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2405}
