@@ -2,10 +2,15 @@
 id: passage/muwatta-1-333
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-333.md}
 ---
-## موجز
-ایک اثر جو مالک یحییٰ بن سعید سے روایت کرتے ہیں، باب الوتر بعد الفجر میں: عبادہ بن الصامت ایک قوم کی امامت کرتے تھے، ایک دن صبح کی نماز کے لیے نکلے تو مؤذن نے اقامت کہہ دی، تو عبادہ نے اسے روک دیا یہاں تک کہ انہوں نے وتر پڑھ لیا، پھر ان لوگوں کو صبح کی نماز پڑھائی۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور محمد بن الحسن نے روایت کیا۔ {cite:muwatta-maruf-1997 p.185}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/ubada-ibn-al-samit|عبادہ بن الصامت]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک نے یحییٰ ابن سعید کی روایت میں وتر کے بعد کے باب میں کہا: عبادة بن السامت نے لوگوں کے ایک گروہ کی قیادت کی، اور ایک دن وہ صبح تک باہر نکلا، اور مؤذن نے نماز کی قیادت کی۔ عبادة نے انہیں وتر تک خاموش رکھا، پھر فجر کی نماز میں ان کی قیادت کی۔ تصدیق کنندہ میں ذکر ہے کہ انہوں نے یہ قصہ مالک، ابو مصعب اور محمد ابن الحسن سے روایت کی۔ {cite:muwatta-maruf-1997 p.185}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/ubada-ibn-al-samit|عبادة ابن السامت]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,333 ہے۔ {cite:muwatta-maruf-1997 1.333} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.333}

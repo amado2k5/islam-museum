@@ -2,10 +2,15 @@
 id: passage/muwatta-1-161
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-161.md}
 ---
-## موجز
-ہشام بن عروہ سے، وہ اپنے والد سے مالک کا روایت کردہ اثر، باب المستحاضۃ میں: مستحاضہ پر صرف یہ ہے کہ وہ ایک بار غسل کرے، پھر اس کے بعد ہر نماز کے لیے وضو کرے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور محمد بن الحسن نے روایت کیا۔ {cite:muwatta-maruf-1997 p.108}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/urwa-ibn-al-zubayr|عروہ بن الزبیر]]، و[[person/hisham-ibn-urwa|ہشام بن عروہ]]۔ ویُبنی علیه فی ابواب [[concept/hayd|الحیض]]۔
+## خلاصہ
+ملک کی روایت ہشام بن اروہ سے ان کے والد کی طرف سے، استہدہ کے باب میں: ایک غسل ⁦(غسل)⁩ ادا کرنا اور پھر ہر نماز کے بعد وضو کرنے کا فرض۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ روایت مالک، ابو مضرب، سوید، اور محمد بن الحسن سے کی۔ {cite:muwatta-maruf-1997 p.108}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/urwa-ibn-al-zubayr|اروہ ابن الزبیر]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/hayd|hayd]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,161 ہے۔ {cite:muwatta-maruf-1997 1.161} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.161}

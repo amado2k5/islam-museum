@@ -2,10 +2,15 @@
 id: passage/muwatta-1-136
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-136.md}
 ---
-## موجز
-باب التیمم میں مالک کا فتویٰ: ان سے ایک ایسے شخص کے بارے میں پوچھا گیا جس نے تیمم کیا، کیا وہ اپنے ساتھیوں کی امامت کرے جب وہ وضو سے ہوں؟ تو انہوں نے کہا: ان کی امامت کوئی اور کرے تو یہ ان کے نزدیک زیادہ پسندیدہ ہے، اور اگر وہ خود امامت کرے تو اس میں کوئی حرج نہیں سمجھتے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.100}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/tayammum|التیمم]]۔
+## خلاصہ
+مالک کے لیے تیمام کے بارے میں فتویٰ: ان سے پوچھا گیا کہ وہ شخص اپنے ساتھیوں کو وضو کی حالت میں تیمام میں لے جاتا ہے؟ انہوں نے کہا: اگر کوئی اور ان کی قیادت کرے تو ان کے لیے زیادہ محبوب ہے، اور اگر وہ ان کی ماں بھی ہوتے تو وہ اس میں کوئی نقصان نہیں دیکھتے۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ واقعہ مالک، ابو مصعب اور سوید سے روایت کی۔ {cite:muwatta-maruf-1997 p.100}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tayammum|tayammum]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,136 ہے۔ {cite:muwatta-maruf-1997 1.136} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.136}

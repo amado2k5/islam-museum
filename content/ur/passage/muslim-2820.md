@@ -2,10 +2,15 @@
 id: passage/muslim-2820
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-2820.md}
 ---
-## موجز
-صحیح مسلم کے کتاب صلاۃ المسافرین میں مغیرہ بن شعبہ کی روایت: نبی کا رات کا قیام یہاں تک کہ آپ کے قدم پھول جاتے، اور آپ کا جواب: «کیا میں شکر گزار بندہ نہ بنوں؟» — عبادت کی اصل شکر ہے، نہ کہ مغفرت حاصل کرنے کا ذریعہ۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/al-mughira-ibn-shuba|مغیرہ بن شعبہ]]، و[[concept/zuhd|الزہد]]۔
+## خلاصہ
+کتاب مسافر نماز / صحیح مسلم میں المغیرہ ابن شبہہ کی روایت؛ نبی کی نماز جب تک ان کے پاؤں پھول نہ جائیں، اور ان کا جواب ہے، "کیا مجھے شکر گزار خادم نہیں ہونا چاہیے؟" — عبادت کا اصل جوہر شکرگزاری ہے، معافی مانگنا نہیں۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/al-mughira-ibn-shuba|المغیرہ ابن شعبہ]]، و [[concept/zuhd|ریاضت]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-muslim|صحیح مسلم]]، اور اس کا حوالہ ان کے ریکارڈز 2820 میں موجود ہے۔ {cite:sahih-muslim 2820} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-muslim 2820} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-muslim 2820}

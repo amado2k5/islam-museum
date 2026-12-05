@@ -2,10 +2,15 @@
 id: passage/muwatta-1-139
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-139.md}
 ---
-## موجز
-باب التیمم میں مالک کا قول: جنبی شخص تیمم کرے اور جب تک پانی نہ پائے اپنا حصہ قرآن پڑھے اور نفل پڑھے، اور یہ اس جگہ میں جہاں تیمم سے نماز جائز ہو۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.100}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/tayammum|التیمم]]۔
+## خلاصہ
+مالک کا ایک بیان جو تیمم کے باب میں ہے: ایک شخص شدید ناپاک حالت میں تیمم کرتا ہے، قرآن کا اپنا حصہ تلاوت کرتا ہے اور جب تک کہ پانی نہ ملے، رضاکارانہ نماز ادا کرتا ہے جب تک کہ اسے تیمم کے ساتھ نماز پڑھنا جائز نہ ہو۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ روایت مالک، ابو مصعب اور سوید سے کی ہے۔ {cite:muwatta-maruf-1997 p.100}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tayammum|tayammum]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,139 ہے۔ {cite:muwatta-maruf-1997 1.139} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.139}

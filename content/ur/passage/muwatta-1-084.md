@@ -2,10 +2,15 @@
 id: passage/muwatta-1-084
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-084.md}
 ---
-## موجز
-باب ما جاء فی المسح علی الخفین میں مالک کا فتویٰ: ان سے ایک ایسے شخص کے بارے میں پوچھا گیا جس نے وضو کیا اور اس کے پاؤں میں موزے تھے، پھر وہ ان پر مسح کرنا بھول گیا یہاں تک کہ اس کا وضو خشک ہو گیا اور اس نے نماز پڑھ لی؛ تو انہوں نے کہا کہ وہ موزوں پر مسح کرے اور نماز دوبارہ پڑھے، اور وضو دوبارہ نہ کرے۔ محقق ذکر کرتے ہیں کہ ابو مصعب نے اسے مالک سے روایت کیا۔ {cite:muwatta-maruf-1997 p.79}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/wudu|الوضوء]]۔
+## خلاصہ
+مالک کی طرف سے ایک فتویٰ جو اس باب میں ہے جس میں کہا گیا ہے کہ چمڑے کے موزے صاف کرنے کے بارے میں روایت کی گئی ہے: اس سے پوچھا گیا کہ ایک شخص نے اپنے سر پر چمڑے کے ساتھ وضو کیا، اس لیے وہ وضو خشک ہونے تک وضو صاف کرنا بھول گیا اور نماز پڑھا۔ انہوں نے کہا: اسے اپنی چمڑے پر صاف کرنے دو اور وضو کے بغیر نماز دہراؤ۔ تصدیق کرنے والے میں ذکر ہے کہ ابو مصعب نے یہ کہانی مالک سے روایت کی تھی۔ {cite:muwatta-maruf-1997 p.79}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/wudu|wudu]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1.84 ہے۔ {cite:muwatta-maruf-1997 1.84} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.84}

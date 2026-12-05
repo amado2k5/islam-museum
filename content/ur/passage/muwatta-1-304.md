@@ -2,10 +2,15 @@
 id: passage/muwatta-1-304
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-304.md}
 ---
-## موجز
-ایک اثر جو مالک داؤد بن الحصین سے روایت کرتے ہیں کہ انہوں نے اعرج کو کہتے سنا، باب ما جاء فی قیام رمضان میں: لوگوں کو کافروں پر رمضان کے قنوت میں بددعا کرتے ہوئے ہی پایا، اور قاری آٹھ رکعتوں میں سورۃ البقرہ پڑھتا، پھر جب وہ اسے بارہ رکعتوں میں پڑھتا تو لوگ سمجھتے کہ اس نے ہلکا کر دیا۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور عبدالرزاق نے روایت کیا۔ {cite:muwatta-maruf-1997 p.172}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abd-al-rahman-ibn-hormoz-al-araj|عبدالرحمن بن ہرمز الاعرج]]، و[[person/dawud-ibn-al-husayn|داؤد بن الحصین]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]، و[[practice/sawm-ramadan|صیامِ رمضان]]۔
+## خلاصہ
+داوود بن حسین سے ملک کی روایت میں کہا گیا کہ انہوں نے العراج کو رمضان میں کھڑے ہونے کے بارے میں ایک باب میں کہتے سنا: لوگ صرف اس وقت ملتے تھے جب وہ رمضان قنوت میں کافروں کو پکار رہے ہوتے تھے۔ قاری سورۃ البقرہ آٹھ رکعوں میں پڑھتا تھا، اور جب وہ اسے بارہ رکعہ میں پڑھتا تو لوگ دیکھتے کہ سورۃ ہلکی ہو گئی ہے۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ سورۃ مالک، ابو مصعب اور عبدالرزاق سے روایت کی۔ {cite:muwatta-maruf-1997 p.172}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abd-al-rahman-ibn-hormoz-al-araj|عبدالرحمن بن ہرمز العراج]]، و [[person/dawud-ibn-al-husayn|dawud ibn al husayn]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]]، و [[practice/sawm-ramadan|رمضان کا روزہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,304 ہے۔ {cite:muwatta-maruf-1997 1.304} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.304}

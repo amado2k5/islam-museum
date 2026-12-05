@@ -2,10 +2,15 @@
 id: passage/muwatta-1-398
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-398.md}
 ---
-## موجز
-بلاغ، باب ما یجب فیہ قصر الصلاۃ میں: مالک روایت کرتے ہیں کہ انہیں پہنچا کہ عبداللہ بن عباس مکہ اور طائف کے فاصلے کے برابر، اور مکہ اور عسفان کے فاصلے کے برابر، اور مکہ اور جدہ کے فاصلے کے برابر سفر میں نماز قصر کرتے تھے؛ اور مالک کہتے ہیں کہ یہ چار برد ہے، اور ان کے نزدیک یہ وہ مسافت ہے جس میں نماز قصر کرنا سب سے پسندیدہ ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، سوید اور یحییٰ بن بکیر نے روایت کیا، اور شافعی، عبدالرزاق اور ابن ابی شیبہ نے ابن عباس سے ہم معنیٰ آثار نکالے، اور دارقطنی نے اسے مرفوعاً نکالا جو مرفوع صحیح نہیں۔ {cite:muwatta-maruf-1997 p.211} {cite:muwatta-maruf-1997 p.212}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]، و[[person/malik-ibn-anas|مالک بن انس]]، و[[place/mecca|مکۃ المکرمۃ]]، و[[place/taif|الطائف]]، و[[place/usfan|عسفان]]، و[[place/jeddah|جدہ]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+نماز کو مختصر کرنے کی ضرورت کے بارے میں ایک رپورٹ: مالک نے سنا کہ عبداللہ ابن عباس نماز کو مکہ اور طائف کی طرح مختصر کرتے تھے، مکہ اور اسفان کے درمیان، اور مکہ اور جدہ کے درمیان وقت میں؛ مالک کہتے ہیں کہ یہ چار سرد دن ہیں، اور یہ ان کے لیے نماز مختصر کرنے کا سب سے پسندیدہ وقت ہے۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ روایت ملک ابو مضرب، سوید، اور یحییٰ بن بقیر سے کی ہے، اور الشافعی، عبد الرزاق اور ابن ابی شیبہ نے ابن عباس کی اس کے معنی کے ساتھ نقل کیے، اور الدراقتنی نے اسے مرفوع ⁦(مرفو قسم)⁩ کے طور پر بیان کیا لیکن یہ مرفوع کی صورت میں مستند نہیں ہے۔ {cite:muwatta-maruf-1997 p.211} {cite:muwatta-maruf-1997 p.212}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/abdullah-ibn-abbas|عبداللہ بن عباس]]، و [[person/malik-ibn-anas|مالک ابن انس]]، و [[place/mecca|مکہ]]، و [[place/taif|طائف]]، و [[place/usfan|اسفان]]، و [[place/jeddah|جدہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,398 ہے۔ {cite:muwatta-maruf-1997 1.398} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.398}

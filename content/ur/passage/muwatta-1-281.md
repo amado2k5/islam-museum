@@ -2,10 +2,15 @@
 id: passage/muwatta-1-281
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-281.md}
 ---
-## موجز
-قول لمالک، باب ما جاء فیمن أدرک رکعۃ یوم الجمعۃ میں: جسے جمعہ کے دن بھیڑ کی وجہ سے رکوع تو مل گیا مگر سجدہ نہ کر سکا یہاں تک کہ امام کھڑا ہو گیا یا اپنی نماز سے فارغ ہو گیا، تو اگر رکوع کے بعد سجدہ کر سکتا ہے تو لوگوں کے اٹھنے پر سجدہ کرے؛ اور اگر امام کے فارغ ہونے تک نہ کر سکا تو ان کے نزدیک بہتر یہ ہے کہ اپنی نماز ظہر کی طرح چار رکعت سے شروع کرے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.162}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+ملک کا ایک بیان ہے جو اس باب میں ہے کہ جو شخص جمعہ کو رکعہ پکڑتا ہے: جو جمعہ کو زیادہ مصروف ہو اور سجدہ کرے لیکن امام کے کھڑے ہونے یا نماز مکمل کرنے تک سجدہ نہ کر سکے، اگر وہ سجدہ کرنے کے قابل ہو تو اسے لوگ کھڑے ہونے پر سجدہ کرنا چاہیے۔ اگر وہ امام کے ختم ہونے تک نہ ہو سکے تو بہتر ہے کہ وہ چوتھی تاریخ کو ظهر سے نماز شروع کرے۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ روایت مالک، ابو مصعب اور سوید سے کی ہے۔ {cite:muwatta-maruf-1997 p.162}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کے ریکارڈز میں اس کا حوالہ 1,281 ہے۔ {cite:muwatta-maruf-1997 1.281} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.281}

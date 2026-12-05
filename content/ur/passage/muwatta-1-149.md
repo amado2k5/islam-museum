@@ -2,10 +2,15 @@
 id: passage/muwatta-1-149
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-149.md}
 ---
-## موجز
-بلاغ، باب ما یحل للرجل من امرأتہ وہی حائض میں: مالک روایت کرتے ہیں کہ انہیں پہنچا کہ سالم بن عبداللہ اور سلیمان بن یسار سے پوچھا گیا کہ حائض عورت جب پاکی دیکھ لے تو کیا اس کا شوہر اس سے پہلے ملاپ کر سکتا ہے جب تک وہ غسل نہ کرے؟ تو انہوں نے کہا: نہیں، یہاں تک کہ وہ غسل کر لے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب، زید بن الحباب، عبدالرزاق، محمد بن الحسن اور یحییٰ بن بکیر نے روایت کیا۔ {cite:muwatta-maruf-1997 p.103} {cite:muwatta-maruf-1997 p.104}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/salim-ibn-abd-allah-ibn-umar|سالم بن عبداللہ بن عمر بن الخطاب]]، و[[person/sulayman-ibn-yasar|سلیمان بن یسار]]۔ ویُبنی علیه فی ابواب [[concept/hayd|الحیض]]۔
+## خلاصہ
+مرد کی بیوی سے حیض کے دوران کیا جائز ہے اس کی روایت: مالک نے سنا کہ سلیم بن عبداللہ اور سلیمان ابن یسار سے ماہواری والی عورت کے بارے میں پوچھا گیا کہ کیا اس کا شوہر غسل سے پہلے پاکیزگی دیکھ کر وضو کر سکتا ہے۔ انہوں نے کہا: نہیں، جب تک وہ نہا نہ لے۔ تصدیق کنندہ نے ذکر کیا کہ اس نے یہ روایت ملک ابو مضرب، زید بن الحباب، عبد الرزاق، محمد بن الحسن، اور یحییٰ ابن بقییر سے کی۔ {cite:muwatta-maruf-1997 p.103} {cite:muwatta-maruf-1997 p.104}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/salim-ibn-abd-allah-ibn-umar|سلیم بن عبداللہ بن عمر بن الخطاب]]، و [[person/sulayman-ibn-yasar|سلیمان بن یاسر]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/hayd|hayd]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,149 ہے۔ {cite:muwatta-maruf-1997 1.149} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.149}

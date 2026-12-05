@@ -2,10 +2,15 @@
 id: passage/muslim-0246
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-0246.md}
 ---
-## موجز
-کتاب الطہارۃ کے باب الغر المحجلین میں صحیح مسلم کی ابو ہریرہ کی روایت: وضو کے آثار قیامت کے دن امت کی علامت ہوں گے، جن سے وہ حوض کے پاس پہچانی جائے گی۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]، و[[concept/tahara|الطہارۃ]]۔
+## خلاصہ
+صحیح مسلم میں کتاب پاکیزگی کے باب میں ابو ہریرہ کی روایت وضو کے اثرات کو خاص طور پر قیامت کے دن تالاب کے قریب لوگوں کے لیے واضح کرتی ہے۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]]، و [[concept/tahara|پاکیزگی]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-muslim|صحیح مسلم]]، اور اس کا حوالہ ان کے ریکارڈز 246 میں موجود ہے۔ {cite:sahih-muslim 246} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-muslim 246} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-muslim 246}

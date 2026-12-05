@@ -2,10 +2,15 @@
 id: passage/muwatta-1-012
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-012.md}
 ---
-## موجز
-قاسم بن محمد کے بارے میں ربیعہ بن ابی عبدالرحمن کی مالک سے روایت کردہ اثر، جس پر باب وقوت الصلاۃ ختم ہوتا ہے: قاسم نے اہل مدینہ کو ظہر کی نماز زوال کے بعد پڑھتے ہی پایا، جب دن عشی کی طرف مائل ہوتا، یعنی وہ گرمی کم ہونے کا انتظار کرتے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب الزہری اور سوید بن سعید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.40}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/al-qasim-ibn-muhammad|قاسم بن محمد]]، و[[person/rabia-ibn-abi-abd-al-rahman|ربیعہ بن ابی عبدالرحمن]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+ملک کی روایت میں ربیعہ ابن ابی عبد الرحمن ⁦(القاسم بن محمد)⁩ سے روایت کی گئی ہے، جس سے وہ نماز کے باب کا اختتام کرتے ہیں: القاسم نے مدینہ کے لوگوں سے صرف اس وقت ملاقات کی جب وہ دوپہر کی نماز پڑھ رہے ہوتے تھے جب دن شام کی طرف بڑھ جاتا تھا، یعنی وہ وہاں ٹھنڈے رہتے تھے۔ تصدیق کنندہ کا ذکر ہے کہ انہوں نے یہ روایت ملک ابو مصعب الزهری اور سوید ابن سعید سے کی ہے۔ {cite:muwatta-maruf-1997 p.40}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/al-qasim-ibn-muhammad|القاسم بن محمد]]، و [[person/rabia-ibn-abi-abd-al-rahman|rabia ibn abi abd al rahman]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 1.12 میں موجود ہے۔ {cite:muwatta-maruf-1997 1.12} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.12}

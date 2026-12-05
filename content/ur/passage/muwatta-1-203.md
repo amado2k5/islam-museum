@@ -2,10 +2,15 @@
 id: passage/muwatta-1-203
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-1-203.md}
 ---
-## موجز
-مالک روایت کرتے ہیں کہ وہ ابن شہاب سے کہتے تھے: اگر آدمی رکعت پا لے اور ایک تکبیر کہے تو وہ تکبیر اسے کافی ہے؛ اور مالک اس پر تبصرہ کرتے ہیں کہ یہ اس وقت ہے جب اس تکبیر سے افتتاح کی نیت کی ہو۔ یہ باب افتتاح الصلاۃ میں ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.127}
 
-## موضعه في المتحف
-یہ [[passage/muwatta-kitab-01-salat|الموطأ، كتاب الصلاۃ]] میں شامل ہے۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و[[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/salah|الصلاۃ]]۔
+## خلاصہ
+مالک ابن شہاب سے روایت کرتے ہیں کہ وہ کہا کرتے تھے: اگر کوئی شخص رکعہ پکڑ کر ایک تکبیر پڑھے تو وہ کافی ہے؛ مالک تبصرہ کرتے ہیں کہ یہ اس وقت ہے جب وہ نماز کھولنے کا ارادہ رکھتا ہو۔ یہ باب میں نماز کھولنے کے بارے میں ہے۔ مصدق کا ذکر ہے کہ اس نے یہ روایت مالک، ابو مصعب اور سوید سے کی ہے۔ {cite:muwatta-maruf-1997 p.127}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-01-salat|المواطہ، کتاب دعا]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/salah|دعا]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز میں 1,203 ہے۔ {cite:muwatta-maruf-1997 1.203} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 1.203}

@@ -2,10 +2,15 @@
 id: passage/muslim-0162
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-0162.md}
 ---
-## موجز
-صحیحین میں معراج کے سفر کا سب سے طویل متن؛ ثابت البنانی کی انس سے، انس کی مالک بن صعصعہ سے، اور ان کی ابو ذر سے کتاب الایمان میں روایت۔ اس میں براق، آسمانوں کے دروازے کھلوانا، آدم، یحییٰ، عیسیٰ، یوسف، ادریس، ہارون، موسیٰ اور ابراہیم سے ملاقات، سدرۃ المنتہیٰ، نماز کی فرضیت، پھر موسیٰ کے مشورے سے پچاس سے کم کرکے پانچ کر دینا مذکور ہے۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[event/isra-and-miraj|الإسراء والمعراج]]، و[[person/muhammad|محمد]]، و[[person/anas-ibn-malik|انس بن مالک]]، و[[person/abu-dharr-al-ghifari|ابو ذر غفاری]]، و[[person/jibril|جبریل]]، و[[person/musa|موسیٰ]]۔ ویُبنی علیه فی ابواب [[event/isra-and-miraj|الإسراء والمعراج]]۔
+## خلاصہ
+میراج کے سفر کا سب سے طویل متن دو صحیحوں میں؛ کتاب ایمان میں مالک ابن صععہ کی کتاب ایمان میں مالک ابن صععہ کی انس سے ثابت البنانی کی روایت۔ اس میں البراق، آسمانوں کے دروازے کھولنا، آدم، یحییٰ، یسوع، یوسف، ادریس، ہارون، موسیٰ اور ابراہیم کا ملاقات، سرحد کا درخت لوط، نماز کا فرض، پھر موسیٰ کا جائزہ لے کر پچاس سے پانچ تک کمی شامل ہے۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[event/isra-and-miraj|اسرا اور معراج]]، و [[person/muhammad|محمد]]، و [[person/anas-ibn-malik|انس بن ملک]]، و [[person/abu-dharr-al-ghifari|ابو ذر الغفاری]]، و [[person/jibril|گیبریل]]، و [[person/musa|موسیٰ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[event/isra-and-miraj|اسرا اور معراج]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/sahih-muslim|صحیح مسلم]]، اور اس کا حوالہ ان کے ریکارڈز 162 میں موجود ہے۔ {cite:sahih-muslim 162} میوزیم کے ریکارڈ میں اسے جدید یا یادگار قرار دیا گیا ہے۔ {cite:sahih-muslim 162} اس کا متن میوزیم کے ریکارڈ میں کتاب کی فوٹو کاپی سے مشین کے ذریعے پڑھا جا سکتا ہے۔ {cite:sahih-muslim 162}
