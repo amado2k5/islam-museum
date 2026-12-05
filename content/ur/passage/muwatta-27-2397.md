@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2397
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2397.md}
 ---
-## موجز
-مالک نے کہا: اور یہ اس لیے کہ بہتان لگایا گیا شخص ڈرتا ہو کہ اگر یہ بات کھل گئی تو اس پر گواہی قائم ہو جائے گی؛ پس جب معاملہ ویسا ہو جیسا تم نے بیان کیا، اور وہ معاف کر دے، تو اس کی معافی جائز ہے۔ {cite:muwatta-maruf-1997 p.392}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/qadhf|قذف]]۔
+## خلاصہ
+یحییٰ نے کہا: مالک نے فرمایا: یہ اس لیے ہے کہ بدنام کرنے والا ڈرتا ہے کہ اگر وہ اسے ظاہر کرے گا تو اس کے خلاف ثبوت قائم ہو جائے گا۔ اگر وہ ویسا ہی ہے جیسا آپ نے بیان کیا تو وہ معافی دے گا، تو اس کی معافی جائز ہے۔ {cite:muwatta-maruf-1997 p.392}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qadhf|qadhf]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2397 میں موجود ہے۔ {cite:muwatta-maruf-1997 2397} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2397}

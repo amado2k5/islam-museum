@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2439
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2439.md}
 ---
-## موجز
-مالک کا قول: ہمارے ہاں متفقہ معاملہ یہ ہے کہ جو چور گھر میں پایا جائے، اس نے سامان جمع کر لیا ہو مگر اسے باہر نہ لے گیا ہو، تو اس پر ہاتھ کاٹنا نہیں۔ اور اس کی مثال یہ ہے کہ کسی شخص کے سامنے شراب رکھی گئی تاکہ وہ اسے پیے، مگر اس نے نہیں پی، تو اس پر حد نہیں۔ اور جو شخص کسی عورت کے پاس حرام طریقے سے بیٹھا اور اس سے حرام صحبت کا ارادہ کیا مگر نہیں کی، تو اس پر حد نہیں۔ {cite:muwatta-maruf-1997 p.406}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/sariqa|سرقہ]]۔
+## خلاصہ
+مالک نے فرمایا: چور کے بارے میں جو معاملہ ہم نے طے کیا وہ اس گھر میں پایا جاتا ہے جس نے مال جمع کیا ہو اور اسے باہر نہیں نکالا: اسے کاٹنے کی ضرورت نہیں۔ یہ ایسے شخص کی طرح ہے جس نے شراب اپنے سامنے رکھی اور پینے کے لیے نہیں رکھا، اس لیے اسے ہد کی سزا نہیں دی جاتی۔ اور جیسے کوئی مرد عورت کے ساتھ ممنوعہ اجتماع میں بیٹھا ہو اور اسے حرام طریقے سے نقصان پہنچانے کا ارادہ رکھتا ہے اور ایسا نہیں کیا، اس پر کوئی سزا نہیں ہوتی۔ {cite:muwatta-maruf-1997 p.406}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/sariqa|sariqa]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2439 میں موجود ہے۔ {cite:muwatta-maruf-1997 2439} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2439}

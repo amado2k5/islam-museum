@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2299
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2299.md}
 ---
-## موجز
-مالک کا قول: ہمارے ہاں متفقہ معاملہ یہ ہے کہ جب غلاموں کو ایک ہی کتابت پر اکٹھا مکاتب بنایا جائے تو ان میں سے بعض دوسروں کے ضامن ہیں، اور ان میں سے کسی کی موت سے ان سے کچھ معاف نہیں ہوگا۔ اور اگر ان میں سے کوئی کہے: میں عاجز ہوں، تو اس کے ساتھیوں کو حق ہے کہ اسے اس کام میں لگائیں جو وہ کر سکتا ہو، اور وہ اپنی کتابت میں ایک دوسرے کی مدد کریں، یہاں تک کہ وہ ان کی آزادی سے آزاد ہو جائیں، یا ان کی غلامی سے غلام ہو جائیں۔ {cite:muwatta-maruf-1997 p.347} {cite:muwatta-maruf-1997 p.348}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]۔
+## خلاصہ
+مالک نے فرمایا: ہمارا اتفاق یہ ہے کہ اگر غلام سب ایک خط میں لکھیں تو کچھ دوسرے کے ذمہ دار ہوں گے، اور ان میں سے کسی کی موت پر کچھ باقی نہیں رہتا۔ اگر ان میں سے کوئی کہے: میں ایسا نہیں کر سکتا، تو اس کے مالک اسے کسی بھی کام میں ملازمت دے سکتے ہیں اور انہیں لکھنے میں تعاون کر سکتے ہیں جب تک کہ وہ آزاد نہ ہو جائیں یا اپنی بجلی سے زندہ نہ ہو جائیں۔ {cite:muwatta-maruf-1997 p.347} {cite:muwatta-maruf-1997 p.348}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2299 میں موجود ہے۔ {cite:muwatta-maruf-1997 2299} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2299}

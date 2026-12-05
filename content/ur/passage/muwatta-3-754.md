@@ -2,10 +2,15 @@
 id: passage/muwatta-3-754
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-754.md}
 ---
-## موجز
-مالک، عبداللہ بن دینار سے روایت کرتے ہیں کہ انہوں نے سعید بن المسیب سے براذین ⁦(عام گھوڑوں)⁩ کے صدقے کے بارے میں پوچھا، تو سعید نے کہا: کیا گھوڑوں میں بھی کوئی صدقہ ہے؟ محقق ذکر کرتے ہیں کہ نسخہ م سے سعید کا نام ساقط ہے، اور اسے مالک سے ابو مصعب، محمد بن الحسن الشیبانی (335)، شافعی کی مسند اور ان کے طریق سے بیہقی نے روایت کیا۔ {cite:muwatta-maruf-1997 p.373} {cite:muwatta-maruf-1997 p.374}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/abdallah-ibn-dinar|عبداللہ بن دینار]]۔ ویُبنی علیه فی ابواب [[practice/zakat|زکاۃ]]۔
+## خلاصہ
+مالک نے عبداللہ بن دینار سے روایت کی ہے، جنہوں نے کہا: میں نے سعید بن المسیب سے باراذین کی صدقہ کے بارے میں پوچھا، تو سعید نے کہا: کیا گھوڑوں میں کوئی صدقہ ہوتا ہے؟ تصدیق کنندہ میں ذکر ہے کہ نام سعید کو نقل M سے حذف کیا گیا تھا، اور یہ کہ یہ ملک ابو مضرب، محمد بن الحسن الشیبانی (335)، اور الشافعی سے اپنے مسند اور زنجیر البیحقی سے روایت کیا گیا ہے۔ {cite:muwatta-maruf-1997 p.373} {cite:muwatta-maruf-1997 p.374}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat|زکات]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز میں 754 ہے۔ {cite:muwatta-maruf-1997 754} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 754}

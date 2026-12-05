@@ -2,10 +2,15 @@
 id: passage/muwatta-3-733
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-733.md}
 ---
-## موجز
-مالک کا قول: ہمارے ہاں سنت یہ ہے کہ وہ غلے جنہیں لوگ ذخیرہ کرتے اور کھاتے ہیں، ان میں سے جو آسمان یا چشموں سے سیراب ہو یا بارانی ہو اس میں عشر لیا جائے، اور جو ڈول سے سیراب ہو اس میں نصف عشر، جب یہ پہلے صاع، یعنی نبی کے صاع، سے پانچ وسق کو پہنچ جائے؛ اور پانچ وسق سے زیادہ میں اسی حساب سے زکاۃ ہے۔ محقق عبارت کے نسخوں کے فرق ذکر کرتے ہیں، اور اسے مالک سے ابو مصعب نے روایت کیا۔ {cite:muwatta-maruf-1997 p.366} {cite:muwatta-maruf-1997 p.367}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/zakat|زکاۃ]]، و[[concept/ushr|عشر]]، و[[concept/nisab|نصاب]]۔
+## خلاصہ
+مالک کا بیان: ہمارا سنت اناج کے بارے میں ہے جو لوگ ذخیرہ کرتے اور کھاتے ہیں کہ وہ اس اناج اور چشموں کے آسمان سے پانی لیتے ہیں، اور جو دسواں حصہ پانی دیتا ہے، اور جو آدھا دسویں چھڑکاؤ سے سیراب ہوتا ہے۔ اگر یہ پہلی سعت میں پانچ وسق تک پہنچ جائے تو وہ نبی کی سعت ہے، اور اگر پانچ وزن سے زیادہ ہو جائے تو زکات واجب الادا ہے۔ محقق نے الفاظ میں منسوخ کے فرق کا ذکر کیا ہے، اور کہا کہ اس نے اسے مالک ابو مصعب سے روایت کیا ہے۔ {cite:muwatta-maruf-1997 p.366} {cite:muwatta-maruf-1997 p.367}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat|زکات]]، و [[concept/ushr|ushr]]، و [[concept/nisab|nisab]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 733 میں موجود ہے۔ {cite:muwatta-maruf-1997 733} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 733}

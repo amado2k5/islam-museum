@@ -2,10 +2,15 @@
 id: passage/muwatta-3-776
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-3-776.md}
 ---
-## موجز
-مالک کا قول: کفارات سب، زکاۃ الفطر اور عشور کی زکاۃ، سب چھوٹے مد سے، یعنی نبی کے مد سے ہوں گے، سوائے ظہار کے، کیونکہ اس کا کفارہ ہشام کے مد سے ہے جو بڑا مد ہے۔ محقق ذکر کرتے ہیں کہ اسے مالک سے ابو مصعب اور سوید نے روایت کیا۔ {cite:muwatta-maruf-1997 p.383}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-03-zakat|الموطأ، كتاب الزكاة]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[practice/zakat-al-fitr|زکاۃ الفطر]]، و[[concept/kaffara|کفارہ]]، و[[concept/zihar|ظہار]]۔
+## خلاصہ
+مالک کا بیان: تمام کفارہ، زکوۃ الفطر، اور زکوۃ العاشر سب چھوٹے مڈ کے ساتھ ہیں، نبی کی مٹی کے ساتھ، سوائے زہار کے، کیونکہ کفارہ ہشام کی مد سے ہے، جو سب سے بڑی مٹی ہے۔ تصدیق کنندہ کا ذکر ہے کہ اس نے یہ قصہ مالک، ابو مصعب اور سوید سے روایت کی۔ {cite:muwatta-maruf-1997 p.383}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-03-zakat|المواطہ، زکات کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/zakat-al-fitr|zakat al fitr]]، و [[concept/kaffara|kaffara]]، و [[concept/zihar|zihar]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 776 میں موجود ہے۔ {cite:muwatta-maruf-1997 776} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 776}

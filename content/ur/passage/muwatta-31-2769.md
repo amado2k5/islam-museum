@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2769
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2769.md}
 ---
-## موجز
-مالک، عبداللہ بن ابی بکر سے، وہ اپنے والد سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: اگر کسی کو چھینک آئے تو اس کی تشمیت کرو، پھر اگر اسے چھینک آئے تو اس کی تشمیت کرو، پھر اگر چھینک آئے تو کہو: تمہیں زکام نہ ہو ⁦(إنك مضنوك)⁩۔ عبداللہ بن ابی بکر نے کہا: مجھے معلوم نہیں کہ یہ تیسری بار کے بعد تھا یا چوتھی بار کے بعد۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر نے کہا کہ موطا میں یہ حدیث مرسل ہے جس میں کوئی اختلاف نہیں، اور یہ کئی طرق سے متصل ہے، جن میں سلمہ بن الاکوع اور ابو ہریرہ کی حدیثیں ہیں۔ {cite:muwatta-maruf-1997 p.554}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/abdallah-ibn-abi-bakr|عبداللہ بن ابی بکر]]۔ ویُبنی علیه فی ابواب [[concept/tashmit|تشمیت]]۔
+## خلاصہ
+مالک عبداللہ ابن ابی بکر سے اپنے والد سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: اگر وہ چھینکتا ہے تو میں سونگھتا ہوں؛ اگر وہ چھینکتا ہے تو سونگھتا ہوں؛ اگر چھینکتا ہے تو کہیں: تم پریشان ہو۔ عبداللہ ابن ابی بکر نے فرمایا: مجھے نہیں معلوم تیسرا دور ہے یا چوتھا۔ تصدیق کنندہ کا ذکر ہے کہ ابن عبد البر نے کہا کہ مواطۃ میں حدیث مرسی ہے اور اس میں کوئی اختلاف نہیں، اور یہ کئی طریقوں سے جڑی ہوئی ہے، جن میں سلامہ ابن العکوٰی کی حدیث اور ابو ہریرہ کی حدیث شامل ہیں۔ {cite:muwatta-maruf-1997 p.554}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abdallah-ibn-abi-bakr|abdallah ibn abi bakr]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tashmit|tashmit]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]] اور اس کا حوالہ اس کے ریکارڈز 2769 میں موجود ہے۔ {cite:muwatta-maruf-1997 2769} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2769}

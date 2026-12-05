@@ -2,10 +2,15 @@
 id: passage/muwatta-26-2368
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-26-2368.md}
 ---
-## موجز
-مالک نے اس نصرانی شخص کے بارے میں کہا جس نے اپنا نصرانی غلام مدبر بنایا، پھر غلام مسلمان ہو گیا: اس کے اور اس کے نصرانی آقا کے درمیان رکاوٹ ڈالی جائے گی، اور وہ اپنے آقا کے ساتھ معاہدہ کرے گا، اور اسے بیچا نہیں جائے گا جب تک اس کا معاملہ واضح نہ ہو۔ اگر نصرانی آقا فوت ہو جائے اور اس پر قرض ہو تو وہ مدبر کی قیمت سے ادا کیا جائے گا، الا یہ کہ اس کے مال میں اتنا ہو جو قرض اٹھا سکے تو مدبر آزاد ہو جائے گا۔ {cite:muwatta-maruf-1997 p.375}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-26-mudabbar|الموطأ، كتاب المدبر]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]۔ ویُبنی علیه فی ابواب [[concept/tadbir|تدبیر]]۔
+## خلاصہ
+مالک نے ایک عیسائی شخص کے بارے میں کہا جس نے ایک عیسائی غلام کا بندوبست کیا اور غلام نے اسلام قبول کیا: وہ غلام سے منتقل ہو جاتا ہے، اور اس کے عیسائی مالک سے چھوٹ دی جاتی ہے، اور اسے اس وقت تک نہیں بیچا جاتا جب تک اس کی حالت واضح نہ ہو جائے۔ اگر عیسائی قرض کے ساتھ مر جائے تو مالک کی قیمت ادا ہو جاتی ہے، جب تک کہ اس کی دولت میں کوئی چیز نہ ہو جو قرض برداشت کرے، اس صورت میں مالک آزاد ہو جاتا ہے۔ {cite:muwatta-maruf-1997 p.375}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-26-mudabbar|الموطا، کتاب المدبر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tadbir|tadbir]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2368 میں موجود ہے۔ {cite:muwatta-maruf-1997 2368} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2368}

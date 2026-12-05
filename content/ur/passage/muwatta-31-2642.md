@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2642
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2642.md}
 ---
-## موجز
-مالک، سہیل بن ابی صالح سے، وہ اپنے والد سے، وہ ابو ہریرہ سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: جنت کے دروازے پیر اور جمعرات کے دن کھولے جاتے ہیں، تو ہر مسلمان بندے کو بخش دیا جاتا ہے جو اللہ کے ساتھ کسی کو شریک نہیں کرتا، سوائے اس شخص کے جس کے اور اس کے بھائی کے درمیان دشمنی ہو، تو کہا جاتا ہے: ان دونوں کو مہلت دو یہاں تک کہ صلح کر لیں۔ {cite:muwatta-maruf-1997 p.495}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/suhayl-ibn-abi-salih|سہیل بن ابی صالح]]، و[[person/abu-hurayra|ابو ہریرہ]]۔ ویُبنی علیه فی ابواب [[concept/husn-al-khuluq|حسنِ خلق]]۔
+## خلاصہ
+مالک نے سہیل ابن ابی صالح سے اپنے والد ابو ہریرہ سے روایت کی ہے کہ رسول اللہ نے فرمایا: جنت کے دروازے پیر اور جمعرات کو کھلے ہوتے ہیں، اور ہر مسلمان بندہ جو اللہ سے کوئی تعلق نہ رکھتا ہے معاف کر دیا جاتا ہے، سوائے اس شخص کے جس کے اور اس کے بھائی کے درمیان دشمنی ہو۔ کہا جاتا ہے: 'ان دونوں کو دیکھو جب تک وہ صلح نہ کر لیں۔' {cite:muwatta-maruf-1997 p.495}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/suhayl-ibn-abi-salih|suhayl ibn abi salih]]، و [[person/abu-hurayra|ابو ہریرہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/husn-al-khuluq|husn al khuluq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2642 میں موجود ہے۔ {cite:muwatta-maruf-1997 2642} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2642}

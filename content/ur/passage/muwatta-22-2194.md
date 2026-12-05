@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2194
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2194.md}
 ---
-## موجز
-مالک کا قول: جس نے کوئی ایسا عطیہ دیا جس سے ثواب کا ارادہ نہ ہو، پھر جسے دیا گیا وہ مر گیا، تو اس کے ورثہ اس کے قائم مقام ہیں۔ اور اگر دینے والا مر جائے قبل اس کے کہ جسے دیا گیا وہ عطیہ وصول کرے، تو اس کے لیے کچھ نہیں، کیونکہ اسے وہ عطیہ دیا گیا جس پر اس نے قبضہ نہیں کیا۔ اور اگر دینے والا اسے روکنا چاہے، جبکہ اس نے دیتے وقت اس پر گواہ بنایا تھا، تو اسے یہ حق نہیں۔ جب اس کا مالک دعویٰ کرے تو وہ اسے لے لے گا۔ {cite:muwatta-maruf-1997 p.300}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/hiba|ہبہ]]۔
+## خلاصہ
+مالک نے فرمایا: جو کوئی تحفہ بغیر اس کے اجر کے طلب کرے اور پھر دینے والا فوت ہو جائے، تو تم اسے اس کی صحیح جگہ پر وراثت میں پاتے ہو۔ اگر دینے والا دی گئی چیز کے وصول ہونے سے پہلے فوت ہو جائے تو اس کے پاس کچھ نہیں کیونکہ اسے تحفہ دیا گیا جو اس نے نہیں لیا۔ اگر دینے والا اسے رکھنا چاہتا ہے اور اس نے اسے دیتے وقت گواہی دی ہے، تو وہ اس کا نہیں ہے۔ اگر اس کا مالک اٹھ کر لے گا۔ {cite:muwatta-maruf-1997 p.300}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/hiba|hiba]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2194 میں موجود ہے۔ {cite:muwatta-maruf-1997 2194} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2194}

@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2168
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2168.md}
 ---
-## موجز
-یحییٰ کہتے ہیں: ہمیں مالک نے عبداللہ بن ابی بکر بن محمد بن عمرو بن حزم سے روایت کیا کہ انہیں پہنچا کہ رسول اللہ نے سیلاب مہزور اور مذینب کے بارے میں فرمایا: پانی ٹخنوں تک روکا جائے، پھر اوپر والا نیچے والے کی طرف چھوڑے۔ محقق ذکر کرتے ہیں کہ یہ حدیث کئی طرق سے مرفوع موصول ہے، لیکن وہ ضعیف ہیں، اور ابن عبدالبر نے اسے مدینہ کی مشہور حدیث سمجھا جس پر اہل مدینہ عمل کرتے تھے۔ {cite:muwatta-maruf-1997 p.288}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و[[person/malik-ibn-anas|مالک بن انس]]، و[[person/abdallah-ibn-abi-bakr-hazm|عبداللہ بن ابی بکر بن حزم]]، و[[person/abu-bakr-ibn-hazm|ابو بکر بن حزم]]۔ ویُبنی علیه فی ابواب [[concept/qada|قضاء]]۔
+## خلاصہ
+یحییٰ نے فرمایا: مالک نے ہمیں عبداللہ ابن ابی بکر ابن محمد بن عمرو بن حازم سے روایت کی کہ انہوں نے سنا کہ رسول اللہ نے 'محضور اور مذنب' کے سیلاب میں فرمایا: وہ اسے ٹخنوں تک اٹھاتے ہیں، پھر اوپری حصہ نیچے بھیج دیا جاتا ہے۔ محقق کا ذکر ہے کہ حدیث کئی زنجیروں میں جڑی ہوئی ہے لیکن کمزور ہے، اور ابن عبد البار اسے مدینہ کے لوگوں میں ایک معروف شہری حدیث سمجھتے ہیں۔ {cite:muwatta-maruf-1997 p.288}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/yahya-ibn-yahya-al-laythi|یحییٰ بن یحییٰ اللیثی]]، و [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abdallah-ibn-abi-bakr-hazm|عبداللہ بن ابی بکر بن حازم]]، و [[person/abu-bakr-ibn-hazm|ابو بکر ابن حزم]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qada|qada]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2168 میں موجود ہے۔ {cite:muwatta-maruf-1997 2168} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2168}

@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2819
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2819.md}
 ---
-## موجز
-مالک، عبداللہ بن دینار سے، وہ ابو صالح السمان سے روایت کرتے ہیں کہ انہیں ابو ہریرہ نے خبر دی کہ انہوں نے کہا: آدمی ایک بات کرتا ہے جس کی وہ پروا نہیں کرتا، پس وہ اسے جہنم کی آگ میں گرا دیتی ہے، اور آدمی ایک بات کرتا ہے جس کی وہ پروا نہیں کرتا، پس اللہ اسے اس کی وجہ سے جنت میں بلند کر دیتا ہے۔ محقق ذکر کرتے ہیں کہ یہ حدیث موطا میں ابو ہریرہ پر موقوف ہے، اور بخاری نے عبدالرحمن بن عبداللہ بن دینار کے طریق سے اسے مرفوع روایت کیا، اور دارقطنی نے کہا کہ موقوف ہی محفوظ ہے۔ {cite:muwatta-maruf-1997 p.582}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/abdallah-ibn-dinar|عبداللہ بن دینار]]، و[[person/abu-salih-al-sammam|ابو صالح السمان]]، و[[person/abu-hurayra|ابو ہریرہ]]۔
+## خلاصہ
+مالک عبداللہ بن دینار سے روایت کرتے ہیں، ابو صالح السمان سے، کہ انہوں نے انہیں بتایا کہ ابو ہریرہ نے فرمایا: انسان بغیر توجہ کے ایک لفظ سے بولتا ہے، تو وہ اس کے ساتھ جہنم کی آگ میں گر جاتا ہے۔ لیکن انسان بغیر توجہ کے الفاظ سے بولتا ہے، تو اللہ اسے جنت میں ان کے ساتھ اٹھاتا ہے۔ مصدق کا ذکر ہے کہ موطہ میں موجود حدیث ابوہریرہ کی طرف سے موقف ہے، اور بخاری نے اسے مرفوع ⁦(مرفوع روایت)⁩ کے طور پر عبد الرحمن بن عبداللہ بن دینار کے ذریعے نقل کیا، اور الدراقتنی نے کہا کہ موکوف محفوظ ہے۔ {cite:muwatta-maruf-1997 p.582}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]، و [[person/abu-salih-al-sammam|abu salih al sammam]]، و [[person/abu-hurayra|ابو ہریرہ]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2819 میں موجود ہے۔ {cite:muwatta-maruf-1997 2819} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2819}

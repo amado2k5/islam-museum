@@ -2,10 +2,15 @@
 id: passage/muwatta-23-2228
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-23-2228.md}
 ---
-## موجز
-کہا: اور میں نے مالک کو اس شخص کے بارے میں کہتے سنا جس نے کوئی وصیت کی، پھر ذکر کیا کہ اس نے اپنے بعض ورثہ کو کوئی چیز دی تھی جو اس نے وصول نہیں کی، پھر ورثہ نے اس کی اجازت دینے سے انکار کیا: تو وہ ورثہ کی طرف قرآن کے حکم کے مطابق میراث کے طور پر لوٹے گی، کیونکہ میت نے یہ نہیں چاہا تھا کہ اس میں سے کچھ اس کے تہائی میں شامل ہو، اور نہ اس میں سے کچھ وصیت والوں کے ساتھ اس کے تہائی میں حصہ دار بنے۔ {cite:muwatta-maruf-1997 p.316}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-23-wasiyya|الموطأ، كتاب الوصية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/wasiyya|وصیت]]، و[[concept/mirath|میراث]]۔
+## خلاصہ
+انہوں نے فرمایا: میں نے مالک کو ان لوگوں کے بارے میں کہتے سنا جنہوں نے وصیت کی، اور انہوں نے ذکر کیا کہ انہوں نے اپنے کچھ وارثوں کو وہ چیز دی جو اسے نہیں ملی، لیکن وارثوں نے اجازت نہیں دی، کیونکہ یہ وراثت وارثوں کو کتاب اللہ کے مطابق وراثت کے طور پر واپس کر دی جاتی ہے، کیونکہ مرحوم نہیں چاہتا تھا کہ یہ سب اس کے تیسرے حصے میں آئے، اور وصیت کے لوگ اس کے تیسرے حصے میں اس کے حق دار نہیں ہیں۔ {cite:muwatta-maruf-1997 p.316}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-23-wasiyya|المواطہ، وصیت نامے کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/wasiyya|wasiyya]]، و [[concept/mirath|mirath]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2228 میں موجود ہے۔ {cite:muwatta-maruf-1997 2228} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2228}

@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2410
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2410.md}
 ---
-## موجز
-مالک، عبداللہ بن ابی بکر بن حزم سے، وہ عمرہ بنت عبدالرحمن سے روایت کرتے ہیں کہ عائشہ مکہ کی طرف نکلیں، ان کے ساتھ دو آزاد کردہ لونڈیاں تھیں اور بنی عبداللہ بن ابی بکر کا ایک غلام تھا۔ انہوں نے دونوں لونڈیوں کے ساتھ ایک کپڑا بھیجا جو ایک نقش دار چادر تھی جس پر سبز کپڑے کا ٹکڑا سلا ہوا تھا۔ غلام نے چادر لی، اسے کھول کر نکال لیا، اور اس کی جگہ ایک نمدہ یا پوستین رکھ کر اسے سی دیا۔ جب دونوں لونڈیاں مدینہ پہنچیں اور وہ چیز اس کے گھر والوں کو دی، تو انہوں نے اس میں نمدہ پایا اور چادر نہ پائی، تو انہوں نے عائشہ سے بات کی اور غلام پر شبہ کیا، تو اس نے اعتراف کر لیا، تو عائشہ نے اس کے بارے میں حکم دیا اور اس کا ہاتھ کاٹ دیا گیا، اور کہا: ہاتھ کاٹنا ایک چوتھائی دینار یا اس سے زیادہ پر ہے۔ {cite:muwatta-maruf-1997 p.395} {cite:muwatta-maruf-1997 p.396}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/aisha|عائشہ بنت ابی بکر]]، و[[person/abdullah-ibn-abi-bakr-ibn-hazm|عبداللہ بن ابی بکر بن حزم]]، و[[person/amra-bint-abd-al-rahman|عمرہ بنت عبدالرحمن]]۔ ویُبنی علیه فی ابواب [[concept/qat-al-yad|قطع ید]]۔
+## خلاصہ
+مالک عبداللہ ابن ابی بکر ابن حازم سے مراد بنت عبدالرحمن سے روایت کرتے ہیں کہ عائشہ اپنے دو غلاموں اور بنی عبداللہ بن ابی بکر کے خادم کے ساتھ مکہ گئی۔ اس نے دونوں مولات کے ساتھ سبز کپڑے سے سلائی کی ہوئی دیگ کا کپڑا بھیجا۔ لڑکے نے اولے کو لیا، اسے چیر دیا، نکالا اور کھال یا فر سے سی دیا۔ جب مولات مدینہ پہنچے تو انہوں نے اسے اس کے خاندان کے حوالے کیا، لیکن وہ ٹکڑے ملے لیکن اولے نہیں ملے۔ انہوں نے عائشہ سے بات کی اور غلام پر الزام لگایا، جس نے اعتراف کیا۔ عائشہ نے اسے حکم دیا کہ اس کا ہاتھ کاٹ دے، اور کہا: یہ کٹائی ایک چوتھائی دینار یا اس سے زیادہ کی ہے۔ {cite:muwatta-maruf-1997 p.395} {cite:muwatta-maruf-1997 p.396}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/aisha|عائشہ بنت ابی بکر]]، و [[person/abdullah-ibn-abi-bakr-ibn-hazm|abdullah ibn abi bakr ibn hazm]]، و [[person/amra-bint-abd-al-rahman|amra bint abd al rahman]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qat-al-yad|qat al yad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2410 میں موجود ہے۔ {cite:muwatta-maruf-1997 2410} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2410}

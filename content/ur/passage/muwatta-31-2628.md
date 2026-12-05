@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2628
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2628.md}
 ---
-## موجز
-مالک، ابن شہاب سے، وہ علی بن حسین بن علی بن ابی طالب سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: آدمی کے اسلام کی خوبی یہ ہے کہ وہ اس چیز کو چھوڑ دے جو اس سے متعلق نہ ہو۔ محقق ذکر کرتے ہیں کہ موطا کے رواۃ کی ایک جماعت نے اسے مالک سے مرسل روایت کیا، اور خالد بن عبدالرحمن اور موسیٰ بن داود نے مالک سے متصل روایت کیا، اور ابن عبدالبر کے نزدیک ارسال زیادہ مشہور اور کثیر ہے۔ {cite:muwatta-maruf-1997 p.487}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و[[person/ali-ibn-husayn-ibn-ali|علی بن حسین بن علی]]۔ ویُبنی علیه فی ابواب [[concept/husn-al-khuluq|حسنِ خلق]]۔
+## خلاصہ
+مالک ابن شہاب سے علی بن حسین ابن علی ابن ابی طالب سے روایت کرتے ہیں کہ رسول اللہ نے فرمایا: انسان کے لیے اچھا ہے کہ وہ اسلام قبول کرے اور وہ چیز چھوڑ دے جو اس سے متعلق نہیں۔ محقق ذکر کرتا ہے کہ موطنہ کے ایک گروہ نے یہ روایت ملک سے مرسیل راوی کے طور پر سنائی، اور خالد بن عبدالرحمن اور موسیٰ ابن داود نے مالک کی روایت کو مسلسل روایت کے طور پر بیان کیا، اور یہ نقل ابن عبد البار کے مطابق زیادہ مشہور ہے۔ {cite:muwatta-maruf-1997 p.487}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و [[person/ali-ibn-husayn-ibn-ali|ali ibn husayn ibn ali]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/husn-al-khuluq|husn al khuluq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2628 میں موجود ہے۔ {cite:muwatta-maruf-1997 2628} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2628}

@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2154
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-22-2154.md}
 ---
-## موجز
-مالک، یحییٰ بن سعید سے، وہ سعید بن المسیب سے روایت کرتے ہیں کہ شام کے ایک شخص، جسے ابن خیبری کہا جاتا تھا، نے اپنی بیوی کے ساتھ ایک مرد کو پایا تو اسے قتل کر دیا، یا اس نے اسے اور عورت کو قتل کیا، پس معاویہ بن ابی سفیان پر اس کا فیصلہ مشکل ہو گیا، تو انہوں نے ابو موسیٰ اشعری کو لکھا کہ علی بن ابی طالب سے اس بارے میں پوچھیں۔ ابو موسیٰ نے علی سے پوچھا، تو انہوں نے کہا: میں ابو حسن ہوں: اگر وہ چار گواہ نہ لائے تو اسے اس کا پورا بدلہ دیا جائے۔ {cite:muwatta-maruf-1997 p.281} {cite:muwatta-maruf-1997 p.282}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-22-aqdiya|الموطأ، كتاب الأقضية]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و[[person/said-ibn-al-musayyab|سعید بن المسیب]]، و[[person/muawiya-ibn-abi-sufyan|معاویہ بن ابی سفیان]]، و[[person/abu-musa-al-ashari|ابو موسیٰ اشعری]]، و[[person/ali-ibn-abi-talib|علی بن ابی طالب]]۔ ویُبنی علیه فی ابواب [[concept/qada|قضاء]]۔
+## خلاصہ
+مالک نے یحییٰ ابن سعید سے سعید بن المسیب سے روایت کی کہ قوم الشام سے ایک شخص ابن خیبر نے اپنی بیوی کے ساتھ ایک آدمی کو پایا اور اسے قتل کر دیا، یا قتل کر دیا۔ اس سے معاویہ بن ابی سفیان کے لیے اس کا فیصلہ کرنا مشکل ہو گیا، اس لیے انہوں نے ابو موسیٰ الاشعری کو خط لکھا اور علی ابن ابی طالب سے اس بارے میں پوچھا۔ ابو موسیٰ نے علی سے پوچھا، تو اس نے کہا: میں ابو حسن ہوں: اگر وہ چار شہداء نہیں لائے تو سب کو دے دے۔ {cite:muwatta-maruf-1997 p.281} {cite:muwatta-maruf-1997 p.282}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-22-aqdiya|الموطہ، کتاب عدالتی امور]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/yahya-ibn-said-al-ansari|یحییٰ بن سعید بن قیس الانصاری]]، و [[person/said-ibn-al-musayyab|سعید بن المصیب]]، و [[person/muawiya-ibn-abi-sufyan|معاویہ ابن ابی سفیان]]، و [[person/abu-musa-al-ashari|ابو موسیٰ العشعرری]]، و [[person/ali-ibn-abi-talib|علی ابن ابی طالب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qada|qada]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2154 میں موجود ہے۔ {cite:muwatta-maruf-1997 2154} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2154}

@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2772
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2772.md}
 ---
-## موجز
-مالک، ابو النضر سے، وہ عبیداللہ بن عبداللہ بن عتبہ بن مسعود سے روایت کرتے ہیں کہ وہ ابو طلحہ الانصاری کی عیادت کو گئے تو ان کے پاس سہل بن حنیف موجود تھے۔ ابو طلحہ نے ایک شخص کو بلایا تو اس نے ان کے نیچے سے ایک نمط ⁦(قالین)⁩ کھینچ لیا۔ سہل نے کہا: تم نے اسے کیوں کھینچا؟ ابو طلحہ نے کہا: اس لیے کہ اس پر تصویریں ہیں، اور ان کے بارے میں رسول اللہ نے وہ فرمایا جو تم جانتے ہو۔ سہل نے کہا: کیا رسول اللہ نے نہیں فرمایا: مگر وہ جو کپڑے میں نقش ہو؟ ابو طلحہ نے کہا: ہاں، لیکن یہ میرے دل کے لیے زیادہ پاکیزہ ہے۔ محقق ذکر کرتے ہیں کہ ابن عبدالبر کے قول کے مطابق درست یہ ہے کہ عبیداللہ کے ساتھ داخل ہونے والے عثمان بن حنیف تھے، نہ کہ سہل۔ {cite:muwatta-maruf-1997 p.555} {cite:muwatta-maruf-1997 p.556}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/abu-al-nadr|ابو النضر]]، و[[person/ubaydallah-ibn-abdallah-ibn-utba|عبیداللہ بن عبداللہ بن عتبہ]]، و[[person/abu-talha-al-ansari|ابو طلحہ الانصاری]]، و[[person/sahl-ibn-hunayf|سہل بن حنیف]]، و[[person/uthman-ibn-hunayf|عثمان بن حنیف]]۔ ویُبنی علیه فی ابواب [[concept/suwar|تصاویر]]۔
+## خلاصہ
+مالک ابو النادر سے عبید اللہ بن عبداللہ بن عتبہ بن مسعود سے روایت کرتے ہیں کہ وہ ابو طلحہ الانصاری کے پاس آئے تاکہ ان سے ملیں، اور ساحل بن حنیف کو ان کے ساتھ پایا۔ ابو طلحہ نے ایک آدمی کو بلایا اور نیچے سے ایک نقش ہٹایا۔ سہل نے کہا: تم نے اسے کیوں ہٹایا؟ انہوں نے کہا: کیونکہ اس میں تصاویر ہیں، اور رسول اللہ نے جتنا مجھے معلوم ہے اس کے بارے میں کہا تھا۔ سہل نے فرمایا: کیا رسول اللہ نے نہیں کہا: سوائے اس کے کہ لباس پر نمبر کیا ہے؟ انہوں نے کہا: ہاں، لیکن یہ میرے لیے بہتر ہے۔ محقق ابن عبد البر کے بیان کا ذکر کرتا ہے کہ درست رائے یہ ہے کہ جو شخص عبیداللہ کے ساتھ داخل ہوا وہ عثمان بن حنیف ہے، نہ کہ سہل۔ {cite:muwatta-maruf-1997 p.555} {cite:muwatta-maruf-1997 p.556}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/abu-al-nadr|abu al nadr]]، و [[person/ubaydallah-ibn-abdallah-ibn-utba|عبیداللہ بن عبداللہ بن عتبہ]]، و [[person/abu-talha-al-ansari|ابو طلحہ الانصاری]]، و [[person/sahl-ibn-hunayf|sahl ibn hunayf]]، و [[person/uthman-ibn-hunayf|عثمان بن حنیف]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/suwar|suwar]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2772 میں موجود ہے۔ {cite:muwatta-maruf-1997 2772} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2772}

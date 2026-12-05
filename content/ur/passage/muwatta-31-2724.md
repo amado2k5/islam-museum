@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2724
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-31-2724.md}
 ---
-## موجز
-مالک کو بکیر بن عبداللہ بن الأشج سے، وہ ابن عطیہ سے پہنچا کہ رسول اللہ نے فرمایا: نہ عدوی ⁦(چھوت)⁩ ہے، نہ ہامہ، نہ صفر، اور بیمار کو تندرست پر نہ لایا جائے، اور تندرست جہاں چاہے وہاں جائے۔ لوگوں نے پوچھا: اے اللہ کے رسول، یہ کیا ہے؟ آپ نے فرمایا: یہ تکلیف ہے۔ محقق ذکر کرتے ہیں کہ یحییٰ نے اسے مرسل روایت کیا، اور ابو ہریرہ سے موصول روایت صحیحین میں ہے، اور ابن بکیر نے اسے ابو عطیہ الاشجعی سے روایت کیا جو مجہول ہیں اور ان سے حجت نہیں لی جاتی۔ {cite:muwatta-maruf-1997 p.534} {cite:muwatta-maruf-1997 p.535}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-31-jami|الموطأ، كتاب الجامع]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/bukayr-ibn-abdallah-ibn-ashajj|بکیر بن عبداللہ بن الأشج]]، و[[person/abu-atiyya-al-ashja-i|ابو عطیہ الاشجعی]]، و[[person/abu-hurayra|ابو ہریرہ]]۔ ویُبنی علیه فی ابواب [[concept/adwa|عدوی]]۔
+## خلاصہ
+مالک نے بقییر ابن عبداللہ بن الاحجاج سے ابن عطیہ سے روایت کی کہ رسول اللہ نے فرمایا: نہ انفیکشن، نہ گانٹھ، نہ جبیل، اور بیمار کو صفائی کے لیے جائز نہیں، اور جہاں چاہیں صفائی کی اجازت ہو۔ انہوں نے کہا: اے رسول اللہ، یہ کیا ہے؟ انہوں نے کہا: یہ نقصان ہے۔ تصدیق کنندہ میں ذکر ہے کہ یحییٰ نے اسے مرسل کے طور پر روایت کیا، اور یہ کہ نقل شدہ روایت ابو ہریرہ سے ہے دونوں صحیحوں میں، اور ابن بکیر نے اسے ابو عطیہ الاجماعی سے روایت کیا ہے، اور وہ نامعلوم ہیں اور بطور ثبوت استعمال نہیں کیے جا سکتے۔ {cite:muwatta-maruf-1997 p.534} {cite:muwatta-maruf-1997 p.535}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-31-jami|المواطہ، کتاب الجامع]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/bukayr-ibn-abdallah-ibn-ashajj|bukayr ibn abdallah ibn ashajj]]، و [[person/abu-atiyya-al-ashja-i|abu atiyya al ashja i]]، و [[person/abu-hurayra|ابو ہریرہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/adwa|adwa]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2724 میں موجود ہے۔ {cite:muwatta-maruf-1997 2724} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2724}

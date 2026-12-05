@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2430
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2430.md}
 ---
-## موجز
-مالک نے چھوٹے بچے اور اس غیر عربی کے بارے میں کہا جو فصیح نہ ہو: اگر ان دونوں کو ان کی حفاظت کی جگہ یا ان کے بند کمرے سے چرایا جائے تو چرانے والے پر ہاتھ کاٹنا ہے۔ اور اگر وہ اپنی حفاظت کی جگہ اور بند کمرے سے باہر نکل آئے تو چرانے والے پر ہاتھ کاٹنا نہیں، بلکہ وہ پہاڑ کے چرواہے کے جانور اور لٹکے ہوئے پھل کی مانند ہیں۔ {cite:muwatta-maruf-1997 p.402} {cite:muwatta-maruf-1997 p.403}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/qat-al-yad|قطع ید]]۔
+## خلاصہ
+مالک نے اس نوجوان لڑکے اور غیر عرب کے بارے میں کہا جو بولتا نہیں: اگر وہ ان کی حفاظت یا تالوں سے چوری کرتے ہیں تو چوری کرنے والے کو کاٹ دینا ہوگا۔ اگر وہ ان کی حفاظت چھوڑ کر بند کر دیں، تو چوری کرنے والا ادائیگی کا ذمہ دار نہیں؛ بلکہ وہ پہاڑی محافظ اور پھل کی طرح ہیں۔ {cite:muwatta-maruf-1997 p.402} {cite:muwatta-maruf-1997 p.403}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/qat-al-yad|qat al yad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2430 میں موجود ہے۔ {cite:muwatta-maruf-1997 2430} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2430}

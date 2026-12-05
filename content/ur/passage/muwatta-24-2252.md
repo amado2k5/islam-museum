@@ -2,10 +2,15 @@
 id: passage/muwatta-24-2252
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-24-2252.md}
 ---
-## موجز
-مالک، ابن شہاب سے، وہ عبیداللہ بن عبداللہ بن عتبہ بن مسعود سے روایت کرتے ہیں کہ ایک انصاری شخص اپنی ایک سیاہ فام لونڈی کو لے کر رسول اللہ کے پاس آیا اور کہا: اے اللہ کے رسول، مجھ پر ایک مومن گردن آزاد کرنا لازم ہے، اگر آپ اسے مومن سمجھتے ہیں تو میں اسے آزاد کر دوں۔ رسول اللہ نے اس سے فرمایا: کیا تم گواہی دیتی ہو کہ اللہ کے سوا کوئی معبود نہیں؟ اس نے کہا: ہاں۔ فرمایا: کیا تم گواہی دیتی ہو کہ محمد اللہ کے رسول ہیں؟ اس نے کہا: ہاں۔ فرمایا: کیا تم موت کے بعد اٹھائے جانے پر یقین رکھتی ہو؟ اس نے کہا: ہاں۔ تو رسول اللہ نے فرمایا: اسے آزاد کر دو۔ {cite:muwatta-maruf-1997 p.329} {cite:muwatta-maruf-1997 p.330}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-24-itq|الموطأ، كتاب العتق والولاء]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و[[person/ubaydallah-ibn-abdallah-ibn-utba|عبیداللہ بن عبداللہ بن عتبہ]]۔ ویُبنی علیه فی ابواب [[concept/itq|عتق]]۔
+## خلاصہ
+مالک ابن شہاب سے عبیداللہ ابن عبداللہ ابن عتبہ ابن مسعود سے روایت کرتے ہیں کہ انصار سے ایک آدمی رسول اللہ کے پاس اپنی سیاہ فام خاتون کے ساتھ آیا، اور اس نے کہا: اے رسول اللہ، مجھے ایک مومن غلام کو آزاد کرنا ہے؛ اگر تم اسے مومن سمجھتے ہو تو اسے آزاد کر دو۔ رسول اللہ نے کہا: کیا تم گواہی دیتی ہو کہ اللہ کے سوا کوئی معبود نہیں؟ انہوں نے کہا: ہاں۔ انہوں نے کہا: کیا تم گواہی دیتی ہو کہ محمد رسول اللہ ہیں؟ انہوں نے کہا: ہاں۔ انہوں نے کہا: کیا تم موت کے بعد قیامت پر یقین رکھتے ہو؟ انہوں نے کہا: ہاں۔ رسول اللہ نے کہا: انہوں نے اسے آزاد کر دیا۔ {cite:muwatta-maruf-1997 p.329} {cite:muwatta-maruf-1997 p.330}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-24-itq|المواطہ، آزادی اور وفاداری کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/muhammad-ibn-shihab-al-zuhri|محمد بن شہاب الزہری]]، و [[person/ubaydallah-ibn-abdallah-ibn-utba|عبیداللہ بن عبداللہ بن عتبہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/itq|itq]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2252 میں موجود ہے۔ {cite:muwatta-maruf-1997 2252} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2252}

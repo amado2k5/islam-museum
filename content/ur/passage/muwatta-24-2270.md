@@ -2,10 +2,15 @@
 id: passage/muwatta-24-2270
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-24-2270.md}
 ---
-## موجز
-مالک، ربیعہ بن ابی عبدالرحمن سے روایت کرتے ہیں کہ زبیر بن العوام نے ایک غلام خریدا اور اسے آزاد کیا، اور اس غلام کے ایک آزاد عورت سے بیٹے تھے۔ زبیر نے ان کا ولاء دعویٰ کیا، اور ان کی ماں کے موالی نے بھی ان کے ولاء کا دعویٰ کیا۔ وہ عثمان بن عفان کے پاس جھگڑے، تو عثمان نے ان کا ولاء زبیر کے حق میں فیصلہ دیا۔ {cite:muwatta-maruf-1997 p.337}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-24-itq|الموطأ، كتاب العتق والولاء]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/rabiah-ibn-abi-abd-al-rahman|ربیعہ بن ابی عبدالرحمن]]، و[[person/zubayr-ibn-al-awwam|زبیر بن العوام]]، و[[person/uthman-ibn-affan|عثمان بن عفان]]۔ ویُبنی علیه فی ابواب [[concept/wala|ولاء]]۔
+## خلاصہ
+مالک ربیع ابن ابی عبدالرحمن سے روایت کرتے ہیں کہ الزبیر بن العوام نے ایک غلام خریدا اور اسے آزاد کیا، اور اس غلام کے آزاد عورت سے بیٹے ہوئے۔ الزبیر نے ان کی بیعت کا دعویٰ کیا، اور ان کی والدہ کے آزاد شدہ افراد نے ان کی وفاداری کا دعویٰ کیا، اس لیے انہوں نے عثمان بن عفان سے اختلاف کیا، جو ان کی وفاداری کے ساتھ الزبیر کے حق میں حکومت کرتا تھا۔ {cite:muwatta-maruf-1997 p.337}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-24-itq|المواطہ، آزادی اور وفاداری کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/rabiah-ibn-abi-abd-al-rahman|rabiah ibn abi abd al rahman]]، و [[person/zubayr-ibn-al-awwam|الزبیر بن العوام]]، و [[person/uthman-ibn-affan|عثمان بن عفان]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/wala|wala]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ ان کے ریکارڈز 2270 میں موجود ہے۔ {cite:muwatta-maruf-1997 2270} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2270}

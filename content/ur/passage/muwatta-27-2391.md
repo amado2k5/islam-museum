@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2391
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-27-2391.md}
 ---
-## موجز
-مالک، نافع سے روایت کرتے ہیں کہ ایک غلام خمس کے غلاموں کی نگرانی کرتا تھا، اس نے ان غلاموں میں سے ایک لونڈی کو زبردستی اپنے ساتھ ملوث کیا اور اس سے صحبت کی، تو عمر بن الخطاب نے اسے کوڑے لگائے اور جلاوطن کیا، اور لونڈی کو اس لیے کوڑے نہ لگائے کہ اس کے ساتھ زبردستی کی گئی تھی۔ {cite:muwatta-maruf-1997 p.389}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-27-hudud|الموطأ، كتاب الحدود]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]، و[[person/nafi-al-madani|نافع المدنی]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/zina|زنا]]۔
+## خلاصہ
+مالک نافع سے روایت کرتے ہیں کہ ایک غلام جو خمز کے غلام کے اوپر کھڑا تھا، اسے کرایہ پر لیا، اور اس غلام کی ایک غلام لڑکی کو ملازمت دی گئی اور وہ بھی اس کے ساتھ فوت ہو گیا۔ عمر بن خطاب نے اسے کوڑے مارے اور جلاوطن کر دیا، لیکن اس نے اس نوجوان لڑکی کو کوڑے نہیں مارے کیونکہ اسے مجبور کیا گیا تھا۔ {cite:muwatta-maruf-1997 p.389}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-27-hudud|المواطہ، کتاب حدود]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/nafi-al-madani|نفعہ المدانی]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/zina|zina]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2391 میں موجود ہے۔ {cite:muwatta-maruf-1997 2391} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2391}

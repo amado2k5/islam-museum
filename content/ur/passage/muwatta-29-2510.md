@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2510
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-29-2510.md}
 ---
-## موجز
-یحییٰ، مالک سے، وہ زید بن اسلم سے، وہ مسلم بن جندب سے، وہ اسلم مولیٰ عمر بن الخطاب سے روایت کرتے ہیں کہ عمر نے داڑھ میں ایک اونٹ، ہنسلی میں ایک اونٹ، اور پسلی میں ایک اونٹ کا فیصلہ دیا۔ {cite:muwatta-maruf-1997 p.431}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-29-uqul|الموطأ، كتاب العقول]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]، و[[person/zayd-ibn-aslam|زید بن اسلم]]، و[[person/muslim-ibn-jundub|مسلم بن جندب]]، و[[person/aslam-mawla-umar|اسلم مولیٰ عمر]]، و[[person/umar-ibn-al-khattab|عمر بن الخطاب]]۔ ویُبنی علیه فی ابواب [[concept/diya|دیت]]۔
+## خلاصہ
+یحییٰ مالک سے زید بن اسلم سے مسلم ابن جندب، عمر بن خطاب کے آزاد کردہ آدمی سے روایت کرتے ہیں کہ عمر دانت پر اونٹ سے، اونٹ سے، اونٹ اور پسلی پر اونٹ کے ساتھ حکمرانی کرتا تھا۔ {cite:muwatta-maruf-1997 p.431}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-29-uqul|المواطہ، ذہنوں کی کتاب]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/muslim-ibn-jundub|muslim ibn jundub]]، و [[person/aslam-mawla-umar|aslam mawla umar]]، و [[person/umar-ibn-al-khattab|عمر ابن الخطاب]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/diya|diya]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2510 میں موجود ہے۔ {cite:muwatta-maruf-1997 2510} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2510}

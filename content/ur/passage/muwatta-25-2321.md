@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2321
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-25-2321.md}
 ---
-## موجز
-مالک کا قول: اس مکاتب کے بارے میں جو مر جائے اور ایسا مال چھوڑے جو کتابت کو پورا نہ کرے، اور اپنی کتابت میں ایک بیٹا اور ایک ام ولد چھوڑے، اور ام ولد چاہے کہ ان سب کی طرف سے کمائی کرے: وہ مال اسے دیا جائے گا اگر وہ امانت دار ہو اور کمانے کی طاقت رکھتی ہو، اور اگر وہ نہ طاقتور ہو نہ امانت دار تو اسے کچھ نہیں دیا جائے گا، اور وہ اور مکاتب کا بیٹا اپنے آقا کے غلام ہو کر لوٹ جائیں گے۔ {cite:muwatta-maruf-1997 p.357}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-25-mukatab|الموطأ، كتاب المكاتب]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن انس]]۔ ویُبنی علیه فی ابواب [[concept/mukatab|مکاتب]]، و[[concept/umm-walad|ام ولد]]۔
+## خلاصہ
+ملک نے مکتب میں فرمایا: وہ مر جاتا ہے اور ایسا پیسہ چھوڑ جاتا ہے جو لکھا نہیں جا سکتا، اس کے ساتھ ایک بچہ اور ایک بچے کی ماں رہ جاتا ہے۔ بچے کی ماں ان کی طرف سے دعا کرنا چاہتی تھی: اگر وہ اس کے سپرد ہو اور اتنی مضبوط ہو کہ اسے سنبھال سکے، تو پیسے اسے دیے جاتے ہیں، اور اگر وہ مضبوط یا محفوظ نہ ہو تو اسے کچھ نہیں دیا جاتا۔ وہ اور مکتبوں کا بیٹا غلام بن کر مکتب کے مالک کے پاس واپس چلے گئے۔ {cite:muwatta-maruf-1997 p.357}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-25-mukatab|الموطا، کتاب دفاتر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/mukatab|mukatab]]، و [[concept/umm-walad|umm walad]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2321 میں موجود ہے۔ {cite:muwatta-maruf-1997 2321} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2321}

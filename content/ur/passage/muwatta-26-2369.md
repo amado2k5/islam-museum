@@ -2,10 +2,15 @@
 id: passage/muwatta-26-2369
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muwatta-26-2369.md}
 ---
-## موجز
-بلاغ جو مالک کو پہنچا کہ عمر بن عبدالعزیز نے مدبر کے بارے میں فیصلہ دیا جب وہ زخمی کرے: آقا کو اختیار ہے کہ جو اس کی ملکیت میں ہے وہ زخمی کو سپرد کر دے، پس زخمی اس سے خدمت لے گا اور اس کے زخم کا حساب اس کی دیت سے کرے گا؛ پس اگر وہ آقا کے مرنے سے پہلے ادا کر دے تو وہ آقا کی طرف لوٹ جائے گا۔ {cite:muwatta-maruf-1997 p.375}
 
-## موضعه في المتحف
-یندرج في [[passage/muwatta-kitab-26-mudabbar|الموطأ، كتاب المدبر]]۔ مصدرہ [[work/muwatta-malik|الموطأ]]۔ یذکر [[person/malik-ibn-anas|مالک بن أنس]]، و[[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]]۔ ویُبنی علیه فی ابواب [[concept/tadbir|تدبیر]]۔
+## خلاصہ
+مالک نے بتایا کہ عمر ابن عبدالعزیز نے حکم دیا کہ اگر وہ زخمی ہو جائے تو اس کا مالک اپنی ملکیت زخمی شخص کو دے سکتا ہے، جو زخمیوں کو شفا دے گا اور اپنے خون کے پیسے سے زخموں کی تلافی کرے گا؛ اگر وہ اپنے مالک کی موت سے پہلے ادائیگی کرے گا تو وہ اپنے مالک کے پاس واپس جائے گا۔ {cite:muwatta-maruf-1997 p.375}
+
+## میوزیم میں اس کی جگہ
+میں گرتا ہے [[passage/muwatta-kitab-26-mudabbar|الموطا، کتاب المدبر]]. ماخذ [[work/muwatta-malik|المواطہ]]. ذکر [[person/malik-ibn-anas|مالک ابن انس]]، و [[person/umar-ibn-abd-al-aziz|عمر بن عبدالعزیز]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[concept/tadbir|tadbir]].
+
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/muwatta-malik|المواطہ]]، اور اس کا حوالہ اس کے ریکارڈز 2369 میں موجود ہے۔ {cite:muwatta-maruf-1997 2369} میوزیم کے ریکارڈ میں اسے موواتا میں ایک ناول کے طور پر درجہ بند کیا گیا ہے۔ {cite:muwatta-maruf-1997 2369}
