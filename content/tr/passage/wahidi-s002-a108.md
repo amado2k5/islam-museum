@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a108
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a108.md}
 ---
 
-## Summary
-al-Baqara 2:108 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Yoksa Resulunuza mı sormak istiyorsunuz?" — Bu konuda El-Vahidi'nin "Esbab Nuzul al-Kur'an"ında şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «أم تريدون أن تسألوا رسولكم».
+İbn Abbas şöyle dedi: Bu ayet Kureyş'ten Abdullah ibn Ebi Umeyye ve Rahat hakkında indirilmiştir. Dediler ki: Ey Muhammed, bize saf altın kadeh yap, Mekke topraklarını genişlet ve içinde nehirler fışkırt, böylece Sana inanalım. Allah bu ayeti indirdi. Yorumcular şöyle dediler: Yahudiler ve diğer karikçiler, Allah'ın Resulü'nün şunu söylemesini engelledi: Bazıları der ki: Musa'nın Tevrat'ı getirdiği gibi bize göklerden toplu bir kitap getirdi; ve kim diyor ki — kim Abdullah bin Ebi Umeyye el-Makhzumi — bana göklerden bir kitap getirdi: Dünyaların Rabbinden, İbn Ebi Umeyye'ye, bilin ki Muhammed'i insanlara gönderdim; ve kim derse: 'Sana inanmayacağız ve Allah'ı ve melekleri önceden getirmeyeceğiz' derse, Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakara suresi, 108. ayet. Ayet [[passage/quran-2-108|2-108]].
 
-قال ابن عباس نزلت هذه الآية في عبد الله بن أبي أمية ورهط من قريش، قالوا: يا محمد اجعل لنا الصفا ذهبا، ووسع لنا أرض مكة، وفجر الأنهار خلالها تفجيرا نؤمن بك، فأنزل الله هذه الآية. وقال المفسرون: إن اليهود وغيرهم من المشركين تمنعوا على رسول الله- فمن قائل يقول: يأتينا بكتاب من السماء جملة كما أتى موسى بالتوراة، ومن قائل يقول - وهو عبد الله بن أبي أمية المخزومي - إئتني بكتاب من السماء فيه: من رب العالمين، إلى ابن أبي أمية، اعلم أني قد أرسلت محمدا إلى الناس؛ ومن قائل يقول: لن نؤمن لك أو تأتي بالله والملائكة قبيلا فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-108|Kur'an 2-108]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 2:108'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 2:108} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:108}

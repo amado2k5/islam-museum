@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a001
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a001.md}
 ---
 
-## Summary
-al-Baqara 2:1 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "1, 2" — El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde bu yer hakkında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «1، 2».
+Ebu Osman el-Tekafi el-Za'ferani bize şöyle dedi: Ebu Amr ibn Matar bize şöyle dedi: Cefer ibn Muhammed ibn el-Leyt bize şöyle dedi: Ebu Hudeyfa bize şöyle dedi: Şibl bize İbn Ebi Nuceyh'den, Mücahid'den anlattı: Bu surenin başından itibaren müminler hakkında dört ayet indirilmiştir, onlardan sonra iki ayet kâfirler için, sonra on üç ayet ise münafıklar hakkında.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakkara suresi, 1. ayet. Ayet [[passage/quran-2-1|2-1]].
 
-أخبرنا أبو عثمان الثقفي الزعفراني قال: أخبرنا أبو عمرو بن مطر قال: أخبرنا جعفر بن محمد بن الليث قال: أخبرنا أبو حذيفة قال: حدثنا شبل عن ابن أبي نجيح، عن مجاهد قال: أربع آيات من أول هذه السورة نزلت في المؤمنين، وآيتان بعدها نزلتا في الكافرين، وثلاث عشرة بعدها نزلت في المنافقين.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-1|Kur'an 2-1]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:1'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 2:1} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:1}

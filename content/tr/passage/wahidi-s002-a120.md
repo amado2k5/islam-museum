@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a120
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a120.md}
 ---
 
-## Summary
-al-Baqara 2:120 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ne Yahudiler ne de Hristiyanlar sizden memnun kalmayacak" — bu konuda Al-Wahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde yer alır:
 
-The verse, in al-Wahidi's heading: «ولن ترضى عنك اليهود ولا النصارى».
+Yorumcular şöyle dediler: Peygamber'den ateşkes isterlerdi ve eğer onlara huzur verip rahatlık verirse onu takip edip onunla anlaşmalarını umarlardı, bu yüzden Allah bu ayeti indirdi. İbn Abbas şöyle dedi: Bu kıble ile ilgilidir, çünkü Medine Yahudileri ve Neceran Hristiyanları Peygamber'in kendi kıblelerini namaz kılmasını umuyordu, ancak Allah kıbleyi Kabe'ye çevirdiğinde onlar için zorlaştı ve onun dinlerinde onlarla aynı fikirde olmasından umutsuzca Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakara suresi, 120. ayet. Ayet [[passage/quran-2-120|2-120]].
 
-قال المفسرون: إنهم كانوا يسألون النبي- الهدنة ويطمعون أنهم إذا هادنهم وأمهلهم اتبعوه ووافقوه فأنزل الله هذه الآية. وقال ابن عباس: هذا في القبلة وذلك أن يهود المدينة ونصارى نجران كانوا يرجون أن يصلي النبي- إلى قبلتهم فلما صرف الله القبلة إلى الكعبة شق ذلك عليهم، فيئسوا منه أن يوافقهم على دينهم، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-120|Kur'an 2-120]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 2:120'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 2:120} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:120}

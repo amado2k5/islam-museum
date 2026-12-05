@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a168
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a168.md}
 ---
 
-## Summary
-al-Baqara 2:168 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ey insanlar, yeryüzünde yasal ve iyi olanı yiyin" — El-Vahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde bu yer hakkında şöyle geçmektedir:
 
-The verse, in al-Wahidi's heading: «يا أيها الناس كلوا مما في الأرض حلالا طيبا».
+El-Kalbi, Ebu Salih'ten şöyle anlatmıştır: Thaqif, Huza'ah ve Emir ibn Sa'sa'ah hakkında vahyedilmiştir; onlar sürmeyi ve hayvancılığı yasaklamış, gölü, Sa'ibah'ı, Wasila'yı ve koruyucuyu yasaklamışlardır.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakara suresi, 168. ayet. Ayet [[passage/quran-2-168|2-168]].
 
-قال الكلبي عن أبي صالح: نزلت في ثقيف وخزاعة وعامر بن صعصعة حرموا على أنفسهم من الحرث والأنعام وحرموا البحيرة والسائبة والوصيلة والحامي.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-168|Kur'an 2-168]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:168'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 2:168} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:168}

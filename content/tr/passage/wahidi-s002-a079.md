@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a079
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a079.md}
 ---
 
-## Summary
-al-Baqara 2:79 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Kitabı kendi elleriyle yazanlara yazık olsun" — El-Vahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde bu yer hakkında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «فويل للذين يكتبون الكتاب بأيديهم».
+Peygamber'in tanımını ve özelliğini değiştirenler hakkında vahyedildi. El-Kalbi, bahsettiğimiz zincirle şöyle dedi: Kitaplarında Allah'ın Elçisi'nin özelliğini değiştirdiler ve onu uzun bir Adem soyundan yaptılar, Raba'ah ise koyu tenliydi. Sahabelerine ve takipçilerine şöyle dediler: Kıyamet zamanı gönderilecek olan Peygamber'in özelliğine bakın, bu tanımdan farklı olarak. Hahamlar ve alimler tüm Yahudilerden yiyecek almışlardı, bu yüzden bu özelliği açıklarlarsa yiyeceklerinin kaybolacağından korktular, bu yüzden değiştirdiler.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakarah suresi, 79. ayet. Ayet [[passage/quran-2-79|2-79]].
 
-نزلت في الذين غيروا صفة النبي- وبدلوا نعته، قال الكلبي بالإسناد الذي ذكرنا: إنهم غيروا صفة رسول الله - في كتابهم وجعلوه آدم سبطا طويلا، وكان ربعة أسمر، وقالوا لأصحابهم وأتباعهم: انظروا إلى صفة النبي، الذي يبعث في آخر الزمان، ليس يشبه نعت هذا، وكانت للأحبار والعلماء مأكلة من سائر اليهود، فخافوا أن يذهبوا مأكلتهم إن بينوا الصفة، فمن ثم غيروا.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-79|Kur'an 2-79]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:79'da geçer. {cite:asbab-nuzul-wahidi-shamela-11314 2:79} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:79}

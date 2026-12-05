@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a142
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a142.md}
 ---
 
-## Summary
-al-Baqara 2:142 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Halkın aptalları şöyle der" — Bu konuda El-Vahidi'nin "Kur'an'ın Vahiy Nedenleri" adlı eserinde şöyle belirtilir:
 
-The verse, in al-Wahidi's heading: «سيقول السفهاء من الناس».
+Muhammed ibn Ahmed ibn Ca'far bize şöyle dedi: Zahir ibn Ahmed bize şöyle dedi: El-Hasan ibn Muhammed ibn Musab bize şöyle dedi: Yahya ibn Hakim bize şöyle dedi: Abdullah ibn Raja bize şöyle dedi: İsrail bize El-Ber'den Ebu İshak'tan anlattı; o da şöyle dedi: Allah'ın El-Peygamberi geldiğinde—on altı ya da on yedi ay boyunca Kudüs'e dua etti ve Allah'ın Elçisi Kabe'ye yüzleşmeyi sevdi. Allah vahyetti: {Yüzünü kesinlikle gökyüzünde dönerken göreceğiz} ve ayetin sonunda böyle devam etti. Halkın aptalları—yani Yahudiler—şöyle dedi: Neden bulundukları kıbleden yüz çevirdiler? Allah dedi ki: {De ki, Allah'a doğu ve batı olsun}, el-Buhari tarafından Abdullah bin Raca'dan rivayet edilen ayetin sonuna kadar.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakkara suresi, 142. ayet. Ayet [[passage/quran-2-142|2-142]].
 
-أخبرنا محمد بن أحمد بن جعفر قال: أخبرنا زاهر بن أحمد قال: أخبرنا الحسن بن محمد بن مصعب قال: حدثنا يحيى بن حكيم قال: حدثنا عبد الله بن رجاء قال: حدثنا إسرائيل عن أبي إسحاق عن البراء قال: لما قدم رسول الله - فصلى نحو بيت المقدس ستة عشر شهرا أو سبعة عشر شهرا وكان رسول الله- يحب أن يتوجه نحو الكعبة، فأنزل الله: {قد نرى تقلب وجهك في السماء} إلى آخر الآية، فقال السفهاء من الناس - وهم اليهود - ما ولاهم عن قبلتهم التي كانوا عليها؟ قال الله: {قل لله المشرق والمغرب} إلى آخر الآية، رواه البخاري عن عبد الله بن رجاء.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-142|Kur'an 2-142]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:142'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 2:142} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:142}
