@@ -2,10 +2,15 @@
 id: passage/muwatta-6-935
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-935.md}
 ---
-## Summary
-Malik transmits from Said ibn Abi Said al-Maqburi, from Ubayd ibn Jurayj, who said to Abdullah ibn Umar: I see you do four things that I have seen none of your companions do: you do not touch any of the corners except the two Yemeni ones; you wear Sabtian sandals; you dye with yellow; and when you are in Mecca people enter ihram when they see the new moon, but you do not enter ihram until the day of Tarwiya. Ibn Umar answered each. The editor notes that Abu Musab (1068), Ishaq al-Tabba, Suwayd, Abdallah ibn Idris and others transmitted it. {cite:muwatta-maruf-1997 p.448}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/ubayd-ibn-jurayj|Ubayd ibn Jurayj]], [[person/malik-ibn-anas|Malik ibn Anas]], [[place/mecca|Mecca]]. Built on in the chapters on [[practice/ihlal|the call to pilgrimage (ihlal)]] and [[practice/tawaf|circumambulation (tawaf)]].
+## Summary
+Malik narrates it from Sa'id ibn Abi Sa'id al-Maqbari from Ubayd ibn Jurayj, who said to Abdullah ibn Umar: I saw you make four things that I did not see any of your companions do: do not touch any of the pillars except the Yemenis, wear Sabtiyah sandals, and dye yellow. If you are in Mecca, the people will see the crescent and you will not reach the crescent until the day of Tarwiyah. Ibn Umar answered him about each one. The verifier mentions that he narrated it from Malik Abu Mus'ab (1068), Ishaq al-Tabba', Suwayd, Abdullah ibn Idris, and others. {cite:muwatta-maruf-1997 p.448}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/ubayd-ibn-jurayj|ubayd ibn jurayj]]، و [[person/malik-ibn-anas|Malik ibn Anas]]، و [[place/mecca|Mecca]]. And it is built on it in doors [[practice/ihlal|ihlal]]، و [[practice/tawaf|tawaf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 935. {cite:muwatta-maruf-1997 935} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 935}

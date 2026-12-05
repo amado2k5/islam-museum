@@ -2,10 +2,15 @@
 id: passage/muwatta-4-835
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-835.md}
 ---
-## Summary
-A saying of Malik: whoever dies owing a vow of freeing a slave, fasting, charity or a sacrificial camel, and bequeaths that it be fulfilled on his behalf from his property: charity and the camel come out of his third before other bequests, except what is like them; for what is owed by vow or otherwise is not like voluntary giving, so it is placed in his third only, not in his capital, because if it were allowed from his capital, he would delay other obligations owed by the deceased. The editor notes that Abu Musab transmitted it from Malik (833). {cite:muwatta-maruf-1997 p.407}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/nadhr|vows (nadhr)]] and [[practice/zakat|zakat]].
+## Summary
+A saying to Malik: Whoever dies and has a vow of a slave to free, fast, charity, or a body of animals, and he bequeaths that this be paid on his behalf from his wealth, then the charity and the body are in one-third of his life, and he begins with them on other bequests except for what is similar; because the obligatory vows and others are not like voluntary vows, so he makes it a third of it and not his capital, because if he were allowed to do so in his capital, the other person would have done similar things for him. The verifier mentions that he narrated it from Malik Abu Mus'ab (833). {cite:muwatta-maruf-1997 p.407}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/nadhr|nadhr]]، و [[practice/zakat|Zakat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 835. {cite:muwatta-maruf-1997 835} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 835}

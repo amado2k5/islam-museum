@@ -2,10 +2,15 @@
 id: passage/muwatta-4-823
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-823.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab, from Humayd ibn Abd al-Rahman ibn Awf, that he heard Muawiya ibn Abi Sufyan on the pulpit on the day of Ashura in the year he performed the pilgrimage, saying: people of Medina, where are your scholars? I heard the Messenger of God say of this day: this is the day of Ashura, and God did not make its fasting obligatory for you, but I am fasting, so whoever wishes may fast and whoever wishes may break the fast. The editor notes that Abu Musab and Suwayd transmitted it from Malik, and that Abu Musab and Malik make it part of the Musnad of Aisha and others. {cite:muwatta-maruf-1997 p.402}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muawiya-ibn-abi-sufyan|Muawiya ibn Abi Sufyan]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/humayd-ibn-abd-al-rahman-ibn-awf|Humayd ibn Abd al-Rahman ibn Awf]], [[place/medina|Medina]], [[person/muhammad|Muhammad]]. Built on in the chapters on [[practice/sawm-ashura|fasting on Ashura]].
+## Summary
+Malik narrates it from Ibn Shihab from Humayd ibn Abd al-Rahman ibn Awf, that he heard Muawiyah ibn Abi Sufyan on the day of Ashura in the year of Hajj while he was on the pulpit saying: O people of Medina, where are your scholars? I heard the Messenger of Allah say to this day: This is the day of Ashura, and Allah has not decreed fasting for you, while I am fasting. Whoever wishes, let him fast, and whoever wishes, let him break his fast. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd, and that Abu Mus'ab and Malik consider it from the Musnad of Aisha and others. {cite:muwatta-maruf-1997 p.402} {cite:muwatta-maruf-1997 p.403}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muawiya-ibn-abi-sufyan|Muawiyah ibn Abi Sufyan]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/humayd-ibn-abd-al-rahman-ibn-awf|humayd ibn abd al rahman ibn awf]]، و [[place/medina|Medina]]، و [[person/muhammad|Mohammed]]. And it is built on it in doors [[practice/sawm-ashura|sawm ashura]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 823. {cite:muwatta-maruf-1997 823} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 823}

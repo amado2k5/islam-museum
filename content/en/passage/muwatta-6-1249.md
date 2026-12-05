@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1249
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1249.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said that a man asked Umar ibn al-Khattab about a locust he killed while in ihram; Umar said to Kab: come, let us judge. Kab said: a dirham. Umar said to Kab: you find the dirhams; a date is better than a locust. {cite:muwatta-maruf-1997 p.555}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-said-al-ansari|Yahya ibn Said ibn Qays al-Ansari]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/kab-al-ahbar|Kab al-Ahbar]]. Built on in the chapters on [[concept/kaffara|expiation (kaffara)]] and [[practice/ihram|the state of ihram]].
+## Summary
+Malik narrates from Yahya ibn Sa'id that a man asked Umar ibn Al-Khattab about a locust he killed while he was in a state of ihram. Umar said to Ka'b, 'Come so we can judge.' Ka'b replied, 'One dirham.' Umar said to Ka'b, 'You will find dirhams; a date is better than a locust.' {cite:muwatta-maruf-1997 p.555}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/kab-al-ahbar|ink heel]]. And it is built on it in doors [[concept/kaffara|kaffara]]، و [[practice/ihram|ihram]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1249. {cite:muwatta-maruf-1997 1249} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1249}

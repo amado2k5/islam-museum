@@ -2,10 +2,15 @@
 id: passage/muwatta-4-803
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-803.md}
 ---
-## Summary
-Yahya said: Malik said: Hisham ibn Urwa said, Urwa ibn al-Zubayr said: I have not seen kissing for the fasting person lead to any good. The editor notes that Abu Musab and Suwayd transmitted it from Malik. {cite:muwatta-maruf-1997 p.394}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/hisham-ibn-urwa|Hisham ibn Urwa]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/sawm-ramadan|fasting in Ramadan]].
+## Summary
+Yahya says: Malik said: Hisham ibn Urwah said, Urwah ibn al-Zubayr said: I have not seen the qiblah for the fasting person invite to good. And the researcher mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd. {cite:muwatta-maruf-1997 p.394}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/sawm-ramadan|Fasting Ramadan]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 803. {cite:muwatta-maruf-1997 803} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 803}

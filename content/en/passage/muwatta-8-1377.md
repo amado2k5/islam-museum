@@ -2,10 +2,15 @@
 id: passage/muwatta-8-1377
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-8-1377.md}
 ---
-## Summary
-Malik says that the matter among them concerning a woman's vow is that it is binding on her without her husband's permission, and it is obligatory and established if it concerns her own body and does not harm her husband; but if it harms her husband he may prevent her, and it stays owed by her until she fulfils it. {cite:muwatta-maruf-1997 p.615}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-08-nudhur|the Muwatta, Book of Vows and Oaths]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions Malik ibn Anas. Built on in the chapters on [[concept/nadhr|vows (nadhr)]] and [[concept/kaffara|expiation (kaffara)]].
+## Summary
+Malik says that the matter among them regarding a woman's vow is that it is permissible for her without her husband's permission, and she must do so and it must be established if it is in her body and does not harm her husband. If it harms her husband, he may prevent her from doing so, and this remains with her until she fulfills it. {cite:muwatta-maruf-1997 p.615}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-08-nudhur|Al-Muwatta, Book of Vows and Oaths]]. Source [[work/muwatta-malik|Al-Muwatta]]. And it is built on it in doors [[concept/nadhr|nadhr]]، و [[concept/kaffara|kaffara]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1377. {cite:muwatta-maruf-1997 1377} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1377}

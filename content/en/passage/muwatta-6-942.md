@@ -2,10 +2,12 @@
 id: passage/muwatta-6-942
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-942.md}
 ---
-## Summary
-The first hadith in the chapter on single pilgrimage. Malik transmits from Abu al-Aswad Muhammad ibn Abd al-Rahman, from Urwa ibn al-Zubayr, from Aisha, wife of the Prophet, who said: we went out with the Messenger of God in the year of the Farewell Pilgrimage; some of us entered ihram for the lesser pilgrimage, some for the pilgrimage and the lesser pilgrimage together, and some for the pilgrimage; the Messenger of God entered ihram for the pilgrimage. Those who entered ihram for the lesser pilgrimage released themselves, and those who entered ihram for the pilgrimage, or combined the pilgrimage and the lesser pilgrimage, did not release themselves until the day of sacrifice. The editor notes that Abu Musab (1075) transmitted it from Malik, that al-Bukhari and others transmitted it, and that Ibn Abd al-Barr (al-Tamhid 17/239) hoped that Malik's transmission is more sound. {cite:muwatta-maruf-1997 p.450}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/aisha|Aisha bint Abi Bakr]], [[person/abu-al-aswad-muhammad-ibn-abd-al-rahman|Abu al-Aswad Muhammad ibn Abd al-Rahman]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/al-bukhari|al-Bukhari]]. Built on in the chapters on [[practice/ifrad|single pilgrimage (ifrad)]], [[practice/qiran|combined pilgrimage (qiran)]] and [[practice/umrah|the lesser pilgrimage (umrah)]].
+## Summary
+The first hadith in the chapter on the singular Hajj prayer. Malik narrates it from Abu al-Aswad Muhammad ibn Abd al-Rahman from Urwah ibn al-Zubayr from Aisha, the Prophet's wife, that she said: We went out with the Messenger of Allah in the year of the Farewell Pilgrimage; some of us were people for Umrah, some for Hajj and Umrah, some for Hajj, and some for the Messenger of Allah for Hajj. As for those who performed Umrah, they were halal, and those who performed Hajj or combined Hajj and Umrah did not become lawful until the day of sacrifice. The verifier mentions that he narrated it from Malik Abu Mus'ab (1075), and that Al-Bukhari and others narrated it, and that Ibn Abd al-Barr (Al-Tamhid 17/239) hopes that Malik's narration about it is more authentic. {cite:muwatta-maruf-1997 p.450} {cite:muwatta-maruf-1997 p.451}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/abu-al-aswad-muhammad-ibn-abd-al-rahman|abu al aswad muhammad ibn abd al rahman]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/al-bukhari|Muhammad bin Ismail al-Bukhari]]. And it is built on it in doors [[practice/ifrad|ifrad]]، و [[practice/qiran|qiran]]، و [[practice/umrah|umrah]].

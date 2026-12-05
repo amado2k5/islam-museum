@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1204
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1204.md}
 ---
-## Summary
-Malik transmits from Nafi from Abdullah ibn Umar that the Messenger of God made his camel kneel at the stony valley (al-Batha) at Dhu al-Hulayfa and prayed there. Nafi said that Abdullah ibn Umar used to do that. {cite:muwatta-maruf-1997 p.541}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/nafi-al-madani|Nafi al-Madani]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[place/dhu-al-hulayfa|Dhu al-Hulayfa]]. Built on in the chapters on [[practice/salah|prayer (salah)]].
+## Summary
+Malik narrates from Nafi' from Abdullah ibn Umar that the Messenger of Allah was in Al-Batha' near Dhu al-Hulayfa and prayed there. Nafi' said: Abdullah ibn Umar used to do that. {cite:muwatta-maruf-1997 p.541}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[place/dhu-al-hulayfa|Dhu al-Hulayfah]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1204. {cite:muwatta-maruf-1997 1204} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1204}

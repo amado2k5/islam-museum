@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1159
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1159.md}
 ---
-## Summary
-Malik transmits from Nafi, from Salim and Ubaydallah, the two sons of Abdallah ibn Umar, that their father used to send his household and children from Muzdalifa to Mina, so that they would pray the dawn prayer at Mina and throw the pebbles before people came. {cite:muwatta-maruf-1997 p.524}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/salim-ibn-abd-allah-ibn-umar|Salim ibn Abdallah ibn Umar ibn al-Khattab]], [[person/ubaydallah-ibn-umar|Ubaydallah ibn Umar]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[place/muzdalifa|Muzdalifa]], [[place/mina|Mina]]. Built on in the chapters on [[practice/ramy-al-jamarat|stoning the pillars (ramy al-jamarat)]].
+## Summary
+Malik narrates from Nafi' from Salim and Ubaydullah, sons of Abdullah ibn Umar, that their father used to lead his family and children from Muzdalifah to Mina until they prayed the dawn prayer in Mina and were thrown before the people arrived. {cite:muwatta-maruf-1997 p.524}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/salim-ibn-abd-allah-ibn-umar|Salim bin Abdullah bin Omar bin Al-Khattab]]، و [[person/ubaydallah-ibn-umar|Ubaidullah bin Omar]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[place/muzdalifa|Muzdalifah]]، و [[place/mina|Mona]]. And it is built on it in doors [[practice/ramy-al-jamarat|ramy al jamarat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1159. {cite:muwatta-maruf-1997 1159} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1159}

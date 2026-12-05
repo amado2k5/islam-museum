@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1348
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-7-1348.md}
 ---
-## Summary
-Malik transmits from Abd al-Rahman ibn Abi Sasaa that it reached him that Amr ibn al-Jamuh and Abdullah ibn Amr, the Ansar of Banu Salama, had their graves dug up by a flood; they were in one grave, and both were among those martyred on the day of Uhud. The grave was dug out to move them from their place; they were found unchanged, as if they had died yesterday; one of them had been wounded and had put his hand on the wound when he was buried, and it was like that; his hand was removed from the wound, then released and it returned as it was. Between Uhud and the day they were dug out there were forty-six years. The editor notes that this report is cut off in Malik's transmission, and that Ibn Abd al-Barr found sound routes with the same meaning. {cite:muwatta-maruf-1997 p.603}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-07-jihad|the Muwatta, Book of Jihad]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[place/uhud|Mount Uhud]]. Built on in the chapters on [[practice/dafn|burial (dafn)]] and [[practice/jihad|jihad]].
+## Summary
+Malik narrates from Abd al-Rahman ibn Abi Sa'sa'ah that he heard that Amr ibn al-Jamuh and Abdullah ibn Amr al-Ansari, the al-Salami al-Sulami, had dug their graves in the same grave, and they were among those martyred on the day of Uhud. He dug for them to change their place, but they found nothing changed, as if they had died yesterday. One of them had been wounded, so he placed his hand on his wound and buried him as before. His hand was removed from his wound, then sent away, and it returned as it was. There were forty-six years between Uhud and the day they were dug up. The verifier mentions that this report is unbroken according to Malik, and that it is connected from two authentic chains to a single meaning similar to that of Ibn Abd al-Barr. {cite:muwatta-maruf-1997 p.603}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-07-jihad|Al-Muwatta, the Book of Jihad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[place/uhud|Mount Uhud]]. And it is built on it in doors [[practice/dafn|dafn]]، و [[practice/jihad|jihad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1348. {cite:muwatta-maruf-1997 1348} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1348}

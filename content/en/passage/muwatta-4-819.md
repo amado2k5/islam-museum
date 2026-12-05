@@ -2,10 +2,15 @@
 id: passage/muwatta-4-819
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-819.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab that Saad ibn Abi Waqqas and Abdullah ibn Umar used to cup while they were fasting. The editor notes that Abu Musab, Suwayd and al-Shaybani (356) transmitted it from Malik, and that Abd al-Razzaq (7540) transmitted it from Mamar from al-Zuhri. {cite:muwatta-maruf-1997 p.401}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/saad-ibn-abi-waqqas|Saad ibn Abi Waqqas]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/hijama|cupping (hijama)]].
+## Summary
+Malik narrates from Ibn Shihab that Sa'd ibn Abi Waqqas and Abdullah ibn Umar used to perform nijjab while fasting. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, and Al-Shaybani (356), and that Abd al-Razzaq (7540) narrated it from Muammar from al-Zuhri. {cite:muwatta-maruf-1997 p.401}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/saad-ibn-abi-waqqas|Saad bin Abi Waqqas]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/hijama|hijama]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 819. {cite:muwatta-maruf-1997 819} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 819}

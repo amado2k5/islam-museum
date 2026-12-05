@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1319
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-7-1319.md}
 ---
-## Summary
-Malik transmits from Abd Rabbih ibn Said, from Amr ibn Shuayb, that the Messenger of God, when he returned from Hunayn wanting al-Jiranah, was asked by people until his camel came close to a tree and caught his cloak; he said: return my cloak to me. Then he said: if God had given you spoils of the herds of Tihama like the thorn trees, I would have divided them among you. Then he stood among the people and said: return the thread and the needle, for embezzlement is shame and fire and disgrace to its people on the Day of Resurrection. The editor notes that Ibn Abd al-Barr said the hadith is relayed in Malik's transmission from Amr ibn Shuayb, and that it is connected from Amr from his father from his grandfather. {cite:muwatta-maruf-1997 p.589}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-07-jihad|the Muwatta, Book of Jihad]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abd-rabbihi-ibn-said|Abd Rabbihi ibn Said]], [[person/amr-ibn-shuayb|Amr ibn Shuayb]], [[place/hunayn|Hunayn]], [[place/al-jiranah|al-Jiranah]]. Built on in the chapters on [[concept/ghanima|booty (ghanima)]].
+## Summary
+Malik narrates from Abd Rabbo ibn Sa'id from Amr ibn Shu'ayb that when the Messenger of Allah left Hunayn intending to al-Ja'ranah, the people asked him until his she-camel came close to a tree and clung to his cloak. He said, 'Return my cloak to me.' Then he said, 'If God were to reward you with something like Samar Tihama, He would have divided it among you.' Then he stood among the people and said: 'Perform the tailor and the seamstress, for theft is a disgrace, fire, and a blaze upon its people on the Day of Resurrection.' The verifier mentions that Ibn Abd al-Barr said the hadith is transmitted from Amr ibn Shu'ayb from Malik, and it was narrated continuously from Amr from his father from his grandfather. {cite:muwatta-maruf-1997 p.589}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-07-jihad|Al-Muwatta, the Book of Jihad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abd-rabbihi-ibn-said|abd rabbihi ibn said]]، و [[person/amr-ibn-shuayb|amr ibn shuayb]]، و [[place/hunayn|hunayn]]، و [[place/al-jiranah|al jiranah]]. And it is built on it in doors [[concept/ghanima|ghanima]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1319. {cite:muwatta-maruf-1997 1319} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1319}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1143
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1143.md}
 ---
-## Summary
-Malik transmits from Nafi that Abdullah ibn Umar used to say that what is feasible of an offering is a camel or a cow. The editor notes this is as stated. {cite:muwatta-maruf-1997 p.518}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-al-madani|Nafi al-Madani]]. Built on in the chapters on [[practice/hady|the offering (hady)]].
+## Summary
+Malik narrates from Nafi' that Abdullah ibn Umar used to say that what was possible of sacrificial animals was a camel or a cow. {cite:muwatta-maruf-1997 p.518}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-al-madani|Nafea Al-Madani]]. And it is built on it in doors [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1143. {cite:muwatta-maruf-1997 1143} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1143}

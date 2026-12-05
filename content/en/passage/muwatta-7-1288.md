@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1288
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-7-1288.md}
 ---
-## Summary
-Malik transmits from Zayd ibn Aslam that Abu Ubayda ibn al-Jarrah wrote to Umar ibn al-Khattab mentioning gatherings of the Romans and what he feared from them; Umar wrote to him that whenever a believing servant is struck by a hardship, God will bring relief after it, and that no hardship will overcome two eases; and he cited a verse in Surah Al Imran about patience, perseverance, guard duty and piety. {cite:muwatta-maruf-1997 p.574}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-07-jihad|the Muwatta, Book of Jihad]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/zayd-ibn-aslam|Zayd ibn Aslam]], [[person/abu-ubaydah-ibn-al-jarrah|Abu Ubaydah ibn al-Jarrah]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[practice/jihad|jihad]].
+## Summary
+Malik narrates from Zayd ibn Aslam that Abu Ubaidah ibn al-Jarrah wrote to Umar ibn al-Khattab mentioning to him the masses of the Romans and what he feared among them. Umar wrote to him that no matter how much a believing servant descends from a place of hardship, Allah will make relief after it, and that he will not overcome the hardship of two or more eases. He cited a verse in Surah Al-Imran about patience, perseverance, steadfastness, and piety. {cite:muwatta-maruf-1997 p.574}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-07-jihad|Al-Muwatta, the Book of Jihad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/zayd-ibn-aslam|zayd ibn aslam]]، و [[person/abu-ubaydah-ibn-al-jarrah|abu ubaydah ibn al jarrah]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[practice/jihad|jihad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1288. {cite:muwatta-maruf-1997 1288} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1288}

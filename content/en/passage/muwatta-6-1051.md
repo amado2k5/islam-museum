@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1051
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1051.md}
 ---
-## Summary
-Yahya said: Malik was asked about one who entered ihram for the pilgrimage from Mecca and then suffered a fracture, a torn belly, or a divorce from his wife; he said: whoever of them suffers this is held back, and owes what those held back from far regions owe. The editor notes that by the 'torn belly' is meant severe diarrhoea, and that Abu Musab (1169) transmitted it from Malik. {cite:muwatta-maruf-1997 p.487}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[place/mecca|Mecca]]. Built on in the chapters on [[practice/hajj|the pilgrimage (hajj)]].
+## Summary
+Yahya says: Malik was asked about those among the people of Mecca who performed Hajj, then suffered a fracture, a perforated abdomen, or a woman who was divorced; he said: Whoever is afflicted by this one among them is confined, and he will be treated like the people of the horizons if they are confined. The verifier mentions that the perforated abdomen is what causes severe diarrhea. He also mentions that he narrated it from Malik Abu Mus'ab (1169). {cite:muwatta-maruf-1997 p.487}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[place/mecca|Mecca]]. And it is built on it in doors [[practice/hajj|Hajj]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1051. {cite:muwatta-maruf-1997 1051} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1051}

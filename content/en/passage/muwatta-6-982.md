@@ -2,10 +2,15 @@
 id: passage/muwatta-6-982
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-982.md}
 ---
-## Summary
-Malik was asked about a man not from Mecca who entered Mecca for the lesser pilgrimage in the months of the pilgrimage, intending to stay in Mecca until he began the pilgrimage: is he an enjoyer? He said: yes, he is an enjoyer and not like the people of Mecca, even if he intends to stay, because he entered Mecca not being of its people; the offering or fasting is owed by one who is not of Mecca. The editor notes that Abu Musab (1112) transmitted it from Malik. {cite:muwatta-maruf-1997 p.463}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[place/mecca|Mecca]]. Built on in the chapters on [[practice/umrah|the lesser pilgrimage (umrah)]] and [[practice/hady|the offering (hady)]].
+## Summary
+Malik was asked about a man from not from Mecca who entered Mecca for Umrah during the months of Hajj, intending to stay in Mecca until the Hajj was established: Is he a Hajj resident? He said: Yes, he is a Muttutu' (temporary prayer), not like the people of Mecca, even if he wants to stay because he entered Mecca and is not among its people. The sacrificial offering or fasting is only for those who are not from Mecca. The verifier mentions that he narrated it from Malik Abu Mus'ab (1112). {cite:muwatta-maruf-1997 p.463}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[place/mecca|Mecca]]. And it is built on it in doors [[practice/umrah|umrah]]، و [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 982. {cite:muwatta-maruf-1997 982} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 982}

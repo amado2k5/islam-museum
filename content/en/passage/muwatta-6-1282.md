@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1282
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1282.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab, from Salim ibn Abdallah, from Abdullah ibn Umar, that he used to say the same as Aisha's view. {cite:muwatta-maruf-1997 p.569}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/salim-ibn-abd-allah-ibn-umar|Salim ibn Abdallah ibn Umar ibn al-Khattab]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]]. Built on in the chapters on [[practice/sawm|fasting (sawm)]].
+## Summary
+Malik narrates from Ibn Shihab from Salim ibn Abdullah from Abdullah ibn Umar that he used to say something similar to Aisha's statement. {cite:muwatta-maruf-1997 p.569}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/salim-ibn-abd-allah-ibn-umar|Salim bin Abdullah bin Omar bin Al-Khattab]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]. And it is built on it in doors [[practice/sawm|sawm]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1282. {cite:muwatta-maruf-1997 1282} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1282}

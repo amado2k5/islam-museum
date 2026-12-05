@@ -2,10 +2,15 @@
 id: passage/muwatta-5-884
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-5-884.md}
 ---
-## Summary
-Ziyad reports from Malik from Ibn Shihab that the Messenger of God went to relieve himself in the houses. The editor notes that the words 'while he was in seclusion' dropped from copy M, and that Abu Musab (881) transmitted it from Malik. {cite:muwatta-maruf-1997 p.426}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-05-itikaf|the Muwatta, Book of Seclusion (itikaf)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]]. Built on in the chapters on [[concept/itikaf|seclusion (itikaf)]].
+## Summary
+Ziyad narrates it from Malik from Ibn Shihab that the Messenger of Allah used to go to homes for human needs. The verifier mentions that the phrase "while he was in seclusion" was omitted from manuscript M, and that he narrated it from Malik Abu Mus'ab (881). {cite:muwatta-maruf-1997 p.426}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-05-itikaf|Al-Muwatta', The Book of I'tikaf]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[concept/itikaf|itikaf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 884. {cite:muwatta-maruf-1997 884} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 884}

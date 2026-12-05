@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1253
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1253.md}
 ---
-## Summary
-Malik says that the matter about the ransom for harm is that no one ransoms until he does what obliges the ransom, and that expiation is due only once it is obligatory on its owner; and he may place his ransom wherever he wishes, whether an offering, fasting or charity, in Mecca or in other lands. {cite:muwatta-maruf-1997 p.558}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[place/mecca|Mecca]]. Built on in the chapters on [[concept/kaffara|expiation (kaffara)]], [[practice/hady|the offering (hady)]] and [[practice/sawm|fasting (sawm)]].
+## Summary
+Malik says regarding the ransom of harm that the ruling is that no one should perform ransom until he does what requires the ransom, and that the expiation is only after it becomes obligatory on the owner, and that he may pay his ransom wherever he wishes, whether by performing rituals, fasting, or charity, in Mecca or any other land. {cite:muwatta-maruf-1997 p.558}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[place/mecca|Mecca]]. And it is built on it in doors [[concept/kaffara|kaffara]]، و [[practice/hady|hady]]، و [[practice/sawm|sawm]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1253. {cite:muwatta-maruf-1997 1253} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1253}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1152
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1152.md}
 ---
-## Summary
-Malik transmits from Hisham ibn Urwa, from Abdallah ibn al-Zubayr, that he used to say: know that all of Arafat is a place of standing except the valley of Urana, and that all of Muzdalifa is a place of standing except the valley of Muhassir. The editor notes this is as stated. {cite:muwatta-maruf-1997 p.522}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/hisham-ibn-urwa|Hisham ibn Urwa]], [[person/abdallah-ibn-zubayr|Abdallah ibn al-Zubayr]], [[place/arafat|Arafat]], [[place/muzdalifa|Muzdalifa]]. Built on in the chapters on [[practice/hajj|the pilgrimage (hajj)]].
+## Summary
+Malik narrates from Hisham ibn Urwah from Abdullah ibn al-Zubayr that he used to say, 'Know that all of Arafah is a stopover except for the Urnah tribe, and that all of Muzdalifah is a stop except for the Muhasser tribe.' {cite:muwatta-maruf-1997 p.522}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/abdallah-ibn-zubayr|abdallah ibn zubayr]]، و [[place/arafat|Arafat]]، و [[place/muzdalifa|Muzdalifah]]. And it is built on it in doors [[practice/hajj|Hajj]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1152. {cite:muwatta-maruf-1997 1152} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1152}

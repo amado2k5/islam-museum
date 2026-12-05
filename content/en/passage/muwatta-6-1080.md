@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1080
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1080.md}
 ---
-## Summary
-A saying of Malik about Umar's words: for the last rite is the circumambulation of the House: that is in our view, God knows best, because of God's words: whoever honours the rites of God, it is from the piety of hearts (Al-Hajj 32), and His words: then their release is at the Ancient House (Al-Hajj 33). So the release from all the rites and their end is at the Ancient House. The editor notes that Abu Musab (1443) transmitted it from Malik. {cite:muwatta-maruf-1997 p.496}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/tawaf|circumambulation (tawaf)]] and [[practice/hajj|the pilgrimage (hajj)]].
+## Summary
+Malik's statement regarding Umar's statement: 'The last rite is circumambulation of the Kaaba,' as we see that, and Allah knows best, based on Allah's saying: 'Whoever honors the symbols of Allah, for they are from the piety of hearts.' And His saying: 'Then their place is the Old House,' so the place for all rituals and their ending is the Old House. The verifier mentions that he narrated it from Malik Abu Mus'ab (1443). {cite:muwatta-maruf-1997 p.496} {cite:muwatta-maruf-1997 p.497}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/tawaf|tawaf]]، و [[practice/hajj|Hajj]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1080. {cite:muwatta-maruf-1997 1080} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1080}

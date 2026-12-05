@@ -2,10 +2,15 @@
 id: passage/muwatta-4-798
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-798.md}
 ---
-## Summary
-Malik transmits from Hisham ibn Urwa, from his father, from Aisha, Mother of the Believers, that she said: the Messenger of God used to kiss some of his wives while fasting, and then she laughed. The editor notes that Abu Musab, Suwayd, al-Qa'nabi (al-Bukhari 1928), al-Jawhari and al-Shafii transmitted it from Malik, and refers to al-Tamhid (22/139). {cite:muwatta-maruf-1997 p.393}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/aisha|Aisha bint Abi Bakr]], [[person/hisham-ibn-urwa|Hisham ibn Urwa]], [[person/al-bukhari|al-Bukhari]]. Built on in the chapters on [[practice/sawm-ramadan|fasting in Ramadan]].
+## Summary
+Malik narrates it from Hisham ibn Urwah from his father from Aisha, the Mother of the Believers, who said: If the Messenger of Allah kisses some of his wives while he is fasting, then she laughed. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, and Al-Qa'nabi according to Al-Bukhari (1928), Al-Jawhari, and Al-Shafi'i, and he refers to Al-Tamhid (22/139). {cite:muwatta-maruf-1997 p.393}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/al-bukhari|Muhammad bin Ismail al-Bukhari]]. And it is built on it in doors [[practice/sawm-ramadan|Fasting Ramadan]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in his records is 798. {cite:muwatta-maruf-1997 798} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 798}

@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1070
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1070.md}
 ---
-## Summary
-A saying of Malik about a man who enters circumambulation and forgets until he has circumambulated eight or nine rounds: he stops if he knows he has added, then prays two rak'as and does not count what he added; and he should not build on the nine until he has prayed after seven, because the Sunna in circumambulation is to follow every seven with two rak'as. The editor notes that Abu Musab (1293) transmitted it from Malik. {cite:muwatta-maruf-1997 p.494}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/tawaf|circumambulation (tawaf)]].
+## Summary
+Malik's statement about a man entering Tawaf and forgetting until he completes eight or nine Tawaf: He said: He should cut off if he knows he has increased, then pray two rak'ahs without counting on what he has added. It is not appropriate to build on nine until he has prayed seventy in total, because the Sunnah in Tawaf is to follow every seven rak'ahs. The verifier mentions that he narrated it from Malik Abu Mus'ab (1293). {cite:muwatta-maruf-1997 p.494}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/tawaf|tawaf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1070. {cite:muwatta-maruf-1997 1070} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1070}

@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1329
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-7-1329.md}
 ---
-## Summary
-It reached Malik from Abu al-Nadr, client of Umar ibn Ubaydallah, that the Messenger of God said of the martyrs of Uhud: I bear witness over these. Abu Bakr al-Siddiq said: are we not, Messenger of God, their brothers? We became Muslim as they did, and we strove as they strove. The Messenger of God said: yes, but I do not know what you will do after me. Abu Bakr wept, then wept again, and said: shall we be living after you? The editor notes that Ibn Abd al-Barr said it is relayed in all Muwatta transmitters, and that its meaning is supported by many sound routes. {cite:muwatta-maruf-1997 p.594}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-07-jihad|the Muwatta, Book of Jihad]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abu-al-nadr|Abu al-Nadr]], [[person/abu-bakr|Abu Bakr al-Siddiq]], [[place/uhud|Mount Uhud]]. Built on in the chapters on [[concept/shahada|martyrdom (shahada)]] and [[practice/jihad|jihad]].
+## Summary
+Malik narrates that he heard from Abu al-Nadr, the freedman of Umar ibn Ubayd Allah, that the Messenger of Allah said to the martyrs of one of these people, 'I bear witness against them.' Abu Bakr al-Siddiq said, 'Are we, O Messenger of Allah, among their brothers?' We embraced Islam as they did, and we fought as they struggled? The Messenger of Allah said, 'Yes, but I do not know what you will say after me.' Abu Bakr wept, then wept, and then said, 'Who will we be after you?' The researcher mentions that Ibn Abd al-Barr said it is a mursal narration among all the narrators of the Muwatta, and its meaning is supported by many authentic sources. {cite:muwatta-maruf-1997 p.594}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-07-jihad|Al-Muwatta, the Book of Jihad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abu-al-nadr|abu al nadr]]، و [[person/abu-bakr|Abu Bakr al-Siddiq]]، و [[place/uhud|Mount Uhud]]. And it is built on it in doors [[concept/shahada|The two certificates]]، و [[practice/jihad|jihad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1329. {cite:muwatta-maruf-1997 1329} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1329}

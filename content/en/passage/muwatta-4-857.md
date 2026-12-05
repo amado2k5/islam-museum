@@ -2,10 +2,15 @@
 id: passage/muwatta-4-857
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-4-857.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said, from Abu Salama ibn Abd al-Rahman, that he heard Aisha, wife of the Prophet, say: I used to owe fasting from Ramadan, and I could not fast it until Shaban came. The editor notes that Abu Musab (834), al-Baghawi, Suwayd, al-Qa'nabi in Abu Dawud and al-Jawhari transmitted it. {cite:muwatta-maruf-1997 p.414}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-04-siyam|the Muwatta, Book of Fasting]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/aisha|Aisha bint Abi Bakr]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said ibn Qays al-Ansari]], [[person/abu-salama-ibn-abd-al-rahman|Abu Salama ibn Abd al-Rahman]]. Built on in the chapters on [[concept/qada-al-sawm|making up fasts (qada al-sawm)]].
+## Summary
+Malik narrates it from Yahya ibn Sa'id from Abu Salamah ibn Abd al-Rahman that he heard Aisha, the wife of the Prophet, say: If it is for me to fast from Ramadan, then I cannot fast it until Sha'ban comes. The verifier mentions that he narrated it from Malik, Abu Mus'ab (834), and through his chain al-Baghawi, Suwayd, and al-Qa'nabi according to Abu Dawood and al-Jawhari. {cite:muwatta-maruf-1997 p.414}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-04-siyam|Al-Muwatta, Book of Fasting]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/aisha|Aisha bint Abi Bakr]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]. And it is built on it in doors [[concept/qada-al-sawm|qada al sawm]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 857. {cite:muwatta-maruf-1997 857} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 857}

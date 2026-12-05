@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1166
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1166.md}
 ---
-## Summary
-It reached Malik that the Messenger of God said: at Mina this is the place of sacrifice, and all of Mina is a place of sacrifice; and about the lesser pilgrimage he said: this is the place of sacrifice, meaning al-Marwa; and all the paths and roads of Mecca are places of sacrifice. The editor notes that the hadith is reported connected from Jabir with a good chain. {cite:muwatta-maruf-1997 p.526}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[place/mina|Mina]], [[place/mecca|Mecca]]. Built on in the chapters on [[practice/dhabh|slaughter (dhabh)]] and [[practice/umrah|the lesser pilgrimage (umrah)]].
+## Summary
+Malik reported that the Messenger of Allah said: In Mina, this is the slaughtered one, and every Mina is a slaughterhouse, and he said about Umrah this is a slaughtered one, meaning Marwah, and all the rough roads and roads of Mecca are slaughtered. The verifier mentions that the hadith was narrated connected from Jabir's hadith with a good chain of transmission. {cite:muwatta-maruf-1997 p.526}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[place/mina|Mona]]، و [[place/mecca|Mecca]]. And it is built on it in doors [[practice/dhabh|dhabh]]، و [[practice/umrah|umrah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1166. {cite:muwatta-maruf-1997 1166} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1166}

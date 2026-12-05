@@ -2,10 +2,15 @@
 id: passage/muwatta-5-873
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-5-873.md}
 ---
-## Summary
-A saying of Malik: the one in seclusion enters the place where he wants to be in seclusion before sunset on the night he intends to begin, so that his seclusion starts from the beginning of the night. The editor notes that Abu Musab (866) transmitted it from Malik. {cite:muwatta-maruf-1997 p.421}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-05-itikaf|the Muwatta, Book of Seclusion (itikaf)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/itikaf|seclusion (itikaf)]].
+## Summary
+A statement from Malik: The one observing i'tikaf enters the place where he wants to perform i'tikaf before sunset on the night he intends to perform i'tikaf, so that he can begin his i'tikaf at the beginning of the night. The verifier mentions that he narrated it from Malik Abu Mus'ab (866). {cite:muwatta-maruf-1997 p.421}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-05-itikaf|Al-Muwatta', The Book of I'tikaf]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/itikaf|itikaf]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 873. {cite:muwatta-maruf-1997 873} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 873}

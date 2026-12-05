@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1042
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1042.md}
 ---
-## Summary
-Malik transmits from Nafi, from Abdullah ibn Umar, that when he set out for Mecca to perform the lesser pilgrimage during the strife, he said: if I am turned away from the House, we will do as we did with the Messenger of God; so he entered ihram for the lesser pilgrimage; then he considered his affair and said: their rulings are only one. Then he called his companions to witness that he had made the pilgrimage obligatory together with the lesser pilgrimage; then he went on until he came to the House, circumambulated it once, considered that sufficient for him, and gave an offering. The editor notes that Abu Musab (1173) and Ismail ibn Abi Uways in al-Bukhari (1813) transmitted it. {cite:muwatta-maruf-1997 p.484}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-mawla-ibn-umar|Nafi, client of Ibn Umar]], [[person/muhammad|Muhammad]], [[person/al-bukhari|al-Bukhari]]. Built on in the chapters on [[practice/qiran|combined pilgrimage (qiran)]], [[practice/tawaf|circumambulation (tawaf)]] and [[practice/hady|the offering (hady)]].
+## Summary
+Malik narrates it from Nafi' from Abdullah ibn Umar that he said when he went out to Mecca performing Umrah during the trial: If you turn away from the House, we will do as we did with the Messenger of Allah. He performed Umrah, then looked into his matter and said: Only one commanded them. Then he testified to his companions that he had made Hajj obligatory along with Umrah, then he left until he reached the House, performed one Tawaf, and found that rewarding and gifted. The verifier mentions that he narrated it from Malik Abu Mus'ab (1173), Ismail ibn Abi Uways according to Al-Bukhari (1813), and others. {cite:muwatta-maruf-1997 p.484}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/muhammad|Mohammed]]، و [[person/al-bukhari|Muhammad bin Ismail al-Bukhari]]. And it is built on it in doors [[practice/qiran|qiran]]، و [[practice/tawaf|tawaf]]، و [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1042. {cite:muwatta-maruf-1997 1042} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1042}

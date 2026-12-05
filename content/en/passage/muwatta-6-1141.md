@@ -2,10 +2,15 @@
 id: passage/muwatta-6-1141
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-1141.md}
 ---
-## Summary
-It reached Malik that Abdullah ibn Abbas used to say that what is feasible of an offering is a sheep. The editor notes this is as stated. {cite:muwatta-maruf-1997 p.518}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]]. Built on in the chapters on [[practice/hady|the offering (hady)]].
+## Summary
+Malik heard that Abdullah ibn Abbas used to say that the only sacrificial animal he could obtain was a sheep. {cite:muwatta-maruf-1997 p.518}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]. And it is built on it in doors [[practice/hady|hady]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1141. {cite:muwatta-maruf-1997 1141} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1141}

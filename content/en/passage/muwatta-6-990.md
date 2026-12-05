@@ -2,10 +2,15 @@
 id: passage/muwatta-6-990
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-6-990.md}
 ---
-## Summary
-It reached Malik that Uthman ibn Affan, when he made the lesser pilgrimage, sometimes did not dismount from his mount until he returned. The editor notes that Abu Musab (1128) transmitted it from Malik. {cite:muwatta-maruf-1997 p.466}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-06-hajj|the Muwatta, Book of Pilgrimage (hajj)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/uthman-ibn-affan|Uthman ibn Affan]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/umrah|the lesser pilgrimage (umrah)]].
+## Summary
+A report narrated by Malik that when Uthman ibn Affan performed Umrah, he might not remove his mount until he returned. The verifier mentions that he narrated it from Malik Abu Mus'ab (1128). {cite:muwatta-maruf-1997 p.466}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-06-hajj|Al-Muwatta, Book of Hajj]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/uthman-ibn-affan|Othman bin Affan]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/umrah|umrah]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in his records is 990. {cite:muwatta-maruf-1997 990} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 990}

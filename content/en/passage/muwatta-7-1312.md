@@ -2,10 +2,15 @@
 id: passage/muwatta-7-1312
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-7-1312.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab, from al-Qasim ibn Muhammad, that he heard a man ask Abdullah ibn Abbas about the spoils (anfal). Ibn Abbas said: the horse is part of the spoils, and the plunder is part of the spoils. The man kept asking until he almost embarrassed him; Ibn Abbas said: do you know what the like of this is? It is like Subay al-Dhari, whom Umar ibn al-Khattab beat. The editor notes that Subay ibn Asal came to Medina asking about the ambiguous verses of the Qur'an, and Umar beat him for that. {cite:muwatta-maruf-1997 p.586}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-07-jihad|the Muwatta, Book of Jihad]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/al-qasim-ibn-muhammad|al-Qasim ibn Muhammad]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/subay-ibn-asal|Subay ibn Asal]]. Built on in the chapters on [[concept/ghanima|booty (ghanima)]].
+## Summary
+Malik narrates from Ibn Shihab from Al-Qasim ibn Muhammad that he heard a man asking Abdullah ibn Abbas about the Anfal, and Ibn Abbas said: The horse is a voluntary part, and a plunder is a voluntary part. Then the man asked again, almost embarrassing him. Ibn Abbas said, "Do you know what this is?" Like Subaigh, whom Umar ibn Al-Khattab struck. The investigator mentions that Subaigh ibn Asal came to Medina asking about ambiguous verses of the Qur'an, and Umar struck him for that. {cite:muwatta-maruf-1997 p.586}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-07-jihad|Al-Muwatta, the Book of Jihad]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/al-qasim-ibn-muhammad|Al-Qasim bin Muhammad]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/subay-ibn-asal|subay ibn asal]]. And it is built on it in doors [[concept/ghanima|ghanima]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 1312. {cite:muwatta-maruf-1997 1312} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1312}
