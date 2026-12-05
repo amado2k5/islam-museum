@@ -232,13 +232,13 @@ Average sources per entity: **1.4** · Women share of persons with a recorded ge
 
 | Key | Count |
 |---|---|
-| en | 38472 |
-| ar | 63447 |
-| ur | 39495 |
+| en | 53264 |
+| ar | 64930 |
+| ur | 51676 |
 | fr | 38173 |
 | es | 38183 |
-| tr | 38152 |
-| id | 38172 |
+| tr | 51718 |
+| id | 51801 |
 
 ### Themes with no entries yet (4 of 132)
 
