@@ -28,3 +28,6 @@ provenance: { generated_by: "DeepSeek", model: "deepseek-flash", run: "prose-gap
 وينسب إلى الفقهاء أن الاعتكاف في العشر الأواخر سنة مؤكدة، لمواظبة النبي عليه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8990}
 ويقرر استحباب مدارسة القرآن وكثرة تلاوته في رمضان استحباباً مؤكداً. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8991}
 ويذكر أن العمرة في رمضان أفضل من غيره من الشهور. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p. 8991}
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «شهر رمضان»، وتصنفه تحت «أخرى». وتترجم عنوانه إلى الإنجليزية «Month of Ramadān»، وإلى الأردية «ماہ رمضان»، وإلى الفرنسية «Le mois de Ramadan (Chahr Ramadân)»، وإلى التركية «Ramazan Ayı»، وإلى الإندونيسية «Bulan Ramadan». {cite:terminologyenc 963}

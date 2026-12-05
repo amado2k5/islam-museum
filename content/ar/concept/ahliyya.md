@@ -35,3 +35,6 @@ translators: []
 - السماوية: الجنون، والعته، والنسيان، والنوم، والإغماء، والمرض، والرق، والحيض والنفاس، والموت. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3658}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3659}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3660}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3661}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3662}
 - المكتسبة: الجهل، والسكر، والهزل، والسفه، والسفر، والخطأ، والإكراه. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3661}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3662}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3663}
 - الجنون والعته يسقطان العبادات، ولا يؤثران في أهلية الوجوب، والسكر حرام ولا يسقط المؤاخذة، والسفه لا يؤثر في الأهلية ويمنع المال، والإكراه له تفصيل. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3657}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3658}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3661}{cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.3662}
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «أهلية»، وتصنفه تحت «الفقه وأصوله، ثم فقه المعاملات، ثم البيوع، ثم شروط البيع». وتترجم عنوانه إلى الإنجليزية «Competence/Eligibility»، وإلى الأردية «اہلیت، لیاقت»، وإلى الفرنسية «Compétence»، وإلى الإسبانية «Aptitud»، وإلى الإندونيسية «Kelayakan». {cite:terminologyenc 4082}

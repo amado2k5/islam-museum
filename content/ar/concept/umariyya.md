@@ -16,3 +16,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## مواطن البحث
 يعامل الميراث تحت «الميراث» {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.11838}.
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «عمرية»، وتصنفه تحت «الفقه وأصوله، ثم الفرائض، ثم قسمة التركة». وتترجم عنوانه إلى الإنجليزية «The ʿUmari Issue of inheritance»، وإلى الأردية «مسئلۂ عُمریہ»، وإلى الفرنسية «‘Umarienne»، وإلى الإندونيسية «'Umariyyah». {cite:terminologyenc 64584}

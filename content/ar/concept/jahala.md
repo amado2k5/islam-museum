@@ -17,3 +17,6 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 ## الشرط، الإقرار والمطالبة
 
 يرى معظم القانونيين أن الشرط المجهول يبطل العقد. الإقرار يحتاج إلى مستفيد معروف، والمطالبة تحتاج إلى كائن معروف. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6633} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6637} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.6638}
+
+## في موسوعة المصطلحات والقواميس الإسلامية المترجمة
+تورد موسوعة المصطلحات والقواميس الإسلامية المترجمة هذا المدخل بعنوان «جهالة»، وتصنفه تحت «الفقه وأصوله، ثم فقه المعاملات، ثم البيوع، ثم شروط البيع». وتترجم عنوانه إلى الإنجليزية «Ignorance»، وإلى الأردية «جہالت»، وإلى الفرنسية «L'inexpérience»، وإلى الإندونيسية «Jahālah». {cite:terminologyenc 8687}
