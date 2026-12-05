@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a097
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s004-a097.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of an-Nisa 4:97, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "Indeed, those whom the angels take are wrongers themselves" — It appears in "Asbab Nuzul al-Qur'an" by Al-Wahidi about this place:
 
-The verse, in al-Wahidi's heading: «إن الذين توفاهم الملائكة ظالمي أنفسهم».
+This verse was revealed about people from Mecca who spoke Islam but did not emigrate, who openly showed faith and concealed hypocrisy. On the Day of Badr, they went out with the polytheists to fight the Muslims and were killed. The angels struck their faces and backs and said to them what Allah Almighty mentioned. Abu Bakr al-Harithi told us, he said: Abu al-Sheikh al-Hafiz told us, he said: Abu Yahya told us, he said: Sahl ibn Uthman told us, he said: Abdul Rahim ibn Sulayman told us, from Ash'ath ibn Suwar, from Ikrimah, from Ibn Abbas: {Indeed, those whom the angels took were wronging themselves} and recited it to the end, saying: They were a group of Muslims in Mecca, and they went out with a group of polytheists in battle and were killed with them. This verse was revealed.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah An-Nisa, verse 97. The verse [[passage/quran-4-97|4-97]].
 
-نزلت هذه الآية في ناس من أهل مكة تكلموا بالإسلام ولم يهاجروا وأظهروا الإيمان وأسروا النفاق، فلما كان يوم بدر خرجوا مع المشركين إلى حرب المسلمين فقتلوا، فضربت الملائكة وجوههم وأدبارهم، وقالوا لهم ما ذكر الله سبحانه. أخبرنا أبو بكر الحارثي قال: أخبرنا أبو الشيخ الحافظ قال: أخبرنا أبو يحيى قال: حدثنا سهل بن عثمان قال: حدثنا عبد الرحيم بن سليمان، عن أشعث بن سوار عن عكرمة، عن ابن عباس: {إن الذين توفاهم الملائكة ظالمي أنفسهم} وتلاها إلى آخرها قال: كانوا قوما من المسلمين بمكة، فخرجوا في قوم من المشركين في قتال فقتلوا معهم، فنزلت هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-4-97|Qur'an 4-97]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 4:97. {cite:asbab-nuzul-wahidi-shamela-11314 4:97} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 4:97}

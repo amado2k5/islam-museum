@@ -2,17 +2,17 @@
 id: passage/wahidi-s009-a023-r3
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s009-a023-r3.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of Bara'a (at-Tawba) 9:38, narrated in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "O you who have believed, what is wrong with you if it is said to you to turn away?" — It is mentioned in "Asbab Nuzul al-Qur'an" by Al-Wahidi about this place:
 
-The verse, in al-Wahidi's heading: «يا أيها الذين آمنوا ما لكم إذا قيل لكم انفروا».
+. It was revealed urging the Battle of Tabuk, because when the Messenger of God returned from Ta'if and the Battle of Hunayn, he ordered jihad to attack the Romans, during a time of hardship, drought, and severe heat, when the palm trees withered and the fruits ripe. The Roman invasion was overwhelming for the people, and they loved shelter and residence in residence and wealth, making it difficult for them to go out to fight. When God realized the people's heaviness, He revealed this verse.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Bara'ah, verse 38. The verse [[passage/quran-9-38|9-38]].
 
-. نزلت في الحث على غزوة تبوك، وذلك أن رسول الله- لما رجع من الطائف وغزوة حنين أمر بالجهاد لغزو الروم، وذلك في زمان عسرة من الناس وجدب من البلاد وشدة من الحر، حين أخرفت النخل وطابت الثمار، فعظم على الناس غزوة الروم وأحبوا الظلال والمقام في المساكن والمال، وشق عليهم الخروج إلى القتال، فلما علم الله تثاقل الناس أنزل هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-9-38|Qur'an 9-38]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 9:38. {cite:asbab-nuzul-wahidi-shamela-11314 9:38} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 9:38}

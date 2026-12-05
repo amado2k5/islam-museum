@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a142
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s002-a142.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Baqara 2:142, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "The foolish among the people will say" — It is mentioned in "Causes of the Revelation of the Quran" by Al-Wahidi on this matter:
 
-The verse, in al-Wahidi's heading: «سيقول السفهاء من الناس».
+Muhammad ibn Ahmad ibn Ja'far told us, he said: Zahir ibn Ahmad told us, he said: Al-Hasan ibn Muhammad ibn Mus'ab told us: Yahya ibn Hakim told us: Abdullah ibn Raja' told us: Isra'il told us from Abu Ishaq from Al-Bara' who said: When the Messenger of Allah arrived—he prayed towards Jerusalem for sixteen or seventeen months, and the Messenger of Allah liked to face the Kaaba. So Allah revealed: {We will surely see your face turning in the sky} and so on at the end of the verse. The foolish among the people—who are the Jews—said: Why did they turn away from their qibla they were on? Allah said: {Say, to Allah the east and the west} up to the end of the verse, narrated by al-Bukhari from Abdullah ibn Raja'.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Baqarah, verse 142. The verse [[passage/quran-2-142|2-142]].
 
-أخبرنا محمد بن أحمد بن جعفر قال: أخبرنا زاهر بن أحمد قال: أخبرنا الحسن بن محمد بن مصعب قال: حدثنا يحيى بن حكيم قال: حدثنا عبد الله بن رجاء قال: حدثنا إسرائيل عن أبي إسحاق عن البراء قال: لما قدم رسول الله - فصلى نحو بيت المقدس ستة عشر شهرا أو سبعة عشر شهرا وكان رسول الله- يحب أن يتوجه نحو الكعبة، فأنزل الله: {قد نرى تقلب وجهك في السماء} إلى آخر الآية، فقال السفهاء من الناس - وهم اليهود - ما ولاهم عن قبلتهم التي كانوا عليها؟ قال الله: {قل لله المشرق والمغرب} إلى آخر الآية، رواه البخاري عن عبد الله بن رجاء.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-2-142|Qur'an 2-142]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 2:142. {cite:asbab-nuzul-wahidi-shamela-11314 2:142} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 2:142}

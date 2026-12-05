@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a226
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s002-a226.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Baqara 2:226, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "For those who take leave from their wives" — It is mentioned in "The Causes of the Revelation of the Qur'an" by Al-Wahidi on this topic:
 
-The verse, in al-Wahidi's heading: «للذين يؤلون من نسائهم».
+Muhammad ibn Musa ibn al-Fadl told us: Muhammad ibn Ya'qub told us: Ibrahim ibn Marzuq told us: Muslim ibn Ibrahim told us: al-Harith ibn Ubayd told us: Amir al-Ahwal narrated from 'Ata from Ibn Abbas who said: The Ila' of the people of the pre-Islamic era was one year and two years or more, so Allah's time was four months. Whoever had less than four months is not considered Ila. Sa'id ibn Al-Musayyib said: Ilaa was one of the harms of the people of ignorance. A man did not want a woman nor did he like to marry another woman, so he swore never to approach her, and he left her as such, neither a mother nor a husband. So Allah set the period by which He knows what a man has regarding a woman is four months, and Allah revealed: {For those who entrust their wives} (the verse).
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Baqarah, verse 226. The verse [[passage/quran-2-226|2-226]].
 
-أخبرنا محمد بن موسى بن الفضل قال: حدثنا محمد بن يعقوب قال: حدثنا إبراهيم بن مرزوق قال: حدثنا مسلم بن إبراهيم قال: حدثنا الحارث بن عبيد قال: حدثنا عامر الأحول عن عطاء عن ابن عباس قال: كان إيلاء أهل الجاهلية السنة والسنتين وأكثر من ذلك، فوقت الله أربعة أشهر، فمن كان إيلاؤه أقل من أربعة أشهر فليس بإيلاء، وقال سعيد بن المسيب: كان الإيلاء من ضرار أهل الجاهلية، كان الرجل لا يريد المرأة ولا يحب أن يتزوجها غيره فيحلف أن لا يقربها أبدا، وكان يتركها كذلك لا أيما ولا ذات بعل، فجعل الله الأجل الذي يعلم به ما عند الرجل في المرأة أربعة أشهر وأنزل الله: {للذين يؤلون من نسائهم} الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-2-226|Qur'an 2-226]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 2:226. {cite:asbab-nuzul-wahidi-shamela-11314 2:226} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 2:226}

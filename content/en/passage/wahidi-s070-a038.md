@@ -2,17 +2,17 @@
 id: passage/wahidi-s070-a038
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s070-a038.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Ma'arij 70:38, narrated in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "Does each of them hope to enter the Garden of bliss?" — It appears in "Asbab Nuzul al-Qur'an" by Al-Wahidi on this topic:
 
-The verse, in al-Wahidi's heading: «أيطمع كل امرئ منهم أن يدخل جنة نعيم كلا».
+The commentators said: The polytheists used to gather around the Prophet—listening to his words but not benefiting from them. Rather, they would lie about him, mock him, and say: If these people enter Paradise, we will enter it before them, and they will be there for us more than they have. So Allah revealed this verse.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Ma'arij, verse 38. The verse [[passage/quran-70-38|70-38]].
 
-قال المفسرون: كان المشركون يجتمعون حول النبي- يستمعون كلامه ولا ينتفعون به، بل يكذبون به ويستهزءون ويقولون: لئن دخل هؤلاء الجنة لندخلنها قبلهم، وليكونن لنا فيها أكثر مما لهم، فأنزل الله هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-70-38|Qur'an 70-38]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in its records 70:38. {cite:asbab-nuzul-wahidi-shamela-11314 70:38} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 70:38}

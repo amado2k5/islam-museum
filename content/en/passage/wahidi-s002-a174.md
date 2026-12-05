@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a174
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s002-a174.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Baqara 2:174, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "Indeed, those who conceal what Allah has revealed of the Book" — It appears in "Causes of the Revelation of the Qur'an" by Al-Wahidi on this matter:
 
-The verse, in al-Wahidi's heading: «إن الذين يكتمون ما أنزل الله من الكتاب».
+Al-Kalbi narrated from Abu Salih from Ibn Abbas: It was revealed about the leaders and scholars of the Jews. They used to acquire gifts and surplus from their lowly people, hoping that the Prophet would be sent from among them. When he was sent from others, they feared losing their food and losing their leadership, so they resorted to the description of Muhammad—so they changed it and then brought it to themselves, saying: This is the attribute of the Prophet who will emerge at the end of times. It does not resemble the description of this Prophet in Mecca. If the lowly look at the changing attribute, they find it contrary to the attribute of Muhammad—so they do not follow him.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Baqarah, verse 174. The verse [[passage/quran-2-174|2-174]].
 
-قال الكلبي عن أبي صالح عن ابن عباس: نزلت في رؤساء اليهود وعلمائهم، كانوا يصيبون من سفلتهم الهدايا والفضول، وكانوا يرجون أن يكون النبي المبعوث منهم، فلما بعث من غيرهم خافوا ذهاب مأكلتهم وزوال رياستهم، فعمدوا إلى صفة محمد- فغيروها ثم أخرجوها إليهم، وقالوا: هذا نعت النبي الذي يخرج في آخر الزمان، لا يشبه نعت هذا النبي الذي بمكة فإذا نظرت السفلة إلى النعت المتغير وجدوه مخالفا لصفة محمد- فلا يتبعونه.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-2-174|Qur'an 2-174]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 2:174. {cite:asbab-nuzul-wahidi-shamela-11314 2:174} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 2:174}

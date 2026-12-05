@@ -2,17 +2,17 @@
 id: passage/wahidi-s006-a121
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s006-a121.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-An'am 6:121, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "And do not eat of that over which the name of Allah has not been mentioned" — It is mentioned in "Asbab Nuzul al-Qur'an" by Al-Wahidi from this place:
 
-The verse, in al-Wahidi's heading: «ولا تأكلوا مما لم يذكر اسم الله عليه».
+The polytheists said: O Muhammad, tell us about a sheep when it dies from its killing. He said: "Allah killed it." They said: Then you claim that what you and your companions killed is lawful, and what you killed dogs and falcons is lawful, and what Allah killed is forbidden. So Allah revealed this verse. Ikrimah said: When the Magians of Persia revealed the prohibition of carrion, they wrote to the polytheists of Quraysh, who were their allies in the pre-Islamic period. There was correspondence among them that Muhammad and his companions claimed to follow Allah's command and then claimed that what they slaughtered was lawful, and what Allah slaughtered was forbidden. Something of this occurred in the souls of some Muslims, so Allah revealed this verse.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-An'am, verse 121. The verse [[passage/quran-6-121|6-121]].
 
-قال المشركون: يا محمد أخبرنا عن الشاة إذا ماتت من قتلها، قال: "الله قتلها"، قالوا: فتزعم أن ما قتلت أنت وأصحابك حلال، وما قتل الكلاب والصقر حلال، وما قتله الله حرام، فأنزل الله هذه الآية. قال عكرمة: إن المجوس من أهل فارس لما أنزل الله تحريم الميتة كتبوا إلى مشركي قريش، وكانوا أولياءهم في الجاهلية، وكانت بينهم مكاتبة: أن محمدا وأصحابه يزعمون أنهم يتبعون أمر الله ثم يزعمون أن ما ذبحوا فهو حلال، وما ذبح الله فهو حرام، فوقع في أنفس ناس من المسلمين من ذلك شيء، فأنزل الله هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-6-121|Qur'an 6-121]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 6:121. {cite:asbab-nuzul-wahidi-shamela-11314 6:121} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 6:121}

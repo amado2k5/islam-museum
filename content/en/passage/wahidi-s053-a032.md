@@ -2,17 +2,17 @@
 id: passage/wahidi-s053-a032
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s053-a032.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of an-Najm 53:32, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "32" — It is mentioned in "Reasons for the Revelation of the Qur'an" by Al-Wahidi about this place:
 
-The verse, in al-Wahidi's heading: «32».
+Abu Bakr ibn al-Harith told us, he said: Abu al-Sheikh al-Hafiz told us, he said: Ibrahim ibn Muhammad ibn al-Hasan told us: Ahmad ibn Sa'd told us: Ibn Wahb told us, he said: Ibn Lahi'ah told me from al-Harith ibn Yazid, from Thabit ibn al-Harith al-Ansari, who said: The Jews used to say, 'When a young boy perished, he was a truthful person.' The Prophet heard of this, and he said: 'The Jews have denied that there is no soul that Allah creates in its mother's womb except that it is wretched or happy.' Then Allah revealed this verse: {He knows best of you when He brought you forth from the earth and when you were embryos in the wombs of your mothers} and so on.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah An-Najm, verse 32. The verse [[passage/quran-53-32|53-32]].
 
-أخبرنا أبو بكر بن الحارث قال: أخبرنا أبو الشيخ الحافظ قال: أخبرنا إبراهيم بن محمد بن الحسن قال: أخبرنا أحمد بن سعد قال: أخبرنا ابن وهب قال: أخبرني ابن لهيعة عن الحارث بن يزيد، عن ثابت بن الحارث الأنصاري قال: كانت اليهود تقول إذا هلك لهم صبي صغير: هو صديق فبلغ ذلك النبي - فقال: "كذبت اليهود ما من نسمة يخلقها الله في بطن أمه إلا أنه شقي أو سعيد"، فأنزل الله عند ذلك هذه الآية: {هو أعلم بكم إذ أنشأكم من الأرض وإذ أنتم أجنة في بطون أمهاتكم} إلى آخرها.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-53-32|Qur'an 53-32]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in its records 53:32. {cite:asbab-nuzul-wahidi-shamela-11314 53:32} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 53:32}

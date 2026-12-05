@@ -2,17 +2,17 @@
 id: passage/wahidi-s107-a001
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s107-a001.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of al-Ma'un 107:1, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "Have you seen the one who denies the religion?" — It appears in "The Causes of the Revelation of the Quran" by Al-Wahidi on this topic:
 
-The verse, in al-Wahidi's heading: «أرأيت الذي يكذب بالدين».
+Muqatil and Al-Kalbi said: It was revealed about Al-As ibn Wa'il Al-Sahmi. Ibn Jurayj said: Abu Sufyan ibn Harb used to slaughter two goats every week. An orphan came to them and asked him something, so he beat him with a stick. Then God revealed: {Have you seen the one who denies the religion? That is the one who abandons the orphan}
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Ma'un, verse 1. The verse [[passage/quran-107-1|107-1]].
 
-قال مقاتل والكلبي: نزلت في العاص بن وائل السهمي. وقال ابن جريج: كان أبو سفيان بن حرب ينحر كل أسبوع جزورين، فأتاهم يتيم فسأله شيئا فقرعه بعصا، فأنزل الله: {أرأيت الذي يكذب بالدين فذلك الذي يدع اليتيم}
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-107-1|Qur'an 107-1]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 107:1. {cite:asbab-nuzul-wahidi-shamela-11314 107:1} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 107:1}

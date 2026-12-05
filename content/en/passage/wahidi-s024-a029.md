@@ -2,17 +2,17 @@
 id: passage/wahidi-s024-a029
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s024-a029.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of an-Nur 24:61, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "There is no blame upon you for eating all together or in scattered ones" — It is mentioned in "Reasons for the Revelation of the Qur'an" by Al-Wahidi on this matter:
 
-The verse, in al-Wahidi's heading: «ليس عليكم جناح أن تأكلوا جميعا أو أشتاتا».
+Qatadah and Al-Dahhak said: It was revealed in a neighborhood of Kinana called Banu Layth ibn Amr, and they were embarrassed if a man ate alone. Sometimes a man would sit with food in front of him from morning until dawn. The shuwal was a gathering and the conditions were regular, so they were embarrassed to eat alone. When evening came, he would eat alone, so Allah revealed this verse. Ikrimah said: It was revealed about a group of the Ansar who would not eat when a guest came to them except with their guest. So Allah permitted them to eat as they wished, all together or scattered.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah An-Nur, verse 61. The verse [[passage/quran-24-61|24-61]].
 
-قال قتادة والضحاك: نزلت في حي من كنانة يقال لهم بنو ليث بن عمرو، وكانوا يتحرجون أن يأكل الرجل الطعام وحده، فربما قعد الرجل والطعام بين يديه من الصباح إلى الرواح، والشول حفل والأحوال منتظمة تحرجا من أن يأكل وحده، فإذا أمسى ولم يجد أحدا أكل، فأنزل الله هذه الآية. وقال عكرمة: نزلت في قوم من الأنصار كانوا لا يأكلون إذا نزل بهم ضيف إلا مع ضيفهم، فرخص الله لهم أن يأكلوا كيف شاءوا جميعا متحلقين أو أشتاتا متفرقين.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-24-61|Qur'an 24-61]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 24:61. {cite:asbab-nuzul-wahidi-shamela-11314 24:61} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 24:61}

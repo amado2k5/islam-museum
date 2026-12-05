@@ -2,17 +2,17 @@
 id: passage/wahidi-s009-a017
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s009-a017.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of Bara'a (at-Tawba) 9:17, narrated in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "It was not for the polytheists to build the mosques of Allah" — it appears in "The Reasons for the Revelation of the Qur'an" by Al-Wahidi on this topic:
 
-The verse, in al-Wahidi's heading: «ما كان للمشركين أن يعمروا مساجد الله».
+The commentators said: When Abbas was captured on the Day of Badr, the Muslims came to him and reproached him for his disbelief in God and severing family ties, and he spoke harshly against Ali. Al-Abbas said: Why do you remember our equals but not our good ones? Ali said to him: Do you have good deeds? He said: Yes, we will build the Sacred Mosque, clothe the Kaaba, water the pilgrims, and relieve the suffering. So Allah revealed—in response to Abbas: {It was not for the polytheists to build up} verse.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Bara'ah, verse 17. The verse [[passage/quran-9-17|9-17]].
 
-قال المفسرون لما أسر العباس يوم بدر أقبل عليه المسلمون فعيروه بكفره بالله وقطيعة الرحم، وأغلظ علي له القول، فقال العباس: ما لكم تذكرون مساوينا ولا تذكرون، محاسننا، فقال له علي: ألكم محاسن؟ قال: نعم، إنا لنعمر المسجد الحرام، ونحجب الكعبة، ونسقي الحاج، ونفك العاني؛ فأنزل الله- ردا على العباس: {ما كان للمشركين أن يعمروا} الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-9-17|Qur'an 9-17]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 9:17. {cite:asbab-nuzul-wahidi-shamela-11314 9:17} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 9:17}

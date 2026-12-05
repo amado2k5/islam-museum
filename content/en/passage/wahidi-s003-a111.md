@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a111
 lang: en
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/wahidi-s003-a111.md}
 ---
 
 ## Summary
-Al-Wahidi's report on the occasion of revelation of Al 'Imran 3:111, narrated from the Tabi'i (Successor) generation in Asbab nuzul al-Qur'an (Dar al-Islah 1992 ed., Shamela 11314).
+His saying, the Exalted: "They will not harm you except harm" — It appears in "Asbab Nuzul al-Qur'an" by Al-Wahidi about this topic:
 
-The verse, in al-Wahidi's heading: «لن يضروكم إلا أذى».
+Muqatil said: The heads of the Jews—Ka'b, Bahri, Al-Nu'man, Abu Rafi', Abu Yasir, and Ibn Surya—turned against their believer Abdullah ibn Salam and his companions, harming them because of their Islam. So Allah revealed this verse.
 
-## Full report (Arabic source text)
+## Its location in the museum
+Source [[work/asbab-nuzul-wahidi|"Reasons for the Revelation of the Qur'an" by Al-Wahidi]], Surah Al-Imran, verse 111. The verse [[passage/quran-3-111|3-111]].
 
-قال مقاتل: إن رؤوس اليهود كعب وبحرى والنعمان وأبو رافع وأبو ياسر وابن صوريا عمدوا إلى مؤمنهم عبد الله بن سلام وأصحابه فآذوهم لإسلامهم، فأنزل الله هذه الآية.
-
-## Place in the museum
-Source: [[work/asbab-al-nuzul-wahidi|al-Wahidi's Asbab nuzul al-Qur'an]]. The verse: [[passage/quran-3-111|Qur'an 3-111]].
+## Introduction to the section
+This clip is recorded in the museum from [[work/asbab-al-nuzul-wahidi|Reasons for the Revelation of the Quran (Reasons for Revelation)]], and its reference is in his records 3:111. {cite:asbab-nuzul-wahidi-shamela-11314 3:111} The museum record classifies it as a fragment from a book. {cite:asbab-nuzul-wahidi-shamela-11314 3:111}
