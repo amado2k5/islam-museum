@@ -2,12 +2,12 @@
 id: work/fatwa-islamenc-110-36204
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/work/fatwa-islamenc-110-36204.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/work/fatwa-islamenc-110-36204.md}
 ---
 
 ## Résumé
-Une séance de questions-réponses dans l'Encyclopédie du contenu islamique intitulée Comment la civilisation islamique est devenue différente ? L'encyclopédie affiche la réponse sur la carte et la lie à elle-même. La réponse est l'opinion de l'encyclopédie, pas la déclaration du musée.
+Une séance de questions-réponses dans l'Encyclopédie du contenu islamique intitulée Comment la civilisation islamique s'est-elle distinguée ? L'encyclopédie affiche sa réponse sur sa carte et s'attribue la réponse à elle-même. La réponse est l'opinion de l'encyclopédie, et non la déclaration du musée.
 
 ## Dans l'Encyclopédie du contenu islamique
-L'encyclopédie présente la réponse sur la carte et la relie à elle-même. La réponse est l'opinion de l'encyclopédie, pas la déclaration du musée. {cite:islamenc 110/36204}
+L'encyclopédie présente sa réponse sur sa carte et s'attribue la réponse à elle-même. La réponse est l'opinion de l'encyclopédie, pas la déclaration du musée. {cite:islamenc 110/36204}
