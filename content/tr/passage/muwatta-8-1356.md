@@ -2,12 +2,15 @@
 id: passage/muwatta-8-1356
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-8-1356.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-8-1356.md}
 ---
 
 ## Özet
 Yahya diyor ki, Malik'in 'Ve yine de üzerinde kurban sunusunu görüyoruz.' dediğini duydum. {cite:muwatta-maruf-1997 p.607}
 
 ## Müzedeki konumu
-Muwatta, yani Yeminler ve Yeminler Kitabı [[passage/muwatta-kitab-08-nudhur|'nın kapsamına girer]]. Kaynağı [[work/muwatta-malik|Muwatta]]'dır. Hady [[practice/hady|ve]] Nadhr [[concept/nadhr|bölümlerinde üzerine inşa]] edilmiştir.
+içine girer [[passage/muwatta-kitab-08-nudhur|Al-Muwatta, Yeminler ve Yemin Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/hady|hady]]، و [[concept/nadhr|nadhr]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1356 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1356} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1356}
