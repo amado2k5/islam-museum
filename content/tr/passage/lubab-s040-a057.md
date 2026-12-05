@@ -2,17 +2,17 @@
 id: passage/lubab-s040-a057
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s040-a057.md}
 ---
 
-## Summary
-Ghafir 40 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Göklerin ve yeryüzünün yaratılışı, insanlığın yaratılışından büyüktür." — Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında şöyle belirtilmiştir:
 
-The verse, in al-Suyuti's heading: «لخلق السموات والأرض أكبر من خلق الناس قال:».
+Göklerin ve yerin yaratılışı, insanlığın yaratılışından daha büyüktür. Dedi ki: Deccel'i kim yarattı? Ve Ka'b el-Ahbar'dan 'Allah'ın işaretleri üzerinde yetkisiz tartışanlar' ifadesini rivayet etti. Dedi ki: Onlar Yahudilerdir. Decal meselesiyle ilgili bekledikleri şeyler vahyedildi. Cüveybir, İbn Abbas'tan rivayet etti ki, El-Velid bin Muğira ve Şeybah ibn Rabiah şöyle demiştir: Ey Muhammed, söylediklerinden dön ve atalarının dinine bağlı kal. Böylece Allah vahyetti: 'Gerçekten de, Allah'tan başka dua ettiğin kişilere ibadet etmeyi yasakladım.' ayet
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Ghafir Suresi, 57. ayet. Ayet [[passage/quran-40-57|40-57]].
 
-لخلق السموات والأرض أكبر من خلق الناس قال: من خلق الدجال وأخرج عن كعب الأحبار في قوله الذين يجادلون في آيات الله بغير سلطان قال هم اليهود نزلت فيما ينتظرونه من أمر الدجال وأخرج جويبر عن ابن عباس أن الوليد بن المغيرة وشيبة بن ربيعة قالا يا محمد ارجع عما تقول وعليك بدين آبائك وأجدادك فأنزل الله قل إني نهيت أن أعبد الذين تدعون من دون الله الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-40-57|Kur'an 40-57]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtlarında 40:57'de geçer. {cite:lubab-nuqul-shamela-2247 40:57} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 40:57}

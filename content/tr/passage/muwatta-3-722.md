@@ -2,12 +2,15 @@
 id: passage/muwatta-3-722
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-3-722.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-3-722.md}
 ---
 
 ## Özet
-Malik şöyle dedi: “Bizim görüşümüz şudur ki, Allah’ın farzlarından birini yerine getirmeyen ve Müslümanların onu elde edemediği kimse, onu elde edene kadar ona karşı cihat etme hakkına sahiptir.” Araştırmacı, bunu Ebu Musab’ın Malik’ten rivayet ettiğini belirtiyor. {cite:muwatta-maruf-1997 p.362}
+Malik'e bir açıklama: Bizim görüşümüz, Müslümanların alamayacağı Allah'ın bir ferahini engelleyenlerin, onu ondan alana kadar çaba göstermeleri onların görevidir. Doğrulayıcı, bunu Malik Abu Mus'ab'tan anlattığını belirtir. {cite:muwatta-maruf-1997 p.362}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[practice/zakat|Zekat]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/zakat|Zekat]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 722 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 722} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 722}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a083
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s003-a083.md}
 ---
 
-## Summary
-Al 'Imran 3:83 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Allah'ın dininden başka bir şey mi arıyorlar?" — Bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde yer alır:
 
-The verse, in al-Wahidi's heading: «أفغير دين الله يبغون».
+İbn Abbas şöyle dedi: İki Kutsal Kitap Ehli, İbrahim'in dini konusunda Allah'ın Elçisi ile tartıştı; her grup da kendi dinine daha fazla hak sahibi olduklarını iddia etti. Peygamber, "Her iki taraf da İbrahim dininden masumdur," dedi, bu onları öfkelendirdi ve şöyle dedi: "Allah'a yemin ederim, sizin yargınızdan memnun değiliz ve dininizi takip etmeyeceğiz." Bunun üzerine Allah vahyetti: {Allah dininden başka bir şey mi arıyorlar?}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], İmran Suresi, 83. ayet. Ayet [[passage/quran-3-83|3-83]].
 
-قال ابن عباس: اختصم أهل الكتابين إلى رسول الله- فيما اختلفوا بينهم من دين إبراهيم، كل فرقة زعمت أنها أولى بدينه، فقال النبي- "كلا الفريقين بريء من دين إبراهيم" فغضبوا، وقالوا: والله ما نرضى بقضائك ولا نأخذ بدينك، فأنزل الله: {أفغير دين الله يبغون}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-3-83|Kur'an 3-83]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 3:83'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 3:83} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 3:83}

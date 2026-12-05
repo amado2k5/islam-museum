@@ -2,12 +2,15 @@
 id: passage/muwatta-3-719
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-3-719.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-3-719.md}
 ---
 
 ## Özet
-Malik şöyle demiştir: “Bizim sistemimizde, zekât dağıtımı yöneticinin takdirine bağlıdır. En çok ihtiyacı olan ve en çok alıcısı olan kategoriye, yöneticinin hükmüne göre öncelik verilir. Bu daha sonra bir yıl veya daha uzun bir süre sonra başka bir kategoriye aktarılabilir ve ihtiyaç sahiplerine nerede olurlarsa olsunlar öncelik verilebilir. Bu, bu görüşten memnun olan âlimlerin anlayışıdır.” Malik ayrıca şöyle demiştir: “Zeda toplayıcısının, imamın uygun gördüğü dışında sabit bir payı yoktur.” Araştırmacı, Ebu Musab'ın bunu Malik'ten rivayet ettiğini belirtmektedir. {cite:muwatta-maruf-1997 p.361}
+Malik'e bir açıklama: Hayır yardımı paylaşımıyla ilgili emrimiz, bunun yalnızca valinin takdirine bağlı olarak yapılmasıdır. Hangi kategorilerin daha fazla ihtiyaç ve sayıya sahip olduğu, valinin gerekli gördüğü şeylere göre daha önemlidir ve belki bir veya daha fazla yıl sonra diğer kategoriye aktarılır, böylece ihtiyaç sahibi ve sayıca olanlar nerede olurlarsa olsunlar tercih edilir. Buna dayanarak, alimler arasında memnun olanları anladı. Malik şöyle der: Sadaka yapan kişinin, imamın uygun gördüğü ölçüde dışında belirlenmiş bir yükümlülüğü yoktur. Doğrulayıcı, bunu Malik Ebu Mus'ab'tan anlattığını belirtir. {cite:muwatta-maruf-1997 p.361}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[practice/zakat|Zekat]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/zakat|Zekat]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı 719 numaralı kayıtlarda yer almaktadır. {cite:muwatta-maruf-1997 719} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 719}

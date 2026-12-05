@@ -2,12 +2,15 @@
 id: passage/muwatta-1-297
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-297.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-297.md}
 ---
 
 ## Özet
-Malik, Safvan ibn Salim'den rivayet ederek, Cuma namazında dizleri göğse çekilerek oturulması ve mazeretsiz olarak namazı kaçıran kişiyle ilgili bölümde, hadisin Peygamberimizden olup olmadığını bilmediğini söylemiştir: “Kim mazeretsiz olarak üç defa Cuma namazını kaçırırsa, Allah onun kalbini mühürler.” Araştırmacı, İbn Abdül-Barr'ın hadisin Peygamberimizden çeşitli rivayet zincirleriyle nakledildiğini, bunların en iyisinin Ebu el-Câd el-Damri hadisi olduğunu (el-Temhid 16/239) söylediğini aktarmaktadır. Ebu el-Câd hadisini Tirmizi'nin dediği gibi sahih kabul etmekte ve bu hadisin Ahmed, Ebu Davud (1052), Tirmizi (500), İbn Mâce (1125), Nesai, İbn Huzeyme, İbn Hibban ve Hakim tarafından kaydedildiğini belirtmektedir. {cite:muwatta-maruf-1997 p.168} {cite:muwatta-maruf-1997 p.169}
+Malik, bunu Safevan bin Süleym'den rivayet eder ve Malik, Cuma namazı sırasında namakta okuma ve ona tutunma hakkındaki bölümde Peygamber'in sahabesi olup olmadığını bilmediğini söyler; kim mazeretsiz ve sebepsiz yere cuma namazını üç kez kaçırırsa, Allah onun kalbini mühürlemiştir. Araştırmacı, İbn Abdülbar'dan hadisin Peygamber'den çeşitli açılardan aktarıldığını bildirir; en iyisi ise Ebu el-Ce'd el-Demri (El-Tamhid 16/239). Ebu el-Ca'd'ın hadislerini el-Tirmidi'nin anlattığı gibi iyi bulur ve bunu Ahmed, Ebu Davud (1052), el-Tirmidi (500), İbn Majah (1125), el-Nasa'i, İbn Huzeyme, İbn Hibben ve el-Hakim'den anlatır. {cite:muwatta-maruf-1997 p.168} {cite:muwatta-maruf-1997 p.169}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/muhammad|Muhammed]], [[person/safwan-ibn-sulaym|Safvan ibn Süleym]] ve [[person/abu-al-jad-al-damri|Ebu el-Ced el-Damri]]'den bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/safwan-ibn-sulaym|safwan ibn sulaym]]، و [[person/abu-al-jad-al-damri|abu al jad al damri]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.297'dir. {cite:muwatta-maruf-1997 1.297} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.297}

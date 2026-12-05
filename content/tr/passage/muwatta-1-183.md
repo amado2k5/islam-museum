@@ -2,12 +2,15 @@
 id: passage/muwatta-1-183
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-183.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-183.md}
 ---
 
 ## Özet
-Malik'in, Yahya'nın namaz çağrısı hakkında söylenenler bölümünde rivayet ettiği bir fetvası şöyledir: Bir müezzinin bir grup insan için ezan okuyup beklediği, ancak kimsenin gelmediği, bunun üzerine ikameti okuyup tek başına namaz kıldığı, daha sonra insanlar onun namazını bitirdikten sonra geldikleri, müezzinin onlarla birlikte namazı tekrar kılması gerekip gerekmediği soruldu. Müezzin şöyle dedi: Namazı tekrar kılmaz. Müezzin ayrıldıktan sonra gelen herkes kendi başına namaz kılmalıdır. Araştırmacı, bu fetvanın Ebu Musab tarafından Malik'ten rivayet edildiğini belirtmektedir. {cite:muwatta-maruf-1997 p.119}
+Yahya'nın ezan kitabında bahsedilen bölümde Malik'in anlattığı bir fetva: Bir müezzinin bir gruba namaza kulak verip beklediğini sormuş, bu yüzden yalnız durup namaz kaldı, sonra halk onun bitince geldi. Onlarla birlikte namazı tekrarlamalı mı? Dedi ki: Namaz tekrarlanmamalı, ve ondan sonra gelen kişi yalnız kendisi için dua etsin. Doğrulayıcı, Ebu Musab'ın bunu Malik'ten anlattığını belirtir. {cite:muwatta-maruf-1997 p.119}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.183'tür. {cite:muwatta-maruf-1997 1.183} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.183}

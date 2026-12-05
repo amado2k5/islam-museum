@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a096
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s003-a096.md}
 ---
 
-## Summary
-Al 'Imran 3:96 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Gerçekten de insanlık için kurulan ilk ev" — bu yer hakkında Al-Wahidi'nin "Kur'an'ın Vahiy Nedenleri" adlı eserinde bahsedilmiştir:
 
-The verse, in al-Wahidi's heading: «إن أول بيت وضع للناس».
+Mücahidler şöyle dedi: Müslümanlar ve Yahudiler övündü, Yahudiler ise şöyle dedi: Kudüs, peygamberlerin göçü ve kutsal topraklarda olduğu için Kabe'den daha iyi ve büyüktür. Müslümanlar ise "Aksine Kabe daha iyidir" dediler. Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], İmran Suresi, 96. ayet. Ayet [[passage/quran-3-96|3-96]].
 
-قال مجاهد: تفاخر المسلمون واليهود، فقالت اليهود: بيت المقدس أفضل وأعظم من الكعبة لأنه مهاجر الأنبياء وفي الأرض المقدسة، وقال المسلمون: بل الكعبة أفضل، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-3-96|Kur'an 3-96]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 3:96'da geçer. {cite:asbab-nuzul-wahidi-shamela-11314 3:96} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 3:96}

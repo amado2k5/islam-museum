@@ -2,17 +2,17 @@
 id: passage/wahidi-s005-a038
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s005-a038.md}
 ---
 
-## Summary
-al-Ma'ida 5:38 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: «. Hırsız ve kadın hırsız ellerini kesin.' — El-Vahidi'nin 'Asbab Nuzul al-Qur'an' adlı eserinde bu kaynaktan bahsedilmiştir:
 
-The verse, in al-Wahidi's heading: «. والسارق والسارقة فاقطعوا أيديهما».
+Al-Kalbi şöyle dedi: Kalkan hırsızı Tu'mah bin Abiriq hakkında ortaya çıktı ve onun hikayesi zaten anlatıldı.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Mezide suresi, 38. ayet. Ayet [[passage/quran-5-38|5-38]].
 
-قال الكلبي: نزلت في طعمة بن أبيرق سارق الدرع وقد مضت قصته.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-5-38|Kur'an 5-38]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans 5:38 kayıtlarında yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 5:38} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 5:38}

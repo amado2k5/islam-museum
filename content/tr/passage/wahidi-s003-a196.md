@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a196
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s003-a196.md}
 ---
 
-## Summary
-Al 'Imran 3:196 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314).
+## Özet
+Yüce Olan'ın sözü: "Topraklarda kâfir olanlar sizi aldatmasın" — Bu konuda El-Vahidi'nin "Kur'an'ın Vahiy Nedenleri" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «لا يغرنك تقلب الذين كفروا في البلاد».
+Mekke'nin kafirleri hakkında vahyedildi, çünkü onlar rahat ve rahat bir yaşam içindeydiler, ticaret yapıyor ve teselli buluyorlardı. Bazı inananlar şöyle dedi: Allah'ın düşmanları gördüğümüz iyiliktir, biz açlık ve zorluktan yok olduk. Bu ayet de vahyedildi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], İmran Suresi, 196. ayet. Ayet [[passage/quran-3-196|3-196]].
 
-نزلت في مشركي مكة، وذلك أنهم كانوا في رخاء ولين من العيش، وكانوا يتجرون ويتنعمون، فقال بعض المؤمنين: إن أعداء الله فيما نرى من الخير، وقد هلكنا من الجوع والجهد، فنزلت هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-3-196|Kur'an 3-196]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 3:196'da geçer. {cite:asbab-nuzul-wahidi-shamela-11314 3:196} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 3:196}

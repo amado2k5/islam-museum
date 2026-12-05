@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a033
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s004-a033.md}
 ---
 
-## Summary
-an-Nisa 4:33 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ve her birine bir koruyucu atadık" — El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında bu yer hakkında şöyle anılır:
 
-The verse, in al-Wahidi's heading: «ولكل جعلنا موالي».
+Ebu Abdullah Muhammed ibn Abdullah el-Farsi bize şöyle dedi: Muhammed ibn Abdullah ibn Hamawayh al-Harawi bize şöyle dedi: Ali ibn Muhammed el-Huza'i bize şöyle dedi: Ebu el-Yaman el-Hakam ibn Nafi bize şöyle dedi: Şuayb bin Ebi Hamzah bana el-Zuhri'den şöyle dedi: Said ibn al-Musayyib şöyle dedi: Bu ayet vahyedildi: {Ve her biri için, ebeveynlerin ve akrabaların geride bıraktıklarından bir mevvali atadık}, kendi çocukları dışında erkekleri evlat edinip onlara miras bırakanlar için. Allah onlar hakkında, vasiyetten pay vereceğini ve Allah'ın akrabalarından ve akrabalarından meveliye mirası geri vereceğini vahyetti, ancak hak sahiplerine ve evlat edenler için miras vermeyi reddetti, fakat onlara vasiyetten pay verdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], An-Nisa Suresi, 33. ayet. Ayet [[passage/quran-4-33|4-33]].
 
-أخبرنا أبو عبد الله محمد بن عبد الله الفارسي قال: حدثنا محمد بن عبد الله بن حمويه الهروي قال: أخبرنا علي بن محمد الخزاعي قال: حدثنا أبو اليمان الحكم بن نافع قال: أخبرني شعيب بن أبي حمزة عن الزهري قال: قال سعيد بن المسيب: نزلت هذه الآية: {ولكل جعلنا موالي مما ترك الوالدان والأقربون} في الذين كانوا يتبنون رجالا غير أبنائهم ويورثونهم، فأنزل الله فيهم: أن يجعل لهم نصيب في الوصية ورد الله الميراث إلى الموالي من ذوي الرحم والعصبة، وأبى أن يجعل للمدعين ميراث من ادعاهم ويتبناهم، ولكن جعل لهم نصيبا في الوصية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-4-33|Kur'an 4-33]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 4:33'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 4:33} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 4:33}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a146
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a146.md}
 ---
 
-## Summary
-al-Baqara 2:146 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Kitabı verdiklerimiz, onu çocuklarını bildikleri gibi bilirler" — El-Vahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde bu yer hakkında geçer:
 
-The verse, in al-Wahidi's heading: «الذين آتيناهم الكتاب يعرفونه كما يعرفون أبناءهم».
+{146}. Kitap ehliyeti Abdullah ibn Salam ve sahabeleri hakkında, Allah'ın Elçisi'ni unvanı, tanımı ve peygamberliğiyle tanıyan kişiler hakkında, tıpkı birinin oğullarını çocuklarla gördüğünde tanıdığı gibi, Abdullah ibn Salam dedi ki. Abdullah ibn Salam dedi ki: Çünkü Allah'ın Elçisi'ni oğlumdan daha iyi tanırım. Ömer bin el-Hattab ona dedi ki: Nasıl böyle, İbn Salam? Dedi ki: Çünkü ben şahitlik ederim ki Muhammed gerçekten Allah'ın Elçisidir ve oğlum hakkında şahitlik etmiyorum, çünkü kadınların ne getirdiğini bilmiyorum. Ömer dedi ki: Allah sana başarı versin, ey İbn Salam.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakara suresi, 146. ayet. Ayet [[passage/quran-2-146|2-146]].
 
-{146}. نزلت في مؤمني أهل الكتاب عبد الله بن سلام وأصحابه كانوا يعرفون رسول الله- بنعته وصفته وبعثه في كتابهم كما يعرف أحدهم ولده إذا رآه مع الغلمان؛ قال عبد الله بن سلام: لأنا أشد معرفة برسول الله- مني بابني، فقال له عمر بن الخطاب: وكيف ذاك يا ابن سلام؟ قال: لأني أشهد أن محمدا رسول الله حقا يقينا، وأنا لا أشهد بذلك على ابني، لأني لا أدري ما أحدث النساء، فقال عمر: وفقك الله يا ابن سلام.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-146|Kur'an 2-146]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:146'da geçer. {cite:asbab-nuzul-wahidi-shamela-11314 2:146} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:146}

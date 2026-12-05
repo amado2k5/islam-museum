@@ -2,12 +2,15 @@
 id: passage/muwatta-1-338
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-338.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-338.md}
 ---
 
 ## Özet
-Malik, Şerik ibn Abdullah ibn Abi Namir'den, o da Ebu Seleme ibn Abdülrahman'dan rivayet ederek, Fecir namazının iki rekatına ilişkin rivayetler bölümünde, mursal bir hadis olarak şöyle nakletmiştir: Bazı insanlar ezanı işittiler ve Fecir namazının iki rekatını kılmak için ayağa kalktılar. Peygamber onlara çıktı ve onaylamayan bir şekilde, "İki namazı birden mi kılacaksınız?" dedi. Araştırmacı, Ebu Musab, Suveyd ve Muhammed ibn Hasan'ın bunu Malik'ten rivayet ettiğini, el-Seviri ve el-Darawardi'nin de Malik'i mursal rivayetinde takip ettiğini ve Muhammed ibn Ammarah ve İbrahim ibn Tahman'ın ise Şerik'ten, o da Enes'ten merfu bir hadis olarak naklettiğini belirtmektedir. Ebu Hatim el-Razi'nin, Malik ve onu takip edenlerin mursal rivayetinin daha muhtemel ve daha sahih olduğunu söylediğini aktarmaktadır (el-İlal 369). {cite:muwatta-maruf-1997 p.187}
+Malik, bunu Şerik ibn Abdullah ibn Abi Nimr'den, Ebu Salamah ibn Abd al-Rahman'dan, Fecr'in iki rekâsı hakkında rivayet edilen bölümde anlatır: Halk ikama duydu ve iki fajr rekâsını namazetmek için ayağa kalktı. Peygamber çıktı ve inkar ederek şöyle dedi: Birlikte namaz kılır mısınız? Doğrulayıcı, bunu Malik, Ebu Musab, Suveyd ve Muhammed ibn al-Hasan'dan rivayet ettiğini, el-Tevri ve el-Deraverdi'nin Malik'in göndermesini takip ettiğini, Muhammed ibn Amarah ve İbrahim ibn Tahman'ın ise Anes'ten Şerik'ten marfu (merfu') olarak anlattığını belirtir. Ayrıca Ebu Hatim el-Razi'den Malik ve takipçilerinin rivayetinin daha benzer ve gerçek olduğunu bildirir (Al-'İlal 369). {cite:muwatta-maruf-1997 p.187}
 
 ## Müzedeki konumu
-Bu metin [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/muhammad|Muhammed]], [[person/abu-salama-ibn-abd-al-rahman|Ebu Seleme ibn Abdül-Rahman]] ve [[person/sharik-ibn-abdallah-ibn-abi-namir|Şerik ibn Abd Allah ibn Ebi Namir]]'den bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و [[person/sharik-ibn-abdallah-ibn-abi-namir|sharik ibn abdallah ibn abi namir]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.338'dir. {cite:muwatta-maruf-1997 1.338} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.338}

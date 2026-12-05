@@ -2,17 +2,17 @@
 id: passage/wahidi-s046-a009
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s046-a009.md}
 ---
 
-## Summary
-al-Ahqaf 46:9 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve bana ya da sana ne yapılacağını bilmiyorum" — bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında yer alır:
 
-The verse, in al-Wahidi's heading: «وما أدري ما يفعل بي ولا بكم».
+El-Kalbi, Ebu Salih'ten, İbn Abbas'tan şöyle dedi: Allah'ın Resul'ünün sahabelerinin derdi ağırlaştığında, rüyasında palmiye, ağaç ve su olan bir diyara göç ettiğini gördü ve sahabelerine bunu anlattı. Onlar sevindi ve müşriklərin çektiği zarardan kurtuldular. Sonra bir süre görmeden kaldılar ve dediler: Ey Allah'ın Resupeli, gördüğüm diyara ne zaman göç edeceğiz? Allah ressuverdi ve Allah vahyetti: {Ve bana ya da sana ne yapılacağını bilmiyorum}, yani rüyamda gördüğüm yere gidip gitmemem gerektiğini bilmiyorum. Sonra dedi ki: "Bu sadece rüyamda gördüğüm bir şeydir; sadece bana vahyedileni takip ederim."
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Ahqaf Suresi, 9. ayet. Ayet [[passage/quran-46-9|46-9]].
 
-قال الكلبي، عن أبي صالح، عن ابن عباس: لما اشتد البلاء بأصحاب رسول الله- رأى في المنام أنه يهاجر إلى أرض ذات نخل وشجر وماء، فقصها على أصحابه، فاستبشروا بذلك ورأوا فيها فرجا مما هم فيه من أذى المشركين، ثم إنهم مكثوا برهة لا يرون ذلك، فقالوا: يا رسول الله متى نهاجر إلى الأرض التي رأيت؟ فسكت رسول الله- فأنزل الله: {وما أدري ما يفعل بي ولا بكم} يعني لا أدري أخرج إلى الموضع الذي رأيته في منامي أو لا؟ ثم قال: "إنما هو شيء رأيته في منامي ما أتبع إلا ما يوحى إلي".
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-46-9|Kur'an 46-9]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtlar 46:9'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 46:9} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 46:9}

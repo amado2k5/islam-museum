@@ -2,12 +2,15 @@
 id: passage/muwatta-2-615
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-2-615.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-2-615.md}
 ---
 
 ## Özet
-Malik, Nafi'den, o da Abdullah ibn Umar'dan rivayet ederek şöyle buyurmuştur: "Ömer ibn el-Hattab'ın cenaze namazı mescitte kılındı." Araştırmacı, bu hadisin Malik'ten rivayetle Ebu Mus'ab ve Abdül Aziz ibn Muhammed tarafından Tahavi'nin Musned'inde, Şafiî'nin Musned'inde ve Muhammed ibn el-Hasan el-Şeybani'nin (314) de rivayet ettiğini belirtmektedir. Tirmizi, hadisten sonra (1033), Şafiî'nin şöyle dediğini aktarır: "Malik dedi ki: Cenaze namazı mescitte kılınmamalıdır." Daha sonra bu konuda farklı görüşlere el-Tamhid'de (21/219) değinir. {cite:muwatta-maruf-1997 p.315}
+Malik, bunu Abdullah bin Ömer'den Nafi'den aktarır; Nafi'nin şöyle dediğini belirtir: 'Camide Ömer bin el-Hattab için namaz kılmıştır.' Doğrulayıcı, bunu Malik Ebu Mus'ab, Abdülaziz bin Muhammed ile el-Tahavi, el-Müsnad'daki el-Şafii ve Muhammed bin Hasan el-Şeybani'den (314) rivayet ettiğini, el-Tirmidi'nin hadisten sonra (1033) el-Şafii'den aktardığını belirtir: Malik, 'Camide ölen için namaz kılınmamalıdır' demiş ve bu konudaki düşünce mezheblerine atıfta bulunarak el-Tamhid'de (21/219) yer almıştır. {cite:muwatta-maruf-1997 p.315}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-02-janaza|, Cenaze Kitabı olan El-Muvatta'da]] yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta'dır]]. [[person/umar-ibn-al-khattab|Ömer ibn el-Hattab]], [[person/abdullah-ibn-umar|Abdullah ibn Ömer ibn el-Hattab]], [[person/nafi-mawla-ibn-umar|Nafi Mevla ibn Ömer]], [[building/prophets-mosque|Peygamber Mescidi]], [[event/death-of-umar|Ömer ibn el-Hattab'ın vefatı]] ve [[person/al-shafii|Muhammed ibn İdris el-Şafii'den bahseder]]. [[practice/salat-al-janaza|Cenaze namazları]] ile ilgili bölümlerin temelini oluşturur.
+içine girer [[passage/muwatta-kitab-02-janaza|Al-Muwatta, Cenaze Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/umar-ibn-al-khattab|Ömer bin el-Hattab]]، و [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[building/prophets-mosque|Peygamberin Camii]]، و [[event/death-of-umar|Ömer bin el-Hattab'ın Ölümü]]، و [[person/al-shafii|Muhammed bin İdris el-Şafii]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salat-al-janaza|salat al janaza]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı 615 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 615} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 615}

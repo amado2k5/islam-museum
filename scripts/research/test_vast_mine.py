@@ -8,6 +8,7 @@ no Ollama, no network. The box code (tools/mine_job.py, tools/gpu_lock.py) lives
 """
 import json
 import os
+import shutil
 import sys
 import tempfile
 import threading
@@ -27,6 +28,7 @@ HAVE_BOX = os.path.exists(os.path.join(TOOLS, "mine_job.py"))
 if HAVE_BOX:
     import mine_job as M
     import gpu_lock as G
+    import ocr_job as O
 import vast_mine_book as V  # noqa: E402
 
 # ------------------------------------------------------------------ the fake world (also used by the dry run)
@@ -46,6 +48,8 @@ BOOK = """===== [p1] =====
 ===== [p5] =====
 4 - علي بن زيد الحلبي: تفقه بحلب وصنف كتابا في الفرائض وتوفي بها في آخر عمره ودفن عند أهله.
 وختم الكتاب بذكر طائفة من أهل العلم في الأمصار.
+5 - سعد بن معاذ الأنصاري: توفي سنة 5 للهجرة وشهد المشاهد الأولى مع قومه.
+6 - فلان بن علان: من أهل مصر ذكره الناس في كتبهم القديمة.
 3
 ===== [p6] =====
 وهذه خاتمة الطبقات الصغرى والحمد لله على التمام.
@@ -76,12 +80,19 @@ def canned_extract():
             {"claim": "ألف كتابا في الزهد", "quote": "وله كتاب في الزهد والرقائق", "topic": "works"}]},
         {"name": "علي بن زيد الحلبي", "class": "person", "facts": [
             {"claim": "تفقه في حلب", "quote": "تفقه بحلب وصنف كتابا في الفرائض", "topic": "life"},
-            {"claim": "ألف في الفرائض", "quote": "وصنف كتابا في الفرائض", "topic": "works"}]}]}
+            {"claim": "ألف في الفرائض", "quote": "وصنف كتابا في الفرائض", "topic": "works"}]},
+        {"name": "سعد بن معاذ الأنصاري", "class": "person", "facts": [
+            {"claim": "توفي سنة 5 للهجرة", "quote": "توفي سنة 5 للهجرة", "topic": "death"}]},
+        {"name": "فلان بن علان", "class": "person", "facts": [
+            {"claim": "كان من أهل مصر", "quote": "من أهل مصر ذكره الناس في كتبهم", "topic": "identity"}]}]}
 
 
 LINKS = {"أحمد بن علي البغدادي": {"decision": "match", "id": "person/ahmad-ibn-ali", "feature": "death_year", "feature_quote": Q1, "reason": "same death year"},
          "محمد بن يوسف الدمشقي": {"decision": "match", "id": "person/muhammad-ibn-yusuf", "feature": "death_year", "feature_quote": "وتوفي سنة 300 للهجرة", "reason": "same"},
          "خالد بن سعيد": {"decision": "ambiguous", "id": "", "feature": "none", "feature_quote": "", "reason": "two namesakes"}}
+
+
+SLUGS = {"علي بن زيد الحلبي": "ali-ibn-zayd-al-halabi", "سعد بن معاذ الأنصاري": "sad-ibn-muadh-al-ansari", "فلان بن علان": "fulan-ibn-ulan"}
 
 
 class Canned:
@@ -99,6 +110,12 @@ class Canned:
         if "SAME as one of the CANDIDATE" in prompt:
             name = re.search(r"Name as printed: (.*)", prompt).group(1).strip()
             return json.dumps(self.links.get(name, {"decision": "new", "reason": "no candidate fits"}), ensure_ascii=False), 1.0, 5
+        if "museum URL slug" in prompt:
+            name = re.search(r"Name: (.*)", prompt).group(1).strip()
+            return json.dumps({"slug": SLUGS.get(name, "")}), 1.0, 5
+        if "one-line summary of a museum record" in prompt:
+            claims = re.findall(r"F\d+\. (.*?) \(original:", prompt)
+            return json.dumps({"summary": "يذكر المصدر أن " + " و".join(claims[:2])}, ensure_ascii=False), 1.0, 10
         if "You write sentences for a museum" in prompt:
             if "museum of Islam in Arabic" not in prompt:
                 raise AssertionError("a box drafted in a language other than Arabic: " + prompt[:90])
@@ -275,10 +292,11 @@ class TestLocalBook(unittest.TestCase):
 
     def test_funnel_counts(self):
         f = self.res["funnel"]
-        self.assertEqual((f["windows"], f["entities_extracted"], f["facts_extracted"], f["facts_gate_pass"]), (1, 4, 9, 9))
-        self.assertEqual((f["link_match"], f["link_ambiguous"], f["link_new"]), (2, 1, 1))
-        self.assertEqual((f["entities_not_thin"], f["entities_to_draft"], f["entities_ready"]), (1, 1, 1))
-        self.assertEqual((f["sentences_drafted_ar"], f["sentences_gate_pass_ar"], f["sentences_xcheck_pass_ar"]), (3, 3, 2))
+        self.assertEqual((f["windows"], f["entities_extracted"], f["facts_extracted"], f["facts_gate_pass"]), (1, 6, 11, 11))
+        self.assertEqual((f["link_match"], f["link_ambiguous"], f["link_new"]), (2, 1, 3))
+        self.assertEqual((f["new_drafted"], f["new_card_only"]), (2, 1))
+        self.assertEqual((f["entities_not_thin"], f["entities_to_draft"], f["entities_ready"]), (1, 1, 3))
+        self.assertEqual((f["sentences_drafted_ar"], f["sentences_gate_pass_ar"], f["sentences_xcheck_pass_ar"]), (5, 5, 4))
         self.assertFalse([k for k in f if k.endswith("_en")])        # nothing is drafted or cross-checked in English
 
     def test_crosscheck_drops_never_rewrites(self):
@@ -286,8 +304,9 @@ class TestLocalBook(unittest.TestCase):
         reasons = {(d["stage"], d["reason"]) for d in w["drops"]}
         self.assertIn(("xcheck_ar", "xcheck_unsupported"), reasons)
         self.assertIn(("entities", "x") if False else ("link", "record_not_thin"), reasons)
-        self.assertIn(("link", "new_record_not_drafted"), reasons)
-        e = w["entities"][0]
+        self.assertIn(("new", "single_fact_not_identification"), reasons)     # one fact that does not identify: no card
+        self.assertNotIn(("link", "new_record_not_drafted"), reasons)
+        e = [x for x in w["entities"] if x["record"] == "person/ahmad-ibn-ali"][0]
         self.assertEqual([s["n"] for s in e["ar"]], [1, 2])          # sentence 3 is gone; the survivors are untouched model text
         self.assertTrue(all(s["text"].startswith("يذكر المصدر أن") for s in e["ar"]))
         self.assertNotIn("en", e)
@@ -297,16 +316,65 @@ class TestLocalBook(unittest.TestCase):
     def test_packet_layout(self):
         pkt = os.path.join(os.environ["BRIDGE"], "from-%s" % BOX, "packets", "vastminer-fakebook-1")
         man = open(os.path.join(pkt, "manifest.yaml"), encoding="utf8").read()
-        for k in ("id: vastminer-fakebook-1", "stage: drafting", "entities: [\"person/ahmad-ibn-ali\"]", "new_entities: []", "languages: [ar]", "translation_debt:", "\"fr\": \"queued\"", "base_commit: \"abc123\"", "canary:"):
+        for k in ("id: vastminer-fakebook-1", "stage: drafting", "person/ali-ibn-zayd-al-halabi", "new_entities: [\"person/ali-ibn-zayd-al-halabi\", \"person/sad-ibn-muadh-al-ansari\"]", "label_summary_languages: [ar]", "founder relaxation of 2 Dec 2026", "languages: [ar]", "translation_debt:", "\"fr\": \"queued\"", "base_commit: \"abc123\"", "canary:"):
             self.assertIn(k, man)
         rows = [l.split("\t") for l in open(os.path.join(pkt, "verification/items.tsv"), encoding="utf8").read().splitlines()]
-        self.assertEqual(len(rows), 2)                                # Arabic sentences only
-        self.assertTrue(all(len(r) == 4 and "Fake Author, Fake Book, p. 1" in r[3] for r in rows))
+        self.assertEqual(len(rows), 6)                                # Arabic only: 2 + 2 sentences, 2 summaries of the new records
+        self.assertTrue(all(len(r) == 4 and "Fake Author, Fake Book, p. " in r[3] for r in rows))
         fun = json.load(open(os.path.join(pkt, "verification/funnel.json")))
-        self.assertEqual(fun["funnel"]["entities_packed"], 1)
-        self.assertEqual(fun["funnel"]["sentences_packed"], 2)
+        self.assertEqual(fun["funnel"]["entities_packed"], 3)
+        self.assertEqual(fun["funnel"]["sentences_packed"], 6)
         self.assertFalse(os.path.exists(os.path.join(pkt, "files/content/en")))
         self.assertIn("xcheck_ar: xcheck_unsupported", fun["drops"])
+
+    def test_new_records(self):
+        pkt = os.path.join(os.environ["BRIDGE"], "from-%s" % BOX, "packets", "vastminer-fakebook-1")
+        d = open(os.path.join(pkt, "files/data/person/ali-ibn-zayd-al-halabi.yaml"), encoding="utf8").read()
+        self.assertIn("id: person/ali-ibn-zayd-al-halabi", d)
+        self.assertIn('label: { ar: "علي بن زيد الحلبي" }', d)            # Arabic only (founder relaxation of 2 Dec 2026; the manifest records it)
+        self.assertIn("summary:\n  ar: ", d)
+        self.assertIn("sources: [source/fakebook]", d)
+        self.assertNotIn(" en:", d)
+        self.assertTrue(os.path.exists(os.path.join(pkt, "files/content/ar/person/ali-ibn-zayd-al-halabi.md")))
+        self.assertTrue(os.path.exists(os.path.join(pkt, "files/data/person/sad-ibn-muadh-al-ansari.yaml")))            # a card: label and summary...
+        self.assertFalse(os.path.exists(os.path.join(pkt, "files/content/ar/person/sad-ibn-muadh-al-ansari.md")))      # ...and no page
+        man = open(os.path.join(pkt, "manifest.yaml"), encoding="utf8").read()
+        self.assertIn('"person/sad-ibn-muadh-al-ansari": {"label"', man)
+        self.assertNotIn('"summary": {"en": "queued", "ur": "queued", "fr": "queued", "es": "queued", "tr": "queued", "id": "queued"}, "prose"} ', man)
+        self.assertFalse(os.path.exists(os.path.join(pkt, "files/data/person/fulan-ibn-ulan.yaml")))                    # one fact that does not identify
+        self.assertFalse(os.path.exists(os.path.join(pkt, "files/data/person/khalid-ibn-said-1.yaml")))                 # ambiguous: never created
+        rows = open(os.path.join(pkt, "verification/items.tsv"), encoding="utf8").read()
+        self.assertIn("person/sad-ibn-muadh-al-ansari#sum", rows)
+
+    def test_slugs(self):
+        e = {"class": "person", "died_ah": 270}
+        taken = {"person/abu-al-ayna"}
+        self.assertEqual(M.pick_slug("أبو العيناء", "abu-al-ayna", e, taken), "abu-al-ayna-d270")       # collision with a different person: the death year
+        self.assertEqual(M.pick_slug("أبو العيناء", "abu-al-ayna", {"class": "person"}, taken | {"person/abu-al-ayna-ina"}), "abu-al-ayna-2")
+        self.assertEqual(M.pick_slug("نول", "nul", {"class": "place"}, set()), "nul-x")                      # a Windows device name
+        self.assertEqual(M.pick_slug("محمد بن علي", "", {"class": "person"}, set()), "muhammad-ibn-ali")  # the deterministic fallback
+        self.assertEqual(M.pick_slug("محمد بن علي", "Muḥammad ibn ʿAlī!!", {"class": "person"}, set()), "muhammad-ibn-ali")
+        self.assertEqual(M.pick_slug("أبو العيناء", "abu-al-ayna", {"class": "place"}, taken), "abu-al-ayna")   # ids are per class
+
+    def test_summary_gate_and_one_fact_rule(self):
+        f = [{"claim": "ولد سنة 200", "quote": "ولد في بغداد سنة 200 وتوفي بها"}]
+        self.assertEqual(M.gate_summary("يذكر المصدر أنه ولد سنة 200 في العراق", f), "")
+        self.assertEqual(M.gate_summary("يذكر المصدر أنه ولد سنة 300 في العراق", f), "number_not_in_fact_summary")
+        self.assertEqual(M.gate_summary(" ".join(["كلمة"] * 60), f), "summary_length")
+        self.assertTrue(M.full_identification({"quote": "توفي سنة 270 للهجرة"}))
+        self.assertTrue(M.full_identification({"quote": "كان قاضي القضاة ببغداد"}))
+        self.assertFalse(M.full_identification({"quote": "من أهل مصر ذكره الناس"}))
+
+    def test_openiti_headwords_become_window_breaks(self):
+        txt = "######OpenITI#\n#META# x\n\n### | AUT المقدمات NOTMATCH\n# مقدمة طويلة " + "كلمة " * 5 + "\n~~PageV01P0001\n### ||| AUT التغلبي\n# التغلبي (000 - 100 هـ) نص " + "حدث " * 300 + "\n~~PageV01P0002\n### ||| AUT أبو ثور الكلبي\n# أبو ثور نص " + "حدث " * 300 + "\n__________\n~~حاشية\n~~PageV01P0003\n"
+        pg = M.parse_openiti(txt)
+        self.assertEqual([(p["vol"], p["pdf"]) for p in pg], [(1, 1), (1, 2), (1, 3)])
+        self.assertTrue(pg[0]["text"].startswith("## المقدمات"))
+        self.assertNotIn("حاشية", pg[2]["text"])                        # footnotes dropped
+        w = M.cut_windows(pg, {1: 0})
+        self.assertEqual(w[0]["mode"], "entry")
+        self.assertTrue(any(x["text"].startswith("## أبو ثور الكلبي") for x in w))     # a window starts at a headword
+        self.assertEqual(w[0]["loc_style"], "p. {p}")
 
     def test_packet_size_limit(self):
         recs = {"person/p%d" % i: [{"record": "person/p%d" % i, "ar": []}] for i in range(30)}
@@ -384,21 +452,6 @@ class TestCleanupGuardAndLock(unittest.TestCase):
         t.join(5)
         t2.join(5)
         self.assertEqual(order, ["mine-start", "mine-end", "ocr"])
-
-    def test_ocr_defers_to_a_pending_local_mine_order(self):
-        self.order()
-        self.assertTrue(G.mine_pending())
-        waits = []
-
-        def fake_sleep(s):
-            waits.append(s)
-            if len(waits) == 3:      # the mine job finishes: its result appears
-                open(os.path.join(G.BRIDGE, "from-%s" % G.NAME, "results", "mine__bk-w1.json"), "w").write("{}")
-        with G.hold("ocr", defer_to_mine=True, poll=7, sleep=fake_sleep):
-            pass
-        self.assertEqual(waits, [7, 7, 7])
-        self.order("mine__other-1.json", local=False)                                # a shipped-window order never holds back the OCR
-        self.assertFalse(G.mine_pending())
 
     def test_worker_files_import_and_hook(self):
         import ast
@@ -491,6 +544,34 @@ class TestShippedWindowAndMacSide(unittest.TestCase):
         self.assertFalse(os.path.exists(os.path.join(p, "files/content/en")))      # no English text is produced by the miner
         self.assertFalse([f for f in os.listdir(os.path.join(p, "files/content")) if f != "ar"])
 
+    def test_new_record_queue_rows_and_regate(self):
+        self.test_ingest_regate_appends_prose_and_source()
+        q = V.QUEUE_DIR()
+        for lang in ("ur", "tr", "id", "en"):
+            rows = [l.split("\t") for l in open(os.path.join(q, lang + ".tsv"), encoding="utf8").read().splitlines()]
+            data = [r for r in rows if r[1] == "B-data" and r[3] == "sad-ibn-muadh-al-ansari"]
+            self.assertEqual(len(data), 1)                                                      # label and summary of the new record: a B-data row
+            self.assertEqual((data[0][5], data[0][6]), ("data/person/sad-ibn-muadh-al-ansari.yaml",) * 2)
+            self.assertEqual([r for r in rows if r[1] == "A-prose" and r[3] == "sad-ibn-muadh-al-ansari"], [])   # a card has no page row
+            self.assertEqual(len([r for r in rows if r[1] == "A-prose" and r[3] == "ali-ibn-zayd-al-halabi"]), 1)
+        pend = [l.split("\t") for l in open(V.pending_path(), encoding="utf8").read().splitlines()]
+        self.assertIn(["fr", "person", "sad-ibn-muadh-al-ansari"], [r[:3] for r in pend if r[4] == "data"])
+        # fr and es data rows are released only when the English label exists
+        d = os.path.join(self.repo, "data", "person", "sad-ibn-muadh-al-ansari.yaml")
+        os.makedirs(os.path.dirname(d), exist_ok=True)
+        open(d, "w", encoding="utf8").write('id: person/sad-ibn-muadh-al-ansari\nlabel: { ar: "x" }\n')
+        self.assertEqual(V.release_fr_es(self.repo).get("fr", 0), 0)
+        open(d, "w", encoding="utf8").write('id: person/sad-ibn-muadh-al-ansari\nlabel: { ar: "x", en: "Sad" }\n')
+        self.assertGreaterEqual(V.release_fr_es(self.repo).get("fr", 0), 1)
+        row = [l.split("\t") for l in open(os.path.join(q, "fr.tsv"), encoding="utf8").read().splitlines() if "sad-ibn-muadh" in l and "B-data" in l]
+        self.assertEqual(len(row), 1)
+        os.remove(d)                                                                            # now the new id "exists on main": the packet's entity is refused
+        pdir = os.path.join(V.PACKETS, "drafting", "vastminer-fakebook-1")
+        open(d, "w", encoding="utf8").write("id: x\n")
+        bad = V.regate(pdir, self.repo)
+        os.remove(d)
+        self.assertIn("person/sad-ibn-muadh-al-ansari", bad)
+
     def test_ingest_writes_translation_queue_rows(self):
         self.test_ingest_regate_appends_prose_and_source()
         q = V.QUEUE_DIR()
@@ -564,6 +645,211 @@ class TestShippedWindowAndMacSide(unittest.TestCase):
         self.assertIsNone(V.add_source("id: x\nsources:\n  - a\n", "source/b"))
         self.assertEqual(V.append_sections("---\nid: x\n---\nold\n", "---\nid: x\n---\n## h\nnew\n"), "---\nid: x\n---\nold\n\n## h\nnew\n")
 
+
+
+@unittest.skipUnless(HAVE_BOX, "bridge tools not found")
+class TestOcrYield(unittest.TestCase):
+    """The OCR gives way to any other work at a page batch, saves its place, reports, and resumes at the right page (founder, 5 Dec 2026)."""
+
+    def setUp(self):
+        self.root = tempfile.mkdtemp(dir=ROOT)
+        G.BRIDGE = os.path.join(self.root, "bridge")
+        G.LOCK = os.path.join(self.root, "gpu.lock")
+        self.wd = os.path.join(G.BRIDGE, "to-%s" % G.NAME, "work")
+        self.rd = os.path.join(G.BRIDGE, "from-%s" % G.NAME, "results")
+        os.makedirs(self.wd)
+        os.makedirs(self.rd)
+        G.YIELD_GRACE, G.YIELD_MAX = 600.0, 7200.0
+        self.items = [{"pdf": "/x/b.pdf", "page": n, "out": os.path.join(self.root, "out", "b", "%04d.txt" % n)} for n in range(1, 41)]
+        self.todos, self.t = [], [0.0]
+        self.rep = O.Reporter("bk", "qari", len(self.items), name=G.NAME, bridge=G.BRIDGE, push=False, message=False, clock=lambda: self.t[0], items=self.items)
+        self.sent = []
+        self.rep.send = lambda subject, body: self.sent.append(subject)
+        self.rep.message = True
+
+    def order(self, name):
+        json.dump({"id": name[:-5], "job": "x"}, open(os.path.join(self.wd, name), "w"))
+
+    def finish(self, name):
+        json.dump({"id": name[:-5], "ok": True}, open(os.path.join(self.rd, name), "w"))
+
+    def launcher(self, arrivals=None, fail_at=None):
+        """The engine, canned: 16 pages per look at the work folder; arrivals {pages done in this launch: order file that appears then}."""
+        arrivals = dict(arrivals or {})
+
+        def launch(todo, ignore):
+            self.todos.append(todo[0]["page"])
+            done = 0
+            for it in todo:
+                if done and done % 16 == 0 and G.pending_orders(set(ignore)):
+                    return {"seconds": 1.0, "pages": done, "yielded": True}
+                if fail_at and it["page"] == fail_at:
+                    raise RuntimeError("engine failed: out of memory")
+                os.makedirs(os.path.dirname(it["out"]), exist_ok=True)
+                open(it["out"] + ".tmp", "w").write("text %d\n" % it["page"])
+                os.replace(it["out"] + ".tmp", it["out"])
+                done += 1
+                if done in arrivals:
+                    self.order(arrivals.pop(done))
+            return {"seconds": 1.0, "pages": done, "yielded": False}
+        return launch
+
+    def mine_step(self, name, rounds=2):
+        """The other worker, canned: holds the GPU lock while it works for `rounds` polls, then writes the result."""
+        state = {"n": 0, "lock": None}
+
+        def sleep(s):
+            self.t[0] += s
+            if state["n"] == 0:
+                state["lock"] = G.hold("mine")
+                state["lock"].__enter__()
+            state["n"] += 1
+            if state["n"] > rounds:
+                self.finish(name)
+                state["lock"].__exit__(None, None, None)
+        return sleep
+
+    def test_pending_orders_definition(self):
+        for n in ("ocr__a.json", "ocrclean__a.json", "mine__a-w1.json", "crawl__x.json", "ext__a.json", "research__a.json", "harvest__a.json", "transcribe__a.json", "x.txt"):
+            open(os.path.join(self.wd, n), "w").write("{}")
+        self.finish("research__a.json")
+        self.assertEqual(G.pending_orders(), ["crawl__x.json", "ext__a.json", "harvest__a.json", "mine__a-w1.json", "transcribe__a.json"])
+
+    def test_ocr_alone_finishes_without_yielding(self):
+        st = O.drive(self.items, self.launcher(), report=self.rep)
+        self.assertEqual((st["pages"], st["yields"], self.todos), (40, [], [1]))
+        self.assertEqual([e for e, d in self.rep.log], ["finished"])
+        p = json.load(open(self.rep.path()))
+        self.assertEqual((p["pages_done"], p["pages_total"], p["pages_pending"], p["percent"], p["last_event"]), (40, 40, 0, 100.0, "finished"))
+        self.assertEqual(p["pending_ranges"], {})
+        self.assertTrue(all(os.path.exists(i["out"]) for i in self.items))
+
+    def test_mine_order_mid_book_preempts_and_ocr_resumes_at_the_right_page(self):
+        sleep = self.mine_step("mine__bk-w1.json")
+        st = O.drive(self.items, self.launcher({5: "mine__bk-w1.json"}), report=self.rep, wait=lambda ign: G.yield_wait(ign, sleep=sleep, now=lambda: self.t[0]))
+        self.assertEqual(self.todos, [1, 17])                      # the batch of 16 pages finished, then the next launch starts at page 17
+        self.assertEqual([e for e, d in self.rep.log], ["yielded to mine__bk-w1", "resumed", "finished"])
+        self.assertEqual([d for e, d in self.rep.log], [16, 16, 40])
+        self.assertEqual(st["yields"][0]["reason"], "done")
+        self.assertEqual(st["pages"], 40)
+        outs = [open(i["out"]).read() for i in self.items]
+        self.assertEqual(outs, ["text %d\n" % n for n in range(1, 41)])    # no page lost, none twice, none half written
+        self.assertFalse([f for f in os.listdir(os.path.join(self.root, "out", "b")) if f.endswith(".tmp")])
+        self.assertFalse(G.is_held())                                # the lock is free when the job is over
+
+    def test_progress_pending_ranges_after_a_yield(self):
+        seen = []
+        wait = lambda ign: (seen.append(json.load(open(self.rep.path()))), self.finish("crawl__x.json"), {"reason": "done", "waited": 0, "orders": []})[2]
+        O.drive(self.items, self.launcher({5: "crawl__x.json"}), report=self.rep, wait=wait)
+        y = [s for s in seen if s["last_event"].startswith("yielded")][0]
+        self.assertEqual((y["pages_done"], y["pages_pending"], y["pending_ranges"]), (16, 24, {"b.pdf": "17-40"}))   # a box handover names these pages in its `pages` field
+
+    def test_failing_mine_order_does_not_stall_the_ocr(self):
+        """A pending order that nobody works on (worker down, bad order): after the grace period the OCR resumes beside it and leaves it alone."""
+        self.order("mine__dead-w1.json")
+
+        def sleep(s):
+            self.t[0] += s
+        st = O.drive(self.items, self.launcher(), report=self.rep, wait=lambda ign: G.yield_wait(ign, sleep=sleep, now=lambda: self.t[0]))
+        self.assertEqual(st["yields"][0]["reason"], "grace")
+        self.assertEqual(st["pages"], 40)
+        self.assertFalse(os.path.exists(os.path.join(self.rd, "mine__dead-w1.json")))     # untouched
+        self.assertEqual(self.todos, [1])                          # and it did not make the OCR yield a second time
+
+    def test_a_job_that_never_finishes_is_marked_failed_at_the_cap(self):
+        self.order("mine__slow-w1.json")
+        orig = G.is_held
+        G.is_held = lambda: True                                   # somebody keeps the GPU busy
+        try:
+            def sleep(s):
+                self.t[0] += s
+            st = O.drive(self.items, self.launcher(), report=self.rep, wait=lambda ign: G.yield_wait(ign, sleep=sleep, now=lambda: self.t[0]))
+        finally:
+            G.is_held = orig
+        self.assertEqual(st["yields"][0]["reason"], "cap")
+        r = json.load(open(os.path.join(self.rd, "mine__slow-w1.json")))
+        self.assertFalse(r["ok"])
+        self.assertIn("cap", r["error"])
+        self.assertEqual(st["pages"], 40)
+
+    def test_two_preemptions_in_one_book(self):
+        a, b = self.mine_step("mine__a-w1.json"), self.mine_step("mine__b-w1.json")
+        steps = iter([a, b])
+        n = {"launch": 0}
+        base = self.launcher({3: "mine__a-w1.json"})
+        base2 = self.launcher({3: "mine__b-w1.json"})
+
+        def launch(todo, ignore):
+            n["launch"] += 1
+            return (base if n["launch"] == 1 else base2)(todo, ignore)
+        st = O.drive(self.items, launch, report=self.rep, wait=lambda ign: G.yield_wait(ign, sleep=next(steps), now=lambda: self.t[0]))
+        self.assertEqual([e.split(" to ")[0] for e, d in self.rep.log], ["yielded", "resumed", "yielded", "resumed", "finished"])
+        self.assertEqual(self.todos, [1, 17, 33])
+        self.assertEqual(len(st["yields"]), 2)
+        self.assertEqual(st["pages"], 40)
+
+    def test_failure_is_reported_and_raised(self):
+        with self.assertRaises(RuntimeError):
+            O.drive(self.items, self.launcher(fail_at=5), report=self.rep)
+        self.assertTrue(self.rep.log[-1][0].startswith("failed: engine failed"))
+        self.assertTrue(json.load(open(self.rep.path()))["last_event"].startswith("failed:"))
+
+    def test_messages_one_per_event_and_no_quick_resume(self):
+        sleep = self.mine_step("mine__bk-w1.json", rounds=1)
+        O.drive(self.items, self.launcher({5: "mine__bk-w1.json"}), report=self.rep, wait=lambda ign: G.yield_wait(ign, sleep=sleep, now=lambda: self.t[0]))
+        self.assertEqual(len(self.sent), 2)                          # yielded, finished: the resume 30 s after the yield sends nothing
+        self.assertTrue(self.sent[0].startswith("ocr bk on %s: yielded to mine__bk-w1 16/40" % G.NAME))
+        self.assertEqual(self.sent[1], "ocr bk on %s: finished 40/40" % G.NAME)
+
+    def test_progress_is_committed_and_pushed_and_a_failed_push_does_not_stop_the_ocr(self):
+        import subprocess
+        bare, work = os.path.join(self.root, "origin.git"), os.path.join(self.root, "clone")
+        subprocess.run(["git", "init", "-q", "--bare", "-b", "main", bare], check=True)
+        subprocess.run(["git", "clone", "-q", bare, work], check=True, capture_output=True)
+        subprocess.run(["git", "-C", work, "config", "user.email", "t@t"], check=True)
+        subprocess.run(["git", "-C", work, "config", "user.name", "t"], check=True)
+        open(os.path.join(work, "README"), "w").write("x")
+        subprocess.run("cd %s && git add README && git commit -q -m i && git push -q origin HEAD:main" % work, shell=True, check=True, capture_output=True)
+        rep = O.Reporter("bk", "qari", 40, name=G.NAME, bridge=work, push=True, message=False, items=self.items)
+        rep("yielded to mine__bk-w1", 16, 5.0)
+        log = subprocess.run(["git", "-C", bare, "log", "--format=%s", "main"], capture_output=True, text=True).stdout.splitlines()
+        self.assertEqual(log[0], "ocr progress bk 16/40 yielded to mine__bk-w1")
+        files = subprocess.run(["git", "-C", bare, "show", "--stat", "--format=", "main"], capture_output=True, text=True).stdout
+        self.assertIn("from-%s/progress/ocr__bk.json" % G.NAME, files)
+        self.assertEqual(files.count("|"), 1)                                  # that file only
+        shutil.rmtree(bare)                                                    # the remote disappears: the push fails
+        rep2 = O.Reporter("bk", "qari", 40, name=G.NAME, bridge=work, push=True, message=False, items=self.items)
+        st = O.drive(self.items, self.launcher(), report=rep2)                 # the OCR goes on and finishes
+        self.assertEqual(st["pages"], 40)
+        self.assertEqual(json.load(open(rep2.path()))["last_event"], "finished")
+
+
+@unittest.skipUnless(HAVE_BOX, "bridge tools not found")
+class TestProgressOnTheMac(unittest.TestCase):
+    def test_sync_appends_one_board_line_per_event_and_keeps_the_table(self):
+        import vast_sync
+        root = tempfile.mkdtemp(dir=ROOT)
+        vast_sync.PG, vast_sync.BR = os.path.join(root, "pg"), os.path.join(root, "br")
+        os.makedirs(vast_sync.PG)
+        pf = os.path.join(vast_sync.BR, "from-vast7", "progress")
+        os.makedirs(pf)
+        rec = {"book": "itqan", "box": "vast7", "engine": "qari", "pages_done": 16, "pages_total": 40, "percent": 40.0, "last_event": "yielded to mine__itqan-w3", "time": "2026-12-05T14:30:00"}
+        json.dump(rec, open(os.path.join(pf, "ocr__itqan.json"), "w"))
+        lines = vast_sync.ocr_progress()
+        self.assertEqual(lines, ["- [2026-12-05 14:30] vast7 OCR itqan: yielded to mine__itqan-w3, 16/40 pages (40.0%)"])
+        self.assertEqual(vast_sync.ocr_progress(), [])                          # unchanged: nothing appended again
+        json.dump(dict(rec, last_event="finished", pages_done=40, percent=100.0, time="2026-12-05T15:00:00"), open(os.path.join(pf, "ocr__itqan.json"), "w"))
+        self.assertEqual(len(vast_sync.ocr_progress()), 1)
+        board = open(os.path.join(vast_sync.PG, "BOARD.md"), encoding="utf8").read()
+        self.assertEqual(board.count("vast7 OCR itqan"), 2)
+        tsv_rows = open(os.path.join(vast_sync.PG, "vast", "ocr-progress.tsv"), encoding="utf8").read().splitlines()
+        self.assertEqual(tsv_rows, ["book\tbox\tdone\ttotal\tlast_event\ttime", "itqan\tvast7\t40\t40\tfinished\t2026-12-05T15:00:00"])
+
+    def test_cleanup_never_deletes_progress_of_an_unfinished_book(self):
+        import bridge_cleanup
+        self.assertTrue(bridge_cleanup.protected("from-vast7/progress/ocr__itqan.json", set()))
+        self.assertFalse(bridge_cleanup.protected("from-vast7/progress/ocr__itqan.json", {"itqan"}))   # book received: the file may go
+        self.assertFalse(bridge_cleanup.protected("from-vast7/results/mine__itqan-1.json", set()))
 
 if __name__ == "__main__":
     unittest.main()

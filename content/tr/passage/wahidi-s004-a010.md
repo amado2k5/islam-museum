@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a010
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s004-a010.md}
 ---
 
-## Summary
-an-Nisa 4:10 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Gerçekten de, yetimlerin malını haksızca tüketenler" — Bu konuda Al-Wahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «إن الذين يأكلون أموال اليتامى ظلما».
+Mukatil ibn Hayyan şöyle dedi: Getafan'dan Marthad ibn Zayd adında bir adam hakkında vahyedildi; o, yeğeninin genç yetimken servetinin koruyucusuydu ve o da onu yedi. Allah onun hakkında bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], An-Nisa Suresi, 10. ayet. Ayet [[passage/quran-4-10|4-10]].
 
-قال مقاتل بن حيان: نزلت في رجل من غطفان يقال له: مرثد بن زيد ولي مال ابن أخيه وهو يتيم صغير، فأكله، فأنزل الله فيه هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-4-10|Kur'an 4-10]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtlar 4:10'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 4:10} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 4:10}

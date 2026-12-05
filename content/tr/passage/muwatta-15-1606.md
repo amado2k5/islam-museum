@@ -2,12 +2,15 @@
 id: passage/muwatta-15-1606
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-15-1606.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-15-1606.md}
 ---
 
 ## Özet
-Malik, karısından uzak durma yemini eden ve sonra onu boşayan bir adam hakkında, eğer adam uzak durur ve karısına geri dönmezse, bunun iki boşanma olarak kabul edildiğini söylemiştir. Ve eğer boşanma için bekleme süresi dört ay dolmadan önce sona ererse, uzak durma yemini boşanma sayılmaz, çünkü uzak durması gereken dört ay geçmiş olur ve o sırada kadın artık onun karısı değildir. {cite:muwatta-maruf-1997 p.67}
+Malik, karısından boşanıp sonra boşanan bir adamdan bahseder ve dört ay geçer, boşanma bekleme süresi sona erer. Eğer durur ve geri dönmezse boşanmış olurlar. Boşanma bekleme süresi dört aydan önce geçerse, 'Ila' boşanma sayılmaz, çünkü bıraktığı dört ay geçmiştir ve o zaman eşi yoktur. {cite:muwatta-maruf-1997 p.67}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-15-talaq|El-Muvatta, Boşanma Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[concept/ila|İla]]'nın bölümlerine dayanmaktadır.
+içine girer [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Boşanma Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/ila|ila]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1606 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1606} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1606}

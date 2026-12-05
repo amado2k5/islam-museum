@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a106
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a106.md}
 ---
 
-## Summary
-al-Baqara 2:106 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314).
+## Özet
+Onun sözü, Yüce Olan: "Hangi ayeti kaldırırsak ya da unutsak, ondan daha iyisini ortaya çıkarırız" — Bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde yer alır:
 
-The verse, in al-Wahidi's heading: «ما ننسخ من آية أو ننسها نأت بخير منها».
+Yorumcular şöyle dedi: Müşrikləri şöyle dedi: Muhammed'in sahabelerine bir mesele emrederken, sonra onları yasaklayıp ondan farklılaşmalarını emrederken, bugün bir söz söyleyip yarın geri çekiyor musunuz? Bu Kur'an, Muhammed'in kendi isteğiyle söylediği sözlerden başka bir şey değildir ve birbirine aykırı bir sözdür. Sonra Allah vahyetti: {Ve bir ayetin yerine bir işaret koyduğumuzda} [En-Nahl: 101]. Ayet: Ve O da vahyetti: {Bir ayeti iptal etmez veya unutturmazız; ondan daha iyisini getiririz} ayeti.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Sure-Bekarah, 106. ayet. Ayet [[passage/quran-2-106|2-106]].
 
-قال المفسرون: إن المشركين قالوا: أترون إلى محمد يأمر أصحابه، بأمر ثم ينهاهم عنه ويأمرهم بخلافه ويقول اليوم قولا ويرجع عنه عنه غدا ما هذا القرآن إلا كلام محمد يقوله من تلقاء نفسه وهو كلام يناقض بعضه بعضا فأنزل الله: {وإذا بدلنا آية مكان آية} [النحل: 101]. الآية: وأنزل أيضا: {ما ننسخ من آية أو ننسها نأت بخير منها} الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-106|Kur'an 2-106]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:106'da geçer. {cite:asbab-nuzul-wahidi-shamela-11314 2:106} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:106}

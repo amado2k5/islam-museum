@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a105
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a105.md}
 ---
 
-## Summary
-al-Baqara 2:105 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314).
+## Özet
+Yüce Olan'ın sözü: "Kitap Ehlileri arasında kâfir olmayanlar ne ister?" — bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde yer alır:
 
-The verse, in al-Wahidi's heading: «ما يود الذين كفروا من أهل الكتاب».
+Yorumcular şöyle dedi: Müslümanlar Yahudi müttefiklerine 'Muhammed'e inanın' dediklerinde, onlar da şöyle derlerdi: Bu, içinde bulunduğumuz durumdan daha iyi değil. Daha iyi olsaydı çok isterdik, ama Allah bu ayeti onları inkâr etmek için indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakkara suresi, 105. ayet. Ayet [[passage/quran-2-105|2-105]].
 
-قال المفسرون: إن المسلمين كانوا إذا قالوا لحلفائهم من اليهود: آمنوا بمحمد- قالوا: هذا الذي تدعوننا إليه ليس بخير مما نحن عليه ولوددنا لو كان خيرا فأنزل الله تكذيبا لهم هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-105|Kur'an 2-105]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 2:105'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 2:105} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:105}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a075
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a075.md}
 ---
 
-## Summary
-al-Baqara 2:75 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Onların size inanmasını mı umuyorsunuz?" — Bu konuda Al-Wahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde şöyle belirtilir:
 
-The verse, in al-Wahidi's heading: «أفتطمعون أن يؤمنوا لكم».
+İbn Abbas ve Mukatil şöyle dediler: Musa'nın Allah'a gitmesi için seçtiği yetmiş kişi hakkında vahyedildi. Onlar Mikat'a gidip Allah'ın emreden ve yasaklayan sözlerini duyduklarında kendi halklarına döndüler. Doğru olanlar ise duyduklarını yerine getirdiler. Bir grup ise, Allah'ın konuşmasının sonunda onu dinledik: Bunları yapabiliyorsanız yapın; isterseniz yapmayın, zararı yoktur. Çoğu yorumcuya göre: Ayet, taşlanma ayetini ve Muhammed'in tanımını değiştirenler hakkındadır.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakaraya suresi, 75. ayet. Ayet [[passage/quran-2-75|2-75]].
 
-قال ابن عباس ومقاتل: نزلت في السبعين الذين اختارهم موسى ليذهبوا معه إلى الله، فلما ذهبوا معه إلى الميقات وسمعوا كلام الله وهو يأمره وينهاه، رجعوا إلى قومهم، فأما الصادقون فأدوا ما سمعوا، وقالت طائفة منهم: سمعنا الله في آخر كلامه يقول: إن استطعتم أن تفعلوا هذه الأشياء فافعلوا، وإن شئتم فلا تفعلوا ولا بأس. وعند أكثر المفسرين: نزلت الآية في الذين غيروا آية الرجم وصفة محمد-.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-75|Kur'an 2-75]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:75'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 2:75} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:75}

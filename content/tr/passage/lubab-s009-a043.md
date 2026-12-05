@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a043
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s009-a043.md}
 ---
 
-## Summary
-Bara'a (at-Tawba) 9:43 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Yüce Olan'ın sözü: "Allah sizi affetsin" — Bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «عفا الله عنك».
+Allah sizi affetsin. İbn Cerir'in Amr bin Maymun el-Ezdi'den rivayet ettiği ayet şöyle dedi: Allah'ın Elçisi tarafından iki iş yapıldı, bunlarda kendisine hiçbir şey emredilmedi: münafıklara izin verdi ve esirlerden fidye aldı, böylece Allah vahyetti: Allah sizi affetsin, neden izin verdiniz? [43]
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bara'ah suresi, 43. ayet. Ayet [[passage/quran-9-43|9-43]].
 
-عفا الله عنك الآية أخرج ابن جرير عن عمرو بن ميمون الأزدي قال اثنتان فعلهما رسول الله لم يؤمر فيها بشئ: إذنه للمنافقين وأخذه الفداء من الآسارى فأنزل الله عفا الله عنك لم أذنت لهم [43]
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-9-43|Kur'an 9-43]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 9:43'te geçer. {cite:lubab-nuqul-shamela-2247 9:43} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 9:43}

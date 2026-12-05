@@ -2,12 +2,15 @@
 id: passage/muwatta-1-221
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-221.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-221.md}
 ---
 
 ## Özet
-Malik'in Nafi'den rivayet ettiği bir hadis, sabah namazındaki okuma bölümünde şöyledir: Abdullah ibn Umar, yolculuk halindeyken sabah namazında Mufassal'ın (Kur'an'ın son kısmı) ilk on suresini okur, her rekatta Fatiha ve başka bir sure okurdu. Araştırmacı, bunun Malik'ten Ebu Mus'ab, Suwaid, Abd al-Razzaq, el-Şafi'i, Muhammed ibn al-Hasan ve Yahya ibn Bukayr tarafından rivayet edildiğini belirtmektedir. {cite:muwatta-maruf-1997 p.134}
+Malik'in Nafi'den sabah okuma bölümünde anlattığı bir haber: Abdullah ibn Ömer sabah yolculuk sırasında her rekatta El-Fetiye ve bir sureyle birlikte müfessel'in ilk on suresini okurdu. Doğrulayıcı, bunu Malik, Ebu Mus'ab, Suveyd, Abdülrezek, Şafii, Muhammed bin Hasan ve Yahya ibn Bukayr'dan rivayet ettiğini belirtir. {cite:muwatta-maruf-1997 p.134}
 
 ## Müzedeki konumu
-Bu metin [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]] ve [[person/nafi-mawla-ibn-umar|Nafi Mawla ibn Umar]]'dan bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.221'dir. {cite:muwatta-maruf-1997 1.221} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.221}

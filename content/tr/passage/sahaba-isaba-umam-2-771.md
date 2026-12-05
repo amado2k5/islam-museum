@@ -1,0 +1,9 @@
+---
+id: passage/sahaba-isaba-umam-2-771
+lang: tr
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/sahaba-isaba-umam-2-771.md}
+---
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/al-isaba-fi-tamyiz-al-sahaba|Yoldaşların Spesifikasyonunda Özgünlük]], ve bu referans Kayıtları 2:771'de geçer. {cite:isaba 2:771} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:isaba 2:771} Müze kaydındaki metni, kitabın resimli bir kopyasının 771. sayfasından makineyle okunabilen kısa bir alıntıdır ve düzeltilmemiştir. {cite:isaba 2:771}

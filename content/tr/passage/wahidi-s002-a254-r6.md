@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a254-r6
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a254-r6.md}
 ---
 
-## Summary
-al-Baqara 2:208 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ey iman edenler, hep birlikte barışa girin" — bu konuda Al-Wahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «يا أيها الذين آمنوا ادخلوا في السلم كافة».
+{208}. Ebu Nu'eym el-İsfahani, bana kendisinden verdiği rivayetle bana şöyle anlattı: Süleyman bin Ahmed bize anlattı, Bakr ibn Sahl anlattı, Abdül Ghani ibn Sa'id bize Musa ibn Abdurrahman el-San'ani'den, İbn Jurayj'den, Ata'dan, İbn Abbas'tan rivayet etti: Bu ayet Abdullah ibn Salam ve sahabeleri hakkında indirilmiştir, çünkü onlar Peygamber'e inandıklarında onun ve Musa'nın kanunlarını takip ettiler. Şabat'ı onurlandırdılar ve İslam'ı kabul ettikten sonra deve etini ve sütünü sevmezlerdi. Müslümanlar buna karşı çıktılar, 'Biz bu konuda güçlüyüz.' Peygamber'e dediler ki, 'Gerçekten Tevrat Allah'ın Kitabı'dır, ona göre hareket edelim.' Böylece Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakara suresi, 208. ayet. Ayet [[passage/quran-2-208|2-208]].
 
-{208}. أخبرني أبو نعيم الأصبهاني فيما أذن لي في روايته عنه: أخبرنا سليمان بن أحمد حدثنا بكر بن سهل حدثنا عبد الغني بن سعيد عن موسى بن عبد الرحمن الصنعاني عن ابن جريج عن عطاء عن ابن عباس قال: نزلت هذه الآية في عبد الله بن سلام وأصحابه، وذلك أنهم حين آمنوا بالنبي- قاموا بشرائعه وشرائع موسى، فعظموا السبت وكرهوا لحمان الإبل وألبانها بعدما أسلموا، فأنكر ذلك عليهم المسلمون، فقالوا: إنا نقوى على هذا وهذا وقالوا للنبي لله- إن التوراة كتاب الله فدعنا فلنعمل بها، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-208|Kur'an 2-208]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 2:208'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 2:208} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:208}

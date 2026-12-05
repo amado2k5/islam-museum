@@ -2,12 +2,15 @@
 id: passage/muslim-1895
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muslim-1895.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muslim-1895.md}
 ---
 
 ## Özet
-Sahih Müslim'in Liderlik Kitabı'nda, bir savaşçıyı teçhizatlandıran veya yokluğunda ailesine bakanın sevabı bölümünde Zeyd ibn Halid el-Cuhani'nin rivayetine göre; bir savaşçıyı teçhizatlandırmak ve yokluğunda ailesine bakmak, savaşmanın sevabıyla aynı şekilde sevaplandırılır. {cite:sahih-muslim}
+Seyd bin Halid el-Cunani'nin, Sahih Muslim'daki liderlik kitabından iyi bir emirle savaşçıyı hazırlayan veya halef edenin ödülü hakkındaki bölümdeki anlatımı; istilacı ve iki halefini savaşın ödülü anında iyi bir ödülle hazırlamak. {cite:sahih-muslim}
 
 ## Müzedeki konumu
-Kaynağı [[work/sahih-muslim|Sahih Müslim'dir]]. [[person/muhammad|Muhammed'den]] bahsedilir.
+Kaynak [[work/sahih-muslim|Sahih Muslim]]. Bahsetme [[person/muhammad|Muhammed]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/sahih-muslim|Sahih Muslim]], ve bu referans 1895 tarihli kayıtlarında geçmektedir. {cite:sahih-muslim 1895} Müze kayıtları onu modern veya kalıntı olarak sınıflandırmaktadır. {cite:sahih-muslim 1895} Müze kayıtlarındaki metni, kitabın fotokopisinden makine tarafından okunabilir. {cite:sahih-muslim 1895}

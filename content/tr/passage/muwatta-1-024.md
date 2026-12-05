@@ -2,12 +2,15 @@
 id: passage/muwatta-1-024
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-024.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-024.md}
 ---
 
 ## Özet
-Malik'in Nafi'den rivayet ettiği, namaz vakti bölümündeki bir rivayette şöyle denmektedir: Abdullah ibn Umar bayılmış ve bir süreliğine aklını kaybetmiştir. Kendine geldiğinde, kaçırdığı namazları kaza etmemiştir. Malik, bunun namaz vaktinin geçmiş olmasından kaynaklandığını, ancak namaz vakti henüz varken kendine gelen kişinin namaz kılması gerektiğini belirtmektedir. Araştırmacı, bu rivayetin Malik'ten Ebu Mus'ab ve Suveyd tarafından nakledildiğini belirtmektedir. {cite:muwatta-maruf-1997 p.45}
+Malik'in Nafi'den anlattığı bir haber, zaman toplanmasıyla ilgili bölümde: Abdullah ibn Ömer bayıldı, bir süre aklını kaybetti ve bilinci yerine geldiğinde namazdan kaçırdığı şeyi telafi etmedi. Malik, bunun zamanın geçtiği için gördüğünü söyler; ancak zaman kalırken uyanın namaz kıldığını belirtir. Doğrulayıcı, bunu Malik, Ebu Mus'ab ve Suveyd'den anlattığını belirtir. {cite:muwatta-maruf-1997 p.45}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-01-salat|El-Muwatta, Dua Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn el-Hattab]], [[person/nafi-mawla-ibn-umar|Nafi Mawla ibn Umar]] ve [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsediliyor. [[practice/salah|Dua]] ile ilgili bölümler için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.24'tür. {cite:muwatta-maruf-1997 1.24} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.24}

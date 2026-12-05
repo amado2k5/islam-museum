@@ -2,17 +2,17 @@
 id: passage/wahidi-s032-a018
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s032-a018.md}
 ---
 
-## Summary
-as-Sajda 32:18 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "İnanan, itaatsiz olan gibi midir?" — Bu konuda El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «أفمن كان مؤمنا كمن كان فاسقا».
+Ali ibn Abi Talib ve El-Velid ibn Uqbah hakkında vahyedildi. Ebu Bekir Ahmed ibn Muhammed el-İsfahani bize şöyle dedi: Abdullah ibn Muhammed el-Hafız bize şöyle dedi: İshaq ibn Banan el-Enmati bize şöyle dedi: Hubayş bin Mübeşir el-Fıkih bize şöyle dedi: Ubeyd Allah ibn Musa bize şöyle dedi: İbn Ebi Leyla bize şöyle dedi: El-Vekir bin Üqbe ibn Übey ibn Ebi Mu'ayt Ali ibn Ebi Talib'e dedi ki—Ben sizden keskin, daha sade bir dili olan ve orduya sizden daha cömert biriyim; Ali ona dedi ki: Sus, çünkü sen sadece bir günahkarsın. Böylece vahyedildi: {O, eşit olmayan bir inatçı gibi bir müminler midir? } Dedi ki: İnanan Ali ve günahkar adına, El-Velid bin Uqbah tarafından.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Sadda Suresi, 18. ayet. Ayet [[passage/quran-32-18|32-18]].
 
-نزلت في علي بن أبي طالب والوليد بن عقبة. أخبرنا أبو بكر أحمد بن محمد الأصفهاني قال: أخبرنا عبد الله بن محمد الحافظ قال: أخبرنا إسحاق بن بنان الأنماطي قال: أخبرنا حبيش بن مبشر الفقيه قال: أخبرنا عبيد الله بن موسى قال: أخبرنا ابن أبي ليلى، عن الحكم، عن سعيد بن جبير، عن ابن عباس قال: قال الوليد بن عقبة بن أبي معيط لعلي بن أبي طالب- أنا أحد منك سنانا، وأبسط منك لسانا، وأملأ للكتيبة منك؛ فقال له علي: اسكت فإنما أنت فاسق، فنزل: {أفمن كان مؤمنا كمن كان فاسقا لا يستوون} قال: يعني بالمؤمن عليا، وبالفاسق الوليد بن عقبة.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-32-18|Kur'an 32-18]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 32:18'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 32:18} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 32:18}

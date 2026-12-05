@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a110
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s003-a110.md}
 ---
 
-## Summary
-Al 'Imran 3:110 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Siz en iyi milletlerdiniz" — El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında bu yer hakkında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «كنتم خير أمة».
+İkrime ve Mukatil şöyle demiştir: İbn Mesud, Ubeyi ibn Ka'b, Mu'ad ibn Jabel ve Ebu Hudhayfah'ın özgür kaveri Salim hakkında vahyedilmiştir, çünkü Yahudiler Malik ibn al-Daif ve Vahb ibn Yehuda onlara şöyle demiştir: Dinimiz sizin çağırdığınızdan daha iyidir ve biz sizden daha iyiyiz. İşte Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], İmran suresi, 110. ayet. Ayet [[passage/quran-3-110|3-110]].
 
-قال عكرمة ومقاتل: نزلت في ابن مسعود وأبي بن كعب ومعاذ بن جبل وسالم مولى أبي حذيفة، وذلك أن مالك بن الضيف، ووهب بن يهوذا اليهوديين قالا لهم: إن ديننا خير مما تدعونا إليه، ونحن خير وأفضل منكم، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-3-110|Kur'an 3-110]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 3:110'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 3:110} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 3:110}

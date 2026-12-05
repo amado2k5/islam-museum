@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a081
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s009-a081.md}
 ---
 
-## Summary
-Bara'a (at-Tawba) 9:81 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Görecelilerin sevinci" — Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında yer alır:
 
-The verse, in al-Suyuti's heading: «فرح المخلفون».
+Halefler ayete sevindiler. İbn Cerrah, İbn Abbas'tan rivayet etti: "Allah'ın Elçisi insanlara kendisiyle dışarı çıkmalarını emretti, bu yazın oldu. O dedi ki, 'Ey Allah'ın Ressupeli, sıcaklık şiddetlidir ve dışarı çıkamayız, o yüzden sıcakta uzaklaşma.' Bunun üzerine Allah vahyetti: 'Cehennem ateşi daha da sıcaktır.' ayet Muhammed bin Ka'b el-Kuradhi'den rivayet edilmiştir: "Allah'ın Peygamberi şiddetli bir sıcaklıkla Tanrı'nın yanına çıktı Tabuk. Banu Selame'den bir adam dedi ki, 'Sıcakta geri çekilmeyin.' Böylece Allah vahyetti: 'Cehennem ateşi daha da sıcaktır.' Ayet, 'Al-Dala'il'de El-Bayhaqi tarafından, İbn İshaq aracılığıyla, Asim ibn Amr ibn Katadah ve Abdullah ibn Ebi Bekir ibn Hazm'dan anlatılmıştır; onlar şöyle demiştir: Münafıklardan bir adam dedi ki: Sıcakta kovulmayın, öyle vahyedilmiştir.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bara'ah suresi, 81. ayet. Ayet [[passage/quran-9-81|9-81]].
 
-فرح المخلفون الآية أخرج ابن جرير عن ابن عباس قال أمر رسول الله الناس أن ينبعثوا معه وذلك في الصيف فقال رجال يا رسول الله الحر شديد ولا نستطيع الخروج فلا تنفر في الحر فأنزل الله قل نار جهنم أشد حرا الآية وأخرج عن محمد بن كعب القرظي قال خرج رسول الله في حر شديد إلى تبوك فقال رجل من بني سلمة لا تنفروا في الحر فأنزل الله قل نار جهنم أشد حرا الآية وأخرج البيهقي في الدلائل من طريق ابن أسحق عن عاصم بن عمرو ابن قتادة وعبد الله بن أبي بكر بن حزم قال قال رجل من المنافقين لا تنفروا في الحر فنزلت
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-9-81|Kur'an 9-81]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı 9:81 Kayıtlarında yer alır. {cite:lubab-nuqul-shamela-2247 9:81} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 9:81}

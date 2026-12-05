@@ -2,8 +2,8 @@
 id: passage/muwatta-1-194
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-194.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-194.md}
 ---
 
 ## Özet
@@ -11,3 +11,6 @@ Ayetin ilk hadisi, belirlenen şafak öncesi namazla ilgilidir. Yahya, bunu Abdu
 
 ## Müzedeki konumu
 içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/bilal-ibn-rabah|Bilal bin Rabah]]، و [[person/ibn-umm-maktum|ibn umm maktum]]، و [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]]، و [[practice/sawm-ramadan|Oruç Ramazan]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.194'tür. {cite:muwatta-maruf-1997 1.194} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.194}

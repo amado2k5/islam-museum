@@ -2,17 +2,17 @@
 id: passage/lubab-s024-a055
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s024-a055.md}
 ---
 
-## Summary
-an-Nur 24:55 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Allah iman edenlere söz vermiştir" — bu yer al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında geçer:
 
-The verse, in al-Suyuti's heading: «وعد الله الذين آمنوا».
+Allah iman edenlere söz verdi. Ayeti El-Hakim anlattı ve doğruladı, El-Teberni ise Ebu ibn Ka'b'dan rivayet etti: Allah'ın Resulu ve sahabeleri Medine'ye vardıklarında ve Enser onlara sığınak verdiğinde, Araplar onları tek bir yaydan attı ve geceyi sadece silahlı geçireceklerdi, sadece o yayda uyuyacaklardı. Dediler ki, "Görüyorsunuz, biz Allah'tan başka kimseyi korkmadan güven ve emniyet içinde uyuyana kadar yaşayacağız." Böylece Allah'ın vaadi vahyedildi: İnananlar vahyedildi. Ayet vahyedildi. İbn Ebi Hatim Al-Bar'dan rivayet etti, o da şöyle dedi: Bu ayet bizim üzerimize büyük bir korku içinde olduğumuz anda indirildi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], En-Nur suresi, 55. ayet. Ayet [[passage/quran-24-55|24-55]].
 
-وعد الله الذين آمنوا الآية أخرج الحاكم وصححه والطبراني عن أبي بن كعب قال لما قدم رسول الله وأصحابه المدينة وآوتهم الأنصار رمتهم العرب عن قوس واحدة وكانوا لا يبيتون الا بالسلاح ولا يصبحون إلا فيه فقالوا ترون أنا نعيش حتى نبيت آمنين مطمئنين لا نخاف إلا الله فنزلت وعد الله الذين آمنوا منكم الآية وأخرج ابن أبي حاتم عن البراء قال فينا نزلت هذه الآية ونحن في خوف شديد
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-24-55|Kur'an 24-55]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı kayıtlarında 24:55'te yer almaktadır. {cite:lubab-nuqul-shamela-2247 24:55} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 24:55}

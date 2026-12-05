@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a138
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a138.md}
 ---
 
-## Summary
-al-Baqara 2:138 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Allah'ın boyası ve boyamada Allah'tan daha iyi kimdir" — Bu konuda Al-Wahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde yer almaktadır:
 
-The verse, in al-Wahidi's heading: «صبغة الله ومن أحسن من الله صبغة».
+İbn Abbas şöyle dedi: Hristiyanlar onu 'vaftiz edilen' dedikleri suya boyarlardı ki öyle görünsün ve derlerdi: Bu, sünnet yerinin arınmasıdır. Bunu yaptıklarında derlerdi: Şimdi gerçekten Hristiyan oldu. Allah bu ayeti indirdi. Bu, Kıble'nin değişmesiyle ilgili olarak indirildi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakaraya Suresi, 138. ayet. Ayet [[passage/quran-2-138|2-138]].
 
-قال ابن عباس: إن النصارى كان إذا ولد لأحدهم ولد فأتى عليه سبعة أيام، صبغوه في ماء لهم يقال له: المعمودي ليظهروه بذلك، ويقولون: هذا طهور مكان الختان، فإذا فعلوا ذلك قالوا: الآن صار نصرانيا حقا، فأنزل الله هذه الآية. نزلت في تحويل القبلة.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-138|Kur'an 2-138]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:138'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 2:138} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:138}

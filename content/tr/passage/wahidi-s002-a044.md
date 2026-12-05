@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a044
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a044.md}
 ---
 
-## Summary
-al-Baqara 2:44 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "İnsanlığa doğruluğu emreder misiniz?" — Bu vesileyle Al-Wahidi'nin "Asbab Nuzul al-Qur'an"ında yer almaktadır:
 
-The verse, in al-Wahidi's heading: «أتأمرون الناس بالبر».
+İbn Abbas, Ebu Salih tarafından bahsedilen zincirle Al-Kalbi'nin rivayetinde şöyle demiştir: Medine Yahudileri hakkında vahyedilmiştir. Aralarındaki bir adam damatına, akrabalarına ve kendisi ile bakılan Müslümanlar arasında olanlara derdi: Dininde ve onun emrinde sadık kal. Bu adam Muhammed anlamına gelir—çünkü emri doğrudur. İnsanlara bunu yapmalarını emrederlerdi ama yapmamalarını isterlerdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Sure-El-Bakarah, 44. ayet. Ayet [[passage/quran-2-44|2-44]].
 
-قال ابن عباس في رواية الكلبي عن أبي صالح بالإسناد الذي ذكر: نزلت في يهود أهل المدينة، كان الرجل منهم يقول لصهره ولذوي قرابته ولمن بينهم وبينه رضاع من المسلمين: اثبت على الدين الذي أنت عليه وما يأمرك به وهذا الرجل يعنون محمدا- فإن أمره حق، فكانوا يأمرون الناس بذلك ولا يفعلونه.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-44|Kur'an 2-44]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:44'te yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 2:44} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:44}

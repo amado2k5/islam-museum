@@ -2,12 +2,15 @@
 id: passage/muwatta-1-281
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-281.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-281.md}
 ---
 
 ## Özet
-Malik, Cuma günü namazda kalabalığa karışan kimse hakkında şöyle buyurmuştur: "Cuma günü kalabalığa karışan ve rükû eden, fakat imam ayağa kalkana veya namazını bitirene kadar secde edemeyen kimse, rükûdan sonra secde edebiliyorsa, insanlar ayağa kalkınca secde etmelidir. İmam namazını bitirene kadar secde edemiyorsa, namazına dört rekatlık öğle namazı olarak başlaması daha iyidir." Araştırmacı, bunu Ebu Mus'ab ve Suveyd'in Malik'ten rivayet ettiğini belirtmektedir. {cite:muwatta-maruf-1997 p.162}
+Malik'ten, Cuma günü rekat tutan biri hakkında bildirilen bölümde bir ifade: Cuma günü kalabalık olup eğilip secde eden ama imam ayağa kalkana veya namazını bitirene kadar secde edemeyen kişi, eğildikten sonra secde edebiliyorsa, halk ayağa kalktığında secde etmelidir. İmam bitene kadar yapamazsa, dördüncü gün Dhuhr'da namazına başlaması tercih edilir. Doğrulayıcı, namazını Malik, Ebu Mus'ab ve Suveyd'den anlattığını belirtir. {cite:muwatta-maruf-1997 p.162}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.281'dir. {cite:muwatta-maruf-1997 1.281} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.281}

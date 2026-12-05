@@ -2,12 +2,15 @@
 id: passage/muwatta-17-1811
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-17-1811.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-17-1811.md}
 ---
 
 ## Özet
-Malik, Ebu el-Zinad'dan, o da Harici ibn Zeyd ibn Sabit'ten, o da Zeyd ibn Sabit'ten rivayet ederek, Pleiades yükselene kadar meyvelerini satmayacağını nakletmiştir. {cite:muwatta-maruf-1997 p.141}
+Malik, Kharijah'tan Abu al-Zinad'dan Zayd ibn Thabit'ten ve Pleiades'in sona ermeden meyvelerini satmadığını anlatır. {cite:muwatta-maruf-1997 p.141}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-17-buyu|Al-Muwatta, Satış Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-al-zinad|Abdullah ibn Dhakwan Abu al-Zinad]], [[person/kharijah-ibn-zayd-ibn-thabit|Kharijah ibn Zayd ibn Sabit]] ve [[person/zayd-ibn-thabit|Zayd ibn Sabit]]'ten bahsediliyor. [[concept/bay|bay]]'ın bölümleri için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Satış Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/kharijah-ibn-zayd-ibn-thabit|kharijah ibn zayd ibn thabit]]، و [[person/zayd-ibn-thabit|Zaid bin Thabit]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/bay|bay]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1811 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1811} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1811}

@@ -2,17 +2,17 @@
 id: passage/lubab-s006-a082
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s006-a082.md}
 ---
 
-## Summary
-al-An'am 6:82 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Yüce Yüce Sözü, "İnananlar" — bu yer hakkında Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «الذين آمنوا».
+Ayete inananlar, İbn Ebi Hatim, Beydullah ibn Zuhr'dan Bakr ibn Suwaddah'dan şöyle anlatmıştır: Düşmandan bir adam Müslümanlara saldırdı ve başka birini öldürdü, sonra birini taşıyıp öldürdü, sonra başka birini taşıyıp öldürdü ve sonra dedi ki, "Bundan sonra İslam bana fayda sağlar mı?" Allah'ın Elçisi "Evet" dedi. Atına bindi ve aralarına girdi, sonra sahabeleriyle birlikte saldırdı ve bir adamı öldürdü, sonra bir kişiyi, sonra bir tane, sonra bir tane daha, sonra öldürdü. Dedi ki, "Böylece onlar bu ayetin iman edenlere indirildiğini görüyorlar ve inançlarını ayetin adaletsizliğiyle karıştırmadılar."
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An'Suresi, 82. ayet. Ayet [[passage/quran-6-82|6-82]].
 
-الذين آمنوا الآية أخرج ابن أبي حاتم عن عبيد الله بن زحر عن بكر بن سوادة قال حمل رجل من العدو على المسلمين فقتل رجلا ثم حمل فقتل آخر ثم حمل فقتل آخر ثم قال أينفعني الإسلام بعد هذا فقال رسول الله نعم فضرب فرسه فدخل فيهم ثم حمل على أصحابه فقتل رجلا ثم آخر ثم آخر ثم قتل قال فيرون أن هذه الآية نزلت فيه الذين آمنوا ولم يلبسوا إيمانهم بظلم الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-6-82|Kur'an 6-82]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 6:82'de geçer. {cite:lubab-nuqul-shamela-2247 6:82} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 6:82}

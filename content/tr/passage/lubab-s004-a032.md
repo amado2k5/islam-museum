@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a032
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s004-a032.md}
 ---
 
-## Summary
-an-Nisa 4:32 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve El-Hakim'in Um Selame'den onun olduğu rivayetini istemeyin" — Bu konuda El-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Suyuti's heading: «ولا تتمنوا روى الحاكم عن أم سلمة أنها».
+Ve El-Hakim'in Üm Selama'dan şöyle bir rivayet etmeyin: Erkekler işgal edilmeli ama kadınlar değil; bunun yerine mirasın yarısı bizdedir, Allah vahyettiği gibi. Ve Allah'ın bazılarınızı diğerlerinden üstün kıydığı ve vahiy ettiği şeyi dilemeyin. Müslümanlar ve Müslüman kadınlar Müslüman ve Müslüman kadınlardır. [El-Ahzab: 35] İbn Ebi Hatim, İbn Abbas'tan rivayet etmiştir ki, Peygamber'in karısı gelip dedi ki, ey Allah'ın Peygamberi, bir erkek için iki kadın payı ve bir erkeğe iki kadının şahitliği verilsin. Bu işte böyle mi olacağız? Bir kadın iyilik yaparsa, onun için iyiliğin yarısı kaydedilir. Allah vahiy etti ve ayeti istemeyin
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An-Nisa Suresi, 32. ayet. Ayet [[passage/quran-4-32|4-32]].
 
-ولا تتمنوا روى الحاكم عن أم سلمة أنها قالت يغزو الرجال ولا يغزو النساء وإنما لنا نصف الميراث فأنزل الله ولا تتمنوا ما فضل الله به بعضكم على بعض وأنزل فيها إن المسلمين والمسلمات [الاحزاب: 35] وأخرج ابن أبي حاتم عن ابن عباس قال أتت امرأة النبي فقالت يا نبي الله للذكر مثل حظ الأنثيين وشهادة امرأتين برجل أفنحن في العمل هكذا إن عملت المرأة حسنة كتبت لها نصف حسنة فأنزل الله ولا تتمنوا الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-4-32|Kur'an 4-32]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 4:32'de geçer. {cite:lubab-nuqul-shamela-2247 4:32} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 4:32}

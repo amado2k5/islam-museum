@@ -2,17 +2,17 @@
 id: passage/wahidi-s017-a059
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s017-a059.md}
 ---
 
-## Summary
-Bani Isra'il 17:59 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve ayetleri indirmemize engel olmadık" — bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an"da şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «وما منعنا أن نرسل بالآيات».
+Seyid ibn Muhammed ibn Ahmed ibn Ca'fer bize şöyle dedi: Zahir ibn Ahmed bize şöyle dedi: Ebu el-Kasim el-Baghawi bize şöyle dedi: Osman bin Ebi Şeybah bize şöyle dedi: Cerir ibn Abdülhamid bize el-A'maş'tan, Ca'far ibn İyas'tan Said ibn Cübeyr'den, İbn Abbas'tan şöyle dedi: Mekke halkı, Peygamber'den el-Safa altın yapmasını ve dağları onlardan kaldırmasını istedi ki ekin edebilsinler. Ona şöyle denildi: Eğer İsterseniz, onlardan faydalanabilirsiniz ki biz de onlardan seçelim ve isterseniz istediklerini verebilirsiniz. İnkar etmezlerse, kendilerinden öncekiler gibi yok olurlar. O dedi ki: "Hayır, ben onlara sığınacağım." Sonra Allah vahyetti: {Ve biz ayetleri göndermekten vazgeçmedik, sadece önceki halkın onları reddetmesi yüzünden}. Zübeyr bin el-Avvem'in bu ayetin indirilme sebebiyle ilgili sözünü aktardık: {Eğer bir Kur'an olsaydı, dağlar onunla yerinden oynatılabilir}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Beni İsrail Suresi, 59. ayet. Ayet [[passage/quran-17-59|17-59]].
 
-أخبرنا سعيد بن محمد بن أحمد بن جعفر قال: أخبرنا زاهر بن أحمد قال: أخبرنا أبو القاسم البغوي، قال حدثنا عثمان بن أبي شيبة قال: حدثنا جرير بن عبد الحميد عن الأعمش، عن جعفر بن إياس عن سعيد بن جبير، عن ابن عباس قال: سأل أهل مكة النبي- أن يجعل الصفا ذهبا وأن ينحي عنهم الجبال فيزرعون، فقيل له: إن شئت أن تستأني بهم لعلنا نجتبي منهم، وإن شئت أن تؤتيهم الذي سألوا، فإن كفروا أهلكوا كما أهلك من قبلهم، قال: "لا، بل أستأني بهم"، فأنزل الله- {وما منعنا أن نرسل بالآيات إلا أن كذب بها الأولون}. وروينا قول الزبير بن العوام في سبب نزول هذه الآية عند قوله: {ولو أن قرآنا سيرت به الجبال}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-17-59|Kur'an 17-59]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlarında 17:59'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 17:59} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 17:59}

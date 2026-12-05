@@ -2,12 +2,15 @@
 id: passage/muwatta-31-2706
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-31-2706.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-31-2706.md}
 ---
 
 ## Özet
-Malik, Abdullah ibn Abi Bakr'dan, o da Abbad ibn Tamim'den rivayet ettiğine göre, Ebu Beşir el-Ensari ona şöyle demişti: "Allah'ın Resulü ile bir yolculukta birlikteydim ve Resulullah bir elçi gönderdi: 'Devenin boynunda ipten veya başka herhangi bir türden bir kolyeyi kesmeden bırakmayın.' Yahya dedi ki: Malik'in şöyle dediğini işittim: 'Bunun nazardan kaynaklandığına inanıyorum.' {cite:muwatta-maruf-1997 p.526}
+Malik, Abdullah ibn Ebi Bekir'den 'Abbad bin Tamim'den rivayet eder ki, Ebu Beşir el-Ensari ona bazı yolculuklarında Allah'ın Elçisi ile birlikte olduğunu bildirmiş, bu yüzden bir elçi göndermiştir: "Deve kolyesi, ip veya kolye dışında kesilmiş olsun." Yahya dedi ki: Malik'in şöyle dediğini duydum: Bunu gözünden görüyorum. {cite:muwatta-maruf-1997 p.526}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-31-jami|Al-Muwatta`, Koleksiyon Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta`]]'dır. Burada [[person/malik-ibn-anas|Malik ibn Enes]], [[person/abu-al-bashir-al-ansari|Ebu el-Beşir el-Ensari]], [[person/abbad-ibn-tamim|Abbad ibn Tamim]] ve [[person/abdallah-ibn-abi-bakr|Abdallah ibn Ebi Bekir]]'ten bahsediliyor. [[concept/ayn|ayn]] bölümlerine temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-al-bashir-al-ansari|abu al bashir al ansari]]، و [[person/abbad-ibn-tamim|abbad ibn tamim]]، و [[person/abdallah-ibn-abi-bakr|abdallah ibn abi bakr]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/ayn|ayn]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı 2706 numaralı kayıtlarda yer almaktadır. {cite:muwatta-maruf-1997 2706} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2706}

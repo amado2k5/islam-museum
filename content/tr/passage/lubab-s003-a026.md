@@ -2,17 +2,17 @@
 id: passage/lubab-s003-a026
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s003-a026.md}
 ---
 
-## Summary
-Al 'Imran 3:26 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Onun sözü, Yüce Olan: "Ey Allah, Egemenliğin Sahibi" — bu yerden Al-Suyuti tarafından yazılmış "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde şöyle anılır:
 
-The verse, in al-Suyuti's heading: «قل اللهم مالك الملك».
+Şöyle de: Ey Allah, Kralın Sahibi. Ayet, İbn Ebi Hatim'in Katadah'tan rivayet ettiği anlatılır; Katadah, bize Allah'ın Elçi'nin Rabbine kendi ulusunda Romalıların ve Farsların Kralı olmasını istediğini söyler, bu yüzden Allah'ın vahyettiği için: Ey Allah, Kralın Sahibi, ayeti
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], İmran Suresi, 26. ayet. Ayet [[passage/quran-3-26|3-26]].
 
-قل اللهم مالك الملك الآية أخرج ابن أبي حاتم عن قتاده قال ذكر لنا أن رسول الله سأل ربه أن يجعل ملك الروم وفارس في أمته فأنزل الله قل اللهم مالك الملك الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-3-26|Kur'an 3-26]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Tarihler 3:26'da yer alır. {cite:lubab-nuqul-shamela-2247 3:26} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 3:26}

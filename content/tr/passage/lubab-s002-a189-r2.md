@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a189-r2
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a189-r2.md}
 ---
 
-## Summary
-al-Baqara 2:189 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Size hilal ayları (K) hakkında soruyorlar" — Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında şöyle bahsedilir:
 
-The verse, in al-Suyuti's heading: «يسألونك عن الأهلة (ك)».
+Size hilalleri sorarlar. (K) İbn Abi Hatim, İbn Abbas'tan Al-Aufi aracılığıyla rivayet etti; Abbas şöyle dedi: İnsanlar Allah'ın Elçi'ne hilalleri sordu ve bu ayet vahyedildi. İbn Ebu Ebuy'e Hatim, Ebu Eliyah'tan rivayet etti; o şöyle dedi: Ey Allah'ın Elçisi, hilalleri neden yarattın? Allah vahyetti ki onlar sana hilalleri sorarlar. Ebu Nu'eym ve İbn Asakir Narr. Şam Tarihi'nde Al-Suddi Al-Saghir, Al-Kalbi, Abu Salih, İbn Abbas'ın yolundan Muadh bin Jabal ve Thalaba bin Ghanimah'ın şöyle dediği belirtilir: Ey Allah'ın Elçisi, hilal iplik gibi ince görünen ya da görünen, sonra büyüyen, düzleşen ve dönen, sonra azalıp vurmaya devam eden ve eskisi gibi dönene kadar geri dönen hilalde ne sorun var? Yani hilalleri sorduklarını açıkladın.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bakkara suresi, 189. ayet. Ayet [[passage/quran-2-189|2-189]].
 
-يسألونك عن الأهلة ⁦(ك)⁩ أخرج ابن أبى حاتم من طريق العوفي عن ابن عباس قال سأل الناس رسول الله عن الأهلة فنزلت هذه الآية وأخرج ابن أبي حاتم عن أبي العالية قال بلغنا أنهم قالوا يا رسول الله لم خلقت الأهلة فأنزل الله يسألونك عن الأهلة وأخرج أبو نعيم وابن عساكر في تاريخ دمشق من طريق السدي الصغير عن الكلبي عن أبي صالح عن ابن عباس أن معاذ بن جبل وثعلبة بن غنمة قالا يا رسول الله ما بال إلهلال من يبدو أو يطلع دقيقا مثل الخيط ثم يزيد حتى يعظم ويستوي ويستدير ثم لا يزال ينقص ويدق حتى يعود كما كان لا يكون على حال واحد فنزلت يسألونك عن الأهلة
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-189|Kur'an 2-189]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 2:189'da geçer. {cite:lubab-nuqul-shamela-2247 2:189} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:189}

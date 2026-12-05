@@ -2,17 +2,17 @@
 id: passage/lubab-s004-a033
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s004-a033.md}
 ---
 
-## Summary
-an-Nisa 4 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve sizden yemin edenler" — bu yer hakkında Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «والذين عاقدت أيمانكم».
+Ve senin yemin edenler. Bu ayet, Ebu Davud tarafından Sünan'da İbn İshaq aracılığıyla Davud bin Hüseyin'den anlatıldı: Ebu Bekir evinde yaşayan El-Rabi'nin kızı Umm Sa'd'a okudum. O şöyle dedi: 'Ve senin yemin edenlerin' dedi, 'Hayır, ama sözleşme yapanlar.' Bunun yerine, Ebu Bekir ve oğlu İslam'ı kabul etmeyi reddettiğinde vahyedildi. Ebu Bekir onu miras almayacağına yemin etti, fakat İslam'ı kabul ettiğinde ona payını verecekti.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], An-Nisa Suresi, 33. ayet. Ayet [[passage/quran-4-33|4-33]].
 
-والذين عاقدت أيمانكم الآية أخرج أبو داود في سننه من طريق ابن أسحق عن داود بن الحصين قال كنت اقرأ على أم سعد ابنة الربيع وكانت مقيمة في حجر أبي بكر فقرأت والذين عاقدت أيمانكم فقالت لا ولكن والذين عقدت وإنما نزلت في أبي بكر وابنه حين أبى الإسلام فحلف أبو بكر أن لا يورثه فلما أسلم أمره أن يؤتيه نصيبه
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-4-33|Kur'an 4-33]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 4:33'te geçer. {cite:lubab-nuqul-shamela-2247 4:33} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 4:33}

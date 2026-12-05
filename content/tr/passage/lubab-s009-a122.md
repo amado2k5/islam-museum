@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a122
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s009-a122.md}
 ---
 
-## Summary
-Bara'a (at-Tawba) 9:122 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Yüce Yüce Adam'ın sözü: "Ve inananlar hep birlikte dışarı çıkmayacaktı" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde yer alır:
 
-The verse, in al-Suyuti's heading: «وما كان المؤمنون لينفروا كافة».
+Ve inananlar kovulmadı. Bütün ayet İkrime'den İbn Epey Hatim tarafından anlatıldı: Vahiy edildiğinde sadece kovuldunuz; sizi acı bir cezayla cezalandıracaktı. Bazı bedeviler kendi halkını anlamak için geride kalmışlardı, fakat münafıklar şöyle dediler: 'Çöllerde insanlar kaldı, çöl sakinleri yok oldu.' Böylece vahyedildi. İnananların kaçmaları gerekmemişti çünkü hepsi terk edilmişti. Abdullah ibn Ubeyd bin Umair'den rivayet edilmiştir ki, müminler kavga etmeye hevesli olduklarından, Allah'ın Ressupeli bir birlik gönderdiğinde, Peygamber'i Medine'de halkın arasında bırakacaklardı. Sonra bu vahy edildi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bara'ah suresi, 122. ayet. Ayet [[passage/quran-9-122|9-122]].
 
-وما كان المؤمنون لينفروا كافة الآية أخرج ابن أبي حاتم عن عكرمة قال لما نزلت إلا تنفروا يعذبكم عذابا أليما وقد كان تخلف عنه ناس في البدو يفقهون قومهم فقال المنافقون قد بقي ناس في البوادي هلك أصحاب البوادي فنزلت وما كان المؤمنون لينفرو لأن كافة وأخرج عن عبد الله بن عبيد بن عمير قال كان المؤمنون لحرصهم على الجهاد إذا بعث رسول الله سرية خرجوا فيها وتركوا النبي بالمدينة في رقة من الناس فنزلت
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-9-122|Kur'an 9-122]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 9:122'de yer alır. {cite:lubab-nuqul-shamela-2247 9:122} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 9:122}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a234
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a234.md}
 ---
 
-## Summary
-al-Baqara 2:240 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve ölenler, eşlerine vasiyet olarak bırakanlar" — ve bu yer hakkında Al-Wahidi'nin "Asbab Nuzul al-Qur'an"ında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «والذين يتوفون منكم ويذرون أزواجا وصية لأزواجهم».
+{234}. Ebu Ömer Muhammed bin Abdülaziz el-Mervazi kitabında bize bildirdi: Ebu el-Fadl Muhammed bin el-Hüseyin el-Haddadi bize bildirdi, Muhammed ibn Yahya ibn Halid bildirdi, İshaq ibn İbrahim el-Hanzali şöyle dedi: Muqatil ibn Hayyan'dan bu ayette rivayet ettim: Taif halkından bir adam, çocuklarıyla, kadın ve erkeklerle, anne babası ve karısıyla birlikte Medine'ye geldi. Medine'de öldü ve bu Peygamber'e bildirildi—o da anne babasına ve çocuklarına iyilikle verdi, karısına hiçbir şey vermedi, ancak onlara kocasının mülkünden bir yıla kadar harcamalarını emretti.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Bakkara Suresi, 240. ayet. Ayet [[passage/quran-2-240|2-240]].
 
-{234}. أخبرنا أبو عمر محمد بن عبد العزيز المروزي في كتابه، أخبرنا أبو الفضل محمد بن الحسين الحدادي، أخبرنا محمد بن يحيى بن خالد، أخبرنا إسحاق بن إبراهيم الحنظلي قال: حدثت عن مقاتل بن حيان في هذه الآية: أن رجلا من أهل الطائف قدم المدينة وله أولاد رجال ونساء، ومعه أبواه وامرأته، فمات بالمدينة، فرفع ذلك إلى النبي- فأعطى الوالدين وأعطى أولاده بالمعروف ولم يعط امرأته شيئا، غير أنه أمرهم أن ينفقوا عليها من تركة زوجها إلى الحول.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-240|Kur'an 2-240]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 2:240'ta yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 2:240} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:240}

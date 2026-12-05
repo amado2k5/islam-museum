@@ -2,17 +2,17 @@
 id: passage/wahidi-s005-a049
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s005-a049.md}
 ---
 
-## Summary
-al-Ma'ida 5:49 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "49" — El-Vahidi'nin "Esbab Nuzul al-Kur'an"ında bu yer hakkında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «49».
+İbn Abbas şöyle dedi: Bir grup Yahudi, aralarında Ka'b ibn Asad, Abdullah ibn Suriya ve Şas ibn Kays olmak üzere, birbirlerine şöyle dediler: Bizi Muhammed'e götürün ki onu dininden uzaklaştıralım. O yanına geldi ve dedi ki: Ey Muhammed, ben hahamlar ve onurlu Yahudilerim, eğer sizi takip edersek, Yahudiler de bizi takip eder ve bize karşı çıkmazlar. Aramızda bir anlaşmazlık vardır ve onları sizden önce yargılayacağız. Siz onları bizim için yargılayacaksınız, biz size inanıyoruz ve size inanıyoruz. Allah'ın Resulubu bunu reddetti, bu yüzden Allah onlara vahyetti: {Ve onlardan sakın ki Allah'ın size vahyettiği bir parçadan sizi kaçırsınlar}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Mezide suresi, 49. ayet. Ayet [[passage/quran-5-49|5-49]].
 
-قال ابن عباس: إن جماعة من اليهود منهم كعب بن أسد وعبد الله بن صوريا وشاس بن قيس قال بعضهم لبعض: اذهبوا بنا إلى محمد لعلنا نفتنه عن دينه فأتوه فقال: يا محمد قد عرفت أنا أحبار اليهود وأشرافهم، وأنا إن اتبعناك اتبعنا اليهود ولن يخالفونا، وإن بيننا وبين قوم خصومة ونحاكمهم إليك، فتقضي لنا عليهم ونحن نؤمن بك ونصدقك، فأبى ذلك رسول الله - فأنزل الله فيهم: {واحذرهم أن يفتنوك عن بعض ما أنزل الله إليك}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-5-49|Kur'an 5-49]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 5:49'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 5:49} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 5:49}

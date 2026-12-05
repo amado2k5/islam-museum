@@ -2,17 +2,17 @@
 id: passage/lubab-s008-a047
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s008-a047.md}
 ---
 
-## Summary
-al-Anfal 8:47 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247).
+## Özet
+Onun sözü, Yüce: "Ve olma" — Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde bu yer hakkında yer alır:
 
-The verse, in al-Suyuti's heading: «ولا تكونوا».
+Ve ayet olma. İbn Cerir Muhammed bin Ka'b el-Kuradhi'den rivayet etmiştir: Kureyş Mekke'den Bedir'e gittiğinde, ilahi ve teflerle çıktılar, Allah da vahyetti, evlerini kibirle terk edenler gibi olmayın.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Enfal Suresi, 47. ayet. Ayet [[passage/quran-8-47|8-47]].
 
-ولا تكونوا الآية أخرج ابن جرير عن محمد ابن كعب القرظي قال لما خرجت قريش من مكة إلى بدر خرجوا بالقيان والدفوف فأنزل الله ولا تكونوا كالذين خرجوا من ديارهم بطرا الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-8-47|Kur'an 8-47]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 8:47'de geçer. {cite:lubab-nuqul-shamela-2247 8:47} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 8:47}

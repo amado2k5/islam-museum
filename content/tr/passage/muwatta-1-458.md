@@ -2,12 +2,15 @@
 id: passage/muwatta-1-458
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-458.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-458.md}
 ---
 
 ## Özet
-Malik'in Abdullah ibn Dinar'dan rivayet ettiği, Peygamber'e yapılan dualar hakkındaki rivayetler bölümünde yer alan bir rivayette şöyle denmektedir: Abdullah ibn Umar'ın Peygamber'in kabri başında durup Peygamber'e dua ettiği ve Ebu Bekir ile Ömer için yalvardığı görülmüştür. Editör, bunun Malik'ten Ebu Musab ve Suveyd tarafından rivayet edildiğini belirtmektedir. {cite:muwatta-maruf-1997 p.235}
+Malik'in Abdullah ibn Dinar'dan rivayet ettiği bir haber, Peygamber'e bereket göndermekle ilgili bölümde: Abdullah ibn Ömer'i Peygamber'in mezarında dururken, Peygamber için dua ederken ve Ebu Bekir ile Ömer için dua ederken görmüştür. Doğrulayıcı, bunu Malik, Ebu Musab ve Suveyd'den rivayet ettiğini belirtir. {cite:muwatta-maruf-1997 p.235}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-01-salat|El-Muwatta, Dua Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/abdullah-ibn-umar|Abdullah ibn Ömer ibn el-Hattab]], [[person/abdallah-ibn-dinar|Abdullah ibn Dinar]], [[person/muhammad|Muhammed]], [[person/abu-bakr|Ebu Bekir el-Sıddık]], [[person/umar-ibn-al-khattab|Ömer ibn el-Hattab]] ve [[building/prophets-mosque|Mescid-i Nebevî'den]] bahsediliyor. [[practice/salah|Dua]] ile ilgili bölümler için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/abdallah-ibn-dinar|abdallah ibn dinar]]، و [[person/muhammad|Muhammed]]، و [[person/abu-bakr|Ebu Bekir el-Siddik]]، و [[person/umar-ibn-al-khattab|Ömer bin el-Hattab]]، و [[building/prophets-mosque|Peygamberin Camii]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.458'dir. {cite:muwatta-maruf-1997 1.458} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.458}

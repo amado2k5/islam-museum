@@ -2,12 +2,15 @@
 id: passage/muwatta-6-917
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-6-917.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-6-917.md}
 ---
 
 ## Özet
 Malik'e bir ifade: Bir insan ancak hayatta olduğu sürece çalışır ve ölürse yaptıkları geçersiz sayılır. Doğrulayıcı, bunu Malik Abu Mus'ab'dan (1049) anlattığını ve el yazmasında 'amalhu' (kendi eseri) yerine 'al-amal' ('al-amal') ifadesinin el yazmalarında böyle olmadığını belirtir. {cite:muwatta-maruf-1997 p.440}
 
 ## Müzedeki konumu
-El-Muvatta, yani Hac Kitabı [[passage/muwatta-kitab-06-hajj|kapsamındadır]]. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. Malik bin Anas [[person/malik-ibn-anas|'tan bahsedilir]]. Ayrıca İhram [[practice/ihram|ayetleri üzerine]] inşa edilmiştir.
+içine girer [[passage/muwatta-kitab-06-hajj|El-Muvatta, Hac Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/ihram|ihram]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 917 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 917} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 917}

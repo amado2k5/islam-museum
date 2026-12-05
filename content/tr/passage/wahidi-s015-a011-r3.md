@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a011-r3
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s015-a011-r3.md}
 ---
 
-## Summary
-al-Hujurat 49:11 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314).
+## Özet
+Onun sözü, Yüce Olan: "11" — El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında bu yer hakkında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «11».
+Tebit ibn Kays ibn Şamas hakkında indirilmiştir. Bunun nedeni, kulaklarında bir sağır olmasıdır, bu yüzden Allah'ın Elçisi ona geldiğinde ya da yanına oturup söylediklerini dinlemeye çalıştığında, bir gün insanlarla birlikte oturup oturur, boyunlarına geçerek 'Yer açın, yer açın' derdi. Bir adam ona: Bir toplantıya vardınız, oturun. Sabit öfkeyle oturdu, adam göz kırptı ve dedi ki: Bu kim? Dedi ki: Ben şu muyum? Tabit dedi ki: Falancının oğlu mu? İslam öncesi çağda eleştirecek kimse olmadığını söyledi, adam utangaçlıkla başını eğdi, Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Süjurat suresi, 11. ayet. Ayet [[passage/quran-49-11|49-11]].
 
-نزلت في ثابت بن قيس بن شماس. وذلك أنه كان في أذنيه وقر فكان إذا أتى رسول الله- أو سعوا له حتى يجلس إلى جنبه، فيسمع ما يقول، فجاء يوما وقد أخذ الناس مجالسهم فجعل يتخطى رقاب الناس ويقول: تفسحوا، تفسحوا فقال له رجل: قد أصبت مجلسا فاجلس، فجلس ثابت مغضبا، فغمز الرجل فقال: من هذا؟ فقال: أنا فلان؟ فقال ثابت: ابن فلانة؟ وذكر أما كانت له يعير بها في الجاهلية، فنكس الرجل رأسه استحياء، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-49-11|Kur'an 49-11]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans onun kayıtları 49:11'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 49:11} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 49:11}

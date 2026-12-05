@@ -2,12 +2,15 @@
 id: passage/muwatta-6-1186
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-6-1186.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-6-1186.md}
 ---
 
 ## Özet
-Malik, Abdullah ibn Umar'dan rivayetle Nafi'den naklederek, Allah Resulü'nün Usame ibn Zeyd, Bilal ibn Rabah ve Osman ibn Talha el-Hacebi ile birlikte Kâbe'ye girdiğini, kapıyı kilitlediğini ve içeride kaldığını anlatır. İbn Umar, dışarı çıktığında Bilal'e Allah Resulü'nün ne yaptığını sorduğunu ve Bilal'in, "Sağ tarafına bir sütun, sol tarafına iki sütun ve arkasına üç sütun koydu. O sırada Kâbe'nin altı sütunu vardı ve sonra namaz kıldı" dediğini aktarır. Araştırmacı, İbn Abd el-Barr'ın Muwatta'nın rivayetçileri arasında sütun sayısı konusunda farklılıklar olduğunu belirttiğini de ekler. {cite:muwatta-maruf-1997 p.533}
+Malik, Abdullah ibn Umar'ın Nafi'sinden rivayet eder ki, Allah'ın Elçisi Usama ibn Zayd, Bilal ibn Rabah ve Osman ibn Talhah al-Hajbi ile birlikte Kabe'ye girmiş, bu yüzden Kabe'yi kapatmış ve orada kalmıştır. İbn Ömer, Bilal'e ayrılırken Allah'ın Resulü'nün ne yaptığını sorduğunu ve Bilal'in şöyle dediğini söyler: Sağına bir, soluna iki ve sırtına üç sütun koymuştur. O zamanlar evin altı sütunu vardı, sonra namaz kılmıştır. Araştırmacı, İbn Abd al-Barr'ın El-Muwatta'nın rivayetçileri arasında sütun sayısı arasındaki farkı belirttiğini belirtir. {cite:muwatta-maruf-1997 p.533}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-06-hajj|Hac Kitabı El-Muvatta]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Burada [[person/abdullah-ibn-umar|Abdullah ibn Ömer ibn el-Hattab]], [[person/usama-ibn-zayd|Usame ibn Zeyd]], [[person/bilal-ibn-rabah|Bilal ibn Rabah]], [[person/uthman-ibn-talha|Osman ibn Talha]] ve [[place/mecca|Mekke]]'den bahsediliyor. [[practice/salah|Dua]] ile ilgili bölümlere temel olarak kullanılmıştır.
+içine girer [[passage/muwatta-kitab-06-hajj|El-Muvatta, Hac Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]، و [[person/usama-ibn-zayd|Usame bin Zaid]]، و [[person/bilal-ibn-rabah|Bilal bin Rabah]]، و [[person/uthman-ibn-talha|Osman bin Talha]]، و [[place/mecca|Mekke]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1186 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1186} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1186}

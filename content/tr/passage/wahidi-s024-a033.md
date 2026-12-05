@@ -2,17 +2,17 @@
 id: passage/wahidi-s024-a033
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s024-a033.md}
 ---
 
-## Summary
-an-Nur 24:33 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314).
+## Özet
+Yüce Olan'ın sözü: "Sağ ellerinde olanı Kitap'tan arayanlar, onları yazsın" — Bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde yer almaktadır:
 
-The verse, in al-Wahidi's heading: «والذين يبتغون الكتاب مما ملكت أيمانكم فكاتبوهم».
+{33}. Huwaytib bin Abd al-Uzza'nın 'Subaih' adında bir çocuğu hakkında vahy edildi. Efendisinden kendisine yazmasını istedi, ancak o reddetti. Tanrı bu ayeti indirdi ve Huwaytib ona yüz dinar yazdı ve yirmi dinar verdi, o da ödedi. Hunayn günü savaşta öldü.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], En-Nur suresi, 33. ayet. Ayet [[passage/quran-24-33|24-33]].
 
-{33}. نزلت في غلام لحويطب بن عبد العزى يقال له "صبيح" سأل مولاه أن يكاتبه فأبى عليه، فأنزل الله هذه الآية، وكاتبه حويطب على مائة دينار ووهب له منها عشرين دينارا فأداها، وقتل يوم حنين في الحرب.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-24-33|Kur'an 24-33]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 24:33'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 24:33} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 24:33}

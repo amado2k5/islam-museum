@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a190
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s003-a190.md}
 ---
 
-## Summary
-Al 'Imran 3:190 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Gerçekten de, göklerin ve yerin yaratılışında" — bu konuda El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde yer alır:
 
-The verse, in al-Wahidi's heading: «إن في خلق السماوات والأرض».
+Ebu İshaq el-Makri bize şöyle dedi: Abdullah ibn Hamid bize şöyle dedi: Ahmed ibn Muhammed bin Yahya el-Anbari bize şöyle dedi: Ahmed ibn Necde bize şöyle dedi: Yahya ibn Abd al-Hamid al-Hamani bize şöyle dedi: Ya'qub al-Qummi bize Ja'far bin Ebi el-Muğira'dan, Said bin Cubeyr'den, İbn Abbas'tan şöyle dedi: Kureyşli Yahudiler Gelip dediler ki: Musa size hangi işaretler getirdi? Dediler ki: Asası, eli gözlemciler için. Hristiyanlara gelip dediler: İsa aranızda nasıldı? Dediler ki: O, dilsizleri ve cüzamlıları iyileştirir, ölülere hayat verir; sonra Peygamber'e gelip dediler: Rabbinize dua edin, bize altından saflık yapsın. Allah vahyetti: {Gerçekten göklerin ve yerin yaratılışında ve gece ile gündüzün değişmesinde anlayış bilenler için işaretlerdir}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], İmran Suresi, 190. ayet. Ayet [[passage/quran-3-190|3-190]].
 
-أخبرنا أبو إسحاق المقري قال: أخبرنا عبد الله بن حامد قال: أخبرنا أحمد ابن محمد بن يحيى العنبري قال: حدثنا أحمد بن نجدة قال: حدثنا يحيى بن عبد الحميد الحماني قال: حدثنا يعقوب القمي، عن جعفر بن أبي المغيرة، عن سعيد بن جبير، عن ابن عباس قال: أتت قريش اليهود فقالوا: ما جاءكم به موسى من الآيات؟ قالوا: عصاه، ويده بيضاء للناظرين، وأتوا النصارى فقالوا: كيف كان عيسى فيكم؟ فقالوا: يبرئ الأكمه والأبرص، ويحيي الموتى؛ فأتوا النبي- فقالوا: ادع لنا ربك يجعل لنا الصفا ذهبا فأنزل الله: {إن في خلق السماوات والأرض واختلاف الليل والنهار لآيات لأولي الألباب}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-3-190|Kur'an 3-190]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtlarında 3:190'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 3:190} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 3:190}

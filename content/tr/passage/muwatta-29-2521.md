@@ -2,12 +2,15 @@
 id: passage/muwatta-29-2521
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-29-2521.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-29-2521.md}
 ---
 
 ## Özet
-Malik, bir Müslüman kölenin bir Yahudi veya Hristiyan'a zarar vermesi durumunda şöyle demiştir: Kölenin efendisi, dilerse verdiği zararın kan parasını ödeyebilir veya onu satılmak üzere teslim edebilir ve kölenin satış fiyatından Yahudi veya Hristiyan'a verdiği zararın kan parasını veya gücü yetiyorsa tüm fiyatı verebilir. Bir Yahudi veya Hristiyan'a Müslüman bir köle verilemez. {cite:muwatta-maruf-1997 p.434}
+Malik, bir Yahudi'yi veya Hristiyanı yaralayan Müslüman köle hakkında şöyle dedi: Kölenin sahibi isterse, başına gelenleri alabilir veya teslim edebilir ve satılabilir; Yahudi veya Hristiyan, kölenin yarasının bedelinden ya da etrafı sarsılmışsa tüm bedelinden verilir. Bir Yahudi veya Hristiyana Müslüman köle verilmez. {cite:muwatta-maruf-1997 p.434}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-29-uqul|Al-Muwatta, Akıl Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[concept/diya|diya]] bölümlerindeki esaslara dayanmaktadır.
+içine girer [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Zihinler Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/diya|diya]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı 2521 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 2521} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2521}

@@ -2,17 +2,17 @@
 id: passage/lubab-s033-a005
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s033-a005.md}
 ---
 
-## Summary
-al-Ahzab 33:5 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Onları atalarının adıyla çağır" — Bu kaynak hakkında Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde şöyle belirtilir:
 
-The verse, in al-Suyuti's heading: «ادعوهم لآبائهم».
+Onları atalarının anısına çağırın. El-Buhari ayeti, İbn Ömer'den rivayet edilmiştir: Zeyd bin Haritha'yı Zaid bin Muhammed hariç çağırırdık. Kur'an'da vahyedilmiştir: Onları atalarının anlına çağırın; Allah huzurunda daha adildir.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Ahzab Suresi, 5. ayet. Ayet [[passage/quran-33-5|33-5]].
 
-ادعوهم لآبائهم الآية أخرج البخاري عن ابن عمر قال ما كنا ندعو زيد بن حارثة إلا زيد بن محمد جتى نزل في القرآن ادعوهم لآبائهم هو أقسط عند الله
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-33-5|Kur'an 33-5]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtlar 33:5'te yer alır. {cite:lubab-nuqul-shamela-2247 33:5} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 33:5}

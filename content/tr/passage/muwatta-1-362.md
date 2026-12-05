@@ -2,12 +2,15 @@
 id: passage/muwatta-1-362
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-362.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-362.md}
 ---
 
 ## Özet
-Malik, İbn Şihab'dan, o da Abdullah ibn Amr ibn el-As'tan rivayet ederek, ayakta namaz kılmanın oturarak namaz kılmaya üstünlüğü bölümünde şöyle anlatmıştır: Medine'ye vardıklarında şiddetli bir salgına yakalandılar. Peygamber, halkın oturarak nafile namazlarını kıldıkları sırada yanlarına gitti ve onlara oturarak kılınan namazın, ayakta kılınan namazın yarısı kadar olduğunu bildirdi. Araştırmacı, bunun Malik'ten Ebu Musab, Suveyd ve Muhammed ibn el-Hasan tarafından rivayet edildiğini belirtiyor. İbn Abd el-Barr'ın, bir grup ravi'nin bunu Malik'ten bu isnad zinciriyle mursal hadis olarak naklettiğini söylediğini aktarıyor; çünkü el-Zuhri, Abdullah ibn Amr ile görüşmemiştir. Ayrıca, iki raviyi birbirine bağlayanların isnad zincirlerini aktardığını ve İbn Şihab'ın rivayeti hakkındaki büyük ihtilafı açıkladığını belirtiyor (el-Temhid 12/45-47). {cite:muwatta-maruf-1997 p.198}
+Malik, bunu Abdullah ibn Amr ibn al-As'tan İbn Şihab'dan, Kaim namazının Kâim namazı üzerine erdemi üzerine olan bölümde anlatır: Medine'ye vardıklarında şiddetli bir hastalık salgını yaşadılar, bu yüzden Peygamber, gönüllü namazlarını okurken halkın yanına çıktı ve onlara Ka'im namazının Ka'im namazının yarısı gibi olduğunu bildirdi. Doğrulayıcı, bunu Malik Ebu Mus'ab, Suveyd ve Muhammed ibn al-Hasan'dan rivayet ettiğini ve rivayetçi grubunun bu aktarım zinciriyle Malik'ten verdiklerini, çünkü el-Zuhri Abdullah ibn Amr ile görüşmediği için ve onları bağlayanlardan zincirler aktardığını bildirir (Al-Tamhid 12/45–47). {cite:muwatta-maruf-1997 p.198}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-01-salat|El-Muvatta, Namaz Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/muhammad|Muhammed]], [[person/abdullah-ibn-amr-ibn-al-as|Abdullah ibn Amr ibn al-As]], [[person/muhammad-ibn-shihab-al-zuhri|Muhammed ibn Şihab al-Zuhri]] ve [[place/medina|Medine-i Müne]]'den bahsetmektedir. [[practice/salah|Namaz]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/abdullah-ibn-amr-ibn-al-as|Abdullah bin Amr bin Al-As]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]]، و [[place/medina|Medine]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.362'dir. {cite:muwatta-maruf-1997 1.362} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.362}

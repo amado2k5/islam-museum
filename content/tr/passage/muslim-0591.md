@@ -2,12 +2,15 @@
 id: passage/muslim-0591
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muslim-0591.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muslim-0591.md}
 ---
 
 ## Özet
-Sahih Müslim'deki Mescitler Kitabı'nda namazdan sonra söylenenler bölümünde Sevban'ın rivayetine göre; namazdan sonra üç defa bağışlanma dilemek, ardından "Ey Allah'ım, Sen barışsın" demek, günümüzde her namazdan sonra söylenen bir duanın kökenidir. {cite:sahih-muslim}
+Thawban'ın Sahih Müslüman'daki Cami Kitabı'ndan namazdan çıkarken söylenenleri anlattığı bölümdeki anlatımı: namazdan sonra üç kez af dilemek, ardından "Ey Allah, Sen selamsaydın" — her namazdan sonra bugüne kadar söylenen orijinal anma. {cite:sahih-muslim}
 
 ## Müzedeki konumu
-Kaynağı [[work/sahih-muslim|Sahih Müslim'dir. İçinde Hz]]. [[person/muhammad|Muhammed]] ve [[person/thawban-mawla-al-nabi|Peygamber'in azatlı kölesi Sevban'dan]] bahsedilir. [[practice/salah|Namazla ilgili]] bölümlerin temelini oluşturur.
+Kaynak [[work/sahih-muslim|Sahih Muslim]]. Bahsetme [[person/muhammad|Muhammed]]، و [[person/thawban-mawla-al-nabi|Peygamber'in özgür bırakılmış adamı Thawban]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/salah|Dua]].
+
+## İslami İçerik Ansiklopedisi'nde
+İslami İçerik Ansiklopedisi kartında bu hadis 'Şeriat sınıflandırması' altında belirtilir: fıkıh, dua, namaz anmaları. Ve 'Hadis konuları' altında: ibadet sözlü eylemleri ve dilin hükümleri, anma; namaz, namaz sünneti; namaz, namaz tanımı. Kartta doğruluğu belirtilir: Müslüman tarafından rivayet edilmiştir. Onu şöyle tanımlar: özgün bir hadis. {cite:islamenc 101/8003}

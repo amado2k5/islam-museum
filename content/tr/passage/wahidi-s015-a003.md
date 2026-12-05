@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a003
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s015-a003.md}
 ---
 
-## Summary
-al-Hujurat 49:3 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Gerçekten Allah'ın Elçisi huzurunda seslerini alçaltanlar" — bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında yer alır:
 
-The verse, in al-Wahidi's heading: «إن الذين يغضون أصواتهم عند رسول الله».
+Ata, İbn Abbas'tan şöyle dedi: {Sesinizi yükseltmeyin} ayeti inkar edildiğinde, Ebu Bekir Allah'ın Elçisi ile ancak sırların kardeşi gibi konuşmaması gerektiğine karar verdi. Allah Ebu Bekir hakkında vahyetti: {Gerçekten Allah'ın Resulu'na seslerini alçaltanlar} Ebu Bekir bize şöyle dedi: Muhammed bin İshak el-Saghani bize şöyle dedi: Muhammed ibn İshak el-Saghani bize şöyle dedi: Hüseyin bin Ömer el-Ahmasi bize şöyle dedi: Muhariq bize Tarik'ten, Ebu Bekir'den rivayet etti: Peygamber'e indirildiğinde—{Gerçekten Allah'ın Elçisi huzurunda sesinizi kıskananlar, Allah'ın kalplerini takvamı sınayanlardır} Ebu Bekir dedi ki: Bu yüzden Allah'ın Elçisi ile kardeşim gibi gizlice konuşmaya karar verdim.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Süjurat Suresi, 3. ayet. Ayet [[passage/quran-49-3|49-3]].
 
-قال عطاء عن ابن عباس: لما نزل قوله: {لا ترفعوا أصواتكم} تألى أبو بكر أن لا يكلم رسول الله- إلا كأخي السرار، فأنزل الله في أبي بكر: {إن الذين يغضون أصواتهم عند رسول الله} أخبرنا أبو بكر القاضي قال: حدثنا محمد بن يعقوب قال: حدثنا محمد بن إسحاق الصغاني قال: حدثنا يحيى بن عبد الحميد قال: حدثنا حصين بن عمر الأحمسي قال: حدثنا مخارق، عن طارق، عن أبي بكر قال: لما نزلت على النبي- {إن الذين يغضون أصواتكم عند رسول الله أولئك الذين امتحن الله قلوبهم للتقوى} قال أبو بكر: فآليت على نفسي أن لا أكلم رسول الله إلا كأخي السرار.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-49-3|Kur'an 49-3]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtlar 49:3'te yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 49:3} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 49:3}

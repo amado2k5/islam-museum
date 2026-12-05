@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a099
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s009-a099.md}
 ---
 
-## Summary
-Bara'a (at-Tawba) 9:99 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ve bedeviler arasında Allah'a iman edenler vardır" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Sabab al-Nuzul" adlı eserinde bu yer hakkında:
 
-The verse, in al-Suyuti's heading: «ومن الأعراب من يؤمن بالله».
+Bedeviler arasında Allah'a inananlar vardır. Bu ayet, İbn Cerir tarafından Mücahit'ten rivayet edilmiştir; bu ayet Banu Muqrin, hakkında vahy edilenler ve size geldiğinde onları taşıyanlar üzerine indirilmiştir. Abdülrahman ibn Makil el-Muzani ayrıca şöyle demiştir: Biz Muqrin'in on çocuğuyduk ve bu ayet bize indirilmiştir.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Sure-Bera'ah, 99. ayet. Ayet [[passage/quran-9-99|9-99]].
 
-ومن الأعراب من يؤمن بالله الآية أخرج ابن جرير عن مجاهد أنها نزلت في بني مقرن الذين نزلت فيهم ولا على الذين إذا ما أتوك لتحملهم وأخرج عبد الرحمن بن معقل المزني قال كنا عشرة ولد مقرن فنزلت فينا هذه الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-9-99|Kur'an 9-99]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 9:99'da geçer. {cite:lubab-nuqul-shamela-2247 9:99} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 9:99}

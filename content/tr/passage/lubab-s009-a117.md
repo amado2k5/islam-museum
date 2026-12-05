@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a117
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s009-a117.md}
 ---
 
-## Summary
-Bara'a (at-Tawba) 9:117 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Gerçekten Allah Peygamber'in tövbesini kabul etmiştir." El-Buhari tarafından rivayet edilen—bu yer hakkında El-Süyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde şöyle bahsedilir:
 
-The verse, in al-Suyuti's heading: «لقد تاب الله على النبي الآيات روى البخاري».
+Allah, Peygamber'in tövbesini kabul etmiştir. El-Buhari ve diğerlerinin Ka'b ibn Malik'ten rivayet ettiği ayetler: Peygamber'in fethediği seferde Bedr'den başka bir seferde geride kalmadım, ta ki Tabük Savaşı'na kadar, ki bu onun son savaşıydı. Halkı gitmeye emretti, hadisleri uzun uzun ve orada andı, böylece Allah tövbemizi indirdi. Allah, Peygamber'in ve göçmenlerin tövbesini kabul etmiştir ve O'nun 'Gerçekten Allah tövbeyi kabul eden, merhametlidir.' demiştir. O dedi ki, 'Bizde de vahyetti: Allah'tan korkun ve doğrularla birlikte olun.'
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bara'ah suresi, 117. ayet. Ayet [[passage/quran-9-117|9-117]].
 
-لقد تاب الله على النبي الآيات روى البخاري وغيره عن كعب بن مالك قال لم أتخلف عن النبي في غزوة غزاها إلا بدرا حتى كانت غزوة تبوك وهي آخر غزوة غزاها وآذن الناس بالرحيل فذكر الحديث بطوله وفيه فأنزل الله توبتنا لقد تاب الله على النبي والمهاجرين إلى قوله إن الله هو التواب الرحيم قال وفينا أنزل أيضا اتقوا الله وكونوا مع الصادقين
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-9-117|Kur'an 9-117]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans Kayıtları 9:117'de geçer. {cite:lubab-nuqul-shamela-2247 9:117} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 9:117}

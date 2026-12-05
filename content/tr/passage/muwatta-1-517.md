@@ -2,12 +2,15 @@
 id: passage/muwatta-1-517
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-1-517.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-1-517.md}
 ---
 
 ## Özet
-Yıldızların yağmur yağdırmasıyla ilgili bir rivayet: Malik, Peygamber'in şöyle buyurduğunu işittiğini rivayet eder: “Denizden bir bulut belirir ve sonra kuzeye doğru hareket ederse, bu bol yağmurun işaretidir.” Araştırmacı, “denizden belirir” ifadesini denizden yükselen bir bulut olarak, “kuzeye doğru hareket eder” ifadesini ise Suriye'ye doğru hareket etmesi olarak açıklar; Suriye, Medine'nin kuzeyindedir. Ebu Musab ve Suveyd'in bunu Malik'ten rivayet ettiğini belirtir ve İbn Abdülberr'in, bunu el-Muvatta dışında başka bir biçimde bilmediğini, sadece Şafiî'nin Yağmur Arama Kitabı'nda İbrahim ibn Muhammed ibn Abi Yahya'dan, İshak ibn Abdullah'tan benzer bir rivayette zikrettiğini aktarır. İbn Abi Yahya güvenilmez sayılır ve rivayeti reddedilir; Malik'in rivayeti ise onun hadisinden daha iyidir (el-Temhid 24/377). {cite:muwatta-maruf-1997 p.267}
+Yıldızlı yağmur konusundaki bir rapor: Malik, Peygamber'in şöyle dediğini duyduğunu anlatır: Eğer özgürce yaratıp sonra kötümser olursan, bu bir Gadika kaynağıdır. Araştırmacı, "özgürce kurdum" ifadesini deniz kıyısından yükselen bir bulut olarak ve "karamsar oldum" ifadesini Levant'a, kuzeydeki Medine'den Levant'a doğru ilerlediğini açıklar; bunu Malik, Ebu Mus'ab ve Suveyd'den anlattığını ve İbn Abdülbar'dan bunu Muwatta'dan başka hiçbir şekilde bilmediğini, sadece İstiska Kitabı'nda Al-Shafi'i'nin İbrahim bin Muhammed bin Ebi Yahya'nın İshaq ibn Abdullah'tan bahsettiği İstığa Kitabı'nda benzer şekilde anlattığını, İbn Abi Yahya'nın eleştirildiğini ve terk edildiğini ve Malik'in haberinin hadislerinden daha iyi olduğunu bildirir (Al-Tamhid 24/377). {cite:muwatta-maruf-1997 p.267}
 
 ## Müzedeki konumu
-Bu metin [[passage/muwatta-kitab-01-salat|El-Muvatta, Dua Kitabı]]'da yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/muhammad|Muhammed]], [[place/al-sham|Bilad el-Şam]] ve [[person/ibn-abd-al-barr|İbn Abd el-Barr]]'dan bahsetmektedir. [[concept/anwa|El-Enve’]] suresinin bölümlerine temel olarak kullanılmaktadır.
+içine girer [[passage/muwatta-kitab-01-salat|Al-Muwatta, Dua Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/muhammad|Muhammed]]، و [[place/al-sham|Levant]]، و [[person/ibn-abd-al-barr|İbn Abdülbarr]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/anwa|Al-Anwaa]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve kayıtlarındaki referansı 1.517'dir. {cite:muwatta-maruf-1997 1.517} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1.517}

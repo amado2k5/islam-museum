@@ -2,17 +2,17 @@
 id: passage/wahidi-s007-a189
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s007-a189.md}
 ---
 
-## Summary
-al-A'raf 7:189 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Sizi tek bir ruhtan yaratan O'dur" — Bu konuda El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde bahsedilir:
 
-The verse, in al-Wahidi's heading: «هو الذي خلقكم من نفس واحدة».
+Mücahid şöyle dedi: "Adem ve bir kadının çocuğu olmadı, Şeytan onlara dedi ki: Eğer size bir çocuk doğarsa, çocuk sahibi olur. Ona Abd al-Harit adını verdi. Şeytanın ondan önceki adı el-Harit idi, o da öyle yaptı. Bu onun sözü: {Ve onlara doğru olanları verdiğinde, onlar da onun için ortak yaptılar} (ayet).
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Suresi Al-A'raf, 189. ayet. Ayet [[passage/quran-7-189|7-189]].
 
-إلى قوله: {وهم يخلقون} قال مجاهد: كان لا يعيش لآدم وامرأة ولد، فقال لهما الشيطان: إذا ولد لكما ولد، فسمياه عبد الحارث، وكان اسم الشيطان قبل ذلك: الحارث، ففعلا، فذلك قوله: {فلما آتاهما صالحا جعلا له شركاء} الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-7-189|Kur'an 7-189]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtlarında 7:189'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 7:189} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 7:189}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s017-a080
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s017-a080.md}
 ---
 
-## Summary
-Bani Isra'il 17:80 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve de ki, 'Efendim, beni doğru bir girişe kabul et'" — bu yer Al-Wahidi'nin "Asbab Nuzul al-Qur'an"ında geçer:
 
-The verse, in al-Wahidi's heading: «وقل رب أدخلني مدخل صدق».
+El-Hasan şöyle dedi: Kureyşli kâfirler Peygamber'i güvence altına almak ve Mekke'den kovmak istediklerinde, Allah Mekke halkının kalmasını istedi ve Peygamberi'ne Medine'ye göç etmesini emretti. Ayet inkar edildi: {Ve de ki, 'Rabbim, beni doğru bir girişe kabul et ve beni doğru bir çıkışla çıkar'}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Beni İsrail Suresi, 80. ayet. Ayet [[passage/quran-17-80|17-80]].
 
-قال الحسن: إن كفار قريش لما أرادوا أن يوثقوا النبي - ويخرجوه من مكة أراد الله بقاء أهل مكة، وأمر نبيه أن يخرج مهاجرا إلى المدينة، ونزل قوله: {وقل رب أدخلني مدخل صدق وأخرجني مخرج صدق}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-17-80|Kur'an 17-80]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtlarında 17:80'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 17:80} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 17:80}

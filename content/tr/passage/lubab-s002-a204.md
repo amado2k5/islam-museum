@@ -2,17 +2,17 @@
 id: passage/lubab-s002-a204
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s002-a204.md}
 ---
 
-## Summary
-al-Baqara 2:204 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce: "Ve halk arasında seni memnun eden vardır" — bu yer al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «ومن الناس من يعجبك».
+Ve insanların arasında, senin sevdiğin kişi de vardır. İbn Abi Hatim, Seid'in yolundan ya da İkrima'dan İkrama yoluyla rivayet etmiştir; İbn Abbas, Asim ve Marthad'ın vurulduğu grup olduğunda, şöyle demiştir: İki münafıklı adam, bu şekilde ölen bu hayranlara vay olsun; ne aileleriyle kaldılar ne de arkadaşlarının mesajını ilettiler. Sonra Allah vahiy etti ve insanların arasında, sözlerini sevdiğin kişiler de var. İbn Cerrah, El-Suddi'den rivayet etti; Suddi şöyle dedi: El-Akhnas ibn Şurayk hakkında indirilmiştir, o Peygamber'e gelip ona İslam'ı gösterdi ve bundan hoşlandı. Sonra dışarı çıktı, bir grup Müslüman ve Kızılların ürünlerinin yanından geçti, ekinleri yaktı ve eşekleri kesti, böylece Allah ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], Bakaraya Suresi, 204. ayet. Ayet [[passage/quran-2-204|2-204]].
 
-ومن الناس من يعجبك الآية أخرج ابن أبي حاتم من طريق سعيد أو عكرمة عن ابن عباس قال لما أصيبت السرية التي فيها عاصم ومرثد قال رجلان من المنافقين يا ويح هؤلاء المفتونين الذين هلكوا هكذا لا هم قعدوا في أهليهم ولا هم ادوا رسالة صاحبهم فأنزل الله ومن الناس من يعجبك قوله الآية وأخرج ابن جرير عن السدي قال نزلت في الأخنس بن شريق أقبل إلى النبي وأظهر له الإسلام فأعجبه ذلك منه ثم خرج فمر بزرع لقوم من المسلمين وحمر فأحرق الزرع وعقر الحمر فأنزل الله الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-2-204|Kur'an 2-204]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve referansı kayıtları 2:204'te yer alır. {cite:lubab-nuqul-shamela-2247 2:204} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 2:204}

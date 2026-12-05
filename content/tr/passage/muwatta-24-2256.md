@@ -2,12 +2,15 @@
 id: passage/muwatta-24-2256
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-24-2256.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-24-2256.md}
 ---
 
 ## Özet
-Malik, zorunlu köle konusunda en iyi hareket tarzının, onu özgürleştirme şartıyla özgürleştirecek birinden satın almak olmadığını, çünkü o zaman fiyatının belirlenen özgürleştirme miktarı kadar düşürüleceği için tam bir köle olmayacağını düşünmektedir. {cite:muwatta-maruf-1997 p.331}
+Malik, zorunlu kölelerle ilgili en iyi uygulamanın, onları özgür bırakan kişinin özgürlüğü şartıyla satın almamak olduğuna inanır; çünkü bu durumda tam köle sayılmazlar ve fiyatları el yazması için belirtilen tutar kadar düşer. {cite:muwatta-maruf-1997 p.331}
 
 ## Müzedeki konumu
-Bu, [[passage/muwatta-kitab-24-itq|El-Muvatta, Kölelikten Kurtuluş ve Sadakat Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahseder. Ve [[concept/itq|itq]] bölümlerindeki esaslara dayanmaktadır.
+içine girer [[passage/muwatta-kitab-24-itq|Al-Muwatta, Özgürlük ve Sadakat Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/itq|itq]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı kayıtlarında 2256'dır. {cite:muwatta-maruf-1997 2256} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2256}

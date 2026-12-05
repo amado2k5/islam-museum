@@ -2,17 +2,17 @@
 id: passage/wahidi-s015-a011-r4
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s015-a011-r4.md}
 ---
 
-## Summary
-al-Hujurat 49:11 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Kadınlar arasında kadın yok; belki onlardan daha iyisi vardır" — Bu konuda Al-Wahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde şöyle belirtilir:
 
-The verse, in al-Wahidi's heading: «ولا نساء من نساء عسى أن يكن خيرا منهن».
+Peygamber'in eşlerinden iki kadın hakkında vahyedildi—Um Salamah'ı alay ettiler, çünkü belini beyaz bir giysiyle bağladı ve ucunu arkasına çekip sürükledi. Aişa Hafsa'ya dedi ki, 'Bak, onu köpek dili gibi sürükleniyor.' Bu onun alayıydı. Anas dedi ki: Peygamber'in kadınları hakkında indirilmiştir—sarayda Um Salamah ile alay ettiler. İkrime, İfrime Abbas'tan rivayet eder ki, Safiyyah bint Huhyyy ibn Akhtab Allah'ın Elçisi'ne gelmiş ve şöyle demiştir: Ey Allah'ın Elçisi, kadınlar bana alay eder ve der ki: Ey Yahudi kızı. Allah'ın Elçisi şöyle dedi: 'Neden demiyorsun: Babam Harun, amcam Musa, kocam Muhammed?' Böylece Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Süjurat suresi, 11. ayet. Ayet [[passage/quran-49-11|49-11]].
 
-نزلت في امرأتين من أزواج النبي- سخرتا من أم سلمة، وذلك أنها ربطت حقويها بسبنية - وهي ثوب أبيض - وسدلت طرفها خلفها فكانت تجره، فقالت عائشة لحفصة انظري إلى ما تجر خلفها كأنه لسان كلب، فهذا كان سخريتها. وقال أنس: نزلت في نساء النبي- عيرن أم سلمة بالقصر. وقال عكرمة عن ابن عباس إن صفية بنت حيي بن أخطب أتت رسول الله- فقالت: يا رسول الله إن النساء يعيرنني ويقلن: يا يهودية بنت يهوديين، فقال رسول الله- "هلا قلت: إن أبي هارون وإن عمي موسى وإن زوجي محمد"، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-49-11|Kur'an 49-11]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans onun kayıtları 49:11'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 49:11} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 49:11}

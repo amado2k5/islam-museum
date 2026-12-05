@@ -2,17 +2,17 @@
 id: passage/wahidi-s002-a197
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s002-a197.md}
 ---
 
-## Summary
-al-Baqara 2:197 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve erzak alın, çünkü en iyi erzak takvadır" — bu yer hakkında El-Vahidi'nin "Asbab Nuzul al-Kur'an"ında şöyle anılır:
 
-The verse, in al-Wahidi's heading: «وتزودوا فإن خير الزاد التقوى».
+Amr ibn Amr al-Muzakki bize şöyle dedi: Muhammed ibn Yusuf bize şöyle dedi: Muhammed ibn İsmail bize şöyle dedi: Muhammed ibn İsmayıl bize şöyle dedi: Yahya ibn Beşîr bana şöyle dedi: Sebeba bize Varka'dan, Amr bin Dinar'dan, İkrimah'tan, İkrime'den, İbn Abbas'tan şöyle dedi: Yemen halkı hac yapardı ama zorunlu olmazdı, dedi ki: Biz güveneniz. Mekke'ye vardıklarında halka soruyorlardı ve Allah vahyetti: {Ve erzak alın. Gerçekten en iyi erzak dindarlıktır}. Ata ibn Ebi Rabah şöyle dedi: Bir adam dışarı çıkar ve her şeyi başkalarına taşır, Allah vahyetti: {Ve erzak al, çünkü en iyi erzak takvadır}.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Sure-Bekarah, 197. ayet. Ayet [[passage/quran-2-197|2-197]].
 
-أخبرنا عمرو بن عمرو المزكي قال: حدثنا محمد بن مكي قال: أخبرنا محمد بن يوسف قال: أخبرنا محمد بن إسماعيل قال: حدثني يحيى بن بشير قال: حدثنا شبابة، عن ورقاء، عن عمرو بن دينار، عن عكرمة، عن ابن عباس قال: كان أهل اليمن يحجون ولا يتزودون يقولون: نحن المتوكلون فإذا قدموا مكة سألوا الناس فأنزل الله- {وتزودوا فإن خير الزاد التقوى} وقال عطاء بن أبي رباح: كان الرجل يخرج فيحمل كله على غيره، فأنزل الله: {وتزودوا فإن خير الزاد التقوى}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-2-197|Kur'an 2-197]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 2:197'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 2:197} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 2:197}

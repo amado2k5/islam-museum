@@ -2,12 +2,15 @@
 id: passage/muwatta-28-2451
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-28-2451.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-28-2451.md}
 ---
 
 ## Özet
 Yahya, Malik'ten İbn Şihab'dan, Ebu Selame bin Abdülrahman'dan Aişeden rivayet etti: "Allah'ın El-Peygamberi'ne Bahta (ticari işlemler) hakkında sorular soruldu?" Dedi ki: Sarhoş edici her türlü içki yasaktır. {cite:muwatta-maruf-1997 p.412}
 
 ## Müzedeki konumu
-Al-Muwatta, yani İçkiler Kitabı [[passage/muwatta-kitab-28-ashriba|'nda yer]] almaktadır. [[work/muwatta-malik|Kaynağı Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muhammad-ibn-shihab-al-zuhri|Muhammed ibn Şihab Al-Zuhri]], [[person/abu-salama-ibn-abd-al-rahman|Abu Salama ibn Abd al Rahman]] ve [[person/aisha|Aisha bint Ebi]] Bekir gibi isimlerden bahseder. [[concept/khamr|Ayrıca şarap]] bölümlerinde de kullanılır.
+içine girer [[passage/muwatta-kitab-28-ashriba|Al-Muwatta, İçecekler Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]]، و [[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و [[person/aisha|Aisha bint Abi Bakr]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/khamr|Alkol]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı 2451 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 2451} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2451}

@@ -2,12 +2,15 @@
 id: passage/muwatta-15-1735
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-15-1735.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-15-1735.md}
 ---
 
 ## Özet
 Malik, Abdullah ibn Umar'dan Nafi'den şöyle der: Çocuğun annesinin bekleme süresi, efendisi öldüğünde, adet dönemidir. {cite:muwatta-maruf-1997 p.108}
 
 ## Müzedeki konumu
-Boşanma Kitabı olan Muwatta [[passage/muwatta-kitab-15-talaq|'da yer]] almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. Malik [[person/malik-ibn-anas|ibn]] Anas, [[person/nafi-al-madani|Nafi' al-Madani]] ve [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]]'dan bahseder. Ayrıca idde [[concept/iddah|bölümlerinde buna dayanmaktadır]].
+içine girer [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Boşanma Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-umar|Abdullah bin Ömer bin El-Hattab]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/iddah|iddah]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1735 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1735} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1735}

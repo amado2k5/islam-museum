@@ -2,17 +2,17 @@
 id: passage/lubab-s024-a048
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/lubab-s024-a048.md}
 ---
 
-## Summary
-an-Nur 24:48 ayetinin nüzul sebebi hakkında es-Suyuti'nin rivayeti; Lübabü'n-Nükul'den (Şamile 2247) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve dua ettiklerinde" — bu yer Al-Suyuti'nin "Lubab al-Nuqul fi Asbab al-Nuzul" adlı eserinde geçer:
 
-The verse, in al-Suyuti's heading: «وإذا دعوا».
+Ve ayeti çağırdıklarında, İbn Ebi Hatim Mursal el-Hasan'dan şöyle der: Bir adam bir adamla tartışırsa, Peygamber'e çağrılır, haklıyken, Peygamber'e teslim olur ve Peygamber'in onu doğruyla yargılayacağını bilir. Eğer haksızlığa uğramak isterse, Peygamber'e çağrılır, o da dönüp 'Şu ya şu yere git' der, Allah bunu indirdi. Ve Allah'a ve O'nun Elçisine seslendiklerinde, ayet
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/lubab-al-nuqul-suyuti|"Lubab al-Nuqul fi Asbab al-Nuzul" Al-Suyuti tarafından]], En-Nur suresi, 48. ayet. Ayet [[passage/quran-24-48|24-48]].
 
-وإذا دعوا الآية أخرج ابن أبي حاتم من مرسل الحسن قال كان الرجل إذا كان بينه وبين الرجل منازعة فدعي إلى النبي وهو محق أذعن وعلم أن النبي سيقضي له بالحق وإذا أراد أن يظلم فدعي إلى النبي أعرض فقال أنطلق إلى فلان فأنزل الله وإذا دعوا إلى الله ورسوله الآية
-
-## Place in the museum
-Kaynak: [[work/lubab-al-nuqul-suyuti|es-Suyuti'nin Lubab al-Nuqul]]. Ayet: [[passage/quran-24-48|Kur'an 24-48]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/lubab-al-nuqul-suyuti|Vahiy Nedenleri Üzerine Vahiy Bölümü]], ve bu referans kayıtları 24:48'de yer alır. {cite:lubab-nuqul-shamela-2247 24:48} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:lubab-nuqul-shamela-2247 24:48}

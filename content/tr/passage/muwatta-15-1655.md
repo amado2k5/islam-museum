@@ -2,12 +2,15 @@
 id: passage/muwatta-15-1655
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-15-1655.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-15-1655.md}
 ---
 
 ## Özet
-Malik, Urve ibn el-Zübeyr'in zina ile suçlanan bir kadının çocuğu ve fuhuştan doğan çocuk hakkında şöyle dediğini işittiğini rivayet eder: "Eğer ölürse, annesi Allah'ın Kitabına göre kendi payını alır, annesinden olan erkek kardeşleri de kendi haklarını alır, geri kalanı ise eğer annesi azatlı köle ise azatlı kölelerine kalır, eğer Arap ise kendi payını alır, annesinden olan erkek kardeşleri de kendi haklarını alır ve geriye kalan kısım Müslümanlara kalır." {cite:muwatta-maruf-1997 p.81}
+Malik, Urva bin el-Zubeyr'in, lanetli ve zina çocuğu hakkında söylediğini duyduğunu, Urva öldüğünde annesinin Allah Kitabı'ndaki hakkını, kardeşlerinin annesinden miras aldığını, diğerlerinin ise annesinin mevvalisini miras aldığını, eğer Arap ise haklarını miras aldığını duyduğunu anlatır. Kardeşleri haklarını annesinden miras alır, geriye kalan haklar ise Müslümanlara aittir. {cite:muwatta-maruf-1997 p.81}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-15-talaq|Al-Muwatta, Boşanma Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]'dan bahsetmektedir. [[concept/faraid|Farid]]'in bölümlerinde temel olarak kullanılmaktadır.
+içine girer [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Boşanma Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/urwa-ibn-al-zubayr|Urva bin el-Zubeyr]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/faraid|faraid]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1655 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1655} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1655}
