@@ -2,21 +2,24 @@
 id: person/muhammad-ibn-abd-al-wahhab
 lang: ur
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker K), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
-status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker K)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Kitab al-Tawhid, Imam Muhammad ibn Saud Islamic University edition: title page; printed pp. 5–9, 51–52, 153–157" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/muhammad-ibn-abd-al-wahhab.md}
 ---
 ## خلاصہ
-محمد بن عبد الوہاب بن سلیمان تمیمی بارہویں صدی ہجری کے ایک عالم تھے؛ جامعہ امام محمد بن سعود اسلامیہ کے ایڈیشن کا سرورق ان کا زمانہ 1115–1206ھ بتاتا ہے۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university} ان کی سب سے مشہور کتاب [[work/kitab-al-tawhid-ibn-abd-al-wahhab|«کتاب التوحید الذی ہو حق اللہ علی العبید»]] ہے، جو توحیدِ عبادت اور اس کے منافی بڑے اور چھوٹے [[concept/shirk|شرک]] پر ہے۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 7-9} {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 153-157}
+محمد بن عبدالوہاب بن سلیمان التمیمی، جو بارہویں صدی ہجری کے عالم تھے، امام محمد بن سعود اسلامک یونیورسٹی کے بلیٹن کے ٹائٹل پیج پر اپنی کتاب کے سال 1115 سے 1206 ہجری کے درمیان تاریخ کے حامل ہیں۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university} ان کی سب سے مشہور کتابیں [[work/kitab-al-tawhid-ibn-abd-al-wahhab|"توحید کی کتاب، جو اللہ کا اپنے بندوں پر حق ہے۔"]]، عبادت کے توحید میں اور اس سے متصادم چیزوں میں [[concept/shirk|شراکت داری]] سب سے بڑا اور سب سے چھوٹا۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 7-9} {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 153-157}
 
-## توحید پر ان کی کتاب
-وہ چھیاسٹھ ابواب میں آیات، احادیث اور آثار بغیر سند کے لاتے ہیں اور ان سے نمبر وار مسائل نکالتے ہیں؛ موضوعات میں تعویذ اور دم، تبرک، ذبح، نذر اور غیر اللہ سے فریاد، شفاعت، صالحین اور ان کی قبروں میں غلو، جادو، کہانت، بدشگونی اور نجوم، ریا، الفاظ، تقدیر، تصویر اور قسمیں شامل ہیں۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 153-157} اس میں وہ [[person/ibn-taymiyya|ابن تیمیہ]] سے نقل کرتے ہیں اور انہیں ان کی کنیت «ابو العباس» سے یاد کرتے ہیں۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 51-52}
+## ان کی توحید پر کتاب
+وہ آیات، احادیث، اور بیانات بغیر کسی زنجیر کے چھہتر ابواب میں پیش کرتے ہیں اور ان سے نمبر شدہ شمارے نکالتے ہیں۔ وہ تعویذ، رقیہ، برکت، قربانی، نذر، اللہ کے علاوہ دوسروں سے مدد طلب کرنا، شفاعت، صالحوں اور ان کی قبروں میں انتہا پسندی، جادو، فال گیری، توہمات، نجوم، منافقت، الفاظ، تقدیر، تصویری اور قسموں پر بات کرتے ہیں۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 153-157} اور اس کا حوالہ دیا گیا ہے [[person/ibn-taymiyya|ابن تیمیہ]]، اور انہوں نے انہیں اپنی کونیا سے 'ابو العباس' کہا۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 51-52}
 
-## ان کی تصانیف کا ایڈیشن انہیں کیسے پیش کرتا ہے
-سرورق انہیں «شیخ الاسلام» کہتا ہے، اور جامعہ کے مدیر عبد اللہ بن عبد المحسن الترکی کی تقدیم «شیخ الاسلام اور مجددِ دعوت»۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university} {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 6} تقدیم کے مطابق جامعہ نے ان کی دعوت پر ایک بڑا علمی سیمینار کیا، کتب خانوں اور ان کے خاندان کے افراد سے ان کی مطبوعہ اور قلمی تصانیف اور رسائل جمع کیے، ان کی مراجعت کے لیے کمیٹی بنائی، اور پھر شہزادہ سلطان بن عبد العزیز کے خرچ پر ان کی ازسرِنو تحقیق اور طباعت کی۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 5-6} یہ ناشر کے اوصاف ہیں، میوزیم کا فیصلہ نہیں۔
+## ان کی اشاعت انہیں کیسے پیش کرتی ہے
+عنوان صفحہ پر انہیں "شیخ الاسلام" کہا گیا ہے، اور یونیورسٹی کے صدر عبداللہ بن عبدالمحسن الترکی کے تعارف میں انہیں "شیخ اسلام اور دعوت کے تجدید کنندہ" کے طور پر بیان کیا گیا ہے۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university} {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 6} تعارف میں ذکر ہے کہ یونیورسٹی نے ان کی دعوت کے بارے میں ایک وسیع سائنسی سیمینار منعقد کیا، ان کے طباعتی اور مسودہ جات اور کتب خانوں اور خاندان کے افراد سے خطوط جمع کیے، ان کا جائزہ لینے کے لیے ایک کمیٹی تشکیل دی، پھر شہزادہ سلطان بن عبدالعزیز کے خرچ پر انہیں دوبارہ تدوین اور شائع کیا۔ {cite:kitab-al-tawhid-ibn-abd-al-wahhab-imam-university p. 5-6} یہ پبلشر کی تفصیلات ہیں، میوزیم کا فیصلہ نہیں۔
 
-## جو یہاں ابھی نہیں لکھا گیا
-سوانح اور تاریخ کی کتابوں میں ان کا ترجمہ ابھی صفحے پر نہیں پڑھا گیا؛ ان کی جائے ولادت، پرورش، سفر اور اساتذہ، اپنے زمانے کے امرا سے ان کا تعلق، اور ان کی دعوت کی تائید و تنقید میں جو لکھا گیا، ان سب کے لیے مصادر درکار ہیں جن کے اقوال یہاں ان کے قائلین کی طرف منسوب کر کے دیے جائیں گے۔
+## جو کچھ یہاں ابھی تک نہیں لکھا گیا
+ان کی سوانح حیات ابھی تک سوانحی اور تاریخی کتابوں میں صفحے پر نہیں پڑھی گئی؛ ان کی پیدائش، پرورش، سفر، اور اساتذہ، اپنے دور کے شہزادوں سے تعلق، اور ان کی دعوت کے بارے میں لکھی گئی حمایت اور تنقید کی وجہ سے یہاں ذرائع کو ان کے مصنفین سے منسوب بیانات کا ذکر کرنا ضروری ہے۔
 
 ## OpenITI مجموعے میں تصانیف
-OpenITI مجموعہ اس مصنف کے لیے شناخت 1206IbnCabdWahhab کے تحت 39 تصانیف رکھتا ہے، جن میں یہ شامل ہیں: آداب المشي إلى الصلاة، أحاديث في الفتن والحوادث۔ {cite:openiti-corpus 1206IbnCabdWahhab}
+اس مصنف کے OpenITI بلاگ میں ID 1206IbnCabdWahhab کے تحت 39 تصانیف محفوظ ہیں، جن میں شامل ہیں: نماز کے لیے چلنے کے آداب، مصیبت اور واقعات پر احادیث۔ {cite:openiti-corpus 1206IbnCabdWahhab}
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+کارڈ میں ذکر ہے کہ وہ محمد بن عبدالوہاب التمیمی النجدی ہیں، جو 1115 ہجری میں پیدا ہوئے، اور انہیں جزیرہ نما عرب میں جدید اصلاح پسند مذہبی نشاۃ ثانیہ کے رہنما کے طور پر بیان کیا گیا ہے۔ وہ العینہ میں پلا بڑھا، حجاز کا سفر کیا، مدینہ میں قیام کیا، شام کا دورہ کیا، بصرہ میں داخل ہوا اور وہاں نقصان پہنچا۔ پھر وہ 1157 ہجری میں دریہ گیا، جہاں اس کے حکمران محمد بن سعود نے ان کا استقبال کیا، ان کی دعوت قبول کی اور ان کی حمایت کی۔ یہ کارڈ کی تفصیل ہے، میوزیم کا حکم نہیں۔ {cite:islamenc 108/10393}.

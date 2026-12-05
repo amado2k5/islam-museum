@@ -2,9 +2,16 @@
 id: person/mohamed-djait
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/mohamed-djait.md}
 ---
 ## خلاصہ
-محمد بن حمودہ بن احمد بن عثمان جعیط، ابو عبداللہ: تونس کا مفتی اور مالکی فقہا میں سے؛ سن 1331ھ سے افتاء کا منصب سنبھالا اور سن 1337ھ ⁦(1918ء)⁩ تک قائم رہا۔ {cite:al-aalam v.6 p.110}
+محمد ابن حمودہ ابن احمد بن عثمان جویت، ابو عبداللہ: تیونس کے مفتی، مالکی فقہاء میں سے ایک۔ وہ 1268 سے 1337 ہجری ⁦(1852–1918 عیسوی)⁩ کے درمیان زندہ رہے۔ {cite:al-aalam vol. 6 p. 110}
 
-اس کی کتابوں میں فقہ پر «التنقیح» کا دو مجلدی حاشیہ، «تراجم علماء تونس» پر ایک تصنیف اور ایک دیوان ہے جس کا بیشتر حصہ مدحِ نبوی ہے۔ {cite:al-aalam v.6 p.110}
+## فتویٰ
+انہوں نے 1331 ہجری میں فتویٰ سنبھالا اور اپنی وفات تک اس عہدے پر فائز رہے۔ {cite:al-aalam vol. 6 p. 110}
+
+## تصانیف
+- "طنقیہ پر حاشیے" فقہ میں، دو جلدوں میں شائع۔ {cite:al-aalam vol. 6 p. 110}
+- مصنف 'تیونسی علماء کی سوانح عمریاں'۔ {cite:al-aalam vol. 6 p. 110}
+- یہ مجموعہ زیادہ تر نبوی تعریفوں پر مشتمل ہے۔ {cite:al-aalam vol. 6 p. 110}

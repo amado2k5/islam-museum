@@ -2,12 +2,20 @@
 id: person/ibn-abi-usama-al-harith
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-03, source: content/ar/person/ibn-abi-usama-al-harith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/ibn-abi-usama-al-harith.md}
 ---
-
 ## خلاصہ
-الحارث بن محمد بن ابی اسامہ التمیمی البغدادی، حدیث کے عالم، حفظ کنندہ اور بغداد کی روایات کے راوے، قرآن کی قرائت میں ماہر۔ قابل اعتماد بیان کیے گئے ہیں۔ {cite:mawsuat-a3lam-ulama-adaba p.534}
+یاد کرنے والے ابو محمد الحارث ابن محمد بن ابی اسامہ التمیمی البغدادی، جو 'المسند' کے مصنف تھے۔ وہ عرفہ کے دن، سال 282 ہجری میں چھانوے سال کی عمر میں وفات پا گئے۔ الدراقونی نے انہیں سچا قرار دیا، اور کہا جاتا تھا کہ ان میں نرمی تھی۔ {cite:shadharat-dhahab vol. 3 p. 335}
 
-## ان کی تاریخ
-انسائیکلوپیڈیا میں ذکر ہے کہ وہ 186 ہجری ⁦(802 عیسوی)⁩ میں پیدا ہوئے اور 282 ہجری ⁦(895 عیسوی)⁩ میں وفات پا گئے۔ {cite:mawsuat-a3lam-ulama-adaba p.534} یہ تاریخیں ایک ہی ماخذ سے ہیں، اس لیے انہیں ایک اضافی ماخذ کی ضرورت ہے۔
+## اس کا نام
+ابن العماد انہیں 'ابومحمد الحارث ابن محمد ابن ابی اسامہ التمیمی البغدادی' کہتے ہیں۔ {cite:shadharat-dhahab vol. 3 p. 335} انسائیکلوپیڈیا آف نوٹیبل اسکالرز اینڈ لٹریٹی انہیں حدیث کے عالم، حفظ کرنے والے اور بغداد سے آنے والی خبروں کے راوی کے طور پر بیان کرتی ہے، جو قرآن کی تلاوت میں ماہر تھے۔ {cite:mawsuat-a3lam-ulama-adaba p.534}
+
+## مسند اور ان کے اساتذہ
+ابن العماد ذکر کرتے ہیں کہ وہ 'مسند' کے مصنف ہیں، اور انہوں نے علی ابن عاصم، عبدالوہاب ابن عطا اور ان کے طبقے کے لوگوں سے سنا ہے۔ {cite:shadharat-dhahab vol. 3 p. 335}
+
+## ان کے ناول کا جائزہ لینا
+الدراقتنی نے ان کے بارے میں فرمایا: وہ سچے ہیں، اور کہا جاتا ہے کہ وہ نرم دل تھے، اور اپنی غربت کی وجہ سے حدیث کی تلاوت کے لیے فیس لیتے تھے۔ {cite:shadharat-dhahab vol. 3 p. 335} ابن العماد نے دونوں آراء کو ایک ساتھ منتقل کیا بغیر کسی ترجیح کے۔
+
+## ان کی پیدائش اور وفات
+ان کا ذکر سال 282 ہجری میں ملتا ہے، اور روایت میں کہا گیا ہے کہ وہ یوم عرفات کو چھانوے سال کی عمر میں وفات پا گئے۔ {cite:shadharat-dhahab vol. 3 p. 335} یہ اس بات سے مطابقت رکھتا ہے جو انسائیکلوپیڈیا آف نوٹیبلز آف اسکالرز اینڈ لٹریٹی میں ذکر ہے کہ وہ 186 ہجری ⁦(802 عیسوی)⁩ میں پیدا ہوئے اور 282 ہجری ⁦(895 عیسوی)⁩ میں وفات پا گئے۔ {cite:mawsuat-a3lam-ulama-adaba p.534} حساب کے مطابق، ذوالحجہ کا نویں دن عرفہ ہجری سال کے آخر میں آتا ہے، اس لیے موت گریگورین کیلنڈر کے مطابق سال 896 عیسوی کے آغاز میں واقع ہوتی ہے۔

@@ -2,11 +2,17 @@
 id: person/al-khuyi-ahmad
 lang: ur
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-12-01), draft translation']
-provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align lane, devin, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-ar-ur-2026-12-01, source: content/ar/person/al-khuyi-ahmad.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/al-khuyi-ahmad.md}
 ---
-## جائزہ
-عظیم قاضی شمس الدین الخوئی الشافعی — جو آذربائیجان کے شہر خوی سے تعلق رکھتے تھے؛ انہوں نے خراسان میں داخلہ لیا، مصری قطب کی نگرانی میں اسکول کی قیادت کی، امام فخر الدین الرازی کے شاگرد تھے، الرفعی کے تحت تھے، علاء الدین الطوسی سے جدلیات کی تعلیم حاصل کی، اور شام میں سپریم جج کے عہدے پر فائز رہے۔ {cite:shadharat-dhahab p. 183}
+## خلاصہ
+چیف جج شمس الدین احمد بن خلیل بن سعدہ بن جعفر بن عیسیٰ المحلبی الشافعی الخوعی، ابو العباس۔ ان کی نسل خوئی سے ہے، جو آذربائیجان کے تبریز کے علاقے میں واقع ایک شہر ہے۔ ابن العماد نے ان کا ذکر سال 637 ہجری میں وفات کے طور پر کیا ہے۔ {cite:shadharat-dhahab vol. 7 p. 320}
 
-## ان کے کام اور تعریف
-ان کی کتابوں میں ایک بنیادی اصول، ایک فلسفیانہ علامات پر، ایک گرامر پر، اور ایک نثر ادب پر شامل ہیں؛ الذاہبی نے انہیں "ایک فقہ، امام، مباحثہ کرنے والے، الہیات کے ماہر، طب و حکمت کے ماہر، مذہبی، اور نماز و روزے میں کثرت سے جانے والے" کے طور پر بیان کیا۔ {cite:shadharat-dhahab p. 183}
+## علم کی تلاش
+وہ 583 ہجری میں شوال میں پیدا ہوئے، خراسان میں داخل ہوئے، اور وہاں مصر کے قطب کے تحت بنیادی تعلیم حاصل کی، جو امام فخر الدین الرازی کے ساتھی تھے۔ {cite:shadharat-dhahab vol. 7 p. 320} ابن عماد نے اپنی کتاب "طبقہ الکبری" میں ابن الصبکی کے حوالے سے کہا کہ انہوں نے الرفعی کے تحت فقہ کی تعلیم حاصل کی، علاء الدین التوسی سے جدلیات کی تعلیم حاصل کی، ایک گروہ سے حدیث سنی اور شام میں جج کے طور پر خدمات انجام دیں۔ {cite:shadharat-dhahab vol. 7 p. 321}
+
+## تصانیف
+انہوں نے اصولوں پر ایک کتاب، فلسفیانہ علامات پر مشتمل کتاب، گرامر پر کتاب، اور نثر پر کتاب بھی لکھی۔ ابو شمعہ نے ان کے بارے میں دو آیات کہیں جو ان کے نام اور الخلیل بن احمد کے نام کو یکجا کرتی ہیں، جو نثر کے ماخذ ہیں۔ {cite:shadharat-dhahab vol. 7 p. 321}
+
+## تفصیل اور وفات
+الذاہبی نے کہا: وہ فقہ، امام، مباحثہ، الہیات کے ماہر، طب و حکمت کے ماہر، اور ایک دیندار انسان تھے جو بہت زیادہ نماز پڑھتے اور روزہ رکھتے تھے۔ ابن العماد ذکر کرتے ہیں کہ وہ شعبان میں وفات پا گئے اور قصیون کے دامن میں دفن ہوئے۔ {cite:shadharat-dhahab vol. 7 p. 321}

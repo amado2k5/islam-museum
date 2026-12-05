@@ -2,7 +2,8 @@
 id: person/saad-ibn-abi-burda
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/saad-ibn-abi-burda.md}
 ---
 ## خلاصہ
-سعید بن ابی بردہ الاشعری الکوفی؛ اپنے والد اور انس بن مالک سے روایت کی، قتادہ اور شعبہ نے ان سے۔ احمد نے ثبت کہا، اور ابن حبان نے ثقات میں ذکر کیا۔ وفات ۱۶۸ھ۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13356}
+امیر ابن ابی موسیٰ عبداللہ بن قیس، سعید بن ابی بردہ الاشاڑی الکوفی نے اپنے والد انس بن مالک، ابو وائل، ابو حفص، ربعی ابن حرش، اور ان سے قتاداہ، ابو اسحاق الشیبانی اور شبہہ سے روایت کی۔ احمد نے کہا کہ یہ حدیث میں مستند ہے، اور وہ قابل اعتماد ہیں، اور ابن حبان نے اس کا ذکر قابل اعتماد روایات میں کیا۔ ⁦(؟-168 ہجری)⁩۔ {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.13356}

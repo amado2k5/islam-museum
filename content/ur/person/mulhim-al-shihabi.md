@@ -2,9 +2,14 @@
 id: person/mulhim-al-shihabi
 lang: ur
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-04, source: content/ar/person/mulhim-al-shihabi.md}
 ---
 ## خلاصہ
-ملحم بن حیدر شہابی: لبنان کے شہابی امیروں میں سے فاضل عالم، شویفات میں پیدا اور پلا، فقہ و ادب پڑھا اور فقہ میں ایک ارجوزہ لکھی۔ سن 1296ھ ⁦(1879ء)⁩ میں وفات پائی۔ {cite:al-aalam v.7 p.287}
+ملحیم بن حیدر الشهبی: ایک نیک شخصیت، شہابیوں کے شہزادوں میں سے ایک [[place/mount-lebanon|لبنان]] وہ 1236 سے 1296 ہجری ⁦(1820–1879 عیسوی)⁩ کے درمیان زندہ رہے۔ {cite:al-aalam vol. 7 p. 287}
 
-اسے 1860ء کے معروف واقعہ میں شرکت کے الزام میں چار ماہ قید رکھا گیا؛ بے گناہی ثابت ہوئی تو سن 1280 تا 1289ھ شوف کی ناحیہ کا منتظم بنا، اور شویفات میں وفات پائی۔ {cite:al-aalam v.7 p.287}
+## ان کی پرورش اور تعلیم
+وہ پیدا ہوئے اور پرورش پائی [[place/choueifat|شوئیفات]], فقہ اور ادب، اور فقہ پر ایک نظم لکھی۔ {cite:al-aalam vol. 7 p. 287}
+
+## قید خانہ اور عہدہ
+انہیں 1860 کے مشہور واقعے میں شرکت کے الزام میں چار ماہ قید کی سزا دی گئی، اور ان کی بریت کا اعلان کیا گیا، اس لیے انہیں 1280-1289 ہجری میں چوف ضلع کا ڈائریکٹر مقرر کیا گیا۔ وہ شوئیفات میں وفات پا گئے۔ {cite:al-aalam vol. 7 p. 287}
