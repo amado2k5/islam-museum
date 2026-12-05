@@ -2,17 +2,17 @@
 id: passage/lubab-s009-a039
 lang: ur
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/lubab-s009-a039.md}
 ---
 
-## Summary
-Bara'a (at-Tawba) 9:39 کے سببِ نزول پر سیوطی کی روایت — «لباب النقول» ⁦(شاملة 2247)⁩ — صحابہ کی نسل سے۔
+## خلاصہ
+ان کا قول، عظیم: "سوائے اس کے کہ تم منہ موڑ لو" — یہ السیوتی کی کتاب "لباب النقول فی اسماع النزول" میں اس جگہ کے بارے میں ملتا ہے:
 
-The verse, in al-Suyuti's heading: «إلا تنفروا».
+اس آیت کو رد نہ کرو۔ ابن ابی حاتم نے نجدہ بن نافع سے روایت کی، جنہوں نے فرمایا: میں نے ابن عباس سے اس آیت کے بارے میں پوچھا، تو انہوں نے کہا: رسول اللہ نے زندہ عربوں کو متحرک کیا اور وہ اس سے بھاری ہو گئے۔ تو اللہ نے نازل کیا: اسے دور نہ کرو۔ وہ تمہیں سخت سزا دے گا، اس لیے اس نے ان سے بارش روک لی، اور ان کی سزا
 
-## مکمل روایت ⁦(عربی ماخذ متن)⁩
+## میوزیم میں اس کی جگہ
+ماخذ [[work/lubab-al-nuqul-suyuti|"لباب النقول فی اسماع النزول" از السیوتی]]، سورۃ برعہ، آیت 39۔ آیت [[passage/quran-9-39|9-39]].
 
-إلا تنفروا الآية أخرج ابن أبي حاتم عن نجدة بن نفيع قال سألت ابن عباس عن هذه الآية فقال استنفر رسول الله أحياء من العرب فتثاقلوا عنه فأنزل الله إلا تنفروا يعذبكم عذابا أليما فامسك عنهم المطر فكان عذابهم
-
-## Place in the museum
-ماخذ: [[work/lubab-al-nuqul-suyuti|سیوطی کی «لباب النقول فی اسباب النزول»]]۔ آیت: [[passage/quran-9-39|قرآن 9-39]]۔
+## سیکشن کا تعارف
+یہ کلپ میوزیم میں ریکارڈ کیا گیا ہے [[work/lubab-al-nuqul-suyuti|مکاشفہ کی وجوہات پر باب]]، اور اس کا حوالہ اس کے ریکارڈز 9:39 میں موجود ہے۔ {cite:lubab-nuqul-shamela-2247 9:39} میوزیم کے ریکارڈ میں اسے ایک کتاب کے ٹکڑے کے طور پر درجہ بند کیا گیا ہے۔ {cite:lubab-nuqul-shamela-2247 9:39}
