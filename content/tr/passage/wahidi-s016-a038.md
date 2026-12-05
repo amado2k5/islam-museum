@@ -2,17 +2,17 @@
 id: passage/wahidi-s016-a038
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s016-a038.md}
 ---
 
-## Summary
-an-Nahl 16:38 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve Allah'ın ölenleri diriltmeyeceğine yemin ettiler" — Bu konuda El-Vahidi'nin "Kur'an'ın İnkininin Nedenleri" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «وأقسموا بالله جهد أيمانهم لا يبعث الله من يموت».
+{38}. El-Rabi' ibn Anas, Ebu Aliya'dan şöyle demiştir: Müslümanlardan bir adam, bir müşrik adama borçluydu, bu yüzden borç tahsil etmeye geldi. O dedi ki, 'Ölümden sonra ne umut ediyorum.' Yolçağı şöyle dedi: 'Ve sen de ölümden sonra dirileceğini iddia ediyorsun.' Böylece Allah'a yemin etti: 'Allah öleni diriltmez.' Böylece Allah bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], En-Nahl Suresi, 38. ayet. Ayet [[passage/quran-16-38|16-38]].
 
-{38}. قال الربيع بن أنس، عن أبي العالية: كان لرجل من المسلمين على رجل من المشركين دين، فأتاه يتقاضاه، فكان فيما تكلم به: والذي أرجوه بعد الموت، فقال المشرك: وإنك لتزعم أنك لتبعث بعد الموت، فأقسم بالله لا يبعث الله من يموت، فأنزل الله هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-16-38|Kur'an 16-38]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlarında 16:38'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 16:38} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 16:38}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s016-a076
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s016-a076.md}
 ---
 
-## Summary
-an-Nahl 16:75 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Allah, sahip olunan bir köle örneği sunar" — Bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında şöyle belirtilir:
 
-The verse, in al-Wahidi's heading: «ضرب الله مثلا عبدا مملوكا».
+Muhammed ibn İbrahim ibn Muhammed ibn Yahya bize şöyle dedi: Ebu Bekir el-Anbari bize şöyle dedi: Ceefer ibn Muhammed bin Şakir bize şöyle dedi: Affan bize şöyle dedi: Vahib bize şöyle dedi: Abdullah ibn Osman ibn Huteym, İbrahim'den, İkrimah'den, İbn Abbas'tan şöyle dedi: {Allah, hiçbir şeye gücü olmayan bir köle alegetini vermiştir} Hisam ibn Amr hakkında, malını gizlice ve açıkça harcayan ve onu yasaklayan efendisi Ebu el-Cava' hakkında. Vahiy edilmiştir: {Ve Allah bir örnek verdi: Onlardan biri dilsizdir ve hiçbir şey yapamaz}. Aralarındaki en sessiz olanı efendisine karşıdır ve doğru yolda adaleti emreden Osman bin Affan'dır.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], En-Nahl suresi, 75. ayet. Ayet [[passage/quran-16-75|16-75]].
 
-أخبرنا محمد بن إبراهيم بن محمد بن يحيى، قال: أخبرنا أبو بكر الأنباري قال: حدثنا جعفر بن محمد بن شاكر قال: حدثنا عفان قال: حدثنا وهيب قال: حدثنا عبد الله بن عثمان بن خثيم، عن إبراهيم، عن عكرمة، عن ابن عباس قال: نزلت هذه الآية: {ضرب الله مثلا عبدا مملوكا لا يقدر على شيء} في هشام بن عمرو، وهو الذي ينفق ماله سرا وجهرا، ومولاه أبو الجوزاء الذي كان ينهاه ونزلت: {وضرب الله مثلا رجلين أحدهما أبكم لا يقدر على شيء} فالأبكم منهما الكل على مولاه هو أسيد بن أبي العيص، والذي يأمر بالعدل وهو على صراط مستقيم هو عثمان بن عفان-.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-16-75|Kur'an 16-75]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 16:75'te geçer. {cite:asbab-nuzul-wahidi-shamela-11314 16:75} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 16:75}

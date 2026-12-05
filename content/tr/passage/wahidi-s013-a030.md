@@ -2,17 +2,17 @@
 id: passage/wahidi-s013-a030
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s013-a030.md}
 ---
 
-## Summary
-ar-Ra'd 13:30 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve en Merhametli'ye inanmazlar" — El-Vahidi'nin "Asbab Nuzul al-Quran"ında bu yerden bahsedilmiştir:
 
-The verse, in al-Wahidi's heading: «وهم يكفرون بالرحمن».
+Terfiyeci alimler şöyle demiştir: Bu, Hüdeybiye Antlaşması'nda vahyedilmiştir; onlar Selam Kitabı'nı niyetle yazmışlardır. Allah'ın Elçisi Ali'ye şöyle buyurdu: "En Rahmetli, En Merhametli Allah adına yaz." Suhail bin Amr ve müşrikler dediler ki: En Merhametli'yi, yani yalancı Musaylimah'ın sahibi dışında tanımıyoruz. Adınla yaz, ey Allah. Cahiller böyle yazardı, Allah da böyle vahyetti bu ayeti onlara vermiştir. İbn Abbas El-Dahak'ın rivayetinde şöyle der: Peygamber onlara şöyle dediğinde, Kureyşli kâfirler hakkında inkar edilmiştir: {En Merhametli'ye secdede olun. Onlar da şöyle demiştir: 'Ve en merhametli nedir ki emrettiğiniz şeye secdelenirim...'} ayeti indirdi, Allah bu ayeti indirdi ve dedi ki: Onlara söyleyin ki, bildiğini inkar ettiğiniz Merhametli (O benim Rabbimdir; O'ndan başka ilahi yoktur)
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Ar-Ra'd suresi, 30. ayet. Ayet [[passage/quran-13-30|13-30]].
 
-قال أهل التفسير: نزلت في صلح الحديبية حين أرادوا كتاب الصلح، فقال رسول الله- لعلي: "اكتب بسم الله الرحمن الرحيم"، فقال سهيل بن عمرو والمشركون: ما نعرف الرحمن إلا صاحب اليمامة، يعنون مسيلمة الكذاب، اكتب باسمك اللهم، وهكذا كانت أهل الجاهلية يكتبون فأنزل الله فيهم هذه الآية. وقال ابن عباس في رواية الضحاك: نزلت في كفار قريش حين قال لهم النبي- {اسجدوا للرحمن قالوا وما الرحمن أنسجد لما تأمرنا... } الآية فأنزل الله هذه الآية، وقال: قل لهم إن الرحمن الذي أنكرتم معرفته {هو ربي لا إله إلا هو}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-13-30|Kur'an 13-30]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtlarında 13:30'da yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 13:30} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 13:30}

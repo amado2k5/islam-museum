@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a140
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s003-a140.md}
 ---
 
-## Summary
-Al 'Imran 3:140 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314).
+## Özet
+Onun sözü, Yüce Olan: "Bir yara sana dokunursa" — bu Al-Wahidi'nin "Asbab Nuzul al-Qur'an"ında bu konuda yer alır:
 
-The verse, in al-Wahidi's heading: «إن يمسسكم قرح».
+Rashid bin Sa'd şöyle dedi: Uhud gününde Allah'ın Elçisi kasvetli ve hüzünlü bir şekilde ayrıldığında, kadın ağlarken kocasını ve oğlunu öldürdü. Allah'ın Elçisi şöyle dedi: "Resuluna böyle mi davranmalısın?" Allah vahyetti: {Eğer sana bir yara değerse} (ayet).
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], İmran Suresi, 140. ayet. Ayet [[passage/quran-3-140|3-140]].
 
-قال راشد بن سعد: لما انصرف رسول الله كئيبا حزينا يوم أحد، جعلت المرأة تجيء بزوجها وابنها مقتولين وهي تلتدم، فقال رسول الله - "أهكذا يفعل برسولك؟ " فأنزل الله: {إن يمسسكم قرح} الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-3-140|Kur'an 3-140]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtlarında 3:140'ta yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 3:140} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 3:140}

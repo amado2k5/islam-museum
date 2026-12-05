@@ -2,17 +2,17 @@
 id: passage/wahidi-s004-a002
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s004-a002.md}
 ---
 
-## Summary
-an-Nisa 4:2 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "2" — Bu konuda El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «2».
+Muqatil ve El-Kalbi şöyle demiştir: Getafan'dan bir adamın yetim yeğenine büyük bir servet payı verdiği bir adamın vahyidir. Yetim para arama yaşına geldiğinde amcası engelledi, bu yüzden Peygamber ile tartıştılar. Bu ayet inkar edildi. Amca bunu duyunca dedi ki: Allah'a itaat ederiz ve Resul'a itaat ederiz, büyük sevgiden Allah'a sığınırız. Ona parasını verir. Peygamber dedi ki, "Kendini açgözlülüğünden koruyup böyle dönerse, evi verilir," yani onun Cenneti. Çocuk servetini aldığında onu Allah yolunda harcadı. Peygamber dedi ki: "Ödül kesindir, yük kalır." Dediler ki: Ey Allah'ın Resulü, ödülün kesinleştiğini biliyoruz, o halde Allah yolunda harcanırken yük nasıl kalabilir? O dedi ki: "Ödül çocuğa sabittir, ama yük babasının üzerindedir."
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], En-Nisa Suresi, 2. ayet. Ayet [[passage/quran-4-2|4-2]].
 
-قال مقاتل والكلبي: نزلت في رجل من غطفان كان عنده مالك كثير لابن أخ له يتيم، فلما بلغ اليتيم طلب المال، فمنعه عمه، فترافعا إلى النبي - فنزلت هذه الآية، فلما سمعها العم قال: أطعنا الله وأطعنا الرسول، نعوذ بالله من الحوب الكبير، فدفع إليه ماله، فقال النبي - "من يوق شح نفسه ورجع به هكذا فإنه يحل داره"، يعني جنته، فلما قبض الفتى ماله أنفقه في سبيل الله، فقال النبي - "ثبت الأجر وبقي الوزر" فقالوا: يا رسول الله، قد عرفنا أنه ثبت الأجر، فكيف بقي الوزر وهو ينفق في سبيل الله؟ فقال: "ثبت الأجر للغلام وبقي الوزر على والده".
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-4-2|Kur'an 4-2]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kronikler 4:2'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 4:2} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 4:2}

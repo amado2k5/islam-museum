@@ -2,17 +2,17 @@
 id: passage/wahidi-s005-a077
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s005-a077.md}
 ---
 
-## Summary
-al-Ma'ida 5:59 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ey Kutsal Kitap ehli, Allah'a inanmamız dışında bizden nefret mi ediyorsunuz?" — Bu konuda El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «قل يا أهل الكتاب هل تنقمون منا إلا أن آمنا بالله».
+{59}. ayet. İbn Abbas şöyle dedi: Bir grup Yahudi Allah'ın Elçi'ne geldi ve ona hangi elçilerin ona iman ettiğini sordular. O dedi ki: Allah'a, bize ve İbrahim ile İsmayıl'a indirilenlere inandı} ve şöyle dedi: {Ve biz ona boyun eğiyoruz} [Al-Baqarah: 136]. İsa anıldığında, onun peygamberliğini reddettiler ve dediler: Allah'a yemin ederim, dünyada ve ahirette sizden daha az şanslı bir din ya da sizden daha kötü bir din tanımıyoruz. Allah vahyetti: {Ey Kutsal Kitap ehlileri, Allah'a inanmamız dışında bizden nefret mi ediyorsunuz} ta ki O'nun sözlerine kadar: {Onlar inatsızca itaatsizdir}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Mezide suresi, 59. ayet. Ayet [[passage/quran-5-59|5-59]].
 
-الآية {59}. قال ابن عباس: أتى نفر من اليهود إلى رسول الله- فسألوه عمن يؤمن به من الرسل، فقال: أومن {بالله وما أنزل إلينا وما أنزل إلى إبراهيم وإسماعيل} إلى قوله: {ونحن له مسلمون} [البقرة: 136] فلما ذكر عيسى جحدوا نبوته وقالوا: والله ما نعلم أهل دين أقل حظا في الدنيا والآخرة منكم، ولا دينا شرا من دينكم، فأنزل الله: {قل يا أهل الكتاب هل تنقمون منا إلا أن آمنا بالله} إلى قوله: {فاسقون}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-5-59|Kur'an 5-59]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans onun kayıtları 5:59'da geçer. {cite:asbab-nuzul-wahidi-shamela-11314 5:59} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 5:59}

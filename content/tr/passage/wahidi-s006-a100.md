@@ -2,17 +2,17 @@
 id: passage/wahidi-s006-a100
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s006-a100.md}
 ---
 
-## Summary
-al-An'am 6:100 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve Allah'a cinleri eş yaptılar" — ve bu konuda El-Vahidi'nin "Kur'an'ın İnkitörlüğünün Nedenleri" adlı eserinde de belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «وجعلوا لله شركاء الجن».
+El-Kalbi şöyle dedi: Bu ayet sapkınlar hakkında indirilmiştir. Onlar şöyle dediler: Yüce Allah ve İblis kardeştir, Allah insanların, hayvanların ve sığırların yaratıcısıdır, İblis ise yılanların, hayvanların ve akreplerin yaratıcısıdır. Bu, Allah'ın sözünün anlamıdır: {Ve onlar cinleri Allah'a ortak yaptılar}
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], An'Suresi, 100. ayet. Ayet [[passage/quran-6-100|6-100]].
 
-قال الكلبي: نزلت هذه الآية في الزنادقة، قالوا: إن الله تعالى وإبليس أخوان، والله خالق الناس والدواب والأنعام وإبليس خالق الحيات والسباع والعقارب، فذلك قوله تعالى: {وجعلوا لله شركاء الجن}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-6-100|Kur'an 6-100]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtlarında 6:100'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 6:100} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 6:100}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a165
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s003-a165.md}
 ---
 
-## Summary
-Al 'Imran 3:165 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — sahabe neslinden.
+## Özet
+Yüce Olan'ın sözü: "Başınıza hiç felaket gelmedi mi?" — El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde bu yer hakkında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «أولما أصابتكم مصيبة».
+İbn Abbas şöyle dedi: Ömer bin El-Hattab bana şöyle dedi: Ertesi yılın Uhud gününde, Badr gününde yaptıkları için fidye alınarak cezalandırıldılar. Yetmiş kişi öldürüldü, Allah'ın Resulef'in sahabeleri kaçtı, dörtgeni kırıldı, başına yumurta ezildi ve yüzüne kan aktı. Sonra Allah vahyetti: {Size bir felaket geldiğinde} O'nun sözlerine kadar: {Söyleyin, bu sizdendir} dedi ki: Fidye sizi alacak.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], İmran suresi, 165. ayet. Ayet [[passage/quran-3-165|3-165]].
 
-قال ابن عباس: حدثني عمر بن الخطاب قال: لما كان يوم أحد من العام المقبل عوقبوا بما صنعوا يوم بدر من أخذهم الفداء، فقتل منهم سبعون وفر أصحاب رسول الله- وكسرت رباعيته وهشمت البيضة على رأسه، وسال الدم على وجهه، فأنزل الله: {أولما أصابتكم مصيبة} إلى قوله: {قل هو من عند أنفسكم} قال: يأخذكم الفداء.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-3-165|Kur'an 3-165]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans Kayıtları 3:165'te yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 3:165} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 3:165}

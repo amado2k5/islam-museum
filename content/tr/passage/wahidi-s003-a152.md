@@ -2,17 +2,17 @@
 id: passage/wahidi-s003-a152
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s003-a152.md}
 ---
 
-## Summary
-Al 'Imran 3:152 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve Allah kesinlikle size verdiği vaatinde sadık olmuştur" — bu söz El-Vahidi'nin bu konuda yazdığı "Kur'an'ın Vahiy Nedenleri" adlı eserinde yer alır:
 
-The verse, in al-Wahidi's heading: «ولقد صدقكم الله وعده».
+Muhammed bin Ka'b el-Kuradhi şöyle dedi: Allah'ın Elçisi Uhud gününde çektiklerinden dolayı Medine'ye döndüğünde, bazı sahabeleri şöyle dedi: Allah bize zafer vaat ederken bunu nereden aldık? Allah vahy etti: {Ve gerçekten Allah size verdiği sözü tuttu} ta ki şöyle demesine kadar: {Aranızda dünyayı arzulayan vardır}, yani Uhud Günü'nde yaptıklarını yapan okçular da vardır.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], İmran Suresi, 152. ayet. Ayet [[passage/quran-3-152|3-152]].
 
-قال محمد بن كعب القرظي: لما رجع رسول الله- إلى المدينة وقد أصيبوا بما أصيبوا يوم أحد، قال ناس من أصحابه: من أين أصابنا هذا وقد وعدنا الله النصر؟ فأنزل الله: {ولقد صدقكم الله وعده} الآية إلى قوله: {منكم من يريد الدنيا} يعني الرماة الذين فعلوا ما فعلوا يوم أحد.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-3-152|Kur'an 3-152]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans onun kayıtları 3:152'de geçer. {cite:asbab-nuzul-wahidi-shamela-11314 3:152} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 3:152}

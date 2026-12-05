@@ -2,17 +2,17 @@
 id: passage/wahidi-s093-a004
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s093-a004.md}
 ---
 
-## Summary
-ad-Duha 93:4 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "Ve ahiret sizin için ilkinden daha iyidir" — El-Vahidi'nin "Asbab Nuzul al-Qur'an"ında bu kaynaktan yer almaktadır:
 
-The verse, in al-Wahidi's heading: «وللآخرة خير لك من الأولى».
+Ebu Bekir bin Ebi Ebi Hasan el-Müseybi bize şöyle dedi: Muhammed ibn Abdullah ibn Muhammed el-Dabi bize şöyle dedi: Ebu Emr Ahmed ibn Muhammed ibn İshaq bize şöyle dedi: 'İsam bin Davud bize şöyle dedi: Babam bana, el-Avzai bize İsmayıl ibn Ubeyd Allah'tan söyledi: Ali ibn Abdullah ibn Abbas bana, babasından söyledi: Allah'ın Resulü, kendisinden sonra kendi ulusu için açılacak olanı gördü, bu yüzden memnun oldu, Allah vahyetti: {Ve ahiret sizin için ilkinden daha iyidir, Rabbiniz size verecek ve hoşunuza gidecek}, dedi ki: Ona inci ve tozdan yapılmış cennette binlerce saray verdi ve her sarayda kendisine uygun olan eşler ve hizmetkarlar tarafından misk vardı.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Dudha suresi, 4. ayet. Ayet [[passage/quran-93-4|93-4]].
 
-أخبرنا أبو بكر بن أبي الحسن المسيبي، أخبرنا محمد بن عبد الله بن محمد الضبي قال: حدثني أبو عمرو أحمد بن محمد بن إسحاق، أخبرنا محمد بن الحسن العسقلاني، أخبرنا عصام بن داود قال: حدثني أبي، أخبرنا الأوزاعي، عن إسماعيل بن عبيد الله قال: حدثني علي بن عبد الله بن عباس، عن أبيه قال: رأى رسول الله - ما يفتح على أمته من بعده، فسر بذلك، فأنزل الله- {وللآخرة خير لك من الأولى ولسوف يعطيك ربك فترضى} قال: فأعطاه ألف قصر في الجنة من لؤلؤ وترابه مسك في كل قصر منها ما ينبغي له من الأزواج والخدم.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-93-4|Kur'an 93-4]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans 93:4 kayıtlarında yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 93:4} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 93:4}

@@ -2,17 +2,17 @@
 id: passage/wahidi-s017-a060
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s017-a060.md}
 ---
 
-## Summary
-Bani Isra'il 17:60 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Onun sözü, Yüce Olan: "60" — El-Vahidi'nin "Kur'an'ın Vahyinin Nedenleri" adlı eserinde bu yer hakkında şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «60».
+İsmail ibn Abd al-Rahman ibn Ahmed al-Wa'iz bize şöyle dedi: Muhammed ibn Muhammed el-Faqih bize şöyle dedi: Muhammed ibn el-Hüseyin el-Kettan bize şöyle dedi: İshaq ibn Abdullah ibn Zurair bize şöyle dedi: Hafs ibn Abd al-Rahman, Muhammed ibn İshaq'tan, Hakim bin Abbad ibn Hunayf'ten, İkrime'den İkrime'den şöyle der: Ne zaman Allah Kur'an'da Zeqqum'dan bahsetti, bu canlı Kurayş'tan korkuyordu. Ebu Cahl dedi ki: Bu Zeqqüm seni neyle korkutuyor biliyor musun? Dediler ki: Hayır. O dedi ki: Tereyağı ile takar. Allah aşkına, eğer bundan kurtulabilseydik, bundan acı çekerdik. Sonra Allah vahyetti: {Ve Kur'an'daki lanetli ağacı}, yani kusurluları {Ve onları korkutacağız, ama bu sadece büyük bir günahla onları artıracak}.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Beni İsrail Suresi, 60. ayet. Ayet [[passage/quran-17-60|17-60]].
 
-أخبرنا إسماعيل بن عبد الرحمن بن أحمد الواعظ قال: أخبرنا محمد بن محمد الفقيه قال: أخبرنا محمد بن الحسين القطان قال: حدثنا إسحاق بن عبد الله بن زرير قال: حدثنا حفص بن عبد الرحمن عن محمد بن إسحاق، عن حكيم بن عباد بن حنيف، عن عكرمة عن ابن عباس أنه قال: لما ذكر الله الزقوم في القرآن خوف به هذا الحي من قريش، فقال أبو جهل: هل تدرون ما هذا الزقوم الذي يخوفكم به محمد؟ قالوا: لا، قال: الثريد بالزبد، أما والله لئن أمكننا منه لنتزقمنه تزقما، فأنزل الله: {والشجرة الملعونة في القرآن} يقول: المذمومة {ونخوفهم فما يزيدهم إلا طغيانا كبيرا}
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-17-60|Kur'an 17-60]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtlarında 17:60'ta yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 17:60} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 17:60}

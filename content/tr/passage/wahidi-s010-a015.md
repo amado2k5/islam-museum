@@ -2,17 +2,17 @@
 id: passage/wahidi-s010-a015
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s010-a015.md}
 ---
 
-## Summary
-Yunus 10:15 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Ve açık ayetlerimiz onlara okunduğunda, Bize ulaşmayı ummayanlar derler" — Bu konuda El-Vahidi tarafından "Kur'an'ın Vahyinin Nedenleri" adlı eserinde şöyle belirtilmiştir:
 
-The verse, in al-Wahidi's heading: «وإذا تتلى عليهم آياتنا بينات قال الذين لا يرجون لقاءنا».
+{15}. ayet. Mücahid şöyle dedi: Mekke'nin müşrikləri hakkında indirilmiştir. Mukatil şöyle dedi: Onlar beş kişidir: Abdullah ibn Ebi Umeyye el-Mekhzumi, el-Velid bin Muğira, Makraz ibn Hafs, Amr ibn Abdullah ibn Ebi Kays al-Amiri ve el-As ibn Amir. Peygamber'e dediler ki—Lat ve Uzza ibadetini terk etmeyen bir Kur'an getir. El-Kalbi dedi ki: Alaycılar hakkında indirilmiştir; onlar dediler ki: Ey Muhammed, sana diliyoruz diye bundan başka bir Kur'an getir.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Yunus Suresi, 15. ayet. Ayet [[passage/quran-10-15|10-15]].
 
-الآية {15}. قال مجاهد: نزلت في مشركي مكة. قال مقاتل: وهم خمسة نفر: عبد الله بن أبي أمية المخزومي والوليد بن المغيرة ومكرز بن حفص وعمرو بن عبد الله بن أبي قيس العامري والعاص بن عامر قالوا للنبي- ائت بقرآن ليس فيه ترك عبادة اللات والعزى. وقال الكلبي: نزلت في المستهزئين، قالوا: يا محمد ائت بقرآن غير هذا فيه ما نسألك.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-10-15|Kur'an 10-15]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve bu referans kayıtları 10:15'te yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 10:15} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 10:15}

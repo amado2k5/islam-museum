@@ -2,17 +2,17 @@
 id: passage/wahidi-s028-a061
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s028-a061.md}
 ---
 
-## Summary
-al-Qasas 28:61 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Olan'ın sözü: "Kendisine iyi bir söz vaat ettiğimiz kişi midir ki onu yerine getirsin?" — El-Vahidi buradan "Kur'an'ın Vahyinin Nedenleri" adlı eserinde şöyle anılır:
 
-The verse, in al-Wahidi's heading: «أفمن وعدناه وعدا حسنا فهو لاقيه».
+Ebu Bekir el-Hariti bize şöyle dedi: Ebu el-Şeyh el-Hafız bize şöyle dedi: Muhammed ibn Süleyman bize şöyle dedi: Abdullah ibn Hazim el-İ'ili bize şöyle dedi: Badal ibn al-Muhabbar bize şöyle dedi: Şube bize Aban'dan, Mücahit'ten bu ayetle ilgili olarak söyledi: El Hemze ve Ebu Cahil hakkında vahyedildi, El-Suddi dedi ki: Ammar ve el-Velid bin Muğhira hakkında vahyedildi ve şöyle denir: Peygamber ve Ebu Cahil hakkında vahyedildi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Kasas suresi, 61. ayet. Ayet [[passage/quran-28-61|28-61]].
 
-أخبرنا أبو بكر الحارثي قال: أخبرنا أبو الشيخ الحافظ قال: أخبرنا محمد بن سليمان قال: أخبرنا عبد الله بن حازم الإيلي قال: أخبرنا بدل بن المحبر قال: أخبرنا شعبة، عن أبان، عن مجاهد في هذه الآية قال: نزلت في علي وحمزة وأبي جهل، وقال السدي: نزلت في عمار والوليد بن المغيرة، وقيل: نزلت في النبي- وأبي جهل.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-28-61|Kur'an 28-61]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlarında 28:61'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 28:61} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 28:61}

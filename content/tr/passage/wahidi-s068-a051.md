@@ -2,17 +2,17 @@
 id: passage/wahidi-s068-a051
 lang: tr
 source_lang: ar
-translators: ["machine translation, draft"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/wahidi-s068-a051.md}
 ---
 
-## Summary
-al-Qalam 68:51 ayetinin nüzül sebebi hakkında El-Vahidi'nin rivayeti; Esbab Nüzul el-Kur'an'dan (Darül-İslah 1992 baskısı, Şamile 11314) — tabiin neslinden.
+## Özet
+Yüce Sözü: "51" — Bu yer hakkında Al-Wahidi'nin "Asbab Nuzul al-Qur'an" adlı eserinde şöyle bahsedilir:
 
-The verse, in al-Wahidi's heading: «51».
+İnkarlar Allah'ın Elçi'ne nazar atmasına yardım etmek istediklerinde vahiye girdi. Bazı Kureyşliler ona baktı ve dediler ki: Biz böyle bir şey ya da kanıtı görmedik. Nazar Banu Asad'ın arasındaydı, şişman bir dişi deve ya da şişman bir inek olsa bile biri geçerdi ve ona bakardı, derdi ki: Ey köle kız, mülkü ve dirhemi al, biz de bu adamın etinden et getirelim, o ölene ve kesilene kadar gitmez. El-Kalbi şöyle dedi: Araplardan bir adam vardı, iki üç gün yemeden kalırdı, sonra saklandığı yerin kenarını kaldırırdı ve develer yanından geçerdi ve derdi: Bugün bundan daha iyi bir deve ya da koyun otardı. Bu yüzden bir grup düşene kadar gitmez. Kâfirler bu adamdan Allah'ın Elçisine nazar atmasını ve ona da aynısını yapmasını istediler. Allah Peygamberini korudu ve bu ayeti indirdi.
 
-## Tam rivayet (Arapça kaynak metin)
+## Müzedeki konumu
+Kaynak [[work/asbab-nuzul-wahidi|"Kur'an'ın Vahiy Nedenleri" Al-Wahidi tarafından]], Kalem suresi, 51. ayet. Ayet [[passage/quran-68-51|68-51]].
 
-نزلت حين أراد الكفار أن يعينوا رسول الله- فيصيبوه بالعين، فنظر إليه قوم من قريش، فقالوا: ما رأينا مثله ولا مثل حججه، وكانت العين في بني أسد حتى إن كانت الناقة السمينة والبقرة السمينة، تمر بأحدهم فيعاينها ثم يقول: يا جارية خذي المكتل والدرهم فأتينا بلحم من لحم هذه، فما تبرح حتى تقع بالموت فتنحر. وقال الكلبي: كان رجل من العرب يمكث لا يأكل يومين أو ثلاثة، ثم يرفع جانب خبائه فتمر به النعم فيقول: ما رعي اليوم إبل ولا غنم أحسن من هذه. فما تذهب إلا قريبا حتى يسقط منها طائفة وعدة، فسأل الكفار هذا الرجل أن يصيب رسول الله- بالعين ويفعل به مثل ذلك، فعصم الله نبيه وأنزل هذه الآية.
-
-## Place in the museum
-Kaynak: [[work/asbab-nuzul-wahidi|El-Vahidi'nin Esbab Nüzul el-Kur'an'ı]]. Ayet: [[passage/quran-68-51|Kur'an 68-51]].
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/asbab-al-nuzul-wahidi|Kur'an'ın Vahyedilme Nedenleri (Vahiy Nedenleri)]], ve referansı kayıtlarında 68:51'de yer alır. {cite:asbab-nuzul-wahidi-shamela-11314 68:51} Müze kayıtları bunu bir kitaptan bir parça olarak sınıflandırıyor. {cite:asbab-nuzul-wahidi-shamela-11314 68:51}
