@@ -1,0 +1,19 @@
+---
+id: event/siege-of-baghdad-1136
+lang: tr
+source_lang: ar
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/event/siege-of-baghdad-1136.md}
+---
+## Özet
+Selçuklu Sultan Mes'ud Bağdat'a yürüyüp kuşattı ve Halife el-Reşid Billah'ı Musul'da Zengi ile sığınmaya zorladı. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 57} Mas'ud daha sonra Medine'ye girdi, el-Reşid'i tahttan indirdi ve 529 Hicce'nin 18 Zuli Hicce'de el-Mukattafi'ye bağlılık yemini etti. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74} El-Raşid, Zangi'nin koruması altında Musul'a sığındı, ancak daha sonra Batiniyya tarafından öldürüldü. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74}
+
+## Haberler
+El-Reşid Billah'ın saltanatı, babası El-Müştarşid'den sonra uzun sürmedi ve babasının politikalarını takip etti. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 57} Babası ölümünü yas tuttu ve intikam arzusuyla Sultan Mes'ud'un elçisine hakaret etmek, halkı ona karşı kışkırtmak ve evini yıkmaya kışkırtmak için hareket etti. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 57} Babası öldürüldüğü için intikam almak istedi, prensleri Mas'ud'a karşı çevirdi ve babasının ölümüyle sonuçlanan komployu organize etmekle suçladı. Yardım istedi Imaddin Zangi'den yardım istedi ve vaaz Bağdat'ta Davud bin Mahmoud için yapıldı. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74} Sonuç olarak, halife ile prensler arasında bir çatışma çıktı ve prensler onları Mas'ud'a karşı savaşmaya teşvik etti, bu yüzden Mas'ud Bağdat'a yöneldi. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74}
+
+Zengi başlangıçta Mas'ud'un kuvvetlerini püskürtmeyi başardı, ardından halifeyle birlikte Musul'a gitmek üzere Bağdat'tan ayrılmak zorunda kaldı. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74} Mes'ud Bağdat'a girdi, el-Reşid'i tahttan indirdi ve 529 Hicri yılının 18 Zulü-Hicce'sinde el-Muktafi'yi halife olarak atadı. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74} Başka bir yerde kitap, Mas'ud'un Bağdat'a yürüyüp kuşattığı ve halifeyi Musul'a kaçmaya ve Zingi'ye sığınmaya zorladığı belirtilir. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 57} El-Muktafi'ye verilen vaaz Irak'ın bazı bölgeleriyle sınırlıydı, ancak Musul'da yaşayan ve Zengi'nin korumasından yararlanan El-Reşid'e devam etti. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74}
+
+El-Muktafi'nin yardımcıları Zengi'yi yeni halifeye bağlılık yemini etmeye ikna etmeyi başardı; ona bazı özel mülklerini vererek ve 530 Hicri'de unvanlarını artırarak ödüllendirdiler. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74} El-Reşid'in görevden alınması ve el-Muqtafi olarak atanması raporu gönderildi, Musul camilerinin kürsülerinde okundu ve Baş Yargıç, bakan ve Zinki tarafından onaylandı. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74} Bundan sonra el-Reşid Azerbaycan'daki Maragha'ya gitti, ardından İsfahan'a yürüdü ve burada babasının daha önce öldürüldüğü gibi Batiniyye tarafından öldürüldü. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74}
+
+## Haberlerde ne yazıyor
+Aynı kitapta el-Reşid'in tam sonu bozulmaktadır: bazen tahttan indirildikten sonra İsfahan'da öldürülür, bazen de 29 Ağustos 1135 M.S. (529 H) tarihinde Masaud'un elinde esir olarak Maragha'da öldürülür. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 57} Haber, Hula al-Rashid'in 529 Hicce yılının 18'ine ait olduğunu belirtir; bu tarih, aynı yılın Ağustos ayında öldürülmesinden daha sonradır. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74} Raporda ordu sayısı, kuşatmanın süresi veya her iki tarafın da verdiği kayıplar belirtilmemekte ve Zengi'nin konumunun açıklaması, İbn el-Cewzi'nin kuvvetlerinin zayıflığı ve Sincar'ın vahşetinden duyduğu korkuyla sınırlıdır. {cite:tarikh-islam-hasan-ibrahim vol. 4 p. 74}
