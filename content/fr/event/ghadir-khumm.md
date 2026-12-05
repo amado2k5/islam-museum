@@ -2,29 +2,29 @@
 id: event/ghadir-khumm
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/ghadir-khumm.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/ghadir-khumm.md}
 ---
 ## Résumé
-Ghadir Kham est une pause sur le chemin du retour de [[event/farewell-pilgrimage|La raison de la séparation]], il y parla [[person/muhammad|Le Prophète]] À propos [[person/ali-ibn-abi-talib|Ali]]. Je suis tombé dans [[place/ghadir-khumm|Ghadir Khumm]] Entre La Mecque et Médine. {cite:sahih-muslim 2408}
+Ghadir Kham est une pause sur le chemin du retour de [[event/farewell-pilgrimage|Excuse d'adieu]], il y parla [[person/muhammad|Le Prophète]] À propos [[person/ali-ibn-abi-talib|Ali]]. Je suis tombé dans [[place/ghadir-khumm|Ghadir Khumm]] Entre La Mecque et Médine. {cite:sahih-muslim 2408}
 
 ## Roman musulman
-Muslim raconta selon Zayd ibn Arqam que le Prophète prononça un sermon près d'une eau appelée Khamma, entre La Mecque et Médine. Parmi les choses mentionnées figurait qu'il laissa deux « choses lourdes » parmi le peuple, dont l'une était le Livre d'Allah, puis sa famille, et qu'il mentionna parmi sa famille. Zayd désigna Ahl al-Bayt comme ceux qui interdisaient les actes après lui. {cite:sahih-muslim 2408}
+Muslim raconta par Zayd ibn Arqam que le Prophète prononça un sermon près d'une eau appelée Khamma, entre La Mecque et Médine. Parmi ce qui y est mentionné, il y a qu'il a laissé derrière lui deux « choses lourdes » parmi le peuple, dont l'une est le Livre de Dieu, puis sa famille, et qu'il les mentionne parmi sa famille. Zayd nomma l'Ahl al-Bayt comme celui qui interdisait la charité après lui. {cite:sahih-muslim 2408}
 
-## Que signifie dire « Qui que je sois, monsieur » ?
-- Ahl al-Sunnah : Ils prononcent ses paroles : « Qui que je sois maître, Ali est maître », comme une déclaration du statut et de la vertu d'Ali, et non comme un texte pour le califat.
-- Opinion universitaire : Les historiens notent que cet événement est raconté dans des sources sunnites et chiites, et que la divergence d'opinion porte sur sa signification, pas sur son existence. {cite:watt-1956-medina}
-- Douze chiites : Ils récitent cet événement comme la nomination d'Ali Khalifa et du premier imam.
+## Que voulait-il dire en disant « Qui que je sois son maître » ?
+- Ahl al-Sunnah : Ils récitent Son dicton : « Qui que je suis son maître, Ali est son maître », comme une déclaration du statut et de la vertu d'Ali, et non comme un texte pour le califat.
+- Opinion universitaire : Les historiens notent que l'événement est raconté dans des sources sunnites et chiites, et que le désaccord porte sur sa signification, pas sur son apparition. {cite:watt-1956-medina}
+- Chiites douziennes : Ils récitent l'événement comme une nomination d'Ali Khalifa et du premier imam.
 
-Le musée ne juge pas entre ces lectures. Sauf mention ici : sources sur les positions sunnites et chiites, ainsi que d'autres détails du roman nécessitant des sources supplémentaires.
+Le musée ne juge pas entre ces lectures. Sauf mention ici : sources sur les positions sunnites et chiites, ainsi que d'autres détails du roman, qui nécessitent des sources supplémentaires.
 
-## Extrait du livre Al-Sallabi : Contexte et lecture des hadiths (Asma al-Matalib, Deuxième partie)
-L'auteur mentionne que le Prophète nomma Ali pour diriger les khums au Yémen, et qu'il devint le serviteur du khum, qui était le meilleur prisonnier. Ali l'aimait, tandis que certains soldats le niaient. Buraidah ibn al-Husayb écrivit au Prophète au sujet de ce qu'Ali avait fait, et le Prophète répondit : « Ne le haïssez pas, car il a plus que cela en khum. » Il est mentionné qu'Ali revint du Yémen pour accomplir le Hajj, et que son adjoint portait des vêtements faits à partir des vêtements qu'Ali leur avait pris. Les gens se plaignirent de lui, alors le Prophète donna un sermon après son retour du Hajj à Ghadir Khumm, et il se remit de sa liaison. {cite:sallabi-ali-vol2 p. 277} {cite:sallabi-ali-vol2 p. 278}
+## Extrait du livre d'Al-Sallabi : Le contexte et la lecture du Hadith (Asma al-Matalib, Deuxième partie)
+L'auteur mentionne que le Prophète nomma Ali chargée de charger les khums au Yémen, et qu'elle devint servante dans les khums, qui était la meilleure captive. Ali l'appréciait, tandis qu'une partie de l'armée le niait. Buraidah ibn al-Husayb écrivit au Prophète au sujet de ce qu'Ali avait fait, et le Prophète répondit : « Ne le haïssez pas, car il a plus que cela dans les khums. » Il est mentionné qu'Ali revint du Yémen pour accomplir le Hajj, et son adjoint habilla l'armée de vêtements faits de vêtements, qu'Ali leur prit pris. Les gens se plaignirent de lui, si bien que le Prophète donna un sermon après son retour du Hajj à Ghadir Khumm, et il se remit de sa liaison. {cite:sallabi-ali-vol2 p. 277} {cite:sallabi-ali-vol2 p. 278}
 
-L'auteur mentionne que Ghadir Khumm se trouve à environ deux cent cinquante kilomètres de La Mecque, et que ceux rassemblés là-bas sont des gens de Médine et ceux en voyage, pas tous des pèlerins, et que le hadith n'est reporté à Médine que pour éviter que les hypocrites n'en profitent. {cite:sallabi-ali-vol2 p. 278} {cite:sallabi-ali-vol2 p. 279}
+L'auteur mentionne que Ghadir Khumm se trouve à environ deux cent cinquante kilomètres de La Mecque, et que ceux rassemblés là-bas étaient les habitants de Médine et ceux qui étaient en route, pas tous les pèlerins, et que le hadith n'a été retardé que jusqu'à Médine pour éviter que les hypocrites ne l'exploitent. {cite:sallabi-ali-vol2 p. 278} {cite:sallabi-ali-vol2 p. 279}
 
-L'auteur exprime des opinions divergentes concernant la signification de « Mawla » : les chiites le lisent comme une tutelle et un leadership, tandis que les sunnites le lisent comme une loyauté fondée par amour et soutien. Il cite l'ajout : « Ô Allah, fais amitié avec quiconque se lie d'amitié avec lui et oppose-toi à celui qui s'oppose à lui », et que la loyauté était la caractéristique constante d'Ali durant la vie du Prophète et par la suite, et que si le Prophète voulait un califat, il appelait mon calife ou mon imam. Il est mentionné que Husayn ibn Ali a dit que le Prophète n'avait pas l'intention d'Imamide par cela. {cite:sallabi-ali-vol2 p. 279} {cite:sallabi-ali-vol2 p. 282}
+L'auteur présente le désaccord concernant la signification de « Mawla » : les chiites le lisent comme une tutelle et un leadership, tandis que les sunnites le perçaient comme une loyauté par amour et soutien. Il cite l'ajout « Ô Allah, fais amitié avec quiconque se lie d'amitié avec lui et oppose-toi à celui qui s'oppose à lui », et que la loyauté est un attribut fixe d'Ali de toute la vie du Prophète et après, et que si le Prophète avait voulu le califat, il aurait appelé mon calife ou mon imam. Il est mentionné que Husayn ibn Ali a dit que le Prophète ne parlait pas de l'Imamat par ainsi. {cite:sallabi-ali-vol2 p. 279} {cite:sallabi-ali-vol2 p. 282}
 
-L'auteur mentionne que le hadith des Deux Choses Lourdes selon Muslim et Al-Tirmidhi a un récit faible, et que la vision établie chez Muslim est que le commandement est d'obéir au Livre d'Allah puis de conseiller l'Ahl al-Bayt, et qu'Ibn Taymiyyah estime que le hadith n'indique pas l'obligation de diriger douze personnes. {cite:sallabi-ali-vol2 p. 280} {cite:sallabi-ali-vol2 p. 281}
+L'auteur mentionne que le hadith des Deux Choses Lourdes selon Muslim et Al-Tirmidhi comporte des récits faibles, et que la vision établie chez Muslim est que le commandement était d'adhérer au Livre de Dieu puis de conseiller l'Ahl al-Bayt, et qu'Ibn Taymiyyah croyait que le hadith n'indique pas l'obligation de diriger les douze peuples. {cite:sallabi-ali-vol2 p. 280} {cite:sallabi-ali-vol2 p. 281}
 
-Ce qu'il présente ici, c'est le roman de l'auteur et sa lecture, ainsi que la lecture chiite de l'événement mentionné dans le texte ci-dessus.
+Ce qu'il présente ici est une présentation du roman de l'auteur et de sa lecture, ainsi que la lecture chiite de l'événement mentionné dans le texte ci-dessus.
