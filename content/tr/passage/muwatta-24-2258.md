@@ -2,12 +2,15 @@
 id: passage/muwatta-24-2258
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-24-2258.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-24-2258.md}
 ---
 
 ## Özet
-Hristiyan veya Yahudi olan bir köleyi, mukatab (azat sözleşmesi yapmış köle), mudabbar (özgürlüğü efendisinin ölümüne bağlı olan köle), umm walad (efendisine çocuk doğurmuş köle) veya belirli bir süre için krediyle azat edilmiş bir köleyi, kör bir kişiyi azat etmek yeterli değildir. Hristiyan veya Mecusi bir kişiyi gönüllü olarak azat etmek caizdir ve Malik, azat etmenin özgürleştirme eylemi olduğunu delil olarak Muhammed Suresi'ndeki ayeti kullanmıştır. {cite:muwatta-maruf-1997 p.331}
+Bir Hristiyan ya da Yahudi kölesi, ne köle, ne bir çocuk annesi, ne de belirli bir süre için özgür bırakılmış biri, zorunlu boyun için yeterli değildir. Bir adamı Kitap'tan veya bir Magian'dan isteyerek kurtarmak caizdir ve Malik, özgür kalanın özgür olduğuna dair kanıt olarak Muhammed Suresi'nden bir ayet almıştır. {cite:muwatta-maruf-1997 p.331}
 
 ## Müzedeki konumu
-Bu, [[passage/muwatta-kitab-24-itq|El-Muvatta, Kölelikten Kurtuluş ve Sadakat Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahseder. Ve [[concept/itq|itq]] bölümlerindeki esaslara dayanmaktadır.
+içine girer [[passage/muwatta-kitab-24-itq|Al-Muwatta, Özgürlük ve Sadakat Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/itq|itq]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı 2258 numaralı kayıtlarda yer almaktadır. {cite:muwatta-maruf-1997 2258} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2258}

@@ -2,12 +2,15 @@
 id: passage/muwatta-17-1971
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-17-1971.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-17-1971.md}
 ---
 
 ## Özet
-Malik, yiyecek satın alıp ölçen, sonra başka birinin gelip ondan satın almak istediği ve alıcıya kendisinin zaten ölçtüğünü ve tamamen teslim aldığını söylediği, alıcının da ona inanıp ölçerek almak istediği bir durum hakkında şöyle demiştir: Eğer bu şekilde nakit olarak satılırsa, bunda bir sakınca yoktur. Ancak eğer bu şekilde kredili olarak satılırsa, diğer alıcı kendisi ölçene kadar bu durum hoş karşılanmaz. Kredili satışın hoş karşılanmamasının sebebi, tefeciliğe vesile olması ve ölçmeden veya tartmadan bu şekilde satılma korkusudur. {cite:muwatta-maruf-1997 p.206} {cite:muwatta-maruf-1997 p.207}
+Malik, yiyecek alıp satan kişi için, birinin ona gelip alıcıya kendisi için aldığını ve topladığını bildirdiğini söyledi. Alıcı ona sadaka vermek ve acentesinden almak ister. Bu nedenle nakit olarak satılan şey kabul edilir. Bu şartla belirli bir tarihte satılan şey, diğer alıcı kendisi için alana kadar sevilmez. Sadece şartlı olanı sevmez çünkü bu tefecilik bahanesidir ve bunun bu şekilde ölçüsüz ve ağırlıksız şekilde ele alınacağından korkar. {cite:muwatta-maruf-1997 p.206} {cite:muwatta-maruf-1997 p.207}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-17-buyu|Al-Muwatta, Satış Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. [[concept/bay|Beyt]] ve [[concept/riba|riba]] bölümlerinde temel olarak kullanılmaktadır.
+içine girer [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Satış Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/bay|bay]]، و [[concept/riba|riba]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1971 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1971} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1971}

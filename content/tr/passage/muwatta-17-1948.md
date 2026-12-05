@@ -2,12 +2,15 @@
 id: passage/muwatta-17-1948
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-17-1948.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-17-1948.md}
 ---
 
 ## Özet
-Yahya, Malik'ten, o da Muhammed ibn Yahya ibn Hibban'dan, o da Ebu el-Zinad'dan, o da el-A'raj'dan, o da Ebu Hurayra'dan rivayet ederek, Allah'ın Resulü'nün dokunmayı ve atmayı yasakladığını nakletmiştir. {cite:muwatta-maruf-1997 p.196} {cite:muwatta-maruf-1997 p.197}
+Yahya, Muhammed bin Yahya ibn Hibban'dan Malik'ten ve Ebu Huraira'dan el-A'raj'dan Ebu el-Zinad'dan, Allah'ın Elçi'nin dokunmayı ve dikkat dağıtmayı yasakladığını rivayet eder. {cite:muwatta-maruf-1997 p.196} {cite:muwatta-maruf-1997 p.197}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-17-buyu|Al-Muwatta`, Satış Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta`]]'dır. Burada [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muhammad-ibn-yahya-ibn-habban|Muhammed ibn Yahya ibn Habban]], [[person/abu-al-zinad|Abdullah ibn Dhakwan Abu al-Zinad]] ve [[person/abu-hurayra|Ebu Hurayrah]]'dan bahsediliyor. [[concept/bay|bay]] bölümleri için temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Satış Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad-ibn-yahya-ibn-habban|muhammad ibn yahya ibn habban]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/abu-hurayra|Abu Huraira]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/bay|bay]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1948 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1948} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1948}

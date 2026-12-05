@@ -2,12 +2,15 @@
 id: passage/muwatta-17-1969
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-17-1969.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-17-1969.md}
 ---
 
 ## Özet
 Malik, Musa ibn Maysarah'dan bir adamın Sa'id ibn Al-Musayyib'e şöyle dediğini duyduğunu anlatır; o da şöyle demiştir: Ben borç karşılığında satılmış bir adamım. Sa'id şöyle dedi: Sadece mallarınla birlikte sığındığın şey satılır. {cite:muwatta-maruf-1997 p.206}
 
 ## Müzedeki konumu
-Kitap [[passage/muwatta-kitab-17-buyu|, Satış Kitabı olan Al-Muwatta']] da yer almaktadır. [[work/muwatta-malik|Kaynağı Al-Muwatta]]'dır. Malik ibn Anas [[person/malik-ibn-anas|]], Musa ibn Maysara [[person/musa-ibn-maysara|ve]] Saeed ibn Al-Musayyib [[person/said-ibn-al-musayyab|'den bahseder. Ayrıca]] Bay [[concept/bay|bölümlerinde de üzerine inşa]] edilmiştir.
+içine girer [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Satış Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/musa-ibn-maysara|musa ibn maysara]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/bay|bay]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1969 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1969} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1969}

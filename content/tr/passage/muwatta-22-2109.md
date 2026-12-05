@@ -2,12 +2,15 @@
 id: passage/muwatta-22-2109
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-22-2109.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-22-2109.md}
 ---
 
 ## Özet
 Malik, İbn Şihab'ın bunu sorduğunu duyduğunu ve Süleyman bin Yasar ile aynı şeyi söylediğini anlatır. {cite:muwatta-maruf-1997 p.262}
 
 ## Müzedeki konumu
-Al-Muwatta, Yargılar Kitabı [[passage/muwatta-kitab-22-aqdiya|'nda yer]] almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]] ve [[person/muhammad-ibn-shihab-al-zuhri|Muhammed ibn Şihab el-Zuhri]]'den bahseder. Ayrıca iki tanıklığın [[concept/shahada|bölümlerine]] dayanmaktadır.
+içine girer [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Yargı İşleri Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammed bin Şihab el-Zuhri]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/shahada|İki sertifika]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 2109 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 2109} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2109}

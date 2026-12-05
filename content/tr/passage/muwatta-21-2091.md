@@ -2,12 +2,15 @@
 id: passage/muwatta-21-2091
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-21-2091.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-21-2091.md}
 ---
 
 ## Özet
 Malik şöyle dedi: Ortak arazi veya evdeki payını satarsa, öncelikli kişinin öncelik aldığını öğrendiğinde alıcı istifa eder ve onu işten çıkarır. Dedi ki: Bu onun değil ve öncelikli kişi, sattığı fiyata daha fazla hak sahibidir. {cite:muwatta-maruf-1997 p.255}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-21-shufa|]] El-Muvatta, Öncelikli Kitap [[work/muwatta-malik|'ta yer almaktadır. Kaynağı]] Al-Muwatta [[person/malik-ibn-anas|'dır]]. Malik ibn Anas'tan bahseder. Ayrıca [[concept/shufa|Şufa ve]] İkala'nın [[concept/iqala|bölümlerinde de geliştirilmiştir]].
+içine girer [[passage/muwatta-kitab-21-shufa|Al-Muwatta, Öncelik Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/shufa|shufa]]، و [[concept/iqala|iqala]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı 2091 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 2091} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2091}

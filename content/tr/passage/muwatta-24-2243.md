@@ -2,12 +2,15 @@
 id: passage/muwatta-24-2243
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-24-2243.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-24-2243.md}
 ---
 
 ## Özet
-Malik şöyle dedi: Bir kimse kölesini azat eder ve azat etme işlemi kesinleşirse, şahitliği geçerli olur, miras hakları tesis edilir ve efendisi ona kendi kölesine uyguladığı para veya hizmet gibi şartları uygulayamaz, ayrıca ona herhangi bir kölelik biçimi de uygulayamaz. Çünkü Allah'ın Resulü şöyle buyurmuştur: “Kim bir köledeki payını azat ederse, kölenin değeri adil bir şekilde değerlendirilir, ortaklarına payları verilir ve köle azat edilir.” Malik şöyle dedi: Eğer köle onun tek malı ise, azat etme işlemini tamamlama ve onu herhangi bir kölelik biçimiyle karıştırmama hakkına sahiptir. {cite:muwatta-maruf-1997 p.324} {cite:muwatta-maruf-1997 p.325}
+Malik şöyle dedi: Bir köleyi özgür bırakan ve el yazması kesinleşmiş olan, tanıklığı geçerli olana, kutsallığı tamamlanana ve mirası tesis edilene kadar. Efendisi, ona hizmetkârından para veya hizmet açısından beklenen şartlar dayatma hakkı yoktur, ya da ona herhangi bir kölelik dayatma hakkı yoktur. Çünkü Allah'ın Resulü şöyle dedi: Bir köleyle bir ortağı özgür bırakan kişi, adaletin değeri onda belirlenir, o da ortaklarına paylarını verir ve köle ondan kurtulur. Malik şöyle dedi: Köle samimiyse, özgürlüğünü tamamlamaya ve bunu herhangi bir kölelikle karıştırmamaya daha fazla hakkı vardır. {cite:muwatta-maruf-1997 p.324} {cite:muwatta-maruf-1997 p.325}
 
 ## Müzedeki konumu
-Bu, [[passage/muwatta-kitab-24-itq|El-Muvatta, Kölelikten Kurtuluş ve Sadakat Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahseder. Ve [[concept/itq|itq]] bölümlerindeki esaslara dayanmaktadır.
+içine girer [[passage/muwatta-kitab-24-itq|Al-Muwatta, Özgürlük ve Sadakat Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/itq|itq]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı 2243 numaralı kayıtlarda yer almaktadır. {cite:muwatta-maruf-1997 2243} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2243}

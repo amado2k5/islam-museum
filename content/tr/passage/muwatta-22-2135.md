@@ -2,12 +2,15 @@
 id: passage/muwatta-22-2135
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-22-2135.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-22-2135.md}
 ---
 
 ## Özet
-Malik şöyle dedi: Cariyenin meyvesi ile cariyenin nesli arasında fark vardır; zira Allah'ın Resulü şöyle buyurmuştur: "Kim döllenmiş bir hurma satarsa, alıcı aksini şart koşmadıkça, meyvesi satıcıya aittir." {cite:muwatta-maruf-1997 p.272}
+Malik şöyle dedi: Meyve ile bir köle kızın çocuğunu ayırt etti, Allah'ın Elçisi şöyle dedi: Kesilmiş ve meyvesini satan hurma ağacı, alıcı şart koşmadıkça satıcıya geri verilir. {cite:muwatta-maruf-1997 p.272}
 
 ## Müzedeki konumu
-Bu, [[passage/muwatta-kitab-22-aqdiya|El-Muvatta, Hükümler Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahseder. [[concept/rahn|Rahn]] ve [[concept/bay|Bay]] bölümlerinde temel olarak kullanılır.
+içine girer [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Yargı İşleri Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/rahn|rahn]]، و [[concept/bay|bay]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı 2135 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 2135} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2135}

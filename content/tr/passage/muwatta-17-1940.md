@@ -2,12 +2,15 @@
 id: passage/muwatta-17-1940
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-17-1940.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-17-1940.md}
 ---
 
 ## Özet
-Malik, bir başkasına şöyle diyen bir adam hakkında şöyle demiştir: “Senden bir dinara on beş sa’lık Ajwa hurması, veya on sa’lık Sayhani hurması, veya on beş sa’lık buğday, veya on sa’lık Şamiye buğdayı alacağım, çünkü bunlardan birini vermekle yükümlüyüm.” Bu mekruhtur ve caiz değildir. Çünkü o, ona on sa’lık Sayhani hurması vermeyi zaten taahhüt etmişken, onu bırakıp on beş sa’lık Ajwa hurması alıyor. Veya ona on beş sa’lık buğday vermekle yükümlüyken, onu bırakıp on sa’lık Şamiye buğdayı alıyor. Bu da mekruhtur ve caiz değildir. Bu, bir işlemde iki satış yapılması ve aynı türden iki yiyeceğin bir fiyata satılmasıyla ilgili yasaklara benzer. {cite:muwatta-maruf-1997 p.193}
+Malik, bir adama şöyle demiştir: Bir adama şöyle demiştir: Bu ajwa'yı senden on beş sa'a'ya, al-Saihani'yi on sa'a'ya, buğdayı on beş sa'a'a'ya, al-Shamiyah'ı on beş sa'a'ya ya da bir dinara alırım. Bunlardan biri benim için zorunludur: bu sevilmez ve izin verilmez. Çünkü on sa'ihani ödemek zorunda olduğu için, onu bırakıp on beş sa' 'ajwa' (taze hurma) alır, ya da on beş sa' taşınan buğday alır, sonra onu bırakır ve on sa' şamiya alır, bu da sevilmez ve kabul edilemez. Bu, aynı tür yiyeceğin iki sa'sının yasak olmasına benzer, ayrıca aynı türden iki sa satmak da bir tane için yasaktır. {cite:muwatta-maruf-1997 p.193}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-17-buyu|Al-Muwatta, Satış Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. [[concept/bay|Beyt]] ve [[concept/riba|riba]] bölümlerinde temel olarak kullanılmaktadır.
+içine girer [[passage/muwatta-kitab-17-buyu|Al-Muwatta', Satış Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/bay|bay]]، و [[concept/riba|riba]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1940 tarihli kayıtlarında geçer. {cite:muwatta-maruf-1997 1940} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1940}
