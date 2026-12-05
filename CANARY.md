@@ -16,6 +16,7 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- `scripts/research/bridge_cleanup.py` (founder rule, 5 December 2026): removes finished orders and results from the private Vast bridge once they are mirrored on the Mac (OCR: once the book is received; mining: once the packet is ingested). Dry run by default. The first run deleted about 22,600 files. Doc 98 rule R15.
 - Twenty-two short group pages in Arabic and English: ruling houses of Bahrain, Kuwait, Qatar and the Ottoman house, the Fatimids and Abbasids, Arab and Berber tribes and dynasties, two Kurdish religious channels and an Omani training academy, each restating facts checked against Wikidata, al-Zirikli or the channel and academy pages.
 - Twenty-three short polity pages in Arabic and English, filling empty pages for caliphates, dynasties, kingdoms and empires from the Abbasid line in Cairo and the Achaemenids to the Kazakh Khanate, each restating the source-cited facts already recorded in its graph card.
 - Ten event pages in Arabic and English from the life of al-Sakhawi and the fall of Rashid al-Din: his first hearing from Ibn Hajar in 838, his attendance at the dictation sessions, his first hajj by sea with his mother, his Syrian journey among a hundred teachers, the hajjs of 885 (the year the sources give, not the record's 875) and 892 and his final settling in the Hijaz, his death and burial at al-Baqi in 902; and Rashid al-Din's dismissal in 717 and execution in 718.
