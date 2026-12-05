@@ -2,32 +2,32 @@
 id: concept/mawatin-al-ijaba
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/mawatin-al-ijaba.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/mawatin-al-ijaba.md}
 ---
 ## Définition
-Le pluriel de « muwtan » est « muwtan » (lieu), « muwtan » est un nom de lieu, et « muwtan » désigne une situation et une scène. Ici, ce qu'on entend est le lieu de réponse, qui est la source où la personne qui la pose est le plus susceptible d'être répondue. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15188}
+Le pluriel de « muwtan » est « muwtan » (le lieu), « muwtan » est le nom du lieu, et « muwtan » désigne la situation et les scènes. Ici, ce que l'on entend sont les lieux de réponse, qui sont les sources où il est le plus probable que celui qui y a supplié a reçu une réponse. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15188}
 
-## Verdict sur l'enquête
-S'efforcer de demander pendant le temps de l'acceptation est fortement encouragé, et cela se comprend à travers des phrases trouvées dans le Coran et la Sunna, ainsi que dans les hadiths, selon lesquelles la proximité de Dieu avec le serviteur se trouve dans les profondeurs de la nuit. Cela ne signifie pas que le résultat souhaité est atteint dans tous les cas ; au contraire, il est plus porteur d'espoir que d'autres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15188} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15189}
+## Décision sur l'enquête
+Il est recommandé de chercher à faire des supplications en temps d'acceptation, et cela se comprend à partir des phrases présentes dans le Coran et la Sunna, ainsi que du hadith selon lequel le plus proche du Seigneur est du serviteur se trouve dans les profondeurs de la nuit. Cela ne signifie pas que le résultat souhaité est atteint dans tous les cas ; au contraire, c'est plus porteur d'espoir que d'autres. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15188} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15189}
 
-## Types de réponses à la position
-Il existe trois types : un moment noble, un lieu d'honneur où le requérant accomplit d'autres actes de culte, et des conditions particulières où la requête est censée être acceptée, comme une prière au passage de la ligne, lorsqu'il pleut, et la détermination d'une prière prescrite. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15190}
+## Types de positions de réponse
+Il existe trois types : les temps nobles, les lieux honorables où le suppliant est engagé dans un autre acte de culte, et des conditions spécifiques où la supplication est censée être acceptée, telles que la supplication lorsque les rangées avancent, la pluie tombe, et l'établissement de prières prescrites. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15190}
 
-## Heure : dernier tiers de la nuit, soirée, vendredi et Ramadan
-L'autre tiers de la nuit est l'un des lieux où la révélation divine est répliquée. Il est recommandé d'améliorer la mémoire après midi. Le vendredi, il y a des moments où un musulman ne demande rien à Dieu si ce n'est qu'Il le donne, et il existe des opinions divergentes quant à sa détermination selon de nombreuses opinions. Pendant le Ramadan, les personnes en jeûne doivent rompre leur jeûne, et lors de Laylat al-Qadr, il est recommandé de prier selon ce qui a été narré par Aïcha. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15191} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15192} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15193} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15194}
+## Heure : le dernier tiers de la nuit, l'après-midi, vendredi et Ramadan
+L'autre tiers de la nuit est l'un des lieux où la révélation divine est répliquée. Il est recommandé d'augmenter la mémoire après midi. Le vendredi, il y a une heure qui ne coïncide pas avec un musulman demandant quelque chose à Dieu, sauf qu'Il le donne, et il y a un désaccord sur sa désignation selon de nombreuses opinions. Pendant le Ramadan, la personne qui jeûne doit rompre son jeûne, et lors de Laylat al-Qadr, il est recommandé de supplier selon ce qui a été narré par Aïcha. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15191} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15192} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15193} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15194}
 
 ## Spatialité : Al-Mutaltaz et Arafa
-Une personne qui se cache entre le coin de la Pierre Noire et la porte de la Ka'bah. Ibn Abbas raconte que quiconque demande à l'intérieur sera accordé. Le Prophète mettait en garde contre la prise de supplications à Arafah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15194} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15195}
+Celui qui s'engage entre le coin où se trouve la Pierre Noire et la porte de la Kaaba. Ibn Abbas raconta que quiconque supplie en elle est donné. Le Prophète mettait en garde contre la saisie de la supplication à Arafah. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15194} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15195}
 
 ## Conditions : Adhan, Iqamah, prosternation et supplication après la prière
-La prière entre la prière et l'iqamah n'est pas rejetée, surtout lorsqu'on assiste à la prière ou en classe dans la voie d'Allah. La prosternation est une forme d'acceptation suspectée car elle implique une pleine humilité, et à partir de là vient le commandement d'augmenter la prière pendant la prière. Ce qui se passe après la prière écrite est considéré comme le lieu d'acceptation selon la majorité des juristes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15195} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15196} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15197}
+La supplication entre l'appel à la prière et l'iqamah n'est pas rejetée, surtout lorsqu'on assiste à la prière ou en classe dans la voie d'Allah. La prosternation est une forme présumée d'acceptation car elle implique une humilité totale, et de là naît le commandement d'accroître la supplication pendant celle-ci. Ce qui suit la prière écrite est considéré comme un lieu d'acceptation selon la majorité des juristes. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15195} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15196} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15197}
 
-## Conditions : jeûne, voyage, combat, opprimés et opprimés
-Une personne qui jeûne en rompant le jeûne est l'un des lieux d'acceptation, tout comme les prières du voyageur, les prières des opprimés et les prières d'un père pour ses enfants. Et ceux qui s'efforcent de suivre la voie d'Allah, et tous les autres cas mentionnés dans les hadiths. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15197} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15198} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15199} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15200}
+## Conditions : jeûne, voyage, combat, opprimés et affligés
+Le jeûne, lorsqu'il rompt son jeûne, est l'un des lieux d'acceptation, ainsi que de la supplication du voyageur, de la supplication des opprimés, et de la supplication d'un père pour son enfant. Et celui qui s'efforce de suivre la voie d'Allah, ainsi que de tous les autres cas mentionnés dans les hadiths. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15197} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15198} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15199} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15200}
 
-## Condition : Une rencontre des souvenirs et la supplique d'un proche derrière l'absence
-Le rassemblement des musulmans lors de réunions commémoratives est un lieu où répondre aux paroles, tout comme aux prières musulmanes pour leurs frères en dehors de leur présence, et à la demande d'un père pour son enfant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15198} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15199}
+## Conditions : Rassemblements de mémoire et supplication du frère au fond des absents
+Le rassemblement des musulmans lors de rassemblements de mémoire est un lieu de réponse, tout comme la supplication d'un musulman pour son frère absent, et la supplication d'un père pour son enfant. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15198} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15199}
 
-## Le plus grand nom de Dieu et sa réponse
-Les prières alignées avec le Très Haut Nom d'Allah sont exaucées, comme en témoignent les hadiths de Buraidah et d'Anas. Ces réponses peuvent être repoussées pour des raisons de piété, comme dans le hadith d'Abu Sa'id al-Khudri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15201} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15202}
+## Le plus grand nom de Dieu et la réponse
+Une supplication qui s'aligne avec le Plus Grand Nom d'Allah est répondue, comme en témoignent les hadiths de Buraidah et d'Anas. La réponse peut être retardée pour le bien du suppliant, comme dans le hadith d'Abu Sa'id al-Khudri. {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15201} {cite:fiqh-mawsua-kuwaitiyya-noor-v3 p.15202}

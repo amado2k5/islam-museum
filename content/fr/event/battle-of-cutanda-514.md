@@ -2,13 +2,17 @@
 id: event/battle-of-cutanda-514
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/event/battle-of-cutanda-514.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/event/battle-of-cutanda-514.md}
 ---
 ## Vue d'ensemble
-Al-Maqri mentionne la bataille de Kotanda en 514 H. Kotanda se trouve dans la région de Dorca, sur le territoire de Saragosse, à la frontière supérieure. Les musulmans furent vaincus. {cite:nafh-tib-maqqari p.465}
+Al-Maqqari mentionne la bataille de Cutanda et la place sous 514 H. {cite:nafh-tib-maqqari p.465} Cutanda, également prononcé Qutanda avec un qaf, appartient au district de Daroca dans la province de Saragosse, dans la Haute Marche. {cite:nafh-tib-maqqari PDF pp. 464-465} La défaite est tombée sur les musulmans. {cite:nafh-tib-maqqari p.465}
 
-## Inconvénients
-Environ vingt mille volontaires moururent, et aucun soldat régulier ne fut tué. Les musulmans étaient sous le commandement du prince Ibrahim ibn Yusuf ibn Tashfin. Parmi les disparus figuraient [[person/al-sadafi|Abu Ali al-Sadafi]], qui est sorti pour les attaquer. {cite:nafh-tib-maqqari p.465}
+## Les pertes
+Environ vingt mille volontaires y furent tués, et aucun des soldats réguliers. {cite:nafh-tib-maqqari p.465} {cite:nafh-tib-maqqari PDF pp. 464-465} Les musulmans étaient sous la direction de l'émir Ibrahim ibn Yusuf ibn Tashfin, au nom duquel al-Fath ibn Khaqan composa son Qala'id al-'Iqyan. {cite:nafh-tib-maqqari PDF pp. 464-465} Parmi les personnes présentes se trouvaient le cheikh [[person/al-sadafi|Abu Ali al-Sadafi]] et son pair en mérite, Abu Abd Allah ibn al-Farra ; tous deux sortirent en raids et furent parmi les disparus. {cite:nafh-tib-maqqari p.465} {cite:nafh-tib-maqqari PDF pp. 464-465}
 
-Certains disent que l'armée s'est repliée à Valence, et le juge [[person/abu-bakr-ibn-al-arabi-qadi|Abu Bakr ibn al-Arabi]] Il était là. Lorsqu'on lui a demandé comment il était en état, il a répondu avec le célèbre proverbe marocain selon lequel il avait tout perdu. {cite:nafh-tib-maqqari p.465}
+## Ce qui a été dit ensuite
+Plus d'un rapport indique que l'armée s'est retirée en déroute vers Valence, et que le juge [[person/abu-bakr-ibn-al-arabi-qadi|Abu Bakr ibn al-Arabi]] était présent. Interrogé sur son état en s'échappant, il répondit : l'état de celui qui a laissé derrière lui à la fois sa robe de cadeau et son manteau. C'est un proverbe connu parmi les Maghribis, dit de quelqu'un qui a perdu ses vêtements et ses tentes, signifiant qu'il a perdu tout ce qu'il avait. {cite:nafh-tib-maqqari p.465} {cite:nafh-tib-maqqari PDF pp. 464-465}
+
+## Une note
+Ce passage figure dans la discussion d'al-Maqqari sur les événements à Valence, et il affirme que la bataille a eu lieu quelque temps avant la date de prise de Valence. Dans une note, l'éditeur fait référence au Mu'jam des compagnons d'al-Sadafi et au Mu'jam de Yaqut sous Qutanda. {cite:nafh-tib-maqqari PDF pp. 464-465}

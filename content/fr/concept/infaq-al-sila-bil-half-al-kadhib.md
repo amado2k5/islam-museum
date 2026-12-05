@@ -2,12 +2,12 @@
 id: concept/infaq-al-sila-bil-half-al-kadhib
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/infaq-al-sila-bil-half-al-kadhib.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/infaq-al-sila-bil-half-al-kadhib.md}
 ---
 
 ## Résumé
-La carte considère que la promotion de ses produits sous faux serment est l'un des grands péchés et montre qu'il y a un profit dans l'article parce qu'elle sait que l'article n'est pas inclus.
+La carte considère la promotion par le marchand de ses marchandises par faux serment parmi les grands péchés et lui montre qu'il y a des avantages à ses biens en sachant qu'ils n'y sont pas.
 
 ## Dans l'Encyclopédie du contenu islamique
-La carte indique que promouvoir ses marchandises par parjure est courant dans de nombreux marchés musulmans et constitue l'un des grands péchés, ainsi qu'un avertissement contre cela. Cette carte définit un marchand comme jurant qu'il y a un profit dans ses biens en sachant que les biens n'y sont pas ou défectueux, et qu'il est conscient du défaut. {cite:islamenc 114/22539}
+La carte mentionne que la promotion par le marchand de ses marchandises par un faux serment est courante dans de nombreux marchés musulmans et fait partie des grands péchés, et elle sert d'avertissement contre lui. Elle définit le marchand comme jurant qu'il y a des avantages à ses biens en sachant qu'ils n'y sont pas ou qu'ils n'y ont pas de défauts, et qu'il en est conscient. {cite:islamenc 114/22539}

@@ -2,15 +2,15 @@
 id: concept/ushnan
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/ushnan.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/ushnan.md}
 ---
 
 ## Nature et sélection
-Son type : blanc, appelé excréments d'église ; le plus tranchant est vert {cite:canon-ibn-sina-print-v1 p.361}.
+Ses types : blanc, appelé bouse de moineau ; le plus tranchant est vert {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## Tempérament et actions
-Netoyage, nettoyage et déverrouillage {cite:canon-ibn-sina-print-v1 p.361}.
+Nettoie, nettoie et déverrouille {cite:canon-ibn-sina-print-v1 p.361}.
 
 ## Utilisations par l'orgue
-Organes excrétaux : un poids mesuré réduit la difficulté à uriner. Le livre indique que de plus grandes quantités expulsent les fœtus, vivants comme morts, et provoquent les règles, avec des mesures préventives ; il s'agit d'une liste de livres, pas de recommandations. Il aide également à traiter les types de pertes d'eau {cite:canon-ibn-sina-print-v1 p.361}. Poisons : Ce livre affirme que la plupart de ces poisons sont des poisons mortels, et que la fumée verte repousse les parasites. {cite:canon-ibn-sina-print-v1 p.361}.
+Organes excrétaux : un petit poids mesuré réduit la difficulté à uriner. Le livre indique qu'une plus grande quantité expulse le fœtus, vivant ou mort, et provoque les règles, avec des mesures de précaution ; il s'agit de la liste du livre, pas d'une recommandation. Cela aide également à réduire le type de perte d'eau {cite:canon-ibn-sina-print-v1 p.361}. Poisons : Le livre indique qu'une grande quantité d'entre eux est un poison mortel, et que la fumée verte chasse les nuisibles. {cite:canon-ibn-sina-print-v1 p.361}.

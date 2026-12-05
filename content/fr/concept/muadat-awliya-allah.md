@@ -2,12 +2,12 @@
 id: concept/muadat-awliya-allah
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/muadat-awliya-allah.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/muadat-awliya-allah.md}
 ---
 
 ## Résumé
-La carte considère l'inimitié envers les amis de Dieu et leur faire du mal comme l'un des grands péchés : Dieu menace le coupable de guerre et rappelle que ses amis sont des croyants justes.
+La carte considère l'hostilité envers les amis de Dieu et leur faire du mal parmi les grands péchés que Dieu menace l'acteur de guerre et rappelle que ses amis sont les croyants pieux.
 
 ## Dans l'Encyclopédie du contenu islamique
-La carte affirme que l'inimitié envers les amis d'Allah et le fait de lui faire du mal est l'un des grands péchés menacés par Allah par la guerre, et que les amis d'Allah sont de véritables croyants. {cite:islamenc 114/22519}
+La carte mentionne que l'hostilité envers les amis d'Allah et leur faire du mal comptent parmi les grands péchés qu'Allah menace de commettre par la guerre, et que les amis d'Allah sont les croyants pieux. {cite:islamenc 114/22519}
