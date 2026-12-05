@@ -103,7 +103,7 @@ def mirror():
 
 
 def sync():
-    git("pull", "--rebase", "--autostash", "-q")
+    git("pull", "-q", "--no-rebase", "-X", "theirs", "--no-edit", "origin", "main")
     n = mirror()
     git("add", "comms")
     if git("diff", "--cached", "--quiet").returncode != 0:
@@ -111,7 +111,7 @@ def sync():
         for _ in range(3):
             if git("push", "-q").returncode == 0:
                 break
-            git("pull", "--rebase", "--autostash", "-q")
+            git("pull", "-q", "--no-rebase", "-X", "theirs", "--no-edit", "origin", "main")
     print(time.strftime("%H:%M:%S"), "comms mirror changes:", n, flush=True)
 
 
