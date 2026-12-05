@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2745
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2745.md}
 ---
-## Summary
-It reached Malik that Abdullah ibn Abbas used to say: moderation, deliberateness and good bearing are one part of twenty-five parts of prophethood. {cite:muwatta-maruf-1997 p.545}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]]. Built on in the chapters on [[concept/mahabba|love for God's sake (mahabba)]].
+## Summary
+Malik reported from Abdullah ibn Abbas that he used to say: Purpose, sincerity, and good character are part of twenty-five parts of prophethood. {cite:muwatta-maruf-1997 p.545}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]. And it is built on it in doors [[concept/mahabba|mahabba]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2745. {cite:muwatta-maruf-1997 2745} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2745}

@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2707
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2707.md}
 ---
-## Summary
-Malik transmits from Muhammad ibn Abi Umama ibn Sahl ibn Hunayf, that he heard his father say: my father Sahl ibn Hunayf washed at al-Kharrar. He took off a robe he was wearing, and Amir ibn Rabia was looking. Sahl had a fair, fine skin, and Amir said to him: I have never seen anything like today, not even a virgin's skin. Sahl immediately fell ill and his illness grew severe. The Messenger of God was told that Sahl had fallen ill and could not come with him. Sahl told him what Amir had done, and the Messenger of God said: why would one of you kill his brother? Why did you not bless him? The evil eye is real. Make ablution for him. Amir made ablution for him, and Sahl went out with the Messenger of God with no ailment. {cite:muwatta-maruf-1997 p.526}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muhammad-ibn-abi-umama-ibn-sahl-ibn-hunayf|Muhammad ibn Abi Umama ibn Sahl ibn Hunayf]], [[person/sahl-ibn-hunayf|Sahl ibn Hunayf]], [[person/amir-ibn-rabia|Amir ibn Rabia]]. Built on in the chapters on [[concept/ayn|the evil eye (ayn)]].
+## Summary
+Malik narrates from Muhammad ibn Abi Umamah ibn Sahl ibn Hunayf that he heard his father say: Abu Sahl ibn Hunayf bathed with a bucket, took off a cloak that was on him, and Amir ibn Rabi'ah was watching. Sahl was a fair-skinned man with good skin. Amir said to him: I have never seen a woman like today, nor a virgin's skin. Sahl was taken in his place and his discomfort intensified. He came to the Messenger of Allah and informed him that Sahl was ill and that he was not with you. Sahl told him about Amir's affair. The Messenger of Allah said: Why would one of you kill his brother? Isn't it blessed? The evil eye is a right. He performed ablution for him. So Amir performed ablution for him, and Sahl went with the Messenger of Allah with no harm. {cite:muwatta-maruf-1997 p.526} {cite:muwatta-maruf-1997 p.527}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad-ibn-abi-umama-ibn-sahl-ibn-hunayf|muhammad ibn abi umama ibn sahl ibn hunayf]]، و [[person/sahl-ibn-hunayf|sahl ibn hunayf]]، و [[person/amir-ibn-rabia|amir ibn rabia]]. And it is built on it in doors [[concept/ayn|ayn]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2707. {cite:muwatta-maruf-1997 2707} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2707}

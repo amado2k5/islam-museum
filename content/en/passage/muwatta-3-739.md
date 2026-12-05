@@ -2,10 +2,15 @@
 id: passage/muwatta-3-739
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-739.md}
 ---
-## Summary
-A saying of Malik closing the chapter: whoever sells the root of his orchard or land while it carries crop or fruit that has not yet ripened, its zakat falls on the buyer; if it has ripened and its sale is due, the zakat on the fruit or crop falls on the seller, unless the seller stipulates otherwise. The editor records the variants between copies. {cite:muwatta-maruf-1997 p.368}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/zakat|zakat]].
+## Summary
+A statement from an owner concluding the chapter: Whoever sells the original part of his wall or land, including crops or fruits whose suitability is not apparent, zakat on that is on the buyer. If it is pleasant and the sale is permissible, zakat on that fruit or crop is on the seller, unless the seller stipulates it on the buyer. The verifier establishes the differences in abrogation. {cite:muwatta-maruf-1997 p.368}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/zakat|Zakat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in his records is 739. {cite:muwatta-maruf-1997 739} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 739}

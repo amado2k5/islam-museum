@@ -2,10 +2,15 @@
 id: passage/muwatta-3-672
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-672.md}
 ---
-## Summary
-A saying of Malik: the matter on which there is no dispute among us, and on which the scholars have said that the buried treasure is only a hoard found from the buried treasure of the Jahiliyya, when it was not sought with money, and no expense or great work or effort was made for it. As for what was sought with money and great work was made for it, found once and missed once, it is not buried treasure. The editor notes that Abu Musab transmitted it from Malik. {cite:muwatta-maruf-1997 p.340}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/rikaz|buried treasure (rikaz)]] and [[concept/khums|one-fifth (khums)]].
+## Summary
+Malik's statement: The matter on which there is no disagreement among us, and what scholars have heard say is that a 'rakaz' is only a burial that exists from the pre-Islamic burial unless it was requested for money and did not require expenses, nor major work, nor supplies. As for what was requested with money and a major deed was made once, and one time erred, it is not considered a 'rakaz'. The researcher mentions that he narrated it from Malik Abu Mus'ab. {cite:muwatta-maruf-1997 p.340}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/rikaz|rikaz]]، و [[concept/khums|khums]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 672. {cite:muwatta-maruf-1997 672} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 672}

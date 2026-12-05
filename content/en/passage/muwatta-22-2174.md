@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2174
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2174.md}
 ---
-## Summary
-Malik transmits from Amr ibn Yahya al-Mazini, from his father, that he said: there was in the orchard of his grandfather a water channel belonging to Abd al-Rahman ibn Awf. Abd al-Rahman wanted to move it to one side of the orchard, nearer to his land. The orchard's owner refused him. Abd al-Rahman spoke with Umar ibn al-Khattab about it, and Umar judged for Abd al-Rahman that he may move it. {cite:muwatta-maruf-1997 p.291}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/amr-ibn-yahya-al-mazini|Amr ibn Yahya al-Mazini]], [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[concept/qada|judgment (qada)]].
+## Summary
+Malik narrates from Amr ibn Yahya al-Mazni from his father that he said: There was a spring in his grandfather's wall belonging to Abd al-Rahman ibn Awf, so Abd al-Rahman wanted to turn it into a part of the wall closer to his land, but the owner of the wall prevented him. Abd al-Rahman ibn Awf spoke to Umar ibn al-Khattab about this, and Abd al-Rahman ruled to transfer it. {cite:muwatta-maruf-1997 p.291}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/amr-ibn-yahya-al-mazini|amr ibn yahya al mazini]]، و [[person/abd-al-rahman-ibn-awf|Abd al-Rahman ibn Awf]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[concept/qada|qada]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2174. {cite:muwatta-maruf-1997 2174} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2174}

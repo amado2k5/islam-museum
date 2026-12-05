@@ -2,10 +2,15 @@
 id: passage/muwatta-3-710
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-710.md}
 ---
-## Summary
-A saying of Malik: associates in camels are like associates in sheep: they are gathered together for charity if each has what charity is due on, citing the Prophet's word that there is no charity on fewer than five camels, and Umar ibn al-Khattab's letter: for grazing sheep, when they reach forty, one sheep. Malik said: this is the most beloved to me of what I have heard. {cite:muwatta-maruf-1997 p.355}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muhammad|Muhammad]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[practice/zakat|zakat]] and [[concept/nisab|minimum threshold (nisab)]].
+## Summary
+Malik's statement: The two mixtures in camels are like the two mixtures in sheep; they are combined in charity if each has what is obligatory for charity. He supports the Prophet's statement that there is no charity for less than five camels, and the saying of Umar ibn al-Khattab: 'And in the case of sheep when they reach forty sheep.' Malik says: This is the most beloved thing I have heard about this. The verifier mentions that Malik's statement was narrated from him by Abu Mus'ab. {cite:muwatta-maruf-1997 p.355} {cite:muwatta-maruf-1997 p.356}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad|Mohammed]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[practice/zakat|Zakat]]، و [[concept/nisab|nisab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 710. {cite:muwatta-maruf-1997 710} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 710}

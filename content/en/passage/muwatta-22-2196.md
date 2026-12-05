@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2196
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2196.md}
 ---
-## Summary
-Yahya said: I heard Malik say: the agreed practice among us is that when a gift has changed in the hands of the recipient, for a return, by increase or decrease, the recipient must give its owner its value on the day he took it. {cite:muwatta-maruf-1997 p.301}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-yahya-al-laythi|Yahya ibn Yahya al-Laythi]], [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/hiba|gift (hiba)]].
+## Summary
+Yahya said: I heard Malik say: The matter agreed upon by us is that if a gift changes with the donor for the reward, whether increase or decrease, then the giver must give its owner its value on the day it is received. {cite:muwatta-maruf-1997 p.301}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-yahya-al-laythi|Yahya bin Yahya al-Laithi]]، و [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/hiba|hiba]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2196. {cite:muwatta-maruf-1997 2196} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2196}

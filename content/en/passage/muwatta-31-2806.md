@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2806
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2806.md}
 ---
-## Summary
-It reached Malik that Abu Hurayra said the Prophet said: the slave has a right to his food and clothing in a fitting manner, and is not burdened with work beyond what he can bear. {cite:muwatta-maruf-1997 p.576}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-hurayra|Abu Hurayra]].
+## Summary
+Malik reported that Abu Huraira said: The Messenger of Allah said: The slave has his food and clothing in kindness, and he is only responsible for what he can bear. {cite:muwatta-maruf-1997 p.576}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-hurayra|Abu Huraira]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2806. {cite:muwatta-maruf-1997 2806} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2806}

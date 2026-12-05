@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2672
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2672.md}
 ---
-## Summary
-Malik transmits from Abu al-Zinad, from al-A'raj, from Abu Hurayra, that the Messenger of God said: the needy one is not this wanderer who goes round the people, who is turned away with one morsel or two, one date or two. They said: then who is the needy, Messenger of God? He said: the one who finds no sufficiency to make him independent, nor is he noticed so that charity is given him, nor does he stand and ask people. {cite:muwatta-maruf-1997 p.510}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-al-zinad|Abd Allah ibn Dhakwan, Abu al-Zinad]], [[person/al-araj|al-A'raj]], [[person/abu-hurayra|Abu Hurayra]]. Built on in the chapters on [[concept/miskin|the needy (miskin)]].
+## Summary
+Malik narrates from Abu Al-Zinad from Al-Araj from Abu Huraira that the Messenger of Allah said: The poor person is not in this circumambulation that he performs among people, so a morsel and two morsels return, a date and a two date. They said: So what is the poor person, O Messenger of Allah? He said: The one who does not find wealth to enrich him, who does not pay attention to him so he gives charity on him, and who does not stand and ask people. {cite:muwatta-maruf-1997 p.510}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]، و [[person/al-araj|al araj]]، و [[person/abu-hurayra|Abu Huraira]]. And it is built on it in doors [[concept/miskin|miskin]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2672. {cite:muwatta-maruf-1997 2672} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2672}

@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2850
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2850.md}
 ---
-## Summary
-Malik transmits from Ibn Shihab, from Ata ibn Yazid al-Laythi, from Abu Said al-Khudri, that some of the Ansar asked the Messenger of God and he gave them; they asked again and he gave them, until what he had was used up. He said: whatever good I have, I will not withhold from you; whoever seeks to be chaste, God keeps him chaste; whoever seeks sufficiency, God makes him sufficient; whoever seeks patience, God gives him patience; and no one has been given a gift better and more abundant than patience. {cite:muwatta-maruf-1997 p.597}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/muhammad-ibn-shihab-al-zuhri|Ibn Shihab al-Zuhri]], [[person/ata-ibn-yazid-al-laythi|Ata ibn Yazid al-Laythi]], [[person/abu-said-al-khudri|Abu Said al-Khudri]].
+## Summary
+Malik narrates from Ibn Shihab, from Ata ibn Yazid al-Laythi, from Abu Sa'id al-Khudri, that some people from the Ansar asked the Messenger of Allah, and he gave them, then they asked him and he gave them until what he had was exhausted. He said: Whatever good I have, I will not withhold it from you. Whoever is abstaining, Allah will grant him comfort, whoever is self-sufficient, Allah will make him prosperous, and whoever is patient, Allah will grant him patience. Whatever I give anyone a gift is better and more extensive than patience. {cite:muwatta-maruf-1997 p.597}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[person/ata-ibn-yazid-al-laythi|ata ibn yazid al laythi]]، و [[person/abu-said-al-khudri|Abu Saeed Al-Khudri]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 2850. {cite:muwatta-maruf-1997 2850} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2850}

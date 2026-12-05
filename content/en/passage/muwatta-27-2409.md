@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2409
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2409.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said, from Amra bint Abd al-Rahman, from Aisha, that she said: it has not been long for me, and I have not forgotten: the cutting is for a quarter of a dinar or more. The editor notes that the report is connected in the two Sahihs from al-Zuhri. {cite:muwatta-maruf-1997 p.395}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/aisha|Aisha bint Abi Bakr]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said al-Ansari]]. Built on in the chapters on [[concept/qat-al-yad|amputation of the hand (qat al-yad)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from Umrah bint Abd al-Rahman from Aisha that she said: As long as I have not forgotten, the cut is for a quarter of a dinar and above. The verifier mentions that the hadith is a Musnad in the two Sahihs from the narration of al-Zuhri. {cite:muwatta-maruf-1997 p.395}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. And it is built on it in doors [[concept/qat-al-yad|qat al yad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2409. {cite:muwatta-maruf-1997 2409} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2409}

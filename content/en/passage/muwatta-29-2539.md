@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2539
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2539.md}
 ---
-## Summary
-Yahya transmits from Malik, from Yahya ibn Said, from Urwa ibn al-Zubayr, that a man of the Ansar called Uhayha ibn al-Julah had a young paternal uncle, younger than Uhayha, who was with his maternal relatives. Uhayha took him and killed him. His maternal relatives argued that they had cared for him until he grew up, but the claim of the uncle prevailed over them. Urwa said: for that reason, a killer does not inherit from the one he killed. {cite:muwatta-maruf-1997 p.440}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said al-Ansari]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/uhayha-ibn-al-julah|Uhayha ibn al-Julah]]. Built on in the chapters on [[concept/aqila|kin liable for blood-money (aqila)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from Urwah ibn al-Zubayr that a man from the Ansar named Uhayha ibn al-Jallah had a younger uncle who was younger than Uhayha, and he was with his maternal uncles. Ahiha took him and killed him. His maternal uncles argued that they supported him until he grew up, and the uncle's right prevailed over them. Urwah said: Therefore, a killer does not inherit from one who is killed. {cite:muwatta-maruf-1997 p.440}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/uhayha-ibn-al-julah|Ahiha bin Al-Jallah]]. And it is built on it in doors [[concept/aqila|aqila]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 2539. {cite:muwatta-maruf-1997 2539} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2539}

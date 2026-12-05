@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2739
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2739.md}
 ---
-## Summary
-Malik transmits from Suhayl ibn Abi Salih, from his father, from Abu Hurayra, that a man of Aslam said: I did not sleep this night. The Messenger of God said: why? He said: a scorpion stung me. The Messenger of God said: if you had said when you reached evening: I seek refuge in the perfect words of God from the evil of what He created, it would not have harmed you. {cite:muwatta-maruf-1997 p.541}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/suhayl-ibn-abi-salih|Suhayl ibn Abi Salih]], [[person/abu-hurayra|Abu Hurayra]]. Built on in the chapters on [[concept/ruqya|incantation (ruqya)]].
+## Summary
+Malik narrates from Suhail ibn Abi Salih from his father from Abu Huraira that a man from Aslam said: I did not sleep tonight. The Messenger of Allah said to him: From what? He said: I was stung by a scorpion. The Messenger of Allah said: If you had said at night: I seek refuge in the perfect words of Allah from the evil of what He created, it would not harm you. {cite:muwatta-maruf-1997 p.541}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/suhayl-ibn-abi-salih|suhayl ibn abi salih]]، و [[person/abu-hurayra|Abu Huraira]]. And it is built on it in doors [[concept/ruqya|ruqya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2739. {cite:muwatta-maruf-1997 2739} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2739}

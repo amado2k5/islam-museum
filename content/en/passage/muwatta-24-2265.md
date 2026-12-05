@@ -2,10 +2,15 @@
 id: passage/muwatta-24-2265
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-24-2265.md}
 ---
-## Summary
-Malik transmits from Hisham ibn Urwa, from his father, from Aisha, the story of Barira, who sought Aisha's help with the money of her contract of manumission. Her people made the clientage a condition for themselves. The Prophet ordered Aisha to buy her and free her and stipulate clientage for them, because clientage belongs to the one who frees. Then the Prophet disapproved of conditions not in God's book, and made clear that every condition that contradicts God's book is void, however many there are. {cite:muwatta-maruf-1997 p.334}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-24-itq|the Muwatta, Book of Manumission and Clientage]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/hisham-ibn-urwa|Hisham ibn Urwa]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/aisha|Aisha bint Abi Bakr]]. Built on in the chapters on [[concept/kitaba|contract of manumission (kitaba)]] and [[concept/wala|clientage (wala)]].
+## Summary
+Malik narrates from Hisham ibn Urwah from his father the story of Barirah who sought Aisha's help in funding her writing, so her family stipulated loyalty to them. The Prophet ordered Aisha to buy her, free her, and condition loyalty for them, because loyalty is for the one who frees her. Then the Prophet denied the conditions not found in the Book of Allah and explained that any condition that contradicts the Book of Allah is invalid, even if it is many. {cite:muwatta-maruf-1997 p.334} {cite:muwatta-maruf-1997 p.335}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-24-itq|Al-Muwatta, Book of Emancipation and Loyalty]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/aisha|Aisha bint Abi Bakr]]. And it is built on it in doors [[concept/kitaba|kitaba]]، و [[concept/wala|wala]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2265. {cite:muwatta-maruf-1997 2265} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2265}

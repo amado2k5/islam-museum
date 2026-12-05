@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2694
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2694.md}
 ---
-## Summary
-Yahya ibn Said narrated to Malik that Umar ibn al-Khattab used to eat bread with ghee. He invited a man from the desert who began to eat, following each morsel with the dregs of the dish. Umar said: as if you were deprived? The man said: by God, I have not eaten ghee, nor seen anyone eating with it, for so many years. Umar said: I will not eat ghee until people live as they first lived. {cite:muwatta-maruf-1997 p.521}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said ibn Qays al-Ansari]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[concept/taam|food (taam)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id that Umar ibn Al-Khattab used to eat bread with ghee, so he called a man from the desert who started eating and chasing the morsel and the food was damaged. Umar said: Are you desolate? He said: By Allah, I have never eaten ghee or seen any food with it since such and such. Umar said: I will not eat ghee until people live from the very beginning. {cite:muwatta-maruf-1997 p.521} {cite:muwatta-maruf-1997 p.522}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[concept/taam|taam]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2694. {cite:muwatta-maruf-1997 2694} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2694}

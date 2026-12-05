@@ -2,10 +2,15 @@
 id: passage/muwatta-31-2712
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-31-2712.md}
 ---
-## Summary
-Malik transmits from Yazid ibn Khusayfa, from Urwa ibn al-Zubayr, that he heard Aisha say: the Messenger of God said: no believer is struck by a misfortune, even a thorn, except that he is cleansed by it or his sins are expiated by it. Yazid does not know which of the two Urwa said. {cite:muwatta-maruf-1997 p.529}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-31-jami|the Muwatta, Book of Comprehensive Matters (al-Jami)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yazid-ibn-khusayfa|Yazid ibn Khusayfa]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]], [[person/aisha|Aisha bint Abi Bakr]]. Built on in the chapters on [[concept/maradh|illness (maradh)]].
+## Summary
+Malik narrates from Yazid ibn Khusayfah from Urwah ibn al-Zubayr that he heard Aisha say: The Messenger of Allah said: A believer does not suffer from a calamity, not even a thorn, except that he cuts it or expiates from his sins. Yazid does not know which of the two was said by Urwah. {cite:muwatta-maruf-1997 p.529}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yazid-ibn-khusayfa|yazid ibn khusayfa]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/aisha|Aisha bint Abi Bakr]]. And it is built on it in doors [[concept/maradh|maradh]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2712. {cite:muwatta-maruf-1997 2712} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2712}

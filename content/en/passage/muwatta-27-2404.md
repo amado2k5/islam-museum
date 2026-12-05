@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2404
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2404.md}
 ---
-## Summary
-Malik said of a man who has intercourse with his son's or daughter's slave-girl: the prescribed punishment is averted from him, and the slave-girl is valued against him, whether she became pregnant or not. {cite:muwatta-maruf-1997 p.393}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/hadd|prescribed punishment (hadd)]].
+## Summary
+Malik said regarding a man who pays the slave girl of his son or daughter: he is protected from the punishment, and the slave girl, whether pregnant or not, is to be taken care of. {cite:muwatta-maruf-1997 p.393}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/hadd|hadd]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2404. {cite:muwatta-maruf-1997 2404} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2404}

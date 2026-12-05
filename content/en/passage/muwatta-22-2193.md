@@ -2,10 +2,15 @@
 id: passage/muwatta-22-2193
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-22-2193.md}
 ---
-## Summary
-Malik said: whoever gives a gift and then the recipient refuses it, and the one who was given it brings a witness who testifies that he gave it, whether goods, gold, silver or an animal, the recipient swears with his witness. If the recipient refuses to swear, the giver swears. If he also refuses to swear, he pays the recipient what he claims against him, if he has one witness; if he has no witness, he has nothing. {cite:muwatta-maruf-1997 p.300}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-22-aqdiya|the Muwatta, Book of Judgments]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/hiba|gift (hiba)]] and [[concept/shahada|testimony (shahada)]].
+## Summary
+Malik said: Whoever gives a gift and then repudiates the one who gave it, and the one who gave it comes with a witness who testifies to him that he gave it—whether an honor, gold, paper, or animal—swears by the one who gave it along with the testimony of his witness. If the one who was given refuses to swear, the giver swears. And if he also refuses to swear, he must give the given what he claimed to be the one who has one witness. If he has no witness, then he has nothing. {cite:muwatta-maruf-1997 p.300}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-22-aqdiya|Al-Muwatta', Book of Judicial Matters]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/hiba|hiba]]، و [[concept/shahada|The two certificates]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 2193. {cite:muwatta-maruf-1997 2193} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2193}

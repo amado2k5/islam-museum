@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2411
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2411.md}
 ---
-## Summary
-Malik said: the most beloved amount to me for which cutting is due is three dirhams, whether the exchange rises or falls, because the Prophet cut off a hand for a shield whose value was three dirhams, and Uthman cut off a hand for a citron valued at three dirhams. This is the most beloved of what he has heard on the matter. {cite:muwatta-maruf-1997 p.396}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/qat-al-yad|amputation of the hand (qat al-yad)]].
+## Summary
+Malik said: I prefer what is required to be cut to three dirhams, even if the amount increases or decreases, because the Prophet cut in a majn worth three dirhams, and that Uthman cut in a camel, which is worth three dirhams. This is the most beloved thing he heard about that. {cite:muwatta-maruf-1997 p.396}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/qat-al-yad|qat al yad]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2411. {cite:muwatta-maruf-1997 2411} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2411}

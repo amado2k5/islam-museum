@@ -2,10 +2,15 @@
 id: passage/muwatta-29-2536
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-29-2536.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said, from Amr ibn Shuayb, that a man of Banu Mudlij called Qatada struck his son with a sword and hit his leg; he bled from the wound and died. Suraqa ibn Jusham came to Umar ibn al-Khattab and mentioned it. Umar said: count out one hundred and twenty camels at the water of Qudayd until I come to you. When he came, he took thirty four-year-old camels, thirty five-year-old camels and forty pregnant camels, and then said: where is the brother of the dead man? He said: here I am. He said: take them, for the Messenger said: the killer has no share. {cite:muwatta-maruf-1997 p.438}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-29-uqul|the Muwatta, Book of Blood-Money (uqul)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said al-Ansari]], [[person/amr-ibn-shuayb|Amr ibn Shuayb]], [[person/qatada-al-mudlaji|Qatada al-Mudlaji]], [[person/suraqa-ibn-jushum|Suraqa ibn Jushum]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[concept/diya|blood-money (diya)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from Amr ibn Shu'ayb that a man from Banu Mudalij named Qatadah cut his son with a sword, struck his leg, and he bleed from his wound and died. Saraqa ibn Ja'tam came to Umar ibn Al-Khattab and mentioned this to him. Umar said to him: Count one hundred and twenty camels on the water of Qadeed until I come to you. When he arrived, he took thirty hooves, thirty saddles, and forty cavalry, then said: Where is the brother of the slain? He said: Here I am. He said: Take them, for the Messenger of Allah said: There is nothing for a killer. {cite:muwatta-maruf-1997 p.438} {cite:muwatta-maruf-1997 p.439}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Book of Minds]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/amr-ibn-shuayb|amr ibn shuayb]]، و [[person/qatada-al-mudlaji|qatada al mudlaji]]، و [[person/suraqa-ibn-jushum|suraqa ibn jushum]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[concept/diya|diya]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2536. {cite:muwatta-maruf-1997 2536} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2536}

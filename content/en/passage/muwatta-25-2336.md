@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2336
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-25-2336.md}
 ---
-## Summary
-Malik said: when people are all in one contract, their master may not free one of them without the consent and agreement of his companions in the contract, even if they are young; their consent is not nothing, and that is not lawful against them. A man may work for all of them and pay their contract, then the master goes to the one who paid for them and frees him, and that is an inability for those who remain. Malik mentioned that harm must be removed, and this is greater harm. {cite:muwatta-maruf-1997 p.363}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-25-mukatab|the Muwatta, Book of the Contract of Manumission (mukatab)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/mukatab|contract of manumission (mukatab)]].
+## Summary
+Malik said: If all the people are in the same writing, their master does not free any of them without the conspiracy and consent of his companions who are with him in the writing, even if they are minors; then conspiracy against them is nothing, and it is not permissible for them to do so. Sometimes a man seeks to control all the people and performs their deeds, but the master turns to someone who performs on their behalf and frees him, which would be a loss for those who remain. Malik mentioned denying harm, which is the most severe harm. {cite:muwatta-maruf-1997 p.363}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-25-mukatab|Al-Muwatta, Book of Offices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/mukatab|mukatab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 2336. {cite:muwatta-maruf-1997 2336} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2336}

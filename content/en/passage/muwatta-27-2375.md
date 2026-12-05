@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2375
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2375.md}
 ---
-## Summary
-Malik transmits from Yahya ibn Said, from Said ibn al-Musayyab, that a man from Aslam came to Abu Bakr and told him that a man had committed adultery. Abu Bakr ordered him to repent and conceal it. His conscience would not rest, so he went to Umar and said the same to him. Then he went to the Prophet, who turned away from him three times. When he insisted, the Prophet sent to his family and asked them: is he sick, or is there madness in him? They said: he is healthy. He asked: is she a virgin or previously married? They said: previously married. The Prophet ordered him stoned. {cite:muwatta-maruf-1997 p.380}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/yahya-ibn-said-al-ansari|Yahya ibn Said al-Ansari]], [[person/said-ibn-al-musayyab|Said ibn al-Musayyab]], [[person/abu-bakr|Abu Bakr al-Siddiq]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]]. Built on in the chapters on [[concept/rajm|stoning (rajm)]].
+## Summary
+Malik narrates from Yahya ibn Sa'id from Sa'id ibn al-Musayyib that a man from Islam came to Abu Bakr and told him that a man had committed adultery. He ordered him to repent and conceal himself, but he did not reconcile until he came to Umar and said the same to him. Then he came to the Prophet and turned away from him three times, until when he was too much for him, he sent to his family and asked them: Should I complain or will he be granted Paradise? They said: That is true. He said: Early or Thayb? They said: Thayb, so he ordered him to be stoned. {cite:muwatta-maruf-1997 p.380} {cite:muwatta-maruf-1997 p.381}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/abu-bakr|Abu Bakr al-Siddiq]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]. And it is built on it in doors [[concept/rajm|rajm]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2375. {cite:muwatta-maruf-1997 2375} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2375}

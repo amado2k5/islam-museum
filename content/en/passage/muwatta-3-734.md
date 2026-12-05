@@ -2,10 +2,15 @@
 id: passage/muwatta-3-734
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-3-734.md}
 ---
-## Summary
-A saying of Malik: the grains on which zakat is due are wheat, barley, spelt, maize, millet, rice, lentils, chickpeas, black-eyed peas, sesame, and the like that become food; zakat is taken from all of them after they are harvested and become grain. People are trusted in this, and what they give is accepted from them. The editor clarifies that spelt is a grain of the barley type without husk and sesame is sesame in its husk. {cite:muwatta-maruf-1997 p.367}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-03-zakat|the Muwatta, Book of Zakat]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/zakat|zakat]].
+## Summary
+Malik's statement: The grains on which zakat is due are wheat, barley, barley, salt, corn, millet, rice, lentils, jilban, cowpeas, sesame seeds, and similar grains that become food. Zakat is taken from all of them after they are harvested and become grains, and people are accepted for what they have paid. The verifier clarifies that the salt is a type of barley grain without a husk, and the sesame seed is in its husk, and it is mentioned that he narrated it from Malik Abu Mus'ab. {cite:muwatta-maruf-1997 p.367}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Book of Zakat]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/zakat|Zakat]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in his records 734. {cite:muwatta-maruf-1997 734} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 734}

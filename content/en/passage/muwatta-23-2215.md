@@ -2,10 +2,15 @@
 id: passage/muwatta-23-2215
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-23-2215.md}
 ---
-## Summary
-Malik says: the agreed practice among us is that when a testator makes a bequest in health or illness, which includes freeing some of his slaves or other things, he may change whatever he wishes, and do with it what he likes until he dies. If he wishes to drop or alter that bequest, he may, unless he has made a slave a conditional freedman (mudabbar); if he has, there is no way to change what he made conditional. If the testator could not change his bequest or the manumission it mentions, every testator would have tied up his property in a bequest of manumission and the like. The agreed practice among us, on which there is no dispute, is that he may change from it what he wishes, except conditional manumission. {cite:muwatta-maruf-1997 p.309}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-23-wasiyya|the Muwatta, Book of Bequests]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/wasiyya|bequest (wasiyya)]] and [[concept/tadbir|conditional manumission (tadbir)]].
+## Summary
+Malik said: The matter agreed upon by us is that if the testator makes a will during his health or illness that contains a free man, a slave or something else, he may change it as he sees fit and make whatever he wishes until he dies. If he wishes to abandon or replace that will, he does so, unless he manages to do so; if he does, there is no way to change what he intended. If the testator is unable to change his will or what is mentioned in it regarding manumission, every testator would have withheld the money he bequeathed from manuscript and others. The matter that is undisputed in our view is that he can change whatever he wishes, except for management. {cite:muwatta-maruf-1997 p.309} {cite:muwatta-maruf-1997 p.310}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-23-wasiyya|Al-Muwatta, the Book of Wills]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/wasiyya|wasiyya]]، و [[concept/tadbir|tadbir]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2215. {cite:muwatta-maruf-1997 2215} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2215}

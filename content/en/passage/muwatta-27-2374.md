@@ -2,10 +2,15 @@
 id: passage/muwatta-27-2374
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-27-2374.md}
 ---
-## Summary
-Malik transmits from Nafi, from Abdullah ibn Umar, that the Jews came to the Prophet and mentioned that a man among them and a woman had committed adultery. He asked them what they find in the Torah about stoning. They said: they are disgraced and flogged. Abdullah ibn Salam said: you are lying; it contains stoning. When they opened the Torah and one of them placed his hand over the place of stoning and lifted it, the ruling of stoning appeared in it, and the Prophet ordered that they be stoned. Ibn Umar said: I saw the man bending over the woman to shield her from the stones. Malik said: the meaning of yahna (bending) is stooping over her. {cite:muwatta-maruf-1997 p.379}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-27-hudud|the Muwatta, Book of Prescribed Punishments (hudud)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-al-madani|Nafi al-Madani]], [[person/abdullah-ibn-salam|Abdullah ibn Salam]]. Built on in the chapters on [[concept/rajm|stoning (rajm)]].
+## Summary
+Malik narrates from Nafi' from Abdullah ibn Umar that the Jews came to the Prophet mentioning that one of them and a woman were adulterers. He asked them what they found in the Torah regarding stoning, and they said: They are exposed and flogged. Abdullah ibn Salam said: You have lied; it involves stoning. When they spread the Torah and one of them placed his hand on the stoning site and raised it, the ruling of stoning became apparent. The Prophet ordered them to be stoned. Ibn Umar said: I saw the man protecting the woman from stones. Malik said: The meaning is to throw stones at her. {cite:muwatta-maruf-1997 p.379} {cite:muwatta-maruf-1997 p.380}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-27-hudud|Al-Muwatta, Book of Hudud]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-al-madani|Nafea Al-Madani]]، و [[person/abdullah-ibn-salam|Abdullah bin Salam]]. And it is built on it in doors [[concept/rajm|rajm]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 2374. {cite:muwatta-maruf-1997 2374} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2374}

@@ -2,10 +2,15 @@
 id: passage/muwatta-25-2286
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-25-2286.md}
 ---
-## Summary
-Malik said: if the contract of manumission slave dies and leaves more property than what remains owing on the contract, and he has children born during the contract or contracted with him, they inherit what remains of the property after the contract is paid off. {cite:muwatta-maruf-1997 p.343}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-25-mukatab|the Muwatta, Book of the Contract of Manumission (mukatab)]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/mukatab|contract of manumission (mukatab)]].
+## Summary
+Malik said: If the offices are destroyed and he leaves more than what remains from writing, and he has children who are born in his writing or who are written with him, they inherit what remains after completing the writing. {cite:muwatta-maruf-1997 p.343} {cite:muwatta-maruf-1997 p.344}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-25-mukatab|Al-Muwatta, Book of Offices]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/mukatab|mukatab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 2286. {cite:muwatta-maruf-1997 2286} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 2286}
