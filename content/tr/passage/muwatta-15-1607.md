@@ -2,12 +2,15 @@
 id: passage/muwatta-15-1607
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-15-1607.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-15-1607.md}
 ---
 
 ## Özet
-Malik şöyle dedi: Bir kimse karısıyla bir gün veya bir ay cinsel ilişkiye girmemeye yemin eder ve bu durumda dört aydan fazla kalırsa, bu ila' (evlilik dışı cinsel ilişki yemini) sayılmaz. Aksine, ila' ancak dört aydan fazla süreyle yemin edenler için geçerlidir. Karısıyla dört ay veya daha az süreyle cinsel ilişkiye girmemeye yemin edenlere gelince, ben ila'nın onun için geçerli olduğunu düşünmüyorum, çünkü hesap vermesi gereken süre dolduğunda yemininden kurtulur ve böyle bir erteleme söz konusu olmaz. {cite:muwatta-maruf-1997 p.67}
+Malik der ki: Ve bir gün ya da bir ay boyunca karısıyla ilişkiye girmemeye yemin eden ve dört aydan fazla kalan kişi ila' sayılmaz, ancak dört aydan fazla yemin ederse askıya alma Ila'ya uygulanır. Dört ay veya daha kısa süre karısıyla ilişkiye girmeyeceğine yemin eden kişi için ise hiçbir ağıt görmüyorum, çünkü durma zamanı geldiğinde yeminini terk etmiş olur ve vakıfa tabi değildir. {cite:muwatta-maruf-1997 p.67}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-15-talaq|El-Muvatta, Boşanma Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[concept/ila|İla]]'nın bölümlerine dayanmaktadır.
+içine girer [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Boşanma Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/ila|ila]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1607 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1607} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1607}

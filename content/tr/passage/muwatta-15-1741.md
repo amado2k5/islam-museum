@@ -2,12 +2,15 @@
 id: passage/muwatta-15-1741
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-15-1741.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-15-1741.md}
 ---
 
 ## Özet
 Malik, Ömer bin UbeydAllah'ın özgür bırakılmış adamı Ebu el-Nadr'dan, babasından Emir ibn Said ibn Abi Vakkas'tan da görevden alındığını anlatır. {cite:muwatta-maruf-1997 p.110} {cite:muwatta-maruf-1997 p.111}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-15-talaq|Boşanma Kitabı olan Muwatta'da yer]] almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]], [[person/abu-al-nadr-mawla-umar-ibn-ubaydallah|Abu al Nadr Mawla Umar ibn Ubaydallah]], [[person/amir-ibn-abi-waqqas|Amir ibn Abi Waqqas]] ve [[person/saad-ibn-abi-waqqas|Sa'd ibn Abi Waqqas]]'tan bahseder. Ayrıca Azl [[concept/azl|bölümlerinde de bu üzerine inşa edilmiştir]].
+içine girer [[passage/muwatta-kitab-15-talaq|Al-Muwatta, Boşanma Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-al-nadr-mawla-umar-ibn-ubaydallah|abu al nadr mawla umar ibn ubaydallah]]، و [[person/amir-ibn-abi-waqqas|Amir ibn Abi Waqkas]]، و [[person/saad-ibn-abi-waqqas|Saad bin Abi Waqkas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/azl|azl]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1741 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1741} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1741}
