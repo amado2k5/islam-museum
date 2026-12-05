@@ -2,10 +2,15 @@
 id: passage/muslim-2609
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-2609.md}
 ---
-## موجز
-صحیح مسلم کے کتاب البر میں اسی باب کی ابو ہریرہ کی روایت: شدت کی تعریف کو غصے کے وقت نفس پر قابو سے دوبارہ متعین کرنے کا مشہور مختصر الفاظ۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]۔
+## خلاصہ
+ابو ہریرہ کی اسی باب میں کتاب نیکی کی روایت صحیح مسلم میں؛ مشقت کو غصے میں خود پر قابو پانے کے طور پر دوبارہ تعریف کرنے کا معروف مختصر فارمولا۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]].
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+انسائیکلوپیڈیا آف اسلامک کانٹینٹ اس حدیث کو درج ذیل حصوں میں تقسیم کرتا ہے: فضائل اور آداب، فقہ اخلاقیات، اچھے اخلاق؛ اخلاقیات، اور غصے کو روکنا۔ کارڈ میں اس کی تصدیق کا ذکر ہے: متفقہ۔ یہ اسے یوں بیان کرتا ہے: ایک مستند حدیث۔ {cite:islamenc 101/7946}

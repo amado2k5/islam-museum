@@ -2,10 +2,15 @@
 id: passage/muslim-0093
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-0093.md}
 ---
-## موجز
-کتاب الایمان میں مومن کے خون کی حرمت کے باب میں جابر بن عبداللہ کی روایت: «وہ دو چیزیں جو واجب کرتی ہیں کیا ہیں؟» کے سوال کا نبی کا جواب: توحید جنت کو واجب کرتی ہے اور شرک جہنم کو۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/jabir-ibn-abdullah|جابر بن عبداللہ]]، و[[concept/tawhid|التوحید]]۔
+## خلاصہ
+صحیح مسلم میں کتاب ایمان سے مومنوں کے خون کی حرمت کے باب میں جابر ابن عبداللہ کی روایت؛ نبی کا جواب توحید کے سوال 'کیا دو واجبات ہیں؟' جو جنت کی طرف لے جاتی ہے جبکہ شرک جہنم کی طرف لے جاتی ہے۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/jabir-ibn-abdullah|جابر بن عبداللہ]]، و [[concept/tawhid|توحید]].
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+اسلامی مواد کی انسائیکلوپیڈیا کارڈ میں اس حدیث کا ذکر "شریعت کی درجہ بندی" کے تحت کیا گیا ہے: فضائل اور آداب، توحید کی فضائل؛ عقیدہ، اللہ تعالیٰ پر ایمان، توحید الوہی؛ عقیدہ، اسلام، اسلام کے منسوخ کرنے والے، شرک۔ "حدیث کے موضوعات" کے تحت یہ ذکر ہے: توحید اور اس کا تحفظ، توحید کی اہمیت؛ توحید اور اس کا تحفظ، شرک اور اس کی اقسام؛ اسلام کے تعارف کے موضوعات؛ اللہ کی توحید اور شرک کی منسوخی، اللہ کی عبادت کو وقف کرنے کا فرض؛ اللہ کی توحید اور شرک کی منسوخی، کثرت اور اس کی اقسام کی باطل قرار۔ کارڈ میں اس کی تصدیق کا ذکر ہے: مسلمان کی روایت میں۔ یہ اسے ایک صحیح حدیث کے طور پر بیان کرتا ہے۔ {cite:islamenc 101/8039}

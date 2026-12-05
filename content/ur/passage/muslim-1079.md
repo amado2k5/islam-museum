@@ -2,10 +2,15 @@
 id: passage/muslim-1079
 lang: ur
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-ur-2026-12-05, source: content/ar/passage/muslim-1079.md}
 ---
-## موجز
-صحیح مسلم کے کتاب الصیام کے آغاز میں ابو ہریرہ کی روایت؛ ایک اور لفظ میں ہے: «رحمت کے دروازے کھول دیے جاتے ہیں، جہنم کے دروازے بند کر دیے جاتے ہیں اور شیاطین جکڑ دیے جاتے ہیں» — روزوں کے موسم کی کائناتی تصویر۔ {cite:sahih-muslim}
 
-## موضعه في المتحف
-مصدره [[work/sahih-muslim|صحیح مسلم]]۔ یذکر [[person/muhammad|محمد]]، و[[person/abu-hurayra|ابو ہریرہ]]۔ ویُبنی علیه فی ابواب [[practice/sawm-ramadan|صیامِ رمضان]]۔
+## خلاصہ
+صحیح مسلم کی کتاب روزہ کے آغاز میں ابو ہریرہ کی روایت؛ ایک اور عبارت میں: "رحمت کے دروازے کھل گئے، جہنم کے دروازے بند ہوئے، اور شیطان زنجیروں میں جکڑ دیے گئے" — جو روزے کے موسم کی کائناتی تصویر ہے۔ {cite:sahih-muslim}
+
+## میوزیم میں اس کی جگہ
+ماخذ [[work/sahih-muslim|صحیح مسلم]]. ذکر [[person/muhammad|محمد]]، و [[person/abu-hurayra|ابو ہریرہ]]. اور یہ دروازوں میں اسی پر بنایا گیا ہے [[practice/sawm-ramadan|رمضان کا روزہ]].
+
+## اسلامی مواد کے انسائیکلوپیڈیا میں
+اسلامی مواد کی انسائیکلوپیڈیا کارڈ میں یہ حدیث 'شریعت کی درجہ بندی' کے تحت ذکر ہے: فقہ، روزہ، روزے کی فضیلت۔ کارڈ میں اس کی تصدیق کا ذکر ہے: متفقہ۔ یہ اسے یوں بیان کرتا ہے: ایک صحیح حدیث۔ {cite:islamenc 101/8330}
