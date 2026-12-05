@@ -2,10 +2,15 @@
 id: passage/bukhari-3681
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/bukhari-3681.md}
 ---
-## Summary
-In the Book of the Ansar: the Prophet's dream in which he drank milk until it flowed from his nails, then gave the rest to Umar, and he interpreted it as knowledge. It is one of the texts on Umar's virtue in knowledge. {cite:sahih-al-bukhari}
 
-## Place in the museum
-Source: [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]].
+## Summary
+In the book Manaqib al-Ansar; the Prophet's vision in which he drank milk until irrigation flowed from his nails, then Umar was granted knowledge. Among the scholarly texts of Umar's virtue. {cite:sahih-al-bukhari}
+
+## Its location in the museum
+Source [[work/sahih-al-bukhari|Sahih al-Bukhari]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-al-bukhari|Sahih al-Bukhari]], and its reference is in its records 3681. {cite:sahih-al-bukhari 3681} The museum record classifies it as modern or relic. {cite:sahih-al-bukhari 3681} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-al-bukhari 3681}
