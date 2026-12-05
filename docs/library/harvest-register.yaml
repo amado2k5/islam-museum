@@ -18481,6 +18481,184 @@ books:
     unverified: [edition, year, sha256, ocr.quality, work-identity]
     notes: 'NOT the Arabic text: the scan is an early Latin print of Albucasis (Methodus medendi, 3 books) despite its Arabic archive title; Latin OCR by Apple Vision is rough; the whole Arabic al-Tasrif is still wanted; needs OCR zip'
   # END books:hudhud-queue
+  # BEGIN books:ia-gemini-20261205
+  # Ten books chosen with Gemini (founder, 5 Dec 2026), downloaded from archive.org items named in each acquisition; OCR on the idle A6000 boxes.
+  - id: uyun-anba-ibn-abi-usaybia
+    title: "عيون الأنباء في طبقات الأطباء"
+    author: "ابن أبي أصيبعة; Ibn Abi Usaybi'a"
+    language: ar
+    category: rijal
+    volumes: 1 file(s)
+    files:
+    - {name: uyun-anba-ibn-abi-usaybia-1.pdf, bytes: 210375624, pages: 431, ocr_pages: 0, sha256: 6cd4f4e1e393508516d29ef54edfa2b3dd748a1a8dc8927933b538d5f740b5fa}
+    acquisition: {source: 'archive.org item https://archive.org/details/IbnAbiUsaybiaUyunAlAnbaFiTabaqatAlAtibaed.Rida', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 210375624, sha256_status: computed}
+    physical: {pages: 431}
+    ocr: {state: none}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: downloaded
+    unverified: [title, author, edition]
+  - id: mujam-udaba-yaqut
+    title: "معجم الأدباء (إرشاد الأريب إلى معرفة الأديب)"
+    author: "ياقوت الحموي; Yaqut al-Hamawi"
+    language: ar
+    category: rijal
+    volumes: 1 file(s)
+    files:
+    - {name: mujam-udaba-yaqut-1.pdf, bytes: 40692998, pages: 3557, ocr_pages: 0, sha256: b82a03016afc956d5effa47bf81b02a82068d79ad993fce78e4543fe8f05fbc9}
+    acquisition: {source: 'archive.org item https://archive.org/details/Mu3jam_Udaba', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 40692998, sha256_status: computed}
+    physical: {pages: 3557}
+    ocr: {state: none}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: downloaded
+    unverified: [title, author, edition]
+  - id: kitab-itibar-usama
+    title: "كتاب الاعتبار"
+    author: "أسامة بن منقذ; Usama ibn Munqidh (Hitti's Arabic edition)"
+    language: ar
+    category: tareekh
+    volumes: 1 file(s)
+    files:
+    - {name: kitab-itibar-usama-1.pdf, bytes: 90874340, pages: 305, ocr_pages: 0, sha256: 47061e628352dfe01852375cc1d7e95ad6923da3f97f3a88f7c62129581de63b}
+    acquisition: {source: 'archive.org item https://archive.org/details/UsamaKitabalItibarArabic', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 90874340, sha256_status: computed}
+    physical: {pages: 305}
+    ocr: {state: none}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: downloaded
+    unverified: [title, author, edition]
+  - id: kitab-amwal-abu-ubayd
+    title: "كتاب الأموال"
+    author: "أبو عبيد القاسم بن سلام; Abu Ubayd al-Qasim ibn Sallam"
+    language: ar
+    category: fiqh
+    volumes: 2 file(s)
+    files:
+    - {name: kitab-amwal-abu-ubayd-1.pdf, bytes: 11634888, pages: 500, ocr_pages: 0, sha256: a11f7d27e5a4134122c647363808f9943de5cfae63c62897adec87c7ee52c9a2}
+    - {name: kitab-amwal-abu-ubayd-2.pdf, bytes: 9990255, pages: 486, ocr_pages: 0, sha256: 2d0c5bf7f5ace78175aa57209987c49100902b5e97b9bb5ad540dcefa5dfdaae}
+    acquisition: {source: 'archive.org item https://archive.org/details/1_20210609_20210609_2332', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 21625143, sha256_status: computed}
+    physical: {pages: 986}
+    ocr: {state: none}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: downloaded
+    unverified: [title, author, edition]
+  - id: tarikh-hukama-qifti
+    title: "تاريخ الحكماء (إخبار العلماء بأخبار الحكماء)"
+    author: "جمال الدين القفطي; Jamal al-Din al-Qifti (Lippert's edition)"
+    language: ar
+    category: rijal
+    volumes: 1 file(s)
+    files:
+    - {name: tarikh-hukama-qifti-1.pdf, bytes: 14391883, pages: 536, ocr_pages: 0, sha256: 63e7e25cce37666093681d706696f76bcfc3326f5332878c795ab8a63aef7853}
+    acquisition: {source: 'archive.org item https://archive.org/details/TarikhAlHukama', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 14391883, sha256_status: computed}
+    physical: {pages: 536}
+    ocr: {state: none}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: downloaded
+    unverified: [title, author, edition]
+  - id: khasais-ibn-jinni
+    title: "الخصائص"
+    author: "ابن جني; Ibn Jinni"
+    language: ar
+    category: lugha
+    volumes: 3 file(s)
+    files:
+    - {name: khasais-ibn-jinni-1.pdf, bytes: 9885899, pages: 485, ocr_pages: 0, sha256: 700b62c2f7800f7d3dd9e8216a46f3e157da2a9bee8550058f969da0a1c3a391}
+    - {name: khasais-ibn-jinni-2.pdf, bytes: 9852854, pages: 512, ocr_pages: 0, sha256: 01a6e241674b27adfe724b159b3e271c1319b3fcdd85288702576c5dd6aa6e1e}
+    - {name: khasais-ibn-jinni-3.pdf, bytes: 6692881, pages: 354, ocr_pages: 0, sha256: 37d4277dccb7016ed40fe3f6daa4806d197c3956fd909184b2fe2d12ea27599e}
+    acquisition: {source: 'archive.org item https://archive.org/details/khassais-ibn-jiny', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 26431634, sha256_status: computed}
+    physical: {pages: 1351}
+    ocr: {state: none}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: downloaded
+    unverified: [title, author, edition]
+  - id: dhakhira-ibn-bassam
+    title: "الذخيرة في محاسن أهل الجزيرة"
+    author: "ابن بسام الشنتريني; Ibn Bassam al-Shantarini"
+    language: ar
+    category: tareekh
+    volumes: 4 file(s)
+    files:
+    - {name: dhakhira-ibn-bassam-1.pdf, bytes: 20668528, pages: 1069, ocr_pages: 0, sha256: 127d23a1d6ae3a0babda5c81ca74215f4118bbc382a9fd3ea138889d3a8386e7}
+    - {name: dhakhira-ibn-bassam-2.pdf, bytes: 17720196, pages: 974, ocr_pages: 0, sha256: eb3e9b995d4476785bd3919ab3d469b9aea2d10b180cc0032ebfb44498b255a4}
+    - {name: dhakhira-ibn-bassam-3.pdf, bytes: 22256873, pages: 1002, ocr_pages: 0, sha256: 27482acf4e053fba4f83c3949d44925e65e9f4132b1f8a1765dcd5f0f792c7a7}
+    - {name: dhakhira-ibn-bassam-4.pdf, bytes: 14303305, pages: 713, ocr_pages: 0, sha256: de13cd0d7ab6fcc0f67eb7e1a724a20ca4f960cc15484fe01706090bc3916e48}
+    acquisition: {source: 'archive.org item https://archive.org/details/zakhera_mahasen_jazeera', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 74948902, sha256_status: computed}
+    physical: {pages: 3758}
+    ocr: {state: none}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: downloaded
+    unverified: [title, author, edition]
+  - id: hayat-hayawan-damiri
+    title: "حياة الحيوان الكبرى"
+    author: "كمال الدين الدميري; Kamal al-Din al-Damiri"
+    language: ar
+    category: medicine
+    volumes: 1 file(s)
+    files:
+    - {name: hayat-hayawan-damiri-1.pdf, bytes: 23835505, pages: 984, ocr_pages: 0, sha256: 3b4dafec21fadda10c4229385b954eaab0be6c97c27cebd85816fc60390f2000}
+    acquisition: {source: 'archive.org item https://archive.org/details/1-4_20260605', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 23835505, sha256_status: computed}
+    physical: {pages: 984}
+    ocr: {state: none}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: downloaded
+    unverified: [title, author, edition]
+  - id: miftah-saada-tashkubrizada
+    title: "مفتاح السعادة ومصباح السيادة في موضوعات العلوم"
+    author: "طاش كبري زاده; Tashkubrizada"
+    language: ar
+    category: tareekh
+    volumes: 1 file(s)
+    files:
+    - {name: miftah-saada-tashkubrizada-1.pdf, bytes: 25717776, pages: 1093, ocr_pages: 0, sha256: f5fa06a447b5f2baf8e4540fe80ecbe30d2ec900d893d9e79eba7a541e942cae}
+    acquisition: {source: 'archive.org item https://archive.org/details/miftah_sada', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 25717776, sha256_status: computed}
+    physical: {pages: 1093}
+    ocr: {state: none}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: downloaded
+    unverified: [title, author, edition]
+  - id: tarikh-turath-arabi-sezgin
+    title: "تاريخ التراث العربي"
+    author: "فؤاد سزكين; Fuat Sezgin (Arabic translation)"
+    language: ar
+    category: tareekh
+    volumes: 10 file(s)
+    files:
+    - {name: tarikh-turath-arabi-sezgin-1.pdf, bytes: 10272470, pages: 507, ocr_pages: 0, sha256: bd25e369084a33e05bd4d3c5d7480902745458f99599fb8aeb7855448518885e}
+    - {name: tarikh-turath-arabi-sezgin-10.pdf, bytes: 6478086, pages: 281, ocr_pages: 0, sha256: f9feb1a05640318cd9ad59c13c1c1d12995080636b7fc5e1791976e31197e83d}
+    - {name: tarikh-turath-arabi-sezgin-2.pdf, bytes: 6586108, pages: 309, ocr_pages: 0, sha256: 08611fb10277fb63b8b3e1510aa7ead9ad560d6643a51d369a94bffefaf9a13b}
+    - {name: tarikh-turath-arabi-sezgin-3.pdf, bytes: 8799146, pages: 399, ocr_pages: 0, sha256: dca2e858e358f2fc728fd566119e0c061cd8ef8af4a32a1fc3badc70637afdc0}
+    - {name: tarikh-turath-arabi-sezgin-4.pdf, bytes: 10026824, pages: 584, ocr_pages: 0, sha256: a9f340df1968eaf853a0a9133d32be3997771c8e553cbdcb93eda1e2e9f48bd2}
+    - {name: tarikh-turath-arabi-sezgin-5.pdf, bytes: 4276318, pages: 176, ocr_pages: 0, sha256: ead7eee1bf886a6b77b16771899e623bef3d010130bf575846fe5189fff3cdf7}
+    - {name: tarikh-turath-arabi-sezgin-6.pdf, bytes: 7957625, pages: 373, ocr_pages: 0, sha256: 7200db12232bb58411d20b069f57736304b6d44152b684e1f24445db3e047b37}
+    - {name: tarikh-turath-arabi-sezgin-7.pdf, bytes: 5769308, pages: 269, ocr_pages: 0, sha256: 0983276a070faf74ef7b80dd8a3da790cbf3172b8eb74b1003f23815d638e320}
+    - {name: tarikh-turath-arabi-sezgin-8.pdf, bytes: 6426340, pages: 289, ocr_pages: 0, sha256: e17094bdbb06e3f9d7ce540a84736c860c9c49d2515bea1954759e23a054d14f}
+    - {name: tarikh-turath-arabi-sezgin-9.pdf, bytes: 5203803, pages: 330, ocr_pages: 0, sha256: 6b367aacabbd818d2166631fb528d2716ecab0f5777df106d889d24c110faf7c}
+    acquisition: {source: 'archive.org item https://archive.org/details/tatoar', date: '2026-12-05', by: claude-code orchestrator (Gemini list), bytes: 71796028, sha256_status: computed}
+    physical: {pages: 3517}
+    ocr: {state: none}
+    ocr_archive: {state: none}
+    mining: {state: none}
+    ingestion: {state: none}
+    completion: downloaded
+    unverified: [title, author, edition]
+  # END books:ia-gemini-20261205
   # END books
 
 # audio_series and video_series share one shape (media_type: audio | video | audio_video).
