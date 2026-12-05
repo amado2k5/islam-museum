@@ -545,6 +545,31 @@ class TestShippedWindowAndMacSide(unittest.TestCase):
         self.assertFalse(os.path.exists(os.path.join(p, "files/content/en")))      # no English text is produced by the miner
         self.assertFalse([f for f in os.listdir(os.path.join(p, "files/content")) if f != "ar"])
 
+    def test_relation_ingest_preserves_printed_page(self):
+        import yaml
+        p = os.path.join(ROOT, "relation-page-packet")
+        os.makedirs(os.path.join(p, "verification"), exist_ok=True)
+        os.makedirs(os.path.join(self.repo, "schema"), exist_ok=True)
+        os.makedirs(os.path.join(self.repo, "data/place"), exist_ok=True)
+        with open(os.path.join(self.repo, "schema/predicates.yaml"), "w") as f:
+            f.write("born_in: {domain: [person], range: [place]}\n")
+        with open(os.path.join(self.repo, "data/place/baghdad.yaml"), "w") as f:
+            f.write("id: place/baghdad\nclass: place\n")
+        for fn, value in [("dossier.json", [{"record": "person/ahmad-ibn-ali", "facts": []}]), ("funnel.json", {"funnel": {}, "drops": {}})]:
+            with open(os.path.join(p, "verification", fn), "w") as f:
+                json.dump(value, f)
+        with open(os.path.join(p, "verification/items.tsv"), "w") as f:
+            f.write("")
+        rel = {"record": "person/ahmad-ibn-ali", "type": "born_in", "target": "place/baghdad",
+               "source": "source/fakebook", "quote": "ولد في بغداد سنة 200", "loc": "ج 1 ص 23"}
+        with open(os.path.join(p, "manifest.yaml"), "w") as f:
+            f.write('entities: ["person/ahmad-ibn-ali"]\nexclusions: []\ndata_source_additions: []\nrelation_additions: ' + json.dumps([rel]) + "\n")
+        self.assertEqual(V.regate(p, self.repo), {})
+        with open(os.path.join(p, "files/data/person/ahmad-ibn-ali.yaml")) as f:
+            edge = yaml.safe_load(f)["relations"][0]
+        self.assertIn("ج 1 ص 23", edge["note"])
+        self.assertEqual(edge["sources"], ["source/fakebook"])
+
     def test_new_record_queue_rows_and_regate(self):
         self.test_ingest_regate_appends_prose_and_source()
         q = V.QUEUE_DIR()
@@ -1001,6 +1026,42 @@ class TestRelations(unittest.TestCase):
         self.assertEqual(out, [])                                                            # that entry belongs to "آخر", not to the subject
         self.assertEqual(drops[0]["reason"], "relation_subject_not_identified")
 
+    def test_short_names_resolve_from_the_real_tsv_loader(self):
+        import gzip
+        path = os.path.join(ROOT, "short-index.tsv.gz")
+        with gzip.open(path, "wt", encoding="utf8") as f:
+            f.write("place/balkh\tplace\tبلخ\tBalkh\tبست\t\t\t\t0\t0\tمدينة\t\n")
+        index = M.load_index(path)
+        self.assertEqual(M.resolve_object(index, "بلخ", "place"), "place/balkh")
+        self.assertEqual(M.resolve_object(index, "بست", "place"), "place/balkh")
+        index["rows"]["place/another"] = dict(index["rows"]["place/balkh"])
+        self.assertEqual(M.resolve_object(index, "بلخ", "place"), "")
+
+    def test_relation_without_printed_page_is_counted_and_dropped(self):
+        import collections
+        fun, drops = collections.Counter(), []
+        r = {"predicate": "died_in", "object": "بلخ", "object_class": "place", "quote": "وتوفي في بلخ سنة 388 ه"}
+        out = M.gate_relations({}, self.TEXT, M.norm(self.TEXT), "حمد الخطابي", "person", [r], self.IDX, fun, drops)
+        self.assertEqual(out, [])
+        self.assertEqual(fun["relations_dropped_by_reason:relation_page_missing"], 1)
+
+    def test_nearest_heading_prevents_previous_entry_bleed(self):
+        text = "## حمد الخطابي\n## محمود الكاتب\nتوفي في بلخ سنة 388 ه"
+        self.assertFalse(M.subject_identified("حمد الخطابي", text, "توفي في بلخ سنة 388 ه"))
+
+    def test_relation_direction_requires_independent_support(self):
+        import collections
+        from unittest.mock import patch
+        fun, drops = collections.Counter(), []
+        r = {"type": "born_in", "object_name": "بلخ", "quote": "وتوفي في بلخ سنة 388 ه"}
+        with patch.object(M, "xcheck_sentences", return_value={"relation-0": {"supported": False}}):
+            out = M.check_relation_support({"text": self.TEXT}, "حمد الخطابي", [r], fun, drops)
+        self.assertEqual(out, [])
+        self.assertEqual(fun["relations_dropped_by_reason:xcheck_unsupported"], 1)
+        with patch.object(M, "xcheck_sentences", return_value=None):
+            self.assertEqual(M.check_relation_support({"text": self.TEXT}, "حمد الخطابي", [r], fun, drops), [])
+
+
 
 class TestAddRelation(unittest.TestCase):
     def test_new_block_new_line_and_enriching_an_existing_edge(self):
@@ -1014,6 +1075,17 @@ class TestAddRelation(unittest.TestCase):
         self.assertIn("sources: [source/al-aalam, source/other]", c)
         self.assertEqual(V.add_relation(c, "born_in", "place/bust", "source/other", "n"), c)  # idempotent
         self.assertIsNone(V.add_relation("relations:\n  - type: born_in\n    target: place/x\n", "died_in", "place/y", "s", "n"))
+
+    def test_source_prefix_and_note_do_not_count_as_edge_citations(self):
+        import yaml
+        y = 'relations:\n  - { type: born_in, target: place/bust, sources: [source/book-long], note: "source/book" }\n'
+        out = V.add_relation(y, "born_in", "place/bust", "source/book", "شاهد")
+        self.assertEqual(yaml.safe_load(out)["relations"][0]["sources"], ["source/book-long", "source/book"])
+
+    def test_unsupported_inline_list_is_not_a_duplicate_yaml_key(self):
+        y = 'relations: [{type: born_in, target: place/bust}]\n'
+        self.assertIsNone(V.add_relation(y, "died_in", "place/balkh", "source/book", "شاهد"))
+
 
 
 if __name__ == "__main__":

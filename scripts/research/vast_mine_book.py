@@ -481,9 +481,11 @@ def add_relation(yaml_text, rtype, target, source, note):
                 else:
                     m1, m2 = re.search(r"type:\s*([\w-]+)", lines[j]), re.search(r"target:\s*([\w/.-]+)", lines[j])
                     if m1 and m2 and m1.group(1) == rtype and m2.group(1) == target:
-                        if source in lines[j]:
-                            return yaml_text
                         m3 = re.search(r"sources:\s*\[(.*?)\]", lines[j])
+                        if m3:
+                            import yaml
+                            if source in (yaml.safe_load("[" + m3.group(1) + "]") or []):
+                                return yaml_text
                         if m3:
                             lines[j] = lines[j][:m3.start()] + "sources: [%s]" % ((m3.group(1).strip() + ", " if m3.group(1).strip() else "") + source) + lines[j][m3.end():]
                         else:
@@ -493,6 +495,8 @@ def add_relation(yaml_text, rtype, target, source, note):
                 j += 1
             lines.insert(last + 1, entry)
             return "\n".join(lines)
+        if re.match(r"^relations:", l):
+            return None  # Never append a duplicate key for an unsupported flow list or null value.
     return yaml_text.rstrip("\n") + "\nrelations:\n" + entry + "\n"
 
 
@@ -626,7 +630,10 @@ def regate(pdir, repo="."):
         if not os.path.exists(basep):
             rel_dropped["record_file_missing"] += 1
             continue
-        note = M_isolate("From the text: " + ra.get("quote", "")[:140])
+        if not ra.get("loc") or not ra.get("quote"):
+            rel_dropped["relation_evidence_missing"] += 1
+            continue
+        note = M_isolate("شاهد المصدر: " + ra["quote"] + " — " + ra["loc"])
         ny = add_relation(open(basep, encoding="utf8").read(), rtype, tgt, ra["source"], note)
         if ny is None:
             rel_dropped["relations_block_style"] += 1
