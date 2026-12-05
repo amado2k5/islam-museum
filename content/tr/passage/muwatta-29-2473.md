@@ -2,12 +2,15 @@
 id: passage/muwatta-29-2473
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-29-2473.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-29-2473.md}
 ---
 
 ## Özet
 Yahya, Malik'ten Yahya ibn Sa'id'den Sa'id ibn Musayyib'den rivayet eder: Bir kadın bir erkekten kan parasının üçte birine kadarını alır; parmağı erkeğin parmağı gibi, yaşı onun yaşı, açıklaması onun açıklaması ve munaqlihası onun mukalahisidir. {cite:muwatta-maruf-1997 p.422}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-29-uqul|Zihinler Kitabı olan Al-Muwatta]]'da yer almaktadır. [[work/muwatta-malik|Kaynağı Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn]] Anas, [[person/said-ibn-al-musayyab|Sa'id ibn Al-Musayyib]] ve [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays Al-Ansari'den]] bahseder. Ayrıca Diya'nın bölümlerine dayanmaktadır [[concept/diya|]].
+içine girer [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Zihinler Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/diya|diya]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı kayıtlarında 2473'te yer almaktadır. {cite:muwatta-maruf-1997 2473} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2473}

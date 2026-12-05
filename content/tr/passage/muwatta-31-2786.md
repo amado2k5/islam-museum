@@ -2,12 +2,15 @@
 id: passage/muwatta-31-2786
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-31-2786.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-31-2786.md}
 ---
 
 ## Özet
 Malik, Ebu Hazim bin Dinar'dan, Sahl bin Sa'd al-Sa'idi'den rivayet eder ki, Peygamber şöyle demiştir: Eğer bir felaket varsa, o atta, kadında ve evdedir. {cite:muwatta-maruf-1997 p.566}
 
 ## Müzedeki konumu
-Al-Muwatta, Al-Jami' adlı kitapta [[passage/muwatta-kitab-31-jami|yer almaktadır]]. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn]] Anas, [[person/abu-hazim-ibn-dinar|Abu Hazim ibn]] Dinar ve [[person/sahl-ibn-saad-al-saidi|Sahl ibn Saad Al Saidi'den]] bahseder.
+içine girer [[passage/muwatta-kitab-31-jami|Al-Muwatta, Kitab al-Jami']]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/abu-hazim-ibn-dinar|abu hazim ibn dinar]]، و [[person/sahl-ibn-saad-al-saidi|sahl ibn saad al saidi]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı kayıtlarında 2786'dır. {cite:muwatta-maruf-1997 2786} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2786}

@@ -2,12 +2,15 @@
 id: passage/muwatta-3-692
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-3-692.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-3-692.md}
 ---
 
 ## Özet
-Malik şöyle dedi: Hükmümüz şudur ki, bir kimse altın veya gümüşle ticaret için buğday veya hurma satın alır, bir yıl geçtikten sonra bunları elinde tutar ve sonra satarsa, fiyatları zekât eşiğine ulaştığında sattığı anda zekât ödemekle yükümlüdür. Bu, bir insanın tarlasından biçtiği hasat gibi ya da hurma ağacının hasadı gibi değildir. Editör, M el yazmasında "veya diğer" ifadesinin eklenmesinin el yazmalarında bir dayanağı olmadığını ve Ebu Mus'ab'ın bunu Malik'ten rivayet ettiğini belirtmektedir. {cite:muwatta-maruf-1997 p.347}
+Malik'e bir açıklama: Buradaki mesele, bir adamın altın veya kağıtla ticaret için buğday veya hurma alıp yıl geçene kadar tutması ve ardından satmasıdır: fiyatı zekat vergisine ulaştığında sattığında zekat ödemelidir. Bu, bir insanın toprağından hasat yaptığı bir hasat gibi ya da bir dede gibi değildir. Doğrulayıcı, bir versiyonda 'ya da başkaları' ifadesinin kopyada dayanağı olmadığını ve bunu Malik Ebu Mus'ab'tan rivayet ettiğini belirtir. {cite:muwatta-maruf-1997 p.347}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[practice/zakat|Zekat]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/zakat|Zekat]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 692 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 692} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 692}

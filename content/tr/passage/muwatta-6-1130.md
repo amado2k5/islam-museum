@@ -2,12 +2,15 @@
 id: passage/muwatta-6-1130
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-6-1130.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-6-1130.md}
 ---
 
 ## Özet
-Malik şöyle dedi: Bu, doğrudan temas sonucu oluşan su boşalması için de geçerlidir. Ancak, bir kimse bir şeyden bahseder ve su boşalırsa, onun üzerinde herhangi bir yükümlülük görmüyorum. Araştırmacı, Ebu Mus'ab'ın (1237) bunu Malik'ten rivayet ettiğini belirtiyor. {cite:muwatta-maruf-1997 p.515}
+Malik'in sözü: Bu, doğrudan kaynaklardan geliyorsa akan suyu da içerir. Bir şeyi akan su çıkana kadar bahseden biri için ise hiçbir şey göremiyorum. Doğrulayıcı, bunu Malik Abu Mus'ab'tan (1237) anlattığını belirtir. {cite:muwatta-maruf-1997 p.515}
 
 ## Müzedeki konumu
-[[passage/muwatta-kitab-06-hajj|El-Muvatta, Hac Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|El-Muvatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. [[practice/hajj|Hac]] ve [[practice/hady|hady]] bölümlerinde temel olarak kullanılmaktadır.
+içine girer [[passage/muwatta-kitab-06-hajj|El-Muvatta, Hac Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/hajj|Hac]]، و [[practice/hady|hady]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 1130 tarihli kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 1130} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 1130}

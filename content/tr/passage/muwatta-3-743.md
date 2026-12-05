@@ -2,12 +2,15 @@
 id: passage/muwatta-3-743
 lang: tr
 source_lang: ar
-translators: ['Google Translate (document translation on translate.google.com, 2026-11-23), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Google Translate documents)', model: google-translate, run: gt-docs-tr-2026-11-23, source: content/ar/passage/muwatta-3-743.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-3-743.md}
 ---
 
 ## Özet
-Malik şöyle dedi: “Aynı şekilde, siyah ve kırmızı tüm kuru üzümlerden, bir kimse beş vask toplarsa zekât verilir. Eğer bu miktara ulaşmazsa, zekât verilmez.” Araştırmacı, bunu Ebu Musab'ın Malik'ten rivayet ettiğini belirtiyor. {cite:muwatta-maruf-1997 p.369}
+Malik'in sözü: Aynı şekilde, tüm kuru üzümler, siyah ve kırmızı. Bir adam ondan beş vesk alırsa, zekat ödenmelidir; eğer o noktaya ulaşmazsa, zekat da ödenmez. Doğrulayıcı, bunu Malik Ebu Mus'ab'tan anlattığını belirtir. {cite:muwatta-maruf-1997 p.369}
 
 ## Müzedeki konumu
-Bu eser [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]'nda yer almaktadır. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]]'tan bahsetmektedir. Ve [[practice/zakat|Zekat]] bölümlerinin temelini oluşturmaktadır.
+içine girer [[passage/muwatta-kitab-03-zakat|Al-Muwatta, Zekat Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[practice/zakat|Zekat]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve bu referans 743 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 743} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 743}

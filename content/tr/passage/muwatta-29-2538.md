@@ -2,12 +2,15 @@
 id: passage/muwatta-29-2538
 lang: tr
 source_lang: ar
-translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-11-22, source: content/ar/passage/muwatta-29-2538.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-tr-2026-12-05, source: content/ar/passage/muwatta-29-2538.md}
 ---
 
 ## Özet
 Malik şöyle dedi: Bunların, Umar ibn al-Khattab'ın oğluna vurduğunda el-Mudallji'nin zihnine yaptığı gibi bir anlam ifade ettiğini görüyorum. {cite:muwatta-maruf-1997 p.440}
 
 ## Müzedeki konumu
-Zihinler Kitabı olan Al-Muwatta [[passage/muwatta-kitab-29-uqul|'ya girer]]. Kaynağı [[work/muwatta-malik|Al-Muwatta]]'dır. [[person/malik-ibn-anas|Malik ibn Anas]], [[person/said-ibn-al-musayyab|Sa'id ibn Al-Musayyib]], [[person/sulayman-ibn-yasar|Sulayman ibn Yasar]] ve [[person/umar-ibn-al-khattab|Umar ibn Al-Khattab]]'tan bahseder. Ayrıca Diya'nın bölümlerinde de buna dayanır [[concept/diya|]].
+içine girer [[passage/muwatta-kitab-29-uqul|Al-Muwatta, Zihinler Kitabı]]. Kaynak [[work/muwatta-malik|Al-Muwatta]]. Bahsetme [[person/malik-ibn-anas|Malik ibn Anas]]، و [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/sulayman-ibn-yasar|Süleyman bin Yaşar]]، و [[person/umar-ibn-al-khattab|Ömer bin el-Hattab]]. Ve kapı kapılarında bunun üzerine inşa edilmiştir [[concept/diya|diya]].
+
+## Bölümün Girişi
+Bu klip müzede kaydedilmiştir [[work/muwatta-malik|Al-Muwatta]], ve referansı 2538 numaralı kayıtlarında yer almaktadır. {cite:muwatta-maruf-1997 2538} Müze kayıtları onu Muwatta'da bir roman olarak sınıflandırmaktadır. {cite:muwatta-maruf-1997 2538}
