@@ -2,14 +2,14 @@
 id: concept/al-sha-r-al-munqalib-wa-al-za-id
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/al-sha-r-al-munqalib-wa-al-za-id.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/al-sha-r-al-munqalib-wa-al-za-id.md}
 ---
 
-## Cinq méthodes pour le clignotement inversé
+## Les cinq méthodes pour le clignotement inversé
 
-En résumé, le traitement du clignotement inversé est l'une des cinq méthodes suivantes : adhésion, repassage, aiguille à filage, coupe du couvercle, raccourciment et prévention du retrait (l'expertise de chaque méthode n'est pas répétée et ce qui est utilisé). {cite:canon-ibn-sina-print-v2 p.200}
+En résumé, le traitement du clignotement inversé est l'une des cinq méthodes suivantes : adhésion, repassage, filage à l'aiguille, raccourcissement du capuchon et prévention du pincement (le savoir-faire de chaque méthode n'est pas répété ni ce qui y est utilisé). {cite:canon-ibn-sina-print-v2 p.200}
 
 ## Excès de peau
 
-Les cils excessifs sont causés par l'accumulation d'une grande quantité d'humidité mauvaise dans les paupières. Le traitement consiste à nettoyer le corps, la tête et les yeux comme on l'appelle, puis utiliser le choléra aigu pour nettoyer les paupières, en particulier en cas de larmoiement ou de symptômes humoraux ; si cela ne fonctionne pas, le traitement consiste à arracher les cils en les appliquant sur les racines pour éviter la repousse (les noms du côlon, des composés et des senwas ne sont pas répétés, dont l'un, selon le livre lui-même, n'a pas été confirmé par l'expérience). {cite:canon-ibn-sina-print-v2 p.201}
+Un excès de cils résulte de l'accumulation d'une grande quantité d'humidité mauvaise dans les paupières. Son traitement consiste à nettoyer le corps, la tête et les yeux, comme on le dit, puis utiliser une cholérie aiguë pour nettoyer la paupière, en particulier en cas de larquimeaux ou de symptômes humoraux ; si cela ne fonctionne pas, le traitement se fait par arrachement en appliquant la pousse à la racine pour éviter la repousse (les noms des côlons, des composés et des composés ne sont pas répétés, dont l'un dans le livre lui-même indique que l'expérience n'a pas confirmé). {cite:canon-ibn-sina-print-v2 p.201}

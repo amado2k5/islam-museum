@@ -2,8 +2,8 @@
 id: concept/asma-al-muhaymin
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/asma-al-muhaymin.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/asma-al-muhaymin.md}
 ---
 
 ## Résumé
@@ -16,4 +16,4 @@ Ce nom apparaît dans des versets, notamment : [[passage/quran-59-23|59:23]].
 Ils narraient dans le hadith d'Abu Harira : « Allah a quatre-vingt-dix-neuf noms, cent sauf un ; et quiconque se souviendra d'eux entrera au Paradis. » {cite:sahih-muslim}.
 
 ## Dans l'Encyclopédie du contenu islamique
-Cette carte définit le nom « Al-Muhaymin » comme celui qui gouverne la création, la gouverne et englobe tout avec la connaissance. Cette carte transmet des paroles à son sujet provenant d'Al-Khattabi, Al-Baghawi, Ibn Taymiyyah et Al-Sa'di, qui affirment qu'il fait partie des noms établis du Dieu Tout-Puissant, bien que la plupart de ceux qui écrivent à propos de ces beaux noms le mentionnent {cite:islamenc 104/1574}.
+La carte définit le nom « Al-Muhaymin » comme celui qui gouverne la création, la gouverne et englobe tout avec la connaissance. Elle transmet des proverbes à son sujet provenant d'Al-Khattabi, Al-Baghawi, Ibn Taymiyyah et Al-Sa'di, affirmant qu'il fait partie des noms établis de Dieu Tout-Puissant, bien que la plupart de ceux qui ont écrit sur ces beaux noms l'aient mentionné {cite:islamenc 104/1574}.

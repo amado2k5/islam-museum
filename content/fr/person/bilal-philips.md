@@ -2,22 +2,22 @@
 id: person/bilal-philips
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/bilal-philips.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/bilal-philips.md}
 ---
-# Bilal Phillips
+# Bilal Philips
 
-## Aperçu
-Bilal Phillips (né Dennis Bradley Phillips le 17 juillet 1947 à Kingston, Jamaïque) est un érudit et prédicateur canadien qui a embrassé l'islam en 1972 après avoir grandi dans une famille chrétienne. {cite:wikipedia-bilal-philips-en} Il a obtenu une licence à l'Université islamique de Médine (1979), une maîtrise en credo à l'Université King Saoud (1985), un doctorat à l'Université du Pays de Galles sur le thème de la Ruqyah en islam, et a vécu au Qatar. {cite:duderija-rasool-bilal-philips-2019} Wikidata indique sa naissance uniquement comme l'année exacte (1947). {cite:wikidata-bilal-philips}
+## Résumé
+Bilal Philips (né Dennis Bradley Philips, 17 juillet 1947, Kingston, Jamaïque) est un érudit islamique et prédicateur canadien qui s'est converti à l'islam en 1972, ayant grandi dans un foyer chrétien. {cite:wikipedia-bilal-philips-en} Il a obtenu une licence à l'Université islamique de Médine (1979), un master en théologie islamique à l'Université King Saud (1985) et un doctorat à l'Université du Pays de Galles sur l'exorcisme en islam, et vit au Qatar. {cite:duderija-rasool-bilal-philips-2019} Wikidata enregistre sa naissance uniquement avec précision annuelle (1947). {cite:wikidata-bilal-philips}
 
-## Open Islamic University Online
-Il est le fondateur et conseiller de l'International Open University, une université en ligne gratuite qui s'adresse à la majeure partie de son enseignement à son public ; il a écrit, traduit et commenté plus de cinquante livres. {cite:wikipedia-bilal-philips-en} Les deux sources consultatives diffèrent quant à l'année de fondation de l'université (2007 pour les études académiques et 2001 dans les dossiers Al-Alim), donc ne mentionnez pas une année ici. {cite:duderija-rasool-bilal-philips-2019} {cite:eaalim-bilal-philips}
+## L'Université Ouverte Internationale
+Il est le fondateur et chancelier de l'International Open University (Université islamique en ligne), l'université en ligne gratuite à travers laquelle une grande partie de son enseignement parvient à son public ; il a écrit, traduit et commenté plus de cinquante livres. {cite:wikipedia-bilal-philips-en} Les deux sources consultées divergent sur l'année de fondation de l'université (2007 dans l'étude académique, 2001 dans le profil Eaalim), donc aucune année n'est mentionnée ici. {cite:duderija-rasool-bilal-philips-2019} {cite:eaalim-bilal-philips}
 
-## Position et doctrine
-Lisez cette section comme un rapport sur les sources, pas comme une évaluation muséale.
+## Positions et foi
+Lisez cette section comme le rapport des sources, pas comme une décision d'un musée.
 
-Deux sources indépendantes le qualifient d'imitateur personnel : l'infobox de Wikipédia en anglais liste la secte sunnite et son mouvement comme salafistes, et le dossier de l'Institut Al-Alim le qualifie de chercheur sunnite indépendant et affirme qu'il évolue dans la tradition sunnite avec des tendances salafistes. {cite:wikipedia-bilal-philips-en} {cite:eaalim-bilal-philips} Cette religion est minutieusement analysée comme une partisane du nouveau salafisme traditionnel au sein de la tradition sunnite islamique. {cite:duderija-rasool-bilal-philips-2019} Il n'existe aucune source mentionnant son filet de jurisprudence, et il n'y a aucune valeur « salaliste » dans l'école de pensée du musée, donc il indique son école comme sunnite, avec le mouvement salafiste mentionné dans son archive, et non dans ses valeurs.
+Deux sources indépendantes nomment personnellement sa tradition : la boîte d'information de Wikipédia en anglais indique sa dénomination comme sunnite et son mouvement comme salafiste, et le profil de l'Institut Eaalim le qualifie indépendamment de chercheur sunnite et affirme qu'il travaille dans la tradition sunnite à tendance salafiste. {cite:wikipedia-bilal-philips-en} {cite:eaalim-bilal-philips} Une étude évaluée par des pairs l'analyse comme un défenseur du salafisme néo-traditionnel au sein de la tradition sunnite islamique. {cite:duderija-rasool-bilal-philips-2019} Aucune source ne mentionne une école juridique (madhhab) pour lui, et la liste de foi du musée n'a aucune valeur salafiste, si bien que sa foi est enregistrée comme sunnite, le mouvement salafiste étant mentionné dans ses données plutôt que codée.
 
 ## Références
-- Sources nommées avec l'identifiant ci-dessus, listées ci-dessous `data/source/`.
-- Les traductions et corrections ultérieures de cet article sont périodiquement examinées avec des dates claires.
+- Les sources nommées par identifiant ci-dessus, enregistrées sous `data/source/`.
+- Les traductions ultérieures et les amendements de cet article seront examinés périodiquement avec des dates explicites.

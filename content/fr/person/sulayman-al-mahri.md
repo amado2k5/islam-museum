@@ -2,10 +2,19 @@
 id: person/sulayman-al-mahri
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/person/sulayman-al-mahri.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/person/sulayman-al-mahri.md}
 ---
 ## Résumé
-Suleiman bin Ahmad bin Suleiman Al-Mahri : Un marin astronomique, surnommé le « Maître de la Mer », associé au Mahrah bin Haydan de Quda'a. Il était résident de la ville de Socotra et est considéré comme un élève d'Ibn Majid. Il mourut vers 961 H (1554 ap. J.-C.). {cite:al-aalam v.3 p.121}
+Suleiman bin Ahmed Al-Mahri : Un marin astronomique, surnommé « Maître de la mer », attribué à Mahrah bin Haydan de Quda'a, et résident de la ville [[place/socotra|Socotra]] Il est considéré comme l'un des élèves d'Ibn Majid. Il mourut vers 961 H (vers 1554 AD), sa biographie étant imprimée, et le troisième nom de sa lignée est omis du texte extrait. {cite:al-aalam vol. 3 p. 121}
 
-Il écrivit des ouvrages sur la science marine, ses conditions, les conditions des étoiles et des vents, ainsi que des descriptions des routes maritimes entre l'Arabie, l'Inde, Java et la Chine. Parmi eux figurent les « Cinq traités » publiés par l'orientaliste Gabriel Fran, ainsi que les traités d'Ibn Majid : « Le collier du soleil et la prise de règles de principe », « Tuhfat al-Fuhul fi Tamhid al-Usul », « Al-Minhaj al-Fakhir fi 'Ilm al-Bahr al-Zakhir », « Sharh Tuhfat al-Fuhul fi Tamhid al-Usul » et « Al-Umda al-Mahriyya fi Dabth al-Ulum al-Bariya ». {cite:al-aalam v.3 p.121}
+## Ses œuvres
+Il a écrit des ouvrages sur les sciences marines, leurs espèces, les conditions des étoiles et des vents, et décrit les routes maritimes entre les pays arabes, l'Inde, Java et la Chine. Parmi eux figurent « Cinq lettres » publiées par l'orientaliste français Gabriel Fran, ainsi que des lettres d'Ibn Majid, qui sont : {cite:al-aalam vol. 3 p. 121}
+- « Le Collier des Soleils et l'Extraction des Fondations des Fondations. »
+- « Tuhfat al-Fuhul in Tamhid al-Usul. »
+- « Le programme distingué en science de la mer riche. »
+- « Explication de Tuhfat al-Fuhul fi Tamhid al-Usul. »
+
+La traduction indique « Cinq lettres », et seules quatre titres apparaissent dans le texte extrait qui la suit.
+
+Il a écrit « Al-'Umda Al-Mahriya fi Dawb al-Ulum al-Bahri », publié. {cite:al-aalam vol. 3 p. 121}
