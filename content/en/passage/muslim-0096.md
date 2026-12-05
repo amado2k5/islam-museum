@@ -2,10 +2,15 @@
 id: passage/muslim-0096
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-0096.md}
 ---
-## Summary
-A report of Usama ibn Zayd in the Book of Faith of Sahih Muslim, about an expedition against the Huraqat of Juhayna. It makes the word of monotheism a protection for life even in battle, and it is among the sharpest reproaches in Sahih Muslim. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]], [[person/usama-ibn-zayd|Usama ibn Zayd]] and [[concept/iman|faith]].
+## Summary
+The narration of Usama ibn Zayd in the book Al-Iman from Sahih Muslim, in a secret to the harqat from Juhaynah, makes the word of monotheism a protector against blood even in times of battle, and is among the most reproachful texts in Sahih Muslim. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/usama-ibn-zayd|Osama bin Zaid]]، و [[concept/iman|Faith]].
+
+## In the Encyclopedia of Islamic Content
+The Islamic Content Encyclopedia includes this hadith on one of its cards. {cite:islamenc 101/23008}

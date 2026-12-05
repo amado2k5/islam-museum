@@ -2,10 +2,15 @@
 id: passage/muslim-2785
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-2785.md}
 ---
-## Summary
-A report of Abu Hurayra in the Book of the Description of the Resurrection, Paradise and Hell of Sahih Muslim: a person's true weight before God is not in his body, with the verse of Surat al-Kahf (105) on the weight given to people on the Day of Resurrection. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]] and [[person/abu-hurayra|Abu Hurayra]].
+## Summary
+The narration of Abu Huraira in the book 'The Description of the Resurrection, Paradise, and Hell' in Sahih Muslim: The true burden of a person is with Allah, not in his body, combined with His saying, 'We will not assign for them weight on the Day of Resurrection' (Al-Kahf 105). {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]].
+
+## In the Encyclopedia of Islamic Content
+The Islamic Content Encyclopedia includes this hadith on one of its cards. {cite:islamenc 101/22891}

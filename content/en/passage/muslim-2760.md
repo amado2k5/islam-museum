@@ -2,10 +2,15 @@
 id: passage/muslim-2760
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-2760.md}
 ---
-## Summary
-A report of Abdullah ibn Masud in the chapter on the argument that God pardons major sins by His grace, in the Book of Repentance of Sahih Muslim: God is jealous of indecencies and loves to be praised. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]] and [[person/abdullah-ibn-masud|Abdullah ibn Masud]].
+## Summary
+The narration of Abdullah ibn Mas'ud in the chapter on evidence for Allah's forgiveness of major sins by His grace from the Book of Repentance in Sahih Muslim; Allah's zeal for immorality and His love for praise. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/abdullah-ibn-masud|Abdullah bin Masoud]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in its records 2760. {cite:sahih-muslim 2760} The museum record classifies it as modern or relic. {cite:sahih-muslim 2760} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 2760}

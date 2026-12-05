@@ -2,10 +2,15 @@
 id: passage/muslim-0246
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muslim-0246.md}
 ---
-## Summary
-A report of Abu Hurayra in the chapter on the radiant bright-limbed, in the Book of Purity of Sahih Muslim. It makes the traces of ablution a sign on the Day of Resurrection by which the community is recognised at the Pool. {cite:sahih-muslim}
 
-## Place in the museum
-Source: [[work/sahih-muslim|Sahih Muslim]]. Mentions [[person/muhammad|Muhammad]], [[person/abu-hurayra|Abu Hurayra]] and [[concept/tahara|purity]].
+## Summary
+The narration of Abu Huraira in the chapter on the radiant purity from the Book of Purification in Sahih Muslim makes the effects of ablution, especially on the Day of Judgment, known to the community at the pond. {cite:sahih-muslim}
+
+## Its location in the museum
+Source [[work/sahih-muslim|Sahih Muslim]]. Mention [[person/muhammad|Mohammed]]، و [[person/abu-hurayra|Abu Huraira]]، و [[concept/tahara|Purity]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/sahih-muslim|Sahih Muslim]], and its reference is in his records 246. {cite:sahih-muslim 246} The museum record classifies it as modern or relic. {cite:sahih-muslim 246} Its text in the museum record is machine-readable from a photocopy of the book. {cite:sahih-muslim 246}
