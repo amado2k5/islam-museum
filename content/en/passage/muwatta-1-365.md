@@ -2,10 +2,15 @@
 id: passage/muwatta-1-365
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-365.md}
 ---
-## Summary
-A report that Malik transmits from Abdullah ibn Yazid al-Madani and from Abu al-Nadr, both from Abu Salama ibn Abd al-Rahman from Aisha, in the chapter on seated voluntary prayer: the Prophet prayed seated and recited seated. When about thirty or forty verses of his recitation remained, he stood, recited standing, then bowed and prostrated, and did the same in the second rak'a. The editor cites al-Bukhari, Muslim, Abu Dawud, al-Nasa'i, Ahmad and al-Tahawi, and refers to al-Tamhid. {cite:muwatta-maruf-1997 p.200}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/aisha|Aisha bint Abi Bakr]], [[person/abu-salama-ibn-abd-al-rahman|Abu Salama ibn Abd al-Rahman]], [[person/abdallah-ibn-yazid-al-madani|Abdallah ibn Yazid al-Madani]] and [[person/abu-al-nadr-salim-ibn-abi-umayya|Abu al-Nadr Salim ibn Abi Umayya]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+Malik narrates it from Abdullah ibn Yazid al-Madani and Abu al-Nadr, both from Abu Salamah ibn Abd al-Rahman from Aisha, in the chapter on what was narrated about sitting in voluntary prayers: The Prophet used to pray while sitting, and recite while sitting. If thirty or forty verses remained of his recitation, he would stand and recite while standing, then bow and prostrate, then do the same in the second rak'ah. It is also narrated by al-Muhaqqiq with al-Bukhari (1119), Muslim (2/163), Abu Dawood (954), al-Nasa'i (3/220), Ahmad, and al-Tahawi from the chains of Malik's companions, and he refers to al-Tamhid (19/169, 21/165). {cite:muwatta-maruf-1997 p.200}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/abu-salama-ibn-abd-al-rahman|abu salama ibn abd al rahman]]، و [[person/abdallah-ibn-yazid-al-madani|abdallah ibn yazid al madani]]، و [[person/abu-al-nadr-salim-ibn-abi-umayya|abu al nadr salim ibn abi umayya]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,365. {cite:muwatta-maruf-1997 1.365} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.365}

@@ -2,10 +2,15 @@
 id: passage/muwatta-1-417
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-417.md}
 ---
-## Summary
-A report that Malik transmits from Ibn Shihab from Urwa ibn al-Zubayr from Aisha, in the chapter on the forenoon prayer: she never saw the Prophet pray the voluntary forenoon prayer, though she liked it. The Prophet would leave off an act he loved to do, fearing people would do it and it would be made obligatory on them. The editor notes that the word "I would like it" is Yahya's, while other transmitters said "I would glorify him", as al-Zurqani reports. The editor cites al-Bukhari, Muslim, Abu Dawud, al-Nasa'i in al-Kubra and Ahmad, and refers to al-Tamhid. {cite:muwatta-maruf-1997 p.218}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/aisha|Aisha bint Abi Bakr]], [[person/urwa-ibn-al-zubayr|Urwa ibn al-Zubayr]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+Malik narrates it from Ibn Shihab from Urwah ibn al-Zubayr from Aisha, in the chapter on the Duha prayer: I have never seen the Prophet pray the voluntary Duha prayer and it is recommended, even though the Prophet would abandon the act while he liked to do it for fear that people would act upon it and become obligatory upon them. The verifier clarifies that the phrase "I will recommend it" is from Yahya's narration, and the other narrators said "to glorify it" as mentioned by Al-Zurqani. The hadith is found in Al-Bukhari (1128), Muslim (2/156), Abu Dawood (1293), Al-Nasa'i in Al-Kubra, and Ahmad among the chains of Malik's companions, and he refers to Al-Tamhid (8/134). {cite:muwatta-maruf-1997 p.218}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/urwa-ibn-al-zubayr|Urwah ibn al-Zubayr]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,417. {cite:muwatta-maruf-1997 1.417} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.417}

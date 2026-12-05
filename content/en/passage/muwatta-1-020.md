@@ -2,10 +2,15 @@
 id: passage/muwatta-1-020
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-020.md}
 ---
-## Summary
-A report that Malik transmits from Dawud ibn al-Husayn, who said a person told him that Abdullah ibn Abbas interpreted the decline of the sun as the shade turning after noon, and the darkness of night as the gathering of its darkness. The editor says the chain is weak because the teacher of Dawud ibn al-Husayn is unknown. Al-Suyuti and al-Zurqani say the informant was Ikrima, whose name Malik hid because of Sa'id ibn al-Musayyab's comments about him; even so the chain is weak for Dawud's narration from Ikrima in particular. {cite:muwatta-maruf-1997 p.42} {cite:muwatta-maruf-1997 p.43}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]], [[person/dawud-ibn-al-husayn|Dawud ibn al-Husayn]] and [[person/ikrima-mawla-ibn-abbas|Ikrima, client of Ibn Abbas]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Dawud ibn al-Husayn who said: A reporter told me that Abdullah ibn Abbas interpreted the setting of the sun as the setting of the sun after noon and the dusk of the night by the gathering of its darkness; this is in the chapter on the setting of the sun and the darkness of the night. The verifier says its chain is weak due to the ignorance of Shaykh Dawud ibn al-Husayn, and he quotes from Al-Suyuti and Al-Zarqani that the narrator is Ikrimah and that Malik kept his name hidden because of Sa'id ibn al-Musayyib's words about him, as mentioned by Ibn Abd al-Barr in Al-Istiddhkar. If this is correct, the chain is also weak due to the weakness of Dawud in his narration from Ikrimah specifically. {cite:muwatta-maruf-1997 p.42} {cite:muwatta-maruf-1997 p.43}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]، و [[person/dawud-ibn-al-husayn|dawud ibn al husayn]]، و [[person/ikrima-mawla-ibn-abbas|Ikrimah, the freed slave of Ibn Abbas]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1.20. {cite:muwatta-maruf-1997 1.20} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.20}

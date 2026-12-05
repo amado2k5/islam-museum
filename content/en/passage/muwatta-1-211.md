@@ -2,10 +2,15 @@
 id: passage/muwatta-1-211
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-211.md}
 ---
-## Summary
-A report that Malik transmits from Yahya ibn Sa'id from Adi ibn Thabit al-Ansari from al-Bara' ibn Azib, in the chapter on recitation in the sunset and night prayers: al-Bara' prayed the night prayer with the Prophet and recited the surah of al-Tin in it. The editor notes that Abu Mus'ab, Suwayd, al-Qa'nabi and Qutayba transmitted it from Malik, in al-Nasa'i, and that it is in the Sahihayn through other channels. He refers to his commentary on al-Tirmidhi (310) and to al-Tamhid. {cite:muwatta-maruf-1997 p.130}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/al-bara-ibn-azib|al-Bara' ibn Azib]], [[person/adi-ibn-thabit-al-ansari|Adi ibn Thabit al-Ansari]] and [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+Malik narrates it from Yahya ibn Sa'id from 'Adi ibn Thabit al-Ansari from al-Bara' ibn 'Azib, in the chapter on recitation in Maghrib and Isha: Al-Bara' prayed Isha with the Prophet and recited Surah At-Tin. The verifier mentions that he narrated it from Malik Abu Mus'ab, Suwayd, Al-Qa'nabi, and Qutaybah in Al-Nasa'i (2/173), and that it is in the two Sahihs without Malik's chain, and he refers to his commentary on Al-Tirmidhi (310) and Al-Muhamid (23/223). {cite:muwatta-maruf-1997 p.130}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/al-bara-ibn-azib|Al-Baraa bin Azib]]، و [[person/adi-ibn-thabit-al-ansari|adi ibn thabit al ansari]]، و [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,211. {cite:muwatta-maruf-1997 1.211} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.211}

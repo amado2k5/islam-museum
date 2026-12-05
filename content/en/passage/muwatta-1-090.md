@@ -2,10 +2,15 @@
 id: passage/muwatta-1-090
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-090.md}
 ---
-## Summary
-A report that Malik transmits from Yazid ibn Abdullah ibn Qusayt al-Laythi, in the chapter on nosebleeds: Sa'id ibn al-Musayyab had a nosebleed while he was praying, went to the room of Umm Salama, the Prophet's wife, was brought water, performed ablution, then came back and built on what he had prayed. The editor notes that Abu Mus'ab, Suwayd and Muhammad ibn al-Hasan transmitted it from Malik. {cite:muwatta-maruf-1997 p.80}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/said-ibn-al-musayyab|Sa'id ibn al-Musayyab]], [[person/yazid-ibn-abdallah-ibn-qusayt|Yazid ibn Abdallah ibn Qusayt]], [[person/umm-salama|Umm Salama Hind bint Abi Umayya]] and [[building/prophets-mosque|the Prophet's Mosque]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Yazid ibn Abdullah ibn Qusayt al-Laythi, in the chapter on what was narrated about nosebleeds: Sa'id ibn al-Musayyib saw a trembling person while praying, so he went to the chamber of Umm Salamah, the Prophet's wife, brought water to perform ablution, then returned and rebuilt on what he had prayed. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, and Muhammad ibn al-Hasan. {cite:muwatta-maruf-1997 p.80}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/yazid-ibn-abdallah-ibn-qusayt|yazid ibn abdallah ibn qusayt]]، و [[person/umm-salama|Umm Salama Hind bint Abi Umayyah]]، و [[building/prophets-mosque|The Prophet's Mosque]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its record is 1.90. {cite:muwatta-maruf-1997 1.90} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.90}

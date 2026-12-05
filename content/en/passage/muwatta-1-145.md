@@ -2,10 +2,15 @@
 id: passage/muwatta-1-145
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-145.md}
 ---
-## Summary
-A ruling of Malik in the chapter on dry ablution for one in sexual impurity: he was asked about a man in sexual impurity who wanted to perform dry ablution but found no dust except salt-marsh dust, whether he may perform dry ablution with it and whether prayer on it is disliked. He said there is no harm in praying on salt marsh or performing dry ablution with it. He argued that God commanded dry ablution with good dust in the verse of Surat al-Ma'ida, so whatever is dust fit for dry ablution, whether salt marsh or otherwise, qualifies. The editor notes that Abu Mus'ab transmitted it from Malik. {cite:muwatta-maruf-1997 p.102}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/tayammum|dry ablution (tayammum)]].
+## Summary
+A fatwa by Malik regarding tayammum in a state of major impurity: He was asked about a janabah (janab) who wanted to perform tayammum but found only soil from a soaked area. Is he performing tayammum with a soaked area, and is it disliked to pray in it? He said: There is nothing wrong with praying in a dry area and performing tayammum from it. He argued that Allah commanded tayammum in Al-Ma'idah in the good area, so everything that is on a plain is performed by tayammum, whether it is a soaked area or otherwise. The researcher mentions that Abu Mus'ab narrated it from Malik. {cite:muwatta-maruf-1997 p.102}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/tayammum|tayammum]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,145. {cite:muwatta-maruf-1997 1.145} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.145}

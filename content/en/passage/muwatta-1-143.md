@@ -2,10 +2,15 @@
 id: passage/muwatta-1-143
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-143.md}
 ---
-## Summary
-The first report in the chapter on dry ablution for one in sexual impurity. Yahya transmits from Malik from Abd al-Rahman ibn Harmala that a man asked Sa'id ibn al-Musayyab about a man in sexual impurity who performed dry ablution and then found water. He said that when he finds water he must bathe for what follows. The editor cites al-Bayhaqi's chain to Abu al-Zinad, that the seven jurists of Medina, among them Sa'id ibn al-Musayyab, used to say that whoever performs dry ablution and prays, then finds water, does not repeat, but performs ablution and bathes for what follows; and that dry ablution from sexual impurity and from minor ablution are alike. {cite:muwatta-maruf-1997 p.101} {cite:muwatta-maruf-1997 p.102}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/said-ibn-al-musayyab|Sa'id ibn al-Musayyab]], [[person/abd-al-rahman-ibn-harmala-al-aslami|Abd al-Rahman ibn Harmala al-Aslami]] and [[person/abu-al-zinad|Abdullah ibn Dhakwan Abu al-Zinad]]. Built on in the chapters on [[concept/tayammum|dry ablution (tayammum)]].
+## Summary
+The first narration regarding tayammum in major impurity. Yahya narrates it from Malik from Abd al-Rahman ibn Harmala that a man asked Sa'id ibn al-Musayyib about whether he performs tayammum and then touches water, and he said: If he reaches water, he must perform ghusl for what he faces. Al-Muhaqqiq narrates from Al-Bayhaqi with his chain of transmission to Abu al-Zinad that the seven jurists of Medina, including Sa'id ibn al-Musayyib, used to say: Whoever prays tayammum and then finds water, there is no repetition upon him, and he should perform wudu for what he faces and wash. Tayammum is both a form of major impurity and wudu. {cite:muwatta-maruf-1997 p.101} {cite:muwatta-maruf-1997 p.102}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/said-ibn-al-musayyab|Saeed bin Al-Musayyib]]، و [[person/abd-al-rahman-ibn-harmala-al-aslami|abd al rahman ibn harmala al aslami]]، و [[person/abu-al-zinad|Abdullah bin Dhakwan Abu Al-Zinad]]. And it is built on it in doors [[concept/tayammum|tayammum]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,143. {cite:muwatta-maruf-1997 1.143} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.143}

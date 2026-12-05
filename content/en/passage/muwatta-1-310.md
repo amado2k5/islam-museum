@@ -2,10 +2,12 @@
 id: passage/muwatta-1-310
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-310.md}
 ---
-## Summary
-A report that Malik transmits as a mursal from Isma'il ibn Abi Hakim, in the chapter on night prayer: the Prophet heard a woman praying at night, asked about her, and was told she was al-Hawla bint Tuwayt, who did not sleep at night. He disliked this until the displeasure showed on his face. Then he said God does not tire until you tire, and ordered them to take on only the deeds they have strength for. The editor explains that the meaning is that God does not tire of the reward until they tire of the deed, which urges steady small deeds, and notes that the report is broken through Isma'il but connects in meaning through sound channels, and is in the Sahihayn from Urwa from Aisha. {cite:muwatta-maruf-1997 p.174} {cite:muwatta-maruf-1997 p.175}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/al-hawla-bint-tuwayt|al-Hawla bint Tuwayt]] and [[person/ismail-ibn-abi-hakim|Isma'il ibn Abi Hakim]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+Malik narrates it from Ismail ibn Abi Hakim in a report in the chapter on night prayer: The Prophet heard a woman praying at night and asked about her. He was told she was Al-Hula, daughter of Tuwayt, who does not sleep at night. He thought about this until he knew the dislike on his face. Then he said, 'Allah does not tire until they grow weary, and He commanded them to take on what work they can muster.' Al-Muhaqqiq quotes Ibn Abd al-Barr that according to scholars, this means that Allah does not tire of reward until they grow weary of work. He encourages them to do little and always and tells them that souls cannot bear to be wasted (Al-Tamhid 1/194), and that the hadith is broken from the narration of Ismail ibn Abi Hakim and is connected in wording and meaning through authentic chains (Al-Tamhid 1/191). It is mentioned that in the two Sahihs it is from the hadith of Urwah from Aisha. {cite:muwatta-maruf-1997 p.174} {cite:muwatta-maruf-1997 p.175}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/al-hawla-bint-tuwayt|al hawla bint tuwayt]]، و [[person/ismail-ibn-abi-hakim|ismail ibn abi hakim]]. And it is built on it in doors [[practice/salah|Prayer]].

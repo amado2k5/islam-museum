@@ -2,16 +2,17 @@
 id: passage/muwatta-1-416
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-416.md}
 ---
-## Overview
-The hadith of [[person/umm-hani-bint-abi-talib|Umm Hani bint Abi Talib]] on the forenoon prayer on the day of the [[event/conquest-of-mecca|Conquest of Mecca]], and on her granting protection to a man. [[person/malik-ibn-anas|Malik]] transmits it from [[person/abu-al-nadr-salim-ibn-abi-umayya|Abu al-Nadr]], from [[person/abu-murra-mawla-aqil|Abu Murra, freedman of Aqil]], from her, in the chapter "on the forenoon prayer" {cite:muwatta-maruf-1997 p.217}.
+## Summary
+Hadith [[person/umm-hani-bint-abi-talib|Umm Hani bint Abi Talib]] In the Duha prayer on [[event/conquest-of-mecca|The Conquest of Mecca]] And in her rent, a man narrates it [[person/malik-ibn-anas|Owner]] About [[person/abu-al-nadr-salim-ibn-abi-umayya|Abi al-Nadr]] About [[person/abu-murra-mawla-aqil|My father is the slave of Aqil]] about it, in the chapter on 'Duha prayer.' {cite:muwatta-maruf-1997 p.217}
 
-## What the hadith reports
-Umm Hani went to the Prophet in the year of the Conquest and found him washing, while [[person/fatima|Fatima]], his daughter, screened him with a cloth. She greeted him, and he said: "Who is this?" She said: "Umm Hani bint Abi Talib." He said: "Welcome, Umm Hani." When he had finished washing, he stood and prayed eight rak'as, wrapped in one garment, and then turned away. She said to him: "O Messenger of God, the son of my mother, [[person/ali-ibn-abi-talib|Ali]], claims that he will kill a man I have given protection to, so-and-so ibn Hubayra." He said: "We have given protection to the one you have protected, Umm Hani." Umm Hani said: "That was at forenoon" {cite:muwatta-maruf-1997 p.217}.
+## What the Hadith narrates
+Umm Hani went to the Prophet in the year of the conquest and found him bathing and [[person/fatima|Fatima]] His daughter covered him with a garment. She greeted him, and he said: "Who is this?" She said: Umm Hani, daughter of Abi Talib. He said: "Welcome, Umm Hani." When he finished washing him, he stood up and prayed eight rak'ahs wrapped in one garment, then left. She said to him: O Messenger of Allah, my mother's son claimed [[person/ali-ibn-abi-talib|Ali]] He fought a man whom he hired, so-and-so ibn Hubayrah. He said: "We have rewarded whoever you hired, O Umm Hani." Umm Hani said: That was in the morning. {cite:muwatta-maruf-1997 p.217}
 
-## Transmission, as the editor sets it out
-The editor notes the transmitters from Malik: Abu Mus'ab al-Zuhri, and from him Ibn Hibban (1188); Ishaq ibn 'Isa in Ahmad (6/425); Isma'il ibn Abi Uways in al-Bukhari (357); Suwayd ibn Sa'id; al-Qa'nabi, in al-Bukhari (280, 6158) and al-Bayhaqi; Abdallah ibn Yusuf in al-Bukhari (3171) and in al-Adab al-Mufrad; Ibn al-Qasim; Ibn Mahdi in Ahmad and al-Nasa'i (1/26); Ubayd Allah ibn Abd al-Majid in al-Darimi; Muhammad ibn al-Hasan; and Yahya ibn Yahya al-Naysaburi in Muslim (1/182). See also al-Tamhid (21/186). {cite:muwatta-maruf-1997 p.217}
+## Authentication as mentioned by the investigator
+It was narrated from Malik Abu Mus'ab al-Zuhri and through him by Ibn Hibban (1188), Ishaq ibn Isa with Ahmad (6/425), Isma'il ibn Abi Uways with al-Bukhari (357), Suwayd ibn Sa'id, al-Qa'nabi with al-Bukhari (280, 6158), al-Bayhaqi, Abdullah ibn Yusuf with al-Bukhari (3171), and in al-Adab al-Mufrad, Ibn al-Qasim, Ibn Mahdi with Ahmad and al-Nasa'i (1/26), Ubayd Allah ibn Abd al-Majid with al-Darimi, Muhammad ibn al-Hasan, and Yahya ibn Yahya al-Nisaburi with Muslim (1/182); see al-Tamhid (21/186). {cite:muwatta-maruf-1997 p.217}
 
-## Its place in the museum
-The hadith is a foundation among Sunnis for the forenoon prayer and for the validity of a woman granting protection. It adds, to the picture of the day of the [[place/mecca|Conquest of Mecca]], a scene from the Prophet's household. See [[practice/salah|Prayer]]. {cite:muwatta-maruf-1997 p.217}
+## Its location in the museum
+The hadith is originally established among the Sunnis in the Duha prayer and in the permissibility of hiring a woman, and it is added to the image of the Day of Conquest [[place/mecca|Mecca]] A scene from the Prophet's house; see [[practice/salah|Prayer]]. {cite:muwatta-maruf-1997 p.217}

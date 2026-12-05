@@ -2,10 +2,15 @@
 id: passage/muwatta-1-420
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-420.md}
 ---
-## Summary
-A report that Malik transmits from Ibn Shihab from Ubayd Allah ibn Abdullah ibn Utba ibn Mas'ud from his father Abdullah ibn Utba, in the chapter on the total of the forenoon prayer: he came to Umar ibn al-Khattab at midday and found him praying a voluntary prayer. He stood behind him, and Umar brought him up until he stood level with him on his right. When Yarfa, Umar's chamberlain, came, he stepped back and they formed a row behind him. The editor identifies Yarfa as Umar's chamberlain, and notes that Abu Mus'ab, Suwayd and Muhammad ibn al-Hasan transmitted it. {cite:muwatta-maruf-1997 p.219}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/abdallah-ibn-utba-ibn-masud|Abdallah ibn Utba ibn Mas'ud al-Hudhali]], [[person/ubaydallah-ibn-abdallah-ibn-utba|Ubayd Allah ibn Abdullah ibn Utba]], [[person/yarfa-hajib-umar|Yarfa, chamberlain of Umar]] and [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Ibn Shihab from Ubayd Allah ibn Abdullah ibn Utbah ibn Mas'ud from his father Abdullah ibn Utbah, in the chapter on the Mosque of the Subhan al-Duha: He entered upon Umar ibn al-Khattab in al-Hajarah and found him praying a voluntary prayer. He stood behind him and brought Umar close until he placed his shoe on his right. When he came to raise Umar's eyebrow, he stayed behind and then stood behind him. The researcher knows Yarfa' as Umar's eyebrow, and it is mentioned that he narrated it from Malik, Abu Mus'ab, Suwayd, and Muhammad ibn al-Hasan. {cite:muwatta-maruf-1997 p.219}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/abdallah-ibn-utba-ibn-masud|Abdullah bin Utbah bin Masoud Al-Hudhali]]، و [[person/ubaydallah-ibn-abdallah-ibn-utba|Ubaydullah bin Abdullah bin Utbah]]، و [[person/yarfa-hajib-umar|yarfa hajib umar]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,420. {cite:muwatta-maruf-1997 1.420} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.420}

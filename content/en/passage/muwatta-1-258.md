@@ -2,10 +2,15 @@
 id: passage/muwatta-1-258
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-258.md}
 ---
-## Summary
-A saying of Malik in the chapter on one who stands up after completing a prayer or after two rak'as: whoever forgets in his prayer and stands after completing the four rak'as, recites and bows, then when he raises his head from bowing remembers that he had completed the prayer, should return and sit and not prostrate. If he had already made one of the two prostrations, he need not make the other; then when he finishes his prayer he makes two prostrations while seated after the salam. The editor notes that Abu Mus'ab and Suwayd transmitted it. {cite:muwatta-maruf-1997 p.152} {cite:muwatta-maruf-1997 p.153}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A statement from Malik in the chapter on one who stands after completing or in the two rak'ahs: Whoever neglects his prayer and stands after completing the four rak'ahs, recites and then bows. When he lifts his head from his bowing, it is mentioned that he has completed it, so he returns and sits but does not prostrate. If he prostrates one of the two prostrations, he does not see fit to prostrate the other. Then, after completing his prayer, he prostrates two prostrations while sitting after the tasleem. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Suwayd. {cite:muwatta-maruf-1997 p.152} {cite:muwatta-maruf-1997 p.153}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,258. {cite:muwatta-maruf-1997 1.258} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.258}

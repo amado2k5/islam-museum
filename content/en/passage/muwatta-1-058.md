@@ -2,10 +2,15 @@
 id: passage/muwatta-1-058
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-058.md}
 ---
-## Summary
-A report that Malik was told that Ali ibn Abi Talib and Abdullah ibn Abbas did not perform ablution from food touched by fire. The editor notes that al-Bayhaqi transmitted reports to this effect from both, and Abd al-Razzaq gave similar reports in his Musannaf. {cite:muwatta-maruf-1997 p.62}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]] and [[person/abdullah-ibn-abbas|Abdullah ibn Abbas]]. Built on in the chapters on [[practice/wudu|ablution]].
+## Summary
+A message on the chapter on abandoning ablution from what was touched by fire: Malik narrates that he heard that Ali ibn Abi Talib and Abdullah ibn Abbas were not performing ablution with what was touched by fire. The editor mentions that al-Bayhaqi narrated from them with this meaning, and that Abd al-Razzaq narrated reports with the same meaning in his author. {cite:muwatta-maruf-1997 p.62}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/ali-ibn-abi-talib|Ali ibn Abi Talib]]، و [[person/abdullah-ibn-abbas|Abdullah bin Abbas]]. And it is built on it in doors [[practice/wudu|wudu]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1.58. {cite:muwatta-maruf-1997 1.58} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.58}

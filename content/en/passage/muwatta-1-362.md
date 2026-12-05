@@ -2,10 +2,15 @@
 id: passage/muwatta-1-362
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-362.md}
 ---
-## Summary
-A report that Malik transmits from Ibn Shihab from Abdullah ibn Amr ibn al-As, in the chapter on the merit of the standing prayer over the seated prayer: when they came to Medina, a severe fever afflicted them, and the Prophet came out to people who were praying their voluntary prayers seated, and told them the seated person's prayer is like half the standing person's. The editor notes that the transmitters from Malik gave it as a mursal through this chain, since Zuhri did not meet Abdullah ibn Amr; several chains connect them, and the strong disagreement over Ibn Shihab's report is explained in al-Tamhid. {cite:muwatta-maruf-1997 p.198}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/abdullah-ibn-amr-ibn-al-as|Abdullah ibn Amr ibn al-As]], [[person/muhammad-ibn-shihab-al-zuhri|Muhammad ibn Shihab al-Zuhri]] and [[place/medina|Medina]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+Malik narrates it from Ibn Shihab from Abdullah ibn Amr ibn al-As, in the chapter on the virtue of the prayer of the Qa'im over the prayer of the Qa'im: When they arrived in Medina, they were struck by a severe epidemic of illness, so the Prophet went out to the people while they were praying their voluntary prayers sitting and informed them that the prayer of the Qa'im is like half the prayer of the Qa'im. The verifier mentions that he narrated it from Malik Abu Mus'ab, Suwayd, and Muhammad ibn al-Hasan, and he reports from Ibn Abd al-Barr that the group of narrators narrated it from Malik with this chain of transmission as mursal because al-Zuhri did not meet Abdullah ibn Amr, and that he transmitted chains of transmission from those who connected them despite the strong disagreement regarding Ibn Shihab regarding it (Al-Tamhid 12/45–47). {cite:muwatta-maruf-1997 p.198}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/abdullah-ibn-amr-ibn-al-as|Abdullah bin Amr bin Al-As]]، و [[person/muhammad-ibn-shihab-al-zuhri|Muhammad bin Shihab al-Zuhri]]، و [[place/medina|Medina]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,362. {cite:muwatta-maruf-1997 1.362} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.362}

@@ -2,10 +2,15 @@
 id: passage/muwatta-1-009
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-009.md}
 ---
-## Summary
-A report that Malik transmits from Yazid ibn Ziyad from Abd Allah ibn Rafi', client of Umm Salama, in the chapter on the times of prayer: he asked Abu Hurayra about the time of prayer, and Abu Hurayra explained it by shadow: noon when a person's shadow equals his height, afternoon when it is twice his height, maghrib at sunset, isha to a third of the night, and dawn in the remaining darkness of night, glossing the ghabash as ghalas. The editor notes Ibn Abd al-Barr's view that the report is stopped at Abu Hurayra in the Muwatta, and that times cannot be known by opinion but only by transmission. {cite:muwatta-maruf-1997 p.38}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abu-hurayra|Abu Hurayra]], [[person/abdallah-ibn-rafi-mawla-umm-salama|Abdallah ibn Rafi', client of Umm Salama]], [[person/yazid-ibn-ziyad-al-madani|Yazid ibn Ziyad al-Madani]] and [[person/umm-salama|Umm Salama Hind bint Abi Umayya]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Yazid ibn Ziyad from Abdullah ibn Rafi', the freedman of Umm Salama, regarding the strength and strength of prayer: He asked Abu Huraira about the time of prayer, and he explained it to him by 'dhuhl': Dhuhr when a person's shade is equal to his, Asr when it becomes equal to two, Maghrib at sunset, Isha until a third of the night, and Fajr in the remaining darkness of the night. The narrator interpreted the 'hawbash' as 'ghils'. The researcher reports from Ibn Abd al-Barr that he is suspended in the Muwatta according to a group of his narrators, and that 'the miqat is not taken by opinion and is only understood by stopping' (Al-Tamhid 23/86). {cite:muwatta-maruf-1997 p.38}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abu-hurayra|Abu Huraira]]، و [[person/abdallah-ibn-rafi-mawla-umm-salama|abdallah ibn rafi mawla umm salama]]، و [[person/yazid-ibn-ziyad-al-madani|yazid ibn ziyad al madani]]، و [[person/umm-salama|Umm Salama Hind bint Abi Umayyah]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1.9. {cite:muwatta-maruf-1997 1.9} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.9}

@@ -2,10 +2,12 @@
 id: passage/muwatta-1-480
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-480.md}
 ---
-## Summary
-A report from Malik that he was told that the first thing considered of a servant's deeds is the prayer; if it is accepted, the rest of his deeds are considered, and if it is not accepted, none of his deeds are considered, in the chapter on practice in the congregational prayer. The editor notes that Ibn Abd al-Barr said such a thing is not an opinion but a directive, and that it is transmitted connected through sound channels from Tamim al-Dari and Abu Hurayra (al-Tamhid). The editor finds Tamim's report sound in Ahmad, al-Darimi, Abu Dawud (866), Ibn Majah (1426) and al-Hakim, while Abu Hurayra's report, although al-Tirmidhi judged it good (413), is weak and unsteady, as al-Daraqutni showed in his Ilal, and al-Mizzi said in Tahdhib al-Kamal that it is an unsteady hadith. {cite:muwatta-maruf-1997 p.246} {cite:muwatta-maruf-1997 p.247}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/yahya-ibn-said-al-ansari|Yahya ibn Sa'id ibn Qays al-Ansari]], [[person/tamim-al-dari|Tamim al-Dari]] and [[person/abu-hurayra|Abu Hurayra]]. Built on in the chapters on [[practice/salah|prayer]] and [[concept/akhira|the Hereafter: the grave, resurrection and reckoning]].
+## Summary
+A report narrated by Malik from Yahya ibn Sa'id that he heard that the first thing to consider of a servant's deeds is prayer; if accepted, he looks at what remains of his deeds; if it is not accepted, he does not consider any of his deeds; this is in the chapter of the comprehensive prayer. The verifier reports from Ibn Abd al-Barr that something like this is not an opinion but rather a pause, and that it was narrated with a chain of authentic chains from the hadith of Tamim al-Dari and Abu Huraira (Al-Tamhid 24/79–80). The verifier believes that the hadith of Tamim is with Ahmad, Al-Darimi, Abu Dawood (866), Ibn Majah (1426), and Al-Hakim's chain of transmission is authentic, and that the hadith of Abu Huraira, although graded good by Al-Tirmidhi (413), is weak and unstable, as Al-Daraqutni explained in 'Al-'Ilal.' He also quotes Al-Mizzi in Tahdhib Al-Kamal that it is a disturbed hadith. {cite:muwatta-maruf-1997 p.246} {cite:muwatta-maruf-1997 p.247}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/yahya-ibn-said-al-ansari|Yahya bin Saeed bin Qais Al-Ansari]]، و [[person/tamim-al-dari|Tamim Al-Dari]]، و [[person/abu-hurayra|Abu Huraira]]. And it is built on it in doors [[practice/salah|Prayer]]، و [[concept/akhira|The Hereafter: The Grave, Resurrection, and Reckoning]].

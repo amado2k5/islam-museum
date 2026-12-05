@@ -2,10 +2,15 @@
 id: passage/muwatta-1-069
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-069.md}
 ---
-## Summary
-A report that Malik transmits from Nu'aym ibn Abdullah al-Mujmir that he heard Abu Hurayra say, in the chapter on general rules of ablution: whoever performs ablution well and then goes out seeking prayer is in prayer as long as he seeks it; one of his steps is written as a good deed and the other erases a sin. Whoever hears the call to prayer should not hurry, for the greatest reward goes to the one who lives farthest away because of his many steps. The editor notes that Ibn Abd al-Barr said it is stopped at Abu Hurayra in the Muwatta, while its meaning connects to the Prophet through sound reports from Abu Sa'id al-Khudri and others, and that such a matter is not said by opinion. {cite:muwatta-maruf-1997 p.71} {cite:muwatta-maruf-1997 p.72}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abu-hurayra|Abu Hurayra]], [[person/nuaym-ibn-abdallah-al-mujmir|Nu'aym ibn Abdullah al-Mujmir]] and [[person/abu-said-al-khudri|Abu Sa'id al-Khudri]]. Built on in the chapters on [[practice/wudu|ablution]] and [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Nu'aym ibn Abdullah al-Mujammar that he heard Abu Huraira say, in the chapter on the comprehensive ablution: Whoever performs ablution and improves his ablution and then leaves intending to pray, he is in prayer as long as he intends it. One of his steps is recorded as a good deed and the other erases a bad one. Whoever hears the iqama should not hasten, for the greatest reward is the farthest from them due to frequent mistakes. The researcher reports from Ibn Abd al-Barr that he is suspended in the Muwatta' and did not exceed Abu Huraira, and that its meaning connects to the Prophet through authentic chains from Abu Sa'id al-Khudri and others, and the same is not said by opinion (Al-Tamhid 16/201–202). {cite:muwatta-maruf-1997 p.71} {cite:muwatta-maruf-1997 p.72}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abu-hurayra|Abu Huraira]]، و [[person/nuaym-ibn-abdallah-al-mujmir|nuaym ibn abdallah al mujmir]]، و [[person/abu-said-al-khudri|Abu Saeed Al-Khudri]]. And it is built on it in doors [[practice/wudu|wudu]]، و [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1.69. {cite:muwatta-maruf-1997 1.69} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.69}

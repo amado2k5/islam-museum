@@ -2,10 +2,15 @@
 id: passage/muwatta-1-162
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-162.md}
 ---
-## Summary
-A saying of Malik transmitted by Yahya in the chapter on the woman with irregular bleeding: the practice of the people of Medina is that when an irregularly bleeding woman has prayed, her husband may be intimate with her. Likewise a woman after childbirth who has reached the limit of when women hold back blood, and then sees blood after that, is like the irregularly bleeding woman, and her husband may be intimate with her. The editor notes that Abu Mus'ab and Suwayd transmitted it from Malik. {cite:muwatta-maruf-1997 p.108}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/malik-ibn-anas|Malik ibn Anas]]. Built on in the chapters on [[concept/hayd|menstruation]].
+## Summary
+A statement from Malik narrated by Yahya in the chapter on istihada (istihada): The ruling among the people of Medina is that if a woman who prays, her husband may affect her, and likewise postpartum women reach the maximum point where women hold blood and then see blood afterward, she is considered like a woman who is bleeding and her husband affects her. The verifier mentions that he narrated it from Malik Abu Mus'ab and Suwayd. {cite:muwatta-maruf-1997 p.108}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/malik-ibn-anas|Malik ibn Anas]]. And it is built on it in doors [[concept/hayd|hayd]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,162. {cite:muwatta-maruf-1997 1.162} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.162}

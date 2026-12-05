@@ -2,10 +2,15 @@
 id: passage/muwatta-1-088
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-088.md}
 ---
-## Summary
-The first report in the chapter on nosebleeds. Yahya transmits from Malik from Nafi' that Abdullah ibn Umar, when he had a nosebleed during prayer, left, performed ablution, came back, built on what he had prayed, and did not speak. The editor cites al-Bayhaqi quoting al-Shafi'i, who said that Ibn Umar and Ibn al-Musayyab did not see blood as requiring ablution, and that their "ablution" meant washing the blood from the body, not the prayer ablution, since the Arabs call washing some limbs ablution. {cite:muwatta-maruf-1997 p.80}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdullah-ibn-umar|Abdullah ibn Umar ibn al-Khattab]], [[person/nafi-mawla-ibn-umar|Nafi', client of Ibn Umar]] and [[person/al-shafii|Muhammad ibn Idris al-Shafi'i]]. Built on in the chapters on [[practice/salah|prayer]] and [[practice/wudu|ablution]].
+## Summary
+The first report is in the chapter on what was mentioned about nosebleeds. Yahya narrates it from Malik from Nafi' that when Abdullah ibn Umar was in prayer, he would turn away and perform ablution, then return, build on what he prayed and did not speak. Al-Muhaqqiq reports from Al-Bayhaqi that Ibn Umar and Ibn Al-Musayyib did not see ablution in blood, but rather their ablution meant washing the blood and what affected the body, not the ablution of prayer, and that the Arabs call washing some limbs wudu (Al-Sunan 1/143). {cite:muwatta-maruf-1997 p.80}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdullah-ibn-umar|Abdullah bin Umar bin Al-Khattab]]، و [[person/nafi-mawla-ibn-umar|nafi mawla ibn umar]]، و [[person/al-shafii|Muhammad bin Idris al-Shafi'i]]. And it is built on it in doors [[practice/salah|Prayer]]، و [[practice/wudu|wudu]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1.88. {cite:muwatta-maruf-1997 1.88} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.88}

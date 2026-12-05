@@ -2,10 +2,15 @@
 id: passage/muwatta-1-112
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-112.md}
 ---
-## Summary
-A report from Malik that he was told Aisha was asked about a woman's bath from sexual impurity, and she said that she should pour three handfuls of water on her head and work through her hair with her hands. The editor explains a handful as filling both hands with water, and that the hadith of Umm Salama in Muslim and al-Tirmidhi supports it. Abd al-Razzaq reports that Abu Hurayra asked Aisha about a woman who unbraids her hair when she bathes, and she replied that if she had poured three times over her head, that suffices. {cite:muwatta-maruf-1997 p.89} {cite:muwatta-maruf-1997 p.90}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/aisha|Aisha bint Abi Bakr]] and [[person/umm-salama|Umm Salama Hind bint Abi Umayya]]. Built on in the chapters on [[concept/tahara|purity]].
+## Summary
+A report on the practice of washing after major impurity: Malik narrates that he heard that Aisha was asked about washing a woman from major impurity, and she said: 'She will cover her head with three handfuls of water and press her head with her hands.' The researcher explains the handful as filling the hands with water and 'daghth' by treating the hair on the head with the hand. He mentions that the hadith of Umm Salama in Sahih Muslim and Al-Tirmidhi (105) supports this, and that Abd al-Razzaq narrated that Abu Huraira asked Aisha about a woman who breaks her hair when she washes her hair, and she said: And if she spent an ounce on it? If she empties her head three times, that is sufficient. {cite:muwatta-maruf-1997 p.89} {cite:muwatta-maruf-1997 p.90}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/aisha|Aisha bint Abi Bakr]]، و [[person/umm-salama|Umm Salama Hind bint Abi Umayyah]]. And it is built on it in doors [[concept/tahara|Purity]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference is in its records 1,112. {cite:muwatta-maruf-1997 1.112} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.112}

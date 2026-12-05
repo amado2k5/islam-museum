@@ -2,10 +2,15 @@
 id: passage/muwatta-1-334
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-334.md}
 ---
-## Summary
-A report that Malik transmits from Abd al-Rahman ibn al-Qasim that he heard Abdullah ibn Amir ibn Rabi'a say that he prays the witr while he hears the iqama, or after dawn, and Abd al-Rahman is unsure which he said, in the chapter on the witr after dawn. The editor notes that Abu Mus'ab and Muhammad ibn al-Hasan transmitted it. {cite:muwatta-maruf-1997 p.185}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/abdallah-ibn-amir-ibn-rabia|Abdallah ibn Amir ibn Rabi'a]] and [[person/abd-al-rahman-ibn-al-qasim|Abd al-Rahman ibn al-Qasim]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Abd al-Rahman ibn al-Qasim that he heard Abdullah ibn Amir ibn Rabi'ah say that he would recite Witr while listening to the iqamah or after Fajr. Abd al-Rahman doubts that, meaning he said this while it is in the chapter of Witr after Fajr. The verifier mentions that he narrated it from Malik, Abu Mus'ab, and Muhammad ibn al-Hasan. {cite:muwatta-maruf-1997 p.185}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/abdallah-ibn-amir-ibn-rabia|abdallah ibn amir ibn rabia]]، و [[person/abd-al-rahman-ibn-al-qasim|Abd al-Rahman ibn al-Qasim]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,334. {cite:muwatta-maruf-1997 1.334} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.334}

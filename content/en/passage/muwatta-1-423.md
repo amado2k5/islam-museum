@@ -2,10 +2,15 @@
 id: passage/muwatta-1-423
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-423.md}
 ---
-## Summary
-A report that Malik transmits from Zayd ibn Aslam from Ata ibn Yasar that Ka'b al-Ahbar said, in the chapter on the strictness against passing in front of one who prays: if the passer-by knew what was upon him, being swallowed up by the earth would be better for him than passing in front of him. The editor notes that Abu Mus'ab, Suwayd, Abd al-Razzaq and Muhammad ibn al-Hasan transmitted it. {cite:muwatta-maruf-1997 p.221}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/kab-al-ahbar|Ka'b al-Ahbar]], [[person/ata-ibn-yasar|Ata ibn Yasar]] and [[person/zayd-ibn-aslam|Zayd ibn Aslam]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Zayd ibn Aslam from Ata ibn Yasar that Ka'b al-Ahbar said, in the chapter on the emphasis on someone passing in front of the worshipper: If the passerby in front of the worshipper knew what he should do, it would be better for him to be swallowed than to pass by him. The verifier mentions that he narrated it from Malik, Abu Mus'ab, Suwayd, Abd al-Razzaq, and Muhammad ibn al-Hasan. {cite:muwatta-maruf-1997 p.221}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/kab-al-ahbar|ink heel]]، و [[person/ata-ibn-yasar|Ata bin Yasar]]، و [[person/zayd-ibn-aslam|zayd ibn aslam]]. And it is built on it in doors [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,423. {cite:muwatta-maruf-1997 1.423} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.423}

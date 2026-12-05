@@ -2,10 +2,15 @@
 id: passage/muwatta-1-157
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-157.md}
 ---
-## Summary
-The first hadith in the chapter on the woman with irregular bleeding. Yahya transmits from Malik from Hisham ibn Urwa from his father from Aisha: Fatima bint Abi Hubaysh complained to the Prophet that she was not clean, and asked whether she should leave off prayer. He told her it is a vein's blood and not menstruation, and that she should leave off prayer when her menses comes, and when its time has passed she should wash off the blood and pray. The editor cites al-Bukhari, Abu Dawud, al-Nasa'i, Ibn Hibban, al-Daraqutni and al-Shafi'i, and refers to al-Tamhid. {cite:muwatta-maruf-1997 p.106} {cite:muwatta-maruf-1997 p.107}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/muhammad|Muhammad]], [[person/fatima-bint-abi-hubaysh|Fatima bint Abi Hubaysh]], [[person/aisha|Aisha bint Abi Bakr]] and [[person/hisham-ibn-urwa|Hisham ibn Urwa]]. Built on in the chapters on [[concept/hayd|menstruation]] and [[practice/salah|prayer]].
+## Summary
+The first hadith is in the chapter on istahida. Yahya narrates it from Malik from Hisham ibn Urwah from his father from Aisha: Fatimah bint Abi Hubaysh complained to the Prophet that she was not pure and asked him to stop praying. He informed her that it was blood from sweat, not menstruation, and ordered her to abandon prayer when menstruation began. When her time passed, she washed the blood and prayed. It is also narrated by the Muhaqqiq with Al-Bukhari (306), Abu Dawood (283), Al-Nasa'i (1/124), Ibn Hibban (1350), Al-Daraqutni, and Al-Shafi'i from the chains of Malik's companions, and he refers to Al-Tamhid (22/102). {cite:muwatta-maruf-1997 p.106} {cite:muwatta-maruf-1997 p.107}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/muhammad|Mohammed]]، و [[person/fatima-bint-abi-hubaysh|fatima bint abi hubaysh]]، و [[person/aisha|Aisha bint Abi Bakr]]، و [[person/hisham-ibn-urwa|hisham ibn urwa]]. And it is built on it in doors [[concept/hayd|hayd]]، و [[practice/salah|Prayer]].
+
+## Introduction to the section
+This clip is recorded in the museum from [[work/muwatta-malik|Al-Muwatta]], and its reference in its records is 1,157. {cite:muwatta-maruf-1997 1.157} The museum record classifies it as a novel in the Muwatta. {cite:muwatta-maruf-1997 1.157}

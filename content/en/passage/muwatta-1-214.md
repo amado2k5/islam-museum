@@ -2,10 +2,12 @@
 id: passage/muwatta-1-214
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-05), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-05, source: content/ar/passage/muwatta-1-214.md}
 ---
-## Summary
-A report that Malik transmits from Humayd al-Tawil from Anas ibn Malik, in the chapter on what is done in recitation: Anas stood behind Abu Bakr, Umar and Uthman, and none of them recited the basmala aloud when they opened the prayer. The editor notes that Ibn Abd al-Barr said it is stopped in the Muwatta with most of its transmitters, and that some raised it from Malik, mentioning the Prophet, which is not preserved from him. He says that Qatada's report from Anas in the Sahihayn, that the Prophet, Abu Bakr and Umar opened the prayer with "Praise belongs to God, Lord of the worlds", exaggerates the disorder among Anas's transmitters. {cite:muwatta-maruf-1997 p.131} {cite:muwatta-maruf-1997 p.132}
 
-## Place in the museum
-Belongs to [[passage/muwatta-kitab-01-salat|the Muwatta, Book of Prayer]]. Source: [[work/muwatta-malik|the Muwatta]]. Mentions [[person/anas-ibn-malik|Anas ibn Malik]], [[person/abu-bakr|Abu Bakr al-Siddiq]], [[person/umar-ibn-al-khattab|Umar ibn al-Khattab]], [[person/uthman-ibn-affan|Uthman ibn Affan]] and [[person/humayd-al-tawil|Humayd al-Tawil]]. Built on in the chapters on [[practice/salah|prayer]].
+## Summary
+A report narrated by Malik from Humayd al-Tawil from Anas ibn Malik, in the chapter on the practice of recitation: Anas stood behind Abu Bakr, Umar, and Uthman, none of whom would recite the Basmala aloud when he began the prayer. The verifier mentions that he narrated it from Malik Abu Mus'ab, Suwayd, and Ibn Wahb according to al-Tahawi, and he reports from Ibn Abd al-Barr that it is suspended in the Muwatta' according to the group of its narrators, and that a group raised it from Malik by mentioning the Prophet, but this is not preserved from him (Al-Tamhid 2/228). It is mentioned that in the two Sahihs from Qatadah from Anas, the Prophet, Abu Bakr, and Umar used to begin the prayer with praise be to Allah, Lord of the worlds. He considers that what Ibn Abd al-Barr mentioned about the confusion of Anas's companions in this hadith is an exaggeration. {cite:muwatta-maruf-1997 p.131} {cite:muwatta-maruf-1997 p.132}
+
+## Its location in the museum
+falls into [[passage/muwatta-kitab-01-salat|Al-Muwatta, Book of Prayer]]. Source [[work/muwatta-malik|Al-Muwatta]]. Mention [[person/anas-ibn-malik|Anas bin Malik]]، و [[person/abu-bakr|Abu Bakr al-Siddiq]]، و [[person/umar-ibn-al-khattab|Omar ibn al-Khattab]]، و [[person/uthman-ibn-affan|Othman bin Affan]]، و [[person/humayd-al-tawil|Hamid Al-Taweel]]. And it is built on it in doors [[practice/salah|Prayer]].
