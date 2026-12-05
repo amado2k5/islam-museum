@@ -1261,6 +1261,9 @@ open a new block on top with the new version and today's date.
 - Volume numbers corrected on eight Arabic event pages drafted from Hasan Ibrahim Hasan: the Aleppo pages of 351 and 384 AH and the Baghdad page of 320 AH are in vol. 3 (BBib-Alex-05592), and Edessa 539 AH, Aleppo 532 and 579 AH and Damascus 548 AH are in vol. 4 (BBib-Alex-05593).
 - The Arabic page on the Fiqh Council of North America's paper on transgenderism now attributes its rulings to the paper (a tentative draft by Dr. Yasir Qadhi) rather than to a council resolution, matching the page's own heading and its "tentative draft" label.
 
+### Added
+- Four more Arabic event pages from Hasan Ibrahim Hasan: the Mongol taking of Bukhara and Samarkand in 616-617 AH, the siege of Baghdad in 529 AH and the deposition of al-Rashid, and the battle of al-Buhayra between the Almohads and the Almoravids.
+
 ## v3.1.0 — 2026-11-30
 ### Fixed
 - **Machine-translation import treats Eastern and Western digits as the same number (3 December 2026).** A translator that writes a year in Urdu or Arabic-Indic digits no longer makes the importer reject a page whose numbers are otherwise unchanged. Lost or altered numbers are still rejected.
