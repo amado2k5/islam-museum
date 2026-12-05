@@ -3901,7 +3901,7 @@ why:
     con una API pública: cualquiera puede reutilizar el museo, bifurcarlo, traducirlo
     o construir sobre él.'
   diff_language: Primero el árabe. El museo se escribe en árabe antes que en cualquier
-    otro idioma, con ediciones completas en inglés y urdu a su lado, invirtiendo el
+    otro idioma, con ediciones completas en inglés, urdu, francés, español, turco e indonesio a su lado, invirtiendo el
     orden habitual, en el que esta historia se escribe sobre el mundo arabófono en
     otras lenguas.
   diff_structure: Un grafo con fuentes, no un montón de páginas. Cada entrada es un
@@ -4022,7 +4022,7 @@ developers:
     *), así que los navegadores pueden llamar a la API directamente.'
   col_endpoint: Endpoint
   col_returns: Qué devuelve
-  ep1: 'El índice de la API: versión, las 22 clases de registro y las licencias en
+  ep1: 'El índice de la API: versión, las 26 clases de registro y las licencias en
     formato legible por máquina.'
   ep2: 'Totales en vivo: cuántos registros existen y cuántos por clase.'
   ep3: 'Un manifiesto de una clase: cuántos registros tiene y sus fragmentos acotados. El índice completo de la clase está en cada versión publicada del conjunto de datos.'
@@ -4038,6 +4038,21 @@ developers:
   ep10: 'Partes acotadas de un archivo de función, como ansab: un manifiesto nombra cada fragmento, dividido por sección y luego por las primeras letras del slug. El archivo completo sigue igual.'
   ep8: 'El conjunto de datos archivado en Zenodo, con un DOI permanente para citarlo:
     10.5281/zenodo.23692511.'
+  livegraph_title: 'El grafo, en vivo: consúltalo en Neo4j'
+  livegraph_1: 'El mismo grafo funciona también en vivo, como una base de datos Neo4j que
+    puedes consultar: 93.517 nodos y 130.565 relaciones, en 78 tipos de relación,
+    sincronizados desde este repositorio. Su forma — las clases, los tipos de
+    conexión y sus conteos — está publicada en
+    https://api.islam.museum/v1/graph/shape, y su estado en
+    https://api.islam.museum/v1/graph/health. En este sitio, el explorador de
+    conexiones (/es/graph/, con su mesa de trabajo y sus vistas guardadas) hace las
+    mismas preguntas desde una página.'
+  livegraph_2: 'Los asistentes de IA pueden consultarlo directamente: el servidor MCP del
+    museo está en vivo en https://api.islam.museum/v1/graph/mcp, con seis
+    herramientas — find_entity, get_entity_neighborhood, find_historical_connection,
+    trace_intellectual_lineage, explore_arabic_root_history y
+    compare_scholarly_viewpoints. No se necesita ninguna clave. Los datos del grafo
+    tienen las mismas licencias que todo lo demás aquí: datos CC0, prosa CC BY-SA 4.0.'
   examples_title: Consultas de ejemplo, con resultados reales
   examples_intro: Todo lo que sigue lo devolvió la API en vivo en noviembre de 2026,
     recortado solo por extensión.
@@ -4071,7 +4086,7 @@ developers:
   col_type: Tipo
   col_meaning: Significado
   f_id: El identificador permanente del registro, class/slug.
-  f_class: 'Una de las 24 clases: person, place, building, work, event, passage, source,
+  f_class: 'Una de las 26 clases: person, place, building, work, event, passage, source,
     invention, award…'
   f_label: El nombre del registro en árabe, inglés, urdu, francés, español, turco
     e indonesio, según disponibilidad.
@@ -4147,13 +4162,13 @@ developers:
     en las que se apoyan, los resúmenes llevan sus citas, y los puntos controvertidos
     conservan sus lecturas, etiquetadas en lugar de aplanadas. Puedes consultar no
     solo lo que dice el museo, sino en qué se apoya.'
-  u3_title: Primero el árabe, tres ediciones en todo
+  u3_title: Primero el árabe, siete ediciones en todo
   u3_body: El grafo se escribe primero en árabe (las etiquetas y los resúmenes en
-    árabe son el original, no una traducción), con ediciones completas en inglés y
-    urdu de todo, tanto de los registros como de la interfaz. La mayoría de las colecciones
+    árabe son el original, no una traducción), con ediciones completas en inglés, urdu, francés, español, turco e
+    indonesio de todo, tanto de los registros como de la interfaz. La mayoría de las colecciones
     de este campo están en inglés con traducciones, o solo en árabe.
   u4_title: Catorce siglos, una red conectada
-  u4_body: Veintidós clases (personas, lugares, edificios, objetos, libros, pasajes
+  u4_body: Veintiséis clases (personas, lugares, edificios, objetos, libros, pasajes
     coránicos y de hadices, conceptos, acontecimientos, viajes) comparten un grafo,
     de modo que una pregunta puede viajar de un erudito a un libro, a sus manuscritos,
     a una ciudad, a un siglo. Las enciclopedias dividen todo esto por disciplina y
@@ -4243,8 +4258,7 @@ changelog:
   coming_3: 'Documentación formal de la API (OpenAPI) y exportaciones de estándar
     bibliotecario: OAI-PMH, MARC y una correspondencia con Dublin Core.'
   coming_4: 'Los corpus sin recopilar (la enciclopedia DİA, las mujeres eruditas del
-    hadiz del diccionario de 57 volúmenes de Nadwi, el grafo de transmisores (rijal))
-    y nuevas ediciones de idioma: indonesio, turco y francés.'
+    hadiz del diccionario de 57 volúmenes de Nadwi, el grafo de transmisores (rijal)).'
   history_line: El historial completo, commit a commit, está en el repositorio público
     (github.com/amado2k5/islam-museum); esta página es su resumen para lectores.
 support:

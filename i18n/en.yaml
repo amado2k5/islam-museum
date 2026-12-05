@@ -3774,8 +3774,9 @@ why:
     with a public API — anyone may reuse the museum, fork it, translate it or build
     on it.
   diff_language: Arabic first. The museum is written in Arabic before any other language,
-    with full English and Urdu editions beside it — reversing the usual order, in
-    which this history is written about the Arabic-speaking world in other tongues.
+    with full editions in English, Urdu, French, Spanish, Turkish and Indonesian
+    beside it — reversing the usual order, in which this history is written about
+    the Arabic-speaking world in other tongues.
   diff_structure: A sourced graph, not a pile of pages. Every entry is a node tied
     to the people, places and events around it, and every claim carries its source,
     so a reader can check anything and a machine can build on everything. Today the
@@ -3886,7 +3887,7 @@ developers:
     browsers may call the API directly.'
   col_endpoint: Endpoint
   col_returns: What it returns
-  ep1: 'The API index: version, the 22 record classes, and the licences in machine-readable
+  ep1: 'The API index: version, the 26 record classes, and the licences in machine-readable
     form.'
   ep2: 'Live totals: how many records exist, and how many per class.'
   ep3: 'A manifest for one class: how many records it has and its bounded shards. The whole class index is on every dataset release.'
@@ -3901,6 +3902,20 @@ developers:
   ep9: 'Bounded parts of one class index: a manifest names every shard, split by the first letters of the slug. The whole index stays as it is.'
   ep10: 'Bounded parts of one feature file, such as ansab: a manifest names every shard, split by section and then by the first letters of the slug. The whole file stays as it is.'
   ep8: 'The archived dataset on Zenodo, with a permanent DOI for citation: 10.5281/zenodo.23692511.'
+  livegraph_title: 'The graph, live: query it in Neo4j'
+  livegraph_1: 'The same graph also runs live, as a Neo4j database you can query: 93,517
+    nodes and 130,565 relationships, across 78 kinds of relationship, synced from
+    this repository. Its shape — the classes, the kinds of connection and their
+    counts — is published at https://api.islam.museum/v1/graph/shape, and its health
+    at https://api.islam.museum/v1/graph/health. On this site, the Connections
+    explorer (/en/graph/, with its workbench and saved views) asks the same questions
+    from a page.'
+  livegraph_2: 'AI assistants can query it directly: the museum''s MCP server is live at
+    https://api.islam.museum/v1/graph/mcp, with six tools — find_entity,
+    get_entity_neighborhood, find_historical_connection, trace_intellectual_lineage,
+    explore_arabic_root_history and compare_scholarly_viewpoints. No key is needed.
+    The graph data carries the same licences as everything else here: data CC0,
+    prose CC BY-SA 4.0.'
   examples_title: Example queries, with real results
   examples_intro: Everything below was returned by the live API in November 2026,
     trimmed only for length.
@@ -3932,7 +3947,7 @@ developers:
   col_type: Type
   col_meaning: Meaning
   f_id: The record's permanent identifier, class/slug.
-  f_class: 'One of the 24 classes: person, place, building, work, event, passage,
+  f_class: 'One of the 26 classes: person, place, building, work, event, passage,
     source, invention, award…'
   f_label: The record's name in Arabic, English, Urdu, French, Spanish, Turkish and
     Indonesian, as available.
@@ -4003,13 +4018,13 @@ developers:
     model: connections carry the sources they rest on, summaries carry their citations,
     and contested points keep their readings, labelled rather than flattened. You
     can query not only what the museum says, but what it rests on.'
-  u3_title: Arabic first, three editions throughout
+  u3_title: Arabic first, seven editions throughout
   u3_body: The graph is written Arabic-first — the Arabic labels and summaries are
-    the original, not a translation — with full English and Urdu editions of everything,
-    records and interface alike. Most collections in this field are English with translations,
-    or Arabic alone.
+    the original, not a translation — with full editions of everything in English,
+    Urdu, French, Spanish, Turkish and Indonesian, records and interface alike. Most
+    collections in this field are English with translations, or Arabic alone.
   u4_title: Fourteen centuries, one connected web
-  u4_body: Twenty-two classes — people, places, buildings, objects, books, Qur'anic
+  u4_body: Twenty-six classes — people, places, buildings, objects, books, Qur'anic
     and hadith passages, concepts, events, journeys — share one graph, so a question
     can travel from a scholar to a book, to its manuscripts, to a city, to a century.
     Encyclopaedias divide all this by discipline and by volume; the graph crosses
@@ -4100,8 +4115,7 @@ changelog:
   coming_3: 'Formal API documentation (OpenAPI) and library-standard exports: OAI-PMH,
     MARC and a Dublin Core mapping.'
   coming_4: 'The unharvested corpora — the DİA encyclopaedia, the women hadith scholars
-    of Nadwi''s 57-volume dictionary, the narrator (rijal) graph — and new language
-    editions: Indonesian, Turkish and French.'
+    of Nadwi''s 57-volume dictionary, the narrator (rijal) graph.'
   history_line: The complete history, commit by commit, lives in the public repository
     (github.com/amado2k5/islam-museum); this page is its reader's digest.
 support:

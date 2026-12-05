@@ -53,7 +53,7 @@ The resources below are compared by kind. The purpose is to state where islam.mu
 
 Wikidata is a collaboratively edited, multilingual knowledge base released under CC0 (Vrandečić and Krötzsch, 2014). It is far larger than islam.museum, it is maintained by a community rather than a single editor, and it covers all domains. Knowledge graphs of this kind, their data models and their quality problems are surveyed by Hogan et al. (2021).
 
-islam.museum depends on Wikidata and does not compete with it. Under the project's rules, Wikidata and Wikipedia are admitted as sources for entity facts (identifiers, names, locations, dates, URLs) when the fact is taken from a recorded revision, cited, and entered in an authenticity ledger; they are not admitted as sources for prose or for the content of a work. Records carry Wikidata identifiers where they are known. The differences are of scope and form. islam.museum is restricted to one domain; it attaches narrative prose in three languages to its records; it applies editorial rules specific to the domain (section 4.6); and it presents the graph as a museum. It lacks what Wikidata has: a community of editors, a query service, and the scrutiny that many readers bring.
+islam.museum depends on Wikidata and does not compete with it. Under the project's rules, Wikidata and Wikipedia are admitted as sources for entity facts (identifiers, names, locations, dates, URLs) when the fact is taken from a recorded revision, cited, and entered in an authenticity ledger; they are not admitted as sources for prose or for the content of a work. Records carry Wikidata identifiers where they are known. The differences are of scope and form. islam.museum is restricted to one domain; it attaches narrative prose in seven languages to its records; it applies editorial rules specific to the domain (section 4.6); and it presents the graph as a museum. It lacks what Wikidata has: a community of editors, a query service, and the scrutiny that many readers bring.
 
 ### 2.2 Text corpora: OpenITI and KITAB
 
@@ -144,7 +144,7 @@ The figure of 194,832 record pages is the site's own definition and is not a cou
 
 ### 3.4 Languages
 
-The museum is Arabic-first. Arabic labels and summaries are required on every record, and new prose is written in Arabic first, with English and Urdu translations produced in the same change. All three language editions exist, and prose files are present in the three languages in near-equal numbers. Parity is not complete for every feature. The Grand Tour (section 3.5) has narratives in Arabic and English only; there is no Urdu Grand Tour. Translations are produced by AI tools and carry the same provenance and review marking as the records they translate.
+The museum is Arabic-first. Arabic labels and summaries are required on every record, and new prose is written in Arabic first, with translations into English, Urdu, French, Spanish, Turkish and Indonesian produced in the same change. All seven language editions exist, and prose files are present in the seven languages in near-equal numbers. Parity is not complete for every feature. The Grand Tour (section 3.5) has narratives in Arabic and English only; there is no Urdu Grand Tour. Translations are produced by AI tools and carry the same provenance and review marking as the records they translate.
 
 ### 3.5 Presentation: nine wings over one graph
 
@@ -345,7 +345,7 @@ This section describes the mechanisms by which the resource is made citable and 
 7. **No claim-level audit yet.** The protocol of section 5.3 has not been run. The accuracy of the resource is at present unmeasured.
 8. **Coverage reflects the sources mined.** The graph contains what has been extracted so far from the sources read so far. Absence of a record or a relation is not evidence of absence in history, and counts derived from the graph are not historical statistics.
 9. **Frame.** The default frame is Sunni, by stated editorial policy. Other traditions are admitted and labelled, but their coverage is not claimed to be equal.
-10. **Incomplete language parity.** Some features are not available in all three languages; the Grand Tour has no Urdu edition. Translations are machine-produced and unreviewed.
+10. **Incomplete language parity.** Some features are not available in all seven languages; the Grand Tour has no Urdu edition. Translations are machine-produced and unreviewed.
 11. **Single maintainer.** The resource depends on one person for rules, decisions, merging, deployment and funding. There is no organisation, board or editorial committee.
 12. **No user study.** No formal study of users, learners or classroom use has been made.
 13. **Measurement method.** The repository-basis counts come from pattern matching over files, not from a parse of the graph, and carry the small imprecision described in section 3.1.

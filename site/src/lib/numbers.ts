@@ -5,7 +5,7 @@
 //
 // One definition of "pages", used wherever a page count is printed and said in words where it first appears
 // (the homepage): a RECORD PAGE is one record's own page in one language, so record pages = records that have a
-// page (stubs included: a stub has a page) x the three languages. Listings, browsers and lessons are not counted.
+// page (stubs included: a stub has a page) x the seven languages. Listings, browsers and lessons are not counted.
 import { graph, nodes, realNodes } from "./graph";
 import { pathways } from "./pathways";
 import { type Lang, ALL_LANGS } from "./i18n";
@@ -18,7 +18,7 @@ export const NUMBERS = {
   records: realNodes.length,
   /** Records named by others but not yet written. */
   stubs: nodes.length - realNodes.length,
-  /** Record pages: every record and stub, in each of the three languages. */
+  /** Record pages: every record and stub, in each of the seven languages. */
   pages: nodes.length * ALL_LANGS.length,
   /** Sourced connections: each relation once (its computed inverse is not counted). */
   edges: forward.length,

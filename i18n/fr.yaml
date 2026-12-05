@@ -10072,8 +10072,7 @@ changelog:
   coming_3: 'Documentation officielle OpenAPI et exportations conforme aux normes
     de bibliothèque : OAI-PMH, MARC et liaison Dublincore.'
   coming_4: 'Les blogs non récoltés — l''encyclopédie turque TDV, le dictionnaire
-    Nadoy en 57 volumes sur les femmes modernes, le dessin des narrateurs (hommes)
-    — et les nouvelles éditions linguistiques : indonésien, turc et français.'
+    Nadoy en 57 volumes sur les femmes modernes, le dessin des narrateurs (hommes).'
   coming_title: Et après
   current_label: Version actuelle
   history_line: L'historique complet, par obligation, se trouve dans le dépôt public
@@ -10154,7 +10153,7 @@ developers:
   endpoints_title: Points d'accès
   ep0: 'Porte d''entrée : les fichiers et dossiers contenus dans cette interface,
     et où ils sont décrits au format OpenAPI.'
-  ep1: 'Index d''interface : version, vingt-deux types d''enregistrements, et licences
+  ep1: 'Index d''interface : version, vingt-six types d''enregistrements, et licences
     dans un format lisible par machine.'
   ep2: 'Numéros en direct : combien d''enregistrements existent, et combien dans chaque
     catégorie.'
@@ -10169,6 +10168,20 @@ developers:
   ep10: 'Des parties bornées d’un fichier de fonctionnalité, comme ansab : un manifeste nomme chaque fragment, découpé par section puis par les premières lettres du slug. Le fichier complet reste tel quel.'
   ep8: 'Les données sont archivées sur Zenodo avec un identifiant DOI permanent pour
     citation : 10.5281/zenodo.23692511.'
+  livegraph_title: 'Le graphe, en direct : l''interroger dans Neo4j'
+  livegraph_1: 'Le même graphe fonctionne aussi en direct, comme une base Neo4j que vous
+    pouvez interroger : 93 517 nœuds et 130 565 relations, en 78 types de relation,
+    synchronisés depuis ce dépôt. Sa forme — les classes, les types de connexion et
+    leurs nombres — est publiée à https://api.islam.museum/v1/graph/shape, et son
+    état à https://api.islam.museum/v1/graph/health. Sur ce site, l''explorateur de
+    connexions (/fr/graph/, avec son atelier et ses vues enregistrées) pose les
+    mêmes questions depuis une page.'
+  livegraph_2: 'Les assistants d''IA peuvent l''interroger directement : le serveur MCP du
+    musée est en ligne à https://api.islam.museum/v1/graph/mcp, avec six outils —
+    find_entity, get_entity_neighborhood, find_historical_connection,
+    trace_intellectual_lineage, explore_arabic_root_history et
+    compare_scholarly_viewpoints. Aucune clé n''est nécessaire. Les données du graphe
+    portent les mêmes licences que tout le reste ici : données CC0, prose CC BY-SA 4.0.'
   ex1_title: Quelle est la taille du décor ?
   ex2_title: Un record complet
   ex3_title: 'Fichier de dessin : nœud et quelques arêtes'
@@ -10178,7 +10191,7 @@ developers:
   examples_intro: Tout ce qui suit a été attribué par l'interface Live en novembre
     2026, et nous l'avons raccourcie uniquement pour la longueur.
   examples_title: Exemples en direct avec des résultats réels
-  f_class: 'L''une des vingt-quatre catégories : personne, lieu, bâtiment, effet,
+  f_class: 'L''une des vingt-six catégories : personne, lieu, bâtiment, effet,
     événement, texte, source, invention, récompense...'
   f_dates: Champs de date, lorsque applicables — naissance, décès ou date unique —
     avec les valeurs EDTF.
@@ -10240,7 +10253,7 @@ developers:
   level1_title: Niveau Un — Attachez
   level2_body: 'Insérez une pièce vivante du musée dans vos pages avec un seul extrait
     HTML : une fiche de connaissances et l''itinéraire de la Semaine Guidée, dans
-    l''une des trois langues. Le contenu parle pour nous ; votre page ne le cadre
+    l''une des sept langues. Le contenu parle pour nous ; votre page ne le cadre
     qu''à vous.'
   level2_title: Niveau Deux — Inclus
   level3_body: Téléchargez le dessin lui-même — chaque enregistrement et chaque relation
@@ -10320,11 +10333,11 @@ developers:
     sur ce sur quoi il est basé.'
   u2_title: Sources au sein de la structure elle-même
   u3_body: Le dessin est écrit d'abord en arabe — les titres et résumés en arabe sont
-    l'original, pas la traduction — avec deux éditions complètes en anglais et en
-    ourdou pour tout, les archives et une interface. La plupart des collections dans
+    l'original, pas la traduction — avec des éditions complètes en anglais, en ourdou, en français, en
+    espagnol, en turc et en indonésien pour tout, les archives et une interface. La plupart des collections dans
     ce domaine sont en anglais avec traductions, ou uniquement en arabe.
-  u3_title: L'arabe d'abord, et trois éditions dans tout
-  u4_body: Vingt-deux catégories — personnes, lieux, bâtiments, antiquités, livres,
+  u3_title: L'arabe d'abord, et sept éditions dans tout
+  u4_body: Vingt-six catégories — personnes, lieux, bâtiments, antiquités, livres,
     textes coraniques et hadithiques, concepts, événements et voyages — partagent
     un seul dessin, permettant à l'interrogateur de voyager d'un monde à un livre,
     à ses manuscrits, à une ville, puis à un siècle. Les encyclopédies divisent tout
@@ -12142,7 +12155,7 @@ why:
     suivants en un seul endroit. Chaque point existe individuellement quelque part
     ; mais ensemble, ils créent un type d'institution différent.
   diff_language: L'arabe d'abord. Le musée écrit en arabe avant toute autre langue,
-    ainsi que deux éditions complètes en anglais et en ourdou — contrairement à l'ordre
+    ainsi que des éditions complètes en anglais, en ourdou, en français, en espagnol, en turc et en indonésien — contrairement à l'ordre
     habituel dans lequel cette histoire du monde arabe est écrite dans d'autres langues.
   diff_open: Entièrement ouvert. Lecture gratuite, sans compte, sans publicité. Les
     données sont publiées sous licence CC0, les textes sous CC BY-SA 4.0, le code
