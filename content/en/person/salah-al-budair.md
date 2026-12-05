@@ -2,21 +2,22 @@
 id: person/salah-al-budair
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-04, source: content/ar/person/salah-al-budair.md}
 ---
 
 # Salah Al-Budair
 
 ## Summary
 
-Salah Al-Budair (born 7 January 1970 in Hofuf) is a Saudi imam, reciter and judge: imam and khatib of the Prophet's Mosque in Medina since 1998, guest imam at Masjid al-Haram for the Tarawih of 2005–2006, and a judge of the Medina High Court, with a doctorate in fiqh from King Faisal University (2023). {cite:wikipedia-salah-al-budair-en}{cite:wikipedia-salah-al-budair-ar}
+Salah Al-Budair (born January 7, 1970, in Al-Hofuf) is a Saudi imam, reciter, and judge: an imam and preacher of the Prophet's Mosque since 1998, a guest imam at the Grand Mosque for Taraweeh prayers from 2005–2006, and a judge of the Supreme Medina Court. He holds a PhD in jurisprudence from King Faisal University (2023). {cite:wikipedia-salah-al-budair-ar}{cite:wikipedia-salah-al-budair-en}
 
-## Life and career
+## His Life and Career
 
-He was born in Hofuf, in the Al-Ahsa region of eastern Saudi Arabia, into the Banu Tamim tribe; Wikidata gives his birth year as 1971 against the articles' 1970. He led his first prayers as a teenager, served as imam in Dammam and then in Riyadh, took a master's in comparative jurisprudence at Imam Muhammad ibn Saud Islamic University's Higher Institute of Judiciary, graduating as a judge in 1994, and was appointed to the Prophet's Mosque in 1998. {cite:wikipedia-salah-al-budair-en}{cite:wikipedia-salah-al-budair-fr}{cite:wikidata-salah-al-budair}
+He was born in Al-Hofuf in the Al-Ahsa region in eastern Saudi Arabia from the Bani Tamim tribe; Wikidata gives his year of birth as 1971, contrary to the articles (1970). He led prayers as a teenager, then worked as an imam in Dammam and Riyadh, and earned a master's degree in comparative jurisprudence from the Higher Institute of Judiciary at Imam Muhammad bin Saud University, graduating as a judge in 1994, and was appointed to the Prophet's Mosque in 1998. {cite:wikipedia-salah-al-budair-ar}{cite:wikipedia-salah-al-budair-en}{cite:wikidata-salah-al-budair}
 
-Alongside the imamate he sits as a judge in Medina, has written a book on tawhid drawing on some 1,186 hadiths, and completed a doctorate in fiqh at King Faisal University in March 2023, on a commentary tradition around a Hanafi author's compilation. {cite:wikipedia-salah-al-budair-en}{cite:wikipedia-salah-al-budair-ar}
+He was appointed as the imamate of the judiciary in Medina, and he authored a book on monotheism based on about 1,186 hadiths. He completed his PhD in jurisprudence at King Faisal University in March 2023 on a commentary on a compiled commentary by a Hanafi author. {cite:wikipedia-salah-al-budair-ar}{cite:wikipedia-salah-al-budair-en}
 
-## Public role
+## His General Course
 
-He regularly leads the closing nights of Ramadan at the Prophet's Mosque and represents the imams of the two sanctuaries abroad, as in his 2025 visit to the Maldives and his 2024 visit to Pakistan. {cite:wikipedia-salah-al-budair-en}{cite:wikipedia-salah-al-budair-ur}
+He regularly leads the closing nights of Ramadan at the Prophet's Mosque and represents the Imams of the Two Holy Mosques abroad, such as his visits to the Maldives in 2025 and Pakistan in 2024. {cite:wikipedia-salah-al-budair-ar}{cite:wikipedia-salah-al-budair-ur}

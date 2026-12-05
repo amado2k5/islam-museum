@@ -2,11 +2,12 @@
 id: work/al-mujam-al-kabir
 lang: en
 source_lang: ar
-translators: [ai]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-04, source: content/ar/work/al-mujam-al-kabir.md}
 ---
 ## Overview
-Sulayman b. Ahmad al-Tabarani's great Mu'jam; his most celebrated compilation and one of the three mu'jams attributed to him, in which he arranged what he had gathered from nearly a thousand shaykhs {cite:shadharat-dhahab p. 30}.
+The Great Dictionary of Suleiman ibn Ahmad al-Tabarani; his most famous works and one of the three dictionaries attributed to him, in which he organized what he collected from about a thousand sheikhs. {cite:shadharat-dhahab p. 30}.
 
-## Its arrangement in al-Salafi's edition
+## Its arrangement in the Salafi edition
 
-Yaqut, as quoted by the editors of al-Awsat, says al-Tabarani wrote al-Mu'jam al-Kabir on the names of the Companions. {cite:mujam-awsat-haramayn-1415-v1 p.83} Volume 11 of Hamdi Abd al-Majid al-Salafi's edition (Maktabat Ibn Taymiyya) holds the rest of the Musnad of Abd Allah ibn Abbas, arranged under headings naming those who related from him, such as "Abu Salih from Ibn Abbas" and "Tawus from Ibn Abbas", with hadiths numbered continuously, here from 10845 on; the editor annotates them with their sources and with al-Haythami's judgements on their narrators in Majma' al-Zawa'id. {cite:mujam-kabir-salafi-ibn-taymiyya-v11 p.1} {cite:mujam-kabir-salafi-ibn-taymiyya-v11 p.5} {cite:mujam-kabir-salafi-ibn-taymiyya-v11 p.6}
+Yaqut mentions, in what he reports as the editor of 'Al-Awsat,' that Al-Tabarani authored the 'Al-Mu'jam al-Kabir' on the names of the Companions. {cite:mujam-awsat-haramayn-1415-v1 p.83} In the eleventh volume of Hamdi Abdul Majid al-Salafi's edition (Ibn Taymiyyah Library), the rest of the Musnad of Abdullah ibn Abbas are arranged under the titles of narrators from him, such as 'Abu Salih from Ibn Abbas' and 'Tawus from Ibn Abbas.' The hadiths are numbered sequentially, reaching 10,845 and after here. The editor comments on the authentication and rulings of Al-Haythami in 'Majma' al-Zawa'id' on their narrators. {cite:mujam-kabir-salafi-ibn-taymiyya-v11 p.1} {cite:mujam-kabir-salafi-ibn-taymiyya-v11 p.5} {cite:mujam-kabir-salafi-ibn-taymiyya-v11 p.6}

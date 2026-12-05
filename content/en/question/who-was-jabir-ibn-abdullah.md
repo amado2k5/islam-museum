@@ -2,7 +2,9 @@
 id: question/who-was-jabir-ibn-abdullah
 lang: en
 source_lang: ar
-translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-04, source: content/ar/question/who-was-jabir-ibn-abdullah.md}
 ---
-## Overview
-Jabir ibn Abd Allah al-Ansari (d. 697 CE) was the last of the Companions to die in Medina. He witnessed the pledge of al-'Aqaba and seventeen campaigns, and he narrated 1,540 hadiths. {cite:wikidata}
+
+## Summary
+Jabir ibn Abdullah al-Ansari (d. 697 AD) was the last of the Companions to die in Medina; he witnessed the pledge of Aqabah and seventeen battles, narrating 1,540 hadiths. {cite:wikidata}

@@ -2,22 +2,23 @@
 id: person/ahmad-yar-khan-daultana
 lang: en
 source_lang: ar
-translators: []
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-04, source: content/ar/person/ahmad-yar-khan-daultana.md}
 ---
 ## Summary
-Mian Ahmad Yar Khan Daultana (13 April 1896 – 1940) was the chief of the Daultanas of Luddan and a politician of the Punjab in British India. He sat in the Punjab legislatures from 1921 onwards, served as secretary of the Unionist Party and as Chief Parliamentary Secretary of the Punjab government, and was appointed a Commander of the Order of the British Empire in 1939. He was the father of Mumtaz Daultana, later chief minister of West Punjab. No Arabic Wikipedia article exists for him; this account is written from the English and Urdu articles and the Wikidata item. {cite:wikipedia-ahmad-yar-khan-daultana-en} {cite:wikipedia-ahmad-yar-khan-daultana-ur} {cite:wikidata-ahmad-yar-khan-daultana}
+Mian Ahmad Yar Khan Daulatana (April 13, 1896 – 1940) was the chief of the Daulatana tribe in Ladan and a Punjabi politician in British India. He sat in the Punjab legislative assemblies since 1921, served as Secretary of the Union Party, parliamentary secretary, and Prime Minister of the Punjab government, and was appointed a commander of the rank of British Empire in 1939. He is the father of Mumtaz Daulatana, who later became the Chief Minister of West Punjab. He does not have an article on Arabic Wikipedia; this presentation was written from the English article, the Urdu article, and the Wikidata entry. {cite:wikipedia-ahmad-yar-khan-daultana-en} {cite:wikipedia-ahmad-yar-khan-daultana-ur} {cite:wikidata-ahmad-yar-khan-daultana}
 
-## Early life, family and education
-He was born at Luddan on 13 April 1896, the son of Mian Ghulam Kadir Khan. His father died while performing Hajj, and as he was a minor his care fell to his grandfather, who also died soon after; he and his property were then taken under the protection of the government under the Court of Wards. He was educated at Aitchison College in Lahore, where he won four of the school's five medals, including the Rivaz Medal, founded the Chiefs' College Dramatic Club, and left in 1917; he then studied at Government College, Lahore, for one year and nine months. These details rest on a biographical volume published at Lahore in 1937, as the article cites it. {cite:wikipedia-ahmad-yar-khan-daultana-en}
+## Early Childhood, Family, and Education
+He was born in London on April 13, 1896, the son of Mian Ghulam Qadir Khan. His father died while performing Hajj, and when he was a minor, his grandfather took care of him and then died shortly after, so his care and money came under government protection under the guardianship court system. He received his education at Aitchison College in Lahore, where he received four of the school's five medals, including the Rivas Medal, founded the drama club for Presidents' College students, and left it in 1917; then studied at the Government College in Lahore for one year and nine months. These details are based on a biography volume published in Lahore in 1937 as cited in the article. {cite:wikipedia-ahmad-yar-khan-daultana-en}
 
-He married and had a son, Mumtaz Daultana, and two daughters, Bibi Mehrafrooz and Bibi Taugir. {cite:wikipedia-ahmad-yar-khan-daultana-en}
+He married and had a son, Mumtaz Dolatana, and two daughters, Bibi Mahrafrooz and Bibi Tawqir. {cite:wikipedia-ahmad-yar-khan-daultana-en}
 
 ## Political career
-In 1921 he was elected unopposed to the first Reformed Council from the Western Multan Mohammadan constituency. He was re-elected in 1926, this time winning a contested election by a majority of 1,835 votes, and in 1930 he was returned as a representative of the Punjab Mohammadan landholders. In the 1937 elections, held under the new constitution, he was elected to the Punjab Legislative Assembly. He served as secretary of the Unionist Party and also as Chief Parliamentary Secretary of the Punjab government. {cite:wikipedia-ahmad-yar-khan-daultana-en}
+He was elected unopposed in 1921 as a member of the First Reform Council for the Muhammadi West Muhammadiya constituency. He was re-elected in 1926 after a contest in which he won with a majority of 1,835 votes, and in 1930 he returned as a representative of the Muhammadi landowners in Punjab. In the 1937 elections, held under the new constitution, he was elected as a member of the Punjab Legislative Assembly. He was the secretary of the Union Party and parliamentary secretary and head of the Punjab government. {cite:wikipedia-ahmad-yar-khan-daultana-en}
 
-## Honours and death
-In the 1939 New Year Honours list he was appointed Commander of the Order of the British Empire by George VI. He died in 1940. On his death, Sikandar Hayat Khan addressed a large gathering at Luddan and urged the return of his uncle, Mian Allah Yar Khan Daultana, unopposed to the Punjab Legislative Assembly for the vacancy his death had caused, which was done. {cite:wikipedia-ahmad-yar-khan-daultana-en} {cite:wikidata-ahmad-yar-khan-daultana}
+## Honors and Death
+He was appointed in the list of New Year's honors in 1939 as a leader of the rank of British Empire by King George VI. He died in 1940. Upon his death, Sikandar Hayat Khan addressed a large gathering in Ladan and called for the uncontested return of his uncle Mian Allah Yar Khan Daulatana to the Punjab Legislative Assembly to fill the seat vacated by his death. {cite:wikipedia-ahmad-yar-khan-daultana-en} {cite:wikidata-ahmad-yar-khan-daultana}
 
-## Sources
-- The defined source entities cited above, recorded in `data/source/`.
-- Revisions of this article must be dated, and must name the source that changed each fact.
+## References
+- The sources cited above, which are recorded in `data/source/`.
+- Revisions to this article must be dated and name the source that changed each incident.

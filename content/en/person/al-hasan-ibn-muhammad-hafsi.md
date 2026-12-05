@@ -2,13 +2,14 @@
 id: person/al-hasan-ibn-muhammad-hafsi
 lang: en
 source_lang: ar
-translators: ["Devin (SWE-2 Medium), draft translation"]
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-04, source: content/ar/person/al-hasan-ibn-muhammad-hafsi.md}
 ---
 ## Summary
-The Hafsid sultan of Tunis in [[person/khayr-al-din-barbarossa|Khayr al-Din Barbarossa]]'s day {cite:dawlat-uthmaniyya-salabi p. 215}.
+The Hafsid Sultan in Tunisia in [[person/khayr-al-din-barbarossa|Khair al-Din Barbarossa]] Day {cite:dawlat-uthmaniyya-salabi p. 215}.
 
-## Misrule
-Al-Salabi depicts him as governing badly and killing a number of his brothers until the country fell into disorder and men broke from his obedience; his brother [[person/al-rashid-ibn-muhammad-hafsi|al-Amir al-Rashid]] fled him into Khayr al-Din's protection {cite:dawlat-uthmaniyya-salabi p. 215}.
+## Misjudgment
+The negative portrays him as ruling badly and killing several of his brothers until the country exploded and men broke away from obedience; his brother [[person/al-rashid-ibn-muhammad-hafsi|Prince Al-Rashid]] They fled from him to protect Khair al-Din. {cite:dawlat-uthmaniyya-salabi p. 215}.
 
-## Flight and restoration
-When Khayr al-Din entered Tunis in 1534 he fled to Spain and appealed to Charles V, who reinstalled him in 942/1535 bound to surrender Bône and Mahdia, to oppose the Ottomans, and to fund a 2,000-man Spanish garrison at La Goulette — Mahdia he could not deliver, for it remained Ottoman {cite:dawlat-uthmaniyya-salabi p. 218-220}.
+## Aviation and restoration
+When Khair ad-Din entered Tunisia in 1534, he fled to Spain and appealed to Charles V, who reinstated him in 942/1535, forcing him to surrender Bonn and Mahdia to oppose the Ottomans and to fund a Spanish garrison of 2,000 men at La Gaulette—Mahdia could not achieve it, as the Ottomans remained {cite:dawlat-uthmaniyya-salabi p. 218-220}.

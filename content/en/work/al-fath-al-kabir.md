@@ -2,36 +2,36 @@
 id: work/al-fath-al-kabir
 lang: en
 source_lang: ar
-translators: ["Claude Code (OCR-harvest worker A), claude-opus-5-5, translation from the Arabic, run ocr-harvest-2026-11-04"]
-status: { review: published }
-provenance: { generated_by: "Claude Code (OCR-harvest worker A)", model: claude-opus-5-5, run: ocr-harvest-2026-11-04, source: "Sahih al-Jami al-Saghir wa-Ziyadatuh, al-Maktab al-Islami 3rd ed. 1408/1988, prefaces pp. 14, 19–20, 33–37" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: published}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-04, source: content/ar/work/al-fath-al-kabir.md}
 ---
 ## Summary
-*Al-Fath al-Kabir fi Damm al-Ziyada ila al-Jami' al-Saghir* is [[person/yusuf-al-nabhani|Yusuf al-Nabhani]]'s book merging the supplement *Ziyadat al-Jami'* into [[person/al-suyuti|al-Suyuti]]'s [[work/al-jami-al-saghir-suyuti|al-Jami' al-Saghir]] as though by a single author. {cite:sahih-jami-saghir-maktab-islami-1988 p. 36-37} [[person/al-albani-muhammad-nasir-al-din|Al-Albani]] says he arranged the two acceptably, sparing researchers the labour of hunting for a hadith and giving them new material nearly half the size of the original. {cite:sahih-jami-saghir-maktab-islami-1988 p. 14}
+"Al-Fath al-Kabir fi Jamma' al-Zayada ila al-Jami' al-Saghir" - Book [[person/yusuf-al-nabhani|Yousef Al-Nabhani]] In which the appendix of the 'Mosque Increase' was added to [[work/al-jami-al-saghir-suyuti|The Small Mosque]] To [[person/al-suyuti|Al-Suyuti]] They blended together a single composition. {cite:sahih-jami-saghir-maktab-islami-1988 p. 36-37} and says [[person/al-albani-muhammad-nasir-al-din|Albanian]] He arranged them in a decent order, thus relieving researchers of the trouble of searching for hadith, and they had material that was almost half the original material. {cite:sahih-jami-saghir-maktab-islami-1988 p. 14}
 
 ## Al-Nabhani's work
-In his preface al-Nabhani says the *Ziyada* belonged with the original, since its standing and author are the same, so he joined them, marked the *Ziyada* hadiths with the letter zay, and took care to order the hadiths by the letters of the first word and of those after it, noting that al-Hifni had pointed out in his gloss where the Jami' fails to keep its order. {cite:sahih-jami-saghir-maktab-islami-1988 p. 36-37} He removed from the *Ziyada* hadiths found word for word in the original and kept repeats that differ in wording or source. {cite:sahih-jami-saghir-maktab-islami-1988 p. 37} He says he did not find many of the *Ziyada* hadiths in *al-Jami' al-Kabir* and saw no commentary on it, except a report that [[person/abd-al-rauf-al-manawi|al-Munawi]] commented on part of it as *Miftah al-Sa'ada bi-Sharh al-Ziyada*. {cite:sahih-jami-saghir-maktab-islami-1988 p. 36} He prefaced the book with six points and closed it with a note by Muhammad Habib Allah al-Shinqiti introducing the *Ziyada*. {cite:sahih-jami-saghir-maktab-islami-1988 p. 33}
+Al-Nabhani says in his introduction that he believed that the 'addition' should be connected to the original because its ruling is the same as his and their author is the same. He combined them and distinguished the hadiths of the addition with the letter (Z) at the beginning, paying attention to arranging the hadiths alphabetically, considering the first letter of the word and then the following one. He pointed out that Al-Hafni pointed out in his marginal notes the lack of order in 'Al-Jami'. {cite:sahih-jami-saghir-maktab-islami-1988 p. 36-37} He omitted from the addition what was found in the original itself, and left the repeated one that contains a difference in wording or derivation. {cite:sahih-jami-saghir-maktab-islami-1988 p. 37} He says he did not find many hadiths about the addition in 'Al-Jami' al-Kabir,' nor did he see any explanation for them, except for what was mentioned about [[person/abd-al-rauf-al-manawi|Al-Manawi]] He explained a passage from it called "Miftah al-Sa'ada bi Sharh al-Ziyadah." {cite:sahih-jami-saghir-maktab-islami-1988 p. 36} He introduced it with an introduction in six benefits, concluding with a speech by Muhammad Habib Allah Al-Shanqeeti introducing the increase. {cite:sahih-jami-saghir-maktab-islami-1988 p. 33}
 
-## The count
-Al-Nabhani's preface gives 4,440 hadiths for the *Ziyada* and about 14,450 for the whole; al-Albani notes that numbering the *Ziyada* hadiths separately makes it possible to check this, and [[person/zuhayr-al-shawish|Zuhayr al-Shawish]] states after printing that the total is 14,700, of which 4,347 are from the *Ziyada*. {cite:sahih-jami-saghir-maktab-islami-1988 p. 19-20}
+## Issue
+Al-Nabhani mentioned in his introduction that the hadiths of the addition are 4440, and that the total number of the book is approximately 14450; Al-Albani mentions that internal numbering of the hadiths of the addition allows verification of this and establishes [[person/zuhayr-al-shawish|Zuhair Al-Shawish]] After printing, the total is 14,700, of which 4,347 are increases. {cite:sahih-jami-saghir-maktab-islami-1988 p. 19-20}
 
-## Al-Albani's grading
-Al-Albani used al-Fath al-Kabir as the index of his verdicts, then divided it into [[work/sahih-al-jami-al-saghir|Sahih al-Jami' al-Saghir wa-Ziyadatuh]] and [[work/daif-al-jami-al-saghir|Da'if al-Jami' al-Saghir wa-Ziyadatuh]], appending al-Nabhani's preface to the first with his own notes. {cite:sahih-jami-saghir-maktab-islami-1988 p. 16} {cite:sahih-jami-saghir-maktab-islami-1988 p. 32-33}
+## Al-Albani's Verification
+Al-Albani took the 'Great Conquest' as his index of rulings, then divided it into [[work/sahih-al-jami-al-saghir|Sahih Al-Jami' Al-Saghir and its addition]] و [[work/daif-al-jami-al-saghir|The weak of the small mosque and its increase]], and he appended the first introduction to Al-Nabhani along with his commentaries on it. {cite:sahih-jami-saghir-maktab-islami-1988 p. 16} {cite:sahih-jami-saghir-maktab-islami-1988 p. 32-33}
 
-One of those notes objects to the tawassul in al-Nabhani's closing prayer, a disputed question:
+Among his commentaries on Al-Nabhani's introduction is his objection to Al-Nabhani's intercession in his supplication at the end, which is a controversial issue:
 
 :::perspectives
-- **Sunni: Yusuf al-Nabhani**: closes his preface by asking God to make the book beneficial, seeking it through the standing (jah) of the Prophet, and to gather him with its author among those accepted by God and by His Prophet. {cite:sahih-jami-saghir-maktab-islami-1988 p. 37}
-- **Sunni: al-Albani**: holds in his note that this tawassul is not legitimate, says Abu Hanifa and other imams rejected it, and refers to [[person/ibn-taymiyya|Ibn Taymiyya]]'s *Qa'ida Jalila fi al-Tawassul wa-l-Wasila*. {cite:sahih-jami-saghir-maktab-islami-1988 p. 37}
+- **Sunni: Yusuf al-Nabhani**: He concluded his introduction with a prayer to benefit Allah with the Book, seeking intercession from the Prophet's status, and to gather him with his author among those accepted by Allah and His Prophet. {cite:sahih-jami-saghir-maktab-islami-1988 p. 37}
+- **Sunni: Al-Albani**: He considers in his commentary that this intercession is unlawful, mentions that Abu Hanifa and other imams rejected it, and refers to a 'noble principle in intercession and intercession' of [[person/ibn-taymiyya|Ibn Taymiyyah]]. {cite:sahih-jami-saghir-maktab-islami-1988 p. 37}
 :::
 
-See also: [[concept/tawassul|tawassul]].
+See also: [[concept/tawassul|Seeking]].
 
-## The introduction of six points
-In the Dar al-Kutub al-'Arabiyya al-Kubra printing (Mustafa al-Babi al-Halabi and brothers), al-Nabhani's preface is followed by "an introduction containing six important points". {cite:fath-kabir-halabi-v1 p. 1} {cite:fath-kabir-halabi-v1 p. 4}
-- First: al-Suyuti's method, from the preface of [[work/jam-al-jawami-suyuti|Jam' al-Jawami']], of signalling soundness and weakness by the source cited, and al-Nabhani's view that most hadiths of the two books are sound or good. {cite:fath-kabir-halabi-v1 p. 4-5}
-- Second: a list of the books al-Suyuti read for Jam' al-Jawami', which al-Nabhani saw on the back of a copy. {cite:fath-kabir-halabi-v1 p. 5-6}
-- Third: that al-Suyuti gathered a hundred thousand hadiths in al-Jami' al-Kabir and did not complete it. {cite:fath-kabir-halabi-v1 p. 6}
-- Fourth: the counts — about ten thousand in the original by his own count, and 4,440 in the *Ziyada* by a companion's count, 14,450 in all. {cite:fath-kabir-halabi-v1 p. 6}
-- Fifth: a life of al-Suyuti from al-Sha'rani and Najm al-Din al-Ghazzi: born 849, died 911, he said of himself that he knew two hundred thousand hadiths by heart, and his works exceeded five hundred; al-Nabhani also relates reports of al-Suyuti's dreams, of his seeing the Prophet while awake, and of wonders, which he takes as proof of his sainthood — matters on which views differ. {cite:fath-kabir-halabi-v1 p. 6-8}
-- Sixth: his chains: he attended Shaykh Mustafa al-Ishraqi's lessons on al-Jami' al-Saghir at al-Azhar in 1287 AH, and transmits al-Suyuti's books by licence through several routes, the highest through Ibrahim al-Saqqa. {cite:fath-kabir-halabi-v1 p. 8-9}
+## Introduction with six benefits
+In the edition of Dar al-Kutub al-Arabiya al-Kubra (Mustafa al-Babi al-Halabi and his brothers), following al-Nabhani's sermon is 'an introduction containing six important benefits.' {cite:fath-kabir-halabi-v1 p. 1} {cite:fath-kabir-halabi-v1 p. 4}
+- First: Al-Suyuti's method in a sermon [[work/jam-al-jawami-suyuti|Collection of mosques]] indicating authenticity or weakness by attribution, and Al-Nabhani believed that most of the hadiths in the two books are authentic and good. {cite:fath-kabir-halabi-v1 p. 4-5}
+- The second: a reminder of the books that al-Suyuti reviewed to collect al-Jawami', which he saw on the back of a copy. {cite:fath-kabir-halabi-v1 p. 5-6}
+- Third: Al-Suyuti collected one hundred thousand hadiths in Al-Jami' al-Kabir but did not complete them. {cite:fath-kabir-halabi-v1 p. 6}
+- Fourth: Number of hadiths: about ten thousand originally after him, and 4440 in additions after some of his companions, making the total 14,450. {cite:fath-kabir-halabi-v1 p. 6}
+- Fifth: A biography by al-Suyuti from the words of al-Sha'rani and Najm al-Din al-Ghazi: born in 849 and died in 911. He reported that he memorized two hundred thousand hadiths, and his works exceeded five hundred. In them, al-Nabhani reports on visions of al-Suyuti and his vision of the Prophet as awake and miracles, which al-Nabhani considers evidence of his authority, and this is among the issues on which he disagrees. {cite:fath-kabir-halabi-v1 p. 6-8}
+- Sixth: His chain of transmission: He attended the lessons of Sheikh Mustafa Al-Ishraqi at Al-Jami' Al-Saghir in Al-Azhar in 1287 AH, and he narrates Al-Suyuti's books by ijazah through the highest chains from Ibrahim Al-Saqqa. {cite:fath-kabir-halabi-v1 p. 8-9}

@@ -2,19 +2,19 @@
 id: building/melik-mengucek-gazi-tomb
 lang: en
 source_lang: ar
-translators: ["Devin subagent (prose-gaps building-14), draft translation"]
-status: { review: draft }
-provenance: { generated_by: "Devin subagent (prose-gaps building-14)", model: "Devin", run: devin-building-14, source: "TEI-Épigraphie Islamicum fiches 22925, 22927, 22929" }
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+status: {review: draft}
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-en-2026-12-04, source: content/ar/building/melik-mengucek-gazi-tomb.md}
 ---
 
 ## Summary
-The Mengücek Gāzī tomb (also called Melik Gazi or Sultan Melik Türbesi) stands in a half-abandoned cemetery on the west bank of the Euphrates at Kemah, Erzincan, Turkey, among Seljuk and modern graves. The Islamic Epigraphy Thesaurus records three inscriptions in it and dates all three to about 0600 AH / 1203-1204 CE, after Önkal's dating of the mausoleum to the late twelfth or early thirteenth century {cite:tei-epigraphie 22925} {cite:tei-epigraphie 22927} {cite:tei-epigraphie 22929}.
+The tomb of Menküçek Gazi (also called Malik Gazi or Sultan Malik Terpsi) is located in a semi-abandoned cemetery on the western bank of the Euphrates in Kama in Erzincan, Turkey, among Seljuk and modern graves. The Islamic Inscriptions Dictionary records three inscriptions, all dated to around 0600 AH (1203-1204 AD), according to the Önkal shrine dating to the late 12th or early 13th century AD {cite:tei-epigraphie 22925} {cite:tei-epigraphie 22927} {cite:tei-epigraphie 22929}.
 
-## The painted text on the upper floor
-Fiche 22925 records ten lines painted in black on the wall of the upper floor inside the mausoleum, the left-hand one of two inscriptions there. It names, with a long series of titles, "Abū l-Fatḥ Saljūqshāh b. Bahrāmshāh b. Dāwūd b. Isḥāq", the pride of the house of Seljuk and of Mengücek, and says that "he was the brother of Mengücek" {cite:tei-epigraphie 22925}. The fiche's note records that a continuation, quoted in German by Meinecke from Kemali, has the writer settling near the fortress of Kemah, making an endowment for the poor and lepers, and dating the deed to mid-Ramaḍān of a year 587; the fiche treats that part as doubtful and does not use its date {cite:tei-epigraphie 22925}.
+## The text drawn on the upper floor
+Card 22925 records ten lines drawn in black on the upper floor wall inside the mausoleum, the left of two inscriptions there. It is called, after a long series of titles, 'Abu al-Fath Seljukshah ibn Bahramshah ibn Dawud ibn Ishaq,' the pride of the Seljuk and Mankujak family, and says he was 'the brother of Mankujak' {cite:tei-epigraphie 22925}. The note on the card includes a continuation quoted by Meinke in German from Kamali, stating that the writer settled near the castle of Kamma, visited the poor and lepers, and dated the endowment in the middle of Ramadan in the year 587; the card considers this part doubtful, so its date is not based {cite:tei-epigraphie 22925}.
 
-## The lintel slab
-Fiche 22927 records a slab that served as a lintel over the door arch, found lying at the entrance of the crypt in Ünal's time. Its two lines are an invocation naming God, Muḥammad and ʿAlī and a Persian line that speaks of the world remaining lit and of the realm of Mengücek Ghāzī {cite:tei-epigraphie 22927}. Ünal, quoted in the fiche, thinks the inscription seems Shiʿi in tendency and probably later than the construction of the mausoleum {cite:tei-epigraphie 22927}.
+## threshold plate
+The card records 22,927 tablets that were a threshold above the arch of the door, found lying at the entrance of the crypt during the time of Unal. In two lines, a prayer for God, Muhammad, and Ali, and a line in Persian mentions the survival of the world as a light and the king of your mankok Ghazi. {cite:tei-epigraphie 22927}. According to the card, Ünal believes that the inscription appears to have a Shiite inclination and is likely later than the construction of the shrine {cite:tei-epigraphie 22927}.
 
-## The signature
-Fiche 22929 records a one-line signature on a slab on the north-east façade, to the right of the entrance door, in poor condition: "the work of ʿUmar b. Ibrāhīm al-Ṭabarī" {cite:tei-epigraphie 22929}.
+## Signature
+The card records 22,929 signatures in a single line on a plaque on the northeast facade, right of the entrance, in poor condition: "Work of Umar ibn Ibrahim al-Tabari." {cite:tei-epigraphie 22929}.
