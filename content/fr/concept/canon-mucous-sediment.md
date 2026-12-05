@@ -2,11 +2,11 @@
 id: concept/canon-mucous-sediment
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/canon-mucous-sediment.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/canon-mucous-sediment.md}
 ---
 ## Résumé
-Ibn Sina a déclaré que les dépôts de mucus offrent une option dense et brute et pourraient constituer une crise pénétreant les organes urinaires, et il met en garde contre l'étouffement avec des dépôts apparemment louables alors que la maturité n'est pas encore arrivée. {cite:canon-ibn-sina-print-v1 p.195}.
+Ibn Sina affirme que les dépôts de mucus présentent des options denses et brutes et pourraient constituer une crise qui touche les organes urinaires, et il met en garde contre l'étouffement avec ce qui semble être des dépôts louables lorsque le moment de la maturité n'est pas encore venu. {cite:canon-ibn-sina-print-v1 p.195}.
 
-## Ce qui est montré
-Les dépôts de mucus indiquent des matières premières solides, à la fois abondantes dans l'organisme et excrétées par les organes urinaires en crise, comme en cas de sciatique et de douleurs articulaires ; légères une fois devenues un signe. Ces dépôts peuvent être mous et cassants et sont considérés comme des précipités dignes d'appréciation, il ne faut donc pas induire en erreur l'impression d'une maladie lorsque la durée et les signes de maturité sont perdus ; un rhume fort peut également apparaître dans l'humeur rénale. {cite:canon-ibn-sina-print-v1 p.195}.
+## Ce qu'il montre
+Les dépôts de mucus présentent une matière première dense, soit abondante dans le corps, soit expulsée des organes urinaires en crise, comme en cas de sciatique et de douleurs articulaires ; légèreté après avoir été un signe. Ils peuvent devenir mous et délicats et considérés comme des dépôts louables, il ne faut donc pas induire en erreur l'apparence d'une maladie lorsque la durée et les signes de maturité sont absents ; une forte froideur peut également apparaître dans l'humeur des reins. {cite:canon-ibn-sina-print-v1 p.195}.

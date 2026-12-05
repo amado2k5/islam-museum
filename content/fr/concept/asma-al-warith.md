@@ -2,8 +2,8 @@
 id: concept/asma-al-warith
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/asma-al-warith.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/asma-al-warith.md}
 ---
 
 ## Résumé
@@ -16,6 +16,6 @@ Ce nom apparaît dans des versets, notamment : [[passage/quran-2-233|2:233]].
 Ils narraient dans le hadith d'Abu Harira : « Allah a quatre-vingt-dix-neuf noms, cent sauf un ; et quiconque se souviendra d'eux entrera au Paradis. » {cite:sahih-muslim}.
 
 ## Dans l'Encyclopédie du contenu islamique
-Cette carte définit le nom « Al-Warith » comme la personne qui reste après la mort de la création, qui hérite de la terre et de tout ce qui s'y trouve. Cette carte transmet le proverbe d'Al-Zajjaj et d'Al-Khattabi, affirmant qu'un groupe de savants est son ennemi dans les Très Belles Noms, dont Ja'far Al-Sadiq, Sufyan bin Uyaynah, Al-Khattabi, Al-Halimi, Al-Bayhaqi, Ibn Al-Arabi, Ibn Al-Wazir, Ibn Hajar, Al-Uthaymeen, Al-Hamoud, Al-Sharbasi et Noor Al-Hasan Khan {cite:islamenc 104/1617}.
+La carte définit le nom « Al-Warith » comme celui qui reste après la disparition de la création, qui hérite de la terre et de tout ce qui s'y trouve. Elle évoque des dictons sur Al-Zajjaj et Al-Khattabi, affirmant qu'un groupe de savants est son ennemi dans les Très Magnifiques Noms, nommant parmi eux Ja'far Al-Sadiq, Sufyan bin Uyaynah, Al-Khattabi, Al-Halimi, Al-Bayhaqi, Ibn Al-Arabi, Ibn Al-Wazir, Ibn Hajar, Al-Uthaymeen, Al-Hamoud, Al-Sharbasi et Noor Al-Hasan Khan {cite:islamenc 104/1617}.
 
-Ce nom est mentionné parmi les lieux de prénom dans le Coran : [[passage/quran-15-23|15:23]]، [[passage/quran-21-89|21:89]]، [[passage/quran-28-58|28:58]] {cite:islamenc 104/1617}.
+Il est mentionné parmi les lieux du nom dans le Coran : [[passage/quran-15-23|15:23]]، [[passage/quran-21-89|21:89]]، [[passage/quran-28-58|28:58]] {cite:islamenc 104/1617}.

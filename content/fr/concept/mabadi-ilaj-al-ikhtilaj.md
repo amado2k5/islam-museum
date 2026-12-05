@@ -2,11 +2,11 @@
 id: concept/mabadi-ilaj-al-ikhtilaj
 lang: fr
 source_lang: en
-translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-03), draft translation']
-provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-03, source: content/en/concept/mabadi-ilaj-al-ikhtilaj.md}
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-04), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-04, source: content/en/concept/mabadi-ilaj-al-ikhtilaj.md}
 ---
 ## Gradient de traitement
-Le mélange répété est stimulé avec une compresse chaude ; si nettoyé, lisse ; si elle n'est pas retirée, de l'huile dissoute est utilisée, de la plus faible à la plus forte ; si filtrée, lisse ; si elle n'est pas nettoyée, un laxatif est appliqué ; puis l'organe est avalé avec un agent chauffant (ne mentionnez pas le nom de l'huile, du médicament ni les propriétés qui ont été calculées). {cite:canon-ibn-sina-print-v2 p.160}
+Le mélange répété est stimulé par des compresses chauffées ; si nettoyé, bien ; s'il n'est pas retiré, on utilise des huiles dissoutes, allant des plus faibles aux plus fortes ; s'il est filtré, c'est bon ; s'il n'est pas nettoyé, des laxatifs sont administrés ; puis l'organe est avalé avec des médicaments chauffants (ne mentionnez pas les noms des huiles, des médicaments ni leurs propriétés calculées). {cite:canon-ibn-sina-print-v2 p.160}
 
-## Des choses à éviter, et le ventilateur est proche
-Elle ne buvait pas d'eau glacée, ne buvait pas beaucoup de vin, ni n'utilisait de gaz ou de refroidisseurs ; son traitement était similaire à celui de ses sœurs. Par ces mots, le livre conclut le discours sur les troubles de la posture : quant à la tumeur, à la solution de continuité, et au reste, reporté au quatrième livre (conclusion du livre spécial Van 2) {cite:canon-ibn-sina-print-v2 p.160}
+## Quoi éviter, et le ventilateur est proche
+Il ne boit pas d'eau glacée, ni beaucoup de vin, ni de gaz ni de liquide refroidisseur ; son traitement est proche de celui de ses sœurs. Avec ces mots, le livre conclut le discours sur les troubles posturaux : Quant aux tumeurs, aux solutions de continuité, et au reste, elles sont reportées au quatrième livre (la conclusion du livre spécial 2 de Van) {cite:canon-ibn-sina-print-v2 p.160}
