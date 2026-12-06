@@ -538,6 +538,7 @@ open a new block on top with the new version and today's date.
 
 ### Data
 - Fifteen more Arabic pages for person records that had none, from their own cited sources: أبو الأذان، محمد عبد الخالق عضيمة، الحادرة، عاصم بن وهب، جندلة بنت الحارث، حمزة بن بيض، حنظلة بن مالك، صفاء خلوصي، القتال الكلابي، أبو صدقة مسكين، عبد الله بن الصقر السكري، عمرو بن أدس، خلف بن ربيعة المصرمي، مطيع بن إياس، الحارث بن وعلة الجرمي.
+- 100 works that name their author in their own `authors` field now carry that attribution as an `authored` edge on the person's record, with the work's cited source, so a figure's list of writings fills in from the data itself (fatwas are left out of this pass).
 - 24 new thin records from al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603): twenty-three persons and the clan Banu Taym Allah, Arabic label, summary and page, every sentence cited to its page; the duplicate clan Banu Hashim lands as an alias of group/banu-hashim. Outside verification (Gemini and ChatGPT) is pending.
 - 20 new thin records from al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603), twenty persons with Arabic label, summary and page, every sentence cited to its page; the miner's «كوفي», a nisba and not a place, is dropped and its one relation moved to place/kufa. Outside verification (Gemini and ChatGPT) is pending.
 - A further 100 works now carry a `wrote_in` edge to the language named in their own `language` field, each written once with the work's cited source.

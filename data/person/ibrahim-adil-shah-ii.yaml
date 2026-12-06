@@ -23,6 +23,7 @@ themes: [images-and-figural-art]
 born: { edtf: "1571", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica Agrees with Wikidata Q3631019 (P569, a statement without a reference), item revision 2490577499, read on 13 November 2026.", sources: [source/wikidata] }
 died: { edtf: "1627", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: Iranica Agrees with Wikidata Q3631019 (P570, a statement without a reference), item revision 2490577499, read on 13 November 2026.", sources: [source/wikidata] }
 relations:
+  - { type: authored, target: work/kitab-i-nauras, sources: [source/zebrowski-deccani-painting-1983] }
   - { type: born_in, target: place/bijapur-sultanate, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
   - { type: died_in, target: place/vijayapura, confidence: medium, note: "Place link from Wikidata; pending a second source.", sources: [source/wikidata] }
 sources: [source/encyclopaedia-of-islam-2, source/bosworth-new-islamic-dynasties-1996, source/wikidata]

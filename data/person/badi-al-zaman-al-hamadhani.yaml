@@ -19,6 +19,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 died: { edtf: "1008-08~", hijri: "0398-06-11", calendar: julian, precision: day, status: tradition, derived: true, note: "11 جمادى الآخرة 398هـ بهراة {cite:shadharat-dhahab p. 159}", sources: [source/shadharat-dhahab] }
 relations:
+  - { type: authored, target: work/maqamat-badi-al-zaman, sources: [source/shadharat-dhahab] }
   - { type: lived_in, target: place/harat, confidence: low, note: "Associated with هراة per the record's own summary text; relation type pending review.", sources: [source/shadharat-dhahab] }
   - { type: lived_in, target: place/harat, note: "شاهد المصدر: وسكن هراة من بلاد خراسان — vol. 1 p. 128", sources: [source/wafayat-ihsan-abbas] }
   - { type: died_in, target: place/harat, note: "شاهد المصدر: وكانت وفاته سنة ثمان وتسعين وثلثمائة مسموما بمدينة هراة — vol. 1 p. 129", sources: [source/wafayat-ihsan-abbas] }

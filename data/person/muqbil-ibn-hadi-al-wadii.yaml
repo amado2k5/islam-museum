@@ -32,6 +32,7 @@ occupations:
     note: "merge-map link from role 'scholar', Job Browser linking wave"
     sources: [source/mustadrak-haramayn-1997-v1, source/wikidata-muqbil-ibn-hadi-al-wadii]
 relations:
+  - { type: authored, target: work/al-tatabbu-li-ma-fi-al-mustadrak-min-awham, sources: [source/mustadrak-haramayn-1997-v1] }
   - { type: lived_in, target: place/yemen, sources: [source/mustadrak-haramayn-1997-v1] }
   - { type: lived_in, target: place/mecca, sources: [source/mustadrak-haramayn-1997-v1] }
   - { type: critic_of, target: person/al-hakim-al-nisaburi, note: "تتبع أوهامه في المستدرك {cite:mustadrak-haramayn-1997-v1 p. 5-6}", sources: [source/mustadrak-haramayn-1997-v1] }

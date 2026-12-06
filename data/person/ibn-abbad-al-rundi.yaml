@@ -21,6 +21,7 @@ themes: [spirituality-and-sufism]
 periods: [period/crusades-ayyubid-mamluk]
 regions: [andalus-europe, maghreb]
 relations:
+  - { type: authored, target: work/ghayth-al-mawahib-al-aliyya, sources: [source/hikam-ibn-abbad-haykal-ahram-1988] }
   - { type: born_in, target: place/ronda, sources: [source/hikam-ibn-abbad-haykal-ahram-1988] }
   - { type: died_in, target: place/fez, sources: [source/hikam-ibn-abbad-haykal-ahram-1988] }
   - { type: buried_in, target: place/fez, sources: [source/hikam-ibn-abbad-haykal-ahram-1988] }
