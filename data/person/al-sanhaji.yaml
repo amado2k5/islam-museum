@@ -1,0 +1,10 @@
+id: person/al-sanhaji
+class: person
+label: { ar: "الصنهاجي" }
+summary:
+  ar: "يُعرف الصنهاجي باسم ابن شابذ أو ابن مشابذ، وله كتاب في الآداب والفضائل بعنوان كنز الأسرار ولواقح الأفكار."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-53" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/azmur, note: "شاهد المصدر: : قاض بأزمور، يعرف بابن شابذ ⁦(أو ابن مشابذ)⁩ له (كنز الأسرار ولواقح — vol. 6 p. 139", sources: [source/al-aalam] }
