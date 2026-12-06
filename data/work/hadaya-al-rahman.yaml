@@ -24,6 +24,7 @@ authors: [person/mustafa-hosny]
 delivered: { by: person/mustafa-hosny }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-mustafa-hosny] }
   - { type: about, target: concept/istighfar, sources: [source/assabile-mustafa-hosny] }
   - { type: about, target: practice/sadaqa, sources: [source/assabile-mustafa-hosny] }
   - { type: about, target: practice/salat-al-jumua, sources: [source/assabile-mustafa-hosny] }

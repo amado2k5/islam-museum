@@ -21,4 +21,5 @@ provenance: { layer: own-research, source: "ديوان الحماسة، طبعة
 sources: [source/hamasa-abu-tammam-ed-1916]
 status: { review: published, completeness: 2 }
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/hamasa-abu-tammam-ed-1916] }
   - {type: part_of, target: work/hamasa-abu-tammam, sources: [source/hamasa-abu-tammam-ed-1916], note: 'Stated in the summary of work/hamasa-al-ashtar-al-nakhai-baqiitu-wafri: "Verses in the Diwan al-Hamasa"'}

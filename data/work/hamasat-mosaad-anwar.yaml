@@ -24,6 +24,7 @@ authors: [person/mosaad-anwar]
 delivered: { by: person/mosaad-anwar }
 language: language/arabic
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-mosaad-anwar] }
   - { type: about, target: concept/iffa, sources: [source/assabile-mosaad-anwar] }
   - { type: about, target: concept/talaq, sources: [source/assabile-mosaad-anwar] }
   - { type: about, target: concept/jiwar, sources: [source/assabile-mosaad-anwar] }

@@ -19,6 +19,7 @@ themes: [literature]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: group/ansar, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/sad-ibn-muadh, note: "«أمين المسلمين» في البيت الأخير هو سعد بن معاذ بحسب المحققين ⁦(ص201 ح10)⁩", sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: person/hanzala-ibn-abi-amir, note: "«من غسلته من جنابته الرسل» هو حنظلة الذي غسلته الملائكة يوم أحد بحسب المحققين ⁦(ص201 ح10)⁩", sources: [source/ibn-hisham-saqqa] }

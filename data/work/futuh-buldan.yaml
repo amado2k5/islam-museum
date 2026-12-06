@@ -24,3 +24,5 @@ provenance: { layer: own-research, source: "Futuh al-Buldan (Mu'assasat al-Ma'ar
 openiti_uri: "0279Baladhuri.FutuhBuldan"
 sources: [source/futuh-buldan-maarif-1407, source/openiti-corpus]
 status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 High)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/futuh-buldan-maarif-1407] }

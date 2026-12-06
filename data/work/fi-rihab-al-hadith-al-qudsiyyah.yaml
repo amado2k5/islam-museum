@@ -25,6 +25,7 @@ delivered: { by: person/muhammad-mutawalli-al-shaarawi }
 language: language/arabic
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-muhammad-metwally-al-shaarawy] }
   - { type: about, target: concept/hadith-qudsi, sources: [source/assabile-muhammad-metwally-al-shaarawy] }
   - { type: about, target: concept/yawm-al-qiyama, sources: [source/assabile-muhammad-metwally-al-shaarawy] }
   - { type: about, target: concept/anwa, sources: [source/assabile-muhammad-metwally-al-shaarawy] }

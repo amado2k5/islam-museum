@@ -16,6 +16,7 @@ themes: [trade-and-finance, politics-governance-and-authority]
 regions: [andalus-europe, persia-central-asia]
 language: language/latin
 relations:
+  - { type: wrote_in, target: language/latin, sources: [source/fraehn-recensio-numorum-muhammedanorum-1826] }
   - { type: mentions, target: polity/samanid-dynasty, sources: [source/fraehn-recensio-numorum-muhammedanorum-1826] }
 sources: [source/fraehn-recensio-numorum-muhammedanorum-1826]
 provenance:
