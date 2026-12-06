@@ -1,0 +1,12 @@
+---
+id: passage/tirmidhi-api-386
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/tirmidhi-api-386.md}
+---
+## Introduction au Hadith
+Ce passage est le Hadith numéro 386 dans [[work/jami-al-tirmidhi|Mosquée Al-Tirmidhi]] Selon la numérotation du référentiel de Hadith-API. {cite:hadith-api-fawazahmed0 ara-tirmidhi 386} Il se trouve dans le « Livre de la prière » selon la section du dépôt, dont le numéro figure dans cette section 238. {cite:hadith-api-fawazahmed0 ara-tirmidhi 386}
+
+## Diplômes d'études
+Les diplômes des chercheurs, autant que possible d'en transférer, sont également publiés par le dépôt Hadith-API pour chaque érudit sous son nom. Ce sont les décisions de leurs auteurs, pas celles du musée : Al-Albani : authentique ; Bashar Awad Ma'ruf : Hasan ; Zubair Ali Zai : Hasan. {cite:hadith-api-fawazahmed0 ara-tirmidhi 386}
