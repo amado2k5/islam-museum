@@ -1,0 +1,9 @@
+---
+id: passage/mawahib-laduniyya-427
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/mawahib-laduniyya-427.md}
+---
+## Introduction à la section
+Ce clip est enregistré au musée depuis [[work/mawahib-al-laduniyya|Bourses des talents divins dans les bourses musulmanes]], et sa référence figure dans ses archives 427. {cite:al-mawahib-al-laduniyya 427} Le registre du musée le classe comme un fragment d'un livre. {cite:al-mawahib-al-laduniyya 427}
