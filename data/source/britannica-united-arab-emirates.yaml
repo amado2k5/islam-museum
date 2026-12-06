@@ -1,0 +1,29 @@
+id: source/britannica-united-arab-emirates
+class: source
+kind: tertiary
+type: webpage
+label:
+  ar: "«United Arab Emirates»، Encyclopaedia Britannica"
+  en: "United Arab Emirates (Encyclopaedia Britannica)"
+summary:
+  ar: "صفحة «United Arab Emirates» على موقع Encyclopaedia Britannica؛ قُرئت في 6 ديسمبر 2026، في موضوع: اتحاد سبع إمارات على الساحل الشرقي للجزيرة العربية، نشأ من الاتفاقيات الراسخة مع بريطانيا في القرن التاسع عشر ووُحّد عام 1971."
+  en: "The page \"United Arab Emirates\" on the Encyclopaedia Britannica website; read on 6 December 2026 for: the federation of seven emirates on the eastern Arabian coast, formed from the 19th-century truces with Britain and unified in 1971."
+  ur: "Encyclopaedia Britannica کی ویب سائٹ پر صفحہ «United Arab Emirates»؛ 6 دسمبر 2026 کو پڑھا گیا، اس موضوع کے لیے: مشرقی جزیرہ عرب کے ساحل پر سات إمارات پر مشتمل فیڈریشن، جو برطانیہ کے ساتھ 19ویں صدی کے صلح ناموں سے وجود میں آئی اور 1971 میں متحد ہوئی۔"
+  fr: "La page « United Arab Emirates » du site de l'Encyclopaedia Britannica ; lue le 6 décembre 2026 pour : la fédération de sept émirats sur la côte est de la péninsule Arabique, issue des trêves du XIXe siècle avec la Grande-Bretagne et unie en 1971."
+  es: "La página «United Arab Emirates» del sitio de la Encyclopaedia Britannica; leída el 6 de diciembre de 2026 para: la federación de siete emiratos en la costa este de la península arábiga, surgida de las treguas del siglo XIX con Gran Bretaña y unida en 1971."
+  tr: "Encyclopaedia Britannica web sitesindeki \"Birleşik Arap Emirlikleri\" sayfası; 6 Aralık 2026'da şu konuda okundu: Arabistan Yarımadası'nın doğu kıyısındaki yedi şeyhlikten oluşan federasyon, 19. yüzyıl Britanya mütarekelerinden doğdu ve 1971'de birleşti."
+  id: "Halaman \"Uni Emirat Arab\" di situs web Encyclopaedia Britannica; dibaca pada 6 Desember 2026, dengan topik: federasi tujuh emir di pantai timur Semenanjung Arab, yang lahir dari gencatan senjata abad ke-19 dengan Britania Raya dan bersatu pada 1971."
+title: "United Arab Emirates"
+publisher: "Encyclopaedia Britannica"
+issued: { date-parts: [[2026]] }
+language: en
+URL: "https://www.britannica.com/place/United-Arab-Emirates"
+reliability_note: "Read on 6 Dec 2026 in a real browser (Playwright) after direct fetches returned HTTP 403; article text captured from the rendered page. A reference page revised over time; statements are given as the page stated them on that day."
+open_access: true
+provenance:
+  source: "https://www.britannica.com/place/United-Arab-Emirates, read on 6 Dec 2026"
+  generated_by: "Devin (SWE-2 Flash)"
+  model: "SWE-2 Flash"
+  run: devin-enrich-queue-batch-1
+status: { review: draft, completeness: 2, generated_by: "Devin (SWE-2 Flash)" }
+sources: [source/britannica-united-arab-emirates]
