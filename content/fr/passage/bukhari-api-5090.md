@@ -1,0 +1,12 @@
+---
+id: passage/bukhari-api-5090
+lang: fr
+source_lang: en
+translators: ['Microsoft Translator (Translate Document in Word for Windows, 2026-12-06), draft translation']
+provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Word for Windows Translate Document)', model: microsoft-translator, run: word-docs-fr-2026-12-06, source: content/en/passage/bukhari-api-5090.md}
+---
+## Introduction au Hadith
+Ce passage est le Hadith numéro 5090 dans [[work/sahih-al-bukhari|Sahih al-Bukhari]] Selon la numérotation du référentiel de Hadith-API. {cite:hadith-api-fawazahmed0 ara-bukhari 5090} Il figure dans le « Livre des mariages » selon la division du dépositaire, et son numéro dans cette section est 28. {cite:hadith-api-fawazahmed0 ara-bukhari 5090}
+
+## À l'Encyclopédie traduite des hadiths prophétiques
+L'Encyclopédie des Hadiths prophétiques traduite décrit ce hadith comme authentique, citant son authentification comme « convenue », et mentionne dans ses références Sahih al-Bukhari numérotée 5090 et Sahih musulmane numéro 1466 ; il s'agit là de la formulation propre à l'encyclopédie, et non de la décision du musée. {cite:hadeethenc 65940 v1.8.0} Le lien de la section avec le hadith numéro 65940 dans l'encyclopédie repose sur l'accord du nombre dans ses références et sur l'accord des mots distinctifs du texte du passage avec le texte de l'encyclopédie. {cite:hadeethenc 65940 v1.8.0} L'encyclopédie classe ce hadith dans sa catégorie « Jurisprudence et ses principes, puis jurisprudence familiale, ensuite mariage, et enfin la vertu du mariage ». {cite:hadeethenc 65940 v1.8.0}
