@@ -16,6 +16,8 @@ open a new block on top with the new version and today's date.
 ## v3.2.0 — 2026-12-03
 
 ### Added
+- A new trial build, **Build islam.museum by language (fast)** (`.github/workflows/build-fast.yml`, with `build-fast-rerun.yml`), beside the builds in use, which are unchanged. It makes the same artifacts and runs the same checks, but the languages no longer wait for the content validation and the API export (about 43 minutes), the unit tests run in four jobs, a swap file and a separate, retried Pagefind step protect the runners that were being shut down, and only the git history that is needed is fetched. It has not run yet and its runs cannot be deployed until the deploy workflows accept them. Findings, measurements and next recommendations: `docs/engineering/108-build-speed-and-reliability.md`. Two helper scripts (`prebuild:compile`, `build:lang:pages` / `build:lang:search`) and a test (`scripts/build-fast.test.ts`) that keeps them equal to the existing ones.
+- `scripts/research/vast_sync.py` now also syncs the rented A100 `vast18`, so its mining orders and results are mirrored like every other box's.
 - `docs/engineering/README.md`: the index now lists all 124 engineering documents in groups (foundation, build and deploy, content and models, the fleet and orchestrator, and the browser specifications), each with what it is for, plus a reading order for new orchestrators.
 - `docs/engineering/106-fleet-updates-5-6-dec-2026.md`, section 8: the outcome of the last Vast credit (what was saved, what is unfinished, where it is) and the lessons.
 - Nine Arabic pages for works and events whose records carried the facts but had no page: المعجم التاريخي للغة العربية، تاريخ الخطا، مجمل اللغة، التاريخ الغازاني، التعريفات، معجم لين، الرحلة الثانية للسمعاني، وفاته، وفاة أبيه. From each record's cited sources, no new fact; translations remain debt.
@@ -525,6 +527,7 @@ open a new block on top with the new version and today's date.
 
 ### Data
 - 16 new thin records from al-Zirikli, al-A'lam (six persons and ten works), Arabic label, summary and page, every sentence cited to its source page; the Hafsid state and Fez land as aliases of the existing polity and place records instead of new stubs. Outside verification (Gemini and ChatGPT) is pending.
+- 3 pages in English (concept, event, work), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 8 records (8 of them new, thin: Arabic label, summary and page) from al-Zirikli, al-A'lam, every sentence cited to its page and cross-checked sentence by sentence; outside verification (Gemini and ChatGPT) is pending.
 - 19 new thin records from al-Zirikli, al-A'lam, every sentence cited to its page, and Ibn al-Mulaqqin gains the source and relations the same source states.
 - Four more Arabic pages for figures whose records carried the facts but had no page: محمد بن سعيد الذبهاني، أبو القاسم الكاشاني، عبد الرحمن حبنكة الميداني، إبراهيم الفقي. From each record's cited sources, no new fact; translations remain debt.
