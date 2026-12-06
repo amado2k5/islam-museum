@@ -1,0 +1,10 @@
+id: person/ibn-abi-rabi-a
+class: person
+label: { ar: "ابن أبي ربيعة" }
+summary:
+  ar: "يُعد ابن أبي ربيعة من طبقة جرير والفرزدق، وُلد في الليلة التي توفي بها عمر بن الخطاب، وكان يفد على عبد الملك بن مروان فيكرمه، ومات غرقًا في سفينة احترقت به، وله ديوان شعر مطبوع."
+provenance: { layer: own-research, source: "al-Zirikli, al-A'lam", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-alam-zirikli-47" }
+sources: [source/al-aalam]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: authored, target: work/diuan-shr-339dba0c5bf7, note: "شاهد المصدر: له \" ديوان شعر - ط \" — vol. 5 p. 52", sources: [source/al-aalam] }
