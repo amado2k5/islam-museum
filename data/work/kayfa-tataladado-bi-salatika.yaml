@@ -23,7 +23,8 @@ regions: [global]
 authors: [person/mishari-al-kharraz]
 delivered: { by: person/mishari-al-kharraz }
 language: language/arabic
-relations: []
 sources: [source/assabile-mishary-al-kharraz]
 provenance: { layer: copyrighted-reference, source: "Assabile, kayfa-tataladado-bi-salatika, episodes 1 to 12 (transcripts pass5-qwen, engine oddadmix/qwen3-asr-1.7b-arabic-dialectal-v2, 30-second windows); thirty episodes by the harvest register count", generated_by: "Claude Haiku 5.5 (lane C, packet lanec-kayfa-tataladado-bi-salatika-01)", model: claude-haiku-5-5, run: lanec-kayfa-tataladado-bi-salatika-10-12, episodes: "1-12" }
 status: { review: published, generated_by: "Claude Haiku 5.5 (lane C, packet lanec-kayfa-tataladado-bi-salatika-01)" }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/assabile-mishary-al-kharraz] }

@@ -18,6 +18,7 @@ language: language/arabic
 authors: [person/abdullah-ibn-masud]
 sources: [source/jamharat-khutab-al-arab-safwat-1352]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: mentions, target: place/kufa }
   - { type: part_of, target: work/jamharat-khutab-al-arab, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
 provenance: { layer: pd, source: "Jamharat v1 p.140", generated_by: "Devin (SWE-2 Medium)", model: "SWE-2 Medium", run: khutab-durus-batch-1 }

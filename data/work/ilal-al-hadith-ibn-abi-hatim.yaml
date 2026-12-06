@@ -22,6 +22,7 @@ themes: [scripture-and-its-sciences]
 periods: [period/abbasid-fragmentation]
 regions: [persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ilal-ibn-abi-hatim-salafiyya-v1] }
   - { type: mentions, target: person/abu-hatim-muhammad-al-razi, sources: [source/ilal-ibn-abi-hatim-salafiyya-v1] }
   - { type: mentions, target: person/abu-zura-al-razi, sources: [source/ilal-ibn-abi-hatim-salafiyya-v1] }
   - { type: mentions, target: concept/jarh-wa-tadil, sources: [source/ilal-ibn-abi-hatim-salafiyya-v1] }

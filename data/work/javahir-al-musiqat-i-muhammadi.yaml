@@ -16,6 +16,7 @@ regions: [south-asia]
 genre: [treatise]
 language: language/urdu
 relations:
+  - { type: wrote_in, target: language/urdu, sources: [source/zebrowski-deccani-painting-1983] }
   - { type: exemplifies, target: concept/bijapur-painting, sources: [source/zebrowski-deccani-painting-1983] }
 sources: [source/zebrowski-deccani-painting-1983]
 provenance:

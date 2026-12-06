@@ -539,6 +539,7 @@ open a new block on top with the new version and today's date.
 ### Data
 - 24 new thin records from al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603): twenty-three persons and the clan Banu Taym Allah, Arabic label, summary and page, every sentence cited to its page; the duplicate clan Banu Hashim lands as an alias of group/banu-hashim. Outside verification (Gemini and ChatGPT) is pending.
 - 20 new thin records from al-Khatib al-Baghdadi, al-Mu'tanif (Shamela 1603), twenty persons with Arabic label, summary and page, every sentence cited to its page; the miner's «كوفي», a nisba and not a place, is dropped and its one relation moved to place/kufa. Outside verification (Gemini and ChatGPT) is pending.
+- A further 100 works now carry a `wrote_in` edge to the language named in their own `language` field, each written once with the work's cited source.
 - 13 pages in Turkish (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 800 pages in Turkish (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.
 - 800 pages in Turkish (passage), machine-translated from the Arabic pages by Microsoft Word for Windows (Translate Document) and checked by script; not yet read by a human. Replaces older translations where the Arabic page had changed.

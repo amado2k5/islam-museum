@@ -17,6 +17,7 @@ regions: [global]
 language: language/english
 structure: "Introduction; 1 Islamic glassmaking in Egypt contingent on local administration; 2 Islamic glassmaking in Greater Syria (Bilad al-Sham): distribution patterns; 3 Glass production in Mesopotamia: preservation of plant ash recipes; 4 'From Polis to Madina' and the flux of glass in Spain (with Sicily and the Maghreb); 5 In conclusion – geographical and chronological dimensions (contents, scan pp. 10–12)."
 relations:
+  - { type: wrote_in, target: language/english, sources: [source/schibille-islamic-glass-2022] }
   - { type: about, target: practice/islamic-glassmaking, sources: [source/schibille-islamic-glass-2022] }
 sources: [source/schibille-islamic-glass-2022]
 provenance:

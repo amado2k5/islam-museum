@@ -17,6 +17,7 @@ composed: { edtf: "1917", calendar: gregorian, precision: year, status: historic
 editions:
   - "Al-Azhar al-Sharif, Majma' al-Buhuth al-Islamiyya, Silsilat al-Buhuth al-Islamiyya, year 57, book 9, first edition, Cairo 1447 AH / 2025 CE, 64 pp.; foreword by the Academy's Secretary-General dated 17 Jumada al-Ula 1447 / 8 November 2025; biography of the author pp. 11-15"
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/khulasat-ilm-al-wad-azhar-2025] }
   - { type: mentions, target: person/adud-al-din-al-iji, note: "His al-Risala al-Adudiyya is named as the cornerstone of the science (foreword p. 6, text p. 40).", sources: [source/khulasat-ilm-al-wad-azhar-2025] }
   - { type: mentions, target: person/ali-qushji, sources: [source/khulasat-ilm-al-wad-azhar-2025] }
   - { type: mentions, target: person/saad-al-din-al-taftazani, sources: [source/khulasat-ilm-al-wad-azhar-2025] }

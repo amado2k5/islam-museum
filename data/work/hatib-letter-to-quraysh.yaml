@@ -21,6 +21,7 @@ themes: [laws-of-war-and-peace]
 periods: [period/prophetic-era]
 regions: [arabia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/ibn-hisham-saqqa] }
   - { type: mentions, target: event/conquest-of-mecca, note: "يخبر قريشًا بما أجمع عليه النبي من المسير إليهم.", sources: [source/ibn-hisham-saqqa] }
 provenance: { layer: own-research, source: "sira-ibn-hisham saqqa 1936, juz' 4 pp. 40–41", generated_by: "Devin", run: "ibn-hisham-batch-1a" }
 sources: [source/ibn-hisham-saqqa]

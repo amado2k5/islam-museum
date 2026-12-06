@@ -19,6 +19,7 @@ periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 sensitivity: contested
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/encyclopaedia-of-islam-2] }
   - { type: mentions, target: concept/ikhlas, sources: [source/ihya-shamela-dar-al-marifa] }
   - { type: mentions, target: concept/ghurur, sources: [source/ihya-shamela-dar-al-marifa] }
   - { type: mentions, target: concept/hubb-al-jah, sources: [source/ihya-shamela-dar-al-marifa] }

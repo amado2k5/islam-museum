@@ -20,3 +20,5 @@ editions: ["Remzi Demir, Takiyyuddin'de Matematik ve Astronomi, Ankara2000: stud
 sources: [source/taqi-fazlioglu-bea, source/tdv-takiyyuddin-er-rasid, source/tekeli-trigonometry-1986, source/commons-trigonometry-triangle]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { layer: own-research, generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b55", source: "Read authored BEA/TDV descriptions. Tekeli selected pages supply comparative Sidra context only. No invented composition year or claim to reading manuscript/Demir edition." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/taqi-fazlioglu-bea] }

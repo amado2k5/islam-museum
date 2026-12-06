@@ -21,6 +21,7 @@ themes: [spirituality-and-sufism, ethics-and-character]
 periods: [period/buyid-seljuk-fatimid-era]
 regions: [persia-central-asia]
 relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988] }
   - { type: mentions, target: concept/tasawwuf, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988], note: "المقدمة، ج1 ص 17–28" }
   - { type: mentions, target: concept/wali, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988], note: "نعوت الأولياء، ج1 ص 4–17" }
   - { type: mentions, target: person/abu-bakr, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988], note: "الترجمة 1، ج1 ص 28" }

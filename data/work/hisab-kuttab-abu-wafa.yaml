@@ -13,3 +13,5 @@ editions: ["Ahmad Salim Saidan,Amman1971,pp64–368 reported by TDV/Iranica;edit
 sources: [source/abu-wafa-youschkevitch-dsb, source/abu-wafa-mactutor, source/tdv-ebul-vefa-buzcani, source/iranica-abu-wafa-works]
 status: { review: published, completeness: 3, generated_by: "Copilot SDK in VS Code" }
 provenance: { layer: own-research, generated_by: "Copilot SDK in VS Code", model: "unknown", run: "inventions-p3-b76", source: "Actual secondary arithmetic accounts,DSB PDFp2visualformula/3x5;originalArabic/Saidanedition notread. Chronological discrepancy retained." }
+relations:
+  - { type: wrote_in, target: language/arabic, sources: [source/abu-wafa-youschkevitch-dsb] }
