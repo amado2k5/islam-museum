@@ -1,0 +1,10 @@
+id: person/muhammad-ibn-ahmad-al-sulami
+class: person
+label: { ar: "محمد بن احمد السلمي" }
+summary:
+  ar: "خرج محمد بن أحمد السلمي من بني سليم في برية الشراة، واجتمع إليه خلق كثير من العرب وغيرهم، وقوي أمره."
+provenance: { layer: own-research, source: "Muhammad Kurd Ali, Khitat al-Sham", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-khitat-sham-kurd-ali-1" }
+sources: [source/khitat-sham-kurd-ali-1925]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: member_of, target: group/bani-salim, note: "شاهد المصدر: خارجي من بني سليم يسمي محمد بن احمد السلمي — vol. 1 p. 215", sources: [source/khitat-sham-kurd-ali-1925] }

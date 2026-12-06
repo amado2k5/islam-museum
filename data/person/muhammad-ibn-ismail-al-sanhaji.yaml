@@ -1,0 +1,10 @@
+id: person/muhammad-ibn-ismail-al-sanhaji
+class: person
+label: { ar: "محمد بن اسماعيل الصنهاجي" }
+summary:
+  ar: "كان محمد بن إسماعيل الصنهاجي والياً في بيت المقدس، واضطهد بطريق القدس وأبى مقابلته، فهاجمه الوالي مع أنصاره وأحرق أبواب كنيسة القيامة."
+provenance: { layer: own-research, source: "Muhammad Kurd Ali, Khitat al-Sham", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-khitat-sham-kurd-ali-1" }
+sources: [source/khitat-sham-kurd-ali-1925]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: lived_in, target: place/bit-al-maqdas, note: "شاهد المصدر: وكان في بيت المقدس وال يعرف بمحمد بن اسماعيل الصنهاجي — vol. 1 p. 215", sources: [source/khitat-sham-kurd-ali-1925] }
