@@ -1,0 +1,10 @@
+id: person/al-malik-al-kamil-kamal
+class: person
+label: { ar: "الملك الكامل" }
+summary:
+  ar: "غادر الملك الكامل المنزلة ليلاً إلى أشموم طناح بعد سماع خبر المؤامرة، وكاد يفارق الديار المصرية لعدم ثقته بجيشه، كما رحل عن ماردين بعد انفصال أبيه عنها سنة 95."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-12" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: child_of, target: person/al-malk-al-adal, note: "شاهد المصدر: رحل الملك الكامل بن العادل عن ماردين — vol. 1 p. 409", sources: [source/wafayat-ihsan-abbas] }

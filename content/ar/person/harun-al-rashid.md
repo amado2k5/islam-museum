@@ -119,3 +119,10 @@ translators: ["Claude Sonnet 5.5 (claude-sonnet-5-5), draft translation"]
 ## من «وفيات الأعيان»
 ## أخباره
 بكى الرشيد في مجلس خلوة لم يحضره إلا جعفر بن يحيى البرمكي. {cite:wafayat-ihsan-abbas vol. 1 p. 387} قال الرشيد لإبراهيم بن المهدي: أنت أبكيتني لأنك مع كمالك وأدبك ومعرفتك قد اشتهرت بالغناء. {cite:wafayat-ihsan-abbas vol. 1 p. 387}
+
+## من «وفيات الأعيان»
+## سيرته
+يذكر أن الرشيد كان يملك ضياعاً كثيرة تخص جعفر. {cite:wafayat-ihsan-abbas vol. 1 p. 473}
+
+## أخباره
+يذكر أن الرشيد قتل جعفر البرمكي. {cite:wafayat-ihsan-abbas vol. 1 p. 474}

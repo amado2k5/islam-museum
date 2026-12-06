@@ -27,3 +27,6 @@ translators: []
 
 ## أخباره
 استناب عماد الدين زنكي جقر في الموصل. {cite:wafayat-ihsan-abbas vol. 1 p. 364} توجه عماد الدين زنكي لمحاصرة قلعة البيرة. {cite:wafayat-ihsan-abbas vol. 1 p. 365} قرر الخفاجي مع جماعة من أتباعه أن يقتلوا جقر. {cite:wafayat-ihsan-abbas vol. 1 p. 365}
+
+## سيرته
+أشار أعيان البلاد بعماد الدين زنكي للولاية. {cite:wafayat-ihsan-abbas vol. 1 p. 418} أجاب السلطان محمود إلى تولية عماد الدين زنكي. {cite:wafayat-ihsan-abbas vol. 1 p. 418}

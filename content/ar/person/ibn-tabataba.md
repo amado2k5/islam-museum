@@ -15,3 +15,6 @@ translators: []
 
 ## وفاته
 توفي ابن طباطبا في سنة خمس وأربعين وثلاثمائة. {cite:wafayat-ihsan-abbas vol. 1 p. 130} دفن ابن طباطبا في مقبرتهم خلف المصلى الجديد بمصر. {cite:wafayat-ihsan-abbas vol. 1 p. 130} عمر ابن طباطبا أربع وستون سنة. {cite:wafayat-ihsan-abbas vol. 1 p. 130}
+
+## مؤلفاته
+أوردت النصوص أشعاراً لابن طباطبا تتضمن تأملات في الهجوع والنوم. {cite:wafayat-ihsan-abbas vol. 1 p. 455} أوردت النصوص قصيدة لابن طباطبا في مدح الغائب ووصف جماله. {cite:wafayat-ihsan-abbas vol. 1 p. 455}

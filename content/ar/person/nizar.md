@@ -10,3 +10,10 @@ provenance: { generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); ge
 
 ## سيرته
 هرب نزار إلى الإسكندرية في أيام المستعلي. {cite:wafayat-ihsan-abbas vol. 1 p. 179}
+
+## من «وفيات الأعيان»
+## سيرته
+هرب نزار إلى الإسكندرية وبايعه أهلها وسموه المصطفى لدين الله. {cite:wafayat-ihsan-abbas vol. 1 p. 407}
+
+## أخباره
+خلعه الأفضل وبايعوا للمستعلي بدلاً منه. {cite:wafayat-ihsan-abbas vol. 1 p. 407}

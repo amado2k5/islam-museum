@@ -23,3 +23,12 @@ provenance: {generated_by: 'scripts/local-mt/align_import.py (prose-gaps-align l
 
 ## وفاته
 أغلقت مدينة الري أبوابها عند وفاة الصاحب وانتظر الناس جنازته. {cite:wafayat-ihsan-abbas vol. 1 p. 232} حضر فخر الدولة جنازة الصاحب وغيّر لباسه. {cite:wafayat-ihsan-abbas vol. 1 p. 232} مشى فخر الدولة أمام جنازة الصاحب وقعد للعزاء أياماً. {cite:wafayat-ihsan-abbas vol. 1 p. 232} رثى أبو سعيد الرستمي الصاحب بقصيدة. {cite:wafayat-ihsan-abbas vol. 1 p. 232}
+
+## سيرته
+أدخل بديع الزمان الهمذاني إلى مجلس الصاحب فطلب منه أن يجلس. {cite:wafayat-ihsan-abbas vol. 1 p. 413}
+
+## مؤلفاته
+أهدى العميدي قاضي قزوين إلى الصاحب كتبا فوقع تحتها ردا. {cite:wafayat-ihsan-abbas vol. 1 p. 413} أرسل الصاحب كتاب الحجر من تأليف أبي الحسين بن فارس ردا على انحرافه. {cite:wafayat-ihsan-abbas vol. 1 p. 415}
+
+## ما ورد في المصدر
+رأى الصاحب أحد ندمائه متغير السحنة فسأله عن السبب فأجاب بحما. {cite:wafayat-ihsan-abbas vol. 1 p. 413} استؤذن على الصاحب لإنسان طرسوسي فوقع في رقعته الطر في لحيته والسوس في حنطته. {cite:wafayat-ihsan-abbas vol. 1 p. 413} كتب بعض العلوية إلى الصاحب يخبره برزقه مولودا فسماه علي وكنيته أبو الحسن. {cite:wafayat-ihsan-abbas vol. 1 p. 414} رفع الضرابون رقعة إلى الصاحب في ظلامة فوقع تحتها في حديد بارد. {cite:wafayat-ihsan-abbas vol. 1 p. 414} قال الصاحب إن البديهي أفحمه لأنه كان عنده وأتوا بمشمش فأمعن فيه. {cite:wafayat-ihsan-abbas vol. 1 p. 414}

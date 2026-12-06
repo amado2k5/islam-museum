@@ -1,0 +1,11 @@
+id: person/al-malik-al-adil-atabak
+class: person
+label: { ar: "الملك العادل أتابك" }
+summary:
+  ar: "دفن الملك العادل أتابك في قلعة دمشق ثم نُقل إلى مدرسته عند سوق الخواصين بالموصل. بنى أسوار مدن الشام وقلاعها، والمدارس، والجامع النوري، وأعاد ناموس الأتابكي، وأمر بترتيب الملك لولده القاهر عز الدين مسعود، وأعطى عماد الدين زنكي قلعتي الجندية وشوس، وأوكل الأمير بدر الدين لؤلؤ بتدبير ملكهما."
+provenance: { layer: own-research, source: "Ibn Khallikan, Wafayat al-A'yan (ed. Ihsan Abbas, Dar Sadir)", generated_by: "vast-miner (mac1)", model: "qwen3.8:27b (draft); gemma3:27b (cross-check)", run: "vastminer-wafayat-ayan-12" }
+sources: [source/wafayat-ihsan-abbas]
+status: { review: draft, completeness: 1 }
+relations:
+  - { type: buried_in, target: place/qalah-damshaq, note: "شاهد المصدر: ودفن بقلعة دمشق ونقل منها — vol. 1 p. 409", sources: [source/wafayat-ihsan-abbas] }
+  - { type: authored, target: work/al-jam-al-nuri-2858c9667320, note: "شاهد المصدر: وبنى الجامع النوري بالموصل — vol. 1 p. 409", sources: [source/wafayat-ihsan-abbas] }
